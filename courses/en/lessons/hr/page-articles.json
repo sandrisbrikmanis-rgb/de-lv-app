@@ -1,0 +1,416 @@
+{
+ "id": "pageArticles",
+ "title": "Članovi",
+ "subtitle": "the, a, an i bez člana",
+ "intro": "U engleskom imenice nemaju rod, zato postoji samo jedan određeni član, *the*. Treba naučiti kada se upotrebljava *the*, kada *a* ili *an* i kada člana nema.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Primjeri članova",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "en": "the table",
+       "lv": "stol"
+      },
+      {
+       "id": "a1.2",
+       "en": "the door",
+       "lv": "vrata"
+      },
+      {
+       "id": "a1.3",
+       "en": "the knife",
+       "lv": "nož"
+      },
+      {
+       "id": "a1.4",
+       "en": "the girl",
+       "lv": "djevojčica"
+      }
+     ]
+    },
+    {
+     "title": "Oblici člana",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "*the* je jednak uz sve imenice, u jednini i množini. *a* i *an* upotrebljavaju se samo u jednini."
+      },
+      {
+       "id": "a2.1",
+       "en": "the book — the books",
+       "lv": "(ta) knjiga — (te) knjige"
+      },
+      {
+       "id": "a2.2",
+       "en": "the house — the houses",
+       "lv": "(ta) kuća — (te) kuće"
+      },
+      {
+       "id": "a2.3",
+       "en": "a book — books",
+       "lv": "(neka) knjiga — knjige"
+      },
+      {
+       "id": "a2.4",
+       "en": "a house — some houses",
+       "lv": "(neka) kuća — nekoliko kuća"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Često A ili AN",
+   "intro": "*a* i *an* znače „neki, jedan”. Upotrebljavaju se kad se stvar ili osoba spominje prvi put ili kad nije važno koja je to točno.",
+   "groups": [
+    {
+     "title": "Pravila",
+     "items": [
+      {
+       "id": "b1.1",
+       "en": "a book, a dog",
+       "lv": "ispred suglasnika: *a*"
+      },
+      {
+       "id": "b1.2",
+       "en": "an apple, an egg",
+       "lv": "ispred samoglasnika: *an*"
+      },
+      {
+       "id": "b1.3",
+       "en": "an hour",
+       "lv": "*an*, jer se slovo h ovdje ne izgovara"
+      },
+      {
+       "id": "b1.4",
+       "en": "a university",
+       "lv": "*a*, jer riječ počinje glasom j"
+      },
+      {
+       "id": "b1.5",
+       "en": "She is a teacher.",
+       "lv": "Ona je učiteljica. Ispred zanimanja treba *a* ili *an*."
+      },
+      {
+       "id": "b1.6",
+       "en": "twice a week",
+       "lv": "dvaput tjedno"
+      }
+     ]
+    },
+    {
+     "title": "Primjeri",
+     "items": [
+      {
+       "id": "b2.1",
+       "en": "a man",
+       "lv": "muškarac"
+      },
+      {
+       "id": "b2.2",
+       "en": "a woman",
+       "lv": "žena"
+      },
+      {
+       "id": "b2.3",
+       "en": "a child",
+       "lv": "dijete"
+      },
+      {
+       "id": "b2.4",
+       "en": "an animal",
+       "lv": "životinja"
+      },
+      {
+       "id": "b2.5",
+       "en": "an old house",
+       "lv": "stara kuća"
+      },
+      {
+       "id": "b2.6",
+       "en": "a computer",
+       "lv": "računalo"
+      },
+      {
+       "id": "b2.7",
+       "en": "an answer",
+       "lv": "odgovor"
+      },
+      {
+       "id": "b2.8",
+       "en": "a journey",
+       "lv": "putovanje"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "the",
+   "title": "Često THE",
+   "intro": "*the* se upotrebljava ako oba sugovornika znaju o čemu je riječ.",
+   "groups": [
+    {
+     "title": "Pravila",
+     "items": [
+      {
+       "id": "c1.1",
+       "en": "There is a book here. The book is thick.",
+       "lv": "Ovdje je knjiga. Knjiga je debela. Prvi put *a*, zatim *the*."
+      },
+      {
+       "id": "c1.2",
+       "en": "Close the door!",
+       "lv": "Zatvori vrata! Jasno je koja vrata."
+      },
+      {
+       "id": "c1.3",
+       "en": "the sun, the moon",
+       "lv": "sunce, mjesec — postoji samo jedno takvo"
+      },
+      {
+       "id": "c1.4",
+       "en": "the first day",
+       "lv": "prvi dan — ispred rednih brojeva"
+      },
+      {
+       "id": "c1.5",
+       "en": "the oldest house",
+       "lv": "najstarija kuća — ispred superlativa"
+      },
+      {
+       "id": "c1.6",
+       "en": "the Thames, the Alps",
+       "lv": "Temza, Alpe — rijeke i planinski lanci"
+      },
+      {
+       "id": "c1.7",
+       "en": "the piano",
+       "lv": "klavir: *She plays the piano.* — Ona svira klavir."
+      },
+      {
+       "id": "c1.8",
+       "en": "the United Kingdom, the USA",
+       "lv": "Ujedinjeno Kraljevstvo, SAD"
+      }
+     ]
+    },
+    {
+     "title": "Primjeri",
+     "items": [
+      {
+       "id": "c2.1",
+       "en": "the father",
+       "lv": "otac"
+      },
+      {
+       "id": "c2.2",
+       "en": "the mother",
+       "lv": "majka"
+      },
+      {
+       "id": "c2.3",
+       "en": "the city",
+       "lv": "grad"
+      },
+      {
+       "id": "c2.4",
+       "en": "the song",
+       "lv": "pjesma"
+      },
+      {
+       "id": "c2.5",
+       "en": "the weather",
+       "lv": "vrijeme (vremenske prilike)"
+      },
+      {
+       "id": "c2.6",
+       "en": "the window",
+       "lv": "prozor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bez",
+   "title": "Bez člana",
+   "intro": "Katkad ispred imenice nema nikakva člana.",
+   "groups": [
+    {
+     "title": "Pravila",
+     "items": [
+      {
+       "id": "d1.1",
+       "en": "I like books.",
+       "lv": "Sviđaju mi se knjige. Množina, riječ je o knjigama općenito."
+      },
+      {
+       "id": "d1.2",
+       "en": "I like milk.",
+       "lv": "Volim mlijeko. Tvari se ne mogu brojiti, zato nema *a*."
+      },
+      {
+       "id": "d1.3",
+       "en": "Anna, London, Latvia",
+       "lv": "imena ljudi, gradova i većine država"
+      },
+      {
+       "id": "d1.4",
+       "en": "on Monday, in August",
+       "lv": "u ponedjeljak, u kolovozu"
+      },
+      {
+       "id": "d1.5",
+       "en": "at home, by bus",
+       "lv": "kod kuće, autobusom"
+      },
+      {
+       "id": "d1.6",
+       "en": "go to school, go to bed",
+       "lv": "ići u školu, ići spavati"
+      },
+      {
+       "id": "d1.7",
+       "en": "my book, Anna's book",
+       "lv": "moja knjiga, Annina knjiga. Iza *my*, *your* i riječi s *'s* nema člana."
+      }
+     ]
+    },
+    {
+     "title": "Primjeri",
+     "items": [
+      {
+       "id": "d2.1",
+       "en": "parents",
+       "lv": "roditelji (otac i majka)"
+      },
+      {
+       "id": "d2.2",
+       "en": "children",
+       "lv": "djeca"
+      },
+      {
+       "id": "d2.3",
+       "en": "water",
+       "lv": "voda"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kako se izgovaraju članovi?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "en": "the book",
+       "lv": "knjiga",
+       "ipa": "dhe buk"
+      },
+      {
+       "id": "e1.2",
+       "en": "the apple",
+       "lv": "jabuka",
+       "ipa": "dhi: äpl"
+      },
+      {
+       "id": "e1.3",
+       "lv": "Ispred samoglasnika *the* se izgovara (dhi:), ispred suglasnika — (dhe). Za glas dh vrh jezika prislanja se uz gornje zube."
+      },
+      {
+       "id": "e1.4",
+       "en": "a book",
+       "lv": "knjiga",
+       "ipa": "e buk"
+      },
+      {
+       "id": "e1.5",
+       "en": "an apple",
+       "lv": "jabuka",
+       "ipa": "en äpl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Važne iznimke / treba naučiti zajedno",
+   "intro": "Ove je izraze najbolje naučiti zajedno s članom ili bez njega.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "en": "in the morning",
+       "lv": "ujutro"
+      },
+      {
+       "id": "f1.2",
+       "en": "in the evening",
+       "lv": "navečer"
+      },
+      {
+       "id": "f1.3",
+       "en": "at night",
+       "lv": "noću"
+      },
+      {
+       "id": "f1.4",
+       "en": "have breakfast",
+       "lv": "doručkovati"
+      },
+      {
+       "id": "f1.5",
+       "en": "have a cold",
+       "lv": "biti prehlađen"
+      },
+      {
+       "id": "f1.6",
+       "en": "go to the cinema",
+       "lv": "ići u kino"
+      },
+      {
+       "id": "f1.7",
+       "en": "go to work",
+       "lv": "ići na posao"
+      },
+      {
+       "id": "f1.8",
+       "en": "listen to the radio",
+       "lv": "slušati radio"
+      },
+      {
+       "id": "f1.9",
+       "en": "watch television",
+       "lv": "gledati televiziju"
+      },
+      {
+       "id": "f1.10",
+       "en": "in hospital",
+       "lv": "u bolnici (kao pacijent)"
+      },
+      {
+       "id": "f1.11",
+       "en": "What a day!",
+       "lv": "Kakav dan!"
+      },
+      {
+       "id": "f1.12",
+       "lv": "Rod imenica ne treba učiti. Za ljude se kaže *he* ili *she*, za stvari *it*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

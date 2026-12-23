@@ -1,0 +1,717 @@
+{
+ "id": "pageVerbs",
+ "title": "Osnove o glagolima",
+ "subtitle": "come, comes, coming; glagoli iz 1. i 2. lekcije",
+ "intro": "Glagoli iz 1. i 2. lekcije i njihovi oblici u prezentu.",
+ "sections": [
+  {
+   "key": "formas",
+   "title": "Tri najvažnija oblika",
+   "groups": [
+    {
+     "title": "Osnovni oblik, -s i -ing",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Engleski glagol u prezentu ima malo oblika: osnovni oblik, oblik s -s i oblik s -ing."
+      },
+      {
+       "id": "r.1",
+       "en": "I sing, you sing, we sing, they sing",
+       "lv": "osnovni oblik — za gotovo sva lica"
+      },
+      {
+       "id": "r.2",
+       "en": "he sings, she sings, it sings",
+       "lv": "oblik s -s — samo iza *he*, *she* i *it*"
+      },
+      {
+       "id": "r.3",
+       "en": "I am singing",
+       "lv": "oblik s -ing — zajedno s *am*, *is* ili *are* za ono što se događa upravo sada"
+      },
+      {
+       "id": "r.4",
+       "lv": "Nekim se glagolima dodaje -es: *go* → *goes*, *do* → *does*. Izgovara se *goes* (gouz), ali *does* (daz)."
+      },
+      {
+       "id": "r.5",
+       "lv": "Iza drugih glagola i u popisima riječi ispred osnovnog oblika često stoji *to*: *to sing* — pjevati. U rječniku traži bez *to*."
+      }
+     ]
+    },
+    {
+     "title": "*be* — biti",
+     "id": "g-be",
+     "items": [
+      {
+       "id": "be.0",
+       "lv": "Samo glagol *be* u prezentu ima tri različita oblika: *am*, *is*, *are*. Treba ih naučiti."
+      },
+      {
+       "id": "be.1",
+       "en": "I am",
+       "lv": "ja sam"
+      },
+      {
+       "id": "be.2",
+       "en": "you are",
+       "lv": "ti si"
+      },
+      {
+       "id": "be.3",
+       "en": "he / she / it is",
+       "lv": "on / ona / ono je"
+      },
+      {
+       "id": "be.4",
+       "en": "we are",
+       "lv": "mi smo"
+      },
+      {
+       "id": "be.5",
+       "en": "you are",
+       "lv": "vi ste"
+      },
+      {
+       "id": "be.6",
+       "en": "they are",
+       "lv": "oni / one su"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "Glagoli iz 1. lekcije",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "en": "come",
+       "lv": "dolaziti",
+       "ipa": "kam"
+      },
+      {
+       "id": "v1.2",
+       "en": "go",
+       "lv": "ići",
+       "ipa": "gou"
+      },
+      {
+       "id": "v1.3",
+       "en": "stand",
+       "lv": "stajati",
+       "ipa": "ständ"
+      },
+      {
+       "id": "v1.4",
+       "en": "sing",
+       "lv": "pjevati",
+       "ipa": "sing"
+      }
+     ]
+    },
+    {
+     "title": "*come*",
+     "id": "g-come",
+     "items": [
+      {
+       "id": "come.1",
+       "en": "I come",
+       "lv": "ja dolazim"
+      },
+      {
+       "id": "come.2",
+       "en": "you come",
+       "lv": "ti dolaziš"
+      },
+      {
+       "id": "come.3",
+       "en": "he / she comes",
+       "lv": "on / ona dolazi"
+      },
+      {
+       "id": "come.4",
+       "en": "we come",
+       "lv": "mi dolazimo"
+      },
+      {
+       "id": "come.5",
+       "en": "you come",
+       "lv": "vi dolazite"
+      },
+      {
+       "id": "come.6",
+       "en": "they come",
+       "lv": "oni / one dolaze"
+      }
+     ]
+    },
+    {
+     "title": "*go*",
+     "id": "g-go",
+     "items": [
+      {
+       "id": "go.1",
+       "en": "I go",
+       "lv": "ja idem"
+      },
+      {
+       "id": "go.2",
+       "en": "you go",
+       "lv": "ti ideš"
+      },
+      {
+       "id": "go.3",
+       "en": "he / she goes",
+       "lv": "on / ona ide"
+      },
+      {
+       "id": "go.4",
+       "en": "we go",
+       "lv": "mi idemo"
+      },
+      {
+       "id": "go.5",
+       "en": "you go",
+       "lv": "vi idete"
+      },
+      {
+       "id": "go.6",
+       "en": "they go",
+       "lv": "oni / one idu"
+      }
+     ]
+    },
+    {
+     "title": "*stand*",
+     "id": "g-stand",
+     "items": [
+      {
+       "id": "stand.1",
+       "en": "I stand",
+       "lv": "ja stojim"
+      },
+      {
+       "id": "stand.2",
+       "en": "you stand",
+       "lv": "ti stojiš"
+      },
+      {
+       "id": "stand.3",
+       "en": "he / she stands",
+       "lv": "on / ona stoji"
+      },
+      {
+       "id": "stand.4",
+       "en": "we stand",
+       "lv": "mi stojimo"
+      },
+      {
+       "id": "stand.5",
+       "en": "you stand",
+       "lv": "vi stojite"
+      },
+      {
+       "id": "stand.6",
+       "en": "they stand",
+       "lv": "oni / one stoje"
+      }
+     ]
+    },
+    {
+     "title": "*sing*",
+     "id": "g-sing",
+     "items": [
+      {
+       "id": "sing.1",
+       "en": "I sing",
+       "lv": "ja pjevam"
+      },
+      {
+       "id": "sing.2",
+       "en": "you sing",
+       "lv": "ti pjevaš"
+      },
+      {
+       "id": "sing.3",
+       "en": "he / she sings",
+       "lv": "on / ona pjeva"
+      },
+      {
+       "id": "sing.4",
+       "en": "we sing",
+       "lv": "mi pjevamo"
+      },
+      {
+       "id": "sing.5",
+       "en": "you sing",
+       "lv": "vi pjevate"
+      },
+      {
+       "id": "sing.6",
+       "en": "they sing",
+       "lv": "oni / one pjevaju"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Glagoli iz 2. lekcije",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "en": "play",
+       "lv": "igrati; igrati se",
+       "ipa": "plej"
+      },
+      {
+       "id": "v2.2",
+       "en": "work",
+       "lv": "raditi",
+       "ipa": "we:k"
+      },
+      {
+       "id": "v2.3",
+       "en": "ask",
+       "lv": "pitati",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "v2.4",
+       "en": "answer",
+       "lv": "odgovarati",
+       "ipa": "A:Nsa"
+      },
+      {
+       "id": "v2.5",
+       "en": "do sums",
+       "lv": "računati",
+       "ipa": "du: samz"
+      },
+      {
+       "id": "v2.6",
+       "en": "draw",
+       "lv": "crtati",
+       "ipa": "dro:"
+      },
+      {
+       "id": "v2.7",
+       "en": "do",
+       "lv": "raditi (nešto), činiti",
+       "ipa": "du:"
+      }
+     ]
+    },
+    {
+     "title": "*play*",
+     "id": "g-play",
+     "items": [
+      {
+       "id": "play.1",
+       "en": "I play",
+       "lv": "ja se igram"
+      },
+      {
+       "id": "play.2",
+       "en": "you play",
+       "lv": "ti se igraš"
+      },
+      {
+       "id": "play.3",
+       "en": "he / she plays",
+       "lv": "on / ona se igra"
+      },
+      {
+       "id": "play.4",
+       "en": "we play",
+       "lv": "mi se igramo"
+      },
+      {
+       "id": "play.5",
+       "en": "you play",
+       "lv": "vi se igrate"
+      },
+      {
+       "id": "play.6",
+       "en": "they play",
+       "lv": "oni / one se igraju"
+      }
+     ]
+    },
+    {
+     "title": "*work*",
+     "id": "g-work",
+     "items": [
+      {
+       "id": "work.1",
+       "en": "I work",
+       "lv": "ja radim"
+      },
+      {
+       "id": "work.2",
+       "en": "you work",
+       "lv": "ti radiš"
+      },
+      {
+       "id": "work.3",
+       "en": "he / she works",
+       "lv": "on / ona radi"
+      },
+      {
+       "id": "work.4",
+       "en": "we work",
+       "lv": "mi radimo"
+      },
+      {
+       "id": "work.5",
+       "en": "you work",
+       "lv": "vi radite"
+      },
+      {
+       "id": "work.6",
+       "en": "they work",
+       "lv": "oni / one rade"
+      }
+     ]
+    },
+    {
+     "title": "*ask*",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "ask.1",
+       "en": "I ask",
+       "lv": "ja pitam"
+      },
+      {
+       "id": "ask.2",
+       "en": "you ask",
+       "lv": "ti pitaš"
+      },
+      {
+       "id": "ask.3",
+       "en": "he / she asks",
+       "lv": "on / ona pita"
+      },
+      {
+       "id": "ask.4",
+       "en": "we ask",
+       "lv": "mi pitamo"
+      },
+      {
+       "id": "ask.5",
+       "en": "you ask",
+       "lv": "vi pitate"
+      },
+      {
+       "id": "ask.6",
+       "en": "they ask",
+       "lv": "oni / one pitaju"
+      }
+     ]
+    },
+    {
+     "title": "*answer*",
+     "id": "g-answer",
+     "items": [
+      {
+       "id": "answer.1",
+       "en": "I answer",
+       "lv": "ja odgovaram"
+      },
+      {
+       "id": "answer.2",
+       "en": "you answer",
+       "lv": "ti odgovaraš"
+      },
+      {
+       "id": "answer.3",
+       "en": "he / she answers",
+       "lv": "on / ona odgovara"
+      },
+      {
+       "id": "answer.4",
+       "en": "we answer",
+       "lv": "mi odgovaramo"
+      },
+      {
+       "id": "answer.5",
+       "en": "you answer",
+       "lv": "vi odgovarate"
+      },
+      {
+       "id": "answer.6",
+       "en": "they answer",
+       "lv": "oni / one odgovaraju"
+      }
+     ]
+    },
+    {
+     "title": "*do sums*",
+     "id": "g-sums",
+     "items": [
+      {
+       "id": "sums.1",
+       "en": "I do sums",
+       "lv": "ja računam"
+      },
+      {
+       "id": "sums.2",
+       "en": "you do sums",
+       "lv": "ti računaš"
+      },
+      {
+       "id": "sums.3",
+       "en": "he / she does sums",
+       "lv": "on / ona računa"
+      },
+      {
+       "id": "sums.4",
+       "en": "we do sums",
+       "lv": "mi računamo"
+      },
+      {
+       "id": "sums.5",
+       "en": "you do sums",
+       "lv": "vi računate"
+      },
+      {
+       "id": "sums.6",
+       "en": "they do sums",
+       "lv": "oni / one računaju"
+      }
+     ]
+    },
+    {
+     "title": "*draw*",
+     "id": "g-draw",
+     "items": [
+      {
+       "id": "draw.1",
+       "en": "I draw",
+       "lv": "ja crtam"
+      },
+      {
+       "id": "draw.2",
+       "en": "you draw",
+       "lv": "ti crtaš"
+      },
+      {
+       "id": "draw.3",
+       "en": "he / she draws",
+       "lv": "on / ona crta"
+      },
+      {
+       "id": "draw.4",
+       "en": "we draw",
+       "lv": "mi crtamo"
+      },
+      {
+       "id": "draw.5",
+       "en": "you draw",
+       "lv": "vi crtate"
+      },
+      {
+       "id": "draw.6",
+       "en": "they draw",
+       "lv": "oni / one crtaju"
+      }
+     ]
+    },
+    {
+     "title": "*do*",
+     "id": "g-do",
+     "items": [
+      {
+       "id": "do.1",
+       "en": "I do",
+       "lv": "ja radim (nešto)"
+      },
+      {
+       "id": "do.2",
+       "en": "you do",
+       "lv": "ti radiš (nešto)"
+      },
+      {
+       "id": "do.3",
+       "en": "he / she does",
+       "lv": "on / ona radi (nešto)"
+      },
+      {
+       "id": "do.4",
+       "en": "we do",
+       "lv": "mi radimo (nešto)"
+      },
+      {
+       "id": "do.5",
+       "en": "you do",
+       "lv": "vi radite (nešto)"
+      },
+      {
+       "id": "do.6",
+       "en": "they do",
+       "lv": "oni / one rade (nešto)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ing",
+   "title": "Što se događa upravo sada?",
+   "groups": [
+    {
+     "title": "*play* s -ing",
+     "id": "g-ing",
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Za ono što se događa u ovom trenutku kaže se *am*, *is* ili *are* + glagol s -ing. U hrvatskom je to isti prezent."
+      },
+      {
+       "id": "i.1",
+       "en": "I am playing",
+       "lv": "ja se (sada) igram"
+      },
+      {
+       "id": "i.2",
+       "en": "you are playing",
+       "lv": "ti se (sada) igraš"
+      },
+      {
+       "id": "i.3",
+       "en": "he / she is playing",
+       "lv": "on / ona se (sada) igra"
+      },
+      {
+       "id": "i.4",
+       "en": "we are playing",
+       "lv": "mi se (sada) igramo"
+      },
+      {
+       "id": "i.5",
+       "en": "you are playing",
+       "lv": "vi se (sada) igrate"
+      },
+      {
+       "id": "i.6",
+       "en": "they are playing",
+       "lv": "oni / one se (sada) igraju"
+      }
+     ]
+    },
+    {
+     "title": "Sve riječi iz 1. i 2. lekcije s -ing",
+     "items": [
+      {
+       "id": "i2.1",
+       "en": "coming, going, standing, singing",
+       "lv": "dolaziti, ići, stajati, pjevati"
+      },
+      {
+       "id": "i2.2",
+       "en": "playing, working, asking, answering",
+       "lv": "igrati se, raditi, pitati, odgovarati"
+      },
+      {
+       "id": "i2.3",
+       "en": "doing sums, drawing, doing",
+       "lv": "računati, crtati, raditi (nešto)"
+      },
+      {
+       "id": "i2.4",
+       "lv": "Nijemo e na kraju riječi ispred -ing nestaje: *come* → *coming*. Ali: *be* → *being*, *see* → *seeing*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pagatne",
+   "title": "Oblici prošlog vremena",
+   "groups": [
+    {
+     "title": "Nepravilni glagoli",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "U rječniku se za nepravilni glagol navode tri oblika: osnovni oblik, prošlo vrijeme i particip prošli. Treba ih naučiti zajedno, ali u prvim lekcijama još nisu potrebni."
+      },
+      {
+       "id": "p.1",
+       "en": "come — came — come",
+       "lv": "dolaziti"
+      },
+      {
+       "id": "p.2",
+       "en": "go — went — gone",
+       "lv": "ići"
+      },
+      {
+       "id": "p.3",
+       "en": "stand — stood — stood",
+       "lv": "stajati"
+      },
+      {
+       "id": "p.4",
+       "en": "sing — sang — sung",
+       "lv": "pjevati"
+      },
+      {
+       "id": "p.5",
+       "en": "draw — drew — drawn",
+       "lv": "crtati"
+      },
+      {
+       "id": "p.6",
+       "en": "do — did — done",
+       "lv": "raditi (nešto), činiti"
+      },
+      {
+       "id": "p.7",
+       "en": "be — was / were — been",
+       "lv": "biti"
+      }
+     ]
+    },
+    {
+     "title": "Pravilni glagoli",
+     "items": [
+      {
+       "id": "p2.0",
+       "lv": "Pravilnom se glagolu u prošlom vremenu dodaje -ed i oba su prošla oblika jednaka."
+      },
+      {
+       "id": "p2.1",
+       "en": "play — played — played",
+       "lv": "igrati se"
+      },
+      {
+       "id": "p2.2",
+       "en": "work — worked — worked",
+       "lv": "raditi"
+      },
+      {
+       "id": "p2.3",
+       "en": "ask — asked — asked",
+       "lv": "pitati"
+      },
+      {
+       "id": "p2.4",
+       "en": "answer — answered — answered",
+       "lv": "odgovarati"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

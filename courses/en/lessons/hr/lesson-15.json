@@ -1,0 +1,864 @@
+{
+ "id": "lesson15",
+ "title": "Lekcija 15",
+ "subtitle": "should, may, eat, voće",
+ "intro": "Petnaesta lekcija: should (trebati, dužnost), may (smjeti), eat (jesti) i riječi za voće.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Čitanje",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I should not take the knife because I must not peel the apple.",
+       "lv": "Ja ne bih trebao uzeti nož jer ne smijem guliti jabuku."
+      },
+      {
+       "id": "d.2",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Ti ne bi trebao uzeti nož jer ne smiješ guliti jabuku."
+      },
+      {
+       "id": "d.3",
+       "en": "He should not take the knife because he must not peel the apple.",
+       "lv": "On ne bi trebao uzeti nož jer ne smije guliti jabuku."
+      },
+      {
+       "id": "d.4",
+       "en": "She should not take the knife because she must not peel the apple.",
+       "lv": "Ona ne bi trebala uzeti nož jer ne smije guliti jabuku."
+      },
+      {
+       "id": "d.5",
+       "en": "The child should not take the knife because the child must not peel the apple.",
+       "lv": "Dijete ne bi trebalo uzeti nož jer ne smije guliti jabuku."
+      },
+      {
+       "id": "d.6",
+       "en": "We should not take the knife because we must not peel the apple.",
+       "lv": "Mi ne bismo trebali uzeti nož jer ne smijemo guliti jabuku."
+      },
+      {
+       "id": "d.7",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Vi ne biste trebali uzeti nož jer ne smijete guliti jabuku."
+      },
+      {
+       "id": "d.8",
+       "en": "They should not take the knife because they must not peel the apple.",
+       "lv": "Oni ne bi trebali uzeti nož jer ne smiju guliti jabuku."
+      },
+      {
+       "id": "d.9",
+       "en": "Fred, do you see the apples over there?",
+       "lv": "Frede, vidiš li tamo jabuke?"
+      },
+      {
+       "id": "d.10",
+       "en": "May I take a knife?",
+       "lv": "Smijem li uzeti nož?"
+      },
+      {
+       "id": "d.11",
+       "en": "Yes, take a knife!",
+       "lv": "Da, uzmi nož!"
+      },
+      {
+       "id": "d.12",
+       "en": "What is the boy doing?",
+       "lv": "Što radi dječak?"
+      },
+      {
+       "id": "d.13",
+       "en": "He is taking a knife.",
+       "lv": "On uzima nož."
+      },
+      {
+       "id": "d.14",
+       "en": "May Jack peel an apple?",
+       "lv": "Smije li Jack oguliti jabuku?"
+      },
+      {
+       "id": "d.15",
+       "en": "Yes, he may peel an apple.",
+       "lv": "Da, on smije oguliti jabuku."
+      },
+      {
+       "id": "d.16",
+       "en": "May Carol and Robert also peel an apple and cut it in half?",
+       "lv": "Smiju li i Carol i Robert oguliti jabuku i prerezati je na pola?"
+      },
+      {
+       "id": "d.17",
+       "en": "Yes, they may peel the apple and cut it in half.",
+       "lv": "Da, oni smiju oguliti jabuku i prerezati je na pola."
+      },
+      {
+       "id": "d.18",
+       "en": "What do the children like eating?",
+       "lv": "Što djeca rado jedu?"
+      },
+      {
+       "id": "d.19",
+       "en": "The children like eating apples, pears, plums and cherries.",
+       "lv": "Djeca rado jedu jabuke, kruške, šljive i trešnje."
+      },
+      {
+       "id": "d.20",
+       "en": "Eat the apple!",
+       "lv": "Jedi jabuku!"
+      },
+      {
+       "id": "d.21",
+       "en": "What is Lucy doing?",
+       "lv": "Što radi Lucy?"
+      },
+      {
+       "id": "d.22",
+       "en": "She is eating the apple.",
+       "lv": "Ona jede jabuku."
+      },
+      {
+       "id": "d.23",
+       "en": "Mrs Miller, please eat an apple too!",
+       "lv": "Gospođo Miller, molim Vas, pojedite i Vi jabuku!"
+      },
+      {
+       "id": "d.24",
+       "en": "Mum, may we eat these pears?",
+       "lv": "Mama, smijemo li jesti ove kruške?"
+      },
+      {
+       "id": "d.25",
+       "en": "No, children, you should not eat these pears; they are not ripe, they are unripe.",
+       "lv": "Ne, djeco, ove kruške ne biste trebali jesti; nisu zrele, one su nezrele."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Riječi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "should",
+       "lv": "trebati, biti dužan",
+       "ipa": "šud"
+      },
+      {
+       "id": "v.2",
+       "en": "I should",
+       "lv": "ja moram",
+       "ipa": "aj šud"
+      },
+      {
+       "id": "v.3",
+       "en": "you should",
+       "lv": "ti moraš",
+       "ipa": "ju: šud"
+      },
+      {
+       "id": "v.4",
+       "en": "he should",
+       "lv": "on mora",
+       "ipa": "hi: šud"
+      },
+      {
+       "id": "v.5",
+       "en": "she should",
+       "lv": "ona mora",
+       "ipa": "ši: šud"
+      },
+      {
+       "id": "v.6",
+       "en": "we should",
+       "lv": "mi moramo",
+       "ipa": "wi: šud"
+      },
+      {
+       "id": "v.7",
+       "en": "you should",
+       "lv": "vi morate",
+       "ipa": "ju: šud"
+      },
+      {
+       "id": "v.8",
+       "en": "they should",
+       "lv": "oni / one trebaju",
+       "ipa": "dhej šud"
+      },
+      {
+       "id": "v.9",
+       "en": "may",
+       "lv": "smjeti",
+       "ipa": "mej"
+      },
+      {
+       "id": "v.10",
+       "en": "I may",
+       "lv": "ja smijem",
+       "ipa": "aj mej"
+      },
+      {
+       "id": "v.11",
+       "en": "you may",
+       "lv": "ti smiješ",
+       "ipa": "ju: mej"
+      },
+      {
+       "id": "v.12",
+       "en": "he may",
+       "lv": "on smije",
+       "ipa": "hi: mej"
+      },
+      {
+       "id": "v.13",
+       "en": "she may",
+       "lv": "ona smije",
+       "ipa": "ši: mej"
+      },
+      {
+       "id": "v.14",
+       "en": "we may",
+       "lv": "mi smijemo",
+       "ipa": "wi: mej"
+      },
+      {
+       "id": "v.15",
+       "en": "you may",
+       "lv": "vi smijete",
+       "ipa": "ju: mej"
+      },
+      {
+       "id": "v.16",
+       "en": "they may",
+       "lv": "oni / one smiju",
+       "ipa": "dhej mej"
+      },
+      {
+       "id": "v.43",
+       "en": "must not",
+       "lv": "ne smjeti",
+       "ipa": "mast not"
+      },
+      {
+       "id": "v.17",
+       "en": "not",
+       "lv": "ne",
+       "ipa": "not"
+      },
+      {
+       "id": "v.18",
+       "en": "the knife",
+       "lv": "nož",
+       "ipa": "dhe najf"
+      },
+      {
+       "id": "v.19",
+       "en": "the apple",
+       "lv": "jabuka",
+       "ipa": "dhi: äpl"
+      },
+      {
+       "id": "v.20",
+       "en": "the apples",
+       "lv": "jabuke",
+       "ipa": "dhi: äplz"
+      },
+      {
+       "id": "v.21",
+       "en": "peel",
+       "lv": "guliti",
+       "ipa": "pi:l"
+      },
+      {
+       "id": "v.22",
+       "en": "cut in half",
+       "lv": "prerezati na pola",
+       "ipa": "kat in ha:f"
+      },
+      {
+       "id": "v.23",
+       "en": "the pear",
+       "lv": "kruška",
+       "ipa": "dhe pea"
+      },
+      {
+       "id": "v.24",
+       "en": "the pears",
+       "lv": "kruške",
+       "ipa": "dhe peaz"
+      },
+      {
+       "id": "v.25",
+       "en": "the plum",
+       "lv": "šljiva",
+       "ipa": "dhe plam"
+      },
+      {
+       "id": "v.26",
+       "en": "the plums",
+       "lv": "šljive",
+       "ipa": "dhe plamz"
+      },
+      {
+       "id": "v.27",
+       "en": "the cherry",
+       "lv": "trešnja",
+       "ipa": "dhe ČEri"
+      },
+      {
+       "id": "v.28",
+       "en": "the cherries",
+       "lv": "trešnje",
+       "ipa": "dhe ČEriz"
+      },
+      {
+       "id": "v.29",
+       "en": "I like eating",
+       "lv": "rado jedem",
+       "ipa": "aj lajk I:Ting"
+      },
+      {
+       "id": "v.30",
+       "en": "ripe",
+       "lv": "zreo, zrela",
+       "ipa": "rajp"
+      },
+      {
+       "id": "v.31",
+       "en": "unripe, not ripe",
+       "lv": "nezreo",
+       "ipa": "anRAJP, not rajp"
+      },
+      {
+       "id": "v.32",
+       "en": "take",
+       "lv": "uzeti",
+       "ipa": "tejk"
+      },
+      {
+       "id": "v.33",
+       "en": "I take",
+       "lv": "ja uzimam",
+       "ipa": "aj tejk"
+      },
+      {
+       "id": "v.34",
+       "en": "you take",
+       "lv": "ti uzimaš",
+       "ipa": "ju: tejk"
+      },
+      {
+       "id": "v.35",
+       "en": "he takes",
+       "lv": "on uzima",
+       "ipa": "hi: tejks"
+      },
+      {
+       "id": "v.36",
+       "en": "eat",
+       "lv": "jesti",
+       "ipa": "i:t"
+      },
+      {
+       "id": "v.37",
+       "en": "I eat",
+       "lv": "ja jedem",
+       "ipa": "aj i:t"
+      },
+      {
+       "id": "v.38",
+       "en": "you eat",
+       "lv": "ti jedeš",
+       "ipa": "ju: i:t"
+      },
+      {
+       "id": "v.39",
+       "en": "he eats",
+       "lv": "on jede",
+       "ipa": "hi: i:ts"
+      },
+      {
+       "id": "v.40",
+       "en": "we eat",
+       "lv": "mi jedemo",
+       "ipa": "wi: i:t"
+      },
+      {
+       "id": "v.41",
+       "en": "you eat",
+       "lv": "vi jedete",
+       "ipa": "ju: i:t"
+      },
+      {
+       "id": "v.42",
+       "en": "they eat",
+       "lv": "oni / one jedu",
+       "ipa": "dhej i:t"
+      },
+      {
+       "id": "v.44",
+       "en": "taste",
+       "lv": "imati okus (o jelu)",
+       "ipa": "tejst"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*should* — trebati (dužnost)",
+     "id": "g-should",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*should* + osnovni oblik glagola znači „trebati” u smislu dužnosti ili savjeta: tako treba činiti jer je to pristojno ili ispravno. U hrvatskom se često kaže i „trebalo bi”."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Iza *should* nema *to*: *You should eat.* — Trebaš jesti."
+      }
+     ]
+    },
+    {
+     "title": "Usporedba",
+     "id": "g-salid",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "have to",
+       "lv": "morati iz nužde"
+      },
+      {
+       "id": "g2.2",
+       "en": "should",
+       "lv": "trebati u smislu obveze"
+      },
+      {
+       "id": "g2.3",
+       "en": "I have to study.",
+       "lv": "Moram učiti jer je to potrebno."
+      },
+      {
+       "id": "g2.4",
+       "en": "I should study.",
+       "lv": "Trebam učiti jer mi je to dužnost."
+      }
+     ]
+    },
+    {
+     "title": "Oblici riječi *should*",
+     "id": "g-shouldf",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*should* je jednak u svim licima. Iza *he* i *she* nema nastavka -s."
+      },
+      {
+       "id": "g3.1",
+       "en": "I should",
+       "lv": "ja trebam"
+      },
+      {
+       "id": "g3.2",
+       "en": "you should",
+       "lv": "ti trebaš"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she should",
+       "lv": "on / ona treba"
+      },
+      {
+       "id": "g3.4",
+       "en": "we should",
+       "lv": "mi trebamo"
+      },
+      {
+       "id": "g3.5",
+       "en": "you should",
+       "lv": "vi trebate"
+      },
+      {
+       "id": "g3.6",
+       "en": "they should",
+       "lv": "oni / one trebaju"
+      },
+      {
+       "id": "g3.7",
+       "lv": "U negaciji se dodaje *not*, a u pitanju *should* dolazi naprijed. *do* ne treba: *You should not eat.* — Ne bi trebao jesti. *Should I eat?* — Trebam li jesti?"
+      }
+     ]
+    },
+    {
+     "title": "*may* — smjeti",
+     "id": "g-may",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "I *may* je jednak u svim licima i iza njega nema *to*. U razgovoru se često kaže i *can*: *Can I eat?* — Smijem li jesti? *may* zvuči pristojnije."
+      },
+      {
+       "id": "g4.1",
+       "en": "I may",
+       "lv": "ja smijem"
+      },
+      {
+       "id": "g4.2",
+       "en": "you may",
+       "lv": "ti smiješ"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she may",
+       "lv": "on / ona smije"
+      },
+      {
+       "id": "g4.4",
+       "en": "we may",
+       "lv": "mi smijemo"
+      },
+      {
+       "id": "g4.5",
+       "en": "you may",
+       "lv": "vi smijete"
+      },
+      {
+       "id": "g4.6",
+       "en": "they may",
+       "lv": "oni / one smiju"
+      }
+     ]
+    },
+    {
+     "title": "Ne smjeti — *must not*",
+     "id": "g-mustnot",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "„Ne smjeti” je u engleskom *must not*. U razgovoru se često kaže i *can't*. *may not* također je ispravno, ali se može razumjeti kao „možda ne”."
+      },
+      {
+       "id": "g5.2",
+       "en": "You must not eat the cherries.",
+       "lv": "Ne smiješ jesti trešnje."
+      },
+      {
+       "id": "g5.3",
+       "en": "You should not eat the cherries.",
+       "lv": "Ne bi trebao jesti trešnje."
+      },
+      {
+       "id": "g5.4",
+       "en": "You do not have to eat the cherries.",
+       "lv": "Ne moraš jesti trešnje (možeš ih i ne jesti)."
+      }
+     ]
+    },
+    {
+     "title": "*eat* — jesti",
+     "id": "g-eat",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*eat* je običan glagol: iza *he* i *she* dodaje se -s."
+      },
+      {
+       "id": "g6.1",
+       "en": "I eat",
+       "lv": "ja jedem"
+      },
+      {
+       "id": "g6.2",
+       "en": "you eat",
+       "lv": "ti jedeš"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she eats",
+       "lv": "on / ona jede"
+      },
+      {
+       "id": "g6.4",
+       "en": "we eat",
+       "lv": "mi jedemo"
+      },
+      {
+       "id": "g6.5",
+       "en": "you eat",
+       "lv": "vi jedete"
+      },
+      {
+       "id": "g6.6",
+       "en": "they eat",
+       "lv": "oni / one jedu"
+      }
+     ]
+    },
+    {
+     "title": "Rado",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Umjesto riječi „rado” u engleskom se kaže *like* + glagol s -ing. Može se reći i *like to eat*."
+      },
+      {
+       "id": "g7.2",
+       "en": "I like eating cherries.",
+       "lv": "Rado jedem trešnje."
+      },
+      {
+       "id": "g7.3",
+       "en": "The children like eating pears.",
+       "lv": "Djeca rado jedu kruške."
+      }
+     ]
+    },
+    {
+     "title": "*cut in half*",
+     "id": "g-half",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "„Prerezati na pola” u engleskom je *cut in half*. Ono što se reže stoji odmah iza *cut*. Ako se jabuka ne imenuje ponovno, kaže se *it*: *cut it in half*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I cut the apple in half.",
+       "lv": "Režem jabuku na pola."
+      },
+      {
+       "id": "g8.3",
+       "en": "I may cut it in half.",
+       "lv": "Smijem je prerezati na pola."
+      }
+     ]
+    },
+    {
+     "title": "*some* i *any*",
+     "id": "g-some",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Nekoliko, malo — u izjavnoj rečenici *some*, u pitanju i negaciji obično *any*."
+      },
+      {
+       "id": "g9.2",
+       "en": "There are some pears here.",
+       "lv": "Ovdje je nekoliko krušaka."
+      },
+      {
+       "id": "g9.3",
+       "en": "Are there any plums here?",
+       "lv": "Ima li ovdje šljiva?"
+      },
+      {
+       "id": "g9.4",
+       "en": "There are not any cherries here.",
+       "lv": "Ovdje nema trešanja."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovor",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "U riječi *should* slovo l se ne izgovara: *should* (šud)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Na početku riječi kn se izgovara kao n: *knife* (najf)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Slova ea mogu zvučati različito: *eat* (i:t), ali *pear* (pea)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Slova ch obično zvuče kao hrvatsko č: *cherry* (ČEri)."
+      },
+      {
+       "id": "i.5",
+       "lv": "U riječi *half* slovo l se ne izgovara: *half* (ha:f)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Reci na engleskom. Na kartici se zatim vidi odgovor.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Tko je zdrav, tko smije raditi?",
+       "en": "Who is healthy and who may work?",
+       "also": [
+        "Who is healthy and who can work?",
+        "Who is healthy, who may work?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Frank je zdrav, on smije raditi.",
+       "en": "Frank is healthy; he may work.",
+       "also": [
+        "Frank is healthy; he can work.",
+        "Frank is healthy, he may work."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Smije li djed raditi?",
+       "en": "May Grandfather work?",
+       "also": [
+        "Can Grandfather work?",
+        "May the grandfather work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ne, djed ne smije raditi jer je bolestan.",
+       "en": "No, Grandfather must not work because he is ill.",
+       "also": [
+        "No, Grandfather mustn't work because he's ill.",
+        "No, Grandfather may not work because he is ill.",
+        "No, the grandfather must not work because he is ill.",
+        "No, Grandfather can't work because he's ill.",
+        "No, Grandfather cannot work because he is ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mama, smijem li jesti šljive?",
+       "en": "Mum, may I eat the plums?",
+       "also": [
+        "Mum, can I eat the plums?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ne, šljive ne bi trebao jesti, nezrele su.",
+       "en": "No, you should not eat the plums; they are unripe.",
+       "also": [
+        "No, you shouldn't eat the plums; they're unripe.",
+        "No, you should not eat the plums; they are not ripe."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Jedeš li jabuku ili krušku?",
+       "en": "Are you eating an apple or a pear?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jedem krušku.",
+       "en": "I am eating a pear.",
+       "also": [
+        "I'm eating a pear."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kakvog je okusa kruška?",
+       "en": "How does the pear taste?",
+       "also": [
+        "What does the pear taste like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kruška je vrlo ukusna.",
+       "en": "The pear tastes very good."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Tko mora učiti?",
+       "en": "Who has to study?",
+       "also": [
+        "Who must study?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Učenik mora učiti.",
+       "en": "The pupil has to study.",
+       "also": [
+        "The pupil must study."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hoće li on napredovati?",
+       "en": "Does he want to make progress?",
+       "also": [
+        "Does he want to get ahead?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Da, on hoće napredovati.",
+       "en": "Yes, he wants to make progress.",
+       "also": [
+        "Yes, he wants to get ahead."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Smije li dijete uzeti nož?",
+       "en": "May the child take the knife?",
+       "also": [
+        "Can the child take the knife?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Dijete ne bi trebalo uzeti nož jer je nož oštar.",
+       "en": "The child should not take the knife because the knife is sharp.",
+       "also": [
+        "The child shouldn't take the knife because the knife is sharp."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

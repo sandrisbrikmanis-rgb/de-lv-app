@@ -1,0 +1,864 @@
+{
+ "id": "lesson17",
+ "title": "Lekcija 17",
+ "subtitle": "with, what … with? / who … with?, again",
+ "intro": "Sedamnaesta lekcija: with (s, sa), what … with? / who … with? (čime? s kim?), with me / with you i again (opet).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Čitanje",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "The boy has a spade.",
+       "lv": "Dječak ima lopatu."
+      },
+      {
+       "id": "d.2",
+       "en": "He wants to dig a hole.",
+       "lv": "On hoće iskopati jamu."
+      },
+      {
+       "id": "d.3",
+       "en": "What is he digging the hole with?",
+       "lv": "Čime on kopa jamu?"
+      },
+      {
+       "id": "d.4",
+       "en": "He is digging the hole with the spade.",
+       "lv": "On kopa jamu lopatom."
+      },
+      {
+       "id": "d.5",
+       "en": "The girl has a ball.",
+       "lv": "Djevojčica ima loptu."
+      },
+      {
+       "id": "d.6",
+       "en": "The girl is playing with the ball.",
+       "lv": "Djevojčica se igra loptom."
+      },
+      {
+       "id": "d.7",
+       "en": "She is throwing the ball.",
+       "lv": "Ona baca loptu."
+      },
+      {
+       "id": "d.8",
+       "en": "What is the girl catching the ball with?",
+       "lv": "Čime djevojčica hvata loptu?"
+      },
+      {
+       "id": "d.9",
+       "en": "The girl is catching the ball with her hands again.",
+       "lv": "Djevojčica opet hvata loptu rukama."
+      },
+      {
+       "id": "d.10",
+       "en": "The caretaker has a broom.",
+       "lv": "Podvornik ima metlu."
+      },
+      {
+       "id": "d.11",
+       "en": "What is he sweeping the floor with?",
+       "lv": "Čime on mete pod?"
+      },
+      {
+       "id": "d.12",
+       "en": "He is sweeping the floor with the broom.",
+       "lv": "On mete pod metlom."
+      },
+      {
+       "id": "d.13",
+       "en": "The caretaker has a cloth.",
+       "lv": "Podvornica ima krpu."
+      },
+      {
+       "id": "d.14",
+       "en": "She is dusting with the cloth.",
+       "lv": "Ona briše prašinu krpom."
+      },
+      {
+       "id": "d.15",
+       "en": "Who is helping the caretaker?",
+       "lv": "Tko pomaže podvornici?"
+      },
+      {
+       "id": "d.16",
+       "en": "The sister is helping the caretaker.",
+       "lv": "Sestra pomaže podvornici."
+      },
+      {
+       "id": "d.17",
+       "en": "The caretaker is thanking the sister.",
+       "lv": "Podvornica zahvaljuje sestri."
+      },
+      {
+       "id": "d.18",
+       "en": "Who is the brother speaking to?",
+       "lv": "S kim govori brat?"
+      },
+      {
+       "id": "d.19",
+       "en": "He is speaking to his friend Paul, to his friend Mary, to the girl.",
+       "lv": "On govori s prijateljem Paulom, s prijateljicom Mary, s djevojčicom."
+      },
+      {
+       "id": "d.20",
+       "en": "He is speaking to his friends and to the girls.",
+       "lv": "On govori s prijateljima i prijateljicama i s djevojčicama."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Riječi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the spade",
+       "lv": "lopata",
+       "ipa": "dhe spejd"
+      },
+      {
+       "id": "v.2",
+       "en": "the hole",
+       "lv": "jama",
+       "ipa": "dhe houl"
+      },
+      {
+       "id": "v.3",
+       "en": "dig",
+       "lv": "kopati",
+       "ipa": "dig"
+      },
+      {
+       "id": "v.4",
+       "en": "what … with?",
+       "lv": "čime? (za stvari)",
+       "ipa": "wot … widh"
+      },
+      {
+       "id": "v.5",
+       "en": "the ball",
+       "lv": "lopta",
+       "ipa": "dhe bo:l"
+      },
+      {
+       "id": "v.6",
+       "en": "throw",
+       "lv": "bacati",
+       "ipa": "throu"
+      },
+      {
+       "id": "v.7",
+       "en": "catch",
+       "lv": "hvatati, uhvatiti",
+       "ipa": "käč"
+      },
+      {
+       "id": "v.8",
+       "en": "catch again",
+       "lv": "ponovno uhvatiti",
+       "ipa": "käč eGEN"
+      },
+      {
+       "id": "v.9",
+       "en": "again",
+       "lv": "opet",
+       "ipa": "eGEN"
+      },
+      {
+       "id": "v.10",
+       "en": "the caretaker",
+       "lv": "školski podvornik",
+       "ipa": "dhe KEAtejka"
+      },
+      {
+       "id": "v.11",
+       "en": "the caretaker",
+       "lv": "školska podvornica",
+       "ipa": "dhe KEAtejka"
+      },
+      {
+       "id": "v.12",
+       "en": "the broom",
+       "lv": "metla",
+       "ipa": "dhe bru:m"
+      },
+      {
+       "id": "v.13",
+       "en": "sweep",
+       "lv": "mesti metlom",
+       "ipa": "swi:p"
+      },
+      {
+       "id": "v.14",
+       "en": "the floor",
+       "lv": "pod",
+       "ipa": "dhe flo:"
+      },
+      {
+       "id": "v.15",
+       "en": "the cloth",
+       "lv": "krpa",
+       "ipa": "dhe kloth"
+      },
+      {
+       "id": "v.16",
+       "en": "clean, wipe",
+       "lv": "čistiti, brisati",
+       "ipa": "kli:n, wajp"
+      },
+      {
+       "id": "v.17",
+       "en": "dust",
+       "lv": "brisati prašinu",
+       "ipa": "dast"
+      },
+      {
+       "id": "v.18",
+       "en": "help",
+       "lv": "pomagati",
+       "ipa": "help"
+      },
+      {
+       "id": "v.19",
+       "en": "thank",
+       "lv": "zahvaljivati",
+       "ipa": "thänk"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "prijatelj",
+       "ipa": "dhe frend"
+      },
+      {
+       "id": "v.21",
+       "en": "the friend",
+       "lv": "prijateljica",
+       "ipa": "dhe frend"
+      },
+      {
+       "id": "v.22",
+       "en": "the friends",
+       "lv": "prijatelji, prijateljice",
+       "ipa": "dhe frendz"
+      },
+      {
+       "id": "v.23",
+       "en": "with",
+       "lv": "s, sa",
+       "ipa": "widh"
+      },
+      {
+       "id": "v.24",
+       "en": "who … with?",
+       "lv": "s kim? (za osobe)",
+       "ipa": "hu: … widh"
+      },
+      {
+       "id": "v.29",
+       "en": "speak to",
+       "lv": "govoriti s",
+       "ipa": "spi:k tu"
+      },
+      {
+       "id": "v.25",
+       "en": "the dust",
+       "lv": "prašina",
+       "ipa": "dhe dast"
+      },
+      {
+       "id": "v.26",
+       "en": "the brother",
+       "lv": "brat",
+       "ipa": "dhe BRAdha"
+      },
+      {
+       "id": "v.27",
+       "en": "the sister",
+       "lv": "sestra",
+       "ipa": "dhe SISta"
+      },
+      {
+       "id": "v.28",
+       "en": "with me, with you",
+       "lv": "sa mnom, s tobom",
+       "ipa": "widh mi:, widh ju:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*with* — s, sa",
+     "id": "g-with",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Prijedlog *with* znači „s, sa”. Kad se kaže čime se nešto radi, u hrvatskom je dovoljan instrumental bez prijedloga, a u engleskom taj prijedlog treba uvijek. Imenica se iza njega ne mijenja: *with the spade* — lopatom, *with the hands* — rukama."
+      }
+     ]
+    },
+    {
+     "title": "*who … with?* / *what … with?*",
+     "id": "g-withq",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "U engleskom se pita na dva načina: *who … with?* — s kim?, za osobe, *what … with?* — čime?, za stvari. U pitanju riječ *with* obično stoji na kraju rečenice."
+      },
+      {
+       "id": "g2.2",
+       "en": "Who is the brother playing with?",
+       "lv": "S kim se igra brat?"
+      },
+      {
+       "id": "g2.3",
+       "en": "What is the boy digging the hole with?",
+       "lv": "Čime dječak kopa jamu?"
+      }
+     ]
+    },
+    {
+     "title": "Govoriti s — *speak to*",
+     "id": "g-speak",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Iza *speak* umjesto hrvatskog „s” obično se kaže *to*. Može se čuti i *speak with*, osobito u SAD-u."
+      },
+      {
+       "id": "g3.2",
+       "en": "Who is the brother speaking to?",
+       "lv": "S kim govori brat?"
+      },
+      {
+       "id": "g3.3",
+       "en": "He is speaking to the girl.",
+       "lv": "On govori s djevojčicom."
+      }
+     ]
+    },
+    {
+     "title": "*with* + imenica",
+     "id": "g-withl",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "with the spade",
+       "lv": "lopatom"
+      },
+      {
+       "id": "g4.2",
+       "en": "with the ball",
+       "lv": "loptom"
+      },
+      {
+       "id": "g4.3",
+       "en": "with the broom",
+       "lv": "metlom"
+      },
+      {
+       "id": "g4.4",
+       "en": "with the cloth",
+       "lv": "krpom"
+      },
+      {
+       "id": "g4.5",
+       "en": "with my friend",
+       "lv": "s (mojim) prijateljem, s (mojom) prijateljicom"
+      },
+      {
+       "id": "g4.6",
+       "en": "with my sister",
+       "lv": "sa (mojom) sestrom"
+      },
+      {
+       "id": "g4.7",
+       "en": "with my hands",
+       "lv": "(mojim) rukama"
+      },
+      {
+       "id": "g4.8",
+       "en": "with my friends",
+       "lv": "s (mojim) prijateljima, s (mojim) prijateljicama"
+      },
+      {
+       "id": "g4.9",
+       "en": "with the girls",
+       "lv": "s djevojčicama"
+      },
+      {
+       "id": "g4.10",
+       "lv": "Ispred dijelova tijela i članova obitelji u engleskom se obično kaže čiji su: *my*, *his*, *her*, *our*. U hrvatskom se to ne mora reći: *She is catching the ball with her hands.* — Ona hvata loptu rukama."
+      }
+     ]
+    },
+    {
+     "title": "*with me*, *with you*",
+     "id": "g-withme",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Iza *with* upotrebljavaju se isti oblici kao u 14. lekciji: *me, you, him, her, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "with me",
+       "lv": "sa mnom"
+      },
+      {
+       "id": "g5.3",
+       "en": "with you",
+       "lv": "s tobom, s vama"
+      },
+      {
+       "id": "g5.4",
+       "en": "with him, with her",
+       "lv": "s njim, s njom"
+      },
+      {
+       "id": "g5.5",
+       "en": "with us",
+       "lv": "s nama"
+      },
+      {
+       "id": "g5.6",
+       "en": "with them",
+       "lv": "s njima"
+      },
+      {
+       "id": "g5.7",
+       "en": "Are you playing with me?",
+       "lv": "Igraš li se sa mnom?"
+      },
+      {
+       "id": "g5.8",
+       "en": "Yes, I am playing with you.",
+       "lv": "Da, igram se s tobom."
+      }
+     ]
+    },
+    {
+     "title": "*again* — opet, ponovno",
+     "id": "g-again",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*again* obično stoji na kraju rečenice. Riječi *catch* iza *he* i *she* dodaje se -es: *catches* (KÄčiz)."
+      },
+      {
+       "id": "g6.1",
+       "en": "I catch the ball again",
+       "lv": "ja opet hvatam loptu"
+      },
+      {
+       "id": "g6.2",
+       "en": "you catch the ball again",
+       "lv": "ti opet hvataš loptu"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she catches the ball again",
+       "lv": "on / ona opet hvata loptu"
+      },
+      {
+       "id": "g6.4",
+       "en": "we catch the ball again",
+       "lv": "mi opet hvatamo loptu"
+      },
+      {
+       "id": "g6.5",
+       "en": "you catch the ball again",
+       "lv": "vi opet hvatate loptu"
+      },
+      {
+       "id": "g6.6",
+       "en": "they catch the ball again",
+       "lv": "oni / one opet hvataju loptu"
+      }
+     ]
+    },
+    {
+     "title": "Glagoli s -s i -ing",
+     "id": "g-formas",
+     "items": [
+      {
+       "id": "g7.1",
+       "en": "I throw, you throw, he throws",
+       "lv": "ja bacam, ti bacaš, on baca"
+      },
+      {
+       "id": "g7.2",
+       "en": "I sweep, you sweep, he sweeps",
+       "lv": "ja metem, ti meteš, on mete"
+      },
+      {
+       "id": "g7.3",
+       "en": "dig → he is digging",
+       "lv": "kopati → on (sada) kopa; g se piše dvaput"
+      },
+      {
+       "id": "g7.4",
+       "en": "wipe → she is wiping",
+       "lv": "brisati → ona (sada) briše; e nestaje"
+      }
+     ]
+    },
+    {
+     "title": "*sweep* / *wipe* / *dust*",
+     "id": "g-sweep",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Sva tri glagola znače mesti ili brisati, ali se upotrebljavaju različito."
+      },
+      {
+       "id": "g8.2",
+       "en": "sweep",
+       "lv": "mesti metlom"
+      },
+      {
+       "id": "g8.3",
+       "en": "We are sweeping with the broom.",
+       "lv": "Metemo metlom."
+      },
+      {
+       "id": "g8.4",
+       "en": "wipe; dust",
+       "lv": "brisati krpom; brisati prašinu"
+      },
+      {
+       "id": "g8.5",
+       "en": "We are dusting.",
+       "lv": "Brišemo prašinu."
+      },
+      {
+       "id": "g8.6",
+       "en": "We are wiping the board.",
+       "lv": "Brišemo ploču."
+      }
+     ]
+    },
+    {
+     "title": "Zahvaljivati i pomagati",
+     "id": "g-help",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Iza *help* i *thank* osoba se imenuje odmah, bez *to*: *help the brother* — pomoći bratu, *thank the sister* — zahvaliti sestri."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovor",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Slova th mogu zvučati na dva načina. S glasom: *with* (widh), *brother* (BRAdha). Bez glasa: *throw* (throu), *thank* (thänk)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Na početku riječi wh se obično izgovara kao w: *what* (wot), ali *who* se izgovara (hu:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "U riječi *catch* slova tch zvuče kao č: *catch* (käč)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Slova ee obično zvuče kao dugo i:, na primjer *sweep* (swi:p)."
+      },
+      {
+       "id": "i.5",
+       "lv": "U riječi *friend* slovo i se ne izgovara: *friend* (frend)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Vježba",
+   "intro": "Odgovori u jednini, a zatim u množini.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Who does the farmer see? (the hunter, the miller, the carpenter) → The farmer sees the hunter, the miller, the carpenter. → The farmer sees the hunters, the millers, the carpenters.",
+       "lv": "pitanje → jednina → množina"
+      },
+      {
+       "id": "u.2",
+       "en": "What does the farmer see? (the broom, the spade, the garden) → The farmer sees the broom, the spade, the garden. → The farmer sees the brooms, the spades, the gardens.",
+       "lv": "pitanje → jednina → množina"
+      },
+      {
+       "id": "u.3",
+       "en": "Who is the farmer speaking to? (the cousin, the friend, the girl) → The farmer is speaking to the cousin, to the friend, to the girl. → The farmer is speaking to the cousins, to the friends, to the girls.",
+       "lv": "pitanje → jednina → množina"
+      },
+      {
+       "id": "u.4",
+       "en": "What is the farmer working with? (the spade, this axe, that saw) → The farmer is working with the spade, with this axe, with that saw. → The farmer is working with the spades, with these axes, with those saws.",
+       "lv": "pitanje → jednina → množina"
+      },
+      {
+       "id": "u.5",
+       "en": "Who is the farmer helping? (this carpenter, that woman, the young woman) → The farmer is helping this carpenter, that woman, the young woman. → The farmer is helping these carpenters, those women, the young women.",
+       "lv": "pitanje → jednina → množina"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Reci na engleskom. Na kartici se zatim vidi odgovor.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Što je šire, vrata ili prozor?",
+       "en": "Which is wider, the door or the window?",
+       "also": [
+        "What is wider, the door or the window?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Vrata su šira od prozora.",
+       "en": "The door is wider than the window."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Što briše djevojčica?",
+       "en": "What is the girl wiping?",
+       "also": [
+        "What's the girl wiping?",
+        "What is the girl cleaning?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Djevojčica briše ploču.",
+       "en": "The girl is wiping the board.",
+       "also": [
+        "The girl is cleaning the board."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Čime djevojčica briše prašinu?",
+       "en": "What is the girl dusting with?",
+       "also": [
+        "What's the girl dusting with?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "S kim govori djevojčica?",
+       "en": "Who is the girl speaking to?",
+       "also": [
+        "Who's the girl speaking to?",
+        "Who is the girl talking to?",
+        "Who is the girl speaking with?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ona govori s vrtlarom.",
+       "en": "She is speaking to the gardener.",
+       "also": [
+        "She's speaking to the gardener.",
+        "She is talking to the gardener.",
+        "She is speaking with the gardener."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Govori li ona s prijateljem?",
+       "en": "Is she speaking to her friend?",
+       "also": [
+        "Is she speaking to a friend?",
+        "Is she talking to her friend?",
+        "Is she speaking with her friend?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ne, ona govori s prijateljima.",
+       "en": "No, she is speaking to her friends.",
+       "also": [
+        "No, she's speaking to her friends.",
+        "No, she is talking to her friends.",
+        "No, she is speaking with her friends."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kome pomaže dječak?",
+       "en": "Who is the boy helping?",
+       "also": [
+        "Who's the boy helping?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "On pomaže vrtlaru.",
+       "en": "He is helping the gardener.",
+       "also": [
+        "He's helping the gardener."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Čime on reže papir na pola?",
+       "en": "What is he cutting the paper in half with?",
+       "also": [
+        "What's he cutting the paper in half with?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "On reže papir na pola škarama.",
+       "en": "He is cutting the paper in half with the scissors.",
+       "also": [
+        "He's cutting the paper in half with the scissors.",
+        "He is cutting the paper in half with scissors."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Čime crta brat?",
+       "en": "What is the brother drawing with?",
+       "also": [
+        "What's the brother drawing with?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "On crta olovkom i kredom.",
+       "en": "He is drawing with a pencil and chalk.",
+       "also": [
+        "He's drawing with a pencil and chalk.",
+        "He is drawing with the pencil and the chalk."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Čime držiš lopatu?",
+       "en": "What are you holding the spade with?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Držim lopatu rukom.",
+       "en": "I am holding the spade with my hand.",
+       "also": [
+        "I'm holding the spade with my hand."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Čime radimo?",
+       "en": "What do we work with?",
+       "also": [
+        "What are we working with?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Radimo rukama.",
+       "en": "We work with our hands.",
+       "also": [
+        "We are working with our hands."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Čime vidimo?",
+       "en": "What do we see with?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Vidimo očima.",
+       "en": "We see with our eyes."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Čime čujemo?",
+       "en": "What do we hear with?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Čujemo ušima.",
+       "en": "We hear with our ears."
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "S kim ide brat?",
+       "en": "Who is the brother going with?",
+       "also": [
+        "Who's the brother going with?"
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Brat ide s ocem, s majkom, s učiteljem, s ujakom, s tetom i s bratićem.",
+       "en": "The brother is going with his father, his mother, his teacher, his uncle, his aunt and his cousin.",
+       "also": [
+        "The brother is going with the father, the mother, the teacher, the uncle, the aunt and the cousin."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

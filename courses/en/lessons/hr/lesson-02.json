@@ -1,0 +1,545 @@
+{
+ "id": "lesson2",
+ "title": "Lekcija 2",
+ "subtitle": "Dijalozi, riječi, izgovor, gramatika i prevođenje",
+ "intro": "Druga lekcija: dijalozi, riječi, izgovor, gramatika i prevođenje. Ovdje se ponavljaju i riječi iz 1. lekcije.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dijalozi / rečenice",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Igraš li se? Ne, ne igram se, radim."
+      },
+      {
+       "id": "d.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Paul ne pita, on radi."
+      },
+      {
+       "id": "d.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Radiš li? Ne, ne radim, pjevam."
+      },
+      {
+       "id": "d.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Što radi Paul? On se igra."
+      },
+      {
+       "id": "d.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Što radi Mary? Ona pjeva."
+      },
+      {
+       "id": "d.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Paul se igra, ali Mary pjeva."
+      },
+      {
+       "id": "d.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Pjevate li? Ne, ne pjevamo, radimo."
+      },
+      {
+       "id": "d.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Što rade Paul i Mary? Oni pitaju. Oni ne odgovaraju."
+      },
+      {
+       "id": "d.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Tko radi? Mi radimo. Računamo i crtamo."
+      },
+      {
+       "id": "d.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Oni dolaze, pitaju, odgovaraju, rade, igraju se, pjevaju i idu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Riječi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "play",
+       "lv": "igrati se; igrati",
+       "ipa": "plej"
+      },
+      {
+       "id": "v.2",
+       "en": "no",
+       "lv": "ne",
+       "ipa": "nou"
+      },
+      {
+       "id": "v.3",
+       "en": "not",
+       "lv": "ne",
+       "ipa": "not"
+      },
+      {
+       "id": "v.4",
+       "en": "work",
+       "lv": "raditi",
+       "ipa": "we:k"
+      },
+      {
+       "id": "v.5",
+       "en": "ask",
+       "lv": "pitati",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "v.6",
+       "en": "what is he / she doing?",
+       "lv": "što on / ona radi?",
+       "ipa": "wot iz hi: / ši: DU:ing"
+      },
+      {
+       "id": "v.7",
+       "en": "what are they doing?",
+       "lv": "što oni / one rade?",
+       "ipa": "wot a: dhej DU:ing"
+      },
+      {
+       "id": "v.8",
+       "en": "but",
+       "lv": "ali",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.9",
+       "en": "answer",
+       "lv": "odgovarati",
+       "ipa": "A:Nsa"
+      },
+      {
+       "id": "v.10",
+       "en": "do sums",
+       "lv": "računati",
+       "ipa": "du: samz"
+      },
+      {
+       "id": "v.11",
+       "en": "draw",
+       "lv": "crtati",
+       "ipa": "dro:"
+      },
+      {
+       "id": "v.12",
+       "en": "Mary",
+       "lv": "Mary",
+       "ipa": "MEAri"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovor",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Slovo r na kraju riječi i ispred suglasnika u britanskom se izgovoru ne čuje: *work* (we:k), *answer* (A:Nsa)."
+      },
+      {
+       "id": "i.2",
+       "lv": "U riječi *answer* ne izgovara se ni slovo w. Slova wh u riječi *what* izgovaraju se kao w: (wot)."
+      },
+      {
+       "id": "i.3",
+       "lv": "U riječi *no* slovo o zvuči kao ou: (nou). U riječi *not* ono je kratko o: (not)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Znak dh u zagradama zvučni je glas koji se izgovara vrhom jezika uz gornje zube, a ne kao d + h: *they* (dhej)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Nastavci -s i -ing",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Iza *he* i *she* u običnom prezentu stoji nastavak -s: *plays*, *works*, *asks*, *answers*, *draws*. Za ono što se događa sada kaže se *am*, *is* ili *are* + -ing: *playing*, *working*, *asking*, *answering*, *drawing*, *doing*."
+      }
+     ]
+    },
+    {
+     "title": "*answer* — odgovarati",
+     "id": "g-resp",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I answer",
+       "lv": "ja odgovaram"
+      },
+      {
+       "id": "g2.2",
+       "en": "you answer",
+       "lv": "ti odgovaraš"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she answers",
+       "lv": "on / ona odgovara"
+      },
+      {
+       "id": "g2.4",
+       "en": "we answer",
+       "lv": "mi odgovaramo"
+      },
+      {
+       "id": "g2.5",
+       "en": "you answer",
+       "lv": "vi odgovarate"
+      },
+      {
+       "id": "g2.6",
+       "en": "they answer",
+       "lv": "oni / one odgovaraju"
+      }
+     ]
+    },
+    {
+     "title": "*work* — raditi",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I work",
+       "lv": "ja radim"
+      },
+      {
+       "id": "g3.2",
+       "en": "you work",
+       "lv": "ti radiš"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she works",
+       "lv": "on / ona radi"
+      },
+      {
+       "id": "g3.4",
+       "en": "we work",
+       "lv": "mi radimo"
+      },
+      {
+       "id": "g3.5",
+       "en": "you work",
+       "lv": "vi radite"
+      },
+      {
+       "id": "g3.6",
+       "en": "they work",
+       "lv": "oni / one rade"
+      }
+     ]
+    },
+    {
+     "title": "*do* — raditi (nešto)",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Iza *he* i *she* piše se -es: *does*. Mijenja se i izgovor: *do* (du:), ali *does* (daz)."
+      },
+      {
+       "id": "g4.1",
+       "en": "I do",
+       "lv": "ja radim (nešto)"
+      },
+      {
+       "id": "g4.2",
+       "en": "you do",
+       "lv": "ti radiš (nešto)"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she does",
+       "lv": "on / ona radi (nešto)"
+      },
+      {
+       "id": "g4.4",
+       "en": "we do",
+       "lv": "mi radimo (nešto)"
+      },
+      {
+       "id": "g4.5",
+       "en": "you do",
+       "lv": "vi radite (nešto)"
+      },
+      {
+       "id": "g4.6",
+       "en": "they do",
+       "lv": "oni / one rade (nešto)"
+      }
+     ]
+    },
+    {
+     "title": "*play* — igrati se",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Ono što se događa sada izriče se s -ing: *I am playing.* Ono što se događa često ili obično izriče se oblicima iz ove tablice: *I play.*"
+      },
+      {
+       "id": "g5.1",
+       "en": "I play",
+       "lv": "ja se igram"
+      },
+      {
+       "id": "g5.2",
+       "en": "you play",
+       "lv": "ti se igraš"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she plays",
+       "lv": "on / ona se igra"
+      },
+      {
+       "id": "g5.4",
+       "en": "we play",
+       "lv": "mi se igramo"
+      },
+      {
+       "id": "g5.5",
+       "en": "you play",
+       "lv": "vi se igrate"
+      },
+      {
+       "id": "g5.6",
+       "en": "they play",
+       "lv": "oni / one se igraju"
+      }
+     ]
+    },
+    {
+     "title": "2. Upitna riječ",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Upitna riječ, na primjer *what* — što? ili *who* — tko?, stoji na početku rečenice. Iza *what* dolazi *am*, *is* ili *are*, zatim osoba i na kraju riječ s -ing."
+      },
+      {
+       "id": "g6.2",
+       "en": "What are you doing?",
+       "lv": "Što radiš?"
+      },
+      {
+       "id": "g6.3",
+       "en": "What is he doing?",
+       "lv": "Što on radi?"
+      },
+      {
+       "id": "g6.4",
+       "en": "What is she doing?",
+       "lv": "Što ona radi?"
+      },
+      {
+       "id": "g6.5",
+       "en": "What are they doing?",
+       "lv": "Što oni / one rade?"
+      }
+     ]
+    },
+    {
+     "title": "3. Negacija s *not*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Ako u rečenici stoji *am*, *is* ili *are*, riječ *not* dolazi odmah iza njih."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is not coming.",
+       "lv": "On ne dolazi."
+      },
+      {
+       "id": "g7.3",
+       "en": "They are not singing.",
+       "lv": "Oni ne pjevaju."
+      },
+      {
+       "id": "g7.4",
+       "lv": "U razgovoru se kaže kratko: *I'm not*, *he isn't*, *they aren't*."
+      },
+      {
+       "id": "g7.5",
+       "lv": "U običnom prezentu kaže se *do not* (kratko *don't*), a iza *he* i *she* — *does not* (kratko *doesn't*). Glagol je tada bez -s."
+      },
+      {
+       "id": "g7.6",
+       "en": "I do not play.",
+       "lv": "Ne igram se (inače se ne igram)."
+      },
+      {
+       "id": "g7.7",
+       "en": "He does not play.",
+       "lv": "On se ne igra (inače se ne igra)."
+      },
+      {
+       "id": "g7.8",
+       "lv": "*no* je „ne” kao cijeli odgovor, a *not* je „ne” uz glagol. U odgovoru često stoje oba."
+      },
+      {
+       "id": "g7.9",
+       "en": "No, I am not playing.",
+       "lv": "Ne, ne igram se."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Reci na engleskom što se događa upravo sada. Na kartici se zatim vidi odgovor.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Tko pita?",
+       "en": "Who is asking?",
+       "also": [
+        "Who's asking?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Paul pita.",
+       "en": "Paul is asking."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Oni pitaju.",
+       "en": "They are asking.",
+       "also": [
+        "They're asking."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Odgovara li Paul?",
+       "en": "Is Paul answering?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ne, on ne odgovara, on pita.",
+       "en": "No, he is not answering; he is asking.",
+       "also": [
+        "No, he isn't answering; he's asking.",
+        "No, he's not answering; he's asking."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Pjevaju li Paul i Mary?",
+       "en": "Are Paul and Mary singing?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ne, oni ne pjevaju, oni računaju.",
+       "en": "No, they are not singing; they are doing sums.",
+       "also": [
+        "No, they aren't singing; they're doing sums.",
+        "No, they're not singing; they're doing sums."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Što radiš?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Stojim i pjevam.",
+       "en": "I am standing and singing.",
+       "also": [
+        "I'm standing and singing."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Crtate li?",
+       "en": "Are you drawing?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Da, crtamo, ali Mary se igra.",
+       "en": "Yes, we are drawing, but Mary is playing.",
+       "also": [
+        "Yes, we're drawing, but Mary is playing."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Što radite?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Dolazimo i odgovaramo.",
+       "en": "We are coming and answering.",
+       "also": [
+        "We're coming and answering."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Tko ide?",
+       "en": "Who is going?",
+       "also": [
+        "Who's going?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Mi idemo.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
