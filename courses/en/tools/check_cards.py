@@ -32,6 +32,10 @@ for b in sys.argv[1:]:
             for t,a in zip(c[k],c['sectionAccents'][k]):
                 for z in sorted(a.get('blue',[]),key=len,reverse=True):ent.append(z);t=t.replace(z,' ')
                 lvt.append(t)
+        A=c['sectionAccents'];pr=[(t,a) for k in('explanation','tip','important') for t,a in zip(c[k],A[k])]+[(e[l],a[l]) for e,a in zip(c['examples'],A['examples']) for l in('en','lv')]
+        for t,a in pr:
+            for z in sum(a.values(),[]):
+                if not re.search(r'(?<!\w)'+re.escape(z)+r'(?!\w)',t):print('E izcēlums vārda daļai (lietotnē nekrāsosies)',n,z);E+=1
         for m in c['translation'].split(' • '):
             if not m[:1].isupper():print('W virsraksts ar mazo burtu',n,m)
         for t in ent:
