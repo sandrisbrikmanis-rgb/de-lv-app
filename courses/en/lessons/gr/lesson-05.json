@@ -1,0 +1,573 @@
+{
+ "id": "lesson5",
+ "title": "Μάθημα 5",
+ "subtitle": "Who?, him και her, sit και μία λέξη για τα δύο γένη",
+ "intro": "Πέμπτο μάθημα: η ερώτηση who?, οι λέξεις him και her, το ρήμα κάθομαι και μία λέξη για τον δάσκαλο και τη δασκάλα.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Διάλογοι / προτάσεις",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is sitting and asking? The teacher is sitting and asking.",
+       "lv": "Ποιος κάθεται και ρωτάει; Ο δάσκαλος κάθεται και ρωτάει."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is standing and answering? The pupil is standing and answering.",
+       "lv": "Ποιος στέκεται και απαντάει; Ο μαθητής στέκεται και απαντάει."
+      },
+      {
+       "id": "d.3",
+       "en": "How is the pupil answering? The pupil is answering well.",
+       "lv": "Πώς απαντάει ο μαθητής; Ο μαθητής απαντάει καλά."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the teacher praising? The teacher is praising the pupil.",
+       "lv": "Ποιον επαινεί ο δάσκαλος; Ο δάσκαλος επαινεί τον μαθητή."
+      },
+      {
+       "id": "d.5",
+       "en": "What is the pupil like? The pupil is small.",
+       "lv": "Πώς είναι ο μαθητής; Ο μαθητής είναι μικρός."
+      },
+      {
+       "id": "d.6",
+       "en": "Is the pupil small or big? He is small.",
+       "lv": "Ο μαθητής είναι μικρός ή μεγάλος; Είναι μικρός."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the teacher asking? She is asking the pupil.",
+       "lv": "Ποιον ρωτάει η δασκάλα; Ρωτάει τη μαθήτρια."
+      },
+      {
+       "id": "d.8",
+       "en": "How is the pupil answering? She is answering badly.",
+       "lv": "Πώς απαντάει η μαθήτρια; Απαντάει άσχημα."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the teacher doing? She is scolding the pupil.",
+       "lv": "Τι κάνει η δασκάλα; Μαλώνει τη μαθήτρια."
+      },
+      {
+       "id": "d.10",
+       "en": "The pupil is not small; she is big.",
+       "lv": "Η μαθήτρια δεν είναι μικρή, είναι μεγάλη."
+      },
+      {
+       "id": "d.11",
+       "en": "A child is playing. The child is good.",
+       "lv": "Ένα παιδί παίζει. Το παιδί είναι φρόνιμο."
+      },
+      {
+       "id": "d.12",
+       "en": "The mother loves the child. The father praises the child.",
+       "lv": "Η μητέρα αγαπάει το παιδί. Ο πατέρας επαινεί το παιδί."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sit",
+       "lv": "κάθομαι",
+       "ipa": "σιτ"
+      },
+      {
+       "id": "v.2",
+       "en": "ask",
+       "lv": "ρωτώ",
+       "ipa": "α:σκ"
+      },
+      {
+       "id": "v.3",
+       "en": "the teacher",
+       "lv": "ο δάσκαλος, η δασκάλα",
+       "ipa": "δε ΤΙ:τσhα"
+      },
+      {
+       "id": "v.4",
+       "en": "well",
+       "lv": "καλά",
+       "ipa": "ουελ"
+      },
+      {
+       "id": "v.5",
+       "en": "who?",
+       "lv": "ποιος; ποιον; σε ποιον; (για πρόσωπα)",
+       "ipa": "χου:"
+      },
+      {
+       "id": "v.6",
+       "en": "praise",
+       "lv": "επαινώ",
+       "ipa": "πρεϊζ"
+      },
+      {
+       "id": "v.7",
+       "en": "the pupil",
+       "lv": "ο μαθητής, η μαθήτρια",
+       "ipa": "δε ΠΓΙΟΥ:πλ"
+      },
+      {
+       "id": "v.8",
+       "en": "small",
+       "lv": "μικρός",
+       "ipa": "σμο:λ"
+      },
+      {
+       "id": "v.9",
+       "en": "big",
+       "lv": "μεγάλος",
+       "ipa": "μπιγκ"
+      },
+      {
+       "id": "v.10",
+       "en": "him",
+       "lv": "αυτόν, τον· σε αυτόν, του (για άντρα ή αγόρι)",
+       "ipa": "χιμ"
+      },
+      {
+       "id": "v.11",
+       "en": "her",
+       "lv": "αυτήν, την· σε αυτήν, της (για γυναίκα ή κορίτσι)",
+       "ipa": "χε:"
+      },
+      {
+       "id": "v.12",
+       "en": "badly",
+       "lv": "άσχημα",
+       "ipa": "ΜΠÆΝΤλι"
+      },
+      {
+       "id": "v.13",
+       "en": "scold",
+       "lv": "μαλώνω",
+       "ipa": "σκοουλντ"
+      },
+      {
+       "id": "v.14",
+       "en": "or",
+       "lv": "ή",
+       "ipa": "ο:"
+      },
+      {
+       "id": "v.15",
+       "en": "the child",
+       "lv": "το παιδί",
+       "ipa": "δε τσhαϊλντ"
+      },
+      {
+       "id": "v.16",
+       "en": "good",
+       "lv": "καλός· φρόνιμος",
+       "ipa": "γκουντ"
+      },
+      {
+       "id": "v.17",
+       "en": "the mother",
+       "lv": "η μητέρα",
+       "ipa": "δε ΜΑδα"
+      },
+      {
+       "id": "v.18",
+       "en": "love",
+       "lv": "αγαπώ",
+       "ipa": "λαβ"
+      },
+      {
+       "id": "v.19",
+       "en": "the father",
+       "lv": "ο πατέρας",
+       "ipa": "δε ΦΑ:δα"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Προφορά",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Στα δισύλλαβα ουσιαστικά τονίζεται συνήθως η πρώτη συλλαβή: *teacher* (ΤΙ:τσhα), *pupil* (ΠΓΙΟΥ:πλ), *mother* (ΜΑδα)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Τα γράμματα ch προφέρονται συνήθως σαν παχύ τσ, που στην παρένθεση το γράφουμε τσh: *teacher* (ΤΙ:τσhα), *child* (τσhαϊλντ)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Στις λέξεις *mother* και *father* τα γράμματα th προφέρονται όπως το ελληνικό δ: (ΜΑδα), (ΦΑ:δα). Το τελικό -er στη βρετανική προφορά είναι ένα βραχύ, άτονο φωνήεν χωρίς r."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "1. Ποιος; Ποιον; Σε ποιον;",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Στα ελληνικά με το «ποιος;» ή «τι;» ρωτάμε για το υποκείμενο, και με το «ποιον;», «σε ποιον;» ή «τι;» για το αντικείμενο."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Στα αγγλικά σε όλες αυτές τις περιπτώσεις ρωτάμε για ανθρώπους με *who?* και για πράγματα με *what?*. Στον επίσημο γραπτό λόγο αντί για «ποιον;» και «σε ποιον;» μπορεί να υπάρχει και *whom?*."
+      },
+      {
+       "id": "g1.3",
+       "en": "Who is asking? — The teacher.",
+       "lv": "Ποιος ρωτάει; — Ο δάσκαλος."
+      },
+      {
+       "id": "g1.4",
+       "en": "Who is the teacher praising? — The pupil.",
+       "lv": "Ποιον επαινεί ο δάσκαλος; — Τον μαθητή."
+      },
+      {
+       "id": "g1.5",
+       "en": "What is the teacher taking? — A book.",
+       "lv": "Τι παίρνει ο δάσκαλος; — Ένα βιβλίο."
+      },
+      {
+       "id": "g1.6",
+       "lv": "Τη διαφορά τη δείχνει η σειρά των λέξεων. Αν το *who* σημαίνει «ποιος;», αμέσως μετά έρχεται το ρήμα. Αν το *who* σημαίνει «ποιον;» ή «σε ποιον;», χρειάζεται *is*, *are*, *do* ή *does* και μετά το πρόσωπο."
+      },
+      {
+       "id": "g1.7",
+       "en": "Who loves the child? — The mother.",
+       "lv": "Ποιος αγαπάει το παιδί; — Η μητέρα."
+      },
+      {
+       "id": "g1.8",
+       "en": "Who does the mother love? — The child.",
+       "lv": "Ποιον αγαπάει η μητέρα; — Το παιδί."
+      }
+     ]
+    },
+    {
+     "title": "2. *him*, *her*, *it*",
+     "id": "g-him",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Το ουσιαστικό μετά το ρήμα δεν αλλάζει, αλλά οι λέξεις *he* και *she* αλλάζουν: *he* → *him*, *she* → *her*. Για πράγμα λέμε και εδώ *it*."
+      },
+      {
+       "id": "g2.2",
+       "en": "The father praises him.",
+       "lv": "Ο πατέρας τον επαινεί. (το αγόρι)"
+      },
+      {
+       "id": "g2.3",
+       "en": "The mother loves her.",
+       "lv": "Η μητέρα την αγαπάει. (το κορίτσι)"
+      },
+      {
+       "id": "g2.4",
+       "en": "The father takes it.",
+       "lv": "Ο πατέρας το παίρνει. (το βιβλίο)"
+      }
+     ]
+    },
+    {
+     "title": "3. *sit* — κάθομαι",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I sit",
+       "lv": "εγώ κάθομαι"
+      },
+      {
+       "id": "g3.2",
+       "en": "you sit",
+       "lv": "εσύ κάθεσαι"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she sits",
+       "lv": "αυτός / αυτή κάθεται"
+      },
+      {
+       "id": "g3.4",
+       "en": "we sit",
+       "lv": "εμείς καθόμαστε"
+      },
+      {
+       "id": "g3.5",
+       "en": "you sit",
+       "lv": "εσείς κάθεστε"
+      },
+      {
+       "id": "g3.6",
+       "en": "they sit",
+       "lv": "αυτοί / αυτές κάθονται"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Αν κάποιος κάθεται ακριβώς τώρα, λέμε: *I am sitting*, *she is sitting*. Πριν από το -ing γράφουμε δύο t."
+      }
+     ]
+    },
+    {
+     "title": "4. *ask* — ρωτώ",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Στα ελληνικά λέμε «ρωτάω κάποιον». Έτσι και στα αγγλικά το πρόσωπο μπαίνει αμέσως μετά το *ask*, χωρίς *to*."
+      },
+      {
+       "id": "g4.2",
+       "en": "Who is the teacher asking?",
+       "lv": "Ποιον ρωτάει ο δάσκαλος;"
+      },
+      {
+       "id": "g4.3",
+       "en": "The teacher is asking the pupil.",
+       "lv": "Ο δάσκαλος ρωτάει τον μαθητή."
+      }
+     ]
+    },
+    {
+     "title": "5. Μία λέξη για τα δύο γένη",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Πολλές λέξεις για ανθρώπους έχουν έναν τύπο για άντρες και γυναίκες. Για ποιον μιλάμε το καταλαβαίνουμε από το *he* ή το *she*."
+      },
+      {
+       "id": "g5.2",
+       "en": "the teacher",
+       "lv": "ο δάσκαλος, η δασκάλα"
+      },
+      {
+       "id": "g5.3",
+       "en": "the pupil",
+       "lv": "ο μαθητής, η μαθήτρια"
+      },
+      {
+       "id": "g5.4",
+       "en": "the boy, the girl",
+       "lv": "το αγόρι, το κορίτσι — εδώ οι λέξεις είναι διαφορετικές"
+      }
+     ]
+    },
+    {
+     "title": "6. *well* και *good*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Τα *well* και *badly* απαντούν στην ερώτηση πώς; (με ποιον τρόπο): *She answers well.* — Αυτή απαντάει καλά. Τα *good* και *bad* λένε πώς είναι κάποιος ή κάτι: *a good pupil* — ένας καλός μαθητής."
+      },
+      {
+       "id": "g6.2",
+       "lv": "Για παιδιά το *good* σημαίνει και «φρόνιμος». Μπορούμε να πούμε και *well-behaved* — φρόνιμος, με καλούς τρόπους."
+      }
+     ]
+    },
+    {
+     "title": "7. Σειρά των λέξεων",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Στην καταφατική πρόταση συνήθως: υποκείμενο — ρήμα — τα υπόλοιπα. Η λέξη *then* μπορεί να μπει στην αρχή της πρότασης ή πριν από το ρήμα."
+      },
+      {
+       "id": "g7.2",
+       "en": "Then the girl goes out and works.",
+       "lv": "Μετά το κορίτσι βγαίνει έξω και δουλεύει."
+      },
+      {
+       "id": "g7.3",
+       "en": "The girl then goes out and works.",
+       "lv": "Το κορίτσι βγαίνει μετά έξω και δουλεύει."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες το στα αγγλικά. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ποιον αγαπάει ο πατέρας; (πρόσωπο)",
+       "en": "Who does the father love?",
+       "also": [
+        "Whom does the father love?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ποιον επαινεί η δασκάλα; (πρόσωπο)",
+       "en": "Who is the teacher praising?",
+       "also": [
+        "Whom is the teacher praising?",
+        "Who's the teacher praising?",
+        "Who does the teacher praise?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Τι παίρνεις;",
+       "en": "What are you taking?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ποιον ρωτάς;",
+       "en": "Who are you asking?",
+       "also": [
+        "Whom are you asking?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ποιον μαλώνει ο δάσκαλος; (πρόσωπο)",
+       "en": "Who is the teacher scolding?",
+       "also": [
+        "Whom is the teacher scolding?",
+        "Who's the teacher scolding?",
+        "Who does the teacher scold?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ο δάσκαλος ρωτάει τον μαθητή.",
+       "en": "The teacher is asking the pupil.",
+       "also": [
+        "The teacher asks the pupil."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Πώς απαντάει ο μαθητής;",
+       "en": "How is the pupil answering?",
+       "also": [
+        "How does the pupil answer?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ο μαθητής απαντάει άσχημα.",
+       "en": "The pupil is answering badly.",
+       "also": [
+        "The pupil answers badly."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Απαντάει άσχημα η μαθήτρια;",
+       "en": "Is the pupil answering badly?",
+       "also": [
+        "Does the pupil answer badly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Όχι, η μαθήτρια δεν απαντάει άσχημα, απαντάει καλά.",
+       "en": "No, the pupil is not answering badly; she is answering well.",
+       "also": [
+        "No, the pupil isn't answering badly; she's answering well."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Το κορίτσι παίρνει το στιλό, το μολύβι και το μαχαίρι.",
+       "en": "The girl is taking the pen, the pencil and the knife.",
+       "also": [
+        "The girl is taking a pen, a pencil and a knife.",
+        "The girl takes the pen, the pencil and the knife."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Αφήνει κάτω το μαχαίρι και το στιλό.",
+       "en": "She is putting down the knife and the pen.",
+       "also": [
+        "She's putting down the knife and the pen.",
+        "She is putting the knife and the pen down.",
+        "She puts down the knife and the pen."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Το κορίτσι βγαίνει έξω και δουλεύει.",
+       "en": "The girl goes out and works.",
+       "also": [
+        "The girl is going out and working.",
+        "The girl goes outside and works."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Πώς είναι το παιδί;",
+       "en": "What is the child like?",
+       "also": [
+        "What's the child like?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Το παιδί είναι φρόνιμο.",
+       "en": "The child is good.",
+       "also": [
+        "The child is well-behaved."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Ο πατέρας και η μητέρα αγαπούν το παιδί.",
+       "en": "The father and the mother love the child.",
+       "also": [
+        "The father and mother love the child."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,860 @@
+{
+ "id": "lesson8",
+ "title": "Μάθημα 8",
+ "subtitle": "stand up και sit down, οι καταλήξεις -s, -es, -ies και τα say, tell, speak",
+ "intro": "Όγδοο μάθημα: ρήματα χωρίς «τον εαυτό μου» (stand up, sit down), οι καταλήξεις -s, -es και -ies, προστακτική και επαγγέλματα.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Διάλογοι / προτάσεις",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "The teacher comes in. All the pupils stand up and greet the teacher. They say, “Good morning, sir!”",
+       "lv": "Ο δάσκαλος μπαίνει μέσα. Όλοι οι μαθητές σηκώνονται και χαιρετούν τον δάσκαλο. Λένε: «Καλημέρα, κύριε!»"
+      },
+      {
+       "id": "d.2",
+       "en": "The teacher greets the pupils and says, “Children, sit down!”",
+       "lv": "Ο δάσκαλος χαιρετάει τους μαθητές και λέει: «Παιδιά, καθίστε!»"
+      },
+      {
+       "id": "d.3",
+       "en": "The pupils sit down and take the books and the exercise books.",
+       "lv": "Οι μαθητές κάθονται και παίρνουν τα βιβλία και τα τετράδια."
+      },
+      {
+       "id": "d.4",
+       "en": "The teacher asks the pupils questions, but Paul speaks very quietly.",
+       "lv": "Ο δάσκαλος κάνει ερωτήσεις στους μαθητές, αλλά ο Πολ μιλάει πολύ σιγά."
+      },
+      {
+       "id": "d.5",
+       "en": "The teacher says, “Paul, don't speak quietly, speak loudly!”",
+       "lv": "Ο δάσκαλος λέει: «Πολ, μη μιλάς σιγά, μίλα δυνατά!»"
+      },
+      {
+       "id": "d.6",
+       "en": "Now Paul is speaking loudly; all the pupils are speaking loudly.",
+       "lv": "Τώρα ο Πολ μιλάει δυνατά, όλοι οι μαθητές μιλούν δυνατά."
+      },
+      {
+       "id": "d.7",
+       "en": "The teacher says, “Jack, take the book and read!”",
+       "lv": "Ο δάσκαλος λέει: «Τζακ, πάρε το βιβλίο και διάβασε!»"
+      },
+      {
+       "id": "d.8",
+       "en": "Jack does not read well; he reads badly.",
+       "lv": "Ο Τζακ δεν διαβάζει καλά, διαβάζει άσχημα."
+      },
+      {
+       "id": "d.9",
+       "en": "Two pupils do not read loudly. They read quietly.",
+       "lv": "Δύο μαθητές δεν διαβάζουν δυνατά. Διαβάζουν σιγά."
+      },
+      {
+       "id": "d.10",
+       "en": "The teacher says, “Read loudly and clearly!”",
+       "lv": "Ο δάσκαλος λέει: «Διαβάστε δυνατά και καθαρά!»"
+      },
+      {
+       "id": "d.11",
+       "en": "Now all the pupils are reading loudly and clearly.",
+       "lv": "Τώρα όλοι οι μαθητές διαβάζουν δυνατά και καθαρά."
+      },
+      {
+       "id": "d.12",
+       "en": "Then the pupils write.",
+       "lv": "Μετά οι μαθητές γράφουν."
+      },
+      {
+       "id": "d.13",
+       "en": "Finally the teacher tells a story, and the pupils listen.",
+       "lv": "Στο τέλος ο δάσκαλος λέει μια ιστορία και οι μαθητές ακούν."
+      },
+      {
+       "id": "d.14",
+       "en": "This is the worker. These are two workers.",
+       "lv": "Αυτός είναι ο εργάτης. Αυτοί είναι δύο εργάτες."
+      },
+      {
+       "id": "d.15",
+       "en": "This is the miller. These are three millers.",
+       "lv": "Αυτός είναι ο μυλωνάς. Αυτοί είναι τρεις μυλωνάδες."
+      },
+      {
+       "id": "d.16",
+       "en": "This is the carpenter. These are some carpenters.",
+       "lv": "Αυτός είναι ο ξυλουργός. Αυτοί είναι μερικοί ξυλουργοί."
+      },
+      {
+       "id": "d.17",
+       "en": "This is the baker. There are many bakers here.",
+       "lv": "Αυτός είναι ο φούρναρης. Εδώ υπάρχουν πολλοί φουρνάρηδες."
+      },
+      {
+       "id": "d.18",
+       "en": "This is the tailor. These are the tailors.",
+       "lv": "Αυτός είναι ο ράφτης. Αυτοί είναι οι ράφτες."
+      },
+      {
+       "id": "d.19",
+       "en": "This is the gardener. These are the gardeners.",
+       "lv": "Αυτός είναι ο κηπουρός. Αυτοί είναι οι κηπουροί."
+      },
+      {
+       "id": "d.20",
+       "en": "This is a shoemaker. These are shoemakers.",
+       "lv": "Αυτός είναι ένας τσαγκάρης. Αυτοί είναι τσαγκάρηδες."
+      },
+      {
+       "id": "d.21",
+       "lv": "Όταν διηγούμαστε γεγονότα που γίνονται το ένα μετά το άλλο, χρησιμοποιούμε τον απλό ενεστώτα: *The teacher comes in. The pupils stand up.* Με το *now* — τώρα — έχουμε τον τύπο με -ing: *Now Paul is speaking loudly.*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "all",
+       "lv": "όλοι",
+       "ipa": "ο:λ"
+      },
+      {
+       "id": "v.2",
+       "en": "stand up",
+       "lv": "σηκώνομαι (όρθιος)",
+       "ipa": "στæνντ απ"
+      },
+      {
+       "id": "v.3",
+       "en": "they stand up",
+       "lv": "αυτοί σηκώνονται",
+       "ipa": "δεϊ στæνντ απ"
+      },
+      {
+       "id": "v.4",
+       "en": "greet",
+       "lv": "χαιρετώ",
+       "ipa": "γκρι:τ"
+      },
+      {
+       "id": "v.5",
+       "en": "good morning",
+       "lv": "καλημέρα",
+       "ipa": "γκουντ ΜΟ:νινγκ"
+      },
+      {
+       "id": "v.6",
+       "en": "good",
+       "lv": "καλός",
+       "ipa": "γκουντ"
+      },
+      {
+       "id": "v.7",
+       "en": "the morning",
+       "lv": "το πρωί",
+       "ipa": "δε ΜΟ:νινγκ"
+      },
+      {
+       "id": "v.8",
+       "en": "sir",
+       "lv": "κύριε (προσφώνηση χωρίς επώνυμο)",
+       "ipa": "σε:"
+      },
+      {
+       "id": "v.8a",
+       "lv": "Στο σχολείο προσφωνούν συχνά τον δάσκαλο *sir* και τη δασκάλα *Miss*: *Good morning, Miss!*"
+      },
+      {
+       "id": "v.9",
+       "en": "the children",
+       "lv": "τα παιδιά",
+       "ipa": "δε ΤΣhΙΛντρεν"
+      },
+      {
+       "id": "v.10",
+       "en": "sit down!",
+       "lv": "καθίστε!",
+       "ipa": "σιτ νταουν"
+      },
+      {
+       "id": "v.11",
+       "en": "they sit down",
+       "lv": "αυτοί κάθονται",
+       "ipa": "δεϊ σιτ νταουν"
+      },
+      {
+       "id": "v.12",
+       "en": "say",
+       "lv": "λέω",
+       "ipa": "σεϊ"
+      },
+      {
+       "id": "v.13",
+       "en": "he says",
+       "lv": "αυτός λέει",
+       "ipa": "χι: σεζ"
+      },
+      {
+       "id": "v.14",
+       "en": "speak",
+       "lv": "μιλώ",
+       "ipa": "σπι:κ"
+      },
+      {
+       "id": "v.15",
+       "en": "he speaks",
+       "lv": "αυτός μιλά",
+       "ipa": "χι: σπι:κς"
+      },
+      {
+       "id": "v.16",
+       "en": "very",
+       "lv": "πολύ",
+       "ipa": "ΒΕρι"
+      },
+      {
+       "id": "v.17",
+       "en": "quietly",
+       "lv": "σιγά",
+       "ipa": "ΚΟΥΑΪετλι"
+      },
+      {
+       "id": "v.18",
+       "en": "loudly",
+       "lv": "δυνατά",
+       "ipa": "ΛΑΟΥΝΤλι"
+      },
+      {
+       "id": "v.19",
+       "en": "now",
+       "lv": "τώρα",
+       "ipa": "ναου"
+      },
+      {
+       "id": "v.20",
+       "en": "read",
+       "lv": "διαβάζω",
+       "ipa": "ρι:ντ"
+      },
+      {
+       "id": "v.21",
+       "en": "read!",
+       "lv": "διάβασε!",
+       "ipa": "ρι:ντ"
+      },
+      {
+       "id": "v.22",
+       "en": "clearly",
+       "lv": "καθαρά, κατανοητά",
+       "ipa": "ΚΛΙΑλι"
+      },
+      {
+       "id": "v.23",
+       "en": "write",
+       "lv": "γράφω",
+       "ipa": "ραϊτ"
+      },
+      {
+       "id": "v.24",
+       "en": "finally",
+       "lv": "στο τέλος, τελικά",
+       "ipa": "ΦΑΪΝελι"
+      },
+      {
+       "id": "v.25",
+       "en": "tell",
+       "lv": "διηγούμαι· επίσης λέω (σε κάποιον)",
+       "ipa": "τελ"
+      },
+      {
+       "id": "v.26",
+       "en": "the story",
+       "lv": "η ιστορία",
+       "ipa": "δε ΣΤΟ:ρι"
+      },
+      {
+       "id": "v.27",
+       "en": "listen",
+       "lv": "ακούω προσεκτικά",
+       "ipa": "ΛΙσεν"
+      },
+      {
+       "id": "v.28",
+       "en": "they listen",
+       "lv": "αυτοί ακούν",
+       "ipa": "δεϊ ΛΙσεν"
+      },
+      {
+       "id": "v.29",
+       "en": "many",
+       "lv": "πολλοί",
+       "ipa": "ΜΕνι"
+      },
+      {
+       "id": "v.30",
+       "en": "the worker",
+       "lv": "ο εργάτης",
+       "ipa": "δε ΟΥΕ:κα"
+      },
+      {
+       "id": "v.31",
+       "en": "the miller",
+       "lv": "ο μυλωνάς",
+       "ipa": "δε ΜΙλα"
+      },
+      {
+       "id": "v.32",
+       "en": "the carpenter",
+       "lv": "ο ξυλουργός",
+       "ipa": "δε ΚΑ:πεν-τα"
+      },
+      {
+       "id": "v.33",
+       "en": "the baker",
+       "lv": "ο φούρναρης",
+       "ipa": "δε ΜΠΕΪκα"
+      },
+      {
+       "id": "v.34",
+       "en": "the tailor",
+       "lv": "ο ράφτης",
+       "ipa": "δε ΤΕΪλα"
+      },
+      {
+       "id": "v.35",
+       "en": "the gardener",
+       "lv": "ο κηπουρός",
+       "ipa": "δε ΓΚΑ:ΝΤνα"
+      },
+      {
+       "id": "v.36",
+       "en": "the shoemaker",
+       "lv": "ο τσαγκάρης",
+       "ipa": "δε ΣhΟΥ:μεϊκα"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Προφορά",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Μερικά γράμματα γράφονται, αλλά δεν προφέρονται: το w στη λέξη *write* (ραϊτ), το t στη λέξη *listen* (ΛΙσεν)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Η λέξη *says* προφέρεται σύντομα — (σεζ) και όχι (σεϊζ). Το *say* είναι (σεϊ)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Τα γράμματα ea στις λέξεις *read* (ρι:ντ), *speak* (σπι:κ) και *please* (πλι:ζ) προφέρονται σαν μακρό ι (ι:)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Πολλά επαγγέλματα τελειώνουν σε -er. Αυτή η κατάληξη προφέρεται σαν βραχύ, άτονο α και το r δεν ακούγεται: *worker* (ΟΥΕ:κα), *baker* (ΜΠΕΪκα)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "1. Οι καταλήξεις -s, -es, -ies",
+     "id": "g-decir",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Μετά από *he*, *she* και *it* το ρήμα παίρνει συνήθως -s. Παράδειγμα — *say* (λέω):"
+      },
+      {
+       "id": "g1.2",
+       "en": "I say",
+       "lv": "εγώ λέω"
+      },
+      {
+       "id": "g1.3",
+       "en": "you say",
+       "lv": "εσύ λες"
+      },
+      {
+       "id": "g1.4",
+       "en": "he / she says",
+       "lv": "αυτός / αυτή λέει"
+      },
+      {
+       "id": "g1.5",
+       "en": "we say",
+       "lv": "εμείς λέμε"
+      },
+      {
+       "id": "g1.6",
+       "en": "you say",
+       "lv": "εσείς λέτε"
+      },
+      {
+       "id": "g1.7",
+       "en": "they say",
+       "lv": "αυτοί / αυτές λένε"
+      },
+      {
+       "id": "g1.8",
+       "lv": "Αν η λέξη τελειώνει σε -o, -s, -x, -sh ή -ch, προσθέτουμε -es. Αν στο τέλος υπάρχει σύμφωνο και y, αντί για y γράφουμε -ies."
+      },
+      {
+       "id": "g1.9",
+       "en": "go — he goes, do — he does, catch — he catches",
+       "lv": "πηγαίνω — αυτός πηγαίνει, κάνω — αυτός κάνει, πιάνω — αυτός πιάνει"
+      },
+      {
+       "id": "g1.10",
+       "en": "study — he studies, carry — he carries",
+       "lv": "μελετώ — αυτός μελετάει, κουβαλώ — αυτός κουβαλάει"
+      }
+     ]
+    },
+    {
+     "title": "2. *write* — γράφω",
+     "id": "g-ir",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I write",
+       "lv": "εγώ γράφω"
+      },
+      {
+       "id": "g2.2",
+       "en": "you write",
+       "lv": "εσύ γράφεις"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she writes",
+       "lv": "αυτός / αυτή γράφει"
+      },
+      {
+       "id": "g2.4",
+       "en": "we write",
+       "lv": "εμείς γράφουμε"
+      },
+      {
+       "id": "g2.5",
+       "en": "you write",
+       "lv": "εσείς γράφετε"
+      },
+      {
+       "id": "g2.6",
+       "en": "they write",
+       "lv": "αυτοί / αυτές γράφουν"
+      }
+     ]
+    },
+    {
+     "title": "3. Σηκώνομαι και κάθομαι — χωρίς «τον εαυτό μου»",
+     "id": "g-refl",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Στα ελληνικά ρήματα όπως σηκώνομαι και κάθομαι έχουν την κατάληξη -μαι. Στα αγγλικά δεν υπάρχει τέτοια κατάληξη. Συχνά αρκεί το ρήμα και μια μικρή λέξη: *stand up* — σηκώνομαι (όρθιος), *get up* — σηκώνομαι (από το κρεβάτι το πρωί), *sit down* — κάθομαι (παίρνω θέση)."
+      },
+      {
+       "id": "g3.2",
+       "en": "I stand up",
+       "lv": "εγώ σηκώνομαι"
+      },
+      {
+       "id": "g3.3",
+       "en": "you stand up",
+       "lv": "εσύ σηκώνεσαι"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she stands up",
+       "lv": "αυτός / αυτή σηκώνεται"
+      },
+      {
+       "id": "g3.5",
+       "en": "we stand up",
+       "lv": "εμείς σηκωνόμαστε"
+      },
+      {
+       "id": "g3.6",
+       "en": "you stand up",
+       "lv": "εσείς σηκώνεστε"
+      },
+      {
+       "id": "g3.7",
+       "en": "they stand up",
+       "lv": "αυτοί / αυτές σηκώνονται"
+      },
+      {
+       "id": "g3.8",
+       "lv": "Το *myself* — τον εαυτό μου — το χρησιμοποιούμε όταν η πράξη στρέφεται σε εμάς τους ίδιους: *I see myself in the mirror.* — Βλέπω τον εαυτό μου στον καθρέφτη. Μπορεί να σημαίνει και «μόνος μου»: *I do it myself.* — Το κάνω μόνος μου."
+      }
+     ]
+    },
+    {
+     "title": "4. Προστακτική",
+     "id": "g-pav",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "speak!, read!, write!, say!",
+       "lv": "μίλα!, διάβασε!, γράψε!, πες!"
+      },
+      {
+       "id": "g4.2",
+       "en": "speak!, read!, write!, say!",
+       "lv": "μιλήστε!, διαβάστε!, γράψτε!, πείτε!"
+      },
+      {
+       "id": "g4.3",
+       "en": "Sit down! Please sit down!",
+       "lv": "Κάθισε! Καθίστε, παρακαλώ!"
+      },
+      {
+       "id": "g4.4",
+       "lv": "Στην αρνητική προστακτική μπαίνει μπροστά το *don't*: *Don't speak quietly!* — Μη μιλάς σιγά!"
+      }
+     ]
+    },
+    {
+     "title": "5. *say*, *tell* και *speak*",
+     "id": "g-say",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*say* — λέω: *He says, “Sit down!”* — Αυτός λέει: «Καθίστε!»"
+      },
+      {
+       "id": "g5.2",
+       "lv": "*tell* — διηγούμαι ή λέω κάτι σε κάποιον: *She tells a story.* — Αυτή λέει μια ιστορία."
+      },
+      {
+       "id": "g5.3",
+       "lv": "*speak* — μιλώ: *He speaks loudly.* — Αυτός μιλάει δυνατά."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Άσκηση",
+   "intro": "Μετά από *he*, *she* και ουσιαστικό στον ενικό το ρήμα έχει την κατάληξη -s. Μετά από *I*, *you*, *we*, *they* και ουσιαστικό στον πληθυντικό δεν την έχει.",
+   "groups": [
+    {
+     "title": "Βάλε *greet* ή *greets*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The child ... the teacher.",
+       "answer": "The child greets the teacher."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "The children ... the teacher.",
+       "answer": "The children greet the teacher."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The boy ... the girl.",
+       "answer": "The boy greets the girl."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "We ... the pupil.",
+       "answer": "We greet the pupil."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "She ... the pupils.",
+       "answer": "She greets the pupils."
+      }
+     ]
+    },
+    {
+     "title": "Βάλε *take* ή *takes*",
+     "items": [
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The pupil ... the bucket.",
+       "answer": "The pupil takes the bucket."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The pupils ... the plates.",
+       "answer": "The pupils take the plates."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "Jack ... the hammer.",
+       "answer": "Jack takes the hammer."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "I ... the key.",
+       "answer": "I take the key."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "Helen ... the bowl.",
+       "answer": "Helen takes the bowl."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "You ... the needle.",
+       "answer": "You take the needle."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "They ... the knife.",
+       "answer": "They take the knife."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "She ... the mirror.",
+       "answer": "She takes the mirror."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "We ... the book.",
+       "answer": "We take the book."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "en": "The pupil ... the exercise book.",
+       "answer": "The pupil takes the exercise book."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "en": "The children ... the pencils.",
+       "answer": "The children take the pencils."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "en": "The teacher ... the pen.",
+       "answer": "The teacher takes the pen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες το στα αγγλικά. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Χαιρέτησε τον δάσκαλο!",
+       "en": "Greet the teacher!"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ποιον χαιρετάς;",
+       "en": "Who are you greeting?",
+       "also": [
+        "Whom are you greeting?",
+        "Who do you greet?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Χαιρετώ τη νεαρή γυναίκα.",
+       "en": "I am greeting the young woman.",
+       "also": [
+        "I'm greeting the young woman.",
+        "I greet the young woman."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ανοίξτε όλα τα παράθυρα!",
+       "en": "Open all the windows!"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ανοίγουμε όλα τα παράθυρα.",
+       "en": "We are opening all the windows.",
+       "also": [
+        "We're opening all the windows.",
+        "We open all the windows."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Άνοιξες το παράθυρο;",
+       "en": "Did you open the window?",
+       "also": [
+        "Have you opened the window?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Όχι, δεν άνοιξα το παράθυρο.",
+       "en": "No, I did not open the window.",
+       "also": [
+        "No, I didn't open the window.",
+        "No, I have not opened the window.",
+        "No, I haven't opened the window."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Όλοι οι μαθητές κάθονται.",
+       "en": "All the pupils sit down.",
+       "also": [
+        "All the pupils are sitting down."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Πολ, κάθισε!",
+       "en": "Paul, sit down!"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Παιδιά, καθίστε!",
+       "en": "Children, sit down!"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Μη μιλάς σιγά!",
+       "en": "Don't speak quietly!",
+       "also": [
+        "Do not speak quietly!"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Πώς μιλάει;",
+       "en": "How does he speak?",
+       "also": [
+        "How is he speaking?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Όλοι οι μαθητές μιλούν δυνατά.",
+       "en": "All the pupils are speaking loudly.",
+       "also": [
+        "All the pupils speak loudly."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ποιος διαβάζει δυνατά;",
+       "en": "Who is reading loudly?",
+       "also": [
+        "Who's reading loudly?",
+        "Who reads loudly?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Η μαθήτρια διαβάζει δυνατά και καθαρά.",
+       "en": "The pupil is reading loudly and clearly.",
+       "also": [
+        "The pupil reads loudly and clearly."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Διάβασε καλά!",
+       "en": "Read well!"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Διαβάστε καλά!",
+       "en": "Read well!"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ο Τζακ γράφει καλά, αλλά η Άννα γράφει άσχημα.",
+       "en": "Jack writes well, but Anna writes badly.",
+       "also": [
+        "Jack is writing well, but Anna is writing badly."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Κυρία Μίλερ, παρακαλώ, τραγουδήστε ένα τραγούδι!",
+       "en": "Mrs Miller, please sing a song!",
+       "also": [
+        "Mrs Miller, sing a song, please!"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Κύριε δάσκαλε, παρακαλώ, καθίστε!",
+       "en": "Sir, please sit down!",
+       "also": [
+        "Please sit down, sir!",
+        "Sir, sit down, please!"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

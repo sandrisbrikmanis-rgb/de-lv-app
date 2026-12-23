@@ -1,0 +1,801 @@
+{
+ "id": "lesson12",
+ "title": "Μάθημα 12",
+ "subtitle": "Βαθμοί σύγκρισης, than / as ... as, ηλικία, επίθετα και χρώματα",
+ "intro": "Δωδέκατο μάθημα: βαθμοί σύγκρισης, than και as ... as, ηλικία, επίθετα και χρώματα.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Διάλογοι / προτάσεις",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "What is your name? My name is Jack Pitt.",
+       "lv": "Πώς σε λένε; Με λένε Τζακ Πιτ."
+      },
+      {
+       "id": "d.2",
+       "en": "How many brothers do you have, Jack? I have one brother.",
+       "lv": "Πόσους αδελφούς έχεις, Τζακ; Έχω έναν αδελφό."
+      },
+      {
+       "id": "d.3",
+       "en": "What is his name? His name is Max.",
+       "lv": "Πώς τον λένε; Τον λένε Μαξ."
+      },
+      {
+       "id": "d.4",
+       "en": "Is Max tall? No, he is shorter than me.",
+       "lv": "Είναι ψηλός ο Μαξ; Όχι, είναι κοντύτερος από μένα."
+      },
+      {
+       "id": "d.5",
+       "en": "How old are you? I am twelve years old.",
+       "lv": "Πόσων χρονών είσαι; Είμαι δώδεκα χρονών."
+      },
+      {
+       "id": "d.6",
+       "en": "How old is Max? Max is ten years old.",
+       "lv": "Πόσων χρονών είναι ο Μαξ; Ο Μαξ είναι δέκα χρονών."
+      },
+      {
+       "id": "d.7",
+       "en": "How many sisters do you have? I have two sisters.",
+       "lv": "Πόσες αδελφές έχεις; Έχω δύο αδελφές."
+      },
+      {
+       "id": "d.8",
+       "en": "What are their names? Their names are Ella and Ivy.",
+       "lv": "Πώς τις λένε; Τις λένε Έλλα και Άιβι."
+      },
+      {
+       "id": "d.9",
+       "en": "Ivy is older than me; she is thirteen years old.",
+       "lv": "Η Άιβι είναι μεγαλύτερη από μένα, είναι δεκατριών χρονών."
+      },
+      {
+       "id": "d.10",
+       "en": "She is as old as my cousin.",
+       "lv": "Έχει την ίδια ηλικία με τον ξάδελφό μου."
+      },
+      {
+       "id": "d.11",
+       "en": "Who is the oldest? The grandmother is the oldest.",
+       "lv": "Ποιος είναι ο μεγαλύτερος απ’ όλους; Η γιαγιά είναι η μεγαλύτερη απ’ όλους."
+      },
+      {
+       "id": "d.12",
+       "en": "Who is older, Mrs Miller or the teacher?",
+       "lv": "Ποιος είναι μεγαλύτερος, η κυρία Μίλερ ή ο δάσκαλος;"
+      },
+      {
+       "id": "d.13",
+       "en": "Mrs Miller is as old as the teacher.",
+       "lv": "Η κυρία Μίλερ έχει την ίδια ηλικία με τον δάσκαλο."
+      },
+      {
+       "id": "d.14",
+       "en": "Who is the youngest? Ella is the youngest.",
+       "lv": "Ποια είναι η μικρότερη απ’ όλους; Η Έλλα είναι η μικρότερη απ’ όλους."
+      },
+      {
+       "id": "d.15",
+       "en": "The brother is lazy, but the sister is hard-working.",
+       "lv": "Ο αδελφός είναι τεμπέλης, αλλά η αδελφή είναι εργατική."
+      },
+      {
+       "id": "d.16",
+       "en": "The pupil is short, but the teacher is tall.",
+       "lv": "Ο μαθητής είναι κοντός, αλλά ο δάσκαλος είναι ψηλός."
+      },
+      {
+       "id": "d.17",
+       "en": "The pupil is young, but the teacher is old.",
+       "lv": "Η μαθήτρια είναι νέα, αλλά η δασκάλα είναι ηλικιωμένη."
+      },
+      {
+       "id": "d.18",
+       "en": "The son is healthy, but the daughter is ill.",
+       "lv": "Ο γιος είναι υγιής, αλλά η κόρη είναι άρρωστη."
+      },
+      {
+       "id": "d.19",
+       "en": "The pen is blue; the pencil is brown.",
+       "lv": "Το στιλό είναι μπλε, το μολύβι είναι καφέ."
+      },
+      {
+       "id": "d.20",
+       "en": "The ruler is yellow; the rubber is grey.",
+       "lv": "Ο χάρακας είναι κίτρινος, η γόμα είναι γκρίζα."
+      },
+      {
+       "id": "d.21",
+       "en": "The tree is green; the flower is red.",
+       "lv": "Το δέντρο είναι πράσινο, το λουλούδι είναι κόκκινο."
+      },
+      {
+       "id": "d.22",
+       "en": "The ink is black; the chalk is white.",
+       "lv": "Το μελάνι είναι μαύρο, η κιμωλία είναι άσπρη."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "be called",
+       "lv": "λέγομαι, ονομάζομαι",
+       "ipa": "μπι: κο:λντ"
+      },
+      {
+       "id": "v.2",
+       "en": "what is your name?",
+       "lv": "πώς σε λένε;",
+       "ipa": "ουοτ ιζ γιο: νεϊμ"
+      },
+      {
+       "id": "v.3",
+       "en": "my name is",
+       "lv": "με λένε",
+       "ipa": "μαϊ νεϊμ ιζ"
+      },
+      {
+       "id": "v.4",
+       "en": "the pit",
+       "lv": "ο λάκκος",
+       "ipa": "δε πιτ"
+      },
+      {
+       "id": "v.5",
+       "en": "how many?",
+       "lv": "πόσοι; πόσες; πόσα;",
+       "ipa": "χαου ΜΕνι"
+      },
+      {
+       "id": "v.6",
+       "en": "tall",
+       "lv": "ψηλός (στο ανάστημα)",
+       "ipa": "το:λ"
+      },
+      {
+       "id": "v.7",
+       "en": "short",
+       "lv": "κοντός (στο ανάστημα)",
+       "ipa": "σhο:τ"
+      },
+      {
+       "id": "v.8",
+       "en": "shorter than me",
+       "lv": "κοντύτερος από μένα",
+       "ipa": "ΣhΟ:τα δæν μι:"
+      },
+      {
+       "id": "v.9",
+       "en": "older",
+       "lv": "μεγαλύτερος (στην ηλικία)",
+       "ipa": "ΟΟΥΛντα"
+      },
+      {
+       "id": "v.10",
+       "en": "young",
+       "lv": "νέος",
+       "ipa": "γιανγκ"
+      },
+      {
+       "id": "v.11",
+       "en": "younger",
+       "lv": "μικρότερος (στην ηλικία)",
+       "ipa": "ΓΙΑΝΓΚγκα"
+      },
+      {
+       "id": "v.12",
+       "en": "as old as",
+       "lv": "την ίδια ηλικία με",
+       "ipa": "æζ οουλντ æζ"
+      },
+      {
+       "id": "v.13",
+       "en": "my",
+       "lv": "μου (δικός μου, δική μου)",
+       "ipa": "μαϊ"
+      },
+      {
+       "id": "v.14",
+       "en": "the cousin",
+       "lv": "ο ξάδελφος (και η ξαδέλφη)",
+       "ipa": "δε ΚΑΖεν"
+      },
+      {
+       "id": "v.15",
+       "en": "the oldest",
+       "lv": "ο μεγαλύτερος, η μεγαλύτερη απ’ όλους",
+       "ipa": "δι: ΟΟΥΛντιστ"
+      },
+      {
+       "id": "v.16",
+       "en": "the youngest",
+       "lv": "ο μικρότερος, η μικρότερη απ’ όλους",
+       "ipa": "δε ΓΙΑΝΓΚγκιστ"
+      },
+      {
+       "id": "v.17",
+       "en": "lazy",
+       "lv": "τεμπέλης",
+       "ipa": "ΛΕΪζι"
+      },
+      {
+       "id": "v.18",
+       "en": "hard-working",
+       "lv": "εργατικός",
+       "ipa": "χα:ντ ΟΥΕ:κινγκ"
+      },
+      {
+       "id": "v.19",
+       "en": "blue",
+       "lv": "μπλε",
+       "ipa": "μπλου:"
+      },
+      {
+       "id": "v.20",
+       "en": "brown",
+       "lv": "καφέ",
+       "ipa": "μπραουν"
+      },
+      {
+       "id": "v.21",
+       "en": "yellow",
+       "lv": "κίτρινος",
+       "ipa": "ΓΙΕΛοου"
+      },
+      {
+       "id": "v.22",
+       "en": "the ruler",
+       "lv": "ο χάρακας",
+       "ipa": "δε ΡΟΥ:λα"
+      },
+      {
+       "id": "v.23",
+       "en": "grey",
+       "lv": "γκρίζος",
+       "ipa": "γκρεϊ"
+      },
+      {
+       "id": "v.24",
+       "en": "the tree",
+       "lv": "το δέντρο",
+       "ipa": "δε τρι:"
+      },
+      {
+       "id": "v.25",
+       "en": "green",
+       "lv": "πράσινος",
+       "ipa": "γκρι:ν"
+      },
+      {
+       "id": "v.26",
+       "en": "the flower",
+       "lv": "το λουλούδι",
+       "ipa": "δε ΦΛΑΟΥα"
+      },
+      {
+       "id": "v.27",
+       "en": "red",
+       "lv": "κόκκινος",
+       "ipa": "ρεντ"
+      },
+      {
+       "id": "v.28",
+       "en": "the ink",
+       "lv": "το μελάνι",
+       "ipa": "δι: ιν-κ"
+      },
+      {
+       "id": "v.29",
+       "en": "the chalk",
+       "lv": "η κιμωλία",
+       "ipa": "δε τσhο:κ"
+      },
+      {
+       "id": "v.30",
+       "en": "white",
+       "lv": "άσπρος",
+       "ipa": "ουαϊτ"
+      },
+      {
+       "id": "v.31",
+       "en": "black",
+       "lv": "μαύρος",
+       "ipa": "μπλæκ"
+      },
+      {
+       "id": "v.32",
+       "en": "the son, the daughter",
+       "lv": "ο γιος, η κόρη",
+       "ipa": "δε σαν, δε ΝΤΟ:τα"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Προφορά",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Το γράμμα o στη λέξη *old* προφέρεται οου: (οουλντ). Έτσι ακούγεται και το ow στο τέλος της λέξης *yellow*: (ΓΙΕΛοου)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Στη λέξη *chalk* δεν προφέρεται το γράμμα l: (τσhο:κ). Στη λέξη *white* δεν προφέρεται το h: (ουαϊτ) και στη λέξη *daughter* δεν προφέρονται τα gh: (ΝΤΟ:τα)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Στη λέξη *young* υπάρχει στο τέλος μόνο ένας ήχος, το ng (γιανγκ), αλλά στις λέξεις *younger* και *youngest* μετά από αυτόν ακούγεται και το g: (ΓΙΑΝΓΚγκα), (ΓΙΑΝΓΚγκιστ)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "Συγκριτικός βαθμός",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Στα σύντομα επίθετα προσθέτουμε -er. Στις μεγαλύτερες λέξεις βάζουμε μπροστά *more* (πιο). Συγκρίνουμε με το *than* (από)."
+      },
+      {
+       "id": "g1.2",
+       "en": "tall — taller",
+       "lv": "ψηλός — ψηλότερος"
+      },
+      {
+       "id": "g1.3",
+       "en": "short — shorter",
+       "lv": "κοντός — κοντύτερος"
+      },
+      {
+       "id": "g1.4",
+       "en": "big — bigger",
+       "lv": "μεγάλος — μεγαλύτερος (το g διπλασιάζεται)"
+      },
+      {
+       "id": "g1.5",
+       "en": "lazy — lazier",
+       "lv": "τεμπέλης — πιο τεμπέλης (το y γίνεται i)"
+      },
+      {
+       "id": "g1.6",
+       "en": "hard-working — more hard-working",
+       "lv": "εργατικός — πιο εργατικός"
+      },
+      {
+       "id": "g1.7",
+       "en": "Max is shorter than me.",
+       "lv": "Ο Μαξ είναι κοντύτερος από μένα."
+      },
+      {
+       "id": "g1.8",
+       "lv": "Στον προφορικό λόγο λέμε *than me*. Μπορούμε να πούμε και *than I am* — απ’ ό,τι είμαι εγώ."
+      }
+     ]
+    },
+    {
+     "title": "Ισότητα: *as ... as*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Την ισότητα την εκφράζουμε με *as ... as* (τόσο ... όσο). Το επίθετο μένει στον θετικό βαθμό."
+      },
+      {
+       "id": "g2.2",
+       "en": "Ivy is as tall as my cousin.",
+       "lv": "Η Άιβι είναι τόσο ψηλή όσο ο ξάδελφός μου."
+      },
+      {
+       "id": "g2.3",
+       "en": "Ivy is as old as my cousin.",
+       "lv": "Η Άιβι έχει την ίδια ηλικία με τον ξάδελφό μου."
+      },
+      {
+       "id": "g2.4",
+       "en": "Max is not as tall as Ralph.",
+       "lv": "Ο Μαξ δεν είναι τόσο ψηλός όσο ο Ραλφ."
+      }
+     ]
+    },
+    {
+     "title": "Υπερθετικός βαθμός",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Ο υπερθετικός βαθμός σχηματίζεται με *the* και την κατάληξη -est: *the tallest*. Στις μεγαλύτερες λέξεις βάζουμε μπροστά *the most*: *the most hard-working*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Ella is the youngest.",
+       "lv": "Η Έλλα είναι η μικρότερη απ’ όλους."
+      },
+      {
+       "id": "g3.3",
+       "en": "The grandmother is the oldest.",
+       "lv": "Η γιαγιά είναι η μεγαλύτερη απ’ όλους."
+      }
+     ]
+    },
+    {
+     "title": "Ηλικία",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Στα ελληνικά λέμε «είμαι δέκα χρονών». Και στα αγγλικά για την ηλικία δεν χρησιμοποιούμε *have*, αλλά *am*, *is* ή *are*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am ten years old.",
+       "lv": "Είμαι δέκα χρονών."
+      },
+      {
+       "id": "g4.3",
+       "en": "Ivy is older than me.",
+       "lv": "Η Άιβι είναι μεγαλύτερη από μένα."
+      }
+     ]
+    },
+    {
+     "title": "Ανώμαλοι βαθμοί σύγκρισης",
+     "id": "g-irr",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "good — better — the best",
+       "lv": "καλός — καλύτερος — ο καλύτερος"
+      },
+      {
+       "id": "g5.2",
+       "en": "bad — worse — the worst",
+       "lv": "κακός — χειρότερος — ο χειρότερος"
+      },
+      {
+       "id": "g5.3",
+       "en": "much / many — more — the most",
+       "lv": "πολύ — περισσότερο — περισσότερο απ’ όλους"
+      },
+      {
+       "id": "g5.4",
+       "en": "little — less — the least",
+       "lv": "λίγο — λιγότερο — λιγότερο απ’ όλους"
+      },
+      {
+       "id": "g5.5",
+       "en": "far — further — the furthest",
+       "lv": "μακριά — πιο μακριά — πιο μακριά απ’ όλα"
+      }
+     ]
+    },
+    {
+     "title": "Χρώματα",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Τα χρώματα είναι επίθετα και στα αγγλικά δεν αλλάζουν: *the red flower* — το κόκκινο λουλούδι, *the red flowers* — τα κόκκινα λουλούδια."
+      },
+      {
+       "id": "g6.2",
+       "en": "What colour is the flower? It is red.",
+       "lv": "Τι χρώμα έχει το λουλούδι; Είναι κόκκινο."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες το στα αγγλικά. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ποιος είναι μεγαλύτερος, εσύ ή εγώ;",
+       "en": "Who is older, you or me?",
+       "also": [
+        "Who is older, you or I?",
+        "Who's older, you or me?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Εσύ είσαι μεγαλύτερος από μένα.",
+       "en": "You are older than me.",
+       "also": [
+        "You're older than me.",
+        "You are older than I am."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ποιος είναι ο μεγαλύτερος απ’ όλους;",
+       "en": "Who is the oldest?",
+       "also": [
+        "Who's the oldest?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ο Πολ είναι ο μεγαλύτερος απ’ όλους.",
+       "en": "Paul is the oldest."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Πώς σε λένε;",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Με λένε Πίτερ.",
+       "en": "My name is Peter.",
+       "also": [
+        "My name's Peter.",
+        "I am called Peter."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Πώς τον λένε;",
+       "en": "What is his name?",
+       "also": [
+        "What's his name?",
+        "What is he called?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Τον λένε Τζον.",
+       "en": "His name is John.",
+       "also": [
+        "His name's John.",
+        "He is called John."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Πώς σας λένε;",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Πόσων χρονών είστε;",
+       "en": "How old are you?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Είμαι 20 χρονών.",
+       "en": "I am twenty years old.",
+       "also": [
+        "I'm twenty years old.",
+        "I am twenty."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Είναι ψηλός ο Μαξ;",
+       "en": "Is Max tall?",
+       "also": [
+        "Is Max big?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Όχι, ο Μαξ δεν είναι ψηλός, ο Ραλφ είναι ψηλότερος.",
+       "en": "No, Max is not tall; Ralph is taller.",
+       "also": [
+        "No, Max isn't tall; Ralph is taller.",
+        "No, Max is not big; Ralph is bigger."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ποιος είναι ο ψηλότερος απ’ όλους;",
+       "en": "Who is the tallest?",
+       "also": [
+        "Who's the tallest?",
+        "Who is the biggest?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ο Φρανκ είναι ο ψηλότερος απ’ όλους.",
+       "en": "Frank is the tallest.",
+       "also": [
+        "Frank is the biggest."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Πόσων χρονών είναι η μητέρα;",
+       "en": "How old is the mother?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Η μητέρα έχει την ίδια ηλικία με τον πατέρα.",
+       "en": "The mother is as old as the father."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Πόσες αδελφές έχεις;",
+       "en": "How many sisters do you have?",
+       "also": [
+        "How many sisters have you got?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Έχω τρεις αδελφές.",
+       "en": "I have three sisters.",
+       "also": [
+        "I've got three sisters."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Πώς τις λένε;",
+       "en": "What are their names?",
+       "also": [
+        "What are they called?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Τις λένε Έλλα, Μάρθα και Άλις.",
+       "en": "Their names are Ella, Martha and Alice.",
+       "also": [
+        "They are called Ella, Martha and Alice."
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Πόσους αδελφούς έχετε;",
+       "en": "How many brothers do you have?",
+       "also": [
+        "How many brothers have you got?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Έχω έναν αδελφό.",
+       "en": "I have one brother.",
+       "also": [
+        "I have a brother.",
+        "I've got one brother."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Τι χρώμα έχει το μελάνι;",
+       "en": "What colour is the ink?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Είναι μαύρο.",
+       "en": "It is black.",
+       "also": [
+        "It's black."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Τι χρώμα έχει η κιμωλία;",
+       "en": "What colour is the chalk?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Είναι άσπρη.",
+       "en": "It is white.",
+       "also": [
+        "It's white."
+       ]
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Τι χρώμα έχουν τα λουλούδια;",
+       "en": "What colour are the flowers?"
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Είναι μπλε, κόκκινα, κίτρινα και άσπρα.",
+       "en": "They are blue, red, yellow and white.",
+       "also": [
+        "They're blue, red, yellow and white."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Είναι υγιής ο αδελφός;",
+       "en": "Is the brother healthy?",
+       "also": [
+        "Is the brother well?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Ναι, ο αδελφός είναι υγιής, αλλά η αδελφή είναι άρρωστη.",
+       "en": "Yes, the brother is healthy, but the sister is ill.",
+       "also": [
+        "Yes, the brother is well, but the sister is ill."
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Είστε ευτυχισμένοι;",
+       "en": "Are you happy?"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Ναι, είμαστε ευτυχισμένοι, γιατί είμαστε υγιείς.",
+       "en": "Yes, we are happy because we are healthy.",
+       "also": [
+        "Yes, we're happy because we're healthy."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

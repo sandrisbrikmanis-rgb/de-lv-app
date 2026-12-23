@@ -1,0 +1,545 @@
+{
+ "id": "lesson2",
+ "title": "Μάθημα 2",
+ "subtitle": "Διάλογοι, λεξιλόγιο, προφορά, γραμματική και μετάφραση",
+ "intro": "Δεύτερο μάθημα: διάλογοι, λεξιλόγιο, προφορά, γραμματική και μετάφραση. Εδώ επαναλαμβάνονται και οι λέξεις από το μάθημα 1.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Διάλογοι / προτάσεις",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Παίζεις; Όχι, δεν παίζω, δουλεύω."
+      },
+      {
+       "id": "d.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Ο Πολ δεν ρωτάει, δουλεύει."
+      },
+      {
+       "id": "d.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Δουλεύεις; Όχι, δεν δουλεύω, τραγουδάω."
+      },
+      {
+       "id": "d.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Τι κάνει ο Πολ; Παίζει."
+      },
+      {
+       "id": "d.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Τι κάνει η Μαίρη; Τραγουδάει."
+      },
+      {
+       "id": "d.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Ο Πολ παίζει, αλλά η Μαίρη τραγουδάει."
+      },
+      {
+       "id": "d.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Τραγουδάτε; Όχι, δεν τραγουδάμε, δουλεύουμε."
+      },
+      {
+       "id": "d.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Τι κάνουν ο Πολ και η Μαίρη; Ρωτούν. Δεν απαντούν."
+      },
+      {
+       "id": "d.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Ποιος δουλεύει; Εμείς δουλεύουμε. Κάνουμε πράξεις και ζωγραφίζουμε."
+      },
+      {
+       "id": "d.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Έρχονται, ρωτούν, απαντούν, δουλεύουν, παίζουν, τραγουδούν και πηγαίνουν."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "play",
+       "lv": "παίζω",
+       "ipa": "πλεϊ"
+      },
+      {
+       "id": "v.2",
+       "en": "no",
+       "lv": "όχι",
+       "ipa": "νοου"
+      },
+      {
+       "id": "v.3",
+       "en": "not",
+       "lv": "δεν, όχι",
+       "ipa": "νοτ"
+      },
+      {
+       "id": "v.4",
+       "en": "work",
+       "lv": "δουλεύω",
+       "ipa": "ουε:κ"
+      },
+      {
+       "id": "v.5",
+       "en": "ask",
+       "lv": "ρωτώ",
+       "ipa": "α:σκ"
+      },
+      {
+       "id": "v.6",
+       "en": "what is he / she doing?",
+       "lv": "τι κάνει αυτός / αυτή;",
+       "ipa": "ουοτ ιζ χι: / σhι: ΝΤΟΥ:ινγκ"
+      },
+      {
+       "id": "v.7",
+       "en": "what are they doing?",
+       "lv": "τι κάνουν αυτοί / αυτές;",
+       "ipa": "ουοτ α: δεϊ ΝΤΟΥ:ινγκ"
+      },
+      {
+       "id": "v.8",
+       "en": "but",
+       "lv": "αλλά",
+       "ipa": "μπατ"
+      },
+      {
+       "id": "v.9",
+       "en": "answer",
+       "lv": "απαντώ",
+       "ipa": "Α:Νσα"
+      },
+      {
+       "id": "v.10",
+       "en": "do sums",
+       "lv": "κάνω πράξεις (αριθμητική)",
+       "ipa": "ντου: σαμζ"
+      },
+      {
+       "id": "v.11",
+       "en": "draw",
+       "lv": "ζωγραφίζω",
+       "ipa": "ντρο:"
+      },
+      {
+       "id": "v.12",
+       "en": "Mary",
+       "lv": "η Μαίρη",
+       "ipa": "ΜΕΑρι"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Προφορά",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Το γράμμα r στο τέλος της λέξης και πριν από σύμφωνο δεν ακούγεται στη βρετανική προφορά: *work* (ουε:κ), *answer* (Α:Νσα)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Στη λέξη *answer* δεν προφέρεται ούτε το γράμμα w. Τα γράμματα wh στη λέξη *what* προφέρονται όπως το w: (ουοτ)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Στη λέξη *no* το γράμμα o ακούγεται σαν οου: (νοου). Στη λέξη *not* είναι βραχύ ο: (νοτ)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Το δ στην παρένθεση προφέρεται όπως το ελληνικό δ στη λέξη «δάσκαλος», με την άκρη της γλώσσας στα πάνω δόντια: *they* (δεϊ)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "1. Οι καταλήξεις -s και -ing",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Μετά από *he* και *she* ο απλός ενεστώτας έχει την κατάληξη -s: *plays*, *works*, *asks*, *answers*, *draws*. Για κάτι που γίνεται τώρα λέμε *am*, *is* ή *are* + -ing: *playing*, *working*, *asking*, *answering*, *drawing*, *doing*."
+      }
+     ]
+    },
+    {
+     "title": "*answer* — απαντώ",
+     "id": "g-resp",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I answer",
+       "lv": "εγώ απαντώ"
+      },
+      {
+       "id": "g2.2",
+       "en": "you answer",
+       "lv": "εσύ απαντάς"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she answers",
+       "lv": "αυτός / αυτή απαντάει"
+      },
+      {
+       "id": "g2.4",
+       "en": "we answer",
+       "lv": "εμείς απαντάμε"
+      },
+      {
+       "id": "g2.5",
+       "en": "you answer",
+       "lv": "εσείς απαντάτε"
+      },
+      {
+       "id": "g2.6",
+       "en": "they answer",
+       "lv": "αυτοί / αυτές απαντούν"
+      }
+     ]
+    },
+    {
+     "title": "*work* — δουλεύω",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I work",
+       "lv": "εγώ δουλεύω"
+      },
+      {
+       "id": "g3.2",
+       "en": "you work",
+       "lv": "εσύ δουλεύεις"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she works",
+       "lv": "αυτός / αυτή δουλεύει"
+      },
+      {
+       "id": "g3.4",
+       "en": "we work",
+       "lv": "εμείς δουλεύουμε"
+      },
+      {
+       "id": "g3.5",
+       "en": "you work",
+       "lv": "εσείς δουλεύετε"
+      },
+      {
+       "id": "g3.6",
+       "en": "they work",
+       "lv": "αυτοί / αυτές δουλεύουν"
+      }
+     ]
+    },
+    {
+     "title": "*do* — κάνω",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Μετά από *he* και *she* γράφουμε -es: *does*. Αλλάζει και η προφορά: *do* (ντου:), αλλά *does* (νταζ)."
+      },
+      {
+       "id": "g4.1",
+       "en": "I do",
+       "lv": "εγώ κάνω"
+      },
+      {
+       "id": "g4.2",
+       "en": "you do",
+       "lv": "εσύ κάνεις"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she does",
+       "lv": "αυτός / αυτή κάνει"
+      },
+      {
+       "id": "g4.4",
+       "en": "we do",
+       "lv": "εμείς κάνουμε"
+      },
+      {
+       "id": "g4.5",
+       "en": "you do",
+       "lv": "εσείς κάνετε"
+      },
+      {
+       "id": "g4.6",
+       "en": "they do",
+       "lv": "αυτοί / αυτές κάνουν"
+      }
+     ]
+    },
+    {
+     "title": "*play* — παίζω",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Αυτό που γίνεται τώρα το λέμε με -ing: *I am playing.* Αυτό που γίνεται συχνά ή συνήθως το λέμε με τους τύπους αυτού του πίνακα: *I play.*"
+      },
+      {
+       "id": "g5.1",
+       "en": "I play",
+       "lv": "εγώ παίζω"
+      },
+      {
+       "id": "g5.2",
+       "en": "you play",
+       "lv": "εσύ παίζεις"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she plays",
+       "lv": "αυτός / αυτή παίζει"
+      },
+      {
+       "id": "g5.4",
+       "en": "we play",
+       "lv": "εμείς παίζουμε"
+      },
+      {
+       "id": "g5.5",
+       "en": "you play",
+       "lv": "εσείς παίζετε"
+      },
+      {
+       "id": "g5.6",
+       "en": "they play",
+       "lv": "αυτοί / αυτές παίζουν"
+      }
+     ]
+    },
+    {
+     "title": "2. Ερωτηματική λέξη",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Η ερωτηματική λέξη, για παράδειγμα *what* — τι; ή *who* — ποιος;, μπαίνει στην αρχή της πρότασης. Μετά το *what* βάζουμε *am*, *is* ή *are*, ύστερα το πρόσωπο και στο τέλος τη λέξη με -ing."
+      },
+      {
+       "id": "g6.2",
+       "en": "What are you doing?",
+       "lv": "Τι κάνεις;"
+      },
+      {
+       "id": "g6.3",
+       "en": "What is he doing?",
+       "lv": "Τι κάνει αυτός;"
+      },
+      {
+       "id": "g6.4",
+       "en": "What is she doing?",
+       "lv": "Τι κάνει αυτή;"
+      },
+      {
+       "id": "g6.5",
+       "en": "What are they doing?",
+       "lv": "Τι κάνουν αυτοί / αυτές;"
+      }
+     ]
+    },
+    {
+     "title": "3. Άρνηση με *not*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Αν στην πρόταση υπάρχει *am*, *is* ή *are*, το *not* μπαίνει αμέσως μετά."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is not coming.",
+       "lv": "Αυτός δεν έρχεται."
+      },
+      {
+       "id": "g7.3",
+       "en": "They are not singing.",
+       "lv": "Δεν τραγουδούν."
+      },
+      {
+       "id": "g7.4",
+       "lv": "Στον προφορικό λόγο χρησιμοποιούμε σύντομους τύπους: *I'm not*, *he isn't*, *they aren't*."
+      },
+      {
+       "id": "g7.5",
+       "lv": "Στον απλό ενεστώτα λέμε *do not* (σύντομα *don't*), αλλά μετά από *he* και *she* λέμε *does not* (σύντομα *doesn't*). Τότε το ρήμα είναι χωρίς -s."
+      },
+      {
+       "id": "g7.6",
+       "en": "I do not play.",
+       "lv": "Δεν παίζω (δεν συνηθίζω να παίζω)."
+      },
+      {
+       "id": "g7.7",
+       "en": "He does not play.",
+       "lv": "Αυτός δεν παίζει (δεν συνηθίζει να παίζει)."
+      },
+      {
+       "id": "g7.8",
+       "lv": "Το *no* σημαίνει «όχι» και το *not* σημαίνει «δεν». Στην απάντηση υπάρχουν συχνά και τα δύο."
+      },
+      {
+       "id": "g7.9",
+       "en": "No, I am not playing.",
+       "lv": "Όχι, δεν παίζω."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες στα αγγλικά τι γίνεται ακριβώς τώρα. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ποιος ρωτάει;",
+       "en": "Who is asking?",
+       "also": [
+        "Who's asking?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ο Πολ ρωτάει.",
+       "en": "Paul is asking."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Αυτοί ρωτούν.",
+       "en": "They are asking.",
+       "also": [
+        "They're asking."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Απαντάει ο Πολ;",
+       "en": "Is Paul answering?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Όχι, αυτός δεν απαντάει, ρωτάει.",
+       "en": "No, he is not answering; he is asking.",
+       "also": [
+        "No, he isn't answering; he's asking.",
+        "No, he's not answering; he's asking."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Τραγουδούν ο Πολ και η Μαίρη;",
+       "en": "Are Paul and Mary singing?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Όχι, δεν τραγουδούν, κάνουν πράξεις.",
+       "en": "No, they are not singing; they are doing sums.",
+       "also": [
+        "No, they aren't singing; they're doing sums.",
+        "No, they're not singing; they're doing sums."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Τι κάνεις;",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Στέκομαι και τραγουδάω.",
+       "en": "I am standing and singing.",
+       "also": [
+        "I'm standing and singing."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ζωγραφίζετε;",
+       "en": "Are you drawing?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ναι, ζωγραφίζουμε, αλλά η Μαίρη παίζει.",
+       "en": "Yes, we are drawing, but Mary is playing.",
+       "also": [
+        "Yes, we're drawing, but Mary is playing."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Τι κάνετε;",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ερχόμαστε και απαντάμε.",
+       "en": "We are coming and answering.",
+       "also": [
+        "We're coming and answering."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ποιος πηγαίνει;",
+       "en": "Who is going?",
+       "also": [
+        "Who's going?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Εμείς πηγαίνουμε.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

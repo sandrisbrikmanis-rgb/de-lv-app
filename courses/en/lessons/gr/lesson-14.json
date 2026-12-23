@@ -1,0 +1,651 @@
+{
+ "id": "lesson14",
+ "title": "Μάθημα 14",
+ "subtitle": "have to / must, want to, like",
+ "intro": "Δέκατο τέταρτο μάθημα: have to και must (πρέπει), want to (θέλω να) και like (μου αρέσει).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Κείμενο / Ανάγνωση",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have to study because I want to make progress.",
+       "lv": "Εγώ πρέπει να μελετάω, γιατί θέλω να προοδεύσω."
+      },
+      {
+       "id": "d.2",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Εσύ πρέπει να μελετάς, γιατί θέλεις να προοδεύσεις."
+      },
+      {
+       "id": "d.3",
+       "en": "He has to study because he wants to make progress.",
+       "lv": "Αυτός πρέπει να μελετάει, γιατί θέλει να προοδεύσει."
+      },
+      {
+       "id": "d.4",
+       "en": "She has to study because she wants to make progress.",
+       "lv": "Αυτή πρέπει να μελετάει, γιατί θέλει να προοδεύσει."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has to study because he wants to make progress.",
+       "lv": "Το παιδί πρέπει να μελετάει, γιατί θέλει να προοδεύσει."
+      },
+      {
+       "id": "d.6",
+       "en": "We have to study because we want to make progress.",
+       "lv": "Εμείς πρέπει να μελετάμε, γιατί θέλουμε να προοδεύσουμε."
+      },
+      {
+       "id": "d.7",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Εσείς πρέπει να μελετάτε, γιατί θέλετε να προοδεύσετε."
+      },
+      {
+       "id": "d.8",
+       "en": "They have to study because they want to make progress.",
+       "lv": "Αυτοί πρέπει να μελετούν, γιατί θέλουν να προοδεύσουν."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "lv": "Εγώ δεν θέλω να φάω τη σούπα, γιατί δεν μου αρέσει."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Εσύ δεν θέλεις να φας τη σούπα, γιατί δεν σου αρέσει."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not want to eat the soup because he does not like it.",
+       "lv": "Αυτός δεν θέλει να φάει τη σούπα, γιατί δεν του αρέσει."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not want to eat the soup because she does not like it.",
+       "lv": "Αυτή δεν θέλει να φάει τη σούπα, γιατί δεν της αρέσει."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not want to eat the soup because he does not like it.",
+       "lv": "Το παιδί δεν θέλει να φάει τη σούπα, γιατί δεν του αρέσει."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not want to eat the soup because we do not like it.",
+       "lv": "Εμείς δεν θέλουμε να φάμε τη σούπα, γιατί δεν μας αρέσει."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Εσείς δεν θέλετε να φάτε τη σούπα, γιατί δεν σας αρέσει."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not want to eat the soup because they do not like it.",
+       "lv": "Αυτοί δεν θέλουν να φάνε τη σούπα, γιατί δεν τους αρέσει."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "have to",
+       "lv": "πρέπει να, είμαι αναγκασμένος να",
+       "ipa": "χæφ του"
+      },
+      {
+       "id": "v.2",
+       "en": "I have to",
+       "lv": "εγώ πρέπει να (κάνω κάτι)",
+       "ipa": "αϊ χæφ του"
+      },
+      {
+       "id": "v.3",
+       "en": "you have to",
+       "lv": "εσύ πρέπει να (κάνεις κάτι)",
+       "ipa": "γιου: χæφ του"
+      },
+      {
+       "id": "v.4",
+       "en": "he has to",
+       "lv": "αυτός πρέπει να (κάνει κάτι)",
+       "ipa": "χι: χæς του"
+      },
+      {
+       "id": "v.5",
+       "en": "she has to",
+       "lv": "αυτή πρέπει να (κάνει κάτι)",
+       "ipa": "σhι: χæς του"
+      },
+      {
+       "id": "v.6",
+       "en": "we have to",
+       "lv": "εμείς πρέπει να (κάνουμε κάτι)",
+       "ipa": "ουι: χæφ του"
+      },
+      {
+       "id": "v.7",
+       "en": "you have to",
+       "lv": "εσείς πρέπει να (κάνετε κάτι)",
+       "ipa": "γιου: χæφ του"
+      },
+      {
+       "id": "v.8",
+       "en": "they have to",
+       "lv": "αυτοί πρέπει να (κάνουν κάτι)",
+       "ipa": "δεϊ χæφ του"
+      },
+      {
+       "id": "v.9",
+       "en": "study",
+       "lv": "μελετώ, διαβάζω",
+       "ipa": "ΣΤΑντι"
+      },
+      {
+       "id": "v.10",
+       "en": "make progress",
+       "lv": "προοδεύω, προχωρώ",
+       "ipa": "μεϊκ ΠΡΟΟΥγκρες"
+      },
+      {
+       "id": "v.11",
+       "en": "want to",
+       "lv": "θέλω να (κάνω κάτι)",
+       "ipa": "ουον-τ του"
+      },
+      {
+       "id": "v.12",
+       "en": "I want to",
+       "lv": "εγώ θέλω",
+       "ipa": "αϊ ουον-τ του"
+      },
+      {
+       "id": "v.13",
+       "en": "you want to",
+       "lv": "εσύ θέλεις",
+       "ipa": "γιου: ουον-τ του"
+      },
+      {
+       "id": "v.14",
+       "en": "he wants to",
+       "lv": "αυτός θέλει",
+       "ipa": "χι: ουον-τς του"
+      },
+      {
+       "id": "v.15",
+       "en": "she wants to",
+       "lv": "αυτή θέλει",
+       "ipa": "σhι: ουον-τς του"
+      },
+      {
+       "id": "v.16",
+       "en": "we want to",
+       "lv": "εμείς θέλουμε",
+       "ipa": "ουι: ουον-τ του"
+      },
+      {
+       "id": "v.17",
+       "en": "you want to",
+       "lv": "εσείς θέλετε",
+       "ipa": "γιου: ουον-τ του"
+      },
+      {
+       "id": "v.18",
+       "en": "they want to",
+       "lv": "αυτοί / αυτές θέλουν",
+       "ipa": "δεϊ ουον-τ του"
+      },
+      {
+       "id": "v.19",
+       "en": "like",
+       "lv": "μου αρέσει",
+       "ipa": "λαϊκ"
+      },
+      {
+       "id": "v.20",
+       "en": "I like it",
+       "lv": "αυτό μου αρέσει",
+       "ipa": "αϊ λαϊκ ιτ"
+      },
+      {
+       "id": "v.21",
+       "en": "I do not like it",
+       "lv": "αυτό δεν μου αρέσει",
+       "ipa": "αϊ ντου: νοτ λαϊκ ιτ"
+      },
+      {
+       "id": "v.22",
+       "en": "the soup",
+       "lv": "η σούπα",
+       "ipa": "δε σου:π"
+      },
+      {
+       "id": "v.23",
+       "en": "eat",
+       "lv": "τρώω",
+       "ipa": "ι:τ"
+      },
+      {
+       "id": "v.24",
+       "en": "me",
+       "lv": "σε μένα, μου· εμένα, με",
+       "ipa": "μι:"
+      },
+      {
+       "id": "v.25",
+       "en": "you",
+       "lv": "σε σένα, σου· εσένα, σε",
+       "ipa": "γιου:"
+      },
+      {
+       "id": "v.26",
+       "en": "him, her",
+       "lv": "σε αυτόν, του· αυτόν, τον· σε αυτήν, της· αυτήν, την",
+       "ipa": "χιμ, χε:"
+      },
+      {
+       "id": "v.27",
+       "en": "us",
+       "lv": "σε εμάς, μας· εμάς, μας",
+       "ipa": "ας"
+      },
+      {
+       "id": "v.28",
+       "en": "you",
+       "lv": "σε εσάς, σας· εσάς, σας",
+       "ipa": "γιου:"
+      },
+      {
+       "id": "v.29",
+       "en": "them",
+       "lv": "σε αυτούς, σε αυτές, τους· αυτούς, τους, αυτές, τις",
+       "ipa": "δεμ"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "γιατί, επειδή",
+       "ipa": "μπιΚΟΖ"
+      },
+      {
+       "id": "v.31",
+       "en": "today",
+       "lv": "σήμερα",
+       "ipa": "τεΝΤΕΪ"
+      },
+      {
+       "id": "v.32",
+       "en": "buy",
+       "lv": "αγοράζω",
+       "ipa": "μπαϊ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "*have to* — πρέπει να",
+     "id": "g-haveto",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Το *have to* + βασικός τύπος του ρήματος σημαίνει «πρέπει να». Στα ελληνικά το «πρέπει» μένει ίδιο, αλλά στα αγγλικά αρχίζουμε με το πρόσωπο: *I have to study*. Μετά από *he* και *she* λέμε *has to*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have to study",
+       "lv": "εγώ πρέπει να μελετήσω"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have to study",
+       "lv": "εσύ πρέπει να μελετήσεις"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has to study",
+       "lv": "αυτός / αυτή πρέπει να μελετήσει"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have to study",
+       "lv": "εμείς πρέπει να μελετήσουμε"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have to study",
+       "lv": "εσείς πρέπει να μελετήσετε"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have to study",
+       "lv": "αυτοί / αυτές πρέπει να μελετήσουν"
+      },
+      {
+       "id": "g1.7",
+       "en": "Do you have to study?",
+       "lv": "Πρέπει να μελετήσεις;"
+      }
+     ]
+    },
+    {
+     "title": "*must* — και αυτό «πρέπει να»",
+     "id": "g-must",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Το *must* (μαστ) σημαίνει σχεδόν το ίδιο με το *have to*, μόνο που ακούγεται πιο αυστηρό. Είναι ίδιο για όλα τα πρόσωπα και μετά από αυτό δεν υπάρχει *to*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I must study.",
+       "lv": "Πρέπει να μελετήσω."
+      },
+      {
+       "id": "g2.3",
+       "en": "He must study.",
+       "lv": "Αυτός πρέπει να μελετήσει."
+      },
+      {
+       "id": "g2.4",
+       "lv": "Πρόσεξε την άρνηση: *You do not have to come.* — Δεν χρειάζεται να έρθεις. Αλλά *You must not come.* — Δεν επιτρέπεται να έρθεις."
+      }
+     ]
+    },
+    {
+     "title": "*want to* — θέλω να",
+     "id": "g-want",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Όταν θέλουμε να κάνουμε κάτι, λέμε *want to* + βασικός τύπος. Όταν θέλουμε ένα πράγμα, δεν υπάρχει *to*: *I want the soup.* — Θέλω τη σούπα."
+      },
+      {
+       "id": "g3.1",
+       "en": "I want to eat",
+       "lv": "εγώ θέλω να φάω"
+      },
+      {
+       "id": "g3.2",
+       "en": "you want to eat",
+       "lv": "εσύ θέλεις να φας"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she wants to eat",
+       "lv": "αυτός / αυτή θέλει να φάει"
+      },
+      {
+       "id": "g3.4",
+       "en": "we want to eat",
+       "lv": "εμείς θέλουμε να φάμε"
+      },
+      {
+       "id": "g3.5",
+       "en": "you want to eat",
+       "lv": "εσείς θέλετε να φάτε"
+      },
+      {
+       "id": "g3.6",
+       "en": "they want to eat",
+       "lv": "αυτοί / αυτές θέλουν να φάνε"
+      }
+     ]
+    },
+    {
+     "title": "*like* — μου αρέσει",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Στα ελληνικά λέμε «μου αρέσει η σούπα». Στα αγγλικά το υποκείμενο είναι αυτός στον οποίο αρέσει κάτι: *I like the soup*, όχι *me*. Αυτό που αρέσει μπαίνει μετά το *like*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I like the soup.",
+       "lv": "Μου αρέσει η σούπα."
+      },
+      {
+       "id": "g4.3",
+       "en": "He does not like the soup.",
+       "lv": "Δεν του αρέσει η σούπα."
+      },
+      {
+       "id": "g4.4",
+       "en": "We like the flowers.",
+       "lv": "Μας αρέσουν τα λουλούδια."
+      }
+     ]
+    },
+    {
+     "title": "*me*, *you*, *him* ... μετά το ρήμα",
+     "id": "g-me",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Πριν από το ρήμα έχουμε *I, you, he, she, it, we, they*. Μετά το ρήμα έχουμε *me, you, him, her, it, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I like him. He likes me.",
+       "lv": "Μου αρέσει αυτός. Του αρέσω εγώ."
+      },
+      {
+       "id": "g5.3",
+       "en": "We like her. She likes us.",
+       "lv": "Μας αρέσει αυτή. Της αρέσουμε εμείς."
+      },
+      {
+       "id": "g5.4",
+       "en": "You like them. They like you.",
+       "lv": "Σου αρέσουν αυτοί. Τους αρέσεις εσύ."
+      }
+     ]
+    },
+    {
+     "title": "Σημαντικό",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Στα ελληνικά λέμε συχνά «πρέπει να μελετήσω», «πρέπει να γράψεις», «πρέπει να έρθει». Στα αγγλικά σε τέτοιες προτάσεις χρησιμοποιούμε *have to* ή *must*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I have to study.",
+       "lv": "Πρέπει να μελετήσω."
+      },
+      {
+       "id": "g6.3",
+       "en": "You have to write the letter.",
+       "lv": "Πρέπει να γράψεις το γράμμα."
+      },
+      {
+       "id": "g6.4",
+       "en": "He has to come today.",
+       "lv": "Πρέπει να έρθει σήμερα."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Προφορά",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Στο *have to* το v πριν από t ακούγεται συνήθως σαν φ: (χæφ του). Στο *has to* το s ακούγεται συνήθως σαν σ, όχι σαν ζ: (χæς του)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Το γράμμα u στις λέξεις *study* (ΣΤΑντι), *us* (ας) και *must* (μαστ) προφέρεται σαν βραχύ α."
+      },
+      {
+       "id": "i.3",
+       "lv": "Το γράμμα a στη λέξη *want* προφέρεται σαν βραχύ ο: (ουον-τ)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Τα γράμματα ea στη λέξη *eat* προφέρονται σαν μακρό ι: (ι:τ). Τα γράμματα ou στη λέξη *soup* προφέρονται σαν μακρό ου: (σου:π)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες το στα αγγλικά. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ποιος θέλει να μελετάει με επιμέλεια;",
+       "en": "Who wants to study hard?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Όλοι οι μαθητές θέλουν να μελετούν με επιμέλεια.",
+       "en": "All the pupils want to study hard.",
+       "also": [
+        "All pupils want to study hard."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ποιος πρέπει να έρθει σήμερα;",
+       "en": "Who has to come today?",
+       "also": [
+        "Who must come today?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Πρέπει να έρθω σήμερα.",
+       "en": "I have to come today.",
+       "also": [
+        "I must come today."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Πρέπει να γράψεις το γράμμα.",
+       "en": "You have to write the letter.",
+       "also": [
+        "You have to write a letter.",
+        "You must write the letter.",
+        "You must write a letter."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ποιος πρέπει να μελετάει με επιμέλεια;",
+       "en": "Who has to study hard?",
+       "also": [
+        "Who must study hard?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Οι μαθητές πρέπει να μελετούν με επιμέλεια.",
+       "en": "The pupils have to study hard.",
+       "also": [
+        "The pupils must study hard."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Δεν θέλω να φάω τη σούπα, γιατί δεν μου αρέσει.",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "also": [
+        "I don't want to eat the soup because I don't like it."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ποιος θέλει να φάει τη σούπα;",
+       "en": "Who wants to eat the soup?",
+       "also": [
+        "Who wants to eat soup?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Η Έλλα θέλει να φάει τη σούπα.",
+       "en": "Ella wants to eat the soup.",
+       "also": [
+        "Ella wants to eat soup."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ποιος πρέπει να διαβάσει το βιβλίο;",
+       "en": "Who has to read the book?",
+       "also": [
+        "Who must read the book?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ο αδελφός πρέπει να διαβάσει το βιβλίο.",
+       "en": "The brother has to read the book.",
+       "also": [
+        "The brother must read the book."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Δεν θέλω να τραγουδήσω.",
+       "en": "I do not want to sing.",
+       "also": [
+        "I don't want to sing."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ο πατέρας πρέπει να αγοράσει ένα τραπέζι.",
+       "en": "The father has to buy a table.",
+       "also": [
+        "The father must buy a table."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

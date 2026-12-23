@@ -1,0 +1,861 @@
+{
+ "id": "lesson18",
+ "title": "Μάθημα 18",
+ "subtitle": "προς τα πού; / πού;, to / into / onto, in / on / at",
+ "intro": "Δέκατο όγδοο μάθημα: where? (προς τα πού; και πού;), οι προθέσεις to, into, onto και in, on, at.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Κείμενο / Ανάγνωση",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Where are you going?",
+       "lv": "Πού πηγαίνεις;"
+      },
+      {
+       "id": "d.2",
+       "en": "I am going to the table.",
+       "lv": "Πηγαίνω στο τραπέζι."
+      },
+      {
+       "id": "d.3",
+       "en": "Where are you standing?",
+       "lv": "Πού στέκεσαι;"
+      },
+      {
+       "id": "d.4",
+       "en": "I am standing at the table.",
+       "lv": "Στέκομαι δίπλα στο τραπέζι."
+      },
+      {
+       "id": "d.5",
+       "en": "What are you carrying?",
+       "lv": "Τι κουβαλάς;"
+      },
+      {
+       "id": "d.6",
+       "en": "I am carrying a basket of apples.",
+       "lv": "Κουβαλάω ένα καλάθι με μήλα."
+      },
+      {
+       "id": "d.7",
+       "en": "Where are you putting the basket?",
+       "lv": "Πού βάζεις το καλάθι;"
+      },
+      {
+       "id": "d.8",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Βάζω το καλάθι πάνω στον πάγκο."
+      },
+      {
+       "id": "d.9",
+       "en": "Where is the basket?",
+       "lv": "Πού βρίσκεται το καλάθι;"
+      },
+      {
+       "id": "d.10",
+       "en": "The basket is on the bench.",
+       "lv": "Το καλάθι βρίσκεται πάνω στον πάγκο."
+      },
+      {
+       "id": "d.11",
+       "en": "There is a small basket on the floor.",
+       "lv": "Στο πάτωμα υπάρχει ένα καλαθάκι."
+      },
+      {
+       "id": "d.12",
+       "en": "Where are you putting the ten apples?",
+       "lv": "Πού βάζεις τα δέκα μήλα;"
+      },
+      {
+       "id": "d.13",
+       "en": "I am putting the ten apples into the small basket.",
+       "lv": "Βάζω τα δέκα μήλα μέσα στο καλαθάκι."
+      },
+      {
+       "id": "d.14",
+       "en": "Where are the apples?",
+       "lv": "Πού είναι τα μήλα;"
+      },
+      {
+       "id": "d.15",
+       "en": "The apples are in the small basket.",
+       "lv": "Τα μήλα είναι μέσα στο καλαθάκι."
+      },
+      {
+       "id": "d.16",
+       "en": "There is a bucket of water on the floor.",
+       "lv": "Στο πάτωμα υπάρχει ένας κουβάς με νερό."
+      },
+      {
+       "id": "d.17",
+       "en": "Pour the water into the jug!",
+       "lv": "Ρίξε το νερό στην κανάτα!"
+      },
+      {
+       "id": "d.18",
+       "en": "Where are you pouring the water?",
+       "lv": "Πού ρίχνεις το νερό;"
+      },
+      {
+       "id": "d.19",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Ρίχνω το νερό στην κανάτα."
+      },
+      {
+       "id": "d.20",
+       "en": "Where is the water now?",
+       "lv": "Πού είναι τώρα το νερό;"
+      },
+      {
+       "id": "d.21",
+       "en": "The water is in the jug now.",
+       "lv": "Το νερό είναι τώρα μέσα στην κανάτα."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "where … (to)?",
+       "lv": "πού; (προς τα πού;)",
+       "ipa": "ουεα … (του)"
+      },
+      {
+       "id": "v.2",
+       "en": "where?",
+       "lv": "πού;",
+       "ipa": "ουεα"
+      },
+      {
+       "id": "v.3",
+       "en": "carry",
+       "lv": "κουβαλώ",
+       "ipa": "ΚÆρι"
+      },
+      {
+       "id": "v.4",
+       "en": "I carry",
+       "lv": "εγώ κουβαλώ",
+       "ipa": "αϊ ΚÆρι"
+      },
+      {
+       "id": "v.5",
+       "en": "you carry",
+       "lv": "εσύ κουβαλάς",
+       "ipa": "γιου: ΚÆρι"
+      },
+      {
+       "id": "v.6",
+       "en": "he / she carries",
+       "lv": "αυτός / αυτή κουβαλάει",
+       "ipa": "χι: / σhι: ΚÆριζ"
+      },
+      {
+       "id": "v.7",
+       "en": "the basket",
+       "lv": "το καλάθι",
+       "ipa": "δε ΜΠΑ:σκιτ"
+      },
+      {
+       "id": "v.8",
+       "en": "the baskets",
+       "lv": "τα καλάθια",
+       "ipa": "δε ΜΠΑ:σκιτς"
+      },
+      {
+       "id": "v.9",
+       "en": "the small basket",
+       "lv": "το καλαθάκι",
+       "ipa": "δε σμο:λ ΜΠΑ:σκιτ"
+      },
+      {
+       "id": "v.10",
+       "en": "put",
+       "lv": "βάζω, τοποθετώ",
+       "ipa": "πουτ"
+      },
+      {
+       "id": "v.11",
+       "en": "I put",
+       "lv": "εγώ βάζω",
+       "ipa": "αϊ πουτ"
+      },
+      {
+       "id": "v.12",
+       "en": "put in, put into",
+       "lv": "βάζω μέσα",
+       "ipa": "πουτ ιν, πουτ ΙΝτου"
+      },
+      {
+       "id": "v.13",
+       "en": "the water",
+       "lv": "το νερό",
+       "ipa": "δε ΟΥΟ:τα"
+      },
+      {
+       "id": "v.14",
+       "en": "pour",
+       "lv": "χύνω, ρίχνω (υγρό)",
+       "ipa": "πο:"
+      },
+      {
+       "id": "v.15",
+       "en": "the jug",
+       "lv": "η κανάτα",
+       "ipa": "δε τζhαγκ"
+      },
+      {
+       "id": "v.16",
+       "en": "the jugs",
+       "lv": "οι κανάτες",
+       "ipa": "δε τζhαγκζ"
+      },
+      {
+       "id": "v.17",
+       "en": "now",
+       "lv": "τώρα",
+       "ipa": "ναου"
+      },
+      {
+       "id": "v.18",
+       "en": "at, by",
+       "lv": "δίπλα σε, κοντά σε",
+       "ipa": "æτ, μπαϊ"
+      },
+      {
+       "id": "v.19",
+       "en": "in",
+       "lv": "μέσα σε (πού;)",
+       "ipa": "ιν"
+      },
+      {
+       "id": "v.27",
+       "en": "into",
+       "lv": "μέσα σε (προς τα πού;)",
+       "ipa": "ΙΝτου"
+      },
+      {
+       "id": "v.20",
+       "en": "on, onto",
+       "lv": "πάνω σε (στην επιφάνεια)",
+       "ipa": "ον, ΟΝτου"
+      },
+      {
+       "id": "v.21",
+       "en": "to",
+       "lv": "σε, προς (κατεύθυνση)",
+       "ipa": "του"
+      },
+      {
+       "id": "v.22",
+       "en": "the table",
+       "lv": "το τραπέζι",
+       "ipa": "δε ΤΕΪμπλ"
+      },
+      {
+       "id": "v.23",
+       "en": "the bench",
+       "lv": "ο πάγκος, το παγκάκι",
+       "ipa": "δε μπεν-τσh"
+      },
+      {
+       "id": "v.24",
+       "en": "the floor",
+       "lv": "το πάτωμα",
+       "ipa": "δε φλο:"
+      },
+      {
+       "id": "v.25",
+       "en": "the bucket",
+       "lv": "ο κουβάς",
+       "ipa": "δε ΜΠΑκιτ"
+      },
+      {
+       "id": "v.26",
+       "en": "the school bag",
+       "lv": "η σάκα (του σχολείου)",
+       "ipa": "δε σκου:λ μπæγκ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "Προς τα πού; και πού; — *where?*",
+     "id": "g-where",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Το *where?* σημαίνει στα αγγλικά και «προς τα πού;» και «πού;», όπως και το ελληνικό «πού;». Τη διαφορά τη δείχνουν το ρήμα και η πρόθεση: για κατεύθυνση *to*, *into*, *onto*, για θέση *in*, *on*, *at*."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Το «προς τα πού;» το ρωτάμε στα αγγλικά όπως το «πού;»: *Where are you going?* — Πού πηγαίνεις; Στον προφορικό λόγο ακούγεται καμιά φορά *to* στο τέλος, αλλά είναι καλύτερα να μην το λες."
+      }
+     ]
+    },
+    {
+     "title": "Προς τα πού; — *to*",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Αν το ρήμα δείχνει κατεύθυνση (πηγαίνω, έρχομαι, τρέχω προς κάποιο μέρος), χρησιμοποιούμε *to*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I am going to the table.",
+       "lv": "Πηγαίνω στο τραπέζι."
+      },
+      {
+       "id": "g2.2",
+       "en": "The children are going to the forest.",
+       "lv": "Τα παιδιά πηγαίνουν στο δάσος."
+      },
+      {
+       "id": "g2.3",
+       "en": "The farmer is going to the kitchen.",
+       "lv": "Η αγρότισσα πηγαίνει στην κουζίνα."
+      }
+     ]
+    },
+    {
+     "title": "Πού; — *in*, *on*, *at*",
+     "id": "g-in",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Αν το ρήμα δείχνει θέση, χρησιμοποιούμε *in* (μέσα σε), *on* (πάνω σε, στην επιφάνεια) ή *at* (δίπλα σε, κοντά σε)."
+      },
+      {
+       "id": "g3.1",
+       "en": "The basket is on the bench.",
+       "lv": "Το καλάθι βρίσκεται πάνω στον πάγκο."
+      },
+      {
+       "id": "g3.2",
+       "en": "The apples are in the small basket.",
+       "lv": "Τα μήλα είναι μέσα στο καλαθάκι."
+      },
+      {
+       "id": "g3.3",
+       "en": "I am standing at the table.",
+       "lv": "Στέκομαι δίπλα στο τραπέζι."
+      }
+     ]
+    },
+    {
+     "title": "Βάζω κάπου, βάζω μέσα, ρίχνω μέσα",
+     "id": "g-put",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Αν κάτι καταλήγει μέσα, λέμε *into*· αν καταλήγει πάνω σε μια επιφάνεια, λέμε *onto*. Μετά το *put* συχνά αρκούν το *in* και το *on*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Βάζω το καλάθι πάνω στον πάγκο."
+      },
+      {
+       "id": "g4.3",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Ρίχνω το νερό στην κανάτα."
+      },
+      {
+       "id": "g4.4",
+       "en": "I am putting the exercise books into the school bag.",
+       "lv": "Βάζω τα τετράδια μέσα στη σάκα."
+      },
+      {
+       "id": "g4.5",
+       "en": "The dog is jumping onto the bench.",
+       "lv": "Ο σκύλος πηδάει πάνω στον πάγκο."
+      }
+     ]
+    },
+    {
+     "title": "*at*, *by* και *on top of*",
+     "id": "g-by",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "at the table",
+       "lv": "δίπλα στο τραπέζι"
+      },
+      {
+       "id": "g5.2",
+       "en": "by the tree",
+       "lv": "δίπλα στο δέντρο"
+      },
+      {
+       "id": "g5.3",
+       "en": "on top of the wardrobe",
+       "lv": "πάνω στην ντουλάπα"
+      },
+      {
+       "id": "g5.4",
+       "lv": "Το *by* σημαίνει «δίπλα σε, κοντά σε». Το *on top of* το χρησιμοποιούμε όταν πρέπει να πούμε καθαρά ότι κάτι βρίσκεται στο πιο πάνω μέρος."
+      }
+     ]
+    },
+    {
+     "title": "Ρήματα για το «προς τα πού;»",
+     "id": "g-virz",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Αυτά τα ρήματα δείχνουν συχνά κατεύθυνση: μετά από αυτά έρχεται *to*, *into* ή *onto*."
+      },
+      {
+       "id": "g6.1",
+       "en": "go",
+       "lv": "πηγαίνω"
+      },
+      {
+       "id": "g6.2",
+       "en": "come",
+       "lv": "έρχομαι"
+      },
+      {
+       "id": "g6.3",
+       "en": "run",
+       "lv": "τρέχω"
+      },
+      {
+       "id": "g6.4",
+       "en": "fly",
+       "lv": "πετώ"
+      },
+      {
+       "id": "g6.5",
+       "en": "jump",
+       "lv": "πηδώ"
+      },
+      {
+       "id": "g6.6",
+       "en": "climb",
+       "lv": "ανεβαίνω"
+      }
+     ]
+    },
+    {
+     "title": "Ρήματα για το «πού;»",
+     "id": "g-vieta",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Αυτά τα ρήματα δείχνουν συχνά θέση: μετά από αυτά έρχεται *in*, *on* ή *at*."
+      },
+      {
+       "id": "g7.1",
+       "en": "be",
+       "lv": "είμαι, βρίσκομαι"
+      },
+      {
+       "id": "g7.2",
+       "en": "work",
+       "lv": "δουλεύω"
+      },
+      {
+       "id": "g7.3",
+       "en": "live",
+       "lv": "ζω"
+      },
+      {
+       "id": "g7.4",
+       "en": "sit",
+       "lv": "κάθομαι"
+      },
+      {
+       "id": "g7.5",
+       "en": "play",
+       "lv": "παίζω"
+      },
+      {
+       "id": "g7.6",
+       "en": "stand",
+       "lv": "στέκομαι"
+      }
+     ]
+    },
+    {
+     "title": "Χωρίς *to*",
+     "id": "g-home",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Πριν από το *home* (σπίτι), το *here* (εδώ) και το *there* (εκεί) δεν βάζουμε *to* για την κατεύθυνση: *I am going home.* — Πηγαίνω σπίτι. *Come here!* — Έλα εδώ!"
+      }
+     ]
+    },
+    {
+     "title": "Λέξεις για υλικά",
+     "id": "g-viela",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Οι λέξεις για υλικά (νερό, γάλα κ.λπ.) χρησιμοποιούνται συνήθως χωρίς άρθρο."
+      },
+      {
+       "id": "g9.2",
+       "en": "I drink milk.",
+       "lv": "Πίνω γάλα."
+      },
+      {
+       "id": "g9.3",
+       "en": "There is water in the bucket.",
+       "lv": "Στον κουβά έχει νερό."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Αν μιλάμε για συγκεκριμένη ποσότητα ενός υλικού, χρησιμοποιούμε *the*."
+      },
+      {
+       "id": "g9.5",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Ρίχνω το νερό στην κανάτα."
+      },
+      {
+       "id": "g9.6",
+       "lv": "Ένα δοχείο με το περιεχόμενό του το λέμε με *of*: *a basket of apples* — ένα καλάθι με μήλα, *a bucket of water* — ένας κουβάς με νερό."
+      }
+     ]
+    },
+    {
+     "title": "*in* + τόπος στα ελληνικά",
+     "id": "g-lok",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "Το *in* + τόπος είναι στα ελληνικά συνήθως «σε» (στον, στην, στο) ή «μέσα σε»."
+      },
+      {
+       "id": "g10.2",
+       "en": "in the bucket",
+       "lv": "στον κουβά"
+      },
+      {
+       "id": "g10.3",
+       "en": "in the room",
+       "lv": "στο δωμάτιο"
+      }
+     ]
+    },
+    {
+     "title": "*put* και *carry*",
+     "id": "g-putf",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "Στο *put* πριν από το -ing διπλασιάζεται το γράμμα t: *putting*. Στο ρήμα *carry* μετά από *he* και *she* το y γίνεται ie: *he carries*."
+      },
+      {
+       "id": "g11.1",
+       "en": "I put",
+       "lv": "εγώ βάζω"
+      },
+      {
+       "id": "g11.2",
+       "en": "you put",
+       "lv": "εσύ βάζεις"
+      },
+      {
+       "id": "g11.3",
+       "en": "he / she puts",
+       "lv": "αυτός / αυτή βάζει"
+      },
+      {
+       "id": "g11.4",
+       "en": "we put",
+       "lv": "εμείς βάζουμε"
+      },
+      {
+       "id": "g11.5",
+       "en": "you put",
+       "lv": "εσείς βάζετε"
+      },
+      {
+       "id": "g11.6",
+       "en": "they put",
+       "lv": "αυτοί / αυτές βάζουν"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Προφορά",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Στη λέξη *where* το γράμμα h δεν προφέρεται: *where* (ουεα)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Το γράμμα u στη λέξη *put* ακούγεται σαν ου, αλλά στις λέξεις *jug* και *bucket* ακούγεται σαν βραχύ α: *put* (πουτ), *jug* (τζhαγκ), *bucket* (ΜΠΑκιτ)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Το γράμμα j ακούγεται σαν παχύ τζ (τζh): *jug* (τζhαγκ), *jump* (τζhαμ-π)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Τα γράμματα our στη λέξη *pour* ακούγονται σαν μακρό ο: *pour* (πο:)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Στο τέλος της λέξης *climb* το b δεν προφέρεται: *climb* (κλαϊμ)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Άσκηση",
+   "intro": "Προς τα πού πηγαίνει; — *to*. Πού το βάζει; — *on*. Πού είναι; — *in*, *on*, *at* ή *by*. Απάντησε στην ερώτηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Where is the girl going? (the forest, the garden, the meadow, the yard) → The girl is going to the forest, to the garden, to the meadow, to the yard.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.2",
+       "en": "Where is she playing? (the forest, the garden, the meadow, the yard) → She is playing in the forest, in the garden, in the meadow, in the yard.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.3",
+       "en": "Where is the farmer going? (the kitchen, the room, the hall, the cellar) → The farmer is going to the kitchen, to the room, to the hall, to the cellar.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.4",
+       "en": "Where is she working? (the kitchen, the room, the hall, the cellar) → She is working in the kitchen, in the room, in the hall, in the cellar.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.5",
+       "en": "Where are you putting the plate? (the bench, the chair, the table, the windowsill) → I am putting the plate on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.6",
+       "en": "Where is the plate? (the bench, the chair, the table, the windowsill) → The plate is on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.7",
+       "en": "Where is the man going? (this window, that table, the wall, the tree) → The man is going to this window, to that table, to the wall, to the tree.",
+       "lv": "ερώτηση → απάντηση"
+      },
+      {
+       "id": "u.8",
+       "en": "Where is the man standing? (this window, that table, the wall, the tree) → The man is standing at this window, at that table, by the wall, by the tree.",
+       "lv": "ερώτηση → απάντηση"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες το στα αγγλικά. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Πού πηγαίνει ο επιστάτης;",
+       "en": "Where is the caretaker going?",
+       "also": [
+        "Where's the caretaker going?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Μπαίνει στο δωμάτιο.",
+       "en": "He is going into the room.",
+       "also": [
+        "He's going into the room.",
+        "He is going to the room."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Πού δουλεύει;",
+       "en": "Where is he working?",
+       "also": [
+        "Where's he working?",
+        "Where does he work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Δουλεύει στο δωμάτιο.",
+       "en": "He is working in the room.",
+       "also": [
+        "He's working in the room.",
+        "He works in the room."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ο άντρας βάζει τον πάγκο δίπλα στο παράθυρο.",
+       "en": "The man is putting the bench by the window.",
+       "also": [
+        "The man is putting the bench at the window.",
+        "The man is putting the bench next to the window."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ο πάγκος βρίσκεται δίπλα στο παράθυρο.",
+       "en": "The bench is by the window.",
+       "also": [
+        "The bench is at the window.",
+        "The bench is next to the window."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Τα παιδιά πηγαίνουν στο δάσος.",
+       "en": "The children are going to the forest.",
+       "also": [
+        "The children are going into the forest."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Μαζεύουν μούρα στο δάσος.",
+       "en": "They are picking berries in the forest.",
+       "also": [
+        "They're picking berries in the forest."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Βρίσκουν πολλά μούρα στο δάσος.",
+       "en": "They are finding a lot of berries in the forest.",
+       "also": [
+        "They're finding a lot of berries in the forest.",
+        "They find a lot of berries in the forest.",
+        "They find many berries in the forest."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Η μητέρα βάζει το καλάθι πάνω στην ντουλάπα.",
+       "en": "The mother is putting the basket on top of the wardrobe.",
+       "also": [
+        "The mother is putting the basket on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Το καλάθι βρίσκεται πάνω στην ντουλάπα.",
+       "en": "The basket is on top of the wardrobe.",
+       "also": [
+        "The basket is on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ο μαθητής βάζει τα τετράδια μέσα στη σάκα.",
+       "en": "The pupil is putting the exercise books into the school bag.",
+       "also": [
+        "The pupil is putting the exercise books in the school bag.",
+        "The pupil is putting his exercise books into his school bag."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Πού είναι τα τετράδια;",
+       "en": "Where are the exercise books?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Τα τετράδια είναι τώρα μέσα στη σάκα.",
+       "en": "The exercise books are in the school bag now.",
+       "also": [
+        "The exercise books are now in the school bag.",
+        "Now the exercise books are in the school bag."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Πού πηγαίνει ο δάσκαλος;",
+       "en": "Where is the teacher going?",
+       "also": [
+        "Where's the teacher going?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Πηγαίνει στην τάξη.",
+       "en": "He is going into the classroom.",
+       "also": [
+        "He's going into the classroom.",
+        "He is going to the classroom."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Πού κάθεται ο δάσκαλος;",
+       "en": "Where is the teacher sitting?",
+       "also": [
+        "Where's the teacher sitting?"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ο δάσκαλος κάθεται στην τάξη.",
+       "en": "The teacher is sitting in the classroom."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

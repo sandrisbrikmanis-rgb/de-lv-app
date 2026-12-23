@@ -1,0 +1,864 @@
+{
+ "id": "lesson15",
+ "title": "Μάθημα 15",
+ "subtitle": "should, may, eat, φρούτα",
+ "intro": "Δέκατο πέμπτο μάθημα: should (θα έπρεπε, καθήκον), may (μπορώ, επιτρέπεται), eat (τρώω) και λέξεις για φρούτα.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Κείμενο / Ανάγνωση",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I should not take the knife because I must not peel the apple.",
+       "lv": "Εγώ δεν θα έπρεπε να πάρω το μαχαίρι, γιατί δεν μου επιτρέπεται να ξεφλουδίσω το μήλο."
+      },
+      {
+       "id": "d.2",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Εσύ δεν θα έπρεπε να πάρεις το μαχαίρι, γιατί δεν σου επιτρέπεται να ξεφλουδίσεις το μήλο."
+      },
+      {
+       "id": "d.3",
+       "en": "He should not take the knife because he must not peel the apple.",
+       "lv": "Αυτός δεν θα έπρεπε να πάρει το μαχαίρι, γιατί δεν του επιτρέπεται να ξεφλουδίσει το μήλο."
+      },
+      {
+       "id": "d.4",
+       "en": "She should not take the knife because she must not peel the apple.",
+       "lv": "Αυτή δεν θα έπρεπε να πάρει το μαχαίρι, γιατί δεν της επιτρέπεται να ξεφλουδίσει το μήλο."
+      },
+      {
+       "id": "d.5",
+       "en": "The child should not take the knife because the child must not peel the apple.",
+       "lv": "Το παιδί δεν θα έπρεπε να πάρει το μαχαίρι, γιατί δεν του επιτρέπεται να ξεφλουδίσει το μήλο."
+      },
+      {
+       "id": "d.6",
+       "en": "We should not take the knife because we must not peel the apple.",
+       "lv": "Εμείς δεν θα έπρεπε να πάρουμε το μαχαίρι, γιατί δεν μας επιτρέπεται να ξεφλουδίσουμε το μήλο."
+      },
+      {
+       "id": "d.7",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Εσείς δεν θα έπρεπε να πάρετε το μαχαίρι, γιατί δεν σας επιτρέπεται να ξεφλουδίσετε το μήλο."
+      },
+      {
+       "id": "d.8",
+       "en": "They should not take the knife because they must not peel the apple.",
+       "lv": "Αυτοί δεν θα έπρεπε να πάρουν το μαχαίρι, γιατί δεν τους επιτρέπεται να ξεφλουδίσουν το μήλο."
+      },
+      {
+       "id": "d.9",
+       "en": "Fred, do you see the apples over there?",
+       "lv": "Φρεντ, βλέπεις εκεί τα μήλα;"
+      },
+      {
+       "id": "d.10",
+       "en": "May I take a knife?",
+       "lv": "Μπορώ να πάρω ένα μαχαίρι;"
+      },
+      {
+       "id": "d.11",
+       "en": "Yes, take a knife!",
+       "lv": "Ναι, πάρε ένα μαχαίρι!"
+      },
+      {
+       "id": "d.12",
+       "en": "What is the boy doing?",
+       "lv": "Τι κάνει το αγόρι;"
+      },
+      {
+       "id": "d.13",
+       "en": "He is taking a knife.",
+       "lv": "Παίρνει ένα μαχαίρι."
+      },
+      {
+       "id": "d.14",
+       "en": "May Jack peel an apple?",
+       "lv": "Μπορεί ο Τζακ να ξεφλουδίσει ένα μήλο;"
+      },
+      {
+       "id": "d.15",
+       "en": "Yes, he may peel an apple.",
+       "lv": "Ναι, μπορεί να ξεφλουδίσει ένα μήλο."
+      },
+      {
+       "id": "d.16",
+       "en": "May Carol and Robert also peel an apple and cut it in half?",
+       "lv": "Μπορούν και η Κάρολ και ο Ρόμπερτ να ξεφλουδίσουν ένα μήλο και να το κόψουν στα δύο;"
+      },
+      {
+       "id": "d.17",
+       "en": "Yes, they may peel the apple and cut it in half.",
+       "lv": "Ναι, μπορούν να ξεφλουδίσουν το μήλο και να το κόψουν στα δύο."
+      },
+      {
+       "id": "d.18",
+       "en": "What do the children like eating?",
+       "lv": "Τι αρέσει στα παιδιά να τρώνε;"
+      },
+      {
+       "id": "d.19",
+       "en": "The children like eating apples, pears, plums and cherries.",
+       "lv": "Στα παιδιά αρέσει να τρώνε μήλα, αχλάδια, δαμάσκηνα και κεράσια."
+      },
+      {
+       "id": "d.20",
+       "en": "Eat the apple!",
+       "lv": "Φάε το μήλο!"
+      },
+      {
+       "id": "d.21",
+       "en": "What is Lucy doing?",
+       "lv": "Τι κάνει η Λούσι;"
+      },
+      {
+       "id": "d.22",
+       "en": "She is eating the apple.",
+       "lv": "Τρώει το μήλο."
+      },
+      {
+       "id": "d.23",
+       "en": "Mrs Miller, please eat an apple too!",
+       "lv": "Κυρία Μίλερ, παρακαλώ, φάτε κι εσείς ένα μήλο!"
+      },
+      {
+       "id": "d.24",
+       "en": "Mum, may we eat these pears?",
+       "lv": "Μαμά, μπορούμε να φάμε αυτά τα αχλάδια;"
+      },
+      {
+       "id": "d.25",
+       "en": "No, children, you should not eat these pears; they are not ripe, they are unripe.",
+       "lv": "Όχι, παιδιά, αυτά τα αχλάδια δεν θα έπρεπε να τα φάτε· δεν είναι ώριμα, είναι άγουρα."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "should",
+       "lv": "θα έπρεπε, πρέπει (καθήκον ή συμβουλή)",
+       "ipa": "σhουντ"
+      },
+      {
+       "id": "v.2",
+       "en": "I should",
+       "lv": "εγώ πρέπει να (κάνω κάτι)",
+       "ipa": "αϊ σhουντ"
+      },
+      {
+       "id": "v.3",
+       "en": "you should",
+       "lv": "εσύ πρέπει να (κάνεις κάτι)",
+       "ipa": "γιου: σhουντ"
+      },
+      {
+       "id": "v.4",
+       "en": "he should",
+       "lv": "αυτός πρέπει να (κάνει κάτι)",
+       "ipa": "χι: σhουντ"
+      },
+      {
+       "id": "v.5",
+       "en": "she should",
+       "lv": "αυτή πρέπει να (κάνει κάτι)",
+       "ipa": "σhι: σhουντ"
+      },
+      {
+       "id": "v.6",
+       "en": "we should",
+       "lv": "εμείς πρέπει να (κάνουμε κάτι)",
+       "ipa": "ουι: σhουντ"
+      },
+      {
+       "id": "v.7",
+       "en": "you should",
+       "lv": "εσείς πρέπει να (κάνετε κάτι)",
+       "ipa": "γιου: σhουντ"
+      },
+      {
+       "id": "v.8",
+       "en": "they should",
+       "lv": "αυτοί / αυτές θα έπρεπε",
+       "ipa": "δεϊ σhουντ"
+      },
+      {
+       "id": "v.9",
+       "en": "may",
+       "lv": "μπορώ, μου επιτρέπεται",
+       "ipa": "μεϊ"
+      },
+      {
+       "id": "v.10",
+       "en": "I may",
+       "lv": "εγώ μπορώ, μου επιτρέπεται",
+       "ipa": "αϊ μεϊ"
+      },
+      {
+       "id": "v.11",
+       "en": "you may",
+       "lv": "εσύ μπορείς, σου επιτρέπεται",
+       "ipa": "γιου: μεϊ"
+      },
+      {
+       "id": "v.12",
+       "en": "he may",
+       "lv": "αυτός μπορεί, του επιτρέπεται",
+       "ipa": "χι: μεϊ"
+      },
+      {
+       "id": "v.13",
+       "en": "she may",
+       "lv": "αυτή μπορεί, της επιτρέπεται",
+       "ipa": "σhι: μεϊ"
+      },
+      {
+       "id": "v.14",
+       "en": "we may",
+       "lv": "εμείς μπορούμε, μας επιτρέπεται",
+       "ipa": "ουι: μεϊ"
+      },
+      {
+       "id": "v.15",
+       "en": "you may",
+       "lv": "εσείς μπορείτε, σας επιτρέπεται",
+       "ipa": "γιου: μεϊ"
+      },
+      {
+       "id": "v.16",
+       "en": "they may",
+       "lv": "αυτοί / αυτές μπορούν, τους επιτρέπεται",
+       "ipa": "δεϊ μεϊ"
+      },
+      {
+       "id": "v.43",
+       "en": "must not",
+       "lv": "δεν επιτρέπεται να, απαγορεύεται να",
+       "ipa": "μαστ νοτ"
+      },
+      {
+       "id": "v.17",
+       "en": "not",
+       "lv": "δεν, όχι",
+       "ipa": "νοτ"
+      },
+      {
+       "id": "v.18",
+       "en": "the knife",
+       "lv": "το μαχαίρι",
+       "ipa": "δε ναϊφ"
+      },
+      {
+       "id": "v.19",
+       "en": "the apple",
+       "lv": "το μήλο",
+       "ipa": "δι: æπλ"
+      },
+      {
+       "id": "v.20",
+       "en": "the apples",
+       "lv": "τα μήλα",
+       "ipa": "δι: æπλζ"
+      },
+      {
+       "id": "v.21",
+       "en": "peel",
+       "lv": "ξεφλουδίζω",
+       "ipa": "πι:λ"
+      },
+      {
+       "id": "v.22",
+       "en": "cut in half",
+       "lv": "κόβω στα δύο",
+       "ipa": "κατ ιν χα:φ"
+      },
+      {
+       "id": "v.23",
+       "en": "the pear",
+       "lv": "το αχλάδι",
+       "ipa": "δε πεα"
+      },
+      {
+       "id": "v.24",
+       "en": "the pears",
+       "lv": "τα αχλάδια",
+       "ipa": "δε πεαζ"
+      },
+      {
+       "id": "v.25",
+       "en": "the plum",
+       "lv": "το δαμάσκηνο",
+       "ipa": "δε πλαμ"
+      },
+      {
+       "id": "v.26",
+       "en": "the plums",
+       "lv": "τα δαμάσκηνα",
+       "ipa": "δε πλαμζ"
+      },
+      {
+       "id": "v.27",
+       "en": "the cherry",
+       "lv": "το κεράσι",
+       "ipa": "δε ΤΣhΕρι"
+      },
+      {
+       "id": "v.28",
+       "en": "the cherries",
+       "lv": "τα κεράσια",
+       "ipa": "δε ΤΣhΕριζ"
+      },
+      {
+       "id": "v.29",
+       "en": "I like eating",
+       "lv": "μου αρέσει να τρώω",
+       "ipa": "αϊ λαϊκ Ι:Τινγκ"
+      },
+      {
+       "id": "v.30",
+       "en": "ripe",
+       "lv": "ώριμος, ώριμη",
+       "ipa": "ραϊπ"
+      },
+      {
+       "id": "v.31",
+       "en": "unripe, not ripe",
+       "lv": "άγουρος, άγουρη",
+       "ipa": "ανΡΑΪΠ, νοτ ραϊπ"
+      },
+      {
+       "id": "v.32",
+       "en": "take",
+       "lv": "παίρνω",
+       "ipa": "τεϊκ"
+      },
+      {
+       "id": "v.33",
+       "en": "I take",
+       "lv": "εγώ παίρνω",
+       "ipa": "αϊ τεϊκ"
+      },
+      {
+       "id": "v.34",
+       "en": "you take",
+       "lv": "εσύ παίρνεις",
+       "ipa": "γιου: τεϊκ"
+      },
+      {
+       "id": "v.35",
+       "en": "he takes",
+       "lv": "αυτός παίρνει",
+       "ipa": "χι: τεϊκς"
+      },
+      {
+       "id": "v.36",
+       "en": "eat",
+       "lv": "τρώω",
+       "ipa": "ι:τ"
+      },
+      {
+       "id": "v.37",
+       "en": "I eat",
+       "lv": "εγώ τρώω",
+       "ipa": "αϊ ι:τ"
+      },
+      {
+       "id": "v.38",
+       "en": "you eat",
+       "lv": "εσύ τρως",
+       "ipa": "γιου: ι:τ"
+      },
+      {
+       "id": "v.39",
+       "en": "he eats",
+       "lv": "αυτός τρώει",
+       "ipa": "χι: ι:τς"
+      },
+      {
+       "id": "v.40",
+       "en": "we eat",
+       "lv": "εμείς τρώμε",
+       "ipa": "ουι: ι:τ"
+      },
+      {
+       "id": "v.41",
+       "en": "you eat",
+       "lv": "εσείς τρώτε",
+       "ipa": "γιου: ι:τ"
+      },
+      {
+       "id": "v.42",
+       "en": "they eat",
+       "lv": "αυτοί / αυτές τρώνε",
+       "ipa": "δεϊ ι:τ"
+      },
+      {
+       "id": "v.44",
+       "en": "taste",
+       "lv": "έχω γεύση (για φαγητό)",
+       "ipa": "τεϊστ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "*should* — θα έπρεπε (καθήκον)",
+     "id": "g-should",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Το *should* + βασικός τύπος του ρήματος σημαίνει «πρέπει» ως καθήκον ή συμβουλή: έτσι είναι σωστό ή έτσι ταιριάζει να κάνουμε. Στα ελληνικά λέμε συχνά και «θα έπρεπε»."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Μετά το *should* δεν υπάρχει *to*: *You should eat.* — Θα έπρεπε να φας."
+      }
+     ]
+    },
+    {
+     "title": "Σύγκριση",
+     "id": "g-salid",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "have to",
+       "lv": "πρέπει από ανάγκη"
+      },
+      {
+       "id": "g2.2",
+       "en": "should",
+       "lv": "θα έπρεπε (καθήκον ή συμβουλή)"
+      },
+      {
+       "id": "g2.3",
+       "en": "I have to study.",
+       "lv": "Πρέπει να μελετήσω, γιατί είναι αναγκαίο."
+      },
+      {
+       "id": "g2.4",
+       "en": "I should study.",
+       "lv": "Θα έπρεπε να μελετήσω, γιατί είναι καθήκον μου."
+      }
+     ]
+    },
+    {
+     "title": "Οι τύποι του *should*",
+     "id": "g-shouldf",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Το *should* είναι ίδιο σε όλα τα πρόσωπα. Μετά από *he* και *she* δεν υπάρχει κατάληξη -s."
+      },
+      {
+       "id": "g3.1",
+       "en": "I should",
+       "lv": "εγώ θα έπρεπε"
+      },
+      {
+       "id": "g3.2",
+       "en": "you should",
+       "lv": "εσύ θα έπρεπε"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she should",
+       "lv": "αυτός / αυτή θα έπρεπε"
+      },
+      {
+       "id": "g3.4",
+       "en": "we should",
+       "lv": "εμείς θα έπρεπε"
+      },
+      {
+       "id": "g3.5",
+       "en": "you should",
+       "lv": "εσείς θα έπρεπε"
+      },
+      {
+       "id": "g3.6",
+       "en": "they should",
+       "lv": "αυτοί / αυτές θα έπρεπε"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Στην άρνηση προσθέτουμε *not*, στην ερώτηση το *should* μπαίνει μπροστά. Το *do* δεν χρειάζεται: *You should not eat.* — Δεν θα έπρεπε να φας. *Should I eat?* — Θα έπρεπε να φάω;"
+      }
+     ]
+    },
+    {
+     "title": "*may* — μπορώ, επιτρέπεται",
+     "id": "g-may",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Και το *may* είναι ίδιο σε όλα τα πρόσωπα και μετά από αυτό δεν υπάρχει *to*. Στον προφορικό λόγο λένε συχνά και *can*: *Can I eat?* — Μπορώ να φάω; Το *may* ακούγεται πιο ευγενικό."
+      },
+      {
+       "id": "g4.1",
+       "en": "I may",
+       "lv": "εγώ μπορώ, μου επιτρέπεται"
+      },
+      {
+       "id": "g4.2",
+       "en": "you may",
+       "lv": "εσύ μπορείς, σου επιτρέπεται"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she may",
+       "lv": "αυτός / αυτή μπορεί, επιτρέπεται να"
+      },
+      {
+       "id": "g4.4",
+       "en": "we may",
+       "lv": "εμείς μπορούμε, μας επιτρέπεται"
+      },
+      {
+       "id": "g4.5",
+       "en": "you may",
+       "lv": "εσείς μπορείτε, σας επιτρέπεται"
+      },
+      {
+       "id": "g4.6",
+       "en": "they may",
+       "lv": "αυτοί / αυτές μπορούν, τους επιτρέπεται"
+      }
+     ]
+    },
+    {
+     "title": "Δεν επιτρέπεται — *must not*",
+     "id": "g-mustnot",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Το «δεν επιτρέπεται» είναι στα αγγλικά *must not*. Στον προφορικό λόγο λένε συχνά και *can't*. Και το *may not* είναι σωστό, αλλά μπορεί να το καταλάβει κανείς σαν «ίσως δεν»."
+      },
+      {
+       "id": "g5.2",
+       "en": "You must not eat the cherries.",
+       "lv": "Δεν επιτρέπεται να φας τα κεράσια."
+      },
+      {
+       "id": "g5.3",
+       "en": "You should not eat the cherries.",
+       "lv": "Δεν θα έπρεπε να φας τα κεράσια."
+      },
+      {
+       "id": "g5.4",
+       "en": "You do not have to eat the cherries.",
+       "lv": "Δεν χρειάζεται να φας τα κεράσια (μπορείς και να μην τα φας)."
+      }
+     ]
+    },
+    {
+     "title": "*eat* — τρώω",
+     "id": "g-eat",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Το *eat* είναι ένα συνηθισμένο ρήμα: μετά από *he* και *she* προσθέτουμε -s."
+      },
+      {
+       "id": "g6.1",
+       "en": "I eat",
+       "lv": "εγώ τρώω"
+      },
+      {
+       "id": "g6.2",
+       "en": "you eat",
+       "lv": "εσύ τρως"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she eats",
+       "lv": "αυτός / αυτή τρώει"
+      },
+      {
+       "id": "g6.4",
+       "en": "we eat",
+       "lv": "εμείς τρώμε"
+      },
+      {
+       "id": "g6.5",
+       "en": "you eat",
+       "lv": "εσείς τρώτε"
+      },
+      {
+       "id": "g6.6",
+       "en": "they eat",
+       "lv": "αυτοί / αυτές τρώνε"
+      }
+     ]
+    },
+    {
+     "title": "Κάτι που μου αρέσει να κάνω",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Για κάτι που μας αρέσει να κάνουμε, στα αγγλικά λέμε *like* + ρήμα με -ing. Μπορούμε να πούμε και *like to eat*."
+      },
+      {
+       "id": "g7.2",
+       "en": "I like eating cherries.",
+       "lv": "Μου αρέσει να τρώω κεράσια."
+      },
+      {
+       "id": "g7.3",
+       "en": "The children like eating pears.",
+       "lv": "Στα παιδιά αρέσει να τρώνε αχλάδια."
+      }
+     ]
+    },
+    {
+     "title": "*cut in half*",
+     "id": "g-half",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Το «κόβω στα δύο» είναι στα αγγλικά *cut in half*. Αυτό που κόβουμε μπαίνει αμέσως μετά το *cut*. Αν δεν επαναλάβουμε τη λέξη «μήλο», λέμε *it*: *cut it in half*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I cut the apple in half.",
+       "lv": "Κόβω το μήλο στα δύο."
+      },
+      {
+       "id": "g8.3",
+       "en": "I may cut it in half.",
+       "lv": "Μπορώ να το κόψω στα δύο."
+      }
+     ]
+    },
+    {
+     "title": "*some* και *any*",
+     "id": "g-some",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Μερικοί, λίγο — στην κατάφαση *some*, στην ερώτηση και στην άρνηση συνήθως *any*."
+      },
+      {
+       "id": "g9.2",
+       "en": "There are some pears here.",
+       "lv": "Εδώ υπάρχουν μερικά αχλάδια."
+      },
+      {
+       "id": "g9.3",
+       "en": "Are there any plums here?",
+       "lv": "Υπάρχουν εδώ δαμάσκηνα;"
+      },
+      {
+       "id": "g9.4",
+       "en": "There are not any cherries here.",
+       "lv": "Εδώ δεν υπάρχουν κεράσια."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Προφορά",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Στη λέξη *should* δεν προφέρεται το γράμμα l: *should* (σhουντ)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Στην αρχή της λέξης το kn προφέρεται σαν ν: *knife* (ναϊφ)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Τα γράμματα ea μπορεί να ακούγονται διαφορετικά: *eat* (ι:τ), αλλά *pear* (πεα)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Τα γράμματα ch ακούγονται συνήθως σαν παχύ τσ (τσh): *cherry* (ΤΣhΕρι)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Στη λέξη *half* δεν προφέρεται το γράμμα l: *half* (χα:φ)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες το στα αγγλικά. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ποιος είναι υγιής, ποιος μπορεί να δουλέψει;",
+       "en": "Who is healthy and who may work?",
+       "also": [
+        "Who is healthy and who can work?",
+        "Who is healthy, who may work?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ο Φρανκ είναι υγιής, μπορεί να δουλέψει.",
+       "en": "Frank is healthy; he may work.",
+       "also": [
+        "Frank is healthy; he can work.",
+        "Frank is healthy, he may work."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Μπορεί ο παππούς να δουλέψει;",
+       "en": "May Grandfather work?",
+       "also": [
+        "Can Grandfather work?",
+        "May the grandfather work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Όχι, δεν επιτρέπεται στον παππού να δουλέψει, γιατί είναι άρρωστος.",
+       "en": "No, Grandfather must not work because he is ill.",
+       "also": [
+        "No, Grandfather mustn't work because he's ill.",
+        "No, Grandfather may not work because he is ill.",
+        "No, the grandfather must not work because he is ill.",
+        "No, Grandfather can't work because he's ill.",
+        "No, Grandfather cannot work because he is ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Μαμά, μπορώ να φάω τα δαμάσκηνα;",
+       "en": "Mum, may I eat the plums?",
+       "also": [
+        "Mum, can I eat the plums?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Όχι, τα δαμάσκηνα δεν θα έπρεπε να τα φας, είναι άγουρα.",
+       "en": "No, you should not eat the plums; they are unripe.",
+       "also": [
+        "No, you shouldn't eat the plums; they're unripe.",
+        "No, you should not eat the plums; they are not ripe."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Τρως ένα μήλο ή ένα αχλάδι;",
+       "en": "Are you eating an apple or a pear?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Τρώω ένα αχλάδι.",
+       "en": "I am eating a pear.",
+       "also": [
+        "I'm eating a pear."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Τι γεύση έχει το αχλάδι;",
+       "en": "How does the pear taste?",
+       "also": [
+        "What does the pear taste like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Το αχλάδι είναι πολύ νόστιμο.",
+       "en": "The pear tastes very good."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ποιος πρέπει να μελετήσει;",
+       "en": "Who has to study?",
+       "also": [
+        "Who must study?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ο μαθητής πρέπει να μελετήσει.",
+       "en": "The pupil has to study.",
+       "also": [
+        "The pupil must study."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Θέλει να προοδεύσει;",
+       "en": "Does he want to make progress?",
+       "also": [
+        "Does he want to get ahead?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ναι, θέλει να προοδεύσει.",
+       "en": "Yes, he wants to make progress.",
+       "also": [
+        "Yes, he wants to get ahead."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Μπορεί το παιδί να πάρει το μαχαίρι;",
+       "en": "May the child take the knife?",
+       "also": [
+        "Can the child take the knife?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Το παιδί δεν θα έπρεπε να πάρει το μαχαίρι, γιατί το μαχαίρι είναι κοφτερό.",
+       "en": "The child should not take the knife because the knife is sharp.",
+       "also": [
+        "The child shouldn't take the knife because the knife is sharp."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

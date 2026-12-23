@@ -1,0 +1,925 @@
+{
+ "id": "lesson6",
+ "title": "Μάθημα 6",
+ "subtitle": "Αριθμοί, πληθυντικός και οι τύποι του πληθυντικού των ουσιαστικών",
+ "intro": "Έκτο μάθημα: αριθμοί, πληθυντικός, δίφθογγοι και οι τύποι του πληθυντικού των ουσιαστικών.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Διάλογοι / προτάσεις",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There is a pencil here.",
+       "lv": "Εδώ υπάρχει ένα μολύβι."
+      },
+      {
+       "id": "d.2",
+       "en": "There are some knives there.",
+       "lv": "Εκεί υπάρχουν μερικά μαχαίρια."
+      },
+      {
+       "id": "d.3",
+       "en": "Edward takes one knife, two knives, three knives.",
+       "lv": "Ο Έντουαρντ παίρνει ένα μαχαίρι, δύο μαχαίρια, τρία μαχαίρια."
+      },
+      {
+       "id": "d.4",
+       "en": "He puts the knives down again.",
+       "lv": "Αφήνει πάλι κάτω τα μαχαίρια."
+      },
+      {
+       "id": "d.5",
+       "en": "All the knives are sharp.",
+       "lv": "Όλα τα μαχαίρια είναι κοφτερά."
+      },
+      {
+       "id": "d.6",
+       "en": "Then he takes a knife again.",
+       "lv": "Μετά παίρνει πάλι ένα μαχαίρι."
+      },
+      {
+       "id": "d.7",
+       "en": "He opens the penknife.",
+       "lv": "Ανοίγει τον σουγιά."
+      },
+      {
+       "id": "d.8",
+       "en": "He takes the pencil.",
+       "lv": "Παίρνει το μολύβι."
+      },
+      {
+       "id": "d.9",
+       "en": "He sharpens the pencil.",
+       "lv": "Ξύνει το μολύβι."
+      },
+      {
+       "id": "d.10",
+       "en": "He puts down the penknife.",
+       "lv": "Αφήνει κάτω τον σουγιά."
+      },
+      {
+       "id": "d.11",
+       "en": "He sits down and draws.",
+       "lv": "Κάθεται και ζωγραφίζει."
+      },
+      {
+       "id": "d.12",
+       "en": "What is he drawing? He is drawing a key.",
+       "lv": "Τι ζωγραφίζει; Ζωγραφίζει ένα κλειδί."
+      },
+      {
+       "id": "d.13",
+       "en": "Grace is drawing a window and a board.",
+       "lv": "Η Γκρέις ζωγραφίζει ένα παράθυρο και έναν πίνακα."
+      },
+      {
+       "id": "d.14",
+       "en": "Anna is drawing a garden.",
+       "lv": "Η Άννα ζωγραφίζει έναν κήπο."
+      },
+      {
+       "id": "d.15",
+       "en": "There are four spoons here.",
+       "lv": "Εδώ υπάρχουν τέσσερα κουτάλια."
+      },
+      {
+       "id": "d.16",
+       "en": "There are five needles there.",
+       "lv": "Εκεί υπάρχουν πέντε βελόνες."
+      },
+      {
+       "id": "d.17",
+       "en": "Grace comes and counts the spoons: there is one spoon; there are two, three, four spoons.",
+       "lv": "Η Γκρέις έρχεται και μετράει τα κουτάλια: υπάρχει ένα κουτάλι· υπάρχουν δύο, τρία, τέσσερα κουτάλια."
+      },
+      {
+       "id": "d.18",
+       "en": "Anna counts the needles: there is one needle; there are two, three, four, five needles.",
+       "lv": "Η Άννα μετράει τις βελόνες: υπάρχει μία βελόνα· υπάρχουν δύο, τρεις, τέσσερις, πέντε βελόνες."
+      },
+      {
+       "id": "d.19",
+       "en": "How many needles are there here? There is one needle here. There are two, three, four needles there.",
+       "lv": "Πόσες βελόνες υπάρχουν εδώ; Εδώ υπάρχει μία βελόνα. Εκεί υπάρχουν δύο, τρεις, τέσσερις βελόνες."
+      },
+      {
+       "id": "d.20",
+       "en": "There are five keys here. There are six spoons there.",
+       "lv": "Εδώ υπάρχουν πέντε κλειδιά. Εκεί υπάρχουν έξι κουτάλια."
+      },
+      {
+       "id": "d.21",
+       "en": "What is this? This is a hammer. These are five hammers.",
+       "lv": "Τι είναι αυτό; Αυτό είναι ένα σφυρί. Αυτά είναι πέντε σφυριά."
+      },
+      {
+       "id": "d.22",
+       "en": "This is a lid. These are six lids.",
+       "lv": "Αυτό είναι ένα καπάκι. Αυτά είναι έξι καπάκια."
+      },
+      {
+       "id": "d.23",
+       "en": "This is a bucket. These are seven buckets.",
+       "lv": "Αυτός είναι ένας κουβάς. Αυτοί είναι εφτά κουβάδες."
+      },
+      {
+       "id": "d.24",
+       "en": "This is a plate. These are eight plates.",
+       "lv": "Αυτό είναι ένα πιάτο. Αυτά είναι οχτώ πιάτα."
+      },
+      {
+       "id": "d.25",
+       "en": "This is a car. These are nine cars.",
+       "lv": "Αυτό είναι ένα αυτοκίνητο. Αυτά είναι εννιά αυτοκίνητα."
+      },
+      {
+       "id": "d.26",
+       "en": "This is a sledge. These are ten sledges.",
+       "lv": "Αυτό είναι ένα έλκηθρο. Αυτά είναι δέκα έλκηθρα."
+      },
+      {
+       "id": "d.27",
+       "en": "What are the things like?",
+       "lv": "Πώς είναι τα πράγματα;"
+      },
+      {
+       "id": "d.28",
+       "en": "The hammer is small. The hammers are small.",
+       "lv": "Το σφυρί είναι μικρό. Τα σφυριά είναι μικρά."
+      },
+      {
+       "id": "d.29",
+       "en": "The lid is big. The lids are big.",
+       "lv": "Το καπάκι είναι μεγάλο. Τα καπάκια είναι μεγάλα."
+      },
+      {
+       "id": "d.30",
+       "en": "The bucket is full. The buckets are full.",
+       "lv": "Ο κουβάς είναι γεμάτος. Οι κουβάδες είναι γεμάτοι."
+      },
+      {
+       "id": "d.31",
+       "en": "The plate is empty. The plates are empty.",
+       "lv": "Το πιάτο είναι άδειο. Τα πιάτα είναι άδεια."
+      },
+      {
+       "id": "d.32",
+       "en": "The car is heavy. The cars are heavy.",
+       "lv": "Το αυτοκίνητο είναι βαρύ. Τα αυτοκίνητα είναι βαριά."
+      },
+      {
+       "id": "d.33",
+       "en": "The sledge is light. The sledges are light.",
+       "lv": "Το έλκηθρο είναι ελαφρύ. Τα έλκηθρα είναι ελαφριά."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "there is, there are",
+       "lv": "υπάρχει, υπάρχουν",
+       "ipa": "δεαρ ιζ, δεαρ α:"
+      },
+      {
+       "id": "v.3",
+       "en": "some",
+       "lv": "μερικοί, μερικές, μερικά",
+       "ipa": "σαμ"
+      },
+      {
+       "id": "v.4",
+       "en": "put down",
+       "lv": "αφήνω (κάτω)",
+       "ipa": "πουτ νταουν"
+      },
+      {
+       "id": "v.5",
+       "en": "again",
+       "lv": "πάλι, ξανά",
+       "ipa": "εΓΚΕΝ"
+      },
+      {
+       "id": "v.6",
+       "en": "open",
+       "lv": "ανοίγω",
+       "ipa": "ΟΟΥπεν"
+      },
+      {
+       "id": "v.7",
+       "en": "the penknife",
+       "lv": "ο σουγιάς",
+       "ipa": "δε ΠΕΝναϊφ"
+      },
+      {
+       "id": "v.8",
+       "en": "sharpen",
+       "lv": "ξύνω (μολύβι)",
+       "ipa": "ΣhΑ:πεν"
+      },
+      {
+       "id": "v.9",
+       "en": "he sharpens",
+       "lv": "αυτός ξύνει (το μολύβι)",
+       "ipa": "χι: ΣhΑ:πενζ"
+      },
+      {
+       "id": "v.10",
+       "en": "sit down",
+       "lv": "κάθομαι (παίρνω θέση)",
+       "ipa": "σιτ νταουν"
+      },
+      {
+       "id": "v.11",
+       "en": "sits down",
+       "lv": "κάθεται (παίρνει θέση)",
+       "ipa": "σιτς νταουν"
+      },
+      {
+       "id": "v.12",
+       "en": "the key",
+       "lv": "το κλειδί",
+       "ipa": "δε κι:"
+      },
+      {
+       "id": "v.13",
+       "en": "the window",
+       "lv": "το παράθυρο",
+       "ipa": "δε ΟΥΙΝντοου"
+      },
+      {
+       "id": "v.14",
+       "en": "the board",
+       "lv": "ο πίνακας (του σχολείου)",
+       "ipa": "δε μπο:ντ"
+      },
+      {
+       "id": "v.15",
+       "en": "the garden",
+       "lv": "ο κήπος",
+       "ipa": "δε ΓΚΑ:ντεν"
+      },
+      {
+       "id": "v.16",
+       "en": "the spoon",
+       "lv": "το κουτάλι",
+       "ipa": "δε σπου:ν"
+      },
+      {
+       "id": "v.17",
+       "en": "count",
+       "lv": "μετρώ",
+       "ipa": "καουν-τ"
+      },
+      {
+       "id": "v.18",
+       "en": "the needle",
+       "lv": "η βελόνα",
+       "ipa": "δε ΝΙ:ντλ"
+      },
+      {
+       "id": "v.19",
+       "en": "what is this?",
+       "lv": "τι είναι αυτό;",
+       "ipa": "ουοτ ιζ δις"
+      },
+      {
+       "id": "v.20",
+       "en": "the hammer",
+       "lv": "το σφυρί",
+       "ipa": "δε ΧÆμα"
+      },
+      {
+       "id": "v.21",
+       "en": "the hammers",
+       "lv": "τα σφυριά",
+       "ipa": "δε ΧÆμαζ"
+      },
+      {
+       "id": "v.22",
+       "en": "the lid",
+       "lv": "το καπάκι",
+       "ipa": "δε λιντ"
+      },
+      {
+       "id": "v.23",
+       "en": "the plate",
+       "lv": "το πιάτο",
+       "ipa": "δε πλεϊτ"
+      },
+      {
+       "id": "v.24",
+       "en": "the car",
+       "lv": "το αυτοκίνητο",
+       "ipa": "δε κα:"
+      },
+      {
+       "id": "v.25",
+       "en": "the sledge",
+       "lv": "το έλκηθρο",
+       "ipa": "δε σλετζh"
+      },
+      {
+       "id": "v.26",
+       "en": "the thing",
+       "lv": "το πράγμα",
+       "ipa": "δε θινγκ"
+      },
+      {
+       "id": "v.27",
+       "en": "the things",
+       "lv": "τα πράγματα",
+       "ipa": "δε θινγκζ"
+      },
+      {
+       "id": "v.28",
+       "en": "what are the things like?",
+       "lv": "πώς είναι τα πράγματα;",
+       "ipa": "ουοτ α: δε θινγκζ λαϊκ"
+      },
+      {
+       "id": "v.29",
+       "en": "full",
+       "lv": "γεμάτος",
+       "ipa": "φουλ"
+      },
+      {
+       "id": "v.30",
+       "en": "empty",
+       "lv": "άδειος",
+       "ipa": "ΕΜΠτι"
+      },
+      {
+       "id": "v.31",
+       "en": "heavy",
+       "lv": "βαρύς",
+       "ipa": "ΧΕβι"
+      },
+      {
+       "id": "v.32",
+       "en": "light",
+       "lv": "ελαφρύς",
+       "ipa": "λαϊτ"
+      },
+      {
+       "id": "v.33",
+       "en": "the bucket",
+       "lv": "ο κουβάς",
+       "ipa": "δε ΜΠΑκιτ"
+      },
+      {
+       "id": "v.34",
+       "en": "how many?",
+       "lv": "πόσοι; πόσες; πόσα;",
+       "ipa": "χαου ΜΕνι"
+      },
+      {
+       "id": "v.35",
+       "en": "how many needles?",
+       "lv": "πόσες βελόνες;",
+       "ipa": "χαου ΜΕνι ΝΙ:ντλζ"
+      },
+      {
+       "id": "v.36",
+       "en": "here, there",
+       "lv": "εδώ, εκεί",
+       "ipa": "χια, δεα"
+      },
+      {
+       "id": "v.37",
+       "en": "all",
+       "lv": "όλοι, όλες, όλα",
+       "ipa": "ο:λ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Προφορά",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Οι δίφθογγοι προφέρονται σε μία συλλαβή: *five* (φαϊβ), *plate* (πλεϊτ), *count* (καουν-τ), *open* (ΟΟΥπεν)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Τα γράμματα gh στις λέξεις *eight* (εϊτ) και *light* (λαϊτ) δεν προφέρονται."
+      },
+      {
+       "id": "i.3",
+       "lv": "Η διάρκεια του φωνήεντος αλλάζει τη λέξη, γι’ αυτό ξεχώριζε καθαρά τα βραχέα από τα μακρά φωνήεντα: *lid* (λιντ), *needle* (ΝΙ:ντλ)· *full* (φουλ), *spoon* (σπου:ν)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Το -s του πληθυντικού μετά από p, t, k, f προφέρεται σαν σ: *plates* (πλεϊτς). Μετά από φωνήεντα και ηχηρά σύμφωνα ακούγεται σαν ζ: *keys* (κι:ζ), *spoons* (σπου:νζ). Η κατάληξη -es μετά από σ, ζ, σh, τσh, τζh προφέρεται (ιζ): *benches* (ΜΠΕΝτσhιζ)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "Αριθμοί 1–10",
+     "id": "g-num",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "one",
+       "lv": "ένας, μία, ένα",
+       "ipa": "ουαν"
+      },
+      {
+       "id": "g1.2",
+       "en": "two",
+       "lv": "δύο",
+       "ipa": "του:"
+      },
+      {
+       "id": "g1.3",
+       "en": "three",
+       "lv": "τρεις, τρία",
+       "ipa": "θρι:"
+      },
+      {
+       "id": "g1.4",
+       "en": "four",
+       "lv": "τέσσερις, τέσσερα",
+       "ipa": "φο:"
+      },
+      {
+       "id": "g1.5",
+       "en": "five",
+       "lv": "πέντε",
+       "ipa": "φαϊβ"
+      },
+      {
+       "id": "g1.6",
+       "en": "six",
+       "lv": "έξι",
+       "ipa": "σικς"
+      },
+      {
+       "id": "g1.7",
+       "en": "seven",
+       "lv": "εφτά",
+       "ipa": "ΣΕβν"
+      },
+      {
+       "id": "g1.8",
+       "en": "eight",
+       "lv": "οχτώ",
+       "ipa": "εϊτ"
+      },
+      {
+       "id": "g1.9",
+       "en": "nine",
+       "lv": "εννιά",
+       "ipa": "ναϊν"
+      },
+      {
+       "id": "g1.10",
+       "en": "ten",
+       "lv": "δέκα",
+       "ipa": "τεν"
+      }
+     ]
+    },
+    {
+     "title": "Ένα: *one* και *a*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Τον αριθμό ένα τον λέμε *one* και είναι ίδιος για όλα τα ουσιαστικά. Αν ο αριθμός δεν έχει σημασία, λέμε *a* ή *an*: *a knife* — ένα (κάποιο) μαχαίρι, *one knife* — ένα μαχαίρι (όχι δύο)."
+      },
+      {
+       "id": "g2.2",
+       "en": "one pupil",
+       "lv": "ένας μαθητής, μία μαθήτρια"
+      },
+      {
+       "id": "g2.3",
+       "en": "one child",
+       "lv": "ένα παιδί"
+      },
+      {
+       "id": "g2.4",
+       "en": "one needle",
+       "lv": "μία βελόνα"
+      }
+     ]
+    },
+    {
+     "title": "*is* και *are*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Στον ενικό λέμε *is*, στον πληθυντικό *are*. Το ίδιο ισχύει για το *there is* και το *there are*."
+      },
+      {
+       "id": "g3.2",
+       "en": "The pupil is small. The pupils are small.",
+       "lv": "Ο μαθητής είναι μικρός. Οι μαθητές είναι μικροί."
+      },
+      {
+       "id": "g3.3",
+       "en": "There is a key here. There are two keys here.",
+       "lv": "Εδώ υπάρχει ένα κλειδί. Εδώ υπάρχουν δύο κλειδιά."
+      }
+     ]
+    },
+    {
+     "title": "Τι είναι αυτό;",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Στα ελληνικά λέμε αυτός, αυτή, αυτό και αυτοί, αυτές, αυτά. Στα αγγλικά ρωτάμε *What is this?* και απαντάμε στον ενικό με *This is* και στον πληθυντικό με *These are*. Γένος δεν υπάρχει."
+      },
+      {
+       "id": "g4.2",
+       "en": "This is a hammer.",
+       "lv": "Αυτό είναι ένα σφυρί."
+      },
+      {
+       "id": "g4.3",
+       "en": "This is a needle.",
+       "lv": "Αυτή είναι μια βελόνα."
+      },
+      {
+       "id": "g4.4",
+       "en": "These are hammers.",
+       "lv": "Αυτά είναι σφυριά."
+      },
+      {
+       "id": "g4.5",
+       "en": "These are needles.",
+       "lv": "Αυτές είναι βελόνες."
+      },
+      {
+       "id": "g4.6",
+       "lv": "Μπορούμε να απαντήσουμε και με *It is* και *They are*: *It is a hammer.* Περισσότερα για το *this* και το *these* στο μάθημα 9."
+      }
+     ]
+    },
+    {
+     "title": "Το έλκηθρο",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Όπως το ελληνικό «έλκηθρο», έτσι και το αγγλικό *sledge* έχει ενικό και πληθυντικό: *one sledge, ten sledges*."
+      }
+     ]
+    },
+    {
+     "title": "Πληθυντικός",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Οι περισσότερες λέξεις παίρνουν στον πληθυντικό -s."
+      },
+      {
+       "id": "g6.2",
+       "en": "the plate → the plates",
+       "lv": "το πιάτο → τα πιάτα"
+      },
+      {
+       "id": "g6.3",
+       "en": "the key → the keys",
+       "lv": "το κλειδί → τα κλειδιά"
+      },
+      {
+       "id": "g6.4",
+       "lv": "Μετά από s, x, sh και ch προσθέτουμε -es. Αν η λέξη τελειώνει σε σύμφωνο και y, γράφουμε -ies. Σε μερικές λέξεις το f ή το fe γίνεται -ves."
+      },
+      {
+       "id": "g6.5",
+       "en": "the bench → the benches",
+       "lv": "ο πάγκος → οι πάγκοι"
+      },
+      {
+       "id": "g6.6",
+       "en": "the city → the cities",
+       "lv": "η πόλη → οι πόλεις"
+      },
+      {
+       "id": "g6.7",
+       "en": "the knife → the knives",
+       "lv": "το μαχαίρι → τα μαχαίρια"
+      },
+      {
+       "id": "g6.8",
+       "lv": "Ορισμένων λέξεων τον πληθυντικό πρέπει να τον μάθεις χωριστά."
+      },
+      {
+       "id": "g6.9",
+       "en": "the child → the children",
+       "lv": "το παιδί → τα παιδιά"
+      },
+      {
+       "id": "g6.10",
+       "en": "the man → the men",
+       "lv": "ο άντρας → οι άντρες"
+      },
+      {
+       "id": "g6.11",
+       "en": "the woman → the women",
+       "lv": "η γυναίκα → οι γυναίκες"
+      },
+      {
+       "id": "g6.12",
+       "lv": "Τα *a* και *an* δεν χρησιμοποιούνται στον πληθυντικό: *This is a car. — These are cars.*"
+      }
+     ]
+    },
+    {
+     "title": "Πόσοι; Πόσες; Πόσα;",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Το *how many?* χρησιμοποιείται για όλα τα ουσιαστικά που μπορούμε να μετρήσουμε. Μετά από αυτό έρχεται πληθυντικός."
+      },
+      {
+       "id": "g7.2",
+       "en": "How many plates?",
+       "lv": "Πόσα πιάτα;"
+      },
+      {
+       "id": "g7.3",
+       "en": "How many needles?",
+       "lv": "Πόσες βελόνες;"
+      }
+     ]
+    },
+    {
+     "title": "*sit down* — κάθομαι (παίρνω θέση)",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "Το *sit* σημαίνει κάθομαι (είμαι ήδη καθισμένος), ενώ το *sit down* σημαίνει κάθομαι (παίρνω θέση). Λέξη για το «τον εαυτό μου» δεν χρειάζεται εδώ στα αγγλικά."
+      },
+      {
+       "id": "g8.1",
+       "en": "I sit down",
+       "lv": "εγώ κάθομαι"
+      },
+      {
+       "id": "g8.2",
+       "en": "you sit down",
+       "lv": "εσύ κάθεσαι"
+      },
+      {
+       "id": "g8.3",
+       "en": "he / she sits down",
+       "lv": "αυτός / αυτή κάθεται"
+      },
+      {
+       "id": "g8.4",
+       "en": "we sit down",
+       "lv": "εμείς καθόμαστε"
+      },
+      {
+       "id": "g8.5",
+       "en": "you sit down",
+       "lv": "εσείς κάθεστε"
+      },
+      {
+       "id": "g8.6",
+       "en": "they sit down",
+       "lv": "αυτοί / αυτές κάθονται"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες το στα αγγλικά. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ο Πολ παίρνει ένα μολύβι και ζωγραφίζει.",
+       "en": "Paul takes a pencil and draws.",
+       "also": [
+        "Paul is taking a pencil and drawing.",
+        "Paul takes the pencil and draws."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Τι ζωγραφίζει;",
+       "en": "What is he drawing?",
+       "also": [
+        "What's he drawing?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ζωγραφίζει έναν κουβά.",
+       "en": "He is drawing a bucket.",
+       "also": [
+        "He's drawing a bucket."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ποιος ζωγραφίζει ένα αυτοκίνητο;",
+       "en": "Who is drawing a car?",
+       "also": [
+        "Who's drawing a car?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Το κορίτσι ζωγραφίζει ένα έλκηθρο.",
+       "en": "The girl is drawing a sledge.",
+       "also": [
+        "The girl is drawing the sledge."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Πόσες βελόνες υπάρχουν εδώ;",
+       "en": "How many needles are there here?",
+       "also": [
+        "How many needles are here?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Εδώ υπάρχουν έξι βελόνες.",
+       "en": "There are six needles here."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Πόσα πιάτα;",
+       "en": "How many plates?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Παίρνω τρεις βελόνες.",
+       "en": "I am taking three needles.",
+       "also": [
+        "I'm taking three needles.",
+        "I take three needles."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Αφήνω κάτω δύο βελόνες.",
+       "en": "I am putting down two needles.",
+       "also": [
+        "I'm putting down two needles.",
+        "I am putting two needles down.",
+        "I put down two needles."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ποιος μετράει τα μαχαίρια και τα πιάτα;",
+       "en": "Who is counting the knives and the plates?",
+       "also": [
+        "Who's counting the knives and the plates?",
+        "Who is counting the knives and plates?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Αυτό είναι ένα καπάκι.",
+       "en": "This is a lid.",
+       "also": [
+        "It is a lid.",
+        "It's a lid.",
+        "That is a lid.",
+        "That's a lid."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Αυτά είναι καπάκια.",
+       "en": "These are lids.",
+       "also": [
+        "They are lids.",
+        "They're lids.",
+        "Those are lids."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Αυτό είναι ένα μολύβι.",
+       "en": "This is a pencil.",
+       "also": [
+        "It is a pencil.",
+        "It's a pencil.",
+        "That is a pencil.",
+        "That's a pencil."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Αυτά είναι μολύβια.",
+       "en": "These are pencils.",
+       "also": [
+        "They are pencils.",
+        "They're pencils.",
+        "Those are pencils."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Τι κάνει ο δάσκαλος;",
+       "en": "What is the teacher doing?",
+       "also": [
+        "What's the teacher doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ο δάσκαλος παίρνει ένα μαχαίρι και ξύνει το μολύβι.",
+       "en": "The teacher is taking a knife and sharpening the pencil.",
+       "also": [
+        "The teacher takes a knife and sharpens the pencil.",
+        "The teacher is taking a knife and sharpening a pencil."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Τι είναι αυτό;",
+       "en": "What is this?",
+       "also": [
+        "What's this?",
+        "What is that?",
+        "What's that?",
+        "What is it?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Αυτό είναι ένα στιλό.",
+       "en": "This is a pen.",
+       "also": [
+        "It is a pen.",
+        "It's a pen.",
+        "That is a pen.",
+        "That's a pen."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Πώς είναι το στιλό;",
+       "en": "What is the pen like?",
+       "also": [
+        "What's the pen like?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Το στιλό είναι μαύρο.",
+       "en": "The pen is black."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

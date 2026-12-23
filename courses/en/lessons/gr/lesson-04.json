@@ -1,0 +1,633 @@
+{
+ "id": "lesson4",
+ "title": "Μάθημα 4",
+ "subtitle": "Άμεσο αντικείμενο, take, go out και επίθετα",
+ "intro": "Τέταρτο μάθημα: άμεσο αντικείμενο, τα ρήματα take και go out και τα επίθετα.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Διάλογοι / προτάσεις",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Paul comes and takes a pen.",
+       "lv": "Ο Πολ έρχεται και παίρνει ένα στιλό."
+      },
+      {
+       "id": "d.2",
+       "en": "He shows the pen.",
+       "lv": "Δείχνει το στιλό."
+      },
+      {
+       "id": "d.3",
+       "en": "He asks: “What is the pen like?”",
+       "lv": "Ρωτάει: «Πώς είναι το στιλό;»"
+      },
+      {
+       "id": "d.4",
+       "en": "Helen answers: “The pen is black.”",
+       "lv": "Η Χέλεν απαντάει: «Το στιλό είναι μαύρο»."
+      },
+      {
+       "id": "d.5",
+       "en": "Is the pen white? No, the pen is not white; it is black.",
+       "lv": "Είναι άσπρο το στιλό; Όχι, το στιλό δεν είναι άσπρο, είναι μαύρο."
+      },
+      {
+       "id": "d.6",
+       "en": "Mary comes and takes a pencil.",
+       "lv": "Η Μαίρη έρχεται και παίρνει ένα μολύβι."
+      },
+      {
+       "id": "d.7",
+       "en": "She asks: “What is the pencil like?”",
+       "lv": "Ρωτάει: «Πώς είναι το μολύβι;»"
+      },
+      {
+       "id": "d.8",
+       "en": "Helen answers: “The pencil is sharp.”",
+       "lv": "Η Χέλεν απαντάει: «Το μολύβι είναι ξυσμένο»."
+      },
+      {
+       "id": "d.9",
+       "en": "Is the pencil blunt? No, the pencil is not blunt; it is sharp.",
+       "lv": "Είναι άξυστο το μολύβι; Όχι, το μολύβι δεν είναι άξυστο, είναι ξυσμένο."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the girl putting down? She is putting down the pencil.",
+       "lv": "Τι αφήνει κάτω το κορίτσι; Αφήνει κάτω το μολύβι."
+      },
+      {
+       "id": "d.11",
+       "en": "What are you taking? I am taking a knife.",
+       "lv": "Τι παίρνεις; Παίρνω ένα μαχαίρι."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the knife like? The knife is sharp.",
+       "lv": "Πώς είναι το μαχαίρι; Το μαχαίρι είναι κοφτερό."
+      },
+      {
+       "id": "d.13",
+       "en": "Is the knife blunt? No, it is not blunt; it is sharp.",
+       "lv": "Είναι στομωμένο το μαχαίρι; Όχι, δεν είναι στομωμένο, είναι κοφτερό."
+      },
+      {
+       "id": "d.14",
+       "en": "What are you putting down? I am putting down the knife, the pencil and the pen.",
+       "lv": "Τι αφήνεις κάτω; Αφήνω κάτω το μαχαίρι, το μολύβι και το στιλό."
+      },
+      {
+       "id": "d.15",
+       "en": "Then I go out and work.",
+       "lv": "Μετά βγαίνω έξω και δουλεύω."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "take",
+       "lv": "παίρνω",
+       "ipa": "τεϊκ"
+      },
+      {
+       "id": "v.2",
+       "en": "he takes",
+       "lv": "αυτός παίρνει",
+       "ipa": "χι: τεϊκς"
+      },
+      {
+       "id": "v.3",
+       "en": "the pen",
+       "lv": "το στιλό",
+       "ipa": "δε πεν"
+      },
+      {
+       "id": "v.4",
+       "en": "a pen",
+       "lv": "ένα στιλό",
+       "ipa": "ε πεν"
+      },
+      {
+       "id": "v.5",
+       "en": "show",
+       "lv": "δείχνω",
+       "ipa": "σhοου"
+      },
+      {
+       "id": "v.6",
+       "en": "shows",
+       "lv": "δείχνει",
+       "ipa": "σhοουζ"
+      },
+      {
+       "id": "v.7",
+       "en": "black",
+       "lv": "μαύρος",
+       "ipa": "μπλæκ"
+      },
+      {
+       "id": "v.8",
+       "en": "white",
+       "lv": "άσπρος",
+       "ipa": "ουαϊτ"
+      },
+      {
+       "id": "v.9",
+       "en": "the pencil",
+       "lv": "το μολύβι",
+       "ipa": "δε ΠΕΝσλ"
+      },
+      {
+       "id": "v.10",
+       "en": "a pencil",
+       "lv": "ένα μολύβι",
+       "ipa": "ε ΠΕΝσλ"
+      },
+      {
+       "id": "v.11",
+       "en": "blunt",
+       "lv": "στομωμένος· άξυστος (για μαχαίρι και μολύβι)",
+       "ipa": "μπλαν-τ"
+      },
+      {
+       "id": "v.13",
+       "en": "put down",
+       "lv": "αφήνω (κάτω)",
+       "ipa": "πουτ νταουν"
+      },
+      {
+       "id": "v.14",
+       "en": "puts down",
+       "lv": "αφήνει (κάτω)",
+       "ipa": "πουτς νταουν"
+      },
+      {
+       "id": "v.15",
+       "en": "the girl",
+       "lv": "το κορίτσι",
+       "ipa": "δε γκε:λ"
+      },
+      {
+       "id": "v.16",
+       "en": "the knife",
+       "lv": "το μαχαίρι",
+       "ipa": "δε ναϊφ"
+      },
+      {
+       "id": "v.17",
+       "en": "a knife",
+       "lv": "ένα μαχαίρι",
+       "ipa": "ε ναϊφ"
+      },
+      {
+       "id": "v.18",
+       "en": "sharp",
+       "lv": "κοφτερός· ξυσμένος, μυτερός",
+       "ipa": "σhα:π"
+      },
+      {
+       "id": "v.20",
+       "en": "then",
+       "lv": "μετά, έπειτα",
+       "ipa": "δεν"
+      },
+      {
+       "id": "v.21",
+       "en": "outside",
+       "lv": "έξω",
+       "ipa": "αουτΣΑΪΝΤ"
+      },
+      {
+       "id": "v.22",
+       "en": "go out",
+       "lv": "βγαίνω (έξω)",
+       "ipa": "γκοου αουτ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Προφορά",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Το γράμμα k πριν από n στην αρχή της λέξης δεν προφέρεται: *knife* (ναϊφ)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Το γράμμα e στο τέλος της λέξης συνήθως δεν προφέρεται, αλλά το φωνήεν πριν από αυτό ακούγεται συχνά όπως το όνομά του στο αγγλικό αλφάβητο: *take* (τεϊκ), *white* (ουαϊτ), *knife* (ναϊφ)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Τα γράμματα sh προφέρονται σαν παχύ σ, που στην παρένθεση το γράφουμε σh: *show* (σhοου), *sharp* (σhα:π)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Τα γράμματα ow μπορεί να ακούγονται με δύο τρόπους: *show* (σhοου), αλλά *down* (νταουν)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "1. Άμεσο αντικείμενο",
+     "id": "g-tp",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Στα ελληνικά στο αντικείμενο αλλάζει συχνά το άρθρο και η κατάληξη: ο πίνακας → τον πίνακα. Στα αγγλικά το ουσιαστικό και το άρθρο δεν αλλάζουν. Το αντικείμενο το αναγνωρίζουμε από τη θέση του: βρίσκεται μετά το ρήμα."
+      },
+      {
+       "id": "g1.2",
+       "en": "The pen is black.",
+       "lv": "Το στιλό είναι μαύρο."
+      },
+      {
+       "id": "g1.3",
+       "en": "Paul takes the pen.",
+       "lv": "Ο Πολ παίρνει το στιλό."
+      },
+      {
+       "id": "g1.4",
+       "en": "The girl puts down the knife.",
+       "lv": "Το κορίτσι αφήνει κάτω το μαχαίρι."
+      }
+     ]
+    },
+    {
+     "title": "2. *take* — παίρνω",
+     "id": "g-take",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Μετά από *he* και *she* προσθέτουμε -s. Πριν από το -ing χάνεται το τελικό e: *take* → *taking*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I take",
+       "lv": "εγώ παίρνω"
+      },
+      {
+       "id": "g2.2",
+       "en": "you take",
+       "lv": "εσύ παίρνεις"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she takes",
+       "lv": "αυτός / αυτή παίρνει"
+      },
+      {
+       "id": "g2.4",
+       "en": "we take",
+       "lv": "εμείς παίρνουμε"
+      },
+      {
+       "id": "g2.5",
+       "en": "you take",
+       "lv": "εσείς παίρνετε"
+      },
+      {
+       "id": "g2.6",
+       "en": "they take",
+       "lv": "αυτοί / αυτές παίρνουν"
+      },
+      {
+       "id": "g2.7",
+       "lv": "Όταν διηγούμαστε πώς η μία πράξη ακολουθεί την άλλη, χρησιμοποιούμε αυτούς τους τύπους: *Paul comes and takes a pen.* Όταν ρωτάμε τι γίνεται ακριβώς τώρα, χρησιμοποιούμε -ing: *What are you taking?*"
+      }
+     ]
+    },
+    {
+     "title": "3. Αντωνυμίες",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "he",
+       "lv": "αυτός (άντρας ή αγόρι)"
+      },
+      {
+       "id": "g3.2",
+       "en": "she",
+       "lv": "αυτή (γυναίκα ή κορίτσι)"
+      },
+      {
+       "id": "g3.3",
+       "en": "it",
+       "lv": "αυτό (πράγμα)"
+      },
+      {
+       "id": "g3.4",
+       "en": "they",
+       "lv": "αυτοί, αυτές, αυτά (άνθρωποι και πράγματα)"
+      },
+      {
+       "id": "g3.5",
+       "lv": "Για ένα πράγμα λέμε *it*, για περισσότερα *they*, και η λέξη αυτή δεν παραλείπεται: *What is the book like? It is small.* — Πώς είναι το βιβλίο; Είναι μικρό."
+      }
+     ]
+    },
+    {
+     "title": "4. *go out* — βγαίνω έξω",
+     "id": "g-goout",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Αυτό το ρήμα αποτελείται από δύο λέξεις. Αλλάζει μόνο η πρώτη: *goes out*."
+      },
+      {
+       "id": "g4.1",
+       "en": "I go out",
+       "lv": "εγώ βγαίνω έξω"
+      },
+      {
+       "id": "g4.2",
+       "en": "you go out",
+       "lv": "εσύ βγαίνεις έξω"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she goes out",
+       "lv": "αυτός / αυτή βγαίνει έξω"
+      },
+      {
+       "id": "g4.4",
+       "en": "we go out",
+       "lv": "εμείς βγαίνουμε έξω"
+      },
+      {
+       "id": "g4.5",
+       "en": "you go out",
+       "lv": "εσείς βγαίνετε έξω"
+      },
+      {
+       "id": "g4.6",
+       "en": "they go out",
+       "lv": "αυτοί / αυτές βγαίνουν έξω"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Το ίδιο ισχύει για το *put down* — αφήνω κάτω. Μπορούμε να πούμε *put down the pencil* και *put the pencil down*. Πριν από το -ing γράφουμε δύο t: *putting*."
+      }
+     ]
+    },
+    {
+     "title": "5. Επίθετα",
+     "id": "g-ipv",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Στα αγγλικά το επίθετο δεν αλλάζει ούτε στο γένος ούτε στον αριθμό."
+      },
+      {
+       "id": "g5.2",
+       "en": "the pen is small",
+       "lv": "το στιλό είναι μικρό"
+      },
+      {
+       "id": "g5.3",
+       "en": "the girl is small",
+       "lv": "το κορίτσι είναι μικρό"
+      },
+      {
+       "id": "g5.4",
+       "en": "the knife is small",
+       "lv": "το μαχαίρι είναι μικρό"
+      },
+      {
+       "id": "g5.5",
+       "en": "the knives are small",
+       "lv": "τα μαχαίρια είναι μικρά"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Το επίθετο δεν αλλάζει ούτε πριν από ουσιαστικό: *a small book, small books* — ένα μικρό βιβλίο, μικρά βιβλία."
+      }
+     ]
+    },
+    {
+     "title": "6. Άρνηση με *not*",
+     "id": "g-no",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Και με επίθετο το *not* μπαίνει αμέσως μετά το *is* ή το *are*."
+      },
+      {
+       "id": "g6.2",
+       "en": "The pen is not white.",
+       "lv": "Το στιλό δεν είναι άσπρο."
+      },
+      {
+       "id": "g6.3",
+       "en": "The knife is not sharp.",
+       "lv": "Το μαχαίρι δεν είναι κοφτερό."
+      }
+     ]
+    },
+    {
+     "title": "7. *What is … like?*",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Το «πώς είναι;» λέγεται στα αγγλικά *What is … like?* Η λέξη *like* μπαίνει στο τέλος: *What is the knife like?* — Πώς είναι το μαχαίρι; Στην απάντηση δεν υπάρχει *like*: *The knife is sharp.*"
+      }
+     ]
+    },
+    {
+     "title": "8. Μικρός — *small* και *little*",
+     "id": "g-little",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Υποκοριστικές καταλήξεις, όπως στην ελληνική λέξη «τραπεζάκι», χρησιμοποιούνται σπάνια στα αγγλικά. Συνήθως πριν από το ουσιαστικό μπαίνει *little* — μικρός: *a little table* — ένα τραπεζάκι, *a little girl* — ένα μικρό κορίτσι, ένα κοριτσάκι."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες το στα αγγλικά. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Το κορίτσι παίρνει ένα στιλό.",
+       "en": "The girl is taking a pen.",
+       "also": [
+        "The girl takes a pen.",
+        "The girl is taking the pen.",
+        "The girl takes the pen."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Το στιλό δεν είναι άσπρο, είναι μαύρο.",
+       "en": "The pen is not white; it is black.",
+       "also": [
+        "The pen isn't white; it's black."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ο Πολ παίρνει ένα μολύβι.",
+       "en": "Paul is taking a pencil.",
+       "also": [
+        "Paul takes a pencil.",
+        "Paul is taking the pencil.",
+        "Paul takes the pencil."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Πώς είναι το μολύβι;",
+       "en": "What is the pencil like?",
+       "also": [
+        "What's the pencil like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Είναι ξυσμένο το μολύβι;",
+       "en": "Is the pencil sharp?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Παίρνει ένα μαχαίρι;",
+       "en": "Is he taking a knife?",
+       "also": [
+        "Is he taking the knife?",
+        "Does he take a knife?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Όχι, παίρνει ένα μολύβι.",
+       "en": "No, he is taking a pencil.",
+       "also": [
+        "No, he's taking a pencil.",
+        "No, he is taking the pencil.",
+        "No, he's taking the pencil."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Αφήνει κάτω το μολύβι.",
+       "en": "He is putting down the pencil.",
+       "also": [
+        "He is putting the pencil down.",
+        "He's putting down the pencil.",
+        "He puts down the pencil.",
+        "He's putting the pencil down.",
+        "He puts the pencil down."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Είναι στομωμένο το μαχαίρι;",
+       "en": "Is the knife blunt?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Όχι, είναι κοφτερό.",
+       "en": "No, it is sharp.",
+       "also": [
+        "No, it's sharp."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Τι κάνει το κορίτσι;",
+       "en": "What is the girl doing?",
+       "also": [
+        "What's the girl doing?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Βγαίνει έξω και δουλεύει.",
+       "en": "She is going out and working.",
+       "also": [
+        "She's going out and working.",
+        "She goes out and works.",
+        "She goes outside and works."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Τι δείχνει η Χέλεν;",
+       "en": "What is Helen showing?",
+       "also": [
+        "What's Helen showing?",
+        "What does Helen show?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Η Χέλεν δείχνει ένα βιβλίο.",
+       "en": "Helen is showing a book.",
+       "also": [
+        "Helen shows a book.",
+        "Helen is showing the book.",
+        "Helen shows the book."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Πώς είναι το βιβλίο;",
+       "en": "What is the book like?",
+       "also": [
+        "What's the book like?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Το βιβλίο είναι μικρό.",
+       "en": "The book is small."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

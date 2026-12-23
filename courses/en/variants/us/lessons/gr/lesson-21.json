@@ -1,0 +1,104 @@
+{
+ "d.4": {
+  "en": "Two men are sawing with one saw; one man is chopping wood with an ax."
+ },
+ "d.7": {
+  "en": "He has an ax in his hand."
+ },
+ "d.18": {
+  "en": "She has to get milk."
+ },
+ "d.19": {
+  "en": "She is hurrying to the basement."
+ },
+ "d.21": {
+  "en": "She is climbing out of the basement with a bucket."
+ },
+ "v.1": {
+  "ipa": "δε ΟΥΟΥΝΤκαντερ"
+ },
+ "v.3": {
+  "ipa": "τσhα:π ουουντ"
+ },
+ "v.4": {
+  "en": "the ax"
+ },
+ "v.5": {
+  "ipa": "φραμ"
+ },
+ "v.13": {
+  "ipa": "κλαϊμ νταουν φραμ"
+ },
+ "v.15": {
+  "en": "get",
+  "ipa": "γκετ"
+ },
+ "v.16": {
+  "ipa": "ραν, ΧΕ:ρι"
+ },
+ "v.22": {
+  "ipa": "ουε:ρκ χα:ρντ"
+ },
+ "v.23": {
+  "ipa": "δε μπα:ρν"
+ },
+ "v.27": {
+  "ipa": "δε για:ρντ"
+ },
+ "v.28": {
+  "en": "the basement",
+  "ipa": "δε ΜΠΕΪΣμεν-τ"
+ },
+ "g-hacha": {
+  "title": "*the ax*, *an ax*"
+ },
+ "g8.1": {
+  "lv": "Η λέξη *ax* αρχίζει από φωνήεν, γι’ αυτό λέμε *an ax* και όχι *a*. Στον πληθυντικό — *axes*. Στη Βρετανία ο ενικός γράφεται με e στο τέλος: *axe*."
+ },
+ "i.1": {
+  "lv": "Το γράμμα x στη λέξη *ax* ακούγεται σαν ξ: (æκς)."
+ },
+ "i.3": {
+  "lv": "Τα γράμματα tch ακούγονται σαν παχύ τσ (τσh) και το ίδιο συνήθως και τα ch: *chop* (τσhα:π), *kitchen* (ΚΙτσhιν)."
+ },
+ "i.5": {
+  "lv": "Το γράμμα r στις ΗΠΑ προφέρεται πάντα, και πριν από σύμφωνο: *yard* (για:ρντ), *hard* (χα:ρντ), *work* (ουε:ρκ)."
+ },
+ "u.11": {
+  "en": "Where is she hurrying to? → She is hurrying to the basement."
+ },
+ "u.12": {
+  "en": "Where is there a bucket of milk? → There is a bucket of milk in the basement."
+ },
+ "u.13": {
+  "en": "Where is she climbing out of? → She is climbing out of the basement."
+ },
+ "t.1": {
+  "en": "All the notebooks are in the backpack.",
+  "also": [
+   "All the notebooks are in the bag."
+  ]
+ },
+ "t.2": {
+  "en": "I am taking the notebooks out of the backpack.",
+  "also": [
+   "I'm taking the notebooks out of the backpack.",
+   "I am taking the notebooks out of the bag.",
+   "I'm taking the notebooks out of the bag."
+  ]
+ },
+ "t.4": {
+  "en": "There is a bucket of milk in the basement.",
+  "also": [
+   "There's a bucket of milk in the basement.",
+   "The bucket of milk is in the basement."
+  ]
+ },
+ "t.5": {
+  "en": "I am carrying the bucket out of the basement.",
+  "also": [
+   "I'm carrying the bucket out of the basement.",
+   "I am carrying the bucket from the basement."
+  ]
+ }
+}

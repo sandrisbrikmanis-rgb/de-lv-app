@@ -1,0 +1,620 @@
+{
+ "id": "lesson9",
+ "title": "Μάθημα 9",
+ "subtitle": "Πολλά πράγματα, this / that, ενικός και πληθυντικός",
+ "intro": "Ένατο μάθημα: ο πληθυντικός των ουσιαστικών, οι δεικτικές αντωνυμίες this, that, these και those, ασκήσεις και μετάφραση.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Διάλογοι / προτάσεις",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There are several exercise books here.",
+       "lv": "Εδώ υπάρχουν αρκετά τετράδια."
+      },
+      {
+       "id": "d.2",
+       "en": "There are several pencils over there.",
+       "lv": "Εκεί υπάρχουν αρκετά μολύβια."
+      },
+      {
+       "id": "d.3",
+       "en": "I take an exercise book.",
+       "lv": "Παίρνω ένα τετράδιο."
+      },
+      {
+       "id": "d.4",
+       "en": "I open the exercise book.",
+       "lv": "Ανοίγω το τετράδιο."
+      },
+      {
+       "id": "d.5",
+       "en": "I also take a pencil.",
+       "lv": "Παίρνω και ένα μολύβι."
+      },
+      {
+       "id": "d.6",
+       "en": "I sharpen the pencil.",
+       "lv": "Ξύνω το μολύβι."
+      },
+      {
+       "id": "d.7",
+       "en": "I sit down and write slowly.",
+       "lv": "Κάθομαι και γράφω αργά."
+      },
+      {
+       "id": "d.8",
+       "en": "I write fast.",
+       "lv": "Γράφω γρήγορα."
+      },
+      {
+       "id": "d.9",
+       "en": "I am no longer writing.",
+       "lv": "Δεν γράφω πια."
+      },
+      {
+       "id": "d.10",
+       "en": "I close the exercise book.",
+       "lv": "Κλείνω το τετράδιο."
+      },
+      {
+       "id": "d.11",
+       "en": "I put down the pencil.",
+       "lv": "Αφήνω κάτω το μολύβι."
+      },
+      {
+       "id": "d.12",
+       "en": "I am sitting calmly.",
+       "lv": "Κάθομαι ήσυχα."
+      },
+      {
+       "id": "d.13",
+       "en": "This letter is long.",
+       "lv": "Αυτό το γράμμα είναι μακρύ."
+      },
+      {
+       "id": "d.14",
+       "en": "This book is thick.",
+       "lv": "Αυτό το βιβλίο είναι χοντρό."
+      },
+      {
+       "id": "d.15",
+       "en": "This bowl is clean.",
+       "lv": "Αυτό το μπολ είναι καθαρό."
+      },
+      {
+       "id": "d.16",
+       "en": "These letters are long.",
+       "lv": "Αυτά τα γράμματα είναι μακριά."
+      },
+      {
+       "id": "d.17",
+       "en": "That letter is short.",
+       "lv": "Εκείνο το γράμμα είναι σύντομο."
+      },
+      {
+       "id": "d.18",
+       "en": "That book is thin.",
+       "lv": "Εκείνο το βιβλίο είναι λεπτό."
+      },
+      {
+       "id": "d.19",
+       "en": "That bowl is dirty.",
+       "lv": "Εκείνο το μπολ είναι βρόμικο."
+      },
+      {
+       "id": "d.20",
+       "en": "Those letters are short.",
+       "lv": "Εκείνα τα γράμματα είναι σύντομα."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "several",
+       "lv": "αρκετοί, αρκετές, αρκετά",
+       "ipa": "ΣΕΒρελ"
+      },
+      {
+       "id": "v.2",
+       "en": "also",
+       "lv": "επίσης, και",
+       "ipa": "Ο:Λσοου"
+      },
+      {
+       "id": "v.3",
+       "en": "slowly",
+       "lv": "αργά",
+       "ipa": "ΣΛΟΟΥλι"
+      },
+      {
+       "id": "v.4",
+       "en": "fast",
+       "lv": "γρήγορα",
+       "ipa": "φα:στ"
+      },
+      {
+       "id": "v.5",
+       "en": "more",
+       "lv": "περισσότερο, πιο",
+       "ipa": "μο:"
+      },
+      {
+       "id": "v.6",
+       "en": "no longer",
+       "lv": "δεν … πια",
+       "ipa": "νοου ΛΟΝΓΚγκα"
+      },
+      {
+       "id": "v.7",
+       "en": "close",
+       "lv": "κλείνω",
+       "ipa": "κλοουζ"
+      },
+      {
+       "id": "v.8",
+       "en": "I close",
+       "lv": "εγώ κλείνω",
+       "ipa": "αϊ κλοουζ"
+      },
+      {
+       "id": "v.9",
+       "en": "calmly",
+       "lv": "ήσυχα",
+       "ipa": "ΚΑ:Μλι"
+      },
+      {
+       "id": "v.10",
+       "en": "this",
+       "lv": "αυτός, αυτή, αυτό (εδώ)",
+       "ipa": "δις"
+      },
+      {
+       "id": "v.11",
+       "en": "that",
+       "lv": "εκείνος, εκείνη, εκείνο (πιο μακριά)",
+       "ipa": "δæτ"
+      },
+      {
+       "id": "v.11a",
+       "en": "these",
+       "lv": "αυτοί, αυτές, αυτά (εδώ)",
+       "ipa": "δι:ζ"
+      },
+      {
+       "id": "v.11b",
+       "en": "those",
+       "lv": "εκείνοι, εκείνες, εκείνα (πιο μακριά)",
+       "ipa": "δοουζ"
+      },
+      {
+       "id": "v.12",
+       "en": "the letter",
+       "lv": "το γράμμα, η επιστολή",
+       "ipa": "δε ΛΕτα"
+      },
+      {
+       "id": "v.13",
+       "en": "the letters",
+       "lv": "τα γράμματα",
+       "ipa": "δε ΛΕταζ"
+      },
+      {
+       "id": "v.14",
+       "en": "long",
+       "lv": "μακρύς",
+       "ipa": "λονγκ"
+      },
+      {
+       "id": "v.15",
+       "en": "short",
+       "lv": "κοντός, σύντομος",
+       "ipa": "σhο:τ"
+      },
+      {
+       "id": "v.16",
+       "en": "clean",
+       "lv": "καθαρός",
+       "ipa": "κλι:ν"
+      },
+      {
+       "id": "v.17",
+       "en": "dirty",
+       "lv": "βρόμικος",
+       "ipa": "ΝΤΕ:τι"
+      },
+      {
+       "id": "v.18",
+       "lv": "Το γράμμα l στη λέξη *calmly* (ΚΑ:Μλι) δεν προφέρεται."
+      },
+      {
+       "id": "v.19",
+       "lv": "Το γράμμα t στις λέξεις *letter* (ΛΕτα) και *dirty* (ΝΤΕ:τι) προφέρεται καθαρά, αλλά το r δεν ακούγεται."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "Δεικτικές αντωνυμίες",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Το *this* (αυτός, αυτή, αυτό) δείχνει κάτι που είναι κοντά και το *that* (εκείνος, εκείνη, εκείνο) κάτι που είναι πιο μακριά. Γένος δεν υπάρχει: το *this* ταιριάζει σε όλα τα ουσιαστικά. Στον πληθυντικό το *this* γίνεται *these* και το *that* γίνεται *those*."
+      },
+      {
+       "id": "g1.2",
+       "en": "this — these",
+       "lv": "αυτός, αυτή, αυτό — αυτοί, αυτές, αυτά"
+      },
+      {
+       "id": "g1.3",
+       "en": "that — those",
+       "lv": "εκείνος, εκείνη, εκείνο — εκείνοι, εκείνες, εκείνα"
+      },
+      {
+       "id": "g1.4",
+       "lv": "Πρόσεξε τη διάρκεια του φωνήεντος: το *this* (δις) έχει βραχύ ι, το *these* (δι:ζ) έχει μακρό ι."
+      }
+     ]
+    },
+    {
+     "title": "Ενικός",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "this pencil",
+       "lv": "αυτό το μολύβι"
+      },
+      {
+       "id": "g2.2",
+       "en": "that rubber",
+       "lv": "εκείνη η γόμα"
+      },
+      {
+       "id": "g2.3",
+       "en": "this exercise book",
+       "lv": "αυτό το τετράδιο"
+      },
+      {
+       "id": "g2.4",
+       "lv": "Μετά το ρήμα ο τύπος δεν αλλάζει: *I take this pencil.* — Παίρνω αυτό το μολύβι."
+      }
+     ]
+    },
+    {
+     "title": "Πληθυντικός",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "these pencils",
+       "lv": "αυτά τα μολύβια"
+      },
+      {
+       "id": "g3.2",
+       "en": "those rubbers",
+       "lv": "εκείνες οι γόμες"
+      },
+      {
+       "id": "g3.3",
+       "en": "these exercise books",
+       "lv": "αυτά τα τετράδια"
+      },
+      {
+       "id": "g3.4",
+       "lv": "Στον πληθυντικό αλλάζουν και οι δύο λέξεις, καθώς και το ρήμα: *This letter is long.* — *These letters are long.*"
+      }
+     ]
+    },
+    {
+     "title": "Χωρίς άρθρο",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Αν πριν από το ουσιαστικό υπάρχει *this*, *that*, *these*, *those*, *many*, *several*, *some* ή αριθμητικό, συνήθως δεν βάζουμε άρθρο. Μετά το *all* υπάρχει συχνά *the*, όταν μιλάμε για συγκεκριμένα πράγματα."
+      },
+      {
+       "id": "g4.2",
+       "en": "many exercise books, several children, some books",
+       "lv": "πολλά τετράδια, αρκετά παιδιά, μερικά βιβλία"
+      },
+      {
+       "id": "g4.3",
+       "en": "this pupil, that girl, this window, those knives",
+       "lv": "αυτός ο μαθητής, εκείνο το κορίτσι, αυτό το παράθυρο, εκείνα τα μαχαίρια"
+      },
+      {
+       "id": "g4.4",
+       "en": "all the pencils",
+       "lv": "όλα τα μολύβια"
+      }
+     ]
+    },
+    {
+     "title": "*close* — κλείνω",
+     "id": "g-cerrar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I close",
+       "lv": "εγώ κλείνω"
+      },
+      {
+       "id": "g5.2",
+       "en": "you close",
+       "lv": "εσύ κλείνεις"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she closes",
+       "lv": "αυτός / αυτή κλείνει"
+      },
+      {
+       "id": "g5.4",
+       "en": "we close",
+       "lv": "εμείς κλείνουμε"
+      },
+      {
+       "id": "g5.5",
+       "en": "you close",
+       "lv": "εσείς κλείνετε"
+      },
+      {
+       "id": "g5.6",
+       "en": "they close",
+       "lv": "αυτοί / αυτές κλείνουν"
+      },
+      {
+       "id": "g5.7",
+       "lv": "Ο τύπος *closes* προφέρεται σε δύο συλλαβές: (ΚΛΟΟΥζιζ)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Άσκηση",
+   "intro": "Μετάτρεψε την πρόταση: 1) αυτός, 2) εμείς, 3) ουσιαστικό στον πληθυντικό.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I take an exercise book. → He takes an exercise book. → We take an exercise book. → I take some exercise books.",
+       "lv": "εγώ → αυτός → εμείς → ουσιαστικό στον πληθυντικό"
+      },
+      {
+       "id": "u.2",
+       "en": "I open the exercise book. → He opens the exercise book. → We open the exercise book. → I open the exercise books.",
+       "lv": "εγώ → αυτός → εμείς → ουσιαστικό στον πληθυντικό"
+      },
+      {
+       "id": "u.3",
+       "en": "I also take a pencil. → He also takes a pencil. → We also take a pencil. → I also take some pencils.",
+       "lv": "εγώ → αυτός → εμείς → ουσιαστικό στον πληθυντικό"
+      },
+      {
+       "id": "u.4",
+       "en": "I sharpen the pencil. → He sharpens the pencil. → We sharpen the pencil. → I sharpen the pencils.",
+       "lv": "εγώ → αυτός → εμείς → ουσιαστικό στον πληθυντικό"
+      },
+      {
+       "id": "u.5",
+       "en": "I sit down and write slowly. → He sits down and writes slowly. → We sit down and write slowly.",
+       "lv": "εγώ → αυτός → εμείς (στην πρόταση δεν υπάρχει ουσιαστικό)"
+      },
+      {
+       "id": "u.6",
+       "en": "I write fast. → He writes fast. → We write fast.",
+       "lv": "εγώ → αυτός → εμείς (στην πρόταση δεν υπάρχει ουσιαστικό)"
+      },
+      {
+       "id": "u.7",
+       "en": "I close the exercise book. → He closes the exercise book. → We close the exercise book. → I close the exercise books.",
+       "lv": "εγώ → αυτός → εμείς → ουσιαστικό στον πληθυντικό"
+      },
+      {
+       "id": "u.8",
+       "en": "I put down the pencil. → He puts down the pencil. → We put down the pencil. → I put down the pencils.",
+       "lv": "εγώ → αυτός → εμείς → ουσιαστικό στον πληθυντικό"
+      },
+      {
+       "id": "u.9",
+       "en": "I am sitting calmly. → He is sitting calmly. → We are sitting calmly.",
+       "lv": "εγώ → αυτός → εμείς (στην πρόταση δεν υπάρχει ουσιαστικό)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες το στα αγγλικά. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Το κορίτσι κάθεται και γράφει ένα γράμμα.",
+       "en": "The girl sits down and writes a letter.",
+       "also": [
+        "The girl is sitting down and writing a letter."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Είναι σύντομο το γράμμα;",
+       "en": "Is the letter short?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Όχι, το γράμμα δεν είναι σύντομο, είναι μακρύ.",
+       "en": "No, the letter is not short; it is long.",
+       "also": [
+        "No, the letter isn't short; it's long."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Τι κάνετε;",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Καθόμαστε και διαβάζουμε.",
+       "en": "We are sitting and reading.",
+       "also": [
+        "We're sitting and reading."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Πολ, κάθισε και διάβασε!",
+       "en": "Paul, sit down and read!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Κύριε δάσκαλε, καθίστε και διαβάστε!",
+       "en": "Sir, sit down and read!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Πώς γράφουν τα παιδιά;",
+       "en": "How do the children write?",
+       "also": [
+        "How are the children writing?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Γράφουν γρήγορα ή αργά;",
+       "en": "Do they write fast or slowly?",
+       "also": [
+        "Do they write quickly or slowly?",
+        "Are they writing fast or slowly?",
+        "Are they writing quickly or slowly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Γράφουν πολύ αργά.",
+       "en": "They write very slowly.",
+       "also": [
+        "They are writing very slowly.",
+        "They're writing very slowly."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Πώς είναι αυτό το πιάτο;",
+       "en": "What is this plate like?",
+       "also": [
+        "What's this plate like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Αυτό το πιάτο δεν είναι καθαρό, είναι βρόμικο.",
+       "en": "This plate is not clean; it is dirty.",
+       "also": [
+        "This plate isn't clean; it's dirty."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Είναι τα γράμματα μακριά ή σύντομα;",
+       "en": "Are the letters long or short?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Άννα, ξύσε αυτό το μολύβι!",
+       "en": "Anna, sharpen this pencil!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Κύριε δάσκαλε, παρακαλώ, ξύστε αυτό το μολύβι!",
+       "en": "Sir, please sharpen this pencil!",
+       "also": [
+        "Sir, sharpen this pencil, please!"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Άφησε κάτω εκείνο το μολύβι!",
+       "en": "Put down that pencil!",
+       "also": [
+        "Put that pencil down!"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Κλείσε το παράθυρο!",
+       "en": "Close the window!",
+       "also": [
+        "Shut the window!"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Τι κάνει στο τέλος το κορίτσι;",
+       "en": "What does the girl finally do?",
+       "also": [
+        "What is the girl finally doing?",
+        "What's the girl finally doing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Κλείνει το παράθυρο και βγαίνει έξω.",
+       "en": "She closes the window and goes out.",
+       "also": [
+        "She closes the window and goes outside.",
+        "She shuts the window and goes out.",
+        "She is closing the window and going out.",
+        "She's closing the window and going out."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

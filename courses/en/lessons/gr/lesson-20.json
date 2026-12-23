@@ -1,0 +1,950 @@
+{
+ "id": "lesson20",
+ "title": "Μάθημα 20",
+ "subtitle": "the house, όροφοι, made of (από τι;), into / out of",
+ "intro": "Εικοστό μάθημα: το σπίτι, οι όροφοι, τακτικά αριθμητικά, υλικό με made of και χρονικές λέξεις.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Κείμενο / Ανάγνωση",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "This house is tall.",
+       "lv": "Αυτό το σπίτι είναι ψηλό."
+      },
+      {
+       "id": "d.2",
+       "en": "It has four floors.",
+       "lv": "Έχει τέσσερις ορόφους."
+      },
+      {
+       "id": "d.3",
+       "en": "There are windows and doors in the outside walls.",
+       "lv": "Στους εξωτερικούς τοίχους υπάρχουν παράθυρα και πόρτες."
+      },
+      {
+       "id": "d.4",
+       "en": "The outside walls are made of stone.",
+       "lv": "Οι εξωτερικοί τοίχοι είναι από πέτρα."
+      },
+      {
+       "id": "d.5",
+       "en": "The inside walls and the doors are made of wood.",
+       "lv": "Οι εσωτερικοί τοίχοι και οι πόρτες είναι από ξύλο."
+      },
+      {
+       "id": "d.6",
+       "en": "The windows are made of glass.",
+       "lv": "Τα παράθυρα είναι από γυαλί."
+      },
+      {
+       "id": "d.7",
+       "en": "There are ten flats in the house.",
+       "lv": "Στο σπίτι υπάρχουν δέκα διαμερίσματα."
+      },
+      {
+       "id": "d.8",
+       "en": "Each flat has three rooms, a hall and a kitchen.",
+       "lv": "Κάθε διαμέρισμα έχει τρία δωμάτια, ένα χολ και μια κουζίνα."
+      },
+      {
+       "id": "d.9",
+       "en": "Under the roof there is an attic.",
+       "lv": "Κάτω από τη στέγη είναι η σοφίτα."
+      },
+      {
+       "id": "d.10",
+       "en": "Under the house there is a cellar.",
+       "lv": "Κάτω από το σπίτι είναι το υπόγειο."
+      },
+      {
+       "id": "d.11",
+       "en": "There are three chimneys on the roof.",
+       "lv": "Πάνω στη στέγη υπάρχουν τρεις καμινάδες."
+      },
+      {
+       "id": "d.12",
+       "en": "The chimney sweep is climbing onto the roof. He is cleaning the chimneys.",
+       "lv": "Ο καπνοδοχοκαθαριστής ανεβαίνει στη στέγη. Καθαρίζει τις καμινάδες."
+      },
+      {
+       "id": "d.13",
+       "en": "The city has many houses.",
+       "lv": "Η πόλη έχει πολλά σπίτια."
+      },
+      {
+       "id": "d.14",
+       "en": "There are many flats in the houses.",
+       "lv": "Στα σπίτια υπάρχουν πολλά διαμερίσματα."
+      },
+      {
+       "id": "d.15",
+       "en": "Many people live in the flats.",
+       "lv": "Στα διαμερίσματα ζουν πολλοί άνθρωποι."
+      },
+      {
+       "id": "d.16",
+       "en": "All the people work.",
+       "lv": "Όλοι οι άνθρωποι δουλεύουν."
+      },
+      {
+       "id": "d.17",
+       "en": "All the people have to work.",
+       "lv": "Όλοι οι άνθρωποι πρέπει να δουλεύουν."
+      },
+      {
+       "id": "d.18",
+       "en": "We live on the third floor.",
+       "lv": "Μένουμε στον τρίτο όροφο."
+      },
+      {
+       "id": "d.19",
+       "en": "I have to carry the firewood up to the third floor.",
+       "lv": "Πρέπει να ανεβάσω τα ξύλα στον τρίτο όροφο."
+      },
+      {
+       "id": "d.20",
+       "en": "I am carrying the firewood to the kitchen.",
+       "lv": "Κουβαλάω τα ξύλα στην κουζίνα."
+      },
+      {
+       "id": "d.21",
+       "en": "I am putting the firewood into the stove.",
+       "lv": "Βάζω τα ξύλα μέσα στη σόμπα."
+      },
+      {
+       "id": "d.22",
+       "en": "I am lighting the firewood.",
+       "lv": "Ανάβω τα ξύλα."
+      },
+      {
+       "id": "d.23",
+       "en": "Soon the firewood is burning with a clear, bright flame.",
+       "lv": "Σύντομα τα ξύλα καίγονται με φωτεινή, λαμπερή φλόγα."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the house",
+       "lv": "το σπίτι",
+       "ipa": "δε χαους"
+      },
+      {
+       "id": "v.2",
+       "en": "the floor",
+       "lv": "ο όροφος· το πάτωμα",
+       "ipa": "δε φλο:"
+      },
+      {
+       "id": "v.3",
+       "en": "the stone wall",
+       "lv": "ο πέτρινος τοίχος",
+       "ipa": "δε στοουν ουο:λ"
+      },
+      {
+       "id": "v.4",
+       "en": "the stone",
+       "lv": "η πέτρα",
+       "ipa": "δε στοουν"
+      },
+      {
+       "id": "v.5",
+       "en": "the wood",
+       "lv": "το ξύλο (υλικό)",
+       "ipa": "δε ουουντ"
+      },
+      {
+       "id": "v.6",
+       "en": "the firewood",
+       "lv": "τα ξύλα (για τη φωτιά)",
+       "ipa": "δε ΦΑΪεουουντ"
+      },
+      {
+       "id": "v.7",
+       "en": "the glass",
+       "lv": "το γυαλί",
+       "ipa": "δε γκλα:ς"
+      },
+      {
+       "id": "v.8",
+       "en": "made of glass",
+       "lv": "από γυαλί",
+       "ipa": "μεϊντ οβ γκλα:ς"
+      },
+      {
+       "id": "v.9",
+       "en": "the flat",
+       "lv": "το διαμέρισμα",
+       "ipa": "δε φλæτ"
+      },
+      {
+       "id": "v.10",
+       "en": "the hall",
+       "lv": "το χολ",
+       "ipa": "δε χο:λ"
+      },
+      {
+       "id": "v.11",
+       "en": "the kitchen",
+       "lv": "η κουζίνα",
+       "ipa": "δε ΚΙτσhιν"
+      },
+      {
+       "id": "v.12",
+       "en": "the roof",
+       "lv": "η στέγη",
+       "ipa": "δε ρου:φ"
+      },
+      {
+       "id": "v.13",
+       "en": "the attic",
+       "lv": "η σοφίτα",
+       "ipa": "δι: ÆΤικ"
+      },
+      {
+       "id": "v.14",
+       "en": "the cellar",
+       "lv": "το υπόγειο",
+       "ipa": "δε ΣΕλα"
+      },
+      {
+       "id": "v.15",
+       "en": "the chimney",
+       "lv": "η καμινάδα",
+       "ipa": "δε ΤΣhΙΜνι"
+      },
+      {
+       "id": "v.16",
+       "en": "the chimney sweep",
+       "lv": "ο καπνοδοχοκαθαριστής",
+       "ipa": "δε ΤΣhΙΜνι σουι:π"
+      },
+      {
+       "id": "v.17",
+       "en": "the city",
+       "lv": "η πόλη",
+       "ipa": "δε ΣΙτι"
+      },
+      {
+       "id": "v.18",
+       "en": "live",
+       "lv": "ζω",
+       "ipa": "λιβ"
+      },
+      {
+       "id": "v.19",
+       "en": "carry",
+       "lv": "κουβαλώ",
+       "ipa": "ΚÆρι"
+      },
+      {
+       "id": "v.20",
+       "en": "climb",
+       "lv": "ανεβαίνω, σκαρφαλώνω",
+       "ipa": "κλαϊμ"
+      },
+      {
+       "id": "v.21",
+       "en": "put into",
+       "lv": "βάζω μέσα",
+       "ipa": "πουτ ΙΝτου"
+      },
+      {
+       "id": "v.22",
+       "en": "the stove",
+       "lv": "η σόμπα, ο φούρνος",
+       "ipa": "δε στοουβ"
+      },
+      {
+       "id": "v.23",
+       "en": "light",
+       "lv": "ανάβω",
+       "ipa": "λαϊτ"
+      },
+      {
+       "id": "v.24",
+       "en": "soon",
+       "lv": "σύντομα",
+       "ipa": "σου:ν"
+      },
+      {
+       "id": "v.25",
+       "en": "burn",
+       "lv": "καίω, καίγομαι",
+       "ipa": "μπε:ν"
+      },
+      {
+       "id": "v.26",
+       "en": "the flame",
+       "lv": "η φλόγα",
+       "ipa": "δε φλεϊμ"
+      },
+      {
+       "id": "v.27",
+       "en": "clear",
+       "lv": "καθαρός, φωτεινός",
+       "ipa": "κλια"
+      },
+      {
+       "id": "v.28",
+       "en": "bright",
+       "lv": "λαμπερός, φωτεινός",
+       "ipa": "μπραϊτ"
+      },
+      {
+       "id": "v.29",
+       "en": "the door",
+       "lv": "η πόρτα",
+       "ipa": "δε ντο:"
+      },
+      {
+       "id": "v.30",
+       "en": "the window",
+       "lv": "το παράθυρο",
+       "ipa": "δε ΟΥΙΝντοου"
+      },
+      {
+       "id": "v.31",
+       "en": "the person, the people",
+       "lv": "ο άνθρωπος, οι άνθρωποι",
+       "ipa": "δε ΠΕ:σεν, δε ΠΙ:πλ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "Όροφος και διαμέρισμα",
+     "id": "g-stavs",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Στη Βρετανία οι όροφοι μετριούνται όπως στα ελληνικά: το ισόγειο είναι *the ground floor* και ο πρώτος όροφος είναι *the first floor*. Άρα ο τρίτος όροφος είναι *the third floor*. Στις ΗΠΑ μετρούν αλλιώς: εκεί το ισόγειο λέγεται ήδη πρώτος όροφος."
+      },
+      {
+       "id": "g1.2",
+       "en": "We live on the third floor.",
+       "lv": "Μένουμε στον τρίτο όροφο."
+      },
+      {
+       "id": "g1.3",
+       "en": "The flat has three rooms.",
+       "lv": "Το διαμέρισμα έχει τρία δωμάτια."
+      },
+      {
+       "id": "g1.4",
+       "lv": "Για όροφο λέμε *on*: *on the third floor*. Για διαμέρισμα λέμε *in*: *in the flat*. Το *floor* σημαίνει και «πάτωμα»."
+      }
+     ]
+    },
+    {
+     "title": "Τακτικά αριθμητικά",
+     "id": "g-karta",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Τα τακτικά αριθμητικά σχηματίζονται συνήθως με -th: *four* → *fourth*. Τα τρία πρώτα πρέπει να τα μάθεις. Μπροστά υπάρχει συνήθως *the*: *the second house* — το δεύτερο σπίτι. Δεν αλλάζουν ανάλογα με το γένος."
+      },
+      {
+       "id": "g2.2",
+       "en": "first",
+       "lv": "πρώτος, πρώτη"
+      },
+      {
+       "id": "g2.3",
+       "en": "second",
+       "lv": "δεύτερος, δεύτερη"
+      },
+      {
+       "id": "g2.4",
+       "en": "third",
+       "lv": "τρίτος, τρίτη"
+      },
+      {
+       "id": "g2.5",
+       "en": "fourth",
+       "lv": "τέταρτος, τέταρτη"
+      },
+      {
+       "id": "g2.6",
+       "en": "fifth",
+       "lv": "πέμπτος, πέμπτη"
+      }
+     ]
+    },
+    {
+     "title": "Από τι; — *made of* + υλικό",
+     "id": "g-de",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Το υλικό από το οποίο είναι κάτι το λέμε με *made of*, χωρίς άρθρο. Στην ερώτηση το *of* μένει στο τέλος: *What are the doors made of?* — Από τι είναι οι πόρτες;"
+      },
+      {
+       "id": "g3.2",
+       "en": "The outside walls are made of stone.",
+       "lv": "Οι εξωτερικοί τοίχοι είναι από πέτρα."
+      },
+      {
+       "id": "g3.3",
+       "en": "The doors are made of wood.",
+       "lv": "Οι πόρτες είναι από ξύλο."
+      },
+      {
+       "id": "g3.4",
+       "en": "The windows are made of glass.",
+       "lv": "Τα παράθυρα είναι από γυαλί."
+      },
+      {
+       "id": "g3.5",
+       "lv": "Το *wall* είναι και ο εσωτερικός και ο εξωτερικός τοίχος. Οι εξωτερικοί τοίχοι του σπιτιού είναι *the outside walls*, ενώ ένας χωριστός πέτρινος τοίχος είναι *a stone wall*."
+      }
+     ]
+    },
+    {
+     "title": "Πότε; — χρονικές λέξεις",
+     "id": "g-kad",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Στα αγγλικά το «πότε;» είναι *when?*. Η λέξη *ago* (πριν από) μπαίνει μετά τον χρόνο, όχι μπροστά. Χρονικές λέξεις που χρησιμοποιούνται συχνά:"
+      },
+      {
+       "id": "g4.2",
+       "en": "during the day",
+       "lv": "τη μέρα"
+      },
+      {
+       "id": "g4.3",
+       "en": "at night",
+       "lv": "τη νύχτα"
+      },
+      {
+       "id": "g4.4",
+       "en": "in summer",
+       "lv": "το καλοκαίρι"
+      },
+      {
+       "id": "g4.5",
+       "en": "in January",
+       "lv": "τον Ιανουάριο"
+      },
+      {
+       "id": "g4.6",
+       "en": "three days ago",
+       "lv": "πριν από τρεις μέρες"
+      }
+     ]
+    },
+    {
+     "title": "*into*, *onto*, *out of*",
+     "id": "g-al",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Πού; — *in* (μέσα σε) και *on* (πάνω σε). Προς τα πού; — *into* και *onto*. Το «από μέσα προς τα έξω» είναι *out of*."
+      },
+      {
+       "id": "g5.2",
+       "en": "He is climbing onto the roof.",
+       "lv": "Ανεβαίνει στη στέγη. (προς τα πού;)"
+      },
+      {
+       "id": "g5.3",
+       "en": "He is standing on the roof.",
+       "lv": "Στέκεται πάνω στη στέγη. (πού;)"
+      },
+      {
+       "id": "g5.4",
+       "en": "into the kitchen, out of the house",
+       "lv": "μέσα στην κουζίνα (προς τα πού;), από το σπίτι προς τα έξω"
+      },
+      {
+       "id": "g5.5",
+       "en": "in the flat",
+       "lv": "στο διαμέρισμα (πού;)"
+      }
+     ]
+    },
+    {
+     "title": "Ουσιαστικό + ουσιαστικό",
+     "id": "g-salikt",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Στα αγγλικά βάζουμε συχνά δύο ουσιαστικά το ένα δίπλα στο άλλο. Η κύρια λέξη είναι η τελευταία, η πρώτη δείχνει τι είδους είναι. Μερικά γράφονται χωριστά και μερικά σαν μία λέξη."
+      },
+      {
+       "id": "g6.2",
+       "en": "the kitchen door",
+       "lv": "η πόρτα της κουζίνας"
+      },
+      {
+       "id": "g6.3",
+       "en": "the stone house",
+       "lv": "το πέτρινο σπίτι"
+      },
+      {
+       "id": "g6.4",
+       "en": "the chimney sweep",
+       "lv": "ο καπνοδοχοκαθαριστής"
+      },
+      {
+       "id": "g6.5",
+       "en": "the fire + the wood = the firewood",
+       "lv": "τα ξύλα (για τη φωτιά)"
+      }
+     ]
+    },
+    {
+     "title": "*light* — ανάβω",
+     "id": "g-encender",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Η λέξη *light* έχει πολλές σημασίες: «ανάβω», «φως» και «ελαφρύς» ή «φωτεινός». Τη σημασία την καταλαβαίνουμε από την πρόταση."
+      },
+      {
+       "id": "g7.1",
+       "en": "I light",
+       "lv": "εγώ ανάβω"
+      },
+      {
+       "id": "g7.2",
+       "en": "you light",
+       "lv": "εσύ ανάβεις"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she lights",
+       "lv": "αυτός / αυτή ανάβει"
+      },
+      {
+       "id": "g7.4",
+       "en": "we light",
+       "lv": "εμείς ανάβουμε"
+      },
+      {
+       "id": "g7.5",
+       "en": "you light",
+       "lv": "εσείς ανάβετε"
+      },
+      {
+       "id": "g7.6",
+       "en": "they light",
+       "lv": "αυτοί / αυτές ανάβουν"
+      }
+     ]
+    },
+    {
+     "title": "*carry* και *climb*",
+     "id": "g-subir",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*carry* — κουβαλώ, *climb* — ανεβαίνω. Αν κουβαλάμε κάτι προς τα πάνω, προσθέτουμε *up*. Μετά από *he* και *she*: *he carries* (y → ies), *he climbs*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I am carrying the firewood up to the third floor.",
+       "lv": "Ανεβάζω τα ξύλα στον τρίτο όροφο."
+      },
+      {
+       "id": "g8.3",
+       "en": "The chimney sweep is climbing onto the roof.",
+       "lv": "Ο καπνοδοχοκαθαριστής ανεβαίνει στη στέγη."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Προφορά",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Το γράμμα b στο τέλος της λέξης *climb* δεν προφέρεται: (κλαϊμ)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Τα γράμματα oo προφέρονται άλλοτε μακρά και άλλοτε βραχέα: *roof* (ρου:φ), *soon* (σου:ν), αλλά *wood* (ουουντ)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Τα γράμματα tch ακούγονται σαν παχύ τσ (τσh) και το ίδιο συνήθως και τα ch: *chimney* (ΤΣhΙΜνι), *kitchen* (ΚΙτσhιν)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Τα γράμματα gh στις λέξεις *light* (λαϊτ) και *bright* (μπραϊτ) δεν προφέρονται."
+      },
+      {
+       "id": "i.5",
+       "lv": "Στις λέξεις *door* (ντο:) και *floor* (φλο:) τα γράμματα oo προφέρονται σαν μακρό ο, αλλά το r δεν προφέρεται στη Βρετανία."
+      },
+      {
+       "id": "i.6",
+       "lv": "Στη λέξη *live* το i είναι βραχύ και το τελικό e δεν προφέρεται: (λιβ)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Άσκηση",
+   "intro": "Πού; — *in* ή *on*, προς τα πού; — *into*. Θυμήσου: *in front of*, αλλά τα *under* και *cross* είναι χωρίς *of*.",
+   "groups": [
+    {
+     "title": "Βάλε *in*, *on*, *into*, *of* ή *the*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The wolf lives ... the forest.",
+       "answer": "The wolf lives in the forest."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "This man lives ... the house.",
+       "answer": "This man lives in the house."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The chimney sweep is standing ... the roof.",
+       "answer": "The chimney sweep is standing on the roof."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The farmer works ... the field.",
+       "answer": "The farmer works in the field."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The farmer is working ... the meadow.",
+       "answer": "The farmer is working in the meadow."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The woodcutter is sawing the wood ... the barn.",
+       "answer": "The woodcutter is sawing the wood in the barn."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The pupil is putting the glass ... the table.",
+       "answer": "The pupil is putting the glass on the table."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The hunter is going ... the forest.",
+       "answer": "The hunter is going into the forest."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The cat is crawling under ... bench.",
+       "answer": "The cat is crawling under the bench."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The ball is rolling under ... wardrobe.",
+       "answer": "The ball is rolling under the wardrobe."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "This man is crossing ... bridge.",
+       "answer": "This man is crossing the bridge."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "That man is standing under ... bridge.",
+       "answer": "That man is standing under the bridge."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "There is a mirror ... the wall.",
+       "answer": "There is a mirror on the wall."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The brother is putting the vase in front ... the mirror.",
+       "answer": "The brother is putting the vase in front of the mirror."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "en": "The child likes running ... the street.",
+       "answer": "The child likes running into the street."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "en": "The child likes playing ... the street.",
+       "answer": "The child likes playing in the street."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "en": "The child likes playing ... the garden.",
+       "answer": "The child likes playing in the garden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες το στα αγγλικά. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Τι είναι ψηλό;",
+       "en": "What is tall?",
+       "also": [
+        "What's tall?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Πόσους ορόφους έχει το σπίτι;",
+       "en": "How many floors does the house have?",
+       "also": [
+        "How many floors has the house got?",
+        "How many floors are there in the house?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Πού υπάρχουν παράθυρα και πόρτες;",
+       "en": "Where are the windows and doors?",
+       "also": [
+        "Where are the windows and the doors?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Από τι είναι οι εξωτερικοί τοίχοι;",
+       "en": "What are the outside walls made of?",
+       "also": [
+        "What are the walls made of?",
+        "What are the stone walls made of?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Από τι είναι οι πόρτες;",
+       "en": "What are the doors made of?",
+       "also": [
+        "What is the door made of?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Από τι είναι τα παράθυρα;",
+       "en": "What are the windows made of?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Πού υπάρχουν δέκα διαμερίσματα;",
+       "en": "Where are there ten flats?",
+       "also": [
+        "Where are the ten flats?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Τι έχει κάθε διαμέρισμα;",
+       "en": "What is there in each flat?",
+       "also": [
+        "What is in each flat?",
+        "What does each flat have?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Πού είναι το υπόγειο;",
+       "en": "Where is the cellar?",
+       "also": [
+        "Where's the cellar?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Πού είναι η σοφίτα;",
+       "en": "Where is the attic?",
+       "also": [
+        "Where's the attic?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Πού υπάρχουν τρεις καμινάδες;",
+       "en": "Where are there three chimneys?",
+       "also": [
+        "Where are the three chimneys?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Πού ανεβαίνει ο καπνοδοχοκαθαριστής;",
+       "en": "Where is the chimney sweep climbing?",
+       "also": [
+        "Where is the chimney sweep climbing to?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Πού στέκεται;",
+       "en": "Where is he standing?",
+       "also": [
+        "Where's he standing?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Τι κάνει αυτός;",
+       "en": "What is he doing?",
+       "also": [
+        "What's he doing?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Τι έχει η πόλη;",
+       "en": "What does the city have?",
+       "also": [
+        "What is there in the city?",
+        "What has the city got?",
+        "What is in the city?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Πού υπάρχουν πολλά διαμερίσματα;",
+       "en": "Where are there many flats?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Πού ζουν πολλοί άνθρωποι;",
+       "en": "Where do many people live?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ποιος δουλεύει;",
+       "en": "Who works?",
+       "also": [
+        "Who is working?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ποιος πρέπει να δουλέψει;",
+       "en": "Who has to work?",
+       "also": [
+        "Who must work?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Σε ποιον όροφο μένεις;",
+       "en": "Which floor do you live on?",
+       "also": [
+        "What floor do you live on?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Πού πρέπει να κουβαλήσεις τα ξύλα;",
+       "en": "Where do you have to carry the firewood?",
+       "also": [
+        "Where do you have to carry the firewood to?",
+        "Where must you carry the firewood?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Πού βάζεις τα ξύλα;",
+       "en": "Where are you putting the firewood?",
+       "also": [
+        "Where do you put the firewood?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Τι ανάβεις;",
+       "en": "What are you lighting?",
+       "also": [
+        "What do you light?"
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Τι καίγεται με φωτεινή φλόγα;",
+       "en": "What is burning brightly?",
+       "also": [
+        "What burns brightly?"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

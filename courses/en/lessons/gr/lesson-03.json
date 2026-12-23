@@ -1,0 +1,591 @@
+{
+ "id": "lesson3",
+ "title": "Μάθημα 3",
+ "subtitle": "Διάλογοι, λεξιλόγιο, προφορά, γραμματική και μετάφραση",
+ "intro": "Τρίτο μάθημα: διάλογοι, λεξιλόγιο, προφορά, γραμματική και μετάφραση.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Διάλογοι / προτάσεις",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is doing sums and drawing? We are doing sums and drawing.",
+       "lv": "Ποιος κάνει πράξεις και ζωγραφίζει; Εμείς κάνουμε πράξεις και ζωγραφίζουμε."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is coming? Paul and Anna are coming.",
+       "lv": "Ποιος έρχεται; Έρχονται ο Πολ και η Άννα."
+      },
+      {
+       "id": "d.3",
+       "en": "What is here? There is a table here.",
+       "lv": "Τι υπάρχει εδώ; Εδώ υπάρχει ένα τραπέζι."
+      },
+      {
+       "id": "d.4",
+       "en": "What is there? There is a bench there.",
+       "lv": "Τι υπάρχει εκεί; Εκεί υπάρχει ένας πάγκος."
+      },
+      {
+       "id": "d.5",
+       "en": "What is here? There is a book here.",
+       "lv": "Τι υπάρχει εδώ; Εδώ υπάρχει ένα βιβλίο."
+      },
+      {
+       "id": "d.6",
+       "en": "What is there? There is an exercise book there.",
+       "lv": "Τι υπάρχει εκεί; Εκεί υπάρχει ένα τετράδιο."
+      },
+      {
+       "id": "d.7",
+       "en": "What is hanging here? A picture is hanging here.",
+       "lv": "Τι κρέμεται εδώ; Εδώ κρέμεται μια εικόνα."
+      },
+      {
+       "id": "d.8",
+       "en": "What is hanging there? A board is hanging there.",
+       "lv": "Τι κρέμεται εκεί; Εκεί κρέμεται ένας πίνακας."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the book like? The book is thick.",
+       "lv": "Πώς είναι το βιβλίο; Το βιβλίο είναι χοντρό."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the exercise book like? The exercise book is thin.",
+       "lv": "Πώς είναι το τετράδιο; Το τετράδιο είναι λεπτό."
+      },
+      {
+       "id": "d.11",
+       "en": "What is the bench like? The bench is low.",
+       "lv": "Πώς είναι ο πάγκος; Ο πάγκος είναι χαμηλός."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the table like? The table is high.",
+       "lv": "Πώς είναι το τραπέζι; Το τραπέζι είναι ψηλό."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Λεξιλόγιο",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who",
+       "lv": "ποιος (για πρόσωπο)",
+       "ipa": "χου:"
+      },
+      {
+       "id": "v.2",
+       "en": "what",
+       "lv": "τι (για πράγμα)",
+       "ipa": "ουοτ"
+      },
+      {
+       "id": "v.3",
+       "en": "here",
+       "lv": "εδώ",
+       "ipa": "χια"
+      },
+      {
+       "id": "v.4",
+       "en": "there",
+       "lv": "εκεί",
+       "ipa": "δεα"
+      },
+      {
+       "id": "v.5",
+       "en": "the table",
+       "lv": "το τραπέζι",
+       "ipa": "δε ΤΕΪμπλ"
+      },
+      {
+       "id": "v.6",
+       "en": "a table",
+       "lv": "το τραπέζι",
+       "ipa": "ε ΤΕΪμπλ"
+      },
+      {
+       "id": "v.7",
+       "en": "the bench",
+       "lv": "ο πάγκος, το παγκάκι",
+       "ipa": "δε μπεν-τσh"
+      },
+      {
+       "id": "v.8",
+       "en": "a bench",
+       "lv": "ο πάγκος, το παγκάκι",
+       "ipa": "ε μπεν-τσh"
+      },
+      {
+       "id": "v.9",
+       "en": "there is",
+       "lv": "υπάρχει, υπάρχουν",
+       "ipa": "δεαρ ιζ"
+      },
+      {
+       "id": "v.10",
+       "en": "is there a book here?",
+       "lv": "υπάρχει εδώ ένα βιβλίο;",
+       "ipa": "ιζ δεαρ ε μπουκ χια"
+      },
+      {
+       "id": "v.11",
+       "en": "the book",
+       "lv": "το βιβλίο",
+       "ipa": "δε μπουκ"
+      },
+      {
+       "id": "v.12",
+       "en": "a book",
+       "lv": "το βιβλίο",
+       "ipa": "ε μπουκ"
+      },
+      {
+       "id": "v.13",
+       "en": "hang",
+       "lv": "κρέμομαι",
+       "ipa": "χæνγκ"
+      },
+      {
+       "id": "v.14",
+       "en": "hangs",
+       "lv": "κρέμεται",
+       "ipa": "χæνγκζ"
+      },
+      {
+       "id": "v.15",
+       "en": "the picture",
+       "lv": "η εικόνα",
+       "ipa": "δε ΠΙΚτσhα"
+      },
+      {
+       "id": "v.16",
+       "en": "a picture",
+       "lv": "η εικόνα",
+       "ipa": "ε ΠΙΚτσhα"
+      },
+      {
+       "id": "v.17",
+       "en": "the board",
+       "lv": "ο πίνακας (του σχολείου)",
+       "ipa": "δε μπο:ντ"
+      },
+      {
+       "id": "v.18",
+       "en": "a board",
+       "lv": "ο πίνακας (του σχολείου)",
+       "ipa": "ε μπο:ντ"
+      },
+      {
+       "id": "v.19",
+       "en": "what is it like?",
+       "lv": "πώς είναι;",
+       "ipa": "ουοτ ιζ ιτ λαϊκ"
+      },
+      {
+       "id": "v.20",
+       "en": "is",
+       "lv": "είναι",
+       "ipa": "ιζ"
+      },
+      {
+       "id": "v.21",
+       "en": "thick",
+       "lv": "χοντρός",
+       "ipa": "θικ"
+      },
+      {
+       "id": "v.22",
+       "en": "the exercise book",
+       "lv": "το τετράδιο",
+       "ipa": "δι: ΕΚσεσαϊζ μπουκ"
+      },
+      {
+       "id": "v.23",
+       "en": "an exercise book",
+       "lv": "το τετράδιο",
+       "ipa": "εν ΕΚσεσαϊζ μπουκ"
+      },
+      {
+       "id": "v.24",
+       "en": "thin",
+       "lv": "λεπτός",
+       "ipa": "θιν"
+      },
+      {
+       "id": "v.25",
+       "en": "low",
+       "lv": "χαμηλός",
+       "ipa": "λοου"
+      },
+      {
+       "id": "v.26",
+       "en": "high",
+       "lv": "ψηλός",
+       "ipa": "χαϊ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Προφορά",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Το th έχει δύο ήχους. Και στους δύο η άκρη της γλώσσας αγγίζει τα πάνω δόντια. Άηχος, όπως το ελληνικό θ: *thick* (θικ), *thin* (θιν). Ηχηρός, όπως το ελληνικό δ: *the* (δε), *there* (δεα)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Το γράμμα h στην αρχή της λέξης συνήθως προφέρεται, σαν ελαφριά εκπνοή, πιο απαλά από το ελληνικό χ: *here* (χια), *hang* (χæνγκ). Στη λέξη *who* δεν προφέρεται το w: (χου:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Τα γράμματα gh στη λέξη *high* δεν προφέρονται: (χαϊ)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Το γράμμα r στο τέλος της λέξης και πριν από σύμφωνο δεν ακούγεται στη βρετανική προφορά: *here* (χια), *board* (μπο:ντ). Αν η επόμενη λέξη αρχίζει από φωνήεν, το r ακούγεται: *there is* (δεαρ ιζ)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Γραμματική",
+   "groups": [
+    {
+     "title": "1. Υποκείμενο",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Το υποκείμενο απαντά στην ερώτηση *who?* ή *what?*. Με το *who* ρωτάμε για ανθρώπους και με το *what* για πράγματα."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is singing? — She is singing.",
+       "lv": "Ποιος τραγουδάει; — Αυτή τραγουδάει."
+      },
+      {
+       "id": "g1.3",
+       "en": "What is here? — There is a book here.",
+       "lv": "Τι υπάρχει εδώ; — Εδώ υπάρχει ένα βιβλίο."
+      }
+     ]
+    },
+    {
+     "title": "2. Άρθρα",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Στα αγγλικά τα ουσιαστικά δεν έχουν γένος. Πριν από το ουσιαστικό υπάρχει συνήθως άρθρο, που είναι ίδιο για όλα τα ουσιαστικά. Το οριστικό άρθρο είναι *the* και το αόριστο *a* ή *an*."
+      },
+      {
+       "id": "g2.2",
+       "en": "the book — the books",
+       "lv": "οριστικό άρθρο: το βιβλίο — τα βιβλία"
+      },
+      {
+       "id": "g2.3",
+       "en": "the table — the tables",
+       "lv": "οριστικό άρθρο: το τραπέζι — τα τραπέζια"
+      },
+      {
+       "id": "g2.4",
+       "en": "a book — some books",
+       "lv": "αόριστο άρθρο: ένα βιβλίο — μερικά βιβλία"
+      },
+      {
+       "id": "g2.5",
+       "en": "an exercise book — some exercise books",
+       "lv": "το *an* μπαίνει πριν από φωνήεν: ένα τετράδιο — μερικά τετράδια"
+      },
+      {
+       "id": "g2.6",
+       "lv": "Τα *a* και *an* χρησιμοποιούνται μόνο στον ενικό. Περισσότερα για τα άρθρα υπάρχουν στη σελίδα γραμματικής «Άρθρα»."
+      }
+     ]
+    },
+    {
+     "title": "3. Κύρια ονόματα",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Στα αγγλικά τα ονόματα των ανθρώπων δεν παίρνουν άρθρο, ενώ στα ελληνικά λέμε «ο Τζακ», «η Μαίρη»."
+      },
+      {
+       "id": "g3.2",
+       "en": "Jack is playing, but Mary is singing.",
+       "lv": "Ο Τζακ παίζει, αλλά η Μαίρη τραγουδάει."
+      }
+     ]
+    },
+    {
+     "title": "4. Η θέση του ρήματος",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Στην καταφατική πρόταση πρώτα είναι το υποκείμενο και μετά το ρήμα. Οι λέξεις *here* και *there* — εδώ και εκεί — μπαίνουν συνήθως στο τέλος της πρότασης."
+      },
+      {
+       "id": "g4.2",
+       "en": "A picture is hanging here.",
+       "lv": "Εδώ κρέμεται μια εικόνα."
+      },
+      {
+       "id": "g4.3",
+       "en": "The picture is hanging here.",
+       "lv": "Η εικόνα κρέμεται εδώ."
+      }
+     ]
+    },
+    {
+     "title": "5. *there is* και *there are*",
+     "id": "g-there",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Στα ελληνικά λέμε ότι ένα πράγμα υπάρχει, βρίσκεται ή είναι κάπου. Στα αγγλικά λέμε συνήθως απλώς *there is* — υπάρχει, βρίσκεται."
+      },
+      {
+       "id": "g5.2",
+       "en": "There is a table here.",
+       "lv": "Εδώ υπάρχει ένα τραπέζι."
+      },
+      {
+       "id": "g5.3",
+       "en": "There is a book here.",
+       "lv": "Εδώ υπάρχει ένα βιβλίο."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Η λέξη *there* στην αρχή της πρότασης δεν σημαίνει «εκεί». Αν θέλουμε να πούμε «εκεί», βάζουμε στο τέλος της πρότασης ακόμα ένα *there*: *There is a bench there.* — Εκεί υπάρχει ένας πάγκος."
+      },
+      {
+       "id": "g5.5",
+       "lv": "Αν το πράγμα κρέμεται, μπορούμε να πούμε *is hanging*."
+      },
+      {
+       "id": "g5.6",
+       "en": "A board is hanging there.",
+       "lv": "Εκεί κρέμεται ένας πίνακας."
+      },
+      {
+       "id": "g5.7",
+       "lv": "Μετά το *there is* χρησιμοποιούμε συνήθως *a* ή *an*, όχι *the*. Στον πληθυντικό λέμε *there are*: *There are two books here.* — Εδώ υπάρχουν δύο βιβλία."
+      },
+      {
+       "id": "g5.8",
+       "lv": "Στην ερώτηση το *is* και το *are* είναι στην πρώτη θέση: *Is there a book here?* — Υπάρχει εδώ ένα βιβλίο;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Μετάφρασε",
+   "intro": "Πες στα αγγλικά τι γίνεται ακριβώς τώρα. Μετά η κάρτα δείχνει την απάντηση.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Κάνεις πράξεις;",
+       "en": "Are you doing sums?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Όχι, δεν κάνω πράξεις, ζωγραφίζω.",
+       "en": "No, I am not doing sums; I am drawing.",
+       "also": [
+        "No, I'm not doing sums; I'm drawing."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Τι υπάρχει εκεί; (πράγμα)",
+       "en": "What is there?",
+       "also": [
+        "What's there?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Εκεί υπάρχει ένα τραπέζι.",
+       "en": "There is a table there.",
+       "also": [
+        "There's a table there."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Τι υπάρχει εδώ; (πράγμα)",
+       "en": "What is here?",
+       "also": [
+        "What's here?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Εδώ υπάρχει ένα βιβλίο.",
+       "en": "There is a book here.",
+       "also": [
+        "There's a book here.",
+        "Here is a book.",
+        "Here's a book."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Είναι λεπτό το βιβλίο;",
+       "en": "Is the book thin?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Όχι, το βιβλίο είναι χοντρό.",
+       "en": "No, the book is thick."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Τι είναι λεπτό;",
+       "en": "What is thin?",
+       "also": [
+        "What's thin?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Το τετράδιο είναι λεπτό.",
+       "en": "The exercise book is thin."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Πώς είναι ο πάγκος;",
+       "en": "What is the bench like?",
+       "also": [
+        "What's the bench like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ο πάγκος είναι χαμηλός.",
+       "en": "The bench is low."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Πώς είναι το τραπέζι;",
+       "en": "What is the table like?",
+       "also": [
+        "What's the table like?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Το τραπέζι είναι ψηλό.",
+       "en": "The table is high."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Υπάρχει εκεί ένα τετράδιο;",
+       "en": "Is there an exercise book there?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Ναι, εκεί υπάρχει ένα τετράδιο.",
+       "en": "Yes, there is an exercise book there.",
+       "also": [
+        "Yes, there's an exercise book there."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Έρχεται ο Πολ;",
+       "en": "Is Paul coming?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Όχι, ο Πολ δεν έρχεται, στέκεται.",
+       "en": "No, Paul is not coming; he is standing.",
+       "also": [
+        "No, Paul isn't coming; he's standing."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Τι κρέμεται εδώ;",
+       "en": "What is hanging here?",
+       "also": [
+        "What's hanging here?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Εδώ κρέμεται μια εικόνα.",
+       "en": "A picture is hanging here.",
+       "also": [
+        "There is a picture hanging here.",
+        "There's a picture hanging here."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Τι κρέμεται εκεί;",
+       "en": "What is hanging there?",
+       "also": [
+        "What's hanging there?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Εκεί κρέμεται ένας πίνακας.",
+       "en": "A board is hanging there.",
+       "also": [
+        "There is a board hanging there.",
+        "There's a board hanging there."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
