@@ -4,7 +4,7 @@ import re,sys,os,glob,json,subprocess
 from spylls.hunspell import Dictionary as D
 os.chdir(os.path.dirname(os.path.abspath(__file__))+'/..')
 def dic(n):return D.from_files(glob.glob(f'/home/claude/w/hs/**/{n}.dic',recursive=True)[0][:-4])
-d={'us':dic('en_US'),'gb':dic('en_GB')};OK=set('Wi Fi th nd rd ie ing ful im ou un ment ly ent proDUCE PROduce SURvey surVEY'.split());E=0
+d={'us':dic('en_US'),'gb':dic('en_GB')};OK=set('seize seized Seize seizes Wi Fi th nd rd ie ing ful im ou un ment ly ent proDUCE PROduce SURvey surVEY'.split());E=0
 def err(*a):
     global E;E+=1;print('E',*a)
 for b in sys.argv[1:]:
@@ -40,4 +40,31 @@ for b in sys.argv[1:]:
         r=subprocess.run([sys.executable,'tools/build_cards.py',f'{o}/{b}.txt',f'{o}/{b}.json'],capture_output=True,text=True)
         if r.returncode:err(v,b,r.stderr[-400:])
         print(b,v,'kartītes',len(out),'mainītas',ch,'NAV',nav,r.stdout.replace('\n',' ')[:600])
+
+# 1) angļu vārds iezadzies latviešu tekstā; 2) ASV rāda tikai kartītes, kuru vārds ASV kursā ir
+import collections
+EN=set('movie elevator apartment vacation store truck trash highway sidewalk candy soccer'.split())
+for v in('us','gb'):
+    for f in glob.glob(f'variants/us/cards/build/{v}/*.txt'):
+        for l in open(f):
+            t=re.sub(r'„[^”]*”',' ',re.sub(r'\*[^*]+\*',' ',l))
+            if t[:2]=='E ':t=t.split(' = ',1)[1]
+            elif t[:2]=='C ':q=t.split(' = ');t=q[1]+' '+q[2].split(' – ')[1]
+            elif t[:1]=='@':continue
+            for w in re.findall(r'[^\W\d_]+',t):
+                if any(w.lower().startswith(e) for e in EN):err(v,f[-8:],'angļu vārds latviešu tekstā',w)
+US={l.split('\t')[0]:l.split('\t')[2] for l in list(open('variants/us/vardi.tsv'))[1:]};place={'us':collections.defaultdict(list),'gb':collections.defaultdict(list)}
+for f in sorted(glob.glob('work/out/en-*.tsv')):
+    for l in list(open(f))[1:]:
+        x=l.split('\t')
+        if x[7] in('DUP','R3-SKIP'):continue
+        for w in x[2].split(' • '):place['gb'][w].append(x[0])
+        for w in US.get(x[0],x[2]).split(' • '):place['us'][w].append(x[0])
+for v in('gb','us'):
+    C=[c for f in sorted(glob.glob(f'variants/us/cards/build/{v}/*.json')) if os.path.basename(f)[0] in'kp' for c in json.load(open(f))]
+    ok=[c for c in C if c['en'] in place[v]];no=[c['en'] for c in C if c['en'] not in place[v]]
+    for c in ok:c['ids']=[c['id']] if sum(x['en']==c['en'] for x in ok)>1 else place[v][c['en']]
+    json.dump(ok,open(f'variants/us/cards/build/kartites-{v}.json','w'),ensure_ascii=False,indent=0)
+    n=[c['en'] for c in ok];d=[w for w in set(n) if n.count(w)>1]
+    print(v,'gala kartītes',len(ok),'vārda nav kursā',no,'dubultas',d)
 print('KĻŪDAS',E)

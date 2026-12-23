@@ -1,0 +1,10199 @@
+[
+ {
+  "id": "a2:1350",
+  "level": "A2",
+  "en": "player",
+  "type": "POLY",
+  "translation": "Spēlētājs • Atskaņotājs",
+  "forms": [
+   "player",
+   "players"
+  ],
+  "explanation": [
+   "Galvenā doma: player ir tas, kas spēlē: cilvēks — spēlētājs — vai ierīce, kas atskaņo mūziku vai video, — atskaņotājs.",
+   "Ierīces nosaukumā pirms player ir tas, ko tā atskaņo: CD player, record player.",
+   "Mūziķi bieži nosauc pēc instrumenta: a guitar player — ģitārists, a piano player — pianists."
+  ],
+  "examples": [
+   {
+    "en": "A soccer team has eleven players.",
+    "lv": "Futbola komandā ir vienpadsmit spēlētāju."
+   },
+   {
+    "en": "My old CD player still works.",
+    "lv": "Mans vecais kompaktdisku atskaņotājs vēl darbojas."
+   },
+   {
+    "en": "She is the best player in our club.",
+    "lv": "Viņa ir labākā spēlētāja mūsu klubā."
+   },
+   {
+    "en": "Grandpa has a record player and a hundred records.",
+    "lv": "Vectēvam ir plašu atskaņotājs un simts plašu."
+   },
+   {
+    "en": "The game is for two to four players.",
+    "lv": "Spēle ir paredzēta diviem līdz četriem spēlētājiem."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "coach",
+    "meaning": "treneris",
+    "example": "The coach is talking to the team. – Treneris runā ar komandu."
+   },
+   {
+    "word": "musician",
+    "meaning": "mūziķis",
+    "example": "Her brother is a musician. – Viņas brālis ir mūziķis."
+   },
+   {
+    "word": "athlete",
+    "meaning": "sportists",
+    "example": "The athletes train every day. – Sportisti trenējas katru dienu."
+   }
+  ],
+  "tip": [
+   "Ja pirms player ir CD, DVD vai record, tas ir atskaņotājs.",
+   "Ja blakus ir team, game vai sporta veids, tas ir spēlētājs."
+  ],
+  "important": [
+   "Skrējējs vai peldētājs nav player. Saki runner, swimmer vai athlete.",
+   "Vijolnieks ir gan a violin player, gan a violinist; otrais vārds skan profesionālāk."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "player"
+     ],
+     "purple": [
+      "spēlētājs",
+      "atskaņotājs"
+     ]
+    },
+    {
+     "blue": [
+      "player",
+      "CD player",
+      "record player"
+     ]
+    },
+    {
+     "blue": [
+      "a guitar player",
+      "a piano player"
+     ],
+     "purple": [
+      "ģitārists",
+      "pianists"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "players"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "spēlētāju"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "player"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atskaņotājs"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "player"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "spēlētāja"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "player"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atskaņotājs"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "players"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "spēlētājiem"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "coach"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "treneris"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "musician"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mūziķis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "athlete"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sportists"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "player",
+      "CD",
+      "DVD",
+      "record"
+     ],
+     "purple": [
+      "atskaņotājs"
+     ]
+    },
+    {
+     "blue": [
+      "team",
+      "game"
+     ],
+     "purple": [
+      "spēlētājs"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "player",
+      "runner",
+      "swimmer",
+      "athlete"
+     ]
+    },
+    {
+     "blue": [
+      "a violin player",
+      "a violinist"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1363",
+  "level": "A2",
+  "en": "station",
+  "type": "POLY",
+  "translation": "Stacija • Iecirknis (policijas) • Depo (ugunsdzēsēju)",
+  "forms": [
+   "station",
+   "stations"
+  ],
+  "explanation": [
+   "Galvenā doma: station ir vieta vai ēka ar noteiktu uzdevumu: vilcienu stacija, policijas iecirknis vai ugunsdzēsēju depo.",
+   "Nozīmi parasti pasaka vārds pirms tā: train station, police station, fire station.",
+   "Degvielas uzpildes stacija amerikāņiem ir gas station, britiem — petrol station."
+  ],
+  "examples": [
+   {
+    "en": "The train leaves the station at ten.",
+    "lv": "Vilciens atiet no stacijas desmitos."
+   },
+   {
+    "en": "They took him to the police station.",
+    "lv": "Viņu aizveda uz policijas iecirkni."
+   },
+   {
+    "en": "The fire station is near our school.",
+    "lv": "Ugunsdzēsēju depo ir netālu no mūsu skolas."
+   },
+   {
+    "en": "Get off at the next station.",
+    "lv": "Izkāp nākamajā stacijā."
+   },
+   {
+    "en": "There are two subway stations on this street.",
+    "lv": "Šajā ielā ir divas metro stacijas."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "stop",
+    "meaning": "pietura",
+    "example": "The bus stop is over there. – Autobusa pietura ir tur."
+   },
+   {
+    "word": "platform",
+    "meaning": "perons",
+    "example": "Wait for me on the platform. – Pagaidi mani uz perona."
+   },
+   {
+    "word": "airport",
+    "meaning": "lidosta",
+    "example": "The airport is far from the city. – Lidosta ir tālu no pilsētas."
+   }
+  ],
+  "tip": [
+   "Station parasti ir ēka vai liela vieta, stop — vieta ceļa malā.",
+   "Radio vai televīzijas stacija arī ir station: a radio station."
+  ],
+  "important": [
+   "Autobusi un tramvaji ielā pietur pie stop. Bus station ir autoosta.",
+   "Aiz at bieži ir the: I'm at the station — esmu stacijā."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "station"
+     ],
+     "purple": [
+      "stacija",
+      "iecirknis",
+      "depo"
+     ]
+    },
+    {
+     "blue": [
+      "train station",
+      "police station",
+      "fire station"
+     ]
+    },
+    {
+     "blue": [
+      "gas station",
+      "petrol station"
+     ],
+     "purple": [
+      "stacija"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "station"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stacijas"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "station"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iecirkni"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "station"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "depo"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "station"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stacijā"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "stations"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stacijas"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "stop"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pietura"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "platform"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "perons"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "airport"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lidosta"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Station",
+      "stop"
+     ]
+    },
+    {
+     "blue": [
+      "station",
+      "a radio station"
+     ],
+     "purple": [
+      "stacija"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "stop",
+      "Bus station"
+     ],
+     "purple": [
+      "autoosta"
+     ]
+    },
+    {
+     "blue": [
+      "at",
+      "the",
+      "I'm at the station"
+     ],
+     "purple": [
+      "stacijā"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1380",
+  "level": "A2",
+  "en": "die",
+  "type": "POLY",
+  "translation": "Mirt • Spēļu kauliņš",
+  "forms": [
+   "die",
+   "died",
+   "dying",
+   "dice"
+  ],
+  "explanation": [
+   "Galvenā doma: die visbiežāk ir darbības vārds mirt. Pavisam cits vārds ar to pašu rakstību ir spēļu kauliņš.",
+   "Formas: die, died, died. Forma ar -ing ir neregulāra: dying.",
+   "Spēļu kauliņi daudzskaitlī ir dice: one die, two dice."
+  ],
+  "examples": [
+   {
+    "en": "Her grandfather died in 2010.",
+    "lv": "Viņas vectēvs nomira 2010. gadā."
+   },
+   {
+    "en": "Roll the die and move your piece.",
+    "lv": "Met spēļu kauliņu un pārvieto savu figūru."
+   },
+   {
+    "en": "Without water the flowers will die.",
+    "lv": "Bez ūdens puķes nokaltīs."
+   },
+   {
+    "en": "You need two dice for this game.",
+    "lv": "Šai spēlei vajag divus spēļu kauliņus."
+   },
+   {
+    "en": "The old tree is dying.",
+    "lv": "Vecais koks iet bojā."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dead",
+    "meaning": "miris",
+    "example": "The old king is dead. – Vecais karalis ir miris."
+   },
+   {
+    "word": "kill",
+    "meaning": "nogalināt",
+    "example": "The frost killed the tomatoes. – Sals nogalināja tomātus."
+   },
+   {
+    "word": "live",
+    "meaning": "dzīvot",
+    "example": "Turtles live for a long time. – Bruņurupuči dzīvo ilgi."
+   }
+  ],
+  "tip": [
+   "Ja blakus ir roll vai throw, tas ir spēļu kauliņš.",
+   "Die ir notikums (nomirt), dead — stāvoklis (miris): He died. He is dead."
+  ],
+  "important": [
+   "Slimību pievieno ar of vai from: die of cancer — nomirt no vēža.",
+   "Sarunā daudzi arī vienu kauliņu sauc par a dice. To bieži dzirdēsi Lielbritānijā."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "die"
+     ],
+     "purple": [
+      "mirt",
+      "spēļu kauliņš"
+     ]
+    },
+    {
+     "blue": [
+      "die",
+      "died",
+      "dying"
+     ]
+    },
+    {
+     "blue": [
+      "dice",
+      "one die",
+      "two dice"
+     ],
+     "purple": [
+      "Spēļu kauliņi"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "died"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nomira"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "die"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "spēļu kauliņu"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "die"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nokaltīs"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "dice"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "spēļu kauliņus"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "dying"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iet bojā"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dead"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "miris"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "kill"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nogalināt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "live"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dzīvot"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "roll",
+      "throw"
+     ],
+     "purple": [
+      "spēļu kauliņš"
+     ]
+    },
+    {
+     "blue": [
+      "Die",
+      "dead",
+      "He died. He is dead."
+     ],
+     "purple": [
+      "nomirt",
+      "miris"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "of",
+      "from",
+      "die of cancer"
+     ],
+     "purple": [
+      "nomirt"
+     ]
+    },
+    {
+     "blue": [
+      "a dice"
+     ],
+     "purple": [
+      "kauliņu"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1390",
+  "level": "A2",
+  "en": "substance",
+  "type": "POLY",
+  "translation": "Viela • Būtība",
+  "forms": [
+   "substance",
+   "substances"
+  ],
+  "explanation": [
+   "Galvenā doma: substance ir tas, no kā kaut kas sastāv: ķīmijā — viela, domās un tekstā — būtība, saturs.",
+   "Pirms vielas bieži ir īpašības vārds: a dangerous substance — bīstama viela, a sticky substance — lipīga viela.",
+   "Nozīmē būtība vārdu lieto vienskaitlī: the substance of the report — ziņojuma būtība."
+  ],
+  "examples": [
+   {
+    "en": "Water is a natural substance.",
+    "lv": "Ūdens ir dabiska viela."
+   },
+   {
+    "en": "The substance of his speech was simple.",
+    "lv": "Viņa runas būtība bija vienkārša."
+   },
+   {
+    "en": "Keep these substances away from children.",
+    "lv": "Glabājiet šīs vielas bērniem nepieejamā vietā."
+   },
+   {
+    "en": "There was a sticky substance on the floor.",
+    "lv": "Uz grīdas bija kāda lipīga viela."
+   },
+   {
+    "en": "Tell me the substance of the letter.",
+    "lv": "Pastāsti man vēstules būtību."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "material",
+    "meaning": "materiāls; audums",
+    "example": "This material is waterproof. – Šis materiāls ir ūdensizturīgs."
+   },
+   {
+    "word": "stuff",
+    "meaning": "lietas, mantas; viela",
+    "example": "What is that green stuff in the bottle? – Kas tas zaļais ir tajā pudelē?"
+   },
+   {
+    "word": "content",
+    "meaning": "saturs",
+    "example": "The content of the letter is secret. – Vēstules saturs ir slepens."
+   }
+  ],
+  "tip": [
+   "Ja to var redzēt, sajust vai analizēt, tā ir viela; ja runa ir par tekstu vai domu — būtība.",
+   "Ikdienā nezināmu vielu sauc vienkārši par stuff."
+  ],
+  "important": [
+   "Mācību viela nav substance. Saki subject matter vai material.",
+   "Uzsvars ir uz pirmās zilbes: SUBstance."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "substance"
+     ],
+     "purple": [
+      "viela",
+      "būtība"
+     ]
+    },
+    {
+     "blue": [
+      "a dangerous substance",
+      "a sticky substance"
+     ],
+     "purple": [
+      "vielas",
+      "viela"
+     ]
+    },
+    {
+     "blue": [
+      "the substance of the report"
+     ],
+     "purple": [
+      "būtība"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "substance"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "viela"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "substance"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "būtība"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "substances"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vielas"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "substance"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "viela"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "substance"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "būtību"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "material"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "materiāls",
+       "audums"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "stuff"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lietas, mantas",
+       "viela"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "content"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "saturs"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "viela",
+      "būtība"
+     ]
+    },
+    {
+     "blue": [
+      "stuff"
+     ],
+     "purple": [
+      "vielu"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "substance",
+      "subject matter",
+      "material"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a2:1394",
+  "level": "A2",
+  "en": "disturb",
+  "type": "POLY",
+  "translation": "Traucēt • Satraukt",
+  "forms": [
+   "disturb",
+   "disturbs",
+   "disturbed"
+  ],
+  "explanation": [
+   "Galvenā doma: disturb ir izjaukt mieru: traucēt cilvēku darbā vai miegā, vai arī satraukt ar kaut ko nepatīkamu.",
+   "Uz viesnīcas durvīm raksta Do not disturb — „Lūdzu, netraucēt”.",
+   "Satraukt bieži ir par ziņām un bildēm: disturbing news — satraucošas ziņas."
+  ],
+  "examples": [
+   {
+    "en": "Please don't disturb me before ten.",
+    "lv": "Lūdzu, netraucē mani pirms desmitiem."
+   },
+   {
+    "en": "The news disturbed her deeply.",
+    "lv": "Ziņas viņu dziļi satrauca."
+   },
+   {
+    "en": "Am I disturbing you?",
+    "lv": "Vai es tevi traucēju?"
+   },
+   {
+    "en": "The loud music disturbs the neighbors.",
+    "lv": "Skaļā mūzika traucē kaimiņus."
+   },
+   {
+    "en": "Some scenes in the movie disturbed the audience.",
+    "lv": "Dažas filmas ainas skatītājus satrauca."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "bother",
+    "meaning": "apgrūtināt, traucēt",
+    "example": "Sorry to bother you. – Atvainojiet, ka traucēju."
+   },
+   {
+    "word": "interrupt",
+    "meaning": "pārtraukt (runātāju)",
+    "example": "Don't interrupt your grandmother. – Nepārtrauc vecmāmiņu."
+   },
+   {
+    "word": "worry",
+    "meaning": "uztraukties; uztraukt",
+    "example": "Don't worry about it. – Neuztraucies par to."
+   }
+  ],
+  "tip": [
+   "Ja darbību izjauc troksnis vai cilvēks, tulko traucēt; ja bilde vai ziņa rada nelāgas sajūtas — satraukt.",
+   "Pieklājīgs sākums sarunai: Sorry to disturb you — atvainojiet, ka traucēju."
+  ],
+  "important": [
+   "Lieto bez prievārda: disturb me, nevis „disturb to me”.",
+   "Runātāju pusvārdā pārtrauc ar interrupt, nevis disturb."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "disturb"
+     ],
+     "purple": [
+      "traucēt",
+      "satraukt"
+     ]
+    },
+    {
+     "blue": [
+      "Do not disturb"
+     ],
+     "purple": [
+      "netraucēt"
+     ]
+    },
+    {
+     "blue": [
+      "disturbing news"
+     ],
+     "purple": [
+      "Satraukt",
+      "satraucošas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "disturb"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "netraucē"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "disturbed"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "satrauca"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "disturbing"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "traucēju"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "disturbs"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "traucē"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "disturbed"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "satrauca"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "bother"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "apgrūtināt, traucēt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "interrupt"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pārtraukt (runātāju)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "worry"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uztraukties",
+       "uztraukt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "traucēt",
+      "satraukt"
+     ]
+    },
+    {
+     "blue": [
+      "Sorry to disturb you"
+     ],
+     "purple": [
+      "traucēju"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "disturb me"
+     ]
+    },
+    {
+     "blue": [
+      "interrupt",
+      "disturb"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1414",
+  "level": "A2",
+  "en": "plaque",
+  "type": "POLY",
+  "translation": "Piemiņas plāksne • Zobu aplikums",
+  "forms": [
+   "plaque",
+   "plaques"
+  ],
+  "explanation": [
+   "Galvenā doma: plaque ir metāla vai akmens plāksne ar uzrakstu, bieži piemiņas plāksne. Pie zobārsta tas ir zobu aplikums.",
+   "Piemiņas plāksne parasti ir pie sienas: a plaque on the wall.",
+   "Nozīmē zobu aplikums vārds ir nesaskaitāms — bez a un bez daudzskaitļa."
+  ],
+  "examples": [
+   {
+    "en": "There is a plaque on the house where the poet lived.",
+    "lv": "Pie mājas, kurā dzīvoja dzejnieks, ir piemiņas plāksne."
+   },
+   {
+    "en": "Brush well to remove plaque.",
+    "lv": "Tīri zobus rūpīgi, lai noņemtu aplikumu."
+   },
+   {
+    "en": "The mayor unveiled a plaque for the firefighters.",
+    "lv": "Mērs atklāja piemiņas plāksni ugunsdzēsējiem."
+   },
+   {
+    "en": "Too much plaque is bad for your teeth.",
+    "lv": "Pārāk daudz aplikuma kaitē zobiem."
+   },
+   {
+    "en": "You can see blue plaques on many London houses.",
+    "lv": "Pie daudzām Londonas mājām var redzēt zilas piemiņas plāksnes."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sign",
+    "meaning": "zīme, izkārtne",
+    "example": "The sign is too small. – Zīme ir par mazu."
+   },
+   {
+    "word": "plate",
+    "meaning": "šķīvis; plāksne",
+    "example": "Put the plates on the table. – Noliec šķīvjus uz galda."
+   },
+   {
+    "word": "monument",
+    "meaning": "piemineklis",
+    "example": "We met near the monument. – Mēs satikāmies pie pieminekļa."
+   }
+  ],
+  "tip": [
+   "Ja blakus ir wall, house vai cilvēka vārds, tā ir plāksne; ja teeth — zobu aplikums.",
+   "Londonā zilas plāksnes (blue plaques) rāda, kur dzīvojuši slaveni cilvēki."
+  ],
+  "important": [
+   "Vārda beigas izrunā kā k; burtus ue nelasa.",
+   "Nejauc ar plague — tas ir mēris, slimība. Atšķiras tikai viens burts."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "plaque"
+     ],
+     "purple": [
+      "plāksne",
+      "piemiņas plāksne",
+      "zobu aplikums"
+     ]
+    },
+    {
+     "blue": [
+      "a plaque on the wall"
+     ],
+     "purple": [
+      "Piemiņas plāksne"
+     ]
+    },
+    {
+     "blue": [
+      "a"
+     ],
+     "purple": [
+      "zobu aplikums"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "plaque"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "piemiņas plāksne"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "plaque"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aplikumu"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "plaque"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "piemiņas plāksni"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "plaque"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aplikuma"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "plaques"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "piemiņas plāksnes"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sign"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zīme, izkārtne"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "plate"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "šķīvis",
+       "plāksne"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "monument"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "piemineklis"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "wall",
+      "house",
+      "teeth"
+     ],
+     "purple": [
+      "plāksne",
+      "zobu aplikums"
+     ]
+    },
+    {
+     "blue": [
+      "blue plaques"
+     ],
+     "purple": [
+      "plāksnes"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "plague"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1421",
+  "level": "A2",
+  "en": "wallpaper",
+  "type": "POLY",
+  "translation": "Tapetes • Fona attēls (ekrānā)",
+  "forms": [
+   "wallpaper",
+   "wallpapers"
+  ],
+  "explanation": [
+   "Galvenā doma: wallpaper ir tas, kas veido fonu: sienai — tapetes, datora vai tālruņa ekrānam — fona attēls.",
+   "Vārds veidots no wall (siena) un paper (papīrs).",
+   "Tapetēm to parasti lieto vienskaitlī: some wallpaper, a roll of wallpaper — tapešu rullis."
+  ],
+  "examples": [
+   {
+    "en": "We chose yellow wallpaper for the kitchen.",
+    "lv": "Virtuvei mēs izvēlējāmies dzeltenas tapetes."
+   },
+   {
+    "en": "My phone wallpaper is a photo of my cat.",
+    "lv": "Mana tālruņa fona attēls ir mana kaķa fotogrāfija."
+   },
+   {
+    "en": "The old wallpaper is coming off.",
+    "lv": "Vecās tapetes lobās nost."
+   },
+   {
+    "en": "How do I change the wallpaper on my laptop?",
+    "lv": "Kā klēpjdatorā nomainīt fona attēlu?"
+   },
+   {
+    "en": "This website has free wallpapers.",
+    "lv": "Šajā vietnē ir bezmaksas fona attēli."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "paint",
+    "meaning": "krāsa; krāsot",
+    "example": "The paint is still wet. – Krāsa vēl ir slapja."
+   },
+   {
+    "word": "background",
+    "meaning": "fons",
+    "example": "There are mountains in the background. – Fonā ir kalni."
+   },
+   {
+    "word": "poster",
+    "meaning": "plakāts",
+    "example": "He has a poster of a race car. – Viņam ir plakāts ar sacīkšu mašīnu."
+   }
+  ],
+  "tip": [
+   "Ja blakus ir room vai roll, tās ir tapetes; ja phone, screen vai laptop — fona attēls.",
+   "Kā darbības vārds wallpaper nozīmē aplīmēt ar tapetēm: wallpaper the bedroom."
+  ],
+  "important": [
+   "Latviski tapetes ir daudzskaitlī, bet angliski saki The wallpaper is old.",
+   "Raksta kopā: wallpaper, nevis „wall paper”."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "wallpaper"
+     ],
+     "purple": [
+      "tapetes",
+      "fona attēls"
+     ]
+    },
+    {
+     "blue": [
+      "wall",
+      "paper"
+     ]
+    },
+    {
+     "blue": [
+      "some wallpaper",
+      "a roll of wallpaper"
+     ],
+     "purple": [
+      "Tapetēm",
+      "tapešu"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "wallpaper"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tapetes"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "wallpaper"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fona attēls"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "wallpaper"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tapetes"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "wallpaper"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fona attēlu"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "wallpapers"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fona attēli"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "paint"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "krāsa",
+       "krāsot"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "background"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fons"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "poster"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "plakāts"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "room",
+      "roll",
+      "phone",
+      "screen",
+      "laptop"
+     ],
+     "purple": [
+      "tapetes",
+      "fona attēls"
+     ]
+    },
+    {
+     "blue": [
+      "wallpaper",
+      "wallpaper the bedroom"
+     ],
+     "purple": [
+      "aplīmēt ar tapetēm"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "The wallpaper is old."
+     ],
+     "purple": [
+      "tapetes"
+     ]
+    },
+    {
+     "blue": [
+      "wallpaper"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1436",
+  "level": "A2",
+  "en": "appointment",
+  "type": "POLY",
+  "translation": "Pieraksts (pie ārsta) • Iecelšana amatā",
+  "forms": [
+   "appointment",
+   "appointments"
+  ],
+  "explanation": [
+   "Galvenā doma: appointment ir norunāts laiks pie speciālista — pieraksts. Oficiālā valodā tas ir arī iecelšana amatā.",
+   "Pierakstīties ir make an appointment, un speciālistu pievieno ar with: with the doctor.",
+   "Iecelšanai amatā parasti seko as un amats: her appointment as director."
+  ],
+  "examples": [
+   {
+    "en": "I have a doctor's appointment at three.",
+    "lv": "Man trijos ir pieraksts pie ārsta."
+   },
+   {
+    "en": "Her appointment as director surprised us.",
+    "lv": "Viņas iecelšana direktores amatā mūs pārsteidza."
+   },
+   {
+    "en": "Can I make an appointment for Friday?",
+    "lv": "Vai varu pierakstīties uz piektdienu?"
+   },
+   {
+    "en": "He missed two appointments last month.",
+    "lv": "Pagājušajā mēnesī viņš neieradās uz diviem pierakstiem."
+   },
+   {
+    "en": "We read about the appointment of the new judge.",
+    "lv": "Mēs lasījām par jaunā tiesneša iecelšanu amatā."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "meeting",
+    "meaning": "sapulce",
+    "example": "The meeting lasted two hours. – Sapulce ilga divas stundas."
+   },
+   {
+    "word": "date",
+    "meaning": "randiņš; datums",
+    "example": "Our first date was in a small café. – Mūsu pirmais randiņš bija mazā kafejnīcā."
+   },
+   {
+    "word": "reservation",
+    "meaning": "rezervācija",
+    "example": "I have a reservation for two nights. – Man ir rezervācija uz divām naktīm."
+   }
+  ],
+  "tip": [
+   "Ārsts, frizieris, banka — appointment. Galdiņš vai viesnīca — reservation.",
+   "Ja aiz appointment ir as vai of un amats, tā ir iecelšana amatā."
+  ],
+  "important": [
+   "Tikšanās ar draugu nav appointment. Saki I'm meeting a friend.",
+   "Atcelt pierakstu ir cancel an appointment, pārcelt — change an appointment."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "appointment"
+     ],
+     "purple": [
+      "pieraksts",
+      "iecelšana amatā"
+     ]
+    },
+    {
+     "blue": [
+      "make an appointment",
+      "with",
+      "with the doctor"
+     ],
+     "purple": [
+      "Pierakstīties"
+     ]
+    },
+    {
+     "blue": [
+      "as",
+      "her appointment as director"
+     ],
+     "purple": [
+      "Iecelšanai amatā"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "appointment"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pieraksts"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "appointment"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iecelšana",
+       "amatā"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "appointment"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pierakstīties"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "appointments"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pierakstiem"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "appointment"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iecelšanu amatā"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "meeting"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sapulce"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "date"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "randiņš",
+       "datums"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "reservation"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rezervācija"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "appointment",
+      "reservation"
+     ]
+    },
+    {
+     "blue": [
+      "appointment",
+      "as",
+      "of"
+     ],
+     "purple": [
+      "iecelšana amatā"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "appointment",
+      "I'm meeting a friend."
+     ]
+    },
+    {
+     "blue": [
+      "cancel an appointment",
+      "change an appointment"
+     ],
+     "purple": [
+      "pierakstu"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1437",
+  "level": "A2",
+  "en": "theater",
+  "type": "POLY",
+  "translation": "Teātris • Kinoteātris",
+  "forms": [
+   "theater",
+   "theaters"
+  ],
+  "explanation": [
+   "Galvenā doma: theater ir vieta, kur skatās izrādes, — teātris — vai filmas — kinoteātris.",
+   "Kinoteātra pilnais nosaukums ir movie theater, bet, ja runa ir par filmu, pietiek ar theater.",
+   "Teātra māksla kopumā ir bez artikula: She studies theater. — Viņa studē teātra mākslu."
+  ],
+  "examples": [
+   {
+    "en": "We saw a play at the theater on Saturday.",
+    "lv": "Sestdien mēs teātrī noskatījāmies lugu."
+   },
+   {
+    "en": "This movie is only in theaters.",
+    "lv": "Šo filmu rāda tikai kinoteātros."
+   },
+   {
+    "en": "The theater was full.",
+    "lv": "Teātris bija pilns."
+   },
+   {
+    "en": "You can buy popcorn at the theater.",
+    "lv": "Popkornu var nopirkt kinoteātrī."
+   },
+   {
+    "en": "New York has many famous theaters.",
+    "lv": "Ņujorkā ir daudz slavenu teātru."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "the movies",
+    "meaning": "kino",
+    "example": "Let's go to the movies tonight. – Iesim šovakar uz kino."
+   },
+   {
+    "word": "play",
+    "meaning": "luga, izrāde",
+    "example": "The play has three acts. – Lugai ir trīs cēlieni."
+   },
+   {
+    "word": "stage",
+    "meaning": "skatuve",
+    "example": "The singer walked onto the stage. – Dziedātāja uznāca uz skatuves."
+   }
+  ],
+  "tip": [
+   "Ja blakus ir movie vai popcorn, tas ir kinoteātris; ja play vai actors, tas ir teātris.",
+   "Teātrī skatās a play, kinoteātrī — a movie."
+  ],
+  "important": [
+   "Amerikāņi raksta theater, briti — theatre. Kinoteātris britiem ir cinema.",
+   "Britu angļu valodā theatre nozīmē arī operāciju zāli. ASV tā ir operating room."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "theater"
+     ],
+     "purple": [
+      "teātris",
+      "kinoteātris"
+     ]
+    },
+    {
+     "blue": [
+      "movie theater",
+      "theater"
+     ],
+     "purple": [
+      "Kinoteātra"
+     ]
+    },
+    {
+     "blue": [
+      "She studies theater."
+     ],
+     "purple": [
+      "Teātra",
+      "teātra"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "theater"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "teātrī"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "theaters"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kinoteātros"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "theater"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Teātris"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "theater"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kinoteātrī"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "theaters"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "teātru"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "the movies"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kino"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "play"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "luga, izrāde"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "stage"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skatuve"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "movie",
+      "popcorn",
+      "play",
+      "actors"
+     ],
+     "purple": [
+      "kinoteātris",
+      "teātris"
+     ]
+    },
+    {
+     "blue": [
+      "a play",
+      "a movie"
+     ],
+     "purple": [
+      "Teātrī",
+      "kinoteātrī"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "theater",
+      "theatre",
+      "cinema"
+     ]
+    },
+    {
+     "blue": [
+      "theatre",
+      "operating room"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1441",
+  "level": "A2",
+  "en": "deep",
+  "type": "POLY",
+  "translation": "Dziļš • Zems (balss)",
+  "forms": [
+   "deep"
+  ],
+  "explanation": [
+   "Galvenā doma: deep ir dziļš — tālu uz leju vai uz iekšu. Par balsi un skaņu tas nozīmē zems.",
+   "Izmēru liek pirms vārda: two meters deep — divus metrus dziļš.",
+   "Par krāsu deep nozīmē tumšs, piesātināts: deep blue. Lietvārds ir depth — dziļums."
+  ],
+  "examples": [
+   {
+    "en": "The river is deep here.",
+    "lv": "Upe šeit ir dziļa."
+   },
+   {
+    "en": "My uncle has a deep voice.",
+    "lv": "Manam tēvocim ir zema balss."
+   },
+   {
+    "en": "The snow was half a meter deep.",
+    "lv": "Sniegs bija pusmetru dziļš."
+   },
+   {
+    "en": "Take a deep breath.",
+    "lv": "Dziļi ieelpo."
+   },
+   {
+    "en": "We heard a deep sound from the cave.",
+    "lv": "Mēs dzirdējām no alas zemu skaņu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "shallow",
+    "meaning": "sekls",
+    "example": "The children swim in the shallow water. – Bērni peld seklajā ūdenī."
+   },
+   {
+    "word": "low",
+    "meaning": "zems",
+    "example": "The ceiling is very low. – Griesti ir ļoti zemi."
+   },
+   {
+    "word": "high",
+    "meaning": "augsts",
+    "example": "The wall is two meters high. – Siena ir divus metrus augsta."
+   }
+  ],
+  "tip": [
+   "Ja blakus ir voice vai sound, tulko zems; ja water, hole vai snow — dziļš.",
+   "Ciešs miegs ir a deep sleep, bet „cieši aizmidzis” ir fast asleep."
+  ],
+  "important": [
+   "Balsij pretstats ir high, ūdenim — shallow.",
+   "Zems galds vai zema cena ir low, nevis deep."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "deep"
+     ],
+     "purple": [
+      "dziļš",
+      "zems"
+     ]
+    },
+    {
+     "blue": [
+      "two meters deep"
+     ],
+     "purple": [
+      "dziļš"
+     ]
+    },
+    {
+     "blue": [
+      "deep",
+      "deep blue",
+      "depth"
+     ],
+     "purple": [
+      "tumšs, piesātināts",
+      "dziļums"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "deep"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dziļa"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "deep"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zema"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "deep"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dziļš"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "deep"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Dziļi"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "deep"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zemu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "shallow"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sekls"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "low"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zems"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "high"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "augsts"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "voice",
+      "sound",
+      "water",
+      "hole",
+      "snow"
+     ],
+     "purple": [
+      "zems",
+      "dziļš"
+     ]
+    },
+    {
+     "blue": [
+      "a deep sleep",
+      "fast asleep"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "high",
+      "shallow"
+     ]
+    },
+    {
+     "blue": [
+      "low",
+      "deep"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1449",
+  "level": "A2",
+  "en": "pot",
+  "type": "POLY",
+  "translation": "Katls • Puķupods • Kanna (tējai)",
+  "forms": [
+   "pot",
+   "pots"
+  ],
+  "explanation": [
+   "Galvenā doma: pot ir dziļš, apaļš trauks: vārīšanai — katls, augiem — puķupods, tējai vai kafijai — kanna.",
+   "Trauku precizē vārds pirms tā: flowerpot — puķupods, teapot — tējas kanna.",
+   "A pot of rāda saturu: a pot of tea — kanna tējas."
+  ],
+  "examples": [
+   {
+    "en": "There is soup in the pot.",
+    "lv": "Katlā ir zupa."
+   },
+   {
+    "en": "This plant needs a bigger pot.",
+    "lv": "Šim augam vajag lielāku puķupodu."
+   },
+   {
+    "en": "We ordered a pot of tea for two.",
+    "lv": "Mēs pasūtījām kannu tējas diviem."
+   },
+   {
+    "en": "Who will wash the pots?",
+    "lv": "Kurš mazgās katlus?"
+   },
+   {
+    "en": "She has pots of herbs on the balcony.",
+    "lv": "Viņai uz balkona ir podi ar garšaugiem."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "pan",
+    "meaning": "panna",
+    "example": "Fry the eggs in a pan. – Izcep olas pannā."
+   },
+   {
+    "word": "kettle",
+    "meaning": "tējkanna (ūdens vārīšanai)",
+    "example": "The kettle is boiling. – Tējkanna vārās."
+   },
+   {
+    "word": "jar",
+    "meaning": "burka",
+    "example": "Open the jar of honey. – Atver medus burku."
+   }
+  ],
+  "tip": [
+   "Kettle ūdeni uzvāra, teapot — tajā ievelk tēju.",
+   "Pots and pans kopā ir virtuves katli un pannas."
+  ],
+  "important": [
+   "Pot ir dziļāks, ar diviem rokturiem vai vāku; pan parasti ir ar vienu garu rokturi.",
+   "Sarunvalodā pot ir arī marihuāna. To saproti no konteksta: smoke pot."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pot"
+     ],
+     "purple": [
+      "katls",
+      "puķupods",
+      "kanna"
+     ]
+    },
+    {
+     "blue": [
+      "flowerpot",
+      "teapot"
+     ],
+     "purple": [
+      "puķupods",
+      "kanna"
+     ]
+    },
+    {
+     "blue": [
+      "A pot of",
+      "a pot of tea"
+     ],
+     "purple": [
+      "kanna"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "pot"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Katlā"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "pot"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "puķupodu"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "pot"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kannu"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "pots"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "katlus"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "pots"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "podi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "pan"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "panna"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "kettle"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tējkanna (ūdens vārīšanai)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "jar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "burka"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Kettle",
+      "teapot"
+     ]
+    },
+    {
+     "blue": [
+      "Pots and pans"
+     ],
+     "purple": [
+      "katli"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Pot",
+      "pan"
+     ]
+    },
+    {
+     "blue": [
+      "pot",
+      "smoke pot"
+     ],
+     "purple": [
+      "marihuāna"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1454",
+  "level": "A2",
+  "en": "total",
+  "type": "POLY",
+  "translation": "Kopsumma • Pilnīgs",
+  "forms": [
+   "total",
+   "totals"
+  ],
+  "explanation": [
+   "Galvenā doma: total ir viss kopā. Kā lietvārds — kopsumma, kā īpašības vārds — kopējais vai pilnīgs.",
+   "Ar skaitļiem total nozīmē kopējais: the total price — kopējā cena.",
+   "Ar vārdiem disaster, silence vai stranger tas ir pilnīgs: a total stranger — pilnīgi svešs cilvēks."
+  ],
+  "examples": [
+   {
+    "en": "The total is forty euros.",
+    "lv": "Kopsumma ir četrdesmit eiro."
+   },
+   {
+    "en": "The party was a total disaster.",
+    "lv": "Ballīte bija pilnīga katastrofa."
+   },
+   {
+    "en": "What is the total cost of the trip?",
+    "lv": "Kādas ir ceļojuma kopējās izmaksas?"
+   },
+   {
+    "en": "We sat in total silence.",
+    "lv": "Mēs sēdējām pilnīgā klusumā."
+   },
+   {
+    "en": "Check the totals at the bottom of the page.",
+    "lv": "Pārbaudi kopsummas lapas apakšā."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sum",
+    "meaning": "summa",
+    "example": "He paid a large sum of money. – Viņš samaksāja lielu naudas summu."
+   },
+   {
+    "word": "whole",
+    "meaning": "viss, vesels",
+    "example": "She ate the whole cake. – Viņa apēda visu kūku."
+   },
+   {
+    "word": "part",
+    "meaning": "daļa",
+    "example": "This is only part of the story. – Tā ir tikai daļa no stāsta."
+   }
+  ],
+  "tip": [
+   "Ja blakus ir skaitlis vai nauda, tā ir kopsumma; ja sajūta vai notikums — pilnīgs.",
+   "In total nozīmē kopā: There were ten of us in total. — Mēs kopā bijām desmit."
+  ],
+  "important": [
+   "Apstākļa vārds ir totally: I totally forgot. — Es pilnīgi aizmirsu.",
+   "Saki a total of ten people — kopā desmit cilvēku. Prievārds ir of."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "total"
+     ],
+     "purple": [
+      "kopsumma",
+      "kopējais",
+      "pilnīgs"
+     ]
+    },
+    {
+     "blue": [
+      "total",
+      "the total price"
+     ],
+     "purple": [
+      "kopējais",
+      "kopējā"
+     ]
+    },
+    {
+     "blue": [
+      "disaster",
+      "silence",
+      "stranger",
+      "a total stranger"
+     ],
+     "purple": [
+      "pilnīgs",
+      "pilnīgi"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "total"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kopsumma"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "total"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pilnīga"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "total"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kopējās"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "total"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pilnīgā"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "totals"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kopsummas"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sum"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "summa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "whole"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "viss, vesels"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "part"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "daļa"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "kopsumma",
+      "pilnīgs"
+     ]
+    },
+    {
+     "blue": [
+      "In total",
+      "There were ten of us in total."
+     ],
+     "purple": [
+      "kopā"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "totally",
+      "I totally forgot."
+     ],
+     "purple": [
+      "pilnīgi"
+     ]
+    },
+    {
+     "blue": [
+      "a total of ten people",
+      "of"
+     ],
+     "purple": [
+      "kopā"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1481",
+  "level": "A2",
+  "en": "practice",
+  "type": "POLY",
+  "translation": "Vingrināties • Praktizēt (profesijā)",
+  "forms": [
+   "practice",
+   "practices",
+   "practiced",
+   "practicing"
+  ],
+  "explanation": [
+   "Galvenā doma: practice kā darbības vārds ir darīt kaut ko atkal un atkal: vingrināties, lai prastu labāk, vai praktizēt savā profesijā.",
+   "Aiz practice darbības vārds ir formā ar -ing: practice speaking — vingrināties runāt.",
+   "Praktizēt saka par ārstiem, juristiem un ticību: practice law — strādāt par juristu."
+  ],
+  "examples": [
+   {
+    "en": "She practices the piano every day.",
+    "lv": "Viņa katru dienu vingrinās klavierspēlē."
+   },
+   {
+    "en": "Dr. Brown has practiced here since 2005.",
+    "lv": "Dr. Brauns šeit praktizē kopš 2005. gada."
+   },
+   {
+    "en": "We practiced our dance in the yard.",
+    "lv": "Mēs pagalmā vingrinājāmies dejot savu deju."
+   },
+   {
+    "en": "You need to practice parking.",
+    "lv": "Tev jāvingrinās novietot mašīnu stāvvietā."
+   },
+   {
+    "en": "He is a practicing lawyer.",
+    "lv": "Viņš ir praktizējošs jurists."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "train",
+    "meaning": "trenēties",
+    "example": "They train twice a week. – Viņi trenējas divreiz nedēļā."
+   },
+   {
+    "word": "repeat",
+    "meaning": "atkārtot",
+    "example": "Repeat the sentence after me. – Atkārto teikumu pēc manis."
+   },
+   {
+    "word": "study",
+    "meaning": "mācīties; studēt",
+    "example": "I have to study for a test. – Man jāmācās kontroldarbam."
+   }
+  ],
+  "tip": [
+   "Ja aiz practice ir prasme (the guitar, English), tas ir vingrināties; ja profesija (medicine, law) — praktizēt.",
+   "Darbības vārdu un lietvārdu amerikāņi raksta vienādi, ar c: to practice, the practice."
+  ],
+  "important": [
+   "Briti darbības vārdu raksta ar s: practise, bet lietvārdu ar c: practice.",
+   "Saki practice swimming, nevis „practice to swim”."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "practice"
+     ],
+     "purple": [
+      "vingrināties",
+      "praktizēt"
+     ]
+    },
+    {
+     "blue": [
+      "practice",
+      "practice speaking"
+     ],
+     "purple": [
+      "vingrināties"
+     ]
+    },
+    {
+     "blue": [
+      "practice law"
+     ],
+     "purple": [
+      "Praktizēt",
+      "strādāt par juristu"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "practices"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vingrinās"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "practiced"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "praktizē"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "practiced"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vingrinājāmies"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "practice"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jāvingrinās"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "practicing"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "praktizējošs"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "train"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "trenēties"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "repeat"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atkārtot"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "study"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mācīties",
+       "studēt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "practice",
+      "the guitar",
+      "English",
+      "medicine",
+      "law"
+     ],
+     "purple": [
+      "vingrināties",
+      "praktizēt"
+     ]
+    },
+    {
+     "blue": [
+      "to practice",
+      "the practice"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "practise",
+      "practice"
+     ]
+    },
+    {
+     "blue": [
+      "practice swimming"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1487",
+  "level": "A2",
+  "en": "exercise",
+  "type": "POLY",
+  "translation": "Uzdevums (mācību) • Vingrošana • Izmantot (tiesības)",
+  "forms": [
+   "exercise",
+   "exercises"
+  ],
+  "explanation": [
+   "Galvenā doma: exercise ir darbība, kas nostiprina prasmi vai ķermeni: mācību uzdevums grāmatā vai vingrošana, izkustēšanās.",
+   "Par kustībām kopumā vārds ir nesaskaitāms (get some exercise), bet viens vingrinājums vai uzdevums ir an exercise.",
+   "Oficiālā valodā exercise ar right vai power nozīmē izmantot: exercise your right to vote — izmantot tiesības balsot."
+  ],
+  "examples": [
+   {
+    "en": "Do exercise five on page twenty.",
+    "lv": "Izpildi piekto uzdevumu divdesmitajā lappusē."
+   },
+   {
+    "en": "Exercise is good for your heart.",
+    "lv": "Vingrošana nāk par labu sirdij."
+   },
+   {
+    "en": "Everyone can exercise this right.",
+    "lv": "Ikviens var izmantot šīs tiesības."
+   },
+   {
+    "en": "The grammar exercises were easy.",
+    "lv": "Gramatikas uzdevumi bija viegli."
+   },
+   {
+    "en": "My doctor says I should exercise more.",
+    "lv": "Ārsts saka, ka man vajadzētu vairāk vingrot."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "task",
+    "meaning": "uzdevums (darāmais)",
+    "example": "My first task was to call the client. – Mans pirmais uzdevums bija piezvanīt klientam."
+   },
+   {
+    "word": "homework",
+    "meaning": "mājasdarbs",
+    "example": "Have you done your homework? – Vai tu izpildīji mājasdarbu?"
+   },
+   {
+    "word": "sport",
+    "meaning": "sports",
+    "example": "What sport do you like? – Kāds sports tev patīk?"
+   }
+  ],
+  "tip": [
+   "Ja blakus ir page, grammar vai numurs, tas ir uzdevums; ja heart, gym vai healthy — vingrošana.",
+   "Izmantot to nozīmē tikai ar vārdiem right, power, control un līdzīgiem."
+  ],
+  "important": [
+   "Izmantot rīku vai lietu ir use, nevis exercise.",
+   "Raksta bez c aiz x: exercise. „Excercise” ir bieža kļūda."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "exercise"
+     ],
+     "purple": [
+      "uzdevums",
+      "vingrošana"
+     ]
+    },
+    {
+     "blue": [
+      "get some exercise",
+      "an exercise"
+     ],
+     "purple": [
+      "vingrinājums",
+      "uzdevums"
+     ]
+    },
+    {
+     "blue": [
+      "exercise",
+      "right",
+      "power",
+      "exercise your right to vote"
+     ],
+     "purple": [
+      "izmantot"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "exercise"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uzdevumu"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "Exercise"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vingrošana"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "exercise"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izmantot"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "exercises"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uzdevumi"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "exercise"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vingrot"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "task"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uzdevums (darāmais)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "homework"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mājasdarbs"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sport"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sports"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "page",
+      "grammar",
+      "heart",
+      "gym",
+      "healthy"
+     ],
+     "purple": [
+      "uzdevums",
+      "vingrošana"
+     ]
+    },
+    {
+     "blue": [
+      "right",
+      "power",
+      "control"
+     ],
+     "purple": [
+      "Izmantot"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "use",
+      "exercise"
+     ],
+     "purple": [
+      "Izmantot"
+     ]
+    },
+    {
+     "blue": [
+      "exercise"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1487",
+  "level": "A2",
+  "en": "practice",
+  "type": "POLY",
+  "translation": "Vingrināšanās • Prakse (ārsta) • Ierasta kārtība",
+  "forms": [
+   "practice"
+  ],
+  "explanation": [
+   "Galvenā doma: practice ir lietvārds par to, ko dara regulāri: vingrināšanās, ārsta vai jurista prakse un ierasta kārtība.",
+   "In practice nozīmē praksē, īstenībā, pretstatā teorijai.",
+   "Ierastu kārtību bieži izsaka ar common vai normal: common practice — ierasta lieta."
+  ],
+  "examples": [
+   {
+    "en": "Learning to cook takes practice.",
+    "lv": "Lai iemācītos gatavot, vajadzīga vingrināšanās."
+   },
+   {
+    "en": "There are three doctors at this practice.",
+    "lv": "Šajā praksē strādā trīs ārsti."
+   },
+   {
+    "en": "It is normal practice to pay in advance.",
+    "lv": "Maksāt iepriekš ir ierasta kārtība."
+   },
+   {
+    "en": "We have choir practice on Wednesdays.",
+    "lv": "Trešdienās mums ir kora mēģinājums."
+   },
+   {
+    "en": "The idea is good, but it doesn't work in practice.",
+    "lv": "Ideja ir laba, bet praksē tā nedarbojas."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "doctor's office",
+    "meaning": "ārsta prakse, kabinets",
+    "example": "The doctor's office opens at eight. – Ārsta praksi atver astoņos."
+   },
+   {
+    "word": "habit",
+    "meaning": "ieradums",
+    "example": "Biting your nails is a bad habit. – Nagu graušana ir slikts ieradums."
+   },
+   {
+    "word": "theory",
+    "meaning": "teorija",
+    "example": "In theory, it is easy. – Teorētiski tas ir viegli."
+   }
+  ],
+  "tip": [
+   "Practice makes perfect ir teiciens: ar vingrināšanos nāk prasme.",
+   "Kora vai orķestra practice latviski ir mēģinājums, sporta komandas — treniņš."
+  ],
+  "important": [
+   "Amerikāņi gan lietvārdu, gan darbības vārdu raksta practice. Briti darbības vārdu raksta ar s: practise.",
+   "Studenta prakse uzņēmumā nav practice. Saki internship."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "practice"
+     ],
+     "purple": [
+      "vingrināšanās",
+      "prakse",
+      "ierasta kārtība"
+     ]
+    },
+    {
+     "blue": [
+      "In practice"
+     ],
+     "purple": [
+      "praksē"
+     ]
+    },
+    {
+     "blue": [
+      "common",
+      "normal",
+      "common practice"
+     ],
+     "purple": [
+      "Ierastu kārtību",
+      "ierasta"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "practice"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vingrināšanās"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "practice"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "praksē"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "practice"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ierasta kārtība"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "practice"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mēģinājums"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "practice"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "praksē"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "doctor's office"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ārsta prakse, kabinets"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "habit"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ieradums"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "theory"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "teorija"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Practice makes perfect"
+     ],
+     "purple": [
+      "vingrināšanos"
+     ]
+    },
+    {
+     "blue": [
+      "practice"
+     ],
+     "purple": [
+      "mēģinājums",
+      "treniņš"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "practice",
+      "practise"
+     ]
+    },
+    {
+     "blue": [
+      "practice",
+      "internship"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1492",
+  "level": "A2",
+  "en": "exchange",
+  "type": "POLY",
+  "translation": "Apmaiņa • Birža",
+  "forms": [
+   "exchange",
+   "exchanged"
+  ],
+  "explanation": [
+   "Galvenā doma: exchange ir apmaiņa: viens dod, otrs dod pretī. Vieta, kur tirgojas ar akcijām, ir stock exchange — birža.",
+   "Kā darbības vārds exchange nozīmē apmainīt vai apmainīties: exchange phone numbers — apmainīties ar tālruņa numuriem.",
+   "Exchange rate ir valūtas maiņas kurss."
+  ],
+  "examples": [
+   {
+    "en": "Our school has an exchange with a school in Spain.",
+    "lv": "Mūsu skolai ir apmaiņas programma ar skolu Spānijā."
+   },
+   {
+    "en": "He works at the London Stock Exchange.",
+    "lv": "Viņš strādā Londonas biržā."
+   },
+   {
+    "en": "Can I exchange this shirt for a bigger one?",
+    "lv": "Vai varu apmainīt šo kreklu pret lielāku?"
+   },
+   {
+    "en": "They exchanged addresses after the concert.",
+    "lv": "Pēc koncerta viņi apmainījās ar adresēm."
+   },
+   {
+    "en": "She gave me tomatoes in exchange for eggs.",
+    "lv": "Viņa man iedeva tomātus apmaiņā pret olām."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "change",
+    "meaning": "mainīt; atlikums",
+    "example": "Keep the change. – Atlikumu paturiet."
+   },
+   {
+    "word": "swap",
+    "meaning": "mainīties (sarunvalodā)",
+    "example": "Let's swap phones for a day. – Samainīsimies ar tālruņiem uz vienu dienu."
+   },
+   {
+    "word": "market",
+    "meaning": "tirgus",
+    "example": "We buy fish at the market. – Zivis mēs pērkam tirgū."
+   }
+  ],
+  "tip": [
+   "Ja pirms tā ir stock, tā ir birža; citādi gandrīz vienmēr apmaiņa.",
+   "Skaties uz prievārdu: exchange A for B — apmainīt A pret B."
+  ],
+  "important": [
+   "Apmainoties savā starpā, lietvārds ir daudzskaitlī: exchange numbers, nevis „exchange number”.",
+   "Preci pret citu apmaina ar exchange, bet naudu par preci atdod atpakaļ — refund."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "exchange",
+      "stock exchange"
+     ],
+     "purple": [
+      "apmaiņa",
+      "birža"
+     ]
+    },
+    {
+     "blue": [
+      "exchange",
+      "exchange phone numbers"
+     ],
+     "purple": [
+      "apmainīt",
+      "apmainīties"
+     ]
+    },
+    {
+     "blue": [
+      "Exchange rate"
+     ],
+     "purple": [
+      "maiņas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "exchange"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apmaiņas"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "Exchange"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "biržā"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "exchange"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apmainīt"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "exchanged"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apmainījās"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "exchange"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apmaiņā"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "change"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mainīt",
+       "atlikums"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "swap"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mainīties (sarunvalodā)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "market"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tirgus"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "stock"
+     ],
+     "purple": [
+      "birža",
+      "apmaiņa"
+     ]
+    },
+    {
+     "blue": [
+      "exchange A for B"
+     ],
+     "purple": [
+      "apmainīt"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "exchange numbers"
+     ]
+    },
+    {
+     "blue": [
+      "exchange",
+      "refund"
+     ],
+     "purple": [
+      "apmaina"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1502",
+  "level": "A2",
+  "en": "difference",
+  "type": "POLY",
+  "translation": "Atšķirība • Starpība (skaitļos) • Domstarpības",
+  "forms": [
+   "difference",
+   "differences"
+  ],
+  "explanation": [
+   "Galvenā doma: difference rāda, ka kaut kas nav vienāds: atšķirība starp lietām, starpība starp skaitļiem, domstarpības starp cilvēkiem.",
+   "Divas lietas saista ar between … and: the difference between cats and dogs.",
+   "Domstarpības parasti ir daudzskaitlī differences vai frāzē a difference of opinion."
+  ],
+  "examples": [
+   {
+    "en": "What is the difference between these two phones?",
+    "lv": "Kāda ir atšķirība starp šiem diviem tālruņiem?"
+   },
+   {
+    "en": "The difference in price is ten euros.",
+    "lv": "Cenu starpība ir desmit eiro."
+   },
+   {
+    "en": "They talked about their differences and became friends again.",
+    "lv": "Viņi izrunāja savas domstarpības un atkal kļuva par draugiem."
+   },
+   {
+    "en": "I can't see any difference.",
+    "lv": "Es neredzu nekādu atšķirību."
+   },
+   {
+    "en": "There is a three-year age difference between the brothers.",
+    "lv": "Brāļu vecuma starpība ir trīs gadi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "argument",
+    "meaning": "strīds",
+    "example": "They had an argument about money. – Viņi sastrīdējās par naudu."
+   },
+   {
+    "word": "different",
+    "meaning": "atšķirīgs, cits",
+    "example": "My sister is very different from me. – Mana māsa ļoti atšķiras no manis."
+   },
+   {
+    "word": "similar",
+    "meaning": "līdzīgs",
+    "example": "Our coats are similar. – Mūsu mēteļi ir līdzīgi."
+   }
+  ],
+  "tip": [
+   "Ja blakus ir price, age vai time, tulko starpība.",
+   "Make a difference nozīmē kaut ko mainīt, palīdzēt: Your help made a difference."
+  ],
+  "important": [
+   "It makes no difference to me nozīmē „man ir vienalga”.",
+   "Saki the difference between A and B, nevis „the difference of A and B”."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "difference"
+     ],
+     "purple": [
+      "atšķirība",
+      "starpība",
+      "domstarpības"
+     ]
+    },
+    {
+     "blue": [
+      "between … and",
+      "the difference between cats and dogs"
+     ]
+    },
+    {
+     "blue": [
+      "differences",
+      "a difference of opinion"
+     ],
+     "purple": [
+      "Domstarpības"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "difference"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atšķirība"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "difference"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "starpība"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "differences"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "domstarpības"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "difference"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atšķirību"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "difference"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "starpība"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "argument"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "strīds"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "different"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atšķirīgs, cits"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "similar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "līdzīgs"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "price",
+      "age",
+      "time"
+     ],
+     "purple": [
+      "starpība"
+     ]
+    },
+    {
+     "blue": [
+      "Make a difference",
+      "Your help made a difference."
+     ],
+     "purple": [
+      "kaut ko mainīt, palīdzēt"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "It makes no difference to me"
+     ],
+     "purple": [
+      "vienalga"
+     ]
+    },
+    {
+     "blue": [
+      "the difference between A and B"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1515",
+  "level": "A2",
+  "en": "traffic",
+  "type": "POLY",
+  "translation": "Satiksme • Nelegāla tirdzniecība",
+  "forms": [
+   "traffic"
+  ],
+  "explanation": [
+   "Galvenā doma: traffic ir satiksme — mašīnas un cits transports uz ceļa. Ziņās par noziegumiem tā ir nelegāla tirdzniecība.",
+   "Vārds ir nesaskaitāms: a lot of traffic — liela satiksme, bez daudzskaitļa.",
+   "Nelegālo preci pievieno ar in: the traffic in drugs — narkotiku tirdzniecība."
+  ],
+  "examples": [
+   {
+    "en": "There is a lot of traffic in the morning.",
+    "lv": "No rītiem ir liela satiksme."
+   },
+   {
+    "en": "The police want to stop the traffic in weapons.",
+    "lv": "Policija grib apturēt nelegālo ieroču tirdzniecību."
+   },
+   {
+    "en": "Sorry I'm late, the traffic was terrible.",
+    "lv": "Piedod, ka kavēju, satiksme bija šausmīga."
+   },
+   {
+    "en": "The traffic lights are not working.",
+    "lv": "Luksofors nedarbojas."
+   },
+   {
+    "en": "The new law should reduce the traffic in wild animals.",
+    "lv": "Jaunajam likumam jāsamazina savvaļas dzīvnieku nelegālā tirdzniecība."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "transportation",
+    "meaning": "transports",
+    "example": "Public transportation is cheap here. – Sabiedriskais transports šeit ir lēts."
+   },
+   {
+    "word": "trade",
+    "meaning": "tirdzniecība (likumīga)",
+    "example": "Trade between the two countries is growing. – Tirdzniecība starp abām valstīm pieaug."
+   },
+   {
+    "word": "traffic jam",
+    "meaning": "sastrēgums",
+    "example": "We were stuck in a traffic jam. – Mēs iestrēgām sastrēgumā."
+   }
+  ],
+  "tip": [
+   "Ja aiz traffic ir in un aizliegta prece, tā ir nelegāla tirdzniecība.",
+   "Satiksme var būt heavy (liela) vai light (maza)."
+  ],
+  "important": [
+   "Nesaki „many traffic” vai „traffics”. Pareizi ir a lot of traffic.",
+   "Par nelegālu tirdzniecību ziņās biežāk raksta trafficking: drug trafficking."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "traffic"
+     ],
+     "purple": [
+      "satiksme",
+      "nelegāla tirdzniecība"
+     ]
+    },
+    {
+     "blue": [
+      "a lot of traffic"
+     ],
+     "purple": [
+      "satiksme"
+     ]
+    },
+    {
+     "blue": [
+      "in",
+      "the traffic in drugs"
+     ],
+     "purple": [
+      "Nelegālo",
+      "narkotiku tirdzniecība"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "traffic"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "satiksme"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "traffic"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nelegālo",
+       "tirdzniecību"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "traffic"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "satiksme"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "traffic"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Luksofors"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "traffic"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nelegālā tirdzniecība"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "transportation"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "transports"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "trade"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tirdzniecība (likumīga)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "traffic jam"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sastrēgums"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "traffic",
+      "in"
+     ],
+     "purple": [
+      "nelegāla tirdzniecība"
+     ]
+    },
+    {
+     "blue": [
+      "heavy",
+      "light"
+     ],
+     "purple": [
+      "Satiksme"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "a lot of traffic"
+     ]
+    },
+    {
+     "blue": [
+      "trafficking",
+      "drug trafficking"
+     ],
+     "purple": [
+      "nelegālu tirdzniecību"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1525",
+  "level": "A2",
+  "en": "hide",
+  "type": "POLY",
+  "translation": "Paslēpt • Āda (dzīvnieka)",
+  "forms": [
+   "hide",
+   "hid",
+   "hidden"
+  ],
+  "explanation": [
+   "Galvenā doma: hide ir paslēpt vai paslēpties, tas ir, darīt tā, lai neviens neredz. Pavisam cita nozīme ir dzīvnieka āda.",
+   "Formas: hide, hid, hidden.",
+   "Dzīvnieka āda hide ir lielam dzīvniekam, piemēram, govij: a cow's hide. No tās izgatavo leather."
+  ],
+  "examples": [
+   {
+    "en": "She hid the present under the bed.",
+    "lv": "Viņa paslēpa dāvanu zem gultas."
+   },
+   {
+    "en": "The boots are made from buffalo hide.",
+    "lv": "Zābaki ir izgatavoti no bifeļa ādas."
+   },
+   {
+    "en": "The cat likes to hide in the closet.",
+    "lv": "Kaķim patīk slēpties skapī."
+   },
+   {
+    "en": "Where have you hidden the chocolate?",
+    "lv": "Kur tu paslēpi šokolādi?"
+   },
+   {
+    "en": "An elephant has a thick hide.",
+    "lv": "Zilonim ir bieza āda."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "skin",
+    "meaning": "āda (cilvēka)",
+    "example": "Babies have soft skin. – Mazuļiem ir maiga āda."
+   },
+   {
+    "word": "leather",
+    "meaning": "āda (izstrādājumiem)",
+    "example": "He bought a leather jacket. – Viņš nopirka ādas jaku."
+   },
+   {
+    "word": "show",
+    "meaning": "parādīt",
+    "example": "Show me your drawing. – Parādi man savu zīmējumu."
+   }
+  ],
+  "tip": [
+   "Bērnu spēle paslēpes ir hide-and-seek: viens slēpjas, otrs meklē.",
+   "Ja pirms hide ir dzīvnieks vai thick, tā ir āda; citādi gandrīz vienmēr paslēpt."
+  ],
+  "important": [
+   "Cilvēka āda ir skin, nevis hide.",
+   "Paslēpties ir vienkārši hide: He is hiding. Vārdu himself parasti nepievieno."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hide"
+     ],
+     "purple": [
+      "paslēpt",
+      "paslēpties",
+      "āda"
+     ]
+    },
+    {
+     "blue": [
+      "hide",
+      "hid",
+      "hidden"
+     ]
+    },
+    {
+     "blue": [
+      "hide",
+      "a cow's hide",
+      "leather"
+     ],
+     "purple": [
+      "āda"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "hid"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "paslēpa"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "hide"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ādas"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "hide"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "slēpties"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "hidden"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "paslēpi"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "hide"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "āda"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "skin"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "āda (cilvēka)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "leather"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "āda (izstrādājumiem)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "show"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "parādīt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "hide-and-seek"
+     ],
+     "purple": [
+      "slēpjas"
+     ]
+    },
+    {
+     "blue": [
+      "hide",
+      "thick"
+     ],
+     "purple": [
+      "āda",
+      "paslēpt"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "skin",
+      "hide"
+     ]
+    },
+    {
+     "blue": [
+      "hide",
+      "He is hiding.",
+      "himself"
+     ],
+     "purple": [
+      "Paslēpties"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1550",
+  "level": "A2",
+  "en": "true",
+  "type": "POLY",
+  "translation": "Patiess • Īsts • Uzticīgs",
+  "forms": [
+   "true"
+  ],
+  "explanation": [
+   "Galvenā doma: true ir tas, kas atbilst patiesībai: patiess stāsts, īsts draugs vai uzticīgs cilvēks, kas nepieviļ.",
+   "Pirms love, friend vai reason tas nozīmē īsts: true love — īsta mīlestība.",
+   "Uzticīgs kādam ir true to: true to his wife — uzticīgs sievai."
+  ],
+  "examples": [
+   {
+    "en": "Is this story true?",
+    "lv": "Vai šis stāsts ir patiess?"
+   },
+   {
+    "en": "A true friend always helps.",
+    "lv": "Īsts draugs vienmēr palīdz."
+   },
+   {
+    "en": "She stayed true to her principles.",
+    "lv": "Viņa palika uzticīga saviem principiem."
+   },
+   {
+    "en": "It's true that he is moving to Canada.",
+    "lv": "Tā ir taisnība, ka viņš pārceļas uz Kanādu."
+   },
+   {
+    "en": "Now we know the true reason.",
+    "lv": "Tagad mēs zinām īsto iemeslu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "false",
+    "meaning": "nepatiess",
+    "example": "The news was false. – Ziņa bija nepatiesa."
+   },
+   {
+    "word": "real",
+    "meaning": "īsts, reāls",
+    "example": "Is this real gold? – Vai tas ir īsts zelts?"
+   },
+   {
+    "word": "truth",
+    "meaning": "patiesība",
+    "example": "Tell me the truth. – Pasaki man patiesību."
+   }
+  ],
+  "tip": [
+   "Uzdevumos true or false nozīmē „pareizi vai nepareizi”.",
+   "Lietvārds ir truth (patiesība), apstākļa vārds — truly (patiesi), bez burta e."
+  ],
+  "important": [
+   "Saki That's true — tā ir taisnība. Par cilvēku, kuram ir taisnība, saka You're right, nevis „you're true”.",
+   "A dream come true nozīmē, ka sapnis ir piepildījies."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "true"
+     ],
+     "purple": [
+      "patiess",
+      "īsts",
+      "uzticīgs"
+     ]
+    },
+    {
+     "blue": [
+      "love",
+      "friend",
+      "reason",
+      "true love"
+     ],
+     "purple": [
+      "īsts",
+      "īsta"
+     ]
+    },
+    {
+     "blue": [
+      "true to",
+      "true to his wife"
+     ],
+     "purple": [
+      "Uzticīgs",
+      "uzticīgs"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "true"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "patiess"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "true"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Īsts"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "true"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uzticīga"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "true"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "taisnība"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "true"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "īsto"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "false"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nepatiess"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "real"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "īsts, reāls"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "truth"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "patiesība"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "true or false"
+     ],
+     "purple": [
+      "pareizi"
+     ]
+    },
+    {
+     "blue": [
+      "truth",
+      "truly"
+     ],
+     "purple": [
+      "patiesība",
+      "patiesi"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "That's true",
+      "You're right"
+     ],
+     "purple": [
+      "taisnība"
+     ]
+    },
+    {
+     "blue": [
+      "A dream come true"
+     ],
+     "purple": [
+      "piepildījies"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1554",
+  "level": "A2",
+  "en": "hike",
+  "type": "POLY",
+  "translation": "Pārgājiens • Cenu kāpums",
+  "forms": [
+   "hike",
+   "hiked",
+   "hiking"
+  ],
+  "explanation": [
+   "Galvenā doma: hike ir garš gājiens dabā — pārgājiens. Ziņās tas ir arī straujš cenu kāpums.",
+   "Kā darbības vārds hike ir iet pārgājienā: go hiking — doties pārgājienā.",
+   "Kāpumu precizē vārds pirms tā: a price hike — cenu kāpums, a tax hike — nodokļu paaugstinājums."
+  ],
+  "examples": [
+   {
+    "en": "We went on a long hike in the hills.",
+    "lv": "Mēs devāmies garā pārgājienā pa pauguriem."
+   },
+   {
+    "en": "People are angry about the price hike.",
+    "lv": "Cilvēki ir dusmīgi par cenu kāpumu."
+   },
+   {
+    "en": "They hiked to the waterfall.",
+    "lv": "Viņi pārgājienā aizgāja līdz ūdenskritumam."
+   },
+   {
+    "en": "Bring good boots for the hike.",
+    "lv": "Paņem pārgājienam labus zābakus."
+   },
+   {
+    "en": "Another rent hike is coming in January.",
+    "lv": "Janvārī gaidāms vēl viens īres kāpums."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "walk",
+    "meaning": "pastaiga",
+    "example": "Let's go for a walk. – Iesim pastaigā."
+   },
+   {
+    "word": "climb",
+    "meaning": "kāpt",
+    "example": "We climbed to the top. – Mēs uzkāpām virsotnē."
+   },
+   {
+    "word": "increase",
+    "meaning": "pieaugums; palielināties",
+    "example": "There was an increase in sales. – Bija pārdošanas apjoma pieaugums."
+   }
+  ],
+  "tip": [
+   "Ja blakus ir price, rent vai tax, tas ir kāpums; ja boots, hills vai trail — pārgājiens.",
+   "Walk ir īss un viegls, hike — garš un pa dabu."
+  ],
+  "important": [
+   "Saki go on a hike vai go hiking, nevis „go to hike”.",
+   "Oficiālā tekstā par cenu kāpumu drošāk lietot increase vai rise; hike ir sarunvalodas un ziņu vārds."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hike"
+     ],
+     "purple": [
+      "pārgājiens",
+      "cenu kāpums"
+     ]
+    },
+    {
+     "blue": [
+      "hike",
+      "go hiking"
+     ],
+     "purple": [
+      "iet pārgājienā",
+      "pārgājienā"
+     ]
+    },
+    {
+     "blue": [
+      "a price hike",
+      "a tax hike"
+     ],
+     "purple": [
+      "Kāpumu",
+      "cenu kāpums",
+      "paaugstinājums"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "hike"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pārgājienā"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "hike"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cenu kāpumu"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "hiked"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pārgājienā"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "hike"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pārgājienam"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "hike"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kāpums"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "walk"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pastaiga"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "climb"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kāpt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "increase"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pieaugums",
+       "palielināties"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "price",
+      "rent",
+      "tax",
+      "boots",
+      "hills",
+      "trail"
+     ],
+     "purple": [
+      "kāpums",
+      "pārgājiens"
+     ]
+    },
+    {
+     "blue": [
+      "Walk",
+      "hike"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "go on a hike",
+      "go hiking"
+     ]
+    },
+    {
+     "blue": [
+      "increase",
+      "rise",
+      "hike"
+     ],
+     "purple": [
+      "cenu kāpumu"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1559",
+  "level": "A2",
+  "en": "laundry",
+  "type": "POLY",
+  "translation": "Veļa • Veļas mazgātava",
+  "forms": [
+   "laundry",
+   "laundries"
+  ],
+  "explanation": [
+   "Galvenā doma: laundry ir veļa, ko mazgā vai kas tikko izmazgāta, un arī uzņēmums, kas to mazgā, — veļas mazgātava.",
+   "Mazgāt veļu ir do the laundry.",
+   "Nozīmē veļa vārds ir nesaskaitāms: some laundry, a pile of laundry — veļas kaudze."
+  ],
+  "examples": [
+   {
+    "en": "I do the laundry on Sundays.",
+    "lv": "Svētdienās es mazgāju veļu."
+   },
+   {
+    "en": "The hotel sends its sheets to a laundry.",
+    "lv": "Viesnīca sūta palagus uz veļas mazgātavu."
+   },
+   {
+    "en": "There is clean laundry on the bed.",
+    "lv": "Uz gultas ir tīra veļa."
+   },
+   {
+    "en": "She works in a laundry near the hospital.",
+    "lv": "Viņa strādā veļas mazgātavā pie slimnīcas."
+   },
+   {
+    "en": "Two laundries in our town have closed.",
+    "lv": "Mūsu pilsētā ir slēgtas divas veļas mazgātavas."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "load",
+    "meaning": "porcija (veļas)",
+    "example": "I have two loads of laundry to do. – Man jāizmazgā divas porcijas veļas."
+   },
+   {
+    "word": "laundromat",
+    "meaning": "pašapkalpošanās veļas mazgātava",
+    "example": "The laundromat is open until ten. – Pašapkalpošanās veļas mazgātava ir atvērta līdz desmitiem."
+   },
+   {
+    "word": "clothes",
+    "meaning": "drēbes",
+    "example": "These clothes are dirty. – Šīs drēbes ir netīras."
+   }
+  ],
+  "tip": [
+   "Ar do, dirty, clean vai fold tā ir veļa; ar in a vai to a — veļas mazgātava.",
+   "Britu mājās bieži dzirdēsi do the washing — tas pats, kas do the laundry."
+  ],
+  "important": [
+   "Nesaki „laundries” par drēbēm. Daudzskaitlis ir tikai mazgātavām.",
+   "Apakšveļa ir underwear, bet gultas veļa — bed linen vai bedding, nevis laundry."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "laundry"
+     ],
+     "purple": [
+      "veļa",
+      "veļas mazgātava"
+     ]
+    },
+    {
+     "blue": [
+      "do the laundry"
+     ],
+     "purple": [
+      "veļu"
+     ]
+    },
+    {
+     "blue": [
+      "some laundry",
+      "a pile of laundry"
+     ],
+     "purple": [
+      "veļa",
+      "veļas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "laundry"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "veļu"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "laundry"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "veļas mazgātavu"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "laundry"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "veļa"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "laundry"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "veļas mazgātavā"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "laundries"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "veļas mazgātavas"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "load"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "porcija (veļas)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "laundromat"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pašapkalpošanās veļas mazgātava"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "clothes"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "drēbes"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "do",
+      "dirty",
+      "clean",
+      "fold",
+      "in a",
+      "to a"
+     ],
+     "purple": [
+      "veļa",
+      "veļas mazgātava"
+     ]
+    },
+    {
+     "blue": [
+      "do the washing",
+      "do the laundry"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "purple": [
+      "mazgātavām"
+     ]
+    },
+    {
+     "blue": [
+      "underwear",
+      "bed linen",
+      "bedding",
+      "laundry"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1567",
+  "level": "A2",
+  "en": "drive away",
+  "type": "POLY",
+  "translation": "Aizbraukt • Aizdzīt",
+  "forms": [
+   "drive away",
+   "drove away",
+   "driven away"
+  ],
+  "explanation": [
+   "Galvenā doma: drive away ir aizbraukt ar mašīnu prom. Ar papildinātāju tas nozīmē arī aizdzīt vai aizbiedēt.",
+   "Formas: drive away, drove away, driven away.",
+   "Aizdzīt var gan dzīvniekus, gan klientus: High prices drive away customers. — Augstas cenas aizbiedē klientus."
+  ],
+  "examples": [
+   {
+    "en": "He got in the car and drove away.",
+    "lv": "Viņš iekāpa mašīnā un aizbrauca."
+   },
+   {
+    "en": "The dog drove away the fox.",
+    "lv": "Suns aizdzina lapsu."
+   },
+   {
+    "en": "Don't drive away without your bag!",
+    "lv": "Neaizbrauc bez savas somas!"
+   },
+   {
+    "en": "The smoke will drive away the mosquitoes.",
+    "lv": "Dūmi aizdzīs odus."
+   },
+   {
+    "en": "The birds were driven away by the noise.",
+    "lv": "Troksnis putnus aizdzina."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "leave",
+    "meaning": "doties prom, aiziet",
+    "example": "We leave at six. – Mēs dodamies ceļā sešos."
+   },
+   {
+    "word": "drive off",
+    "meaning": "aizbraukt (tūlīt)",
+    "example": "The taxi drove off. – Taksometrs aizbrauca."
+   },
+   {
+    "word": "attract",
+    "meaning": "piesaistīt",
+    "example": "Flowers attract bees. – Ziedi piesaista bites."
+   }
+  ],
+  "tip": [
+   "Ja aiz drive away nav papildinātāja, tas ir aizbraukt; ja ir (the fox, customers) — parasti aizdzīt.",
+   "Vietniekvārds stāv vidū: drive them away — aizdzīt viņus."
+  ],
+  "important": [
+   "Aizbraukt ar vilcienu vai lidmašīnu nav drive away. Saki leave vai go away.",
+   "Pagātne ir drove, nevis „drived”."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "drive away"
+     ],
+     "purple": [
+      "aizbraukt",
+      "aizdzīt"
+     ]
+    },
+    {
+     "blue": [
+      "drive away",
+      "drove away",
+      "driven away"
+     ]
+    },
+    {
+     "blue": [
+      "High prices drive away customers."
+     ],
+     "purple": [
+      "Aizdzīt",
+      "aizbiedē"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "drove away"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aizbrauca"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "drove away"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aizdzina"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "drive away"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Neaizbrauc"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "drive away"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aizdzīs"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "driven away"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aizdzina"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "leave"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "doties prom, aiziet"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "drive off"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aizbraukt (tūlīt)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "attract"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "piesaistīt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "drive away",
+      "the fox",
+      "customers"
+     ],
+     "purple": [
+      "aizbraukt",
+      "aizdzīt"
+     ]
+    },
+    {
+     "blue": [
+      "drive them away"
+     ],
+     "purple": [
+      "aizdzīt"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "drive away",
+      "leave",
+      "go away"
+     ],
+     "purple": [
+      "Aizbraukt"
+     ]
+    },
+    {
+     "blue": [
+      "drove"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1570",
+  "level": "A2",
+  "en": "soft",
+  "type": "POLY",
+  "translation": "Mīksts • Kluss (balss, mūzika)",
+  "forms": [
+   "soft"
+  ],
+  "explanation": [
+   "Galvenā doma: soft ir mīksts, patīkams pieskaroties. Par balsi, mūziku un skaņu tas ir kluss, liegs.",
+   "Par gaismu un krāsu tas nozīmē maigs: soft light — maiga gaisma.",
+   "A soft drink ir bezalkoholisks dzēriens."
+  ],
+  "examples": [
+   {
+    "en": "This pillow is very soft.",
+    "lv": "Šis spilvens ir ļoti mīksts."
+   },
+   {
+    "en": "She spoke in a soft voice.",
+    "lv": "Viņa runāja klusā balsī."
+   },
+   {
+    "en": "There was soft music in the restaurant.",
+    "lv": "Restorānā skanēja klusa mūzika."
+   },
+   {
+    "en": "The butter is too soft.",
+    "lv": "Sviests ir pārāk mīksts."
+   },
+   {
+    "en": "Would you like a soft drink?",
+    "lv": "Vai vēlaties bezalkoholisku dzērienu?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "hard",
+    "meaning": "ciets; grūts",
+    "example": "The bread is hard. – Maize ir cieta."
+   },
+   {
+    "word": "loud",
+    "meaning": "skaļš",
+    "example": "The radio is too loud. – Radio ir par skaļu."
+   },
+   {
+    "word": "quiet",
+    "meaning": "kluss",
+    "example": "It's very quiet here at night. – Naktī šeit ir ļoti kluss."
+   }
+  ],
+  "tip": [
+   "Pretstati: mīksts — hard, kluss — loud.",
+   "Apstākļa vārds ir softly: speak softly — runāt klusi un maigi."
+  ],
+  "important": [
+   "Klusa istaba ir a quiet room, nevis a soft room. Soft saka par pašu skaņu.",
+   "Darbības vārds ir soften — mīkstināt. Burtu t tajā neizrunā."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "soft"
+     ],
+     "purple": [
+      "mīksts",
+      "kluss"
+     ]
+    },
+    {
+     "blue": [
+      "soft light"
+     ],
+     "purple": [
+      "maigs",
+      "maiga"
+     ]
+    },
+    {
+     "blue": [
+      "A soft drink"
+     ],
+     "purple": [
+      "bezalkoholisks"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "soft"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mīksts"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "soft"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "klusā"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "soft"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "klusa"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "soft"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mīksts"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "soft"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bezalkoholisku"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "hard"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ciets",
+       "grūts"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "loud"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skaļš"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "quiet"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kluss"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "hard",
+      "loud"
+     ],
+     "purple": [
+      "mīksts",
+      "kluss"
+     ]
+    },
+    {
+     "blue": [
+      "softly",
+      "speak softly"
+     ],
+     "purple": [
+      "klusi"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "a quiet room",
+      "a soft room",
+      "Soft"
+     ]
+    },
+    {
+     "blue": [
+      "soften"
+     ],
+     "purple": [
+      "mīkstināt"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1573",
+  "level": "A2",
+  "en": "manner",
+  "type": "POLY",
+  "translation": "Veids • Manieres",
+  "forms": [
+   "manner",
+   "manners"
+  ],
+  "explanation": [
+   "Galvenā doma: manner vienskaitlī ir veids, kā kaut ko dara, vai cilvēka izturēšanās. Daudzskaitlī manners ir manieres.",
+   "Veids ir ar in: in a polite manner — pieklājīgā veidā.",
+   "Labas manieres ir good manners, sliktas — bad manners."
+  ],
+  "examples": [
+   {
+    "en": "He answered in a calm manner.",
+    "lv": "Viņš atbildēja mierīgā veidā."
+   },
+   {
+    "en": "The children have good manners.",
+    "lv": "Bērniem ir labas manieres."
+   },
+   {
+    "en": "It's bad manners to talk with your mouth full.",
+    "lv": "Runāt ar pilnu muti ir sliktas manieres."
+   },
+   {
+    "en": "The work was done in a professional manner.",
+    "lv": "Darbs tika paveikts profesionālā veidā."
+   },
+   {
+    "en": "Where are your manners? Say thank you!",
+    "lv": "Kur tavas manieres? Pasaki paldies!"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "way",
+    "meaning": "veids; ceļš",
+    "example": "This is the quickest way to learn. – Tas ir ātrākais veids, kā iemācīties."
+   },
+   {
+    "word": "behavior",
+    "meaning": "uzvedība",
+    "example": "His behavior at school is good. – Viņa uzvedība skolā ir laba."
+   },
+   {
+    "word": "polite",
+    "meaning": "pieklājīgs",
+    "example": "The waiter was very polite. – Viesmīlis bija ļoti pieklājīgs."
+   }
+  ],
+  "tip": [
+   "Burts s beigās maina nozīmi: manner — veids, manners — manieres.",
+   "Ikdienā „veids, kā” parasti ir way; manner skan oficiāli."
+  ],
+  "important": [
+   "Nesaki „he has a good manner”, ja domā pieklājību. Pareizi ir he has good manners.",
+   "Manner un manor (muiža) izrunā vienādi."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "manner",
+      "manners"
+     ],
+     "purple": [
+      "veids",
+      "manieres"
+     ]
+    },
+    {
+     "blue": [
+      "in",
+      "in a polite manner"
+     ],
+     "purple": [
+      "Veids",
+      "veidā"
+     ]
+    },
+    {
+     "blue": [
+      "good manners",
+      "bad manners"
+     ],
+     "purple": [
+      "manieres"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "manner"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "veidā"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "manners"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "manieres"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "manners"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "manieres"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "manner"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "veidā"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "manners"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "manieres"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "way"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "veids",
+       "ceļš"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "behavior"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uzvedība"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "polite"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pieklājīgs"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "manner",
+      "manners"
+     ],
+     "purple": [
+      "veids",
+      "manieres"
+     ]
+    },
+    {
+     "blue": [
+      "way",
+      "manner"
+     ],
+     "purple": [
+      "veids"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "he has good manners"
+     ]
+    },
+    {
+     "blue": [
+      "Manner",
+      "manor"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1575",
+  "level": "A2",
+  "en": "far",
+  "type": "POLY",
+  "translation": "Tālu • Daudz (labāk)",
+  "forms": [
+   "far",
+   "farther",
+   "further"
+  ],
+  "explanation": [
+   "Galvenā doma: far ir tālu. Pirms pārākās pakāpes tas nozīmē daudz: far better — daudz labāk.",
+   "Pārākā pakāpe ir farther vai further — tālāk. Par attālumu amerikāņi biežāk saka farther.",
+   "Attālumu jautā ar How far: How far is it? — Cik tālu tas ir?"
+  ],
+  "examples": [
+   {
+    "en": "Is the beach far from here?",
+    "lv": "Vai pludmale ir tālu no šejienes?"
+   },
+   {
+    "en": "This book is far better than the movie.",
+    "lv": "Šī grāmata ir daudz labāka par filmu."
+   },
+   {
+    "en": "We don't live far from the station.",
+    "lv": "Mēs dzīvojam netālu no stacijas."
+   },
+   {
+    "en": "The new road is far safer.",
+    "lv": "Jaunais ceļš ir daudz drošāks."
+   },
+   {
+    "en": "How far can you swim?",
+    "lv": "Cik tālu tu vari aizpeldēt?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "near",
+    "meaning": "tuvu",
+    "example": "The store is near my house. – Veikals ir tuvu manai mājai."
+   },
+   {
+    "word": "long",
+    "meaning": "garš; ilgi",
+    "example": "It is a long road. – Tas ir garš ceļš."
+   },
+   {
+    "word": "much",
+    "meaning": "daudz",
+    "example": "I feel much better today. – Šodien es jūtos daudz labāk."
+   }
+  ],
+  "tip": [
+   "Ja aiz far ir better, more vai cits pārākās pakāpes vārds, tulko daudz.",
+   "So far nozīmē līdz šim: So far, so good."
+  ],
+  "important": [
+   "Ar skaitli far nelieto: It's two kilometers away, nevis „It's two kilometers far”.",
+   "Apstiprinājumā parasti saka a long way: It's a long way from here. Far biežāk ir jautājumos un noliegumā."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "far",
+      "far better"
+     ],
+     "purple": [
+      "tālu",
+      "daudz"
+     ]
+    },
+    {
+     "blue": [
+      "farther",
+      "further"
+     ],
+     "purple": [
+      "tālāk"
+     ]
+    },
+    {
+     "blue": [
+      "How far",
+      "How far is it?"
+     ],
+     "purple": [
+      "tālu"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "far"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tālu"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "far"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "daudz"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "far"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "netālu"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "far"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "daudz"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "far"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tālu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "near"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tuvu"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "long"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "garš",
+       "ilgi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "much"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "daudz"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "far",
+      "better",
+      "more"
+     ],
+     "purple": [
+      "daudz"
+     ]
+    },
+    {
+     "blue": [
+      "So far",
+      "So far, so good."
+     ],
+     "purple": [
+      "līdz šim"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "far",
+      "It's two kilometers away"
+     ]
+    },
+    {
+     "blue": [
+      "a long way",
+      "It's a long way from here.",
+      "Far"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1576",
+  "level": "A2",
+  "en": "further",
+  "type": "POLY",
+  "translation": "Tālāk • Papildu",
+  "forms": [
+   "further"
+  ],
+  "explanation": [
+   "Galvenā doma: further ir pārākā pakāpe no far — tālāk. Pirms lietvārda tas nozīmē papildu, vēl kāds.",
+   "Par attālumu der gan further, gan farther (amerikāņi biežāk izvēlas farther). Nozīmē papildu der tikai further.",
+   "Papildu informācija oficiālā tekstā ir further information vai further details."
+  ],
+  "examples": [
+   {
+    "en": "I can't walk any further.",
+    "lv": "Es vairs nevaru paiet tālāk."
+   },
+   {
+    "en": "For further information, call this number.",
+    "lv": "Papildu informācijai zvaniet uz šo numuru."
+   },
+   {
+    "en": "The bank is a little further down the street.",
+    "lv": "Banka ir mazliet tālāk pa šo ielu."
+   },
+   {
+    "en": "Do you have any further questions?",
+    "lv": "Vai jums ir vēl kādi jautājumi?"
+   },
+   {
+    "en": "The museum is closed until further notice.",
+    "lv": "Muzejs ir slēgts līdz turpmākam paziņojumam."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "far",
+    "meaning": "tālu",
+    "example": "My school isn't far. – Mana skola nav tālu."
+   },
+   {
+    "word": "more",
+    "meaning": "vairāk, vēl",
+    "example": "Can I have some more tea? – Vai varu dabūt vēl tēju?"
+   },
+   {
+    "word": "extra",
+    "meaning": "papildu (virs parastā)",
+    "example": "We need an extra chair. – Mums vajag papildu krēslu."
+   }
+  ],
+  "tip": [
+   "Ja aiz further ir lietvārds (information, questions), tulko papildu vai vēl.",
+   "Ja blakus ir walk, go vai down the road, tulko tālāk."
+  ],
+  "important": [
+   "Vispārākā pakāpe ir furthest vai farthest — vistālāk.",
+   "Britiem further education ir mācības pēc skolas, bet ne universitātē; universitāte ir higher education."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "further",
+      "far"
+     ],
+     "purple": [
+      "tālāk",
+      "papildu"
+     ]
+    },
+    {
+     "blue": [
+      "further",
+      "farther"
+     ],
+     "purple": [
+      "papildu"
+     ]
+    },
+    {
+     "blue": [
+      "further information",
+      "further details"
+     ],
+     "purple": [
+      "Papildu"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "further"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tālāk"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "further"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Papildu"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "further"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tālāk"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "further"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vēl"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "further"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "turpmākam"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "far"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tālu"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "more"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vairāk, vēl"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "extra"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "papildu (virs parastā)"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "further",
+      "information",
+      "questions"
+     ],
+     "purple": [
+      "papildu",
+      "vēl"
+     ]
+    },
+    {
+     "blue": [
+      "walk",
+      "go",
+      "down the road"
+     ],
+     "purple": [
+      "tālāk"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "furthest",
+      "farthest"
+     ],
+     "purple": [
+      "vistālāk"
+     ]
+    },
+    {
+     "blue": [
+      "further education",
+      "higher education"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1579",
+  "level": "A2",
+  "en": "workshop",
+  "type": "POLY",
+  "translation": "Darbnīca • Praktisks seminārs",
+  "forms": [
+   "workshop",
+   "workshops"
+  ],
+  "explanation": [
+   "Galvenā doma: workshop ir vieta, kur strādā ar rīkiem, — darbnīca. Tā sauc arī nodarbību, kurā mācās darot, — praktisku semināru.",
+   "Seminārā piedalās ar attend vai take part in: attend a workshop.",
+   "Tematu pievieno ar on vai ar vārdu priekšā: a workshop on stress, a dance workshop."
+  ],
+  "examples": [
+   {
+    "en": "Grandpa is in his workshop.",
+    "lv": "Vectētiņš ir savā darbnīcā."
+   },
+   {
+    "en": "I took part in a photography workshop.",
+    "lv": "Es piedalījos fotografēšanas praktiskajā seminārā."
+   },
+   {
+    "en": "The workshop is full of old tools.",
+    "lv": "Darbnīca ir pilna ar veciem rīkiem."
+   },
+   {
+    "en": "The workshop on healthy cooking lasts two hours.",
+    "lv": "Praktiskais seminārs par veselīgu ēst gatavošanu ilgst divas stundas."
+   },
+   {
+    "en": "The festival offers free workshops for children.",
+    "lv": "Festivāls piedāvā bezmaksas radošās darbnīcas bērniem."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "repair shop",
+    "meaning": "autoserviss, remontdarbnīca",
+    "example": "My car is at the repair shop. – Mana mašīna ir autoservisā."
+   },
+   {
+    "word": "lecture",
+    "meaning": "lekcija",
+    "example": "The lecture was too long. – Lekcija bija par garu."
+   },
+   {
+    "word": "factory",
+    "meaning": "rūpnīca",
+    "example": "Her father works in a shoe factory. – Viņas tēvs strādā apavu rūpnīcā."
+   }
+  ],
+  "tip": [
+   "Ja ir tools, koks vai remonts, tā ir darbnīca; ja attend, on vai temats — praktisks seminārs.",
+   "Lecture klausās, workshop dalībnieki paši dara."
+  ],
+  "important": [
+   "Lai gan vārdā ir shop, tas nav veikals.",
+   "Gleznotāja darbnīca parasti ir studio, nevis workshop."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "workshop"
+     ],
+     "purple": [
+      "darbnīca",
+      "praktisku semināru"
+     ]
+    },
+    {
+     "blue": [
+      "attend",
+      "take part in",
+      "attend a workshop"
+     ],
+     "purple": [
+      "Seminārā"
+     ]
+    },
+    {
+     "blue": [
+      "on",
+      "a workshop on stress",
+      "a dance workshop"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "workshop"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "darbnīcā"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "workshop"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "praktiskajā seminārā"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "workshop"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Darbnīca"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "workshop"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Praktiskais seminārs"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "workshops"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "radošās darbnīcas"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "repair shop"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "autoserviss, remontdarbnīca"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "lecture"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lekcija"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "factory"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rūpnīca"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tools",
+      "attend",
+      "on"
+     ],
+     "purple": [
+      "darbnīca",
+      "praktisks seminārs"
+     ]
+    },
+    {
+     "blue": [
+      "Lecture",
+      "workshop"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "shop"
+     ]
+    },
+    {
+     "blue": [
+      "studio",
+      "workshop"
+     ],
+     "purple": [
+      "darbnīca"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1599",
+  "level": "A2",
+  "en": "fairly",
+  "type": "POLY",
+  "translation": "Diezgan • Godīgi",
+  "forms": [
+   "fairly"
+  ],
+  "explanation": [
+   "Galvenā doma: fairly pirms īpašības vārda nozīmē diezgan, aiz darbības vārda — godīgi, taisnīgi.",
+   "Diezgan ir vidēja pakāpe: vairāk nekā „mazliet”, bet mazāk nekā „ļoti”.",
+   "Godīgi nāk no īpašības vārda fair (godīgs, taisnīgs): a fair price."
+  ],
+  "examples": [
+   {
+    "en": "The room is fairly big.",
+    "lv": "Istaba ir diezgan liela."
+   },
+   {
+    "en": "The teacher treats everyone fairly.",
+    "lv": "Skolotājs pret visiem izturas godīgi."
+   },
+   {
+    "en": "I know him fairly well.",
+    "lv": "Es viņu pazīstu diezgan labi."
+   },
+   {
+    "en": "They shared the money fairly.",
+    "lv": "Viņi naudu sadalīja taisnīgi."
+   },
+   {
+    "en": "The bus comes fairly often.",
+    "lv": "Autobuss nāk diezgan bieži."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "pretty",
+    "meaning": "diezgan (sarunvalodā)",
+    "example": "The movie was pretty good. – Filma bija diezgan laba."
+   },
+   {
+    "word": "very",
+    "meaning": "ļoti",
+    "example": "This street is very narrow. – Šī iela ir ļoti šaura."
+   },
+   {
+    "word": "honestly",
+    "meaning": "godīgi (nemelojot)",
+    "example": "Tell me honestly what you think. – Pasaki godīgi, ko tu domā."
+   }
+  ],
+  "tip": [
+   "Skaties uz vietu: fairly + big — diezgan, treat + cilvēks + fairly — godīgi.",
+   "Kāpums: a bit – fairly – very."
+  ],
+  "important": [
+   "„Godīgi sakot” ir honestly vai to be honest, nevis fairly.",
+   "Fairly neliek pirms pārākās pakāpes: saki a bit bigger, nevis „fairly bigger”."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fairly"
+     ],
+     "purple": [
+      "diezgan",
+      "godīgi"
+     ]
+    },
+    {
+     "purple": [
+      "Diezgan"
+     ]
+    },
+    {
+     "blue": [
+      "fair",
+      "a fair price"
+     ],
+     "purple": [
+      "Godīgi",
+      "godīgs, taisnīgs"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "fairly"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "diezgan"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "fairly"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "godīgi"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "fairly"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "diezgan"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "fairly"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "taisnīgi"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "fairly"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "diezgan"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "pretty"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "diezgan (sarunvalodā)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "very"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ļoti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "honestly"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "godīgi (nemelojot)"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "fairly",
+      "big",
+      "treat"
+     ],
+     "purple": [
+      "diezgan",
+      "godīgi"
+     ]
+    },
+    {
+     "blue": [
+      "a bit",
+      "fairly",
+      "very"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "honestly",
+      "to be honest",
+      "fairly"
+     ]
+    },
+    {
+     "blue": [
+      "Fairly",
+      "a bit bigger"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1605",
+  "level": "A2",
+  "en": "cover up",
+  "type": "POLY",
+  "translation": "Apsegt • Noklusēt",
+  "forms": [
+   "cover up",
+   "covered up"
+  ],
+  "explanation": [
+   "Galvenā doma: cover up ir pārklāt tā, lai neredz: apsegt ķermeni vai lietu, vai noklusēt kļūdu un noziegumu.",
+   "Bez papildinātāja tas ir apģērbties, aizsegties: Cover up, it's sunny!",
+   "Noklusēt parasti ir slikta rīcība: cover up a mistake — noklusēt kļūdu."
+  ],
+  "examples": [
+   {
+    "en": "Cover up the plants tonight, it will be cold.",
+    "lv": "Šovakar apsedz augus, būs auksts."
+   },
+   {
+    "en": "The company tried to cover up the accident.",
+    "lv": "Uzņēmums mēģināja noklusēt negadījumu."
+   },
+   {
+    "en": "Cover up in the sun or you'll burn.",
+    "lv": "Saulē apsedzies, citādi apdegsi."
+   },
+   {
+    "en": "He lied to cover up his mistake.",
+    "lv": "Viņš meloja, lai noklusētu savu kļūdu."
+   },
+   {
+    "en": "She covered up the hole with a picture.",
+    "lv": "Viņa aizsedza caurumu ar gleznu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cover",
+    "meaning": "pārklāt, apsegt",
+    "example": "Snow covered the fields. – Sniegs pārklāja laukus."
+   },
+   {
+    "word": "hide",
+    "meaning": "paslēpt",
+    "example": "He can't hide his joy. – Viņš nespēj slēpt savu prieku."
+   },
+   {
+    "word": "admit",
+    "meaning": "atzīt",
+    "example": "She admitted her mistake. – Viņa atzina savu kļūdu."
+   }
+  ],
+  "tip": [
+   "Ja papildinātājs ir mistake, crime vai truth, tas ir noklusēt; ja augs, ķermenis vai caurums — apsegt.",
+   "Lietvārds cover-up ar defisi ir patiesības slēpšana."
+  ],
+  "important": [
+   "Vietniekvārds stāv vidū: cover it up, nevis „cover up it”.",
+   "Vienkārši „pārklāt” ir cover; up piebilst, ka pārklāj pilnīgi vai slēpjot."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cover up"
+     ],
+     "purple": [
+      "apsegt",
+      "noklusēt"
+     ]
+    },
+    {
+     "blue": [
+      "Cover up, it's sunny!"
+     ],
+     "purple": [
+      "apģērbties, aizsegties"
+     ]
+    },
+    {
+     "blue": [
+      "cover up a mistake"
+     ],
+     "purple": [
+      "Noklusēt",
+      "noklusēt"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "Cover up"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apsedz"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "cover up"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "noklusēt"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "Cover up"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apsedzies"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "cover up"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "noklusētu"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "covered up"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aizsedza"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "cover"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pārklāt, apsegt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hide"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "paslēpt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "admit"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atzīt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mistake",
+      "crime",
+      "truth"
+     ],
+     "purple": [
+      "noklusēt",
+      "apsegt"
+     ]
+    },
+    {
+     "blue": [
+      "cover-up"
+     ],
+     "purple": [
+      "patiesības slēpšana"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "cover it up"
+     ]
+    },
+    {
+     "blue": [
+      "cover",
+      "up"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1613",
+  "level": "A2",
+  "en": "tongue",
+  "type": "POLY",
+  "translation": "Mēle • Valoda",
+  "forms": [
+   "tongue",
+   "tongues"
+  ],
+  "explanation": [
+   "Galvenā doma: tongue ir mēle mutē. Tā kā ar mēli runā, vārds var nozīmēt arī valodu.",
+   "Valodas nozīmē to gandrīz vienmēr lieto kopā ar mother vai native: mother tongue — dzimtā valoda.",
+   "Mēle ir arī kurpei un liesmai."
+  ],
+  "examples": [
+   {
+    "en": "The doctor looked at my tongue.",
+    "lv": "Ārsts apskatīja manu mēli."
+   },
+   {
+    "en": "Latvian is my mother tongue.",
+    "lv": "Latviešu valoda ir mana dzimtā valoda."
+   },
+   {
+    "en": "I burned my tongue on the soup.",
+    "lv": "Es ar zupu apdedzināju mēli."
+   },
+   {
+    "en": "They spoke in a foreign tongue.",
+    "lv": "Viņi runāja svešā valodā."
+   },
+   {
+    "en": "The dogs' tongues were hanging out in the heat.",
+    "lv": "Suņiem karstumā bija izkārtas mēles."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "language",
+    "meaning": "valoda",
+    "example": "How many languages do you speak? – Cik valodās tu runā?"
+   },
+   {
+    "word": "mouth",
+    "meaning": "mute",
+    "example": "Open your mouth, please. – Lūdzu, atver muti."
+   },
+   {
+    "word": "tooth",
+    "meaning": "zobs",
+    "example": "I have a loose tooth. – Man kustas zobs."
+   }
+  ],
+  "tip": [
+   "Ja pirms tā ir mother, native vai foreign, tā ir valoda; citādi — mēle.",
+   "Izteiciens It's on the tip of my tongue ir tāds pats kā latviski: man tas ir uz mēles gala."
+  ],
+  "important": [
+   "Parastais vārds valodai ir language: I speak two languages, nevis „two tongues”.",
+   "Izrunā „tang”: beigu burtus ue nelasa."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tongue"
+     ],
+     "purple": [
+      "mēle",
+      "valodu"
+     ]
+    },
+    {
+     "blue": [
+      "mother",
+      "native",
+      "mother tongue"
+     ],
+     "purple": [
+      "Valodas",
+      "valoda"
+     ]
+    },
+    {
+     "purple": [
+      "Mēle"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "tongue"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mēli"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "tongue"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "valoda"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "tongue"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mēli"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "tongue"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "valodā"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "tongues"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mēles"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "language"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "valoda"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mouth"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mute"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tooth"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zobs"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mother",
+      "native",
+      "foreign"
+     ],
+     "purple": [
+      "valoda",
+      "mēle"
+     ]
+    },
+    {
+     "blue": [
+      "It's on the tip of my tongue"
+     ],
+     "purple": [
+      "mēles"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "language",
+      "I speak two languages"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a2:1638",
+  "level": "A2",
+  "en": "hunch",
+  "type": "POLY",
+  "translation": "Nojauta • Uzmest kūkumu",
+  "forms": [
+   "hunch",
+   "hunched"
+  ],
+  "explanation": [
+   "Galvenā doma: hunch kā lietvārds ir nojauta — sajūta bez pierādījumiem. Kā darbības vārds tas ir uzmest kūkumu, sakumpt.",
+   "Nojautu izsaka ar have a hunch: I have a hunch that… — man ir nojauta, ka…",
+   "Par stāju bieži saka hunched over: sakumpis pār kaut ko."
+  ],
+  "examples": [
+   {
+    "en": "I had a hunch that you would call.",
+    "lv": "Man bija nojauta, ka tu piezvanīsi."
+   },
+   {
+    "en": "Don't hunch your back at the computer.",
+    "lv": "Neuzmet kūkumu pie datora."
+   },
+   {
+    "en": "My hunch was right.",
+    "lv": "Mana nojauta bija pareiza."
+   },
+   {
+    "en": "He sat hunched over his books.",
+    "lv": "Viņš sēdēja sakumpis pār grāmatām."
+   },
+   {
+    "en": "The detective followed a hunch and found the ring.",
+    "lv": "Detektīvs sekoja nojautai un atrada gredzenu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "guess",
+    "meaning": "minējums; minēt",
+    "example": "Take a guess! – Uzmini!"
+   },
+   {
+    "word": "feeling",
+    "meaning": "sajūta",
+    "example": "I have a bad feeling about this. – Man par to ir slikta sajūta."
+   },
+   {
+    "word": "bend",
+    "meaning": "noliekt, saliekt",
+    "example": "Bend your knees. – Saliec ceļus."
+   }
+  ],
+  "tip": [
+   "Ja pirms tā ir a vai my, tā ir nojauta; ja aiz tā ir back, shoulders vai over — kūkums un stāja.",
+   "Hunch balstās sajūtā, guess var būt pilnīgi nejaušs minējums."
+  ],
+  "important": [
+   "Hunch ir sarunvalodas vārds. Oficiālāk nojauta ir intuition vai suspicion.",
+   "Nejauc ar lunch: atšķiras tikai pirmais burts."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hunch"
+     ],
+     "purple": [
+      "nojauta",
+      "uzmest kūkumu"
+     ]
+    },
+    {
+     "blue": [
+      "have a hunch",
+      "I have a hunch that…"
+     ],
+     "purple": [
+      "Nojautu",
+      "nojauta"
+     ]
+    },
+    {
+     "blue": [
+      "hunched over"
+     ],
+     "purple": [
+      "sakumpis"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "hunch"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nojauta"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "hunch"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Neuzmet kūkumu"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "hunch"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nojauta"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "hunched"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sakumpis"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "hunch"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nojautai"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "guess"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "minējums",
+       "minēt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "feeling"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sajūta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "bend"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "noliekt, saliekt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a",
+      "my",
+      "back",
+      "shoulders",
+      "over"
+     ],
+     "purple": [
+      "nojauta",
+      "kūkums"
+     ]
+    },
+    {
+     "blue": [
+      "Hunch",
+      "guess"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Hunch",
+      "intuition",
+      "suspicion"
+     ],
+     "purple": [
+      "nojauta"
+     ]
+    },
+    {
+     "blue": [
+      "lunch"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1664",
+  "level": "A2",
+  "en": "discount",
+  "type": "POLY",
+  "translation": "Atlaide • Neņemt vērā",
+  "forms": [
+   "discount",
+   "discounts",
+   "discounted"
+  ],
+  "explanation": [
+   "Galvenā doma: discount kā lietvārds ir cenas atlaide. Kā darbības vārds oficiālā valodā tas ir neņemt vērā kādu domu vai iespēju.",
+   "Uzsvars palīdz: atlaide ir DIScount, neņemt vērā parasti ir disCOUNT.",
+   "Atlaides lielumu liek priekšā: a 20% discount — 20% atlaide."
+  ],
+  "examples": [
+   {
+    "en": "Is there a discount for students?",
+    "lv": "Vai studentiem ir atlaide?"
+   },
+   {
+    "en": "Don't discount her idea too quickly.",
+    "lv": "Pārāk ātri neatmet viņas ideju."
+   },
+   {
+    "en": "I got a ten percent discount on these shoes.",
+    "lv": "Šīm kurpēm es dabūju desmit procentu atlaidi."
+   },
+   {
+    "en": "The police discounted his story.",
+    "lv": "Policija viņa stāstu neņēma vērā."
+   },
+   {
+    "en": "The store offers big discounts in January.",
+    "lv": "Veikals janvārī piedāvā lielas atlaides."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sale",
+    "meaning": "izpārdošana; pārdošana",
+    "example": "The summer sale starts tomorrow. – Vasaras izpārdošana sākas rīt."
+   },
+   {
+    "word": "ignore",
+    "meaning": "ignorēt",
+    "example": "He ignored my message. – Viņš ignorēja manu ziņu."
+   },
+   {
+    "word": "refund",
+    "meaning": "naudas atmaksa",
+    "example": "I want a refund. – Es gribu atpakaļ naudu."
+   }
+  ],
+  "tip": [
+   "Ja blakus ir cena vai procenti, tā ir atlaide; ja idea, possibility vai story — neņemt vērā.",
+   "Discounted price ir pazemināta cena."
+  ],
+  "important": [
+   "Preci pievieno ar on: a discount on shoes — atlaide kurpēm.",
+   "Nejauc: sale ir laiks, kad daudz kas ir lētāks; discount ir pats samazinājums."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "discount"
+     ],
+     "purple": [
+      "atlaide",
+      "neņemt vērā"
+     ]
+    },
+    {
+     "purple": [
+      "atlaide",
+      "neņemt vērā"
+     ]
+    },
+    {
+     "blue": [
+      "a 20% discount"
+     ],
+     "purple": [
+      "Atlaides",
+      "atlaide"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "discount"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atlaide"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "discount"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neatmet"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "discount"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atlaidi"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "discounted"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neņēma vērā"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "discounts"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atlaides"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sale"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "izpārdošana",
+       "pārdošana"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ignore"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ignorēt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "refund"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "naudas atmaksa"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "idea",
+      "possibility",
+      "story"
+     ],
+     "purple": [
+      "atlaide",
+      "neņemt vērā"
+     ]
+    },
+    {
+     "blue": [
+      "Discounted price"
+     ],
+     "purple": [
+      "pazemināta"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "on",
+      "a discount on shoes"
+     ],
+     "purple": [
+      "atlaide"
+     ]
+    },
+    {
+     "blue": [
+      "sale",
+      "discount"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1673",
+  "level": "A2",
+  "en": "fork",
+  "type": "POLY",
+  "translation": "Dakšiņa • Ceļa sazarojums",
+  "forms": [
+   "fork",
+   "forks"
+  ],
+  "explanation": [
+   "Galvenā doma: fork ir dakšiņa. Vieta, kur viens ceļš sadalās divos, izskatās līdzīgi — tas ir ceļa sazarojums.",
+   "Dārzā fork vai garden fork ir dakša zemes rakšanai.",
+   "Sazarojumu precizē ar in the road vai in the path: a fork in the road."
+  ],
+  "examples": [
+   {
+    "en": "You need a knife and fork for the steak.",
+    "lv": "Steikam vajag nazi un dakšiņu."
+   },
+   {
+    "en": "Turn left at the fork in the road.",
+    "lv": "Ceļa sazarojumā pagriezies pa kreisi."
+   },
+   {
+    "en": "There are no clean forks in the drawer.",
+    "lv": "Atvilktnē nav tīru dakšiņu."
+   },
+   {
+    "en": "We came to a fork and stopped.",
+    "lv": "Mēs nonācām pie ceļa sazarojuma un apstājāmies."
+   },
+   {
+    "en": "He dug the garden with a fork.",
+    "lv": "Viņš uzraka dārzu ar dakšu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "spoon",
+    "meaning": "karote",
+    "example": "Stir it with a spoon. – Apmaisi to ar karoti."
+   },
+   {
+    "word": "knife",
+    "meaning": "nazis",
+    "example": "This knife isn't sharp. – Šis nazis nav ass."
+   },
+   {
+    "word": "intersection",
+    "meaning": "krustojums",
+    "example": "Go straight at the intersection. – Krustojumā brauc taisni."
+   }
+  ],
+  "tip": [
+   "Pie galda tā ir dakšiņa, ar vārdiem road, path vai left — ceļa sazarojums.",
+   "Saki a knife and fork: nazis angliski ir pirmais, un otrreiz a nevajag."
+  ],
+  "important": [
+   "Fork ir divi ceļi no viena, intersection — vieta, kur ceļi krustojas.",
+   "„Ēst ar dakšiņu” ir eat with a fork: ar artikulu a."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fork"
+     ],
+     "purple": [
+      "dakšiņa",
+      "ceļa sazarojums"
+     ]
+    },
+    {
+     "blue": [
+      "fork",
+      "garden fork"
+     ],
+     "purple": [
+      "dakša"
+     ]
+    },
+    {
+     "blue": [
+      "in the road",
+      "in the path",
+      "a fork in the road"
+     ],
+     "purple": [
+      "Sazarojumu"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "fork"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dakšiņu"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "fork"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ceļa sazarojumā"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "forks"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dakšiņu"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "fork"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ceļa sazarojuma"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "fork"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dakšu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "spoon"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "karote"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "knife"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nazis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "intersection"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "krustojums"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "road",
+      "path",
+      "left"
+     ],
+     "purple": [
+      "dakšiņa",
+      "ceļa sazarojums"
+     ]
+    },
+    {
+     "blue": [
+      "a knife and fork",
+      "a"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Fork",
+      "intersection"
+     ]
+    },
+    {
+     "blue": [
+      "eat with a fork",
+      "a"
+     ],
+     "purple": [
+      "dakšiņu"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1680",
+  "level": "A2",
+  "en": "strange",
+  "type": "POLY",
+  "translation": "Dīvains • Svešs",
+  "forms": [
+   "strange"
+  ],
+  "explanation": [
+   "Galvenā doma: strange ir dīvains, neparasts. Par vietu vai cilvēku tas var nozīmēt arī svešs, nepazīstams.",
+   "Svešs kādam ir strange to: The city was strange to me. — Pilsēta man bija sveša.",
+   "Vārdam stranger ir divas nozīmes: pārākā pakāpe dīvaināks un lietvārds svešinieks: He is a stranger."
+  ],
+  "examples": [
+   {
+    "en": "I had a strange dream last night.",
+    "lv": "Šonakt es redzēju dīvainu sapni."
+   },
+   {
+    "en": "She couldn't sleep in a strange bed.",
+    "lv": "Viņa nevarēja gulēt svešā gultā."
+   },
+   {
+    "en": "It's strange that he didn't call.",
+    "lv": "Dīvaini, ka viņš nepiezvanīja."
+   },
+   {
+    "en": "Don't get into a strange car.",
+    "lv": "Nekāp svešā mašīnā."
+   },
+   {
+    "en": "This milk has a strange smell.",
+    "lv": "Šim pienam ir dīvaina smaka."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "weird",
+    "meaning": "savāds, jocīgs (sarunvalodā)",
+    "example": "That was a weird question. – Tas bija jocīgs jautājums."
+   },
+   {
+    "word": "foreign",
+    "meaning": "ārzemju, svešs",
+    "example": "He speaks two foreign languages. – Viņš runā divās svešvalodās."
+   },
+   {
+    "word": "familiar",
+    "meaning": "pazīstams",
+    "example": "Your face looks familiar. – Tava seja šķiet pazīstama."
+   }
+  ],
+  "tip": [
+   "Ja domā „nepazīstams” (a strange house, a strange town), tulko svešs; ja „neparasts” — dīvains.",
+   "Pretstati: dīvains — normal, svešs — familiar."
+  ],
+  "important": [
+   "Svešvaloda ir a foreign language, nevis „a strange language”.",
+   "A strange man var būt gan dīvains, gan svešs vīrietis. Skaidrāk ir a man I don't know."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "strange"
+     ],
+     "purple": [
+      "dīvains",
+      "svešs"
+     ]
+    },
+    {
+     "blue": [
+      "strange to",
+      "The city was strange to me."
+     ],
+     "purple": [
+      "Svešs",
+      "sveša"
+     ]
+    },
+    {
+     "blue": [
+      "stranger",
+      "He is a stranger."
+     ],
+     "purple": [
+      "dīvaināks",
+      "svešinieks"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "strange"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dīvainu"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "strange"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "svešā"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "strange"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Dīvaini"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "strange"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "svešā"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "strange"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dīvaina"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "weird"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "savāds, jocīgs (sarunvalodā)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "foreign"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ārzemju, svešs"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "familiar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pazīstams"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a strange house",
+      "a strange town"
+     ],
+     "purple": [
+      "svešs",
+      "dīvains"
+     ]
+    },
+    {
+     "blue": [
+      "normal",
+      "familiar"
+     ],
+     "purple": [
+      "dīvains",
+      "svešs"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "a foreign language"
+     ]
+    },
+    {
+     "blue": [
+      "A strange man",
+      "a man I don't know"
+     ],
+     "purple": [
+      "dīvains",
+      "svešs"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1683",
+  "level": "A2",
+  "en": "nurse",
+  "type": "POLY",
+  "translation": "Medmāsa • Zīdīt (bērnu)",
+  "forms": [
+   "nurse",
+   "nurses",
+   "nursed"
+  ],
+  "explanation": [
+   "Galvenā doma: nurse ir medmāsa vai medbrālis. Darbības vārds nozīmē kopt slimnieku vai zīdīt mazuli.",
+   "Angļu vārds der gan sievietei, gan vīrietim. Ja vajag precizēt, saka a male nurse — medbrālis.",
+   "Zīdīt pazīsi pēc vārdiem baby vai mother: a nursing mother — māte, kas zīda bērnu."
+  ],
+  "examples": [
+   {
+    "en": "The nurse took my temperature.",
+    "lv": "Medmāsa izmērīja man temperatūru."
+   },
+   {
+    "en": "She is nursing the baby in the next room.",
+    "lv": "Viņa zīda mazuli blakus istabā."
+   },
+   {
+    "en": "My brother is a nurse.",
+    "lv": "Mans brālis ir medbrālis."
+   },
+   {
+    "en": "The nurses work at night too.",
+    "lv": "Medmāsas strādā arī naktī."
+   },
+   {
+    "en": "He nursed his sick father for a year.",
+    "lv": "Viņš gadu kopa savu slimo tēvu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "doctor",
+    "meaning": "ārsts",
+    "example": "The doctor will see you now. – Ārsts jūs tagad pieņems."
+   },
+   {
+    "word": "breastfeed",
+    "meaning": "zīdīt",
+    "example": "She breastfed all her children. – Viņa zīdīja visus savus bērnus."
+   },
+   {
+    "word": "look after",
+    "meaning": "rūpēties, pieskatīt",
+    "example": "Can you look after my cat? – Vai vari pieskatīt manu kaķi?"
+   }
+  ],
+  "tip": [
+   "Ja aiz nurse ir the baby, parasti tas ir zīdīt; ja a sick person — kopt.",
+   "Nursery ir bērnistaba, bet slimnieku kopšana ir nursing."
+  ],
+  "important": [
+   "Ikdienā „zīdīt” skaidrāk pasaka breastfeed.",
+   "Uzrunā slimnīcā var teikt vienkārši Nurse!, bet ārstu — Doctor!"
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "nurse"
+     ],
+     "purple": [
+      "medmāsa",
+      "medbrālis",
+      "kopt",
+      "zīdīt"
+     ]
+    },
+    {
+     "blue": [
+      "a male nurse"
+     ],
+     "purple": [
+      "medbrālis"
+     ]
+    },
+    {
+     "blue": [
+      "baby",
+      "mother",
+      "a nursing mother"
+     ],
+     "purple": [
+      "Zīdīt",
+      "zīda"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "nurse"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Medmāsa"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "nursing"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zīda"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "nurse"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "medbrālis"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "nurses"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Medmāsas"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "nursed"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kopa"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "doctor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ārsts"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "breastfeed"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zīdīt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "look after"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rūpēties, pieskatīt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "nurse",
+      "the baby",
+      "a sick person"
+     ],
+     "purple": [
+      "zīdīt",
+      "kopt"
+     ]
+    },
+    {
+     "blue": [
+      "Nursery",
+      "nursing"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "breastfeed"
+     ],
+     "purple": [
+      "zīdīt"
+     ]
+    },
+    {
+     "blue": [
+      "Nurse!",
+      "Doctor!"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1687",
+  "level": "A2",
+  "en": "link",
+  "type": "POLY",
+  "translation": "Saite (internetā) • Ķēdes posms",
+  "forms": [
+   "link",
+   "links"
+  ],
+  "explanation": [
+   "Galvenā doma: link ir tas, kas savieno: saite tīmekļa lapā, ķēdes posms vai saistība starp divām lietām.",
+   "Saistību izsaka ar between: a link between smoking and cancer — saistība starp smēķēšanu un vēzi.",
+   "Kā darbības vārds link nozīmē saistīt, savienot: The bridge links the two towns."
+  ],
+  "examples": [
+   {
+    "en": "Click on this link.",
+    "lv": "Noklikšķini uz šīs saites."
+   },
+   {
+    "en": "One link in the chain is broken.",
+    "lv": "Viens ķēdes posms ir pārtrūcis."
+   },
+   {
+    "en": "I sent you a link to the video.",
+    "lv": "Es tev nosūtīju saiti uz video."
+   },
+   {
+    "en": "The jeweler removed two links from my watch bracelet.",
+    "lv": "Juvelieris izņēma no mana pulksteņa metāla aproces divus posmus."
+   },
+   {
+    "en": "A tunnel links the island to the mainland.",
+    "lv": "Tunelis savieno salu ar cietzemi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "chain",
+    "meaning": "ķēde",
+    "example": "The dog is on a chain. – Suns ir pie ķēdes."
+   },
+   {
+    "word": "connection",
+    "meaning": "savienojums; saistība",
+    "example": "The internet connection is slow. – Interneta savienojums ir lēns."
+   },
+   {
+    "word": "website",
+    "meaning": "tīmekļa vietne",
+    "example": "Our website is new. – Mūsu tīmekļa vietne ir jauna."
+   }
+  ],
+  "tip": [
+   "Ja blakus ir click vai send, tā ir saite; ja chain — ķēdes posms.",
+   "The weakest link ir vājākais posms — arī par cilvēku komandā."
+  ],
+  "important": [
+   "Saiti atver ar click on: click on the link. Var teikt arī click the link.",
+   "To, kurp saite ved, pievieno ar to: a link to the page — saite uz lapu."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "link"
+     ],
+     "purple": [
+      "saite",
+      "ķēdes posms",
+      "saistība"
+     ]
+    },
+    {
+     "blue": [
+      "between",
+      "a link between smoking and cancer"
+     ],
+     "purple": [
+      "Saistību",
+      "saistība"
+     ]
+    },
+    {
+     "blue": [
+      "link",
+      "The bridge links the two towns."
+     ],
+     "purple": [
+      "saistīt",
+      "savienot"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "link"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "saites"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "link"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ķēdes posms"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "link"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "saiti"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "links"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "posmus"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "links"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "savieno"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "chain"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ķēde"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "connection"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "savienojums",
+       "saistība"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "website"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tīmekļa vietne"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "click",
+      "send",
+      "chain"
+     ],
+     "purple": [
+      "saite",
+      "ķēdes posms"
+     ]
+    },
+    {
+     "blue": [
+      "The weakest link"
+     ],
+     "purple": [
+      "posms"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "click on",
+      "click on the link",
+      "click the link"
+     ],
+     "purple": [
+      "Saiti"
+     ]
+    },
+    {
+     "blue": [
+      "to",
+      "a link to the page"
+     ],
+     "purple": [
+      "saite"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1705",
+  "level": "A2",
+  "en": "project",
+  "type": "POLY",
+  "translation": "Projekts • Prognozēt • Projicēt",
+  "forms": [
+   "project",
+   "projects",
+   "projected"
+  ],
+  "explanation": [
+   "Galvenā doma: project kā lietvārds ir projekts, plānots darbs. Kā darbības vārds tas ir „mest uz priekšu”: prognozēt nākotni vai projicēt attēlu uz ekrāna.",
+   "Uzsvars mainās: lietvārds ir PROject, darbības vārds — proJECT.",
+   "Prognozēt bieži ir ciešamajā kārtā: is projected to grow — prognozē, ka pieaugs."
+  ],
+  "examples": [
+   {
+    "en": "Our school project is about rivers.",
+    "lv": "Mūsu skolas projekts ir par upēm."
+   },
+   {
+    "en": "Sales are projected to rise next year.",
+    "lv": "Prognozē, ka nākamgad pārdošanas apjoms pieaugs."
+   },
+   {
+    "en": "They projected the movie onto a white wall.",
+    "lv": "Viņi projicēja filmu uz baltas sienas."
+   },
+   {
+    "en": "She is working on two projects.",
+    "lv": "Viņa strādā pie diviem projektiem."
+   },
+   {
+    "en": "The project must be ready by June.",
+    "lv": "Projektam jābūt gatavam līdz jūnijam."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "plan",
+    "meaning": "plāns",
+    "example": "What is your plan for today? – Kāds ir tavs plāns šodienai?"
+   },
+   {
+    "word": "predict",
+    "meaning": "paredzēt",
+    "example": "Nobody can predict the future. – Neviens nevar paredzēt nākotni."
+   },
+   {
+    "word": "screen",
+    "meaning": "ekrāns",
+    "example": "The screen is too dark. – Ekrāns ir par tumšu."
+   }
+  ],
+  "tip": [
+   "Ja blakus ir skaitļi un nākotne, tas ir prognozēt; ja onto un siena vai ekrāns — projicēt.",
+   "Ierīce, kas projicē attēlu, ir projector — projektors."
+  ],
+  "important": [
+   "Strādāt pie projekta ir work on a project, nevis „work at a project”.",
+   "Likuma vai līguma projekts (uzmetums) nav project, bet draft."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "project"
+     ],
+     "purple": [
+      "projekts",
+      "prognozēt",
+      "projicēt"
+     ]
+    },
+    {},
+    {
+     "blue": [
+      "is projected to grow"
+     ],
+     "purple": [
+      "Prognozēt",
+      "prognozē"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "project"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "projekts"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "projected"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Prognozē"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "projected"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "projicēja"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "projects"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "projektiem"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "project"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Projektam"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "plan"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "plāns"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "predict"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "paredzēt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "screen"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ekrāns"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "onto"
+     ],
+     "purple": [
+      "prognozēt",
+      "projicēt"
+     ]
+    },
+    {
+     "blue": [
+      "projector"
+     ],
+     "purple": [
+      "projicē"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "work on a project"
+     ],
+     "purple": [
+      "projekta"
+     ]
+    },
+    {
+     "blue": [
+      "project",
+      "draft"
+     ],
+     "purple": [
+      "projekts"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1706",
+  "level": "A2",
+  "en": "quiz",
+  "type": "POLY",
+  "translation": "Īss kontroldarbs • Viktorīna",
+  "forms": [
+   "quiz",
+   "quizzes"
+  ],
+  "explanation": [
+   "Galvenā doma: quiz ir jautājumi, uz kuriem jāatbild: skolā — īss kontroldarbs, izklaidei — viktorīna.",
+   "Daudzskaitlī z dubultojas: quizzes.",
+   "Televīzijas viktorīna ir quiz show vai game show. Negaidīts kontroldarbs skolā ir a pop quiz."
+  ],
+  "examples": [
+   {
+    "en": "We won the quiz on the radio.",
+    "lv": "Mēs uzvarējām radio viktorīnā."
+   },
+   {
+    "en": "We have a math quiz tomorrow.",
+    "lv": "Rīt mums ir īss matemātikas kontroldarbs."
+   },
+   {
+    "en": "Take this quiz and find out how much you know.",
+    "lv": "Izpildi šo viktorīnu un uzzini, cik daudz tu zini."
+   },
+   {
+    "en": "My little sister loves animal quizzes.",
+    "lv": "Manai mazajai māsai ļoti patīk viktorīnas par dzīvniekiem."
+   },
+   {
+    "en": "The teacher gave us a surprise quiz.",
+    "lv": "Skolotāja mums iedeva negaidītu kontroldarbu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "test",
+    "meaning": "kontroldarbs, pārbaudījums",
+    "example": "I passed the test. – Es nokārtoju pārbaudījumu."
+   },
+   {
+    "word": "exam",
+    "meaning": "eksāmens",
+    "example": "The exam is in June. – Eksāmens ir jūnijā."
+   },
+   {
+    "word": "puzzle",
+    "meaning": "mīkla, puzle",
+    "example": "This puzzle has 500 pieces. – Šai puzlei ir 500 gabaliņu."
+   }
+  ],
+  "tip": [
+   "Ja quiz ir televīzijā, radio vai žurnālā, tā ir viktorīna; ja skolā — īss kontroldarbs.",
+   "Pēc garuma: quiz – test – exam, no īsākā līdz garākajam."
+  ],
+  "important": [
+   "Britu skolā kontroldarbs parasti ir test, nevis quiz.",
+   "Matemātika amerikāņiem ir math, britiem — maths."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "quiz"
+     ],
+     "purple": [
+      "īss kontroldarbs",
+      "viktorīna"
+     ]
+    },
+    {
+     "blue": [
+      "quizzes"
+     ]
+    },
+    {
+     "blue": [
+      "quiz show",
+      "game show",
+      "a pop quiz"
+     ],
+     "purple": [
+      "viktorīna",
+      "kontroldarbs"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "quiz"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "viktorīnā"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "quiz"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "īss",
+       "kontroldarbs"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "quiz"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "viktorīnu"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "quizzes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "viktorīnas"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "quiz"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kontroldarbu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "test"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kontroldarbs, pārbaudījums"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "exam"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "eksāmens"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "puzzle"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mīkla, puzle"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "quiz"
+     ],
+     "purple": [
+      "viktorīna",
+      "īss kontroldarbs"
+     ]
+    },
+    {
+     "blue": [
+      "quiz",
+      "test",
+      "exam"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "test",
+      "quiz"
+     ],
+     "purple": [
+      "kontroldarbs"
+     ]
+    },
+    {
+     "blue": [
+      "math",
+      "maths"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1713",
+  "level": "A2",
+  "en": "tour",
+  "type": "POLY",
+  "translation": "Ekskursija • Turneja",
+  "forms": [
+   "tour",
+   "toured"
+  ],
+  "explanation": [
+   "Galvenā doma: tour ir brauciens vai gājiens pa vairākām vietām: tūristiem — ekskursija, mūziķiem — turneja.",
+   "Ekskursija gida pavadībā ir a guided tour, un vietu pievieno ar of: a tour of the castle.",
+   "Būt turnejā ir be on tour, bez artikula."
+  ],
+  "examples": [
+   {
+    "en": "We took a tour of the old town.",
+    "lv": "Mēs devāmies ekskursijā pa vecpilsētu."
+   },
+   {
+    "en": "The band is on tour in Japan.",
+    "lv": "Grupa ir turnejā Japānā."
+   },
+   {
+    "en": "The tour of the museum is in English.",
+    "lv": "Ekskursija pa muzeju ir angļu valodā."
+   },
+   {
+    "en": "Their first world tour begins in March.",
+    "lv": "Viņu pirmā pasaules turneja sākas martā."
+   },
+   {
+    "en": "They toured Italy by car.",
+    "lv": "Viņi apceļoja Itāliju ar mašīnu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "trip",
+    "meaning": "brauciens, ceļojums",
+    "example": "We went on a trip to the lake. – Mēs devāmies braucienā uz ezeru."
+   },
+   {
+    "word": "journey",
+    "meaning": "ceļš, brauciens",
+    "example": "The journey took five hours. – Brauciens ilga piecas stundas."
+   },
+   {
+    "word": "guide",
+    "meaning": "gids; ceļvedis",
+    "example": "Our guide was very funny. – Mūsu gids bija ļoti jautrs."
+   }
+  ],
+  "tip": [
+   "Ja blakus ir guided, museum vai city, tā ir ekskursija; ja band, concert vai world — turneja.",
+   "Tour parasti ved uz vairākām vietām pēc kārtas, trip var būt uz vienu vietu."
+  ],
+  "important": [
+   "Skolas ekskursija ir a field trip, nevis a school tour.",
+   "Saki a tour of London, nevis „a tour in London”, ja apskata pašu pilsētu."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tour"
+     ],
+     "purple": [
+      "ekskursija",
+      "turneja"
+     ]
+    },
+    {
+     "blue": [
+      "a guided tour",
+      "of",
+      "a tour of the castle"
+     ],
+     "purple": [
+      "Ekskursija"
+     ]
+    },
+    {
+     "blue": [
+      "be on tour"
+     ],
+     "purple": [
+      "turnejā"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "tour"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ekskursijā"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "tour"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "turnejā"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "tour"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ekskursija"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "tour"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "turneja"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "toured"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apceļoja"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "trip"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "brauciens, ceļojums"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "journey"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ceļš, brauciens"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "guide"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gids",
+       "ceļvedis"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "guided",
+      "museum",
+      "city",
+      "band",
+      "concert",
+      "world"
+     ],
+     "purple": [
+      "ekskursija",
+      "turneja"
+     ]
+    },
+    {
+     "blue": [
+      "Tour",
+      "trip"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "a field trip",
+      "a school tour"
+     ],
+     "purple": [
+      "ekskursija"
+     ]
+    },
+    {
+     "blue": [
+      "a tour of London"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1756",
+  "level": "A2",
+  "en": "magazine",
+  "type": "POLY",
+  "translation": "Žurnāls • Aptvere (ierocim)",
+  "forms": [
+   "magazine",
+   "magazines"
+  ],
+  "explanation": [
+   "Galvenā doma: magazine parasti ir žurnāls, ko lasa. Runājot par ieročiem, tā ir aptvere, kurā ieliek patronas.",
+   "Žurnāla veidu pasaka vārds pirms tā: a sports magazine, a women's magazine.",
+   "Abas nozīmes ir no kopīgas domas „krātuve”: viena krāj rakstus, otra — patronas."
+  ],
+  "examples": [
+   {
+    "en": "I read this magazine every month.",
+    "lv": "Es lasu šo žurnālu katru mēnesi."
+   },
+   {
+    "en": "The soldier put a new magazine in his gun.",
+    "lv": "Karavīrs ielika ierocī jaunu aptveri."
+   },
+   {
+    "en": "There are some old magazines in the waiting room.",
+    "lv": "Uzgaidāmajā telpā ir daži veci žurnāli."
+   },
+   {
+    "en": "The magazine was empty, so he couldn't shoot.",
+    "lv": "Aptvere bija tukša, tāpēc viņš nevarēja šaut."
+   },
+   {
+    "en": "Her photo is on the cover of a magazine.",
+    "lv": "Viņas fotogrāfija ir uz žurnāla vāka."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "newspaper",
+    "meaning": "avīze",
+    "example": "Dad reads the newspaper at breakfast. – Tētis brokastīs lasa avīzi."
+   },
+   {
+    "word": "store",
+    "meaning": "veikals",
+    "example": "The store is closed on Sundays. – Svētdienās veikals ir slēgts."
+   },
+   {
+    "word": "journal",
+    "meaning": "zinātnisks žurnāls; dienasgrāmata",
+    "example": "The article was printed in a medical journal. – Raksts tika publicēts medicīnas žurnālā."
+   }
+  ],
+  "tip": [
+   "Ja blakus ir read, cover vai article, tas ir žurnāls; ja gun vai soldier — aptvere.",
+   "Magazine ir par modi, sportu un izklaidi, journal — par zinātni."
+  ],
+  "important": [
+   "Magazine nav veikals, lai gan skan līdzīgi krievu vārdam. Veikals ir store vai shop.",
+   "Saki in a magazine (rakstā), bet on the cover (uz vāka)."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "magazine"
+     ],
+     "purple": [
+      "žurnāls",
+      "aptvere"
+     ]
+    },
+    {
+     "blue": [
+      "a sports magazine",
+      "a women's magazine"
+     ],
+     "purple": [
+      "Žurnāla"
+     ]
+    },
+    {}
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "magazine"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "žurnālu"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "magazine"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aptveri"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "magazines"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "žurnāli"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "magazine"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Aptvere"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "magazine"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "žurnāla"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "newspaper"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "avīze"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "store"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "veikals"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "journal"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zinātnisks žurnāls",
+       "dienasgrāmata"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "read",
+      "cover",
+      "article",
+      "gun",
+      "soldier"
+     ],
+     "purple": [
+      "žurnāls",
+      "aptvere"
+     ]
+    },
+    {
+     "blue": [
+      "Magazine",
+      "journal"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Magazine",
+      "store",
+      "shop"
+     ]
+    },
+    {
+     "blue": [
+      "in a magazine",
+      "on the cover"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:45",
+  "level": "B1",
+  "en": "drain",
+  "type": "POLY",
+  "translation": "Noteka • Nokāst • Izsūkt (spēkus)",
+  "forms": [
+   "drain",
+   "drained",
+   "draining"
+  ],
+  "explanation": [
+   "Galvenā doma: drain ir šķidruma aiztecēšana. Lietvārds ir noteka, darbības vārds — nokāst ūdeni, bet pārnestā nozīmē — izsūkt spēkus.",
+   "Virtuvē drain lieto par makaroniem, kartupeļiem un dārzeņiem: noliet ūdeni.",
+   "Cilvēks, kuram vairs nav spēka, ir drained — izsmelts, bet nogurdinošs darbs ir draining."
+  ],
+  "examples": [
+   {
+    "en": "Hair is blocking the drain.",
+    "lv": "Mati aizsprosto noteku."
+   },
+   {
+    "en": "Drain the pasta and add the sauce.",
+    "lv": "Nokās makaronus un pievieno mērci."
+   },
+   {
+    "en": "The long meeting drained all my energy.",
+    "lv": "Garā sapulce izsūca visus manus spēkus."
+   },
+   {
+    "en": "Don't pour oil down the drain.",
+    "lv": "Nelej eļļu notekā."
+   },
+   {
+    "en": "I felt completely drained after the exam.",
+    "lv": "Pēc eksāmena es jutos pilnīgi izsmelts."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sink",
+    "meaning": "izlietne",
+    "example": "The cups are in the sink. – Krūzes ir izlietnē."
+   },
+   {
+    "word": "pipe",
+    "meaning": "caurule",
+    "example": "The pipe is leaking. – Caurule tek."
+   },
+   {
+    "word": "pour",
+    "meaning": "liet",
+    "example": "Pour the milk into the glass. – Ielej pienu glāzē."
+   }
+  ],
+  "tip": [
+   "Ja aiz drain ir ēdiens, tas ir nokāst; ja energy vai strength — izsūkt.",
+   "Lietvārdu pazīsi pēc the: the drain is blocked — noteka ir aizsprostota."
+  ],
+  "important": [
+   "Izteiciens down the drain nozīmē „vējā, zudumā”: All that money went down the drain.",
+   "Noteka ir caurums vai caurule, izlietne ir sink — nejauc tos."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "drain"
+     ],
+     "purple": [
+      "noteka",
+      "nokāst",
+      "izsūkt"
+     ]
+    },
+    {
+     "blue": [
+      "drain"
+     ]
+    },
+    {
+     "blue": [
+      "drained",
+      "draining"
+     ],
+     "purple": [
+      "izsmelts"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "drain"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "noteku"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "Drain"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nokās"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "drained"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izsūca"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "drain"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "notekā"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "drained"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izsmelts"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sink"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "izlietne"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pipe"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "caurule"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pour"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "liet"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "drain",
+      "energy",
+      "strength"
+     ],
+     "purple": [
+      "nokāst",
+      "izsūkt"
+     ]
+    },
+    {
+     "blue": [
+      "the",
+      "the drain is blocked"
+     ],
+     "purple": [
+      "noteka"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "down the drain",
+      "All that money went down the drain."
+     ],
+     "purple": [
+      "vējā, zudumā"
+     ]
+    },
+    {
+     "blue": [
+      "sink"
+     ],
+     "purple": [
+      "Noteka"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:68",
+  "level": "B1",
+  "en": "settlement",
+  "type": "POLY",
+  "translation": "Apmetne • Izlīgums • Norēķins",
+  "forms": [
+   "settlement",
+   "settlements"
+  ],
+  "explanation": [
+   "Galvenā doma: settlement nāk no settle (apmesties; nokārtot). Tā ir apmetne, kur cilvēki sāk dzīvot, izlīgums strīdā vai rēķina norēķins.",
+   "Izlīgumu panāk ar reach: reach a settlement — panākt izlīgumu.",
+   "Norēķina nozīme ir oficiāla, banku un uzņēmumu valodā."
+  ],
+  "examples": [
+   {
+    "en": "There was a Viking settlement on this island.",
+    "lv": "Uz šīs salas bija vikingu apmetne."
+   },
+   {
+    "en": "The two companies reached a settlement.",
+    "lv": "Abi uzņēmumi panāca izlīgumu."
+   },
+   {
+    "en": "The settlement of the bill took two weeks.",
+    "lv": "Rēķina norēķins ilga divas nedēļas."
+   },
+   {
+    "en": "The first settlements were near the river.",
+    "lv": "Pirmās apmetnes bija pie upes."
+   },
+   {
+    "en": "She got a large sum in the divorce settlement.",
+    "lv": "Šķiršanās izlīgumā viņa saņēma lielu summu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "village",
+    "meaning": "ciems",
+    "example": "My grandparents live in a village. – Mani vecvecāki dzīvo ciemā."
+   },
+   {
+    "word": "agreement",
+    "meaning": "vienošanās, līgums",
+    "example": "We signed the agreement. – Mēs parakstījām līgumu."
+   },
+   {
+    "word": "payment",
+    "meaning": "maksājums",
+    "example": "The payment has arrived. – Maksājums ir pienācis."
+   }
+  ],
+  "tip": [
+   "Vēsturē un arheoloģijā tā ir apmetne; ar court, divorce vai reach — izlīgums; ar bill vai account — norēķins.",
+   "Darbības vārds ir settle: settle a bill — nokārtot rēķinu."
+  ],
+  "important": [
+   "Ikdienā par rēķinu saki pay the bill; settlement šeit skan ļoti oficiāli.",
+   "Raksta ar diviem t un e aiz tiem: settlement, nevis „settlment”."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "settlement",
+      "settle"
+     ],
+     "purple": [
+      "apmetne",
+      "izlīgums",
+      "norēķins"
+     ]
+    },
+    {
+     "blue": [
+      "reach",
+      "reach a settlement"
+     ],
+     "purple": [
+      "Izlīgumu",
+      "izlīgumu"
+     ]
+    },
+    {
+     "purple": [
+      "Norēķina"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "settlement"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apmetne"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "settlement"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izlīgumu"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "settlement"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "norēķins"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "settlements"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apmetnes"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "settlement"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izlīgumā"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "village"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ciems"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "agreement"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vienošanās, līgums"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "payment"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "maksājums"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "court",
+      "divorce",
+      "reach",
+      "bill",
+      "account"
+     ],
+     "purple": [
+      "apmetne",
+      "izlīgums",
+      "norēķins"
+     ]
+    },
+    {
+     "blue": [
+      "settle",
+      "settle a bill"
+     ],
+     "purple": [
+      "nokārtot"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pay the bill",
+      "settlement"
+     ]
+    },
+    {
+     "blue": [
+      "settlement"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:73",
+  "level": "B1",
+  "en": "conclusion",
+  "type": "POLY",
+  "translation": "Secinājums • Nobeigums",
+  "forms": [
+   "conclusion",
+   "conclusions"
+  ],
+  "explanation": [
+   "Galvenā doma: conclusion ir tas, kas nāk beigās: domāšanas rezultāts — secinājums — vai teksta un notikuma nobeigums.",
+   "Secinājumu izdara ar come to vai draw: come to the conclusion that… — nonākt pie secinājuma, ka…",
+   "In conclusion runas vai raksta beigās nozīmē nobeigumā."
+  ],
+  "examples": [
+   {
+    "en": "I came to the conclusion that he was right.",
+    "lv": "Es nonācu pie secinājuma, ka viņam ir taisnība."
+   },
+   {
+    "en": "The conclusion of your essay is too short.",
+    "lv": "Tavas esejas nobeigums ir par īsu."
+   },
+   {
+    "en": "What conclusions can we draw from this?",
+    "lv": "Kādus secinājumus mēs no tā varam izdarīt?"
+   },
+   {
+    "en": "In conclusion, I would like to thank you all.",
+    "lv": "Nobeigumā es vēlos jums visiem pateikties."
+   },
+   {
+    "en": "We stayed until the conclusion of the show.",
+    "lv": "Mēs palikām līdz izrādes beigām."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "end",
+    "meaning": "beigas",
+    "example": "I cried at the end of the movie. – Filmas beigās es raudāju."
+   },
+   {
+    "word": "decision",
+    "meaning": "lēmums",
+    "example": "Have you made a decision? – Vai tu esi pieņēmis lēmumu?"
+   },
+   {
+    "word": "introduction",
+    "meaning": "ievads",
+    "example": "Read the introduction first. – Vispirms izlasi ievadu."
+   }
+  ],
+  "tip": [
+   "Ja aiz conclusion ir that, tas ir secinājums; ja of un teksts vai pasākums — nobeigums.",
+   "Eseja: introduction sākumā, conclusion beigās."
+  ],
+  "important": [
+   "Saki come to a conclusion vai draw a conclusion, nevis „make a conclusion”.",
+   "Jump to conclusions nozīmē pārsteigties ar secinājumiem."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "conclusion"
+     ],
+     "purple": [
+      "secinājums",
+      "nobeigums"
+     ]
+    },
+    {
+     "blue": [
+      "come to",
+      "draw",
+      "come to the conclusion that…"
+     ],
+     "purple": [
+      "Secinājumu",
+      "secinājuma"
+     ]
+    },
+    {
+     "blue": [
+      "In conclusion"
+     ],
+     "purple": [
+      "nobeigumā"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "en": {
+      "blue": [
+       "conclusion"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "secinājuma"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "conclusion"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nobeigums"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "conclusions"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "secinājumus"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "conclusion"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nobeigumā"
+      ]
+     }
+    },
+    {
+     "en": {
+      "blue": [
+       "conclusion"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "beigām"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "end"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "beigas"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "decision"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lēmums"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "introduction"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ievads"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "conclusion",
+      "that",
+      "of"
+     ],
+     "purple": [
+      "secinājums",
+      "nobeigums"
+     ]
+    },
+    {
+     "blue": [
+      "introduction",
+      "conclusion"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "come to a conclusion",
+      "draw a conclusion"
+     ]
+    },
+    {
+     "blue": [
+      "Jump to conclusions"
+     ],
+     "purple": [
+      "pārsteigties ar secinājumiem"
+     ]
+    }
+   ]
+  }
+ }
+]

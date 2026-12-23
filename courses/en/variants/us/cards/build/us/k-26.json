@@ -478,7 +478,7 @@
     "lv": "Ziņojumam ir trīs pielikumi."
    },
    {
-    "en": "Her appendix burst on holiday.",
+    "en": "Her appendix burst on vacation.",
     "lv": "Atvaļinājumā viņai pārplīsa aklā zarna."
    },
    {
@@ -1386,7 +1386,7 @@
     "lv": "Mūsu ciemā katru vasaru notiek kūku konkurss."
    },
    {
-    "en": "He wants to contest the parking fine.",
+    "en": "He wants to contest the parking ticket.",
     "lv": "Viņš grib apstrīdēt sodu par nepareizu stāvēšanu."
    },
    {
@@ -1805,241 +1805,6 @@
   }
  },
  {
-  "id": "c1:70",
-  "level": "C1",
-  "en": "porter",
-  "type": "POLY",
-  "translation": "Bagāžas nesējs • Durvju sargs (GB)",
-  "forms": [
-   "porter",
-   "porters"
-  ],
-  "explanation": [
-   "Galvenā doma: porter viesnīcā, stacijā vai kalnos ir bagāžas nesējs. Britu angļu valodā tas ir arī durvju sargs — cilvēks, kas dežurē pie ieejas.",
-   "Britu slimnīcā a hospital porter ir sanitārs, kas pārved pacientus un iekārtas.",
-   "Durvju sargs var būt koledžā, daudzdzīvokļu namā vai viesnīcā: the night porter."
-  ],
-  "examples": [
-   {
-    "en": "The porter took our bags to the room.",
-    "lv": "Bagāžas nesējs aiznesa mūsu somas uz istabu."
-   },
-   {
-    "en": "The college porter gave me the key.",
-    "lv": "Koledžas durvju sargs iedeva man atslēgu."
-   },
-   {
-    "en": "We gave the porter a small tip.",
-    "lv": "Mēs iedevām bagāžas nesējam nelielu dzeramnaudu."
-   },
-   {
-    "en": "The night porter opened the door for us.",
-    "lv": "Nakts durvju sargs mums atvēra durvis."
-   },
-   {
-    "en": "Ten porters carried the tents up the mountain.",
-    "lv": "Desmit nesēji uznesa teltis kalnā."
-   }
-  ],
-  "comparison": [
-   {
-    "word": "receptionist",
-    "meaning": "administrators (reģistratūrā)",
-    "example": "The receptionist speaks German. – Administratore runā vāciski."
-   },
-   {
-    "word": "guard",
-    "meaning": "apsargs",
-    "example": "The guard checked our bags. – Apsargs pārbaudīja mūsu somas."
-   },
-   {
-    "word": "waiter",
-    "meaning": "viesmīlis",
-    "example": "The waiter brought the menu. – Viesmīlis atnesa ēdienkarti."
-   }
-  ],
-  "tip": [
-   "Ja blakus ir bags vai luggage, tas ir bagāžas nesējs. Ja ir college vai night, visbiežāk durvju sargs.",
-   "Nozīmē bagāžas nesējs sakne ir tā pati, kas vārdos portable (pārnēsājams) un transport."
-  ],
-  "important": [
-   "Amerikāņu angļu valodā durvju sargs ir doorman.",
-   "Porter ir arī tumšā alus šķirne — porteris."
-  ],
-  "check": "",
-  "sectionAccents": {
-   "explanation": [
-    {
-     "blue": [
-      "porter"
-     ],
-     "purple": [
-      "bagāžas nesējs",
-      "durvju sargs"
-     ]
-    },
-    {
-     "blue": [
-      "a hospital porter"
-     ],
-     "purple": [
-      "sanitārs"
-     ]
-    },
-    {
-     "blue": [
-      "the night porter"
-     ],
-     "purple": [
-      "Durvju sargs"
-     ]
-    }
-   ],
-   "examples": [
-    {
-     "en": {
-      "blue": [
-       "porter"
-      ]
-     },
-     "lv": {
-      "purple": [
-       "Bagāžas nesējs"
-      ]
-     }
-    },
-    {
-     "en": {
-      "blue": [
-       "porter"
-      ]
-     },
-     "lv": {
-      "purple": [
-       "durvju sargs"
-      ]
-     }
-    },
-    {
-     "en": {
-      "blue": [
-       "porter"
-      ]
-     },
-     "lv": {
-      "purple": [
-       "bagāžas nesējam"
-      ]
-     }
-    },
-    {
-     "en": {
-      "blue": [
-       "porter"
-      ]
-     },
-     "lv": {
-      "purple": [
-       "durvju sargs"
-      ]
-     }
-    },
-    {
-     "en": {
-      "blue": [
-       "porters"
-      ]
-     },
-     "lv": {
-      "purple": [
-       "nesēji"
-      ]
-     }
-    }
-   ],
-   "comparison": [
-    {
-     "word": {
-      "green": [
-       "receptionist"
-      ]
-     },
-     "meaning": {
-      "purple": [
-       "administrators (reģistratūrā)"
-      ]
-     }
-    },
-    {
-     "word": {
-      "green": [
-       "guard"
-      ]
-     },
-     "meaning": {
-      "purple": [
-       "apsargs"
-      ]
-     }
-    },
-    {
-     "word": {
-      "green": [
-       "waiter"
-      ]
-     },
-     "meaning": {
-      "purple": [
-       "viesmīlis"
-      ]
-     }
-    }
-   ],
-   "tip": [
-    {
-     "blue": [
-      "bags",
-      "luggage",
-      "college",
-      "night"
-     ],
-     "purple": [
-      "bagāžas nesējs",
-      "durvju sargs"
-     ]
-    },
-    {
-     "blue": [
-      "portable",
-      "transport"
-     ],
-     "purple": [
-      "bagāžas nesējs",
-      "pārnēsājams"
-     ]
-    }
-   ],
-   "important": [
-    {
-     "blue": [
-      "doorman"
-     ],
-     "purple": [
-      "durvju sargs"
-     ]
-    },
-    {
-     "blue": [
-      "Porter"
-     ],
-     "purple": [
-      "porteris"
-     ]
-    }
-   ]
-  }
- },
- {
   "id": "c1:74",
   "level": "C1",
   "en": "tasteless",
@@ -2079,7 +1844,7 @@
    {
     "word": "tasty",
     "meaning": "garšīgs",
-    "example": "These biscuits are tasty. – Šie cepumi ir garšīgi."
+    "example": "These cookies are tasty. – Šie cepumi ir garšīgi."
    },
    {
     "word": "rude",
@@ -2525,7 +2290,7 @@
    {
     "word": "test",
     "meaning": "pārbaudījums, tests",
-    "example": "We have a maths test tomorrow. – Rīt mums ir matemātikas kontroldarbs."
+    "example": "We have a math test tomorrow. – Rīt mums ir matemātikas kontroldarbs."
    },
    {
     "word": "court",
@@ -3449,7 +3214,7 @@
    {
     "word": "boss",
     "meaning": "priekšnieks",
-    "example": "My boss is on holiday. – Mans priekšnieks ir atvaļinājumā."
+    "example": "My boss is on vacation. – Mans priekšnieks ir atvaļinājumā."
    },
    {
     "word": "better",
@@ -3891,7 +3656,7 @@
     "lv": "Šeit ir gaidāmo koncertu saraksts."
    },
    {
-    "en": "The staff were friendly and forthcoming.",
+    "en": "The staff was friendly and forthcoming.",
     "lv": "Darbinieki bija draudzīgi un atsaucīgi."
    },
    {
@@ -4372,9 +4137,9 @@
     "example": "We solved the problem together. – Mēs kopā atrisinājām problēmu."
    },
    {
-    "word": "tidy up",
+    "word": "clean up",
     "meaning": "sakārtot, uzkopt",
-    "example": "Tidy up your desk. – Sakārto savu rakstāmgaldu."
+    "example": "Clean up your desk. – Sakārto savu rakstāmgaldu."
    }
   ],
   "tip": [
@@ -4383,7 +4148,7 @@
   ],
   "important": [
    "Ar it un things parasti saka: straighten it out, nevis „straighten out it”.",
-   "Istabu sakārto ar tidy up, nevis straighten out."
+   "Istabu sakārto ar clean up, nevis straighten out."
   ],
   "check": "",
   "sectionAccents": {
@@ -4505,7 +4270,7 @@
     {
      "word": {
       "green": [
-       "tidy up"
+       "clean up"
       ]
      },
      "meaning": {
@@ -4543,7 +4308,7 @@
     },
     {
      "blue": [
-      "tidy up",
+      "clean up",
       "straighten out"
      ],
      "purple": [
@@ -4581,7 +4346,7 @@
     "lv": "Advokāts apmeklēja viņu apcietinājumā."
    },
    {
-    "en": "The teacher gave three pupils detention.",
+    "en": "The teacher gave three students detention.",
     "lv": "Skolotājs trīs skolēnus atstāja pēc stundām."
    },
    {
@@ -4843,7 +4608,7 @@
   ],
   "important": [
    "Ikdienas atbildība par bērniem vai darbu ir responsibility, nevis liability.",
-   "Saīsinājumā Ltd vārds limited norāda uz ierobežotu atbildību — tāpat kā latviešu SIA."
+   "Uzņēmuma nosaukumā LLC norāda uz ierobežotu atbildību (limited liability) — tāpat kā latviešu SIA. Briti raksta Ltd."
   ],
   "check": "",
   "sectionAccents": {
@@ -5014,8 +4779,9 @@
     },
     {
      "blue": [
-      "Ltd",
-      "limited"
+      "LLC",
+      "limited liability",
+      "Ltd"
      ],
      "purple": [
       "atbildību"
@@ -5041,7 +4807,7 @@
   ],
   "examples": [
    {
-    "en": "The film is dubbed into Latvian.",
+    "en": "The movie is dubbed into Latvian.",
     "lv": "Filma ir dublēta latviešu valodā."
    },
    {
@@ -5049,7 +4815,7 @@
     "lv": "Draugi viņu iesauca par Profesoru."
    },
    {
-    "en": "They only dub films for children.",
+    "en": "They only dub movies for children.",
     "lv": "Viņi dublē tikai bērnu filmas."
    },
    {
@@ -5057,7 +4823,7 @@
     "lv": "Avīzes viņu iesauca par popmūzikas karalieni."
    },
    {
-    "en": "I don't like dubbed films.",
+    "en": "I don't like dubbed movies.",
     "lv": "Man nepatīk dublētas filmas."
    }
   ],
@@ -5065,7 +4831,7 @@
    {
     "word": "subtitles",
     "meaning": "subtitri",
-    "example": "I watch films with subtitles. – Es skatos filmas ar subtitriem."
+    "example": "I watch movies with subtitles. – Es skatos filmas ar subtitriem."
    },
    {
     "word": "translate",
@@ -5288,7 +5054,7 @@
     "lv": "Viņa sarakstās ar draudzeni Kanādā."
    },
    {
-    "en": "Each colour corresponds to a different bus line.",
+    "en": "Each color corresponds to a different bus line.",
     "lv": "Katra krāsa atbilst citai autobusa līnijai."
    }
   ],
@@ -5715,235 +5481,6 @@
   }
  },
  {
-  "id": "c1:500",
-  "level": "C1",
-  "en": "see off",
-  "type": "POLY",
-  "translation": "Pavadīt • Aizdzīt (GB)",
-  "forms": [
-   "see off",
-   "saw off"
-  ],
-  "explanation": [
-   "Galvenā doma: see off nozīmē pavadīt kādu uz staciju vai lidostu un atvadīties. Britu angļu valodā tas ir arī aizdzīt nevēlamu viesi vai pretinieku.",
-   "Formas: see off, saw off, seen off.",
-   "Cilvēku parasti sauc vidū: see my parents off, see her off."
-  ],
-  "examples": [
-   {
-    "en": "We saw Grandma off at the station.",
-    "lv": "Mēs stacijā pavadījām vecmāmiņu."
-   },
-   {
-    "en": "The dog saw off the fox.",
-    "lv": "Suns aizdzina lapsu."
-   },
-   {
-    "en": "Will you come to the airport to see me off?",
-    "lv": "Vai tu brauksi uz lidostu mani pavadīt?"
-   },
-   {
-    "en": "We clapped our hands to see off the birds.",
-    "lv": "Mēs sasitām plaukstas, lai aizdzītu putnus."
-   },
-   {
-    "en": "Her whole family came to see her off.",
-    "lv": "Viņu atnāca pavadīt visa ģimene."
-   }
-  ],
-  "comparison": [
-   {
-    "word": "pick up",
-    "meaning": "sagaidīt un aizvest",
-    "example": "I'll pick you up at the airport. – Es tevi sagaidīšu lidostā."
-   },
-   {
-    "word": "say goodbye",
-    "meaning": "atvadīties",
-    "example": "It's hard to say goodbye. – Ir grūti atvadīties."
-   },
-   {
-    "word": "chase",
-    "meaning": "dzīties pakaļ",
-    "example": "The cat chased the bird. – Kaķis dzinās pakaļ putnam."
-   }
-  ],
-  "tip": [
-   "Stacija, lidosta un draugi — pavadīt; suns, zaglis vai pretinieks — aizdzīt.",
-   "See off ir pie izbraukšanas vietas; see somebody home — pavadīt kādu līdz mājām."
-  ],
-  "important": [
-   "Ar me, her un them vietniekvārds stāv vidū: see them off, nevis „see off them”.",
-   "Saw off var nozīmēt arī nozāģēt: saw off a branch — nozāģēt zaru."
-  ],
-  "check": "",
-  "sectionAccents": {
-   "explanation": [
-    {
-     "blue": [
-      "see off"
-     ],
-     "purple": [
-      "pavadīt",
-      "aizdzīt"
-     ]
-    },
-    {
-     "blue": [
-      "see off",
-      "saw off",
-      "seen off"
-     ]
-    },
-    {
-     "blue": [
-      "see my parents off",
-      "see her off"
-     ]
-    }
-   ],
-   "examples": [
-    {
-     "en": {
-      "blue": [
-       "saw",
-       "off"
-      ]
-     },
-     "lv": {
-      "purple": [
-       "pavadījām"
-      ]
-     }
-    },
-    {
-     "en": {
-      "blue": [
-       "saw off"
-      ]
-     },
-     "lv": {
-      "purple": [
-       "aizdzina"
-      ]
-     }
-    },
-    {
-     "en": {
-      "blue": [
-       "see",
-       "off"
-      ]
-     },
-     "lv": {
-      "purple": [
-       "pavadīt"
-      ]
-     }
-    },
-    {
-     "en": {
-      "blue": [
-       "see off"
-      ]
-     },
-     "lv": {
-      "purple": [
-       "aizdzītu"
-      ]
-     }
-    },
-    {
-     "en": {
-      "blue": [
-       "see",
-       "off"
-      ]
-     },
-     "lv": {
-      "purple": [
-       "pavadīt"
-      ]
-     }
-    }
-   ],
-   "comparison": [
-    {
-     "word": {
-      "green": [
-       "pick up"
-      ]
-     },
-     "meaning": {
-      "purple": [
-       "sagaidīt un aizvest"
-      ]
-     }
-    },
-    {
-     "word": {
-      "green": [
-       "say goodbye"
-      ]
-     },
-     "meaning": {
-      "purple": [
-       "atvadīties"
-      ]
-     }
-    },
-    {
-     "word": {
-      "green": [
-       "chase"
-      ]
-     },
-     "meaning": {
-      "purple": [
-       "dzīties pakaļ"
-      ]
-     }
-    }
-   ],
-   "tip": [
-    {
-     "purple": [
-      "pavadīt",
-      "aizdzīt"
-     ]
-    },
-    {
-     "blue": [
-      "See off",
-      "see somebody home"
-     ],
-     "purple": [
-      "pavadīt"
-     ]
-    }
-   ],
-   "important": [
-    {
-     "blue": [
-      "me",
-      "her",
-      "them",
-      "see them off"
-     ]
-    },
-    {
-     "blue": [
-      "Saw off",
-      "saw off a branch"
-     ],
-     "purple": [
-      "nozāģēt"
-     ]
-    }
-   ]
-  }
- },
- {
   "id": "c1:505",
   "level": "C1",
   "en": "constitution",
@@ -5971,7 +5508,7 @@
     "lv": "Viņi grib mainīt konstitūciju."
    },
    {
-    "en": "She has a weak constitution and is often ill.",
+    "en": "She has a weak constitution and is often sick.",
     "lv": "Viņai ir vāja organisma uzbūve, un viņa bieži slimo."
    },
    {
@@ -6001,7 +5538,7 @@
    "Abās nozīmēs tas ir pamats: viens valstij, otrs — ķermenim."
   ],
   "important": [
-   "Ikdienā par veselību vienkāršāk saki She is healthy vai She is often ill.",
+   "Ikdienā par veselību vienkāršāk saki She is healthy vai She is often sick.",
    "Britiem nav viena dokumenta ar nosaukumu the Constitution; ASV tāds ir."
   ],
   "check": "",
@@ -6149,7 +5686,7 @@
     {
      "blue": [
       "She is healthy",
-      "She is often ill"
+      "She is often sick"
      ]
     },
     {
@@ -6165,15 +5702,15 @@
   "level": "C1",
   "en": "concession",
   "type": "POLY",
-  "translation": "Piekāpšanās • Atlaide (GB) • Koncesija",
+  "translation": "Piekāpšanās • Koncesija",
   "forms": [
    "concession",
    "concessions"
   ],
   "explanation": [
-   "Galvenā doma: concession ir kaut kas, ko tev atvēl — strīdā piekāpšanās, kasē atlaide skolēniem vai pensionāriem, biznesā koncesija, atļauja kaut ko darīt.",
+   "Galvenā doma: concession ir kaut kas, ko tev atvēl — strīdā piekāpšanās, biznesā koncesija, atļauja kaut ko darīt vai pārdot.",
    "Piekāpties ir make a concession: make concessions to the workers.",
-   "Biļešu cenrādī Concessions nozīmē: cena ar atlaidi."
+   "Kinoteātrī vai stadionā concession stand ir stends, kur pārdod uzkodas un dzērienus."
   ],
   "examples": [
    {
@@ -6181,8 +5718,8 @@
     "lv": "Abas puses piekāpās."
    },
    {
-    "en": "There is a concession for students.",
-    "lv": "Studentiem ir atlaide."
+    "en": "He has the concession to sell ice cream in the park.",
+    "lv": "Viņam ir koncesija saldējuma pārdošanai parkā."
    },
    {
     "en": "The company got a concession to look for oil.",
@@ -6193,15 +5730,15 @@
     "lv": "Viņa piekāpšanās izbeidza strīdu."
    },
    {
-    "en": "Tickets are ten pounds, concessions six.",
-    "lv": "Biļetes maksā desmit mārciņas, ar atlaidi — sešas."
+    "en": "My boss made a small concession: we can leave early on Fridays.",
+    "lv": "Priekšnieks nedaudz piekāpās: piektdienās drīkstam iet mājās agrāk."
    }
   ],
   "comparison": [
    {
     "word": "discount",
     "meaning": "atlaide (precei)",
-    "example": "This shop gives a ten per cent discount. – Šis veikals dod desmit procentu atlaidi."
+    "example": "This store gives a ten percent discount. – Šis veikals dod desmit procentu atlaidi."
    },
    {
     "word": "compromise",
@@ -6215,12 +5752,12 @@
    }
   ],
   "tip": [
-   "Sarunas un strīds — piekāpšanās, biļetes — atlaide, nafta vai tirdzniecība — koncesija.",
+   "Sarunas un strīds — piekāpšanās, nafta vai tirdzniecība — koncesija.",
    "Darbības vārds concede nozīmē piekāpties vai atzīt."
   ],
   "important": [
-   "Veikala atlaide ir discount, nevis concession.",
-   "Lai nopirktu concession biļeti, parasti jāuzrāda apliecība, piemēram, studenta karte."
+   "Atlaide ir discount, nevis concession. Tikai briti par lētāku biļeti saka concession.",
+   "Concession speech ir runa, kurā kandidāts pēc vēlēšanām atzīst sakāvi."
   ],
   "check": "",
   "sectionAccents": {
@@ -6231,7 +5768,6 @@
      ],
      "purple": [
       "piekāpšanās",
-      "atlaide",
       "koncesija"
      ]
     },
@@ -6246,10 +5782,7 @@
     },
     {
      "blue": [
-      "Concessions"
-     ],
-     "purple": [
-      "atlaidi"
+      "concession stand"
      ]
     }
    ],
@@ -6274,7 +5807,7 @@
      },
      "lv": {
       "purple": [
-       "atlaide"
+       "koncesija"
       ]
      }
     },
@@ -6305,12 +5838,12 @@
     {
      "en": {
       "blue": [
-       "concessions"
+       "concession"
       ]
      },
      "lv": {
       "purple": [
-       "atlaidi"
+       "piekāpās"
       ]
      }
     }
@@ -6357,7 +5890,6 @@
     {
      "purple": [
       "piekāpšanās",
-      "atlaide",
       "koncesija"
      ]
     },
@@ -6376,14 +5908,11 @@
      "blue": [
       "discount",
       "concession"
-     ],
-     "purple": [
-      "atlaide"
      ]
     },
     {
      "blue": [
-      "concession"
+      "Concession speech"
      ]
     }
    ]
@@ -6880,7 +6409,7 @@
     "lv": "Viņa vienmēr apgalvoja, ka stāsts ir patiess."
    },
    {
-    "en": "They maintain good contact with their neighbours.",
+    "en": "They maintain good contact with their neighbors.",
     "lv": "Viņi uztur labas attiecības ar kaimiņiem."
    }
   ],
@@ -7120,7 +6649,7 @@
    {
     "word": "helpful",
     "meaning": "izpalīdzīgs",
-    "example": "The staff are very helpful. – Darbinieki ir ļoti izpalīdzīgi."
+    "example": "The staff is very helpful. – Darbinieki ir ļoti izpalīdzīgi."
    },
    {
     "word": "company",
