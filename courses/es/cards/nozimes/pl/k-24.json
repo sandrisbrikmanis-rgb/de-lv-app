@@ -1413,7 +1413,7 @@
    }
   ],
   "tip": [
-   "Zwróć uwagę na rzecz: butelka – napełnić, papier – wypełnić, jedzenie jako podmiot – być sycącym.",
+   "Zwróć uwagę na rzecz: butelka lub miejsce – napełnić lub zapełnić, papier – wypełnić, jedzenie jako podmiot – być sycącym.",
    "Estoy lleno po jedzeniu znaczy „najadłem się, więcej nie zmieszczę”."
   ],
   "important": [
@@ -1428,6 +1428,7 @@
      ],
      "purple": [
       "napełnić",
+      "zapełnić",
       "wypełnić",
       "być sycącym"
      ]
@@ -1556,6 +1557,7 @@
     {
      "purple": [
       "napełnić",
+      "zapełnić",
       "wypełnić",
       "być sycącym"
      ]
@@ -3649,7 +3651,7 @@
   ],
   "explanation": [
    "Główna myśl: máquina to maszyna, która pracuje, także automat, w którym się coś kupuje, oraz lokomotywa pociągu.",
-   "Do czego maszyna służy, mówi się z de: la máquina de coser – maszyna do szycia, la máquina de café – automat do kawy.",
+   "Przeznaczenie maszyny podaje się po de: la máquina de coser – maszyna do szycia, la máquina de café – automat do kawy.",
    "Lokomotywa jest na początku pociągu i ciągnie wagony."
   ],
   "examples": [
@@ -3718,6 +3720,7 @@
       "la máquina de café"
      ],
      "purple": [
+      "maszyny",
       "maszyna",
       "automat"
      ]
@@ -4347,7 +4350,7 @@
    },
    {
     "es": "Mi hermana se pone nerviosa en el avión.",
-    "lv": "Moja siostra jest w samolocie coraz bardziej zdenerwowana."
+    "lv": "Moja siostra robi się zdenerwowana w samolocie."
    },
    {
     "es": "Los caballos están nerviosos por la tormenta.",
@@ -4565,7 +4568,7 @@
   "explanation": [
    "Główna myśl: útil to przydatny, ale w liczbie mnogiej z rodzajnikiem los útiles to przybory do jakiejś pracy.",
    "W znaczeniu „przydatny” forma nie zmienia się w zależności od rodzaju: un consejo útil, una idea útil.",
-   "Do czego służą przybory, mówi się z de: los útiles de limpieza – przybory do sprzątania."
+   "Przeznaczenie przyborów podaje się po de: los útiles de limpieza – przybory do sprzątania."
   ],
   "examples": [
    {
@@ -4611,7 +4614,7 @@
    "Przeciwieństwo tworzy się za pomocą in-: útil – przydatny, inútil – bezużyteczny."
   ],
   "important": [
-   "Przybory w tym znaczeniu występują tylko w liczbie mnogiej: los útiles.",
+   "W znaczeniu „przybory” słowo występuje tylko w liczbie mnogiej: los útiles.",
    "Znak akcentu nad ú zostaje także w liczbie mnogiej: útil, útiles."
   ],
   "sectionAccents": {
@@ -4641,6 +4644,7 @@
       "los útiles de limpieza"
      ],
      "purple": [
+      "przyborów",
       "przybory"
      ]
     }
@@ -4774,7 +4778,7 @@
       "los útiles"
      ],
      "purple": [
-      "Przybory"
+      "przybory"
      ]
     },
     {
@@ -5284,7 +5288,7 @@
    },
    {
     "es": "Laura me plantó en el cine.",
-    "lv": "Czekałem przed kinem, a Laura wystawiła mnie do wiatru."
+    "lv": "Laura wystawiła mnie do wiatru przed kinem."
    },
    {
     "es": "Me ha dejado plantado otra vez.",
@@ -5489,7 +5493,7 @@
   "explanation": [
    "Główna myśl: pastilla to tabletka, lek, a w przypadku mydła lub bulionu – mała, twarda kostka.",
    "„Wziąć tabletkę” to po hiszpańsku tomar una pastilla, z czasownikiem tomar.",
-   "Jaka to kostka, mówi się z de: una pastilla de jabón – kostka mydła, una pastilla de caldo – kostka rosołowa."
+   "Rodzaj kostki podaje się po de: una pastilla de jabón – kostka mydła, una pastilla de caldo – kostka rosołowa."
   ],
   "examples": [
    {
@@ -5565,6 +5569,7 @@
       "una pastilla de caldo"
      ],
      "purple": [
+      "kostki",
       "kostka"
      ]
     }
@@ -6418,7 +6423,7 @@
   "explanation": [
    "Główna myśl: recibo to pokwitowanie, że się zapłaciło, a w domu – także regularny rachunek za prąd lub wodę.",
    "Pokwitowanie dostaje się po zapłaceniu: ¿Me da un recibo?",
-   "Za co jest rachunek, mówi się z de: el recibo de la luz, el recibo del agua."
+   "To, za co jest rachunek, podaje się po de: el recibo de la luz, el recibo del agua."
   ],
   "examples": [
    {
