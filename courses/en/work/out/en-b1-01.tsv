@@ -25,7 +25,7 @@ b1:22	angeben	indicate				v
 b1:23	Angehörige	relative	a	relatives	c	n			
 b1:24	Angel	fishing rod	a	fishing rods	c	n			
 b1:25	Angelegenheit	matter	a	matters	c	n			
-b1:26	Aktenmappe	document folder	a	document folders	c	n			
+b1:26	Aktenmappe	document folder	a	document folders	c	n			? vārdnīcās nav atrasts; arī folder
 b1:27	allergisch	allergic				adj		USAGE	allergic to
 b1:28	Allergie	allergy	an	allergies	c	n			
 b1:29	allmählich	gradually				adv			
@@ -89,7 +89,7 @@ b1:86	absprechen	agree on				v	R2-SYN		agree on sth = vienoties par ko; agree wi
 b1:87	abstatten	pay a visit				v	R3-EXPR	FORM	pay – paid; pay sb a visit
 b1:88	abstürzen	crash				v			lidmašīna; cilvēks: fall
 b1:89	abwechseln	alternate • take turns				v	R1		take turns = darīt pēc kārtas
-b1:90	Ackerbau	arable farming			u	n	R2-SYN		farming = lauksaimniecība vispār
+b1:90	Ackerbau	arable farming			u	n	R2-SYN		? salikums vārdnīcās nav; farming = lauksaimniecība vispār
 b1:91	Advent	Advent			np	n			
 b1:92	Agent	agent	an	agents	c	n			
 b1:93	Agentur	agency	an	agencies	c	n			
@@ -201,7 +201,7 @@ b1:198	sich aufhalten	stay				v	DUP		a1:101
 b1:199	Nudelauflauf	pasta bake	a	pasta bakes	c	n			
 b1:200	sich aufregen	get upset				v	R3-EXPR	FORM	get – got
 b1:201	Auftritt	performance	a	performances	c	n			
-b1:202	Augenklinik	eye clinic	an	eye clinics	c	n			
+b1:202	Augenklinik	eye clinic	an	eye clinics	c	n			? salikums vārdnīcās nav atrasts
 b1:203	Augenlid	eyelid	an	eyelids	c	n			
 b1:204	außerhalb	outside				prep			
 b1:205	äußerlich	external				adj			
@@ -228,7 +228,7 @@ b1:225	Auszug	extract	an	extracts	c	n
 b1:226	Bankauszug	bank statement	a	bank statements	c	n			
 b1:227	Autoabgase	exhaust fumes			pl	n	R2-SYN		
 b1:228	Autogeschäft	car dealership	a	car dealerships	c	n			
-b1:229	Autorennen	car race	a	car races	c	n			
+b1:229	Autorennen	motor race	a	motor races	c	n			sports kopumā = motor racing
 b1:230	Autoverleih	car hire			u	n			
 b1:231	Axt	axe	an	axes	c	n			
 b1:232	Backobst	dried fruit			u	n		FORM	fruit parasti bez daudzskaitļa
@@ -236,13 +236,13 @@ b1:233	Badeort	resort	a	resorts	c	n
 b1:234	Bagger	excavator	an	excavators	c	n			
 b1:235	Güterbahnhof	goods station	a	goods stations	c	n			
 b1:236	Balken	beam	a	beams	c	n			
-b1:237	Faschingsball	carnival ball	a	carnival balls	c	n			
+b1:237	Faschingsball	carnival ball	a	carnival balls	c	n			? salikums vārdnīcās nav atrasts
 b1:238	Band	volume	a	volumes	c	n			sējums; arī skaļums, tilpums
 b1:239	Fließband	conveyor belt	a	conveyor belts	c	n			
 b1:240	bange	scared				adj		PAIR	scared (nobijies) / scary (biedējošs)
 b1:241	Datenbank	database	a	databases	c	n			
 b1:242	Banknote	banknote	a	banknotes	c	n			
-b1:243	Barsch	perch	a	perches	c	n		FORM	perch – perch
+b1:243	Barsch	perch	a	perch	c	n		FORM	perch – perch
 b1:244	Basis	basis	a	bases	c	n		FORM	basis – bases
 b1:245	Baskenmütze	beret	a	berets	c	n			
 b1:246	Bau	building	a	buildings	c	n			
@@ -365,7 +365,7 @@ b1:362	Bericht	report	a	reports	c	n
 b1:363	berichten	report				v			
 b1:364	Bernstein	amber			u	n			
 b1:365	Berufserfahrung	work experience			u	n			GB arī skolēnu prakse
-b1:366	Berufswahl	career choice	a	career choices	c	n			
+b1:366	Berufswahl	choice of career	a	choices of career	c	n			
 b1:367	berufstätig	working				adj			
 b1:368	beruhigen	calm				v			
 b1:369	sich beruhigen	calm down				v			
@@ -403,7 +403,7 @@ b1:400	Besuchszeit	visiting hours			pl	n
 b1:401	sich beteiligen	participate				v			participate in sth
 b1:402	Beton	concrete			u	n		FALSE	concrete = betons, arī konkrēts
 b1:403	betonen	emphasise				v			
-b1:404	Betonung	emphasis	an	emphasises	c	n		FORM	emphasis – emphases
+b1:404	Betonung	emphasis			u	n			zilbes uzsvars = stress
 b1:405	betrachten	view				v	R2-SYN		arī look at
 b1:406	Betrag	amount	an	amounts	c	n			
 b1:407	betragen	amount to				v			

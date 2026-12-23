@@ -2,7 +2,7 @@
 """Darba lapa partijai (ārpus repo, jo satur PONS fragmentus): python3 sheet.py PARTIJA PONS.json IZVADE"""
 import sys,json,re,os,glob,collections
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');part,pj,out=sys.argv[1:]
-P=json.load(open(pj,encoding='utf-8'));cl=lambda s:re.sub(r'[|·¹²³⁴]','',s).strip()
+P=json.load(open(pj,encoding='utf-8'));cl=lambda s:re.sub(r'[|·*¹²³⁴]','',s).strip()
 D=collections.defaultdict(list)
 for x in P['de']:
     for v in re.split(r',| o ',cl(x[1])): D[re.sub(r'\(.*?\)','',v).strip().lower()].append(x)

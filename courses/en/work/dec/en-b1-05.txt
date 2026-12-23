@@ -90,7 +90,7 @@ b1:1888|in the middle|adv|R3-EXPR
 b1:1889|average • middle|adj|R1
 b1:1890|bullying|u||FALSE|vācu Mobbing ≠ angļu mobbing; darbā: workplace bullying
 b1:1891|mobile|adj
-b1:1892|mobile phone network|c
+b1:1892|mobile phone network|c|||? salikums vārdnīcās nav atrasts
 b1:1893|model|c
 b1:1894|modem|c
 b1:1895|fashion show|c
@@ -108,7 +108,7 @@ b1:1906|morality|u||PAIR|morality = morāle, morale = kaujas gars
 b1:1907|murder|c
 b1:1908|morning post|u
 b1:1909|dressing gown|c
-b1:1910|red morning sky|c|R2-SYN||PONS: red sky; dawn = rītausma
+b1:1910|red morning sky|c|R2-SYN||? PONS: red sky; dawn = rītausma, ne blāzma
 b1:1911|Muslim|c
 b1:1912|fruit juice|u||FALSE|most = vairums; Most (DE dienvidos arī) = cider
 b1:1913|motivate|v
@@ -128,7 +128,7 @@ b1:1926|of age|adj|R3-EXPR||come of age = kļūt pilngadīgam
 b1:1927|oral|adj
 b1:1928|mouth|c|HOM||upes grīva
 b1:1929|lively|adj
-b1:1930|mutter|v||FALSE|mutter ≠ vācu Mutter
+b1:1930|mutter|v
 b1:1931|shell|c
 b1:1932|piece of music|c
 b1:1933|muscle|c
@@ -293,7 +293,7 @@ b1:2091|pillar|c
 b1:2092|whistle|c|DUP||b1:2089
 b1:2093|Whitsun|np
 b1:2094|peony|c
-b1:2095|peach skin|u
+b1:2095|peach skin|u|||? vārdnīcās nav atrasts
 b1:2096|care|u
 b1:2097|low-maintenance • easy-care|adj|R1||easy-care = par audumu, apģērbu
 b1:2098|care for|v
@@ -303,7 +303,7 @@ b1:2101|plough|c|HOM
 b1:2102|plough|v|HOM
 b1:2103|gatekeeper|c
 b1:2104|paw|c
-b1:2105|stopper|c|R2-SYN||aizbāznis; korķa = cork
+b1:2105|stopper|c|R2-SYN||aizbāznis; no korķa = cork
 b1:2106|puddle|c
 b1:2107|pimple|c|||GB bieži arī spot
 b1:2108|pier|c
@@ -345,7 +345,7 @@ b1:2143|postage|u
 b1:2144|portrait|c
 b1:2145|porcelain|u
 b1:2146|position|c
-b1:2147|money transfer • postal order|c|R1||postal order = pasta naudas pārvedums
+b1:2147|money transfer • postal order|c|R1||? money transfer vārdnīcās nav; postal order = pasta pārvedums
 b1:2148|post|c|HOM||amats
 b1:2149|PO box|c|||PO = Post Office
 b1:2150|magnificent|adj
@@ -380,7 +380,7 @@ b1:2178|beat|v||FORM|beat – beat – beaten
 b1:2179|psychology|u|||p neizrunā
 b1:2180|face powder|u|R2-SYN||pūderis; powder → b1:2182
 b1:2181|pulse|c
-b1:2182|powder|c
+b1:2182|powder|u
 b1:2183|pump|c|HOM
 b1:2184|pump|v|HOM
 b1:2185|puppet theatre|c
@@ -407,7 +407,7 @@ b1:2205|racket|c|R2-SYN||sarunvalodā: liels troksnis; arī tenisa rakete
 b1:2206|radio set|c|R2-SYN||parasti vienkārši radio
 b1:2207|radio amateur|c
 b1:2208|radio programme|c
-b1:2209|wheel track|c
+b1:2209|wheel track|c|||? vārdnīcās nav atrasts
 b1:2210|rise up|v||FORM|rise – rose – risen
 b1:2211|frame • framework|c|R1||frame = rāmis, framework = ietvars (pārnestā nozīmē)
 b1:2212|rank|c
@@ -416,7 +416,7 @@ b1:2214|quick|adj
 b1:2215|speed|v|HOM|FORM|speed – sped – sped
 b1:2216|lawnmower|c
 b1:2217|razor blade|c
-b1:2218|shaving kit|c
+b1:2218|shaving kit|c|||? Vikivārdnīcā shaving kit = kosmētikas somiņa
 b1:2219|grate|v
 b1:2220|breed • race|c|R1||breed = dzīvnieku šķirne, race = rase
 b1:2221|rest|u|HOM

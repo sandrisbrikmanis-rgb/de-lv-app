@@ -4,7 +4,7 @@ Izdrukā rindas, kur angļu vārda nav PONS šķirklī (DE→EN) un vācu vārda
 import sys,json,re,os,collections
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'); part=sys.argv[1]
 P=json.load(open(sys.argv[2],encoding='utf-8'))
-cl=lambda s:re.sub(r'[|·\[\]¹²³⁴ˈˌ]','',s).strip()
+cl=lambda s:re.sub(r'[|·*\[\]¹²³⁴ˈˌ]','',s).strip()
 def idx(k):
     d=collections.defaultdict(list)
     for x in P[k]:

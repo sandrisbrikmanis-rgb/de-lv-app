@@ -91,7 +91,7 @@ b1:1888	mitten	in the middle				adv	R3-EXPR
 b1:1889	mittlere	average • middle				adj	R1		
 b1:1890	Mobbing	bullying			u	n		FALSE	vācu Mobbing ≠ angļu mobbing; darbā: workplace bullying
 b1:1891	mobil	mobile				adj			
-b1:1892	Mobilfunk	mobile phone network	a	mobile phone networks	c	n			
+b1:1892	Mobilfunk	mobile phone network	a	mobile phone networks	c	n			? salikums vārdnīcās nav atrasts
 b1:1893	Model	model	a	models	c	n			
 b1:1894	Modem	modem	a	modems	c	n			
 b1:1895	Modenschau	fashion show	a	fashion shows	c	n			
@@ -109,7 +109,7 @@ b1:1906	Moral	morality			u	n		PAIR	morality = morāle, morale = kaujas gars
 b1:1907	Mord	murder	a	murders	c	n			
 b1:1908	Morgenpost	morning post			u	n			
 b1:1909	Morgenrock	dressing gown	a	dressing gowns	c	n			
-b1:1910	Morgenrot	red morning sky	a	red morning skies	c	n	R2-SYN		PONS: red sky; dawn = rītausma
+b1:1910	Morgenrot	red morning sky	a	red morning skies	c	n	R2-SYN		? PONS: red sky; dawn = rītausma, ne blāzma
 b1:1911	Moslem	Muslim	a	Muslims	c	n			
 b1:1912	Most	fruit juice			u	n		FALSE	most = vairums; Most (DE dienvidos arī) = cider
 b1:1913	motivieren	motivate				v			
@@ -129,7 +129,7 @@ b1:1926	mündig	of age				adj	R3-EXPR		come of age = kļūt pilngadīgam
 b1:1927	mündlich	oral				adj			
 b1:1928	Mündung	mouth	a	mouths	c	n	HOM		upes grīva
 b1:1929	munter	lively				adj			
-b1:1930	murmeln	mutter				v		FALSE	mutter ≠ vācu Mutter
+b1:1930	murmeln	mutter				v			
 b1:1931	Muschel	shell	a	shells	c	n			
 b1:1932	Musikstück	piece of music	a	pieces of music	c	n			
 b1:1933	Muskel	muscle	a	muscles	c	n			
@@ -201,7 +201,7 @@ b1:1998	nüchtern	sober				adj
 b1:1999	nutzbar	usable				adj			
 b1:2000	Nutzen	benefit	a	benefits	c	n			
 b1:2001	nutzlos	useless • futile				adj	R1		futile = veltīgs, bez rezultāta
-b1:2002	Oase	oasis	an	oasises	c	n		FORM	oasis – oases
+b1:2002	Oase	oasis	an	oases	c	n		FORM	oasis – oases
 b1:2003	Obdach	shelter			u	n			
 b1:2004	Obdachlose	homeless person	a	homeless people	c	n			daudzskaitlī: homeless people, the homeless
 b1:2005	Oberfläche	surface	a	surfaces	c	n			
@@ -294,7 +294,7 @@ b1:2091	Pfeiler	pillar	a	pillars	c	n
 b1:2092	Pfiff	whistle	a	whistles	c	n	DUP		b1:2089
 b1:2093	Pfingsten	Whitsun			np	n			
 b1:2094	Pfingstrose	peony	a	peonies	c	n			
-b1:2095	Pfirsichhaut	peach skin			u	n			
+b1:2095	Pfirsichhaut	peach skin			u	n			? vārdnīcās nav atrasts
 b1:2096	Pflege	care			u	n			
 b1:2097	pflegeleicht	low-maintenance • easy-care				adj	R1		easy-care = par audumu, apģērbu
 b1:2098	pflegen	care for				v			
@@ -304,7 +304,7 @@ b1:2101	Pflug	plough	a	ploughs	c	n	HOM
 b1:2102	pflügen	plough				v	HOM		
 b1:2103	Pförtner	gatekeeper	a	gatekeepers	c	n			
 b1:2104	Pfote	paw	a	paws	c	n			
-b1:2105	Pfropfen	stopper	a	stoppers	c	n	R2-SYN		aizbāznis; korķa = cork
+b1:2105	Pfropfen	stopper	a	stoppers	c	n	R2-SYN		aizbāznis; no korķa = cork
 b1:2106	Pfütze	puddle	a	puddles	c	n			
 b1:2107	Pickel	pimple	a	pimples	c	n			GB bieži arī spot
 b1:2108	Pier	pier	a	piers	c	n			
@@ -346,7 +346,7 @@ b1:2143	Porto	postage			u	n
 b1:2144	Porträt	portrait	a	portraits	c	n			
 b1:2145	Porzellan	porcelain			u	n			
 b1:2146	Position	position	a	positions	c	n			
-b1:2147	Postanweisung	money transfer • postal order	a • a	money transfers • postal orders	c	n	R1		postal order = pasta naudas pārvedums
+b1:2147	Postanweisung	money transfer • postal order	a • a	money transfers • postal orders	c	n	R1		? money transfer vārdnīcās nav; postal order = pasta pārvedums
 b1:2148	Posten	post	a	posts	c	n	HOM		amats
 b1:2149	Postfach	PO box	a	PO boxes	c	n			PO = Post Office
 b1:2150	prächtig	magnificent				adj			
@@ -381,7 +381,7 @@ b1:2178	prügeln	beat				v		FORM	beat – beat – beaten
 b1:2179	Psychologie	psychology			u	n			p neizrunā
 b1:2180	Puder	face powder			u	n	R2-SYN		pūderis; powder → b1:2182
 b1:2181	Puls	pulse	a	pulses	c	n			
-b1:2182	Pulver	powder	a	powders	c	n			
+b1:2182	Pulver	powder			u	n			
 b1:2183	Pumpe	pump	a	pumps	c	n	HOM		
 b1:2184	pumpen	pump				v	HOM		
 b1:2185	Puppentheater	puppet theatre	a	puppet theatres	c	n			
@@ -408,7 +408,7 @@ b1:2205	Radau	racket	a	rackets	c	n	R2-SYN		sarunvalodā: liels troksnis; arī te
 b1:2206	Radioapparat	radio set	a	radio sets	c	n	R2-SYN		parasti vienkārši radio
 b1:2207	Radioamateur	radio amateur	a	radio amateurs	c	n			
 b1:2208	Radiosendung	radio programme	a	radio programmes	c	n			
-b1:2209	Radspur	wheel track	a	wheel tracks	c	n			
+b1:2209	Radspur	wheel track	a	wheel tracks	c	n			? vārdnīcās nav atrasts
 b1:2210	ragen	rise up				v		FORM	rise – rose – risen
 b1:2211	Rahmen	frame • framework	a • a	frames • frameworks	c	n	R1		frame = rāmis, framework = ietvars (pārnestā nozīmē)
 b1:2212	Rang	rank	a	ranks	c	n			
@@ -417,7 +417,7 @@ b1:2214	rasch	quick				adj
 b1:2215	rasen	speed				v	HOM	FORM	speed – sped – sped
 b1:2216	Rasenmäher	lawnmower	a	lawnmowers	c	n			
 b1:2217	Rasierklinge	razor blade	a	razor blades	c	n			
-b1:2218	Rasierzeug	shaving kit	a	shaving kits	c	n			
+b1:2218	Rasierzeug	shaving kit	a	shaving kits	c	n			? Vikivārdnīcā shaving kit = kosmētikas somiņa
 b1:2219	raspeln	grate				v			
 b1:2220	Rasse	breed • race	a • a	breeds • races	c	n	R1		breed = dzīvnieku šķirne, race = rase
 b1:2221	Rast	rest			u	n	HOM		

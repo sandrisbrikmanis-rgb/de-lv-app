@@ -66,7 +66,7 @@ for i,r in rows.items():
     if any(re.match(r'(to|the|a|an) ',w) for w in ws) and r['pos'] in('n','v'): E.append('artikuls/to '+k)
     for t in toks(r['en']+' '+r['en_plural']):
         if not known(gb,t): W.append(f'GB Hunspell: {k} ({t})')
-        if t in vc and i not in U and r['rule']!='DUP': E.append(f'trūkst US rakstības: {k} ({t} → {vc[t]})')
+        if t in vc and t!='analyses' and i not in U and r['rule']!='DUP': E.append(f'trūkst US rakstības: {k} ({t} → {vc[t]})')
     if any(len(w.split())>4 for w in ws): W.append('garš '+k)
     if r['rule']!='DUP':
         for w in ws: by[(w,r['pos'])].append((i,r))

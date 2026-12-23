@@ -3,7 +3,7 @@
 python3 region.py PARTIJA PONS.json VARDNICA.sqlite"""
 import sys,json,re,os,sqlite3,collections
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..');part,pj,db=sys.argv[1:]
-P=json.load(open(pj,encoding='utf-8'));cl=lambda s:re.sub(r'[|·¹²³⁴]','',s).strip().lower()
+P=json.load(open(pj,encoding='utf-8'));cl=lambda s:re.sub(r'[|·*¹²³⁴]','',s).strip().lower()
 EN=collections.defaultdict(list);DE=collections.defaultdict(list)
 for x in P['en']: EN[cl(x[1])].append(x)
 for x in P['de']:
