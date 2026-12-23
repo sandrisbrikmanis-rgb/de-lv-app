@@ -1,0 +1,83 @@
+{
+ "d.1": {
+  "en": "Who is doing math and drawing? We are doing math and drawing."
+ },
+ "d.6": {
+  "en": "What is there? There is a notebook there."
+ },
+ "d.10": {
+  "en": "What is the notebook like? The notebook is thin."
+ },
+ "v.2": {
+  "ipa": "uat"
+ },
+ "v.3": {
+  "ipa": "hir"
+ },
+ "v.4": {
+  "ipa": "dher"
+ },
+ "v.9": {
+  "ipa": "dher is"
+ },
+ "v.10": {
+  "ipa": "is dher e buk hir"
+ },
+ "v.15": {
+  "ipa": "dhe PIKtscher"
+ },
+ "v.16": {
+  "ipa": "e PIKtscher"
+ },
+ "v.17": {
+  "ipa": "dhe bohrd"
+ },
+ "v.18": {
+  "ipa": "e bohrd"
+ },
+ "v.19": {
+  "ipa": "uat is it laik"
+ },
+ "v.22": {
+  "en": "the notebook",
+  "ipa": "dhe NOUTbuk"
+ },
+ "v.23": {
+  "en": "a notebook",
+  "ipa": "e NOUTbuk"
+ },
+ "i.1": {
+  "lv": "Die Buchstaben th haben zwei Laute. Die Zungenspitze liegt in beiden Fällen an den oberen Schneidezähnen. Stimmlos: *thick* (thik), *thin* (thin). Stimmhaft: *the* (dhe), *there* (dher)."
+ },
+ "i.2": {
+  "lv": "Den Buchstaben h am Wortanfang spricht man meistens: *here* (hir), *hang* (häng). Im Wort *who* spricht man das w nicht: (huh)."
+ },
+ "i.4": {
+  "lv": "Den Buchstaben r hört man in der amerikanischen Aussprache immer: *here* (hir), *board* (bohrd), *there is* (dher is)."
+ },
+ "g2.5": {
+  "en": "an eraser — some erasers",
+  "lv": "*an* steht vor einem Vokal: ein Radiergummi — einige Radiergummis"
+ },
+ "t.1": {
+  "en": "Are you doing math?"
+ },
+ "t.2": {
+  "en": "No, I am not doing math; I am drawing.",
+  "also": [
+   "No, I'm not doing math; I'm drawing."
+  ]
+ },
+ "t.10": {
+  "en": "The notebook is thin."
+ },
+ "t.15": {
+  "en": "Is there a notebook there?"
+ },
+ "t.16": {
+  "en": "Yes, there is a notebook there.",
+  "also": [
+   "Yes, there's a notebook there."
+  ]
+ }
+}

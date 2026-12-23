@@ -1,0 +1,801 @@
+{
+ "id": "lesson12",
+ "title": "Lektion 12",
+ "subtitle": "Steigerung, than / as ... as, Alter, Adjektive und Farben",
+ "intro": "Zwölfte Lektion: Steigerung, than und as ... as, Alter, Adjektive und Farben.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoge / Sätze",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "What is your name? My name is Jack Pitt.",
+       "lv": "Wie heißt du? Ich heiße Jack Pitt."
+      },
+      {
+       "id": "d.2",
+       "en": "How many brothers do you have, Jack? I have one brother.",
+       "lv": "Wie viele Brüder hast du, Jack? Ich habe einen Bruder."
+      },
+      {
+       "id": "d.3",
+       "en": "What is his name? His name is Max.",
+       "lv": "Wie heißt er? Er heißt Max."
+      },
+      {
+       "id": "d.4",
+       "en": "Is Max tall? No, he is shorter than me.",
+       "lv": "Ist Max groß? Nein, er ist kleiner als ich."
+      },
+      {
+       "id": "d.5",
+       "en": "How old are you? I am twelve years old.",
+       "lv": "Wie alt bist du? Ich bin zwölf Jahre alt."
+      },
+      {
+       "id": "d.6",
+       "en": "How old is Max? Max is ten years old.",
+       "lv": "Wie alt ist Max? Max ist zehn Jahre alt."
+      },
+      {
+       "id": "d.7",
+       "en": "How many sisters do you have? I have two sisters.",
+       "lv": "Wie viele Schwestern hast du? Ich habe zwei Schwestern."
+      },
+      {
+       "id": "d.8",
+       "en": "What are their names? Their names are Ella and Ivy.",
+       "lv": "Wie heißen sie? Sie heißen Ella und Ivy."
+      },
+      {
+       "id": "d.9",
+       "en": "Ivy is older than me; she is thirteen years old.",
+       "lv": "Ivy ist älter als ich; sie ist dreizehn Jahre alt."
+      },
+      {
+       "id": "d.10",
+       "en": "She is as old as my cousin.",
+       "lv": "Sie ist genauso alt wie mein Cousin."
+      },
+      {
+       "id": "d.11",
+       "en": "Who is the oldest? The grandmother is the oldest.",
+       "lv": "Wer ist am ältesten? Die Großmutter ist am ältesten."
+      },
+      {
+       "id": "d.12",
+       "en": "Who is older, Mrs Miller or the teacher?",
+       "lv": "Wer ist älter, Frau Miller oder der Lehrer?"
+      },
+      {
+       "id": "d.13",
+       "en": "Mrs Miller is as old as the teacher.",
+       "lv": "Frau Miller ist genauso alt wie der Lehrer."
+      },
+      {
+       "id": "d.14",
+       "en": "Who is the youngest? Ella is the youngest.",
+       "lv": "Wer ist am jüngsten? Ella ist am jüngsten."
+      },
+      {
+       "id": "d.15",
+       "en": "The brother is lazy, but the sister is hard-working.",
+       "lv": "Der Bruder ist faul, aber die Schwester ist fleißig."
+      },
+      {
+       "id": "d.16",
+       "en": "The pupil is short, but the teacher is tall.",
+       "lv": "Der Schüler ist klein, aber der Lehrer ist groß."
+      },
+      {
+       "id": "d.17",
+       "en": "The pupil is young, but the teacher is old.",
+       "lv": "Die Schülerin ist jung, aber die Lehrerin ist alt."
+      },
+      {
+       "id": "d.18",
+       "en": "The son is healthy, but the daughter is ill.",
+       "lv": "Der Sohn ist gesund, aber die Tochter ist krank."
+      },
+      {
+       "id": "d.19",
+       "en": "The pen is blue; the pencil is brown.",
+       "lv": "Der Kugelschreiber ist blau, der Bleistift ist braun."
+      },
+      {
+       "id": "d.20",
+       "en": "The ruler is yellow; the rubber is grey.",
+       "lv": "Das Lineal ist gelb, der Radiergummi ist grau."
+      },
+      {
+       "id": "d.21",
+       "en": "The tree is green; the flower is red.",
+       "lv": "Der Baum ist grün, die Blume ist rot."
+      },
+      {
+       "id": "d.22",
+       "en": "The ink is black; the chalk is white.",
+       "lv": "Die Tinte ist schwarz, die Kreide ist weiß."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Wörter",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "be called",
+       "lv": "heißen",
+       "ipa": "bie kohld"
+      },
+      {
+       "id": "v.2",
+       "en": "what is your name?",
+       "lv": "wie heißt du?",
+       "ipa": "uot is joh nejm"
+      },
+      {
+       "id": "v.3",
+       "en": "my name is",
+       "lv": "ich heiße",
+       "ipa": "mai nejm is"
+      },
+      {
+       "id": "v.4",
+       "en": "the pit",
+       "lv": "die Grube",
+       "ipa": "dhe pit"
+      },
+      {
+       "id": "v.5",
+       "en": "how many?",
+       "lv": "wie viele?",
+       "ipa": "hau MEni"
+      },
+      {
+       "id": "v.6",
+       "en": "tall",
+       "lv": "groß (Körpergröße)",
+       "ipa": "tohl"
+      },
+      {
+       "id": "v.7",
+       "en": "short",
+       "lv": "klein (Körpergröße)",
+       "ipa": "schoht"
+      },
+      {
+       "id": "v.8",
+       "en": "shorter than me",
+       "lv": "kleiner als ich",
+       "ipa": "SCHOHta dhän mie"
+      },
+      {
+       "id": "v.9",
+       "en": "older",
+       "lv": "älter",
+       "ipa": "OULda"
+      },
+      {
+       "id": "v.10",
+       "en": "young",
+       "lv": "jung",
+       "ipa": "jang"
+      },
+      {
+       "id": "v.11",
+       "en": "younger",
+       "lv": "jünger",
+       "ipa": "JANGga"
+      },
+      {
+       "id": "v.12",
+       "en": "as old as",
+       "lv": "genauso alt wie",
+       "ipa": "äs ould äs"
+      },
+      {
+       "id": "v.13",
+       "en": "my",
+       "lv": "mein, meine",
+       "ipa": "mai"
+      },
+      {
+       "id": "v.14",
+       "en": "the cousin",
+       "lv": "der Cousin (auch: die Cousine)",
+       "ipa": "dhe KASen"
+      },
+      {
+       "id": "v.15",
+       "en": "the oldest",
+       "lv": "der Älteste, die Älteste",
+       "ipa": "dhie OULdißt"
+      },
+      {
+       "id": "v.16",
+       "en": "the youngest",
+       "lv": "der Jüngste, die Jüngste",
+       "ipa": "dhe JANGgißt"
+      },
+      {
+       "id": "v.17",
+       "en": "lazy",
+       "lv": "faul",
+       "ipa": "LEJsi"
+      },
+      {
+       "id": "v.18",
+       "en": "hard-working",
+       "lv": "fleißig",
+       "ipa": "hahd UÖHking"
+      },
+      {
+       "id": "v.19",
+       "en": "blue",
+       "lv": "blau",
+       "ipa": "bluh"
+      },
+      {
+       "id": "v.20",
+       "en": "brown",
+       "lv": "braun",
+       "ipa": "braun"
+      },
+      {
+       "id": "v.21",
+       "en": "yellow",
+       "lv": "gelb",
+       "ipa": "JELou"
+      },
+      {
+       "id": "v.22",
+       "en": "the ruler",
+       "lv": "das Lineal",
+       "ipa": "dhe RUHla"
+      },
+      {
+       "id": "v.23",
+       "en": "grey",
+       "lv": "grau",
+       "ipa": "grej"
+      },
+      {
+       "id": "v.24",
+       "en": "the tree",
+       "lv": "der Baum",
+       "ipa": "dhe trie"
+      },
+      {
+       "id": "v.25",
+       "en": "green",
+       "lv": "grün",
+       "ipa": "grien"
+      },
+      {
+       "id": "v.26",
+       "en": "the flower",
+       "lv": "die Blume",
+       "ipa": "dhe FLAUa"
+      },
+      {
+       "id": "v.27",
+       "en": "red",
+       "lv": "rot",
+       "ipa": "red"
+      },
+      {
+       "id": "v.28",
+       "en": "the ink",
+       "lv": "die Tinte",
+       "ipa": "dhie ink"
+      },
+      {
+       "id": "v.29",
+       "en": "the chalk",
+       "lv": "die Kreide",
+       "ipa": "dhe tschohk"
+      },
+      {
+       "id": "v.30",
+       "en": "white",
+       "lv": "weiß",
+       "ipa": "uait"
+      },
+      {
+       "id": "v.31",
+       "en": "black",
+       "lv": "schwarz",
+       "ipa": "bläk"
+      },
+      {
+       "id": "v.32",
+       "en": "the son, the daughter",
+       "lv": "der Sohn, die Tochter",
+       "ipa": "dhe ßan, dhe DOHta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprache",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Den Buchstaben o im Wort *old* spricht man wie ou: (ould). Genauso klingt ow am Ende des Wortes *yellow*: (JELou)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Im Wort *chalk* spricht man das l nicht: (tschohk). Im Wort *white* spricht man das h nicht: (uait), und im Wort *daughter* spricht man gh nicht: (DOHta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Im Wort *young* gibt es am Ende nur den einen Laut ng (jang), aber in den Wörtern *younger* und *youngest* hört man danach auch ein g: (JANGga), (JANGgißt)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "Komparativ",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Kurze Adjektive bekommen die Endung -er. Vor längere Wörter stellt man *more* (mehr). Man vergleicht mit *than* (als)."
+      },
+      {
+       "id": "g1.2",
+       "en": "tall — taller",
+       "lv": "groß — größer"
+      },
+      {
+       "id": "g1.3",
+       "en": "short — shorter",
+       "lv": "kurz, klein — kürzer, kleiner"
+      },
+      {
+       "id": "g1.4",
+       "en": "big — bigger",
+       "lv": "groß — größer (das g wird verdoppelt)"
+      },
+      {
+       "id": "g1.5",
+       "en": "lazy — lazier",
+       "lv": "faul — fauler (y wird zu i)"
+      },
+      {
+       "id": "g1.6",
+       "en": "hard-working — more hard-working",
+       "lv": "fleißig — fleißiger"
+      },
+      {
+       "id": "g1.7",
+       "en": "Max is shorter than me.",
+       "lv": "Max ist kleiner als ich."
+      },
+      {
+       "id": "g1.8",
+       "lv": "Im Gespräch sagt man *than me*. Man kann auch *than I am* sagen — als ich (es bin)."
+      }
+     ]
+    },
+    {
+     "title": "Gleichheit: *as ... as*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Gleichheit drückt man mit *as ... as* aus (genauso ... wie). Das Adjektiv bleibt in der Grundstufe."
+      },
+      {
+       "id": "g2.2",
+       "en": "Ivy is as tall as my cousin.",
+       "lv": "Ivy ist genauso groß wie mein Cousin."
+      },
+      {
+       "id": "g2.3",
+       "en": "Ivy is as old as my cousin.",
+       "lv": "Ivy ist genauso alt wie mein Cousin."
+      },
+      {
+       "id": "g2.4",
+       "en": "Max is not as tall as Ralph.",
+       "lv": "Max ist nicht so groß wie Ralph."
+      }
+     ]
+    },
+    {
+     "title": "Superlativ",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Den Superlativ bildet man mit *the* und der Endung -est: *the tallest*. Vor längere Wörter stellt man *the most*: *the most hard-working*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Ella is the youngest.",
+       "lv": "Ella ist die Jüngste."
+      },
+      {
+       "id": "g3.3",
+       "en": "The grandmother is the oldest.",
+       "lv": "Die Großmutter ist die Älteste."
+      }
+     ]
+    },
+    {
+     "title": "Alter",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Wie im Deutschen („ich bin zehn Jahre alt“) benutzt man beim Alter nicht *have*, sondern *am*, *is* oder *are*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am ten years old.",
+       "lv": "Ich bin zehn Jahre alt."
+      },
+      {
+       "id": "g4.3",
+       "en": "Ivy is older than me.",
+       "lv": "Ivy ist älter als ich."
+      }
+     ]
+    },
+    {
+     "title": "Unregelmäßige Steigerung",
+     "id": "g-irr",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "good — better — the best",
+       "lv": "gut — besser — der beste"
+      },
+      {
+       "id": "g5.2",
+       "en": "bad — worse — the worst",
+       "lv": "schlecht — schlechter — der schlechteste"
+      },
+      {
+       "id": "g5.3",
+       "en": "much / many — more — the most",
+       "lv": "viel — mehr — am meisten"
+      },
+      {
+       "id": "g5.4",
+       "en": "little — less — the least",
+       "lv": "wenig — weniger — am wenigsten"
+      },
+      {
+       "id": "g5.5",
+       "en": "far — further — the furthest",
+       "lv": "weit — weiter — am weitesten"
+      }
+     ]
+    },
+    {
+     "title": "Farben",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Farben sind Adjektive, und im Englischen ändern sie sich nicht: *the red flower* — die rote Blume, *the red flowers* — die roten Blumen."
+      },
+      {
+       "id": "g6.2",
+       "en": "What colour is the flower? It is red.",
+       "lv": "Welche Farbe hat die Blume? Sie ist rot."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Übersetze",
+   "intro": "Sag es auf Englisch. Danach siehst du auf der Karte die Antwort.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wer ist älter, du oder ich?",
+       "en": "Who is older, you or me?",
+       "also": [
+        "Who is older, you or I?",
+        "Who's older, you or me?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Du bist älter als ich.",
+       "en": "You are older than me.",
+       "also": [
+        "You're older than me.",
+        "You are older than I am."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wer ist am ältesten?",
+       "en": "Who is the oldest?",
+       "also": [
+        "Who's the oldest?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Paul ist am ältesten.",
+       "en": "Paul is the oldest."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Wie heißt du?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ich heiße Peter.",
+       "en": "My name is Peter.",
+       "also": [
+        "My name's Peter.",
+        "I am called Peter."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Wie heißt er?",
+       "en": "What is his name?",
+       "also": [
+        "What's his name?",
+        "What is he called?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Er heißt John.",
+       "en": "His name is John.",
+       "also": [
+        "His name's John.",
+        "He is called John."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Wie heißen Sie?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Wie alt sind Sie?",
+       "en": "How old are you?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ich bin 20 Jahre alt.",
+       "en": "I am twenty years old.",
+       "also": [
+        "I'm twenty years old.",
+        "I am twenty."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ist Max groß?",
+       "en": "Is Max tall?",
+       "also": [
+        "Is Max big?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Nein, Max ist nicht groß, Ralph ist größer.",
+       "en": "No, Max is not tall; Ralph is taller.",
+       "also": [
+        "No, Max isn't tall; Ralph is taller.",
+        "No, Max is not big; Ralph is bigger."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Wer ist am größten?",
+       "en": "Who is the tallest?",
+       "also": [
+        "Who's the tallest?",
+        "Who is the biggest?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Frank ist am größten.",
+       "en": "Frank is the tallest.",
+       "also": [
+        "Frank is the biggest."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Wie alt ist die Mutter?",
+       "en": "How old is the mother?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Die Mutter ist genauso alt wie der Vater.",
+       "en": "The mother is as old as the father."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Wie viele Schwestern hast du?",
+       "en": "How many sisters do you have?",
+       "also": [
+        "How many sisters have you got?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ich habe drei Schwestern.",
+       "en": "I have three sisters.",
+       "also": [
+        "I've got three sisters."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Wie heißen sie?",
+       "en": "What are their names?",
+       "also": [
+        "What are they called?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Sie heißen Ella, Martha und Alice.",
+       "en": "Their names are Ella, Martha and Alice.",
+       "also": [
+        "They are called Ella, Martha and Alice."
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Wie viele Brüder haben Sie?",
+       "en": "How many brothers do you have?",
+       "also": [
+        "How many brothers have you got?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Ich habe einen Bruder.",
+       "en": "I have one brother.",
+       "also": [
+        "I have a brother.",
+        "I've got one brother."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Welche Farbe hat die Tinte?",
+       "en": "What colour is the ink?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Sie ist schwarz.",
+       "en": "It is black.",
+       "also": [
+        "It's black."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Welche Farbe hat die Kreide?",
+       "en": "What colour is the chalk?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Sie ist weiß.",
+       "en": "It is white.",
+       "also": [
+        "It's white."
+       ]
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Welche Farbe haben die Blumen?",
+       "en": "What colour are the flowers?"
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Sie sind blau, rot, gelb und weiß.",
+       "en": "They are blue, red, yellow and white.",
+       "also": [
+        "They're blue, red, yellow and white."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Ist der Bruder gesund?",
+       "en": "Is the brother healthy?",
+       "also": [
+        "Is the brother well?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Ja, der Bruder ist gesund, aber die Schwester ist krank.",
+       "en": "Yes, the brother is healthy, but the sister is ill.",
+       "also": [
+        "Yes, the brother is well, but the sister is ill."
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Seid ihr glücklich?",
+       "en": "Are you happy?"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Ja, wir sind glücklich, weil wir gesund sind.",
+       "en": "Yes, we are happy because we are healthy.",
+       "also": [
+        "Yes, we're happy because we're healthy."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

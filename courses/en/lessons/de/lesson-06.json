@@ -1,0 +1,925 @@
+{
+ "id": "lesson6",
+ "title": "Lektion 6",
+ "subtitle": "Zahlen, Plural und die Pluralformen der Nomen",
+ "intro": "Sechste Lektion: Zahlen, Plural, Diphthonge und die Pluralformen der Nomen.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoge / Sätze",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There is a pencil here.",
+       "lv": "Hier liegt ein Bleistift."
+      },
+      {
+       "id": "d.2",
+       "en": "There are some knives there.",
+       "lv": "Dort liegen einige Messer."
+      },
+      {
+       "id": "d.3",
+       "en": "Edward takes one knife, two knives, three knives.",
+       "lv": "Edward nimmt ein Messer, zwei Messer, drei Messer."
+      },
+      {
+       "id": "d.4",
+       "en": "He puts the knives down again.",
+       "lv": "Er legt die Messer wieder hin."
+      },
+      {
+       "id": "d.5",
+       "en": "All the knives are sharp.",
+       "lv": "Alle Messer sind scharf."
+      },
+      {
+       "id": "d.6",
+       "en": "Then he takes a knife again.",
+       "lv": "Dann nimmt er wieder ein Messer."
+      },
+      {
+       "id": "d.7",
+       "en": "He opens the penknife.",
+       "lv": "Er öffnet das Taschenmesser."
+      },
+      {
+       "id": "d.8",
+       "en": "He takes the pencil.",
+       "lv": "Er nimmt den Bleistift."
+      },
+      {
+       "id": "d.9",
+       "en": "He sharpens the pencil.",
+       "lv": "Er spitzt den Bleistift an."
+      },
+      {
+       "id": "d.10",
+       "en": "He puts down the penknife.",
+       "lv": "Er legt das Taschenmesser hin."
+      },
+      {
+       "id": "d.11",
+       "en": "He sits down and draws.",
+       "lv": "Er setzt sich und zeichnet."
+      },
+      {
+       "id": "d.12",
+       "en": "What is he drawing? He is drawing a key.",
+       "lv": "Was zeichnet er? Er zeichnet einen Schlüssel."
+      },
+      {
+       "id": "d.13",
+       "en": "Grace is drawing a window and a board.",
+       "lv": "Grace zeichnet ein Fenster und eine Tafel."
+      },
+      {
+       "id": "d.14",
+       "en": "Anna is drawing a garden.",
+       "lv": "Anna zeichnet einen Garten."
+      },
+      {
+       "id": "d.15",
+       "en": "There are four spoons here.",
+       "lv": "Hier sind vier Löffel."
+      },
+      {
+       "id": "d.16",
+       "en": "There are five needles there.",
+       "lv": "Dort sind fünf Nadeln."
+      },
+      {
+       "id": "d.17",
+       "en": "Grace comes and counts the spoons: there is one spoon; there are two, three, four spoons.",
+       "lv": "Grace kommt und zählt die Löffel: Da ist ein Löffel; da sind zwei, drei, vier Löffel."
+      },
+      {
+       "id": "d.18",
+       "en": "Anna counts the needles: there is one needle; there are two, three, four, five needles.",
+       "lv": "Anna zählt die Nadeln: Da ist eine Nadel; da sind zwei, drei, vier, fünf Nadeln."
+      },
+      {
+       "id": "d.19",
+       "en": "How many needles are there here? There is one needle here. There are two, three, four needles there.",
+       "lv": "Wie viele Nadeln sind hier? Hier ist eine Nadel. Dort sind zwei, drei, vier Nadeln."
+      },
+      {
+       "id": "d.20",
+       "en": "There are five keys here. There are six spoons there.",
+       "lv": "Hier sind fünf Schlüssel. Dort sind sechs Löffel."
+      },
+      {
+       "id": "d.21",
+       "en": "What is this? This is a hammer. These are five hammers.",
+       "lv": "Was ist das? Das ist ein Hammer. Das sind fünf Hämmer."
+      },
+      {
+       "id": "d.22",
+       "en": "This is a lid. These are six lids.",
+       "lv": "Das ist ein Deckel. Das sind sechs Deckel."
+      },
+      {
+       "id": "d.23",
+       "en": "This is a bucket. These are seven buckets.",
+       "lv": "Das ist ein Eimer. Das sind sieben Eimer."
+      },
+      {
+       "id": "d.24",
+       "en": "This is a plate. These are eight plates.",
+       "lv": "Das ist ein Teller. Das sind acht Teller."
+      },
+      {
+       "id": "d.25",
+       "en": "This is a car. These are nine cars.",
+       "lv": "Das ist ein Auto. Das sind neun Autos."
+      },
+      {
+       "id": "d.26",
+       "en": "This is a sledge. These are ten sledges.",
+       "lv": "Das ist ein Schlitten. Das sind zehn Schlitten."
+      },
+      {
+       "id": "d.27",
+       "en": "What are the things like?",
+       "lv": "Wie sind die Dinge?"
+      },
+      {
+       "id": "d.28",
+       "en": "The hammer is small. The hammers are small.",
+       "lv": "Der Hammer ist klein. Die Hämmer sind klein."
+      },
+      {
+       "id": "d.29",
+       "en": "The lid is big. The lids are big.",
+       "lv": "Der Deckel ist groß. Die Deckel sind groß."
+      },
+      {
+       "id": "d.30",
+       "en": "The bucket is full. The buckets are full.",
+       "lv": "Der Eimer ist voll. Die Eimer sind voll."
+      },
+      {
+       "id": "d.31",
+       "en": "The plate is empty. The plates are empty.",
+       "lv": "Der Teller ist leer. Die Teller sind leer."
+      },
+      {
+       "id": "d.32",
+       "en": "The car is heavy. The cars are heavy.",
+       "lv": "Das Auto ist schwer. Die Autos sind schwer."
+      },
+      {
+       "id": "d.33",
+       "en": "The sledge is light. The sledges are light.",
+       "lv": "Der Schlitten ist leicht. Die Schlitten sind leicht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Wörter",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "there is, there are",
+       "lv": "es gibt, da ist",
+       "ipa": "dhear is, dhear ah"
+      },
+      {
+       "id": "v.3",
+       "en": "some",
+       "lv": "einige",
+       "ipa": "ßam"
+      },
+      {
+       "id": "v.4",
+       "en": "put down",
+       "lv": "hinlegen",
+       "ipa": "put daun"
+      },
+      {
+       "id": "v.5",
+       "en": "again",
+       "lv": "wieder",
+       "ipa": "eGEN"
+      },
+      {
+       "id": "v.6",
+       "en": "open",
+       "lv": "öffnen, aufmachen",
+       "ipa": "OUpen"
+      },
+      {
+       "id": "v.7",
+       "en": "the penknife",
+       "lv": "das Taschenmesser",
+       "ipa": "dhe PENnaif"
+      },
+      {
+       "id": "v.8",
+       "en": "sharpen",
+       "lv": "anspitzen",
+       "ipa": "SCHAHpen"
+      },
+      {
+       "id": "v.9",
+       "en": "he sharpens",
+       "lv": "er spitzt an",
+       "ipa": "hie SCHAHpens"
+      },
+      {
+       "id": "v.10",
+       "en": "sit down",
+       "lv": "sich setzen",
+       "ipa": "ßit daun"
+      },
+      {
+       "id": "v.11",
+       "en": "sits down",
+       "lv": "setzt sich",
+       "ipa": "ßitß daun"
+      },
+      {
+       "id": "v.12",
+       "en": "the key",
+       "lv": "der Schlüssel",
+       "ipa": "dhe kie"
+      },
+      {
+       "id": "v.13",
+       "en": "the window",
+       "lv": "das Fenster",
+       "ipa": "dhe UINdou"
+      },
+      {
+       "id": "v.14",
+       "en": "the board",
+       "lv": "die Tafel",
+       "ipa": "dhe bohd"
+      },
+      {
+       "id": "v.15",
+       "en": "the garden",
+       "lv": "der Garten",
+       "ipa": "dhe GAHden"
+      },
+      {
+       "id": "v.16",
+       "en": "the spoon",
+       "lv": "der Löffel",
+       "ipa": "dhe ßpuhn"
+      },
+      {
+       "id": "v.17",
+       "en": "count",
+       "lv": "zählen",
+       "ipa": "kaunt"
+      },
+      {
+       "id": "v.18",
+       "en": "the needle",
+       "lv": "die Nadel",
+       "ipa": "dhe NIEdl"
+      },
+      {
+       "id": "v.19",
+       "en": "what is this?",
+       "lv": "was ist das?",
+       "ipa": "uot is dhiß"
+      },
+      {
+       "id": "v.20",
+       "en": "the hammer",
+       "lv": "der Hammer",
+       "ipa": "dhe HÄma"
+      },
+      {
+       "id": "v.21",
+       "en": "the hammers",
+       "lv": "die Hämmer",
+       "ipa": "dhe HÄmas"
+      },
+      {
+       "id": "v.22",
+       "en": "the lid",
+       "lv": "der Deckel",
+       "ipa": "dhe lid"
+      },
+      {
+       "id": "v.23",
+       "en": "the plate",
+       "lv": "der Teller",
+       "ipa": "dhe plejt"
+      },
+      {
+       "id": "v.24",
+       "en": "the car",
+       "lv": "das Auto",
+       "ipa": "dhe kah"
+      },
+      {
+       "id": "v.25",
+       "en": "the sledge",
+       "lv": "der Schlitten",
+       "ipa": "dhe ßledsch"
+      },
+      {
+       "id": "v.26",
+       "en": "the thing",
+       "lv": "das Ding, die Sache",
+       "ipa": "dhe thing"
+      },
+      {
+       "id": "v.27",
+       "en": "the things",
+       "lv": "die Dinge, die Sachen",
+       "ipa": "dhe things"
+      },
+      {
+       "id": "v.28",
+       "en": "what are the things like?",
+       "lv": "wie sind die Dinge?",
+       "ipa": "uot ah dhe things laik"
+      },
+      {
+       "id": "v.29",
+       "en": "full",
+       "lv": "voll",
+       "ipa": "ful"
+      },
+      {
+       "id": "v.30",
+       "en": "empty",
+       "lv": "leer",
+       "ipa": "EMPti"
+      },
+      {
+       "id": "v.31",
+       "en": "heavy",
+       "lv": "schwer",
+       "ipa": "HEwi"
+      },
+      {
+       "id": "v.32",
+       "en": "light",
+       "lv": "leicht",
+       "ipa": "lait"
+      },
+      {
+       "id": "v.33",
+       "en": "the bucket",
+       "lv": "der Eimer",
+       "ipa": "dhe BAkit"
+      },
+      {
+       "id": "v.34",
+       "en": "how many?",
+       "lv": "wie viele?",
+       "ipa": "hau MEni"
+      },
+      {
+       "id": "v.35",
+       "en": "how many needles?",
+       "lv": "wie viele Nadeln?",
+       "ipa": "hau MEni NIEdls"
+      },
+      {
+       "id": "v.36",
+       "en": "here, there",
+       "lv": "hier, dort",
+       "ipa": "hia, dhea"
+      },
+      {
+       "id": "v.37",
+       "en": "all",
+       "lv": "alle",
+       "ipa": "ohl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprache",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Diphthonge spricht man in einer Silbe: *five* (faiw), *plate* (plejt), *count* (kaunt), *open* (OUpen)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Die Buchstaben gh in den Wörtern *eight* (ejt) und *light* (lait) spricht man nicht."
+      },
+      {
+       "id": "i.3",
+       "lv": "Die Länge des Vokals ändert das Wort. Unterscheide deshalb kurze und lange Vokale deutlich: *lid* (lid), *needle* (NIEdl); *full* (ful), *spoon* (ßpuhn)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Das Plural-s nach p, t, k, f spricht man stimmlos, wie ß: *plates* (plejtß). Nach Vokalen und stimmhaften Konsonanten klingt es stimmhaft, wie in „Sonne“: *keys* (kies), *spoons* (ßpuhns). Die Endung -es nach den Lauten ß, s, sch, tsch, dsch spricht man (is): *benches* (BENtschis)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "Zahlen 1–10",
+     "id": "g-num",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "one",
+       "lv": "eins",
+       "ipa": "uan"
+      },
+      {
+       "id": "g1.2",
+       "en": "two",
+       "lv": "zwei",
+       "ipa": "tuh"
+      },
+      {
+       "id": "g1.3",
+       "en": "three",
+       "lv": "drei",
+       "ipa": "thrie"
+      },
+      {
+       "id": "g1.4",
+       "en": "four",
+       "lv": "vier",
+       "ipa": "foh"
+      },
+      {
+       "id": "g1.5",
+       "en": "five",
+       "lv": "fünf",
+       "ipa": "faiw"
+      },
+      {
+       "id": "g1.6",
+       "en": "six",
+       "lv": "sechs",
+       "ipa": "ßikß"
+      },
+      {
+       "id": "g1.7",
+       "en": "seven",
+       "lv": "sieben",
+       "ipa": "SSEwn"
+      },
+      {
+       "id": "g1.8",
+       "en": "eight",
+       "lv": "acht",
+       "ipa": "ejt"
+      },
+      {
+       "id": "g1.9",
+       "en": "nine",
+       "lv": "neun",
+       "ipa": "nain"
+      },
+      {
+       "id": "g1.10",
+       "en": "ten",
+       "lv": "zehn",
+       "ipa": "ten"
+      }
+     ]
+    },
+    {
+     "title": "Eins: *one* und *a*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Für die Zahl eins sagt man *one*, und das Wort ist für alle Nomen gleich. Wenn die Anzahl nicht wichtig ist, sagt man *a* oder *an*: *a knife* — (irgend)ein Messer, *one knife* — ein (einziges) Messer."
+      },
+      {
+       "id": "g2.2",
+       "en": "one pupil",
+       "lv": "ein Schüler, eine Schülerin"
+      },
+      {
+       "id": "g2.3",
+       "en": "one child",
+       "lv": "ein Kind"
+      },
+      {
+       "id": "g2.4",
+       "en": "one needle",
+       "lv": "eine Nadel"
+      }
+     ]
+    },
+    {
+     "title": "*is* und *are*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Im Singular sagt man *is*, im Plural *are*. Genauso ist es bei *there is* und *there are*."
+      },
+      {
+       "id": "g3.2",
+       "en": "The pupil is small. The pupils are small.",
+       "lv": "Der Schüler ist klein. Die Schüler sind klein."
+      },
+      {
+       "id": "g3.3",
+       "en": "There is a key here. There are two keys here.",
+       "lv": "Hier ist ein Schlüssel. Hier sind zwei Schlüssel."
+      }
+     ]
+    },
+    {
+     "title": "Was ist das?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Im Deutschen sagt man „das ist“ und „das sind“. Im Englischen fragt man *What is this?* und antwortet im Singular mit *This is*, im Plural mit *These are*. Ein Geschlecht gibt es nicht."
+      },
+      {
+       "id": "g4.2",
+       "en": "This is a hammer.",
+       "lv": "Das ist ein Hammer."
+      },
+      {
+       "id": "g4.3",
+       "en": "This is a needle.",
+       "lv": "Das ist eine Nadel."
+      },
+      {
+       "id": "g4.4",
+       "en": "These are hammers.",
+       "lv": "Das sind Hämmer."
+      },
+      {
+       "id": "g4.5",
+       "en": "These are needles.",
+       "lv": "Das sind Nadeln."
+      },
+      {
+       "id": "g4.6",
+       "lv": "Man kann auch mit *It is* und *They are* antworten: *It is a hammer.* Mehr über *this* und *these* steht in Lektion 9."
+      }
+     ]
+    },
+    {
+     "title": "Der Schlitten",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Das deutsche Wort „Schlitten“ ist im Singular und im Plural gleich. Im Englischen hat *sledge* verschiedene Formen: *one sledge, ten sledges*."
+      }
+     ]
+    },
+    {
+     "title": "Plural",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Die meisten Wörter bekommen im Plural ein -s."
+      },
+      {
+       "id": "g6.2",
+       "en": "the plate → the plates",
+       "lv": "der Teller → die Teller"
+      },
+      {
+       "id": "g6.3",
+       "en": "the key → the keys",
+       "lv": "der Schlüssel → die Schlüssel"
+      },
+      {
+       "id": "g6.4",
+       "lv": "Nach s, x, sh und ch kommt -es dazu. Endet ein Wort auf Konsonant und y, schreibt man -ies. Bei einigen Wörtern steht statt f oder fe die Endung -ves."
+      },
+      {
+       "id": "g6.5",
+       "en": "the bench → the benches",
+       "lv": "die Bank → die Bänke"
+      },
+      {
+       "id": "g6.6",
+       "en": "the city → the cities",
+       "lv": "die Stadt → die Städte"
+      },
+      {
+       "id": "g6.7",
+       "en": "the knife → the knives",
+       "lv": "das Messer → die Messer"
+      },
+      {
+       "id": "g6.8",
+       "lv": "Den Plural einiger Wörter muss man einzeln lernen."
+      },
+      {
+       "id": "g6.9",
+       "en": "the child → the children",
+       "lv": "das Kind → die Kinder"
+      },
+      {
+       "id": "g6.10",
+       "en": "the man → the men",
+       "lv": "der Mann → die Männer"
+      },
+      {
+       "id": "g6.11",
+       "en": "the woman → the women",
+       "lv": "die Frau → die Frauen"
+      },
+      {
+       "id": "g6.12",
+       "lv": "*a* und *an* benutzt man im Plural nicht: *This is a car. — These are cars.*"
+      }
+     ]
+    },
+    {
+     "title": "Wie viele?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*how many?* benutzt man bei allen Nomen, die man zählen kann. Danach steht der Plural."
+      },
+      {
+       "id": "g7.2",
+       "en": "How many plates?",
+       "lv": "Wie viele Teller?"
+      },
+      {
+       "id": "g7.3",
+       "en": "How many needles?",
+       "lv": "Wie viele Nadeln?"
+      }
+     ]
+    },
+    {
+     "title": "*sit down* — sich setzen",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "*sit* heißt sitzen, *sit down* heißt sich setzen. Ein Wort für „sich“ sagt man hier im Englischen nicht."
+      },
+      {
+       "id": "g8.1",
+       "en": "I sit down",
+       "lv": "ich setze mich"
+      },
+      {
+       "id": "g8.2",
+       "en": "you sit down",
+       "lv": "du setzt dich"
+      },
+      {
+       "id": "g8.3",
+       "en": "he / she sits down",
+       "lv": "er / sie setzt sich"
+      },
+      {
+       "id": "g8.4",
+       "en": "we sit down",
+       "lv": "wir setzen uns"
+      },
+      {
+       "id": "g8.5",
+       "en": "you sit down",
+       "lv": "ihr setzt euch"
+      },
+      {
+       "id": "g8.6",
+       "en": "they sit down",
+       "lv": "sie setzen sich"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Übersetze",
+   "intro": "Sag es auf Englisch. Danach siehst du auf der Karte die Antwort.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Paul nimmt einen Bleistift und zeichnet.",
+       "en": "Paul takes a pencil and draws.",
+       "also": [
+        "Paul is taking a pencil and drawing.",
+        "Paul takes the pencil and draws."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Was zeichnet er?",
+       "en": "What is he drawing?",
+       "also": [
+        "What's he drawing?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Er zeichnet einen Eimer.",
+       "en": "He is drawing a bucket.",
+       "also": [
+        "He's drawing a bucket."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Wer zeichnet ein Auto?",
+       "en": "Who is drawing a car?",
+       "also": [
+        "Who's drawing a car?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Das Mädchen zeichnet einen Schlitten.",
+       "en": "The girl is drawing a sledge.",
+       "also": [
+        "The girl is drawing the sledge."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Wie viele Nadeln sind hier?",
+       "en": "How many needles are there here?",
+       "also": [
+        "How many needles are here?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hier sind sechs Nadeln.",
+       "en": "There are six needles here."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Wie viele Teller?",
+       "en": "How many plates?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ich nehme drei Nadeln.",
+       "en": "I am taking three needles.",
+       "also": [
+        "I'm taking three needles.",
+        "I take three needles."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ich lege zwei Nadeln hin.",
+       "en": "I am putting down two needles.",
+       "also": [
+        "I'm putting down two needles.",
+        "I am putting two needles down.",
+        "I put down two needles."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wer zählt die Messer und die Teller?",
+       "en": "Who is counting the knives and the plates?",
+       "also": [
+        "Who's counting the knives and the plates?",
+        "Who is counting the knives and plates?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Das ist ein Deckel.",
+       "en": "This is a lid.",
+       "also": [
+        "It is a lid.",
+        "It's a lid.",
+        "That is a lid.",
+        "That's a lid."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Das sind Deckel.",
+       "en": "These are lids.",
+       "also": [
+        "They are lids.",
+        "They're lids.",
+        "Those are lids."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Das ist ein Bleistift.",
+       "en": "This is a pencil.",
+       "also": [
+        "It is a pencil.",
+        "It's a pencil.",
+        "That is a pencil.",
+        "That's a pencil."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Das sind Bleistifte.",
+       "en": "These are pencils.",
+       "also": [
+        "They are pencils.",
+        "They're pencils.",
+        "Those are pencils."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Was macht der Lehrer?",
+       "en": "What is the teacher doing?",
+       "also": [
+        "What's the teacher doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Der Lehrer nimmt ein Messer und spitzt den Bleistift an.",
+       "en": "The teacher is taking a knife and sharpening the pencil.",
+       "also": [
+        "The teacher takes a knife and sharpens the pencil.",
+        "The teacher is taking a knife and sharpening a pencil."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Was ist das?",
+       "en": "What is this?",
+       "also": [
+        "What's this?",
+        "What is that?",
+        "What's that?",
+        "What is it?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Das ist ein Kugelschreiber.",
+       "en": "This is a pen.",
+       "also": [
+        "It is a pen.",
+        "It's a pen.",
+        "That is a pen.",
+        "That's a pen."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Wie ist der Kugelschreiber?",
+       "en": "What is the pen like?",
+       "also": [
+        "What's the pen like?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Der Kugelschreiber ist schwarz.",
+       "en": "The pen is black."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

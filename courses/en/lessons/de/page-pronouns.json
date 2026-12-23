@@ -1,0 +1,393 @@
+{
+ "id": "pagePronouns",
+ "title": "Pronomen",
+ "subtitle": "I, you, he …; me, you, him …; my, your, his …",
+ "intro": "Formen der Pronomen: wer? (Subjekt), wen? was? und wem? (Objekt), die Form nach einer Präposition und der Besitz.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Wer? — Subjekt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "en": "I",
+       "lv": "ich",
+       "ipa": "ai"
+      },
+      {
+       "id": "n.2",
+       "en": "you",
+       "lv": "du",
+       "ipa": "juh"
+      },
+      {
+       "id": "n.3",
+       "en": "he",
+       "lv": "er",
+       "ipa": "hie"
+      },
+      {
+       "id": "n.4",
+       "en": "she",
+       "lv": "sie",
+       "ipa": "schie"
+      },
+      {
+       "id": "n.5",
+       "en": "it",
+       "lv": "es; er, sie (Sache, Tier)",
+       "ipa": "it"
+      },
+      {
+       "id": "n.6",
+       "en": "we",
+       "lv": "wir",
+       "ipa": "uie"
+      },
+      {
+       "id": "n.7",
+       "en": "you",
+       "lv": "ihr; Sie (höflich)",
+       "ipa": "juh"
+      },
+      {
+       "id": "n.8",
+       "en": "they",
+       "lv": "sie (mehrere)",
+       "ipa": "dhej"
+      },
+      {
+       "id": "n.9",
+       "lv": "*you* bedeutet „du“, „ihr“ und auch das höfliche „Sie“. Was gemeint ist, erkennt man aus der Situation."
+      },
+      {
+       "id": "n.10",
+       "lv": "*they* sagt man für Männer, Frauen und Sachen, genau wie das deutsche „sie“ im Plural."
+      },
+      {
+       "id": "n.11",
+       "lv": "Für Sachen sagt man *it*, nicht *he* oder *she*: *The table is low. It is brown.* — Der Tisch ist niedrig. Er ist braun."
+      },
+      {
+       "id": "n.12",
+       "lv": "*I* schreibt man immer groß, *you* aber schreibt man mitten im Satz klein, auch in der höflichen Anrede."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Wen? Was? — direktes Objekt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "en": "me",
+       "lv": "mich",
+       "ipa": "mie"
+      },
+      {
+       "id": "a.2",
+       "en": "you",
+       "lv": "dich",
+       "ipa": "juh"
+      },
+      {
+       "id": "a.3",
+       "en": "him",
+       "lv": "ihn (einen Mann)",
+       "ipa": "him"
+      },
+      {
+       "id": "a.4",
+       "en": "her",
+       "lv": "sie (eine Frau)",
+       "ipa": "höh"
+      },
+      {
+       "id": "a.5",
+       "en": "it",
+       "lv": "es; ihn, sie (Sache, Tier)",
+       "ipa": "it"
+      },
+      {
+       "id": "a.6",
+       "en": "us",
+       "lv": "uns",
+       "ipa": "aß"
+      },
+      {
+       "id": "a.7",
+       "en": "you",
+       "lv": "ihr; Sie (höflich)",
+       "ipa": "juh"
+      },
+      {
+       "id": "a.8",
+       "en": "them",
+       "lv": "sie (mehrere)",
+       "ipa": "dhem"
+      },
+      {
+       "id": "a.9",
+       "lv": "*you* und *it* ändern sich nicht: Sie sind bei der Frage „wer?“ und bei der Frage „wen?“ gleich."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Wem? — indirektes Objekt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "Im Englischen sind die Formen für „wen?“ und „wem?“ gleich. *me* bedeutet sowohl „mich“ als auch „mir“."
+      },
+      {
+       "id": "d.1",
+       "en": "me",
+       "lv": "mir"
+      },
+      {
+       "id": "d.2",
+       "en": "you",
+       "lv": "dir"
+      },
+      {
+       "id": "d.3",
+       "en": "him",
+       "lv": "ihm"
+      },
+      {
+       "id": "d.4",
+       "en": "her",
+       "lv": "ihr"
+      },
+      {
+       "id": "d.5",
+       "en": "it",
+       "lv": "ihm, ihr (Sache, Tier)"
+      },
+      {
+       "id": "d.6",
+       "en": "us",
+       "lv": "uns"
+      },
+      {
+       "id": "d.7",
+       "en": "you",
+       "lv": "euch; Ihnen (höflich)"
+      },
+      {
+       "id": "d.8",
+       "en": "them",
+       "lv": "ihnen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Nach einer Präposition",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Nach einer Präposition (*for*, *with*, *to*, *from* …) benutzt man dieselben Formen: *me*, *him*, *her*, *us*, *them*."
+      },
+      {
+       "id": "p.1",
+       "en": "for me",
+       "lv": "mir"
+      },
+      {
+       "id": "p.2",
+       "en": "for you",
+       "lv": "für dich, für euch, für Sie"
+      },
+      {
+       "id": "p.3",
+       "en": "for him, for her",
+       "lv": "ihm, ihr"
+      },
+      {
+       "id": "p.4",
+       "en": "for us",
+       "lv": "uns"
+      },
+      {
+       "id": "p.5",
+       "en": "for them",
+       "lv": "ihnen"
+      },
+      {
+       "id": "p.6",
+       "en": "with me, with you",
+       "lv": "mit mir, mit dir (Lektion 17)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mans",
+   "title": "Wessen? — Besitz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "m.0",
+       "lv": "Diese Wörter stehen vor dem Nomen und ändern sich nicht: *my book* — mein Buch, *my books* — meine Bücher. Ein Artikel steht dann nicht."
+      },
+      {
+       "id": "m.1",
+       "en": "my",
+       "lv": "mein, meine",
+       "ipa": "mai"
+      },
+      {
+       "id": "m.2",
+       "en": "your",
+       "lv": "dein, deine; euer, eure; Ihr, Ihre",
+       "ipa": "joh"
+      },
+      {
+       "id": "m.3",
+       "en": "his",
+       "lv": "sein, seine (von einem Mann)",
+       "ipa": "his"
+      },
+      {
+       "id": "m.4",
+       "en": "her",
+       "lv": "ihr, ihre (von einer Frau)",
+       "ipa": "höh"
+      },
+      {
+       "id": "m.5",
+       "en": "its",
+       "lv": "sein, seine; ihr, ihre (von einer Sache, einem Tier)",
+       "ipa": "itß"
+      },
+      {
+       "id": "m.6",
+       "en": "our",
+       "lv": "unser, unsere",
+       "ipa": "aua"
+      },
+      {
+       "id": "m.7",
+       "en": "their",
+       "lv": "ihr, ihre (von mehreren)",
+       "ipa": "dhea"
+      },
+      {
+       "id": "m.8",
+       "lv": "*her* hat drei Bedeutungen: sie, ihr und ihr / ihre (Besitz). *I see her.* — Ich sehe sie. *I am helping her.* — Ich helfe ihr. *her book* — ihr Buch"
+      },
+      {
+       "id": "m.9",
+       "lv": "Verwechsle nicht: *its* — sein, ihr; *it's* = *it is* — es ist."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Wie wählt man die richtige Form?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "I, he, she, we, they",
+       "lv": "wer tut etwas? — Subjekt, vor dem Verb"
+      },
+      {
+       "id": "k.2",
+       "en": "me, him, her, us, them",
+       "lv": "wen? was? wem? — Objekt, nach dem Verb oder einer Präposition"
+      },
+      {
+       "id": "k.3",
+       "en": "my, his, her, our, their",
+       "lv": "wessen? — Besitz, vor dem Nomen"
+      },
+      {
+       "id": "k.4",
+       "lv": "Das Subjekt darf man im Englischen nicht weglassen (außer im Imperativ: *Come!*): *I am singing.* — Ich singe."
+      },
+      {
+       "id": "k.5",
+       "lv": "Das Objekt steht nach dem Verb, nicht davor: *I see you.* — Ich sehe dich."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Beispiele",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "en": "I see you.",
+       "lv": "Ich sehe dich."
+      },
+      {
+       "id": "e.2",
+       "en": "I see him.",
+       "lv": "Ich sehe ihn (den Mann)."
+      },
+      {
+       "id": "e.3",
+       "en": "I see her.",
+       "lv": "Ich sehe sie (die Frau)."
+      },
+      {
+       "id": "e.4",
+       "en": "I am helping you.",
+       "lv": "Ich helfe dir."
+      },
+      {
+       "id": "e.5",
+       "en": "I am giving him a book.",
+       "lv": "Ich gebe ihm ein Buch."
+      },
+      {
+       "id": "e.6",
+       "en": "We thank you.",
+       "lv": "Wir danken euch."
+      },
+      {
+       "id": "e.7",
+       "en": "I like soup.",
+       "lv": "Mir schmeckt die Suppe."
+      },
+      {
+       "id": "e.9",
+       "en": "We like you.",
+       "lv": "Wir mögen euch."
+      },
+      {
+       "id": "e.8",
+       "lv": "Vorsicht bei *like*: Im Deutschen sagt man „mir schmeckt“, aber im Englischen ist das Subjekt *I*, nicht *me*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

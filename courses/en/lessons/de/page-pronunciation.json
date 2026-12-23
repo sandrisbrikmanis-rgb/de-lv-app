@@ -1,0 +1,663 @@
+{
+ "id": "pagePronunciation",
+ "title": "Aussprache: Vokale und Betonung",
+ "subtitle": "Kurze und lange Vokale; Diphthonge; der unbetonte Vokal; Betonung",
+ "intro": "Im Englischen kann man ein und denselben Buchstaben verschieden aussprechen. Lerne deshalb jedes Wort zusammen mit der Aussprache und der betonten Silbe.",
+ "sections": [
+  {
+   "key": "isie",
+   "title": "Kurze Vokale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Die Aussprache in Klammern ist ungefähr und mit deutschen Buchstaben geschrieben. Die betonte Silbe ist großgeschrieben. Das Zeichen ä ist ein kurzes, sehr offenes ä, offener als in „Äpfel“. Ein einfaches s ist immer stimmhaft wie in „Sonne“, ß ist stimmlos wie in „Straße“ (großgeschrieben SS), auch in ßt und ßp. Ein u vor einem anderen Vokal steht für das englische w, das Zeichen w klingt wie in „Wasser“. Das Zeichen ou liest man wie ein o mit einem kurzen u danach (nicht wie in „Tour“), ej wie ein e mit kurzem j danach. Die Zeichen th und dh sind die Laute mit der Zungenspitze an den oberen Schneidezähnen, stimmlos und stimmhaft."
+      },
+      {
+       "id": "v.1",
+       "en": "man",
+       "lv": "der Mann",
+       "ipa": "män"
+      },
+      {
+       "id": "v.2",
+       "en": "bed",
+       "lv": "das Bett",
+       "ipa": "bed"
+      },
+      {
+       "id": "v.3",
+       "en": "sit",
+       "lv": "sitzen",
+       "ipa": "ßit"
+      },
+      {
+       "id": "v.4",
+       "en": "not",
+       "lv": "nicht",
+       "ipa": "not"
+      },
+      {
+       "id": "v.5",
+       "en": "clock",
+       "lv": "die Uhr",
+       "ipa": "klok"
+      },
+      {
+       "id": "v.6",
+       "en": "but",
+       "lv": "aber",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.7",
+       "en": "book",
+       "lv": "das Buch",
+       "ipa": "buk"
+      },
+      {
+       "id": "v.8",
+       "lv": "In Großbritannien haben die Wörter *not* und *clock* ein kurzes, offenes o."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "garie",
+   "title": "Lange Vokale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "Lange Vokale schreiben wir mit einem h nach dem Vokal, das lange i mit ie: ah, öh, ie, oh, uh. Dieses h spricht man nicht."
+      },
+      {
+       "id": "g.1",
+       "en": "see",
+       "lv": "sehen",
+       "ipa": "ßie"
+      },
+      {
+       "id": "g.2",
+       "en": "blue",
+       "lv": "blau",
+       "ipa": "bluh"
+      },
+      {
+       "id": "g.3",
+       "en": "car",
+       "lv": "das Auto",
+       "ipa": "kah"
+      },
+      {
+       "id": "g.4",
+       "en": "door",
+       "lv": "die Tür",
+       "ipa": "doh"
+      },
+      {
+       "id": "g.5",
+       "en": "girl",
+       "lv": "das Mädchen",
+       "ipa": "göhl"
+      },
+      {
+       "id": "g.6",
+       "en": "word",
+       "lv": "das Wort",
+       "ipa": "uöhd"
+      },
+      {
+       "id": "g.7",
+       "lv": "In Großbritannien spricht man das r in diesen Wörtern nicht, es verlängert nur den Vokal. Der Laut öh in den Wörtern *girl* und *word* ist kein richtiges deutsches ö: Die Zunge liegt in der Mitte des Mundes, die Lippen sind nicht gerundet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pari",
+   "title": "Der Laut ändert die Bedeutung",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Diese Wörter unterscheiden sich nur durch den Vokal, sprich sie deshalb sorgfältig aus."
+      },
+      {
+       "id": "p.1",
+       "en": "ship — sheep",
+       "lv": "das Schiff — das Schaf",
+       "ipa": "schip — schiep"
+      },
+      {
+       "id": "p.2",
+       "en": "live — leave",
+       "lv": "leben, wohnen — wegfahren, verlassen",
+       "ipa": "liw — liew"
+      },
+      {
+       "id": "p.3",
+       "en": "full — fool",
+       "lv": "voll — der Dummkopf",
+       "ipa": "ful — fuhl"
+      },
+      {
+       "id": "p.4",
+       "en": "man — men",
+       "lv": "der Mann — die Männer",
+       "ipa": "män — men"
+      },
+      {
+       "id": "p.5",
+       "en": "cat — cut",
+       "lv": "die Katze — schneiden",
+       "ipa": "kät — kat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Diphthonge",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.1",
+       "en": "say",
+       "lv": "sagen",
+       "ipa": "ßej"
+      },
+      {
+       "id": "w.2",
+       "en": "name",
+       "lv": "das Wort",
+       "ipa": "nejm"
+      },
+      {
+       "id": "w.3",
+       "en": "my",
+       "lv": "mein, meine",
+       "ipa": "mai"
+      },
+      {
+       "id": "w.4",
+       "en": "go",
+       "lv": "gehen",
+       "ipa": "gou"
+      },
+      {
+       "id": "w.5",
+       "en": "now",
+       "lv": "jetzt",
+       "ipa": "nau"
+      },
+      {
+       "id": "w.6",
+       "en": "boy",
+       "lv": "der Junge",
+       "ipa": "boi"
+      },
+      {
+       "id": "w.7",
+       "en": "here",
+       "lv": "hier",
+       "ipa": "hia"
+      },
+      {
+       "id": "w.8",
+       "en": "chair",
+       "lv": "der Stuhl",
+       "ipa": "tschea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "neuzsverts",
+   "title": "Der unbetonte Vokal",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "In einer unbetonten Silbe ist der Vokal oft sehr kurz und undeutlich, egal welcher Buchstabe dort steht, wie das e am Ende von „bitte“. In Klammern schreiben wir ihn als e oder a."
+      },
+      {
+       "id": "x.1",
+       "en": "about",
+       "lv": "über; ungefähr",
+       "ipa": "eBAUT"
+      },
+      {
+       "id": "x.2",
+       "en": "teacher",
+       "lv": "der Lehrer, die Lehrerin",
+       "ipa": "TIEtscha"
+      },
+      {
+       "id": "x.3",
+       "en": "banana",
+       "lv": "die Banane",
+       "ipa": "beNAHna"
+      },
+      {
+       "id": "x.4",
+       "en": "lemon",
+       "lv": "die Zitrone",
+       "ipa": "LEmen"
+      },
+      {
+       "id": "x.5",
+       "en": "a cup of tea",
+       "lv": "eine Tasse Tee",
+       "ipa": "e kap ew tie"
+      },
+      {
+       "id": "x.6",
+       "lv": "Auch die kleinen Wörter *a*, *the*, *of*, *to*, *and* spricht man im Satz meistens kurz und schwach."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "e",
+   "title": "Das stumme e am Wortende",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.0",
+       "lv": "Den Buchstaben e am Wortende spricht man meistens nicht. Der Vokal davor klingt oft genauso wie der Name des Buchstabens im englischen Alphabet."
+      },
+      {
+       "id": "e.1",
+       "en": "hat — hate",
+       "lv": "der Hut — hassen",
+       "ipa": "hät — hejt"
+      },
+      {
+       "id": "e.2",
+       "en": "win — wine",
+       "lv": "gewinnen — der Wein",
+       "ipa": "uin — uain"
+      },
+      {
+       "id": "e.3",
+       "en": "not — note",
+       "lv": "nicht — die Notiz",
+       "ipa": "not — nout"
+      },
+      {
+       "id": "e.4",
+       "en": "cut — cute",
+       "lv": "schneiden — süß, niedlich",
+       "ipa": "kat — kjuht"
+      },
+      {
+       "id": "e.5",
+       "lv": "Es gibt Ausnahmen: *come* (kam), *have* (häw), *give* (giw), *love* (law)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "burti",
+   "title": "Die häufigsten Buchstabenverbindungen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.1",
+       "en": "tree, read",
+       "lv": "der Baum, lesen — ee, ea",
+       "ipa": "trie, ried"
+      },
+      {
+       "id": "b.2",
+       "en": "school, book",
+       "lv": "die Schule, das Buch — oo ist lang oder kurz",
+       "ipa": "ßkuhl, buk"
+      },
+      {
+       "id": "b.3",
+       "en": "rain, day",
+       "lv": "der Regen, der Tag — ai, ay",
+       "ipa": "rejn, dej"
+      },
+      {
+       "id": "b.4",
+       "en": "night, light",
+       "lv": "die Nacht, das Licht — igh",
+       "ipa": "nait, lait"
+      },
+      {
+       "id": "b.5",
+       "en": "house, brown",
+       "lv": "das Haus, braun — ou, ow",
+       "ipa": "hauß, braun"
+      },
+      {
+       "id": "b.6",
+       "en": "snow, boat",
+       "lv": "der Schnee, das Boot — ow, oa",
+       "ipa": "ßnou, bout"
+      },
+      {
+       "id": "b.7",
+       "en": "draw, autumn",
+       "lv": "zeichnen, der Herbst — aw, au",
+       "ipa": "droh, OHtem"
+      },
+      {
+       "id": "b.8",
+       "en": "bird, nurse",
+       "lv": "der Vogel, die Krankenschwester — ir, ur",
+       "ipa": "böhd, nöhß"
+      },
+      {
+       "id": "b.9",
+       "lv": "Auch hier gibt es Ausnahmen: *bread* (bred) — das Brot, *friend* (frend) — der Freund."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Der Buchstabe a in den Wörtern *ask*, *bath*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "In mehreren häufigen Wörtern sagt man in Großbritannien ein langes a (ah), in den USA aber ein offenes ä."
+      },
+      {
+       "id": "a.1",
+       "en": "ask",
+       "lv": "fragen",
+       "ipa": "ahßk"
+      },
+      {
+       "id": "a.2",
+       "en": "bath",
+       "lv": "das Bad, die Badewanne",
+       "ipa": "bahth"
+      },
+      {
+       "id": "a.3",
+       "en": "class",
+       "lv": "die Klasse",
+       "ipa": "klahß"
+      },
+      {
+       "id": "a.4",
+       "en": "dance",
+       "lv": "tanzen",
+       "ipa": "dahnß"
+      },
+      {
+       "id": "a.5",
+       "en": "half",
+       "lv": "die Hälfte",
+       "ipa": "hahf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Wo liegt die Betonung?",
+   "groups": [
+    {
+     "title": "1. Nomen und Adjektive mit zwei Silben",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Die Betonung liegt meistens auf der ersten Silbe, wie bei vielen deutschen Wörtern."
+      },
+      {
+       "id": "u1.1",
+       "en": "table",
+       "lv": "der Tisch",
+       "ipa": "TEJbl"
+      },
+      {
+       "id": "u1.2",
+       "en": "garden",
+       "lv": "der Garten",
+       "ipa": "GAHden"
+      },
+      {
+       "id": "u1.3",
+       "en": "happy",
+       "lv": "glücklich",
+       "ipa": "HÄpi"
+      }
+     ]
+    },
+    {
+     "title": "2. Verben mit zwei Silben",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Die Betonung liegt oft auf der zweiten Silbe, aber nicht immer: Bei *answer* und *listen* liegt sie auf der ersten."
+      },
+      {
+       "id": "u2.1",
+       "en": "begin",
+       "lv": "beginnen",
+       "ipa": "biGIN"
+      },
+      {
+       "id": "u2.2",
+       "en": "forget",
+       "lv": "vergessen",
+       "ipa": "feGET"
+      },
+      {
+       "id": "u2.3",
+       "en": "repeat",
+       "lv": "wiederholen",
+       "ipa": "riPIET"
+      }
+     ]
+    },
+    {
+     "title": "3. Wörter auf -tion und -ic",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Die Betonung liegt fast immer direkt vor dieser Endung."
+      },
+      {
+       "id": "u3.1",
+       "en": "station",
+       "lv": "der Bahnhof, die Station",
+       "ipa": "SSTEJschn"
+      },
+      {
+       "id": "u3.2",
+       "en": "information",
+       "lv": "die Information",
+       "ipa": "infeMEJschn"
+      },
+      {
+       "id": "u3.3",
+       "en": "music",
+       "lv": "die Musik",
+       "ipa": "MJUHsik"
+      }
+     ]
+    },
+    {
+     "title": "4. Zusammengesetzte Wörter",
+     "items": [
+      {
+       "id": "u4.0",
+       "lv": "Bei Nomen, die aus zwei Wörtern bestehen, liegt die Betonung meistens auf dem ersten Teil."
+      },
+      {
+       "id": "u4.1",
+       "en": "bedroom",
+       "lv": "das Schlafzimmer",
+       "ipa": "BEDruhm"
+      },
+      {
+       "id": "u4.2",
+       "en": "homework",
+       "lv": "die Hausaufgabe",
+       "ipa": "HOUMuöhk"
+      }
+     ]
+    },
+    {
+     "title": "5. Die Betonung ändert die Bedeutung",
+     "items": [
+      {
+       "id": "u5.1",
+       "en": "a present — to present",
+       "lv": "das Geschenk — vorstellen, überreichen",
+       "ipa": "e PREsnt — tu priSENT"
+      },
+      {
+       "id": "u5.2",
+       "en": "a record — to record",
+       "lv": "der Rekord; die Aufnahme — aufnehmen",
+       "ipa": "e REkohd — tu riKOHD"
+      },
+      {
+       "id": "u5.3",
+       "en": "thirteen — thirty",
+       "lv": "dreizehn — dreißig",
+       "ipa": "thöhTIEN — THÖHti"
+      },
+      {
+       "id": "u5.4",
+       "lv": "Im Englischen schreibt man keine Betonungszeichen, und die Regeln haben Ausnahmen. Lerne die Betonung zusammen mit dem Wort."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gbusa",
+   "title": "In Großbritannien und in den USA",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.0",
+       "lv": "Die wichtigsten Unterschiede zwischen der britischen und der amerikanischen Aussprache. Beide sind richtig, aber entscheide dich für eine."
+      },
+      {
+       "id": "z.1",
+       "en": "door",
+       "lv": "die Tür: in Großbritannien (doh), in den USA (dohr)"
+      },
+      {
+       "id": "z.2",
+       "en": "not",
+       "lv": "nicht: in Großbritannien (not), in den USA (naht)"
+      },
+      {
+       "id": "z.3",
+       "en": "ask",
+       "lv": "fragen: in Großbritannien (ahßk), in den USA (äßk)"
+      },
+      {
+       "id": "z.4",
+       "en": "new",
+       "lv": "neu: in Großbritannien (njuh), in den USA (nuh)"
+      },
+      {
+       "id": "z.5",
+       "en": "water",
+       "lv": "das Wasser: in Großbritannien (UOHta), in den USA (UOHder)"
+      },
+      {
+       "id": "z.6",
+       "en": "tomato",
+       "lv": "die Tomate: in Großbritannien (teMAHtou), in den USA (teMEJdou)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Hinweise zur Aussprache aus Lektion 1 und 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "*come* (kam): Das o klingt hier wie ein kurzes a, das e am Ende spricht man nicht."
+      },
+      {
+       "id": "l.2",
+       "lv": "*go* (gou), aber *do* (duh): ein Buchstabe, zwei Laute."
+      },
+      {
+       "id": "l.3",
+       "lv": "*goes* (gous), aber *does* (das)."
+      },
+      {
+       "id": "l.4",
+       "lv": "*work* (uöhk): or klingt nach w oft wie ein langes öh."
+      },
+      {
+       "id": "l.5",
+       "lv": "*ask* (ahßk) und *answer* (AHNßa): langes a. Den Buchstaben w im Wort *answer* spricht man nicht."
+      },
+      {
+       "id": "l.6",
+       "lv": "*draw* (droh): aw klingt wie ein langes o."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Zusammenfassung",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "Länge und Klang des Vokals ändern die Bedeutung: *ship* — *sheep*, *man* — *men*."
+      },
+      {
+       "id": "s.2",
+       "lv": "Einen unbetonten Vokal spricht man kurz und undeutlich: *about*, *teacher*."
+      },
+      {
+       "id": "s.3",
+       "lv": "Das stumme e am Ende ändert den Vokal davor: *hat* — *hate*."
+      },
+      {
+       "id": "s.4",
+       "lv": "Bei Nomen liegt die Betonung häufiger am Anfang, bei Verben oft auf der zweiten Silbe."
+      },
+      {
+       "id": "s.5",
+       "lv": "In Großbritannien spricht man r nach einem Vokal nicht, wenn kein anderer Vokal folgt: *car* (kah), *door* (doh)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

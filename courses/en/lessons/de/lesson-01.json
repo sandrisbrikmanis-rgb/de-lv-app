@@ -1,0 +1,567 @@
+{
+ "id": "lesson1",
+ "title": "Lektion 1",
+ "subtitle": "Verben im Präsens, Wortschatz, Grammatik und Übersetzung",
+ "intro": "Erste Lektion: Verben im Präsens, Wortschatz, Aussprache, Grammatik und Übersetzung.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Verben im Präsens",
+   "intro": "Verben und ihre Formen im Präsens.",
+   "groups": [
+    {
+     "title": "*come* — kommen",
+     "items": [
+      {
+       "id": "k1.1",
+       "en": "I come",
+       "lv": "ich komme"
+      },
+      {
+       "id": "k1.2",
+       "en": "you come",
+       "lv": "du kommst"
+      },
+      {
+       "id": "k1.3",
+       "en": "he / she comes",
+       "lv": "er / sie kommt"
+      },
+      {
+       "id": "k1.4",
+       "en": "we come",
+       "lv": "wir kommen"
+      },
+      {
+       "id": "k1.5",
+       "en": "you come",
+       "lv": "ihr kommt"
+      },
+      {
+       "id": "k1.6",
+       "en": "they come",
+       "lv": "sie kommen"
+      }
+     ]
+    },
+    {
+     "title": "*go* — gehen",
+     "items": [
+      {
+       "id": "k2.1",
+       "en": "I go",
+       "lv": "ich gehe"
+      },
+      {
+       "id": "k2.2",
+       "en": "you go",
+       "lv": "du gehst"
+      },
+      {
+       "id": "k2.3",
+       "en": "he / she goes",
+       "lv": "er / sie geht"
+      },
+      {
+       "id": "k2.4",
+       "en": "we go",
+       "lv": "wir gehen"
+      },
+      {
+       "id": "k2.5",
+       "en": "you go",
+       "lv": "ihr geht"
+      },
+      {
+       "id": "k2.6",
+       "en": "they go",
+       "lv": "sie gehen"
+      }
+     ]
+    },
+    {
+     "title": "*stand* — stehen",
+     "items": [
+      {
+       "id": "k3.1",
+       "en": "I stand",
+       "lv": "ich stehe"
+      },
+      {
+       "id": "k3.2",
+       "en": "you stand",
+       "lv": "du stehst"
+      },
+      {
+       "id": "k3.3",
+       "en": "he / she stands",
+       "lv": "er / sie steht"
+      },
+      {
+       "id": "k3.4",
+       "en": "we stand",
+       "lv": "wir stehen"
+      },
+      {
+       "id": "k3.5",
+       "en": "you stand",
+       "lv": "ihr steht"
+      },
+      {
+       "id": "k3.6",
+       "en": "they stand",
+       "lv": "sie stehen"
+      }
+     ]
+    },
+    {
+     "title": "*sing* — singen",
+     "items": [
+      {
+       "id": "k4.1",
+       "en": "I sing",
+       "lv": "ich singe"
+      },
+      {
+       "id": "k4.2",
+       "en": "you sing",
+       "lv": "du singst"
+      },
+      {
+       "id": "k4.3",
+       "en": "he / she sings",
+       "lv": "er / sie singt"
+      },
+      {
+       "id": "k4.4",
+       "en": "we sing",
+       "lv": "wir singen"
+      },
+      {
+       "id": "k4.5",
+       "en": "you sing",
+       "lv": "ihr singt"
+      },
+      {
+       "id": "k4.6",
+       "en": "they sing",
+       "lv": "sie singen"
+      }
+     ]
+    },
+    {
+     "title": "Beispiele",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Für das, was genau jetzt geschieht, benutzt man im Englischen *am*, *is* oder *are* und das Verb mit -ing. Die Erklärung steht im Abschnitt „Grammatik“."
+      },
+      {
+       "id": "p.1",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Stehst du? Ja, ich stehe."
+      },
+      {
+       "id": "p.2",
+       "en": "Is Albert standing? Yes, he is standing.",
+       "lv": "Steht Albert? Ja, er steht."
+      },
+      {
+       "id": "p.3",
+       "en": "Is Martha standing? Yes, she is standing.",
+       "lv": "Steht Martha? Ja, sie steht."
+      },
+      {
+       "id": "p.4",
+       "en": "Who is coming and singing? Albert and Martha are coming and singing.",
+       "lv": "Wer kommt und singt? Albert und Martha kommen und singen."
+      },
+      {
+       "id": "p.5",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Geht ihr? Ja, wir gehen."
+      },
+      {
+       "id": "p.6",
+       "en": "Who is standing and singing? Albert and Martha are standing and singing.",
+       "lv": "Wer steht und singt? Albert und Martha stehen und singen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Wortschatz",
+   "intro": "Die ungefähre Aussprache der Wörter steht in Klammern, mit deutschen Buchstaben. Hat ein Wort mehrere Silben, ist die betonte Silbe großgeschrieben. Das gilt auch für alle weiteren Lektionen. Lies die Zeichen so: ah, oh, uh, öh und ie sind lange Vokale. Ein einfaches s ist immer stimmhaft wie in „Sonne“, ß ist immer stimmlos wie in „Straße“ (großgeschrieben SS). Auch ßt und ßp liest man mit ß, nie mit sch. Das Zeichen w klingt wie in „Wasser“, ej wie ein e mit kurzem j danach, ou wie ein o mit einem kurzen u danach (nicht wie in „Tour“), dsch wie in „Dschungel“.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "we",
+       "lv": "wir",
+       "ipa": "uie"
+      },
+      {
+       "id": "v.2",
+       "lv": "Den Buchstaben w spricht man wie ein ganz kurzes u mit gerundeten Lippen, nicht wie das deutsche w. In Klammern schreiben wir dafür u."
+      },
+      {
+       "id": "v.3",
+       "en": "come",
+       "lv": "kommen",
+       "ipa": "kam"
+      },
+      {
+       "id": "v.4",
+       "en": "go",
+       "lv": "gehen",
+       "ipa": "gou"
+      },
+      {
+       "id": "v.5",
+       "en": "stand",
+       "lv": "stehen",
+       "ipa": "ßtänd"
+      },
+      {
+       "id": "v.6",
+       "en": "sing",
+       "lv": "singen",
+       "ipa": "ßing"
+      },
+      {
+       "id": "v.7",
+       "en": "you come",
+       "lv": "du kommst",
+       "ipa": "juh kam"
+      },
+      {
+       "id": "v.8",
+       "en": "he comes",
+       "lv": "er kommt",
+       "ipa": "hie kams"
+      },
+      {
+       "id": "v.9",
+       "en": "she comes",
+       "lv": "sie kommt",
+       "ipa": "schie kams"
+      },
+      {
+       "id": "v.10",
+       "en": "who?",
+       "lv": "wer?",
+       "ipa": "huh"
+      },
+      {
+       "id": "v.11",
+       "en": "yes",
+       "lv": "ja",
+       "ipa": "jeß"
+      },
+      {
+       "id": "v.12",
+       "en": "and",
+       "lv": "und",
+       "ipa": "änd"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprache",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Die richtige Aussprache der Wörter ist in den Lektionen mit deutschen Buchstaben angegeben."
+      },
+      {
+       "id": "i.2",
+       "lv": "Im Englischen schreibt man Wörter oft anders, als man sie spricht. Lerne deshalb die Aussprache zusammen mit dem Wort: *come* (kam), *who* (huh)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Das Zeichen ä in Klammern ist ein kurzes, sehr offenes ä, offener als in „Äpfel“: *stand* (ßtänd), *and* (änd)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Die Buchstaben ng am Wortende spricht man als einen einzigen Laut durch die Nase, das g hört man nicht extra, wie im deutschen „Ding“: *sing* (ßing), *singing* (SSINGing)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "Infinitiv",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Die Grundform des Verbs. Im Englischen hat sie keine besondere Endung. Nach anderen Verben und in Wörterlisten steht oft *to* davor."
+      },
+      {
+       "id": "g1.2",
+       "en": "to come, to go, to stand, to sing",
+       "lv": "kommen, gehen, stehen, singen"
+      }
+     ]
+    },
+    {
+     "title": "Endungen im Präsens",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Im einfachen Präsens steht bei fast allen Personen die Grundform. Die Endung -s kommt nur dazu, wenn das Subjekt *he*, *she*, *it* oder eine einzelne Person oder Sache ist: *he sings*, *Martha sings*."
+      },
+      {
+       "id": "g2.2",
+       "en": "sing",
+       "lv": "ich singe, du singst, wir singen, ihr singt, sie singen"
+      },
+      {
+       "id": "g2.3",
+       "en": "sing + s = sings",
+       "lv": "er / sie singt"
+      },
+      {
+       "id": "g2.4",
+       "en": "go + es = goes",
+       "lv": "er / sie geht"
+      },
+      {
+       "id": "g2.5",
+       "lv": "Dieses Präsens (*I sing*) benutzt man für das, was oft, gewöhnlich oder immer geschieht: *Martha sings.* — Martha singt (sie tut das regelmäßig)."
+      }
+     ]
+    },
+    {
+     "title": "Was geschieht genau jetzt?",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Für das, was in diesem Moment geschieht, sagt man: *am*, *is* oder *are* + Verb mit -ing. Im Deutschen steht in beiden Fällen dasselbe Präsens, oft mit „gerade“."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am singing",
+       "lv": "ich singe (gerade)"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are singing",
+       "lv": "du singst (gerade)"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is singing",
+       "lv": "er / sie singt (gerade)"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are singing",
+       "lv": "wir singen (gerade)"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are singing",
+       "lv": "ihr singt (gerade)"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are singing",
+       "lv": "sie singen (gerade)"
+      },
+      {
+       "id": "g3.8",
+       "lv": "Das e am Ende von *come* fällt vor -ing weg: *come* → *coming*."
+      },
+      {
+       "id": "g3.9",
+       "lv": "Im Gespräch benutzt man Kurzformen: *I'm*, *you're*, *he's*, *she's*, *we're*, *they're*."
+      }
+     ]
+    },
+    {
+     "title": "Fragesätze",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Wenn im Satz *am*, *is* oder *are* steht, stellt man dieses Wort in der Frage vor die Person."
+      },
+      {
+       "id": "g4.2",
+       "en": "You are coming. Are you coming?",
+       "lv": "Du kommst. Kommst du?"
+      },
+      {
+       "id": "g4.3",
+       "en": "He is singing. Is he singing?",
+       "lv": "Er singt. Singt er?"
+      },
+      {
+       "id": "g4.4",
+       "lv": "Im einfachen Präsens beginnt die Frage mit *do*, bei *he* oder *she* aber mit *does*. Das Verb steht dann ohne -s."
+      },
+      {
+       "id": "g4.5",
+       "en": "You sing. Do you sing?",
+       "lv": "Du singst. Singst du?"
+      },
+      {
+       "id": "g4.6",
+       "en": "He sings. Does he sing?",
+       "lv": "Er singt. Singt er?"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Fragt man mit *who* — wer?, bleibt die Wortstellung gleich: *Who is singing?* — Wer singt?"
+      }
+     ]
+    },
+    {
+     "title": "Das Personalpronomen darf man nicht weglassen",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Wie im Deutschen muss man auch im Englischen die Person immer nennen, denn die Endung zeigt sie nicht: *I am coming.*"
+      },
+      {
+       "id": "g5.2",
+       "en": "Are you coming? Yes, I am coming.",
+       "lv": "Kommst du? Ja, ich komme."
+      }
+     ]
+    },
+    {
+     "title": "Unterschied zwischen den Personen",
+     "items": [
+      {
+       "id": "g6.1",
+       "en": "he comes",
+       "lv": "er kommt"
+      },
+      {
+       "id": "g6.2",
+       "en": "she comes",
+       "lv": "sie kommt"
+      },
+      {
+       "id": "g6.3",
+       "en": "they come",
+       "lv": "sie kommen (Männer oder Frauen)"
+      },
+      {
+       "id": "g6.4",
+       "lv": "*you* bedeutet „du“, „ihr“ und auch das höfliche „Sie“. Was gemeint ist, erkennt man aus der Situation."
+      },
+      {
+       "id": "g6.5",
+       "lv": "*I* — ich — schreibt man immer groß, auch mitten im Satz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Übersetze",
+   "intro": "Sag auf Englisch, was genau jetzt geschieht. Danach siehst du auf der Karte die Antwort.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kommst du?",
+       "en": "Are you coming?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ja, ich komme.",
+       "en": "Yes, I am coming.",
+       "also": [
+        "Yes, I'm coming."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wer singt?",
+       "en": "Who is singing?",
+       "also": [
+        "Who's singing?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Martha singt.",
+       "en": "Martha is singing."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Gehen sie?",
+       "en": "Are they going?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ja, sie gehen.",
+       "en": "Yes, they are going.",
+       "also": [
+        "Yes, they're going."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Steht er?",
+       "en": "Is he standing?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ja, er steht.",
+       "en": "Yes, he is standing.",
+       "also": [
+        "Yes, he's standing."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Wir gehen.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Geht ihr?",
+       "en": "Are you going?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Albert und Martha kommen und gehen.",
+       "en": "Albert and Martha are coming and going."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

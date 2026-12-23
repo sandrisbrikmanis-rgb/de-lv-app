@@ -1,0 +1,824 @@
+{
+ "id": "pageConsonants",
+ "title": "Konsonanten und Buchstabenverbindungen",
+ "subtitle": "th, w, r, h, c, g, j, ch, sh, ph, gh, ng, s, t, x, qu",
+ "intro": "Einige englische Konsonanten und Buchstabenverbindungen klingen anders, als man es vom Deutschen her erwartet, und manche Buchstaben spricht man gar nicht. Hier sind die wichtigsten Beispiele für Anfänger.",
+ "sections": [
+  {
+   "key": "th",
+   "title": "th",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "th.0",
+       "lv": "Man legt die Zungenspitze an die oberen Schneidezähne und bläst Luft aus. Den stimmlosen Laut schreiben wir th, den stimmhaften dh. Sag nicht ß, s, t oder d!"
+      },
+      {
+       "id": "th.1",
+       "en": "thin",
+       "lv": "dünn",
+       "ipa": "thin"
+      },
+      {
+       "id": "th.2",
+       "en": "three",
+       "lv": "drei",
+       "ipa": "thrie"
+      },
+      {
+       "id": "th.3",
+       "en": "mouth",
+       "lv": "der Mund",
+       "ipa": "mauth"
+      },
+      {
+       "id": "th.4",
+       "en": "this",
+       "lv": "dieser, diese, dieses",
+       "ipa": "dhiß"
+      },
+      {
+       "id": "th.5",
+       "en": "they",
+       "lv": "sie (mehrere)",
+       "ipa": "dhej"
+      },
+      {
+       "id": "th.6",
+       "en": "mother",
+       "lv": "die Mutter",
+       "ipa": "MAdha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "w",
+   "title": "w und v",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "w ist ein ganz kurzes u mit gerundeten Lippen. v klingt wie das deutsche w in „Wasser“. Das ändert die Bedeutung."
+      },
+      {
+       "id": "w.1",
+       "en": "we",
+       "lv": "wir",
+       "ipa": "uie"
+      },
+      {
+       "id": "w.2",
+       "en": "window",
+       "lv": "das Fenster",
+       "ipa": "UINdou"
+      },
+      {
+       "id": "w.3",
+       "en": "what?",
+       "lv": "was?",
+       "ipa": "uot"
+      },
+      {
+       "id": "w.4",
+       "en": "very",
+       "lv": "sehr",
+       "ipa": "WEri"
+      },
+      {
+       "id": "w.5",
+       "en": "wine — vine",
+       "lv": "der Wein — die Weinrebe",
+       "ipa": "uain — wain"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "r",
+   "title": "r",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Die Zungenspitze nähert sich dem Zahnfleisch hinter den oberen Zähnen, berührt es aber nicht und rollt nicht. Das r entsteht nicht im Hals wie oft im Deutschen. In Großbritannien spricht man r nur vor einem Vokal."
+      },
+      {
+       "id": "r.1",
+       "en": "red",
+       "lv": "rot",
+       "ipa": "red"
+      },
+      {
+       "id": "r.2",
+       "en": "room",
+       "lv": "das Zimmer",
+       "ipa": "ruhm"
+      },
+      {
+       "id": "r.3",
+       "en": "car",
+       "lv": "das Auto",
+       "ipa": "kah"
+      },
+      {
+       "id": "r.4",
+       "en": "door",
+       "lv": "die Tür",
+       "ipa": "doh"
+      },
+      {
+       "id": "r.5",
+       "en": "work",
+       "lv": "arbeiten",
+       "ipa": "uöhk"
+      },
+      {
+       "id": "r.6",
+       "en": "sister",
+       "lv": "die Schwester",
+       "ipa": "SSISSta"
+      },
+      {
+       "id": "r.7",
+       "en": "far — far away",
+       "lv": "weit — weit weg",
+       "ipa": "fah — fahr eUEJ"
+      },
+      {
+       "id": "r.8",
+       "lv": "Beginnt das nächste Wort mit einem Vokal, hört man das r wieder: *far away*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "h",
+   "title": "h",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "h.0",
+       "lv": "h ist ein leichter Hauch wie im deutschen „Haus“. In einigen Wörtern spricht man es nicht."
+      },
+      {
+       "id": "h.1",
+       "en": "house",
+       "lv": "das Haus",
+       "ipa": "hauß"
+      },
+      {
+       "id": "h.2",
+       "en": "help",
+       "lv": "helfen",
+       "ipa": "help"
+      },
+      {
+       "id": "h.3",
+       "en": "herb",
+       "lv": "das Kraut (Küche, Heilkunde)",
+       "ipa": "höhb"
+      },
+      {
+       "id": "h.4",
+       "en": "hour",
+       "lv": "die Stunde",
+       "ipa": "aua"
+      },
+      {
+       "id": "h.5",
+       "en": "honest",
+       "lv": "ehrlich",
+       "ipa": "Onißt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c",
+   "title": "c",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "c.0",
+       "lv": "Vor e, i und y klingt der Buchstabe c meistens wie ß, sonst meistens wie k (ch wird extra erklärt). Wie das deutsche z klingt er nie."
+      },
+      {
+       "id": "c.1",
+       "en": "city",
+       "lv": "die Stadt",
+       "ipa": "SSIti"
+      },
+      {
+       "id": "c.2",
+       "en": "pencil",
+       "lv": "der Bleistift",
+       "ipa": "PENßl"
+      },
+      {
+       "id": "c.3",
+       "en": "cat",
+       "lv": "die Katze",
+       "ipa": "kät"
+      },
+      {
+       "id": "c.4",
+       "en": "cup",
+       "lv": "die Tasse",
+       "ipa": "kap"
+      },
+      {
+       "id": "c.5",
+       "en": "clean",
+       "lv": "sauber",
+       "ipa": "klien"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "g",
+   "title": "g, j, dge und y",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "g klingt meistens wie das deutsche g. Vor e, i und y klingt es oft wie dsch. j und dge klingen immer wie dsch, y am Wortanfang aber wie das deutsche j."
+      },
+      {
+       "id": "g.1",
+       "en": "garden",
+       "lv": "der Garten",
+       "ipa": "GAHden"
+      },
+      {
+       "id": "g.2",
+       "en": "page",
+       "lv": "die Seite",
+       "ipa": "pejdsch"
+      },
+      {
+       "id": "g.3",
+       "en": "orange",
+       "lv": "die Orange",
+       "ipa": "Orindsch"
+      },
+      {
+       "id": "g.4",
+       "en": "job",
+       "lv": "die Arbeit, der Job",
+       "ipa": "dschob"
+      },
+      {
+       "id": "g.5",
+       "en": "bridge",
+       "lv": "die Brücke",
+       "ipa": "bridsch"
+      },
+      {
+       "id": "g.6",
+       "en": "yes",
+       "lv": "ja",
+       "ipa": "jeß"
+      },
+      {
+       "id": "g.7",
+       "en": "young",
+       "lv": "jung",
+       "ipa": "jang"
+      },
+      {
+       "id": "g.8",
+       "lv": "Ausnahmen, bei denen g vor e und i wie g klingt: *get* (get), *give* (giw), *girl* (göhl)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ch",
+   "title": "ch, tch und sh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ch.0",
+       "lv": "ch und tch klingen meistens wie tsch, sh klingt wie sch. In einigen Wörtern klingt ch wie k oder sch."
+      },
+      {
+       "id": "ch.1",
+       "en": "child",
+       "lv": "das Kind",
+       "ipa": "tschaild"
+      },
+      {
+       "id": "ch.2",
+       "en": "lunch",
+       "lv": "das Mittagessen",
+       "ipa": "lantsch"
+      },
+      {
+       "id": "ch.3",
+       "en": "watch",
+       "lv": "ansehen; die Armbanduhr",
+       "ipa": "uotsch"
+      },
+      {
+       "id": "ch.4",
+       "en": "shoe",
+       "lv": "der Schuh",
+       "ipa": "schuh"
+      },
+      {
+       "id": "ch.5",
+       "en": "fish",
+       "lv": "der Fisch",
+       "ipa": "fisch"
+      },
+      {
+       "id": "ch.6",
+       "en": "school",
+       "lv": "die Schule",
+       "ipa": "ßkuhl"
+      },
+      {
+       "id": "ch.7",
+       "en": "machine",
+       "lv": "die Maschine, das Gerät",
+       "ipa": "meSCHIEN"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ph",
+   "title": "ph und gh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ph.0",
+       "lv": "ph klingt wie f. gh spricht man meistens nicht, aber am Ende einiger Wörter klingt es wie f."
+      },
+      {
+       "id": "ph.1",
+       "en": "phone",
+       "lv": "das Telefon",
+       "ipa": "foun"
+      },
+      {
+       "id": "ph.2",
+       "en": "photo",
+       "lv": "das Foto",
+       "ipa": "FOUtou"
+      },
+      {
+       "id": "ph.3",
+       "en": "night",
+       "lv": "die Nacht",
+       "ipa": "nait"
+      },
+      {
+       "id": "ph.4",
+       "en": "daughter",
+       "lv": "die Tochter",
+       "ipa": "DOHta"
+      },
+      {
+       "id": "ph.5",
+       "en": "enough",
+       "lv": "genug",
+       "ipa": "iNAF"
+      },
+      {
+       "id": "ph.6",
+       "en": "laugh",
+       "lv": "lachen",
+       "ipa": "lahf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "klusie",
+   "title": "Buchstaben, die man nicht spricht",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "knife",
+       "lv": "das Messer — k vor n",
+       "ipa": "naif"
+      },
+      {
+       "id": "k.2",
+       "en": "know",
+       "lv": "wissen, kennen — k vor n",
+       "ipa": "nou"
+      },
+      {
+       "id": "k.3",
+       "en": "write",
+       "lv": "schreiben — w vor r",
+       "ipa": "rait"
+      },
+      {
+       "id": "k.4",
+       "en": "who?",
+       "lv": "wer? — w",
+       "ipa": "huh"
+      },
+      {
+       "id": "k.5",
+       "en": "climb",
+       "lv": "steigen, klettern — b nach m",
+       "ipa": "klaim"
+      },
+      {
+       "id": "k.6",
+       "en": "listen",
+       "lv": "zuhören — t",
+       "ipa": "LIßen"
+      },
+      {
+       "id": "k.7",
+       "en": "talk",
+       "lv": "sprechen, reden — l",
+       "ipa": "tohk"
+      },
+      {
+       "id": "k.8",
+       "en": "answer",
+       "lv": "antworten; die Antwort — w",
+       "ipa": "AHNßa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ng",
+   "title": "ng",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ng.0",
+       "lv": "ng am Wortende ist ein einziger Laut durch die Nase wie im deutschen „Ding“, das g hört man nicht extra. In der Mitte einiger Wörter spricht man das g aber doch."
+      },
+      {
+       "id": "ng.1",
+       "en": "sing",
+       "lv": "singen",
+       "ipa": "ßing"
+      },
+      {
+       "id": "ng.2",
+       "en": "long",
+       "lv": "lang",
+       "ipa": "long"
+      },
+      {
+       "id": "ng.3",
+       "en": "singing",
+       "lv": "singend; das Singen",
+       "ipa": "SSINGing"
+      },
+      {
+       "id": "ng.4",
+       "en": "finger",
+       "lv": "der Finger",
+       "ipa": "FINGga"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "s",
+   "title": "s und die Endung -s",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s1.0",
+       "lv": "Am Wortanfang klingt s meistens stimmlos wie ß, nicht stimmhaft wie im deutschen „Sonne“. Zwischen Vokalen und am Wortende klingt es oft stimmhaft wie in „Rose“, in einigen Wörtern wie sch oder wie zh (das zweite g in „Garage“)."
+      },
+      {
+       "id": "s1.1",
+       "en": "sister",
+       "lv": "die Schwester",
+       "ipa": "SSISSta"
+      },
+      {
+       "id": "s1.2",
+       "en": "rose",
+       "lv": "die Rose",
+       "ipa": "rous"
+      },
+      {
+       "id": "s1.3",
+       "en": "sugar",
+       "lv": "der Zucker",
+       "ipa": "SCHUga"
+      },
+      {
+       "id": "s1.4",
+       "en": "television",
+       "lv": "das Fernsehen",
+       "ipa": "TEliwizhn"
+      }
+     ]
+    },
+    {
+     "title": "Die Endung -s",
+     "items": [
+      {
+       "id": "s2.0",
+       "lv": "Die Endung -s klingt nach p, t, k, f und th wie ß, sonst wie ein stimmhaftes s. Nach den Lauten ß, s, sch, tsch, zh, dsch spricht man sie als eigene Silbe (is)."
+      },
+      {
+       "id": "s2.1",
+       "en": "books",
+       "lv": "die Bücher",
+       "ipa": "bukß"
+      },
+      {
+       "id": "s2.2",
+       "en": "she works",
+       "lv": "sie arbeitet",
+       "ipa": "schie uöhkß"
+      },
+      {
+       "id": "s2.3",
+       "en": "beds",
+       "lv": "die Betten",
+       "ipa": "beds"
+      },
+      {
+       "id": "s2.4",
+       "en": "he plays",
+       "lv": "er spielt",
+       "ipa": "hie plejs"
+      },
+      {
+       "id": "s2.5",
+       "en": "houses",
+       "lv": "die Häuser",
+       "ipa": "HAUsis"
+      },
+      {
+       "id": "s2.6",
+       "en": "she watches",
+       "lv": "sie sieht zu",
+       "ipa": "schie UOtschis"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "t",
+   "title": "p, t, k",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.0",
+       "lv": "Am Anfang einer betonten Silbe spricht man p, t und k mit einem leichten Hauch, wie im Deutschen. Nach s gibt es keinen Hauch: *speak*."
+      },
+      {
+       "id": "t.1",
+       "en": "pen",
+       "lv": "der Kugelschreiber",
+       "ipa": "pen"
+      },
+      {
+       "id": "t.2",
+       "en": "tea",
+       "lv": "der Tee",
+       "ipa": "tie"
+      },
+      {
+       "id": "t.3",
+       "en": "key",
+       "lv": "der Schlüssel",
+       "ipa": "kie"
+      },
+      {
+       "id": "t.4",
+       "en": "speak",
+       "lv": "sprechen",
+       "ipa": "ßpiek"
+      }
+     ]
+    },
+    {
+     "title": "t in der Wortmitte",
+     "items": [
+      {
+       "id": "t2.0",
+       "lv": "In Großbritannien spricht man t zwischen Vokalen meistens deutlich. In den USA klingt es vor einer unbetonten Silbe schnell und weich, fast wie d."
+      },
+      {
+       "id": "t2.1",
+       "en": "water",
+       "lv": "das Wasser",
+       "ipa": "UOHta"
+      },
+      {
+       "id": "t2.2",
+       "en": "letter",
+       "lv": "der Brief",
+       "ipa": "LEta"
+      },
+      {
+       "id": "t2.3",
+       "en": "better",
+       "lv": "besser",
+       "ipa": "BEta"
+      },
+      {
+       "id": "t2.4",
+       "en": "little",
+       "lv": "klein",
+       "ipa": "LItl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ju",
+   "title": "new, student, Tuesday",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Wenn ein langes u mit u, ue oder ew geschrieben wird, hört man in Großbritannien nach n, t und d meistens ein j. In den USA sagt man dieses j nicht. In den Wörtern *do*, *two* und *too* gibt es nirgends ein j."
+      },
+      {
+       "id": "j.1",
+       "en": "new",
+       "lv": "jung",
+       "ipa": "njuh"
+      },
+      {
+       "id": "j.2",
+       "en": "student",
+       "lv": "der Student, die Studentin",
+       "ipa": "SSTJUHdnt"
+      },
+      {
+       "id": "j.3",
+       "en": "Tuesday",
+       "lv": "der Dienstag",
+       "ipa": "TJUHSdej"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "beigas",
+   "title": "Konsonanten am Wortende",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.0",
+       "lv": "Im Deutschen klingen b, d, g und v am Wortende wie p, t, k und f („brav“). Mach das im Englischen mit b, d, g und v nicht, denn es ändert die Bedeutung. Den Vokal vor b, d, g und v spricht man länger."
+      },
+      {
+       "id": "b.1",
+       "en": "bed — bet",
+       "lv": "das Bett — wetten",
+       "ipa": "bed — bet"
+      },
+      {
+       "id": "b.2",
+       "en": "bag — back",
+       "lv": "die Tasche — der Rücken",
+       "ipa": "bäg — bäk"
+      },
+      {
+       "id": "b.3",
+       "en": "leave — leaf",
+       "lv": "wegfahren, verlassen — das Blatt",
+       "ipa": "liew — lief"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "title": "x und qu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "x klingt meistens wie das deutsche x, vor einem betonten Vokal aber oft wie g mit stimmhaftem s. qu klingt wie k mit dem englischen w, also mit einem kurzen u, nicht wie im deutschen „Quelle“."
+      },
+      {
+       "id": "x.1",
+       "en": "taxi",
+       "lv": "das Taxi",
+       "ipa": "TÄKßi"
+      },
+      {
+       "id": "x.2",
+       "en": "box",
+       "lv": "die Kiste, die Schachtel",
+       "ipa": "bokß"
+      },
+      {
+       "id": "x.3",
+       "en": "exam",
+       "lv": "die Prüfung",
+       "ipa": "igSÄM"
+      },
+      {
+       "id": "x.4",
+       "en": "quick",
+       "lv": "schnell",
+       "ipa": "kuik"
+      },
+      {
+       "id": "x.5",
+       "en": "question",
+       "lv": "die Frage",
+       "ipa": "KUESStschn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Zusammenfassung",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "*th* → th oder dh, Zungenspitze an den oberen Schneidezähnen"
+      },
+      {
+       "id": "s.2",
+       "lv": "*w* → kurzes u mit gerundeten Lippen"
+      },
+      {
+       "id": "s.3",
+       "lv": "*r* → in Großbritannien nur vor einem Vokal, in den USA immer"
+      },
+      {
+       "id": "s.4",
+       "lv": "*ce*, *ci*, *cy* → ß"
+      },
+      {
+       "id": "s.5",
+       "lv": "*j*, *dge* → dsch"
+      },
+      {
+       "id": "s.6",
+       "lv": "*ch*, *tch* → tsch; *sh* → sch"
+      },
+      {
+       "id": "s.7",
+       "lv": "*ph* → f; *gh* spricht man meistens nicht"
+      },
+      {
+       "id": "s.8",
+       "lv": "*kn* → n; *wr* → r"
+      },
+      {
+       "id": "s.9",
+       "lv": "*qu* → ku; *x* → kß oder gs"
+      },
+      {
+       "id": "s.10",
+       "lv": "Endung *-s* → ß, s oder is"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

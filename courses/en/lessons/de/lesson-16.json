@@ -1,0 +1,829 @@
+{
+ "id": "lesson16",
+ "title": "Lektion 16",
+ "subtitle": "wem? — who … to?, give, come closer",
+ "intro": "Sechzehnte Lektion: wem? (who … to?), give (geben, schenken), belong to, come closer to und Übungen.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Lesen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is the father giving a book to?",
+       "lv": "Wem schenkt der Vater ein Buch?"
+      },
+      {
+       "id": "d.2",
+       "en": "The father is giving his son a book.",
+       "lv": "Der Vater schenkt dem Sohn ein Buch."
+      },
+      {
+       "id": "d.3",
+       "en": "The father is giving his sons books.",
+       "lv": "Der Vater schenkt den Söhnen Bücher."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the mother coming closer to?",
+       "lv": "Wem nähert sich die Mutter?"
+      },
+      {
+       "id": "d.5",
+       "en": "The mother is coming closer to her daughter.",
+       "lv": "Die Mutter nähert sich der Tochter."
+      },
+      {
+       "id": "d.6",
+       "en": "The mother is coming closer to her daughters.",
+       "lv": "Die Mutter nähert sich den Töchtern."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the farmer giving bread and milk to?",
+       "lv": "Wem gibt die Landwirtin Brot und Milch?"
+      },
+      {
+       "id": "d.8",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "Die Landwirtin gibt dem Kind Brot und Milch."
+      },
+      {
+       "id": "d.9",
+       "en": "The farmer is giving the children bread and milk.",
+       "lv": "Die Landwirtin gibt den Kindern Brot und Milch."
+      },
+      {
+       "id": "d.10",
+       "en": "Who do the children obey?",
+       "lv": "Wem gehorchen die Kinder?"
+      },
+      {
+       "id": "d.11",
+       "en": "They obey their parents.",
+       "lv": "Sie gehorchen den Eltern."
+      },
+      {
+       "id": "d.12",
+       "en": "Who does the dog obey?",
+       "lv": "Wem gehorcht der Hund?"
+      },
+      {
+       "id": "d.13",
+       "en": "The dog obeys the farmer.",
+       "lv": "Der Hund gehorcht dem Landwirt."
+      },
+      {
+       "id": "d.14",
+       "en": "Who do the fields, the meadows and the forests belong to?",
+       "lv": "Wem gehören die Felder, die Wiesen und die Wälder?"
+      },
+      {
+       "id": "d.15",
+       "en": "The fields, the meadows and the forests belong to the farmers.",
+       "lv": "Die Felder, die Wiesen und die Wälder gehören den Bauern und den Bäuerinnen."
+      },
+      {
+       "id": "d.16",
+       "en": "Who is the dog following?",
+       "lv": "Wem folgt der Hund?"
+      },
+      {
+       "id": "d.17",
+       "en": "The dog is following the hunter.",
+       "lv": "Der Hund folgt dem Jäger."
+      },
+      {
+       "id": "d.18",
+       "en": "The dog is loyal to the hunter.",
+       "lv": "Der Hund ist dem Jäger treu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Wortschatz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who … to?",
+       "lv": "wem?",
+       "ipa": "huh … tu"
+      },
+      {
+       "id": "v.2",
+       "en": "give (as a present)",
+       "lv": "schenken",
+       "ipa": "giw (äs e PREsnt)"
+      },
+      {
+       "id": "v.3",
+       "en": "to the son",
+       "lv": "dem Sohn",
+       "ipa": "tu dhe ßan"
+      },
+      {
+       "id": "v.4",
+       "en": "to the sons",
+       "lv": "den Söhnen",
+       "ipa": "tu dhe ßans"
+      },
+      {
+       "id": "v.5",
+       "en": "come closer (to)",
+       "lv": "sich nähern",
+       "ipa": "kam KLOUßa (tu)"
+      },
+      {
+       "id": "v.6",
+       "en": "I come closer",
+       "lv": "ich nähere mich",
+       "ipa": "ai kam KLOUßa"
+      },
+      {
+       "id": "v.7",
+       "en": "you come closer",
+       "lv": "du näherst dich",
+       "ipa": "juh kam KLOUßa"
+      },
+      {
+       "id": "v.8",
+       "en": "give",
+       "lv": "geben",
+       "ipa": "giw"
+      },
+      {
+       "id": "v.9",
+       "en": "I give",
+       "lv": "ich gebe",
+       "ipa": "ai giw"
+      },
+      {
+       "id": "v.10",
+       "en": "you give",
+       "lv": "du gibst",
+       "ipa": "juh giw"
+      },
+      {
+       "id": "v.11",
+       "en": "he gives",
+       "lv": "er gibt",
+       "ipa": "hie giws"
+      },
+      {
+       "id": "v.12",
+       "en": "the farmer",
+       "lv": "die Landwirtin",
+       "ipa": "dhe FAHma"
+      },
+      {
+       "id": "v.13",
+       "en": "the bread",
+       "lv": "das Brot",
+       "ipa": "dhe bred"
+      },
+      {
+       "id": "v.14",
+       "en": "the milk",
+       "lv": "die Milch",
+       "ipa": "dhe milk"
+      },
+      {
+       "id": "v.15",
+       "en": "obey",
+       "lv": "gehorchen",
+       "ipa": "eBEJ"
+      },
+      {
+       "id": "v.16",
+       "en": "the farmer",
+       "lv": "der Landwirt",
+       "ipa": "dhe FAHma"
+      },
+      {
+       "id": "v.17",
+       "en": "belong to",
+       "lv": "gehören",
+       "ipa": "biLONG tu"
+      },
+      {
+       "id": "v.18",
+       "en": "the field",
+       "lv": "das Feld, der Acker",
+       "ipa": "dhe field"
+      },
+      {
+       "id": "v.19",
+       "en": "the fields",
+       "lv": "die Felder, die Äcker",
+       "ipa": "dhe fields"
+      },
+      {
+       "id": "v.20",
+       "en": "the meadow",
+       "lv": "die Wiese",
+       "ipa": "dhe MEdou"
+      },
+      {
+       "id": "v.21",
+       "en": "the meadows",
+       "lv": "die Wiesen",
+       "ipa": "dhe MEdous"
+      },
+      {
+       "id": "v.22",
+       "en": "the forest",
+       "lv": "der Wald",
+       "ipa": "dhe FOrißt"
+      },
+      {
+       "id": "v.23",
+       "en": "the forests",
+       "lv": "die Wälder",
+       "ipa": "dhe FOrißtß"
+      },
+      {
+       "id": "v.24",
+       "en": "the farmer",
+       "lv": "der Bauer",
+       "ipa": "dhe FAHma"
+      },
+      {
+       "id": "v.25",
+       "en": "the farmer",
+       "lv": "die Bäuerin",
+       "ipa": "dhe FAHma"
+      },
+      {
+       "id": "v.32",
+       "lv": "Landwirt, Landwirtin, Bauer und Bäuerin sind im Englischen ein und dasselbe Wort: *farmer*."
+      },
+      {
+       "id": "v.26",
+       "en": "follow",
+       "lv": "folgen",
+       "ipa": "FOlou"
+      },
+      {
+       "id": "v.27",
+       "en": "the hunter",
+       "lv": "der Jäger",
+       "ipa": "dhe HANta"
+      },
+      {
+       "id": "v.28",
+       "en": "loyal",
+       "lv": "treu",
+       "ipa": "LOIel"
+      },
+      {
+       "id": "v.29",
+       "en": "him, her",
+       "lv": "ihm, ihr",
+       "ipa": "him, höh"
+      },
+      {
+       "id": "v.30",
+       "en": "them",
+       "lv": "ihnen",
+       "ipa": "dhem"
+      },
+      {
+       "id": "v.31",
+       "en": "the parents",
+       "lv": "die Eltern",
+       "ipa": "dhe PEArentß"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatik",
+   "groups": [
+    {
+     "title": "Wem? — *who … to?*",
+     "id": "g-kam",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Im Englischen ändert sich das Nomen nicht nach dem Fall, nur der Besitz (wessen?) wird mit *'s* gezeigt. Das deutsche „wem?“ zeigt die Wortstellung oder die Präposition *to*. In der Frage steht *to* meistens am Satzende."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is the farmer giving bread to?",
+       "lv": "Wem gibt die Landwirtin Brot?"
+      },
+      {
+       "id": "g1.3",
+       "en": "The farmer is giving the child bread.",
+       "lv": "Die Landwirtin gibt dem Kind Brot."
+      }
+     ]
+    },
+    {
+     "title": "Singular",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Mit *to* ändert sich nur das, was vor dem Nomen steht. Das Wort selbst bleibt gleich."
+      },
+      {
+       "id": "g2.1",
+       "en": "the son → to the son",
+       "lv": "der Sohn → dem Sohn"
+      },
+      {
+       "id": "g2.2",
+       "en": "the daughter → to the daughter",
+       "lv": "die Tochter → der Tochter"
+      },
+      {
+       "id": "g2.3",
+       "en": "the child → to the child",
+       "lv": "das Kind → dem Kind"
+      },
+      {
+       "id": "g2.4",
+       "en": "a son → to a son",
+       "lv": "ein Sohn → einem Sohn"
+      },
+      {
+       "id": "g2.5",
+       "en": "a mother → to a mother",
+       "lv": "eine Mutter → einer Mutter"
+      }
+     ]
+    },
+    {
+     "title": "Plural",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Im Plural ist es genauso."
+      },
+      {
+       "id": "g3.1",
+       "en": "the sons → to the sons",
+       "lv": "die Söhne → den Söhnen"
+      },
+      {
+       "id": "g3.2",
+       "en": "the daughters → to the daughters",
+       "lv": "die Töchter → den Töchtern"
+      },
+      {
+       "id": "g3.3",
+       "en": "the children → to the children",
+       "lv": "die Kinder → den Kindern"
+      }
+     ]
+    },
+    {
+     "title": "Zwei Wortstellungen",
+     "id": "g-kartiba",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Nach *give* gibt es zwei Möglichkeiten. Nennt man zuerst, wem man etwas gibt, steht kein *to*. Nennt man zuerst, was man gibt, braucht man *to* vor der Person."
+      },
+      {
+       "id": "g4.2",
+       "en": "The father is giving his son a book.",
+       "lv": "Der Vater schenkt seinem Sohn ein Buch. (wem + was)"
+      },
+      {
+       "id": "g4.3",
+       "en": "The father is giving a book to his son.",
+       "lv": "Der Vater schenkt seinem Sohn ein Buch. (was + *to* + wem)"
+      },
+      {
+       "id": "g4.4",
+       "en": "The father is giving him a book.",
+       "lv": "Der Vater schenkt ihm ein Buch."
+      },
+      {
+       "id": "g4.5",
+       "lv": "Im Deutschen genügt oft „dem Sohn“, aber im Englischen sagt man meistens dazu, wessen Sohn es ist: *his son*, *her daughter*, *their parents*."
+      }
+     ]
+    },
+    {
+     "title": "Mit *to* oder ohne *to*?",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Dem deutschen „wem?“ entspricht nicht immer *to*. Diese Verben muss man gleich mit *to* oder ohne diese Präposition lernen."
+      },
+      {
+       "id": "g5.2",
+       "en": "belong to, come closer to, be loyal to",
+       "lv": "gehören, sich nähern, treu sein — mit *to*"
+      },
+      {
+       "id": "g5.3",
+       "en": "obey, follow",
+       "lv": "gehorchen, folgen — ohne *to*"
+      },
+      {
+       "id": "g5.4",
+       "en": "The father is calling his son.",
+       "lv": "Der Vater ruft den Sohn."
+      },
+      {
+       "id": "g5.5",
+       "en": "The father is coming closer to his son.",
+       "lv": "Der Vater nähert sich dem Sohn."
+      }
+     ]
+    },
+    {
+     "title": "*give* — geben",
+     "id": "g-give",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*give* bedeutet sowohl „geben“ als auch „schenken“. Will man deutlich sagen, dass es ein Geschenk ist, fügt man *as a present* hinzu."
+      },
+      {
+       "id": "g6.1",
+       "en": "I give",
+       "lv": "ich gebe"
+      },
+      {
+       "id": "g6.2",
+       "en": "you give",
+       "lv": "du gibst"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she gives",
+       "lv": "er / sie gibt"
+      },
+      {
+       "id": "g6.4",
+       "en": "we give",
+       "lv": "wir geben"
+      },
+      {
+       "id": "g6.5",
+       "en": "you give",
+       "lv": "ihr gebt"
+      },
+      {
+       "id": "g6.6",
+       "en": "they give",
+       "lv": "sie geben"
+      }
+     ]
+    },
+    {
+     "title": "*come closer* — sich nähern",
+     "id": "g-closer",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Wörtlich heißt das „näher kommen“. Nur *come* ändert sich; vor der Person oder Sache steht *to*."
+      },
+      {
+       "id": "g7.1",
+       "en": "I come closer",
+       "lv": "ich nähere mich"
+      },
+      {
+       "id": "g7.2",
+       "en": "you come closer",
+       "lv": "du näherst dich"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she comes closer",
+       "lv": "er / sie nähert sich"
+      },
+      {
+       "id": "g7.4",
+       "en": "we come closer",
+       "lv": "wir nähern uns"
+      },
+      {
+       "id": "g7.5",
+       "en": "you come closer",
+       "lv": "ihr nähert euch"
+      },
+      {
+       "id": "g7.6",
+       "en": "they come closer",
+       "lv": "sie nähern sich"
+      }
+     ]
+    },
+    {
+     "title": "Wo -s dazukommt",
+     "id": "g-s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "I follow, you follow, he follows",
+       "lv": "folgen"
+      },
+      {
+       "id": "g8.2",
+       "en": "I obey, you obey, he obeys",
+       "lv": "gehorchen (vor dem y steht ein Vokal, deshalb bleibt das y)"
+      },
+      {
+       "id": "g8.3",
+       "en": "it belongs, they belong",
+       "lv": "gehören"
+      },
+      {
+       "id": "g8.4",
+       "lv": "*belong* benutzt man nicht mit -ing: *The forest belongs to the farmer.* — Der Wald gehört dem Bauern."
+      }
+     ]
+    },
+    {
+     "title": "Ohne Artikel",
+     "id": "g-bez",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Stoffe und viele Lebensmittel, zum Beispiel Brot und Milch, kann man nicht zählen, deshalb steht davor kein *a* (aber: *an apple*). Geht es um Brot oder Milch im Allgemeinen, steht auch kein *the*."
+      },
+      {
+       "id": "g9.2",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "Die Landwirtin gibt dem Kind Brot und Milch."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprache",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Die Buchstaben ow am Wortende spricht man oft wie ou: *meadow* (MEdou), *follow* (FOlou)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Die Buchstaben ea können auch wie ein kurzes e klingen: *bread* (bred), *meadow* (MEdou)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Im Wort *closer* spricht man das s stimmlos wie ß, nicht stimmhaft: *closer* (KLOUßa)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Die Buchstaben ie in der Wortmitte klingen oft wie ein langes i, genau wie im Deutschen: *field* (field)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Die Buchstaben ey im Wort *obey* klingen wie ej: *obey* (eBEJ)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Übung",
+   "intro": "Nach *call* (rufen) nennt man die Person direkt. Nach *come closer* (sich nähern) braucht man *to*.",
+   "groups": [
+    {
+     "title": "Setze *the* oder *to the* ein",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The father is calling ... man.",
+       "answer": "The father is calling the man."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "The father is coming closer ... farmer.",
+       "answer": "The father is coming closer to the farmer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The father is calling ... woman.",
+       "answer": "The father is calling the woman."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The father is calling ... child.",
+       "answer": "The father is calling the child."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The father is coming closer ... daughter.",
+       "answer": "The father is coming closer to the daughter."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The father is coming closer ... teacher.",
+       "answer": "The father is coming closer to the teacher."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The father is calling ... son.",
+       "answer": "The father is calling the son."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The father is coming closer ... carpenter.",
+       "answer": "The father is coming closer to the carpenter."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The father is calling ... young woman.",
+       "answer": "The father is calling the young woman."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The father is calling ... teacher.",
+       "answer": "The father is calling the teacher."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "The father is coming closer ... girl.",
+       "answer": "The father is coming closer to the girl."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "The father is calling ... aunt.",
+       "answer": "The father is calling the aunt."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "The father is coming closer ... hunter.",
+       "answer": "The father is coming closer to the hunter."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The father is calling ... farmer.",
+       "answer": "The father is calling the farmer."
+      }
+     ]
+    },
+    {
+     "title": "Setze in den Plural",
+     "items": [
+      {
+       "id": "u.1",
+       "en": "The father is calling the man, the woman, the child, the son, the young woman, the aunt. → The father is calling the men, the women, the children, the sons, the young women, the aunts.",
+       "lv": "Singular → Plural"
+      },
+      {
+       "id": "u.2",
+       "en": "The father is coming closer to the farmer, the daughter, the teacher, the carpenter, the girl, the hunter. → The father is coming closer to the farmers, the daughters, the teachers, the carpenters, the girls, the hunters.",
+       "lv": "Singular → Plural"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Übersetze",
+   "intro": "Sag es auf Englisch. Danach siehst du auf der Karte die Antwort. Für Mann und Frau gibt es im Englischen nur ein Wort: Landwirte und Landwirtinnen — *the farmers*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wen ruft der Vater?",
+       "en": "Who is the father calling?",
+       "also": [
+        "Who's the father calling?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Er ruft den Sohn und die Tochter.",
+       "en": "He is calling his son and his daughter.",
+       "also": [
+        "He's calling his son and his daughter.",
+        "He is calling his son and daughter.",
+        "He is calling the son and the daughter."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wem gehört dieser Wald?",
+       "en": "Who does this forest belong to?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Dieser Wald gehört dem Bauern.",
+       "en": "This forest belongs to the farmer."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Wem gehorcht der Hund?",
+       "en": "Who does the dog obey?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Der Hund gehorcht den Landwirten und den Landwirtinnen.",
+       "en": "The dog obeys the farmers."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Wie viele Hunde hat der Jäger?",
+       "en": "How many dogs does the hunter have?",
+       "also": [
+        "How many dogs has the hunter got?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Der Jäger hat fünf Hunde.",
+       "en": "The hunter has five dogs.",
+       "also": [
+        "The hunter has got five dogs."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Wie ist der Hund?",
+       "en": "What is the dog like?",
+       "also": [
+        "What's the dog like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Der Hund ist treu.",
+       "en": "The dog is loyal."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wie sind die Hunde?",
+       "en": "What are the dogs like?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Die Hunde sind treu.",
+       "en": "The dogs are loyal."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Wer nähert sich den Schülern und den Schülerinnen?",
+       "en": "Who is coming closer to the pupils?",
+       "also": [
+        "Who's coming closer to the pupils?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Der Lehrer nähert sich den Schülern und den Schülerinnen.",
+       "en": "The teacher is coming closer to the pupils."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

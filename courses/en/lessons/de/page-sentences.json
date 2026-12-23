@@ -1,0 +1,352 @@
+{
+ "id": "pageSentences",
+ "title": "Satzbau",
+ "subtitle": "Wortstellung, Frage, not",
+ "intro": "Im englischen Satz ist die Wortstellung fest: zuerst, wer etwas tut, dann das Verb, dann alles andere. Für Frage und Verneinung braucht man ein Hilfsverb: *am*, *is*, *are* oder *do*, *does*.",
+ "sections": [
+  {
+   "key": "kartiba",
+   "title": "Wortstellung",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.0",
+       "lv": "Wer? + Verb + was? + wo? oder wann? Bei englischen Nomen zeigt keine Form wie „der“ und „den“, wer was tut. Deshalb darf man die Wörter nicht frei umstellen."
+      },
+      {
+       "id": "k.1",
+       "en": "Mary is singing.",
+       "lv": "Mary singt."
+      },
+      {
+       "id": "k.2",
+       "en": "Paul is drawing a house.",
+       "lv": "Paul zeichnet ein Haus."
+      },
+      {
+       "id": "k.3",
+       "en": "Paul sees Mary.",
+       "lv": "Paul sieht Mary."
+      },
+      {
+       "id": "k.4",
+       "en": "Mary sees Paul.",
+       "lv": "Mary sieht Paul."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Frage mit *am*, *is*, *are*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "*am*, *is* oder *are* steht vor der Person, die etwas tut. Wie im Deutschen braucht man kein zusätzliches Fragewort."
+      },
+      {
+       "id": "j.1",
+       "en": "You are coming.",
+       "lv": "Du kommst."
+      },
+      {
+       "id": "j.2",
+       "en": "Are you coming?",
+       "lv": "Kommst du?"
+      },
+      {
+       "id": "j.3",
+       "en": "He is singing.",
+       "lv": "Er singt."
+      },
+      {
+       "id": "j.4",
+       "en": "Is he singing?",
+       "lv": "Singt er?"
+      },
+      {
+       "id": "j.5",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Stehst du? Ja, ich stehe."
+      },
+      {
+       "id": "j.6",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Geht ihr? Ja, wir gehen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "do",
+   "title": "Frage mit *do*, *does*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "Im einfachen Präsens (oft, immer, allgemein) beginnt die Frage mit *do*, bei *he*, *she* oder *it* aber mit *does*. Das Verb steht dann ohne -s."
+      },
+      {
+       "id": "d.1",
+       "en": "You sing.",
+       "lv": "Du singst."
+      },
+      {
+       "id": "d.2",
+       "en": "Do you sing?",
+       "lv": "Singst du?"
+      },
+      {
+       "id": "d.3",
+       "en": "He works.",
+       "lv": "Er arbeitet."
+      },
+      {
+       "id": "d.4",
+       "en": "Does he work?",
+       "lv": "Arbeitet er?"
+      },
+      {
+       "id": "d.5",
+       "lv": "*am*, *is*, *are* und *do*, *does* benutzt man nicht zusammen in einer Frage: *Are you singing?* oder *Do you sing?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "persona",
+   "title": "Die Person darf man nicht weglassen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Wie im Deutschen muss man *I*, *you*, *he* … nennen (außer im Imperativ), denn die Verbform allein zeigt die Person nicht."
+      },
+      {
+       "id": "i.1",
+       "en": "I am singing.",
+       "lv": "Ich singe."
+      },
+      {
+       "id": "i.2",
+       "en": "Are you coming?",
+       "lv": "Kommst du?"
+      },
+      {
+       "id": "i.3",
+       "en": "He is singing, but she is working.",
+       "lv": "Er singt, aber sie arbeitet."
+      },
+      {
+       "id": "i.4",
+       "en": "It is raining.",
+       "lv": "Es regnet. Wie im Deutschen „es“ braucht man auch hier *it*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Fragen mit Fragewort",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Das Fragewort (*what*, *who*, *where* …) steht ganz am Anfang. Danach ist die Reihenfolge wie in anderen Fragen."
+      },
+      {
+       "id": "q.1",
+       "en": "What are you doing?",
+       "lv": "Was machst du?"
+      },
+      {
+       "id": "q.2",
+       "en": "What is he doing?",
+       "lv": "Was macht er?"
+      },
+      {
+       "id": "q.3",
+       "en": "What is she doing?",
+       "lv": "Was macht sie?"
+      },
+      {
+       "id": "q.4",
+       "en": "What are they doing?",
+       "lv": "Was machen sie?"
+      },
+      {
+       "id": "q.5",
+       "en": "Where do you work?",
+       "lv": "Wo arbeitest du?"
+      },
+      {
+       "id": "q.6",
+       "en": "Who is singing?",
+       "lv": "Wer singt?"
+      },
+      {
+       "id": "q.7",
+       "lv": "Wenn *who* „wer?“ bedeutet, braucht man *do* und *does* nicht: *Who works here?* — Wer arbeitet hier?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Verneinung mit *not*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*not* steht nach *am*, *is*, *are*. Im einfachen Präsens sagt man vor dem Verb *do not* oder *does not*."
+      },
+      {
+       "id": "n.1",
+       "en": "I am not playing.",
+       "lv": "Ich spiele (gerade) nicht."
+      },
+      {
+       "id": "n.2",
+       "en": "Paul is not asking.",
+       "lv": "Paul fragt nicht."
+      },
+      {
+       "id": "n.3",
+       "en": "He is not coming.",
+       "lv": "Er kommt nicht."
+      },
+      {
+       "id": "n.4",
+       "en": "They are not singing.",
+       "lv": "Sie singen nicht."
+      },
+      {
+       "id": "n.5",
+       "en": "I do not play.",
+       "lv": "Ich spiele (überhaupt) nicht."
+      },
+      {
+       "id": "n.6",
+       "en": "He does not work here.",
+       "lv": "Er arbeitet nicht hier."
+      },
+      {
+       "id": "n.7",
+       "lv": "Im Gespräch benutzt man Kurzformen: *isn't*, *aren't*, *don't*, *doesn't*. *I am not* kürzt man anders ab: *I'm not*."
+      },
+      {
+       "id": "n.8",
+       "lv": "„Nein“ heißt *no*, aber „nicht“ heißt *not*: *Are you playing? No, I am not playing.* — Spielst du? Nein, ich spiele nicht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "isi",
+   "title": "Kurzantworten",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "Im Englischen antwortet man oft kurz, aber nicht nur mit *yes* oder *no*. Man wiederholt die Person und das Hilfsverb."
+      },
+      {
+       "id": "a.1",
+       "en": "Are you coming? Yes, I am.",
+       "lv": "Kommst du? Ja."
+      },
+      {
+       "id": "a.2",
+       "en": "Is he working? No, he is not.",
+       "lv": "Arbeitet er? Nein."
+      },
+      {
+       "id": "a.3",
+       "en": "Do you sing? Yes, I do.",
+       "lv": "Singst du? Ja."
+      },
+      {
+       "id": "a.4",
+       "en": "Does she draw? No, she does not.",
+       "lv": "Zeichnet sie? Nein."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Sätze aus Lektion 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Spielst du? Nein, ich spiele nicht, ich arbeite."
+      },
+      {
+       "id": "t.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Paul fragt nicht, er arbeitet."
+      },
+      {
+       "id": "t.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Arbeitest du? Nein, ich arbeite nicht, ich singe."
+      },
+      {
+       "id": "t.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Was macht Paul? Er spielt."
+      },
+      {
+       "id": "t.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Was macht Mary? Sie singt."
+      },
+      {
+       "id": "t.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Paul spielt, aber Mary singt."
+      },
+      {
+       "id": "t.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Singt ihr? Nein, wir singen nicht, wir arbeiten."
+      },
+      {
+       "id": "t.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Was machen Paul und Mary? Sie fragen. Sie antworten nicht."
+      },
+      {
+       "id": "t.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Wer arbeitet? Wir arbeiten. Wir rechnen und zeichnen."
+      },
+      {
+       "id": "t.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Sie kommen, fragen, antworten, arbeiten, spielen, singen und gehen."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
