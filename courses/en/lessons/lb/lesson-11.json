@@ -1,0 +1,837 @@
+{
+ "id": "lesson11",
+ "title": "Lektioun 11",
+ "subtitle": "have, not any / no, Besëtz an zesummegesate Substantiver",
+ "intro": "Eeleft Lektioun: have, d’Negatioun mat not any an no, wéi ee Besëtz ausdréckt, zesummegesate Substantiver an d’Wuertstellung mat because.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / Sätz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have a brother.",
+       "lv": "Ech hunn e Brudder."
+      },
+      {
+       "id": "d.2",
+       "en": "You have a brother.",
+       "lv": "Du hues e Brudder."
+      },
+      {
+       "id": "d.3",
+       "en": "He has a brother.",
+       "lv": "Hien huet e Brudder."
+      },
+      {
+       "id": "d.4",
+       "en": "She has a brother.",
+       "lv": "Si huet e Brudder."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has a brother.",
+       "lv": "D’Kand huet e Brudder."
+      },
+      {
+       "id": "d.6",
+       "en": "We have a brother.",
+       "lv": "Mir hunn e Brudder."
+      },
+      {
+       "id": "d.7",
+       "en": "You have a brother.",
+       "lv": "Dir hutt e Brudder."
+      },
+      {
+       "id": "d.8",
+       "en": "They have a brother.",
+       "lv": "Si hunn e Brudder."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not have any brothers.",
+       "lv": "Ech hu kee Brudder."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not have any brothers.",
+       "lv": "Du hues kee Brudder."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not have any brothers.",
+       "lv": "Hien huet kee Brudder."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not have any brothers.",
+       "lv": "Si huet kee Brudder."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not have any brothers.",
+       "lv": "D’Kand huet kee Brudder."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not have any brothers.",
+       "lv": "Mir hu kee Brudder."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not have any brothers.",
+       "lv": "Dir hutt kee Brudder."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not have any brothers.",
+       "lv": "Si hu kee Brudder."
+      },
+      {
+       "id": "d.17",
+       "en": "I have a room.",
+       "lv": "Ech hunn en Zëmmer."
+      },
+      {
+       "id": "d.18",
+       "en": "The room is not big, but it is bright and warm.",
+       "lv": "D’Zëmmer ass net grouss, awer et ass hell a waarm."
+      },
+      {
+       "id": "d.19",
+       "en": "The room has a window.",
+       "lv": "D’Zëmmer huet eng Fënster."
+      },
+      {
+       "id": "d.20",
+       "en": "The window is wide.",
+       "lv": "D’Fënster ass breet."
+      },
+      {
+       "id": "d.21",
+       "en": "You have a desk.",
+       "lv": "Du hues e Schreifdësch."
+      },
+      {
+       "id": "d.22",
+       "en": "There are three books there.",
+       "lv": "Do leien dräi Bicher."
+      },
+      {
+       "id": "d.23",
+       "en": "Anna has a pen, a pencil and a rubber.",
+       "lv": "D’Anna huet e Bic, e Bläistëft an e Gummi."
+      },
+      {
+       "id": "d.24",
+       "en": "Anna is writing and asks, “Frank, are you writing too?”",
+       "lv": "D’Anna schreift a freet: „Frank, schreifs du och?“"
+      },
+      {
+       "id": "d.25",
+       "en": "Frank answers, “I cannot write. I do not have an exercise book, a pencil or a rubber.”",
+       "lv": "De Frank äntwert: „Ech kann net schreiwen. Ech hu weder en Heft nach e Bläistëft nach e Gummi.“"
+      },
+      {
+       "id": "d.26",
+       "en": "Anna says, “Take this exercise book and this pencil. We will work together.”",
+       "lv": "D’Anna seet: „Huel dëst Heft an dëse Bläistëft. Mir schaffen zesummen.“"
+      },
+      {
+       "id": "d.27",
+       "en": "Anna and Frank often work together.",
+       "lv": "D’Anna an de Frank schaffen dacks zesummen."
+      },
+      {
+       "id": "d.28",
+       "en": "They are friends.",
+       "lv": "Si si Frënn."
+      },
+      {
+       "id": "d.29",
+       "en": "What do you have? I have a wardrobe, a table and two chairs.",
+       "lv": "Wat hues du? Ech hunn e Schaf, en Dësch an zwee Still."
+      },
+      {
+       "id": "d.30",
+       "en": "What do you have? We have a table lamp, a bookshelf and a map.",
+       "lv": "Wat hutt dir? Mir hunn eng Dëschluucht, e Bicherregal an eng Landkaart."
+      },
+      {
+       "id": "d.31",
+       "en": "Who is happy?",
+       "lv": "Wien ass glécklech?"
+      },
+      {
+       "id": "d.32",
+       "en": "I am happy because I have a father and a mother.",
+       "lv": "Ech si glécklech, well ech e Papp an eng Mamm hunn."
+      },
+      {
+       "id": "d.33",
+       "en": "We are happy because we have brothers and sisters.",
+       "lv": "Mir si glécklech, well mir Bridder a Schwësteren hunn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "I have",
+       "lv": "ech hunn",
+       "ipa": "ai häw"
+      },
+      {
+       "id": "v.2",
+       "en": "you have",
+       "lv": "du hues",
+       "ipa": "juu häw"
+      },
+      {
+       "id": "v.3",
+       "en": "he has",
+       "lv": "hien huet",
+       "ipa": "hii häs"
+      },
+      {
+       "id": "v.4",
+       "en": "we have",
+       "lv": "mir hunn",
+       "ipa": "uii häw"
+      },
+      {
+       "id": "v.5",
+       "en": "you have",
+       "lv": "dir hutt",
+       "ipa": "juu häw"
+      },
+      {
+       "id": "v.6",
+       "en": "they have",
+       "lv": "si hunn",
+       "ipa": "dhéi häw"
+      },
+      {
+       "id": "v.7",
+       "en": "the brother",
+       "lv": "de Brudder",
+       "ipa": "dhë BRAdha"
+      },
+      {
+       "id": "v.8",
+       "en": "the brothers",
+       "lv": "d’Bridder",
+       "ipa": "dhë BRAdhas"
+      },
+      {
+       "id": "v.9",
+       "en": "the room",
+       "lv": "d’Zëmmer",
+       "ipa": "dhë ruum"
+      },
+      {
+       "id": "v.10",
+       "en": "is not",
+       "lv": "ass net",
+       "ipa": "is not"
+      },
+      {
+       "id": "v.11",
+       "en": "big",
+       "lv": "grouss",
+       "ipa": "big"
+      },
+      {
+       "id": "v.12",
+       "en": "bright",
+       "lv": "hell",
+       "ipa": "brait"
+      },
+      {
+       "id": "v.13",
+       "en": "warm",
+       "lv": "waarm",
+       "ipa": "uoom"
+      },
+      {
+       "id": "v.14",
+       "en": "wide",
+       "lv": "breet",
+       "ipa": "uaid"
+      },
+      {
+       "id": "v.15",
+       "en": "the desk",
+       "lv": "de Schreifdësch",
+       "ipa": "dhë déssk"
+      },
+      {
+       "id": "v.16",
+       "en": "there",
+       "lv": "do",
+       "ipa": "dhéa"
+      },
+      {
+       "id": "v.17",
+       "en": "not any",
+       "lv": "keen, keng",
+       "ipa": "not ÉNi"
+      },
+      {
+       "id": "v.18",
+       "en": "together",
+       "lv": "zesummen",
+       "ipa": "tëGÉdha"
+      },
+      {
+       "id": "v.19",
+       "en": "often",
+       "lv": "dacks",
+       "ipa": "OFën"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "de Frënd",
+       "ipa": "dhë frénd"
+      },
+      {
+       "id": "v.21",
+       "en": "the friends",
+       "lv": "d’Frënn",
+       "ipa": "dhë frénds"
+      },
+      {
+       "id": "v.22",
+       "en": "the wardrobe",
+       "lv": "de Schaf",
+       "ipa": "dhë UOOdroub"
+      },
+      {
+       "id": "v.23",
+       "en": "the chair",
+       "lv": "de Stull",
+       "ipa": "dhë tschéa"
+      },
+      {
+       "id": "v.24",
+       "en": "the chairs",
+       "lv": "d’Still",
+       "ipa": "dhë tschéas"
+      },
+      {
+       "id": "v.25",
+       "en": "the table lamp",
+       "lv": "d’Dëschluucht",
+       "ipa": "dhë TÉIBl lämp"
+      },
+      {
+       "id": "v.26",
+       "en": "the bookshelf",
+       "lv": "d’Bicherregal",
+       "ipa": "dhë BUKschëlf"
+      },
+      {
+       "id": "v.27",
+       "en": "the map",
+       "lv": "d’Landkaart",
+       "ipa": "dhë mäp"
+      },
+      {
+       "id": "v.28",
+       "en": "the rubber",
+       "lv": "de Gummi",
+       "ipa": "dhë RABa"
+      },
+      {
+       "id": "v.29",
+       "en": "happy",
+       "lv": "glécklech",
+       "ipa": "HÄpi"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "well",
+       "ipa": "biKOS"
+      },
+      {
+       "id": "v.31",
+       "en": "the sister",
+       "lv": "d’Schwëster",
+       "ipa": "dhë SSISSta"
+      },
+      {
+       "id": "v.32",
+       "en": "the sisters",
+       "lv": "d’Schwësteren",
+       "ipa": "dhë SSISStas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De Buschtaw h um Ufank vum Wuert schwätzt een aus wéi e liichten Otem, wéi an „Haus“: *have* (häw), *happy* (HÄpi)."
+      },
+      {
+       "id": "i.2",
+       "lv": "D’Buschtawen th matzen am Wuert tëscht Vokaler sinn dacks stëmmhaft, dat heescht dh: *brother* (BRAdha), *together* (tëGÉdha)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Am Wuert *friend* schwätzt een d’Buschtawen ie aus wéi e kuerzen e: (frénd). Am Wuert *often* schwätze vill Leit den t net aus: (OFën). Mat t ass et och richteg."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "*have* — Besëtz",
+     "id": "g-have",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Mat *have* dréckt een am Englesche Besëtz aus, wéi mat „hunn“ op Lëtzebuergesch: ech hunn, du hues, hien huet asw. No *he*, *she* an *it* ass d’Form *has*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have",
+       "lv": "ech hunn"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have",
+       "lv": "du hues"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has",
+       "lv": "hien / si huet"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have",
+       "lv": "mir hunn"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have",
+       "lv": "dir hutt"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have",
+       "lv": "si hunn"
+      }
+     ]
+    },
+    {
+     "title": "De Besëtzer ass de Sujet",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Deen, deem eppes gehéiert, ass am Englesche wéi am Lëtzebuergeschen de Sujet a steet op der éischter Plaz: *I*, *the father*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I have a table.",
+       "lv": "Ech hunn en Dësch."
+      },
+      {
+       "id": "g2.3",
+       "en": "The father has a book.",
+       "lv": "De Papp huet e Buch."
+      },
+      {
+       "id": "g2.4",
+       "en": "They have a pencil.",
+       "lv": "Si hunn e Bläistëft."
+      }
+     ]
+    },
+    {
+     "title": "Fro an Negatioun",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Wéi bei anere Verben hëlt een *do* oder *does* zu Hëllef. No *does* seet een *have*, net *has*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Do you have a desk?",
+       "lv": "Hues du e Schreifdësch?"
+      },
+      {
+       "id": "g3.3",
+       "en": "Does he have a desk?",
+       "lv": "Huet hien e Schreifdësch?"
+      },
+      {
+       "id": "g3.4",
+       "en": "He does not have a desk.",
+       "lv": "Hien huet kee Schreifdësch."
+      }
+     ]
+    },
+    {
+     "title": "*have got* — an der Ëmgangssprooch",
+     "id": "g-got",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "A Groussbritannie seet een am Gespréich ganz dacks *have got*. D’Bedeitung ass d’selwecht: *I have got* = *I have*. Kuerz: *I've got*, *he's got*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I have got a brother.",
+       "lv": "Ech hunn e Brudder."
+      },
+      {
+       "id": "g4.3",
+       "en": "Have you got a brother?",
+       "lv": "Hues du e Brudder?"
+      },
+      {
+       "id": "g4.4",
+       "en": "He has not got a brother.",
+       "lv": "Hien huet kee Brudder."
+      }
+     ]
+    },
+    {
+     "title": "*have* — Imperativ",
+     "id": "g-pav",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Have patience!",
+       "lv": "Hief Gedold! Hieft Gedold!"
+      },
+      {
+       "id": "g5.2",
+       "en": "Mrs Miller, please have patience!",
+       "lv": "Madame Miller, hieft w.e.g. Gedold!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Have a nice day!",
+       "lv": "E schéinen Dag!"
+      }
+     ]
+    },
+    {
+     "title": "D’Negatioun mat *not any* an *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Op Lëtzebuergesch seet ee „keen“ oder „keng“. Op Englesch gëtt et dofir zwou Méiglechkeeten, mee et negéiert een nëmmen eng Kéier: entweder *not ... any* oder *no*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I do not have any brothers.",
+       "lv": "Ech hu kee Brudder."
+      },
+      {
+       "id": "g6.3",
+       "en": "I have no brothers.",
+       "lv": "Ech hu kee Brudder."
+      },
+      {
+       "id": "g6.4",
+       "lv": "No *any* an *no* sti Wierder, déi een ziele kann, meeschtens am Plural. Wann ee méi Saachen negéiert, verbënnt ee se mat *or*: *I do not have a pen or a pencil.* — Ech hu weder e Bic nach e Bläistëft."
+      }
+     ]
+    },
+    {
+     "title": "D’Wuertstellung mat *because*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*because* bedeit „well“. Anescht wéi no „well“ bleift d’Verb op senger normaler Plaz an et kënnt net un d’Enn vum Saz. Viru *because* steet meeschtens kee Komma."
+      },
+      {
+       "id": "g7.2",
+       "en": "I am happy because I have brothers.",
+       "lv": "Ech si glécklech, well ech Bridder hunn."
+      },
+      {
+       "id": "g7.3",
+       "en": "We are happy because we have sisters.",
+       "lv": "Mir si glécklech, well mir Schwësteren hunn."
+      }
+     ]
+    },
+    {
+     "title": "Wiem gehéiert dat? D’Endung *'s*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "De Besëtzer steet fir d’éischt a kritt *'s*. Ass d’Wuert am Plural an hält op -s op, kënnt nëmmen den Apostroph drun."
+      },
+      {
+       "id": "g8.2",
+       "en": "Anna's book",
+       "lv": "dem Anna säi Buch"
+      },
+      {
+       "id": "g8.3",
+       "en": "the teacher's desk",
+       "lv": "dem Léierer säi Schreifdësch"
+      },
+      {
+       "id": "g8.4",
+       "en": "the pupils' books",
+       "lv": "de Schüler hir Bicher"
+      }
+     ]
+    },
+    {
+     "title": "Zesummegesate Substantiver",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Zwee Substantiver stinn niewentenee. D’Haaptwuert ass dat lescht, dat éischt seet, wéi et ass. En Deel vun den zesummegesate Wierder schreift een zesummen, en aneren Deel getrennt. D’Betounung läit meeschtens um éischte Wuert."
+      },
+      {
+       "id": "g9.2",
+       "en": "the table + the lamp = the table lamp",
+       "lv": "d’Dëschluucht"
+      },
+      {
+       "id": "g9.3",
+       "en": "the book + the shelf = the bookshelf",
+       "lv": "d’Bicherregal"
+      },
+      {
+       "id": "g9.4",
+       "en": "the exercise + the book = the exercise book",
+       "lv": "d’Heft"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Englesch. Op der Kaart gesäis du duerno d’Äntwert.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wat hues du?",
+       "en": "What do you have?",
+       "also": [
+        "What have you got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ech hu Bicher.",
+       "en": "I have books.",
+       "also": [
+        "I have some books.",
+        "I've got books."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wéi sinn d’Bicher?",
+       "en": "What are the books like?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "D’Bicher si déck.",
+       "en": "The books are thick."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Madame Miller, hutt Dir Hefter?",
+       "en": "Mrs Miller, do you have any exercise books?",
+       "also": [
+        "Mrs Miller, do you have exercise books?",
+        "Mrs Miller, have you got any exercise books?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ech hu keen Heft.",
+       "en": "I do not have any exercise books.",
+       "also": [
+        "I don't have any exercise books.",
+        "I have no exercise books.",
+        "I haven't got any exercise books."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "De Frank huet kee Bläistëft a kee Gummi.",
+       "en": "Frank does not have a pencil or a rubber.",
+       "also": [
+        "Frank doesn't have a pencil or a rubber.",
+        "Frank does not have any pencils or rubbers.",
+        "Frank has no pencil and no rubber.",
+        "Frank hasn't got a pencil or a rubber."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Wéi ass d’Zëmmer?",
+       "en": "What is the room like?",
+       "also": [
+        "What's the room like?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "D’Zëmmer ass grouss, hell a waarm.",
+       "en": "The room is big, bright and warm.",
+       "also": [
+        "The room is large, bright and warm."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hues du e Schreifdësch?",
+       "en": "Do you have a desk?",
+       "also": [
+        "Have you got a desk?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Jo, ech hunn e Schreifdësch an eng Dëschluucht.",
+       "en": "Yes, I have a desk and a table lamp.",
+       "also": [
+        "Yes, I've got a desk and a table lamp."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Wat huet de Léierer?",
+       "en": "What does the teacher have?",
+       "also": [
+        "What has the teacher got?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "De Léierer huet vill Bicher an e Bicherregal.",
+       "en": "The teacher has many books and a bookshelf.",
+       "also": [
+        "The teacher has a lot of books and a bookshelf."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Wien ass glécklech?",
+       "en": "Who is happy?",
+       "also": [
+        "Who's happy?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "D’Kand ass glécklech, well et e Papp an eng Mamm huet.",
+       "en": "The child is happy because he has a father and a mother.",
+       "also": [
+        "The child is happy because she has a father and a mother.",
+        "The child is happy because the child has a father and a mother."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Wat mécht d’Anna?",
+       "en": "What is Anna doing?",
+       "also": [
+        "What's Anna doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Hatt schreift.",
+       "en": "She is writing.",
+       "also": [
+        "She's writing."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Schreift de Frank och?",
+       "en": "Is Frank writing too?",
+       "also": [
+        "Is Frank also writing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Nee, de Frank schreift net, hien zeechent.",
+       "en": "No, Frank is not writing; he is drawing.",
+       "also": [
+        "No, Frank isn't writing; he's drawing."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Sti si?",
+       "en": "Are they standing?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Nee, si sëtze sech a léieren.",
+       "en": "No, they are sitting down and studying.",
+       "also": [
+        "No, they're sitting down and studying.",
+        "No, they sit down and study."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

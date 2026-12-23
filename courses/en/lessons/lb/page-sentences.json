@@ -1,0 +1,352 @@
+{
+ "id": "pageSentences",
+ "title": "De Sazbau",
+ "subtitle": "Wuertstellung, Fro, not",
+ "intro": "Am englesche Saz ass d’Wuertstellung streng: fir d’éischt deen, deen eppes mécht, dann d’Verb, dann de Rescht. Fir eng Fro an eng Negatioun brauch een en Hëllefsverb: *am*, *is*, *are* oder *do*, *does*.",
+ "sections": [
+  {
+   "key": "kartiba",
+   "title": "D’Wuertstellung",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.0",
+       "lv": "Wie mécht eppes? + Verb + wat? + wou? oder wéini? D’Substantiver weisen net duerch eng Endung, wie wat mécht, dofir däerf een d’Wierder net fräi ëmstellen."
+      },
+      {
+       "id": "k.1",
+       "en": "Mary is singing.",
+       "lv": "D’Mary séngt."
+      },
+      {
+       "id": "k.2",
+       "en": "Paul is drawing a house.",
+       "lv": "De Paul zeechent en Haus."
+      },
+      {
+       "id": "k.3",
+       "en": "Paul sees Mary.",
+       "lv": "De Paul gesäit d’Mary."
+      },
+      {
+       "id": "k.4",
+       "en": "Mary sees Paul.",
+       "lv": "D’Mary gesäit de Paul."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Fro mat *am*, *is*, *are*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "*am*, *is* oder *are* kënnt virun deen, deen eppes mécht. Wéi am Lëtzebuergesche brauch een dofir keen extra Froewuert."
+      },
+      {
+       "id": "j.1",
+       "en": "You are coming.",
+       "lv": "Du kënns."
+      },
+      {
+       "id": "j.2",
+       "en": "Are you coming?",
+       "lv": "Kënns du?"
+      },
+      {
+       "id": "j.3",
+       "en": "He is singing.",
+       "lv": "Hie séngt."
+      },
+      {
+       "id": "j.4",
+       "en": "Is he singing?",
+       "lv": "Séngt hien?"
+      },
+      {
+       "id": "j.5",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Stees du? Jo, ech stinn."
+      },
+      {
+       "id": "j.6",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Gitt dir? Jo, mir ginn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "do",
+   "title": "Fro mat *do*, *does*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "Am einfache Present (dacks, ëmmer, allgemeng) fänkt d’Fro mat *do* un, awer mat *does*, wann d’Persoun *he*, *she* oder *it* ass. D’Verb steet dann ouni -s."
+      },
+      {
+       "id": "d.1",
+       "en": "You sing.",
+       "lv": "Du séngs."
+      },
+      {
+       "id": "d.2",
+       "en": "Do you sing?",
+       "lv": "Séngs du?"
+      },
+      {
+       "id": "d.3",
+       "en": "He works.",
+       "lv": "Hie schafft."
+      },
+      {
+       "id": "d.4",
+       "en": "Does he work?",
+       "lv": "Schafft hien?"
+      },
+      {
+       "id": "d.5",
+       "lv": "*am*, *is*, *are* an *do*, *does* benotzt een net zesummen an enger Fro: *Are you singing?* oder *Do you sing?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "persona",
+   "title": "D’Persoun däerf een net ewechloossen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Wéi am Lëtzebuergesche muss een *I*, *you*, *he* … ëmmer soen (ausser beim Imperativ), well d’Form vum Verb d’Persoun net weist."
+      },
+      {
+       "id": "i.1",
+       "en": "I am singing.",
+       "lv": "Ech sangen."
+      },
+      {
+       "id": "i.2",
+       "en": "Are you coming?",
+       "lv": "Kënns du?"
+      },
+      {
+       "id": "i.3",
+       "en": "He is singing, but she is working.",
+       "lv": "Hie séngt, awer si schafft."
+      },
+      {
+       "id": "i.4",
+       "en": "It is raining.",
+       "lv": "Et reent. Och hei brauch een *it*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Froe mat engem Froewuert",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "D’Froewuert (*what*, *who*, *where* …) steet ganz um Ufank. Duerno ass d’Wuertstellung wéi an deenen anere Froen."
+      },
+      {
+       "id": "q.1",
+       "en": "What are you doing?",
+       "lv": "Wat méchs du?"
+      },
+      {
+       "id": "q.2",
+       "en": "What is he doing?",
+       "lv": "Wat mécht hien?"
+      },
+      {
+       "id": "q.3",
+       "en": "What is she doing?",
+       "lv": "Wat mécht si?"
+      },
+      {
+       "id": "q.4",
+       "en": "What are they doing?",
+       "lv": "Wat maache si?"
+      },
+      {
+       "id": "q.5",
+       "en": "Where do you work?",
+       "lv": "Wou schaffs du?"
+      },
+      {
+       "id": "q.6",
+       "en": "Who is singing?",
+       "lv": "Wie séngt?"
+      },
+      {
+       "id": "q.7",
+       "lv": "Ass *who* de Sujet, brauch een *do* an *does* net: *Who works here?* — Wie schafft hei?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Negatioun mat *not*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*not* steet hannert *am*, *is*, *are*. Am einfache Present seet ee virum Verb *do not* oder *does not*."
+      },
+      {
+       "id": "n.1",
+       "en": "I am not playing.",
+       "lv": "Ech spillen (elo) net."
+      },
+      {
+       "id": "n.2",
+       "en": "Paul is not asking.",
+       "lv": "De Paul freet net."
+      },
+      {
+       "id": "n.3",
+       "en": "He is not coming.",
+       "lv": "Hie kënnt net."
+      },
+      {
+       "id": "n.4",
+       "en": "They are not singing.",
+       "lv": "Si sangen net."
+      },
+      {
+       "id": "n.5",
+       "en": "I do not play.",
+       "lv": "Ech spillen (iwwerhaapt) net."
+      },
+      {
+       "id": "n.6",
+       "en": "He does not work here.",
+       "lv": "Hie schafft net hei."
+      },
+      {
+       "id": "n.7",
+       "lv": "Am Gespréich seet een et kuerz: *isn't*, *aren't*, *don't*, *doesn't*. *I am not* gëtt anescht verkierzt: *I'm not*."
+      },
+      {
+       "id": "n.8",
+       "lv": "„Nee“ ass *no*, awer „net“ ass *not*: *Are you playing? No, I am not playing.* — Spills du? Nee, ech spillen net."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "isi",
+   "title": "Kuerz Äntwerten",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "Op Englesch äntwert een dacks kuerz, awer net nëmme mat *yes* oder *no*. Et widderhëlt een d’Persoun an d’Hëllefsverb."
+      },
+      {
+       "id": "a.1",
+       "en": "Are you coming? Yes, I am.",
+       "lv": "Kënns du? Jo."
+      },
+      {
+       "id": "a.2",
+       "en": "Is he working? No, he is not.",
+       "lv": "Schafft hien? Nee."
+      },
+      {
+       "id": "a.3",
+       "en": "Do you sing? Yes, I do.",
+       "lv": "Séngs du? Jo."
+      },
+      {
+       "id": "a.4",
+       "en": "Does she draw? No, she does not.",
+       "lv": "Zeechent si? Nee."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Sätz aus der 2. Lektioun",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Spills du? Nee, ech spillen net, ech schaffen."
+      },
+      {
+       "id": "t.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "De Paul freet net, hie schafft."
+      },
+      {
+       "id": "t.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Schaffs du? Nee, ech schaffen net, ech sangen."
+      },
+      {
+       "id": "t.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Wat mécht de Paul? Hie spillt."
+      },
+      {
+       "id": "t.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Wat mécht d’Mary? Hatt séngt."
+      },
+      {
+       "id": "t.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "De Paul spillt, awer d’Mary séngt."
+      },
+      {
+       "id": "t.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Sangt dir? Nee, mir sangen net, mir schaffen."
+      },
+      {
+       "id": "t.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Wat maachen de Paul an d’Mary? Si froen. Si äntweren net."
+      },
+      {
+       "id": "t.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Wie schafft? Mir schaffen. Mir rechnen an zeechnen."
+      },
+      {
+       "id": "t.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Si kommen, froen, äntweren, schaffen, spillen, sangen a ginn."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

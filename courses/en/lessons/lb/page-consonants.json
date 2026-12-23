@@ -1,0 +1,824 @@
+{
+ "id": "pageConsonants",
+ "title": "Konsonanten a Buschtawekombinatiounen",
+ "subtitle": "th, w, r, h, c, g, j, ch, sh, ph, gh, ng, s, t, x, qu",
+ "intro": "E puer englesch Konsonanten a Buschtawekombinatioune kléngen anescht, wéi een et vum Lëtzebuergeschen hier mengt, an e puer Buschtawe schwätzt ee guer net aus. Hei sinn déi wichtegst Beispiller fir Ufänger.",
+ "sections": [
+  {
+   "key": "th",
+   "title": "th",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "th.0",
+       "lv": "D’Zongespëtzt kënnt un déi iewescht Zänn, an et bléist een d’Loft eraus. De stëmmlose Laut schreiwe mir th, de stëmmhaften — dh. So net s, z, t oder d!"
+      },
+      {
+       "id": "th.1",
+       "en": "thin",
+       "lv": "dënn",
+       "ipa": "thin"
+      },
+      {
+       "id": "th.2",
+       "en": "three",
+       "lv": "dräi",
+       "ipa": "thrii"
+      },
+      {
+       "id": "th.3",
+       "en": "mouth",
+       "lv": "Mond",
+       "ipa": "mauth"
+      },
+      {
+       "id": "th.4",
+       "en": "this",
+       "lv": "dësen, dës, dëst",
+       "ipa": "dhiss"
+      },
+      {
+       "id": "th.5",
+       "en": "they",
+       "lv": "si (Männer, Fraen)",
+       "ipa": "dhéi"
+      },
+      {
+       "id": "th.6",
+       "en": "mother",
+       "lv": "d’Mamm",
+       "ipa": "MAdha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "w",
+   "title": "w a v",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "w ass e ganz kuerzen u mat ronne Lëpsen, a Klamere schreiwe mir u. v kléngt wéi de lëtzebuergesche w a „Waasser“, a Klamere schreiwe mir w. Dat ännert d’Bedeitung."
+      },
+      {
+       "id": "w.1",
+       "en": "we",
+       "lv": "mir",
+       "ipa": "uii"
+      },
+      {
+       "id": "w.2",
+       "en": "window",
+       "lv": "d’Fënster",
+       "ipa": "UINdou"
+      },
+      {
+       "id": "w.3",
+       "en": "what?",
+       "lv": "wat?",
+       "ipa": "uot"
+      },
+      {
+       "id": "w.4",
+       "en": "very",
+       "lv": "ganz",
+       "ipa": "WÉri"
+      },
+      {
+       "id": "w.5",
+       "en": "wine — vine",
+       "lv": "Wäin — Riefstack",
+       "ipa": "uain — wain"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "r",
+   "title": "r",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "D’Zongespëtzt kënnt no un d’Zännfleesch, mee si beréiert et net a si vibréiert net. A Groussbritannie schwätzt een den r nëmme virun engem Vokal aus."
+      },
+      {
+       "id": "r.1",
+       "en": "red",
+       "lv": "rout",
+       "ipa": "réd"
+      },
+      {
+       "id": "r.2",
+       "en": "room",
+       "lv": "d’Zëmmer",
+       "ipa": "ruum"
+      },
+      {
+       "id": "r.3",
+       "en": "car",
+       "lv": "den Auto",
+       "ipa": "kaa"
+      },
+      {
+       "id": "r.4",
+       "en": "door",
+       "lv": "d’Dier",
+       "ipa": "doo"
+      },
+      {
+       "id": "r.5",
+       "en": "work",
+       "lv": "schaffen",
+       "ipa": "uöök"
+      },
+      {
+       "id": "r.6",
+       "en": "sister",
+       "lv": "d’Schwëster",
+       "ipa": "SSISSta"
+      },
+      {
+       "id": "r.7",
+       "en": "far — far away",
+       "lv": "wäit — wäit ewech",
+       "ipa": "faa — faar ëUÉI"
+      },
+      {
+       "id": "r.8",
+       "lv": "Fänkt dat nächst Wuert mat engem Vokal un, héiert een den r erëm: *far away*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "h",
+   "title": "h",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "h.0",
+       "lv": "h ass e liichten Otem, wéi an „Haus“. An e puer Wierder schwätzt een en net aus."
+      },
+      {
+       "id": "h.1",
+       "en": "house",
+       "lv": "d’Haus",
+       "ipa": "hauss"
+      },
+      {
+       "id": "h.2",
+       "en": "help",
+       "lv": "hëllefen",
+       "ipa": "hélp"
+      },
+      {
+       "id": "h.3",
+       "en": "herb",
+       "lv": "Kraiderplanz",
+       "ipa": "hööb"
+      },
+      {
+       "id": "h.4",
+       "en": "hour",
+       "lv": "Stonn",
+       "ipa": "aua"
+      },
+      {
+       "id": "h.5",
+       "en": "honest",
+       "lv": "éierlech",
+       "ipa": "Onisst"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c",
+   "title": "c",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "c.0",
+       "lv": "Virun e, i an y kléngt de Buschtaw c meeschtens wéi e stëmmlosen s (ss), soss — meeschtens wéi k (fir ch kuck extra). Wéi de lëtzebuergeschen z kléngt en ni."
+      },
+      {
+       "id": "c.1",
+       "en": "city",
+       "lv": "d’Stad",
+       "ipa": "SSIti"
+      },
+      {
+       "id": "c.2",
+       "en": "pencil",
+       "lv": "de Bläistëft",
+       "ipa": "PÉNssl"
+      },
+      {
+       "id": "c.3",
+       "en": "cat",
+       "lv": "d’Kaz",
+       "ipa": "kät"
+      },
+      {
+       "id": "c.4",
+       "en": "cup",
+       "lv": "Taass",
+       "ipa": "kap"
+      },
+      {
+       "id": "c.5",
+       "en": "clean",
+       "lv": "propper",
+       "ipa": "kliin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "g",
+   "title": "g, j, dge an y",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "g kléngt meeschtens wéi de g a „gutt“. Virun e, i an y kléngt en dacks wéi dsch. j an dge kléngen ëmmer wéi dsch, awer den y um Ufank vum Wuert — wéi de j a „Joer“."
+      },
+      {
+       "id": "g.1",
+       "en": "garden",
+       "lv": "de Gaart",
+       "ipa": "GAAdën"
+      },
+      {
+       "id": "g.2",
+       "en": "page",
+       "lv": "Säit",
+       "ipa": "péidsch"
+      },
+      {
+       "id": "g.3",
+       "en": "orange",
+       "lv": "Orange",
+       "ipa": "Orindsch"
+      },
+      {
+       "id": "g.4",
+       "en": "job",
+       "lv": "Aarbecht, Job",
+       "ipa": "dschob"
+      },
+      {
+       "id": "g.5",
+       "en": "bridge",
+       "lv": "d’Bréck",
+       "ipa": "bridsch"
+      },
+      {
+       "id": "g.6",
+       "en": "yes",
+       "lv": "jo",
+       "ipa": "jéss"
+      },
+      {
+       "id": "g.7",
+       "en": "young",
+       "lv": "jonk",
+       "ipa": "jang"
+      },
+      {
+       "id": "g.8",
+       "lv": "Ausnamen, wou de g virun e an i wéi g kléngt: *get* (gét), *give* (giw), *girl* (gööl)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ch",
+   "title": "ch, tch a sh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ch.0",
+       "lv": "ch an tch klénge meeschtens wéi tsch, sh kléngt wéi sch. An e puer Wierder kléngt ch wéi k oder sch."
+      },
+      {
+       "id": "ch.1",
+       "en": "child",
+       "lv": "d’Kand",
+       "ipa": "tschaild"
+      },
+      {
+       "id": "ch.2",
+       "en": "lunch",
+       "lv": "Mëttegiessen",
+       "ipa": "lantsch"
+      },
+      {
+       "id": "ch.3",
+       "en": "watch",
+       "lv": "kucken; Auer",
+       "ipa": "uotsch"
+      },
+      {
+       "id": "ch.4",
+       "en": "shoe",
+       "lv": "de Schong",
+       "ipa": "schuu"
+      },
+      {
+       "id": "ch.5",
+       "en": "fish",
+       "lv": "Fësch",
+       "ipa": "fisch"
+      },
+      {
+       "id": "ch.6",
+       "en": "school",
+       "lv": "Schoul",
+       "ipa": "sskuul"
+      },
+      {
+       "id": "ch.7",
+       "en": "machine",
+       "lv": "Maschinn",
+       "ipa": "mëSCHIIN"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ph",
+   "title": "ph a gh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ph.0",
+       "lv": "ph kléngt wéi f. gh schwätzt ee meeschtens net aus, awer um Enn vun e puer Wierder kléngt et wéi f."
+      },
+      {
+       "id": "ph.1",
+       "en": "phone",
+       "lv": "Telefon",
+       "ipa": "foun"
+      },
+      {
+       "id": "ph.2",
+       "en": "photo",
+       "lv": "d’Foto",
+       "ipa": "FOUtou"
+      },
+      {
+       "id": "ph.3",
+       "en": "night",
+       "lv": "d’Nuecht",
+       "ipa": "nait"
+      },
+      {
+       "id": "ph.4",
+       "en": "daughter",
+       "lv": "Duechter",
+       "ipa": "DOOta"
+      },
+      {
+       "id": "ph.5",
+       "en": "enough",
+       "lv": "genuch",
+       "ipa": "iNAF"
+      },
+      {
+       "id": "ph.6",
+       "en": "laugh",
+       "lv": "laachen",
+       "ipa": "laaf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "klusie",
+   "title": "Buschtawen, déi een net ausschwätzt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "knife",
+       "lv": "Messer — k virun n",
+       "ipa": "naif"
+      },
+      {
+       "id": "k.2",
+       "en": "know",
+       "lv": "wëssen, kennen — k virun n",
+       "ipa": "nou"
+      },
+      {
+       "id": "k.3",
+       "en": "write",
+       "lv": "schreiwen — w virun r",
+       "ipa": "rait"
+      },
+      {
+       "id": "k.4",
+       "en": "who?",
+       "lv": "wien? — w",
+       "ipa": "huu"
+      },
+      {
+       "id": "k.5",
+       "en": "climb",
+       "lv": "klammen — b no m",
+       "ipa": "klaim"
+      },
+      {
+       "id": "k.6",
+       "en": "listen",
+       "lv": "nolauschteren — t",
+       "ipa": "LIssën"
+      },
+      {
+       "id": "k.7",
+       "en": "talk",
+       "lv": "schwätzen — l",
+       "ipa": "took"
+      },
+      {
+       "id": "k.8",
+       "en": "answer",
+       "lv": "äntweren; Äntwert — w",
+       "ipa": "AANssa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ng",
+   "title": "ng",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ng.0",
+       "lv": "ng um Enn vum Wuert ass een eenzege Laut duerch d’Nues, de g héiert een net extra. Matzen an e puer Wierder schwätzt een de g awer aus."
+      },
+      {
+       "id": "ng.1",
+       "en": "sing",
+       "lv": "sangen",
+       "ipa": "ssing"
+      },
+      {
+       "id": "ng.2",
+       "en": "long",
+       "lv": "laang",
+       "ipa": "long"
+      },
+      {
+       "id": "ng.3",
+       "en": "singing",
+       "lv": "sangen; Gesang",
+       "ipa": "SSINGing"
+      },
+      {
+       "id": "ng.4",
+       "en": "finger",
+       "lv": "de Fanger",
+       "ipa": "FINGga"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "s",
+   "title": "s an d’Endung -s",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s1.0",
+       "lv": "Um Ufank vum Wuert ass den s meeschtens stëmmlos (ss). Tëscht Vokaler an um Enn vum Wuert ass en dacks stëmmhaft (s), an e puer Wierder kléngt e wéi sch oder zh."
+      },
+      {
+       "id": "s1.1",
+       "en": "sister",
+       "lv": "d’Schwëster",
+       "ipa": "SSISSta"
+      },
+      {
+       "id": "s1.2",
+       "en": "rose",
+       "lv": "d’Rous",
+       "ipa": "rous"
+      },
+      {
+       "id": "s1.3",
+       "en": "sugar",
+       "lv": "Zocker",
+       "ipa": "SCHUga"
+      },
+      {
+       "id": "s1.4",
+       "en": "television",
+       "lv": "d’Televisioun",
+       "ipa": "TÉliwizhn"
+      }
+     ]
+    },
+    {
+     "title": "D’Endung -s",
+     "items": [
+      {
+       "id": "s2.0",
+       "lv": "D’Endung -s ass stëmmlos (ss) no p, t, k, f an th, soss stëmmhaft (s). No de Lauter ss, s, sch, tsch, zh an dsch schwätzt ee se als eege Silb aus (is)."
+      },
+      {
+       "id": "s2.1",
+       "en": "books",
+       "lv": "d’Bicher",
+       "ipa": "bukss"
+      },
+      {
+       "id": "s2.2",
+       "en": "she works",
+       "lv": "si schafft",
+       "ipa": "schii uöökss"
+      },
+      {
+       "id": "s2.3",
+       "en": "beds",
+       "lv": "Better",
+       "ipa": "béds"
+      },
+      {
+       "id": "s2.4",
+       "en": "he plays",
+       "lv": "hie spillt",
+       "ipa": "hii pléis"
+      },
+      {
+       "id": "s2.5",
+       "en": "houses",
+       "lv": "Haiser",
+       "ipa": "HAUsis"
+      },
+      {
+       "id": "s2.6",
+       "en": "she watches",
+       "lv": "si kuckt",
+       "ipa": "schii UOtschis"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "t",
+   "title": "p, t, k",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.0",
+       "lv": "Um Ufank vun enger betounter Silb schwätzt ee p, t a k mat engem liichten Otem aus. No s gëtt et keen Otem: *speak*."
+      },
+      {
+       "id": "t.1",
+       "en": "pen",
+       "lv": "de Bic",
+       "ipa": "pén"
+      },
+      {
+       "id": "t.2",
+       "en": "tea",
+       "lv": "Téi",
+       "ipa": "tii"
+      },
+      {
+       "id": "t.3",
+       "en": "key",
+       "lv": "de Schlëssel",
+       "ipa": "kii"
+      },
+      {
+       "id": "t.4",
+       "en": "speak",
+       "lv": "schwätzen",
+       "ipa": "sspiik"
+      }
+     ]
+    },
+    {
+     "title": "t matzen am Wuert",
+     "items": [
+      {
+       "id": "t2.0",
+       "lv": "A Groussbritannie schwätzt een den t tëscht Vokaler meeschtens kloer aus. An den USA kléngt e virun enger onbetounter Silb séier a mëll, bal wéi d."
+      },
+      {
+       "id": "t2.1",
+       "en": "water",
+       "lv": "d’Waasser",
+       "ipa": "UOOta"
+      },
+      {
+       "id": "t2.2",
+       "en": "letter",
+       "lv": "de Bréif",
+       "ipa": "LÉta"
+      },
+      {
+       "id": "t2.3",
+       "en": "better",
+       "lv": "besser",
+       "ipa": "BÉta"
+      },
+      {
+       "id": "t2.4",
+       "en": "little",
+       "lv": "kleng",
+       "ipa": "LItl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ju",
+   "title": "new, student, Tuesday",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Schreift een de laangen u (uu) mat u, ue oder ew, héiert een a Groussbritannien no n, t an d meeschtens e j. An den USA seet een dëse j net. An de Wierder *do*, *two* an *too* gëtt et néierens e j."
+      },
+      {
+       "id": "j.1",
+       "en": "new",
+       "lv": "jonk",
+       "ipa": "njuu"
+      },
+      {
+       "id": "j.2",
+       "en": "student",
+       "lv": "Student, Studentin",
+       "ipa": "SSTJUUdnt"
+      },
+      {
+       "id": "j.3",
+       "en": "Tuesday",
+       "lv": "Dënschdeg",
+       "ipa": "TJUUSdéi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "beigas",
+   "title": "Konsonanten um Enn vum Wuert",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.0",
+       "lv": "Anescht wéi am Lëtzebuergesche bleiwe b, d, g a v um Enn vum Wuert stëmmhaft: maach kee p, t, k oder f dovun, well dat ännert d’Bedeitung. De Vokal viru b, d, g a v schwätzt ee méi laang aus."
+      },
+      {
+       "id": "b.1",
+       "en": "bed — bet",
+       "lv": "Bett — wetten",
+       "ipa": "béd — bét"
+      },
+      {
+       "id": "b.2",
+       "en": "bag — back",
+       "lv": "Täsch — Réck",
+       "ipa": "bäg — bäk"
+      },
+      {
+       "id": "b.3",
+       "en": "leave — leaf",
+       "lv": "fortgoen, fortfueren — Blat (vum Bam)",
+       "ipa": "liiw — liif"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "title": "x a qu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "x kléngt meeschtens wéi kss, awer virun engem betounte Vokal dacks wéi gs mat stëmmhaftem s. qu kléngt wéi k mat engem englesche w (ku)."
+      },
+      {
+       "id": "x.1",
+       "en": "taxi",
+       "lv": "den Taxi",
+       "ipa": "TÄKssi"
+      },
+      {
+       "id": "x.2",
+       "en": "box",
+       "lv": "Këscht",
+       "ipa": "bokss"
+      },
+      {
+       "id": "x.3",
+       "en": "exam",
+       "lv": "den Examen",
+       "ipa": "igSÄM"
+      },
+      {
+       "id": "x.4",
+       "en": "quick",
+       "lv": "séier",
+       "ipa": "kuik"
+      },
+      {
+       "id": "x.5",
+       "en": "question",
+       "lv": "Fro",
+       "ipa": "KUÉSStschn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Resumé",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "*th* → th oder dh, d’Zongespëtzt un den ieweschten Zänn"
+      },
+      {
+       "id": "s.2",
+       "lv": "*w* → kuerzen u mat ronne Lëpsen"
+      },
+      {
+       "id": "s.3",
+       "lv": "*r* → a Groussbritannien nëmme virun engem Vokal, an den USA ëmmer"
+      },
+      {
+       "id": "s.4",
+       "lv": "*ce*, *ci*, *cy* → ss"
+      },
+      {
+       "id": "s.5",
+       "lv": "*j*, *dge* → dsch"
+      },
+      {
+       "id": "s.6",
+       "lv": "*ch*, *tch* → tsch; *sh* → sch"
+      },
+      {
+       "id": "s.7",
+       "lv": "*ph* → f; *gh* schwätzt ee meeschtens net aus"
+      },
+      {
+       "id": "s.8",
+       "lv": "*kn* → n; *wr* → r"
+      },
+      {
+       "id": "s.9",
+       "lv": "*qu* → ku; *x* → kss oder gs"
+      },
+      {
+       "id": "s.10",
+       "lv": "Endung *-s* → ss, s oder is"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

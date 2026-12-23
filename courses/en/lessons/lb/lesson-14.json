@@ -1,0 +1,651 @@
+{
+ "id": "lesson14",
+ "title": "Lektioun 14",
+ "subtitle": "have to / must, want to, like",
+ "intro": "Véierzéngt Lektioun: have to a must (mussen), want to (wëllen) a like (gefalen, schmaachen).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Liesen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have to study because I want to make progress.",
+       "lv": "Ech muss léieren, well ech virukomme wëll."
+      },
+      {
+       "id": "d.2",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Du muss léieren, well s du virukomme wëlls."
+      },
+      {
+       "id": "d.3",
+       "en": "He has to study because he wants to make progress.",
+       "lv": "Hie muss léieren, well hie virukomme wëll."
+      },
+      {
+       "id": "d.4",
+       "en": "She has to study because she wants to make progress.",
+       "lv": "Si muss léieren, well si virukomme wëll."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has to study because he wants to make progress.",
+       "lv": "D’Kand muss léieren, well et virukomme wëll."
+      },
+      {
+       "id": "d.6",
+       "en": "We have to study because we want to make progress.",
+       "lv": "Mir musse léieren, well mir virukomme wëllen."
+      },
+      {
+       "id": "d.7",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Dir musst léieren, well dir virukomme wëllt."
+      },
+      {
+       "id": "d.8",
+       "en": "They have to study because they want to make progress.",
+       "lv": "Si musse léieren, well si virukomme wëllen."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "lv": "Ech wëll d’Zopp net iessen, well se mir net schmaacht."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Du wëlls d’Zopp net iessen, well se dir net schmaacht."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not want to eat the soup because he does not like it.",
+       "lv": "Hie wëll d’Zopp net iessen, well se him net schmaacht."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not want to eat the soup because she does not like it.",
+       "lv": "Si wëll d’Zopp net iessen, well se hir net schmaacht."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not want to eat the soup because he does not like it.",
+       "lv": "D’Kand wëll d’Zopp net iessen, well se him net schmaacht."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not want to eat the soup because we do not like it.",
+       "lv": "Mir wëllen d’Zopp net iessen, well se eis net schmaacht."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Dir wëllt d’Zopp net iessen, well se iech net schmaacht."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not want to eat the soup because they do not like it.",
+       "lv": "Si wëllen d’Zopp net iessen, well se hinnen net schmaacht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "have to",
+       "lv": "mussen",
+       "ipa": "häf tu"
+      },
+      {
+       "id": "v.2",
+       "en": "I have to",
+       "lv": "ech muss",
+       "ipa": "ai häf tu"
+      },
+      {
+       "id": "v.3",
+       "en": "you have to",
+       "lv": "du muss",
+       "ipa": "juu häf tu"
+      },
+      {
+       "id": "v.4",
+       "en": "he has to",
+       "lv": "hie muss",
+       "ipa": "hii häss tu"
+      },
+      {
+       "id": "v.5",
+       "en": "she has to",
+       "lv": "si muss",
+       "ipa": "schii häss tu"
+      },
+      {
+       "id": "v.6",
+       "en": "we have to",
+       "lv": "mir mussen",
+       "ipa": "uii häf tu"
+      },
+      {
+       "id": "v.7",
+       "en": "you have to",
+       "lv": "dir musst",
+       "ipa": "juu häf tu"
+      },
+      {
+       "id": "v.8",
+       "en": "they have to",
+       "lv": "si mussen",
+       "ipa": "dhéi häf tu"
+      },
+      {
+       "id": "v.9",
+       "en": "study",
+       "lv": "léieren",
+       "ipa": "SSTAdi"
+      },
+      {
+       "id": "v.10",
+       "en": "make progress",
+       "lv": "virukommen",
+       "ipa": "méik PROUgrëss"
+      },
+      {
+       "id": "v.11",
+       "en": "want to",
+       "lv": "wëllen (eppes maachen)",
+       "ipa": "uont tu"
+      },
+      {
+       "id": "v.12",
+       "en": "I want to",
+       "lv": "ech wëll",
+       "ipa": "ai uont tu"
+      },
+      {
+       "id": "v.13",
+       "en": "you want to",
+       "lv": "du wëlls",
+       "ipa": "juu uont tu"
+      },
+      {
+       "id": "v.14",
+       "en": "he wants to",
+       "lv": "hie wëll",
+       "ipa": "hii uontss tu"
+      },
+      {
+       "id": "v.15",
+       "en": "she wants to",
+       "lv": "si wëll",
+       "ipa": "schii uontss tu"
+      },
+      {
+       "id": "v.16",
+       "en": "we want to",
+       "lv": "mir wëllen",
+       "ipa": "uii uont tu"
+      },
+      {
+       "id": "v.17",
+       "en": "you want to",
+       "lv": "dir wëllt",
+       "ipa": "juu uont tu"
+      },
+      {
+       "id": "v.18",
+       "en": "they want to",
+       "lv": "si wëllen",
+       "ipa": "dhéi uont tu"
+      },
+      {
+       "id": "v.19",
+       "en": "like",
+       "lv": "gefalen, schmaachen",
+       "ipa": "laik"
+      },
+      {
+       "id": "v.20",
+       "en": "I like it",
+       "lv": "et gefält mir, et schmaacht mir",
+       "ipa": "ai laik it"
+      },
+      {
+       "id": "v.21",
+       "en": "I do not like it",
+       "lv": "et gefält mir net, et schmaacht mir net",
+       "ipa": "ai duu not laik it"
+      },
+      {
+       "id": "v.22",
+       "en": "the soup",
+       "lv": "d’Zopp",
+       "ipa": "dhë ssuup"
+      },
+      {
+       "id": "v.23",
+       "en": "eat",
+       "lv": "iessen",
+       "ipa": "iit"
+      },
+      {
+       "id": "v.24",
+       "en": "me",
+       "lv": "mir, mech",
+       "ipa": "mii"
+      },
+      {
+       "id": "v.25",
+       "en": "you",
+       "lv": "dir, dech",
+       "ipa": "juu"
+      },
+      {
+       "id": "v.26",
+       "en": "him, her",
+       "lv": "him, hien; hir, si",
+       "ipa": "him, höö"
+      },
+      {
+       "id": "v.27",
+       "en": "us",
+       "lv": "eis",
+       "ipa": "ass"
+      },
+      {
+       "id": "v.28",
+       "en": "you",
+       "lv": "iech",
+       "ipa": "juu"
+      },
+      {
+       "id": "v.29",
+       "en": "them",
+       "lv": "hinnen, si",
+       "ipa": "dhém"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "well",
+       "ipa": "biKOS"
+      },
+      {
+       "id": "v.31",
+       "en": "today",
+       "lv": "haut",
+       "ipa": "tëDÉI"
+      },
+      {
+       "id": "v.32",
+       "en": "buy",
+       "lv": "kafen",
+       "ipa": "bai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "*have to* — mussen",
+     "id": "g-haveto",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*have to* + Grondform vum Verb bedeit „mussen“. Wéi am Lëtzebuergesche fänkt ee mat der Persoun un: *I have to study* — ech muss léieren. No *he* a *she* seet een *has to*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have to study",
+       "lv": "ech muss léieren"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have to study",
+       "lv": "du muss léieren"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has to study",
+       "lv": "hien / si muss léieren"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have to study",
+       "lv": "mir musse léieren"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have to study",
+       "lv": "dir musst léieren"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have to study",
+       "lv": "si musse léieren"
+      },
+      {
+       "id": "g1.7",
+       "en": "Do you have to study?",
+       "lv": "Muss du léieren?"
+      }
+     ]
+    },
+    {
+     "title": "*must* — och „mussen“",
+     "id": "g-must",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "*must* (masst) bedeit bal d’selwecht wéi *have to*, et kléngt just méi streng. Et ass fir all d’Persounen d’selwecht, an duerno steet keen *to*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I must study.",
+       "lv": "Ech muss léieren."
+      },
+      {
+       "id": "g2.3",
+       "en": "He must study.",
+       "lv": "Hie muss léieren."
+      },
+      {
+       "id": "g2.4",
+       "lv": "Pass op bei der Negatioun: *You do not have to come.* — Du brauchs net ze kommen. Mee *You must not come.* — Du däerfs net kommen."
+      }
+     ]
+    },
+    {
+     "title": "*want to* — wëllen",
+     "id": "g-want",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Wann een eppes maache wëll, seet ee *want to* + Grondform. Wann een eng Saach wëll, steet keen *to*: *I want the soup.* — Ech wëll d’Zopp."
+      },
+      {
+       "id": "g3.1",
+       "en": "I want to eat",
+       "lv": "ech wëll iessen"
+      },
+      {
+       "id": "g3.2",
+       "en": "you want to eat",
+       "lv": "du wëlls iessen"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she wants to eat",
+       "lv": "hien / si wëll iessen"
+      },
+      {
+       "id": "g3.4",
+       "en": "we want to eat",
+       "lv": "mir wëllen iessen"
+      },
+      {
+       "id": "g3.5",
+       "en": "you want to eat",
+       "lv": "dir wëllt iessen"
+      },
+      {
+       "id": "g3.6",
+       "en": "they want to eat",
+       "lv": "si wëllen iessen"
+      }
+     ]
+    },
+    {
+     "title": "*like* — gefalen, schmaachen",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Op Lëtzebuergesch seet een „d’Zopp schmaacht mir“. Op Englesch ass deen, deem eppes gefält oder schmaacht, de Sujet, wéi bei „ech hunn eppes gär“: *I like the soup*, net *me*. Dat, wat engem gefält, steet hannert *like*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I like the soup.",
+       "lv": "D’Zopp schmaacht mir."
+      },
+      {
+       "id": "g4.3",
+       "en": "He does not like the soup.",
+       "lv": "D’Zopp schmaacht him net."
+      },
+      {
+       "id": "g4.4",
+       "en": "We like the flowers.",
+       "lv": "D’Blumme gefalen eis."
+      }
+     ]
+    },
+    {
+     "title": "*me*, *you*, *him* ... hannert dem Verb",
+     "id": "g-me",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Virum Verb stinn *I, you, he, she, it, we, they*. Hannert dem Verb sti *me, you, him, her, it, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I like him. He likes me.",
+       "lv": "Hie gefält mir. Ech gefalen him."
+      },
+      {
+       "id": "g5.3",
+       "en": "We like her. She likes us.",
+       "lv": "Si gefält eis. Mir gefalen hir."
+      },
+      {
+       "id": "g5.4",
+       "en": "You like them. They like you.",
+       "lv": "Si gefalen dir. Du gefäls hinnen."
+      }
+     ]
+    },
+    {
+     "title": "Wichteg",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Op Lëtzebuergesch seet een „ech muss léieren“, „du muss schreiwen“, „hie muss kommen“. Op Englesch benotzt een an esou Sätz *have to* oder *must*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I have to study.",
+       "lv": "Ech muss léieren."
+      },
+      {
+       "id": "g6.3",
+       "en": "You have to write the letter.",
+       "lv": "Du muss de Bréif schreiwen."
+      },
+      {
+       "id": "g6.4",
+       "en": "He has to come today.",
+       "lv": "Hie muss haut kommen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "An de Wierder *have to* kléngt de v virum t meeschtens wéi f: (häf tu). An de Wierder *has to* ass den s meeschtens stëmmlos (ss), net stëmmhaft (s): (häss tu)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De Buschtaw u an de Wierder *study* (SSTAdi), *us* (ass) a *must* (masst) schwätzt een aus wéi e kuerzen a."
+      },
+      {
+       "id": "i.3",
+       "lv": "De Buschtaw a am Wuert *want* schwätzt een aus wéi e kuerzen o: (uont)."
+      },
+      {
+       "id": "i.4",
+       "lv": "D’Buschtawen ea am Wuert *eat* schwätzt een aus wéi e laangen i (ii): (iit). D’Buschtawen ou am Wuert *soup* schwätzt een aus wéi e laangen u (uu): (ssuup)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Englesch. Op der Kaart gesäis du duerno d’Äntwert.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wie wëll fläisseg léieren?",
+       "en": "Who wants to study hard?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "All d’Schüler wëlle fläisseg léieren.",
+       "en": "All the pupils want to study hard.",
+       "also": [
+        "All pupils want to study hard."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wie muss haut kommen?",
+       "en": "Who has to come today?",
+       "also": [
+        "Who must come today?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ech muss haut kommen.",
+       "en": "I have to come today.",
+       "also": [
+        "I must come today."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Du muss de Bréif schreiwen.",
+       "en": "You have to write the letter.",
+       "also": [
+        "You have to write a letter.",
+        "You must write the letter.",
+        "You must write a letter."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Wie muss fläisseg léieren?",
+       "en": "Who has to study hard?",
+       "also": [
+        "Who must study hard?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "D’Schüler musse fläisseg léieren.",
+       "en": "The pupils have to study hard.",
+       "also": [
+        "The pupils must study hard."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ech wëll d’Zopp net iessen, well se mir net schmaacht.",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "also": [
+        "I don't want to eat the soup because I don't like it."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Wie wëll d’Zopp iessen?",
+       "en": "Who wants to eat the soup?",
+       "also": [
+        "Who wants to eat soup?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "D’Ella wëll d’Zopp iessen.",
+       "en": "Ella wants to eat the soup.",
+       "also": [
+        "Ella wants to eat soup."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wie muss d’Buch liesen?",
+       "en": "Who has to read the book?",
+       "also": [
+        "Who must read the book?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "De Brudder muss d’Buch liesen.",
+       "en": "The brother has to read the book.",
+       "also": [
+        "The brother must read the book."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ech wëll net sangen.",
+       "en": "I do not want to sing.",
+       "also": [
+        "I don't want to sing."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "De Papp muss en Dësch kafen.",
+       "en": "The father has to buy a table.",
+       "also": [
+        "The father must buy a table."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

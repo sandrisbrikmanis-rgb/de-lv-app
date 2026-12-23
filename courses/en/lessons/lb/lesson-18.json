@@ -1,0 +1,861 @@
+{
+ "id": "lesson18",
+ "title": "Lektioun 18",
+ "subtitle": "wouhin? / wou?, to / into / onto, in / on / at",
+ "intro": "Uechtzéngt Lektioun: where? (wouhin? a wou?), d’Präpositiounen to, into, onto an in, on, at.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Liesen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Where are you going?",
+       "lv": "Wouhi gees du?"
+      },
+      {
+       "id": "d.2",
+       "en": "I am going to the table.",
+       "lv": "Ech ginn un den Dësch."
+      },
+      {
+       "id": "d.3",
+       "en": "Where are you standing?",
+       "lv": "Wou stees du?"
+      },
+      {
+       "id": "d.4",
+       "en": "I am standing at the table.",
+       "lv": "Ech sti beim Dësch."
+      },
+      {
+       "id": "d.5",
+       "en": "What are you carrying?",
+       "lv": "Wat dréis du?"
+      },
+      {
+       "id": "d.6",
+       "en": "I am carrying a basket of apples.",
+       "lv": "Ech droen e Kuerf mat Äppel."
+      },
+      {
+       "id": "d.7",
+       "en": "Where are you putting the basket?",
+       "lv": "Wouhi stells du de Kuerf?"
+      },
+      {
+       "id": "d.8",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Ech stellen de Kuerf op d’Bänk."
+      },
+      {
+       "id": "d.9",
+       "en": "Where is the basket?",
+       "lv": "Wou steet de Kuerf?"
+      },
+      {
+       "id": "d.10",
+       "en": "The basket is on the bench.",
+       "lv": "De Kuerf steet op der Bänk."
+      },
+      {
+       "id": "d.11",
+       "en": "There is a small basket on the floor.",
+       "lv": "Um Buedem steet e klenge Kuerf."
+      },
+      {
+       "id": "d.12",
+       "en": "Where are you putting the ten apples?",
+       "lv": "Wouhi lees du déi zéng Äppel?"
+      },
+      {
+       "id": "d.13",
+       "en": "I am putting the ten apples into the small basket.",
+       "lv": "Ech leeën déi zéng Äppel an de klenge Kuerf."
+      },
+      {
+       "id": "d.14",
+       "en": "Where are the apples?",
+       "lv": "Wou sinn d’Äppel?"
+      },
+      {
+       "id": "d.15",
+       "en": "The apples are in the small basket.",
+       "lv": "D’Äppel sinn am klenge Kuerf."
+      },
+      {
+       "id": "d.16",
+       "en": "There is a bucket of water on the floor.",
+       "lv": "Um Buedem steet en Eemer mat Waasser."
+      },
+      {
+       "id": "d.17",
+       "en": "Pour the water into the jug!",
+       "lv": "Schëdd d’Waasser an d’Kan!"
+      },
+      {
+       "id": "d.18",
+       "en": "Where are you pouring the water?",
+       "lv": "Wouhi schëtts du d’Waasser?"
+      },
+      {
+       "id": "d.19",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Ech schëdden d’Waasser an d’Kan."
+      },
+      {
+       "id": "d.20",
+       "en": "Where is the water now?",
+       "lv": "Wou ass d’Waasser elo?"
+      },
+      {
+       "id": "d.21",
+       "en": "The water is in the jug now.",
+       "lv": "D’Waasser ass elo an der Kan."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "where … (to)?",
+       "lv": "wouhin?",
+       "ipa": "uéa … (tu)"
+      },
+      {
+       "id": "v.2",
+       "en": "where?",
+       "lv": "wou?",
+       "ipa": "uéa"
+      },
+      {
+       "id": "v.3",
+       "en": "carry",
+       "lv": "droen",
+       "ipa": "KÄri"
+      },
+      {
+       "id": "v.4",
+       "en": "I carry",
+       "lv": "ech droen",
+       "ipa": "ai KÄri"
+      },
+      {
+       "id": "v.5",
+       "en": "you carry",
+       "lv": "du dréis",
+       "ipa": "juu KÄri"
+      },
+      {
+       "id": "v.6",
+       "en": "he / she carries",
+       "lv": "hien / si dréit",
+       "ipa": "hii / schii KÄris"
+      },
+      {
+       "id": "v.7",
+       "en": "the basket",
+       "lv": "de Kuerf",
+       "ipa": "dhë BAAsskit"
+      },
+      {
+       "id": "v.8",
+       "en": "the baskets",
+       "lv": "d’Kierf",
+       "ipa": "dhë BAAsskitss"
+      },
+      {
+       "id": "v.9",
+       "en": "the small basket",
+       "lv": "de klenge Kuerf",
+       "ipa": "dhë ssmool BAAsskit"
+      },
+      {
+       "id": "v.10",
+       "en": "put",
+       "lv": "stellen, leeën",
+       "ipa": "put"
+      },
+      {
+       "id": "v.11",
+       "en": "I put",
+       "lv": "ech stellen",
+       "ipa": "ai put"
+      },
+      {
+       "id": "v.12",
+       "en": "put in, put into",
+       "lv": "dra leeën, dra stiechen",
+       "ipa": "put in, put INtu"
+      },
+      {
+       "id": "v.13",
+       "en": "the water",
+       "lv": "d’Waasser",
+       "ipa": "dhë UOOta"
+      },
+      {
+       "id": "v.14",
+       "en": "pour",
+       "lv": "schëdden",
+       "ipa": "poo"
+      },
+      {
+       "id": "v.15",
+       "en": "the jug",
+       "lv": "d’Kan",
+       "ipa": "dhë dschag"
+      },
+      {
+       "id": "v.16",
+       "en": "the jugs",
+       "lv": "d’Kanen",
+       "ipa": "dhë dschags"
+      },
+      {
+       "id": "v.17",
+       "en": "now",
+       "lv": "elo",
+       "ipa": "nau"
+      },
+      {
+       "id": "v.18",
+       "en": "at, by",
+       "lv": "bei, nieft",
+       "ipa": "ät, bai"
+      },
+      {
+       "id": "v.19",
+       "en": "in",
+       "lv": "an (wou?)",
+       "ipa": "in"
+      },
+      {
+       "id": "v.27",
+       "en": "into",
+       "lv": "an (wouhin?)",
+       "ipa": "INtu"
+      },
+      {
+       "id": "v.20",
+       "en": "on, onto",
+       "lv": "op (uewen drop)",
+       "ipa": "on, ONtu"
+      },
+      {
+       "id": "v.21",
+       "en": "to",
+       "lv": "op, an, bei (Richtung)",
+       "ipa": "tu"
+      },
+      {
+       "id": "v.22",
+       "en": "the table",
+       "lv": "den Dësch",
+       "ipa": "dhë TÉIbl"
+      },
+      {
+       "id": "v.23",
+       "en": "the bench",
+       "lv": "d’Bänk",
+       "ipa": "dhë béntsch"
+      },
+      {
+       "id": "v.24",
+       "en": "the floor",
+       "lv": "de Buedem",
+       "ipa": "dhë floo"
+      },
+      {
+       "id": "v.25",
+       "en": "the bucket",
+       "lv": "den Eemer",
+       "ipa": "dhë BAkit"
+      },
+      {
+       "id": "v.26",
+       "en": "the school bag",
+       "lv": "d’Mapp (fir an d’Schoul)",
+       "ipa": "dhë sskuul bäg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "Wouhin? a wou? — *where?*",
+     "id": "g-where",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*where?* bedeit op Englesch souwuel „wouhin?“ wéi och „wou?“. Den Ënnerscheed weisen d’Verb an d’Präpositioun: fir d’Richtung *to*, *into*, *onto*, fir d’Plaz *in*, *on*, *at*."
+      },
+      {
+       "id": "g1.2",
+       "lv": "„Wouhin?“ freet een op Englesch genee wéi „wou?“: *Where are you going?* — Wouhi gees du? Am Gespréich héiert een heiansdo *to* um Enn, mee et ass besser, et net ze soen."
+      }
+     ]
+    },
+    {
+     "title": "Wouhin? — *to*",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Weist d’Verb eng Richtung (iergendwouhi goen, kommen, lafen), benotzt een *to*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I am going to the table.",
+       "lv": "Ech ginn un den Dësch."
+      },
+      {
+       "id": "g2.2",
+       "en": "The children are going to the forest.",
+       "lv": "D’Kanner ginn an de Bësch."
+      },
+      {
+       "id": "g2.3",
+       "en": "The farmer is going to the kitchen.",
+       "lv": "D’Bäierin geet an d’Kichen."
+      }
+     ]
+    },
+    {
+     "title": "Wou? — *in*, *on*, *at*",
+     "id": "g-in",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Weist d’Verb eng Plaz, benotzt een *in* (bannen), *on* (op, uewen drop) oder *at* (bei)."
+      },
+      {
+       "id": "g3.1",
+       "en": "The basket is on the bench.",
+       "lv": "De Kuerf steet op der Bänk."
+      },
+      {
+       "id": "g3.2",
+       "en": "The apples are in the small basket.",
+       "lv": "D’Äppel sinn am klenge Kuerf."
+      },
+      {
+       "id": "g3.3",
+       "en": "I am standing at the table.",
+       "lv": "Ech sti beim Dësch."
+      }
+     ]
+    },
+    {
+     "title": "Leeën, stellen, schëdden",
+     "id": "g-put",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Kënnt eppes eran, seet een *into*; kënnt et uewen drop — *onto*. No *put* ginn dacks *in* an *on* duer."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Ech stellen de Kuerf op d’Bänk."
+      },
+      {
+       "id": "g4.3",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Ech schëdden d’Waasser an d’Kan."
+      },
+      {
+       "id": "g4.4",
+       "en": "I am putting the exercise books into the school bag.",
+       "lv": "Ech leeën d’Hefter an d’Mapp."
+      },
+      {
+       "id": "g4.5",
+       "en": "The dog is jumping onto the bench.",
+       "lv": "Den Hond spréngt op d’Bänk."
+      }
+     ]
+    },
+    {
+     "title": "*at*, *by* an *on top of*",
+     "id": "g-by",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "at the table",
+       "lv": "beim Dësch"
+      },
+      {
+       "id": "g5.2",
+       "en": "by the tree",
+       "lv": "beim Bam"
+      },
+      {
+       "id": "g5.3",
+       "en": "on top of the wardrobe",
+       "lv": "um Schaf"
+      },
+      {
+       "id": "g5.4",
+       "lv": "*by* bedeit „bei, nieft“. *on top of* benotzt een, wann ee kloer soe wëll, datt eppes ganz uewen drop ass."
+      }
+     ]
+    },
+    {
+     "title": "Verbe mat wouhin?",
+     "id": "g-virz",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Dës Verbe weisen dacks eng Richtung: duerno kënnt *to*, *into* oder *onto*."
+      },
+      {
+       "id": "g6.1",
+       "en": "go",
+       "lv": "goen"
+      },
+      {
+       "id": "g6.2",
+       "en": "come",
+       "lv": "kommen"
+      },
+      {
+       "id": "g6.3",
+       "en": "run",
+       "lv": "lafen"
+      },
+      {
+       "id": "g6.4",
+       "en": "fly",
+       "lv": "fléien"
+      },
+      {
+       "id": "g6.5",
+       "en": "jump",
+       "lv": "sprangen"
+      },
+      {
+       "id": "g6.6",
+       "en": "climb",
+       "lv": "eropklammen, eropgoen"
+      }
+     ]
+    },
+    {
+     "title": "Verbe mat wou?",
+     "id": "g-vieta",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Dës Verbe weisen dacks eng Plaz: duerno kënnt *in*, *on* oder *at*."
+      },
+      {
+       "id": "g7.1",
+       "en": "be",
+       "lv": "sinn, sech befannen"
+      },
+      {
+       "id": "g7.2",
+       "en": "work",
+       "lv": "schaffen"
+      },
+      {
+       "id": "g7.3",
+       "en": "live",
+       "lv": "liewen"
+      },
+      {
+       "id": "g7.4",
+       "en": "sit",
+       "lv": "sëtzen"
+      },
+      {
+       "id": "g7.5",
+       "en": "play",
+       "lv": "spillen"
+      },
+      {
+       "id": "g7.6",
+       "en": "stand",
+       "lv": "stoen"
+      }
+     ]
+    },
+    {
+     "title": "Ouni *to*",
+     "id": "g-home",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Virun *home* (heem), *here* (heihin) an *there* (dohin) steet fir d’Richtung keen *to*: *I am going home.* — Ech ginn heem. *Come here!* — Komm heihin!"
+      }
+     ]
+    },
+    {
+     "title": "Stoffnimm",
+     "id": "g-viela",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Stoffnimm stinn normalerweis ouni Artikel."
+      },
+      {
+       "id": "g9.2",
+       "en": "I drink milk.",
+       "lv": "Ech drénke Mëllech."
+      },
+      {
+       "id": "g9.3",
+       "en": "There is water in the bucket.",
+       "lv": "Am Eemer ass Waasser."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Schwätzt ee vun enger bestëmmter Quantitéit vun engem Stoff, benotzt een *the*."
+      },
+      {
+       "id": "g9.5",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Ech schëdden d’Waasser an d’Kan."
+      },
+      {
+       "id": "g9.6",
+       "lv": "E Behälter mat sengem Inhalt nennt ee mat *of*: *a basket of apples* — e Kuerf mat Äppel, *a bucket of water* — en Eemer mat Waasser."
+      }
+     ]
+    },
+    {
+     "title": "*in* + Plaz op Lëtzebuergesch",
+     "id": "g-lok",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "*in* + Plaz ass op Lëtzebuergesch meeschtens „am“ oder „an der“."
+      },
+      {
+       "id": "g10.2",
+       "en": "in the bucket",
+       "lv": "am Eemer"
+      },
+      {
+       "id": "g10.3",
+       "en": "in the room",
+       "lv": "am Zëmmer"
+      }
+     ]
+    },
+    {
+     "title": "*put* an *carry*",
+     "id": "g-putf",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "*put* verduebelt virun -ing den t: *putting*. Bei *carry* gëtt den y no *he* a *she* zu ie: *he carries*."
+      },
+      {
+       "id": "g11.1",
+       "en": "I put",
+       "lv": "ech stellen"
+      },
+      {
+       "id": "g11.2",
+       "en": "you put",
+       "lv": "du stells"
+      },
+      {
+       "id": "g11.3",
+       "en": "he / she puts",
+       "lv": "hien / si stellt"
+      },
+      {
+       "id": "g11.4",
+       "en": "we put",
+       "lv": "mir stellen"
+      },
+      {
+       "id": "g11.5",
+       "en": "you put",
+       "lv": "dir stellt"
+      },
+      {
+       "id": "g11.6",
+       "en": "they put",
+       "lv": "si stellen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Am Wuert *where* schwätzt een den h net aus: *where* (uéa)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De Buschtaw u am Wuert *put* kléngt wéi u, awer an de Wierder *jug* a *bucket* wéi e kuerzen a: *put* (put), *jug* (dschag), *bucket* (BAkit)."
+      },
+      {
+       "id": "i.3",
+       "lv": "De Buschtaw j kléngt wéi dsch an „Jeans“: *jug* (dschag), *jump* (dschamp)."
+      },
+      {
+       "id": "i.4",
+       "lv": "D’Buschtawen our am Wuert *pour* klénge wéi e laangen o (oo): *pour* (poo)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Um Enn vum Wuert *climb* schwätzt een de b net aus: *climb* (klaim)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercice",
+   "intro": "Wouhin? — *to*. Wouhin eppes stellen? — *on*. Wou? — *in*, *on*, *at* oder *by*. Äntwer op d’Fro.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Where is the girl going? (the forest, the garden, the meadow, the yard) → The girl is going to the forest, to the garden, to the meadow, to the yard.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.2",
+       "en": "Where is she playing? (the forest, the garden, the meadow, the yard) → She is playing in the forest, in the garden, in the meadow, in the yard.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.3",
+       "en": "Where is the farmer going? (the kitchen, the room, the hall, the cellar) → The farmer is going to the kitchen, to the room, to the hall, to the cellar.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.4",
+       "en": "Where is she working? (the kitchen, the room, the hall, the cellar) → She is working in the kitchen, in the room, in the hall, in the cellar.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.5",
+       "en": "Where are you putting the plate? (the bench, the chair, the table, the windowsill) → I am putting the plate on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.6",
+       "en": "Where is the plate? (the bench, the chair, the table, the windowsill) → The plate is on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.7",
+       "en": "Where is the man going? (this window, that table, the wall, the tree) → The man is going to this window, to that table, to the wall, to the tree.",
+       "lv": "Fro → Äntwert"
+      },
+      {
+       "id": "u.8",
+       "en": "Where is the man standing? (this window, that table, the wall, the tree) → The man is standing at this window, at that table, by the wall, by the tree.",
+       "lv": "Fro → Äntwert"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Englesch. Op der Kaart gesäis du duerno d’Äntwert.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wouhi geet de Concierge?",
+       "en": "Where is the caretaker going?",
+       "also": [
+        "Where's the caretaker going?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hie geet an d’Zëmmer.",
+       "en": "He is going into the room.",
+       "also": [
+        "He's going into the room.",
+        "He is going to the room."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wou schafft hien?",
+       "en": "Where is he working?",
+       "also": [
+        "Where's he working?",
+        "Where does he work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hie schafft am Zëmmer.",
+       "en": "He is working in the room.",
+       "also": [
+        "He's working in the room.",
+        "He works in the room."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "De Mann stellt d’Bänk un d’Fënster.",
+       "en": "The man is putting the bench by the window.",
+       "also": [
+        "The man is putting the bench at the window.",
+        "The man is putting the bench next to the window."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "D’Bänk steet un der Fënster.",
+       "en": "The bench is by the window.",
+       "also": [
+        "The bench is at the window.",
+        "The bench is next to the window."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "D’Kanner ginn an de Bësch.",
+       "en": "The children are going to the forest.",
+       "also": [
+        "The children are going into the forest."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Si plécke Beeren am Bësch.",
+       "en": "They are picking berries in the forest.",
+       "also": [
+        "They're picking berries in the forest."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Si fannen am Bësch vill Beeren.",
+       "en": "They are finding a lot of berries in the forest.",
+       "also": [
+        "They're finding a lot of berries in the forest.",
+        "They find a lot of berries in the forest.",
+        "They find many berries in the forest."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "D’Mamm stellt de Kuerf op de Schaf.",
+       "en": "The mother is putting the basket on top of the wardrobe.",
+       "also": [
+        "The mother is putting the basket on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "De Kuerf steet um Schaf.",
+       "en": "The basket is on top of the wardrobe.",
+       "also": [
+        "The basket is on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "De Schüler leet d’Hefter an d’Mapp.",
+       "en": "The pupil is putting the exercise books into the school bag.",
+       "also": [
+        "The pupil is putting the exercise books in the school bag.",
+        "The pupil is putting his exercise books into his school bag."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Wou sinn d’Hefter?",
+       "en": "Where are the exercise books?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "D’Hefter sinn elo an der Mapp.",
+       "en": "The exercise books are in the school bag now.",
+       "also": [
+        "The exercise books are now in the school bag.",
+        "Now the exercise books are in the school bag."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Wouhi geet de Léierer?",
+       "en": "Where is the teacher going?",
+       "also": [
+        "Where's the teacher going?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Hie geet an d’Klass.",
+       "en": "He is going into the classroom.",
+       "also": [
+        "He's going into the classroom.",
+        "He is going to the classroom."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Wou sëtzt de Léierer?",
+       "en": "Where is the teacher sitting?",
+       "also": [
+        "Where's the teacher sitting?"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "De Léierer sëtzt an der Klass.",
+       "en": "The teacher is sitting in the classroom."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

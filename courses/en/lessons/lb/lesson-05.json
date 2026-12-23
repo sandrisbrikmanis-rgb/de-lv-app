@@ -1,0 +1,573 @@
+{
+ "id": "lesson5",
+ "title": "Lektioun 5",
+ "subtitle": "Who?, him an her, sit an ee Wuert fir Männer a Fraen",
+ "intro": "Fënneft Lektioun: d’Fro who?, d’Wierder him an her, sëtzen an ee Wuert fir de Léierer an d’Léierin.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / Sätz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is sitting and asking? The teacher is sitting and asking.",
+       "lv": "Wie sëtzt a freet? De Léierer sëtzt a freet."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is standing and answering? The pupil is standing and answering.",
+       "lv": "Wie steet an äntwert? De Schüler steet an äntwert."
+      },
+      {
+       "id": "d.3",
+       "en": "How is the pupil answering? The pupil is answering well.",
+       "lv": "Wéi äntwert de Schüler? De Schüler äntwert gutt."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the teacher praising? The teacher is praising the pupil.",
+       "lv": "Wie lueft de Léierer? De Léierer lueft de Schüler."
+      },
+      {
+       "id": "d.5",
+       "en": "What is the pupil like? The pupil is small.",
+       "lv": "Wéi ass de Schüler? De Schüler ass kleng."
+      },
+      {
+       "id": "d.6",
+       "en": "Is the pupil small or big? He is small.",
+       "lv": "Ass de Schüler kleng oder grouss? Hien ass kleng."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the teacher asking? She is asking the pupil.",
+       "lv": "Wie freet d’Léierin? Si freet d’Schülerin."
+      },
+      {
+       "id": "d.8",
+       "en": "How is the pupil answering? She is answering badly.",
+       "lv": "Wéi äntwert d’Schülerin? Si äntwert schlecht."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the teacher doing? She is scolding the pupil.",
+       "lv": "Wat mécht d’Léierin? Si vernennt d’Schülerin."
+      },
+      {
+       "id": "d.10",
+       "en": "The pupil is not small; she is big.",
+       "lv": "D’Schülerin ass net kleng, si ass grouss."
+      },
+      {
+       "id": "d.11",
+       "en": "A child is playing. The child is good.",
+       "lv": "E Kand spillt. D’Kand ass brav."
+      },
+      {
+       "id": "d.12",
+       "en": "The mother loves the child. The father praises the child.",
+       "lv": "D’Mamm huet d’Kand gär. De Papp lueft d’Kand."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sit",
+       "lv": "sëtzen",
+       "ipa": "ssit"
+      },
+      {
+       "id": "v.2",
+       "en": "ask",
+       "lv": "froen",
+       "ipa": "aassk"
+      },
+      {
+       "id": "v.3",
+       "en": "the teacher",
+       "lv": "de Léierer, d’Léierin",
+       "ipa": "dhë TIItscha"
+      },
+      {
+       "id": "v.4",
+       "en": "well",
+       "lv": "gutt",
+       "ipa": "uél"
+      },
+      {
+       "id": "v.5",
+       "en": "who?",
+       "lv": "wien? wiem? (fir Mënschen)",
+       "ipa": "huu"
+      },
+      {
+       "id": "v.6",
+       "en": "praise",
+       "lv": "luewen",
+       "ipa": "préis"
+      },
+      {
+       "id": "v.7",
+       "en": "the pupil",
+       "lv": "de Schüler, d’Schülerin",
+       "ipa": "dhë PJUUpl"
+      },
+      {
+       "id": "v.8",
+       "en": "small",
+       "lv": "kleng",
+       "ipa": "ssmool"
+      },
+      {
+       "id": "v.9",
+       "en": "big",
+       "lv": "grouss",
+       "ipa": "big"
+      },
+      {
+       "id": "v.10",
+       "en": "him",
+       "lv": "hien, him (e Mann oder e Jong)",
+       "ipa": "him"
+      },
+      {
+       "id": "v.11",
+       "en": "her",
+       "lv": "si, hir (eng Fra oder e Meedchen)",
+       "ipa": "höö"
+      },
+      {
+       "id": "v.12",
+       "en": "badly",
+       "lv": "schlecht",
+       "ipa": "BÄDli"
+      },
+      {
+       "id": "v.13",
+       "en": "scold",
+       "lv": "vernennen",
+       "ipa": "sskould"
+      },
+      {
+       "id": "v.14",
+       "en": "or",
+       "lv": "oder",
+       "ipa": "oo"
+      },
+      {
+       "id": "v.15",
+       "en": "the child",
+       "lv": "d’Kand",
+       "ipa": "dhë tschaild"
+      },
+      {
+       "id": "v.16",
+       "en": "good",
+       "lv": "gutt; brav",
+       "ipa": "gud"
+      },
+      {
+       "id": "v.17",
+       "en": "the mother",
+       "lv": "d’Mamm",
+       "ipa": "dhë MAdha"
+      },
+      {
+       "id": "v.18",
+       "en": "love",
+       "lv": "gär hunn",
+       "ipa": "law"
+      },
+      {
+       "id": "v.19",
+       "en": "the father",
+       "lv": "de Papp",
+       "ipa": "dhë FAAdha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bei Substantiver mat zwou Silben ass meeschtens déi éischt Silb betount: *teacher* (TIItscha), *pupil* (PJUUpl), *mother* (MAdha)."
+      },
+      {
+       "id": "i.2",
+       "lv": "D’Buschtawen ch schwätzt ee meeschtens aus wéi tsch an „Tschüss“: *teacher* (TIItscha), *child* (tschaild)."
+      },
+      {
+       "id": "i.3",
+       "lv": "An de Wierder *mother* a *father* ass den th stëmmhaft: (MAdha), (FAAdha). D’Endung -er ass an der brittescher Aussprooch e kuerzen, onbetounte Vokal ouni r."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "1. Wien? Wat? Wiem?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "De Sujet äntwert op d’Fro wien? oder wat?, den Objet op d’Fro wien?, wat? oder wiem?. Am Lëtzebuergesche gesäit een dem Wuert „wien“ net un, ob et Sujet oder Objet ass."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Op Englesch freet een an all deene Fäll no Mënsche mat *who?*, no Saache mat *what?*. An der formeller Schrëftsprooch kann den Objet och *whom?* heeschen."
+      },
+      {
+       "id": "g1.3",
+       "en": "Who is asking? — The teacher.",
+       "lv": "Wie freet? — De Léierer."
+      },
+      {
+       "id": "g1.4",
+       "en": "Who is the teacher praising? — The pupil.",
+       "lv": "Wie lueft de Léierer? — De Schüler."
+      },
+      {
+       "id": "g1.5",
+       "en": "What is the teacher taking? — A book.",
+       "lv": "Wat hëlt de Léierer? — E Buch."
+      },
+      {
+       "id": "g1.6",
+       "lv": "Den Ënnerscheed weist d’Wuertstellung. Ass *who* de Sujet, kënnt d’Verb direkt hannendrun. Ass *who* den Objet (wien? oder wiem?), brauch een *is*, *are*, *do* oder *does* an dann d’Persoun."
+      },
+      {
+       "id": "g1.7",
+       "en": "Who loves the child? — The mother.",
+       "lv": "Wien huet d’Kand gär? — D’Mamm."
+      },
+      {
+       "id": "g1.8",
+       "en": "Who does the mother love? — The child.",
+       "lv": "Wien huet d’Mamm gär (Objet)? — D’Kand."
+      }
+     ]
+    },
+    {
+     "title": "2. *him*, *her*, *it*",
+     "id": "g-him",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "E Substantiv hannert dem Verb ännert sech net, d’Wierder *he* a *she* awer wuel: *he* → *him*, *she* → *her*. Fir eng Saach seet een och hei *it*."
+      },
+      {
+       "id": "g2.2",
+       "en": "The father praises him.",
+       "lv": "De Papp lueft hien. (de Jong)"
+      },
+      {
+       "id": "g2.3",
+       "en": "The mother loves her.",
+       "lv": "D’Mamm huet hatt gär. (d’Meedchen)"
+      },
+      {
+       "id": "g2.4",
+       "en": "The father takes it.",
+       "lv": "De Papp hëlt et. (d’Buch)"
+      }
+     ]
+    },
+    {
+     "title": "3. *sit* — sëtzen",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I sit",
+       "lv": "ech sëtzen"
+      },
+      {
+       "id": "g3.2",
+       "en": "you sit",
+       "lv": "du sëtz"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she sits",
+       "lv": "hien / si sëtzt"
+      },
+      {
+       "id": "g3.4",
+       "en": "we sit",
+       "lv": "mir sëtzen"
+      },
+      {
+       "id": "g3.5",
+       "en": "you sit",
+       "lv": "dir sëtzt"
+      },
+      {
+       "id": "g3.6",
+       "en": "they sit",
+       "lv": "si sëtzen"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Wann ee grad elo sëtzt, seet een: *I am sitting*, *she is sitting*. Virun -ing schreift een zwee t."
+      }
+     ]
+    },
+    {
+     "title": "4. *ask* — froen",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Wéi am Lëtzebuergesche steet de Mënsch direkt hannert *ask*, ouni *to*: ee froen."
+      },
+      {
+       "id": "g4.2",
+       "en": "Who is the teacher asking?",
+       "lv": "Wie freet de Léierer (Objet)?"
+      },
+      {
+       "id": "g4.3",
+       "en": "The teacher is asking the pupil.",
+       "lv": "De Léierer freet de Schüler."
+      }
+     ]
+    },
+    {
+     "title": "5. Ee Wuert fir Männer a Fraen",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Vill Wierder fir Mënschen hunn eng eenzeg Form fir Männer a Fraen. Ëm wien et geet, versteet een un *he* oder *she*."
+      },
+      {
+       "id": "g5.2",
+       "en": "the teacher",
+       "lv": "de Léierer, d’Léierin"
+      },
+      {
+       "id": "g5.3",
+       "en": "the pupil",
+       "lv": "de Schüler, d’Schülerin"
+      },
+      {
+       "id": "g5.4",
+       "en": "the boy, the girl",
+       "lv": "de Jong, d’Meedchen — hei sinn d’Wierder verschidden"
+      }
+     ]
+    },
+    {
+     "title": "6. *well* a *good*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*well* a *badly* soen, wéi een eppes mécht: *She answers well.* — Si äntwert gutt. *good* a *bad* soen, wéi een oder eppes ass: *a good pupil* — e gudde Schüler."
+      },
+      {
+       "id": "g6.2",
+       "lv": "Bei engem Kand bedeit *good* och „brav“. Et kann een och *well-behaved* soen — brav, gutt erzunn."
+      }
+     ]
+    },
+    {
+     "title": "7. D’Wuertstellung",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Am Aussosaz ass d’Reiefolleg meeschtens: Sujet — Verb — de Rescht. D’Wuert *then* kann um Ufank vum Saz oder virum Verb stoen."
+      },
+      {
+       "id": "g7.2",
+       "en": "Then the girl goes out and works.",
+       "lv": "Da geet d’Meedchen eraus a schafft."
+      },
+      {
+       "id": "g7.3",
+       "en": "The girl then goes out and works.",
+       "lv": "D’Meedche geet dann eraus a schafft."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Englesch. Op der Kaart gesäis du duerno d’Äntwert.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wien huet de Papp gär? (e Mënsch, Objet)",
+       "en": "Who does the father love?",
+       "also": [
+        "Whom does the father love?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Wie lueft d’Léierin? (e Mënsch, Objet)",
+       "en": "Who is the teacher praising?",
+       "also": [
+        "Whom is the teacher praising?",
+        "Who's the teacher praising?",
+        "Who does the teacher praise?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wat hëls du?",
+       "en": "What are you taking?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Wie frees du?",
+       "en": "Who are you asking?",
+       "also": [
+        "Whom are you asking?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Wie vernennt de Léierer? (e Mënsch, Objet)",
+       "en": "Who is the teacher scolding?",
+       "also": [
+        "Whom is the teacher scolding?",
+        "Who's the teacher scolding?",
+        "Who does the teacher scold?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "De Léierer freet de Schüler.",
+       "en": "The teacher is asking the pupil.",
+       "also": [
+        "The teacher asks the pupil."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Wéi äntwert de Schüler?",
+       "en": "How is the pupil answering?",
+       "also": [
+        "How does the pupil answer?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "De Schüler äntwert schlecht.",
+       "en": "The pupil is answering badly.",
+       "also": [
+        "The pupil answers badly."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Äntwert d’Schülerin schlecht?",
+       "en": "Is the pupil answering badly?",
+       "also": [
+        "Does the pupil answer badly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nee, d’Schülerin äntwert net schlecht, si äntwert gutt.",
+       "en": "No, the pupil is not answering badly; she is answering well.",
+       "also": [
+        "No, the pupil isn't answering badly; she's answering well."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "D’Meedchen hëlt de Bic, de Bläistëft an d’Messer.",
+       "en": "The girl is taking the pen, the pencil and the knife.",
+       "also": [
+        "The girl is taking a pen, a pencil and a knife.",
+        "The girl takes the pen, the pencil and the knife."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hatt leet d’Messer an de Bic of.",
+       "en": "She is putting down the knife and the pen.",
+       "also": [
+        "She's putting down the knife and the pen.",
+        "She is putting the knife and the pen down.",
+        "She puts down the knife and the pen."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "D’Meedche geet eraus a schafft.",
+       "en": "The girl goes out and works.",
+       "also": [
+        "The girl is going out and working.",
+        "The girl goes outside and works."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Wéi ass d’Kand?",
+       "en": "What is the child like?",
+       "also": [
+        "What's the child like?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "D’Kand ass brav.",
+       "en": "The child is good.",
+       "also": [
+        "The child is well-behaved."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "De Papp an d’Mamm hunn d’Kand gär.",
+       "en": "The father and the mother love the child.",
+       "also": [
+        "The father and mother love the child."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,620 @@
+{
+ "id": "lesson9",
+ "title": "Lektioun 9",
+ "subtitle": "Méi Saachen, this / that, Singular a Plural",
+ "intro": "Néngt Lektioun: de Plural vun de Substantiver, d’Demonstrativpronomen this, that, these an those, Exercicer an Iwwersetzen.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / Sätz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There are several exercise books here.",
+       "lv": "Hei leien e puer Hefter."
+      },
+      {
+       "id": "d.2",
+       "en": "There are several pencils over there.",
+       "lv": "Do leien e puer Bläistëfter."
+      },
+      {
+       "id": "d.3",
+       "en": "I take an exercise book.",
+       "lv": "Ech huelen en Heft."
+      },
+      {
+       "id": "d.4",
+       "en": "I open the exercise book.",
+       "lv": "Ech maachen d’Heft op."
+      },
+      {
+       "id": "d.5",
+       "en": "I also take a pencil.",
+       "lv": "Ech huelen och e Bläistëft."
+      },
+      {
+       "id": "d.6",
+       "en": "I sharpen the pencil.",
+       "lv": "Ech maachen de Bläistëft spatz."
+      },
+      {
+       "id": "d.7",
+       "en": "I sit down and write slowly.",
+       "lv": "Ech sëtze mech a schreiwe lues."
+      },
+      {
+       "id": "d.8",
+       "en": "I write fast.",
+       "lv": "Ech schreiwe séier."
+      },
+      {
+       "id": "d.9",
+       "en": "I am no longer writing.",
+       "lv": "Ech schreiwen net méi."
+      },
+      {
+       "id": "d.10",
+       "en": "I close the exercise book.",
+       "lv": "Ech maachen d’Heft zou."
+      },
+      {
+       "id": "d.11",
+       "en": "I put down the pencil.",
+       "lv": "Ech leeën de Bläistëft of."
+      },
+      {
+       "id": "d.12",
+       "en": "I am sitting calmly.",
+       "lv": "Ech sëtze roueg."
+      },
+      {
+       "id": "d.13",
+       "en": "This letter is long.",
+       "lv": "Dëse Bréif ass laang."
+      },
+      {
+       "id": "d.14",
+       "en": "This book is thick.",
+       "lv": "Dëst Buch ass déck."
+      },
+      {
+       "id": "d.15",
+       "en": "This bowl is clean.",
+       "lv": "Dës Schossel ass propper."
+      },
+      {
+       "id": "d.16",
+       "en": "These letters are long.",
+       "lv": "Dës Bréiwer si laang."
+      },
+      {
+       "id": "d.17",
+       "en": "That letter is short.",
+       "lv": "Dee Bréif do ass kuerz."
+      },
+      {
+       "id": "d.18",
+       "en": "That book is thin.",
+       "lv": "Dat Buch do ass dënn."
+      },
+      {
+       "id": "d.19",
+       "en": "That bowl is dirty.",
+       "lv": "Déi Schossel do ass dreckeg."
+      },
+      {
+       "id": "d.20",
+       "en": "Those letters are short.",
+       "lv": "Déi Bréiwer do si kuerz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "several",
+       "lv": "e puer, verschidden",
+       "ipa": "SSÉWrël"
+      },
+      {
+       "id": "v.2",
+       "en": "also",
+       "lv": "och",
+       "ipa": "OOLssou"
+      },
+      {
+       "id": "v.3",
+       "en": "slowly",
+       "lv": "lues",
+       "ipa": "SSLOUli"
+      },
+      {
+       "id": "v.4",
+       "en": "fast",
+       "lv": "séier",
+       "ipa": "faasst"
+      },
+      {
+       "id": "v.5",
+       "en": "more",
+       "lv": "méi",
+       "ipa": "moo"
+      },
+      {
+       "id": "v.6",
+       "en": "no longer",
+       "lv": "net méi",
+       "ipa": "nou LONGga"
+      },
+      {
+       "id": "v.7",
+       "en": "close",
+       "lv": "zoumaachen",
+       "ipa": "klous"
+      },
+      {
+       "id": "v.8",
+       "en": "I close",
+       "lv": "ech maachen zou",
+       "ipa": "ai klous"
+      },
+      {
+       "id": "v.9",
+       "en": "calmly",
+       "lv": "roueg",
+       "ipa": "KAAMli"
+      },
+      {
+       "id": "v.10",
+       "en": "this",
+       "lv": "dësen, dës, dëst",
+       "ipa": "dhiss"
+      },
+      {
+       "id": "v.11",
+       "en": "that",
+       "lv": "deen, déi, dat (do)",
+       "ipa": "dhät"
+      },
+      {
+       "id": "v.11a",
+       "en": "these",
+       "lv": "dës",
+       "ipa": "dhiis"
+      },
+      {
+       "id": "v.11b",
+       "en": "those",
+       "lv": "déi (do)",
+       "ipa": "dhous"
+      },
+      {
+       "id": "v.12",
+       "en": "the letter",
+       "lv": "de Bréif",
+       "ipa": "dhë LÉta"
+      },
+      {
+       "id": "v.13",
+       "en": "the letters",
+       "lv": "d’Bréiwer",
+       "ipa": "dhë LÉtas"
+      },
+      {
+       "id": "v.14",
+       "en": "long",
+       "lv": "laang",
+       "ipa": "long"
+      },
+      {
+       "id": "v.15",
+       "en": "short",
+       "lv": "kuerz",
+       "ipa": "schoot"
+      },
+      {
+       "id": "v.16",
+       "en": "clean",
+       "lv": "propper",
+       "ipa": "kliin"
+      },
+      {
+       "id": "v.17",
+       "en": "dirty",
+       "lv": "dreckeg",
+       "ipa": "DÖÖti"
+      },
+      {
+       "id": "v.18",
+       "lv": "De Buschtaw l am Wuert *calmly* (KAAMli) schwätzt een net aus."
+      },
+      {
+       "id": "v.19",
+       "lv": "De Buschtaw t an de Wierder *letter* (LÉta) an *dirty* (DÖÖti) schwätzt ee kloer aus, awer den r héiert een net."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "Demonstrativpronomen",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*this* (dësen, dës, dëst) weist op eppes, wat no ass, *that* (deen, déi, dat do) — op eppes, wat méi wäit ewech ass. D’Geschlecht spillt keng Roll: *this* passt fir „dësen“, „dës“ an „dëst“. Am Plural seet een amplaz *this* — *these*, amplaz *that* — *those*."
+      },
+      {
+       "id": "g1.2",
+       "en": "this — these",
+       "lv": "dësen, dës, dëst — dës"
+      },
+      {
+       "id": "g1.3",
+       "en": "that — those",
+       "lv": "deen, déi, dat do — déi do"
+      },
+      {
+       "id": "g1.4",
+       "lv": "Lauschter op d’Längt vum Vokal: *this* (dhiss) huet e kuerzen i, *these* (dhiis) — e laangen i (ii)."
+      }
+     ]
+    },
+    {
+     "title": "Singular",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "this pencil",
+       "lv": "dëse Bläistëft"
+      },
+      {
+       "id": "g2.2",
+       "en": "that rubber",
+       "lv": "dee Gummi do"
+      },
+      {
+       "id": "g2.3",
+       "en": "this exercise book",
+       "lv": "dëst Heft"
+      },
+      {
+       "id": "g2.4",
+       "lv": "Hannert dem Verb ännert sech d’Form net: *I take this pencil.* — Ech huelen dëse Bläistëft."
+      }
+     ]
+    },
+    {
+     "title": "Plural",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "these pencils",
+       "lv": "dës Bläistëfter"
+      },
+      {
+       "id": "g3.2",
+       "en": "those rubbers",
+       "lv": "déi Gummien do"
+      },
+      {
+       "id": "g3.3",
+       "en": "these exercise books",
+       "lv": "dës Hefter"
+      },
+      {
+       "id": "g3.4",
+       "lv": "Am Plural ännere sech déi zwee Wierder, an och d’Verb: *This letter is long.* — *These letters are long.*"
+      }
+     ]
+    },
+    {
+     "title": "Keen Artikel",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Steet virum Substantiv *this*, *that*, *these*, *those*, *many*, *several*, *some* oder eng Zuel, benotzt ee meeschtens keen Artikel. No *all* steet dacks *the*, wann et ëm bestëmmte Saache geet."
+      },
+      {
+       "id": "g4.2",
+       "en": "many exercise books, several children, some books",
+       "lv": "vill Hefter, e puer Kanner, e puer Bicher"
+      },
+      {
+       "id": "g4.3",
+       "en": "this pupil, that girl, this window, those knives",
+       "lv": "dëse Schüler, dat Meedchen do, dës Fënster, déi Messeren do"
+      },
+      {
+       "id": "g4.4",
+       "en": "all the pencils",
+       "lv": "all d’Bläistëfter"
+      }
+     ]
+    },
+    {
+     "title": "*close* — zoumaachen",
+     "id": "g-cerrar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I close",
+       "lv": "ech maachen zou"
+      },
+      {
+       "id": "g5.2",
+       "en": "you close",
+       "lv": "du méchs zou"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she closes",
+       "lv": "hien / si mécht zou"
+      },
+      {
+       "id": "g5.4",
+       "en": "we close",
+       "lv": "mir maachen zou"
+      },
+      {
+       "id": "g5.5",
+       "en": "you close",
+       "lv": "dir maacht zou"
+      },
+      {
+       "id": "g5.6",
+       "en": "they close",
+       "lv": "si maachen zou"
+      },
+      {
+       "id": "g5.7",
+       "lv": "D’Form *closes* schwätzt een an zwou Silben aus: (KLOUsis)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercice",
+   "intro": "Änner de Saz: 1) hien, 2) mir, 3) Substantiv am Plural.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I take an exercise book. → He takes an exercise book. → We take an exercise book. → I take some exercise books.",
+       "lv": "ech → hien → mir → Substantiv am Plural"
+      },
+      {
+       "id": "u.2",
+       "en": "I open the exercise book. → He opens the exercise book. → We open the exercise book. → I open the exercise books.",
+       "lv": "ech → hien → mir → Substantiv am Plural"
+      },
+      {
+       "id": "u.3",
+       "en": "I also take a pencil. → He also takes a pencil. → We also take a pencil. → I also take some pencils.",
+       "lv": "ech → hien → mir → Substantiv am Plural"
+      },
+      {
+       "id": "u.4",
+       "en": "I sharpen the pencil. → He sharpens the pencil. → We sharpen the pencil. → I sharpen the pencils.",
+       "lv": "ech → hien → mir → Substantiv am Plural"
+      },
+      {
+       "id": "u.5",
+       "en": "I sit down and write slowly. → He sits down and writes slowly. → We sit down and write slowly.",
+       "lv": "ech → hien → mir (am Saz ass kee Substantiv)"
+      },
+      {
+       "id": "u.6",
+       "en": "I write fast. → He writes fast. → We write fast.",
+       "lv": "ech → hien → mir (am Saz ass kee Substantiv)"
+      },
+      {
+       "id": "u.7",
+       "en": "I close the exercise book. → He closes the exercise book. → We close the exercise book. → I close the exercise books.",
+       "lv": "ech → hien → mir → Substantiv am Plural"
+      },
+      {
+       "id": "u.8",
+       "en": "I put down the pencil. → He puts down the pencil. → We put down the pencil. → I put down the pencils.",
+       "lv": "ech → hien → mir → Substantiv am Plural"
+      },
+      {
+       "id": "u.9",
+       "en": "I am sitting calmly. → He is sitting calmly. → We are sitting calmly.",
+       "lv": "ech → hien → mir (am Saz ass kee Substantiv)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Englesch. Op der Kaart gesäis du duerno d’Äntwert.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "D’Meedche sëtzt sech a schreift e Bréif.",
+       "en": "The girl sits down and writes a letter.",
+       "also": [
+        "The girl is sitting down and writing a letter."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ass de Bréif kuerz?",
+       "en": "Is the letter short?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Nee, de Bréif ass net kuerz, hien ass laang.",
+       "en": "No, the letter is not short; it is long.",
+       "also": [
+        "No, the letter isn't short; it's long."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Wat maacht dir?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mir sëtzen a liesen.",
+       "en": "We are sitting and reading.",
+       "also": [
+        "We're sitting and reading."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Paul, sëtz dech a lies!",
+       "en": "Paul, sit down and read!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Här Léierer, sëtzt Iech a liest!",
+       "en": "Sir, sit down and read!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Wéi schreiwen d’Kanner?",
+       "en": "How do the children write?",
+       "also": [
+        "How are the children writing?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Schreiwe si séier oder lues?",
+       "en": "Do they write fast or slowly?",
+       "also": [
+        "Do they write quickly or slowly?",
+        "Are they writing fast or slowly?",
+        "Are they writing quickly or slowly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Si schreiwe ganz lues.",
+       "en": "They write very slowly.",
+       "also": [
+        "They are writing very slowly.",
+        "They're writing very slowly."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wéi ass dësen Teller?",
+       "en": "What is this plate like?",
+       "also": [
+        "What's this plate like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Dësen Teller ass net propper, hien ass dreckeg.",
+       "en": "This plate is not clean; it is dirty.",
+       "also": [
+        "This plate isn't clean; it's dirty."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Sinn d’Bréiwer laang oder kuerz?",
+       "en": "Are the letters long or short?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Anna, maach dëse Bläistëft spatz!",
+       "en": "Anna, sharpen this pencil!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Här Léierer, maacht w.e.g. dëse Bläistëft spatz!",
+       "en": "Sir, please sharpen this pencil!",
+       "also": [
+        "Sir, sharpen this pencil, please!"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Lee dee Bläistëft do of!",
+       "en": "Put down that pencil!",
+       "also": [
+        "Put that pencil down!"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Maach d’Fënster zou!",
+       "en": "Close the window!",
+       "also": [
+        "Shut the window!"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Wat mécht d’Meedchen endlech?",
+       "en": "What does the girl finally do?",
+       "also": [
+        "What is the girl finally doing?",
+        "What's the girl finally doing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Hatt mécht d’Fënster zou a geet eraus.",
+       "en": "She closes the window and goes out.",
+       "also": [
+        "She closes the window and goes outside.",
+        "She shuts the window and goes out.",
+        "She is closing the window and going out.",
+        "She's closing the window and going out."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

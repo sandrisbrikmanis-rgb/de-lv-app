@@ -1,0 +1,416 @@
+{
+ "id": "pageArticles",
+ "title": "Artikelen",
+ "subtitle": "the, a, an an ouni Artikel",
+ "intro": "Am Engleschen hunn d’Substantiver kee Geschlecht, dofir gëtt et nëmmen ee bestëmmten Artikel: *the*. Et muss ee léieren, wéini een *the* benotzt, wéini *a* oder *an* a wéini keen Artikel steet.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Beispiller fir Artikelen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "en": "the table",
+       "lv": "den Dësch"
+      },
+      {
+       "id": "a1.2",
+       "en": "the door",
+       "lv": "d’Dier"
+      },
+      {
+       "id": "a1.3",
+       "en": "the knife",
+       "lv": "d’Messer"
+      },
+      {
+       "id": "a1.4",
+       "en": "the girl",
+       "lv": "d’Meedchen"
+      }
+     ]
+    },
+    {
+     "title": "Forme vum Artikel",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "*the* ass fir all d’Substantiver d’selwecht, am Singular an am Plural. *a* an *an* benotzt een nëmmen am Singular."
+      },
+      {
+       "id": "a2.1",
+       "en": "the book — the books",
+       "lv": "d’Buch — d’Bicher"
+      },
+      {
+       "id": "a2.2",
+       "en": "the house — the houses",
+       "lv": "d’Haus — d’Haiser"
+      },
+      {
+       "id": "a2.3",
+       "en": "a book — books",
+       "lv": "e Buch — Bicher"
+      },
+      {
+       "id": "a2.4",
+       "en": "a house — some houses",
+       "lv": "en Haus — e puer Haiser"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Dacks A oder AN",
+   "intro": "*a* an *an* bedeiten „en, eng“. Et benotzt ee se, wann een eng Saach oder e Mënsch fir d’éischte Kéier nennt oder wann et net wichteg ass, wéi eng oder wéi een et genee ass.",
+   "groups": [
+    {
+     "title": "Reegelen",
+     "items": [
+      {
+       "id": "b1.1",
+       "en": "a book, a dog",
+       "lv": "virun engem Konsonant: *a*"
+      },
+      {
+       "id": "b1.2",
+       "en": "an apple, an egg",
+       "lv": "virun engem Vokal: *an*"
+      },
+      {
+       "id": "b1.3",
+       "en": "an hour",
+       "lv": "*an*, well een de Buschtaw h hei net ausschwätzt"
+      },
+      {
+       "id": "b1.4",
+       "en": "a university",
+       "lv": "*a*, well d’Wuert mam Laut j ufänkt"
+      },
+      {
+       "id": "b1.5",
+       "en": "She is a teacher.",
+       "lv": "Si ass Léierin. Virun engem Beruff brauch een *a* oder *an*."
+      },
+      {
+       "id": "b1.6",
+       "en": "twice a week",
+       "lv": "zweemol an der Woch"
+      }
+     ]
+    },
+    {
+     "title": "Beispiller",
+     "items": [
+      {
+       "id": "b2.1",
+       "en": "a man",
+       "lv": "de Mann"
+      },
+      {
+       "id": "b2.2",
+       "en": "a woman",
+       "lv": "d’Fra"
+      },
+      {
+       "id": "b2.3",
+       "en": "a child",
+       "lv": "d’Kand"
+      },
+      {
+       "id": "b2.4",
+       "en": "an animal",
+       "lv": "en Déier"
+      },
+      {
+       "id": "b2.5",
+       "en": "an old house",
+       "lv": "en aalt Haus"
+      },
+      {
+       "id": "b2.6",
+       "en": "a computer",
+       "lv": "de Computer"
+      },
+      {
+       "id": "b2.7",
+       "en": "an answer",
+       "lv": "eng Äntwert"
+      },
+      {
+       "id": "b2.8",
+       "en": "a journey",
+       "lv": "d’Rees"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "the",
+   "title": "Dacks THE",
+   "intro": "*the* benotzt een, wann déi zwee, déi matenee schwätzen, wëssen, ëm wat et geet.",
+   "groups": [
+    {
+     "title": "Reegelen",
+     "items": [
+      {
+       "id": "c1.1",
+       "en": "There is a book here. The book is thick.",
+       "lv": "Hei ass e Buch. D’Buch ass déck. Déi éischte Kéier *a*, duerno *the*."
+      },
+      {
+       "id": "c1.2",
+       "en": "Close the door!",
+       "lv": "Maach d’Dier zou! Et ass kloer, wéi eng Dier."
+      },
+      {
+       "id": "c1.3",
+       "en": "the sun, the moon",
+       "lv": "d’Sonn, de Mound — et gëtt nëmmen een dovun"
+      },
+      {
+       "id": "c1.4",
+       "en": "the first day",
+       "lv": "den éischten Dag — virun enger Uerdnungszuel"
+      },
+      {
+       "id": "c1.5",
+       "en": "the oldest house",
+       "lv": "dat eelst Haus — virum Superlativ"
+      },
+      {
+       "id": "c1.6",
+       "en": "the Thames, the Alps",
+       "lv": "d’Themse, d’Alpen — Flëss a Biergketten"
+      },
+      {
+       "id": "c1.7",
+       "en": "the piano",
+       "lv": "de Piano: *She plays the piano.* — Si spillt Piano."
+      },
+      {
+       "id": "c1.8",
+       "en": "the United Kingdom, the USA",
+       "lv": "dat Vereenegt Kinnekräich, d’USA"
+      }
+     ]
+    },
+    {
+     "title": "Beispiller",
+     "items": [
+      {
+       "id": "c2.1",
+       "en": "the father",
+       "lv": "de Papp"
+      },
+      {
+       "id": "c2.2",
+       "en": "the mother",
+       "lv": "d’Mamm"
+      },
+      {
+       "id": "c2.3",
+       "en": "the city",
+       "lv": "d’Stad"
+      },
+      {
+       "id": "c2.4",
+       "en": "the song",
+       "lv": "d’Lidd"
+      },
+      {
+       "id": "c2.5",
+       "en": "the weather",
+       "lv": "d’Wieder"
+      },
+      {
+       "id": "c2.6",
+       "en": "the window",
+       "lv": "d’Fënster"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bez",
+   "title": "Ouni Artikel",
+   "intro": "Heiansdo steet virum Substantiv guer keen Artikel.",
+   "groups": [
+    {
+     "title": "Reegelen",
+     "items": [
+      {
+       "id": "d1.1",
+       "en": "I like books.",
+       "lv": "Ech hu Bicher gär. Plural, et geet ëm Bicher am Allgemengen."
+      },
+      {
+       "id": "d1.2",
+       "en": "I like milk.",
+       "lv": "Ech hu Mëllech gär. Stoffer kann een net zielen, dofir steet keen *a*."
+      },
+      {
+       "id": "d1.3",
+       "en": "Anna, London, Latvia",
+       "lv": "Nimm vu Mënschen, Stied an de meeschte Länner"
+      },
+      {
+       "id": "d1.4",
+       "en": "on Monday, in August",
+       "lv": "e Méindeg, am August"
+      },
+      {
+       "id": "d1.5",
+       "en": "at home, by bus",
+       "lv": "doheem, mam Bus"
+      },
+      {
+       "id": "d1.6",
+       "en": "go to school, go to bed",
+       "lv": "an d’Schoul goen, an d’Bett goen"
+      },
+      {
+       "id": "d1.7",
+       "en": "my book, Anna's book",
+       "lv": "mäi Buch, dem Anna säi Buch. No *my*, *your* an engem Wuert mat *'s* steet keen Artikel."
+      }
+     ]
+    },
+    {
+     "title": "Beispiller",
+     "items": [
+      {
+       "id": "d2.1",
+       "en": "parents",
+       "lv": "Elteren (Papp a Mamm)"
+      },
+      {
+       "id": "d2.2",
+       "en": "children",
+       "lv": "d’Kanner"
+      },
+      {
+       "id": "d2.3",
+       "en": "water",
+       "lv": "d’Waasser"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Wéi schwätzt een d’Artikelen aus?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "en": "the book",
+       "lv": "d’Buch",
+       "ipa": "dhë buk"
+      },
+      {
+       "id": "e1.2",
+       "en": "the apple",
+       "lv": "den Apel",
+       "ipa": "dhii äpl"
+      },
+      {
+       "id": "e1.3",
+       "lv": "Virun engem Vokal schwätzt een *the* (dhii) aus, virun engem Konsonant — (dhë). Beim Laut dh kënnt d’Zongespëtzt un déi iewescht Zänn."
+      },
+      {
+       "id": "e1.4",
+       "en": "a book",
+       "lv": "d’Buch",
+       "ipa": "ë buk"
+      },
+      {
+       "id": "e1.5",
+       "en": "an apple",
+       "lv": "den Apel",
+       "ipa": "ën äpl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Wichteg Ausnamen / zesumme léieren",
+   "intro": "Dës Ausdréck léiert een am beschten zesumme mam Artikel oder ouni Artikel.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "en": "in the morning",
+       "lv": "moies"
+      },
+      {
+       "id": "f1.2",
+       "en": "in the evening",
+       "lv": "owes"
+      },
+      {
+       "id": "f1.3",
+       "en": "at night",
+       "lv": "an der Nuecht"
+      },
+      {
+       "id": "f1.4",
+       "en": "have breakfast",
+       "lv": "Kaffi drénken (moies iessen)"
+      },
+      {
+       "id": "f1.5",
+       "en": "have a cold",
+       "lv": "e Schnapp hunn"
+      },
+      {
+       "id": "f1.6",
+       "en": "go to the cinema",
+       "lv": "an de Kino goen"
+      },
+      {
+       "id": "f1.7",
+       "en": "go to work",
+       "lv": "op d’Aarbecht goen"
+      },
+      {
+       "id": "f1.8",
+       "en": "listen to the radio",
+       "lv": "Radio lauschteren"
+      },
+      {
+       "id": "f1.9",
+       "en": "watch television",
+       "lv": "Tëlee kucken"
+      },
+      {
+       "id": "f1.10",
+       "en": "in hospital",
+       "lv": "am Spidol (als Patient)"
+      },
+      {
+       "id": "f1.11",
+       "en": "What a day!",
+       "lv": "Wat en Dag!"
+      },
+      {
+       "id": "f1.12",
+       "lv": "D’Geschlecht vun de Substantiver brauch een net ze léieren. Fir Mënsche seet een *he* oder *she*, fir Saachen — *it*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

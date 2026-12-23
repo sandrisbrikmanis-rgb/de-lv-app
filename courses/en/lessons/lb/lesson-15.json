@@ -1,0 +1,864 @@
+{
+ "id": "lesson15",
+ "title": "Lektioun 15",
+ "subtitle": "should, may, eat, Uebst",
+ "intro": "Fofzéngt Lektioun: should (sollt, Flicht), may (dierfen), eat (iessen) an d’Wierder fir Uebst.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Liesen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I should not take the knife because I must not peel the apple.",
+       "lv": "Ech sollt d’Messer net huelen, well ech den Apel net schielen däerf."
+      },
+      {
+       "id": "d.2",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Du sollts d’Messer net huelen, well s du den Apel net schielen däerfs."
+      },
+      {
+       "id": "d.3",
+       "en": "He should not take the knife because he must not peel the apple.",
+       "lv": "Hie sollt d’Messer net huelen, well hien den Apel net schielen däerf."
+      },
+      {
+       "id": "d.4",
+       "en": "She should not take the knife because she must not peel the apple.",
+       "lv": "Si sollt d’Messer net huelen, well si den Apel net schielen däerf."
+      },
+      {
+       "id": "d.5",
+       "en": "The child should not take the knife because the child must not peel the apple.",
+       "lv": "D’Kand sollt d’Messer net huelen, well d’Kand den Apel net schielen däerf."
+      },
+      {
+       "id": "d.6",
+       "en": "We should not take the knife because we must not peel the apple.",
+       "lv": "Mir sollten d’Messer net huelen, well mir den Apel net schielen dierfen."
+      },
+      {
+       "id": "d.7",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Dir sollt d’Messer net huelen, well dir den Apel net schielen dierft."
+      },
+      {
+       "id": "d.8",
+       "en": "They should not take the knife because they must not peel the apple.",
+       "lv": "Si sollten d’Messer net huelen, well si den Apel net schielen dierfen."
+      },
+      {
+       "id": "d.9",
+       "en": "Fred, do you see the apples over there?",
+       "lv": "Fred, gesäis du d’Äppel do?"
+      },
+      {
+       "id": "d.10",
+       "en": "May I take a knife?",
+       "lv": "Däerf ech e Messer huelen?"
+      },
+      {
+       "id": "d.11",
+       "en": "Yes, take a knife!",
+       "lv": "Jo, huel e Messer!"
+      },
+      {
+       "id": "d.12",
+       "en": "What is the boy doing?",
+       "lv": "Wat mécht de Jong?"
+      },
+      {
+       "id": "d.13",
+       "en": "He is taking a knife.",
+       "lv": "Hien hëlt e Messer."
+      },
+      {
+       "id": "d.14",
+       "en": "May Jack peel an apple?",
+       "lv": "Däerf den Jack en Apel schielen?"
+      },
+      {
+       "id": "d.15",
+       "en": "Yes, he may peel an apple.",
+       "lv": "Jo, hien däerf en Apel schielen."
+      },
+      {
+       "id": "d.16",
+       "en": "May Carol and Robert also peel an apple and cut it in half?",
+       "lv": "Dierfen d’Carol an de Robert och en Apel schielen an en an zwee schneiden?"
+      },
+      {
+       "id": "d.17",
+       "en": "Yes, they may peel the apple and cut it in half.",
+       "lv": "Jo, si dierfen den Apel schielen an en an zwee schneiden."
+      },
+      {
+       "id": "d.18",
+       "en": "What do the children like eating?",
+       "lv": "Wat iessen d’Kanner gär?"
+      },
+      {
+       "id": "d.19",
+       "en": "The children like eating apples, pears, plums and cherries.",
+       "lv": "D’Kanner iesse gär Äppel, Biren, Prommen a Kiischten."
+      },
+      {
+       "id": "d.20",
+       "en": "Eat the apple!",
+       "lv": "Iess den Apel!"
+      },
+      {
+       "id": "d.21",
+       "en": "What is Lucy doing?",
+       "lv": "Wat mécht d’Lucy?"
+      },
+      {
+       "id": "d.22",
+       "en": "She is eating the apple.",
+       "lv": "Hatt ësst den Apel."
+      },
+      {
+       "id": "d.23",
+       "en": "Mrs Miller, please eat an apple too!",
+       "lv": "Madame Miller, iesst w.e.g. och en Apel!"
+      },
+      {
+       "id": "d.24",
+       "en": "Mum, may we eat these pears?",
+       "lv": "Mamm, dierfe mir dës Biren iessen?"
+      },
+      {
+       "id": "d.25",
+       "en": "No, children, you should not eat these pears; they are not ripe, they are unripe.",
+       "lv": "Nee, Kanner, dës Bire sollt dir net iessen; si sinn net zeideg, si sinn onzeideg."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "should",
+       "lv": "sollt, eng Flicht hunn",
+       "ipa": "schud"
+      },
+      {
+       "id": "v.2",
+       "en": "I should",
+       "lv": "ech muss",
+       "ipa": "ai schud"
+      },
+      {
+       "id": "v.3",
+       "en": "you should",
+       "lv": "du muss",
+       "ipa": "juu schud"
+      },
+      {
+       "id": "v.4",
+       "en": "he should",
+       "lv": "hie muss",
+       "ipa": "hii schud"
+      },
+      {
+       "id": "v.5",
+       "en": "she should",
+       "lv": "si muss",
+       "ipa": "schii schud"
+      },
+      {
+       "id": "v.6",
+       "en": "we should",
+       "lv": "mir mussen",
+       "ipa": "uii schud"
+      },
+      {
+       "id": "v.7",
+       "en": "you should",
+       "lv": "dir musst",
+       "ipa": "juu schud"
+      },
+      {
+       "id": "v.8",
+       "en": "they should",
+       "lv": "si sollten",
+       "ipa": "dhéi schud"
+      },
+      {
+       "id": "v.9",
+       "en": "may",
+       "lv": "dierfen",
+       "ipa": "méi"
+      },
+      {
+       "id": "v.10",
+       "en": "I may",
+       "lv": "ech däerf",
+       "ipa": "ai méi"
+      },
+      {
+       "id": "v.11",
+       "en": "you may",
+       "lv": "du däerfs",
+       "ipa": "juu méi"
+      },
+      {
+       "id": "v.12",
+       "en": "he may",
+       "lv": "hien däerf",
+       "ipa": "hii méi"
+      },
+      {
+       "id": "v.13",
+       "en": "she may",
+       "lv": "si däerf",
+       "ipa": "schii méi"
+      },
+      {
+       "id": "v.14",
+       "en": "we may",
+       "lv": "mir dierfen",
+       "ipa": "uii méi"
+      },
+      {
+       "id": "v.15",
+       "en": "you may",
+       "lv": "dir dierft",
+       "ipa": "juu méi"
+      },
+      {
+       "id": "v.16",
+       "en": "they may",
+       "lv": "si dierfen",
+       "ipa": "dhéi méi"
+      },
+      {
+       "id": "v.43",
+       "en": "must not",
+       "lv": "net dierfen",
+       "ipa": "masst not"
+      },
+      {
+       "id": "v.17",
+       "en": "not",
+       "lv": "net",
+       "ipa": "not"
+      },
+      {
+       "id": "v.18",
+       "en": "the knife",
+       "lv": "d’Messer",
+       "ipa": "dhë naif"
+      },
+      {
+       "id": "v.19",
+       "en": "the apple",
+       "lv": "den Apel",
+       "ipa": "dhii äpl"
+      },
+      {
+       "id": "v.20",
+       "en": "the apples",
+       "lv": "d’Äppel",
+       "ipa": "dhii äpls"
+      },
+      {
+       "id": "v.21",
+       "en": "peel",
+       "lv": "schielen",
+       "ipa": "piil"
+      },
+      {
+       "id": "v.22",
+       "en": "cut in half",
+       "lv": "an zwee schneiden",
+       "ipa": "kat in haaf"
+      },
+      {
+       "id": "v.23",
+       "en": "the pear",
+       "lv": "d’Bir",
+       "ipa": "dhë péa"
+      },
+      {
+       "id": "v.24",
+       "en": "the pears",
+       "lv": "d’Biren",
+       "ipa": "dhë péas"
+      },
+      {
+       "id": "v.25",
+       "en": "the plum",
+       "lv": "d’Promm",
+       "ipa": "dhë plam"
+      },
+      {
+       "id": "v.26",
+       "en": "the plums",
+       "lv": "d’Prommen",
+       "ipa": "dhë plams"
+      },
+      {
+       "id": "v.27",
+       "en": "the cherry",
+       "lv": "d’Kiischt",
+       "ipa": "dhë TSCHÉri"
+      },
+      {
+       "id": "v.28",
+       "en": "the cherries",
+       "lv": "d’Kiischten",
+       "ipa": "dhë TSCHÉris"
+      },
+      {
+       "id": "v.29",
+       "en": "I like eating",
+       "lv": "ech iesse gär",
+       "ipa": "ai laik IITing"
+      },
+      {
+       "id": "v.30",
+       "en": "ripe",
+       "lv": "zeideg",
+       "ipa": "raip"
+      },
+      {
+       "id": "v.31",
+       "en": "unripe, not ripe",
+       "lv": "onzeideg, net zeideg",
+       "ipa": "anRAIP, not raip"
+      },
+      {
+       "id": "v.32",
+       "en": "take",
+       "lv": "huelen",
+       "ipa": "téik"
+      },
+      {
+       "id": "v.33",
+       "en": "I take",
+       "lv": "ech huelen",
+       "ipa": "ai téik"
+      },
+      {
+       "id": "v.34",
+       "en": "you take",
+       "lv": "du hëls",
+       "ipa": "juu téik"
+      },
+      {
+       "id": "v.35",
+       "en": "he takes",
+       "lv": "hien hëlt",
+       "ipa": "hii téikss"
+      },
+      {
+       "id": "v.36",
+       "en": "eat",
+       "lv": "iessen",
+       "ipa": "iit"
+      },
+      {
+       "id": "v.37",
+       "en": "I eat",
+       "lv": "ech iessen",
+       "ipa": "ai iit"
+      },
+      {
+       "id": "v.38",
+       "en": "you eat",
+       "lv": "du ëss",
+       "ipa": "juu iit"
+      },
+      {
+       "id": "v.39",
+       "en": "he eats",
+       "lv": "hien ësst",
+       "ipa": "hii iitss"
+      },
+      {
+       "id": "v.40",
+       "en": "we eat",
+       "lv": "mir iessen",
+       "ipa": "uii iit"
+      },
+      {
+       "id": "v.41",
+       "en": "you eat",
+       "lv": "dir iesst",
+       "ipa": "juu iit"
+      },
+      {
+       "id": "v.42",
+       "en": "they eat",
+       "lv": "si iessen",
+       "ipa": "dhéi iit"
+      },
+      {
+       "id": "v.44",
+       "en": "taste",
+       "lv": "schmaachen (vum Iessen)",
+       "ipa": "téisst"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "*should* — sollt (Flicht)",
+     "id": "g-should",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*should* + Grondform vum Verb bedeit „sollt“, fir eng Flicht oder e Rot: et sollt een dat maachen, well et sech esou gehéiert oder well et richteg ass."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Hannert *should* steet keen *to*: *You should eat.* — Du sollts iessen."
+      }
+     ]
+    },
+    {
+     "title": "Vergläich",
+     "id": "g-salid",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "have to",
+       "lv": "mussen, well et néideg ass"
+      },
+      {
+       "id": "g2.2",
+       "en": "should",
+       "lv": "sollt, am Sënn vun enger Flicht"
+      },
+      {
+       "id": "g2.3",
+       "en": "I have to study.",
+       "lv": "Ech muss léieren, well et néideg ass."
+      },
+      {
+       "id": "g2.4",
+       "en": "I should study.",
+       "lv": "Ech sollt léieren, well et meng Flicht ass."
+      }
+     ]
+    },
+    {
+     "title": "D’Forme vu *should*",
+     "id": "g-shouldf",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*should* ass fir all d’Persounen d’selwecht. No *he* a *she* gëtt et keng Endung -s."
+      },
+      {
+       "id": "g3.1",
+       "en": "I should",
+       "lv": "ech sollt"
+      },
+      {
+       "id": "g3.2",
+       "en": "you should",
+       "lv": "du sollts"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she should",
+       "lv": "hien / si sollt"
+      },
+      {
+       "id": "g3.4",
+       "en": "we should",
+       "lv": "mir sollten"
+      },
+      {
+       "id": "g3.5",
+       "en": "you should",
+       "lv": "dir sollt"
+      },
+      {
+       "id": "g3.6",
+       "en": "they should",
+       "lv": "si sollten"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Bei der Negatioun kënnt *not* derbäi, an der Fro steet *should* virun. *do* brauch een net: *You should not eat.* — Du sollts net iessen. *Should I eat?* — Sollt ech iessen?"
+      }
+     ]
+    },
+    {
+     "title": "*may* — dierfen",
+     "id": "g-may",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Och *may* ass fir all d’Persounen d’selwecht, an hannendru steet keen *to*. Am Gespréich seet een dacks och *can*: *Can I eat?* — Däerf ech iessen? *may* kléngt méi héiflech."
+      },
+      {
+       "id": "g4.1",
+       "en": "I may",
+       "lv": "ech däerf"
+      },
+      {
+       "id": "g4.2",
+       "en": "you may",
+       "lv": "du däerfs"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she may",
+       "lv": "hien / si däerf"
+      },
+      {
+       "id": "g4.4",
+       "en": "we may",
+       "lv": "mir dierfen"
+      },
+      {
+       "id": "g4.5",
+       "en": "you may",
+       "lv": "dir dierft"
+      },
+      {
+       "id": "g4.6",
+       "en": "they may",
+       "lv": "si dierfen"
+      }
+     ]
+    },
+    {
+     "title": "Net dierfen — *must not*",
+     "id": "g-mustnot",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "„Net dierfen“ ass op Englesch *must not*. Am Gespréich seet een dacks och *can't*. *may not* ass och richteg, mee et kann een et wéi „vläicht net“ verstoen."
+      },
+      {
+       "id": "g5.2",
+       "en": "You must not eat the cherries.",
+       "lv": "Du däerfs d’Kiischten net iessen."
+      },
+      {
+       "id": "g5.3",
+       "en": "You should not eat the cherries.",
+       "lv": "Du sollts d’Kiischten net iessen."
+      },
+      {
+       "id": "g5.4",
+       "en": "You do not have to eat the cherries.",
+       "lv": "Du brauchs d’Kiischten net ze iessen (du kanns se och stoe loossen)."
+      }
+     ]
+    },
+    {
+     "title": "*eat* — iessen",
+     "id": "g-eat",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*eat* ass en normaalt Verb: no *he* a *she* kënnt en -s drun."
+      },
+      {
+       "id": "g6.1",
+       "en": "I eat",
+       "lv": "ech iessen"
+      },
+      {
+       "id": "g6.2",
+       "en": "you eat",
+       "lv": "du ëss"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she eats",
+       "lv": "hien / si ësst"
+      },
+      {
+       "id": "g6.4",
+       "en": "we eat",
+       "lv": "mir iessen"
+      },
+      {
+       "id": "g6.5",
+       "en": "you eat",
+       "lv": "dir iesst"
+      },
+      {
+       "id": "g6.6",
+       "en": "they eat",
+       "lv": "si iessen"
+      }
+     ]
+    },
+    {
+     "title": "Gär",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Amplaz „gär“ seet een op Englesch *like* + Verb mat -ing. Et kann een och *like to eat* soen."
+      },
+      {
+       "id": "g7.2",
+       "en": "I like eating cherries.",
+       "lv": "Ech iesse gär Kiischten."
+      },
+      {
+       "id": "g7.3",
+       "en": "The children like eating pears.",
+       "lv": "D’Kanner iesse gär Biren."
+      }
+     ]
+    },
+    {
+     "title": "*cut in half*",
+     "id": "g-half",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "„An zwee schneiden“ ass op Englesch *cut in half*. Dat, wat ee schneit, steet direkt hannert *cut*. Wann een den Apel net nach eng Kéier nennt, seet een *it*: *cut it in half*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I cut the apple in half.",
+       "lv": "Ech schneiden den Apel an zwee."
+      },
+      {
+       "id": "g8.3",
+       "en": "I may cut it in half.",
+       "lv": "Ech däerf en an zwee schneiden."
+      }
+     ]
+    },
+    {
+     "title": "*some* an *any*",
+     "id": "g-some",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "E puer, e bëssen — an der Aussoe *some*, an der Fro a bei der Negatioun meeschtens *any*."
+      },
+      {
+       "id": "g9.2",
+       "en": "There are some pears here.",
+       "lv": "Hei sinn e puer Biren."
+      },
+      {
+       "id": "g9.3",
+       "en": "Are there any plums here?",
+       "lv": "Sinn hei Prommen?"
+      },
+      {
+       "id": "g9.4",
+       "en": "There are not any cherries here.",
+       "lv": "Hei si keng Kiischten."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Am Wuert *should* schwätzt een den l net aus: *should* (schud)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Um Ufank vum Wuert schwätzt ee kn aus wéi n: *knife* (naif)."
+      },
+      {
+       "id": "i.3",
+       "lv": "D’Buschtawen ea kënne verschidde klénge: *eat* (iit), awer *pear* (péa)."
+      },
+      {
+       "id": "i.4",
+       "lv": "D’Buschtawen ch klénge meeschtens wéi tsch an „Tschüss“: *cherry* (TSCHÉri)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Am Wuert *half* schwätzt een den l net aus: *half* (haaf)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Englesch. Op der Kaart gesäis du duerno d’Äntwert.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wien ass gesond, wien däerf schaffen?",
+       "en": "Who is healthy and who may work?",
+       "also": [
+        "Who is healthy and who can work?",
+        "Who is healthy, who may work?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "De Frank ass gesond, hien däerf schaffen.",
+       "en": "Frank is healthy; he may work.",
+       "also": [
+        "Frank is healthy; he can work.",
+        "Frank is healthy, he may work."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Däerf de Bopa schaffen?",
+       "en": "May Grandfather work?",
+       "also": [
+        "Can Grandfather work?",
+        "May the grandfather work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nee, de Bopa däerf net schaffen, well hie krank ass.",
+       "en": "No, Grandfather must not work because he is ill.",
+       "also": [
+        "No, Grandfather mustn't work because he's ill.",
+        "No, Grandfather may not work because he is ill.",
+        "No, the grandfather must not work because he is ill.",
+        "No, Grandfather can't work because he's ill.",
+        "No, Grandfather cannot work because he is ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mamm, däerf ech d’Prommen iessen?",
+       "en": "Mum, may I eat the plums?",
+       "also": [
+        "Mum, can I eat the plums?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nee, d’Promme sollts du net iessen, si sinn onzeideg.",
+       "en": "No, you should not eat the plums; they are unripe.",
+       "also": [
+        "No, you shouldn't eat the plums; they're unripe.",
+        "No, you should not eat the plums; they are not ripe."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ëss du en Apel oder eng Bir?",
+       "en": "Are you eating an apple or a pear?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ech iessen eng Bir.",
+       "en": "I am eating a pear.",
+       "also": [
+        "I'm eating a pear."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Wéi schmaacht d’Bir?",
+       "en": "How does the pear taste?",
+       "also": [
+        "What does the pear taste like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "D’Bir schmaacht ganz gutt.",
+       "en": "The pear tastes very good."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wie muss léieren?",
+       "en": "Who has to study?",
+       "also": [
+        "Who must study?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "De Schüler muss léieren.",
+       "en": "The pupil has to study.",
+       "also": [
+        "The pupil must study."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Wëll hie virukommen?",
+       "en": "Does he want to make progress?",
+       "also": [
+        "Does he want to get ahead?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Jo, hie wëll virukommen.",
+       "en": "Yes, he wants to make progress.",
+       "also": [
+        "Yes, he wants to get ahead."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Däerf d’Kand d’Messer huelen?",
+       "en": "May the child take the knife?",
+       "also": [
+        "Can the child take the knife?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "D’Kand sollt d’Messer net huelen, well d’Messer schaarf ass.",
+       "en": "The child should not take the knife because the knife is sharp.",
+       "also": [
+        "The child shouldn't take the knife because the knife is sharp."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

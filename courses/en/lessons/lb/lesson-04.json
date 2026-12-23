@@ -1,0 +1,633 @@
+{
+ "id": "lesson4",
+ "title": "Lektioun 4",
+ "subtitle": "Den direkten Objet, take, go out an d’Adjektiver",
+ "intro": "Véiert Lektioun: den direkten Objet, d’Verben take a go out an d’Adjektiver.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / Sätz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Paul comes and takes a pen.",
+       "lv": "De Paul kënnt an hëlt e Bic."
+      },
+      {
+       "id": "d.2",
+       "en": "He shows the pen.",
+       "lv": "Hie weist de Bic."
+      },
+      {
+       "id": "d.3",
+       "en": "He asks: “What is the pen like?”",
+       "lv": "Hie freet: „Wéi ass de Bic?“"
+      },
+      {
+       "id": "d.4",
+       "en": "Helen answers: “The pen is black.”",
+       "lv": "D’Helen äntwert: „De Bic ass schwaarz.“"
+      },
+      {
+       "id": "d.5",
+       "en": "Is the pen white? No, the pen is not white; it is black.",
+       "lv": "Ass de Bic wäiss? Nee, de Bic ass net wäiss, hien ass schwaarz."
+      },
+      {
+       "id": "d.6",
+       "en": "Mary comes and takes a pencil.",
+       "lv": "D’Mary kënnt an hëlt e Bläistëft."
+      },
+      {
+       "id": "d.7",
+       "en": "She asks: “What is the pencil like?”",
+       "lv": "Hatt freet: „Wéi ass de Bläistëft?“"
+      },
+      {
+       "id": "d.8",
+       "en": "Helen answers: “The pencil is sharp.”",
+       "lv": "D’Helen äntwert: „De Bläistëft ass spatz.“"
+      },
+      {
+       "id": "d.9",
+       "en": "Is the pencil blunt? No, the pencil is not blunt; it is sharp.",
+       "lv": "Ass de Bläistëft stomp? Nee, de Bläistëft ass net stomp, hien ass spatz."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the girl putting down? She is putting down the pencil.",
+       "lv": "Wat leet d’Meedchen of? Hatt leet de Bläistëft of."
+      },
+      {
+       "id": "d.11",
+       "en": "What are you taking? I am taking a knife.",
+       "lv": "Wat hëls du? Ech huelen e Messer."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the knife like? The knife is sharp.",
+       "lv": "Wéi ass d’Messer? D’Messer ass schaarf."
+      },
+      {
+       "id": "d.13",
+       "en": "Is the knife blunt? No, it is not blunt; it is sharp.",
+       "lv": "Ass d’Messer stomp? Nee, et ass net stomp, et ass schaarf."
+      },
+      {
+       "id": "d.14",
+       "en": "What are you putting down? I am putting down the knife, the pencil and the pen.",
+       "lv": "Wat lees du of? Ech leeën d’Messer, de Bläistëft an de Bic of."
+      },
+      {
+       "id": "d.15",
+       "en": "Then I go out and work.",
+       "lv": "Da ginn ech eraus a schaffen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "take",
+       "lv": "huelen",
+       "ipa": "téik"
+      },
+      {
+       "id": "v.2",
+       "en": "he takes",
+       "lv": "hien hëlt",
+       "ipa": "hii téikss"
+      },
+      {
+       "id": "v.3",
+       "en": "the pen",
+       "lv": "de Bic",
+       "ipa": "dhë pén"
+      },
+      {
+       "id": "v.4",
+       "en": "a pen",
+       "lv": "e Bic",
+       "ipa": "ë pén"
+      },
+      {
+       "id": "v.5",
+       "en": "show",
+       "lv": "weisen",
+       "ipa": "schou"
+      },
+      {
+       "id": "v.6",
+       "en": "shows",
+       "lv": "weist",
+       "ipa": "schous"
+      },
+      {
+       "id": "v.7",
+       "en": "black",
+       "lv": "schwaarz",
+       "ipa": "bläk"
+      },
+      {
+       "id": "v.8",
+       "en": "white",
+       "lv": "wäiss",
+       "ipa": "uait"
+      },
+      {
+       "id": "v.9",
+       "en": "the pencil",
+       "lv": "de Bläistëft",
+       "ipa": "dhë PÉNssl"
+      },
+      {
+       "id": "v.10",
+       "en": "a pencil",
+       "lv": "e Bläistëft",
+       "ipa": "ë PÉNssl"
+      },
+      {
+       "id": "v.11",
+       "en": "blunt",
+       "lv": "stomp (Bläistëft a Messer)",
+       "ipa": "blant"
+      },
+      {
+       "id": "v.13",
+       "en": "put down",
+       "lv": "ofleeën",
+       "ipa": "put daun"
+      },
+      {
+       "id": "v.14",
+       "en": "puts down",
+       "lv": "leet of",
+       "ipa": "putss daun"
+      },
+      {
+       "id": "v.15",
+       "en": "the girl",
+       "lv": "d’Meedchen",
+       "ipa": "dhë gööl"
+      },
+      {
+       "id": "v.16",
+       "en": "the knife",
+       "lv": "d’Messer",
+       "ipa": "dhë naif"
+      },
+      {
+       "id": "v.17",
+       "en": "a knife",
+       "lv": "e Messer",
+       "ipa": "ë naif"
+      },
+      {
+       "id": "v.18",
+       "en": "sharp",
+       "lv": "schaarf, spatz",
+       "ipa": "schaap"
+      },
+      {
+       "id": "v.20",
+       "en": "then",
+       "lv": "dann, duerno",
+       "ipa": "dhën"
+      },
+      {
+       "id": "v.21",
+       "en": "outside",
+       "lv": "dobaussen",
+       "ipa": "autSSAID"
+      },
+      {
+       "id": "v.22",
+       "en": "go out",
+       "lv": "erausgoen",
+       "ipa": "gou aut"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De Buschtaw k virun n um Ufank vum Wuert schwätzt een net aus: *knife* (naif)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Den e um Enn vum Wuert schwätzt ee meeschtens net aus, awer de Vokal virdru kléngt dacks wéi am Alphabet: *take* (téik), *white* (uait), *knife* (naif)."
+      },
+      {
+       "id": "i.3",
+       "lv": "D’Buschtawen sh schwätzt een aus wéi sch a „Schoul“: *show* (schou), *sharp* (schaap)."
+      },
+      {
+       "id": "i.4",
+       "lv": "D’Buschtawen ow kënnen op zwou Manéiere klénge: *show* (schou), awer *down* (daun)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "1. Den direkten Objet",
+     "id": "g-tp",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Am Englesche bleiwe Substantiv an Artikel ëmmer d’selwecht, egal ob Sujet oder Objet. Den Objet erkennt een un der Plaz: e steet hannert dem Verb."
+      },
+      {
+       "id": "g1.2",
+       "en": "The pen is black.",
+       "lv": "De Bic ass schwaarz."
+      },
+      {
+       "id": "g1.3",
+       "en": "Paul takes the pen.",
+       "lv": "De Paul hëlt de Bic."
+      },
+      {
+       "id": "g1.4",
+       "en": "The girl puts down the knife.",
+       "lv": "D’Meedche leet d’Messer of."
+      }
+     ]
+    },
+    {
+     "title": "2. *take* — huelen",
+     "id": "g-take",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "No *he* a *she* kënnt en -s drun. Virun -ing fält den e um Enn ewech: *take* → *taking*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I take",
+       "lv": "ech huelen"
+      },
+      {
+       "id": "g2.2",
+       "en": "you take",
+       "lv": "du hëls"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she takes",
+       "lv": "hien / si hëlt"
+      },
+      {
+       "id": "g2.4",
+       "en": "we take",
+       "lv": "mir huelen"
+      },
+      {
+       "id": "g2.5",
+       "en": "you take",
+       "lv": "dir huelt"
+      },
+      {
+       "id": "g2.6",
+       "en": "they take",
+       "lv": "si huelen"
+      },
+      {
+       "id": "g2.7",
+       "lv": "Wann een erzielt, wat een nom anere geschitt, benotzt een dës Formen: *Paul comes and takes a pen.* Wann ee freet, wat grad elo geschitt, benotzt een -ing: *What are you taking?*"
+      }
+     ]
+    },
+    {
+     "title": "3. Pronomen",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "he",
+       "lv": "hien (e Mann oder e Jong)"
+      },
+      {
+       "id": "g3.2",
+       "en": "she",
+       "lv": "si, hatt (eng Fra oder e Meedchen)"
+      },
+      {
+       "id": "g3.3",
+       "en": "it",
+       "lv": "et, hien, si (eng Saach)"
+      },
+      {
+       "id": "g3.4",
+       "en": "they",
+       "lv": "si (Mënschen a Saachen)"
+      },
+      {
+       "id": "g3.5",
+       "lv": "Fir eng Saach seet een *it*, fir méi Saachen — *they*, an dëst Wuert däerf een net ewechloossen: *What is the book like? It is small.* — Wéi ass d’Buch? Et ass kleng."
+      }
+     ]
+    },
+    {
+     "title": "4. *go out* — erausgoen",
+     "id": "g-goout",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Dëst Verb besteet aus zwee Wierder. Nëmmen dat éischt ännert sech: *goes out*."
+      },
+      {
+       "id": "g4.1",
+       "en": "I go out",
+       "lv": "ech ginn eraus"
+      },
+      {
+       "id": "g4.2",
+       "en": "you go out",
+       "lv": "du gees eraus"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she goes out",
+       "lv": "hien / si geet eraus"
+      },
+      {
+       "id": "g4.4",
+       "en": "we go out",
+       "lv": "mir ginn eraus"
+      },
+      {
+       "id": "g4.5",
+       "en": "you go out",
+       "lv": "dir gitt eraus"
+      },
+      {
+       "id": "g4.6",
+       "en": "they go out",
+       "lv": "si ginn eraus"
+      },
+      {
+       "id": "g4.7",
+       "lv": "D’selwecht ass et mat *put down* — ofleeën. Et kann ee soe *put down the pencil* an *put the pencil down*. Virun -ing schreift een zwee t: *putting*."
+      }
+     ]
+    },
+    {
+     "title": "5. Adjektiver",
+     "id": "g-ipv",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Am Engleschen ännert sech d’Adjektiv net, weder nom Geschlecht nach no Singular a Plural."
+      },
+      {
+       "id": "g5.2",
+       "en": "the pen is small",
+       "lv": "de Bic ass kleng"
+      },
+      {
+       "id": "g5.3",
+       "en": "the girl is small",
+       "lv": "d’Meedchen ass kleng"
+      },
+      {
+       "id": "g5.4",
+       "en": "the knife is small",
+       "lv": "d’Messer ass kleng"
+      },
+      {
+       "id": "g5.5",
+       "en": "the knives are small",
+       "lv": "d’Messere si kleng"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Och virum Substantiv ännert sech d’Adjektiv net: *a small book, small books* — e klengt Buch, kleng Bicher."
+      }
+     ]
+    },
+    {
+     "title": "6. D’Negatioun mat *not*",
+     "id": "g-no",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Och bei engem Adjektiv kënnt *not* direkt hannert *is* oder *are*."
+      },
+      {
+       "id": "g6.2",
+       "en": "The pen is not white.",
+       "lv": "De Bic ass net wäiss."
+      },
+      {
+       "id": "g6.3",
+       "en": "The knife is not sharp.",
+       "lv": "D’Messer ass net schaarf."
+      }
+     ]
+    },
+    {
+     "title": "7. *What is … like?*",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "D’Fro „wéi ass et?“ heescht op Englesch *What is … like?* D’Wuert *like* steet um Enn: *What is the knife like?* — Wéi ass d’Messer? An der Äntwert steet *like* net: *The knife is sharp.*"
+      }
+     ]
+    },
+    {
+     "title": "8. Kleng — *small* a *little*",
+     "id": "g-little",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Verklengerungsforme wéi am lëtzebuergesche Wuert „Dëschelchen“ sinn am Englesche seelen. Meeschtens setzt ee virum Substantiv *little* — kleng: *a little table* — en Dëschelchen, *a little girl* — e klengt Meedchen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Englesch. Op der Kaart gesäis du duerno d’Äntwert.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "D’Meedchen hëlt e Bic.",
+       "en": "The girl is taking a pen.",
+       "also": [
+        "The girl takes a pen.",
+        "The girl is taking the pen.",
+        "The girl takes the pen."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "De Bic ass net wäiss, hien ass schwaarz.",
+       "en": "The pen is not white; it is black.",
+       "also": [
+        "The pen isn't white; it's black."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "De Paul hëlt e Bläistëft.",
+       "en": "Paul is taking a pencil.",
+       "also": [
+        "Paul takes a pencil.",
+        "Paul is taking the pencil.",
+        "Paul takes the pencil."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Wéi ass de Bläistëft?",
+       "en": "What is the pencil like?",
+       "also": [
+        "What's the pencil like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ass de Bläistëft spatz?",
+       "en": "Is the pencil sharp?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hëlt hien e Messer?",
+       "en": "Is he taking a knife?",
+       "also": [
+        "Is he taking the knife?",
+        "Does he take a knife?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nee, hien hëlt e Bläistëft.",
+       "en": "No, he is taking a pencil.",
+       "also": [
+        "No, he's taking a pencil.",
+        "No, he is taking the pencil.",
+        "No, he's taking the pencil."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Hie leet de Bläistëft of.",
+       "en": "He is putting down the pencil.",
+       "also": [
+        "He is putting the pencil down.",
+        "He's putting down the pencil.",
+        "He puts down the pencil.",
+        "He's putting the pencil down.",
+        "He puts the pencil down."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ass d’Messer stomp?",
+       "en": "Is the knife blunt?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nee, et ass schaarf.",
+       "en": "No, it is sharp.",
+       "also": [
+        "No, it's sharp."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wat mécht d’Meedchen?",
+       "en": "What is the girl doing?",
+       "also": [
+        "What's the girl doing?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hatt geet eraus a schafft.",
+       "en": "She is going out and working.",
+       "also": [
+        "She's going out and working.",
+        "She goes out and works.",
+        "She goes outside and works."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Wat weist d’Helen?",
+       "en": "What is Helen showing?",
+       "also": [
+        "What's Helen showing?",
+        "What does Helen show?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "D’Helen weist e Buch.",
+       "en": "Helen is showing a book.",
+       "also": [
+        "Helen shows a book.",
+        "Helen is showing the book.",
+        "Helen shows the book."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Wéi ass d’Buch?",
+       "en": "What is the book like?",
+       "also": [
+        "What's the book like?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "D’Buch ass kleng.",
+       "en": "The book is small."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

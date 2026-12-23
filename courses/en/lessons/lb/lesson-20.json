@@ -1,0 +1,950 @@
+{
+ "id": "lesson20",
+ "title": "Lektioun 20",
+ "subtitle": "the house, Stäck, made of (aus wat), into / out of",
+ "intro": "Zwanzegst Lektioun: d’Haus, d’Stäck, d’Uerdnungszuelen, d’Material mat made of an Zäitausdréck.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Liesen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "This house is tall.",
+       "lv": "Dëst Haus ass héich."
+      },
+      {
+       "id": "d.2",
+       "en": "It has four floors.",
+       "lv": "Et huet véier Stäck."
+      },
+      {
+       "id": "d.3",
+       "en": "There are windows and doors in the outside walls.",
+       "lv": "An de Baussemauere si Fënsteren an Dieren."
+      },
+      {
+       "id": "d.4",
+       "en": "The outside walls are made of stone.",
+       "lv": "D’Baussemauere sinn aus Steen."
+      },
+      {
+       "id": "d.5",
+       "en": "The inside walls and the doors are made of wood.",
+       "lv": "D’Bannemaueren an d’Diere sinn aus Holz."
+      },
+      {
+       "id": "d.6",
+       "en": "The windows are made of glass.",
+       "lv": "D’Fënstere sinn aus Glas."
+      },
+      {
+       "id": "d.7",
+       "en": "There are ten flats in the house.",
+       "lv": "Am Haus sinn zéng Wunnengen."
+      },
+      {
+       "id": "d.8",
+       "en": "Each flat has three rooms, a hall and a kitchen.",
+       "lv": "All Wunneng huet dräi Zëmmeren, eng Entrée an eng Kichen."
+      },
+      {
+       "id": "d.9",
+       "en": "Under the roof there is an attic.",
+       "lv": "Ënnert dem Daach ass de Späicher."
+      },
+      {
+       "id": "d.10",
+       "en": "Under the house there is a cellar.",
+       "lv": "Ënnert dem Haus ass de Keller."
+      },
+      {
+       "id": "d.11",
+       "en": "There are three chimneys on the roof.",
+       "lv": "Um Daach sinn dräi Kamäiner."
+      },
+      {
+       "id": "d.12",
+       "en": "The chimney sweep is climbing onto the roof. He is cleaning the chimneys.",
+       "lv": "De Schaarschtechbotzer klëmmt op den Daach. Hie botzt d’Kamäiner."
+      },
+      {
+       "id": "d.13",
+       "en": "The city has many houses.",
+       "lv": "D’Stad huet vill Haiser."
+      },
+      {
+       "id": "d.14",
+       "en": "There are many flats in the houses.",
+       "lv": "An den Haiser si vill Wunnengen."
+      },
+      {
+       "id": "d.15",
+       "en": "Many people live in the flats.",
+       "lv": "An de Wunnenge liewe vill Mënschen."
+      },
+      {
+       "id": "d.16",
+       "en": "All the people work.",
+       "lv": "All d’Mënsche schaffen."
+      },
+      {
+       "id": "d.17",
+       "en": "All the people have to work.",
+       "lv": "All d’Mënsche musse schaffen."
+      },
+      {
+       "id": "d.18",
+       "en": "We live on the third floor.",
+       "lv": "Mir wunnen um drëtte Stack."
+      },
+      {
+       "id": "d.19",
+       "en": "I have to carry the firewood up to the third floor.",
+       "lv": "Ech muss d’Brennholz op den drëtte Stack droen."
+      },
+      {
+       "id": "d.20",
+       "en": "I am carrying the firewood to the kitchen.",
+       "lv": "Ech droen d’Brennholz an d’Kichen."
+      },
+      {
+       "id": "d.21",
+       "en": "I am putting the firewood into the stove.",
+       "lv": "Ech leeën d’Brennholz an den Uewen."
+      },
+      {
+       "id": "d.22",
+       "en": "I am lighting the firewood.",
+       "lv": "Ech stiechen d’Brennholz un."
+      },
+      {
+       "id": "d.23",
+       "en": "Soon the firewood is burning with a clear, bright flame.",
+       "lv": "D’Brennholz brennt geschwënn mat enger heller, blénkeger Flam."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the house",
+       "lv": "d’Haus",
+       "ipa": "dhë hauss"
+      },
+      {
+       "id": "v.2",
+       "en": "the floor",
+       "lv": "de Stack; de Buedem",
+       "ipa": "dhë floo"
+      },
+      {
+       "id": "v.3",
+       "en": "the stone wall",
+       "lv": "d’Mauer",
+       "ipa": "dhë sstoun uool"
+      },
+      {
+       "id": "v.4",
+       "en": "the stone",
+       "lv": "de Steen",
+       "ipa": "dhë sstoun"
+      },
+      {
+       "id": "v.5",
+       "en": "the wood",
+       "lv": "d’Holz (Material)",
+       "ipa": "dhë uud"
+      },
+      {
+       "id": "v.6",
+       "en": "the firewood",
+       "lv": "d’Brennholz",
+       "ipa": "dhë FAIëuud"
+      },
+      {
+       "id": "v.7",
+       "en": "the glass",
+       "lv": "d’Glas",
+       "ipa": "dhë glaass"
+      },
+      {
+       "id": "v.8",
+       "en": "made of glass",
+       "lv": "aus Glas",
+       "ipa": "méid ow glaass"
+      },
+      {
+       "id": "v.9",
+       "en": "the flat",
+       "lv": "d’Wunneng",
+       "ipa": "dhë flät"
+      },
+      {
+       "id": "v.10",
+       "en": "the hall",
+       "lv": "d’Entrée",
+       "ipa": "dhë hool"
+      },
+      {
+       "id": "v.11",
+       "en": "the kitchen",
+       "lv": "d’Kichen",
+       "ipa": "dhë KItschin"
+      },
+      {
+       "id": "v.12",
+       "en": "the roof",
+       "lv": "den Daach",
+       "ipa": "dhë ruuf"
+      },
+      {
+       "id": "v.13",
+       "en": "the attic",
+       "lv": "de Späicher",
+       "ipa": "dhii ÄTik"
+      },
+      {
+       "id": "v.14",
+       "en": "the cellar",
+       "lv": "de Keller",
+       "ipa": "dhë SSÉla"
+      },
+      {
+       "id": "v.15",
+       "en": "the chimney",
+       "lv": "de Kamäin",
+       "ipa": "dhë TSCHIMni"
+      },
+      {
+       "id": "v.16",
+       "en": "the chimney sweep",
+       "lv": "de Schaarschtechbotzer",
+       "ipa": "dhë TSCHIMni ssuiip"
+      },
+      {
+       "id": "v.17",
+       "en": "the city",
+       "lv": "d’Stad",
+       "ipa": "dhë SSIti"
+      },
+      {
+       "id": "v.18",
+       "en": "live",
+       "lv": "liewen",
+       "ipa": "liw"
+      },
+      {
+       "id": "v.19",
+       "en": "carry",
+       "lv": "droen",
+       "ipa": "KÄri"
+      },
+      {
+       "id": "v.20",
+       "en": "climb",
+       "lv": "klammen, eropklammen",
+       "ipa": "klaim"
+      },
+      {
+       "id": "v.21",
+       "en": "put into",
+       "lv": "dra leeën, dra stiechen",
+       "ipa": "put INtu"
+      },
+      {
+       "id": "v.22",
+       "en": "the stove",
+       "lv": "den Uewen",
+       "ipa": "dhë sstouw"
+      },
+      {
+       "id": "v.23",
+       "en": "light",
+       "lv": "ustiechen",
+       "ipa": "lait"
+      },
+      {
+       "id": "v.24",
+       "en": "soon",
+       "lv": "geschwënn",
+       "ipa": "ssuun"
+      },
+      {
+       "id": "v.25",
+       "en": "burn",
+       "lv": "brennen",
+       "ipa": "böön"
+      },
+      {
+       "id": "v.26",
+       "en": "the flame",
+       "lv": "d’Flam",
+       "ipa": "dhë fléim"
+      },
+      {
+       "id": "v.27",
+       "en": "clear",
+       "lv": "hell, kloer",
+       "ipa": "klia"
+      },
+      {
+       "id": "v.28",
+       "en": "bright",
+       "lv": "hell, blénkeg",
+       "ipa": "brait"
+      },
+      {
+       "id": "v.29",
+       "en": "the door",
+       "lv": "d’Dier",
+       "ipa": "dhë doo"
+      },
+      {
+       "id": "v.30",
+       "en": "the window",
+       "lv": "d’Fënster",
+       "ipa": "dhë UINdou"
+      },
+      {
+       "id": "v.31",
+       "en": "the person, the people",
+       "lv": "de Mënsch, d’Mënschen",
+       "ipa": "dhë PÖÖssën, dhë PIIpl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "Stack a Wunneng",
+     "id": "g-stavs",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "A Groussbritannien zielt een d’Stäck wéi am Lëtzebuergeschen: de Rez-de-chaussée ass *the ground floor*, an den éischte Stack ass *the first floor*. Dofir ass „den drëtte Stack“ *the third floor*. An den USA zielt een de Rez-de-chaussée scho mat."
+      },
+      {
+       "id": "g1.2",
+       "en": "We live on the third floor.",
+       "lv": "Mir wunnen um drëtte Stack."
+      },
+      {
+       "id": "g1.3",
+       "en": "The flat has three rooms.",
+       "lv": "D’Wunneng huet dräi Zëmmeren."
+      },
+      {
+       "id": "g1.4",
+       "lv": "Um Stack — *on*: *on the third floor*. An der Wunneng — *in*: *in the flat*. *floor* bedeit och „Buedem“."
+      }
+     ]
+    },
+    {
+     "title": "Uerdnungszuelen",
+     "id": "g-karta",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Eng Uerdnungszuel mécht ee meeschtens mat -th: *four* → *fourth*. Déi éischt dräi muss ee léieren. Virdru steet meeschtens *the*: *the second house* — dat zweet Haus. Nom Geschlecht ännere se sech net."
+      },
+      {
+       "id": "g2.2",
+       "en": "first",
+       "lv": "den éischten, déi éischt"
+      },
+      {
+       "id": "g2.3",
+       "en": "second",
+       "lv": "den zweeten, déi zweet"
+      },
+      {
+       "id": "g2.4",
+       "en": "third",
+       "lv": "den drëtten, déi drëtt"
+      },
+      {
+       "id": "g2.5",
+       "en": "fourth",
+       "lv": "de véierten, déi véiert"
+      },
+      {
+       "id": "g2.6",
+       "en": "fifth",
+       "lv": "de fënneften, déi fënneft"
+      }
+     ]
+    },
+    {
+     "title": "Aus wat? — *made of* + Material",
+     "id": "g-de",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "D’Material, aus deem eppes ass, nennt ee mat *made of*, ouni Artikel. An der Fro bleift *of* um Enn: *What are the doors made of?* — Aus wat sinn d’Dieren?"
+      },
+      {
+       "id": "g3.2",
+       "en": "The outside walls are made of stone.",
+       "lv": "D’Baussemauere sinn aus Steen."
+      },
+      {
+       "id": "g3.3",
+       "en": "The doors are made of wood.",
+       "lv": "D’Diere sinn aus Holz."
+      },
+      {
+       "id": "g3.4",
+       "en": "The windows are made of glass.",
+       "lv": "D’Fënstere sinn aus Glas."
+      },
+      {
+       "id": "g3.5",
+       "lv": "*wall* bedeit „Mauer“ oder „Wand“. D’Baussemauere vun engem Haus sinn *the outside walls*, awer eng eenzel Mauer aus Steen ass *a stone wall*."
+      }
+     ]
+    },
+    {
+     "title": "Wéini? — Zäitausdréck",
+     "id": "g-kad",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "„Wéini?“ ass op Englesch *when?*. D’Wuert *ago* (virun) steet hannert der Zäit, net virdrun. Zäitausdréck, déi een dacks benotzt:"
+      },
+      {
+       "id": "g4.2",
+       "en": "during the day",
+       "lv": "am Dag"
+      },
+      {
+       "id": "g4.3",
+       "en": "at night",
+       "lv": "an der Nuecht"
+      },
+      {
+       "id": "g4.4",
+       "en": "in summer",
+       "lv": "am Summer"
+      },
+      {
+       "id": "g4.5",
+       "en": "in January",
+       "lv": "am Januar"
+      },
+      {
+       "id": "g4.6",
+       "en": "three days ago",
+       "lv": "virun dräi Deeg"
+      }
+     ]
+    },
+    {
+     "title": "*into*, *onto*, *out of*",
+     "id": "g-al",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Wou? — *in* (bannen) an *on* (op). Wouhin? — *into* an *onto*. „Aus ... eraus“ ass *out of*."
+      },
+      {
+       "id": "g5.2",
+       "en": "He is climbing onto the roof.",
+       "lv": "Hie klëmmt op den Daach. (wouhin?)"
+      },
+      {
+       "id": "g5.3",
+       "en": "He is standing on the roof.",
+       "lv": "Hie steet um Daach. (wou?)"
+      },
+      {
+       "id": "g5.4",
+       "en": "into the kitchen, out of the house",
+       "lv": "an d’Kichen (wouhin?), aus dem Haus eraus"
+      },
+      {
+       "id": "g5.5",
+       "en": "in the flat",
+       "lv": "an der Wunneng (wou?)"
+      }
+     ]
+    },
+    {
+     "title": "Substantiv + Substantiv",
+     "id": "g-salikt",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Op Englesch stinn dacks zwee Substantiver niewentenee. D’Haaptwuert ass dat lescht, dat éischt seet, wéi et ass. En Deel schreift ee getrennt, en aneren Deel zesummen."
+      },
+      {
+       "id": "g6.2",
+       "en": "the kitchen door",
+       "lv": "d’Kichendier"
+      },
+      {
+       "id": "g6.3",
+       "en": "the stone house",
+       "lv": "d’Steenhaus"
+      },
+      {
+       "id": "g6.4",
+       "en": "the chimney sweep",
+       "lv": "de Schaarschtechbotzer"
+      },
+      {
+       "id": "g6.5",
+       "en": "the fire + the wood = the firewood",
+       "lv": "d’Brennholz"
+      }
+     ]
+    },
+    {
+     "title": "*light* — ustiechen",
+     "id": "g-encender",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "D’Wuert *light* huet méi Bedeitungen: „ustiechen“, „Luucht“ a „liicht“ oder „hell“. D’Bedeitung versteet een aus dem Saz."
+      },
+      {
+       "id": "g7.1",
+       "en": "I light",
+       "lv": "ech stiechen un"
+      },
+      {
+       "id": "g7.2",
+       "en": "you light",
+       "lv": "du stéchs un"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she lights",
+       "lv": "hien / si stécht un"
+      },
+      {
+       "id": "g7.4",
+       "en": "we light",
+       "lv": "mir stiechen un"
+      },
+      {
+       "id": "g7.5",
+       "en": "you light",
+       "lv": "dir stiecht un"
+      },
+      {
+       "id": "g7.6",
+       "en": "they light",
+       "lv": "si stiechen un"
+      }
+     ]
+    },
+    {
+     "title": "*carry* an *climb*",
+     "id": "g-subir",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*carry* — droen, *climb* — klammen. Dréit een eppes erop, setzt een *up* derbäi. No *he* a *she*: *he carries* (y → ies), *he climbs*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I am carrying the firewood up to the third floor.",
+       "lv": "Ech droen d’Brennholz op den drëtte Stack."
+      },
+      {
+       "id": "g8.3",
+       "en": "The chimney sweep is climbing onto the roof.",
+       "lv": "De Schaarschtechbotzer klëmmt op den Daach."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "De Buschtaw b um Enn vum Wuert *climb* schwätzt een net aus: (klaim)."
+      },
+      {
+       "id": "i.2",
+       "lv": "D’Buschtawen oo sinn heiansdo laang, heiansdo kuerz: *roof* (ruuf), *soon* (ssuun), awer *wood* (uud)."
+      },
+      {
+       "id": "i.3",
+       "lv": "D’Buschtawen tch klénge wéi tsch, an och ch kléngt meeschtens wéi tsch: *chimney* (TSCHIMni), *kitchen* (KItschin)."
+      },
+      {
+       "id": "i.4",
+       "lv": "D’Buschtawe gh an de Wierder *light* (lait) a *bright* (brait) schwätzt een net aus."
+      },
+      {
+       "id": "i.5",
+       "lv": "An de Wierder *door* (doo) a *floor* (floo) schwätzt een oo aus wéi e laangen o, awer den r schwätzt een a Groussbritannien net aus."
+      },
+      {
+       "id": "i.6",
+       "lv": "Am Wuert *live* ass den i kuerz, an den e um Enn schwätzt een net aus: (liw)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercice",
+   "intro": "Wou? — *in* oder *on*, wouhin? — *into*. Denk drun: *in front of*, awer *under* an *cross* stinn ouni *of*.",
+   "groups": [
+    {
+     "title": "Setz *in*, *on*, *into*, *of* oder *the* an",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The wolf lives ... the forest.",
+       "answer": "The wolf lives in the forest."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "This man lives ... the house.",
+       "answer": "This man lives in the house."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The chimney sweep is standing ... the roof.",
+       "answer": "The chimney sweep is standing on the roof."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The farmer works ... the field.",
+       "answer": "The farmer works in the field."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The farmer is working ... the meadow.",
+       "answer": "The farmer is working in the meadow."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The woodcutter is sawing the wood ... the barn.",
+       "answer": "The woodcutter is sawing the wood in the barn."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The pupil is putting the glass ... the table.",
+       "answer": "The pupil is putting the glass on the table."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The hunter is going ... the forest.",
+       "answer": "The hunter is going into the forest."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The cat is crawling under ... bench.",
+       "answer": "The cat is crawling under the bench."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The ball is rolling under ... wardrobe.",
+       "answer": "The ball is rolling under the wardrobe."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "This man is crossing ... bridge.",
+       "answer": "This man is crossing the bridge."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "That man is standing under ... bridge.",
+       "answer": "That man is standing under the bridge."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "There is a mirror ... the wall.",
+       "answer": "There is a mirror on the wall."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The brother is putting the vase in front ... the mirror.",
+       "answer": "The brother is putting the vase in front of the mirror."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "en": "The child likes running ... the street.",
+       "answer": "The child likes running into the street."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "en": "The child likes playing ... the street.",
+       "answer": "The child likes playing in the street."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "en": "The child likes playing ... the garden.",
+       "answer": "The child likes playing in the garden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Englesch. Op der Kaart gesäis du duerno d’Äntwert.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wat ass héich?",
+       "en": "What is tall?",
+       "also": [
+        "What's tall?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Wéi vill Stäck huet d’Haus?",
+       "en": "How many floors does the house have?",
+       "also": [
+        "How many floors has the house got?",
+        "How many floors are there in the house?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wou si Fënsteren an Dieren?",
+       "en": "Where are the windows and doors?",
+       "also": [
+        "Where are the windows and the doors?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Aus wat sinn d’Baussemaueren?",
+       "en": "What are the outside walls made of?",
+       "also": [
+        "What are the walls made of?",
+        "What are the stone walls made of?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Aus wat sinn d’Dieren?",
+       "en": "What are the doors made of?",
+       "also": [
+        "What is the door made of?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Aus wat sinn d’Fënsteren?",
+       "en": "What are the windows made of?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Wou sinn zéng Wunnengen?",
+       "en": "Where are there ten flats?",
+       "also": [
+        "Where are the ten flats?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Wat ass an all Wunneng?",
+       "en": "What is there in each flat?",
+       "also": [
+        "What is in each flat?",
+        "What does each flat have?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Wou ass de Keller?",
+       "en": "Where is the cellar?",
+       "also": [
+        "Where's the cellar?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Wou ass de Späicher?",
+       "en": "Where is the attic?",
+       "also": [
+        "Where's the attic?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wou sinn dräi Kamäiner?",
+       "en": "Where are there three chimneys?",
+       "also": [
+        "Where are the three chimneys?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Wouhi klëmmt de Schaarschtechbotzer?",
+       "en": "Where is the chimney sweep climbing?",
+       "also": [
+        "Where is the chimney sweep climbing to?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Wou steet hien?",
+       "en": "Where is he standing?",
+       "also": [
+        "Where's he standing?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Wat mécht hien?",
+       "en": "What is he doing?",
+       "also": [
+        "What's he doing?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Wat huet d’Stad?",
+       "en": "What does the city have?",
+       "also": [
+        "What is there in the city?",
+        "What has the city got?",
+        "What is in the city?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Wou si vill Wunnengen?",
+       "en": "Where are there many flats?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Wou liewe vill Mënschen?",
+       "en": "Where do many people live?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Wie schafft?",
+       "en": "Who works?",
+       "also": [
+        "Who is working?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Wie muss schaffen?",
+       "en": "Who has to work?",
+       "also": [
+        "Who must work?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Op wéi engem Stack wunns du?",
+       "en": "Which floor do you live on?",
+       "also": [
+        "What floor do you live on?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Wouhi muss du d’Brennholz droen?",
+       "en": "Where do you have to carry the firewood?",
+       "also": [
+        "Where do you have to carry the firewood to?",
+        "Where must you carry the firewood?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Wouhi lees du d’Brennholz?",
+       "en": "Where are you putting the firewood?",
+       "also": [
+        "Where do you put the firewood?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Wat stéchs du un?",
+       "en": "What are you lighting?",
+       "also": [
+        "What do you light?"
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Wat brennt hell?",
+       "en": "What is burning brightly?",
+       "also": [
+        "What burns brightly?"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

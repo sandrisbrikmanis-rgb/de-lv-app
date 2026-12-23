@@ -1,0 +1,780 @@
+{
+ "id": "lesson10",
+ "title": "Lektioun 10",
+ "subtitle": "be, can, Gesondheet, Alter a Beruffer",
+ "intro": "Zéngt Lektioun: be, can, d’Forme vum Imperativ, Gesondheet, Alter a Beruffer.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / Sätz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I am healthy.",
+       "lv": "Ech si gesond."
+      },
+      {
+       "id": "d.2",
+       "en": "You are healthy.",
+       "lv": "Du bass gesond."
+      },
+      {
+       "id": "d.3",
+       "en": "He is healthy.",
+       "lv": "Hien ass gesond."
+      },
+      {
+       "id": "d.4",
+       "en": "She is healthy.",
+       "lv": "Si ass gesond."
+      },
+      {
+       "id": "d.5",
+       "en": "The child is healthy.",
+       "lv": "D’Kand ass gesond."
+      },
+      {
+       "id": "d.6",
+       "en": "We are healthy.",
+       "lv": "Mir si gesond."
+      },
+      {
+       "id": "d.7",
+       "en": "You are healthy.",
+       "lv": "Dir sidd gesond."
+      },
+      {
+       "id": "d.8",
+       "en": "They are healthy.",
+       "lv": "Si si gesond."
+      },
+      {
+       "id": "d.9",
+       "en": "I can work.",
+       "lv": "Ech ka schaffen."
+      },
+      {
+       "id": "d.10",
+       "en": "You can work.",
+       "lv": "Du kanns schaffen."
+      },
+      {
+       "id": "d.11",
+       "en": "He can work.",
+       "lv": "Hie ka schaffen."
+      },
+      {
+       "id": "d.12",
+       "en": "She can work.",
+       "lv": "Si ka schaffen."
+      },
+      {
+       "id": "d.13",
+       "en": "The child can work.",
+       "lv": "D’Kand ka schaffen."
+      },
+      {
+       "id": "d.14",
+       "en": "We can work.",
+       "lv": "Mir kënne schaffen."
+      },
+      {
+       "id": "d.15",
+       "en": "You can work.",
+       "lv": "Dir kënnt schaffen."
+      },
+      {
+       "id": "d.16",
+       "en": "They can work.",
+       "lv": "Si kënne schaffen."
+      },
+      {
+       "id": "d.17",
+       "en": "Oscar, stay healthy!",
+       "lv": "Oscar, bleif gesond!"
+      },
+      {
+       "id": "d.18",
+       "en": "Oscar and Frank, stay healthy!",
+       "lv": "Oscar a Frank, bleift gesond!"
+      },
+      {
+       "id": "d.19",
+       "en": "Mrs Miller, stay healthy!",
+       "lv": "Madame Miller, bleift gesond!"
+      },
+      {
+       "id": "d.20",
+       "en": "I am a boy.",
+       "lv": "Ech sinn e Jong."
+      },
+      {
+       "id": "d.21",
+       "en": "You are a girl.",
+       "lv": "Du bass e Meedchen."
+      },
+      {
+       "id": "d.22",
+       "en": "He is a pupil.",
+       "lv": "Hien ass Schüler."
+      },
+      {
+       "id": "d.23",
+       "en": "She is a pupil.",
+       "lv": "Si ass Schülerin."
+      },
+      {
+       "id": "d.24",
+       "en": "What is the teacher? The teacher is a man.",
+       "lv": "Wat ass de Léierer? De Léierer ass e Mann."
+      },
+      {
+       "id": "d.25",
+       "en": "Who is a man? The teacher is a man.",
+       "lv": "Wien ass e Mann? De Léierer ass e Mann."
+      },
+      {
+       "id": "d.26",
+       "en": "What is the teacher? The teacher is a woman.",
+       "lv": "Wat ass d’Léierin? D’Léierin ass eng Fra."
+      },
+      {
+       "id": "d.27",
+       "en": "Who is a woman? The teacher is a woman.",
+       "lv": "Wien ass eng Fra? D’Léierin ass eng Fra."
+      },
+      {
+       "id": "d.28",
+       "en": "Who is healthy? I am healthy. We are healthy.",
+       "lv": "Wien ass gesond? Ech si gesond. Mir si gesond."
+      },
+      {
+       "id": "d.29",
+       "en": "Is Grandfather healthy? No, Grandfather is ill. He cannot work.",
+       "lv": "Ass de Bopa gesond? Nee, de Bopa ass krank. Hie kann net schaffen."
+      },
+      {
+       "id": "d.30",
+       "en": "Grandmother is healthy. She can work.",
+       "lv": "D’Bomi ass gesond. Si ka schaffen."
+      },
+      {
+       "id": "d.31",
+       "en": "Jack and Frank, are you healthy? Yes, we are healthy. We can study hard.",
+       "lv": "Jack a Frank, sidd dir gesond? Jo, mir si gesond. Mir kënne fläisseg léieren."
+      },
+      {
+       "id": "d.32",
+       "en": "All the children are healthy. They can study hard.",
+       "lv": "All d’Kanner si gesond. Si kënne fläisseg léieren."
+      },
+      {
+       "id": "d.33",
+       "en": "Adam, how old are you? I am ten years old.",
+       "lv": "Adam, wéi al bass du? Ech sinn zéng Joer al."
+      },
+      {
+       "id": "d.34",
+       "en": "How old is Anna? Anna is eight years old.",
+       "lv": "Wéi al ass d’Anna? D’Anna ass aacht Joer al."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "healthy",
+       "lv": "gesond",
+       "ipa": "HÉLthi"
+      },
+      {
+       "id": "v.2",
+       "en": "I am healthy",
+       "lv": "ech si gesond",
+       "ipa": "ai äm HÉLthi"
+      },
+      {
+       "id": "v.3",
+       "en": "you are",
+       "lv": "du bass",
+       "ipa": "juu aa"
+      },
+      {
+       "id": "v.4",
+       "en": "we are",
+       "lv": "mir sinn",
+       "ipa": "uii aa"
+      },
+      {
+       "id": "v.5",
+       "en": "you are",
+       "lv": "dir sidd",
+       "ipa": "juu aa"
+      },
+      {
+       "id": "v.6",
+       "en": "can",
+       "lv": "kënnen",
+       "ipa": "kän"
+      },
+      {
+       "id": "v.7",
+       "en": "I can",
+       "lv": "ech kann",
+       "ipa": "ai kän"
+      },
+      {
+       "id": "v.8",
+       "en": "you can",
+       "lv": "du kanns",
+       "ipa": "juu kän"
+      },
+      {
+       "id": "v.9",
+       "en": "he can",
+       "lv": "hie kann",
+       "ipa": "hii kän"
+      },
+      {
+       "id": "v.10",
+       "en": "we can",
+       "lv": "mir kënnen",
+       "ipa": "uii kän"
+      },
+      {
+       "id": "v.11",
+       "en": "you can",
+       "lv": "dir kënnt",
+       "ipa": "juu kän"
+      },
+      {
+       "id": "v.12",
+       "en": "they can",
+       "lv": "si kënnen",
+       "ipa": "dhéi kän"
+      },
+      {
+       "id": "v.12a",
+       "en": "he cannot",
+       "lv": "hie kann net",
+       "ipa": "hii KÄnot"
+      },
+      {
+       "id": "v.13",
+       "en": "stay healthy!",
+       "lv": "bleif gesond!",
+       "ipa": "sstéi HÉLthi"
+      },
+      {
+       "id": "v.14",
+       "en": "stay healthy!",
+       "lv": "bleift gesond!",
+       "ipa": "sstéi HÉLthi"
+      },
+      {
+       "id": "v.15",
+       "en": "stay healthy!",
+       "lv": "bleift gesond! (héiflech)",
+       "ipa": "sstéi HÉLthi"
+      },
+      {
+       "id": "v.16",
+       "en": "the boy",
+       "lv": "de Jong",
+       "ipa": "dhë boi"
+      },
+      {
+       "id": "v.17",
+       "en": "the man",
+       "lv": "de Mann",
+       "ipa": "dhë män"
+      },
+      {
+       "id": "v.18",
+       "en": "the woman",
+       "lv": "d’Fra",
+       "ipa": "dhë UUmën"
+      },
+      {
+       "id": "v.19",
+       "en": "the grandfather",
+       "lv": "de Bopa",
+       "ipa": "dhë GRÄNfaadha"
+      },
+      {
+       "id": "v.20",
+       "en": "the grandmother",
+       "lv": "d’Bomi",
+       "ipa": "dhë GRÄNmadha"
+      },
+      {
+       "id": "v.20a",
+       "lv": "Wann ee *Grandfather* oder *Grandmother* wéi en Numm fir een aus der eegener Famill benotzt, steet keen Artikel an et schreift ee se grouss: *Grandfather is old.* — De Bopa ass al."
+      },
+      {
+       "id": "v.21",
+       "en": "ill",
+       "lv": "krank",
+       "ipa": "il"
+      },
+      {
+       "id": "v.22",
+       "en": "hard-working",
+       "lv": "fläisseg",
+       "ipa": "haad UÖÖking"
+      },
+      {
+       "id": "v.23",
+       "en": "hard",
+       "lv": "fläisseg",
+       "ipa": "haad"
+      },
+      {
+       "id": "v.24",
+       "en": "study",
+       "lv": "léieren",
+       "ipa": "SSTAdi"
+      },
+      {
+       "id": "v.25",
+       "en": "old",
+       "lv": "al",
+       "ipa": "ould"
+      },
+      {
+       "id": "v.26",
+       "en": "the year",
+       "lv": "d’Joer",
+       "ipa": "dhë jia"
+      },
+      {
+       "id": "v.27",
+       "en": "the years",
+       "lv": "d’Joren",
+       "ipa": "dhë jias"
+      },
+      {
+       "id": "v.28",
+       "en": "how old are you?",
+       "lv": "wéi al bass du?",
+       "ipa": "hau ould aa juu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Matzen am Saz schwätzt een *can* schwaach aus, bal (kën): *I can work.* D’Negatioun *can't* schwätzt ee kloer a laang aus: (kaant)."
+      },
+      {
+       "id": "i.2",
+       "lv": "D’Buschtawen th hunn zwee Lauter: e stëmmlosen am Wuert *healthy* (HÉLthi) an e stëmmhaften am Wuert *grandfather* (GRÄNfaadha). D’Zongespëtzt ass allkéiers un den ieweschten Zänn."
+      },
+      {
+       "id": "i.3",
+       "lv": "Am Wuert *woman* schwätzt een den o aus wéi e kuerzen u: (UUmën). De Plural ass *women* (UImin) — Fraen."
+      },
+      {
+       "id": "i.4",
+       "lv": "De Buschtaw y um Enn vu méi laange Wierder schwätzt ee meeschtens aus wéi i: *healthy* (HÉLthi), *study* (SSTAdi), *very* (WÉri)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "*be* — sinn",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "„Sinn“ ass op Englesch d’Verb *be*. Et benotzt een et ëmmer: fir ze soen, wat een ass, wéi een ass a wou een ass. *be* ass onreegelméisseg, dofir muss een d’Forme gutt léieren. D’Verb däerf een net ewechloossen: *He is ill.* — Hien ass krank."
+      }
+     ]
+    },
+    {
+     "title": "*be* — Present",
+     "id": "g-ser",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I am",
+       "lv": "ech sinn"
+      },
+      {
+       "id": "g2.2",
+       "en": "you are",
+       "lv": "du bass"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she is",
+       "lv": "hien / si ass"
+      },
+      {
+       "id": "g2.4",
+       "en": "we are",
+       "lv": "mir sinn"
+      },
+      {
+       "id": "g2.5",
+       "en": "you are",
+       "lv": "dir sidd"
+      },
+      {
+       "id": "g2.6",
+       "en": "they are",
+       "lv": "si sinn"
+      }
+     ]
+    },
+    {
+     "title": "*be* — Negatioun",
+     "id": "g-estar",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Hannert *am*, *is* oder *are* kënnt *not*. A Klamere steet déi kuerz Form, déi een am Gespréich benotzt."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am not (I'm not)",
+       "lv": "ech sinn net"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are not (you aren't)",
+       "lv": "du bass net"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is not (he / she isn't)",
+       "lv": "hien / si ass net"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are not (we aren't)",
+       "lv": "mir sinn net"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are not (you aren't)",
+       "lv": "dir sidd net"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are not (they aren't)",
+       "lv": "si sinn net"
+      }
+     ]
+    },
+    {
+     "title": "*be* — Imperativ",
+     "id": "g-imp",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "Be good!",
+       "lv": "Sief brav! Sidd brav!"
+      },
+      {
+       "id": "g4.2",
+       "lv": "Fir de Wonsch „bleif gesond!“ passt op Englesch d’Verb *stay* (bleiwen): *Stay healthy!*"
+      }
+     ]
+    },
+    {
+     "title": "*can* — kënnen",
+     "id": "g-poder",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*can* ass fir all d’Persounen d’selwecht: no *he* a *she* gëtt et keng Endung -s. Hannert *can* steet d’Grondform vum Verb ouni *to*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I can",
+       "lv": "ech kann"
+      },
+      {
+       "id": "g5.3",
+       "en": "you can",
+       "lv": "du kanns"
+      },
+      {
+       "id": "g5.4",
+       "en": "he / she can",
+       "lv": "hien / si kann"
+      },
+      {
+       "id": "g5.5",
+       "en": "we can",
+       "lv": "mir kënnen"
+      },
+      {
+       "id": "g5.6",
+       "en": "you can",
+       "lv": "dir kënnt"
+      },
+      {
+       "id": "g5.7",
+       "en": "they can",
+       "lv": "si kënnen"
+      },
+      {
+       "id": "g5.8",
+       "lv": "D’Negatioun ass *cannot* (an engem Wuert geschriwwen), am Gespréich *can't*. An der Fro steet *can* virun der Persoun, *do* brauch een net."
+      },
+      {
+       "id": "g5.9",
+       "en": "He cannot work. Can he work?",
+       "lv": "Hie kann net schaffen. Kann hie schaffen?"
+      }
+     ]
+    },
+    {
+     "title": "Alter",
+     "id": "g-age",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Wéi am Lëtzebuergesche benotzt een op Englesch fir den Alter *be*, net *have*: *I am ten years old.* — Ech sinn zéng Joer al. Kuerz kann een och *I am ten.* soen."
+      },
+      {
+       "id": "g6.2",
+       "en": "How old are you?",
+       "lv": "Wéi al bass du?"
+      },
+      {
+       "id": "g6.3",
+       "en": "He is one year old.",
+       "lv": "Hien ass ee Joer al."
+      }
+     ]
+    },
+    {
+     "title": "Beruffer mat *a* oder *an*",
+     "id": "g-jobs",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Wann ee seet, wat ee vu Beruff ass, muss am Singular *a* oder *an* virum Wuert stoen. Am Plural steet keen Artikel."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is a worker. She is a teacher.",
+       "lv": "Hien ass Aarbechter. Si ass Léierin."
+      },
+      {
+       "id": "g7.3",
+       "en": "She is an engineer.",
+       "lv": "Si ass Ingenieurin."
+      },
+      {
+       "id": "g7.4",
+       "en": "They are bakers.",
+       "lv": "Si si Bäcker."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Englesch. Op der Kaart gesäis du duerno d’Äntwert.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Bass du gesond?",
+       "en": "Are you healthy?",
+       "also": [
+        "Are you well?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Jo, ech si gesond.",
+       "en": "Yes, I am healthy.",
+       "also": [
+        "Yes, I'm healthy.",
+        "Yes, I am well.",
+        "Yes, I'm well."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ass de Paul gesond?",
+       "en": "Is Paul healthy?",
+       "also": [
+        "Is Paul well?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Nee, de Paul ass net gesond, hien ass krank.",
+       "en": "No, Paul is not healthy; he is ill.",
+       "also": [
+        "No, Paul isn't healthy; he's ill.",
+        "No, Paul is not well; he is ill.",
+        "No, Paul isn't well; he's ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kann hie schaffen?",
+       "en": "Can he work?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Nee, hie kann net schaffen.",
+       "en": "No, he cannot work.",
+       "also": [
+        "No, he can't work."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ass de Bopa al?",
+       "en": "Is Grandfather old?",
+       "also": [
+        "Is the grandfather old?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jo, hien ass ganz al.",
+       "en": "Yes, he is very old.",
+       "also": [
+        "Yes, he's very old."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "De Bopa an d’Bomi si ganz al.",
+       "en": "Grandfather and Grandmother are very old.",
+       "also": [
+        "The grandfather and the grandmother are very old."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Wéi al ass den Adam?",
+       "en": "How old is Adam?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Den Adam ass néng Joer al.",
+       "en": "Adam is nine years old.",
+       "also": [
+        "Adam is nine."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Wie bass du?",
+       "en": "Who are you?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ech sinn e Mann.",
+       "en": "I am a man.",
+       "also": [
+        "I'm a man."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ass hien e Léierer?",
+       "en": "Is he a teacher?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Nee, hien ass en Aarbechter.",
+       "en": "No, he is a worker.",
+       "also": [
+        "No, he's a worker."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Wat ass de Léierer?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "De Léierer ass e Mann.",
+       "en": "The teacher is a man."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Wat ass d’Léierin?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "D’Léierin ass eng Fra.",
+       "en": "The teacher is a woman."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Wie ka schaffen?",
+       "en": "Who can work?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Mir kënnen all schaffen.",
+       "en": "We can all work.",
+       "also": [
+        "We all can work.",
+        "All of us can work."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

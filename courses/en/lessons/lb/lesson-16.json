@@ -1,0 +1,829 @@
+{
+ "id": "lesson16",
+ "title": "Lektioun 16",
+ "subtitle": "wiem? — who … to?, give, come closer",
+ "intro": "Siechzéngt Lektioun: wiem? (who … to?), give (ginn, schenken), belong to, come closer to an Exercicer.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Liesen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is the father giving a book to?",
+       "lv": "Wiem schenkt de Papp e Buch?"
+      },
+      {
+       "id": "d.2",
+       "en": "The father is giving his son a book.",
+       "lv": "De Papp schenkt dem Jong e Buch."
+      },
+      {
+       "id": "d.3",
+       "en": "The father is giving his sons books.",
+       "lv": "De Papp schenkt de Jonge Bicher."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the mother coming closer to?",
+       "lv": "Bei wie kënnt d’Mamm méi no?"
+      },
+      {
+       "id": "d.5",
+       "en": "The mother is coming closer to her daughter.",
+       "lv": "D’Mamm kënnt méi no bei d’Duechter."
+      },
+      {
+       "id": "d.6",
+       "en": "The mother is coming closer to her daughters.",
+       "lv": "D’Mamm kënnt méi no bei d’Duechteren."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the farmer giving bread and milk to?",
+       "lv": "Wiem gëtt d’Bäierin Brout a Mëllech?"
+      },
+      {
+       "id": "d.8",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "D’Bäierin gëtt dem Kand Brout a Mëllech."
+      },
+      {
+       "id": "d.9",
+       "en": "The farmer is giving the children bread and milk.",
+       "lv": "D’Bäierin gëtt de Kanner Brout a Mëllech."
+      },
+      {
+       "id": "d.10",
+       "en": "Who do the children obey?",
+       "lv": "Wiem follegen d’Kanner?"
+      },
+      {
+       "id": "d.11",
+       "en": "They obey their parents.",
+       "lv": "Si follegen den Elteren."
+      },
+      {
+       "id": "d.12",
+       "en": "Who does the dog obey?",
+       "lv": "Wiem follegt den Hond?"
+      },
+      {
+       "id": "d.13",
+       "en": "The dog obeys the farmer.",
+       "lv": "Den Hond follegt dem Bauer."
+      },
+      {
+       "id": "d.14",
+       "en": "Who do the fields, the meadows and the forests belong to?",
+       "lv": "Wiem gehéieren d’Felder, d’Wisen an d’Bëscher?"
+      },
+      {
+       "id": "d.15",
+       "en": "The fields, the meadows and the forests belong to the farmers.",
+       "lv": "D’Felder, d’Wisen an d’Bëscher gehéieren de Baueren an de Bäierinnen."
+      },
+      {
+       "id": "d.16",
+       "en": "Who is the dog following?",
+       "lv": "Wiem geet den Hond no?"
+      },
+      {
+       "id": "d.17",
+       "en": "The dog is following the hunter.",
+       "lv": "Den Hond geet dem Jeeër no."
+      },
+      {
+       "id": "d.18",
+       "en": "The dog is loyal to the hunter.",
+       "lv": "Den Hond ass dem Jeeër trei."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who … to?",
+       "lv": "wiem?",
+       "ipa": "huu … tu"
+      },
+      {
+       "id": "v.2",
+       "en": "give (as a present)",
+       "lv": "schenken",
+       "ipa": "giw (äs ë PRÉsnt)"
+      },
+      {
+       "id": "v.3",
+       "en": "to the son",
+       "lv": "dem Jong",
+       "ipa": "tu dhë ssan"
+      },
+      {
+       "id": "v.4",
+       "en": "to the sons",
+       "lv": "de Jongen",
+       "ipa": "tu dhë ssans"
+      },
+      {
+       "id": "v.5",
+       "en": "come closer (to)",
+       "lv": "méi no kommen",
+       "ipa": "kam KLOUssa (tu)"
+      },
+      {
+       "id": "v.6",
+       "en": "I come closer",
+       "lv": "ech komme méi no",
+       "ipa": "ai kam KLOUssa"
+      },
+      {
+       "id": "v.7",
+       "en": "you come closer",
+       "lv": "du kënns méi no",
+       "ipa": "juu kam KLOUssa"
+      },
+      {
+       "id": "v.8",
+       "en": "give",
+       "lv": "ginn",
+       "ipa": "giw"
+      },
+      {
+       "id": "v.9",
+       "en": "I give",
+       "lv": "ech ginn",
+       "ipa": "ai giw"
+      },
+      {
+       "id": "v.10",
+       "en": "you give",
+       "lv": "du gëss",
+       "ipa": "juu giw"
+      },
+      {
+       "id": "v.11",
+       "en": "he gives",
+       "lv": "hie gëtt",
+       "ipa": "hii giws"
+      },
+      {
+       "id": "v.12",
+       "en": "the farmer",
+       "lv": "d’Bäierin",
+       "ipa": "dhë FAAma"
+      },
+      {
+       "id": "v.13",
+       "en": "the bread",
+       "lv": "d’Brout",
+       "ipa": "dhë bréd"
+      },
+      {
+       "id": "v.14",
+       "en": "the milk",
+       "lv": "d’Mëllech",
+       "ipa": "dhë milk"
+      },
+      {
+       "id": "v.15",
+       "en": "obey",
+       "lv": "follegen",
+       "ipa": "ëBÉI"
+      },
+      {
+       "id": "v.16",
+       "en": "the farmer",
+       "lv": "de Bauer",
+       "ipa": "dhë FAAma"
+      },
+      {
+       "id": "v.17",
+       "en": "belong to",
+       "lv": "gehéieren",
+       "ipa": "biLONG tu"
+      },
+      {
+       "id": "v.18",
+       "en": "the field",
+       "lv": "d’Feld",
+       "ipa": "dhë fiild"
+      },
+      {
+       "id": "v.19",
+       "en": "the fields",
+       "lv": "d’Felder",
+       "ipa": "dhë fiilds"
+      },
+      {
+       "id": "v.20",
+       "en": "the meadow",
+       "lv": "d’Wiss",
+       "ipa": "dhë MÉdou"
+      },
+      {
+       "id": "v.21",
+       "en": "the meadows",
+       "lv": "d’Wisen",
+       "ipa": "dhë MÉdous"
+      },
+      {
+       "id": "v.22",
+       "en": "the forest",
+       "lv": "de Bësch",
+       "ipa": "dhë FOrisst"
+      },
+      {
+       "id": "v.23",
+       "en": "the forests",
+       "lv": "d’Bëscher",
+       "ipa": "dhë FOrisstss"
+      },
+      {
+       "id": "v.24",
+       "en": "the farmer",
+       "lv": "de Bauer",
+       "ipa": "dhë FAAma"
+      },
+      {
+       "id": "v.25",
+       "en": "the farmer",
+       "lv": "d’Bäierin",
+       "ipa": "dhë FAAma"
+      },
+      {
+       "id": "v.32",
+       "lv": "Bauer a Bäierin sinn op Englesch een an datselwecht Wuert: *farmer*."
+      },
+      {
+       "id": "v.26",
+       "en": "follow",
+       "lv": "nogoen",
+       "ipa": "FOlou"
+      },
+      {
+       "id": "v.27",
+       "en": "the hunter",
+       "lv": "de Jeeër",
+       "ipa": "dhë HANta"
+      },
+      {
+       "id": "v.28",
+       "en": "loyal",
+       "lv": "trei",
+       "ipa": "LOIël"
+      },
+      {
+       "id": "v.29",
+       "en": "him, her",
+       "lv": "him, hir",
+       "ipa": "him, höö"
+      },
+      {
+       "id": "v.30",
+       "en": "them",
+       "lv": "hinnen",
+       "ipa": "dhém"
+      },
+      {
+       "id": "v.31",
+       "en": "the parents",
+       "lv": "d’Elteren",
+       "ipa": "dhë PÉArëntss"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "Wiem? — *who … to?*",
+     "id": "g-kam",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Am Englesche gëtt et fir „wiem?“ keng eege Form wéi „dem“, „der“ oder „engem“. Nëmmen de Besëtz huet eng Endung: *'s*. „Wiem?“ weist d’Wuertstellung oder d’Präpositioun *to*. An der Fro steet *to* meeschtens um Enn vum Saz."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is the farmer giving bread to?",
+       "lv": "Wiem gëtt d’Bäierin Brout?"
+      },
+      {
+       "id": "g1.3",
+       "en": "The farmer is giving the child bread.",
+       "lv": "D’Bäierin gëtt dem Kand Brout."
+      }
+     ]
+    },
+    {
+     "title": "Singular",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Mat *to* ännert sech nëmmen dat, wat virum Substantiv steet. D’Wuert selwer bleift d’selwecht."
+      },
+      {
+       "id": "g2.1",
+       "en": "the son → to the son",
+       "lv": "de Jong → dem Jong"
+      },
+      {
+       "id": "g2.2",
+       "en": "the daughter → to the daughter",
+       "lv": "d’Duechter → der Duechter"
+      },
+      {
+       "id": "g2.3",
+       "en": "the child → to the child",
+       "lv": "d’Kand → dem Kand"
+      },
+      {
+       "id": "g2.4",
+       "en": "a son → to a son",
+       "lv": "e Jong → engem Jong"
+      },
+      {
+       "id": "g2.5",
+       "en": "a mother → to a mother",
+       "lv": "eng Mamm → enger Mamm"
+      }
+     ]
+    },
+    {
+     "title": "Plural",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Am Plural ass et genee esou."
+      },
+      {
+       "id": "g3.1",
+       "en": "the sons → to the sons",
+       "lv": "d’Jongen → de Jongen"
+      },
+      {
+       "id": "g3.2",
+       "en": "the daughters → to the daughters",
+       "lv": "d’Duechteren → den Duechteren"
+      },
+      {
+       "id": "g3.3",
+       "en": "the children → to the children",
+       "lv": "d’Kanner → de Kanner"
+      }
+     ]
+    },
+    {
+     "title": "Zwou Wuertstellungen",
+     "id": "g-kartiba",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "No *give* gëtt et zwou Méiglechkeeten. Nennt ee fir d’éischt, wiem ee gëtt, da steet keen *to*. Nennt ee fir d’éischt, wat ee gëtt, da steet *to* virum Mënsch."
+      },
+      {
+       "id": "g4.2",
+       "en": "The father is giving his son a book.",
+       "lv": "De Papp schenkt dem Jong e Buch. (wiem + wat)"
+      },
+      {
+       "id": "g4.3",
+       "en": "The father is giving a book to his son.",
+       "lv": "De Papp schenkt dem Jong e Buch. (wat + *to* + wiem)"
+      },
+      {
+       "id": "g4.4",
+       "en": "The father is giving him a book.",
+       "lv": "De Papp schenkt him e Buch."
+      },
+      {
+       "id": "g4.5",
+       "lv": "Op Lëtzebuergesch geet „dem Jong“ duer, mee op Englesch seet ee meeschtens, wiem säi Jong et ass: *his son*, *her daughter*, *their parents*."
+      }
+     ]
+    },
+    {
+     "title": "Mat *to* oder ouni *to*?",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "„Wiem?“ ass net ëmmer *to*. Dës Wierder muss een zesumme mat *to* oder ouni „to“ léieren."
+      },
+      {
+       "id": "g5.2",
+       "en": "belong to, come closer to, be loyal to",
+       "lv": "gehéieren, méi no kommen, trei sinn — mat *to*"
+      },
+      {
+       "id": "g5.3",
+       "en": "obey, follow",
+       "lv": "follegen, nogoen — ouni *to*"
+      },
+      {
+       "id": "g5.4",
+       "en": "The father is calling his son.",
+       "lv": "De Papp rifft de Jong."
+      },
+      {
+       "id": "g5.5",
+       "en": "The father is coming closer to his son.",
+       "lv": "De Papp kënnt méi no bei de Jong."
+      }
+     ]
+    },
+    {
+     "title": "*give* — ginn",
+     "id": "g-give",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*give* bedeit souwuel „ginn“ wéi och „schenken“. Wëll ee kloer soen, datt et e Kaddo ass, setzt een *as a present* derbäi."
+      },
+      {
+       "id": "g6.1",
+       "en": "I give",
+       "lv": "ech ginn"
+      },
+      {
+       "id": "g6.2",
+       "en": "you give",
+       "lv": "du gëss"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she gives",
+       "lv": "hien / si gëtt"
+      },
+      {
+       "id": "g6.4",
+       "en": "we give",
+       "lv": "mir ginn"
+      },
+      {
+       "id": "g6.5",
+       "en": "you give",
+       "lv": "dir gitt"
+      },
+      {
+       "id": "g6.6",
+       "en": "they give",
+       "lv": "si ginn"
+      }
+     ]
+    },
+    {
+     "title": "*come closer* — méi no kommen",
+     "id": "g-closer",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Wuertwiertlech ass dat „méi no kommen“. Nëmmen *come* ännert sech; virum Mënsch oder der Saach steet *to*."
+      },
+      {
+       "id": "g7.1",
+       "en": "I come closer",
+       "lv": "ech komme méi no"
+      },
+      {
+       "id": "g7.2",
+       "en": "you come closer",
+       "lv": "du kënns méi no"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she comes closer",
+       "lv": "hien / si kënnt méi no"
+      },
+      {
+       "id": "g7.4",
+       "en": "we come closer",
+       "lv": "mir komme méi no"
+      },
+      {
+       "id": "g7.5",
+       "en": "you come closer",
+       "lv": "dir kommt méi no"
+      },
+      {
+       "id": "g7.6",
+       "en": "they come closer",
+       "lv": "si komme méi no"
+      }
+     ]
+    },
+    {
+     "title": "Wou en -s drukënnt",
+     "id": "g-s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "I follow, you follow, he follows",
+       "lv": "nogoen"
+      },
+      {
+       "id": "g8.2",
+       "en": "I obey, you obey, he obeys",
+       "lv": "follegen (virum y steet e Vokal, dofir bleift den y)"
+      },
+      {
+       "id": "g8.3",
+       "en": "it belongs, they belong",
+       "lv": "gehéieren"
+      },
+      {
+       "id": "g8.4",
+       "lv": "*belong* benotzt een net mat -ing: *The forest belongs to the farmer.* — De Bësch gehéiert dem Bauer."
+      }
+     ]
+    },
+    {
+     "title": "Ouni Artikel",
+     "id": "g-bez",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Stoffer a vill Liewensmëttel, zum Beispill Brout a Mëllech, kann een net zielen, dofir steet keen *a* virdrun (awer: *an apple*). Geet et ëm Brout oder Mëllech am Allgemengen, steet och keen *the*."
+      },
+      {
+       "id": "g9.2",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "D’Bäierin gëtt dem Kand Brout a Mëllech."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "D’Buschtawen ow um Enn vum Wuert schwätzt een dacks aus wéi ou: *meadow* (MÉdou), *follow* (FOlou)."
+      },
+      {
+       "id": "i.2",
+       "lv": "D’Buschtawen ea kënnen och wéi e kuerzen e klénge: *bread* (bréd), *meadow* (MÉdou)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Am Wuert *closer* ass den s stëmmlos (ss), net stëmmhaft (s): *closer* (KLOUssa)."
+      },
+      {
+       "id": "i.4",
+       "lv": "D’Buschtawen ie matzen am Wuert kléngen dacks wéi e laangen i (ii): *field* (fiild)."
+      },
+      {
+       "id": "i.5",
+       "lv": "D’Buschtawen ey am Wuert *obey* klénge wéi éi: *obey* (ëBÉI)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercice",
+   "intro": "No *call* (ruffen) nennt een de Mënsch direkt. No *come closer* (méi no kommen) brauch een *to*.",
+   "groups": [
+    {
+     "title": "Setz *the* oder *to the* an",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The father is calling ... man.",
+       "answer": "The father is calling the man."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "The father is coming closer ... farmer.",
+       "answer": "The father is coming closer to the farmer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The father is calling ... woman.",
+       "answer": "The father is calling the woman."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The father is calling ... child.",
+       "answer": "The father is calling the child."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The father is coming closer ... daughter.",
+       "answer": "The father is coming closer to the daughter."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The father is coming closer ... teacher.",
+       "answer": "The father is coming closer to the teacher."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The father is calling ... son.",
+       "answer": "The father is calling the son."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The father is coming closer ... carpenter.",
+       "answer": "The father is coming closer to the carpenter."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The father is calling ... young woman.",
+       "answer": "The father is calling the young woman."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The father is calling ... teacher.",
+       "answer": "The father is calling the teacher."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "The father is coming closer ... girl.",
+       "answer": "The father is coming closer to the girl."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "The father is calling ... aunt.",
+       "answer": "The father is calling the aunt."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "The father is coming closer ... hunter.",
+       "answer": "The father is coming closer to the hunter."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The father is calling ... farmer.",
+       "answer": "The father is calling the farmer."
+      }
+     ]
+    },
+    {
+     "title": "Setz d’Wierder an de Plural",
+     "items": [
+      {
+       "id": "u.1",
+       "en": "The father is calling the man, the woman, the child, the son, the young woman, the aunt. → The father is calling the men, the women, the children, the sons, the young women, the aunts.",
+       "lv": "Singular → Plural"
+      },
+      {
+       "id": "u.2",
+       "en": "The father is coming closer to the farmer, the daughter, the teacher, the carpenter, the girl, the hunter. → The father is coming closer to the farmers, the daughters, the teachers, the carpenters, the girls, the hunters.",
+       "lv": "Singular → Plural"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Englesch. Op der Kaart gesäis du duerno d’Äntwert. Fir Mann a Fra gëtt et op Englesch ee Wuert: Baueren a Bäierinnen — *the farmers*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wie rifft de Papp (Objet)?",
+       "en": "Who is the father calling?",
+       "also": [
+        "Who's the father calling?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hie rifft de Jong an d’Duechter.",
+       "en": "He is calling his son and his daughter.",
+       "also": [
+        "He's calling his son and his daughter.",
+        "He is calling his son and daughter.",
+        "He is calling the son and the daughter."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wiem gehéiert dëse Bësch?",
+       "en": "Who does this forest belong to?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Dëse Bësch gehéiert dem Bauer.",
+       "en": "This forest belongs to the farmer."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Wiem follegt den Hond?",
+       "en": "Who does the dog obey?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Den Hond follegt de Baueren an de Bäierinnen.",
+       "en": "The dog obeys the farmers."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Wéi vill Hënn huet de Jeeër?",
+       "en": "How many dogs does the hunter have?",
+       "also": [
+        "How many dogs has the hunter got?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "De Jeeër huet fënnef Hënn.",
+       "en": "The hunter has five dogs.",
+       "also": [
+        "The hunter has got five dogs."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Wéi ass den Hond?",
+       "en": "What is the dog like?",
+       "also": [
+        "What's the dog like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Den Hond ass trei.",
+       "en": "The dog is loyal."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wéi sinn d’Hënn?",
+       "en": "What are the dogs like?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "D’Hënn si trei.",
+       "en": "The dogs are loyal."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Wie kënnt méi no bei d’Schüler an d’Schülerinnen?",
+       "en": "Who is coming closer to the pupils?",
+       "also": [
+        "Who's coming closer to the pupils?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "De Léierer kënnt méi no bei d’Schüler an d’Schülerinnen.",
+       "en": "The teacher is coming closer to the pupils."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,864 @@
+{
+ "id": "lesson17",
+ "title": "Lektioun 17",
+ "subtitle": "with, what … with? / who … with?, again",
+ "intro": "Siwwenzéngt Lektioun: with (mat), what … with? / who … with? (mat wat? mat wiem?), with me / with you an again (erëm).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Liesen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "The boy has a spade.",
+       "lv": "De Jong huet e Spuet."
+      },
+      {
+       "id": "d.2",
+       "en": "He wants to dig a hole.",
+       "lv": "Hie wëll e Lach gruewen."
+      },
+      {
+       "id": "d.3",
+       "en": "What is he digging the hole with?",
+       "lv": "Mat wat grueft hien d’Lach?"
+      },
+      {
+       "id": "d.4",
+       "en": "He is digging the hole with the spade.",
+       "lv": "Hie grueft d’Lach mam Spuet."
+      },
+      {
+       "id": "d.5",
+       "en": "The girl has a ball.",
+       "lv": "D’Meedchen huet e Ball."
+      },
+      {
+       "id": "d.6",
+       "en": "The girl is playing with the ball.",
+       "lv": "D’Meedche spillt mam Ball."
+      },
+      {
+       "id": "d.7",
+       "en": "She is throwing the ball.",
+       "lv": "Hatt gehäit de Ball."
+      },
+      {
+       "id": "d.8",
+       "en": "What is the girl catching the ball with?",
+       "lv": "Mat wat fänkt d’Meedchen de Ball?"
+      },
+      {
+       "id": "d.9",
+       "en": "The girl is catching the ball with her hands again.",
+       "lv": "D’Meedche fänkt de Ball erëm mat den Hänn."
+      },
+      {
+       "id": "d.10",
+       "en": "The caretaker has a broom.",
+       "lv": "De Concierge huet e Biesem."
+      },
+      {
+       "id": "d.11",
+       "en": "What is he sweeping the floor with?",
+       "lv": "Mat wat kiert hien de Buedem?"
+      },
+      {
+       "id": "d.12",
+       "en": "He is sweeping the floor with the broom.",
+       "lv": "Hie kiert de Buedem mam Biesem."
+      },
+      {
+       "id": "d.13",
+       "en": "The caretaker has a cloth.",
+       "lv": "D’Concierge huet eng Lomp."
+      },
+      {
+       "id": "d.14",
+       "en": "She is dusting with the cloth.",
+       "lv": "Si wëscht de Stëbs mat der Lomp of."
+      },
+      {
+       "id": "d.15",
+       "en": "Who is helping the caretaker?",
+       "lv": "Wien hëlleft der Concierge?"
+      },
+      {
+       "id": "d.16",
+       "en": "The sister is helping the caretaker.",
+       "lv": "D’Schwëster hëlleft der Concierge."
+      },
+      {
+       "id": "d.17",
+       "en": "The caretaker is thanking the sister.",
+       "lv": "D’Concierge seet der Schwëster merci."
+      },
+      {
+       "id": "d.18",
+       "en": "Who is the brother speaking to?",
+       "lv": "Mat wiem schwätzt de Brudder?"
+      },
+      {
+       "id": "d.19",
+       "en": "He is speaking to his friend Paul, to his friend Mary, to the girl.",
+       "lv": "Hie schwätzt mam Frënd Paul, mat der Frëndin Mary, mam Meedchen."
+      },
+      {
+       "id": "d.20",
+       "en": "He is speaking to his friends and to the girls.",
+       "lv": "Hie schwätzt mat de Frënn a Frëndinnen a mat de Meedercher."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the spade",
+       "lv": "de Spuet",
+       "ipa": "dhë sspéid"
+      },
+      {
+       "id": "v.2",
+       "en": "the hole",
+       "lv": "d’Kaul",
+       "ipa": "dhë houl"
+      },
+      {
+       "id": "v.3",
+       "en": "dig",
+       "lv": "gruewen",
+       "ipa": "dig"
+      },
+      {
+       "id": "v.4",
+       "en": "what … with?",
+       "lv": "mat wat? (fir Saachen)",
+       "ipa": "uot … uidh"
+      },
+      {
+       "id": "v.5",
+       "en": "the ball",
+       "lv": "de Ball",
+       "ipa": "dhë bool"
+      },
+      {
+       "id": "v.6",
+       "en": "throw",
+       "lv": "geheien",
+       "ipa": "throu"
+      },
+      {
+       "id": "v.7",
+       "en": "catch",
+       "lv": "fänken, opfänken",
+       "ipa": "kätsch"
+      },
+      {
+       "id": "v.8",
+       "en": "catch again",
+       "lv": "erëm fänken",
+       "ipa": "kätsch ëGÉN"
+      },
+      {
+       "id": "v.9",
+       "en": "again",
+       "lv": "erëm",
+       "ipa": "ëGÉN"
+      },
+      {
+       "id": "v.10",
+       "en": "the caretaker",
+       "lv": "de Concierge (an der Schoul)",
+       "ipa": "dhë KÉAtéika"
+      },
+      {
+       "id": "v.11",
+       "en": "the caretaker",
+       "lv": "d’Concierge (an der Schoul)",
+       "ipa": "dhë KÉAtéika"
+      },
+      {
+       "id": "v.12",
+       "en": "the broom",
+       "lv": "de Biesem",
+       "ipa": "dhë bruum"
+      },
+      {
+       "id": "v.13",
+       "en": "sweep",
+       "lv": "mam Biesem kieren",
+       "ipa": "ssuiip"
+      },
+      {
+       "id": "v.14",
+       "en": "the floor",
+       "lv": "de Buedem",
+       "ipa": "dhë floo"
+      },
+      {
+       "id": "v.15",
+       "en": "the cloth",
+       "lv": "d’Lomp",
+       "ipa": "dhë kloth"
+      },
+      {
+       "id": "v.16",
+       "en": "clean, wipe",
+       "lv": "botzen, wëschen",
+       "ipa": "kliin, uaip"
+      },
+      {
+       "id": "v.17",
+       "en": "dust",
+       "lv": "de Stëbs ofwëschen",
+       "ipa": "dasst"
+      },
+      {
+       "id": "v.18",
+       "en": "help",
+       "lv": "hëllefen",
+       "ipa": "hélp"
+      },
+      {
+       "id": "v.19",
+       "en": "thank",
+       "lv": "merci soen",
+       "ipa": "thänk"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "de Frënd",
+       "ipa": "dhë frénd"
+      },
+      {
+       "id": "v.21",
+       "en": "the friend",
+       "lv": "d’Frëndin",
+       "ipa": "dhë frénd"
+      },
+      {
+       "id": "v.22",
+       "en": "the friends",
+       "lv": "d’Frënn, d’Frëndinnen",
+       "ipa": "dhë frénds"
+      },
+      {
+       "id": "v.23",
+       "en": "with",
+       "lv": "mat",
+       "ipa": "uidh"
+      },
+      {
+       "id": "v.24",
+       "en": "who … with?",
+       "lv": "mat wiem? (fir Mënschen)",
+       "ipa": "huu … uidh"
+      },
+      {
+       "id": "v.29",
+       "en": "speak to",
+       "lv": "schwätze mat",
+       "ipa": "sspiik tu"
+      },
+      {
+       "id": "v.25",
+       "en": "the dust",
+       "lv": "de Stëbs",
+       "ipa": "dhë dasst"
+      },
+      {
+       "id": "v.26",
+       "en": "the brother",
+       "lv": "de Brudder",
+       "ipa": "dhë BRAdha"
+      },
+      {
+       "id": "v.27",
+       "en": "the sister",
+       "lv": "d’Schwëster",
+       "ipa": "dhë SSISSta"
+      },
+      {
+       "id": "v.28",
+       "en": "with me, with you",
+       "lv": "mat mir, mat dir",
+       "ipa": "uidh mii, uidh juu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "*with* — mat",
+     "id": "g-with",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "D’Präpositioun *with* bedeit „mat“. D’Substantiv duerno ännert sech net: *with the spade* — mam Spuet, *with the hands* — mat den Hänn."
+      }
+     ]
+    },
+    {
+     "title": "*who … with?* / *what … with?*",
+     "id": "g-withq",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Wéi am Lëtzebuergesche gëtt et zwou Froen: *who … with?* — mat wiem? (Mënschen), *what … with?* — mat wat? (Saachen). An der Fro steet *with* meeschtens um Enn vum Saz."
+      },
+      {
+       "id": "g2.2",
+       "en": "Who is the brother playing with?",
+       "lv": "Mat wiem spillt de Brudder?"
+      },
+      {
+       "id": "g2.3",
+       "en": "What is the boy digging the hole with?",
+       "lv": "Mat wat grueft de Jong d’Lach?"
+      }
+     ]
+    },
+    {
+     "title": "Schwätze mat — *speak to*",
+     "id": "g-speak",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "No *speak* seet ee meeschtens *to*, wou op Lëtzebuergesch „mat“ steet. Et héiert een och *speak with*, virun allem an den USA."
+      },
+      {
+       "id": "g3.2",
+       "en": "Who is the brother speaking to?",
+       "lv": "Mat wiem schwätzt de Brudder?"
+      },
+      {
+       "id": "g3.3",
+       "en": "He is speaking to the girl.",
+       "lv": "Hie schwätzt mam Meedchen."
+      }
+     ]
+    },
+    {
+     "title": "*with* + Substantiv",
+     "id": "g-withl",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "with the spade",
+       "lv": "mam Spuet"
+      },
+      {
+       "id": "g4.2",
+       "en": "with the ball",
+       "lv": "mam Ball"
+      },
+      {
+       "id": "g4.3",
+       "en": "with the broom",
+       "lv": "mam Biesem"
+      },
+      {
+       "id": "g4.4",
+       "en": "with the cloth",
+       "lv": "mat der Lomp"
+      },
+      {
+       "id": "g4.5",
+       "en": "with my friend",
+       "lv": "mat mengem Frënd, mat menger Frëndin"
+      },
+      {
+       "id": "g4.6",
+       "en": "with my sister",
+       "lv": "mat menger Schwëster"
+      },
+      {
+       "id": "g4.7",
+       "en": "with my hands",
+       "lv": "mat mengen Hänn"
+      },
+      {
+       "id": "g4.8",
+       "en": "with my friends",
+       "lv": "mat menge Frënn, mat menge Frëndinnen"
+      },
+      {
+       "id": "g4.9",
+       "en": "with the girls",
+       "lv": "mat de Meedercher"
+      },
+      {
+       "id": "g4.10",
+       "lv": "Bei Kierperdeeler a Familljemembere seet een op Englesch meeschtens, wiem se gehéieren: *my*, *his*, *her*, *our*. Op Lëtzebuergesch geet den Artikel duer: *She is catching the ball with her hands.* — Si fänkt de Ball mat den Hänn."
+      }
+     ]
+    },
+    {
+     "title": "*with me*, *with you*",
+     "id": "g-withme",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "No *with* benotzt een déiselwecht Forme wéi an der Lektioun 14: *me, you, him, her, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "with me",
+       "lv": "mat mir"
+      },
+      {
+       "id": "g5.3",
+       "en": "with you",
+       "lv": "mat dir, mat iech"
+      },
+      {
+       "id": "g5.4",
+       "en": "with him, with her",
+       "lv": "mat him, mat hir"
+      },
+      {
+       "id": "g5.5",
+       "en": "with us",
+       "lv": "mat eis"
+      },
+      {
+       "id": "g5.6",
+       "en": "with them",
+       "lv": "mat hinnen"
+      },
+      {
+       "id": "g5.7",
+       "en": "Are you playing with me?",
+       "lv": "Spills du mat mir?"
+      },
+      {
+       "id": "g5.8",
+       "en": "Yes, I am playing with you.",
+       "lv": "Jo, ech spille mat dir."
+      }
+     ]
+    },
+    {
+     "title": "*again* — erëm",
+     "id": "g-again",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*again* steet meeschtens um Enn vum Saz. D’Verb *catch* kritt no *he* a *she* en -es: *catches* (KÄtschis)."
+      },
+      {
+       "id": "g6.1",
+       "en": "I catch the ball again",
+       "lv": "ech fänken de Ball erëm"
+      },
+      {
+       "id": "g6.2",
+       "en": "you catch the ball again",
+       "lv": "du fänks de Ball erëm"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she catches the ball again",
+       "lv": "hien / si fänkt de Ball erëm"
+      },
+      {
+       "id": "g6.4",
+       "en": "we catch the ball again",
+       "lv": "mir fänken de Ball erëm"
+      },
+      {
+       "id": "g6.5",
+       "en": "you catch the ball again",
+       "lv": "dir fänkt de Ball erëm"
+      },
+      {
+       "id": "g6.6",
+       "en": "they catch the ball again",
+       "lv": "si fänken de Ball erëm"
+      }
+     ]
+    },
+    {
+     "title": "Verbe mat -s an -ing",
+     "id": "g-formas",
+     "items": [
+      {
+       "id": "g7.1",
+       "en": "I throw, you throw, he throws",
+       "lv": "ech geheien, du gehäis, hie gehäit"
+      },
+      {
+       "id": "g7.2",
+       "en": "I sweep, you sweep, he sweeps",
+       "lv": "ech kieren, du kiers, hie kiert"
+      },
+      {
+       "id": "g7.3",
+       "en": "dig → he is digging",
+       "lv": "gruewen → hie grueft (elo); de g schreift een duebel"
+      },
+      {
+       "id": "g7.4",
+       "en": "wipe → she is wiping",
+       "lv": "wëschen → si wëscht (elo); den e fält ewech"
+      }
+     ]
+    },
+    {
+     "title": "*sweep* / *wipe* / *dust*",
+     "id": "g-sweep",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "All dräi bedeiten eppes propper maachen, mee si gi verschidde benotzt: mam Biesem, mat der Lomp oder fir de Stëbs."
+      },
+      {
+       "id": "g8.2",
+       "en": "sweep",
+       "lv": "mam Biesem kieren"
+      },
+      {
+       "id": "g8.3",
+       "en": "We are sweeping with the broom.",
+       "lv": "Mir kiere mam Biesem."
+      },
+      {
+       "id": "g8.4",
+       "en": "wipe; dust",
+       "lv": "mat der Lomp wëschen; de Stëbs ofwëschen"
+      },
+      {
+       "id": "g8.5",
+       "en": "We are dusting.",
+       "lv": "Mir wëschen de Stëbs of."
+      },
+      {
+       "id": "g8.6",
+       "en": "We are wiping the board.",
+       "lv": "Mir wëschen d’Tafel of."
+      }
+     ]
+    },
+    {
+     "title": "Merci soen an hëllefen",
+     "id": "g-help",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "No *help* an *thank* nennt een de Mënsch direkt, ouni *to*: *help the brother* — dem Brudder hëllefen, *thank the sister* — der Schwëster merci soen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "D’Buschtawen th kënnen op zwou Manéiere klénge. Stëmmhaft: *with* (uidh), *brother* (BRAdha). Stëmmlos: *throw* (throu), *thank* (thänk)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Um Ufank vum Wuert schwätzt ee wh meeschtens aus wéi en englesche w: *what* (uot), awer *who* schwätzt een (huu) aus."
+      },
+      {
+       "id": "i.3",
+       "lv": "Am Wuert *catch* kléngen d’Buschtawen tch wéi tsch: *catch* (kätsch)."
+      },
+      {
+       "id": "i.4",
+       "lv": "D’Buschtawen ee klénge meeschtens wéi e laangen i (ii): *sweep* (ssuiip)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Am Wuert *friend* schwätzt een den i net aus: *friend* (frénd)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercice",
+   "intro": "Äntwer am Singular, duerno am Plural.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Who does the farmer see? (the hunter, the miller, the carpenter) → The farmer sees the hunter, the miller, the carpenter. → The farmer sees the hunters, the millers, the carpenters.",
+       "lv": "Fro → Singular → Plural"
+      },
+      {
+       "id": "u.2",
+       "en": "What does the farmer see? (the broom, the spade, the garden) → The farmer sees the broom, the spade, the garden. → The farmer sees the brooms, the spades, the gardens.",
+       "lv": "Fro → Singular → Plural"
+      },
+      {
+       "id": "u.3",
+       "en": "Who is the farmer speaking to? (the cousin, the friend, the girl) → The farmer is speaking to the cousin, to the friend, to the girl. → The farmer is speaking to the cousins, to the friends, to the girls.",
+       "lv": "Fro → Singular → Plural"
+      },
+      {
+       "id": "u.4",
+       "en": "What is the farmer working with? (the spade, this axe, that saw) → The farmer is working with the spade, with this axe, with that saw. → The farmer is working with the spades, with these axes, with those saws.",
+       "lv": "Fro → Singular → Plural"
+      },
+      {
+       "id": "u.5",
+       "en": "Who is the farmer helping? (this carpenter, that woman, the young woman) → The farmer is helping this carpenter, that woman, the young woman. → The farmer is helping these carpenters, those women, the young women.",
+       "lv": "Fro → Singular → Plural"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Englesch. Op der Kaart gesäis du duerno d’Äntwert.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wat ass méi breet, d’Dier oder d’Fënster?",
+       "en": "Which is wider, the door or the window?",
+       "also": [
+        "What is wider, the door or the window?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "D’Dier ass méi breet wéi d’Fënster.",
+       "en": "The door is wider than the window."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wat wëscht d’Meedchen of?",
+       "en": "What is the girl wiping?",
+       "also": [
+        "What's the girl wiping?",
+        "What is the girl cleaning?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "D’Meedche wëscht d’Tafel of.",
+       "en": "The girl is wiping the board.",
+       "also": [
+        "The girl is cleaning the board."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mat wat wëscht d’Meedchen de Stëbs of?",
+       "en": "What is the girl dusting with?",
+       "also": [
+        "What's the girl dusting with?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Mat wiem schwätzt d’Meedchen?",
+       "en": "Who is the girl speaking to?",
+       "also": [
+        "Who's the girl speaking to?",
+        "Who is the girl talking to?",
+        "Who is the girl speaking with?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hatt schwätzt mam Gäertner.",
+       "en": "She is speaking to the gardener.",
+       "also": [
+        "She's speaking to the gardener.",
+        "She is talking to the gardener.",
+        "She is speaking with the gardener."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Schwätzt hatt mam Frënd?",
+       "en": "Is she speaking to her friend?",
+       "also": [
+        "Is she speaking to a friend?",
+        "Is she talking to her friend?",
+        "Is she speaking with her friend?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Nee, hatt schwätzt mat de Frënn.",
+       "en": "No, she is speaking to her friends.",
+       "also": [
+        "No, she's speaking to her friends.",
+        "No, she is talking to her friends.",
+        "No, she is speaking with her friends."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Wiem hëlleft de Jong?",
+       "en": "Who is the boy helping?",
+       "also": [
+        "Who's the boy helping?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hien hëlleft dem Gäertner.",
+       "en": "He is helping the gardener.",
+       "also": [
+        "He's helping the gardener."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Mat wat schneit hien de Pabeier an zwee?",
+       "en": "What is he cutting the paper in half with?",
+       "also": [
+        "What's he cutting the paper in half with?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hie schneit de Pabeier mat der Schéier an zwee.",
+       "en": "He is cutting the paper in half with the scissors.",
+       "also": [
+        "He's cutting the paper in half with the scissors.",
+        "He is cutting the paper in half with scissors."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Mat wat zeechent de Brudder?",
+       "en": "What is the brother drawing with?",
+       "also": [
+        "What's the brother drawing with?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Hien zeechent mat engem Bläistëft a mat Kräid.",
+       "en": "He is drawing with a pencil and chalk.",
+       "also": [
+        "He's drawing with a pencil and chalk.",
+        "He is drawing with the pencil and the chalk."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Mat wat häls du de Spuet?",
+       "en": "What are you holding the spade with?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ech halen de Spuet mat der Hand.",
+       "en": "I am holding the spade with my hand.",
+       "also": [
+        "I'm holding the spade with my hand."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Mat wat schaffe mir?",
+       "en": "What do we work with?",
+       "also": [
+        "What are we working with?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Mir schaffe mat den Hänn.",
+       "en": "We work with our hands.",
+       "also": [
+        "We are working with our hands."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Mat wat gesi mir?",
+       "en": "What do we see with?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Mir gesi mat den Aen.",
+       "en": "We see with our eyes."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Mat wat héiere mir?",
+       "en": "What do we hear with?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Mir héiere mat den Oueren.",
+       "en": "We hear with our ears."
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Mat wiem geet de Brudder?",
+       "en": "Who is the brother going with?",
+       "also": [
+        "Who's the brother going with?"
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "De Brudder geet mam Papp, mat der Mamm, mam Léierer, mam Monni, mat der Tatta a mam Koseng.",
+       "en": "The brother is going with his father, his mother, his teacher, his uncle, his aunt and his cousin.",
+       "also": [
+        "The brother is going with the father, the mother, the teacher, the uncle, the aunt and the cousin."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

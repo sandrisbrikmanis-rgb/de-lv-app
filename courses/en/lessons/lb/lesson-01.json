@@ -1,0 +1,567 @@
+{
+ "id": "lesson1",
+ "title": "Lektioun 1",
+ "subtitle": "Verben am Present, Wierder, Grammaire an Iwwersetzen",
+ "intro": "Éischt Lektioun: Verben am Present, Wierder, Aussprooch, Grammaire an Iwwersetzen.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Verben am Present",
+   "intro": "D’Verben an hir Formen am Present.",
+   "groups": [
+    {
+     "title": "*come* — kommen",
+     "items": [
+      {
+       "id": "k1.1",
+       "en": "I come",
+       "lv": "ech kommen"
+      },
+      {
+       "id": "k1.2",
+       "en": "you come",
+       "lv": "du kënns"
+      },
+      {
+       "id": "k1.3",
+       "en": "he / she comes",
+       "lv": "hien / si kënnt"
+      },
+      {
+       "id": "k1.4",
+       "en": "we come",
+       "lv": "mir kommen"
+      },
+      {
+       "id": "k1.5",
+       "en": "you come",
+       "lv": "dir kommt"
+      },
+      {
+       "id": "k1.6",
+       "en": "they come",
+       "lv": "si kommen"
+      }
+     ]
+    },
+    {
+     "title": "*go* — goen",
+     "items": [
+      {
+       "id": "k2.1",
+       "en": "I go",
+       "lv": "ech ginn"
+      },
+      {
+       "id": "k2.2",
+       "en": "you go",
+       "lv": "du gees"
+      },
+      {
+       "id": "k2.3",
+       "en": "he / she goes",
+       "lv": "hien / si geet"
+      },
+      {
+       "id": "k2.4",
+       "en": "we go",
+       "lv": "mir ginn"
+      },
+      {
+       "id": "k2.5",
+       "en": "you go",
+       "lv": "dir gitt"
+      },
+      {
+       "id": "k2.6",
+       "en": "they go",
+       "lv": "si ginn"
+      }
+     ]
+    },
+    {
+     "title": "*stand* — stoen",
+     "items": [
+      {
+       "id": "k3.1",
+       "en": "I stand",
+       "lv": "ech stinn"
+      },
+      {
+       "id": "k3.2",
+       "en": "you stand",
+       "lv": "du stees"
+      },
+      {
+       "id": "k3.3",
+       "en": "he / she stands",
+       "lv": "hien / si steet"
+      },
+      {
+       "id": "k3.4",
+       "en": "we stand",
+       "lv": "mir stinn"
+      },
+      {
+       "id": "k3.5",
+       "en": "you stand",
+       "lv": "dir stitt"
+      },
+      {
+       "id": "k3.6",
+       "en": "they stand",
+       "lv": "si stinn"
+      }
+     ]
+    },
+    {
+     "title": "*sing* — sangen",
+     "items": [
+      {
+       "id": "k4.1",
+       "en": "I sing",
+       "lv": "ech sangen"
+      },
+      {
+       "id": "k4.2",
+       "en": "you sing",
+       "lv": "du séngs"
+      },
+      {
+       "id": "k4.3",
+       "en": "he / she sings",
+       "lv": "hien / si séngt"
+      },
+      {
+       "id": "k4.4",
+       "en": "we sing",
+       "lv": "mir sangen"
+      },
+      {
+       "id": "k4.5",
+       "en": "you sing",
+       "lv": "dir sangt"
+      },
+      {
+       "id": "k4.6",
+       "en": "they sing",
+       "lv": "si sangen"
+      }
+     ]
+    },
+    {
+     "title": "Beispiller",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Fir dat, wat grad elo geschitt, seet een op Englesch *am*, *is* oder *are* an d’Verb mat -ing. D’Erklärung steet am Deel „Grammaire“."
+      },
+      {
+       "id": "p.1",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Stees du? Jo, ech stinn."
+      },
+      {
+       "id": "p.2",
+       "en": "Is Albert standing? Yes, he is standing.",
+       "lv": "Steet den Albert? Jo, hie steet."
+      },
+      {
+       "id": "p.3",
+       "en": "Is Martha standing? Yes, she is standing.",
+       "lv": "Steet d’Martha? Jo, hatt steet."
+      },
+      {
+       "id": "p.4",
+       "en": "Who is coming and singing? Albert and Martha are coming and singing.",
+       "lv": "Wie kënnt a séngt? Den Albert an d’Martha kommen a sangen."
+      },
+      {
+       "id": "p.5",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Gitt dir? Jo, mir ginn."
+      },
+      {
+       "id": "p.6",
+       "en": "Who is standing and singing? Albert and Martha are standing and singing.",
+       "lv": "Wie steet a séngt? Den Albert an d’Martha stinn a sangen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Wierder",
+   "intro": "Déi ongeféier Aussprooch vun de Wierder steet a Klameren, mat lëtzebuergesche Buschtawen. En duebele Vokal ass laang: aa, ii, oo, uu, öö. Den h héiert een ëmmer, wéi an „Haus“. ss ass stëmmlos wéi an „Nëss“, s ass stëmmhaft wéi a „Rous“, zh ass wéi de J a „Journal“. D’Zeechen th an dh ginn an de Lektiounen erkläert. Huet e Wuert méi Silben, ass déi betount Silb mat grousse Buschtawe geschriwwen. Dat gëllt och fir déi nächst Lektiounen.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "we",
+       "lv": "mir",
+       "ipa": "uii"
+      },
+      {
+       "id": "v.2",
+       "lv": "De Buschtaw w schwätzt een aus wéi e ganz kuerzen u mat ronne Lëpsen, net wéi de lëtzebuergesche w a „Waasser“. A Klamere schreiwe mir dofir u. Steet a Klameren e w, da schwätzt een en aus wéi a „Waasser“."
+      },
+      {
+       "id": "v.3",
+       "en": "come",
+       "lv": "kommen",
+       "ipa": "kam"
+      },
+      {
+       "id": "v.4",
+       "en": "go",
+       "lv": "goen",
+       "ipa": "gou"
+      },
+      {
+       "id": "v.5",
+       "en": "stand",
+       "lv": "stoen",
+       "ipa": "sständ"
+      },
+      {
+       "id": "v.6",
+       "en": "sing",
+       "lv": "sangen",
+       "ipa": "ssing"
+      },
+      {
+       "id": "v.7",
+       "en": "you come",
+       "lv": "du kënns",
+       "ipa": "juu kam"
+      },
+      {
+       "id": "v.8",
+       "en": "he comes",
+       "lv": "hie kënnt",
+       "ipa": "hii kams"
+      },
+      {
+       "id": "v.9",
+       "en": "she comes",
+       "lv": "si kënnt",
+       "ipa": "schii kams"
+      },
+      {
+       "id": "v.10",
+       "en": "who?",
+       "lv": "wien?",
+       "ipa": "huu"
+      },
+      {
+       "id": "v.11",
+       "en": "yes",
+       "lv": "jo",
+       "ipa": "jéss"
+      },
+      {
+       "id": "v.12",
+       "en": "and",
+       "lv": "an",
+       "ipa": "änd"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Déi richteg Aussprooch vun de Wierder, mat lëtzebuergesche Buschtawe geschriwwen, steet an de Lektiounen."
+      },
+      {
+       "id": "i.2",
+       "lv": "Am Englesche schreift een e Wuert dacks anescht, wéi een et ausschwätzt. Léier dofir d’Aussprooch zesumme mam Wuert: *come* (kam), *who* (huu)."
+      },
+      {
+       "id": "i.3",
+       "lv": "D’Zeechen ä a Klameren ass en oppenen e wéi am Wuert „Äppel“: *stand* (sständ), *and* (änd)."
+      },
+      {
+       "id": "i.4",
+       "lv": "D’Buschtawen ng um Enn vum Wuert sinn een eenzege Laut duerch d’Nues, wéi a „laang“. De g héiert een net extra: *sing* (ssing), *singing* (SSINGing)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "Infinitiv",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "D’Grondform vum Verb. Am Engleschen huet si keng speziell Endung. No anere Verben an a Wierderlëschte steet dacks *to* virdrun."
+      },
+      {
+       "id": "g1.2",
+       "en": "to come, to go, to stand, to sing",
+       "lv": "kommen, goen, stoen, sangen"
+      }
+     ]
+    },
+    {
+     "title": "Endungen am Present",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Am einfache Present hu bal all d’Persounen d’Grondform. D’Endung -s kënnt nëmmen drun, wann de Sujet *he*, *she*, *it* oder ee Mënsch oder eng Saach ass: *he sings*, *Martha sings*."
+      },
+      {
+       "id": "g2.2",
+       "en": "sing",
+       "lv": "ech sangen, du séngs, mir sangen, dir sangt, si sangen"
+      },
+      {
+       "id": "g2.3",
+       "en": "sing + s = sings",
+       "lv": "hien / si séngt"
+      },
+      {
+       "id": "g2.4",
+       "en": "go + es = goes",
+       "lv": "hien / si geet"
+      },
+      {
+       "id": "g2.5",
+       "lv": "Dëse Present (*I sing*) benotzt ee fir dat, wat dacks, normalerweis oder ëmmer geschitt: *Martha sings.* — D’Martha séngt (hatt mécht dat normalerweis)."
+      }
+     ]
+    },
+    {
+     "title": "Wat geschitt grad elo?",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Fir dat, wat an dësem Moment geschitt, seet een: *am*, *is* oder *are* + Verb mat -ing. Op Lëtzebuergesch geet a béide Fäll dee selwechte Present; fir elo kann een och soen „ech sinn amgaang ze sangen“."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am singing",
+       "lv": "ech sangen (elo)"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are singing",
+       "lv": "du séngs (elo)"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is singing",
+       "lv": "hien / si séngt (elo)"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are singing",
+       "lv": "mir sangen (elo)"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are singing",
+       "lv": "dir sangt (elo)"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are singing",
+       "lv": "si sangen (elo)"
+      },
+      {
+       "id": "g3.8",
+       "lv": "Den e um Enn vu *come* fält virun -ing ewech: *come* → *coming*."
+      },
+      {
+       "id": "g3.9",
+       "lv": "Am Gespréich seet een et kuerz: *I'm*, *you're*, *he's*, *she's*, *we're*, *they're*."
+      }
+     ]
+    },
+    {
+     "title": "Froesätz",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Steet am Saz *am*, *is* oder *are*, da kënnt dëst Wuert an der Fro virun d’Persoun."
+      },
+      {
+       "id": "g4.2",
+       "en": "You are coming. Are you coming?",
+       "lv": "Du kënns. Kënns du?"
+      },
+      {
+       "id": "g4.3",
+       "en": "He is singing. Is he singing?",
+       "lv": "Hie séngt. Séngt hien?"
+      },
+      {
+       "id": "g4.4",
+       "lv": "Am einfache Present fänkt d’Fro mat *do* un, awer mat *does*, wann d’Persoun *he* oder *she* ass. D’Verb steet dann ouni -s."
+      },
+      {
+       "id": "g4.5",
+       "en": "You sing. Do you sing?",
+       "lv": "Du séngs. Séngs du?"
+      },
+      {
+       "id": "g4.6",
+       "en": "He sings. Does he sing?",
+       "lv": "Hie séngt. Séngt hien?"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Freet ee mat *who* — wien?, bleift d’Wuertstellung d’selwecht: *Who is singing?* — Wie séngt?"
+      }
+     ]
+    },
+    {
+     "title": "D’Persounewuert däerf een net ewechloossen",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Wéi am Lëtzebuergesche muss een am Engleschen d’Persoun ëmmer soen, well d’Endung se net weist: *I am coming.* — Ech kommen."
+      },
+      {
+       "id": "g5.2",
+       "en": "Are you coming? Yes, I am coming.",
+       "lv": "Kënns du? Jo, ech kommen."
+      }
+     ]
+    },
+    {
+     "title": "Den Ënnerscheed tëscht de Persounen",
+     "items": [
+      {
+       "id": "g6.1",
+       "en": "he comes",
+       "lv": "hie kënnt"
+      },
+      {
+       "id": "g6.2",
+       "en": "she comes",
+       "lv": "si kënnt"
+      },
+      {
+       "id": "g6.3",
+       "en": "they come",
+       "lv": "si kommen (Männer oder Fraen)"
+      },
+      {
+       "id": "g6.4",
+       "lv": "*you* bedeit souwuel „du“ wéi och „dir“ an dat héiflecht „Dir“. Wat gemengt ass, versteet een aus der Situatioun."
+      },
+      {
+       "id": "g6.5",
+       "lv": "*I* — ech — schreift een ëmmer grouss, och matzen am Saz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So op Englesch, wat grad elo geschitt. Op der Kaart gesäis du duerno d’Äntwert.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kënns du?",
+       "en": "Are you coming?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Jo, ech kommen.",
+       "en": "Yes, I am coming.",
+       "also": [
+        "Yes, I'm coming."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wie séngt?",
+       "en": "Who is singing?",
+       "also": [
+        "Who's singing?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "D’Martha séngt.",
+       "en": "Martha is singing."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Gi si?",
+       "en": "Are they going?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Jo, si ginn.",
+       "en": "Yes, they are going.",
+       "also": [
+        "Yes, they're going."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Steet hien?",
+       "en": "Is he standing?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jo, hie steet.",
+       "en": "Yes, he is standing.",
+       "also": [
+        "Yes, he's standing."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Mir ginn.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Gitt dir?",
+       "en": "Are you going?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Den Albert an d’Martha kommen a ginn.",
+       "en": "Albert and Martha are coming and going."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

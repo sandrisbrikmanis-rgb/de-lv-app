@@ -1,0 +1,663 @@
+{
+ "id": "pagePronunciation",
+ "title": "Aussprooch: Vokaler a Betounung",
+ "subtitle": "Kuerz a laang Vokaler; Diphthongen; den onbetounte Vokal; d’Betounung",
+ "intro": "Am Englesche kann een ee Buschtaw op verschidde Manéieren ausschwätzen. Dofir léier all Wuert zesumme mat der Aussprooch an der betounter Silb.",
+ "sections": [
+  {
+   "key": "isie",
+   "title": "Kuerz Vokaler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "D’Aussprooch a Klameren ass ongeféier, mat lëtzebuergesche Buschtawen. Déi betount Silb steet a grousse Buschtawen. En duebele Vokal ass laang. D’Zeechen ä ass en oppenen e wéi am Wuert „Äppel“, ë ass den onbetounten e wéi um Enn vu „Schoulen“. Den h schwätzt een ëmmer aus, ss ass stëmmlos, s ass stëmmhaft, w ass wéi a „Waasser“. th an dh schwätzt ee mat der Zongespëtzt un den ieweschten Zänn aus: th stëmmlos, dh stëmmhaft."
+      },
+      {
+       "id": "v.1",
+       "en": "man",
+       "lv": "de Mann",
+       "ipa": "män"
+      },
+      {
+       "id": "v.2",
+       "en": "bed",
+       "lv": "Bett",
+       "ipa": "béd"
+      },
+      {
+       "id": "v.3",
+       "en": "sit",
+       "lv": "sëtzen",
+       "ipa": "ssit"
+      },
+      {
+       "id": "v.4",
+       "en": "not",
+       "lv": "net",
+       "ipa": "not"
+      },
+      {
+       "id": "v.5",
+       "en": "clock",
+       "lv": "Auer",
+       "ipa": "klok"
+      },
+      {
+       "id": "v.6",
+       "en": "but",
+       "lv": "awer",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.7",
+       "en": "book",
+       "lv": "d’Buch",
+       "ipa": "buk"
+      },
+      {
+       "id": "v.8",
+       "lv": "A Groussbritannien hunn d’Wierder *not* an *clock* e kuerzen, oppenen o."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "garie",
+   "title": "Laang Vokaler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "Laang Vokaler schreiwe mir mat zwee Buschtawen: aa, öö, ii, oo, uu."
+      },
+      {
+       "id": "g.1",
+       "en": "see",
+       "lv": "gesinn",
+       "ipa": "ssii"
+      },
+      {
+       "id": "g.2",
+       "en": "blue",
+       "lv": "blo",
+       "ipa": "bluu"
+      },
+      {
+       "id": "g.3",
+       "en": "car",
+       "lv": "den Auto",
+       "ipa": "kaa"
+      },
+      {
+       "id": "g.4",
+       "en": "door",
+       "lv": "d’Dier",
+       "ipa": "doo"
+      },
+      {
+       "id": "g.5",
+       "en": "girl",
+       "lv": "d’Meedchen",
+       "ipa": "gööl"
+      },
+      {
+       "id": "g.6",
+       "en": "word",
+       "lv": "Wuert",
+       "ipa": "uööd"
+      },
+      {
+       "id": "g.7",
+       "lv": "A Groussbritannie schwätzt een den r an dëse Wierder net aus, e mécht just de Vokal méi laang. De Laut öö an de Wierder *girl* a *word* ass net ganz en däitschen ö: d’Zong ass an der Mëtt vum Mond, d’Lëpse sinn net ronn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pari",
+   "title": "De Laut ännert d’Bedeitung",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Dës Wierder ënnerscheede sech nëmmen duerch de Vokal, schwätz se dofir suergfälteg aus."
+      },
+      {
+       "id": "p.1",
+       "en": "ship — sheep",
+       "lv": "Schëff — Schof",
+       "ipa": "schip — schiip"
+      },
+      {
+       "id": "p.2",
+       "en": "live — leave",
+       "lv": "liewen, wunnen — fortgoen",
+       "ipa": "liw — liiw"
+      },
+      {
+       "id": "p.3",
+       "en": "full — fool",
+       "lv": "voll — Dommkapp",
+       "ipa": "ful — fuul"
+      },
+      {
+       "id": "p.4",
+       "en": "man — men",
+       "lv": "de Mann — d’Männer",
+       "ipa": "män — mén"
+      },
+      {
+       "id": "p.5",
+       "en": "cat — cut",
+       "lv": "Kaz — schneiden",
+       "ipa": "kät — kat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Diphthongen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.1",
+       "en": "say",
+       "lv": "soen",
+       "ipa": "sséi"
+      },
+      {
+       "id": "w.2",
+       "en": "name",
+       "lv": "Wuert",
+       "ipa": "néim"
+      },
+      {
+       "id": "w.3",
+       "en": "my",
+       "lv": "mäin, meng",
+       "ipa": "mai"
+      },
+      {
+       "id": "w.4",
+       "en": "go",
+       "lv": "goen",
+       "ipa": "gou"
+      },
+      {
+       "id": "w.5",
+       "en": "now",
+       "lv": "elo",
+       "ipa": "nau"
+      },
+      {
+       "id": "w.6",
+       "en": "boy",
+       "lv": "de Jong",
+       "ipa": "boi"
+      },
+      {
+       "id": "w.7",
+       "en": "here",
+       "lv": "hei",
+       "ipa": "hia"
+      },
+      {
+       "id": "w.8",
+       "en": "chair",
+       "lv": "de Stull",
+       "ipa": "tschéa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "neuzsverts",
+   "title": "Den onbetounte Vokal",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "An enger onbetounter Silb ass de Vokal dacks ganz kuerz an ondäitlech, egal wéi e Buschtaw et ass. A Klamere schreiwe mir en als ë oder a."
+      },
+      {
+       "id": "x.1",
+       "en": "about",
+       "lv": "iwwer; ongeféier",
+       "ipa": "ëBAUT"
+      },
+      {
+       "id": "x.2",
+       "en": "teacher",
+       "lv": "de Léierer, d’Léierin",
+       "ipa": "TIItscha"
+      },
+      {
+       "id": "x.3",
+       "en": "banana",
+       "lv": "Banann",
+       "ipa": "bëNAAna"
+      },
+      {
+       "id": "x.4",
+       "en": "lemon",
+       "lv": "Zitroun",
+       "ipa": "LÉmën"
+      },
+      {
+       "id": "x.5",
+       "en": "a cup of tea",
+       "lv": "eng Taass Téi",
+       "ipa": "ë kap ëw tii"
+      },
+      {
+       "id": "x.6",
+       "lv": "Och déi kleng Wierder *a*, *the*, *of*, *to*, *and* schwätzt een am Saz meeschtens kuerz a schwaach aus."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "e",
+   "title": "De stommen e um Enn vum Wuert",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.0",
+       "lv": "Den e um Enn vum Wuert schwätzt ee meeschtens net aus. De Vokal virdru kléngt dacks esou, wéi de Buschtaw am Alphabet heescht."
+      },
+      {
+       "id": "e.1",
+       "en": "hat — hate",
+       "lv": "Hutt — haassen",
+       "ipa": "hät — héit"
+      },
+      {
+       "id": "e.2",
+       "en": "win — wine",
+       "lv": "gewannen — Wäin",
+       "ipa": "uin — uain"
+      },
+      {
+       "id": "e.3",
+       "en": "not — note",
+       "lv": "net — Notiz",
+       "ipa": "not — nout"
+      },
+      {
+       "id": "e.4",
+       "en": "cut — cute",
+       "lv": "schneiden — léif, séiss",
+       "ipa": "kat — kjuut"
+      },
+      {
+       "id": "e.5",
+       "lv": "Et ginn Ausnamen: *come* (kam), *have* (häw), *give* (giw), *love* (law)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "burti",
+   "title": "Déi heefegst Buschtawekombinatiounen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.1",
+       "en": "tree, read",
+       "lv": "Bam, liesen — ee, ea",
+       "ipa": "trii, riid"
+      },
+      {
+       "id": "b.2",
+       "en": "school, book",
+       "lv": "Schoul, Buch — oo ass laang oder kuerz",
+       "ipa": "sskuul, buk"
+      },
+      {
+       "id": "b.3",
+       "en": "rain, day",
+       "lv": "Reen, Dag — ai, ay",
+       "ipa": "réin, déi"
+      },
+      {
+       "id": "b.4",
+       "en": "night, light",
+       "lv": "Nuecht, Luucht — igh",
+       "ipa": "nait, lait"
+      },
+      {
+       "id": "b.5",
+       "en": "house, brown",
+       "lv": "Haus, brong — ou, ow",
+       "ipa": "hauss, braun"
+      },
+      {
+       "id": "b.6",
+       "en": "snow, boat",
+       "lv": "Schnéi, Boot — ow, oa",
+       "ipa": "ssnou, bout"
+      },
+      {
+       "id": "b.7",
+       "en": "draw, autumn",
+       "lv": "zeechnen, Hierscht — aw, au",
+       "ipa": "droo, OOtëm"
+      },
+      {
+       "id": "b.8",
+       "en": "bird, nurse",
+       "lv": "Vull, Infirmière — ir, ur",
+       "ipa": "bööd, nööss"
+      },
+      {
+       "id": "b.9",
+       "lv": "Och hei ginn et Ausnamen: *bread* (bréd) — Brout, *friend* (frénd) — Frënd."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "De Buschtaw a an de Wierder *ask*, *bath*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "A verschiddenen heefege Wierder seet een a Groussbritannien e laangen a (aa), awer an den USA — en oppenen e (ä)."
+      },
+      {
+       "id": "a.1",
+       "en": "ask",
+       "lv": "froen",
+       "ipa": "aassk"
+      },
+      {
+       "id": "a.2",
+       "en": "bath",
+       "lv": "Bad, Buedbidden",
+       "ipa": "baath"
+      },
+      {
+       "id": "a.3",
+       "en": "class",
+       "lv": "Klass",
+       "ipa": "klaass"
+      },
+      {
+       "id": "a.4",
+       "en": "dance",
+       "lv": "danzen",
+       "ipa": "daanss"
+      },
+      {
+       "id": "a.5",
+       "en": "half",
+       "lv": "Halschent",
+       "ipa": "haaf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Wou ass d’Betounung?",
+   "groups": [
+    {
+     "title": "1. Substantiver an Adjektiver mat zwou Silben",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "D’Betounung läit meeschtens op der éischter Silb, wéi dacks och am Lëtzebuergeschen."
+      },
+      {
+       "id": "u1.1",
+       "en": "table",
+       "lv": "den Dësch",
+       "ipa": "TÉIbl"
+      },
+      {
+       "id": "u1.2",
+       "en": "garden",
+       "lv": "de Gaart",
+       "ipa": "GAAdën"
+      },
+      {
+       "id": "u1.3",
+       "en": "happy",
+       "lv": "glécklech",
+       "ipa": "HÄpi"
+      }
+     ]
+    },
+    {
+     "title": "2. Verbe mat zwou Silben",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "D’Betounung läit dacks op der zweeter Silb, awer net ëmmer: *answer* a *listen* hu se op der éischter."
+      },
+      {
+       "id": "u2.1",
+       "en": "begin",
+       "lv": "ufänken",
+       "ipa": "biGIN"
+      },
+      {
+       "id": "u2.2",
+       "en": "forget",
+       "lv": "vergiessen",
+       "ipa": "fëGÉT"
+      },
+      {
+       "id": "u2.3",
+       "en": "repeat",
+       "lv": "widderhuelen",
+       "ipa": "riPIIT"
+      }
+     ]
+    },
+    {
+     "title": "3. Wierder mat -tion an -ic",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "D’Betounung läit bal ëmmer direkt virun dëser Endung."
+      },
+      {
+       "id": "u3.1",
+       "en": "station",
+       "lv": "Gare, Statioun",
+       "ipa": "SSTÉIschn"
+      },
+      {
+       "id": "u3.2",
+       "en": "information",
+       "lv": "Informatioun",
+       "ipa": "infëMÉIschn"
+      },
+      {
+       "id": "u3.3",
+       "en": "music",
+       "lv": "Musek",
+       "ipa": "MJUUsik"
+      }
+     ]
+    },
+    {
+     "title": "4. Zesummegesate Wierder",
+     "items": [
+      {
+       "id": "u4.0",
+       "lv": "Bei Substantiver, déi aus zwee Wierder bestinn, läit d’Betounung meeschtens um éischten Deel."
+      },
+      {
+       "id": "u4.1",
+       "en": "bedroom",
+       "lv": "Schlofzëmmer",
+       "ipa": "BÉDruum"
+      },
+      {
+       "id": "u4.2",
+       "en": "homework",
+       "lv": "Hausaufgab",
+       "ipa": "HOUMuöök"
+      }
+     ]
+    },
+    {
+     "title": "5. D’Betounung ännert d’Bedeitung",
+     "items": [
+      {
+       "id": "u5.1",
+       "en": "a present — to present",
+       "lv": "Kaddo — virstellen, iwwerreechen",
+       "ipa": "ë PRÉsnt — tu priSÉNT"
+      },
+      {
+       "id": "u5.2",
+       "en": "a record — to record",
+       "lv": "Rekord; Opnam — ophuelen",
+       "ipa": "ë RÉkood — tu riKOOD"
+      },
+      {
+       "id": "u5.3",
+       "en": "thirteen — thirty",
+       "lv": "dräizéng — drësseg",
+       "ipa": "thööTIIN — THÖÖti"
+      },
+      {
+       "id": "u5.4",
+       "lv": "Am Englesche schreift ee keng Betounungszeechen, an d’Reegelen hunn Ausnamen. Léier d’Betounung zesumme mam Wuert."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gbusa",
+   "title": "A Groussbritannien an an den USA",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.0",
+       "lv": "Déi wichtegst Ënnerscheeder tëscht der brittescher an der amerikanescher Aussprooch. Allen zwou si richteg, mee wiel eng dovun."
+      },
+      {
+       "id": "z.1",
+       "en": "door",
+       "lv": "Dier: a Groussbritannien (doo), an den USA (door)"
+      },
+      {
+       "id": "z.2",
+       "en": "not",
+       "lv": "net: a Groussbritannien (not), an den USA (naat)"
+      },
+      {
+       "id": "z.3",
+       "en": "ask",
+       "lv": "froen: a Groussbritannien (aassk), an den USA (ässk)"
+      },
+      {
+       "id": "z.4",
+       "en": "new",
+       "lv": "nei: a Groussbritannien (njuu), an den USA (nuu)"
+      },
+      {
+       "id": "z.5",
+       "en": "water",
+       "lv": "Waasser: a Groussbritannien (UOOta), an den USA (UOOdër)"
+      },
+      {
+       "id": "z.6",
+       "en": "tomato",
+       "lv": "Tomat: a Groussbritannien (tëMAAtou), an den USA (tëMÉIdou)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Notize fir d’Aussprooch aus der 1. an der 2. Lektioun",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "*come* (kam): de Buschtaw o kléngt hei wéi e kuerzen a, den e um Enn schwätzt een net aus."
+      },
+      {
+       "id": "l.2",
+       "lv": "*go* (gou), awer *do* (duu): ee Buschtaw, zwee Lauter."
+      },
+      {
+       "id": "l.3",
+       "lv": "*goes* (gous), awer *does* (das)."
+      },
+      {
+       "id": "l.4",
+       "lv": "*work* (uöök): or no w kléngt dacks wéi e laangen ö (öö)."
+      },
+      {
+       "id": "l.5",
+       "lv": "*ask* (aassk) an *answer* (AANssa): laangen a (aa). De Buschtaw w am Wuert *answer* schwätzt een net aus."
+      },
+      {
+       "id": "l.6",
+       "lv": "*draw* (droo): aw kléngt wéi e laangen o (oo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Resumé",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "D’Längt an de Klang vum Vokal änneren d’Bedeitung: *ship* — *sheep*, *man* — *men*."
+      },
+      {
+       "id": "s.2",
+       "lv": "En onbetounte Vokal schwätzt ee kuerz an ondäitlech aus: *about*, *teacher*."
+      },
+      {
+       "id": "s.3",
+       "lv": "De stommen e um Enn ännert de Vokal virdrun: *hat* — *hate*."
+      },
+      {
+       "id": "s.4",
+       "lv": "Bei Substantiver läit d’Betounung méi dacks um Ufank, bei Verben dacks op der zweeter Silb."
+      },
+      {
+       "id": "s.5",
+       "lv": "A Groussbritannie schwätzt een den r no engem Vokal net aus, ausser et kënnt en anere Vokal hannendrun: *car* (kaa), *door* (doo)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

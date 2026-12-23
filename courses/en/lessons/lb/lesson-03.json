@@ -1,0 +1,591 @@
+{
+ "id": "lesson3",
+ "title": "Lektioun 3",
+ "subtitle": "Dialogen, Wierder, Aussprooch, Grammaire an Iwwersetzen",
+ "intro": "Drëtt Lektioun: Dialogen, Wierder, Aussprooch, Grammaire an Iwwersetzen.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / Sätz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is doing sums and drawing? We are doing sums and drawing.",
+       "lv": "Wie rechent an zeechent? Mir rechnen an zeechnen."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is coming? Paul and Anna are coming.",
+       "lv": "Wie kënnt? De Paul an d’Anna kommen."
+      },
+      {
+       "id": "d.3",
+       "en": "What is here? There is a table here.",
+       "lv": "Wat steet hei? Hei steet en Dësch."
+      },
+      {
+       "id": "d.4",
+       "en": "What is there? There is a bench there.",
+       "lv": "Wat steet do? Do steet eng Bänk."
+      },
+      {
+       "id": "d.5",
+       "en": "What is here? There is a book here.",
+       "lv": "Wat läit hei? Hei läit e Buch."
+      },
+      {
+       "id": "d.6",
+       "en": "What is there? There is an exercise book there.",
+       "lv": "Wat läit do? Do läit en Heft."
+      },
+      {
+       "id": "d.7",
+       "en": "What is hanging here? A picture is hanging here.",
+       "lv": "Wat hänkt hei? Hei hänkt e Bild."
+      },
+      {
+       "id": "d.8",
+       "en": "What is hanging there? A board is hanging there.",
+       "lv": "Wat hänkt do? Do hänkt eng Tafel."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the book like? The book is thick.",
+       "lv": "Wéi ass d’Buch? D’Buch ass déck."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the exercise book like? The exercise book is thin.",
+       "lv": "Wéi ass d’Heft? D’Heft ass dënn."
+      },
+      {
+       "id": "d.11",
+       "en": "What is the bench like? The bench is low.",
+       "lv": "Wéi ass d’Bänk? D’Bänk ass niddereg."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the table like? The table is high.",
+       "lv": "Wéi ass den Dësch? Den Dësch ass héich."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who",
+       "lv": "wien (fir Mënschen)",
+       "ipa": "huu"
+      },
+      {
+       "id": "v.2",
+       "en": "what",
+       "lv": "wat (fir Saachen)",
+       "ipa": "uot"
+      },
+      {
+       "id": "v.3",
+       "en": "here",
+       "lv": "hei",
+       "ipa": "hia"
+      },
+      {
+       "id": "v.4",
+       "en": "there",
+       "lv": "do",
+       "ipa": "dhéa"
+      },
+      {
+       "id": "v.5",
+       "en": "the table",
+       "lv": "den Dësch",
+       "ipa": "dhë TÉIbl"
+      },
+      {
+       "id": "v.6",
+       "en": "a table",
+       "lv": "den Dësch",
+       "ipa": "ë TÉIbl"
+      },
+      {
+       "id": "v.7",
+       "en": "the bench",
+       "lv": "d’Bänk",
+       "ipa": "dhë béntsch"
+      },
+      {
+       "id": "v.8",
+       "en": "a bench",
+       "lv": "d’Bänk",
+       "ipa": "ë béntsch"
+      },
+      {
+       "id": "v.9",
+       "en": "there is",
+       "lv": "et gëtt, do ass",
+       "ipa": "dhéar is"
+      },
+      {
+       "id": "v.10",
+       "en": "is there a book here?",
+       "lv": "ass hei e Buch?",
+       "ipa": "is dhéar ë buk hia"
+      },
+      {
+       "id": "v.11",
+       "en": "the book",
+       "lv": "d’Buch",
+       "ipa": "dhë buk"
+      },
+      {
+       "id": "v.12",
+       "en": "a book",
+       "lv": "d’Buch",
+       "ipa": "ë buk"
+      },
+      {
+       "id": "v.13",
+       "en": "hang",
+       "lv": "hänken",
+       "ipa": "häng"
+      },
+      {
+       "id": "v.14",
+       "en": "hangs",
+       "lv": "hänkt",
+       "ipa": "hängs"
+      },
+      {
+       "id": "v.15",
+       "en": "the picture",
+       "lv": "d’Bild",
+       "ipa": "dhë PIKtscha"
+      },
+      {
+       "id": "v.16",
+       "en": "a picture",
+       "lv": "d’Bild",
+       "ipa": "ë PIKtscha"
+      },
+      {
+       "id": "v.17",
+       "en": "the board",
+       "lv": "d’Tafel",
+       "ipa": "dhë bood"
+      },
+      {
+       "id": "v.18",
+       "en": "a board",
+       "lv": "d’Tafel",
+       "ipa": "ë bood"
+      },
+      {
+       "id": "v.19",
+       "en": "what is it like?",
+       "lv": "wéi ass et? wéi ass hien?",
+       "ipa": "uot is it laik"
+      },
+      {
+       "id": "v.20",
+       "en": "is",
+       "lv": "ass",
+       "ipa": "is"
+      },
+      {
+       "id": "v.21",
+       "en": "thick",
+       "lv": "déck",
+       "ipa": "thik"
+      },
+      {
+       "id": "v.22",
+       "en": "the exercise book",
+       "lv": "d’Heft",
+       "ipa": "dhii ÉKssëssais buk"
+      },
+      {
+       "id": "v.23",
+       "en": "an exercise book",
+       "lv": "d’Heft",
+       "ipa": "ën ÉKssëssais buk"
+      },
+      {
+       "id": "v.24",
+       "en": "thin",
+       "lv": "dënn",
+       "ipa": "thin"
+      },
+      {
+       "id": "v.25",
+       "en": "low",
+       "lv": "niddereg",
+       "ipa": "lou"
+      },
+      {
+       "id": "v.26",
+       "en": "high",
+       "lv": "héich",
+       "ipa": "hai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "D’Buschtawen th hunn zwee Lauter, déi et am Lëtzebuergeschen net gëtt. D’Zongespëtzt kënnt allkéiers un déi iewescht Zänn. Stëmmlos: *thick* (thik), *thin* (thin). Stëmmhaft: *the* (dhë), *there* (dhéa)."
+      },
+      {
+       "id": "i.2",
+       "lv": "De Buschtaw h um Ufank vum Wuert schwätzt ee meeschtens aus: *here* (hia), *hang* (häng). Am Wuert *who* schwätzt een de w net aus: (huu)."
+      },
+      {
+       "id": "i.3",
+       "lv": "D’Buschtawe gh am Wuert *high* schwätzt een net aus: (hai)."
+      },
+      {
+       "id": "i.4",
+       "lv": "De Buschtaw r um Enn vum Wuert a virun engem Konsonant héiert een an der brittescher Aussprooch net: *here* (hia), *board* (bood). Fänkt dat nächst Wuert mat engem Vokal un, héiert een den r: *there is* (dhéar is)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "1. De Sujet",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "De Sujet äntwert op d’Fro *who?* oder *what?*. Mat *who* freet een no Mënschen, mat *what* — no Saachen."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is singing? — She is singing.",
+       "lv": "Wie séngt? — Si séngt."
+      },
+      {
+       "id": "g1.3",
+       "en": "What is here? — There is a book here.",
+       "lv": "Wat läit hei? — Hei läit e Buch."
+      }
+     ]
+    },
+    {
+     "title": "2. Artikelen",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Am Engleschen hunn d’Substantiver kee Geschlecht. Virum Substantiv steet meeschtens en Artikel. De bestëmmten Artikel ass *the* (de, d’), den onbestëmmten — *a* oder *an* (en, eng)."
+      },
+      {
+       "id": "g2.2",
+       "en": "the book — the books",
+       "lv": "bestëmmten Artikel: d’Buch — d’Bicher"
+      },
+      {
+       "id": "g2.3",
+       "en": "the table — the tables",
+       "lv": "bestëmmten Artikel: den Dësch — d’Dëscher"
+      },
+      {
+       "id": "g2.4",
+       "en": "a book — some books",
+       "lv": "onbestëmmten Artikel: e Buch — e puer Bicher"
+      },
+      {
+       "id": "g2.5",
+       "en": "an exercise book — some exercise books",
+       "lv": "*an* steet virun engem Vokal: en Heft — e puer Hefter"
+      },
+      {
+       "id": "g2.6",
+       "lv": "*a* an *an* benotzt een nëmmen am Singular. Méi iwwer d’Artikele steet op der Grammairessäit „Artikelen“."
+      }
+     ]
+    },
+    {
+     "title": "3. Eegennimm",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Virun den Nimm vu Mënsche steet am Englesche keen Artikel, anescht wéi am Lëtzebuergeschen: „de Paul“ ass op Englesch einfach Paul."
+      },
+      {
+       "id": "g3.2",
+       "en": "Jack is playing, but Mary is singing.",
+       "lv": "Den Jack spillt, awer d’Mary séngt."
+      }
+     ]
+    },
+    {
+     "title": "4. D’Plaz vum Verb",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Am Aussosaz kënnt fir d’éischt de Sujet, dann d’Verb. D’Wierder *here* an *there* — hei an do — sti meeschtens um Enn vum Saz."
+      },
+      {
+       "id": "g4.2",
+       "en": "A picture is hanging here.",
+       "lv": "Hei hänkt e Bild."
+      },
+      {
+       "id": "g4.3",
+       "en": "The picture is hanging here.",
+       "lv": "D’Bild hänkt hei."
+      }
+     ]
+    },
+    {
+     "title": "5. *there is* an *there are*",
+     "id": "g-there",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Op Lëtzebuergesch seet een, datt eng Saach steet, läit oder ass. Op Englesch seet ee meeschtens einfach *there is* — et gëtt, do ass."
+      },
+      {
+       "id": "g5.2",
+       "en": "There is a table here.",
+       "lv": "Hei steet en Dësch."
+      },
+      {
+       "id": "g5.3",
+       "en": "There is a book here.",
+       "lv": "Hei läit e Buch."
+      },
+      {
+       "id": "g5.4",
+       "lv": "D’Wuert *there* um Ufank vum Saz bedeit net „do“ als Plaz. Wëll ee soen, datt eppes do ass, setzt een um Enn nach eng Kéier *there*: *There is a bench there.* — Do ass eng Bänk."
+      },
+      {
+       "id": "g5.5",
+       "lv": "Wann eng Saach hänkt, kann ee soen *is hanging*."
+      },
+      {
+       "id": "g5.6",
+       "en": "A board is hanging there.",
+       "lv": "Do hänkt eng Tafel."
+      },
+      {
+       "id": "g5.7",
+       "lv": "No *there is* steet meeschtens *a* oder *an*, net *the*. Am Plural seet een *there are*: *There are two books here.* — Hei sinn zwee Bicher."
+      },
+      {
+       "id": "g5.8",
+       "lv": "An der Fro stinn *is* an *are* op der éischter Plaz: *Is there a book here?* — Ass hei e Buch?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So op Englesch, wat grad elo geschitt. Op der Kaart gesäis du duerno d’Äntwert.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Rechens du?",
+       "en": "Are you doing sums?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Nee, ech rechnen net, ech zeechnen.",
+       "en": "No, I am not doing sums; I am drawing.",
+       "also": [
+        "No, I'm not doing sums; I'm drawing."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wat steet do? (eng Saach)",
+       "en": "What is there?",
+       "also": [
+        "What's there?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Do steet en Dësch.",
+       "en": "There is a table there.",
+       "also": [
+        "There's a table there."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Wat läit hei? (eng Saach)",
+       "en": "What is here?",
+       "also": [
+        "What's here?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Hei läit e Buch.",
+       "en": "There is a book here.",
+       "also": [
+        "There's a book here.",
+        "Here is a book.",
+        "Here's a book."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ass d’Buch dënn?",
+       "en": "Is the book thin?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nee, d’Buch ass déck.",
+       "en": "No, the book is thick."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Wat ass dënn?",
+       "en": "What is thin?",
+       "also": [
+        "What's thin?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "D’Heft ass dënn.",
+       "en": "The exercise book is thin."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wéi ass d’Bänk?",
+       "en": "What is the bench like?",
+       "also": [
+        "What's the bench like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "D’Bänk ass niddereg.",
+       "en": "The bench is low."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Wéi ass den Dësch?",
+       "en": "What is the table like?",
+       "also": [
+        "What's the table like?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Den Dësch ass héich.",
+       "en": "The table is high."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Läit do en Heft?",
+       "en": "Is there an exercise book there?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Jo, do läit en Heft.",
+       "en": "Yes, there is an exercise book there.",
+       "also": [
+        "Yes, there's an exercise book there."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Kënnt de Paul?",
+       "en": "Is Paul coming?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Nee, de Paul kënnt net, hie steet.",
+       "en": "No, Paul is not coming; he is standing.",
+       "also": [
+        "No, Paul isn't coming; he's standing."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Wat hänkt hei?",
+       "en": "What is hanging here?",
+       "also": [
+        "What's hanging here?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hei hänkt e Bild.",
+       "en": "A picture is hanging here.",
+       "also": [
+        "There is a picture hanging here.",
+        "There's a picture hanging here."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Wat hänkt do?",
+       "en": "What is hanging there?",
+       "also": [
+        "What's hanging there?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Do hänkt eng Tafel.",
+       "en": "A board is hanging there.",
+       "also": [
+        "There is a board hanging there.",
+        "There's a board hanging there."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

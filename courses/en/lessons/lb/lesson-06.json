@@ -1,0 +1,925 @@
+{
+ "id": "lesson6",
+ "title": "Lektioun 6",
+ "subtitle": "Zuelen, Plural an d’Pluralforme vun de Substantiver",
+ "intro": "Sechst Lektioun: Zuelen, Plural, Diphthongen an d’Pluralforme vun de Substantiver.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogen / Sätz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There is a pencil here.",
+       "lv": "Hei läit e Bläistëft."
+      },
+      {
+       "id": "d.2",
+       "en": "There are some knives there.",
+       "lv": "Do leien e puer Messeren."
+      },
+      {
+       "id": "d.3",
+       "en": "Edward takes one knife, two knives, three knives.",
+       "lv": "Den Edward hëlt ee Messer, zwee Messeren, dräi Messeren."
+      },
+      {
+       "id": "d.4",
+       "en": "He puts the knives down again.",
+       "lv": "Hie leet d’Messeren erëm of."
+      },
+      {
+       "id": "d.5",
+       "en": "All the knives are sharp.",
+       "lv": "All d’Messere si schaarf."
+      },
+      {
+       "id": "d.6",
+       "en": "Then he takes a knife again.",
+       "lv": "Dann hëlt hien erëm e Messer."
+      },
+      {
+       "id": "d.7",
+       "en": "He opens the penknife.",
+       "lv": "Hie mécht d’Täschemesser op."
+      },
+      {
+       "id": "d.8",
+       "en": "He takes the pencil.",
+       "lv": "Hien hëlt de Bläistëft."
+      },
+      {
+       "id": "d.9",
+       "en": "He sharpens the pencil.",
+       "lv": "Hie mécht de Bläistëft spatz."
+      },
+      {
+       "id": "d.10",
+       "en": "He puts down the penknife.",
+       "lv": "Hie leet d’Täschemesser of."
+      },
+      {
+       "id": "d.11",
+       "en": "He sits down and draws.",
+       "lv": "Hie sëtzt sech an zeechent."
+      },
+      {
+       "id": "d.12",
+       "en": "What is he drawing? He is drawing a key.",
+       "lv": "Wat zeechent hien? Hien zeechent e Schlëssel."
+      },
+      {
+       "id": "d.13",
+       "en": "Grace is drawing a window and a board.",
+       "lv": "D’Grace zeechent eng Fënster an eng Tafel."
+      },
+      {
+       "id": "d.14",
+       "en": "Anna is drawing a garden.",
+       "lv": "D’Anna zeechent e Gaart."
+      },
+      {
+       "id": "d.15",
+       "en": "There are four spoons here.",
+       "lv": "Hei si véier Läffelen."
+      },
+      {
+       "id": "d.16",
+       "en": "There are five needles there.",
+       "lv": "Do si fënnef Nolen."
+      },
+      {
+       "id": "d.17",
+       "en": "Grace comes and counts the spoons: there is one spoon; there are two, three, four spoons.",
+       "lv": "D’Grace kënnt an zielt d’Läffelen: do ass ee Läffel; do sinn zwee, dräi, véier Läffelen."
+      },
+      {
+       "id": "d.18",
+       "en": "Anna counts the needles: there is one needle; there are two, three, four, five needles.",
+       "lv": "D’Anna zielt d’Nolen: do ass eng Nol; do sinn zwou, dräi, véier, fënnef Nolen."
+      },
+      {
+       "id": "d.19",
+       "en": "How many needles are there here? There is one needle here. There are two, three, four needles there.",
+       "lv": "Wéi vill Nole sinn hei? Hei ass eng Nol. Do sinn zwou, dräi, véier Nolen."
+      },
+      {
+       "id": "d.20",
+       "en": "There are five keys here. There are six spoons there.",
+       "lv": "Hei si fënnef Schlësselen. Do si sechs Läffelen."
+      },
+      {
+       "id": "d.21",
+       "en": "What is this? This is a hammer. These are five hammers.",
+       "lv": "Wat ass dat? Dat ass en Hummer. Dat si fënnef Hummeren."
+      },
+      {
+       "id": "d.22",
+       "en": "This is a lid. These are six lids.",
+       "lv": "Dat ass en Deckel. Dat si sechs Deckelen."
+      },
+      {
+       "id": "d.23",
+       "en": "This is a bucket. These are seven buckets.",
+       "lv": "Dat ass en Eemer. Dat si siwen Eemeren."
+      },
+      {
+       "id": "d.24",
+       "en": "This is a plate. These are eight plates.",
+       "lv": "Dat ass en Teller. Dat sinn aacht Telleren."
+      },
+      {
+       "id": "d.25",
+       "en": "This is a car. These are nine cars.",
+       "lv": "Dat ass en Auto. Dat sinn néng Autoen."
+      },
+      {
+       "id": "d.26",
+       "en": "This is a sledge. These are ten sledges.",
+       "lv": "Dat ass e Schlitt. Dat sinn zéng Schlitten."
+      },
+      {
+       "id": "d.27",
+       "en": "What are the things like?",
+       "lv": "Wéi sinn d’Saachen?"
+      },
+      {
+       "id": "d.28",
+       "en": "The hammer is small. The hammers are small.",
+       "lv": "Den Hummer ass kleng. D’Hummere si kleng."
+      },
+      {
+       "id": "d.29",
+       "en": "The lid is big. The lids are big.",
+       "lv": "Den Deckel ass grouss. D’Deckele si grouss."
+      },
+      {
+       "id": "d.30",
+       "en": "The bucket is full. The buckets are full.",
+       "lv": "Den Eemer ass voll. D’Eemere si voll."
+      },
+      {
+       "id": "d.31",
+       "en": "The plate is empty. The plates are empty.",
+       "lv": "Den Teller ass eidel. D’Tellere sinn eidel."
+      },
+      {
+       "id": "d.32",
+       "en": "The car is heavy. The cars are heavy.",
+       "lv": "Den Auto ass schwéier. D’Autoe si schwéier."
+      },
+      {
+       "id": "d.33",
+       "en": "The sledge is light. The sledges are light.",
+       "lv": "De Schlitt ass liicht. D’Schlitte si liicht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "there is, there are",
+       "lv": "et gëtt, do ass",
+       "ipa": "dhéar is, dhéar aa"
+      },
+      {
+       "id": "v.3",
+       "en": "some",
+       "lv": "e puer",
+       "ipa": "ssam"
+      },
+      {
+       "id": "v.4",
+       "en": "put down",
+       "lv": "ofleeën",
+       "ipa": "put daun"
+      },
+      {
+       "id": "v.5",
+       "en": "again",
+       "lv": "erëm",
+       "ipa": "ëGÉN"
+      },
+      {
+       "id": "v.6",
+       "en": "open",
+       "lv": "opmaachen",
+       "ipa": "OUpën"
+      },
+      {
+       "id": "v.7",
+       "en": "the penknife",
+       "lv": "d’Täschemesser",
+       "ipa": "dhë PÉNnaif"
+      },
+      {
+       "id": "v.8",
+       "en": "sharpen",
+       "lv": "spatz maachen",
+       "ipa": "SCHAApën"
+      },
+      {
+       "id": "v.9",
+       "en": "he sharpens",
+       "lv": "hie mécht e spatz",
+       "ipa": "hii SCHAApëns"
+      },
+      {
+       "id": "v.10",
+       "en": "sit down",
+       "lv": "sech sëtzen",
+       "ipa": "ssit daun"
+      },
+      {
+       "id": "v.11",
+       "en": "sits down",
+       "lv": "sëtzt sech",
+       "ipa": "ssitss daun"
+      },
+      {
+       "id": "v.12",
+       "en": "the key",
+       "lv": "de Schlëssel",
+       "ipa": "dhë kii"
+      },
+      {
+       "id": "v.13",
+       "en": "the window",
+       "lv": "d’Fënster",
+       "ipa": "dhë UINdou"
+      },
+      {
+       "id": "v.14",
+       "en": "the board",
+       "lv": "d’Tafel",
+       "ipa": "dhë bood"
+      },
+      {
+       "id": "v.15",
+       "en": "the garden",
+       "lv": "de Gaart",
+       "ipa": "dhë GAAdën"
+      },
+      {
+       "id": "v.16",
+       "en": "the spoon",
+       "lv": "de Läffel",
+       "ipa": "dhë sspuun"
+      },
+      {
+       "id": "v.17",
+       "en": "count",
+       "lv": "zielen",
+       "ipa": "kaunt"
+      },
+      {
+       "id": "v.18",
+       "en": "the needle",
+       "lv": "d’Nol",
+       "ipa": "dhë NIIdl"
+      },
+      {
+       "id": "v.19",
+       "en": "what is this?",
+       "lv": "wat ass dat?",
+       "ipa": "uot is dhiss"
+      },
+      {
+       "id": "v.20",
+       "en": "the hammer",
+       "lv": "den Hummer",
+       "ipa": "dhë HÄma"
+      },
+      {
+       "id": "v.21",
+       "en": "the hammers",
+       "lv": "d’Hummeren",
+       "ipa": "dhë HÄmas"
+      },
+      {
+       "id": "v.22",
+       "en": "the lid",
+       "lv": "den Deckel",
+       "ipa": "dhë lid"
+      },
+      {
+       "id": "v.23",
+       "en": "the plate",
+       "lv": "den Teller",
+       "ipa": "dhë pléit"
+      },
+      {
+       "id": "v.24",
+       "en": "the car",
+       "lv": "den Auto",
+       "ipa": "dhë kaa"
+      },
+      {
+       "id": "v.25",
+       "en": "the sledge",
+       "lv": "de Schlitt",
+       "ipa": "dhë sslédsch"
+      },
+      {
+       "id": "v.26",
+       "en": "the thing",
+       "lv": "d’Saach",
+       "ipa": "dhë thing"
+      },
+      {
+       "id": "v.27",
+       "en": "the things",
+       "lv": "d’Saachen",
+       "ipa": "dhë things"
+      },
+      {
+       "id": "v.28",
+       "en": "what are the things like?",
+       "lv": "wéi sinn d’Saachen?",
+       "ipa": "uot aa dhë things laik"
+      },
+      {
+       "id": "v.29",
+       "en": "full",
+       "lv": "voll",
+       "ipa": "ful"
+      },
+      {
+       "id": "v.30",
+       "en": "empty",
+       "lv": "eidel",
+       "ipa": "ÉMPti"
+      },
+      {
+       "id": "v.31",
+       "en": "heavy",
+       "lv": "schwéier",
+       "ipa": "HÉwi"
+      },
+      {
+       "id": "v.32",
+       "en": "light",
+       "lv": "liicht",
+       "ipa": "lait"
+      },
+      {
+       "id": "v.33",
+       "en": "the bucket",
+       "lv": "den Eemer",
+       "ipa": "dhë BAkit"
+      },
+      {
+       "id": "v.34",
+       "en": "how many?",
+       "lv": "wéi vill?",
+       "ipa": "hau MÉni"
+      },
+      {
+       "id": "v.35",
+       "en": "how many needles?",
+       "lv": "wéi vill Nolen?",
+       "ipa": "hau MÉni NIIdls"
+      },
+      {
+       "id": "v.36",
+       "en": "here, there",
+       "lv": "hei, do",
+       "ipa": "hia, dhéa"
+      },
+      {
+       "id": "v.37",
+       "en": "all",
+       "lv": "all",
+       "ipa": "ool"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Diphthonge schwätzt een an enger Silb aus: *five* (faiw), *plate* (pléit), *count* (kaunt), *open* (OUpën)."
+      },
+      {
+       "id": "i.2",
+       "lv": "D’Buschtawe gh an de Wierder *eight* (éit) a *light* (lait) schwätzt een net aus."
+      },
+      {
+       "id": "i.3",
+       "lv": "D’Längt vum Vokal ännert d’Wuert, dofir ënnerscheet ee kuerz a laang Vokaler kloer: *lid* (lid), *needle* (NIIdl); *full* (ful), *spoon* (sspuun)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Den -s vum Plural ass no p, t, k, f stëmmlos (ss): *plates* (pléitss). No Vokaler a stëmmhafte Konsonanten ass e stëmmhaft (s): *keys* (kiis), *spoons* (sspuuns). D’Endung -es no engem s-, sch-, tsch- oder dsch-Laut schwätzt een (is) aus: *benches* (BÉNtschis)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "Zuelen 1–10",
+     "id": "g-num",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "one",
+       "lv": "eent",
+       "ipa": "uan"
+      },
+      {
+       "id": "g1.2",
+       "en": "two",
+       "lv": "zwee, zwou",
+       "ipa": "tuu"
+      },
+      {
+       "id": "g1.3",
+       "en": "three",
+       "lv": "dräi",
+       "ipa": "thrii"
+      },
+      {
+       "id": "g1.4",
+       "en": "four",
+       "lv": "véier",
+       "ipa": "foo"
+      },
+      {
+       "id": "g1.5",
+       "en": "five",
+       "lv": "fënnef",
+       "ipa": "faiw"
+      },
+      {
+       "id": "g1.6",
+       "en": "six",
+       "lv": "sechs",
+       "ipa": "ssikss"
+      },
+      {
+       "id": "g1.7",
+       "en": "seven",
+       "lv": "siwen",
+       "ipa": "SSÉwn"
+      },
+      {
+       "id": "g1.8",
+       "en": "eight",
+       "lv": "aacht",
+       "ipa": "éit"
+      },
+      {
+       "id": "g1.9",
+       "en": "nine",
+       "lv": "néng",
+       "ipa": "nain"
+      },
+      {
+       "id": "g1.10",
+       "en": "ten",
+       "lv": "zéng",
+       "ipa": "tén"
+      }
+     ]
+    },
+    {
+     "title": "Een: *one* an *a*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "D’Zuel eent heescht *one*, a si ass fir all d’Substantiver d’selwecht. Wann d’Zuel net wichteg ass, seet een *a* oder *an*: *a knife* — e Messer, *one knife* — ee Messer."
+      },
+      {
+       "id": "g2.2",
+       "en": "one pupil",
+       "lv": "ee Schüler, eng Schülerin"
+      },
+      {
+       "id": "g2.3",
+       "en": "one child",
+       "lv": "ee Kand"
+      },
+      {
+       "id": "g2.4",
+       "en": "one needle",
+       "lv": "eng Nol"
+      }
+     ]
+    },
+    {
+     "title": "*is* an *are*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Am Singular seet een *is*, am Plural — *are*. D’selwecht ass et mat *there is* an *there are*."
+      },
+      {
+       "id": "g3.2",
+       "en": "The pupil is small. The pupils are small.",
+       "lv": "De Schüler ass kleng. D’Schüler si kleng."
+      },
+      {
+       "id": "g3.3",
+       "en": "There is a key here. There are two keys here.",
+       "lv": "Hei ass e Schlëssel. Hei sinn zwee Schlësselen."
+      }
+     ]
+    },
+    {
+     "title": "Wat ass dat?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Op Lëtzebuergesch geet ëmmer „dat“: dat ass, dat sinn. Op Englesch freet ee *What is this?* an äntwert am Singular mat *This is*, am Plural mat *These are*. D’Geschlecht spillt keng Roll."
+      },
+      {
+       "id": "g4.2",
+       "en": "This is a hammer.",
+       "lv": "Dat ass en Hummer."
+      },
+      {
+       "id": "g4.3",
+       "en": "This is a needle.",
+       "lv": "Dat ass eng Nol."
+      },
+      {
+       "id": "g4.4",
+       "en": "These are hammers.",
+       "lv": "Dat sinn Hummeren."
+      },
+      {
+       "id": "g4.5",
+       "en": "These are needles.",
+       "lv": "Dat sinn Nolen."
+      },
+      {
+       "id": "g4.6",
+       "lv": "Et kann een och mat *It is* an *They are* äntweren: *It is a hammer.* Méi iwwer *this* an *these* — an der Lektioun 9."
+      }
+     ]
+    },
+    {
+     "title": "De Schlitt",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Wéi „de Schlitt“ op Lëtzebuergesch huet *sledge* e Singular an e Plural: *one sledge, ten sledges*."
+      }
+     ]
+    },
+    {
+     "title": "Plural",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Déi meescht Wierder kréien am Plural en -s."
+      },
+      {
+       "id": "g6.2",
+       "en": "the plate → the plates",
+       "lv": "den Teller → d’Telleren"
+      },
+      {
+       "id": "g6.3",
+       "en": "the key → the keys",
+       "lv": "de Schlëssel → d’Schlësselen"
+      },
+      {
+       "id": "g6.4",
+       "lv": "No s, x, sh an ch kënnt -es drun. Hält e Wuert mat engem Konsonant an y op, schreift een -ies. E puer Wierder hunn -ves amplaz vu f oder fe."
+      },
+      {
+       "id": "g6.5",
+       "en": "the bench → the benches",
+       "lv": "d’Bänk → d’Bänken"
+      },
+      {
+       "id": "g6.6",
+       "en": "the city → the cities",
+       "lv": "d’Stad → d’Stied"
+      },
+      {
+       "id": "g6.7",
+       "en": "the knife → the knives",
+       "lv": "d’Messer → d’Messeren"
+      },
+      {
+       "id": "g6.8",
+       "lv": "De Plural vun e puer Wierder muss een extra léieren."
+      },
+      {
+       "id": "g6.9",
+       "en": "the child → the children",
+       "lv": "d’Kand → d’Kanner"
+      },
+      {
+       "id": "g6.10",
+       "en": "the man → the men",
+       "lv": "de Mann → d’Männer"
+      },
+      {
+       "id": "g6.11",
+       "en": "the woman → the women",
+       "lv": "d’Fra → d’Fraen"
+      },
+      {
+       "id": "g6.12",
+       "lv": "*a* an *an* benotzt een am Plural net: *This is a car. — These are cars.*"
+      }
+     ]
+    },
+    {
+     "title": "Wéi vill?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*how many?* benotzt ee fir all d’Substantiver, déi een ziele kann. Duerno steet de Plural."
+      },
+      {
+       "id": "g7.2",
+       "en": "How many plates?",
+       "lv": "Wéi vill Telleren?"
+      },
+      {
+       "id": "g7.3",
+       "en": "How many needles?",
+       "lv": "Wéi vill Nolen?"
+      }
+     ]
+    },
+    {
+     "title": "*sit down* — sech sëtzen",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "*sit* ass sëtzen, *sit down* — sech sëtzen. D’Wuert „sech“ seet een op Englesch hei net."
+      },
+      {
+       "id": "g8.1",
+       "en": "I sit down",
+       "lv": "ech sëtze mech"
+      },
+      {
+       "id": "g8.2",
+       "en": "you sit down",
+       "lv": "du sëtz dech"
+      },
+      {
+       "id": "g8.3",
+       "en": "he / she sits down",
+       "lv": "hien / si sëtzt sech"
+      },
+      {
+       "id": "g8.4",
+       "en": "we sit down",
+       "lv": "mir sëtzen eis"
+      },
+      {
+       "id": "g8.5",
+       "en": "you sit down",
+       "lv": "dir sëtzt iech"
+      },
+      {
+       "id": "g8.6",
+       "en": "they sit down",
+       "lv": "si sëtze sech"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Englesch. Op der Kaart gesäis du duerno d’Äntwert.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "De Paul hëlt e Bläistëft an zeechent.",
+       "en": "Paul takes a pencil and draws.",
+       "also": [
+        "Paul is taking a pencil and drawing.",
+        "Paul takes the pencil and draws."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Wat zeechent hien?",
+       "en": "What is he drawing?",
+       "also": [
+        "What's he drawing?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hien zeechent en Eemer.",
+       "en": "He is drawing a bucket.",
+       "also": [
+        "He's drawing a bucket."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Wien zeechent en Auto?",
+       "en": "Who is drawing a car?",
+       "also": [
+        "Who's drawing a car?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "D’Meedchen zeechent e Schlitt.",
+       "en": "The girl is drawing a sledge.",
+       "also": [
+        "The girl is drawing the sledge."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Wéi vill Nole sinn hei?",
+       "en": "How many needles are there here?",
+       "also": [
+        "How many needles are here?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hei si sechs Nolen.",
+       "en": "There are six needles here."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Wéi vill Telleren?",
+       "en": "How many plates?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ech huelen dräi Nolen.",
+       "en": "I am taking three needles.",
+       "also": [
+        "I'm taking three needles.",
+        "I take three needles."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ech leeën zwou Nolen of.",
+       "en": "I am putting down two needles.",
+       "also": [
+        "I'm putting down two needles.",
+        "I am putting two needles down.",
+        "I put down two needles."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wien zielt d’Messeren an d’Telleren?",
+       "en": "Who is counting the knives and the plates?",
+       "also": [
+        "Who's counting the knives and the plates?",
+        "Who is counting the knives and plates?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Dat ass en Deckel.",
+       "en": "This is a lid.",
+       "also": [
+        "It is a lid.",
+        "It's a lid.",
+        "That is a lid.",
+        "That's a lid."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Dat sinn Deckelen.",
+       "en": "These are lids.",
+       "also": [
+        "They are lids.",
+        "They're lids.",
+        "Those are lids."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Dat ass e Bläistëft.",
+       "en": "This is a pencil.",
+       "also": [
+        "It is a pencil.",
+        "It's a pencil.",
+        "That is a pencil.",
+        "That's a pencil."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Dat si Bläistëfter.",
+       "en": "These are pencils.",
+       "also": [
+        "They are pencils.",
+        "They're pencils.",
+        "Those are pencils."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Wat mécht de Léierer?",
+       "en": "What is the teacher doing?",
+       "also": [
+        "What's the teacher doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "De Léierer hëlt e Messer a mécht de Bläistëft spatz.",
+       "en": "The teacher is taking a knife and sharpening the pencil.",
+       "also": [
+        "The teacher takes a knife and sharpens the pencil.",
+        "The teacher is taking a knife and sharpening a pencil."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Wat ass dat?",
+       "en": "What is this?",
+       "also": [
+        "What's this?",
+        "What is that?",
+        "What's that?",
+        "What is it?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Dat ass e Bic.",
+       "en": "This is a pen.",
+       "also": [
+        "It is a pen.",
+        "It's a pen.",
+        "That is a pen.",
+        "That's a pen."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Wéi ass de Bic?",
+       "en": "What is the pen like?",
+       "also": [
+        "What's the pen like?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "De Bic ass schwaarz.",
+       "en": "The pen is black."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

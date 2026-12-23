@@ -1,0 +1,1029 @@
+{
+ "id": "lesson13",
+ "title": "Lektioun 13",
+ "subtitle": "The body — d’Kierperdeeler, Turnen, every / each / both an de Plural",
+ "intro": "Dräizéngt Lektioun: de Kierper, d’Kierperdeeler, Turnen, every, each a both, de Plural.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Text / Liesen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
+       "lv": "De Mënsch huet e Kapp, en Hals, e Rumpf, zwee Äerm, zwou Hänn, zwee Been an zwee Féiss."
+      },
+      {
+       "id": "d.2",
+       "en": "What is the head like? The head is round.",
+       "lv": "Wéi ass de Kapp? De Kapp ass ronn."
+      },
+      {
+       "id": "d.3",
+       "en": "The neck is short.",
+       "lv": "Den Hals ass kuerz."
+      },
+      {
+       "id": "d.4",
+       "en": "The torso is long.",
+       "lv": "De Rumpf ass laang."
+      },
+      {
+       "id": "d.5",
+       "en": "The arm is long too.",
+       "lv": "Den Aarm ass och laang."
+      },
+      {
+       "id": "d.6",
+       "en": "The hand is small.",
+       "lv": "D’Hand ass kleng."
+      },
+      {
+       "id": "d.7",
+       "en": "The leg is thick.",
+       "lv": "D’Been ass déck."
+      },
+      {
+       "id": "d.8",
+       "en": "The foot is thin.",
+       "lv": "De Fouss ass dënn."
+      },
+      {
+       "id": "d.9",
+       "en": "The chest is in front, but the back is behind.",
+       "lv": "D’Broscht ass vir, awer de Réck ass hannen."
+      },
+      {
+       "id": "d.10",
+       "en": "Each hand has five fingers.",
+       "lv": "All Hand huet fënnef Fanger."
+      },
+      {
+       "id": "d.11",
+       "en": "Both hands together have ten fingers.",
+       "lv": "Béid Hänn zesummen hunn zéng Fanger."
+      },
+      {
+       "id": "d.12",
+       "en": "Each foot has five toes.",
+       "lv": "All Fouss huet fënnef Zéiwen."
+      },
+      {
+       "id": "d.13",
+       "en": "Both feet together have ten toes.",
+       "lv": "Béid Féiss zesummen hunn zéng Zéiwen."
+      },
+      {
+       "id": "d.14",
+       "en": "Every finger and every toe has a nail.",
+       "lv": "All Fanger an all Zéif huet en Neel."
+      },
+      {
+       "id": "d.15",
+       "en": "I often cut and clean my nails.",
+       "lv": "Ech schneiden a botze mir dacks d’Neel."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Wierder",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the body",
+       "lv": "de Kierper",
+       "ipa": "dhë BODi"
+      },
+      {
+       "id": "v.2",
+       "en": "the person",
+       "lv": "de Mënsch",
+       "ipa": "dhë PÖÖssën"
+      },
+      {
+       "id": "v.3",
+       "en": "the head",
+       "lv": "de Kapp",
+       "ipa": "dhë héd"
+      },
+      {
+       "id": "v.4",
+       "en": "the neck",
+       "lv": "den Hals",
+       "ipa": "dhë nék"
+      },
+      {
+       "id": "v.5",
+       "en": "the torso",
+       "lv": "de Rumpf",
+       "ipa": "dhë TOOssou"
+      },
+      {
+       "id": "v.6",
+       "en": "the arm",
+       "lv": "den Aarm",
+       "ipa": "dhii aam"
+      },
+      {
+       "id": "v.7",
+       "en": "the hand, the hands",
+       "lv": "d’Hand, d’Hänn",
+       "ipa": "dhë händ, dhë händs"
+      },
+      {
+       "id": "v.8",
+       "en": "the leg, the legs",
+       "lv": "d’Been, d’Been (Plural)",
+       "ipa": "dhë lég, dhë légs"
+      },
+      {
+       "id": "v.9",
+       "en": "the foot, the feet",
+       "lv": "de Fouss, d’Féiss",
+       "ipa": "dhë fut, dhë fiit"
+      },
+      {
+       "id": "v.10",
+       "en": "round",
+       "lv": "ronn",
+       "ipa": "raund"
+      },
+      {
+       "id": "v.11",
+       "en": "long",
+       "lv": "laang",
+       "ipa": "long"
+      },
+      {
+       "id": "v.12",
+       "en": "short",
+       "lv": "kuerz",
+       "ipa": "schoot"
+      },
+      {
+       "id": "v.13",
+       "en": "thick",
+       "lv": "déck",
+       "ipa": "thik"
+      },
+      {
+       "id": "v.14",
+       "en": "thin",
+       "lv": "dënn",
+       "ipa": "thin"
+      },
+      {
+       "id": "v.15",
+       "en": "the chest",
+       "lv": "d’Broscht",
+       "ipa": "dhë tschésst"
+      },
+      {
+       "id": "v.16",
+       "en": "in front",
+       "lv": "vir",
+       "ipa": "in frant"
+      },
+      {
+       "id": "v.17",
+       "en": "the back",
+       "lv": "de Réck",
+       "ipa": "dhë bäk"
+      },
+      {
+       "id": "v.18",
+       "en": "behind",
+       "lv": "hannen",
+       "ipa": "biHAIND"
+      },
+      {
+       "id": "v.19",
+       "en": "where?",
+       "lv": "wou?",
+       "ipa": "uéa"
+      },
+      {
+       "id": "v.20",
+       "en": "every, each",
+       "lv": "all, jiddwer",
+       "ipa": "ÉWri, iitsch"
+      },
+      {
+       "id": "v.21",
+       "en": "the finger",
+       "lv": "de Fanger",
+       "ipa": "dhë FINGga"
+      },
+      {
+       "id": "v.22",
+       "en": "the toe",
+       "lv": "d’Zéif",
+       "ipa": "dhë tou"
+      },
+      {
+       "id": "v.23",
+       "en": "both",
+       "lv": "béid",
+       "ipa": "bouth"
+      },
+      {
+       "id": "v.24",
+       "en": "the nail, the nails",
+       "lv": "den Neel, d’Neel",
+       "ipa": "dhë néil, dhë néils"
+      },
+      {
+       "id": "v.25",
+       "en": "cut",
+       "lv": "schneiden, ofschneiden",
+       "ipa": "kat"
+      },
+      {
+       "id": "v.26",
+       "en": "clean",
+       "lv": "botzen",
+       "ipa": "kliin"
+      },
+      {
+       "id": "v.27",
+       "en": "do exercises",
+       "lv": "turnen",
+       "ipa": "duu ÉKssëssaisis"
+      },
+      {
+       "id": "v.28",
+       "en": "raise",
+       "lv": "hiewen",
+       "ipa": "réis"
+      },
+      {
+       "id": "v.29",
+       "en": "take a step",
+       "lv": "e Schratt maachen",
+       "ipa": "téik ë sstép"
+      },
+      {
+       "id": "v.30",
+       "en": "the step",
+       "lv": "de Schratt",
+       "ipa": "dhë sstép"
+      },
+      {
+       "id": "v.31",
+       "en": "stay",
+       "lv": "bleiwen",
+       "ipa": "sstéi"
+      },
+      {
+       "id": "v.32",
+       "en": "turn round",
+       "lv": "sech ëmdréinen",
+       "ipa": "töön raund"
+      },
+      {
+       "id": "v.33",
+       "en": "stretch out",
+       "lv": "ausstrecken",
+       "ipa": "sstrétsch aut"
+      },
+      {
+       "id": "v.34",
+       "en": "lower",
+       "lv": "erofloossen",
+       "ipa": "LOUa"
+      },
+      {
+       "id": "v.35",
+       "en": "turn",
+       "lv": "dréinen",
+       "ipa": "töön"
+      },
+      {
+       "id": "v.36",
+       "en": "to the left",
+       "lv": "no lénks",
+       "ipa": "tu dhë léft"
+      },
+      {
+       "id": "v.37",
+       "en": "to the right",
+       "lv": "no riets",
+       "ipa": "tu dhë rait"
+      },
+      {
+       "id": "v.38",
+       "en": "hold",
+       "lv": "halen",
+       "ipa": "hould"
+      },
+      {
+       "id": "v.39",
+       "en": "straight",
+       "lv": "riicht",
+       "ipa": "sstréit"
+      },
+      {
+       "id": "v.40",
+       "en": "breathe",
+       "lv": "otmen",
+       "ipa": "briidh"
+      },
+      {
+       "id": "v.41",
+       "en": "deeply",
+       "lv": "déif",
+       "ipa": "DIIPli"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Aussprooch",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "D’Buschtawen th schwätzt een op zwou Manéieren aus. An de Wierder *thick* (thik), *thin* (thin) a *both* (bouth) ass de Laut stëmmlos, awer am Wuert *breathe* (briidh) — stëmmhaft."
+      },
+      {
+       "id": "i.2",
+       "lv": "D’Buschtawen ea schwätzt een dacks aus wéi e laangen i (ii): *clean* (kliin), *each* (iitsch), *breathe* (briidh). Mee *head* huet e kuerzen e: (héd)."
+      },
+      {
+       "id": "i.3",
+       "lv": "D’Buschtawen oo am Wuert *foot* schwätzt een aus wéi e kuerzen u: (fut). Am Plural ass et e laangen i (ii): *feet* (fiit)."
+      },
+      {
+       "id": "i.4",
+       "lv": "D’Buschtawe gh schwätzt een net aus: *right* (rait), *straight* (sstréit)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammaire",
+   "groups": [
+    {
+     "title": "Verben aus zwee Deeler",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "E puer Verben hunn en zweeten Deel, zum Beispill *out*, *up*, *down*. Deen däerf een net ewechloossen, well en dacks d’Bedeitung ännert. D’Endung -s kënnt un den éischten Deel."
+      },
+      {
+       "id": "g1.2",
+       "en": "stretch out — I stretch out, he stretches out",
+       "lv": "ausstrecken — ech strecken aus, hie streckt aus"
+      },
+      {
+       "id": "g1.3",
+       "en": "stand up — I stand up, he stands up",
+       "lv": "opstoen — ech stinn op, hie steet op"
+      },
+      {
+       "id": "g1.4",
+       "en": "sit down — I sit down, he sits down",
+       "lv": "sech sëtzen — ech sëtze mech, hie sëtzt sech"
+      },
+      {
+       "id": "g1.5",
+       "lv": "No ch ass d’Endung -es: *stretch* → *stretches*."
+      }
+     ]
+    },
+    {
+     "title": "*turn round* — sech ëmdréinen",
+     "id": "g-turn",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Op Lëtzebuergesch seet ee „sech ëmdréinen“. Op Englesch brauch ee kee Wuert fir „sech“."
+      },
+      {
+       "id": "g2.1",
+       "en": "I turn round",
+       "lv": "ech dréine mech ëm"
+      },
+      {
+       "id": "g2.2",
+       "en": "you turn round",
+       "lv": "du dréins dech ëm"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she turns round",
+       "lv": "hien / si dréint sech ëm"
+      },
+      {
+       "id": "g2.4",
+       "en": "we turn round",
+       "lv": "mir dréinen eis ëm"
+      },
+      {
+       "id": "g2.5",
+       "en": "you turn round",
+       "lv": "dir dréint iech ëm"
+      },
+      {
+       "id": "g2.6",
+       "en": "they turn round",
+       "lv": "si dréine sech ëm"
+      }
+     ]
+    },
+    {
+     "title": "Imperativ mat *turn round*",
+     "id": "g-pav1",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "Turn round!",
+       "lv": "Dréin dech ëm!"
+      },
+      {
+       "id": "g3.2",
+       "en": "Turn round!",
+       "lv": "Dréint iech ëm! (zu Frënn)"
+      },
+      {
+       "id": "g3.3",
+       "en": "Mrs Miller, please turn round!",
+       "lv": "Madame Miller, dréint Iech w.e.g. ëm!"
+      }
+     ]
+    },
+    {
+     "title": "*breathe* — otmen",
+     "id": "g-breathe",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "I breathe",
+       "lv": "ech otmen"
+      },
+      {
+       "id": "g4.2",
+       "en": "you breathe",
+       "lv": "du otems"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she breathes",
+       "lv": "hien / si otemt"
+      },
+      {
+       "id": "g4.4",
+       "en": "we breathe",
+       "lv": "mir otmen"
+      },
+      {
+       "id": "g4.5",
+       "en": "you breathe",
+       "lv": "dir otemt"
+      },
+      {
+       "id": "g4.6",
+       "en": "they breathe",
+       "lv": "si otmen"
+      }
+     ]
+    },
+    {
+     "title": "Imperativ mat *breathe*",
+     "id": "g-pav2",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Paul, breathe deeply!",
+       "lv": "Paul, otem déif!"
+      },
+      {
+       "id": "g5.2",
+       "en": "Paul and Frank, breathe deeply!",
+       "lv": "Paul a Frank, otemt déif!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Mrs Miller, please breathe deeply!",
+       "lv": "Madame Miller, otemt w.e.g. déif!"
+      }
+     ]
+    },
+    {
+     "title": "Kierperdeeler mat *my*, *your*, *his*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Op Lëtzebuergesch seet een „ech hiewen d’Hand“. Op Englesch seet ee meeschtens och, wiem seng Hand et ass: *my* — meng, *your* — deng, är, *his* — seng, *her* — hir, *our* — eis, *their* — hir."
+      },
+      {
+       "id": "g6.2",
+       "en": "I raise my hand.",
+       "lv": "Ech hiewen d’Hand."
+      },
+      {
+       "id": "g6.3",
+       "en": "He raises his hand.",
+       "lv": "Hien hieft d’Hand."
+      },
+      {
+       "id": "g6.4",
+       "en": "We cut our nails.",
+       "lv": "Mir schneiden eis d’Neel."
+      }
+     ]
+    },
+    {
+     "title": "*every*, *each* a *both*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*every* an *each* bedeiten „all“ oder „jiddwer“. Duerno steet d’Substantiv am Singular. *each* seet een, wann een un all eenzelen denkt oder wann et nëmmen zwee sinn; *every* — fir all an enger méi grousser Grupp."
+      },
+      {
+       "id": "g7.2",
+       "en": "every finger, each hand, each foot",
+       "lv": "all Fanger, all Hand, all Fouss"
+      },
+      {
+       "id": "g7.3",
+       "lv": "*both* bedeit „béid“. Duerno steet d’Substantiv am Plural: *both hands* — béid Hänn."
+      },
+      {
+       "id": "g7.4",
+       "lv": "„All“ mam Plural ass *all*: *all the fingers* — all d’Fanger."
+      }
+     ]
+    },
+    {
+     "title": "Plural mat -s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "the arm — the arms",
+       "lv": "den Aarm — d’Äerm"
+      },
+      {
+       "id": "g8.2",
+       "en": "the hand — the hands",
+       "lv": "d’Hand — d’Hänn"
+      },
+      {
+       "id": "g8.3",
+       "en": "the leg — the legs",
+       "lv": "d’Been — d’Been"
+      },
+      {
+       "id": "g8.4",
+       "en": "the toe — the toes",
+       "lv": "d’Zéif — d’Zéiwen"
+      }
+     ]
+    },
+    {
+     "title": "Onreegelméissege Plural",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "E puer Wierder kréie keen -s, mee d’Wuert selwer ännert sech. Déi muss ee léieren."
+      },
+      {
+       "id": "g9.2",
+       "en": "the foot — the feet",
+       "lv": "de Fouss — d’Féiss"
+      },
+      {
+       "id": "g9.3",
+       "en": "the tooth — the teeth",
+       "lv": "den Zant — d’Zänn"
+      },
+      {
+       "id": "g9.4",
+       "en": "the man — the men",
+       "lv": "de Mann — d’Männer"
+      },
+      {
+       "id": "g9.5",
+       "en": "the woman — the women",
+       "lv": "d’Fra — d’Fraen"
+      },
+      {
+       "id": "g9.6",
+       "en": "the child — the children",
+       "lv": "d’Kand — d’Kanner"
+      }
+     ]
+    },
+    {
+     "title": "Ee Wuert fir Mann a Fra",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "„De Léierer“ an „d’Léierin“ sinn op Englesch een an datselwecht Wuert. Och de Plural ass d’selwecht."
+      },
+      {
+       "id": "g10.2",
+       "en": "the teacher — the teachers",
+       "lv": "de Léierer, d’Léierin — d’Léierer, d’Léierinnen"
+      },
+      {
+       "id": "g10.3",
+       "en": "the pupil — the pupils",
+       "lv": "de Schüler, d’Schülerin — d’Schüler, d’Schülerinnen"
+      },
+      {
+       "id": "g10.4",
+       "en": "the worker — the workers",
+       "lv": "den Aarbechter, d’Aarbechterin — d’Aarbechter, d’Aarbechterinnen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Exercice",
+   "intro": "Änner de Saz: ech → hien → mir. Och *my* → *his* → *our* ännert sech.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I raise my legs. → He raises his legs. → We raise our legs.",
+       "lv": "ech → hien → mir"
+      },
+      {
+       "id": "u.2",
+       "en": "I raise my arms. → He raises his arms. → We raise our arms.",
+       "lv": "ech → hien → mir"
+      },
+      {
+       "id": "u.3",
+       "en": "I take two steps. → He takes two steps. → We take two steps.",
+       "lv": "ech → hien → mir"
+      },
+      {
+       "id": "u.4",
+       "en": "I stay standing. → He stays standing. → We stay standing.",
+       "lv": "ech → hien → mir"
+      },
+      {
+       "id": "u.5",
+       "en": "I turn round. → He turns round. → We turn round.",
+       "lv": "ech → hien → mir"
+      },
+      {
+       "id": "u.6",
+       "en": "I stretch out one arm. → He stretches out one arm. → We stretch out one arm.",
+       "lv": "ech → hien → mir"
+      },
+      {
+       "id": "u.7",
+       "en": "I stretch out both arms. → He stretches out both arms. → We stretch out both arms.",
+       "lv": "ech → hien → mir"
+      },
+      {
+       "id": "u.8",
+       "en": "I lower both arms. → He lowers both arms. → We lower both arms.",
+       "lv": "ech → hien → mir"
+      },
+      {
+       "id": "u.9",
+       "en": "I turn my head to the left. → He turns his head to the left. → We turn our heads to the left.",
+       "lv": "ech → hien → mir"
+      },
+      {
+       "id": "u.10",
+       "en": "I turn my head to the right. → He turns his head to the right. → We turn our heads to the right.",
+       "lv": "ech → hien → mir"
+      },
+      {
+       "id": "u.11",
+       "en": "I hold my head straight. → He holds his head straight. → We hold our heads straight.",
+       "lv": "ech → hien → mir"
+      },
+      {
+       "id": "u.12",
+       "en": "I breathe deeply. → He breathes deeply. → We breathe deeply.",
+       "lv": "ech → hien → mir"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Iwwersetz",
+   "intro": "So et op Englesch. Op der Kaart gesäis du duerno d’Äntwert.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Wéi vill Äerm huet de Mënsch?",
+       "en": "How many arms does a person have?",
+       "also": [
+        "How many arms has a person got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Wéi vill Been hues du?",
+       "en": "How many legs do you have?",
+       "also": [
+        "How many legs have you got?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Wéi ass de Kapp?",
+       "en": "What is the head like?",
+       "also": [
+        "What's the head like?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Wéi ass de Rumpf?",
+       "en": "What is the torso like?",
+       "also": [
+        "What's the torso like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Wéi ass den Aarm?",
+       "en": "What is the arm like?",
+       "also": [
+        "What's the arm like?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Wéi ass d’Been?",
+       "en": "What is the leg like?",
+       "also": [
+        "What's the leg like?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Den Aarm ass kleng, awer d’Been ass grouss.",
+       "en": "The arm is small, but the leg is big."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Wou ass d’Broscht?",
+       "en": "Where is the chest?",
+       "also": [
+        "Where's the chest?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Wou ass de Réck?",
+       "en": "Where is the back?",
+       "also": [
+        "Where's the back?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "D’Broscht ass vir, de Réck ass hannen.",
+       "en": "The chest is in front; the back is behind."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Wéi vill Fanger huet d’Hand?",
+       "en": "How many fingers does the hand have?",
+       "also": [
+        "How many fingers does a hand have?",
+        "How many fingers has the hand got?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "D’Hand huet fënnef Fanger.",
+       "en": "The hand has five fingers.",
+       "also": [
+        "A hand has five fingers."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Wéi vill Fanger hunn zwou Hänn?",
+       "en": "How many fingers do two hands have?",
+       "also": [
+        "How many fingers have two hands got?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Zwou Hänn hunn zéng Fanger.",
+       "en": "Two hands have ten fingers."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Wat huet de Fanger?",
+       "en": "What does the finger have?",
+       "also": [
+        "What does a finger have?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "De Fanger huet en Neel.",
+       "en": "The finger has a nail.",
+       "also": [
+        "A finger has a nail."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Wat méchs du?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ech schneiden a botzen d’Neel.",
+       "en": "I am cutting and cleaning my nails.",
+       "also": [
+        "I'm cutting and cleaning my nails."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Wat mécht de Paul?",
+       "en": "What is Paul doing?",
+       "also": [
+        "What's Paul doing?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Hien turnt.",
+       "en": "He is doing exercises.",
+       "also": [
+        "He's doing exercises.",
+        "He is exercising."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Wéi turne si?",
+       "en": "How are they doing their exercises?",
+       "also": [
+        "How are they doing exercises?",
+        "How are they exercising?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Si hiewen d’Been an d’Äerm.",
+       "en": "They are raising their legs and arms.",
+       "also": [
+        "They're raising their legs and arms.",
+        "They are raising their legs and their arms."
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Si strecken déi zwee Äerm aus.",
+       "en": "They are stretching out both arms.",
+       "also": [
+        "They're stretching out both arms."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Si loossen déi zwee Äerm erof.",
+       "en": "They are lowering both arms.",
+       "also": [
+        "They're lowering both arms."
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Si dréinen de Kapp no riets.",
+       "en": "They are turning their heads to the right.",
+       "also": [
+        "They're turning their heads to the right."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Wien otemt déif?",
+       "en": "Who is breathing deeply?",
+       "also": [
+        "Who's breathing deeply?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "De Peter an d’Anna otmen déif.",
+       "en": "Peter and Anna are breathing deeply."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Turnt de Robert och?",
+       "en": "Is Robert doing exercises too?",
+       "also": [
+        "Is Robert also doing exercises?",
+        "Is Robert exercising too?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Nee, de Robert an den John turnen net.",
+       "en": "No, Robert and John are not doing exercises.",
+       "also": [
+        "No, Robert and John aren't doing exercises.",
+        "No, Robert and John are not exercising."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Robert, turn!",
+       "en": "Robert, do your exercises!",
+       "also": [
+        "Robert, do exercises!",
+        "Robert, exercise!"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Robert an John, turnt!",
+       "en": "Robert and John, do your exercises!",
+       "also": [
+        "Robert and John, do exercises!",
+        "Robert and John, exercise!"
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Madame Miller, turnt!",
+       "en": "Mrs Miller, do your exercises!",
+       "also": [
+        "Mrs Miller, please do your exercises!",
+        "Mrs Miller, do exercises!"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Maacht zwee Schrëtt an da bleift stoen!",
+       "en": "Take two steps and then stay standing!",
+       "also": [
+        "Take two steps and then stand still!"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,393 @@
+{
+ "id": "pagePronouns",
+ "title": "Pronomen",
+ "subtitle": "I, you, he …; me, you, him …; my, your, his …",
+ "intro": "D’Forme vun de Pronomen: wien? (Sujet), wien? a wiem? (Objet), d’Form no enger Präpositioun an de Besëtz.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Wien? — Sujet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "en": "I",
+       "lv": "ech",
+       "ipa": "ai"
+      },
+      {
+       "id": "n.2",
+       "en": "you",
+       "lv": "du",
+       "ipa": "juu"
+      },
+      {
+       "id": "n.3",
+       "en": "he",
+       "lv": "hien",
+       "ipa": "hii"
+      },
+      {
+       "id": "n.4",
+       "en": "she",
+       "lv": "si, hatt",
+       "ipa": "schii"
+      },
+      {
+       "id": "n.5",
+       "en": "it",
+       "lv": "et, hien, si (Saach, Déier)",
+       "ipa": "it"
+      },
+      {
+       "id": "n.6",
+       "en": "we",
+       "lv": "mir",
+       "ipa": "uii"
+      },
+      {
+       "id": "n.7",
+       "en": "you",
+       "lv": "dir; Dir (héiflech)",
+       "ipa": "juu"
+      },
+      {
+       "id": "n.8",
+       "en": "they",
+       "lv": "si (Männer, Fraen, Saachen)",
+       "ipa": "dhéi"
+      },
+      {
+       "id": "n.9",
+       "lv": "*you* bedeit souwuel „du“ wéi och „dir“ an dat héiflecht „Dir“. Wat gemengt ass, versteet een aus der Situatioun."
+      },
+      {
+       "id": "n.10",
+       "lv": "*they* seet ee fir Männer, Fraen a Saachen. Wéi beim lëtzebuergesche „si“ gëtt et keen Ënnerscheed."
+      },
+      {
+       "id": "n.11",
+       "lv": "Fir Saache seet een *it*, net *he* oder *she*: *The table is low. It is brown.* — Den Dësch ass niddereg. Hien ass brong."
+      },
+      {
+       "id": "n.12",
+       "lv": "*I* schreift een ëmmer grouss, awer *you* matzen am Saz kleng, och an der héiflecher Uried."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Wien? — direkten Objet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "en": "me",
+       "lv": "mech",
+       "ipa": "mii"
+      },
+      {
+       "id": "a.2",
+       "en": "you",
+       "lv": "dech",
+       "ipa": "juu"
+      },
+      {
+       "id": "a.3",
+       "en": "him",
+       "lv": "hien (e Mann)",
+       "ipa": "him"
+      },
+      {
+       "id": "a.4",
+       "en": "her",
+       "lv": "si (eng Fra)",
+       "ipa": "höö"
+      },
+      {
+       "id": "a.5",
+       "en": "it",
+       "lv": "et, hien, si (eng Saach, en Déier)",
+       "ipa": "it"
+      },
+      {
+       "id": "a.6",
+       "en": "us",
+       "lv": "eis",
+       "ipa": "ass"
+      },
+      {
+       "id": "a.7",
+       "en": "you",
+       "lv": "dir; Dir (héiflech)",
+       "ipa": "juu"
+      },
+      {
+       "id": "a.8",
+       "en": "them",
+       "lv": "si",
+       "ipa": "dhém"
+      },
+      {
+       "id": "a.9",
+       "lv": "*you* an *it* ännere sech net: si si fir de Sujet a fir den Objet d’selwecht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Wiem? — indirekten Objet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "Op Englesch sinn d’Forme fir „wien?“ (Objet) a „wiem?“ d’selwecht. *me* bedeit souwuel „mech“ wéi och „mir“."
+      },
+      {
+       "id": "d.1",
+       "en": "me",
+       "lv": "mir"
+      },
+      {
+       "id": "d.2",
+       "en": "you",
+       "lv": "dir"
+      },
+      {
+       "id": "d.3",
+       "en": "him",
+       "lv": "him"
+      },
+      {
+       "id": "d.4",
+       "en": "her",
+       "lv": "hir"
+      },
+      {
+       "id": "d.5",
+       "en": "it",
+       "lv": "him, hir (enger Saach, engem Déier)"
+      },
+      {
+       "id": "d.6",
+       "en": "us",
+       "lv": "eis"
+      },
+      {
+       "id": "d.7",
+       "en": "you",
+       "lv": "iech; Iech (héiflech)"
+      },
+      {
+       "id": "d.8",
+       "en": "them",
+       "lv": "hinnen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "No enger Präpositioun",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "No enger Präpositioun (*for*, *with*, *to*, *from* …) benotzt een déiselwecht Formen: *me*, *him*, *her*, *us*, *them*."
+      },
+      {
+       "id": "p.1",
+       "en": "for me",
+       "lv": "mir"
+      },
+      {
+       "id": "p.2",
+       "en": "for you",
+       "lv": "fir dech, fir iech, fir Iech"
+      },
+      {
+       "id": "p.3",
+       "en": "for him, for her",
+       "lv": "him, hir"
+      },
+      {
+       "id": "p.4",
+       "en": "for us",
+       "lv": "eis"
+      },
+      {
+       "id": "p.5",
+       "en": "for them",
+       "lv": "hinnen"
+      },
+      {
+       "id": "p.6",
+       "en": "with me, with you",
+       "lv": "mat mir, mat dir (Lektioun 17)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mans",
+   "title": "Wiem säin? — de Besëtz",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "m.0",
+       "lv": "Dës Wierder sti virum Substantiv an ännere sech net: *my book* — mäi Buch, *my books* — meng Bicher. En Artikel steet dann net."
+      },
+      {
+       "id": "m.1",
+       "en": "my",
+       "lv": "mäin, meng",
+       "ipa": "mai"
+      },
+      {
+       "id": "m.2",
+       "en": "your",
+       "lv": "däin, deng; ären, är; Ären, Är",
+       "ipa": "joo"
+      },
+      {
+       "id": "m.3",
+       "en": "his",
+       "lv": "säin, seng (vun engem Mann)",
+       "ipa": "his"
+      },
+      {
+       "id": "m.4",
+       "en": "her",
+       "lv": "hiren, hir (vun enger Fra)",
+       "ipa": "höö"
+      },
+      {
+       "id": "m.5",
+       "en": "its",
+       "lv": "säin, seng; hiren, hir (vun enger Saach, engem Déier)",
+       "ipa": "itss"
+      },
+      {
+       "id": "m.6",
+       "en": "our",
+       "lv": "eisen, eis",
+       "ipa": "aua"
+      },
+      {
+       "id": "m.7",
+       "en": "their",
+       "lv": "hiren, hir (vu méi Leit)",
+       "ipa": "dhéa"
+      },
+      {
+       "id": "m.8",
+       "lv": "*her* huet dräi Bedeitungen: si, hir an de Besëtz „hiren, hir“. *I see her.* — Ech gesi si. *I am helping her.* — Ech hëllefen hir. *her book* — hiert Buch"
+      },
+      {
+       "id": "m.9",
+       "lv": "Verwiessel net: *its* — säin, seng; *it's* = *it is* — et ass."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Wéi wielt een déi richteg Form?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "I, he, she, we, they",
+       "lv": "wien? — Sujet, virum Verb"
+      },
+      {
+       "id": "k.2",
+       "en": "me, him, her, us, them",
+       "lv": "wien? wiem? — Objet, hannert dem Verb oder enger Präpositioun"
+      },
+      {
+       "id": "k.3",
+       "en": "my, his, her, our, their",
+       "lv": "wiem säin? — Besëtz, virum Substantiv"
+      },
+      {
+       "id": "k.4",
+       "lv": "De Sujet däerf een op Englesch net ewechloossen (ausser beim Imperativ: *Come!*): *I am singing.* — Ech sangen."
+      },
+      {
+       "id": "k.5",
+       "lv": "Den Objet steet hannert dem Verb, net virdrun: *I see you.* — Ech gesinn dech."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Beispiller",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "en": "I see you.",
+       "lv": "Ech gesinn dech."
+      },
+      {
+       "id": "e.2",
+       "en": "I see him.",
+       "lv": "Ech gesinn hien. (e Mann)"
+      },
+      {
+       "id": "e.3",
+       "en": "I see her.",
+       "lv": "Ech gesi si. (eng Fra)"
+      },
+      {
+       "id": "e.4",
+       "en": "I am helping you.",
+       "lv": "Ech hëllefen dir."
+      },
+      {
+       "id": "e.5",
+       "en": "I am giving him a book.",
+       "lv": "Ech ginn him e Buch."
+      },
+      {
+       "id": "e.6",
+       "en": "We thank you.",
+       "lv": "Mir soen iech merci."
+      },
+      {
+       "id": "e.7",
+       "en": "I like soup.",
+       "lv": "D’Zopp schmaacht mir."
+      },
+      {
+       "id": "e.9",
+       "en": "We like you.",
+       "lv": "Mir hunn iech gär."
+      },
+      {
+       "id": "e.8",
+       "lv": "Pass op mat *like*: op Lëtzebuergesch seet een „et schmaacht mir“, mee op Englesch ass de Sujet *I*, net *me*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
