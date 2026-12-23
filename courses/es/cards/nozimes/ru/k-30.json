@@ -1,0 +1,9144 @@
+[
+ {
+  "id": "a2:1323",
+  "level": "A2",
+  "es": "en cuanto",
+  "type": "POLY",
+  "translation": "Как только • Что касается",
+  "forms": [
+   "en cuanto",
+   "en cuanto a",
+   "en cuanto al"
+  ],
+  "explanation": [
+   "Главное: en cuanto значит как только, а en cuanto a — что касается какой-то темы.",
+   "Если после как только речь о будущем, нужен subjuntivo: En cuanto termine, te llamo.",
+   "О прошлом или привычке употребляют обычные формы: En cuanto llego a casa, me ducho."
+  ],
+  "examples": [
+   {
+    "es": "En cuanto llegue, te aviso.",
+    "lv": "Как только приеду, я тебе сообщу."
+   },
+   {
+    "es": "En cuanto a la comida, todo estaba muy rico.",
+    "lv": "Что касается еды, всё было очень вкусно."
+   },
+   {
+    "es": "En cuanto salió el sol, fuimos a la playa.",
+    "lv": "Как только взошло солнце, мы пошли на пляж."
+   },
+   {
+    "es": "Te llamo en cuanto pueda.",
+    "lv": "Я тебе позвоню, как только смогу."
+   },
+   {
+    "es": "En cuanto al precio, podemos hablar.",
+    "lv": "Что касается цены, мы можем поговорить."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cuando",
+    "meaning": "когда",
+    "example": "Cuando era niño, vivía en el campo. – Когда я был ребенком, я жил в деревне."
+   },
+   {
+    "word": "tan pronto como",
+    "meaning": "как только",
+    "example": "Tan pronto como sepa algo, te lo digo. – Как только что-нибудь узнаю, я тебе скажу."
+   },
+   {
+    "word": "sobre",
+    "meaning": "о; на",
+    "example": "Hablamos sobre el trabajo. – Мы говорили о работе."
+   }
+  ],
+  "tip": [
+   "Если сразу идет глагол, это как только, если a и существительное — что касается.",
+   "En cuanto a часто начинает предложение, чтобы перейти к следующей теме."
+  ],
+  "important": [
+   "Говори En cuanto llegue, а не «En cuanto llegaré».",
+   "A и el сливаются: en cuanto al precio, а не «en cuanto a el precio»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "en cuanto",
+      "en cuanto a"
+     ],
+     "purple": [
+      "как только",
+      "что касается"
+     ]
+    },
+    {
+     "blue": [
+      "subjuntivo",
+      "En cuanto termine, te llamo."
+     ],
+     "purple": [
+      "как только"
+     ]
+    },
+    {
+     "blue": [
+      "En cuanto llego a casa, me ducho."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "En cuanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Как только"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "En cuanto a"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Что касается"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "En cuanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Как только"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en cuanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "как только"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "En cuanto al"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Что касается"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "cuando"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "когда"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tan pronto como"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "как только"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sobre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "о",
+       "на"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a"
+     ],
+     "purple": [
+      "как только",
+      "что касается"
+     ]
+    },
+    {
+     "blue": [
+      "En cuanto a"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "En cuanto llegue"
+     ]
+    },
+    {
+     "blue": [
+      "A",
+      "el",
+      "en cuanto al precio"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1326",
+  "level": "A2",
+  "es": "mientras",
+  "type": "POLY",
+  "translation": "Пока • Тем временем",
+  "forms": [
+   "mientras"
+  ],
+  "explanation": [
+   "Главное: mientras значит пока — два действия происходят одновременно.",
+   "Если после него стоит запятая, это значит тем временем: Tú cocinas; mientras, yo limpio.",
+   "Если «пока» выражает условие, нужен subjuntivo: Mientras no llueva, jugamos fuera."
+  ],
+  "examples": [
+   {
+    "es": "Mientras tú duermes, yo trabajo.",
+    "lv": "Пока ты спишь, я работаю."
+   },
+   {
+    "es": "Voy a ducharme; mientras, pon la mesa.",
+    "lv": "Я пойду в душ, а ты тем временем накрой на стол."
+   },
+   {
+    "es": "Escucho música mientras cocino.",
+    "lv": "Я слушаю музыку, пока готовлю."
+   },
+   {
+    "es": "El tren sale dentro de una hora. Mientras, tomamos un café.",
+    "lv": "Поезд отправляется через час. Тем временем выпьем кофе."
+   },
+   {
+    "es": "Mientras no llueva, podemos salir.",
+    "lv": "Пока нет дождя, мы можем погулять."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "durante",
+    "meaning": "во время",
+    "example": "Durante la cena hablamos mucho. – Во время ужина мы много разговаривали."
+   },
+   {
+    "word": "hasta que",
+    "meaning": "до тех пор, пока не",
+    "example": "Espera hasta que llegue. – Жди, пока он не придет."
+   },
+   {
+    "word": "mientras tanto",
+    "meaning": "тем временем",
+    "example": "Mientras tanto, prepara las maletas. – Тем временем собери чемоданы."
+   }
+  ],
+  "tip": [
+   "Если mientras соединяет два глагола без запятой, это пока, если стоит отдельно, с запятой, — тем временем.",
+   "Mientras que выражает противопоставление: Yo leo, mientras que él juega. — Я читаю, а он играет."
+  ],
+  "important": [
+   "С существительным употребляют durante, с глаголом — mientras: durante la cena, mientras cenamos.",
+   "«Подожди, пока я не приду» — это Espera hasta que llegue, а не mientras: здесь «пока не» указывает на конечный момент."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "mientras"
+     ],
+     "purple": [
+      "пока"
+     ]
+    },
+    {
+     "blue": [
+      "Tú cocinas; mientras, yo limpio."
+     ],
+     "purple": [
+      "тем временем"
+     ]
+    },
+    {
+     "blue": [
+      "subjuntivo",
+      "Mientras no llueva, jugamos fuera."
+     ],
+     "purple": [
+      "пока"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Mientras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Пока"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mientras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "тем временем"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mientras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "пока"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Mientras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Тем временем"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Mientras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Пока"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "durante"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "во время"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hasta que"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "до тех пор",
+       "пока не"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mientras tanto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "тем временем"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mientras"
+     ],
+     "purple": [
+      "пока",
+      "тем временем"
+     ]
+    },
+    {
+     "blue": [
+      "Mientras que",
+      "Yo leo, mientras que él juega."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "durante",
+      "mientras",
+      "durante la cena",
+      "mientras cenamos"
+     ]
+    },
+    {
+     "blue": [
+      "Espera hasta que llegue",
+      "mientras"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1329",
+  "level": "A2",
+  "es": "sino",
+  "type": "POLY",
+  "translation": "А (после отрицания) • Судьба",
+  "forms": [
+   "sino"
+  ],
+  "explanation": [
+   "Главное: sino — это а после отрицания: оно исправляет сказанное раньше.",
+   "Существительное el sino — это судьба. Это книжное слово.",
+   "Если после sino стоит глагол в личной форме, говорят sino que: No lo compré, sino que lo alquilé."
+  ],
+  "examples": [
+   {
+    "es": "No es azul, sino verde.",
+    "lv": "Он не синий, а зеленый."
+   },
+   {
+    "es": "Nadie conoce su sino.",
+    "lv": "Никто не знает своей судьбы."
+   },
+   {
+    "es": "No vivo en Madrid, sino en Sevilla.",
+    "lv": "Я живу не в Мадриде, а в Севилье."
+   },
+   {
+    "es": "Su sino era viajar siempre solo.",
+    "lv": "Его судьбой было всегда путешествовать в одиночку."
+   },
+   {
+    "es": "No quiero té, sino café.",
+    "lv": "Я хочу не чай, а кофе."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "pero",
+    "meaning": "но",
+    "example": "Quiero ir, pero no tengo tiempo. – Я хочу пойти, но у меня нет времени."
+   },
+   {
+    "word": "si no",
+    "meaning": "если не",
+    "example": "Si no vienes, me enfado. – Если не придешь, я рассержусь."
+   },
+   {
+    "word": "el destino",
+    "meaning": "судьба; место назначения",
+    "example": "El destino del tren es Bilbao. – Место назначения поезда — Бильбао."
+   }
+  ],
+  "tip": [
+   "Если перед ним есть no и исправление, это а, если el, su или mi — судьба.",
+   "«Не только…, но и…» — это no solo…, sino también…"
+  ],
+  "important": [
+   "Говори No es azul, sino verde, а не «No es azul, pero verde».",
+   "Sino пишут слитно, а si no («если не») — раздельно. В быту судьба — это el destino."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sino"
+     ],
+     "purple": [
+      "а"
+     ]
+    },
+    {
+     "blue": [
+      "el sino"
+     ],
+     "purple": [
+      "судьба"
+     ]
+    },
+    {
+     "blue": [
+      "sino",
+      "sino que",
+      "No lo compré, sino que lo alquilé."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "а"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "судьбы"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "а"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "судьбой"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "а"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "pero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "но"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "si no"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "если не"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el destino"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "судьба",
+       "место назначения"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "no",
+      "el",
+      "su",
+      "mi"
+     ],
+     "purple": [
+      "а",
+      "судьба"
+     ]
+    },
+    {
+     "blue": [
+      "no solo…, sino también…"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "No es azul, sino verde"
+     ]
+    },
+    {
+     "blue": [
+      "Sino",
+      "si no",
+      "el destino"
+     ],
+     "purple": [
+      "судьба"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1481",
+  "level": "A2",
+  "es": "practicar",
+  "type": "POLY",
+  "translation": "Упражняться • Заниматься",
+  "forms": [
+   "practicar",
+   "practico",
+   "practica",
+   "practican",
+   "practiqué"
+  ],
+  "explanation": [
+   "Главное: practicar значит упражняться, повторять что-то, чтобы получалось лучше.",
+   "Со спортом или другим занятием это заниматься: practicar deporte — заниматься спортом.",
+   "Глагол правильный, только перед e пишут qu: practiqué, que practique."
+  ],
+  "examples": [
+   {
+    "es": "Tengo que practicar más el español.",
+    "lv": "Мне нужно больше упражняться в испанском."
+   },
+   {
+    "es": "Mis hijos practican natación.",
+    "lv": "Мои дети занимаются плаванием."
+   },
+   {
+    "es": "Practico el piano todos los días.",
+    "lv": "Я каждый день упражняюсь на пианино."
+   },
+   {
+    "es": "¿Practicas algún deporte?",
+    "lv": "Ты занимаешься каким-нибудь спортом?"
+   },
+   {
+    "es": "El equipo practica los pases antes del partido.",
+    "lv": "Перед матчем команда упражняется в передачах."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "entrenar",
+    "meaning": "тренироваться",
+    "example": "Entrenamos los martes y jueves. – Мы тренируемся по вторникам и четвергам."
+   },
+   {
+    "word": "jugar",
+    "meaning": "играть",
+    "example": "Juego al tenis con mi padre. – Я играю в теннис с папой."
+   },
+   {
+    "word": "estudiar",
+    "meaning": "учиться; изучать",
+    "example": "Estudio para el examen. – Я готовлюсь к экзамену."
+   }
+  ],
+  "tip": [
+   "С языком, пианино или движением это упражняться, с deporte или yoga — заниматься.",
+   "Существительное — la práctica: Es cuestión de práctica. — Это вопрос практики."
+  ],
+  "important": [
+   "Название занятия ставят без предлога: practicar deporte, а не «practicar con deporte».",
+   "Об играх с мячом в разговоре чаще говорят jugar a: Juego al fútbol."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "practicar"
+     ],
+     "purple": [
+      "упражняться"
+     ]
+    },
+    {
+     "blue": [
+      "practicar deporte"
+     ],
+     "purple": [
+      "заниматься"
+     ]
+    },
+    {
+     "blue": [
+      "e",
+      "qu",
+      "practiqué",
+      "que practique"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "practicar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "упражняться"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "practican"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "занимаются"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Practico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "упражняюсь"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Practicas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "занимаешься"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "practica"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "упражняется"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "entrenar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "тренироваться"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "jugar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "играть"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estudiar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "учиться",
+       "изучать"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "deporte",
+      "yoga"
+     ],
+     "purple": [
+      "упражняться",
+      "заниматься"
+     ]
+    },
+    {
+     "blue": [
+      "la práctica",
+      "Es cuestión de práctica."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "practicar deporte"
+     ]
+    },
+    {
+     "blue": [
+      "jugar a",
+      "Juego al fútbol."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1546",
+  "level": "A2",
+  "es": "despierto",
+  "type": "POLY",
+  "translation": "Неспящий • Смышленый",
+  "forms": [
+   "despierto",
+   "despierta",
+   "despiertos",
+   "despiertas"
+  ],
+  "explanation": [
+   "Главное: despierto с estar — это неспящий, тот, кто не спит.",
+   "С ser это смышленый, с быстрым умом: Es un niño muy despierto.",
+   "Слово изменяется: despierto, despierta, despiertos, despiertas."
+  ],
+  "examples": [
+   {
+    "es": "¿Estás despierto?",
+    "lv": "Ты не спишь?"
+   },
+   {
+    "es": "Es una niña muy despierta.",
+    "lv": "Она очень смышленая девочка."
+   },
+   {
+    "es": "A las seis los niños ya están despiertos.",
+    "lv": "В шесть часов дети уже не спят."
+   },
+   {
+    "es": "Tu hija es despierta y aprende rápido.",
+    "lv": "Твоя дочь смышленая и быстро учится."
+   },
+   {
+    "es": "Me quedé despierta hasta las tres.",
+    "lv": "Я не спала до трех."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dormido",
+    "meaning": "спящий",
+    "example": "El bebé está dormido. – Малыш спит."
+   },
+   {
+    "word": "listo",
+    "meaning": "умный; готовый",
+    "example": "Tu perro es muy listo. – Твоя собака очень умная."
+   },
+   {
+    "word": "despertarse",
+    "meaning": "просыпаться",
+    "example": "Me desperté tarde. – Я поздно проснулся."
+   }
+  ],
+  "tip": [
+   "Estar despierto — не спать, ser despierto — быть смышленым.",
+   "Soñar despierto значит «грезить наяву»."
+  ],
+  "important": [
+   "«Я не сплю» — это Estoy despierto, а не «Soy despierto».",
+   "Me despierto — это глагол «я просыпаюсь», а estoy despierto — состояние."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "despierto",
+      "estar"
+     ],
+     "purple": [
+      "неспящий",
+      "не спит"
+     ]
+    },
+    {
+     "blue": [
+      "ser",
+      "Es un niño muy despierto."
+     ],
+     "purple": [
+      "смышленый"
+     ]
+    },
+    {
+     "blue": [
+      "despierto",
+      "despierta",
+      "despiertos",
+      "despiertas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "despierto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "не спишь"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despierta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "смышленая"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despiertos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "не спят"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despierta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "смышленая"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despierta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "не спала"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dormido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "спящий"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "listo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "умный",
+       "готовый"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "despertarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "просыпаться"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Estar despierto",
+      "ser despierto"
+     ],
+     "purple": [
+      "не спать",
+      "смышленым"
+     ]
+    },
+    {
+     "blue": [
+      "Soñar despierto"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Estoy despierto"
+     ],
+     "purple": [
+      "не сплю"
+     ]
+    },
+    {
+     "blue": [
+      "Me despierto",
+      "estoy despierto"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:18",
+  "level": "B1",
+  "es": "cultivar",
+  "type": "POLY",
+  "translation": "Выращивать • Возделывать • Поддерживать (дружбу)",
+  "forms": [
+   "cultivar",
+   "cultiva",
+   "cultivan",
+   "cultivo",
+   "cultivó"
+  ],
+  "explanation": [
+   "Главное: cultivar значит выращивать растения: овощи, фрукты, цветы.",
+   "С la tierra это возделывать землю, с la amistad или el talento — поддерживать и развивать.",
+   "Глагол правильный: cultivo, cultivas, cultiva."
+  ],
+  "examples": [
+   {
+    "es": "Mi abuelo cultiva tomates en su huerto.",
+    "lv": "Мой дедушка выращивает помидоры в своем огороде."
+   },
+   {
+    "es": "En el pueblo todavía cultivan la tierra.",
+    "lv": "В деревне до сих пор возделывают землю."
+   },
+   {
+    "es": "Hay que cultivar la amistad.",
+    "lv": "Дружбу нужно поддерживать."
+   },
+   {
+    "es": "En esta zona se cultivan naranjas.",
+    "lv": "В этой местности выращивают апельсины."
+   },
+   {
+    "es": "Esta familia cultivó el mismo campo durante cien años.",
+    "lv": "Эта семья сто лет возделывала одно и то же поле."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "plantar",
+    "meaning": "сажать",
+    "example": "Plantamos un árbol. – Мы посадили дерево."
+   },
+   {
+    "word": "crecer",
+    "meaning": "расти",
+    "example": "Las plantas crecen rápido. – Растения растут быстро."
+   },
+   {
+    "word": "criar",
+    "meaning": "воспитывать; разводить (животных)",
+    "example": "Crían ovejas en la montaña. – Они разводят овец в горах."
+   }
+  ],
+  "tip": [
+   "Смотри на дополнение: растение — выращивать, tierra или campo — возделывать, amistad — поддерживать.",
+   "Существительное el cultivo — это и выращивание, и сама сельскохозяйственная культура."
+  ],
+  "important": [
+   "Разводить животных и воспитывать детей — это criar, а не cultivar.",
+   "Растение само растет — это crecer; cultivar — действие человека."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cultivar"
+     ],
+     "purple": [
+      "выращивать"
+     ]
+    },
+    {
+     "blue": [
+      "la tierra",
+      "la amistad",
+      "el talento"
+     ],
+     "purple": [
+      "возделывать",
+      "поддерживать"
+     ]
+    },
+    {
+     "blue": [
+      "cultivo",
+      "cultivas",
+      "cultiva"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cultiva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "выращивает"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cultivan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "возделывают"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cultivar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "поддерживать"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cultivan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "выращивают"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cultivó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "возделывала"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "plantar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "сажать"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "crecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "расти"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "criar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "воспитывать",
+       "разводить"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tierra",
+      "campo",
+      "amistad"
+     ],
+     "purple": [
+      "выращивать",
+      "возделывать",
+      "поддерживать"
+     ]
+    },
+    {
+     "blue": [
+      "el cultivo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "criar",
+      "cultivar"
+     ]
+    },
+    {
+     "blue": [
+      "crecer",
+      "cultivar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:60",
+  "level": "B1",
+  "es": "depositar",
+  "type": "POLY",
+  "translation": "Класть • Вносить на счет",
+  "forms": [
+   "depositar",
+   "deposite",
+   "depositó",
+   "depositen"
+  ],
+  "explanation": [
+   "Главное: depositar значит класть что-то в предназначенное место, а в банке — вносить деньги на счет.",
+   "Это официальное слово. Его часто видно на табличках в повелительной форме: Deposite aquí las llaves.",
+   "Глагол правильный: deposito, depositas, deposita."
+  ],
+  "examples": [
+   {
+    "es": "Depositen las bandejas junto a la puerta.",
+    "lv": "Кладите подносы у двери."
+   },
+   {
+    "es": "Quiero depositar mil euros en mi cuenta.",
+    "lv": "Я хочу внести тысячу евро на свой счет."
+   },
+   {
+    "es": "Deposite aquí las llaves del hotel.",
+    "lv": "Положите сюда ключи от отеля."
+   },
+   {
+    "es": "Depositó todo su dinero en un banco suizo.",
+    "lv": "Он внес все свои деньги на счет в швейцарском банке."
+   },
+   {
+    "es": "Alguien depositó flores delante del monumento.",
+    "lv": "Кто-то положил цветы перед памятником."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dejar",
+    "meaning": "оставлять; класть",
+    "example": "Deja la maleta en la entrada. – Оставь чемодан у входа."
+   },
+   {
+    "word": "ingresar",
+    "meaning": "вносить (на счет)",
+    "example": "He ingresado el dinero en el banco. – Я внес деньги на счет в банке."
+   },
+   {
+    "word": "sacar",
+    "meaning": "вынимать; снимать (деньги)",
+    "example": "Voy a sacar dinero. – Я пойду сниму деньги."
+   }
+  ],
+  "tip": [
+   "Рядом с dinero, euros или cuenta это вносить на счет, рядом с предметами — класть.",
+   "Depositar la confianza en alguien значит оказать кому-то доверие."
+  ],
+  "important": [
+   "Дома и в разговоре класть — это dejar или poner: Deja el abrigo aquí.",
+   "El depósito — это и вклад, и бак: llenar el depósito — заправить полный бак."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "depositar"
+     ],
+     "purple": [
+      "класть",
+      "вносить",
+      "на счет"
+     ]
+    },
+    {
+     "blue": [
+      "Deposite aquí las llaves."
+     ]
+    },
+    {
+     "blue": [
+      "deposito",
+      "depositas",
+      "deposita"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Depositen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Кладите"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "depositar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "внести",
+       "на",
+       "счет"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Deposite"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Положите"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Depositó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "внес",
+       "на счет"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "depositó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "положил"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dejar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "оставлять",
+       "класть"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ingresar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "вносить"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sacar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "вынимать",
+       "снимать"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "dinero",
+      "euros",
+      "cuenta"
+     ],
+     "purple": [
+      "вносить на счет",
+      "класть"
+     ]
+    },
+    {
+     "blue": [
+      "Depositar la confianza en alguien"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "dejar",
+      "poner",
+      "Deja el abrigo aquí."
+     ],
+     "purple": [
+      "класть"
+     ]
+    },
+    {
+     "blue": [
+      "El depósito",
+      "llenar el depósito"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:120",
+  "level": "B1",
+  "es": "apoyar",
+  "type": "POLY",
+  "translation": "Поддерживать • Прислонять",
+  "forms": [
+   "apoyar",
+   "apoya",
+   "apoyó",
+   "apoyan",
+   "apoyes"
+  ],
+  "explanation": [
+   "Главное: apoyar значит поддерживать человека или идею, а также прислонять, опирать предмет обо что-то.",
+   "Место вводит en или contra: apoyar la bici en la pared — прислонить велосипед к стене.",
+   "С se это опираться самому: Me apoyo en la mesa."
+  ],
+  "examples": [
+   {
+    "es": "Mi familia siempre me apoya.",
+    "lv": "Семья всегда меня поддерживает."
+   },
+   {
+    "es": "Apoya la escalera en el árbol.",
+    "lv": "Прислони лестницу к дереву."
+   },
+   {
+    "es": "Muchos vecinos apoyan el proyecto.",
+    "lv": "Многие жители поддерживают проект."
+   },
+   {
+    "es": "Apoyó la bicicleta contra la pared.",
+    "lv": "Он прислонил велосипед к стене."
+   },
+   {
+    "es": "No apoyes los codos en la mesa.",
+    "lv": "Не опирайся локтями на стол."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ayudar",
+    "meaning": "помогать",
+    "example": "¿Me ayudas con las bolsas? – Поможешь мне с сумками?"
+   },
+   {
+    "word": "soportar",
+    "meaning": "терпеть, выносить",
+    "example": "No soporto este calor. – Я не выношу эту жару."
+   },
+   {
+    "word": "colgar",
+    "meaning": "вешать",
+    "example": "Cuelga el abrigo aquí. – Повесь пальто сюда."
+   }
+  ],
+  "tip": [
+   "Если дальше стоит человек или идея, это поддерживать, если предмет и en или contra — прислонять или опирать.",
+   "Существительное el apoyo — это поддержка: Gracias por tu apoyo."
+  ],
+  "important": [
+   "Поддерживать — это не soportar: No lo soporto значит «я его терпеть не могу».",
+   "Перед человеком нужен предлог a: Apoyo a mi hermano."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "apoyar"
+     ],
+     "purple": [
+      "поддерживать",
+      "прислонять"
+     ]
+    },
+    {
+     "blue": [
+      "en",
+      "contra",
+      "apoyar la bici en la pared"
+     ],
+     "purple": [
+      "прислонить"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "Me apoyo en la mesa."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "apoya"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "поддерживает"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Apoya"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Прислони"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "apoyan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "поддерживают"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Apoyó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "прислонил"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "apoyes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "опирайся"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ayudar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "помогать"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "soportar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "терпеть",
+       "выносить"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "colgar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "вешать"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en",
+      "contra"
+     ],
+     "purple": [
+      "поддерживать",
+      "прислонять"
+     ]
+    },
+    {
+     "blue": [
+      "el apoyo",
+      "Gracias por tu apoyo."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "soportar",
+      "No lo soporto"
+     ],
+     "purple": [
+      "Поддерживать"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "Apoyo a mi hermano."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:140",
+  "level": "B1",
+  "es": "la conexión",
+  "type": "POLY",
+  "translation": "Соединение • Связь • Пересадка",
+  "forms": [
+   "conexión",
+   "conexiones"
+  ],
+  "explanation": [
+   "Главное: conexión — это соединение: с интернетом, телефонное или электрическое.",
+   "Между людьми, фактами или событиями это связь.",
+   "В поездке это пересадка: un vuelo de conexión — стыковочный рейс, на который делают пересадку."
+  ],
+  "examples": [
+   {
+    "es": "Aquí no hay conexión a internet.",
+    "lv": "Здесь нет соединения с интернетом."
+   },
+   {
+    "es": "No hay conexión entre los dos robos.",
+    "lv": "Между двумя кражами нет связи."
+   },
+   {
+    "es": "Tengo una conexión en París y llego de noche.",
+    "lv": "У меня пересадка в Париже, и я приеду ночью."
+   },
+   {
+    "es": "La conexión es muy lenta hoy.",
+    "lv": "Сегодня очень медленное соединение."
+   },
+   {
+    "es": "Hay una conexión especial entre los gemelos.",
+    "lv": "Между близнецами есть особая связь."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el enlace",
+    "meaning": "ссылка (в интернете)",
+    "example": "Mándame el enlace. – Пришли мне ссылку."
+   },
+   {
+    "word": "la red",
+    "meaning": "сеть",
+    "example": "No me puedo conectar a la red. – Я не могу подключиться к сети."
+   },
+   {
+    "word": "el transbordo",
+    "meaning": "пересадка (в метро, на поезде)",
+    "example": "Hay que hacer transbordo en Sol. – Нужно сделать пересадку на станции «Соль»."
+   }
+  ],
+  "tip": [
+   "С internet это соединение, с entre — связь, с vuelo и aeropuerto — пересадка.",
+   "Подключиться — это conectarse: No puedo conectarme."
+  ],
+  "important": [
+   "Пишется с x: conexión. Во множественном числе знак ударения исчезает: conexiones.",
+   "Ссылка на сайт — это el enlace, а не la conexión."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "conexión"
+     ],
+     "purple": [
+      "соединение"
+     ]
+    },
+    {
+     "purple": [
+      "связь"
+     ]
+    },
+    {
+     "blue": [
+      "un vuelo de conexión"
+     ],
+     "purple": [
+      "пересадка",
+      "пересадку"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "conexión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "соединения"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conexión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "связи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conexión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "пересадка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conexión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "соединение"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conexión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "связь"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el enlace"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ссылка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la red"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "сеть"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el transbordo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "пересадка"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "internet",
+      "entre",
+      "vuelo",
+      "aeropuerto"
+     ],
+     "purple": [
+      "соединение",
+      "связь",
+      "пересадка"
+     ]
+    },
+    {
+     "blue": [
+      "conectarse",
+      "No puedo conectarme."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "x",
+      "conexión",
+      "conexiones"
+     ]
+    },
+    {
+     "blue": [
+      "el enlace",
+      "la conexión"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:157",
+  "level": "B1",
+  "es": "la instancia",
+  "type": "POLY",
+  "translation": "Заявление • Инстанция",
+  "forms": [
+   "instancia"
+  ],
+  "explanation": [
+   "Главное: instancia в Испании — это официальное письменное заявление в учреждение.",
+   "В суде и в управлении это инстанция: primera instancia — первая инстанция.",
+   "Подать заявление — это presentar una instancia."
+  ],
+  "examples": [
+   {
+    "es": "Hay que presentar una instancia en el ayuntamiento.",
+    "lv": "Нужно подать заявление в мэрию."
+   },
+   {
+    "es": "El caso llegó a la última instancia.",
+    "lv": "Дело дошло до последней инстанции."
+   },
+   {
+    "es": "Rellene la instancia con letra clara.",
+    "lv": "Заполните заявление разборчивым почерком."
+   },
+   {
+    "es": "Perdió el juicio en primera instancia.",
+    "lv": "Он проиграл суд в первой инстанции."
+   },
+   {
+    "es": "La instancia debe llevar su firma.",
+    "lv": "На заявлении должна стоять ваша подпись."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la solicitud",
+    "meaning": "заявка",
+    "example": "Han rechazado mi solicitud. – Мою заявку отклонили."
+   },
+   {
+    "word": "el formulario",
+    "meaning": "бланк",
+    "example": "Este formulario tiene dos páginas. – В этом бланке две страницы."
+   },
+   {
+    "word": "el tribunal",
+    "meaning": "суд",
+    "example": "El tribunal decide mañana. – Суд вынесет решение завтра."
+   }
+  ],
+  "tip": [
+   "С presentar или rellenar это заявление, с primera, segunda или última обычно — инстанция.",
+   "En última instancia значит «в конечном счете»."
+  ],
+  "important": [
+   "Заявка на работу или стипендию — обычно la solicitud.",
+   "Пустой бланк — это el formulario; la instancia — сама просьба к учреждению."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "instancia"
+     ],
+     "purple": [
+      "заявление"
+     ]
+    },
+    {
+     "blue": [
+      "primera instancia"
+     ],
+     "purple": [
+      "инстанция"
+     ]
+    },
+    {
+     "blue": [
+      "presentar una instancia"
+     ],
+     "purple": [
+      "заявление"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "instancia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "заявление"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "instancia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "инстанции"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "instancia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "заявление"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "instancia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "инстанции"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "instancia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "заявлении"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la solicitud"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "заявка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el formulario"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "бланк"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el tribunal"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "суд"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "presentar",
+      "rellenar",
+      "primera",
+      "segunda",
+      "última"
+     ],
+     "purple": [
+      "заявление",
+      "инстанция"
+     ]
+    },
+    {
+     "blue": [
+      "En última instancia"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la solicitud"
+     ]
+    },
+    {
+     "blue": [
+      "el formulario",
+      "la instancia"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:209",
+  "level": "B1",
+  "es": "la perspectiva",
+  "type": "POLY",
+  "translation": "Взгляд • Перспективы • Перспектива (в рисунке)",
+  "forms": [
+   "perspectiva",
+   "perspectivas"
+  ],
+  "explanation": [
+   "Главное: perspectiva — это взгляд, то, как человек смотрит на вещи.",
+   "Во множественном числе las perspectivas — это часто перспективы, то, чего можно ждать в будущем.",
+   "В рисовании это перспектива: изображение, на котором далекие предметы меньше."
+  ],
+  "examples": [
+   {
+    "es": "Desde mi perspectiva, es un error.",
+    "lv": "На мой взгляд, это ошибка."
+   },
+   {
+    "es": "Las perspectivas de trabajo son buenas.",
+    "lv": "Перспективы с работой хорошие."
+   },
+   {
+    "es": "Hoy aprendemos a dibujar en perspectiva.",
+    "lv": "Сегодня мы учимся рисовать в перспективе."
+   },
+   {
+    "es": "Este libro cuenta la guerra desde otra perspectiva.",
+    "lv": "Эта книга рассказывает о войне и предлагает другой взгляд на нее."
+   },
+   {
+    "es": "No hay perspectivas de paz.",
+    "lv": "Перспектив мира нет."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el punto de vista",
+    "meaning": "точка зрения",
+    "example": "Entiendo tu punto de vista. – Я понимаю твою точку зрения."
+   },
+   {
+    "word": "la vista",
+    "meaning": "вид; зрение",
+    "example": "La habitación tiene vistas al mar. – Из номера открывается вид на море."
+   },
+   {
+    "word": "la esperanza",
+    "meaning": "надежда",
+    "example": "No pierdas la esperanza. – Не теряй надежды."
+   }
+  ],
+  "tip": [
+   "С desde это обычно взгляд, с buenas, malas или de futuro — перспективы, с dibujar — перспектива в рисунке.",
+   "Ver algo con perspectiva значит смотреть на что-то со стороны, спокойнее."
+  ],
+  "important": [
+   "Вид из окна — это la vista или las vistas, а не la perspectiva.",
+   "Пишут и произносят per-, а не pre-: perspectiva, а не «prespectiva»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "perspectiva"
+     ],
+     "purple": [
+      "взгляд"
+     ]
+    },
+    {
+     "blue": [
+      "las perspectivas"
+     ],
+     "purple": [
+      "перспективы"
+     ]
+    },
+    {
+     "purple": [
+      "перспектива"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "perspectiva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "взгляд"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "perspectivas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Перспективы"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "perspectiva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "перспективе"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "perspectiva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "взгляд"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "perspectivas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Перспектив"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el punto de vista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "точка зрения"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la vista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "вид",
+       "зрение"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la esperanza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "надежда"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "desde",
+      "buenas",
+      "malas",
+      "de futuro",
+      "dibujar"
+     ],
+     "purple": [
+      "взгляд",
+      "перспективы",
+      "перспектива"
+     ]
+    },
+    {
+     "blue": [
+      "Ver algo con perspectiva"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la vista",
+      "las vistas",
+      "la perspectiva"
+     ]
+    },
+    {
+     "blue": [
+      "per-",
+      "pre-",
+      "perspectiva"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:430",
+  "level": "B1",
+  "es": "consciente",
+  "type": "POLY",
+  "translation": "Сознательный • В сознании",
+  "forms": [
+   "consciente",
+   "conscientes"
+  ],
+  "explanation": [
+   "Главное: consciente — это сознательный, а ser consciente de значит осознавать что-то.",
+   "С estar это в сознании: El herido está consciente.",
+   "Форма для обоих родов одинаковая, во множественном числе — conscientes."
+  ],
+  "examples": [
+   {
+    "es": "Fue una decisión consciente.",
+    "lv": "Это было сознательное решение."
+   },
+   {
+    "es": "El conductor está consciente.",
+    "lv": "Водитель в сознании."
+   },
+   {
+    "es": "Somos conscientes del problema.",
+    "lv": "Мы осознаем эту проблему."
+   },
+   {
+    "es": "Después de la caída seguía consciente.",
+    "lv": "После падения она оставалась в сознании."
+   },
+   {
+    "es": "No es consciente del peligro.",
+    "lv": "Он не осознает опасности."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "inconsciente",
+    "meaning": "без сознания; безответственный",
+    "example": "Lo encontraron inconsciente. – Его нашли без сознания."
+   },
+   {
+    "word": "a propósito",
+    "meaning": "нарочно",
+    "example": "No lo hice a propósito. – Я сделал это не нарочно."
+   },
+   {
+    "word": "la conciencia",
+    "meaning": "совесть; сознание",
+    "example": "Tengo la conciencia tranquila. – У меня чистая совесть."
+   }
+  ],
+  "tip": [
+   "Ser consciente de — осознавать, estar consciente — быть в сознании.",
+   "То, что осознают, вводит предлог de: consciente del riesgo."
+  ],
+  "important": [
+   "Слово consciente пишется с sc, а conciencia — только с c.",
+   "После обморока спрашивают ¿Está consciente?, а не «¿Es consciente?»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "consciente",
+      "ser consciente de"
+     ],
+     "purple": [
+      "сознательный",
+      "осознавать"
+     ]
+    },
+    {
+     "blue": [
+      "estar",
+      "El herido está consciente."
+     ],
+     "purple": [
+      "в сознании"
+     ]
+    },
+    {
+     "blue": [
+      "conscientes"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "consciente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "сознательное"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "consciente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "в сознании"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conscientes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "осознаем"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "consciente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "в сознании"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "consciente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "осознает"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "inconsciente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "без сознания",
+       "безответственный"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "a propósito"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "нарочно"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la conciencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "совесть",
+       "сознание"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Ser consciente de",
+      "estar consciente"
+     ],
+     "purple": [
+      "осознавать",
+      "в сознании"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "consciente del riesgo"
+     ],
+     "purple": [
+      "осознают"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "consciente",
+      "sc",
+      "conciencia",
+      "c"
+     ]
+    },
+    {
+     "blue": [
+      "¿Está consciente?"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:443",
+  "level": "B1",
+  "es": "la pantalla",
+  "type": "POLY",
+  "translation": "Экран • Абажур",
+  "forms": [
+   "pantalla"
+  ],
+  "explanation": [
+   "Главное: pantalla — это экран телефона, компьютера, телевизора или кинотеатра.",
+   "У лампы la pantalla — это абажур, который смягчает свет.",
+   "Для ясности говорят la pantalla del móvil (экран) или la pantalla de la lámpara (абажур)."
+  ],
+  "examples": [
+   {
+    "es": "Se me ha roto la pantalla del móvil.",
+    "lv": "У меня разбился экран телефона."
+   },
+   {
+    "es": "La lámpara tiene una pantalla de papel.",
+    "lv": "У лампы бумажный абажур."
+   },
+   {
+    "es": "Pasas demasiadas horas delante de la pantalla.",
+    "lv": "Ты проводишь слишком много часов перед экраном."
+   },
+   {
+    "es": "Quiero una pantalla blanca para esta lámpara.",
+    "lv": "Я хочу белый абажур для этой лампы."
+   },
+   {
+    "es": "La pantalla del cine es enorme.",
+    "lv": "Экран в кинотеатре огромный."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el monitor",
+    "meaning": "монитор",
+    "example": "Enciende el monitor. – Включи монитор."
+   },
+   {
+    "word": "la bombilla",
+    "meaning": "лампочка",
+    "example": "La bombilla está fundida. – Лампочка перегорела."
+   },
+   {
+    "word": "el teclado",
+    "meaning": "клавиатура",
+    "example": "El teclado no funciona. – Клавиатура не работает."
+   }
+  ],
+  "tip": [
+   "Рядом с móvil, ordenador или cine это экран, рядом с lámpara — абажур.",
+   "Снимок экрана — это la captura de pantalla, сенсорный экран — la pantalla táctil."
+  ],
+  "important": [
+   "Слово женского рода: la pantalla, хотя по-русски и «экран», и «абажур» — мужского.",
+   "La lámpara — это вся лампа, la pantalla — только ее абажур."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pantalla"
+     ],
+     "purple": [
+      "экран"
+     ]
+    },
+    {
+     "blue": [
+      "la pantalla"
+     ],
+     "purple": [
+      "абажур"
+     ]
+    },
+    {
+     "blue": [
+      "la pantalla del móvil",
+      "la pantalla de la lámpara"
+     ],
+     "purple": [
+      "экран",
+      "абажур"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pantalla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "экран"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pantalla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "абажур"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pantalla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "экраном"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pantalla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "абажур"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pantalla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Экран"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el monitor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "монитор"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la bombilla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "лампочка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el teclado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "клавиатура"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "móvil",
+      "ordenador",
+      "cine",
+      "lámpara"
+     ],
+     "purple": [
+      "экран",
+      "абажур"
+     ]
+    },
+    {
+     "blue": [
+      "la captura de pantalla",
+      "la pantalla táctil"
+     ],
+     "purple": [
+      "экрана",
+      "экран"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la pantalla"
+     ],
+     "purple": [
+      "экран",
+      "абажур"
+     ]
+    },
+    {
+     "blue": [
+      "La lámpara",
+      "la pantalla"
+     ],
+     "purple": [
+      "абажур"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:495",
+  "level": "B1",
+  "es": "quebrar",
+  "type": "POLY",
+  "translation": "Ломать • Разоряться",
+  "forms": [
+   "quebrar",
+   "quiebra",
+   "quebró",
+   "quebraron"
+  ],
+  "explanation": [
+   "Главное: quebrar значит ломать что-то твердое, а о компании — разоряться.",
+   "В этом втором значении дополнения нет: La empresa quebró. — Компания разорилась.",
+   "В настоящем времени e меняется на ie: quiebro, quiebras, quiebra, quebramos, quebráis, quiebran."
+  ],
+  "examples": [
+   {
+    "es": "El viento quebró las ramas del árbol.",
+    "lv": "Ветер сломал ветки дерева."
+   },
+   {
+    "es": "Muchas tiendas quebraron durante la crisis.",
+    "lv": "Во время кризиса разорились многие магазины."
+   },
+   {
+    "es": "El hielo se quebró bajo sus pies.",
+    "lv": "Лед проломился под его ногами."
+   },
+   {
+    "es": "Si no vendemos más, la empresa va a quebrar.",
+    "lv": "Если мы не будем продавать больше, компания разорится."
+   },
+   {
+    "es": "Su banco quebró hace diez años.",
+    "lv": "Его банк разорился десять лет назад."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "romper",
+    "meaning": "ломать; разбивать",
+    "example": "He roto un vaso. – Я разбил стакан."
+   },
+   {
+    "word": "doblar",
+    "meaning": "складывать; сгибать",
+    "example": "Dobla la hoja por la mitad. – Сложи лист пополам."
+   },
+   {
+    "word": "la quiebra",
+    "meaning": "банкротство",
+    "example": "La fábrica está en quiebra. – Фабрика обанкротилась."
+   }
+  ],
+  "tip": [
+   "Если действует компания, банк или магазин, это разоряться, если после глагола стоит твердый предмет — ломать.",
+   "Se le quebró la voz значит, что у человека дрогнул голос."
+  ],
+  "important": [
+   "В Испании в быту о сломанной руке или разбитом стакане говорят romper: Me he roto el brazo; quebrar звучит литературно.",
+   "Говори quiebra, а не «quebra»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "quebrar"
+     ],
+     "purple": [
+      "ломать",
+      "разоряться"
+     ]
+    },
+    {
+     "blue": [
+      "La empresa quebró."
+     ],
+     "purple": [
+      "разорилась"
+     ]
+    },
+    {
+     "blue": [
+      "e",
+      "ie",
+      "quiebro",
+      "quiebras",
+      "quiebra",
+      "quebramos",
+      "quebráis",
+      "quiebran"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "quebró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "сломал"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quebraron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "разорились"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quebró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "проломился"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quebrar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "разорится"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quebró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "разорился"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "romper"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ломать",
+       "разбивать"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "doblar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "складывать",
+       "сгибать"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la quiebra"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "банкротство"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "разоряться",
+      "ломать"
+     ]
+    },
+    {
+     "blue": [
+      "Se le quebró la voz"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "romper",
+      "Me he roto el brazo",
+      "quebrar"
+     ]
+    },
+    {
+     "blue": [
+      "quiebra"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:625",
+  "level": "B1",
+  "es": "atravesar",
+  "type": "POLY",
+  "translation": "Пересекать • Переживать",
+  "forms": [
+   "atravesar",
+   "atraviesa",
+   "atravesamos",
+   "atravesando",
+   "atravesó"
+  ],
+  "explanation": [
+   "Главное: atravesar значит пересекать, проходить через что-то: улицу, лес, страну.",
+   "Со словами crisis или momento это переживать трудное время.",
+   "В настоящем времени e меняется на ie: atravieso, atraviesas, atraviesa, atravesamos, atravesáis, atraviesan."
+  ],
+  "examples": [
+   {
+    "es": "Atravesamos el país en coche.",
+    "lv": "Мы пересекли страну на машине."
+   },
+   {
+    "es": "La empresa está atravesando una crisis.",
+    "lv": "Компания переживает кризис."
+   },
+   {
+    "es": "La carretera atraviesa el bosque.",
+    "lv": "Дорога пересекает лес."
+   },
+   {
+    "es": "Mi amiga atraviesa un momento difícil.",
+    "lv": "Моя подруга переживает трудный момент."
+   },
+   {
+    "es": "El perro atravesó el río nadando.",
+    "lv": "Собака вплавь пересекла реку."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cruzar",
+    "meaning": "переходить, пересекать",
+    "example": "Cruza la calle con cuidado. – Переходи улицу осторожно."
+   },
+   {
+    "word": "recorrer",
+    "meaning": "объезжать, обходить",
+    "example": "Recorrimos toda la isla. – Мы объехали весь остров."
+   },
+   {
+    "word": "pasar por",
+    "meaning": "проезжать через, проходить мимо",
+    "example": "El tren pasa por Zaragoza. – Поезд проходит через Сарагосу."
+   }
+  ],
+  "tip": [
+   "Смотри на дополнение: место — пересекать, crisis, etapa или momento — переживать.",
+   "Об игле или пуле atravesar значит проткнуть или пройти насквозь."
+  ],
+  "important": [
+   "Говори atraviesa, а не «atravesa».",
+   "Место ставят без предлога: atravesar la plaza. О трудном времени можно услышать и atravesar por una crisis."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "atravesar"
+     ],
+     "purple": [
+      "пересекать"
+     ]
+    },
+    {
+     "blue": [
+      "crisis",
+      "momento"
+     ],
+     "purple": [
+      "переживать"
+     ]
+    },
+    {
+     "blue": [
+      "e",
+      "ie",
+      "atravieso",
+      "atraviesas",
+      "atraviesa",
+      "atravesamos",
+      "atravesáis",
+      "atraviesan"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Atravesamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "пересекли"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atravesando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "переживает"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atraviesa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "пересекает"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atraviesa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "переживает"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atravesó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "пересекла"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "cruzar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "переходить",
+       "пересекать"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "recorrer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "объезжать",
+       "обходить"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pasar por"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "проезжать через",
+       "проходить мимо"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "crisis",
+      "etapa",
+      "momento"
+     ],
+     "purple": [
+      "пересекать",
+      "переживать"
+     ]
+    },
+    {
+     "blue": [
+      "atravesar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "atraviesa"
+     ]
+    },
+    {
+     "blue": [
+      "atravesar la plaza",
+      "atravesar por una crisis"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:675",
+  "level": "B1",
+  "es": "la introducción",
+  "type": "POLY",
+  "translation": "Введение (вступление) • Введение (в употребление)",
+  "forms": [
+   "introducción",
+   "introducciones"
+  ],
+  "explanation": [
+   "Главное: introducción — это введение в книге, в речи или в какую-то тему.",
+   "Это еще и введение чего-то нового в употребление, например la introducción del euro.",
+   "Тему, в которую дают введение, показывает предлог a: introducción a la economía."
+  ],
+  "examples": [
+   {
+    "es": "Lee primero la introducción.",
+    "lv": "Сначала прочитай введение."
+   },
+   {
+    "es": "La introducción de los billetes de euro fue en 2002.",
+    "lv": "Введение банкнот евро состоялось в 2002 году."
+   },
+   {
+    "es": "Es un curso de introducción a la fotografía.",
+    "lv": "Это вводный курс фотографии."
+   },
+   {
+    "es": "La introducción de las nuevas normas es difícil.",
+    "lv": "Введение новых правил — дело трудное."
+   },
+   {
+    "es": "La introducción del libro es demasiado larga.",
+    "lv": "Введение к книге слишком длинное."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la presentación",
+    "meaning": "презентация; представление",
+    "example": "La presentación dura diez minutos. – Презентация длится десять минут."
+   },
+   {
+    "word": "el prólogo",
+    "meaning": "предисловие",
+    "example": "El prólogo es de otro autor. – Предисловие написал другой автор."
+   },
+   {
+    "word": "la conclusión",
+    "meaning": "вывод; заключение",
+    "example": "La conclusión es clara. – Вывод ясен."
+   }
+  ],
+  "tip": [
+   "Рядом с книгой, речью или курсом это введение-вступление, рядом с деньгами, законом или техникой — введение в употребление.",
+   "Глагол — introducir: вводить, внедрять, вставлять."
+  ],
+  "important": [
+   "Представить людей друг другу — это la presentación, а не la introducción.",
+   "Пишется с cc: introducción, во множественном числе без знака ударения: introducciones."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "introducción"
+     ],
+     "purple": [
+      "введение"
+     ]
+    },
+    {
+     "blue": [
+      "la introducción del euro"
+     ],
+     "purple": [
+      "введение"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "introducción a la economía"
+     ],
+     "purple": [
+      "введение"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "introducción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "введение"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "introducción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Введение"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "introducción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "вводный"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "introducción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Введение"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "introducción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Введение"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la presentación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "презентация",
+       "представление"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el prólogo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "предисловие"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la conclusión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "вывод",
+       "заключение"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "введение"
+     ]
+    },
+    {
+     "blue": [
+      "introducir"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la presentación",
+      "la introducción"
+     ]
+    },
+    {
+     "blue": [
+      "cc",
+      "introducción",
+      "introducciones"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:701",
+  "level": "B1",
+  "es": "la apuesta",
+  "type": "POLY",
+  "translation": "Пари • Ставка",
+  "forms": [
+   "apuesta",
+   "apuestas"
+  ],
+  "explanation": [
+   "Главное: apuesta — это пари о том, что произойдет, а также ставка — деньги, которые ставят на кон.",
+   "Заключить пари — это hacer una apuesta. Одно пари — единственное число: una apuesta.",
+   "Глагол — apostar: apuesto, apuestas, apuesta."
+  ],
+  "examples": [
+   {
+    "es": "Hicimos una apuesta y gané yo.",
+    "lv": "Мы заключили пари, и выиграл я."
+   },
+   {
+    "es": "La apuesta mínima es de dos euros.",
+    "lv": "Минимальная ставка — два евро."
+   },
+   {
+    "es": "Perdió la apuesta y tuvo que cocinar.",
+    "lv": "Он проиграл пари, и ему пришлось готовить."
+   },
+   {
+    "es": "Subió la apuesta a cien euros.",
+    "lv": "Она подняла ставку до ста евро."
+   },
+   {
+    "es": "Las apuestas deportivas son peligrosas.",
+    "lv": "Спортивные ставки опасны."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el juego",
+    "meaning": "игра; азартные игры",
+    "example": "El juego no es un trabajo. – Азартные игры — это не работа."
+   },
+   {
+    "word": "el premio",
+    "meaning": "приз; выигрыш",
+    "example": "Le tocó el primer premio. – Ему достался главный выигрыш."
+   },
+   {
+    "word": "la lotería",
+    "meaning": "лотерея",
+    "example": "Compro lotería en Navidad. – На Рождество я покупаю лотерейные билеты."
+   }
+  ],
+  "tip": [
+   "С hacer, ganar или perder это обычно пари, с суммой в евро — ставка.",
+   "Apostar por algo в переносном смысле значит возлагать надежды на что-то."
+  ],
+  "important": [
+   "Русское слово «пари» не изменяется, а испанское имеет два числа: одно пари — una apuesta, несколько — apuestas.",
+   "Процентная ставка в банке — это el tipo de interés, а не la apuesta."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "apuesta"
+     ],
+     "purple": [
+      "пари",
+      "ставка"
+     ]
+    },
+    {
+     "blue": [
+      "hacer una apuesta",
+      "una apuesta"
+     ],
+     "purple": [
+      "пари"
+     ]
+    },
+    {
+     "blue": [
+      "apostar",
+      "apuesto",
+      "apuestas",
+      "apuesta"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "apuesta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "пари"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "apuesta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ставка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "apuesta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "пари"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "apuesta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ставку"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "apuestas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ставки"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el juego"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "игра",
+       "азартные игры"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el premio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "приз",
+       "выигрыш"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la lotería"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "лотерея"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "hacer",
+      "ganar",
+      "perder"
+     ],
+     "purple": [
+      "пари",
+      "ставка"
+     ]
+    },
+    {
+     "blue": [
+      "Apostar por algo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "una apuesta",
+      "apuestas"
+     ],
+     "purple": [
+      "пари"
+     ]
+    },
+    {
+     "blue": [
+      "el tipo de interés",
+      "la apuesta"
+     ],
+     "purple": [
+      "ставка"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:715",
+  "level": "B1",
+  "es": "distribuir",
+  "type": "POLY",
+  "translation": "Распределять • Распространять",
+  "forms": [
+   "distribuir",
+   "distribuye",
+   "distribuyó",
+   "distribuyen"
+  ],
+  "explanation": [
+   "Главное: distribuir значит распределять что-то между людьми, группами или помещениями.",
+   "В торговле и прессе это распространять: поставлять товары, фильмы или газеты во многие места.",
+   "Перед a, e и o появляется y: distribuyo, distribuye, distribuyen; прошедшее время distribuyó."
+  ],
+  "examples": [
+   {
+    "es": "La profesora distribuye a los niños en grupos.",
+    "lv": "Учительница распределяет детей по группам."
+   },
+   {
+    "es": "Esta empresa distribuye fruta por toda España.",
+    "lv": "Эта компания распространяет фрукты по всей Испании."
+   },
+   {
+    "es": "El jefe distribuyó las tareas.",
+    "lv": "Начальник распределил задания."
+   },
+   {
+    "es": "Van a distribuir la película en veinte países.",
+    "lv": "Фильм будут распространять в двадцати странах."
+   },
+   {
+    "es": "Las tierras se distribuyeron entre los campesinos.",
+    "lv": "Землю распределили между крестьянами."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "repartir",
+    "meaning": "раздавать; доставлять",
+    "example": "Reparte las cartas, por favor. – Раздай карты, пожалуйста."
+   },
+   {
+    "word": "dividir",
+    "meaning": "делить",
+    "example": "Divide la tarta en ocho partes. – Раздели торт на восемь частей."
+   },
+   {
+    "word": "vender",
+    "meaning": "продавать",
+    "example": "Venden pan y leche. – Они продают хлеб и молоко."
+   }
+  ],
+  "tip": [
+   "С entre или en grupos это распределять, с товарами и por todo el país — распространять.",
+   "Человек или компания, которые распространяют товары, — el distribuidor."
+  ],
+  "important": [
+   "Говори distribuye, а не «distribue».",
+   "Слухи распространяют с глаголом difundir, а не distribuir: difundir un rumor."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "distribuir"
+     ],
+     "purple": [
+      "распределять"
+     ]
+    },
+    {
+     "purple": [
+      "распространять"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "e",
+      "o",
+      "y",
+      "distribuyo",
+      "distribuye",
+      "distribuyen",
+      "distribuyó"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "distribuye"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "распределяет"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distribuye"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "распространяет"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distribuyó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "распределил"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distribuir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "распространять"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distribuyeron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "распределили"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "repartir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "раздавать",
+       "доставлять"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "dividir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "делить"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vender"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "продавать"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "entre",
+      "en grupos",
+      "por todo el país"
+     ],
+     "purple": [
+      "распределять",
+      "распространять"
+     ]
+    },
+    {
+     "blue": [
+      "el distribuidor"
+     ],
+     "purple": [
+      "распространяют"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "distribuye"
+     ]
+    },
+    {
+     "blue": [
+      "difundir",
+      "distribuir",
+      "difundir un rumor"
+     ],
+     "purple": [
+      "распространяют"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:744",
+  "level": "B1",
+  "es": "sensible",
+  "type": "POLY",
+  "translation": "Чувствительный • Ощутимый",
+  "forms": [
+   "sensible",
+   "sensibles"
+  ],
+  "explanation": [
+   "Главное: sensible — это чувствительный: о коже, глазах, приборах, а также о чувствах человека.",
+   "Рядом со словами о переменах это ощутимый, хорошо заметный: una mejora sensible.",
+   "К чему чувствителен, показывает предлог a: sensible al frío. Форма для обоих родов одинаковая."
+  ],
+  "examples": [
+   {
+    "es": "Tengo la piel muy sensible al sol.",
+    "lv": "У меня кожа очень чувствительна к солнцу."
+   },
+   {
+    "es": "Hay una mejora sensible en sus notas.",
+    "lv": "В ее оценках есть ощутимое улучшение."
+   },
+   {
+    "es": "Es un niño sensible y llora con las películas.",
+    "lv": "Он чувствительный ребенок и плачет над фильмами."
+   },
+   {
+    "es": "Este invierno notamos una subida sensible de los precios.",
+    "lv": "Этой зимой мы замечаем ощутимый рост цен."
+   },
+   {
+    "es": "Este jabón es para pieles sensibles.",
+    "lv": "Это мыло для чувствительной кожи."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sensato",
+    "meaning": "благоразумный",
+    "example": "Fue una decisión sensata. – Это было благоразумное решение."
+   },
+   {
+    "word": "delicado",
+    "meaning": "хрупкий; деликатный",
+    "example": "Es un tema delicado. – Это деликатная тема."
+   },
+   {
+    "word": "sentimental",
+    "meaning": "сентиментальный",
+    "example": "Es una canción sentimental. – Это сентиментальная песня."
+   }
+  ],
+  "tip": [
+   "С человеком, кожей или a это чувствительный, с mejora, subida или diferencia — ощутимый.",
+   "Чувствительность — это la sensibilidad."
+  ],
+  "important": [
+   "Sensible не значит «благоразумный»: благоразумный человек — una persona sensata.",
+   "Говори sensible a la luz, а не «sensible contra la luz»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sensible"
+     ],
+     "purple": [
+      "чувствительный"
+     ]
+    },
+    {
+     "blue": [
+      "una mejora sensible"
+     ],
+     "purple": [
+      "ощутимый"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "sensible al frío"
+     ],
+     "purple": [
+      "чувствителен"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sensible"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "чувствительна"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sensible"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ощутимое"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sensible"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "чувствительный"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sensible"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ощутимый"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sensibles"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "чувствительной"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sensato"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "благоразумный"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "delicado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "хрупкий",
+       "деликатный"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sentimental"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "сентиментальный"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a",
+      "mejora",
+      "subida",
+      "diferencia"
+     ],
+     "purple": [
+      "чувствительный",
+      "ощутимый"
+     ]
+    },
+    {
+     "blue": [
+      "la sensibilidad"
+     ],
+     "purple": [
+      "Чувствительность"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Sensible",
+      "una persona sensata"
+     ]
+    },
+    {
+     "blue": [
+      "sensible a la luz"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:904",
+  "level": "B1",
+  "es": "el área",
+  "type": "POLY",
+  "translation": "Площадь • Область • Зона",
+  "forms": [
+   "área",
+   "áreas"
+  ],
+  "explanation": [
+   "Главное: área — это площадь, которую измеряют в квадратных метрах, а также зона, какая-то территория.",
+   "В работе и науке это область: el área de la salud — область здравоохранения.",
+   "Слово женского рода. В единственном числе говорят el área и un área, потому что оно начинается с ударного a, но las áreas."
+  ],
+  "examples": [
+   {
+    "es": "Calcula el área del triángulo.",
+    "lv": "Вычисли площадь треугольника."
+   },
+   {
+    "es": "Es experta en el área de la educación.",
+    "lv": "Она эксперт в области образования."
+   },
+   {
+    "es": "Esta es un área protegida.",
+    "lv": "Это охраняемая зона."
+   },
+   {
+    "es": "El parque tiene un área de dos mil metros cuadrados.",
+    "lv": "Площадь парка — две тысячи квадратных метров."
+   },
+   {
+    "es": "Hay varias áreas de juego para niños.",
+    "lv": "Там есть несколько игровых зон для детей."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la superficie",
+    "meaning": "поверхность; площадь",
+    "example": "La superficie del lago está helada. – Поверхность озера замерзла."
+   },
+   {
+    "word": "la zona",
+    "meaning": "зона, район",
+    "example": "Es una zona tranquila. – Это спокойный район."
+   },
+   {
+    "word": "el campo",
+    "meaning": "поле; область",
+    "example": "Trabaja en el campo de la medicina. – Она работает в области медицины."
+   }
+  ],
+  "tip": [
+   "С metros это площадь, с protegida или de juego — зона, с наукой или работой — область.",
+   "Место отдыха у автострады — это el área de descanso."
+  ],
+  "important": [
+   "Прилагательное ставят в женском роде: el área protegida, а не «el área protegido».",
+   "Говори esta área и toda el área, а не «este área»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "área"
+     ],
+     "purple": [
+      "площадь",
+      "зона"
+     ]
+    },
+    {
+     "blue": [
+      "el área de la salud"
+     ],
+     "purple": [
+      "область"
+     ]
+    },
+    {
+     "blue": [
+      "el área",
+      "un área",
+      "a",
+      "las áreas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "área"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "площадь"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "área"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "области"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "área"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "зона"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "área"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Площадь"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "áreas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "зон"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la superficie"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "поверхность",
+       "площадь"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la zona"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "зона",
+       "район"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el campo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "поле",
+       "область"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "metros",
+      "protegida",
+      "de juego"
+     ],
+     "purple": [
+      "площадь",
+      "зона",
+      "область"
+     ]
+    },
+    {
+     "blue": [
+      "el área de descanso"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el área protegida"
+     ]
+    },
+    {
+     "blue": [
+      "esta área",
+      "toda el área"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1051",
+  "level": "B1",
+  "es": "mezquino",
+  "type": "POLY",
+  "translation": "Подлый • Скупой",
+  "forms": [
+   "mezquino",
+   "mezquina",
+   "mezquinos",
+   "mezquinas"
+  ],
+  "explanation": [
+   "Главное: mezquino — это подлый, низкий: о человеке или поступке.",
+   "Это еще и скупой, тот, кому жалко денег даже на мелочи.",
+   "Слово изменяется: mezquino, mezquina, mezquinos, mezquinas."
+  ],
+  "examples": [
+   {
+    "es": "Fue un comentario mezquino.",
+    "lv": "Это было подлое замечание."
+   },
+   {
+    "es": "Es tan mezquino que no da propina nunca.",
+    "lv": "Он такой скупой, что никогда не дает чаевых."
+   },
+   {
+    "es": "Es mezquino reírse de los débiles.",
+    "lv": "Подло смеяться над слабыми."
+   },
+   {
+    "es": "Su tío, rico pero mezquino, no le prestó nada.",
+    "lv": "Его дядя, богатый, но скупой, ничего ему не одолжил."
+   },
+   {
+    "es": "Usó una mentira mezquina para ganar.",
+    "lv": "Она прибегла к подлой лжи, чтобы победить."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "tacaño",
+    "meaning": "скупой, прижимистый",
+    "example": "Mi jefe es muy tacaño. – Мой начальник очень скупой."
+   },
+   {
+    "word": "malo",
+    "meaning": "плохой, злой",
+    "example": "No seas malo. – Не будь злым."
+   },
+   {
+    "word": "generoso",
+    "meaning": "щедрый",
+    "example": "Es generosa con sus amigos. – Она щедра к своим друзьям."
+   }
+  ],
+  "tip": [
+   "Рядом с comentario, mentira или venganza это подлый, рядом с деньгами и propina — скупой.",
+   "Противоположность обоих значений — generoso: и щедрый, и великодушный."
+  ],
+  "important": [
+   "Это сильное слово письменной речи. В разговоре скупой — tacaño.",
+   "Сочетание qui произносят как «ки»: буква u здесь не слышна."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "mezquino"
+     ],
+     "purple": [
+      "подлый"
+     ]
+    },
+    {
+     "purple": [
+      "скупой"
+     ]
+    },
+    {
+     "blue": [
+      "mezquino",
+      "mezquina",
+      "mezquinos",
+      "mezquinas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "mezquino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "подлое"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mezquino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "скупой"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mezquino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Подло"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mezquino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "скупой"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mezquina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "подлой"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "tacaño"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "скупой",
+       "прижимистый"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "malo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "плохой",
+       "злой"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "generoso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "щедрый"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "comentario",
+      "mentira",
+      "venganza",
+      "propina"
+     ],
+     "purple": [
+      "подлый",
+      "скупой"
+     ]
+    },
+    {
+     "blue": [
+      "generoso"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tacaño"
+     ],
+     "purple": [
+      "скупой"
+     ]
+    },
+    {
+     "blue": [
+      "qui",
+      "u"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1115",
+  "level": "B1",
+  "es": "la reja",
+  "type": "POLY",
+  "translation": "Решетка • Лемех",
+  "forms": [
+   "reja",
+   "rejas"
+  ],
+  "explanation": [
+   "Главное: reja — это металлическая решетка на окне или двери.",
+   "В сельском хозяйстве la reja del arado — это лемех плуга, острая часть, которая режет землю.",
+   "Слово женского рода: la reja, las rejas."
+  ],
+  "examples": [
+   {
+    "es": "La ventana tiene una reja de hierro.",
+    "lv": "На окне железная решетка."
+   },
+   {
+    "es": "La reja del arado corta la tierra.",
+    "lv": "Лемех плуга режет землю."
+   },
+   {
+    "es": "El gato pasa entre las rejas.",
+    "lv": "Кот пролезает сквозь решетку."
+   },
+   {
+    "es": "El campesino limpia la reja después de arar.",
+    "lv": "После пахоты крестьянин чистит лемех."
+   },
+   {
+    "es": "Pusieron rejas en las ventanas de la planta baja.",
+    "lv": "На окна первого этажа поставили решетки."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la valla",
+    "meaning": "забор",
+    "example": "El perro saltó la valla. – Собака перепрыгнула через забор."
+   },
+   {
+    "word": "la verja",
+    "meaning": "ограда, решетчатые ворота",
+    "example": "La verja del jardín está abierta. – Ворота сада открыты."
+   },
+   {
+    "word": "el arado",
+    "meaning": "плуг",
+    "example": "El arado es muy viejo. – Плуг очень старый."
+   }
+  ],
+  "tip": [
+   "Рядом с окном или тюрьмой это решетка, рядом с arado и землей — лемех.",
+   "Estar entre rejas значит «сидеть за решеткой», то есть в тюрьме."
+  ],
+  "important": [
+   "Не путай la reja с la oreja: la oreja — это ухо.",
+   "Звук j произносят похоже на русское «х»: reja."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "reja"
+     ],
+     "purple": [
+      "решетка"
+     ]
+    },
+    {
+     "blue": [
+      "la reja del arado"
+     ],
+     "purple": [
+      "лемех"
+     ]
+    },
+    {
+     "blue": [
+      "la reja",
+      "las rejas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "reja"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "решетка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reja"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Лемех"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rejas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "решетку"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reja"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "лемех"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rejas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "решетки"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la valla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "забор"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la verja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ограда",
+       "решетчатые ворота"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el arado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "плуг"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "arado"
+     ],
+     "purple": [
+      "решетка",
+      "лемех"
+     ]
+    },
+    {
+     "blue": [
+      "Estar entre rejas"
+     ],
+     "purple": [
+      "решеткой"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la reja",
+      "la oreja"
+     ]
+    },
+    {
+     "blue": [
+      "j",
+      "reja"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1998",
+  "level": "B1",
+  "es": "sobrio",
+  "type": "POLY",
+  "translation": "Трезвый • Сдержанный • Строгий (о стиле)",
+  "forms": [
+   "sobrio",
+   "sobria",
+   "sobrios",
+   "sobrias"
+  ],
+  "explanation": [
+   "Главное: sobrio с estar — это трезвый, не пьяный.",
+   "О характере человека с ser это сдержанный, умеренный. О стиле это строгий, простой, без лишней роскоши.",
+   "Слово изменяется: sobrio, sobria, sobrios, sobrias."
+  ],
+  "examples": [
+   {
+    "es": "No conduzcas si no estás sobrio.",
+    "lv": "Не садись за руль, если ты не трезв."
+   },
+   {
+    "es": "Es un hombre sobrio: come poco y habla poco.",
+    "lv": "Он сдержанный человек: мало ест и мало говорит."
+   },
+   {
+    "es": "El salón tiene una decoración sobria.",
+    "lv": "Гостиная оформлена в строгом стиле."
+   },
+   {
+    "es": "Solo Ana está sobria esta noche.",
+    "lv": "Сегодня вечером трезва только Ана."
+   },
+   {
+    "es": "Lleva un traje sobrio y elegante.",
+    "lv": "На нем строгий и элегантный костюм."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "borracho",
+    "meaning": "пьяный",
+    "example": "Está un poco borracho. – Он немного пьян."
+   },
+   {
+    "word": "sencillo",
+    "meaning": "простой",
+    "example": "Es una receta sencilla. – Это простой рецепт."
+   },
+   {
+    "word": "en ayunas",
+    "meaning": "натощак",
+    "example": "Venga en ayunas, por favor. – Приходите натощак, пожалуйста."
+   }
+  ],
+  "tip": [
+   "Рядом с алкоголем и estar это трезвый, рядом с характером человека — сдержанный, рядом с estilo, traje или decoración — строгий.",
+   "Помогают противоположности: borracho — пьяный, llamativo — броский."
+  ],
+  "important": [
+   "Está sobrio — «он сейчас трезв», а es sobrio — «он сдержанный человек».",
+   "Натощак перед анализами — это en ayunas, а не sobrio."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sobrio",
+      "estar"
+     ],
+     "purple": [
+      "трезвый"
+     ]
+    },
+    {
+     "blue": [
+      "ser"
+     ],
+     "purple": [
+      "сдержанный",
+      "строгий"
+     ]
+    },
+    {
+     "blue": [
+      "sobrio",
+      "sobria",
+      "sobrios",
+      "sobrias"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sobrio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "трезв"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sobrio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "сдержанный"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sobria"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "строгом"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sobria"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "трезва"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sobrio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "строгий"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "borracho"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "пьяный"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sencillo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "простой"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "en ayunas"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "натощак"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "estar",
+      "estilo",
+      "traje",
+      "decoración"
+     ],
+     "purple": [
+      "трезвый",
+      "сдержанный",
+      "строгий"
+     ]
+    },
+    {
+     "blue": [
+      "borracho",
+      "llamativo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Está sobrio",
+      "es sobrio"
+     ],
+     "purple": [
+      "трезв",
+      "сдержанный"
+     ]
+    },
+    {
+     "blue": [
+      "en ayunas",
+      "sobrio"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2483",
+  "level": "B1",
+  "es": "untar",
+  "type": "POLY",
+  "translation": "Намазывать • Подкупать",
+  "forms": [
+   "untar",
+   "unta",
+   "untó",
+   "untaron"
+  ],
+  "explanation": [
+   "Главное: untar значит намазывать: масло на хлеб, крем на кожу; сковороду тоже смазывают маслом с этим глаголом.",
+   "В разговорной речи untar a alguien — это подкупать кого-то, по-русски тоже «подмазать».",
+   "Можно сказать двумя способами: untar el pan con mantequilla и untar mantequilla en el pan."
+  ],
+  "examples": [
+   {
+    "es": "Unta la tostada con mermelada.",
+    "lv": "Намажь тост вареньем."
+   },
+   {
+    "es": "Untaron al policía para entrar.",
+    "lv": "Они подкупили полицейского, чтобы войти."
+   },
+   {
+    "es": "¿Me pasas el queso para untar?",
+    "lv": "Передашь мне сыр, который намазывают на хлеб?"
+   },
+   {
+    "es": "Untó el molde con aceite.",
+    "lv": "Она смазала форму маслом."
+   },
+   {
+    "es": "Dicen que untaron a un político.",
+    "lv": "Говорят, что подкупили какого-то политика."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sobornar",
+    "meaning": "подкупать, давать взятку",
+    "example": "Intentaron sobornar al juez. – Они пытались подкупить судью."
+   },
+   {
+    "word": "manchar",
+    "meaning": "пачкать",
+    "example": "Te has manchado la camisa. – Ты испачкал рубашку."
+   },
+   {
+    "word": "mojar",
+    "meaning": "мочить; макать",
+    "example": "Moja el pan en la leche. – Обмакни хлеб в молоко."
+   }
+  ],
+  "tip": [
+   "Рядом с едой, кремом или маслом это намазывать, рядом с должностным лицом и a — подкупать.",
+   "По-русски «подмазать» тоже можно и сковороду, и чиновника: образ в обоих языках один."
+  ],
+  "important": [
+   "В официальной речи и в новостях подкупать — это sobornar; untar — разговорное слово.",
+   "Случайно испачкать одежду — это manchar, а не untar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "untar"
+     ],
+     "purple": [
+      "намазывать"
+     ]
+    },
+    {
+     "blue": [
+      "untar a alguien"
+     ],
+     "purple": [
+      "подкупать"
+     ]
+    },
+    {
+     "blue": [
+      "untar el pan con mantequilla",
+      "untar mantequilla en el pan"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Unta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Намажь"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Untaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "подкупили"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "untar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "намазывают"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Untó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "смазала"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "untaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "подкупили"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sobornar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "подкупать",
+       "давать взятку"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "manchar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "пачкать"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mojar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "мочить",
+       "макать"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a"
+     ],
+     "purple": [
+      "намазывать",
+      "подкупать"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "sobornar",
+      "untar"
+     ],
+     "purple": [
+      "подкупать"
+     ]
+    },
+    {
+     "blue": [
+      "manchar",
+      "untar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2553",
+  "level": "B1",
+  "es": "hincharse",
+  "type": "POLY",
+  "translation": "Опухать • Объедаться",
+  "forms": [
+   "hincharse",
+   "hinchó",
+   "hinchamos",
+   "hinchado",
+   "hincharon"
+  ],
+  "explanation": [
+   "Главное: hincharse значит опухать — о ноге, руке или лице.",
+   "В разговорной речи это объедаться: hincharse de pasteles или hincharse a comer.",
+   "Без se глагол hinchar значит надувать: hinchar un globo."
+  ],
+  "examples": [
+   {
+    "es": "Se me ha hinchado el pie.",
+    "lv": "У меня опухла ступня."
+   },
+   {
+    "es": "En Navidad nos hinchamos de dulces.",
+    "lv": "На Рождество мы объедаемся сладостями."
+   },
+   {
+    "es": "Con el calor se me hinchan las piernas.",
+    "lv": "От жары у меня опухают ноги."
+   },
+   {
+    "es": "Los niños se hincharon de helado.",
+    "lv": "Дети объелись мороженым."
+   },
+   {
+    "es": "La picadura se hinchó enseguida.",
+    "lv": "Место укуса сразу опухло."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "inflar",
+    "meaning": "надувать",
+    "example": "Infla el colchón. – Надуй матрас."
+   },
+   {
+    "word": "crecer",
+    "meaning": "расти; прибывать",
+    "example": "El río ha crecido mucho. – Вода в реке сильно поднялась."
+   },
+   {
+    "word": "estar lleno",
+    "meaning": "наесться",
+    "example": "No quiero más, estoy lleno. – Больше не хочу, я наелся."
+   }
+  ],
+  "tip": [
+   "Если речь о части тела, это опухать, если о человеке и есть de или a comer — объедаться.",
+   "Hincharse a с глаголом значит делать что-то без меры: hincharse a reír."
+  ],
+  "important": [
+   "У кого что-то опухает, показывают me, te, le: Se me hinchó el dedo, а не «Mi dedo hinchó».",
+   "Слово начинается с h, которую не произносят."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hincharse"
+     ],
+     "purple": [
+      "опухать"
+     ]
+    },
+    {
+     "blue": [
+      "hincharse de pasteles",
+      "hincharse a comer"
+     ],
+     "purple": [
+      "объедаться"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "hinchar",
+      "hinchar un globo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "hinchado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "опухла"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hinchamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "объедаемся"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hinchan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "опухают"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hincharon"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "объелись"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hinchó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "опухло"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "inflar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "надувать"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "crecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "расти",
+       "прибывать"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estar lleno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "наесться"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de",
+      "a comer"
+     ],
+     "purple": [
+      "опухать",
+      "объедаться"
+     ]
+    },
+    {
+     "blue": [
+      "Hincharse a",
+      "hincharse a reír"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "me",
+      "te",
+      "le",
+      "Se me hinchó el dedo"
+     ],
+     "purple": [
+      "опухает"
+     ]
+    },
+    {
+     "blue": [
+      "h"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2626",
+  "level": "B1",
+  "es": "hundirse",
+  "type": "POLY",
+  "translation": "Тонуть • Рушиться",
+  "forms": [
+   "hundirse",
+   "hunde",
+   "hundió",
+   "hundieron"
+  ],
+  "explanation": [
+   "Главное: hundirse значит тонуть в воде или в грязи.",
+   "О здании, крыше или компании это рушиться; так же говорят о человеке, которого сломило горе.",
+   "Без se глагол hundir — это топить: Hundieron el barco. — Они потопили корабль."
+  ],
+  "examples": [
+   {
+    "es": "El barco se hundió en diez minutos.",
+    "lv": "Корабль затонул за десять минут."
+   },
+   {
+    "es": "El techo se hundió por la nieve.",
+    "lv": "Крыша рухнула из-за снега."
+   },
+   {
+    "es": "Las botas se hunden en el barro.",
+    "lv": "Сапоги тонут в грязи."
+   },
+   {
+    "es": "La casa abandonada se hundió anoche.",
+    "lv": "Заброшенный дом рухнул прошлой ночью."
+   },
+   {
+    "es": "Se hundió cuando murió su padre.",
+    "lv": "Когда умер отец, он сломался."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "caerse",
+    "meaning": "падать",
+    "example": "Se cayó por la escalera. – Он упал с лестницы."
+   },
+   {
+    "word": "ahogarse",
+    "meaning": "тонуть (о человеке)",
+    "example": "Un hombre se ahogó en el lago. – В озере утонул мужчина."
+   },
+   {
+    "word": "flotar",
+    "meaning": "плавать (на поверхности)",
+    "example": "La madera flota. – Дерево не тонет."
+   }
+  ],
+  "tip": [
+   "Если есть barco, agua или barro, это тонуть, если techo, casa или empresa — рушиться.",
+   "El hundimiento — это и гибель корабля, и обрушение."
+  ],
+  "important": [
+   "По-русски и корабль, и человек тонут, но об утонувшем человеке говорят ahogarse, а не hundirse.",
+   "Корабль тонет сам — нужно se: El barco se hunde, а не «El barco hunde»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hundirse"
+     ],
+     "purple": [
+      "тонуть"
+     ]
+    },
+    {
+     "purple": [
+      "рушиться"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "hundir",
+      "Hundieron el barco."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "hundió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "затонул"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hundió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "рухнула"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hunden"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "тонут"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hundió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "рухнул"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hundió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "сломался"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "caerse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "падать"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ahogarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "тонуть"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "flotar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "плавать"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "barco",
+      "agua",
+      "barro",
+      "techo",
+      "casa",
+      "empresa"
+     ],
+     "purple": [
+      "тонуть",
+      "рушиться"
+     ]
+    },
+    {
+     "blue": [
+      "El hundimiento"
+     ],
+     "purple": [
+      "обрушение"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ahogarse",
+      "hundirse"
+     ],
+     "purple": [
+      "тонут"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "El barco se hunde"
+     ],
+     "purple": [
+      "тонет"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2767",
+  "level": "B1",
+  "es": "tropezar",
+  "type": "POLY",
+  "translation": "Спотыкаться • Случайно встретить",
+  "forms": [
+   "tropezar",
+   "tropecé",
+   "tropiezo",
+   "tropiezas",
+   "tropezó",
+   "tropezamos"
+  ],
+  "explanation": [
+   "Главное: tropezar значит спотыкаться, зацепиться ногой: Tropecé con una piedra.",
+   "Tropezar con alguien или tropezarse con alguien — это случайно встретить кого-то.",
+   "В настоящем времени e меняется на ie: tropiezo, tropiezas, tropieza; перед e пишут c: tropecé."
+  ],
+  "examples": [
+   {
+    "es": "Tropecé con el escalón y casi me caigo.",
+    "lv": "Я споткнулся о ступеньку и чуть не упал."
+   },
+   {
+    "es": "Ayer tropecé con tu hermano en el mercado.",
+    "lv": "Вчера на рынке я случайно встретил твоего брата."
+   },
+   {
+    "es": "Mira al suelo o vas a tropezar.",
+    "lv": "Смотри под ноги, а то споткнешься."
+   },
+   {
+    "es": "El camarero tropezó con una silla.",
+    "lv": "Официант споткнулся о стул."
+   },
+   {
+    "es": "Nos tropezamos con unos vecinos en Roma.",
+    "lv": "В Риме мы случайно встретили соседей."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "resbalar",
+    "meaning": "поскользнуться",
+    "example": "Resbalé en el hielo. – Я поскользнулся на льду."
+   },
+   {
+    "word": "encontrarse con",
+    "meaning": "встретить",
+    "example": "Me encontré con Ana en el tren. – Я встретил Ану в поезде."
+   },
+   {
+    "word": "quedar con",
+    "meaning": "договориться о встрече",
+    "example": "He quedado con Luis a las seis. – Я договорился встретиться с Луисом в шесть."
+   }
+  ],
+  "tip": [
+   "После con стоит предмет — спотыкаться, после con стоит человек — обычно случайно встретить.",
+   "Tropezar con un problema значит столкнуться с проблемой."
+  ],
+  "important": [
+   "Говори tropiezo, а не «tropezo», и пиши tropecé, а не «tropezé».",
+   "Если о встрече договорились, tropezar не подходит: это quedar con."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tropezar",
+      "Tropecé con una piedra."
+     ],
+     "purple": [
+      "спотыкаться"
+     ]
+    },
+    {
+     "blue": [
+      "Tropezar con alguien",
+      "tropezarse con alguien"
+     ],
+     "purple": [
+      "случайно встретить"
+     ]
+    },
+    {
+     "blue": [
+      "e",
+      "ie",
+      "tropiezo",
+      "tropiezas",
+      "tropieza",
+      "c",
+      "tropecé"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Tropecé"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "споткнулся"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tropecé"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "случайно встретил"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tropezar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "споткнешься"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tropezó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "споткнулся"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tropezamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "случайно встретили"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "resbalar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "поскользнуться"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "encontrarse con"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "встретить"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "quedar con"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "договориться о встрече"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "con"
+     ],
+     "purple": [
+      "спотыкаться",
+      "случайно встретить"
+     ]
+    },
+    {
+     "blue": [
+      "Tropezar con un problema"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tropiezo",
+      "tropecé"
+     ]
+    },
+    {
+     "blue": [
+      "tropezar",
+      "quedar con"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2893",
+  "level": "B1",
+  "es": "el tono",
+  "type": "POLY",
+  "translation": "Тон • Сигнал",
+  "forms": [
+   "tono",
+   "tonos"
+  ],
+  "explanation": [
+   "Главное: tono — это тон голоса, цвета или музыки.",
+   "У телефона это сигнал: el tono de llamada — сигнал вызова, рингтон.",
+   "Слово мужского рода: el tono, los tonos."
+  ],
+  "examples": [
+   {
+    "es": "No me hables en ese tono.",
+    "lv": "Не говори со мной таким тоном."
+   },
+   {
+    "es": "He cambiado el tono de llamada.",
+    "lv": "Я поменял сигнал вызова."
+   },
+   {
+    "es": "¿Tiene esta camisa en un tono más claro?",
+    "lv": "У вас есть эта рубашка в более светлом тоне?"
+   },
+   {
+    "es": "Deje su mensaje después del tono.",
+    "lv": "Оставьте сообщение после сигнала."
+   },
+   {
+    "es": "Lo dijo con un tono muy serio.",
+    "lv": "Он сказал это очень серьезным тоном."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el sonido",
+    "meaning": "звук",
+    "example": "Me gusta el sonido de la lluvia. – Мне нравится звук дождя."
+   },
+   {
+    "word": "la nota",
+    "meaning": "нота; оценка",
+    "example": "Esta nota es muy alta. – Эта нота очень высокая."
+   },
+   {
+    "word": "la señal",
+    "meaning": "знак; сигнал",
+    "example": "Espera mi señal. – Жди моего знака."
+   }
+  ],
+  "tip": [
+   "С voz, serio или цветом это тон, с llamada, móvil или mensaje — сигнал.",
+   "Fuera de tono значит «неуместный»: un comentario fuera de tono."
+  ],
+  "important": [
+   "Звук вообще — это el sonido, а не el tono.",
+   "Тонна как мера веса — другое слово: la tonelada."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tono"
+     ],
+     "purple": [
+      "тон"
+     ]
+    },
+    {
+     "blue": [
+      "el tono de llamada"
+     ],
+     "purple": [
+      "сигнал"
+     ]
+    },
+    {
+     "blue": [
+      "el tono",
+      "los tonos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tono"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "тоном"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tono"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "сигнал"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tono"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "тоне"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tono"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "сигнала"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tono"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "тоном"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el sonido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "звук"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la nota"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "нота",
+       "оценка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la señal"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "знак",
+       "сигнал"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "voz",
+      "serio",
+      "llamada",
+      "móvil",
+      "mensaje"
+     ],
+     "purple": [
+      "тон",
+      "сигнал"
+     ]
+    },
+    {
+     "blue": [
+      "Fuera de tono",
+      "un comentario fuera de tono"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el sonido",
+      "el tono"
+     ]
+    },
+    {
+     "blue": [
+      "la tonelada"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2903",
+  "level": "B1",
+  "es": "confiar",
+  "type": "POLY",
+  "translation": "Доверять (кому-то) • Доверять (что-то кому-то)",
+  "forms": [
+   "confiar",
+   "confío",
+   "confía",
+   "confió",
+   "confían"
+  ],
+  "explanation": [
+   "Главное: confiar en значит доверять кому-то, верить в него: Confío en ti.",
+   "Confiar algo a alguien — это доверять кому-то вещь, дело или тайну.",
+   "На i ставят знак ударения: confío, confías, confía, confían, но confiamos, confiáis."
+  ],
+  "examples": [
+   {
+    "es": "Confía en mí, todo saldrá bien.",
+    "lv": "Доверься мне, всё будет хорошо."
+   },
+   {
+    "es": "Le confió su secreto a su mejor amiga.",
+    "lv": "Она доверила свою тайну лучшей подруге."
+   },
+   {
+    "es": "No confío en las noticias de internet.",
+    "lv": "Я не доверяю новостям из интернета."
+   },
+   {
+    "es": "Me han confiado las llaves de la oficina.",
+    "lv": "Мне доверили ключи от офиса."
+   },
+   {
+    "es": "Los niños confían en su maestra.",
+    "lv": "Дети доверяют своей учительнице."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "fiarse de",
+    "meaning": "доверять",
+    "example": "No me fío de él. – Я ему не доверяю."
+   },
+   {
+    "word": "la confianza",
+    "meaning": "доверие",
+    "example": "Gracias por tu confianza. – Спасибо за твое доверие."
+   },
+   {
+    "word": "dudar de",
+    "meaning": "сомневаться в",
+    "example": "Dudo de sus palabras. – Я сомневаюсь в его словах."
+   }
+  ],
+  "tip": [
+   "С en это доверять человеку, с вещью и a — доверять ему что-то.",
+   "По-русски глагол один: доверять кому-то и доверять что-то кому-то. По-испански разницу показывает предлог."
+  ],
+  "important": [
+   "«Я тебе доверяю» — это Confío en ti, а не «Te confío» и не «Confío a ti».",
+   "Предлоги разные: confiar en, но fiarse de."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "confiar en",
+      "Confío en ti."
+     ],
+     "purple": [
+      "доверять"
+     ]
+    },
+    {
+     "blue": [
+      "Confiar algo a alguien"
+     ],
+     "purple": [
+      "доверять"
+     ]
+    },
+    {
+     "blue": [
+      "i",
+      "confío",
+      "confías",
+      "confía",
+      "confían",
+      "confiamos",
+      "confiáis"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Confía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Доверься"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "confió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "доверила"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "confío"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "доверяю"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "confiado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "доверили"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "confían"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "доверяют"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "fiarse de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "доверять"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la confianza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "доверие"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "dudar de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "сомневаться в"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en",
+      "a"
+     ],
+     "purple": [
+      "доверять"
+     ]
+    },
+    {
+     "purple": [
+      "доверять"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Confío en ti"
+     ],
+     "purple": [
+      "доверяю"
+     ]
+    },
+    {
+     "blue": [
+      "confiar en",
+      "fiarse de"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2914",
+  "level": "B1",
+  "es": "fiel",
+  "type": "POLY",
+  "translation": "Верный • Точный • Верующий",
+  "forms": [
+   "fiel",
+   "fieles"
+  ],
+  "explanation": [
+   "Главное: fiel — это верный человеку, идее или обещанию. Кому или чему — показывает предлог a.",
+   "О переводе, копии или рассказе это точный, близкий к оригиналу.",
+   "Существительное el fiel, обычно во множественном числе los fieles, — это верующий в церкви."
+  ],
+  "examples": [
+   {
+    "es": "El perro es un animal muy fiel.",
+    "lv": "Собака — очень верное животное."
+   },
+   {
+    "es": "Es una traducción muy fiel.",
+    "lv": "Это очень точный перевод."
+   },
+   {
+    "es": "Los fieles rezan en la iglesia.",
+    "lv": "Верующие молятся в церкви."
+   },
+   {
+    "es": "Siempre ha sido fiel a sus ideas.",
+    "lv": "Она всегда была верна своим идеям."
+   },
+   {
+    "es": "La plaza se llenó de fieles.",
+    "lv": "Площадь заполнилась верующими."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "leal",
+    "meaning": "преданный",
+    "example": "Es un amigo leal. – Он преданный друг."
+   },
+   {
+    "word": "infiel",
+    "meaning": "неверный",
+    "example": "Su marido le fue infiel. – Муж был ей неверен."
+   },
+   {
+    "word": "exacto",
+    "meaning": "точный",
+    "example": "Dame la hora exacta. – Скажи мне точное время."
+   }
+  ],
+  "tip": [
+   "С a это верный, рядом с traducción или copia — точный, с los и церковью — верующие.",
+   "Верность — это la fidelidad; постоянный покупатель магазина — un cliente fiel."
+  ],
+  "important": [
+   "Говори fiel a alguien, а не «fiel con alguien».",
+   "Слово не меняется по родам: un perro fiel, una amiga fiel; во множественном числе fieles."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fiel",
+      "a"
+     ],
+     "purple": [
+      "верный"
+     ]
+    },
+    {
+     "purple": [
+      "точный"
+     ]
+    },
+    {
+     "blue": [
+      "el fiel",
+      "los fieles"
+     ],
+     "purple": [
+      "верующий"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fiel"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "верное"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fiel"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "точный"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fieles"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Верующие"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fiel"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "верна"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fieles"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "верующими"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "leal"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "преданный"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "infiel"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "неверный"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "exacto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "точный"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a",
+      "traducción",
+      "copia",
+      "los"
+     ],
+     "purple": [
+      "верный",
+      "точный",
+      "верующие"
+     ]
+    },
+    {
+     "blue": [
+      "la fidelidad",
+      "un cliente fiel"
+     ],
+     "purple": [
+      "Верность"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "fiel a alguien"
+     ]
+    },
+    {
+     "blue": [
+      "un perro fiel",
+      "una amiga fiel",
+      "fieles"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3042",
+  "level": "B1",
+  "es": "la asociación",
+  "type": "POLY",
+  "translation": "Объединение • Ассоциация",
+  "forms": [
+   "asociación",
+   "asociaciones"
+  ],
+  "explanation": [
+   "Главное: asociación — это объединение: люди, которые собрались вместе ради общей цели.",
+   "В мыслях это ассоциация: одно напоминает о другом.",
+   "Ассоциацию в мыслях часто называют la asociación de ideas."
+  ],
+  "examples": [
+   {
+    "es": "Trabaja en una asociación de vecinos.",
+    "lv": "Она работает в объединении жильцов."
+   },
+   {
+    "es": "El juego es fácil: una palabra y una asociación.",
+    "lv": "Игра простая: слово и ассоциация."
+   },
+   {
+    "es": "La asociación ayuda a los animales sin casa.",
+    "lv": "Объединение помогает бездомным животным."
+   },
+   {
+    "es": "Por asociación de ideas, pensé en mi abuela.",
+    "lv": "По ассоциации я вспомнил о бабушке."
+   },
+   {
+    "es": "Para mí, la asociación entre mar y verano es natural.",
+    "lv": "Для меня ассоциация моря с летом естественна."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la empresa",
+    "meaning": "предприятие, компания",
+    "example": "La empresa tiene veinte empleados. – В компании двадцать сотрудников."
+   },
+   {
+    "word": "el club",
+    "meaning": "клуб",
+    "example": "Soy socio de un club de tenis. – Я член теннисного клуба."
+   },
+   {
+    "word": "la sociedad",
+    "meaning": "общество",
+    "example": "La sociedad cambia rápido. – Общество быстро меняется."
+   }
+  ],
+  "tip": [
+   "С de vecinos или de padres это объединение, с de ideas, palabra или entre — ассоциация.",
+   "Член объединения — это el socio или la socia, вступить — hacerse socio."
+  ],
+  "important": [
+   "Всё общество — это la sociedad, а не la asociación.",
+   "Во множественном числе знак ударения исчезает: las asociaciones."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "asociación"
+     ],
+     "purple": [
+      "объединение"
+     ]
+    },
+    {
+     "purple": [
+      "ассоциация"
+     ]
+    },
+    {
+     "blue": [
+      "la asociación de ideas"
+     ],
+     "purple": [
+      "Ассоциацию"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "asociación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "объединении"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asociación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ассоциация"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asociación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Объединение"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asociación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ассоциации"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asociación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ассоциация"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la empresa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "предприятие",
+       "компания"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el club"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "клуб"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la sociedad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "общество"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de vecinos",
+      "de padres",
+      "de ideas",
+      "palabra",
+      "entre"
+     ],
+     "purple": [
+      "объединение",
+      "ассоциация"
+     ]
+    },
+    {
+     "blue": [
+      "el socio",
+      "la socia",
+      "hacerse socio"
+     ],
+     "purple": [
+      "объединения"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la sociedad",
+      "la asociación"
+     ]
+    },
+    {
+     "blue": [
+      "las asociaciones"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3131",
+  "level": "B1",
+  "es": "el perdón",
+  "type": "POLY",
+  "translation": "Прощение • Извините",
+  "forms": [
+   "perdón"
+  ],
+  "explanation": [
+   "Главное: el perdón — это прощение, а восклицание ¡Perdón! значит «Извините!».",
+   "Pedir perdón — это просить прощения: Le pedí perdón a mi madre.",
+   "С вопросительной интонацией ¿Perdón? значит «Извините, что вы сказали?»."
+  ],
+  "examples": [
+   {
+    "es": "Me pidió perdón por llegar tarde.",
+    "lv": "Он попросил у меня прощения за опоздание."
+   },
+   {
+    "es": "Perdón, ¿dónde está la salida?",
+    "lv": "Извините, где выход?"
+   },
+   {
+    "es": "El perdón no siempre es fácil.",
+    "lv": "Прощение не всегда дается легко."
+   },
+   {
+    "es": "¡Perdón! No la había visto.",
+    "lv": "Извините! Я вас не заметил."
+   },
+   {
+    "es": "Con el tiempo llegó el perdón.",
+    "lv": "Со временем пришло прощение."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "lo siento",
+    "meaning": "мне жаль",
+    "example": "Lo siento mucho. – Мне очень жаль."
+   },
+   {
+    "word": "la disculpa",
+    "meaning": "извинение",
+    "example": "Acepto tus disculpas. – Я принимаю твои извинения."
+   },
+   {
+    "word": "gracias",
+    "meaning": "спасибо",
+    "example": "Gracias por venir. – Спасибо, что пришел."
+   }
+  ],
+  "tip": [
+   "С el или pedir это прощение, отдельно в начале предложения — «извините».",
+   "Глагол — perdonar: Perdona — извини, Perdone — извините."
+  ],
+  "important": [
+   "«Просить прощения» — это pedir perdón, без артикля, а не «pedir el perdón».",
+   "Чтобы выразить сочувствие в горе, говорят Lo siento, а не Perdón."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el perdón",
+      "¡Perdón!"
+     ],
+     "purple": [
+      "прощение",
+      "Извините"
+     ]
+    },
+    {
+     "blue": [
+      "Pedir perdón",
+      "Le pedí perdón a mi madre."
+     ],
+     "purple": [
+      "прощения"
+     ]
+    },
+    {
+     "blue": [
+      "¿Perdón?"
+     ],
+     "purple": [
+      "Извините"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "perdón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "прощения"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Perdón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Извините"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "perdón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Прощение"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Perdón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Извините"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "perdón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "прощение"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "lo siento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "мне жаль"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la disculpa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "извинение"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "gracias"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "спасибо"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el",
+      "pedir"
+     ],
+     "purple": [
+      "прощение",
+      "извините"
+     ]
+    },
+    {
+     "blue": [
+      "perdonar",
+      "Perdona",
+      "Perdone"
+     ],
+     "purple": [
+      "извините"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pedir perdón"
+     ],
+     "purple": [
+      "прощения"
+     ]
+    },
+    {
+     "blue": [
+      "Lo siento",
+      "Perdón"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3148",
+  "level": "B1",
+  "es": "demostrar",
+  "type": "POLY",
+  "translation": "Доказывать • Показывать",
+  "forms": [
+   "demostrar",
+   "demuestra",
+   "demuestran",
+   "demostró"
+  ],
+  "explanation": [
+   "Главное: demostrar значит доказывать, что утверждение верно.",
+   "Это еще и показывать: чувства, способности или то, как что-то делают.",
+   "В настоящем времени o меняется на ue: demuestro, demuestras, demuestra, demostramos, demostráis, demuestran."
+  ],
+  "examples": [
+   {
+    "es": "Los datos demuestran que tenía razón.",
+    "lv": "Данные доказывают, что он был прав."
+   },
+   {
+    "es": "El técnico nos demostró cómo usar la máquina.",
+    "lv": "Техник показал нам, как пользоваться аппаратом."
+   },
+   {
+    "es": "No pueden demostrar que fue él.",
+    "lv": "Они не могут доказать, что это был он."
+   },
+   {
+    "es": "Nunca demuestra sus sentimientos.",
+    "lv": "Он никогда не показывает своих чувств."
+   },
+   {
+    "es": "La abogada demostró su inocencia.",
+    "lv": "Адвокат доказала его невиновность."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "mostrar",
+    "meaning": "показывать",
+    "example": "Me mostró su casa. – Он показал мне свой дом."
+   },
+   {
+    "word": "enseñar",
+    "meaning": "показывать; учить",
+    "example": "Te enseño las fotos. – Я покажу тебе фотографии."
+   },
+   {
+    "word": "probar",
+    "meaning": "доказывать; пробовать",
+    "example": "Prueba esta sopa. – Попробуй этот суп."
+   }
+  ],
+  "tip": [
+   "С que и фактами это доказывать, с sentimientos, interés или cómo — показывать.",
+   "Существительное la demostración — это и доказательство, и показ."
+  ],
+  "important": [
+   "Просто показать предмет или фотографии — это enseñar или mostrar, а не demostrar.",
+   "Демонстрация на улице — это la manifestación, а не la demostración."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "demostrar"
+     ],
+     "purple": [
+      "доказывать"
+     ]
+    },
+    {
+     "purple": [
+      "показывать"
+     ]
+    },
+    {
+     "blue": [
+      "o",
+      "ue",
+      "demuestro",
+      "demuestras",
+      "demuestra",
+      "demostramos",
+      "demostráis",
+      "demuestran"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "demuestran"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "доказывают"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "demostró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "показал"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "demostrar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "доказать"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "demuestra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "показывает"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "demostró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "доказала"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "mostrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "показывать"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "enseñar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "показывать",
+       "учить"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "probar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "доказывать",
+       "пробовать"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "que",
+      "sentimientos",
+      "interés",
+      "cómo"
+     ],
+     "purple": [
+      "доказывать",
+      "показывать"
+     ]
+    },
+    {
+     "blue": [
+      "la demostración"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "enseñar",
+      "mostrar",
+      "demostrar"
+     ],
+     "purple": [
+      "показать"
+     ]
+    },
+    {
+     "blue": [
+      "la manifestación",
+      "la demostración"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3273",
+  "level": "B1",
+  "es": "vacilar",
+  "type": "POLY",
+  "translation": "Колебаться • Подшучивать",
+  "forms": [
+   "vacilar",
+   "vaciló",
+   "vacilando"
+  ],
+  "explanation": [
+   "Главное: vacilar значит колебаться, медлить перед решением.",
+   "В разговорной речи Испании vacilar a alguien — это подшучивать над кем-то, разыгрывать его.",
+   "Перед глаголом ставят en: vacilar en contestar — колебаться с ответом."
+  ],
+  "examples": [
+   {
+    "es": "No vaciló ni un segundo.",
+    "lv": "Он не колебался ни секунды."
+   },
+   {
+    "es": "¿Me estás vacilando?",
+    "lv": "Ты надо мной подшучиваешь?"
+   },
+   {
+    "es": "Respondió sin vacilar.",
+    "lv": "Она ответила не колеблясь."
+   },
+   {
+    "es": "Sus amigos lo vacilan por su peinado.",
+    "lv": "Друзья подшучивают над его прической."
+   },
+   {
+    "es": "Vaciló un momento antes de firmar.",
+    "lv": "Прежде чем подписать, он немного колебался."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dudar",
+    "meaning": "сомневаться; колебаться",
+    "example": "No dudes en llamarme. – Звони мне без колебаний."
+   },
+   {
+    "word": "bromear",
+    "meaning": "шутить",
+    "example": "Solo estaba bromeando. – Я просто шутил."
+   },
+   {
+    "word": "decidir",
+    "meaning": "решать",
+    "example": "Tienes que decidir hoy. – Ты должен решить сегодня."
+   }
+  ],
+  "tip": [
+   "Если есть me, te, lo или a и человек, это подшучивать, если en, sin или antes de — колебаться.",
+   "Существительное el vacile в разговорной речи — это шутки над кем-то."
+  ],
+  "important": [
+   "Глагол vacilar в значении «подшучивать» — разговорное слово; с начальником или незнакомыми его не употребляют.",
+   "В быту «не колебайся» — обычно No dudes en…"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "vacilar"
+     ],
+     "purple": [
+      "колебаться"
+     ]
+    },
+    {
+     "blue": [
+      "vacilar a alguien"
+     ],
+     "purple": [
+      "подшучивать"
+     ]
+    },
+    {
+     "blue": [
+      "en",
+      "vacilar en contestar"
+     ],
+     "purple": [
+      "колебаться"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vaciló"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "колебался"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vacilando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "подшучиваешь"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vacilar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "колеблясь"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vacilan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "подшучивают"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Vaciló"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "колебался"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dudar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "сомневаться",
+       "колебаться"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "bromear"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "шутить"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "decidir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "решать"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "me",
+      "te",
+      "lo",
+      "a",
+      "en",
+      "sin",
+      "antes de"
+     ],
+     "purple": [
+      "подшучивать",
+      "колебаться"
+     ]
+    },
+    {
+     "blue": [
+      "el vacile"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "vacilar"
+     ],
+     "purple": [
+      "подшучивать"
+     ]
+    },
+    {
+     "blue": [
+      "No dudes en…"
+     ],
+     "purple": [
+      "колебайся"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3426",
+  "level": "B1",
+  "es": "borracho",
+  "type": "POLY",
+  "translation": "Пьяный • Пьяница",
+  "forms": [
+   "borracho",
+   "borracha",
+   "borrachos"
+  ],
+  "explanation": [
+   "Главное: borracho с estar — это пьяный сейчас.",
+   "Как существительное un borracho или una borracha — это пьяница, человек, который пьет постоянно.",
+   "Слово изменяется: borracho, borracha, borrachos, borrachas."
+  ],
+  "examples": [
+   {
+    "es": "No conduzcas, estás borracho.",
+    "lv": "Не садись за руль, ты пьян."
+   },
+   {
+    "es": "Su tío era un borracho.",
+    "lv": "Ее дядя был пьяницей."
+   },
+   {
+    "es": "Anoche volvieron borrachos a casa.",
+    "lv": "Вчера ночью они вернулись домой пьяные."
+   },
+   {
+    "es": "En la puerta del bar duerme un borracho.",
+    "lv": "У двери бара спит какой-то пьяница."
+   },
+   {
+    "es": "Con dos copas ya está borracha.",
+    "lv": "После двух бокалов она уже пьяная."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sobrio",
+    "meaning": "трезвый",
+    "example": "Hoy está sobrio. – Сегодня он трезв."
+   },
+   {
+    "word": "emborracharse",
+    "meaning": "напиваться",
+    "example": "Se emborrachó en la boda. – Он напился на свадьбе."
+   },
+   {
+    "word": "el alcohólico",
+    "meaning": "алкоголик",
+    "example": "Mi vecino es alcohólico. – Мой сосед — алкоголик."
+   }
+  ],
+  "tip": [
+   "Estar borracho — быть пьяным, ser un borracho — быть пьяницей.",
+   "На кухне borracho — это еще и пирожное, пропитанное ликером или сиропом."
+  ],
+  "important": [
+   "«Я пьян» — это Estoy borracho, а не «Soy borracho».",
+   "Un borracho звучит грубо. О болезни нейтрально говорят alcohólico."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "borracho",
+      "estar"
+     ],
+     "purple": [
+      "пьяный"
+     ]
+    },
+    {
+     "blue": [
+      "un borracho",
+      "una borracha"
+     ],
+     "purple": [
+      "пьяница"
+     ]
+    },
+    {
+     "blue": [
+      "borracho",
+      "borracha",
+      "borrachos",
+      "borrachas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "borracho"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "пьян"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "borracho"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "пьяницей"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "borrachos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "пьяные"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "borracho"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "пьяница"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "borracha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "пьяная"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sobrio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "трезвый"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "emborracharse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "напиваться"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el alcohólico"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "алкоголик"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Estar borracho",
+      "ser un borracho"
+     ],
+     "purple": [
+      "пьяным",
+      "пьяницей"
+     ]
+    },
+    {
+     "blue": [
+      "borracho"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Estoy borracho"
+     ],
+     "purple": [
+      "пьян"
+     ]
+    },
+    {
+     "blue": [
+      "Un borracho",
+      "alcohólico"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:109",
+  "level": "B2",
+  "es": "extinguirse",
+  "type": "POLY",
+  "translation": "Вымирать • Угасать",
+  "forms": [
+   "extinguirse",
+   "extingue",
+   "extinguieron",
+   "extinguió"
+  ],
+  "explanation": [
+   "Главное: extinguirse значит вымирать — о виде животных или растений.",
+   "Об огне, свете или голосе это угасать, медленно исчезать.",
+   "Без se глагол extinguir — это тушить: extinguir un incendio. Перед o и a пишут только g: extingo."
+  ],
+  "examples": [
+   {
+    "es": "Los dinosaurios se extinguieron hace millones de años.",
+    "lv": "Динозавры вымерли миллионы лет назад."
+   },
+   {
+    "es": "El fuego se extinguió solo.",
+    "lv": "Огонь угас сам."
+   },
+   {
+    "es": "Muchas plantas se van a extinguir.",
+    "lv": "Многие растения вымрут."
+   },
+   {
+    "es": "La luz del día se extingue poco a poco.",
+    "lv": "Дневной свет понемногу угасает."
+   },
+   {
+    "es": "Esa especie de pájaro se extinguió en 1900.",
+    "lv": "Этот вид птиц вымер в 1900 году."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "apagarse",
+    "meaning": "гаснуть, выключаться",
+    "example": "Se ha apagado la vela. – Свеча погасла."
+   },
+   {
+    "word": "desaparecer",
+    "meaning": "исчезать",
+    "example": "Mi gato ha desaparecido. – Мой кот пропал."
+   },
+   {
+    "word": "morir",
+    "meaning": "умирать",
+    "example": "Su perro murió ayer. – Его собака умерла вчера."
+   }
+  ],
+  "tip": [
+   "С especie, животным или растением это вымирать, с fuego, luz или voz — угасать.",
+   "Вид, которому грозит вымирание, — это una especie en peligro de extinción."
+  ],
+  "important": [
+   "Об одном животном говорят morir; extinguirse — о целом виде.",
+   "В быту свеча или свет гаснут — это apagarse; extinguirse звучит официальнее."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "extinguirse"
+     ],
+     "purple": [
+      "вымирать"
+     ]
+    },
+    {
+     "purple": [
+      "угасать"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "extinguir",
+      "extinguir un incendio",
+      "o",
+      "a",
+      "g",
+      "extingo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "extinguieron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "вымерли"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "extinguió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "угас"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "extinguir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "вымрут"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "extingue"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "угасает"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "extinguió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "вымер"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "apagarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "гаснуть",
+       "выключаться"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "desaparecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "исчезать"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "morir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "умирать"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "especie",
+      "fuego",
+      "luz",
+      "voz"
+     ],
+     "purple": [
+      "вымирать",
+      "угасать"
+     ]
+    },
+    {
+     "blue": [
+      "una especie en peligro de extinción"
+     ],
+     "purple": [
+      "вымирание"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "morir",
+      "extinguirse"
+     ]
+    },
+    {
+     "blue": [
+      "apagarse",
+      "extinguirse"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1341",
+  "level": "B2",
+  "es": "desembocar",
+  "type": "POLY",
+  "translation": "Впадать • Выходить на • Приводить к",
+  "forms": [
+   "desembocar",
+   "desemboca",
+   "desembocó",
+   "desembocaron"
+  ],
+  "explanation": [
+   "Главное: desembocar en о реке значит впадать в море или в другую реку.",
+   "Об улице это выходить на площадь или другую улицу, о событиях — приводить к результату.",
+   "Во всех значениях нужен предлог en. Перед e пишут qu: desembocó, но desemboque."
+  ],
+  "examples": [
+   {
+    "es": "El Ebro desemboca en el Mediterráneo.",
+    "lv": "Эбро впадает в Средиземное море."
+   },
+   {
+    "es": "Esta calle desemboca en la plaza Mayor.",
+    "lv": "Эта улица выходит на главную площадь."
+   },
+   {
+    "es": "La discusión desembocó en una pelea.",
+    "lv": "Спор привел к драке."
+   },
+   {
+    "es": "¿Dónde desemboca este río?",
+    "lv": "Куда впадает эта река?"
+   },
+   {
+    "es": "Las protestas desembocaron en una huelga.",
+    "lv": "Протесты привели к забастовке."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "nacer",
+    "meaning": "рождаться; брать начало (о реке)",
+    "example": "El río nace en la montaña. – Река берет начало в горах."
+   },
+   {
+    "word": "llevar a",
+    "meaning": "вести к; приводить к",
+    "example": "Este camino lleva al pueblo. – Эта дорога ведет к деревне."
+   },
+   {
+    "word": "la desembocadura",
+    "meaning": "устье",
+    "example": "Hay muchas aves en la desembocadura. – В устье много птиц."
+   }
+  ],
+  "tip": [
+   "Смотри, кто или что действует: río — впадать, calle — выходить на, crisis, discusión или protesta — приводить к.",
+   "В этом слове спрятано la boca — рот: река как будто выходит через свой рот в море."
+  ],
+  "important": [
+   "Говори desembocar en el mar, а не «desembocar al mar».",
+   "О начале реки говорят nacer, а не empezar: El Tajo nace en España."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "desembocar en"
+     ],
+     "purple": [
+      "впадать"
+     ]
+    },
+    {
+     "purple": [
+      "выходить на",
+      "приводить к"
+     ]
+    },
+    {
+     "blue": [
+      "en",
+      "e",
+      "qu",
+      "desembocó",
+      "desemboque"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "desemboca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "впадает"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desemboca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "выходит на"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desembocó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "привел к"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desemboca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "впадает"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desembocaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "привели к"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "nacer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "рождаться",
+       "брать начало"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "llevar a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "вести к",
+       "приводить к"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la desembocadura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "устье"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "río",
+      "calle",
+      "crisis",
+      "discusión",
+      "protesta"
+     ],
+     "purple": [
+      "впадать",
+      "выходить на",
+      "приводить к"
+     ]
+    },
+    {
+     "blue": [
+      "la boca"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "desembocar en el mar"
+     ]
+    },
+    {
+     "blue": [
+      "nacer",
+      "empezar",
+      "El Tajo nace en España."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2097",
+  "level": "B2",
+  "es": "destinar",
+  "type": "POLY",
+  "translation": "Предназначать • Направлять на службу",
+  "forms": [
+   "destinar",
+   "destinaron",
+   "destinado",
+   "destinan"
+  ],
+  "explanation": [
+   "Главное: destinar значит предназначать, выделять деньги, место или время для какой-то цели.",
+   "О военном, полицейском или чиновнике это направлять на службу в определенное место.",
+   "Цель и место вводит предлог a: destinar dinero a la escuela, destinar a alguien a Madrid."
+  ],
+  "examples": [
+   {
+    "es": "Destinan mucho dinero a la sanidad.",
+    "lv": "На здравоохранение выделяют много денег."
+   },
+   {
+    "es": "Lo destinaron a una comisaría de Málaga.",
+    "lv": "Его направили на службу в полицейский участок в Малаге."
+   },
+   {
+    "es": "Esta sala está destinada a los niños.",
+    "lv": "Этот зал предназначен для детей."
+   },
+   {
+    "es": "A mi padre, que es militar, lo han destinado a Ceuta.",
+    "lv": "Моего отца, он военный, направили на службу в Сеуту."
+   },
+   {
+    "es": "Quiero destinar una hora al día a leer.",
+    "lv": "Я хочу выделять час в день на чтение."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dedicar",
+    "meaning": "посвящать",
+    "example": "Dedica mucho tiempo a su familia. – Он посвящает много времени семье."
+   },
+   {
+    "word": "enviar",
+    "meaning": "отправлять",
+    "example": "Te envío la dirección. – Я отправляю тебе адрес."
+   },
+   {
+    "word": "el destino",
+    "meaning": "место назначения; судьба",
+    "example": "¿Cuál es su destino? – Каково ваше место назначения?"
+   }
+  ],
+  "tip": [
+   "Если дополнение — деньги, время или помещение, это предназначать или выделять, если человек и место — направлять на службу.",
+   "Место работы, куда кого-то направляют, тоже называют el destino."
+  ],
+  "important": [
+   "Нужен предлог a: destinado a los niños. Para здесь употребляют реже.",
+   "Не путай: «предвидеть будущее» — это prever, а не destinar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "destinar"
+     ],
+     "purple": [
+      "предназначать",
+      "выделять"
+     ]
+    },
+    {
+     "purple": [
+      "направлять на службу"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "destinar dinero a la escuela",
+      "destinar a alguien a Madrid"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Destinan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "выделяют"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "destinaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "направили на службу"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "destinada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "предназначен"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "destinado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "направили на службу"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "destinar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "выделять"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dedicar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "посвящать"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "enviar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "отправлять"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el destino"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "место назначения",
+       "судьба"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "предназначать",
+      "выделять",
+      "направлять на службу"
+     ]
+    },
+    {
+     "blue": [
+      "el destino"
+     ],
+     "purple": [
+      "направляют"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "a",
+      "destinado a los niños",
+      "Para"
+     ]
+    },
+    {
+     "blue": [
+      "prever",
+      "destinar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2837",
+  "level": "B2",
+  "es": "pasarse",
+  "type": "POLY",
+  "translation": "Заходить • Перебарщивать • Проезжать (свою остановку)",
+  "forms": [
+   "pasarse",
+   "paso",
+   "pásate",
+   "pasado",
+   "pasé",
+   "pases"
+  ],
+  "explanation": [
+   "Главное: pasarse por значит заходить куда-то ненадолго: Pásate por casa.",
+   "С con или в отдельной фразе Te has pasado это перебарщивать, переходить границу.",
+   "С остановкой или съездом это проезжать мимо: pasarse de parada."
+  ],
+  "examples": [
+   {
+    "es": "Pásate por mi casa esta tarde.",
+    "lv": "Зайди ко мне домой сегодня после обеда."
+   },
+   {
+    "es": "Te has pasado con la sal.",
+    "lv": "Ты переборщил с солью."
+   },
+   {
+    "es": "Iba leyendo y me pasé de parada.",
+    "lv": "Я читал и проехал свою остановку."
+   },
+   {
+    "es": "Luego me paso por la oficina.",
+    "lv": "Потом я зайду в офис."
+   },
+   {
+    "es": "No te pases, solo era una broma.",
+    "lv": "Не перебарщивай, это была всего лишь шутка."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "visitar",
+    "meaning": "посещать",
+    "example": "Visitamos el museo el domingo. – В воскресенье мы посетили музей."
+   },
+   {
+    "word": "exagerar",
+    "meaning": "преувеличивать (в рассказе)",
+    "example": "No exageres, no hace tanto frío. – Не преувеличивай, не так уж и холодно."
+   },
+   {
+    "word": "pasar",
+    "meaning": "проводить; происходить",
+    "example": "¿Qué ha pasado? – Что случилось?"
+   }
+  ],
+  "tip": [
+   "После pasarse смотри на предлог: por и место — заходить, con — перебарщивать, de parada — проезжать остановку.",
+   "Восклицание ¡Te has pasado! может быть упреком, а среди друзей иногда и похвалой."
+  ],
+  "important": [
+   "Se me ha pasado — это другое: «я об этом забыл» или «у меня это прошло».",
+   "О преувеличенном рассказе говорят exagerar, о чрезмерном поступке — pasarse."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pasarse por",
+      "Pásate por casa."
+     ],
+     "purple": [
+      "заходить"
+     ]
+    },
+    {
+     "blue": [
+      "con",
+      "Te has pasado"
+     ],
+     "purple": [
+      "перебарщивать"
+     ]
+    },
+    {
+     "blue": [
+      "pasarse de parada"
+     ],
+     "purple": [
+      "проезжать"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Pásate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Зайди"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pasado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "переборщил"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pasé"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "проехал"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "paso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "зайду"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pases"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "перебарщивай"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "visitar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "посещать"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "exagerar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "преувеличивать"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pasar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "проводить",
+       "происходить"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pasarse",
+      "por",
+      "con",
+      "de parada"
+     ],
+     "purple": [
+      "заходить",
+      "перебарщивать",
+      "проезжать"
+     ]
+    },
+    {
+     "blue": [
+      "¡Te has pasado!"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Se me ha pasado"
+     ]
+    },
+    {
+     "blue": [
+      "exagerar",
+      "pasarse"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c1:558",
+  "level": "C1",
+  "es": "el suplemento",
+  "type": "POLY",
+  "translation": "Доплата • Приложение • Пищевая добавка",
+  "forms": [
+   "suplemento"
+  ],
+  "explanation": [
+   "Главное: suplemento — это доплата, деньги, которые платят сверх обычной цены.",
+   "У газеты или книги это приложение: el suplemento del domingo.",
+   "В теме здоровья el suplemento alimenticio — это пищевая добавка: витамины, минералы."
+  ],
+  "examples": [
+   {
+    "es": "Hay que pagar un suplemento por la terraza.",
+    "lv": "За место на террасе нужно внести доплату."
+   },
+   {
+    "es": "El periódico trae un suplemento de viajes.",
+    "lv": "К газете есть приложение о путешествиях."
+   },
+   {
+    "es": "Toma un suplemento de vitamina D en invierno.",
+    "lv": "Зимой она принимает пищевую добавку с витамином D."
+   },
+   {
+    "es": "La habitación con vistas tiene un suplemento de diez euros.",
+    "lv": "За номер с видом есть доплата — десять евро."
+   },
+   {
+    "es": "Los domingos leo el suplemento de cultura.",
+    "lv": "По воскресеньям я читаю приложение о культуре."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el complemento",
+    "meaning": "дополнение; аксессуар",
+    "example": "El cinturón es un buen complemento. – Ремень — хороший аксессуар."
+   },
+   {
+    "word": "el descuento",
+    "meaning": "скидка",
+    "example": "Tienen un descuento del diez por ciento. – У них скидка десять процентов."
+   },
+   {
+    "word": "la propina",
+    "meaning": "чаевые",
+    "example": "Deja una propina. – Оставь чаевые."
+   }
+  ],
+  "tip": [
+   "С pagar и euros это доплата, с periódico или revista — приложение, с vitamina — пищевая добавка.",
+   "Доплатить — это pagar un suplemento, а sin suplemento значит «без доплаты»."
+  ],
+  "important": [
+   "Вложение в электронном письме — это el archivo adjunto, а не el suplemento.",
+   "El descuento уменьшает цену, el suplemento — увеличивает."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "suplemento"
+     ],
+     "purple": [
+      "доплата"
+     ]
+    },
+    {
+     "blue": [
+      "el suplemento del domingo"
+     ],
+     "purple": [
+      "приложение"
+     ]
+    },
+    {
+     "blue": [
+      "el suplemento alimenticio"
+     ],
+     "purple": [
+      "пищевая добавка"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "suplemento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "доплату"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suplemento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "приложение"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suplemento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "пищевую добавку"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suplemento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "доплата"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suplemento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "приложение"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el complemento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "дополнение",
+       "аксессуар"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el descuento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "скидка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la propina"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "чаевые"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pagar",
+      "euros",
+      "periódico",
+      "revista",
+      "vitamina"
+     ],
+     "purple": [
+      "доплата",
+      "приложение",
+      "пищевая добавка"
+     ]
+    },
+    {
+     "blue": [
+      "pagar un suplemento",
+      "sin suplemento"
+     ],
+     "purple": [
+      "доплаты"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el archivo adjunto",
+      "el suplemento"
+     ]
+    },
+    {
+     "blue": [
+      "El descuento",
+      "el suplemento"
+     ]
+    }
+   ]
+  }
+ }
+]

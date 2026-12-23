@@ -1,0 +1,10884 @@
+[
+ {
+  "id": "b1:1125",
+  "level": "B1",
+  "es": "uniforme",
+  "type": "POLY",
+  "translation": "Форма (одяг) • Рівномірний, однаковий",
+  "forms": [
+   "uniforme",
+   "uniformes"
+  ],
+  "explanation": [
+   "Головна думка: el uniforme — це форма, робочий або шкільний одяг, а прикметник uniforme означає рівномірний або однаковий.",
+   "Носити форму — llevar uniforme. Одягнений у форму — de uniforme.",
+   "Прикметник має одну форму для обох родів: un color uniforme, una capa uniforme."
+  ],
+  "examples": [
+   {
+    "es": "En mi colegio llevamos uniforme.",
+    "lv": "У моїй школі ми носимо форму."
+   },
+   {
+    "es": "La pared tiene un color uniforme.",
+    "lv": "Стіна має рівномірний колір."
+   },
+   {
+    "es": "Los uniformes de los bomberos son azules.",
+    "lv": "Форма пожежників синя."
+   },
+   {
+    "es": "Extiende la masa en una capa uniforme.",
+    "lv": "Розкачай тісто рівномірним шаром."
+   },
+   {
+    "es": "El policía no iba de uniforme.",
+    "lv": "Поліціянт був не у формі."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la ropa",
+    "meaning": "одяг",
+    "example": "La ropa está seca. – Одяг сухий."
+   },
+   {
+    "word": "igual",
+    "meaning": "однаковий; такий самий",
+    "example": "Tu mochila es igual que la mía. – Твій рюкзак такий самий, як мій."
+   },
+   {
+    "word": "regular",
+    "meaning": "правильний; посередній",
+    "example": "Es un verbo regular. – Це правильне дієслово."
+   }
+  ],
+  "tip": [
+   "Поруч із llevar або de це форма, а після назви кольору, швидкості чи шару — рівномірний.",
+   "У слові заховані uni- (один) і forma: одна форма для всіх."
+  ],
+  "important": [
+   "Іспанською форма має чоловічий рід: el uniforme, а не «la uniforma».",
+   "Про дві схожі речі в побуті кажуть iguales, а не uniformes."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el uniforme",
+      "uniforme"
+     ],
+     "purple": [
+      "форма",
+      "рівномірний",
+      "однаковий"
+     ]
+    },
+    {
+     "blue": [
+      "llevar uniforme",
+      "de uniforme"
+     ],
+     "purple": [
+      "форму"
+     ]
+    },
+    {
+     "blue": [
+      "un color uniforme",
+      "una capa uniforme"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "uniforme"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "форму"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "uniforme"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "рівномірний"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "uniformes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Форма"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "uniforme"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "рівномірним"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "uniforme"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "формі"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la ropa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "одяг"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "igual"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "однаковий",
+       "такий самий"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "regular"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "правильний",
+       "посередній"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "llevar",
+      "de"
+     ],
+     "purple": [
+      "форма",
+      "рівномірний"
+     ]
+    },
+    {
+     "blue": [
+      "uni-",
+      "forma"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el uniforme"
+     ],
+     "purple": [
+      "форма"
+     ]
+    },
+    {
+     "blue": [
+      "iguales",
+      "uniformes"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1128",
+  "level": "B1",
+  "es": "la vía",
+  "type": "POLY",
+  "translation": "Шлях, дорога • Колія, рейки",
+  "forms": [
+   "vía",
+   "vías"
+  ],
+  "explanation": [
+   "Головна думка: vía — це шлях, яким щось рухається, а на залізниці — колія або рейки.",
+   "На вокзалі потяг відправляється з колії під певним номером: la vía tres. Las vías — це часто самі рейки.",
+   "Шлях може бути й способом щось зробити: por vía aérea — повітряним шляхом."
+  ],
+  "examples": [
+   {
+    "es": "El tren sale de la vía cinco.",
+    "lv": "Потяг відправляється з п’ятої колії."
+   },
+   {
+    "es": "No cruces las vías del tren.",
+    "lv": "Не переходь через залізничні рейки."
+   },
+   {
+    "es": "Está prohibido dormir en la vía pública.",
+    "lv": "Спати на громадській дорозі заборонено."
+   },
+   {
+    "es": "La carta llegó por vía aérea.",
+    "lv": "Лист надійшов повітряним шляхом."
+   },
+   {
+    "es": "Hay nieve en las vías.",
+    "lv": "На рейках лежить сніг."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el camino",
+    "meaning": "дорога; стежка",
+    "example": "Este camino va al río. – Ця дорога веде до річки."
+   },
+   {
+    "word": "la carretera",
+    "meaning": "шосе",
+    "example": "La carretera tiene muchas curvas. – На шосе багато поворотів."
+   },
+   {
+    "word": "el andén",
+    "meaning": "перон",
+    "example": "Hay mucha gente en el andén. – На пероні багато людей."
+   }
+  ],
+  "tip": [
+   "Якщо поруч є tren або номер, думай про рейки чи колію. Якщо поруч pública або aérea — про дорогу чи шлях.",
+   "Vía у квитку означає «через»: a Roma vía Milán — до Рима через Мілан."
+  ],
+  "important": [
+   "Перон, на якому стоять люди, — це el andén. La vía — це місце, де їде потяг.",
+   "Польову дорогу або стежку називають el camino, а не la vía."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "vía"
+     ],
+     "purple": [
+      "шлях",
+      "колія",
+      "рейки"
+     ]
+    },
+    {
+     "blue": [
+      "la vía tres",
+      "Las vías"
+     ],
+     "purple": [
+      "колії",
+      "рейки"
+     ]
+    },
+    {
+     "blue": [
+      "por vía aérea"
+     ],
+     "purple": [
+      "Шлях",
+      "шляхом"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "колії"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vías"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "рейки"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "дорозі"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "шляхом"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vías"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "рейках"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el camino"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "дорога",
+       "стежка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la carretera"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "шосе"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el andén"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "перон"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tren",
+      "pública",
+      "aérea"
+     ],
+     "purple": [
+      "рейки",
+      "колію",
+      "дорогу",
+      "шлях"
+     ]
+    },
+    {
+     "blue": [
+      "Vía",
+      "a Roma vía Milán"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el andén",
+      "La vía"
+     ]
+    },
+    {
+     "blue": [
+      "el camino",
+      "la vía"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1136",
+  "level": "B1",
+  "es": "el grado",
+  "type": "POLY",
+  "translation": "Градус • Ступінь",
+  "forms": [
+   "grado",
+   "grados"
+  ],
+  "explanation": [
+   "Головна думка: grado — це градус температури чи кута, а також ступінь: наскільки щось сильне або високе.",
+   "Про температуру кажуть із числом і в множині: veinte grados, але un grado.",
+   "Ступінь має, наприклад, опік: quemadura de segundo grado. В університеті el grado — це ступінь бакалавра і саме навчання."
+  ],
+  "examples": [
+   {
+    "es": "Hoy estamos a treinta grados.",
+    "lv": "Сьогодні тридцять градусів."
+   },
+   {
+    "es": "Tiene una quemadura de primer grado.",
+    "lv": "У неї опік першого ступеня."
+   },
+   {
+    "es": "Esta noche bajamos de cero grados.",
+    "lv": "Сьогодні вночі буде нижче нуля градусів."
+   },
+   {
+    "es": "Son primos en segundo grado.",
+    "lv": "Вони троюрідні брати, тобто двоюрідні другого ступеня."
+   },
+   {
+    "es": "Hace un grado más que ayer.",
+    "lv": "Сьогодні на один градус тепліше, ніж учора."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el nivel",
+    "meaning": "рівень",
+    "example": "Mi nivel de español es básico. – Мій рівень іспанської — базовий."
+   },
+   {
+    "word": "el curso",
+    "meaning": "курс; навчальний рік",
+    "example": "Está en tercer curso. – Він навчається на третьому курсі."
+   },
+   {
+    "word": "la temperatura",
+    "meaning": "температура",
+    "example": "La temperatura sube. – Температура піднімається."
+   }
+  ],
+  "tip": [
+   "Після числа, як-от veinte, це градуси, а після primer, segundo або alto — ступінь.",
+   "Про міцні напої теж кажуть grados: un licor de cuarenta grados."
+  ],
+  "important": [
+   "Для температури вживають estamos a або hace: Estamos a diez grados, а не «somos diez grados».",
+   "Сходинка — це el escalón, а не el grado."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "grado"
+     ],
+     "purple": [
+      "градус",
+      "ступінь"
+     ]
+    },
+    {
+     "blue": [
+      "veinte grados",
+      "un grado"
+     ]
+    },
+    {
+     "blue": [
+      "quemadura de segundo grado",
+      "el grado"
+     ],
+     "purple": [
+      "Ступінь",
+      "ступінь"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "grados"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "градусів"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "grado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ступеня"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "grados"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "градусів"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "grado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ступеня"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "grado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "градус"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el nivel"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "рівень"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el curso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "курс",
+       "навчальний рік"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la temperatura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "температура"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "veinte",
+      "primer",
+      "segundo",
+      "alto"
+     ],
+     "purple": [
+      "градуси",
+      "ступінь"
+     ]
+    },
+    {
+     "blue": [
+      "grados",
+      "un licor de cuarenta grados"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "estamos a",
+      "hace",
+      "Estamos a diez grados"
+     ]
+    },
+    {
+     "blue": [
+      "el escalón",
+      "el grado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1138",
+  "level": "B1",
+  "es": "la espina",
+  "type": "POLY",
+  "translation": "Кістка (риб’яча) • Колючка, шип",
+  "forms": [
+   "espina",
+   "espinas"
+  ],
+  "explanation": [
+   "Головна думка: espina — це щось гостре: риб’яча кістка або колючка рослини.",
+   "Про рибу кажуть una espina de pescado, про троянду — las espinas de la rosa.",
+   "Множина — las espinas. Без кісток або без колючок — sin espinas."
+  ],
+  "examples": [
+   {
+    "es": "Cuidado, este pescado tiene espinas.",
+    "lv": "Обережно, у цій рибі є кістки."
+   },
+   {
+    "es": "Las rosas tienen espinas.",
+    "lv": "Троянди мають шипи."
+   },
+   {
+    "es": "Se le clavó una espina en el dedo.",
+    "lv": "Їй у палець уп’ялася колючка."
+   },
+   {
+    "es": "El gato se ha tragado una espina de sardina.",
+    "lv": "Кіт проковтнув кістку сардини."
+   },
+   {
+    "es": "Busco un cactus sin espinas.",
+    "lv": "Я шукаю кактус без колючок."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el hueso",
+    "meaning": "кістка; кісточка (у плоді)",
+    "example": "El perro come un hueso. – Собака гризе кістку."
+   },
+   {
+    "word": "la aguja",
+    "meaning": "голка",
+    "example": "Necesito hilo y aguja. – Мені потрібні нитка й голка."
+   },
+   {
+    "word": "la astilla",
+    "meaning": "скалка",
+    "example": "Tengo una astilla en la mano. – У мене скалка в руці."
+   }
+  ],
+  "tip": [
+   "Тарілка й риба — кістка, сад і квітка — колючка або шип.",
+   "Вислів me da mala espina означає «мені це здається підозрілим»."
+  ],
+  "important": [
+   "Кістки в курячому м’ясі — це huesos, а не espinas: останнє слово вживають лише про рибу.",
+   "Дерев’яна скалка в пальці — це зазвичай la astilla, а не la espina."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "espina"
+     ],
+     "purple": [
+      "кістка",
+      "колючка"
+     ]
+    },
+    {
+     "blue": [
+      "una espina de pescado",
+      "las espinas de la rosa"
+     ]
+    },
+    {
+     "blue": [
+      "las espinas",
+      "sin espinas"
+     ],
+     "purple": [
+      "кісток",
+      "колючок"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "espinas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "кістки"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espinas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "шипи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "колючка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "кістку"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espinas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "колючок"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el hueso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "кістка",
+       "кісточка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la aguja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "голка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la astilla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "скалка"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "кістка",
+      "колючка",
+      "шип"
+     ]
+    },
+    {
+     "blue": [
+      "me da mala espina"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "huesos",
+      "espinas"
+     ]
+    },
+    {
+     "blue": [
+      "la astilla",
+      "la espina"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1151",
+  "level": "B1",
+  "es": "extraordinario",
+  "type": "POLY",
+  "translation": "Чудовий • Надзвичайний, позачерговий",
+  "forms": [
+   "extraordinario",
+   "extraordinaria",
+   "extraordinarios",
+   "extraordinarias"
+  ],
+  "explanation": [
+   "Головна думка: extraordinario — це чудовий, дуже добрий, а також надзвичайний, поза звичним порядком.",
+   "Про людину, страву чи виставу це чудовий. Про збори, витрати чи лотерею — надзвичайний або позачерговий.",
+   "Форми: extraordinario, extraordinaria, extraordinarios, extraordinarias."
+  ],
+  "examples": [
+   {
+    "es": "Ha sido un concierto extraordinario.",
+    "lv": "Це був чудовий концерт."
+   },
+   {
+    "es": "Mañana hay una reunión extraordinaria.",
+    "lv": "Завтра будуть позачергові збори."
+   },
+   {
+    "es": "Tu tía es una cocinera extraordinaria.",
+    "lv": "Твоя тітка — чудова кухарка."
+   },
+   {
+    "es": "Este mes tenemos gastos extraordinarios.",
+    "lv": "Цього місяця в нас надзвичайні витрати."
+   },
+   {
+    "es": "Las vistas desde la torre son extraordinarias.",
+    "lv": "Краєвид із вежі чудовий."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "normal",
+    "meaning": "звичайний; нормальний",
+    "example": "Fue un día normal. – Це був звичайний день."
+   },
+   {
+    "word": "estupendo",
+    "meaning": "чудовий",
+    "example": "¡Qué plan tan estupendo! – Який чудовий план!"
+   },
+   {
+    "word": "raro",
+    "meaning": "дивний; рідкісний",
+    "example": "Oigo un ruido raro. – Я чую дивний шум."
+   }
+  ],
+  "tip": [
+   "Слово складається з extra (поза) і ordinario (звичайний): те, що не є буденним.",
+   "Якщо прикметник хвалить, перекладай чудовий, якщо йдеться про порядок роботи чи гроші — надзвичайний."
+  ],
+  "important": [
+   "Ordinario про людину означає «грубий, вульгарний», тому з цим словом треба бути обережним.",
+   "Пиши extra- через x, а не «estraordinario»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "extraordinario"
+     ],
+     "purple": [
+      "чудовий",
+      "надзвичайний"
+     ]
+    },
+    {
+     "purple": [
+      "чудовий",
+      "надзвичайний",
+      "позачерговий"
+     ]
+    },
+    {
+     "blue": [
+      "extraordinario",
+      "extraordinaria",
+      "extraordinarios",
+      "extraordinarias"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "extraordinario"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "чудовий"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "extraordinaria"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "позачергові"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "extraordinaria"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "чудова"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "extraordinarios"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "надзвичайні"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "extraordinarias"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "чудовий"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "normal"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "звичайний",
+       "нормальний"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estupendo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "чудовий"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "raro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "дивний",
+       "рідкісний"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "extra",
+      "ordinario"
+     ]
+    },
+    {
+     "purple": [
+      "чудовий",
+      "надзвичайний"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Ordinario"
+     ]
+    },
+    {
+     "blue": [
+      "extra-",
+      "x"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1159",
+  "level": "B1",
+  "es": "el principio",
+  "type": "POLY",
+  "translation": "Початок • Принцип",
+  "forms": [
+   "principio",
+   "principios"
+  ],
+  "explanation": [
+   "Головна думка: principio — це початок, а також принцип, тобто правило, за яким людина живе або щось працює.",
+   "Al principio — на початку, desde el principio — від самого початку, a principios de mayo — на початку травня.",
+   "Принципи зазвичай у множині: tener principios. Por principio означає «з принципу»."
+  ],
+  "examples": [
+   {
+    "es": "Al principio no entendía nada.",
+    "lv": "Спочатку я нічого не розумів."
+   },
+   {
+    "es": "Es un hombre de principios.",
+    "lv": "Він людина з принципами."
+   },
+   {
+    "es": "Lee el texto desde el principio.",
+    "lv": "Читай текст від початку."
+   },
+   {
+    "es": "Nos mudamos a principios de junio.",
+    "lv": "Ми переїжджаємо на початку червня."
+   },
+   {
+    "es": "Mentir va contra mis principios.",
+    "lv": "Брехати — проти моїх принципів."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el final",
+    "meaning": "кінець",
+    "example": "El final del libro es bonito. – Кінець книжки гарний."
+   },
+   {
+    "word": "empezar",
+    "meaning": "починати; починатися",
+    "example": "La clase empieza a las nueve. – Урок починається о дев’ятій."
+   },
+   {
+    "word": "la regla",
+    "meaning": "правило; лінійка",
+    "example": "No conozco las reglas del juego. – Я не знаю правил гри."
+   }
+  ],
+  "tip": [
+   "Поруч із al, desde el або назвою місяця це початок, поруч із mis, sus або tener — принцип.",
+   "En principio означає «в принципі, поки що»: En principio, sí. — У принципі, так."
+  ],
+  "important": [
+   "Не плутай: al principio — це «на початку», а en principio — «в принципі».",
+   "Не плутай principio з príncipe: el príncipe — це принц."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "principio"
+     ],
+     "purple": [
+      "початок",
+      "принцип"
+     ]
+    },
+    {
+     "blue": [
+      "Al principio",
+      "desde el principio",
+      "a principios de mayo"
+     ],
+     "purple": [
+      "на початку",
+      "початку"
+     ]
+    },
+    {
+     "blue": [
+      "tener principios",
+      "Por principio"
+     ],
+     "purple": [
+      "Принципи",
+      "принципу"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "principio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Спочатку"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "principios"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "принципами"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "principio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "початку"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "principios"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "початку"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "principios"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "принципів"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el final"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "кінець"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "empezar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "починати",
+       "починатися"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la regla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "правило",
+       "лінійка"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "al",
+      "desde el",
+      "mis",
+      "sus",
+      "tener"
+     ],
+     "purple": [
+      "початок",
+      "принцип"
+     ]
+    },
+    {
+     "blue": [
+      "En principio",
+      "En principio, sí."
+     ],
+     "purple": [
+      "принципі"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "al principio",
+      "en principio"
+     ],
+     "purple": [
+      "початку",
+      "принципі"
+     ]
+    },
+    {
+     "blue": [
+      "principio",
+      "príncipe",
+      "el príncipe"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1172",
+  "level": "B1",
+  "es": "picar",
+  "type": "POLY",
+  "translation": "Кусати, жалити • Свербіти • Дрібно нарізати • Перекусити",
+  "forms": [
+   "picar",
+   "pica",
+   "pican",
+   "picado",
+   "picamos"
+  ],
+  "explanation": [
+   "Головна думка: первісне значення picar — «колоти»: комаха кусає або жалить, шкіра свербить, на кухні щось дрібно нарізають.",
+   "Про свербіж кажуть за тим самим зразком, що й gustar: me pica la nariz — у мене свербить ніс.",
+   "Picar algo перед їдою означає трохи перекусити. La carne picada — це м’ясний фарш."
+  ],
+  "examples": [
+   {
+    "es": "Me ha picado un mosquito.",
+    "lv": "Мене вкусив комар."
+   },
+   {
+    "es": "Me pica la espalda.",
+    "lv": "У мене свербить спина."
+   },
+   {
+    "es": "Pica la cebolla muy fina.",
+    "lv": "Дуже дрібно наріж цибулю."
+   },
+   {
+    "es": "¿Picamos algo antes de cenar?",
+    "lv": "Перекусимо чимось перед вечерею?"
+   },
+   {
+    "es": "Las abejas pican si tienen miedo.",
+    "lv": "Бджоли жалять, якщо бояться."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "morder",
+    "meaning": "кусати (зубами)",
+    "example": "Ese perro no muerde. – Той собака не кусається."
+   },
+   {
+    "word": "cortar",
+    "meaning": "різати",
+    "example": "Corta el pan, por favor. – Наріж хліба, будь ласка."
+   },
+   {
+    "word": "pinchar",
+    "meaning": "колоти; проколоти",
+    "example": "Me he pinchado con una rosa. – Я вколовся трояндою."
+   }
+  ],
+  "tip": [
+   "Дивися, хто діє: mosquito або abeja — кусати, жалити, частина тіла — свербіти, кухар — дрібно нарізати.",
+   "Закуски в барі — це algo de picar: тут те саме значення перекусити."
+  ],
+  "important": [
+   "Собака ніколи «no pica»: про собаку кажуть morder.",
+   "Гострий соус теж pica: Esta salsa pica означає, що він пече в роті."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "picar"
+     ],
+     "purple": [
+      "кусає",
+      "жалить",
+      "свербить",
+      "дрібно нарізають"
+     ]
+    },
+    {
+     "blue": [
+      "gustar",
+      "me pica la nariz"
+     ],
+     "purple": [
+      "свербіж",
+      "свербить"
+     ]
+    },
+    {
+     "blue": [
+      "Picar algo",
+      "La carne picada"
+     ],
+     "purple": [
+      "перекусити",
+      "фарш"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "picado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "вкусив"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pica"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "свербить"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Pica"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "дрібно наріж"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Picamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Перекусимо"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pican"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "жалять"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "morder"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "кусати"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cortar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "різати"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pinchar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "колоти",
+       "проколоти"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mosquito",
+      "abeja"
+     ],
+     "purple": [
+      "кусати, жалити",
+      "свербіти",
+      "дрібно нарізати"
+     ]
+    },
+    {
+     "blue": [
+      "algo de picar"
+     ],
+     "purple": [
+      "перекусити"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "morder"
+     ]
+    },
+    {
+     "blue": [
+      "pica",
+      "Esta salsa pica"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1191",
+  "level": "B1",
+  "es": "el manual",
+  "type": "POLY",
+  "translation": "Посібник, інструкція • Ручний",
+  "forms": [
+   "manual",
+   "manuales"
+  ],
+  "explanation": [
+   "Головна думка: el manual — це посібник або інструкція з користування, а після іменника manual означає ручний: щось роблять руками.",
+   "Тему посібника вказують після de: el manual de instrucciones — інструкція з користування.",
+   "Прикметник має одну форму для обох родів: trabajo manual, actividad manual. У множині — manuales."
+  ],
+  "examples": [
+   {
+    "es": "Lee el manual antes de usar la lavadora.",
+    "lv": "Прочитай інструкцію, перш ніж користуватися пральною машиною."
+   },
+   {
+    "es": "Me gusta el trabajo manual.",
+    "lv": "Мені подобається ручна праця."
+   },
+   {
+    "es": "El manual está en cinco idiomas.",
+    "lv": "Посібник написано п’ятьма мовами."
+   },
+   {
+    "es": "Los niños hacen actividades manuales.",
+    "lv": "Діти займаються ручною працею."
+   },
+   {
+    "es": "Hemos comprado un manual de jardinería.",
+    "lv": "Ми купили посібник із садівництва."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el libro",
+    "meaning": "книжка",
+    "example": "Este libro es de mi padre. – Ця книжка мого батька."
+   },
+   {
+    "word": "la mano",
+    "meaning": "рука (кисть)",
+    "example": "Lávate las manos. – Помий руки."
+   },
+   {
+    "word": "automático",
+    "meaning": "автоматичний",
+    "example": "La puerta es automática. – Двері автоматичні."
+   }
+  ],
+  "tip": [
+   "Якщо спереду стоїть артикль, а далі немає іншого іменника, це посібник.",
+   "Слово походить від mano — рука, так само як «ручний» від «рука»."
+  ],
+  "important": [
+   "Автомобіль із механічною коробкою передач називають un coche manual.",
+   "Туристичний путівник — це la guía, а не el manual."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el manual",
+      "manual"
+     ],
+     "purple": [
+      "посібник",
+      "ручний"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "el manual de instrucciones"
+     ],
+     "purple": [
+      "посібника"
+     ]
+    },
+    {
+     "blue": [
+      "trabajo manual",
+      "actividad manual",
+      "manuales"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "manual"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "інструкцію"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manual"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ручна"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manual"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Посібник"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manuales"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ручною"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manual"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "посібник"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el libro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "книжка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la mano"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "рука"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "automático"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "автоматичний"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "посібник"
+     ]
+    },
+    {
+     "blue": [
+      "mano"
+     ],
+     "purple": [
+      "ручний"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "un coche manual"
+     ]
+    },
+    {
+     "blue": [
+      "la guía",
+      "el manual"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1192",
+  "level": "B1",
+  "es": "el comercio",
+  "type": "POLY",
+  "translation": "Торгівля • Магазин",
+  "forms": [
+   "comercio",
+   "comercios"
+  ],
+  "explanation": [
+   "Головна думка: comercio — це торгівля як галузь, а також окремий магазин.",
+   "Торгівля вживається в однині: el comercio exterior — зовнішня торгівля.",
+   "У множині los comercios — це майже завжди магазини: los comercios del barrio."
+  ],
+  "examples": [
+   {
+    "es": "El comercio con Asia ha crecido.",
+    "lv": "Торгівля з Азією зросла."
+   },
+   {
+    "es": "Los comercios cierran los domingos.",
+    "lv": "У неділю магазини зачинені."
+   },
+   {
+    "es": "Mi familia vive del comercio.",
+    "lv": "Моя родина живе з торгівлі."
+   },
+   {
+    "es": "Han abierto un comercio nuevo en la plaza.",
+    "lv": "На площі відкрили новий магазин."
+   },
+   {
+    "es": "El comercio electrónico es muy cómodo.",
+    "lv": "Електронна торгівля дуже зручна."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la tienda",
+    "meaning": "магазин; намет",
+    "example": "En esta tienda venden queso. – У цьому магазині продають сир."
+   },
+   {
+    "word": "el negocio",
+    "meaning": "підприємство; бізнес",
+    "example": "Tiene un negocio propio. – У неї є власний бізнес."
+   },
+   {
+    "word": "el mercado",
+    "meaning": "ринок",
+    "example": "Compro fruta en el mercado. – Я купую фрукти на ринку."
+   }
+  ],
+  "tip": [
+   "Якщо туди можна зайти, це магазин. Якщо йдеться про країни чи галузь — торгівля.",
+   "Торговець — це el comerciante, а торговельний центр — el centro comercial."
+  ],
+  "important": [
+   "У розмові «я йду в магазин» — це voy a la tienda. Comercio звучить офіційніше.",
+   "Великий продуктовий магазин називають el supermercado."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "comercio"
+     ],
+     "purple": [
+      "торгівля",
+      "магазин"
+     ]
+    },
+    {
+     "blue": [
+      "el comercio exterior"
+     ],
+     "purple": [
+      "Торгівля",
+      "торгівля"
+     ]
+    },
+    {
+     "blue": [
+      "los comercios",
+      "los comercios del barrio"
+     ],
+     "purple": [
+      "магазини"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "comercio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Торгівля"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comercios"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "магазини"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comercio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "торгівлі"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comercio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "магазин"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comercio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "торгівля"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la tienda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "магазин",
+       "намет"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el negocio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "підприємство",
+       "бізнес"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el mercado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ринок"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "магазин",
+      "торгівля"
+     ]
+    },
+    {
+     "blue": [
+      "el comerciante",
+      "el centro comercial"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "voy a la tienda",
+      "Comercio"
+     ],
+     "purple": [
+      "магазин"
+     ]
+    },
+    {
+     "blue": [
+      "el supermercado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1195",
+  "level": "B1",
+  "es": "la acción",
+  "type": "POLY",
+  "translation": "Дія, вчинок • Акція (цінний папір)",
+  "forms": [
+   "acción",
+   "acciones"
+  ],
+  "explanation": [
+   "Головна думка: acción — це дія або вчинок, а також акція компанії, яку купують і продають.",
+   "Про фільми кажуть una película de acción: у них багато дії.",
+   "У множині знак наголосу зникає: la acción, las acciones."
+  ],
+  "examples": [
+   {
+    "es": "Me gustan las películas de acción.",
+    "lv": "Мені подобаються фільми, у яких багато дії."
+   },
+   {
+    "es": "Ha comprado acciones de un banco.",
+    "lv": "Він купив акції банку."
+   },
+   {
+    "es": "Fue una buena acción.",
+    "lv": "Це був добрий вчинок."
+   },
+   {
+    "es": "Las acciones han bajado hoy.",
+    "lv": "Акції сьогодні впали."
+   },
+   {
+    "es": "Todas tus acciones tienen consecuencias.",
+    "lv": "Усі твої дії мають наслідки."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el acto",
+    "meaning": "акт; вчинок",
+    "example": "Fue un acto de amor. – Це був вияв любові."
+   },
+   {
+    "word": "la oferta",
+    "meaning": "знижка; пропозиція",
+    "example": "El aceite está de oferta. – Олія продається зі знижкою."
+   },
+   {
+    "word": "la actividad",
+    "meaning": "заняття; активність",
+    "example": "Hay actividades para niños. – Є заняття для дітей."
+   }
+  ],
+  "tip": [
+   "Поруч із comprar, vender або назвою компанії це біржова акція, в інших випадках — дія.",
+   "Кінорежисер вигукує ¡Acción!, коли треба починати знімати."
+  ],
+  "important": [
+   "«Акція» в магазині, тобто знижка, — це не una acción: іспанською це la oferta.",
+   "Не забудь: acciones пишуть без знака наголосу."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "acción"
+     ],
+     "purple": [
+      "дія",
+      "вчинок",
+      "акція"
+     ]
+    },
+    {
+     "blue": [
+      "una película de acción"
+     ],
+     "purple": [
+      "дії"
+     ]
+    },
+    {
+     "blue": [
+      "la acción",
+      "las acciones"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "acción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "дії"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "акції"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "вчинок"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Акції"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "дії"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el acto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "акт",
+       "вчинок"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la oferta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "знижка",
+       "пропозиція"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la actividad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "заняття",
+       "активність"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "comprar",
+      "vender"
+     ],
+     "purple": [
+      "акція",
+      "дія"
+     ]
+    },
+    {
+     "blue": [
+      "¡Acción!"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "una acción",
+      "la oferta"
+     ]
+    },
+    {
+     "blue": [
+      "acciones"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1200",
+  "level": "B1",
+  "es": "el rastrillo",
+  "type": "POLY",
+  "translation": "Граблі • Блошиний ринок",
+  "forms": [
+   "rastrillo",
+   "rastrillos"
+  ],
+  "explanation": [
+   "Головна думка: rastrillo — це садові граблі, а також блошиний ринок, де продають уживані речі.",
+   "Граблями згрібають листя: recoger las hojas con el rastrillo.",
+   "Блошиний ринок влаштовують: organizar un rastrillo. Часто виторг віддають на благодійність: un rastrillo benéfico."
+  ],
+  "examples": [
+   {
+    "es": "Recoge las hojas con el rastrillo.",
+    "lv": "Згреби листя граблями."
+   },
+   {
+    "es": "Compré esta lámpara en un rastrillo.",
+    "lv": "Я купив цю лампу на блошиному ринку."
+   },
+   {
+    "es": "El niño juega en la arena con un rastrillo.",
+    "lv": "Дитина грається в піску грабельками."
+   },
+   {
+    "es": "El colegio organiza un rastrillo en Navidad.",
+    "lv": "Школа влаштовує на Різдво блошиний ринок."
+   },
+   {
+    "es": "Los rastrillos están en el garaje.",
+    "lv": "Граблі в гаражі."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la pala",
+    "meaning": "лопата",
+    "example": "Necesito una pala para la nieve. – Мені потрібна лопата для снігу."
+   },
+   {
+    "word": "el mercadillo",
+    "meaning": "базарчик, вуличний ринок",
+    "example": "El mercadillo es los jueves. – Вуличний ринок працює щочетверга."
+   },
+   {
+    "word": "la escoba",
+    "meaning": "мітла",
+    "example": "La escoba está en la cocina. – Мітла на кухні."
+   }
+  ],
+  "tip": [
+   "Сад, листя, пісок — граблі, старі речі й низькі ціни — блошиний ринок.",
+   "Знаменитий мадридський блошиний ринок називається el Rastro: це споріднене слово."
+  ],
+  "important": [
+   "Звичайний вуличний ринок з одягом і фруктами — це el mercadillo.",
+   "Вимовляй ll як «й»: rastrillo закінчується майже як «-ійо»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "rastrillo"
+     ],
+     "purple": [
+      "граблі",
+      "блошиний ринок"
+     ]
+    },
+    {
+     "blue": [
+      "recoger las hojas con el rastrillo"
+     ],
+     "purple": [
+      "Граблями"
+     ]
+    },
+    {
+     "blue": [
+      "organizar un rastrillo",
+      "un rastrillo benéfico"
+     ],
+     "purple": [
+      "Блошиний ринок"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "rastrillo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "граблями"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rastrillo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "блошиному ринку"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rastrillo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "грабельками"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rastrillo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "блошиний ринок"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rastrillos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Граблі"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la pala"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "лопата"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el mercadillo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "базарчик",
+       "вуличний ринок"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la escoba"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "мітла"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "граблі",
+      "блошиний ринок"
+     ]
+    },
+    {
+     "blue": [
+      "el Rastro"
+     ],
+     "purple": [
+      "блошиний ринок"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el mercadillo"
+     ]
+    },
+    {
+     "blue": [
+      "ll",
+      "rastrillo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1213",
+  "level": "B1",
+  "es": "el portal",
+  "type": "POLY",
+  "translation": "Під’їзд • Портал (в інтернеті)",
+  "forms": [
+   "portal"
+  ],
+  "explanation": [
+   "Головна думка: portal — це під’їзд багатоквартирного будинку, а також інтернет-портал.",
+   "На під’їзді є номер і дзвінки: el portal número ocho. Зустрітися біля під’їзду — quedar en el portal.",
+   "В інтернеті після portal називають тему: un portal de noticias — портал новин."
+  ],
+  "examples": [
+   {
+    "es": "Te espero en el portal.",
+    "lv": "Я чекаю на тебе біля під’їзду."
+   },
+   {
+    "es": "Lo he leído en un portal de noticias.",
+    "lv": "Я прочитав це на порталі новин."
+   },
+   {
+    "es": "El portal está abierto.",
+    "lv": "Під’їзд відчинений."
+   },
+   {
+    "es": "Hay un portal para buscar piso.",
+    "lv": "Є портал для пошуку квартири."
+   },
+   {
+    "es": "El cartero deja las cartas en el portal.",
+    "lv": "Листоноша залишає листи в під’їзді."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la puerta",
+    "meaning": "двері",
+    "example": "Cierra la puerta con llave. – Замкни двері на ключ."
+   },
+   {
+    "word": "la escalera",
+    "meaning": "сходи",
+    "example": "La escalera es estrecha. – Сходи вузькі."
+   },
+   {
+    "word": "la página web",
+    "meaning": "вебсайт",
+    "example": "La página web no funciona. – Вебсайт не працює."
+   }
+  ],
+  "tip": [
+   "Якщо поруч ідеться про будинок, сусідів чи поштові скриньки, це під’їзд, якщо щось читають або шукають — портал.",
+   "На Різдво el portal de Belén — це вифлеємський вертеп із немовлям Ісусом."
+  ],
+  "important": [
+   "Двері квартири — це la puerta. El portal — це спільний під’їзд усього будинку.",
+   "Футбольні ворота — це не el portal, а la portería."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "portal"
+     ],
+     "purple": [
+      "під’їзд",
+      "портал"
+     ]
+    },
+    {
+     "blue": [
+      "el portal número ocho",
+      "quedar en el portal"
+     ],
+     "purple": [
+      "під’їзді",
+      "під’їзду"
+     ]
+    },
+    {
+     "blue": [
+      "portal",
+      "un portal de noticias"
+     ],
+     "purple": [
+      "портал"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "portal"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "під’їзду"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "portal"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "порталі"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "portal"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Під’їзд"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "portal"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "портал"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "portal"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "під’їзді"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la puerta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "двері"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la escalera"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "сходи"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la página web"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "вебсайт"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "під’їзд",
+      "портал"
+     ]
+    },
+    {
+     "blue": [
+      "el portal de Belén"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la puerta",
+      "El portal"
+     ],
+     "purple": [
+      "під’їзд"
+     ]
+    },
+    {
+     "blue": [
+      "el portal",
+      "la portería"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1227",
+  "level": "B1",
+  "es": "santo",
+  "type": "POLY",
+  "translation": "Святий, священний • Святий (людина) • Іменини",
+  "forms": [
+   "santo",
+   "santa"
+  ],
+  "explanation": [
+   "Головна думка: santo — це прикметник святий, а також іменник святий, тобто свята людина. Mi santo — це ще й мої іменини.",
+   "Перед чоловічими іменами зазвичай стоїть коротка форма san: San Pedro. Перед Tomás, Toribio і Domingo залишається Santo.",
+   "Жіночий рід — santa: la Semana Santa — Страсний тиждень, дослівно «святий тиждень»."
+  ],
+  "examples": [
+   {
+    "es": "Jerusalén es una ciudad santa.",
+    "lv": "Єрусалим — святе місто."
+   },
+   {
+    "es": "En la pared hay una imagen de un santo.",
+    "lv": "На стіні висить образ якогось святого."
+   },
+   {
+    "es": "Hoy es mi santo.",
+    "lv": "Сьогодні мої іменини."
+   },
+   {
+    "es": "San Antonio es el santo favorito de mi abuela.",
+    "lv": "Святий Антоній — улюблений святий моєї бабусі."
+   },
+   {
+    "es": "¿Cuándo celebras tu santo?",
+    "lv": "Коли ти святкуєш іменини?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el cumpleaños",
+    "meaning": "день народження",
+    "example": "Mi cumpleaños es en abril. – Мій день народження у квітні."
+   },
+   {
+    "word": "sano",
+    "meaning": "здоровий; корисний для здоров’я",
+    "example": "El niño está sano. – Дитина здорова."
+   },
+   {
+    "word": "sagrado",
+    "meaning": "священний, недоторканний",
+    "example": "Es un lugar sagrado. – Це священне місце."
+   }
+  ],
+  "tip": [
+   "Якщо поруч є mi, tu або celebrar, це іменини. Якщо йдеться про церкву — святий.",
+   "Todo el santo día у розмовній мові означає «цілісінький день»."
+  ],
+  "important": [
+   "День народження та іменини — не одне й те саме: el cumpleaños і el santo.",
+   "Кажи San Juan, San José, але Santo Domingo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "santo",
+      "Mi santo"
+     ],
+     "purple": [
+      "святий",
+      "іменини"
+     ]
+    },
+    {
+     "blue": [
+      "san",
+      "San Pedro",
+      "Tomás",
+      "Toribio",
+      "Domingo",
+      "Santo"
+     ]
+    },
+    {
+     "blue": [
+      "santa",
+      "la Semana Santa"
+     ],
+     "purple": [
+      "святий"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "santa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "святе"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "santo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "святого"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "santo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "іменини"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "santo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "святий"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "santo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "іменини"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el cumpleaños"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "день народження"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sano"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "здоровий",
+       "корисний для здоров’я"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sagrado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "священний",
+       "недоторканний"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mi",
+      "tu",
+      "celebrar"
+     ],
+     "purple": [
+      "іменини",
+      "святий"
+     ]
+    },
+    {
+     "blue": [
+      "Todo el santo día"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el cumpleaños",
+      "el santo"
+     ],
+     "purple": [
+      "іменини"
+     ]
+    },
+    {
+     "blue": [
+      "San Juan",
+      "San José",
+      "Santo Domingo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1241",
+  "level": "B1",
+  "es": "el casco",
+  "type": "POLY",
+  "translation": "Шолом • Навушники • Центр міста • Копито",
+  "forms": [
+   "casco",
+   "cascos"
+  ],
+  "explanation": [
+   "Головна думка: casco — це шолом, що захищає голову, а в множині los cascos у розмовній мові — навушники.",
+   "У місті el casco antiguo або el casco histórico — це старий центр.",
+   "У коня el casco — це копито, до якого прибивають підкову."
+  ],
+  "examples": [
+   {
+    "es": "Ponte el casco para ir en moto.",
+    "lv": "Одягни шолом, щоб їхати на мотоциклі."
+   },
+   {
+    "es": "Escucho música con los cascos.",
+    "lv": "Я слухаю музику в навушниках."
+   },
+   {
+    "es": "El casco antiguo es muy bonito.",
+    "lv": "Старий центр міста дуже гарний."
+   },
+   {
+    "es": "El caballo tiene un casco roto.",
+    "lv": "У коня тріснуло копито."
+   },
+   {
+    "es": "Los obreros llevan casco amarillo.",
+    "lv": "Робітники носять жовті шоломи."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el sombrero",
+    "meaning": "капелюх",
+    "example": "Lleva un sombrero de paja. – На ньому солом’яний капелюх."
+   },
+   {
+    "word": "la uña",
+    "meaning": "ніготь",
+    "example": "Me corto las uñas. – Я підстригаю нігті."
+   },
+   {
+    "word": "el centro",
+    "meaning": "центр; середина",
+    "example": "Vivo lejos del centro. – Я живу далеко від центру."
+   }
+  ],
+  "tip": [
+   "Мотоцикл або будівництво — шолом, музика — навушники, antiguo або histórico — центр міста, кінь — копито.",
+   "Спільна ідея — твердий покрив: шолом захищає голову, копито — ногу коня."
+  ],
+  "important": [
+   "Ніготь людини — це la uña, а не el casco.",
+   "Для навушників у цьому значенні вживають множину: los cascos. Офіційніше слово — los auriculares."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "casco",
+      "los cascos"
+     ],
+     "purple": [
+      "шолом",
+      "навушники"
+     ]
+    },
+    {
+     "blue": [
+      "el casco antiguo",
+      "el casco histórico"
+     ],
+     "purple": [
+      "центр"
+     ]
+    },
+    {
+     "blue": [
+      "el casco"
+     ],
+     "purple": [
+      "копито"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "casco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "шолом"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cascos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "навушниках"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "casco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "центр міста"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "casco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "копито"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "casco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "шоломи"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el sombrero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "капелюх"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la uña"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ніготь"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el centro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "центр",
+       "середина"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "antiguo",
+      "histórico"
+     ],
+     "purple": [
+      "шолом",
+      "навушники",
+      "центр міста",
+      "копито"
+     ]
+    },
+    {
+     "purple": [
+      "шолом",
+      "копито"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la uña",
+      "el casco"
+     ]
+    },
+    {
+     "blue": [
+      "los cascos",
+      "los auriculares"
+     ],
+     "purple": [
+      "навушників"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1273",
+  "level": "B1",
+  "es": "el fondo",
+  "type": "POLY",
+  "translation": "Дно • Дальній кінець • Фон, тло • Фонд",
+  "forms": [
+   "fondo",
+   "fondos"
+  ],
+  "explanation": [
+   "Головна думка: fondo — це низ або найдальша частина: дно посудини чи дальній кінець приміщення.",
+   "На зображенні el fondo — це фон: un fondo azul. Коли йдеться про гроші, el fondo або los fondos — це фонд, кошти.",
+   "Дуже часто вживають al fondo: al fondo del pasillo — у кінці коридору."
+  ],
+  "examples": [
+   {
+    "es": "Hay azúcar en el fondo de la taza.",
+    "lv": "На дні чашки є цукор."
+   },
+   {
+    "es": "El baño está al fondo a la derecha.",
+    "lv": "Туалет у дальньому кінці праворуч."
+   },
+   {
+    "es": "En la foto se ve el mar de fondo.",
+    "lv": "На фотографії видно море на задньому фоні."
+   },
+   {
+    "es": "Crearon un fondo para ayudar a las víctimas.",
+    "lv": "Вони створили фонд, щоб допомогти постраждалим."
+   },
+   {
+    "es": "El barco está en el fondo del mar.",
+    "lv": "Корабель лежить на дні моря."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la superficie",
+    "meaning": "поверхня; площа",
+    "example": "La pelota flota en la superficie. – М’яч плаває на поверхні."
+   },
+   {
+    "word": "el final",
+    "meaning": "кінець",
+    "example": "Vive al final de la calle. – Вона живе в кінці вулиці."
+   },
+   {
+    "word": "profundo",
+    "meaning": "глибокий",
+    "example": "El lago es muy profundo. – Озеро дуже глибоке."
+   }
+  ],
+  "tip": [
+   "Посудина або море — дно, коридор або магазин — дальній кінець, зображення — фон, гроші — фонд.",
+   "En el fondo часто означає «насправді»: En el fondo es buena persona. — Насправді це добра людина."
+  ],
+  "important": [
+   "Біг на довгу дистанцію — це una carrera de fondo, про дно тут не йдеться.",
+   "Не плутай fondo з hondo: hondo — це прикметник «глибокий»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fondo"
+     ],
+     "purple": [
+      "дно",
+      "дальній кінець"
+     ]
+    },
+    {
+     "blue": [
+      "el fondo",
+      "un fondo azul",
+      "los fondos"
+     ],
+     "purple": [
+      "фон",
+      "фонд"
+     ]
+    },
+    {
+     "blue": [
+      "al fondo",
+      "al fondo del pasillo"
+     ],
+     "purple": [
+      "кінці"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fondo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "дні"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fondo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "дальньому кінці"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fondo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "фоні"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fondo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "фонд"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fondo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "дні"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la superficie"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "поверхня",
+       "площа"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el final"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "кінець"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "profundo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "глибокий"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "дно",
+      "дальній кінець",
+      "фон",
+      "фонд"
+     ]
+    },
+    {
+     "blue": [
+      "En el fondo",
+      "En el fondo es buena persona."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "una carrera de fondo"
+     ],
+     "purple": [
+      "дно"
+     ]
+    },
+    {
+     "blue": [
+      "fondo",
+      "hondo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1275",
+  "level": "B1",
+  "es": "cruzar",
+  "type": "POLY",
+  "translation": "Перетинати, переходити • Схрещувати",
+  "forms": [
+   "cruzar",
+   "cruza",
+   "crucé",
+   "cruzamos"
+  ],
+  "explanation": [
+   "Головна думка: cruzar означає перетинати або переходити вулицю, річку чи кордон, а також схрещувати руки чи ноги.",
+   "У значенні «переходити» додаток стоїть без прийменника: cruzar la calle.",
+   "На письмі перед e літера z змінюється на c: cruzo, але crucé."
+  ],
+  "examples": [
+   {
+    "es": "Cruza la calle por el semáforo.",
+    "lv": "Переходь вулицю на світлофорі."
+   },
+   {
+    "es": "La niña cruza los brazos, está enfadada.",
+    "lv": "Дівчинка схрещує руки, вона сердита."
+   },
+   {
+    "es": "Ayer crucé el río en barca.",
+    "lv": "Учора я перетнув річку на човні."
+   },
+   {
+    "es": "Cruzamos la frontera de noche.",
+    "lv": "Ми перетнули кордон уночі."
+   },
+   {
+    "es": "Estaba sentado con las piernas cruzadas.",
+    "lv": "Він сидів, схрестивши ноги."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "pasar",
+    "meaning": "проходити; іти через",
+    "example": "Pasamos por el parque. – Ми проходимо через парк."
+   },
+   {
+    "word": "el cruce",
+    "meaning": "перехрестя",
+    "example": "Gira en el próximo cruce. – Поверни на наступному перехресті."
+   },
+   {
+    "word": "la cruz",
+    "meaning": "хрест",
+    "example": "En la montaña hay una cruz. – На горі стоїть хрест."
+   }
+  ],
+  "tip": [
+   "Вулиця, річка, кордон — перетинати, руки, ноги, пальці — схрещувати.",
+   "Cruzar los dedos — це схрестити пальці на щастя. Українці в таку мить тримають кулаки."
+  ],
+  "important": [
+   "Cruzarse con alguien означає випадково зустріти когось дорогою.",
+   "Українською можна сказати «перейти через вулицю», а іспанською прийменника немає: cruzar la calle."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cruzar"
+     ],
+     "purple": [
+      "перетинати",
+      "переходити",
+      "схрещувати"
+     ]
+    },
+    {
+     "blue": [
+      "cruzar la calle"
+     ],
+     "purple": [
+      "переходити"
+     ]
+    },
+    {
+     "blue": [
+      "e",
+      "z",
+      "c",
+      "cruzo",
+      "crucé"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Cruza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Переходь"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cruza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "схрещує"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "crucé"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "перетнув"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cruzamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "перетнули"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cruzadas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "схрестивши"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "pasar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "проходити",
+       "іти через"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cruce"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "перехрестя"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la cruz"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "хрест"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "перетинати",
+      "схрещувати"
+     ]
+    },
+    {
+     "blue": [
+      "Cruzar los dedos"
+     ],
+     "purple": [
+      "схрестити"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Cruzarse con alguien"
+     ]
+    },
+    {
+     "blue": [
+      "cruzar la calle"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1281",
+  "level": "B1",
+  "es": "el pastor",
+  "type": "POLY",
+  "translation": "Пастух • Пастор",
+  "forms": [
+   "pastor",
+   "pastora",
+   "pastores"
+  ],
+  "explanation": [
+   "Головна думка: pastor — це пастух, який пасе овець або кіз, а також пастор протестантської церкви.",
+   "Жінка — це la pastora: пастушка або пасторка.",
+   "Це слово є і в назві породи собак: el pastor alemán — німецька вівчарка."
+  ],
+  "examples": [
+   {
+    "es": "El pastor cuida cien ovejas.",
+    "lv": "Пастух доглядає сто овець."
+   },
+   {
+    "es": "El pastor habla en la iglesia los domingos.",
+    "lv": "Щонеділі пастор промовляє в церкві."
+   },
+   {
+    "es": "Los pastores duermen en la montaña.",
+    "lv": "Пастухи сплять у горах."
+   },
+   {
+    "es": "Nos casó una pastora luterana.",
+    "lv": "Нас повінчала лютеранська пасторка."
+   },
+   {
+    "es": "El pastor hace queso de cabra.",
+    "lv": "Пастух робить козячий сир."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el cura",
+    "meaning": "католицький священник",
+    "example": "El cura vive junto a la iglesia. – Священник живе біля церкви."
+   },
+   {
+    "word": "la oveja",
+    "meaning": "вівця",
+    "example": "La oveja tiene mucha lana. – Вівця має багато вовни."
+   },
+   {
+    "word": "el granjero",
+    "meaning": "фермер",
+    "example": "El granjero vende huevos. – Фермер продає яйця."
+   }
+  ],
+  "tip": [
+   "Вівці, гори, собака — пастух, церква й проповідь — пастор.",
+   "Ідея одна: пастор дбає про людей, як пастух про овець."
+  ],
+  "important": [
+   "Католицький священник — це el cura або el sacerdote, а не el pastor.",
+   "Не плутай el pastor з el pastel: el pastel — це тістечко або торт."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pastor"
+     ],
+     "purple": [
+      "пастух",
+      "пастор"
+     ]
+    },
+    {
+     "blue": [
+      "la pastora"
+     ],
+     "purple": [
+      "пастушка",
+      "пасторка"
+     ]
+    },
+    {
+     "blue": [
+      "el pastor alemán"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pastor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Пастух"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pastor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "пастор"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pastores"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Пастухи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pastora"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "пасторка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pastor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Пастух"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el cura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "католицький священник"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la oveja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "вівця"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el granjero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "фермер"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "пастух",
+      "пастор"
+     ]
+    },
+    {
+     "purple": [
+      "пастор",
+      "пастух"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el cura",
+      "el sacerdote",
+      "el pastor"
+     ]
+    },
+    {
+     "blue": [
+      "el pastor",
+      "el pastel"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1285",
+  "level": "B1",
+  "es": "cepillar",
+  "type": "POLY",
+  "translation": "Чистити щіткою, вичісувати • Стругати",
+  "forms": [
+   "cepillar",
+   "cepilla",
+   "cepillo",
+   "cepillado"
+  ],
+  "explanation": [
+   "Головна думка: cepillar означає вичісувати волосся або чистити щіткою, а столяр цим словом називає іншу дію: він струже дерево.",
+   "Про власне волосся чи зуби кажуть cepillarse: me cepillo los dientes — я чищу зуби.",
+   "Стругають дошку або двері: cepillar la madera."
+  ],
+  "examples": [
+   {
+    "es": "Cada mañana cepillo al perro.",
+    "lv": "Щоранку я вичісую собаку."
+   },
+   {
+    "es": "El carpintero cepilla la puerta.",
+    "lv": "Столяр струже двері."
+   },
+   {
+    "es": "Me cepillo los dientes tres veces al día.",
+    "lv": "Я чищу зуби тричі на день."
+   },
+   {
+    "es": "Hay que cepillar esta tabla.",
+    "lv": "Цю дошку треба обстругати."
+   },
+   {
+    "es": "¿Has cepillado el abrigo?",
+    "lv": "Ти почистив пальто щіткою?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "peinar",
+    "meaning": "розчісувати (гребінцем)",
+    "example": "Peino a mi hija. – Я розчісую свою доньку."
+   },
+   {
+    "word": "limpiar",
+    "meaning": "чистити; прибирати",
+    "example": "Limpio la cocina. – Я прибираю на кухні."
+   },
+   {
+    "word": "lavar",
+    "meaning": "мити; прати",
+    "example": "Lavo el coche el sábado. – У суботу я мию машину."
+   }
+  ],
+  "tip": [
+   "Іменник el cepillo теж має обидва значення: щітка й рубанок.",
+   "Волосся, зуби, одяг, тварина — чистити щіткою або вичісувати, дерево — стругати."
+  ],
+  "important": [
+   "Про свої зуби кажи me cepillo los dientes, а не «cepillo mis dientes».",
+   "Розчісувати гребінцем — це peinar, а щіткою — cepillar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cepillar"
+     ],
+     "purple": [
+      "вичісувати",
+      "чистити щіткою",
+      "струже"
+     ]
+    },
+    {
+     "blue": [
+      "cepillarse",
+      "me cepillo los dientes"
+     ],
+     "purple": [
+      "чищу"
+     ]
+    },
+    {
+     "blue": [
+      "cepillar la madera"
+     ],
+     "purple": [
+      "Стругають"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cepillo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "вичісую"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cepilla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "струже"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cepillo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "чищу"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cepillar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "обстругати"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cepillado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "почистив",
+       "щіткою"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "peinar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "розчісувати"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "limpiar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "чистити",
+       "прибирати"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "lavar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "мити",
+       "прати"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el cepillo"
+     ]
+    },
+    {
+     "purple": [
+      "чистити щіткою",
+      "вичісувати",
+      "стругати"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "me cepillo los dientes"
+     ]
+    },
+    {
+     "blue": [
+      "peinar",
+      "cepillar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1296",
+  "level": "B1",
+  "es": "hueco",
+  "type": "POLY",
+  "translation": "Порожнистий • Отвір, щілина • Вільне місце",
+  "forms": [
+   "hueco",
+   "hueca"
+  ],
+  "explanation": [
+   "Головна думка: hueco як прикметник — це порожнистий, порожній усередині. El hueco — це отвір або щілина.",
+   "Якщо десь іще вистачає місця чи часу, це теж un hueco — вільне місце або вільна хвилина.",
+   "Прикметник змінюється: un tronco hueco, una pared hueca."
+  ],
+  "examples": [
+   {
+    "es": "El árbol está hueco por dentro.",
+    "lv": "Дерево всередині порожнисте."
+   },
+   {
+    "es": "El gato pasa por el hueco de la valla.",
+    "lv": "Кіт пролазить крізь щілину в паркані."
+   },
+   {
+    "es": "¿Me haces un hueco en el sofá?",
+    "lv": "Звільниш мені місце на дивані?"
+   },
+   {
+    "es": "Esta pared es hueca.",
+    "lv": "Ця стіна порожниста."
+   },
+   {
+    "es": "No hay ni un hueco para aparcar.",
+    "lv": "Немає жодного вільного місця, щоб припаркуватися."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el agujero",
+    "meaning": "дірка",
+    "example": "Tengo un agujero en el bolsillo. – У мене дірка в кишені."
+   },
+   {
+    "word": "vacío",
+    "meaning": "порожній",
+    "example": "El vaso está vacío. – Склянка порожня."
+   },
+   {
+    "word": "lleno",
+    "meaning": "повний",
+    "example": "El autobús está lleno. – Автобус повний."
+   }
+  ],
+  "tip": [
+   "Після іменника або está це порожнистий. Якщо спереду стоїть un або el — отвір чи вільне місце.",
+   "Hacer un hueco означає знайти місце або час: Mañana te hago un hueco. — Завтра я знайду для тебе хвилинку."
+  ],
+  "important": [
+   "Порожня пляшка — vacía, а не hueca. Hueco — це те, що не має твердої серцевини.",
+   "Дірка в шкарпетці — це el agujero, а не el hueco."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hueco",
+      "El hueco"
+     ],
+     "purple": [
+      "порожнистий",
+      "отвір",
+      "щілина"
+     ]
+    },
+    {
+     "blue": [
+      "un hueco"
+     ],
+     "purple": [
+      "вільне місце"
+     ]
+    },
+    {
+     "blue": [
+      "un tronco hueco",
+      "una pared hueca"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "hueco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "порожнисте"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hueco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "щілину"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hueco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "місце"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hueca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "порожниста"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hueco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "вільного місця"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el agujero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "дірка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vacío"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "порожній"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "lleno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "повний"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "está",
+      "un",
+      "el"
+     ],
+     "purple": [
+      "порожнистий",
+      "отвір",
+      "вільне місце"
+     ]
+    },
+    {
+     "blue": [
+      "Hacer un hueco",
+      "Mañana te hago un hueco."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "vacía",
+      "hueca",
+      "Hueco"
+     ]
+    },
+    {
+     "blue": [
+      "el agujero",
+      "el hueco"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1338",
+  "level": "B1",
+  "es": "ignorar",
+  "type": "POLY",
+  "translation": "Не знати • Ігнорувати",
+  "forms": [
+   "ignorar",
+   "ignora",
+   "ignoro",
+   "ignoraba",
+   "ignoran"
+  ],
+  "explanation": [
+   "Головна думка: ignorar означає не знати, а також ігнорувати, тобто навмисно не звертати уваги.",
+   "Якщо далі йде факт або питання, це не знати: ignoro la respuesta, ignoro dónde vive.",
+   "Якщо далі йде людина або попередження, це зазвичай ігнорувати: me ignora."
+  ],
+  "examples": [
+   {
+    "es": "Ignoro dónde vive ahora.",
+    "lv": "Я не знаю, де вона тепер живе."
+   },
+   {
+    "es": "¿Por qué me ignoras?",
+    "lv": "Чому ти мене ігноруєш?"
+   },
+   {
+    "es": "Ignoraba que tenías hermanos.",
+    "lv": "Я не знав, що в тебе є брати."
+   },
+   {
+    "es": "Muchos conductores ignoran esa señal.",
+    "lv": "Багато водіїв ігнорують цей знак."
+   },
+   {
+    "es": "El jefe ignora la verdad.",
+    "lv": "Начальник не знає правди."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "saber",
+    "meaning": "знати",
+    "example": "No sé su nombre. – Я не знаю його імені."
+   },
+   {
+    "word": "olvidar",
+    "meaning": "забути",
+    "example": "Nunca olvido una cara. – Я ніколи не забуваю облич."
+   },
+   {
+    "word": "desconocer",
+    "meaning": "не знати; не бути знайомим",
+    "example": "Desconozco el motivo. – Я не знаю причини."
+   }
+  ],
+  "tip": [
+   "Якщо ignorar можна замінити на no saber, це не знати. Якщо на no hacer caso — ігнорувати.",
+   "Ignorante — це людина, яка мало знає, а не та, що ігнорує інших."
+  ],
+  "important": [
+   "Через схожість слів легко подумати лише про «ігнорувати». Проте в текстах ignorar дуже часто означає «не знати».",
+   "У розмові «я не знаю» — це no sé. Ignoro звучить офіційно."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ignorar"
+     ],
+     "purple": [
+      "не знати",
+      "ігнорувати"
+     ]
+    },
+    {
+     "blue": [
+      "ignoro la respuesta",
+      "ignoro dónde vive"
+     ],
+     "purple": [
+      "не знати"
+     ]
+    },
+    {
+     "blue": [
+      "me ignora"
+     ],
+     "purple": [
+      "ігнорувати"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Ignoro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "не знаю"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ignoras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ігноруєш"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Ignoraba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "не знав"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ignoran"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ігнорують"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ignora"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "не знає"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "saber"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "знати"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "olvidar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "забути"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "desconocer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "не знати",
+       "не бути знайомим"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ignorar",
+      "no saber",
+      "no hacer caso"
+     ],
+     "purple": [
+      "не знати",
+      "ігнорувати"
+     ]
+    },
+    {
+     "blue": [
+      "Ignorante"
+     ],
+     "purple": [
+      "знає",
+      "ігнорує"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ignorar"
+     ],
+     "purple": [
+      "ігнорувати",
+      "не знати"
+     ]
+    },
+    {
+     "blue": [
+      "no sé",
+      "Ignoro"
+     ],
+     "purple": [
+      "не знаю"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1341",
+  "level": "B1",
+  "es": "la ilusión",
+  "type": "POLY",
+  "translation": "Радість • Надія, мрія • Ілюзія",
+  "forms": [
+   "ilusión",
+   "ilusiones"
+  ],
+  "explanation": [
+   "Головна думка: ilusión в Іспанії найчастіше — це радість від очікування чогось, але також надія чи мрія та ілюзія.",
+   "Me hace ilusión означає «мене це радує, я дуже цього чекаю».",
+   "Hacerse ilusiones — плекати марні надії. Una ilusión óptica — оптична ілюзія."
+  ],
+  "examples": [
+   {
+    "es": "Me hace mucha ilusión verte.",
+    "lv": "Я дуже радію, що побачу тебе."
+   },
+   {
+    "es": "Su ilusión es ser médica.",
+    "lv": "Її мрія — стати лікаркою."
+   },
+   {
+    "es": "El agua en el desierto era una ilusión.",
+    "lv": "Вода в пустелі була ілюзією."
+   },
+   {
+    "es": "No te hagas ilusiones.",
+    "lv": "Не плекай марних надій."
+   },
+   {
+    "es": "Los niños abren los regalos con ilusión.",
+    "lv": "Діти з радістю розгортають подарунки."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la alegría",
+    "meaning": "радість",
+    "example": "¡Qué alegría! – Яка радість!"
+   },
+   {
+    "word": "la esperanza",
+    "meaning": "надія",
+    "example": "No pierdas la esperanza. – Не втрачай надії."
+   },
+   {
+    "word": "el sueño",
+    "meaning": "мрія; сон",
+    "example": "Mi sueño es viajar a Japón. – Моя мрія — поїхати до Японії."
+   }
+  ],
+  "tip": [
+   "У зворотах із hacer та me, te, le це радість: le hace ilusión. Із hacerse і в множині — марні надії.",
+   "Якщо щось лише здається справжнім, це ілюзія."
+  ],
+  "important": [
+   "Me hace ilusión — це не «в мене ілюзія»: це позитивне речення про радість.",
+   "Не забудь знак наголосу: ilusión, але ilusiones без нього."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ilusión"
+     ],
+     "purple": [
+      "радість",
+      "надія",
+      "мрія",
+      "ілюзія"
+     ]
+    },
+    {
+     "blue": [
+      "Me hace ilusión"
+     ],
+     "purple": [
+      "радує"
+     ]
+    },
+    {
+     "blue": [
+      "Hacerse ilusiones",
+      "Una ilusión óptica"
+     ],
+     "purple": [
+      "надії",
+      "ілюзія"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "ilusión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "радію"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ilusión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "мрія"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ilusión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ілюзією"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ilusiones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "надій"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ilusión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "радістю"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la alegría"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "радість"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la esperanza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "надія"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el sueño"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "мрія",
+       "сон"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "hacer",
+      "me",
+      "te",
+      "le",
+      "le hace ilusión",
+      "hacerse"
+     ],
+     "purple": [
+      "радість",
+      "надії"
+     ]
+    },
+    {
+     "purple": [
+      "ілюзія"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Me hace ilusión"
+     ],
+     "purple": [
+      "ілюзія",
+      "радість"
+     ]
+    },
+    {
+     "blue": [
+      "ilusión",
+      "ilusiones"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1348",
+  "level": "B1",
+  "es": "importar",
+  "type": "POLY",
+  "translation": "Бути важливим • Імпортувати",
+  "forms": [
+   "importar",
+   "importa",
+   "importan",
+   "importamos"
+  ],
+  "explanation": [
+   "Головна думка: importar означає бути важливим для когось, а також імпортувати, тобто ввозити товари з-за кордону.",
+   "Якщо щось важливе, речення будують так само, як із gustar: me importa, me importan.",
+   "No importa — це «нічого, це не важливо». ¿Te importa...? — ввічливе прохання: «Ти не проти...?»"
+  ],
+  "examples": [
+   {
+    "es": "Me importa mucho tu opinión.",
+    "lv": "Для мене дуже важлива твоя думка."
+   },
+   {
+    "es": "España importa gas de otros países.",
+    "lv": "Іспанія імпортує газ з інших країн."
+   },
+   {
+    "es": "¿Te importa cerrar la ventana?",
+    "lv": "Ти не проти зачинити вікно?"
+   },
+   {
+    "es": "Solo me importan mis hijos.",
+    "lv": "Для мене важливі лише мої діти."
+   },
+   {
+    "es": "Importamos café de Colombia.",
+    "lv": "Ми імпортуємо каву з Колумбії."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "exportar",
+    "meaning": "експортувати",
+    "example": "El país exporta naranjas. – Країна експортує апельсини."
+   },
+   {
+    "word": "interesar",
+    "meaning": "цікавити",
+    "example": "Me interesa la historia. – Мене цікавить історія."
+   },
+   {
+    "word": "importante",
+    "meaning": "важливий",
+    "example": "Es una carta importante. – Це важливий лист."
+   }
+  ],
+  "tip": [
+   "Якщо спереду стоїть me, te, le, це бути важливим. Якщо діє країна чи компанія, а далі названо товар, — імпортувати.",
+   "Іменник la importación — це імпорт, а la importancia — важливість."
+  ],
+  "important": [
+   "«Мені це не важливо» — це no me importa, а не «no soy importante».",
+   "Щоб погодитися на ¿Te importa...?, відповідають No, claro: це означає «ні, я не проти»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "importar"
+     ],
+     "purple": [
+      "бути важливим",
+      "імпортувати"
+     ]
+    },
+    {
+     "blue": [
+      "gustar",
+      "me importa",
+      "me importan"
+     ],
+     "purple": [
+      "важливе"
+     ]
+    },
+    {
+     "blue": [
+      "No importa",
+      "¿Te importa...?"
+     ],
+     "purple": [
+      "важливо",
+      "проти"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "importa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "важлива"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "importa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "імпортує"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "importa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "проти"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "importan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "важливі"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Importamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "імпортуємо"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "exportar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "експортувати"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "interesar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "цікавити"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "importante"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "важливий"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "me",
+      "te",
+      "le"
+     ],
+     "purple": [
+      "бути важливим",
+      "імпортувати"
+     ]
+    },
+    {
+     "blue": [
+      "la importación",
+      "la importancia"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "no me importa"
+     ],
+     "purple": [
+      "важливо"
+     ]
+    },
+    {
+     "blue": [
+      "¿Te importa...?",
+      "No, claro"
+     ],
+     "purple": [
+      "проти"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1363",
+  "level": "B1",
+  "es": "el/la titular",
+  "type": "POLY",
+  "translation": "Заголовок • Власник • Гравець основного складу",
+  "forms": [
+   "titular",
+   "titulares"
+  ],
+  "explanation": [
+   "Головна думка: el titular — це газетний заголовок, але el titular або la titular — це ще й людина: власник рахунку чи документа.",
+   "У спорті titular — це гравець основного складу, який починає гру на полі.",
+   "Заголовок завжди чоловічого роду. Рід людини показує артикль: el titular, la titular."
+  ],
+  "examples": [
+   {
+    "es": "Solo he leído los titulares.",
+    "lv": "Я прочитав лише заголовки."
+   },
+   {
+    "es": "La titular de la cuenta es mi madre.",
+    "lv": "Власниця рахунку — моя мама."
+   },
+   {
+    "es": "El portero titular está enfermo.",
+    "lv": "Воротар основного складу хворий."
+   },
+   {
+    "es": "El titular ocupa media página.",
+    "lv": "Заголовок займає пів сторінки."
+   },
+   {
+    "es": "Tiene que firmar el titular de la tarjeta.",
+    "lv": "Має підписатися власник картки."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el título",
+    "meaning": "назва; диплом",
+    "example": "No recuerdo el título de la canción. – Я не пам’ятаю назви пісні."
+   },
+   {
+    "word": "el dueño",
+    "meaning": "власник",
+    "example": "Soy el dueño del bar. – Я власник бару."
+   },
+   {
+    "word": "el suplente",
+    "meaning": "запасний гравець; заступник",
+    "example": "El suplente marcó un gol. – Запасний гравець забив гол."
+   }
+  ],
+  "tip": [
+   "Газета або новини — заголовок, банк, картка чи договір — власник, команда — гравець основного складу.",
+   "Якщо після titular стоїть de la cuenta або de la tarjeta, це людина."
+  ],
+  "important": [
+   "Назва книжки чи фільму — це el título, а не el titular.",
+   "Власник будинку чи собаки — це el dueño. Titular вживають у документах."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el titular",
+      "la titular"
+     ],
+     "purple": [
+      "заголовок",
+      "власник"
+     ]
+    },
+    {
+     "blue": [
+      "titular"
+     ],
+     "purple": [
+      "гравець основного складу"
+     ]
+    },
+    {
+     "blue": [
+      "el titular",
+      "la titular"
+     ],
+     "purple": [
+      "Заголовок"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "titulares"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "заголовки"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "titular"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Власниця"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "titular"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "основного складу"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "titular"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Заголовок"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "titular"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "власник"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el título"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "назва",
+       "диплом"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el dueño"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "власник"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el suplente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "запасний гравець",
+       "заступник"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "заголовок",
+      "власник",
+      "гравець основного складу"
+     ]
+    },
+    {
+     "blue": [
+      "titular",
+      "de la cuenta",
+      "de la tarjeta"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el título",
+      "el titular"
+     ]
+    },
+    {
+     "blue": [
+      "el dueño",
+      "Titular"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1381",
+  "level": "B1",
+  "es": "el instituto",
+  "type": "POLY",
+  "translation": "Середня школа • Інститут",
+  "forms": [
+   "instituto",
+   "institutos"
+  ],
+  "explanation": [
+   "Головна думка: instituto в Іспанії — це зазвичай державна середня школа, а також науковий чи культурний інститут.",
+   "У середній школі навчаються приблизно від дванадцяти до вісімнадцяти років: ir al instituto.",
+   "Якщо це інститут, після слова стоїть галузь або назва: el Instituto Cervantes."
+  ],
+  "examples": [
+   {
+    "es": "Mi hermano va al instituto en bici.",
+    "lv": "Мій брат їздить до середньої школи на велосипеді."
+   },
+   {
+    "es": "Trabaja en un instituto de investigación.",
+    "lv": "Вона працює в дослідницькому інституті."
+   },
+   {
+    "es": "Nos conocimos en el instituto.",
+    "lv": "Ми познайомилися в середній школі."
+   },
+   {
+    "es": "El instituto organiza cursos de español.",
+    "lv": "Інститут організовує курси іспанської мови."
+   },
+   {
+    "es": "Hay dos institutos en el barrio.",
+    "lv": "У районі дві середні школи."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el colegio",
+    "meaning": "школа (зазвичай для молодших дітей)",
+    "example": "El colegio empieza en septiembre. – Школа починається у вересні."
+   },
+   {
+    "word": "la universidad",
+    "meaning": "університет",
+    "example": "Quiere ir a la universidad. – Вона хоче вступити до університету."
+   },
+   {
+    "word": "la academia",
+    "meaning": "приватні курси; академія",
+    "example": "Aprende inglés en una academia. – Він вивчає англійську на курсах."
+   }
+  ],
+  "tip": [
+   "Підлітки, уроки, вчителі — середня школа, дослідники або повна назва — інститут.",
+   "Учні в розмові кажуть коротко: el insti."
+  ],
+  "important": [
+   "Voy al instituto з уст підлітка означає «я йду до середньої школи», а не до інституту.",
+   "Instituto — це не вищий навчальний заклад: університет — la universidad."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "instituto"
+     ],
+     "purple": [
+      "середня школа",
+      "інститут"
+     ]
+    },
+    {
+     "blue": [
+      "ir al instituto"
+     ],
+     "purple": [
+      "середній школі"
+     ]
+    },
+    {
+     "blue": [
+      "el Instituto Cervantes"
+     ],
+     "purple": [
+      "інститут"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "instituto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "середньої школи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "instituto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "інституті"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "instituto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "середній школі"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "instituto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Інститут"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "institutos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "середні школи"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el colegio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "школа"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la universidad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "університет"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la academia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "приватні курси",
+       "академія"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "середня школа",
+      "інститут"
+     ]
+    },
+    {
+     "blue": [
+      "el insti"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Voy al instituto"
+     ],
+     "purple": [
+      "середньої школи",
+      "інституту"
+     ]
+    },
+    {
+     "blue": [
+      "Instituto",
+      "la universidad"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1402",
+  "level": "B1",
+  "es": "el/la caza",
+  "type": "POLY",
+  "translation": "Полювання • Дичина • Винищувач (літак)",
+  "forms": [
+   "caza",
+   "cazas"
+  ],
+  "explanation": [
+   "Головна думка: la caza — це полювання, а також дичина: вполювані тварини та їхнє м’ясо.",
+   "Іти на полювання — ir de caza. М’ясо дичини — la carne de caza.",
+   "З артиклем чоловічого роду el caza — інше слово: військовий літак винищувач."
+  ],
+  "examples": [
+   {
+    "es": "Los domingos van de caza.",
+    "lv": "У неділю вони ходять на полювання."
+   },
+   {
+    "es": "El restaurante sirve carne de caza.",
+    "lv": "У ресторані подають м’ясо дичини."
+   },
+   {
+    "es": "Un caza voló sobre la ciudad.",
+    "lv": "Над містом пролетів винищувач."
+   },
+   {
+    "es": "La caza está prohibida en este bosque.",
+    "lv": "У цьому лісі полювання заборонене."
+   },
+   {
+    "es": "En estas montañas hay mucha caza.",
+    "lv": "У цих горах багато дичини."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la pesca",
+    "meaning": "риболовля",
+    "example": "Le gusta la pesca. – Йому подобається риболовля."
+   },
+   {
+    "word": "la casa",
+    "meaning": "дім, будинок",
+    "example": "La casa tiene jardín. – Біля будинку є сад."
+   },
+   {
+    "word": "el cazador",
+    "meaning": "мисливець",
+    "example": "El cazador tiene dos perros. – У мисливця двоє собак."
+   }
+  ],
+  "tip": [
+   "Артикль допомагає: la caza — це полювання або дичина, el caza — винищувач.",
+   "Якщо поруч є carne або plato, мають на увазі дичину."
+  ],
+  "important": [
+   "Не плутай la caza з la casa: через z це полювання, через s — дім.",
+   "Множина los cazas — це майже завжди літаки."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la caza"
+     ],
+     "purple": [
+      "полювання",
+      "дичина"
+     ]
+    },
+    {
+     "blue": [
+      "ir de caza",
+      "la carne de caza"
+     ],
+     "purple": [
+      "полювання",
+      "дичини"
+     ]
+    },
+    {
+     "blue": [
+      "el caza"
+     ],
+     "purple": [
+      "винищувач"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "caza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "полювання"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "caza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "дичини"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "caza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "винищувач"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "caza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "полювання"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "caza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "дичини"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la pesca"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "риболовля"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la casa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "дім",
+       "будинок"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cazador"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "мисливець"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "la caza",
+      "el caza"
+     ],
+     "purple": [
+      "полювання",
+      "дичина",
+      "винищувач"
+     ]
+    },
+    {
+     "blue": [
+      "carne",
+      "plato"
+     ],
+     "purple": [
+      "дичину"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la caza",
+      "la casa",
+      "z",
+      "s"
+     ],
+     "purple": [
+      "полювання"
+     ]
+    },
+    {
+     "blue": [
+      "los cazas"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1416",
+  "level": "B1",
+  "es": "la feria",
+  "type": "POLY",
+  "translation": "Ярмарок • Виставка • Народне свято",
+  "forms": [
+   "feria"
+  ],
+  "explanation": [
+   "Головна думка: feria — це ярмарок із ятками, галузева виставка, а також міське свято з каруселями.",
+   "Тему виставки вказують після de: la feria del libro — книжкова виставка.",
+   "У назві міського свята часто є місце або місяць: la Feria de Abril у Севільї."
+  ],
+  "examples": [
+   {
+    "es": "Compramos queso en la feria del pueblo.",
+    "lv": "На сільському ярмарку ми купили сир."
+   },
+   {
+    "es": "La empresa va a una feria de turismo.",
+    "lv": "Компанія бере участь у туристичній виставці."
+   },
+   {
+    "es": "En la feria todos bailan en la calle.",
+    "lv": "На народному святі всі танцюють на вулиці."
+   },
+   {
+    "es": "La feria del libro empieza el viernes.",
+    "lv": "Книжкова виставка починається в п’ятницю."
+   },
+   {
+    "es": "Los niños subieron a los caballitos de la feria.",
+    "lv": "Діти каталися на каруселі на святі."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la exposición",
+    "meaning": "мистецька виставка",
+    "example": "La exposición de fotos es gratis. – Вхід на виставку фотографій безкоштовний."
+   },
+   {
+    "word": "la fiesta",
+    "meaning": "вечірка; свято",
+    "example": "Mañana doy una fiesta. – Завтра я влаштовую вечірку."
+   },
+   {
+    "word": "el mercado",
+    "meaning": "ринок",
+    "example": "Vamos al mercado temprano. – Ми рано йдемо на ринок."
+   }
+  ],
+  "tip": [
+   "Компанії та стенди — виставка, товар і покупці — ярмарок, музика й каруселі — народне свято.",
+   "В одному місці може бути все разом: торгівля, танці та їжа. Тоді la feria — це весь захід."
+  ],
+  "important": [
+   "Виставка картин у музеї — це la exposición, а не la feria.",
+   "Вихідний — це не la feria: святковий неробочий день — el día festivo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "feria"
+     ],
+     "purple": [
+      "ярмарок",
+      "виставка",
+      "свято"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "la feria del libro"
+     ],
+     "purple": [
+      "виставки",
+      "виставка"
+     ]
+    },
+    {
+     "blue": [
+      "la Feria de Abril"
+     ],
+     "purple": [
+      "свята"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "feria"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ярмарку"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "feria"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "виставці"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "feria"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "народному святі"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "feria"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "виставка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "feria"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "святі"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la exposición"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "мистецька виставка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la fiesta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "вечірка",
+       "свято"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el mercado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ринок"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "виставка",
+      "ярмарок",
+      "народне свято"
+     ]
+    },
+    {
+     "blue": [
+      "la feria"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la exposición",
+      "la feria"
+     ]
+    },
+    {
+     "blue": [
+      "la feria",
+      "el día festivo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1437",
+  "level": "B1",
+  "es": "el jurado",
+  "type": "POLY",
+  "translation": "Журі • Присяжні",
+  "forms": [
+   "jurado"
+  ],
+  "explanation": [
+   "Головна думка: jurado — це журі на конкурсі, а також присяжні в суді.",
+   "В обох випадках це група людей, але дієслово стоїть в однині: el jurado decide.",
+   "Одного члена називають un miembro del jurado."
+  ],
+  "examples": [
+   {
+    "es": "El jurado eligió la mejor tarta.",
+    "lv": "Журі обрало найкращий торт."
+   },
+   {
+    "es": "El jurado cree que es inocente.",
+    "lv": "Присяжні вважають, що він невинний."
+   },
+   {
+    "es": "Mi profesor es miembro del jurado.",
+    "lv": "Мій учитель — член журі."
+   },
+   {
+    "es": "El abogado habla al jurado.",
+    "lv": "Адвокат звертається до присяжних."
+   },
+   {
+    "es": "El jurado dio diez puntos a la cantante.",
+    "lv": "Журі дало співачці десять балів."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el juez",
+    "meaning": "суддя",
+    "example": "El juez escucha a las dos partes. – Суддя вислуховує обидві сторони."
+   },
+   {
+    "word": "el público",
+    "meaning": "глядачі; публіка",
+    "example": "El público está contento. – Глядачі задоволені."
+   },
+   {
+    "word": "el concurso",
+    "meaning": "конкурс",
+    "example": "Participo en un concurso. – Я беру участь у конкурсі."
+   }
+  ],
+  "tip": [
+   "Конкурс, приз, бали — журі, суд, адвокат, вина — присяжні.",
+   "Слово походить від jurar (присягати), так само як українське «присяжні» від «присягати»."
+  ],
+  "important": [
+   "Українською присяжні — це множина, а в іспанському el jurado decide — однина.",
+   "Суддя, який веде процес, — це el juez, а не el jurado."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "jurado"
+     ],
+     "purple": [
+      "журі",
+      "присяжні"
+     ]
+    },
+    {
+     "blue": [
+      "el jurado decide"
+     ]
+    },
+    {
+     "blue": [
+      "un miembro del jurado"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "jurado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Журі"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "jurado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Присяжні"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "jurado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "журі"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "jurado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "присяжних"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "jurado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Журі"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el juez"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "суддя"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el público"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "глядачі",
+       "публіка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el concurso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "конкурс"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "журі",
+      "присяжні"
+     ]
+    },
+    {
+     "blue": [
+      "jurar"
+     ],
+     "purple": [
+      "присяжні"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el jurado decide"
+     ],
+     "purple": [
+      "присяжні"
+     ]
+    },
+    {
+     "blue": [
+      "el juez",
+      "el jurado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1447",
+  "level": "B1",
+  "es": "el bote",
+  "type": "POLY",
+  "translation": "Човен • Банка, бляшанка • Стрибок",
+  "forms": [
+   "bote",
+   "botes"
+  ],
+  "explanation": [
+   "Головна думка: bote — це невеликий човен, а на кухні — банка або бляшанка.",
+   "Уміст банки вказують після de: un bote de mermelada — банка варення.",
+   "Про м’яч чи людину un bote — це стрибок або відскок: dar un bote."
+  ],
+  "examples": [
+   {
+    "es": "Cruzamos el lago en un bote.",
+    "lv": "Ми перепливли озеро на човні."
+   },
+   {
+    "es": "Falta un bote de tomate para la salsa.",
+    "lv": "Для соусу бракує бляшанки помідорів."
+   },
+   {
+    "es": "Se levantó de un bote.",
+    "lv": "Він одним стрибком підвівся на ноги."
+   },
+   {
+    "es": "Este bote de miel está lleno.",
+    "lv": "Ця банка меду повна."
+   },
+   {
+    "es": "Los botes están en la orilla.",
+    "lv": "Човни стоять на березі."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el barco",
+    "meaning": "корабель; судно",
+    "example": "El barco es muy lento. – Корабель дуже повільний."
+   },
+   {
+    "word": "la lata",
+    "meaning": "бляшанка",
+    "example": "La lata está oxidada. – Бляшанка заіржавіла."
+   },
+   {
+    "word": "la bota",
+    "meaning": "чобіт",
+    "example": "Me he quitado las botas. – Я зняв чоботи."
+   }
+  ],
+  "tip": [
+   "Вода й весла — човен, de і продукт — банка, м’яч або dar — стрибок.",
+   "De bote en bote означає «повний-повнісінький»: El cine está de bote en bote."
+  ],
+  "important": [
+   "Не плутай el bote з la bota: la bota — це чобіт.",
+   "Великий пасажирський корабель — це el barco, а не el bote."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "bote"
+     ],
+     "purple": [
+      "човен",
+      "банка",
+      "бляшанка"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "un bote de mermelada"
+     ],
+     "purple": [
+      "банки",
+      "банка"
+     ]
+    },
+    {
+     "blue": [
+      "un bote",
+      "dar un bote"
+     ],
+     "purple": [
+      "стрибок"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "bote"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "човні"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bote"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "бляшанки"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bote"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "стрибком"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bote"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "банка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "botes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Човни"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el barco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "корабель",
+       "судно"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la lata"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "бляшанка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la bota"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "чобіт"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de",
+      "dar"
+     ],
+     "purple": [
+      "човен",
+      "банка",
+      "стрибок"
+     ]
+    },
+    {
+     "blue": [
+      "De bote en bote",
+      "El cine está de bote en bote."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el bote",
+      "la bota"
+     ]
+    },
+    {
+     "blue": [
+      "el barco",
+      "el bote"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1448",
+  "level": "B1",
+  "es": "el muelle",
+  "type": "POLY",
+  "translation": "Причал • Пружина",
+  "forms": [
+   "muelle",
+   "muelles"
+  ],
+  "explanation": [
+   "Головна думка: muelle — це причал у порту, де швартують кораблі, а також металева пружина.",
+   "У порту кажуть en el muelle — на причалі. Корабель стоїть junto al muelle.",
+   "Пружина є в матраці, ручці чи дивані: un colchón de muelles."
+  ],
+  "examples": [
+   {
+    "es": "El barco está en el muelle.",
+    "lv": "Корабель стоїть біля причалу."
+   },
+   {
+    "es": "Se ha roto un muelle del sofá.",
+    "lv": "У дивані зламалася пружина."
+   },
+   {
+    "es": "Paseamos por el muelle al atardecer.",
+    "lv": "Надвечір ми гуляємо причалом."
+   },
+   {
+    "es": "Este colchón tiene muelles.",
+    "lv": "У цьому матраці є пружини."
+   },
+   {
+    "es": "Los pescadores venden pescado en el muelle.",
+    "lv": "Рибалки продають рибу на причалі."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el puerto",
+    "meaning": "порт",
+    "example": "El puerto es muy grande. – Порт дуже великий."
+   },
+   {
+    "word": "la playa",
+    "meaning": "пляж",
+    "example": "La playa está limpia. – Пляж чистий."
+   },
+   {
+    "word": "la orilla",
+    "meaning": "берег",
+    "example": "Nadamos hasta la orilla. – Ми допливаємо до берега."
+   }
+  ],
+  "tip": [
+   "Кораблі, рибалки, порт — причал, диван, матрац, механізм — пружина.",
+   "Обидва значення чоловічого роду: el muelle, los muelles."
+  ],
+  "important": [
+   "Увесь порт — це el puerto. El muelle — лише місце, де швартується корабель.",
+   "Не плутай зі словом la muela: це кутній зуб."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "muelle"
+     ],
+     "purple": [
+      "причал",
+      "пружина"
+     ]
+    },
+    {
+     "blue": [
+      "en el muelle",
+      "junto al muelle"
+     ],
+     "purple": [
+      "причалі"
+     ]
+    },
+    {
+     "blue": [
+      "un colchón de muelles"
+     ],
+     "purple": [
+      "Пружина"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "muelle"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "причалу"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "muelle"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "пружина"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "muelle"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "причалом"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "muelles"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "пружини"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "muelle"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "причалі"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el puerto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "порт"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la playa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "пляж"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la orilla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "берег"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "причал",
+      "пружина"
+     ]
+    },
+    {
+     "blue": [
+      "el muelle",
+      "los muelles"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el puerto",
+      "El muelle"
+     ]
+    },
+    {
+     "blue": [
+      "la muela"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1453",
+  "level": "B1",
+  "es": "la manzanilla",
+  "type": "POLY",
+  "translation": "Ромашка • Ромашковий чай • Херес (вино)",
+  "forms": [
+   "manzanilla",
+   "manzanillas"
+  ],
+  "explanation": [
+   "Головна думка: manzanilla — це ромашка, а ще частіше — ромашковий чай.",
+   "У кав’ярні замовляють una manzanilla: тобі принесуть чай, а не квітку.",
+   "В Андалусії la manzanilla — це ще й сухе біле вино типу херес із міста Санлукар."
+  ],
+  "examples": [
+   {
+    "es": "En el campo hay manzanilla.",
+    "lv": "У полі росте ромашка."
+   },
+   {
+    "es": "Me duele la barriga, quiero una manzanilla.",
+    "lv": "У мене болить живіт, я хочу ромашкового чаю."
+   },
+   {
+    "es": "En Sevilla bebimos una copa de manzanilla fría.",
+    "lv": "У Севільї ми випили келих холодного хересу."
+   },
+   {
+    "es": "Dos manzanillas con miel, por favor.",
+    "lv": "Два ромашкові чаї з медом, будь ласка."
+   },
+   {
+    "es": "Este champú lleva manzanilla.",
+    "lv": "У цьому шампуні є ромашка."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el té",
+    "meaning": "чай (чорний або зелений)",
+    "example": "Prefiero el té verde. – Мені більше смакує зелений чай."
+   },
+   {
+    "word": "la manzana",
+    "meaning": "яблуко",
+    "example": "Esta manzana es muy dulce. – Це яблуко дуже солодке."
+   },
+   {
+    "word": "la margarita",
+    "meaning": "маргаритка",
+    "example": "La margarita es blanca y amarilla. – Маргаритка біло-жовта."
+   }
+  ],
+  "tip": [
+   "Гаряча, з медом, від болю в животі — чай, холодна, у келиху в Андалусії — херес, поле — ромашка.",
+   "Слово дослівно означає «маленьке яблуко»: квітка трохи пахне яблуками."
+  ],
+  "important": [
+   "Ромашковий чай іспанською не називають té: це una manzanilla або una infusión de manzanilla.",
+   "Не плутай зі словом la mantequilla: це вершкове масло."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "manzanilla"
+     ],
+     "purple": [
+      "ромашка",
+      "ромашковий чай"
+     ]
+    },
+    {
+     "blue": [
+      "una manzanilla"
+     ],
+     "purple": [
+      "чай"
+     ]
+    },
+    {
+     "blue": [
+      "la manzanilla"
+     ],
+     "purple": [
+      "херес"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "manzanilla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ромашка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manzanilla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ромашкового чаю"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manzanilla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "хересу"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manzanillas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ромашкові чаї"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manzanilla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ромашка"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el té"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "чай"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la manzana"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "яблуко"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la margarita"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "маргаритка"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "чай",
+      "херес",
+      "ромашка"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "té",
+      "una manzanilla",
+      "una infusión de manzanilla"
+     ],
+     "purple": [
+      "Ромашковий чай"
+     ]
+    },
+    {
+     "blue": [
+      "la mantequilla"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1454",
+  "level": "B1",
+  "es": "la chimenea",
+  "type": "POLY",
+  "translation": "Камін • Димар",
+  "forms": [
+   "chimenea",
+   "chimeneas"
+  ],
+  "explanation": [
+   "Головна думка: chimenea — це камін у кімнаті, а також димар на даху.",
+   "Камін розпалюють: encender la chimenea. З димаря йде дим: sale humo de la chimenea.",
+   "Біля каміна — junto a la chimenea."
+  ],
+  "examples": [
+   {
+    "es": "En invierno encendemos la chimenea.",
+    "lv": "Узимку ми розпалюємо камін."
+   },
+   {
+    "es": "Sale humo de la chimenea.",
+    "lv": "З димаря йде дим."
+   },
+   {
+    "es": "El gato duerme junto a la chimenea.",
+    "lv": "Кіт спить біля каміна."
+   },
+   {
+    "es": "La fábrica tiene dos chimeneas altas.",
+    "lv": "У фабрики два високі димарі."
+   },
+   {
+    "es": "Hay un pájaro en la chimenea del tejado.",
+    "lv": "На димарі сидить пташка."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el fuego",
+    "meaning": "вогонь",
+    "example": "El fuego da calor. – Вогонь дає тепло."
+   },
+   {
+    "word": "la estufa",
+    "meaning": "піч (для обігріву); обігрівач",
+    "example": "La estufa calienta la habitación. – Піч обігріває кімнату."
+   },
+   {
+    "word": "el tejado",
+    "meaning": "дах",
+    "example": "El tejado es rojo. – Дах червоний."
+   }
+  ],
+  "tip": [
+   "У кімнаті це камін, на даху або біля фабрики — димар.",
+   "Це два кінці одного пристрою: унизу камін, угорі димар."
+  ],
+  "important": [
+   "Кухонна плита — це la cocina, духовка — el horno, а не la chimenea.",
+   "Слово пишуть без знака наголосу: chimenea. Наголос падає на -ne-."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "chimenea"
+     ],
+     "purple": [
+      "камін",
+      "димар"
+     ]
+    },
+    {
+     "blue": [
+      "encender la chimenea",
+      "sale humo de la chimenea"
+     ],
+     "purple": [
+      "Камін",
+      "димаря"
+     ]
+    },
+    {
+     "blue": [
+      "junto a la chimenea"
+     ],
+     "purple": [
+      "каміна"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "chimenea"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "камін"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "chimenea"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "димаря"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "chimenea"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "каміна"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "chimeneas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "димарі"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "chimenea"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "димарі"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el fuego"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "вогонь"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la estufa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "піч",
+       "обігрівач"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el tejado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "дах"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "камін",
+      "димар"
+     ]
+    },
+    {
+     "purple": [
+      "камін",
+      "димар"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la cocina",
+      "el horno",
+      "la chimenea"
+     ]
+    },
+    {
+     "blue": [
+      "chimenea",
+      "-ne-"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1465",
+  "level": "B1",
+  "es": "el comedor",
+  "type": "POLY",
+  "translation": "Їдальня (кімната) • Їдальня (заклад)",
+  "forms": [
+   "comedor",
+   "comedores"
+  ],
+  "explanation": [
+   "Головна думка: comedor — це приміщення, де їдять: удома — кімната для їжі, а в школі чи на підприємстві — їдальня, де харчуються учні або працівники.",
+   "Шкільна їдальня — це el comedor escolar, університетська — el comedor universitario.",
+   "Слово походить від comer — їсти."
+  ],
+  "examples": [
+   {
+    "es": "La mesa del comedor es redonda.",
+    "lv": "Стіл у їдальні круглий."
+   },
+   {
+    "es": "Los alumnos comen en el comedor.",
+    "lv": "Учні обідають у їдальні."
+   },
+   {
+    "es": "El comedor está al lado de la cocina.",
+    "lv": "Їдальня розташована поруч із кухнею."
+   },
+   {
+    "es": "Hoy hay sopa en el comedor de la empresa.",
+    "lv": "Сьогодні в їдальні підприємства є суп."
+   },
+   {
+    "es": "Las dos escuelas tienen comedores nuevos.",
+    "lv": "В обох школах нові їдальні."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la cocina",
+    "meaning": "кухня; плита",
+    "example": "Desayunamos en la cocina. – Ми снідаємо на кухні."
+   },
+   {
+    "word": "el salón",
+    "meaning": "вітальня",
+    "example": "La tele está en el salón. – Телевізор у вітальні."
+   },
+   {
+    "word": "el restaurante",
+    "meaning": "ресторан",
+    "example": "Reservo mesa en el restaurante. – Я замовляю столик у ресторані."
+   }
+  ],
+  "tip": [
+   "Серед інших кімнат оселі це домашня їдальня, а в школі, офісі чи готелі — їдальня для багатьох людей.",
+   "У багатьох квартирах є одне спільне приміщення: el salón comedor."
+  ],
+  "important": [
+   "El comedor — це не ресторан, куди може зайти будь-хто: ресторан — el restaurante.",
+   "Слово чоловічого роду: el comedor, los comedores."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "comedor"
+     ],
+     "purple": [
+      "кімната",
+      "їдальня"
+     ]
+    },
+    {
+     "blue": [
+      "el comedor escolar",
+      "el comedor universitario"
+     ],
+     "purple": [
+      "їдальня"
+     ]
+    },
+    {
+     "blue": [
+      "comer"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "comedor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "їдальні"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comedor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "їдальні"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comedor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Їдальня"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comedor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "їдальні"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comedores"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "їдальні"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la cocina"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "кухня",
+       "плита"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el salón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "вітальня"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el restaurante"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ресторан"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "їдальня"
+     ]
+    },
+    {
+     "blue": [
+      "el salón comedor"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "El comedor",
+      "el restaurante"
+     ]
+    },
+    {
+     "blue": [
+      "el comedor",
+      "los comedores"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1477",
+  "level": "B1",
+  "es": "el fichero",
+  "type": "POLY",
+  "translation": "Файл • Картотека",
+  "forms": [
+   "fichero",
+   "ficheros"
+  ],
+  "explanation": [
+   "Головна думка: fichero в комп’ютері — це файл, а в офісі чи бібліотеці — картотека з картками.",
+   "Файл відкривають, зберігають і надсилають: abrir, guardar, enviar un fichero.",
+   "У картотеці зберігають картки: un fichero de clientes — картотека клієнтів."
+  ],
+  "examples": [
+   {
+    "es": "Te envío el fichero por correo.",
+    "lv": "Надсилаю тобі файл електронною поштою."
+   },
+   {
+    "es": "La biblioteca aún tiene un fichero de madera.",
+    "lv": "У бібліотеці досі є дерев’яна картотека."
+   },
+   {
+    "es": "No puedo abrir este fichero.",
+    "lv": "Я не можу відкрити цей файл."
+   },
+   {
+    "es": "El dentista busca mi nombre en el fichero.",
+    "lv": "Стоматолог шукає моє ім’я в картотеці."
+   },
+   {
+    "es": "He borrado dos ficheros.",
+    "lv": "Я видалив два файли."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el archivo",
+    "meaning": "файл; архів",
+    "example": "El archivo pesa mucho. – Файл дуже великий."
+   },
+   {
+    "word": "la carpeta",
+    "meaning": "папка",
+    "example": "Guarda las fotos en esta carpeta. – Збережи фотографії в цій папці."
+   },
+   {
+    "word": "la ficha",
+    "meaning": "картка; жетон",
+    "example": "Rellena la ficha con tus datos. – Заповни картку своїми даними."
+   }
+  ],
+  "tip": [
+   "Комп’ютер і електронна пошта — файл, шухляда з картками — картотека.",
+   "Fichero утворено від ficha: це місце, де зберігають картки."
+  ],
+  "important": [
+   "Про комп’ютер дуже часто кажуть також el archivo: це той самий файл.",
+   "Папка, у яку кладуть файли, — це la carpeta, а не el fichero."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fichero"
+     ],
+     "purple": [
+      "файл",
+      "картотека"
+     ]
+    },
+    {
+     "blue": [
+      "abrir",
+      "guardar",
+      "enviar un fichero"
+     ],
+     "purple": [
+      "Файл"
+     ]
+    },
+    {
+     "blue": [
+      "un fichero de clientes"
+     ],
+     "purple": [
+      "картотеці",
+      "картотека"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fichero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "файл"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fichero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "картотека"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fichero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "файл"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fichero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "картотеці"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ficheros"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "файли"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el archivo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "файл",
+       "архів"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la carpeta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "папка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la ficha"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "картка",
+       "жетон"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "файл",
+      "картотека"
+     ]
+    },
+    {
+     "blue": [
+      "Fichero",
+      "ficha"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el archivo"
+     ],
+     "purple": [
+      "файл"
+     ]
+    },
+    {
+     "blue": [
+      "la carpeta",
+      "el fichero"
+     ],
+     "purple": [
+      "файли"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1478",
+  "level": "B1",
+  "es": "la ficha",
+  "type": "POLY",
+  "translation": "Картка • Жетон, фішка",
+  "forms": [
+   "ficha",
+   "fichas"
+  ],
+  "explanation": [
+   "Головна думка: ficha — це картка з даними, а також ігрова фішка або жетон для автомата.",
+   "Картку заповнюють: rellenar una ficha. Фішкою ходять у грі: mover la ficha.",
+   "У доміно й настільних іграх las fichas — це фішки, у казино — жетони."
+  ],
+  "examples": [
+   {
+    "es": "Escribe tu nombre en la ficha.",
+    "lv": "Напиши своє ім’я на картці."
+   },
+   {
+    "es": "Mueve tu ficha tres casillas.",
+    "lv": "Пересунь свою фішку на три клітинки."
+   },
+   {
+    "es": "El médico mira la ficha del paciente.",
+    "lv": "Лікар переглядає картку пацієнта."
+   },
+   {
+    "es": "Para la lavadora necesitas una ficha.",
+    "lv": "Для пральної машини тобі потрібен жетон."
+   },
+   {
+    "es": "Falta una ficha del dominó.",
+    "lv": "Бракує однієї фішки доміно."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la tarjeta",
+    "meaning": "картка (банківська); листівка",
+    "example": "He perdido la tarjeta del banco. – Я загубив банківську картку."
+   },
+   {
+    "word": "el dado",
+    "meaning": "гральний кубик",
+    "example": "Tira el dado. – Кинь кубик."
+   },
+   {
+    "word": "la moneda",
+    "meaning": "монета; валюта",
+    "example": "Necesito una moneda de un euro. – Мені потрібна монета в одне євро."
+   }
+  ],
+  "tip": [
+   "Дані й прізвище — картка, гра — фішка, автомат або казино — жетон.",
+   "У школі las fichas — це часто робочі аркуші із завданнями."
+  ],
+  "important": [
+   "Гральний кубик із крапками — це el dado. La ficha — це те, що пересувають по полю.",
+   "Банківська картка — це la tarjeta, а не la ficha."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ficha"
+     ],
+     "purple": [
+      "картка",
+      "фішка",
+      "жетон"
+     ]
+    },
+    {
+     "blue": [
+      "rellenar una ficha",
+      "mover la ficha"
+     ],
+     "purple": [
+      "Картку",
+      "Фішкою"
+     ]
+    },
+    {
+     "blue": [
+      "las fichas"
+     ],
+     "purple": [
+      "фішки",
+      "жетони"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "ficha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "картці"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ficha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "фішку"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ficha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "картку"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ficha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "жетон"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ficha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "фішки"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la tarjeta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "картка",
+       "листівка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el dado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "гральний кубик"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la moneda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "монета",
+       "валюта"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "картка",
+      "фішка",
+      "жетон"
+     ]
+    },
+    {
+     "blue": [
+      "las fichas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el dado",
+      "La ficha"
+     ]
+    },
+    {
+     "blue": [
+      "la tarjeta",
+      "la ficha"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1487",
+  "level": "B1",
+  "es": "la garganta",
+  "type": "POLY",
+  "translation": "Горло • Ущелина",
+  "forms": [
+   "garganta"
+  ],
+  "explanation": [
+   "Головна думка: garganta — це горло, а в горах — вузька ущелина.",
+   "Якщо ти застудився, кажи me duele la garganta — у мене болить горло.",
+   "Ущелина часто має назву або річку: la garganta del río."
+  ],
+  "examples": [
+   {
+    "es": "Me duele la garganta desde ayer.",
+    "lv": "У мене від учора болить горло."
+   },
+   {
+    "es": "El río pasa por una garganta profunda.",
+    "lv": "Річка протікає глибокою ущелиною."
+   },
+   {
+    "es": "Bebe algo caliente para la garganta.",
+    "lv": "Випий чогось теплого для горла."
+   },
+   {
+    "es": "Hicimos una excursión a la garganta.",
+    "lv": "Ми ходили в похід до ущелини."
+   },
+   {
+    "es": "El médico me miró la garganta.",
+    "lv": "Лікар оглянув мені горло."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el cuello",
+    "meaning": "шия",
+    "example": "Lleva una bufanda en el cuello. – У неї на шиї шарф."
+   },
+   {
+    "word": "la boca",
+    "meaning": "рот",
+    "example": "Abre la boca. – Відкрий рот."
+   },
+   {
+    "word": "el valle",
+    "meaning": "долина",
+    "example": "El pueblo está en un valle verde. – Село лежить у зеленій долині."
+   }
+  ],
+  "tip": [
+   "Лікар, біль, голос — горло, гори й річка — ущелина.",
+   "Уяви ущелину як горло гір: обидва вузькі й глибокі."
+  ],
+  "important": [
+   "Те, що всередині, — la garganta, а шия зовні — el cuello.",
+   "«У мене болить горло» під час застуди — це me duele la garganta, а не «me duele el cuello»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "garganta"
+     ],
+     "purple": [
+      "горло",
+      "ущелина"
+     ]
+    },
+    {
+     "blue": [
+      "me duele la garganta"
+     ],
+     "purple": [
+      "горло"
+     ]
+    },
+    {
+     "blue": [
+      "la garganta del río"
+     ],
+     "purple": [
+      "Ущелина"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "garganta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "горло"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "garganta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ущелиною"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "garganta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "горла"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "garganta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ущелини"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "garganta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "горло"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el cuello"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "шия"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la boca"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "рот"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el valle"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "долина"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "горло",
+      "ущелина"
+     ]
+    },
+    {
+     "purple": [
+      "ущелину",
+      "горло"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la garganta",
+      "el cuello"
+     ]
+    },
+    {
+     "blue": [
+      "me duele la garganta"
+     ],
+     "purple": [
+      "горло"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1494",
+  "level": "B1",
+  "es": "el conocimiento",
+  "type": "POLY",
+  "translation": "Знання • Свідомість",
+  "forms": [
+   "conocimiento",
+   "conocimientos"
+  ],
+  "explanation": [
+   "Головна думка: conocimiento — це знання, а поруч із perder або recuperar — свідомість.",
+   "Про навчання часто вживають множину: tener conocimientos de inglés — знати англійську мову.",
+   "У значенні «свідомість» уживають тільки однину: perder el conocimiento — знепритомніти, втратити свідомість."
+  ],
+  "examples": [
+   {
+    "es": "Tiene buenos conocimientos de informática.",
+    "lv": "Він має добрі знання з інформатики."
+   },
+   {
+    "es": "El ciclista perdió el conocimiento.",
+    "lv": "Велосипедист втратив свідомість."
+   },
+   {
+    "es": "Leer aumenta el conocimiento.",
+    "lv": "Читання збагачує знання."
+   },
+   {
+    "es": "Recuperó el conocimiento en el hospital.",
+    "lv": "Вона прийшла до свідомості в лікарні."
+   },
+   {
+    "es": "Se necesitan conocimientos de cocina.",
+    "lv": "Потрібні знання з кулінарії."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "saber",
+    "meaning": "знати; уміти",
+    "example": "Sé nadar. – Я вмію плавати."
+   },
+   {
+    "word": "conocer",
+    "meaning": "бути знайомим, знати",
+    "example": "Conozco a tu primo. – Я знаю твого двоюрідного брата."
+   },
+   {
+    "word": "desmayarse",
+    "meaning": "знепритомніти",
+    "example": "Me desmayo cuando veo sangre. – Я непритомнію, коли бачу кров."
+   }
+  ],
+  "tip": [
+   "Лікарня, падіння, perder — свідомість, робота, школа, tener — знання.",
+   "Con conocimiento de causa означає говорити або діяти, добре знаючи справу."
+  ],
+  "important": [
+   "Українське слово «знання» однакове в однині та множині, а іспанською буває і el conocimiento, і los conocimientos.",
+   "Знайомий — це el conocido, а не el conocimiento."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "conocimiento",
+      "perder",
+      "recuperar"
+     ],
+     "purple": [
+      "знання",
+      "свідомість"
+     ]
+    },
+    {
+     "blue": [
+      "tener conocimientos de inglés"
+     ]
+    },
+    {
+     "blue": [
+      "perder el conocimiento"
+     ],
+     "purple": [
+      "свідомість"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "conocimientos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "знання"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conocimiento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "свідомість"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conocimiento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "знання"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conocimiento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "свідомості"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conocimientos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "знання"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "saber"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "знати",
+       "уміти"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "conocer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "бути знайомим",
+       "знати"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "desmayarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "знепритомніти"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "perder",
+      "tener"
+     ],
+     "purple": [
+      "свідомість",
+      "знання"
+     ]
+    },
+    {
+     "blue": [
+      "Con conocimiento de causa"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el conocimiento",
+      "los conocimientos"
+     ],
+     "purple": [
+      "знання"
+     ]
+    },
+    {
+     "blue": [
+      "el conocido",
+      "el conocimiento"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1499",
+  "level": "B1",
+  "es": "la cadena",
+  "type": "POLY",
+  "translation": "Ланцюг • Канал (ТБ) • Мережа (магазинів)",
+  "forms": [
+   "cadena",
+   "cadenas"
+  ],
+  "explanation": [
+   "Головна думка: cadena — це ланцюг, наприклад у велосипеда, а також телевізійний канал або мережа магазинів.",
+   "Канал уточнюють словами de televisión: una cadena de televisión. Мережу — словами de tiendas або de hoteles.",
+   "Множина — las cadenas. Узимку las cadenas — це ще й ланцюги проти ковзання для коліс."
+  ],
+  "examples": [
+   {
+    "es": "La cadena de la bici está sucia.",
+    "lv": "Ланцюг велосипеда брудний."
+   },
+   {
+    "es": "Esta cadena solo pone películas.",
+    "lv": "Цей канал показує лише фільми."
+   },
+   {
+    "es": "Trabajo en una cadena de supermercados.",
+    "lv": "Я працюю в мережі супермаркетів."
+   },
+   {
+    "es": "Lleva una cadena de oro.",
+    "lv": "Вона носить золотий ланцюжок."
+   },
+   {
+    "es": "Hay nieve, pon las cadenas.",
+    "lv": "Лежить сніг, надінь на колеса ланцюги."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el canal",
+    "meaning": "канал",
+    "example": "Cambia de canal, por favor. – Переключи канал, будь ласка."
+   },
+   {
+    "word": "la red",
+    "meaning": "сітка (рибальська); мережа (інтернет)",
+    "example": "Los peces están en la red. – Риби в сітці."
+   },
+   {
+    "word": "el collar",
+    "meaning": "намисто",
+    "example": "Mi tía lleva un collar de perlas. – Моя тітка носить перлове намисто."
+   }
+  ],
+  "tip": [
+   "Велосипед, собака, золото — ланцюг, програма й новини — канал, готелі або магазини — мережа.",
+   "Ідея одна: багато ланок, з’єднаних разом."
+  ],
+  "important": [
+   "У туалеті tirar de la cadena означає спустити воду, навіть якщо ланцюжка давно вже немає.",
+   "Інтернет-мережа або рибальська сітка — це la red, а не la cadena."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cadena"
+     ],
+     "purple": [
+      "ланцюг",
+      "канал",
+      "мережа"
+     ]
+    },
+    {
+     "blue": [
+      "de televisión",
+      "una cadena de televisión",
+      "de tiendas",
+      "de hoteles"
+     ],
+     "purple": [
+      "Канал",
+      "Мережу"
+     ]
+    },
+    {
+     "blue": [
+      "las cadenas"
+     ],
+     "purple": [
+      "ланцюги"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cadena"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ланцюг"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cadena"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "канал"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cadena"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "мережі"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cadena"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ланцюжок"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cadenas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ланцюги"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el canal"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "канал"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la red"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "сітка",
+       "мережа"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el collar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "намисто"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "ланцюг",
+      "канал",
+      "мережа"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "tirar de la cadena"
+     ],
+     "purple": [
+      "ланцюжка"
+     ]
+    },
+    {
+     "blue": [
+      "la red",
+      "la cadena"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1517",
+  "level": "B1",
+  "es": "aclarar",
+  "type": "POLY",
+  "translation": "Пояснити, з’ясувати • Полоскати • Зробити світлішим",
+  "forms": [
+   "aclarar",
+   "aclara",
+   "aclaró"
+  ],
+  "explanation": [
+   "Головна думка: aclarar означає робити щось ясним або світлим: пояснити, полоскати або зробити світлішим.",
+   "Питання або непорозуміння з’ясовують: aclarar una duda. Волосся чи білизну після мила полощуть: aclarar el pelo.",
+   "Колір або тон роблять світлішим: aclarar el color."
+  ],
+  "examples": [
+   {
+    "es": "¿Me puedes aclarar esta duda?",
+    "lv": "Можеш пояснити мені це незрозуміле питання?"
+   },
+   {
+    "es": "Aclara el pelo con agua tibia.",
+    "lv": "Прополощи волосся теплою водою."
+   },
+   {
+    "es": "El sol aclara el pelo.",
+    "lv": "Сонце робить волосся світлішим."
+   },
+   {
+    "es": "La policía aclaró el caso.",
+    "lv": "Поліція з’ясувала обставини справи."
+   },
+   {
+    "es": "La lavadora está aclarando la ropa.",
+    "lv": "Пральна машина полоще білизну."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "explicar",
+    "meaning": "пояснювати",
+    "example": "El profesor explica la lección. – Учитель пояснює урок."
+   },
+   {
+    "word": "lavar",
+    "meaning": "мити; прати",
+    "example": "Lava la fruta. – Помий фрукти."
+   },
+   {
+    "word": "oscurecer",
+    "meaning": "робити темнішим; темніти",
+    "example": "En invierno oscurece pronto. – Узимку рано темніє."
+   }
+  ],
+  "tip": [
+   "Дивися на додаток: duda або caso — з’ясувати, pelo або ropa з водою — полоскати, color — зробити світлішим.",
+   "У слові є claro — ясний, світлий. Звідси всі значення."
+  ],
+  "important": [
+   "Aclararse у розмовній мові означає «розібратися»: No me aclaro — я не можу розібратися.",
+   "Пояснити всю тему від початку — це explicar. Aclarar усуває конкретну неясність."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "aclarar"
+     ],
+     "purple": [
+      "пояснити",
+      "полоскати",
+      "зробити світлішим"
+     ]
+    },
+    {
+     "blue": [
+      "aclarar una duda",
+      "aclarar el pelo"
+     ],
+     "purple": [
+      "з’ясовують",
+      "полощуть"
+     ]
+    },
+    {
+     "blue": [
+      "aclarar el color"
+     ],
+     "purple": [
+      "роблять світлішим"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "aclarar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "пояснити"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Aclara"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Прополощи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aclara"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "робить",
+       "світлішим"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aclaró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "з’ясувала"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aclarando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "полоще"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "explicar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "пояснювати"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "lavar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "мити",
+       "прати"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "oscurecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "робити темнішим",
+       "темніти"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "duda",
+      "caso",
+      "pelo",
+      "ropa",
+      "color"
+     ],
+     "purple": [
+      "з’ясувати",
+      "полоскати",
+      "зробити світлішим"
+     ]
+    },
+    {
+     "blue": [
+      "claro"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Aclararse",
+      "No me aclaro"
+     ]
+    },
+    {
+     "blue": [
+      "explicar",
+      "Aclarar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1539",
+  "level": "B1",
+  "es": "el taco",
+  "type": "POLY",
+  "translation": "Лайливе слово • Брусок • Більярдний кий • Тако (страва)",
+  "forms": [
+   "taco",
+   "tacos"
+  ],
+  "explanation": [
+   "Головна думка: taco в розмовній мові — це лайливе слово, а також невеликий дерев’яний брусок.",
+   "Лаятися — decir tacos або soltar tacos.",
+   "У більярді el taco — це кий, а в ресторані — мексиканська страва тако: кукурудзяний корж із начинкою."
+  ],
+  "examples": [
+   {
+    "es": "No digas tacos delante de los niños.",
+    "lv": "Не кажи лайливих слів при дітях."
+   },
+   {
+    "es": "Pon un taco de madera debajo de la mesa.",
+    "lv": "Підклади під стіл дерев’яний брусок."
+   },
+   {
+    "es": "Coge el taco y empieza la partida.",
+    "lv": "Бери кий і починай партію."
+   },
+   {
+    "es": "Hemos cenado tacos de pollo.",
+    "lv": "На вечерю ми їли тако з куркою."
+   },
+   {
+    "es": "Se le escapó un taco.",
+    "lv": "У нього вихопилося лайливе слово."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la palabra",
+    "meaning": "слово",
+    "example": "No entiendo esta palabra. – Я не розумію цього слова."
+   },
+   {
+    "word": "el tacón",
+    "meaning": "підбор, каблук",
+    "example": "El tacón es demasiado alto. – Каблук надто високий."
+   },
+   {
+    "word": "el insulto",
+    "meaning": "образа",
+    "example": "Eso es un insulto. – Це образа."
+   }
+  ],
+  "tip": [
+   "Дієслово допомагає: decir і soltar — лайливе слово, comer — тако, jugar — кий.",
+   "На кухні та в барі tacos de jamón — це товсті кубики хамону: вони теж схожі на маленькі бруски."
+  ],
+  "important": [
+   "Образа когось — це el insulto. El taco — грубе слово, яке можна сказати й без адресата.",
+   "Не плутай el taco з el tacón: el tacón — це каблук."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "taco"
+     ],
+     "purple": [
+      "лайливе слово",
+      "брусок"
+     ]
+    },
+    {
+     "blue": [
+      "decir tacos",
+      "soltar tacos"
+     ]
+    },
+    {
+     "blue": [
+      "el taco"
+     ],
+     "purple": [
+      "кий",
+      "тако"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tacos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "лайливих слів"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "taco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "брусок"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "taco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "кий"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tacos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "тако"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "taco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "лайливе слово"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la palabra"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "слово"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el tacón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "підбор",
+       "каблук"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el insulto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "образа"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "decir",
+      "soltar",
+      "comer",
+      "jugar"
+     ],
+     "purple": [
+      "лайливе слово",
+      "тако",
+      "кий"
+     ]
+    },
+    {
+     "blue": [
+      "tacos de jamón"
+     ],
+     "purple": [
+      "бруски"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el insulto",
+      "El taco"
+     ]
+    },
+    {
+     "blue": [
+      "el taco",
+      "el tacón"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1565",
+  "level": "B1",
+  "es": "la colonia",
+  "type": "POLY",
+  "translation": "Одеколон • Колонія • Дитячий табір",
+  "forms": [
+   "colonia",
+   "colonias"
+  ],
+  "explanation": [
+   "Головна думка: colonia в побуті — це часто одеколон, а в історії — колонія.",
+   "У множині las colonias — це дитячий табір під час канікул: ir de colonias.",
+   "Колонія буває і у тварин: una colonia de pingüinos."
+  ],
+  "examples": [
+   {
+    "es": "Esta colonia huele a limón.",
+    "lv": "Цей одеколон пахне лимоном."
+   },
+   {
+    "es": "El país fue una colonia inglesa.",
+    "lv": "Країна була англійською колонією."
+   },
+   {
+    "es": "Mis hijos están de colonias en la montaña.",
+    "lv": "Мої діти в таборі в горах."
+   },
+   {
+    "es": "Ponte un poco de colonia.",
+    "lv": "Побризкайся трохи одеколоном."
+   },
+   {
+    "es": "En la isla vive una colonia de pingüinos.",
+    "lv": "На острові живе колонія пінгвінів."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el perfume",
+    "meaning": "парфуми",
+    "example": "Este perfume es muy fuerte. – Ці парфуми дуже міцні."
+   },
+   {
+    "word": "el campamento",
+    "meaning": "табір",
+    "example": "El campamento dura dos semanas. – Табір триває два тижні."
+   },
+   {
+    "word": "el jabón",
+    "meaning": "мило",
+    "example": "El jabón está en el baño. – Мило у ванній."
+   }
+  ],
+  "tip": [
+   "Ванна кімната й запах — одеколон, історія або тварини — колонія, діти й літо — табір.",
+   "Німецьке місто Кельн іспанською — Colonia, а одеколон — це «кельнська вода»: agua de Colonia."
+  ],
+  "important": [
+   "Дорогі міцні парфуми — це el perfume. La colonia легша.",
+   "У значенні «табір» уживають множину: las colonias."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "colonia"
+     ],
+     "purple": [
+      "одеколон",
+      "колонія"
+     ]
+    },
+    {
+     "blue": [
+      "las colonias",
+      "ir de colonias"
+     ],
+     "purple": [
+      "дитячий табір"
+     ]
+    },
+    {
+     "blue": [
+      "una colonia de pingüinos"
+     ],
+     "purple": [
+      "Колонія"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "colonia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "одеколон"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "colonia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "колонією"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "colonias"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "таборі"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "colonia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "одеколоном"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "colonia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "колонія"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el perfume"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "парфуми"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el campamento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "табір"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el jabón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "мило"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "одеколон",
+      "колонія",
+      "табір"
+     ]
+    },
+    {
+     "blue": [
+      "Colonia",
+      "agua de Colonia"
+     ],
+     "purple": [
+      "одеколон"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el perfume",
+      "La colonia"
+     ]
+    },
+    {
+     "blue": [
+      "las colonias"
+     ],
+     "purple": [
+      "табір"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1566",
+  "level": "B1",
+  "es": "la columna",
+  "type": "POLY",
+  "translation": "Колона • Стовпець, колонка • Хребет",
+  "forms": [
+   "columna",
+   "columnas"
+  ],
+  "explanation": [
+   "Головна думка: columna — це колона будівлі, стовпець тексту чи таблиці та хребет у тілі.",
+   "Повна назва хребта — la columna vertebral, але лікарі часто кажуть просто la columna.",
+   "У газеті una columna може бути й регулярною колонкою одного автора."
+  ],
+  "examples": [
+   {
+    "es": "El templo tiene ocho columnas.",
+    "lv": "Храм має вісім колон."
+   },
+   {
+    "es": "Escribe los precios en la segunda columna.",
+    "lv": "Запиши ціни в другий стовпець."
+   },
+   {
+    "es": "Tiene problemas de columna.",
+    "lv": "У неї проблеми з хребтом."
+   },
+   {
+    "es": "La columna de la izquierda está vacía.",
+    "lv": "Лівий стовпець порожній."
+   },
+   {
+    "es": "Nos vemos junto a la columna de la entrada.",
+    "lv": "Зустрінемося біля колони при вході."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la espalda",
+    "meaning": "спина",
+    "example": "Me duele la espalda. – У мене болить спина."
+   },
+   {
+    "word": "la fila",
+    "meaning": "рядок; ряд",
+    "example": "Lee la primera fila de la tabla. – Прочитай перший рядок таблиці."
+   },
+   {
+    "word": "la pared",
+    "meaning": "стіна",
+    "example": "La pared es de piedra. – Стіна кам’яна."
+   }
+  ],
+  "tip": [
+   "Будівля — колона, таблиця або газета — стовпець чи колонка, лікар і спина — хребет.",
+   "Спільна ідея — щось довге й вертикальне, згори донизу."
+  ],
+  "important": [
+   "У таблиці la columna йде згори донизу, а la fila — зліва направо.",
+   "«У мене болить спина» — це me duele la espalda. La columna — це сам хребет."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "columna"
+     ],
+     "purple": [
+      "колона",
+      "стовпець",
+      "хребет"
+     ]
+    },
+    {
+     "blue": [
+      "la columna vertebral",
+      "la columna"
+     ],
+     "purple": [
+      "хребта"
+     ]
+    },
+    {
+     "blue": [
+      "una columna"
+     ],
+     "purple": [
+      "колонкою"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "columnas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "колон"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "columna"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "стовпець"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "columna"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "хребтом"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "columna"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "стовпець"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "columna"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "колони"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la espalda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "спина"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la fila"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "рядок",
+       "ряд"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pared"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "стіна"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "колона",
+      "стовпець",
+      "колонка",
+      "хребет"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "la columna",
+      "la fila"
+     ]
+    },
+    {
+     "blue": [
+      "me duele la espalda",
+      "La columna"
+     ],
+     "purple": [
+      "хребет"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1575",
+  "level": "B1",
+  "es": "el compromiso",
+  "type": "POLY",
+  "translation": "Зобов’язання • Домовлена зустріч • Компроміс",
+  "forms": [
+   "compromiso",
+   "compromisos"
+  ],
+  "explanation": [
+   "Головна думка: compromiso — це зазвичай зобов’язання, тобто те, що ти пообіцяв зробити, а також домовлена зустріч.",
+   "Sin compromiso означає «без зобов’язань»: так кажуть про пропозицію, яка ні до чого не зобов’язує.",
+   "Компроміс у суперечці двох сторін — це una solución de compromiso або llegar a un compromiso."
+  ],
+  "examples": [
+   {
+    "es": "Tengo un compromiso con mi equipo.",
+    "lv": "Я маю зобов’язання перед своєю командою."
+   },
+   {
+    "es": "No puedo ir, tengo otro compromiso.",
+    "lv": "Я не можу піти, у мене інша домовлена зустріч."
+   },
+   {
+    "es": "Al final llegaron a un compromiso.",
+    "lv": "Зрештою вони дійшли компромісу."
+   },
+   {
+    "es": "Pida un presupuesto sin compromiso.",
+    "lv": "Замовте кошторис без зобов’язань."
+   },
+   {
+    "es": "Esta tarde tiene dos compromisos.",
+    "lv": "Сьогодні після обіду в нього дві домовлені зустрічі."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la cita",
+    "meaning": "зустріч; запис на прийом",
+    "example": "Tengo cita con el dentista. – Я записаний до стоматолога."
+   },
+   {
+    "word": "el acuerdo",
+    "meaning": "угода, домовленість",
+    "example": "Firmaron el acuerdo. – Вони підписали угоду."
+   },
+   {
+    "word": "la promesa",
+    "meaning": "обіцянка",
+    "example": "Una promesa es una promesa. – Обіцянка є обіцянка."
+   }
+  ],
+  "tip": [
+   "Якщо compromiso заважає прийти, це зустріч. Якщо його виконують або беруть на себе — це зобов’язання.",
+   "El anillo de compromiso — це обручка на заручини: вона теж є обіцянкою."
+  ],
+  "important": [
+   "Слово схоже на «компроміс», але іспанською частіше йдеться про зобов’язання.",
+   "«Домовитися» в суперечці — це зазвичай llegar a un acuerdo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "compromiso"
+     ],
+     "purple": [
+      "зобов’язання",
+      "домовлена зустріч"
+     ]
+    },
+    {
+     "blue": [
+      "Sin compromiso"
+     ],
+     "purple": [
+      "зобов’язань"
+     ]
+    },
+    {
+     "blue": [
+      "una solución de compromiso",
+      "llegar a un compromiso"
+     ],
+     "purple": [
+      "Компроміс"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "compromiso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "зобов’язання"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "compromiso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "домовлена зустріч"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "compromiso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "компромісу"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "compromiso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "зобов’язань"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "compromisos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "домовлені зустрічі"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la cita"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "зустріч",
+       "запис на прийом"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el acuerdo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "угода",
+       "домовленість"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la promesa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "обіцянка"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "compromiso"
+     ],
+     "purple": [
+      "зустріч",
+      "зобов’язання"
+     ]
+    },
+    {
+     "blue": [
+      "El anillo de compromiso"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "purple": [
+      "компроміс",
+      "зобов’язання"
+     ]
+    },
+    {
+     "blue": [
+      "llegar a un acuerdo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1578",
+  "level": "B1",
+  "es": "la conferencia",
+  "type": "POLY",
+  "translation": "Лекція • Конференція",
+  "forms": [
+   "conferencia",
+   "conferencias"
+  ],
+  "explanation": [
+   "Головна думка: conferencia — це часто лекція однієї людини для публіки, але також велика конференція з багатьма учасниками.",
+   "Лекцію читають: dar una conferencia. У конференції беруть участь: participar en una conferencia.",
+   "La conferencia de prensa — це прес-конференція. В Іспанії частіше кажуть la rueda de prensa."
+  ],
+  "examples": [
+   {
+    "es": "El escritor da una conferencia esta tarde.",
+    "lv": "Письменник сьогодні після обіду читає лекцію."
+   },
+   {
+    "es": "Cien países participan en la conferencia sobre el clima.",
+    "lv": "У кліматичній конференції беруть участь сто країн."
+   },
+   {
+    "es": "La conferencia sobre Goya fue interesante.",
+    "lv": "Лекція про Гойю була цікавою."
+   },
+   {
+    "es": "La conferencia de paz será en Ginebra.",
+    "lv": "Мирна конференція відбудеться в Женеві."
+   },
+   {
+    "es": "Asistimos a dos conferencias gratuitas.",
+    "lv": "Ми відвідали дві безкоштовні лекції."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la clase",
+    "meaning": "заняття; клас",
+    "example": "Tengo clase de español. – У мене заняття з іспанської."
+   },
+   {
+    "word": "la reunión",
+    "meaning": "нарада, збори",
+    "example": "La reunión dura una hora. – Нарада триває годину."
+   },
+   {
+    "word": "el congreso",
+    "meaning": "конгрес",
+    "example": "Va a un congreso de médicos. – Вона їде на конгрес лікарів."
+   }
+  ],
+  "tip": [
+   "Якщо є dar і один промовець, це лекція, якщо країни чи організації — конференція.",
+   "Лектор — це el conferenciante."
+  ],
+  "important": [
+   "Українською «конференція» — це захід із багатьма доповідачами, а una conferencia може бути лише однією лекцією.",
+   "Звичайне заняття в університеті — це la clase, а не la conferencia."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "conferencia"
+     ],
+     "purple": [
+      "лекція",
+      "конференція"
+     ]
+    },
+    {
+     "blue": [
+      "dar una conferencia",
+      "participar en una conferencia"
+     ],
+     "purple": [
+      "Лекцію",
+      "конференції"
+     ]
+    },
+    {
+     "blue": [
+      "La conferencia de prensa",
+      "la rueda de prensa"
+     ],
+     "purple": [
+      "конференція"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "conferencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "лекцію"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conferencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "конференції"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conferencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Лекція"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conferencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "конференція"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conferencias"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "лекції"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la clase"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "заняття",
+       "клас"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la reunión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "нарада",
+       "збори"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el congreso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "конгрес"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "dar"
+     ],
+     "purple": [
+      "лекція",
+      "конференція"
+     ]
+    },
+    {
+     "blue": [
+      "el conferenciante"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "una conferencia"
+     ],
+     "purple": [
+      "конференція",
+      "лекцією"
+     ]
+    },
+    {
+     "blue": [
+      "la clase",
+      "la conferencia"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1603",
+  "level": "B1",
+  "es": "precioso",
+  "type": "POLY",
+  "translation": "Чарівний • Коштовний, цінний",
+  "forms": [
+   "precioso",
+   "preciosa",
+   "preciosos",
+   "preciosas"
+  ],
+  "explanation": [
+   "Головна думка: precioso в побуті — це чарівний, дуже гарний, а про камені, метали чи час — коштовний або цінний.",
+   "Una piedra preciosa — це коштовний камінь, un metal precioso — дорогоцінний метал.",
+   "Форми: precioso, preciosa, preciosos, preciosas."
+  ],
+  "examples": [
+   {
+    "es": "¡Qué vestido tan precioso!",
+    "lv": "Яка чарівна сукня!"
+   },
+   {
+    "es": "El oro es un metal precioso.",
+    "lv": "Золото — коштовний метал."
+   },
+   {
+    "es": "Tenéis una casa preciosa.",
+    "lv": "У вас чарівний будинок."
+   },
+   {
+    "es": "No pierdas tu precioso tiempo.",
+    "lv": "Не марнуй свого цінного часу."
+   },
+   {
+    "es": "Los gatitos son preciosos.",
+    "lv": "Кошенята чарівні."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "bonito",
+    "meaning": "гарний; милий",
+    "example": "Es un barrio bonito. – Це гарний район."
+   },
+   {
+    "word": "valioso",
+    "meaning": "цінний",
+    "example": "Es un cuadro muy valioso. – Це дуже цінна картина."
+   },
+   {
+    "word": "caro",
+    "meaning": "дорогий",
+    "example": "El hotel es caro. – Готель дорогий."
+   }
+  ],
+  "tip": [
+   "Якщо слово хвалить вигляд, це чарівний. Поруч із piedra, metal або tiempo — коштовний чи цінний.",
+   "Precioso сильніше за bonito: воно вже означає «дуже гарний»."
+  ],
+  "important": [
+   "Якщо щось багато коштує, кажи caro, а не precioso.",
+   "Пиши через c: precioso, а не «presioso»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "precioso"
+     ],
+     "purple": [
+      "чарівний",
+      "коштовний",
+      "цінний"
+     ]
+    },
+    {
+     "blue": [
+      "Una piedra preciosa",
+      "un metal precioso"
+     ],
+     "purple": [
+      "коштовний"
+     ]
+    },
+    {
+     "blue": [
+      "precioso",
+      "preciosa",
+      "preciosos",
+      "preciosas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "precioso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "чарівна"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "precioso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "коштовний"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "preciosa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "чарівний"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "precioso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "цінного"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "preciosos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "чарівні"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "bonito"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "гарний",
+       "милий"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "valioso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "цінний"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "caro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "дорогий"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "piedra",
+      "metal",
+      "tiempo"
+     ],
+     "purple": [
+      "чарівний",
+      "коштовний",
+      "цінний"
+     ]
+    },
+    {
+     "blue": [
+      "Precioso",
+      "bonito"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "caro",
+      "precioso"
+     ]
+    },
+    {
+     "blue": [
+      "c",
+      "precioso"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1613",
+  "level": "B1",
+  "es": "el calambre",
+  "type": "POLY",
+  "translation": "Судома • Удар струмом",
+  "forms": [
+   "calambre",
+   "calambres"
+  ],
+  "explanation": [
+   "Головна думка: calambre — це болісна судома м’яза, а також легкий удар струмом.",
+   "Якщо ногу звела судома, кажуть me ha dado un calambre en la pierna.",
+   "Якщо дріт або прилад б’є струмом, кажуть da calambre."
+  ],
+  "examples": [
+   {
+    "es": "Me ha dado un calambre en la pierna.",
+    "lv": "Мені звело ногу судомою."
+   },
+   {
+    "es": "No toques ese cable, da calambre.",
+    "lv": "Не чіпай того дроту, він б’є струмом."
+   },
+   {
+    "es": "El nadador tuvo un calambre.",
+    "lv": "У плавця була судома."
+   },
+   {
+    "es": "Toqué la lámpara y me dio calambre.",
+    "lv": "Я торкнувся лампи й дістав удар струмом."
+   },
+   {
+    "es": "Por la noche tengo calambres en los pies.",
+    "lv": "Уночі в мене бувають судоми у стопах."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el dolor",
+    "meaning": "біль",
+    "example": "El dolor es muy fuerte. – Біль дуже сильний."
+   },
+   {
+    "word": "la corriente",
+    "meaning": "струм; течія",
+    "example": "Hoy no hay corriente. – Сьогодні немає струму."
+   },
+   {
+    "word": "las agujetas",
+    "meaning": "крепатура",
+    "example": "Tengo agujetas de correr. – У мене крепатура від бігу."
+   }
+  ],
+  "tip": [
+   "Нога, спорт, ніч — судома, дріт, лампа, електрика — удар струмом.",
+   "В обох випадках м’яз раптово стискається: так ці значення легко пов’язати."
+  ],
+  "important": [
+   "Біль у м’язах наступного дня після спорту — це las agujetas, а не el calambre.",
+   "Слово чоловічого роду: un calambre, а не «una calambre»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "calambre"
+     ],
+     "purple": [
+      "судома",
+      "удар струмом"
+     ]
+    },
+    {
+     "blue": [
+      "me ha dado un calambre en la pierna"
+     ],
+     "purple": [
+      "судома"
+     ]
+    },
+    {
+     "blue": [
+      "da calambre"
+     ],
+     "purple": [
+      "струмом"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "calambre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "судомою"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "calambre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "струмом"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "calambre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "судома"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "calambre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "удар струмом"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "calambres"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "судоми"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el dolor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "біль"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la corriente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "струм",
+       "течія"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "las agujetas"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "крепатура"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "судома",
+      "удар струмом"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "las agujetas",
+      "el calambre"
+     ]
+    },
+    {
+     "blue": [
+      "un calambre"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1618",
+  "level": "B1",
+  "es": "la corona",
+  "type": "POLY",
+  "translation": "Корона • Вінок • Крона (валюта)",
+  "forms": [
+   "corona",
+   "coronas"
+  ],
+  "explanation": [
+   "Головна думка: corona — це королівська корона, а також вінок із квітів. Стоматолог так називає зубну коронку.",
+   "Матеріал вінка вказують після de: una corona de flores — вінок із квітів.",
+   "Про гроші la corona — це крона, наприклад, у Швеції, Норвегії чи Данії."
+  ],
+  "examples": [
+   {
+    "es": "La reina lleva una corona de oro.",
+    "lv": "Королева носить золоту корону."
+   },
+   {
+    "es": "Hicimos una corona de flores.",
+    "lv": "Ми сплели вінок із квітів."
+   },
+   {
+    "es": "El café cuesta cuarenta coronas.",
+    "lv": "Кава коштує сорок крон."
+   },
+   {
+    "es": "El dentista me ha puesto una corona.",
+    "lv": "Стоматолог поставив мені коронку."
+   },
+   {
+    "es": "En la puerta hay una corona de Navidad.",
+    "lv": "На дверях висить різдвяний вінок."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el rey",
+    "meaning": "король",
+    "example": "El rey vive en un palacio. – Король живе в палаці."
+   },
+   {
+    "word": "el ramo",
+    "meaning": "букет",
+    "example": "Le regaló un ramo de rosas. – Він подарував їй букет троянд."
+   },
+   {
+    "word": "la moneda",
+    "meaning": "монета; валюта",
+    "example": "¿Qué moneda usan en Suecia? – Яку валюту використовують у Швеції?"
+   }
+  ],
+  "tip": [
+   "Король або принцеса — корона, de flores — вінок, ціна у Скандинавії — крона.",
+   "La Corona з великої літери — це королівський дім як державна влада."
+  ],
+  "important": [
+   "Крона дерева, тобто гілки з листям, — це не la corona, а la copa del árbol.",
+   "Букет квітів у руках — це el ramo, а не la corona."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "corona"
+     ],
+     "purple": [
+      "корона",
+      "вінок",
+      "коронку"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "una corona de flores"
+     ],
+     "purple": [
+      "вінка",
+      "вінок"
+     ]
+    },
+    {
+     "blue": [
+      "la corona"
+     ],
+     "purple": [
+      "крона"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "corona"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "корону"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "corona"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "вінок"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "coronas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "крон"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "corona"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "коронку"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "corona"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "вінок"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el rey"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "король"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el ramo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "букет"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la moneda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "монета",
+       "валюта"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de flores"
+     ],
+     "purple": [
+      "корона",
+      "вінок",
+      "крона"
+     ]
+    },
+    {
+     "blue": [
+      "La Corona"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la corona",
+      "la copa del árbol"
+     ]
+    },
+    {
+     "blue": [
+      "el ramo",
+      "la corona"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1631",
+  "level": "B1",
+  "es": "la circulación",
+  "type": "POLY",
+  "translation": "Дорожній рух • Кровообіг, обіг",
+  "forms": [
+   "circulación"
+  ],
+  "explanation": [
+   "Головна думка: circulación — це рух по колу або дорогою: дорожній рух на вулицях і кровообіг у тілі.",
+   "Про гроші це обіг: billetes en circulación — банкноти в обігу.",
+   "Слово зазвичай уживають в однині: la circulación."
+  ],
+  "examples": [
+   {
+    "es": "La circulación es lenta por la lluvia.",
+    "lv": "Через дощ дорожній рух повільний."
+   },
+   {
+    "es": "Caminar es bueno para la circulación.",
+    "lv": "Ходити корисно для кровообігу."
+   },
+   {
+    "es": "Hoy han cortado la circulación en el centro.",
+    "lv": "Сьогодні в центрі перекрили рух."
+   },
+   {
+    "es": "Han puesto en circulación un billete nuevo.",
+    "lv": "В обіг запустили нову банкноту."
+   },
+   {
+    "es": "Tiene mala circulación en las piernas.",
+    "lv": "У нього поганий кровообіг у ногах."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el tráfico",
+    "meaning": "рух транспорту",
+    "example": "Hay mucho tráfico esta mañana. – Сьогодні вранці великий рух транспорту."
+   },
+   {
+    "word": "el atasco",
+    "meaning": "затор",
+    "example": "Estamos en un atasco. – Ми стоїмо в заторі."
+   },
+   {
+    "word": "la sangre",
+    "meaning": "кров",
+    "example": "Hay sangre en la camisa. – На сорочці кров."
+   }
+  ],
+  "tip": [
+   "Машини й вулиці — дорожній рух, ноги, серце, лікар — кровообіг, гроші — обіг.",
+   "Правила дорожнього руху — це el código de circulación."
+  ],
+  "important": [
+   "У розмові про затори й машини частіше кажуть el tráfico.",
+   "Повна назва кровообігу — la circulación sanguínea або la circulación de la sangre."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "circulación"
+     ],
+     "purple": [
+      "дорожній рух",
+      "кровообіг"
+     ]
+    },
+    {
+     "blue": [
+      "billetes en circulación"
+     ],
+     "purple": [
+      "обіг",
+      "обігу"
+     ]
+    },
+    {
+     "blue": [
+      "la circulación"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "circulación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "дорожній рух"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "circulación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "кровообігу"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "circulación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "рух"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "circulación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "обіг"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "circulación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "кровообіг"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el tráfico"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "рух транспорту"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el atasco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "затор"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la sangre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "кров"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "дорожній рух",
+      "кровообіг",
+      "обіг"
+     ]
+    },
+    {
+     "blue": [
+      "el código de circulación"
+     ],
+     "purple": [
+      "дорожнього руху"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el tráfico"
+     ]
+    },
+    {
+     "blue": [
+      "la circulación sanguínea",
+      "la circulación de la sangre"
+     ],
+     "purple": [
+      "кровообігу"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1641",
+  "level": "B1",
+  "es": "el cristal",
+  "type": "POLY",
+  "translation": "Скло • Кристал",
+  "forms": [
+   "cristal",
+   "cristales"
+  ],
+  "explanation": [
+   "Головна думка: cristal в Іспанії — це зазвичай скло, особливо віконне, і рідше — кристал.",
+   "Зроблений зі скла — de cristal: una mesa de cristal.",
+   "У природі та хімії los cristales — це кристали: cristales de sal — кристали солі."
+  ],
+  "examples": [
+   {
+    "es": "Se ha roto el cristal de la ventana.",
+    "lv": "Розбилося віконне скло."
+   },
+   {
+    "es": "Los cristales de sal son muy pequeños.",
+    "lv": "Кристали солі дуже маленькі."
+   },
+   {
+    "es": "Bebo agua en un vaso de cristal.",
+    "lv": "Я п’ю воду зі склянки зі скла."
+   },
+   {
+    "es": "He limpiado los cristales del coche.",
+    "lv": "Я помив скло в машині."
+   },
+   {
+    "es": "La nieve está hecha de cristales.",
+    "lv": "Сніг складається з кристалів."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el vidrio",
+    "meaning": "скло (матеріал)",
+    "example": "Esta botella es de vidrio. – Ця пляшка зі скла."
+   },
+   {
+    "word": "el espejo",
+    "meaning": "дзеркало",
+    "example": "Me miro en el espejo. – Я дивлюся в дзеркало."
+   },
+   {
+    "word": "la ventana",
+    "meaning": "вікно",
+    "example": "Abre la ventana. – Відчини вікно."
+   }
+  ],
+  "tip": [
+   "Вікно, окуляри, машина, склянка — скло, сіль, сніг, хімія — кристал.",
+   "Мити вікна — limpiar los cristales."
+  ],
+  "important": [
+   "Не думай одразу про кришталь: un vaso de cristal — це зазвичай звичайна склянка зі скла.",
+   "Пляшки зі скла викидають у контейнер de vidrio: про відходи зазвичай кажуть vidrio."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cristal"
+     ],
+     "purple": [
+      "скло",
+      "кристал"
+     ]
+    },
+    {
+     "blue": [
+      "de cristal",
+      "una mesa de cristal"
+     ],
+     "purple": [
+      "скла"
+     ]
+    },
+    {
+     "blue": [
+      "los cristales",
+      "cristales de sal"
+     ],
+     "purple": [
+      "кристали"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cristal"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "скло"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cristales"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Кристали"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cristal"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "скла"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cristales"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "скло"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cristales"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "кристалів"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el vidrio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "скло"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el espejo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "дзеркало"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la ventana"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "вікно"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "скло",
+      "кристал"
+     ]
+    },
+    {
+     "blue": [
+      "limpiar los cristales"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "un vaso de cristal"
+     ],
+     "purple": [
+      "скла"
+     ]
+    },
+    {
+     "blue": [
+      "de vidrio",
+      "vidrio"
+     ],
+     "purple": [
+      "скла"
+     ]
+    }
+   ]
+  }
+ }
+]
