@@ -1,0 +1,567 @@
+{
+ "id": "lesson1",
+ "title": "Lezione 1",
+ "subtitle": "Verbi al presente, vocaboli, grammatica e traduzione",
+ "intro": "Prima lezione: verbi al presente, vocaboli, pronuncia, grammatica e traduzione.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Verbi al presente",
+   "intro": "I verbi e le loro forme al presente.",
+   "groups": [
+    {
+     "title": "*come* — venire",
+     "items": [
+      {
+       "id": "k1.1",
+       "en": "I come",
+       "lv": "io vengo"
+      },
+      {
+       "id": "k1.2",
+       "en": "you come",
+       "lv": "tu vieni"
+      },
+      {
+       "id": "k1.3",
+       "en": "he / she comes",
+       "lv": "lui / lei viene"
+      },
+      {
+       "id": "k1.4",
+       "en": "we come",
+       "lv": "noi veniamo"
+      },
+      {
+       "id": "k1.5",
+       "en": "you come",
+       "lv": "voi venite"
+      },
+      {
+       "id": "k1.6",
+       "en": "they come",
+       "lv": "loro vengono"
+      }
+     ]
+    },
+    {
+     "title": "*go* — andare",
+     "items": [
+      {
+       "id": "k2.1",
+       "en": "I go",
+       "lv": "io vado"
+      },
+      {
+       "id": "k2.2",
+       "en": "you go",
+       "lv": "tu vai"
+      },
+      {
+       "id": "k2.3",
+       "en": "he / she goes",
+       "lv": "lui / lei va"
+      },
+      {
+       "id": "k2.4",
+       "en": "we go",
+       "lv": "noi andiamo"
+      },
+      {
+       "id": "k2.5",
+       "en": "you go",
+       "lv": "voi andate"
+      },
+      {
+       "id": "k2.6",
+       "en": "they go",
+       "lv": "loro vanno"
+      }
+     ]
+    },
+    {
+     "title": "*stand* — stare in piedi",
+     "items": [
+      {
+       "id": "k3.1",
+       "en": "I stand",
+       "lv": "io sto in piedi"
+      },
+      {
+       "id": "k3.2",
+       "en": "you stand",
+       "lv": "tu stai in piedi"
+      },
+      {
+       "id": "k3.3",
+       "en": "he / she stands",
+       "lv": "lui / lei sta in piedi"
+      },
+      {
+       "id": "k3.4",
+       "en": "we stand",
+       "lv": "noi stiamo in piedi"
+      },
+      {
+       "id": "k3.5",
+       "en": "you stand",
+       "lv": "voi state in piedi"
+      },
+      {
+       "id": "k3.6",
+       "en": "they stand",
+       "lv": "loro stanno in piedi"
+      }
+     ]
+    },
+    {
+     "title": "*sing* — cantare",
+     "items": [
+      {
+       "id": "k4.1",
+       "en": "I sing",
+       "lv": "io canto"
+      },
+      {
+       "id": "k4.2",
+       "en": "you sing",
+       "lv": "tu canti"
+      },
+      {
+       "id": "k4.3",
+       "en": "he / she sings",
+       "lv": "lui / lei canta"
+      },
+      {
+       "id": "k4.4",
+       "en": "we sing",
+       "lv": "noi cantiamo"
+      },
+      {
+       "id": "k4.5",
+       "en": "you sing",
+       "lv": "voi cantate"
+      },
+      {
+       "id": "k4.6",
+       "en": "they sing",
+       "lv": "loro cantano"
+      }
+     ]
+    },
+    {
+     "title": "Esempi",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Per dire che cosa succede proprio adesso, in inglese si usa *am*, *is* o *are* e il verbo con -ing. La spiegazione è nella sezione «Grammatica»."
+      },
+      {
+       "id": "p.1",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Stai in piedi? Sì, sto in piedi."
+      },
+      {
+       "id": "p.2",
+       "en": "Is Albert standing? Yes, he is standing.",
+       "lv": "Albert sta in piedi? Sì, sta in piedi."
+      },
+      {
+       "id": "p.3",
+       "en": "Is Martha standing? Yes, she is standing.",
+       "lv": "Martha sta in piedi? Sì, sta in piedi."
+      },
+      {
+       "id": "p.4",
+       "en": "Who is coming and singing? Albert and Martha are coming and singing.",
+       "lv": "Chi sta venendo e cantando? Albert e Martha stanno venendo e cantando."
+      },
+      {
+       "id": "p.5",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Andate? Sì, andiamo."
+      },
+      {
+       "id": "p.6",
+       "en": "Who is standing and singing? Albert and Martha are standing and singing.",
+       "lv": "Chi sta in piedi e canta? Albert e Martha stanno in piedi e cantano."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Vocaboli",
+   "intro": "La pronuncia approssimativa delle parole è data tra parentesi con lettere italiane. Se una parola ha più sillabe, la sillaba accentata è scritta in maiuscolo. I due punti dopo una vocale indicano che la vocale è lunga (a:, e:, i:, o:, u:). La h è un leggero soffio d’aria: si sente, non è muta. Però gh è la g dura di «ghiro». Si legge sh come sc in «scena», tsh come c in «cena», dzh come g in «gelato», zh come la g francese di «garage», z come la s sonora di «rosa» e mai come in «pizza». La s è sempre sorda, come in «sole». I segni th, dh e ng sono spiegati nelle lezioni. Tutto questo vale anche per le lezioni successive.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "we",
+       "lv": "noi",
+       "ipa": "ui:"
+      },
+      {
+       "id": "v.2",
+       "lv": "La lettera w si pronuncia come una u molto breve con le labbra arrotondate, come la u di «uomo», e non come una v. Tra parentesi la scriviamo u."
+      },
+      {
+       "id": "v.3",
+       "en": "come",
+       "lv": "venire",
+       "ipa": "kam"
+      },
+      {
+       "id": "v.4",
+       "en": "go",
+       "lv": "andare",
+       "ipa": "gou"
+      },
+      {
+       "id": "v.5",
+       "en": "stand",
+       "lv": "stare in piedi",
+       "ipa": "ständ"
+      },
+      {
+       "id": "v.6",
+       "en": "sing",
+       "lv": "cantare",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.7",
+       "en": "you come",
+       "lv": "tu vieni",
+       "ipa": "iu: kam"
+      },
+      {
+       "id": "v.8",
+       "en": "he comes",
+       "lv": "lui viene",
+       "ipa": "hi: kamz"
+      },
+      {
+       "id": "v.9",
+       "en": "she comes",
+       "lv": "lei viene",
+       "ipa": "shi: kamz"
+      },
+      {
+       "id": "v.10",
+       "en": "who?",
+       "lv": "chi?",
+       "ipa": "hu:"
+      },
+      {
+       "id": "v.11",
+       "en": "yes",
+       "lv": "sì",
+       "ipa": "ies"
+      },
+      {
+       "id": "v.12",
+       "en": "and",
+       "lv": "e",
+       "ipa": "änd"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronuncia",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Nelle lezioni è indicata la pronuncia corretta delle parole, scritta con lettere italiane."
+      },
+      {
+       "id": "i.2",
+       "lv": "In inglese una parola spesso si scrive in modo diverso da come si pronuncia; perciò impara la pronuncia insieme alla parola: *come* (kam), *who* (hu:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Il segno ä tra parentesi è una e molto aperta, ancora più aperta di quella di «bello», quasi una a: *stand* (ständ), *and* (änd)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Le lettere ng alla fine di una parola si pronunciano come un unico suono nasale, come la n di «fango», ma la g non si sente: *sing* (sing), *singing* (SINGing)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "Infinito",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "È la forma base del verbo. In inglese non ha una desinenza particolare. Dopo altri verbi e negli elenchi di parole è spesso preceduta da *to*."
+      },
+      {
+       "id": "g1.2",
+       "en": "to come, to go, to stand, to sing",
+       "lv": "venire, andare, stare in piedi, cantare"
+      }
+     ]
+    },
+    {
+     "title": "Desinenze del presente",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Nel presente semplice quasi tutte le persone hanno la forma base. La desinenza -s si aggiunge solo se chi compie l’azione è *he*, *she*, *it* oppure una sola persona o cosa: *he sings*, *Martha sings*."
+      },
+      {
+       "id": "g2.2",
+       "en": "sing",
+       "lv": "io canto, tu canti, noi cantiamo, voi cantate, loro cantano"
+      },
+      {
+       "id": "g2.3",
+       "en": "sing + s = sings",
+       "lv": "lui / lei canta"
+      },
+      {
+       "id": "g2.4",
+       "en": "go + es = goes",
+       "lv": "lui / lei va"
+      },
+      {
+       "id": "g2.5",
+       "lv": "Questo presente (*I sing*) si usa per ciò che succede spesso, di solito o sempre: *Martha sings.* — Martha canta (lo fa abitualmente)."
+      }
+     ]
+    },
+    {
+     "title": "Che cosa succede proprio adesso?",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Per ciò che succede in questo momento si usa: *am*, *is* o *are* + il verbo con -ing. Corrisponde all’italiano «sto cantando». In italiano si può dire anche solo «canto», in inglese invece la forma con -ing è necessaria."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am singing",
+       "lv": "io sto cantando (adesso)"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are singing",
+       "lv": "tu stai cantando (adesso)"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is singing",
+       "lv": "lui / lei sta cantando (adesso)"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are singing",
+       "lv": "noi stiamo cantando (adesso)"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are singing",
+       "lv": "voi state cantando (adesso)"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are singing",
+       "lv": "loro stanno cantando (adesso)"
+      },
+      {
+       "id": "g3.8",
+       "lv": "La e finale di *come* cade davanti a -ing: *come* → *coming*."
+      },
+      {
+       "id": "g3.9",
+       "lv": "Nella conversazione si usano le forme brevi: *I'm*, *you're*, *he's*, *she's*, *we're*, *they're*."
+      }
+     ]
+    },
+    {
+     "title": "Frasi interrogative",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Se nella frase c’è *am*, *is* o *are*, nella domanda questa parola si mette prima della persona."
+      },
+      {
+       "id": "g4.2",
+       "en": "You are coming. Are you coming?",
+       "lv": "Tu vieni. Vieni?"
+      },
+      {
+       "id": "g4.3",
+       "en": "He is singing. Is he singing?",
+       "lv": "Lui sta cantando. Lui sta cantando?"
+      },
+      {
+       "id": "g4.4",
+       "lv": "Nel presente semplice la domanda comincia con *do*, ma con *he* o *she* comincia con *does*. In questo caso il verbo è senza -s."
+      },
+      {
+       "id": "g4.5",
+       "en": "You sing. Do you sing?",
+       "lv": "Tu canti. Tu canti?"
+      },
+      {
+       "id": "g4.6",
+       "en": "He sings. Does he sing?",
+       "lv": "Lui sta cantando. Lui sta cantando?"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Se si domanda con *who* — chi?, l’ordine delle parole non cambia: *Who is singing?* — Chi sta cantando?"
+      }
+     ]
+    },
+    {
+     "title": "Il pronome personale non si può omettere",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "In italiano si può dire semplicemente «Vengo». In inglese bisogna sempre indicare anche la persona, perché la desinenza non la mostra: *I am coming.*"
+      },
+      {
+       "id": "g5.2",
+       "en": "Are you coming? Yes, I am coming.",
+       "lv": "Vieni? Sì, vengo."
+      }
+     ]
+    },
+    {
+     "title": "Differenza tra le persone",
+     "items": [
+      {
+       "id": "g6.1",
+       "en": "he comes",
+       "lv": "lui viene"
+      },
+      {
+       "id": "g6.2",
+       "en": "she comes",
+       "lv": "lei viene"
+      },
+      {
+       "id": "g6.3",
+       "en": "they come",
+       "lv": "loro vengono (uomini o donne)"
+      },
+      {
+       "id": "g6.4",
+       "lv": "*you* significa sia «tu» sia «voi», e anche il «Lei» di cortesia. Il significato si capisce dalla situazione."
+      },
+      {
+       "id": "g6.5",
+       "lv": "*I* — io — si scrive sempre con la lettera maiuscola, anche in mezzo alla frase."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduci",
+   "intro": "Di’ in inglese che cosa succede proprio adesso. La risposta appare poi sulla scheda.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Vieni?",
+       "en": "Are you coming?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Sì, vengo.",
+       "en": "Yes, I am coming.",
+       "also": [
+        "Yes, I'm coming."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Chi sta cantando?",
+       "en": "Who is singing?",
+       "also": [
+        "Who's singing?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Martha sta cantando.",
+       "en": "Martha is singing."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Loro vanno?",
+       "en": "Are they going?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Sì, loro vanno.",
+       "en": "Yes, they are going.",
+       "also": [
+        "Yes, they're going."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Lui sta in piedi?",
+       "en": "Is he standing?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Sì, lui sta in piedi.",
+       "en": "Yes, he is standing.",
+       "also": [
+        "Yes, he's standing."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Noi andiamo.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Voi andate?",
+       "en": "Are you going?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Albert e Martha stanno venendo e andando.",
+       "en": "Albert and Martha are coming and going."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

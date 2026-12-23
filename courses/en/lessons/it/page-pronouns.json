@@ -1,0 +1,393 @@
+{
+ "id": "pagePronouns",
+ "title": "I pronomi",
+ "subtitle": "I, you, he …; me, you, him …; my, your, his …",
+ "intro": "Le forme dei pronomi: chi? (soggetto), chi? che cosa? e a chi? (complemento), la forma dopo una preposizione e il possesso.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Chi? — il soggetto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "en": "I",
+       "lv": "io",
+       "ipa": "ai"
+      },
+      {
+       "id": "n.2",
+       "en": "you",
+       "lv": "tu",
+       "ipa": "iu:"
+      },
+      {
+       "id": "n.3",
+       "en": "he",
+       "lv": "lui",
+       "ipa": "hi:"
+      },
+      {
+       "id": "n.4",
+       "en": "she",
+       "lv": "lei",
+       "ipa": "shi:"
+      },
+      {
+       "id": "n.5",
+       "en": "it",
+       "lv": "esso, essa (una cosa, un animale)",
+       "ipa": "it"
+      },
+      {
+       "id": "n.6",
+       "en": "we",
+       "lv": "noi",
+       "ipa": "ui:"
+      },
+      {
+       "id": "n.7",
+       "en": "you",
+       "lv": "voi; Lei (forma di cortesia)",
+       "ipa": "iu:"
+      },
+      {
+       "id": "n.8",
+       "en": "they",
+       "lv": "loro; essi, esse",
+       "ipa": "dhei"
+      },
+      {
+       "id": "n.9",
+       "lv": "*you* significa sia «tu» sia «voi», e anche il «Lei» di cortesia. Il significato si capisce dalla situazione."
+      },
+      {
+       "id": "n.10",
+       "lv": "*they* si usa per uomini, donne e cose. Come per «loro» in italiano, non c’è differenza tra maschile e femminile."
+      },
+      {
+       "id": "n.11",
+       "lv": "Per le cose si dice *it*, non *he* o *she*: *The table is low. It is brown.* — Il tavolo è basso. È marrone."
+      },
+      {
+       "id": "n.12",
+       "lv": "*I* si scrive sempre con la lettera maiuscola, ma *you* in mezzo alla frase si scrive con la minuscola, anche nella forma di cortesia."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Chi? Che cosa? — il complemento oggetto",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "en": "me",
+       "lv": "mi, me",
+       "ipa": "mi:"
+      },
+      {
+       "id": "a.2",
+       "en": "you",
+       "lv": "ti, te",
+       "ipa": "iu:"
+      },
+      {
+       "id": "a.3",
+       "en": "him",
+       "lv": "lo, lui (un uomo)",
+       "ipa": "him"
+      },
+      {
+       "id": "a.4",
+       "en": "her",
+       "lv": "la, lei (una donna)",
+       "ipa": "he:"
+      },
+      {
+       "id": "a.5",
+       "en": "it",
+       "lv": "lo, la (una cosa, un animale)",
+       "ipa": "it"
+      },
+      {
+       "id": "a.6",
+       "en": "us",
+       "lv": "ci, noi",
+       "ipa": "as"
+      },
+      {
+       "id": "a.7",
+       "en": "you",
+       "lv": "voi; Lei (forma di cortesia)",
+       "ipa": "iu:"
+      },
+      {
+       "id": "a.8",
+       "en": "them",
+       "lv": "li, le, loro",
+       "ipa": "dhem"
+      },
+      {
+       "id": "a.9",
+       "lv": "*you* e *it* non cambiano: sono uguali come soggetto e come complemento oggetto."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "A chi? — il complemento di termine",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "In inglese le forme per «chi? che cosa?» e per «a chi?» sono uguali. *me* significa sia «me, mi» sia «a me, mi»."
+      },
+      {
+       "id": "d.1",
+       "en": "me",
+       "lv": "mi, a me"
+      },
+      {
+       "id": "d.2",
+       "en": "you",
+       "lv": "ti, a te"
+      },
+      {
+       "id": "d.3",
+       "en": "him",
+       "lv": "gli, a lui"
+      },
+      {
+       "id": "d.4",
+       "en": "her",
+       "lv": "le, a lei"
+      },
+      {
+       "id": "d.5",
+       "en": "it",
+       "lv": "gli, le (a una cosa, a un animale)"
+      },
+      {
+       "id": "d.6",
+       "en": "us",
+       "lv": "ci, a noi"
+      },
+      {
+       "id": "d.7",
+       "en": "you",
+       "lv": "vi, a voi; Le, a Lei (forma di cortesia)"
+      },
+      {
+       "id": "d.8",
+       "en": "them",
+       "lv": "gli, a loro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Dopo una preposizione",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Dopo una preposizione (*for*, *with*, *to*, *from* …) si usano le stesse forme: *me*, *him*, *her*, *us*, *them*."
+      },
+      {
+       "id": "p.1",
+       "en": "for me",
+       "lv": "mi, a me"
+      },
+      {
+       "id": "p.2",
+       "en": "for you",
+       "lv": "per te, per voi, per Lei"
+      },
+      {
+       "id": "p.3",
+       "en": "for him, for her",
+       "lv": "gli, a lui; le, a lei"
+      },
+      {
+       "id": "p.4",
+       "en": "for us",
+       "lv": "ci, a noi"
+      },
+      {
+       "id": "p.5",
+       "en": "for them",
+       "lv": "gli, a loro"
+      },
+      {
+       "id": "p.6",
+       "en": "with me, with you",
+       "lv": "con me, con te (lezione 17)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mans",
+   "title": "Di chi? — il possesso",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "m.0",
+       "lv": "Queste parole stanno davanti al nome e non cambiano: *my book* — il mio libro, *my books* — i miei libri. A differenza dell’italiano, l’articolo non si usa."
+      },
+      {
+       "id": "m.1",
+       "en": "my",
+       "lv": "mio, mia",
+       "ipa": "mai"
+      },
+      {
+       "id": "m.2",
+       "en": "your",
+       "lv": "tuo, tua; vostro, vostra; Suo, Sua",
+       "ipa": "io:"
+      },
+      {
+       "id": "m.3",
+       "en": "his",
+       "lv": "suo, sua (di lui)",
+       "ipa": "hiz"
+      },
+      {
+       "id": "m.4",
+       "en": "her",
+       "lv": "suo, sua (di lei)",
+       "ipa": "he:"
+      },
+      {
+       "id": "m.5",
+       "en": "its",
+       "lv": "suo, sua (di una cosa, di un animale)",
+       "ipa": "its"
+      },
+      {
+       "id": "m.6",
+       "en": "our",
+       "lv": "nostro, nostra",
+       "ipa": "aua"
+      },
+      {
+       "id": "m.7",
+       "en": "their",
+       "lv": "loro (di loro)",
+       "ipa": "dhea"
+      },
+      {
+       "id": "m.8",
+       "lv": "*her* ha tre significati: la, le e suo (di lei). *I see her.* — La vedo. *I am helping her.* — Le sto dando una mano. *her book* — il suo libro"
+      },
+      {
+       "id": "m.9",
+       "lv": "Non confondere: *its* — suo, sua (di una cosa); *it's* = *it is* — è."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Come scegliere la forma?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "I, he, she, we, they",
+       "lv": "chi compie l’azione? — soggetto, prima del verbo"
+      },
+      {
+       "id": "k.2",
+       "en": "me, him, her, us, them",
+       "lv": "chi? che cosa? a chi? — complemento, dopo il verbo o la preposizione"
+      },
+      {
+       "id": "k.3",
+       "en": "my, his, her, our, their",
+       "lv": "di chi? — possesso, davanti al nome"
+      },
+      {
+       "id": "k.4",
+       "lv": "In inglese il soggetto non si può omettere (tranne che nell’imperativo: *Come!*): *I am singing.* — Sto cantando."
+      },
+      {
+       "id": "k.5",
+       "lv": "Il complemento sta dopo il verbo, non prima come spesso in italiano: *I see you.* — Ti vedo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Esempi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "en": "I see you.",
+       "lv": "Ti vedo."
+      },
+      {
+       "id": "e.2",
+       "en": "I see him.",
+       "lv": "Lo vedo (un uomo)."
+      },
+      {
+       "id": "e.3",
+       "en": "I see her.",
+       "lv": "La vedo (una donna)."
+      },
+      {
+       "id": "e.4",
+       "en": "I am helping you.",
+       "lv": "Ti sto aiutando."
+      },
+      {
+       "id": "e.5",
+       "en": "I am giving him a book.",
+       "lv": "Gli sto dando un libro."
+      },
+      {
+       "id": "e.6",
+       "en": "We thank you.",
+       "lv": "Vi ringraziamo."
+      },
+      {
+       "id": "e.7",
+       "en": "I like soup.",
+       "lv": "Mi piace la minestra."
+      },
+      {
+       "id": "e.9",
+       "en": "We like you.",
+       "lv": "Voi ci piacete."
+      },
+      {
+       "id": "e.8",
+       "lv": "Attenzione a *like*: in italiano si dice «mi piace», ma in inglese il soggetto è *I*, non *me*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,861 @@
+{
+ "id": "lesson18",
+ "title": "Lezione 18",
+ "subtitle": "verso dove? / dove?, to / into / onto, in / on / at",
+ "intro": "Diciottesima lezione: where? (verso dove? e dove?), le preposizioni to, into, onto e in, on, at.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Testo / Lettura",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Where are you going?",
+       "lv": "Dove vai?"
+      },
+      {
+       "id": "d.2",
+       "en": "I am going to the table.",
+       "lv": "Vado al tavolo."
+      },
+      {
+       "id": "d.3",
+       "en": "Where are you standing?",
+       "lv": "Dove stai in piedi?"
+      },
+      {
+       "id": "d.4",
+       "en": "I am standing at the table.",
+       "lv": "Sto in piedi vicino al tavolo."
+      },
+      {
+       "id": "d.5",
+       "en": "What are you carrying?",
+       "lv": "Che cosa porti?"
+      },
+      {
+       "id": "d.6",
+       "en": "I am carrying a basket of apples.",
+       "lv": "Porto un cesto di mele."
+      },
+      {
+       "id": "d.7",
+       "en": "Where are you putting the basket?",
+       "lv": "Dove metti il cesto?"
+      },
+      {
+       "id": "d.8",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Metto il cesto sulla panca."
+      },
+      {
+       "id": "d.9",
+       "en": "Where is the basket?",
+       "lv": "Dove sta il cesto?"
+      },
+      {
+       "id": "d.10",
+       "en": "The basket is on the bench.",
+       "lv": "Il cesto sta sulla panca."
+      },
+      {
+       "id": "d.11",
+       "en": "There is a small basket on the floor.",
+       "lv": "Sul pavimento c’è un cestino."
+      },
+      {
+       "id": "d.12",
+       "en": "Where are you putting the ten apples?",
+       "lv": "Dove metti le dieci mele?"
+      },
+      {
+       "id": "d.13",
+       "en": "I am putting the ten apples into the small basket.",
+       "lv": "Metto le dieci mele nel cestino."
+      },
+      {
+       "id": "d.14",
+       "en": "Where are the apples?",
+       "lv": "Dove sono le mele?"
+      },
+      {
+       "id": "d.15",
+       "en": "The apples are in the small basket.",
+       "lv": "Le mele sono nel cestino."
+      },
+      {
+       "id": "d.16",
+       "en": "There is a bucket of water on the floor.",
+       "lv": "Sul pavimento c’è un secchio d’acqua."
+      },
+      {
+       "id": "d.17",
+       "en": "Pour the water into the jug!",
+       "lv": "Versa l’acqua nella brocca!"
+      },
+      {
+       "id": "d.18",
+       "en": "Where are you pouring the water?",
+       "lv": "Dove versi l’acqua?"
+      },
+      {
+       "id": "d.19",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Verso l’acqua nella brocca."
+      },
+      {
+       "id": "d.20",
+       "en": "Where is the water now?",
+       "lv": "Dov’è ora l’acqua?"
+      },
+      {
+       "id": "d.21",
+       "en": "The water is in the jug now.",
+       "lv": "Ora l’acqua è nella brocca."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Vocaboli",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "where … (to)?",
+       "lv": "verso dove?",
+       "ipa": "uea … (tu)"
+      },
+      {
+       "id": "v.2",
+       "en": "where?",
+       "lv": "dove?",
+       "ipa": "uea"
+      },
+      {
+       "id": "v.3",
+       "en": "carry",
+       "lv": "portare",
+       "ipa": "KÄri"
+      },
+      {
+       "id": "v.4",
+       "en": "I carry",
+       "lv": "io porto",
+       "ipa": "ai KÄri"
+      },
+      {
+       "id": "v.5",
+       "en": "you carry",
+       "lv": "tu porti",
+       "ipa": "iu: KÄri"
+      },
+      {
+       "id": "v.6",
+       "en": "he / she carries",
+       "lv": "lui / lei porta",
+       "ipa": "hi: / shi: KÄriz"
+      },
+      {
+       "id": "v.7",
+       "en": "the basket",
+       "lv": "il cesto",
+       "ipa": "dhe BA:skit"
+      },
+      {
+       "id": "v.8",
+       "en": "the baskets",
+       "lv": "i cesti",
+       "ipa": "dhe BA:skits"
+      },
+      {
+       "id": "v.9",
+       "en": "the small basket",
+       "lv": "il cestino",
+       "ipa": "dhe smo:l BA:skit"
+      },
+      {
+       "id": "v.10",
+       "en": "put",
+       "lv": "mettere, posare",
+       "ipa": "put"
+      },
+      {
+       "id": "v.11",
+       "en": "I put",
+       "lv": "io metto",
+       "ipa": "ai put"
+      },
+      {
+       "id": "v.12",
+       "en": "put in, put into",
+       "lv": "mettere dentro, infilare",
+       "ipa": "put in, put INtu"
+      },
+      {
+       "id": "v.13",
+       "en": "the water",
+       "lv": "l’acqua",
+       "ipa": "dhe UO:ta"
+      },
+      {
+       "id": "v.14",
+       "en": "pour",
+       "lv": "versare",
+       "ipa": "po:"
+      },
+      {
+       "id": "v.15",
+       "en": "the jug",
+       "lv": "la brocca",
+       "ipa": "dhe dzhag"
+      },
+      {
+       "id": "v.16",
+       "en": "the jugs",
+       "lv": "le brocche",
+       "ipa": "dhe dzhagz"
+      },
+      {
+       "id": "v.17",
+       "en": "now",
+       "lv": "ora",
+       "ipa": "nau"
+      },
+      {
+       "id": "v.18",
+       "en": "at, by",
+       "lv": "vicino a, accanto a",
+       "ipa": "ät, bai"
+      },
+      {
+       "id": "v.19",
+       "en": "in",
+       "lv": "in, dentro (dove?)",
+       "ipa": "in"
+      },
+      {
+       "id": "v.27",
+       "en": "into",
+       "lv": "in, dentro (verso dove?)",
+       "ipa": "INtu"
+      },
+      {
+       "id": "v.20",
+       "en": "on, onto",
+       "lv": "su, sopra (sulla superficie)",
+       "ipa": "on, ONtu"
+      },
+      {
+       "id": "v.21",
+       "en": "to",
+       "lv": "a, verso (direzione)",
+       "ipa": "tu"
+      },
+      {
+       "id": "v.22",
+       "en": "the table",
+       "lv": "il tavolo",
+       "ipa": "dhe TEIbl"
+      },
+      {
+       "id": "v.23",
+       "en": "the bench",
+       "lv": "la panca",
+       "ipa": "dhe bentsh"
+      },
+      {
+       "id": "v.24",
+       "en": "the floor",
+       "lv": "il pavimento",
+       "ipa": "dhe flo:"
+      },
+      {
+       "id": "v.25",
+       "en": "the bucket",
+       "lv": "il secchio",
+       "ipa": "dhe BAkit"
+      },
+      {
+       "id": "v.26",
+       "en": "the school bag",
+       "lv": "lo zaino",
+       "ipa": "dhe sku:l bäg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "Verso dove? e dove? — *where?*",
+     "id": "g-where",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*where?* corrisponde all’italiano «dove?» e indica sia la direzione sia il luogo. La differenza si vede dal verbo e dalla preposizione: per la direzione *to*, *into*, *onto*, per il luogo *in*, *on*, *at*."
+      },
+      {
+       "id": "g1.2",
+       "lv": "La direzione in inglese si domanda come il luogo, proprio come in italiano: *Where are you going?* — Dove vai? Nella conversazione a volte si sente *to* alla fine, ma è meglio non dirlo."
+      }
+     ]
+    },
+    {
+     "title": "Verso dove? — *to*",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Se l’azione indica una direzione (andare, venire, correre verso un luogo), si usa *to*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I am going to the table.",
+       "lv": "Vado al tavolo."
+      },
+      {
+       "id": "g2.2",
+       "en": "The children are going to the forest.",
+       "lv": "I bambini vanno nel bosco."
+      },
+      {
+       "id": "g2.3",
+       "en": "The farmer is going to the kitchen.",
+       "lv": "L’agricoltrice va in cucina."
+      }
+     ]
+    },
+    {
+     "title": "Dove? — *in*, *on*, *at*",
+     "id": "g-in",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Se si indica il luogo in cui si trova qualcosa, si usa *in* (dentro), *on* (su, sulla superficie) o *at* (vicino a, presso)."
+      },
+      {
+       "id": "g3.1",
+       "en": "The basket is on the bench.",
+       "lv": "Il cesto sta sulla panca."
+      },
+      {
+       "id": "g3.2",
+       "en": "The apples are in the small basket.",
+       "lv": "Le mele sono nel cestino."
+      },
+      {
+       "id": "g3.3",
+       "en": "I am standing at the table.",
+       "lv": "Sto in piedi vicino al tavolo."
+      }
+     ]
+    },
+    {
+     "title": "Posare, mettere dentro, versare",
+     "id": "g-put",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Se una cosa finisce dentro, si dice *into*; se finisce sopra, *onto*. Dopo *put* spesso bastano *in* e *on*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Metto il cesto sulla panca."
+      },
+      {
+       "id": "g4.3",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Verso l’acqua nella brocca."
+      },
+      {
+       "id": "g4.4",
+       "en": "I am putting the exercise books into the school bag.",
+       "lv": "Metto i quaderni nello zaino."
+      },
+      {
+       "id": "g4.5",
+       "en": "The dog is jumping onto the bench.",
+       "lv": "Il cane salta sulla panca."
+      }
+     ]
+    },
+    {
+     "title": "*at*, *by* e *on top of*",
+     "id": "g-by",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "at the table",
+       "lv": "vicino al tavolo"
+      },
+      {
+       "id": "g5.2",
+       "en": "by the tree",
+       "lv": "vicino all’albero"
+      },
+      {
+       "id": "g5.3",
+       "en": "on top of the wardrobe",
+       "lv": "sull’armadio"
+      },
+      {
+       "id": "g5.4",
+       "lv": "*by* significa «vicino a, accanto a». *on top of* si usa se bisogna dire chiaramente che una cosa è proprio in cima."
+      }
+     ]
+    },
+    {
+     "title": "I verbi con verso dove?",
+     "id": "g-virz",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Questi verbi spesso indicano una direzione: dopo ci sono *to*, *into* o *onto*."
+      },
+      {
+       "id": "g6.1",
+       "en": "go",
+       "lv": "andare"
+      },
+      {
+       "id": "g6.2",
+       "en": "come",
+       "lv": "venire"
+      },
+      {
+       "id": "g6.3",
+       "en": "run",
+       "lv": "correre"
+      },
+      {
+       "id": "g6.4",
+       "en": "fly",
+       "lv": "volare"
+      },
+      {
+       "id": "g6.5",
+       "en": "jump",
+       "lv": "saltare"
+      },
+      {
+       "id": "g6.6",
+       "en": "climb",
+       "lv": "salire"
+      }
+     ]
+    },
+    {
+     "title": "I verbi con dove?",
+     "id": "g-vieta",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Questi verbi spesso indicano un luogo: dopo ci sono *in*, *on* o *at*."
+      },
+      {
+       "id": "g7.1",
+       "en": "be",
+       "lv": "essere, trovarsi"
+      },
+      {
+       "id": "g7.2",
+       "en": "work",
+       "lv": "lavorare"
+      },
+      {
+       "id": "g7.3",
+       "en": "live",
+       "lv": "vivere"
+      },
+      {
+       "id": "g7.4",
+       "en": "sit",
+       "lv": "stare seduto"
+      },
+      {
+       "id": "g7.5",
+       "en": "play",
+       "lv": "giocare"
+      },
+      {
+       "id": "g7.6",
+       "en": "stand",
+       "lv": "stare in piedi"
+      }
+     ]
+    },
+    {
+     "title": "Senza *to*",
+     "id": "g-home",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Davanti a *home* (a casa), *here* (qui) e *there* (là) per la direzione *to* non si usa: *I am going home.* — Vado a casa. *Come here!* — Vieni qui!"
+      }
+     ]
+    },
+    {
+     "title": "I nomi di sostanze",
+     "id": "g-viela",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "In inglese i nomi di sostanze di solito si usano senza articolo."
+      },
+      {
+       "id": "g9.2",
+       "en": "I drink milk.",
+       "lv": "Bevo latte."
+      },
+      {
+       "id": "g9.3",
+       "en": "There is water in the bucket.",
+       "lv": "Nel secchio c’è acqua."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Se si parla di una quantità determinata di una sostanza, si usa *the*."
+      },
+      {
+       "id": "g9.5",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Verso l’acqua nella brocca."
+      },
+      {
+       "id": "g9.6",
+       "lv": "Un recipiente con il suo contenuto si indica con *of*, come in italiano con «di»: *a basket of apples* — un cesto di mele, *a bucket of water* — un secchio d’acqua."
+      }
+     ]
+    },
+    {
+     "title": "*in* + luogo in italiano",
+     "id": "g-lok",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "*in* + luogo in italiano si traduce spesso con «in» unito all’articolo: nel, nello, nella."
+      },
+      {
+       "id": "g10.2",
+       "en": "in the bucket",
+       "lv": "nel secchio"
+      },
+      {
+       "id": "g10.3",
+       "en": "in the room",
+       "lv": "nella stanza"
+      }
+     ]
+    },
+    {
+     "title": "*put* e *carry*",
+     "id": "g-putf",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "*put* davanti a -ing raddoppia la lettera t: *putting*. In *carry* dopo *he* e *she* la y diventa ie: *he carries*."
+      },
+      {
+       "id": "g11.1",
+       "en": "I put",
+       "lv": "io metto"
+      },
+      {
+       "id": "g11.2",
+       "en": "you put",
+       "lv": "tu metti"
+      },
+      {
+       "id": "g11.3",
+       "en": "he / she puts",
+       "lv": "lui / lei mette"
+      },
+      {
+       "id": "g11.4",
+       "en": "we put",
+       "lv": "noi mettiamo"
+      },
+      {
+       "id": "g11.5",
+       "en": "you put",
+       "lv": "voi mettete"
+      },
+      {
+       "id": "g11.6",
+       "en": "they put",
+       "lv": "loro mettono"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronuncia",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Nella parola *where* la lettera h non si pronuncia: *where* (uea)."
+      },
+      {
+       "id": "i.2",
+       "lv": "La lettera u nella parola *put* si pronuncia u, ma nelle parole *jug* e *bucket* come una a breve: *put* (put), *jug* (dzhag), *bucket* (BAkit)."
+      },
+      {
+       "id": "i.3",
+       "lv": "La lettera j si pronuncia come la g di «gelato»: *jug* (dzhag), *jump* (dzhamp)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Le lettere our nella parola *pour* si pronunciano come una o lunga: *pour* (po:)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Alla fine della parola *climb* la b non si pronuncia: *climb* (klaim)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Esercizio",
+   "intro": "Verso dove si va? — *to*. Dove si mette? — *on*. Dov’è? — *in*, *on*, *at* o *by*. Rispondi alla domanda.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Where is the girl going? (the forest, the garden, the meadow, the yard) → The girl is going to the forest, to the garden, to the meadow, to the yard.",
+       "lv": "domanda → risposta"
+      },
+      {
+       "id": "u.2",
+       "en": "Where is she playing? (the forest, the garden, the meadow, the yard) → She is playing in the forest, in the garden, in the meadow, in the yard.",
+       "lv": "domanda → risposta"
+      },
+      {
+       "id": "u.3",
+       "en": "Where is the farmer going? (the kitchen, the room, the hall, the cellar) → The farmer is going to the kitchen, to the room, to the hall, to the cellar.",
+       "lv": "domanda → risposta"
+      },
+      {
+       "id": "u.4",
+       "en": "Where is she working? (the kitchen, the room, the hall, the cellar) → She is working in the kitchen, in the room, in the hall, in the cellar.",
+       "lv": "domanda → risposta"
+      },
+      {
+       "id": "u.5",
+       "en": "Where are you putting the plate? (the bench, the chair, the table, the windowsill) → I am putting the plate on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "domanda → risposta"
+      },
+      {
+       "id": "u.6",
+       "en": "Where is the plate? (the bench, the chair, the table, the windowsill) → The plate is on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "domanda → risposta"
+      },
+      {
+       "id": "u.7",
+       "en": "Where is the man going? (this window, that table, the wall, the tree) → The man is going to this window, to that table, to the wall, to the tree.",
+       "lv": "domanda → risposta"
+      },
+      {
+       "id": "u.8",
+       "en": "Where is the man standing? (this window, that table, the wall, the tree) → The man is standing at this window, at that table, by the wall, by the tree.",
+       "lv": "domanda → risposta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduci",
+   "intro": "Dillo in inglese. La risposta appare poi sulla scheda.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Dove va il bidello?",
+       "en": "Where is the caretaker going?",
+       "also": [
+        "Where's the caretaker going?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Va nella stanza.",
+       "en": "He is going into the room.",
+       "also": [
+        "He's going into the room.",
+        "He is going to the room."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Dove sta lavorando?",
+       "en": "Where is he working?",
+       "also": [
+        "Where's he working?",
+        "Where does he work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Sta lavorando nella stanza.",
+       "en": "He is working in the room.",
+       "also": [
+        "He's working in the room.",
+        "He works in the room."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "L’uomo mette la panca vicino alla finestra.",
+       "en": "The man is putting the bench by the window.",
+       "also": [
+        "The man is putting the bench at the window.",
+        "The man is putting the bench next to the window."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "La panca sta vicino alla finestra.",
+       "en": "The bench is by the window.",
+       "also": [
+        "The bench is at the window.",
+        "The bench is next to the window."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "I bambini vanno nel bosco.",
+       "en": "The children are going to the forest.",
+       "also": [
+        "The children are going into the forest."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Stanno raccogliendo bacche nel bosco.",
+       "en": "They are picking berries in the forest.",
+       "also": [
+        "They're picking berries in the forest."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Trovano molte bacche nel bosco.",
+       "en": "They are finding a lot of berries in the forest.",
+       "also": [
+        "They're finding a lot of berries in the forest.",
+        "They find a lot of berries in the forest.",
+        "They find many berries in the forest."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "La madre mette il cesto sull’armadio.",
+       "en": "The mother is putting the basket on top of the wardrobe.",
+       "also": [
+        "The mother is putting the basket on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Il cesto sta sull’armadio.",
+       "en": "The basket is on top of the wardrobe.",
+       "also": [
+        "The basket is on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "L’alunno mette i quaderni nello zaino.",
+       "en": "The pupil is putting the exercise books into the school bag.",
+       "also": [
+        "The pupil is putting the exercise books in the school bag.",
+        "The pupil is putting his exercise books into his school bag."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Dove sono i quaderni?",
+       "en": "Where are the exercise books?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ora i quaderni sono nello zaino.",
+       "en": "The exercise books are in the school bag now.",
+       "also": [
+        "The exercise books are now in the school bag.",
+        "Now the exercise books are in the school bag."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Dove va il maestro?",
+       "en": "Where is the teacher going?",
+       "also": [
+        "Where's the teacher going?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Va in classe.",
+       "en": "He is going into the classroom.",
+       "also": [
+        "He's going into the classroom.",
+        "He is going to the classroom."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Dove sta seduto il maestro?",
+       "en": "Where is the teacher sitting?",
+       "also": [
+        "Where's the teacher sitting?"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Il maestro sta seduto in classe.",
+       "en": "The teacher is sitting in the classroom."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

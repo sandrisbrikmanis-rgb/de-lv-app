@@ -1,0 +1,479 @@
+{
+ "id": "lesson7",
+ "title": "Lezione 7",
+ "subtitle": "L’imperativo, la forma di cortesia e il plurale",
+ "intro": "Settima lezione: l’imperativo, la forma di cortesia e il plurale.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoghi / frasi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Jack, sing a song! What are you doing? I am singing a song.",
+       "lv": "Jack, canta una canzone! Che cosa stai facendo? Sto cantando una canzone."
+      },
+      {
+       "id": "d.2",
+       "en": "Jack and Helen, sing a song! What are you doing? We are singing a song.",
+       "lv": "Jack e Helen, cantate una canzone! Che cosa state facendo? Stiamo cantando una canzone."
+      },
+      {
+       "id": "d.3",
+       "en": "Mrs Miller, please sing a song! What are you doing? I am singing a song.",
+       "lv": "Signora Miller, canti una canzone, per favore! Che cosa sta facendo? Sto cantando una canzone."
+      },
+      {
+       "id": "d.4",
+       "en": "Jack, count the plates! What is Jack doing? He is counting the plates.",
+       "lv": "Jack, conta i piatti! Che cosa sta facendo Jack? Sta contando i piatti."
+      },
+      {
+       "id": "d.5",
+       "en": "Jack and Helen, count the plates! What are Jack and Helen doing? They are counting the plates.",
+       "lv": "Jack e Helen, contate i piatti! Che cosa stanno facendo Jack e Helen? Stanno contando i piatti."
+      },
+      {
+       "id": "d.6",
+       "en": "Mrs Miller, please count the plates!",
+       "lv": "Signora Miller, conti i piatti, per favore!"
+      },
+      {
+       "id": "d.7",
+       "en": "Jack, open the window! What is Jack doing? He is opening the window.",
+       "lv": "Jack, apri la finestra! Che cosa sta facendo Jack? Sta aprendo la finestra."
+      },
+      {
+       "id": "d.8",
+       "en": "Jack and Helen, open the windows! What are Jack and Helen doing? They are opening the windows.",
+       "lv": "Jack e Helen, aprite le finestre! Che cosa stanno facendo Jack e Helen? Stanno aprendo le finestre."
+      },
+      {
+       "id": "d.9",
+       "en": "Mrs Miller, please open all the windows!",
+       "lv": "Signora Miller, apra tutte le finestre, per favore!"
+      },
+      {
+       "id": "d.10",
+       "en": "Mrs Miller is opening all the windows.",
+       "lv": "La signora Miller sta aprendo tutte le finestre."
+      },
+      {
+       "id": "d.0",
+       "lv": "Quando si mostra o si nomina qualcosa, in inglese per una cosa sola si dice *This is …*, per più cose *These are …*. In italiano spesso basta dire «è» e «sono»."
+      },
+      {
+       "id": "d.11",
+       "en": "This is the mirror. These are the mirrors.",
+       "lv": "È lo specchio. Sono gli specchi."
+      },
+      {
+       "id": "d.12",
+       "en": "This is the cloth. These are the cloths.",
+       "lv": "È lo straccio. Sono gli stracci."
+      },
+      {
+       "id": "d.13",
+       "en": "This is the spade. These are the spades.",
+       "lv": "È la vanga. Sono le vanghe."
+      },
+      {
+       "id": "d.14",
+       "en": "This is the broom. These are the brooms.",
+       "lv": "È la scopa. Sono le scope."
+      },
+      {
+       "id": "d.15",
+       "en": "This is the dustpan. These are the dustpans.",
+       "lv": "È la paletta. Sono le palette."
+      },
+      {
+       "id": "d.16",
+       "en": "This is the bowl. These are the bowls.",
+       "lv": "È la ciotola. Sono le ciotole."
+      },
+      {
+       "id": "d.17",
+       "en": "This is the room. These are the rooms.",
+       "lv": "È la stanza. Sono le stanze."
+      },
+      {
+       "id": "d.18",
+       "en": "This is the bank. These are the banks.",
+       "lv": "È la riva. Sono le rive."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Parole",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sing",
+       "lv": "cantare",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.2",
+       "en": "sing!",
+       "lv": "canta!",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.3",
+       "en": "sing!",
+       "lv": "cantate! (a più persone)",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.4",
+       "en": "please sing!",
+       "lv": "canti, per favore! (forma di cortesia)",
+       "ipa": "pli:z sing"
+      },
+      {
+       "id": "v.5",
+       "en": "the song",
+       "lv": "la canzone",
+       "ipa": "dhe song"
+      },
+      {
+       "id": "v.6",
+       "en": "you",
+       "lv": "Lei",
+       "ipa": "iu:"
+      },
+      {
+       "id": "v.7",
+       "en": "count",
+       "lv": "contare",
+       "ipa": "kaunt"
+      },
+      {
+       "id": "v.8",
+       "en": "Mrs Miller",
+       "lv": "la signora Miller",
+       "ipa": "MIsiz MIla"
+      },
+      {
+       "id": "v.9",
+       "en": "open",
+       "lv": "aprire",
+       "ipa": "OUpen"
+      },
+      {
+       "id": "v.10",
+       "en": "the window",
+       "lv": "la finestra",
+       "ipa": "dhe UINdou"
+      },
+      {
+       "id": "v.11",
+       "en": "all",
+       "lv": "tutti, tutte",
+       "ipa": "o:l"
+      },
+      {
+       "id": "v.12",
+       "en": "the mirror",
+       "lv": "lo specchio",
+       "ipa": "dhe MIra"
+      },
+      {
+       "id": "v.13",
+       "en": "the cloth",
+       "lv": "lo straccio",
+       "ipa": "dhe kloth"
+      },
+      {
+       "id": "v.14",
+       "en": "the spade",
+       "lv": "la vanga (per scavare)",
+       "ipa": "dhe speid"
+      },
+      {
+       "id": "v.15",
+       "en": "the broom",
+       "lv": "la scopa",
+       "ipa": "dhe bru:m"
+      },
+      {
+       "id": "v.16",
+       "en": "the dustpan",
+       "lv": "la paletta (per la polvere)",
+       "ipa": "dhe DASTpän"
+      },
+      {
+       "id": "v.17",
+       "en": "the bowl",
+       "lv": "la ciotola",
+       "ipa": "dhe boul"
+      },
+      {
+       "id": "v.18",
+       "en": "the room",
+       "lv": "la stanza",
+       "ipa": "dhe ru:m"
+      },
+      {
+       "id": "v.19",
+       "en": "the bank",
+       "lv": "la riva (di un fiume); la stessa parola significa anche «banca»",
+       "ipa": "dhe bänk"
+      },
+      {
+       "id": "v.20",
+       "en": "please",
+       "lv": "per favore",
+       "ipa": "pli:z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronuncia",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Le due lettere oo nelle parole *broom* (bru:m) e *room* (ru:m) si pronunciano come una u lunga."
+      },
+      {
+       "id": "i.2",
+       "lv": "Le lettere ow nelle parole *window* (UINdou) e *bowl* (boul) si pronunciano come ou. Nella parola *now* (nau) suonano come au."
+      },
+      {
+       "id": "i.3",
+       "lv": "Le lettere er e or non accentate alla fine di una parola più lunga si pronunciano come una a breve, e la r non si sente: *Miller* (MIla), *mirror* (MIra)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "1. L’imperativo per una persona",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "In inglese l’imperativo è la forma base del verbo. Non c’è desinenza e la parola *you* non si dice."
+      },
+      {
+       "id": "g1.2",
+       "en": "sing!, count!, open!, answer!",
+       "lv": "canta!, conta!, apri!, rispondi!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Le eccezioni sono rarissime: anche i verbi che al presente cambiano hanno la forma base all’imperativo (*he goes*, ma *Go!*)."
+      },
+      {
+       "id": "g1.4",
+       "en": "come!, go!, do!, go out!",
+       "lv": "vieni!, va’!, fa’!, esci!"
+      }
+     ]
+    },
+    {
+     "title": "2. L’imperativo per più persone",
+     "id": "g-vos",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "L’imperativo per più persone è esattamente uguale. A chi si parla si capisce dal nome: *Jack, sing!* — Jack, canta! *Jack and Helen, sing!* — Jack e Helen, cantate!"
+      },
+      {
+       "id": "g2.2",
+       "en": "sing!, count!, open!, answer!, come!, go!",
+       "lv": "cantate!, contate!, aprite!, rispondete!, venite!, andate!"
+      }
+     ]
+    },
+    {
+     "title": "3. L’imperativo di cortesia",
+     "id": "g-usted",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "In inglese non c’è una forma di cortesia particolare. Per chiedere in modo gentile si aggiunge *please* — per favore. All’inizio della frase dopo questa parola non si mette la virgola, ma alla fine della frase davanti a *please* la virgola c’è."
+      },
+      {
+       "id": "g3.2",
+       "en": "Please sing! Sing, please!",
+       "lv": "Canti, per favore!"
+      },
+      {
+       "id": "g3.3",
+       "en": "Please open the window! Open the window, please!",
+       "lv": "Apra la finestra, per favore!"
+      },
+      {
+       "id": "g3.4",
+       "lv": "Quando ci si rivolge a qualcuno, *Mrs* con il cognome significa «signora», *Mr* con il cognome significa «signor»: *Mrs Miller* — la signora Miller, *Mr Miller* — il signor Miller. In inglese davanti a queste parole non c’è mai l’articolo."
+      }
+     ]
+    },
+    {
+     "title": "4. L’imperativo negativo: *don't*",
+     "id": "g-dont",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Se una cosa non si può o non si deve fare, davanti al verbo si mette *don't*. La forma completa è *do not*."
+      },
+      {
+       "id": "g4.2",
+       "en": "Don't sing! Don't open the window!",
+       "lv": "Non cantare! Non aprire la finestra!"
+      },
+      {
+       "id": "g4.3",
+       "en": "Please don't go!",
+       "lv": "Per favore, non andare! Per favore, non andate!"
+      }
+     ]
+    },
+    {
+     "title": "5. *count* — contare",
+     "id": "g-contar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I count",
+       "lv": "io conto"
+      },
+      {
+       "id": "g5.2",
+       "en": "you count",
+       "lv": "tu conti"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she counts",
+       "lv": "lui / lei conta"
+      },
+      {
+       "id": "g5.4",
+       "en": "we count",
+       "lv": "noi contiamo"
+      },
+      {
+       "id": "g5.5",
+       "en": "you count",
+       "lv": "voi contate"
+      },
+      {
+       "id": "g5.6",
+       "en": "they count",
+       "lv": "loro contano"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Esercizio",
+   "intro": "Di’ tre forme dell’imperativo: quella normale, quella negativa e quella di cortesia.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "ask: Ask! / Don't ask! / Please ask!",
+       "lv": "domandare — domanda! / non domandare! / domandi, per favore!"
+      },
+      {
+       "id": "u.2",
+       "en": "answer: Answer! / Don't answer! / Please answer!",
+       "lv": "rispondere — rispondi! / non rispondere! / risponda, per favore!"
+      },
+      {
+       "id": "u.3",
+       "en": "praise: Praise him! / Don't praise him! / Please praise him!",
+       "lv": "lodare — lodalo! / non lodarlo! / lo lodi, per favore!"
+      },
+      {
+       "id": "u.4",
+       "en": "love: Love him! / Don't love him! / Please love him!",
+       "lv": "amare — amalo! / non amarlo! / lo ami, per favore!"
+      },
+      {
+       "id": "u.5",
+       "en": "count: Count! / Don't count! / Please count!",
+       "lv": "contare — conta! / non contare! / conti, per favore!"
+      },
+      {
+       "id": "u.6",
+       "en": "show: Show it! / Don't show it! / Please show it!",
+       "lv": "mostrare — mostralo! / non mostrarlo! / lo mostri, per favore!"
+      },
+      {
+       "id": "u.7",
+       "en": "draw: Draw! / Don't draw! / Please draw!",
+       "lv": "disegnare — disegna! / non disegnare! / disegni, per favore!"
+      },
+      {
+       "id": "u.8",
+       "en": "do sums: Do sums! / Don't do sums! / Please do sums!",
+       "lv": "fare i conti — fa’ i conti! / non fare i conti! / faccia i conti, per favore!"
+      },
+      {
+       "id": "u.9",
+       "en": "work: Work! / Don't work! / Please work!",
+       "lv": "lavorare — lavora! / non lavorare! / lavori, per favore!"
+      },
+      {
+       "id": "u.10",
+       "en": "come: Come! / Don't come! / Please come!",
+       "lv": "venire — vieni! / non venire! / venga, per favore!"
+      },
+      {
+       "id": "u.11",
+       "en": "go: Go! / Don't go! / Please go!",
+       "lv": "andare — va’! / non andare! / vada, per favore!"
+      },
+      {
+       "id": "u.12",
+       "en": "stand: Stand! / Don't stand! / Please stand!",
+       "lv": "stare in piedi — sta’ in piedi! / non stare in piedi! / stia in piedi, per favore!"
+      },
+      {
+       "id": "u.13",
+       "en": "open: Open it! / Don't open it! / Please open it!",
+       "lv": "aprire — aprilo! / non aprirlo! / lo apra, per favore!"
+      },
+      {
+       "id": "u.14",
+       "en": "sing: Sing! / Don't sing! / Please sing!",
+       "lv": "cantare — canta! / non cantare! / canti, per favore!"
+      },
+      {
+       "id": "u.15",
+       "en": "do: Do it! / Don't do it! / Please do it!",
+       "lv": "fare — fallo! / non farlo! / lo faccia, per favore!"
+      },
+      {
+       "id": "u.16",
+       "en": "take: Take it! / Don't take it! / Please take it!",
+       "lv": "prendere — prendilo! / non prenderlo! / lo prenda, per favore!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

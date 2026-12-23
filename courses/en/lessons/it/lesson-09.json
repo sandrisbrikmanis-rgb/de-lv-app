@@ -1,0 +1,620 @@
+{
+ "id": "lesson9",
+ "title": "Lezione 9",
+ "subtitle": "Più oggetti, this / that, singolare e plurale",
+ "intro": "Nona lezione: il plurale dei nomi, i pronomi dimostrativi this, that, these e those, esercizi e traduzione.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoghi / frasi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There are several exercise books here.",
+       "lv": "Qui ci sono diversi quaderni."
+      },
+      {
+       "id": "d.2",
+       "en": "There are several pencils over there.",
+       "lv": "Là ci sono diverse matite."
+      },
+      {
+       "id": "d.3",
+       "en": "I take an exercise book.",
+       "lv": "Prendo un quaderno."
+      },
+      {
+       "id": "d.4",
+       "en": "I open the exercise book.",
+       "lv": "Apro il quaderno."
+      },
+      {
+       "id": "d.5",
+       "en": "I also take a pencil.",
+       "lv": "Prendo anche una matita."
+      },
+      {
+       "id": "d.6",
+       "en": "I sharpen the pencil.",
+       "lv": "Tempero la matita."
+      },
+      {
+       "id": "d.7",
+       "en": "I sit down and write slowly.",
+       "lv": "Mi siedo e scrivo lentamente."
+      },
+      {
+       "id": "d.8",
+       "en": "I write fast.",
+       "lv": "Scrivo velocemente."
+      },
+      {
+       "id": "d.9",
+       "en": "I am no longer writing.",
+       "lv": "Non scrivo più."
+      },
+      {
+       "id": "d.10",
+       "en": "I close the exercise book.",
+       "lv": "Chiudo il quaderno."
+      },
+      {
+       "id": "d.11",
+       "en": "I put down the pencil.",
+       "lv": "Metto giù la matita."
+      },
+      {
+       "id": "d.12",
+       "en": "I am sitting calmly.",
+       "lv": "Sto seduto tranquillamente."
+      },
+      {
+       "id": "d.13",
+       "en": "This letter is long.",
+       "lv": "Questa lettera è lunga."
+      },
+      {
+       "id": "d.14",
+       "en": "This book is thick.",
+       "lv": "Questo libro è spesso."
+      },
+      {
+       "id": "d.15",
+       "en": "This bowl is clean.",
+       "lv": "Questa ciotola è pulita."
+      },
+      {
+       "id": "d.16",
+       "en": "These letters are long.",
+       "lv": "Queste lettere sono lunghe."
+      },
+      {
+       "id": "d.17",
+       "en": "That letter is short.",
+       "lv": "Quella lettera è corta."
+      },
+      {
+       "id": "d.18",
+       "en": "That book is thin.",
+       "lv": "Quel libro è sottile."
+      },
+      {
+       "id": "d.19",
+       "en": "That bowl is dirty.",
+       "lv": "Quella ciotola è sporca."
+      },
+      {
+       "id": "d.20",
+       "en": "Those letters are short.",
+       "lv": "Quelle lettere sono corte."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Parole",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "several",
+       "lv": "diversi, diverse",
+       "ipa": "SEVrel"
+      },
+      {
+       "id": "v.2",
+       "en": "also",
+       "lv": "anche",
+       "ipa": "O:Lsou"
+      },
+      {
+       "id": "v.3",
+       "en": "slowly",
+       "lv": "lentamente",
+       "ipa": "SLOUli"
+      },
+      {
+       "id": "v.4",
+       "en": "fast",
+       "lv": "velocemente",
+       "ipa": "fa:st"
+      },
+      {
+       "id": "v.5",
+       "en": "more",
+       "lv": "più",
+       "ipa": "mo:"
+      },
+      {
+       "id": "v.6",
+       "en": "no longer",
+       "lv": "non più",
+       "ipa": "nou LONGga"
+      },
+      {
+       "id": "v.7",
+       "en": "close",
+       "lv": "chiudere",
+       "ipa": "klouz"
+      },
+      {
+       "id": "v.8",
+       "en": "I close",
+       "lv": "io chiudo",
+       "ipa": "ai klouz"
+      },
+      {
+       "id": "v.9",
+       "en": "calmly",
+       "lv": "tranquillamente",
+       "ipa": "KA:Mli"
+      },
+      {
+       "id": "v.10",
+       "en": "this",
+       "lv": "questo, questa",
+       "ipa": "dhis"
+      },
+      {
+       "id": "v.11",
+       "en": "that",
+       "lv": "quello, quella (più lontano)",
+       "ipa": "dhät"
+      },
+      {
+       "id": "v.11a",
+       "en": "these",
+       "lv": "questi, queste",
+       "ipa": "dhi:z"
+      },
+      {
+       "id": "v.11b",
+       "en": "those",
+       "lv": "quelli, quelle (più lontano)",
+       "ipa": "dhouz"
+      },
+      {
+       "id": "v.12",
+       "en": "the letter",
+       "lv": "la lettera",
+       "ipa": "dhe LEta"
+      },
+      {
+       "id": "v.13",
+       "en": "the letters",
+       "lv": "le lettere",
+       "ipa": "dhe LEtaz"
+      },
+      {
+       "id": "v.14",
+       "en": "long",
+       "lv": "lungo",
+       "ipa": "long"
+      },
+      {
+       "id": "v.15",
+       "en": "short",
+       "lv": "corto",
+       "ipa": "sho:t"
+      },
+      {
+       "id": "v.16",
+       "en": "clean",
+       "lv": "pulito",
+       "ipa": "kli:n"
+      },
+      {
+       "id": "v.17",
+       "en": "dirty",
+       "lv": "sporco",
+       "ipa": "DE:ti"
+      },
+      {
+       "id": "v.18",
+       "lv": "La lettera l nella parola *calmly* (KA:Mli) non si pronuncia."
+      },
+      {
+       "id": "v.19",
+       "lv": "La lettera t nelle parole *letter* (LEta) e *dirty* (DE:ti) si pronuncia chiaramente, ma la r non si sente."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "Pronomi dimostrativi",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*this* (questo, questa) indica ciò che è vicino, *that* (quello, quella) ciò che è più lontano. Il genere non c’è: *this* vale sia per «questo» sia per «questa». Al plurale al posto di *this* si usa *these*, al posto di *that* si usa *those*."
+      },
+      {
+       "id": "g1.2",
+       "en": "this — these",
+       "lv": "questo, questa — questi, queste"
+      },
+      {
+       "id": "g1.3",
+       "en": "that — those",
+       "lv": "quello, quella — quelli, quelle"
+      },
+      {
+       "id": "g1.4",
+       "lv": "Fa’ attenzione alla lunghezza della vocale: *this* (dhis) ha una i breve, *these* (dhi:z) una i lunga."
+      }
+     ]
+    },
+    {
+     "title": "Singolare",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "this pencil",
+       "lv": "questa matita"
+      },
+      {
+       "id": "g2.2",
+       "en": "that rubber",
+       "lv": "quella gomma"
+      },
+      {
+       "id": "g2.3",
+       "en": "this exercise book",
+       "lv": "questo quaderno"
+      },
+      {
+       "id": "g2.4",
+       "lv": "Dopo il verbo la forma non cambia: *I take this pencil.* — Prendo questa matita."
+      }
+     ]
+    },
+    {
+     "title": "Plurale",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "these pencils",
+       "lv": "queste matite"
+      },
+      {
+       "id": "g3.2",
+       "en": "those rubbers",
+       "lv": "quelle gomme"
+      },
+      {
+       "id": "g3.3",
+       "en": "these exercise books",
+       "lv": "questi quaderni"
+      },
+      {
+       "id": "g3.4",
+       "lv": "Al plurale cambiano tutte e due le parole, e anche il verbo: *This letter is long.* — *These letters are long.*"
+      }
+     ]
+    },
+    {
+     "title": "Senza articolo",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Se davanti al nome c’è *this*, *that*, *these*, *those*, *many*, *several*, *some* o un numero, di solito l’articolo non si usa. Dopo *all* c’è spesso *the*, se si parla di cose determinate."
+      },
+      {
+       "id": "g4.2",
+       "en": "many exercise books, several children, some books",
+       "lv": "molti quaderni, diversi bambini, alcuni libri"
+      },
+      {
+       "id": "g4.3",
+       "en": "this pupil, that girl, this window, those knives",
+       "lv": "questo alunno, quella bambina, questa finestra, quei coltelli"
+      },
+      {
+       "id": "g4.4",
+       "en": "all the pencils",
+       "lv": "tutte le matite"
+      }
+     ]
+    },
+    {
+     "title": "*close* — chiudere",
+     "id": "g-cerrar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I close",
+       "lv": "io chiudo"
+      },
+      {
+       "id": "g5.2",
+       "en": "you close",
+       "lv": "tu chiudi"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she closes",
+       "lv": "lui / lei chiude"
+      },
+      {
+       "id": "g5.4",
+       "en": "we close",
+       "lv": "noi chiudiamo"
+      },
+      {
+       "id": "g5.5",
+       "en": "you close",
+       "lv": "voi chiudete"
+      },
+      {
+       "id": "g5.6",
+       "en": "they close",
+       "lv": "loro chiudono"
+      },
+      {
+       "id": "g5.7",
+       "lv": "La forma *closes* si pronuncia in due sillabe: (KLOUziz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Esercizio",
+   "intro": "Trasforma la frase: 1) lui, 2) noi, 3) il nome al plurale.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I take an exercise book. → He takes an exercise book. → We take an exercise book. → I take some exercise books.",
+       "lv": "io → lui → noi → il nome al plurale"
+      },
+      {
+       "id": "u.2",
+       "en": "I open the exercise book. → He opens the exercise book. → We open the exercise book. → I open the exercise books.",
+       "lv": "io → lui → noi → il nome al plurale"
+      },
+      {
+       "id": "u.3",
+       "en": "I also take a pencil. → He also takes a pencil. → We also take a pencil. → I also take some pencils.",
+       "lv": "io → lui → noi → il nome al plurale"
+      },
+      {
+       "id": "u.4",
+       "en": "I sharpen the pencil. → He sharpens the pencil. → We sharpen the pencil. → I sharpen the pencils.",
+       "lv": "io → lui → noi → il nome al plurale"
+      },
+      {
+       "id": "u.5",
+       "en": "I sit down and write slowly. → He sits down and writes slowly. → We sit down and write slowly.",
+       "lv": "io → lui → noi (nella frase non c’è nessun nome)"
+      },
+      {
+       "id": "u.6",
+       "en": "I write fast. → He writes fast. → We write fast.",
+       "lv": "io → lui → noi (nella frase non c’è nessun nome)"
+      },
+      {
+       "id": "u.7",
+       "en": "I close the exercise book. → He closes the exercise book. → We close the exercise book. → I close the exercise books.",
+       "lv": "io → lui → noi → il nome al plurale"
+      },
+      {
+       "id": "u.8",
+       "en": "I put down the pencil. → He puts down the pencil. → We put down the pencil. → I put down the pencils.",
+       "lv": "io → lui → noi → il nome al plurale"
+      },
+      {
+       "id": "u.9",
+       "en": "I am sitting calmly. → He is sitting calmly. → We are sitting calmly.",
+       "lv": "io → lui → noi (nella frase non c’è nessun nome)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduci",
+   "intro": "Dillo in inglese. La risposta appare poi sulla scheda.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "La bambina si siede e scrive una lettera.",
+       "en": "The girl sits down and writes a letter.",
+       "also": [
+        "The girl is sitting down and writing a letter."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "La lettera è corta?",
+       "en": "Is the letter short?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "No, la lettera non è corta, è lunga.",
+       "en": "No, the letter is not short; it is long.",
+       "also": [
+        "No, the letter isn't short; it's long."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Che cosa state facendo?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Stiamo seduti e leggiamo.",
+       "en": "We are sitting and reading.",
+       "also": [
+        "We're sitting and reading."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Paul, siediti e leggi!",
+       "en": "Paul, sit down and read!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Signor maestro, si sieda e legga!",
+       "en": "Sir, sit down and read!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Come scrivono i bambini?",
+       "en": "How do the children write?",
+       "also": [
+        "How are the children writing?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Scrivono velocemente o lentamente?",
+       "en": "Do they write fast or slowly?",
+       "also": [
+        "Do they write quickly or slowly?",
+        "Are they writing fast or slowly?",
+        "Are they writing quickly or slowly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Scrivono molto lentamente.",
+       "en": "They write very slowly.",
+       "also": [
+        "They are writing very slowly.",
+        "They're writing very slowly."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Com’è questo piatto?",
+       "en": "What is this plate like?",
+       "also": [
+        "What's this plate like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Questo piatto non è pulito, è sporco.",
+       "en": "This plate is not clean; it is dirty.",
+       "also": [
+        "This plate isn't clean; it's dirty."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Le lettere sono lunghe o corte?",
+       "en": "Are the letters long or short?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Anna, tempera questa matita!",
+       "en": "Anna, sharpen this pencil!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Signor maestro, per favore, temperi questa matita!",
+       "en": "Sir, please sharpen this pencil!",
+       "also": [
+        "Sir, sharpen this pencil, please!"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Metti giù quella matita!",
+       "en": "Put down that pencil!",
+       "also": [
+        "Put that pencil down!"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Chiudi la finestra!",
+       "en": "Close the window!",
+       "also": [
+        "Shut the window!"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Che cosa fa infine la bambina?",
+       "en": "What does the girl finally do?",
+       "also": [
+        "What is the girl finally doing?",
+        "What's the girl finally doing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Chiude la finestra ed esce.",
+       "en": "She closes the window and goes out.",
+       "also": [
+        "She closes the window and goes outside.",
+        "She shuts the window and goes out.",
+        "She is closing the window and going out.",
+        "She's closing the window and going out."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

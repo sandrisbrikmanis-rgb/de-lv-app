@@ -1,0 +1,837 @@
+{
+ "id": "lesson11",
+ "title": "Lezione 11",
+ "subtitle": "have, not any / no, il possesso e i nomi composti",
+ "intro": "Undicesima lezione: have, la negazione con not any e no, come si esprime il possesso, i nomi composti e l’ordine delle parole con because.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoghi / frasi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have a brother.",
+       "lv": "Io ho un fratello."
+      },
+      {
+       "id": "d.2",
+       "en": "You have a brother.",
+       "lv": "Tu hai un fratello."
+      },
+      {
+       "id": "d.3",
+       "en": "He has a brother.",
+       "lv": "Lui ha un fratello."
+      },
+      {
+       "id": "d.4",
+       "en": "She has a brother.",
+       "lv": "Lei ha un fratello."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has a brother.",
+       "lv": "Il bambino ha un fratello."
+      },
+      {
+       "id": "d.6",
+       "en": "We have a brother.",
+       "lv": "Noi abbiamo un fratello."
+      },
+      {
+       "id": "d.7",
+       "en": "You have a brother.",
+       "lv": "Voi avete un fratello."
+      },
+      {
+       "id": "d.8",
+       "en": "They have a brother.",
+       "lv": "Loro hanno un fratello."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not have any brothers.",
+       "lv": "Io non ho nessun fratello."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not have any brothers.",
+       "lv": "Tu non hai nessun fratello."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not have any brothers.",
+       "lv": "Lui non ha nessun fratello."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not have any brothers.",
+       "lv": "Lei non ha nessun fratello."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not have any brothers.",
+       "lv": "Il bambino non ha nessun fratello."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not have any brothers.",
+       "lv": "Noi non abbiamo nessun fratello."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not have any brothers.",
+       "lv": "Voi non avete nessun fratello."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not have any brothers.",
+       "lv": "Loro non hanno nessun fratello."
+      },
+      {
+       "id": "d.17",
+       "en": "I have a room.",
+       "lv": "Ho una stanza."
+      },
+      {
+       "id": "d.18",
+       "en": "The room is not big, but it is bright and warm.",
+       "lv": "La stanza non è grande, ma è luminosa e calda."
+      },
+      {
+       "id": "d.19",
+       "en": "The room has a window.",
+       "lv": "La stanza ha una finestra."
+      },
+      {
+       "id": "d.20",
+       "en": "The window is wide.",
+       "lv": "La finestra è larga."
+      },
+      {
+       "id": "d.21",
+       "en": "You have a desk.",
+       "lv": "Hai una scrivania."
+      },
+      {
+       "id": "d.22",
+       "en": "There are three books there.",
+       "lv": "Là ci sono tre libri."
+      },
+      {
+       "id": "d.23",
+       "en": "Anna has a pen, a pencil and a rubber.",
+       "lv": "Anna ha una penna, una matita e una gomma."
+      },
+      {
+       "id": "d.24",
+       "en": "Anna is writing and asks, “Frank, are you writing too?”",
+       "lv": "Anna sta scrivendo e domanda: «Frank, stai scrivendo anche tu?»"
+      },
+      {
+       "id": "d.25",
+       "en": "Frank answers, “I cannot write. I do not have an exercise book, a pencil or a rubber.”",
+       "lv": "Frank risponde: «Non posso scrivere. Non ho né un quaderno, né una matita, né una gomma.»"
+      },
+      {
+       "id": "d.26",
+       "en": "Anna says, “Take this exercise book and this pencil. We will work together.”",
+       "lv": "Anna dice: «Prendi questo quaderno e questa matita. Lavoreremo insieme.»"
+      },
+      {
+       "id": "d.27",
+       "en": "Anna and Frank often work together.",
+       "lv": "Anna e Frank lavorano spesso insieme."
+      },
+      {
+       "id": "d.28",
+       "en": "They are friends.",
+       "lv": "Sono amici."
+      },
+      {
+       "id": "d.29",
+       "en": "What do you have? I have a wardrobe, a table and two chairs.",
+       "lv": "Che cosa hai? Ho un armadio, un tavolo e due sedie."
+      },
+      {
+       "id": "d.30",
+       "en": "What do you have? We have a table lamp, a bookshelf and a map.",
+       "lv": "Che cosa avete? Abbiamo una lampada da tavolo, uno scaffale per i libri e una carta geografica."
+      },
+      {
+       "id": "d.31",
+       "en": "Who is happy?",
+       "lv": "Chi è felice?"
+      },
+      {
+       "id": "d.32",
+       "en": "I am happy because I have a father and a mother.",
+       "lv": "Sono felice perché ho un padre e una madre."
+      },
+      {
+       "id": "d.33",
+       "en": "We are happy because we have brothers and sisters.",
+       "lv": "Siamo felici perché abbiamo fratelli e sorelle."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Parole",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "I have",
+       "lv": "io ho",
+       "ipa": "ai häv"
+      },
+      {
+       "id": "v.2",
+       "en": "you have",
+       "lv": "tu hai",
+       "ipa": "iu: häv"
+      },
+      {
+       "id": "v.3",
+       "en": "he has",
+       "lv": "lui ha",
+       "ipa": "hi: häz"
+      },
+      {
+       "id": "v.4",
+       "en": "we have",
+       "lv": "noi abbiamo",
+       "ipa": "ui: häv"
+      },
+      {
+       "id": "v.5",
+       "en": "you have",
+       "lv": "voi avete",
+       "ipa": "iu: häv"
+      },
+      {
+       "id": "v.6",
+       "en": "they have",
+       "lv": "loro hanno",
+       "ipa": "dhei häv"
+      },
+      {
+       "id": "v.7",
+       "en": "the brother",
+       "lv": "il fratello",
+       "ipa": "dhe BRAdha"
+      },
+      {
+       "id": "v.8",
+       "en": "the brothers",
+       "lv": "i fratelli",
+       "ipa": "dhe BRAdhaz"
+      },
+      {
+       "id": "v.9",
+       "en": "the room",
+       "lv": "la stanza",
+       "ipa": "dhe ru:m"
+      },
+      {
+       "id": "v.10",
+       "en": "is not",
+       "lv": "non è",
+       "ipa": "iz not"
+      },
+      {
+       "id": "v.11",
+       "en": "big",
+       "lv": "grande",
+       "ipa": "big"
+      },
+      {
+       "id": "v.12",
+       "en": "bright",
+       "lv": "luminoso, chiaro",
+       "ipa": "brait"
+      },
+      {
+       "id": "v.13",
+       "en": "warm",
+       "lv": "caldo",
+       "ipa": "uo:m"
+      },
+      {
+       "id": "v.14",
+       "en": "wide",
+       "lv": "largo",
+       "ipa": "uaid"
+      },
+      {
+       "id": "v.15",
+       "en": "the desk",
+       "lv": "la scrivania",
+       "ipa": "dhe desk"
+      },
+      {
+       "id": "v.16",
+       "en": "there",
+       "lv": "là",
+       "ipa": "dhea"
+      },
+      {
+       "id": "v.17",
+       "en": "not any",
+       "lv": "nessuno, nessuna",
+       "ipa": "not ENi"
+      },
+      {
+       "id": "v.18",
+       "en": "together",
+       "lv": "insieme",
+       "ipa": "teGHEdha"
+      },
+      {
+       "id": "v.19",
+       "en": "often",
+       "lv": "spesso",
+       "ipa": "OFen"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "l’amico",
+       "ipa": "dhe frend"
+      },
+      {
+       "id": "v.21",
+       "en": "the friends",
+       "lv": "gli amici",
+       "ipa": "dhe frendz"
+      },
+      {
+       "id": "v.22",
+       "en": "the wardrobe",
+       "lv": "l’armadio",
+       "ipa": "dhe UO:droub"
+      },
+      {
+       "id": "v.23",
+       "en": "the chair",
+       "lv": "la sedia",
+       "ipa": "dhe tshea"
+      },
+      {
+       "id": "v.24",
+       "en": "the chairs",
+       "lv": "le sedie",
+       "ipa": "dhe tsheaz"
+      },
+      {
+       "id": "v.25",
+       "en": "the table lamp",
+       "lv": "la lampada da tavolo",
+       "ipa": "dhe TEIBl lämp"
+      },
+      {
+       "id": "v.26",
+       "en": "the bookshelf",
+       "lv": "lo scaffale per i libri",
+       "ipa": "dhe BUKshelf"
+      },
+      {
+       "id": "v.27",
+       "en": "the map",
+       "lv": "la carta geografica",
+       "ipa": "dhe mäp"
+      },
+      {
+       "id": "v.28",
+       "en": "the rubber",
+       "lv": "la gomma da cancellare",
+       "ipa": "dhe RABa"
+      },
+      {
+       "id": "v.29",
+       "en": "happy",
+       "lv": "felice",
+       "ipa": "HÄpi"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "perché (nella risposta)",
+       "ipa": "biKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "the sister",
+       "lv": "la sorella",
+       "ipa": "dhe SISta"
+      },
+      {
+       "id": "v.32",
+       "en": "the sisters",
+       "lv": "le sorelle",
+       "ipa": "dhe SIStaz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronuncia",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "La lettera h all’inizio di una parola si pronuncia come un leggero soffio d’aria, mentre in italiano è muta: *have* (häv), *happy* (HÄpi)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Le lettere th in mezzo a una parola, tra due vocali, spesso si pronunciano sonore, come dh: *brother* (BRAdha), *together* (teGHEdha)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Nella parola *friend* le lettere ie si pronunciano come una e breve: (frend). Nella parola *often* molti non pronunciano la lettera t: (OFen). È corretto anche con la t."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "*have* — il possesso",
+     "id": "g-have",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Con *have* in inglese si esprime il possesso, come in italiano con «avere»: io ho, tu hai, lui ha ecc. Dopo *he*, *she* e *it* la forma è *has*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have",
+       "lv": "io ho"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have",
+       "lv": "tu hai"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has",
+       "lv": "lui / lei ha"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have",
+       "lv": "noi abbiamo"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have",
+       "lv": "voi avete"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have",
+       "lv": "loro hanno"
+      }
+     ]
+    },
+    {
+     "title": "Chi possiede è il soggetto",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Come in italiano, chi possiede qualcosa è il soggetto della frase e sta al primo posto: *I*, *the father*. In italiano si può dire solo «ho», in inglese il soggetto è sempre necessario."
+      },
+      {
+       "id": "g2.2",
+       "en": "I have a table.",
+       "lv": "Ho un tavolo."
+      },
+      {
+       "id": "g2.3",
+       "en": "The father has a book.",
+       "lv": "Il padre ha un libro."
+      },
+      {
+       "id": "g2.4",
+       "en": "They have a pencil.",
+       "lv": "Hanno una matita."
+      }
+     ]
+    },
+    {
+     "title": "Domanda e negazione",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Come per gli altri verbi, si usa l’ausiliare *do* o *does*. Dopo *does* si dice *have*, non *has*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Do you have a desk?",
+       "lv": "Hai una scrivania?"
+      },
+      {
+       "id": "g3.3",
+       "en": "Does he have a desk?",
+       "lv": "Lui ha una scrivania?"
+      },
+      {
+       "id": "g3.4",
+       "en": "He does not have a desk.",
+       "lv": "Lui non ha una scrivania."
+      }
+     ]
+    },
+    {
+     "title": "*have got* — nella conversazione",
+     "id": "g-got",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "In Gran Bretagna nella conversazione si dice molto spesso *have got*. Il significato è lo stesso: *I have got* = *I have*. In breve: *I've got*, *he's got*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I have got a brother.",
+       "lv": "Io ho un fratello."
+      },
+      {
+       "id": "g4.3",
+       "en": "Have you got a brother?",
+       "lv": "Hai un fratello?"
+      },
+      {
+       "id": "g4.4",
+       "en": "He has not got a brother.",
+       "lv": "Lui non ha un fratello."
+      }
+     ]
+    },
+    {
+     "title": "*have* — imperativo",
+     "id": "g-pav",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Have patience!",
+       "lv": "Abbi pazienza! Abbiate pazienza!"
+      },
+      {
+       "id": "g5.2",
+       "en": "Mrs Miller, please have patience!",
+       "lv": "Signora Miller, abbia pazienza, per favore!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Have a nice day!",
+       "lv": "Buona giornata!"
+      }
+     ]
+    },
+    {
+     "title": "La negazione con *not any* e *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "In italiano c’è la doppia negazione: «non ho nessun fratello». In inglese si nega una volta sola: o *not ... any* o *no*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I do not have any brothers.",
+       "lv": "Io non ho nessun fratello."
+      },
+      {
+       "id": "g6.3",
+       "en": "I have no brothers.",
+       "lv": "Io non ho nessun fratello."
+      },
+      {
+       "id": "g6.4",
+       "lv": "Dopo *any* e *no* i nomi che si possono contare di solito sono al plurale. Se si negano più cose, si uniscono con *or*: *I do not have a pen or a pencil.* — Non ho né una penna né una matita."
+      }
+     ]
+    },
+    {
+     "title": "L’ordine delle parole con *because*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*because* significa «perché» nelle risposte e nelle spiegazioni. Dopo questa parola l’ordine delle parole non cambia. Davanti a *because* di solito non si mette la virgola."
+      },
+      {
+       "id": "g7.2",
+       "en": "I am happy because I have brothers.",
+       "lv": "Sono felice perché ho dei fratelli."
+      },
+      {
+       "id": "g7.3",
+       "en": "We are happy because we have sisters.",
+       "lv": "Siamo felici perché abbiamo delle sorelle."
+      }
+     ]
+    },
+    {
+     "title": "Di chi è? La desinenza *'s*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Il possessore si nomina per primo e si aggiunge *'s*. Se la parola è al plurale e finisce in -s, si aggiunge solo l’apostrofo."
+      },
+      {
+       "id": "g8.2",
+       "en": "Anna's book",
+       "lv": "il libro di Anna"
+      },
+      {
+       "id": "g8.3",
+       "en": "the teacher's desk",
+       "lv": "la scrivania del maestro"
+      },
+      {
+       "id": "g8.4",
+       "en": "the pupils' books",
+       "lv": "i libri degli alunni"
+      }
+     ]
+    },
+    {
+     "title": "I nomi composti",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Due nomi si mettono uno accanto all’altro. La parola principale è l’ultima, la prima dice di che tipo è. Alcuni composti si scrivono in una sola parola, altri in due. Di solito l’accento cade sulla prima parola."
+      },
+      {
+       "id": "g9.2",
+       "en": "the table + the lamp = the table lamp",
+       "lv": "la lampada da tavolo"
+      },
+      {
+       "id": "g9.3",
+       "en": "the book + the shelf = the bookshelf",
+       "lv": "lo scaffale per i libri"
+      },
+      {
+       "id": "g9.4",
+       "en": "the exercise + the book = the exercise book",
+       "lv": "il quaderno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduci",
+   "intro": "Dillo in inglese. La risposta appare poi sulla scheda.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Che cosa hai?",
+       "en": "What do you have?",
+       "also": [
+        "What have you got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ho dei libri.",
+       "en": "I have books.",
+       "also": [
+        "I have some books.",
+        "I've got books."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Come sono i libri?",
+       "en": "What are the books like?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "I libri sono spessi.",
+       "en": "The books are thick."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Signora Miller, Lei ha dei quaderni?",
+       "en": "Mrs Miller, do you have any exercise books?",
+       "also": [
+        "Mrs Miller, do you have exercise books?",
+        "Mrs Miller, have you got any exercise books?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Non ho nessun quaderno.",
+       "en": "I do not have any exercise books.",
+       "also": [
+        "I don't have any exercise books.",
+        "I have no exercise books.",
+        "I haven't got any exercise books."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Frank non ha né una matita né una gomma.",
+       "en": "Frank does not have a pencil or a rubber.",
+       "also": [
+        "Frank doesn't have a pencil or a rubber.",
+        "Frank does not have any pencils or rubbers.",
+        "Frank has no pencil and no rubber.",
+        "Frank hasn't got a pencil or a rubber."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Com’è la stanza?",
+       "en": "What is the room like?",
+       "also": [
+        "What's the room like?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "La stanza è grande, luminosa e calda.",
+       "en": "The room is big, bright and warm.",
+       "also": [
+        "The room is large, bright and warm."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Hai una scrivania?",
+       "en": "Do you have a desk?",
+       "also": [
+        "Have you got a desk?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Sì, ho una scrivania e una lampada da tavolo.",
+       "en": "Yes, I have a desk and a table lamp.",
+       "also": [
+        "Yes, I've got a desk and a table lamp."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Che cosa ha il maestro?",
+       "en": "What does the teacher have?",
+       "also": [
+        "What has the teacher got?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Il maestro ha molti libri e uno scaffale per i libri.",
+       "en": "The teacher has many books and a bookshelf.",
+       "also": [
+        "The teacher has a lot of books and a bookshelf."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Chi è felice?",
+       "en": "Who is happy?",
+       "also": [
+        "Who's happy?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Il bambino è felice perché ha un padre e una madre.",
+       "en": "The child is happy because he has a father and a mother.",
+       "also": [
+        "The child is happy because she has a father and a mother.",
+        "The child is happy because the child has a father and a mother."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Che cosa sta facendo Anna?",
+       "en": "What is Anna doing?",
+       "also": [
+        "What's Anna doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Sta scrivendo.",
+       "en": "She is writing.",
+       "also": [
+        "She's writing."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Anche Frank sta scrivendo?",
+       "en": "Is Frank writing too?",
+       "also": [
+        "Is Frank also writing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "No, Frank non sta scrivendo, sta disegnando.",
+       "en": "No, Frank is not writing; he is drawing.",
+       "also": [
+        "No, Frank isn't writing; he's drawing."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Stanno in piedi?",
+       "en": "Are they standing?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "No, si stanno sedendo e stanno studiando.",
+       "en": "No, they are sitting down and studying.",
+       "also": [
+        "No, they're sitting down and studying.",
+        "No, they sit down and study."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

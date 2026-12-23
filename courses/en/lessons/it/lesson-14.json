@@ -1,0 +1,651 @@
+{
+ "id": "lesson14",
+ "title": "Lezione 14",
+ "subtitle": "have to / must, want to, like",
+ "intro": "Quattordicesima lezione: have to e must (dovere), want to (volere) e like (piacere).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Testo / Lettura",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have to study because I want to make progress.",
+       "lv": "Io devo studiare perché voglio fare progressi."
+      },
+      {
+       "id": "d.2",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Tu devi studiare perché vuoi fare progressi."
+      },
+      {
+       "id": "d.3",
+       "en": "He has to study because he wants to make progress.",
+       "lv": "Lui deve studiare perché vuole fare progressi."
+      },
+      {
+       "id": "d.4",
+       "en": "She has to study because she wants to make progress.",
+       "lv": "Lei deve studiare perché vuole fare progressi."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has to study because he wants to make progress.",
+       "lv": "Il bambino deve studiare perché vuole fare progressi."
+      },
+      {
+       "id": "d.6",
+       "en": "We have to study because we want to make progress.",
+       "lv": "Noi dobbiamo studiare perché vogliamo fare progressi."
+      },
+      {
+       "id": "d.7",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Voi dovete studiare perché volete fare progressi."
+      },
+      {
+       "id": "d.8",
+       "en": "They have to study because they want to make progress.",
+       "lv": "Loro devono studiare perché vogliono fare progressi."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "lv": "Io non voglio mangiare la minestra perché non mi piace."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Tu non vuoi mangiare la minestra perché non ti piace."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not want to eat the soup because he does not like it.",
+       "lv": "Lui non vuole mangiare la minestra perché non gli piace."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not want to eat the soup because she does not like it.",
+       "lv": "Lei non vuole mangiare la minestra perché non le piace."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not want to eat the soup because he does not like it.",
+       "lv": "Il bambino non vuole mangiare la minestra perché non gli piace."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not want to eat the soup because we do not like it.",
+       "lv": "Noi non vogliamo mangiare la minestra perché non ci piace."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Voi non volete mangiare la minestra perché non vi piace."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not want to eat the soup because they do not like it.",
+       "lv": "Loro non vogliono mangiare la minestra perché a loro non piace."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Vocaboli",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "have to",
+       "lv": "dovere, essere necessario",
+       "ipa": "häf tu"
+      },
+      {
+       "id": "v.2",
+       "en": "I have to",
+       "lv": "io devo",
+       "ipa": "ai häf tu"
+      },
+      {
+       "id": "v.3",
+       "en": "you have to",
+       "lv": "tu devi",
+       "ipa": "iu: häf tu"
+      },
+      {
+       "id": "v.4",
+       "en": "he has to",
+       "lv": "lui deve",
+       "ipa": "hi: häs tu"
+      },
+      {
+       "id": "v.5",
+       "en": "she has to",
+       "lv": "lei deve",
+       "ipa": "shi: häs tu"
+      },
+      {
+       "id": "v.6",
+       "en": "we have to",
+       "lv": "noi dobbiamo",
+       "ipa": "ui: häf tu"
+      },
+      {
+       "id": "v.7",
+       "en": "you have to",
+       "lv": "voi dovete",
+       "ipa": "iu: häf tu"
+      },
+      {
+       "id": "v.8",
+       "en": "they have to",
+       "lv": "loro devono",
+       "ipa": "dhei häf tu"
+      },
+      {
+       "id": "v.9",
+       "en": "study",
+       "lv": "studiare, imparare",
+       "ipa": "STAdi"
+      },
+      {
+       "id": "v.10",
+       "en": "make progress",
+       "lv": "andare avanti, fare progressi",
+       "ipa": "meik PROUgres"
+      },
+      {
+       "id": "v.11",
+       "en": "want to",
+       "lv": "volere (fare qualcosa)",
+       "ipa": "uont tu"
+      },
+      {
+       "id": "v.12",
+       "en": "I want to",
+       "lv": "io voglio",
+       "ipa": "ai uont tu"
+      },
+      {
+       "id": "v.13",
+       "en": "you want to",
+       "lv": "tu vuoi",
+       "ipa": "iu: uont tu"
+      },
+      {
+       "id": "v.14",
+       "en": "he wants to",
+       "lv": "lui vuole",
+       "ipa": "hi: uonts tu"
+      },
+      {
+       "id": "v.15",
+       "en": "she wants to",
+       "lv": "lei vuole",
+       "ipa": "shi: uonts tu"
+      },
+      {
+       "id": "v.16",
+       "en": "we want to",
+       "lv": "noi vogliamo",
+       "ipa": "ui: uont tu"
+      },
+      {
+       "id": "v.17",
+       "en": "you want to",
+       "lv": "voi volete",
+       "ipa": "iu: uont tu"
+      },
+      {
+       "id": "v.18",
+       "en": "they want to",
+       "lv": "loro vogliono",
+       "ipa": "dhei uont tu"
+      },
+      {
+       "id": "v.19",
+       "en": "like",
+       "lv": "piacere",
+       "ipa": "laik"
+      },
+      {
+       "id": "v.20",
+       "en": "I like it",
+       "lv": "mi piace",
+       "ipa": "ai laik it"
+      },
+      {
+       "id": "v.21",
+       "en": "I do not like it",
+       "lv": "non mi piace",
+       "ipa": "ai du: not laik it"
+      },
+      {
+       "id": "v.22",
+       "en": "the soup",
+       "lv": "la minestra",
+       "ipa": "dhe su:p"
+      },
+      {
+       "id": "v.23",
+       "en": "eat",
+       "lv": "mangiare",
+       "ipa": "i:t"
+      },
+      {
+       "id": "v.24",
+       "en": "me",
+       "lv": "mi, me, a me",
+       "ipa": "mi:"
+      },
+      {
+       "id": "v.25",
+       "en": "you",
+       "lv": "ti, te, a te",
+       "ipa": "iu:"
+      },
+      {
+       "id": "v.26",
+       "en": "him, her",
+       "lv": "gli, lo, lui; le, la, lei",
+       "ipa": "him, he:"
+      },
+      {
+       "id": "v.27",
+       "en": "us",
+       "lv": "ci, noi, a noi",
+       "ipa": "as"
+      },
+      {
+       "id": "v.28",
+       "en": "you",
+       "lv": "vi, voi, a voi",
+       "ipa": "iu:"
+      },
+      {
+       "id": "v.29",
+       "en": "them",
+       "lv": "gli, a loro; li, le, loro",
+       "ipa": "dhem"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "perché (nella risposta)",
+       "ipa": "biKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "today",
+       "lv": "oggi",
+       "ipa": "teDEI"
+      },
+      {
+       "id": "v.32",
+       "en": "buy",
+       "lv": "comprare",
+       "ipa": "bai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatica",
+   "groups": [
+    {
+     "title": "*have to* — dovere",
+     "id": "g-haveto",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*have to* + la forma base del verbo significa «dovere». In italiano si può dire solo «devo studiare», in inglese invece si comincia sempre con la persona: *I have to study*. Dopo *he* e *she* si dice *has to*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have to study",
+       "lv": "io devo studiare"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have to study",
+       "lv": "tu devi studiare"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has to study",
+       "lv": "lui / lei deve studiare"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have to study",
+       "lv": "noi dobbiamo studiare"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have to study",
+       "lv": "voi dovete studiare"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have to study",
+       "lv": "loro devono studiare"
+      },
+      {
+       "id": "g1.7",
+       "en": "Do you have to study?",
+       "lv": "Devi studiare?"
+      }
+     ]
+    },
+    {
+     "title": "*must* — un altro modo per dire «dovere»",
+     "id": "g-must",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "*must* (mast) significa quasi la stessa cosa di *have to*, ma suona più severo. È uguale per tutte le persone e dopo non c’è *to*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I must study.",
+       "lv": "Devo studiare."
+      },
+      {
+       "id": "g2.3",
+       "en": "He must study.",
+       "lv": "Lui deve studiare."
+      },
+      {
+       "id": "g2.4",
+       "lv": "Attenzione alla negazione: *You do not have to come.* — Non sei obbligato a venire. Invece *You must not come.* — Non devi venire (è vietato)."
+      }
+     ]
+    },
+    {
+     "title": "*want to* — volere",
+     "id": "g-want",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Se si vuole fare qualcosa, si dice *want to* + la forma base. Se si vuole una cosa, *to* non c’è: *I want the soup.* — Voglio la minestra."
+      },
+      {
+       "id": "g3.1",
+       "en": "I want to eat",
+       "lv": "io voglio mangiare"
+      },
+      {
+       "id": "g3.2",
+       "en": "you want to eat",
+       "lv": "tu vuoi mangiare"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she wants to eat",
+       "lv": "lui / lei vuole mangiare"
+      },
+      {
+       "id": "g3.4",
+       "en": "we want to eat",
+       "lv": "noi vogliamo mangiare"
+      },
+      {
+       "id": "g3.5",
+       "en": "you want to eat",
+       "lv": "voi volete mangiare"
+      },
+      {
+       "id": "g3.6",
+       "en": "they want to eat",
+       "lv": "loro vogliono mangiare"
+      }
+     ]
+    },
+    {
+     "title": "*like* — piacere",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "In italiano si dice «mi piace la minestra». In inglese la persona a cui piace qualcosa è il soggetto: *I like the soup*, non *me*. La cosa che piace sta dopo *like*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I like the soup.",
+       "lv": "Mi piace la minestra."
+      },
+      {
+       "id": "g4.3",
+       "en": "He does not like the soup.",
+       "lv": "Non gli piace la minestra."
+      },
+      {
+       "id": "g4.4",
+       "en": "We like the flowers.",
+       "lv": "Ci piacciono i fiori."
+      }
+     ]
+    },
+    {
+     "title": "*me*, *you*, *him* ... dopo il verbo",
+     "id": "g-me",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Prima del verbo ci sono *I, you, he, she, it, we, they*. Dopo il verbo ci sono *me, you, him, her, it, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I like him. He likes me.",
+       "lv": "Lui mi piace. Io piaccio a lui."
+      },
+      {
+       "id": "g5.3",
+       "en": "We like her. She likes us.",
+       "lv": "Lei ci piace. Noi piacciamo a lei."
+      },
+      {
+       "id": "g5.4",
+       "en": "You like them. They like you.",
+       "lv": "Loro ti piacciono. Tu piaci a loro."
+      }
+     ]
+    },
+    {
+     "title": "Importante",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "In italiano si dice «devo studiare», «devi scrivere», «deve venire». In inglese in queste frasi si usa *have to* o *must*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I have to study.",
+       "lv": "Devo studiare."
+      },
+      {
+       "id": "g6.3",
+       "en": "You have to write the letter.",
+       "lv": "Devi scrivere la lettera."
+      },
+      {
+       "id": "g6.4",
+       "en": "He has to come today.",
+       "lv": "Oggi lui deve venire."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Pronuncia",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Nelle parole *have to* la v davanti a t di solito suona come f: (häf tu). Nelle parole *has to* la s di solito è sorda come in «sole», non sonora come in «rosa»: (häs tu)."
+      },
+      {
+       "id": "i.2",
+       "lv": "La lettera u nelle parole *study* (STAdi), *us* (as) e *must* (mast) si pronuncia come una a breve."
+      },
+      {
+       "id": "i.3",
+       "lv": "La lettera a nella parola *want* si pronuncia come una o breve: (uont)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Le lettere ea nella parola *eat* si pronunciano come una i lunga: (i:t). Le lettere ou nella parola *soup* si pronunciano come una u lunga: (su:p)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Traduci",
+   "intro": "Dillo in inglese. La risposta appare poi sulla scheda.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Chi vuole studiare con impegno?",
+       "en": "Who wants to study hard?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Tutti gli alunni vogliono studiare con impegno.",
+       "en": "All the pupils want to study hard.",
+       "also": [
+        "All pupils want to study hard."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Chi deve venire oggi?",
+       "en": "Who has to come today?",
+       "also": [
+        "Who must come today?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Devo venire oggi.",
+       "en": "I have to come today.",
+       "also": [
+        "I must come today."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Devi scrivere la lettera.",
+       "en": "You have to write the letter.",
+       "also": [
+        "You have to write a letter.",
+        "You must write the letter.",
+        "You must write a letter."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Chi deve studiare con impegno?",
+       "en": "Who has to study hard?",
+       "also": [
+        "Who must study hard?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Gli alunni devono studiare con impegno.",
+       "en": "The pupils have to study hard.",
+       "also": [
+        "The pupils must study hard."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Non voglio mangiare la minestra perché non mi piace.",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "also": [
+        "I don't want to eat the soup because I don't like it."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Chi vuole mangiare la minestra?",
+       "en": "Who wants to eat the soup?",
+       "also": [
+        "Who wants to eat soup?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ella vuole mangiare la minestra.",
+       "en": "Ella wants to eat the soup.",
+       "also": [
+        "Ella wants to eat soup."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Chi deve leggere il libro?",
+       "en": "Who has to read the book?",
+       "also": [
+        "Who must read the book?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Il fratello deve leggere il libro.",
+       "en": "The brother has to read the book.",
+       "also": [
+        "The brother must read the book."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Non voglio cantare.",
+       "en": "I do not want to sing.",
+       "also": [
+        "I don't want to sing."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Il padre deve comprare un tavolo.",
+       "en": "The father has to buy a table.",
+       "also": [
+        "The father must buy a table."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

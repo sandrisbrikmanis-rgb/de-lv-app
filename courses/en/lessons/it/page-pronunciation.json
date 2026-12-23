@@ -1,0 +1,663 @@
+{
+ "id": "pagePronunciation",
+ "title": "Pronuncia: le vocali e l’accento",
+ "subtitle": "Vocali brevi e lunghe; dittonghi; la vocale non accentata; l’accento",
+ "intro": "In inglese la stessa lettera si può pronunciare in modi diversi. Perciò impara ogni parola insieme alla pronuncia e alla sillaba accentata.",
+ "sections": [
+  {
+   "key": "isie",
+   "title": "Le vocali brevi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "La pronuncia tra parentesi è approssimativa, scritta con lettere italiane. La sillaba accentata è in maiuscolo. Il segno ä è una e molto aperta, quasi una a. La h è un soffio d’aria e si sente, gh è la g dura di «ghiro», sh è sc di «scena», tsh è la c di «cena», dzh è la g di «gelato», zh è la g francese di «garage», z è la s sonora di «rosa», s è sempre la s di «sole». th e dh si pronunciano con la lingua contro i denti superiori: th senza voce, dh con la voce."
+      },
+      {
+       "id": "v.1",
+       "en": "man",
+       "lv": "l’uomo",
+       "ipa": "män"
+      },
+      {
+       "id": "v.2",
+       "en": "bed",
+       "lv": "letto",
+       "ipa": "bed"
+      },
+      {
+       "id": "v.3",
+       "en": "sit",
+       "lv": "stare seduto",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.4",
+       "en": "not",
+       "lv": "non",
+       "ipa": "not"
+      },
+      {
+       "id": "v.5",
+       "en": "clock",
+       "lv": "orologio",
+       "ipa": "klok"
+      },
+      {
+       "id": "v.6",
+       "en": "but",
+       "lv": "ma",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.7",
+       "en": "book",
+       "lv": "il libro",
+       "ipa": "buk"
+      },
+      {
+       "id": "v.8",
+       "lv": "In Gran Bretagna nelle parole *not* e *clock* c’è una o breve e aperta."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "garie",
+   "title": "Le vocali lunghe",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "Le vocali lunghe le scriviamo con i due punti: a:, e:, i:, o:, u:."
+      },
+      {
+       "id": "g.1",
+       "en": "see",
+       "lv": "vedere",
+       "ipa": "si:"
+      },
+      {
+       "id": "g.2",
+       "en": "blue",
+       "lv": "blu",
+       "ipa": "blu:"
+      },
+      {
+       "id": "g.3",
+       "en": "car",
+       "lv": "la macchina, l’automobile",
+       "ipa": "ka:"
+      },
+      {
+       "id": "g.4",
+       "en": "door",
+       "lv": "la porta",
+       "ipa": "do:"
+      },
+      {
+       "id": "g.5",
+       "en": "girl",
+       "lv": "la bambina",
+       "ipa": "ghe:l"
+      },
+      {
+       "id": "g.6",
+       "en": "word",
+       "lv": "parola",
+       "ipa": "ue:d"
+      },
+      {
+       "id": "g.7",
+       "lv": "In Gran Bretagna la r in queste parole non si pronuncia, allunga solo la vocale. Il suono e: nelle parole *girl* e *word* non è proprio una e italiana: la lingua sta al centro della bocca e le labbra non sono arrotondate."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pari",
+   "title": "Il suono cambia il significato",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Queste parole si distinguono solo per la vocale, perciò pronunciale con attenzione."
+      },
+      {
+       "id": "p.1",
+       "en": "ship — sheep",
+       "lv": "nave — pecora",
+       "ipa": "ship — shi:p"
+      },
+      {
+       "id": "p.2",
+       "en": "live — leave",
+       "lv": "vivere — partire",
+       "ipa": "liv — li:v"
+      },
+      {
+       "id": "p.3",
+       "en": "full — fool",
+       "lv": "pieno — sciocco",
+       "ipa": "ful — fu:l"
+      },
+      {
+       "id": "p.4",
+       "en": "man — men",
+       "lv": "l’uomo — gli uomini",
+       "ipa": "män — men"
+      },
+      {
+       "id": "p.5",
+       "en": "cat — cut",
+       "lv": "gatto — tagliare",
+       "ipa": "kät — kat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "I dittonghi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.1",
+       "en": "say",
+       "lv": "dire",
+       "ipa": "sei"
+      },
+      {
+       "id": "w.2",
+       "en": "name",
+       "lv": "parola",
+       "ipa": "neim"
+      },
+      {
+       "id": "w.3",
+       "en": "my",
+       "lv": "mio",
+       "ipa": "mai"
+      },
+      {
+       "id": "w.4",
+       "en": "go",
+       "lv": "andare",
+       "ipa": "gou"
+      },
+      {
+       "id": "w.5",
+       "en": "now",
+       "lv": "ora",
+       "ipa": "nau"
+      },
+      {
+       "id": "w.6",
+       "en": "boy",
+       "lv": "il bambino (maschio), il ragazzo",
+       "ipa": "boi"
+      },
+      {
+       "id": "w.7",
+       "en": "here",
+       "lv": "qui",
+       "ipa": "hia"
+      },
+      {
+       "id": "w.8",
+       "en": "chair",
+       "lv": "la sedia",
+       "ipa": "tshea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "neuzsverts",
+   "title": "La vocale non accentata",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "In una sillaba non accentata la vocale è spesso molto breve e poco chiara, qualunque sia la lettera. Tra parentesi la scriviamo e oppure a."
+      },
+      {
+       "id": "x.1",
+       "en": "about",
+       "lv": "su, riguardo a; circa",
+       "ipa": "eBAUT"
+      },
+      {
+       "id": "x.2",
+       "en": "teacher",
+       "lv": "il maestro, la maestra",
+       "ipa": "TI:tsha"
+      },
+      {
+       "id": "x.3",
+       "en": "banana",
+       "lv": "banana",
+       "ipa": "beNA:na"
+      },
+      {
+       "id": "x.4",
+       "en": "lemon",
+       "lv": "limone",
+       "ipa": "LEmen"
+      },
+      {
+       "id": "x.5",
+       "en": "a cup of tea",
+       "lv": "una tazza di tè",
+       "ipa": "e kap ev ti:"
+      },
+      {
+       "id": "x.6",
+       "lv": "Anche le piccole parole *a*, *the*, *of*, *to*, *and* nella frase di solito si pronunciano brevi e deboli."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "e",
+   "title": "La e muta alla fine di una parola",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.0",
+       "lv": "La lettera e alla fine di una parola di solito non si pronuncia. La vocale che la precede suona spesso come il nome della lettera nell’alfabeto inglese."
+      },
+      {
+       "id": "e.1",
+       "en": "hat — hate",
+       "lv": "cappello — odiare",
+       "ipa": "hät — heit"
+      },
+      {
+       "id": "e.2",
+       "en": "win — wine",
+       "lv": "vincere — vino",
+       "ipa": "uin — uain"
+      },
+      {
+       "id": "e.3",
+       "en": "not — note",
+       "lv": "non — nota",
+       "ipa": "not — nout"
+      },
+      {
+       "id": "e.4",
+       "en": "cut — cute",
+       "lv": "tagliare — carino",
+       "ipa": "kat — kiu:t"
+      },
+      {
+       "id": "e.5",
+       "lv": "Ci sono eccezioni: *come* (kam), *have* (häv), *give* (ghiv), *love* (lav)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "burti",
+   "title": "I gruppi di lettere più frequenti",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.1",
+       "en": "tree, read",
+       "lv": "albero, leggere — ee, ea",
+       "ipa": "tri:, ri:d"
+      },
+      {
+       "id": "b.2",
+       "en": "school, book",
+       "lv": "scuola, libro — oo è lungo o breve",
+       "ipa": "sku:l, buk"
+      },
+      {
+       "id": "b.3",
+       "en": "rain, day",
+       "lv": "pioggia, giorno — ai, ay",
+       "ipa": "rein, dei"
+      },
+      {
+       "id": "b.4",
+       "en": "night, light",
+       "lv": "notte, luce — igh",
+       "ipa": "nait, lait"
+      },
+      {
+       "id": "b.5",
+       "en": "house, brown",
+       "lv": "casa, marrone — ou, ow",
+       "ipa": "haus, braun"
+      },
+      {
+       "id": "b.6",
+       "en": "snow, boat",
+       "lv": "neve, barca — ow, oa",
+       "ipa": "snou, bout"
+      },
+      {
+       "id": "b.7",
+       "en": "draw, autumn",
+       "lv": "disegnare, autunno — aw, au",
+       "ipa": "dro:, O:tem"
+      },
+      {
+       "id": "b.8",
+       "en": "bird, nurse",
+       "lv": "uccello, infermiera — ir, ur",
+       "ipa": "be:d, ne:s"
+      },
+      {
+       "id": "b.9",
+       "lv": "Anche qui ci sono eccezioni: *bread* (bred) — pane, *friend* (frend) — amico."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "La lettera a nelle parole *ask*, *bath*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "In alcune parole frequenti in Gran Bretagna si pronuncia una a lunga, negli Stati Uniti invece una e molto aperta (ä)."
+      },
+      {
+       "id": "a.1",
+       "en": "ask",
+       "lv": "domandare, chiedere",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "a.2",
+       "en": "bath",
+       "lv": "vasca da bagno",
+       "ipa": "ba:th"
+      },
+      {
+       "id": "a.3",
+       "en": "class",
+       "lv": "classe",
+       "ipa": "kla:s"
+      },
+      {
+       "id": "a.4",
+       "en": "dance",
+       "lv": "ballare",
+       "ipa": "da:ns"
+      },
+      {
+       "id": "a.5",
+       "en": "half",
+       "lv": "metà",
+       "ipa": "ha:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Dove cade l’accento?",
+   "groups": [
+    {
+     "title": "1. Nomi e aggettivi di due sillabe",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "L’accento cade di solito sulla prima sillaba, come in molte parole italiane di due sillabe: «casa», «bello»."
+      },
+      {
+       "id": "u1.1",
+       "en": "table",
+       "lv": "il tavolo",
+       "ipa": "TEIbl"
+      },
+      {
+       "id": "u1.2",
+       "en": "garden",
+       "lv": "il giardino",
+       "ipa": "GA:den"
+      },
+      {
+       "id": "u1.3",
+       "en": "happy",
+       "lv": "felice",
+       "ipa": "HÄpi"
+      }
+     ]
+    },
+    {
+     "title": "2. Verbi di due sillabe",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "L’accento cade spesso sulla seconda sillaba, ma non sempre: in *answer* e *listen* cade sulla prima."
+      },
+      {
+       "id": "u2.1",
+       "en": "begin",
+       "lv": "cominciare",
+       "ipa": "biGHIN"
+      },
+      {
+       "id": "u2.2",
+       "en": "forget",
+       "lv": "dimenticare",
+       "ipa": "feGHET"
+      },
+      {
+       "id": "u2.3",
+       "en": "repeat",
+       "lv": "ripetere",
+       "ipa": "riPI:T"
+      }
+     ]
+    },
+    {
+     "title": "3. Parole in -tion e -ic",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "L’accento cade quasi sempre subito prima di questa desinenza."
+      },
+      {
+       "id": "u3.1",
+       "en": "station",
+       "lv": "stazione",
+       "ipa": "STEIshn"
+      },
+      {
+       "id": "u3.2",
+       "en": "information",
+       "lv": "informazione",
+       "ipa": "infeMEIshn"
+      },
+      {
+       "id": "u3.3",
+       "en": "music",
+       "lv": "musica",
+       "ipa": "MIU:zik"
+      }
+     ]
+    },
+    {
+     "title": "4. Parole composte",
+     "items": [
+      {
+       "id": "u4.0",
+       "lv": "Nei nomi formati da due parole l’accento cade di solito sulla prima parte."
+      },
+      {
+       "id": "u4.1",
+       "en": "bedroom",
+       "lv": "camera da letto",
+       "ipa": "BEDru:m"
+      },
+      {
+       "id": "u4.2",
+       "en": "homework",
+       "lv": "compiti per casa",
+       "ipa": "HOUMue:k"
+      }
+     ]
+    },
+    {
+     "title": "5. L’accento cambia il significato",
+     "items": [
+      {
+       "id": "u5.1",
+       "en": "a present — to present",
+       "lv": "regalo — presentare, consegnare",
+       "ipa": "e PREznt — tu priZENT"
+      },
+      {
+       "id": "u5.2",
+       "en": "a record — to record",
+       "lv": "record; registrazione — registrare",
+       "ipa": "e REko:d — tu riKO:D"
+      },
+      {
+       "id": "u5.3",
+       "en": "thirteen — thirty",
+       "lv": "tredici — trenta",
+       "ipa": "the:TI:N — THE:ti"
+      },
+      {
+       "id": "u5.4",
+       "lv": "In inglese l’accento non si scrive e le regole hanno eccezioni. Impara l’accento insieme alla parola."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gbusa",
+   "title": "In Gran Bretagna e negli Stati Uniti",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.0",
+       "lv": "Le differenze più importanti tra la pronuncia britannica e quella americana. Sono corrette tutte e due, ma scegline una."
+      },
+      {
+       "id": "z.1",
+       "en": "door",
+       "lv": "porta: in Gran Bretagna (do:), negli Stati Uniti (do:r)"
+      },
+      {
+       "id": "z.2",
+       "en": "not",
+       "lv": "non: in Gran Bretagna (not), negli Stati Uniti (na:t)"
+      },
+      {
+       "id": "z.3",
+       "en": "ask",
+       "lv": "domandare: in Gran Bretagna (a:sk), negli Stati Uniti (äsk)"
+      },
+      {
+       "id": "z.4",
+       "en": "new",
+       "lv": "nuovo: in Gran Bretagna (niu:), negli Stati Uniti (nu:)"
+      },
+      {
+       "id": "z.5",
+       "en": "water",
+       "lv": "acqua: in Gran Bretagna (UO:ta), negli Stati Uniti (UO:der)"
+      },
+      {
+       "id": "z.6",
+       "en": "tomato",
+       "lv": "pomodoro: in Gran Bretagna (teMA:tou), negli Stati Uniti (teMEIdou)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Note di pronuncia delle lezioni 1 e 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "*come* (kam): qui la lettera o si pronuncia come una a breve, la e finale non si pronuncia."
+      },
+      {
+       "id": "l.2",
+       "lv": "*go* (gou), ma *do* (du:): una sola lettera, due suoni."
+      },
+      {
+       "id": "l.3",
+       "lv": "*goes* (gouz), ma *does* (daz)."
+      },
+      {
+       "id": "l.4",
+       "lv": "*work* (ue:k): or dopo w spesso si pronuncia come una e lunga."
+      },
+      {
+       "id": "l.5",
+       "lv": "*ask* (a:sk) e *answer* (A:Nsa): a lunga. La lettera w nella parola *answer* non si pronuncia."
+      },
+      {
+       "id": "l.6",
+       "lv": "*draw* (dro:): aw si pronuncia come una o lunga."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Riepilogo",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "La lunghezza e il suono della vocale cambiano il significato: *ship* — *sheep*, *man* — *men*."
+      },
+      {
+       "id": "s.2",
+       "lv": "La vocale non accentata si pronuncia breve e poco chiara: *about*, *teacher*."
+      },
+      {
+       "id": "s.3",
+       "lv": "La e muta finale cambia la vocale precedente: *hat* — *hate*."
+      },
+      {
+       "id": "s.4",
+       "lv": "Nei nomi l’accento è più spesso all’inizio, nei verbi spesso è sulla seconda sillaba."
+      },
+      {
+       "id": "s.5",
+       "lv": "In Gran Bretagna la r dopo una vocale non si pronuncia, se non segue un’altra vocale: *car* (ka:), *door* (do:)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
