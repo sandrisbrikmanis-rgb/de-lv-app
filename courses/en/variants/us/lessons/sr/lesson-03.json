@@ -1,0 +1,83 @@
+{
+ "d.1": {
+  "en": "Who is doing math and drawing? We are doing math and drawing."
+ },
+ "d.6": {
+  "en": "What is there? There is a notebook there."
+ },
+ "d.10": {
+  "en": "What is the notebook like? The notebook is thin."
+ },
+ "v.2": {
+  "ipa": "wat"
+ },
+ "v.3": {
+  "ipa": "hir"
+ },
+ "v.4": {
+  "ipa": "dher"
+ },
+ "v.9": {
+  "ipa": "dher iz"
+ },
+ "v.10": {
+  "ipa": "iz dher e buk hir"
+ },
+ "v.15": {
+  "ipa": "dhe PIKčer"
+ },
+ "v.16": {
+  "ipa": "e PIKčer"
+ },
+ "v.17": {
+  "ipa": "dhe bo:rd"
+ },
+ "v.18": {
+  "ipa": "e bo:rd"
+ },
+ "v.19": {
+  "ipa": "wat iz it lajk"
+ },
+ "v.22": {
+  "en": "the notebook",
+  "ipa": "dhe NOUTbuk"
+ },
+ "v.23": {
+  "en": "a notebook",
+  "ipa": "e NOUTbuk"
+ },
+ "i.1": {
+  "lv": "Slova th označavaju dva glasa. Vrh jezika je u oba slučaja uz gornje zube. Bezvučno: *thick* (thik), *thin* (thin). Zvučno: *the* (dhe), *there* (dher)."
+ },
+ "i.2": {
+  "lv": "Slovo h na početku reči obično se izgovara, ali samo kao lak izdah, mekše od srpskog h: *here* (hir), *hang* (häng). U reči *who* slovo w se ne izgovara: (hu:)."
+ },
+ "i.4": {
+  "lv": "Slovo r se u američkom izgovoru uvek čuje: *here* (hir), *board* (bo:rd), *there is* (dher iz)."
+ },
+ "g2.5": {
+  "en": "an eraser — some erasers",
+  "lv": "*an* se koristi ispred samoglasnika: gumica — nekoliko gumica"
+ },
+ "t.1": {
+  "en": "Are you doing math?"
+ },
+ "t.2": {
+  "en": "No, I am not doing math; I am drawing.",
+  "also": [
+   "No, I'm not doing math; I'm drawing."
+  ]
+ },
+ "t.10": {
+  "en": "The notebook is thin."
+ },
+ "t.15": {
+  "en": "Is there a notebook there?"
+ },
+ "t.16": {
+  "en": "Yes, there is a notebook there.",
+  "also": [
+   "Yes, there's a notebook there."
+  ]
+ }
+}

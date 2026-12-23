@@ -1,0 +1,663 @@
+{
+ "id": "pagePronunciation",
+ "title": "Izgovor: samoglasnici i naglasak",
+ "subtitle": "Kratki i dugi samoglasnici; diftonzi; nenaglašeni samoglasnik; naglasak",
+ "intro": "U engleskom jeziku isto slovo može da se izgovara različito. Zato svaku reč uči zajedno sa izgovorom i naglašenim slogom.",
+ "sections": [
+  {
+   "key": "isie",
+   "title": "Kratki samoglasnici",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Izgovor u zagradama je približan, zapisan srpskim slovima. Naglašeni slog je napisan velikim slovima. Znak ä je široko e, između srpskog e i a, sa šire otvorenim ustima. Znak w je kratko u sa zaobljenim usnama, h je samo lak izdah, a th (bezvučno) i dh (zvučno) izgovaraju se vrhom jezika uz gornje zube."
+      },
+      {
+       "id": "v.1",
+       "en": "man",
+       "lv": "muškarac",
+       "ipa": "män"
+      },
+      {
+       "id": "v.2",
+       "en": "bed",
+       "lv": "krevet",
+       "ipa": "bed"
+      },
+      {
+       "id": "v.3",
+       "en": "sit",
+       "lv": "sedeti",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.4",
+       "en": "not",
+       "lv": "ne (uz glagol)",
+       "ipa": "not"
+      },
+      {
+       "id": "v.5",
+       "en": "clock",
+       "lv": "sat (na zidu ili stolu)",
+       "ipa": "klok"
+      },
+      {
+       "id": "v.6",
+       "en": "but",
+       "lv": "ali",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.7",
+       "en": "book",
+       "lv": "knjiga",
+       "ipa": "buk"
+      },
+      {
+       "id": "v.8",
+       "lv": "U Velikoj Britaniji je u rečima *not* i *clock* kratko, otvoreno o."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "garie",
+   "title": "Dugi samoglasnici",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "Duge samoglasnike pišemo sa dvotačkom: a:, e:, i:, o:, u:. Dvotačka nije znak interpunkcije, ona samo pokazuje da glas traje duže."
+      },
+      {
+       "id": "g.1",
+       "en": "see",
+       "lv": "videti",
+       "ipa": "si:"
+      },
+      {
+       "id": "g.2",
+       "en": "blue",
+       "lv": "plav",
+       "ipa": "blu:"
+      },
+      {
+       "id": "g.3",
+       "en": "car",
+       "lv": "automobil",
+       "ipa": "ka:"
+      },
+      {
+       "id": "g.4",
+       "en": "door",
+       "lv": "vrata",
+       "ipa": "do:"
+      },
+      {
+       "id": "g.5",
+       "en": "girl",
+       "lv": "devojčica",
+       "ipa": "ge:l"
+      },
+      {
+       "id": "g.6",
+       "en": "word",
+       "lv": "reč",
+       "ipa": "we:d"
+      },
+      {
+       "id": "g.7",
+       "lv": "U Velikoj Britaniji se r u ovim rečima ne izgovara, ono samo produžava samoglasnik. Glas e: u rečima *girl* i *word* nije sasvim isti kao srpsko dugo e: jezik je u sredini usta, a usne nisu zaobljene."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pari",
+   "title": "Glas menja značenje",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Ove reči se razlikuju samo po samoglasniku, zato ih pažljivo izgovaraj."
+      },
+      {
+       "id": "p.1",
+       "en": "ship — sheep",
+       "lv": "brod — ovca",
+       "ipa": "šip — ši:p"
+      },
+      {
+       "id": "p.2",
+       "en": "live — leave",
+       "lv": "živeti — otići",
+       "ipa": "liv — li:v"
+      },
+      {
+       "id": "p.3",
+       "en": "full — fool",
+       "lv": "pun — budala",
+       "ipa": "ful — fu:l"
+      },
+      {
+       "id": "p.4",
+       "en": "man — men",
+       "lv": "muškarac — muškarci",
+       "ipa": "män — men"
+      },
+      {
+       "id": "p.5",
+       "en": "cat — cut",
+       "lv": "mačka — seći",
+       "ipa": "kät — kat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Diftonzi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.1",
+       "en": "say",
+       "lv": "reći, kazati",
+       "ipa": "sej"
+      },
+      {
+       "id": "w.2",
+       "en": "name",
+       "lv": "reč",
+       "ipa": "nejm"
+      },
+      {
+       "id": "w.3",
+       "en": "my",
+       "lv": "moj",
+       "ipa": "maj"
+      },
+      {
+       "id": "w.4",
+       "en": "go",
+       "lv": "ići",
+       "ipa": "gou"
+      },
+      {
+       "id": "w.5",
+       "en": "now",
+       "lv": "sada",
+       "ipa": "nau"
+      },
+      {
+       "id": "w.6",
+       "en": "boy",
+       "lv": "dečak",
+       "ipa": "boj"
+      },
+      {
+       "id": "w.7",
+       "en": "here",
+       "lv": "ovde",
+       "ipa": "hia"
+      },
+      {
+       "id": "w.8",
+       "en": "chair",
+       "lv": "stolica",
+       "ipa": "čea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "neuzsverts",
+   "title": "Nenaglašeni samoglasnik",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "U nenaglašenom slogu samoglasnik je često veoma kratak i nejasan, koje god slovo da je. U zagradama ga pišemo kao e ili a."
+      },
+      {
+       "id": "x.1",
+       "en": "about",
+       "lv": "o; otprilike",
+       "ipa": "eBAUT"
+      },
+      {
+       "id": "x.2",
+       "en": "teacher",
+       "lv": "učitelj, učiteljica",
+       "ipa": "TI:ča"
+      },
+      {
+       "id": "x.3",
+       "en": "banana",
+       "lv": "banana",
+       "ipa": "beNA:na"
+      },
+      {
+       "id": "x.4",
+       "en": "lemon",
+       "lv": "limun",
+       "ipa": "LEmen"
+      },
+      {
+       "id": "x.5",
+       "en": "a cup of tea",
+       "lv": "šolja čaja",
+       "ipa": "e kap ev ti:"
+      },
+      {
+       "id": "x.6",
+       "lv": "I male reči *a*, *the*, *of*, *to*, *and* u rečenici se obično izgovaraju kratko i slabo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "e",
+   "title": "Nemo e na kraju reči",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.0",
+       "lv": "Slovo e na kraju reči obično se ne izgovara. Samoglasnik ispred njega često zvuči isto kao ime tog slova u engleskoj abecedi."
+      },
+      {
+       "id": "e.1",
+       "en": "hat — hate",
+       "lv": "šešir — mrzeti",
+       "ipa": "hät — hejt"
+      },
+      {
+       "id": "e.2",
+       "en": "win — wine",
+       "lv": "pobediti — vino",
+       "ipa": "win — wajn"
+      },
+      {
+       "id": "e.3",
+       "en": "not — note",
+       "lv": "ne — beleška",
+       "ipa": "not — nout"
+      },
+      {
+       "id": "e.4",
+       "en": "cut — cute",
+       "lv": "seći — sladak, dražestan",
+       "ipa": "kat — kju:t"
+      },
+      {
+       "id": "e.5",
+       "lv": "Postoje izuzeci: *come* (kam), *have* (häv), *give* (giv), *love* (lav)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "burti",
+   "title": "Najčešći spojevi slova",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.1",
+       "en": "tree, read",
+       "lv": "drvo, čitati — ee, ea",
+       "ipa": "tri:, ri:d"
+      },
+      {
+       "id": "b.2",
+       "en": "school, book",
+       "lv": "škola, knjiga — oo je dugo ili kratko",
+       "ipa": "sku:l, buk"
+      },
+      {
+       "id": "b.3",
+       "en": "rain, day",
+       "lv": "kiša, dan — ai, ay",
+       "ipa": "rejn, dej"
+      },
+      {
+       "id": "b.4",
+       "en": "night, light",
+       "lv": "noć, svetlost — igh",
+       "ipa": "najt, lajt"
+      },
+      {
+       "id": "b.5",
+       "en": "house, brown",
+       "lv": "kuća, braon — ou, ow",
+       "ipa": "haus, braun"
+      },
+      {
+       "id": "b.6",
+       "en": "snow, boat",
+       "lv": "sneg, čamac — ow, oa",
+       "ipa": "snou, bout"
+      },
+      {
+       "id": "b.7",
+       "en": "draw, autumn",
+       "lv": "crtati, jesen — aw, au",
+       "ipa": "dro:, O:tem"
+      },
+      {
+       "id": "b.8",
+       "en": "bird, nurse",
+       "lv": "ptica, medicinska sestra — ir, ur",
+       "ipa": "be:d, ne:s"
+      },
+      {
+       "id": "b.9",
+       "lv": "I ovde ima izuzetaka: *bread* (bred) — hleb, *friend* (frend) — prijatelj."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Slovo a u rečima *ask*, *bath*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "U više čestih reči u Velikoj Britaniji se kaže dugo a (a:), a u SAD — široko e (ä)."
+      },
+      {
+       "id": "a.1",
+       "en": "ask",
+       "lv": "pitati",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "a.2",
+       "en": "bath",
+       "lv": "kada",
+       "ipa": "ba:th"
+      },
+      {
+       "id": "a.3",
+       "en": "class",
+       "lv": "razred",
+       "ipa": "kla:s"
+      },
+      {
+       "id": "a.4",
+       "en": "dance",
+       "lv": "plesati",
+       "ipa": "da:ns"
+      },
+      {
+       "id": "a.5",
+       "en": "half",
+       "lv": "polovina",
+       "ipa": "ha:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Gde je naglasak?",
+   "groups": [
+    {
+     "title": "1. Imenice i pridevi sa dva sloga",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Naglasak je obično na prvom slogu."
+      },
+      {
+       "id": "u1.1",
+       "en": "table",
+       "lv": "sto",
+       "ipa": "TEJbl"
+      },
+      {
+       "id": "u1.2",
+       "en": "garden",
+       "lv": "bašta",
+       "ipa": "GA:den"
+      },
+      {
+       "id": "u1.3",
+       "en": "happy",
+       "lv": "srećan",
+       "ipa": "HÄpi"
+      }
+     ]
+    },
+    {
+     "title": "2. Glagoli sa dva sloga",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Naglasak je često na drugom slogu, ali ne uvek: *answer* i *listen* imaju ga na prvom."
+      },
+      {
+       "id": "u2.1",
+       "en": "begin",
+       "lv": "početi",
+       "ipa": "biGIN"
+      },
+      {
+       "id": "u2.2",
+       "en": "forget",
+       "lv": "zaboraviti",
+       "ipa": "feGET"
+      },
+      {
+       "id": "u2.3",
+       "en": "repeat",
+       "lv": "ponoviti",
+       "ipa": "riPI:T"
+      }
+     ]
+    },
+    {
+     "title": "3. Reči na -tion i -ic",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Naglasak je gotovo uvek neposredno ispred tog nastavka."
+      },
+      {
+       "id": "u3.1",
+       "en": "station",
+       "lv": "stanica",
+       "ipa": "STEJšn"
+      },
+      {
+       "id": "u3.2",
+       "en": "information",
+       "lv": "informacija",
+       "ipa": "infeMEJšn"
+      },
+      {
+       "id": "u3.3",
+       "en": "music",
+       "lv": "muzika",
+       "ipa": "MJU:zik"
+      }
+     ]
+    },
+    {
+     "title": "4. Složenice",
+     "items": [
+      {
+       "id": "u4.0",
+       "lv": "U imenicama sastavljenim od dve reči naglasak je obično na prvom delu."
+      },
+      {
+       "id": "u4.1",
+       "en": "bedroom",
+       "lv": "spavaća soba",
+       "ipa": "BEDru:m"
+      },
+      {
+       "id": "u4.2",
+       "en": "homework",
+       "lv": "domaći zadatak",
+       "ipa": "HOUMwe:k"
+      }
+     ]
+    },
+    {
+     "title": "5. Naglasak menja značenje",
+     "items": [
+      {
+       "id": "u5.1",
+       "en": "a present — to present",
+       "lv": "poklon — predstaviti, uručiti",
+       "ipa": "e PREznt — tu priZENT"
+      },
+      {
+       "id": "u5.2",
+       "en": "a record — to record",
+       "lv": "rekord; snimak — snimiti",
+       "ipa": "e REko:d — tu riKO:D"
+      },
+      {
+       "id": "u5.3",
+       "en": "thirteen — thirty",
+       "lv": "trinaest — trideset",
+       "ipa": "the:TI:N — THE:ti"
+      },
+      {
+       "id": "u5.4",
+       "lv": "U engleskom jeziku se naglasak ne obeležava, a pravila imaju izuzetke. Naglasak uči zajedno s rečju."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gbusa",
+   "title": "U Velikoj Britaniji i SAD",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.0",
+       "lv": "Najvažnije razlike između britanskog i američkog izgovora. Oba su pravilna, ali izaberi jedan."
+      },
+      {
+       "id": "z.1",
+       "en": "door",
+       "lv": "vrata: u Velikoj Britaniji (do:), u SAD (do:r)"
+      },
+      {
+       "id": "z.2",
+       "en": "not",
+       "lv": "ne: u Velikoj Britaniji (not), u SAD (na:t)"
+      },
+      {
+       "id": "z.3",
+       "en": "ask",
+       "lv": "pitati: u Velikoj Britaniji (a:sk), u SAD (äsk)"
+      },
+      {
+       "id": "z.4",
+       "en": "new",
+       "lv": "nov: u Velikoj Britaniji (nju:), u SAD (nu:)"
+      },
+      {
+       "id": "z.5",
+       "en": "water",
+       "lv": "voda: u Velikoj Britaniji (WO:ta), u SAD (WO:der)"
+      },
+      {
+       "id": "z.6",
+       "en": "tomato",
+       "lv": "paradajz: u Velikoj Britaniji (teMA:tou), u SAD (teMEJdou)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Napomene o izgovoru iz 1. i 2. lekcije",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "*come* (kam): slovo o ovde zvuči kao kratko a, a krajnje e se ne izgovara."
+      },
+      {
+       "id": "l.2",
+       "lv": "*go* (gou), ali *do* (du:): jedno slovo, dva glasa."
+      },
+      {
+       "id": "l.3",
+       "lv": "*goes* (gouz), ali *does* (daz)."
+      },
+      {
+       "id": "l.4",
+       "lv": "*work* (we:k): or iza w često zvuči kao dugo e (e:)."
+      },
+      {
+       "id": "l.5",
+       "lv": "*ask* (a:sk) i *answer* (A:Nsa): dugo a (a:). Slovo w u reči *answer* se ne izgovara."
+      },
+      {
+       "id": "l.6",
+       "lv": "*draw* (dro:): aw zvuči kao dugo o (o:)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Pregled",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "Dužina i boja samoglasnika menjaju značenje: *ship* — *sheep*, *man* — *men*."
+      },
+      {
+       "id": "s.2",
+       "lv": "Nenaglašeni samoglasnik izgovara se kratko i nejasno: *about*, *teacher*."
+      },
+      {
+       "id": "s.3",
+       "lv": "Nemo e na kraju menja prethodni samoglasnik: *hat* — *hate*."
+      },
+      {
+       "id": "s.4",
+       "lv": "U imenicama je naglasak češće na početku, a u glagolima često na drugom slogu."
+      },
+      {
+       "id": "s.5",
+       "lv": "U Velikoj Britaniji se r iza samoglasnika ne izgovara ako ne sledi drugi samoglasnik: *car* (ka:), *door* (do:)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1029 @@
+{
+ "id": "lesson13",
+ "title": "Lekcija 13",
+ "subtitle": "The body — delovi tela, gimnastika, every / each / both i množina",
+ "intro": "Trinaesta lekcija: telo, delovi tela, gimnastika, every, each i both, množina.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Čitanje",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
+       "lv": "Čovek ima glavu, vrat, trup, dve ruke, dve šake, dve noge i dva stopala."
+      },
+      {
+       "id": "d.2",
+       "en": "What is the head like? The head is round.",
+       "lv": "Kakva je glava? Glava je okrugla."
+      },
+      {
+       "id": "d.3",
+       "en": "The neck is short.",
+       "lv": "Vrat je kratak."
+      },
+      {
+       "id": "d.4",
+       "en": "The torso is long.",
+       "lv": "Trup je dug."
+      },
+      {
+       "id": "d.5",
+       "en": "The arm is long too.",
+       "lv": "I ruka je duga."
+      },
+      {
+       "id": "d.6",
+       "en": "The hand is small.",
+       "lv": "Šaka je mala."
+      },
+      {
+       "id": "d.7",
+       "en": "The leg is thick.",
+       "lv": "Noga je debela."
+      },
+      {
+       "id": "d.8",
+       "en": "The foot is thin.",
+       "lv": "Stopalo je tanko."
+      },
+      {
+       "id": "d.9",
+       "en": "The chest is in front, but the back is behind.",
+       "lv": "Grudi su napred, a leđa su pozadi."
+      },
+      {
+       "id": "d.10",
+       "en": "Each hand has five fingers.",
+       "lv": "Svaka šaka ima pet prstiju."
+      },
+      {
+       "id": "d.11",
+       "en": "Both hands together have ten fingers.",
+       "lv": "Obe šake zajedno imaju deset prstiju."
+      },
+      {
+       "id": "d.12",
+       "en": "Each foot has five toes.",
+       "lv": "Svako stopalo ima pet prstiju."
+      },
+      {
+       "id": "d.13",
+       "en": "Both feet together have ten toes.",
+       "lv": "Oba stopala zajedno imaju deset prstiju."
+      },
+      {
+       "id": "d.14",
+       "en": "Every finger and every toe has a nail.",
+       "lv": "Svaki prst na ruci i na nozi ima nokat."
+      },
+      {
+       "id": "d.15",
+       "en": "I often cut and clean my nails.",
+       "lv": "Često sečem i čistim nokte."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Reči",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the body",
+       "lv": "telo",
+       "ipa": "dhe BODi"
+      },
+      {
+       "id": "v.2",
+       "en": "the person",
+       "lv": "čovek",
+       "ipa": "dhe PE:sen"
+      },
+      {
+       "id": "v.3",
+       "en": "the head",
+       "lv": "glava",
+       "ipa": "dhe hed"
+      },
+      {
+       "id": "v.4",
+       "en": "the neck",
+       "lv": "vrat",
+       "ipa": "dhe nek"
+      },
+      {
+       "id": "v.5",
+       "en": "the torso",
+       "lv": "trup",
+       "ipa": "dhe TO:sou"
+      },
+      {
+       "id": "v.6",
+       "en": "the arm",
+       "lv": "ruka",
+       "ipa": "dhi: a:m"
+      },
+      {
+       "id": "v.7",
+       "en": "the hand, the hands",
+       "lv": "šaka, šake",
+       "ipa": "dhe händ, dhe händz"
+      },
+      {
+       "id": "v.8",
+       "en": "the leg, the legs",
+       "lv": "noga, noge",
+       "ipa": "dhe leg, dhe legz"
+      },
+      {
+       "id": "v.9",
+       "en": "the foot, the feet",
+       "lv": "stopalo, stopala",
+       "ipa": "dhe fut, dhe fi:t"
+      },
+      {
+       "id": "v.10",
+       "en": "round",
+       "lv": "okrugao",
+       "ipa": "raund"
+      },
+      {
+       "id": "v.11",
+       "en": "long",
+       "lv": "dug",
+       "ipa": "long"
+      },
+      {
+       "id": "v.12",
+       "en": "short",
+       "lv": "kratak",
+       "ipa": "šo:t"
+      },
+      {
+       "id": "v.13",
+       "en": "thick",
+       "lv": "debeo",
+       "ipa": "thik"
+      },
+      {
+       "id": "v.14",
+       "en": "thin",
+       "lv": "tanak",
+       "ipa": "thin"
+      },
+      {
+       "id": "v.15",
+       "en": "the chest",
+       "lv": "grudi",
+       "ipa": "dhe čest"
+      },
+      {
+       "id": "v.16",
+       "en": "in front",
+       "lv": "napred",
+       "ipa": "in frant"
+      },
+      {
+       "id": "v.17",
+       "en": "the back",
+       "lv": "leđa",
+       "ipa": "dhe bäk"
+      },
+      {
+       "id": "v.18",
+       "en": "behind",
+       "lv": "pozadi",
+       "ipa": "biHAJND"
+      },
+      {
+       "id": "v.19",
+       "en": "where?",
+       "lv": "gde?",
+       "ipa": "wea"
+      },
+      {
+       "id": "v.20",
+       "en": "every, each",
+       "lv": "svaki, svaka",
+       "ipa": "EVri, i:č"
+      },
+      {
+       "id": "v.21",
+       "en": "the finger",
+       "lv": "prst",
+       "ipa": "dhe FINGga"
+      },
+      {
+       "id": "v.22",
+       "en": "the toe",
+       "lv": "nožni prst",
+       "ipa": "dhe tou"
+      },
+      {
+       "id": "v.23",
+       "en": "both",
+       "lv": "oba, obe",
+       "ipa": "bouth"
+      },
+      {
+       "id": "v.24",
+       "en": "the nail, the nails",
+       "lv": "nokat, nokti",
+       "ipa": "dhe nejl, dhe nejlz"
+      },
+      {
+       "id": "v.25",
+       "en": "cut",
+       "lv": "seći, odseći",
+       "ipa": "kat"
+      },
+      {
+       "id": "v.26",
+       "en": "clean",
+       "lv": "čistiti",
+       "ipa": "kli:n"
+      },
+      {
+       "id": "v.27",
+       "en": "do exercises",
+       "lv": "vežbati, baviti se gimnastikom",
+       "ipa": "du: EKsesajziz"
+      },
+      {
+       "id": "v.28",
+       "en": "raise",
+       "lv": "dizati",
+       "ipa": "rejz"
+      },
+      {
+       "id": "v.29",
+       "en": "take a step",
+       "lv": "napraviti korak",
+       "ipa": "tejk e step"
+      },
+      {
+       "id": "v.30",
+       "en": "the step",
+       "lv": "korak",
+       "ipa": "dhe step"
+      },
+      {
+       "id": "v.31",
+       "en": "stay",
+       "lv": "ostati",
+       "ipa": "stej"
+      },
+      {
+       "id": "v.32",
+       "en": "turn round",
+       "lv": "okrenuti se",
+       "ipa": "te:n raund"
+      },
+      {
+       "id": "v.33",
+       "en": "stretch out",
+       "lv": "ispružiti",
+       "ipa": "streč aut"
+      },
+      {
+       "id": "v.34",
+       "en": "lower",
+       "lv": "spustiti",
+       "ipa": "LOUa"
+      },
+      {
+       "id": "v.35",
+       "en": "turn",
+       "lv": "okretati, okrenuti",
+       "ipa": "te:n"
+      },
+      {
+       "id": "v.36",
+       "en": "to the left",
+       "lv": "nalevo",
+       "ipa": "tu dhe left"
+      },
+      {
+       "id": "v.37",
+       "en": "to the right",
+       "lv": "nadesno",
+       "ipa": "tu dhe rajt"
+      },
+      {
+       "id": "v.38",
+       "en": "hold",
+       "lv": "držati",
+       "ipa": "hould"
+      },
+      {
+       "id": "v.39",
+       "en": "straight",
+       "lv": "prav; pravo",
+       "ipa": "strejt"
+      },
+      {
+       "id": "v.40",
+       "en": "breathe",
+       "lv": "disati",
+       "ipa": "bri:dh"
+      },
+      {
+       "id": "v.41",
+       "en": "deeply",
+       "lv": "duboko",
+       "ipa": "DI:Pli"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovor",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Slova th izgovaraju se na dva načina. U rečima *thick* (thik), *thin* (thin) i *both* (bouth) glas je bezvučan, a u reči *breathe* (bri:dh) — zvučan."
+      },
+      {
+       "id": "i.2",
+       "lv": "Slova ea često se izgovaraju kao dugo i (i:): *clean* (kli:n), *each* (i:č), *breathe* (bri:dh). Ali *head* ima kratko e: (hed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Slova oo u reči *foot* izgovaraju se kao kratko u: (fut). U množini je dugo i (i:): *feet* (fi:t)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Slova gh se ne izgovaraju: *right* (rajt), *straight* (strejt)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Glagoli od dva dela",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Neki glagoli imaju drugi deo, na primer *out*, *up*, *down*. On ne sme da se izostavi, jer često menja značenje. Nastavak za lice -s dodaje se prvom delu."
+      },
+      {
+       "id": "g1.2",
+       "en": "stretch out — I stretch out, he stretches out",
+       "lv": "ispružiti — ja ispružam, on ispruža"
+      },
+      {
+       "id": "g1.3",
+       "en": "stand up — I stand up, he stands up",
+       "lv": "ustati — ja ustajem, on ustaje"
+      },
+      {
+       "id": "g1.4",
+       "en": "sit down — I sit down, he sits down",
+       "lv": "sesti — ja sedam, on seda"
+      },
+      {
+       "id": "g1.5",
+       "lv": "Iza ch nastavak je -es: *stretch* → *stretches*."
+      }
+     ]
+    },
+    {
+     "title": "*turn round* — okrenuti se",
+     "id": "g-turn",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Srpsko „okrenuti se“ je povratni glagol. Na engleskom nikakvo „se“ nije potrebno."
+      },
+      {
+       "id": "g2.1",
+       "en": "I turn round",
+       "lv": "ja se okrećem"
+      },
+      {
+       "id": "g2.2",
+       "en": "you turn round",
+       "lv": "ti se okrećeš"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she turns round",
+       "lv": "on / ona se okreće"
+      },
+      {
+       "id": "g2.4",
+       "en": "we turn round",
+       "lv": "mi se okrećemo"
+      },
+      {
+       "id": "g2.5",
+       "en": "you turn round",
+       "lv": "vi se okrećete"
+      },
+      {
+       "id": "g2.6",
+       "en": "they turn round",
+       "lv": "oni / one se okreću"
+      }
+     ]
+    },
+    {
+     "title": "Zapovest sa *turn round*",
+     "id": "g-pav1",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "Turn round!",
+       "lv": "Okreni se!"
+      },
+      {
+       "id": "g3.2",
+       "en": "Turn round!",
+       "lv": "Okrenite se! (prijateljima)"
+      },
+      {
+       "id": "g3.3",
+       "en": "Mrs Miller, please turn round!",
+       "lv": "Gospođo Miller, molim Vas, okrenite se!"
+      }
+     ]
+    },
+    {
+     "title": "*breathe* — disati",
+     "id": "g-breathe",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "I breathe",
+       "lv": "ja dišem"
+      },
+      {
+       "id": "g4.2",
+       "en": "you breathe",
+       "lv": "ti dišeš"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she breathes",
+       "lv": "on / ona diše"
+      },
+      {
+       "id": "g4.4",
+       "en": "we breathe",
+       "lv": "mi dišemo"
+      },
+      {
+       "id": "g4.5",
+       "en": "you breathe",
+       "lv": "vi dišete"
+      },
+      {
+       "id": "g4.6",
+       "en": "they breathe",
+       "lv": "oni / one dišu"
+      }
+     ]
+    },
+    {
+     "title": "Zapovest sa *breathe*",
+     "id": "g-pav2",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Paul, breathe deeply!",
+       "lv": "Paule, diši duboko!"
+      },
+      {
+       "id": "g5.2",
+       "en": "Paul and Frank, breathe deeply!",
+       "lv": "Paule i Frank, dišite duboko!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Mrs Miller, please breathe deeply!",
+       "lv": "Gospođo Miller, molim Vas, dišite duboko!"
+      }
+     ]
+    },
+    {
+     "title": "Delovi tela sa *my*, *your*, *his*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Na srpskom kažemo „dižem ruku“. Na engleskom se obično kaže i čija je to ruka: *my* — moja, *your* — tvoja, vaša, *his* — njegova, *her* — njena, *our* — naša, *their* — njihova."
+      },
+      {
+       "id": "g6.2",
+       "en": "I raise my hand.",
+       "lv": "Dižem ruku."
+      },
+      {
+       "id": "g6.3",
+       "en": "He raises his hand.",
+       "lv": "On diže ruku."
+      },
+      {
+       "id": "g6.4",
+       "en": "We cut our nails.",
+       "lv": "Sečemo nokte."
+      }
+     ]
+    },
+    {
+     "title": "*every*, *each* i *both*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*every* i *each* znače „svaki“. Iza njih je imenica u jednini. *each* se kaže kad se misli na svakog posebno ili kad ih je samo dvoje; *every* — za sve u većoj grupi."
+      },
+      {
+       "id": "g7.2",
+       "en": "every finger, each hand, each foot",
+       "lv": "svaki prst, svaka šaka, svako stopalo"
+      },
+      {
+       "id": "g7.3",
+       "lv": "*both* znači „oba, obe“. Iza toga je imenica u množini: *both hands* — obe šake."
+      },
+      {
+       "id": "g7.4",
+       "lv": "„Svi“ je *all*: *all the fingers* — svi prsti."
+      }
+     ]
+    },
+    {
+     "title": "Množina na -s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "the arm — the arms",
+       "lv": "ruka — ruke"
+      },
+      {
+       "id": "g8.2",
+       "en": "the hand — the hands",
+       "lv": "šaka — šake"
+      },
+      {
+       "id": "g8.3",
+       "en": "the leg — the legs",
+       "lv": "noga — noge"
+      },
+      {
+       "id": "g8.4",
+       "en": "the toe — the toes",
+       "lv": "nožni prst — nožni prsti"
+      }
+     ]
+    },
+    {
+     "title": "Nepravilna množina",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Nekim rečima se ne dodaje -s, nego se menja sama reč. One moraju da se nauče."
+      },
+      {
+       "id": "g9.2",
+       "en": "the foot — the feet",
+       "lv": "stopalo — stopala"
+      },
+      {
+       "id": "g9.3",
+       "en": "the tooth — the teeth",
+       "lv": "zub — zubi"
+      },
+      {
+       "id": "g9.4",
+       "en": "the man — the men",
+       "lv": "muškarac — muškarci"
+      },
+      {
+       "id": "g9.5",
+       "en": "the woman — the women",
+       "lv": "žena — žene"
+      },
+      {
+       "id": "g9.6",
+       "en": "the child — the children",
+       "lv": "dete — deca"
+      }
+     ]
+    },
+    {
+     "title": "Jedna reč za muškarca i ženu",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "U engleskom jeziku su učitelj i učiteljica jedna te ista reč. I množina je jedna."
+      },
+      {
+       "id": "g10.2",
+       "en": "the teacher — the teachers",
+       "lv": "učitelj, učiteljica — učitelji, učiteljice"
+      },
+      {
+       "id": "g10.3",
+       "en": "the pupil — the pupils",
+       "lv": "učenik, učenica — učenici, učenice"
+      },
+      {
+       "id": "g10.4",
+       "en": "the worker — the workers",
+       "lv": "radnik, radnica — radnici, radnice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Vežba",
+   "intro": "Preoblikuj rečenicu: ja → on → mi. Menja se i *my* → *his* → *our*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I raise my legs. → He raises his legs. → We raise our legs.",
+       "lv": "ja → on → mi"
+      },
+      {
+       "id": "u.2",
+       "en": "I raise my arms. → He raises his arms. → We raise our arms.",
+       "lv": "ja → on → mi"
+      },
+      {
+       "id": "u.3",
+       "en": "I take two steps. → He takes two steps. → We take two steps.",
+       "lv": "ja → on → mi"
+      },
+      {
+       "id": "u.4",
+       "en": "I stay standing. → He stays standing. → We stay standing.",
+       "lv": "ja → on → mi"
+      },
+      {
+       "id": "u.5",
+       "en": "I turn round. → He turns round. → We turn round.",
+       "lv": "ja → on → mi"
+      },
+      {
+       "id": "u.6",
+       "en": "I stretch out one arm. → He stretches out one arm. → We stretch out one arm.",
+       "lv": "ja → on → mi"
+      },
+      {
+       "id": "u.7",
+       "en": "I stretch out both arms. → He stretches out both arms. → We stretch out both arms.",
+       "lv": "ja → on → mi"
+      },
+      {
+       "id": "u.8",
+       "en": "I lower both arms. → He lowers both arms. → We lower both arms.",
+       "lv": "ja → on → mi"
+      },
+      {
+       "id": "u.9",
+       "en": "I turn my head to the left. → He turns his head to the left. → We turn our heads to the left.",
+       "lv": "ja → on → mi"
+      },
+      {
+       "id": "u.10",
+       "en": "I turn my head to the right. → He turns his head to the right. → We turn our heads to the right.",
+       "lv": "ja → on → mi"
+      },
+      {
+       "id": "u.11",
+       "en": "I hold my head straight. → He holds his head straight. → We hold our heads straight.",
+       "lv": "ja → on → mi"
+      },
+      {
+       "id": "u.12",
+       "en": "I breathe deeply. → He breathes deeply. → We breathe deeply.",
+       "lv": "ja → on → mi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Reci na engleskom. Na kartici se zatim vidi odgovor.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Koliko ruku ima čovek?",
+       "en": "How many arms does a person have?",
+       "also": [
+        "How many arms has a person got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Koliko nogu imaš?",
+       "en": "How many legs do you have?",
+       "also": [
+        "How many legs have you got?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kakva je glava?",
+       "en": "What is the head like?",
+       "also": [
+        "What's the head like?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kakav je trup?",
+       "en": "What is the torso like?",
+       "also": [
+        "What's the torso like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kakva je ruka?",
+       "en": "What is the arm like?",
+       "also": [
+        "What's the arm like?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kakva je noga?",
+       "en": "What is the leg like?",
+       "also": [
+        "What's the leg like?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ruka je mala, ali noga je velika.",
+       "en": "The arm is small, but the leg is big."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Gde su grudi?",
+       "en": "Where is the chest?",
+       "also": [
+        "Where's the chest?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Gde su leđa?",
+       "en": "Where is the back?",
+       "also": [
+        "Where's the back?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Grudi su napred, leđa su pozadi.",
+       "en": "The chest is in front; the back is behind."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Koliko prstiju ima šaka?",
+       "en": "How many fingers does the hand have?",
+       "also": [
+        "How many fingers does a hand have?",
+        "How many fingers has the hand got?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Šaka ima pet prstiju.",
+       "en": "The hand has five fingers.",
+       "also": [
+        "A hand has five fingers."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Koliko prstiju imaju dve šake?",
+       "en": "How many fingers do two hands have?",
+       "also": [
+        "How many fingers have two hands got?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Dve šake imaju deset prstiju.",
+       "en": "Two hands have ten fingers."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Šta ima prst?",
+       "en": "What does the finger have?",
+       "also": [
+        "What does a finger have?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Prst ima nokat.",
+       "en": "The finger has a nail.",
+       "also": [
+        "A finger has a nail."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Šta radiš?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Sečem i čistim nokte.",
+       "en": "I am cutting and cleaning my nails.",
+       "also": [
+        "I'm cutting and cleaning my nails."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Šta radi Paul?",
+       "en": "What is Paul doing?",
+       "also": [
+        "What's Paul doing?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "On vežba.",
+       "en": "He is doing exercises.",
+       "also": [
+        "He's doing exercises.",
+        "He is exercising."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Kako oni vežbaju?",
+       "en": "How are they doing their exercises?",
+       "also": [
+        "How are they doing exercises?",
+        "How are they exercising?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Oni dižu noge i ruke.",
+       "en": "They are raising their legs and arms.",
+       "also": [
+        "They're raising their legs and arms.",
+        "They are raising their legs and their arms."
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Oni ispružaju obe ruke.",
+       "en": "They are stretching out both arms.",
+       "also": [
+        "They're stretching out both arms."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Oni spuštaju obe ruke.",
+       "en": "They are lowering both arms.",
+       "also": [
+        "They're lowering both arms."
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Oni okreću glavu nadesno.",
+       "en": "They are turning their heads to the right.",
+       "also": [
+        "They're turning their heads to the right."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Ko diše duboko?",
+       "en": "Who is breathing deeply?",
+       "also": [
+        "Who's breathing deeply?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Peter i Anna dišu duboko.",
+       "en": "Peter and Anna are breathing deeply."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Da li i Robert vežba?",
+       "en": "Is Robert doing exercises too?",
+       "also": [
+        "Is Robert also doing exercises?",
+        "Is Robert exercising too?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Ne, Robert i John ne vežbaju.",
+       "en": "No, Robert and John are not doing exercises.",
+       "also": [
+        "No, Robert and John aren't doing exercises.",
+        "No, Robert and John are not exercising."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Roberte, vežbaj!",
+       "en": "Robert, do your exercises!",
+       "also": [
+        "Robert, do exercises!",
+        "Robert, exercise!"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Roberte i Johne, vežbajte!",
+       "en": "Robert and John, do your exercises!",
+       "also": [
+        "Robert and John, do exercises!",
+        "Robert and John, exercise!"
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Gospođo Miller, vežbajte!",
+       "en": "Mrs Miller, do your exercises!",
+       "also": [
+        "Mrs Miller, please do your exercises!",
+        "Mrs Miller, do exercises!"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Napravite dva koraka, a zatim ostanite da stojite!",
+       "en": "Take two steps and then stay standing!",
+       "also": [
+        "Take two steps and then stand still!"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

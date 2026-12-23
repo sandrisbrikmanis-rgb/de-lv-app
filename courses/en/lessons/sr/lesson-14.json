@@ -1,0 +1,651 @@
+{
+ "id": "lesson14",
+ "title": "Lekcija 14",
+ "subtitle": "have to / must, want to, like",
+ "intro": "Četrnaesta lekcija: have to i must (morati), want to (hteti) i like (sviđati se, biti ukusan).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Čitanje",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have to study because I want to make progress.",
+       "lv": "Ja moram da učim, jer hoću da napredujem."
+      },
+      {
+       "id": "d.2",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Ti moraš da učiš, jer hoćeš da napreduješ."
+      },
+      {
+       "id": "d.3",
+       "en": "He has to study because he wants to make progress.",
+       "lv": "On mora da uči, jer hoće da napreduje."
+      },
+      {
+       "id": "d.4",
+       "en": "She has to study because she wants to make progress.",
+       "lv": "Ona mora da uči, jer hoće da napreduje."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has to study because he wants to make progress.",
+       "lv": "Dete mora da uči, jer hoće da napreduje."
+      },
+      {
+       "id": "d.6",
+       "en": "We have to study because we want to make progress.",
+       "lv": "Mi moramo da učimo, jer hoćemo da napredujemo."
+      },
+      {
+       "id": "d.7",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Vi morate da učite, jer hoćete da napredujete."
+      },
+      {
+       "id": "d.8",
+       "en": "They have to study because they want to make progress.",
+       "lv": "Oni moraju da uče, jer hoće da napreduju."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "lv": "Ja neću da jedem supu, jer mi nije ukusna."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Ti nećeš da jedeš supu, jer ti nije ukusna."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not want to eat the soup because he does not like it.",
+       "lv": "On neće da jede supu, jer mu nije ukusna."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not want to eat the soup because she does not like it.",
+       "lv": "Ona neće da jede supu, jer joj nije ukusna."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not want to eat the soup because he does not like it.",
+       "lv": "Dete neće da jede supu, jer mu nije ukusna."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not want to eat the soup because we do not like it.",
+       "lv": "Mi nećemo da jedemo supu, jer nam nije ukusna."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Vi nećete da jedete supu, jer vam nije ukusna."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not want to eat the soup because they do not like it.",
+       "lv": "Oni neće da jedu supu, jer im nije ukusna."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Reči",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "have to",
+       "lv": "morati",
+       "ipa": "häf tu"
+      },
+      {
+       "id": "v.2",
+       "en": "I have to",
+       "lv": "ja moram",
+       "ipa": "aj häf tu"
+      },
+      {
+       "id": "v.3",
+       "en": "you have to",
+       "lv": "ti moraš",
+       "ipa": "ju: häf tu"
+      },
+      {
+       "id": "v.4",
+       "en": "he has to",
+       "lv": "on mora",
+       "ipa": "hi: häs tu"
+      },
+      {
+       "id": "v.5",
+       "en": "she has to",
+       "lv": "ona mora",
+       "ipa": "ši: häs tu"
+      },
+      {
+       "id": "v.6",
+       "en": "we have to",
+       "lv": "mi moramo",
+       "ipa": "wi: häf tu"
+      },
+      {
+       "id": "v.7",
+       "en": "you have to",
+       "lv": "vi morate",
+       "ipa": "ju: häf tu"
+      },
+      {
+       "id": "v.8",
+       "en": "they have to",
+       "lv": "oni moraju",
+       "ipa": "dhej häf tu"
+      },
+      {
+       "id": "v.9",
+       "en": "study",
+       "lv": "učiti",
+       "ipa": "STAdi"
+      },
+      {
+       "id": "v.10",
+       "en": "make progress",
+       "lv": "napredovati",
+       "ipa": "mejk PROUgres"
+      },
+      {
+       "id": "v.11",
+       "en": "want to",
+       "lv": "hteti (nešto da radiš)",
+       "ipa": "wont tu"
+      },
+      {
+       "id": "v.12",
+       "en": "I want to",
+       "lv": "ja hoću",
+       "ipa": "aj wont tu"
+      },
+      {
+       "id": "v.13",
+       "en": "you want to",
+       "lv": "ti hoćeš",
+       "ipa": "ju: wont tu"
+      },
+      {
+       "id": "v.14",
+       "en": "he wants to",
+       "lv": "on hoće",
+       "ipa": "hi: wonts tu"
+      },
+      {
+       "id": "v.15",
+       "en": "she wants to",
+       "lv": "ona hoće",
+       "ipa": "ši: wonts tu"
+      },
+      {
+       "id": "v.16",
+       "en": "we want to",
+       "lv": "mi hoćemo",
+       "ipa": "wi: wont tu"
+      },
+      {
+       "id": "v.17",
+       "en": "you want to",
+       "lv": "vi hoćete",
+       "ipa": "ju: wont tu"
+      },
+      {
+       "id": "v.18",
+       "en": "they want to",
+       "lv": "oni / one hoće",
+       "ipa": "dhej wont tu"
+      },
+      {
+       "id": "v.19",
+       "en": "like",
+       "lv": "sviđati se; biti ukusan (nekome)",
+       "ipa": "lajk"
+      },
+      {
+       "id": "v.20",
+       "en": "I like it",
+       "lv": "to mi se sviđa, to mi je ukusno",
+       "ipa": "aj lajk it"
+      },
+      {
+       "id": "v.21",
+       "en": "I do not like it",
+       "lv": "to mi se ne sviđa, to mi nije ukusno",
+       "ipa": "aj du: not lajk it"
+      },
+      {
+       "id": "v.22",
+       "en": "the soup",
+       "lv": "supa",
+       "ipa": "dhe su:p"
+      },
+      {
+       "id": "v.23",
+       "en": "eat",
+       "lv": "jesti",
+       "ipa": "i:t"
+      },
+      {
+       "id": "v.24",
+       "en": "me",
+       "lv": "meni, mi; mene, me",
+       "ipa": "mi:"
+      },
+      {
+       "id": "v.25",
+       "en": "you",
+       "lv": "tebi, ti; tebe, te",
+       "ipa": "ju:"
+      },
+      {
+       "id": "v.26",
+       "en": "him, her",
+       "lv": "njemu, njega; njoj, nju",
+       "ipa": "him, he:"
+      },
+      {
+       "id": "v.27",
+       "en": "us",
+       "lv": "nama, nas",
+       "ipa": "as"
+      },
+      {
+       "id": "v.28",
+       "en": "you",
+       "lv": "vama, vas",
+       "ipa": "ju:"
+      },
+      {
+       "id": "v.29",
+       "en": "them",
+       "lv": "njima; njih",
+       "ipa": "dhem"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "jer",
+       "ipa": "biKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "today",
+       "lv": "danas",
+       "ipa": "teDEJ"
+      },
+      {
+       "id": "v.32",
+       "en": "buy",
+       "lv": "kupiti, kupovati",
+       "ipa": "baj"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*have to* — morati",
+     "id": "g-haveto",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*have to* + osnovni oblik glagola znači „morati“. Na srpskom kažemo „moram da učim“, a na engleskom se uvek počinje licem: *I have to study*. Iza *he* i *she* kaže se *has to*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have to study",
+       "lv": "ja moram da učim"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have to study",
+       "lv": "ti moraš da učiš"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has to study",
+       "lv": "on / ona mora da uči"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have to study",
+       "lv": "mi moramo da učimo"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have to study",
+       "lv": "vi morate da učite"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have to study",
+       "lv": "oni / one moraju da uče"
+      },
+      {
+       "id": "g1.7",
+       "en": "Do you have to study?",
+       "lv": "Da li moraš da učiš?"
+      }
+     ]
+    },
+    {
+     "title": "*must* — takođe „morati“",
+     "id": "g-must",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "*must* (mast) znači gotovo isto što i *have to*, samo zvuči strože. Isti je u svim licima i iza njega nema *to*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I must study.",
+       "lv": "Moram da učim."
+      },
+      {
+       "id": "g2.3",
+       "en": "He must study.",
+       "lv": "On mora da uči."
+      },
+      {
+       "id": "g2.4",
+       "lv": "Pazi na odricanje: *You do not have to come.* — Ne moraš da dođeš. Ali *You must not come.* — Ne smeš da dođeš."
+      }
+     ]
+    },
+    {
+     "title": "*want to* — hteti",
+     "id": "g-want",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Ako neko hoće nešto da radi, kaže se *want to* + osnovni oblik. Ako hoće neku stvar, nema *to*: *I want the soup.* — Hoću supu."
+      },
+      {
+       "id": "g3.1",
+       "en": "I want to eat",
+       "lv": "ja hoću da jedem"
+      },
+      {
+       "id": "g3.2",
+       "en": "you want to eat",
+       "lv": "ti hoćeš da jedeš"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she wants to eat",
+       "lv": "on / ona hoće da jede"
+      },
+      {
+       "id": "g3.4",
+       "en": "we want to eat",
+       "lv": "mi hoćemo da jedemo"
+      },
+      {
+       "id": "g3.5",
+       "en": "you want to eat",
+       "lv": "vi hoćete da jedete"
+      },
+      {
+       "id": "g3.6",
+       "en": "they want to eat",
+       "lv": "oni / one hoće da jedu"
+      }
+     ]
+    },
+    {
+     "title": "*like* — sviđati se, biti ukusan",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Na srpskom kažemo „supa mi je ukusna“. Na engleskom je subjekat onaj kome se nešto sviđa ili prija: *I like the soup*, a ne *me*. Ono što se sviđa stoji iza *like*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I like the soup.",
+       "lv": "Supa mi je ukusna."
+      },
+      {
+       "id": "g4.3",
+       "en": "He does not like the soup.",
+       "lv": "Supa mu nije ukusna."
+      },
+      {
+       "id": "g4.4",
+       "en": "We like the flowers.",
+       "lv": "Sviđa nam se cveće."
+      }
+     ]
+    },
+    {
+     "title": "*me*, *you*, *him* ... iza glagola",
+     "id": "g-me",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Ispred glagola stoji *I, you, he, she, it, we, they*. Iza glagola stoji *me, you, him, her, it, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I like him. He likes me.",
+       "lv": "On mi se sviđa. Ja se sviđam njemu."
+      },
+      {
+       "id": "g5.3",
+       "en": "We like her. She likes us.",
+       "lv": "Ona nam se sviđa. Mi se sviđamo njoj."
+      },
+      {
+       "id": "g5.4",
+       "en": "You like them. They like you.",
+       "lv": "Oni ti se sviđaju. Ti se sviđaš njima."
+      }
+     ]
+    },
+    {
+     "title": "Važno",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Na srpskom kažemo „moram da učim“, „moraš da pišeš“, „on mora da dođe“. Na engleskom se u takvim rečenicama koristi *have to* ili *must*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I have to study.",
+       "lv": "Moram da učim."
+      },
+      {
+       "id": "g6.3",
+       "en": "You have to write the letter.",
+       "lv": "Ti moraš da napišeš pismo."
+      },
+      {
+       "id": "g6.4",
+       "en": "He has to come today.",
+       "lv": "On danas mora da dođe."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovor",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "U rečima *have to* slovo v ispred t obično zvuči kao f: (häf tu). U rečima *has to* slovo s obično zvuči kao s, a ne kao z: (häs tu)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Slovo u u rečima *study* (STAdi), *us* (as) i *must* (mast) izgovara se kao kratko a."
+      },
+      {
+       "id": "i.3",
+       "lv": "Slovo a u reči *want* izgovara se kao kratko o: (wont)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Slova ea u reči *eat* izgovaraju se kao dugo i (i:): (i:t). Slova ou u reči *soup* izgovaraju se kao dugo u (u:): (su:p)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Reci na engleskom. Na kartici se zatim vidi odgovor.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Ko hoće vredno da uči?",
+       "en": "Who wants to study hard?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Svi učenici hoće vredno da uče.",
+       "en": "All the pupils want to study hard.",
+       "also": [
+        "All pupils want to study hard."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ko danas mora da dođe?",
+       "en": "Who has to come today?",
+       "also": [
+        "Who must come today?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ja danas moram da dođem.",
+       "en": "I have to come today.",
+       "also": [
+        "I must come today."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ti moraš da napišeš pismo.",
+       "en": "You have to write the letter.",
+       "also": [
+        "You have to write a letter.",
+        "You must write the letter.",
+        "You must write a letter."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ko mora vredno da uči?",
+       "en": "Who has to study hard?",
+       "also": [
+        "Who must study hard?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Učenici moraju vredno da uče.",
+       "en": "The pupils have to study hard.",
+       "also": [
+        "The pupils must study hard."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Neću da jedem supu, jer mi nije ukusna.",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "also": [
+        "I don't want to eat the soup because I don't like it."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ko hoće da jede supu?",
+       "en": "Who wants to eat the soup?",
+       "also": [
+        "Who wants to eat soup?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ella hoće da jede supu.",
+       "en": "Ella wants to eat the soup.",
+       "also": [
+        "Ella wants to eat soup."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ko mora da čita knjigu?",
+       "en": "Who has to read the book?",
+       "also": [
+        "Who must read the book?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Brat mora da čita knjigu.",
+       "en": "The brother has to read the book.",
+       "also": [
+        "The brother must read the book."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Neću da pevam.",
+       "en": "I do not want to sing.",
+       "also": [
+        "I don't want to sing."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Otac mora da kupi sto.",
+       "en": "The father has to buy a table.",
+       "also": [
+        "The father must buy a table."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

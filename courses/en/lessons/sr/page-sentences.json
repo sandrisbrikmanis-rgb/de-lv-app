@@ -1,0 +1,352 @@
+{
+ "id": "pageSentences",
+ "title": "Građenje rečenice",
+ "subtitle": "Red reči, pitanje, not",
+ "intro": "U engleskoj rečenici red reči je strog: prvo onaj ko vrši radnju, zatim glagol, zatim ostalo. Za pitanje i odricanje potreban je pomoćni glagol: *am*, *is*, *are* ili *do*, *does*.",
+ "sections": [
+  {
+   "key": "kartiba",
+   "title": "Red reči",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.0",
+       "lv": "Ko vrši radnju? + glagol + šta? + gde? ili kada? Imenice nemaju nastavke koji pokazuju ko šta radi, zato reči ne smeju slobodno da menjaju mesto."
+      },
+      {
+       "id": "k.1",
+       "en": "Mary is singing.",
+       "lv": "Mary peva."
+      },
+      {
+       "id": "k.2",
+       "en": "Paul is drawing a house.",
+       "lv": "Paul crta kuću."
+      },
+      {
+       "id": "k.3",
+       "en": "Paul sees Mary.",
+       "lv": "Paul vidi Mary."
+      },
+      {
+       "id": "k.4",
+       "en": "Mary sees Paul.",
+       "lv": "Mary vidi Paula."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Pitanje sa *am*, *is*, *are*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "*am*, *is* ili *are* dolazi ispred onoga ko vrši radnju. Posebnog izraza kao što je „da li“ u engleskom jeziku nema."
+      },
+      {
+       "id": "j.1",
+       "en": "You are coming.",
+       "lv": "Ti dolaziš."
+      },
+      {
+       "id": "j.2",
+       "en": "Are you coming?",
+       "lv": "Da li dolaziš?"
+      },
+      {
+       "id": "j.3",
+       "en": "He is singing.",
+       "lv": "On peva."
+      },
+      {
+       "id": "j.4",
+       "en": "Is he singing?",
+       "lv": "Da li on peva?"
+      },
+      {
+       "id": "j.5",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Da li ti stojiš? Da, ja stojim."
+      },
+      {
+       "id": "j.6",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Da li vi idete? Da, mi idemo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "do",
+   "title": "Pitanje sa *do*, *does*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "U običnom prezentu (često, uvek, uopšte) pitanje počinje sa *do*, a ako je lice *he*, *she* ili *it* — sa *does*. Glagol je tada bez -s."
+      },
+      {
+       "id": "d.1",
+       "en": "You sing.",
+       "lv": "Ti pevaš."
+      },
+      {
+       "id": "d.2",
+       "en": "Do you sing?",
+       "lv": "Da li ti pevaš?"
+      },
+      {
+       "id": "d.3",
+       "en": "He works.",
+       "lv": "On radi."
+      },
+      {
+       "id": "d.4",
+       "en": "Does he work?",
+       "lv": "Da li on radi?"
+      },
+      {
+       "id": "d.5",
+       "lv": "*am*, *is*, *are* i *do*, *does* ne koriste se zajedno u istom pitanju: *Are you singing?* ili *Do you sing?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "persona",
+   "title": "Lice ne sme da se izostavi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Na srpskom se može reći samo „Pevam“. Na engleskom *I*, *you*, *he* … mora da se kaže (osim u zapovesti), jer ga oblik glagola ne pokazuje."
+      },
+      {
+       "id": "i.1",
+       "en": "I am singing.",
+       "lv": "Pevam."
+      },
+      {
+       "id": "i.2",
+       "en": "Are you coming?",
+       "lv": "Da li dolaziš?"
+      },
+      {
+       "id": "i.3",
+       "en": "He is singing, but she is working.",
+       "lv": "On peva, a ona radi."
+      },
+      {
+       "id": "i.4",
+       "en": "It is raining.",
+       "lv": "Pada kiša. I ovde je potrebno *it*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Pitanja s upitnom rečju",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Upitna reč (*what*, *who*, *where* …) stoji na samom početku. Iza nje je isti red reči kao u drugim pitanjima."
+      },
+      {
+       "id": "q.1",
+       "en": "What are you doing?",
+       "lv": "Šta radiš?"
+      },
+      {
+       "id": "q.2",
+       "en": "What is he doing?",
+       "lv": "Šta on radi?"
+      },
+      {
+       "id": "q.3",
+       "en": "What is she doing?",
+       "lv": "Šta ona radi?"
+      },
+      {
+       "id": "q.4",
+       "en": "What are they doing?",
+       "lv": "Šta oni rade?"
+      },
+      {
+       "id": "q.5",
+       "en": "Where do you work?",
+       "lv": "Gde radiš?"
+      },
+      {
+       "id": "q.6",
+       "en": "Who is singing?",
+       "lv": "Ko peva?"
+      },
+      {
+       "id": "q.7",
+       "lv": "Ako *who* znači „ko?“, *do* i *does* nisu potrebni: *Who works here?* — Ko radi ovde?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Odricanje sa *not*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*not* stoji iza *am*, *is*, *are*. U običnom prezentu ispred glagola se kaže *do not* ili *does not*."
+      },
+      {
+       "id": "n.1",
+       "en": "I am not playing.",
+       "lv": "Ja se (sada) ne igram."
+      },
+      {
+       "id": "n.2",
+       "en": "Paul is not asking.",
+       "lv": "Paul ne pita."
+      },
+      {
+       "id": "n.3",
+       "en": "He is not coming.",
+       "lv": "On ne dolazi."
+      },
+      {
+       "id": "n.4",
+       "en": "They are not singing.",
+       "lv": "Oni / one ne pevaju."
+      },
+      {
+       "id": "n.5",
+       "en": "I do not play.",
+       "lv": "Ja se (inače) ne igram."
+      },
+      {
+       "id": "n.6",
+       "en": "He does not work here.",
+       "lv": "On ne radi ovde."
+      },
+      {
+       "id": "n.7",
+       "lv": "U razgovoru se kaže kratko: *isn't*, *aren't*, *don't*, *doesn't*. *I am not* se skraćuje drugačije: *I'm not*."
+      },
+      {
+       "id": "n.8",
+       "lv": "Srpsko „ne“ kao samostalan odgovor je *no*, a „ne“ uz glagol je *not*: *Are you playing? No, I am not playing.* — Da li se igraš? Ne, ne igram se."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "isi",
+   "title": "Kratki odgovori",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "Na engleskom se često odgovara kratko, ali ne samo sa *yes* ili *no*. Ponavljaju se lice i pomoćni glagol."
+      },
+      {
+       "id": "a.1",
+       "en": "Are you coming? Yes, I am.",
+       "lv": "Da li dolaziš? Da."
+      },
+      {
+       "id": "a.2",
+       "en": "Is he working? No, he is not.",
+       "lv": "Da li on radi? Ne."
+      },
+      {
+       "id": "a.3",
+       "en": "Do you sing? Yes, I do.",
+       "lv": "Da li pevaš? Da."
+      },
+      {
+       "id": "a.4",
+       "en": "Does she draw? No, she does not.",
+       "lv": "Da li ona crta? Ne."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Rečenice iz 2. lekcije",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Da li se igraš? Ne, ne igram se, radim."
+      },
+      {
+       "id": "t.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Paul ne pita, on radi."
+      },
+      {
+       "id": "t.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Da li radiš? Ne, ne radim, pevam."
+      },
+      {
+       "id": "t.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Šta radi Paul? On se igra."
+      },
+      {
+       "id": "t.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Šta radi Mary? Ona peva."
+      },
+      {
+       "id": "t.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Paul se igra, ali Mary peva."
+      },
+      {
+       "id": "t.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Da li pevate? Ne, ne pevamo, radimo."
+      },
+      {
+       "id": "t.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Šta rade Paul i Mary? Oni pitaju. Oni ne odgovaraju."
+      },
+      {
+       "id": "t.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Ko radi? Mi radimo. Računamo i crtamo."
+      },
+      {
+       "id": "t.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Oni dolaze, pitaju, odgovaraju, rade, igraju se, pevaju i idu."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

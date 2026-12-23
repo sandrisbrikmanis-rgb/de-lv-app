@@ -1,0 +1,861 @@
+{
+ "id": "lesson18",
+ "title": "Lekcija 18",
+ "subtitle": "kuda? / gde?, to / into / onto, in / on / at",
+ "intro": "Osamnaesta lekcija: where? (kuda? i gde?), predlozi to, into, onto i in, on, at.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Čitanje",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Where are you going?",
+       "lv": "Kuda ideš?"
+      },
+      {
+       "id": "d.2",
+       "en": "I am going to the table.",
+       "lv": "Idem do stola."
+      },
+      {
+       "id": "d.3",
+       "en": "Where are you standing?",
+       "lv": "Gde stojiš?"
+      },
+      {
+       "id": "d.4",
+       "en": "I am standing at the table.",
+       "lv": "Stojim kod stola."
+      },
+      {
+       "id": "d.5",
+       "en": "What are you carrying?",
+       "lv": "Šta nosiš?"
+      },
+      {
+       "id": "d.6",
+       "en": "I am carrying a basket of apples.",
+       "lv": "Nosim korpu sa jabukama."
+      },
+      {
+       "id": "d.7",
+       "en": "Where are you putting the basket?",
+       "lv": "Gde stavljaš korpu?"
+      },
+      {
+       "id": "d.8",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Stavljam korpu na klupu."
+      },
+      {
+       "id": "d.9",
+       "en": "Where is the basket?",
+       "lv": "Gde stoji korpa?"
+      },
+      {
+       "id": "d.10",
+       "en": "The basket is on the bench.",
+       "lv": "Korpa stoji na klupi."
+      },
+      {
+       "id": "d.11",
+       "en": "There is a small basket on the floor.",
+       "lv": "Na podu stoji korpica."
+      },
+      {
+       "id": "d.12",
+       "en": "Where are you putting the ten apples?",
+       "lv": "Gde stavljaš deset jabuka?"
+      },
+      {
+       "id": "d.13",
+       "en": "I am putting the ten apples into the small basket.",
+       "lv": "Stavljam deset jabuka u korpicu."
+      },
+      {
+       "id": "d.14",
+       "en": "Where are the apples?",
+       "lv": "Gde su jabuke?"
+      },
+      {
+       "id": "d.15",
+       "en": "The apples are in the small basket.",
+       "lv": "Jabuke su u korpici."
+      },
+      {
+       "id": "d.16",
+       "en": "There is a bucket of water on the floor.",
+       "lv": "Na podu stoji kofa sa vodom."
+      },
+      {
+       "id": "d.17",
+       "en": "Pour the water into the jug!",
+       "lv": "Sipaj vodu u krčag!"
+      },
+      {
+       "id": "d.18",
+       "en": "Where are you pouring the water?",
+       "lv": "Gde sipaš vodu?"
+      },
+      {
+       "id": "d.19",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Sipam vodu u krčag."
+      },
+      {
+       "id": "d.20",
+       "en": "Where is the water now?",
+       "lv": "Gde je sada voda?"
+      },
+      {
+       "id": "d.21",
+       "en": "The water is in the jug now.",
+       "lv": "Voda je sada u krčagu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Reči",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "where … (to)?",
+       "lv": "kuda?",
+       "ipa": "wea … (tu)"
+      },
+      {
+       "id": "v.2",
+       "en": "where?",
+       "lv": "gde?",
+       "ipa": "wea"
+      },
+      {
+       "id": "v.3",
+       "en": "carry",
+       "lv": "nositi",
+       "ipa": "KÄri"
+      },
+      {
+       "id": "v.4",
+       "en": "I carry",
+       "lv": "ja nosim",
+       "ipa": "aj KÄri"
+      },
+      {
+       "id": "v.5",
+       "en": "you carry",
+       "lv": "ti nosiš",
+       "ipa": "ju: KÄri"
+      },
+      {
+       "id": "v.6",
+       "en": "he / she carries",
+       "lv": "on / ona nosi",
+       "ipa": "hi: / ši: KÄriz"
+      },
+      {
+       "id": "v.7",
+       "en": "the basket",
+       "lv": "korpa",
+       "ipa": "dhe BA:skit"
+      },
+      {
+       "id": "v.8",
+       "en": "the baskets",
+       "lv": "korpe",
+       "ipa": "dhe BA:skits"
+      },
+      {
+       "id": "v.9",
+       "en": "the small basket",
+       "lv": "korpica",
+       "ipa": "dhe smo:l BA:skit"
+      },
+      {
+       "id": "v.10",
+       "en": "put",
+       "lv": "staviti, stavljati",
+       "ipa": "put"
+      },
+      {
+       "id": "v.11",
+       "en": "I put",
+       "lv": "ja stavljam",
+       "ipa": "aj put"
+      },
+      {
+       "id": "v.12",
+       "en": "put in, put into",
+       "lv": "staviti unutra, ubaciti",
+       "ipa": "put in, put INtu"
+      },
+      {
+       "id": "v.13",
+       "en": "the water",
+       "lv": "voda",
+       "ipa": "dhe WO:ta"
+      },
+      {
+       "id": "v.14",
+       "en": "pour",
+       "lv": "sipati",
+       "ipa": "po:"
+      },
+      {
+       "id": "v.15",
+       "en": "the jug",
+       "lv": "krčag (bokal)",
+       "ipa": "dhe džag"
+      },
+      {
+       "id": "v.16",
+       "en": "the jugs",
+       "lv": "krčazi (bokali)",
+       "ipa": "dhe džagz"
+      },
+      {
+       "id": "v.17",
+       "en": "now",
+       "lv": "sada",
+       "ipa": "nau"
+      },
+      {
+       "id": "v.18",
+       "en": "at, by",
+       "lv": "kod, pored",
+       "ipa": "ät, baj"
+      },
+      {
+       "id": "v.19",
+       "en": "in",
+       "lv": "u (gde?)",
+       "ipa": "in"
+      },
+      {
+       "id": "v.27",
+       "en": "into",
+       "lv": "u (kuda?)",
+       "ipa": "INtu"
+      },
+      {
+       "id": "v.20",
+       "en": "on, onto",
+       "lv": "na (na površini)",
+       "ipa": "on, ONtu"
+      },
+      {
+       "id": "v.21",
+       "en": "to",
+       "lv": "do, ka, u (pravac)",
+       "ipa": "tu"
+      },
+      {
+       "id": "v.22",
+       "en": "the table",
+       "lv": "sto",
+       "ipa": "dhe TEJbl"
+      },
+      {
+       "id": "v.23",
+       "en": "the bench",
+       "lv": "klupa",
+       "ipa": "dhe benč"
+      },
+      {
+       "id": "v.24",
+       "en": "the floor",
+       "lv": "pod",
+       "ipa": "dhe flo:"
+      },
+      {
+       "id": "v.25",
+       "en": "the bucket",
+       "lv": "kofa",
+       "ipa": "dhe BAkit"
+      },
+      {
+       "id": "v.26",
+       "en": "the school bag",
+       "lv": "školska torba",
+       "ipa": "dhe sku:l bäg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Kuda? i gde? — *where?*",
+     "id": "g-where",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*where?* na engleskom znači i „kuda?“ i „gde?“. Razliku pokazuju glagol i predlog: za pravac *to*, *into*, *onto*, a za mesto *in*, *on*, *at*."
+      },
+      {
+       "id": "g1.2",
+       "lv": "„Kuda?“ se na engleskom pita isto kao „gde?“: *Where are you going?* — Kuda ideš? U razgovoru se ponekad čuje *to* na kraju, ali bolje je to ne govoriti."
+      }
+     ]
+    },
+    {
+     "title": "Kuda? — *to*",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Ako radnja pokazuje pravac (ići, dolaziti, trčati nekuda), koristi se *to*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I am going to the table.",
+       "lv": "Idem do stola."
+      },
+      {
+       "id": "g2.2",
+       "en": "The children are going to the forest.",
+       "lv": "Deca idu u šumu."
+      },
+      {
+       "id": "g2.3",
+       "en": "The farmer is going to the kitchen.",
+       "lv": "Farmerka ide u kuhinju."
+      }
+     ]
+    },
+    {
+     "title": "Gde? — *in*, *on*, *at*",
+     "id": "g-in",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Ako radnja pokazuje mesto, koristi se *in* (u, unutra), *on* (na, na površini) ili *at* (kod, pored)."
+      },
+      {
+       "id": "g3.1",
+       "en": "The basket is on the bench.",
+       "lv": "Korpa stoji na klupi."
+      },
+      {
+       "id": "g3.2",
+       "en": "The apples are in the small basket.",
+       "lv": "Jabuke su u korpici."
+      },
+      {
+       "id": "g3.3",
+       "en": "I am standing at the table.",
+       "lv": "Stojim kod stola."
+      }
+     ]
+    },
+    {
+     "title": "Staviti, ubaciti, sipati",
+     "id": "g-put",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Ako nešto dospeva unutra, kaže se *into*; ako dospeva na površinu — *onto*. Iza *put* su često dovoljni *in* i *on*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Stavljam korpu na klupu."
+      },
+      {
+       "id": "g4.3",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Sipam vodu u krčag."
+      },
+      {
+       "id": "g4.4",
+       "en": "I am putting the exercise books into the school bag.",
+       "lv": "Stavljam sveske u torbu."
+      },
+      {
+       "id": "g4.5",
+       "en": "The dog is jumping onto the bench.",
+       "lv": "Pas skače na klupu."
+      }
+     ]
+    },
+    {
+     "title": "*at*, *by* i *on top of*",
+     "id": "g-by",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "at the table",
+       "lv": "kod stola"
+      },
+      {
+       "id": "g5.2",
+       "en": "by the tree",
+       "lv": "kod drveta"
+      },
+      {
+       "id": "g5.3",
+       "en": "on top of the wardrobe",
+       "lv": "na ormanu"
+      },
+      {
+       "id": "g5.4",
+       "lv": "*by* znači „kod, pored“. *on top of* se koristi kad treba jasno reći da je nešto na samom vrhu."
+      }
+     ]
+    },
+    {
+     "title": "Glagoli sa kuda?",
+     "id": "g-virz",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Ovi glagoli često pokazuju pravac: iza njih dolazi *to*, *into* ili *onto*."
+      },
+      {
+       "id": "g6.1",
+       "en": "go",
+       "lv": "ići"
+      },
+      {
+       "id": "g6.2",
+       "en": "come",
+       "lv": "dolaziti"
+      },
+      {
+       "id": "g6.3",
+       "en": "run",
+       "lv": "trčati"
+      },
+      {
+       "id": "g6.4",
+       "en": "fly",
+       "lv": "leteti"
+      },
+      {
+       "id": "g6.5",
+       "en": "jump",
+       "lv": "skakati"
+      },
+      {
+       "id": "g6.6",
+       "en": "climb",
+       "lv": "penjati se"
+      }
+     ]
+    },
+    {
+     "title": "Glagoli sa gde?",
+     "id": "g-vieta",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Ovi glagoli često pokazuju mesto: iza njih dolazi *in*, *on* ili *at*."
+      },
+      {
+       "id": "g7.1",
+       "en": "be",
+       "lv": "biti, nalaziti se"
+      },
+      {
+       "id": "g7.2",
+       "en": "work",
+       "lv": "raditi"
+      },
+      {
+       "id": "g7.3",
+       "en": "live",
+       "lv": "živeti"
+      },
+      {
+       "id": "g7.4",
+       "en": "sit",
+       "lv": "sedeti"
+      },
+      {
+       "id": "g7.5",
+       "en": "play",
+       "lv": "igrati, igrati se"
+      },
+      {
+       "id": "g7.6",
+       "en": "stand",
+       "lv": "stajati"
+      }
+     ]
+    },
+    {
+     "title": "Bez *to*",
+     "id": "g-home",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Ispred *home* (kući), *here* (ovamo) i *there* (tamo) za pravac se ne koristi *to*: *I am going home.* — Idem kući. *Come here!* — Dođi ovamo!"
+      }
+     ]
+    },
+    {
+     "title": "Gradivne imenice",
+     "id": "g-viela",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Gradivne imenice obično stoje bez člana."
+      },
+      {
+       "id": "g9.2",
+       "en": "I drink milk.",
+       "lv": "Pijem mleko."
+      },
+      {
+       "id": "g9.3",
+       "en": "There is water in the bucket.",
+       "lv": "U kofi ima vode."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Ako se govori o određenoj količini neke materije, koristi se *the*."
+      },
+      {
+       "id": "g9.5",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Sipam vodu u krčag."
+      },
+      {
+       "id": "g9.6",
+       "lv": "Posuda sa sadržajem imenuje se pomoću *of*: *a basket of apples* — korpa sa jabukama, *a bucket of water* — kofa sa vodom."
+      }
+     ]
+    },
+    {
+     "title": "*in* + mesto na srpskom",
+     "id": "g-lok",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "*in* + mesto na srpskom je često „u“ sa lokativom."
+      },
+      {
+       "id": "g10.2",
+       "en": "in the bucket",
+       "lv": "u kofi"
+      },
+      {
+       "id": "g10.3",
+       "en": "in the room",
+       "lv": "u sobi"
+      }
+     ]
+    },
+    {
+     "title": "*put* i *carry*",
+     "id": "g-putf",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "*put* ispred -ing udvaja slovo t: *putting*. U reči *carry* iza *he* i *she* y prelazi u ie: *he carries*."
+      },
+      {
+       "id": "g11.1",
+       "en": "I put",
+       "lv": "ja stavljam"
+      },
+      {
+       "id": "g11.2",
+       "en": "you put",
+       "lv": "ti stavljaš"
+      },
+      {
+       "id": "g11.3",
+       "en": "he / she puts",
+       "lv": "on / ona stavlja"
+      },
+      {
+       "id": "g11.4",
+       "en": "we put",
+       "lv": "mi stavljamo"
+      },
+      {
+       "id": "g11.5",
+       "en": "you put",
+       "lv": "vi stavljate"
+      },
+      {
+       "id": "g11.6",
+       "en": "they put",
+       "lv": "oni / one stavljaju"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovor",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "U reči *where* slovo h se ne izgovara: *where* (wea)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Slovo u u reči *put* zvuči kao u, a u rečima *jug* i *bucket* kao kratko a: *put* (put), *jug* (džag), *bucket* (BAkit)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Slovo j zvuči kao dž: *jug* (džag), *jump* (džamp)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Slova our u reči *pour* zvuče kao dugo o (o:): *pour* (po:)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Na kraju reči *climb* b se ne izgovara: *climb* (klajm)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Vežba",
+   "intro": "Kuda ide? — *to*. Gde stavlja? — *on*. Gde je? — *in*, *on*, *at* ili *by*. Odgovori na pitanje.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Where is the girl going? (the forest, the garden, the meadow, the yard) → The girl is going to the forest, to the garden, to the meadow, to the yard.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.2",
+       "en": "Where is she playing? (the forest, the garden, the meadow, the yard) → She is playing in the forest, in the garden, in the meadow, in the yard.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.3",
+       "en": "Where is the farmer going? (the kitchen, the room, the hall, the cellar) → The farmer is going to the kitchen, to the room, to the hall, to the cellar.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.4",
+       "en": "Where is she working? (the kitchen, the room, the hall, the cellar) → She is working in the kitchen, in the room, in the hall, in the cellar.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.5",
+       "en": "Where are you putting the plate? (the bench, the chair, the table, the windowsill) → I am putting the plate on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.6",
+       "en": "Where is the plate? (the bench, the chair, the table, the windowsill) → The plate is on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.7",
+       "en": "Where is the man going? (this window, that table, the wall, the tree) → The man is going to this window, to that table, to the wall, to the tree.",
+       "lv": "pitanje → odgovor"
+      },
+      {
+       "id": "u.8",
+       "en": "Where is the man standing? (this window, that table, the wall, the tree) → The man is standing at this window, at that table, by the wall, by the tree.",
+       "lv": "pitanje → odgovor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Reci na engleskom. Na kartici se zatim vidi odgovor.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kuda ide domar?",
+       "en": "Where is the caretaker going?",
+       "also": [
+        "Where's the caretaker going?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "On ide u sobu.",
+       "en": "He is going into the room.",
+       "also": [
+        "He's going into the room.",
+        "He is going to the room."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Gde on radi?",
+       "en": "Where is he working?",
+       "also": [
+        "Where's he working?",
+        "Where does he work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "On radi u sobi.",
+       "en": "He is working in the room.",
+       "also": [
+        "He's working in the room.",
+        "He works in the room."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Muškarac stavlja klupu kod prozora.",
+       "en": "The man is putting the bench by the window.",
+       "also": [
+        "The man is putting the bench at the window.",
+        "The man is putting the bench next to the window."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Klupa stoji kod prozora.",
+       "en": "The bench is by the window.",
+       "also": [
+        "The bench is at the window.",
+        "The bench is next to the window."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Deca idu u šumu.",
+       "en": "The children are going to the forest.",
+       "also": [
+        "The children are going into the forest."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Oni u šumi beru bobice.",
+       "en": "They are picking berries in the forest.",
+       "also": [
+        "They're picking berries in the forest."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Oni u šumi nalaze mnogo bobica.",
+       "en": "They are finding a lot of berries in the forest.",
+       "also": [
+        "They're finding a lot of berries in the forest.",
+        "They find a lot of berries in the forest.",
+        "They find many berries in the forest."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Majka stavlja korpu na orman.",
+       "en": "The mother is putting the basket on top of the wardrobe.",
+       "also": [
+        "The mother is putting the basket on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Korpa stoji na ormanu.",
+       "en": "The basket is on top of the wardrobe.",
+       "also": [
+        "The basket is on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Učenik stavlja sveske u torbu.",
+       "en": "The pupil is putting the exercise books into the school bag.",
+       "also": [
+        "The pupil is putting the exercise books in the school bag.",
+        "The pupil is putting his exercise books into his school bag."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Gde su sveske?",
+       "en": "Where are the exercise books?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Sveske su sada u torbi.",
+       "en": "The exercise books are in the school bag now.",
+       "also": [
+        "The exercise books are now in the school bag.",
+        "Now the exercise books are in the school bag."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Kuda ide učitelj?",
+       "en": "Where is the teacher going?",
+       "also": [
+        "Where's the teacher going?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "On ide u učionicu.",
+       "en": "He is going into the classroom.",
+       "also": [
+        "He's going into the classroom.",
+        "He is going to the classroom."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Gde sedi učitelj?",
+       "en": "Where is the teacher sitting?",
+       "also": [
+        "Where's the teacher sitting?"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Učitelj sedi u učionici.",
+       "en": "The teacher is sitting in the classroom."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

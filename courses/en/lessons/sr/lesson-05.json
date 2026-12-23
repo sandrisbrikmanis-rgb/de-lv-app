@@ -1,0 +1,573 @@
+{
+ "id": "lesson5",
+ "title": "Lekcija 5",
+ "subtitle": "Who?, him i her, sit i jedna reč za oba roda",
+ "intro": "Peta lekcija: pitanje who?, reči him i her, sedeti i jedna reč za učitelja i učiteljicu.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dijalozi / rečenice",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is sitting and asking? The teacher is sitting and asking.",
+       "lv": "Ko sedi i pita? Učitelj sedi i pita."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is standing and answering? The pupil is standing and answering.",
+       "lv": "Ko stoji i odgovara? Učenik stoji i odgovara."
+      },
+      {
+       "id": "d.3",
+       "en": "How is the pupil answering? The pupil is answering well.",
+       "lv": "Kako učenik odgovara? Učenik odgovara dobro."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the teacher praising? The teacher is praising the pupil.",
+       "lv": "Koga hvali učitelj? Učitelj hvali učenika."
+      },
+      {
+       "id": "d.5",
+       "en": "What is the pupil like? The pupil is small.",
+       "lv": "Kakav je učenik? Učenik je mali."
+      },
+      {
+       "id": "d.6",
+       "en": "Is the pupil small or big? He is small.",
+       "lv": "Da li je učenik mali ili veliki? On je mali."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the teacher asking? She is asking the pupil.",
+       "lv": "Koga pita učiteljica? Ona pita učenicu."
+      },
+      {
+       "id": "d.8",
+       "en": "How is the pupil answering? She is answering badly.",
+       "lv": "Kako učenica odgovara? Ona odgovara loše."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the teacher doing? She is scolding the pupil.",
+       "lv": "Šta radi učiteljica? Ona kori učenicu."
+      },
+      {
+       "id": "d.10",
+       "en": "The pupil is not small; she is big.",
+       "lv": "Učenica nije mala, ona je velika."
+      },
+      {
+       "id": "d.11",
+       "en": "A child is playing. The child is good.",
+       "lv": "Dete se igra. Dete je poslušno."
+      },
+      {
+       "id": "d.12",
+       "en": "The mother loves the child. The father praises the child.",
+       "lv": "Majka voli dete. Otac hvali dete."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Reči",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sit",
+       "lv": "sedeti",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.2",
+       "en": "ask",
+       "lv": "pitati",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "v.3",
+       "en": "the teacher",
+       "lv": "učitelj, učiteljica",
+       "ipa": "dhe TI:ča"
+      },
+      {
+       "id": "v.4",
+       "en": "well",
+       "lv": "dobro",
+       "ipa": "wel"
+      },
+      {
+       "id": "v.5",
+       "en": "who?",
+       "lv": "ko? koga? kome? (za ljude)",
+       "ipa": "hu:"
+      },
+      {
+       "id": "v.6",
+       "en": "praise",
+       "lv": "hvaliti",
+       "ipa": "prejz"
+      },
+      {
+       "id": "v.7",
+       "en": "the pupil",
+       "lv": "učenik, učenica",
+       "ipa": "dhe PJU:pl"
+      },
+      {
+       "id": "v.8",
+       "en": "small",
+       "lv": "mali",
+       "ipa": "smo:l"
+      },
+      {
+       "id": "v.9",
+       "en": "big",
+       "lv": "velik",
+       "ipa": "big"
+      },
+      {
+       "id": "v.10",
+       "en": "him",
+       "lv": "njega, ga; njemu, mu (za muškarca ili dečaka)",
+       "ipa": "him"
+      },
+      {
+       "id": "v.11",
+       "en": "her",
+       "lv": "nju, je; njoj, joj (za ženu ili devojčicu)",
+       "ipa": "he:"
+      },
+      {
+       "id": "v.12",
+       "en": "badly",
+       "lv": "loše",
+       "ipa": "BÄDli"
+      },
+      {
+       "id": "v.13",
+       "en": "scold",
+       "lv": "koriti, grditi",
+       "ipa": "skould"
+      },
+      {
+       "id": "v.14",
+       "en": "or",
+       "lv": "ili",
+       "ipa": "o:"
+      },
+      {
+       "id": "v.15",
+       "en": "the child",
+       "lv": "dete",
+       "ipa": "dhe čajld"
+      },
+      {
+       "id": "v.16",
+       "en": "good",
+       "lv": "dobar; poslušan",
+       "ipa": "gud"
+      },
+      {
+       "id": "v.17",
+       "en": "the mother",
+       "lv": "majka",
+       "ipa": "dhe MAdha"
+      },
+      {
+       "id": "v.18",
+       "en": "love",
+       "lv": "voleti",
+       "ipa": "lav"
+      },
+      {
+       "id": "v.19",
+       "en": "the father",
+       "lv": "otac",
+       "ipa": "dhe FA:dha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Izgovor",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "U dvosložnim imenicama obično je naglašen prvi slog: *teacher* (TI:ča), *pupil* (PJU:pl), *mother* (MAdha)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Slova ch obično se izgovaraju kao srpsko č: *teacher* (TI:ča), *child* (čajld)."
+      },
+      {
+       "id": "i.3",
+       "lv": "U rečima *mother* i *father* slova th se izgovaraju zvučno: (MAdha), (FA:dha). Krajnje -er u britanskom izgovoru je kratak, nenaglašen samoglasnik bez r."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Ko? Koga? Kome?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Subjekat rečenice odgovara na pitanje ko? ili šta?, a objekat na pitanje koga?, šta? ili kome?."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Na engleskom se za ljude u svim ovim slučajevima pita *who?*, a za predmete — *what?*. U zvaničnom pisanom jeziku umesto „koga?“ i „kome?“ može da stoji i *whom?*."
+      },
+      {
+       "id": "g1.3",
+       "en": "Who is asking? — The teacher.",
+       "lv": "Ko pita? — Učitelj."
+      },
+      {
+       "id": "g1.4",
+       "en": "Who is the teacher praising? — The pupil.",
+       "lv": "Koga hvali učitelj? — Učenika."
+      },
+      {
+       "id": "g1.5",
+       "en": "What is the teacher taking? — A book.",
+       "lv": "Šta uzima učitelj? — Knjigu."
+      },
+      {
+       "id": "g1.6",
+       "lv": "Razliku pokazuje red reči. Ako *who* znači „ko?“, glagol sledi odmah. Ako *who* znači „koga?“ ili „kome?“, potrebno je *is*, *are*, *do* ili *does*, a zatim lice."
+      },
+      {
+       "id": "g1.7",
+       "en": "Who loves the child? — The mother.",
+       "lv": "Ko voli dete? — Majka."
+      },
+      {
+       "id": "g1.8",
+       "en": "Who does the mother love? — The child.",
+       "lv": "Koga voli majka? — Dete."
+      }
+     ]
+    },
+    {
+     "title": "2. *him*, *her*, *it*",
+     "id": "g-him",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Imenica iza glagola se ne menja, ali reči *he* i *she* se menjaju: *he* → *him*, *she* → *her*. Za stvar se i ovde kaže *it*."
+      },
+      {
+       "id": "g2.2",
+       "en": "The father praises him.",
+       "lv": "Otac ga hvali. (dečaka)"
+      },
+      {
+       "id": "g2.3",
+       "en": "The mother loves her.",
+       "lv": "Majka je voli. (devojčicu)"
+      },
+      {
+       "id": "g2.4",
+       "en": "The father takes it.",
+       "lv": "Otac je uzima. (knjigu)"
+      }
+     ]
+    },
+    {
+     "title": "3. *sit* — sedeti",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I sit",
+       "lv": "ja sedim"
+      },
+      {
+       "id": "g3.2",
+       "en": "you sit",
+       "lv": "ti sediš"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she sits",
+       "lv": "on / ona sedi"
+      },
+      {
+       "id": "g3.4",
+       "en": "we sit",
+       "lv": "mi sedimo"
+      },
+      {
+       "id": "g3.5",
+       "en": "you sit",
+       "lv": "vi sedite"
+      },
+      {
+       "id": "g3.6",
+       "en": "they sit",
+       "lv": "oni / one sede"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Ako neko sedi upravo sada, kaže se: *I am sitting*, *she is sitting*. Ispred -ing pišu se dva t."
+      }
+     ]
+    },
+    {
+     "title": "4. *ask* — pitati",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Na srpskom pitamo nekoga. I na engleskom osoba stoji odmah iza *ask*, bez *to*."
+      },
+      {
+       "id": "g4.2",
+       "en": "Who is the teacher asking?",
+       "lv": "Koga pita učitelj?"
+      },
+      {
+       "id": "g4.3",
+       "en": "The teacher is asking the pupil.",
+       "lv": "Učitelj pita učenika."
+      }
+     ]
+    },
+    {
+     "title": "5. Jedna reč za oba roda",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Mnoge reči za ljude imaju isti oblik za muškarce i žene. O kome je reč, razume se po *he* ili *she*."
+      },
+      {
+       "id": "g5.2",
+       "en": "the teacher",
+       "lv": "učitelj, učiteljica"
+      },
+      {
+       "id": "g5.3",
+       "en": "the pupil",
+       "lv": "učenik, učenica"
+      },
+      {
+       "id": "g5.4",
+       "en": "the boy, the girl",
+       "lv": "dečak, devojčica — ovde su reči različite"
+      }
+     ]
+    },
+    {
+     "title": "6. *well* i *good*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*well* i *badly* odgovaraju na pitanje kako?: *She answers well.* — Ona odgovara dobro. *good* i *bad* odgovaraju na pitanje kakav?: *a good pupil* — dobar učenik."
+      },
+      {
+       "id": "g6.2",
+       "lv": "Za dete *good* znači i „poslušan“. Može se reći i *well-behaved* — poslušan, lepo vaspitan."
+      }
+     ]
+    },
+    {
+     "title": "7. Red reči",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "U izjavnoj rečenici obično je: subjekat — glagol — ostalo. Reč *then* može da stoji na početku rečenice ili ispred glagola."
+      },
+      {
+       "id": "g7.2",
+       "en": "Then the girl goes out and works.",
+       "lv": "Zatim devojčica izlazi napolje i radi."
+      },
+      {
+       "id": "g7.3",
+       "en": "The girl then goes out and works.",
+       "lv": "Devojčica zatim izlazi napolje i radi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Prevedi",
+   "intro": "Reci na engleskom. Na kartici se zatim vidi odgovor.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Koga voli otac? (osobu)",
+       "en": "Who does the father love?",
+       "also": [
+        "Whom does the father love?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Koga hvali učiteljica? (osobu)",
+       "en": "Who is the teacher praising?",
+       "also": [
+        "Whom is the teacher praising?",
+        "Who's the teacher praising?",
+        "Who does the teacher praise?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Šta uzimaš?",
+       "en": "What are you taking?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Koga pitaš?",
+       "en": "Who are you asking?",
+       "also": [
+        "Whom are you asking?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Koga kori učitelj? (osobu)",
+       "en": "Who is the teacher scolding?",
+       "also": [
+        "Whom is the teacher scolding?",
+        "Who's the teacher scolding?",
+        "Who does the teacher scold?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Učitelj pita učenika.",
+       "en": "The teacher is asking the pupil.",
+       "also": [
+        "The teacher asks the pupil."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kako učenik odgovara?",
+       "en": "How is the pupil answering?",
+       "also": [
+        "How does the pupil answer?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Učenik odgovara loše.",
+       "en": "The pupil is answering badly.",
+       "also": [
+        "The pupil answers badly."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Da li učenica odgovara loše?",
+       "en": "Is the pupil answering badly?",
+       "also": [
+        "Does the pupil answer badly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ne, učenica ne odgovara loše, ona odgovara dobro.",
+       "en": "No, the pupil is not answering badly; she is answering well.",
+       "also": [
+        "No, the pupil isn't answering badly; she's answering well."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Devojčica uzima hemijsku olovku, olovku i nož.",
+       "en": "The girl is taking the pen, the pencil and the knife.",
+       "also": [
+        "The girl is taking a pen, a pencil and a knife.",
+        "The girl takes the pen, the pencil and the knife."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ona odlaže nož i hemijsku olovku.",
+       "en": "She is putting down the knife and the pen.",
+       "also": [
+        "She's putting down the knife and the pen.",
+        "She is putting the knife and the pen down.",
+        "She puts down the knife and the pen."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Devojčica izlazi napolje i radi.",
+       "en": "The girl goes out and works.",
+       "also": [
+        "The girl is going out and working.",
+        "The girl goes outside and works."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kakvo je dete?",
+       "en": "What is the child like?",
+       "also": [
+        "What's the child like?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Dete je poslušno.",
+       "en": "The child is good.",
+       "also": [
+        "The child is well-behaved."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Otac i majka vole dete.",
+       "en": "The father and the mother love the child.",
+       "also": [
+        "The father and mother love the child."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
