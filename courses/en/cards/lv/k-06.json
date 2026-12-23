@@ -768,7 +768,7 @@
    }
   ],
   "tip": [
-   "Ja even var izmest un teikums paliek pareizs, tas ir pat: Even my dog likes him. — Viņš patīk pat manam sunim.",
+   "Pirms cilvēka, lietas vai darbības even ir pat: Even my dog likes him. — Viņš patīk pat manam sunim. Pirms better vai colder tas ir vēl.",
    "Matemātikā pretstati ir even – odd (pāra – nepāra)."
   ],
   "important": [
@@ -915,10 +915,13 @@
     {
      "blue": [
       "even",
-      "Even my dog likes him."
+      "Even my dog likes him.",
+      "better",
+      "colder"
      ],
      "purple": [
-      "pat"
+      "pat",
+      "vēl"
      ]
     },
     {
@@ -1958,7 +1961,7 @@
    "Boot datoram nozīmē palaist sistēmu, reboot — pārstartēt."
   ],
   "important": [
-   "Amerikāņi automašīnas bagāžnieku sauc trunk, nevis boot.",
+   "Amerikāņi automašīnas bagāžnieku sauc par trunk, nevis boot.",
    "Nejauc boot un boat: in the boot — bagāžniekā, in the boat — laivā."
   ],
   "check": "",
@@ -2910,7 +2913,7 @@
    {
     "word": "office",
     "meaning": "birojs",
-    "example": "The office is on the second floor. – Birojs ir otrajā stāvā."
+    "example": "The office is on the second floor. – Birojs ir trešajā stāvā."
    }
   ],
   "tip": [
@@ -5077,7 +5080,7 @@
   ],
   "important": [
    "Pilsētas autobuss ir bus. Coach britiem ir ērts autobuss gariem braucieniem.",
-   "Amerikāņi tālsatiksmes autobusu parasti sauc bus, un fly coach viņiem nozīmē lidot ekonomiskajā klasē."
+   "Amerikāņi tālsatiksmes autobusu parasti sauc par bus, un fly coach viņiem nozīmē lidot ekonomiskajā klasē."
   ],
   "check": "",
   "sectionAccents": {
@@ -6270,7 +6273,7 @@
   ],
   "important": [
    "Skolas stunda nav hour. Nesaki „an English hour”, saki an English lesson.",
-   "Amerikāņu angļu valodā skolas stundu parasti sauc class."
+   "Amerikāņu angļu valodā skolas stundu parasti sauc par class."
   ],
   "check": "",
   "sectionAccents": {
@@ -7188,7 +7191,7 @@
    {
     "word": "fourth",
     "meaning": "ceturtais",
-    "example": "He lives on the fourth floor. – Viņš dzīvo ceturtajā stāvā."
+    "example": "This is my fourth cup of tea. – Šī ir mana ceturtā tējas tase."
    },
    {
     "word": "district",
@@ -7875,7 +7878,7 @@
   "examples": [
    {
     "en": "Let me introduce my wife.",
-    "lv": "Atļaujiet iepazīstināt ar manu sievu."
+    "lv": "Atļaujiet iepazīstināt ar savu sievu."
    },
    {
     "en": "The school introduced new rules.",
@@ -10276,7 +10279,7 @@
   ],
   "important": [
    "Lielbritānijā „rokassomiņa” nav purse, bet handbag vai bag.",
-   "Nelielu maciņu monētām amerikāņi sauc a coin purse."
+   "Nelielu maciņu monētām amerikāņi sauc par a coin purse."
   ],
   "check": "",
   "sectionAccents": {
@@ -10942,7 +10945,7 @@
   "level": "A2",
   "en": "show",
   "type": "POLY",
-  "translation": "Rādīt • Raidījums • Izstāde",
+  "translation": "Rādīt • Raidījums • Izrāde • Izstāde",
   "forms": [
    "show",
    "showed",
@@ -10993,12 +10996,12 @@
    }
   ],
   "tip": [
-   "Ar me, us un him aiz tā tas ir rādīt, ar TV — raidījums, ar flower, dog vai art — izstāde.",
+   "Ar me, us un him aiz tā tas ir rādīt, ar TV — raidījums, teātrī — izrāde, ar flower, dog vai art — izstāde.",
    "Show up nozīmē ierasties, show off — lielīties."
   ],
   "important": [
    "Saki show me, nevis „show to me”: Show me your hands! — Parādi man rokas!",
-   "Nopietnu mākslas izstādi biežāk sauc exhibition. Show biežāk ir suņu, ziedu vai modes skate."
+   "Nopietnu mākslas izstādi biežāk sauc par exhibition. Show biežāk ir suņu, ziedu vai modes skate."
   ],
   "check": "",
   "sectionAccents": {
@@ -11147,6 +11150,7 @@
      "purple": [
       "rādīt",
       "raidījums",
+      "izrāde",
       "izstāde"
      ]
     },

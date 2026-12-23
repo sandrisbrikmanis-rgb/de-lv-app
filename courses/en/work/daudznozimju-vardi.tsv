@@ -375,7 +375,7 @@ shoot	šaut • filmēt • dzinums (augam)	A2	1		a2:1219 b2:1678
 ship	kuģis • nosūtīt (preci)	A2	2		a2:1220
 sign	zīme • parakstīt • izkārtne	A2	1		a2:1221 a2:1503 b1:3761
 hit	sist • trāpīt • hits (dziesma)	A2	1		a2:1225 b1:2447 b1:2908
-close	aizvērt • tuvu • tuvs (draugs)	A2	1	izruna: [kləʊz] aizvērt / [kləʊs] tuvu, tuvs	a2:1228
+close	aizvērt • tuvs	A2	1	izruna: [kləʊz] aizvērt / [kləʊs] tuvu, tuvs	a2:1228
 tie	kaklasaite • sasiet • neizšķirts rezultāts	A2	1		a2:1231 b1:446
 swallow	norīt • bezdelīga	A2	1		a2:1235 b1:2541
 dirt	netīrumi • zeme (augsne)	A2	2		a2:1240
@@ -480,7 +480,7 @@ quiz	viktorīna • īss kontroldarbs (US)	A2	2		a2:1706
 tour	ekskursija • turneja	A2	2		a2:1713 b1:2361
 tip	padoms • dzeramnauda • gals (smaile) • izgāztuve (GB)	A2	1		a2:1735 b1:2686 b1:3691
 move	kustēties • pārvākties • aizkustināt • gājiens (spēlē)	A2	1		a2:1737 b1:421
-show	rādīt • raidījums • izstāde	A2	1		a2:1755 b1:2412 b1:3169 b1:3635 b2:721
+show	rādīt • raidījums • izrāde • izstāde	A2	1		a2:1755 b1:2412 b1:3169 b1:3635 b2:721
 magazine	žurnāls • aptvere (ierocim)	A2	2		a2:1756
 experience	pieredze • piedzīvojums • piedzīvot	B1	1		b1:1 b1:798 b1:3464
 alarm	modinātājs • signalizācija • satraukums	B1	1		b1:11
@@ -641,7 +641,7 @@ fair	godīgs • gaišs (mati, āda) • gadatirgus • viduvējs	B1	1		b1:1071 
 justice	taisnīgums • tieslietas • tiesnesis	B1	2		b1:1072
 sex	dzimums • sekss	B1	1		b1:1086 b1:2608
 society	sabiedrība • biedrība	B1	1		b1:1088 b1:3058
-cereal	labība • brokastu pārslas	B1	1		b1:1097
+cereal	brokastu pārslas • labība	B1	1		b1:1097
 certain	drošs • kāds (noteikts)	B1	1		b1:1106
 balance	līdzsvars • konta atlikums	B1	1		b1:1123
 grave	kaps • nopietns	B1	1		b1:1134 b2:1024
@@ -650,7 +650,7 @@ degree	grāds • augstskolas diploms • pakāpe (apmērs)	B1	2		b1:1136
 handle	rokturis • tikt galā • apieties ar	B1	1		b1:1144 b1:2753 b1:2971 b2:311
 cricket	circenis • krikets	B1	1		b1:1149
 pit	bedre • raktuves • augļa kauliņš (US)	B1	2		b1:1153
-found	dibināt • atrada	B1	1	atrada: find – found – found; dibināt: found – founded	b1:1154
+found	atrada • dibināt	B1	1	atrada: find – found – found; dibināt: found – founded	b1:1154
 valid	derīgs • pamatots	B1	2		b1:1162
 estate	īpašums (zeme) • mantojums • dzīvojamais rajons (GB)	B1	2		b1:1165 b2:1352
 chop	kapāt, smalcināt • karbonāde	B1	2		b1:1172

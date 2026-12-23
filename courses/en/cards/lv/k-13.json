@@ -11,7 +11,7 @@
   ],
   "explanation": [
    "Galvenā doma: sphere ir apaļš ķermenis — lode. Pārnestā nozīmē tā ir darbības vai dzīves joma.",
-   "Lode ir ģeometrijas un zinātnes vārds; bumbu, ar ko spēlējas, sauc ball.",
+   "Lode ir ģeometrijas un zinātnes vārds; bumbu, ar ko spēlējas, sauc par ball.",
    "Joma parasti stāv kopā ar īpašības vārdu: the political sphere — politikas joma, the public sphere — sabiedriskā joma."
   ],
   "examples": [
@@ -1893,7 +1893,7 @@
   ],
   "important": [
    "Uzsvars ir uz otrās zilbes: maTErial, nevis uz pirmās kā latviski.",
-   "Skolas vielu ikdienā biežāk sauc subject vai topic, nevis material."
+   "Mācību priekšmets skolā ir subject, nevis material."
   ],
   "check": "",
   "sectionAccents": {
@@ -2051,7 +2051,6 @@
     {
      "blue": [
       "subject",
-      "topic",
       "material"
      ]
     }
@@ -2582,7 +2581,7 @@
   ],
   "tip": [
    "Ja model staigā, pozē vai valkā tērpus, tā ir modele (angliski arī vīrietis ir model).",
-   "Pirms cita lietvārda model nozīmē parauga vai priekšzīmīgs: a model student — priekšzīmīgs students."
+   "Pirms cilvēka apzīmējuma model nozīmē paraugs, priekšzīmīgs: a model student — priekšzīmīgs students. Bet a model train ir vilciena modelis."
   ],
   "important": [
    "Asins vai krēma paraugs nav model, bet sample.",
@@ -2731,11 +2730,13 @@
     {
      "blue": [
       "model",
-      "a model student"
+      "a model student",
+      "a model train"
      ],
      "purple": [
-      "parauga",
-      "priekšzīmīgs"
+      "paraugs",
+      "priekšzīmīgs",
+      "modelis"
      ]
     }
    ],
@@ -4140,7 +4141,7 @@
   "explanation": [
    "Galvenā doma: notebook ir piezīmju grāmatiņa vai klade. Datoru veikalā tas var būt arī neliels klēpjdators.",
    "Vārds veidots no note (piezīme) un book (grāmata), tāpēc pirmā nozīme ir par papīru.",
-   "Klēpjdatoru ikdienā parasti sauc laptop."
+   "Klēpjdatoru ikdienā parasti sauc par laptop."
   ],
   "examples": [
    {
@@ -4645,7 +4646,7 @@
   ],
   "important": [
    "Kāršu kava britiem ir a pack of cards, amerikāņiem biežāk a deck of cards.",
-   "Cepumu un čipsu paciņu briti parasti sauc packet; pack biežāk ir vairāku vienādu lietu komplekts."
+   "Cepumu un čipsu paciņu briti parasti sauc par packet; pack biežāk ir vairāku vienādu lietu komplekts."
   ],
   "check": "",
   "sectionAccents": {
@@ -5120,7 +5121,7 @@
   ],
   "important": [
    "Ķīmiskā tīrītava ir the dry cleaner's — ar apostrofu un s, jo domāts veikals.",
-   "Britu angļu valodā putekļsūcēju sauc arī hoover."
+   "Britu angļu valodā putekļsūcēju sauc arī par hoover."
   ],
   "check": "",
   "sectionAccents": {
@@ -8322,7 +8323,7 @@
    "dummies"
   ],
   "explanation": [
-   "Galvenā doma: dummy ir kaut kas neīsts, kas aizstāj īsto: mazuļa knupītis vai veikala manekens. Par cilvēku tas ir rupjš vārds muļķis.",
+   "Galvenā doma: dummy ir kaut kas neīsts, kas aizstāj īsto: mazuļa knupītis vai veikala manekens. Par cilvēku tas ir nievājošs sarunvalodas vārds muļķis.",
    "Knupītis ir britu nozīme. Amerikāņi saka pacifier.",
    "Manekens stāv skatlogā vai noder izmēģinājumos: a crash test dummy — manekens avāriju testiem."
   ],
@@ -8371,7 +8372,7 @@
   ],
   "important": [
    "Par cilvēku dummy ir aizvainojošs. Svešiem to nesaki.",
-   "Veikala manekenu sauc arī mannequin, bet dzīva modele, kas rāda tērpus, ir model."
+   "Veikala manekenu sauc arī par mannequin, bet dzīva modele, kas rāda tērpus, ir model."
   ],
   "check": "",
   "sectionAccents": {
@@ -8809,8 +8810,8 @@
     "lv": "Viņam ir plati pleci."
    },
    {
-    "en": "Don't walk on the shoulder of the motorway.",
-    "lv": "Neej pa automaģistrāles nomali."
+    "en": "We stopped on the shoulder of the road.",
+    "lv": "Mēs apstājāmies uz ceļa nomales."
    }
   ],
   "comparison": [
@@ -8924,7 +8925,7 @@
      },
      "lv": {
       "purple": [
-       "nomali"
+       "nomales"
       ]
      }
     }
@@ -9508,7 +9509,7 @@
    "Angļu vārds der gan vīrietim, gan sievietei; latviski izvēlies sekretārs vai sekretāre."
   ],
   "important": [
-   "Netulko Secretary of State kā „valsts sekretārs”: ASV tas ir ārlietu ministrs, Lielbritānijā — kādas nozares ministrs.",
+   "ASV Secretary of State ir ārlietu ministrs, lai gan latviešu ziņās viņu bieži sauc par „valsts sekretāru”. Lielbritānijā tas ir kādas nozares ministrs.",
    "Daudzskaitlī y mainās uz ie: secretaries."
   ],
   "check": "",
@@ -10194,7 +10195,7 @@
   ],
   "important": [
    "Viena seriāla sērija ir episode, nevis series.",
-   "Britiem series var būt arī viena sezona: series two. Amerikāņi to sauc season two."
+   "Britiem series var būt arī viena sezona: series two. Amerikāņi to sauc par season two."
   ],
   "check": "",
   "sectionAccents": {
