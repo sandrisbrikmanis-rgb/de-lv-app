@@ -1,0 +1,1003 @@
+[
+ {
+  "id": "a2:289",
+  "level": "A2",
+  "infinitive": "burn",
+  "de": "brennen",
+  "model": "IRR",
+  "stative": false,
+  "impersonal": false,
+  "forms": {
+   "present": "I burn · he burns",
+   "continuous": "he is burning",
+   "past": "he burned",
+   "perfect": "he has burned",
+   "future": "he will burn",
+   "participle": "burned"
+  },
+  "ing": "burning",
+  "table": {
+   "present": [
+    "burn",
+    "burn",
+    "burns",
+    "burn",
+    "burn"
+   ],
+   "continuous": [
+    "am burning",
+    "are burning",
+    "is burning",
+    "are burning",
+    "are burning"
+   ],
+   "past": [
+    "burned",
+    "burned",
+    "burned",
+    "burned",
+    "burned"
+   ],
+   "perfect": [
+    "have burned",
+    "have burned",
+    "has burned",
+    "have burned",
+    "have burned"
+   ],
+   "future": [
+    "will burn",
+    "will burn",
+    "will burn",
+    "will burn",
+    "will burn"
+   ]
+  },
+  "gb": "burn"
+ },
+ {
+  "id": "b1:2857",
+  "level": "B1",
+  "infinitive": "dive",
+  "de": "tauchen",
+  "model": "IRR",
+  "stative": false,
+  "impersonal": false,
+  "forms": {
+   "present": "I dive · he dives",
+   "continuous": "he is diving",
+   "past": "he dove / dived",
+   "perfect": "he has dived",
+   "future": "he will dive",
+   "participle": "dived"
+  },
+  "ing": "diving",
+  "table": {
+   "present": [
+    "dive",
+    "dive",
+    "dives",
+    "dive",
+    "dive"
+   ],
+   "continuous": [
+    "am diving",
+    "are diving",
+    "is diving",
+    "are diving",
+    "are diving"
+   ],
+   "past": [
+    "dove / dived",
+    "dove / dived",
+    "dove / dived",
+    "dove / dived",
+    "dove / dived"
+   ],
+   "perfect": [
+    "have dived",
+    "have dived",
+    "has dived",
+    "have dived",
+    "have dived"
+   ],
+   "future": [
+    "will dive",
+    "will dive",
+    "will dive",
+    "will dive",
+    "will dive"
+   ]
+  },
+  "gb": "dive"
+ },
+ {
+  "id": "a2:1465",
+  "level": "A2",
+  "infinitive": "dream",
+  "de": "träumen",
+  "model": "IRR",
+  "stative": false,
+  "impersonal": false,
+  "forms": {
+   "present": "I dream · he dreams",
+   "continuous": "he is dreaming",
+   "past": "he dreamed",
+   "perfect": "he has dreamed",
+   "future": "he will dream",
+   "participle": "dreamed"
+  },
+  "ing": "dreaming",
+  "table": {
+   "present": [
+    "dream",
+    "dream",
+    "dreams",
+    "dream",
+    "dream"
+   ],
+   "continuous": [
+    "am dreaming",
+    "are dreaming",
+    "is dreaming",
+    "are dreaming",
+    "are dreaming"
+   ],
+   "past": [
+    "dreamed",
+    "dreamed",
+    "dreamed",
+    "dreamed",
+    "dreamed"
+   ],
+   "perfect": [
+    "have dreamed",
+    "have dreamed",
+    "has dreamed",
+    "have dreamed",
+    "have dreamed"
+   ],
+   "future": [
+    "will dream",
+    "will dream",
+    "will dream",
+    "will dream",
+    "will dream"
+   ]
+  },
+  "gb": "dream"
+ },
+ {
+  "id": "a1:471",
+  "level": "A1",
+  "infinitive": "fit",
+  "de": "passen",
+  "model": "IRR",
+  "stative": true,
+  "impersonal": false,
+  "forms": {
+   "present": "it fits",
+   "continuous": "",
+   "past": "it fit",
+   "perfect": "it has fit",
+   "future": "it will fit",
+   "participle": "fit"
+  },
+  "ing": "fitting",
+  "table": {
+   "present": [
+    "fit",
+    "fit",
+    "fits",
+    "fit",
+    "fit"
+   ],
+   "past": [
+    "fit",
+    "fit",
+    "fit",
+    "fit",
+    "fit"
+   ],
+   "perfect": [
+    "have fit",
+    "have fit",
+    "has fit",
+    "have fit",
+    "have fit"
+   ],
+   "future": [
+    "will fit",
+    "will fit",
+    "will fit",
+    "will fit",
+    "will fit"
+   ]
+  },
+  "gb": "fit"
+ },
+ {
+  "id": "a1:82",
+  "level": "A1",
+  "infinitive": "get",
+  "de": "bekommen",
+  "model": "IRR",
+  "stative": false,
+  "impersonal": false,
+  "forms": {
+   "present": "I get · he gets",
+   "continuous": "he is getting",
+   "past": "he got",
+   "perfect": "he has gotten",
+   "future": "he will get",
+   "participle": "gotten"
+  },
+  "ing": "getting",
+  "table": {
+   "present": [
+    "get",
+    "get",
+    "gets",
+    "get",
+    "get"
+   ],
+   "continuous": [
+    "am getting",
+    "are getting",
+    "is getting",
+    "are getting",
+    "are getting"
+   ],
+   "past": [
+    "got",
+    "got",
+    "got",
+    "got",
+    "got"
+   ],
+   "perfect": [
+    "have gotten",
+    "have gotten",
+    "has gotten",
+    "have gotten",
+    "have gotten"
+   ],
+   "future": [
+    "will get",
+    "will get",
+    "will get",
+    "will get",
+    "will get"
+   ]
+  },
+  "gb": "get"
+ },
+ {
+  "id": "a2:822",
+  "level": "A2",
+  "infinitive": "kneel",
+  "de": "knien",
+  "model": "IRR",
+  "stative": false,
+  "impersonal": false,
+  "forms": {
+   "present": "I kneel · he kneels",
+   "continuous": "he is kneeling",
+   "past": "he knelt / kneeled",
+   "perfect": "he has knelt / kneeled",
+   "future": "he will kneel",
+   "participle": "knelt / kneeled"
+  },
+  "ing": "kneeling",
+  "table": {
+   "present": [
+    "kneel",
+    "kneel",
+    "kneels",
+    "kneel",
+    "kneel"
+   ],
+   "continuous": [
+    "am kneeling",
+    "are kneeling",
+    "is kneeling",
+    "are kneeling",
+    "are kneeling"
+   ],
+   "past": [
+    "knelt / kneeled",
+    "knelt / kneeled",
+    "knelt / kneeled",
+    "knelt / kneeled",
+    "knelt / kneeled"
+   ],
+   "perfect": [
+    "have knelt / kneeled",
+    "have knelt / kneeled",
+    "has knelt / kneeled",
+    "have knelt / kneeled",
+    "have knelt / kneeled"
+   ],
+   "future": [
+    "will kneel",
+    "will kneel",
+    "will kneel",
+    "will kneel",
+    "will kneel"
+   ]
+  },
+  "gb": "kneel"
+ },
+ {
+  "id": "b1:120",
+  "level": "B1",
+  "infinitive": "lean",
+  "de": "anlehnen",
+  "model": "IRR",
+  "stative": false,
+  "impersonal": false,
+  "forms": {
+   "present": "I lean · he leans",
+   "continuous": "he is leaning",
+   "past": "he leaned",
+   "perfect": "he has leaned",
+   "future": "he will lean",
+   "participle": "leaned"
+  },
+  "ing": "leaning",
+  "table": {
+   "present": [
+    "lean",
+    "lean",
+    "leans",
+    "lean",
+    "lean"
+   ],
+   "continuous": [
+    "am leaning",
+    "are leaning",
+    "is leaning",
+    "are leaning",
+    "are leaning"
+   ],
+   "past": [
+    "leaned",
+    "leaned",
+    "leaned",
+    "leaned",
+    "leaned"
+   ],
+   "perfect": [
+    "have leaned",
+    "have leaned",
+    "has leaned",
+    "have leaned",
+    "have leaned"
+   ],
+   "future": [
+    "will lean",
+    "will lean",
+    "will lean",
+    "will lean",
+    "will lean"
+   ]
+  },
+  "gb": "lean"
+ },
+ {
+  "id": "a1:4",
+  "level": "A1",
+  "infinitive": "learn",
+  "de": "lernen",
+  "model": "IRR",
+  "stative": false,
+  "impersonal": false,
+  "forms": {
+   "present": "I learn · he learns",
+   "continuous": "he is learning",
+   "past": "he learned",
+   "perfect": "he has learned",
+   "future": "he will learn",
+   "participle": "learned"
+  },
+  "ing": "learning",
+  "table": {
+   "present": [
+    "learn",
+    "learn",
+    "learns",
+    "learn",
+    "learn"
+   ],
+   "continuous": [
+    "am learning",
+    "are learning",
+    "is learning",
+    "are learning",
+    "are learning"
+   ],
+   "past": [
+    "learned",
+    "learned",
+    "learned",
+    "learned",
+    "learned"
+   ],
+   "perfect": [
+    "have learned",
+    "have learned",
+    "has learned",
+    "have learned",
+    "have learned"
+   ],
+   "future": [
+    "will learn",
+    "will learn",
+    "will learn",
+    "will learn",
+    "will learn"
+   ]
+  },
+  "gb": "learn"
+ },
+ {
+  "id": "b1:424",
+  "level": "B1",
+  "infinitive": "prove",
+  "de": "beweisen",
+  "model": "IRR",
+  "stative": false,
+  "impersonal": false,
+  "forms": {
+   "present": "I prove · he proves",
+   "continuous": "he is proving",
+   "past": "he proved",
+   "perfect": "he has proven / proved",
+   "future": "he will prove",
+   "participle": "proven / proved"
+  },
+  "ing": "proving",
+  "table": {
+   "present": [
+    "prove",
+    "prove",
+    "proves",
+    "prove",
+    "prove"
+   ],
+   "continuous": [
+    "am proving",
+    "are proving",
+    "is proving",
+    "are proving",
+    "are proving"
+   ],
+   "past": [
+    "proved",
+    "proved",
+    "proved",
+    "proved",
+    "proved"
+   ],
+   "perfect": [
+    "have proven / proved",
+    "have proven / proved",
+    "has proven / proved",
+    "have proven / proved",
+    "have proven / proved"
+   ],
+   "future": [
+    "will prove",
+    "will prove",
+    "will prove",
+    "will prove",
+    "will prove"
+   ]
+  },
+  "gb": "prove"
+ },
+ {
+  "id": "a2:1755",
+  "level": "A2",
+  "infinitive": "show",
+  "de": "zeigen",
+  "model": "IRR",
+  "stative": false,
+  "impersonal": false,
+  "forms": {
+   "present": "I show · he shows",
+   "continuous": "he is showing",
+   "past": "he showed",
+   "perfect": "he has shown",
+   "future": "he will show",
+   "participle": "shown"
+  },
+  "ing": "showing",
+  "table": {
+   "present": [
+    "show",
+    "show",
+    "shows",
+    "show",
+    "show"
+   ],
+   "continuous": [
+    "am showing",
+    "are showing",
+    "is showing",
+    "are showing",
+    "are showing"
+   ],
+   "past": [
+    "showed",
+    "showed",
+    "showed",
+    "showed",
+    "showed"
+   ],
+   "perfect": [
+    "have shown",
+    "have shown",
+    "has shown",
+    "have shown",
+    "have shown"
+   ],
+   "future": [
+    "will show",
+    "will show",
+    "will show",
+    "will show",
+    "will show"
+   ]
+  },
+  "gb": "show"
+ },
+ {
+  "id": "a2:1163",
+  "level": "A2",
+  "infinitive": "smell",
+  "de": "riechen",
+  "model": "IRR",
+  "stative": false,
+  "impersonal": false,
+  "forms": {
+   "present": "I smell · he smells",
+   "continuous": "he is smelling",
+   "past": "he smelled",
+   "perfect": "he has smelled",
+   "future": "he will smell",
+   "participle": "smelled"
+  },
+  "ing": "smelling",
+  "table": {
+   "present": [
+    "smell",
+    "smell",
+    "smells",
+    "smell",
+    "smell"
+   ],
+   "continuous": [
+    "am smelling",
+    "are smelling",
+    "is smelling",
+    "are smelling",
+    "are smelling"
+   ],
+   "past": [
+    "smelled",
+    "smelled",
+    "smelled",
+    "smelled",
+    "smelled"
+   ],
+   "perfect": [
+    "have smelled",
+    "have smelled",
+    "has smelled",
+    "have smelled",
+    "have smelled"
+   ],
+   "future": [
+    "will smell",
+    "will smell",
+    "will smell",
+    "will smell",
+    "will smell"
+   ]
+  },
+  "gb": "smell"
+ },
+ {
+  "id": "b1:2454",
+  "level": "B1",
+  "infinitive": "sneak",
+  "de": "schleichen",
+  "model": "IRR",
+  "stative": false,
+  "impersonal": false,
+  "forms": {
+   "present": "I sneak · he sneaks",
+   "continuous": "he is sneaking",
+   "past": "he sneaked / snuck",
+   "perfect": "he has sneaked / snuck",
+   "future": "he will sneak",
+   "participle": "sneaked / snuck"
+  },
+  "ing": "sneaking",
+  "table": {
+   "present": [
+    "sneak",
+    "sneak",
+    "sneaks",
+    "sneak",
+    "sneak"
+   ],
+   "continuous": [
+    "am sneaking",
+    "are sneaking",
+    "is sneaking",
+    "are sneaking",
+    "are sneaking"
+   ],
+   "past": [
+    "sneaked / snuck",
+    "sneaked / snuck",
+    "sneaked / snuck",
+    "sneaked / snuck",
+    "sneaked / snuck"
+   ],
+   "perfect": [
+    "have sneaked / snuck",
+    "have sneaked / snuck",
+    "has sneaked / snuck",
+    "have sneaked / snuck",
+    "have sneaked / snuck"
+   ],
+   "future": [
+    "will sneak",
+    "will sneak",
+    "will sneak",
+    "will sneak",
+    "will sneak"
+   ]
+  },
+  "gb": "sneak"
+ },
+ {
+  "id": "a1:717",
+  "level": "A1",
+  "infinitive": "spell",
+  "de": "buchstabieren",
+  "model": "IRR",
+  "stative": false,
+  "impersonal": false,
+  "forms": {
+   "present": "I spell · he spells",
+   "continuous": "he is spelling",
+   "past": "he spelled",
+   "perfect": "he has spelled",
+   "future": "he will spell",
+   "participle": "spelled"
+  },
+  "ing": "spelling",
+  "table": {
+   "present": [
+    "spell",
+    "spell",
+    "spells",
+    "spell",
+    "spell"
+   ],
+   "continuous": [
+    "am spelling",
+    "are spelling",
+    "is spelling",
+    "are spelling",
+    "are spelling"
+   ],
+   "past": [
+    "spelled",
+    "spelled",
+    "spelled",
+    "spelled",
+    "spelled"
+   ],
+   "perfect": [
+    "have spelled",
+    "have spelled",
+    "has spelled",
+    "have spelled",
+    "have spelled"
+   ],
+   "future": [
+    "will spell",
+    "will spell",
+    "will spell",
+    "will spell",
+    "will spell"
+   ]
+  },
+  "gb": "spell"
+ },
+ {
+  "id": "b1:2707",
+  "level": "B1",
+  "infinitive": "spit",
+  "de": "spucken",
+  "model": "IRR",
+  "stative": false,
+  "impersonal": false,
+  "forms": {
+   "present": "I spit · he spits",
+   "continuous": "he is spitting",
+   "past": "he spit / spat",
+   "perfect": "he has spit / spat",
+   "future": "he will spit",
+   "participle": "spit / spat"
+  },
+  "ing": "spitting",
+  "table": {
+   "present": [
+    "spit",
+    "spit",
+    "spits",
+    "spit",
+    "spit"
+   ],
+   "continuous": [
+    "am spitting",
+    "are spitting",
+    "is spitting",
+    "are spitting",
+    "are spitting"
+   ],
+   "past": [
+    "spit / spat",
+    "spit / spat",
+    "spit / spat",
+    "spit / spat",
+    "spit / spat"
+   ],
+   "perfect": [
+    "have spit / spat",
+    "have spit / spat",
+    "has spit / spat",
+    "have spit / spat",
+    "have spit / spat"
+   ],
+   "future": [
+    "will spit",
+    "will spit",
+    "will spit",
+    "will spit",
+    "will spit"
+   ]
+  },
+  "gb": "spit"
+ },
+ {
+  "id": "b1:3055",
+  "level": "B1",
+  "infinitive": "spoil",
+  "de": "verderben",
+  "model": "IRR",
+  "stative": false,
+  "impersonal": false,
+  "forms": {
+   "present": "I spoil · he spoils",
+   "continuous": "he is spoiling",
+   "past": "he spoiled",
+   "perfect": "he has spoiled",
+   "future": "he will spoil",
+   "participle": "spoiled"
+  },
+  "ing": "spoiling",
+  "table": {
+   "present": [
+    "spoil",
+    "spoil",
+    "spoils",
+    "spoil",
+    "spoil"
+   ],
+   "continuous": [
+    "am spoiling",
+    "are spoiling",
+    "is spoiling",
+    "are spoiling",
+    "are spoiling"
+   ],
+   "past": [
+    "spoiled",
+    "spoiled",
+    "spoiled",
+    "spoiled",
+    "spoiled"
+   ],
+   "perfect": [
+    "have spoiled",
+    "have spoiled",
+    "has spoiled",
+    "have spoiled",
+    "have spoiled"
+   ],
+   "future": [
+    "will spoil",
+    "will spoil",
+    "will spoil",
+    "will spoil",
+    "will spoil"
+   ]
+  },
+  "gb": "spoil"
+ },
+ {
+  "id": "a2:11",
+  "level": "A2",
+  "infinitive": "cancel",
+  "de": "absagen",
+  "model": "REG",
+  "stative": false,
+  "impersonal": false,
+  "forms": {
+   "present": "I cancel · he cancels",
+   "continuous": "he is canceling",
+   "past": "he canceled",
+   "perfect": "he has canceled",
+   "future": "he will cancel",
+   "participle": "canceled"
+  },
+  "ing": "canceling",
+  "table": {
+   "present": [
+    "cancel",
+    "cancel",
+    "cancels",
+    "cancel",
+    "cancel"
+   ],
+   "continuous": [
+    "am canceling",
+    "are canceling",
+    "is canceling",
+    "are canceling",
+    "are canceling"
+   ],
+   "past": [
+    "canceled",
+    "canceled",
+    "canceled",
+    "canceled",
+    "canceled"
+   ],
+   "perfect": [
+    "have canceled",
+    "have canceled",
+    "has canceled",
+    "have canceled",
+    "have canceled"
+   ],
+   "future": [
+    "will cancel",
+    "will cancel",
+    "will cancel",
+    "will cancel",
+    "will cancel"
+   ]
+  },
+  "gb": "cancel"
+ },
+ {
+  "id": "a2:1481",
+  "level": "A2",
+  "infinitive": "practice",
+  "de": "üben",
+  "model": "REG",
+  "stative": false,
+  "impersonal": false,
+  "forms": {
+   "present": "I practice · he practices",
+   "continuous": "he is practicing",
+   "past": "he practiced",
+   "perfect": "he has practiced",
+   "future": "he will practice",
+   "participle": "practiced"
+  },
+  "ing": "practicing",
+  "table": {
+   "present": [
+    "practice",
+    "practice",
+    "practices",
+    "practice",
+    "practice"
+   ],
+   "continuous": [
+    "am practicing",
+    "are practicing",
+    "is practicing",
+    "are practicing",
+    "are practicing"
+   ],
+   "past": [
+    "practiced",
+    "practiced",
+    "practiced",
+    "practiced",
+    "practiced"
+   ],
+   "perfect": [
+    "have practiced",
+    "have practiced",
+    "has practiced",
+    "have practiced",
+    "have practiced"
+   ],
+   "future": [
+    "will practice",
+    "will practice",
+    "will practice",
+    "will practice",
+    "will practice"
+   ]
+  },
+  "gb": "practise"
+ },
+ {
+  "id": "a2:1148",
+  "level": "A2",
+  "infinitive": "travel",
+  "de": "reisen",
+  "model": "REG",
+  "stative": false,
+  "impersonal": false,
+  "forms": {
+   "present": "I travel · he travels",
+   "continuous": "he is traveling",
+   "past": "he traveled",
+   "perfect": "he has traveled",
+   "future": "he will travel",
+   "participle": "traveled"
+  },
+  "ing": "traveling",
+  "table": {
+   "present": [
+    "travel",
+    "travel",
+    "travels",
+    "travel",
+    "travel"
+   ],
+   "continuous": [
+    "am traveling",
+    "are traveling",
+    "is traveling",
+    "are traveling",
+    "are traveling"
+   ],
+   "past": [
+    "traveled",
+    "traveled",
+    "traveled",
+    "traveled",
+    "traveled"
+   ],
+   "perfect": [
+    "have traveled",
+    "have traveled",
+    "has traveled",
+    "have traveled",
+    "have traveled"
+   ],
+   "future": [
+    "will travel",
+    "will travel",
+    "will travel",
+    "will travel",
+    "will travel"
+   ]
+  },
+  "gb": "travel"
+ }
+]

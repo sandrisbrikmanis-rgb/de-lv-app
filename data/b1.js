@@ -6835,7 +6835,7 @@ const B1_WORDS = [
     "de": "Datenbank",
     "de_article": "die",
     "de_plural": "die Datenbanken",
-    "lv": "datu banka",
+    "lv": "datubāze",
     "level": "B1"
   },
   {
