@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Angļu kursa 21 lekcijas un 6 lapu tulkošana no LV (GB + USA slānis).
   extract            teksti -> skaits (LV avots: lessons/lv, variants/us/lessons/lv)
-  prep  <l>          W/<l>/todo-1..4.txt  (nr|EN|LV|=ieteikums) un W/<l>/izruna.txt
+  prep  <l>          W/<l>/todo-1..5.txt  (nr|EN|LV|=ieteikums) un W/<l>/izruna.txt
   asm   <l>          W/<l>/gatavs-*.txt (+ labojumi*.txt) -> lessons/i18n/<l>.json un pārbaude
-  view  <l>          W/<l>/skats-1..4.txt pārbaudītājam (nr | EN | LV | tulkojums)
+  view  <l>          W/<l>/skats-1..5.txt pārbaudītājam (nr | EN | LV | tulkojums)
+  fix   <l> [nr,nr]  pārbaudītāja rev.tsv ielikšana, izņemot norādītos nr
   build <l>          lessons/<l>/*.json un variants/us/lessons/<l>/*.json
 Izrunas teksti (ipa) un izruna iekavās tiek pārrakstīta automātiski (pron.py): tulkojamā tekstā tā ir {kam}.
 Atslēga = sha1(LV)[:12]; izrunai sha1('ipa:'+LV)[:12] — tāpēc vārds „ir” un izruna „ir” nesajaucas."""
@@ -36,7 +37,7 @@ def pars():
     for p,_ in files():walk(json.load(open(p)),f)
     return R
 PR=pars()
-mark=lambda t:re.sub(r'\(([^()]*)\)',lambda m:'({'+m[1]+'})' if m[1] in PR else m[0],t)
+mark=lambda t:re.sub(r'\b(biHAIND|biTWĪN)\b',r'{\1}',t) if 'biHAIND' in t else re.sub(r'\(([^()]*)\)',lambda m:'({'+m[1]+'})' if m[1] in PR else m[0],t)
 def texts():
     O=collections.OrderedDict()
     for p,_ in files():
@@ -58,10 +59,12 @@ def problems(lv,tr,en=''):
     if '|' in tr:p.append('zīme |')
     return p
 NAMES=re.compile(r'\b(Mart[au]|Albert|Robert|Alm|Ann[aui])')
-def usable(t):return '*' not in t and '(' not in t and t not in('ir','no','es','jo') and not NAMES.search(t)   # spāņu kursa tulkojums der
+def usable(t):return '*' not in t and '(' not in t and t not in('ir','no','es','jo','viņas') and not NAMES.search(t)   # spāņu kursa tulkojums der
 def tm(l):
     p=f'{TM}/{l}.json';return json.load(open(p)) if os.path.exists(p) else {}
-def split(rows,size):
+def split(rows,size):   # 4 daļas pamatam + atsevišķa USA slānim
+    b=[r for r in rows if not r[2][0].startswith('USA')];return split4(b,sum(len(r[1]) for r in b)/4)+[rows[len(b):]]
+def split4(rows,size):
     out=[[]];n=0
     for r in rows:
         if n>size and r[2][0]!=out[-1][-1][2][0]:out.append([]);n=0
@@ -121,9 +124,24 @@ def build(l):
         p=os.path.join(EN,d.format(l=l),os.path.basename(f));os.makedirs(os.path.dirname(p),exist_ok=True)
         json.dump(j,open(p,'w'),ensure_ascii=False,indent=1)
     print(l,'uzbūvēts')
+def fix(l,no=()):
+    """rev.tsv -> labojumi-rev.txt (izņemot nepieņemtos nr) + žurnāls lessons/i18n/parbaude/<l>.tsv"""
+    T_={i:t for i,t,_ in order()};old=load(l);os.makedirs(f'{EN}/lessons/i18n/parbaude',exist_ok=True);n=[0,0]
+    with open(f'{W}/{l}/labojumi-rev.txt','w') as o,open(f'{EN}/lessons/i18n/parbaude/{l}.tsv','w') as j:
+        for ln in open(f'{W}/{l}/rev.tsv'):
+            x=ln.rstrip('\n').split('\t')
+            if len(x)<3 or not x[0].strip().isdigit():
+                if ln.strip():print('? ',ln[:120])
+                continue
+            i=int(x[0]);ok=i not in no and not problems(T_[i],x[2]);n[0 if ok else 1]+=1
+            if i not in no and not ok:print('formāts',i,problems(T_[i],x[2]),x[2][:200])
+            if ok:o.write(f'{i}|{x[2]}\n')
+            j.write('\t'.join([x[0],x[1],'ielikts' if ok else 'nav',old.get(i,''),x[2],x[3] if len(x)>3 else ''])+'\n')
+    print(l,'ielikti',n[0],'nav',n[1])
 if __name__=='__main__':
     c=sys.argv[1]
     if c=='extract':R=order();print(len(R),'teksti',sum(len(r[1]) for r in R),'zīmes; izrunas',sum(1 for k in texts() if k[1]))
+    elif c=='fix':fix(sys.argv[2],{int(x) for x in (sys.argv[3].split(',') if len(sys.argv)>3 else [])})
     else:
         for l in sys.argv[2].split(','):
             r={'prep':prep,'asm':asm,'view':view,'build':build}[c](l)

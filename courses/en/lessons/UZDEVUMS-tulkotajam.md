@@ -1,8 +1,8 @@
 # Uzdevums tulkotājam: angļu kursa lekcijas no latviešu valodas uz valodu <l>
 Skolēns runā valodā <l> un mācās ANGĻU valodu. Tu tulko latviešu paskaidrojumus un glosas uz <l>.
 
-**Faili** `/home/claude/w/tr/<l>/`: `izruna.txt` (izlasi pirmo), `todo-1.txt` … `todo-4.txt`. Rinda: `nr|angļu teksts (tikai kontekstam)|latviešu teksts|=ieteikums`. Ieteikums (ja ir) ņemts no gatavā spāņu kursa.
-**Raksti** `gatavs-1.txt` … `gatavs-4.txt` (viens katram todo): `nr|tulkojums`, viena rinda vienam nr, bez zīmes `|` tulkojumā.
+**Faili** `/home/claude/w/tr/<l>/`: `izruna.txt` (izlasi pirmo), `todo-1.txt` … `todo-5.txt` (5. = USA varianta rindas). Rinda: `nr|angļu teksts (tikai kontekstam)|latviešu teksts|=ieteikums`. Ieteikums (ja ir) ņemts no gatavā spāņu kursa.
+**Raksti** `gatavs-1.txt` … `gatavs-5.txt` (viens katram todo): `nr|tulkojums`, viena rinda vienam nr, bez zīmes `|` tulkojumā.
 - Ja ieteikums ir pareizs un der šim ANGĻU tekstam — rindu NERAKSTI (ieteikums tiks paņemts pats). Ja neder — raksti savu. Rindām bez ieteikuma tulkojums obligāts.
 - Raksti pats, ar Write, bez tulkošanas programmām vai skriptiem, kas ģenerē tekstu. Lielu daļu var dalīt: gatavs-1a.txt, gatavs-1b.txt.
 - Beigās: `cd /home/claude/de-lv-app/courses/en/tools && python3 lesson_i18n.py asm <l>` un labo, līdz „kļūdas: 0”. Neko citu repo nemaini, git neaiztiec.
@@ -19,4 +19,5 @@ Skolēns runā valodā <l> un mācās ANGĻU valodu. Tu tulko latviešu paskaidr
 9. Viens termins visā kursā (Present Continuous apraksts, papildinātājs, teikuma priekšmets, prievārds, daudzskaitlis, noteiktais artikuls u. c.) — kā <l> skolu gramatikās. Skaitļi un ciparu daudzums paliek.
 10. Pēdiņas, atstarpes, lielie burti — kā <l> pieņemts. Sākuma lielais / mazais burts un beigu punktuācija kā LV tekstā.
 11. Sadaļa par stāviem: Lielbritānijā ground floor = pirmais stāvs latviski; saskaņo ar to, kā stāvus skaita <l> valodā, un ar angļu tekstu rindā (dažās rindās GB, dažās USA: `## USA lesson-..`).
+12. Zināmie slazdi: *should* = padoms / pienākums (de „sollte”, nevis „soll”; ru „следует”); *hurry* = steigties, nevis skriet; a / an piemēros — nenoteiktais artikuls, ja <l> tāds ir; *her* (viņas) = vienas sievietes; *three books are here* daudzskaitlis paliek; Oscar un Lucy, nevis spāņu forma; stand up ≠ get up (no rīta); „nemēdz” = parasti ne; pavēle — viens termins.
 Atbildē uzraksti īsi: cik rindu, kuri ieteikumi mainīti (skaits), šaubīgās vietas ar nr, atrastās LV kļūdas ar nr. Ne vairāk kā 15 rindas.
