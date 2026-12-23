@@ -1,0 +1,591 @@
+{
+ "id": "lesson3",
+ "title": "Õppetund 3",
+ "subtitle": "Dialoogid, sõnad, hääldus, grammatika ja tõlkimine",
+ "intro": "Kolmas õppetund: dialoogid, sõnad, hääldus, grammatika ja tõlkimine.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoogid / laused",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is doing sums and drawing? We are doing sums and drawing.",
+       "lv": "Kes arvutab ja joonistab? Meie arvutame ja joonistame."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is coming? Paul and Anna are coming.",
+       "lv": "Kes tuleb? Paul ja Anna tulevad."
+      },
+      {
+       "id": "d.3",
+       "en": "What is here? There is a table here.",
+       "lv": "Mis siin seisab? Siin seisab laud."
+      },
+      {
+       "id": "d.4",
+       "en": "What is there? There is a bench there.",
+       "lv": "Mis seal seisab? Seal seisab pink."
+      },
+      {
+       "id": "d.5",
+       "en": "What is here? There is a book here.",
+       "lv": "Mis siin on? Siin on raamat."
+      },
+      {
+       "id": "d.6",
+       "en": "What is there? There is an exercise book there.",
+       "lv": "Mis seal on? Seal on vihik."
+      },
+      {
+       "id": "d.7",
+       "en": "What is hanging here? A picture is hanging here.",
+       "lv": "Mis siin ripub? Siin ripub pilt."
+      },
+      {
+       "id": "d.8",
+       "en": "What is hanging there? A board is hanging there.",
+       "lv": "Mis seal ripub? Seal ripub tahvel."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the book like? The book is thick.",
+       "lv": "Milline on raamat? Raamat on paks."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the exercise book like? The exercise book is thin.",
+       "lv": "Milline on vihik? Vihik on õhuke."
+      },
+      {
+       "id": "d.11",
+       "en": "What is the bench like? The bench is low.",
+       "lv": "Milline on pink? Pink on madal."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the table like? The table is high.",
+       "lv": "Milline on laud? Laud on kõrge."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Sõnad",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who",
+       "lv": "kes (inimese kohta)",
+       "ipa": "huu"
+      },
+      {
+       "id": "v.2",
+       "en": "what",
+       "lv": "mis, mida (asja kohta)",
+       "ipa": "wot"
+      },
+      {
+       "id": "v.3",
+       "en": "here",
+       "lv": "siin",
+       "ipa": "hia"
+      },
+      {
+       "id": "v.4",
+       "en": "there",
+       "lv": "seal",
+       "ipa": "dhea"
+      },
+      {
+       "id": "v.5",
+       "en": "the table",
+       "lv": "laud",
+       "ipa": "dhe TEIbl"
+      },
+      {
+       "id": "v.6",
+       "en": "a table",
+       "lv": "laud",
+       "ipa": "e TEIbl"
+      },
+      {
+       "id": "v.7",
+       "en": "the bench",
+       "lv": "pink",
+       "ipa": "dhe bentš"
+      },
+      {
+       "id": "v.8",
+       "en": "a bench",
+       "lv": "pink",
+       "ipa": "e bentš"
+      },
+      {
+       "id": "v.9",
+       "en": "there is",
+       "lv": "on, asub",
+       "ipa": "dhear iz"
+      },
+      {
+       "id": "v.10",
+       "en": "is there a book here?",
+       "lv": "kas siin on raamat?",
+       "ipa": "iz dhear e buk hia"
+      },
+      {
+       "id": "v.11",
+       "en": "the book",
+       "lv": "raamat",
+       "ipa": "dhe buk"
+      },
+      {
+       "id": "v.12",
+       "en": "a book",
+       "lv": "raamat",
+       "ipa": "e buk"
+      },
+      {
+       "id": "v.13",
+       "en": "hang",
+       "lv": "rippuma",
+       "ipa": "häng"
+      },
+      {
+       "id": "v.14",
+       "en": "hangs",
+       "lv": "ripub",
+       "ipa": "hängz"
+      },
+      {
+       "id": "v.15",
+       "en": "the picture",
+       "lv": "pilt",
+       "ipa": "dhe PIKtša"
+      },
+      {
+       "id": "v.16",
+       "en": "a picture",
+       "lv": "pilt",
+       "ipa": "e PIKtša"
+      },
+      {
+       "id": "v.17",
+       "en": "the board",
+       "lv": "tahvel",
+       "ipa": "dhe bood"
+      },
+      {
+       "id": "v.18",
+       "en": "a board",
+       "lv": "tahvel",
+       "ipa": "e bood"
+      },
+      {
+       "id": "v.19",
+       "en": "what is it like?",
+       "lv": "milline see on?",
+       "ipa": "wot iz it laik"
+      },
+      {
+       "id": "v.20",
+       "en": "is",
+       "lv": "on",
+       "ipa": "iz"
+      },
+      {
+       "id": "v.21",
+       "en": "thick",
+       "lv": "paks, jäme",
+       "ipa": "thik"
+      },
+      {
+       "id": "v.22",
+       "en": "the exercise book",
+       "lv": "vihik",
+       "ipa": "dhii EKsesaiz buk"
+      },
+      {
+       "id": "v.23",
+       "en": "an exercise book",
+       "lv": "vihik",
+       "ipa": "en EKsesaiz buk"
+      },
+      {
+       "id": "v.24",
+       "en": "thin",
+       "lv": "õhuke, peenike",
+       "ipa": "thin"
+      },
+      {
+       "id": "v.25",
+       "en": "low",
+       "lv": "madal",
+       "ipa": "lou"
+      },
+      {
+       "id": "v.26",
+       "en": "high",
+       "lv": "kõrge",
+       "ipa": "hai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Hääldus",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Tähtedel th on kaks häälikut. Mõlemal juhul pannakse keeleots ülemiste hammaste vastu. Helitult: *thick* (thik), *thin* (thin). Heliliselt: *the* (dhe), *there* (dhea)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Tähte h hääldatakse sõna alguses tavaliselt selgelt: *here* (hia), *hang* (häng). Sõnas *who* ei hääldata w-tähte: (huu)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Tähti gh sõnas *high* ei hääldata: (hai)."
+      },
+      {
+       "id": "i.4",
+       "lv": "R-tähte sõna lõpus ja kaashääliku ees briti häälduses ei kuule: *here* (hia), *board* (bood). Kui järgmine sõna algab täishäälikuga, on r kuulda: *there is* (dhear iz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatika",
+   "groups": [
+    {
+     "title": "1. Lause alus",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Lause alus vastab küsimusele *who?* või *what?*. Sõnaga *who* küsitakse inimeste kohta, sõnaga *what* — esemete kohta."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is singing? — She is singing.",
+       "lv": "Kes laulab? — Tema laulab."
+      },
+      {
+       "id": "g1.3",
+       "en": "What is here? — There is a book here.",
+       "lv": "Mis siin on? — Siin on raamat."
+      }
+     ]
+    },
+    {
+     "title": "2. Artiklid",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Inglise keele nimisõnadel ei ole grammatilist sugu, nagu eesti keeleski. Nimisõna ees seisab tavaliselt artikkel. Eesti keeles artikleid ei ole ja seda ei tõlgita. Määrav artikkel on *the*, umbmäärane — *a* või *an*."
+      },
+      {
+       "id": "g2.2",
+       "en": "the book — the books",
+       "lv": "määrav artikkel: raamat — raamatud"
+      },
+      {
+       "id": "g2.3",
+       "en": "the table — the tables",
+       "lv": "määrav artikkel: laud — lauad"
+      },
+      {
+       "id": "g2.4",
+       "en": "a book — some books",
+       "lv": "umbmäärane artikkel: raamat — mõned raamatud"
+      },
+      {
+       "id": "g2.5",
+       "en": "an exercise book — some exercise books",
+       "lv": "*an* kasutatakse täishääliku ees: vihik — mõned vihikud"
+      },
+      {
+       "id": "g2.6",
+       "lv": "*a* ja *an* kasutatakse ainult ainsuses. Rohkem artiklitest on grammatikalehel „Artiklid”."
+      }
+     ]
+    },
+    {
+     "title": "3. Pärisnimed",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Inimeste nimede ees artiklit ei kasutata."
+      },
+      {
+       "id": "g3.2",
+       "en": "Jack is playing, but Mary is singing.",
+       "lv": "Jack mängib, aga Mary laulab."
+      }
+     ]
+    },
+    {
+     "title": "4. Tegusõna koht",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Väitlauses on kõigepealt alus, siis tegusõna. Sõnad *here* ja *there* — siin ja seal — pannakse tavaliselt lause lõppu."
+      },
+      {
+       "id": "g4.2",
+       "en": "A picture is hanging here.",
+       "lv": "Siin ripub pilt."
+      },
+      {
+       "id": "g4.3",
+       "en": "The picture is hanging here.",
+       "lv": "Pilt ripub siin."
+      }
+     ]
+    },
+    {
+     "title": "5. *there is* ja *there are*",
+     "id": "g-there",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Eesti keeles öeldakse, et ese seisab, asub või on. Inglise keeles öeldakse tavaliselt lihtsalt *there is* — on, asub."
+      },
+      {
+       "id": "g5.2",
+       "en": "There is a table here.",
+       "lv": "Siin seisab laud."
+      },
+      {
+       "id": "g5.3",
+       "en": "There is a book here.",
+       "lv": "Siin on raamat."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Sõna *there* lause alguses ei tähenda „seal”. Kui tahad öelda „seal”, pannakse lause lõppu veel üks *there*: *There is a bench there.* — Seal on pink."
+      },
+      {
+       "id": "g5.5",
+       "lv": "Kui ese ripub, võib öelda *is hanging*."
+      },
+      {
+       "id": "g5.6",
+       "en": "A board is hanging there.",
+       "lv": "Seal ripub tahvel."
+      },
+      {
+       "id": "g5.7",
+       "lv": "Pärast *there is* kasutatakse tavaliselt *a* või *an*, mitte *the*. Mitmuses öeldakse *there are*: *There are two books here.* — Siin on kaks raamatut."
+      },
+      {
+       "id": "g5.8",
+       "lv": "Küsimuses on *is* ja *are* esimesel kohal: *Is there a book here?* — Kas siin on raamat?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tõlgi",
+   "intro": "Ütle inglise keeles, mis toimub just praegu. Seejärel on kaardil näha vastus.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kas sa arvutad?",
+       "en": "Are you doing sums?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ei, ma ei arvuta, ma joonistan.",
+       "en": "No, I am not doing sums; I am drawing.",
+       "also": [
+        "No, I'm not doing sums; I'm drawing."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Mis seal seisab? (asi)",
+       "en": "What is there?",
+       "also": [
+        "What's there?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Seal seisab laud.",
+       "en": "There is a table there.",
+       "also": [
+        "There's a table there."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mis siin on? (asi)",
+       "en": "What is here?",
+       "also": [
+        "What's here?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Siin on raamat.",
+       "en": "There is a book here.",
+       "also": [
+        "There's a book here.",
+        "Here is a book.",
+        "Here's a book."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kas raamat on õhuke?",
+       "en": "Is the book thin?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ei, raamat on paks.",
+       "en": "No, the book is thick."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Mis on õhuke?",
+       "en": "What is thin?",
+       "also": [
+        "What's thin?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Vihik on õhuke.",
+       "en": "The exercise book is thin."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Milline on pink?",
+       "en": "What is the bench like?",
+       "also": [
+        "What's the bench like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Pink on madal.",
+       "en": "The bench is low."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Milline on laud?",
+       "en": "What is the table like?",
+       "also": [
+        "What's the table like?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Laud on kõrge.",
+       "en": "The table is high."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Kas seal on vihik?",
+       "en": "Is there an exercise book there?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Jah, seal on vihik.",
+       "en": "Yes, there is an exercise book there.",
+       "also": [
+        "Yes, there's an exercise book there."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Kas Paul tuleb?",
+       "en": "Is Paul coming?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ei, Paul ei tule, ta seisab.",
+       "en": "No, Paul is not coming; he is standing.",
+       "also": [
+        "No, Paul isn't coming; he's standing."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Mis siin ripub?",
+       "en": "What is hanging here?",
+       "also": [
+        "What's hanging here?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Siin ripub pilt.",
+       "en": "A picture is hanging here.",
+       "also": [
+        "There is a picture hanging here.",
+        "There's a picture hanging here."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Mis seal ripub?",
+       "en": "What is hanging there?",
+       "also": [
+        "What's hanging there?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Seal ripub tahvel.",
+       "en": "A board is hanging there.",
+       "also": [
+        "There is a board hanging there.",
+        "There's a board hanging there."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

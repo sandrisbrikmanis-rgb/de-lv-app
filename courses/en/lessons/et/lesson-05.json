@@ -1,0 +1,573 @@
+{
+ "id": "lesson5",
+ "title": "Õppetund 5",
+ "subtitle": "Who?, him ja her, sit ning üks sõna mõlema soo kohta",
+ "intro": "Viies õppetund: küsimus who?, sõnad him ja her, istuma ning üks sõna nii mees- kui ka naisõpetaja kohta.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoogid / laused",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is sitting and asking? The teacher is sitting and asking.",
+       "lv": "Kes istub ja küsib? Õpetaja istub ja küsib."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is standing and answering? The pupil is standing and answering.",
+       "lv": "Kes seisab ja vastab? Õpilane seisab ja vastab."
+      },
+      {
+       "id": "d.3",
+       "en": "How is the pupil answering? The pupil is answering well.",
+       "lv": "Kuidas õpilane vastab? Õpilane vastab hästi."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the teacher praising? The teacher is praising the pupil.",
+       "lv": "Keda õpetaja kiidab? Õpetaja kiidab õpilast."
+      },
+      {
+       "id": "d.5",
+       "en": "What is the pupil like? The pupil is small.",
+       "lv": "Milline on õpilane? Õpilane on väike."
+      },
+      {
+       "id": "d.6",
+       "en": "Is the pupil small or big? He is small.",
+       "lv": "Kas õpilane on väike või suur? Ta on väike."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the teacher asking? She is asking the pupil.",
+       "lv": "Kellelt õpetaja küsib? Ta küsib õpilaselt."
+      },
+      {
+       "id": "d.8",
+       "en": "How is the pupil answering? She is answering badly.",
+       "lv": "Kuidas õpilane vastab? Ta vastab halvasti."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the teacher doing? She is scolding the pupil.",
+       "lv": "Mida õpetaja teeb? Ta noomib õpilast."
+      },
+      {
+       "id": "d.10",
+       "en": "The pupil is not small; she is big.",
+       "lv": "Õpilane ei ole väike, ta on suur. (tüdruk)"
+      },
+      {
+       "id": "d.11",
+       "en": "A child is playing. The child is good.",
+       "lv": "Laps mängib. Laps on sõnakuulelik."
+      },
+      {
+       "id": "d.12",
+       "en": "The mother loves the child. The father praises the child.",
+       "lv": "Ema armastab last. Isa kiidab last."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Sõnad",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sit",
+       "lv": "istuma",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.2",
+       "en": "ask",
+       "lv": "küsima",
+       "ipa": "aask"
+      },
+      {
+       "id": "v.3",
+       "en": "the teacher",
+       "lv": "õpetaja (mees või naine)",
+       "ipa": "dhe TIItša"
+      },
+      {
+       "id": "v.4",
+       "en": "well",
+       "lv": "hästi",
+       "ipa": "wel"
+      },
+      {
+       "id": "v.5",
+       "en": "who?",
+       "lv": "kes? keda? kellelt? (inimese kohta)",
+       "ipa": "huu"
+      },
+      {
+       "id": "v.6",
+       "en": "praise",
+       "lv": "kiitma",
+       "ipa": "preiz"
+      },
+      {
+       "id": "v.7",
+       "en": "the pupil",
+       "lv": "õpilane (poiss või tüdruk)",
+       "ipa": "dhe PJUUpl"
+      },
+      {
+       "id": "v.8",
+       "en": "small",
+       "lv": "väike",
+       "ipa": "smool"
+      },
+      {
+       "id": "v.9",
+       "en": "big",
+       "lv": "suur",
+       "ipa": "big"
+      },
+      {
+       "id": "v.10",
+       "en": "him",
+       "lv": "teda, talle, temalt (mehe või poisi kohta)",
+       "ipa": "him"
+      },
+      {
+       "id": "v.11",
+       "en": "her",
+       "lv": "teda, talle, temalt (naise või tüdruku kohta)",
+       "ipa": "höö"
+      },
+      {
+       "id": "v.12",
+       "en": "badly",
+       "lv": "halvasti",
+       "ipa": "BÄDli"
+      },
+      {
+       "id": "v.13",
+       "en": "scold",
+       "lv": "noomima",
+       "ipa": "skould"
+      },
+      {
+       "id": "v.14",
+       "en": "or",
+       "lv": "või",
+       "ipa": "oo"
+      },
+      {
+       "id": "v.15",
+       "en": "the child",
+       "lv": "laps",
+       "ipa": "dhe tšaild"
+      },
+      {
+       "id": "v.16",
+       "en": "good",
+       "lv": "hea; sõnakuulelik",
+       "ipa": "gud"
+      },
+      {
+       "id": "v.17",
+       "en": "the mother",
+       "lv": "ema",
+       "ipa": "dhe MAdha"
+      },
+      {
+       "id": "v.18",
+       "en": "love",
+       "lv": "armastama",
+       "ipa": "lav"
+      },
+      {
+       "id": "v.19",
+       "en": "the father",
+       "lv": "isa",
+       "ipa": "dhe FAAdha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Hääldus",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Kahesilbilistes nimisõnades on rõhk tavaliselt esimesel silbil: *teacher* (TIItša), *pupil* (PJUUpl), *mother* (MAdha)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Tähti ch hääldatakse tavaliselt nagu tš: *teacher* (TIItša), *child* (tšaild)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Sõnades *mother* ja *father* hääldatakse tähti th heliliselt: (MAdha), (FAAdha). Lõpu -er on briti häälduses lühike rõhutu täishäälik ilma r-ita."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatika",
+   "groups": [
+    {
+     "title": "1. Kes? Keda? Kellelt?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Eesti keeles vastab alus küsimusele kes? või mis?, sihitis aga küsimusele keda? või mida?."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Inglise keeles küsitakse inimeste kohta kõigil neil juhtudel *who?*, esemete kohta — *what?*. Ametlikus kirjakeeles võib „keda?” ja „kellelt?” tähenduses olla ka *whom?*."
+      },
+      {
+       "id": "g1.3",
+       "en": "Who is asking? — The teacher.",
+       "lv": "Kes küsib? — Õpetaja."
+      },
+      {
+       "id": "g1.4",
+       "en": "Who is the teacher praising? — The pupil.",
+       "lv": "Keda õpetaja kiidab? — Õpilast."
+      },
+      {
+       "id": "g1.5",
+       "en": "What is the teacher taking? — A book.",
+       "lv": "Mida õpetaja võtab? — Raamatu."
+      },
+      {
+       "id": "g1.6",
+       "lv": "Erinevust näitab sõnajärg. Kui *who* tähendab „kes?”, järgneb tegusõna kohe. Kui *who* tähendab „keda?” või „kellelt?”, on vaja sõna *is*, *are*, *do* või *does* ja siis isikut."
+      },
+      {
+       "id": "g1.7",
+       "en": "Who loves the child? — The mother.",
+       "lv": "Kes armastab last? — Ema."
+      },
+      {
+       "id": "g1.8",
+       "en": "Who does the mother love? — The child.",
+       "lv": "Keda ema armastab? — Last."
+      }
+     ]
+    },
+    {
+     "title": "2. *him*, *her*, *it*",
+     "id": "g-him",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Nimisõna tegusõna järel ei muutu, aga sõnad *he* ja *she* muutuvad: *he* → *him*, *she* → *her*. Asja kohta öeldakse ka siin *it*."
+      },
+      {
+       "id": "g2.2",
+       "en": "The father praises him.",
+       "lv": "Isa kiidab teda. (poissi)"
+      },
+      {
+       "id": "g2.3",
+       "en": "The mother loves her.",
+       "lv": "Ema armastab teda. (tüdrukut)"
+      },
+      {
+       "id": "g2.4",
+       "en": "The father takes it.",
+       "lv": "Isa võtab selle. (raamatu)"
+      }
+     ]
+    },
+    {
+     "title": "3. *sit* — istuma",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I sit",
+       "lv": "ma istun"
+      },
+      {
+       "id": "g3.2",
+       "en": "you sit",
+       "lv": "sa istud"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she sits",
+       "lv": "ta istub"
+      },
+      {
+       "id": "g3.4",
+       "en": "we sit",
+       "lv": "me istume"
+      },
+      {
+       "id": "g3.5",
+       "en": "you sit",
+       "lv": "te istute"
+      },
+      {
+       "id": "g3.6",
+       "en": "they sit",
+       "lv": "nad istuvad"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Kui keegi istub just praegu, öeldakse: *I am sitting*, *she is sitting*. Enne -ing-lõppu kirjutatakse kaks t-d."
+      }
+     ]
+    },
+    {
+     "title": "4. *ask* — küsima",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Eesti keeles küsitakse kelleltki. Inglise keeles pannakse inimene kohe sõna *ask* järele, ilma sõnata *to*."
+      },
+      {
+       "id": "g4.2",
+       "en": "Who is the teacher asking?",
+       "lv": "Kellelt õpetaja küsib?"
+      },
+      {
+       "id": "g4.3",
+       "en": "The teacher is asking the pupil.",
+       "lv": "Õpetaja küsib õpilaselt."
+      }
+     ]
+    },
+    {
+     "title": "5. Üks sõna mõlema soo kohta",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Paljudel inimesi tähistavatel sõnadel on üks vorm nii meeste kui ka naiste kohta, nagu eesti keeleski. Kellest on jutt, selgub sõnast *he* või *she*."
+      },
+      {
+       "id": "g5.2",
+       "en": "the teacher",
+       "lv": "õpetaja (mees või naine)"
+      },
+      {
+       "id": "g5.3",
+       "en": "the pupil",
+       "lv": "õpilane (poiss või tüdruk)"
+      },
+      {
+       "id": "g5.4",
+       "en": "the boy, the girl",
+       "lv": "poiss, tüdruk — siin on sõnad erinevad"
+      }
+     ]
+    },
+    {
+     "title": "6. *well* ja *good*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*well* ja *badly* vastavad küsimusele kuidas?: *She answers well.* — Ta vastab hästi. *good* ja *bad* vastavad küsimusele milline?: *a good pupil* — hea õpilane."
+      },
+      {
+       "id": "g6.2",
+       "lv": "Lapse kohta tähendab *good* ka „sõnakuulelik”. Võib öelda ka *well-behaved* — sõnakuulelik, hästi kasvatatud."
+      }
+     ]
+    },
+    {
+     "title": "7. Sõnajärg",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Väitlauses on tavaliselt: alus — tegusõna — ülejäänu. Sõna *then* võib panna lause algusse või tegusõna ette."
+      },
+      {
+       "id": "g7.2",
+       "en": "Then the girl goes out and works.",
+       "lv": "Siis läheb tüdruk välja ja töötab."
+      },
+      {
+       "id": "g7.3",
+       "en": "The girl then goes out and works.",
+       "lv": "Tüdruk läheb siis välja ja töötab."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tõlgi",
+   "intro": "Ütle inglise keeles. Seejärel on kaardil näha vastus.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Keda isa armastab?",
+       "en": "Who does the father love?",
+       "also": [
+        "Whom does the father love?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Keda õpetaja kiidab? (naisõpetaja)",
+       "en": "Who is the teacher praising?",
+       "also": [
+        "Whom is the teacher praising?",
+        "Who's the teacher praising?",
+        "Who does the teacher praise?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Mida sa võtad?",
+       "en": "What are you taking?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kellelt sa küsid?",
+       "en": "Who are you asking?",
+       "also": [
+        "Whom are you asking?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Keda õpetaja noomib?",
+       "en": "Who is the teacher scolding?",
+       "also": [
+        "Whom is the teacher scolding?",
+        "Who's the teacher scolding?",
+        "Who does the teacher scold?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Õpetaja küsib õpilaselt.",
+       "en": "The teacher is asking the pupil.",
+       "also": [
+        "The teacher asks the pupil."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kuidas õpilane vastab?",
+       "en": "How is the pupil answering?",
+       "also": [
+        "How does the pupil answer?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Õpilane vastab halvasti.",
+       "en": "The pupil is answering badly.",
+       "also": [
+        "The pupil answers badly."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kas õpilane vastab halvasti? (tüdruk)",
+       "en": "Is the pupil answering badly?",
+       "also": [
+        "Does the pupil answer badly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ei, õpilane ei vasta halvasti, ta vastab hästi. (tüdruk)",
+       "en": "No, the pupil is not answering badly; she is answering well.",
+       "also": [
+        "No, the pupil isn't answering badly; she's answering well."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Tüdruk võtab pastapliiatsi, pliiatsi ja noa.",
+       "en": "The girl is taking the pen, the pencil and the knife.",
+       "also": [
+        "The girl is taking a pen, a pencil and a knife.",
+        "The girl takes the pen, the pencil and the knife."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ta paneb noa ja pastapliiatsi maha.",
+       "en": "She is putting down the knife and the pen.",
+       "also": [
+        "She's putting down the knife and the pen.",
+        "She is putting the knife and the pen down.",
+        "She puts down the knife and the pen."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Tüdruk läheb välja ja töötab.",
+       "en": "The girl goes out and works.",
+       "also": [
+        "The girl is going out and working.",
+        "The girl goes outside and works."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Milline on laps?",
+       "en": "What is the child like?",
+       "also": [
+        "What's the child like?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Laps on sõnakuulelik.",
+       "en": "The child is good.",
+       "also": [
+        "The child is well-behaved."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Isa ja ema armastavad last.",
+       "en": "The father and the mother love the child.",
+       "also": [
+        "The father and mother love the child."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

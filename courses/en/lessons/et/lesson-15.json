@@ -1,0 +1,864 @@
+{
+ "id": "lesson15",
+ "title": "Õppetund 15",
+ "subtitle": "should, may, eat, puuviljad",
+ "intro": "Viieteistkümnes õppetund: should (peaks, kohustus), may (tohtima), eat (sööma) ja puuviljade nimetused.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lugemine",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I should not take the knife because I must not peel the apple.",
+       "lv": "Ma ei peaks nuga võtma, sest ma ei tohi õuna koorida."
+      },
+      {
+       "id": "d.2",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Sa ei peaks nuga võtma, sest sa ei tohi õuna koorida."
+      },
+      {
+       "id": "d.3",
+       "en": "He should not take the knife because he must not peel the apple.",
+       "lv": "Tema (mees) ei peaks nuga võtma, sest ta ei tohi õuna koorida."
+      },
+      {
+       "id": "d.4",
+       "en": "She should not take the knife because she must not peel the apple.",
+       "lv": "Tema (naine) ei peaks nuga võtma, sest ta ei tohi õuna koorida."
+      },
+      {
+       "id": "d.5",
+       "en": "The child should not take the knife because the child must not peel the apple.",
+       "lv": "Laps ei peaks nuga võtma, sest laps ei tohi õuna koorida."
+      },
+      {
+       "id": "d.6",
+       "en": "We should not take the knife because we must not peel the apple.",
+       "lv": "Me ei peaks nuga võtma, sest me ei tohi õuna koorida."
+      },
+      {
+       "id": "d.7",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Te ei peaks nuga võtma, sest te ei tohi õuna koorida."
+      },
+      {
+       "id": "d.8",
+       "en": "They should not take the knife because they must not peel the apple.",
+       "lv": "Nad ei peaks nuga võtma, sest nad ei tohi õuna koorida."
+      },
+      {
+       "id": "d.9",
+       "en": "Fred, do you see the apples over there?",
+       "lv": "Fred, kas sa näed seal õunu?"
+      },
+      {
+       "id": "d.10",
+       "en": "May I take a knife?",
+       "lv": "Kas ma tohin noa võtta?"
+      },
+      {
+       "id": "d.11",
+       "en": "Yes, take a knife!",
+       "lv": "Jah, võta nuga!"
+      },
+      {
+       "id": "d.12",
+       "en": "What is the boy doing?",
+       "lv": "Mida poiss teeb?"
+      },
+      {
+       "id": "d.13",
+       "en": "He is taking a knife.",
+       "lv": "Ta võtab noa."
+      },
+      {
+       "id": "d.14",
+       "en": "May Jack peel an apple?",
+       "lv": "Kas Jack tohib õuna ära koorida?"
+      },
+      {
+       "id": "d.15",
+       "en": "Yes, he may peel an apple.",
+       "lv": "Jah, ta tohib õuna ära koorida."
+      },
+      {
+       "id": "d.16",
+       "en": "May Carol and Robert also peel an apple and cut it in half?",
+       "lv": "Kas Carol ja Robert tohivad ka õuna ära koorida ja selle pooleks lõigata?"
+      },
+      {
+       "id": "d.17",
+       "en": "Yes, they may peel the apple and cut it in half.",
+       "lv": "Jah, nad tohivad õuna ära koorida ja selle pooleks lõigata."
+      },
+      {
+       "id": "d.18",
+       "en": "What do the children like eating?",
+       "lv": "Mida lapsed meelsasti söövad?"
+      },
+      {
+       "id": "d.19",
+       "en": "The children like eating apples, pears, plums and cherries.",
+       "lv": "Lapsed söövad meelsasti õunu, pirne, ploome ja kirsse."
+      },
+      {
+       "id": "d.20",
+       "en": "Eat the apple!",
+       "lv": "Söö õun ära!"
+      },
+      {
+       "id": "d.21",
+       "en": "What is Lucy doing?",
+       "lv": "Mida Lucy teeb?"
+      },
+      {
+       "id": "d.22",
+       "en": "She is eating the apple.",
+       "lv": "Ta sööb õuna."
+      },
+      {
+       "id": "d.23",
+       "en": "Mrs Miller, please eat an apple too!",
+       "lv": "Proua Miller, palun sööge ka Teie õuna!"
+      },
+      {
+       "id": "d.24",
+       "en": "Mum, may we eat these pears?",
+       "lv": "Emme, kas me tohime neid pirne süüa?"
+      },
+      {
+       "id": "d.25",
+       "en": "No, children, you should not eat these pears; they are not ripe, they are unripe.",
+       "lv": "Ei, lapsed, te ei peaks neid pirne sööma; need ei ole küpsed, need on toored."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Sõnad",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "should",
+       "lv": "peaks, kohustatud olema",
+       "ipa": "šud"
+      },
+      {
+       "id": "v.2",
+       "en": "I should",
+       "lv": "ma pean, mul on vaja",
+       "ipa": "ai šud"
+      },
+      {
+       "id": "v.3",
+       "en": "you should",
+       "lv": "sa pead, sul on vaja",
+       "ipa": "juu šud"
+      },
+      {
+       "id": "v.4",
+       "en": "he should",
+       "lv": "tema (mees) peab, tal on vaja",
+       "ipa": "hii šud"
+      },
+      {
+       "id": "v.5",
+       "en": "she should",
+       "lv": "tema (naine) peab, tal on vaja",
+       "ipa": "šii šud"
+      },
+      {
+       "id": "v.6",
+       "en": "we should",
+       "lv": "me peame, meil on vaja",
+       "ipa": "wii šud"
+      },
+      {
+       "id": "v.7",
+       "en": "you should",
+       "lv": "te peate, teil on vaja",
+       "ipa": "juu šud"
+      },
+      {
+       "id": "v.8",
+       "en": "they should",
+       "lv": "nad peaksid",
+       "ipa": "dhei šud"
+      },
+      {
+       "id": "v.9",
+       "en": "may",
+       "lv": "tohtima",
+       "ipa": "mei"
+      },
+      {
+       "id": "v.10",
+       "en": "I may",
+       "lv": "ma tohin",
+       "ipa": "ai mei"
+      },
+      {
+       "id": "v.11",
+       "en": "you may",
+       "lv": "sa tohid",
+       "ipa": "juu mei"
+      },
+      {
+       "id": "v.12",
+       "en": "he may",
+       "lv": "ta tohib",
+       "ipa": "hii mei"
+      },
+      {
+       "id": "v.13",
+       "en": "she may",
+       "lv": "tema (naine) tohib",
+       "ipa": "šii mei"
+      },
+      {
+       "id": "v.14",
+       "en": "we may",
+       "lv": "me tohime",
+       "ipa": "wii mei"
+      },
+      {
+       "id": "v.15",
+       "en": "you may",
+       "lv": "te tohite",
+       "ipa": "juu mei"
+      },
+      {
+       "id": "v.16",
+       "en": "they may",
+       "lv": "nad tohivad",
+       "ipa": "dhei mei"
+      },
+      {
+       "id": "v.43",
+       "en": "must not",
+       "lv": "mitte tohtima",
+       "ipa": "mast not"
+      },
+      {
+       "id": "v.17",
+       "en": "not",
+       "lv": "mitte, ei",
+       "ipa": "not"
+      },
+      {
+       "id": "v.18",
+       "en": "the knife",
+       "lv": "nuga",
+       "ipa": "dhe naif"
+      },
+      {
+       "id": "v.19",
+       "en": "the apple",
+       "lv": "õun",
+       "ipa": "dhii äpl"
+      },
+      {
+       "id": "v.20",
+       "en": "the apples",
+       "lv": "õunad",
+       "ipa": "dhii äplz"
+      },
+      {
+       "id": "v.21",
+       "en": "peel",
+       "lv": "koorima",
+       "ipa": "piil"
+      },
+      {
+       "id": "v.22",
+       "en": "cut in half",
+       "lv": "pooleks lõikama",
+       "ipa": "kat in haaf"
+      },
+      {
+       "id": "v.23",
+       "en": "the pear",
+       "lv": "pirn",
+       "ipa": "dhe pea"
+      },
+      {
+       "id": "v.24",
+       "en": "the pears",
+       "lv": "pirnid",
+       "ipa": "dhe peaz"
+      },
+      {
+       "id": "v.25",
+       "en": "the plum",
+       "lv": "ploom",
+       "ipa": "dhe plam"
+      },
+      {
+       "id": "v.26",
+       "en": "the plums",
+       "lv": "ploomid",
+       "ipa": "dhe plamz"
+      },
+      {
+       "id": "v.27",
+       "en": "the cherry",
+       "lv": "kirss",
+       "ipa": "dhe TŠEri"
+      },
+      {
+       "id": "v.28",
+       "en": "the cherries",
+       "lv": "kirsid",
+       "ipa": "dhe TŠEriz"
+      },
+      {
+       "id": "v.29",
+       "en": "I like eating",
+       "lv": "ma söön meelsasti",
+       "ipa": "ai laik IITing"
+      },
+      {
+       "id": "v.30",
+       "en": "ripe",
+       "lv": "küps, valminud",
+       "ipa": "raip"
+      },
+      {
+       "id": "v.31",
+       "en": "unripe, not ripe",
+       "lv": "toores, mitte küps",
+       "ipa": "anRAIP, not raip"
+      },
+      {
+       "id": "v.32",
+       "en": "take",
+       "lv": "võtma",
+       "ipa": "teik"
+      },
+      {
+       "id": "v.33",
+       "en": "I take",
+       "lv": "ma võtan",
+       "ipa": "ai teik"
+      },
+      {
+       "id": "v.34",
+       "en": "you take",
+       "lv": "sa võtad",
+       "ipa": "juu teik"
+      },
+      {
+       "id": "v.35",
+       "en": "he takes",
+       "lv": "ta võtab",
+       "ipa": "hii teiks"
+      },
+      {
+       "id": "v.36",
+       "en": "eat",
+       "lv": "sööma",
+       "ipa": "iit"
+      },
+      {
+       "id": "v.37",
+       "en": "I eat",
+       "lv": "ma söön",
+       "ipa": "ai iit"
+      },
+      {
+       "id": "v.38",
+       "en": "you eat",
+       "lv": "sa sööd",
+       "ipa": "juu iit"
+      },
+      {
+       "id": "v.39",
+       "en": "he eats",
+       "lv": "ta sööb",
+       "ipa": "hii iits"
+      },
+      {
+       "id": "v.40",
+       "en": "we eat",
+       "lv": "me sööme",
+       "ipa": "wii iit"
+      },
+      {
+       "id": "v.41",
+       "en": "you eat",
+       "lv": "te sööte",
+       "ipa": "juu iit"
+      },
+      {
+       "id": "v.42",
+       "en": "they eat",
+       "lv": "nad söövad",
+       "ipa": "dhei iit"
+      },
+      {
+       "id": "v.44",
+       "en": "taste",
+       "lv": "maitsma (toidu maitse kohta)",
+       "ipa": "teist"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatika",
+   "groups": [
+    {
+     "title": "*should* — peaks (kohustus)",
+     "id": "g-should",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*should* + tegusõna põhivorm tähendab „peaks” kohustuse või nõuande mõttes: nii tuleb teha, sest nii on kombeks või nii on õige."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Sõna *should* järel ei ole sõna *to*: *You should eat.* — Sa peaksid sööma."
+      }
+     ]
+    },
+    {
+     "title": "Võrdlus",
+     "id": "g-salid",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "have to",
+       "lv": "pidama vajaduse tõttu"
+      },
+      {
+       "id": "g2.2",
+       "en": "should",
+       "lv": "peaks (kohustuse mõttes)"
+      },
+      {
+       "id": "g2.3",
+       "en": "I have to study.",
+       "lv": "Ma pean õppima, sest see on vajalik."
+      },
+      {
+       "id": "g2.4",
+       "en": "I should study.",
+       "lv": "Ma peaksin õppima, sest see on minu kohus."
+      }
+     ]
+    },
+    {
+     "title": "*should* — vormid",
+     "id": "g-shouldf",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*should* on kõigis isikutes ühesugune. Sõnade *he* ja *she* järel lõppu -s ei ole."
+      },
+      {
+       "id": "g3.1",
+       "en": "I should",
+       "lv": "ma peaksin"
+      },
+      {
+       "id": "g3.2",
+       "en": "you should",
+       "lv": "sa peaksid"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she should",
+       "lv": "ta peaks"
+      },
+      {
+       "id": "g3.4",
+       "en": "we should",
+       "lv": "me peaksime"
+      },
+      {
+       "id": "g3.5",
+       "en": "you should",
+       "lv": "te peaksite"
+      },
+      {
+       "id": "g3.6",
+       "en": "they should",
+       "lv": "nad peaksid"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Eituses lisatakse *not*, küsimuses pannakse *should* ette. Sõna *do* ei ole vaja: *You should not eat.* — Sa ei peaks sööma. *Should I eat?* — Kas ma peaksin sööma?"
+      }
+     ]
+    },
+    {
+     "title": "*may* — tohtima",
+     "id": "g-may",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Ka *may* on kõigis isikutes ühesugune ja selle järel ei ole sõna *to*. Vestluses öeldakse sageli ka *can*: *Can I eat?* — Kas ma tohin süüa? *may* kõlab viisakamalt."
+      },
+      {
+       "id": "g4.1",
+       "en": "I may",
+       "lv": "ma tohin"
+      },
+      {
+       "id": "g4.2",
+       "en": "you may",
+       "lv": "sa tohid"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she may",
+       "lv": "ta tohib"
+      },
+      {
+       "id": "g4.4",
+       "en": "we may",
+       "lv": "me tohime"
+      },
+      {
+       "id": "g4.5",
+       "en": "you may",
+       "lv": "te tohite"
+      },
+      {
+       "id": "g4.6",
+       "en": "they may",
+       "lv": "nad tohivad"
+      }
+     ]
+    },
+    {
+     "title": "Ei tohi — *must not*",
+     "id": "g-mustnot",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "„Ei tohi” on inglise keeles *must not*. Vestluses öeldakse sageli ka *can't*. *may not* on samuti õige, aga seda võib mõista ka kui „võib-olla mitte”."
+      },
+      {
+       "id": "g5.2",
+       "en": "You must not eat the cherries.",
+       "lv": "Sa ei tohi kirsse süüa."
+      },
+      {
+       "id": "g5.3",
+       "en": "You should not eat the cherries.",
+       "lv": "Sa ei peaks kirsse sööma."
+      },
+      {
+       "id": "g5.4",
+       "en": "You do not have to eat the cherries.",
+       "lv": "Sa ei pea kirsse sööma (võid ka söömata jätta)."
+      }
+     ]
+    },
+    {
+     "title": "*eat* — sööma",
+     "id": "g-eat",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*eat* on tavaline tegusõna: sõnade *he* ja *she* järel lisatakse -s."
+      },
+      {
+       "id": "g6.1",
+       "en": "I eat",
+       "lv": "ma söön"
+      },
+      {
+       "id": "g6.2",
+       "en": "you eat",
+       "lv": "sa sööd"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she eats",
+       "lv": "ta sööb"
+      },
+      {
+       "id": "g6.4",
+       "en": "we eat",
+       "lv": "me sööme"
+      },
+      {
+       "id": "g6.5",
+       "en": "you eat",
+       "lv": "te sööte"
+      },
+      {
+       "id": "g6.6",
+       "en": "they eat",
+       "lv": "nad söövad"
+      }
+     ]
+    },
+    {
+     "title": "Meelsasti",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Sõna „meelsasti” asemel öeldakse inglise keeles *like* + tegusõna lõpuga -ing. Võib öelda ka *like to eat*."
+      },
+      {
+       "id": "g7.2",
+       "en": "I like eating cherries.",
+       "lv": "Ma söön meelsasti kirsse."
+      },
+      {
+       "id": "g7.3",
+       "en": "The children like eating pears.",
+       "lv": "Lapsed söövad meelsasti pirne."
+      }
+     ]
+    },
+    {
+     "title": "*cut in half*",
+     "id": "g-half",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "„Pooleks lõikama” on inglise keeles *cut in half*. See, mida lõigatakse, pannakse kohe sõna *cut* järele. Kui õuna uuesti ei nimetata, öeldakse *it*: *cut it in half*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I cut the apple in half.",
+       "lv": "Ma lõikan õuna pooleks."
+      },
+      {
+       "id": "g8.3",
+       "en": "I may cut it in half.",
+       "lv": "Ma tohin selle pooleks lõigata."
+      }
+     ]
+    },
+    {
+     "title": "*some* ja *any*",
+     "id": "g-some",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Mõned, natuke — jaatavas lauses *some*, küsimuses ja eituses tavaliselt *any*."
+      },
+      {
+       "id": "g9.2",
+       "en": "There are some pears here.",
+       "lv": "Siin on mõned pirnid."
+      },
+      {
+       "id": "g9.3",
+       "en": "Are there any plums here?",
+       "lv": "Kas siin on ploome?"
+      },
+      {
+       "id": "g9.4",
+       "en": "There are not any cherries here.",
+       "lv": "Siin ei ole kirsse."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Hääldus",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Sõnas *should* ei hääldata l-tähte: *should* (šud)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Sõna alguses hääldatakse kn nagu n: *knife* (naif)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Tähed ea võivad kõlada erinevalt: *eat* (iit), aga *pear* (pea)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Tähed ch kõlavad tavaliselt nagu tš: *cherry* (TŠEri)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Sõnas *half* ei hääldata l-tähte: *half* (haaf)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tõlgi",
+   "intro": "Ütle inglise keeles. Seejärel on kaardil näha vastus.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kes on terve, kes tohib töötada?",
+       "en": "Who is healthy and who may work?",
+       "also": [
+        "Who is healthy and who can work?",
+        "Who is healthy, who may work?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Frank on terve, ta tohib töötada.",
+       "en": "Frank is healthy; he may work.",
+       "also": [
+        "Frank is healthy; he can work.",
+        "Frank is healthy, he may work."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kas vanaisa tohib töötada?",
+       "en": "May Grandfather work?",
+       "also": [
+        "Can Grandfather work?",
+        "May the grandfather work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ei, vanaisa ei tohi töötada, sest ta on haige.",
+       "en": "No, Grandfather must not work because he is ill.",
+       "also": [
+        "No, Grandfather mustn't work because he's ill.",
+        "No, Grandfather may not work because he is ill.",
+        "No, the grandfather must not work because he is ill.",
+        "No, Grandfather can't work because he's ill.",
+        "No, Grandfather cannot work because he is ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Emme, kas ma tohin ploome süüa?",
+       "en": "Mum, may I eat the plums?",
+       "also": [
+        "Mum, can I eat the plums?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ei, sa ei peaks ploome sööma, need on toored.",
+       "en": "No, you should not eat the plums; they are unripe.",
+       "also": [
+        "No, you shouldn't eat the plums; they're unripe.",
+        "No, you should not eat the plums; they are not ripe."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kas sa sööd õuna või pirni?",
+       "en": "Are you eating an apple or a pear?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ma söön pirni.",
+       "en": "I am eating a pear.",
+       "also": [
+        "I'm eating a pear."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kuidas pirn maitseb?",
+       "en": "How does the pear taste?",
+       "also": [
+        "What does the pear taste like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Pirn maitseb väga hästi.",
+       "en": "The pear tastes very good."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kes peab õppima?",
+       "en": "Who has to study?",
+       "also": [
+        "Who must study?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Õpilane peab õppima.",
+       "en": "The pupil has to study.",
+       "also": [
+        "The pupil must study."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kas ta tahab edasi jõuda?",
+       "en": "Does he want to make progress?",
+       "also": [
+        "Does he want to get ahead?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Jah, ta tahab edasi jõuda.",
+       "en": "Yes, he wants to make progress.",
+       "also": [
+        "Yes, he wants to get ahead."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Kas laps tohib noa võtta?",
+       "en": "May the child take the knife?",
+       "also": [
+        "Can the child take the knife?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Laps ei peaks nuga võtma, sest nuga on terav.",
+       "en": "The child should not take the knife because the knife is sharp.",
+       "also": [
+        "The child shouldn't take the knife because the knife is sharp."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

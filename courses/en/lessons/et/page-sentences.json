@@ -1,0 +1,352 @@
+{
+ "id": "pageSentences",
+ "title": "Lauseehitus",
+ "subtitle": "Sõnajärg, küsimus, not",
+ "intro": "Inglise lauses on sõnajärg range: kõigepealt see, kes teeb, siis tegusõna, siis ülejäänu. Küsimuseks ja eituseks on vaja abitegusõna: *am*, *is*, *are* või *do*, *does*.",
+ "sections": [
+  {
+   "key": "kartiba",
+   "title": "Sõnajärg",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.0",
+       "lv": "Kes teeb? + tegusõna + mida? + kus? või millal? Nimisõnade lõpud ei näita, kes mida teeb, seepärast ei tohi sõnade kohti vabalt vahetada."
+      },
+      {
+       "id": "k.1",
+       "en": "Mary is singing.",
+       "lv": "Mary laulab."
+      },
+      {
+       "id": "k.2",
+       "en": "Paul is drawing a house.",
+       "lv": "Paul joonistab maja."
+      },
+      {
+       "id": "k.3",
+       "en": "Paul sees Mary.",
+       "lv": "Paul näeb Maryt."
+      },
+      {
+       "id": "k.4",
+       "en": "Mary sees Paul.",
+       "lv": "Mary näeb Pauli."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Küsimus sõnadega *am*, *is*, *are*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "*am*, *is* või *are* läheb selle ette, kes teeb. Eraldi sõna „kas” inglise keeles ei ole."
+      },
+      {
+       "id": "j.1",
+       "en": "You are coming.",
+       "lv": "Sa tuled."
+      },
+      {
+       "id": "j.2",
+       "en": "Are you coming?",
+       "lv": "Kas sa tuled?"
+      },
+      {
+       "id": "j.3",
+       "en": "He is singing.",
+       "lv": "Ta laulab."
+      },
+      {
+       "id": "j.4",
+       "en": "Is he singing?",
+       "lv": "Kas ta laulab?"
+      },
+      {
+       "id": "j.5",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Kas sa seisad? Jah, ma seisan."
+      },
+      {
+       "id": "j.6",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Kas te lähete? Jah, me läheme."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "do",
+   "title": "Küsimus sõnadega *do*, *does*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "Lihtolevikus (sageli, alati, üldiselt) algab küsimus sõnaga *do*, aga kui isik on *he*, *she* või *it*, siis sõnaga *does*. Tegusõna on siis ilma -s-ita."
+      },
+      {
+       "id": "d.1",
+       "en": "You sing.",
+       "lv": "Sa laulad."
+      },
+      {
+       "id": "d.2",
+       "en": "Do you sing?",
+       "lv": "Kas sa laulad?"
+      },
+      {
+       "id": "d.3",
+       "en": "He works.",
+       "lv": "Ta töötab."
+      },
+      {
+       "id": "d.4",
+       "en": "Does he work?",
+       "lv": "Kas ta töötab?"
+      },
+      {
+       "id": "d.5",
+       "lv": "*am*, *is*, *are* ja *do*, *does* ühes küsimuses koos ei kasutata: *Are you singing?* või *Do you sing?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "persona",
+   "title": "Isikusõna ei tohi ära jätta",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Eesti keeles võib öelda „Laulan”. Inglise keeles tuleb *I*, *you*, *he* … välja öelda (välja arvatud käskivas kõneviisis), sest tegusõna vorm seda ei näita."
+      },
+      {
+       "id": "i.1",
+       "en": "I am singing.",
+       "lv": "Ma laulan."
+      },
+      {
+       "id": "i.2",
+       "en": "Are you coming?",
+       "lv": "Kas sa tuled?"
+      },
+      {
+       "id": "i.3",
+       "en": "He is singing, but she is working.",
+       "lv": "Tema (mees) laulab, aga tema (naine) töötab."
+      },
+      {
+       "id": "i.4",
+       "en": "It is raining.",
+       "lv": "Vihma sajab. Ka siin on vaja sõna *it*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Küsimused küsisõnaga",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Küsisõna (*what*, *who*, *where* …) on kõige alguses. Selle järel on samasugune järjekord nagu teistes küsimustes."
+      },
+      {
+       "id": "q.1",
+       "en": "What are you doing?",
+       "lv": "Mida sa teed?"
+      },
+      {
+       "id": "q.2",
+       "en": "What is he doing?",
+       "lv": "Mida ta teeb? (mees)"
+      },
+      {
+       "id": "q.3",
+       "en": "What is she doing?",
+       "lv": "Mida ta teeb? (naine)"
+      },
+      {
+       "id": "q.4",
+       "en": "What are they doing?",
+       "lv": "Mida nad teevad?"
+      },
+      {
+       "id": "q.5",
+       "en": "Where do you work?",
+       "lv": "Kus sa töötad?"
+      },
+      {
+       "id": "q.6",
+       "en": "Who is singing?",
+       "lv": "Kes laulab?"
+      },
+      {
+       "id": "q.7",
+       "lv": "Kui *who* tähendab „kes?”, ei ole *do* ja *does* vaja: *Who works here?* — Kes siin töötab?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Eitus sõnaga *not*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*not* seisab sõnade *am*, *is*, *are* järel. Lihtolevikus öeldakse tegusõna ees *do not* või *does not*."
+      },
+      {
+       "id": "n.1",
+       "en": "I am not playing.",
+       "lv": "Ma ei mängi (praegu)."
+      },
+      {
+       "id": "n.2",
+       "en": "Paul is not asking.",
+       "lv": "Paul ei küsi."
+      },
+      {
+       "id": "n.3",
+       "en": "He is not coming.",
+       "lv": "Ta ei tule."
+      },
+      {
+       "id": "n.4",
+       "en": "They are not singing.",
+       "lv": "Nad ei laula."
+      },
+      {
+       "id": "n.5",
+       "en": "I do not play.",
+       "lv": "Ma ei mängi (üldiselt)."
+      },
+      {
+       "id": "n.6",
+       "en": "He does not work here.",
+       "lv": "Ta ei tööta siin."
+      },
+      {
+       "id": "n.7",
+       "lv": "Vestluses öeldakse lühidalt: *isn't*, *aren't*, *don't*, *doesn't*. *I am not* lühendatakse teisiti: *I'm not*."
+      },
+      {
+       "id": "n.8",
+       "lv": "„Ei” vastusena on *no*, aga „ei” tegusõna juures on *not*: *Are you playing? No, I am not playing.* — Kas sa mängid? Ei, ma ei mängi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "isi",
+   "title": "Lühivastused",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "Inglise keeles vastatakse sageli lühidalt, aga mitte ainult sõnaga *yes* või *no*. Korratakse isikut ja abitegusõna."
+      },
+      {
+       "id": "a.1",
+       "en": "Are you coming? Yes, I am.",
+       "lv": "Kas sa tuled? Jah."
+      },
+      {
+       "id": "a.2",
+       "en": "Is he working? No, he is not.",
+       "lv": "Kas ta töötab? Ei."
+      },
+      {
+       "id": "a.3",
+       "en": "Do you sing? Yes, I do.",
+       "lv": "Kas sa laulad? Jah."
+      },
+      {
+       "id": "a.4",
+       "en": "Does she draw? No, she does not.",
+       "lv": "Kas ta joonistab? Ei."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "2. õppetunni laused",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Kas sa mängid? Ei, ma ei mängi, ma töötan."
+      },
+      {
+       "id": "t.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Paul ei küsi, ta töötab."
+      },
+      {
+       "id": "t.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Kas sa töötad? Ei, ma ei tööta, ma laulan."
+      },
+      {
+       "id": "t.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Mida Paul teeb? Ta mängib."
+      },
+      {
+       "id": "t.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Mida Mary teeb? Ta laulab."
+      },
+      {
+       "id": "t.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Paul mängib, aga Mary laulab."
+      },
+      {
+       "id": "t.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Kas te laulate? Ei, me ei laula, me töötame."
+      },
+      {
+       "id": "t.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Mida Paul ja Mary teevad? Nad küsivad. Nad ei vasta."
+      },
+      {
+       "id": "t.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Kes töötab? Meie töötame. Me arvutame ja joonistame."
+      },
+      {
+       "id": "t.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Nad tulevad, küsivad, vastavad, töötavad, mängivad, laulavad ja lähevad."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

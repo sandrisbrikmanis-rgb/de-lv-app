@@ -1,0 +1,801 @@
+{
+ "id": "lesson12",
+ "title": "Õppetund 12",
+ "subtitle": "Võrdlusastmed, than / as ... as, vanus, omadussõnad ja värvid",
+ "intro": "Kaheteistkümnes õppetund: võrdlusastmed, than ja as ... as, vanus, omadussõnad ja värvid.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoogid / laused",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "What is your name? My name is Jack Pitt.",
+       "lv": "Mis su nimi on? Minu nimi on Jack Pitt."
+      },
+      {
+       "id": "d.2",
+       "en": "How many brothers do you have, Jack? I have one brother.",
+       "lv": "Mitu venda sul on, Jack? Mul on üks vend."
+      },
+      {
+       "id": "d.3",
+       "en": "What is his name? His name is Max.",
+       "lv": "Mis tema nimi on? Tema nimi on Max."
+      },
+      {
+       "id": "d.4",
+       "en": "Is Max tall? No, he is shorter than me.",
+       "lv": "Kas Max on pikk? Ei, ta on minust lühem."
+      },
+      {
+       "id": "d.5",
+       "en": "How old are you? I am twelve years old.",
+       "lv": "Kui vana sa oled? Ma olen kaksteist aastat vana."
+      },
+      {
+       "id": "d.6",
+       "en": "How old is Max? Max is ten years old.",
+       "lv": "Kui vana on Max? Max on kümme aastat vana."
+      },
+      {
+       "id": "d.7",
+       "en": "How many sisters do you have? I have two sisters.",
+       "lv": "Mitu õde sul on? Mul on kaks õde."
+      },
+      {
+       "id": "d.8",
+       "en": "What are their names? Their names are Ella and Ivy.",
+       "lv": "Mis nende nimed on? Nende nimed on Ella ja Ivy."
+      },
+      {
+       "id": "d.9",
+       "en": "Ivy is older than me; she is thirteen years old.",
+       "lv": "Ivy on minust vanem; ta on kolmteist aastat vana."
+      },
+      {
+       "id": "d.10",
+       "en": "She is as old as my cousin.",
+       "lv": "Ta on sama vana kui minu nõbu."
+      },
+      {
+       "id": "d.11",
+       "en": "Who is the oldest? The grandmother is the oldest.",
+       "lv": "Kes on kõige vanem? Vanaema on kõige vanem."
+      },
+      {
+       "id": "d.12",
+       "en": "Who is older, Mrs Miller or the teacher?",
+       "lv": "Kes on vanem, kas proua Miller või õpetaja?"
+      },
+      {
+       "id": "d.13",
+       "en": "Mrs Miller is as old as the teacher.",
+       "lv": "Proua Miller on sama vana kui õpetaja."
+      },
+      {
+       "id": "d.14",
+       "en": "Who is the youngest? Ella is the youngest.",
+       "lv": "Kes on kõige noorem? Ella on kõige noorem."
+      },
+      {
+       "id": "d.15",
+       "en": "The brother is lazy, but the sister is hard-working.",
+       "lv": "Vend on laisk, aga õde on usin."
+      },
+      {
+       "id": "d.16",
+       "en": "The pupil is short, but the teacher is tall.",
+       "lv": "Õpilane on lühike, aga õpetaja on pikk."
+      },
+      {
+       "id": "d.17",
+       "en": "The pupil is young, but the teacher is old.",
+       "lv": "Õpilane on noor, aga õpetaja on vana."
+      },
+      {
+       "id": "d.18",
+       "en": "The son is healthy, but the daughter is ill.",
+       "lv": "Poeg on terve, aga tütar on haige."
+      },
+      {
+       "id": "d.19",
+       "en": "The pen is blue; the pencil is brown.",
+       "lv": "Pastapliiats on sinine, pliiats on pruun."
+      },
+      {
+       "id": "d.20",
+       "en": "The ruler is yellow; the rubber is grey.",
+       "lv": "Joonlaud on kollane, kustutuskumm on hall."
+      },
+      {
+       "id": "d.21",
+       "en": "The tree is green; the flower is red.",
+       "lv": "Puu on roheline, lill on punane."
+      },
+      {
+       "id": "d.22",
+       "en": "The ink is black; the chalk is white.",
+       "lv": "Tint on must, kriit on valge."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Sõnad",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "be called",
+       "lv": "nimeks olema",
+       "ipa": "bii koold"
+      },
+      {
+       "id": "v.2",
+       "en": "what is your name?",
+       "lv": "mis su nimi on?",
+       "ipa": "wot iz joo neim"
+      },
+      {
+       "id": "v.3",
+       "en": "my name is",
+       "lv": "minu nimi on",
+       "ipa": "mai neim iz"
+      },
+      {
+       "id": "v.4",
+       "en": "the pit",
+       "lv": "auk",
+       "ipa": "dhe pit"
+      },
+      {
+       "id": "v.5",
+       "en": "how many?",
+       "lv": "mitu? kui palju?",
+       "ipa": "hau MEni"
+      },
+      {
+       "id": "v.6",
+       "en": "tall",
+       "lv": "pikk (kasvult)",
+       "ipa": "tool"
+      },
+      {
+       "id": "v.7",
+       "en": "short",
+       "lv": "lühike (kasvult)",
+       "ipa": "šoot"
+      },
+      {
+       "id": "v.8",
+       "en": "shorter than me",
+       "lv": "minust lühem",
+       "ipa": "ŠOOta dhän mii"
+      },
+      {
+       "id": "v.9",
+       "en": "older",
+       "lv": "vanem",
+       "ipa": "OULda"
+      },
+      {
+       "id": "v.10",
+       "en": "young",
+       "lv": "noor",
+       "ipa": "jang"
+      },
+      {
+       "id": "v.11",
+       "en": "younger",
+       "lv": "noorem",
+       "ipa": "JANGga"
+      },
+      {
+       "id": "v.12",
+       "en": "as old as",
+       "lv": "sama vana kui",
+       "ipa": "äz ould äz"
+      },
+      {
+       "id": "v.13",
+       "en": "my",
+       "lv": "minu",
+       "ipa": "mai"
+      },
+      {
+       "id": "v.14",
+       "en": "the cousin",
+       "lv": "nõbu (nii mees kui ka naine)",
+       "ipa": "dhe KAZen"
+      },
+      {
+       "id": "v.15",
+       "en": "the oldest",
+       "lv": "kõige vanem",
+       "ipa": "dhii OULdist"
+      },
+      {
+       "id": "v.16",
+       "en": "the youngest",
+       "lv": "kõige noorem",
+       "ipa": "dhe JANGgist"
+      },
+      {
+       "id": "v.17",
+       "en": "lazy",
+       "lv": "laisk",
+       "ipa": "LEIzi"
+      },
+      {
+       "id": "v.18",
+       "en": "hard-working",
+       "lv": "usin",
+       "ipa": "haad WÖÖking"
+      },
+      {
+       "id": "v.19",
+       "en": "blue",
+       "lv": "sinine",
+       "ipa": "bluu"
+      },
+      {
+       "id": "v.20",
+       "en": "brown",
+       "lv": "pruun",
+       "ipa": "braun"
+      },
+      {
+       "id": "v.21",
+       "en": "yellow",
+       "lv": "kollane",
+       "ipa": "JELou"
+      },
+      {
+       "id": "v.22",
+       "en": "the ruler",
+       "lv": "joonlaud",
+       "ipa": "dhe RUUla"
+      },
+      {
+       "id": "v.23",
+       "en": "grey",
+       "lv": "hall",
+       "ipa": "grei"
+      },
+      {
+       "id": "v.24",
+       "en": "the tree",
+       "lv": "puu",
+       "ipa": "dhe trii"
+      },
+      {
+       "id": "v.25",
+       "en": "green",
+       "lv": "roheline",
+       "ipa": "griin"
+      },
+      {
+       "id": "v.26",
+       "en": "the flower",
+       "lv": "lill",
+       "ipa": "dhe FLAUa"
+      },
+      {
+       "id": "v.27",
+       "en": "red",
+       "lv": "punane",
+       "ipa": "red"
+      },
+      {
+       "id": "v.28",
+       "en": "the ink",
+       "lv": "tint",
+       "ipa": "dhii ink"
+      },
+      {
+       "id": "v.29",
+       "en": "the chalk",
+       "lv": "kriit",
+       "ipa": "dhe tšook"
+      },
+      {
+       "id": "v.30",
+       "en": "white",
+       "lv": "valge",
+       "ipa": "wait"
+      },
+      {
+       "id": "v.31",
+       "en": "black",
+       "lv": "must",
+       "ipa": "bläk"
+      },
+      {
+       "id": "v.32",
+       "en": "the son, the daughter",
+       "lv": "poeg, tütar",
+       "ipa": "dhe san, dhe DOOta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Hääldus",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "O-tähte sõnas *old* hääldatakse nagu ou: (ould). Samamoodi kõlab ow sõna *yellow* lõpus: (JELou)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Sõnas *chalk* ei hääldata l-tähte: (tšook). Sõnas *white* ei hääldata h-d: (wait) ja sõnas *daughter* ei hääldata gh-d: (DOOta)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Sõna *young* lõpus on ainult üks häälik ng (jang), aga sõnades *younger* ja *youngest* on selle järel kuulda ka g: (JANGga), (JANGgist)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatika",
+   "groups": [
+    {
+     "title": "Keskvõrre",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Lühikestele omadussõnadele lisatakse -er. Pikemate sõnade ette pannakse *more* (rohkem). Võrreldakse sõnaga *than* (kui)."
+      },
+      {
+       "id": "g1.2",
+       "en": "tall — taller",
+       "lv": "pikk — pikem"
+      },
+      {
+       "id": "g1.3",
+       "en": "short — shorter",
+       "lv": "lühike — lühem"
+      },
+      {
+       "id": "g1.4",
+       "en": "big — bigger",
+       "lv": "suur — suurem (g kahekordistub)"
+      },
+      {
+       "id": "g1.5",
+       "en": "lazy — lazier",
+       "lv": "laisk — laisem (y muutub i-ks)"
+      },
+      {
+       "id": "g1.6",
+       "en": "hard-working — more hard-working",
+       "lv": "usin — usinam"
+      },
+      {
+       "id": "g1.7",
+       "en": "Max is shorter than me.",
+       "lv": "Max on minust lühem."
+      },
+      {
+       "id": "g1.8",
+       "lv": "Vestluses öeldakse *than me*. Võib öelda ka *than I am* — kui mina."
+      }
+     ]
+    },
+    {
+     "title": "Võrdsus: *as ... as*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Võrdsust väljendatakse sõnadega *as ... as* (sama ... kui). Omadussõna jääb algvõrdesse."
+      },
+      {
+       "id": "g2.2",
+       "en": "Ivy is as tall as my cousin.",
+       "lv": "Ivy on sama pikk kui minu nõbu."
+      },
+      {
+       "id": "g2.3",
+       "en": "Ivy is as old as my cousin.",
+       "lv": "Ivy on sama vana kui minu nõbu."
+      },
+      {
+       "id": "g2.4",
+       "en": "Max is not as tall as Ralph.",
+       "lv": "Max ei ole nii pikk kui Ralph."
+      }
+     ]
+    },
+    {
+     "title": "Ülivõrre",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Ülivõrre moodustatakse sõnaga *the* ja lõpuga -est: *the tallest*. Pikemate sõnade ette pannakse *the most*: *the most hard-working*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Ella is the youngest.",
+       "lv": "Ella on kõige noorem."
+      },
+      {
+       "id": "g3.3",
+       "en": "The grandmother is the oldest.",
+       "lv": "Vanaema on kõige vanem."
+      }
+     ]
+    },
+    {
+     "title": "Vanus",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Eesti keeles öeldakse „ma olen kümme aastat vana”. Ka inglise keeles ei kasutata vanuse puhul sõna *have*, vaid *am*, *is* või *are*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am ten years old.",
+       "lv": "Ma olen kümme aastat vana."
+      },
+      {
+       "id": "g4.3",
+       "en": "Ivy is older than me.",
+       "lv": "Ivy on minust vanem."
+      }
+     ]
+    },
+    {
+     "title": "Ebareeglipärased võrdlusastmed",
+     "id": "g-irr",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "good — better — the best",
+       "lv": "hea — parem — kõige parem"
+      },
+      {
+       "id": "g5.2",
+       "en": "bad — worse — the worst",
+       "lv": "halb — halvem — kõige halvem"
+      },
+      {
+       "id": "g5.3",
+       "en": "much / many — more — the most",
+       "lv": "palju — rohkem — kõige rohkem"
+      },
+      {
+       "id": "g5.4",
+       "en": "little — less — the least",
+       "lv": "vähe — vähem — kõige vähem"
+      },
+      {
+       "id": "g5.5",
+       "en": "far — further — the furthest",
+       "lv": "kaugel — kaugemal — kõige kaugemal"
+      }
+     ]
+    },
+    {
+     "title": "Värvid",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Värvid on omadussõnad ja inglise keeles need ei muutu: *the red flower* — punane lill, *the red flowers* — punased lilled."
+      },
+      {
+       "id": "g6.2",
+       "en": "What colour is the flower? It is red.",
+       "lv": "Mis värvi on lill? See on punane."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tõlgi",
+   "intro": "Ütle inglise keeles. Seejärel on kaardil näha vastus.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kes on vanem, sina või mina?",
+       "en": "Who is older, you or me?",
+       "also": [
+        "Who is older, you or I?",
+        "Who's older, you or me?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Sina oled minust vanem.",
+       "en": "You are older than me.",
+       "also": [
+        "You're older than me.",
+        "You are older than I am."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kes on kõige vanem?",
+       "en": "Who is the oldest?",
+       "also": [
+        "Who's the oldest?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Paul on kõige vanem.",
+       "en": "Paul is the oldest."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mis su nimi on?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Minu nimi on Peter.",
+       "en": "My name is Peter.",
+       "also": [
+        "My name's Peter.",
+        "I am called Peter."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Mis tema nimi on? (mees)",
+       "en": "What is his name?",
+       "also": [
+        "What's his name?",
+        "What is he called?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Tema nimi on John.",
+       "en": "His name is John.",
+       "also": [
+        "His name's John.",
+        "He is called John."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Mis Teie nimi on?",
+       "en": "What is your name?",
+       "also": [
+        "What's your name?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kui vana Te olete?",
+       "en": "How old are you?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ma olen 20 aastat vana.",
+       "en": "I am twenty years old.",
+       "also": [
+        "I'm twenty years old.",
+        "I am twenty."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kas Max on pikk?",
+       "en": "Is Max tall?",
+       "also": [
+        "Is Max big?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ei, Max ei ole pikk, Ralph on pikem.",
+       "en": "No, Max is not tall; Ralph is taller.",
+       "also": [
+        "No, Max isn't tall; Ralph is taller.",
+        "No, Max is not big; Ralph is bigger."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kes on kõige pikem?",
+       "en": "Who is the tallest?",
+       "also": [
+        "Who's the tallest?",
+        "Who is the biggest?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Frank on kõige pikem.",
+       "en": "Frank is the tallest.",
+       "also": [
+        "Frank is the biggest."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kui vana on ema?",
+       "en": "How old is the mother?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ema on sama vana kui isa.",
+       "en": "The mother is as old as the father."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Mitu õde sul on?",
+       "en": "How many sisters do you have?",
+       "also": [
+        "How many sisters have you got?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Mul on kolm õde.",
+       "en": "I have three sisters.",
+       "also": [
+        "I've got three sisters."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Mis nende nimed on?",
+       "en": "What are their names?",
+       "also": [
+        "What are they called?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Nende nimed on Ella, Martha ja Alice.",
+       "en": "Their names are Ella, Martha and Alice.",
+       "also": [
+        "They are called Ella, Martha and Alice."
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Mitu venda Teil on?",
+       "en": "How many brothers do you have?",
+       "also": [
+        "How many brothers have you got?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Mul on üks vend.",
+       "en": "I have one brother.",
+       "also": [
+        "I have a brother.",
+        "I've got one brother."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Mis värvi on tint?",
+       "en": "What colour is the ink?"
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "See on must.",
+       "en": "It is black.",
+       "also": [
+        "It's black."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Mis värvi on kriit?",
+       "en": "What colour is the chalk?"
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "See on valge.",
+       "en": "It is white.",
+       "also": [
+        "It's white."
+       ]
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Mis värvi on lilled?",
+       "en": "What colour are the flowers?"
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Need on sinised, punased, kollased ja valged.",
+       "en": "They are blue, red, yellow and white.",
+       "also": [
+        "They're blue, red, yellow and white."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Kas vend on terve?",
+       "en": "Is the brother healthy?",
+       "also": [
+        "Is the brother well?"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Jah, vend on terve, aga õde on haige.",
+       "en": "Yes, the brother is healthy, but the sister is ill.",
+       "also": [
+        "Yes, the brother is well, but the sister is ill."
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Kas te olete õnnelikud?",
+       "en": "Are you happy?"
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Jah, me oleme õnnelikud, sest me oleme terved.",
+       "en": "Yes, we are happy because we are healthy.",
+       "also": [
+        "Yes, we're happy because we're healthy."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

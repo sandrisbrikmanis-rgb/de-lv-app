@@ -1,0 +1,717 @@
+{
+ "id": "pageVerbs",
+ "title": "Tegusõnade põhitõed",
+ "subtitle": "come, comes, coming; 1. ja 2. õppetunni tegusõnad",
+ "intro": "1. ja 2. õppetunni tegusõnad ja nende vormid olevikus.",
+ "sections": [
+  {
+   "key": "formas",
+   "title": "Kolm tähtsamat vormi",
+   "groups": [
+    {
+     "title": "Põhivorm, -s ja -ing",
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Inglise tegusõnal on olevikus vähe vorme: põhivorm, vorm lõpuga -s ja vorm lõpuga -ing."
+      },
+      {
+       "id": "r.1",
+       "en": "I sing, you sing, we sing, they sing",
+       "lv": "põhivorm — peaaegu kõigil isikutel"
+      },
+      {
+       "id": "r.2",
+       "en": "he sings, she sings, it sings",
+       "lv": "vorm lõpuga -s — ainult sõnade *he*, *she* ja *it* järel"
+      },
+      {
+       "id": "r.3",
+       "en": "I am singing",
+       "lv": "vorm lõpuga -ing — koos sõnadega *am*, *is* või *are* selle kohta, mis toimub just praegu"
+      },
+      {
+       "id": "r.4",
+       "lv": "Mõnele sõnale lisatakse -es: *go* → *goes*, *do* → *does*. Hääldus: *goes* (gouz), aga *does* (daz)."
+      },
+      {
+       "id": "r.5",
+       "lv": "Teiste tegusõnade järel ja sõnaloendites on põhivormi ees sageli *to*: *to sing* — laulma. Sõnaraamatust otsi ilma sõnata *to*."
+      }
+     ]
+    },
+    {
+     "title": "*be* — olema",
+     "id": "g-be",
+     "items": [
+      {
+       "id": "be.0",
+       "lv": "Ainult tegusõnal *be* on olevikus kolm erinevat vormi: *am*, *is*, *are*. Need tuleb pähe õppida."
+      },
+      {
+       "id": "be.1",
+       "en": "I am",
+       "lv": "ma olen"
+      },
+      {
+       "id": "be.2",
+       "en": "you are",
+       "lv": "sa oled"
+      },
+      {
+       "id": "be.3",
+       "en": "he / she / it is",
+       "lv": "ta / see on"
+      },
+      {
+       "id": "be.4",
+       "en": "we are",
+       "lv": "me oleme"
+      },
+      {
+       "id": "be.5",
+       "en": "you are",
+       "lv": "te olete"
+      },
+      {
+       "id": "be.6",
+       "en": "they are",
+       "lv": "nad on"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l1",
+   "title": "1. õppetunni tegusõnad",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v1.1",
+       "en": "come",
+       "lv": "tulema",
+       "ipa": "kam"
+      },
+      {
+       "id": "v1.2",
+       "en": "go",
+       "lv": "minema",
+       "ipa": "gou"
+      },
+      {
+       "id": "v1.3",
+       "en": "stand",
+       "lv": "seisma",
+       "ipa": "ständ"
+      },
+      {
+       "id": "v1.4",
+       "en": "sing",
+       "lv": "laulma",
+       "ipa": "sing"
+      }
+     ]
+    },
+    {
+     "title": "*come*",
+     "id": "g-come",
+     "items": [
+      {
+       "id": "come.1",
+       "en": "I come",
+       "lv": "ma tulen"
+      },
+      {
+       "id": "come.2",
+       "en": "you come",
+       "lv": "sa tuled"
+      },
+      {
+       "id": "come.3",
+       "en": "he / she comes",
+       "lv": "ta tuleb"
+      },
+      {
+       "id": "come.4",
+       "en": "we come",
+       "lv": "me tuleme"
+      },
+      {
+       "id": "come.5",
+       "en": "you come",
+       "lv": "te tulete"
+      },
+      {
+       "id": "come.6",
+       "en": "they come",
+       "lv": "nad tulevad"
+      }
+     ]
+    },
+    {
+     "title": "*go*",
+     "id": "g-go",
+     "items": [
+      {
+       "id": "go.1",
+       "en": "I go",
+       "lv": "ma lähen"
+      },
+      {
+       "id": "go.2",
+       "en": "you go",
+       "lv": "sa lähed"
+      },
+      {
+       "id": "go.3",
+       "en": "he / she goes",
+       "lv": "ta läheb"
+      },
+      {
+       "id": "go.4",
+       "en": "we go",
+       "lv": "me läheme"
+      },
+      {
+       "id": "go.5",
+       "en": "you go",
+       "lv": "te lähete"
+      },
+      {
+       "id": "go.6",
+       "en": "they go",
+       "lv": "nad lähevad"
+      }
+     ]
+    },
+    {
+     "title": "*stand*",
+     "id": "g-stand",
+     "items": [
+      {
+       "id": "stand.1",
+       "en": "I stand",
+       "lv": "ma seisan"
+      },
+      {
+       "id": "stand.2",
+       "en": "you stand",
+       "lv": "sa seisad"
+      },
+      {
+       "id": "stand.3",
+       "en": "he / she stands",
+       "lv": "ta seisab"
+      },
+      {
+       "id": "stand.4",
+       "en": "we stand",
+       "lv": "me seisame"
+      },
+      {
+       "id": "stand.5",
+       "en": "you stand",
+       "lv": "te seisate"
+      },
+      {
+       "id": "stand.6",
+       "en": "they stand",
+       "lv": "nad seisavad"
+      }
+     ]
+    },
+    {
+     "title": "*sing*",
+     "id": "g-sing",
+     "items": [
+      {
+       "id": "sing.1",
+       "en": "I sing",
+       "lv": "ma laulan"
+      },
+      {
+       "id": "sing.2",
+       "en": "you sing",
+       "lv": "sa laulad"
+      },
+      {
+       "id": "sing.3",
+       "en": "he / she sings",
+       "lv": "ta laulab"
+      },
+      {
+       "id": "sing.4",
+       "en": "we sing",
+       "lv": "me laulame"
+      },
+      {
+       "id": "sing.5",
+       "en": "you sing",
+       "lv": "te laulate"
+      },
+      {
+       "id": "sing.6",
+       "en": "they sing",
+       "lv": "nad laulavad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "2. õppetunni tegusõnad",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v2.1",
+       "en": "play",
+       "lv": "mängima",
+       "ipa": "plei"
+      },
+      {
+       "id": "v2.2",
+       "en": "work",
+       "lv": "töötama",
+       "ipa": "wöök"
+      },
+      {
+       "id": "v2.3",
+       "en": "ask",
+       "lv": "küsima",
+       "ipa": "aask"
+      },
+      {
+       "id": "v2.4",
+       "en": "answer",
+       "lv": "vastama",
+       "ipa": "AANsa"
+      },
+      {
+       "id": "v2.5",
+       "en": "do sums",
+       "lv": "arvutama",
+       "ipa": "duu samz"
+      },
+      {
+       "id": "v2.6",
+       "en": "draw",
+       "lv": "joonistama",
+       "ipa": "droo"
+      },
+      {
+       "id": "v2.7",
+       "en": "do",
+       "lv": "tegema",
+       "ipa": "duu"
+      }
+     ]
+    },
+    {
+     "title": "*play*",
+     "id": "g-play",
+     "items": [
+      {
+       "id": "play.1",
+       "en": "I play",
+       "lv": "ma mängin"
+      },
+      {
+       "id": "play.2",
+       "en": "you play",
+       "lv": "sa mängid"
+      },
+      {
+       "id": "play.3",
+       "en": "he / she plays",
+       "lv": "ta mängib"
+      },
+      {
+       "id": "play.4",
+       "en": "we play",
+       "lv": "me mängime"
+      },
+      {
+       "id": "play.5",
+       "en": "you play",
+       "lv": "te mängite"
+      },
+      {
+       "id": "play.6",
+       "en": "they play",
+       "lv": "nad mängivad"
+      }
+     ]
+    },
+    {
+     "title": "*work*",
+     "id": "g-work",
+     "items": [
+      {
+       "id": "work.1",
+       "en": "I work",
+       "lv": "ma töötan"
+      },
+      {
+       "id": "work.2",
+       "en": "you work",
+       "lv": "sa töötad"
+      },
+      {
+       "id": "work.3",
+       "en": "he / she works",
+       "lv": "ta töötab"
+      },
+      {
+       "id": "work.4",
+       "en": "we work",
+       "lv": "me töötame"
+      },
+      {
+       "id": "work.5",
+       "en": "you work",
+       "lv": "te töötate"
+      },
+      {
+       "id": "work.6",
+       "en": "they work",
+       "lv": "nad töötavad"
+      }
+     ]
+    },
+    {
+     "title": "*ask*",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "ask.1",
+       "en": "I ask",
+       "lv": "ma küsin"
+      },
+      {
+       "id": "ask.2",
+       "en": "you ask",
+       "lv": "sa küsid"
+      },
+      {
+       "id": "ask.3",
+       "en": "he / she asks",
+       "lv": "ta küsib"
+      },
+      {
+       "id": "ask.4",
+       "en": "we ask",
+       "lv": "me küsime"
+      },
+      {
+       "id": "ask.5",
+       "en": "you ask",
+       "lv": "te küsite"
+      },
+      {
+       "id": "ask.6",
+       "en": "they ask",
+       "lv": "nad küsivad"
+      }
+     ]
+    },
+    {
+     "title": "*answer*",
+     "id": "g-answer",
+     "items": [
+      {
+       "id": "answer.1",
+       "en": "I answer",
+       "lv": "ma vastan"
+      },
+      {
+       "id": "answer.2",
+       "en": "you answer",
+       "lv": "sa vastad"
+      },
+      {
+       "id": "answer.3",
+       "en": "he / she answers",
+       "lv": "ta vastab"
+      },
+      {
+       "id": "answer.4",
+       "en": "we answer",
+       "lv": "me vastame"
+      },
+      {
+       "id": "answer.5",
+       "en": "you answer",
+       "lv": "te vastate"
+      },
+      {
+       "id": "answer.6",
+       "en": "they answer",
+       "lv": "nad vastavad"
+      }
+     ]
+    },
+    {
+     "title": "*do sums*",
+     "id": "g-sums",
+     "items": [
+      {
+       "id": "sums.1",
+       "en": "I do sums",
+       "lv": "ma arvutan"
+      },
+      {
+       "id": "sums.2",
+       "en": "you do sums",
+       "lv": "sa arvutad"
+      },
+      {
+       "id": "sums.3",
+       "en": "he / she does sums",
+       "lv": "ta arvutab"
+      },
+      {
+       "id": "sums.4",
+       "en": "we do sums",
+       "lv": "me arvutame"
+      },
+      {
+       "id": "sums.5",
+       "en": "you do sums",
+       "lv": "te arvutate"
+      },
+      {
+       "id": "sums.6",
+       "en": "they do sums",
+       "lv": "nad arvutavad"
+      }
+     ]
+    },
+    {
+     "title": "*draw*",
+     "id": "g-draw",
+     "items": [
+      {
+       "id": "draw.1",
+       "en": "I draw",
+       "lv": "ma joonistan"
+      },
+      {
+       "id": "draw.2",
+       "en": "you draw",
+       "lv": "sa joonistad"
+      },
+      {
+       "id": "draw.3",
+       "en": "he / she draws",
+       "lv": "ta joonistab"
+      },
+      {
+       "id": "draw.4",
+       "en": "we draw",
+       "lv": "me joonistame"
+      },
+      {
+       "id": "draw.5",
+       "en": "you draw",
+       "lv": "te joonistate"
+      },
+      {
+       "id": "draw.6",
+       "en": "they draw",
+       "lv": "nad joonistavad"
+      }
+     ]
+    },
+    {
+     "title": "*do*",
+     "id": "g-do",
+     "items": [
+      {
+       "id": "do.1",
+       "en": "I do",
+       "lv": "ma teen"
+      },
+      {
+       "id": "do.2",
+       "en": "you do",
+       "lv": "sa teed"
+      },
+      {
+       "id": "do.3",
+       "en": "he / she does",
+       "lv": "ta teeb"
+      },
+      {
+       "id": "do.4",
+       "en": "we do",
+       "lv": "me teeme"
+      },
+      {
+       "id": "do.5",
+       "en": "you do",
+       "lv": "te teete"
+      },
+      {
+       "id": "do.6",
+       "en": "they do",
+       "lv": "nad teevad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ing",
+   "title": "Mis toimub just praegu?",
+   "groups": [
+    {
+     "title": "*play* lõpuga -ing",
+     "id": "g-ing",
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Selle kohta, mis toimub praegusel hetkel, öeldakse *am*, *is* või *are* + tegusõna lõpuga -ing. Eesti keeles on see seesama olevik."
+      },
+      {
+       "id": "i.1",
+       "en": "I am playing",
+       "lv": "ma mängin (praegu)"
+      },
+      {
+       "id": "i.2",
+       "en": "you are playing",
+       "lv": "sa mängid (praegu)"
+      },
+      {
+       "id": "i.3",
+       "en": "he / she is playing",
+       "lv": "ta mängib (praegu)"
+      },
+      {
+       "id": "i.4",
+       "en": "we are playing",
+       "lv": "me mängime (praegu)"
+      },
+      {
+       "id": "i.5",
+       "en": "you are playing",
+       "lv": "te mängite (praegu)"
+      },
+      {
+       "id": "i.6",
+       "en": "they are playing",
+       "lv": "nad mängivad (praegu)"
+      }
+     ]
+    },
+    {
+     "title": "Kõik 1. ja 2. õppetunni sõnad lõpuga -ing",
+     "items": [
+      {
+       "id": "i2.1",
+       "en": "coming, going, standing, singing",
+       "lv": "tulema, minema, seisma, laulma"
+      },
+      {
+       "id": "i2.2",
+       "en": "playing, working, asking, answering",
+       "lv": "mängima, töötama, küsima, vastama"
+      },
+      {
+       "id": "i2.3",
+       "en": "doing sums, drawing, doing",
+       "lv": "arvutama, joonistama, tegema"
+      },
+      {
+       "id": "i2.4",
+       "lv": "Tumm e sõna lõpus kaob -ing ees: *come* → *coming*. Aga: *be* → *being*, *see* → *seeing*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pagatne",
+   "title": "Mineviku vormid",
+   "groups": [
+    {
+     "title": "Ebareeglipärased",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Sõnaraamatus antakse ebareeglipärase tegusõna kohta kolm vormi: põhivorm, minevik ja mineviku kesksõna. Need tuleb koos pähe õppida, aga esimestes õppetundides ei ole neid veel vaja."
+      },
+      {
+       "id": "p.1",
+       "en": "come — came — come",
+       "lv": "tulema"
+      },
+      {
+       "id": "p.2",
+       "en": "go — went — gone",
+       "lv": "minema"
+      },
+      {
+       "id": "p.3",
+       "en": "stand — stood — stood",
+       "lv": "seisma"
+      },
+      {
+       "id": "p.4",
+       "en": "sing — sang — sung",
+       "lv": "laulma"
+      },
+      {
+       "id": "p.5",
+       "en": "draw — drew — drawn",
+       "lv": "joonistama"
+      },
+      {
+       "id": "p.6",
+       "en": "do — did — done",
+       "lv": "tegema"
+      },
+      {
+       "id": "p.7",
+       "en": "be — was / were — been",
+       "lv": "olema"
+      }
+     ]
+    },
+    {
+     "title": "Reeglipärased",
+     "items": [
+      {
+       "id": "p2.0",
+       "lv": "Reeglipärasele tegusõnale lisatakse minevikus -ed ja mõlemad mineviku vormid on ühesugused."
+      },
+      {
+       "id": "p2.1",
+       "en": "play — played — played",
+       "lv": "mängima"
+      },
+      {
+       "id": "p2.2",
+       "en": "work — worked — worked",
+       "lv": "töötama"
+      },
+      {
+       "id": "p2.3",
+       "en": "ask — asked — asked",
+       "lv": "küsima"
+      },
+      {
+       "id": "p2.4",
+       "en": "answer — answered — answered",
+       "lv": "vastama"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

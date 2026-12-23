@@ -1,0 +1,545 @@
+{
+ "id": "lesson2",
+ "title": "Õppetund 2",
+ "subtitle": "Dialoogid, sõnad, hääldus, grammatika ja tõlkimine",
+ "intro": "Teine õppetund: dialoogid, sõnad, hääldus, grammatika ja tõlkimine. Siin korduvad ka 1. õppetunni sõnad.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoogid / laused",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "Kas sa mängid? Ei, ma ei mängi, ma töötan."
+      },
+      {
+       "id": "d.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Paul ei küsi, ta töötab."
+      },
+      {
+       "id": "d.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "Kas sa töötad? Ei, ma ei tööta, ma laulan."
+      },
+      {
+       "id": "d.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Mida Paul teeb? Ta mängib."
+      },
+      {
+       "id": "d.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Mida Mary teeb? Ta laulab."
+      },
+      {
+       "id": "d.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Paul mängib, aga Mary laulab."
+      },
+      {
+       "id": "d.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "Kas te laulate? Ei, me ei laula, me töötame."
+      },
+      {
+       "id": "d.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Mida Paul ja Mary teevad? Nad küsivad. Nad ei vasta."
+      },
+      {
+       "id": "d.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Kes töötab? Meie töötame. Me arvutame ja joonistame."
+      },
+      {
+       "id": "d.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Nad tulevad, küsivad, vastavad, töötavad, mängivad, laulavad ja lähevad."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Sõnad",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "play",
+       "lv": "mängima",
+       "ipa": "plei"
+      },
+      {
+       "id": "v.2",
+       "en": "no",
+       "lv": "ei",
+       "ipa": "nou"
+      },
+      {
+       "id": "v.3",
+       "en": "not",
+       "lv": "mitte, ei",
+       "ipa": "not"
+      },
+      {
+       "id": "v.4",
+       "en": "work",
+       "lv": "töötama",
+       "ipa": "wöök"
+      },
+      {
+       "id": "v.5",
+       "en": "ask",
+       "lv": "küsima",
+       "ipa": "aask"
+      },
+      {
+       "id": "v.6",
+       "en": "what is he / she doing?",
+       "lv": "mida ta teeb?",
+       "ipa": "wot iz hii / šii DUUing"
+      },
+      {
+       "id": "v.7",
+       "en": "what are they doing?",
+       "lv": "mida nad teevad?",
+       "ipa": "wot aa dhei DUUing"
+      },
+      {
+       "id": "v.8",
+       "en": "but",
+       "lv": "aga",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.9",
+       "en": "answer",
+       "lv": "vastama",
+       "ipa": "AANsa"
+      },
+      {
+       "id": "v.10",
+       "en": "do sums",
+       "lv": "arvutama",
+       "ipa": "duu samz"
+      },
+      {
+       "id": "v.11",
+       "en": "draw",
+       "lv": "joonistama",
+       "ipa": "droo"
+      },
+      {
+       "id": "v.12",
+       "en": "Mary",
+       "lv": "Mary",
+       "ipa": "MEAri"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Hääldus",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "R-tähte sõna lõpus ja kaashääliku ees briti häälduses ei kuule: *work* (wöök), *answer* (AANsa)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Sõnas *answer* ei hääldata ka w-tähte. Tähti wh sõnas *what* hääldatakse nagu w: (wot)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Sõnas *no* kõlab täht o nagu ou: (nou). Sõnas *not* on see lühike o: (not)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Märk dh sulgudes on heliline häälik, mida hääldatakse keeleotsaga ülemiste hammaste vastas; eesti keeles seda häälikut ei ole: *they* (dhei)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatika",
+   "groups": [
+    {
+     "title": "1. Lõpud -s ja -ing",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Sõnade *he* ja *she* järel on lihtolevikus lõpp -s: *plays*, *works*, *asks*, *answers*, *draws*. Selle kohta, mis toimub praegu, öeldakse *am*, *is* või *are* + -ing: *playing*, *working*, *asking*, *answering*, *drawing*, *doing*."
+      }
+     ]
+    },
+    {
+     "title": "*answer* — vastama",
+     "id": "g-resp",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I answer",
+       "lv": "ma vastan"
+      },
+      {
+       "id": "g2.2",
+       "en": "you answer",
+       "lv": "sa vastad"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she answers",
+       "lv": "ta vastab"
+      },
+      {
+       "id": "g2.4",
+       "en": "we answer",
+       "lv": "me vastame"
+      },
+      {
+       "id": "g2.5",
+       "en": "you answer",
+       "lv": "te vastate"
+      },
+      {
+       "id": "g2.6",
+       "en": "they answer",
+       "lv": "nad vastavad"
+      }
+     ]
+    },
+    {
+     "title": "*work* — töötama",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I work",
+       "lv": "ma töötan"
+      },
+      {
+       "id": "g3.2",
+       "en": "you work",
+       "lv": "sa töötad"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she works",
+       "lv": "ta töötab"
+      },
+      {
+       "id": "g3.4",
+       "en": "we work",
+       "lv": "me töötame"
+      },
+      {
+       "id": "g3.5",
+       "en": "you work",
+       "lv": "te töötate"
+      },
+      {
+       "id": "g3.6",
+       "en": "they work",
+       "lv": "nad töötavad"
+      }
+     ]
+    },
+    {
+     "title": "*do* — tegema",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Sõnade *he* ja *she* järel kirjutatakse -es: *does*. Muutub ka hääldus: *do* (duu), aga *does* (daz)."
+      },
+      {
+       "id": "g4.1",
+       "en": "I do",
+       "lv": "ma teen"
+      },
+      {
+       "id": "g4.2",
+       "en": "you do",
+       "lv": "sa teed"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she does",
+       "lv": "ta teeb"
+      },
+      {
+       "id": "g4.4",
+       "en": "we do",
+       "lv": "me teeme"
+      },
+      {
+       "id": "g4.5",
+       "en": "you do",
+       "lv": "te teete"
+      },
+      {
+       "id": "g4.6",
+       "en": "they do",
+       "lv": "nad teevad"
+      }
+     ]
+    },
+    {
+     "title": "*play* — mängima",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Mis toimub praegu, seda öeldakse -ing-vormiga: *I am playing.* Mis toimub sageli või tavaliselt, seda öeldakse selle tabeli vormidega: *I play.*"
+      },
+      {
+       "id": "g5.1",
+       "en": "I play",
+       "lv": "ma mängin"
+      },
+      {
+       "id": "g5.2",
+       "en": "you play",
+       "lv": "sa mängid"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she plays",
+       "lv": "ta mängib"
+      },
+      {
+       "id": "g5.4",
+       "en": "we play",
+       "lv": "me mängime"
+      },
+      {
+       "id": "g5.5",
+       "en": "you play",
+       "lv": "te mängite"
+      },
+      {
+       "id": "g5.6",
+       "en": "they play",
+       "lv": "nad mängivad"
+      }
+     ]
+    },
+    {
+     "title": "2. Küsisõna",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Küsisõna, näiteks *what* — mida? või *who* — kes?, seisab lause alguses. Sõna *what* järele pannakse *am*, *is* või *are*, siis isik ja lõppu -ing-vorm."
+      },
+      {
+       "id": "g6.2",
+       "en": "What are you doing?",
+       "lv": "Mida sa teed?"
+      },
+      {
+       "id": "g6.3",
+       "en": "What is he doing?",
+       "lv": "Mida ta teeb? (mees)"
+      },
+      {
+       "id": "g6.4",
+       "en": "What is she doing?",
+       "lv": "Mida ta teeb? (naine)"
+      },
+      {
+       "id": "g6.5",
+       "en": "What are they doing?",
+       "lv": "Mida nad teevad?"
+      }
+     ]
+    },
+    {
+     "title": "3. Eitus sõnaga *not*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Kui lauses on *am*, *is* või *are*, pannakse sõna *not* kohe selle järele."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is not coming.",
+       "lv": "Ta ei tule."
+      },
+      {
+       "id": "g7.3",
+       "en": "They are not singing.",
+       "lv": "Nad ei laula."
+      },
+      {
+       "id": "g7.4",
+       "lv": "Vestluses öeldakse lühidalt: *I'm not*, *he isn't*, *they aren't*."
+      },
+      {
+       "id": "g7.5",
+       "lv": "Lihtolevikus öeldakse *do not* (lühidalt *don't*), aga sõnade *he* ja *she* järel — *does not* (lühidalt *doesn't*). Tegusõna on siis ilma -s-ita."
+      },
+      {
+       "id": "g7.6",
+       "en": "I do not play.",
+       "lv": "Ma ei mängi (mul ei ole kombeks mängida)."
+      },
+      {
+       "id": "g7.7",
+       "en": "He does not play.",
+       "lv": "Ta ei mängi (tal ei ole kombeks mängida)."
+      },
+      {
+       "id": "g7.8",
+       "lv": "*no* on „ei” vastuse alguses, *not* on „ei” tegusõna juures. Vastuses on sageli mõlemad."
+      },
+      {
+       "id": "g7.9",
+       "en": "No, I am not playing.",
+       "lv": "Ei, ma ei mängi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tõlgi",
+   "intro": "Ütle inglise keeles, mis toimub just praegu. Seejärel on kaardil näha vastus.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kes küsib?",
+       "en": "Who is asking?",
+       "also": [
+        "Who's asking?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Paul küsib.",
+       "en": "Paul is asking."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Nad küsivad.",
+       "en": "They are asking.",
+       "also": [
+        "They're asking."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kas Paul vastab?",
+       "en": "Is Paul answering?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ei, ta ei vasta, ta küsib.",
+       "en": "No, he is not answering; he is asking.",
+       "also": [
+        "No, he isn't answering; he's asking.",
+        "No, he's not answering; he's asking."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kas Paul ja Mary laulavad?",
+       "en": "Are Paul and Mary singing?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ei, nad ei laula, nad arvutavad.",
+       "en": "No, they are not singing; they are doing sums.",
+       "also": [
+        "No, they aren't singing; they're doing sums.",
+        "No, they're not singing; they're doing sums."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Mida sa teed?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ma seisan ja laulan.",
+       "en": "I am standing and singing.",
+       "also": [
+        "I'm standing and singing."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kas te joonistate?",
+       "en": "Are you drawing?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Jah, me joonistame, aga Mary mängib.",
+       "en": "Yes, we are drawing, but Mary is playing.",
+       "also": [
+        "Yes, we're drawing, but Mary is playing."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Mida te teete?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Me tuleme ja vastame.",
+       "en": "We are coming and answering.",
+       "also": [
+        "We're coming and answering."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kes läheb?",
+       "en": "Who is going?",
+       "also": [
+        "Who's going?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Me läheme.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

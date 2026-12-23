@@ -1,0 +1,567 @@
+{
+ "id": "lesson1",
+ "title": "Õppetund 1",
+ "subtitle": "Tegusõnad olevikus, sõnad, grammatika ja tõlkimine",
+ "intro": "Esimene õppetund: tegusõnad olevikus, sõnad, hääldus, grammatika ja tõlkimine.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Tegusõnad olevikus",
+   "intro": "Tegusõnad ja nende vormid olevikus.",
+   "groups": [
+    {
+     "title": "*come* — tulema",
+     "items": [
+      {
+       "id": "k1.1",
+       "en": "I come",
+       "lv": "ma tulen"
+      },
+      {
+       "id": "k1.2",
+       "en": "you come",
+       "lv": "sa tuled"
+      },
+      {
+       "id": "k1.3",
+       "en": "he / she comes",
+       "lv": "ta tuleb"
+      },
+      {
+       "id": "k1.4",
+       "en": "we come",
+       "lv": "me tuleme"
+      },
+      {
+       "id": "k1.5",
+       "en": "you come",
+       "lv": "te tulete"
+      },
+      {
+       "id": "k1.6",
+       "en": "they come",
+       "lv": "nad tulevad"
+      }
+     ]
+    },
+    {
+     "title": "*go* — minema",
+     "items": [
+      {
+       "id": "k2.1",
+       "en": "I go",
+       "lv": "ma lähen"
+      },
+      {
+       "id": "k2.2",
+       "en": "you go",
+       "lv": "sa lähed"
+      },
+      {
+       "id": "k2.3",
+       "en": "he / she goes",
+       "lv": "ta läheb"
+      },
+      {
+       "id": "k2.4",
+       "en": "we go",
+       "lv": "me läheme"
+      },
+      {
+       "id": "k2.5",
+       "en": "you go",
+       "lv": "te lähete"
+      },
+      {
+       "id": "k2.6",
+       "en": "they go",
+       "lv": "nad lähevad"
+      }
+     ]
+    },
+    {
+     "title": "*stand* — seisma",
+     "items": [
+      {
+       "id": "k3.1",
+       "en": "I stand",
+       "lv": "ma seisan"
+      },
+      {
+       "id": "k3.2",
+       "en": "you stand",
+       "lv": "sa seisad"
+      },
+      {
+       "id": "k3.3",
+       "en": "he / she stands",
+       "lv": "ta seisab"
+      },
+      {
+       "id": "k3.4",
+       "en": "we stand",
+       "lv": "me seisame"
+      },
+      {
+       "id": "k3.5",
+       "en": "you stand",
+       "lv": "te seisate"
+      },
+      {
+       "id": "k3.6",
+       "en": "they stand",
+       "lv": "nad seisavad"
+      }
+     ]
+    },
+    {
+     "title": "*sing* — laulma",
+     "items": [
+      {
+       "id": "k4.1",
+       "en": "I sing",
+       "lv": "ma laulan"
+      },
+      {
+       "id": "k4.2",
+       "en": "you sing",
+       "lv": "sa laulad"
+      },
+      {
+       "id": "k4.3",
+       "en": "he / she sings",
+       "lv": "ta laulab"
+      },
+      {
+       "id": "k4.4",
+       "en": "we sing",
+       "lv": "me laulame"
+      },
+      {
+       "id": "k4.5",
+       "en": "you sing",
+       "lv": "te laulate"
+      },
+      {
+       "id": "k4.6",
+       "en": "they sing",
+       "lv": "nad laulavad"
+      }
+     ]
+    },
+    {
+     "title": "Näited",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Selle kohta, mis toimub just praegu, öeldakse inglise keeles *am*, *is* või *are* ja tegusõna lõpuga -ing. Selgitus on osas „Grammatika”."
+      },
+      {
+       "id": "p.1",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "Kas sa seisad? Jah, ma seisan."
+      },
+      {
+       "id": "p.2",
+       "en": "Is Albert standing? Yes, he is standing.",
+       "lv": "Kas Albert seisab? Jah, ta seisab."
+      },
+      {
+       "id": "p.3",
+       "en": "Is Martha standing? Yes, she is standing.",
+       "lv": "Kas Martha seisab? Jah, ta seisab."
+      },
+      {
+       "id": "p.4",
+       "en": "Who is coming and singing? Albert and Martha are coming and singing.",
+       "lv": "Kes tuleb ja laulab? Albert ja Martha tulevad ja laulavad."
+      },
+      {
+       "id": "p.5",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "Kas te lähete? Jah, me läheme."
+      },
+      {
+       "id": "p.6",
+       "en": "Who is standing and singing? Albert and Martha are standing and singing.",
+       "lv": "Kes seisab ja laulab? Albert ja Martha seisavad ja laulavad."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Sõnad",
+   "intro": "Sõnade ligikaudne hääldus on antud sulgudes eesti tähtedega. Pikk täishäälik on kirjutatud kahe tähega (aa, ii, uu, öö). Tähed b, d, g ja z on helilised: z on heliline s. Kui sõnas on mitu silpi, on rõhuline silp kirjutatud suurtähtedega. Seda tuleb silmas pidada ka järgmistes õppetundides.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "we",
+       "lv": "meie",
+       "ipa": "wii"
+      },
+      {
+       "id": "v.2",
+       "lv": "Tähte w hääldatakse nagu väga lühikest u-d ümarate huultega, mitte nagu eesti v-d. Sulgudes kirjutame selle w-ga."
+      },
+      {
+       "id": "v.3",
+       "en": "come",
+       "lv": "tulema",
+       "ipa": "kam"
+      },
+      {
+       "id": "v.4",
+       "en": "go",
+       "lv": "minema",
+       "ipa": "gou"
+      },
+      {
+       "id": "v.5",
+       "en": "stand",
+       "lv": "seisma",
+       "ipa": "ständ"
+      },
+      {
+       "id": "v.6",
+       "en": "sing",
+       "lv": "laulma",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.7",
+       "en": "you come",
+       "lv": "sa tuled",
+       "ipa": "juu kam"
+      },
+      {
+       "id": "v.8",
+       "en": "he comes",
+       "lv": "tema (mees) tuleb",
+       "ipa": "hii kamz"
+      },
+      {
+       "id": "v.9",
+       "en": "she comes",
+       "lv": "tema (naine) tuleb",
+       "ipa": "šii kamz"
+      },
+      {
+       "id": "v.10",
+       "en": "who?",
+       "lv": "kes?",
+       "ipa": "huu"
+      },
+      {
+       "id": "v.11",
+       "en": "yes",
+       "lv": "jah",
+       "ipa": "jes"
+      },
+      {
+       "id": "v.12",
+       "en": "and",
+       "lv": "ja",
+       "ipa": "änd"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Hääldus",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Sõnade õige hääldus on õppetundides antud eesti tähtedega."
+      },
+      {
+       "id": "i.2",
+       "lv": "Inglise keeles kirjutatakse sõna sageli teisiti, kui hääldatakse, seepärast õpi hääldus koos sõnaga: *come* (kam), *who* (huu)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Märk ä sulgudes on lai ä nagu sõnas „käsi”: *stand* (ständ), *and* (änd)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Tähti ng sõna lõpus hääldatakse ühe ninahäälikuna nagu sõnas „kang”, aga g-d eraldi ei kuule: *sing* (sing), *singing* (SINGing)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatika",
+   "groups": [
+    {
+     "title": "Infinitiiv",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Tegusõna põhivorm. Inglise keeles ei ole sellel erilist lõppu. Teiste tegusõnade järel ja sõnaloendites on selle ees sageli *to*."
+      },
+      {
+       "id": "g1.2",
+       "en": "to come, to go, to stand, to sing",
+       "lv": "tulema, minema, seisma, laulma"
+      }
+     ]
+    },
+    {
+     "title": "Oleviku lõpud",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Lihtolevikus on peaaegu kõigil isikutel põhivorm. Lõpp -s lisatakse ainult siis, kui tegija on *he*, *she*, *it* või üks inimene või asi: *he sings*, *Martha sings*."
+      },
+      {
+       "id": "g2.2",
+       "en": "sing",
+       "lv": "ma laulan, sa laulad, me laulame, te laulate, nad laulavad"
+      },
+      {
+       "id": "g2.3",
+       "en": "sing + s = sings",
+       "lv": "ta laulab"
+      },
+      {
+       "id": "g2.4",
+       "en": "go + es = goes",
+       "lv": "ta läheb"
+      },
+      {
+       "id": "g2.5",
+       "lv": "Seda olevikku (*I sing*) kasutatakse selle kohta, mis toimub sageli, tavaliselt või alati: *Martha sings.* — Martha laulab (tal on kombeks laulda)."
+      }
+     ]
+    },
+    {
+     "title": "Mis toimub just praegu?",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Selle kohta, mis toimub praegusel hetkel, öeldakse: *am*, *is* või *are* + tegusõna lõpuga -ing. Eesti keeles on mõlemal juhul üks ja sama olevik."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am singing",
+       "lv": "ma laulan (praegu)"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are singing",
+       "lv": "sa laulad (praegu)"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is singing",
+       "lv": "ta laulab (praegu)"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are singing",
+       "lv": "me laulame (praegu)"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are singing",
+       "lv": "te laulate (praegu)"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are singing",
+       "lv": "nad laulavad (praegu)"
+      },
+      {
+       "id": "g3.8",
+       "lv": "Sõna *come* lõpu-e kaob -ing ees: *come* → *coming*."
+      },
+      {
+       "id": "g3.9",
+       "lv": "Vestluses öeldakse lühidalt: *I'm*, *you're*, *he's*, *she's*, *we're*, *they're*."
+      }
+     ]
+    },
+    {
+     "title": "Küsilaused",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Kui lauses on *am*, *is* või *are*, pannakse see sõna küsimuses isiku ette."
+      },
+      {
+       "id": "g4.2",
+       "en": "You are coming. Are you coming?",
+       "lv": "Sa tuled. Kas sa tuled?"
+      },
+      {
+       "id": "g4.3",
+       "en": "He is singing. Is he singing?",
+       "lv": "Ta laulab. Kas ta laulab?"
+      },
+      {
+       "id": "g4.4",
+       "lv": "Lihtolevikus algab küsimus sõnaga *do*, aga kui isik on *he* või *she*, siis sõnaga *does*. Tegusõna on siis ilma -s-ita."
+      },
+      {
+       "id": "g4.5",
+       "en": "You sing. Do you sing?",
+       "lv": "Sa laulad. Kas sa laulad?"
+      },
+      {
+       "id": "g4.6",
+       "en": "He sings. Does he sing?",
+       "lv": "Ta laulab. Kas ta laulab?"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Kui küsida sõnaga *who* — kes?, siis sõnajärg ei muutu: *Who is singing?* — Kes laulab?"
+      }
+     ]
+    },
+    {
+     "title": "Isikusõna ei tohi ära jätta",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Eesti keeles võib öelda „Tulen”. Inglise keeles tuleb alati öelda ka isik, sest lõpp seda ei näita: *I am coming.*"
+      },
+      {
+       "id": "g5.2",
+       "en": "Are you coming? Yes, I am coming.",
+       "lv": "Kas sa tuled? Jah, ma tulen."
+      }
+     ]
+    },
+    {
+     "title": "Isikute erinevus",
+     "items": [
+      {
+       "id": "g6.1",
+       "en": "he comes",
+       "lv": "tema (mees) tuleb"
+      },
+      {
+       "id": "g6.2",
+       "en": "she comes",
+       "lv": "tema (naine) tuleb"
+      },
+      {
+       "id": "g6.3",
+       "en": "they come",
+       "lv": "nad tulevad (mehed või naised)"
+      },
+      {
+       "id": "g6.4",
+       "lv": "*you* tähendab nii „sina”, „teie” kui ka viisakat „Teie”. Tähendus selgub olukorrast."
+      },
+      {
+       "id": "g6.5",
+       "lv": "*I* — mina — kirjutatakse alati suure tähega, ka lause keskel."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tõlgi",
+   "intro": "Ütle inglise keeles, mis toimub just praegu. Seejärel on kaardil näha vastus.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kas sa tuled?",
+       "en": "Are you coming?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Jah, ma tulen.",
+       "en": "Yes, I am coming.",
+       "also": [
+        "Yes, I'm coming."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kes laulab?",
+       "en": "Who is singing?",
+       "also": [
+        "Who's singing?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Martha laulab.",
+       "en": "Martha is singing."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kas nad lähevad?",
+       "en": "Are they going?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Jah, nad lähevad.",
+       "en": "Yes, they are going.",
+       "also": [
+        "Yes, they're going."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kas ta seisab? (mees)",
+       "en": "Is he standing?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jah, ta seisab. (mees)",
+       "en": "Yes, he is standing.",
+       "also": [
+        "Yes, he's standing."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Me läheme.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kas te lähete?",
+       "en": "Are you going?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Albert ja Martha tulevad ja lähevad.",
+       "en": "Albert and Martha are coming and going."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,837 @@
+{
+ "id": "lesson11",
+ "title": "Õppetund 11",
+ "subtitle": "have, not any / no, omamine ja liitnimisõnad",
+ "intro": "Üheteistkümnes õppetund: have, eitus sõnadega not any ja no, omamise väljendamine, liitnimisõnad ja sõnajärg sõnaga because.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoogid / laused",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have a brother.",
+       "lv": "Mul on vend."
+      },
+      {
+       "id": "d.2",
+       "en": "You have a brother.",
+       "lv": "Sul on vend."
+      },
+      {
+       "id": "d.3",
+       "en": "He has a brother.",
+       "lv": "Temal (mehel) on vend."
+      },
+      {
+       "id": "d.4",
+       "en": "She has a brother.",
+       "lv": "Temal (naisel) on vend."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has a brother.",
+       "lv": "Lapsel on vend."
+      },
+      {
+       "id": "d.6",
+       "en": "We have a brother.",
+       "lv": "Meil on vend."
+      },
+      {
+       "id": "d.7",
+       "en": "You have a brother.",
+       "lv": "Teil on vend."
+      },
+      {
+       "id": "d.8",
+       "en": "They have a brother.",
+       "lv": "Neil on vend."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not have any brothers.",
+       "lv": "Mul ei ole ühtegi venda."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not have any brothers.",
+       "lv": "Sul ei ole ühtegi venda."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not have any brothers.",
+       "lv": "Temal (mehel) ei ole ühtegi venda."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not have any brothers.",
+       "lv": "Temal (naisel) ei ole ühtegi venda."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not have any brothers.",
+       "lv": "Lapsel ei ole ühtegi venda."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not have any brothers.",
+       "lv": "Meil ei ole ühtegi venda."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not have any brothers.",
+       "lv": "Teil ei ole ühtegi venda."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not have any brothers.",
+       "lv": "Neil ei ole ühtegi venda."
+      },
+      {
+       "id": "d.17",
+       "en": "I have a room.",
+       "lv": "Mul on tuba."
+      },
+      {
+       "id": "d.18",
+       "en": "The room is not big, but it is bright and warm.",
+       "lv": "Tuba ei ole suur, aga see on hele ja soe."
+      },
+      {
+       "id": "d.19",
+       "en": "The room has a window.",
+       "lv": "Toas on aken."
+      },
+      {
+       "id": "d.20",
+       "en": "The window is wide.",
+       "lv": "Aken on lai."
+      },
+      {
+       "id": "d.21",
+       "en": "You have a desk.",
+       "lv": "Sul on kirjutuslaud."
+      },
+      {
+       "id": "d.22",
+       "en": "There are three books there.",
+       "lv": "Seal on kolm raamatut."
+      },
+      {
+       "id": "d.23",
+       "en": "Anna has a pen, a pencil and a rubber.",
+       "lv": "Annal on pastapliiats, pliiats ja kustutuskumm."
+      },
+      {
+       "id": "d.24",
+       "en": "Anna is writing and asks, “Frank, are you writing too?”",
+       "lv": "Anna kirjutab ja küsib: „Frank, kas sina kirjutad ka?”"
+      },
+      {
+       "id": "d.25",
+       "en": "Frank answers, “I cannot write. I do not have an exercise book, a pencil or a rubber.”",
+       "lv": "Frank vastab: „Ma ei saa kirjutada. Mul ei ole vihikut, pliiatsit ega kustutuskummi.”"
+      },
+      {
+       "id": "d.26",
+       "en": "Anna says, “Take this exercise book and this pencil. We will work together.”",
+       "lv": "Anna ütleb: „Võta see vihik ja see pliiats. Me töötame koos.”"
+      },
+      {
+       "id": "d.27",
+       "en": "Anna and Frank often work together.",
+       "lv": "Anna ja Frank töötavad sageli koos."
+      },
+      {
+       "id": "d.28",
+       "en": "They are friends.",
+       "lv": "Nad on sõbrad."
+      },
+      {
+       "id": "d.29",
+       "en": "What do you have? I have a wardrobe, a table and two chairs.",
+       "lv": "Mis sul on? Mul on kapp, laud ja kaks tooli."
+      },
+      {
+       "id": "d.30",
+       "en": "What do you have? We have a table lamp, a bookshelf and a map.",
+       "lv": "Mis teil on? Meil on laualamp, raamaturiiul ja maakaart."
+      },
+      {
+       "id": "d.31",
+       "en": "Who is happy?",
+       "lv": "Kes on õnnelik?"
+      },
+      {
+       "id": "d.32",
+       "en": "I am happy because I have a father and a mother.",
+       "lv": "Ma olen õnnelik, sest mul on isa ja ema."
+      },
+      {
+       "id": "d.33",
+       "en": "We are happy because we have brothers and sisters.",
+       "lv": "Me oleme õnnelikud, sest meil on vennad ja õed."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Sõnad",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "I have",
+       "lv": "mul on",
+       "ipa": "ai häv"
+      },
+      {
+       "id": "v.2",
+       "en": "you have",
+       "lv": "sul on",
+       "ipa": "juu häv"
+      },
+      {
+       "id": "v.3",
+       "en": "he has",
+       "lv": "tal on",
+       "ipa": "hii häz"
+      },
+      {
+       "id": "v.4",
+       "en": "we have",
+       "lv": "meil on",
+       "ipa": "wii häv"
+      },
+      {
+       "id": "v.5",
+       "en": "you have",
+       "lv": "teil on",
+       "ipa": "juu häv"
+      },
+      {
+       "id": "v.6",
+       "en": "they have",
+       "lv": "neil on",
+       "ipa": "dhei häv"
+      },
+      {
+       "id": "v.7",
+       "en": "the brother",
+       "lv": "vend",
+       "ipa": "dhe BRAdha"
+      },
+      {
+       "id": "v.8",
+       "en": "the brothers",
+       "lv": "vennad",
+       "ipa": "dhe BRAdhaz"
+      },
+      {
+       "id": "v.9",
+       "en": "the room",
+       "lv": "tuba",
+       "ipa": "dhe ruum"
+      },
+      {
+       "id": "v.10",
+       "en": "is not",
+       "lv": "ei ole",
+       "ipa": "iz not"
+      },
+      {
+       "id": "v.11",
+       "en": "big",
+       "lv": "suur",
+       "ipa": "big"
+      },
+      {
+       "id": "v.12",
+       "en": "bright",
+       "lv": "hele, valge",
+       "ipa": "brait"
+      },
+      {
+       "id": "v.13",
+       "en": "warm",
+       "lv": "soe",
+       "ipa": "woom"
+      },
+      {
+       "id": "v.14",
+       "en": "wide",
+       "lv": "lai",
+       "ipa": "waid"
+      },
+      {
+       "id": "v.15",
+       "en": "the desk",
+       "lv": "kirjutuslaud",
+       "ipa": "dhe desk"
+      },
+      {
+       "id": "v.16",
+       "en": "there",
+       "lv": "seal",
+       "ipa": "dhea"
+      },
+      {
+       "id": "v.17",
+       "en": "not any",
+       "lv": "ükski, (mitte) ühtegi",
+       "ipa": "not ENi"
+      },
+      {
+       "id": "v.18",
+       "en": "together",
+       "lv": "koos",
+       "ipa": "teGEdha"
+      },
+      {
+       "id": "v.19",
+       "en": "often",
+       "lv": "tihti, sageli",
+       "ipa": "OFen"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "sõber",
+       "ipa": "dhe frend"
+      },
+      {
+       "id": "v.21",
+       "en": "the friends",
+       "lv": "sõbrad",
+       "ipa": "dhe frendz"
+      },
+      {
+       "id": "v.22",
+       "en": "the wardrobe",
+       "lv": "kapp",
+       "ipa": "dhe WOOdroub"
+      },
+      {
+       "id": "v.23",
+       "en": "the chair",
+       "lv": "tool",
+       "ipa": "dhe tšea"
+      },
+      {
+       "id": "v.24",
+       "en": "the chairs",
+       "lv": "toolid",
+       "ipa": "dhe tšeaz"
+      },
+      {
+       "id": "v.25",
+       "en": "the table lamp",
+       "lv": "laualamp",
+       "ipa": "dhe TEIBl lämp"
+      },
+      {
+       "id": "v.26",
+       "en": "the bookshelf",
+       "lv": "raamaturiiul",
+       "ipa": "dhe BUKšelf"
+      },
+      {
+       "id": "v.27",
+       "en": "the map",
+       "lv": "maakaart",
+       "ipa": "dhe mäp"
+      },
+      {
+       "id": "v.28",
+       "en": "the rubber",
+       "lv": "kustutuskumm",
+       "ipa": "dhe RABa"
+      },
+      {
+       "id": "v.29",
+       "en": "happy",
+       "lv": "õnnelik",
+       "ipa": "HÄpi"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "sest",
+       "ipa": "biKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "the sister",
+       "lv": "õde",
+       "ipa": "dhe SISta"
+      },
+      {
+       "id": "v.32",
+       "en": "the sisters",
+       "lv": "õed",
+       "ipa": "dhe SIStaz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Hääldus",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "H-tähte sõna alguses hääldatakse kerge, aga kuuldava väljahingamisena, seda ei tohi ära jätta: *have* (häv), *happy* (HÄpi)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Tähti th sõna keskel täishäälikute vahel hääldatakse sageli heliliselt, nagu dh: *brother* (BRAdha), *together* (teGEdha)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Sõnas *friend* hääldatakse tähti ie nagu lühikest e-d: (frend). Sõnas *often* jätavad paljud t-tähe hääldamata: (OFen). Õige on ka t-ga."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatika",
+   "groups": [
+    {
+     "title": "*have* — omamine",
+     "id": "g-have",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Sõnaga *have* väljendatakse inglise keeles omamist. Eesti keeles öeldakse: mul on, sul on, tal on jne. Sõnade *he*, *she* ja *it* järel on vorm *has*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have",
+       "lv": "mul on"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have",
+       "lv": "sul on"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has",
+       "lv": "tal on"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have",
+       "lv": "meil on"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have",
+       "lv": "teil on"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have",
+       "lv": "neil on"
+      }
+     ]
+    },
+    {
+     "title": "Eesti alalütlev ja inglise alus",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Eesti keeles on omanik alalütlevas käändes (mul, isal). Inglise keeles on ta lause alus ja seisab esimesena: *I*, *the father*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I have a table.",
+       "lv": "Mul on laud."
+      },
+      {
+       "id": "g2.3",
+       "en": "The father has a book.",
+       "lv": "Isal on raamat."
+      },
+      {
+       "id": "g2.4",
+       "en": "They have a pencil.",
+       "lv": "Neil on pliiats."
+      }
+     ]
+    },
+    {
+     "title": "Küsimus ja eitus",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Nagu teistegi tegusõnade puhul, võetakse appi *do* või *does*. Sõna *does* järel öeldakse *have*, mitte *has*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Do you have a desk?",
+       "lv": "Kas sul on kirjutuslaud?"
+      },
+      {
+       "id": "g3.3",
+       "en": "Does he have a desk?",
+       "lv": "Kas tal on kirjutuslaud?"
+      },
+      {
+       "id": "g3.4",
+       "en": "He does not have a desk.",
+       "lv": "Tal ei ole kirjutuslauda."
+      }
+     ]
+    },
+    {
+     "title": "*have got* — kõnekeeles",
+     "id": "g-got",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Suurbritannias öeldakse vestluses väga sageli *have got*. Tähendus on sama: *I have got* = *I have*. Lühidalt: *I've got*, *he's got*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I have got a brother.",
+       "lv": "Mul on vend."
+      },
+      {
+       "id": "g4.3",
+       "en": "Have you got a brother?",
+       "lv": "Kas sul on vend?"
+      },
+      {
+       "id": "g4.4",
+       "en": "He has not got a brother.",
+       "lv": "Tal ei ole venda."
+      }
+     ]
+    },
+    {
+     "title": "*have* — käskiv kõneviis",
+     "id": "g-pav",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Have patience!",
+       "lv": "Kannatust! (sulle või teile)"
+      },
+      {
+       "id": "g5.2",
+       "en": "Mrs Miller, please have patience!",
+       "lv": "Proua Miller, palun kannatust!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Have a nice day!",
+       "lv": "Ilusat päeva!"
+      }
+     ]
+    },
+    {
+     "title": "Eitus sõnadega *not any* ja *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Eesti keeles võib eitust korrata: „ei ole mitte ühtegi”. Inglise keeles eitatakse ainult üks kord: kas *not ... any* või *no*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I do not have any brothers.",
+       "lv": "Mul ei ole ühtegi venda."
+      },
+      {
+       "id": "g6.3",
+       "en": "I have no brothers.",
+       "lv": "Mul ei ole ühtegi venda."
+      },
+      {
+       "id": "g6.4",
+       "lv": "Sõnade *any* ja *no* järel on loendatavad sõnad tavaliselt mitmuses. Kui eitatakse mitut asja, ühendatakse need sõnaga *or*: *I do not have a pen or a pencil.* — Mul ei ole pastapliiatsit ega pliiatsit."
+      }
+     ]
+    },
+    {
+     "title": "Sõnajärg sõnaga *because*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*because* tähendab „sest”. Selle järel sõnajärg ei muutu. Koma sõna *because* ette tavaliselt ei panda."
+      },
+      {
+       "id": "g7.2",
+       "en": "I am happy because I have brothers.",
+       "lv": "Ma olen õnnelik, sest mul on vennad."
+      },
+      {
+       "id": "g7.3",
+       "en": "We are happy because we have sisters.",
+       "lv": "Me oleme õnnelikud, sest meil on õed."
+      }
+     ]
+    },
+    {
+     "title": "Kellele see kuulub? Lõpp *'s*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Omanik nimetatakse esimesena, nagu eesti keeleski, ja talle lisatakse *'s*. Kui sõna on mitmuses ja lõpeb -s-iga, lisatakse ainult ülakoma."
+      },
+      {
+       "id": "g8.2",
+       "en": "Anna's book",
+       "lv": "Anna raamat"
+      },
+      {
+       "id": "g8.3",
+       "en": "the teacher's desk",
+       "lv": "õpetaja kirjutuslaud"
+      },
+      {
+       "id": "g8.4",
+       "en": "the pupils' books",
+       "lv": "õpilaste raamatud"
+      }
+     ]
+    },
+    {
+     "title": "Liitnimisõnad",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Kaks nimisõna pannakse kõrvuti. Peamine on viimane sõna, esimene ütleb, milline see on. Osa liitsõnu kirjutatakse kokku, osa — lahku. Rõhk on tavaliselt esimesel sõnal."
+      },
+      {
+       "id": "g9.2",
+       "en": "the table + the lamp = the table lamp",
+       "lv": "laualamp"
+      },
+      {
+       "id": "g9.3",
+       "en": "the book + the shelf = the bookshelf",
+       "lv": "raamaturiiul"
+      },
+      {
+       "id": "g9.4",
+       "en": "the exercise + the book = the exercise book",
+       "lv": "vihik"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tõlgi",
+   "intro": "Ütle inglise keeles. Seejärel on kaardil näha vastus.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Mis sul on?",
+       "en": "What do you have?",
+       "also": [
+        "What have you got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Mul on raamatud.",
+       "en": "I have books.",
+       "also": [
+        "I have some books.",
+        "I've got books."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Millised on raamatud?",
+       "en": "What are the books like?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Raamatud on paksud.",
+       "en": "The books are thick."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Proua Miller, kas Teil on vihikuid?",
+       "en": "Mrs Miller, do you have any exercise books?",
+       "also": [
+        "Mrs Miller, do you have exercise books?",
+        "Mrs Miller, have you got any exercise books?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Mul ei ole ühtegi vihikut.",
+       "en": "I do not have any exercise books.",
+       "also": [
+        "I don't have any exercise books.",
+        "I have no exercise books.",
+        "I haven't got any exercise books."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Frankil ei ole ühtegi pliiatsit ega kustutuskummi.",
+       "en": "Frank does not have a pencil or a rubber.",
+       "also": [
+        "Frank doesn't have a pencil or a rubber.",
+        "Frank does not have any pencils or rubbers.",
+        "Frank has no pencil and no rubber.",
+        "Frank hasn't got a pencil or a rubber."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Milline on tuba?",
+       "en": "What is the room like?",
+       "also": [
+        "What's the room like?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Tuba on suur, hele ja soe.",
+       "en": "The room is big, bright and warm.",
+       "also": [
+        "The room is large, bright and warm."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kas sul on kirjutuslaud?",
+       "en": "Do you have a desk?",
+       "also": [
+        "Have you got a desk?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Jah, mul on kirjutuslaud ja laualamp.",
+       "en": "Yes, I have a desk and a table lamp.",
+       "also": [
+        "Yes, I've got a desk and a table lamp."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Mis on õpetajal?",
+       "en": "What does the teacher have?",
+       "also": [
+        "What has the teacher got?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Õpetajal on palju raamatuid ja raamaturiiul.",
+       "en": "The teacher has many books and a bookshelf.",
+       "also": [
+        "The teacher has a lot of books and a bookshelf."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kes on õnnelik?",
+       "en": "Who is happy?",
+       "also": [
+        "Who's happy?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Laps on õnnelik, sest tal on isa ja ema.",
+       "en": "The child is happy because he has a father and a mother.",
+       "also": [
+        "The child is happy because she has a father and a mother.",
+        "The child is happy because the child has a father and a mother."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Mida Anna teeb?",
+       "en": "What is Anna doing?",
+       "also": [
+        "What's Anna doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ta kirjutab.",
+       "en": "She is writing.",
+       "also": [
+        "She's writing."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kas Frank kirjutab ka?",
+       "en": "Is Frank writing too?",
+       "also": [
+        "Is Frank also writing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ei, Frank ei kirjuta, ta joonistab.",
+       "en": "No, Frank is not writing; he is drawing.",
+       "also": [
+        "No, Frank isn't writing; he's drawing."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kas nad seisavad?",
+       "en": "Are they standing?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Ei, nad istuvad maha ja õpivad.",
+       "en": "No, they are sitting down and studying.",
+       "also": [
+        "No, they're sitting down and studying.",
+        "No, they sit down and study."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

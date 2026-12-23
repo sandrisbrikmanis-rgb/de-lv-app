@@ -1,0 +1,663 @@
+{
+ "id": "pagePronunciation",
+ "title": "Hääldus: täishäälikud ja rõhk",
+ "subtitle": "Lühikesed ja pikad täishäälikud; diftongid; rõhutu täishäälik; rõhk",
+ "intro": "Inglise keeles võib üht ja sama tähte hääldada erinevalt. Seepärast õpi iga sõna koos häälduse ja rõhulise silbiga.",
+ "sections": [
+  {
+   "key": "isie",
+   "title": "Lühikesed täishäälikud",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Hääldus sulgudes on ligikaudne, eesti tähtedega. Rõhuline silp on kirjutatud suurtähtedega. Märk ä on lai ä nagu sõnas „käsi”. Märk z on heliline s, š kõlab nagu sõnas „šokolaad”, w on väga lühike u, th ja dh hääldatakse keeleotsaga ülemiste hammaste vastas."
+      },
+      {
+       "id": "v.1",
+       "en": "man",
+       "lv": "mees",
+       "ipa": "män"
+      },
+      {
+       "id": "v.2",
+       "en": "bed",
+       "lv": "voodi",
+       "ipa": "bed"
+      },
+      {
+       "id": "v.3",
+       "en": "sit",
+       "lv": "istuma",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.4",
+       "en": "not",
+       "lv": "mitte, ei",
+       "ipa": "not"
+      },
+      {
+       "id": "v.5",
+       "en": "clock",
+       "lv": "kell",
+       "ipa": "klok"
+      },
+      {
+       "id": "v.6",
+       "en": "but",
+       "lv": "aga",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.7",
+       "en": "book",
+       "lv": "raamat",
+       "ipa": "buk"
+      },
+      {
+       "id": "v.8",
+       "lv": "Suurbritannias on sõnades *not* ja *clock* lühike avatud o."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "garie",
+   "title": "Pikad täishäälikud",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "Pikki täishäälikuid kirjutame kahe tähega: aa, öö, ii, oo, uu."
+      },
+      {
+       "id": "g.1",
+       "en": "see",
+       "lv": "nägema",
+       "ipa": "sii"
+      },
+      {
+       "id": "g.2",
+       "en": "blue",
+       "lv": "sinine",
+       "ipa": "bluu"
+      },
+      {
+       "id": "g.3",
+       "en": "car",
+       "lv": "auto",
+       "ipa": "kaa"
+      },
+      {
+       "id": "g.4",
+       "en": "door",
+       "lv": "uks",
+       "ipa": "doo"
+      },
+      {
+       "id": "g.5",
+       "en": "girl",
+       "lv": "tüdruk",
+       "ipa": "gööl"
+      },
+      {
+       "id": "g.6",
+       "en": "word",
+       "lv": "sõna",
+       "ipa": "wööd"
+      },
+      {
+       "id": "g.7",
+       "lv": "Suurbritannias r-i nendes sõnades ei hääldata, see ainult pikendab täishäälikut. Häälik öö sõnades *girl* ja *word* ei ole päris eesti öö: keel on suu keskel, huuled ei ole ümarad."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pari",
+   "title": "Häälik muudab tähendust",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Need sõnad erinevad ainult täishääliku poolest, seepärast häälda neid hoolikalt."
+      },
+      {
+       "id": "p.1",
+       "en": "ship — sheep",
+       "lv": "laev — lammas",
+       "ipa": "šip — šiip"
+      },
+      {
+       "id": "p.2",
+       "en": "live — leave",
+       "lv": "elama — lahkuma",
+       "ipa": "liv — liiv"
+      },
+      {
+       "id": "p.3",
+       "en": "full — fool",
+       "lv": "täis — loll",
+       "ipa": "ful — fuul"
+      },
+      {
+       "id": "p.4",
+       "en": "man — men",
+       "lv": "mees — mehed",
+       "ipa": "män — men"
+      },
+      {
+       "id": "p.5",
+       "en": "cat — cut",
+       "lv": "kass — lõikama",
+       "ipa": "kät — kat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Diftongid",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.1",
+       "en": "say",
+       "lv": "ütlema",
+       "ipa": "sei"
+      },
+      {
+       "id": "w.2",
+       "en": "name",
+       "lv": "sõna",
+       "ipa": "neim"
+      },
+      {
+       "id": "w.3",
+       "en": "my",
+       "lv": "minu",
+       "ipa": "mai"
+      },
+      {
+       "id": "w.4",
+       "en": "go",
+       "lv": "minema",
+       "ipa": "gou"
+      },
+      {
+       "id": "w.5",
+       "en": "now",
+       "lv": "nüüd",
+       "ipa": "nau"
+      },
+      {
+       "id": "w.6",
+       "en": "boy",
+       "lv": "poiss",
+       "ipa": "boi"
+      },
+      {
+       "id": "w.7",
+       "en": "here",
+       "lv": "siin",
+       "ipa": "hia"
+      },
+      {
+       "id": "w.8",
+       "en": "chair",
+       "lv": "tool",
+       "ipa": "tšea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "neuzsverts",
+   "title": "Rõhutu täishäälik",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Rõhutus silbis on täishäälik sageli väga lühike ja ebaselge, olenemata sellest, mis täht seal on. Sulgudes kirjutame selle e või a."
+      },
+      {
+       "id": "x.1",
+       "en": "about",
+       "lv": "kohta, -st; umbes",
+       "ipa": "eBAUT"
+      },
+      {
+       "id": "x.2",
+       "en": "teacher",
+       "lv": "õpetaja (mees või naine)",
+       "ipa": "TIItša"
+      },
+      {
+       "id": "x.3",
+       "en": "banana",
+       "lv": "banaan",
+       "ipa": "beNAAna"
+      },
+      {
+       "id": "x.4",
+       "en": "lemon",
+       "lv": "sidrun",
+       "ipa": "LEmen"
+      },
+      {
+       "id": "x.5",
+       "en": "a cup of tea",
+       "lv": "tass teed",
+       "ipa": "e kap ev tii"
+      },
+      {
+       "id": "x.6",
+       "lv": "Ka väikesi sõnu *a*, *the*, *of*, *to*, *and* hääldatakse lauses tavaliselt lühidalt ja nõrgalt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "e",
+   "title": "Tumm e sõna lõpus",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.0",
+       "lv": "E-tähte sõna lõpus tavaliselt ei hääldata. Täishäälik selle ees kõlab sageli nii nagu tähe nimi inglise tähestikus."
+      },
+      {
+       "id": "e.1",
+       "en": "hat — hate",
+       "lv": "kübar — vihkama",
+       "ipa": "hät — heit"
+      },
+      {
+       "id": "e.2",
+       "en": "win — wine",
+       "lv": "võitma — vein",
+       "ipa": "win — wain"
+      },
+      {
+       "id": "e.3",
+       "en": "not — note",
+       "lv": "mitte, ei — märge",
+       "ipa": "not — nout"
+      },
+      {
+       "id": "e.4",
+       "en": "cut — cute",
+       "lv": "lõikama — armas, nunnu",
+       "ipa": "kat — kjuut"
+      },
+      {
+       "id": "e.5",
+       "lv": "On erandeid: *come* (kam), *have* (häv), *give* (giv), *love* (lav)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "burti",
+   "title": "Sagedasemad täheühendid",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.1",
+       "en": "tree, read",
+       "lv": "puu, lugema — ee, ea",
+       "ipa": "trii, riid"
+      },
+      {
+       "id": "b.2",
+       "en": "school, book",
+       "lv": "kool, raamat — oo on pikk või lühike",
+       "ipa": "skuul, buk"
+      },
+      {
+       "id": "b.3",
+       "en": "rain, day",
+       "lv": "vihm, päev — ai, ay",
+       "ipa": "rein, dei"
+      },
+      {
+       "id": "b.4",
+       "en": "night, light",
+       "lv": "öö, valgus — igh",
+       "ipa": "nait, lait"
+      },
+      {
+       "id": "b.5",
+       "en": "house, brown",
+       "lv": "maja, pruun — ou, ow",
+       "ipa": "haus, braun"
+      },
+      {
+       "id": "b.6",
+       "en": "snow, boat",
+       "lv": "lumi, paat — ow, oa",
+       "ipa": "snou, bout"
+      },
+      {
+       "id": "b.7",
+       "en": "draw, autumn",
+       "lv": "joonistama, sügis — aw, au",
+       "ipa": "droo, OOtem"
+      },
+      {
+       "id": "b.8",
+       "en": "bird, nurse",
+       "lv": "lind, meditsiiniõde — ir, ur",
+       "ipa": "bööd, nöös"
+      },
+      {
+       "id": "b.9",
+       "lv": "Ka siin on erandeid: *bread* (bred) — leib, *friend* (frend) — sõber."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "A-täht sõnades *ask*, *bath*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "Mitmes sagedases sõnas öeldakse Suurbritannias pikk a (aa), aga USA-s — lai ä."
+      },
+      {
+       "id": "a.1",
+       "en": "ask",
+       "lv": "küsima",
+       "ipa": "aask"
+      },
+      {
+       "id": "a.2",
+       "en": "bath",
+       "lv": "vann",
+       "ipa": "baath"
+      },
+      {
+       "id": "a.3",
+       "en": "class",
+       "lv": "klass",
+       "ipa": "klaas"
+      },
+      {
+       "id": "a.4",
+       "en": "dance",
+       "lv": "tantsima",
+       "ipa": "daans"
+      },
+      {
+       "id": "a.5",
+       "en": "half",
+       "lv": "pool",
+       "ipa": "haaf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Kus on rõhk?",
+   "groups": [
+    {
+     "title": "1. Kahesilbilised nimisõnad ja omadussõnad",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Rõhk on tavaliselt esimesel silbil, nagu eesti keeleski."
+      },
+      {
+       "id": "u1.1",
+       "en": "table",
+       "lv": "laud",
+       "ipa": "TEIbl"
+      },
+      {
+       "id": "u1.2",
+       "en": "garden",
+       "lv": "aed",
+       "ipa": "GAAden"
+      },
+      {
+       "id": "u1.3",
+       "en": "happy",
+       "lv": "õnnelik",
+       "ipa": "HÄpi"
+      }
+     ]
+    },
+    {
+     "title": "2. Kahesilbilised tegusõnad",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Rõhk on sageli teisel silbil, aga mitte alati: sõnades *answer* ja *listen* on see esimesel."
+      },
+      {
+       "id": "u2.1",
+       "en": "begin",
+       "lv": "algama, alustama",
+       "ipa": "biGIN"
+      },
+      {
+       "id": "u2.2",
+       "en": "forget",
+       "lv": "unustama",
+       "ipa": "feGET"
+      },
+      {
+       "id": "u2.3",
+       "en": "repeat",
+       "lv": "kordama",
+       "ipa": "riPIIT"
+      }
+     ]
+    },
+    {
+     "title": "3. Sõnad lõpuga -tion ja -ic",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Rõhk on peaaegu alati vahetult enne seda lõppu."
+      },
+      {
+       "id": "u3.1",
+       "en": "station",
+       "lv": "jaam",
+       "ipa": "STEIšn"
+      },
+      {
+       "id": "u3.2",
+       "en": "information",
+       "lv": "informatsioon, teave",
+       "ipa": "infeMEIšn"
+      },
+      {
+       "id": "u3.3",
+       "en": "music",
+       "lv": "muusika",
+       "ipa": "MJUUzik"
+      }
+     ]
+    },
+    {
+     "title": "4. Liitsõnad",
+     "items": [
+      {
+       "id": "u4.0",
+       "lv": "Kahest sõnast koosnevates nimisõnades on rõhk tavaliselt esimesel osal."
+      },
+      {
+       "id": "u4.1",
+       "en": "bedroom",
+       "lv": "magamistuba",
+       "ipa": "BEDruum"
+      },
+      {
+       "id": "u4.2",
+       "en": "homework",
+       "lv": "kodutöö",
+       "ipa": "HOUMwöök"
+      }
+     ]
+    },
+    {
+     "title": "5. Rõhk muudab tähendust",
+     "items": [
+      {
+       "id": "u5.1",
+       "en": "a present — to present",
+       "lv": "kingitus — tutvustama, esitama",
+       "ipa": "e PREznt — tu priZENT"
+      },
+      {
+       "id": "u5.2",
+       "en": "a record — to record",
+       "lv": "rekord; salvestis — salvestama",
+       "ipa": "e REkood — tu riKOOD"
+      },
+      {
+       "id": "u5.3",
+       "en": "thirteen — thirty",
+       "lv": "kolmteist — kolmkümmend",
+       "ipa": "thööTIIN — THÖÖti"
+      },
+      {
+       "id": "u5.4",
+       "lv": "Inglise keeles rõhumärke ei kirjutata ja reeglitel on erandeid. Õpi rõhk koos sõnaga."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gbusa",
+   "title": "Suurbritannias ja USA-s",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.0",
+       "lv": "Tähtsamad erinevused briti ja ameerika häälduse vahel. Mõlemad on õiged, aga vali üks."
+      },
+      {
+       "id": "z.1",
+       "en": "door",
+       "lv": "uks: Suurbritannias (doo), USA-s (door)"
+      },
+      {
+       "id": "z.2",
+       "en": "not",
+       "lv": "mitte, ei: Suurbritannias (not), USA-s (naat)"
+      },
+      {
+       "id": "z.3",
+       "en": "ask",
+       "lv": "küsima: Suurbritannias (aask), USA-s (äsk)"
+      },
+      {
+       "id": "z.4",
+       "en": "new",
+       "lv": "uus: Suurbritannias (njuu), USA-s (nuu)"
+      },
+      {
+       "id": "z.5",
+       "en": "water",
+       "lv": "vesi: Suurbritannias (WOOta), USA-s (WOOder)"
+      },
+      {
+       "id": "z.6",
+       "en": "tomato",
+       "lv": "tomat: Suurbritannias (teMAAtou), USA-s (teMEIdou)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "1. ja 2. õppetunni hääldusmärkused",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "*come* (kam): o-täht kõlab siin nagu lühike a, lõpu-e-d ei hääldata."
+      },
+      {
+       "id": "l.2",
+       "lv": "*go* (gou), aga *do* (duu): üks täht, kaks häälikut."
+      },
+      {
+       "id": "l.3",
+       "lv": "*goes* (gouz), aga *does* (daz)."
+      },
+      {
+       "id": "l.4",
+       "lv": "*work* (wöök): or w järel kõlab sageli nagu pikk öö."
+      },
+      {
+       "id": "l.5",
+       "lv": "*ask* (aask) ja *answer* (AANsa): pikk a (aa). W-tähte sõnas *answer* ei hääldata."
+      },
+      {
+       "id": "l.6",
+       "lv": "*draw* (droo): aw kõlab nagu pikk o (oo)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Kokkuvõte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "Täishääliku pikkus ja kõla muudavad tähendust: *ship* — *sheep*, *man* — *men*."
+      },
+      {
+       "id": "s.2",
+       "lv": "Rõhutut täishäälikut hääldatakse lühidalt ja ebaselgelt: *about*, *teacher*."
+      },
+      {
+       "id": "s.3",
+       "lv": "Tumm e sõna lõpus muudab eelmist täishäälikut: *hat* — *hate*."
+      },
+      {
+       "id": "s.4",
+       "lv": "Nimisõnades on rõhk enamasti alguses, tegusõnades sageli teisel silbil."
+      },
+      {
+       "id": "s.5",
+       "lv": "Suurbritannias täishääliku järel r-i ei hääldata, kui ei järgne teist täishäälikut: *car* (kaa), *door* (doo)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

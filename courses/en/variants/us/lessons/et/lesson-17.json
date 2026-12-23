@@ -1,0 +1,80 @@
+{
+ "d.1": {
+  "en": "The boy has a shovel."
+ },
+ "d.4": {
+  "en": "He is digging the hole with the shovel."
+ },
+ "d.10": {
+  "en": "The janitor has a broom."
+ },
+ "d.13": {
+  "en": "The janitor has a cloth."
+ },
+ "d.15": {
+  "en": "Who is helping the janitor?"
+ },
+ "d.16": {
+  "en": "The sister is helping the janitor."
+ },
+ "d.17": {
+  "en": "The janitor is thanking the sister."
+ },
+ "v.1": {
+  "en": "the shovel",
+  "ipa": "dhe ŠAvel"
+ },
+ "v.4": {
+  "ipa": "wat … widh"
+ },
+ "v.10": {
+  "en": "the janitor",
+  "ipa": "dhe DŽÄnider"
+ },
+ "v.11": {
+  "en": "the janitor",
+  "ipa": "dhe DŽÄnider"
+ },
+ "v.14": {
+  "ipa": "dhe floor"
+ },
+ "v.15": {
+  "ipa": "dhe klooth"
+ },
+ "v.26": {
+  "ipa": "dhe BRAdher"
+ },
+ "v.27": {
+  "ipa": "dhe SISter"
+ },
+ "g1.1": {
+  "lv": "Eessõna *with* vastab eesti lõpule -ga. Nimisõna selle järel ei muutu: *with the shovel* — labidaga, *with the hands* — kätega."
+ },
+ "g3.1": {
+  "lv": "Sõna *speak* järel öeldakse eesti -ga asemel tavaliselt *to*. USA-s öeldakse sageli ka *speak with*."
+ },
+ "g4.1": {
+  "en": "with the shovel"
+ },
+ "i.1": {
+  "lv": "Tähed th võivad kõlada kahte moodi. Heliliselt: *with* (widh), *brother* (BRAdher). Helitult: *throw* (throu), *thank* (thänk)."
+ },
+ "i.2": {
+  "lv": "Sõna alguses hääldatakse wh tavaliselt nagu w: *what* (wat), aga sõna *who* hääldatakse (huu)."
+ },
+ "u.2": {
+  "en": "What does the farmer see? (the broom, the shovel, the garden) → The farmer sees the broom, the shovel, the garden. → The farmer sees the brooms, the shovels, the gardens."
+ },
+ "u.4": {
+  "en": "What is the farmer working with? (the shovel, this ax, that saw) → The farmer is working with the shovel, with this ax, with that saw. → The farmer is working with the shovels, with these axes, with those saws."
+ },
+ "t.16": {
+  "en": "What are you holding the shovel with?"
+ },
+ "t.17": {
+  "en": "I am holding the shovel with my hand.",
+  "also": [
+   "I'm holding the shovel with my hand."
+  ]
+ }
+}

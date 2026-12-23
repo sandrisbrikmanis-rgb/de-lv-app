@@ -1,0 +1,416 @@
+{
+ "id": "pageArticles",
+ "title": "Artiklid",
+ "subtitle": "the, a, an ja ilma artiklita",
+ "intro": "Inglise keele nimisõnadel ei ole grammatilist sugu, seepärast on ainult üks määrav artikkel *the*. Tuleb ära õppida, millal kasutatakse *the*, millal *a* või *an* ja millal artiklit ei ole.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Artiklite näited",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "en": "the table",
+       "lv": "laud"
+      },
+      {
+       "id": "a1.2",
+       "en": "the door",
+       "lv": "uks"
+      },
+      {
+       "id": "a1.3",
+       "en": "the knife",
+       "lv": "nuga"
+      },
+      {
+       "id": "a1.4",
+       "en": "the girl",
+       "lv": "tüdruk"
+      }
+     ]
+    },
+    {
+     "title": "Artiklite vormid",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "*the* on kõigi nimisõnade juures ühesugune, nii ainsuses kui ka mitmuses. *a* ja *an* kasutatakse ainult ainsuses."
+      },
+      {
+       "id": "a2.1",
+       "en": "the book — the books",
+       "lv": "(see) raamat — (need) raamatud"
+      },
+      {
+       "id": "a2.2",
+       "en": "the house — the houses",
+       "lv": "(see) maja — (need) majad"
+      },
+      {
+       "id": "a2.3",
+       "en": "a book — books",
+       "lv": "(mingi) raamat — raamatud"
+      },
+      {
+       "id": "a2.4",
+       "en": "a house — some houses",
+       "lv": "(mingi) maja — mõned majad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Sageli A või AN",
+   "intro": "*a* ja *an* tähendavad „mingi, üks”. Neid kasutatakse siis, kui asja või inimest mainitakse esimest korda või kui ei ole tähtis, kes või mis täpselt see on.",
+   "groups": [
+    {
+     "title": "Reeglid",
+     "items": [
+      {
+       "id": "b1.1",
+       "en": "a book, a dog",
+       "lv": "kaashääliku ees: *a*"
+      },
+      {
+       "id": "b1.2",
+       "en": "an apple, an egg",
+       "lv": "täishääliku ees: *an*"
+      },
+      {
+       "id": "b1.3",
+       "en": "an hour",
+       "lv": "*an*, sest h-tähte siin ei hääldata"
+      },
+      {
+       "id": "b1.4",
+       "en": "a university",
+       "lv": "*a*, sest sõna algab häälikuga j"
+      },
+      {
+       "id": "b1.5",
+       "en": "She is a teacher.",
+       "lv": "Ta on õpetaja. Elukutse ees on vaja *a* või *an*."
+      },
+      {
+       "id": "b1.6",
+       "en": "twice a week",
+       "lv": "kaks korda nädalas"
+      }
+     ]
+    },
+    {
+     "title": "Näited",
+     "items": [
+      {
+       "id": "b2.1",
+       "en": "a man",
+       "lv": "mees"
+      },
+      {
+       "id": "b2.2",
+       "en": "a woman",
+       "lv": "naine"
+      },
+      {
+       "id": "b2.3",
+       "en": "a child",
+       "lv": "laps"
+      },
+      {
+       "id": "b2.4",
+       "en": "an animal",
+       "lv": "loom"
+      },
+      {
+       "id": "b2.5",
+       "en": "an old house",
+       "lv": "vana maja"
+      },
+      {
+       "id": "b2.6",
+       "en": "a computer",
+       "lv": "arvuti"
+      },
+      {
+       "id": "b2.7",
+       "en": "an answer",
+       "lv": "vastus"
+      },
+      {
+       "id": "b2.8",
+       "en": "a journey",
+       "lv": "reis"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "the",
+   "title": "Sageli THE",
+   "intro": "*the* kasutatakse siis, kui mõlemad rääkijad teavad, millest on jutt.",
+   "groups": [
+    {
+     "title": "Reeglid",
+     "items": [
+      {
+       "id": "c1.1",
+       "en": "There is a book here. The book is thick.",
+       "lv": "Siin on raamat. Raamat on paks. Esimest korda *a*, seejärel *the*."
+      },
+      {
+       "id": "c1.2",
+       "en": "Close the door!",
+       "lv": "Pane uks kinni! On selge, milline uks."
+      },
+      {
+       "id": "c1.3",
+       "en": "the sun, the moon",
+       "lv": "päike, kuu — neid on ainult üks"
+      },
+      {
+       "id": "c1.4",
+       "en": "the first day",
+       "lv": "esimene päev — järgarvude ees"
+      },
+      {
+       "id": "c1.5",
+       "en": "the oldest house",
+       "lv": "kõige vanem maja — ülivõrde ees"
+      },
+      {
+       "id": "c1.6",
+       "en": "the Thames, the Alps",
+       "lv": "Thames, Alpid — jõed ja mäeahelikud"
+      },
+      {
+       "id": "c1.7",
+       "en": "the piano",
+       "lv": "klaver: *She plays the piano.* — Ta mängib klaverit."
+      },
+      {
+       "id": "c1.8",
+       "en": "the United Kingdom, the USA",
+       "lv": "Ühendkuningriik, USA"
+      }
+     ]
+    },
+    {
+     "title": "Näited",
+     "items": [
+      {
+       "id": "c2.1",
+       "en": "the father",
+       "lv": "isa"
+      },
+      {
+       "id": "c2.2",
+       "en": "the mother",
+       "lv": "ema"
+      },
+      {
+       "id": "c2.3",
+       "en": "the city",
+       "lv": "linn"
+      },
+      {
+       "id": "c2.4",
+       "en": "the song",
+       "lv": "laul"
+      },
+      {
+       "id": "c2.5",
+       "en": "the weather",
+       "lv": "ilm"
+      },
+      {
+       "id": "c2.6",
+       "en": "the window",
+       "lv": "aken"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bez",
+   "title": "Ilma artiklita",
+   "intro": "Mõnikord ei ole nimisõna ees mingit artiklit.",
+   "groups": [
+    {
+     "title": "Reeglid",
+     "items": [
+      {
+       "id": "d1.1",
+       "en": "I like books.",
+       "lv": "Mulle meeldivad raamatud. Mitmus, jutt on raamatutest üldiselt."
+      },
+      {
+       "id": "d1.2",
+       "en": "I like milk.",
+       "lv": "Mulle maitseb piim. Aineid ei saa loendada, seepärast ei ole *a*."
+      },
+      {
+       "id": "d1.3",
+       "en": "Anna, London, Latvia",
+       "lv": "inimeste, linnade ja enamiku riikide nimed"
+      },
+      {
+       "id": "d1.4",
+       "en": "on Monday, in August",
+       "lv": "esmaspäeval, augustis"
+      },
+      {
+       "id": "d1.5",
+       "en": "at home, by bus",
+       "lv": "kodus, bussiga"
+      },
+      {
+       "id": "d1.6",
+       "en": "go to school, go to bed",
+       "lv": "kooli minema, magama minema"
+      },
+      {
+       "id": "d1.7",
+       "en": "my book, Anna's book",
+       "lv": "minu raamat, Anna raamat. Sõnade *my*, *your* ja *'s*-lõpulise nime järel artiklit ei ole."
+      }
+     ]
+    },
+    {
+     "title": "Näited",
+     "items": [
+      {
+       "id": "d2.1",
+       "en": "parents",
+       "lv": "vanemad (isa ja ema)"
+      },
+      {
+       "id": "d2.2",
+       "en": "children",
+       "lv": "lapsed"
+      },
+      {
+       "id": "d2.3",
+       "en": "water",
+       "lv": "vesi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Kuidas artikleid hääldatakse?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "en": "the book",
+       "lv": "raamat",
+       "ipa": "dhe buk"
+      },
+      {
+       "id": "e1.2",
+       "en": "the apple",
+       "lv": "õun",
+       "ipa": "dhii äpl"
+      },
+      {
+       "id": "e1.3",
+       "lv": "Täishääliku ees hääldatakse *the* (dhii), kaashääliku ees — (dhe). Hääliku dh jaoks pannakse keeleots ülemiste hammaste vastu."
+      },
+      {
+       "id": "e1.4",
+       "en": "a book",
+       "lv": "raamat",
+       "ipa": "e buk"
+      },
+      {
+       "id": "e1.5",
+       "en": "an apple",
+       "lv": "õun",
+       "ipa": "en äpl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Tähtsad erandid / õpi koos",
+   "intro": "Need väljendid on kõige parem õppida koos artikliga või ilma selleta.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "en": "in the morning",
+       "lv": "hommikul"
+      },
+      {
+       "id": "f1.2",
+       "en": "in the evening",
+       "lv": "õhtul"
+      },
+      {
+       "id": "f1.3",
+       "en": "at night",
+       "lv": "öösel"
+      },
+      {
+       "id": "f1.4",
+       "en": "have breakfast",
+       "lv": "hommikust sööma"
+      },
+      {
+       "id": "f1.5",
+       "en": "have a cold",
+       "lv": "külmetunud olema"
+      },
+      {
+       "id": "f1.6",
+       "en": "go to the cinema",
+       "lv": "kinno minema"
+      },
+      {
+       "id": "f1.7",
+       "en": "go to work",
+       "lv": "tööle minema"
+      },
+      {
+       "id": "f1.8",
+       "en": "listen to the radio",
+       "lv": "raadiot kuulama"
+      },
+      {
+       "id": "f1.9",
+       "en": "watch television",
+       "lv": "televiisorit vaatama"
+      },
+      {
+       "id": "f1.10",
+       "en": "in hospital",
+       "lv": "haiglas (patsiendina)"
+      },
+      {
+       "id": "f1.11",
+       "en": "What a day!",
+       "lv": "Milline päev!"
+      },
+      {
+       "id": "f1.12",
+       "lv": "Nimisõnade sugu ei ole vaja õppida. Inimeste kohta öeldakse *he* või *she*, asjade kohta — *it*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

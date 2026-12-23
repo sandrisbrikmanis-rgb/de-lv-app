@@ -1,0 +1,861 @@
+{
+ "id": "lesson18",
+ "title": "Õppetund 18",
+ "subtitle": "kuhu? / kus?, to / into / onto, in / on / at",
+ "intro": "Kaheksateistkümnes õppetund: where? (kuhu? ja kus?), eessõnad to, into, onto ning in, on, at.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lugemine",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Where are you going?",
+       "lv": "Kuhu sa lähed?"
+      },
+      {
+       "id": "d.2",
+       "en": "I am going to the table.",
+       "lv": "Ma lähen laua juurde."
+      },
+      {
+       "id": "d.3",
+       "en": "Where are you standing?",
+       "lv": "Kus sa seisad?"
+      },
+      {
+       "id": "d.4",
+       "en": "I am standing at the table.",
+       "lv": "Ma seisan laua juures."
+      },
+      {
+       "id": "d.5",
+       "en": "What are you carrying?",
+       "lv": "Mida sa kannad?"
+      },
+      {
+       "id": "d.6",
+       "en": "I am carrying a basket of apples.",
+       "lv": "Ma kannan korvi õuntega."
+      },
+      {
+       "id": "d.7",
+       "en": "Where are you putting the basket?",
+       "lv": "Kuhu sa korvi paned?"
+      },
+      {
+       "id": "d.8",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Ma panen korvi pingile."
+      },
+      {
+       "id": "d.9",
+       "en": "Where is the basket?",
+       "lv": "Kus korv seisab?"
+      },
+      {
+       "id": "d.10",
+       "en": "The basket is on the bench.",
+       "lv": "Korv seisab pingil."
+      },
+      {
+       "id": "d.11",
+       "en": "There is a small basket on the floor.",
+       "lv": "Põrandal seisab korvike."
+      },
+      {
+       "id": "d.12",
+       "en": "Where are you putting the ten apples?",
+       "lv": "Kuhu sa kümme õuna paned?"
+      },
+      {
+       "id": "d.13",
+       "en": "I am putting the ten apples into the small basket.",
+       "lv": "Ma panen kümme õuna korvikesse."
+      },
+      {
+       "id": "d.14",
+       "en": "Where are the apples?",
+       "lv": "Kus õunad on?"
+      },
+      {
+       "id": "d.15",
+       "en": "The apples are in the small basket.",
+       "lv": "Õunad on korvikeses."
+      },
+      {
+       "id": "d.16",
+       "en": "There is a bucket of water on the floor.",
+       "lv": "Põrandal seisab ämber veega."
+      },
+      {
+       "id": "d.17",
+       "en": "Pour the water into the jug!",
+       "lv": "Vala vesi kannu!"
+      },
+      {
+       "id": "d.18",
+       "en": "Where are you pouring the water?",
+       "lv": "Kuhu sa vee valad?"
+      },
+      {
+       "id": "d.19",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Ma valan vee kannu."
+      },
+      {
+       "id": "d.20",
+       "en": "Where is the water now?",
+       "lv": "Kus vesi nüüd on?"
+      },
+      {
+       "id": "d.21",
+       "en": "The water is in the jug now.",
+       "lv": "Vesi on nüüd kannus."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Sõnad",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "where … (to)?",
+       "lv": "kuhu?",
+       "ipa": "wea … (tu)"
+      },
+      {
+       "id": "v.2",
+       "en": "where?",
+       "lv": "kus?",
+       "ipa": "wea"
+      },
+      {
+       "id": "v.3",
+       "en": "carry",
+       "lv": "kandma",
+       "ipa": "KÄri"
+      },
+      {
+       "id": "v.4",
+       "en": "I carry",
+       "lv": "ma kannan",
+       "ipa": "ai KÄri"
+      },
+      {
+       "id": "v.5",
+       "en": "you carry",
+       "lv": "sa kannad",
+       "ipa": "juu KÄri"
+      },
+      {
+       "id": "v.6",
+       "en": "he / she carries",
+       "lv": "ta kannab",
+       "ipa": "hii / šii KÄriz"
+      },
+      {
+       "id": "v.7",
+       "en": "the basket",
+       "lv": "korv",
+       "ipa": "dhe BAAskit"
+      },
+      {
+       "id": "v.8",
+       "en": "the baskets",
+       "lv": "korvid",
+       "ipa": "dhe BAAskits"
+      },
+      {
+       "id": "v.9",
+       "en": "the small basket",
+       "lv": "korvike",
+       "ipa": "dhe smool BAAskit"
+      },
+      {
+       "id": "v.10",
+       "en": "put",
+       "lv": "panema",
+       "ipa": "put"
+      },
+      {
+       "id": "v.11",
+       "en": "I put",
+       "lv": "ma panen",
+       "ipa": "ai put"
+      },
+      {
+       "id": "v.12",
+       "en": "put in, put into",
+       "lv": "sisse panema, sisse pistma",
+       "ipa": "put in, put INtu"
+      },
+      {
+       "id": "v.13",
+       "en": "the water",
+       "lv": "vesi",
+       "ipa": "dhe WOOta"
+      },
+      {
+       "id": "v.14",
+       "en": "pour",
+       "lv": "valama",
+       "ipa": "poo"
+      },
+      {
+       "id": "v.15",
+       "en": "the jug",
+       "lv": "kann",
+       "ipa": "dhe džag"
+      },
+      {
+       "id": "v.16",
+       "en": "the jugs",
+       "lv": "kannud",
+       "ipa": "dhe džagz"
+      },
+      {
+       "id": "v.17",
+       "en": "now",
+       "lv": "nüüd",
+       "ipa": "nau"
+      },
+      {
+       "id": "v.18",
+       "en": "at, by",
+       "lv": "juures, kõrval",
+       "ipa": "ät, bai"
+      },
+      {
+       "id": "v.19",
+       "en": "in",
+       "lv": "sees (kus?)",
+       "ipa": "in"
+      },
+      {
+       "id": "v.27",
+       "en": "into",
+       "lv": "sisse (kuhu?)",
+       "ipa": "INtu"
+      },
+      {
+       "id": "v.20",
+       "en": "on, onto",
+       "lv": "peal, peale (pinnal, pinnale)",
+       "ipa": "on, ONtu"
+      },
+      {
+       "id": "v.21",
+       "en": "to",
+       "lv": "juurde, -le, -sse (suunas)",
+       "ipa": "tu"
+      },
+      {
+       "id": "v.22",
+       "en": "the table",
+       "lv": "laud",
+       "ipa": "dhe TEIbl"
+      },
+      {
+       "id": "v.23",
+       "en": "the bench",
+       "lv": "pink",
+       "ipa": "dhe bentš"
+      },
+      {
+       "id": "v.24",
+       "en": "the floor",
+       "lv": "põrand",
+       "ipa": "dhe floo"
+      },
+      {
+       "id": "v.25",
+       "en": "the bucket",
+       "lv": "ämber",
+       "ipa": "dhe BAkit"
+      },
+      {
+       "id": "v.26",
+       "en": "the school bag",
+       "lv": "koolikott",
+       "ipa": "dhe skuul bäg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatika",
+   "groups": [
+    {
+     "title": "Kuhu? ja kus? — *where?*",
+     "id": "g-where",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*where?* tähendab inglise keeles nii „kuhu?” kui ka „kus?”. Erinevust näitavad tegusõna ja eessõna: suuna jaoks *to*, *into*, *onto*, koha jaoks *in*, *on*, *at*."
+      },
+      {
+       "id": "g1.2",
+       "lv": "„Kuhu?” küsitakse inglise keeles samamoodi nagu „kus?”: *Where are you going?* — Kuhu sa lähed? Vestluses on lõpus mõnikord kuulda sõna *to*, aga parem on seda mitte öelda."
+      }
+     ]
+    },
+    {
+     "title": "Kuhu? — *to*",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Kui tegevus näitab suunda (kuhugi minema, tulema, jooksma), kasutatakse sõna *to*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I am going to the table.",
+       "lv": "Ma lähen laua juurde."
+      },
+      {
+       "id": "g2.2",
+       "en": "The children are going to the forest.",
+       "lv": "Lapsed lähevad metsa."
+      },
+      {
+       "id": "g2.3",
+       "en": "The farmer is going to the kitchen.",
+       "lv": "Taluperenaine läheb kööki."
+      }
+     ]
+    },
+    {
+     "title": "Kus? — *in*, *on*, *at*",
+     "id": "g-in",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Kui tegevus näitab asukohta, kasutatakse *in* (sees), *on* (peal, pinnal) või *at* (juures)."
+      },
+      {
+       "id": "g3.1",
+       "en": "The basket is on the bench.",
+       "lv": "Korv seisab pingil."
+      },
+      {
+       "id": "g3.2",
+       "en": "The apples are in the small basket.",
+       "lv": "Õunad on korvikeses."
+      },
+      {
+       "id": "g3.3",
+       "en": "I am standing at the table.",
+       "lv": "Ma seisan laua juures."
+      }
+     ]
+    },
+    {
+     "title": "Panema, sisse panema, sisse valama",
+     "id": "g-put",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Kui miski satub millegi sisse, öeldakse *into*; kui peale — *onto*. Sõna *put* järel piisab sageli sõnadest *in* ja *on*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I am putting the basket on the bench.",
+       "lv": "Ma panen korvi pingile."
+      },
+      {
+       "id": "g4.3",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Ma valan vee kannu."
+      },
+      {
+       "id": "g4.4",
+       "en": "I am putting the exercise books into the school bag.",
+       "lv": "Ma panen vihikud koolikotti."
+      },
+      {
+       "id": "g4.5",
+       "en": "The dog is jumping onto the bench.",
+       "lv": "Koer hüppab pingile."
+      }
+     ]
+    },
+    {
+     "title": "*at*, *by* ja *on top of*",
+     "id": "g-by",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "at the table",
+       "lv": "laua juures"
+      },
+      {
+       "id": "g5.2",
+       "en": "by the tree",
+       "lv": "puu juures"
+      },
+      {
+       "id": "g5.3",
+       "en": "on top of the wardrobe",
+       "lv": "kapi peal"
+      },
+      {
+       "id": "g5.4",
+       "lv": "*by* tähendab „juures, kõrval”. *on top of* kasutatakse siis, kui on vaja selgelt öelda, et miski on päris peal."
+      }
+     ]
+    },
+    {
+     "title": "Tegusõnad küsimusega kuhu?",
+     "id": "g-virz",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "Need tegusõnad näitavad sageli suunda: nende järel tuleb *to*, *into* või *onto*."
+      },
+      {
+       "id": "g6.1",
+       "en": "go",
+       "lv": "minema"
+      },
+      {
+       "id": "g6.2",
+       "en": "come",
+       "lv": "tulema"
+      },
+      {
+       "id": "g6.3",
+       "en": "run",
+       "lv": "jooksma"
+      },
+      {
+       "id": "g6.4",
+       "en": "fly",
+       "lv": "lendama"
+      },
+      {
+       "id": "g6.5",
+       "en": "jump",
+       "lv": "hüppama"
+      },
+      {
+       "id": "g6.6",
+       "en": "climb",
+       "lv": "üles minema, ronima"
+      }
+     ]
+    },
+    {
+     "title": "Tegusõnad küsimusega kus?",
+     "id": "g-vieta",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Need tegusõnad näitavad sageli kohta: nende järel tuleb *in*, *on* või *at*."
+      },
+      {
+       "id": "g7.1",
+       "en": "be",
+       "lv": "olema, asuma"
+      },
+      {
+       "id": "g7.2",
+       "en": "work",
+       "lv": "töötama"
+      },
+      {
+       "id": "g7.3",
+       "en": "live",
+       "lv": "elama"
+      },
+      {
+       "id": "g7.4",
+       "en": "sit",
+       "lv": "istuma"
+      },
+      {
+       "id": "g7.5",
+       "en": "play",
+       "lv": "mängima"
+      },
+      {
+       "id": "g7.6",
+       "en": "stand",
+       "lv": "seisma"
+      }
+     ]
+    },
+    {
+     "title": "Ilma sõnata *to*",
+     "id": "g-home",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Sõnade *home* (koju), *here* (siia) ja *there* (sinna) ees suuna jaoks sõna *to* ei kasutata: *I am going home.* — Ma lähen koju. *Come here!* — Tule siia!"
+      }
+     ]
+    },
+    {
+     "title": "Ainesõnad",
+     "id": "g-viela",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Ainesõnad on tavaliselt ilma artiklita."
+      },
+      {
+       "id": "g9.2",
+       "en": "I drink milk.",
+       "lv": "Ma joon piima."
+      },
+      {
+       "id": "g9.3",
+       "en": "There is water in the bucket.",
+       "lv": "Ämbris on vett."
+      },
+      {
+       "id": "g9.4",
+       "lv": "Kui räägitakse aine kindlast kogusest, kasutatakse artiklit *the*."
+      },
+      {
+       "id": "g9.5",
+       "en": "I am pouring the water into the jug.",
+       "lv": "Ma valan vee kannu."
+      },
+      {
+       "id": "g9.6",
+       "lv": "Anum koos sisuga nimetatakse sõnaga *of*: *a basket of apples* — korv õuntega, *a bucket of water* — ämber veega."
+      }
+     ]
+    },
+    {
+     "title": "*in* + koht eesti keeles",
+     "id": "g-lok",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "*in* + koht on eesti keeles sageli seesütlev kääne."
+      },
+      {
+       "id": "g10.2",
+       "en": "in the bucket",
+       "lv": "ämbris"
+      },
+      {
+       "id": "g10.3",
+       "en": "in the room",
+       "lv": "toas"
+      }
+     ]
+    },
+    {
+     "title": "*put* ja *carry*",
+     "id": "g-putf",
+     "items": [
+      {
+       "id": "g11.0",
+       "lv": "Sõnas *put* kahekordistub t -ing ees: *putting*. Sõnas *carry* muutub y sõnade *he* ja *she* järel ie-ks: *he carries*."
+      },
+      {
+       "id": "g11.1",
+       "en": "I put",
+       "lv": "ma panen"
+      },
+      {
+       "id": "g11.2",
+       "en": "you put",
+       "lv": "sa paned"
+      },
+      {
+       "id": "g11.3",
+       "en": "he / she puts",
+       "lv": "ta paneb"
+      },
+      {
+       "id": "g11.4",
+       "en": "we put",
+       "lv": "me paneme"
+      },
+      {
+       "id": "g11.5",
+       "en": "you put",
+       "lv": "te panete"
+      },
+      {
+       "id": "g11.6",
+       "en": "they put",
+       "lv": "nad panevad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Hääldus",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Sõnas *where* ei hääldata h-tähte: *where* (wea)."
+      },
+      {
+       "id": "i.2",
+       "lv": "U-täht sõnas *put* kõlab nagu u, aga sõnades *jug* ja *bucket* nagu lühike a: *put* (put), *jug* (džag), *bucket* (BAkit)."
+      },
+      {
+       "id": "i.3",
+       "lv": "J-täht kõlab nagu dž sõnas „džuudo”: *jug* (džag), *jump* (džamp)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Tähed our sõnas *pour* kõlavad nagu pikk o (oo): *pour* (poo)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Sõna *climb* lõpus ei hääldata b-d: *climb* (klaim)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Harjutus",
+   "intro": "Kuhu minnakse? — *to*. Kuhu pannakse? — *on*. Kus on? — *in*, *on*, *at* või *by*. Vasta küsimusele.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Where is the girl going? (the forest, the garden, the meadow, the yard) → The girl is going to the forest, to the garden, to the meadow, to the yard.",
+       "lv": "küsimus → vastus"
+      },
+      {
+       "id": "u.2",
+       "en": "Where is she playing? (the forest, the garden, the meadow, the yard) → She is playing in the forest, in the garden, in the meadow, in the yard.",
+       "lv": "küsimus → vastus"
+      },
+      {
+       "id": "u.3",
+       "en": "Where is the farmer going? (the kitchen, the room, the hall, the cellar) → The farmer is going to the kitchen, to the room, to the hall, to the cellar.",
+       "lv": "küsimus → vastus"
+      },
+      {
+       "id": "u.4",
+       "en": "Where is she working? (the kitchen, the room, the hall, the cellar) → She is working in the kitchen, in the room, in the hall, in the cellar.",
+       "lv": "küsimus → vastus"
+      },
+      {
+       "id": "u.5",
+       "en": "Where are you putting the plate? (the bench, the chair, the table, the windowsill) → I am putting the plate on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "küsimus → vastus"
+      },
+      {
+       "id": "u.6",
+       "en": "Where is the plate? (the bench, the chair, the table, the windowsill) → The plate is on the bench, on the chair, on the table, on the windowsill.",
+       "lv": "küsimus → vastus"
+      },
+      {
+       "id": "u.7",
+       "en": "Where is the man going? (this window, that table, the wall, the tree) → The man is going to this window, to that table, to the wall, to the tree.",
+       "lv": "küsimus → vastus"
+      },
+      {
+       "id": "u.8",
+       "en": "Where is the man standing? (this window, that table, the wall, the tree) → The man is standing at this window, at that table, by the wall, by the tree.",
+       "lv": "küsimus → vastus"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tõlgi",
+   "intro": "Ütle inglise keeles. Seejärel on kaardil näha vastus.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kuhu koristaja läheb?",
+       "en": "Where is the caretaker going?",
+       "also": [
+        "Where's the caretaker going?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ta läheb tuppa.",
+       "en": "He is going into the room.",
+       "also": [
+        "He's going into the room.",
+        "He is going to the room."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kus ta töötab?",
+       "en": "Where is he working?",
+       "also": [
+        "Where's he working?",
+        "Where does he work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ta töötab toas.",
+       "en": "He is working in the room.",
+       "also": [
+        "He's working in the room.",
+        "He works in the room."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mees paneb pingi akna juurde.",
+       "en": "The man is putting the bench by the window.",
+       "also": [
+        "The man is putting the bench at the window.",
+        "The man is putting the bench next to the window."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Pink seisab akna juures.",
+       "en": "The bench is by the window.",
+       "also": [
+        "The bench is at the window.",
+        "The bench is next to the window."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Lapsed lähevad metsa.",
+       "en": "The children are going to the forest.",
+       "also": [
+        "The children are going into the forest."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nad korjavad metsas marju.",
+       "en": "They are picking berries in the forest.",
+       "also": [
+        "They're picking berries in the forest."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Nad leiavad metsas palju marju.",
+       "en": "They are finding a lot of berries in the forest.",
+       "also": [
+        "They're finding a lot of berries in the forest.",
+        "They find a lot of berries in the forest.",
+        "They find many berries in the forest."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ema paneb korvi kapi peale.",
+       "en": "The mother is putting the basket on top of the wardrobe.",
+       "also": [
+        "The mother is putting the basket on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Korv seisab kapi peal.",
+       "en": "The basket is on top of the wardrobe.",
+       "also": [
+        "The basket is on the wardrobe."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Õpilane paneb vihikud koolikotti.",
+       "en": "The pupil is putting the exercise books into the school bag.",
+       "also": [
+        "The pupil is putting the exercise books in the school bag.",
+        "The pupil is putting his exercise books into his school bag."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kus on vihikud?",
+       "en": "Where are the exercise books?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Vihikud on nüüd koolikotis.",
+       "en": "The exercise books are in the school bag now.",
+       "also": [
+        "The exercise books are now in the school bag.",
+        "Now the exercise books are in the school bag."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Kuhu õpetaja läheb?",
+       "en": "Where is the teacher going?",
+       "also": [
+        "Where's the teacher going?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Ta läheb klassi.",
+       "en": "He is going into the classroom.",
+       "also": [
+        "He's going into the classroom.",
+        "He is going to the classroom."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Kus õpetaja istub?",
+       "en": "Where is the teacher sitting?",
+       "also": [
+        "Where's the teacher sitting?"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Õpetaja istub klassis.",
+       "en": "The teacher is sitting in the classroom."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

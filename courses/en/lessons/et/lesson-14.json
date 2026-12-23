@@ -1,0 +1,651 @@
+{
+ "id": "lesson14",
+ "title": "Õppetund 14",
+ "subtitle": "have to / must, want to, like",
+ "intro": "Neljateistkümnes õppetund: have to ja must (on vaja, peab tegema), want to (tahtma) ja like (meeldima, maitsma).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lugemine",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have to study because I want to make progress.",
+       "lv": "Ma pean õppima, sest ma tahan edasi jõuda."
+      },
+      {
+       "id": "d.2",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Sa pead õppima, sest sa tahad edasi jõuda."
+      },
+      {
+       "id": "d.3",
+       "en": "He has to study because he wants to make progress.",
+       "lv": "Tema (mees) peab õppima, sest ta tahab edasi jõuda."
+      },
+      {
+       "id": "d.4",
+       "en": "She has to study because she wants to make progress.",
+       "lv": "Tema (naine) peab õppima, sest ta tahab edasi jõuda."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has to study because he wants to make progress.",
+       "lv": "Laps peab õppima, sest ta tahab edasi jõuda."
+      },
+      {
+       "id": "d.6",
+       "en": "We have to study because we want to make progress.",
+       "lv": "Me peame õppima, sest me tahame edasi jõuda."
+      },
+      {
+       "id": "d.7",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Te peate õppima, sest te tahate edasi jõuda."
+      },
+      {
+       "id": "d.8",
+       "en": "They have to study because they want to make progress.",
+       "lv": "Nad peavad õppima, sest nad tahavad edasi jõuda."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "lv": "Ma ei taha suppi süüa, sest see ei maitse mulle."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Sa ei taha suppi süüa, sest see ei maitse sulle."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not want to eat the soup because he does not like it.",
+       "lv": "Tema (mees) ei taha suppi süüa, sest see ei maitse talle."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not want to eat the soup because she does not like it.",
+       "lv": "Tema (naine) ei taha suppi süüa, sest see ei maitse talle."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not want to eat the soup because he does not like it.",
+       "lv": "Laps ei taha suppi süüa, sest see ei maitse talle."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not want to eat the soup because we do not like it.",
+       "lv": "Me ei taha suppi süüa, sest see ei maitse meile."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Te ei taha suppi süüa, sest see ei maitse teile."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not want to eat the soup because they do not like it.",
+       "lv": "Nad ei taha suppi süüa, sest see ei maitse neile."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Sõnad",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "have to",
+       "lv": "pidama, vaja olema",
+       "ipa": "häf tu"
+      },
+      {
+       "id": "v.2",
+       "en": "I have to",
+       "lv": "ma pean, mul on vaja",
+       "ipa": "ai häf tu"
+      },
+      {
+       "id": "v.3",
+       "en": "you have to",
+       "lv": "sa pead, sul on vaja",
+       "ipa": "juu häf tu"
+      },
+      {
+       "id": "v.4",
+       "en": "he has to",
+       "lv": "tema (mees) peab, tal on vaja",
+       "ipa": "hii häs tu"
+      },
+      {
+       "id": "v.5",
+       "en": "she has to",
+       "lv": "tema (naine) peab, tal on vaja",
+       "ipa": "šii häs tu"
+      },
+      {
+       "id": "v.6",
+       "en": "we have to",
+       "lv": "me peame, meil on vaja",
+       "ipa": "wii häf tu"
+      },
+      {
+       "id": "v.7",
+       "en": "you have to",
+       "lv": "te peate, teil on vaja",
+       "ipa": "juu häf tu"
+      },
+      {
+       "id": "v.8",
+       "en": "they have to",
+       "lv": "nad peavad, neil on vaja",
+       "ipa": "dhei häf tu"
+      },
+      {
+       "id": "v.9",
+       "en": "study",
+       "lv": "õppima",
+       "ipa": "STAdi"
+      },
+      {
+       "id": "v.10",
+       "en": "make progress",
+       "lv": "edasi jõudma",
+       "ipa": "meik PROUgres"
+      },
+      {
+       "id": "v.11",
+       "en": "want to",
+       "lv": "tahtma (midagi teha)",
+       "ipa": "wont tu"
+      },
+      {
+       "id": "v.12",
+       "en": "I want to",
+       "lv": "ma tahan",
+       "ipa": "ai wont tu"
+      },
+      {
+       "id": "v.13",
+       "en": "you want to",
+       "lv": "sa tahad",
+       "ipa": "juu wont tu"
+      },
+      {
+       "id": "v.14",
+       "en": "he wants to",
+       "lv": "tema (mees) tahab",
+       "ipa": "hii wonts tu"
+      },
+      {
+       "id": "v.15",
+       "en": "she wants to",
+       "lv": "tema (naine) tahab",
+       "ipa": "šii wonts tu"
+      },
+      {
+       "id": "v.16",
+       "en": "we want to",
+       "lv": "me tahame",
+       "ipa": "wii wont tu"
+      },
+      {
+       "id": "v.17",
+       "en": "you want to",
+       "lv": "te tahate",
+       "ipa": "juu wont tu"
+      },
+      {
+       "id": "v.18",
+       "en": "they want to",
+       "lv": "nad tahavad",
+       "ipa": "dhei wont tu"
+      },
+      {
+       "id": "v.19",
+       "en": "like",
+       "lv": "meeldima, maitsma",
+       "ipa": "laik"
+      },
+      {
+       "id": "v.20",
+       "en": "I like it",
+       "lv": "see meeldib mulle, see maitseb mulle",
+       "ipa": "ai laik it"
+      },
+      {
+       "id": "v.21",
+       "en": "I do not like it",
+       "lv": "see ei meeldi mulle, see ei maitse mulle",
+       "ipa": "ai duu not laik it"
+      },
+      {
+       "id": "v.22",
+       "en": "the soup",
+       "lv": "supp",
+       "ipa": "dhe suup"
+      },
+      {
+       "id": "v.23",
+       "en": "eat",
+       "lv": "sööma",
+       "ipa": "iit"
+      },
+      {
+       "id": "v.24",
+       "en": "me",
+       "lv": "mulle, mind",
+       "ipa": "mii"
+      },
+      {
+       "id": "v.25",
+       "en": "you",
+       "lv": "sulle, sind",
+       "ipa": "juu"
+      },
+      {
+       "id": "v.26",
+       "en": "him, her",
+       "lv": "talle, teda (mees); talle, teda (naine)",
+       "ipa": "him, höö"
+      },
+      {
+       "id": "v.27",
+       "en": "us",
+       "lv": "meile, meid",
+       "ipa": "as"
+      },
+      {
+       "id": "v.28",
+       "en": "you",
+       "lv": "teile, teid",
+       "ipa": "juu"
+      },
+      {
+       "id": "v.29",
+       "en": "them",
+       "lv": "neile, neid",
+       "ipa": "dhem"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "sest",
+       "ipa": "biKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "today",
+       "lv": "täna",
+       "ipa": "teDEI"
+      },
+      {
+       "id": "v.32",
+       "en": "buy",
+       "lv": "ostma",
+       "ipa": "bai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatika",
+   "groups": [
+    {
+     "title": "*have to* — pidama, vaja olema",
+     "id": "g-haveto",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*have to* + tegusõna põhivorm tähendab „peab”, „on vaja”. Nagu eesti lauses „ma pean õppima”, algab ka inglise lause isikuga: *I have to study*. Sõnade *he* ja *she* järel öeldakse *has to*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have to study",
+       "lv": "ma pean õppima"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have to study",
+       "lv": "sa pead õppima"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has to study",
+       "lv": "ta peab õppima"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have to study",
+       "lv": "me peame õppima"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have to study",
+       "lv": "te peate õppima"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have to study",
+       "lv": "nad peavad õppima"
+      },
+      {
+       "id": "g1.7",
+       "en": "Do you have to study?",
+       "lv": "Kas sa pead õppima?"
+      }
+     ]
+    },
+    {
+     "title": "*must* — samuti „peab”",
+     "id": "g-must",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "*must* (mast) tähendab peaaegu sama mis *have to*, ainult kõlab rangemalt. See on kõigil isikutel ühesugune ja selle järel ei ole sõna *to*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I must study.",
+       "lv": "Ma pean õppima."
+      },
+      {
+       "id": "g2.3",
+       "en": "He must study.",
+       "lv": "Ta peab õppima."
+      },
+      {
+       "id": "g2.4",
+       "lv": "Ole eitusega ettevaatlik: *You do not have to come.* — Sa ei pea tulema. Aga *You must not come.* — Sa ei tohi tulla."
+      }
+     ]
+    },
+    {
+     "title": "*want to* — tahtma",
+     "id": "g-want",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Kui tahetakse midagi teha, öeldakse *want to* + põhivorm. Kui tahetakse mingit asja, siis *to* ei ole: *I want the soup.* — Ma tahan suppi."
+      },
+      {
+       "id": "g3.1",
+       "en": "I want to eat",
+       "lv": "ma tahan süüa"
+      },
+      {
+       "id": "g3.2",
+       "en": "you want to eat",
+       "lv": "sa tahad süüa"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she wants to eat",
+       "lv": "ta tahab süüa"
+      },
+      {
+       "id": "g3.4",
+       "en": "we want to eat",
+       "lv": "me tahame süüa"
+      },
+      {
+       "id": "g3.5",
+       "en": "you want to eat",
+       "lv": "te tahate süüa"
+      },
+      {
+       "id": "g3.6",
+       "en": "they want to eat",
+       "lv": "nad tahavad süüa"
+      }
+     ]
+    },
+    {
+     "title": "*like* — meeldima, maitsma",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Eesti keeles öeldakse „supp maitseb mulle”. Inglise keeles on see, kellele midagi meeldib või maitseb, lause alus: *I like the soup*, mitte *me*. See, mis meeldib, seisab sõna *like* järel."
+      },
+      {
+       "id": "g4.2",
+       "en": "I like the soup.",
+       "lv": "Supp maitseb mulle."
+      },
+      {
+       "id": "g4.3",
+       "en": "He does not like the soup.",
+       "lv": "Supp ei maitse talle."
+      },
+      {
+       "id": "g4.4",
+       "en": "We like the flowers.",
+       "lv": "Meile meeldivad lilled."
+      }
+     ]
+    },
+    {
+     "title": "*me*, *you*, *him* ... tegusõna järel",
+     "id": "g-me",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Tegusõna ees on *I, you, he, she, it, we, they*. Tegusõna järel on *me, you, him, her, it, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I like him. He likes me.",
+       "lv": "Ta meeldib mulle. Mina meeldin talle. (mees)"
+      },
+      {
+       "id": "g5.3",
+       "en": "We like her. She likes us.",
+       "lv": "Ta meeldib meile. Meie meeldime talle. (naine)"
+      },
+      {
+       "id": "g5.4",
+       "en": "You like them. They like you.",
+       "lv": "Nad meeldivad sulle. Sina meeldid neile."
+      }
+     ]
+    },
+    {
+     "title": "Tähtis",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Eesti keeles öeldakse sageli „ma pean õppima”, „sul on vaja kirjutada”, „ta peab tulema”. Inglise keeles kasutatakse sellistes lausetes sõnu *have to* või *must*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I have to study.",
+       "lv": "Ma pean õppima."
+      },
+      {
+       "id": "g6.3",
+       "en": "You have to write the letter.",
+       "lv": "Sa pead kirja kirjutama."
+      },
+      {
+       "id": "g6.4",
+       "en": "He has to come today.",
+       "lv": "Ta peab täna tulema."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Hääldus",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Sõnades *have to* kõlab v-täht t ees tavaliselt nagu f: (häf tu). Sõnades *has to* kõlab s-täht tavaliselt nagu s, mitte z: (häs tu)."
+      },
+      {
+       "id": "i.2",
+       "lv": "U-tähte sõnades *study* (STAdi), *us* (as) ja *must* (mast) hääldatakse nagu lühikest a-d."
+      },
+      {
+       "id": "i.3",
+       "lv": "A-tähte sõnas *want* hääldatakse nagu lühikest o-d: (wont)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Tähti ea sõnas *eat* hääldatakse nagu pikka i-d (ii): (iit). Tähti ou sõnas *soup* hääldatakse nagu pikka u-d (uu): (suup)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tõlgi",
+   "intro": "Ütle inglise keeles. Seejärel on kaardil näha vastus.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kes tahab usinalt õppida?",
+       "en": "Who wants to study hard?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kõik õpilased tahavad usinalt õppida.",
+       "en": "All the pupils want to study hard.",
+       "also": [
+        "All pupils want to study hard."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kes peab täna tulema?",
+       "en": "Who has to come today?",
+       "also": [
+        "Who must come today?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Mina pean täna tulema.",
+       "en": "I have to come today.",
+       "also": [
+        "I must come today."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Sa pead kirja kirjutama.",
+       "en": "You have to write the letter.",
+       "also": [
+        "You have to write a letter.",
+        "You must write the letter.",
+        "You must write a letter."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kes peab usinalt õppima?",
+       "en": "Who has to study hard?",
+       "also": [
+        "Who must study hard?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Õpilased peavad usinalt õppima.",
+       "en": "The pupils have to study hard.",
+       "also": [
+        "The pupils must study hard."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ma ei taha suppi süüa, sest see ei maitse mulle.",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "also": [
+        "I don't want to eat the soup because I don't like it."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kes tahab suppi süüa?",
+       "en": "Who wants to eat the soup?",
+       "also": [
+        "Who wants to eat soup?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ella tahab suppi süüa.",
+       "en": "Ella wants to eat the soup.",
+       "also": [
+        "Ella wants to eat soup."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kes peab raamatut lugema?",
+       "en": "Who has to read the book?",
+       "also": [
+        "Who must read the book?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Vend peab raamatut lugema.",
+       "en": "The brother has to read the book.",
+       "also": [
+        "The brother must read the book."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ma ei taha laulda.",
+       "en": "I do not want to sing.",
+       "also": [
+        "I don't want to sing."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Isa peab ühe laua ostma.",
+       "en": "The father has to buy a table.",
+       "also": [
+        "The father must buy a table."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

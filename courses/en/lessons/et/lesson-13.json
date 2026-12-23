@@ -1,0 +1,1029 @@
+{
+ "id": "lesson13",
+ "title": "Õppetund 13",
+ "subtitle": "The body — kehaosad, võimlemine, every / each / both ja mitmus",
+ "intro": "Kolmeteistkümnes õppetund: keha, kehaosad, võimlemine, every, each ja both, mitmus.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lugemine",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
+       "lv": "Inimesel on pea, kael, kere, kaks käsivart, kaks kätt, kaks jalga ja kaks jalalaba."
+      },
+      {
+       "id": "d.2",
+       "en": "What is the head like? The head is round.",
+       "lv": "Milline on pea? Pea on ümmargune."
+      },
+      {
+       "id": "d.3",
+       "en": "The neck is short.",
+       "lv": "Kael on lühike."
+      },
+      {
+       "id": "d.4",
+       "en": "The torso is long.",
+       "lv": "Kere on pikk."
+      },
+      {
+       "id": "d.5",
+       "en": "The arm is long too.",
+       "lv": "Ka käsivars on pikk."
+      },
+      {
+       "id": "d.6",
+       "en": "The hand is small.",
+       "lv": "Käsi on väike."
+      },
+      {
+       "id": "d.7",
+       "en": "The leg is thick.",
+       "lv": "Jalg on jäme."
+      },
+      {
+       "id": "d.8",
+       "en": "The foot is thin.",
+       "lv": "Jalalaba on peenike."
+      },
+      {
+       "id": "d.9",
+       "en": "The chest is in front, but the back is behind.",
+       "lv": "Rind on ees, aga selg on taga."
+      },
+      {
+       "id": "d.10",
+       "en": "Each hand has five fingers.",
+       "lv": "Igal käel on viis sõrme."
+      },
+      {
+       "id": "d.11",
+       "en": "Both hands together have ten fingers.",
+       "lv": "Mõlemal käel kokku on kümme sõrme."
+      },
+      {
+       "id": "d.12",
+       "en": "Each foot has five toes.",
+       "lv": "Igal jalalabal on viis varvast."
+      },
+      {
+       "id": "d.13",
+       "en": "Both feet together have ten toes.",
+       "lv": "Mõlemal jalalabal kokku on kümme varvast."
+      },
+      {
+       "id": "d.14",
+       "en": "Every finger and every toe has a nail.",
+       "lv": "Igal sõrmel ja igal varbal on küüs."
+      },
+      {
+       "id": "d.15",
+       "en": "I often cut and clean my nails.",
+       "lv": "Ma lõikan ja puhastan sageli küüsi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Sõnad",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the body",
+       "lv": "keha",
+       "ipa": "dhe BODi"
+      },
+      {
+       "id": "v.2",
+       "en": "the person",
+       "lv": "inimene",
+       "ipa": "dhe PÖÖsen"
+      },
+      {
+       "id": "v.3",
+       "en": "the head",
+       "lv": "pea",
+       "ipa": "dhe hed"
+      },
+      {
+       "id": "v.4",
+       "en": "the neck",
+       "lv": "kael",
+       "ipa": "dhe nek"
+      },
+      {
+       "id": "v.5",
+       "en": "the torso",
+       "lv": "kere, torso",
+       "ipa": "dhe TOOsou"
+      },
+      {
+       "id": "v.6",
+       "en": "the arm",
+       "lv": "käsivars",
+       "ipa": "dhii aam"
+      },
+      {
+       "id": "v.7",
+       "en": "the hand, the hands",
+       "lv": "käsi, käed",
+       "ipa": "dhe händ, dhe händz"
+      },
+      {
+       "id": "v.8",
+       "en": "the leg, the legs",
+       "lv": "jalg, jalad",
+       "ipa": "dhe leg, dhe legz"
+      },
+      {
+       "id": "v.9",
+       "en": "the foot, the feet",
+       "lv": "jalalaba, jalalabad",
+       "ipa": "dhe fut, dhe fiit"
+      },
+      {
+       "id": "v.10",
+       "en": "round",
+       "lv": "ümmargune",
+       "ipa": "raund"
+      },
+      {
+       "id": "v.11",
+       "en": "long",
+       "lv": "pikk",
+       "ipa": "long"
+      },
+      {
+       "id": "v.12",
+       "en": "short",
+       "lv": "lühike",
+       "ipa": "šoot"
+      },
+      {
+       "id": "v.13",
+       "en": "thick",
+       "lv": "jäme, paks",
+       "ipa": "thik"
+      },
+      {
+       "id": "v.14",
+       "en": "thin",
+       "lv": "peenike, õhuke",
+       "ipa": "thin"
+      },
+      {
+       "id": "v.15",
+       "en": "the chest",
+       "lv": "rind",
+       "ipa": "dhe tšest"
+      },
+      {
+       "id": "v.16",
+       "en": "in front",
+       "lv": "ees",
+       "ipa": "in frant"
+      },
+      {
+       "id": "v.17",
+       "en": "the back",
+       "lv": "selg",
+       "ipa": "dhe bäk"
+      },
+      {
+       "id": "v.18",
+       "en": "behind",
+       "lv": "taga",
+       "ipa": "biHAIND"
+      },
+      {
+       "id": "v.19",
+       "en": "where?",
+       "lv": "kus?",
+       "ipa": "wea"
+      },
+      {
+       "id": "v.20",
+       "en": "every, each",
+       "lv": "iga",
+       "ipa": "EVri, iitš"
+      },
+      {
+       "id": "v.21",
+       "en": "the finger",
+       "lv": "sõrm",
+       "ipa": "dhe FINGga"
+      },
+      {
+       "id": "v.22",
+       "en": "the toe",
+       "lv": "varvas",
+       "ipa": "dhe tou"
+      },
+      {
+       "id": "v.23",
+       "en": "both",
+       "lv": "mõlemad",
+       "ipa": "bouth"
+      },
+      {
+       "id": "v.24",
+       "en": "the nail, the nails",
+       "lv": "küüs, küüned",
+       "ipa": "dhe neil, dhe neilz"
+      },
+      {
+       "id": "v.25",
+       "en": "cut",
+       "lv": "lõikama",
+       "ipa": "kat"
+      },
+      {
+       "id": "v.26",
+       "en": "clean",
+       "lv": "puhastama",
+       "ipa": "kliin"
+      },
+      {
+       "id": "v.27",
+       "en": "do exercises",
+       "lv": "võimlema",
+       "ipa": "duu EKsesaiziz"
+      },
+      {
+       "id": "v.28",
+       "en": "raise",
+       "lv": "tõstma",
+       "ipa": "reiz"
+      },
+      {
+       "id": "v.29",
+       "en": "take a step",
+       "lv": "sammu astuma",
+       "ipa": "teik e step"
+      },
+      {
+       "id": "v.30",
+       "en": "the step",
+       "lv": "samm",
+       "ipa": "dhe step"
+      },
+      {
+       "id": "v.31",
+       "en": "stay",
+       "lv": "jääma",
+       "ipa": "stei"
+      },
+      {
+       "id": "v.32",
+       "en": "turn round",
+       "lv": "end ümber pöörama",
+       "ipa": "töön raund"
+      },
+      {
+       "id": "v.33",
+       "en": "stretch out",
+       "lv": "välja sirutama",
+       "ipa": "stretš aut"
+      },
+      {
+       "id": "v.34",
+       "en": "lower",
+       "lv": "langetama",
+       "ipa": "LOUa"
+      },
+      {
+       "id": "v.35",
+       "en": "turn",
+       "lv": "pöörama, keerama",
+       "ipa": "töön"
+      },
+      {
+       "id": "v.36",
+       "en": "to the left",
+       "lv": "vasakule",
+       "ipa": "tu dhe left"
+      },
+      {
+       "id": "v.37",
+       "en": "to the right",
+       "lv": "paremale",
+       "ipa": "tu dhe rait"
+      },
+      {
+       "id": "v.38",
+       "en": "hold",
+       "lv": "hoidma",
+       "ipa": "hould"
+      },
+      {
+       "id": "v.39",
+       "en": "straight",
+       "lv": "sirge; sirgelt, otse",
+       "ipa": "streit"
+      },
+      {
+       "id": "v.40",
+       "en": "breathe",
+       "lv": "hingama",
+       "ipa": "briidh"
+      },
+      {
+       "id": "v.41",
+       "en": "deeply",
+       "lv": "sügavalt",
+       "ipa": "DIIPli"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Hääldus",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Tähti th hääldatakse kahte moodi. Sõnades *thick* (thik), *thin* (thin) ja *both* (bouth) on häälik helitu, aga sõnas *breathe* (briidh) — heliline."
+      },
+      {
+       "id": "i.2",
+       "lv": "Tähti ea hääldatakse sageli nagu pikka i-d (ii): *clean* (kliin), *each* (iitš), *breathe* (briidh). Aga *head* kõlab lühikese e-ga: (hed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Tähti oo sõnas *foot* hääldatakse nagu lühikest u-d: (fut). Mitmuses on pikk i (ii): *feet* (fiit)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Tähti gh ei hääldata: *right* (rait), *straight* (streit)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatika",
+   "groups": [
+    {
+     "title": "Kahest osast koosnevad tegusõnad",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Mõnel tegusõnal on teine osa, näiteks *out*, *up*, *down*. Seda ei tohi ära jätta, sest see muudab sageli tähendust. Isikulõpp -s lisatakse esimesele osale."
+      },
+      {
+       "id": "g1.2",
+       "en": "stretch out — I stretch out, he stretches out",
+       "lv": "välja sirutama — ma sirutan välja, ta sirutab välja"
+      },
+      {
+       "id": "g1.3",
+       "en": "stand up — I stand up, he stands up",
+       "lv": "püsti tõusma — ma tõusen püsti, ta tõuseb püsti"
+      },
+      {
+       "id": "g1.4",
+       "en": "sit down — I sit down, he sits down",
+       "lv": "maha istuma — ma istun maha, ta istub maha"
+      },
+      {
+       "id": "g1.5",
+       "lv": "Pärast ch-d on lõpp -es: *stretch* → *stretches*."
+      }
+     ]
+    },
+    {
+     "title": "*turn round* — end ümber pöörama",
+     "id": "g-turn",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Eesti keeles öeldakse „end ümber pöörama”. Inglise keeles ei ole sõna „end” vaja."
+      },
+      {
+       "id": "g2.1",
+       "en": "I turn round",
+       "lv": "ma pööran end ümber"
+      },
+      {
+       "id": "g2.2",
+       "en": "you turn round",
+       "lv": "sa pöörad end ümber"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she turns round",
+       "lv": "ta pöörab end ümber"
+      },
+      {
+       "id": "g2.4",
+       "en": "we turn round",
+       "lv": "me pöörame end ümber"
+      },
+      {
+       "id": "g2.5",
+       "en": "you turn round",
+       "lv": "te pöörate end ümber"
+      },
+      {
+       "id": "g2.6",
+       "en": "they turn round",
+       "lv": "nad pööravad end ümber"
+      }
+     ]
+    },
+    {
+     "title": "Käsk sõnadega *turn round*",
+     "id": "g-pav1",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "Turn round!",
+       "lv": "Pööra end ümber!"
+      },
+      {
+       "id": "g3.2",
+       "en": "Turn round!",
+       "lv": "Pöörake end ümber! (sõpradele)"
+      },
+      {
+       "id": "g3.3",
+       "en": "Mrs Miller, please turn round!",
+       "lv": "Proua Miller, palun pöörake end ümber!"
+      }
+     ]
+    },
+    {
+     "title": "*breathe* — hingama",
+     "id": "g-breathe",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "I breathe",
+       "lv": "ma hingan"
+      },
+      {
+       "id": "g4.2",
+       "en": "you breathe",
+       "lv": "sa hingad"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she breathes",
+       "lv": "ta hingab"
+      },
+      {
+       "id": "g4.4",
+       "en": "we breathe",
+       "lv": "me hingame"
+      },
+      {
+       "id": "g4.5",
+       "en": "you breathe",
+       "lv": "te hingate"
+      },
+      {
+       "id": "g4.6",
+       "en": "they breathe",
+       "lv": "nad hingavad"
+      }
+     ]
+    },
+    {
+     "title": "Käsk sõnaga *breathe*",
+     "id": "g-pav2",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Paul, breathe deeply!",
+       "lv": "Paul, hinga sügavalt!"
+      },
+      {
+       "id": "g5.2",
+       "en": "Paul and Frank, breathe deeply!",
+       "lv": "Paul ja Frank, hingake sügavalt!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Mrs Miller, please breathe deeply!",
+       "lv": "Proua Miller, palun hingake sügavalt!"
+      }
+     ]
+    },
+    {
+     "title": "Kehaosad sõnadega *my*, *your*, *his*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Eesti keeles öeldakse „ma tõstan käe”. Inglise keeles öeldakse tavaliselt ka, kelle käsi see on: *my* — minu, *your* — sinu, teie, *his* — tema (mehe), *her* — tema (naise), *our* — meie, *their* — nende."
+      },
+      {
+       "id": "g6.2",
+       "en": "I raise my hand.",
+       "lv": "Ma tõstan käe."
+      },
+      {
+       "id": "g6.3",
+       "en": "He raises his hand.",
+       "lv": "Ta tõstab käe."
+      },
+      {
+       "id": "g6.4",
+       "en": "We cut our nails.",
+       "lv": "Me lõikame küüsi."
+      }
+     ]
+    },
+    {
+     "title": "*every*, *each* ja *both*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*every* ja *each* tähendavad „iga”. Nende järel on nimisõna ainsuses. *each* öeldakse siis, kui mõeldakse igaühele eraldi või kui neid on ainult kaks; *every* — kõigi kohta suuremas rühmas."
+      },
+      {
+       "id": "g7.2",
+       "en": "every finger, each hand, each foot",
+       "lv": "iga sõrm, iga käsi, iga jalalaba"
+      },
+      {
+       "id": "g7.3",
+       "lv": "*both* tähendab „mõlemad”. Selle järel on nimisõna mitmuses: *both hands* — mõlemad käed."
+      },
+      {
+       "id": "g7.4",
+       "lv": "„Kõik” on *all*: *all the fingers* — kõik sõrmed."
+      }
+     ]
+    },
+    {
+     "title": "Mitmus lõpuga -s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "the arm — the arms",
+       "lv": "käsivars — käsivarred"
+      },
+      {
+       "id": "g8.2",
+       "en": "the hand — the hands",
+       "lv": "käsi — käed"
+      },
+      {
+       "id": "g8.3",
+       "en": "the leg — the legs",
+       "lv": "jalg — jalad"
+      },
+      {
+       "id": "g8.4",
+       "en": "the toe — the toes",
+       "lv": "varvas — varbad"
+      }
+     ]
+    },
+    {
+     "title": "Ebareeglipärane mitmus",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Mõnele sõnale -s-i ei lisata, vaid muutub sõna ise. Need tuleb pähe õppida."
+      },
+      {
+       "id": "g9.2",
+       "en": "the foot — the feet",
+       "lv": "jalalaba — jalalabad"
+      },
+      {
+       "id": "g9.3",
+       "en": "the tooth — the teeth",
+       "lv": "hammas — hambad"
+      },
+      {
+       "id": "g9.4",
+       "en": "the man — the men",
+       "lv": "mees — mehed"
+      },
+      {
+       "id": "g9.5",
+       "en": "the woman — the women",
+       "lv": "naine — naised"
+      },
+      {
+       "id": "g9.6",
+       "en": "the child — the children",
+       "lv": "laps — lapsed"
+      }
+     ]
+    },
+    {
+     "title": "Üks sõna mehe ja naise kohta",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "Inglise keeles on mees- ja naisõpetaja kohta üks ja sama sõna, nagu eesti keeleski. Ka mitmus on üks."
+      },
+      {
+       "id": "g10.2",
+       "en": "the teacher — the teachers",
+       "lv": "õpetaja — õpetajad"
+      },
+      {
+       "id": "g10.3",
+       "en": "the pupil — the pupils",
+       "lv": "õpilane — õpilased"
+      },
+      {
+       "id": "g10.4",
+       "en": "the worker — the workers",
+       "lv": "tööline — töölised"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Harjutus",
+   "intro": "Muuda lauset: mina → tema → meie. Muutub ka *my* → *his* → *our*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I raise my legs. → He raises his legs. → We raise our legs.",
+       "lv": "mina → tema → meie"
+      },
+      {
+       "id": "u.2",
+       "en": "I raise my arms. → He raises his arms. → We raise our arms.",
+       "lv": "mina → tema → meie"
+      },
+      {
+       "id": "u.3",
+       "en": "I take two steps. → He takes two steps. → We take two steps.",
+       "lv": "mina → tema → meie"
+      },
+      {
+       "id": "u.4",
+       "en": "I stay standing. → He stays standing. → We stay standing.",
+       "lv": "mina → tema → meie"
+      },
+      {
+       "id": "u.5",
+       "en": "I turn round. → He turns round. → We turn round.",
+       "lv": "mina → tema → meie"
+      },
+      {
+       "id": "u.6",
+       "en": "I stretch out one arm. → He stretches out one arm. → We stretch out one arm.",
+       "lv": "mina → tema → meie"
+      },
+      {
+       "id": "u.7",
+       "en": "I stretch out both arms. → He stretches out both arms. → We stretch out both arms.",
+       "lv": "mina → tema → meie"
+      },
+      {
+       "id": "u.8",
+       "en": "I lower both arms. → He lowers both arms. → We lower both arms.",
+       "lv": "mina → tema → meie"
+      },
+      {
+       "id": "u.9",
+       "en": "I turn my head to the left. → He turns his head to the left. → We turn our heads to the left.",
+       "lv": "mina → tema → meie"
+      },
+      {
+       "id": "u.10",
+       "en": "I turn my head to the right. → He turns his head to the right. → We turn our heads to the right.",
+       "lv": "mina → tema → meie"
+      },
+      {
+       "id": "u.11",
+       "en": "I hold my head straight. → He holds his head straight. → We hold our heads straight.",
+       "lv": "mina → tema → meie"
+      },
+      {
+       "id": "u.12",
+       "en": "I breathe deeply. → He breathes deeply. → We breathe deeply.",
+       "lv": "mina → tema → meie"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tõlgi",
+   "intro": "Ütle inglise keeles. Seejärel on kaardil näha vastus.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Mitu käsivart on inimesel?",
+       "en": "How many arms does a person have?",
+       "also": [
+        "How many arms has a person got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Mitu jalga sul on?",
+       "en": "How many legs do you have?",
+       "also": [
+        "How many legs have you got?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Milline on pea?",
+       "en": "What is the head like?",
+       "also": [
+        "What's the head like?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Milline on kere?",
+       "en": "What is the torso like?",
+       "also": [
+        "What's the torso like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Milline on käsivars?",
+       "en": "What is the arm like?",
+       "also": [
+        "What's the arm like?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Milline on jalg?",
+       "en": "What is the leg like?",
+       "also": [
+        "What's the leg like?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Käsivars on väike, aga jalg on suur.",
+       "en": "The arm is small, but the leg is big."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Kus on rind?",
+       "en": "Where is the chest?",
+       "also": [
+        "Where's the chest?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kus on selg?",
+       "en": "Where is the back?",
+       "also": [
+        "Where's the back?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Rind on ees, selg on taga.",
+       "en": "The chest is in front; the back is behind."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Mitu sõrme on käel?",
+       "en": "How many fingers does the hand have?",
+       "also": [
+        "How many fingers does a hand have?",
+        "How many fingers has the hand got?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Käel on viis sõrme.",
+       "en": "The hand has five fingers.",
+       "also": [
+        "A hand has five fingers."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Mitu sõrme on kahel käel?",
+       "en": "How many fingers do two hands have?",
+       "also": [
+        "How many fingers have two hands got?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kahel käel on kümme sõrme.",
+       "en": "Two hands have ten fingers."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Mis on sõrmel?",
+       "en": "What does the finger have?",
+       "also": [
+        "What does a finger have?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Sõrmel on küüs.",
+       "en": "The finger has a nail.",
+       "also": [
+        "A finger has a nail."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Mida sa teed?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Ma lõikan ja puhastan küüsi.",
+       "en": "I am cutting and cleaning my nails.",
+       "also": [
+        "I'm cutting and cleaning my nails."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Mida Paul teeb?",
+       "en": "What is Paul doing?",
+       "also": [
+        "What's Paul doing?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Ta võimleb.",
+       "en": "He is doing exercises.",
+       "also": [
+        "He's doing exercises.",
+        "He is exercising."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Kuidas nad võimlevad?",
+       "en": "How are they doing their exercises?",
+       "also": [
+        "How are they doing exercises?",
+        "How are they exercising?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Nad tõstavad jalad ja käsivarred.",
+       "en": "They are raising their legs and arms.",
+       "also": [
+        "They're raising their legs and arms.",
+        "They are raising their legs and their arms."
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Nad sirutavad mõlemad käsivarred välja.",
+       "en": "They are stretching out both arms.",
+       "also": [
+        "They're stretching out both arms."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Nad langetavad mõlemad käsivarred.",
+       "en": "They are lowering both arms.",
+       "also": [
+        "They're lowering both arms."
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Nad pööravad pea paremale.",
+       "en": "They are turning their heads to the right.",
+       "also": [
+        "They're turning their heads to the right."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Kes hingab sügavalt?",
+       "en": "Who is breathing deeply?",
+       "also": [
+        "Who's breathing deeply?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Peter ja Anna hingavad sügavalt.",
+       "en": "Peter and Anna are breathing deeply."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "Kas Robert võimleb ka?",
+       "en": "Is Robert doing exercises too?",
+       "also": [
+        "Is Robert also doing exercises?",
+        "Is Robert exercising too?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Ei, Robert ja John ei võimle.",
+       "en": "No, Robert and John are not doing exercises.",
+       "also": [
+        "No, Robert and John aren't doing exercises.",
+        "No, Robert and John are not exercising."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Robert, võimle!",
+       "en": "Robert, do your exercises!",
+       "also": [
+        "Robert, do exercises!",
+        "Robert, exercise!"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Robert ja John, võimelge!",
+       "en": "Robert and John, do your exercises!",
+       "also": [
+        "Robert and John, do exercises!",
+        "Robert and John, exercise!"
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Proua Miller, võimelge!",
+       "en": "Mrs Miller, do your exercises!",
+       "also": [
+        "Mrs Miller, please do your exercises!",
+        "Mrs Miller, do exercises!"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Astuge kaks sammu ja jääge siis seisma!",
+       "en": "Take two steps and then stay standing!",
+       "also": [
+        "Take two steps and then stand still!"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

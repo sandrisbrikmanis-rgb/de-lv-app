@@ -1,0 +1,780 @@
+{
+ "id": "lesson10",
+ "title": "Õppetund 10",
+ "subtitle": "be, can, tervis, vanus ja elukutsed",
+ "intro": "Kümnes õppetund: be, can, käskiva kõneviisi vormid, tervis, vanus ja elukutsed.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoogid / laused",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I am healthy.",
+       "lv": "Ma olen terve."
+      },
+      {
+       "id": "d.2",
+       "en": "You are healthy.",
+       "lv": "Sa oled terve."
+      },
+      {
+       "id": "d.3",
+       "en": "He is healthy.",
+       "lv": "Tema (mees) on terve."
+      },
+      {
+       "id": "d.4",
+       "en": "She is healthy.",
+       "lv": "Tema (naine) on terve."
+      },
+      {
+       "id": "d.5",
+       "en": "The child is healthy.",
+       "lv": "Laps on terve."
+      },
+      {
+       "id": "d.6",
+       "en": "We are healthy.",
+       "lv": "Me oleme terved."
+      },
+      {
+       "id": "d.7",
+       "en": "You are healthy.",
+       "lv": "Te olete terved."
+      },
+      {
+       "id": "d.8",
+       "en": "They are healthy.",
+       "lv": "Nad on terved."
+      },
+      {
+       "id": "d.9",
+       "en": "I can work.",
+       "lv": "Ma saan töötada."
+      },
+      {
+       "id": "d.10",
+       "en": "You can work.",
+       "lv": "Sa saad töötada."
+      },
+      {
+       "id": "d.11",
+       "en": "He can work.",
+       "lv": "Tema (mees) saab töötada."
+      },
+      {
+       "id": "d.12",
+       "en": "She can work.",
+       "lv": "Tema (naine) saab töötada."
+      },
+      {
+       "id": "d.13",
+       "en": "The child can work.",
+       "lv": "Laps saab töötada."
+      },
+      {
+       "id": "d.14",
+       "en": "We can work.",
+       "lv": "Me saame töötada."
+      },
+      {
+       "id": "d.15",
+       "en": "You can work.",
+       "lv": "Te saate töötada."
+      },
+      {
+       "id": "d.16",
+       "en": "They can work.",
+       "lv": "Nad saavad töötada."
+      },
+      {
+       "id": "d.17",
+       "en": "Oscar, stay healthy!",
+       "lv": "Oscar, püsi terve!"
+      },
+      {
+       "id": "d.18",
+       "en": "Oscar and Frank, stay healthy!",
+       "lv": "Oscar ja Frank, püsige terved!"
+      },
+      {
+       "id": "d.19",
+       "en": "Mrs Miller, stay healthy!",
+       "lv": "Proua Miller, püsige terve!"
+      },
+      {
+       "id": "d.20",
+       "en": "I am a boy.",
+       "lv": "Ma olen poiss."
+      },
+      {
+       "id": "d.21",
+       "en": "You are a girl.",
+       "lv": "Sa oled tüdruk."
+      },
+      {
+       "id": "d.22",
+       "en": "He is a pupil.",
+       "lv": "Ta on õpilane. (poiss)"
+      },
+      {
+       "id": "d.23",
+       "en": "She is a pupil.",
+       "lv": "Ta on õpilane. (tüdruk)"
+      },
+      {
+       "id": "d.24",
+       "en": "What is the teacher? The teacher is a man.",
+       "lv": "Kes õpetaja on? Õpetaja on mees."
+      },
+      {
+       "id": "d.25",
+       "en": "Who is a man? The teacher is a man.",
+       "lv": "Kes on mees? Õpetaja on mees."
+      },
+      {
+       "id": "d.26",
+       "en": "What is the teacher? The teacher is a woman.",
+       "lv": "Kes õpetaja on? Õpetaja on naine."
+      },
+      {
+       "id": "d.27",
+       "en": "Who is a woman? The teacher is a woman.",
+       "lv": "Kes on naine? Õpetaja on naine."
+      },
+      {
+       "id": "d.28",
+       "en": "Who is healthy? I am healthy. We are healthy.",
+       "lv": "Kes on terve? Mina olen terve. Meie oleme terved."
+      },
+      {
+       "id": "d.29",
+       "en": "Is Grandfather healthy? No, Grandfather is ill. He cannot work.",
+       "lv": "Kas vanaisa on terve? Ei, vanaisa on haige. Ta ei saa töötada."
+      },
+      {
+       "id": "d.30",
+       "en": "Grandmother is healthy. She can work.",
+       "lv": "Vanaema on terve. Ta saab töötada."
+      },
+      {
+       "id": "d.31",
+       "en": "Jack and Frank, are you healthy? Yes, we are healthy. We can study hard.",
+       "lv": "Jack ja Frank, kas te olete terved? Jah, me oleme terved. Me saame usinalt õppida."
+      },
+      {
+       "id": "d.32",
+       "en": "All the children are healthy. They can study hard.",
+       "lv": "Kõik lapsed on terved. Nad saavad usinalt õppida."
+      },
+      {
+       "id": "d.33",
+       "en": "Adam, how old are you? I am ten years old.",
+       "lv": "Adam, kui vana sa oled? Ma olen kümme aastat vana."
+      },
+      {
+       "id": "d.34",
+       "en": "How old is Anna? Anna is eight years old.",
+       "lv": "Kui vana on Anna? Anna on kaheksa aastat vana."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Sõnad",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "healthy",
+       "lv": "terve",
+       "ipa": "HELthi"
+      },
+      {
+       "id": "v.2",
+       "en": "I am healthy",
+       "lv": "ma olen terve",
+       "ipa": "ai äm HELthi"
+      },
+      {
+       "id": "v.3",
+       "en": "you are",
+       "lv": "sa oled",
+       "ipa": "juu aa"
+      },
+      {
+       "id": "v.4",
+       "en": "we are",
+       "lv": "me oleme",
+       "ipa": "wii aa"
+      },
+      {
+       "id": "v.5",
+       "en": "you are",
+       "lv": "te olete",
+       "ipa": "juu aa"
+      },
+      {
+       "id": "v.6",
+       "en": "can",
+       "lv": "saama, võima",
+       "ipa": "kän"
+      },
+      {
+       "id": "v.7",
+       "en": "I can",
+       "lv": "ma saan, ma võin",
+       "ipa": "ai kän"
+      },
+      {
+       "id": "v.8",
+       "en": "you can",
+       "lv": "sa saad",
+       "ipa": "juu kän"
+      },
+      {
+       "id": "v.9",
+       "en": "he can",
+       "lv": "ta saab",
+       "ipa": "hii kän"
+      },
+      {
+       "id": "v.10",
+       "en": "we can",
+       "lv": "me saame",
+       "ipa": "wii kän"
+      },
+      {
+       "id": "v.11",
+       "en": "you can",
+       "lv": "te saate",
+       "ipa": "juu kän"
+      },
+      {
+       "id": "v.12",
+       "en": "they can",
+       "lv": "nad saavad",
+       "ipa": "dhei kän"
+      },
+      {
+       "id": "v.12a",
+       "en": "he cannot",
+       "lv": "ta ei saa",
+       "ipa": "hii KÄnot"
+      },
+      {
+       "id": "v.13",
+       "en": "stay healthy!",
+       "lv": "püsi terve!",
+       "ipa": "stei HELthi"
+      },
+      {
+       "id": "v.14",
+       "en": "stay healthy!",
+       "lv": "püsige terved!",
+       "ipa": "stei HELthi"
+      },
+      {
+       "id": "v.15",
+       "en": "stay healthy!",
+       "lv": "püsige terve! (viisakalt)",
+       "ipa": "stei HELthi"
+      },
+      {
+       "id": "v.16",
+       "en": "the boy",
+       "lv": "poiss",
+       "ipa": "dhe boi"
+      },
+      {
+       "id": "v.17",
+       "en": "the man",
+       "lv": "mees",
+       "ipa": "dhe män"
+      },
+      {
+       "id": "v.18",
+       "en": "the woman",
+       "lv": "naine",
+       "ipa": "dhe WUmen"
+      },
+      {
+       "id": "v.19",
+       "en": "the grandfather",
+       "lv": "vanaisa",
+       "ipa": "dhe GRÄNfaadha"
+      },
+      {
+       "id": "v.20",
+       "en": "the grandmother",
+       "lv": "vanaema",
+       "ipa": "dhe GRÄNmadha"
+      },
+      {
+       "id": "v.20a",
+       "lv": "Kui sõna *Grandfather* või *Grandmother* kasutatakse oma pereliikme nimena, siis artiklit ei ole ja kirjutatakse suure algustähega: *Grandfather is old.* — Vanaisa on vana."
+      },
+      {
+       "id": "v.21",
+       "en": "ill",
+       "lv": "haige",
+       "ipa": "il"
+      },
+      {
+       "id": "v.22",
+       "en": "hard-working",
+       "lv": "usin",
+       "ipa": "haad WÖÖking"
+      },
+      {
+       "id": "v.23",
+       "en": "hard",
+       "lv": "usinalt",
+       "ipa": "haad"
+      },
+      {
+       "id": "v.24",
+       "en": "study",
+       "lv": "õppima",
+       "ipa": "STAdi"
+      },
+      {
+       "id": "v.25",
+       "en": "old",
+       "lv": "vana",
+       "ipa": "ould"
+      },
+      {
+       "id": "v.26",
+       "en": "the year",
+       "lv": "aasta",
+       "ipa": "dhe jia"
+      },
+      {
+       "id": "v.27",
+       "en": "the years",
+       "lv": "aastad",
+       "ipa": "dhe jiaz"
+      },
+      {
+       "id": "v.28",
+       "en": "how old are you?",
+       "lv": "kui vana sa oled?",
+       "ipa": "hau ould aa juu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Hääldus",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Lause keskel hääldatakse sõna *can* nõrgalt, peaaegu (ken): *I can work.* Eitust *can't* hääldatakse selgelt ja pikalt: (kaant)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Tähtedel th on kaks häälikut: helitu sõnas *healthy* (HELthi) ja heliline sõnas *grandfather* (GRÄNfaadha). Keeleots on mõlemal juhul ülemiste hammaste vastas."
+      },
+      {
+       "id": "i.3",
+       "lv": "Sõnas *woman* hääldatakse o-tähte nagu lühikest u-d: (WUmen). Mitmus on *women* (WImin) — naised."
+      },
+      {
+       "id": "i.4",
+       "lv": "Y-tähte pikemate sõnade lõpus hääldatakse tavaliselt nagu i-d: *healthy* (HELthi), *study* (STAdi), *very* (VEri)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatika",
+   "groups": [
+    {
+     "title": "*be* — olema",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Eesti „olema” on inglise keeles üks tegusõna *be*. Seda kasutatakse kõikjal: kes keegi on, milline ta on ja kus ta on. *be* pöördub ebareeglipäraselt, seepärast tuleb vormid hästi selgeks õppida. Tegusõna ei tohi ära jätta: *He is ill.* — Ta on haige."
+      }
+     ]
+    },
+    {
+     "title": "*be* — olevik",
+     "id": "g-ser",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I am",
+       "lv": "ma olen"
+      },
+      {
+       "id": "g2.2",
+       "en": "you are",
+       "lv": "sa oled"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she is",
+       "lv": "ta on"
+      },
+      {
+       "id": "g2.4",
+       "en": "we are",
+       "lv": "me oleme"
+      },
+      {
+       "id": "g2.5",
+       "en": "you are",
+       "lv": "te olete"
+      },
+      {
+       "id": "g2.6",
+       "en": "they are",
+       "lv": "nad on"
+      }
+     ]
+    },
+    {
+     "title": "*be* — eitus",
+     "id": "g-estar",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Sõna *am*, *is* või *are* järele pannakse *not*. Sulgudes on lühivorm, mida kasutatakse vestluses."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am not (I'm not)",
+       "lv": "ma ei ole"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are not (you aren't)",
+       "lv": "sa ei ole"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is not (he / she isn't)",
+       "lv": "ta ei ole"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are not (we aren't)",
+       "lv": "me ei ole"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are not (you aren't)",
+       "lv": "te ei ole"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are not (they aren't)",
+       "lv": "nad ei ole"
+      }
+     ]
+    },
+    {
+     "title": "*be* — käskiv kõneviis",
+     "id": "g-imp",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "Be good!",
+       "lv": "Ole sõnakuulelik! Olge sõnakuulelikud!"
+      },
+      {
+       "id": "g4.2",
+       "lv": "Soovi „püsi terve!” jaoks sobib inglise keeles hästi tegusõna *stay* (jääma, püsima): *Stay healthy!*"
+      }
+     ]
+    },
+    {
+     "title": "*can* — saama, võima",
+     "id": "g-poder",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*can* on kõigil isikutel ühesugune: sõnade *he* ja *she* järel lõppu -s ei ole. Sõna *can* järele pannakse tegusõna põhivorm ilma sõnata *to*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I can",
+       "lv": "ma saan, ma võin"
+      },
+      {
+       "id": "g5.3",
+       "en": "you can",
+       "lv": "sa saad"
+      },
+      {
+       "id": "g5.4",
+       "en": "he / she can",
+       "lv": "ta saab"
+      },
+      {
+       "id": "g5.5",
+       "en": "we can",
+       "lv": "me saame"
+      },
+      {
+       "id": "g5.6",
+       "en": "you can",
+       "lv": "te saate"
+      },
+      {
+       "id": "g5.7",
+       "en": "they can",
+       "lv": "nad saavad"
+      },
+      {
+       "id": "g5.8",
+       "lv": "Eitus on *cannot* (kirjutatakse kokku), vestluses *can't*. Küsimuses pannakse *can* isiku ette, *do* ei ole vaja."
+      },
+      {
+       "id": "g5.9",
+       "en": "He cannot work. Can he work?",
+       "lv": "Ta ei saa töötada. Kas ta saab töötada?"
+      }
+     ]
+    },
+    {
+     "title": "Vanus",
+     "id": "g-age",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Eesti keeles öeldakse „ma olen kümme aastat vana”. Ka inglise keeles kasutatakse vanuse puhul sõna *be*, mitte *have*: *I am ten years old.* Lühidalt võib öelda ka *I am ten.*"
+      },
+      {
+       "id": "g6.2",
+       "en": "How old are you?",
+       "lv": "Kui vana sa oled?"
+      },
+      {
+       "id": "g6.3",
+       "en": "He is one year old.",
+       "lv": "Ta on üks aasta vana."
+      }
+     ]
+    },
+    {
+     "title": "Elukutsed sõnaga *a* või *an*",
+     "id": "g-jobs",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Kui öeldakse, kes inimene elukutselt on, on ainsuses sõna ees vaja *a* või *an*. Mitmuses artiklit ei ole."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is a worker. She is a teacher.",
+       "lv": "Ta on tööline. (mees) Ta on õpetaja. (naine)"
+      },
+      {
+       "id": "g7.3",
+       "en": "She is an engineer.",
+       "lv": "Ta on insener. (naine)"
+      },
+      {
+       "id": "g7.4",
+       "en": "They are bakers.",
+       "lv": "Nad on pagarid."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tõlgi",
+   "intro": "Ütle inglise keeles. Seejärel on kaardil näha vastus.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kas sa oled terve?",
+       "en": "Are you healthy?",
+       "also": [
+        "Are you well?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Jah, ma olen terve.",
+       "en": "Yes, I am healthy.",
+       "also": [
+        "Yes, I'm healthy.",
+        "Yes, I am well.",
+        "Yes, I'm well."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kas Paul on terve?",
+       "en": "Is Paul healthy?",
+       "also": [
+        "Is Paul well?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ei, Paul ei ole terve, ta on haige.",
+       "en": "No, Paul is not healthy; he is ill.",
+       "also": [
+        "No, Paul isn't healthy; he's ill.",
+        "No, Paul is not well; he is ill.",
+        "No, Paul isn't well; he's ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kas ta saab töötada?",
+       "en": "Can he work?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Ei, ta ei saa töötada.",
+       "en": "No, he cannot work.",
+       "also": [
+        "No, he can't work."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Kas vanaisa on vana?",
+       "en": "Is Grandfather old?",
+       "also": [
+        "Is the grandfather old?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jah, ta on väga vana.",
+       "en": "Yes, he is very old.",
+       "also": [
+        "Yes, he's very old."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Vanaisa ja vanaema on väga vanad.",
+       "en": "Grandfather and Grandmother are very old.",
+       "also": [
+        "The grandfather and the grandmother are very old."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kui vana on Adam?",
+       "en": "How old is Adam?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Adam on üheksa aastat vana.",
+       "en": "Adam is nine years old.",
+       "also": [
+        "Adam is nine."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kes sa oled?",
+       "en": "Who are you?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ma olen mees.",
+       "en": "I am a man.",
+       "also": [
+        "I'm a man."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kas ta on õpetaja?",
+       "en": "Is he a teacher?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ei, ta on tööline.",
+       "en": "No, he is a worker.",
+       "also": [
+        "No, he's a worker."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Kes õpetaja on? (mees)",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Õpetaja on mees.",
+       "en": "The teacher is a man."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kes õpetaja on? (naine)",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Õpetaja on naine.",
+       "en": "The teacher is a woman."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kes saab töötada?",
+       "en": "Who can work?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Me kõik saame töötada.",
+       "en": "We can all work.",
+       "also": [
+        "We all can work.",
+        "All of us can work."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

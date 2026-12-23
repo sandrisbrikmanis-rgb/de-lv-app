@@ -1,0 +1,925 @@
+{
+ "id": "lesson6",
+ "title": "Õppetund 6",
+ "subtitle": "Arvud, mitmus ja nimisõnade mitmuse vormid",
+ "intro": "Kuues õppetund: arvud, mitmus, diftongid ja nimisõnade mitmuse vormid.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoogid / laused",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There is a pencil here.",
+       "lv": "Siin on pliiats."
+      },
+      {
+       "id": "d.2",
+       "en": "There are some knives there.",
+       "lv": "Seal on mõned noad."
+      },
+      {
+       "id": "d.3",
+       "en": "Edward takes one knife, two knives, three knives.",
+       "lv": "Edward võtab ühe noa, kaks nuga, kolm nuga."
+      },
+      {
+       "id": "d.4",
+       "en": "He puts the knives down again.",
+       "lv": "Ta paneb noad jälle maha."
+      },
+      {
+       "id": "d.5",
+       "en": "All the knives are sharp.",
+       "lv": "Kõik noad on teravad."
+      },
+      {
+       "id": "d.6",
+       "en": "Then he takes a knife again.",
+       "lv": "Siis võtab ta jälle noa."
+      },
+      {
+       "id": "d.7",
+       "en": "He opens the penknife.",
+       "lv": "Ta teeb taskunoa lahti."
+      },
+      {
+       "id": "d.8",
+       "en": "He takes the pencil.",
+       "lv": "Ta võtab pliiatsi."
+      },
+      {
+       "id": "d.9",
+       "en": "He sharpens the pencil.",
+       "lv": "Ta teritab pliiatsit."
+      },
+      {
+       "id": "d.10",
+       "en": "He puts down the penknife.",
+       "lv": "Ta paneb taskunoa maha."
+      },
+      {
+       "id": "d.11",
+       "en": "He sits down and draws.",
+       "lv": "Ta istub maha ja joonistab."
+      },
+      {
+       "id": "d.12",
+       "en": "What is he drawing? He is drawing a key.",
+       "lv": "Mida ta joonistab? Ta joonistab võtit."
+      },
+      {
+       "id": "d.13",
+       "en": "Grace is drawing a window and a board.",
+       "lv": "Grace joonistab akent ja tahvlit."
+      },
+      {
+       "id": "d.14",
+       "en": "Anna is drawing a garden.",
+       "lv": "Anna joonistab aeda."
+      },
+      {
+       "id": "d.15",
+       "en": "There are four spoons here.",
+       "lv": "Siin on neli lusikat."
+      },
+      {
+       "id": "d.16",
+       "en": "There are five needles there.",
+       "lv": "Seal on viis nõela."
+      },
+      {
+       "id": "d.17",
+       "en": "Grace comes and counts the spoons: there is one spoon; there are two, three, four spoons.",
+       "lv": "Grace tuleb ja loendab lusikaid: on üks lusikas; on kaks, kolm, neli lusikat."
+      },
+      {
+       "id": "d.18",
+       "en": "Anna counts the needles: there is one needle; there are two, three, four, five needles.",
+       "lv": "Anna loendab nõelu: on üks nõel; on kaks, kolm, neli, viis nõela."
+      },
+      {
+       "id": "d.19",
+       "en": "How many needles are there here? There is one needle here. There are two, three, four needles there.",
+       "lv": "Mitu nõela siin on? Siin on üks nõel. Seal on kaks, kolm, neli nõela."
+      },
+      {
+       "id": "d.20",
+       "en": "There are five keys here. There are six spoons there.",
+       "lv": "Siin on viis võtit. Seal on kuus lusikat."
+      },
+      {
+       "id": "d.21",
+       "en": "What is this? This is a hammer. These are five hammers.",
+       "lv": "Mis see on? See on haamer. Need on viis haamrit."
+      },
+      {
+       "id": "d.22",
+       "en": "This is a lid. These are six lids.",
+       "lv": "See on kaas. Need on kuus kaant."
+      },
+      {
+       "id": "d.23",
+       "en": "This is a bucket. These are seven buckets.",
+       "lv": "See on ämber. Need on seitse ämbrit."
+      },
+      {
+       "id": "d.24",
+       "en": "This is a plate. These are eight plates.",
+       "lv": "See on taldrik. Need on kaheksa taldrikut."
+      },
+      {
+       "id": "d.25",
+       "en": "This is a car. These are nine cars.",
+       "lv": "See on auto. Need on üheksa autot."
+      },
+      {
+       "id": "d.26",
+       "en": "This is a sledge. These are ten sledges.",
+       "lv": "See on kelk. Need on kümme kelku."
+      },
+      {
+       "id": "d.27",
+       "en": "What are the things like?",
+       "lv": "Millised on asjad?"
+      },
+      {
+       "id": "d.28",
+       "en": "The hammer is small. The hammers are small.",
+       "lv": "Haamer on väike. Haamrid on väikesed."
+      },
+      {
+       "id": "d.29",
+       "en": "The lid is big. The lids are big.",
+       "lv": "Kaas on suur. Kaaned on suured."
+      },
+      {
+       "id": "d.30",
+       "en": "The bucket is full. The buckets are full.",
+       "lv": "Ämber on täis. Ämbrid on täis."
+      },
+      {
+       "id": "d.31",
+       "en": "The plate is empty. The plates are empty.",
+       "lv": "Taldrik on tühi. Taldrikud on tühjad."
+      },
+      {
+       "id": "d.32",
+       "en": "The car is heavy. The cars are heavy.",
+       "lv": "Auto on raske. Autod on rasked."
+      },
+      {
+       "id": "d.33",
+       "en": "The sledge is light. The sledges are light.",
+       "lv": "Kelk on kerge. Kelgud on kerged."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Sõnad",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "there is, there are",
+       "lv": "on, asub",
+       "ipa": "dhear iz, dhear aa"
+      },
+      {
+       "id": "v.3",
+       "en": "some",
+       "lv": "mõned",
+       "ipa": "sam"
+      },
+      {
+       "id": "v.4",
+       "en": "put down",
+       "lv": "maha panema",
+       "ipa": "put daun"
+      },
+      {
+       "id": "v.5",
+       "en": "again",
+       "lv": "jälle",
+       "ipa": "eGEN"
+      },
+      {
+       "id": "v.6",
+       "en": "open",
+       "lv": "avama, lahti tegema",
+       "ipa": "OUpen"
+      },
+      {
+       "id": "v.7",
+       "en": "the penknife",
+       "lv": "taskunuga",
+       "ipa": "dhe PENnaif"
+      },
+      {
+       "id": "v.8",
+       "en": "sharpen",
+       "lv": "teritama",
+       "ipa": "ŠAApen"
+      },
+      {
+       "id": "v.9",
+       "en": "he sharpens",
+       "lv": "ta teritab",
+       "ipa": "hii ŠAApenz"
+      },
+      {
+       "id": "v.10",
+       "en": "sit down",
+       "lv": "maha istuma",
+       "ipa": "sit daun"
+      },
+      {
+       "id": "v.11",
+       "en": "sits down",
+       "lv": "istub maha",
+       "ipa": "sits daun"
+      },
+      {
+       "id": "v.12",
+       "en": "the key",
+       "lv": "võti",
+       "ipa": "dhe kii"
+      },
+      {
+       "id": "v.13",
+       "en": "the window",
+       "lv": "aken",
+       "ipa": "dhe WINdou"
+      },
+      {
+       "id": "v.14",
+       "en": "the board",
+       "lv": "tahvel",
+       "ipa": "dhe bood"
+      },
+      {
+       "id": "v.15",
+       "en": "the garden",
+       "lv": "aed",
+       "ipa": "dhe GAAden"
+      },
+      {
+       "id": "v.16",
+       "en": "the spoon",
+       "lv": "lusikas",
+       "ipa": "dhe spuun"
+      },
+      {
+       "id": "v.17",
+       "en": "count",
+       "lv": "loendama",
+       "ipa": "kaunt"
+      },
+      {
+       "id": "v.18",
+       "en": "the needle",
+       "lv": "nõel",
+       "ipa": "dhe NIIdl"
+      },
+      {
+       "id": "v.19",
+       "en": "what is this?",
+       "lv": "mis see on?",
+       "ipa": "wot iz dhis"
+      },
+      {
+       "id": "v.20",
+       "en": "the hammer",
+       "lv": "haamer",
+       "ipa": "dhe HÄma"
+      },
+      {
+       "id": "v.21",
+       "en": "the hammers",
+       "lv": "haamrid",
+       "ipa": "dhe HÄmaz"
+      },
+      {
+       "id": "v.22",
+       "en": "the lid",
+       "lv": "kaas",
+       "ipa": "dhe lid"
+      },
+      {
+       "id": "v.23",
+       "en": "the plate",
+       "lv": "taldrik",
+       "ipa": "dhe pleit"
+      },
+      {
+       "id": "v.24",
+       "en": "the car",
+       "lv": "auto",
+       "ipa": "dhe kaa"
+      },
+      {
+       "id": "v.25",
+       "en": "the sledge",
+       "lv": "kelk",
+       "ipa": "dhe sledž"
+      },
+      {
+       "id": "v.26",
+       "en": "the thing",
+       "lv": "asi",
+       "ipa": "dhe thing"
+      },
+      {
+       "id": "v.27",
+       "en": "the things",
+       "lv": "asjad",
+       "ipa": "dhe thingz"
+      },
+      {
+       "id": "v.28",
+       "en": "what are the things like?",
+       "lv": "millised on asjad?",
+       "ipa": "wot aa dhe thingz laik"
+      },
+      {
+       "id": "v.29",
+       "en": "full",
+       "lv": "täis",
+       "ipa": "ful"
+      },
+      {
+       "id": "v.30",
+       "en": "empty",
+       "lv": "tühi",
+       "ipa": "EMPti"
+      },
+      {
+       "id": "v.31",
+       "en": "heavy",
+       "lv": "raske",
+       "ipa": "HEvi"
+      },
+      {
+       "id": "v.32",
+       "en": "light",
+       "lv": "kerge",
+       "ipa": "lait"
+      },
+      {
+       "id": "v.33",
+       "en": "the bucket",
+       "lv": "ämber",
+       "ipa": "dhe BAkit"
+      },
+      {
+       "id": "v.34",
+       "en": "how many?",
+       "lv": "mitu? kui palju?",
+       "ipa": "hau MEni"
+      },
+      {
+       "id": "v.35",
+       "en": "how many needles?",
+       "lv": "mitu nõela?",
+       "ipa": "hau MEni NIIdlz"
+      },
+      {
+       "id": "v.36",
+       "en": "here, there",
+       "lv": "siin, seal",
+       "ipa": "hia, dhea"
+      },
+      {
+       "id": "v.37",
+       "en": "all",
+       "lv": "kõik",
+       "ipa": "ool"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Hääldus",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Diftonge hääldatakse ühes silbis: *five* (faiv), *plate* (pleit), *count* (kaunt), *open* (OUpen)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Tähti gh sõnades *eight* (eit) ja *light* (lait) ei hääldata."
+      },
+      {
+       "id": "i.3",
+       "lv": "Täishääliku pikkus muudab sõna tähendust, seepärast erista lühikesi ja pikki täishäälikuid selgelt: *lid* (lid), *needle* (NIIdl); *full* (ful), *spoon* (spuun)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Mitmuse -s hääldatakse p, t, k, f järel nagu s: *plates* (pleits). Täishäälikute ja heliliste kaashäälikute järel kõlab see nagu z: *keys* (kiiz), *spoons* (spuunz). Lõppu -es hääldatakse s, z, š, tš, dž järel (iz): *benches* (BENtšiz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatika",
+   "groups": [
+    {
+     "title": "Arvud 1–10",
+     "id": "g-num",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "one",
+       "lv": "üks",
+       "ipa": "wan"
+      },
+      {
+       "id": "g1.2",
+       "en": "two",
+       "lv": "kaks",
+       "ipa": "tuu"
+      },
+      {
+       "id": "g1.3",
+       "en": "three",
+       "lv": "kolm",
+       "ipa": "thrii"
+      },
+      {
+       "id": "g1.4",
+       "en": "four",
+       "lv": "neli",
+       "ipa": "foo"
+      },
+      {
+       "id": "g1.5",
+       "en": "five",
+       "lv": "viis",
+       "ipa": "faiv"
+      },
+      {
+       "id": "g1.6",
+       "en": "six",
+       "lv": "kuus",
+       "ipa": "siks"
+      },
+      {
+       "id": "g1.7",
+       "en": "seven",
+       "lv": "seitse",
+       "ipa": "SEvn"
+      },
+      {
+       "id": "g1.8",
+       "en": "eight",
+       "lv": "kaheksa",
+       "ipa": "eit"
+      },
+      {
+       "id": "g1.9",
+       "en": "nine",
+       "lv": "üheksa",
+       "ipa": "nain"
+      },
+      {
+       "id": "g1.10",
+       "en": "ten",
+       "lv": "kümme",
+       "ipa": "ten"
+      }
+     ]
+    },
+    {
+     "title": "Üks: *one* ja *a*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Arv üks on *one* ja see on kõigi nimisõnade juures ühesugune. Kui arv ei ole tähtis, öeldakse *a* või *an*: *a knife* — (mingi) nuga, *one knife* — üks nuga."
+      },
+      {
+       "id": "g2.2",
+       "en": "one pupil",
+       "lv": "üks õpilane"
+      },
+      {
+       "id": "g2.3",
+       "en": "one child",
+       "lv": "üks laps"
+      },
+      {
+       "id": "g2.4",
+       "en": "one needle",
+       "lv": "üks nõel"
+      }
+     ]
+    },
+    {
+     "title": "*is* ja *are*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Ainsuses öeldakse *is*, mitmuses — *are*. Samamoodi on väljenditega *there is* ja *there are*."
+      },
+      {
+       "id": "g3.2",
+       "en": "The pupil is small. The pupils are small.",
+       "lv": "Õpilane on väike. Õpilased on väikesed."
+      },
+      {
+       "id": "g3.3",
+       "en": "There is a key here. There are two keys here.",
+       "lv": "Siin on võti. Siin on kaks võtit."
+      }
+     ]
+    },
+    {
+     "title": "Mis see on?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Eesti keeles öeldakse „see” ja „need”. Inglise keeles küsitakse *What is this?* ja vastatakse ainsuses *This is*, mitmuses *These are*. Grammatilist sugu ei ole."
+      },
+      {
+       "id": "g4.2",
+       "en": "This is a hammer.",
+       "lv": "See on haamer."
+      },
+      {
+       "id": "g4.3",
+       "en": "This is a needle.",
+       "lv": "See on nõel."
+      },
+      {
+       "id": "g4.4",
+       "en": "These are hammers.",
+       "lv": "Need on haamrid."
+      },
+      {
+       "id": "g4.5",
+       "en": "These are needles.",
+       "lv": "Need on nõelad."
+      },
+      {
+       "id": "g4.6",
+       "lv": "Vastata võib ka sõnadega *It is* ja *They are*: *It is a hammer.* Rohkem sõnadest *this* ja *these* — 9. õppetunnis."
+      }
+     ]
+    },
+    {
+     "title": "Kelk",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Nagu eesti sõna „kelk”, on ka inglise sõnal *sledge* ainsus ja mitmus: *one sledge, ten sledges*."
+      }
+     ]
+    },
+    {
+     "title": "Mitmus",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Enamikule sõnadest lisatakse mitmuses -s."
+      },
+      {
+       "id": "g6.2",
+       "en": "the plate → the plates",
+       "lv": "taldrik → taldrikud"
+      },
+      {
+       "id": "g6.3",
+       "en": "the key → the keys",
+       "lv": "võti → võtmed"
+      },
+      {
+       "id": "g6.4",
+       "lv": "Pärast s, x, sh ja ch lisatakse -es. Kui sõna lõpeb kaashääliku ja y-ga, kirjutatakse -ies. Mõnel sõnal on f või fe asemel -ves."
+      },
+      {
+       "id": "g6.5",
+       "en": "the bench → the benches",
+       "lv": "pink → pingid"
+      },
+      {
+       "id": "g6.6",
+       "en": "the city → the cities",
+       "lv": "linn → linnad"
+      },
+      {
+       "id": "g6.7",
+       "en": "the knife → the knives",
+       "lv": "nuga → noad"
+      },
+      {
+       "id": "g6.8",
+       "lv": "Mõne sõna mitmus tuleb eraldi pähe õppida."
+      },
+      {
+       "id": "g6.9",
+       "en": "the child → the children",
+       "lv": "laps → lapsed"
+      },
+      {
+       "id": "g6.10",
+       "en": "the man → the men",
+       "lv": "mees → mehed"
+      },
+      {
+       "id": "g6.11",
+       "en": "the woman → the women",
+       "lv": "naine → naised"
+      },
+      {
+       "id": "g6.12",
+       "lv": "*a* ja *an* mitmuses ei kasutata: *This is a car. — These are cars.*"
+      }
+     ]
+    },
+    {
+     "title": "Mitu?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*how many?* kasutatakse kõigi nimisõnadega, mida saab loendada. Selle järel on mitmus (eesti keeles on ainsus: mitu nõela)."
+      },
+      {
+       "id": "g7.2",
+       "en": "How many plates?",
+       "lv": "Mitu taldrikut?"
+      },
+      {
+       "id": "g7.3",
+       "en": "How many needles?",
+       "lv": "Mitu nõela?"
+      }
+     ]
+    },
+    {
+     "title": "*sit down* — maha istuma",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "*sit* on istuma, *sit down* — maha istuma, istet võtma. Sõna „ennast” inglise keeles siin ei lisata."
+      },
+      {
+       "id": "g8.1",
+       "en": "I sit down",
+       "lv": "ma istun maha"
+      },
+      {
+       "id": "g8.2",
+       "en": "you sit down",
+       "lv": "sa istud maha"
+      },
+      {
+       "id": "g8.3",
+       "en": "he / she sits down",
+       "lv": "ta istub maha"
+      },
+      {
+       "id": "g8.4",
+       "en": "we sit down",
+       "lv": "me istume maha"
+      },
+      {
+       "id": "g8.5",
+       "en": "you sit down",
+       "lv": "te istute maha"
+      },
+      {
+       "id": "g8.6",
+       "en": "they sit down",
+       "lv": "nad istuvad maha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Tõlgi",
+   "intro": "Ütle inglise keeles. Seejärel on kaardil näha vastus.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Paul võtab pliiatsi ja joonistab.",
+       "en": "Paul takes a pencil and draws.",
+       "also": [
+        "Paul is taking a pencil and drawing.",
+        "Paul takes the pencil and draws."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Mida ta joonistab?",
+       "en": "What is he drawing?",
+       "also": [
+        "What's he drawing?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ta joonistab ämbrit.",
+       "en": "He is drawing a bucket.",
+       "also": [
+        "He's drawing a bucket."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kes joonistab autot?",
+       "en": "Who is drawing a car?",
+       "also": [
+        "Who's drawing a car?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Tüdruk joonistab kelku.",
+       "en": "The girl is drawing a sledge.",
+       "also": [
+        "The girl is drawing the sledge."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Mitu nõela siin on?",
+       "en": "How many needles are there here?",
+       "also": [
+        "How many needles are here?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Siin on kuus nõela.",
+       "en": "There are six needles here."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Mitu taldrikut?",
+       "en": "How many plates?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ma võtan kolm nõela.",
+       "en": "I am taking three needles.",
+       "also": [
+        "I'm taking three needles.",
+        "I take three needles."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ma panen kaks nõela maha.",
+       "en": "I am putting down two needles.",
+       "also": [
+        "I'm putting down two needles.",
+        "I am putting two needles down.",
+        "I put down two needles."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kes loendab nuge ja taldrikuid?",
+       "en": "Who is counting the knives and the plates?",
+       "also": [
+        "Who's counting the knives and the plates?",
+        "Who is counting the knives and plates?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "See on kaas.",
+       "en": "This is a lid.",
+       "also": [
+        "It is a lid.",
+        "It's a lid.",
+        "That is a lid.",
+        "That's a lid."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Need on kaaned.",
+       "en": "These are lids.",
+       "also": [
+        "They are lids.",
+        "They're lids.",
+        "Those are lids."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "See on pliiats.",
+       "en": "This is a pencil.",
+       "also": [
+        "It is a pencil.",
+        "It's a pencil.",
+        "That is a pencil.",
+        "That's a pencil."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Need on pliiatsid.",
+       "en": "These are pencils.",
+       "also": [
+        "They are pencils.",
+        "They're pencils.",
+        "Those are pencils."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Mida õpetaja teeb?",
+       "en": "What is the teacher doing?",
+       "also": [
+        "What's the teacher doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Õpetaja võtab noa ja teritab pliiatsit.",
+       "en": "The teacher is taking a knife and sharpening the pencil.",
+       "also": [
+        "The teacher takes a knife and sharpens the pencil.",
+        "The teacher is taking a knife and sharpening a pencil."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Mis see on?",
+       "en": "What is this?",
+       "also": [
+        "What's this?",
+        "What is that?",
+        "What's that?",
+        "What is it?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "See on pastapliiats.",
+       "en": "This is a pen.",
+       "also": [
+        "It is a pen.",
+        "It's a pen.",
+        "That is a pen.",
+        "That's a pen."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Milline on pastapliiats?",
+       "en": "What is the pen like?",
+       "also": [
+        "What's the pen like?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Pastapliiats on must.",
+       "en": "The pen is black."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

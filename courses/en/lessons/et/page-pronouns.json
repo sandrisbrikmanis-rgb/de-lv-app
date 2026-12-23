@@ -1,0 +1,393 @@
+{
+ "id": "pagePronouns",
+ "title": "Asesõnad",
+ "subtitle": "I, you, he …; me, you, him …; my, your, his …",
+ "intro": "Asesõnade vormid: kes? (alus), keda? ja kellele? (sihitis), vorm eessõna järel ja kuuluvus.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Kes? — alus",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "en": "I",
+       "lv": "mina",
+       "ipa": "ai"
+      },
+      {
+       "id": "n.2",
+       "en": "you",
+       "lv": "sina",
+       "ipa": "juu"
+      },
+      {
+       "id": "n.3",
+       "en": "he",
+       "lv": "tema (mees)",
+       "ipa": "hii"
+      },
+      {
+       "id": "n.4",
+       "en": "she",
+       "lv": "tema (naine)",
+       "ipa": "šii"
+      },
+      {
+       "id": "n.5",
+       "en": "it",
+       "lv": "see (asi, loom)",
+       "ipa": "it"
+      },
+      {
+       "id": "n.6",
+       "en": "we",
+       "lv": "meie",
+       "ipa": "wii"
+      },
+      {
+       "id": "n.7",
+       "en": "you",
+       "lv": "teie; Teie (viisakas)",
+       "ipa": "juu"
+      },
+      {
+       "id": "n.8",
+       "en": "they",
+       "lv": "nemad; need",
+       "ipa": "dhei"
+      },
+      {
+       "id": "n.9",
+       "lv": "*you* tähendab nii „sina”, „teie” kui ka viisakat „Teie”. Tähendus selgub olukorrast."
+      },
+      {
+       "id": "n.10",
+       "lv": "*they* öeldakse meeste, naiste ja asjade kohta. Nagu eesti „nemad”, ei näita ka see sõna, kas jutt on meestest või naistest."
+      },
+      {
+       "id": "n.11",
+       "lv": "Asjade kohta öeldakse *it*, mitte *he* ega *she*: *The table is low. It is brown.* — Laud on madal. See on pruun."
+      },
+      {
+       "id": "n.12",
+       "lv": "*I* kirjutatakse alati suure tähega, aga *you* lause keskel — väikese tähega, ka viisakas pöördumises."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Keda? Mida? — otsene sihitis",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "en": "me",
+       "lv": "mind",
+       "ipa": "mii"
+      },
+      {
+       "id": "a.2",
+       "en": "you",
+       "lv": "sind",
+       "ipa": "juu"
+      },
+      {
+       "id": "a.3",
+       "en": "him",
+       "lv": "teda (meest)",
+       "ipa": "him"
+      },
+      {
+       "id": "a.4",
+       "en": "her",
+       "lv": "teda (naist)",
+       "ipa": "höö"
+      },
+      {
+       "id": "a.5",
+       "en": "it",
+       "lv": "seda (asja, looma)",
+       "ipa": "it"
+      },
+      {
+       "id": "a.6",
+       "en": "us",
+       "lv": "meid",
+       "ipa": "as"
+      },
+      {
+       "id": "a.7",
+       "en": "you",
+       "lv": "teie; Teie (viisakas)",
+       "ipa": "juu"
+      },
+      {
+       "id": "a.8",
+       "en": "them",
+       "lv": "neid; need",
+       "ipa": "dhem"
+      },
+      {
+       "id": "a.9",
+       "lv": "*you* ja *it* ei muutu: need on ühesugused nii küsimuse „kes?” kui ka küsimuse „keda?” puhul."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Kellele? — kaudne sihitis",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "Inglise keeles on „keda?” ja „kellele?” vormid ühesugused. *me* tähendab nii „mind” kui ka „mulle”."
+      },
+      {
+       "id": "d.1",
+       "en": "me",
+       "lv": "mulle"
+      },
+      {
+       "id": "d.2",
+       "en": "you",
+       "lv": "sulle"
+      },
+      {
+       "id": "d.3",
+       "en": "him",
+       "lv": "talle (mehele)"
+      },
+      {
+       "id": "d.4",
+       "en": "her",
+       "lv": "talle (naisele)"
+      },
+      {
+       "id": "d.5",
+       "en": "it",
+       "lv": "sellele (asjale, loomale)"
+      },
+      {
+       "id": "d.6",
+       "en": "us",
+       "lv": "meile"
+      },
+      {
+       "id": "d.7",
+       "en": "you",
+       "lv": "teile; Teile (viisakas)"
+      },
+      {
+       "id": "d.8",
+       "en": "them",
+       "lv": "neile; nendele"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Eessõna järel",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Eessõna (*for*, *with*, *to*, *from* …) järel kasutatakse samu vorme: *me*, *him*, *her*, *us*, *them*."
+      },
+      {
+       "id": "p.1",
+       "en": "for me",
+       "lv": "mulle"
+      },
+      {
+       "id": "p.2",
+       "en": "for you",
+       "lv": "sinu jaoks, teie jaoks, Teie jaoks"
+      },
+      {
+       "id": "p.3",
+       "en": "for him, for her",
+       "lv": "talle"
+      },
+      {
+       "id": "p.4",
+       "en": "for us",
+       "lv": "meile"
+      },
+      {
+       "id": "p.5",
+       "en": "for them",
+       "lv": "neile"
+      },
+      {
+       "id": "p.6",
+       "en": "with me, with you",
+       "lv": "minuga, sinuga (17. õppetund)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mans",
+   "title": "Kelle? — kuuluvus",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "m.0",
+       "lv": "Need sõnad seisavad nimisõna ees ega muutu: *my book* — minu raamat, *my books* — minu raamatud. Artiklit siis ei kasutata."
+      },
+      {
+       "id": "m.1",
+       "en": "my",
+       "lv": "minu",
+       "ipa": "mai"
+      },
+      {
+       "id": "m.2",
+       "en": "your",
+       "lv": "sinu; teie; Teie",
+       "ipa": "joo"
+      },
+      {
+       "id": "m.3",
+       "en": "his",
+       "lv": "tema (mehe)",
+       "ipa": "hiz"
+      },
+      {
+       "id": "m.4",
+       "en": "her",
+       "lv": "tema (naise)",
+       "ipa": "höö"
+      },
+      {
+       "id": "m.5",
+       "en": "its",
+       "lv": "selle, tema (asja, looma)",
+       "ipa": "its"
+      },
+      {
+       "id": "m.6",
+       "en": "our",
+       "lv": "meie",
+       "ipa": "aua"
+      },
+      {
+       "id": "m.7",
+       "en": "their",
+       "lv": "nende",
+       "ipa": "dhea"
+      },
+      {
+       "id": "m.8",
+       "lv": "*her* on kolme tähendusega: teda, talle ja tema (naise kohta). *I see her.* — Ma näen teda. *I am helping her.* — Ma olen talle abiks. *her book* — tema raamat"
+      },
+      {
+       "id": "m.9",
+       "lv": "Ära aja segi: *its* — selle, tema; *it's* = *it is* — see on."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Kuidas vormi valida?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "I, he, she, we, they",
+       "lv": "kes teeb? — alus, tegusõna ees"
+      },
+      {
+       "id": "k.2",
+       "en": "me, him, her, us, them",
+       "lv": "keda? kellele? — sihitis, tegusõna või eessõna järel"
+      },
+      {
+       "id": "k.3",
+       "en": "my, his, her, our, their",
+       "lv": "kelle? — kuuluvus, nimisõna ees"
+      },
+      {
+       "id": "k.4",
+       "lv": "Alust ei tohi inglise keeles ära jätta (välja arvatud käskivas kõneviisis: *Come!*): *I am singing.* — Ma laulan."
+      },
+      {
+       "id": "k.5",
+       "lv": "Sihitis seisab tegusõna järel, mitte selle ees: *I see you.* — Ma näen sind."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Näited",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "en": "I see you.",
+       "lv": "Ma näen sind."
+      },
+      {
+       "id": "e.2",
+       "en": "I see him.",
+       "lv": "Ma näen teda. (meest)"
+      },
+      {
+       "id": "e.3",
+       "en": "I see her.",
+       "lv": "Ma näen teda. (naist)"
+      },
+      {
+       "id": "e.4",
+       "en": "I am helping you.",
+       "lv": "Ma aitan sind."
+      },
+      {
+       "id": "e.5",
+       "en": "I am giving him a book.",
+       "lv": "Ma annan talle raamatu."
+      },
+      {
+       "id": "e.6",
+       "en": "We thank you.",
+       "lv": "Me täname teid."
+      },
+      {
+       "id": "e.7",
+       "en": "I like soup.",
+       "lv": "Supp maitseb mulle."
+      },
+      {
+       "id": "e.9",
+       "en": "We like you.",
+       "lv": "Te meeldite meile."
+      },
+      {
+       "id": "e.8",
+       "lv": "Ole sõnaga *like* ettevaatlik: eesti keeles öeldakse „mulle maitseb”, aga inglise keeles on alus *I*, mitte *me*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

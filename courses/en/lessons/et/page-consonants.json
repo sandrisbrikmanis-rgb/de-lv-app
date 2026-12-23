@@ -1,0 +1,824 @@
+{
+ "id": "pageConsonants",
+ "title": "Kaashäälikud ja täheühendid",
+ "subtitle": "th, w, r, h, c, g, j, ch, sh, ph, gh, ng, s, t, x, qu",
+ "intro": "Mõned inglise kaashäälikud ja täheühendid kõlavad teisiti, kui eestlane ootaks, ja mõnda tähte ei hääldata üldse. Siin on tähtsamad näited algajale.",
+ "sections": [
+  {
+   "key": "th",
+   "title": "th",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "th.0",
+       "lv": "Keeleots pannakse ülemiste hammaste vastu ja puhutakse õhku. Helitut häälikut kirjutame th, helilist — dh. Ära ütle s, z, t ega d!"
+      },
+      {
+       "id": "th.1",
+       "en": "thin",
+       "lv": "õhuke, peenike",
+       "ipa": "thin"
+      },
+      {
+       "id": "th.2",
+       "en": "three",
+       "lv": "kolm",
+       "ipa": "thrii"
+      },
+      {
+       "id": "th.3",
+       "en": "mouth",
+       "lv": "suu",
+       "ipa": "mauth"
+      },
+      {
+       "id": "th.4",
+       "en": "this",
+       "lv": "see (siin)",
+       "ipa": "dhis"
+      },
+      {
+       "id": "th.5",
+       "en": "they",
+       "lv": "nemad",
+       "ipa": "dhei"
+      },
+      {
+       "id": "th.6",
+       "en": "mother",
+       "lv": "ema",
+       "ipa": "MAdha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "w",
+   "title": "w ja v",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "w on väga lühike u ümarate huultega. v kõlab nagu eesti v. See muudab tähendust."
+      },
+      {
+       "id": "w.1",
+       "en": "we",
+       "lv": "meie",
+       "ipa": "wii"
+      },
+      {
+       "id": "w.2",
+       "en": "window",
+       "lv": "aken",
+       "ipa": "WINdou"
+      },
+      {
+       "id": "w.3",
+       "en": "what?",
+       "lv": "kes? mis? mida?",
+       "ipa": "wot"
+      },
+      {
+       "id": "w.4",
+       "en": "very",
+       "lv": "väga",
+       "ipa": "VEri"
+      },
+      {
+       "id": "w.5",
+       "en": "wine — vine",
+       "lv": "vein — viinapuu",
+       "ipa": "wain — vain"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "r",
+   "title": "r",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Keeleots läheneb igemetele, aga ei puuduta neid ega värise. Suurbritannias hääldatakse r-i ainult täishääliku ees."
+      },
+      {
+       "id": "r.1",
+       "en": "red",
+       "lv": "punane",
+       "ipa": "red"
+      },
+      {
+       "id": "r.2",
+       "en": "room",
+       "lv": "tuba",
+       "ipa": "ruum"
+      },
+      {
+       "id": "r.3",
+       "en": "car",
+       "lv": "auto",
+       "ipa": "kaa"
+      },
+      {
+       "id": "r.4",
+       "en": "door",
+       "lv": "uks",
+       "ipa": "doo"
+      },
+      {
+       "id": "r.5",
+       "en": "work",
+       "lv": "töötama",
+       "ipa": "wöök"
+      },
+      {
+       "id": "r.6",
+       "en": "sister",
+       "lv": "õde",
+       "ipa": "SISta"
+      },
+      {
+       "id": "r.7",
+       "en": "far — far away",
+       "lv": "kaugel — kaugel ära",
+       "ipa": "faa — faar eWEI"
+      },
+      {
+       "id": "r.8",
+       "lv": "Kui järgmine sõna algab täishäälikuga, on r jälle kuulda: *far away*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "h",
+   "title": "h",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "h.0",
+       "lv": "h on kerge väljahingamine; sõna alguses ei tohi seda ära jätta. Mõnes sõnas seda ei hääldata."
+      },
+      {
+       "id": "h.1",
+       "en": "house",
+       "lv": "maja",
+       "ipa": "haus"
+      },
+      {
+       "id": "h.2",
+       "en": "help",
+       "lv": "aitama",
+       "ipa": "help"
+      },
+      {
+       "id": "h.3",
+       "en": "herb",
+       "lv": "maitsetaim",
+       "ipa": "hööb"
+      },
+      {
+       "id": "h.4",
+       "en": "hour",
+       "lv": "tund",
+       "ipa": "aua"
+      },
+      {
+       "id": "h.5",
+       "en": "honest",
+       "lv": "aus",
+       "ipa": "Onist"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c",
+   "title": "c",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "c.0",
+       "lv": "E, i ja y ees kõlab c-täht tavaliselt nagu s, mujal — tavaliselt nagu k (ch kohta vaata eraldi). Nagu ts ei kõla see kunagi."
+      },
+      {
+       "id": "c.1",
+       "en": "city",
+       "lv": "linn",
+       "ipa": "SIti"
+      },
+      {
+       "id": "c.2",
+       "en": "pencil",
+       "lv": "pliiats",
+       "ipa": "PENsl"
+      },
+      {
+       "id": "c.3",
+       "en": "cat",
+       "lv": "kass",
+       "ipa": "kät"
+      },
+      {
+       "id": "c.4",
+       "en": "cup",
+       "lv": "tass",
+       "ipa": "kap"
+      },
+      {
+       "id": "c.5",
+       "en": "clean",
+       "lv": "puhas",
+       "ipa": "kliin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "g",
+   "title": "g, j, dge ja y",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "g kõlab tavaliselt nagu heliline g. E, i ja y ees kõlab see sageli nagu dž. j ja dge kõlavad alati nagu dž, aga y sõna alguses — nagu eesti j."
+      },
+      {
+       "id": "g.1",
+       "en": "garden",
+       "lv": "aed",
+       "ipa": "GAAden"
+      },
+      {
+       "id": "g.2",
+       "en": "page",
+       "lv": "lehekülg",
+       "ipa": "peidž"
+      },
+      {
+       "id": "g.3",
+       "en": "orange",
+       "lv": "apelsin",
+       "ipa": "Orindž"
+      },
+      {
+       "id": "g.4",
+       "en": "job",
+       "lv": "töö",
+       "ipa": "džob"
+      },
+      {
+       "id": "g.5",
+       "en": "bridge",
+       "lv": "sild",
+       "ipa": "bridž"
+      },
+      {
+       "id": "g.6",
+       "en": "yes",
+       "lv": "jah",
+       "ipa": "jes"
+      },
+      {
+       "id": "g.7",
+       "en": "young",
+       "lv": "noor",
+       "ipa": "jang"
+      },
+      {
+       "id": "g.8",
+       "lv": "Erandid, kus g kõlab e ja i ees nagu g: *get* (get), *give* (giv), *girl* (gööl)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ch",
+   "title": "ch, tch ja sh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ch.0",
+       "lv": "ch ja tch kõlavad tavaliselt nagu tš, sh kõlab nagu š. Mõnes sõnas kõlab ch nagu k või š."
+      },
+      {
+       "id": "ch.1",
+       "en": "child",
+       "lv": "laps",
+       "ipa": "tšaild"
+      },
+      {
+       "id": "ch.2",
+       "en": "lunch",
+       "lv": "lõunasöök",
+       "ipa": "lantš"
+      },
+      {
+       "id": "ch.3",
+       "en": "watch",
+       "lv": "vaatama; käekell",
+       "ipa": "wotš"
+      },
+      {
+       "id": "ch.4",
+       "en": "shoe",
+       "lv": "king",
+       "ipa": "šuu"
+      },
+      {
+       "id": "ch.5",
+       "en": "fish",
+       "lv": "kala",
+       "ipa": "fiš"
+      },
+      {
+       "id": "ch.6",
+       "en": "school",
+       "lv": "kool",
+       "ipa": "skuul"
+      },
+      {
+       "id": "ch.7",
+       "en": "machine",
+       "lv": "masin, seade",
+       "ipa": "meŠIIN"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ph",
+   "title": "ph ja gh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ph.0",
+       "lv": "ph kõlab nagu f. gh-d tavaliselt ei hääldata, aga mõne sõna lõpus kõlab see nagu f."
+      },
+      {
+       "id": "ph.1",
+       "en": "phone",
+       "lv": "telefon",
+       "ipa": "foun"
+      },
+      {
+       "id": "ph.2",
+       "en": "photo",
+       "lv": "foto",
+       "ipa": "FOUtou"
+      },
+      {
+       "id": "ph.3",
+       "en": "night",
+       "lv": "öö",
+       "ipa": "nait"
+      },
+      {
+       "id": "ph.4",
+       "en": "daughter",
+       "lv": "tütar",
+       "ipa": "DOOta"
+      },
+      {
+       "id": "ph.5",
+       "en": "enough",
+       "lv": "piisavalt",
+       "ipa": "iNAF"
+      },
+      {
+       "id": "ph.6",
+       "en": "laugh",
+       "lv": "naerma",
+       "ipa": "laaf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "klusie",
+   "title": "Tähed, mida ei hääldata",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "knife",
+       "lv": "nuga — k n-i ees",
+       "ipa": "naif"
+      },
+      {
+       "id": "k.2",
+       "en": "know",
+       "lv": "teadma, oskama — k n-i ees",
+       "ipa": "nou"
+      },
+      {
+       "id": "k.3",
+       "en": "write",
+       "lv": "kirjutama — w r-i ees",
+       "ipa": "rait"
+      },
+      {
+       "id": "k.4",
+       "en": "who?",
+       "lv": "kes? — w",
+       "ipa": "huu"
+      },
+      {
+       "id": "k.5",
+       "en": "climb",
+       "lv": "ronima — b m-i järel",
+       "ipa": "klaim"
+      },
+      {
+       "id": "k.6",
+       "en": "listen",
+       "lv": "kuulama — t",
+       "ipa": "LIsen"
+      },
+      {
+       "id": "k.7",
+       "en": "talk",
+       "lv": "rääkima — l",
+       "ipa": "took"
+      },
+      {
+       "id": "k.8",
+       "en": "answer",
+       "lv": "vastama; vastus — w",
+       "ipa": "AANsa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ng",
+   "title": "ng",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ng.0",
+       "lv": "ng sõna lõpus on üks ninahäälik, g-d eraldi ei kuule. Mõne sõna keskel g-d siiski hääldatakse."
+      },
+      {
+       "id": "ng.1",
+       "en": "sing",
+       "lv": "laulma",
+       "ipa": "sing"
+      },
+      {
+       "id": "ng.2",
+       "en": "long",
+       "lv": "pikk",
+       "ipa": "long"
+      },
+      {
+       "id": "ng.3",
+       "en": "singing",
+       "lv": "lauldes; laulmine",
+       "ipa": "SINGing"
+      },
+      {
+       "id": "ng.4",
+       "en": "finger",
+       "lv": "sõrm",
+       "ipa": "FINGga"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "s",
+   "title": "s ja lõpp -s",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s1.0",
+       "lv": "Sõna alguses kõlab s tavaliselt nagu eesti s. Täishäälikute vahel ja sõna lõpus kõlab see sageli nagu z, mõnes sõnas — nagu š või ž."
+      },
+      {
+       "id": "s1.1",
+       "en": "sister",
+       "lv": "õde",
+       "ipa": "SISta"
+      },
+      {
+       "id": "s1.2",
+       "en": "rose",
+       "lv": "roos",
+       "ipa": "rouz"
+      },
+      {
+       "id": "s1.3",
+       "en": "sugar",
+       "lv": "suhkur",
+       "ipa": "ŠUga"
+      },
+      {
+       "id": "s1.4",
+       "en": "television",
+       "lv": "televisioon",
+       "ipa": "TElivižn"
+      }
+     ]
+    },
+    {
+     "title": "Lõpp -s",
+     "items": [
+      {
+       "id": "s2.0",
+       "lv": "Lõpp -s kõlab nagu s pärast p, t, k, f ja th, aga mujal nagu z. Pärast s, z, š, tš, ž, dž hääldatakse seda eraldi silbina (iz)."
+      },
+      {
+       "id": "s2.1",
+       "en": "books",
+       "lv": "raamatud",
+       "ipa": "buks"
+      },
+      {
+       "id": "s2.2",
+       "en": "she works",
+       "lv": "ta töötab",
+       "ipa": "šii wööks"
+      },
+      {
+       "id": "s2.3",
+       "en": "beds",
+       "lv": "voodid",
+       "ipa": "bedz"
+      },
+      {
+       "id": "s2.4",
+       "en": "he plays",
+       "lv": "ta mängib",
+       "ipa": "hii pleiz"
+      },
+      {
+       "id": "s2.5",
+       "en": "houses",
+       "lv": "majad",
+       "ipa": "HAUziz"
+      },
+      {
+       "id": "s2.6",
+       "en": "she watches",
+       "lv": "ta vaatab",
+       "ipa": "šii WOtšiz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "t",
+   "title": "p, t, k",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.0",
+       "lv": "Rõhulise silbi alguses hääldatakse p, t ja k kerge õhupuhanguga, mida eesti keeles ei ole. Pärast s-i õhupuhangut ei ole: *speak*."
+      },
+      {
+       "id": "t.1",
+       "en": "pen",
+       "lv": "pastapliiats",
+       "ipa": "pen"
+      },
+      {
+       "id": "t.2",
+       "en": "tea",
+       "lv": "tee (jook)",
+       "ipa": "tii"
+      },
+      {
+       "id": "t.3",
+       "en": "key",
+       "lv": "võti",
+       "ipa": "kii"
+      },
+      {
+       "id": "t.4",
+       "en": "speak",
+       "lv": "rääkima",
+       "ipa": "spiik"
+      }
+     ]
+    },
+    {
+     "title": "t sõna keskel",
+     "items": [
+      {
+       "id": "t2.0",
+       "lv": "Suurbritannias hääldatakse t-d täishäälikute vahel tavaliselt selgelt. USA-s kõlab see rõhutu silbi ees kiiresti ja pehmelt, peaaegu nagu d."
+      },
+      {
+       "id": "t2.1",
+       "en": "water",
+       "lv": "vesi",
+       "ipa": "WOOta"
+      },
+      {
+       "id": "t2.2",
+       "en": "letter",
+       "lv": "kiri",
+       "ipa": "LEta"
+      },
+      {
+       "id": "t2.3",
+       "en": "better",
+       "lv": "parem; paremini",
+       "ipa": "BEta"
+      },
+      {
+       "id": "t2.4",
+       "en": "little",
+       "lv": "väike",
+       "ipa": "LItl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ju",
+   "title": "new, student, Tuesday",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Kui pikka u-d kirjutatakse tähtedega u, ue või ew, on Suurbritannias n-i, t ja d järel tavaliselt kuulda j. USA-s seda j-d ei öelda. Sõnades *do*, *two* ja *too* ei ole j-d kusagil."
+      },
+      {
+       "id": "j.1",
+       "en": "new",
+       "lv": "noor",
+       "ipa": "njuu"
+      },
+      {
+       "id": "j.2",
+       "en": "student",
+       "lv": "üliõpilane",
+       "ipa": "STJUUdnt"
+      },
+      {
+       "id": "j.3",
+       "en": "Tuesday",
+       "lv": "teisipäev",
+       "ipa": "TJUUZdei"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "beigas",
+   "title": "Kaashäälikud sõna lõpus",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.0",
+       "lv": "Ära muuda sõna lõpus b, d, g ja v häälikuteks p, t, k ja f, sest see muudab tähendust. Täishäälikut b, d, g ja v ees hääldatakse pikemalt."
+      },
+      {
+       "id": "b.1",
+       "en": "bed — bet",
+       "lv": "voodi — kihla vedama",
+       "ipa": "bed — bet"
+      },
+      {
+       "id": "b.2",
+       "en": "bag — back",
+       "lv": "kott — selg",
+       "ipa": "bäg — bäk"
+      },
+      {
+       "id": "b.3",
+       "en": "leave — leaf",
+       "lv": "lahkuma — puuleht",
+       "ipa": "liiv — liif"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "title": "x ja qu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "x kõlab tavaliselt nagu ks, aga rõhulise täishääliku ees sageli nagu gz. qu kõlab nagu kw."
+      },
+      {
+       "id": "x.1",
+       "en": "taxi",
+       "lv": "takso",
+       "ipa": "TÄKsi"
+      },
+      {
+       "id": "x.2",
+       "en": "box",
+       "lv": "kast",
+       "ipa": "boks"
+      },
+      {
+       "id": "x.3",
+       "en": "exam",
+       "lv": "eksam",
+       "ipa": "igZÄM"
+      },
+      {
+       "id": "x.4",
+       "en": "quick",
+       "lv": "kiire",
+       "ipa": "kwik"
+      },
+      {
+       "id": "x.5",
+       "en": "question",
+       "lv": "küsimus",
+       "ipa": "KWEStšn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Kokkuvõte",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "*th* → th või dh, keeleots ülemiste hammaste vastas"
+      },
+      {
+       "id": "s.2",
+       "lv": "*w* → lühike u ümarate huultega"
+      },
+      {
+       "id": "s.3",
+       "lv": "*r* → Suurbritannias ainult täishääliku ees, USA-s alati"
+      },
+      {
+       "id": "s.4",
+       "lv": "*ce*, *ci*, *cy* → s"
+      },
+      {
+       "id": "s.5",
+       "lv": "*j*, *dge* → dž"
+      },
+      {
+       "id": "s.6",
+       "lv": "*ch*, *tch* → tš; *sh* → š"
+      },
+      {
+       "id": "s.7",
+       "lv": "*ph* → f; *gh* tavaliselt ei hääldata"
+      },
+      {
+       "id": "s.8",
+       "lv": "*kn* → n; *wr* → r"
+      },
+      {
+       "id": "s.9",
+       "lv": "*qu* → kw; *x* → ks või gz"
+      },
+      {
+       "id": "s.10",
+       "lv": "lõpp *-s* → s, z või iz"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
