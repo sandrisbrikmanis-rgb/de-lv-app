@@ -47,3 +47,4 @@ Viens palīgs tulko, CITS izlasa visu un tikai ziņo (`/home/claude/w/tr/<l>/rev
 - „en voz alta” = balsī (out loud), nevis „skaļā balsī”. „no hay luz” = nav elektrības. „me duele … mala postura” = slikta stāja.
 - „I” rindās violeto neliek vārdam, kam vajag CITU spāņu vārdu („Školas tāfele ir *la pizarra*”: „tāfele” bez krāsas).
 - Uzrunas forma: pon, haz, ven = tu; ponga, haga, venga = pieklājības forma.
+- „los domingos / los sábados” (daudzskaitlis) = katru svētdienu, ne viena svētdiena; „un piso con dos habitaciones” Spānijā = divas guļamistabas.
