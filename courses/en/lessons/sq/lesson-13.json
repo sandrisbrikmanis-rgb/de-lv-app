@@ -1,0 +1,1029 @@
+{
+ "id": "lesson13",
+ "title": "Mësimi 13",
+ "subtitle": "The body — pjesët e trupit, gjimnastika, every / each / both dhe shumësi",
+ "intro": "Mësimi i trembëdhjetë: trupi, pjesët e trupit, gjimnastika, every, each dhe both, shumësi.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lexim",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
+       "lv": "Njeriu ka një kokë, një qafë, një trung, dy krahë, dy duar, dy këmbë dhe dy shputa."
+      },
+      {
+       "id": "d.2",
+       "en": "What is the head like? The head is round.",
+       "lv": "Si është koka? Koka është e rrumbullakët."
+      },
+      {
+       "id": "d.3",
+       "en": "The neck is short.",
+       "lv": "Qafa është e shkurtër."
+      },
+      {
+       "id": "d.4",
+       "en": "The torso is long.",
+       "lv": "Trungu i trupit është i gjatë."
+      },
+      {
+       "id": "d.5",
+       "en": "The arm is long too.",
+       "lv": "Edhe krahu është i gjatë."
+      },
+      {
+       "id": "d.6",
+       "en": "The hand is small.",
+       "lv": "Dora është e vogël."
+      },
+      {
+       "id": "d.7",
+       "en": "The leg is thick.",
+       "lv": "Këmba është e trashë."
+      },
+      {
+       "id": "d.8",
+       "en": "The foot is thin.",
+       "lv": "Shputa është e hollë."
+      },
+      {
+       "id": "d.9",
+       "en": "The chest is in front, but the back is behind.",
+       "lv": "Kraharori është përpara, por shpina është prapa."
+      },
+      {
+       "id": "d.10",
+       "en": "Each hand has five fingers.",
+       "lv": "Çdo dorë ka pesë gishta."
+      },
+      {
+       "id": "d.11",
+       "en": "Both hands together have ten fingers.",
+       "lv": "Të dyja duart bashkë kanë dhjetë gishta."
+      },
+      {
+       "id": "d.12",
+       "en": "Each foot has five toes.",
+       "lv": "Çdo shputë ka pesë gishta."
+      },
+      {
+       "id": "d.13",
+       "en": "Both feet together have ten toes.",
+       "lv": "Të dyja shputat bashkë kanë dhjetë gishta."
+      },
+      {
+       "id": "d.14",
+       "en": "Every finger and every toe has a nail.",
+       "lv": "Çdo gisht i dorës dhe i këmbës ka një thua."
+      },
+      {
+       "id": "d.15",
+       "en": "I often cut and clean my nails.",
+       "lv": "Unë i pres dhe i pastroj shpesh thonjtë."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the body",
+       "lv": "trup",
+       "ipa": "dhë BODi"
+      },
+      {
+       "id": "v.2",
+       "en": "the person",
+       "lv": "njeri",
+       "ipa": "dhë PË:sën"
+      },
+      {
+       "id": "v.3",
+       "en": "the head",
+       "lv": "kokë",
+       "ipa": "dhë hed"
+      },
+      {
+       "id": "v.4",
+       "en": "the neck",
+       "lv": "qafë",
+       "ipa": "dhë nek"
+      },
+      {
+       "id": "v.5",
+       "en": "the torso",
+       "lv": "trungu i trupit",
+       "ipa": "dhë TO:sou"
+      },
+      {
+       "id": "v.6",
+       "en": "the arm",
+       "lv": "krah",
+       "ipa": "dhi: a:m"
+      },
+      {
+       "id": "v.7",
+       "en": "the hand, the hands",
+       "lv": "dorë, duart",
+       "ipa": "dhë händ, dhë händz"
+      },
+      {
+       "id": "v.8",
+       "en": "the leg, the legs",
+       "lv": "këmbë, këmbët",
+       "ipa": "dhë leg, dhë legz"
+      },
+      {
+       "id": "v.9",
+       "en": "the foot, the feet",
+       "lv": "shputë (këmbë), shputat",
+       "ipa": "dhë fut, dhë fi:t"
+      },
+      {
+       "id": "v.10",
+       "en": "round",
+       "lv": "i rrumbullakët",
+       "ipa": "raund"
+      },
+      {
+       "id": "v.11",
+       "en": "long",
+       "lv": "i gjatë",
+       "ipa": "long"
+      },
+      {
+       "id": "v.12",
+       "en": "short",
+       "lv": "i shkurtër",
+       "ipa": "sho:t"
+      },
+      {
+       "id": "v.13",
+       "en": "thick",
+       "lv": "i trashë",
+       "ipa": "thik"
+      },
+      {
+       "id": "v.14",
+       "en": "thin",
+       "lv": "i hollë",
+       "ipa": "thin"
+      },
+      {
+       "id": "v.15",
+       "en": "the chest",
+       "lv": "kraharor",
+       "ipa": "dhë çest"
+      },
+      {
+       "id": "v.16",
+       "en": "in front",
+       "lv": "përpara",
+       "ipa": "in frant"
+      },
+      {
+       "id": "v.17",
+       "en": "the back",
+       "lv": "shpinë",
+       "ipa": "dhë bäk"
+      },
+      {
+       "id": "v.18",
+       "en": "behind",
+       "lv": "prapa",
+       "ipa": "biHAJND"
+      },
+      {
+       "id": "v.19",
+       "en": "where?",
+       "lv": "ku?",
+       "ipa": "uea"
+      },
+      {
+       "id": "v.20",
+       "en": "every, each",
+       "lv": "çdo, secili, secila",
+       "ipa": "EVri, i:ç"
+      },
+      {
+       "id": "v.21",
+       "en": "the finger",
+       "lv": "gisht",
+       "ipa": "dhë FINGga"
+      },
+      {
+       "id": "v.22",
+       "en": "the toe",
+       "lv": "gisht i këmbës",
+       "ipa": "dhë tou"
+      },
+      {
+       "id": "v.23",
+       "en": "both",
+       "lv": "të dy, të dyja",
+       "ipa": "bouth"
+      },
+      {
+       "id": "v.24",
+       "en": "the nail, the nails",
+       "lv": "thua, thonjtë",
+       "ipa": "dhë nejl, dhë nejlz"
+      },
+      {
+       "id": "v.25",
+       "en": "cut",
+       "lv": "pres",
+       "ipa": "kat"
+      },
+      {
+       "id": "v.26",
+       "en": "clean",
+       "lv": "pastroj",
+       "ipa": "kli:n"
+      },
+      {
+       "id": "v.27",
+       "en": "do exercises",
+       "lv": "bëj gjimnastikë",
+       "ipa": "du: EKsësajziz"
+      },
+      {
+       "id": "v.28",
+       "en": "raise",
+       "lv": "ngre",
+       "ipa": "rejz"
+      },
+      {
+       "id": "v.29",
+       "en": "take a step",
+       "lv": "bëj një hap",
+       "ipa": "tejk ë step"
+      },
+      {
+       "id": "v.30",
+       "en": "the step",
+       "lv": "hap",
+       "ipa": "dhë step"
+      },
+      {
+       "id": "v.31",
+       "en": "stay",
+       "lv": "mbetem",
+       "ipa": "stej"
+      },
+      {
+       "id": "v.32",
+       "en": "turn round",
+       "lv": "kthehem",
+       "ipa": "të:n raund"
+      },
+      {
+       "id": "v.33",
+       "en": "stretch out",
+       "lv": "shtrij",
+       "ipa": "streç aut"
+      },
+      {
+       "id": "v.34",
+       "en": "lower",
+       "lv": "ul",
+       "ipa": "LOUa"
+      },
+      {
+       "id": "v.35",
+       "en": "turn",
+       "lv": "kthej, rrotulloj",
+       "ipa": "të:n"
+      },
+      {
+       "id": "v.36",
+       "en": "to the left",
+       "lv": "majtas",
+       "ipa": "tu dhë left"
+      },
+      {
+       "id": "v.37",
+       "en": "to the right",
+       "lv": "djathtas",
+       "ipa": "tu dhë rajt"
+      },
+      {
+       "id": "v.38",
+       "en": "hold",
+       "lv": "mbaj",
+       "ipa": "hould"
+      },
+      {
+       "id": "v.39",
+       "en": "straight",
+       "lv": "i drejtë; drejt",
+       "ipa": "strejt"
+      },
+      {
+       "id": "v.40",
+       "en": "breathe",
+       "lv": "marr frymë",
+       "ipa": "bri:dh"
+      },
+      {
+       "id": "v.41",
+       "en": "deeply",
+       "lv": "thellë",
+       "ipa": "DI:Pli"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Shkronjat th shqiptohen në dy mënyra. Në fjalët *thick* (thik), *thin* (thin) dhe *both* (bouth) tingulli është pa zë, kurse në fjalën *breathe* (bri:dh) — me zë."
+      },
+      {
+       "id": "i.2",
+       "lv": "Shkronjat ea shpesh shqiptohen si i e gjatë (i:): *clean* (kli:n), *each* (i:ç), *breathe* (bri:dh). Por *head* tingëllon me e të shkurtër: (hed)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Shkronjat oo në fjalën *foot* shqiptohen si u e shkurtër: (fut). Në shumës ka i të gjatë (i:): *feet* (fi:t)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Shkronjat gh nuk shqiptohen: *right* (rajt), *straight* (strejt)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Folje me dy pjesë",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Disa folje kanë një pjesë të dytë, për shembull *out*, *up*, *down*. Ajo nuk mund të lihet jashtë, sepse shpesh e ndryshon kuptimin. Mbaresa vetore -s i shtohet pjesës së parë."
+      },
+      {
+       "id": "g1.2",
+       "en": "stretch out — I stretch out, he stretches out",
+       "lv": "shtrij — unë shtrij, ai shtrin"
+      },
+      {
+       "id": "g1.3",
+       "en": "stand up — I stand up, he stands up",
+       "lv": "ngrihem — unë ngrihem, ai ngrihet"
+      },
+      {
+       "id": "g1.4",
+       "en": "sit down — I sit down, he sits down",
+       "lv": "ulem — unë ulem, ai ulet"
+      },
+      {
+       "id": "g1.5",
+       "lv": "Pas ch mbaresa është -es: *stretch* → *stretches*."
+      }
+     ]
+    },
+    {
+     "title": "*turn round* — kthehem",
+     "id": "g-turn",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Në shqip “kthehem” është folje vetvetore. Në anglisht nuk duhet asnjë “vetja”."
+      },
+      {
+       "id": "g2.1",
+       "en": "I turn round",
+       "lv": "unë kthehem"
+      },
+      {
+       "id": "g2.2",
+       "en": "you turn round",
+       "lv": "ti kthehesh"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she turns round",
+       "lv": "ai / ajo kthehet"
+      },
+      {
+       "id": "g2.4",
+       "en": "we turn round",
+       "lv": "ne kthehemi"
+      },
+      {
+       "id": "g2.5",
+       "en": "you turn round",
+       "lv": "ju ktheheni"
+      },
+      {
+       "id": "g2.6",
+       "en": "they turn round",
+       "lv": "ata / ato kthehen"
+      }
+     ]
+    },
+    {
+     "title": "Urdhërorja me *turn round*",
+     "id": "g-pav1",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "Turn round!",
+       "lv": "Kthehu!"
+      },
+      {
+       "id": "g3.2",
+       "en": "Turn round!",
+       "lv": "Kthehuni! (miqve)"
+      },
+      {
+       "id": "g3.3",
+       "en": "Mrs Miller, please turn round!",
+       "lv": "Zonja Miller, ju lutem, kthehuni!"
+      }
+     ]
+    },
+    {
+     "title": "*breathe* — marr frymë",
+     "id": "g-breathe",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "I breathe",
+       "lv": "unë marr frymë"
+      },
+      {
+       "id": "g4.2",
+       "en": "you breathe",
+       "lv": "ti merr frymë"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she breathes",
+       "lv": "ai / ajo merr frymë"
+      },
+      {
+       "id": "g4.4",
+       "en": "we breathe",
+       "lv": "ne marrim frymë"
+      },
+      {
+       "id": "g4.5",
+       "en": "you breathe",
+       "lv": "ju merrni frymë"
+      },
+      {
+       "id": "g4.6",
+       "en": "they breathe",
+       "lv": "ata / ato marrin frymë"
+      }
+     ]
+    },
+    {
+     "title": "Urdhërorja me *breathe*",
+     "id": "g-pav2",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Paul, breathe deeply!",
+       "lv": "Paul, merr frymë thellë!"
+      },
+      {
+       "id": "g5.2",
+       "en": "Paul and Frank, breathe deeply!",
+       "lv": "Paul dhe Frank, merrni frymë thellë!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Mrs Miller, please breathe deeply!",
+       "lv": "Zonja Miller, ju lutem, merrni frymë thellë!"
+      }
+     ]
+    },
+    {
+     "title": "Pjesët e trupit me *my*, *your*, *his*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Në shqip themi “ngre dorën”. Në anglisht zakonisht thuhet edhe e kujt është dora: *my* — ime, *your* — jote, juaj, *his* — e tij, *her* — e saj, *our* — jonë, *their* — e tyre."
+      },
+      {
+       "id": "g6.2",
+       "en": "I raise my hand.",
+       "lv": "Unë ngre dorën."
+      },
+      {
+       "id": "g6.3",
+       "en": "He raises his hand.",
+       "lv": "Ai ngre dorën."
+      },
+      {
+       "id": "g6.4",
+       "en": "We cut our nails.",
+       "lv": "Ne presim thonjtë."
+      }
+     ]
+    },
+    {
+     "title": "*every*, *each* dhe *both*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*every* dhe *each* do të thonë “çdo, secili”. Pas tyre emri është në njëjës. *each* thuhet kur mendohet për secilin veç e veç ose kur janë vetëm dy; *every* — për të gjithë në një grup më të madh."
+      },
+      {
+       "id": "g7.2",
+       "en": "every finger, each hand, each foot",
+       "lv": "çdo gisht, çdo dorë, çdo shputë"
+      },
+      {
+       "id": "g7.3",
+       "lv": "*both* do të thotë “të dy, të dyja”. Pas saj emri është në shumës: *both hands* — të dyja duart."
+      },
+      {
+       "id": "g7.4",
+       "lv": "“Të gjithë” është *all*: *all the fingers* — të gjithë gishtat."
+      }
+     ]
+    },
+    {
+     "title": "Shumësi me -s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "the arm — the arms",
+       "lv": "krahu — krahët"
+      },
+      {
+       "id": "g8.2",
+       "en": "the hand — the hands",
+       "lv": "dora — duart"
+      },
+      {
+       "id": "g8.3",
+       "en": "the leg — the legs",
+       "lv": "këmba — këmbët"
+      },
+      {
+       "id": "g8.4",
+       "en": "the toe — the toes",
+       "lv": "gishti i këmbës — gishtat e këmbëve"
+      }
+     ]
+    },
+    {
+     "title": "Shumësi i parregullt",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Disa fjalëve nuk u shtohet -s, por ndryshon vetë fjala. Ato duhen mësuar."
+      },
+      {
+       "id": "g9.2",
+       "en": "the foot — the feet",
+       "lv": "shputa — shputat"
+      },
+      {
+       "id": "g9.3",
+       "en": "the tooth — the teeth",
+       "lv": "dhëmbi — dhëmbët"
+      },
+      {
+       "id": "g9.4",
+       "en": "the man — the men",
+       "lv": "burri — burrat"
+      },
+      {
+       "id": "g9.5",
+       "en": "the woman — the women",
+       "lv": "gruaja — gratë"
+      },
+      {
+       "id": "g9.6",
+       "en": "the child — the children",
+       "lv": "fëmija — fëmijët"
+      }
+     ]
+    },
+    {
+     "title": "Një fjalë për burrin dhe gruan",
+     "items": [
+      {
+       "id": "g10.1",
+       "lv": "Në anglisht mësuesi dhe mësuesja janë e njëjta fjalë. Edhe shumësi është një i vetëm."
+      },
+      {
+       "id": "g10.2",
+       "en": "the teacher — the teachers",
+       "lv": "mësuesi, mësuesja — mësuesit, mësueset"
+      },
+      {
+       "id": "g10.3",
+       "en": "the pupil — the pupils",
+       "lv": "nxënësi, nxënësja — nxënësit, nxënëset"
+      },
+      {
+       "id": "g10.4",
+       "en": "the worker — the workers",
+       "lv": "punëtori, punëtorja — punëtorët, punëtoret"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Ushtrim",
+   "intro": "Ndryshoje fjalinë: unë → ai → ne. Ndryshon edhe *my* → *his* → *our*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I raise my legs. → He raises his legs. → We raise our legs.",
+       "lv": "unë → ai → ne"
+      },
+      {
+       "id": "u.2",
+       "en": "I raise my arms. → He raises his arms. → We raise our arms.",
+       "lv": "unë → ai → ne"
+      },
+      {
+       "id": "u.3",
+       "en": "I take two steps. → He takes two steps. → We take two steps.",
+       "lv": "unë → ai → ne"
+      },
+      {
+       "id": "u.4",
+       "en": "I stay standing. → He stays standing. → We stay standing.",
+       "lv": "unë → ai → ne"
+      },
+      {
+       "id": "u.5",
+       "en": "I turn round. → He turns round. → We turn round.",
+       "lv": "unë → ai → ne"
+      },
+      {
+       "id": "u.6",
+       "en": "I stretch out one arm. → He stretches out one arm. → We stretch out one arm.",
+       "lv": "unë → ai → ne"
+      },
+      {
+       "id": "u.7",
+       "en": "I stretch out both arms. → He stretches out both arms. → We stretch out both arms.",
+       "lv": "unë → ai → ne"
+      },
+      {
+       "id": "u.8",
+       "en": "I lower both arms. → He lowers both arms. → We lower both arms.",
+       "lv": "unë → ai → ne"
+      },
+      {
+       "id": "u.9",
+       "en": "I turn my head to the left. → He turns his head to the left. → We turn our heads to the left.",
+       "lv": "unë → ai → ne"
+      },
+      {
+       "id": "u.10",
+       "en": "I turn my head to the right. → He turns his head to the right. → We turn our heads to the right.",
+       "lv": "unë → ai → ne"
+      },
+      {
+       "id": "u.11",
+       "en": "I hold my head straight. → He holds his head straight. → We hold our heads straight.",
+       "lv": "unë → ai → ne"
+      },
+      {
+       "id": "u.12",
+       "en": "I breathe deeply. → He breathes deeply. → We breathe deeply.",
+       "lv": "unë → ai → ne"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaj në anglisht. Pastaj përgjigjja shihet në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Sa krahë ka njeriu?",
+       "en": "How many arms does a person have?",
+       "also": [
+        "How many arms has a person got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Sa këmbë ke ti?",
+       "en": "How many legs do you have?",
+       "also": [
+        "How many legs have you got?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Si është koka?",
+       "en": "What is the head like?",
+       "also": [
+        "What's the head like?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Si është trungu i trupit?",
+       "en": "What is the torso like?",
+       "also": [
+        "What's the torso like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Si është krahu?",
+       "en": "What is the arm like?",
+       "also": [
+        "What's the arm like?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Si është këmba?",
+       "en": "What is the leg like?",
+       "also": [
+        "What's the leg like?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Krahu është i vogël, por këmba është e madhe.",
+       "en": "The arm is small, but the leg is big."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ku është kraharori?",
+       "en": "Where is the chest?",
+       "also": [
+        "Where's the chest?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ku është shpina?",
+       "en": "Where is the back?",
+       "also": [
+        "Where's the back?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kraharori është përpara, shpina është prapa.",
+       "en": "The chest is in front; the back is behind."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Sa gishta ka dora?",
+       "en": "How many fingers does the hand have?",
+       "also": [
+        "How many fingers does a hand have?",
+        "How many fingers has the hand got?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Dora ka pesë gishta.",
+       "en": "The hand has five fingers.",
+       "also": [
+        "A hand has five fingers."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Sa gishta kanë dy duar?",
+       "en": "How many fingers do two hands have?",
+       "also": [
+        "How many fingers have two hands got?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Dy duar kanë dhjetë gishta.",
+       "en": "Two hands have ten fingers."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Çfarë ka gishti?",
+       "en": "What does the finger have?",
+       "also": [
+        "What does a finger have?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Gishti ka një thua.",
+       "en": "The finger has a nail.",
+       "also": [
+        "A finger has a nail."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Çfarë po bën ti?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Unë po i pres dhe po i pastroj thonjtë.",
+       "en": "I am cutting and cleaning my nails.",
+       "also": [
+        "I'm cutting and cleaning my nails."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Çfarë po bën Pauli?",
+       "en": "What is Paul doing?",
+       "also": [
+        "What's Paul doing?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Ai po bën gjimnastikë.",
+       "en": "He is doing exercises.",
+       "also": [
+        "He's doing exercises.",
+        "He is exercising."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Si po bëjnë ata gjimnastikë?",
+       "en": "How are they doing their exercises?",
+       "also": [
+        "How are they doing exercises?",
+        "How are they exercising?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Ata po ngrenë këmbët dhe krahët.",
+       "en": "They are raising their legs and arms.",
+       "also": [
+        "They're raising their legs and arms.",
+        "They are raising their legs and their arms."
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Ata po shtrijnë të dy krahët.",
+       "en": "They are stretching out both arms.",
+       "also": [
+        "They're stretching out both arms."
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Ata po ulin të dy krahët.",
+       "en": "They are lowering both arms.",
+       "also": [
+        "They're lowering both arms."
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Ata po e kthejnë kokën djathtas.",
+       "en": "They are turning their heads to the right.",
+       "also": [
+        "They're turning their heads to the right."
+       ]
+      },
+      {
+       "id": "t.26",
+       "type": "translate",
+       "lv": "Kush po merr frymë thellë?",
+       "en": "Who is breathing deeply?",
+       "also": [
+        "Who's breathing deeply?"
+       ]
+      },
+      {
+       "id": "t.27",
+       "type": "translate",
+       "lv": "Peteri dhe Anna po marrin frymë thellë.",
+       "en": "Peter and Anna are breathing deeply."
+      },
+      {
+       "id": "t.28",
+       "type": "translate",
+       "lv": "A po bën gjimnastikë edhe Roberti?",
+       "en": "Is Robert doing exercises too?",
+       "also": [
+        "Is Robert also doing exercises?",
+        "Is Robert exercising too?"
+       ]
+      },
+      {
+       "id": "t.29",
+       "type": "translate",
+       "lv": "Jo, Roberti dhe Johni nuk po bëjnë gjimnastikë.",
+       "en": "No, Robert and John are not doing exercises.",
+       "also": [
+        "No, Robert and John aren't doing exercises.",
+        "No, Robert and John are not exercising."
+       ]
+      },
+      {
+       "id": "t.30",
+       "type": "translate",
+       "lv": "Robert, bëj gjimnastikë!",
+       "en": "Robert, do your exercises!",
+       "also": [
+        "Robert, do exercises!",
+        "Robert, exercise!"
+       ]
+      },
+      {
+       "id": "t.31",
+       "type": "translate",
+       "lv": "Robert dhe John, bëni gjimnastikë!",
+       "en": "Robert and John, do your exercises!",
+       "also": [
+        "Robert and John, do exercises!",
+        "Robert and John, exercise!"
+       ]
+      },
+      {
+       "id": "t.32",
+       "type": "translate",
+       "lv": "Zonja Miller, bëni gjimnastikë!",
+       "en": "Mrs Miller, do your exercises!",
+       "also": [
+        "Mrs Miller, please do your exercises!",
+        "Mrs Miller, do exercises!"
+       ]
+      },
+      {
+       "id": "t.33",
+       "type": "translate",
+       "lv": "Bëni dy hapa dhe pastaj qëndroni në këmbë!",
+       "en": "Take two steps and then stay standing!",
+       "also": [
+        "Take two steps and then stand still!"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

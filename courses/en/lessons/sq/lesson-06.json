@@ -1,0 +1,925 @@
+{
+ "id": "lesson6",
+ "title": "Mësimi 6",
+ "subtitle": "Numrat, shumësi dhe trajtat e shumësit të emrave",
+ "intro": "Mësimi i gjashtë: numrat, shumësi, diftongjet dhe trajtat e shumësit të emrave.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogë / fjali",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There is a pencil here.",
+       "lv": "Këtu ka një laps."
+      },
+      {
+       "id": "d.2",
+       "en": "There are some knives there.",
+       "lv": "Atje ka disa thika."
+      },
+      {
+       "id": "d.3",
+       "en": "Edward takes one knife, two knives, three knives.",
+       "lv": "Edwardi merr një thikë, dy thika, tri thika."
+      },
+      {
+       "id": "d.4",
+       "en": "He puts the knives down again.",
+       "lv": "Ai i lë përsëri thikat."
+      },
+      {
+       "id": "d.5",
+       "en": "All the knives are sharp.",
+       "lv": "Të gjitha thikat janë të mprehta."
+      },
+      {
+       "id": "d.6",
+       "en": "Then he takes a knife again.",
+       "lv": "Pastaj ai merr përsëri një thikë."
+      },
+      {
+       "id": "d.7",
+       "en": "He opens the penknife.",
+       "lv": "Ai hap biçakun."
+      },
+      {
+       "id": "d.8",
+       "en": "He takes the pencil.",
+       "lv": "Ai merr lapsin."
+      },
+      {
+       "id": "d.9",
+       "en": "He sharpens the pencil.",
+       "lv": "Ai mpreh lapsin."
+      },
+      {
+       "id": "d.10",
+       "en": "He puts down the penknife.",
+       "lv": "Ai lë biçakun."
+      },
+      {
+       "id": "d.11",
+       "en": "He sits down and draws.",
+       "lv": "Ai ulet dhe vizaton."
+      },
+      {
+       "id": "d.12",
+       "en": "What is he drawing? He is drawing a key.",
+       "lv": "Çfarë po vizaton ai? Ai po vizaton një çelës."
+      },
+      {
+       "id": "d.13",
+       "en": "Grace is drawing a window and a board.",
+       "lv": "Grace po vizaton një dritare dhe një dërrasë të zezë."
+      },
+      {
+       "id": "d.14",
+       "en": "Anna is drawing a garden.",
+       "lv": "Anna po vizaton një kopsht."
+      },
+      {
+       "id": "d.15",
+       "en": "There are four spoons here.",
+       "lv": "Këtu ka katër lugë."
+      },
+      {
+       "id": "d.16",
+       "en": "There are five needles there.",
+       "lv": "Atje ka pesë gjilpëra."
+      },
+      {
+       "id": "d.17",
+       "en": "Grace comes and counts the spoons: there is one spoon; there are two, three, four spoons.",
+       "lv": "Grace vjen dhe numëron lugët: ka një lugë; ka dy, tri, katër lugë."
+      },
+      {
+       "id": "d.18",
+       "en": "Anna counts the needles: there is one needle; there are two, three, four, five needles.",
+       "lv": "Anna numëron gjilpërat: ka një gjilpërë; ka dy, tri, katër, pesë gjilpëra."
+      },
+      {
+       "id": "d.19",
+       "en": "How many needles are there here? There is one needle here. There are two, three, four needles there.",
+       "lv": "Sa gjilpëra ka këtu? Këtu ka një gjilpërë. Atje ka dy, tri, katër gjilpëra."
+      },
+      {
+       "id": "d.20",
+       "en": "There are five keys here. There are six spoons there.",
+       "lv": "Këtu ka pesë çelësa. Atje ka gjashtë lugë."
+      },
+      {
+       "id": "d.21",
+       "en": "What is this? This is a hammer. These are five hammers.",
+       "lv": "Çfarë është kjo? Ky është një çekiç. Këta janë pesë çekiçë."
+      },
+      {
+       "id": "d.22",
+       "en": "This is a lid. These are six lids.",
+       "lv": "Ky është një kapak. Këta janë gjashtë kapakë."
+      },
+      {
+       "id": "d.23",
+       "en": "This is a bucket. These are seven buckets.",
+       "lv": "Kjo është një kovë. Këto janë shtatë kova."
+      },
+      {
+       "id": "d.24",
+       "en": "This is a plate. These are eight plates.",
+       "lv": "Kjo është një pjatë. Këto janë tetë pjata."
+      },
+      {
+       "id": "d.25",
+       "en": "This is a car. These are nine cars.",
+       "lv": "Kjo është një makinë. Këto janë nëntë makina."
+      },
+      {
+       "id": "d.26",
+       "en": "This is a sledge. These are ten sledges.",
+       "lv": "Kjo është një slitë. Këto janë dhjetë slita."
+      },
+      {
+       "id": "d.27",
+       "en": "What are the things like?",
+       "lv": "Si janë sendet?"
+      },
+      {
+       "id": "d.28",
+       "en": "The hammer is small. The hammers are small.",
+       "lv": "Çekiçi është i vogël. Çekiçët janë të vegjël."
+      },
+      {
+       "id": "d.29",
+       "en": "The lid is big. The lids are big.",
+       "lv": "Kapaku është i madh. Kapakët janë të mëdhenj."
+      },
+      {
+       "id": "d.30",
+       "en": "The bucket is full. The buckets are full.",
+       "lv": "Kova është plot. Kovat janë plot."
+      },
+      {
+       "id": "d.31",
+       "en": "The plate is empty. The plates are empty.",
+       "lv": "Pjata është bosh. Pjatat janë bosh."
+      },
+      {
+       "id": "d.32",
+       "en": "The car is heavy. The cars are heavy.",
+       "lv": "Makina është e rëndë. Makinat janë të rënda."
+      },
+      {
+       "id": "d.33",
+       "en": "The sledge is light. The sledges are light.",
+       "lv": "Slita është e lehtë. Slitat janë të lehta."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "there is, there are",
+       "lv": "ka, ndodhet",
+       "ipa": "dhear iz, dhear a:"
+      },
+      {
+       "id": "v.3",
+       "en": "some",
+       "lv": "disa",
+       "ipa": "sam"
+      },
+      {
+       "id": "v.4",
+       "en": "put down",
+       "lv": "lë",
+       "ipa": "put daun"
+      },
+      {
+       "id": "v.5",
+       "en": "again",
+       "lv": "përsëri",
+       "ipa": "ëGEN"
+      },
+      {
+       "id": "v.6",
+       "en": "open",
+       "lv": "hap",
+       "ipa": "OUpën"
+      },
+      {
+       "id": "v.7",
+       "en": "the penknife",
+       "lv": "biçak",
+       "ipa": "dhë PENnajf"
+      },
+      {
+       "id": "v.8",
+       "en": "sharpen",
+       "lv": "mpreh",
+       "ipa": "SHA:pën"
+      },
+      {
+       "id": "v.9",
+       "en": "he sharpens",
+       "lv": "ai mpreh",
+       "ipa": "hi: SHA:pënz"
+      },
+      {
+       "id": "v.10",
+       "en": "sit down",
+       "lv": "ulem",
+       "ipa": "sit daun"
+      },
+      {
+       "id": "v.11",
+       "en": "sits down",
+       "lv": "ulet",
+       "ipa": "sits daun"
+      },
+      {
+       "id": "v.12",
+       "en": "the key",
+       "lv": "çelës",
+       "ipa": "dhë ki:"
+      },
+      {
+       "id": "v.13",
+       "en": "the window",
+       "lv": "dritare",
+       "ipa": "dhë UINdou"
+      },
+      {
+       "id": "v.14",
+       "en": "the board",
+       "lv": "dërrasë e zezë",
+       "ipa": "dhë bo:d"
+      },
+      {
+       "id": "v.15",
+       "en": "the garden",
+       "lv": "kopsht",
+       "ipa": "dhë GA:dën"
+      },
+      {
+       "id": "v.16",
+       "en": "the spoon",
+       "lv": "lugë",
+       "ipa": "dhë spu:n"
+      },
+      {
+       "id": "v.17",
+       "en": "count",
+       "lv": "numëroj",
+       "ipa": "kaunt"
+      },
+      {
+       "id": "v.18",
+       "en": "the needle",
+       "lv": "gjilpërë",
+       "ipa": "dhë NI:dl"
+      },
+      {
+       "id": "v.19",
+       "en": "what is this?",
+       "lv": "çfarë është kjo?",
+       "ipa": "uot iz dhis"
+      },
+      {
+       "id": "v.20",
+       "en": "the hammer",
+       "lv": "çekiç",
+       "ipa": "dhë HÄma"
+      },
+      {
+       "id": "v.21",
+       "en": "the hammers",
+       "lv": "çekiçët",
+       "ipa": "dhë HÄmaz"
+      },
+      {
+       "id": "v.22",
+       "en": "the lid",
+       "lv": "kapak",
+       "ipa": "dhë lid"
+      },
+      {
+       "id": "v.23",
+       "en": "the plate",
+       "lv": "pjatë",
+       "ipa": "dhë plejt"
+      },
+      {
+       "id": "v.24",
+       "en": "the car",
+       "lv": "makinë",
+       "ipa": "dhë ka:"
+      },
+      {
+       "id": "v.25",
+       "en": "the sledge",
+       "lv": "slitë",
+       "ipa": "dhë slexh"
+      },
+      {
+       "id": "v.26",
+       "en": "the thing",
+       "lv": "send",
+       "ipa": "dhë thing"
+      },
+      {
+       "id": "v.27",
+       "en": "the things",
+       "lv": "sendet",
+       "ipa": "dhë thingz"
+      },
+      {
+       "id": "v.28",
+       "en": "what are the things like?",
+       "lv": "si janë sendet?",
+       "ipa": "uot a: dhë thingz lajk"
+      },
+      {
+       "id": "v.29",
+       "en": "full",
+       "lv": "plot",
+       "ipa": "ful"
+      },
+      {
+       "id": "v.30",
+       "en": "empty",
+       "lv": "bosh",
+       "ipa": "EMPti"
+      },
+      {
+       "id": "v.31",
+       "en": "heavy",
+       "lv": "i rëndë",
+       "ipa": "HEvi"
+      },
+      {
+       "id": "v.32",
+       "en": "light",
+       "lv": "i lehtë",
+       "ipa": "lajt"
+      },
+      {
+       "id": "v.33",
+       "en": "the bucket",
+       "lv": "kovë",
+       "ipa": "dhë BAkit"
+      },
+      {
+       "id": "v.34",
+       "en": "how many?",
+       "lv": "sa?",
+       "ipa": "hau MEni"
+      },
+      {
+       "id": "v.35",
+       "en": "how many needles?",
+       "lv": "sa gjilpëra?",
+       "ipa": "hau MEni NI:dlz"
+      },
+      {
+       "id": "v.36",
+       "en": "here, there",
+       "lv": "këtu, atje",
+       "ipa": "hia, dhea"
+      },
+      {
+       "id": "v.37",
+       "en": "all",
+       "lv": "të gjithë, të gjitha",
+       "ipa": "o:l"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Diftongjet shqiptohen në një rrokje: *five* (fajv), *plate* (plejt), *count* (kaunt), *open* (OUpën)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Shkronjat gh në fjalët *eight* (ejt) dhe *light* (lajt) nuk shqiptohen."
+      },
+      {
+       "id": "i.3",
+       "lv": "Gjatësia e zanores e ndryshon fjalën, prandaj dalloji qartë zanoret e shkurtra dhe të gjata: *lid* (lid), *needle* (NI:dl); *full* (ful), *spoon* (spu:n)."
+      },
+      {
+       "id": "i.4",
+       "lv": "-s e shumësit pas p, t, k, f shqiptohet si s: *plates* (plejts). Pas zanoreve dhe bashkëtingëlloreve të zëshme tingëllon si z: *keys* (ki:z), *spoons* (spu:nz). Mbaresa -es pas s, z, sh, ç, xh shqiptohet (iz): *benches* (BENçiz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Numrat 1–10",
+     "id": "g-num",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "one",
+       "lv": "një",
+       "ipa": "uan"
+      },
+      {
+       "id": "g1.2",
+       "en": "two",
+       "lv": "dy",
+       "ipa": "tu:"
+      },
+      {
+       "id": "g1.3",
+       "en": "three",
+       "lv": "tre, tri",
+       "ipa": "thri:"
+      },
+      {
+       "id": "g1.4",
+       "en": "four",
+       "lv": "katër",
+       "ipa": "fo:"
+      },
+      {
+       "id": "g1.5",
+       "en": "five",
+       "lv": "pesë",
+       "ipa": "fajv"
+      },
+      {
+       "id": "g1.6",
+       "en": "six",
+       "lv": "gjashtë",
+       "ipa": "siks"
+      },
+      {
+       "id": "g1.7",
+       "en": "seven",
+       "lv": "shtatë",
+       "ipa": "SEvn"
+      },
+      {
+       "id": "g1.8",
+       "en": "eight",
+       "lv": "tetë",
+       "ipa": "ejt"
+      },
+      {
+       "id": "g1.9",
+       "en": "nine",
+       "lv": "nëntë",
+       "ipa": "najn"
+      },
+      {
+       "id": "g1.10",
+       "en": "ten",
+       "lv": "dhjetë",
+       "ipa": "ten"
+      }
+     ]
+    },
+    {
+     "title": "Një: *one* dhe *a*",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Numri një është *one*, dhe ai është i njëjtë për të gjithë emrat. Kur sasia nuk ka rëndësi, thuhet *a* ose *an*. Në shqip të dyja janë “një”: *a knife* — një thikë (çfarëdo), *one knife* — një thikë e vetme."
+      },
+      {
+       "id": "g2.2",
+       "en": "one pupil",
+       "lv": "një nxënës, një nxënëse"
+      },
+      {
+       "id": "g2.3",
+       "en": "one child",
+       "lv": "një fëmijë"
+      },
+      {
+       "id": "g2.4",
+       "en": "one needle",
+       "lv": "një gjilpërë"
+      }
+     ]
+    },
+    {
+     "title": "*is* dhe *are*",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Në njëjës thuhet *is*, në shumës — *are*. Po ashtu është me *there is* dhe *there are*."
+      },
+      {
+       "id": "g3.2",
+       "en": "The pupil is small. The pupils are small.",
+       "lv": "Nxënësi është i vogël. Nxënësit janë të vegjël."
+      },
+      {
+       "id": "g3.3",
+       "en": "There is a key here. There are two keys here.",
+       "lv": "Këtu ka një çelës. Këtu ka dy çelësa."
+      }
+     ]
+    },
+    {
+     "title": "Çfarë është kjo?",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Në shqip thuhet ky, kjo, këta, këto. Në anglisht pyetet *What is this?* dhe përgjigjja në njëjës është me *This is*, në shumës me *These are*. Gjini nuk ka."
+      },
+      {
+       "id": "g4.2",
+       "en": "This is a hammer.",
+       "lv": "Ky është një çekiç."
+      },
+      {
+       "id": "g4.3",
+       "en": "This is a needle.",
+       "lv": "Kjo është një gjilpërë."
+      },
+      {
+       "id": "g4.4",
+       "en": "These are hammers.",
+       "lv": "Këta janë çekiçë."
+      },
+      {
+       "id": "g4.5",
+       "en": "These are needles.",
+       "lv": "Këto janë gjilpëra."
+      },
+      {
+       "id": "g4.6",
+       "lv": "Mund të përgjigjesh edhe me *It is* dhe *They are*: *It is a hammer.* Më shumë për *this* dhe *these* — në mësimin 9."
+      }
+     ]
+    },
+    {
+     "title": "Slita",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Fjala angleze *sledge* përdoret në njëjës dhe në shumës, si “slitë” — “slita” në shqip: *one sledge, ten sledges*."
+      }
+     ]
+    },
+    {
+     "title": "Shumësi",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Shumicës së fjalëve në shumës u shtohet -s."
+      },
+      {
+       "id": "g6.2",
+       "en": "the plate → the plates",
+       "lv": "pjata → pjatat"
+      },
+      {
+       "id": "g6.3",
+       "en": "the key → the keys",
+       "lv": "çelësi → çelësat"
+      },
+      {
+       "id": "g6.4",
+       "lv": "Pas s, x, sh dhe ch shtohet -es. Kur fjala mbaron me bashkëtingëllore dhe y, shkruhet -ies. Disa fjalë në vend të f ose fe kanë -ves."
+      },
+      {
+       "id": "g6.5",
+       "en": "the bench → the benches",
+       "lv": "banka → bankat"
+      },
+      {
+       "id": "g6.6",
+       "en": "the city → the cities",
+       "lv": "qyteti → qytetet"
+      },
+      {
+       "id": "g6.7",
+       "en": "the knife → the knives",
+       "lv": "thika → thikat"
+      },
+      {
+       "id": "g6.8",
+       "lv": "Shumësi i disa fjalëve duhet mësuar më vete."
+      },
+      {
+       "id": "g6.9",
+       "en": "the child → the children",
+       "lv": "fëmija → fëmijët"
+      },
+      {
+       "id": "g6.10",
+       "en": "the man → the men",
+       "lv": "burri → burrat"
+      },
+      {
+       "id": "g6.11",
+       "en": "the woman → the women",
+       "lv": "gruaja → gratë"
+      },
+      {
+       "id": "g6.12",
+       "lv": "*a* dhe *an* nuk përdoren në shumës: *This is a car. — These are cars.*"
+      }
+     ]
+    },
+    {
+     "title": "Sa?",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*how many?* përdoret për të gjithë emrat që mund të numërohen. Pas saj vjen shumësi."
+      },
+      {
+       "id": "g7.2",
+       "en": "How many plates?",
+       "lv": "Sa pjata?"
+      },
+      {
+       "id": "g7.3",
+       "en": "How many needles?",
+       "lv": "Sa gjilpëra?"
+      }
+     ]
+    },
+    {
+     "title": "*sit down* — ulem",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g8.0",
+       "lv": "*sit* është rri ulur, *sit down* — ulem. Fjala “vetja” në anglisht këtu nuk thuhet."
+      },
+      {
+       "id": "g8.1",
+       "en": "I sit down",
+       "lv": "unë ulem"
+      },
+      {
+       "id": "g8.2",
+       "en": "you sit down",
+       "lv": "ti ulesh"
+      },
+      {
+       "id": "g8.3",
+       "en": "he / she sits down",
+       "lv": "ai / ajo ulet"
+      },
+      {
+       "id": "g8.4",
+       "en": "we sit down",
+       "lv": "ne ulemi"
+      },
+      {
+       "id": "g8.5",
+       "en": "you sit down",
+       "lv": "ju uleni"
+      },
+      {
+       "id": "g8.6",
+       "en": "they sit down",
+       "lv": "ata / ato ulen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaj në anglisht. Pastaj përgjigjja shihet në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Pauli merr një laps dhe vizaton.",
+       "en": "Paul takes a pencil and draws.",
+       "also": [
+        "Paul is taking a pencil and drawing.",
+        "Paul takes the pencil and draws."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Çfarë po vizaton ai?",
+       "en": "What is he drawing?",
+       "also": [
+        "What's he drawing?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ai po vizaton një kovë.",
+       "en": "He is drawing a bucket.",
+       "also": [
+        "He's drawing a bucket."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kush po vizaton një makinë?",
+       "en": "Who is drawing a car?",
+       "also": [
+        "Who's drawing a car?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Vajza po vizaton një slitë.",
+       "en": "The girl is drawing a sledge.",
+       "also": [
+        "The girl is drawing the sledge."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Sa gjilpëra ka këtu?",
+       "en": "How many needles are there here?",
+       "also": [
+        "How many needles are here?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Këtu ka gjashtë gjilpëra.",
+       "en": "There are six needles here."
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Sa pjata?",
+       "en": "How many plates?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Unë po marr tri gjilpëra.",
+       "en": "I am taking three needles.",
+       "also": [
+        "I'm taking three needles.",
+        "I take three needles."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Unë po lë dy gjilpëra.",
+       "en": "I am putting down two needles.",
+       "also": [
+        "I'm putting down two needles.",
+        "I am putting two needles down.",
+        "I put down two needles."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kush po numëron thikat dhe pjatat?",
+       "en": "Who is counting the knives and the plates?",
+       "also": [
+        "Who's counting the knives and the plates?",
+        "Who is counting the knives and plates?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ky është një kapak.",
+       "en": "This is a lid.",
+       "also": [
+        "It is a lid.",
+        "It's a lid.",
+        "That is a lid.",
+        "That's a lid."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Këta janë kapakë.",
+       "en": "These are lids.",
+       "also": [
+        "They are lids.",
+        "They're lids.",
+        "Those are lids."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Ky është një laps.",
+       "en": "This is a pencil.",
+       "also": [
+        "It is a pencil.",
+        "It's a pencil.",
+        "That is a pencil.",
+        "That's a pencil."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Këta janë lapsa.",
+       "en": "These are pencils.",
+       "also": [
+        "They are pencils.",
+        "They're pencils.",
+        "Those are pencils."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Çfarë po bën mësuesi?",
+       "en": "What is the teacher doing?",
+       "also": [
+        "What's the teacher doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Mësuesi po merr një thikë dhe po mpreh lapsin.",
+       "en": "The teacher is taking a knife and sharpening the pencil.",
+       "also": [
+        "The teacher takes a knife and sharpens the pencil.",
+        "The teacher is taking a knife and sharpening a pencil."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Çfarë është kjo?",
+       "en": "What is this?",
+       "also": [
+        "What's this?",
+        "What is that?",
+        "What's that?",
+        "What is it?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ky është një stilolaps.",
+       "en": "This is a pen.",
+       "also": [
+        "It is a pen.",
+        "It's a pen.",
+        "That is a pen.",
+        "That's a pen."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Si është stilolapsi?",
+       "en": "What is the pen like?",
+       "also": [
+        "What's the pen like?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Stilolapsi është i zi.",
+       "en": "The pen is black."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

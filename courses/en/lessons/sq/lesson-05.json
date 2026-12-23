@@ -1,0 +1,573 @@
+{
+ "id": "lesson5",
+ "title": "Mësimi 5",
+ "subtitle": "Who?, him dhe her, sit dhe një fjalë për të dyja gjinitë",
+ "intro": "Mësimi i pestë: pyetja who?, fjalët him dhe her, rri ulur dhe një fjalë e vetme për mësuesin dhe mësuesen.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogë / fjali",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is sitting and asking? The teacher is sitting and asking.",
+       "lv": "Kush rri ulur dhe po pyet? Mësuesi rri ulur dhe po pyet."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is standing and answering? The pupil is standing and answering.",
+       "lv": "Kush qëndron në këmbë dhe po përgjigjet? Nxënësi qëndron në këmbë dhe po përgjigjet."
+      },
+      {
+       "id": "d.3",
+       "en": "How is the pupil answering? The pupil is answering well.",
+       "lv": "Si po përgjigjet nxënësi? Nxënësi po përgjigjet mirë."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the teacher praising? The teacher is praising the pupil.",
+       "lv": "Kë po lavdëron mësuesi? Mësuesi po lavdëron nxënësin."
+      },
+      {
+       "id": "d.5",
+       "en": "What is the pupil like? The pupil is small.",
+       "lv": "Si është nxënësi? Nxënësi është i vogël."
+      },
+      {
+       "id": "d.6",
+       "en": "Is the pupil small or big? He is small.",
+       "lv": "A është nxënësi i vogël apo i madh? Ai është i vogël."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the teacher asking? She is asking the pupil.",
+       "lv": "Kë po pyet mësuesja? Ajo po pyet nxënësen."
+      },
+      {
+       "id": "d.8",
+       "en": "How is the pupil answering? She is answering badly.",
+       "lv": "Si po përgjigjet nxënësja? Ajo po përgjigjet keq."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the teacher doing? She is scolding the pupil.",
+       "lv": "Çfarë po bën mësuesja? Ajo po qorton nxënësen."
+      },
+      {
+       "id": "d.10",
+       "en": "The pupil is not small; she is big.",
+       "lv": "Nxënësja nuk është e vogël, ajo është e madhe."
+      },
+      {
+       "id": "d.11",
+       "en": "A child is playing. The child is good.",
+       "lv": "Një fëmijë po luan. Fëmija është i bindur."
+      },
+      {
+       "id": "d.12",
+       "en": "The mother loves the child. The father praises the child.",
+       "lv": "Nëna e do fëmijën. Babai e lavdëron fëmijën."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sit",
+       "lv": "rri ulur",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.2",
+       "en": "ask",
+       "lv": "pyes",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "v.3",
+       "en": "the teacher",
+       "lv": "mësues, mësuese",
+       "ipa": "dhë TI:ça"
+      },
+      {
+       "id": "v.4",
+       "en": "well",
+       "lv": "mirë",
+       "ipa": "uel"
+      },
+      {
+       "id": "v.5",
+       "en": "who?",
+       "lv": "kush? kë? kujt? (për njerëz)",
+       "ipa": "hu:"
+      },
+      {
+       "id": "v.6",
+       "en": "praise",
+       "lv": "lavdëroj",
+       "ipa": "prejz"
+      },
+      {
+       "id": "v.7",
+       "en": "the pupil",
+       "lv": "nxënës, nxënëse",
+       "ipa": "dhë PJU:pl"
+      },
+      {
+       "id": "v.8",
+       "en": "small",
+       "lv": "i vogël",
+       "ipa": "smo:l"
+      },
+      {
+       "id": "v.9",
+       "en": "big",
+       "lv": "i madh",
+       "ipa": "big"
+      },
+      {
+       "id": "v.10",
+       "en": "him",
+       "lv": "atë, atij (për burrë ose djalë)",
+       "ipa": "him"
+      },
+      {
+       "id": "v.11",
+       "en": "her",
+       "lv": "atë, asaj (për grua ose vajzë)",
+       "ipa": "hë:"
+      },
+      {
+       "id": "v.12",
+       "en": "badly",
+       "lv": "keq",
+       "ipa": "BÄDli"
+      },
+      {
+       "id": "v.13",
+       "en": "scold",
+       "lv": "qortoj",
+       "ipa": "skould"
+      },
+      {
+       "id": "v.14",
+       "en": "or",
+       "lv": "ose, apo",
+       "ipa": "o:"
+      },
+      {
+       "id": "v.15",
+       "en": "the child",
+       "lv": "fëmijë",
+       "ipa": "dhë çajld"
+      },
+      {
+       "id": "v.16",
+       "en": "good",
+       "lv": "i mirë; i bindur",
+       "ipa": "gud"
+      },
+      {
+       "id": "v.17",
+       "en": "the mother",
+       "lv": "nënë",
+       "ipa": "dhë MAdha"
+      },
+      {
+       "id": "v.18",
+       "en": "love",
+       "lv": "dua",
+       "ipa": "lav"
+      },
+      {
+       "id": "v.19",
+       "en": "the father",
+       "lv": "baba",
+       "ipa": "dhë FA:dha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Në emrat me dy rrokje zakonisht theksohet rrokja e parë: *teacher* (TI:ça), *pupil* (PJU:pl), *mother* (MAdha)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Shkronjat ch zakonisht shqiptohen si ç e shqipes: *teacher* (TI:ça), *child* (çajld)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Në fjalët *mother* dhe *father* shkronjat th shqiptohen me zë, si dh: (MAdha), (FA:dha). Fundorja -er në shqiptimin britanik është zanore e shkurtër, e patheksuar, pa r."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Kush? Kë? Kujt?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Në shqip kryefjala u përgjigjet pyetjeve kush? ose çfarë?, kurse kundrinori pyetjeve kë?, çfarë? ose kujt?."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Në anglisht për njerëz në të gjitha këto raste pyetet me *who?*, për sende — me *what?*. Në gjuhën e shkruar zyrtare, në vend të “kë?” dhe “kujt?” mund të jetë edhe *whom?*."
+      },
+      {
+       "id": "g1.3",
+       "en": "Who is asking? — The teacher.",
+       "lv": "Kush po pyet? — Mësuesi."
+      },
+      {
+       "id": "g1.4",
+       "en": "Who is the teacher praising? — The pupil.",
+       "lv": "Kë po lavdëron mësuesi? — Nxënësin."
+      },
+      {
+       "id": "g1.5",
+       "en": "What is the teacher taking? — A book.",
+       "lv": "Çfarë po merr mësuesi? — Një libër."
+      },
+      {
+       "id": "g1.6",
+       "lv": "Dallimin e tregon rendi i fjalëve. Kur *who* do të thotë “kush?”, folja vjen menjëherë. Kur *who* do të thotë “kë?” ose “kujt?”, duhet *is*, *are*, *do* ose *does* dhe pastaj veta."
+      },
+      {
+       "id": "g1.7",
+       "en": "Who loves the child? — The mother.",
+       "lv": "Kush e do fëmijën? — Nëna."
+      },
+      {
+       "id": "g1.8",
+       "en": "Who does the mother love? — The child.",
+       "lv": "Kë do nëna? — Fëmijën."
+      }
+     ]
+    },
+    {
+     "title": "2. *him*, *her*, *it*",
+     "id": "g-him",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Emri pas foljes nuk ndryshon, kurse fjalët *he* dhe *she* ndryshojnë: *he* → *him*, *she* → *her*. Për sendet edhe këtu thuhet *it*."
+      },
+      {
+       "id": "g2.2",
+       "en": "The father praises him.",
+       "lv": "Babai e lavdëron atë. (djalin)"
+      },
+      {
+       "id": "g2.3",
+       "en": "The mother loves her.",
+       "lv": "Nëna e do atë. (vajzën)"
+      },
+      {
+       "id": "g2.4",
+       "en": "The father takes it.",
+       "lv": "Babai e merr atë. (librin)"
+      }
+     ]
+    },
+    {
+     "title": "3. *sit* — rri ulur",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I sit",
+       "lv": "unë rri ulur"
+      },
+      {
+       "id": "g3.2",
+       "en": "you sit",
+       "lv": "ti rri ulur"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she sits",
+       "lv": "ai / ajo rri ulur"
+      },
+      {
+       "id": "g3.4",
+       "en": "we sit",
+       "lv": "ne rrimë ulur"
+      },
+      {
+       "id": "g3.5",
+       "en": "you sit",
+       "lv": "ju rrini ulur"
+      },
+      {
+       "id": "g3.6",
+       "en": "they sit",
+       "lv": "ata / ato rrinë ulur"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Kur dikush rri ulur pikërisht tani, thuhet: *I am sitting*, *she is sitting*. Para -ing shkruhen dy t."
+      }
+     ]
+    },
+    {
+     "title": "4. *ask* — pyes",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Si në shqip (“pyes dikë”), në anglisht njeriu vihet menjëherë pas *ask*, pa *to*."
+      },
+      {
+       "id": "g4.2",
+       "en": "Who is the teacher asking?",
+       "lv": "Kë po pyet mësuesi?"
+      },
+      {
+       "id": "g4.3",
+       "en": "The teacher is asking the pupil.",
+       "lv": "Mësuesi po pyet nxënësin."
+      }
+     ]
+    },
+    {
+     "title": "5. Një fjalë për të dyja gjinitë",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Shumë fjalë për njerëzit kanë një trajtë të vetme për burrat dhe gratë. Për kë bëhet fjalë, kuptohet nga *he* ose *she*."
+      },
+      {
+       "id": "g5.2",
+       "en": "the teacher",
+       "lv": "mësues, mësuese"
+      },
+      {
+       "id": "g5.3",
+       "en": "the pupil",
+       "lv": "nxënës, nxënëse"
+      },
+      {
+       "id": "g5.4",
+       "en": "the boy, the girl",
+       "lv": "djali, vajza — këtu fjalët janë të ndryshme"
+      }
+     ]
+    },
+    {
+     "title": "6. *well* dhe *good*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*well* dhe *badly* i përgjigjen pyetjes si? (për veprimin): *She answers well.* — Ajo përgjigjet mirë. *good* dhe *bad* i përgjigjen pyetjes si është? (për njeriun ose sendin): *a good pupil* — një nxënës i mirë."
+      },
+      {
+       "id": "g6.2",
+       "lv": "Për një fëmijë *good* do të thotë edhe “i bindur”. Mund të thuhet edhe *well-behaved* — i bindur, i edukuar mirë."
+      }
+     ]
+    },
+    {
+     "title": "7. Rendi i fjalëve",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Në fjalinë dëftore zakonisht: kryefjala — folja — pjesa tjetër. Fjala *then* mund të vihet në fillim të fjalisë ose para foljes."
+      },
+      {
+       "id": "g7.2",
+       "en": "Then the girl goes out and works.",
+       "lv": "Pastaj vajza del jashtë dhe punon."
+      },
+      {
+       "id": "g7.3",
+       "en": "The girl then goes out and works.",
+       "lv": "Vajza pastaj del jashtë dhe punon."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaj në anglisht. Pastaj përgjigjja shihet në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kë do babai? (njeri)",
+       "en": "Who does the father love?",
+       "also": [
+        "Whom does the father love?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Kë po lavdëron mësuesja? (njeri)",
+       "en": "Who is the teacher praising?",
+       "also": [
+        "Whom is the teacher praising?",
+        "Who's the teacher praising?",
+        "Who does the teacher praise?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Çfarë po merr ti?",
+       "en": "What are you taking?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Kë po pyet ti?",
+       "en": "Who are you asking?",
+       "also": [
+        "Whom are you asking?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kë po qorton mësuesi? (njeri)",
+       "en": "Who is the teacher scolding?",
+       "also": [
+        "Whom is the teacher scolding?",
+        "Who's the teacher scolding?",
+        "Who does the teacher scold?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Mësuesi po pyet nxënësin.",
+       "en": "The teacher is asking the pupil.",
+       "also": [
+        "The teacher asks the pupil."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Si po përgjigjet nxënësi?",
+       "en": "How is the pupil answering?",
+       "also": [
+        "How does the pupil answer?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nxënësi po përgjigjet keq.",
+       "en": "The pupil is answering badly.",
+       "also": [
+        "The pupil answers badly."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "A po përgjigjet keq nxënësja?",
+       "en": "Is the pupil answering badly?",
+       "also": [
+        "Does the pupil answer badly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Jo, nxënësja nuk po përgjigjet keq, ajo po përgjigjet mirë.",
+       "en": "No, the pupil is not answering badly; she is answering well.",
+       "also": [
+        "No, the pupil isn't answering badly; she's answering well."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Vajza po merr stilolapsin, lapsin dhe thikën.",
+       "en": "The girl is taking the pen, the pencil and the knife.",
+       "also": [
+        "The girl is taking a pen, a pencil and a knife.",
+        "The girl takes the pen, the pencil and the knife."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ajo po lë thikën dhe stilolapsin.",
+       "en": "She is putting down the knife and the pen.",
+       "also": [
+        "She's putting down the knife and the pen.",
+        "She is putting the knife and the pen down.",
+        "She puts down the knife and the pen."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Vajza del jashtë dhe punon.",
+       "en": "The girl goes out and works.",
+       "also": [
+        "The girl is going out and working.",
+        "The girl goes outside and works."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Si është fëmija?",
+       "en": "What is the child like?",
+       "also": [
+        "What's the child like?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Fëmija është i bindur.",
+       "en": "The child is good.",
+       "also": [
+        "The child is well-behaved."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Babai dhe nëna e duan fëmijën.",
+       "en": "The father and the mother love the child.",
+       "also": [
+        "The father and mother love the child."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,591 @@
+{
+ "id": "lesson3",
+ "title": "Mësimi 3",
+ "subtitle": "Dialogë, fjalë, shqiptim, gramatikë dhe përkthim",
+ "intro": "Mësimi i tretë: dialogë, fjalë, shqiptim, gramatikë dhe përkthim.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogë / fjali",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is doing sums and drawing? We are doing sums and drawing.",
+       "lv": "Kush po llogarit dhe po vizaton? Ne po llogaritim dhe po vizatojmë."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is coming? Paul and Anna are coming.",
+       "lv": "Kush po vjen? Pauli dhe Anna po vijnë."
+      },
+      {
+       "id": "d.3",
+       "en": "What is here? There is a table here.",
+       "lv": "Çfarë ka këtu? Këtu ka një tryezë."
+      },
+      {
+       "id": "d.4",
+       "en": "What is there? There is a bench there.",
+       "lv": "Çfarë ka atje? Atje ka një bankë."
+      },
+      {
+       "id": "d.5",
+       "en": "What is here? There is a book here.",
+       "lv": "Çfarë ka këtu? Këtu ka një libër."
+      },
+      {
+       "id": "d.6",
+       "en": "What is there? There is an exercise book there.",
+       "lv": "Çfarë ka atje? Atje ka një fletore."
+      },
+      {
+       "id": "d.7",
+       "en": "What is hanging here? A picture is hanging here.",
+       "lv": "Çfarë varet këtu? Këtu varet një pikturë."
+      },
+      {
+       "id": "d.8",
+       "en": "What is hanging there? A board is hanging there.",
+       "lv": "Çfarë varet atje? Atje varet një dërrasë e zezë."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the book like? The book is thick.",
+       "lv": "Si është libri? Libri është i trashë."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the exercise book like? The exercise book is thin.",
+       "lv": "Si është fletorja? Fletorja është e hollë."
+      },
+      {
+       "id": "d.11",
+       "en": "What is the bench like? The bench is low.",
+       "lv": "Si është banka? Banka është e ulët."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the table like? The table is high.",
+       "lv": "Si është tryeza? Tryeza është e lartë."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who",
+       "lv": "kush (për njerëz)",
+       "ipa": "hu:"
+      },
+      {
+       "id": "v.2",
+       "en": "what",
+       "lv": "çfarë (për sende)",
+       "ipa": "uot"
+      },
+      {
+       "id": "v.3",
+       "en": "here",
+       "lv": "këtu",
+       "ipa": "hia"
+      },
+      {
+       "id": "v.4",
+       "en": "there",
+       "lv": "atje",
+       "ipa": "dhea"
+      },
+      {
+       "id": "v.5",
+       "en": "the table",
+       "lv": "tryezë",
+       "ipa": "dhë TEJbl"
+      },
+      {
+       "id": "v.6",
+       "en": "a table",
+       "lv": "tryezë",
+       "ipa": "ë TEJbl"
+      },
+      {
+       "id": "v.7",
+       "en": "the bench",
+       "lv": "bankë",
+       "ipa": "dhë benç"
+      },
+      {
+       "id": "v.8",
+       "en": "a bench",
+       "lv": "bankë",
+       "ipa": "ë benç"
+      },
+      {
+       "id": "v.9",
+       "en": "there is",
+       "lv": "ka, ndodhet",
+       "ipa": "dhear iz"
+      },
+      {
+       "id": "v.10",
+       "en": "is there a book here?",
+       "lv": "a ka një libër këtu?",
+       "ipa": "iz dhear ë buk hia"
+      },
+      {
+       "id": "v.11",
+       "en": "the book",
+       "lv": "libër",
+       "ipa": "dhë buk"
+      },
+      {
+       "id": "v.12",
+       "en": "a book",
+       "lv": "libër",
+       "ipa": "ë buk"
+      },
+      {
+       "id": "v.13",
+       "en": "hang",
+       "lv": "varem",
+       "ipa": "häng"
+      },
+      {
+       "id": "v.14",
+       "en": "hangs",
+       "lv": "varet",
+       "ipa": "hängz"
+      },
+      {
+       "id": "v.15",
+       "en": "the picture",
+       "lv": "pikturë",
+       "ipa": "dhë PIKça"
+      },
+      {
+       "id": "v.16",
+       "en": "a picture",
+       "lv": "pikturë",
+       "ipa": "ë PIKça"
+      },
+      {
+       "id": "v.17",
+       "en": "the board",
+       "lv": "dërrasë e zezë",
+       "ipa": "dhë bo:d"
+      },
+      {
+       "id": "v.18",
+       "en": "a board",
+       "lv": "dërrasë e zezë",
+       "ipa": "ë bo:d"
+      },
+      {
+       "id": "v.19",
+       "en": "what is it like?",
+       "lv": "si është ai? si është ajo?",
+       "ipa": "uot iz it lajk"
+      },
+      {
+       "id": "v.20",
+       "en": "is",
+       "lv": "është",
+       "ipa": "iz"
+      },
+      {
+       "id": "v.21",
+       "en": "thick",
+       "lv": "i trashë",
+       "ipa": "thik"
+      },
+      {
+       "id": "v.22",
+       "en": "the exercise book",
+       "lv": "fletore",
+       "ipa": "dhi: EKsësajz buk"
+      },
+      {
+       "id": "v.23",
+       "en": "an exercise book",
+       "lv": "fletore",
+       "ipa": "ën EKsësajz buk"
+      },
+      {
+       "id": "v.24",
+       "en": "thin",
+       "lv": "i hollë",
+       "ipa": "thin"
+      },
+      {
+       "id": "v.25",
+       "en": "low",
+       "lv": "i ulët",
+       "ipa": "lou"
+      },
+      {
+       "id": "v.26",
+       "en": "high",
+       "lv": "i lartë",
+       "ipa": "haj"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Shkronjat th kanë dy tinguj, dhe shqipja i ka të dy. Në të dyja rastet maja e gjuhës prek dhëmbët e sipërm. Pa zë, si th në “thikë”: *thick* (thik), *thin* (thin). Me zë, si dh në “dhomë”: *the* (dhë), *there* (dhea)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Shkronja h në fillim të fjalës zakonisht shqiptohet: *here* (hia), *hang* (häng). Në fjalën *who* shkronja w nuk shqiptohet: (hu:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Shkronjat gh në fjalën *high* nuk shqiptohen: (haj)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Shkronja r në fund të fjalës dhe para bashkëtingëllores nuk dëgjohet në shqiptimin britanik: *here* (hia), *board* (bo:d). Kur fjala tjetër fillon me zanore, r dëgjohet: *there is* (dhear iz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Kryefjala",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Kryefjala u përgjigjet pyetjeve *who?* ose *what?*. Me *who* pyetet për njerëz, me *what* — për sende."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is singing? — She is singing.",
+       "lv": "Kush po këndon? — Ajo po këndon."
+      },
+      {
+       "id": "g1.3",
+       "en": "What is here? — There is a book here.",
+       "lv": "Çfarë ka këtu? — Këtu ka një libër."
+      }
+     ]
+    },
+    {
+     "title": "2. Nyjat",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Në anglisht emrat nuk kanë gjini. Para emrit zakonisht qëndron nyja. Nyja e shquar është *the*, nyja e pashquar — *a* ose *an*. Në shqip shquarsinë e tregon mbaresa: “libër” — “libri”."
+      },
+      {
+       "id": "g2.2",
+       "en": "the book — the books",
+       "lv": "nyja e shquar: libri — librat"
+      },
+      {
+       "id": "g2.3",
+       "en": "the table — the tables",
+       "lv": "nyja e shquar: tryeza — tryezat"
+      },
+      {
+       "id": "g2.4",
+       "en": "a book — some books",
+       "lv": "nyja e pashquar: një libër — disa libra"
+      },
+      {
+       "id": "g2.5",
+       "en": "an exercise book — some exercise books",
+       "lv": "*an* përdoret para zanores: një fletore — disa fletore"
+      },
+      {
+       "id": "g2.6",
+       "lv": "*a* dhe *an* përdoren vetëm në njëjës. Më shumë për nyjat — në faqen e gramatikës “Nyjat”."
+      }
+     ]
+    },
+    {
+     "title": "3. Emrat e përveçëm",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Para emrave të njerëzve nyja nuk përdoret."
+      },
+      {
+       "id": "g3.2",
+       "en": "Jack is playing, but Mary is singing.",
+       "lv": "Jacku po luan, por Mary po këndon."
+      }
+     ]
+    },
+    {
+     "title": "4. Vendi i foljes",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Në fjalinë dëftore vjen së pari kryefjala, pastaj folja. Fjalët *here* dhe *there* — këtu dhe atje — zakonisht vihen në fund të fjalisë."
+      },
+      {
+       "id": "g4.2",
+       "en": "A picture is hanging here.",
+       "lv": "Këtu varet një pikturë."
+      },
+      {
+       "id": "g4.3",
+       "en": "The picture is hanging here.",
+       "lv": "Piktura varet këtu."
+      }
+     ]
+    },
+    {
+     "title": "5. *there is* dhe *there are*",
+     "id": "g-there",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Në shqip thuhet që një send ndodhet ose është diku, ose thjesht “ka”. Në anglisht zakonisht thuhet *there is* — ka, ndodhet."
+      },
+      {
+       "id": "g5.2",
+       "en": "There is a table here.",
+       "lv": "Këtu ka një tryezë."
+      },
+      {
+       "id": "g5.3",
+       "en": "There is a book here.",
+       "lv": "Këtu ka një libër."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Fjala *there* në fillim të fjalisë nuk do të thotë “atje”. Kur duam të themi “atje”, në fund të fjalisë vihet edhe një *there*: *There is a bench there.* — Atje ka një bankë."
+      },
+      {
+       "id": "g5.5",
+       "lv": "Kur sendi varet, mund të thuhet *is hanging*."
+      },
+      {
+       "id": "g5.6",
+       "en": "A board is hanging there.",
+       "lv": "Atje varet një dërrasë e zezë."
+      },
+      {
+       "id": "g5.7",
+       "lv": "Pas *there is* zakonisht përdoret *a* ose *an*, jo *the*. Në shumës thuhet *there are*: *There are two books here.* — Këtu ka dy libra."
+      },
+      {
+       "id": "g5.8",
+       "lv": "Në pyetje *is* dhe *are* janë në vendin e parë: *Is there a book here?* — A ka këtu një libër?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaj në anglisht çfarë po ndodh pikërisht tani. Pastaj përgjigjja shihet në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "A po llogarit ti?",
+       "en": "Are you doing sums?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Jo, unë nuk po llogaris, unë po vizatoj.",
+       "en": "No, I am not doing sums; I am drawing.",
+       "also": [
+        "No, I'm not doing sums; I'm drawing."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Çfarë ka atje? (send)",
+       "en": "What is there?",
+       "also": [
+        "What's there?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Atje ka një tryezë.",
+       "en": "There is a table there.",
+       "also": [
+        "There's a table there."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Çfarë ka këtu? (send)",
+       "en": "What is here?",
+       "also": [
+        "What's here?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Këtu ka një libër.",
+       "en": "There is a book here.",
+       "also": [
+        "There's a book here.",
+        "Here is a book.",
+        "Here's a book."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "A është libri i hollë?",
+       "en": "Is the book thin?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Jo, libri është i trashë.",
+       "en": "No, the book is thick."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Çfarë është e hollë?",
+       "en": "What is thin?",
+       "also": [
+        "What's thin?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Fletorja është e hollë.",
+       "en": "The exercise book is thin."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Si është banka?",
+       "en": "What is the bench like?",
+       "also": [
+        "What's the bench like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Banka është e ulët.",
+       "en": "The bench is low."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Si është tryeza?",
+       "en": "What is the table like?",
+       "also": [
+        "What's the table like?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Tryeza është e lartë.",
+       "en": "The table is high."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "A ka atje një fletore?",
+       "en": "Is there an exercise book there?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Po, atje ka një fletore.",
+       "en": "Yes, there is an exercise book there.",
+       "also": [
+        "Yes, there's an exercise book there."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "A po vjen Pauli?",
+       "en": "Is Paul coming?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Jo, Pauli nuk po vjen, ai qëndron në këmbë.",
+       "en": "No, Paul is not coming; he is standing.",
+       "also": [
+        "No, Paul isn't coming; he's standing."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Çfarë varet këtu?",
+       "en": "What is hanging here?",
+       "also": [
+        "What's hanging here?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Këtu varet një pikturë.",
+       "en": "A picture is hanging here.",
+       "also": [
+        "There is a picture hanging here.",
+        "There's a picture hanging here."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Çfarë varet atje?",
+       "en": "What is hanging there?",
+       "also": [
+        "What's hanging there?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Atje varet një dërrasë e zezë.",
+       "en": "A board is hanging there.",
+       "also": [
+        "There is a board hanging there.",
+        "There's a board hanging there."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

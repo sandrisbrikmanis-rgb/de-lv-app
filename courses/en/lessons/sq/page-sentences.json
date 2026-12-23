@@ -1,0 +1,352 @@
+{
+ "id": "pageSentences",
+ "title": "Ndërtimi i fjalisë",
+ "subtitle": "Rendi i fjalëve, pyetja, not",
+ "intro": "Në fjalinë angleze rendi i fjalëve është i rreptë: së pari ai që vepron, pastaj folja, pastaj pjesa tjetër. Pyetja dhe mohimi kanë nevojë për një fjalë ndihmëse: *am*, *is*, *are* ose *do*, *does*.",
+ "sections": [
+  {
+   "key": "kartiba",
+   "title": "Rendi i fjalëve",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.0",
+       "lv": "Kush vepron? + folja + kë? çfarë? + ku? ose kur? Mbaresat e emrave nuk tregojnë kush çfarë bën, prandaj fjalët nuk mund të ndërrojnë vend lirisht."
+      },
+      {
+       "id": "k.1",
+       "en": "Mary is singing.",
+       "lv": "Mary po këndon."
+      },
+      {
+       "id": "k.2",
+       "en": "Paul is drawing a house.",
+       "lv": "Pauli po vizaton një shtëpi."
+      },
+      {
+       "id": "k.3",
+       "en": "Paul sees Mary.",
+       "lv": "Pauli e sheh Maryn."
+      },
+      {
+       "id": "k.4",
+       "en": "Mary sees Paul.",
+       "lv": "Mary e sheh Paulin."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautajums",
+   "title": "Pyetja me *am*, *is*, *are*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "*am*, *is* ose *are* vihen para atij që vepron. Një fjalë të veçantë si “a” e shqipes anglishtja nuk ka."
+      },
+      {
+       "id": "j.1",
+       "en": "You are coming.",
+       "lv": "Ti po vjen."
+      },
+      {
+       "id": "j.2",
+       "en": "Are you coming?",
+       "lv": "A po vjen ti?"
+      },
+      {
+       "id": "j.3",
+       "en": "He is singing.",
+       "lv": "Ai po këndon."
+      },
+      {
+       "id": "j.4",
+       "en": "Is he singing?",
+       "lv": "A po këndon ai?"
+      },
+      {
+       "id": "j.5",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "A qëndron ti në këmbë? Po, unë qëndroj në këmbë."
+      },
+      {
+       "id": "j.6",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "A po shkoni ju? Po, ne po shkojmë."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "do",
+   "title": "Pyetja me *do*, *does*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "Në të tashmen e thjeshtë (shpesh, gjithmonë, në përgjithësi) pyetja fillon me *do*, por kur veta është *he*, *she* ose *it*, fillon me *does*. Folja atëherë është pa -s."
+      },
+      {
+       "id": "d.1",
+       "en": "You sing.",
+       "lv": "Ti këndon."
+      },
+      {
+       "id": "d.2",
+       "en": "Do you sing?",
+       "lv": "A këndon ti?"
+      },
+      {
+       "id": "d.3",
+       "en": "He works.",
+       "lv": "Ai punon."
+      },
+      {
+       "id": "d.4",
+       "en": "Does he work?",
+       "lv": "A punon ai?"
+      },
+      {
+       "id": "d.5",
+       "lv": "*am*, *is*, *are* dhe *do*, *does* nuk përdoren bashkë në një pyetje: *Are you singing?* ose *Do you sing?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "persona",
+   "title": "Veta nuk mund të lihet jashtë",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.0",
+       "lv": "Në shqip mund të thuash “Po këndoj”. Në anglisht *I*, *you*, *he* … duhen thënë (përveçse në urdhërore), sepse trajta e foljes nuk e tregon vetën."
+      },
+      {
+       "id": "i.1",
+       "en": "I am singing.",
+       "lv": "Unë po këndoj."
+      },
+      {
+       "id": "i.2",
+       "en": "Are you coming?",
+       "lv": "A po vjen ti?"
+      },
+      {
+       "id": "i.3",
+       "en": "He is singing, but she is working.",
+       "lv": "Ai po këndon, por ajo po punon."
+      },
+      {
+       "id": "i.4",
+       "en": "It is raining.",
+       "lv": "Po bie shi. Edhe këtu duhet *it*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "jautvardi",
+   "title": "Pyetjet me fjalë pyetëse",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "q.0",
+       "lv": "Fjala pyetëse (*what*, *who*, *where* …) është në fillim fare. Pas saj vjen i njëjti rend si në pyetjet e tjera."
+      },
+      {
+       "id": "q.1",
+       "en": "What are you doing?",
+       "lv": "Çfarë po bën ti?"
+      },
+      {
+       "id": "q.2",
+       "en": "What is he doing?",
+       "lv": "Çfarë po bën ai?"
+      },
+      {
+       "id": "q.3",
+       "en": "What is she doing?",
+       "lv": "Çfarë po bën ajo?"
+      },
+      {
+       "id": "q.4",
+       "en": "What are they doing?",
+       "lv": "Çfarë po bëjnë ata?"
+      },
+      {
+       "id": "q.5",
+       "en": "Where do you work?",
+       "lv": "Ku punon ti?"
+      },
+      {
+       "id": "q.6",
+       "en": "Who is singing?",
+       "lv": "Kush po këndon?"
+      },
+      {
+       "id": "q.7",
+       "lv": "Kur *who* do të thotë “kush?”, *do* dhe *does* nuk duhen: *Who works here?* — Kush punon këtu?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "noliegums",
+   "title": "Mohimi me *not*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.0",
+       "lv": "*not* qëndron pas *am*, *is*, *are*. Në të tashmen e thjeshtë para foljes thuhet *do not* ose *does not*."
+      },
+      {
+       "id": "n.1",
+       "en": "I am not playing.",
+       "lv": "Unë nuk po luaj (tani)."
+      },
+      {
+       "id": "n.2",
+       "en": "Paul is not asking.",
+       "lv": "Pauli nuk po pyet."
+      },
+      {
+       "id": "n.3",
+       "en": "He is not coming.",
+       "lv": "Ai nuk po vjen."
+      },
+      {
+       "id": "n.4",
+       "en": "They are not singing.",
+       "lv": "Ata / ato nuk po këndojnë."
+      },
+      {
+       "id": "n.5",
+       "en": "I do not play.",
+       "lv": "Unë nuk luaj (në përgjithësi)."
+      },
+      {
+       "id": "n.6",
+       "en": "He does not work here.",
+       "lv": "Ai nuk punon këtu."
+      },
+      {
+       "id": "n.7",
+       "lv": "Në bisedë thuhet shkurt: *isn't*, *aren't*, *don't*, *doesn't*. *I am not* shkurtohet ndryshe: *I'm not*."
+      },
+      {
+       "id": "n.8",
+       "lv": "“jo” është *no*, kurse “nuk” është *not*: *Are you playing? No, I am not playing.* — A po luan ti? Jo, unë nuk po luaj."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "isi",
+   "title": "Përgjigjet e shkurtra",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "Në anglisht shpesh përgjigjja është e shkurtër, por jo vetëm me *yes* ose *no*. Përsëritet veta dhe fjala ndihmëse."
+      },
+      {
+       "id": "a.1",
+       "en": "Are you coming? Yes, I am.",
+       "lv": "A po vjen ti? Po."
+      },
+      {
+       "id": "a.2",
+       "en": "Is he working? No, he is not.",
+       "lv": "A po punon ai? Jo."
+      },
+      {
+       "id": "a.3",
+       "en": "Do you sing? Yes, I do.",
+       "lv": "A këndon ti? Po."
+      },
+      {
+       "id": "a.4",
+       "en": "Does she draw? No, she does not.",
+       "lv": "A vizaton ajo? Jo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "l2",
+   "title": "Fjali nga mësimi 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "A po luan ti? Jo, unë nuk po luaj, unë po punoj."
+      },
+      {
+       "id": "t.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Pauli nuk po pyet, ai po punon."
+      },
+      {
+       "id": "t.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "A po punon ti? Jo, unë nuk po punoj, unë po këndoj."
+      },
+      {
+       "id": "t.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Çfarë po bën Pauli? Ai po luan."
+      },
+      {
+       "id": "t.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Çfarë po bën Mary? Ajo po këndon."
+      },
+      {
+       "id": "t.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Pauli po luan, por Mary po këndon."
+      },
+      {
+       "id": "t.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "A po këndoni ju? Jo, ne nuk po këndojmë, ne po punojmë."
+      },
+      {
+       "id": "t.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Çfarë po bëjnë Pauli dhe Mary? Ata po pyesin. Ata nuk po përgjigjen."
+      },
+      {
+       "id": "t.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Kush po punon? Ne po punojmë. Ne po llogaritim dhe po vizatojmë."
+      },
+      {
+       "id": "t.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Ata po vijnë, po pyesin, po përgjigjen, po punojnë, po luajnë, po këndojnë dhe po shkojnë."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

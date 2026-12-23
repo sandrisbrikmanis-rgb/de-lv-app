@@ -1,0 +1,864 @@
+{
+ "id": "lesson17",
+ "title": "Mësimi 17",
+ "subtitle": "with, what … with? / who … with?, again",
+ "intro": "Mësimi i shtatëmbëdhjetë: with (me), what … with? / who … with? (me çfarë? me kë?), with me / with you dhe again (përsëri).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lexim",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "The boy has a spade.",
+       "lv": "Djali ka një lopatë."
+      },
+      {
+       "id": "d.2",
+       "en": "He wants to dig a hole.",
+       "lv": "Ai do të gërmojë një gropë."
+      },
+      {
+       "id": "d.3",
+       "en": "What is he digging the hole with?",
+       "lv": "Me çfarë po e gërmon ai gropën?"
+      },
+      {
+       "id": "d.4",
+       "en": "He is digging the hole with the spade.",
+       "lv": "Ai po e gërmon gropën me lopatë."
+      },
+      {
+       "id": "d.5",
+       "en": "The girl has a ball.",
+       "lv": "Vajza ka një top."
+      },
+      {
+       "id": "d.6",
+       "en": "The girl is playing with the ball.",
+       "lv": "Vajza po luan me topin."
+      },
+      {
+       "id": "d.7",
+       "en": "She is throwing the ball.",
+       "lv": "Ajo po e hedh topin."
+      },
+      {
+       "id": "d.8",
+       "en": "What is the girl catching the ball with?",
+       "lv": "Me çfarë po e kap vajza topin?"
+      },
+      {
+       "id": "d.9",
+       "en": "The girl is catching the ball with her hands again.",
+       "lv": "Vajza po e kap përsëri topin me duar."
+      },
+      {
+       "id": "d.10",
+       "en": "The caretaker has a broom.",
+       "lv": "Pastruesi i shkollës ka një fshesë."
+      },
+      {
+       "id": "d.11",
+       "en": "What is he sweeping the floor with?",
+       "lv": "Me çfarë po e fshin ai dyshemenë?"
+      },
+      {
+       "id": "d.12",
+       "en": "He is sweeping the floor with the broom.",
+       "lv": "Ai po e fshin dyshemenë me fshesë."
+      },
+      {
+       "id": "d.13",
+       "en": "The caretaker has a cloth.",
+       "lv": "Pastruesja e shkollës ka një leckë."
+      },
+      {
+       "id": "d.14",
+       "en": "She is dusting with the cloth.",
+       "lv": "Ajo po fshin pluhurin me leckë."
+      },
+      {
+       "id": "d.15",
+       "en": "Who is helping the caretaker?",
+       "lv": "Kush po e ndihmon pastruesen?"
+      },
+      {
+       "id": "d.16",
+       "en": "The sister is helping the caretaker.",
+       "lv": "Motra po e ndihmon pastruesen."
+      },
+      {
+       "id": "d.17",
+       "en": "The caretaker is thanking the sister.",
+       "lv": "Pastruesja po e falënderon motrën."
+      },
+      {
+       "id": "d.18",
+       "en": "Who is the brother speaking to?",
+       "lv": "Me kë po flet vëllai?"
+      },
+      {
+       "id": "d.19",
+       "en": "He is speaking to his friend Paul, to his friend Mary, to the girl.",
+       "lv": "Ai po flet me mikun e tij Paul, me miken e tij Mary, me vajzën."
+      },
+      {
+       "id": "d.20",
+       "en": "He is speaking to his friends and to the girls.",
+       "lv": "Ai po flet me miqtë dhe mikeshat e tij dhe me vajzat."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the spade",
+       "lv": "lopatë",
+       "ipa": "dhë spejd"
+      },
+      {
+       "id": "v.2",
+       "en": "the hole",
+       "lv": "gropë",
+       "ipa": "dhë houl"
+      },
+      {
+       "id": "v.3",
+       "en": "dig",
+       "lv": "gërmoj",
+       "ipa": "dig"
+      },
+      {
+       "id": "v.4",
+       "en": "what … with?",
+       "lv": "me çfarë? (për sende)",
+       "ipa": "uot … uidh"
+      },
+      {
+       "id": "v.5",
+       "en": "the ball",
+       "lv": "top",
+       "ipa": "dhë bo:l"
+      },
+      {
+       "id": "v.6",
+       "en": "throw",
+       "lv": "hedh",
+       "ipa": "throu"
+      },
+      {
+       "id": "v.7",
+       "en": "catch",
+       "lv": "kap",
+       "ipa": "käç"
+      },
+      {
+       "id": "v.8",
+       "en": "catch again",
+       "lv": "kap përsëri",
+       "ipa": "käç ëGEN"
+      },
+      {
+       "id": "v.9",
+       "en": "again",
+       "lv": "përsëri",
+       "ipa": "ëGEN"
+      },
+      {
+       "id": "v.10",
+       "en": "the caretaker",
+       "lv": "pastrues (i shkollës)",
+       "ipa": "dhë KEAtejka"
+      },
+      {
+       "id": "v.11",
+       "en": "the caretaker",
+       "lv": "pastruese (e shkollës)",
+       "ipa": "dhë KEAtejka"
+      },
+      {
+       "id": "v.12",
+       "en": "the broom",
+       "lv": "fshesë",
+       "ipa": "dhë bru:m"
+      },
+      {
+       "id": "v.13",
+       "en": "sweep",
+       "lv": "fshij me fshesë",
+       "ipa": "sui:p"
+      },
+      {
+       "id": "v.14",
+       "en": "the floor",
+       "lv": "dysheme",
+       "ipa": "dhë flo:"
+      },
+      {
+       "id": "v.15",
+       "en": "the cloth",
+       "lv": "leckë",
+       "ipa": "dhë kloth"
+      },
+      {
+       "id": "v.16",
+       "en": "clean, wipe",
+       "lv": "pastroj, fshij",
+       "ipa": "kli:n, uajp"
+      },
+      {
+       "id": "v.17",
+       "en": "dust",
+       "lv": "fshij pluhurin",
+       "ipa": "dast"
+      },
+      {
+       "id": "v.18",
+       "en": "help",
+       "lv": "ndihmoj",
+       "ipa": "help"
+      },
+      {
+       "id": "v.19",
+       "en": "thank",
+       "lv": "falënderoj",
+       "ipa": "thänk"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "mik",
+       "ipa": "dhë frend"
+      },
+      {
+       "id": "v.21",
+       "en": "the friend",
+       "lv": "mike",
+       "ipa": "dhë frend"
+      },
+      {
+       "id": "v.22",
+       "en": "the friends",
+       "lv": "miqtë, mikeshat",
+       "ipa": "dhë frendz"
+      },
+      {
+       "id": "v.23",
+       "en": "with",
+       "lv": "me",
+       "ipa": "uidh"
+      },
+      {
+       "id": "v.24",
+       "en": "who … with?",
+       "lv": "me kë? (për njerëz)",
+       "ipa": "hu: … uidh"
+      },
+      {
+       "id": "v.29",
+       "en": "speak to",
+       "lv": "flas me",
+       "ipa": "spi:k tu"
+      },
+      {
+       "id": "v.25",
+       "en": "the dust",
+       "lv": "pluhur",
+       "ipa": "dhë dast"
+      },
+      {
+       "id": "v.26",
+       "en": "the brother",
+       "lv": "vëlla",
+       "ipa": "dhë BRAdha"
+      },
+      {
+       "id": "v.27",
+       "en": "the sister",
+       "lv": "motër",
+       "ipa": "dhë SISta"
+      },
+      {
+       "id": "v.28",
+       "en": "with me, with you",
+       "lv": "me mua, me ty",
+       "ipa": "uidh mi:, uidh ju:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*with* — me",
+     "id": "g-with",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Parafjala *with* do të thotë “me”. Emri pas saj nuk ndryshon: *with the spade* — me lopatën, *with the hands* — me duart."
+      }
+     ]
+    },
+    {
+     "title": "*who … with?* / *what … with?*",
+     "id": "g-withq",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Si në shqip, edhe në anglisht ka dy pyetje: *who … with?* — me kë? (për njerëz), *what … with?* — me çfarë? (për sende). Në pyetje fjala *with* zakonisht qëndron në fund të fjalisë."
+      },
+      {
+       "id": "g2.2",
+       "en": "Who is the brother playing with?",
+       "lv": "Me kë po luan vëllai?"
+      },
+      {
+       "id": "g2.3",
+       "en": "What is the boy digging the hole with?",
+       "lv": "Me çfarë po e gërmon djali gropën?"
+      }
+     ]
+    },
+    {
+     "title": "Flas me — *speak to*",
+     "id": "g-speak",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Në shqip thuhet “flas me”, por pas *speak* zakonisht thuhet *to*. Mund të dëgjohet edhe *speak with*, sidomos në SHBA."
+      },
+      {
+       "id": "g3.2",
+       "en": "Who is the brother speaking to?",
+       "lv": "Me kë po flet vëllai?"
+      },
+      {
+       "id": "g3.3",
+       "en": "He is speaking to the girl.",
+       "lv": "Ai po flet me vajzën."
+      }
+     ]
+    },
+    {
+     "title": "*with* + emri",
+     "id": "g-withl",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "with the spade",
+       "lv": "me lopatën"
+      },
+      {
+       "id": "g4.2",
+       "en": "with the ball",
+       "lv": "me topin"
+      },
+      {
+       "id": "g4.3",
+       "en": "with the broom",
+       "lv": "me fshesën"
+      },
+      {
+       "id": "g4.4",
+       "en": "with the cloth",
+       "lv": "me leckën"
+      },
+      {
+       "id": "g4.5",
+       "en": "with my friend",
+       "lv": "me mikun tim, me miken time"
+      },
+      {
+       "id": "g4.6",
+       "en": "with my sister",
+       "lv": "me motrën time"
+      },
+      {
+       "id": "g4.7",
+       "en": "with my hands",
+       "lv": "me duart e mia"
+      },
+      {
+       "id": "g4.8",
+       "en": "with my friends",
+       "lv": "me miqtë e mi, me mikeshat e mia"
+      },
+      {
+       "id": "g4.9",
+       "en": "with the girls",
+       "lv": "me vajzat"
+      },
+      {
+       "id": "g4.10",
+       "lv": "Para pjesëve të trupit dhe njerëzve të familjes në anglisht zakonisht thuhet i kujt janë: *my*, *his*, *her*, *our*. Në shqip për pjesët e trupit kjo zakonisht nuk thuhet: *She is catching the ball with her hands.* — Ajo po e kap topin me duar."
+      }
+     ]
+    },
+    {
+     "title": "*with me*, *with you*",
+     "id": "g-withme",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Pas *with* përdoren të njëjtat trajta si në mësimin 14: *me, you, him, her, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "with me",
+       "lv": "me mua"
+      },
+      {
+       "id": "g5.3",
+       "en": "with you",
+       "lv": "me ty, me ju"
+      },
+      {
+       "id": "g5.4",
+       "en": "with him, with her",
+       "lv": "me të"
+      },
+      {
+       "id": "g5.5",
+       "en": "with us",
+       "lv": "me ne"
+      },
+      {
+       "id": "g5.6",
+       "en": "with them",
+       "lv": "me ta, me to"
+      },
+      {
+       "id": "g5.7",
+       "en": "Are you playing with me?",
+       "lv": "A po luan ti me mua?"
+      },
+      {
+       "id": "g5.8",
+       "en": "Yes, I am playing with you.",
+       "lv": "Po, unë po luaj me ty."
+      }
+     ]
+    },
+    {
+     "title": "*again* — përsëri",
+     "id": "g-again",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*again* zakonisht qëndron në fund të fjalisë. Foljes *catch* pas *he* dhe *she* i shtohet -es: *catches* (KÄçiz)."
+      },
+      {
+       "id": "g6.1",
+       "en": "I catch the ball again",
+       "lv": "unë e kap përsëri topin"
+      },
+      {
+       "id": "g6.2",
+       "en": "you catch the ball again",
+       "lv": "ti e kap përsëri topin"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she catches the ball again",
+       "lv": "ai / ajo e kap përsëri topin"
+      },
+      {
+       "id": "g6.4",
+       "en": "we catch the ball again",
+       "lv": "ne e kapim përsëri topin"
+      },
+      {
+       "id": "g6.5",
+       "en": "you catch the ball again",
+       "lv": "ju e kapni përsëri topin"
+      },
+      {
+       "id": "g6.6",
+       "en": "they catch the ball again",
+       "lv": "ata / ato e kapin përsëri topin"
+      }
+     ]
+    },
+    {
+     "title": "Foljet me -s dhe -ing",
+     "id": "g-formas",
+     "items": [
+      {
+       "id": "g7.1",
+       "en": "I throw, you throw, he throws",
+       "lv": "unë hedh, ti hedh, ai hedh"
+      },
+      {
+       "id": "g7.2",
+       "en": "I sweep, you sweep, he sweeps",
+       "lv": "unë fshij, ti fshin, ai fshin"
+      },
+      {
+       "id": "g7.3",
+       "en": "dig → he is digging",
+       "lv": "gërmoj → ai po gërmon (tani); g shkruhet dy herë"
+      },
+      {
+       "id": "g7.4",
+       "en": "wipe → she is wiping",
+       "lv": "fshij → ajo po fshin (tani); e bie"
+      }
+     ]
+    },
+    {
+     "title": "*sweep* / *wipe* / *dust*",
+     "id": "g-sweep",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Të trija do të thonë “fshij”, por përdoren ndryshe."
+      },
+      {
+       "id": "g8.2",
+       "en": "sweep",
+       "lv": "fshij me fshesë"
+      },
+      {
+       "id": "g8.3",
+       "en": "We are sweeping with the broom.",
+       "lv": "Ne po fshijmë me fshesë."
+      },
+      {
+       "id": "g8.4",
+       "en": "wipe; dust",
+       "lv": "fshij me leckë; fshij pluhurin"
+      },
+      {
+       "id": "g8.5",
+       "en": "We are dusting.",
+       "lv": "Ne po fshijmë pluhurin."
+      },
+      {
+       "id": "g8.6",
+       "en": "We are wiping the board.",
+       "lv": "Ne po e fshijmë dërrasën e zezë."
+      }
+     ]
+    },
+    {
+     "title": "Falënderoj dhe ndihmoj",
+     "id": "g-help",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Pas *help* dhe *thank* njeriu përmendet menjëherë, pa *to*: *help the brother* — ndihmoj vëllanë, *thank the sister* — falënderoj motrën."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Shkronjat th mund të tingëllojnë në dy mënyra. Me zë: *with* (uidh), *brother* (BRAdha). Pa zë: *throw* (throu), *thank* (thänk)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Në fillim të fjalës wh zakonisht shqiptohet si w, pra si u e shkurtër: *what* (uot), por *who* shqiptohet (hu:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Në fjalën *catch* shkronjat tch tingëllojnë si ç: *catch* (käç)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Shkronjat ee zakonisht tingëllojnë si i e gjatë (i:): *sweep* (sui:p)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Në fjalën *friend* shkronja i nuk shqiptohet: *friend* (frend)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Ushtrim",
+   "intro": "Përgjigju në njëjës, pastaj në shumës.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Who does the farmer see? (the hunter, the miller, the carpenter) → The farmer sees the hunter, the miller, the carpenter. → The farmer sees the hunters, the millers, the carpenters.",
+       "lv": "pyetja → njëjësi → shumësi"
+      },
+      {
+       "id": "u.2",
+       "en": "What does the farmer see? (the broom, the spade, the garden) → The farmer sees the broom, the spade, the garden. → The farmer sees the brooms, the spades, the gardens.",
+       "lv": "pyetja → njëjësi → shumësi"
+      },
+      {
+       "id": "u.3",
+       "en": "Who is the farmer speaking to? (the cousin, the friend, the girl) → The farmer is speaking to the cousin, to the friend, to the girl. → The farmer is speaking to the cousins, to the friends, to the girls.",
+       "lv": "pyetja → njëjësi → shumësi"
+      },
+      {
+       "id": "u.4",
+       "en": "What is the farmer working with? (the spade, this axe, that saw) → The farmer is working with the spade, with this axe, with that saw. → The farmer is working with the spades, with these axes, with those saws.",
+       "lv": "pyetja → njëjësi → shumësi"
+      },
+      {
+       "id": "u.5",
+       "en": "Who is the farmer helping? (this carpenter, that woman, the young woman) → The farmer is helping this carpenter, that woman, the young woman. → The farmer is helping these carpenters, those women, the young women.",
+       "lv": "pyetja → njëjësi → shumësi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaj në anglisht. Pastaj përgjigjja shihet në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Çfarë është më e gjerë, dera apo dritarja?",
+       "en": "Which is wider, the door or the window?",
+       "also": [
+        "What is wider, the door or the window?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Dera është më e gjerë se dritarja.",
+       "en": "The door is wider than the window."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Çfarë po fshin vajza?",
+       "en": "What is the girl wiping?",
+       "also": [
+        "What's the girl wiping?",
+        "What is the girl cleaning?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Vajza po e fshin dërrasën e zezë.",
+       "en": "The girl is wiping the board.",
+       "also": [
+        "The girl is cleaning the board."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Me çfarë po e fshin vajza pluhurin?",
+       "en": "What is the girl dusting with?",
+       "also": [
+        "What's the girl dusting with?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Me kë po flet vajza?",
+       "en": "Who is the girl speaking to?",
+       "also": [
+        "Who's the girl speaking to?",
+        "Who is the girl talking to?",
+        "Who is the girl speaking with?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ajo po flet me kopshtarin.",
+       "en": "She is speaking to the gardener.",
+       "also": [
+        "She's speaking to the gardener.",
+        "She is talking to the gardener.",
+        "She is speaking with the gardener."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "A po flet ajo me mikun?",
+       "en": "Is she speaking to her friend?",
+       "also": [
+        "Is she speaking to a friend?",
+        "Is she talking to her friend?",
+        "Is she speaking with her friend?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Jo, ajo po flet me miqtë.",
+       "en": "No, she is speaking to her friends.",
+       "also": [
+        "No, she's speaking to her friends.",
+        "No, she is talking to her friends.",
+        "No, she is speaking with her friends."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Kë po ndihmon djali?",
+       "en": "Who is the boy helping?",
+       "also": [
+        "Who's the boy helping?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ai po ndihmon kopshtarin.",
+       "en": "He is helping the gardener.",
+       "also": [
+        "He's helping the gardener."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Me çfarë po e pret ai letrën përgjysmë?",
+       "en": "What is he cutting the paper in half with?",
+       "also": [
+        "What's he cutting the paper in half with?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ai po e pret letrën përgjysmë me gërshërë.",
+       "en": "He is cutting the paper in half with the scissors.",
+       "also": [
+        "He's cutting the paper in half with the scissors.",
+        "He is cutting the paper in half with scissors."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Me çfarë po vizaton vëllai?",
+       "en": "What is the brother drawing with?",
+       "also": [
+        "What's the brother drawing with?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ai po vizaton me laps dhe me shkumës.",
+       "en": "He is drawing with a pencil and chalk.",
+       "also": [
+        "He's drawing with a pencil and chalk.",
+        "He is drawing with the pencil and the chalk."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Me çfarë e mban ti lopatën?",
+       "en": "What are you holding the spade with?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Unë e mbaj lopatën me dorë.",
+       "en": "I am holding the spade with my hand.",
+       "also": [
+        "I'm holding the spade with my hand."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Me çfarë punojmë ne?",
+       "en": "What do we work with?",
+       "also": [
+        "What are we working with?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ne punojmë me duar.",
+       "en": "We work with our hands.",
+       "also": [
+        "We are working with our hands."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Me çfarë shohim ne?",
+       "en": "What do we see with?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Ne shohim me sy.",
+       "en": "We see with our eyes."
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Me çfarë dëgjojmë ne?",
+       "en": "What do we hear with?"
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Ne dëgjojmë me veshë.",
+       "en": "We hear with our ears."
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Me kë po shkon vëllai?",
+       "en": "Who is the brother going with?",
+       "also": [
+        "Who's the brother going with?"
+       ]
+      },
+      {
+       "id": "t.25",
+       "type": "translate",
+       "lv": "Vëllai po shkon me babain, me nënën, me mësuesin, me xhaxhain, me hallën dhe me kushëririn e tij.",
+       "en": "The brother is going with his father, his mother, his teacher, his uncle, his aunt and his cousin.",
+       "also": [
+        "The brother is going with the father, the mother, the teacher, the uncle, the aunt and the cousin."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

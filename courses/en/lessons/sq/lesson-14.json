@@ -1,0 +1,651 @@
+{
+ "id": "lesson14",
+ "title": "Mësimi 14",
+ "subtitle": "have to / must, want to, like",
+ "intro": "Mësimi i katërmbëdhjetë: have to dhe must (duhet), want to (dua) dhe like (më pëlqen, më shijon).",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lexim",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have to study because I want to make progress.",
+       "lv": "Unë duhet të mësoj, sepse dua të përparoj."
+      },
+      {
+       "id": "d.2",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Ti duhet të mësosh, sepse do të përparosh."
+      },
+      {
+       "id": "d.3",
+       "en": "He has to study because he wants to make progress.",
+       "lv": "Ai duhet të mësojë, sepse do të përparojë."
+      },
+      {
+       "id": "d.4",
+       "en": "She has to study because she wants to make progress.",
+       "lv": "Ajo duhet të mësojë, sepse do të përparojë."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has to study because he wants to make progress.",
+       "lv": "Fëmija duhet të mësojë, sepse do të përparojë."
+      },
+      {
+       "id": "d.6",
+       "en": "We have to study because we want to make progress.",
+       "lv": "Ne duhet të mësojmë, sepse duam të përparojmë."
+      },
+      {
+       "id": "d.7",
+       "en": "You have to study because you want to make progress.",
+       "lv": "Ju duhet të mësoni, sepse doni të përparoni."
+      },
+      {
+       "id": "d.8",
+       "en": "They have to study because they want to make progress.",
+       "lv": "Ata duhet të mësojnë, sepse duan të përparojnë."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "lv": "Unë nuk dua ta ha supën, sepse nuk më pëlqen."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Ti nuk do ta hash supën, sepse nuk të pëlqen."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not want to eat the soup because he does not like it.",
+       "lv": "Ai nuk do ta hajë supën, sepse nuk i pëlqen."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not want to eat the soup because she does not like it.",
+       "lv": "Ajo nuk do ta hajë supën, sepse nuk i pëlqen."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not want to eat the soup because he does not like it.",
+       "lv": "Fëmija nuk do ta hajë supën, sepse nuk i pëlqen."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not want to eat the soup because we do not like it.",
+       "lv": "Ne nuk duam ta hamë supën, sepse nuk na pëlqen."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not want to eat the soup because you do not like it.",
+       "lv": "Ju nuk doni ta hani supën, sepse nuk ju pëlqen."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not want to eat the soup because they do not like it.",
+       "lv": "Ata nuk duan ta hanë supën, sepse nuk u pëlqen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "have to",
+       "lv": "duhet të, më duhet të",
+       "ipa": "häf tu"
+      },
+      {
+       "id": "v.2",
+       "en": "I have to",
+       "lv": "unë duhet të",
+       "ipa": "aj häf tu"
+      },
+      {
+       "id": "v.3",
+       "en": "you have to",
+       "lv": "ti duhet të",
+       "ipa": "ju: häf tu"
+      },
+      {
+       "id": "v.4",
+       "en": "he has to",
+       "lv": "ai duhet të",
+       "ipa": "hi: häs tu"
+      },
+      {
+       "id": "v.5",
+       "en": "she has to",
+       "lv": "ajo duhet të",
+       "ipa": "shi: häs tu"
+      },
+      {
+       "id": "v.6",
+       "en": "we have to",
+       "lv": "ne duhet të",
+       "ipa": "ui: häf tu"
+      },
+      {
+       "id": "v.7",
+       "en": "you have to",
+       "lv": "ju duhet të",
+       "ipa": "ju: häf tu"
+      },
+      {
+       "id": "v.8",
+       "en": "they have to",
+       "lv": "ata duhet të",
+       "ipa": "dhej häf tu"
+      },
+      {
+       "id": "v.9",
+       "en": "study",
+       "lv": "mësoj",
+       "ipa": "STAdi"
+      },
+      {
+       "id": "v.10",
+       "en": "make progress",
+       "lv": "përparoj",
+       "ipa": "mejk PROUgrës"
+      },
+      {
+       "id": "v.11",
+       "en": "want to",
+       "lv": "dua të (bëj diçka)",
+       "ipa": "uont tu"
+      },
+      {
+       "id": "v.12",
+       "en": "I want to",
+       "lv": "unë dua",
+       "ipa": "aj uont tu"
+      },
+      {
+       "id": "v.13",
+       "en": "you want to",
+       "lv": "ti do",
+       "ipa": "ju: uont tu"
+      },
+      {
+       "id": "v.14",
+       "en": "he wants to",
+       "lv": "ai do",
+       "ipa": "hi: uonts tu"
+      },
+      {
+       "id": "v.15",
+       "en": "she wants to",
+       "lv": "ajo do",
+       "ipa": "shi: uonts tu"
+      },
+      {
+       "id": "v.16",
+       "en": "we want to",
+       "lv": "ne duam",
+       "ipa": "ui: uont tu"
+      },
+      {
+       "id": "v.17",
+       "en": "you want to",
+       "lv": "ju doni",
+       "ipa": "ju: uont tu"
+      },
+      {
+       "id": "v.18",
+       "en": "they want to",
+       "lv": "ata / ato duan",
+       "ipa": "dhej uont tu"
+      },
+      {
+       "id": "v.19",
+       "en": "like",
+       "lv": "pëlqej (më pëlqen, më shijon)",
+       "ipa": "lajk"
+      },
+      {
+       "id": "v.20",
+       "en": "I like it",
+       "lv": "kjo më pëlqen, kjo më shijon",
+       "ipa": "aj lajk it"
+      },
+      {
+       "id": "v.21",
+       "en": "I do not like it",
+       "lv": "kjo nuk më pëlqen, kjo nuk më shijon",
+       "ipa": "aj du: not lajk it"
+      },
+      {
+       "id": "v.22",
+       "en": "the soup",
+       "lv": "supë",
+       "ipa": "dhë su:p"
+      },
+      {
+       "id": "v.23",
+       "en": "eat",
+       "lv": "ha",
+       "ipa": "i:t"
+      },
+      {
+       "id": "v.24",
+       "en": "me",
+       "lv": "mua, më",
+       "ipa": "mi:"
+      },
+      {
+       "id": "v.25",
+       "en": "you",
+       "lv": "ty, të",
+       "ipa": "ju:"
+      },
+      {
+       "id": "v.26",
+       "en": "him, her",
+       "lv": "atij, atë; asaj, atë",
+       "ipa": "him, hë:"
+      },
+      {
+       "id": "v.27",
+       "en": "us",
+       "lv": "neve, ne (na)",
+       "ipa": "as"
+      },
+      {
+       "id": "v.28",
+       "en": "you",
+       "lv": "juve, ju",
+       "ipa": "ju:"
+      },
+      {
+       "id": "v.29",
+       "en": "them",
+       "lv": "atyre, u; ata, ato",
+       "ipa": "dhem"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "sepse",
+       "ipa": "biKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "today",
+       "lv": "sot",
+       "ipa": "tëDEJ"
+      },
+      {
+       "id": "v.32",
+       "en": "buy",
+       "lv": "blej",
+       "ipa": "baj"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*have to* — duhet të",
+     "id": "g-haveto",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "*have to* + trajta bazë e foljes do të thotë “duhet të”. Në shqip “duhet” nuk ndryshon sipas vetës, kurse në anglisht fjalia fillon me vetën: *I have to study*. Pas *he* dhe *she* thuhet *has to*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have to study",
+       "lv": "unë duhet të mësoj"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have to study",
+       "lv": "ti duhet të mësosh"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has to study",
+       "lv": "ai / ajo duhet të mësojë"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have to study",
+       "lv": "ne duhet të mësojmë"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have to study",
+       "lv": "ju duhet të mësoni"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have to study",
+       "lv": "ata / ato duhet të mësojnë"
+      },
+      {
+       "id": "g1.7",
+       "en": "Do you have to study?",
+       "lv": "A duhet të mësosh ti?"
+      }
+     ]
+    },
+    {
+     "title": "*must* — edhe kjo “duhet të”",
+     "id": "g-must",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "*must* (mast) do të thotë pothuajse të njëjtën gjë si *have to*, vetëm tingëllon më rreptë. Ajo është e njëjtë për të gjitha vetat, dhe pas saj nuk ka *to*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I must study.",
+       "lv": "Unë duhet të mësoj."
+      },
+      {
+       "id": "g2.3",
+       "en": "He must study.",
+       "lv": "Ai duhet të mësojë."
+      },
+      {
+       "id": "g2.4",
+       "lv": "Kujdes me mohimin: *You do not have to come.* — Nuk është nevoja të vish. Por *You must not come.* — Nuk të lejohet të vish."
+      }
+     ]
+    },
+    {
+     "title": "*want to* — dua të",
+     "id": "g-want",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Kur dikush do të bëjë diçka, thuhet *want to* + trajta bazë. Kur dikush do një send, *to* nuk ka: *I want the soup.* — Unë e dua supën."
+      },
+      {
+       "id": "g3.1",
+       "en": "I want to eat",
+       "lv": "unë dua të ha"
+      },
+      {
+       "id": "g3.2",
+       "en": "you want to eat",
+       "lv": "ti do të hash"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she wants to eat",
+       "lv": "ai / ajo do të hajë"
+      },
+      {
+       "id": "g3.4",
+       "en": "we want to eat",
+       "lv": "ne duam të hamë"
+      },
+      {
+       "id": "g3.5",
+       "en": "you want to eat",
+       "lv": "ju doni të hani"
+      },
+      {
+       "id": "g3.6",
+       "en": "they want to eat",
+       "lv": "ata / ato duan të hanë"
+      }
+     ]
+    },
+    {
+     "title": "*like* — më pëlqen, më shijon",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Në shqip themi “më pëlqen supa”. Në anglisht ai të cilit i pëlqen diçka është kryefjala: *I like the soup*, jo *me*. Ajo që pëlqehet qëndron pas *like*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I like the soup.",
+       "lv": "Mua më pëlqen supa."
+      },
+      {
+       "id": "g4.3",
+       "en": "He does not like the soup.",
+       "lv": "Atij nuk i pëlqen supa."
+      },
+      {
+       "id": "g4.4",
+       "en": "We like the flowers.",
+       "lv": "Neve na pëlqejnë lulet."
+      }
+     ]
+    },
+    {
+     "title": "*me*, *you*, *him* ... pas foljes",
+     "id": "g-me",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Para foljes janë *I, you, he, she, it, we, they*. Pas foljes janë *me, you, him, her, it, us, them*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I like him. He likes me.",
+       "lv": "Mua më pëlqen ai. Atij i pëlqej unë."
+      },
+      {
+       "id": "g5.3",
+       "en": "We like her. She likes us.",
+       "lv": "Neve na pëlqen ajo. Asaj i pëlqejmë ne."
+      },
+      {
+       "id": "g5.4",
+       "en": "You like them. They like you.",
+       "lv": "Ty të pëlqejnë ata. Atyre u pëlqen ti."
+      }
+     ]
+    },
+    {
+     "title": "E rëndësishme",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Në shqip “duhet” mbetet i njëjtë: “duhet të mësoj”, “duhet të shkruash”, “duhet të vijë”. Në anglisht në fjali të tilla përdoret *have to* ose *must*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I have to study.",
+       "lv": "Unë duhet të mësoj."
+      },
+      {
+       "id": "g6.3",
+       "en": "You have to write the letter.",
+       "lv": "Ti duhet ta shkruash letrën."
+      },
+      {
+       "id": "g6.4",
+       "en": "He has to come today.",
+       "lv": "Ai duhet të vijë sot."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Në fjalët *have to* shkronja v para t zakonisht tingëllon si f: (häf tu). Në fjalët *has to* shkronja s zakonisht tingëllon si s, jo si z: (häs tu)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Shkronja u në fjalët *study* (STAdi), *us* (as) dhe *must* (mast) shqiptohet si a e shkurtër."
+      },
+      {
+       "id": "i.3",
+       "lv": "Shkronja a në fjalën *want* shqiptohet si o e shkurtër: (uont)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Shkronjat ea në fjalën *eat* shqiptohen si i e gjatë (i:): (i:t). Shkronjat ou në fjalën *soup* shqiptohen si u e gjatë (u:): (su:p)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaj në anglisht. Pastaj përgjigjja shihet në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kush do të mësojë me zell?",
+       "en": "Who wants to study hard?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Të gjithë nxënësit duan të mësojnë me zell.",
+       "en": "All the pupils want to study hard.",
+       "also": [
+        "All pupils want to study hard."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kush duhet të vijë sot?",
+       "en": "Who has to come today?",
+       "also": [
+        "Who must come today?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Unë duhet të vij sot.",
+       "en": "I have to come today.",
+       "also": [
+        "I must come today."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ti duhet ta shkruash letrën.",
+       "en": "You have to write the letter.",
+       "also": [
+        "You have to write a letter.",
+        "You must write the letter.",
+        "You must write a letter."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Kush duhet të mësojë me zell?",
+       "en": "Who has to study hard?",
+       "also": [
+        "Who must study hard?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Nxënësit duhet të mësojnë me zell.",
+       "en": "The pupils have to study hard.",
+       "also": [
+        "The pupils must study hard."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Unë nuk dua ta ha supën, sepse nuk më pëlqen.",
+       "en": "I do not want to eat the soup because I do not like it.",
+       "also": [
+        "I don't want to eat the soup because I don't like it."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Kush do ta hajë supën?",
+       "en": "Who wants to eat the soup?",
+       "also": [
+        "Who wants to eat soup?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ella do ta hajë supën.",
+       "en": "Ella wants to eat the soup.",
+       "also": [
+        "Ella wants to eat soup."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kush duhet ta lexojë librin?",
+       "en": "Who has to read the book?",
+       "also": [
+        "Who must read the book?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Vëllai duhet ta lexojë librin.",
+       "en": "The brother has to read the book.",
+       "also": [
+        "The brother must read the book."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Unë nuk dua të këndoj.",
+       "en": "I do not want to sing.",
+       "also": [
+        "I don't want to sing."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Babai duhet të blejë një tryezë.",
+       "en": "The father has to buy a table.",
+       "also": [
+        "The father must buy a table."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

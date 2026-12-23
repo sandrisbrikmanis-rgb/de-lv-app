@@ -1,0 +1,837 @@
+{
+ "id": "lesson11",
+ "title": "Mësimi 11",
+ "subtitle": "have, not any / no, përkatësia dhe emrat e përbërë",
+ "intro": "Mësimi i njëmbëdhjetë: have, mohimi me not any dhe no, shprehja e përkatësisë, emrat e përbërë dhe rendi i fjalëve me because.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogë / fjali",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I have a brother.",
+       "lv": "Unë kam një vëlla."
+      },
+      {
+       "id": "d.2",
+       "en": "You have a brother.",
+       "lv": "Ti ke një vëlla."
+      },
+      {
+       "id": "d.3",
+       "en": "He has a brother.",
+       "lv": "Ai ka një vëlla."
+      },
+      {
+       "id": "d.4",
+       "en": "She has a brother.",
+       "lv": "Ajo ka një vëlla."
+      },
+      {
+       "id": "d.5",
+       "en": "The child has a brother.",
+       "lv": "Fëmija ka një vëlla."
+      },
+      {
+       "id": "d.6",
+       "en": "We have a brother.",
+       "lv": "Ne kemi një vëlla."
+      },
+      {
+       "id": "d.7",
+       "en": "You have a brother.",
+       "lv": "Ju keni një vëlla."
+      },
+      {
+       "id": "d.8",
+       "en": "They have a brother.",
+       "lv": "Ata kanë një vëlla."
+      },
+      {
+       "id": "d.9",
+       "en": "I do not have any brothers.",
+       "lv": "Unë nuk kam asnjë vëlla."
+      },
+      {
+       "id": "d.10",
+       "en": "You do not have any brothers.",
+       "lv": "Ti nuk ke asnjë vëlla."
+      },
+      {
+       "id": "d.11",
+       "en": "He does not have any brothers.",
+       "lv": "Ai nuk ka asnjë vëlla."
+      },
+      {
+       "id": "d.12",
+       "en": "She does not have any brothers.",
+       "lv": "Ajo nuk ka asnjë vëlla."
+      },
+      {
+       "id": "d.13",
+       "en": "The child does not have any brothers.",
+       "lv": "Fëmija nuk ka asnjë vëlla."
+      },
+      {
+       "id": "d.14",
+       "en": "We do not have any brothers.",
+       "lv": "Ne nuk kemi asnjë vëlla."
+      },
+      {
+       "id": "d.15",
+       "en": "You do not have any brothers.",
+       "lv": "Ju nuk keni asnjë vëlla."
+      },
+      {
+       "id": "d.16",
+       "en": "They do not have any brothers.",
+       "lv": "Ata nuk kanë asnjë vëlla."
+      },
+      {
+       "id": "d.17",
+       "en": "I have a room.",
+       "lv": "Unë kam një dhomë."
+      },
+      {
+       "id": "d.18",
+       "en": "The room is not big, but it is bright and warm.",
+       "lv": "Dhoma nuk është e madhe, por ajo është e ndritshme dhe e ngrohtë."
+      },
+      {
+       "id": "d.19",
+       "en": "The room has a window.",
+       "lv": "Dhoma ka një dritare."
+      },
+      {
+       "id": "d.20",
+       "en": "The window is wide.",
+       "lv": "Dritarja është e gjerë."
+      },
+      {
+       "id": "d.21",
+       "en": "You have a desk.",
+       "lv": "Ti ke një tavolinë shkrimi."
+      },
+      {
+       "id": "d.22",
+       "en": "There are three books there.",
+       "lv": "Atje ka tre libra."
+      },
+      {
+       "id": "d.23",
+       "en": "Anna has a pen, a pencil and a rubber.",
+       "lv": "Anna ka një stilolaps, një laps dhe një gomë."
+      },
+      {
+       "id": "d.24",
+       "en": "Anna is writing and asks, “Frank, are you writing too?”",
+       "lv": "Anna po shkruan dhe pyet: “Frank, a po shkruan edhe ti?”"
+      },
+      {
+       "id": "d.25",
+       "en": "Frank answers, “I cannot write. I do not have an exercise book, a pencil or a rubber.”",
+       "lv": "Franku përgjigjet: “Unë nuk mund të shkruaj. Unë nuk kam as fletore, as laps, as gomë.”"
+      },
+      {
+       "id": "d.26",
+       "en": "Anna says, “Take this exercise book and this pencil. We will work together.”",
+       "lv": "Anna thotë: “Merre këtë fletore dhe këtë laps. Ne do të punojmë bashkë.”"
+      },
+      {
+       "id": "d.27",
+       "en": "Anna and Frank often work together.",
+       "lv": "Anna dhe Franku punojnë shpesh bashkë."
+      },
+      {
+       "id": "d.28",
+       "en": "They are friends.",
+       "lv": "Ata janë miq."
+      },
+      {
+       "id": "d.29",
+       "en": "What do you have? I have a wardrobe, a table and two chairs.",
+       "lv": "Çfarë ke ti? Unë kam një dollap, një tryezë dhe dy karrige."
+      },
+      {
+       "id": "d.30",
+       "en": "What do you have? We have a table lamp, a bookshelf and a map.",
+       "lv": "Çfarë keni ju? Ne kemi një llambë tavoline, një raft librash dhe një hartë."
+      },
+      {
+       "id": "d.31",
+       "en": "Who is happy?",
+       "lv": "Kush është i lumtur?"
+      },
+      {
+       "id": "d.32",
+       "en": "I am happy because I have a father and a mother.",
+       "lv": "Unë jam i lumtur, sepse kam një baba dhe një nënë."
+      },
+      {
+       "id": "d.33",
+       "en": "We are happy because we have brothers and sisters.",
+       "lv": "Ne jemi të lumtur, sepse kemi vëllezër dhe motra."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "I have",
+       "lv": "unë kam",
+       "ipa": "aj häv"
+      },
+      {
+       "id": "v.2",
+       "en": "you have",
+       "lv": "ti ke",
+       "ipa": "ju: häv"
+      },
+      {
+       "id": "v.3",
+       "en": "he has",
+       "lv": "ai ka",
+       "ipa": "hi: häz"
+      },
+      {
+       "id": "v.4",
+       "en": "we have",
+       "lv": "ne kemi",
+       "ipa": "ui: häv"
+      },
+      {
+       "id": "v.5",
+       "en": "you have",
+       "lv": "ju keni",
+       "ipa": "ju: häv"
+      },
+      {
+       "id": "v.6",
+       "en": "they have",
+       "lv": "ata kanë",
+       "ipa": "dhej häv"
+      },
+      {
+       "id": "v.7",
+       "en": "the brother",
+       "lv": "vëlla",
+       "ipa": "dhë BRAdha"
+      },
+      {
+       "id": "v.8",
+       "en": "the brothers",
+       "lv": "vëllezërit",
+       "ipa": "dhë BRAdhaz"
+      },
+      {
+       "id": "v.9",
+       "en": "the room",
+       "lv": "dhomë",
+       "ipa": "dhë ru:m"
+      },
+      {
+       "id": "v.10",
+       "en": "is not",
+       "lv": "nuk është",
+       "ipa": "iz not"
+      },
+      {
+       "id": "v.11",
+       "en": "big",
+       "lv": "i madh",
+       "ipa": "big"
+      },
+      {
+       "id": "v.12",
+       "en": "bright",
+       "lv": "i ndritshëm",
+       "ipa": "brajt"
+      },
+      {
+       "id": "v.13",
+       "en": "warm",
+       "lv": "i ngrohtë",
+       "ipa": "uo:m"
+      },
+      {
+       "id": "v.14",
+       "en": "wide",
+       "lv": "i gjerë",
+       "ipa": "uajd"
+      },
+      {
+       "id": "v.15",
+       "en": "the desk",
+       "lv": "tavolinë shkrimi",
+       "ipa": "dhë desk"
+      },
+      {
+       "id": "v.16",
+       "en": "there",
+       "lv": "atje",
+       "ipa": "dhea"
+      },
+      {
+       "id": "v.17",
+       "en": "not any",
+       "lv": "asnjë",
+       "ipa": "not ENi"
+      },
+      {
+       "id": "v.18",
+       "en": "together",
+       "lv": "bashkë",
+       "ipa": "tëGEdha"
+      },
+      {
+       "id": "v.19",
+       "en": "often",
+       "lv": "shpesh",
+       "ipa": "OFën"
+      },
+      {
+       "id": "v.20",
+       "en": "the friend",
+       "lv": "mik",
+       "ipa": "dhë frend"
+      },
+      {
+       "id": "v.21",
+       "en": "the friends",
+       "lv": "miqtë",
+       "ipa": "dhë frendz"
+      },
+      {
+       "id": "v.22",
+       "en": "the wardrobe",
+       "lv": "dollap",
+       "ipa": "dhë UO:droub"
+      },
+      {
+       "id": "v.23",
+       "en": "the chair",
+       "lv": "karrige",
+       "ipa": "dhë çea"
+      },
+      {
+       "id": "v.24",
+       "en": "the chairs",
+       "lv": "karriget",
+       "ipa": "dhë çeaz"
+      },
+      {
+       "id": "v.25",
+       "en": "the table lamp",
+       "lv": "llambë tavoline",
+       "ipa": "dhë TEJBl lämp"
+      },
+      {
+       "id": "v.26",
+       "en": "the bookshelf",
+       "lv": "raft librash",
+       "ipa": "dhë BUKshëlf"
+      },
+      {
+       "id": "v.27",
+       "en": "the map",
+       "lv": "hartë",
+       "ipa": "dhë mäp"
+      },
+      {
+       "id": "v.28",
+       "en": "the rubber",
+       "lv": "gomë",
+       "ipa": "dhë RABa"
+      },
+      {
+       "id": "v.29",
+       "en": "happy",
+       "lv": "i lumtur",
+       "ipa": "HÄpi"
+      },
+      {
+       "id": "v.30",
+       "en": "because",
+       "lv": "sepse",
+       "ipa": "biKOZ"
+      },
+      {
+       "id": "v.31",
+       "en": "the sister",
+       "lv": "motër",
+       "ipa": "dhë SISta"
+      },
+      {
+       "id": "v.32",
+       "en": "the sisters",
+       "lv": "motrat",
+       "ipa": "dhë SIStaz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Shkronja h në fillim të fjalës shqiptohet si një frymëmarrje e lehtë, afër h-së së shqipes: *have* (häv), *happy* (HÄpi)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Shkronjat th në mes të fjalës midis zanoreve shpesh shqiptohen me zë, si dh: *brother* (BRAdha), *together* (tëGEdha)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Në fjalën *friend* shkronjat ie shqiptohen si e e shkurtër: (frend). Në fjalën *often* shumë vetë nuk e shqiptojnë shkronjën t: (OFën). Edhe me t është e drejtë."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*have* — përkatësia",
+     "id": "g-have",
+     "items": [
+      {
+       "id": "g1.0",
+       "lv": "Me *have* në anglisht shprehet përkatësia, si me “kam” në shqip: unë kam, ti ke, ai ka etj. Pas *he*, *she* dhe *it* trajta është *has*."
+      },
+      {
+       "id": "g1.1",
+       "en": "I have",
+       "lv": "unë kam"
+      },
+      {
+       "id": "g1.2",
+       "en": "you have",
+       "lv": "ti ke"
+      },
+      {
+       "id": "g1.3",
+       "en": "he / she has",
+       "lv": "ai / ajo ka"
+      },
+      {
+       "id": "g1.4",
+       "en": "we have",
+       "lv": "ne kemi"
+      },
+      {
+       "id": "g1.5",
+       "en": "you have",
+       "lv": "ju keni"
+      },
+      {
+       "id": "g1.6",
+       "en": "they have",
+       "lv": "ata / ato kanë"
+      }
+     ]
+    },
+    {
+     "title": "Ai që ka diçka është kryefjala",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Në anglisht, ashtu si në shqip, ai që ka diçka është kryefjala dhe qëndron i pari: *I*, *the father*."
+      },
+      {
+       "id": "g2.2",
+       "en": "I have a table.",
+       "lv": "Unë kam një tryezë."
+      },
+      {
+       "id": "g2.3",
+       "en": "The father has a book.",
+       "lv": "Babai ka një libër."
+      },
+      {
+       "id": "g2.4",
+       "en": "They have a pencil.",
+       "lv": "Ata kanë një laps."
+      }
+     ]
+    },
+    {
+     "title": "Pyetja dhe mohimi",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Si te foljet e tjera, përdoret folja ndihmëse *do* ose *does*. Pas *does* thuhet *have*, jo *has*."
+      },
+      {
+       "id": "g3.2",
+       "en": "Do you have a desk?",
+       "lv": "A ke ti një tavolinë shkrimi?"
+      },
+      {
+       "id": "g3.3",
+       "en": "Does he have a desk?",
+       "lv": "A ka ai një tavolinë shkrimi?"
+      },
+      {
+       "id": "g3.4",
+       "en": "He does not have a desk.",
+       "lv": "Ai nuk ka tavolinë shkrimi."
+      }
+     ]
+    },
+    {
+     "title": "*have got* — në gjuhën e folur",
+     "id": "g-got",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Në Britaninë e Madhe në bisedë shumë shpesh thuhet *have got*. Kuptimi është i njëjtë: *I have got* = *I have*. Shkurt: *I've got*, *he's got*."
+      },
+      {
+       "id": "g4.2",
+       "en": "I have got a brother.",
+       "lv": "Unë kam një vëlla."
+      },
+      {
+       "id": "g4.3",
+       "en": "Have you got a brother?",
+       "lv": "A ke ti një vëlla?"
+      },
+      {
+       "id": "g4.4",
+       "en": "He has not got a brother.",
+       "lv": "Ai nuk ka vëlla."
+      }
+     ]
+    },
+    {
+     "title": "*have* — urdhërorja",
+     "id": "g-pav",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "Have patience!",
+       "lv": "Ki durim! Kini durim!"
+      },
+      {
+       "id": "g5.2",
+       "en": "Mrs Miller, please have patience!",
+       "lv": "Zonja Miller, ju lutem, kini durim!"
+      },
+      {
+       "id": "g5.3",
+       "en": "Have a nice day!",
+       "lv": "Ditë të mbarë!"
+      }
+     ]
+    },
+    {
+     "title": "Mohimi me *not any* dhe *no*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Në shqip mohimi është i dyfishtë: “nuk kam asnjë”. Në anglisht mohohet vetëm një herë: ose *not ... any*, ose *no*."
+      },
+      {
+       "id": "g6.2",
+       "en": "I do not have any brothers.",
+       "lv": "Unë nuk kam asnjë vëlla."
+      },
+      {
+       "id": "g6.3",
+       "en": "I have no brothers.",
+       "lv": "Unë nuk kam asnjë vëlla."
+      },
+      {
+       "id": "g6.4",
+       "lv": "Pas *any* dhe *no* fjalët e numërueshme zakonisht vihen në shumës. Kur mohohen disa sende, ato lidhen me *or*: *I do not have a pen or a pencil.* — Unë nuk kam as stilolaps, as laps."
+      }
+     ]
+    },
+    {
+     "title": "Rendi i fjalëve me *because*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "*because* do të thotë “sepse”. Pas saj rendi i fjalëve nuk ndryshon. Para *because* zakonisht nuk vihet presje."
+      },
+      {
+       "id": "g7.2",
+       "en": "I am happy because I have brothers.",
+       "lv": "Unë jam i lumtur, sepse kam vëllezër."
+      },
+      {
+       "id": "g7.3",
+       "en": "We are happy because we have sisters.",
+       "lv": "Ne jemi të lumtur, sepse kemi motra."
+      }
+     ]
+    },
+    {
+     "title": "E kujt është? Mbaresa *'s*",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Pronari përmendet i pari dhe i shtohet *'s*. Kur fjala është në shumës dhe mbaron me -s, shtohet vetëm apostrofi."
+      },
+      {
+       "id": "g8.2",
+       "en": "Anna's book",
+       "lv": "libri i Annës"
+      },
+      {
+       "id": "g8.3",
+       "en": "the teacher's desk",
+       "lv": "tavolina e shkrimit e mësuesit"
+      },
+      {
+       "id": "g8.4",
+       "en": "the pupils' books",
+       "lv": "librat e nxënësve"
+      }
+     ]
+    },
+    {
+     "title": "Emrat e përbërë",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Dy emra vihen pranë njëri-tjetrit. Kryesorja është fjala e fundit, e para tregon çfarë lloji është. Disa fjalë të përbëra shkruhen bashkë, disa — veç. Theksi zakonisht bie mbi fjalën e parë."
+      },
+      {
+       "id": "g9.2",
+       "en": "the table + the lamp = the table lamp",
+       "lv": "llambë tavoline"
+      },
+      {
+       "id": "g9.3",
+       "en": "the book + the shelf = the bookshelf",
+       "lv": "raft librash"
+      },
+      {
+       "id": "g9.4",
+       "en": "the exercise + the book = the exercise book",
+       "lv": "fletore"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaj në anglisht. Pastaj përgjigjja shihet në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Çfarë ke ti?",
+       "en": "What do you have?",
+       "also": [
+        "What have you got?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Unë kam libra.",
+       "en": "I have books.",
+       "also": [
+        "I have some books.",
+        "I've got books."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Si janë librat?",
+       "en": "What are the books like?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Librat janë të trashë.",
+       "en": "The books are thick."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Zonja Miller, a keni Ju fletore?",
+       "en": "Mrs Miller, do you have any exercise books?",
+       "also": [
+        "Mrs Miller, do you have exercise books?",
+        "Mrs Miller, have you got any exercise books?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Unë nuk kam asnjë fletore.",
+       "en": "I do not have any exercise books.",
+       "also": [
+        "I don't have any exercise books.",
+        "I have no exercise books.",
+        "I haven't got any exercise books."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Franku nuk ka asnjë laps dhe asnjë gomë.",
+       "en": "Frank does not have a pencil or a rubber.",
+       "also": [
+        "Frank doesn't have a pencil or a rubber.",
+        "Frank does not have any pencils or rubbers.",
+        "Frank has no pencil and no rubber.",
+        "Frank hasn't got a pencil or a rubber."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Si është dhoma?",
+       "en": "What is the room like?",
+       "also": [
+        "What's the room like?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Dhoma është e madhe, e ndritshme dhe e ngrohtë.",
+       "en": "The room is big, bright and warm.",
+       "also": [
+        "The room is large, bright and warm."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "A ke ti një tavolinë shkrimi?",
+       "en": "Do you have a desk?",
+       "also": [
+        "Have you got a desk?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Po, unë kam një tavolinë shkrimi dhe një llambë tavoline.",
+       "en": "Yes, I have a desk and a table lamp.",
+       "also": [
+        "Yes, I've got a desk and a table lamp."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Çfarë ka mësuesi?",
+       "en": "What does the teacher have?",
+       "also": [
+        "What has the teacher got?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Mësuesi ka shumë libra dhe një raft librash.",
+       "en": "The teacher has many books and a bookshelf.",
+       "also": [
+        "The teacher has a lot of books and a bookshelf."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kush është i lumtur?",
+       "en": "Who is happy?",
+       "also": [
+        "Who's happy?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Fëmija është i lumtur, sepse ka një baba dhe një nënë.",
+       "en": "The child is happy because he has a father and a mother.",
+       "also": [
+        "The child is happy because she has a father and a mother.",
+        "The child is happy because the child has a father and a mother."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Çfarë po bën Anna?",
+       "en": "What is Anna doing?",
+       "also": [
+        "What's Anna doing?"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ajo po shkruan.",
+       "en": "She is writing.",
+       "also": [
+        "She's writing."
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "A po shkruan edhe Franku?",
+       "en": "Is Frank writing too?",
+       "also": [
+        "Is Frank also writing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Jo, Franku nuk po shkruan, ai po vizaton.",
+       "en": "No, Frank is not writing; he is drawing.",
+       "also": [
+        "No, Frank isn't writing; he's drawing."
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "A qëndrojnë ata në këmbë?",
+       "en": "Are they standing?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Jo, ata po ulen dhe po mësojnë.",
+       "en": "No, they are sitting down and studying.",
+       "also": [
+        "No, they're sitting down and studying.",
+        "No, they sit down and study."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

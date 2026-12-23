@@ -1,0 +1,545 @@
+{
+ "id": "lesson2",
+ "title": "Mësimi 2",
+ "subtitle": "Dialogë, fjalë, shqiptim, gramatikë dhe përkthim",
+ "intro": "Mësimi i dytë: dialogë, fjalë, shqiptim, gramatikë dhe përkthim. Këtu përsëriten edhe fjalët e mësimit 1.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogë / fjali",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Are you playing? No, I am not playing; I am working.",
+       "lv": "A po luan ti? Jo, unë nuk po luaj, unë po punoj."
+      },
+      {
+       "id": "d.2",
+       "en": "Paul is not asking; he is working.",
+       "lv": "Pauli nuk po pyet, ai po punon."
+      },
+      {
+       "id": "d.3",
+       "en": "Are you working? No, I am not working; I am singing.",
+       "lv": "A po punon ti? Jo, unë nuk po punoj, unë po këndoj."
+      },
+      {
+       "id": "d.4",
+       "en": "What is Paul doing? He is playing.",
+       "lv": "Çfarë po bën Pauli? Ai po luan."
+      },
+      {
+       "id": "d.5",
+       "en": "What is Mary doing? She is singing.",
+       "lv": "Çfarë po bën Mary? Ajo po këndon."
+      },
+      {
+       "id": "d.6",
+       "en": "Paul is playing, but Mary is singing.",
+       "lv": "Pauli po luan, por Mary po këndon."
+      },
+      {
+       "id": "d.7",
+       "en": "Are you singing? No, we are not singing; we are working.",
+       "lv": "A po këndoni ju? Jo, ne nuk po këndojmë, ne po punojmë."
+      },
+      {
+       "id": "d.8",
+       "en": "What are Paul and Mary doing? They are asking. They are not answering.",
+       "lv": "Çfarë po bëjnë Pauli dhe Mary? Ata po pyesin. Ata nuk po përgjigjen."
+      },
+      {
+       "id": "d.9",
+       "en": "Who is working? We are working. We are doing sums and drawing.",
+       "lv": "Kush po punon? Ne po punojmë. Ne po llogaritim dhe po vizatojmë."
+      },
+      {
+       "id": "d.10",
+       "en": "They are coming, asking, answering, working, playing, singing and going.",
+       "lv": "Ata po vijnë, po pyesin, po përgjigjen, po punojnë, po luajnë, po këndojnë dhe po shkojnë."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "play",
+       "lv": "luaj",
+       "ipa": "plej"
+      },
+      {
+       "id": "v.2",
+       "en": "no",
+       "lv": "jo",
+       "ipa": "nou"
+      },
+      {
+       "id": "v.3",
+       "en": "not",
+       "lv": "nuk, s’",
+       "ipa": "not"
+      },
+      {
+       "id": "v.4",
+       "en": "work",
+       "lv": "punoj",
+       "ipa": "uë:k"
+      },
+      {
+       "id": "v.5",
+       "en": "ask",
+       "lv": "pyes",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "v.6",
+       "en": "what is he / she doing?",
+       "lv": "çfarë po bën ai / ajo?",
+       "ipa": "uot iz hi: / shi: DU:ing"
+      },
+      {
+       "id": "v.7",
+       "en": "what are they doing?",
+       "lv": "çfarë po bëjnë ata / ato?",
+       "ipa": "uot a: dhej DU:ing"
+      },
+      {
+       "id": "v.8",
+       "en": "but",
+       "lv": "por",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.9",
+       "en": "answer",
+       "lv": "përgjigjem",
+       "ipa": "A:Nsa"
+      },
+      {
+       "id": "v.10",
+       "en": "do sums",
+       "lv": "llogaris",
+       "ipa": "du: samz"
+      },
+      {
+       "id": "v.11",
+       "en": "draw",
+       "lv": "vizatoj",
+       "ipa": "dro:"
+      },
+      {
+       "id": "v.12",
+       "en": "Mary",
+       "lv": "Mary",
+       "ipa": "MEAri"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Shkronja r në fund të fjalës dhe para bashkëtingëllores nuk dëgjohet në shqiptimin britanik: *work* (uë:k), *answer* (A:Nsa)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Në fjalën *answer* nuk shqiptohet as shkronja w. Shkronjat wh në fjalën *what* shqiptohen si w, pra si një u e shkurtër: (uot)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Në fjalën *no* shkronja o tingëllon si ou: (nou). Në fjalën *not* ajo është o e shkurtër: (not)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Shenja dh në kllapa lexohet si dh e shqipes në “dhomë”: tingull i zëshëm që shqiptohet me majën e gjuhës te dhëmbët e sipërm: *they* (dhej)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Mbaresat -s dhe -ing",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Pas *he* dhe *she* në të tashmen e thjeshtë vjen mbaresa -s: *plays*, *works*, *asks*, *answers*, *draws*. Për atë që ndodh tani, thuhet *am*, *is* ose *are* + -ing: *playing*, *working*, *asking*, *answering*, *drawing*, *doing*."
+      }
+     ]
+    },
+    {
+     "title": "*answer* — përgjigjem",
+     "id": "g-resp",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I answer",
+       "lv": "unë përgjigjem"
+      },
+      {
+       "id": "g2.2",
+       "en": "you answer",
+       "lv": "ti përgjigjesh"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she answers",
+       "lv": "ai / ajo përgjigjet"
+      },
+      {
+       "id": "g2.4",
+       "en": "we answer",
+       "lv": "ne përgjigjemi"
+      },
+      {
+       "id": "g2.5",
+       "en": "you answer",
+       "lv": "ju përgjigjeni"
+      },
+      {
+       "id": "g2.6",
+       "en": "they answer",
+       "lv": "ata / ato përgjigjen"
+      }
+     ]
+    },
+    {
+     "title": "*work* — punoj",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I work",
+       "lv": "unë punoj"
+      },
+      {
+       "id": "g3.2",
+       "en": "you work",
+       "lv": "ti punon"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she works",
+       "lv": "ai / ajo punon"
+      },
+      {
+       "id": "g3.4",
+       "en": "we work",
+       "lv": "ne punojmë"
+      },
+      {
+       "id": "g3.5",
+       "en": "you work",
+       "lv": "ju punoni"
+      },
+      {
+       "id": "g3.6",
+       "en": "they work",
+       "lv": "ata / ato punojnë"
+      }
+     ]
+    },
+    {
+     "title": "*do* — bëj",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Pas *he* dhe *she* shkruhet -es: *does*. Ndryshon edhe shqiptimi: *do* (du:), por *does* (daz)."
+      },
+      {
+       "id": "g4.1",
+       "en": "I do",
+       "lv": "unë bëj"
+      },
+      {
+       "id": "g4.2",
+       "en": "you do",
+       "lv": "ti bën"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she does",
+       "lv": "ai / ajo bën"
+      },
+      {
+       "id": "g4.4",
+       "en": "we do",
+       "lv": "ne bëjmë"
+      },
+      {
+       "id": "g4.5",
+       "en": "you do",
+       "lv": "ju bëni"
+      },
+      {
+       "id": "g4.6",
+       "en": "they do",
+       "lv": "ata / ato bëjnë"
+      }
+     ]
+    },
+    {
+     "title": "*play* — luaj",
+     "items": [
+      {
+       "id": "g5.0",
+       "lv": "Ajo që ndodh tani, thuhet me -ing: *I am playing.* Ajo që ndodh shpesh ose zakonisht, thuhet me trajtat e kësaj tabele: *I play.*"
+      },
+      {
+       "id": "g5.1",
+       "en": "I play",
+       "lv": "unë luaj"
+      },
+      {
+       "id": "g5.2",
+       "en": "you play",
+       "lv": "ti luan"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she plays",
+       "lv": "ai / ajo luan"
+      },
+      {
+       "id": "g5.4",
+       "en": "we play",
+       "lv": "ne luajmë"
+      },
+      {
+       "id": "g5.5",
+       "en": "you play",
+       "lv": "ju luani"
+      },
+      {
+       "id": "g5.6",
+       "en": "they play",
+       "lv": "ata / ato luajnë"
+      }
+     ]
+    },
+    {
+     "title": "2. Fjala pyetëse",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Fjala pyetëse, për shembull *what* — çfarë? ose *who* — kush?, qëndron në fillim të fjalisë. Pas *what* vihet *am*, *is* ose *are*, pastaj veta dhe në fund fjala me -ing."
+      },
+      {
+       "id": "g6.2",
+       "en": "What are you doing?",
+       "lv": "Çfarë po bën ti?"
+      },
+      {
+       "id": "g6.3",
+       "en": "What is he doing?",
+       "lv": "Çfarë po bën ai?"
+      },
+      {
+       "id": "g6.4",
+       "en": "What is she doing?",
+       "lv": "Çfarë po bën ajo?"
+      },
+      {
+       "id": "g6.5",
+       "en": "What are they doing?",
+       "lv": "Çfarë po bëjnë ata / ato?"
+      }
+     ]
+    },
+    {
+     "title": "3. Mohimi me *not*",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Kur në fjali ka *am*, *is* ose *are*, fjala *not* vihet menjëherë pas saj."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is not coming.",
+       "lv": "Ai nuk po vjen."
+      },
+      {
+       "id": "g7.3",
+       "en": "They are not singing.",
+       "lv": "Ata nuk po këndojnë."
+      },
+      {
+       "id": "g7.4",
+       "lv": "Në bisedë thuhet shkurt: *I'm not*, *he isn't*, *they aren't*."
+      },
+      {
+       "id": "g7.5",
+       "lv": "Në të tashmen e thjeshtë thuhet *do not* (shkurt *don't*), por pas *he* dhe *she* — *does not* (shkurt *doesn't*). Folja atëherë është pa -s."
+      },
+      {
+       "id": "g7.6",
+       "en": "I do not play.",
+       "lv": "Unë nuk luaj (zakonisht nuk luaj)."
+      },
+      {
+       "id": "g7.7",
+       "en": "He does not play.",
+       "lv": "Ai nuk luan (zakonisht nuk luan)."
+      },
+      {
+       "id": "g7.8",
+       "lv": "*no* do të thotë “jo”, *not* do të thotë “nuk”. Në përgjigje shpesh janë të dyja."
+      },
+      {
+       "id": "g7.9",
+       "en": "No, I am not playing.",
+       "lv": "Jo, unë nuk po luaj."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaj në anglisht çfarë po ndodh pikërisht tani. Pastaj përgjigjja shihet në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kush po pyet?",
+       "en": "Who is asking?",
+       "also": [
+        "Who's asking?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Pauli po pyet.",
+       "en": "Paul is asking."
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ata po pyesin.",
+       "en": "They are asking.",
+       "also": [
+        "They're asking."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "A po përgjigjet Pauli?",
+       "en": "Is Paul answering?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Jo, ai nuk po përgjigjet, ai po pyet.",
+       "en": "No, he is not answering; he is asking.",
+       "also": [
+        "No, he isn't answering; he's asking.",
+        "No, he's not answering; he's asking."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "A po këndojnë Pauli dhe Mary?",
+       "en": "Are Paul and Mary singing?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Jo, ata nuk po këndojnë, ata po llogaritin.",
+       "en": "No, they are not singing; they are doing sums.",
+       "also": [
+        "No, they aren't singing; they're doing sums.",
+        "No, they're not singing; they're doing sums."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Çfarë po bën ti?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Unë qëndroj në këmbë dhe po këndoj.",
+       "en": "I am standing and singing.",
+       "also": [
+        "I'm standing and singing."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "A po vizatoni ju?",
+       "en": "Are you drawing?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Po, ne po vizatojmë, por Mary po luan.",
+       "en": "Yes, we are drawing, but Mary is playing.",
+       "also": [
+        "Yes, we're drawing, but Mary is playing."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Çfarë po bëni ju?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ne po vijmë dhe po përgjigjemi.",
+       "en": "We are coming and answering.",
+       "also": [
+        "We're coming and answering."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Kush po shkon?",
+       "en": "Who is going?",
+       "also": [
+        "Who's going?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ne po shkojmë.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

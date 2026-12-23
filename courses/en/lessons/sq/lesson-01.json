@@ -1,0 +1,567 @@
+{
+ "id": "lesson1",
+ "title": "Mësimi 1",
+ "subtitle": "Foljet në kohën e tashme, fjalët, gramatika dhe përkthimi",
+ "intro": "Mësimi i parë: foljet në kohën e tashme, fjalët, shqiptimi, gramatika dhe përkthimi.",
+ "sections": [
+  {
+   "key": "verbi",
+   "title": "Foljet në kohën e tashme",
+   "intro": "Foljet dhe trajtat e tyre në kohën e tashme.",
+   "groups": [
+    {
+     "title": "*come* — vij",
+     "items": [
+      {
+       "id": "k1.1",
+       "en": "I come",
+       "lv": "unë vij"
+      },
+      {
+       "id": "k1.2",
+       "en": "you come",
+       "lv": "ti vjen"
+      },
+      {
+       "id": "k1.3",
+       "en": "he / she comes",
+       "lv": "ai / ajo vjen"
+      },
+      {
+       "id": "k1.4",
+       "en": "we come",
+       "lv": "ne vijmë"
+      },
+      {
+       "id": "k1.5",
+       "en": "you come",
+       "lv": "ju vini"
+      },
+      {
+       "id": "k1.6",
+       "en": "they come",
+       "lv": "ata / ato vijnë"
+      }
+     ]
+    },
+    {
+     "title": "*go* — shkoj",
+     "items": [
+      {
+       "id": "k2.1",
+       "en": "I go",
+       "lv": "unë shkoj"
+      },
+      {
+       "id": "k2.2",
+       "en": "you go",
+       "lv": "ti shkon"
+      },
+      {
+       "id": "k2.3",
+       "en": "he / she goes",
+       "lv": "ai / ajo shkon"
+      },
+      {
+       "id": "k2.4",
+       "en": "we go",
+       "lv": "ne shkojmë"
+      },
+      {
+       "id": "k2.5",
+       "en": "you go",
+       "lv": "ju shkoni"
+      },
+      {
+       "id": "k2.6",
+       "en": "they go",
+       "lv": "ata / ato shkojnë"
+      }
+     ]
+    },
+    {
+     "title": "*stand* — qëndroj në këmbë",
+     "items": [
+      {
+       "id": "k3.1",
+       "en": "I stand",
+       "lv": "unë qëndroj në këmbë"
+      },
+      {
+       "id": "k3.2",
+       "en": "you stand",
+       "lv": "ti qëndron në këmbë"
+      },
+      {
+       "id": "k3.3",
+       "en": "he / she stands",
+       "lv": "ai / ajo qëndron në këmbë"
+      },
+      {
+       "id": "k3.4",
+       "en": "we stand",
+       "lv": "ne qëndrojmë në këmbë"
+      },
+      {
+       "id": "k3.5",
+       "en": "you stand",
+       "lv": "ju qëndroni në këmbë"
+      },
+      {
+       "id": "k3.6",
+       "en": "they stand",
+       "lv": "ata / ato qëndrojnë në këmbë"
+      }
+     ]
+    },
+    {
+     "title": "*sing* — këndoj",
+     "items": [
+      {
+       "id": "k4.1",
+       "en": "I sing",
+       "lv": "unë këndoj"
+      },
+      {
+       "id": "k4.2",
+       "en": "you sing",
+       "lv": "ti këndon"
+      },
+      {
+       "id": "k4.3",
+       "en": "he / she sings",
+       "lv": "ai / ajo këndon"
+      },
+      {
+       "id": "k4.4",
+       "en": "we sing",
+       "lv": "ne këndojmë"
+      },
+      {
+       "id": "k4.5",
+       "en": "you sing",
+       "lv": "ju këndoni"
+      },
+      {
+       "id": "k4.6",
+       "en": "they sing",
+       "lv": "ata / ato këndojnë"
+      }
+     ]
+    },
+    {
+     "title": "Shembuj",
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Për atë që ndodh pikërisht tani, në anglisht përdoret *am*, *is* ose *are* dhe folja me -ing. Shpjegimi është në pjesën “Gramatika”."
+      },
+      {
+       "id": "p.1",
+       "en": "Are you standing? Yes, I am standing.",
+       "lv": "A qëndron ti në këmbë? Po, unë qëndroj në këmbë."
+      },
+      {
+       "id": "p.2",
+       "en": "Is Albert standing? Yes, he is standing.",
+       "lv": "A qëndron Alberti në këmbë? Po, ai qëndron në këmbë."
+      },
+      {
+       "id": "p.3",
+       "en": "Is Martha standing? Yes, she is standing.",
+       "lv": "A qëndron Martha në këmbë? Po, ajo qëndron në këmbë."
+      },
+      {
+       "id": "p.4",
+       "en": "Who is coming and singing? Albert and Martha are coming and singing.",
+       "lv": "Kush po vjen dhe po këndon? Alberti dhe Martha po vijnë dhe po këndojnë."
+      },
+      {
+       "id": "p.5",
+       "en": "Are you going? Yes, we are going.",
+       "lv": "A po shkoni ju? Po, ne po shkojmë."
+      },
+      {
+       "id": "p.6",
+       "en": "Who is standing and singing? Albert and Martha are standing and singing.",
+       "lv": "Kush qëndron në këmbë dhe po këndon? Alberti dhe Martha qëndrojnë në këmbë dhe po këndojnë."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Fjalët",
+   "intro": "Shqiptimi i përafërt i fjalëve jepet në kllapa me shkronjat e shqipes. Shenja “:” pas një zanoreje tregon se zanorja është e gjatë. Shkronjat ë, th, dh, sh, zh, ç, xh dhe z lexohen si në shqip. Kur fjala ka disa rrokje, rrokja e theksuar shkruhet me shkronja të mëdha. Kjo vlen edhe për mësimet e tjera.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "we",
+       "lv": "ne",
+       "ipa": "ui:"
+      },
+      {
+       "id": "v.2",
+       "lv": "Shkronja w shqiptohet si një u shumë e shkurtër me buzë të rrumbullakosura, jo si v e shqipes. Në kllapa e shënojmë me u."
+      },
+      {
+       "id": "v.3",
+       "en": "come",
+       "lv": "vij",
+       "ipa": "kam"
+      },
+      {
+       "id": "v.4",
+       "en": "go",
+       "lv": "shkoj",
+       "ipa": "gou"
+      },
+      {
+       "id": "v.5",
+       "en": "stand",
+       "lv": "qëndroj në këmbë",
+       "ipa": "ständ"
+      },
+      {
+       "id": "v.6",
+       "en": "sing",
+       "lv": "këndoj",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.7",
+       "en": "you come",
+       "lv": "ti vjen",
+       "ipa": "ju: kam"
+      },
+      {
+       "id": "v.8",
+       "en": "he comes",
+       "lv": "ai vjen",
+       "ipa": "hi: kamz"
+      },
+      {
+       "id": "v.9",
+       "en": "she comes",
+       "lv": "ajo vjen",
+       "ipa": "shi: kamz"
+      },
+      {
+       "id": "v.10",
+       "en": "who?",
+       "lv": "kush?",
+       "ipa": "hu:"
+      },
+      {
+       "id": "v.11",
+       "en": "yes",
+       "lv": "po",
+       "ipa": "jes"
+      },
+      {
+       "id": "v.12",
+       "en": "and",
+       "lv": "dhe",
+       "ipa": "änd"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Shqiptimi i saktë i fjalëve, i shënuar me shkronjat e shqipes, jepet në mësime."
+      },
+      {
+       "id": "i.2",
+       "lv": "Në anglisht fjalët shpesh shkruhen ndryshe nga ç’shqiptohen, prandaj mësoje shqiptimin bashkë me fjalën: *come* (kam), *who* (hu:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Shenja ä në kllapa është një e shumë e hapur, midis a-së dhe e-së së shqipes: *stand* (ständ), *and* (änd)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Shkronjat ng në fund të fjalës shqiptohen si një tingull i vetëm nëpër hundë; g-ja nuk dëgjohet më vete: *sing* (sing), *singing* (SINGing)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Paskajorja",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Trajta bazë e foljes. Në fjalorin e shqipes folja jepet në vetën e parë (“vij”), kurse në anglisht jepet trajta bazë, që nuk ka mbaresë të veçantë. Pas foljeve të tjera dhe në listat e fjalëve përpara saj shpesh qëndron *to*."
+      },
+      {
+       "id": "g1.2",
+       "en": "to come, to go, to stand, to sing",
+       "lv": "vij, shkoj, qëndroj në këmbë, këndoj"
+      }
+     ]
+    },
+    {
+     "title": "Mbaresat e kohës së tashme",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Në të tashmen e thjeshtë pothuajse të gjitha vetat kanë trajtën bazë. Mbaresa -s shtohet vetëm kur kryefjala është *he*, *she*, *it* ose një njeri a një send i vetëm: *he sings*, *Martha sings*."
+      },
+      {
+       "id": "g2.2",
+       "en": "sing",
+       "lv": "unë këndoj, ti këndon, ne këndojmë, ju këndoni, ata këndojnë"
+      },
+      {
+       "id": "g2.3",
+       "en": "sing + s = sings",
+       "lv": "ai / ajo këndon"
+      },
+      {
+       "id": "g2.4",
+       "en": "go + es = goes",
+       "lv": "ai / ajo shkon"
+      },
+      {
+       "id": "g2.5",
+       "lv": "Kjo e tashme (*I sing*) përdoret për atë që ndodh shpesh, zakonisht ose gjithmonë: *Martha sings.* — Martha këndon (ajo këndon zakonisht)."
+      }
+     ]
+    },
+    {
+     "title": "Çfarë ndodh pikërisht tani?",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Për atë që ndodh në këtë çast, thuhet: *am*, *is* ose *are* + folja me -ing. Në shqip kjo shprehet shpesh me “po”: “unë po këndoj”."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am singing",
+       "lv": "unë po këndoj (tani)"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are singing",
+       "lv": "ti po këndon (tani)"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is singing",
+       "lv": "ai / ajo po këndon (tani)"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are singing",
+       "lv": "ne po këndojmë (tani)"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are singing",
+       "lv": "ju po këndoni (tani)"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are singing",
+       "lv": "ata / ato po këndojnë (tani)"
+      },
+      {
+       "id": "g3.8",
+       "lv": "E-ja në fund të fjalës *come* bie para -ing: *come* → *coming*."
+      },
+      {
+       "id": "g3.9",
+       "lv": "Në bisedë thuhet shkurt: *I'm*, *you're*, *he's*, *she's*, *we're*, *they're*."
+      }
+     ]
+    },
+    {
+     "title": "Fjalitë pyetëse",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Kur në fjali ka *am*, *is* ose *are*, në pyetje kjo fjalë vihet para vetës."
+      },
+      {
+       "id": "g4.2",
+       "en": "You are coming. Are you coming?",
+       "lv": "Ti po vjen. A po vjen ti?"
+      },
+      {
+       "id": "g4.3",
+       "en": "He is singing. Is he singing?",
+       "lv": "Ai po këndon. A po këndon ai?"
+      },
+      {
+       "id": "g4.4",
+       "lv": "Në të tashmen e thjeshtë pyetja fillon me *do*, por kur veta është *he* ose *she*, fillon me *does*. Folja atëherë është pa -s."
+      },
+      {
+       "id": "g4.5",
+       "en": "You sing. Do you sing?",
+       "lv": "Ti këndon. A këndon ti?"
+      },
+      {
+       "id": "g4.6",
+       "en": "He sings. Does he sing?",
+       "lv": "Ai po këndon. A po këndon ai?"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Kur pyetet me *who* — kush?, rendi i fjalëve nuk ndryshon: *Who is singing?* — Kush po këndon?"
+      }
+     ]
+    },
+    {
+     "title": "Fjala për vetën nuk mund të lihet jashtë",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Në shqip mund të thuash “Po vij”. Në anglisht duhet thënë gjithmonë edhe veta, sepse mbaresa nuk e tregon atë: *I am coming.*"
+      },
+      {
+       "id": "g5.2",
+       "en": "Are you coming? Yes, I am coming.",
+       "lv": "A po vjen ti? Po, unë po vij."
+      }
+     ]
+    },
+    {
+     "title": "Dallimi i vetave",
+     "items": [
+      {
+       "id": "g6.1",
+       "en": "he comes",
+       "lv": "ai vjen"
+      },
+      {
+       "id": "g6.2",
+       "en": "she comes",
+       "lv": "ajo vjen"
+      },
+      {
+       "id": "g6.3",
+       "en": "they come",
+       "lv": "ata vijnë, ato vijnë"
+      },
+      {
+       "id": "g6.4",
+       "lv": "*you* do të thotë edhe “ti”, edhe “ju”, edhe “Ju” i mirësjelljes. Kuptimi del nga situata."
+      },
+      {
+       "id": "g6.5",
+       "lv": "*I* — unë — shkruhet gjithmonë me shkronjë të madhe, edhe në mes të fjalisë."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaj në anglisht çfarë po ndodh pikërisht tani. Pastaj përgjigjja shihet në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "A po vjen ti?",
+       "en": "Are you coming?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Po, unë po vij.",
+       "en": "Yes, I am coming.",
+       "also": [
+        "Yes, I'm coming."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kush po këndon?",
+       "en": "Who is singing?",
+       "also": [
+        "Who's singing?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Martha po këndon.",
+       "en": "Martha is singing."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "A po shkojnë ata?",
+       "en": "Are they going?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Po, ata po shkojnë.",
+       "en": "Yes, they are going.",
+       "also": [
+        "Yes, they're going."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "A qëndron ai në këmbë?",
+       "en": "Is he standing?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Po, ai qëndron në këmbë.",
+       "en": "Yes, he is standing.",
+       "also": [
+        "Yes, he's standing."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ne po shkojmë.",
+       "en": "We are going.",
+       "also": [
+        "We're going."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "A po shkoni ju?",
+       "en": "Are you going?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Alberti dhe Martha po vijnë e po shkojnë.",
+       "en": "Albert and Martha are coming and going."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

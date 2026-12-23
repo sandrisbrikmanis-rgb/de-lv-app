@@ -1,0 +1,479 @@
+{
+ "id": "lesson7",
+ "title": "Mësimi 7",
+ "subtitle": "Urdhërorja, forma e mirësjelljes dhe shumësi",
+ "intro": "Mësimi i shtatë: urdhërorja, forma e mirësjelljes dhe shumësi.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogë / fjali",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Jack, sing a song! What are you doing? I am singing a song.",
+       "lv": "Jack, këndo një këngë! Çfarë po bën? Unë po këndoj një këngë."
+      },
+      {
+       "id": "d.2",
+       "en": "Jack and Helen, sing a song! What are you doing? We are singing a song.",
+       "lv": "Jack dhe Helen, këndoni një këngë! Çfarë po bëni? Ne po këndojmë një këngë."
+      },
+      {
+       "id": "d.3",
+       "en": "Mrs Miller, please sing a song! What are you doing? I am singing a song.",
+       "lv": "Zonja Miller, ju lutem, këndoni një këngë! Çfarë po bëni Ju? Unë po këndoj një këngë."
+      },
+      {
+       "id": "d.4",
+       "en": "Jack, count the plates! What is Jack doing? He is counting the plates.",
+       "lv": "Jack, numëro pjatat! Çfarë po bën Jacku? Ai po numëron pjatat."
+      },
+      {
+       "id": "d.5",
+       "en": "Jack and Helen, count the plates! What are Jack and Helen doing? They are counting the plates.",
+       "lv": "Jack dhe Helen, numëroni pjatat! Çfarë po bëjnë Jacku dhe Helen? Ata po numërojnë pjatat."
+      },
+      {
+       "id": "d.6",
+       "en": "Mrs Miller, please count the plates!",
+       "lv": "Zonja Miller, ju lutem, numëroni pjatat!"
+      },
+      {
+       "id": "d.7",
+       "en": "Jack, open the window! What is Jack doing? He is opening the window.",
+       "lv": "Jack, hape dritaren! Çfarë po bën Jacku? Ai po hap dritaren."
+      },
+      {
+       "id": "d.8",
+       "en": "Jack and Helen, open the windows! What are Jack and Helen doing? They are opening the windows.",
+       "lv": "Jack dhe Helen, hapni dritaret! Çfarë po bëjnë Jacku dhe Helen? Ata po hapin dritaret."
+      },
+      {
+       "id": "d.9",
+       "en": "Mrs Miller, please open all the windows!",
+       "lv": "Zonja Miller, ju lutem, hapni të gjitha dritaret!"
+      },
+      {
+       "id": "d.10",
+       "en": "Mrs Miller is opening all the windows.",
+       "lv": "Zonja Miller po hap të gjitha dritaret."
+      },
+      {
+       "id": "d.0",
+       "lv": "Kur diçka tregohet ose emërtohet, në anglisht për një send thuhet *This is …*, për disa — *These are …*. Në shqip këtu thuhet “ky / kjo është” dhe “këta / këto janë”."
+      },
+      {
+       "id": "d.11",
+       "en": "This is the mirror. These are the mirrors.",
+       "lv": "Kjo është pasqyra. Këto janë pasqyrat."
+      },
+      {
+       "id": "d.12",
+       "en": "This is the cloth. These are the cloths.",
+       "lv": "Kjo është lecka. Këto janë leckat."
+      },
+      {
+       "id": "d.13",
+       "en": "This is the spade. These are the spades.",
+       "lv": "Kjo është lopata. Këto janë lopatat."
+      },
+      {
+       "id": "d.14",
+       "en": "This is the broom. These are the brooms.",
+       "lv": "Kjo është fshesa. Këto janë fshesat."
+      },
+      {
+       "id": "d.15",
+       "en": "This is the dustpan. These are the dustpans.",
+       "lv": "Kjo është lopatëza. Këto janë lopatëzat."
+      },
+      {
+       "id": "d.16",
+       "en": "This is the bowl. These are the bowls.",
+       "lv": "Ky është tasi. Këta janë tasat."
+      },
+      {
+       "id": "d.17",
+       "en": "This is the room. These are the rooms.",
+       "lv": "Kjo është dhoma. Këto janë dhomat."
+      },
+      {
+       "id": "d.18",
+       "en": "This is the bank. These are the banks.",
+       "lv": "Ky është bregu. Këto janë brigjet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sing",
+       "lv": "këndoj",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.2",
+       "en": "sing!",
+       "lv": "këndo!",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.3",
+       "en": "sing!",
+       "lv": "këndoni! (disa vetave)",
+       "ipa": "sing"
+      },
+      {
+       "id": "v.4",
+       "en": "please sing!",
+       "lv": "këndoni, ju lutem! (me mirësjellje)",
+       "ipa": "pli:z sing"
+      },
+      {
+       "id": "v.5",
+       "en": "the song",
+       "lv": "këngë",
+       "ipa": "dhë song"
+      },
+      {
+       "id": "v.6",
+       "en": "you",
+       "lv": "Ju",
+       "ipa": "ju:"
+      },
+      {
+       "id": "v.7",
+       "en": "count",
+       "lv": "numëroj",
+       "ipa": "kaunt"
+      },
+      {
+       "id": "v.8",
+       "en": "Mrs Miller",
+       "lv": "zonja Miller",
+       "ipa": "MIsiz MIla"
+      },
+      {
+       "id": "v.9",
+       "en": "open",
+       "lv": "hap",
+       "ipa": "OUpën"
+      },
+      {
+       "id": "v.10",
+       "en": "the window",
+       "lv": "dritare",
+       "ipa": "dhë UINdou"
+      },
+      {
+       "id": "v.11",
+       "en": "all",
+       "lv": "të gjithë, të gjitha",
+       "ipa": "o:l"
+      },
+      {
+       "id": "v.12",
+       "en": "the mirror",
+       "lv": "pasqyrë",
+       "ipa": "dhë MIra"
+      },
+      {
+       "id": "v.13",
+       "en": "the cloth",
+       "lv": "leckë",
+       "ipa": "dhë kloth"
+      },
+      {
+       "id": "v.14",
+       "en": "the spade",
+       "lv": "lopatë (për të gërmuar)",
+       "ipa": "dhë spejd"
+      },
+      {
+       "id": "v.15",
+       "en": "the broom",
+       "lv": "fshesë",
+       "ipa": "dhë bru:m"
+      },
+      {
+       "id": "v.16",
+       "en": "the dustpan",
+       "lv": "lopatëz (për pluhurin)",
+       "ipa": "dhë DASTpän"
+      },
+      {
+       "id": "v.17",
+       "en": "the bowl",
+       "lv": "tas",
+       "ipa": "dhë boul"
+      },
+      {
+       "id": "v.18",
+       "en": "the room",
+       "lv": "dhomë",
+       "ipa": "dhë ru:m"
+      },
+      {
+       "id": "v.19",
+       "en": "the bank",
+       "lv": "breg (i lumit); e njëjta fjalë do të thotë edhe “bankë” (ku mbahen paratë)",
+       "ipa": "dhë bänk"
+      },
+      {
+       "id": "v.20",
+       "en": "please",
+       "lv": "ju lutem, të lutem",
+       "ipa": "pli:z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Dy shkronjat oo në fjalët *broom* (bru:m) dhe *room* (ru:m) shqiptohen si u e gjatë (u:)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Shkronjat ow në fjalët *window* (UINdou) dhe *bowl* (boul) shqiptohen si ou. Në fjalën *now* (nau) ato tingëllojnë si au."
+      },
+      {
+       "id": "i.3",
+       "lv": "er dhe or të patheksuara në fund të një fjale më të gjatë shqiptohen si a e shkurtër, dhe r nuk dëgjohet: *Miller* (MIla), *mirror* (MIra)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Urdhërorja për një njeri",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Urdhërorja në anglisht është trajta bazë e foljes. Mbaresë nuk ka, dhe fjala *you* nuk thuhet."
+      },
+      {
+       "id": "g1.2",
+       "en": "sing!, count!, open!, answer!",
+       "lv": "këndo!, numëro!, hap!, përgjigju!"
+      },
+      {
+       "id": "g1.3",
+       "lv": "Përjashtime pothuajse nuk ka: edhe foljet që në të tashmen ndryshojnë, në urdhërore kanë trajtën bazë (*he goes*, por *Go!*)."
+      },
+      {
+       "id": "g1.4",
+       "en": "come!, go!, do!, go out!",
+       "lv": "eja!, shko!, bëj!, dil jashtë!"
+      }
+     ]
+    },
+    {
+     "title": "2. Urdhërorja për disa njerëz",
+     "id": "g-vos",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Urdhërorja për disa njerëz është krejt e njëjtë. Kujt i drejtohet, kuptohet nga thirrja: *Jack, sing!* — Jack, këndo! *Jack and Helen, sing!* — Jack dhe Helen, këndoni!"
+      },
+      {
+       "id": "g2.2",
+       "en": "sing!, count!, open!, answer!, come!, go!",
+       "lv": "këndoni!, numëroni!, hapni!, përgjigjuni!, ejani!, shkoni!"
+      }
+     ]
+    },
+    {
+     "title": "3. Urdhërorja e mirësjelljes",
+     "id": "g-usted",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Trajtë të veçantë mirësjelljeje nuk ka. Për t’u lutur me mirësjellje, shtohet *please* — ju lutem. Në fillim të fjalisë pas saj nuk vihet presje, por në fund para *please* presja vihet."
+      },
+      {
+       "id": "g3.2",
+       "en": "Please sing! Sing, please!",
+       "lv": "Këndoni, ju lutem!"
+      },
+      {
+       "id": "g3.3",
+       "en": "Please open the window! Open the window, please!",
+       "lv": "Hapni dritaren, ju lutem!"
+      },
+      {
+       "id": "g3.4",
+       "lv": "Kur i drejtohemi dikujt, *Mrs* dhe mbiemri do të thotë “zonja”, *Mr* dhe mbiemri — “zoti”: *Mrs Miller* — zonja Miller, *Mr Miller* — zoti Miller. Nyjë para tyre nuk ka."
+      }
+     ]
+    },
+    {
+     "title": "4. Urdhërorja mohore: *don't*",
+     "id": "g-dont",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Kur diçka nuk lejohet ose nuk duhet bërë, para foljes vihet *don't*. Trajta e plotë është *do not*."
+      },
+      {
+       "id": "g4.2",
+       "en": "Don't sing! Don't open the window!",
+       "lv": "Mos këndo! Mos e hap dritaren!"
+      },
+      {
+       "id": "g4.3",
+       "en": "Please don't go!",
+       "lv": "Të lutem, mos shko! Ju lutem, mos shkoni!"
+      }
+     ]
+    },
+    {
+     "title": "5. *count* — numëroj",
+     "id": "g-contar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I count",
+       "lv": "unë numëroj"
+      },
+      {
+       "id": "g5.2",
+       "en": "you count",
+       "lv": "ti numëron"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she counts",
+       "lv": "ai / ajo numëron"
+      },
+      {
+       "id": "g5.4",
+       "en": "we count",
+       "lv": "ne numërojmë"
+      },
+      {
+       "id": "g5.5",
+       "en": "you count",
+       "lv": "ju numëroni"
+      },
+      {
+       "id": "g5.6",
+       "en": "they count",
+       "lv": "ata / ato numërojnë"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Ushtrim",
+   "intro": "Thuaj tri urdhërore: të zakonshmen, mohoren dhe atë të mirësjelljes.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "ask: Ask! / Don't ask! / Please ask!",
+       "lv": "pyes — pyet! / mos pyet! / pyetni, ju lutem!"
+      },
+      {
+       "id": "u.2",
+       "en": "answer: Answer! / Don't answer! / Please answer!",
+       "lv": "përgjigjem — përgjigju! / mos u përgjigj! / përgjigjuni, ju lutem!"
+      },
+      {
+       "id": "u.3",
+       "en": "praise: Praise him! / Don't praise him! / Please praise him!",
+       "lv": "lavdëroj — lavdëroje! / mos e lavdëro! / lavdërojeni, ju lutem!"
+      },
+      {
+       "id": "u.4",
+       "en": "love: Love him! / Don't love him! / Please love him!",
+       "lv": "dua — duaje! / mos e duaj! / duajeni, ju lutem!"
+      },
+      {
+       "id": "u.5",
+       "en": "count: Count! / Don't count! / Please count!",
+       "lv": "numëroj — numëro! / mos numëro! / numëroni, ju lutem!"
+      },
+      {
+       "id": "u.6",
+       "en": "show: Show it! / Don't show it! / Please show it!",
+       "lv": "tregoj — tregoje! / mos e trego! / tregojeni, ju lutem!"
+      },
+      {
+       "id": "u.7",
+       "en": "draw: Draw! / Don't draw! / Please draw!",
+       "lv": "vizatoj — vizato! / mos vizato! / vizatoni, ju lutem!"
+      },
+      {
+       "id": "u.8",
+       "en": "do sums: Do sums! / Don't do sums! / Please do sums!",
+       "lv": "llogaris — llogarit! / mos llogarit! / llogaritni, ju lutem!"
+      },
+      {
+       "id": "u.9",
+       "en": "work: Work! / Don't work! / Please work!",
+       "lv": "punoj — puno! / mos puno! / punoni, ju lutem!"
+      },
+      {
+       "id": "u.10",
+       "en": "come: Come! / Don't come! / Please come!",
+       "lv": "vij — eja! / mos eja! / ejani, ju lutem!"
+      },
+      {
+       "id": "u.11",
+       "en": "go: Go! / Don't go! / Please go!",
+       "lv": "shkoj — shko! / mos shko! / shkoni, ju lutem!"
+      },
+      {
+       "id": "u.12",
+       "en": "stand: Stand! / Don't stand! / Please stand!",
+       "lv": "qëndroj në këmbë — qëndro në këmbë! / mos qëndro në këmbë! / qëndroni në këmbë, ju lutem!"
+      },
+      {
+       "id": "u.13",
+       "en": "open: Open it! / Don't open it! / Please open it!",
+       "lv": "hap — hape! / mos e hap! / hapeni, ju lutem!"
+      },
+      {
+       "id": "u.14",
+       "en": "sing: Sing! / Don't sing! / Please sing!",
+       "lv": "këndoj — këndo! / mos këndo! / këndoni, ju lutem!"
+      },
+      {
+       "id": "u.15",
+       "en": "do: Do it! / Don't do it! / Please do it!",
+       "lv": "bëj — bëje! / mos e bëj! / bëjeni, ju lutem!"
+      },
+      {
+       "id": "u.16",
+       "en": "take: Take it! / Don't take it! / Please take it!",
+       "lv": "marr — merre! / mos e merr! / merreni, ju lutem!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

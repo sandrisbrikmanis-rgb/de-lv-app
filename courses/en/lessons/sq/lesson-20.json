@@ -1,0 +1,950 @@
+{
+ "id": "lesson20",
+ "title": "Mësimi 20",
+ "subtitle": "the house, katet, made of (prej çfarë), into / out of",
+ "intro": "Mësimi i njëzetë: shtëpia, katet, numrat rreshtorë, materiali me made of dhe fjalët e kohës.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lexim",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "This house is tall.",
+       "lv": "Kjo shtëpi është e lartë."
+      },
+      {
+       "id": "d.2",
+       "en": "It has four floors.",
+       "lv": "Ajo ka katër kate."
+      },
+      {
+       "id": "d.3",
+       "en": "There are windows and doors in the outside walls.",
+       "lv": "Në muret e jashtme ka dritare dhe dyer."
+      },
+      {
+       "id": "d.4",
+       "en": "The outside walls are made of stone.",
+       "lv": "Muret e jashtme janë prej guri."
+      },
+      {
+       "id": "d.5",
+       "en": "The inside walls and the doors are made of wood.",
+       "lv": "Muret e brendshme dhe dyert janë prej druri."
+      },
+      {
+       "id": "d.6",
+       "en": "The windows are made of glass.",
+       "lv": "Dritaret janë prej xhami."
+      },
+      {
+       "id": "d.7",
+       "en": "There are ten flats in the house.",
+       "lv": "Në shtëpi ka dhjetë banesa."
+      },
+      {
+       "id": "d.8",
+       "en": "Each flat has three rooms, a hall and a kitchen.",
+       "lv": "Çdo banesë ka tri dhoma, një paradhomë dhe një kuzhinë."
+      },
+      {
+       "id": "d.9",
+       "en": "Under the roof there is an attic.",
+       "lv": "Nën çati është papafingoja."
+      },
+      {
+       "id": "d.10",
+       "en": "Under the house there is a cellar.",
+       "lv": "Nën shtëpi është bodrumi."
+      },
+      {
+       "id": "d.11",
+       "en": "There are three chimneys on the roof.",
+       "lv": "Mbi çati ka tre oxhaqe."
+      },
+      {
+       "id": "d.12",
+       "en": "The chimney sweep is climbing onto the roof. He is cleaning the chimneys.",
+       "lv": "Oxhakpastruesi po ngjitet në çati. Ai po i pastron oxhaqet."
+      },
+      {
+       "id": "d.13",
+       "en": "The city has many houses.",
+       "lv": "Qyteti ka shumë shtëpi."
+      },
+      {
+       "id": "d.14",
+       "en": "There are many flats in the houses.",
+       "lv": "Në shtëpi ka shumë banesa."
+      },
+      {
+       "id": "d.15",
+       "en": "Many people live in the flats.",
+       "lv": "Në banesa jetojnë shumë njerëz."
+      },
+      {
+       "id": "d.16",
+       "en": "All the people work.",
+       "lv": "Të gjithë njerëzit punojnë."
+      },
+      {
+       "id": "d.17",
+       "en": "All the people have to work.",
+       "lv": "Të gjithë njerëzit duhet të punojnë."
+      },
+      {
+       "id": "d.18",
+       "en": "We live on the third floor.",
+       "lv": "Ne banojmë në katin e katërt."
+      },
+      {
+       "id": "d.19",
+       "en": "I have to carry the firewood up to the third floor.",
+       "lv": "Unë duhet t’i ngjis drutë në katin e katërt."
+      },
+      {
+       "id": "d.20",
+       "en": "I am carrying the firewood to the kitchen.",
+       "lv": "Unë po i mbart drutë në kuzhinë."
+      },
+      {
+       "id": "d.21",
+       "en": "I am putting the firewood into the stove.",
+       "lv": "Unë po i fus drutë në sobë."
+      },
+      {
+       "id": "d.22",
+       "en": "I am lighting the firewood.",
+       "lv": "Unë po i ndez drutë."
+      },
+      {
+       "id": "d.23",
+       "en": "Soon the firewood is burning with a clear, bright flame.",
+       "lv": "Së shpejti drutë digjen me një flakë të çelët e të shndritshme."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the house",
+       "lv": "shtëpi",
+       "ipa": "dhë haus"
+      },
+      {
+       "id": "v.2",
+       "en": "the floor",
+       "lv": "kat; dysheme",
+       "ipa": "dhë flo:"
+      },
+      {
+       "id": "v.3",
+       "en": "the stone wall",
+       "lv": "mur guri",
+       "ipa": "dhë stoun uo:l"
+      },
+      {
+       "id": "v.4",
+       "en": "the stone",
+       "lv": "gur",
+       "ipa": "dhë stoun"
+      },
+      {
+       "id": "v.5",
+       "en": "the wood",
+       "lv": "dru (materiali)",
+       "ipa": "dhë uud"
+      },
+      {
+       "id": "v.6",
+       "en": "the firewood",
+       "lv": "dru zjarri",
+       "ipa": "dhë FAJëuud"
+      },
+      {
+       "id": "v.7",
+       "en": "the glass",
+       "lv": "xham",
+       "ipa": "dhë gla:s"
+      },
+      {
+       "id": "v.8",
+       "en": "made of glass",
+       "lv": "prej xhami",
+       "ipa": "mejd ov gla:s"
+      },
+      {
+       "id": "v.9",
+       "en": "the flat",
+       "lv": "banesë",
+       "ipa": "dhë flät"
+      },
+      {
+       "id": "v.10",
+       "en": "the hall",
+       "lv": "paradhomë",
+       "ipa": "dhë ho:l"
+      },
+      {
+       "id": "v.11",
+       "en": "the kitchen",
+       "lv": "kuzhinë",
+       "ipa": "dhë KIçin"
+      },
+      {
+       "id": "v.12",
+       "en": "the roof",
+       "lv": "çati",
+       "ipa": "dhë ru:f"
+      },
+      {
+       "id": "v.13",
+       "en": "the attic",
+       "lv": "papafingo",
+       "ipa": "dhi: ÄTik"
+      },
+      {
+       "id": "v.14",
+       "en": "the cellar",
+       "lv": "bodrum",
+       "ipa": "dhë SEla"
+      },
+      {
+       "id": "v.15",
+       "en": "the chimney",
+       "lv": "oxhak",
+       "ipa": "dhë ÇIMni"
+      },
+      {
+       "id": "v.16",
+       "en": "the chimney sweep",
+       "lv": "oxhakpastrues",
+       "ipa": "dhë ÇIMni sui:p"
+      },
+      {
+       "id": "v.17",
+       "en": "the city",
+       "lv": "qytet",
+       "ipa": "dhë SIti"
+      },
+      {
+       "id": "v.18",
+       "en": "live",
+       "lv": "jetoj",
+       "ipa": "liv"
+      },
+      {
+       "id": "v.19",
+       "en": "carry",
+       "lv": "mbart",
+       "ipa": "KÄri"
+      },
+      {
+       "id": "v.20",
+       "en": "climb",
+       "lv": "ngjitem (lart)",
+       "ipa": "klajm"
+      },
+      {
+       "id": "v.21",
+       "en": "put into",
+       "lv": "fus, vë brenda",
+       "ipa": "put INtu"
+      },
+      {
+       "id": "v.22",
+       "en": "the stove",
+       "lv": "sobë / furrë",
+       "ipa": "dhë stouv"
+      },
+      {
+       "id": "v.23",
+       "en": "light",
+       "lv": "ndez",
+       "ipa": "lajt"
+      },
+      {
+       "id": "v.24",
+       "en": "soon",
+       "lv": "së shpejti",
+       "ipa": "su:n"
+      },
+      {
+       "id": "v.25",
+       "en": "burn",
+       "lv": "digjem",
+       "ipa": "bë:n"
+      },
+      {
+       "id": "v.26",
+       "en": "the flame",
+       "lv": "flakë",
+       "ipa": "dhë flejm"
+      },
+      {
+       "id": "v.27",
+       "en": "clear",
+       "lv": "i çelët, i qartë",
+       "ipa": "klia"
+      },
+      {
+       "id": "v.28",
+       "en": "bright",
+       "lv": "i shndritshëm, i ndritshëm",
+       "ipa": "brajt"
+      },
+      {
+       "id": "v.29",
+       "en": "the door",
+       "lv": "derë",
+       "ipa": "dhë do:"
+      },
+      {
+       "id": "v.30",
+       "en": "the window",
+       "lv": "dritare",
+       "ipa": "dhë UINdou"
+      },
+      {
+       "id": "v.31",
+       "en": "the person, the people",
+       "lv": "njeri, njerëz",
+       "ipa": "dhë PË:sën, dhë PI:pl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Kati dhe banesa",
+     "id": "g-stavs",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Në Britaninë e Madhe kati përdhes është *the ground floor*, kurse *the first floor* është kati mbi të. Këtu katin përdhes e numërojmë si katin e parë, prandaj “kati i katërt” është *the third floor*. Edhe në SHBA kati përdhes numërohet si kati i parë."
+      },
+      {
+       "id": "g1.2",
+       "en": "We live on the third floor.",
+       "lv": "Ne banojmë në katin e katërt."
+      },
+      {
+       "id": "g1.3",
+       "en": "The flat has three rooms.",
+       "lv": "Banesa ka tri dhoma."
+      },
+      {
+       "id": "g1.4",
+       "lv": "Në një kat — *on*: *on the third floor*. Në një banesë — *in*: *in the flat*. *floor* do të thotë edhe “dysheme”."
+      }
+     ]
+    },
+    {
+     "title": "Numrat rreshtorë",
+     "id": "g-karta",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Numri rreshtor zakonisht formohet me -th: *four* → *fourth*. Tre të parët duhen mësuar. Përpara zakonisht qëndron *the*: *the second house* — shtëpia e dytë. Ndryshe nga shqipja, ata nuk ndryshojnë sipas gjinisë."
+      },
+      {
+       "id": "g2.2",
+       "en": "first",
+       "lv": "i pari, e para"
+      },
+      {
+       "id": "g2.3",
+       "en": "second",
+       "lv": "i dyti, e dyta"
+      },
+      {
+       "id": "g2.4",
+       "en": "third",
+       "lv": "i treti, e treta"
+      },
+      {
+       "id": "g2.5",
+       "en": "fourth",
+       "lv": "i katërti, e katërta"
+      },
+      {
+       "id": "g2.6",
+       "en": "fifth",
+       "lv": "i pesti, e pesta"
+      }
+     ]
+    },
+    {
+     "title": "Prej çfarë? — *made of* + materiali",
+     "id": "g-de",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Materiali prej të cilit është diçka, emërtohet me *made of*, pa nyjë. Në pyetje *of* mbetet në fund: *What are the doors made of?* — Prej çfarë janë dyert?"
+      },
+      {
+       "id": "g3.2",
+       "en": "The outside walls are made of stone.",
+       "lv": "Muret e jashtme janë prej guri."
+      },
+      {
+       "id": "g3.3",
+       "en": "The doors are made of wood.",
+       "lv": "Dyert janë prej druri."
+      },
+      {
+       "id": "g3.4",
+       "en": "The windows are made of glass.",
+       "lv": "Dritaret janë prej xhami."
+      },
+      {
+       "id": "g3.5",
+       "lv": "*wall* do të thotë “mur”. Muret e jashtme të shtëpisë janë *the outside walls*, kurse një mur guri më vete — *a stone wall*."
+      }
+     ]
+    },
+    {
+     "title": "Kur? — fjalët e kohës",
+     "id": "g-kad",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "“Kur?” në anglisht është *when?*. Fjala *ago* qëndron pas kohës, si “më parë” në shqip. Fjalë kohe që përdoren shpesh:"
+      },
+      {
+       "id": "g4.2",
+       "en": "during the day",
+       "lv": "ditën"
+      },
+      {
+       "id": "g4.3",
+       "en": "at night",
+       "lv": "natën"
+      },
+      {
+       "id": "g4.4",
+       "en": "in summer",
+       "lv": "verës"
+      },
+      {
+       "id": "g4.5",
+       "en": "in January",
+       "lv": "në janar"
+      },
+      {
+       "id": "g4.6",
+       "en": "three days ago",
+       "lv": "tri ditë më parë"
+      }
+     ]
+    },
+    {
+     "title": "*into*, *onto*, *out of*",
+     "id": "g-al",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Ku? — *in* (brenda) dhe *on* (mbi). Për ku? — *into* dhe *onto*. “Jashtë nga” është *out of*."
+      },
+      {
+       "id": "g5.2",
+       "en": "He is climbing onto the roof.",
+       "lv": "Ai po ngjitet në çati. (për ku?)"
+      },
+      {
+       "id": "g5.3",
+       "en": "He is standing on the roof.",
+       "lv": "Ai qëndron në këmbë mbi çati. (ku?)"
+      },
+      {
+       "id": "g5.4",
+       "en": "into the kitchen, out of the house",
+       "lv": "në kuzhinë (për ku?), jashtë nga shtëpia"
+      },
+      {
+       "id": "g5.5",
+       "en": "in the flat",
+       "lv": "në banesë (ku?)"
+      }
+     ]
+    },
+    {
+     "title": "Emër + emër",
+     "id": "g-salikt",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Dy emra në anglisht shpesh vihen pranë njëri-tjetrit. Kryesorja është fjala e fundit, e para tregon çfarë lloji është. Disa shkruhen veç, disa — bashkë."
+      },
+      {
+       "id": "g6.2",
+       "en": "the kitchen door",
+       "lv": "dera e kuzhinës"
+      },
+      {
+       "id": "g6.3",
+       "en": "the stone house",
+       "lv": "shtëpi prej guri"
+      },
+      {
+       "id": "g6.4",
+       "en": "the chimney sweep",
+       "lv": "oxhakpastrues"
+      },
+      {
+       "id": "g6.5",
+       "en": "the fire + the wood = the firewood",
+       "lv": "dru zjarri"
+      }
+     ]
+    },
+    {
+     "title": "*light* — ndez",
+     "id": "g-encender",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Fjala *light* ka disa kuptime: “ndez”, “dritë” dhe “i lehtë” ose “i çelët”. Kuptimi del nga fjalia."
+      },
+      {
+       "id": "g7.1",
+       "en": "I light",
+       "lv": "unë ndez"
+      },
+      {
+       "id": "g7.2",
+       "en": "you light",
+       "lv": "ti ndez"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she lights",
+       "lv": "ai / ajo ndez"
+      },
+      {
+       "id": "g7.4",
+       "en": "we light",
+       "lv": "ne ndezim"
+      },
+      {
+       "id": "g7.5",
+       "en": "you light",
+       "lv": "ju ndizni"
+      },
+      {
+       "id": "g7.6",
+       "en": "they light",
+       "lv": "ata / ato ndezin"
+      }
+     ]
+    },
+    {
+     "title": "*carry* dhe *climb*",
+     "id": "g-subir",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*carry* — mbart, *climb* — ngjitem. Kur diçka mbartet lart, shtohet *up*. Pas *he* dhe *she*: *he carries* (y → ies), *he climbs*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I am carrying the firewood up to the third floor.",
+       "lv": "Unë po i ngjis drutë në katin e katërt."
+      },
+      {
+       "id": "g8.3",
+       "en": "The chimney sweep is climbing onto the roof.",
+       "lv": "Oxhakpastruesi po ngjitet në çati."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Shkronja b në fund të fjalës *climb* nuk shqiptohet: (klajm)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Shkronjat oo shqiptohen herë gjatë, herë shkurt: *roof* (ru:f), *soon* (su:n), por *wood* (uud)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Shkronjat tch tingëllojnë si ç, dhe edhe ch zakonisht tingëllon si ç: *chimney* (ÇIMni), *kitchen* (KIçin)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Shkronjat gh në fjalët *light* (lajt) dhe *bright* (brajt) nuk shqiptohen."
+      },
+      {
+       "id": "i.5",
+       "lv": "Në fjalët *door* (do:) dhe *floor* (flo:) shkronjat oo shqiptohen si o e gjatë (o:), kurse r në Britaninë e Madhe nuk shqiptohet."
+      },
+      {
+       "id": "i.6",
+       "lv": "Në fjalën *live* i është e shkurtër, dhe e-ja në fund nuk shqiptohet: (liv)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Ushtrim",
+   "intro": "Ku? — *in* ose *on*, për ku? — *into*. Mbaj mend: *in front of*, por *under* dhe *cross* janë pa *of*.",
+   "groups": [
+    {
+     "title": "Vendos *in*, *on*, *into*, *of* ose *the*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The wolf lives ... the forest.",
+       "answer": "The wolf lives in the forest."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "This man lives ... the house.",
+       "answer": "This man lives in the house."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The chimney sweep is standing ... the roof.",
+       "answer": "The chimney sweep is standing on the roof."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The farmer works ... the field.",
+       "answer": "The farmer works in the field."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The farmer is working ... the meadow.",
+       "answer": "The farmer is working in the meadow."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The woodcutter is sawing the wood ... the barn.",
+       "answer": "The woodcutter is sawing the wood in the barn."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The pupil is putting the glass ... the table.",
+       "answer": "The pupil is putting the glass on the table."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The hunter is going ... the forest.",
+       "answer": "The hunter is going into the forest."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The cat is crawling under ... bench.",
+       "answer": "The cat is crawling under the bench."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The ball is rolling under ... wardrobe.",
+       "answer": "The ball is rolling under the wardrobe."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "This man is crossing ... bridge.",
+       "answer": "This man is crossing the bridge."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "That man is standing under ... bridge.",
+       "answer": "That man is standing under the bridge."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "There is a mirror ... the wall.",
+       "answer": "There is a mirror on the wall."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The brother is putting the vase in front ... the mirror.",
+       "answer": "The brother is putting the vase in front of the mirror."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "en": "The child likes running ... the street.",
+       "answer": "The child likes running into the street."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "en": "The child likes playing ... the street.",
+       "answer": "The child likes playing in the street."
+      },
+      {
+       "id": "f.17",
+       "type": "fill",
+       "en": "The child likes playing ... the garden.",
+       "answer": "The child likes playing in the garden."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaj në anglisht. Pastaj përgjigjja shihet në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Çfarë është e lartë?",
+       "en": "What is tall?",
+       "also": [
+        "What's tall?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Sa kate ka shtëpia?",
+       "en": "How many floors does the house have?",
+       "also": [
+        "How many floors has the house got?",
+        "How many floors are there in the house?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Ku ka dritare dhe dyer?",
+       "en": "Where are the windows and doors?",
+       "also": [
+        "Where are the windows and the doors?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Prej çfarë janë muret e jashtme?",
+       "en": "What are the outside walls made of?",
+       "also": [
+        "What are the walls made of?",
+        "What are the stone walls made of?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Prej çfarë janë dyert?",
+       "en": "What are the doors made of?",
+       "also": [
+        "What is the door made of?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Prej çfarë janë dritaret?",
+       "en": "What are the windows made of?"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Ku ka dhjetë banesa?",
+       "en": "Where are there ten flats?",
+       "also": [
+        "Where are the ten flats?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Çfarë ka çdo banesë?",
+       "en": "What is there in each flat?",
+       "also": [
+        "What is in each flat?",
+        "What does each flat have?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Ku është bodrumi?",
+       "en": "Where is the cellar?",
+       "also": [
+        "Where's the cellar?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ku është papafingoja?",
+       "en": "Where is the attic?",
+       "also": [
+        "Where's the attic?"
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Ku ka tre oxhaqe?",
+       "en": "Where are there three chimneys?",
+       "also": [
+        "Where are the three chimneys?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Për ku po ngjitet oxhakpastruesi?",
+       "en": "Where is the chimney sweep climbing?",
+       "also": [
+        "Where is the chimney sweep climbing to?"
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Ku qëndron ai në këmbë?",
+       "en": "Where is he standing?",
+       "also": [
+        "Where's he standing?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Çfarë po bën ai?",
+       "en": "What is he doing?",
+       "also": [
+        "What's he doing?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Çfarë ka në qytet?",
+       "en": "What does the city have?",
+       "also": [
+        "What is there in the city?",
+        "What has the city got?",
+        "What is in the city?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Ku ka shumë banesa?",
+       "en": "Where are there many flats?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Ku jetojnë shumë njerëz?",
+       "en": "Where do many people live?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Kush punon?",
+       "en": "Who works?",
+       "also": [
+        "Who is working?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Kush duhet të punojë?",
+       "en": "Who has to work?",
+       "also": [
+        "Who must work?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Në cilin kat banon ti?",
+       "en": "Which floor do you live on?",
+       "also": [
+        "What floor do you live on?"
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Ku duhet t’i mbartësh drutë?",
+       "en": "Where do you have to carry the firewood?",
+       "also": [
+        "Where do you have to carry the firewood to?",
+        "Where must you carry the firewood?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Ku po i fut ti drutë?",
+       "en": "Where are you putting the firewood?",
+       "also": [
+        "Where do you put the firewood?"
+       ]
+      },
+      {
+       "id": "t.23",
+       "type": "translate",
+       "lv": "Çfarë po ndez ti?",
+       "en": "What are you lighting?",
+       "also": [
+        "What do you light?"
+       ]
+      },
+      {
+       "id": "t.24",
+       "type": "translate",
+       "lv": "Çfarë po digjet me flakë të çelët?",
+       "en": "What is burning brightly?",
+       "also": [
+        "What burns brightly?"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

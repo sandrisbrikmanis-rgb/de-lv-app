@@ -1,0 +1,663 @@
+{
+ "id": "pagePronunciation",
+ "title": "Shqiptimi: zanoret dhe theksi",
+ "subtitle": "Zanoret e shkurtra dhe të gjata; diftongjet; zanorja e patheksuar; theksi",
+ "intro": "Në anglisht e njëjta shkronjë mund të shqiptohet ndryshe. Prandaj mësoje çdo fjalë bashkë me shqiptimin dhe rrokjen e theksuar.",
+ "sections": [
+  {
+   "key": "isie",
+   "title": "Zanoret e shkurtra",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Shqiptimi në kllapa është i përafërt, me shkronjat e shqipes. Rrokja e theksuar shkruhet me shkronja të mëdha. Shenja ä është një e shumë e hapur, midis a-së dhe e-së. Tingullin w e shënojmë me u; th, dh, sh, zh, ç, xh dhe z lexohen si në shqip."
+      },
+      {
+       "id": "v.1",
+       "en": "man",
+       "lv": "burrë",
+       "ipa": "män"
+      },
+      {
+       "id": "v.2",
+       "en": "bed",
+       "lv": "krevat",
+       "ipa": "bed"
+      },
+      {
+       "id": "v.3",
+       "en": "sit",
+       "lv": "rri ulur",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.4",
+       "en": "not",
+       "lv": "nuk, s’",
+       "ipa": "not"
+      },
+      {
+       "id": "v.5",
+       "en": "clock",
+       "lv": "orë (muri ose tavoline)",
+       "ipa": "klok"
+      },
+      {
+       "id": "v.6",
+       "en": "but",
+       "lv": "por",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.7",
+       "en": "book",
+       "lv": "libër",
+       "ipa": "buk"
+      },
+      {
+       "id": "v.8",
+       "lv": "Në Britaninë e Madhe në fjalët *not* dhe *clock* ka një o të shkurtër, të hapur."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "garie",
+   "title": "Zanoret e gjata",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "Zanoret e gjata i shënojmë me dy pika pas shkronjës: a:, ë:, i:, o:, u:."
+      },
+      {
+       "id": "g.1",
+       "en": "see",
+       "lv": "shoh",
+       "ipa": "si:"
+      },
+      {
+       "id": "g.2",
+       "en": "blue",
+       "lv": "blu",
+       "ipa": "blu:"
+      },
+      {
+       "id": "g.3",
+       "en": "car",
+       "lv": "makinë",
+       "ipa": "ka:"
+      },
+      {
+       "id": "g.4",
+       "en": "door",
+       "lv": "derë",
+       "ipa": "do:"
+      },
+      {
+       "id": "g.5",
+       "en": "girl",
+       "lv": "vajzë",
+       "ipa": "gë:l"
+      },
+      {
+       "id": "g.6",
+       "en": "word",
+       "lv": "fjalë",
+       "ipa": "uë:d"
+      },
+      {
+       "id": "g.7",
+       "lv": "Në Britaninë e Madhe r në këto fjalë nuk shqiptohet, ajo vetëm e zgjat zanoren. Tingulli ë: në fjalët *girl* dhe *word* i ngjan ë-së së theksuar të shqipes (si në “këmbë”), por është i gjatë: gjuha është në mes të gojës, buzët nuk janë të rrumbullakosura."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pari",
+   "title": "Tingulli e ndryshon kuptimin",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Këto fjalë dallohen vetëm nga zanorja, prandaj shqiptoji me kujdes."
+      },
+      {
+       "id": "p.1",
+       "en": "ship — sheep",
+       "lv": "anije — dele",
+       "ipa": "ship — shi:p"
+      },
+      {
+       "id": "p.2",
+       "en": "live — leave",
+       "lv": "jetoj — largohem",
+       "ipa": "liv — li:v"
+      },
+      {
+       "id": "p.3",
+       "en": "full — fool",
+       "lv": "plot — budalla",
+       "ipa": "ful — fu:l"
+      },
+      {
+       "id": "p.4",
+       "en": "man — men",
+       "lv": "burri — burrat",
+       "ipa": "män — men"
+      },
+      {
+       "id": "p.5",
+       "en": "cat — cut",
+       "lv": "mace — pres",
+       "ipa": "kät — kat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Diftongjet",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.1",
+       "en": "say",
+       "lv": "them",
+       "ipa": "sej"
+      },
+      {
+       "id": "w.2",
+       "en": "name",
+       "lv": "fjalë",
+       "ipa": "nejm"
+      },
+      {
+       "id": "w.3",
+       "en": "my",
+       "lv": "im, ime",
+       "ipa": "maj"
+      },
+      {
+       "id": "w.4",
+       "en": "go",
+       "lv": "shkoj",
+       "ipa": "gou"
+      },
+      {
+       "id": "w.5",
+       "en": "now",
+       "lv": "tani",
+       "ipa": "nau"
+      },
+      {
+       "id": "w.6",
+       "en": "boy",
+       "lv": "djalë",
+       "ipa": "boj"
+      },
+      {
+       "id": "w.7",
+       "en": "here",
+       "lv": "këtu",
+       "ipa": "hia"
+      },
+      {
+       "id": "w.8",
+       "en": "chair",
+       "lv": "karrige",
+       "ipa": "çea"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "neuzsverts",
+   "title": "Zanorja e patheksuar",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "Në rrokjen e patheksuar zanorja shpesh është shumë e shkurtër dhe e paqartë, cilado qoftë shkronja, afër ë-së së patheksuar të shqipes. Në kllapa e shkruajmë me ë ose a."
+      },
+      {
+       "id": "x.1",
+       "en": "about",
+       "lv": "për; rreth, afërsisht",
+       "ipa": "ëBAUT"
+      },
+      {
+       "id": "x.2",
+       "en": "teacher",
+       "lv": "mësues, mësuese",
+       "ipa": "TI:ça"
+      },
+      {
+       "id": "x.3",
+       "en": "banana",
+       "lv": "banane",
+       "ipa": "bëNA:na"
+      },
+      {
+       "id": "x.4",
+       "en": "lemon",
+       "lv": "limon",
+       "ipa": "LEmën"
+      },
+      {
+       "id": "x.5",
+       "en": "a cup of tea",
+       "lv": "një filxhan çaj",
+       "ipa": "ë kap ëv ti:"
+      },
+      {
+       "id": "x.6",
+       "lv": "Edhe fjalët e vogla *a*, *the*, *of*, *to*, *and* në fjali zakonisht shqiptohen shkurt dhe dobët."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "e",
+   "title": "E-ja e pazëshme në fund të fjalës",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.0",
+       "lv": "Shkronja e në fund të fjalës zakonisht nuk shqiptohet. Zanorja para saj shpesh tingëllon njësoj si emri i shkronjës në alfabetin anglez."
+      },
+      {
+       "id": "e.1",
+       "en": "hat — hate",
+       "lv": "kapelë — urrej",
+       "ipa": "hät — hejt"
+      },
+      {
+       "id": "e.2",
+       "en": "win — wine",
+       "lv": "fitoj — verë",
+       "ipa": "uin — uajn"
+      },
+      {
+       "id": "e.3",
+       "en": "not — note",
+       "lv": "nuk — shënim",
+       "ipa": "not — nout"
+      },
+      {
+       "id": "e.4",
+       "en": "cut — cute",
+       "lv": "pres — i lezetshëm, i këndshëm",
+       "ipa": "kat — kju:t"
+      },
+      {
+       "id": "e.5",
+       "lv": "Ka përjashtime: *come* (kam), *have* (häv), *give* (giv), *love* (lav)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "burti",
+   "title": "Bashkimet më të shpeshta të shkronjave",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.1",
+       "en": "tree, read",
+       "lv": "pemë, lexoj — ee, ea",
+       "ipa": "tri:, ri:d"
+      },
+      {
+       "id": "b.2",
+       "en": "school, book",
+       "lv": "shkollë, libër — oo është e gjatë ose e shkurtër",
+       "ipa": "sku:l, buk"
+      },
+      {
+       "id": "b.3",
+       "en": "rain, day",
+       "lv": "shi, ditë — ai, ay",
+       "ipa": "rejn, dej"
+      },
+      {
+       "id": "b.4",
+       "en": "night, light",
+       "lv": "natë, dritë — igh",
+       "ipa": "najt, lajt"
+      },
+      {
+       "id": "b.5",
+       "en": "house, brown",
+       "lv": "shtëpi, kafe (ngjyra) — ou, ow",
+       "ipa": "haus, braun"
+      },
+      {
+       "id": "b.6",
+       "en": "snow, boat",
+       "lv": "borë, varkë — ow, oa",
+       "ipa": "snou, bout"
+      },
+      {
+       "id": "b.7",
+       "en": "draw, autumn",
+       "lv": "vizatoj, vjeshtë — aw, au",
+       "ipa": "dro:, O:tëm"
+      },
+      {
+       "id": "b.8",
+       "en": "bird, nurse",
+       "lv": "zog, infermiere — ir, ur",
+       "ipa": "bë:d, në:s"
+      },
+      {
+       "id": "b.9",
+       "lv": "Edhe këtu ka përjashtime: *bread* (bred) — bukë, *friend* (frend) — mik."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Shkronja a në fjalët *ask*, *bath*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "Në disa fjalë të shpeshta në Britaninë e Madhe thuhet a e gjatë (a:), kurse në SHBA — e shumë e hapur (ä)."
+      },
+      {
+       "id": "a.1",
+       "en": "ask",
+       "lv": "pyes",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "a.2",
+       "en": "bath",
+       "lv": "vaskë, banjë",
+       "ipa": "ba:th"
+      },
+      {
+       "id": "a.3",
+       "en": "class",
+       "lv": "klasë",
+       "ipa": "kla:s"
+      },
+      {
+       "id": "a.4",
+       "en": "dance",
+       "lv": "vallëzoj, kërcej",
+       "ipa": "da:ns"
+      },
+      {
+       "id": "a.5",
+       "en": "half",
+       "lv": "gjysmë",
+       "ipa": "ha:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Ku bie theksi?",
+   "groups": [
+    {
+     "title": "1. Emrat dhe mbiemrat me dy rrokje",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Theksi zakonisht bie mbi rrokjen e parë, kurse në shqip ai bie më shpesh mbi rrokjen e fundit të temës së fjalës."
+      },
+      {
+       "id": "u1.1",
+       "en": "table",
+       "lv": "tryezë",
+       "ipa": "TEJbl"
+      },
+      {
+       "id": "u1.2",
+       "en": "garden",
+       "lv": "kopsht",
+       "ipa": "GA:dën"
+      },
+      {
+       "id": "u1.3",
+       "en": "happy",
+       "lv": "i lumtur",
+       "ipa": "HÄpi"
+      }
+     ]
+    },
+    {
+     "title": "2. Foljet me dy rrokje",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Theksi shpesh bie mbi rrokjen e dytë, por jo gjithmonë: te *answer* dhe *listen* ai bie mbi të parën."
+      },
+      {
+       "id": "u2.1",
+       "en": "begin",
+       "lv": "filloj",
+       "ipa": "biGIN"
+      },
+      {
+       "id": "u2.2",
+       "en": "forget",
+       "lv": "harroj",
+       "ipa": "fëGET"
+      },
+      {
+       "id": "u2.3",
+       "en": "repeat",
+       "lv": "përsëris",
+       "ipa": "riPI:T"
+      }
+     ]
+    },
+    {
+     "title": "3. Fjalët me -tion dhe -ic",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Theksi pothuajse gjithmonë bie pikërisht para kësaj mbarese."
+      },
+      {
+       "id": "u3.1",
+       "en": "station",
+       "lv": "stacion",
+       "ipa": "STEJshn"
+      },
+      {
+       "id": "u3.2",
+       "en": "information",
+       "lv": "informacion",
+       "ipa": "infëMEJshn"
+      },
+      {
+       "id": "u3.3",
+       "en": "music",
+       "lv": "muzikë",
+       "ipa": "MJU:zik"
+      }
+     ]
+    },
+    {
+     "title": "4. Fjalët e përbëra",
+     "items": [
+      {
+       "id": "u4.0",
+       "lv": "Në emrat e përbërë nga dy fjalë, theksi zakonisht bie mbi pjesën e parë."
+      },
+      {
+       "id": "u4.1",
+       "en": "bedroom",
+       "lv": "dhomë gjumi",
+       "ipa": "BEDru:m"
+      },
+      {
+       "id": "u4.2",
+       "en": "homework",
+       "lv": "detyrë shtëpie",
+       "ipa": "HOUMuë:k"
+      }
+     ]
+    },
+    {
+     "title": "5. Theksi e ndryshon kuptimin",
+     "items": [
+      {
+       "id": "u5.1",
+       "en": "a present — to present",
+       "lv": "dhuratë — paraqes, dorëzoj",
+       "ipa": "ë PREznt — tu priZENT"
+      },
+      {
+       "id": "u5.2",
+       "en": "a record — to record",
+       "lv": "rekord; regjistrim — regjistroj",
+       "ipa": "ë REko:d — tu riKO:D"
+      },
+      {
+       "id": "u5.3",
+       "en": "thirteen — thirty",
+       "lv": "trembëdhjetë — tridhjetë",
+       "ipa": "thë:TI:N — THË:ti"
+      },
+      {
+       "id": "u5.4",
+       "lv": "Në anglisht shenja e theksit nuk shkruhet dhe rregullat kanë përjashtime. Mësoje theksin bashkë me fjalën."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gbusa",
+   "title": "Në Britaninë e Madhe dhe në SHBA",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.0",
+       "lv": "Dallimet më të rëndësishme midis shqiptimit britanik dhe atij amerikan. Të dy janë të drejtë, por zgjidh njërin."
+      },
+      {
+       "id": "z.1",
+       "en": "door",
+       "lv": "derë: në Britaninë e Madhe (do:), në SHBA (do:r)"
+      },
+      {
+       "id": "z.2",
+       "en": "not",
+       "lv": "nuk: në Britaninë e Madhe (not), në SHBA (na:t)"
+      },
+      {
+       "id": "z.3",
+       "en": "ask",
+       "lv": "pyes: në Britaninë e Madhe (a:sk), në SHBA (äsk)"
+      },
+      {
+       "id": "z.4",
+       "en": "new",
+       "lv": "i ri: në Britaninë e Madhe (nju:), në SHBA (nu:)"
+      },
+      {
+       "id": "z.5",
+       "en": "water",
+       "lv": "ujë: në Britaninë e Madhe (UO:ta), në SHBA (UO:dër)"
+      },
+      {
+       "id": "z.6",
+       "en": "tomato",
+       "lv": "domate: në Britaninë e Madhe (tëMA:tou), në SHBA (tëMEJdou)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Shënime për shqiptimin në mësimet 1 dhe 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "*come* (kam): shkronja o këtu tingëllon si a e shkurtër, e-ja në fund nuk shqiptohet."
+      },
+      {
+       "id": "l.2",
+       "lv": "*go* (gou), por *do* (du:): një shkronjë, dy tinguj."
+      },
+      {
+       "id": "l.3",
+       "lv": "*goes* (gouz), por *does* (daz)."
+      },
+      {
+       "id": "l.4",
+       "lv": "*work* (uë:k): or pas w shpesh tingëllon si ë e gjatë (ë:)."
+      },
+      {
+       "id": "l.5",
+       "lv": "*ask* (a:sk) dhe *answer* (A:Nsa): a e gjatë (a:). Shkronja w në fjalën *answer* nuk shqiptohet."
+      },
+      {
+       "id": "l.6",
+       "lv": "*draw* (dro:): aw tingëllon si o e gjatë (o:)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Përmbledhje",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "Gjatësia dhe tingulli i zanores e ndryshojnë kuptimin: *ship* — *sheep*, *man* — *men*."
+      },
+      {
+       "id": "s.2",
+       "lv": "Zanorja e patheksuar shqiptohet shkurt dhe paqartë: *about*, *teacher*."
+      },
+      {
+       "id": "s.3",
+       "lv": "E-ja e pazëshme në fund e ndryshon zanoren e mëparshme: *hat* — *hate*."
+      },
+      {
+       "id": "s.4",
+       "lv": "Te emrat theksi është më shpesh në fillim, te foljet shpesh në rrokjen e dytë."
+      },
+      {
+       "id": "s.5",
+       "lv": "Në Britaninë e Madhe r pas zanores nuk shqiptohet, nëse nuk vjen një zanore tjetër: *car* (ka:), *door* (do:)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

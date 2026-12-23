@@ -1,0 +1,416 @@
+{
+ "id": "pageArticles",
+ "title": "Nyjat",
+ "subtitle": "the, a, an dhe pa nyjë",
+ "intro": "Në anglisht emrat nuk kanë gjini, prandaj ka vetëm një nyjë të shquar, *the*. Duhet mësuar kur përdoret *the*, kur *a* ose *an* dhe kur nuk ka nyjë.",
+ "sections": [
+  {
+   "key": "piemeri",
+   "title": "Shembuj të nyjave",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a1.1",
+       "en": "the table",
+       "lv": "tryezë"
+      },
+      {
+       "id": "a1.2",
+       "en": "the door",
+       "lv": "derë"
+      },
+      {
+       "id": "a1.3",
+       "en": "the knife",
+       "lv": "thikë"
+      },
+      {
+       "id": "a1.4",
+       "en": "the girl",
+       "lv": "vajzë"
+      }
+     ]
+    },
+    {
+     "title": "Trajtat e nyjave",
+     "items": [
+      {
+       "id": "a2.0",
+       "lv": "*the* është e njëjtë për të gjithë emrat, në njëjës dhe në shumës. *a* dhe *an* përdoren vetëm në njëjës."
+      },
+      {
+       "id": "a2.1",
+       "en": "the book — the books",
+       "lv": "libri — librat"
+      },
+      {
+       "id": "a2.2",
+       "en": "the house — the houses",
+       "lv": "shtëpia — shtëpitë"
+      },
+      {
+       "id": "a2.3",
+       "en": "a book — books",
+       "lv": "një libër — libra"
+      },
+      {
+       "id": "a2.4",
+       "en": "a house — some houses",
+       "lv": "një shtëpi — disa shtëpi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Shpesh A ose AN",
+   "intro": "*a* dhe *an* do të thonë “një, një farë”. Ato përdoren kur sendi ose njeriu përmendet për herë të parë ose kur nuk ka rëndësi cili është saktësisht.",
+   "groups": [
+    {
+     "title": "Rregullat",
+     "items": [
+      {
+       "id": "b1.1",
+       "en": "a book, a dog",
+       "lv": "para bashkëtingëllores: *a*"
+      },
+      {
+       "id": "b1.2",
+       "en": "an apple, an egg",
+       "lv": "para zanores: *an*"
+      },
+      {
+       "id": "b1.3",
+       "en": "an hour",
+       "lv": "*an*, sepse shkronja h këtu nuk shqiptohet"
+      },
+      {
+       "id": "b1.4",
+       "en": "a university",
+       "lv": "*a*, sepse fjala fillon me tingullin j"
+      },
+      {
+       "id": "b1.5",
+       "en": "She is a teacher.",
+       "lv": "Ajo është mësuese. Para profesionit duhet *a* ose *an*."
+      },
+      {
+       "id": "b1.6",
+       "en": "twice a week",
+       "lv": "dy herë në javë"
+      }
+     ]
+    },
+    {
+     "title": "Shembuj",
+     "items": [
+      {
+       "id": "b2.1",
+       "en": "a man",
+       "lv": "burrë"
+      },
+      {
+       "id": "b2.2",
+       "en": "a woman",
+       "lv": "grua"
+      },
+      {
+       "id": "b2.3",
+       "en": "a child",
+       "lv": "fëmijë"
+      },
+      {
+       "id": "b2.4",
+       "en": "an animal",
+       "lv": "një kafshë"
+      },
+      {
+       "id": "b2.5",
+       "en": "an old house",
+       "lv": "një shtëpi e vjetër"
+      },
+      {
+       "id": "b2.6",
+       "en": "a computer",
+       "lv": "kompjuter"
+      },
+      {
+       "id": "b2.7",
+       "en": "an answer",
+       "lv": "një përgjigje"
+      },
+      {
+       "id": "b2.8",
+       "en": "a journey",
+       "lv": "udhëtim"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "the",
+   "title": "Shpesh THE",
+   "intro": "*the* përdoret kur të dy folësit e dinë për çfarë bëhet fjalë.",
+   "groups": [
+    {
+     "title": "Rregullat",
+     "items": [
+      {
+       "id": "c1.1",
+       "en": "There is a book here. The book is thick.",
+       "lv": "Këtu ka një libër. Libri është i trashë. Herën e parë *a*, pastaj *the*."
+      },
+      {
+       "id": "c1.2",
+       "en": "Close the door!",
+       "lv": "Mbyll derën! Është e qartë cila derë."
+      },
+      {
+       "id": "c1.3",
+       "en": "the sun, the moon",
+       "lv": "dielli, hëna — ka vetëm një të tillë"
+      },
+      {
+       "id": "c1.4",
+       "en": "the first day",
+       "lv": "dita e parë — para numrave rreshtorë"
+      },
+      {
+       "id": "c1.5",
+       "en": "the oldest house",
+       "lv": "shtëpia më e vjetër — para shkallës sipërore"
+      },
+      {
+       "id": "c1.6",
+       "en": "the Thames, the Alps",
+       "lv": "Tamiza, Alpet — lumenj dhe vargmale"
+      },
+      {
+       "id": "c1.7",
+       "en": "the piano",
+       "lv": "pianoja: *She plays the piano.* — Ajo i bie pianos."
+      },
+      {
+       "id": "c1.8",
+       "en": "the United Kingdom, the USA",
+       "lv": "Mbretëria e Bashkuar, SHBA"
+      }
+     ]
+    },
+    {
+     "title": "Shembuj",
+     "items": [
+      {
+       "id": "c2.1",
+       "en": "the father",
+       "lv": "baba"
+      },
+      {
+       "id": "c2.2",
+       "en": "the mother",
+       "lv": "nënë"
+      },
+      {
+       "id": "c2.3",
+       "en": "the city",
+       "lv": "qytet"
+      },
+      {
+       "id": "c2.4",
+       "en": "the song",
+       "lv": "këngë"
+      },
+      {
+       "id": "c2.5",
+       "en": "the weather",
+       "lv": "moti (koha)"
+      },
+      {
+       "id": "c2.6",
+       "en": "the window",
+       "lv": "dritare"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bez",
+   "title": "Pa nyjë",
+   "intro": "Ndonjëherë para emrit nuk ka asnjë nyjë.",
+   "groups": [
+    {
+     "title": "Rregullat",
+     "items": [
+      {
+       "id": "d1.1",
+       "en": "I like books.",
+       "lv": "Më pëlqejnë librat. Shumës, bëhet fjalë për librat në përgjithësi."
+      },
+      {
+       "id": "d1.2",
+       "en": "I like milk.",
+       "lv": "Më pëlqen qumështi. Lëndët nuk numërohen, prandaj nuk ka *a*."
+      },
+      {
+       "id": "d1.3",
+       "en": "Anna, London, Latvia",
+       "lv": "emrat e njerëzve, të qyteteve dhe të shumicës së shteteve"
+      },
+      {
+       "id": "d1.4",
+       "en": "on Monday, in August",
+       "lv": "të hënën, në gusht"
+      },
+      {
+       "id": "d1.5",
+       "en": "at home, by bus",
+       "lv": "në shtëpi, me autobus"
+      },
+      {
+       "id": "d1.6",
+       "en": "go to school, go to bed",
+       "lv": "shkoj në shkollë, shkoj të fle"
+      },
+      {
+       "id": "d1.7",
+       "en": "my book, Anna's book",
+       "lv": "libri im, libri i Annës. Pas *my*, *your* dhe një fjale me *'s* nyjë nuk ka."
+      }
+     ]
+    },
+    {
+     "title": "Shembuj",
+     "items": [
+      {
+       "id": "d2.1",
+       "en": "parents",
+       "lv": "prindërit (babai dhe nëna)"
+      },
+      {
+       "id": "d2.2",
+       "en": "children",
+       "lv": "fëmijët"
+      },
+      {
+       "id": "d2.3",
+       "en": "water",
+       "lv": "ujë"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Si shqiptohen nyjat?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e1.1",
+       "en": "the book",
+       "lv": "libër",
+       "ipa": "dhë buk"
+      },
+      {
+       "id": "e1.2",
+       "en": "the apple",
+       "lv": "mollë",
+       "ipa": "dhi: äpl"
+      },
+      {
+       "id": "e1.3",
+       "lv": "Para zanores *the* shqiptohet (dhi:), para bashkëtingëllores — (dhë). Tingulli dh është si në fjalën shqipe “dhomë”."
+      },
+      {
+       "id": "e1.4",
+       "en": "a book",
+       "lv": "libër",
+       "ipa": "ë buk"
+      },
+      {
+       "id": "e1.5",
+       "en": "an apple",
+       "lv": "mollë",
+       "ipa": "ën äpl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "iznemumi",
+   "title": "Përjashtime të rëndësishme / mësoji bashkë",
+   "intro": "Këto shprehje mësohen më mirë bashkë me nyjën ose pa të.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "f1.1",
+       "en": "in the morning",
+       "lv": "në mëngjes"
+      },
+      {
+       "id": "f1.2",
+       "en": "in the evening",
+       "lv": "në mbrëmje"
+      },
+      {
+       "id": "f1.3",
+       "en": "at night",
+       "lv": "natën"
+      },
+      {
+       "id": "f1.4",
+       "en": "have breakfast",
+       "lv": "ha mëngjes"
+      },
+      {
+       "id": "f1.5",
+       "en": "have a cold",
+       "lv": "jam i ftohur"
+      },
+      {
+       "id": "f1.6",
+       "en": "go to the cinema",
+       "lv": "shkoj në kinema"
+      },
+      {
+       "id": "f1.7",
+       "en": "go to work",
+       "lv": "shkoj në punë"
+      },
+      {
+       "id": "f1.8",
+       "en": "listen to the radio",
+       "lv": "dëgjoj radio"
+      },
+      {
+       "id": "f1.9",
+       "en": "watch television",
+       "lv": "shikoj televizor"
+      },
+      {
+       "id": "f1.10",
+       "en": "in hospital",
+       "lv": "në spital (si pacient)"
+      },
+      {
+       "id": "f1.11",
+       "en": "What a day!",
+       "lv": "Çfarë dite!"
+      },
+      {
+       "id": "f1.12",
+       "lv": "Gjinitë e emrave nuk duhen mësuar. Për njerëzit thuhet *he* ose *she*, për sendet — *it*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

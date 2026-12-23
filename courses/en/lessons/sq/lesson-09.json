@@ -1,0 +1,620 @@
+{
+ "id": "lesson9",
+ "title": "Mësimi 9",
+ "subtitle": "Disa sende, this / that, njëjësi dhe shumësi",
+ "intro": "Mësimi i nëntë: shumësi i emrave, përemrat dëftorë this, that, these dhe those, ushtrime dhe përkthim.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogë / fjali",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "There are several exercise books here.",
+       "lv": "Këtu ka disa fletore."
+      },
+      {
+       "id": "d.2",
+       "en": "There are several pencils over there.",
+       "lv": "Atje ka disa lapsa."
+      },
+      {
+       "id": "d.3",
+       "en": "I take an exercise book.",
+       "lv": "Unë marr një fletore."
+      },
+      {
+       "id": "d.4",
+       "en": "I open the exercise book.",
+       "lv": "Unë hap fletoren."
+      },
+      {
+       "id": "d.5",
+       "en": "I also take a pencil.",
+       "lv": "Unë marr edhe një laps."
+      },
+      {
+       "id": "d.6",
+       "en": "I sharpen the pencil.",
+       "lv": "Unë e mpreh lapsin."
+      },
+      {
+       "id": "d.7",
+       "en": "I sit down and write slowly.",
+       "lv": "Unë ulem dhe shkruaj ngadalë."
+      },
+      {
+       "id": "d.8",
+       "en": "I write fast.",
+       "lv": "Unë shkruaj shpejt."
+      },
+      {
+       "id": "d.9",
+       "en": "I am no longer writing.",
+       "lv": "Unë nuk shkruaj më."
+      },
+      {
+       "id": "d.10",
+       "en": "I close the exercise book.",
+       "lv": "Unë mbyll fletoren."
+      },
+      {
+       "id": "d.11",
+       "en": "I put down the pencil.",
+       "lv": "Unë lë lapsin."
+      },
+      {
+       "id": "d.12",
+       "en": "I am sitting calmly.",
+       "lv": "Unë rri ulur qetësisht."
+      },
+      {
+       "id": "d.13",
+       "en": "This letter is long.",
+       "lv": "Kjo letër është e gjatë."
+      },
+      {
+       "id": "d.14",
+       "en": "This book is thick.",
+       "lv": "Ky libër është i trashë."
+      },
+      {
+       "id": "d.15",
+       "en": "This bowl is clean.",
+       "lv": "Ky tas është i pastër."
+      },
+      {
+       "id": "d.16",
+       "en": "These letters are long.",
+       "lv": "Këto letra janë të gjata."
+      },
+      {
+       "id": "d.17",
+       "en": "That letter is short.",
+       "lv": "Ajo letër është e shkurtër."
+      },
+      {
+       "id": "d.18",
+       "en": "That book is thin.",
+       "lv": "Ai libër është i hollë."
+      },
+      {
+       "id": "d.19",
+       "en": "That bowl is dirty.",
+       "lv": "Ai tas është i pistë."
+      },
+      {
+       "id": "d.20",
+       "en": "Those letters are short.",
+       "lv": "Ato letra janë të shkurtra."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "several",
+       "lv": "disa",
+       "ipa": "SEVrël"
+      },
+      {
+       "id": "v.2",
+       "en": "also",
+       "lv": "edhe",
+       "ipa": "O:Lsou"
+      },
+      {
+       "id": "v.3",
+       "en": "slowly",
+       "lv": "ngadalë",
+       "ipa": "SLOUli"
+      },
+      {
+       "id": "v.4",
+       "en": "fast",
+       "lv": "shpejt",
+       "ipa": "fa:st"
+      },
+      {
+       "id": "v.5",
+       "en": "more",
+       "lv": "më shumë",
+       "ipa": "mo:"
+      },
+      {
+       "id": "v.6",
+       "en": "no longer",
+       "lv": "nuk … më",
+       "ipa": "nou LONGga"
+      },
+      {
+       "id": "v.7",
+       "en": "close",
+       "lv": "mbyll",
+       "ipa": "klouz"
+      },
+      {
+       "id": "v.8",
+       "en": "I close",
+       "lv": "unë mbyll",
+       "ipa": "aj klouz"
+      },
+      {
+       "id": "v.9",
+       "en": "calmly",
+       "lv": "qetësisht",
+       "ipa": "KA:Mli"
+      },
+      {
+       "id": "v.10",
+       "en": "this",
+       "lv": "ky, kjo",
+       "ipa": "dhis"
+      },
+      {
+       "id": "v.11",
+       "en": "that",
+       "lv": "ai, ajo (më larg)",
+       "ipa": "dhät"
+      },
+      {
+       "id": "v.11a",
+       "en": "these",
+       "lv": "këta, këto",
+       "ipa": "dhi:z"
+      },
+      {
+       "id": "v.11b",
+       "en": "those",
+       "lv": "ata, ato (më larg)",
+       "ipa": "dhouz"
+      },
+      {
+       "id": "v.12",
+       "en": "the letter",
+       "lv": "letër",
+       "ipa": "dhë LEta"
+      },
+      {
+       "id": "v.13",
+       "en": "the letters",
+       "lv": "letrat",
+       "ipa": "dhë LEtaz"
+      },
+      {
+       "id": "v.14",
+       "en": "long",
+       "lv": "i gjatë",
+       "ipa": "long"
+      },
+      {
+       "id": "v.15",
+       "en": "short",
+       "lv": "i shkurtër",
+       "ipa": "sho:t"
+      },
+      {
+       "id": "v.16",
+       "en": "clean",
+       "lv": "i pastër",
+       "ipa": "kli:n"
+      },
+      {
+       "id": "v.17",
+       "en": "dirty",
+       "lv": "i pistë",
+       "ipa": "DË:ti"
+      },
+      {
+       "id": "v.18",
+       "lv": "Shkronja l në fjalën *calmly* (KA:Mli) nuk shqiptohet."
+      },
+      {
+       "id": "v.19",
+       "lv": "Shkronja t në fjalët *letter* (LEta) dhe *dirty* (DË:ti) shqiptohet qartë, por r nuk dëgjohet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Përemrat dëftorë",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*this* (ky, kjo) tregon diçka që është afër, *that* (ai, ajo) — diçka që është më larg. Gjini nuk ka: *this* vlen edhe për “ky”, edhe për “kjo”. Në shumës në vend të *this* përdoret *these*, në vend të *that* — *those*."
+      },
+      {
+       "id": "g1.2",
+       "en": "this — these",
+       "lv": "ky, kjo — këta, këto"
+      },
+      {
+       "id": "g1.3",
+       "en": "that — those",
+       "lv": "ai, ajo — ata, ato"
+      },
+      {
+       "id": "g1.4",
+       "lv": "Dëgjoje gjatësinë e zanores: *this* (dhis) ka i të shkurtër, *these* (dhi:z) — i të gjatë (i:)."
+      }
+     ]
+    },
+    {
+     "title": "Njëjësi",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "this pencil",
+       "lv": "ky laps"
+      },
+      {
+       "id": "g2.2",
+       "en": "that rubber",
+       "lv": "ajo gomë"
+      },
+      {
+       "id": "g2.3",
+       "en": "this exercise book",
+       "lv": "kjo fletore"
+      },
+      {
+       "id": "g2.4",
+       "lv": "Pas foljes trajta nuk ndryshon: *I take this pencil.* — Unë e marr këtë laps."
+      }
+     ]
+    },
+    {
+     "title": "Shumësi",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "these pencils",
+       "lv": "këta lapsa"
+      },
+      {
+       "id": "g3.2",
+       "en": "those rubbers",
+       "lv": "ato goma"
+      },
+      {
+       "id": "g3.3",
+       "en": "these exercise books",
+       "lv": "këto fletore"
+      },
+      {
+       "id": "g3.4",
+       "lv": "Në shumës ndryshojnë të dyja fjalët, dhe po ashtu folja: *This letter is long.* — *These letters are long.*"
+      }
+     ]
+    },
+    {
+     "title": "Nyja nuk përdoret",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Kur para emrit qëndron *this*, *that*, *these*, *those*, *many*, *several*, *some* ose një numër, nyja zakonisht nuk përdoret. Pas *all* shpesh vjen *the*, kur flitet për sende të caktuara."
+      },
+      {
+       "id": "g4.2",
+       "en": "many exercise books, several children, some books",
+       "lv": "shumë fletore, disa fëmijë, disa libra"
+      },
+      {
+       "id": "g4.3",
+       "en": "this pupil, that girl, this window, those knives",
+       "lv": "ky nxënës, ajo vajzë, kjo dritare, ato thika"
+      },
+      {
+       "id": "g4.4",
+       "en": "all the pencils",
+       "lv": "të gjithë lapsat"
+      }
+     ]
+    },
+    {
+     "title": "*close* — mbyll",
+     "id": "g-cerrar",
+     "items": [
+      {
+       "id": "g5.1",
+       "en": "I close",
+       "lv": "unë mbyll"
+      },
+      {
+       "id": "g5.2",
+       "en": "you close",
+       "lv": "ti mbyll"
+      },
+      {
+       "id": "g5.3",
+       "en": "he / she closes",
+       "lv": "ai / ajo mbyll"
+      },
+      {
+       "id": "g5.4",
+       "en": "we close",
+       "lv": "ne mbyllim"
+      },
+      {
+       "id": "g5.5",
+       "en": "you close",
+       "lv": "ju mbyllni"
+      },
+      {
+       "id": "g5.6",
+       "en": "they close",
+       "lv": "ata / ato mbyllin"
+      },
+      {
+       "id": "g5.7",
+       "lv": "Trajta *closes* shqiptohet me dy rrokje: (KLOUziz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Ushtrim",
+   "intro": "Ndryshoje fjalinë: 1) ai, 2) ne, 3) emri në shumës.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "I take an exercise book. → He takes an exercise book. → We take an exercise book. → I take some exercise books.",
+       "lv": "unë → ai → ne → emri në shumës"
+      },
+      {
+       "id": "u.2",
+       "en": "I open the exercise book. → He opens the exercise book. → We open the exercise book. → I open the exercise books.",
+       "lv": "unë → ai → ne → emri në shumës"
+      },
+      {
+       "id": "u.3",
+       "en": "I also take a pencil. → He also takes a pencil. → We also take a pencil. → I also take some pencils.",
+       "lv": "unë → ai → ne → emri në shumës"
+      },
+      {
+       "id": "u.4",
+       "en": "I sharpen the pencil. → He sharpens the pencil. → We sharpen the pencil. → I sharpen the pencils.",
+       "lv": "unë → ai → ne → emri në shumës"
+      },
+      {
+       "id": "u.5",
+       "en": "I sit down and write slowly. → He sits down and writes slowly. → We sit down and write slowly.",
+       "lv": "unë → ai → ne (në fjali nuk ka emër)"
+      },
+      {
+       "id": "u.6",
+       "en": "I write fast. → He writes fast. → We write fast.",
+       "lv": "unë → ai → ne (në fjali nuk ka emër)"
+      },
+      {
+       "id": "u.7",
+       "en": "I close the exercise book. → He closes the exercise book. → We close the exercise book. → I close the exercise books.",
+       "lv": "unë → ai → ne → emri në shumës"
+      },
+      {
+       "id": "u.8",
+       "en": "I put down the pencil. → He puts down the pencil. → We put down the pencil. → I put down the pencils.",
+       "lv": "unë → ai → ne → emri në shumës"
+      },
+      {
+       "id": "u.9",
+       "en": "I am sitting calmly. → He is sitting calmly. → We are sitting calmly.",
+       "lv": "unë → ai → ne (në fjali nuk ka emër)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaj në anglisht. Pastaj përgjigjja shihet në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Vajza ulet dhe shkruan një letër.",
+       "en": "The girl sits down and writes a letter.",
+       "also": [
+        "The girl is sitting down and writing a letter."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "A është letra e shkurtër?",
+       "en": "Is the letter short?"
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Jo, letra nuk është e shkurtër, ajo është e gjatë.",
+       "en": "No, the letter is not short; it is long.",
+       "also": [
+        "No, the letter isn't short; it's long."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Çfarë po bëni ju?",
+       "en": "What are you doing?"
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Ne rrimë ulur dhe po lexojmë.",
+       "en": "We are sitting and reading.",
+       "also": [
+        "We're sitting and reading."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Paul, ulu dhe lexo!",
+       "en": "Paul, sit down and read!"
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Zoti mësues, uluni dhe lexoni!",
+       "en": "Sir, sit down and read!"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Si shkruajnë fëmijët?",
+       "en": "How do the children write?",
+       "also": [
+        "How are the children writing?"
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "A shkruajnë ata shpejt apo ngadalë?",
+       "en": "Do they write fast or slowly?",
+       "also": [
+        "Do they write quickly or slowly?",
+        "Are they writing fast or slowly?",
+        "Are they writing quickly or slowly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Ata shkruajnë shumë ngadalë.",
+       "en": "They write very slowly.",
+       "also": [
+        "They are writing very slowly.",
+        "They're writing very slowly."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Si është kjo pjatë?",
+       "en": "What is this plate like?",
+       "also": [
+        "What's this plate like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kjo pjatë nuk është e pastër, ajo është e pistë.",
+       "en": "This plate is not clean; it is dirty.",
+       "also": [
+        "This plate isn't clean; it's dirty."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "A janë letrat të gjata apo të shkurtra?",
+       "en": "Are the letters long or short?"
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Anna, mprihe këtë laps!",
+       "en": "Anna, sharpen this pencil!"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Zoti mësues, ju lutem, mpriheni këtë laps!",
+       "en": "Sir, please sharpen this pencil!",
+       "also": [
+        "Sir, sharpen this pencil, please!"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Lëre atë laps!",
+       "en": "Put down that pencil!",
+       "also": [
+        "Put that pencil down!"
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Mbyll dritaren!",
+       "en": "Close the window!",
+       "also": [
+        "Shut the window!"
+       ]
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Çfarë bën më në fund vajza?",
+       "en": "What does the girl finally do?",
+       "also": [
+        "What is the girl finally doing?",
+        "What's the girl finally doing?"
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Ajo mbyll dritaren dhe del jashtë.",
+       "en": "She closes the window and goes out.",
+       "also": [
+        "She closes the window and goes outside.",
+        "She shuts the window and goes out.",
+        "She is closing the window and going out.",
+        "She's closing the window and going out."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

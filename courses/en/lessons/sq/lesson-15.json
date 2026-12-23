@@ -1,0 +1,864 @@
+{
+ "id": "lesson15",
+ "title": "Mësimi 15",
+ "subtitle": "should, may, eat, frutat",
+ "intro": "Mësimi i pesëmbëdhjetë: should (duhet, detyrim), may (më lejohet), eat (ha) dhe fjalët për frutat.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lexim",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I should not take the knife because I must not peel the apple.",
+       "lv": "Unë nuk duhet ta marr thikën, sepse nuk më lejohet ta qëroj mollën."
+      },
+      {
+       "id": "d.2",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Ti nuk duhet ta marrësh thikën, sepse nuk të lejohet ta qërosh mollën."
+      },
+      {
+       "id": "d.3",
+       "en": "He should not take the knife because he must not peel the apple.",
+       "lv": "Ai nuk duhet ta marrë thikën, sepse nuk i lejohet ta qërojë mollën."
+      },
+      {
+       "id": "d.4",
+       "en": "She should not take the knife because she must not peel the apple.",
+       "lv": "Ajo nuk duhet ta marrë thikën, sepse nuk i lejohet ta qërojë mollën."
+      },
+      {
+       "id": "d.5",
+       "en": "The child should not take the knife because the child must not peel the apple.",
+       "lv": "Fëmija nuk duhet ta marrë thikën, sepse fëmijës nuk i lejohet ta qërojë mollën."
+      },
+      {
+       "id": "d.6",
+       "en": "We should not take the knife because we must not peel the apple.",
+       "lv": "Ne nuk duhet ta marrim thikën, sepse nuk na lejohet ta qërojmë mollën."
+      },
+      {
+       "id": "d.7",
+       "en": "You should not take the knife because you must not peel the apple.",
+       "lv": "Ju nuk duhet ta merrni thikën, sepse nuk ju lejohet ta qëroni mollën."
+      },
+      {
+       "id": "d.8",
+       "en": "They should not take the knife because they must not peel the apple.",
+       "lv": "Ata nuk duhet ta marrin thikën, sepse nuk u lejohet ta qërojnë mollën."
+      },
+      {
+       "id": "d.9",
+       "en": "Fred, do you see the apples over there?",
+       "lv": "Fred, a i sheh mollët atje?"
+      },
+      {
+       "id": "d.10",
+       "en": "May I take a knife?",
+       "lv": "A mund të marr një thikë?"
+      },
+      {
+       "id": "d.11",
+       "en": "Yes, take a knife!",
+       "lv": "Po, merr një thikë!"
+      },
+      {
+       "id": "d.12",
+       "en": "What is the boy doing?",
+       "lv": "Çfarë po bën djali?"
+      },
+      {
+       "id": "d.13",
+       "en": "He is taking a knife.",
+       "lv": "Ai po merr një thikë."
+      },
+      {
+       "id": "d.14",
+       "en": "May Jack peel an apple?",
+       "lv": "A i lejohet Jackut të qërojë një mollë?"
+      },
+      {
+       "id": "d.15",
+       "en": "Yes, he may peel an apple.",
+       "lv": "Po, atij i lejohet të qërojë një mollë."
+      },
+      {
+       "id": "d.16",
+       "en": "May Carol and Robert also peel an apple and cut it in half?",
+       "lv": "A mund të qërojnë edhe Carol dhe Roberti një mollë dhe ta presin përgjysmë?"
+      },
+      {
+       "id": "d.17",
+       "en": "Yes, they may peel the apple and cut it in half.",
+       "lv": "Po, atyre u lejohet ta qërojnë mollën dhe ta presin përgjysmë."
+      },
+      {
+       "id": "d.18",
+       "en": "What do the children like eating?",
+       "lv": "Çfarë u pëlqen fëmijëve të hanë?"
+      },
+      {
+       "id": "d.19",
+       "en": "The children like eating apples, pears, plums and cherries.",
+       "lv": "Fëmijëve u pëlqen të hanë mollë, dardha, kumbulla dhe qershi."
+      },
+      {
+       "id": "d.20",
+       "en": "Eat the apple!",
+       "lv": "Haje mollën!"
+      },
+      {
+       "id": "d.21",
+       "en": "What is Lucy doing?",
+       "lv": "Çfarë po bën Lucy?"
+      },
+      {
+       "id": "d.22",
+       "en": "She is eating the apple.",
+       "lv": "Ajo po e ha mollën."
+      },
+      {
+       "id": "d.23",
+       "en": "Mrs Miller, please eat an apple too!",
+       "lv": "Zonja Miller, ju lutem, hani edhe Ju një mollë!"
+      },
+      {
+       "id": "d.24",
+       "en": "Mum, may we eat these pears?",
+       "lv": "Mami, a mund t’i hamë këto dardha?"
+      },
+      {
+       "id": "d.25",
+       "en": "No, children, you should not eat these pears; they are not ripe, they are unripe.",
+       "lv": "Jo, fëmijë, këto dardha nuk duhet t’i hani; ato nuk janë të pjekura, ato janë të papjekura."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "should",
+       "lv": "duhet, do të duhej (detyrim ose këshillë)",
+       "ipa": "shud"
+      },
+      {
+       "id": "v.2",
+       "en": "I should",
+       "lv": "unë duhet të",
+       "ipa": "aj shud"
+      },
+      {
+       "id": "v.3",
+       "en": "you should",
+       "lv": "ti duhet të",
+       "ipa": "ju: shud"
+      },
+      {
+       "id": "v.4",
+       "en": "he should",
+       "lv": "ai duhet të",
+       "ipa": "hi: shud"
+      },
+      {
+       "id": "v.5",
+       "en": "she should",
+       "lv": "ajo duhet të",
+       "ipa": "shi: shud"
+      },
+      {
+       "id": "v.6",
+       "en": "we should",
+       "lv": "ne duhet të",
+       "ipa": "ui: shud"
+      },
+      {
+       "id": "v.7",
+       "en": "you should",
+       "lv": "ju duhet të",
+       "ipa": "ju: shud"
+      },
+      {
+       "id": "v.8",
+       "en": "they should",
+       "lv": "ata / ato do të duhej të",
+       "ipa": "dhej shud"
+      },
+      {
+       "id": "v.9",
+       "en": "may",
+       "lv": "më lejohet, mund të",
+       "ipa": "mej"
+      },
+      {
+       "id": "v.10",
+       "en": "I may",
+       "lv": "mua më lejohet",
+       "ipa": "aj mej"
+      },
+      {
+       "id": "v.11",
+       "en": "you may",
+       "lv": "ty të lejohet",
+       "ipa": "ju: mej"
+      },
+      {
+       "id": "v.12",
+       "en": "he may",
+       "lv": "atij i lejohet",
+       "ipa": "hi: mej"
+      },
+      {
+       "id": "v.13",
+       "en": "she may",
+       "lv": "asaj i lejohet",
+       "ipa": "shi: mej"
+      },
+      {
+       "id": "v.14",
+       "en": "we may",
+       "lv": "neve na lejohet",
+       "ipa": "ui: mej"
+      },
+      {
+       "id": "v.15",
+       "en": "you may",
+       "lv": "juve ju lejohet",
+       "ipa": "ju: mej"
+      },
+      {
+       "id": "v.16",
+       "en": "they may",
+       "lv": "atyre u lejohet",
+       "ipa": "dhej mej"
+      },
+      {
+       "id": "v.43",
+       "en": "must not",
+       "lv": "nuk lejohet",
+       "ipa": "mast not"
+      },
+      {
+       "id": "v.17",
+       "en": "not",
+       "lv": "nuk, s’",
+       "ipa": "not"
+      },
+      {
+       "id": "v.18",
+       "en": "the knife",
+       "lv": "thikë",
+       "ipa": "dhë najf"
+      },
+      {
+       "id": "v.19",
+       "en": "the apple",
+       "lv": "mollë",
+       "ipa": "dhi: äpl"
+      },
+      {
+       "id": "v.20",
+       "en": "the apples",
+       "lv": "mollët",
+       "ipa": "dhi: äplz"
+      },
+      {
+       "id": "v.21",
+       "en": "peel",
+       "lv": "qëroj",
+       "ipa": "pi:l"
+      },
+      {
+       "id": "v.22",
+       "en": "cut in half",
+       "lv": "pres përgjysmë",
+       "ipa": "kat in ha:f"
+      },
+      {
+       "id": "v.23",
+       "en": "the pear",
+       "lv": "dardhë",
+       "ipa": "dhë pea"
+      },
+      {
+       "id": "v.24",
+       "en": "the pears",
+       "lv": "dardhat",
+       "ipa": "dhë peaz"
+      },
+      {
+       "id": "v.25",
+       "en": "the plum",
+       "lv": "kumbull",
+       "ipa": "dhë plam"
+      },
+      {
+       "id": "v.26",
+       "en": "the plums",
+       "lv": "kumbullat",
+       "ipa": "dhë plamz"
+      },
+      {
+       "id": "v.27",
+       "en": "the cherry",
+       "lv": "qershi",
+       "ipa": "dhë ÇEri"
+      },
+      {
+       "id": "v.28",
+       "en": "the cherries",
+       "lv": "qershitë",
+       "ipa": "dhë ÇEriz"
+      },
+      {
+       "id": "v.29",
+       "en": "I like eating",
+       "lv": "më pëlqen të ha",
+       "ipa": "aj lajk I:Ting"
+      },
+      {
+       "id": "v.30",
+       "en": "ripe",
+       "lv": "i pjekur, e pjekur",
+       "ipa": "rajp"
+      },
+      {
+       "id": "v.31",
+       "en": "unripe, not ripe",
+       "lv": "i papjekur, e papjekur",
+       "ipa": "anRAJP, not rajp"
+      },
+      {
+       "id": "v.32",
+       "en": "take",
+       "lv": "marr",
+       "ipa": "tejk"
+      },
+      {
+       "id": "v.33",
+       "en": "I take",
+       "lv": "unë marr",
+       "ipa": "aj tejk"
+      },
+      {
+       "id": "v.34",
+       "en": "you take",
+       "lv": "ti merr",
+       "ipa": "ju: tejk"
+      },
+      {
+       "id": "v.35",
+       "en": "he takes",
+       "lv": "ai merr",
+       "ipa": "hi: tejks"
+      },
+      {
+       "id": "v.36",
+       "en": "eat",
+       "lv": "ha",
+       "ipa": "i:t"
+      },
+      {
+       "id": "v.37",
+       "en": "I eat",
+       "lv": "unë ha",
+       "ipa": "aj i:t"
+      },
+      {
+       "id": "v.38",
+       "en": "you eat",
+       "lv": "ti ha",
+       "ipa": "ju: i:t"
+      },
+      {
+       "id": "v.39",
+       "en": "he eats",
+       "lv": "ai ha",
+       "ipa": "hi: i:ts"
+      },
+      {
+       "id": "v.40",
+       "en": "we eat",
+       "lv": "ne hamë",
+       "ipa": "ui: i:t"
+      },
+      {
+       "id": "v.41",
+       "en": "you eat",
+       "lv": "ju hani",
+       "ipa": "ju: i:t"
+      },
+      {
+       "id": "v.42",
+       "en": "they eat",
+       "lv": "ata / ato hanë",
+       "ipa": "dhej i:t"
+      },
+      {
+       "id": "v.44",
+       "en": "taste",
+       "lv": "ka shije (për ushqimin)",
+       "ipa": "tejst"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*should* — duhet (detyrim)",
+     "id": "g-should",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "*should* + trajta bazë e foljes do të thotë “duhet” në kuptimin e detyrimit ose të këshillës: kështu duhet bërë, sepse kështu është e hijshme ose e drejtë. Në shqip shpesh thuhet edhe “do të duhej”."
+      },
+      {
+       "id": "g1.2",
+       "lv": "Pas *should* nuk ka *to*: *You should eat.* — Ti do të duhej të haje."
+      }
+     ]
+    },
+    {
+     "title": "Krahasim",
+     "id": "g-salid",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "have to",
+       "lv": "duhet nga nevoja"
+      },
+      {
+       "id": "g2.2",
+       "en": "should",
+       "lv": "do të duhej (detyrim ose këshillë)"
+      },
+      {
+       "id": "g2.3",
+       "en": "I have to study.",
+       "lv": "Duhet të mësoj, sepse është e nevojshme."
+      },
+      {
+       "id": "g2.4",
+       "en": "I should study.",
+       "lv": "Do të duhej të mësoja, sepse është detyra ime."
+      }
+     ]
+    },
+    {
+     "title": "Trajtat e *should*",
+     "id": "g-shouldf",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "*should* është i njëjtë në të gjitha vetat. Pas *he* dhe *she* mbaresa -s nuk ka."
+      },
+      {
+       "id": "g3.1",
+       "en": "I should",
+       "lv": "unë do të duhej të"
+      },
+      {
+       "id": "g3.2",
+       "en": "you should",
+       "lv": "ti do të duhej të"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she should",
+       "lv": "ai / ajo do të duhej të"
+      },
+      {
+       "id": "g3.4",
+       "en": "we should",
+       "lv": "ne do të duhej të"
+      },
+      {
+       "id": "g3.5",
+       "en": "you should",
+       "lv": "ju do të duhej të"
+      },
+      {
+       "id": "g3.6",
+       "en": "they should",
+       "lv": "ata / ato do të duhej të"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Në mohim shtohet *not*, në pyetje *should* vihet përpara. *do* nuk duhet: *You should not eat.* — Ti nuk duhet të hash. *Should I eat?* — A duhet të ha unë?"
+      }
+     ]
+    },
+    {
+     "title": "*may* — më lejohet",
+     "id": "g-may",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Edhe *may* është i njëjtë në të gjitha vetat, dhe pas tij nuk ka *to*. Në bisedë shpesh thuhet edhe *can*: *Can I eat?* — A mund të ha? *may* tingëllon më i sjellshëm."
+      },
+      {
+       "id": "g4.1",
+       "en": "I may",
+       "lv": "mua më lejohet"
+      },
+      {
+       "id": "g4.2",
+       "en": "you may",
+       "lv": "ty të lejohet"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she may",
+       "lv": "atij / asaj i lejohet"
+      },
+      {
+       "id": "g4.4",
+       "en": "we may",
+       "lv": "neve na lejohet"
+      },
+      {
+       "id": "g4.5",
+       "en": "you may",
+       "lv": "juve ju lejohet"
+      },
+      {
+       "id": "g4.6",
+       "en": "they may",
+       "lv": "atyre u lejohet"
+      }
+     ]
+    },
+    {
+     "title": "Nuk lejohet — *must not*",
+     "id": "g-mustnot",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "“Nuk lejohet” në anglisht është *must not*. Në bisedë shpesh thuhet edhe *can't*. Edhe *may not* është e drejtë, por mund të kuptohet si “ndoshta jo”."
+      },
+      {
+       "id": "g5.2",
+       "en": "You must not eat the cherries.",
+       "lv": "Ty nuk të lejohet t’i hash qershitë."
+      },
+      {
+       "id": "g5.3",
+       "en": "You should not eat the cherries.",
+       "lv": "Ti nuk duhet t’i hash qershitë."
+      },
+      {
+       "id": "g5.4",
+       "en": "You do not have to eat the cherries.",
+       "lv": "Nuk është nevoja t’i hash qershitë (mund edhe të mos i hash)."
+      }
+     ]
+    },
+    {
+     "title": "*eat* — ha",
+     "id": "g-eat",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*eat* është folje e zakonshme: pas *he* dhe *she* shtohet -s."
+      },
+      {
+       "id": "g6.1",
+       "en": "I eat",
+       "lv": "unë ha"
+      },
+      {
+       "id": "g6.2",
+       "en": "you eat",
+       "lv": "ti ha"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she eats",
+       "lv": "ai / ajo ha"
+      },
+      {
+       "id": "g6.4",
+       "en": "we eat",
+       "lv": "ne hamë"
+      },
+      {
+       "id": "g6.5",
+       "en": "you eat",
+       "lv": "ju hani"
+      },
+      {
+       "id": "g6.6",
+       "en": "they eat",
+       "lv": "ata / ato hanë"
+      }
+     ]
+    },
+    {
+     "title": "Me qejf",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Për “me qejf” ose “më pëlqen të” në anglisht thuhet *like* + folja me -ing. Mund të thuhet edhe *like to eat*."
+      },
+      {
+       "id": "g7.2",
+       "en": "I like eating cherries.",
+       "lv": "Mua më pëlqen të ha qershi."
+      },
+      {
+       "id": "g7.3",
+       "en": "The children like eating pears.",
+       "lv": "Fëmijëve u pëlqen të hanë dardha."
+      }
+     ]
+    },
+    {
+     "title": "*cut in half*",
+     "id": "g-half",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "“Pres përgjysmë” në anglisht është *cut in half*. Ajo që pritet, vihet menjëherë pas *cut*. Kur molla nuk përmendet përsëri, thuhet *it*: *cut it in half*."
+      },
+      {
+       "id": "g8.2",
+       "en": "I cut the apple in half.",
+       "lv": "E pres mollën përgjysmë."
+      },
+      {
+       "id": "g8.3",
+       "en": "I may cut it in half.",
+       "lv": "Mua më lejohet ta pres përgjysmë."
+      }
+     ]
+    },
+    {
+     "title": "*some* dhe *any*",
+     "id": "g-some",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Disa, ca — në pohim *some*, në pyetje dhe në mohim zakonisht *any*."
+      },
+      {
+       "id": "g9.2",
+       "en": "There are some pears here.",
+       "lv": "Këtu ka disa dardha."
+      },
+      {
+       "id": "g9.3",
+       "en": "Are there any plums here?",
+       "lv": "A ka këtu kumbulla?"
+      },
+      {
+       "id": "g9.4",
+       "en": "There are not any cherries here.",
+       "lv": "Këtu nuk ka qershi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Në fjalën *should* shkronja l nuk shqiptohet: *should* (shud)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Në fillim të fjalës kn shqiptohet si n: *knife* (najf)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Shkronjat ea mund të tingëllojnë ndryshe: *eat* (i:t), por *pear* (pea)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Shkronjat ch zakonisht tingëllojnë si ç e shqipes: *cherry* (ÇEri)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Në fjalën *half* shkronja l nuk shqiptohet: *half* (ha:f)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaj në anglisht. Pastaj përgjigjja shihet në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kush është i shëndoshë, kujt i lejohet të punojë?",
+       "en": "Who is healthy and who may work?",
+       "also": [
+        "Who is healthy and who can work?",
+        "Who is healthy, who may work?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Franku është i shëndoshë, atij i lejohet të punojë.",
+       "en": "Frank is healthy; he may work.",
+       "also": [
+        "Frank is healthy; he can work.",
+        "Frank is healthy, he may work."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "A i lejohet gjyshit të punojë?",
+       "en": "May Grandfather work?",
+       "also": [
+        "Can Grandfather work?",
+        "May the grandfather work?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Jo, gjyshit nuk i lejohet të punojë, sepse ai është i sëmurë.",
+       "en": "No, Grandfather must not work because he is ill.",
+       "also": [
+        "No, Grandfather mustn't work because he's ill.",
+        "No, Grandfather may not work because he is ill.",
+        "No, the grandfather must not work because he is ill.",
+        "No, Grandfather can't work because he's ill.",
+        "No, Grandfather cannot work because he is ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Mami, a mund t’i ha kumbullat?",
+       "en": "Mum, may I eat the plums?",
+       "also": [
+        "Mum, can I eat the plums?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Jo, kumbullat nuk duhet t’i hash, ato janë të papjekura.",
+       "en": "No, you should not eat the plums; they are unripe.",
+       "also": [
+        "No, you shouldn't eat the plums; they're unripe.",
+        "No, you should not eat the plums; they are not ripe."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "A po ha ti një mollë apo një dardhë?",
+       "en": "Are you eating an apple or a pear?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Unë po ha një dardhë.",
+       "en": "I am eating a pear.",
+       "also": [
+        "I'm eating a pear."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Çfarë shije ka dardha?",
+       "en": "How does the pear taste?",
+       "also": [
+        "What does the pear taste like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Dardha ka shije shumë të mirë.",
+       "en": "The pear tastes very good."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Kush duhet të mësojë?",
+       "en": "Who has to study?",
+       "also": [
+        "Who must study?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Nxënësi duhet të mësojë.",
+       "en": "The pupil has to study.",
+       "also": [
+        "The pupil must study."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "A do ai të përparojë?",
+       "en": "Does he want to make progress?",
+       "also": [
+        "Does he want to get ahead?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Po, ai do të përparojë.",
+       "en": "Yes, he wants to make progress.",
+       "also": [
+        "Yes, he wants to get ahead."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "A i lejohet fëmijës ta marrë thikën?",
+       "en": "May the child take the knife?",
+       "also": [
+        "Can the child take the knife?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Fëmija nuk duhet ta marrë thikën, sepse thika është e mprehtë.",
+       "en": "The child should not take the knife because the knife is sharp.",
+       "also": [
+        "The child shouldn't take the knife because the knife is sharp."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

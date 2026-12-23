@@ -1,0 +1,829 @@
+{
+ "id": "lesson16",
+ "title": "Mësimi 16",
+ "subtitle": "kujt? — who … to?, give, come closer",
+ "intro": "Mësimi i gjashtëmbëdhjetë: kujt? (who … to?), give (jap, dhuroj), belong to, come closer to dhe ushtrime.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lexim",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is the father giving a book to?",
+       "lv": "Kujt po i dhuron babai një libër?"
+      },
+      {
+       "id": "d.2",
+       "en": "The father is giving his son a book.",
+       "lv": "Babai po i dhuron djalit një libër."
+      },
+      {
+       "id": "d.3",
+       "en": "The father is giving his sons books.",
+       "lv": "Babai po u dhuron djemve libra."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the mother coming closer to?",
+       "lv": "Kujt po i afrohet nëna?"
+      },
+      {
+       "id": "d.5",
+       "en": "The mother is coming closer to her daughter.",
+       "lv": "Nëna po i afrohet vajzës."
+      },
+      {
+       "id": "d.6",
+       "en": "The mother is coming closer to her daughters.",
+       "lv": "Nëna po u afrohet vajzave."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the farmer giving bread and milk to?",
+       "lv": "Kujt po i jep fermerja bukë dhe qumësht?"
+      },
+      {
+       "id": "d.8",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "Fermerja po i jep fëmijës bukë dhe qumësht."
+      },
+      {
+       "id": "d.9",
+       "en": "The farmer is giving the children bread and milk.",
+       "lv": "Fermerja po u jep fëmijëve bukë dhe qumësht."
+      },
+      {
+       "id": "d.10",
+       "en": "Who do the children obey?",
+       "lv": "Kujt i binden fëmijët?"
+      },
+      {
+       "id": "d.11",
+       "en": "They obey their parents.",
+       "lv": "Ata u binden prindërve."
+      },
+      {
+       "id": "d.12",
+       "en": "Who does the dog obey?",
+       "lv": "Kujt i bindet qeni?"
+      },
+      {
+       "id": "d.13",
+       "en": "The dog obeys the farmer.",
+       "lv": "Qeni i bindet fermerit."
+      },
+      {
+       "id": "d.14",
+       "en": "Who do the fields, the meadows and the forests belong to?",
+       "lv": "Kujt i përkasin fushat, livadhet dhe pyjet?"
+      },
+      {
+       "id": "d.15",
+       "en": "The fields, the meadows and the forests belong to the farmers.",
+       "lv": "Fushat, livadhet dhe pyjet u përkasin fshatarëve dhe fshatareve."
+      },
+      {
+       "id": "d.16",
+       "en": "Who is the dog following?",
+       "lv": "Kë po ndjek qeni?"
+      },
+      {
+       "id": "d.17",
+       "en": "The dog is following the hunter.",
+       "lv": "Qeni po ndjek gjahtarin."
+      },
+      {
+       "id": "d.18",
+       "en": "The dog is loyal to the hunter.",
+       "lv": "Qeni i është besnik gjahtarit."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who … to?",
+       "lv": "kujt?",
+       "ipa": "hu: … tu"
+      },
+      {
+       "id": "v.2",
+       "en": "give (as a present)",
+       "lv": "dhuroj",
+       "ipa": "giv (äz ë PREznt)"
+      },
+      {
+       "id": "v.3",
+       "en": "to the son",
+       "lv": "djalit",
+       "ipa": "tu dhë san"
+      },
+      {
+       "id": "v.4",
+       "en": "to the sons",
+       "lv": "djemve",
+       "ipa": "tu dhë sanz"
+      },
+      {
+       "id": "v.5",
+       "en": "come closer (to)",
+       "lv": "afrohem",
+       "ipa": "kam KLOUsa (tu)"
+      },
+      {
+       "id": "v.6",
+       "en": "I come closer",
+       "lv": "unë afrohem",
+       "ipa": "aj kam KLOUsa"
+      },
+      {
+       "id": "v.7",
+       "en": "you come closer",
+       "lv": "ti afrohesh",
+       "ipa": "ju: kam KLOUsa"
+      },
+      {
+       "id": "v.8",
+       "en": "give",
+       "lv": "jap",
+       "ipa": "giv"
+      },
+      {
+       "id": "v.9",
+       "en": "I give",
+       "lv": "unë jap",
+       "ipa": "aj giv"
+      },
+      {
+       "id": "v.10",
+       "en": "you give",
+       "lv": "ti jep",
+       "ipa": "ju: giv"
+      },
+      {
+       "id": "v.11",
+       "en": "he gives",
+       "lv": "ai jep",
+       "ipa": "hi: givz"
+      },
+      {
+       "id": "v.12",
+       "en": "the farmer",
+       "lv": "fermere",
+       "ipa": "dhë FA:ma"
+      },
+      {
+       "id": "v.13",
+       "en": "the bread",
+       "lv": "bukë",
+       "ipa": "dhë bred"
+      },
+      {
+       "id": "v.14",
+       "en": "the milk",
+       "lv": "qumësht",
+       "ipa": "dhë milk"
+      },
+      {
+       "id": "v.15",
+       "en": "obey",
+       "lv": "bindem",
+       "ipa": "ëBEJ"
+      },
+      {
+       "id": "v.16",
+       "en": "the farmer",
+       "lv": "fermer",
+       "ipa": "dhë FA:ma"
+      },
+      {
+       "id": "v.17",
+       "en": "belong to",
+       "lv": "i përkas",
+       "ipa": "biLONG tu"
+      },
+      {
+       "id": "v.18",
+       "en": "the field",
+       "lv": "fushë, arë",
+       "ipa": "dhë fi:ld"
+      },
+      {
+       "id": "v.19",
+       "en": "the fields",
+       "lv": "fushat, arat",
+       "ipa": "dhë fi:ldz"
+      },
+      {
+       "id": "v.20",
+       "en": "the meadow",
+       "lv": "livadh",
+       "ipa": "dhë MEdou"
+      },
+      {
+       "id": "v.21",
+       "en": "the meadows",
+       "lv": "livadhet",
+       "ipa": "dhë MEdouz"
+      },
+      {
+       "id": "v.22",
+       "en": "the forest",
+       "lv": "pyll",
+       "ipa": "dhë FOrist"
+      },
+      {
+       "id": "v.23",
+       "en": "the forests",
+       "lv": "pyjet",
+       "ipa": "dhë FOrists"
+      },
+      {
+       "id": "v.24",
+       "en": "the farmer",
+       "lv": "fshatar",
+       "ipa": "dhë FA:ma"
+      },
+      {
+       "id": "v.25",
+       "en": "the farmer",
+       "lv": "fshatare",
+       "ipa": "dhë FA:ma"
+      },
+      {
+       "id": "v.32",
+       "lv": "Fermer, fermere, fshatar dhe fshatare në anglisht janë e njëjta fjalë: *farmer*."
+      },
+      {
+       "id": "v.26",
+       "en": "follow",
+       "lv": "ndjek",
+       "ipa": "FOlou"
+      },
+      {
+       "id": "v.27",
+       "en": "the hunter",
+       "lv": "gjahtar",
+       "ipa": "dhë HANta"
+      },
+      {
+       "id": "v.28",
+       "en": "loyal",
+       "lv": "besnik",
+       "ipa": "LOJël"
+      },
+      {
+       "id": "v.29",
+       "en": "him, her",
+       "lv": "atij, asaj (i)",
+       "ipa": "him, hë:"
+      },
+      {
+       "id": "v.30",
+       "en": "them",
+       "lv": "atyre (u)",
+       "ipa": "dhem"
+      },
+      {
+       "id": "v.31",
+       "en": "the parents",
+       "lv": "prindërit",
+       "ipa": "dhë PEArënts"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "Kujt? — *who … to?*",
+     "id": "g-kam",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Në anglisht emri nuk ndryshon sipas rasës, vetëm përkatësinë (i kujt?) e tregon *'s*. Atë që në shqip e shpreh dhanorja (“kujt?”), në anglisht e tregon rendi i fjalëve ose parafjala *to*. Në pyetje *to* zakonisht qëndron në fund të fjalisë."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is the farmer giving bread to?",
+       "lv": "Kujt po i jep bukë fermerja?"
+      },
+      {
+       "id": "g1.3",
+       "en": "The farmer is giving the child bread.",
+       "lv": "Fermerja po i jep bukë fëmijës."
+      }
+     ]
+    },
+    {
+     "title": "Njëjësi",
+     "id": "g-vsk",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Me *to* ndryshon vetëm ajo që qëndron para emrit. Vetë fjala mbetet e njëjtë."
+      },
+      {
+       "id": "g2.1",
+       "en": "the son → to the son",
+       "lv": "djali → djalit"
+      },
+      {
+       "id": "g2.2",
+       "en": "the daughter → to the daughter",
+       "lv": "vajza → vajzës"
+      },
+      {
+       "id": "g2.3",
+       "en": "the child → to the child",
+       "lv": "fëmija → fëmijës"
+      },
+      {
+       "id": "g2.4",
+       "en": "a son → to a son",
+       "lv": "një djalë → një djali"
+      },
+      {
+       "id": "g2.5",
+       "en": "a mother → to a mother",
+       "lv": "një nënë → një nëne"
+      }
+     ]
+    },
+    {
+     "title": "Shumësi",
+     "id": "g-dsk",
+     "items": [
+      {
+       "id": "g3.0",
+       "lv": "Në shumës është njësoj."
+      },
+      {
+       "id": "g3.1",
+       "en": "the sons → to the sons",
+       "lv": "djemtë → djemve"
+      },
+      {
+       "id": "g3.2",
+       "en": "the daughters → to the daughters",
+       "lv": "vajzat → vajzave"
+      },
+      {
+       "id": "g3.3",
+       "en": "the children → to the children",
+       "lv": "fëmijët → fëmijëve"
+      }
+     ]
+    },
+    {
+     "title": "Dy rende të fjalëve",
+     "id": "g-kartiba",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Pas *give* mund të thuhet në dy mënyra. Kur përmendet së pari kujt i jepet, *to* nuk ka. Kur përmendet së pari çfarë jepet, para njeriut duhet *to*."
+      },
+      {
+       "id": "g4.2",
+       "en": "The father is giving his son a book.",
+       "lv": "Babai po i dhuron djalit një libër. (kujt + çfarë)"
+      },
+      {
+       "id": "g4.3",
+       "en": "The father is giving a book to his son.",
+       "lv": "Babai po i dhuron një libër djalit. (çfarë + *to* + kujt)"
+      },
+      {
+       "id": "g4.4",
+       "en": "The father is giving him a book.",
+       "lv": "Babai po i dhuron atij një libër."
+      },
+      {
+       "id": "g4.5",
+       "lv": "Në shqip mjafton “djalit”, por në anglisht zakonisht thuhet i kujt është djali: *his son*, *her daughter*, *their parents*."
+      }
+     ]
+    },
+    {
+     "title": "Me *to* apo pa *to*?",
+     "id": "g-to",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Pyetjes “kujt?” në anglisht nuk i përgjigjet gjithmonë *to*. Këto fjalë duhen mësuar bashkë me *to* ose pa të."
+      },
+      {
+       "id": "g5.2",
+       "en": "belong to, come closer to, be loyal to",
+       "lv": "i përkas, i afrohem, i jam besnik — me *to*"
+      },
+      {
+       "id": "g5.3",
+       "en": "obey, follow",
+       "lv": "i bindem, ndjek — pa *to*"
+      },
+      {
+       "id": "g5.4",
+       "en": "The father is calling his son.",
+       "lv": "Babai po thërret djalin."
+      },
+      {
+       "id": "g5.5",
+       "en": "The father is coming closer to his son.",
+       "lv": "Babai po i afrohet djalit."
+      }
+     ]
+    },
+    {
+     "title": "*give* — jap",
+     "id": "g-give",
+     "items": [
+      {
+       "id": "g6.0",
+       "lv": "*give* do të thotë edhe “jap”, edhe “dhuroj”. Kur duhet thënë qartë se është dhuratë, shtohet *as a present*."
+      },
+      {
+       "id": "g6.1",
+       "en": "I give",
+       "lv": "unë jap"
+      },
+      {
+       "id": "g6.2",
+       "en": "you give",
+       "lv": "ti jep"
+      },
+      {
+       "id": "g6.3",
+       "en": "he / she gives",
+       "lv": "ai / ajo jep"
+      },
+      {
+       "id": "g6.4",
+       "en": "we give",
+       "lv": "ne japim"
+      },
+      {
+       "id": "g6.5",
+       "en": "you give",
+       "lv": "ju jepni"
+      },
+      {
+       "id": "g6.6",
+       "en": "they give",
+       "lv": "ata / ato japin"
+      }
+     ]
+    },
+    {
+     "title": "*come closer* — afrohem",
+     "id": "g-closer",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Fjalë për fjalë kjo është “vij më afër”. Ndryshon vetëm *come*; para njeriut ose sendit vihet *to*."
+      },
+      {
+       "id": "g7.1",
+       "en": "I come closer",
+       "lv": "unë afrohem"
+      },
+      {
+       "id": "g7.2",
+       "en": "you come closer",
+       "lv": "ti afrohesh"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she comes closer",
+       "lv": "ai / ajo afrohet"
+      },
+      {
+       "id": "g7.4",
+       "en": "we come closer",
+       "lv": "ne afrohemi"
+      },
+      {
+       "id": "g7.5",
+       "en": "you come closer",
+       "lv": "ju afroheni"
+      },
+      {
+       "id": "g7.6",
+       "en": "they come closer",
+       "lv": "ata / ato afrohen"
+      }
+     ]
+    },
+    {
+     "title": "Ku shtohet -s",
+     "id": "g-s",
+     "items": [
+      {
+       "id": "g8.1",
+       "en": "I follow, you follow, he follows",
+       "lv": "ndjek"
+      },
+      {
+       "id": "g8.2",
+       "en": "I obey, you obey, he obeys",
+       "lv": "bindem (para y ka zanore, prandaj y mbetet)"
+      },
+      {
+       "id": "g8.3",
+       "en": "it belongs, they belong",
+       "lv": "i përkas"
+      },
+      {
+       "id": "g8.4",
+       "lv": "*belong* nuk përdoret me -ing: *The forest belongs to the farmer.* — Pylli i përket fshatarit."
+      }
+     ]
+    },
+    {
+     "title": "Pa nyjë",
+     "id": "g-bez",
+     "items": [
+      {
+       "id": "g9.1",
+       "lv": "Lëndët dhe shumë ushqime, për shembull buka dhe qumështi, nuk numërohen, prandaj para tyre nuk ka *a* (por: *an apple*). Kur flitet për bukën ose qumështin në përgjithësi, nuk ka as *the*."
+      },
+      {
+       "id": "g9.2",
+       "en": "The farmer is giving the child bread and milk.",
+       "lv": "Fermerja po i jep fëmijës bukë dhe qumësht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Shkronjat ow në fund të fjalës shpesh shqiptohen si ou: *meadow* (MEdou), *follow* (FOlou)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Shkronjat ea mund të tingëllojnë edhe si e e shkurtër: *bread* (bred), *meadow* (MEdou)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Në fjalën *closer* shkronja s shqiptohet si s, jo si z: *closer* (KLOUsa)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Shkronjat ie në mes të fjalës shpesh tingëllojnë si i e gjatë (i:): *field* (fi:ld)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Shkronjat ey në fjalën *obey* tingëllojnë si ej: *obey* (ëBEJ)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Ushtrim",
+   "intro": "Pas *call* (thërras) njeriu përmendet menjëherë. Pas *come closer* (afrohem) duhet *to*.",
+   "groups": [
+    {
+     "title": "Vendos *the* ose *to the*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "The father is calling ... man.",
+       "answer": "The father is calling the man."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "The father is coming closer ... farmer.",
+       "answer": "The father is coming closer to the farmer."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "The father is calling ... woman.",
+       "answer": "The father is calling the woman."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "The father is calling ... child.",
+       "answer": "The father is calling the child."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "The father is coming closer ... daughter.",
+       "answer": "The father is coming closer to the daughter."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "The father is coming closer ... teacher.",
+       "answer": "The father is coming closer to the teacher."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "The father is calling ... son.",
+       "answer": "The father is calling the son."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "The father is coming closer ... carpenter.",
+       "answer": "The father is coming closer to the carpenter."
+      },
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "The father is calling ... young woman.",
+       "answer": "The father is calling the young woman."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "The father is calling ... teacher.",
+       "answer": "The father is calling the teacher."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "The father is coming closer ... girl.",
+       "answer": "The father is coming closer to the girl."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "The father is calling ... aunt.",
+       "answer": "The father is calling the aunt."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "The father is coming closer ... hunter.",
+       "answer": "The father is coming closer to the hunter."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "The father is calling ... farmer.",
+       "answer": "The father is calling the farmer."
+      }
+     ]
+    },
+    {
+     "title": "Ktheje në shumës",
+     "items": [
+      {
+       "id": "u.1",
+       "en": "The father is calling the man, the woman, the child, the son, the young woman, the aunt. → The father is calling the men, the women, the children, the sons, the young women, the aunts.",
+       "lv": "njëjësi → shumësi"
+      },
+      {
+       "id": "u.2",
+       "en": "The father is coming closer to the farmer, the daughter, the teacher, the carpenter, the girl, the hunter. → The father is coming closer to the farmers, the daughters, the teachers, the carpenters, the girls, the hunters.",
+       "lv": "njëjësi → shumësi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaj në anglisht. Pastaj përgjigjja shihet në kartelë. Për burrin dhe gruan në anglisht ka një fjalë: fermerët dhe fermeret — *the farmers*.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Kë po thërret babai?",
+       "en": "Who is the father calling?",
+       "also": [
+        "Who's the father calling?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Ai po thërret djalin dhe vajzën.",
+       "en": "He is calling his son and his daughter.",
+       "also": [
+        "He's calling his son and his daughter.",
+        "He is calling his son and daughter.",
+        "He is calling the son and the daughter."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Kujt i përket ky pyll?",
+       "en": "Who does this forest belong to?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Ky pyll i përket fshatarit.",
+       "en": "This forest belongs to the farmer."
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Kujt i bindet qeni?",
+       "en": "Who does the dog obey?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Qeni u bindet fermerëve dhe fermereve.",
+       "en": "The dog obeys the farmers."
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Sa qen ka gjahtari?",
+       "en": "How many dogs does the hunter have?",
+       "also": [
+        "How many dogs has the hunter got?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Gjahtari ka pesë qen.",
+       "en": "The hunter has five dogs.",
+       "also": [
+        "The hunter has got five dogs."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Si është qeni?",
+       "en": "What is the dog like?",
+       "also": [
+        "What's the dog like?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Qeni është besnik.",
+       "en": "The dog is loyal."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Si janë qentë?",
+       "en": "What are the dogs like?"
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Qentë janë besnikë.",
+       "en": "The dogs are loyal."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Kush po u afrohet nxënësve dhe nxënëseve?",
+       "en": "Who is coming closer to the pupils?",
+       "also": [
+        "Who's coming closer to the pupils?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Mësuesi po u afrohet nxënësve dhe nxënëseve.",
+       "en": "The teacher is coming closer to the pupils."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

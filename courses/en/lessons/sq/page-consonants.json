@@ -1,0 +1,824 @@
+{
+ "id": "pageConsonants",
+ "title": "Bashkëtingëlloret dhe bashkimet e shkronjave",
+ "subtitle": "th, w, r, h, c, g, j, ch, sh, ph, gh, ng, s, t, x, qu",
+ "intro": "Disa bashkëtingëllore dhe bashkime shkronjash të anglishtes tingëllojnë ndryshe nga ç’pret një shqipfolës, dhe disa shkronja nuk shqiptohen fare. Këtu janë shembujt më të rëndësishëm për fillestarin.",
+ "sections": [
+  {
+   "key": "th",
+   "title": "th",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "th.0",
+       "lv": "Shqipja i ka të dy këta tinguj: maja e gjuhës vihet te dhëmbët e sipërm dhe fryhet ajri. Tingullin pa zë e shënojmë me th (si në “thikë”), atë me zë — me dh (si në “dhomë”). Mos thuaj s, z, t ose d!"
+      },
+      {
+       "id": "th.1",
+       "en": "thin",
+       "lv": "i hollë",
+       "ipa": "thin"
+      },
+      {
+       "id": "th.2",
+       "en": "three",
+       "lv": "tre, tri",
+       "ipa": "thri:"
+      },
+      {
+       "id": "th.3",
+       "en": "mouth",
+       "lv": "gojë",
+       "ipa": "mauth"
+      },
+      {
+       "id": "th.4",
+       "en": "this",
+       "lv": "ky, kjo",
+       "ipa": "dhis"
+      },
+      {
+       "id": "th.5",
+       "en": "they",
+       "lv": "ata, ato",
+       "ipa": "dhej"
+      },
+      {
+       "id": "th.6",
+       "en": "mother",
+       "lv": "nënë",
+       "ipa": "MAdha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "w",
+   "title": "w dhe v",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.0",
+       "lv": "w është një u shumë e shkurtër me buzë të rrumbullakosura; në kllapa e shënojmë me u. v tingëllon si v e shqipes. Kjo e ndryshon kuptimin."
+      },
+      {
+       "id": "w.1",
+       "en": "we",
+       "lv": "ne",
+       "ipa": "ui:"
+      },
+      {
+       "id": "w.2",
+       "en": "window",
+       "lv": "dritare",
+       "ipa": "UINdou"
+      },
+      {
+       "id": "w.3",
+       "en": "what?",
+       "lv": "çfarë?",
+       "ipa": "uot"
+      },
+      {
+       "id": "w.4",
+       "en": "very",
+       "lv": "shumë",
+       "ipa": "VEri"
+      },
+      {
+       "id": "w.5",
+       "en": "wine — vine",
+       "lv": "verë — hardhi",
+       "ipa": "uajn — vajn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "r",
+   "title": "r",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "r.0",
+       "lv": "Maja e gjuhës u afrohet mishrave të dhëmbëve, por nuk i prek dhe nuk dridhet si te r e shqipes. Në Britaninë e Madhe r shqiptohet vetëm para zanores."
+      },
+      {
+       "id": "r.1",
+       "en": "red",
+       "lv": "i kuq",
+       "ipa": "red"
+      },
+      {
+       "id": "r.2",
+       "en": "room",
+       "lv": "dhomë",
+       "ipa": "ru:m"
+      },
+      {
+       "id": "r.3",
+       "en": "car",
+       "lv": "makinë",
+       "ipa": "ka:"
+      },
+      {
+       "id": "r.4",
+       "en": "door",
+       "lv": "derë",
+       "ipa": "do:"
+      },
+      {
+       "id": "r.5",
+       "en": "work",
+       "lv": "punoj",
+       "ipa": "uë:k"
+      },
+      {
+       "id": "r.6",
+       "en": "sister",
+       "lv": "motër",
+       "ipa": "SISta"
+      },
+      {
+       "id": "r.7",
+       "en": "far — far away",
+       "lv": "larg — shumë larg",
+       "ipa": "fa: — fa:r ëUEJ"
+      },
+      {
+       "id": "r.8",
+       "lv": "Kur fjala tjetër fillon me zanore, r dëgjohet përsëri: *far away*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "h",
+   "title": "h",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "h.0",
+       "lv": "h është një frymëmarrje e lehtë, afër h-së së shqipes. Në disa fjalë ajo nuk shqiptohet."
+      },
+      {
+       "id": "h.1",
+       "en": "house",
+       "lv": "shtëpi",
+       "ipa": "haus"
+      },
+      {
+       "id": "h.2",
+       "en": "help",
+       "lv": "ndihmoj",
+       "ipa": "help"
+      },
+      {
+       "id": "h.3",
+       "en": "herb",
+       "lv": "bimë erëze",
+       "ipa": "hë:b"
+      },
+      {
+       "id": "h.4",
+       "en": "hour",
+       "lv": "orë (njësi kohe)",
+       "ipa": "aua"
+      },
+      {
+       "id": "h.5",
+       "en": "honest",
+       "lv": "i ndershëm",
+       "ipa": "Onist"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c",
+   "title": "c",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "c.0",
+       "lv": "Para e, i dhe y shkronja c zakonisht tingëllon si s, gjetkë — zakonisht si k (për ch shih më vete). Si c e shqipes nuk tingëllon kurrë."
+      },
+      {
+       "id": "c.1",
+       "en": "city",
+       "lv": "qytet",
+       "ipa": "SIti"
+      },
+      {
+       "id": "c.2",
+       "en": "pencil",
+       "lv": "laps",
+       "ipa": "PENsl"
+      },
+      {
+       "id": "c.3",
+       "en": "cat",
+       "lv": "mace",
+       "ipa": "kät"
+      },
+      {
+       "id": "c.4",
+       "en": "cup",
+       "lv": "filxhan",
+       "ipa": "kap"
+      },
+      {
+       "id": "c.5",
+       "en": "clean",
+       "lv": "i pastër",
+       "ipa": "kli:n"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "g",
+   "title": "g, j, dge dhe y",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "g zakonisht tingëllon si g e shqipes. Para e, i dhe y ajo shpesh tingëllon si xh. j dhe dge tingëllojnë gjithmonë si xh, kurse y në fillim të fjalës — si j e shqipes."
+      },
+      {
+       "id": "g.1",
+       "en": "garden",
+       "lv": "kopsht",
+       "ipa": "GA:dën"
+      },
+      {
+       "id": "g.2",
+       "en": "page",
+       "lv": "faqe",
+       "ipa": "pejxh"
+      },
+      {
+       "id": "g.3",
+       "en": "orange",
+       "lv": "portokall",
+       "ipa": "Orinxh"
+      },
+      {
+       "id": "g.4",
+       "en": "job",
+       "lv": "punë",
+       "ipa": "xhob"
+      },
+      {
+       "id": "g.5",
+       "en": "bridge",
+       "lv": "urë",
+       "ipa": "brixh"
+      },
+      {
+       "id": "g.6",
+       "en": "yes",
+       "lv": "po",
+       "ipa": "jes"
+      },
+      {
+       "id": "g.7",
+       "en": "young",
+       "lv": "i ri",
+       "ipa": "jang"
+      },
+      {
+       "id": "g.8",
+       "lv": "Përjashtime ku g para e dhe i tingëllon si g: *get* (get), *give* (giv), *girl* (gë:l)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ch",
+   "title": "ch, tch dhe sh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ch.0",
+       "lv": "ch dhe tch zakonisht tingëllojnë si ç, sh tingëllon si sh e shqipes. Në disa fjalë ch tingëllon si k ose sh."
+      },
+      {
+       "id": "ch.1",
+       "en": "child",
+       "lv": "fëmijë",
+       "ipa": "çajld"
+      },
+      {
+       "id": "ch.2",
+       "en": "lunch",
+       "lv": "drekë",
+       "ipa": "lanç"
+      },
+      {
+       "id": "ch.3",
+       "en": "watch",
+       "lv": "shikoj; orë dore",
+       "ipa": "uoç"
+      },
+      {
+       "id": "ch.4",
+       "en": "shoe",
+       "lv": "këpucë",
+       "ipa": "shu:"
+      },
+      {
+       "id": "ch.5",
+       "en": "fish",
+       "lv": "peshk",
+       "ipa": "fish"
+      },
+      {
+       "id": "ch.6",
+       "en": "school",
+       "lv": "shkollë",
+       "ipa": "sku:l"
+      },
+      {
+       "id": "ch.7",
+       "en": "machine",
+       "lv": "makinë, pajisje",
+       "ipa": "mëSHI:N"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ph",
+   "title": "ph dhe gh",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ph.0",
+       "lv": "ph tingëllon si f. gh zakonisht nuk shqiptohet, por në fund të disa fjalëve tingëllon si f."
+      },
+      {
+       "id": "ph.1",
+       "en": "phone",
+       "lv": "telefon",
+       "ipa": "foun"
+      },
+      {
+       "id": "ph.2",
+       "en": "photo",
+       "lv": "fotografi",
+       "ipa": "FOUtou"
+      },
+      {
+       "id": "ph.3",
+       "en": "night",
+       "lv": "natë",
+       "ipa": "najt"
+      },
+      {
+       "id": "ph.4",
+       "en": "daughter",
+       "lv": "bijë, vajzë",
+       "ipa": "DO:ta"
+      },
+      {
+       "id": "ph.5",
+       "en": "enough",
+       "lv": "mjaft",
+       "ipa": "iNAF"
+      },
+      {
+       "id": "ph.6",
+       "en": "laugh",
+       "lv": "qesh",
+       "ipa": "la:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "klusie",
+   "title": "Shkronja që nuk shqiptohen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "knife",
+       "lv": "thikë — k para n",
+       "ipa": "najf"
+      },
+      {
+       "id": "k.2",
+       "en": "know",
+       "lv": "di — k para n",
+       "ipa": "nou"
+      },
+      {
+       "id": "k.3",
+       "en": "write",
+       "lv": "shkruaj — w para r",
+       "ipa": "rajt"
+      },
+      {
+       "id": "k.4",
+       "en": "who?",
+       "lv": "kush? — w",
+       "ipa": "hu:"
+      },
+      {
+       "id": "k.5",
+       "en": "climb",
+       "lv": "ngjitem — b pas m",
+       "ipa": "klajm"
+      },
+      {
+       "id": "k.6",
+       "en": "listen",
+       "lv": "dëgjoj — t",
+       "ipa": "LIsën"
+      },
+      {
+       "id": "k.7",
+       "en": "talk",
+       "lv": "flas — l",
+       "ipa": "to:k"
+      },
+      {
+       "id": "k.8",
+       "en": "answer",
+       "lv": "përgjigjem; përgjigje — w",
+       "ipa": "A:Nsa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ng",
+   "title": "ng",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "ng.0",
+       "lv": "ng në fund të fjalës është një tingull i vetëm nëpër hundë, g-ja nuk dëgjohet më vete. Në mes të disa fjalëve g megjithatë shqiptohet."
+      },
+      {
+       "id": "ng.1",
+       "en": "sing",
+       "lv": "këndoj",
+       "ipa": "sing"
+      },
+      {
+       "id": "ng.2",
+       "en": "long",
+       "lv": "i gjatë",
+       "ipa": "long"
+      },
+      {
+       "id": "ng.3",
+       "en": "singing",
+       "lv": "duke kënduar; të kënduarit",
+       "ipa": "SINGing"
+      },
+      {
+       "id": "ng.4",
+       "en": "finger",
+       "lv": "gisht",
+       "ipa": "FINGga"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "s",
+   "title": "s dhe mbaresa -s",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s1.0",
+       "lv": "Në fillim të fjalës s zakonisht tingëllon si s e shqipes. Midis zanoreve dhe në fund të fjalës ajo shpesh tingëllon si z, në disa fjalë — si sh ose zh."
+      },
+      {
+       "id": "s1.1",
+       "en": "sister",
+       "lv": "motër",
+       "ipa": "SISta"
+      },
+      {
+       "id": "s1.2",
+       "en": "rose",
+       "lv": "trëndafil",
+       "ipa": "rouz"
+      },
+      {
+       "id": "s1.3",
+       "en": "sugar",
+       "lv": "sheqer",
+       "ipa": "SHUga"
+      },
+      {
+       "id": "s1.4",
+       "en": "television",
+       "lv": "televizion",
+       "ipa": "TElivizhn"
+      }
+     ]
+    },
+    {
+     "title": "Mbaresa -s",
+     "items": [
+      {
+       "id": "s2.0",
+       "lv": "Mbaresa -s tingëllon si s pas p, t, k, f dhe th, por gjetkë si z. Pas s, z, sh, zh, ç, xh ajo shqiptohet si rrokje më vete (iz)."
+      },
+      {
+       "id": "s2.1",
+       "en": "books",
+       "lv": "librat",
+       "ipa": "buks"
+      },
+      {
+       "id": "s2.2",
+       "en": "she works",
+       "lv": "ajo punon",
+       "ipa": "shi: uë:ks"
+      },
+      {
+       "id": "s2.3",
+       "en": "beds",
+       "lv": "krevatet",
+       "ipa": "bedz"
+      },
+      {
+       "id": "s2.4",
+       "en": "he plays",
+       "lv": "ai luan",
+       "ipa": "hi: plejz"
+      },
+      {
+       "id": "s2.5",
+       "en": "houses",
+       "lv": "shtëpitë",
+       "ipa": "HAUziz"
+      },
+      {
+       "id": "s2.6",
+       "en": "she watches",
+       "lv": "ajo shikon",
+       "ipa": "shi: UOçiz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "t",
+   "title": "p, t, k",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.0",
+       "lv": "Në fillim të rrokjes së theksuar p, t dhe k shqiptohen me pak frymë. Pas s kjo frymë nuk ka: *speak*."
+      },
+      {
+       "id": "t.1",
+       "en": "pen",
+       "lv": "stilolaps",
+       "ipa": "pen"
+      },
+      {
+       "id": "t.2",
+       "en": "tea",
+       "lv": "çaj",
+       "ipa": "ti:"
+      },
+      {
+       "id": "t.3",
+       "en": "key",
+       "lv": "çelës",
+       "ipa": "ki:"
+      },
+      {
+       "id": "t.4",
+       "en": "speak",
+       "lv": "flas",
+       "ipa": "spi:k"
+      }
+     ]
+    },
+    {
+     "title": "t në mes të fjalës",
+     "items": [
+      {
+       "id": "t2.0",
+       "lv": "Në Britaninë e Madhe t midis zanoreve zakonisht shqiptohet qartë. Në SHBA para një rrokjeje të patheksuar ajo tingëllon shpejt dhe butë, pothuajse si d."
+      },
+      {
+       "id": "t2.1",
+       "en": "water",
+       "lv": "ujë",
+       "ipa": "UO:ta"
+      },
+      {
+       "id": "t2.2",
+       "en": "letter",
+       "lv": "letër",
+       "ipa": "LEta"
+      },
+      {
+       "id": "t2.3",
+       "en": "better",
+       "lv": "më i mirë; më mirë",
+       "ipa": "BEta"
+      },
+      {
+       "id": "t2.4",
+       "en": "little",
+       "lv": "i vogël",
+       "ipa": "LItl"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ju",
+   "title": "new, student, Tuesday",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "j.0",
+       "lv": "Kur u e gjatë (u:) shkruhet me u, ue ose ew, në Britaninë e Madhe pas n, t dhe d zakonisht dëgjohet j. Në SHBA kjo j nuk thuhet. Në fjalët *do*, *two* dhe *too* j nuk ka askund."
+      },
+      {
+       "id": "j.1",
+       "en": "new",
+       "lv": "i ri",
+       "ipa": "nju:"
+      },
+      {
+       "id": "j.2",
+       "en": "student",
+       "lv": "student, studente",
+       "ipa": "STJU:dnt"
+      },
+      {
+       "id": "j.3",
+       "en": "Tuesday",
+       "lv": "e martë",
+       "ipa": "TJU:Zdej"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "beigas",
+   "title": "Bashkëtingëlloret në fund të fjalës",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.0",
+       "lv": "Në fund të fjalës mos i kthe b, d, g dhe v në p, t, k dhe f, sepse kjo e ndryshon kuptimin. Zanorja para b, d, g dhe v shqiptohet më gjatë."
+      },
+      {
+       "id": "b.1",
+       "en": "bed — bet",
+       "lv": "krevat — vë bast",
+       "ipa": "bed — bet"
+      },
+      {
+       "id": "b.2",
+       "en": "bag — back",
+       "lv": "çantë — shpinë",
+       "ipa": "bäg — bäk"
+      },
+      {
+       "id": "b.3",
+       "en": "leave — leaf",
+       "lv": "largohem — gjethe",
+       "ipa": "li:v — li:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "title": "x dhe qu",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "x zakonisht tingëllon si ks, por para një zanoreje të theksuar shpesh si gz. qu tingëllon si k me një u të shkurtër (ku)."
+      },
+      {
+       "id": "x.1",
+       "en": "taxi",
+       "lv": "taksi",
+       "ipa": "TÄKsi"
+      },
+      {
+       "id": "x.2",
+       "en": "box",
+       "lv": "kuti",
+       "ipa": "boks"
+      },
+      {
+       "id": "x.3",
+       "en": "exam",
+       "lv": "provim",
+       "ipa": "igZÄM"
+      },
+      {
+       "id": "x.4",
+       "en": "quick",
+       "lv": "i shpejtë",
+       "ipa": "kuik"
+      },
+      {
+       "id": "x.5",
+       "en": "question",
+       "lv": "pyetje",
+       "ipa": "KUESçn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Përmbledhje",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "*th* → th ose dh, maja e gjuhës te dhëmbët e sipërm"
+      },
+      {
+       "id": "s.2",
+       "lv": "*w* → u e shkurtër me buzë të rrumbullakosura"
+      },
+      {
+       "id": "s.3",
+       "lv": "*r* → në Britaninë e Madhe vetëm para zanores, në SHBA gjithmonë"
+      },
+      {
+       "id": "s.4",
+       "lv": "*ce*, *ci*, *cy* → s"
+      },
+      {
+       "id": "s.5",
+       "lv": "*j*, *dge* → xh"
+      },
+      {
+       "id": "s.6",
+       "lv": "*ch*, *tch* → ç; *sh* → sh"
+      },
+      {
+       "id": "s.7",
+       "lv": "*ph* → f; *gh* zakonisht nuk shqiptohet"
+      },
+      {
+       "id": "s.8",
+       "lv": "*kn* → n; *wr* → r"
+      },
+      {
+       "id": "s.9",
+       "lv": "*qu* → ku; *x* → ks ose gz"
+      },
+      {
+       "id": "s.10",
+       "lv": "mbaresa *-s* → s, z ose iz"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

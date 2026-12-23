@@ -1,0 +1,393 @@
+{
+ "id": "pagePronouns",
+ "title": "Përemrat",
+ "subtitle": "I, you, he …; me, you, him …; my, your, his …",
+ "intro": "Trajtat e përemrave: kush? (kryefjala), kë? dhe kujt? (kundrinori), trajta pas parafjalës dhe përkatësia.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Kush? — kryefjala",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "en": "I",
+       "lv": "unë",
+       "ipa": "aj"
+      },
+      {
+       "id": "n.2",
+       "en": "you",
+       "lv": "ti",
+       "ipa": "ju:"
+      },
+      {
+       "id": "n.3",
+       "en": "he",
+       "lv": "ai",
+       "ipa": "hi:"
+      },
+      {
+       "id": "n.4",
+       "en": "she",
+       "lv": "ajo",
+       "ipa": "shi:"
+      },
+      {
+       "id": "n.5",
+       "en": "it",
+       "lv": "ai, ajo (send, kafshë)",
+       "ipa": "it"
+      },
+      {
+       "id": "n.6",
+       "en": "we",
+       "lv": "ne",
+       "ipa": "ui:"
+      },
+      {
+       "id": "n.7",
+       "en": "you",
+       "lv": "ju; Ju (i mirësjelljes)",
+       "ipa": "ju:"
+      },
+      {
+       "id": "n.8",
+       "en": "they",
+       "lv": "ata, ato",
+       "ipa": "dhej"
+      },
+      {
+       "id": "n.9",
+       "lv": "*you* do të thotë edhe “ti”, edhe “ju”, edhe “Ju” i mirësjelljes. Kuptimi del nga situata."
+      },
+      {
+       "id": "n.10",
+       "lv": "*they* thuhet për burra, gra dhe sende. Dallim midis “ata” dhe “ato” në anglisht nuk ka."
+      },
+      {
+       "id": "n.11",
+       "lv": "Për sendet thuhet *it*, jo *he* ose *she*: *The table is low. It is brown.* — Tryeza është e ulët. Ajo është kafe."
+      },
+      {
+       "id": "n.12",
+       "lv": "*I* shkruhet gjithmonë me shkronjë të madhe, kurse *you* në mes të fjalisë — me shkronjë të vogël, edhe në formën e mirësjelljes."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Kë? Çfarë? — kundrinori i drejtë",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "en": "me",
+       "lv": "mua (më)",
+       "ipa": "mi:"
+      },
+      {
+       "id": "a.2",
+       "en": "you",
+       "lv": "ty (të)",
+       "ipa": "ju:"
+      },
+      {
+       "id": "a.3",
+       "en": "him",
+       "lv": "atë (burrin)",
+       "ipa": "him"
+      },
+      {
+       "id": "a.4",
+       "en": "her",
+       "lv": "atë (gruan)",
+       "ipa": "hë:"
+      },
+      {
+       "id": "a.5",
+       "en": "it",
+       "lv": "atë (sendin, kafshën)",
+       "ipa": "it"
+      },
+      {
+       "id": "a.6",
+       "en": "us",
+       "lv": "ne (na)",
+       "ipa": "as"
+      },
+      {
+       "id": "a.7",
+       "en": "you",
+       "lv": "ju; Ju (i mirësjelljes)",
+       "ipa": "ju:"
+      },
+      {
+       "id": "a.8",
+       "en": "them",
+       "lv": "ata, ato",
+       "ipa": "dhem"
+      },
+      {
+       "id": "a.9",
+       "lv": "*you* dhe *it* nuk ndryshojnë: janë të njëjta si në pyetjen “kush?”, ashtu edhe në pyetjen “kë?”."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Kujt? — kundrinori i zhdrejtë",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "Në anglisht trajtat për “kë?” dhe “kujt?” janë të njëjta. *me* do të thotë “më, mua” në të dyja rastet: “më sheh” dhe “më jep”."
+      },
+      {
+       "id": "d.1",
+       "en": "me",
+       "lv": "mua (më)"
+      },
+      {
+       "id": "d.2",
+       "en": "you",
+       "lv": "ty (të)"
+      },
+      {
+       "id": "d.3",
+       "en": "him",
+       "lv": "atij (i)"
+      },
+      {
+       "id": "d.4",
+       "en": "her",
+       "lv": "asaj (i)"
+      },
+      {
+       "id": "d.5",
+       "en": "it",
+       "lv": "atij, asaj (sendit, kafshës)"
+      },
+      {
+       "id": "d.6",
+       "en": "us",
+       "lv": "neve (na)"
+      },
+      {
+       "id": "d.7",
+       "en": "you",
+       "lv": "juve (ju); Juve (i mirësjelljes)"
+      },
+      {
+       "id": "d.8",
+       "en": "them",
+       "lv": "atyre (u)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Pas parafjalës",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Pas parafjalës (*for*, *with*, *to*, *from* …) përdoren të njëjtat trajta: *me*, *him*, *her*, *us*, *them*."
+      },
+      {
+       "id": "p.1",
+       "en": "for me",
+       "lv": "mua (më)"
+      },
+      {
+       "id": "p.2",
+       "en": "for you",
+       "lv": "për ty, për ju, për Ju"
+      },
+      {
+       "id": "p.3",
+       "en": "for him, for her",
+       "lv": "atij, asaj (i)"
+      },
+      {
+       "id": "p.4",
+       "en": "for us",
+       "lv": "neve (na)"
+      },
+      {
+       "id": "p.5",
+       "en": "for them",
+       "lv": "atyre (u)"
+      },
+      {
+       "id": "p.6",
+       "en": "with me, with you",
+       "lv": "me mua, me ty (mësimi 17)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mans",
+   "title": "I kujt? — përkatësia",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "m.0",
+       "lv": "Këto fjalë qëndrojnë para emrit dhe nuk ndryshojnë: *my book* — libri im, *my books* — librat e mi. Nyja atëherë nuk përdoret."
+      },
+      {
+       "id": "m.1",
+       "en": "my",
+       "lv": "im, ime",
+       "ipa": "maj"
+      },
+      {
+       "id": "m.2",
+       "en": "your",
+       "lv": "yt, jote; juaj; Juaj",
+       "ipa": "jo:"
+      },
+      {
+       "id": "m.3",
+       "en": "his",
+       "lv": "i tij, e tij (i burrit)",
+       "ipa": "hiz"
+      },
+      {
+       "id": "m.4",
+       "en": "her",
+       "lv": "i saj, e saj",
+       "ipa": "hë:"
+      },
+      {
+       "id": "m.5",
+       "en": "its",
+       "lv": "i tij, i saj (i sendit, i kafshës)",
+       "ipa": "its"
+      },
+      {
+       "id": "m.6",
+       "en": "our",
+       "lv": "ynë, jonë",
+       "ipa": "aua"
+      },
+      {
+       "id": "m.7",
+       "en": "their",
+       "lv": "i tyre, e tyre",
+       "ipa": "dhea"
+      },
+      {
+       "id": "m.8",
+       "lv": "*her* ka tri kuptime: atë, asaj dhe i saj / e saj. *I see her.* — Unë e shoh atë. *I am helping her.* — Unë po e ndihmoj atë. *her book* — libri i saj"
+      },
+      {
+       "id": "m.9",
+       "lv": "Mos i ngatërro: *its* — i tij, i saj; *it's* = *it is* — ai / ajo është."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Si ta zgjedhësh trajtën?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "I, he, she, we, they",
+       "lv": "kush e bën? — kryefjala, para foljes"
+      },
+      {
+       "id": "k.2",
+       "en": "me, him, her, us, them",
+       "lv": "kë? kujt? — kundrinori, pas foljes ose parafjalës"
+      },
+      {
+       "id": "k.3",
+       "en": "my, his, her, our, their",
+       "lv": "i kujt? — përkatësia, para emrit"
+      },
+      {
+       "id": "k.4",
+       "lv": "Kryefjala në anglisht nuk mund të lihet jashtë (përveçse në urdhërore: *Come!*): *I am singing.* — Unë po këndoj."
+      },
+      {
+       "id": "k.5",
+       "lv": "Kundrinori qëndron pas foljes, jo para saj: *I see you.* — Unë të shoh."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Shembuj",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "en": "I see you.",
+       "lv": "Unë të shoh."
+      },
+      {
+       "id": "e.2",
+       "en": "I see him.",
+       "lv": "Unë e shoh atë (burrin)."
+      },
+      {
+       "id": "e.3",
+       "en": "I see her.",
+       "lv": "Unë e shoh atë (gruan)."
+      },
+      {
+       "id": "e.4",
+       "en": "I am helping you.",
+       "lv": "Unë po të ndihmoj."
+      },
+      {
+       "id": "e.5",
+       "en": "I am giving him a book.",
+       "lv": "Unë po i jap atij një libër."
+      },
+      {
+       "id": "e.6",
+       "en": "We thank you.",
+       "lv": "Ne ju falënderojmë."
+      },
+      {
+       "id": "e.7",
+       "en": "I like soup.",
+       "lv": "Mua më pëlqen supa."
+      },
+      {
+       "id": "e.9",
+       "en": "We like you.",
+       "lv": "Ju na pëlqeni."
+      },
+      {
+       "id": "e.8",
+       "lv": "Kujdes me *like*: në shqip thuhet “më pëlqen”, por në anglisht kryefjala është *I*, jo *me*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

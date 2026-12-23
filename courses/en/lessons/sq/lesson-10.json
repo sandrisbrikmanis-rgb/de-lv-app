@@ -1,0 +1,780 @@
+{
+ "id": "lesson10",
+ "title": "Mësimi 10",
+ "subtitle": "be, can, shëndeti, mosha dhe profesionet",
+ "intro": "Mësimi i dhjetë: be, can, trajtat e urdhërores, shëndeti, mosha dhe profesionet.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogë / fjali",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "I am healthy.",
+       "lv": "Unë jam i shëndoshë."
+      },
+      {
+       "id": "d.2",
+       "en": "You are healthy.",
+       "lv": "Ti je i shëndoshë."
+      },
+      {
+       "id": "d.3",
+       "en": "He is healthy.",
+       "lv": "Ai është i shëndoshë."
+      },
+      {
+       "id": "d.4",
+       "en": "She is healthy.",
+       "lv": "Ajo është e shëndoshë."
+      },
+      {
+       "id": "d.5",
+       "en": "The child is healthy.",
+       "lv": "Fëmija është i shëndoshë."
+      },
+      {
+       "id": "d.6",
+       "en": "We are healthy.",
+       "lv": "Ne jemi të shëndoshë."
+      },
+      {
+       "id": "d.7",
+       "en": "You are healthy.",
+       "lv": "Ju jeni të shëndoshë."
+      },
+      {
+       "id": "d.8",
+       "en": "They are healthy.",
+       "lv": "Ata janë të shëndoshë."
+      },
+      {
+       "id": "d.9",
+       "en": "I can work.",
+       "lv": "Unë mund të punoj."
+      },
+      {
+       "id": "d.10",
+       "en": "You can work.",
+       "lv": "Ti mund të punosh."
+      },
+      {
+       "id": "d.11",
+       "en": "He can work.",
+       "lv": "Ai mund të punojë."
+      },
+      {
+       "id": "d.12",
+       "en": "She can work.",
+       "lv": "Ajo mund të punojë."
+      },
+      {
+       "id": "d.13",
+       "en": "The child can work.",
+       "lv": "Fëmija mund të punojë."
+      },
+      {
+       "id": "d.14",
+       "en": "We can work.",
+       "lv": "Ne mund të punojmë."
+      },
+      {
+       "id": "d.15",
+       "en": "You can work.",
+       "lv": "Ju mund të punoni."
+      },
+      {
+       "id": "d.16",
+       "en": "They can work.",
+       "lv": "Ata mund të punojnë."
+      },
+      {
+       "id": "d.17",
+       "en": "Oscar, stay healthy!",
+       "lv": "Oscar, të jesh i shëndoshë!"
+      },
+      {
+       "id": "d.18",
+       "en": "Oscar and Frank, stay healthy!",
+       "lv": "Oscar dhe Frank, të jeni të shëndoshë!"
+      },
+      {
+       "id": "d.19",
+       "en": "Mrs Miller, stay healthy!",
+       "lv": "Zonja Miller, të jeni e shëndoshë!"
+      },
+      {
+       "id": "d.20",
+       "en": "I am a boy.",
+       "lv": "Unë jam djalë."
+      },
+      {
+       "id": "d.21",
+       "en": "You are a girl.",
+       "lv": "Ti je vajzë."
+      },
+      {
+       "id": "d.22",
+       "en": "He is a pupil.",
+       "lv": "Ai është nxënës."
+      },
+      {
+       "id": "d.23",
+       "en": "She is a pupil.",
+       "lv": "Ajo është nxënëse."
+      },
+      {
+       "id": "d.24",
+       "en": "What is the teacher? The teacher is a man.",
+       "lv": "Çfarë është mësuesi? Mësuesi është burrë."
+      },
+      {
+       "id": "d.25",
+       "en": "Who is a man? The teacher is a man.",
+       "lv": "Kush është burrë? Mësuesi është burrë."
+      },
+      {
+       "id": "d.26",
+       "en": "What is the teacher? The teacher is a woman.",
+       "lv": "Çfarë është mësuesja? Mësuesja është grua."
+      },
+      {
+       "id": "d.27",
+       "en": "Who is a woman? The teacher is a woman.",
+       "lv": "Kush është grua? Mësuesja është grua."
+      },
+      {
+       "id": "d.28",
+       "en": "Who is healthy? I am healthy. We are healthy.",
+       "lv": "Kush është i shëndoshë? Unë jam i shëndoshë. Ne jemi të shëndoshë."
+      },
+      {
+       "id": "d.29",
+       "en": "Is Grandfather healthy? No, Grandfather is ill. He cannot work.",
+       "lv": "A është gjyshi i shëndoshë? Jo, gjyshi është i sëmurë. Ai nuk mund të punojë."
+      },
+      {
+       "id": "d.30",
+       "en": "Grandmother is healthy. She can work.",
+       "lv": "Gjyshja është e shëndoshë. Ajo mund të punojë."
+      },
+      {
+       "id": "d.31",
+       "en": "Jack and Frank, are you healthy? Yes, we are healthy. We can study hard.",
+       "lv": "Jack dhe Frank, a jeni të shëndoshë? Po, ne jemi të shëndoshë. Ne mund të mësojmë me zell."
+      },
+      {
+       "id": "d.32",
+       "en": "All the children are healthy. They can study hard.",
+       "lv": "Të gjithë fëmijët janë të shëndoshë. Ata mund të mësojnë me zell."
+      },
+      {
+       "id": "d.33",
+       "en": "Adam, how old are you? I am ten years old.",
+       "lv": "Adam, sa vjeç je? Unë jam dhjetë vjeç."
+      },
+      {
+       "id": "d.34",
+       "en": "How old is Anna? Anna is eight years old.",
+       "lv": "Sa vjeç është Anna? Anna është tetë vjeç."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "healthy",
+       "lv": "i shëndoshë",
+       "ipa": "HELthi"
+      },
+      {
+       "id": "v.2",
+       "en": "I am healthy",
+       "lv": "unë jam i shëndoshë",
+       "ipa": "aj äm HELthi"
+      },
+      {
+       "id": "v.3",
+       "en": "you are",
+       "lv": "ti je",
+       "ipa": "ju: a:"
+      },
+      {
+       "id": "v.4",
+       "en": "we are",
+       "lv": "ne jemi",
+       "ipa": "ui: a:"
+      },
+      {
+       "id": "v.5",
+       "en": "you are",
+       "lv": "ju jeni",
+       "ipa": "ju: a:"
+      },
+      {
+       "id": "v.6",
+       "en": "can",
+       "lv": "mund, mundem",
+       "ipa": "kän"
+      },
+      {
+       "id": "v.7",
+       "en": "I can",
+       "lv": "unë mundem",
+       "ipa": "aj kän"
+      },
+      {
+       "id": "v.8",
+       "en": "you can",
+       "lv": "ti mundesh",
+       "ipa": "ju: kän"
+      },
+      {
+       "id": "v.9",
+       "en": "he can",
+       "lv": "ai mundet",
+       "ipa": "hi: kän"
+      },
+      {
+       "id": "v.10",
+       "en": "we can",
+       "lv": "ne mundemi",
+       "ipa": "ui: kän"
+      },
+      {
+       "id": "v.11",
+       "en": "you can",
+       "lv": "ju mundeni",
+       "ipa": "ju: kän"
+      },
+      {
+       "id": "v.12",
+       "en": "they can",
+       "lv": "ata munden",
+       "ipa": "dhej kän"
+      },
+      {
+       "id": "v.12a",
+       "en": "he cannot",
+       "lv": "ai nuk mundet",
+       "ipa": "hi: KÄnot"
+      },
+      {
+       "id": "v.13",
+       "en": "stay healthy!",
+       "lv": "të jesh i shëndoshë!",
+       "ipa": "stej HELthi"
+      },
+      {
+       "id": "v.14",
+       "en": "stay healthy!",
+       "lv": "të jeni të shëndoshë!",
+       "ipa": "stej HELthi"
+      },
+      {
+       "id": "v.15",
+       "en": "stay healthy!",
+       "lv": "të jeni i shëndoshë! (me mirësjellje)",
+       "ipa": "stej HELthi"
+      },
+      {
+       "id": "v.16",
+       "en": "the boy",
+       "lv": "djalë",
+       "ipa": "dhë boj"
+      },
+      {
+       "id": "v.17",
+       "en": "the man",
+       "lv": "burrë",
+       "ipa": "dhë män"
+      },
+      {
+       "id": "v.18",
+       "en": "the woman",
+       "lv": "grua",
+       "ipa": "dhë UUmën"
+      },
+      {
+       "id": "v.19",
+       "en": "the grandfather",
+       "lv": "gjysh",
+       "ipa": "dhë GRÄNfa:dha"
+      },
+      {
+       "id": "v.20",
+       "en": "the grandmother",
+       "lv": "gjyshe",
+       "ipa": "dhë GRÄNmadha"
+      },
+      {
+       "id": "v.20a",
+       "lv": "Kur *Grandfather* ose *Grandmother* përdoret si emër i një njeriu të familjes, nyja nuk vihet dhe shkruhet me shkronjë të madhe: *Grandfather is old.* — Gjyshi është i vjetër."
+      },
+      {
+       "id": "v.21",
+       "en": "ill",
+       "lv": "i sëmurë",
+       "ipa": "il"
+      },
+      {
+       "id": "v.22",
+       "en": "hard-working",
+       "lv": "i zellshëm",
+       "ipa": "ha:d UË:king"
+      },
+      {
+       "id": "v.23",
+       "en": "hard",
+       "lv": "me zell",
+       "ipa": "ha:d"
+      },
+      {
+       "id": "v.24",
+       "en": "study",
+       "lv": "mësoj",
+       "ipa": "STAdi"
+      },
+      {
+       "id": "v.25",
+       "en": "old",
+       "lv": "i vjetër",
+       "ipa": "ould"
+      },
+      {
+       "id": "v.26",
+       "en": "the year",
+       "lv": "vit",
+       "ipa": "dhë jia"
+      },
+      {
+       "id": "v.27",
+       "en": "the years",
+       "lv": "vitet",
+       "ipa": "dhë jiaz"
+      },
+      {
+       "id": "v.28",
+       "en": "how old are you?",
+       "lv": "sa vjeç je?",
+       "ipa": "hau ould a: ju:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Në mes të fjalisë *can* shqiptohet dobët, pothuajse (kën): *I can work.* Mohimi *can't* shqiptohet qartë dhe gjatë: (ka:nt)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Shkronjat th kanë dy tinguj: pa zë, si th në “thikë”, në fjalën *healthy* (HELthi) dhe me zë, si dh në “dhomë”, në fjalën *grandfather* (GRÄNfa:dha). Maja e gjuhës në të dyja rastet është te dhëmbët e sipërm."
+      },
+      {
+       "id": "i.3",
+       "lv": "Në fjalën *woman* shkronja o shqiptohet si u e shkurtër: (UUmën). Shumësi është *women* (UImin) — gratë."
+      },
+      {
+       "id": "i.4",
+       "lv": "Shkronja y në fund të fjalëve më të gjata zakonisht shqiptohet si i: *healthy* (HELthi), *study* (STAdi), *very* (VEri)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "*be* — jam",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Foljes shqipe “jam” në anglisht i përgjigjet një folje e vetme, *be*. Ajo përdoret kudo: kush është dikush, si është dhe ku është. *be* zgjedhohet në mënyrë të parregullt, prandaj trajtat duhen mësuar mirë. Folja nuk mund të lihet jashtë: *He is ill.* — Ai është i sëmurë."
+      }
+     ]
+    },
+    {
+     "title": "*be* — e tashmja",
+     "id": "g-ser",
+     "items": [
+      {
+       "id": "g2.1",
+       "en": "I am",
+       "lv": "unë jam"
+      },
+      {
+       "id": "g2.2",
+       "en": "you are",
+       "lv": "ti je"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she is",
+       "lv": "ai / ajo është"
+      },
+      {
+       "id": "g2.4",
+       "en": "we are",
+       "lv": "ne jemi"
+      },
+      {
+       "id": "g2.5",
+       "en": "you are",
+       "lv": "ju jeni"
+      },
+      {
+       "id": "g2.6",
+       "en": "they are",
+       "lv": "ata / ato janë"
+      }
+     ]
+    },
+    {
+     "title": "*be* — mohimi",
+     "id": "g-estar",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Pas *am*, *is* ose *are* vihet *not*. Në kllapa është trajta e shkurtër që përdoret në bisedë."
+      },
+      {
+       "id": "g3.2",
+       "en": "I am not (I'm not)",
+       "lv": "unë nuk jam"
+      },
+      {
+       "id": "g3.3",
+       "en": "you are not (you aren't)",
+       "lv": "ti nuk je"
+      },
+      {
+       "id": "g3.4",
+       "en": "he / she is not (he / she isn't)",
+       "lv": "ai / ajo nuk është"
+      },
+      {
+       "id": "g3.5",
+       "en": "we are not (we aren't)",
+       "lv": "ne nuk jemi"
+      },
+      {
+       "id": "g3.6",
+       "en": "you are not (you aren't)",
+       "lv": "ju nuk jeni"
+      },
+      {
+       "id": "g3.7",
+       "en": "they are not (they aren't)",
+       "lv": "ata / ato nuk janë"
+      }
+     ]
+    },
+    {
+     "title": "*be* — urdhërorja",
+     "id": "g-imp",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "Be good!",
+       "lv": "Ji i bindur! Jini të bindur!"
+      },
+      {
+       "id": "g4.2",
+       "lv": "Për urimin “të jesh i shëndoshë!” në anglisht përshtatet mirë folja *stay* (mbetem): *Stay healthy!*"
+      }
+     ]
+    },
+    {
+     "title": "*can* — mund",
+     "id": "g-poder",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*can* është i njëjtë për të gjitha vetat: pas *he* dhe *she* mbaresa -s nuk ka. Pas *can* vihet trajta bazë e foljes pa *to*."
+      },
+      {
+       "id": "g5.2",
+       "en": "I can",
+       "lv": "unë mundem"
+      },
+      {
+       "id": "g5.3",
+       "en": "you can",
+       "lv": "ti mundesh"
+      },
+      {
+       "id": "g5.4",
+       "en": "he / she can",
+       "lv": "ai / ajo mundet"
+      },
+      {
+       "id": "g5.5",
+       "en": "we can",
+       "lv": "ne mundemi"
+      },
+      {
+       "id": "g5.6",
+       "en": "you can",
+       "lv": "ju mundeni"
+      },
+      {
+       "id": "g5.7",
+       "en": "they can",
+       "lv": "ata / ato munden"
+      },
+      {
+       "id": "g5.8",
+       "lv": "Mohimi është *cannot* (shkruhet bashkë), në bisedë *can't*. Në pyetje *can* vihet para vetës, *do* nuk duhet."
+      },
+      {
+       "id": "g5.9",
+       "en": "He cannot work. Can he work?",
+       "lv": "Ai nuk mund të punojë. A mund të punojë ai?"
+      }
+     ]
+    },
+    {
+     "title": "Mosha",
+     "id": "g-age",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Për moshën anglishtja përdor *be*, jo *have*, ashtu si shqipja (“jam dhjetë vjeç”): *I am ten years old.* Shkurt mund të thuhet edhe *I am ten.*"
+      },
+      {
+       "id": "g6.2",
+       "en": "How old are you?",
+       "lv": "Sa vjeç je?"
+      },
+      {
+       "id": "g6.3",
+       "en": "He is one year old.",
+       "lv": "Ai është një vjeç."
+      }
+     ]
+    },
+    {
+     "title": "Profesionet me *a* ose *an*",
+     "id": "g-jobs",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Kur thuhet çfarë profesioni ka dikush, para fjalës në njëjës duhet *a* ose *an*, ndonëse në shqip thuhet pa “një”: “jam mësues”. Në shumës nyja nuk ka."
+      },
+      {
+       "id": "g7.2",
+       "en": "He is a worker. She is a teacher.",
+       "lv": "Ai është punëtor. Ajo është mësuese."
+      },
+      {
+       "id": "g7.3",
+       "en": "She is an engineer.",
+       "lv": "Ajo është inxhiniere."
+      },
+      {
+       "id": "g7.4",
+       "en": "They are bakers.",
+       "lv": "Ata janë bukëpjekës."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaj në anglisht. Pastaj përgjigjja shihet në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "A je ti i shëndoshë?",
+       "en": "Are you healthy?",
+       "also": [
+        "Are you well?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Po, unë jam i shëndoshë.",
+       "en": "Yes, I am healthy.",
+       "also": [
+        "Yes, I'm healthy.",
+        "Yes, I am well.",
+        "Yes, I'm well."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "A është Pauli i shëndoshë?",
+       "en": "Is Paul healthy?",
+       "also": [
+        "Is Paul well?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Jo, Pauli nuk është i shëndoshë, ai është i sëmurë.",
+       "en": "No, Paul is not healthy; he is ill.",
+       "also": [
+        "No, Paul isn't healthy; he's ill.",
+        "No, Paul is not well; he is ill.",
+        "No, Paul isn't well; he's ill."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "A mund të punojë ai?",
+       "en": "Can he work?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Jo, ai nuk mund të punojë.",
+       "en": "No, he cannot work.",
+       "also": [
+        "No, he can't work."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "A është gjyshi i vjetër?",
+       "en": "Is Grandfather old?",
+       "also": [
+        "Is the grandfather old?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Po, ai është shumë i vjetër.",
+       "en": "Yes, he is very old.",
+       "also": [
+        "Yes, he's very old."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Gjyshi dhe gjyshja janë shumë të vjetër.",
+       "en": "Grandfather and Grandmother are very old.",
+       "also": [
+        "The grandfather and the grandmother are very old."
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Sa vjeç është Adami?",
+       "en": "How old is Adam?"
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Adami është nëntë vjeç.",
+       "en": "Adam is nine years old.",
+       "also": [
+        "Adam is nine."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Kush je ti?",
+       "en": "Who are you?"
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Unë jam burrë.",
+       "en": "I am a man.",
+       "also": [
+        "I'm a man."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "A është ai mësues?",
+       "en": "Is he a teacher?"
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Jo, ai është punëtor.",
+       "en": "No, he is a worker.",
+       "also": [
+        "No, he's a worker."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Çfarë është mësuesi?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Mësuesi është burrë.",
+       "en": "The teacher is a man."
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Çfarë është mësuesja?",
+       "en": "What is the teacher?"
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Mësuesja është grua.",
+       "en": "The teacher is a woman."
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Kush mund të punojë?",
+       "en": "Who can work?"
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Ne të gjithë mund të punojmë.",
+       "en": "We can all work.",
+       "also": [
+        "We all can work.",
+        "All of us can work."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

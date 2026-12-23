@@ -1,0 +1,633 @@
+{
+ "id": "lesson4",
+ "title": "Mësimi 4",
+ "subtitle": "Kundrinori i drejtë, take, go out dhe mbiemrat",
+ "intro": "Mësimi i katërt: kundrinori i drejtë, foljet take dhe go out dhe mbiemrat.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialogë / fjali",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Paul comes and takes a pen.",
+       "lv": "Pauli vjen dhe merr një stilolaps."
+      },
+      {
+       "id": "d.2",
+       "en": "He shows the pen.",
+       "lv": "Ai tregon stilolapsin."
+      },
+      {
+       "id": "d.3",
+       "en": "He asks: “What is the pen like?”",
+       "lv": "Ai pyet: “Si është stilolapsi?”"
+      },
+      {
+       "id": "d.4",
+       "en": "Helen answers: “The pen is black.”",
+       "lv": "Helen përgjigjet: “Stilolapsi është i zi.”"
+      },
+      {
+       "id": "d.5",
+       "en": "Is the pen white? No, the pen is not white; it is black.",
+       "lv": "A është stilolapsi i bardhë? Jo, stilolapsi nuk është i bardhë, ai është i zi."
+      },
+      {
+       "id": "d.6",
+       "en": "Mary comes and takes a pencil.",
+       "lv": "Mary vjen dhe merr një laps."
+      },
+      {
+       "id": "d.7",
+       "en": "She asks: “What is the pencil like?”",
+       "lv": "Ajo pyet: “Si është lapsi?”"
+      },
+      {
+       "id": "d.8",
+       "en": "Helen answers: “The pencil is sharp.”",
+       "lv": "Helen përgjigjet: “Lapsi është i mprehur.”"
+      },
+      {
+       "id": "d.9",
+       "en": "Is the pencil blunt? No, the pencil is not blunt; it is sharp.",
+       "lv": "A është lapsi i pamprehur? Jo, lapsi nuk është i pamprehur, ai është i mprehur."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the girl putting down? She is putting down the pencil.",
+       "lv": "Çfarë po lë vajza? Ajo po lë lapsin."
+      },
+      {
+       "id": "d.11",
+       "en": "What are you taking? I am taking a knife.",
+       "lv": "Çfarë po merr ti? Unë po marr një thikë."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the knife like? The knife is sharp.",
+       "lv": "Si është thika? Thika është e mprehtë."
+      },
+      {
+       "id": "d.13",
+       "en": "Is the knife blunt? No, it is not blunt; it is sharp.",
+       "lv": "A është thika e topitur? Jo, ajo nuk është e topitur, ajo është e mprehtë."
+      },
+      {
+       "id": "d.14",
+       "en": "What are you putting down? I am putting down the knife, the pencil and the pen.",
+       "lv": "Çfarë po lë ti? Unë po lë thikën, lapsin dhe stilolapsin."
+      },
+      {
+       "id": "d.15",
+       "en": "Then I go out and work.",
+       "lv": "Pastaj unë dal jashtë dhe punoj."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Fjalët",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "take",
+       "lv": "marr",
+       "ipa": "tejk"
+      },
+      {
+       "id": "v.2",
+       "en": "he takes",
+       "lv": "ai merr",
+       "ipa": "hi: tejks"
+      },
+      {
+       "id": "v.3",
+       "en": "the pen",
+       "lv": "stilolaps",
+       "ipa": "dhë pen"
+      },
+      {
+       "id": "v.4",
+       "en": "a pen",
+       "lv": "stilolaps, një stilolaps",
+       "ipa": "ë pen"
+      },
+      {
+       "id": "v.5",
+       "en": "show",
+       "lv": "tregoj",
+       "ipa": "shou"
+      },
+      {
+       "id": "v.6",
+       "en": "shows",
+       "lv": "tregon",
+       "ipa": "shouz"
+      },
+      {
+       "id": "v.7",
+       "en": "black",
+       "lv": "i zi",
+       "ipa": "bläk"
+      },
+      {
+       "id": "v.8",
+       "en": "white",
+       "lv": "i bardhë",
+       "ipa": "uajt"
+      },
+      {
+       "id": "v.9",
+       "en": "the pencil",
+       "lv": "laps",
+       "ipa": "dhë PENsl"
+      },
+      {
+       "id": "v.10",
+       "en": "a pencil",
+       "lv": "laps, një laps",
+       "ipa": "ë PENsl"
+      },
+      {
+       "id": "v.11",
+       "en": "blunt",
+       "lv": "i topitur, i pamprehur (për thikën dhe lapsin)",
+       "ipa": "blant"
+      },
+      {
+       "id": "v.13",
+       "en": "put down",
+       "lv": "lë",
+       "ipa": "put daun"
+      },
+      {
+       "id": "v.14",
+       "en": "puts down",
+       "lv": "lë",
+       "ipa": "puts daun"
+      },
+      {
+       "id": "v.15",
+       "en": "the girl",
+       "lv": "vajzë",
+       "ipa": "dhë gë:l"
+      },
+      {
+       "id": "v.16",
+       "en": "the knife",
+       "lv": "thikë",
+       "ipa": "dhë najf"
+      },
+      {
+       "id": "v.17",
+       "en": "a knife",
+       "lv": "thikë, një thikë",
+       "ipa": "ë najf"
+      },
+      {
+       "id": "v.18",
+       "en": "sharp",
+       "lv": "i mprehtë, i mprehur",
+       "ipa": "sha:p"
+      },
+      {
+       "id": "v.20",
+       "en": "then",
+       "lv": "pastaj, më pas",
+       "ipa": "dhën"
+      },
+      {
+       "id": "v.21",
+       "en": "outside",
+       "lv": "jashtë",
+       "ipa": "autSAJD"
+      },
+      {
+       "id": "v.22",
+       "en": "go out",
+       "lv": "dal, dal jashtë",
+       "ipa": "gou aut"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Shqiptimi",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Shkronja k para n në fillim të fjalës nuk shqiptohet: *knife* (najf)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Shkronja e në fund të fjalës zakonisht nuk shqiptohet, por zanorja para saj shpesh tingëllon si emri i shkronjës në alfabetin anglez: *take* (tejk), *white* (uajt), *knife* (najf)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Shkronjat sh shqiptohen si sh e shqipes: *show* (shou), *sharp* (sha:p)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Shkronjat ow mund të tingëllojnë në dy mënyra: *show* (shou), por *down* (daun)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Gramatika",
+   "groups": [
+    {
+     "title": "1. Kundrinori i drejtë",
+     "id": "g-tp",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Në shqip kundrinorit i ndryshon mbaresa: stilolapsi → stilolapsin. Në anglisht emri dhe nyja nuk ndryshojnë. Kundrinori njihet nga vendi: ai qëndron pas foljes."
+      },
+      {
+       "id": "g1.2",
+       "en": "The pen is black.",
+       "lv": "Stilolapsi është i zi."
+      },
+      {
+       "id": "g1.3",
+       "en": "Paul takes the pen.",
+       "lv": "Pauli merr stilolapsin."
+      },
+      {
+       "id": "g1.4",
+       "en": "The girl puts down the knife.",
+       "lv": "Vajza lë thikën."
+      }
+     ]
+    },
+    {
+     "title": "2. *take* — marr",
+     "id": "g-take",
+     "items": [
+      {
+       "id": "g2.0",
+       "lv": "Pas *he* dhe *she* shtohet -s. Para -ing e-ja në fund bie: *take* → *taking*."
+      },
+      {
+       "id": "g2.1",
+       "en": "I take",
+       "lv": "unë marr"
+      },
+      {
+       "id": "g2.2",
+       "en": "you take",
+       "lv": "ti merr"
+      },
+      {
+       "id": "g2.3",
+       "en": "he / she takes",
+       "lv": "ai / ajo merr"
+      },
+      {
+       "id": "g2.4",
+       "en": "we take",
+       "lv": "ne marrim"
+      },
+      {
+       "id": "g2.5",
+       "en": "you take",
+       "lv": "ju merrni"
+      },
+      {
+       "id": "g2.6",
+       "en": "they take",
+       "lv": "ata / ato marrin"
+      },
+      {
+       "id": "g2.7",
+       "lv": "Kur tregohet si vijnë veprimet njëri pas tjetrit, përdoren këto trajta: *Paul comes and takes a pen.* Kur pyetet çfarë po ndodh pikërisht tani, përdoret -ing: *What are you taking?*"
+      }
+     ]
+    },
+    {
+     "title": "3. Përemrat",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "he",
+       "lv": "ai (burrë ose djalë)"
+      },
+      {
+       "id": "g3.2",
+       "en": "she",
+       "lv": "ajo (grua ose vajzë)"
+      },
+      {
+       "id": "g3.3",
+       "en": "it",
+       "lv": "ai, ajo (send)"
+      },
+      {
+       "id": "g3.4",
+       "en": "they",
+       "lv": "ata, ato (njerëz dhe sende)"
+      },
+      {
+       "id": "g3.5",
+       "lv": "Për një send thuhet *it*, për disa — *they*, dhe kjo fjalë nuk mund të lihet jashtë: *What is the book like? It is small.* — Si është libri? Ai është i vogël."
+      }
+     ]
+    },
+    {
+     "title": "4. *go out* — dal, dal jashtë",
+     "id": "g-goout",
+     "items": [
+      {
+       "id": "g4.0",
+       "lv": "Kjo folje përbëhet nga dy fjalë. Ndryshon vetëm e para: *goes out*."
+      },
+      {
+       "id": "g4.1",
+       "en": "I go out",
+       "lv": "unë dal jashtë"
+      },
+      {
+       "id": "g4.2",
+       "en": "you go out",
+       "lv": "ti del jashtë"
+      },
+      {
+       "id": "g4.3",
+       "en": "he / she goes out",
+       "lv": "ai / ajo del jashtë"
+      },
+      {
+       "id": "g4.4",
+       "en": "we go out",
+       "lv": "ne dalim jashtë"
+      },
+      {
+       "id": "g4.5",
+       "en": "you go out",
+       "lv": "ju dilni jashtë"
+      },
+      {
+       "id": "g4.6",
+       "en": "they go out",
+       "lv": "ata / ato dalin jashtë"
+      },
+      {
+       "id": "g4.7",
+       "lv": "Po ashtu është me *put down* — lë. Mund të thuhet *put down the pencil* dhe *put the pencil down*. Para -ing shkruhen dy t: *putting*."
+      }
+     ]
+    },
+    {
+     "title": "5. Mbiemrat",
+     "id": "g-ipv",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Në anglisht mbiemri nuk ndryshon as në gjini, as në numër."
+      },
+      {
+       "id": "g5.2",
+       "en": "the pen is small",
+       "lv": "stilolapsi është i vogël"
+      },
+      {
+       "id": "g5.3",
+       "en": "the girl is small",
+       "lv": "vajza është e vogël"
+      },
+      {
+       "id": "g5.4",
+       "en": "the knife is small",
+       "lv": "thika është e vogël"
+      },
+      {
+       "id": "g5.5",
+       "en": "the knives are small",
+       "lv": "thikat janë të vogla"
+      },
+      {
+       "id": "g5.6",
+       "lv": "Mbiemri nuk ndryshon as para emrit: *a small book, small books* — një libër i vogël, libra të vegjël."
+      }
+     ]
+    },
+    {
+     "title": "6. Mohimi me *not*",
+     "id": "g-no",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "Edhe me mbiemrin *not* vihet menjëherë pas *is* ose *are*."
+      },
+      {
+       "id": "g6.2",
+       "en": "The pen is not white.",
+       "lv": "Stilolapsi nuk është i bardhë."
+      },
+      {
+       "id": "g6.3",
+       "en": "The knife is not sharp.",
+       "lv": "Thika nuk është e mprehtë."
+      }
+     ]
+    },
+    {
+     "title": "7. *What is … like?*",
+     "id": "g-like",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "Pyetjes “si është?” në anglisht i përgjigjet *What is … like?* Fjala *like* qëndron në fund: *What is the knife like?* — Si është thika? Në përgjigje *like* nuk ka: *The knife is sharp.*"
+      }
+     ]
+    },
+    {
+     "title": "8. I vogël — *small* dhe *little*",
+     "id": "g-little",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "Prapashtesat zvogëluese, si në fjalën shqipe “shportëz”, në anglisht përdoren rrallë. Zakonisht para emrit vihet *little* — i vogël: *a little table* — tryezë e vogël, *a little girl* — vajzë e vogël, vogëlushe."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Përkthe",
+   "intro": "Thuaj në anglisht. Pastaj përgjigjja shihet në kartelë.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Vajza po merr një stilolaps.",
+       "en": "The girl is taking a pen.",
+       "also": [
+        "The girl takes a pen.",
+        "The girl is taking the pen.",
+        "The girl takes the pen."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Stilolapsi nuk është i bardhë, ai është i zi.",
+       "en": "The pen is not white; it is black.",
+       "also": [
+        "The pen isn't white; it's black."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Pauli po merr një laps.",
+       "en": "Paul is taking a pencil.",
+       "also": [
+        "Paul takes a pencil.",
+        "Paul is taking the pencil.",
+        "Paul takes the pencil."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Si është lapsi?",
+       "en": "What is the pencil like?",
+       "also": [
+        "What's the pencil like?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "A është lapsi i mprehur?",
+       "en": "Is the pencil sharp?"
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "A po merr ai një thikë?",
+       "en": "Is he taking a knife?",
+       "also": [
+        "Is he taking the knife?",
+        "Does he take a knife?"
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Jo, ai po merr një laps.",
+       "en": "No, he is taking a pencil.",
+       "also": [
+        "No, he's taking a pencil.",
+        "No, he is taking the pencil.",
+        "No, he's taking the pencil."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Ai po lë lapsin.",
+       "en": "He is putting down the pencil.",
+       "also": [
+        "He is putting the pencil down.",
+        "He's putting down the pencil.",
+        "He puts down the pencil.",
+        "He's putting the pencil down.",
+        "He puts the pencil down."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "A është thika e topitur?",
+       "en": "Is the knife blunt?"
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Jo, ajo është e mprehtë.",
+       "en": "No, it is sharp.",
+       "also": [
+        "No, it's sharp."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Çfarë po bën vajza?",
+       "en": "What is the girl doing?",
+       "also": [
+        "What's the girl doing?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Ajo po del jashtë dhe po punon.",
+       "en": "She is going out and working.",
+       "also": [
+        "She's going out and working.",
+        "She goes out and works.",
+        "She goes outside and works."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Çfarë po tregon Helen?",
+       "en": "What is Helen showing?",
+       "also": [
+        "What's Helen showing?",
+        "What does Helen show?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Helen po tregon një libër.",
+       "en": "Helen is showing a book.",
+       "also": [
+        "Helen shows a book.",
+        "Helen is showing the book.",
+        "Helen shows the book."
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Si është libri?",
+       "en": "What is the book like?",
+       "also": [
+        "What's the book like?"
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Libri është i vogël.",
+       "en": "The book is small."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
