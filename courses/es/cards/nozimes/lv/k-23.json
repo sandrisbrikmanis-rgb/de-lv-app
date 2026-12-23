@@ -1,0 +1,10149 @@
+[
+ {
+  "id": "a1:11",
+  "level": "A1",
+  "es": "la edad",
+  "type": "POLY",
+  "translation": "Vecums • Laikmets",
+  "forms": [
+   "edad"
+  ],
+  "explanation": [
+   "Galvenā doma: edad ir cilvēka vecums gados, bet vēsturē tas ir laikmets.",
+   "Par vecumu jautā ¿Qué edad tienes? vai ¿Cuántos años tienes? Abi jautājumi ir pareizi.",
+   "Vēstures laikmetu nosaukumus raksta ar lielo burtu: la Edad Media — viduslaiki, la Edad de Piedra — akmens laikmets."
+  ],
+  "examples": [
+   {
+    "es": "¿Qué edad tiene tu hermano?",
+    "lv": "Kāds ir tava brāļa vecums?"
+   },
+   {
+    "es": "A tu edad yo ya trabajaba.",
+    "lv": "Tavā vecumā es jau strādāju."
+   },
+   {
+    "es": "Los dos niños tienen la misma edad.",
+    "lv": "Abiem bērniem ir vienāds vecums."
+   },
+   {
+    "es": "En la Edad de Piedra la gente vivía en cuevas.",
+    "lv": "Akmens laikmetā cilvēki dzīvoja alās."
+   },
+   {
+    "es": "Este museo tiene objetos de la Edad de Bronce.",
+    "lv": "Šajā muzejā ir priekšmeti no bronzas laikmeta."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el año",
+    "meaning": "gads",
+    "example": "Tengo treinta años. – Man ir trīsdesmit gadu."
+   },
+   {
+    "word": "la época",
+    "meaning": "laiks, laikmets",
+    "example": "En aquella época no había internet. – Tajā laikā interneta nebija."
+   },
+   {
+    "word": "el siglo",
+    "meaning": "gadsimts",
+    "example": "La iglesia es del siglo doce. – Baznīca ir no divpadsmitā gadsimta."
+   }
+  ],
+  "tip": [
+   "Ja blakus ir tener, mi, tu vai su, runa ir par vecumu, ja ir Piedra, Bronce vai Media — par laikmetu.",
+   "Mayor de edad ir pilngadīgs, menor de edad — nepilngadīgs."
+  ],
+  "important": [
+   "Gadus nosauc ar tener: Tengo veinte años, nevis „soy veinte años”.",
+   "Vārds ir sieviešu dzimtē: la edad, la misma edad."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "edad"
+     ],
+     "purple": [
+      "vecums",
+      "laikmets"
+     ]
+    },
+    {
+     "blue": [
+      "¿Qué edad tienes?",
+      "¿Cuántos años tienes?"
+     ],
+     "purple": [
+      "vecumu"
+     ]
+    },
+    {
+     "blue": [
+      "la Edad Media",
+      "la Edad de Piedra"
+     ],
+     "purple": [
+      "laikmetu",
+      "laikmets"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "edad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vecums"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "edad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vecumā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "edad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vecums"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Edad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "laikmetā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Edad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "laikmeta"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el año"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gads"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la época"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "laiks, laikmets"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el siglo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gadsimts"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tener",
+      "mi",
+      "tu",
+      "su",
+      "Piedra",
+      "Bronce",
+      "Media"
+     ],
+     "purple": [
+      "vecumu",
+      "laikmetu"
+     ]
+    },
+    {
+     "blue": [
+      "Mayor de edad",
+      "menor de edad"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tener",
+      "Tengo veinte años"
+     ]
+    },
+    {
+     "blue": [
+      "la edad",
+      "la misma edad"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:36",
+  "level": "A1",
+  "es": "responder",
+  "type": "POLY",
+  "translation": "Atbildēt • Atbilst • Būt atbildīgam",
+  "forms": [
+   "responder",
+   "responde",
+   "respondo",
+   "responden",
+   "respondió"
+  ],
+  "explanation": [
+   "Galvenā doma: responder visbiežāk ir atbildēt uz jautājumu, bet tas var nozīmēt arī atbilst kaut kam vai būt atbildīgam.",
+   "Atbildēt un atbilst lieto ar a: responder a una pregunta, responder a las necesidades.",
+   "Būt atbildīgam ir responder de algo (par lietu vai darbu) un responder por alguien (par cilvēku)."
+  ],
+  "examples": [
+   {
+    "es": "El profesor siempre responde a mis preguntas.",
+    "lv": "Skolotājs vienmēr atbild uz maniem jautājumiem."
+   },
+   {
+    "es": "Marta no respondió al mensaje.",
+    "lv": "Marta neatbildēja uz ziņu."
+   },
+   {
+    "es": "Este piso responde a nuestras necesidades.",
+    "lv": "Šis dzīvoklis atbilst mūsu vajadzībām."
+   },
+   {
+    "es": "Yo respondo de mi trabajo.",
+    "lv": "Es esmu atbildīgs par savu darbu."
+   },
+   {
+    "es": "Los padres responden por sus hijos.",
+    "lv": "Vecāki ir atbildīgi par saviem bērniem."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "contestar",
+    "meaning": "atbildēt",
+    "example": "Nadie contesta al teléfono. – Neviens neatbild uz zvanu."
+   },
+   {
+    "word": "preguntar",
+    "meaning": "jautāt",
+    "example": "Quiero preguntar una cosa. – Es gribu kaut ko pajautāt."
+   },
+   {
+    "word": "corresponder",
+    "meaning": "atbilst; pienākties",
+    "example": "El número corresponde a esta casa. – Numurs atbilst šai mājai."
+   }
+  ],
+  "tip": [
+   "Skaties uz prievārdu: aiz a ir jautājums vai vajadzība, aiz de un por — tas, par ko kāds ir atbildīgs.",
+   "Lietvārds ir la respuesta — atbilde."
+  ],
+  "important": [
+   "Atbildēt uz jautājumu ir responder a una pregunta, nevis „responder en una pregunta”.",
+   "Darbības vārds ir regulārs: respondo, respondes, responde."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "responder"
+     ],
+     "purple": [
+      "atbildēt",
+      "atbilst",
+      "būt atbildīgam"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "responder a una pregunta",
+      "responder a las necesidades"
+     ],
+     "purple": [
+      "Atbildēt",
+      "atbilst"
+     ]
+    },
+    {
+     "blue": [
+      "responder de algo",
+      "responder por alguien"
+     ],
+     "purple": [
+      "Būt atbildīgam"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "responde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atbild"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "respondió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neatbildēja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "responde"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atbilst"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "respondo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "esmu atbildīgs"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "responden"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ir atbildīgi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "contestar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atbildēt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "preguntar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jautāt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "corresponder"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atbilst",
+       "pienākties"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a",
+      "de",
+      "por"
+     ],
+     "purple": [
+      "atbildīgs"
+     ]
+    },
+    {
+     "blue": [
+      "la respuesta"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "responder a una pregunta"
+     ],
+     "purple": [
+      "Atbildēt"
+     ]
+    },
+    {
+     "blue": [
+      "respondo",
+      "respondes",
+      "responde"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:44",
+  "level": "A1",
+  "es": "el brazo",
+  "type": "POLY",
+  "translation": "Roka • Roku balsts",
+  "forms": [
+   "brazo",
+   "brazos"
+  ],
+  "explanation": [
+   "Galvenā doma: brazo ir cilvēka roka no pleca līdz plaukstai, bet krēslam tas ir roku balsts.",
+   "Krēslu ar roku balstiem var saukt una silla con brazos.",
+   "Abas nozīmes ir vīriešu dzimtē: el brazo, los brazos."
+  ],
+  "examples": [
+   {
+    "es": "Me duele el brazo derecho.",
+    "lv": "Man sāp labā roka."
+   },
+   {
+    "es": "El brazo del sillón está roto.",
+    "lv": "Atzveltnes krēslam ir salūzis roku balsts."
+   },
+   {
+    "es": "Lleva al bebé en brazos.",
+    "lv": "Viņa nes mazuli uz rokām."
+   },
+   {
+    "es": "Prefiero una silla sin brazos.",
+    "lv": "Man labāk patīk krēsls bez roku balstiem."
+   },
+   {
+    "es": "El niño se ha roto un brazo en el parque.",
+    "lv": "Bērns parkā salauza roku."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la mano",
+    "meaning": "roka, plauksta",
+    "example": "Lávate las manos. – Nomazgā rokas."
+   },
+   {
+    "word": "la pierna",
+    "meaning": "kāja",
+    "example": "Tengo las piernas largas. – Man ir garas kājas."
+   },
+   {
+    "word": "el hombro",
+    "meaning": "plecs",
+    "example": "Me puso la mano en el hombro. – Viņš uzlika man roku uz pleca."
+   }
+  ],
+  "tip": [
+   "Ja blakus ir silla, sillón vai sofá, brazo parasti ir roku balsts, citādi — roka.",
+   "Cruzarse de brazos nozīmē sakrustot rokas, bet pārnestā nozīmē — neko nedarīt."
+  ],
+  "important": [
+   "Latviski gan el brazo, gan la mano ir „roka”. Spāniski mazgā un sniedz la mano, bet no pleca līdz plaukstas locītavai ir el brazo.",
+   "„Man sāp roka” ir me duele el brazo, nevis „me duele mi brazo”."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "brazo"
+     ],
+     "purple": [
+      "roka",
+      "roku balsts"
+     ]
+    },
+    {
+     "blue": [
+      "una silla con brazos"
+     ],
+     "purple": [
+      "roku balstiem"
+     ]
+    },
+    {
+     "blue": [
+      "el brazo",
+      "los brazos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "brazo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "roka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "brazo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "roku balsts"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "brazos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rokām"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "brazos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "roku balstiem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "brazo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "roku"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la mano"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "roka, plauksta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pierna"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kāja"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el hombro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "plecs"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "silla",
+      "sillón",
+      "sofá",
+      "brazo"
+     ],
+     "purple": [
+      "roku balsts",
+      "roka"
+     ]
+    },
+    {
+     "blue": [
+      "Cruzarse de brazos"
+     ],
+     "purple": [
+      "rokas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el brazo",
+      "la mano"
+     ],
+     "purple": [
+      "roka"
+     ]
+    },
+    {
+     "blue": [
+      "me duele el brazo"
+     ],
+     "purple": [
+      "roka"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:54",
+  "level": "A1",
+  "es": "el ojo",
+  "type": "POLY",
+  "translation": "Acs • Caurums",
+  "forms": [
+   "ojo",
+   "ojos"
+  ],
+  "explanation": [
+   "Galvenā doma: ojo ir acs, ar ko redz, bet dažiem priekšmetiem tas ir neliels caurums.",
+   "Atslēgas caurums ir el ojo de la cerradura, un arī caurumi sierā ir ojos.",
+   "Adatai latviski un spāniski ir viens tēls: el ojo de la aguja ir adatas acs."
+  ],
+  "examples": [
+   {
+    "es": "Mi hija tiene los ojos verdes.",
+    "lv": "Manai meitai ir zaļas acis."
+   },
+   {
+    "es": "Cierra los ojos y duerme.",
+    "lv": "Aizver acis un guli."
+   },
+   {
+    "es": "Miró por el ojo de la cerradura.",
+    "lv": "Viņš paskatījās pa atslēgas caurumu."
+   },
+   {
+    "es": "Este queso tiene ojos grandes.",
+    "lv": "Šim sieram ir lieli caurumi."
+   },
+   {
+    "es": "Me ha entrado algo en el ojo.",
+    "lv": "Man kaut kas iekrita acī."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el agujero",
+    "meaning": "caurums",
+    "example": "Tengo un agujero en el calcetín. – Man zeķē ir caurums."
+   },
+   {
+    "word": "la mirada",
+    "meaning": "skatiens",
+    "example": "Tiene una mirada amable. – Viņai ir laipns skatiens."
+   },
+   {
+    "word": "las gafas",
+    "meaning": "brilles",
+    "example": "No veo nada sin gafas. – Bez brillēm es neko neredzu."
+   }
+  ],
+  "tip": [
+   "Domā par formu: acs ir apaļa, un arī šie caurumi parasti ir apaļi.",
+   "Izsauciens ¡Ojo! nozīmē „Uzmanies!”: ¡Ojo con el perro! — Uzmanies no suņa!"
+  ],
+  "important": [
+   "Parastu caurumu zeķē vai sienā sauc el agujero, nevis el ojo.",
+   "Acu krāsu pasaka ar tener: tengo los ojos azules, nevis „mis ojos son azul”."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ojo"
+     ],
+     "purple": [
+      "acs",
+      "caurums"
+     ]
+    },
+    {
+     "blue": [
+      "el ojo de la cerradura",
+      "ojos"
+     ],
+     "purple": [
+      "caurums",
+      "caurumi"
+     ]
+    },
+    {
+     "blue": [
+      "el ojo de la aguja"
+     ],
+     "purple": [
+      "acs"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "ojos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "acis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ojos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "acis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ojo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "caurumu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ojos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "caurumi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ojo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "acī"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el agujero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "caurums"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la mirada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skatiens"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "las gafas"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "brilles"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "acs",
+      "caurumi"
+     ]
+    },
+    {
+     "blue": [
+      "¡Ojo!",
+      "¡Ojo con el perro!"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el agujero",
+      "el ojo"
+     ],
+     "purple": [
+      "caurumu"
+     ]
+    },
+    {
+     "blue": [
+      "tener",
+      "tengo los ojos azules"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:72",
+  "level": "A1",
+  "es": "el plátano",
+  "type": "POLY",
+  "translation": "Banāns • Platāna",
+  "forms": [
+   "plátano",
+   "plátanos"
+  ],
+  "explanation": [
+   "Galvenā doma: plátano parasti ir auglis banāns, bet parkā un pilsētas ielās tas ir koks — platāna.",
+   "Banānu ēd, mizo un pērk: comer, pelar, comprar un plátano.",
+   "Platāna ir liels koks ar platām lapām, ko stāda ēnai."
+  ],
+  "examples": [
+   {
+    "es": "Desayuno un plátano y un yogur.",
+    "lv": "Brokastīs es ēdu banānu un jogurtu."
+   },
+   {
+    "es": "Compra un kilo de plátanos.",
+    "lv": "Nopērc kilogramu banānu."
+   },
+   {
+    "es": "Leímos a la sombra de un plátano.",
+    "lv": "Mēs lasījām platānas ēnā."
+   },
+   {
+    "es": "En esta avenida hay plátanos muy altos.",
+    "lv": "Šajā avēnijā ir ļoti augstas platānas."
+   },
+   {
+    "es": "El plátano todavía está verde.",
+    "lv": "Banāns vēl ir zaļš."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la fruta",
+    "meaning": "augļi",
+    "example": "Como fruta todos los días. – Es ēdu augļus katru dienu."
+   },
+   {
+    "word": "el árbol",
+    "meaning": "koks",
+    "example": "El árbol tiene cien años. – Kokam ir simt gadu."
+   },
+   {
+    "word": "el roble",
+    "meaning": "ozols",
+    "example": "La mesa es de roble. – Galds ir no ozola."
+   }
+  ],
+  "tip": [
+   "Ja teikumā ir comer, pelar vai kilo, tas ir banāns, ja ir sombra, hojas vai avenida — platāna.",
+   "Uzsvars ir uz pirmās zilbes, tāpēc raksta plátano ar uzsvara zīmi."
+  ],
+  "important": [
+   "Abas nozīmes spāniski ir vīriešu dzimtē, lai gan latviski platāna ir sieviešu dzimtē.",
+   "Vienskaitlī el plátano var būt gan auglis, gan koks; to izšķir teikums."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "plátano"
+     ],
+     "purple": [
+      "banāns",
+      "platāna"
+     ]
+    },
+    {
+     "blue": [
+      "comer",
+      "pelar",
+      "comprar un plátano"
+     ],
+     "purple": [
+      "Banānu"
+     ]
+    },
+    {
+     "purple": [
+      "Platāna"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "plátano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "banānu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "plátanos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "banānu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "plátano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "platānas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "plátanos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "platānas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "plátano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Banāns"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la fruta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "augļi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el árbol"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "koks"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el roble"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ozols"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "comer",
+      "pelar",
+      "kilo",
+      "sombra",
+      "hojas",
+      "avenida"
+     ],
+     "purple": [
+      "banāns",
+      "platāna"
+     ]
+    },
+    {
+     "blue": [
+      "plátano"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "purple": [
+      "platāna"
+     ]
+    },
+    {
+     "blue": [
+      "el plátano"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:76",
+  "level": "A1",
+  "es": "la fresa",
+  "type": "POLY",
+  "translation": "Zemene • Frēze",
+  "forms": [
+   "fresa",
+   "fresas"
+  ],
+  "explanation": [
+   "Galvenā doma: fresa ikdienā ir zemene, bet darbnīcā tā ir frēze — rotējošs griešanas darbarīks.",
+   "Par zemenēm runā veikalā un virtuvē: un kilo de fresas, mermelada de fresa.",
+   "Ar frēzi apstrādā koku un metālu: una fresa para madera, una fresa para metal."
+  ],
+  "examples": [
+   {
+    "es": "Las fresas están muy dulces.",
+    "lv": "Zemenes ir ļoti saldas."
+   },
+   {
+    "es": "Quiero un helado de fresa.",
+    "lv": "Es gribu zemeņu saldējumu."
+   },
+   {
+    "es": "El carpintero cambia la fresa.",
+    "lv": "Galdnieks nomaina frēzi."
+   },
+   {
+    "es": "Esta fresa corta metal.",
+    "lv": "Šī frēze griež metālu."
+   },
+   {
+    "es": "Mi abuela hace mermelada de fresa.",
+    "lv": "Mana vecmāmiņa vāra zemeņu ievārījumu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la cereza",
+    "meaning": "ķirsis",
+    "example": "Las cerezas están rojas. – Ķirši ir sarkani."
+   },
+   {
+    "word": "la frambuesa",
+    "meaning": "avene",
+    "example": "El pastel lleva frambuesas. – Kūkā ir avenes."
+   },
+   {
+    "word": "el taladro",
+    "meaning": "urbis, urbjmašīna",
+    "example": "Necesito un taladro para la pared. – Man sienai vajag urbjmašīnu."
+   }
+  ],
+  "tip": [
+   "Ja blakus ir ēdiens, tā ir zemene, ja blakus ir madera, metal vai taller — frēze.",
+   "Garšu pasaka ar de: yogur de fresa — zemeņu jogurts."
+  ],
+  "important": [
+   "Garšu parasti nosauc vienskaitlī: helado de fresa, bet ogas skaita daudzskaitlī: cinco fresas.",
+   "Meža zemenes sauc las fresas silvestres, bet lielās dārza zemenes tirgū bieži ir los fresones."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fresa"
+     ],
+     "purple": [
+      "zemene",
+      "frēze"
+     ]
+    },
+    {
+     "blue": [
+      "un kilo de fresas",
+      "mermelada de fresa"
+     ],
+     "purple": [
+      "zemenēm"
+     ]
+    },
+    {
+     "blue": [
+      "una fresa para madera",
+      "una fresa para metal"
+     ],
+     "purple": [
+      "frēzi"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fresas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Zemenes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fresa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zemeņu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fresa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "frēzi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fresa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "frēze"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fresa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zemeņu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la cereza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ķirsis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la frambuesa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "avene"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el taladro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "urbis, urbjmašīna"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "madera",
+      "metal",
+      "taller"
+     ],
+     "purple": [
+      "zemene",
+      "frēze"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "yogur de fresa"
+     ],
+     "purple": [
+      "zemeņu"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "helado de fresa",
+      "cinco fresas"
+     ]
+    },
+    {
+     "blue": [
+      "las fresas silvestres",
+      "los fresones"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:83",
+  "level": "A1",
+  "es": "usar",
+  "type": "POLY",
+  "translation": "Lietot • Valkāt",
+  "forms": [
+   "usar",
+   "uso",
+   "usa",
+   "usas",
+   "usamos"
+  ],
+  "explanation": [
+   "Galvenā doma: usar ir lietot kādu lietu, bet ar apģērbu, brillēm un izmēru tas ir valkāt.",
+   "Lietot var priekšmetu, vārdu vai programmu: usar un ordenador, usar una palabra.",
+   "Darbības vārds ir regulārs: uso, usas, usa."
+  ],
+  "examples": [
+   {
+    "es": "¿Puedo usar tu teléfono?",
+    "lv": "Vai varu izmantot tavu telefonu?"
+   },
+   {
+    "es": "En la oficina usamos este programa.",
+    "lv": "Birojā mēs lietojam šo programmu."
+   },
+   {
+    "es": "Mi padre usa gafas para leer.",
+    "lv": "Mans tēvs lasīšanai nēsā brilles."
+   },
+   {
+    "es": "Nunca uso corbata.",
+    "lv": "Es nekad nevalkāju kaklasaiti."
+   },
+   {
+    "es": "¿Qué talla usas?",
+    "lv": "Kādu izmēru tu valkā?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "utilizar",
+    "meaning": "izmantot",
+    "example": "Utilizamos agua fría. – Mēs izmantojam aukstu ūdeni."
+   },
+   {
+    "word": "llevar",
+    "meaning": "valkāt; nest",
+    "example": "Hoy llevo botas. – Šodien man kājās ir zābaki."
+   },
+   {
+    "word": "gastar",
+    "meaning": "tērēt",
+    "example": "Gasta mucho dinero en ropa. – Viņa tērē daudz naudas apģērbam."
+   }
+  ],
+  "tip": [
+   "Ja aiz usar ir apģērbs, brilles vai izmērs, doma ir valkāt, visur citur — lietot.",
+   "Frāze de usar y tirar nozīmē „vienreizlietojams”: platos de usar y tirar."
+  ],
+  "important": [
+   "Usar par apģērbu izsaka ieradumu. Par to, kas mugurā šodien, saka llevar: Hoy llevo una falda.",
+   "Pēc usar prievārds nav vajadzīgs: uso el ordenador, nevis „uso con el ordenador”."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "usar"
+     ],
+     "purple": [
+      "lietot",
+      "valkāt"
+     ]
+    },
+    {
+     "blue": [
+      "usar un ordenador",
+      "usar una palabra"
+     ],
+     "purple": [
+      "Lietot"
+     ]
+    },
+    {
+     "blue": [
+      "uso",
+      "usas",
+      "usa"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "usar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izmantot"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "usamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lietojam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "usa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nēsā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "uso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nevalkāju"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "usas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "valkā"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "utilizar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "izmantot"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "llevar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "valkāt",
+       "nest"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "gastar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tērēt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "usar"
+     ],
+     "purple": [
+      "valkāt",
+      "lietot"
+     ]
+    },
+    {
+     "blue": [
+      "de usar y tirar",
+      "platos de usar y tirar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Usar",
+      "llevar",
+      "Hoy llevo una falda."
+     ]
+    },
+    {
+     "blue": [
+      "usar",
+      "uso el ordenador"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:84",
+  "level": "A1",
+  "es": "la montaña",
+  "type": "POLY",
+  "translation": "Kalns • Kaudze",
+  "forms": [
+   "montaña",
+   "montañas"
+  ],
+  "explanation": [
+   "Galvenā doma: montaña ir kalns dabā, bet pārnestā nozīmē tā ir liela lietu kaudze.",
+   "Vienskaitlis la montaña var nozīmēt arī visu kalnu apvidu: vamos a la montaña — braucam uz kalniem.",
+   "Kaudzi pazīst pēc una montaña de un lietas nosaukuma: una montaña de papeles."
+  ],
+  "examples": [
+   {
+    "es": "La montaña más alta de España es el Teide.",
+    "lv": "Augstākais kalns Spānijā ir Teide."
+   },
+   {
+    "es": "En invierno esquiamos en la montaña.",
+    "lv": "Ziemā mēs slēpojam kalnos."
+   },
+   {
+    "es": "Hay una montaña de ropa en la silla.",
+    "lv": "Uz krēsla ir drēbju kaudze."
+   },
+   {
+    "es": "Tengo una montaña de papeles en la mesa.",
+    "lv": "Man uz galda ir papīru kaudze."
+   },
+   {
+    "es": "Desde aquí se ven las montañas.",
+    "lv": "No šejienes var redzēt kalnus."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el monte",
+    "meaning": "kalns",
+    "example": "Subimos al monte por la mañana. – No rīta mēs uzkāpām kalnā."
+   },
+   {
+    "word": "la colina",
+    "meaning": "pakalns",
+    "example": "La casa está en una colina. – Māja atrodas pakalnā."
+   },
+   {
+    "word": "el montón",
+    "meaning": "kaudze",
+    "example": "Hay un montón de libros en el suelo. – Uz grīdas ir grāmatu kaudze."
+   }
+  ],
+  "tip": [
+   "Ja pēc montaña ir de un lietas daudzskaitlī, tā parasti ir kaudze.",
+   "La montaña rusa nav kalns: tie ir amerikāņu kalniņi atrakciju parkā."
+  ],
+  "important": [
+   "„Braukt uz kalniem” parasti ir vienskaitlī: ir a la montaña.",
+   "Vārds beidzas ar ña, ko izrunā līdzīgi kā „ņa”: montaña, nevis „montana”."
+  ],
+  "check": "Robežgadījums: „kaudze” ir pārnesta nozīme (una montaña de papeles), latviešiem viegli uzminama.",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "montaña"
+     ],
+     "purple": [
+      "kalns",
+      "kaudze"
+     ]
+    },
+    {
+     "blue": [
+      "la montaña",
+      "vamos a la montaña"
+     ],
+     "purple": [
+      "kalnu",
+      "kalniem"
+     ]
+    },
+    {
+     "blue": [
+      "una montaña de",
+      "una montaña de papeles"
+     ],
+     "purple": [
+      "Kaudzi"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "montaña"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kalns"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "montaña"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kalnos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "montaña"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kaudze"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "montaña"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kaudze"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "montañas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kalnus"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el monte"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kalns"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la colina"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pakalns"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el montón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kaudze"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "montaña",
+      "de"
+     ],
+     "purple": [
+      "kaudze"
+     ]
+    },
+    {
+     "blue": [
+      "La montaña rusa"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ir a la montaña"
+     ],
+     "purple": [
+      "kalniem"
+     ]
+    },
+    {
+     "blue": [
+      "ña",
+      "montaña"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:124",
+  "level": "A1",
+  "es": "el primo",
+  "type": "POLY",
+  "translation": "Brālēns • Vientiesis • Pirmskaitlis",
+  "forms": [
+   "primo",
+   "primos"
+  ],
+  "explanation": [
+   "Galvenā doma: primo ir brālēns, bet sarunvalodā arī vientiesis, kuru viegli apmānīt.",
+   "Hacer el primo nozīmē ļaut sevi apmānīt, izrādīties vientiesim.",
+   "Matemātikā número primo ir pirmskaitlis. Tur primo ir īpašības vārds."
+  ],
+  "examples": [
+   {
+    "es": "Mi primo vive en Sevilla.",
+    "lv": "Mans brālēns dzīvo Seviljā."
+   },
+   {
+    "es": "Este verano viajo con mis primos.",
+    "lv": "Šovasar es ceļoju ar saviem brālēniem."
+   },
+   {
+    "es": "He pagado demasiado: he hecho el primo.",
+    "lv": "Esmu samaksājis par daudz: izrādījos vientiesis."
+   },
+   {
+    "es": "No seas primo, eso no vale cien euros.",
+    "lv": "Neesi vientiesis, tas nav simt eiro vērts."
+   },
+   {
+    "es": "El siete es un número primo.",
+    "lv": "Septiņi ir pirmskaitlis."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la prima",
+    "meaning": "māsīca",
+    "example": "Mi prima estudia Medicina. – Mana māsīca studē medicīnu."
+   },
+   {
+    "word": "el sobrino",
+    "meaning": "brāļadēls; māsasdēls",
+    "example": "Mi sobrino tiene tres años. – Manam brāļadēlam ir trīs gadi."
+   },
+   {
+    "word": "el hermano",
+    "meaning": "brālis",
+    "example": "Mi hermano es mayor que yo. – Mans brālis ir vecāks par mani."
+   }
+  ],
+  "tip": [
+   "Ar mi, tu vai su tas gandrīz vienmēr ir brālēns, ar hacer el — vientiesis, pēc número — pirmskaitlis.",
+   "Los primos var būt gan tikai brālēni, gan brālēni un māsīcas kopā."
+  ],
+  "important": [
+   "Primo nav „pirmais”: pirmais ir primero.",
+   "Hacer el primo ir sarunvalodas frāze; draugu lokā tā der, oficiālā vēstulē ne."
+  ],
+  "check": "pievienota nozīme „vientiesis” (PONS 2: hacer el primo); „pirmskaitlis” ir tikai savienojumā número primo.",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "primo"
+     ],
+     "purple": [
+      "brālēns",
+      "vientiesis"
+     ]
+    },
+    {
+     "blue": [
+      "Hacer el primo"
+     ],
+     "purple": [
+      "vientiesim"
+     ]
+    },
+    {
+     "blue": [
+      "número primo",
+      "primo"
+     ],
+     "purple": [
+      "pirmskaitlis"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "primo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "brālēns"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "primos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "brālēniem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "primo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vientiesis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "primo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vientiesis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "primo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pirmskaitlis"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la prima"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "māsīca"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el sobrino"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "brāļadēls",
+       "māsasdēls"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el hermano"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "brālis"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mi",
+      "tu",
+      "su",
+      "hacer el",
+      "número"
+     ],
+     "purple": [
+      "brālēns",
+      "vientiesis",
+      "pirmskaitlis"
+     ]
+    },
+    {
+     "blue": [
+      "Los primos"
+     ],
+     "purple": [
+      "brālēni"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Primo",
+      "primero"
+     ]
+    },
+    {
+     "blue": [
+      "Hacer el primo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:211",
+  "level": "A1",
+  "es": "quinto",
+  "type": "POLY",
+  "translation": "Piektais • Piektdaļa",
+  "forms": [
+   "quinto",
+   "quinta"
+  ],
+  "explanation": [
+   "Galvenā doma: quinto rāda vietu pēc kārtas — piektais — vai arī vienu no piecām daļām — piektdaļu.",
+   "Piektais saskaņojas ar lietvārdu: el quinto piso, la quinta calle.",
+   "Piektdaļa ir un quinto vai la quinta parte."
+  ],
+  "examples": [
+   {
+    "es": "Vivimos en el quinto piso.",
+    "lv": "Mēs dzīvojam piektajā stāvā."
+   },
+   {
+    "es": "Es la quinta vez que te llamo.",
+    "lv": "Es tev zvanu jau piekto reizi."
+   },
+   {
+    "es": "Un quinto de los alumnos está enfermo.",
+    "lv": "Piektdaļa skolēnu ir slima."
+   },
+   {
+    "es": "Mi hijo está en quinto curso.",
+    "lv": "Mans dēls mācās piektajā klasē."
+   },
+   {
+    "es": "He leído la quinta parte del libro.",
+    "lv": "Esmu izlasījis piektdaļu grāmatas."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cinco",
+    "meaning": "pieci",
+    "example": "Tengo cinco gatos. – Man ir pieci kaķi."
+   },
+   {
+    "word": "cuarto",
+    "meaning": "ceturtais; ceturtdaļa",
+    "example": "Son las dos y cuarto. – Ir ceturksnis pāri diviem."
+   },
+   {
+    "word": "quince",
+    "meaning": "piecpadsmit",
+    "example": "El tren sale en quince minutos. – Vilciens atiet pēc piecpadsmit minūtēm."
+   }
+  ],
+  "tip": [
+   "Ja aiz quinto ir lietvārds, tas ir piektais, ja priekšā ir un un aiz tā de — piektdaļa.",
+   "Karaļu vārdos raksta romiešu ciparu, bet lasa kārtas skaitli: Carlos V lasa Carlos Quinto."
+  ],
+  "important": [
+   "Primero un tercero vīriešu dzimtes lietvārda priekšā zaudē o, bet quinto ne: el primer piso, el quinto piso.",
+   "Datumā kārtas skaitli nelieto: piektais maijs ir el cinco de mayo, nevis „el quinto de mayo”."
+  ],
+  "check": "„iesaucamais” izņemts: obligātā dienesta Spānijā vairs nav, vārds šajā nozīmē ir vēsturisks.",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "quinto"
+     ],
+     "purple": [
+      "piektais",
+      "piektdaļu"
+     ]
+    },
+    {
+     "blue": [
+      "el quinto piso",
+      "la quinta calle"
+     ],
+     "purple": [
+      "Piektais"
+     ]
+    },
+    {
+     "blue": [
+      "un quinto",
+      "la quinta parte"
+     ],
+     "purple": [
+      "Piektdaļa"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "quinto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "piektajā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quinta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "piekto"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quinto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Piektdaļa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quinto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "piektajā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quinta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "piektdaļu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "cinco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pieci"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cuarto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ceturtais",
+       "ceturtdaļa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "quince"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "piecpadsmit"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "quinto",
+      "un",
+      "de"
+     ],
+     "purple": [
+      "piektais",
+      "piektdaļa"
+     ]
+    },
+    {
+     "blue": [
+      "Carlos V",
+      "Carlos Quinto"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Primero",
+      "tercero",
+      "o",
+      "quinto",
+      "el primer piso",
+      "el quinto piso"
+     ]
+    },
+    {
+     "blue": [
+      "el cinco de mayo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:217",
+  "level": "A1",
+  "es": "el pie",
+  "type": "POLY",
+  "translation": "Pēda • Kāja",
+  "forms": [
+   "pie",
+   "pies"
+  ],
+  "explanation": [
+   "Galvenā doma: pie ir cilvēka pēda, bet lampai vai glāzei tas ir kāja, uz kuras tā stāv.",
+   "Bez artikula ir divas svarīgas frāzes: a pie — kājām un de pie — kājās, stāvus.",
+   "Daudzskaitlis ir los pies."
+  ],
+  "examples": [
+   {
+    "es": "Tengo los pies fríos.",
+    "lv": "Man ir aukstas pēdas."
+   },
+   {
+    "es": "El pie de la lámpara es de madera.",
+    "lv": "Lampas kāja ir no koka."
+   },
+   {
+    "es": "Voy al trabajo a pie.",
+    "lv": "Es uz darbu eju kājām."
+   },
+   {
+    "es": "Esta copa tiene el pie muy fino.",
+    "lv": "Šai glāzei ir ļoti tieva kājiņa."
+   },
+   {
+    "es": "El zapato me hace daño en el pie.",
+    "lv": "Kurpe man spiež pēdu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la pierna",
+    "meaning": "kāja",
+    "example": "Se ha roto la pierna. – Viņš salauza kāju."
+   },
+   {
+    "word": "la pata",
+    "meaning": "kāja, ķepa",
+    "example": "La silla tiene cuatro patas. – Krēslam ir četras kājas."
+   },
+   {
+    "word": "el dedo del pie",
+    "meaning": "kājas pirksts",
+    "example": "Me duele un dedo del pie. – Man sāp kājas pirksts."
+   }
+  ],
+  "tip": [
+   "Cilvēkam pie ir daļa, kas ir kurpē. Augstāk no potītes ir la pierna.",
+   "Al pie de la montaña nozīmē kalna pakājē, a pie de página — lappuses apakšā."
+  ],
+  "important": [
+   "Galda un krēsla kājas ir las patas, bet lampai un vīna glāzei ir el pie.",
+   "Uzsvara zīmes nav: pie, nevis „pié”."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pie"
+     ],
+     "purple": [
+      "pēda",
+      "kāja"
+     ]
+    },
+    {
+     "blue": [
+      "a pie",
+      "de pie"
+     ],
+     "purple": [
+      "kājām",
+      "kājās"
+     ]
+    },
+    {
+     "blue": [
+      "los pies"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pies"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pēdas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pie"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kāja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pie"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kājām"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pie"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kājiņa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pie"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pēdu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la pierna"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kāja"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pata"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kāja, ķepa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el dedo del pie"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kājas pirksts"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pie",
+      "la pierna"
+     ]
+    },
+    {
+     "blue": [
+      "Al pie de la montaña",
+      "a pie de página"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "las patas",
+      "el pie"
+     ]
+    },
+    {
+     "blue": [
+      "pie"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:222",
+  "level": "A1",
+  "es": "el huésped",
+  "type": "POLY",
+  "translation": "Viesis • Saimniekorganisms",
+  "forms": [
+   "huésped",
+   "huéspedes"
+  ],
+  "explanation": [
+   "Galvenā doma: huésped ir viesis, kas nakšņo viesnīcā vai kāda mājās.",
+   "Bioloģijā nozīme ir gandrīz pretēja: huésped ir saimniekorganisms, kurā dzīvo parazīts vai vīruss.",
+   "Daudzskaitlī uzsvara zīme paliek: el huésped, los huéspedes."
+  ],
+  "examples": [
+   {
+    "es": "Los huéspedes desayunan a las ocho.",
+    "lv": "Viesi brokasto astoņos."
+   },
+   {
+    "es": "El hotel tiene cien huéspedes.",
+    "lv": "Viesnīcā ir simt viesu."
+   },
+   {
+    "es": "Esta noche tenemos un huésped en casa.",
+    "lv": "Šonakt mums mājās nakšņo viesis."
+   },
+   {
+    "es": "El parásito vive dentro del huésped.",
+    "lv": "Parazīts dzīvo saimniekorganismā."
+   },
+   {
+    "es": "El virus necesita un huésped.",
+    "lv": "Vīrusam ir vajadzīgs saimniekorganisms."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el invitado",
+    "meaning": "viesis (ielūgtais)",
+    "example": "Los invitados llegan a las nueve. – Ielūgtie viesi ierodas deviņos."
+   },
+   {
+    "word": "el cliente",
+    "meaning": "klients",
+    "example": "El cliente paga con tarjeta. – Klients maksā ar karti."
+   },
+   {
+    "word": "el anfitrión",
+    "meaning": "namatēvs",
+    "example": "El anfitrión abre la puerta. – Namatēvs atver durvis."
+   }
+  ],
+  "tip": [
+   "Ja teikumā ir hotel, habitación vai casa, tas ir viesis, ja ir virus vai parásito — saimniekorganisms.",
+   "Pirmais burts h nav dzirdams."
+  ],
+  "important": [
+   "Ballītes viesis, kas nepaliek pa nakti, ir el invitado, nevis el huésped.",
+   "Par sievieti parasti saka la huésped."
+  ],
+  "check": "Robežgadījums: „saimniekorganisms” (sarakstā „saimnieks”) ir tikai bioloģijas termins.",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "huésped"
+     ],
+     "purple": [
+      "viesis"
+     ]
+    },
+    {
+     "blue": [
+      "huésped"
+     ],
+     "purple": [
+      "saimniekorganisms"
+     ]
+    },
+    {
+     "blue": [
+      "el huésped",
+      "los huéspedes"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "huéspedes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Viesi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "huéspedes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "viesu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "huésped"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "viesis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "huésped"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "saimniekorganismā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "huésped"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "saimniekorganisms"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el invitado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "viesis (ielūgtais)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cliente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "klients"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el anfitrión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "namatēvs"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "hotel",
+      "habitación",
+      "casa",
+      "virus",
+      "parásito"
+     ],
+     "purple": [
+      "viesis",
+      "saimniekorganisms"
+     ]
+    },
+    {
+     "blue": [
+      "h"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el invitado",
+      "el huésped"
+     ]
+    },
+    {
+     "blue": [
+      "la huésped"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:307",
+  "level": "A1",
+  "es": "comprar",
+  "type": "POLY",
+  "translation": "Pirkt • Uzpirkt",
+  "forms": [
+   "comprar",
+   "compro",
+   "compra",
+   "comprado"
+  ],
+  "explanation": [
+   "Galvenā doma: comprar ir pirkt lietas, bet, ja „pērk” cilvēku, tas nozīmē uzpirkt — piekukuļot.",
+   "Pirkt: aiz comprar ir lieta — comprar pan, comprar una casa.",
+   "Uzpirkt: aiz comprar ir cilvēks ar prievārdu a — comprar a un juez."
+  ],
+  "examples": [
+   {
+    "es": "Cada sábado compro verdura en el mercado.",
+    "lv": "Katru sestdienu es tirgū pērku dārzeņus."
+   },
+   {
+    "es": "Hemos comprado un coche nuevo.",
+    "lv": "Mēs esam nopirkuši jaunu mašīnu."
+   },
+   {
+    "es": "¿Dónde compras los zapatos?",
+    "lv": "Kur tu pērc kurpes?"
+   },
+   {
+    "es": "Intentó comprar al policía.",
+    "lv": "Viņš mēģināja uzpirkt policistu."
+   },
+   {
+    "es": "A este juez no lo compra nadie.",
+    "lv": "Šo tiesnesi neviens neuzpirks."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "vender",
+    "meaning": "pārdot",
+    "example": "Vendo mi bicicleta. – Es pārdodu savu velosipēdu."
+   },
+   {
+    "word": "pagar",
+    "meaning": "maksāt",
+    "example": "¿Dónde se paga? – Kur jāmaksā?"
+   },
+   {
+    "word": "sobornar",
+    "meaning": "piekukuļot",
+    "example": "Quiso sobornar al alcalde. – Viņš gribēja piekukuļot mēru."
+   }
+  ],
+  "tip": [
+   "Skaties, kas ir aiz darbības vārda: lietu pērk, bet amatpersonu uzpērk.",
+   "Ir de compras ir iepirkties prieka pēc, hacer la compra — iepirkt pārtiku mājām."
+  ],
+  "important": [
+   "Le compro flores a mi madre nozīmē „es pērku mātei ziedus”. Te a rāda, kam pērk, un neviens netiek uzpirkts.",
+   "Neitrāls vārds par uzpirkšanu ir sobornar; comprar šajā nozīmē ir tēlaināks."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "comprar"
+     ],
+     "purple": [
+      "pirkt",
+      "uzpirkt"
+     ]
+    },
+    {
+     "blue": [
+      "comprar",
+      "comprar pan",
+      "comprar una casa"
+     ],
+     "purple": [
+      "Pirkt"
+     ]
+    },
+    {
+     "blue": [
+      "comprar",
+      "a",
+      "comprar a un juez"
+     ],
+     "purple": [
+      "Uzpirkt"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "compro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pērku"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comprado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nopirkuši"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "compras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pērc"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comprar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uzpirkt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "compra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neuzpirks"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "vender"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pārdot"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pagar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "maksāt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sobornar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "piekukuļot"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "pērk",
+      "uzpērk"
+     ]
+    },
+    {
+     "blue": [
+      "Ir de compras",
+      "hacer la compra"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Le compro flores a mi madre",
+      "a"
+     ],
+     "purple": [
+      "pērku",
+      "uzpirkts"
+     ]
+    },
+    {
+     "blue": [
+      "sobornar",
+      "comprar"
+     ],
+     "purple": [
+      "uzpirkšanu"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:326",
+  "level": "A1",
+  "es": "la gallina",
+  "type": "POLY",
+  "translation": "Vista • Gļēvulis",
+  "forms": [
+   "gallina",
+   "gallinas"
+  ],
+  "explanation": [
+   "Galvenā doma: gallina ir vista, bet sarunvalodā tā sauc arī gļēvuli.",
+   "Putnam artikuls ir la: la gallina. Par bailīgu vīrieti saka un gallina, par sievieti — una gallina.",
+   "Vistas dēj olas: poner huevos."
+  ],
+  "examples": [
+   {
+    "es": "La gallina pone un huevo al día.",
+    "lv": "Vista katru dienu izdēj vienu olu."
+   },
+   {
+    "es": "Mis abuelos tienen diez gallinas.",
+    "lv": "Maniem vecvecākiem ir desmit vistas."
+   },
+   {
+    "es": "¡Salta, no seas gallina!",
+    "lv": "Lec, neesi gļēvulis!"
+   },
+   {
+    "es": "Pedro es un gallina: tiene miedo de todo.",
+    "lv": "Pedro ir gļēvulis: viņam ir bail no visa."
+   },
+   {
+    "es": "Las gallinas duermen en el gallinero.",
+    "lv": "Vistas guļ vistu kūtī."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el pollo",
+    "meaning": "cālis; vistas gaļa",
+    "example": "Hoy comemos pollo con arroz. – Šodien ēdam vistas gaļu ar rīsiem."
+   },
+   {
+    "word": "el gallo",
+    "meaning": "gailis",
+    "example": "El gallo canta muy temprano. – Gailis dzied ļoti agri."
+   },
+   {
+    "word": "valiente",
+    "meaning": "drosmīgs",
+    "example": "La niña es muy valiente. – Meitene ir ļoti drosmīga."
+   }
+  ],
+  "tip": [
+   "Ja vārds stāv aiz ser un runa ir par cilvēku, doma ir gļēvulis.",
+   "Tener la piel de gallina nozīmē, ka uzmetas zosāda; spāņi te runā par vistas ādu."
+  ],
+  "important": [
+   "Vistas gaļu veikalā un restorānā sauc el pollo, nevis la gallina.",
+   "Burtu savienojumu ll izrunā mīksti, līdzīgi kā „j”."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "gallina"
+     ],
+     "purple": [
+      "vista",
+      "gļēvuli"
+     ]
+    },
+    {
+     "blue": [
+      "la",
+      "la gallina",
+      "un gallina",
+      "una gallina"
+     ]
+    },
+    {
+     "blue": [
+      "poner huevos"
+     ],
+     "purple": [
+      "Vistas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "gallina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vista"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gallinas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vistas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gallina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gļēvulis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gallina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gļēvulis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gallinas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vistas"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el pollo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "cālis",
+       "vistas gaļa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el gallo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gailis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "valiente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "drosmīgs"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ser"
+     ],
+     "purple": [
+      "gļēvulis"
+     ]
+    },
+    {
+     "blue": [
+      "Tener la piel de gallina"
+     ],
+     "purple": [
+      "vistas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el pollo",
+      "la gallina"
+     ],
+     "purple": [
+      "Vistas"
+     ]
+    },
+    {
+     "blue": [
+      "ll"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:342",
+  "level": "A1",
+  "es": "la cabeza",
+  "type": "POLY",
+  "translation": "Galva • Priekšgals",
+  "forms": [
+   "cabeza"
+  ],
+  "explanation": [
+   "Galvenā doma: cabeza ir galva, bet rindā, sacensībās vai sarakstā tā ir priekšgals.",
+   "Priekšgalu pazīst pēc frāzes a la cabeza de: a la cabeza del grupo — grupas priekšgalā.",
+   "Par galvu runā gan tieši, gan domājot par prātu: usar la cabeza — domāt ar galvu."
+  ],
+  "examples": [
+   {
+    "es": "Me duele la cabeza.",
+    "lv": "Man sāp galva."
+   },
+   {
+    "es": "Lleva un sombrero en la cabeza.",
+    "lv": "Viņam galvā ir cepure."
+   },
+   {
+    "es": "Nuestro equipo está a la cabeza de la liga.",
+    "lv": "Mūsu komanda ir līgas priekšgalā."
+   },
+   {
+    "es": "El guía va a la cabeza del grupo.",
+    "lv": "Gids iet grupas priekšgalā."
+   },
+   {
+    "es": "Usa la cabeza antes de hablar.",
+    "lv": "Pirms runā, padomā ar galvu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la cara",
+    "meaning": "seja",
+    "example": "Tienes la cara roja. – Tev ir sarkana seja."
+   },
+   {
+    "word": "el pelo",
+    "meaning": "mati",
+    "example": "Se lava el pelo cada día. – Viņa mazgā matus katru dienu."
+   },
+   {
+    "word": "el final",
+    "meaning": "beigas, gals",
+    "example": "Estamos al final de la cola. – Mēs esam rindas beigās."
+   }
+  ],
+  "tip": [
+   "A la cabeza ir priekšgalā, bet en la cabeza — galvā vai uz galvas.",
+   "Una cabeza de ajo ir ķiploka galviņa, bet viena daiviņa ir un diente de ajo."
+  ],
+  "important": [
+   "„Man sāp galva” ir me duele la cabeza, nevis „me duele mi cabeza”.",
+   "Ģimenes galva ir el cabeza de familia, ja tas ir vīrietis, un la cabeza de familia, ja sieviete."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cabeza"
+     ],
+     "purple": [
+      "galva",
+      "priekšgals"
+     ]
+    },
+    {
+     "blue": [
+      "a la cabeza de",
+      "a la cabeza del grupo"
+     ],
+     "purple": [
+      "Priekšgalu",
+      "priekšgalā"
+     ]
+    },
+    {
+     "blue": [
+      "usar la cabeza"
+     ],
+     "purple": [
+      "galvu"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cabeza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "galva"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cabeza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "galvā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cabeza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "priekšgalā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cabeza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "priekšgalā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cabeza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "galvu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la cara"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "seja"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pelo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mati"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el final"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "beigas, gals"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "A la cabeza",
+      "en la cabeza"
+     ],
+     "purple": [
+      "priekšgalā",
+      "galvā",
+      "galvas"
+     ]
+    },
+    {
+     "blue": [
+      "Una cabeza de ajo",
+      "un diente de ajo"
+     ],
+     "purple": [
+      "galviņa"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "me duele la cabeza"
+     ],
+     "purple": [
+      "galva"
+     ]
+    },
+    {
+     "blue": [
+      "el cabeza de familia",
+      "la cabeza de familia"
+     ],
+     "purple": [
+      "galva"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:345",
+  "level": "A1",
+  "es": "el pastel",
+  "type": "POLY",
+  "translation": "Kūka • Pastelis",
+  "forms": [
+   "pastel",
+   "pasteles"
+  ],
+  "explanation": [
+   "Galvenā doma: pastel ir kūka, bet mākslā tas ir pastelis — mīksts krāsu krītiņš un ar to zīmēts darbs.",
+   "Kūkas garšu pasaka ar de: un pastel de manzana — ābolu kūka.",
+   "Maigas, gaišas krāsas ir colores pastel — pasteļkrāsas. Šeit pastel daudzskaitlī parasti nemainās."
+  ],
+  "examples": [
+   {
+    "es": "Quiero un trozo de pastel.",
+    "lv": "Es gribu gabalu kūkas."
+   },
+   {
+    "es": "Mi madre hace un pastel de chocolate.",
+    "lv": "Mana māte cep šokolādes kūku."
+   },
+   {
+    "es": "En la caja hay doce pasteles pequeños.",
+    "lv": "Kastē ir divpadsmit mazas kūciņas."
+   },
+   {
+    "es": "Dibuja flores con pasteles.",
+    "lv": "Viņa zīmē ziedus ar pasteļiem."
+   },
+   {
+    "es": "Este retrato es un pastel del siglo dieciocho.",
+    "lv": "Šis portrets ir astoņpadsmitā gadsimta pastelis."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la tarta",
+    "meaning": "torte",
+    "example": "La tarta es para ocho personas. – Torte ir astoņiem cilvēkiem."
+   },
+   {
+    "word": "la galleta",
+    "meaning": "cepums",
+    "example": "El niño come una galleta. – Bērns ēd cepumu."
+   },
+   {
+    "word": "el lápiz",
+    "meaning": "zīmulis",
+    "example": "Escribe con lápiz. – Raksti ar zīmuli."
+   }
+  ],
+  "tip": [
+   "Ja ir comer, trozo vai chocolate, tā ir kūka, ja ir dibujar, retrato vai color — pastelis.",
+   "Descubrir el pastel nozīmē atklāt noslēpumu."
+  ],
+  "important": [
+   "Apaļu svētku torti Spānijā biežāk sauc la tarta, bet el pastel bieži ir maza kūciņa.",
+   "Nejauc ar la pasta: tie ir makaroni."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pastel"
+     ],
+     "purple": [
+      "kūka",
+      "pastelis"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "un pastel de manzana"
+     ],
+     "purple": [
+      "Kūkas",
+      "kūka"
+     ]
+    },
+    {
+     "blue": [
+      "colores pastel",
+      "pastel"
+     ],
+     "purple": [
+      "pasteļkrāsas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pastel"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kūkas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pastel"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kūku"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pasteles"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kūciņas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pasteles"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pasteļiem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pastel"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pastelis"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la tarta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "torte"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la galleta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "cepums"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el lápiz"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zīmulis"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "comer",
+      "trozo",
+      "chocolate",
+      "dibujar",
+      "retrato",
+      "color"
+     ],
+     "purple": [
+      "kūka",
+      "pastelis"
+     ]
+    },
+    {
+     "blue": [
+      "Descubrir el pastel"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la tarta",
+      "el pastel"
+     ],
+     "purple": [
+      "kūciņa"
+     ]
+    },
+    {
+     "blue": [
+      "la pasta"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:346",
+  "level": "A1",
+  "es": "la vaca",
+  "type": "POLY",
+  "translation": "Govs • Liellopu gaļa",
+  "forms": [
+   "vaca",
+   "vacas"
+  ],
+  "explanation": [
+   "Galvenā doma: vaca ir govs, bet uz šķīvja un gaļas veikalā tā ir liellopu gaļa.",
+   "Par gaļu bieži saka carne de vaca — liellopu gaļa.",
+   "Par dzīvnieku vārds ir ar artikulu un skaitāms: una vaca, dos vacas."
+  ],
+  "examples": [
+   {
+    "es": "La vaca come hierba.",
+    "lv": "Govs ēd zāli."
+   },
+   {
+    "es": "En el campo hay muchas vacas.",
+    "lv": "Laukos ir daudz govju."
+   },
+   {
+    "es": "No como carne de vaca.",
+    "lv": "Es neēdu liellopu gaļu."
+   },
+   {
+    "es": "La hamburguesa es de vaca.",
+    "lv": "Hamburgers ir no liellopu gaļas."
+   },
+   {
+    "es": "Esta leche es de vaca.",
+    "lv": "Šis ir govs piens."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la ternera",
+    "meaning": "teļš; teļa gaļa",
+    "example": "Quiero un filete de ternera. – Es gribu teļa gaļas fileju."
+   },
+   {
+    "word": "el cerdo",
+    "meaning": "cūka; cūkgaļa",
+    "example": "El cerdo está en el horno. – Cūkgaļa ir cepeškrāsnī."
+   },
+   {
+    "word": "el toro",
+    "meaning": "bullis",
+    "example": "El toro es muy grande. – Bullis ir ļoti liels."
+   }
+  ],
+  "tip": [
+   "Ja aiz de ir vaca un runa ir par ēdienu, tā ir liellopu gaļa, bet leche de vaca ir govs piens.",
+   "Las vacas flacas ir grūti laiki, las vacas gordas — labi laiki."
+  ],
+  "important": [
+   "Restorānu ēdienkartēs Spānijā biežāk redzēsi ternera, nevis vaca.",
+   "Vārdu vaca izrunā ar „b” sākumā: burti v un b spāniski skan vienādi."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "vaca"
+     ],
+     "purple": [
+      "govs",
+      "liellopu gaļa"
+     ]
+    },
+    {
+     "blue": [
+      "carne de vaca"
+     ],
+     "purple": [
+      "liellopu gaļa"
+     ]
+    },
+    {
+     "blue": [
+      "una vaca",
+      "dos vacas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vaca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Govs"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vacas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "govju"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vaca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "liellopu gaļu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vaca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "liellopu gaļas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vaca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "govs"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la ternera"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "teļš",
+       "teļa gaļa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cerdo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "cūka",
+       "cūkgaļa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el toro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bullis"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de",
+      "vaca",
+      "leche de vaca"
+     ],
+     "purple": [
+      "liellopu gaļa",
+      "govs"
+     ]
+    },
+    {
+     "blue": [
+      "Las vacas flacas",
+      "las vacas gordas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ternera",
+      "vaca"
+     ]
+    },
+    {
+     "blue": [
+      "vaca",
+      "v",
+      "b"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:350",
+  "level": "A1",
+  "es": "la lámpara",
+  "type": "POLY",
+  "translation": "Lampa • Tauku traips",
+  "forms": [
+   "lámpara",
+   "lámparas"
+  ],
+  "explanation": [
+   "Galvenā doma: lámpara gandrīz vienmēr ir lampa.",
+   "Retāk, sarunvalodā, lámpara ir tauku traips uz apģērba.",
+   "Lampu ieslēdz un izslēdz: encender la lámpara, apagar la lámpara."
+  ],
+  "examples": [
+   {
+    "es": "Apaga la lámpara, quiero dormir.",
+    "lv": "Izslēdz lampu, es gribu gulēt."
+   },
+   {
+    "es": "La lámpara está al lado del sofá.",
+    "lv": "Lampa stāv blakus dīvānam."
+   },
+   {
+    "es": "He comprado dos lámparas para el salón.",
+    "lv": "Es nopirku divas lampas viesistabai."
+   },
+   {
+    "es": "Te has hecho una lámpara en la camisa.",
+    "lv": "Tu uz krekla esi uztaisījis tauku traipu."
+   },
+   {
+    "es": "Esta lámpara no sale con agua.",
+    "lv": "Šo tauku traipu ar ūdeni nevar izmazgāt."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la luz",
+    "meaning": "gaisma",
+    "example": "Enciende la luz. – Ieslēdz gaismu."
+   },
+   {
+    "word": "la mancha",
+    "meaning": "traips",
+    "example": "Hay una mancha en el mantel. – Uz galdauta ir traips."
+   },
+   {
+    "word": "la linterna",
+    "meaning": "kabatas lukturītis",
+    "example": "Llevo una linterna en la mochila. – Man mugursomā ir lukturītis."
+   }
+  ],
+  "tip": [
+   "Ja teikumā ir camisa vai pantalón, pārbaudi, vai nav domāts tauku traips.",
+   "Uzsvars ir uz pirmās zilbes: lámpara, lámparas."
+  ],
+  "important": [
+   "Par traipu daudz biežāk saka la mancha vai el lamparón. Šajā nozīmē drošāk lietot tos.",
+   "Spuldze, ko ieskrūvē lampā, ir la bombilla."
+  ],
+  "check": "IZMEST: „tauku traips” ir reta sarunvalodas nozīme, parasti saka mancha vai lamparón; ikdienā paliek tikai „lampa”.",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "lámpara"
+     ],
+     "purple": [
+      "lampa"
+     ]
+    },
+    {
+     "blue": [
+      "lámpara"
+     ],
+     "purple": [
+      "tauku traips"
+     ]
+    },
+    {
+     "blue": [
+      "encender la lámpara",
+      "apagar la lámpara"
+     ],
+     "purple": [
+      "Lampu"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "lámpara"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lampu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lámpara"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Lampa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lámparas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lampas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lámpara"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tauku traipu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lámpara"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tauku traipu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la luz"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gaisma"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la mancha"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "traips"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la linterna"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kabatas lukturītis"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "camisa",
+      "pantalón"
+     ],
+     "purple": [
+      "tauku traips"
+     ]
+    },
+    {
+     "blue": [
+      "lámpara",
+      "lámparas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la mancha",
+      "el lamparón"
+     ]
+    },
+    {
+     "blue": [
+      "la bombilla"
+     ],
+     "purple": [
+      "lampā"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:360",
+  "level": "A1",
+  "es": "vivir",
+  "type": "POLY",
+  "translation": "Dzīvot • Pārdzīvot",
+  "forms": [
+   "vivir",
+   "vivo",
+   "vive",
+   "viven",
+   "vivimos",
+   "vivido",
+   "vivió"
+  ],
+  "explanation": [
+   "Galvenā doma: vivir ir dzīvot, bet kopā ar notikumu tas ir to pārdzīvot, pieredzēt.",
+   "Dzīvot kādā vietā ir vivir en: vivo en Madrid.",
+   "Pārdzīvot: aiz vivir uzreiz ir notikums bez prievārda — vivir una guerra, vivir una aventura."
+  ],
+  "examples": [
+   {
+    "es": "Vivo en una casa pequeña.",
+    "lv": "Es dzīvoju mazā mājā."
+   },
+   {
+    "es": "Mi bisabuela vivió cien años.",
+    "lv": "Mana vecvecmāmiņa nodzīvoja simt gadu."
+   },
+   {
+    "es": "Mis abuelos vivieron la guerra.",
+    "lv": "Mani vecvecāki pārdzīvoja karu."
+   },
+   {
+    "es": "Hemos vivido momentos muy difíciles.",
+    "lv": "Mēs esam pārdzīvojuši ļoti grūtus brīžus."
+   },
+   {
+    "es": "¿Con quién vives?",
+    "lv": "Ar ko kopā tu dzīvo?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "morir",
+    "meaning": "mirt",
+    "example": "Murió muy joven. – Viņš nomira ļoti jauns."
+   },
+   {
+    "word": "sobrevivir",
+    "meaning": "izdzīvot",
+    "example": "Todos sobrevivieron al accidente. – Visi izdzīvoja avārijā."
+   },
+   {
+    "word": "quedarse",
+    "meaning": "palikt",
+    "example": "Me quedo en casa. – Es palieku mājās."
+   }
+  ],
+  "tip": [
+   "Ja pēc vivir ir en, con vai laika ilgums, tas ir dzīvot, ja una guerra vai momentos difíciles — pārdzīvot.",
+   "Darbības vārds ir regulārs: vivo, vives, vive, vivimos, vivís, viven."
+  ],
+  "important": [
+   "Pārdzīvot šeit nozīmē pieredzēt. Raizēties par kaut ko ir preocuparse, nevis vivir.",
+   "„Es dzīvoju Madridē” ir vivo en Madrid; prievārds a te neder."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "vivir"
+     ],
+     "purple": [
+      "dzīvot",
+      "pārdzīvot"
+     ]
+    },
+    {
+     "blue": [
+      "vivir en",
+      "vivo en Madrid"
+     ],
+     "purple": [
+      "Dzīvot"
+     ]
+    },
+    {
+     "blue": [
+      "vivir",
+      "vivir una guerra",
+      "vivir una aventura"
+     ],
+     "purple": [
+      "Pārdzīvot"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Vivo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dzīvoju"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vivió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nodzīvoja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vivieron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pārdzīvoja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vivido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pārdzīvojuši"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vives"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dzīvo"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "morir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mirt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sobrevivir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "izdzīvot"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "quedarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "palikt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "vivir",
+      "en",
+      "con",
+      "una guerra",
+      "momentos difíciles"
+     ],
+     "purple": [
+      "dzīvot",
+      "pārdzīvot"
+     ]
+    },
+    {
+     "blue": [
+      "vivo",
+      "vives",
+      "vive",
+      "vivimos",
+      "vivís",
+      "viven"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "preocuparse",
+      "vivir"
+     ],
+     "purple": [
+      "Pārdzīvot"
+     ]
+    },
+    {
+     "blue": [
+      "vivo en Madrid",
+      "a"
+     ],
+     "purple": [
+      "dzīvoju"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:361",
+  "level": "A1",
+  "es": "sabroso",
+  "type": "POLY",
+  "translation": "Garšīgs • Pikants",
+  "forms": [
+   "sabroso",
+   "sabrosa",
+   "sabrosos"
+  ],
+  "explanation": [
+   "Galvenā doma: sabroso ir garšīgs ēdiens, bet par stāstu vai sarunu tas ir pikants — interesants un mazliet nerātns.",
+   "Vārds saskaņojas ar lietvārdu: un plato sabroso, una sopa sabrosa.",
+   "Garšīgs ir galvenā nozīme, pikants — tēlaina un retāka."
+  ],
+  "examples": [
+   {
+    "es": "La sopa está muy sabrosa.",
+    "lv": "Zupa ir ļoti garšīga."
+   },
+   {
+    "es": "Estos tomates son sabrosos.",
+    "lv": "Šie tomāti ir garšīgi."
+   },
+   {
+    "es": "Aquí hacen un pescado sabroso.",
+    "lv": "Šeit gatavo garšīgas zivis."
+   },
+   {
+    "es": "Me contó una historia sabrosa sobre su jefe.",
+    "lv": "Viņš man izstāstīja pikantu stāstu par savu priekšnieku."
+   },
+   {
+    "es": "En la fiesta oí unos comentarios muy sabrosos.",
+    "lv": "Ballītē es dzirdēju ļoti pikantas piezīmes."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "rico",
+    "meaning": "garšīgs; bagāts",
+    "example": "¡Qué rico está el arroz! – Cik garšīgi rīsi!"
+   },
+   {
+    "word": "picante",
+    "meaning": "ass (par ēdienu)",
+    "example": "La salsa es picante. – Mērce ir asa."
+   },
+   {
+    "word": "soso",
+    "meaning": "bezgaršīgs, bez sāls",
+    "example": "El caldo está soso. – Buljons ir bez sāls."
+   }
+  ],
+  "tip": [
+   "Domā par lietvārdu: ja tas ir ēdiens, sabroso ir garšīgs, ja historia vai comentario — pikants.",
+   "Vārds nāk no el sabor — garša."
+  ],
+  "important": [
+   "Asu ēdienu sauc picante, nevis sabroso. Sabroso nesaka, ka ēdiens ir ass.",
+   "Ikdienā Spānijā par gardu ēdienu biežāk saka rico vai bueno: está muy rico."
+  ],
+  "check": "„asprātīgs” nomainīts uz „pikants” (PONS: pikant); otrā nozīme ir tēlaina un retāka, robežgadījums.",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sabroso"
+     ],
+     "purple": [
+      "garšīgs",
+      "pikants"
+     ]
+    },
+    {
+     "blue": [
+      "un plato sabroso",
+      "una sopa sabrosa"
+     ]
+    },
+    {
+     "purple": [
+      "Garšīgs",
+      "pikants"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sabrosa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "garšīga"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sabrosos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "garšīgi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sabroso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "garšīgas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sabrosa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pikantu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sabrosos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pikantas"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "rico"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "garšīgs",
+       "bagāts"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "picante"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ass (par ēdienu)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "soso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bezgaršīgs, bez sāls"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sabroso",
+      "historia",
+      "comentario"
+     ],
+     "purple": [
+      "garšīgs",
+      "pikants"
+     ]
+    },
+    {
+     "blue": [
+      "el sabor"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "picante",
+      "sabroso",
+      "Sabroso"
+     ]
+    },
+    {
+     "blue": [
+      "rico",
+      "bueno",
+      "está muy rico"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:366",
+  "level": "A1",
+  "es": "fácil",
+  "type": "POLY",
+  "translation": "Viegls • Ticams",
+  "forms": [
+   "fácil",
+   "fáciles"
+  ],
+  "explanation": [
+   "Galvenā doma: fácil ir viegls, tātad ne grūts, bet teikumā es fácil que tas ir ticams — tā droši vien notiks.",
+   "Viegls ar darbību: es fácil de hacer — to ir viegli izdarīt.",
+   "Ticams: aiz es fácil que darbības vārds ir īpašā formā (subjuntīvā) — es fácil que venga."
+  ],
+  "examples": [
+   {
+    "es": "El examen es fácil.",
+    "lv": "Eksāmens ir viegls."
+   },
+   {
+    "es": "Es una receta muy fácil.",
+    "lv": "Tā ir ļoti viegla recepte."
+   },
+   {
+    "es": "Es fácil que llueva esta tarde.",
+    "lv": "Ticams, ka šopēcpusdien līs."
+   },
+   {
+    "es": "Es fácil que Ana llegue tarde.",
+    "lv": "Ticams, ka Ana nokavēsies."
+   },
+   {
+    "es": "Estos ejercicios son fáciles.",
+    "lv": "Šie uzdevumi ir viegli."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "difícil",
+    "meaning": "grūts",
+    "example": "El ruso es difícil para mí. – Krievu valoda man ir grūta."
+   },
+   {
+    "word": "ligero",
+    "meaning": "viegls (pēc svara)",
+    "example": "La maleta es ligera. – Koferis ir viegls."
+   },
+   {
+    "word": "probable",
+    "meaning": "iespējams, ticams",
+    "example": "Es probable que gane. – Iespējams, ka viņa uzvarēs."
+   }
+  ],
+  "tip": [
+   "Ja uzreiz aiz es fácil ir que, doma ir ticams, ja ir de vai cits darbības vārds pamatformā — viegls.",
+   "Daudzskaitlī uzsvara zīme paliek: fácil, fáciles."
+  ],
+  "important": [
+   "Par svaru fácil nelieto: viegla soma ir una bolsa ligera.",
+   "Vīriešu un sieviešu dzimtē forma ir viena: un juego fácil, una pregunta fácil."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fácil",
+      "es fácil que"
+     ],
+     "purple": [
+      "viegls",
+      "ticams"
+     ]
+    },
+    {
+     "blue": [
+      "es fácil de hacer"
+     ],
+     "purple": [
+      "Viegls",
+      "viegli"
+     ]
+    },
+    {
+     "blue": [
+      "es fácil que",
+      "es fácil que venga"
+     ],
+     "purple": [
+      "Ticams"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fácil"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "viegls"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fácil"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "viegla"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fácil"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ticams"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fácil"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ticams"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fáciles"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "viegli"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "difícil"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "grūts"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ligero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "viegls (pēc svara)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "probable"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "iespējams, ticams"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "es fácil",
+      "que",
+      "de"
+     ],
+     "purple": [
+      "ticams",
+      "viegls"
+     ]
+    },
+    {
+     "blue": [
+      "fácil",
+      "fáciles"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "fácil",
+      "una bolsa ligera"
+     ],
+     "purple": [
+      "viegla"
+     ]
+    },
+    {
+     "blue": [
+      "un juego fácil",
+      "una pregunta fácil"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:421",
+  "level": "A1",
+  "es": "la boca",
+  "type": "POLY",
+  "translation": "Mute • Atvere • Grīva",
+  "forms": [
+   "boca"
+  ],
+  "explanation": [
+   "Galvenā doma: boca ir cilvēka mute, bet arī atvere, pa kuru kur ieiet, un upes grīva.",
+   "Atvere var būt alai, akai, tunelim vai metro: la boca del metro ir ieeja metro stacijā.",
+   "Grīva ir vieta, kur upe ietek jūrā: la boca del río."
+  ],
+  "examples": [
+   {
+    "es": "Abre la boca, por favor.",
+    "lv": "Lūdzu, atver muti."
+   },
+   {
+    "es": "No hables con la boca llena.",
+    "lv": "Nerunā ar pilnu muti."
+   },
+   {
+    "es": "La boca de la cueva es muy estrecha.",
+    "lv": "Alas atvere ir ļoti šaura."
+   },
+   {
+    "es": "Quedamos en la boca del metro.",
+    "lv": "Satiekamies pie metro ieejas."
+   },
+   {
+    "es": "En la boca del río hay muchos barcos.",
+    "lv": "Upes grīvā ir daudz kuģu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el labio",
+    "meaning": "lūpa",
+    "example": "Tengo los labios secos. – Man ir sausas lūpas."
+   },
+   {
+    "word": "la entrada",
+    "meaning": "ieeja",
+    "example": "La entrada está a la derecha. – Ieeja ir pa labi."
+   },
+   {
+    "word": "la desembocadura",
+    "meaning": "grīva",
+    "example": "La desembocadura del Ebro es ancha. – Ebro grīva ir plata."
+   }
+  ],
+  "tip": [
+   "Skaties, kas ir aiz de: cueva, pozo, metro — atvere, río — grīva.",
+   "Boca abajo ir uz vēdera, boca arriba — uz muguras."
+  ],
+  "important": [
+   "Upes grīvu parasti sauc la desembocadura; la boca šajā nozīmē ir retāk.",
+   "Nejauc ar el bocadillo: tā ir sviestmaize."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "boca"
+     ],
+     "purple": [
+      "mute",
+      "atvere",
+      "grīva"
+     ]
+    },
+    {
+     "blue": [
+      "la boca del metro"
+     ],
+     "purple": [
+      "Atvere"
+     ]
+    },
+    {
+     "blue": [
+      "la boca del río"
+     ],
+     "purple": [
+      "Grīva"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "boca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "muti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "boca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "muti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "boca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atvere"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "boca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ieejas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "boca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "grīvā"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el labio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lūpa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la entrada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ieeja"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la desembocadura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "grīva"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de",
+      "cueva",
+      "pozo",
+      "metro",
+      "río"
+     ],
+     "purple": [
+      "atvere",
+      "grīva"
+     ]
+    },
+    {
+     "blue": [
+      "Boca abajo",
+      "boca arriba"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la desembocadura",
+      "la boca"
+     ],
+     "purple": [
+      "grīvu"
+     ]
+    },
+    {
+     "blue": [
+      "el bocadillo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:465",
+  "level": "A1",
+  "es": "el tío",
+  "type": "POLY",
+  "translation": "Tēvocis • Vecis",
+  "forms": [
+   "tío",
+   "tíos"
+  ],
+  "explanation": [
+   "Galvenā doma: tío ģimenē ir tēvocis, bet draugu sarunā — vecis, čalis.",
+   "Daudzskaitlis mis tíos var nozīmēt gan „mani tēvoči”, gan „mans tēvocis un tante”.",
+   "Uzrunā ¡Tío! jaunieši sauc draugu — „vecīt!”."
+  ],
+  "examples": [
+   {
+    "es": "Mi tío es el hermano de mi madre.",
+    "lv": "Mans tēvocis ir manas mātes brālis."
+   },
+   {
+    "es": "El domingo comemos con el tío Luis.",
+    "lv": "Svētdien mēs ēdam pusdienas ar tēvoci Luisu."
+   },
+   {
+    "es": "Ese tío está loco.",
+    "lv": "Tas vecis ir traks."
+   },
+   {
+    "es": "¿Qué pasa, tío?",
+    "lv": "Kas notiek, vecīt?"
+   },
+   {
+    "es": "Mis tíos de Bilbao no tienen hijos.",
+    "lv": "Maniem tēvočiem Bilbao nav bērnu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la tía",
+    "meaning": "tante; meitene, sieva (sarunvalodā)",
+    "example": "Mi tía canta muy bien. – Mana tante ļoti labi dzied."
+   },
+   {
+    "word": "el primo",
+    "meaning": "brālēns",
+    "example": "Juego con mi primo. – Es spēlējos ar brālēnu."
+   },
+   {
+    "word": "el abuelo",
+    "meaning": "vectēvs",
+    "example": "El abuelo duerme la siesta. – Vectēvs guļ diendusu."
+   }
+  ],
+  "tip": [
+   "Ar mi, tu, su vai vārdu tas parasti ir tēvocis, ar ese, este vai un — vecis.",
+   "Uzsvara zīme uz í rāda, ka vārdam ir divas zilbes: tí-o."
+  ],
+  "important": [
+   "Tío nozīmē vecis tikai sarunvalodā: draugiem der, priekšniekam ne.",
+   "Un tío bueno ir pievilcīgs vīrietis, nevis labs tēvocis."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tío"
+     ],
+     "purple": [
+      "tēvocis",
+      "vecis"
+     ]
+    },
+    {
+     "blue": [
+      "mis tíos"
+     ],
+     "purple": [
+      "tēvoči",
+      "tēvocis"
+     ]
+    },
+    {
+     "blue": [
+      "¡Tío!"
+     ],
+     "purple": [
+      "vecīt"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tío"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tēvocis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tío"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tēvoci"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tío"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vecis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tío"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vecīt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tíos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tēvočiem"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la tía"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tante",
+       "meitene, sieva (sarunvalodā)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el primo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "brālēns"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el abuelo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vectēvs"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mi",
+      "tu",
+      "su",
+      "ese",
+      "este",
+      "un"
+     ],
+     "purple": [
+      "tēvocis",
+      "vecis"
+     ]
+    },
+    {
+     "blue": [
+      "í",
+      "tí-o"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Tío"
+     ],
+     "purple": [
+      "vecis"
+     ]
+    },
+    {
+     "blue": [
+      "Un tío bueno"
+     ],
+     "purple": [
+      "tēvocis"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:474",
+  "level": "A1",
+  "es": "el caballo",
+  "type": "POLY",
+  "translation": "Zirgs • Šaha zirdziņš",
+  "forms": [
+   "caballo",
+   "caballos"
+  ],
+  "explanation": [
+   "Galvenā doma: caballo ir zirgs, un šaha spēlē tā sauc figūru — šaha zirdziņu.",
+   "Jāt ar zirgu ir montar a caballo vai ir a caballo.",
+   "Abām nozīmēm daudzskaitlis ir los caballos."
+  ],
+  "examples": [
+   {
+    "es": "El caballo corre muy rápido.",
+    "lv": "Zirgs skrien ļoti ātri."
+   },
+   {
+    "es": "Mi hija aprende a montar a caballo.",
+    "lv": "Mana meita mācās jāt ar zirgu."
+   },
+   {
+    "es": "Los caballos beben agua del río.",
+    "lv": "Zirgi dzer ūdeni no upes."
+   },
+   {
+    "es": "Muevo el caballo y gano la partida.",
+    "lv": "Es pārvietoju zirdziņu un uzvaru partijā."
+   },
+   {
+    "es": "Me quedan un caballo y dos torres.",
+    "lv": "Man ir palicis viens zirdziņš un divi torņi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la yegua",
+    "meaning": "ķēve",
+    "example": "La yegua es marrón. – Ķēve ir brūna."
+   },
+   {
+    "word": "el burro",
+    "meaning": "ēzelis",
+    "example": "El burro lleva la leña. – Ēzelis nes malku."
+   },
+   {
+    "word": "la torre",
+    "meaning": "tornis",
+    "example": "La torre se mueve en línea recta. – Tornis pārvietojas taisnā līnijā."
+   }
+  ],
+  "tip": [
+   "Ja teikumā ir mover, partida vai ajedrez, tas ir šaha zirdziņš, citādi — zirgs.",
+   "Latviski tēls ir tas pats, tāpēc abas nozīmes ir viegli atcerēties."
+  ],
+  "important": [
+   "„Jāt ar zirgu” ir montar a caballo, bez artikula.",
+   "Nejauc el caballo ar el cabello: el cabello ir mati."
+  ],
+  "check": "IZMEST: abas nozīmes latviski ir gandrīz viens vārds (zirgs, zirdziņš), pārpratuma nav.",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "caballo"
+     ],
+     "purple": [
+      "zirgs",
+      "šaha zirdziņu"
+     ]
+    },
+    {
+     "blue": [
+      "montar a caballo",
+      "ir a caballo"
+     ],
+     "purple": [
+      "zirgu"
+     ]
+    },
+    {
+     "blue": [
+      "los caballos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "caballo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Zirgs"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "caballo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zirgu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "caballos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Zirgi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "caballo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zirdziņu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "caballo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zirdziņš"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la yegua"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ķēve"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el burro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ēzelis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la torre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tornis"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mover",
+      "partida",
+      "ajedrez"
+     ],
+     "purple": [
+      "šaha zirdziņš",
+      "zirgs"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "montar a caballo"
+     ],
+     "purple": [
+      "zirgu"
+     ]
+    },
+    {
+     "blue": [
+      "el caballo",
+      "el cabello"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:487",
+  "level": "A1",
+  "es": "limpiar",
+  "type": "POLY",
+  "translation": "Tīrīt • Nozagt",
+  "forms": [
+   "limpiar",
+   "limpio",
+   "limpia",
+   "limpiamos",
+   "limpiado"
+  ],
+  "explanation": [
+   "Galvenā doma: limpiar ir tīrīt, bet sarunvalodā tas var nozīmēt arī nozagt — iztīrīt kādam kabatas.",
+   "Tīrīt var māju, kurpes, logus un zivis: limpiar la casa, limpiar el pescado.",
+   "Nozagt: aiz limpiar ir nauda vai vērtslieta, un ir pateikts, kam to nozaga — me han limpiado la cartera."
+  ],
+  "examples": [
+   {
+    "es": "Los sábados limpiamos la casa.",
+    "lv": "Sestdienās mēs tīrām māju."
+   },
+   {
+    "es": "Limpia la mesa con un trapo.",
+    "lv": "Notīri galdu ar lupatu."
+   },
+   {
+    "es": "¿Has limpiado tus zapatos?",
+    "lv": "Vai tu esi notīrījis savas kurpes?"
+   },
+   {
+    "es": "En el metro me han limpiado la cartera.",
+    "lv": "Metro man nozaga maku."
+   },
+   {
+    "es": "Le limpiaron el móvil en la playa.",
+    "lv": "Pludmalē viņam nozaga telefonu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "lavar",
+    "meaning": "mazgāt",
+    "example": "Lavo la ropa los lunes. – Es mazgāju veļu pirmdienās."
+   },
+   {
+    "word": "ensuciar",
+    "meaning": "nosmērēt",
+    "example": "No ensucies el suelo. – Nenosmērē grīdu."
+   },
+   {
+    "word": "robar",
+    "meaning": "zagt; aplaupīt",
+    "example": "Me han robado la bici. – Man nozaga velosipēdu."
+   }
+  ],
+  "tip": [
+   "Ja teikumā ir me, te, le un maks, telefons vai nauda, pārbaudi, vai nav domāts nozagt.",
+   "Īpašības vārds ir limpio — tīrs: un vaso limpio. Tāda pati ir forma yo limpio — es tīru."
+  ],
+  "important": [
+   "Neitrāls vārds par zādzību ir robar. Limpiar šajā nozīmē ir sarunvaloda.",
+   "Rokas un matus mazgā ar lavarse, bet zobus un degunu var arī limpiarse."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "limpiar"
+     ],
+     "purple": [
+      "tīrīt",
+      "nozagt"
+     ]
+    },
+    {
+     "blue": [
+      "limpiar la casa",
+      "limpiar el pescado"
+     ],
+     "purple": [
+      "Tīrīt"
+     ]
+    },
+    {
+     "blue": [
+      "limpiar",
+      "me han limpiado la cartera"
+     ],
+     "purple": [
+      "Nozagt"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "limpiamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tīrām"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Limpia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Notīri"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "limpiado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "notīrījis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "limpiado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nozaga"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "limpiaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nozaga"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "lavar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mazgāt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ensuciar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nosmērēt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "robar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zagt",
+       "aplaupīt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "me",
+      "te",
+      "le"
+     ],
+     "purple": [
+      "nozagt"
+     ]
+    },
+    {
+     "blue": [
+      "limpio",
+      "un vaso limpio",
+      "yo limpio"
+     ],
+     "purple": [
+      "tīru"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "robar",
+      "Limpiar"
+     ]
+    },
+    {
+     "blue": [
+      "lavarse",
+      "limpiarse"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:557",
+  "level": "A1",
+  "es": "cantar",
+  "type": "POLY",
+  "translation": "Dziedāt • Atzīties • Smirdēt",
+  "forms": [
+   "cantar",
+   "canta",
+   "cantan",
+   "cantó",
+   "cantamos"
+  ],
+  "explanation": [
+   "Galvenā doma: cantar ir dziedāt. Sarunvalodā tas ir arī atzīties policijai un smirdēt.",
+   "Dzied cilvēki un putni: el pájaro canta, el gallo canta.",
+   "Atzīties saka par noziedznieku, kurš visu izstāsta. Smirdēt parasti saka par kājām vai padusēm."
+  ],
+  "examples": [
+   {
+    "es": "Mi vecina canta en un coro.",
+    "lv": "Mana kaimiņiene dzied korī."
+   },
+   {
+    "es": "En la fiesta cantamos hasta la una.",
+    "lv": "Ballītē mēs dziedājām līdz vieniem."
+   },
+   {
+    "es": "El ladrón cantó en la comisaría.",
+    "lv": "Policijas iecirknī zaglis atzinās."
+   },
+   {
+    "es": "Quítate los calcetines, te cantan los pies.",
+    "lv": "Novelc zeķes, tev smird kājas."
+   },
+   {
+    "es": "Los pájaros cantan por la mañana.",
+    "lv": "Putni dzied no rīta."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la canción",
+    "meaning": "dziesma",
+    "example": "Me gusta esta canción. – Man patīk šī dziesma."
+   },
+   {
+    "word": "confesar",
+    "meaning": "atzīties",
+    "example": "Confesó su error. – Viņš atzina savu kļūdu."
+   },
+   {
+    "word": "oler",
+    "meaning": "smaržot; ost",
+    "example": "La cocina huele a café. – Virtuvē smaržo pēc kafijas."
+   }
+  ],
+  "tip": [
+   "Skaties, kas ir teikuma priekšmets: putns vai cilvēks dzied, zaglis policijā atzīstas, kājas smird.",
+   "En menos que canta un gallo nozīmē „vienā mirklī”."
+  ],
+  "important": [
+   "Atzīties un smirdēt ir tikai sarunvaloda. Neitrāli saka confesar un oler mal.",
+   "Lietvārds el cantar ir sena dziesma, bet parastu dziesmu sauc la canción."
+  ],
+  "check": "„dziedāšana” izņemta (el cantar ir dziesma, nevis dziedāšana); vietā „atzīties” (PONS 3. nozīme, sarunvaloda).",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cantar"
+     ],
+     "purple": [
+      "dziedāt",
+      "atzīties",
+      "smirdēt"
+     ]
+    },
+    {
+     "blue": [
+      "el pájaro canta",
+      "el gallo canta"
+     ],
+     "purple": [
+      "Dzied"
+     ]
+    },
+    {
+     "purple": [
+      "Atzīties",
+      "Smirdēt"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "canta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dzied"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cantamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dziedājām"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cantó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atzinās"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cantan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "smird"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cantan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dzied"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la canción"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dziesma"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "confesar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atzīties"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "oler"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "smaržot",
+       "ost"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "dzied",
+      "atzīstas",
+      "smird"
+     ]
+    },
+    {
+     "blue": [
+      "En menos que canta un gallo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "confesar",
+      "oler mal"
+     ],
+     "purple": [
+      "Atzīties",
+      "smirdēt"
+     ]
+    },
+    {
+     "blue": [
+      "el cantar",
+      "la canción"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:559",
+  "level": "A1",
+  "es": "así",
+  "type": "POLY",
+  "translation": "Tā • Šāds • Tātad",
+  "forms": [
+   "así"
+  ],
+  "explanation": [
+   "Galvenā doma: así ir tā, šādā veidā, bet aiz lietvārda tas ir šāds.",
+   "Šāds: una casa así — šāda māja. Así nemainās ne dzimtē, ne skaitlī.",
+   "Tātad vai tāpēc ir divi vārdi kopā: así que."
+  ],
+  "examples": [
+   {
+    "es": "Se hace así, mira.",
+    "lv": "To dara tā, skaties!"
+   },
+   {
+    "es": "No me hables así.",
+    "lv": "Nerunā ar mani tā."
+   },
+   {
+    "es": "Quiero un coche así.",
+    "lv": "Es gribu šādu mašīnu."
+   },
+   {
+    "es": "Así que tú eres el nuevo profesor.",
+    "lv": "Tātad tu esi jaunais skolotājs."
+   },
+   {
+    "es": "Está lloviendo, así que nos quedamos en casa.",
+    "lv": "Līst, tātad paliekam mājās."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "tan",
+    "meaning": "tik",
+    "example": "¡No corras tan rápido! – Neskrien tik ātri!"
+   },
+   {
+    "word": "por eso",
+    "meaning": "tāpēc",
+    "example": "Está enferma, por eso no viene. – Viņa ir slima, tāpēc nenāk."
+   },
+   {
+    "word": "como",
+    "meaning": "kā",
+    "example": "Canta como un pájaro. – Viņa dzied kā putns."
+   }
+  ],
+  "tip": [
+   "Aiz darbības vārda así ir tā, aiz lietvārda — šāds, kopā ar que — tātad.",
+   "Frāze así así nozīmē „tā nekas, viduvēji”."
+  ],
+  "important": [
+   "Raksti ar uzsvara zīmi: así, nevis „asi”.",
+   "„Šāda grāmata” ir un libro así: así stāv aiz lietvārda, nevis priekšā."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "así"
+     ],
+     "purple": [
+      "tā",
+      "šāds"
+     ]
+    },
+    {
+     "blue": [
+      "una casa así",
+      "Así"
+     ],
+     "purple": [
+      "Šāds",
+      "šāda"
+     ]
+    },
+    {
+     "blue": [
+      "así que"
+     ],
+     "purple": [
+      "Tātad"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "así"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "así"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "así"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "šādu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Así"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tātad"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "así"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tātad"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "tan"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tik"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "por eso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tāpēc"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "como"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kā"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "así",
+      "que"
+     ],
+     "purple": [
+      "tā",
+      "šāds",
+      "tātad"
+     ]
+    },
+    {
+     "blue": [
+      "así así"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "así"
+     ]
+    },
+    {
+     "blue": [
+      "un libro así",
+      "así"
+     ],
+     "purple": [
+      "Šāda"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:603",
+  "level": "A1",
+  "es": "la escalera",
+  "type": "POLY",
+  "translation": "Kāpnes • Trepes",
+  "forms": [
+   "escalera",
+   "escaleras"
+  ],
+  "explanation": [
+   "Galvenā doma: escalera ir kāpnes ēkā un arī pārnēsājamas trepes, ko pieslien pie sienas.",
+   "Ja vajag precizēt, pārnēsājamās trepes sauc la escalera de mano.",
+   "Par kāpnēm ēkā bieži saka daudzskaitlī: subir las escaleras."
+  ],
+  "examples": [
+   {
+    "es": "Sube por la escalera, el ascensor no funciona.",
+    "lv": "Kāp pa kāpnēm, lifts nedarbojas."
+   },
+   {
+    "es": "Los niños bajan las escaleras corriendo.",
+    "lv": "Bērni skriešus dodas lejā pa kāpnēm."
+   },
+   {
+    "es": "Necesito una escalera para cambiar la bombilla.",
+    "lv": "Man vajag trepes, lai nomainītu spuldzi."
+   },
+   {
+    "es": "Hay una escalera detrás del garaje.",
+    "lv": "Aiz garāžas ir trepes."
+   },
+   {
+    "es": "La escalera del edificio está limpia.",
+    "lv": "Ēkas kāpnes ir tīras."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el escalón",
+    "meaning": "pakāpiens",
+    "example": "Cuidado con el escalón. – Uzmanies, pakāpiens!"
+   },
+   {
+    "word": "el ascensor",
+    "meaning": "lifts",
+    "example": "El ascensor está ocupado. – Lifts ir aizņemts."
+   },
+   {
+    "word": "el piso",
+    "meaning": "stāvs; dzīvoklis",
+    "example": "Vivo en el tercer piso. – Es dzīvoju trešajā stāvā."
+   }
+  ],
+  "tip": [
+   "Ja escalera nes, pieslien vai atnes no garāžas, tās ir trepes, ja pa to iet uz stāvu — kāpnes.",
+   "La escalera mecánica ir eskalators."
+  ],
+  "important": [
+   "Latviski kāpnes ir tikai daudzskaitlī, bet spāniski vienas kāpnes ir una escalera.",
+   "Viens pakāpiens ir el escalón, nevis la escalera."
+  ],
+  "check": "IZMEST: „kāpnes” un „trepes” latviski ir gandrīz sinonīmi.",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "escalera"
+     ],
+     "purple": [
+      "kāpnes",
+      "trepes"
+     ]
+    },
+    {
+     "blue": [
+      "la escalera de mano"
+     ],
+     "purple": [
+      "trepes"
+     ]
+    },
+    {
+     "blue": [
+      "subir las escaleras"
+     ],
+     "purple": [
+      "kāpnēm"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "escalera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kāpnēm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escaleras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kāpnēm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escalera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "trepes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escalera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "trepes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escalera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kāpnes"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el escalón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pakāpiens"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el ascensor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lifts"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el piso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stāvs",
+       "dzīvoklis"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "escalera"
+     ],
+     "purple": [
+      "trepes",
+      "kāpnes"
+     ]
+    },
+    {
+     "blue": [
+      "La escalera mecánica"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "una escalera"
+     ],
+     "purple": [
+      "kāpnes"
+     ]
+    },
+    {
+     "blue": [
+      "el escalón",
+      "la escalera"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:614",
+  "level": "A1",
+  "es": "abajo",
+  "type": "POLY",
+  "translation": "Lejā • Nost ar",
+  "forms": [
+   "abajo"
+  ],
+  "explanation": [
+   "Galvenā doma: abajo ir lejā vai uz leju, bet protestos izsauciens ¡Abajo…! nozīmē „Nost ar …!”.",
+   "Lejā var būt vieta un virziens: está abajo — ir lejā, voy abajo — eju lejā.",
+   "Izsaucienā aiz abajo uzreiz ir lietvārds ar artikulu: ¡Abajo la guerra!"
+  ],
+  "examples": [
+   {
+    "es": "Te espero abajo, en la calle.",
+    "lv": "Es tevi gaidu lejā, uz ielas."
+   },
+   {
+    "es": "Los vecinos de abajo tienen un perro.",
+    "lv": "Lejas kaimiņiem ir suns."
+   },
+   {
+    "es": "Mira hacia abajo.",
+    "lv": "Paskaties uz leju."
+   },
+   {
+    "es": "¡Abajo el dictador!",
+    "lv": "Nost ar diktatoru!"
+   },
+   {
+    "es": "La gente grita: ¡abajo los impuestos!",
+    "lv": "Cilvēki kliedz: „Nost ar nodokļiem!”"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "arriba",
+    "meaning": "augšā",
+    "example": "El baño está arriba. – Vannasistaba ir augšā."
+   },
+   {
+    "word": "debajo de",
+    "meaning": "zem",
+    "example": "El gato está debajo de la cama. – Kaķis ir zem gultas."
+   },
+   {
+    "word": "bajo",
+    "meaning": "zems; zem",
+    "example": "La mesa es baja. – Galds ir zems."
+   }
+  ],
+  "tip": [
+   "Izsaukuma zīmes un lietvārds uzreiz aiz abajo rāda, ka doma ir „nost ar”.",
+   "Calle abajo ir pa ielu uz leju, boca abajo — uz vēdera."
+  ],
+  "important": [
+   "„Zem galda” ir debajo de la mesa, nevis „abajo la mesa”.",
+   "Pretstats izsaucienam ir ¡Viva! — „Lai dzīvo!”."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "abajo",
+      "¡Abajo…!"
+     ],
+     "purple": [
+      "lejā",
+      "Nost ar"
+     ]
+    },
+    {
+     "blue": [
+      "está abajo",
+      "voy abajo"
+     ],
+     "purple": [
+      "Lejā",
+      "lejā"
+     ]
+    },
+    {
+     "blue": [
+      "abajo",
+      "¡Abajo la guerra!"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "abajo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lejā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "abajo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Lejas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "abajo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "leju"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Abajo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nost ar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "abajo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nost ar"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "arriba"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "augšā"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "debajo de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zem"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "bajo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zems",
+       "zem"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "abajo"
+     ],
+     "purple": [
+      "nost ar"
+     ]
+    },
+    {
+     "blue": [
+      "Calle abajo",
+      "boca abajo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "debajo de la mesa"
+     ]
+    },
+    {
+     "blue": [
+      "¡Viva!"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:12",
+  "level": "A2",
+  "es": "desconectar",
+  "type": "POLY",
+  "translation": "Atslēgt • Atpūsties",
+  "forms": [
+   "desconectar",
+   "desconecta",
+   "desconecto",
+   "desconectado",
+   "desconectamos"
+  ],
+  "explanation": [
+   "Galvenā doma: desconectar ir atslēgt ierīci no strāvas vai tīkla, bet par cilvēku — atpūsties, nedomāt par darbu.",
+   "Atslēgt: aiz darbības vārda ir ierīce — desconectar el ordenador.",
+   "Atpūsties: vai nu bez papildinājuma, vai ar de — desconectar del trabajo."
+  ],
+  "examples": [
+   {
+    "es": "Desconecta la plancha antes de salir.",
+    "lv": "Pirms aizej, atslēdz gludekli."
+   },
+   {
+    "es": "El técnico ha desconectado la luz.",
+    "lv": "Tehniķis ir atslēdzis elektrību."
+   },
+   {
+    "es": "En vacaciones desconecto del trabajo.",
+    "lv": "Atvaļinājumā es atpūšos no darba."
+   },
+   {
+    "es": "Necesito desconectar unos días.",
+    "lv": "Man vajag dažas dienas atpūsties."
+   },
+   {
+    "es": "Los domingos desconectamos en el campo.",
+    "lv": "Svētdienās mēs atpūšamies laukos."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "apagar",
+    "meaning": "izslēgt; nodzēst",
+    "example": "Apaga la tele. – Izslēdz televizoru."
+   },
+   {
+    "word": "conectar",
+    "meaning": "pieslēgt",
+    "example": "Conecta el cable aquí. – Pieslēdz vadu šeit."
+   },
+   {
+    "word": "descansar",
+    "meaning": "atpūsties",
+    "example": "Descansa un poco. – Mazliet atpūties."
+   }
+  ],
+  "tip": [
+   "Paskaties, vai ir ierīce: ja ir, tas ir atslēgt, ja runa ir par cilvēku un darbu — atpūsties.",
+   "Priedēklis des- pagriež nozīmi otrādi: conectar — pieslēgt, desconectar — atslēgt."
+  ],
+  "important": [
+   "Lampu vai televizoru ar pogu parasti izslēdz ar apagar. Desconectar ir atvienot no strāvas vai tīkla.",
+   "Descansar ir jebkura atpūta, bet desconectar uzsver, ka aizmirsti par darbu un rūpēm."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "desconectar"
+     ],
+     "purple": [
+      "atslēgt",
+      "atpūsties"
+     ]
+    },
+    {
+     "blue": [
+      "desconectar el ordenador"
+     ],
+     "purple": [
+      "Atslēgt"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "desconectar del trabajo"
+     ],
+     "purple": [
+      "Atpūsties"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Desconecta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atslēdz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desconectado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atslēdzis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desconecto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atpūšos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desconectar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atpūsties"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desconectamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atpūšamies"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "apagar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "izslēgt",
+       "nodzēst"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "conectar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pieslēgt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "descansar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atpūsties"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "atslēgt",
+      "atpūsties"
+     ]
+    },
+    {
+     "blue": [
+      "des-",
+      "conectar",
+      "desconectar"
+     ],
+     "purple": [
+      "atslēgt"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "apagar",
+      "Desconectar"
+     ]
+    },
+    {
+     "blue": [
+      "Descansar",
+      "desconectar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:58",
+  "level": "A2",
+  "es": "la solicitud",
+  "type": "POLY",
+  "translation": "Iesniegums • Rūpība",
+  "forms": [
+   "solicitud",
+   "solicitudes"
+  ],
+  "explanation": [
+   "Galvenā doma: solicitud parasti ir iesniegums — oficiāls lūgums iestādei, skolai vai darba devējam.",
+   "Grāmatu valodā solicitud ir arī rūpība, gādīga attieksme. Visbiežāk tā ir frāzē con solicitud.",
+   "Vārds ir sieviešu dzimtē: la solicitud, daudzskaitlī las solicitudes."
+  ],
+  "examples": [
+   {
+    "es": "He enviado la solicitud de beca.",
+    "lv": "Esmu nosūtījis stipendijas iesniegumu."
+   },
+   {
+    "es": "Tiene que firmar la solicitud aquí.",
+    "lv": "Jums iesniegums jāparaksta šeit."
+   },
+   {
+    "es": "La universidad recibe muchas solicitudes.",
+    "lv": "Universitāte saņem daudz iesniegumu."
+   },
+   {
+    "es": "La enfermera cuida al enfermo con solicitud.",
+    "lv": "Medmāsa ar rūpību kopj slimnieku."
+   },
+   {
+    "es": "El camarero nos atendió con gran solicitud.",
+    "lv": "Viesmīlis mūs apkalpoja ar lielu rūpību."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el formulario",
+    "meaning": "veidlapa",
+    "example": "Rellene el formulario. – Aizpildiet veidlapu."
+   },
+   {
+    "word": "la petición",
+    "meaning": "lūgums",
+    "example": "Tengo una petición. – Man ir lūgums."
+   },
+   {
+    "word": "el cuidado",
+    "meaning": "rūpība; uzmanība",
+    "example": "Lo lava con cuidado. – Viņš to mazgā uzmanīgi."
+   }
+  ],
+  "tip": [
+   "Ar enviar, firmar un presentar tas ir iesniegums, aiz con — rūpība.",
+   "Internetā solicitud de amistad ir draudzības uzaicinājums."
+  ],
+  "important": [
+   "Pieteikties darbam ir solicitar un empleo, un pats pieteikums ir la solicitud.",
+   "Nozīmi rūpība sarunā dzirdēsi reti; ikdienā saka con cuidado vai con cariño."
+  ],
+  "check": "„centība” precizēta uz „rūpība” (PONS arī Gewissenhaftigkeit); nozīme ir grāmatnieciska, robežgadījums.",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "solicitud"
+     ],
+     "purple": [
+      "iesniegums"
+     ]
+    },
+    {
+     "blue": [
+      "solicitud",
+      "con solicitud"
+     ],
+     "purple": [
+      "rūpība"
+     ]
+    },
+    {
+     "blue": [
+      "la solicitud",
+      "las solicitudes"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "solicitud"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iesniegumu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "solicitud"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iesniegums"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "solicitudes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iesniegumu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "solicitud"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rūpību"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "solicitud"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rūpību"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el formulario"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "veidlapa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la petición"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lūgums"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cuidado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rūpība",
+       "uzmanība"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "enviar",
+      "firmar",
+      "presentar",
+      "con"
+     ],
+     "purple": [
+      "iesniegums",
+      "rūpība"
+     ]
+    },
+    {
+     "blue": [
+      "solicitud de amistad"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "solicitar un empleo",
+      "la solicitud"
+     ]
+    },
+    {
+     "blue": [
+      "con cuidado",
+      "con cariño"
+     ],
+     "purple": [
+      "rūpība"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:58",
+  "level": "A2",
+  "es": "la inscripción",
+  "type": "POLY",
+  "translation": "Reģistrācija • Uzraksts",
+  "forms": [
+   "inscripción",
+   "inscripciones"
+  ],
+  "explanation": [
+   "Galvenā doma: inscripción ir reģistrācija jeb pieteikšanās kursam vai sacensībām, bet uz akmens vai gredzena tas ir uzraksts.",
+   "Reģistrācija ir ar en: la inscripción en el curso.",
+   "Daudzskaitlī uzsvara zīme pazūd: la inscripción, las inscripciones."
+  ],
+  "examples": [
+   {
+    "es": "La inscripción en el curso es gratis.",
+    "lv": "Reģistrācija kursam ir bez maksas."
+   },
+   {
+    "es": "Las inscripciones terminan el viernes.",
+    "lv": "Reģistrācija beidzas piektdien."
+   },
+   {
+    "es": "En la piedra hay una inscripción en latín.",
+    "lv": "Uz akmens ir uzraksts latīņu valodā."
+   },
+   {
+    "es": "El anillo lleva una inscripción: «Para siempre».",
+    "lv": "Uz gredzena ir uzraksts „Uz mūžiem”."
+   },
+   {
+    "es": "Hay que pagar la inscripción antes del lunes.",
+    "lv": "Par reģistrāciju jāsamaksā līdz pirmdienai."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la matrícula",
+    "meaning": "uzņemšana mācību iestādē; auto numurs",
+    "example": "La matrícula del coche es nueva. – Automašīnas numurs ir jauns."
+   },
+   {
+    "word": "el letrero",
+    "meaning": "izkārtne, uzraksts",
+    "example": "El letrero dice «Abierto». – Uz izkārtnes rakstīts „Atvērts”."
+   },
+   {
+    "word": "la solicitud",
+    "meaning": "iesniegums",
+    "example": "La solicitud tiene dos páginas. – Iesniegums ir divas lappuses garš."
+   }
+  ],
+  "tip": [
+   "Ja ir curso, carrera vai pagar, tā ir reģistrācija, ja ir piedra, anillo vai tumba — uzraksts.",
+   "Darbības vārds ir inscribirse — pieteikties: Me inscribo en un curso de cocina."
+  ],
+  "important": [
+   "Uzraksts šeit ir iegravēts vai iekalts. Veikala izkārtne ir el letrero.",
+   "Pieteikties kursam ir inscribirse en un curso, nevis „inscribirse para un curso”."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "inscripción"
+     ],
+     "purple": [
+      "reģistrācija",
+      "uzraksts"
+     ]
+    },
+    {
+     "blue": [
+      "en",
+      "la inscripción en el curso"
+     ],
+     "purple": [
+      "Reģistrācija"
+     ]
+    },
+    {
+     "blue": [
+      "la inscripción",
+      "las inscripciones"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "inscripción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Reģistrācija"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "inscripciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Reģistrācija"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "inscripción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uzraksts"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "inscripción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uzraksts"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "inscripción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "reģistrāciju"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la matrícula"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uzņemšana mācību iestādē",
+       "auto numurs"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el letrero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "izkārtne, uzraksts"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la solicitud"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "iesniegums"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "curso",
+      "carrera",
+      "pagar",
+      "piedra",
+      "anillo",
+      "tumba"
+     ],
+     "purple": [
+      "reģistrācija",
+      "uzraksts"
+     ]
+    },
+    {
+     "blue": [
+      "inscribirse",
+      "Me inscribo en un curso de cocina."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el letrero"
+     ],
+     "purple": [
+      "Uzraksts"
+     ]
+    },
+    {
+     "blue": [
+      "inscribirse en un curso"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:61",
+  "level": "A2",
+  "es": "la disposición",
+  "type": "POLY",
+  "translation": "Izkārtojums • Gatavība • Rīcība",
+  "forms": [
+   "disposición"
+  ],
+  "explanation": [
+   "Galvenā doma: disposición ir lietu izkārtojums, cilvēka gatavība kaut ko darīt un arī rīcība frāzē „tavā rīcībā”.",
+   "Gatavība ir ar para vai frāzē estar en disposición de — būt gatavam kaut ko darīt.",
+   "„Tavā rīcībā” ir a tu disposición, „jūsu rīcībā” — a su disposición."
+  ],
+  "examples": [
+   {
+    "es": "Me gusta la disposición de los muebles.",
+    "lv": "Man patīk mēbeļu izkārtojums."
+   },
+   {
+    "es": "Vamos a cambiar la disposición de las mesas.",
+    "lv": "Mēs mainīsim galdu izkārtojumu."
+   },
+   {
+    "es": "Tiene buena disposición para aprender.",
+    "lv": "Viņam ir liela gatavība mācīties."
+   },
+   {
+    "es": "Estoy a tu disposición toda la tarde.",
+    "lv": "Esmu tavā rīcībā visu pēcpusdienu."
+   },
+   {
+    "es": "El hotel pone bicicletas a disposición de los clientes.",
+    "lv": "Viesnīca nodod klientu rīcībā velosipēdus."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el orden",
+    "meaning": "kārtība; secība",
+    "example": "Los libros están en orden alfabético. – Grāmatas ir alfabēta secībā."
+   },
+   {
+    "word": "la distribución",
+    "meaning": "sadalījums",
+    "example": "La distribución del piso es buena. – Dzīvokļa plānojums ir labs."
+   },
+   {
+    "word": "dispuesto",
+    "meaning": "gatavs",
+    "example": "Estoy dispuesto a ayudarte. – Esmu gatavs tev palīdzēt."
+   }
+  ],
+  "tip": [
+   "Ja ir mēbeles vai telpas, tas ir izkārtojums, ja ir cilvēks un darbs — gatavība, ja priekšā ir a — rīcība.",
+   "Darbības vārds disponer de nozīmē, ka kaut kas ir tavā rīcībā: Disponemos de poco tiempo."
+  ],
+  "important": [
+   "Rīcība šeit nav darbošanās, bet iespēja kaut ko izmantot. Darbība ir la acción.",
+   "Juridiskā tekstā una disposición ir noteikums: las disposiciones de la ley — likuma noteikumi."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "disposición"
+     ],
+     "purple": [
+      "izkārtojums",
+      "gatavība",
+      "rīcība",
+      "rīcībā"
+     ]
+    },
+    {
+     "blue": [
+      "para",
+      "estar en disposición de"
+     ],
+     "purple": [
+      "Gatavība"
+     ]
+    },
+    {
+     "blue": [
+      "a tu disposición",
+      "a su disposición"
+     ],
+     "purple": [
+      "rīcībā"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "disposición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izkārtojums"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "disposición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izkārtojumu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "disposición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gatavība"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "disposición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rīcībā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "disposición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rīcībā"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el orden"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kārtība",
+       "secība"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la distribución"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sadalījums"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "dispuesto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gatavs"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a"
+     ],
+     "purple": [
+      "izkārtojums",
+      "gatavība",
+      "rīcība"
+     ]
+    },
+    {
+     "blue": [
+      "disponer de",
+      "Disponemos de poco tiempo."
+     ],
+     "purple": [
+      "rīcībā"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la acción"
+     ],
+     "purple": [
+      "Rīcība"
+     ]
+    },
+    {
+     "blue": [
+      "una disposición",
+      "las disposiciones de la ley"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:72",
+  "level": "A2",
+  "es": "la presencia",
+  "type": "POLY",
+  "translation": "Klātbūtne • Izskats",
+  "forms": [
+   "presencia"
+  ],
+  "explanation": [
+   "Galvenā doma: presencia ir klātbūtne — kāds vai kaut kas ir šeit, bet par cilvēku tas var būt arī izskats.",
+   "Klātbūtne: la presencia de un cilvēks vai lieta. „Kāda klātbūtnē” ir en presencia de.",
+   "Izskats visbiežāk ir frāzē buena presencia — kopts, patīkams izskats."
+  ],
+  "examples": [
+   {
+    "es": "Su presencia me tranquiliza.",
+    "lv": "Viņas klātbūtne mani nomierina."
+   },
+   {
+    "es": "Firmaron el contrato en presencia de un abogado.",
+    "lv": "Viņi parakstīja līgumu advokāta klātbūtnē."
+   },
+   {
+    "es": "Han notado la presencia de gas en la cocina.",
+    "lv": "Virtuvē ir pamanīta gāzes klātbūtne."
+   },
+   {
+    "es": "Buscamos un camarero con buena presencia.",
+    "lv": "Meklējam viesmīli ar patīkamu izskatu."
+   },
+   {
+    "es": "El nuevo director tiene muy buena presencia.",
+    "lv": "Jaunajam direktoram ir ļoti kopts izskats."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la ausencia",
+    "meaning": "prombūtne",
+    "example": "Nadie notó su ausencia. – Neviens nepamanīja viņa prombūtni."
+   },
+   {
+    "word": "el aspecto",
+    "meaning": "izskats",
+    "example": "Tienes buen aspecto hoy. – Tu šodien labi izskaties."
+   },
+   {
+    "word": "presente",
+    "meaning": "klātesošs",
+    "example": "Todos los alumnos están presentes. – Visi skolēni ir klāt."
+   }
+  ],
+  "tip": [
+   "Ja priekšā ir buena vai mala un runa ir par cilvēku, tas ir izskats, citādi — klātbūtne.",
+   "Darba sludinājumos buena presencia ir ļoti bieža frāze."
+  ],
+  "important": [
+   "Par veselīgu vai nogurušu izskatu saka el aspecto: tienes mal aspecto.",
+   "Nejauc ar el presente: tā ir tagadne."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "presencia"
+     ],
+     "purple": [
+      "klātbūtne",
+      "izskats"
+     ]
+    },
+    {
+     "blue": [
+      "la presencia de",
+      "en presencia de"
+     ],
+     "purple": [
+      "Klātbūtne",
+      "klātbūtnē"
+     ]
+    },
+    {
+     "blue": [
+      "buena presencia"
+     ],
+     "purple": [
+      "Izskats",
+      "izskats"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "presencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "klātbūtne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "presencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "klātbūtnē"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "presencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "klātbūtne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "presencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izskatu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "presencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izskats"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la ausencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "prombūtne"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el aspecto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "izskats"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "presente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "klātesošs"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "buena",
+      "mala"
+     ],
+     "purple": [
+      "izskats",
+      "klātbūtne"
+     ]
+    },
+    {
+     "blue": [
+      "buena presencia"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el aspecto",
+      "tienes mal aspecto"
+     ],
+     "purple": [
+      "izskatu"
+     ]
+    },
+    {
+     "blue": [
+      "el presente"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:77",
+  "level": "A2",
+  "es": "el aparato",
+  "type": "POLY",
+  "translation": "Aparāts • Breketes • Orgānu sistēma",
+  "forms": [
+   "aparato",
+   "aparatos"
+  ],
+  "explanation": [
+   "Galvenā doma: aparato ir aparāts, ierīce, bet mutē tās ir breketes un ķermenī — orgānu sistēma.",
+   "Breketes pilnā vārdā ir el aparato de ortodoncia, bet sarunā pietiek ar aparato: llevar aparato.",
+   "Orgānu sistēmu precizē īpašības vārds: el aparato digestivo — gremošanas sistēma."
+  ],
+  "examples": [
+   {
+    "es": "Este aparato mide la temperatura.",
+    "lv": "Šis aparāts mēra temperatūru."
+   },
+   {
+    "es": "En la cocina hay muchos aparatos eléctricos.",
+    "lv": "Virtuvē ir daudz elektrisko ierīču."
+   },
+   {
+    "es": "Mi hermana lleva aparato en los dientes.",
+    "lv": "Manai māsai ir breketes."
+   },
+   {
+    "es": "El estómago es parte del aparato digestivo.",
+    "lv": "Kuņģis ir daļa no gremošanas sistēmas."
+   },
+   {
+    "es": "El humo daña el aparato respiratorio.",
+    "lv": "Dūmi kaitē elpošanas sistēmai."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la máquina",
+    "meaning": "mašīna; automāts",
+    "example": "La máquina de café está rota. – Kafijas automāts ir sabojājies."
+   },
+   {
+    "word": "la herramienta",
+    "meaning": "darbarīks",
+    "example": "Guarda las herramientas en la caja. – Noliec darbarīkus kastē."
+   },
+   {
+    "word": "el sistema",
+    "meaning": "sistēma",
+    "example": "El sistema funciona bien. – Sistēma darbojas labi."
+   }
+  ],
+  "tip": [
+   "Ar dientes vai llevar tās parasti ir breketes, ar digestivo un respiratorio — orgānu sistēma, citādi — aparāts.",
+   "Pa tālruni ¿Quién está al aparato? nozīmē „Kas runā?”."
+  ],
+  "important": [
+   "Nervu sistēma ir el sistema nervioso, nevis „el aparato nervioso”.",
+   "Breketes spāniski šajā frāzē ir vienskaitlī: llevo aparato."
+  ],
+  "check": "„ierīce, aprīkojums” apvienots ar „aparāts” (sinonīmi); pievienotas „breketes” (PONS 4: aparato de ortodoncia).",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "aparato"
+     ],
+     "purple": [
+      "aparāts",
+      "breketes",
+      "orgānu sistēma"
+     ]
+    },
+    {
+     "blue": [
+      "el aparato de ortodoncia",
+      "aparato",
+      "llevar aparato"
+     ],
+     "purple": [
+      "Breketes"
+     ]
+    },
+    {
+     "blue": [
+      "el aparato digestivo"
+     ],
+     "purple": [
+      "Orgānu sistēmu",
+      "sistēma"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "aparato"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aparāts"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aparatos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ierīču"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aparato"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "breketes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aparato"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sistēmas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aparato"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sistēmai"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la máquina"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mašīna",
+       "automāts"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la herramienta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "darbarīks"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el sistema"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sistēma"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "dientes",
+      "llevar",
+      "digestivo",
+      "respiratorio"
+     ],
+     "purple": [
+      "breketes",
+      "orgānu sistēma",
+      "aparāts"
+     ]
+    },
+    {
+     "blue": [
+      "¿Quién está al aparato?"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el sistema nervioso"
+     ]
+    },
+    {
+     "blue": [
+      "llevo aparato"
+     ],
+     "purple": [
+      "Breketes"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:87",
+  "level": "A2",
+  "es": "la manga",
+  "type": "POLY",
+  "translation": "Piedurkne • Konditorejas maisiņš",
+  "forms": [
+   "manga",
+   "mangas"
+  ],
+  "explanation": [
+   "Galvenā doma: manga ir apģērba piedurkne, bet virtuvē manga pastelera ir konditorejas maisiņš krēmam.",
+   "Piedurknes garumu pasaka ar de: de manga corta — ar īsām piedurknēm, de manga larga — ar garām.",
+   "Konditorejas maisiņu var saukt arī īsi — la manga, ja runa ir par kūkām."
+  ],
+  "examples": [
+   {
+    "es": "La camisa tiene las mangas largas.",
+    "lv": "Kreklam ir garas piedurknes."
+   },
+   {
+    "es": "En verano llevo ropa de manga corta.",
+    "lv": "Vasarā es valkāju apģērbu ar īsām piedurknēm."
+   },
+   {
+    "es": "Tienes una mancha en la manga.",
+    "lv": "Tev uz piedurknes ir traips."
+   },
+   {
+    "es": "Pon la crema en la manga pastelera.",
+    "lv": "Ieliec krēmu konditorejas maisiņā."
+   },
+   {
+    "es": "Decoro la tarta con una manga.",
+    "lv": "Es rotāju torti ar konditorejas maisiņu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el cuello",
+    "meaning": "apkakle; kakls",
+    "example": "El cuello de la camisa está sucio. – Krekla apkakle ir netīra."
+   },
+   {
+    "word": "el bolsillo",
+    "meaning": "kabata",
+    "example": "Tengo las llaves en el bolsillo. – Atslēgas ir man kabatā."
+   },
+   {
+    "word": "la manguera",
+    "meaning": "šļūtene",
+    "example": "Riego el jardín con la manguera. – Es laistu dārzu ar šļūteni."
+   }
+  ],
+  "tip": [
+   "Ja blakus ir camisa, corta vai larga, tā ir piedurkne, ja ir crema vai tarta — konditorejas maisiņš.",
+   "Sacarse algo de la manga nozīmē kaut ko izdomāt uz vietas, burtiski — izvilkt no piedurknes."
+  ],
+  "important": [
+   "Latviski krekls ir „ar īsām piedurknēm”, bet spāniski lieto vienskaitli: una camisa de manga corta.",
+   "Dārza šļūtene parasti ir la manguera, nevis la manga."
+  ],
+  "check": "„šļūtene” nomainīta uz „konditorejas maisiņš” (PONS 5, ikdienā dzīvāka); šļūtene parasti ir la manguera.",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "manga",
+      "manga pastelera"
+     ],
+     "purple": [
+      "piedurkne",
+      "konditorejas maisiņš"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "de manga corta",
+      "de manga larga"
+     ],
+     "purple": [
+      "Piedurknes",
+      "piedurknēm"
+     ]
+    },
+    {
+     "blue": [
+      "la manga"
+     ],
+     "purple": [
+      "Konditorejas maisiņu"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "mangas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "piedurknes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manga"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "piedurknēm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manga"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "piedurknes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manga"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "konditorejas maisiņā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manga"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "konditorejas maisiņu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el cuello"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "apkakle",
+       "kakls"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el bolsillo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kabata"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la manguera"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "šļūtene"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "camisa",
+      "corta",
+      "larga",
+      "crema",
+      "tarta"
+     ],
+     "purple": [
+      "piedurkne",
+      "konditorejas maisiņš"
+     ]
+    },
+    {
+     "blue": [
+      "Sacarse algo de la manga"
+     ],
+     "purple": [
+      "piedurknes"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "una camisa de manga corta"
+     ],
+     "purple": [
+      "piedurknēm"
+     ]
+    },
+    {
+     "blue": [
+      "la manguera",
+      "la manga"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:96",
+  "level": "A2",
+  "es": "el aliento",
+  "type": "POLY",
+  "translation": "Elpa • Uzmundrinājums",
+  "forms": [
+   "aliento"
+  ],
+  "explanation": [
+   "Galvenā doma: aliento ir elpa, bet pārnestā nozīmē tas ir uzmundrinājums, kas dod spēku.",
+   "Par elpu: mal aliento — slikta elpa, sin aliento — aizelsies, bez elpas.",
+   "Par uzmundrinājumu: dar aliento a alguien — kādu uzmundrināt, palabras de aliento — uzmundrinājuma vārdi."
+  ],
+  "examples": [
+   {
+    "es": "Subí corriendo y llegué sin aliento.",
+    "lv": "Es uzskrēju augšā un ierados bez elpas."
+   },
+   {
+    "es": "El ajo da mal aliento.",
+    "lv": "No ķiplokiem ir slikta elpa."
+   },
+   {
+    "es": "Para un momento y toma aliento.",
+    "lv": "Uz brīdi apstājies un ievelc elpu."
+   },
+   {
+    "es": "Sus palabras me dieron aliento.",
+    "lv": "Viņas vārdi man bija uzmundrinājums."
+   },
+   {
+    "es": "El público da aliento a los jugadores.",
+    "lv": "Skatītāji sniedz spēlētājiem uzmundrinājumu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la respiración",
+    "meaning": "elpošana",
+    "example": "La respiración del bebé es tranquila. – Mazuļa elpošana ir mierīga."
+   },
+   {
+    "word": "el ánimo",
+    "meaning": "garastāvoklis; drosme",
+    "example": "Hoy está de buen ánimo. – Šodien viņš ir labā garastāvoklī."
+   },
+   {
+    "word": "respirar",
+    "meaning": "elpot",
+    "example": "Respira por la nariz. – Elpo caur degunu."
+   }
+  ],
+  "tip": [
+   "Ja kāds aliento dod otram (dar aliento a), tas ir uzmundrinājums, ja to ievelk vai zaudē — elpa.",
+   "Frāze quitar el aliento nozīmē aizraut elpu: Esta vista quita el aliento."
+  ],
+  "important": [
+   "„Uzmundrināt draugu” ikdienā biežāk ir dar ánimos vai animar, un līdzjutēji sauc ¡Ánimo!, nevis „¡Aliento!”.",
+   "„Bez elpas” ir sin aliento, bez artikula."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "aliento"
+     ],
+     "purple": [
+      "elpa",
+      "uzmundrinājums"
+     ]
+    },
+    {
+     "blue": [
+      "mal aliento",
+      "sin aliento"
+     ],
+     "purple": [
+      "elpu",
+      "elpa",
+      "elpas"
+     ]
+    },
+    {
+     "blue": [
+      "dar aliento a alguien",
+      "palabras de aliento"
+     ],
+     "purple": [
+      "uzmundrinājumu",
+      "uzmundrinājuma"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "aliento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "elpas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aliento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "elpa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aliento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "elpu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aliento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uzmundrinājums"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aliento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uzmundrinājumu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la respiración"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "elpošana"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el ánimo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "garastāvoklis",
+       "drosme"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "respirar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "elpot"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "aliento",
+      "dar aliento a"
+     ],
+     "purple": [
+      "uzmundrinājums",
+      "elpa"
+     ]
+    },
+    {
+     "blue": [
+      "quitar el aliento",
+      "Esta vista quita el aliento."
+     ],
+     "purple": [
+      "elpu"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "dar ánimos",
+      "animar",
+      "¡Ánimo!"
+     ]
+    },
+    {
+     "blue": [
+      "sin aliento"
+     ],
+     "purple": [
+      "elpas"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:110",
+  "level": "A2",
+  "es": "la estancia",
+  "type": "POLY",
+  "translation": "Uzturēšanās • Istaba",
+  "forms": [
+   "estancia",
+   "estancias"
+  ],
+  "explanation": [
+   "Galvenā doma: estancia ir uzturēšanās kādā vietā, bet ēkas aprakstā tā ir istaba, parasti liela.",
+   "Uzturēšanās ir ar en un laiku: una estancia de tres días en Granada.",
+   "Istabas nozīme ir grāmatu valodā, piļu un māju aprakstos."
+  ],
+  "examples": [
+   {
+    "es": "Le deseamos una feliz estancia en nuestro hotel.",
+    "lv": "Novēlam jums patīkamu uzturēšanos mūsu viesnīcā."
+   },
+   {
+    "es": "Mi estancia en Londres duró dos meses.",
+    "lv": "Mana uzturēšanās Londonā ilga divus mēnešus."
+   },
+   {
+    "es": "El precio incluye una estancia de tres noches.",
+    "lv": "Cenā ir iekļauta trīs nakšu uzturēšanās."
+   },
+   {
+    "es": "El palacio tiene cuarenta estancias.",
+    "lv": "Pilī ir četrdesmit istabu."
+   },
+   {
+    "es": "El salón es la estancia más grande de la casa.",
+    "lv": "Viesistaba ir lielākā istaba mājā."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la habitación",
+    "meaning": "istaba; viesnīcas numurs",
+    "example": "La habitación tiene balcón. – Istabai ir balkons."
+   },
+   {
+    "word": "la visita",
+    "meaning": "apmeklējums; ciemošanās",
+    "example": "La visita al museo dura una hora. – Muzeja apmeklējums ilgst stundu."
+   },
+   {
+    "word": "la estación",
+    "meaning": "stacija; gadalaiks",
+    "example": "La estación de tren está lejos. – Dzelzceļa stacija ir tālu."
+   }
+  ],
+  "tip": [
+   "Ja ir durante, días vai noches, tā ir uzturēšanās, ja runā par māju vai pili — istaba.",
+   "Vārds ir radniecīgs ar estar — atrasties, būt."
+  ],
+  "important": [
+   "Ikdienā istaba ir la habitación vai el cuarto; estancia skan svinīgāk.",
+   "Nejauc la estancia ar la estación: tie ir dažādi vārdi."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "estancia"
+     ],
+     "purple": [
+      "uzturēšanās",
+      "istaba"
+     ]
+    },
+    {
+     "blue": [
+      "en",
+      "una estancia de tres días en Granada"
+     ],
+     "purple": [
+      "Uzturēšanās"
+     ]
+    },
+    {
+     "purple": [
+      "Istabas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "estancia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uzturēšanos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estancia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uzturēšanās"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estancia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uzturēšanās"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estancias"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "istabu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estancia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "istaba"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la habitación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "istaba",
+       "viesnīcas numurs"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la visita"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "apmeklējums",
+       "ciemošanās"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la estación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stacija",
+       "gadalaiks"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "durante",
+      "días",
+      "noches"
+     ],
+     "purple": [
+      "uzturēšanās",
+      "istaba"
+     ]
+    },
+    {
+     "blue": [
+      "estar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la habitación",
+      "el cuarto",
+      "estancia"
+     ],
+     "purple": [
+      "istaba"
+     ]
+    },
+    {
+     "blue": [
+      "la estancia",
+      "la estación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:131",
+  "level": "A2",
+  "es": "animar",
+  "type": "POLY",
+  "translation": "Uzmundrināt • Mudināt • Padarīt dzīvāku",
+  "forms": [
+   "animar",
+   "anima",
+   "animan",
+   "animó",
+   "animarse",
+   "animas"
+  ],
+  "explanation": [
+   "Galvenā doma: animar ir uzmundrināt skumju cilvēku, mudināt kaut ko darīt un arī padarīt dzīvāku vietu vai ballīti.",
+   "Mudināt ir animar a alguien a un darbības vārds: me animó a estudiar.",
+   "Forma animarse nozīmē saņemties vai piekrist: ¿Te animas? — Vai piedalīsies?"
+  ],
+  "examples": [
+   {
+    "es": "Está triste, vamos a animarla.",
+    "lv": "Viņa ir bēdīga, iesim viņu uzmundrināt."
+   },
+   {
+    "es": "Mis amigos siempre me animan.",
+    "lv": "Mani draugi mani vienmēr uzmundrina."
+   },
+   {
+    "es": "Mi profesora me animó a escribir.",
+    "lv": "Mana skolotāja mani mudināja rakstīt."
+   },
+   {
+    "es": "La música anima la fiesta.",
+    "lv": "Mūzika padara ballīti dzīvāku."
+   },
+   {
+    "es": "Las flores animan mucho el salón.",
+    "lv": "Ziedi padara viesistabu daudz dzīvāku."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "alegrar",
+    "meaning": "iepriecināt",
+    "example": "Tu carta me alegra mucho. – Tava vēstule mani ļoti iepriecina."
+   },
+   {
+    "word": "desanimar",
+    "meaning": "atņemt drosmi",
+    "example": "No dejes que te desanime. – Neļauj viņam atņemt tev drosmi."
+   },
+   {
+    "word": "apoyar",
+    "meaning": "atbalstīt",
+    "example": "Mis padres me apoyan. – Vecāki mani atbalsta."
+   }
+  ],
+  "tip": [
+   "Bēdīgu cilvēku uzmundrina; ja seko a un darbības vārds, tas ir mudināt; ja aiz animar ir ballīte vai telpa — padarīt dzīvāku.",
+   "Līdzjutējus un draugus uzmundrina ar ¡Ánimo! — „Turies!”."
+  ],
+  "important": [
+   "Pirms darbības vārda neaizmirsti a: me anima a cantar, nevis „me anima cantar”.",
+   "Animado par vietu vai ballīti nozīmē „dzīvs, jautrs”: una calle animada."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "animar"
+     ],
+     "purple": [
+      "uzmundrināt",
+      "mudināt",
+      "padarīt dzīvāku"
+     ]
+    },
+    {
+     "blue": [
+      "animar a alguien a",
+      "me animó a estudiar"
+     ],
+     "purple": [
+      "Mudināt"
+     ]
+    },
+    {
+     "blue": [
+      "animarse",
+      "¿Te animas?"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "animarla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uzmundrināt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "animan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uzmundrina"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "animó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mudināja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anima"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "padara",
+       "dzīvāku"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "animan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "padara",
+       "dzīvāku"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "alegrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "iepriecināt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "desanimar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atņemt drosmi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "apoyar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atbalstīt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a",
+      "animar"
+     ],
+     "purple": [
+      "uzmundrina",
+      "mudināt",
+      "padarīt dzīvāku"
+     ]
+    },
+    {
+     "blue": [
+      "¡Ánimo!"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "a",
+      "me anima a cantar"
+     ]
+    },
+    {
+     "blue": [
+      "Animado",
+      "una calle animada"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:174",
+  "level": "A2",
+  "es": "automático",
+  "type": "POLY",
+  "translation": "Automātisks • Spiedpoga",
+  "forms": [
+   "automático",
+   "automática",
+   "automáticos",
+   "automáticas"
+  ],
+  "explanation": [
+   "Galvenā doma: automático ir automātisks, bet kā lietvārds el automático ir apģērba spiedpoga.",
+   "Automātisks stāv aiz lietvārda un saskaņojas ar to: la puerta automática, los coches automáticos.",
+   "Spiedpogai ir artikuls: un automático, los automáticos."
+  ],
+  "examples": [
+   {
+    "es": "La puerta es automática.",
+    "lv": "Durvis ir automātiskas."
+   },
+   {
+    "es": "Prefiero un coche automático.",
+    "lv": "Man labāk patīk automātiskā mašīna."
+   },
+   {
+    "es": "Las luces automáticas gastan menos.",
+    "lv": "Automātiskais apgaismojums patērē mazāk."
+   },
+   {
+    "es": "La chaqueta se cierra con automáticos.",
+    "lv": "Jaka ir aiztaisāma ar spiedpogām."
+   },
+   {
+    "es": "Se me ha roto un automático del abrigo.",
+    "lv": "Man mētelim salūza spiedpoga."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "manual",
+    "meaning": "ar rokām darbināms",
+    "example": "Es una máquina manual. – Tā ir ar roku darbināma mašīna."
+   },
+   {
+    "word": "el botón",
+    "meaning": "poga",
+    "example": "Me falta un botón en la camisa. – Man kreklam trūkst pogas."
+   },
+   {
+    "word": "la cremallera",
+    "meaning": "rāvējslēdzējs",
+    "example": "Sube la cremallera. – Aizvelc rāvējslēdzēju."
+   }
+  ],
+  "tip": [
+   "Ja vārds stāv aiz lietas nosaukuma, tas ir automātisks, ja priekšā ir un vai los un runa ir par drēbēm — spiedpoga.",
+   "No šī vārda ir automáticamente — automātiski."
+  ],
+  "important": [
+   "Spiedpoga ir tikai apģērbam un somām. Poga, ko nospiež ierīcē, ir el botón.",
+   "Uzsvara zīme ir uz á: automático, automática."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "automático",
+      "el automático"
+     ],
+     "purple": [
+      "automātisks",
+      "spiedpoga"
+     ]
+    },
+    {
+     "blue": [
+      "la puerta automática",
+      "los coches automáticos"
+     ],
+     "purple": [
+      "Automātisks"
+     ]
+    },
+    {
+     "blue": [
+      "un automático",
+      "los automáticos"
+     ],
+     "purple": [
+      "Spiedpogai"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "automática"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "automātiskas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "automático"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "automātiskā"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "automáticas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Automātiskais"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "automáticos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "spiedpogām"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "automático"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "spiedpoga"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "manual"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ar rokām darbināms"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el botón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "poga"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la cremallera"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rāvējslēdzējs"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "un",
+      "los"
+     ],
+     "purple": [
+      "automātisks",
+      "spiedpoga"
+     ]
+    },
+    {
+     "blue": [
+      "automáticamente"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el botón"
+     ],
+     "purple": [
+      "Spiedpoga"
+     ]
+    },
+    {
+     "blue": [
+      "á",
+      "automático",
+      "automática"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:218",
+  "level": "A2",
+  "es": "acompañar",
+  "type": "POLY",
+  "translation": "Pavadīt • Pievienot",
+  "forms": [
+   "acompañar",
+   "acompaño",
+   "acompaña",
+   "acompañas",
+   "acompañan"
+  ],
+  "explanation": [
+   "Galvenā doma: acompañar ir pavadīt cilvēku, bet vēstulē vai iesniegumā tas ir pievienot dokumentu.",
+   "Pavadīt: aiz darbības vārda ir cilvēks ar a — acompañar a un amigo.",
+   "Pievienot: aiz darbības vārda ir papīri — acompañar una copia, acompañar los documentos."
+  ],
+  "examples": [
+   {
+    "es": "Te acompaño a la parada.",
+    "lv": "Es tevi pavadīšu līdz pieturai."
+   },
+   {
+    "es": "¿Me acompañas al médico?",
+    "lv": "Vai tu mani pavadīsi pie ārsta?"
+   },
+   {
+    "es": "Mi perro me acompaña a todas partes.",
+    "lv": "Mans suns mani pavada visur."
+   },
+   {
+    "es": "Tiene que acompañar una copia del pasaporte.",
+    "lv": "Jums jāpievieno pases kopija."
+   },
+   {
+    "es": "A la carta le acompañan dos fotos.",
+    "lv": "Vēstulei ir pievienotas divas fotogrāfijas."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "seguir",
+    "meaning": "sekot; turpināt",
+    "example": "El gato me sigue. – Kaķis man seko."
+   },
+   {
+    "word": "adjuntar",
+    "meaning": "pievienot (failu, dokumentu)",
+    "example": "Adjunto el archivo. – Pievienoju failu."
+   },
+   {
+    "word": "recoger",
+    "meaning": "savākt; aizbraukt pakaļ",
+    "example": "Recojo a los niños a las cinco. – Es aizbraucu pakaļ bērniem piecos."
+   }
+  ],
+  "tip": [
+   "Ja papildinājums ir cilvēks, tas ir pavadīt, ja documento, copia vai foto — pievienot.",
+   "Te acompaño en el sentimiento saka bērēs: „Izsaku līdzjūtību.”"
+  ],
+  "important": [
+   "E-pastam failu parasti pievieno ar adjuntar. Acompañar šajā nozīmē ir oficiālāks.",
+   "Pavadīt laiku ir pasar el tiempo, nevis acompañar."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "acompañar"
+     ],
+     "purple": [
+      "pavadīt",
+      "pievienot"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "acompañar a un amigo"
+     ],
+     "purple": [
+      "Pavadīt"
+     ]
+    },
+    {
+     "blue": [
+      "acompañar una copia",
+      "acompañar los documentos"
+     ],
+     "purple": [
+      "Pievienot"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "acompaño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pavadīšu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acompañas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pavadīsi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acompaña"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pavada"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acompañar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jāpievieno"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acompañan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pievienotas"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "seguir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sekot",
+       "turpināt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "adjuntar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pievienot (failu, dokumentu)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "recoger"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "savākt",
+       "aizbraukt pakaļ"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "documento",
+      "copia",
+      "foto"
+     ],
+     "purple": [
+      "pavadīt",
+      "pievienot"
+     ]
+    },
+    {
+     "blue": [
+      "Te acompaño en el sentimiento"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "adjuntar",
+      "Acompañar"
+     ],
+     "purple": [
+      "pievieno"
+     ]
+    },
+    {
+     "blue": [
+      "pasar el tiempo",
+      "acompañar"
+     ],
+     "purple": [
+      "Pavadīt"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:232",
+  "level": "A2",
+  "es": "cómodo",
+  "type": "POLY",
+  "translation": "Ērts • Kūtrs",
+  "forms": [
+   "cómodo",
+   "cómoda",
+   "cómodos"
+  ],
+  "explanation": [
+   "Galvenā doma: cómodo par lietu ir ērts, bet par cilvēku ar ser tas ir kūtrs — tāds, kurš nevēlas piepūlēties.",
+   "Ar estar arī par cilvēku tas ir ērti: estoy cómodo — man ir ērti.",
+   "Vārds saskaņojas ar lietvārdu: un sofá cómodo, una silla cómoda."
+  ],
+  "examples": [
+   {
+    "es": "Estos zapatos son muy cómodos.",
+    "lv": "Šīs kurpes ir ļoti ērtas."
+   },
+   {
+    "es": "¿Estás cómoda en esa cama?",
+    "lv": "Vai tev tajā gultā ir ērti?"
+   },
+   {
+    "es": "Es más cómodo ir en tren.",
+    "lv": "Ērtāk ir braukt ar vilcienu."
+   },
+   {
+    "es": "Mi marido es muy cómodo: nunca cocina.",
+    "lv": "Mans vīrs ir ļoti kūtrs: viņš nekad negatavo ēst."
+   },
+   {
+    "es": "No seas cómodo y ven a ayudarnos.",
+    "lv": "Neesi kūtrs un nāc mums palīdzēt!"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "incómodo",
+    "meaning": "neērts",
+    "example": "El asiento es incómodo. – Sēdeklis ir neērts."
+   },
+   {
+    "word": "vago",
+    "meaning": "slinks",
+    "example": "Mi hijo es un poco vago. – Mans dēls ir mazliet slinks."
+   },
+   {
+    "word": "práctico",
+    "meaning": "praktisks",
+    "example": "Esta bolsa es muy práctica. – Šī soma ir ļoti praktiska."
+   }
+  ],
+  "tip": [
+   "Cilvēks ar estar jūtas ērti, cilvēks ar ser ir kūtrs.",
+   "¡Ponte cómodo! saka viesim: „Iekārtojies ērti!”"
+  ],
+  "important": [
+   "„Man ir ērti” ir estoy cómodo vai estoy cómoda, nevis „soy cómodo”.",
+   "La cómoda kā lietvārds ir kumode."
+  ],
+  "check": "",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cómodo",
+      "ser"
+     ],
+     "purple": [
+      "ērts",
+      "kūtrs"
+     ]
+    },
+    {
+     "blue": [
+      "estar",
+      "estoy cómodo"
+     ],
+     "purple": [
+      "ērti"
+     ]
+    },
+    {
+     "blue": [
+      "un sofá cómodo",
+      "una silla cómoda"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cómodos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ērtas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cómoda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ērti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cómodo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ērtāk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cómodo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kūtrs"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cómodo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kūtrs"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "incómodo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "neērts"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vago"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "slinks"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "práctico"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "praktisks"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "estar",
+      "ser"
+     ],
+     "purple": [
+      "ērti",
+      "kūtrs"
+     ]
+    },
+    {
+     "blue": [
+      "¡Ponte cómodo!"
+     ],
+     "purple": [
+      "ērti"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "estoy cómodo",
+      "estoy cómoda"
+     ],
+     "purple": [
+      "ērti"
+     ]
+    },
+    {
+     "blue": [
+      "La cómoda"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:243",
+  "level": "A2",
+  "es": "el pedido",
+  "type": "POLY",
+  "translation": "Pasūtījums • Lūgts",
+  "forms": [
+   "pedido",
+   "pedidos"
+  ],
+  "explanation": [
+   "Galvenā doma: lietvārds el pedido ir pasūtījums veikalā, internetā vai restorānā.",
+   "Bez artikula pedido ir darbības vārda pedir pagātnes forma — lūgts vai pasūtīts: he pedido — esmu lūdzis.",
+   "Pasūtījumu veic ar hacer: hacer un pedido."
+  ],
+  "examples": [
+   {
+    "es": "Su pedido llega mañana.",
+    "lv": "Jūsu pasūtījums pienāks rīt."
+   },
+   {
+    "es": "Quiero hacer un pedido por internet.",
+    "lv": "Es gribu veikt pasūtījumu internetā."
+   },
+   {
+    "es": "La tienda recibe cien pedidos al día.",
+    "lv": "Veikals saņem simt pasūtījumu dienā."
+   },
+   {
+    "es": "He pedido ayuda a mi vecino.",
+    "lv": "Esmu lūdzis palīdzību kaimiņam."
+   },
+   {
+    "es": "Nos han pedido silencio.",
+    "lv": "Mums ir lūgts ievērot klusumu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la petición",
+    "meaning": "lūgums",
+    "example": "Es una petición especial. – Tas ir īpašs lūgums."
+   },
+   {
+    "word": "la reserva",
+    "meaning": "rezervācija",
+    "example": "Tengo una reserva a mi nombre. – Man ir rezervācija uz mana vārda."
+   },
+   {
+    "word": "pedir",
+    "meaning": "lūgt; pasūtīt",
+    "example": "Voy a pedir una pizza. – Es pasūtīšu picu."
+   }
+  ],
+  "tip": [
+   "Ja priekšā ir el, un vai su, tas ir pasūtījums, ja he, has vai han — darbības vārda forma.",
+   "Restorānā viesmīlis jautā: ¿Han pedido ya? — Vai jau esat pasūtījuši?"
+  ],
+  "important": [
+   "Pasūtījums ir el pedido, bet lūgums — la petición.",
+   "Forma aiz haber nemainās: ella ha pedido, nevis „ella ha pedida”."
+  ],
+  "check": "IZMEST: „lūgts” ir tikai darbības vārda pedir forma; lietvārdam el pedido ir viena nozīme — pasūtījums.",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el pedido"
+     ],
+     "purple": [
+      "pasūtījums"
+     ]
+    },
+    {
+     "blue": [
+      "pedido",
+      "pedir",
+      "he pedido"
+     ],
+     "purple": [
+      "lūgts",
+      "lūdzis"
+     ]
+    },
+    {
+     "blue": [
+      "hacer",
+      "hacer un pedido"
+     ],
+     "purple": [
+      "Pasūtījumu"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pedido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pasūtījums"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pedido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pasūtījumu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pedidos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pasūtījumu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pedido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lūdzis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pedido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lūgts"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la petición"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lūgums"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la reserva"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rezervācija"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pedir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lūgt",
+       "pasūtīt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el",
+      "un",
+      "su",
+      "he",
+      "has",
+      "han"
+     ],
+     "purple": [
+      "pasūtījums"
+     ]
+    },
+    {
+     "blue": [
+      "¿Han pedido ya?"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el pedido",
+      "la petición"
+     ],
+     "purple": [
+      "Pasūtījums"
+     ]
+    },
+    {
+     "blue": [
+      "haber",
+      "ella ha pedido"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:246",
+  "level": "A2",
+  "es": "rezar",
+  "type": "POLY",
+  "translation": "Lūgt Dievu • Vēstīt",
+  "forms": [
+   "rezar",
+   "reza",
+   "rezo",
+   "rezan"
+  ],
+  "explanation": [
+   "Galvenā doma: rezar ir lūgt Dievu, bet par uzrakstu vai tekstu tas ir vēstīt — tur ir tā rakstīts.",
+   "Kam lūdzas, pasaka ar a, par ko — ar por: rezar a Dios por un enfermo.",
+   "Vēstīt: teikuma priekšmets ir teksts — el cartel reza, la carta reza."
+  ],
+  "examples": [
+   {
+    "es": "Mi abuela reza todas las noches.",
+    "lv": "Mana vecmāmiņa katru vakaru lūdz Dievu."
+   },
+   {
+    "es": "Los monjes rezan en silencio.",
+    "lv": "Mūki klusumā lūdz Dievu."
+   },
+   {
+    "es": "Voy a rezar por ti.",
+    "lv": "Es par tevi lūgšu Dievu."
+   },
+   {
+    "es": "El cartel reza: «Prohibido el paso».",
+    "lv": "Plakāts vēsta: „Ieeja aizliegta.”"
+   },
+   {
+    "es": "Así reza el texto en la puerta.",
+    "lv": "Tā vēsta teksts uz durvīm."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "pedir",
+    "meaning": "lūgt (kādam ko)",
+    "example": "Te pido un favor. – Es lūdzu tev pakalpojumu."
+   },
+   {
+    "word": "la oración",
+    "meaning": "lūgšana; teikums",
+    "example": "Aprendí esta oración de niño. – Es šo lūgšanu iemācījos bērnībā."
+   },
+   {
+    "word": "decir",
+    "meaning": "teikt",
+    "example": "El periódico dice la verdad. – Avīze raksta patiesību."
+   }
+  ],
+  "tip": [
+   "Cilvēks lūdz Dievu, bet cartel, texto vai carta kaut ko vēsta.",
+   "Darbības vārds ir regulārs: rezo, rezas, reza; tikai e priekšā z kļūst par c: recé."
+  ],
+  "important": [
+   "Palūgt cilvēkam palīdzību ir pedir ayuda, nevis rezar.",
+   "Vēstīt ar rezar ir rakstu valoda. Sarunā saka pone vai dice: El cartel pone…"
+  ],
+  "check": "„skanēt” precizēts uz „vēstīt” (tekstā ir rakstīts); nozīme ir rakstu valodā, robežgadījums.",
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "rezar"
+     ],
+     "purple": [
+      "lūgt Dievu",
+      "vēstīt"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "por",
+      "rezar a Dios por un enfermo"
+     ]
+    },
+    {
+     "blue": [
+      "el cartel reza",
+      "la carta reza"
+     ],
+     "purple": [
+      "Vēstīt"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "reza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lūdz Dievu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rezan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lūdz Dievu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rezar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lūgšu Dievu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vēsta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vēsta"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "pedir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lūgt (kādam ko)"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la oración"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lūgšana",
+       "teikums"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "decir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "teikt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cartel",
+      "texto",
+      "carta"
+     ],
+     "purple": [
+      "lūdz Dievu",
+      "vēsta"
+     ]
+    },
+    {
+     "blue": [
+      "rezo",
+      "rezas",
+      "reza",
+      "e",
+      "z",
+      "c",
+      "recé"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pedir ayuda",
+      "rezar"
+     ]
+    },
+    {
+     "blue": [
+      "rezar",
+      "pone",
+      "dice",
+      "El cartel pone…"
+     ],
+     "purple": [
+      "Vēstīt"
+     ]
+    }
+   ]
+  }
+ }
+]
