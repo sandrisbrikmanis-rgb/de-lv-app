@@ -30,3 +30,7 @@ Angļu jautājumus izlemj Claude pēc avotiem (secība RULES-en.md 2. punktā).
 - **Teikumi: 796** (`sentences/sentences-en.tsv`), 28 laboti (`sentences/labojumi.tsv`). **ASV: 103** (`variants/us/teikumi.tsv`), drošība B 12 rindām (ASV izvēle pēc lietojuma, avots tikai daļējs).
 - ASV varianti bez avota NAV ielikti: What time is it? (336), No entry → Do not enter (364, 472), Right turn → Right face (355), Pardon? (214), filled rolls (183), sports hall → gym (488), to the doctor's → to the doctor (694, 699), ring/speak to → talk to (439), cheese roll (523), if worse comes to worst (134).
 - outdoor shoe (b1:1181): apstiprinājis lietotājs 2026-12-23.
+
+## Lekciju izruna un gramatika — pārbaude avotos (2026-12-23, lietotājs 21:49)
+- Izruna: visi pieraksti iekavās salīdzināti ar Britfone, CMUdict un ipa-dict (GB un USA atsevišķi), rīks `lessons/tools/check_pron.py`; labots belong ASV (biLŌNG); obey, gazebo — Oxford.
+- Gramatikas un izrunas skaidrojumi: 451, saite pie katra `work/parbaude/lekcijas-avoti-2026-12-23.tsv`.
