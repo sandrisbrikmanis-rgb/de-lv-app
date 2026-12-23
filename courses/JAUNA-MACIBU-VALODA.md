@@ -7,6 +7,15 @@ Projekta faili: claude/spanu-valoda-plans.md (lēmumi), claude/spanu-valoda-stav
 
 Turpmāk `<L>` = jaunās mācību valodas kods (piem. `fr`), `courses/<L>/` = tās darba mape.
 
+## PAMATNOTEIKUMS: raksta viens, pārbauda cits (lietotājs 2026-12-23; visām valodām un visam saturam)
+1. Raksta viens vai vairāki palīgi pēc noteikumiem un apstiprināta parauga.
+2. Pārbauda CITS palīgs, kurš tekstu nav rakstījis: izlasa visu rindu pa rindai un tikai ziņo (esošā rinda, ieteikums, iemesls un avots, A = droša kļūda / B = šaubas). Neko nelabo.
+3. Claude katru ziņoto kļūdu pārbauda atsevišķi, labo tikai īstās un to pašu kļūdu meklē visā saturā.
+4. Automātiskā pārbaude → 0 kļūdu; žurnālu saglabā `work/parbaude/`.
+5. Lietotājam: cik izlasīts, atrasts, izlabots, nepieņemts, nepārbaudīts.
+6. Tikai tad nākamais solis (variants, tulkojumi, audio).
+Paraugi palīgiem: `courses/en/cards/UZDEVUMS-rakstitajam.md`, `courses/en/cards/UZDEVUMS-parbauditajam.md`.
+
 ## 0. Lēmumi pirms darba (saskaņot ar lietotāju; spāņu valodai 2026-12-07 bija šādi)
 - Valodas **norma/variants** (ES: Spānijas spāņu, RAE/ASALE; FR būtu: Francijas franču — Académie/Larousse/Robert; ortogrāfija izlemt). Tā pati norma, kas vācu kursa `data/<L>/sentences.js`.
 - **Vārdus no jauna NEVEIDO:** kurss = <L> atbilsmes tiem pašiem **9 995 vācu vārdiem** ar tiem pašiem līmeņiem A1–C2.
