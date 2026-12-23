@@ -1,0 +1,663 @@
+{
+ "id": "pagePronunciation",
+ "title": "Uttale: vokaler og trykk",
+ "subtitle": "Korte og lange vokaler; diftonger; den trykksvake vokalen; trykk",
+ "intro": "På engelsk kan samme bokstav uttales på flere måter. Lær derfor hvert ord sammen med uttalen og den trykksterke stavelsen.",
+ "sections": [
+  {
+   "key": "isie",
+   "title": "Korte vokaler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.0",
+       "lv": "Uttalen i parentes er omtrentlig og skrevet med norske bokstaver. Den trykksterke stavelsen er skrevet med store bokstaver. Tegnet æ er lyden i «verre», å er åpen som i «opp», og o leses alltid som i «bok». Tegnet z er en stemt s, w er en svært kort o med runde lepper, og th og dh uttales med tungespissen mot fortennene (th ustemt, dh stemt)."
+      },
+      {
+       "id": "v.1",
+       "en": "man",
+       "lv": "mann",
+       "ipa": "mæn"
+      },
+      {
+       "id": "v.2",
+       "en": "bed",
+       "lv": "seng",
+       "ipa": "bed"
+      },
+      {
+       "id": "v.3",
+       "en": "sit",
+       "lv": "å sitte",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.4",
+       "en": "not",
+       "lv": "ikke",
+       "ipa": "nåt"
+      },
+      {
+       "id": "v.5",
+       "en": "clock",
+       "lv": "klokke",
+       "ipa": "klåk"
+      },
+      {
+       "id": "v.6",
+       "en": "but",
+       "lv": "men",
+       "ipa": "bat"
+      },
+      {
+       "id": "v.7",
+       "en": "book",
+       "lv": "bok",
+       "ipa": "bok"
+      },
+      {
+       "id": "v.8",
+       "lv": "I Storbritannia har ordene *not* og *clock* en kort, åpen å."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "garie",
+   "title": "Lange vokaler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "g.0",
+       "lv": "Lange vokaler skriver vi med kolon etter bokstaven: a:, ø:, i:, å:, o:."
+      },
+      {
+       "id": "g.1",
+       "en": "see",
+       "lv": "å se",
+       "ipa": "si:"
+      },
+      {
+       "id": "g.2",
+       "en": "blue",
+       "lv": "blå",
+       "ipa": "blo:"
+      },
+      {
+       "id": "g.3",
+       "en": "car",
+       "lv": "bil",
+       "ipa": "ka:"
+      },
+      {
+       "id": "g.4",
+       "en": "door",
+       "lv": "dør",
+       "ipa": "då:"
+      },
+      {
+       "id": "g.5",
+       "en": "girl",
+       "lv": "jente",
+       "ipa": "gø:l"
+      },
+      {
+       "id": "g.6",
+       "en": "word",
+       "lv": "ord",
+       "ipa": "wø:d"
+      },
+      {
+       "id": "g.7",
+       "lv": "I Storbritannia uttales ikke r i disse ordene, den gjør bare vokalen lengre. Lyden ø: i ordene *girl* og *word* er ikke helt som norsk ø: tungen ligger midt i munnen, og leppene er ikke runde."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pari",
+   "title": "Lyden endrer betydningen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Disse ordene skilles bare av vokalen, så uttal dem nøye."
+      },
+      {
+       "id": "p.1",
+       "en": "ship — sheep",
+       "lv": "skip — sau",
+       "ipa": "sjip — sji:p"
+      },
+      {
+       "id": "p.2",
+       "en": "live — leave",
+       "lv": "å bo, å leve — å dra, å reise",
+       "ipa": "liv — li:v"
+      },
+      {
+       "id": "p.3",
+       "en": "full — fool",
+       "lv": "full — tosk",
+       "ipa": "fol — fo:l"
+      },
+      {
+       "id": "p.4",
+       "en": "man — men",
+       "lv": "mannen — mennene",
+       "ipa": "mæn — men"
+      },
+      {
+       "id": "p.5",
+       "en": "cat — cut",
+       "lv": "katt — å skjære, å klippe",
+       "ipa": "kæt — kat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "divskani",
+   "title": "Diftonger",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "w.1",
+       "en": "say",
+       "lv": "å si",
+       "ipa": "sei"
+      },
+      {
+       "id": "w.2",
+       "en": "name",
+       "lv": "ord",
+       "ipa": "neim"
+      },
+      {
+       "id": "w.3",
+       "en": "my",
+       "lv": "min",
+       "ipa": "mai"
+      },
+      {
+       "id": "w.4",
+       "en": "go",
+       "lv": "å gå",
+       "ipa": "gåo"
+      },
+      {
+       "id": "w.5",
+       "en": "now",
+       "lv": "nå",
+       "ipa": "nao"
+      },
+      {
+       "id": "w.6",
+       "en": "boy",
+       "lv": "gutt",
+       "ipa": "båi"
+      },
+      {
+       "id": "w.7",
+       "en": "here",
+       "lv": "her",
+       "ipa": "hia"
+      },
+      {
+       "id": "w.8",
+       "en": "chair",
+       "lv": "stol",
+       "ipa": "tsjæa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "neuzsverts",
+   "title": "Den trykksvake vokalen",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "x.0",
+       "lv": "I en trykksvak stavelse er vokalen ofte svært kort og utydelig, uansett hvilken bokstav det er, omtrent som den siste e-en i «ikke». I parentes skriver vi den som e eller a."
+      },
+      {
+       "id": "x.1",
+       "en": "about",
+       "lv": "om; omtrent",
+       "ipa": "eBAOT"
+      },
+      {
+       "id": "x.2",
+       "en": "teacher",
+       "lv": "lærer (mann eller kvinne)",
+       "ipa": "TI:tsja"
+      },
+      {
+       "id": "x.3",
+       "en": "banana",
+       "lv": "banan",
+       "ipa": "beNA:na"
+      },
+      {
+       "id": "x.4",
+       "en": "lemon",
+       "lv": "sitron",
+       "ipa": "LEmen"
+      },
+      {
+       "id": "x.5",
+       "en": "a cup of tea",
+       "lv": "en kopp te",
+       "ipa": "e kap ev ti:"
+      },
+      {
+       "id": "x.6",
+       "lv": "Også de små ordene *a*, *the*, *of*, *to*, *and* uttales vanligvis kort og svakt i en setning."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "e",
+   "title": "Stum e på slutten av ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.0",
+       "lv": "Bokstaven e på slutten av ord uttales vanligvis ikke. Vokalen foran den uttales ofte slik som bokstavens navn i det engelske alfabetet."
+      },
+      {
+       "id": "e.1",
+       "en": "hat — hate",
+       "lv": "hatt — å hate",
+       "ipa": "hæt — heit"
+      },
+      {
+       "id": "e.2",
+       "en": "win — wine",
+       "lv": "å vinne — vin",
+       "ipa": "win — wain"
+      },
+      {
+       "id": "e.3",
+       "en": "not — note",
+       "lv": "ikke — notat",
+       "ipa": "nåt — nåot"
+      },
+      {
+       "id": "e.4",
+       "en": "cut — cute",
+       "lv": "å skjære, å klippe — søt",
+       "ipa": "kat — kjo:t"
+      },
+      {
+       "id": "e.5",
+       "lv": "Det finnes unntak: *come* (kam), *have* (hæv), *give* (giv), *love* (lav)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "burti",
+   "title": "De vanligste bokstavkombinasjonene",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "b.1",
+       "en": "tree, read",
+       "lv": "tre, å lese — ee, ea",
+       "ipa": "tri:, ri:d"
+      },
+      {
+       "id": "b.2",
+       "en": "school, book",
+       "lv": "skole, bok — oo er lang eller kort",
+       "ipa": "sko:l, bok"
+      },
+      {
+       "id": "b.3",
+       "en": "rain, day",
+       "lv": "regn, dag — ai, ay",
+       "ipa": "rein, dei"
+      },
+      {
+       "id": "b.4",
+       "en": "night, light",
+       "lv": "natt, lys — igh",
+       "ipa": "nait, lait"
+      },
+      {
+       "id": "b.5",
+       "en": "house, brown",
+       "lv": "hus, brun — ou, ow",
+       "ipa": "haos, braon"
+      },
+      {
+       "id": "b.6",
+       "en": "snow, boat",
+       "lv": "snø, båt — ow, oa",
+       "ipa": "snåo, båot"
+      },
+      {
+       "id": "b.7",
+       "en": "draw, autumn",
+       "lv": "å tegne, høst — aw, au",
+       "ipa": "drå:, Å:tem"
+      },
+      {
+       "id": "b.8",
+       "en": "bird, nurse",
+       "lv": "fugl, sykepleier — ir, ur",
+       "ipa": "bø:d, nø:s"
+      },
+      {
+       "id": "b.9",
+       "lv": "Også her er det unntak: *bread* (bred) — brød, *friend* (frend) — venn."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "a",
+   "title": "Bokstaven a i ordene *ask*, *bath*",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.0",
+       "lv": "I flere vanlige ord sier man en lang a i Storbritannia, men æ i USA."
+      },
+      {
+       "id": "a.1",
+       "en": "ask",
+       "lv": "å spørre",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "a.2",
+       "en": "bath",
+       "lv": "badekar",
+       "ipa": "ba:th"
+      },
+      {
+       "id": "a.3",
+       "en": "class",
+       "lv": "klasse",
+       "ipa": "kla:s"
+      },
+      {
+       "id": "a.4",
+       "en": "dance",
+       "lv": "å danse",
+       "ipa": "da:ns"
+      },
+      {
+       "id": "a.5",
+       "en": "half",
+       "lv": "halvdel, halv",
+       "ipa": "ha:f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "uzsvars",
+   "title": "Hvor ligger trykket?",
+   "groups": [
+    {
+     "title": "1. Substantiver og adjektiver med to stavelser",
+     "items": [
+      {
+       "id": "u1.0",
+       "lv": "Trykket ligger vanligvis på den første stavelsen, som i mange norske ord."
+      },
+      {
+       "id": "u1.1",
+       "en": "table",
+       "lv": "bord",
+       "ipa": "TEIbl"
+      },
+      {
+       "id": "u1.2",
+       "en": "garden",
+       "lv": "hage",
+       "ipa": "GA:den"
+      },
+      {
+       "id": "u1.3",
+       "en": "happy",
+       "lv": "lykkelig",
+       "ipa": "HÆpi"
+      }
+     ]
+    },
+    {
+     "title": "2. Verb med to stavelser",
+     "items": [
+      {
+       "id": "u2.0",
+       "lv": "Trykket ligger ofte på den andre stavelsen, men ikke alltid: *answer* og *listen* har det på den første."
+      },
+      {
+       "id": "u2.1",
+       "en": "begin",
+       "lv": "å begynne",
+       "ipa": "biGIN"
+      },
+      {
+       "id": "u2.2",
+       "en": "forget",
+       "lv": "å glemme",
+       "ipa": "feGET"
+      },
+      {
+       "id": "u2.3",
+       "en": "repeat",
+       "lv": "å gjenta",
+       "ipa": "riPI:T"
+      }
+     ]
+    },
+    {
+     "title": "3. Ord på -tion og -ic",
+     "items": [
+      {
+       "id": "u3.0",
+       "lv": "Trykket ligger nesten alltid rett foran denne endelsen."
+      },
+      {
+       "id": "u3.1",
+       "en": "station",
+       "lv": "stasjon",
+       "ipa": "STEIsjn"
+      },
+      {
+       "id": "u3.2",
+       "en": "information",
+       "lv": "informasjon",
+       "ipa": "infeMEIsjn"
+      },
+      {
+       "id": "u3.3",
+       "en": "music",
+       "lv": "musikk",
+       "ipa": "MJO:zik"
+      }
+     ]
+    },
+    {
+     "title": "4. Sammensatte ord",
+     "items": [
+      {
+       "id": "u4.0",
+       "lv": "I substantiver som er satt sammen av to ord, ligger trykket vanligvis på den første delen."
+      },
+      {
+       "id": "u4.1",
+       "en": "bedroom",
+       "lv": "soverom",
+       "ipa": "BEDro:m"
+      },
+      {
+       "id": "u4.2",
+       "en": "homework",
+       "lv": "lekser",
+       "ipa": "HÅOMwø:k"
+      }
+     ]
+    },
+    {
+     "title": "5. Trykket endrer betydningen",
+     "items": [
+      {
+       "id": "u5.1",
+       "en": "a present — to present",
+       "lv": "en gave — å presentere, å overrekke",
+       "ipa": "e PREznt — to priZENT"
+      },
+      {
+       "id": "u5.2",
+       "en": "a record — to record",
+       "lv": "rekord; opptak — å ta opp, å spille inn",
+       "ipa": "e REkå:d — to riKÅ:D"
+      },
+      {
+       "id": "u5.3",
+       "en": "thirteen — thirty",
+       "lv": "tretten — tretti",
+       "ipa": "thø:TI:N — THØ:ti"
+      },
+      {
+       "id": "u5.4",
+       "lv": "På engelsk skrives ikke trykktegn, og reglene har unntak. Lær trykket sammen med ordet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gbusa",
+   "title": "I Storbritannia og i USA",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "z.0",
+       "lv": "De viktigste forskjellene mellom britisk og amerikansk uttale. Begge er riktige, men velg én av dem."
+      },
+      {
+       "id": "z.1",
+       "en": "door",
+       "lv": "dør: i Storbritannia (då:), i USA (då:r)"
+      },
+      {
+       "id": "z.2",
+       "en": "not",
+       "lv": "ikke: i Storbritannia (nåt), i USA (na:t)"
+      },
+      {
+       "id": "z.3",
+       "en": "ask",
+       "lv": "å spørre: i Storbritannia (a:sk), i USA (æsk)"
+      },
+      {
+       "id": "z.4",
+       "en": "new",
+       "lv": "ny: i Storbritannia (njo:), i USA (no:)"
+      },
+      {
+       "id": "z.5",
+       "en": "water",
+       "lv": "vann: i Storbritannia (WÅ:ta), i USA (WÅ:der)"
+      },
+      {
+       "id": "z.6",
+       "en": "tomato",
+       "lv": "tomat: i Storbritannia (teMA:tåo), i USA (teMEIdåo)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lekcijas",
+   "title": "Merknader om uttalen i leksjon 1 og 2",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "l.1",
+       "lv": "*come* (kam): bokstaven o uttales her som en kort a, og den siste e-en uttales ikke."
+      },
+      {
+       "id": "l.2",
+       "lv": "*go* (gåo), men *do* (do:): én bokstav, to lyder."
+      },
+      {
+       "id": "l.3",
+       "lv": "*goes* (gåoz), men *does* (daz)."
+      },
+      {
+       "id": "l.4",
+       "lv": "*work* (wø:k): or etter w uttales ofte som en lang ø med lepper som ikke er runde."
+      },
+      {
+       "id": "l.5",
+       "lv": "*ask* (a:sk) og *answer* (A:Nsa): lang a. Bokstaven w i ordet *answer* uttales ikke."
+      },
+      {
+       "id": "l.6",
+       "lv": "*draw* (drå:): aw uttales som en lang å."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kopsavilkums",
+   "title": "Oversikt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "s.1",
+       "lv": "Vokalens lengde og klang endrer betydningen: *ship* — *sheep*, *man* — *men*."
+      },
+      {
+       "id": "s.2",
+       "lv": "En trykksvak vokal uttales kort og utydelig: *about*, *teacher*."
+      },
+      {
+       "id": "s.3",
+       "lv": "En stum e til slutt endrer vokalen foran: *hat* — *hate*."
+      },
+      {
+       "id": "s.4",
+       "lv": "I substantiver ligger trykket oftest i begynnelsen, i verb ofte på den andre stavelsen."
+      },
+      {
+       "id": "s.5",
+       "lv": "I Storbritannia uttales ikke r etter vokal, med mindre det følger en ny vokal: *car* (ka:), *door* (då:)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

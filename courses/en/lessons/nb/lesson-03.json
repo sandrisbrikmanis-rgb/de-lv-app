@@ -1,0 +1,591 @@
+{
+ "id": "lesson3",
+ "title": "Leksjon 3",
+ "subtitle": "Dialoger, ord, uttale, grammatikk og oversettelse",
+ "intro": "Tredje leksjon: dialoger, ord, uttale, grammatikk og oversettelse.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoger / setninger",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is doing sums and drawing? We are doing sums and drawing.",
+       "lv": "Hvem regner og tegner? Vi regner og tegner."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is coming? Paul and Anna are coming.",
+       "lv": "Hvem kommer? Paul og Anna kommer."
+      },
+      {
+       "id": "d.3",
+       "en": "What is here? There is a table here.",
+       "lv": "Hva står her? Her står det et bord."
+      },
+      {
+       "id": "d.4",
+       "en": "What is there? There is a bench there.",
+       "lv": "Hva står der? Der står det en benk."
+      },
+      {
+       "id": "d.5",
+       "en": "What is here? There is a book here.",
+       "lv": "Hva ligger her? Her ligger det en bok."
+      },
+      {
+       "id": "d.6",
+       "en": "What is there? There is an exercise book there.",
+       "lv": "Hva ligger der? Der ligger det en skrivebok."
+      },
+      {
+       "id": "d.7",
+       "en": "What is hanging here? A picture is hanging here.",
+       "lv": "Hva henger her? Her henger det et bilde."
+      },
+      {
+       "id": "d.8",
+       "en": "What is hanging there? A board is hanging there.",
+       "lv": "Hva henger der? Der henger det en tavle."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the book like? The book is thick.",
+       "lv": "Hvordan er boken? Boken er tykk."
+      },
+      {
+       "id": "d.10",
+       "en": "What is the exercise book like? The exercise book is thin.",
+       "lv": "Hvordan er skriveboken? Skriveboken er tynn."
+      },
+      {
+       "id": "d.11",
+       "en": "What is the bench like? The bench is low.",
+       "lv": "Hvordan er benken? Benken er lav."
+      },
+      {
+       "id": "d.12",
+       "en": "What is the table like? The table is high.",
+       "lv": "Hvordan er bordet? Bordet er høyt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "who",
+       "lv": "hvem (om personer)",
+       "ipa": "ho:"
+      },
+      {
+       "id": "v.2",
+       "en": "what",
+       "lv": "hva (om ting)",
+       "ipa": "wåt"
+      },
+      {
+       "id": "v.3",
+       "en": "here",
+       "lv": "her",
+       "ipa": "hia"
+      },
+      {
+       "id": "v.4",
+       "en": "there",
+       "lv": "der",
+       "ipa": "dhæa"
+      },
+      {
+       "id": "v.5",
+       "en": "the table",
+       "lv": "bord",
+       "ipa": "dhe TEIbl"
+      },
+      {
+       "id": "v.6",
+       "en": "a table",
+       "lv": "bord",
+       "ipa": "e TEIbl"
+      },
+      {
+       "id": "v.7",
+       "en": "the bench",
+       "lv": "benk",
+       "ipa": "dhe bentsj"
+      },
+      {
+       "id": "v.8",
+       "en": "a bench",
+       "lv": "benk",
+       "ipa": "e bentsj"
+      },
+      {
+       "id": "v.9",
+       "en": "there is",
+       "lv": "det er, det finnes",
+       "ipa": "dhæar iz"
+      },
+      {
+       "id": "v.10",
+       "en": "is there a book here?",
+       "lv": "er det en bok her?",
+       "ipa": "iz dhæar e bok hia"
+      },
+      {
+       "id": "v.11",
+       "en": "the book",
+       "lv": "bok",
+       "ipa": "dhe bok"
+      },
+      {
+       "id": "v.12",
+       "en": "a book",
+       "lv": "bok",
+       "ipa": "e bok"
+      },
+      {
+       "id": "v.13",
+       "en": "hang",
+       "lv": "å henge",
+       "ipa": "hæng"
+      },
+      {
+       "id": "v.14",
+       "en": "hangs",
+       "lv": "henger",
+       "ipa": "hængz"
+      },
+      {
+       "id": "v.15",
+       "en": "the picture",
+       "lv": "bilde",
+       "ipa": "dhe PIKtsja"
+      },
+      {
+       "id": "v.16",
+       "en": "a picture",
+       "lv": "bilde",
+       "ipa": "e PIKtsja"
+      },
+      {
+       "id": "v.17",
+       "en": "the board",
+       "lv": "tavle",
+       "ipa": "dhe bå:d"
+      },
+      {
+       "id": "v.18",
+       "en": "a board",
+       "lv": "tavle",
+       "ipa": "e bå:d"
+      },
+      {
+       "id": "v.19",
+       "en": "what is it like?",
+       "lv": "hvordan er den? hvordan er det?",
+       "ipa": "wåt iz it laik"
+      },
+      {
+       "id": "v.20",
+       "en": "is",
+       "lv": "er",
+       "ipa": "iz"
+      },
+      {
+       "id": "v.21",
+       "en": "thick",
+       "lv": "tykk",
+       "ipa": "thik"
+      },
+      {
+       "id": "v.22",
+       "en": "the exercise book",
+       "lv": "skrivebok",
+       "ipa": "dhi: EKsesaiz bok"
+      },
+      {
+       "id": "v.23",
+       "en": "an exercise book",
+       "lv": "skrivebok",
+       "ipa": "en EKsesaiz bok"
+      },
+      {
+       "id": "v.24",
+       "en": "thin",
+       "lv": "tynn",
+       "ipa": "thin"
+      },
+      {
+       "id": "v.25",
+       "en": "low",
+       "lv": "lav",
+       "ipa": "låo"
+      },
+      {
+       "id": "v.26",
+       "en": "high",
+       "lv": "høy",
+       "ipa": "hai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bokstavene th har to lyder. I begge tilfeller legger man tungespissen mot fortennene i overmunnen. Ustemt: *thick* (thik), *thin* (thin). Stemt: *the* (dhe), *there* (dhæa)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstaven h uttales vanligvis i begynnelsen av ord: *here* (hia), *hang* (hæng). I ordet *who* uttales ikke bokstaven w: (ho:)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Bokstavene gh i ordet *high* uttales ikke: (hai)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bokstaven r høres ikke på slutten av ord og foran konsonant i britisk uttale: *here* (hia), *board* (bå:d). Hvis neste ord begynner med vokal, høres r: *there is* (dhæar iz)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatikk",
+   "groups": [
+    {
+     "title": "1. Subjektet",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Subjektet svarer på spørsmålet *who?* eller *what?*. Med *who* spør man om personer, med *what* om ting."
+      },
+      {
+       "id": "g1.2",
+       "en": "Who is singing? — She is singing.",
+       "lv": "Hvem synger? — Hun synger."
+      },
+      {
+       "id": "g1.3",
+       "en": "What is here? — There is a book here.",
+       "lv": "Hva ligger her? — Her ligger det en bok."
+      }
+     ]
+    },
+    {
+     "title": "2. Artikler",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Engelske substantiver har ikke kjønn. Foran substantivet står det vanligvis en artikkel. Den bestemte artikkelen er *the*, den ubestemte er *a* eller *an*. På norsk viser endelsen bestemt form (boken), på engelsk gjør ordet foran det."
+      },
+      {
+       "id": "g2.2",
+       "en": "the book — the books",
+       "lv": "bestemt artikkel: boken — bøkene"
+      },
+      {
+       "id": "g2.3",
+       "en": "the table — the tables",
+       "lv": "bestemt artikkel: bordet — bordene"
+      },
+      {
+       "id": "g2.4",
+       "en": "a book — some books",
+       "lv": "ubestemt artikkel: en bok — noen bøker"
+      },
+      {
+       "id": "g2.5",
+       "en": "an exercise book — some exercise books",
+       "lv": "*an* brukes foran vokal: en skrivebok — noen skrivebøker"
+      },
+      {
+       "id": "g2.6",
+       "lv": "*a* og *an* brukes bare i entall. Mer om artiklene står på grammatikksiden «Artikler»."
+      }
+     ]
+    },
+    {
+     "title": "3. Egennavn",
+     "items": [
+      {
+       "id": "g3.1",
+       "lv": "Foran navn på personer bruker man ikke artikkel."
+      },
+      {
+       "id": "g3.2",
+       "en": "Jack is playing, but Mary is singing.",
+       "lv": "Jack spiller, men Mary synger."
+      }
+     ]
+    },
+    {
+     "title": "4. Verbets plass",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "I en fortellende setning kommer først subjektet, så verbet. Ordene *here* og *there* — her og der — står vanligvis sist i setningen."
+      },
+      {
+       "id": "g4.2",
+       "en": "A picture is hanging here.",
+       "lv": "Her henger det et bilde."
+      },
+      {
+       "id": "g4.3",
+       "en": "The picture is hanging here.",
+       "lv": "Bildet henger her."
+      }
+     ]
+    },
+    {
+     "title": "5. *there is* og *there are*",
+     "id": "g-there",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "På norsk sier man gjerne at en ting står eller ligger et sted. På engelsk sier man vanligvis bare *there is* — det er, det finnes."
+      },
+      {
+       "id": "g5.2",
+       "en": "There is a table here.",
+       "lv": "Her står det et bord."
+      },
+      {
+       "id": "g5.3",
+       "en": "There is a book here.",
+       "lv": "Her ligger det en bok."
+      },
+      {
+       "id": "g5.4",
+       "lv": "Ordet *there* i begynnelsen av setningen betyr ikke «der». Vil man si «der», setter man enda et *there* til slutt i setningen: *There is a bench there.* — Der er det en benk."
+      },
+      {
+       "id": "g5.5",
+       "lv": "Hvis en ting henger, kan man si *is hanging*."
+      },
+      {
+       "id": "g5.6",
+       "en": "A board is hanging there.",
+       "lv": "Der henger det en tavle."
+      },
+      {
+       "id": "g5.7",
+       "lv": "Etter *there is* bruker man vanligvis *a* eller *an*, ikke *the*. I flertall sier man *there are*: *There are two books here.* — Her er det to bøker."
+      },
+      {
+       "id": "g5.8",
+       "lv": "I spørsmål står *is* og *are* først: *Is there a book here?* — Er det en bok her?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Oversett",
+   "intro": "Si på engelsk hva som skjer akkurat nå. Etterpå ser du svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Regner du?",
+       "en": "Are you doing sums?"
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Nei, jeg regner ikke, jeg tegner.",
+       "en": "No, I am not doing sums; I am drawing.",
+       "also": [
+        "No, I'm not doing sums; I'm drawing."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hva står der? (en ting)",
+       "en": "What is there?",
+       "also": [
+        "What's there?"
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Der står det et bord.",
+       "en": "There is a table there.",
+       "also": [
+        "There's a table there."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hva ligger her? (en ting)",
+       "en": "What is here?",
+       "also": [
+        "What's here?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Her ligger det en bok.",
+       "en": "There is a book here.",
+       "also": [
+        "There's a book here.",
+        "Here is a book.",
+        "Here's a book."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Er boken tynn?",
+       "en": "Is the book thin?"
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Nei, boken er tykk.",
+       "en": "No, the book is thick."
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Hva er tynt?",
+       "en": "What is thin?",
+       "also": [
+        "What's thin?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Skriveboken er tynn.",
+       "en": "The exercise book is thin."
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Hvordan er benken?",
+       "en": "What is the bench like?",
+       "also": [
+        "What's the bench like?"
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Benken er lav.",
+       "en": "The bench is low."
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Hvordan er bordet?",
+       "en": "What is the table like?",
+       "also": [
+        "What's the table like?"
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Bordet er høyt.",
+       "en": "The table is high."
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Ligger det en skrivebok der?",
+       "en": "Is there an exercise book there?"
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Ja, der ligger det en skrivebok.",
+       "en": "Yes, there is an exercise book there.",
+       "also": [
+        "Yes, there's an exercise book there."
+       ]
+      },
+      {
+       "id": "t.17",
+       "type": "translate",
+       "lv": "Kommer Paul?",
+       "en": "Is Paul coming?"
+      },
+      {
+       "id": "t.18",
+       "type": "translate",
+       "lv": "Nei, Paul kommer ikke, han står.",
+       "en": "No, Paul is not coming; he is standing.",
+       "also": [
+        "No, Paul isn't coming; he's standing."
+       ]
+      },
+      {
+       "id": "t.19",
+       "type": "translate",
+       "lv": "Hva henger her?",
+       "en": "What is hanging here?",
+       "also": [
+        "What's hanging here?"
+       ]
+      },
+      {
+       "id": "t.20",
+       "type": "translate",
+       "lv": "Her henger det et bilde.",
+       "en": "A picture is hanging here.",
+       "also": [
+        "There is a picture hanging here.",
+        "There's a picture hanging here."
+       ]
+      },
+      {
+       "id": "t.21",
+       "type": "translate",
+       "lv": "Hva henger der?",
+       "en": "What is hanging there?",
+       "also": [
+        "What's hanging there?"
+       ]
+      },
+      {
+       "id": "t.22",
+       "type": "translate",
+       "lv": "Der henger det en tavle.",
+       "en": "A board is hanging there.",
+       "also": [
+        "There is a board hanging there.",
+        "There's a board hanging there."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

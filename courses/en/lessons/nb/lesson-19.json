@@ -1,0 +1,895 @@
+{
+ "id": "lesson19",
+ "title": "Leksjon 19",
+ "subtitle": "in front of, behind, under, above, next to, between",
+ "intro": "Nittende leksjon: in front of, behind, under, above, next to og between — hvor hen? og hvor?",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lesing",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Where is the woman going?",
+       "lv": "Hvor går kvinnen hen?"
+      },
+      {
+       "id": "d.2",
+       "en": "She is stepping in front of the mirror.",
+       "lv": "Hun stiller seg foran speilet."
+      },
+      {
+       "id": "d.3",
+       "en": "Where is she standing?",
+       "lv": "Hvor står hun?"
+      },
+      {
+       "id": "d.4",
+       "en": "She is standing in front of the mirror.",
+       "lv": "Hun står foran speilet."
+      },
+      {
+       "id": "d.5",
+       "en": "Where is the child throwing the ball?",
+       "lv": "Hvor kaster barnet ballen hen?"
+      },
+      {
+       "id": "d.6",
+       "en": "He is throwing the ball behind the wardrobe.",
+       "lv": "Det kaster ballen bak skapet."
+      },
+      {
+       "id": "d.7",
+       "en": "Where is the ball?",
+       "lv": "Hvor ligger ballen?"
+      },
+      {
+       "id": "d.8",
+       "en": "The ball is behind the wardrobe.",
+       "lv": "Ballen ligger bak skapet."
+      },
+      {
+       "id": "d.9",
+       "en": "Where is the boy putting the bucket?",
+       "lv": "Hvor setter gutten bøtten?"
+      },
+      {
+       "id": "d.10",
+       "en": "He is putting the bucket under the bench.",
+       "lv": "Han setter bøtten under benken."
+      },
+      {
+       "id": "d.11",
+       "en": "Where is the bucket?",
+       "lv": "Hvor står bøtten?"
+      },
+      {
+       "id": "d.12",
+       "en": "The bucket is under the bench.",
+       "lv": "Bøtten står under benken."
+      },
+      {
+       "id": "d.13",
+       "en": "Where is the father hanging the picture?",
+       "lv": "Hvor henger faren opp bildet?"
+      },
+      {
+       "id": "d.14",
+       "en": "He is hanging the picture above the piano.",
+       "lv": "Han henger opp bildet over pianoet."
+      },
+      {
+       "id": "d.15",
+       "en": "Where is the picture hanging?",
+       "lv": "Hvor henger bildet?"
+      },
+      {
+       "id": "d.16",
+       "en": "The picture is hanging above the piano.",
+       "lv": "Bildet henger over pianoet."
+      },
+      {
+       "id": "d.17",
+       "en": "Where is the boy sitting down?",
+       "lv": "Hvor setter gutten seg?"
+      },
+      {
+       "id": "d.18",
+       "en": "He is sitting down next to his grandfather and grandmother.",
+       "lv": "Han setter seg ved siden av bestefaren og bestemoren."
+      },
+      {
+       "id": "d.19",
+       "en": "Where is he sitting?",
+       "lv": "Hvor sitter han?"
+      },
+      {
+       "id": "d.20",
+       "en": "He is sitting next to his grandfather and grandmother.",
+       "lv": "Han sitter ved siden av bestefaren og bestemoren."
+      },
+      {
+       "id": "d.21",
+       "en": "Where is the farmer putting the chair?",
+       "lv": "Hvor setter gårdbrukeren stolen?"
+      },
+      {
+       "id": "d.22",
+       "en": "She is putting the chair between the piano and the mirror.",
+       "lv": "Hun setter stolen mellom pianoet og speilet."
+      },
+      {
+       "id": "d.23",
+       "en": "Where is the chair?",
+       "lv": "Hvor står stolen?"
+      },
+      {
+       "id": "d.24",
+       "en": "The chair is between the piano and the mirror.",
+       "lv": "Stolen står mellom pianoet og speilet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Gloser",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "in front of",
+       "lv": "foran",
+       "ipa": "in frant åv"
+      },
+      {
+       "id": "v.2",
+       "en": "behind",
+       "lv": "bak",
+       "ipa": "biHAIND"
+      },
+      {
+       "id": "v.3",
+       "en": "under",
+       "lv": "under",
+       "ipa": "ANda"
+      },
+      {
+       "id": "v.4",
+       "en": "above, over",
+       "lv": "over, ovenfor",
+       "ipa": "eBAV, ÅOva"
+      },
+      {
+       "id": "v.5",
+       "en": "next to",
+       "lv": "ved siden av",
+       "ipa": "nekst to"
+      },
+      {
+       "id": "v.6",
+       "en": "between",
+       "lv": "mellom",
+       "ipa": "biTWI:N"
+      },
+      {
+       "id": "v.7",
+       "en": "throw",
+       "lv": "å kaste",
+       "ipa": "thråo"
+      },
+      {
+       "id": "v.8",
+       "en": "put",
+       "lv": "å legge, å sette, å stille",
+       "ipa": "pot"
+      },
+      {
+       "id": "v.9",
+       "en": "the mirror",
+       "lv": "speil",
+       "ipa": "dhe MIra"
+      },
+      {
+       "id": "v.10",
+       "en": "the wardrobe",
+       "lv": "skap",
+       "ipa": "dhe WÅ:dråob"
+      },
+      {
+       "id": "v.11",
+       "en": "the bucket",
+       "lv": "bøtte",
+       "ipa": "dhe BAkit"
+      },
+      {
+       "id": "v.12",
+       "en": "the bench",
+       "lv": "benk",
+       "ipa": "dhe bentsj"
+      },
+      {
+       "id": "v.13",
+       "en": "the picture",
+       "lv": "bilde, maleri",
+       "ipa": "dhe PIKtsja"
+      },
+      {
+       "id": "v.14",
+       "en": "the piano",
+       "lv": "piano",
+       "ipa": "dhe piÆnåo"
+      },
+      {
+       "id": "v.15",
+       "en": "the grandfather",
+       "lv": "bestefar",
+       "ipa": "dhe GRÆNfa:dha"
+      },
+      {
+       "id": "v.16",
+       "en": "the grandmother",
+       "lv": "bestemor",
+       "ipa": "dhe GRÆNmadha"
+      },
+      {
+       "id": "v.17",
+       "en": "the chair",
+       "lv": "stol",
+       "ipa": "dhe tsjæa"
+      },
+      {
+       "id": "v.18",
+       "en": "hang",
+       "lv": "å henge opp; å henge",
+       "ipa": "hæng"
+      },
+      {
+       "id": "v.19",
+       "en": "the fence",
+       "lv": "gjerde",
+       "ipa": "dhe fens"
+      },
+      {
+       "id": "v.20",
+       "en": "the bridge",
+       "lv": "bro",
+       "ipa": "dhe bridzj"
+      },
+      {
+       "id": "v.21",
+       "en": "cross",
+       "lv": "å krysse, å gå over",
+       "ipa": "krås"
+      },
+      {
+       "id": "v.22",
+       "en": "plant",
+       "lv": "å plante",
+       "ipa": "pla:nt"
+      },
+      {
+       "id": "v.23",
+       "en": "the bush",
+       "lv": "busk",
+       "ipa": "dhe bosj"
+      },
+      {
+       "id": "v.24",
+       "en": "grow",
+       "lv": "å vokse",
+       "ipa": "gråo"
+      },
+      {
+       "id": "v.25",
+       "en": "the mill",
+       "lv": "mølle",
+       "ipa": "dhe mil"
+      },
+      {
+       "id": "v.26",
+       "en": "the barn",
+       "lv": "låve",
+       "ipa": "dhe ba:n"
+      },
+      {
+       "id": "v.27",
+       "en": "the pond",
+       "lv": "dam",
+       "ipa": "dhe pånd"
+      },
+      {
+       "id": "v.28",
+       "en": "the garden",
+       "lv": "hage",
+       "ipa": "dhe GA:den"
+      },
+      {
+       "id": "v.29",
+       "en": "the field",
+       "lv": "jorde",
+       "ipa": "dhe fi:ld"
+      },
+      {
+       "id": "v.30",
+       "en": "the gazebo",
+       "lv": "lysthus",
+       "ipa": "dhe geZI:båo"
+      },
+      {
+       "id": "v.31",
+       "en": "the wall",
+       "lv": "vegg",
+       "ipa": "dhe wå:l"
+      },
+      {
+       "id": "v.32",
+       "en": "the map",
+       "lv": "kart",
+       "ipa": "dhe mæp"
+      },
+      {
+       "id": "v.33",
+       "en": "the country",
+       "lv": "land",
+       "ipa": "dhe KANtri"
+      },
+      {
+       "id": "v.34",
+       "en": "the city",
+       "lv": "by",
+       "ipa": "dhe SIti"
+      },
+      {
+       "id": "v.35",
+       "en": "the mountain",
+       "lv": "fjell",
+       "ipa": "dhe MAONtin"
+      },
+      {
+       "id": "v.36",
+       "en": "the lake",
+       "lv": "innsjø",
+       "ipa": "dhe leik"
+      },
+      {
+       "id": "v.37",
+       "en": "the river",
+       "lv": "elv",
+       "ipa": "dhe RIva"
+      },
+      {
+       "id": "v.38",
+       "en": "show",
+       "lv": "å vise",
+       "ipa": "sjåo"
+      },
+      {
+       "id": "v.39",
+       "en": "name",
+       "lv": "å nevne",
+       "ipa": "neim"
+      },
+      {
+       "id": "v.40",
+       "en": "this is how",
+       "lv": "slik, på denne måten",
+       "ipa": "dhis iz hao"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatikk",
+   "groups": [
+    {
+     "title": "Preposisjoner",
+     "id": "g-priev",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "in front of",
+       "lv": "foran"
+      },
+      {
+       "id": "g1.2",
+       "en": "behind",
+       "lv": "bak"
+      },
+      {
+       "id": "g1.3",
+       "en": "under",
+       "lv": "under"
+      },
+      {
+       "id": "g1.4",
+       "en": "above, over",
+       "lv": "over, ovenfor"
+      },
+      {
+       "id": "g1.5",
+       "en": "next to",
+       "lv": "ved siden av"
+      },
+      {
+       "id": "g1.6",
+       "en": "between",
+       "lv": "mellom"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Preposisjonen står foran substantivet: *in front of the mirror* — foran speilet. *in front* krever *of*, *next* krever *to*, men *behind*, *under*, *above* og *between* står uten *of*."
+      },
+      {
+       "id": "g1.8",
+       "lv": "*above* og *over* betyr begge «over». *over* brukes også om bevegelse fra den ene siden til den andre: *go over the bridge* — å gå over broen."
+      }
+     ]
+    },
+    {
+     "title": "Hvor hen? og hvor? — samme preposisjon",
+     "id": "g-kurp",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "På engelsk betyr *where?* både «hvor?» og «hvor hen?». Substantivet endres ikke, og disse preposisjonene er de samme i begge tilfeller. Verbet viser om det er bevegelse: *is putting* (setter), *is sitting down* (setter seg) — hvor hen?; *is* (er, ligger), *is sitting* (sitter) — hvor?"
+      },
+      {
+       "id": "g2.2",
+       "en": "He is putting the bucket under the bench.",
+       "lv": "Han setter bøtten under benken."
+      },
+      {
+       "id": "g2.3",
+       "en": "The bucket is under the bench.",
+       "lv": "Bøtten står under benken."
+      },
+      {
+       "id": "g2.4",
+       "en": "He is sitting down next to his grandfather.",
+       "lv": "Han setter seg ved siden av bestefaren."
+      },
+      {
+       "id": "g2.5",
+       "en": "He is sitting next to his grandfather.",
+       "lv": "Han sitter ved siden av bestefaren."
+      }
+     ]
+    },
+    {
+     "title": "Oversikt: hvor hen?",
+     "id": "g-kopkurp",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "He is going into the room.",
+       "lv": "Han går inn i rommet."
+      },
+      {
+       "id": "g3.2",
+       "en": "He is going to the piano.",
+       "lv": "Han går bort til pianoet."
+      },
+      {
+       "id": "g3.3",
+       "en": "He is going into the yard.",
+       "lv": "Han går inn på gårdsplassen."
+      },
+      {
+       "id": "g3.4",
+       "en": "He is stepping in front of the board.",
+       "lv": "Han stiller seg foran tavlen."
+      },
+      {
+       "id": "g3.5",
+       "en": "He is going behind the fence.",
+       "lv": "Han går bak gjerdet."
+      },
+      {
+       "id": "g3.6",
+       "en": "He is going under the tree.",
+       "lv": "Han går inn under treet."
+      },
+      {
+       "id": "g3.7",
+       "en": "He is crossing the bridge.",
+       "lv": "Han går over broen."
+      },
+      {
+       "id": "g3.8",
+       "en": "He is sitting down next to the gazebo.",
+       "lv": "Han setter seg ved siden av lysthuset."
+      },
+      {
+       "id": "g3.9",
+       "en": "He is sitting down between his brother and his sister.",
+       "lv": "Han setter seg mellom broren og søsteren."
+      }
+     ]
+    },
+    {
+     "title": "Oversikt: hvor?",
+     "id": "g-kopkur",
+     "items": [
+      {
+       "id": "g4.1",
+       "en": "He is in the room.",
+       "lv": "Han er i rommet."
+      },
+      {
+       "id": "g4.2",
+       "en": "He is at the piano.",
+       "lv": "Han er ved pianoet."
+      },
+      {
+       "id": "g4.3",
+       "en": "He is in the yard.",
+       "lv": "Han er på gårdsplassen."
+      },
+      {
+       "id": "g4.4",
+       "en": "He is standing in front of the board.",
+       "lv": "Han står foran tavlen."
+      },
+      {
+       "id": "g4.5",
+       "en": "He is behind the fence.",
+       "lv": "Han er bak gjerdet."
+      },
+      {
+       "id": "g4.6",
+       "en": "He is under the tree.",
+       "lv": "Han er under treet."
+      },
+      {
+       "id": "g4.7",
+       "en": "He is on the bridge.",
+       "lv": "Han er på broen."
+      },
+      {
+       "id": "g4.8",
+       "en": "He is sitting next to the gazebo.",
+       "lv": "Han sitter ved siden av lysthuset."
+      },
+      {
+       "id": "g4.9",
+       "en": "He is sitting between his brother and his sister.",
+       "lv": "Han sitter mellom broren og søsteren."
+      }
+     ]
+    },
+    {
+     "title": "*go to* / *go into* / *go up to*",
+     "id": "g-entrar",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "*go to* — å gå til; *go into* — å gå inn i; *come into* — å komme inn i; *go up to* — å gå bort til; *go out of* — å gå ut av."
+      },
+      {
+       "id": "g5.2",
+       "en": "The pupil is going to school.",
+       "lv": "Eleven går til skolen."
+      },
+      {
+       "id": "g5.3",
+       "en": "The teacher is going into the classroom.",
+       "lv": "Læreren går inn i klasserommet."
+      },
+      {
+       "id": "g5.4",
+       "en": "We are going out of the house.",
+       "lv": "Vi går ut av huset."
+      },
+      {
+       "id": "g5.5",
+       "en": "The pupil is going up to the board.",
+       "lv": "Eleven går bort til tavlen."
+      }
+     ]
+    },
+    {
+     "title": "*the map*",
+     "id": "g-mapa",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*map* er et kart som viser land, byer og elver. Et spillkort eller et gratulasjonskort heter noe annet på engelsk — *card*."
+      }
+     ]
+    },
+    {
+     "title": "*show*, *hang*",
+     "id": "g-mostrar",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "Etter *he* og *she* legger man til -s. Etter *show* nevner man vanligvis først hvem man viser noe til, og så hva man viser: *He shows the teacher a map.* — Han viser læreren et kart."
+      },
+      {
+       "id": "g7.1",
+       "en": "I show",
+       "lv": "jeg viser"
+      },
+      {
+       "id": "g7.2",
+       "en": "you show",
+       "lv": "du viser"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she shows",
+       "lv": "han / hun viser"
+      },
+      {
+       "id": "g7.4",
+       "en": "we show",
+       "lv": "vi viser"
+      },
+      {
+       "id": "g7.5",
+       "en": "you show",
+       "lv": "dere viser"
+      },
+      {
+       "id": "g7.6",
+       "en": "they show",
+       "lv": "de viser"
+      },
+      {
+       "id": "g7.7",
+       "en": "I hang, you hang, he hangs",
+       "lv": "jeg henger opp, du henger opp, han henger opp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "I ordene *behind* og *between* ligger trykket på den andre stavelsen: biHAIND, biTWI:N."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstavene ow i ordene *show*, *throw* og *grow* uttales som åo: (sjåo), (thråo), (gråo)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Bokstavene ou uttales forskjellig i hvert av ordene: *country* (KANtri), men *mountain* (MAONtin)."
+      },
+      {
+       "id": "i.4",
+       "lv": "Bokstavene dge uttales som dzj: *bridge* (bridzj)."
+      },
+      {
+       "id": "i.5",
+       "lv": "Bokstaven r på slutten av ord uttales vanligvis ikke i Storbritannia (man hører den bare når neste ord begynner med vokal): *mirror* (MIra), *river* (RIva), *chair* (tsjæa)."
+      },
+      {
+       "id": "i.6",
+       "lv": "Bokstavene th i ordet *throw* er ustemt (thråo), men i ordene *the* og *grandfather* er de stemt: (dhe), (GRÆNfa:dha)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Øvelse",
+   "intro": "Husk: *to* — til; *in* — i, inne i (også *in the field* — på jordet); *at* — ved; *on* — på en overflate. Man sier *in front of*, men *behind* og *under* står uten *of*.",
+   "groups": [
+    {
+     "title": "Hvor hen? — sett inn *to*, *of*, *the* eller *and*",
+     "items": [
+      {
+       "id": "f.1",
+       "type": "fill",
+       "en": "Anna is going ... the garden.",
+       "answer": "Anna is going to the garden."
+      },
+      {
+       "id": "f.2",
+       "type": "fill",
+       "en": "Anna is going ... the pond.",
+       "answer": "Anna is going to the pond."
+      },
+      {
+       "id": "f.3",
+       "type": "fill",
+       "en": "Anna is stepping in front ... the mill.",
+       "answer": "Anna is stepping in front of the mill."
+      },
+      {
+       "id": "f.4",
+       "type": "fill",
+       "en": "Anna is going behind ... barn.",
+       "answer": "Anna is going behind the barn."
+      },
+      {
+       "id": "f.5",
+       "type": "fill",
+       "en": "Anna is going ... the field.",
+       "answer": "Anna is going to the field."
+      },
+      {
+       "id": "f.6",
+       "type": "fill",
+       "en": "Anna is crossing ... bridge.",
+       "answer": "Anna is crossing the bridge."
+      },
+      {
+       "id": "f.7",
+       "type": "fill",
+       "en": "Anna is sitting down under ... tree.",
+       "answer": "Anna is sitting down under the tree."
+      },
+      {
+       "id": "f.8",
+       "type": "fill",
+       "en": "Anna is sitting down between the bush ... the gazebo.",
+       "answer": "Anna is sitting down between the bush and the gazebo."
+      }
+     ]
+    },
+    {
+     "title": "Hvor? — sett inn *in*, *at*, *on*, *of*, *the* eller *and*",
+     "items": [
+      {
+       "id": "f.9",
+       "type": "fill",
+       "en": "Anna is often ... the garden.",
+       "answer": "Anna is often in the garden."
+      },
+      {
+       "id": "f.10",
+       "type": "fill",
+       "en": "Anna is often ... the pond.",
+       "answer": "Anna is often at the pond."
+      },
+      {
+       "id": "f.11",
+       "type": "fill",
+       "en": "Anna is often in front ... the mill.",
+       "answer": "Anna is often in front of the mill."
+      },
+      {
+       "id": "f.12",
+       "type": "fill",
+       "en": "Anna is often behind ... barn.",
+       "answer": "Anna is often behind the barn."
+      },
+      {
+       "id": "f.13",
+       "type": "fill",
+       "en": "Anna is often ... the field.",
+       "answer": "Anna is often in the field."
+      },
+      {
+       "id": "f.14",
+       "type": "fill",
+       "en": "Anna is often ... the bridge.",
+       "answer": "Anna is often on the bridge."
+      },
+      {
+       "id": "f.15",
+       "type": "fill",
+       "en": "Anna is often under ... tree.",
+       "answer": "Anna is often under the tree."
+      },
+      {
+       "id": "f.16",
+       "type": "fill",
+       "en": "Anna is often between the bush ... the gazebo.",
+       "answer": "Anna is often between the bush and the gazebo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Oversett",
+   "intro": "Si det på engelsk. Dette er en fortelling der handlingene følger etter hverandre, derfor bruker man vanlig presens: *he comes*, *he shows*. Etterpå ser du svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Læreren kommer inn i klasserommet.",
+       "en": "The teacher comes into the classroom.",
+       "also": [
+        "The teacher is coming into the classroom."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Han har et kart i hånden.",
+       "en": "He has a map in his hand.",
+       "also": [
+        "He has got a map in his hand.",
+        "He's got a map in his hand."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Han henger kartet på veggen.",
+       "en": "He hangs the map on the wall.",
+       "also": [
+        "He is hanging the map on the wall.",
+        "He's hanging the map on the wall."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Han viser elevene mange land, byer, fjell, innsjøer og elver.",
+       "en": "He shows the pupils many countries, cities, mountains, lakes and rivers.",
+       "also": [
+        "He is showing the pupils many countries, cities, mountains, lakes and rivers.",
+        "He's showing the pupils many countries, cities, mountains, lakes and rivers.",
+        "He shows the pupils a lot of countries, cities, mountains, lakes and rivers."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Så roper læreren opp en elev.",
+       "en": "Then the teacher calls a pupil."
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Eleven går bort til kartet.",
+       "en": "The pupil goes up to the map.",
+       "also": [
+        "The pupil is going up to the map."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Han blir stående foran kartet.",
+       "en": "He stays standing in front of the map.",
+       "also": [
+        "He stops in front of the map."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Han nevner byene, fjellene og elvene og viser dem til læreren.",
+       "en": "He names the cities, mountains and rivers and shows them to the teacher.",
+       "also": [
+        "He names and shows the teacher the cities, mountains and rivers."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Slik arbeider læreren i klasserommet.",
+       "en": "This is how the teacher works in the classroom.",
+       "also": [
+        "That is how the teacher works in the classroom."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

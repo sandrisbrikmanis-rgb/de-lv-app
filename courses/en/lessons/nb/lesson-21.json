@@ -1,0 +1,837 @@
+{
+ "id": "lesson21",
+ "title": "Leksjon 21",
+ "subtitle": "where … from? / where … to? / where?, from / out of / with",
+ "intro": "Tjueførste leksjon: where … from? (hvor fra?), where … to? (hvor hen?) og where? (hvor?), preposisjonene from, out of og with.",
+ "sections": [
+  {
+   "key": "teksts",
+   "title": "Tekst / Lesing",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "The woodcutters are working in the barn.",
+       "lv": "Vedhuggerne arbeider på låven."
+      },
+      {
+       "id": "d.2",
+       "en": "They are sawing and chopping wood.",
+       "lv": "De sager og kløyver ved."
+      },
+      {
+       "id": "d.3",
+       "en": "They have saws and axes.",
+       "lv": "De har sager og økser."
+      },
+      {
+       "id": "d.4",
+       "en": "Two men are sawing with one saw; one man is chopping wood with an axe.",
+       "lv": "To menn sager med én sag; én mann kløyver ved med en øks."
+      },
+      {
+       "id": "d.5",
+       "en": "The father is in the field.",
+       "lv": "Faren er på jordet."
+      },
+      {
+       "id": "d.6",
+       "en": "He is coming from the field.",
+       "lv": "Han kommer fra jordet."
+      },
+      {
+       "id": "d.7",
+       "en": "He has an axe in his hand.",
+       "lv": "Han har en øks i hånden."
+      },
+      {
+       "id": "d.8",
+       "en": "He wants to go to the barn.",
+       "lv": "Han vil gå til låven."
+      },
+      {
+       "id": "d.9",
+       "en": "He wants to help the woodcutters.",
+       "lv": "Han vil hjelpe vedhuggerne."
+      },
+      {
+       "id": "d.10",
+       "en": "A man is climbing down from the mountain.",
+       "lv": "En mann klatrer ned fra fjellet."
+      },
+      {
+       "id": "d.11",
+       "en": "He is crossing the bridge and coming into the yard.",
+       "lv": "Han går over broen og kommer inn på gårdsplassen."
+      },
+      {
+       "id": "d.12",
+       "en": "He wants to speak to the father.",
+       "lv": "Han vil snakke med faren."
+      },
+      {
+       "id": "d.13",
+       "en": "The mother is coming out of the house.",
+       "lv": "Moren kommer ut av huset."
+      },
+      {
+       "id": "d.14",
+       "en": "She is going into the yard and calling the father.",
+       "lv": "Hun går ut på gårdsplassen og roper på faren."
+      },
+      {
+       "id": "d.15",
+       "en": "The father is coming out of the barn.",
+       "lv": "Faren kommer ut av låven."
+      },
+      {
+       "id": "d.16",
+       "en": "He is greeting the man and going into the room with him.",
+       "lv": "Han hilser på mannen og går inn i rommet sammen med ham."
+      },
+      {
+       "id": "d.17",
+       "en": "The farmer is coming out of the kitchen.",
+       "lv": "Gårdbrukeren kommer ut av kjøkkenet."
+      },
+      {
+       "id": "d.18",
+       "en": "She has to fetch milk.",
+       "lv": "Hun må hente melk."
+      },
+      {
+       "id": "d.19",
+       "en": "She is hurrying to the cellar.",
+       "lv": "Hun skynder seg til kjelleren."
+      },
+      {
+       "id": "d.20",
+       "en": "She is taking the milk.",
+       "lv": "Hun tar melken."
+      },
+      {
+       "id": "d.21",
+       "en": "She is climbing out of the cellar with a bucket.",
+       "lv": "Hun klatrer opp av kjelleren med en bøtte."
+      },
+      {
+       "id": "d.22",
+       "en": "She is going back to the kitchen.",
+       "lv": "Hun går tilbake til kjøkkenet."
+      },
+      {
+       "id": "d.23",
+       "en": "She is working hard in the kitchen.",
+       "lv": "Hun arbeider flittig på kjøkkenet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardini",
+   "title": "Gloser",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "the woodcutter",
+       "lv": "vedhugger",
+       "ipa": "dhe WODkata"
+      },
+      {
+       "id": "v.2",
+       "en": "saw",
+       "lv": "å sage",
+       "ipa": "så:"
+      },
+      {
+       "id": "v.3",
+       "en": "chop wood",
+       "lv": "å kløyve ved",
+       "ipa": "tsjåp wod"
+      },
+      {
+       "id": "v.4",
+       "en": "the axe",
+       "lv": "øks",
+       "ipa": "dhi: æks"
+      },
+      {
+       "id": "v.5",
+       "en": "from",
+       "lv": "fra",
+       "ipa": "fråm"
+      },
+      {
+       "id": "v.6",
+       "en": "out of",
+       "lv": "ut av, fra",
+       "ipa": "aot åv"
+      },
+      {
+       "id": "v.7",
+       "en": "with",
+       "lv": "med",
+       "ipa": "widh"
+      },
+      {
+       "id": "v.8",
+       "en": "help",
+       "lv": "å hjelpe",
+       "ipa": "help"
+      },
+      {
+       "id": "v.9",
+       "en": "come out of",
+       "lv": "å komme ut av",
+       "ipa": "kam aot åv"
+      },
+      {
+       "id": "v.10",
+       "en": "I come out",
+       "lv": "jeg kommer ut",
+       "ipa": "ai kam aot"
+      },
+      {
+       "id": "v.11",
+       "en": "you come out",
+       "lv": "du kommer ut",
+       "ipa": "jo: kam aot"
+      },
+      {
+       "id": "v.12",
+       "en": "he comes out",
+       "lv": "han kommer ut",
+       "ipa": "hi: kamz aot"
+      },
+      {
+       "id": "v.13",
+       "en": "climb down from",
+       "lv": "å gå ned fra, å klatre ned fra",
+       "ipa": "klaim daon fråm"
+      },
+      {
+       "id": "v.14",
+       "en": "call",
+       "lv": "å rope på",
+       "ipa": "kå:l"
+      },
+      {
+       "id": "v.15",
+       "en": "fetch",
+       "lv": "å hente",
+       "ipa": "fetsj"
+      },
+      {
+       "id": "v.16",
+       "en": "run, hurry",
+       "lv": "å løpe, å skynde seg",
+       "ipa": "ran, HAri"
+      },
+      {
+       "id": "v.17",
+       "en": "come back, go back",
+       "lv": "å vende tilbake, å gå tilbake",
+       "ipa": "kam bæk, gåo bæk"
+      },
+      {
+       "id": "v.18",
+       "en": "find",
+       "lv": "å finne",
+       "ipa": "faind"
+      },
+      {
+       "id": "v.19",
+       "en": "see",
+       "lv": "å se",
+       "ipa": "si:"
+      },
+      {
+       "id": "v.20",
+       "en": "you see",
+       "lv": "du ser",
+       "ipa": "jo: si:"
+      },
+      {
+       "id": "v.21",
+       "en": "he sees",
+       "lv": "han ser",
+       "ipa": "hi: si:z"
+      },
+      {
+       "id": "v.22",
+       "en": "work hard",
+       "lv": "å arbeide flittig",
+       "ipa": "wø:k ha:d"
+      },
+      {
+       "id": "v.23",
+       "en": "the barn",
+       "lv": "låve",
+       "ipa": "dhe ba:n"
+      },
+      {
+       "id": "v.24",
+       "en": "the field",
+       "lv": "jorde",
+       "ipa": "dhe fi:ld"
+      },
+      {
+       "id": "v.25",
+       "en": "the mountain",
+       "lv": "fjell",
+       "ipa": "dhe MAONtin"
+      },
+      {
+       "id": "v.26",
+       "en": "the bridge",
+       "lv": "bro",
+       "ipa": "dhe bridzj"
+      },
+      {
+       "id": "v.27",
+       "en": "the yard",
+       "lv": "gårdsplass",
+       "ipa": "dhe ja:d"
+      },
+      {
+       "id": "v.28",
+       "en": "the cellar",
+       "lv": "kjeller",
+       "ipa": "dhe SEla"
+      },
+      {
+       "id": "v.29",
+       "en": "the kitchen",
+       "lv": "kjøkken",
+       "ipa": "dhe KItsjin"
+      },
+      {
+       "id": "v.30",
+       "en": "the milk",
+       "lv": "melk",
+       "ipa": "dhe milk"
+      },
+      {
+       "id": "v.31",
+       "en": "the bucket",
+       "lv": "bøtte",
+       "ipa": "dhe BAkit"
+      },
+      {
+       "id": "v.32",
+       "en": "the saw",
+       "lv": "sag",
+       "ipa": "dhe så:"
+      },
+      {
+       "id": "v.33",
+       "en": "arrive",
+       "lv": "å komme fram, å ankomme",
+       "ipa": "eRAIV"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatikk",
+   "groups": [
+    {
+     "title": "*from*, *out of*, *with*",
+     "id": "g-de",
+     "items": [
+      {
+       "id": "g1.1",
+       "en": "from",
+       "lv": "fra"
+      },
+      {
+       "id": "g1.2",
+       "en": "out of",
+       "lv": "ut av (fra innsiden)"
+      },
+      {
+       "id": "g1.3",
+       "en": "with",
+       "lv": "med"
+      },
+      {
+       "id": "g1.4",
+       "en": "with the man",
+       "lv": "med mannen"
+      },
+      {
+       "id": "g1.5",
+       "en": "from the field",
+       "lv": "fra jordet"
+      },
+      {
+       "id": "g1.6",
+       "en": "out of the kitchen",
+       "lv": "ut av kjøkkenet"
+      },
+      {
+       "id": "g1.7",
+       "lv": "Substantivet etter preposisjonen endres ikke. Personordene har en egen form: *with him* — med ham, *from her* — fra henne."
+      },
+      {
+       "id": "g1.8",
+       "lv": "Ikke alltid når norsk har «med», bruker engelsk *with*: *speak to the father* — å snakke med faren, *a bucket of milk* — en bøtte med melk."
+      }
+     ]
+    },
+    {
+     "title": "Hvor fra? — *where … from?*",
+     "id": "g-dedonde",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Engelsk har flere ord her: *from* — fra et sted; *out of* — ut av noe, fra innsiden; *off* — av eller ned fra en overflate. I spørsmål blir *from* stående til slutt."
+      },
+      {
+       "id": "g2.2",
+       "en": "The farmer is in the kitchen.",
+       "lv": "Gårdbrukeren er på kjøkkenet."
+      },
+      {
+       "id": "g2.3",
+       "en": "Where is she coming from?",
+       "lv": "Hvor kommer hun fra?"
+      },
+      {
+       "id": "g2.4",
+       "en": "She is coming out of the kitchen.",
+       "lv": "Hun kommer ut av kjøkkenet."
+      },
+      {
+       "id": "g2.5",
+       "en": "The book is in the wardrobe.",
+       "lv": "Boken er i skapet."
+      },
+      {
+       "id": "g2.6",
+       "en": "I am taking the book out of the wardrobe.",
+       "lv": "Jeg tar boken ut av skapet."
+      },
+      {
+       "id": "g2.7",
+       "en": "The boy is on the roof.",
+       "lv": "Gutten er på taket."
+      },
+      {
+       "id": "g2.8",
+       "en": "He is climbing down from the roof.",
+       "lv": "Han klatrer ned fra taket."
+      },
+      {
+       "id": "g2.9",
+       "en": "I am taking the book off the wardrobe.",
+       "lv": "Jeg tar boken ned fra skapet."
+      }
+     ]
+    },
+    {
+     "title": "*where … from?* / *where … to?* / *where?*",
+     "id": "g-trisj",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "Where is he coming from? — From the field.",
+       "lv": "Hvor kommer han fra? — Fra jordet."
+      },
+      {
+       "id": "g3.2",
+       "en": "Where is he going? — To the barn.",
+       "lv": "Hvor går han hen? — Til låven."
+      },
+      {
+       "id": "g3.3",
+       "en": "Where is he working? — In the barn.",
+       "lv": "Hvor arbeider han? — På låven."
+      },
+      {
+       "id": "g3.4",
+       "lv": "I spørsmålet «hvor hen?» sier man vanligvis ikke ordet *to*: *Where is he going?* I spørsmålet «hvor fra?» kan ordet *from* ikke utelates."
+      }
+     ]
+    },
+    {
+     "title": "Hjemme fra noen — *'s house*",
+     "id": "g-casade",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Kommer man fra hjemmet til noen, legger man på engelsk til *'s* og ofte også *house*: *We are coming from a friend's house.* — Vi kommer fra en venn. *friend* er både venn og venninne."
+      }
+     ]
+    },
+    {
+     "title": "Materiale",
+     "id": "g-mat",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Materialet noe er laget av, nevnes med *made of* (leksjon 20). Hvis materialet forandrer seg mye i arbeidet, sier man ofte *made from*."
+      },
+      {
+       "id": "g5.2",
+       "en": "The doors are made of wood.",
+       "lv": "Dørene er av tre."
+      },
+      {
+       "id": "g5.3",
+       "en": "The windows are made of glass.",
+       "lv": "Vinduene er av glass."
+      },
+      {
+       "id": "g5.4",
+       "en": "The pillows are made of feathers.",
+       "lv": "Putene er av fjær."
+      },
+      {
+       "id": "g5.5",
+       "en": "Clothes are made from wool.",
+       "lv": "Av ull lager man klær."
+      }
+     ]
+    },
+    {
+     "title": "*back* og *again*",
+     "id": "g-volver",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*back* betyr «tilbake»: *go back* — å gå tilbake, *come back* — å komme tilbake. *again* betyr «igjen» og står vanligvis sist i setningen (leksjon 17)."
+      },
+      {
+       "id": "g6.2",
+       "en": "She is going back to the kitchen.",
+       "lv": "Hun går tilbake til kjøkkenet."
+      },
+      {
+       "id": "g6.3",
+       "en": "She is working again.",
+       "lv": "Hun arbeider igjen."
+      }
+     ]
+    },
+    {
+     "title": "*come out* — å komme ut",
+     "id": "g-salir",
+     "items": [
+      {
+       "id": "g7.0",
+       "lv": "*come out* — å komme ut (mot den som snakker), *go out* — å gå ut (bort fra den som snakker). Når man sier hvor noen kommer fra, legger man til *of*: *come out of the house*."
+      },
+      {
+       "id": "g7.1",
+       "en": "I come out",
+       "lv": "jeg kommer ut"
+      },
+      {
+       "id": "g7.2",
+       "en": "you come out",
+       "lv": "du kommer ut"
+      },
+      {
+       "id": "g7.3",
+       "en": "he / she comes out",
+       "lv": "han / hun kommer ut"
+      },
+      {
+       "id": "g7.4",
+       "en": "we come out",
+       "lv": "vi kommer ut"
+      },
+      {
+       "id": "g7.5",
+       "en": "you come out",
+       "lv": "dere kommer ut"
+      },
+      {
+       "id": "g7.6",
+       "en": "they come out",
+       "lv": "de kommer ut"
+      }
+     ]
+    },
+    {
+     "title": "*the axe*, *an axe*",
+     "id": "g-hacha",
+     "items": [
+      {
+       "id": "g8.1",
+       "lv": "*axe* begynner med vokal, derfor sier man *an axe*, ikke *a*. I flertall — *axes*."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "Bokstaven x i ordet *axe* uttales som ks, og den siste e-en uttales ikke: (æks)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstavene aw og a foran ll uttales vanligvis som en lang å: *saw* (så:), *call* (kå:l)."
+      },
+      {
+       "id": "i.3",
+       "lv": "Bokstavene tch uttales som tsj, og ch uttales vanligvis også som tsj: *chop* (tsjåp), *fetch* (fetsj)."
+      },
+      {
+       "id": "i.4",
+       "lv": "I ordene *climb* (klaim), *find* (faind) og *arrive* (eRAIV) uttales bokstaven i som ai."
+      },
+      {
+       "id": "i.5",
+       "lv": "Bokstaven r foran konsonant uttales ikke i Storbritannia: *yard* (ja:d), *hard* (ha:d), *work* (wø:k)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vingrinajums",
+   "title": "Øvelse",
+   "intro": "Svar ut fra lesestykket.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "u.1",
+       "en": "Where is the father coming from? → He is coming from the field.",
+       "lv": "spørsmål → svar"
+      },
+      {
+       "id": "u.2",
+       "en": "Where does he want to go? → He wants to go to the barn.",
+       "lv": "spørsmål → svar"
+      },
+      {
+       "id": "u.3",
+       "en": "Where is he speaking to the woodcutters? → He is speaking to the woodcutters in the barn.",
+       "lv": "spørsmål → svar"
+      },
+      {
+       "id": "u.4",
+       "en": "Where is the man climbing down from? → He is climbing down from the mountain.",
+       "lv": "spørsmål → svar"
+      },
+      {
+       "id": "u.5",
+       "en": "Where is he going? → He is going into the yard.",
+       "lv": "spørsmål → svar"
+      },
+      {
+       "id": "u.6",
+       "en": "Where does he find the father? → He finds the father in the yard.",
+       "lv": "spørsmål → svar"
+      },
+      {
+       "id": "u.7",
+       "en": "Where is the mother coming from? → She is coming out of the house.",
+       "lv": "spørsmål → svar"
+      },
+      {
+       "id": "u.8",
+       "en": "Where is she going? → She is going into the yard.",
+       "lv": "spørsmål → svar"
+      },
+      {
+       "id": "u.9",
+       "en": "Where does she see the man? → She sees the man in the yard.",
+       "lv": "spørsmål → svar"
+      },
+      {
+       "id": "u.10",
+       "en": "Where is the farmer coming from? → She is coming out of the kitchen.",
+       "lv": "spørsmål → svar"
+      },
+      {
+       "id": "u.11",
+       "en": "Where is she hurrying to? → She is hurrying to the cellar.",
+       "lv": "spørsmål → svar"
+      },
+      {
+       "id": "u.12",
+       "en": "Where is there a bucket of milk? → There is a bucket of milk in the cellar.",
+       "lv": "spørsmål → svar"
+      },
+      {
+       "id": "u.13",
+       "en": "Where is she climbing out of? → She is climbing out of the cellar.",
+       "lv": "spørsmål → svar"
+      },
+      {
+       "id": "u.14",
+       "en": "Where is she going back to? → She is going back to the kitchen.",
+       "lv": "spørsmål → svar"
+      },
+      {
+       "id": "u.15",
+       "en": "Where is she working hard? → She is working hard in the kitchen.",
+       "lv": "spørsmål → svar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Oversett",
+   "intro": "Si det på engelsk. Etterpå ser du svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Alle skrivebøkene er i sekken.",
+       "en": "All the exercise books are in the school bag.",
+       "also": [
+        "All the exercise books are in the bag."
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Jeg tar skrivebøkene ut av sekken.",
+       "en": "I am taking the exercise books out of the school bag.",
+       "also": [
+        "I'm taking the exercise books out of the school bag.",
+        "I am taking the exercise books out of the bag.",
+        "I'm taking the exercise books out of the bag."
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Jeg tar klokken opp av lommen.",
+       "en": "I am taking the watch out of my pocket.",
+       "also": [
+        "I'm taking the watch out of my pocket.",
+        "I am pulling the watch out of my pocket.",
+        "I'm pulling the watch out of my pocket."
+       ]
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Det står en bøtte med melk i kjelleren.",
+       "en": "There is a bucket of milk in the cellar.",
+       "also": [
+        "There's a bucket of milk in the cellar.",
+        "The bucket of milk is in the cellar."
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Jeg bærer bøtten ut av kjelleren.",
+       "en": "I am carrying the bucket out of the cellar.",
+       "also": [
+        "I'm carrying the bucket out of the cellar.",
+        "I am carrying the bucket from the cellar."
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Jeg tar luen av hodet.",
+       "en": "I am taking the hat off my head.",
+       "also": [
+        "I'm taking the hat off my head.",
+        "I am taking off my hat.",
+        "I'm taking off my hat."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Bildet henger på veggen.",
+       "en": "The picture is hanging on the wall.",
+       "also": [
+        "The picture is on the wall."
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Faren tar bildet ned fra veggen.",
+       "en": "The father is taking the picture off the wall.",
+       "also": [
+        "The father is taking the picture down from the wall."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Notene ligger på pianoet.",
+       "en": "The sheet music is on the piano."
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Jeg tar notene ned fra pianoet.",
+       "en": "I am taking the sheet music off the piano.",
+       "also": [
+        "I'm taking the sheet music off the piano."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Vi kommer fra en venn.",
+       "en": "We are coming from a friend's house.",
+       "also": [
+        "We're coming from a friend's house.",
+        "We are coming from a friend's."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Vi kommer fra venninnen vår.",
+       "en": "We are coming from our friend's house.",
+       "also": [
+        "We're coming from our friend's house.",
+        "We are coming from our friend's."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Vi kommer fra læreren.",
+       "en": "We are coming from the teacher's house.",
+       "also": [
+        "We're coming from the teacher's house.",
+        "We are coming from the teacher's."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Alle kommer fra en venn eller fra læreren.",
+       "en": "Everyone is coming from a friend's house or from the teacher's house.",
+       "also": [
+        "Everyone is coming from a friend's or the teacher's house."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

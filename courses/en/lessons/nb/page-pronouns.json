@@ -1,0 +1,393 @@
+{
+ "id": "pagePronouns",
+ "title": "Pronomener",
+ "subtitle": "I, you, he …; me, you, him …; my, your, his …",
+ "intro": "Pronomenenes former: subjekt (hvem?), direkte og indirekte objekt (hvem? og til hvem?), formen etter preposisjon og eiendom.",
+ "sections": [
+  {
+   "key": "kas",
+   "title": "Hvem? — subjekt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "n.1",
+       "en": "I",
+       "lv": "jeg",
+       "ipa": "ai"
+      },
+      {
+       "id": "n.2",
+       "en": "you",
+       "lv": "du",
+       "ipa": "jo:"
+      },
+      {
+       "id": "n.3",
+       "en": "he",
+       "lv": "han",
+       "ipa": "hi:"
+      },
+      {
+       "id": "n.4",
+       "en": "she",
+       "lv": "hun",
+       "ipa": "sji:"
+      },
+      {
+       "id": "n.5",
+       "en": "it",
+       "lv": "den, det (en ting, et dyr)",
+       "ipa": "it"
+      },
+      {
+       "id": "n.6",
+       "en": "we",
+       "lv": "vi",
+       "ipa": "wi:"
+      },
+      {
+       "id": "n.7",
+       "en": "you",
+       "lv": "dere; De (høflig)",
+       "ipa": "jo:"
+      },
+      {
+       "id": "n.8",
+       "en": "they",
+       "lv": "de (personer og ting)",
+       "ipa": "dhei"
+      },
+      {
+       "id": "n.9",
+       "lv": "*you* betyr både «du», «dere» og det høflige «De». Man forstår betydningen ut fra situasjonen."
+      },
+      {
+       "id": "n.10",
+       "lv": "*they* sier man om menn, kvinner og ting, akkurat som norsk «de». Man skiller ikke mellom menn og kvinner."
+      },
+      {
+       "id": "n.11",
+       "lv": "Om ting sier man *it*, ikke *he* eller *she*: *The table is low. It is brown.* — Bordet er lavt. Det er brunt."
+      },
+      {
+       "id": "n.12",
+       "lv": "*I* skrives alltid med stor bokstav, men *you* skrives med liten bokstav midt i en setning, også i høflig tiltale."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "ko",
+   "title": "Hvem / hva? — direkte objekt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "a.1",
+       "en": "me",
+       "lv": "meg",
+       "ipa": "mi:"
+      },
+      {
+       "id": "a.2",
+       "en": "you",
+       "lv": "deg",
+       "ipa": "jo:"
+      },
+      {
+       "id": "a.3",
+       "en": "him",
+       "lv": "ham (en mann)",
+       "ipa": "him"
+      },
+      {
+       "id": "a.4",
+       "en": "her",
+       "lv": "henne (en kvinne)",
+       "ipa": "hø:"
+      },
+      {
+       "id": "a.5",
+       "en": "it",
+       "lv": "den, det (en ting, et dyr)",
+       "ipa": "it"
+      },
+      {
+       "id": "a.6",
+       "en": "us",
+       "lv": "oss",
+       "ipa": "as"
+      },
+      {
+       "id": "a.7",
+       "en": "you",
+       "lv": "dere; De (høflig)",
+       "ipa": "jo:"
+      },
+      {
+       "id": "a.8",
+       "en": "them",
+       "lv": "dem",
+       "ipa": "dhem"
+      },
+      {
+       "id": "a.9",
+       "lv": "*you* og *it* endres ikke: de er like som subjekt og som objekt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kam",
+   "title": "Til hvem? — indirekte objekt",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.0",
+       "lv": "På engelsk er formene for direkte og indirekte objekt de samme, som på norsk. *me* betyr både «meg» og «til meg»."
+      },
+      {
+       "id": "d.1",
+       "en": "me",
+       "lv": "meg"
+      },
+      {
+       "id": "d.2",
+       "en": "you",
+       "lv": "deg"
+      },
+      {
+       "id": "d.3",
+       "en": "him",
+       "lv": "ham"
+      },
+      {
+       "id": "d.4",
+       "en": "her",
+       "lv": "henne"
+      },
+      {
+       "id": "d.5",
+       "en": "it",
+       "lv": "den, det (til en ting, et dyr)"
+      },
+      {
+       "id": "d.6",
+       "en": "us",
+       "lv": "oss"
+      },
+      {
+       "id": "d.7",
+       "en": "you",
+       "lv": "dere; Dem (høflig)"
+      },
+      {
+       "id": "d.8",
+       "en": "them",
+       "lv": "dem"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "priev",
+   "title": "Etter preposisjon",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "p.0",
+       "lv": "Etter en preposisjon (*for*, *with*, *to*, *from* …) bruker man de samme formene: *me*, *him*, *her*, *us*, *them*."
+      },
+      {
+       "id": "p.1",
+       "en": "for me",
+       "lv": "meg"
+      },
+      {
+       "id": "p.2",
+       "en": "for you",
+       "lv": "til deg, til dere, til Dem"
+      },
+      {
+       "id": "p.3",
+       "en": "for him, for her",
+       "lv": "ham, henne"
+      },
+      {
+       "id": "p.4",
+       "en": "for us",
+       "lv": "oss"
+      },
+      {
+       "id": "p.5",
+       "en": "for them",
+       "lv": "dem"
+      },
+      {
+       "id": "p.6",
+       "en": "with me, with you",
+       "lv": "med meg, med deg (leksjon 17)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mans",
+   "title": "Hvem sin? — eiendom",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "m.0",
+       "lv": "Disse ordene står foran substantivet og endres ikke: *my book* — boken min, *my books* — bøkene mine. Da bruker man ikke artikkel."
+      },
+      {
+       "id": "m.1",
+       "en": "my",
+       "lv": "min, mi, mitt, mine",
+       "ipa": "mai"
+      },
+      {
+       "id": "m.2",
+       "en": "your",
+       "lv": "din, di, ditt, dine; deres; Deres",
+       "ipa": "jå:"
+      },
+      {
+       "id": "m.3",
+       "en": "his",
+       "lv": "hans",
+       "ipa": "hiz"
+      },
+      {
+       "id": "m.4",
+       "en": "her",
+       "lv": "hennes",
+       "ipa": "hø:"
+      },
+      {
+       "id": "m.5",
+       "en": "its",
+       "lv": "dens, dets (en ting, et dyr)",
+       "ipa": "its"
+      },
+      {
+       "id": "m.6",
+       "en": "our",
+       "lv": "vår, vårt, våre",
+       "ipa": "aoa"
+      },
+      {
+       "id": "m.7",
+       "en": "their",
+       "lv": "deres",
+       "ipa": "dhæa"
+      },
+      {
+       "id": "m.8",
+       "lv": "*her* har tre bruksmåter: henne (direkte objekt), henne (indirekte objekt) og hennes. *I see her.* — Jeg ser henne. *I am helping her.* — Jeg hjelper henne. *her book* — boken hennes"
+      },
+      {
+       "id": "m.9",
+       "lv": "Ikke bland sammen: *its* — dens, dets; *it's* = *it is* — det er."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izvele",
+   "title": "Hvordan velger man form?",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "k.1",
+       "en": "I, he, she, we, they",
+       "lv": "hvem gjør noe? — subjekt, foran verbet"
+      },
+      {
+       "id": "k.2",
+       "en": "me, him, her, us, them",
+       "lv": "hvem? til hvem? — objekt, etter verbet eller preposisjonen"
+      },
+      {
+       "id": "k.3",
+       "en": "my, his, her, our, their",
+       "lv": "hvem sin? — eiendom, foran substantivet"
+      },
+      {
+       "id": "k.4",
+       "lv": "Subjektet kan ikke utelates på engelsk (unntatt i imperativ: *Come!*): *I am singing.* — Jeg synger."
+      },
+      {
+       "id": "k.5",
+       "lv": "Objektet står etter verbet, ikke foran det: *I see you.* — Jeg ser deg."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "piemeri",
+   "title": "Eksempler",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "e.1",
+       "en": "I see you.",
+       "lv": "Jeg ser deg."
+      },
+      {
+       "id": "e.2",
+       "en": "I see him.",
+       "lv": "Jeg ser ham."
+      },
+      {
+       "id": "e.3",
+       "en": "I see her.",
+       "lv": "Jeg ser henne."
+      },
+      {
+       "id": "e.4",
+       "en": "I am helping you.",
+       "lv": "Jeg hjelper deg."
+      },
+      {
+       "id": "e.5",
+       "en": "I am giving him a book.",
+       "lv": "Jeg gir ham en bok."
+      },
+      {
+       "id": "e.6",
+       "en": "We thank you.",
+       "lv": "Vi takker dere."
+      },
+      {
+       "id": "e.7",
+       "en": "I like soup.",
+       "lv": "Jeg liker suppen."
+      },
+      {
+       "id": "e.9",
+       "en": "We like you.",
+       "lv": "Vi liker dere."
+      },
+      {
+       "id": "e.8",
+       "lv": "Vær oppmerksom på *like*: som i norsk «jeg liker» er subjektet *I*, ikke *me*."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,573 @@
+{
+ "id": "lesson5",
+ "title": "Leksjon 5",
+ "subtitle": "Who?, him og her, sit og ett ord for begge kjønn",
+ "intro": "Femte leksjon: spørsmålet who?, ordene him og her, å sitte og ett ord for mannlig og kvinnelig lærer.",
+ "sections": [
+  {
+   "key": "dialogi",
+   "title": "Dialoger / setninger",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "d.1",
+       "en": "Who is sitting and asking? The teacher is sitting and asking.",
+       "lv": "Hvem sitter og spør? Læreren sitter og spør."
+      },
+      {
+       "id": "d.2",
+       "en": "Who is standing and answering? The pupil is standing and answering.",
+       "lv": "Hvem står og svarer? Eleven står og svarer."
+      },
+      {
+       "id": "d.3",
+       "en": "How is the pupil answering? The pupil is answering well.",
+       "lv": "Hvordan svarer eleven? Eleven svarer godt."
+      },
+      {
+       "id": "d.4",
+       "en": "Who is the teacher praising? The teacher is praising the pupil.",
+       "lv": "Hvem er det læreren roser? Læreren roser eleven."
+      },
+      {
+       "id": "d.5",
+       "en": "What is the pupil like? The pupil is small.",
+       "lv": "Hvordan er eleven? Eleven er liten."
+      },
+      {
+       "id": "d.6",
+       "en": "Is the pupil small or big? He is small.",
+       "lv": "Er eleven liten eller stor? Han er liten."
+      },
+      {
+       "id": "d.7",
+       "en": "Who is the teacher asking? She is asking the pupil.",
+       "lv": "Hvem er det læreren spør? Hun spør eleven."
+      },
+      {
+       "id": "d.8",
+       "en": "How is the pupil answering? She is answering badly.",
+       "lv": "Hvordan svarer eleven? Hun svarer dårlig."
+      },
+      {
+       "id": "d.9",
+       "en": "What is the teacher doing? She is scolding the pupil.",
+       "lv": "Hva gjør læreren? Hun irettesetter eleven."
+      },
+      {
+       "id": "d.10",
+       "en": "The pupil is not small; she is big.",
+       "lv": "Eleven er ikke liten, hun er stor."
+      },
+      {
+       "id": "d.11",
+       "en": "A child is playing. The child is good.",
+       "lv": "Et barn leker. Barnet er lydig."
+      },
+      {
+       "id": "d.12",
+       "en": "The mother loves the child. The father praises the child.",
+       "lv": "Moren elsker barnet. Faren roser barnet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "vardi",
+   "title": "Ord",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "v.1",
+       "en": "sit",
+       "lv": "å sitte",
+       "ipa": "sit"
+      },
+      {
+       "id": "v.2",
+       "en": "ask",
+       "lv": "å spørre",
+       "ipa": "a:sk"
+      },
+      {
+       "id": "v.3",
+       "en": "the teacher",
+       "lv": "lærer (mann eller kvinne)",
+       "ipa": "dhe TI:tsja"
+      },
+      {
+       "id": "v.4",
+       "en": "well",
+       "lv": "godt, bra",
+       "ipa": "wel"
+      },
+      {
+       "id": "v.5",
+       "en": "who?",
+       "lv": "hvem? (om personer, som subjekt og objekt)",
+       "ipa": "ho:"
+      },
+      {
+       "id": "v.6",
+       "en": "praise",
+       "lv": "å rose",
+       "ipa": "preiz"
+      },
+      {
+       "id": "v.7",
+       "en": "the pupil",
+       "lv": "elev (gutt eller jente)",
+       "ipa": "dhe PJO:pl"
+      },
+      {
+       "id": "v.8",
+       "en": "small",
+       "lv": "liten",
+       "ipa": "små:l"
+      },
+      {
+       "id": "v.9",
+       "en": "big",
+       "lv": "stor",
+       "ipa": "big"
+      },
+      {
+       "id": "v.10",
+       "en": "him",
+       "lv": "ham (om en mann eller gutt)",
+       "ipa": "him"
+      },
+      {
+       "id": "v.11",
+       "en": "her",
+       "lv": "henne (om en kvinne eller jente)",
+       "ipa": "hø:"
+      },
+      {
+       "id": "v.12",
+       "en": "badly",
+       "lv": "dårlig",
+       "ipa": "BÆDli"
+      },
+      {
+       "id": "v.13",
+       "en": "scold",
+       "lv": "å irettesette",
+       "ipa": "skåold"
+      },
+      {
+       "id": "v.14",
+       "en": "or",
+       "lv": "eller",
+       "ipa": "å:"
+      },
+      {
+       "id": "v.15",
+       "en": "the child",
+       "lv": "barn",
+       "ipa": "dhe tsjaild"
+      },
+      {
+       "id": "v.16",
+       "en": "good",
+       "lv": "god; snill, lydig",
+       "ipa": "god"
+      },
+      {
+       "id": "v.17",
+       "en": "the mother",
+       "lv": "mor",
+       "ipa": "dhe MAdha"
+      },
+      {
+       "id": "v.18",
+       "en": "love",
+       "lv": "å elske",
+       "ipa": "lav"
+      },
+      {
+       "id": "v.19",
+       "en": "the father",
+       "lv": "far",
+       "ipa": "dhe FA:dha"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "izruna",
+   "title": "Uttale",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "i.1",
+       "lv": "I substantiver med to stavelser ligger trykket vanligvis på den første: *teacher* (TI:tsja), *pupil* (PJO:pl), *mother* (MAdha)."
+      },
+      {
+       "id": "i.2",
+       "lv": "Bokstavene ch uttales vanligvis som tsj, som i «tsjekkisk»: *teacher* (TI:tsja), *child* (tsjaild)."
+      },
+      {
+       "id": "i.3",
+       "lv": "I ordene *mother* og *father* er th stemt: (MAdha), (FA:dha). Endelsen -er er i britisk uttale en kort, trykksvak vokal uten r."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gramatika",
+   "title": "Grammatikk",
+   "groups": [
+    {
+     "title": "1. Hvem gjør noe? Hvem gjelder det?",
+     "items": [
+      {
+       "id": "g1.1",
+       "lv": "Subjektet svarer på hvem eller hva som gjør noe. Objektet svarer på hvem eller hva handlingen gjelder."
+      },
+      {
+       "id": "g1.2",
+       "lv": "På engelsk spør man *who?* om personer i alle disse tilfellene, og *what?* om ting, akkurat som norsk «hvem» og «hva». I formelt skriftspråk kan objektsformen også være *whom?*."
+      },
+      {
+       "id": "g1.3",
+       "en": "Who is asking? — The teacher.",
+       "lv": "Hvem spør? — Læreren."
+      },
+      {
+       "id": "g1.4",
+       "en": "Who is the teacher praising? — The pupil.",
+       "lv": "Hvem er det læreren roser? — Eleven."
+      },
+      {
+       "id": "g1.5",
+       "en": "What is the teacher taking? — A book.",
+       "lv": "Hva tar læreren? — En bok."
+      },
+      {
+       "id": "g1.6",
+       "lv": "Ordstillingen viser forskjellen. Når *who* er subjekt, følger verbet rett etter. Når *who* er objekt, trenger man *is*, *are*, *do* eller *does* og så personen."
+      },
+      {
+       "id": "g1.7",
+       "en": "Who loves the child? — The mother.",
+       "lv": "Hvem elsker barnet? — Moren."
+      },
+      {
+       "id": "g1.8",
+       "en": "Who does the mother love? — The child.",
+       "lv": "Hvem er det moren elsker? — Barnet."
+      }
+     ]
+    },
+    {
+     "title": "2. *him*, *her*, *it*",
+     "id": "g-him",
+     "items": [
+      {
+       "id": "g2.1",
+       "lv": "Substantivet etter verbet endres ikke, men ordene *he* og *she* gjør det: *he* → *him*, *she* → *her*. Om en ting sier man også her *it*."
+      },
+      {
+       "id": "g2.2",
+       "en": "The father praises him.",
+       "lv": "Faren roser ham. (gutten)"
+      },
+      {
+       "id": "g2.3",
+       "en": "The mother loves her.",
+       "lv": "Moren elsker henne. (jenta)"
+      },
+      {
+       "id": "g2.4",
+       "en": "The father takes it.",
+       "lv": "Faren tar den. (boken)"
+      }
+     ]
+    },
+    {
+     "title": "3. *sit* — å sitte",
+     "id": "g-sent",
+     "items": [
+      {
+       "id": "g3.1",
+       "en": "I sit",
+       "lv": "jeg sitter"
+      },
+      {
+       "id": "g3.2",
+       "en": "you sit",
+       "lv": "du sitter"
+      },
+      {
+       "id": "g3.3",
+       "en": "he / she sits",
+       "lv": "han / hun sitter"
+      },
+      {
+       "id": "g3.4",
+       "en": "we sit",
+       "lv": "vi sitter"
+      },
+      {
+       "id": "g3.5",
+       "en": "you sit",
+       "lv": "dere sitter"
+      },
+      {
+       "id": "g3.6",
+       "en": "they sit",
+       "lv": "de sitter"
+      },
+      {
+       "id": "g3.7",
+       "lv": "Når noen sitter akkurat nå, sier man: *I am sitting*, *she is sitting*. Foran -ing skriver man to t-er."
+      }
+     ]
+    },
+    {
+     "title": "4. *ask* — å spørre",
+     "id": "g-ask",
+     "items": [
+      {
+       "id": "g4.1",
+       "lv": "Som på norsk setter man personen rett etter *ask*, uten *to*."
+      },
+      {
+       "id": "g4.2",
+       "en": "Who is the teacher asking?",
+       "lv": "Hvem er det læreren spør?"
+      },
+      {
+       "id": "g4.3",
+       "en": "The teacher is asking the pupil.",
+       "lv": "Læreren spør eleven."
+      }
+     ]
+    },
+    {
+     "title": "5. Ett ord for begge kjønn",
+     "items": [
+      {
+       "id": "g5.1",
+       "lv": "Mange ord for personer har én form for menn og kvinner. Hvem det er snakk om, forstår man av *he* eller *she*."
+      },
+      {
+       "id": "g5.2",
+       "en": "the teacher",
+       "lv": "lærer (mann eller kvinne)"
+      },
+      {
+       "id": "g5.3",
+       "en": "the pupil",
+       "lv": "elev (gutt eller jente)"
+      },
+      {
+       "id": "g5.4",
+       "en": "the boy, the girl",
+       "lv": "gutt, jente — her er ordene forskjellige"
+      }
+     ]
+    },
+    {
+     "title": "6. *well* og *good*",
+     "items": [
+      {
+       "id": "g6.1",
+       "lv": "*well* og *badly* forteller hvordan noen gjør noe: *She answers well.* — Hun svarer godt. *good* og *bad* forteller hvordan noen eller noe er: *a good pupil* — en god elev."
+      },
+      {
+       "id": "g6.2",
+       "lv": "Om et barn betyr *good* også «snill, lydig». Man kan også si *well-behaved* — veloppdragen, lydig."
+      }
+     ]
+    },
+    {
+     "title": "7. Ordstilling",
+     "items": [
+      {
+       "id": "g7.1",
+       "lv": "I en fortellende setning er rekkefølgen vanligvis: subjekt — verb — resten. Ordet *then* kan stå først i setningen eller foran verbet. Subjektet står likevel foran verbet, i motsetning til på norsk («så går jenta»)."
+      },
+      {
+       "id": "g7.2",
+       "en": "Then the girl goes out and works.",
+       "lv": "Så går jenta ut og arbeider."
+      },
+      {
+       "id": "g7.3",
+       "en": "The girl then goes out and works.",
+       "lv": "Jenta går så ut og arbeider."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "partulko",
+   "title": "Oversett",
+   "intro": "Si det på engelsk. Etterpå ser du svaret på kortet.",
+   "groups": [
+    {
+     "items": [
+      {
+       "id": "t.1",
+       "type": "translate",
+       "lv": "Hvem er det faren elsker?",
+       "en": "Who does the father love?",
+       "also": [
+        "Whom does the father love?"
+       ]
+      },
+      {
+       "id": "t.2",
+       "type": "translate",
+       "lv": "Hvem er det læreren roser?",
+       "en": "Who is the teacher praising?",
+       "also": [
+        "Whom is the teacher praising?",
+        "Who's the teacher praising?",
+        "Who does the teacher praise?"
+       ]
+      },
+      {
+       "id": "t.3",
+       "type": "translate",
+       "lv": "Hva tar du?",
+       "en": "What are you taking?"
+      },
+      {
+       "id": "t.4",
+       "type": "translate",
+       "lv": "Hvem er det du spør?",
+       "en": "Who are you asking?",
+       "also": [
+        "Whom are you asking?"
+       ]
+      },
+      {
+       "id": "t.5",
+       "type": "translate",
+       "lv": "Hvem er det læreren irettesetter?",
+       "en": "Who is the teacher scolding?",
+       "also": [
+        "Whom is the teacher scolding?",
+        "Who's the teacher scolding?",
+        "Who does the teacher scold?"
+       ]
+      },
+      {
+       "id": "t.6",
+       "type": "translate",
+       "lv": "Læreren spør eleven.",
+       "en": "The teacher is asking the pupil.",
+       "also": [
+        "The teacher asks the pupil."
+       ]
+      },
+      {
+       "id": "t.7",
+       "type": "translate",
+       "lv": "Hvordan svarer eleven?",
+       "en": "How is the pupil answering?",
+       "also": [
+        "How does the pupil answer?"
+       ]
+      },
+      {
+       "id": "t.8",
+       "type": "translate",
+       "lv": "Eleven svarer dårlig.",
+       "en": "The pupil is answering badly.",
+       "also": [
+        "The pupil answers badly."
+       ]
+      },
+      {
+       "id": "t.9",
+       "type": "translate",
+       "lv": "Svarer eleven dårlig?",
+       "en": "Is the pupil answering badly?",
+       "also": [
+        "Does the pupil answer badly?"
+       ]
+      },
+      {
+       "id": "t.10",
+       "type": "translate",
+       "lv": "Nei, eleven svarer ikke dårlig, hun svarer godt.",
+       "en": "No, the pupil is not answering badly; she is answering well.",
+       "also": [
+        "No, the pupil isn't answering badly; she's answering well."
+       ]
+      },
+      {
+       "id": "t.11",
+       "type": "translate",
+       "lv": "Jenta tar pennen, blyanten og kniven.",
+       "en": "The girl is taking the pen, the pencil and the knife.",
+       "also": [
+        "The girl is taking a pen, a pencil and a knife.",
+        "The girl takes the pen, the pencil and the knife."
+       ]
+      },
+      {
+       "id": "t.12",
+       "type": "translate",
+       "lv": "Hun legger fra seg kniven og pennen.",
+       "en": "She is putting down the knife and the pen.",
+       "also": [
+        "She's putting down the knife and the pen.",
+        "She is putting the knife and the pen down.",
+        "She puts down the knife and the pen."
+       ]
+      },
+      {
+       "id": "t.13",
+       "type": "translate",
+       "lv": "Jenta går ut og arbeider.",
+       "en": "The girl goes out and works.",
+       "also": [
+        "The girl is going out and working.",
+        "The girl goes outside and works."
+       ]
+      },
+      {
+       "id": "t.14",
+       "type": "translate",
+       "lv": "Hvordan er barnet?",
+       "en": "What is the child like?",
+       "also": [
+        "What's the child like?"
+       ]
+      },
+      {
+       "id": "t.15",
+       "type": "translate",
+       "lv": "Barnet er lydig.",
+       "en": "The child is good.",
+       "also": [
+        "The child is well-behaved."
+       ]
+      },
+      {
+       "id": "t.16",
+       "type": "translate",
+       "lv": "Faren og moren elsker barnet.",
+       "en": "The father and the mother love the child.",
+       "also": [
+        "The father and mother love the child."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
