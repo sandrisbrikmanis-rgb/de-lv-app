@@ -925,7 +925,7 @@
   ],
   "explanation": [
    "Glavna ideja: pasar znači dogoditi se: ¿Qué pasa? — Što se događa?",
-   "Uz vrijeme znači provesti: pasar el verano en el campo. Uz por i mjesto znači proći pokraj nečega ili kroz nešto.",
+   "Uz vremensku odrednicu znači provesti: pasar el verano en el campo. Uz por i mjesto znači proći pokraj nečega ili kroz nešto.",
    "Za stolom ¿Me pasas…? znači „hoćeš li mi dodati…?”"
   ],
   "examples": [
@@ -3274,7 +3274,7 @@
    }
   ],
   "tip": [
-   "Ako se nešto može podići ili nositi, to je teško, a ako netko stalno priča ili moljaka, on je naporan.",
+   "Ako je riječ o nečemu što se podiže ili nosi, znači težak, a ako je riječ o nekome tko stalno priča ili moljaka, znači naporan.",
    "Riječ dolazi od glagola pesar (težiti): Pesa mucho, es muy pesado."
   ],
   "important": [
@@ -3411,7 +3411,7 @@
    "tip": [
     {
      "purple": [
-      "teško",
+      "težak",
       "naporan"
      ]
     },
@@ -7612,7 +7612,8 @@
       "Hemos discutido"
      ],
      "purple": [
-      "posvađali smo se"
+      "posvađali",
+      "se"
      ]
     },
     {
@@ -7638,7 +7639,7 @@
   ],
   "explanation": [
    "Glavna ideja: raro obično znači čudan, ali i rijedak ako se nešto vrlo malo viđa.",
-   "Ser raro znači biti čudan po naravi, a estar raro danas se čudno ponašati.",
+   "Ser raro znači biti čudan po naravi, a estar raro čudno se ponašati, na primjer danas.",
    "Oblici se slažu s imenicom: raro, rara, raros, raras."
   ],
   "examples": [
@@ -8332,7 +8333,7 @@
   "explanation": [
    "Glavna ideja: suspender znači prekinuti ili otkazati utakmicu, sastanak ili koncert.",
    "U školi suspender znači pasti na ispitu: suspender Matemáticas.",
-   "U doslovnom smislu znači objesiti nešto u zrak, obično suspender del techo — objesiti o strop."
+   "U doslovnom smislu znači objesiti nešto da visi u zraku, obično suspender del techo — objesiti o strop."
   ],
   "examples": [
    {
@@ -8341,7 +8342,7 @@
    },
    {
     "es": "Mi hermano ha suspendido el examen de Física.",
-    "lv": "Moj je brat pao ispit iz fizike."
+    "lv": "Moj je brat pao na ispitu iz fizike."
    },
    {
     "es": "Suspendieron una gran lámpara del techo.",
@@ -8467,7 +8468,7 @@
      },
      "lv": {
       "purple": [
-       "past ćeš"
+       "past"
       ]
      }
     }
@@ -9293,7 +9294,7 @@
   ],
   "tip": [
    "Gledaj što stoji u blizini: vídeo ili música — reproducirati, libro ili copias — umnožiti, cuadro ili maqueta — prikazati.",
-   "Sa se znači razmnožavati se: Los conejos se reproducen rápido. — Zečevi se brzo razmnožavaju."
+   "Sa se znači razmnožavati se: Los conejos se reproducen rápido. — Kunići se brzo razmnožavaju."
   ],
   "important": [
    "U svakodnevnom govoru „pustiti glazbu” je poner música; reproducir zvuči tehnički.",
@@ -9932,7 +9933,7 @@
   ],
   "explanation": [
    "Glavna ideja: exponer znači izložiti slike ili robu da ih drugi vide.",
-   "Kad je riječ o mislima, planu ili temi, znači iznijeti, a exponer a suncu ili opasnosti znači izložiti nečemu.",
+   "Kad je riječ o mislima, planu ili temi, znači iznijeti, a exponer a uz sunce ili opasnost znači izložiti nečemu.",
    "Oblici su kao kod glagola poner: expongo, expones, expone, u prošlosti expuso, u složenom prošlom vremenu expuesto."
   ],
   "examples": [
@@ -10536,7 +10537,8 @@
      },
      "lv": {
       "purple": [
-       "Obraćam Vam se"
+       "Obraćam",
+       "se"
       ]
      }
     }
@@ -10596,7 +10598,8 @@
       "Me dirijo a usted para…"
      ],
      "purple": [
-      "Obraćam Vam se"
+      "Obraćam",
+      "se"
      ]
     }
    ],
@@ -10893,7 +10896,7 @@
    {
     "word": "suspender",
     "meaning": "pasti (ispit); prekinuti",
-    "example": "Ha suspendido Química. – Pao je kemiju."
+    "example": "Ha suspendido Química. – Pao je iz kemije."
    },
    {
     "word": "probar",

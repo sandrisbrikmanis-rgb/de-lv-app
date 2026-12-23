@@ -1,0 +1,2298 @@
+[
+ {
+  "id": "a1:109",
+  "level": "A1",
+  "es": "la carta",
+  "type": "POLY",
+  "translation": "Pismo • Jelovnik • Karta za igranje",
+  "forms": [
+   "carta",
+   "cartas"
+  ],
+  "explanation": [
+   "Glavna ideja: carta je pismo koje se šalje poštom, ali i jelovnik u restoranu i karta za igranje.",
+   "Značenje se vidi iz rečenice: escribir una carta — pisati pismo, pedir la carta — zatražiti jelovnik, jugar a las cartas — igrati karte.",
+   "Množina je ista za sva značenja: las cartas."
+  ],
+  "examples": [
+   {
+    "es": "He recibido una carta de mi abuela.",
+    "lv": "Dobio sam pismo od bake."
+   },
+   {
+    "es": "¿Nos trae la carta, por favor?",
+    "lv": "Možete li nam doneti jelovnik, molim Vas?"
+   },
+   {
+    "es": "Por la noche jugamos a las cartas.",
+    "lv": "Uveče igramo karte."
+   },
+   {
+    "es": "Tienes que firmar esta carta.",
+    "lv": "Moraš da potpišeš ovo pismo."
+   },
+   {
+    "es": "En la carta hay mucho pescado.",
+    "lv": "Na jelovniku ima mnogo ribe."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el mapa",
+    "meaning": "geografska karta; mapa",
+    "example": "El mapa está en el coche. – Mapa je u autu."
+   },
+   {
+    "word": "la tarjeta",
+    "meaning": "kartica (bankovna); čestitka",
+    "example": "¿Puedo pagar con tarjeta? – Mogu li da platim karticom?"
+   },
+   {
+    "word": "el menú",
+    "meaning": "dnevni meni; jelovnik",
+    "example": "El menú del día cuesta doce euros. – Dnevni meni košta dvanaest evra."
+   }
+  ],
+  "tip": [
+   "U restoranu misli na jelovnik, kod poštanskog sandučeta na pismo, a za stolom za igru na karte.",
+   "Izraz a la carta znači birati jela sa jelovnika, a ne uzeti dnevni meni."
+  ],
+  "important": [
+   "Carta ne pokazuje put: geografska karta je el mapa.",
+   "Za plaćanje se koristi la tarjeta, a ne la carta."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "carta"
+     ],
+     "purple": [
+      "pismo",
+      "jelovnik",
+      "karta za igranje"
+     ]
+    },
+    {
+     "blue": [
+      "escribir una carta",
+      "pedir la carta",
+      "jugar a las cartas"
+     ],
+     "purple": [
+      "pismo",
+      "jelovnik",
+      "karte"
+     ]
+    },
+    {
+     "blue": [
+      "las cartas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pismo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jelovnik"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cartas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "karte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pismo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jelovniku"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el mapa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "geografska karta",
+       "mapa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la tarjeta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kartica",
+       "čestitka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el menú"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dnevni meni",
+       "jelovnik"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "jelovnik",
+      "pismo",
+      "karte"
+     ]
+    },
+    {
+     "blue": [
+      "a la carta"
+     ],
+     "purple": [
+      "jelovnika"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Carta",
+      "el mapa"
+     ]
+    },
+    {
+     "blue": [
+      "la tarjeta",
+      "la carta"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:194",
+  "level": "A2",
+  "es": "el banco",
+  "type": "POLY",
+  "translation": "Banka • Klupa • Jato riba",
+  "forms": [
+   "banco",
+   "bancos"
+  ],
+  "explanation": [
+   "Glavna ideja: banco je banka u kojoj se čuva novac, a u parku je to klupa na kojoj se sedi.",
+   "U moru je un banco de peces jato riba.",
+   "Sva značenja su muškog roda: el banco, los bancos."
+  ],
+  "examples": [
+   {
+    "es": "El banco abre a las nueve.",
+    "lv": "Banka se otvara u devet."
+   },
+   {
+    "es": "Nos sentamos en un banco del parque.",
+    "lv": "Seli smo na klupu u parku."
+   },
+   {
+    "es": "Mi hermana trabaja en un banco.",
+    "lv": "Moja sestra radi u banci."
+   },
+   {
+    "es": "Este banco está recién pintado.",
+    "lv": "Ova klupa je tek ofarbana."
+   },
+   {
+    "es": "Los buzos vieron un banco de peces.",
+    "lv": "Ronioci su ugledali jato riba."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la silla",
+    "meaning": "stolica",
+    "example": "La silla es muy cómoda. – Stolica je veoma udobna."
+   },
+   {
+    "word": "el cajero",
+    "meaning": "bankomat",
+    "example": "¿Hay un cajero cerca? – Ima li bankomat u blizini?"
+   },
+   {
+    "word": "la caja",
+    "meaning": "kasa; kutija",
+    "example": "Pague en la caja, por favor. – Platite na kasi, molim Vas."
+   }
+  ],
+  "tip": [
+   "Gledaj glagol: sentarse en un banco — sesti na klupu, sacar dinero del banco — podići novac iz banke.",
+   "Uz reč peces (ribe) banco je uvek jato."
+  ],
+  "important": [
+   "Rečenica Estoy en el banco može da znači „u banci sam” ili „na klupi sam”; to se vidi iz situacije.",
+   "Stolica sa naslonom za jednu osobu je la silla, a ne el banco."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "banco"
+     ],
+     "purple": [
+      "banka",
+      "klupa"
+     ]
+    },
+    {
+     "blue": [
+      "un banco de peces"
+     ],
+     "purple": [
+      "jato riba"
+     ]
+    },
+    {
+     "blue": [
+      "el banco",
+      "los bancos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Banka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "klupu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "banci"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "klupa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jato riba"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la silla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stolica"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cajero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bankomat"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la caja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kasa",
+       "kutija"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sentarse en un banco",
+      "sacar dinero del banco"
+     ],
+     "purple": [
+      "klupu",
+      "banke"
+     ]
+    },
+    {
+     "blue": [
+      "peces",
+      "banco"
+     ],
+     "purple": [
+      "jato"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Estoy en el banco"
+     ],
+     "purple": [
+      "banci",
+      "klupi"
+     ]
+    },
+    {
+     "blue": [
+      "la silla",
+      "el banco"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:658",
+  "level": "A1",
+  "es": "el tiempo",
+  "type": "POLY",
+  "translation": "Vreme (koje prolazi) • Vreme (napolju) • Poluvreme",
+  "forms": [
+   "tiempo"
+  ],
+  "explanation": [
+   "Glavna ideja: tiempo je vreme koje prolazi, ali i vreme napolju.",
+   "Za vreme napolju pita se: ¿Qué tiempo hace? Kada nas zanima koliko dugo nešto traje, pitamo: ¿Cuánto tiempo?",
+   "U sportu je el primer tiempo prvo poluvreme, a el segundo tiempo drugo poluvreme."
+  ],
+  "examples": [
+   {
+    "es": "No tengo tiempo hoy.",
+    "lv": "Danas nemam vremena."
+   },
+   {
+    "es": "Hoy hace buen tiempo.",
+    "lv": "Danas je lepo vreme."
+   },
+   {
+    "es": "El tiempo cambia mucho en abril.",
+    "lv": "U aprilu se vreme često menja."
+   },
+   {
+    "es": "¿Cuánto tiempo necesitas?",
+    "lv": "Koliko ti vremena treba?"
+   },
+   {
+    "es": "Marcaron dos goles en el primer tiempo.",
+    "lv": "Postigli su dva gola u prvom poluvremenu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la hora",
+    "meaning": "sat; vreme na satu",
+    "example": "¿Qué hora es? – Koliko je sati?"
+   },
+   {
+    "word": "la vez",
+    "meaning": "put (jednom, dvaput…)",
+    "example": "Lo he leído una vez. – Pročitao sam to jednom."
+   },
+   {
+    "word": "el clima",
+    "meaning": "klima",
+    "example": "El clima del sur es seco. – Klima na jugu je suva."
+   }
+  ],
+  "tip": [
+   "Ako je pored reč buen ili mal, obično se govori o vremenu napolju: hace mal tiempo — loše je vreme. Ali hace mucho tiempo znači „davno”.",
+   "I na srpskom reč „vreme” može da znači oboje: „nemam vremena” i „ružno vreme”."
+  ],
+  "important": [
+   "Za vreme na satu ne koristi se tiempo: kaži ¿Qué hora es?",
+   "„Tri puta” je tres veces, a ne „tres tiempos”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tiempo"
+     ],
+     "purple": [
+      "vreme"
+     ]
+    },
+    {
+     "blue": [
+      "¿Qué tiempo hace?",
+      "¿Cuánto tiempo?"
+     ],
+     "purple": [
+      "vreme"
+     ]
+    },
+    {
+     "blue": [
+      "el primer tiempo",
+      "el segundo tiempo"
+     ],
+     "purple": [
+      "poluvreme"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vremena"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vreme"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vreme"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vremena"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "poluvremenu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la hora"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sat",
+       "vreme na satu"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la vez"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "put"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el clima"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "klima"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "buen",
+      "mal",
+      "hace mal tiempo",
+      "hace mucho tiempo"
+     ],
+     "purple": [
+      "vremenu",
+      "vreme"
+     ]
+    },
+    {
+     "purple": [
+      "vreme",
+      "vremena"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tiempo",
+      "¿Qué hora es?"
+     ]
+    },
+    {
+     "blue": [
+      "tres veces"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:349",
+  "level": "A1",
+  "es": "la tienda",
+  "type": "POLY",
+  "translation": "Prodavnica • Šator",
+  "forms": [
+   "tienda",
+   "tiendas"
+  ],
+  "explanation": [
+   "Glavna ideja: tienda je obično prodavnica, ali na kampovanju je to šator.",
+   "Da bude jasno, za šator postoji pun naziv: la tienda de campaña.",
+   "Vrsta prodavnice dodaje se pomoću predloga de: una tienda de ropa — prodavnica odeće."
+  ],
+  "examples": [
+   {
+    "es": "La tienda cierra a las ocho.",
+    "lv": "Prodavnica se zatvara u osam."
+   },
+   {
+    "es": "Dormimos en una tienda de campaña.",
+    "lv": "Spavali smo u šatoru."
+   },
+   {
+    "es": "Hay una tienda de zapatos en esta calle.",
+    "lv": "U ovoj ulici ima jedna prodavnica cipela."
+   },
+   {
+    "es": "La tienda es para tres personas.",
+    "lv": "Šator je za tri osobe."
+   },
+   {
+    "es": "¿Me ayudas a montar la tienda?",
+    "lv": "Hoćeš li mi pomoći da postavim šator?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el supermercado",
+    "meaning": "supermarket",
+    "example": "Compro la leche en el supermercado. – Mleko kupujem u supermarketu."
+   },
+   {
+    "word": "el mercado",
+    "meaning": "pijaca",
+    "example": "El mercado abre los sábados. – Pijaca radi subotom."
+   },
+   {
+    "word": "el centro comercial",
+    "meaning": "tržni centar",
+    "example": "Quedamos en el centro comercial. – Nalazimo se u tržnom centru."
+   }
+  ],
+  "tip": [
+   "Uz glagole montar (postaviti) i dormir en (spavati u) tienda je šator, a uz comprar (kupovati) i abrir (otvarati) prodavnica.",
+   "Izraz ir de tiendas znači ići po prodavnicama."
+  ],
+  "important": [
+   "Velika prodavnica hrane obično se zove el supermercado, a ne la tienda.",
+   "Oba značenja su ženskog roda: una tienda pequeña — mala prodavnica ili mali šator."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tienda"
+     ],
+     "purple": [
+      "prodavnica",
+      "šator"
+     ]
+    },
+    {
+     "blue": [
+      "la tienda de campaña"
+     ],
+     "purple": [
+      "šator"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "una tienda de ropa"
+     ],
+     "purple": [
+      "prodavnice",
+      "prodavnica"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Prodavnica"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "šatoru"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prodavnica"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Šator"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "šator"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el supermercado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "supermarket"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el mercado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pijaca"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el centro comercial"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tržni centar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "montar",
+      "dormir en",
+      "tienda",
+      "comprar",
+      "abrir"
+     ],
+     "purple": [
+      "šator",
+      "prodavnica"
+     ]
+    },
+    {
+     "blue": [
+      "ir de tiendas"
+     ],
+     "purple": [
+      "prodavnicama"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el supermercado",
+      "la tienda"
+     ],
+     "purple": [
+      "prodavnica"
+     ]
+    },
+    {
+     "blue": [
+      "una tienda pequeña"
+     ],
+     "purple": [
+      "prodavnica",
+      "šator"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1227",
+  "level": "A2",
+  "es": "la cola",
+  "type": "POLY",
+  "translation": "Red • Rep • Lepak",
+  "forms": [
+   "cola"
+  ],
+  "explanation": [
+   "Glavna ideja: cola je rep životinje, ali i red u kojem ljudi čekaju.",
+   "Čekati u redu je hacer cola. Stati u red je ponerse a la cola.",
+   "Cola je i lepak, naročito za drvo i papir."
+  ],
+  "examples": [
+   {
+    "es": "Hay mucha cola en la panadería.",
+    "lv": "U pekari je veliki red."
+   },
+   {
+    "es": "El gato tiene la cola negra.",
+    "lv": "Mačka ima crn rep."
+   },
+   {
+    "es": "Hicimos cola media hora.",
+    "lv": "Čekali smo u redu pola sata."
+   },
+   {
+    "es": "Pega la madera con cola.",
+    "lv": "Zalepi drvo lepkom."
+   },
+   {
+    "es": "El perro mueve la cola.",
+    "lv": "Pas maše repom."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la fila",
+    "meaning": "red (sedišta ili ljudi)",
+    "example": "Estamos en la segunda fila. – Mi smo u drugom redu."
+   },
+   {
+    "word": "el pegamento",
+    "meaning": "lepak",
+    "example": "¿Tienes pegamento? – Imaš li lepak?"
+   },
+   {
+    "word": "el rabo",
+    "meaning": "rep",
+    "example": "El perro tiene el rabo corto. – Pas ima kratak rep."
+   }
+  ],
+  "tip": [
+   "Zamisli red ljudi kao dugačak rep iza vrata — tako se oba značenja lako pamte.",
+   "Ako je pored glagol hacer, misli se na red, a ako je pored životinja, na rep."
+  ],
+  "important": [
+   "Red sedišta u bioskopu je la fila, a ne la cola.",
+   "Piće se zove la Coca-Cola ili el refresco de cola; to je druga reč koja se isto piše."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cola"
+     ],
+     "purple": [
+      "rep",
+      "red"
+     ]
+    },
+    {
+     "blue": [
+      "hacer cola",
+      "ponerse a la cola"
+     ],
+     "purple": [
+      "redu",
+      "red"
+     ]
+    },
+    {
+     "blue": [
+      "Cola"
+     ],
+     "purple": [
+      "lepak"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "red"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rep"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "redu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lepkom"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "repom"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la fila"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "red"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pegamento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lepak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el rabo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rep"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "red",
+      "rep"
+     ]
+    },
+    {
+     "blue": [
+      "hacer"
+     ],
+     "purple": [
+      "red",
+      "rep"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la fila",
+      "la cola"
+     ]
+    },
+    {
+     "blue": [
+      "la Coca-Cola",
+      "el refresco de cola"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:791",
+  "level": "A2",
+  "es": "la vela",
+  "type": "POLY",
+  "translation": "Sveća • Jedro",
+  "forms": [
+   "vela",
+   "velas"
+  ],
+  "explanation": [
+   "Glavna ideja: vela je sveća koja gori, ali i jedro na brodu.",
+   "Uz sveće idu glagoli encender (upaliti) i apagar (ugasiti), a uz jedra reči barco (brod) i viento (vetar).",
+   "Jedrenje kao sport je la vela, a jedrilica je el barco de vela."
+  ],
+  "examples": [
+   {
+    "es": "Enciende una vela, por favor.",
+    "lv": "Upali sveću, molim te."
+   },
+   {
+    "es": "El barco tiene una vela blanca.",
+    "lv": "Brod ima belo jedro."
+   },
+   {
+    "es": "La tarta tiene diez velas.",
+    "lv": "Na torti je deset sveća."
+   },
+   {
+    "es": "El viento rompió la vela.",
+    "lv": "Vetar je pocepao jedro."
+   },
+   {
+    "es": "Cenamos a la luz de las velas.",
+    "lv": "Večerali smo uz svetlost sveća."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la lámpara",
+    "meaning": "lampa",
+    "example": "La lámpara no funciona. – Lampa ne radi."
+   },
+   {
+    "word": "la bombilla",
+    "meaning": "sijalica",
+    "example": "Hay que cambiar la bombilla. – Treba zameniti sijalicu."
+   },
+   {
+    "word": "el barco",
+    "meaning": "brod; čamac",
+    "example": "El barco sale a las diez. – Brod polazi u deset."
+   }
+  ],
+  "tip": [
+   "Na torti i na stolu je sveća, a na brodu jedro.",
+   "Izraz pasar la noche en vela znači ne spavati cele noći. Nekada se noću bdelo uz sveću, pa se to lako pamti."
+  ],
+  "important": [
+   "Oba značenja su ženskog roda: la vela, las velas.",
+   "Ne mešaj vela i velo: el velo je veo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "vela"
+     ],
+     "purple": [
+      "sveća",
+      "jedro"
+     ]
+    },
+    {
+     "blue": [
+      "encender",
+      "apagar",
+      "barco",
+      "viento"
+     ],
+     "purple": [
+      "sveće",
+      "jedra"
+     ]
+    },
+    {
+     "blue": [
+      "la vela",
+      "el barco de vela"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sveću"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jedro"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sveća"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jedro"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sveća"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la lámpara"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lampa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la bombilla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sijalica"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el barco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "brod",
+       "čamac"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "sveća",
+      "jedro"
+     ]
+    },
+    {
+     "blue": [
+      "pasar la noche en vela"
+     ],
+     "purple": [
+      "sveću"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la vela",
+      "las velas"
+     ]
+    },
+    {
+     "blue": [
+      "vela",
+      "velo",
+      "el velo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:830",
+  "level": "A2",
+  "es": "la cuenta",
+  "type": "POLY",
+  "translation": "Račun (u banci) • Račun (u restoranu) • Računica",
+  "forms": [
+   "cuenta",
+   "cuentas"
+  ],
+  "explanation": [
+   "Glavna ideja: cuenta je račun u banci, račun u restoranu, ali i matematička računica.",
+   "U banci se kaže abrir una cuenta — otvoriti račun. U kafiću se kaže pedir la cuenta — zatražiti račun.",
+   "U množini hacer cuentas znači računati."
+  ],
+  "examples": [
+   {
+    "es": "La cuenta, por favor.",
+    "lv": "Račun, molim!"
+   },
+   {
+    "es": "Quiero abrir una cuenta en este banco.",
+    "lv": "Želim da otvorim račun u ovoj banci."
+   },
+   {
+    "es": "Esta cuenta está mal: dos y dos son cuatro.",
+    "lv": "Ova računica je pogrešna: dva i dva su četiri."
+   },
+   {
+    "es": "¿Quién paga la cuenta?",
+    "lv": "Ko plaća račun?"
+   },
+   {
+    "es": "He olvidado la contraseña de mi cuenta.",
+    "lv": "Zaboravio sam lozinku za svoj račun."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la factura",
+    "meaning": "račun (za uslugu ili robu); faktura",
+    "example": "La factura de la luz es muy alta. – Račun za struju je veoma visok."
+   },
+   {
+    "word": "el cuento",
+    "meaning": "bajka; priča",
+    "example": "Léeme un cuento. – Pročitaj mi bajku."
+   },
+   {
+    "word": "el recibo",
+    "meaning": "priznanica",
+    "example": "Guarda el recibo. – Sačuvaj priznanicu."
+   }
+  ],
+  "tip": [
+   "U restoranu je cuenta račun koji plaćaš, u banci i na internetu račun koji otvaraš, a u matematici računica.",
+   "Izraz darse cuenta de znači primetiti ili shvatiti: Me di cuenta tarde. — Kasno sam shvatio."
+  ],
+  "important": [
+   "Račun za struju ili telefon obično je la factura, a ne la cuenta.",
+   "Ne mešaj la cuenta i el cuento: jedno slovo menja značenje iz „račun” u „bajka”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cuenta"
+     ],
+     "purple": [
+      "račun",
+      "računica"
+     ]
+    },
+    {
+     "blue": [
+      "abrir una cuenta",
+      "pedir la cuenta"
+     ],
+     "purple": [
+      "račun"
+     ]
+    },
+    {
+     "blue": [
+      "hacer cuentas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Račun"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "račun"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "računica"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "račun"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "račun"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la factura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "račun",
+       "faktura"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cuento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bajka",
+       "priča"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el recibo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "priznanica"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cuenta"
+     ],
+     "purple": [
+      "račun",
+      "računica"
+     ]
+    },
+    {
+     "blue": [
+      "darse cuenta de",
+      "Me di cuenta tarde."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la factura",
+      "la cuenta"
+     ]
+    },
+    {
+     "blue": [
+      "la cuenta",
+      "el cuento"
+     ],
+     "purple": [
+      "račun"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1363",
+  "level": "A2",
+  "es": "la estación",
+  "type": "POLY",
+  "translation": "Stanica • Godišnje doba",
+  "forms": [
+   "estación",
+   "estaciones"
+  ],
+  "explanation": [
+   "Glavna ideja: estación je stanica na kojoj staje voz, ali i godišnje doba.",
+   "Da bude jasno, kaže se la estación de tren — železnička stanica i la estación del año — godišnje doba.",
+   "U množini se akcenat ne piše: la estación, las estaciones."
+  ],
+  "examples": [
+   {
+    "es": "El tren llega a la estación a las seis.",
+    "lv": "Voz stiže na stanicu u šest."
+   },
+   {
+    "es": "El otoño es mi estación favorita.",
+    "lv": "Jesen je moje omiljeno godišnje doba."
+   },
+   {
+    "es": "¿Dónde está la estación de metro?",
+    "lv": "Gde je stanica metroa?"
+   },
+   {
+    "es": "El año tiene cuatro estaciones.",
+    "lv": "Godina ima četiri godišnja doba."
+   },
+   {
+    "es": "Te espero delante de la estación.",
+    "lv": "Čekam te ispred stanice."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la parada",
+    "meaning": "stajalište",
+    "example": "La parada de autobús está allí. – Autobusko stajalište je tamo."
+   },
+   {
+    "word": "la temporada",
+    "meaning": "sezona",
+    "example": "La temporada de fútbol empieza en agosto. – Fudbalska sezona počinje u avgustu."
+   },
+   {
+    "word": "el andén",
+    "meaning": "peron",
+    "example": "El tren sale del andén dos. – Voz polazi sa drugog perona."
+   }
+  ],
+  "tip": [
+   "Ako su u rečenici reči tren, metro ili autobús, to je stanica, a ako su año, verano ili invierno, to je godišnje doba.",
+   "Godišnja doba na španskom su: la primavera, el verano, el otoño, el invierno."
+  ],
+  "important": [
+   "Autobusko stajalište na ulici je la parada, a autobuska stanica je la estación de autobuses.",
+   "Sportska ili turistička sezona je la temporada, a ne la estación."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "estación"
+     ],
+     "purple": [
+      "stanica",
+      "godišnje doba"
+     ]
+    },
+    {
+     "blue": [
+      "la estación de tren",
+      "la estación del año"
+     ],
+     "purple": [
+      "stanica",
+      "godišnje doba"
+     ]
+    },
+    {
+     "blue": [
+      "la estación",
+      "las estaciones"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stanicu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "godišnje doba"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stanica"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "godišnja doba"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stanice"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la parada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stajalište"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la temporada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sezona"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el andén"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "peron"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tren",
+      "metro",
+      "autobús",
+      "año",
+      "verano",
+      "invierno"
+     ],
+     "purple": [
+      "stanica",
+      "godišnje doba"
+     ]
+    },
+    {
+     "blue": [
+      "la primavera",
+      "el verano",
+      "el otoño",
+      "el invierno"
+     ],
+     "purple": [
+      "Godišnja doba"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la parada",
+      "la estación de autobuses"
+     ],
+     "purple": [
+      "stanica"
+     ]
+    },
+    {
+     "blue": [
+      "la temporada",
+      "la estación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1224",
+  "level": "A2",
+  "es": "el sueño",
+  "type": "POLY",
+  "translation": "San (spavanje) • San (koji sanjamo)",
+  "forms": [
+   "sueño",
+   "sueños"
+  ],
+  "explanation": [
+   "Glavna ideja: sueño je san kao spavanje, ali i san koji sanjamo noću ili o kojem maštamo u životu.",
+   "Tengo sueño znači „spava mi se”. He tenido un sueño znači „usnio sam san”.",
+   "Član un obično pokazuje da je reč o onome što sanjamo: un sueño. Množina los sueños su snovi."
+  ],
+  "examples": [
+   {
+    "es": "Tengo mucho sueño.",
+    "lv": "Mnogo mi se spava."
+   },
+   {
+    "es": "Esta noche he tenido un sueño raro.",
+    "lv": "Noćas sam usnio čudan san."
+   },
+   {
+    "es": "El café me quita el sueño.",
+    "lv": "Kafa mi razbija san."
+   },
+   {
+    "es": "Su sueño es vivir en la playa.",
+    "lv": "Njen san je da živi pored mora."
+   },
+   {
+    "es": "Por fin se cumplieron sus sueños.",
+    "lv": "Konačno su mu se ostvarili snovi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dormir",
+    "meaning": "spavati",
+    "example": "Los niños duermen. – Deca spavaju."
+   },
+   {
+    "word": "soñar",
+    "meaning": "sanjati; maštati",
+    "example": "Sueño con viajar mucho. – Sanjam o tome da mnogo putujem."
+   },
+   {
+    "word": "cansado",
+    "meaning": "umoran",
+    "example": "Estoy cansado del viaje. – Umoran sam od puta."
+   }
+  ],
+  "tip": [
+   "Uz glagol tener bez člana to je potreba za spavanjem: tener sueño. Uz un ili mi to je obično san koji sanjamo.",
+   "Sueño je i oblik glagola soñar: yo sueño — ja sanjam."
+  ],
+  "important": [
+   "„Spava mi se” je tengo sueño, a ne „soy sueño” ili „estoy sueño”.",
+   "Sanjati nekoga ili nešto je soñar con: Sueño contigo. — Sanjam te."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sueño"
+     ],
+     "purple": [
+      "san"
+     ]
+    },
+    {
+     "blue": [
+      "Tengo sueño",
+      "He tenido un sueño"
+     ],
+     "purple": [
+      "spava",
+      "san"
+     ]
+    },
+    {
+     "blue": [
+      "un",
+      "un sueño",
+      "los sueños"
+     ],
+     "purple": [
+      "snovi"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "spava"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "san"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "san"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "san"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueños"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "snovi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dormir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "spavati"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "soñar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sanjati",
+       "maštati"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cansado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "umoran"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tener",
+      "tener sueño",
+      "un",
+      "mi"
+     ],
+     "purple": [
+      "san"
+     ]
+    },
+    {
+     "blue": [
+      "Sueño",
+      "soñar",
+      "yo sueño"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tengo sueño"
+     ],
+     "purple": [
+      "Spava"
+     ]
+    },
+    {
+     "blue": [
+      "soñar con",
+      "Sueño contigo."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1456",
+  "level": "A2",
+  "es": "llevar",
+  "type": "POLY",
+  "translation": "Nositi • Voditi • Nositi (odeću) • Već biti (neko vreme)",
+  "forms": [
+   "llevar",
+   "llevo",
+   "lleva",
+   "llevas"
+  ],
+  "explanation": [
+   "Glavna ideja: llevar znači nositi nešto ili voditi nekoga na drugo mesto, ali i nositi odeću.",
+   "Uz vremenski period llevar pokazuje koliko dugo nešto već traje: Llevo una hora aquí. — Već sam sat vremena ovde.",
+   "Oblici prezenta su pravilni: llevo, llevas, lleva."
+  ],
+  "examples": [
+   {
+    "es": "El camarero lleva los platos a la mesa.",
+    "lv": "Konobar nosi tanjire na sto."
+   },
+   {
+    "es": "¿Me llevas a la estación?",
+    "lv": "Hoćeš li me odvesti na stanicu?"
+   },
+   {
+    "es": "Hoy llevo una camisa azul.",
+    "lv": "Danas nosim plavu košulju."
+   },
+   {
+    "es": "Mi abuelo lleva gafas.",
+    "lv": "Moj deda nosi naočare."
+   },
+   {
+    "es": "Llevo dos años en España.",
+    "lv": "Već sam dve godine u Španiji."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "traer",
+    "meaning": "doneti; dovesti (ovamo)",
+    "example": "¿Me traes un vaso de agua? – Hoćeš li mi doneti čašu vode?"
+   },
+   {
+    "word": "ponerse",
+    "meaning": "obući",
+    "example": "Me pongo el abrigo. – Oblačim kaput."
+   },
+   {
+    "word": "coger",
+    "meaning": "uzeti",
+    "example": "Coge las llaves. – Uzmi ključeve."
+   }
+  ],
+  "tip": [
+   "Llevar ide u smeru „tamo”, a traer u smeru „ovamo”.",
+   "Ako posle llevar stoji odeća ili naočare, to je obično nositi na sebi, a ako stoji vreme (una hora, dos años), nešto već traje."
+  ],
+  "important": [
+   "Llevar opisuje ono što je već na nama. Za sam trenutak oblačenja kaže se ponerse: Me pongo el abrigo.",
+   "„Već sam godinu dana ovde” obično je Llevo un año aquí, a ne „Estoy un año aquí”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "llevar"
+     ],
+     "purple": [
+      "nositi",
+      "voditi"
+     ]
+    },
+    {
+     "blue": [
+      "llevar",
+      "Llevo una hora aquí."
+     ],
+     "purple": [
+      "već",
+      "Već sam"
+     ]
+    },
+    {
+     "blue": [
+      "llevo",
+      "llevas",
+      "lleva"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "lleva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nosi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llevas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "odvesti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llevo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nosim"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lleva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nosi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Llevo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Već sam"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "traer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "doneti",
+       "dovesti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ponerse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "obući"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "coger"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uzeti"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Llevar",
+      "traer"
+     ]
+    },
+    {
+     "blue": [
+      "llevar",
+      "una hora",
+      "dos años"
+     ],
+     "purple": [
+      "nositi",
+      "već"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Llevar",
+      "ponerse",
+      "Me pongo el abrigo."
+     ]
+    },
+    {
+     "blue": [
+      "Llevo un año aquí"
+     ],
+     "purple": [
+      "Već sam"
+     ]
+    }
+   ]
+  }
+ }
+]
