@@ -1,5 +1,5 @@
 """Kartītes no teksta (*zils* _violets_) uz JSON ar sectionAccents.
-python3 tools/build_cards.py cards/paraugs-lv.txt cards/lv/paraugs.json"""
+python3 tools/build_cards.py cards/txt/paraugs.txt cards/lv/paraugs.json"""
 import re,sys,json
 def acc(s):
     d={}
@@ -18,8 +18,9 @@ for bl in re.split(r'(?m)^@ ',open(sys.argv[1]).read())[1:]:
         if k in'XTI':
             n={'X':'explanation','T':'tip','I':'important'}[k];t,d=acc(s);c[n].append(t);a[n].append(d)
         elif k=='E':
-            x,y=s.split(' = ');t,d=acc(x);u,e=acc(y);assert d and e,l
+            x,y=s.split(' = ');t,d=acc(x);u,e=acc(y);assert d and e,('piemērā trūkst izcēluma',l)
             c['examples'].append({'en':t,'lv':u});a['examples'].append({'en':d,'lv':e})
+        elif k=='K':c['check']=s.strip()
         elif k=='C':
             w,m,x=s.split(' = ');assert ' – ' in x
             c['comparison'].append(dict(word=w,meaning=m,example=x))
