@@ -1,0 +1,419 @@
+{
+ "id": "pageInfinitive",
+ "title": "Verb + infinitiv",
+ "subtitle": "acabar de, empezar a, soler",
+ "intro": "Știi deja să spui *tengo que estudiar* și *quiero comer*. La fel poți spune: tocmai am mâncat, încep să lucrez, știu să înot. În română al doilea verb are de obicei „să”, în spaniolă stă la infinitiv.",
+ "sections": [
+  {
+   "title": "Rezumat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Al doilea verb rămâne la infinitiv. Primul se schimbă după persoană, dar *hay que*, *para* și *sin* nu se schimbă."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*acabar de*",
+       "tocmai (am făcut ceva)"
+      ],
+      [
+       "*empezar a*",
+       "a începe"
+      ],
+      [
+       "*dejar de*",
+       "a înceta"
+      ],
+      [
+       "*soler*",
+       "a obișnui"
+      ],
+      [
+       "*hay que*",
+       "trebuie (în general)"
+      ],
+      [
+       "*saber*",
+       "a ști (să faci ceva)"
+      ],
+      [
+       "*para*",
+       "ca să"
+      ],
+      [
+       "*sin*",
+       "fără să"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Acabo de comer.",
+       "Tocmai am mâncat."
+      ],
+      [
+       "Empiezo a trabajar mañana.",
+       "Mâine încep să lucrez."
+      ],
+      [
+       "¿Sabes nadar?",
+       "Știi să înoți?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "acabar",
+       "a termina"
+      ],
+      [
+       "empezar",
+       "a începe"
+      ],
+      [
+       "soler",
+       "a obișnui"
+      ],
+      [
+       "saber",
+       "a ști"
+      ],
+      [
+       "nadar",
+       "a înota"
+      ],
+      [
+       "tocar el piano",
+       "a cânta la pian"
+      ],
+      [
+       "llorar",
+       "a plânge"
+      ],
+      [
+       "gritar",
+       "a țipa, a striga"
+      ],
+      [
+       "mañana",
+       "mâine"
+      ],
+      [
+       "por la mañana",
+       "dimineața"
+      ],
+      [
+       "en verano",
+       "vara"
+      ],
+      [
+       "todo el día",
+       "toată ziua"
+      ],
+      [
+       "temprano",
+       "devreme"
+      ],
+      [
+       "cuando",
+       "când"
+      ],
+      [
+       "el bebé",
+       "bebeluș"
+      ],
+      [
+       "irse",
+       "a pleca"
+      ],
+      [
+       "nada",
+       "nimic"
+      ],
+      [
+       "para",
+       "ca să, pentru"
+      ],
+      [
+       "sin",
+       "fără"
+      ],
+      [
+       "llegar",
+       "a ajunge, a sosi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Formele",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*empezar*",
+      "*soler*",
+      "*saber*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "empiezo",
+       "suelo",
+       "sé"
+      ],
+      [
+       "tú",
+       "empiezas",
+       "sueles",
+       "sabes"
+      ],
+      [
+       "él / ella",
+       "empieza",
+       "suele",
+       "sabe"
+      ],
+      [
+       "nosotros",
+       "empezamos",
+       "solemos",
+       "sabemos"
+      ],
+      [
+       "vosotros",
+       "empezáis",
+       "soléis",
+       "sabéis"
+      ],
+      [
+       "ellos / ellas",
+       "empiezan",
+       "suelen",
+       "saben"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*acabar* și *dejar* se conjugă la fel ca *cantar*. *hay que* nu se schimbă."
+    }
+   ]
+  },
+  {
+   "title": "*acabar de*, *empezar a*, *dejar de*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*acabar de* arată că ceva s-a întâmplat cu o clipă înainte. În română folosim „tocmai” și trecutul, dar în spaniolă *acabar* este la prezent."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo acaba de salir.",
+       "Pablo tocmai a ieșit."
+      ],
+      [
+       "Acabamos de limpiar la cocina.",
+       "Tocmai am curățat bucătăria."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nu uita de cuvintele mici *a* și *de*: *empezar a*, *dejar de*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a llorar.",
+       "Copilul începe să plângă."
+      ],
+      [
+       "¿Cuándo empiezas a estudiar?",
+       "Când începi să înveți?"
+      ],
+      [
+       "¡Deja de gritar!",
+       "Încetează să mai țipi!"
+      ],
+      [
+       "El bebé deja de llorar cuando viene mamá.",
+       "Bebelușul încetează să plângă când vine mama."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Fără *de*, cuvântul *dejar* înseamnă de obicei „a lăsa”: *Dejo el libro en la mesa.* — Las cartea pe masă. Cu un infinitiv, fără *de*, înseamnă „a lăsa pe cineva să facă ceva”."
+    }
+   ]
+  },
+  {
+   "title": "*soler* și *hay que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*soler* — ce face cineva de obicei. În română spunem adesea simplu „de obicei”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En verano solemos ir al lago.",
+       "Vara mergem de obicei la lac."
+      ],
+      [
+       "¿Qué sueles comer por la mañana?",
+       "Ce mănânci de obicei dimineața?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*hay que* — trebuie, dar nu se spune cine. Dacă spui cine trebuie să facă, folosești *tener que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hay que comprar pan.",
+       "Trebuie cumpărată pâine."
+      ],
+      [
+       "Tengo que comprar pan.",
+       "Trebuie să cumpăr pâine."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no tener que* înseamnă „nu e nevoie să”, nu „nu ai voie să”: *No tienes que venir.* — Nu e nevoie să vii. Atenție: „nu trebuie să” poate avea în română ambele sensuri. „Nu ai voie” este *no puedes* sau *no debes*."
+    }
+   ]
+  },
+  {
+   "title": "*saber* sau *poder*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*saber* — am învățat și știu să fac. *poder* — pot acum sau am voie."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar, pero hoy no puedo.",
+       "Știu să înot, dar azi nu pot."
+      ],
+      [
+       "La abuela sabe hacer pan.",
+       "Bunica știe să facă pâine."
+      ],
+      [
+       "¿Puedo abrir la ventana?",
+       "Pot să deschid fereastra?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* și *sin* + infinitiv",
+   "b": [
+    {
+     "t": "text",
+     "s": "*para* + infinitiv — ca să faci ceva. *sin* + infinitiv — fără să faci ceva."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo las tijeras para cortar el papel.",
+       "Iau foarfeca să tai hârtia."
+      ],
+      [
+       "Ana sale sin cerrar la puerta.",
+       "Ana iese fără să închidă ușa."
+      ],
+      [
+       "Luis trabaja todo el día sin comer.",
+       "Luis lucrează toată ziua fără să mănânce."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Așa se spune când ambele acțiuni le face aceeași persoană. „Ca tu să…” este *para que*; despre asta este pagina „Când, ca să, înainte să”."
+    }
+   ]
+  },
+  {
+   "title": "Atenție",
+   "b": [
+    {
+     "t": "text",
+     "s": "*me, te, lo* … se pot lipi la sfârșitul infinitivului sau se pot pune înaintea primului verb: *Acabo de verlo.* = *Lo acabo de ver.* — Tocmai l-am văzut. Cu *hay que* stau doar la sfârșit: *Hay que hacerlo.* — Trebuie făcut."
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Tocmai am ajuns. (noi)",
+       "Acabamos de llegar."
+      ],
+      [
+       "Încetează să te mai joci și vino să mănânci!",
+       "¡Deja de jugar y ven a comer!"
+      ],
+      [
+       "María începe să cânte.",
+       "María empieza a cantar."
+      ],
+      [
+       "Bunicul se scoală de obicei foarte devreme.",
+       "El abuelo suele levantarse muy temprano."
+      ],
+      [
+       "Trebuie închisă fereastra.",
+       "Hay que cerrar la ventana."
+      ],
+      [
+       "Sora mea știe să cânte la pian.",
+       "Mi hermana sabe tocar el piano."
+      ],
+      [
+       "Învăț ca să progresez.",
+       "Estudio para avanzar."
+      ],
+      [
+       "El pleacă fără să spună nimic.",
+       "Se va sin decir nada."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după lecția 21"
+}

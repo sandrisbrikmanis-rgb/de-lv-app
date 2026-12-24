@@ -1,0 +1,363 @@
+{
+ "id": "pagePossessives",
+ "title": "Al meu, al tău, al lui",
+ "subtitle": "mi, tu, su, mío",
+ "intro": "Posesivele arată cui îi aparține ceva. În spaniolă există o formă scurtă, înaintea substantivului, și o formă lungă, care se poate folosi singură.",
+ "sections": [
+  {
+   "title": "Forma scurtă și forma lungă",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mi libro*",
+       "cartea mea",
+       "forma scurtă: înaintea substantivului"
+      ],
+      [
+       "*El libro es mío.*",
+       "Cartea este a mea.",
+       "forma lungă: după ea nu urmează un substantiv"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano vive en Riga.",
+       "Fratele meu locuiește la Riga."
+      ],
+      [
+       "¿Dónde está tu mochila?",
+       "Unde este ghiozdanul tău?"
+      ],
+      [
+       "Este bolígrafo es mío.",
+       "Acest pix este al meu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "los padres",
+       "părinți"
+      ],
+      [
+       "el abrigo",
+       "palton"
+      ],
+      [
+       "el paraguas",
+       "umbrelă"
+      ],
+      [
+       "las gafas",
+       "ochelari"
+      ],
+      [
+       "la maleta",
+       "valiză"
+      ],
+      [
+       "el vecino, la vecina",
+       "vecin, vecină"
+      ],
+      [
+       "el nombre",
+       "nume (al unei persoane)"
+      ],
+      [
+       "nuevo, nueva",
+       "nou, nouă"
+      ],
+      [
+       "simpático, simpática",
+       "simpatic, simpatică"
+      ],
+      [
+       "¿de quién?",
+       "al cui?"
+      ],
+      [
+       "¿cuál?",
+       "care?"
+      ],
+      [
+       "los hijos",
+       "copii (fii și fiice); și fii"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mi, tu, su* — înaintea substantivului",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "un lucru",
+      "mai multe lucruri"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mi",
+       "mis"
+      ],
+      [
+       "tú",
+       "tu",
+       "tus"
+      ],
+      [
+       "él / ella",
+       "su",
+       "sus"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "su",
+       "sus"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Terminația *-s* arată că lucrurile sunt mai multe, nu că sunt mai mulți posesori: *su libro* — cartea lui, a ei sau a lor, *sus libros* — cărțile lui, ale ei sau ale lor."
+    },
+    {
+     "t": "text",
+     "s": "După gen se schimbă doar *nuestro* și *vuestro*, care se acordă cu lucrul: *nuestro coche*, *nuestra casa*. În română spunem „casa mea”, cu articol și cu posesivul la urmă; în spaniolă posesivul stă în față, fără articol: *mi casa*, nu *la mi casa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mis padres trabajan mucho.",
+       "Părinții mei muncesc mult."
+      ],
+      [
+       "Tus amigos son muy simpáticos.",
+       "Prietenii tăi sunt foarte simpatici."
+      ],
+      [
+       "Nuestra casa es pequeña.",
+       "Casa noastră este mică."
+      ],
+      [
+       "¿Vuestros hijos van a la escuela?",
+       "Copiii voștri merg la școală?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "În Mexic *vosotros* nu se folosește, de aceea în loc de *vuestro* acolo se spune *su*."
+    }
+   ]
+  },
+  {
+   "title": "*su* — lui, ei, lor sau al dumneavoastră",
+   "b": [
+    {
+     "t": "text",
+     "s": "*su* poate însemna foarte multe. De obicei sensul se înțelege din conversație. Dacă trebuie să fie mai clar, se spune *de él, de ella, de ellos, de usted* sau se numește persoana."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Señora García, ¿es este su abrigo?",
+       "Doamnă García, acesta este paltonul dumneavoastră?"
+      ],
+      [
+       "Luis y Ana viven aquí. La casa es de ella.",
+       "Luis și Ana locuiesc aici. Casa este a ei."
+      ],
+      [
+       "El coche de Pablo es nuevo.",
+       "Mașina lui Pablo este nouă."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mío, tuyo, suyo* — fără substantiv după ele",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "un lucru",
+      "mai multe lucruri"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mío, mía",
+       "míos, mías"
+      ],
+      [
+       "tú",
+       "tuyo, tuya",
+       "tuyos, tuyas"
+      ],
+      [
+       "él / ella",
+       "suyo, suya",
+       "suyos, suyas"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "suyo, suya",
+       "suyos, suyas"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Aceste forme se acordă cu lucrul în gen și număr: *el abrigo es mío*, *la maleta es mía*, *las gafas son mías*. După *ser*, articolul de obicei nu se pune, deși în română spunem „al meu”, „a mea”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Es tuyo este paraguas?",
+       "Această umbrelă este a ta?"
+      ],
+      [
+       "Estas llaves no son mías.",
+       "Aceste chei nu sunt ale mele."
+      ],
+      [
+       "Mi coche es rojo y el tuyo es azul.",
+       "Mașina mea este roșie, iar a ta este albastră."
+      ],
+      [
+       "Elena es amiga mía.",
+       "Elena este o prietenă de-a mea. (una dintre prietenele mele)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Cu articol înseamnă „al meu, al tău” în locul substantivului: *el mío, la mía, los tuyos*. Forma lungă poate sta și după substantiv: *un amigo mío* — un prieten de-al meu."
+    }
+   ]
+  },
+  {
+   "title": "Al cui este?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Întreabă *¿De quién es …?* dacă este un singur lucru și *¿De quién son …?* dacă sunt mai multe. În răspuns se spune *Es de* + persoana sau *Es mío*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿De quién es este abrigo? — Es de mi hermana.",
+       "Al cui este acest palton? — Este al surorii mele."
+      ],
+      [
+       "¿De quién son estas gafas? — Son mías.",
+       "Ai cui sunt acești ochelari? — Sunt ai mei."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atenție",
+   "b": [
+    {
+     "t": "text",
+     "s": "În română spunem adesea „îmi caut cartea”, „își caută cartea”. În spaniolă se folosesc *mi, tu, su*, după persoana care face acțiunea: *Busco mi libro.* — Îmi caut cartea. *Pablo busca su libro.* — Pablo își caută cartea (sau cartea altcuiva — se înțelege din conversație)."
+    },
+    {
+     "t": "text",
+     "s": "Pentru părțile corpului și hainele de pe tine se folosește adesea articolul, nu *mi*, la fel ca în română: *Levanto la mano.* — Ridic mâna."
+    },
+    {
+     "t": "text",
+     "s": "Accentul grafic schimbă sensul: *tu* — al tău, *tú* — tu; *mi* — al meu, *mí* — mine (după prepoziție: *para mí*)."
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Sora mea lucrează într-o școală.",
+       "Mi hermana trabaja en una escuela."
+      ],
+      [
+       "Unde sunt cheile tale?",
+       "¿Dónde están tus llaves?"
+      ],
+      [
+       "Vecinii noștri sunt simpatici.",
+       "Nuestros vecinos son simpáticos."
+      ],
+      [
+       "Care este numele tău?",
+       "¿Cuál es tu nombre?"
+      ],
+      [
+       "Această valiză nu este a mea.",
+       "Esta maleta no es mía."
+      ],
+      [
+       "Al cui este acest ghiozdan?",
+       "¿De quién es esta mochila?"
+      ],
+      [
+       "Este ghiozdanul lui Pablo.",
+       "Es la mochila de Pablo."
+      ],
+      [
+       "María îi scrie mamei sale.",
+       "María le escribe a su madre."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după lecția 20"
+}

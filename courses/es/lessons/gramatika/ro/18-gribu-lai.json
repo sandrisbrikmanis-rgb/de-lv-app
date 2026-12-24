@@ -1,0 +1,471 @@
+{
+ "id": "pageWish",
+ "title": "Vreau ca tu să…",
+ "subtitle": "quiero que vengas",
+ "intro": "Dacă vreau ca altcineva să facă ceva, în spaniolă al doilea verb își schimbă forma. Această formă se numește *subjuntivo*; ea seamănă cu forma românească „să cânți”, de aceea îi spunem conjunctiv.",
+ "sections": [
+  {
+   "title": "Rezumat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vreau să fac eu — infinitiv. Vreau să facă altcineva — *que* + conjunctiv. În română spunem „să” în ambele cazuri."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero cantar.",
+       "Vreau să cânt."
+      ],
+      [
+       "Quiero que cantes.",
+       "Vreau să cânți."
+      ],
+      [
+       "Espero que estés bien.",
+       "Sper că ești bine."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "O parte dintre forme le știi deja de la imperativul politicos din lecția 7: *¡cante!*, *¡abra!*, *¡venga!*. Și în expresiile *¡Que estés sano!* și *¡No hables en voz baja!* este tot această formă."
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "esperar",
+       "a spera (și: a aștepta)"
+      ],
+      [
+       "necesitar",
+       "a avea nevoie"
+      ],
+      [
+       "aconsejar",
+       "a sfătui"
+      ],
+      [
+       "pedir",
+       "a ruga, a cere"
+      ],
+      [
+       "pido, pide",
+       "rog, el roagă"
+      ],
+      [
+       "importante",
+       "important"
+      ],
+      [
+       "es importante que",
+       "este important să"
+      ],
+      [
+       "mejor",
+       "mai bine, mai bun"
+      ],
+      [
+       "es mejor que",
+       "este mai bine să"
+      ],
+      [
+       "la verdad",
+       "adevăr"
+      ],
+      [
+       "el tiempo",
+       "timp"
+      ],
+      [
+       "mañana",
+       "mâine"
+      ],
+      [
+       "temprano",
+       "devreme"
+      ],
+      [
+       "ir al médico",
+       "a merge la medic"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Formele regulate",
+   "b": [
+    {
+     "t": "text",
+     "s": "Terminațiile parcă își schimbă locul între ele: verbele în *-ar* au *e*, iar cele în *-er* și *-ir* au *a*. Formele pentru *yo* și *él / ella* sunt la fel."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "tú",
+       "cantes",
+       "comas",
+       "vivas"
+      ],
+      [
+       "él / ella",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "nosotros",
+       "cantemos",
+       "comamos",
+       "vivamos"
+      ],
+      [
+       "vosotros",
+       "cantéis",
+       "comáis",
+       "viváis"
+      ],
+      [
+       "ellos / ellas",
+       "canten",
+       "coman",
+       "vivan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quiere que los niños coman la sopa.",
+       "Mama vrea ca micuții să mănânce supa."
+      ],
+      [
+       "El profesor quiere que hablemos en voz alta.",
+       "Profesorul vrea să vorbim tare."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Uneori se schimbă o literă, ca sunetul să rămână același: *llegar* → *llegue*, *buscar* → *busque*, *coger* → *coja*."
+    }
+   ]
+  },
+  {
+   "title": "Formele neregulate",
+   "b": [
+    {
+     "t": "text",
+     "s": "Adesea ajută forma *yo* de la prezent. Taie *-o* și adaugă *-a, -as, -a* …: *tengo* → *tenga*, *hago* → *haga*, *vengo* → *venga*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*tener*",
+      "*hacer*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "tú",
+       "tengas",
+       "hagas",
+       "vengas"
+      ],
+      [
+       "él / ella",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "tengamos",
+       "hagamos",
+       "vengamos"
+      ],
+      [
+       "vosotros",
+       "tengáis",
+       "hagáis",
+       "vengáis"
+      ],
+      [
+       "ellos / ellas",
+       "tengan",
+       "hagan",
+       "vengan"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decir → *diga*",
+       "a spune"
+      ],
+      [
+       "salir → *salga*",
+       "a ieși"
+      ],
+      [
+       "poner → *ponga*",
+       "a pune"
+      ],
+      [
+       "ver → *vea*",
+       "a vedea"
+      ],
+      [
+       "saber → *sepa*",
+       "a ști",
+       "trebuie învățat, nu urmează această regulă"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Formele lui *ser* și *ir* trebuie învățate. La *estar*, fii atent la accentul grafic: *esté*, dar *estemos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*estar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "tú",
+       "seas",
+       "vayas",
+       "estés"
+      ],
+      [
+       "él / ella",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "nosotros",
+       "seamos",
+       "vayamos",
+       "estemos"
+      ],
+      [
+       "vosotros",
+       "seáis",
+       "vayáis",
+       "estéis"
+      ],
+      [
+       "ellos / ellas",
+       "sean",
+       "vayan",
+       "estén"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "La verbele în *-ar* și *-er* cu *ie* și *ue*, schimbarea este ca la prezent: *cerrar* → *cierre*, dar *cerremos*; *poder* → *pueda*, dar *podamos*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito que vengas mañana.",
+       "Am nevoie să vii mâine."
+      ],
+      [
+       "Quiero que seas feliz.",
+       "Vreau să fii fericit."
+      ],
+      [
+       "La abuela quiere que Pablo vaya a la escuela.",
+       "Bunica vrea ca Pablo să meargă la școală."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "După ce cuvinte se folosește?",
+   "b": [
+    {
+     "t": "text",
+     "s": "După cuvintele cu care vrei, ceri, sfătuiești sau speri ceva, dacă a doua acțiune o face altcineva."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*querer que*",
+       "a vrea ca (cineva) să"
+      ],
+      [
+       "*necesitar que*",
+       "a avea nevoie ca (cineva) să"
+      ],
+      [
+       "*pedir que*",
+       "a ruga (pe cineva) să"
+      ],
+      [
+       "*aconsejar que*",
+       "a sfătui (pe cineva) să"
+      ],
+      [
+       "*esperar que*",
+       "a spera că"
+      ],
+      [
+       "*es importante que*",
+       "este important ca (cineva) să"
+      ],
+      [
+       "*es mejor que*",
+       "este mai bine ca (cineva) să"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te pido que me ayudes.",
+       "Te rog să mă ajuți."
+      ],
+      [
+       "Te aconsejo que hables con el profesor.",
+       "Te sfătuiesc să vorbești cu profesorul."
+      ],
+      [
+       "Espero que Ana tenga tiempo.",
+       "Sper că Ana are timp."
+      ],
+      [
+       "Es importante que estudies.",
+       "Este important să înveți."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dacă ambele acțiuni le face aceeași persoană, după *querer*, *necesitar* și *esperar* se folosește de obicei infinitivul: *Espero avanzar.* — Sper să progresez."
+    }
+   ]
+  },
+  {
+   "title": "Atenție",
+   "b": [
+    {
+     "t": "text",
+     "s": "În română ajunge „vreau să vii”, dar în spaniolă *que* este obligatoriu: *Quiero que vengas.* După *quiero* nu se spune *para que*."
+    },
+    {
+     "t": "text",
+     "s": "După *sé que* (știu că) și *veo que* (văd că) se folosește prezentul obișnuit: *Sé que vienes.* — Știu că vii."
+    },
+    {
+     "t": "text",
+     "s": "După *decir* se poate în ambele feluri, iar sensul se schimbă:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá dice que Luis viene.",
+       "Mama spune că Luis vine."
+      ],
+      [
+       "Mamá dice que Luis venga.",
+       "Mama spune ca Luis să vină."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vreau să scrii o scrisoare.",
+       "Quiero que escribas una carta."
+      ],
+      [
+       "Nu vreau să ieși.",
+       "No quiero que salgas."
+      ],
+      [
+       "Sper că bunicul este sănătos.",
+       "Espero que el abuelo esté sano."
+      ],
+      [
+       "Am nevoie să faci asta azi.",
+       "Necesito que lo hagas hoy."
+      ],
+      [
+       "Te sfătuiesc să mergi la medic. (cu *que*)",
+       "Te aconsejo que vayas al médico."
+      ],
+      [
+       "Este mai bine să rămână copiii acasă.",
+       "Es mejor que los niños se queden en casa."
+      ],
+      [
+       "María vrea să venim devreme.",
+       "María quiere que vengamos temprano."
+      ],
+      [
+       "Vreau să spun adevărul.",
+       "Quiero decir la verdad."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după lecția 21"
+}

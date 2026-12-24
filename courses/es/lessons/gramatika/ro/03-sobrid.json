@@ -1,0 +1,333 @@
+{
+ "id": "pageNow",
+ "title": "Ce se întâmplă chiar acum",
+ "subtitle": "estoy cantando",
+ "intro": "În română, „cânt” poate însemna și „chiar acum”, și „în general”. În spaniolă există o formă specială pentru ceea ce se întâmplă în acest moment.",
+ "sections": [
+  {
+   "title": "*estoy cantando* — cânt chiar acum",
+   "b": [
+    {
+     "t": "text",
+     "s": "*estar* + forma în *-ndo* arată că acțiunea este acum în plină desfășurare: a început și nu s-a terminat încă."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué estás haciendo?",
+       "Ce faci (acum)?"
+      ],
+      [
+       "Estoy escribiendo una carta.",
+       "Scriu o scrisoare."
+      ],
+      [
+       "Los niños están jugando en el jardín.",
+       "Copiii se joacă în grădină."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ahora",
+       "acum"
+      ],
+      [
+       "ahora mismo",
+       "chiar acum"
+      ],
+      [
+       "todavía",
+       "încă, tot"
+      ],
+      [
+       "el bebé",
+       "bebeluș"
+      ],
+      [
+       "las gafas",
+       "ochelari"
+      ],
+      [
+       "la cena",
+       "cină"
+      ],
+      [
+       "dormir",
+       "a dormi"
+      ],
+      [
+       "llorar",
+       "a plânge"
+      ],
+      [
+       "llover",
+       "a ploua"
+      ],
+      [
+       "cocinar",
+       "a găti"
+      ],
+      [
+       "buscar",
+       "a căuta"
+      ],
+      [
+       "esperar",
+       "a aștepta"
+      ],
+      [
+       "mis",
+       "mei, mele"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cum se formează?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ia *estar* la prezent și adaugă al doilea cuvânt: *-ar* → *-ando*, *-er* și *-ir* → *-iendo*. Al doilea cuvânt seamănă cu gerunziul românesc („cântând”) și nu se schimbă nici după persoană, nici după gen."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*estar*",
+      "*cantar*",
+      "*comer*",
+      "*escribir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estoy",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "tú",
+       "estás",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "él / ella",
+       "está",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "nosotros",
+       "estamos",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "vosotros",
+       "estáis",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "ellos / ellas",
+       "están",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "La unele verbe se schimbă vocala: e → i, o → u. Dacă *-iendo* ar ajunge după o vocală, se scrie *-yendo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dormir → *durmiendo*",
+       "dormind"
+      ],
+      [
+       "decir → *diciendo*",
+       "spunând"
+      ],
+      [
+       "venir → *viniendo*",
+       "venind"
+      ],
+      [
+       "seguir → *siguiendo*",
+       "urmând"
+      ],
+      [
+       "leer → *leyendo*",
+       "citind"
+      ],
+      [
+       "oír → *oyendo*",
+       "auzind"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé está durmiendo.",
+       "Bebelușul doarme."
+      ],
+      [
+       "¿Qué estás leyendo?",
+       "Ce citești?"
+      ],
+      [
+       "Está lloviendo.",
+       "Plouă."
+      ],
+      [
+       "Ana no está trabajando ahora.",
+       "Ana nu lucrează acum."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* stă înainte de *estar*. Cuvintele *me, te, lo, se* se pun înainte de *estar* sau se lipesc la sfârșit; atunci se scrie accentul grafic: *Lo estoy buscando* sau *Estoy buscándolo* — îl caut."
+    }
+   ]
+  },
+  {
+   "title": "*canta* sau *está cantando*?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis trabaja en una escuela.",
+       "Luis lucrează într-o școală. (în general, acesta este serviciul lui)"
+      ],
+      [
+       "Luis está trabajando.",
+       "Luis lucrează. (chiar acum)"
+      ],
+      [
+       "Elena canta muy bien.",
+       "Elena cântă foarte bine. (în general)"
+      ],
+      [
+       "Elena está cantando en la cocina.",
+       "Elena cântă în bucătărie. (chiar acum)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Și prezentul obișnuit se poate folosi pentru acest moment: *¿Qué haces?* — Ce faci? Forma în *-ndo* subliniază momentul de acum."
+    }
+   ]
+  },
+  {
+   "title": "A face ceva în continuare: *seguir* + *-ndo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pe *seguir* îl știi cu sensul „a urma”. Împreună cu *-ndo* înseamnă „a continua, a face ceva în continuare”. La fel se folosește *continuar*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño sigue llorando.",
+       "Copilul plânge în continuare."
+      ],
+      [
+       "Sigo viviendo en Riga.",
+       "Locuiesc în continuare la Riga."
+      ],
+      [
+       "El bebé todavía está durmiendo.",
+       "Bebelușul încă doarme."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atenție",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pentru „a sta jos” și „a sta în picioare” spaniola nu folosește forma în *-ndo*: *está sentado* — el stă jos, *está de pie* — el stă în picioare."
+    },
+    {
+     "t": "text",
+     "s": "Cu *ser, estar, tener, querer* și *poder*, ce se întâmplă acum se spune de obicei la prezentul simplu: *Ahora tengo tiempo.* — Acum am timp. La fel cu *ir* și *venir*: *¿Adónde vas?* — Încotro mergi?"
+    },
+    {
+     "t": "text",
+     "s": "Pentru planuri de viitor această formă nu se folosește, deși în engleză se face așa. „Mâine lucrez” este *Mañana trabajo*."
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Bunicul doarme chiar acum.",
+       "El abuelo está durmiendo ahora mismo."
+      ],
+      [
+       "Pregătim cina. (acum)",
+       "Estamos cocinando la cena."
+      ],
+      [
+       "Cu cine vorbești? (acum)",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "María citește o carte. (acum)",
+       "María está leyendo un libro."
+      ],
+      [
+       "Îmi caut ochelarii. (acum)",
+       "Estoy buscando mis gafas."
+      ],
+      [
+       "Plouă în continuare. (cu *seguir*)",
+       "Sigue lloviendo."
+      ],
+      [
+       "Ei stau jos în grădină.",
+       "Están sentados en el jardín."
+      ],
+      [
+       "Te aștept. (acum)",
+       "Te estoy esperando."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după lecția 19"
+}

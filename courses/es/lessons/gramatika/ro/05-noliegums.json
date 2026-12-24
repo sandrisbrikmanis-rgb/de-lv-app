@@ -1,0 +1,348 @@
+{
+ "id": "pageNegation",
+ "title": "Nimeni, nimic, niciodată, nici",
+ "subtitle": "nadie, nada, nunca, tampoco",
+ "intro": "În spaniolă, la fel ca în română, într-o propoziție pot fi două negații. Diferă doar când este nevoie de cuvântul „nu”.",
+ "sections": [
+  {
+   "title": "Cuvintele principale",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nadie*",
+       "nimeni",
+       "despre oameni"
+      ],
+      [
+       "*nada*",
+       "nimic",
+       "despre lucruri"
+      ],
+      [
+       "*nunca*",
+       "niciodată"
+      ],
+      [
+       "*ninguno, ninguna*",
+       "niciunul, niciuna",
+       "dintr-un grup anume"
+      ],
+      [
+       "*tampoco*",
+       "nici (și nu)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No hay nadie en casa.",
+       "Nu este nimeni acasă."
+      ],
+      [
+       "No quiero nada.",
+       "Nu vreau nimic."
+      ],
+      [
+       "Luis no canta nunca.",
+       "Luis nu cântă niciodată."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguien",
+       "cineva"
+      ],
+      [
+       "algo",
+       "ceva"
+      ],
+      [
+       "también",
+       "și, de asemenea"
+      ],
+      [
+       "todavía",
+       "încă"
+      ],
+      [
+       "ya no",
+       "nu mai"
+      ],
+      [
+       "todavía no",
+       "încă nu"
+      ],
+      [
+       "la carne",
+       "carne"
+      ],
+      [
+       "el tiempo",
+       "timp"
+      ],
+      [
+       "la verdad",
+       "adevăr"
+      ],
+      [
+       "saber (yo sé)",
+       "a ști (eu știu)"
+      ],
+      [
+       "conocer (yo conozco)",
+       "a cunoaște (eu cunosc)"
+      ],
+      [
+       "mis",
+       "mei, mele"
+      ],
+      [
+       "fumar",
+       "a fuma"
+      ],
+      [
+       "dormir",
+       "a dormi"
+      ],
+      [
+       "el bebé",
+       "bebeluș"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Când este nevoie de *no*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dacă *nadie, nada, nunca, ninguno* sau *tampoco* stă după verb, înaintea verbului trebuie *no*. Dacă stă înaintea verbului, *no* nu se pune."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*No viene nadie.*",
+       "Nu vine nimeni.",
+       "*no* + verb + *nadie*"
+      ],
+      [
+       "*Nadie viene.*",
+       "Nimeni nu vine.",
+       "*nadie* + verb, fără *no*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Nunca como carne.",
+       "Niciodată nu mănânc carne."
+      ],
+      [
+       "No como carne nunca.",
+       "Nu mănânc carne niciodată."
+      ],
+      [
+       "Nadie sabe la verdad.",
+       "Nimeni nu știe adevărul."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* ca obiect al verbului stă de obicei după verb: *No veo nada.* — Nu văd nimic."
+    },
+    {
+     "t": "text",
+     "s": "Într-o propoziție pot fi și mai multe astfel de cuvinte: *Nunca dice nada.* — El nu spune niciodată nimic."
+    }
+   ]
+  },
+  {
+   "title": "*nadie, nada, ninguno*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Când *nadie* este complement („pe nimeni” sau „nimănui”), înaintea lui se pune *a*, la fel ca înaintea altor persoane."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No conozco a nadie aquí.",
+       "Nu cunosc pe nimeni aici."
+      ],
+      [
+       "No le digo nada a nadie.",
+       "Nu spun nimănui nimic."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*ninguno, ninguna* se spune când este vorba de un grup anume: niciunul dintre ei. Înaintea unui substantiv masculin forma este *ningún* (lecția 11)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ninguno de mis amigos fuma.",
+       "Niciunul dintre prietenii mei nu fumează."
+      ],
+      [
+       "No conozco a ninguna de estas mujeres.",
+       "Nu o cunosc pe niciuna dintre aceste femei."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* poate însemna și „deloc”: *No me gusta nada.* — Nu-mi place deloc."
+    }
+   ]
+  },
+  {
+   "title": "*también* și *tampoco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*también* — și (da), *tampoco* — nici (nu). *también no* nu se spune cu acest sens."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo tiempo. — Yo tampoco.",
+       "Nu am timp. — Nici eu."
+      ],
+      [
+       "Pablo no viene y Ana tampoco.",
+       "Pablo nu vine și nici Ana."
+      ],
+      [
+       "Yo tampoco lo sé.",
+       "Nici eu nu știu asta."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "La o propoziție cu *me gusta* se răspunde *a mí también* sau *a mí tampoco*, nu *yo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me gusta esta sopa. — A mí tampoco.",
+       "Nu îmi place această supă. — Nici mie."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*todavía no* și *ya no*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*todavía no*",
+       "încă nu",
+       "nu a început sau nu s-a întâmplat încă"
+      ],
+      [
+       "*ya no*",
+       "nu mai",
+       "înainte era, acum nu mai este"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé todavía no habla.",
+       "Bebelușul încă nu vorbește."
+      ],
+      [
+       "El abuelo ya no trabaja.",
+       "Bunicul nu mai lucrează."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atenție",
+   "b": [
+    {
+     "t": "text",
+     "s": "În română spunem „nimeni nu vine”, dar în spaniolă *Nadie no viene* cu acest sens este greșit. Corect: *Nadie viene* sau *No viene nadie*."
+    },
+    {
+     "t": "text",
+     "s": "Într-o propoziție negativă, „cineva” și „ceva” se transformă: *alguien* → *nadie*, *algo* → *nada*. *¿Ves algo? — No, no veo nada.* — Vezi ceva? — Nu, nu văd nimic."
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "În curte nu este nimeni.",
+       "No hay nadie en el patio."
+      ],
+      [
+       "Ea nu fumează niciodată. (începe cu *nunca*)",
+       "Nunca fuma."
+      ],
+      [
+       "Azi nu fac nimic.",
+       "Hoy no hago nada."
+      ],
+      [
+       "Nimeni nu lucrează. (începe cu *nadie*)",
+       "Nadie trabaja."
+      ],
+      [
+       "Nu ajut pe nimeni.",
+       "No ayudo a nadie."
+      ],
+      [
+       "María nu vrea să cânte. Nici eu.",
+       "María no quiere cantar. Yo tampoco."
+      ],
+      [
+       "Copiii încă nu dorm.",
+       "Los niños todavía no duermen."
+      ],
+      [
+       "Nu mai locuim aici.",
+       "Ya no vivimos aquí."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după lecția 20"
+}

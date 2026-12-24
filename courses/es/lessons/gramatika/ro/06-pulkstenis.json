@@ -1,0 +1,388 @@
+{
+ "id": "pageTime",
+ "title": "Ceasul și ora",
+ "subtitle": "¿Qué hora es? ¿A qué hora?",
+ "intro": "Aici înveți să spui cât este ceasul, la ce oră se întâmplă ceva și peste cât timp va fi.",
+ "sections": [
+  {
+   "title": "Cele două întrebări principale",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿Qué hora es?*",
+       "Cât este ceasul?",
+       "se răspunde cu *es la* … sau *son las* …"
+      ],
+      [
+       "*¿A qué hora?*",
+       "La ce oră?",
+       "se răspunde cu *a la* … sau *a las* …"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué hora es? — Son las cinco.",
+       "Cât este ceasul? — Este ora cinci."
+      ],
+      [
+       "¿A qué hora cenas? — A las ocho.",
+       "La ce oră cinezi? — La opt."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la hora",
+       "oră"
+      ],
+      [
+       "el minuto",
+       "minut"
+      ],
+      [
+       "el cuarto",
+       "sfert"
+      ],
+      [
+       "media",
+       "jumătate"
+      ],
+      [
+       "once",
+       "unsprezece"
+      ],
+      [
+       "doce",
+       "doisprezece"
+      ],
+      [
+       "veinte",
+       "douăzeci"
+      ],
+      [
+       "la mañana",
+       "dimineață"
+      ],
+      [
+       "el mediodía",
+       "amiază, prânz"
+      ],
+      [
+       "la tarde",
+       "după-amiază"
+      ],
+      [
+       "la noche",
+       "seară, noapte"
+      ],
+      [
+       "la medianoche",
+       "miezul nopții"
+      ],
+      [
+       "el lunes",
+       "luni"
+      ],
+      [
+       "el sábado",
+       "sâmbătă"
+      ],
+      [
+       "estudiar",
+       "a învăța"
+      ],
+      [
+       "la reunión",
+       "ședință"
+      ],
+      [
+       "el tren",
+       "tren"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "empezar (empieza)",
+       "a începe (începe)"
+      ],
+      [
+       "cenar",
+       "a cina"
+      ],
+      [
+       "llamar",
+       "a suna (la telefon)"
+      ],
+      [
+       "dormir",
+       "a dormi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cât este ceasul?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ora unu este *es la una*, pentru celelalte ore se spune *son las*, la plural, deși în română rămâne „este”. Articolul *la, las* este necesar, pentru că se subînțelege *la hora, las horas*."
+    },
+    {
+     "t": "text",
+     "s": "Până la jumătate, minutele se adaugă cu *y*. După jumătate, ele se scad din ora următoare cu *menos*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Es la una.*",
+       "Este ora unu.",
+       "1.00"
+      ],
+      [
+       "*Son las dos.*",
+       "Este ora două.",
+       "2.00"
+      ],
+      [
+       "*Son las dos y diez.*",
+       "Este ora două și zece.",
+       "2.10"
+      ],
+      [
+       "*Son las dos y cuarto.*",
+       "Este ora două și un sfert.",
+       "2.15"
+      ],
+      [
+       "*Son las dos y media.*",
+       "Este ora două și jumătate.",
+       "2.30"
+      ],
+      [
+       "*Son las tres menos cuarto.*",
+       "Este ora trei fără un sfert.",
+       "2.45"
+      ],
+      [
+       "*Son las tres menos cinco.*",
+       "Este ora trei fără cinci.",
+       "2.55"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "În Mexic, în loc de *menos* se folosește adesea *para*: *cuarto para las tres* — trei fără un sfert."
+    }
+   ]
+  },
+  {
+   "title": "La ce oră?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Înaintea orei se pune *a*: *a la una*, *a las dos*. Partea zilei se adaugă după oră cu *de*: *de la mañana, de la tarde, de la noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La reunión es a las cinco de la tarde.",
+       "Ședința este la cinci după-amiaza."
+      ],
+      [
+       "El tren sale a las siete y media de la mañana.",
+       "Trenul pleacă la șapte și jumătate dimineața."
+      ],
+      [
+       "La película empieza a las nueve menos cuarto.",
+       "Filmul începe la nouă fără un sfert."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sobre las seis*",
+       "pe la șase"
+      ],
+      [
+       "*a mediodía*",
+       "la amiază"
+      ],
+      [
+       "*a medianoche*",
+       "la miezul nopții"
+      ],
+      [
+       "*de dos a cuatro*",
+       "de la două la patru"
+      ],
+      [
+       "*desde las dos hasta las cuatro*",
+       "de la ora două până la ora patru"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dimineața, seara, luni",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dacă nu se spune ora, se folosește *por la mañana, por la tarde, por la noche*. Partea zilei de azi se spune fără prepoziție: *esta tarde, esta noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Por la mañana bebo café.",
+       "Dimineața beau cafea."
+      ],
+      [
+       "¿Qué haces esta noche?",
+       "Ce faci diseară?"
+      ],
+      [
+       "El sábado por la tarde jugamos en el patio.",
+       "Sâmbătă după-amiază ne jucăm în curte."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "La zilele săptămânii nu se pune prepoziția *en*: *el lunes* — luni, *los lunes* — lunea."
+    }
+   ]
+  },
+  {
+   "title": "Peste o oră, acum o oră",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dentro de una hora*",
+       "peste o oră",
+       "se numără de acum înainte"
+      ],
+      [
+       "*hace una hora*",
+       "acum o oră",
+       "se numără de acum înapoi"
+      ],
+      [
+       "*después de la cena*",
+       "după cină",
+       "după un eveniment"
+      ],
+      [
+       "*antes de comer*",
+       "înainte de masă",
+       "înainte de un eveniment"
+      ],
+      [
+       "*a partir del lunes*",
+       "începând de luni"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te llamo dentro de diez minutos.",
+       "Te sun peste zece minute."
+      ],
+      [
+       "Después de comer, el abuelo duerme una hora.",
+       "După masă, bunicul doarme o oră."
+      ],
+      [
+       "A partir del lunes trabajo por la tarde.",
+       "Începând de luni, lucrez după-amiaza."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atenție",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jumătatea se adaugă la ora care a trecut, la fel ca în română: 2.30 este *las dos y media* (două și jumătate), nu *las tres y media*."
+    },
+    {
+     "t": "text",
+     "s": "Cuvântul *el reloj* este ceasul ca obiect. Ora pe care o arată este *la hora*; de aceea „Cât este ceasul?” se spune *¿Qué hora es?*"
+    },
+    {
+     "t": "text",
+     "s": "Deosebirea dintre „peste” și „după” există și în spaniolă: „peste o oră”, numărând de acum, este *dentro de una hora*, iar „după cină” este *después de la cena*."
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Este ora unu.",
+       "Es la una."
+      ],
+      [
+       "Este ora cinci și jumătate.",
+       "Son las cinco y media."
+      ],
+      [
+       "Este ora zece fără un sfert.",
+       "Son las diez menos cuarto."
+      ],
+      [
+       "La ce oră începe filmul?",
+       "¿A qué hora empieza la película?"
+      ],
+      [
+       "Cinăm la nouă seara.",
+       "Cenamos a las nueve de la noche."
+      ],
+      [
+       "După-amiaza, María lucrează în grădină.",
+       "Por la tarde María trabaja en el jardín."
+      ],
+      [
+       "Trenul pleacă peste cinci minute.",
+       "El tren sale dentro de cinco minutos."
+      ],
+      [
+       "Lunea învăț de la două la patru. (cu *de … a*)",
+       "Los lunes estudio de dos a cuatro."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după lecția 20"
+}

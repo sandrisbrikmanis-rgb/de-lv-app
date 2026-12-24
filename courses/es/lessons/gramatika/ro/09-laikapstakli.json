@@ -1,0 +1,389 @@
+{
+ "id": "pageWeather",
+ "title": "Vremea, foamea",
+ "subtitle": "hace frío, llueve, tengo hambre",
+ "intro": "În română spunem „este frig” și „mi-e foame”. În spaniolă aici nu se folosește „a fi”, ci *hace* (face) și *tengo* (am).",
+ "sections": [
+  {
+   "title": "Trei feluri de a spune asta",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "este frig",
+       "*hace* + substantiv: cum este vremea"
+      ],
+      [
+       "*llueve*",
+       "plouă",
+       "ajunge un singur cuvânt"
+      ],
+      [
+       "*tengo hambre*",
+       "mi-e foame",
+       "*tener* + substantiv: cum se simte omul"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy hace frío.",
+       "Azi este frig."
+      ],
+      [
+       "Llueve mucho.",
+       "Plouă tare."
+      ],
+      [
+       "Tengo hambre.",
+       "Mi-e foame."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el frío",
+       "frig"
+      ],
+      [
+       "el calor",
+       "căldură"
+      ],
+      [
+       "el sol",
+       "soare"
+      ],
+      [
+       "el viento",
+       "vânt"
+      ],
+      [
+       "el tiempo",
+       "timp"
+      ],
+      [
+       "la niebla",
+       "ceață"
+      ],
+      [
+       "llover",
+       "a ploua",
+       "*llueve* — plouă"
+      ],
+      [
+       "nevar",
+       "a ninge",
+       "*nieva* — ninge"
+      ],
+      [
+       "el invierno",
+       "iarnă"
+      ],
+      [
+       "la nube",
+       "nor"
+      ],
+      [
+       "el hambre",
+       "foame (feminin)"
+      ],
+      [
+       "la sed",
+       "sete"
+      ],
+      [
+       "el sueño",
+       "somn"
+      ],
+      [
+       "el miedo",
+       "frică"
+      ],
+      [
+       "la prisa",
+       "grabă"
+      ],
+      [
+       "la razón",
+       "dreptate; motiv"
+      ],
+      [
+       "frío, fría",
+       "rece"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hace* — cum este vremea",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "este frig"
+      ],
+      [
+       "*hace calor*",
+       "este cald"
+      ],
+      [
+       "*hace sol*",
+       "este soare"
+      ],
+      [
+       "*hace viento*",
+       "bate vântul"
+      ],
+      [
+       "*hace buen tiempo*",
+       "este vreme bună"
+      ],
+      [
+       "*hace mal tiempo*",
+       "este vreme rea"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Forma *hace* nu se schimbă aici. *bueno* și *malo* îl pierd pe -o înainte de *tiempo*: *buen tiempo*, *mal tiempo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué tiempo hace?",
+       "Cum este vremea?"
+      ],
+      [
+       "En verano hace mucho calor.",
+       "Vara este foarte cald."
+      ],
+      [
+       "Hoy hace sol, pero también hace viento.",
+       "Azi este soare, dar bate și vântul."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*llueve*, *nieva*, *hay niebla*",
+   "b": [
+    {
+     "t": "text",
+     "s": "„A ploua” este *llover*, „a ninge” — *nevar*. Despre vreme se folosește o singură formă: *llueve* (plouă), *nieva* (ninge). Despre ceață și nori se spune *hay*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llueve y los niños están en casa.",
+       "Plouă și copiii sunt acasă."
+      ],
+      [
+       "En enero nieva mucho.",
+       "În ianuarie ninge mult."
+      ],
+      [
+       "Hay niebla en el bosque.",
+       "În pădure este ceață."
+      ],
+      [
+       "Hoy hay muchas nubes.",
+       "Azi sunt mulți nori."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*tengo hambre* — mi-e foame",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*tener hambre*",
+       "a-i fi foame"
+      ],
+      [
+       "*tener sed*",
+       "a-i fi sete"
+      ],
+      [
+       "*tener sueño*",
+       "a-i fi somn"
+      ],
+      [
+       "*tener frío*",
+       "a-i fi frig"
+      ],
+      [
+       "*tener calor*",
+       "a-i fi cald"
+      ],
+      [
+       "*tener miedo*",
+       "a-i fi frică"
+      ],
+      [
+       "*tener prisa*",
+       "a se grăbi"
+      ],
+      [
+       "*tener razón*",
+       "a avea dreptate"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se conjugă doar *tener*: *tengo, tienes, tiene* … Cuvântul de după el nu se schimbă: un bărbat, o femeie și mai multe persoane spun la fel."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños tienen hambre.",
+       "Copiilor le este foame."
+      ],
+      [
+       "¿Tienes sed?",
+       "Ți-e sete?"
+      ],
+      [
+       "María tiene frío.",
+       "Maríei îi este frig."
+      ],
+      [
+       "Tenemos prisa.",
+       "Ne grăbim."
+      ],
+      [
+       "Elena tiene razón.",
+       "Elena are dreptate."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Foarte” este aici *mucho* sau *mucha*, nu *muy*, pentru că *frío*, *hambre*, *sed* sunt substantive."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mucho*",
+       "*frío, calor, sol, viento, sueño, miedo*"
+      ],
+      [
+       "*mucha*",
+       "*hambre, sed, prisa, razón*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo mucho sueño.",
+       "Mi-e foarte somn."
+      ],
+      [
+       "Pablo tiene mucha sed.",
+       "Lui Pablo îi este foarte sete."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atenție",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pentru „frig” și „rece”, spaniola are același cuvânt, *frío*, dar cu trei verbe diferite. Gândește-te despre cine sau despre ce este vorba:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En la montaña hace frío.",
+       "La munte este frig. (vremea)"
+      ],
+      [
+       "Tengo frío.",
+       "Mi-e frig. (omul simte frigul)"
+      ],
+      [
+       "La sopa está fría.",
+       "Supa este rece. (un lucru)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Soy frío* nu înseamnă „mi-e frig”: așa se spune despre un om rece cu ceilalți."
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Azi este cald.",
+       "Hoy hace calor."
+      ],
+      [
+       "Iarna este foarte frig.",
+       "En invierno hace mucho frío."
+      ],
+      [
+       "Plouă și bate vântul.",
+       "Llueve y hace viento."
+      ],
+      [
+       "Mi-e foarte foame.",
+       "Tengo mucha hambre."
+      ],
+      [
+       "Vă grăbiți? (prietenilor)",
+       "¿Tenéis prisa?"
+      ],
+      [
+       "Bunicului îi este somn.",
+       "El abuelo tiene sueño."
+      ],
+      [
+       "Ai dreptate.",
+       "Tienes razón."
+      ],
+      [
+       "Apa este rece.",
+       "El agua está fría."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după lecția 20"
+}

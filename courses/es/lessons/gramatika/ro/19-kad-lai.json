@@ -1,0 +1,343 @@
+{
+ "id": "pageWhenSoThat",
+ "title": "Când, ca să, înainte să",
+ "subtitle": "cuando, para que, antes de que",
+ "intro": "Conjunctivul se folosește și după „când”, dacă este vorba de viitor, și după „ca să” și „înainte să”, dacă a doua acțiune o face altcineva.",
+ "sections": [
+  {
+   "title": "Rezumat",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cuando*",
+       "când",
+       "conjunctiv, dacă abia urmează să se întâmple"
+      ],
+      [
+       "*para que*",
+       "ca să",
+       "conjunctiv"
+      ],
+      [
+       "*antes de que*",
+       "înainte să",
+       "conjunctiv"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando llegues a casa, llámame.",
+       "Când ajungi acasă, sună-mă."
+      ],
+      [
+       "Hablo despacio para que me entiendas.",
+       "Vorbesc rar ca să mă înțelegi."
+      ],
+      [
+       "Vamos a casa antes de que llueva.",
+       "Să mergem acasă înainte să plouă."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cuando",
+       "când"
+      ],
+      [
+       "para que",
+       "ca să"
+      ],
+      [
+       "antes de",
+       "înainte de"
+      ],
+      [
+       "hasta que",
+       "până când"
+      ],
+      [
+       "en cuanto",
+       "imediat ce"
+      ],
+      [
+       "el tiempo",
+       "timp"
+      ],
+      [
+       "llámame",
+       "sună-mă"
+      ],
+      [
+       "entender",
+       "a înțelege"
+      ],
+      [
+       "llover",
+       "a ploua"
+      ],
+      [
+       "lavarse",
+       "a se spăla"
+      ],
+      [
+       "esperar",
+       "a aștepta"
+      ],
+      [
+       "encender la lámpara",
+       "a aprinde lampa"
+      ],
+      [
+       "mañana",
+       "mâine"
+      ],
+      [
+       "empezar",
+       "a începe"
+      ],
+      [
+       "terminar",
+       "a termina"
+      ],
+      [
+       "vámonos",
+       "hai să plecăm"
+      ],
+      [
+       "escríbeme",
+       "scrie-mi"
+      ],
+      [
+       "la música",
+       "muzică"
+      ],
+      [
+       "ir a dormir",
+       "a merge la culcare"
+      ],
+      [
+       "oír → oiga",
+       "a auzi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Forme care îți sunt de folos",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*llegar*",
+      "*volver*",
+      "*poder*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "tú",
+       "llegues",
+       "vuelvas",
+       "puedas"
+      ],
+      [
+       "él / ella",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "nosotros",
+       "lleguemos",
+       "volvamos",
+       "podamos"
+      ],
+      [
+       "vosotros",
+       "lleguéis",
+       "volváis",
+       "podáis"
+      ],
+      [
+       "ellos / ellas",
+       "lleguen",
+       "vuelvan",
+       "puedan"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Celelalte forme sunt în pagina „Vreau ca tu să…”."
+    }
+   ]
+  },
+  {
+   "title": "*cuando* — când",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dacă ceva se întâmplă de obicei sau de fiecare dată, după *cuando* se folosește prezentul obișnuit. Dacă abia urmează să se întâmple, se folosește conjunctivul. În română spunem atunci „când voi ajunge” sau „când ajung”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando tengo tiempo, leo.",
+       "Când am timp, citesc."
+      ],
+      [
+       "Cuando tenga tiempo, te ayudo.",
+       "Când voi avea timp, te ajut."
+      ],
+      [
+       "Cuando vuelva Pablo, comemos.",
+       "Când se va întoarce Pablo, mâncăm."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "La fel se folosesc *en cuanto* (imediat ce) și *hasta que* (până când)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En cuanto llegue Ana, empezamos.",
+       "Imediat ce vine Ana, începem."
+      ],
+      [
+       "Espera aquí hasta que vuelva.",
+       "Așteaptă aici până mă întorc."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "În întrebare, *¿cuándo?* are accent grafic, iar după el această formă nu se folosește: *¿Cuándo vienes?* — Când vii?"
+    }
+   ]
+  },
+  {
+   "title": "*para que* — ca să",
+   "b": [
+    {
+     "t": "text",
+     "s": "O persoană face ceva pentru ca alta să poată face altceva. Dacă ambele acțiuni le face aceeași persoană, ajunge *para* + infinitiv. În română, „ca să” merge în ambele cazuri."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Enciendo la lámpara para que puedas leer.",
+       "Aprind lampa ca să poți citi."
+      ],
+      [
+       "Enciendo la lámpara para leer.",
+       "Aprind lampa ca să citesc."
+      ],
+      [
+       "Abro la puerta para que salga el gato.",
+       "Deschid ușa ca să iasă pisica."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*antes de que* — înainte să",
+   "b": [
+    {
+     "t": "text",
+     "s": "Și aici: altă persoană — *antes de que* + conjunctiv, aceeași persoană — *antes de* + infinitiv."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cierra la ventana antes de que entre el gato.",
+       "Închide fereastra înainte să intre pisica."
+      ],
+      [
+       "Limpiamos la cocina antes de que vuelva mamá.",
+       "Curățăm bucătăria înainte să se întoarcă mama."
+      ],
+      [
+       "Me lavo las manos antes de comer.",
+       "Mă spăl pe mâini înainte să mănânc."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atenție",
+   "b": [
+    {
+     "t": "text",
+     "s": "*cuando* și *si* se deosebesc: după *si* (dacă) rămâne prezentul obișnuit. *Si tengo tiempo, te ayudo.* — Dacă am timp, te ajut. *Cuando tenga tiempo, te ayudo.* — Când voi avea timp, te ajut."
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Când vei fi acasă, scrie-mi.",
+       "Cuando estés en casa, escríbeme."
+      ],
+      [
+       "Când sunt acasă, ascult muzică. (de obicei)",
+       "Cuando estoy en casa, escucho música."
+      ],
+      [
+       "Îți dau această carte ca să înveți.",
+       "Te doy este libro para que estudies."
+      ],
+      [
+       "Hai să plecăm înainte să vină profesorul.",
+       "Vámonos antes de que llegue el profesor."
+      ],
+      [
+       "Imediat ce termin, te sun.",
+       "En cuanto termine, te llamo."
+      ],
+      [
+       "Bunica vorbește tare ca să o audă bunicul.",
+       "La abuela habla en voz alta para que el abuelo la oiga."
+      ],
+      [
+       "Închid ușa înainte să merg la culcare.",
+       "Cierro la puerta antes de ir a dormir."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după pagina „Vreau ca tu să…”"
+}

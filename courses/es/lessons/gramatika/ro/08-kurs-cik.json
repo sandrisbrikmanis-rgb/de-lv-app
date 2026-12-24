@@ -1,0 +1,315 @@
+{
+ "id": "pageWhich",
+ "title": "„Care?” și „Ce…!”",
+ "subtitle": "¿cuál?, ¿qué?, ¡qué…!",
+ "intro": "Cu *¿cuál?* întrebi „care dintre ele?”. Cu *¡qué…!* exclami „ce frumos!”, „ce mare!”.",
+ "sections": [
+  {
+   "title": "Care? Ce? Ce…!",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿cuál?*, *¿cuáles?*",
+       "care?",
+       "alegere din mai multe; de obicei nu urmează imediat un substantiv"
+      ],
+      [
+       "*¿qué libro?*",
+       "care carte? ce carte?",
+       "imediat după *qué* urmează un substantiv"
+      ],
+      [
+       "*¡qué grande!*",
+       "ce mare!",
+       "exclamație"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu mochila?",
+       "Care este ghiozdanul tău?"
+      ],
+      [
+       "¿Qué libro lees?",
+       "Ce carte citești?"
+      ],
+      [
+       "¡Qué grande es el perro!",
+       "Ce mare este câinele!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tu, tus",
+       "tău, ta; tăi, tale"
+      ],
+      [
+       "bonito, bonita",
+       "frumos, frumoasă"
+      ],
+      [
+       "el nombre",
+       "nume (al unei persoane)"
+      ],
+      [
+       "la dirección",
+       "adresă"
+      ],
+      [
+       "el número de teléfono",
+       "număr de telefon"
+      ],
+      [
+       "preferir",
+       "a prefera",
+       "*prefiero*, *prefieres*, *prefiere*"
+      ],
+      [
+       "tarde",
+       "târziu"
+      ],
+      [
+       "el frío",
+       "frig"
+      ],
+      [
+       "la suerte",
+       "noroc"
+      ],
+      [
+       "el zapato",
+       "pantof"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¿cuál?* — care dintre ele?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Cu *¿cuál?* întrebi când trebuie ales din mai multe. Dacă aștepți în răspuns mai multe lucruri, spune *¿cuáles?*. La masculin și la feminin forma este aceeași."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál quieres, el rojo o el azul?",
+       "Pe care îl vrei: pe cel roșu sau pe cel albastru?"
+      ],
+      [
+       "¿Cuál de las casas es más vieja?",
+       "Care dintre case este mai veche?"
+      ],
+      [
+       "¿Cuáles son tus zapatos?",
+       "Care sunt pantofii tăi?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Cu *¿cuál es…?* se întreabă și numele, adresa sau numărul. Și în română spunem atunci de obicei „care este…?”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu nombre?",
+       "Care este numele tău?"
+      ],
+      [
+       "¿Cuál es tu dirección?",
+       "Care este adresa ta?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Cu *¿qué es…?* ceri să ți se explice ce este un lucru: *¿Qué es un granero?* — Ce este o șură?"
+    }
+   ]
+  },
+  {
+   "title": "Înaintea substantivului — *¿qué?*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dacă imediat după cuvântul interogativ urmează un substantiv, se spune de obicei *qué*, chiar și atunci când în română întrebi „care?”. *qué* nu se schimbă. Prepoziția stă înaintea lui: *¿en qué…?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué color te gusta más?",
+       "Ce culoare îți place cel mai mult?"
+      ],
+      [
+       "¿Qué día viene la abuela?",
+       "În ce zi vine bunica?"
+      ],
+      [
+       "¿En qué planta vives?",
+       "La ce etaj locuiești?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡qué…!* — ce…!",
+   "b": [
+    {
+     "t": "text",
+     "s": "După *qué* se pune un adjectiv sau un cuvânt ca *bien* și *tarde*. Apoi urmează verbul."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué altos son los árboles!",
+       "Ce înalți sunt copacii!"
+      ],
+      [
+       "¡Qué bien cantas!",
+       "Ce bine cânți!"
+      ],
+      [
+       "¡Qué tarde es!",
+       "Ce târziu este!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "După *qué* poate sta și un substantiv. Dacă acesta are pe lângă el un adjectiv, între ele se pune adesea *más*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué frío!",
+       "Ce frig!"
+      ],
+      [
+       "¡Qué suerte tienes!",
+       "Ce noroc ai!"
+      ],
+      [
+       "¡Qué flores más bonitas!",
+       "Ce flori frumoase!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Exclamații gata făcute, pe care le vei auzi des:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "¡Qué bien!",
+       "Ce bine!"
+      ],
+      [
+       "¡Qué pena!",
+       "Ce păcat!"
+      ],
+      [
+       "¡Qué rico!",
+       "Ce gustos!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atenție",
+   "b": [
+    {
+     "t": "text",
+     "s": "În română putem spune și „cât de mare!”, dar în spaniolă „cât” se traduce în două feluri. Când întrebi de număr sau cantitate, spui *cuánto*, *cuánta*, *cuántos*, *cuántas*. Când te miri de o însușire, spui *qué*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuántos años tienes?",
+       "Câți ani ai?"
+      ],
+      [
+       "¡Qué alto eres!",
+       "Ce înalt ești!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Când întrebi despre o persoană „cine?”, se spune *¿quién?*, nu *¿cuál?*: *¿Quién canta?* — Cine cântă?"
+    },
+    {
+     "t": "text",
+     "s": "În întrebări și exclamații, *qué*, *cuál* și *cuánto* se scriu cu accent grafic."
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Care este casa ta?",
+       "¿Cuál es tu casa?"
+      ],
+      [
+       "Care sunt cheile tale?",
+       "¿Cuáles son tus llaves?"
+      ],
+      [
+       "Ce cântec cânți?",
+       "¿Qué canción cantas?"
+      ],
+      [
+       "Care este numărul tău de telefon?",
+       "¿Cuál es tu número de teléfono?"
+      ],
+      [
+       "Pe care îl preferi (câinele): pe cel mare sau pe cel mic?",
+       "¿Cuál prefieres, el grande o el pequeño?"
+      ],
+      [
+       "Ce mică este casa!",
+       "¡Qué pequeña es la casa!"
+      ],
+      [
+       "Ce bine desenezi!",
+       "¡Qué bien dibujas!"
+      ],
+      [
+       "Ce grădină frumoasă! (cu *más*)",
+       "¡Qué jardín más bonito!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după lecția 20"
+}

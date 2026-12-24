@@ -1,0 +1,372 @@
+{
+ "id": "pageDont",
+ "title": "Nu face asta!",
+ "subtitle": "no comas, no te sientes, no lo hagas",
+ "intro": "Când interzici ceva, nu ajunge să pui „nu”: în spaniolă se schimbă și verbul.",
+ "sections": [
+  {
+   "title": "Altă formă decât „fă!”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Imperativul *come* (mănâncă!) îl știi deja. Dar „nu mânca!” nu este *no come*, ci *no comas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Come la sopa!",
+       "Mănâncă supa!"
+      ],
+      [
+       "¡No comas las bayas!",
+       "Nu mânca fructele de pădure!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Formele sunt chiar cele din pagina „Vreau ca tu să…”. Le poți ține minte și așa: ia imperativul politicos (lecția 7) și adaugă *-s*. *cante* → *no cantes*, *abra* → *no abras*."
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "gritar",
+       "a țipa, a striga"
+      ],
+      [
+       "tocar",
+       "a atinge"
+      ],
+      [
+       "esperar",
+       "a aștepta"
+      ],
+      [
+       "olvidar",
+       "a uita"
+      ],
+      [
+       "preocuparse",
+       "a-și face griji"
+      ],
+      [
+       "fumar",
+       "a fuma"
+      ],
+      [
+       "nada",
+       "nimic"
+      ],
+      [
+       "sin",
+       "fără"
+      ],
+      [
+       "todavía",
+       "încă"
+      ],
+      [
+       "por favor",
+       "te rog, vă rog"
+      ],
+      [
+       "triste",
+       "trist, tristă"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cum se formează",
+   "b": [
+    {
+     "t": "text",
+     "s": "Verbele în *-ar* au în terminație *e*, iar verbele în *-er* și *-ir* — *a*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*canta* → *no cantes*",
+       "cântă! → nu cânta!"
+      ],
+      [
+       "*come* → *no comas*",
+       "mănâncă! → nu mânca!"
+      ],
+      [
+       "*abre* → *no abras*",
+       "deschide! → nu deschide!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Terminația arată cui te adresezi:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*no cantes*, *no comas*, *no abras*",
+       "nu cânta, nu mânca, nu deschide",
+       "tú — unui prieten"
+      ],
+      [
+       "*no cantéis*, *no comáis*, *no abráis*",
+       "nu cântați, nu mâncați, nu deschideți",
+       "vosotros — mai multor prieteni"
+      ],
+      [
+       "*no cante*, *no coma*, *no abra*",
+       "nu cântați, nu mâncați, nu deschideți",
+       "usted — unei singure persoane, politicos"
+      ],
+      [
+       "*no canten*, *no coman*, *no abran*",
+       "nu cântați, nu mâncați, nu deschideți",
+       "ustedes — mai multor persoane, politicos"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No cantes ahora.",
+       "Nu cânta acum!"
+      ],
+      [
+       "No abráis la ventana.",
+       "Nu deschideți fereastra! (prietenilor)"
+      ],
+      [
+       "Señora García, no abra la puerta.",
+       "Doamnă García, nu deschideți ușa!"
+      ],
+      [
+       "No griten, por favor.",
+       "Vă rog, nu țipați! (politicos, mai multor persoane)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "La *usted* și *ustedes*, forma este aceeași ca la imperativul obișnuit: *abra* — *no abra*. În Mexic nu se spune *vosotros*: și prietenilor li se spune *no canten*."
+    }
+   ]
+  },
+  {
+   "title": "Verbe neregulate folosite des",
+   "b": [
+    {
+     "t": "text",
+     "s": "La multe ajută forma *yo*: *hago* → *no hagas*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer (*hago*) → *no hagas*",
+       "nu face"
+      ],
+      [
+       "decir (*digo*) → *no digas*",
+       "nu spune"
+      ],
+      [
+       "salir (*salgo*) → *no salgas*",
+       "nu ieși"
+      ],
+      [
+       "venir (*vengo*) → *no vengas*",
+       "nu veni"
+      ],
+      [
+       "poner (*pongo*) → *no pongas*",
+       "nu pune"
+      ],
+      [
+       "cerrar (*cierro*) → *no cierres*",
+       "nu închide"
+      ],
+      [
+       "ir → *no vayas*",
+       "nu merge, nu te duce"
+      ],
+      [
+       "ser → *no seas*",
+       "nu fi",
+       "cum ești ca om: *no seas perezoso*"
+      ],
+      [
+       "estar → *no estés*",
+       "nu fi",
+       "cum te simți: *no estés triste*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Uneori se schimbă o literă, ca sunetul să rămână același: *tocar* → *no toques*, *jugar* → *no juegues*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salgas sin el gorro.",
+       "Nu ieși fără căciulă!"
+      ],
+      [
+       "No digas nada.",
+       "Nu spune nimic!"
+      ],
+      [
+       "No vayas al bosque de noche.",
+       "Nu te duce noaptea în pădure!"
+      ],
+      [
+       "No seas perezoso.",
+       "Nu fi leneș!"
+      ],
+      [
+       "No toques el cuchillo.",
+       "Nu atinge cuțitul!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unde se pun *me, te, lo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "La imperativul afirmativ, aceste cuvinte mici se scriu la sfârșit, lipite de verb. La cel negativ stau separat, între *no* și verb. În română locul lor este același: „ajută-mă!”, dar „nu mă ajuta!”."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siéntate* → *no te sientes*",
+       "așază-te! → nu te așeza!"
+      ],
+      [
+       "*sentaos* → *no os sentéis*",
+       "așezați-vă! → nu vă așezați! (prietenilor)"
+      ],
+      [
+       "*siéntese* → *no se siente*",
+       "așezați-vă! → nu vă așezați! (politicos, unei singure persoane)"
+      ],
+      [
+       "*ayúdame* → *no me ayudes*",
+       "ajută-mă! → nu mă ajuta!"
+      ],
+      [
+       "*hazlo* → *no lo hagas*",
+       "fă asta! → nu face asta!"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No te levantes.",
+       "Nu te ridica!"
+      ],
+      [
+       "No me esperes.",
+       "Nu mă aștepta!"
+      ],
+      [
+       "No os sentéis en el suelo.",
+       "Nu vă așezați pe podea! (prietenilor)"
+      ],
+      [
+       "No lo abras todavía.",
+       "Nu-l deschide încă!"
+      ],
+      [
+       "No te preocupes.",
+       "Nu-ți face griji!"
+      ],
+      [
+       "Señora García, no se preocupe.",
+       "Doamnă García, nu vă faceți griji!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dacă sunt două cuvinte mici, mai întâi se spune cui, apoi ce, la fel ca în română: *No me lo digas.* — Nu mi-o spune!"
+    }
+   ]
+  },
+  {
+   "title": "Atenție",
+   "b": [
+    {
+     "t": "text",
+     "s": "*No canta.* nu este un ordin. Înseamnă „el nu cântă” sau „ea nu cântă”. „Nu cânta!” este *No cantes.*"
+    },
+    {
+     "t": "text",
+     "s": "Pe anunțurile pentru toată lumea se folosește adesea infinitivul: *No tocar.* — A nu se atinge! *No fumar.* — Nu fumați! Când vorbești cu cineva, spune însă *no toques*, *no fumes*."
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nu mânca acum!",
+       "No comas ahora."
+      ],
+      [
+       "Nu deschide fereastra!",
+       "No abras la ventana."
+      ],
+      [
+       "Nu vorbiți! (prietenilor)",
+       "No habléis."
+      ],
+      [
+       "Nu te așeza pe masă!",
+       "No te sientes en la mesa."
+      ],
+      [
+       "Nu țipa!",
+       "No grites."
+      ],
+      [
+       "Nu face asta!",
+       "No lo hagas."
+      ],
+      [
+       "Doamnă García, nu veniți azi!",
+       "Señora García, no venga hoy."
+      ],
+      [
+       "Nu uita cheile!",
+       "No olvides las llaves."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după pagina „Vreau ca tu să…”"
+}

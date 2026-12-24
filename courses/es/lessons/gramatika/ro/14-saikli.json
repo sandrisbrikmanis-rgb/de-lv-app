@@ -1,0 +1,363 @@
+{
+ "id": "pageConnectors",
+ "title": "Conjuncțiile",
+ "subtitle": "por eso, como, aunque, sino",
+ "intro": "Conjuncțiile leagă cuvinte și propoziții. Pe *y*, *o*, *pero* și *porque* le știi deja. Aici sunt alte câteva, folosite foarte des.",
+ "sections": [
+  {
+   "title": "Rezumat",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por eso*",
+       "de aceea"
+      ],
+      [
+       "*como*",
+       "cum, întrucât",
+       "la începutul frazei"
+      ],
+      [
+       "*aunque*",
+       "deși"
+      ],
+      [
+       "*en cambio*",
+       "în schimb"
+      ],
+      [
+       "*ni… ni*",
+       "nici… nici"
+      ],
+      [
+       "*no…, sino*",
+       "nu…, ci"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Estoy enfermo, por eso no trabajo.",
+       "Sunt bolnav, de aceea nu lucrez."
+      ],
+      [
+       "Aunque estoy enfermo, trabajo.",
+       "Deși sunt bolnav, lucrez."
+      ],
+      [
+       "No tengo ni perro ni gato.",
+       "Nu am nici câine, nici pisică."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hace frío",
+       "este frig"
+      ],
+      [
+       "el tiempo",
+       "timp"
+      ],
+      [
+       "el dinero",
+       "bani"
+      ],
+      [
+       "caro",
+       "scump"
+      ],
+      [
+       "barato",
+       "ieftin"
+      ],
+      [
+       "nuevo",
+       "nou"
+      ],
+      [
+       "cansado",
+       "obosit"
+      ],
+      [
+       "la bici",
+       "bicicletă"
+      ],
+      [
+       "ir en bici",
+       "a merge cu bicicleta"
+      ],
+      [
+       "el té",
+       "ceai"
+      ],
+      [
+       "el café",
+       "cafea"
+      ],
+      [
+       "beber",
+       "a bea"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Motivul: *por eso* și *como*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Aceeași idee se poate spune în trei feluri. După *por eso* vine urmarea, iar după *como* și *porque* — motivul."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace frío, por eso cierro la ventana.",
+       "Este frig, de aceea închid fereastra."
+      ],
+      [
+       "Como hace frío, cierro la ventana.",
+       "Cum este frig, închid fereastra."
+      ],
+      [
+       "Cierro la ventana porque hace frío.",
+       "Închid fereastra pentru că este frig."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Când *como* înseamnă „cum, întrucât”, motivul se spune primul. Dacă motivul este la sfârșitul frazei, se folosește *porque*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Como no tengo coche, voy en bici.",
+       "Cum nu am mașină, merg cu bicicleta."
+      ],
+      [
+       "Ana quiere avanzar, por eso estudia mucho.",
+       "Ana vrea să progreseze, de aceea învață mult."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*como* fără accent grafic este și „ca” într-o comparație: *tan alto como yo* — la fel de înalt ca mine. În întrebare se scrie accentul: *¿Cómo estás?* — Ce mai faci?"
+    }
+   ]
+  },
+  {
+   "title": "Contrastul: *aunque* și *en cambio*",
+   "b": [
+    {
+     "t": "text",
+     "s": "După *aunque* (deși) se folosește aici prezentul obișnuit, pentru că este vorba de ceva real. Partea cu *aunque* poate sta la începutul sau la sfârșitul frazei."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque la casa es pequeña, nos gusta mucho.",
+       "Deși casa este mică, ne place mult."
+      ],
+      [
+       "Luis juega en el patio aunque hace frío.",
+       "Luis se joacă în curte, deși este frig."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*aunque* poate însemna și „chiar dacă”, iar atunci verbul are adesea altă formă. Despre asta este pagina „Îndoieli, dorințe, sentimente”."
+    },
+    {
+     "t": "text",
+     "s": "*en cambio* arată contrastul dintre două persoane sau două lucruri. Se desparte prin virgule și se pune adesea după cel care este comparat."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano es alto; yo, en cambio, soy bajo.",
+       "Fratele meu este înalt; eu, în schimb, sunt scund."
+      ],
+      [
+       "El coche es caro; la bici, en cambio, es barata.",
+       "Mașina este scumpă; bicicleta, în schimb, este ieftină."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ni… ni* — nici… nici",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dacă *ni… ni* stă după verb, înaintea verbului trebuie *no*. Dacă propoziția începe cu *ni*, *no* nu se folosește, deși în română „nu” rămâne."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo ni tiempo ni dinero.",
+       "Nu am nici timp, nici bani."
+      ],
+      [
+       "Hoy no quiero ni leer ni escribir.",
+       "Azi nu vreau nici să citesc, nici să scriu."
+      ],
+      [
+       "Ni Ana ni Pablo tienen coche.",
+       "Nici Ana, nici Pablo nu au mașină."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sino* sau *pero*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Diferența este aceeași ca între „ci” și „dar”. *sino* (ci) se folosește după o negație, când a doua parte o corectează pe prima: nu aceasta, ci alta. *pero* (dar) nu corectează nimic, doar adaugă ceva."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lápiz no es rojo, sino azul.",
+       "Creionul nu este roșu, ci albastru."
+      ],
+      [
+       "No es mi hermana, sino mi prima.",
+       "Nu este sora mea, ci verișoara mea."
+      ],
+      [
+       "El lápiz no es nuevo, pero escribe bien.",
+       "Creionul nu este nou, dar scrie bine."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dacă după „ci” urmează încă un verb conjugat, se spune *sino que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo no lee, sino que dibuja.",
+       "Pablo nu citește, ci desenează."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*y* → *e*, *o* → *u*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Două sunete identice alăturate se pronunță greu. De aceea *y* devine *e* dacă următorul cuvânt începe cu sunetul i (*i-* sau *hi-*), iar *o* devine *u* dacă acesta începe cu sunetul o (*o-* sau *ho-*)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "padre *e* hijo",
+       "tată și fiu"
+      ],
+      [
+       "Ana *e* Inés",
+       "Ana și Inés"
+      ],
+      [
+       "siete *u* ocho",
+       "șapte sau opt"
+      ],
+      [
+       "mujer *u* hombre",
+       "femeie sau bărbat"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo e Inés cantan juntos.",
+       "Pablo și Inés cântă împreună."
+      ],
+      [
+       "El niño tiene siete u ocho años.",
+       "Băiatul are șapte sau opt ani."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Înainte de *hie-* rămâne *y*, pentru că un astfel de cuvânt începe cu sunetul i din „iarnă”: *agua y hielo* — apă și gheață."
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nu am timp, de aceea nu mă joc.",
+       "No tengo tiempo, por eso no juego."
+      ],
+      [
+       "Cum sunt obosit, rămân acasă. (începe cu motivul)",
+       "Como estoy cansado, me quedo en casa."
+      ],
+      [
+       "Deși supa are gust bun, copilul nu o mănâncă.",
+       "Aunque la sopa está buena, el niño no la come."
+      ],
+      [
+       "Nu beau nici ceai, nici cafea.",
+       "No bebo ni té ni café."
+      ],
+      [
+       "Nu este un câine, ci un lup.",
+       "No es un perro, sino un lobo."
+      ],
+      [
+       "Ana învață mult; Luis, în schimb, este leneș.",
+       "Ana estudia mucho; Luis, en cambio, es perezoso."
+      ],
+      [
+       "María și Isabel lucrează în grădină.",
+       "María e Isabel trabajan en el jardín."
+      ],
+      [
+       "Casa nu este mare, dar este luminoasă.",
+       "La casa no es grande, pero es luminosa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după lecția 21"
+}
