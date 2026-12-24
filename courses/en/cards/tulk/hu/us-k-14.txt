@@ -1,0 +1,116 @@
+@ player | Játékos • Lejátszó
+C sportoló = A sportolók mindennap edzenek.
+
+@ station | Állomás • Őrs (rendőrségi) • Tűzoltóság
+X Az üzemanyagtöltő _állomás_ az amerikaiaknál *gas station*, a briteknél *petrol station*.
+C peron = Várj meg a peronon!
+
+@ appointment | Időpont (orvoshoz) • Kinevezés
+T Orvos, fodrász, bank: *appointment*. Asztal vagy szálloda: *reservation*.
+
+@ theater | Színház • Mozi
+X A lényeg: a *theater* olyan hely, ahol előadásokat – _színház_ – vagy filmeket – _mozi_ – néznek.
+X A _mozi_ teljes neve *movie theater*, de ha filmről van szó, elég a *theater*.
+X A _színház_ mint művészet névelő nélkül áll: *She studies theater.* – _Színművészetet_ tanul.
+E Szombaton egy darabot néztünk meg a _színházban_.
+E Ez a film csak a _mozikban_ látható.
+E A _színház_ tele volt.
+E A _moziban_ lehet pattogatott kukoricát venni.
+E New Yorkban sok híres _színház_ van.
+C mozi = Menjünk ma este moziba!
+C színdarab, előadás = A színdarab három felvonásból áll.
+C színpad = Az énekesnő kilépett a színpadra.
+T Ha a közelében *movie* vagy *popcorn* áll, a jelentése _mozi_; ha *play* vagy *actors*, akkor _színház_.
+T A _színházban_ *a play* látható, a _moziban_ *a movie*.
+I Az amerikaiak így írják: *theater*, a britek így: *theatre*. A mozi a briteknél *cinema*.
+I A brit angolban a *theatre* műtőt is jelent. Az USA-ban ez *operating room*.
+
+@ deep | Mély (víz, gödör) • Mély (hang)
+X A méretet a szó elé teszik: *two meters deep* – két méter _mély_.
+
+@ practice | Gyakorol • Praktizál (szakmában)
+X A lényeg: a *practice* igeként azt jelenti, hogy valaki újra és újra csinál valamit – _gyakorol_, hogy jobban tudja, vagy _praktizál_ a szakmájában.
+X A *practice* után az ige -ing végű alakban áll: *practice speaking* – _gyakorolja_ a beszédet.
+X A _praktizál_ jelentés orvosokra, jogászokra illik, a vallás gyakorlására is ezt a szót használják: *practice law* – _jogászként dolgozik_.
+E Mindennap _gyakorol_ a zongorán.
+E Dr. Brown 2005 óta _praktizál_ itt.
+E Az udvaron _gyakoroltuk_ a táncunkat.
+E _Gyakorolnod_ kell a parkolást.
+E Ő _praktizáló_ ügyvéd.
+C edz = Hetente kétszer edzenek.
+C ismétel, megismétel = Ismételd utánam a mondatot!
+C tanul; egyetemre jár = Tanulnom kell egy dolgozatra.
+T Ha a *practice* után egy készség áll (*the guitar*, *English*), a jelentése _gyakorol_; ha szakma (*medicine*, *law*), akkor _praktizál_.
+T Az igét és a főnevet az amerikaiak egyformán, c-vel írják: *to practice*, *the practice*.
+I A britek az igét s-sel írják: *practise*, a főnevet viszont c-vel: *practice*.
+I Mondd azt, hogy *practice swimming*, ne azt, hogy „practice to swim”.
+
+@ exercise | Feladat (tankönyvi) • Testmozgás • Él (joggal)
+X Általában a mozgásról szólva megszámlálhatatlan (*get some exercise*), de egyetlen _gyakorlat_ vagy _feladat_ *an exercise*.
+
+@ practice | Gyakorlás • Praxis (orvosi) • Bevett szokás
+C orvosi rendelő = A rendelő nyolckor nyit.
+I Az amerikaiak a főnevet és az igét is így írják: *practice*. A britek az igét s-sel írják: *practise*.
+I A diákok vállalati szakmai gyakorlata nem *practice*. Mondd azt, hogy *internship*.
+
+@ hike | Túra • Áremelés
+X A lényeg: a *hike* hosszú séta a természetben – _túra_. A hírekben hirtelen _áremelést_ is jelent.
+X Igeként a *hike* azt jelenti, hogy _túrázik_: *go hiking* – _túrázni_ megy.
+X Az _emelés_ fajtáját az előtte álló szó adja meg: *a price hike* – _áremelés_, *a tax hike* – _adóemelés_.
+E Hosszú _túrára_ mentünk a dombok közé.
+E Az emberek dühösek az _áremelés_ miatt.
+E A vízeséshez _túráztak_.
+E Hozz jó bakancsot a _túrára_!
+E Januárban újabb _lakbéremelés_ jön.
+C séta = Menjünk el sétálni!
+C mászik, megmászik = Felmásztunk a csúcsra.
+C növekedés; nő = Nőttek az eladások.
+T Ha a közelében *price*, *rent* vagy *tax* áll, a jelentése _emelés_; ha *boots*, *hills* vagy *trail*, akkor _túra_.
+T A *walk* rövid és könnyű, a *hike* hosszú, és a természetben vezet.
+I Mondd azt, hogy *go on a hike* vagy *go hiking*, ne azt, hogy „go to hike”.
+I Hivatalos szövegben az _áremelésre_ jobb az *increase* vagy a *rise*; a *hike* a beszélt nyelv és a hírek szava.
+
+@ laundry | Mosnivaló, mosott ruha • Mosoda
+C adag (mosnivaló) = Két adag mosnivalóm van.
+
+@ far | Messze • Sokkal (jobb)
+X A középfoka *farther* vagy *further* – _messzebb_. Távolságról szólva az amerikaiak gyakrabban mondják azt, hogy *farther*.
+I Szám után ne használd a *far* szót: *It's two kilometers away*, nem pedig „It's two kilometers far”.
+
+@ further | Messzebb, tovább • További
+X Távolságról szólva a *further* és a *farther* is jó (az amerikaiak gyakrabban választják azt, hogy *farther*). A _további_ jelentésben csak a *further* helyes.
+
+@ workshop | Műhely • Gyakorlati foglalkozás
+C autószerviz, javítóműhely = Az autóm a szervizben van.
+
+@ fairly | Elég, eléggé • Igazságosan
+C egészen, meglehetősen (a beszélt nyelvben) = A film egészen jó volt.
+
+@ fork | Villa • Útelágazás
+I A *fork* esetében egy útból kettő lesz, az *intersection* pedig az a hely, ahol az utak keresztezik egymást.
+
+@ nurse | Ápoló, ápolónő • Szoptat
+T A *nursery* gyerekszoba, a betegek ápolása viszont *nursing*.
+
+@ quiz | Rövid dolgozat • Kvíz
+X A lényeg: a *quiz* megválaszolandó kérdések sora – az iskolában _rövid dolgozat_, szórakozásképpen _kvíz_.
+X Többes számban a z megkettőződik: *quizzes*.
+X A tévés _kvíz_ neve *quiz show* vagy *game show*. A váratlan iskolai _dolgozat_ *a pop quiz*.
+E Megnyertük a _kvízt_ a rádióban.
+E Holnap _rövid dolgozatot_ írunk matematikából.
+E Töltsd ki ezt a _kvízt_, és tudd meg, mennyit tudsz!
+E A húgom imádja az állatos _kvízeket_.
+E A tanár váratlan _dolgozatot_ íratott velünk.
+C dolgozat, vizsga = Sikerült a vizsgám.
+C vizsga (nagyobb) = A vizsga júniusban lesz.
+C rejtvény, kirakó = Ez a kirakó 500 darabos.
+T Ha a *quiz* tévében, rádióban vagy magazinban szerepel, a jelentése _kvíz_; ha iskolában, akkor _rövid dolgozat_.
+T Hosszúság szerint: *quiz* – *test* – *exam*, a legrövidebbtől a leghosszabbig.
+I A brit iskolában a _dolgozat_ általában *test*, nem *quiz*.
+I A matematika az amerikaiaknál *math*, a briteknél *maths*.
+
+@ tour | Túra, körút • Turné
+I Az iskolai kirándulás *a field trip*, nem *a school tour*.
+
+@ magazine | Magazin, folyóirat • Tár (fegyveré)
+I A *magazine* nem üzlet, bár az orosz „magazin” szó azt jelenti. Az üzlet *store* vagy *shop*.
