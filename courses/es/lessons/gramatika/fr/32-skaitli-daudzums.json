@@ -1,0 +1,534 @@
+{
+ "id": "pageNumbers",
+ "title": "Les nombres et les quantités",
+ "subtitle": "treinta y uno, doscientas, la mitad",
+ "intro": "Tu connais déjà les nombres de 1 à 10. Voici les nombres plus grands, le calcul, les fractions et la façon de dire « un litre de lait » et « plus de cent ».",
+ "sections": [
+  {
+   "title": "En bref",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo treinta y dos libros.",
+       "J’ai trente-deux livres."
+      ],
+      [
+       "Dos más dos son cuatro.",
+       "Deux plus deux font quatre."
+      ],
+      [
+       "Compro un litro de leche.",
+       "J’achète un litre de lait."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "costar (cuesta, cuestan)",
+       "coûter"
+      ],
+      [
+       "el euro",
+       "l’euro"
+      ],
+      [
+       "la página",
+       "la page"
+      ],
+      [
+       "la persona",
+       "la personne"
+      ],
+      [
+       "el pueblo",
+       "le village"
+      ],
+      [
+       "el litro",
+       "le litre"
+      ],
+      [
+       "el kilo",
+       "le kilo"
+      ],
+      [
+       "la harina",
+       "la farine"
+      ],
+      [
+       "la patata",
+       "la pomme de terre"
+      ],
+      [
+       "entender (entiendo)",
+       "comprendre"
+      ],
+      [
+       "dormir (duermo)",
+       "dormir"
+      ],
+      [
+       "comprar",
+       "acheter"
+      ],
+      [
+       "necesitar",
+       "avoir besoin de"
+      ],
+      [
+       "beber",
+       "boire"
+      ],
+      [
+       "estudiar",
+       "étudier, apprendre"
+      ],
+      [
+       "caro, cara",
+       "cher, chère"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "De 11 à 100",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "once",
+       "11"
+      ],
+      [
+       "doce",
+       "12"
+      ],
+      [
+       "trece",
+       "13"
+      ],
+      [
+       "catorce",
+       "14"
+      ],
+      [
+       "quince",
+       "15"
+      ],
+      [
+       "dieciséis",
+       "16"
+      ],
+      [
+       "diecisiete",
+       "17"
+      ],
+      [
+       "dieciocho",
+       "18"
+      ],
+      [
+       "diecinueve",
+       "19"
+      ],
+      [
+       "veinte",
+       "20"
+      ],
+      [
+       "veintiuno",
+       "21"
+      ],
+      [
+       "veintidós",
+       "22"
+      ],
+      [
+       "treinta",
+       "30"
+      ],
+      [
+       "treinta y uno",
+       "31"
+      ],
+      [
+       "treinta y dos",
+       "32"
+      ],
+      [
+       "cuarenta",
+       "40"
+      ],
+      [
+       "cincuenta",
+       "50"
+      ],
+      [
+       "sesenta",
+       "60"
+      ],
+      [
+       "setenta",
+       "70"
+      ],
+      [
+       "ochenta",
+       "80"
+      ],
+      [
+       "noventa",
+       "90"
+      ],
+      [
+       "cien",
+       "100"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jusqu’à 29, le nombre s’écrit en un seul mot : *veinticuatro* (24). De 31 à 99, on met *y* entre les dizaines et les unités : *cuarenta y cinco* (45). On écrit l’accent dans *dieciséis, veintidós, veintitrés, veintiséis* et aussi dans la forme *veintiún*."
+    },
+    {
+     "t": "text",
+     "s": "Si le nombre se termine par « un », on dit *veintiún*, *treinta y un* devant un nom masculin, et *veintiuna*, *treinta y una* devant un nom féminin. Le nom est au pluriel."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi padre tiene cuarenta y un años.",
+       "Mon père a quarante et un ans."
+      ],
+      [
+       "En la escuela hay veintiuna mesas.",
+       "Dans l’école, il y a vingt et une tables."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cien*, *ciento*, *doscientos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Cent tout juste se dit *cien*, et aussi devant *mil* : *cien mil*. De 101 à 199, on dit *ciento*, et on ne met pas *y* après : *ciento uno* (101), *ciento veinte* (120)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doscientos, doscientas",
+       "200"
+      ],
+      [
+       "trescientos, trescientas",
+       "300"
+      ],
+      [
+       "cuatrocientos, cuatrocientas",
+       "400"
+      ],
+      [
+       "quinientos, quinientas",
+       "500",
+       "forme particulière"
+      ],
+      [
+       "seiscientos, seiscientas",
+       "600"
+      ],
+      [
+       "setecientos, setecientas",
+       "700",
+       "*sete-*, et non *siete-*"
+      ],
+      [
+       "ochocientos, ochocientas",
+       "800"
+      ],
+      [
+       "novecientos, novecientas",
+       "900",
+       "*nove-*, et non *nueve-*"
+      ],
+      [
+       "mil",
+       "1000"
+      ],
+      [
+       "dos mil",
+       "2000"
+      ],
+      [
+       "un millón",
+       "1 000 000"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Les centaines de 200 à 900 s’accordent avec le nom : *doscientos libros*, *doscientas casas*. *cien* et *mil* ne changent pas selon le genre. Mille se dit simplement *mil*, sans *un*. Si le nom suit directement *millón*, on met *de* devant, comme en français : *un millón de euros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El coche cuesta cien mil euros.",
+       "La voiture coûte cent mille euros."
+      ],
+      [
+       "El libro tiene ciento veinte páginas.",
+       "Le livre a cent vingt pages."
+      ],
+      [
+       "En el pueblo hay doscientas casas.",
+       "Dans le village, il y a deux cents maisons."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "L’année se lit comme un nombre ordinaire : 2026 se dit *dos mil veintiséis*, et 1985 *mil novecientos ochenta y cinco*."
+    }
+   ]
+  },
+  {
+   "title": "Le calcul",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*más*",
+       "plus"
+      ],
+      [
+       "*menos*",
+       "moins"
+      ],
+      [
+       "*por*",
+       "fois"
+      ],
+      [
+       "*entre*",
+       "divisé par"
+      ],
+      [
+       "*son*",
+       "font (le résultat)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Diez menos tres son siete.",
+       "Dix moins trois font sept."
+      ],
+      [
+       "Tres por cinco son quince.",
+       "Trois fois cinq font quinze."
+      ],
+      [
+       "Veinte entre cuatro son cinco.",
+       "Vingt divisé par quatre font cinq."
+      ],
+      [
+       "¿Cuánto es siete más ocho?",
+       "Combien font sept plus huit ?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Si le résultat est un, on dit *es* : *Tres menos dos es uno.*"
+    }
+   ]
+  },
+  {
+   "title": "La moitié, un quart, un litre de lait",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la mitad de*",
+       "la moitié de"
+      ],
+      [
+       "*un tercio de*",
+       "un tiers de"
+      ],
+      [
+       "*un cuarto de*",
+       "un quart de",
+       "souvent avec une mesure : *un cuarto de kilo*"
+      ],
+      [
+       "*una cuarta parte de*",
+       "un quart de",
+       "souvent pour un groupe ou une plus grande quantité"
+      ],
+      [
+       "*medio, media*",
+       "demi-",
+       "sans *un*, contrairement au français : *medio litro*, *media hora*"
+      ],
+      [
+       "*… y medio, … y media*",
+       "… et demi, … et demie",
+       "*un kilo y medio* — un kilo et demi, *dos horas y media* — deux heures et demie"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Après un litre, un kilo ou un verre, on met *de*, généralement sans article ensuite, comme en français : *un litro de leche*, *un vaso de agua*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La mitad de los alumnos tienen hermanos.",
+       "La moitié des élèves ont des frères et sœurs."
+      ],
+      [
+       "Una cuarta parte de los alumnos son niñas.",
+       "Un quart des élèves sont des filles."
+      ],
+      [
+       "Necesito medio kilo de harina.",
+       "J’ai besoin d’un demi-kilo de farine."
+      ],
+      [
+       "El abuelo bebe un vaso de agua.",
+       "Le grand-père boit un verre d’eau."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Après *la mitad de los alumnos* et *una cuarta parte de los alumnos*, le verbe est souvent au pluriel, mais le singulier est correct aussi : *La mitad de los alumnos tiene hermanos.*"
+    }
+   ]
+  },
+  {
+   "title": "Plus de cent ; plus…, plus…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Devant un nombre, « plus de » se dit *más de*, et « moins de », *menos de*. Quand on compare des personnes ou des choses, on garde *que* (leçon 12) : *más alto que yo*. « Environ » se dit *unos* ou *unas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuesta más de cien euros.",
+       "Cela coûte plus de cent euros."
+      ],
+      [
+       "Aquí trabajan menos de diez personas.",
+       "Moins de dix personnes travaillent ici."
+      ],
+      [
+       "La profesora tiene unos treinta años.",
+       "La professeure a environ trente ans."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "« Plus…, plus… » se dit *cuanto más…, más…*, et « plus…, moins… », *cuanto más…, menos…*. Devant un nom, *cuanto* s’accorde : *cuantos más libros*, *cuantas más casas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuanto más estudio, más entiendo.",
+       "Plus j’étudie, plus je comprends."
+      ],
+      [
+       "Cuanto más trabaja Luis, menos duerme.",
+       "Plus Luis travaille, moins il dort."
+      ],
+      [
+       "Cuanto más grande es la casa, más cara es.",
+       "Plus la maison est grande, plus elle est chère."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Attention",
+   "b": [
+    {
+     "t": "text",
+     "s": "Entre 31 et 99, le français ne met « et » que dans quelques nombres, comme « trente et un », alors que l’espagnol met toujours *y* : *treinta y dos* — trente-deux. Et « vingt et un ans » se dit *veintiún años*, sans *-o* devant le nom."
+    },
+    {
+     "t": "text",
+     "s": "*cuarto* signifie à la fois « quatrième » et « quart » : *el cuarto día* — le quatrième jour, *un cuarto de kilo* — un quart de kilo."
+    }
+   ]
+  },
+  {
+   "title": "Traduis",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ma mère a cinquante ans.",
+       "Mi madre tiene cincuenta años."
+      ],
+      [
+       "Le livre coûte quinze euros.",
+       "El libro cuesta quince euros."
+      ],
+      [
+       "Dans l’école, il y a cinq cents fenêtres.",
+       "En la escuela hay quinientas ventanas."
+      ],
+      [
+       "Dix moins quatre font six.",
+       "Diez menos cuatro son seis."
+      ],
+      [
+       "J’achète un kilo de pommes de terre.",
+       "Compro un kilo de patatas."
+      ],
+      [
+       "Je mange la moitié de cette pomme.",
+       "Como la mitad de esta manzana."
+      ],
+      [
+       "J’ai plus de vingt cahiers.",
+       "Tengo más de veinte cuadernos."
+      ],
+      [
+       "Plus je lis, plus je comprends.",
+       "Cuanto más leo, más entiendo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Conseillé après la leçon 20"
+}
