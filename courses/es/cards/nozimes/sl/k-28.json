@@ -502,7 +502,7 @@
    {
     "word": "rodear",
     "meaning": "obkrožiti; obdajati",
-    "example": "Un muro rodea el jardín. – Vrt obdaja zid."
+    "example": "Un muro rodea el jardín. – Zid obdaja vrt."
    },
    {
     "word": "molestar",
@@ -1176,7 +1176,7 @@
    },
    {
     "es": "Tengo que hinchar las ruedas de la bici.",
-    "lv": "Napolniti moram gume na kolesu."
+    "lv": "Napihniti moram gume na kolesu."
    },
    {
     "es": "No hinches la historia, solo fue un susto.",
@@ -1196,7 +1196,7 @@
    },
    {
     "word": "soplar",
-    "meaning": "pihati",
+    "meaning": "pihati; upihniti",
     "example": "Sopla las velas. – Upihni svečke."
    }
   ],
@@ -1281,7 +1281,7 @@
      },
      "lv": {
       "purple": [
-       "Napolniti"
+       "Napihniti"
       ]
      }
     },
@@ -1331,7 +1331,8 @@
      },
      "meaning": {
       "purple": [
-       "pihati"
+       "pihati",
+       "upihniti"
       ]
      }
     }
@@ -1345,7 +1346,7 @@
      ],
      "purple": [
       "napihnemo",
-      "napihne",
+      "se napihne",
       "oteče"
      ]
     },
@@ -2282,7 +2283,7 @@
    "calé"
   ],
   "explanation": [
-   "Glavna misel: calar pomeni prodreti skozi: dež premoči obleko, ti spregledaš človeka, zamisel se ukorenini v glavah.",
+   "Glavna misel: calar pomeni prodreti skozi kaj: dež premoči obleko, ti spregledaš človeka, zamisel se ukorenini v glavah.",
    "V pogovornem jeziku calar a alguien pomeni koga spregledati, ugotoviti, kakšen je v resnici.",
    "Za motor rečemo calarse: se me ha calado el coche — avto mi je ugasnil."
   ],
@@ -5220,7 +5221,7 @@
    {
     "word": "comer",
     "meaning": "jesti",
-    "example": "Comemos a las dos. – Kosimo ob dveh."
+    "example": "Comemos a las dos. – Jemo ob dveh."
    },
    {
     "word": "aceptar",
@@ -5456,7 +5457,7 @@
    }
   ],
   "tip": [
-   "Če kaj deja ali ohranja, je to dediščina, če legado sam potuje in govori, pa odposlanec.",
+   "Če kdo kaj deja ali ohranja, je to dediščina, če legado sam potuje in govori, pa odposlanec.",
    "Glagol legar pomeni zapustiti v oporoki ali predati prihodnjim rodovom."
   ],
   "important": [
@@ -8346,7 +8347,7 @@
   "explanation": [
    "Glavna misel: combinación je kombinacija barv, številk ali okusov, pri oblačilih pa kombineža.",
    "Pri sefu je la combinación številčna koda: la combinación de la caja fuerte.",
-   "Kombinežo oblečemo pod obleko ali krilo, da ne prosevata."
+   "Kombinežo oblečemo pod obleko ali krilo, da se skozi blago nič ne vidi."
   ],
   "examples": [
    {

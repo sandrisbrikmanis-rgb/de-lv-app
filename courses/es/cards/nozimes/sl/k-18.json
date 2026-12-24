@@ -704,13 +704,13 @@
   "level": "A1",
   "es": "la vez",
   "type": "POLY",
-  "translation": "Krat • Mesto v vrsti",
+  "translation": "Krat (enkrat, dvakrat) • Mesto v vrsti",
   "forms": [
    "vez",
    "veces"
   ],
   "explanation": [
-   "Glavna misel: la vez v slovenščini ustreza besedi »krat«: una vez — enkrat, dos veces — dvakrat, otra vez — še enkrat.",
+   "Glavna misel: la vez v slovenščini navadno ustreza končnemu delu »krat«: una vez — enkrat, dos veces — dvakrat, otra vez — še enkrat.",
    "V vrsti v trgovini je la vez tvoje mesto v vrsti: pedir la vez pomeni vprašati, kdo je zadnji, in se postaviti za njim.",
    "V množini se z spremeni v c: vez, toda veces."
   ],
@@ -733,7 +733,7 @@
    },
    {
     "es": "Te lo he dicho mil veces.",
-    "lv": "Tisočkrat sem ti že to rekel."
+    "lv": "Tisočkrat sem ti to že rekel."
    }
   ],
   "comparison": [
@@ -2111,7 +2111,7 @@
   ],
   "explanation": [
    "Glavna misel: cansado z glagolom estar pomeni utrujen, z glagolom ser pa utrudljiv.",
-   "Estoy cansado opisuje občutek. El viaje es cansado opisuje samo pot, ki je utrudljiva.",
+   "Estoy cansado opisuje občutek. El viaje es cansado opisuje pot, ki je utrudljiva.",
    "Beseda se ujema s človekom ali stvarjo: cansado, cansada, cansados, cansadas."
   ],
   "examples": [
@@ -4561,7 +4561,7 @@
      },
      "lv": {
       "purple": [
-       "vidi"
+       "se vidi"
       ]
      }
     }
@@ -4689,7 +4689,7 @@
    {
     "word": "haber",
     "meaning": "biti (obstajati)",
-    "example": "Hay un problema. – Imamo težavo."
+    "example": "Hay un problema. – Težava je."
    },
    {
     "word": "la persona",
@@ -5603,7 +5603,7 @@
    },
    {
     "es": "Te debo diez euros.",
-    "lv": "Deset evrov ti sem dolžan."
+    "lv": "Deset evrov sem ti dolžan."
    },
    {
     "es": "Ayudar a los heridos es nuestro deber.",
@@ -5611,7 +5611,7 @@
    },
    {
     "es": "¿Cuánto le debo?",
-    "lv": "Koliko vam sem dolžan?"
+    "lv": "Koliko sem vam dolžan?"
    },
    {
     "es": "Los médicos deben lavarse las manos.",
@@ -5696,7 +5696,8 @@
      },
      "lv": {
       "purple": [
-       "sem dolžan"
+       "sem",
+       "dolžan"
       ]
      }
     },
@@ -5720,7 +5721,8 @@
      },
      "lv": {
       "purple": [
-       "sem dolžan"
+       "sem",
+       "dolžan"
       ]
      }
     },
@@ -7001,7 +7003,7 @@
    },
    {
     "es": "El bebé ya come solo.",
-    "lv": "Dojenček že je sam."
+    "lv": "Dojenček že jé sam."
    },
    {
     "es": "Los viernes comemos con mis suegros.",
@@ -7102,7 +7104,7 @@
      },
      "lv": {
       "purple": [
-       "je"
+       "jé"
       ]
      }
     },
