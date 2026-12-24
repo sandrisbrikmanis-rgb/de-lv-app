@@ -970,7 +970,7 @@
    "Ingreso er líka mynd af sögninni ingresar: Ingreso el dinero hoy. — Ég legg peningana inn í dag."
   ],
   "important": [
-   "Tekjur eru næstum alltaf í fleirtölu: los ingresos, ekki el ingreso.",
+   "Í merkingunni tekjur er orðið næstum alltaf í fleirtölu: los ingresos, ekki el ingreso.",
    "El sueldo er aðeins laun. Los ingresos nær yfir alla peninga sem manneskja fær."
   ],
   "sectionAccents": {
@@ -1132,7 +1132,7 @@
       "el ingreso"
      ],
      "purple": [
-      "Tekjur"
+      "tekjur"
      ]
     },
     {
@@ -2126,7 +2126,7 @@
   ],
   "important": [
    "Um tæki er sagt funcionar, ekki operar: El móvil no funciona.",
-   "Broddurinn breytir merkingunni: ópera er söngleikur á sviði, það er ópera, en orðið opera merkir að einhver sker upp eða starfar."
+   "Broddurinn breytir merkingunni: ópera er söngverk á sviði, það er ópera, en orðið opera merkir að einhver sker upp eða starfar."
   ],
   "sectionAccents": {
    "explanation": [
@@ -8476,7 +8476,7 @@
   ],
   "explanation": [
    "Aðalatriðið: botín er ránsfengur þjófa eða hermanna og líka ökklastígvél sem nær upp að ökkla.",
-   "Ökklastígvél eru yfirleitt í fleirtölu: los botines, unos botines negros.",
+   "Í merkingunni ökklastígvél er orðið yfirleitt í fleirtölu: los botines, unos botines negros.",
    "Í fleirtölu hverfur broddurinn: el botín, los botines."
   ],
   "examples": [
@@ -8543,7 +8543,7 @@
       "unos botines negros"
      ],
      "purple": [
-      "Ökklastígvél"
+      "ökklastígvél"
      ]
     },
     {
@@ -9653,7 +9653,7 @@
   ],
   "tip": [
    "Með orðunum el eða al er þetta dögun, án frumlags er það að birta og um manneskju er það að vakna.",
-   "Andheitið er anochecer: dagurinn hefst með orðinu el amanecer og endar með orðinu el anochecer."
+   "Andheitið er anochecer: dagurinn hefst við dögun, el amanecer, og endar þegar dimmir, el anochecer."
   ],
   "important": [
    "„Ég vakna klukkan sjö“ er á Spáni me despierto a las siete. Amanecer er notað um manneskju til að segja í hvaða ástandi eða hvar hún vaknar.",
@@ -9806,6 +9806,9 @@
       "anochecer",
       "el amanecer",
       "el anochecer"
+     ],
+     "purple": [
+      "dögun"
      ]
     }
    ],

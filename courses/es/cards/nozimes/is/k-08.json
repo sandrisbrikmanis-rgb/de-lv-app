@@ -4158,11 +4158,11 @@
    }
   ],
   "tip": [
-   "Á eftir nafnorði eða sögninni está þýðir það holur. Með un eða el á undan er það op eða laust pláss.",
+   "Á eftir nafnorði eða sögninni está þýðir það holur. Með greininum un eða el á undan er það op eða laust pláss.",
    "Orðasambandið hacer un hueco þýðir að finna pláss eða tíma: Mañana te hago un hueco. — Ég finn tíma fyrir þig á morgun."
   ],
   "important": [
-   "Tóm flaska er vacía, ekki hueca. Orðið hueco á við það sem hefur ekki heilan kjarna.",
+   "Tóm flaska er vacía, ekki hueca. Orðið hueco á við það sem er ekki gegnheilt.",
    "Gat á sokk er el agujero, ekki el hueco."
   ],
   "sectionAccents": {
@@ -5528,7 +5528,7 @@
    },
    {
     "es": "En estas montañas hay mucha caza.",
-    "lv": "Á þessum fjöllum er mikið af villibráð."
+    "lv": "Í þessum fjöllum er mikið af villibráð."
    }
   ],
   "comparison": [
@@ -7553,7 +7553,7 @@
   "comparison": [
    {
     "word": "la tarjeta",
-    "meaning": "kort (bankakort, gjafakort)",
+    "meaning": "kort (bankakort, heillaóskakort)",
     "example": "He perdido la tarjeta del banco. – Ég hef týnt bankakortinu."
    },
    {
@@ -8654,7 +8654,7 @@
   "explanation": [
    "Aðalatriðið: orðið taco er blótsyrði í talmáli og líka lítill kubbur úr viði.",
    "Að blóta heitir decir tacos eða soltar tacos.",
-   "Í billjard er el taco kjuði en á veitingastað er það mexíkóskur réttur: fyllt maískaka."
+   "Í billjard er el taco kjuði en á veitingastað er það mexíkóski rétturinn taco: fyllt maískaka."
   ],
   "examples": [
    {
@@ -8696,7 +8696,7 @@
    }
   ],
   "tip": [
-   "Sögnin hjálpar: decir og soltar — blótsyrði, comer — mexíkóskur réttur, jugar — kjuði.",
+   "Sögnin hjálpar: decir og soltar — blótsyrði, comer — taco, jugar — kjuði.",
    "Í eldhúsi og á bar eru tacos de jamón þykkir skinkubitar: þeir eru líka eins og litlir kubbar."
   ],
   "important": [
@@ -8726,7 +8726,7 @@
      ],
      "purple": [
       "kjuði",
-      "mexíkóskur réttur"
+      "taco"
      ]
     }
    ],
@@ -8840,7 +8840,7 @@
      ],
      "purple": [
       "blótsyrði",
-      "mexíkóskur réttur",
+      "taco",
       "kjuði"
      ]
     },

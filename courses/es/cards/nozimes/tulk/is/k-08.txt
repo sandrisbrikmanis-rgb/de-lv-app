@@ -316,9 +316,9 @@ E Það er ekkert _laust pláss_ til að leggja bílnum.
 C gat = Það er gat á vasanum mínum.
 C tómur = Glasið er tómt.
 C fullur = Strætisvagninn er fullur.
-T Á eftir nafnorði eða sögninni *está* þýðir það _holur_. Með *un* eða *el* á undan er það _op_ eða _laust pláss_.
+T Á eftir nafnorði eða sögninni *está* þýðir það _holur_. Með greininum *un* eða *el* á undan er það _op_ eða _laust pláss_.
 T Orðasambandið *hacer un hueco* þýðir að finna pláss eða tíma: *Mañana te hago un hueco.* — Ég finn tíma fyrir þig á morgun.
-I Tóm flaska er *vacía*, ekki *hueca*. Orðið *hueco* á við það sem hefur ekki heilan kjarna.
+I Tóm flaska er *vacía*, ekki *hueca*. Orðið *hueco* á við það sem er ekki gegnheilt.
 I Gat á sokk er *el agujero*, ekki *el hueco*.
 
 @ ignorar | Vita ekki • Hunsa
@@ -414,7 +414,7 @@ E Á sunnudögum fara þeir á _dýraveiðar_.
 E Veitingastaðurinn býður upp á _villibráð_.
 E _Orrustuþota_ flaug yfir borgina.
 E _Dýraveiðar_ eru bannaðar í þessum skógi.
-E Á þessum fjöllum er mikið af _villibráð_.
+E Í þessum fjöllum er mikið af _villibráð_.
 C stangveiði; fiskveiðar = Hann hefur gaman af stangveiði.
 C hús = Það er garður við húsið.
 C veiðimaður = Veiðimaðurinn á tvo hunda.
@@ -568,7 +568,7 @@ E Færðu _peðið_ þitt um þrjá reiti.
 E Læknirinn skoðar _spjald_ sjúklingsins.
 E Í þvottavélina þarftu sérstakan _pening_.
 E Það vantar einn _kubb_ í dómínóið.
-C kort (bankakort, gjafakort) = Ég hef týnt bankakortinu.
+C kort (bankakort, heillaóskakort) = Ég hef týnt bankakortinu.
 C teningur = Kastaðu teningnum.
 C mynt; gjaldmiðill = Mig vantar einnar evru mynt.
 T Upplýsingar og eftirnafn — _spjald_, spil — _peð_, vél eða spilavíti — _spilapeningur_.
@@ -647,7 +647,7 @@ I Að útskýra heilt efni frá grunni er *explicar*. Sögnin *aclarar* eyðir t
 @ el taco | Blótsyrði • Kubbur • Kjuði (í billjard) • Taco (matur)
 X Aðalatriðið: orðið *taco* er _blótsyrði_ í talmáli og líka lítill _kubbur_ úr viði.
 X Að blóta heitir *decir tacos* eða *soltar tacos*.
-X Í billjard er *el taco* _kjuði_ en á veitingastað er það _mexíkóskur réttur_: fyllt maískaka.
+X Í billjard er *el taco* _kjuði_ en á veitingastað er það mexíkóski rétturinn _taco_: fyllt maískaka.
 E Ekki nota _blótsyrði_ fyrir framan börnin.
 E Settu _kubb_ úr viði undir borðið.
 E Taktu _kjuðann_ og byrjaðu leikinn.
@@ -656,7 +656,7 @@ E Hann missti út úr sér _blótsyrði_.
 C orð = Ég skil ekki þetta orð.
 C hæll á skó = Hællinn er of hár.
 C móðgun = Þetta er móðgun.
-T Sögnin hjálpar: *decir* og *soltar* — _blótsyrði_, *comer* — _mexíkóskur réttur_, *jugar* — _kjuði_.
+T Sögnin hjálpar: *decir* og *soltar* — _blótsyrði_, *comer* — _taco_, *jugar* — _kjuði_.
 T Í eldhúsi og á bar eru *tacos de jamón* þykkir skinkubitar: þeir eru líka eins og litlir _kubbar_.
 I Móðgun við einhvern er *el insulto*. Orðið *el taco* á við gróft orð sem þarf ekki að beinast að neinum.
 I Ekki rugla orðinu *el taco* saman við orðið *el tacón*: *el tacón* er hæll á skó.

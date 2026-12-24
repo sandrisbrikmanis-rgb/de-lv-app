@@ -1210,7 +1210,7 @@
   ],
   "important": [
    "Íþróttakeppni er yfirleitt la competición, ekki el concurso.",
-   "Með sögninni er forsetningin en: participar en un concurso, ekki „participar a un concurso“."
+   "Með sögninni participar er forsetningin en: participar en un concurso, ekki „participar a un concurso“."
   ],
   "sectionAccents": {
    "explanation": [
@@ -1370,6 +1370,7 @@
     },
     {
      "blue": [
+      "participar",
       "en",
       "participar en un concurso"
      ]
@@ -1870,7 +1871,7 @@
    },
    {
     "es": "El coche restaurante está al final del tren.",
-    "lv": "Vagninn með veitingastaðnum er aftast í lestinni."
+    "lv": "Veitingavagninn er aftast í lestinni."
    },
    {
     "es": "¿Dónde has aparcado el coche?",
@@ -1978,7 +1979,7 @@
      },
      "lv": {
       "purple": [
-       "Vagninn"
+       "Veitingavagninn"
       ]
      }
     },
@@ -5125,7 +5126,7 @@
    {
     "word": "pasar",
     "meaning": "verja (tíma)",
-    "example": "Pasé el fin de semana en casa. – Ég var heima um helgina."
+    "example": "Pasé el fin de semana en casa. – Ég varði helginni heima."
    },
    {
     "word": "ahorrar",
@@ -6672,9 +6673,6 @@
      "blue": [
       "estrecho",
       "apretado"
-     ],
-     "purple": [
-      "Þröng"
      ]
     },
     {
@@ -7221,7 +7219,7 @@
    "Í daglegu tali á Spáni er oftar sagt en cuanto í merkingunni um leið og."
   ],
   "important": [
-   "Á undan sögninni er ekki höfð önnur neitun: Apenas duermo, ekki „No apenas duermo“. Á eftir sögninni þarf hana hins vegar: No duermo apenas.",
+   "Þegar apenas stendur á undan sögninni er ekki höfð önnur neitun: Apenas duermo, ekki „No apenas duermo“. Þegar það stendur á eftir sögninni þarf neitun hins vegar: No duermo apenas.",
    "„Ég er nýbúinn að borða“ er Acabo de comer, ekki „Apenas como“."
   ],
   "sectionAccents": {
@@ -7373,6 +7371,7 @@
    "important": [
     {
      "blue": [
+      "apenas",
       "Apenas duermo",
       "No duermo apenas"
      ]
@@ -8332,7 +8331,7 @@
    },
    {
     "es": "La muestra de fotografía abre el lunes.",
-    "lv": "Ljósmyndasýningin opnar á mánudaginn."
+    "lv": "Ljósmyndasýningin verður opnuð á mánudaginn."
    },
    {
     "es": "El laboratorio analiza la muestra de agua.",

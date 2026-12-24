@@ -282,7 +282,7 @@
   ],
   "important": [
    "Að leka einhverju er að koma því áfram á laun; að tilkynna opinberlega er anunciar eða publicar.",
-   "Vatn er sigtað af pasta með sögnunum colar eða escurrir, ekki filtrar."
+   "Að sigta vatn af pasta er colar eða escurrir, ekki filtrar."
   ],
   "sectionAccents": {
    "explanation": [
@@ -464,7 +464,7 @@
   "examples": [
    {
     "es": "El tráfico es fluido esta mañana.",
-    "lv": "Umferðin er vel flæðandi í morgun."
+    "lv": "Umferðin er vel flæðandi núna í morgunsárið."
    },
    {
     "es": "El médico habla de los fluidos del cuerpo.",
@@ -1806,7 +1806,7 @@
   ],
   "explanation": [
    "Aðalatriðið: favor er vinsamlegur greiði sem einhverjum er gerður og líka hylli eða stuðningur.",
-   "Beðið er um greiða með sögninni pedir og hann er gerður með sögninni hacer: hacer un favor a un amigo.",
+   "Að biðja um greiða er pedir un favor og að gera greiða er hacer un favor: hacer un favor a un amigo.",
    "Estar a favor de þýðir að vera fylgjandi einhverju, styðja það; andstæðan er estar en contra de."
   ],
   "examples": [
@@ -1869,8 +1869,8 @@
     },
     {
      "blue": [
-      "pedir",
-      "hacer",
+      "pedir un favor",
+      "hacer un favor",
       "hacer un favor a un amigo"
      ],
      "purple": [
@@ -7416,7 +7416,7 @@
   ],
   "explanation": [
    "Aðalatriðið: crédito er lán í banka, um orð og fólk er það hins vegar trúverðugleiki eða traust.",
-   "Beðið er um lán með sögninni pedir og það er veitt með sögninni conceder: pedir un crédito al banco.",
+   "Að biðja um lán er pedir un crédito og að veita lán er conceder un crédito: pedir un crédito al banco.",
    "Dar crédito a algo þýðir að trúa einhverju: No doy crédito a esa historia."
   ],
   "examples": [
@@ -7479,8 +7479,8 @@
     },
     {
      "blue": [
-      "pedir",
-      "conceder",
+      "pedir un crédito",
+      "conceder un crédito",
       "pedir un crédito al banco"
      ],
      "purple": [

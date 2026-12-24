@@ -247,7 +247,7 @@
   ],
   "explanation": [
    "Aðalatriðið: visita er heimsókn, til dæmis á safn, og líka sjálfur gesturinn sem kemur.",
-   "Tener visita merkir að gestir séu heima. Þá er orðið í eintölu og án greinis.",
+   "Tener visita merkir að gestir séu í heimsókn. Þá er orðið í eintölu og án greinis.",
    "Hacer una visita a merkir að heimsækja einhvern og una visita guiada er skoðunarferð með leiðsögn."
   ],
   "examples": [
@@ -990,7 +990,7 @@
    "Quedarse sin er að verða uppiskroppa með eitthvað: Nos quedamos sin pan. — Við urðum uppiskroppa með brauð."
   ],
   "important": [
-   "Án se er merkingin önnur: Quedo con Ana — ég mæli mér mót við Önu, Me quedo con Ana — ég verð áfram hjá Önu.",
+   "Án orðsins se er merkingin önnur: Quedo con Ana — ég mæli mér mót við Önu, Me quedo con Ana — ég verð áfram hjá Önu.",
    "„Að sofna“ er quedarse dormido, ekki „ir dormido“."
   ],
   "sectionAccents": {
@@ -2106,7 +2106,7 @@
   "explanation": [
    "Aðalatriðið: este er þessi — eitthvað sem er nálægt þeim sem talar — og el este er áttin austur.",
    "Ábendingarfornafnið lagar sig að nafnorðinu: este libro, esta casa, estos libros, estas casas.",
-   "Áttin austur er alltaf karlkyns og með greini: el este, al este de Madrid — austur af Madríd."
+   "Í merkingunni austur er orðið alltaf karlkyns og með greini: el este, al este de Madrid — austur af Madríd."
   ],
   "examples": [
    {
@@ -2806,7 +2806,7 @@
   ],
   "explanation": [
    "Aðalatriðið: el helado er ís til að borða en lýsingarorðið helado merkir ískaldur eða frosinn.",
-   "Ís er nafnorð með greini: un helado de chocolate. Ískaldur stendur með öðru nafnorði eða á eftir sögninni estar: El agua está helada.",
+   "Í merkingunni ís er orðið nafnorð með greini: un helado de chocolate. Í merkingunni ískaldur stendur það með öðru nafnorði eða á eftir sögninni estar: El agua está helada.",
    "Lýsingarorðið breytist eftir kyni og tölu: helado, helada, helados, heladas."
   ],
   "examples": [
@@ -2875,8 +2875,8 @@
       "El agua está helada"
      ],
      "purple": [
-      "Ís",
-      "Ískaldur"
+      "ís",
+      "ískaldur"
      ]
     },
     {
@@ -3040,7 +3040,7 @@
   "explanation": [
    "Aðalatriðið: tierra er jörðin sem við stöndum á, moldin sem plöntur vaxa í og líka heimahagar.",
    "Ef planta, regar (vökva) eða seca (þurr) stendur hjá er það mold. Ef mi eða su stendur hjá er oft átt við heimahaga.",
-   "Reikistjarnan er skrifuð með stórum staf: la Tierra. Sjómenn nota tierra án greinis um land."
+   "Heiti reikistjörnunnar er skrifað með stórum staf: la Tierra. Sjómenn nota tierra án greinis um land."
   ],
   "examples": [
    {
@@ -4241,7 +4241,7 @@
    "Encontrarse bien merkir að líða vel: ¿Te encuentras bien? — Líður þér vel?"
   ],
   "important": [
-   "Á undan orði yfir manneskju kemur a: encontrar a un amigo. Með se er forsetningin con: encontrarse con un amigo.",
+   "Á undan orði yfir manneskju kemur a: encontrar a un amigo. Með orðinu se er forsetningin con: encontrarse con un amigo.",
    "Ekki segja „encontro“; rétt er encuentro."
   ],
   "sectionAccents": {
@@ -5815,7 +5815,7 @@
   "level": "A1",
   "es": "ir",
   "type": "POLY",
-  "translation": "Fara (fótgangandi) • Fara (með farartæki) • Ganga (vegna)",
+  "translation": "Fara (fótgangandi) • Fara (með farartæki) • Ganga (vel eða illa)",
   "forms": [
    "ir",
    "voy",
@@ -8184,7 +8184,7 @@
   ],
   "important": [
    "Ekki segja „Mi hermano es largo“; rétt er Mi hermano es alto.",
-   "Á umferðarskiltinu „Stans!“ stendur á Spáni yfirleitt STOP, ekki ALTO."
+   "Á stöðvunarskyldumerki stendur á Spáni yfirleitt STOP, ekki ALTO."
   ],
   "sectionAccents": {
    "explanation": [
@@ -8345,9 +8345,6 @@
      "blue": [
       "STOP",
       "ALTO"
-     ],
-     "purple": [
-      "Stans!"
      ]
     }
    ]
@@ -8363,7 +8360,7 @@
    "en"
   ],
   "explanation": [
-   "Aðalatriðið: en sýnir hvar eitthvað er: í einhverjum stað eða á yfirborði.",
+   "Aðalatriðið: en sýnir hvar eitthvað er: í einhverju eða á yfirborði.",
    "Ef eitthvað er inni í einhverju er á íslensku yfirleitt sagt í: en Madrid — í Madríd. Ef hluturinn er ofan á er sagt á: en la mesa — á borðinu.",
    "Með farartækjum merkir en með: en tren — með lest, en coche — með bíl."
   ],
@@ -9772,7 +9769,7 @@
    },
    {
     "es": "Me cuesta levantarme temprano.",
-    "lv": "Ég á erfitt með að vakna snemma."
+    "lv": "Ég á erfitt með að fara snemma á fætur."
    },
    {
     "es": "Las entradas cuestan veinte euros.",
