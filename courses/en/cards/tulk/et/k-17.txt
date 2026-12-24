@@ -59,7 +59,7 @@ E Charles _astus_ oma ema _asemele_ 2022. aastal.
 E Kes _astub_ direktori _asemele_?
 E Lõpuks plaan _õnnestus_.
 C ebaõnnestuma, nurjuma = Esimene katse ebaõnnestus.
-C (millegagi) toime tulema = Mul läks korda uks lahti teha.
+C õnnestuma, korda minema = Mul läks korda uks lahti teha.
 C asendama = Robot ei saa õpetajat asendada.
 T Kummalgi tähendusel on oma nimisõna: *success* – _edu_, *successor* – _järglane_ ametis.
 T Kui sõna *succeed* järel on *in* või ei ole midagi, on jutt _edust_. Kui järgneb inimene, siis keegi _astub_ tema _asemele_.
@@ -171,13 +171,13 @@ I Auk tee asfaldis ei ole lihtsalt *pit*, vaid *pothole*.
 @ valid | Kehtiv • Põhjendatud
 X Põhiidee: *valid* on dokumendi või pileti kohta _kehtiv_ ja põhjuse või argumendi kohta _põhjendatud_.
 X _Kehtiv_ tähendab, et tähtaeg ei ole möödas: *valid until May* – _kehtiv_ maini.
-X _Põhjendatud_ tähendab, et põhjus on mõistlik ja vastuvõetav: *a valid reason* – _põhjendatud_ põhjus.
+X _Põhjendatud_ tähendab, et põhjus on mõistlik ja vastuvõetav: *a valid reason* – _mõjuv_ ehk _põhjendatud_ põhjus.
 E Mu pass _kehtib_ kuni 2030. aastani.
 E See pilet ei _kehti_ pühapäeviti.
 E Kas sul on hilinemiseks _mõjuv_ põhjus?
 E See on _põhjendatud_ küsimus.
 E Pakkumine _kehtib_ ühe nädala.
-C kehtetu, vale = Su parool on vale.
+C kehtetu = Su parool on kehtetu.
 C aegunud, vananenud = See kaart on vananenud.
 C tõene = Kas see lugu on tõsi?
 T *Passport*, *ticket* ja *card* on _kehtivad_, *reason*, *point* ja *argument* aga _põhjendatud_.
@@ -314,7 +314,7 @@ E Ma _klammerdasin_ need kaks lehte kokku.
 E Leib ja kartul on meie _põhitoiduained_.
 E Printeris ei ole enam _klambreid_.
 C kirjaklamber = Kasuta fotode jaoks kirjaklambrit.
-C põhiline, algteadmiste = Ma oskan prantsuse keelt algtasemel.
+C põhiline, algtaseme = Ma oskan prantsuse keelt algtasemel.
 C klammerdaja = Kas ma võin su klammerdajat laenata?
 T Kontoris on *staple* _klamber_, toidust rääkides aga _põhitoiduaine_.
 T Tüüpilised _põhitoiduained_ on *rice*, *bread*, *potatoes* ja *pasta*.
@@ -683,7 +683,7 @@ X Põhiidee: *compromise* on nimisõnana _kompromiss_, tegusõnana tähendab see
 X Nimisõna kasutatakse koos tegusõnaga *reach* või *make*: *reach a compromise* – _kompromissini_ jõudma.
 X Kui tegusõnale järgneb kohe asi (*safety*, *health*, *security*), tähendab see „_ohtu seadma_“.
 E Kahe tunni pärast jõudsime _kompromissini_.
-E Odavad osad võivad ohutuse _ohtu seada_.
+E Odavad osad võivad turvalisuse _ohtu seada_.
 E Peres peavad kõik _järeleandmisi tegema_.
 E Viga _seadis_ kogu projekti _ohtu_.
 E Kas on olemas _kompromiss_, mis sobib kõigile?
