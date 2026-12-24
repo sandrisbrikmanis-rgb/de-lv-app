@@ -127,7 +127,7 @@
       },
       {
        "id": "d.24",
-       "en": "Anna is writing and asks, “Frank, are you writing too?”",
+       "en": "Anna is writing and asks, “Frank, are you also writing?”",
        "lv": "Anna skriver og spørger: »Frank, skriver du også?«"
       },
       {
@@ -137,8 +137,8 @@
       },
       {
        "id": "d.26",
-       "en": "Anna says, “Take this exercise book and this pencil. We will work together.”",
-       "lv": "Anna siger: »Tag dette hæfte og denne blyant. Så arbejder vi sammen.«"
+       "en": "Anna says, “Take this exercise book and this pencil. We are working together.”",
+       "lv": "Anna siger: »Tag dette hæfte og denne blyant. Vi arbejder sammen.«"
       },
       {
        "id": "d.27",
@@ -376,6 +376,12 @@
        "en": "the sisters",
        "lv": "søstre",
        "ipa": "dhe SIStaz"
+      },
+      {
+       "id": "v.33",
+       "en": "not ... or",
+       "lv": "hverken ... eller",
+       "ipa": "nåt å:"
       }
      ]
     }
@@ -675,9 +681,9 @@
        "id": "t.5",
        "type": "translate",
        "lv": "Fru Miller, har De nogen hæfter?",
-       "en": "Mrs Miller, do you have any exercise books?",
+       "en": "Mrs Miller, do you have exercise books?",
        "also": [
-        "Mrs Miller, do you have exercise books?",
+        "Mrs Miller, do you have any exercise books?",
         "Mrs Miller, have you got any exercise books?"
        ]
       },
@@ -799,9 +805,9 @@
        "id": "t.18",
        "type": "translate",
        "lv": "Skriver Frank også?",
-       "en": "Is Frank writing too?",
+       "en": "Is Frank also writing?",
        "also": [
-        "Is Frank also writing?"
+        "Is Frank writing too?"
        ]
       },
       {

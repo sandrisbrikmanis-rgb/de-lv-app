@@ -127,7 +127,7 @@
       },
       {
        "id": "d.24",
-       "en": "Anna is writing and asks, “Frank, are you writing too?”",
+       "en": "Anna is writing and asks, “Frank, are you also writing?”",
        "lv": "Anna pisze i pyta: „Frank, czy ty też piszesz?”"
       },
       {
@@ -137,8 +137,8 @@
       },
       {
        "id": "d.26",
-       "en": "Anna says, “Take this exercise book and this pencil. We will work together.”",
-       "lv": "Anna mówi: „Weź ten zeszyt i ten ołówek. Będziemy pracować razem”."
+       "en": "Anna says, “Take this exercise book and this pencil. We are working together.”",
+       "lv": "Anna mówi: „Weź ten zeszyt i ten ołówek. Pracujemy razem”."
       },
       {
        "id": "d.27",
@@ -376,6 +376,12 @@
        "en": "the sisters",
        "lv": "siostry",
        "ipa": "dhe SYStaz"
+      },
+      {
+       "id": "v.33",
+       "en": "not ... or",
+       "lv": "ani ... ani",
+       "ipa": "not o:"
       }
      ]
     }
@@ -675,9 +681,9 @@
        "id": "t.5",
        "type": "translate",
        "lv": "Pani Miller, czy ma pani zeszyty?",
-       "en": "Mrs Miller, do you have any exercise books?",
+       "en": "Mrs Miller, do you have exercise books?",
        "also": [
-        "Mrs Miller, do you have exercise books?",
+        "Mrs Miller, do you have any exercise books?",
         "Mrs Miller, have you got any exercise books?"
        ]
       },
@@ -799,9 +805,9 @@
        "id": "t.18",
        "type": "translate",
        "lv": "Czy Frank też pisze?",
-       "en": "Is Frank writing too?",
+       "en": "Is Frank also writing?",
        "also": [
-        "Is Frank also writing?"
+        "Is Frank writing too?"
        ]
       },
       {

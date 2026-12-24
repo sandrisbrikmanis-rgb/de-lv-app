@@ -17,8 +17,8 @@
       },
       {
        "id": "d.2",
-       "en": "She is stepping in front of the mirror.",
-       "lv": "Zij gaat voor de spiegel staan."
+       "en": "She is going to the mirror.",
+       "lv": "Zij gaat naar de spiegel."
       },
       {
        "id": "d.3",
@@ -379,6 +379,12 @@
        "en": "this is how",
        "lv": "zo, op deze manier",
        "ipa": "dhis iz hau"
+      },
+      {
+       "id": "v.41",
+       "en": "on the wall",
+       "lv": "aan de muur",
+       "ipa": "on dhe wool"
       }
      ]
     }
@@ -483,8 +489,8 @@
       },
       {
        "id": "g3.4",
-       "en": "He is stepping in front of the board.",
-       "lv": "Hij gaat voor het schoolbord staan."
+       "en": "He is sitting down in front of the board.",
+       "lv": "Hij gaat voor het schoolbord zitten."
       },
       {
        "id": "g3.5",
@@ -708,8 +714,8 @@
       {
        "id": "f.3",
        "type": "fill",
-       "en": "Anna is stepping in front ... the mill.",
-       "answer": "Anna is stepping in front of the mill."
+       "en": "Anna is sitting down in front ... the mill.",
+       "answer": "Anna is sitting down in front of the mill."
       },
       {
        "id": "f.4",
@@ -854,10 +860,11 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "De leerling gaat naar de kaart toe.",
-       "en": "The pupil goes up to the map.",
+       "lv": "De leerling gaat naar de kaart.",
+       "en": "The pupil goes to the map.",
        "also": [
-        "The pupil is going up to the map."
+        "The pupil is going to the map.",
+        "The pupil goes up to the map."
        ]
       },
       {

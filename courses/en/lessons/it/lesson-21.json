@@ -107,8 +107,8 @@
       },
       {
        "id": "d.20",
-       "en": "She is taking the milk.",
-       "lv": "Prende il latte."
+       "en": "She is fetching the milk.",
+       "lv": "Va a prendere il latte."
       },
       {
        "id": "d.21",
@@ -329,9 +329,9 @@
       },
       {
        "id": "v.33",
-       "en": "arrive",
-       "lv": "arrivare",
-       "ipa": "eRAIV"
+       "en": "take off",
+       "lv": "togliere",
+       "ipa": "teik of"
       }
      ]
     }
@@ -592,7 +592,7 @@
       },
       {
        "id": "i.4",
-       "lv": "Nelle parole *climb* (klaim), *find* (faind) e *arrive* (eRAIV) la lettera i si pronuncia ai."
+       "lv": "Nelle parole *climb* (klaim) e *find* (faind) la lettera i si pronuncia ai."
       },
       {
        "id": "i.5",
@@ -824,9 +824,10 @@
        "id": "t.14",
        "type": "translate",
        "lv": "Tutti vengono da casa di un amico o da casa del maestro.",
-       "en": "Everyone is coming from a friend's house or from the teacher's house.",
+       "en": "They are all coming from a friend's house or from the teacher's house.",
        "also": [
-        "Everyone is coming from a friend's or the teacher's house."
+        "They're all coming from a friend's house or from the teacher's house.",
+        "Everyone is coming from a friend's house or from the teacher's house."
        ]
       }
      ]

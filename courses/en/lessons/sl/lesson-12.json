@@ -131,12 +131,6 @@
     {
      "items": [
       {
-       "id": "v.1",
-       "en": "be called",
-       "lv": "imenovati se (biti ime)",
-       "ipa": "bi: ko:ld"
-      },
-      {
        "id": "v.2",
        "en": "what is your name?",
        "lv": "kako ti je ime?",
@@ -321,6 +315,36 @@
        "en": "the son, the daughter",
        "lv": "sin, hči",
        "ipa": "dhe san, dhe DO:ta"
+      },
+      {
+       "id": "v.33",
+       "en": "your",
+       "lv": "tvoj, tvoja; vaš, vaša; vaš (vljudno)",
+       "ipa": "jo:"
+      },
+      {
+       "id": "v.34",
+       "en": "his",
+       "lv": "njegov (moškega)",
+       "ipa": "hiz"
+      },
+      {
+       "id": "v.35",
+       "en": "her",
+       "lv": "njen, njena (pripada njej)",
+       "ipa": "he:"
+      },
+      {
+       "id": "v.36",
+       "en": "their",
+       "lv": "njihov, njihova (pripada njim)",
+       "ipa": "dhea"
+      },
+      {
+       "id": "v.37",
+       "en": "what colour is it?",
+       "lv": "kakšne barve je?",
+       "ipa": "wot KALe iz it"
       }
      ]
     }

@@ -42,8 +42,8 @@
       },
       {
        "id": "d.7",
-       "en": "He opens the penknife.",
-       "lv": "Er öffnet das Taschenmesser."
+       "en": "He opens the knife.",
+       "lv": "Er öffnet das Messer."
       },
       {
        "id": "d.8",
@@ -57,8 +57,8 @@
       },
       {
        "id": "d.10",
-       "en": "He puts down the penknife.",
-       "lv": "Er legt das Taschenmesser hin."
+       "en": "He puts down the knife.",
+       "lv": "Er legt das Messer hin."
       },
       {
        "id": "d.11",
@@ -214,12 +214,6 @@
        "en": "open",
        "lv": "öffnen, aufmachen",
        "ipa": "OUpen"
-      },
-      {
-       "id": "v.7",
-       "en": "the penknife",
-       "lv": "das Taschenmesser",
-       "ipa": "dhe PENnaif"
       },
       {
        "id": "v.8",
@@ -400,6 +394,12 @@
        "en": "all",
        "lv": "alle",
        "ipa": "ohl"
+      },
+      {
+       "id": "v.38",
+       "en": "these are",
+       "lv": "das sind",
+       "ipa": "dhies ah"
       }
      ]
     }

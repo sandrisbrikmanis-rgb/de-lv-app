@@ -17,8 +17,8 @@
       },
       {
        "id": "d.2",
-       "en": "She is stepping in front of the mirror.",
-       "lv": "Она встаёт перед зеркалом."
+       "en": "She is going to the mirror.",
+       "lv": "Она идёт к зеркалу."
       },
       {
        "id": "d.3",
@@ -379,6 +379,12 @@
        "en": "this is how",
        "lv": "так, вот так",
        "ipa": "ðис из хау"
+      },
+      {
+       "id": "v.41",
+       "en": "on the wall",
+       "lv": "на стене, на стену",
+       "ipa": "он ðэ уо:л"
       }
      ]
     }
@@ -483,8 +489,8 @@
       },
       {
        "id": "g3.4",
-       "en": "He is stepping in front of the board.",
-       "lv": "Он встаёт перед доской."
+       "en": "He is sitting down in front of the board.",
+       "lv": "Он садится перед доской."
       },
       {
        "id": "g3.5",
@@ -708,8 +714,8 @@
       {
        "id": "f.3",
        "type": "fill",
-       "en": "Anna is stepping in front ... the mill.",
-       "answer": "Anna is stepping in front of the mill."
+       "en": "Anna is sitting down in front ... the mill.",
+       "answer": "Anna is sitting down in front of the mill."
       },
       {
        "id": "f.4",
@@ -854,10 +860,11 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "Ученик подходит к карте.",
-       "en": "The pupil goes up to the map.",
+       "lv": "Ученик идёт к карте.",
+       "en": "The pupil goes to the map.",
        "also": [
-        "The pupil is going up to the map."
+        "The pupil is going to the map.",
+        "The pupil goes up to the map."
        ]
       },
       {

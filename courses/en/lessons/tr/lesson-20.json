@@ -102,7 +102,7 @@
       },
       {
        "id": "d.19",
-       "en": "I have to carry the firewood up to the third floor.",
+       "en": "I have to carry the firewood to the third floor.",
        "lv": "Odunu üçüncü kata çıkarmam gerek."
       },
       {
@@ -149,9 +149,9 @@
       },
       {
        "id": "v.3",
-       "en": "the stone wall",
+       "en": "the outside wall",
        "lv": "duvar, dış duvar",
-       "ipa": "dhı stoun wo:l"
+       "ipa": "dhı AUTsayd wo:l"
       },
       {
        "id": "v.4",
@@ -320,6 +320,24 @@
        "en": "the person, the people",
        "lv": "insan, insanlar",
        "ipa": "dhı PÖ:sın, dhı Pİ:pl"
+      },
+      {
+       "id": "v.32",
+       "en": "the inside wall",
+       "lv": "iç duvar",
+       "ipa": "dhı İNsayd wo:l"
+      },
+      {
+       "id": "v.33",
+       "en": "tall",
+       "lv": "yüksek (ev, ağaç için)",
+       "ipa": "to:l"
+      },
+      {
+       "id": "v.34",
+       "en": "the third floor",
+       "lv": "üçüncü kat",
+       "ipa": "dhı thö:d flo:"
       }
      ]
     }
@@ -558,11 +576,11 @@
      "items": [
       {
        "id": "g8.1",
-       "lv": "*carry* — taşımak, *climb* — çıkmak, tırmanmak. Yukarı taşınıyorsa *up* eklenir. *he* ve *she* ile: *he carries* (y → ies), *he climbs*."
+       "lv": "*carry* — taşımak, *climb* — çıkmak, tırmanmak. *he* ve *she* ile: *he carries* (y → ies), *he climbs*."
       },
       {
        "id": "g8.2",
-       "en": "I am carrying the firewood up to the third floor.",
+       "en": "I am carrying the firewood to the third floor.",
        "lv": "Odunu üçüncü kata çıkarıyorum."
       },
       {
@@ -703,8 +721,8 @@
       {
        "id": "f.15",
        "type": "fill",
-       "en": "The child likes running ... the street.",
-       "answer": "The child likes running into the street."
+       "en": "The child likes going ... the street.",
+       "answer": "The child likes going into the street."
       },
       {
        "id": "f.16",

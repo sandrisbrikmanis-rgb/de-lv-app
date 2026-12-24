@@ -42,8 +42,8 @@
       },
       {
        "id": "d.7",
-       "en": "He opens the penknife.",
-       "lv": "Viņš attaisa saliekamo nazi."
+       "en": "He opens the knife.",
+       "lv": "Viņš attaisa nazi."
       },
       {
        "id": "d.8",
@@ -57,8 +57,8 @@
       },
       {
        "id": "d.10",
-       "en": "He puts down the penknife.",
-       "lv": "Viņš noliek saliekamo nazi."
+       "en": "He puts down the knife.",
+       "lv": "Viņš noliek nazi."
       },
       {
        "id": "d.11",
@@ -214,12 +214,6 @@
        "en": "open",
        "lv": "attaisīt, atvērt",
        "ipa": "OUpen"
-      },
-      {
-       "id": "v.7",
-       "en": "the penknife",
-       "lv": "saliekamais nazis",
-       "ipa": "dhe PENnaif"
       },
       {
        "id": "v.8",
@@ -400,6 +394,12 @@
        "en": "all",
        "lv": "visi, visas",
        "ipa": "ōl"
+      },
+      {
+       "id": "v.38",
+       "en": "these are",
+       "lv": "tie ir, tās ir",
+       "ipa": "dhīz ā"
       }
      ]
     }

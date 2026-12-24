@@ -107,8 +107,8 @@
       },
       {
        "id": "d.20",
-       "en": "She is taking the milk.",
-       "lv": "Bere mléko."
+       "en": "She is fetching the milk.",
+       "lv": "Přináší mléko."
       },
       {
        "id": "d.21",
@@ -329,9 +329,9 @@
       },
       {
        "id": "v.33",
-       "en": "arrive",
-       "lv": "přijít, dorazit",
-       "ipa": "eRAJV"
+       "en": "take off",
+       "lv": "sundávat",
+       "ipa": "tejk of"
       }
      ]
     }
@@ -592,7 +592,7 @@
       },
       {
        "id": "i.4",
-       "lv": "Ve slovech *climb* (klajm), *find* (fajnd) a *arrive* (eRAJV) zní písmeno i jako aj."
+       "lv": "Ve slovech *climb* (klajm) a *find* (fajnd) zní písmeno i jako aj."
       },
       {
        "id": "i.5",
@@ -824,9 +824,10 @@
        "id": "t.14",
        "type": "translate",
        "lv": "Všichni přicházejí od přítele nebo od učitele.",
-       "en": "Everyone is coming from a friend's house or from the teacher's house.",
+       "en": "They are all coming from a friend's house or from the teacher's house.",
        "also": [
-        "Everyone is coming from a friend's or the teacher's house."
+        "They're all coming from a friend's house or from the teacher's house.",
+        "Everyone is coming from a friend's house or from the teacher's house."
        ]
       }
      ]

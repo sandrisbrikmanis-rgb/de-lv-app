@@ -24,9 +24,9 @@ r d.20 | The window is wide. | Logs ir plats.
 r d.21 | You have a desk. | Tev ir rakstāmgalds.
 r d.22 | There are three books there. | Tur atrodas trīs grāmatas.
 r d.23 | Anna has a pen, a pencil and a rubber. | Annai ir pildspalva, zīmulis un dzēšgumija.
-r d.24 | Anna is writing and asks, “Frank, are you writing too?” | Anna raksta un jautā: „Frenk, vai tu arī raksti?”
+r d.24 | Anna is writing and asks, “Frank, are you also writing?” | Anna raksta un jautā: „Frenk, vai tu arī raksti?”
 r d.25 | Frank answers, “I cannot write. I do not have an exercise book, a pencil or a rubber.” | Frenks atbild: „Es nevaru rakstīt. Man nav ne burtnīcas, ne zīmuļa, ne dzēšgumijas.”
-r d.26 | Anna says, “Take this exercise book and this pencil. We will work together.” | Anna saka: „Ņem šo burtnīcu un šo zīmuli. Mēs strādāsim kopā.”
+r d.26 | Anna says, “Take this exercise book and this pencil. We are working together.” | Anna saka: „Ņem šo burtnīcu un šo zīmuli. Mēs strādājam kopā.”
 r d.27 | Anna and Frank often work together. | Anna un Frenks bieži strādā kopā.
 r d.28 | They are friends. | Viņi ir draugi.
 r d.29 | What do you have? I have a wardrobe, a table and two chairs. | Kas tev ir? Man ir skapis, galds un divi krēsli.
@@ -68,6 +68,7 @@ r v.29 | happy | laimīgs | HÄpi
 r v.30 | because | jo | biKOZ
 r v.31 | the sister | māsa | dhe SISta
 r v.32 | the sisters | māsas | dhe SIStaz
+r v.33 | not ... or | ne ... ne | not ō
 S izruna | Izruna
 G
 n i.1 | Burtu h vārda sākumā izrunā kā vieglu izelpu, nevis kā latviešu ch: *have* (häv), *happy* (HÄpi).
@@ -126,7 +127,7 @@ t t.1 | Kas tev ir? | What do you have? | What have you got?
 t t.2 | Man ir grāmatas. | I have books. | I have some books. ;; I've got books.
 t t.3 | Kādas ir grāmatas? | What are the books like?
 t t.4 | Grāmatas ir biezas. | The books are thick.
-t t.5 | Millera kundze, vai Jums ir burtnīcas? | Mrs Miller, do you have any exercise books? | Mrs Miller, do you have exercise books? ;; Mrs Miller, have you got any exercise books?
+t t.5 | Millera kundze, vai Jums ir burtnīcas? | Mrs Miller, do you have exercise books? | Mrs Miller, do you have any exercise books? ;; Mrs Miller, have you got any exercise books?
 t t.6 | Man nav nevienas burtnīcas. | I do not have any exercise books. | I don't have any exercise books. ;; I have no exercise books. ;; I haven't got any exercise books.
 t t.7 | Frenkam nav neviena zīmuļa un nevienas dzēšgumijas. | Frank does not have a pencil or a rubber. | Frank doesn't have a pencil or a rubber. ;; Frank does not have any pencils or rubbers. ;; Frank has no pencil and no rubber. ;; Frank hasn't got a pencil or a rubber.
 t t.8 | Kāda ir istaba? | What is the room like? | What's the room like?
@@ -139,7 +140,7 @@ t t.14 | Kas ir laimīgs? | Who is happy? | Who's happy?
 t t.15 | Bērns ir laimīgs, jo bērnam ir tēvs un māte. | The child is happy because he has a father and a mother. | The child is happy because she has a father and a mother. ;; The child is happy because the child has a father and a mother.
 t t.16 | Ko dara Anna? | What is Anna doing? | What's Anna doing?
 t t.17 | Viņa raksta. | She is writing. | She's writing.
-t t.18 | Vai Frenks arī raksta? | Is Frank writing too? | Is Frank also writing?
+t t.18 | Vai Frenks arī raksta? | Is Frank also writing? | Is Frank writing too?
 t t.19 | Nē, Frenks neraksta, viņš zīmē. | No, Frank is not writing; he is drawing. | No, Frank isn't writing; he's drawing.
 t t.20 | Vai viņi stāv? | Are they standing?
 t t.21 | Nē, viņi apsēžas un mācās. | No, they are sitting down and studying. | No, they're sitting down and studying. ;; No, they sit down and study.

@@ -107,8 +107,8 @@
       },
       {
        "id": "d.20",
-       "en": "She is taking the milk.",
-       "lv": "Viņa paņem pienu."
+       "en": "She is fetching the milk.",
+       "lv": "Viņa atnes pienu."
       },
       {
        "id": "d.21",
@@ -329,9 +329,9 @@
       },
       {
        "id": "v.33",
-       "en": "arrive",
-       "lv": "nonākt, pienākt",
-       "ipa": "eRAIV"
+       "en": "take off",
+       "lv": "noņemt",
+       "ipa": "teik of"
       }
      ]
     }
@@ -592,7 +592,7 @@
       },
       {
        "id": "i.4",
-       "lv": "Vārdos *climb* (klaim), *find* (faind) un *arrive* (eRAIV) burts i skan kā ai."
+       "lv": "Vārdos *climb* (klaim) un *find* (faind) burts i skan kā ai."
       },
       {
        "id": "i.5",
@@ -824,9 +824,10 @@
        "id": "t.14",
        "type": "translate",
        "lv": "Visi nāk no drauga vai no skolotāja.",
-       "en": "Everyone is coming from a friend's house or from the teacher's house.",
+       "en": "They are all coming from a friend's house or from the teacher's house.",
        "also": [
-        "Everyone is coming from a friend's or the teacher's house."
+        "They're all coming from a friend's house or from the teacher's house.",
+        "Everyone is coming from a friend's house or from the teacher's house."
        ]
       }
      ]

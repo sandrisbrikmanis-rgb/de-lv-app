@@ -17,8 +17,8 @@
       },
       {
        "id": "d.2",
-       "en": "She is stepping in front of the mirror.",
-       "lv": "A tükör elé áll."
+       "en": "She is going to the mirror.",
+       "lv": "A tükörhöz megy."
       },
       {
        "id": "d.3",
@@ -379,6 +379,12 @@
        "en": "this is how",
        "lv": "így, ilyen módon",
        "ipa": "dhisz iz háu"
+      },
+      {
+       "id": "v.41",
+       "en": "on the wall",
+       "lv": "a falon, a falra",
+       "ipa": "on dhe wól"
       }
      ]
     }
@@ -483,8 +489,8 @@
       },
       {
        "id": "g3.4",
-       "en": "He is stepping in front of the board.",
-       "lv": "A tábla elé áll."
+       "en": "He is sitting down in front of the board.",
+       "lv": "Leül a tábla elé."
       },
       {
        "id": "g3.5",
@@ -708,8 +714,8 @@
       {
        "id": "f.3",
        "type": "fill",
-       "en": "Anna is stepping in front ... the mill.",
-       "answer": "Anna is stepping in front of the mill."
+       "en": "Anna is sitting down in front ... the mill.",
+       "answer": "Anna is sitting down in front of the mill."
       },
       {
        "id": "f.4",
@@ -854,10 +860,11 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "A tanuló a térképhez lép.",
-       "en": "The pupil goes up to the map.",
+       "lv": "A tanuló a térképhez megy.",
+       "en": "The pupil goes to the map.",
        "also": [
-        "The pupil is going up to the map."
+        "The pupil is going to the map.",
+        "The pupil goes up to the map."
        ]
       },
       {

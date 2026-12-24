@@ -131,12 +131,6 @@
     {
      "items": [
       {
-       "id": "v.1",
-       "en": "be called",
-       "lv": "heißen",
-       "ipa": "bie kohld"
-      },
-      {
        "id": "v.2",
        "en": "what is your name?",
        "lv": "wie heißt du?",
@@ -321,6 +315,36 @@
        "en": "the son, the daughter",
        "lv": "der Sohn, die Tochter",
        "ipa": "dhe ßan, dhe DOHta"
+      },
+      {
+       "id": "v.33",
+       "en": "your",
+       "lv": "dein, deine; euer, eure; Ihr, Ihre",
+       "ipa": "joh"
+      },
+      {
+       "id": "v.34",
+       "en": "his",
+       "lv": "sein, seine (von einem Mann)",
+       "ipa": "his"
+      },
+      {
+       "id": "v.35",
+       "en": "her",
+       "lv": "ihr, ihre (von einer Frau)",
+       "ipa": "höh"
+      },
+      {
+       "id": "v.36",
+       "en": "their",
+       "lv": "ihr, ihre (von mehreren)",
+       "ipa": "dhea"
+      },
+      {
+       "id": "v.37",
+       "en": "what colour is it?",
+       "lv": "welche Farbe hat es?",
+       "ipa": "uot KALe is it"
       }
      ]
     }

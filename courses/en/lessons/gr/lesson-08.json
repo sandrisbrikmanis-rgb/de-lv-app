@@ -12,8 +12,8 @@
      "items": [
       {
        "id": "d.1",
-       "en": "The teacher comes in. All the pupils stand up and greet the teacher. They say, “Good morning, sir!”",
-       "lv": "Ο δάσκαλος μπαίνει μέσα. Όλοι οι μαθητές σηκώνονται και χαιρετούν τον δάσκαλο. Λένε: «Καλημέρα, κύριε!»"
+       "en": "The teacher comes. All the pupils stand up and greet the teacher. They say, “Good morning, sir!”",
+       "lv": "Ο δάσκαλος έρχεται. Όλοι οι μαθητές σηκώνονται και χαιρετούν τον δάσκαλο. Λένε: «Καλημέρα, κύριε!»"
       },
       {
        "id": "d.2",
@@ -27,7 +27,7 @@
       },
       {
        "id": "d.4",
-       "en": "The teacher asks the pupils questions, but Paul speaks very quietly.",
+       "en": "The teacher asks the pupils, but Paul speaks very quietly.",
        "lv": "Ο δάσκαλος κάνει ερωτήσεις στους μαθητές, αλλά ο Πολ μιλάει πολύ σιγά."
       },
       {
@@ -112,7 +112,7 @@
       },
       {
        "id": "d.21",
-       "lv": "Όταν διηγούμαστε γεγονότα που γίνονται το ένα μετά το άλλο, χρησιμοποιούμε τον απλό ενεστώτα: *The teacher comes in. The pupils stand up.* Με το *now* — τώρα — έχουμε τον τύπο με -ing: *Now Paul is speaking loudly.*"
+       "lv": "Όταν διηγούμαστε γεγονότα που γίνονται το ένα μετά το άλλο, χρησιμοποιούμε τον απλό ενεστώτα: *The teacher comes. The pupils stand up.* Με το *now* — τώρα — έχουμε τον τύπο με -ing: *Now Paul is speaking loudly.*"
       }
      ]
     }
@@ -343,6 +343,12 @@
        "en": "the shoemaker",
        "lv": "ο τσαγκάρης",
        "ipa": "δε ΣhΟΥ:μεϊκα"
+      },
+      {
+       "id": "v.37",
+       "en": "the young woman",
+       "lv": "η νεαρή, η νεαρή γυναίκα",
+       "ipa": "δε γιανγκ ΟΥΟΥμεν"
       }
      ]
     }
@@ -580,8 +586,8 @@
       {
        "id": "f.3",
        "type": "fill",
-       "en": "The boy ... the girl.",
-       "answer": "The boy greets the girl."
+       "en": "The child ... the girl.",
+       "answer": "The child greets the girl."
       },
       {
        "id": "f.4",
@@ -728,21 +734,21 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "Άνοιξες το παράθυρο;",
-       "en": "Did you open the window?",
+       "lv": "Ανοίγεις το παράθυρο;",
+       "en": "Are you opening the window?",
        "also": [
-        "Have you opened the window?"
+        "Do you open the window?"
        ]
       },
       {
        "id": "t.7",
        "type": "translate",
-       "lv": "Όχι, δεν άνοιξα το παράθυρο.",
-       "en": "No, I did not open the window.",
+       "lv": "Όχι, δεν ανοίγω το παράθυρο.",
+       "en": "No, I am not opening the window.",
        "also": [
-        "No, I didn't open the window.",
-        "No, I have not opened the window.",
-        "No, I haven't opened the window."
+        "No, I'm not opening the window.",
+        "No, I do not open the window.",
+        "No, I don't open the window."
        ]
       },
       {

@@ -102,7 +102,7 @@
       },
       {
        "id": "d.19",
-       "en": "I have to carry the firewood up to the third floor.",
+       "en": "I have to carry the firewood to the third floor.",
        "lv": "Tenho de levar a lenha para o terceiro andar."
       },
       {
@@ -149,9 +149,9 @@
       },
       {
        "id": "v.3",
-       "en": "the stone wall",
-       "lv": "o muro de pedra",
-       "ipa": "dhe stôun uó:l"
+       "en": "the outside wall",
+       "lv": "a parede exterior",
+       "ipa": "dhe AUTsaid uó:l"
       },
       {
        "id": "v.4",
@@ -320,6 +320,24 @@
        "en": "the person, the people",
        "lv": "a pessoa, as pessoas",
        "ipa": "dhe PE:ssen, dhe PI:pl"
+      },
+      {
+       "id": "v.32",
+       "en": "the inside wall",
+       "lv": "a parede interior",
+       "ipa": "dhe INsaid uó:l"
+      },
+      {
+       "id": "v.33",
+       "en": "tall",
+       "lv": "alto (de uma casa, de uma árvore)",
+       "ipa": "tó:l"
+      },
+      {
+       "id": "v.34",
+       "en": "the third floor",
+       "lv": "o terceiro andar",
+       "ipa": "dhe the:d fló:"
       }
      ]
     }
@@ -558,11 +576,11 @@
      "items": [
       {
        "id": "g8.1",
-       "lv": "*carry* — levar, *climb* — subir. Quando se leva para cima, acrescenta-se *up*. Depois de *he* e *she*: *he carries* (y → ies), *he climbs*."
+       "lv": "*carry* — levar, *climb* — subir. Depois de *he* e *she*: *he carries* (y → ies), *he climbs*."
       },
       {
        "id": "g8.2",
-       "en": "I am carrying the firewood up to the third floor.",
+       "en": "I am carrying the firewood to the third floor.",
        "lv": "Estou a levar a lenha para o terceiro andar."
       },
       {
@@ -703,8 +721,8 @@
       {
        "id": "f.15",
        "type": "fill",
-       "en": "The child likes running ... the street.",
-       "answer": "The child likes running into the street."
+       "en": "The child likes going ... the street.",
+       "answer": "The child likes going into the street."
       },
       {
        "id": "f.16",

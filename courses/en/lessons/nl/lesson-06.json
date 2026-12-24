@@ -42,8 +42,8 @@
       },
       {
        "id": "d.7",
-       "en": "He opens the penknife.",
-       "lv": "Hij opent het zakmes."
+       "en": "He opens the knife.",
+       "lv": "Hij opent het mes."
       },
       {
        "id": "d.8",
@@ -57,8 +57,8 @@
       },
       {
        "id": "d.10",
-       "en": "He puts down the penknife.",
-       "lv": "Hij legt het zakmes neer."
+       "en": "He puts down the knife.",
+       "lv": "Hij legt het mes neer."
       },
       {
        "id": "d.11",
@@ -214,12 +214,6 @@
        "en": "open",
        "lv": "openen, opendoen",
        "ipa": "OOWpen"
-      },
-      {
-       "id": "v.7",
-       "en": "the penknife",
-       "lv": "het zakmes",
-       "ipa": "dhe PENnajf"
       },
       {
        "id": "v.8",
@@ -400,6 +394,12 @@
        "en": "all",
        "lv": "alle",
        "ipa": "ool"
+      },
+      {
+       "id": "v.38",
+       "en": "these are",
+       "lv": "dit zijn",
+       "ipa": "dhiez aa"
       }
      ]
     }

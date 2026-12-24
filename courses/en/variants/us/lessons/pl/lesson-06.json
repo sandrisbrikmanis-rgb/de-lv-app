@@ -1,10 +1,4 @@
 {
- "d.7": {
-  "en": "He opens the pocketknife."
- },
- "d.10": {
-  "en": "He puts down the pocketknife."
- },
  "d.26": {
   "en": "This is a sled. These are ten sleds."
  },
@@ -13,10 +7,6 @@
  },
  "v.1": {
   "ipa": "dher yz, dher a:r"
- },
- "v.7": {
-  "en": "the pocketknife",
-  "ipa": "dhe PA:Kytnajf"
  },
  "v.8": {
   "ipa": "SZA:Rpen"
@@ -69,5 +59,8 @@
   "also": [
    "The girl is drawing the sled."
   ]
+ },
+ "v.38": {
+  "ipa": "dhi:z a:r"
  }
 }

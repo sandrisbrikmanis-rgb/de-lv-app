@@ -12,8 +12,8 @@
      "items": [
       {
        "id": "d.1",
-       "en": "The teacher comes in. All the pupils stand up and greet the teacher. They say, “Good morning, sir!”",
-       "lv": "Læreren kommer inn. Alle elevene reiser seg og hilser på læreren. De sier: «God morgen, herr lærer!»"
+       "en": "The teacher comes. All the pupils stand up and greet the teacher. They say, “Good morning, sir!”",
+       "lv": "Læreren kommer. Alle elevene reiser seg og hilser på læreren. De sier: «God morgen, herr lærer!»"
       },
       {
        "id": "d.2",
@@ -27,7 +27,7 @@
       },
       {
        "id": "d.4",
-       "en": "The teacher asks the pupils questions, but Paul speaks very quietly.",
+       "en": "The teacher asks the pupils, but Paul speaks very quietly.",
        "lv": "Læreren stiller elevene spørsmål, men Paul snakker veldig lavt."
       },
       {
@@ -112,7 +112,7 @@
       },
       {
        "id": "d.21",
-       "lv": "Når man forteller om hendelser som følger etter hverandre, bruker man vanlig presens: *The teacher comes in. The pupils stand up.* Ved *now* — nå — står formen med -ing: *Now Paul is speaking loudly.*"
+       "lv": "Når man forteller om hendelser som følger etter hverandre, bruker man vanlig presens: *The teacher comes. The pupils stand up.* Ved *now* — nå — står formen med -ing: *Now Paul is speaking loudly.*"
       }
      ]
     }
@@ -343,6 +343,12 @@
        "en": "the shoemaker",
        "lv": "skomaker",
        "ipa": "dhe SJO:meika"
+      },
+      {
+       "id": "v.37",
+       "en": "the young woman",
+       "lv": "ung kvinne",
+       "ipa": "dhe jang WOmen"
       }
      ]
     }
@@ -580,8 +586,8 @@
       {
        "id": "f.3",
        "type": "fill",
-       "en": "The boy ... the girl.",
-       "answer": "The boy greets the girl."
+       "en": "The child ... the girl.",
+       "answer": "The child greets the girl."
       },
       {
        "id": "f.4",
@@ -728,21 +734,21 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "Åpnet du vinduet?",
-       "en": "Did you open the window?",
+       "lv": "Åpner du vinduet?",
+       "en": "Are you opening the window?",
        "also": [
-        "Have you opened the window?"
+        "Do you open the window?"
        ]
       },
       {
        "id": "t.7",
        "type": "translate",
-       "lv": "Nei, jeg åpnet ikke vinduet.",
-       "en": "No, I did not open the window.",
+       "lv": "Nei, jeg åpner ikke vinduet.",
+       "en": "No, I am not opening the window.",
        "also": [
-        "No, I didn't open the window.",
-        "No, I have not opened the window.",
-        "No, I haven't opened the window."
+        "No, I'm not opening the window.",
+        "No, I do not open the window.",
+        "No, I don't open the window."
        ]
       },
       {

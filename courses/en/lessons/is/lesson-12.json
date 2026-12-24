@@ -131,12 +131,6 @@
     {
      "items": [
       {
-       "id": "v.1",
-       "en": "be called",
-       "lv": "heita",
-       "ipa": "bí ko:ld"
-      },
-      {
        "id": "v.2",
        "en": "what is your name?",
        "lv": "hvað heitir þú?",
@@ -321,6 +315,36 @@
        "en": "the son, the daughter",
        "lv": "sonurinn, dóttirin",
        "ipa": "ðe san, ðe DO:ta"
+      },
+      {
+       "id": "v.33",
+       "en": "your",
+       "lv": "þinn, þín, þitt; ykkar; yðar",
+       "ipa": "jo:"
+      },
+      {
+       "id": "v.34",
+       "en": "his",
+       "lv": "hans (karlmanns)",
+       "ipa": "hiz"
+      },
+      {
+       "id": "v.35",
+       "en": "her",
+       "lv": "hennar (eign)",
+       "ipa": "hö:"
+      },
+      {
+       "id": "v.36",
+       "en": "their",
+       "lv": "þeirra (eign)",
+       "ipa": "ðea"
+      },
+      {
+       "id": "v.37",
+       "en": "what colour is it?",
+       "lv": "hvernig er það á litinn?",
+       "ipa": "wot KALe iz it"
       }
      ]
     }

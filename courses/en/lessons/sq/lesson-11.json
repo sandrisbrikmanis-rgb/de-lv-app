@@ -127,7 +127,7 @@
       },
       {
        "id": "d.24",
-       "en": "Anna is writing and asks, “Frank, are you writing too?”",
+       "en": "Anna is writing and asks, “Frank, are you also writing?”",
        "lv": "Anna po shkruan dhe pyet: “Frank, a po shkruan edhe ti?”"
       },
       {
@@ -137,8 +137,8 @@
       },
       {
        "id": "d.26",
-       "en": "Anna says, “Take this exercise book and this pencil. We will work together.”",
-       "lv": "Anna thotë: “Merre këtë fletore dhe këtë laps. Ne do të punojmë bashkë.”"
+       "en": "Anna says, “Take this exercise book and this pencil. We are working together.”",
+       "lv": "Anna thotë: “Merre këtë fletore dhe këtë laps. Ne po punojmë bashkë.”"
       },
       {
        "id": "d.27",
@@ -376,6 +376,12 @@
        "en": "the sisters",
        "lv": "motrat",
        "ipa": "dhë SIStaz"
+      },
+      {
+       "id": "v.33",
+       "en": "not ... or",
+       "lv": "as ... as",
+       "ipa": "not o:"
       }
      ]
     }
@@ -675,9 +681,9 @@
        "id": "t.5",
        "type": "translate",
        "lv": "Zonja Miller, a keni Ju fletore?",
-       "en": "Mrs Miller, do you have any exercise books?",
+       "en": "Mrs Miller, do you have exercise books?",
        "also": [
-        "Mrs Miller, do you have exercise books?",
+        "Mrs Miller, do you have any exercise books?",
         "Mrs Miller, have you got any exercise books?"
        ]
       },
@@ -799,9 +805,9 @@
        "id": "t.18",
        "type": "translate",
        "lv": "A po shkruan edhe Franku?",
-       "en": "Is Frank writing too?",
+       "en": "Is Frank also writing?",
        "also": [
-        "Is Frank also writing?"
+        "Is Frank writing too?"
        ]
       },
       {

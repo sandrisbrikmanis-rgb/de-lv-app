@@ -42,8 +42,8 @@
       },
       {
        "id": "d.7",
-       "en": "He opens the penknife.",
-       "lv": "Abre la navaja."
+       "en": "He opens the knife.",
+       "lv": "Abre el cuchillo."
       },
       {
        "id": "d.8",
@@ -57,8 +57,8 @@
       },
       {
        "id": "d.10",
-       "en": "He puts down the penknife.",
-       "lv": "Deja la navaja."
+       "en": "He puts down the knife.",
+       "lv": "Deja el cuchillo."
       },
       {
        "id": "d.11",
@@ -214,12 +214,6 @@
        "en": "open",
        "lv": "abrir",
        "ipa": "OUpen"
-      },
-      {
-       "id": "v.7",
-       "en": "the penknife",
-       "lv": "la navaja",
-       "ipa": "dhe PENnaif"
       },
       {
        "id": "v.8",
@@ -400,6 +394,12 @@
        "en": "all",
        "lv": "todos, todas",
        "ipa": "o:l"
+      },
+      {
+       "id": "v.38",
+       "en": "these are",
+       "lv": "estos son, estas son",
+       "ipa": "dhi:z a:"
       }
      ]
     }

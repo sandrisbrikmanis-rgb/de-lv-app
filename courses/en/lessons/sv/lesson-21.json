@@ -107,8 +107,8 @@
       },
       {
        "id": "d.20",
-       "en": "She is taking the milk.",
-       "lv": "Hon tar mjölken."
+       "en": "She is fetching the milk.",
+       "lv": "Hon hämtar mjölken."
       },
       {
        "id": "d.21",
@@ -329,9 +329,9 @@
       },
       {
        "id": "v.33",
-       "en": "arrive",
-       "lv": "komma fram, anlända",
-       "ipa": "eRAJV"
+       "en": "take off",
+       "lv": "ta av",
+       "ipa": "tejk åf"
       }
      ]
     }
@@ -592,7 +592,7 @@
       },
       {
        "id": "i.4",
-       "lv": "I orden *climb* (klajm), *find* (fajnd) och *arrive* (eRAJV) låter bokstaven i som aj."
+       "lv": "I orden *climb* (klajm) och *find* (fajnd) låter bokstaven i som aj."
       },
       {
        "id": "i.5",
@@ -824,9 +824,10 @@
        "id": "t.14",
        "type": "translate",
        "lv": "Alla kommer från en vän eller från läraren.",
-       "en": "Everyone is coming from a friend's house or from the teacher's house.",
+       "en": "They are all coming from a friend's house or from the teacher's house.",
        "also": [
-        "Everyone is coming from a friend's or the teacher's house."
+        "They're all coming from a friend's house or from the teacher's house.",
+        "Everyone is coming from a friend's house or from the teacher's house."
        ]
       }
      ]

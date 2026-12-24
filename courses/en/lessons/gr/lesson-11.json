@@ -127,7 +127,7 @@
       },
       {
        "id": "d.24",
-       "en": "Anna is writing and asks, “Frank, are you writing too?”",
+       "en": "Anna is writing and asks, “Frank, are you also writing?”",
        "lv": "Η Άννα γράφει και ρωτάει: «Φρανκ, γράφεις κι εσύ;»"
       },
       {
@@ -137,8 +137,8 @@
       },
       {
        "id": "d.26",
-       "en": "Anna says, “Take this exercise book and this pencil. We will work together.”",
-       "lv": "Η Άννα λέει: «Πάρε αυτό το τετράδιο και αυτό το μολύβι. Θα δουλέψουμε μαζί»."
+       "en": "Anna says, “Take this exercise book and this pencil. We are working together.”",
+       "lv": "Η Άννα λέει: «Πάρε αυτό το τετράδιο και αυτό το μολύβι. Δουλεύουμε μαζί»."
       },
       {
        "id": "d.27",
@@ -376,6 +376,12 @@
        "en": "the sisters",
        "lv": "οι αδελφές",
        "ipa": "δε ΣΙΣταζ"
+      },
+      {
+       "id": "v.33",
+       "en": "not ... or",
+       "lv": "ούτε ... ούτε",
+       "ipa": "νοτ ο:"
       }
      ]
     }
@@ -675,9 +681,9 @@
        "id": "t.5",
        "type": "translate",
        "lv": "Κυρία Μίλερ, έχετε τετράδια;",
-       "en": "Mrs Miller, do you have any exercise books?",
+       "en": "Mrs Miller, do you have exercise books?",
        "also": [
-        "Mrs Miller, do you have exercise books?",
+        "Mrs Miller, do you have any exercise books?",
         "Mrs Miller, have you got any exercise books?"
        ]
       },
@@ -799,9 +805,9 @@
        "id": "t.18",
        "type": "translate",
        "lv": "Γράφει και ο Φρανκ;",
-       "en": "Is Frank writing too?",
+       "en": "Is Frank also writing?",
        "also": [
-        "Is Frank also writing?"
+        "Is Frank writing too?"
        ]
       },
       {

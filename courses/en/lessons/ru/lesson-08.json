@@ -12,8 +12,8 @@
      "items": [
       {
        "id": "d.1",
-       "en": "The teacher comes in. All the pupils stand up and greet the teacher. They say, “Good morning, sir!”",
-       "lv": "Учитель входит. Все ученики встают и приветствуют учителя. Они говорят: «Доброе утро, господин учитель!»"
+       "en": "The teacher comes. All the pupils stand up and greet the teacher. They say, “Good morning, sir!”",
+       "lv": "Учитель приходит. Все ученики встают и приветствуют учителя. Они говорят: «Доброе утро, господин учитель!»"
       },
       {
        "id": "d.2",
@@ -27,7 +27,7 @@
       },
       {
        "id": "d.4",
-       "en": "The teacher asks the pupils questions, but Paul speaks very quietly.",
+       "en": "The teacher asks the pupils, but Paul speaks very quietly.",
        "lv": "Учитель спрашивает учеников, но Пол говорит очень тихо."
       },
       {
@@ -112,7 +112,7 @@
       },
       {
        "id": "d.21",
-       "lv": "Если рассказывают о событиях, которые происходят одно за другим, используют обычное настоящее время: *The teacher comes in. The pupils stand up.* Со словом *now* — сейчас — стоит форма с -ing: *Now Paul is speaking loudly.*"
+       "lv": "Если рассказывают о событиях, которые происходят одно за другим, используют обычное настоящее время: *The teacher comes. The pupils stand up.* Со словом *now* — сейчас — стоит форма с -ing: *Now Paul is speaking loudly.*"
       }
      ]
     }
@@ -343,6 +343,12 @@
        "en": "the shoemaker",
        "lv": "сапожник",
        "ipa": "ðэ ШУ:мэйка"
+      },
+      {
+       "id": "v.37",
+       "en": "the young woman",
+       "lv": "девушка, молодая женщина",
+       "ipa": "ðэ йанг УУмэн"
       }
      ]
     }
@@ -580,8 +586,8 @@
       {
        "id": "f.3",
        "type": "fill",
-       "en": "The boy ... the girl.",
-       "answer": "The boy greets the girl."
+       "en": "The child ... the girl.",
+       "answer": "The child greets the girl."
       },
       {
        "id": "f.4",
@@ -728,21 +734,21 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "Ты открыл окно?",
-       "en": "Did you open the window?",
+       "lv": "Ты открываешь окно?",
+       "en": "Are you opening the window?",
        "also": [
-        "Have you opened the window?"
+        "Do you open the window?"
        ]
       },
       {
        "id": "t.7",
        "type": "translate",
-       "lv": "Нет, я не открывал окно.",
-       "en": "No, I did not open the window.",
+       "lv": "Нет, я не открываю окно.",
+       "en": "No, I am not opening the window.",
        "also": [
-        "No, I didn't open the window.",
-        "No, I have not opened the window.",
-        "No, I haven't opened the window."
+        "No, I'm not opening the window.",
+        "No, I do not open the window.",
+        "No, I don't open the window."
        ]
       },
       {

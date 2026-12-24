@@ -20,7 +20,7 @@ r d.16 | He is greeting the man and going into the room with him. | Viņš sveic
 r d.17 | The farmer is coming out of the kitchen. | Fermere iznāk no virtuves.
 r d.18 | She has to fetch milk. | Viņai jāatnes piens.
 r d.19 | She is hurrying to the cellar. | Viņa steidzas uz pagrabu.
-r d.20 | She is taking the milk. | Viņa paņem pienu.
+r d.20 | She is fetching the milk. | Viņa atnes pienu.
 r d.21 | She is climbing out of the cellar with a bucket. | Viņa kāpj ārā no pagraba ar spaini.
 r d.22 | She is going back to the kitchen. | Viņa iet atpakaļ uz virtuvi.
 r d.23 | She is working hard in the kitchen. | Viņa čakli strādā virtuvē.
@@ -58,7 +58,7 @@ r v.29 | the kitchen | virtuve | dhe KIčin
 r v.30 | the milk | piens | dhe milk
 r v.31 | the bucket | spainis | dhe BAkit
 r v.32 | the saw | zāģis | dhe sō
-r v.33 | arrive | nonākt, pienākt | eRAIV
+r v.33 | take off | noņemt | teik of
 S gramatika | Gramatika
 G *from*, *out of*, *with* | g-de
 r g1.1 | from | no
@@ -111,7 +111,7 @@ G
 n i.1 | Burts x vārdā *axe* skan kā ks, un beigu e neizrunā: (äks).
 n i.2 | Burti aw un a pirms ll parasti skan kā garš ō: *saw* (sō), *call* (kōl).
 n i.3 | Burti tch skan kā č, un arī ch parasti skan kā č: *chop* (čop), *fetch* (feč).
-n i.4 | Vārdos *climb* (klaim), *find* (faind) un *arrive* (eRAIV) burts i skan kā ai.
+n i.4 | Vārdos *climb* (klaim) un *find* (faind) burts i skan kā ai.
 n i.5 | Burtu r pirms līdzskaņa Lielbritānijā neizrunā: *yard* (jād), *hard* (hād), *work* (wēk).
 S vingrinajums | Vingrinājums | Atbildi pēc lasīšanas teksta.
 G
@@ -145,4 +145,4 @@ t t.10 | Es noņemu notis no klavierēm. | I am taking the sheet music off the p
 t t.11 | Mēs nākam no drauga. | We are coming from a friend's house. | We're coming from a friend's house. ;; We are coming from a friend's.
 t t.12 | Mēs nākam no savas draudzenes. | We are coming from our friend's house. | We're coming from our friend's house. ;; We are coming from our friend's.
 t t.13 | Mēs nākam no skolotāja. | We are coming from the teacher's house. | We're coming from the teacher's house. ;; We are coming from the teacher's.
-t t.14 | Visi nāk no drauga vai no skolotāja. | Everyone is coming from a friend's house or from the teacher's house. | Everyone is coming from a friend's or the teacher's house.
+t t.14 | Visi nāk no drauga vai no skolotāja. | They are all coming from a friend's house or from the teacher's house. | They're all coming from a friend's house or from the teacher's house. ;; Everyone is coming from a friend's house or from the teacher's house.

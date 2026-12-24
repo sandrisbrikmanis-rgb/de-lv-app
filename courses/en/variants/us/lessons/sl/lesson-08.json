@@ -1,15 +1,9 @@
 {
- "d.1": {
-  "en": "The teacher comes in. All the students stand up and greet the teacher. They say, “Good morning, sir!”"
- },
  "d.2": {
   "en": "The teacher greets the students and says, “Children, sit down!”"
  },
  "d.3": {
   "en": "The students sit down and take the books and the notebooks."
- },
- "d.4": {
-  "en": "The teacher asks the students questions, but Paul speaks very quietly."
  },
  "d.6": {
   "en": "Now Paul is speaking loudly; all the students are speaking loudly."
@@ -27,7 +21,7 @@
   "en": "Finally the teacher tells a story, and the students listen."
  },
  "d.21": {
-  "lv": "Če pripovedujemo o dogodkih, ki si sledijo, uporabljamo navadni sedanjik: *The teacher comes in. The students stand up.* Ob *now* — zdaj — je oblika z -ing: *Now Paul is speaking loudly.*"
+  "lv": "Če pripovedujemo o dogodkih, ki si sledijo, uporabljamo navadni sedanjik: *The teacher comes. The students stand up.* Ob *now* — zdaj — je oblika z -ing: *Now Paul is speaking loudly.*"
  },
  "v.5": {
   "ipa": "gud MO:Rning"
@@ -111,5 +105,11 @@
   "also": [
    "Mrs. Miller, sing a song, please!"
   ]
+ },
+ "d.1": {
+  "en": "The teacher comes. All the students stand up and greet the teacher. They say, “Good morning, sir!”"
+ },
+ "d.4": {
+  "en": "The teacher asks the students, but Paul speaks very quietly."
  }
 }

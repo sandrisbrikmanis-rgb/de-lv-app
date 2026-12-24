@@ -17,8 +17,8 @@
       },
       {
        "id": "d.2",
-       "en": "She is stepping in front of the mirror.",
-       "lv": "Se está poniendo delante del espejo."
+       "en": "She is going to the mirror.",
+       "lv": "Va al espejo."
       },
       {
        "id": "d.3",
@@ -379,6 +379,12 @@
        "en": "this is how",
        "lv": "así, de esta manera",
        "ipa": "dhis iz jau"
+      },
+      {
+       "id": "v.41",
+       "en": "on the wall",
+       "lv": "en la pared",
+       "ipa": "on dhe uo:l"
       }
      ]
     }
@@ -483,8 +489,8 @@
       },
       {
        "id": "g3.4",
-       "en": "He is stepping in front of the board.",
-       "lv": "Se pone delante de la pizarra."
+       "en": "He is sitting down in front of the board.",
+       "lv": "Se está sentando delante de la pizarra."
       },
       {
        "id": "g3.5",
@@ -708,8 +714,8 @@
       {
        "id": "f.3",
        "type": "fill",
-       "en": "Anna is stepping in front ... the mill.",
-       "answer": "Anna is stepping in front of the mill."
+       "en": "Anna is sitting down in front ... the mill.",
+       "answer": "Anna is sitting down in front of the mill."
       },
       {
        "id": "f.4",
@@ -854,10 +860,11 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "El alumno se acerca al mapa.",
-       "en": "The pupil goes up to the map.",
+       "lv": "El alumno va al mapa.",
+       "en": "The pupil goes to the map.",
        "also": [
-        "The pupil is going up to the map."
+        "The pupil is going to the map.",
+        "The pupil goes up to the map."
        ]
       },
       {

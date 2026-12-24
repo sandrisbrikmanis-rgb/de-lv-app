@@ -42,8 +42,8 @@
       },
       {
        "id": "d.7",
-       "en": "He opens the penknife.",
-       "lv": "On otvara džepni nož."
+       "en": "He opens the knife.",
+       "lv": "On otvara nož."
       },
       {
        "id": "d.8",
@@ -57,8 +57,8 @@
       },
       {
        "id": "d.10",
-       "en": "He puts down the penknife.",
-       "lv": "On odlaže džepni nož."
+       "en": "He puts down the knife.",
+       "lv": "On odlaže nož."
       },
       {
        "id": "d.11",
@@ -214,12 +214,6 @@
        "en": "open",
        "lv": "otvoriti",
        "ipa": "OUpen"
-      },
-      {
-       "id": "v.7",
-       "en": "the penknife",
-       "lv": "džepni nož",
-       "ipa": "dhe PENnajf"
       },
       {
        "id": "v.8",
@@ -400,6 +394,12 @@
        "en": "all",
        "lv": "svi, sve",
        "ipa": "o:l"
+      },
+      {
+       "id": "v.38",
+       "en": "these are",
+       "lv": "ovo su",
+       "ipa": "dhi:z a:"
       }
      ]
     }

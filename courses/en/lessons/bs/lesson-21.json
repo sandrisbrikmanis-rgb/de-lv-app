@@ -107,8 +107,8 @@
       },
       {
        "id": "d.20",
-       "en": "She is taking the milk.",
-       "lv": "Ona uzima mlijeko."
+       "en": "She is fetching the milk.",
+       "lv": "Ona donosi mlijeko."
       },
       {
        "id": "d.21",
@@ -329,9 +329,9 @@
       },
       {
        "id": "v.33",
-       "en": "arrive",
-       "lv": "stići",
-       "ipa": "eRAJV"
+       "en": "take off",
+       "lv": "skinuti",
+       "ipa": "tejk of"
       }
      ]
     }
@@ -592,7 +592,7 @@
       },
       {
        "id": "i.4",
-       "lv": "U riječima *climb* (klajm), *find* (fajnd) i *arrive* (eRAJV) slovo i zvuči kao aj."
+       "lv": "U riječima *climb* (klajm) i *find* (fajnd) slovo i zvuči kao aj."
       },
       {
        "id": "i.5",
@@ -824,9 +824,10 @@
        "id": "t.14",
        "type": "translate",
        "lv": "Svi dolaze od prijatelja ili od učitelja.",
-       "en": "Everyone is coming from a friend's house or from the teacher's house.",
+       "en": "They are all coming from a friend's house or from the teacher's house.",
        "also": [
-        "Everyone is coming from a friend's or the teacher's house."
+        "They're all coming from a friend's house or from the teacher's house.",
+        "Everyone is coming from a friend's house or from the teacher's house."
        ]
       }
      ]

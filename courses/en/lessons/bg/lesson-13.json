@@ -32,7 +32,7 @@
       },
       {
        "id": "d.5",
-       "en": "The arm is long too.",
+       "en": "The arm is also long.",
        "lv": "Ръката също е дълга."
       },
       {
@@ -340,6 +340,12 @@
        "en": "deeply",
        "lv": "дълбоко",
        "ipa": "ДИ:Пли"
+      },
+      {
+       "id": "v.42",
+       "en": "our",
+       "lv": "наш, наша",
+       "ipa": "ауа"
       }
      ]
     }
@@ -966,9 +972,9 @@
        "id": "t.28",
        "type": "translate",
        "lv": "И Робърт ли прави гимнастика?",
-       "en": "Is Robert doing exercises too?",
+       "en": "Is Robert also doing exercises?",
        "also": [
-        "Is Robert also doing exercises?",
+        "Is Robert doing exercises too?",
         "Is Robert exercising too?"
        ]
       },

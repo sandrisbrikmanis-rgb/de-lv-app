@@ -102,7 +102,7 @@
       },
       {
        "id": "d.19",
-       "en": "I have to carry the firewood up to the third floor.",
+       "en": "I have to carry the firewood to the third floor.",
        "lv": "Drva moram nesti v tretje nadstropje."
       },
       {
@@ -149,9 +149,9 @@
       },
       {
        "id": "v.3",
-       "en": "the stone wall",
-       "lv": "zid",
-       "ipa": "dhe stoun wo:l"
+       "en": "the outside wall",
+       "lv": "zid, zunanja stena",
+       "ipa": "dhe AUTsajd wo:l"
       },
       {
        "id": "v.4",
@@ -320,6 +320,24 @@
        "en": "the person, the people",
        "lv": "človek, ljudje",
        "ipa": "dhe PE:sen, dhe PI:pl"
+      },
+      {
+       "id": "v.32",
+       "en": "the inside wall",
+       "lv": "notranja stena",
+       "ipa": "dhe INsajd wo:l"
+      },
+      {
+       "id": "v.33",
+       "en": "tall",
+       "lv": "visok (o hiši, drevesu)",
+       "ipa": "to:l"
+      },
+      {
+       "id": "v.34",
+       "en": "the third floor",
+       "lv": "tretje nadstropje",
+       "ipa": "dhe the:d flo:"
       }
      ]
     }
@@ -558,11 +576,11 @@
      "items": [
       {
        "id": "g8.1",
-       "lv": "*carry* — nesti, *climb* — plezati. Če nesemo navzgor, dodamo *up*. Za *he* in *she*: *he carries* (y → ies), *he climbs*."
+       "lv": "*carry* — nesti, *climb* — plezati. Za *he* in *she*: *he carries* (y → ies), *he climbs*."
       },
       {
        "id": "g8.2",
-       "en": "I am carrying the firewood up to the third floor.",
+       "en": "I am carrying the firewood to the third floor.",
        "lv": "Drva nesem v tretje nadstropje."
       },
       {
@@ -703,8 +721,8 @@
       {
        "id": "f.15",
        "type": "fill",
-       "en": "The child likes running ... the street.",
-       "answer": "The child likes running into the street."
+       "en": "The child likes going ... the street.",
+       "answer": "The child likes going into the street."
       },
       {
        "id": "f.16",

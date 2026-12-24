@@ -12,8 +12,8 @@
      "items": [
       {
        "id": "d.1",
-       "en": "The teacher comes in. All the pupils stand up and greet the teacher. They say, “Good morning, sir!”",
-       "lv": "Il maestro entra. Tutti gli alunni si alzano e salutano il maestro. Dicono: «Buongiorno, signor maestro!»"
+       "en": "The teacher comes. All the pupils stand up and greet the teacher. They say, “Good morning, sir!”",
+       "lv": "Il maestro viene. Tutti gli alunni si alzano e salutano il maestro. Dicono: «Buongiorno, signor maestro!»"
       },
       {
        "id": "d.2",
@@ -27,7 +27,7 @@
       },
       {
        "id": "d.4",
-       "en": "The teacher asks the pupils questions, but Paul speaks very quietly.",
+       "en": "The teacher asks the pupils, but Paul speaks very quietly.",
        "lv": "Il maestro fa domande agli alunni, ma Paul parla a voce molto bassa."
       },
       {
@@ -112,7 +112,7 @@
       },
       {
        "id": "d.21",
-       "lv": "Se si raccontano fatti che succedono uno dopo l’altro, si usa il presente semplice: *The teacher comes in. The pupils stand up.* Con *now* — ora — si usa la forma con -ing: *Now Paul is speaking loudly.*"
+       "lv": "Se si raccontano fatti che succedono uno dopo l’altro, si usa il presente semplice: *The teacher comes. The pupils stand up.* Con *now* — ora — si usa la forma con -ing: *Now Paul is speaking loudly.*"
       }
      ]
     }
@@ -343,6 +343,12 @@
        "en": "the shoemaker",
        "lv": "il calzolaio",
        "ipa": "dhe SHU:meika"
+      },
+      {
+       "id": "v.37",
+       "en": "the young woman",
+       "lv": "la giovane, la giovane donna",
+       "ipa": "dhe iang UUmen"
       }
      ]
     }
@@ -580,8 +586,8 @@
       {
        "id": "f.3",
        "type": "fill",
-       "en": "The boy ... the girl.",
-       "answer": "The boy greets the girl."
+       "en": "The child ... the girl.",
+       "answer": "The child greets the girl."
       },
       {
        "id": "f.4",
@@ -728,21 +734,21 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "Hai aperto la finestra?",
-       "en": "Did you open the window?",
+       "lv": "Apri la finestra?",
+       "en": "Are you opening the window?",
        "also": [
-        "Have you opened the window?"
+        "Do you open the window?"
        ]
       },
       {
        "id": "t.7",
        "type": "translate",
-       "lv": "No, non ho aperto la finestra.",
-       "en": "No, I did not open the window.",
+       "lv": "No, non apro la finestra.",
+       "en": "No, I am not opening the window.",
        "also": [
-        "No, I didn't open the window.",
-        "No, I have not opened the window.",
-        "No, I haven't opened the window."
+        "No, I'm not opening the window.",
+        "No, I do not open the window.",
+        "No, I don't open the window."
        ]
       },
       {

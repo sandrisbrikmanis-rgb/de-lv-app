@@ -42,8 +42,8 @@
       },
       {
        "id": "d.7",
-       "en": "He opens the penknife.",
-       "lv": "Hann opnar vasahnífinn."
+       "en": "He opens the knife.",
+       "lv": "Hann opnar hnífinn."
       },
       {
        "id": "d.8",
@@ -57,8 +57,8 @@
       },
       {
        "id": "d.10",
-       "en": "He puts down the penknife.",
-       "lv": "Hann leggur vasahnífinn frá sér."
+       "en": "He puts down the knife.",
+       "lv": "Hann leggur hnífinn frá sér."
       },
       {
        "id": "d.11",
@@ -214,12 +214,6 @@
        "en": "open",
        "lv": "opna",
        "ipa": "Ópen"
-      },
-      {
-       "id": "v.7",
-       "en": "the penknife",
-       "lv": "vasahnífurinn",
-       "ipa": "ðe PENnæf"
       },
       {
        "id": "v.8",
@@ -400,6 +394,12 @@
        "en": "all",
        "lv": "allir, allar",
        "ipa": "o:l"
+      },
+      {
+       "id": "v.38",
+       "en": "these are",
+       "lv": "þetta eru",
+       "ipa": "ðíz a:"
       }
      ]
     }

@@ -17,8 +17,8 @@
       },
       {
        "id": "d.2",
-       "en": "She is stepping in front of the mirror.",
-       "lv": "Hún tekur sér stöðu fyrir framan spegilinn."
+       "en": "She is going to the mirror.",
+       "lv": "Hún gengur að speglinum."
       },
       {
        "id": "d.3",
@@ -379,6 +379,12 @@
        "en": "this is how",
        "lv": "svona, á þennan hátt",
        "ipa": "ðis iz há"
+      },
+      {
+       "id": "v.41",
+       "en": "on the wall",
+       "lv": "á veggnum, á vegginn",
+       "ipa": "on ðe wo:l"
       }
      ]
     }
@@ -483,8 +489,8 @@
       },
       {
        "id": "g3.4",
-       "en": "He is stepping in front of the board.",
-       "lv": "Hann tekur sér stöðu fyrir framan töfluna."
+       "en": "He is sitting down in front of the board.",
+       "lv": "Hann sest fyrir framan töfluna."
       },
       {
        "id": "g3.5",
@@ -708,8 +714,8 @@
       {
        "id": "f.3",
        "type": "fill",
-       "en": "Anna is stepping in front ... the mill.",
-       "answer": "Anna is stepping in front of the mill."
+       "en": "Anna is sitting down in front ... the mill.",
+       "answer": "Anna is sitting down in front of the mill."
       },
       {
        "id": "f.4",
@@ -855,9 +861,10 @@
        "id": "t.6",
        "type": "translate",
        "lv": "Nemandinn gengur að kortinu.",
-       "en": "The pupil goes up to the map.",
+       "en": "The pupil goes to the map.",
        "also": [
-        "The pupil is going up to the map."
+        "The pupil is going to the map.",
+        "The pupil goes up to the map."
        ]
       },
       {

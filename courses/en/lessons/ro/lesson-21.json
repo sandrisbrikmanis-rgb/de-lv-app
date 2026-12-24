@@ -107,8 +107,8 @@
       },
       {
        "id": "d.20",
-       "en": "She is taking the milk.",
-       "lv": "Ea ia laptele."
+       "en": "She is fetching the milk.",
+       "lv": "Ea se duce după lapte."
       },
       {
        "id": "d.21",
@@ -329,9 +329,9 @@
       },
       {
        "id": "v.33",
-       "en": "arrive",
-       "lv": "a ajunge, a sosi",
-       "ipa": "ăRAIV"
+       "en": "take off",
+       "lv": "a lua de pe, a scoate",
+       "ipa": "teik of"
       }
      ]
     }
@@ -592,7 +592,7 @@
       },
       {
        "id": "i.4",
-       "lv": "În cuvintele *climb* (klaim), *find* (faind) și *arrive* (ăRAIV), litera i sună ai."
+       "lv": "În cuvintele *climb* (klaim) și *find* (faind), litera i sună ai."
       },
       {
        "id": "i.5",
@@ -824,9 +824,10 @@
        "id": "t.14",
        "type": "translate",
        "lv": "Toți vin de la un prieten sau de la profesor.",
-       "en": "Everyone is coming from a friend's house or from the teacher's house.",
+       "en": "They are all coming from a friend's house or from the teacher's house.",
        "also": [
-        "Everyone is coming from a friend's or the teacher's house."
+        "They're all coming from a friend's house or from the teacher's house.",
+        "Everyone is coming from a friend's house or from the teacher's house."
        ]
       }
      ]

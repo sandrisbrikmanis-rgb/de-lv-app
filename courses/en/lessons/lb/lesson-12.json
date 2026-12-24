@@ -131,12 +131,6 @@
     {
      "items": [
       {
-       "id": "v.1",
-       "en": "be called",
-       "lv": "heeschen",
-       "ipa": "bii koold"
-      },
-      {
        "id": "v.2",
        "en": "what is your name?",
        "lv": "wéi heeschs du?",
@@ -321,6 +315,36 @@
        "en": "the son, the daughter",
        "lv": "de Jong, d’Duechter",
        "ipa": "dhë ssan, dhë DOOta"
+      },
+      {
+       "id": "v.33",
+       "en": "your",
+       "lv": "däin, deng; ären, är; Ären, Är",
+       "ipa": "joo"
+      },
+      {
+       "id": "v.34",
+       "en": "his",
+       "lv": "säin, seng (vun engem Mann)",
+       "ipa": "his"
+      },
+      {
+       "id": "v.35",
+       "en": "her",
+       "lv": "hiren, hir (vun enger Fra)",
+       "ipa": "höö"
+      },
+      {
+       "id": "v.36",
+       "en": "their",
+       "lv": "hiren, hir (vu méi Leit)",
+       "ipa": "dhéa"
+      },
+      {
+       "id": "v.37",
+       "en": "what colour is it?",
+       "lv": "wéi eng Faarf huet et?",
+       "ipa": "uot KALë is it"
       }
      ]
     }

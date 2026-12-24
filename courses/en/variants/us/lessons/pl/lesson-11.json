@@ -5,9 +5,6 @@
  "d.25": {
   "en": "Frank answers, “I cannot write. I do not have a notebook, a pencil or an eraser.”"
  },
- "d.26": {
-  "en": "Anna says, “Take this notebook and this pencil. We will work together.”"
- },
  "v.7": {
   "ipa": "dhe BRAdher"
  },
@@ -75,12 +72,6 @@
  "g9.4": {
   "en": "the note + the book = the notebook"
  },
- "t.5": {
-  "en": "Mrs. Miller, do you have any notebooks?",
-  "also": [
-   "Mrs. Miller, do you have notebooks?"
-  ]
- },
  "t.6": {
   "en": "I do not have any notebooks.",
   "also": [
@@ -116,5 +107,17 @@
  "v.22": {
   "lv": "szafa (wolnostojąca; szafa wbudowana to w USA *closet*)",
   "ipa": "dhe ŁO:Rdrołb"
+ },
+ "d.26": {
+  "en": "Anna says, “Take this notebook and this pencil. We are working together.”"
+ },
+ "t.5": {
+  "en": "Mrs. Miller, do you have notebooks?",
+  "also": [
+   "Mrs. Miller, do you have any notebooks?"
+  ]
+ },
+ "v.33": {
+  "ipa": "nat o:r"
  }
 }

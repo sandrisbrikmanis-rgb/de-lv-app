@@ -131,12 +131,6 @@
     {
      "items": [
       {
-       "id": "v.1",
-       "en": "be called",
-       "lv": "olla nimeltään",
-       "ipa": "bii koold"
-      },
-      {
        "id": "v.2",
        "en": "what is your name?",
        "lv": "mikä sinun nimesi on?",
@@ -321,6 +315,36 @@
        "en": "the son, the daughter",
        "lv": "poika, tytär",
        "ipa": "dhe san, dhe DOOta"
+      },
+      {
+       "id": "v.33",
+       "en": "your",
+       "lv": "sinun; teidän; Teidän",
+       "ipa": "joo"
+      },
+      {
+       "id": "v.34",
+       "en": "his",
+       "lv": "hänen (miehen)",
+       "ipa": "hiz"
+      },
+      {
+       "id": "v.35",
+       "en": "her",
+       "lv": "hänen (naiselle kuuluva)",
+       "ipa": "höö"
+      },
+      {
+       "id": "v.36",
+       "en": "their",
+       "lv": "heidän (heille kuuluva)",
+       "ipa": "dheä"
+      },
+      {
+       "id": "v.37",
+       "en": "what colour is it?",
+       "lv": "minkä värinen se on?",
+       "ipa": "wot KALe iz it"
       }
      ]
     }

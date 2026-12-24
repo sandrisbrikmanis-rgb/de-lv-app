@@ -42,8 +42,8 @@
       },
       {
        "id": "d.7",
-       "en": "He opens the penknife.",
-       "lv": "Il ouvre le canif."
+       "en": "He opens the knife.",
+       "lv": "Il ouvre le couteau."
       },
       {
        "id": "d.8",
@@ -57,8 +57,8 @@
       },
       {
        "id": "d.10",
-       "en": "He puts down the penknife.",
-       "lv": "Il pose le canif."
+       "en": "He puts down the knife.",
+       "lv": "Il pose le couteau."
       },
       {
        "id": "d.11",
@@ -214,12 +214,6 @@
        "en": "open",
        "lv": "ouvrir",
        "ipa": "ÔOUpenn"
-      },
-      {
-       "id": "v.7",
-       "en": "the penknife",
-       "lv": "le canif",
-       "ipa": "dhe PÈNnaïf"
       },
       {
        "id": "v.8",
@@ -400,6 +394,12 @@
        "en": "all",
        "lv": "tous, toutes",
        "ipa": "o:l"
+      },
+      {
+       "id": "v.38",
+       "en": "these are",
+       "lv": "ce sont",
+       "ipa": "dhi:z a:"
       }
      ]
     }

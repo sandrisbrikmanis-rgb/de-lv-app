@@ -42,8 +42,8 @@
       },
       {
        "id": "d.7",
-       "en": "He opens the penknife.",
-       "lv": "Apre il coltellino."
+       "en": "He opens the knife.",
+       "lv": "Apre il coltello."
       },
       {
        "id": "d.8",
@@ -57,8 +57,8 @@
       },
       {
        "id": "d.10",
-       "en": "He puts down the penknife.",
-       "lv": "Mette giù il coltellino."
+       "en": "He puts down the knife.",
+       "lv": "Mette giù il coltello."
       },
       {
        "id": "d.11",
@@ -214,12 +214,6 @@
        "en": "open",
        "lv": "aprire",
        "ipa": "OUpen"
-      },
-      {
-       "id": "v.7",
-       "en": "the penknife",
-       "lv": "il coltellino, il coltello a serramanico",
-       "ipa": "dhe PENnaif"
       },
       {
        "id": "v.8",
@@ -400,6 +394,12 @@
        "en": "all",
        "lv": "tutti, tutte",
        "ipa": "o:l"
+      },
+      {
+       "id": "v.38",
+       "en": "these are",
+       "lv": "questi sono, queste sono",
+       "ipa": "dhi:z a:"
       }
      ]
     }

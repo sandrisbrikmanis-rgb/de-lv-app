@@ -52,7 +52,7 @@
       },
       {
        "id": "d.9",
-       "en": "Fred, do you see the apples over there?",
+       "en": "Fred, do you see the apples there?",
        "lv": "Fred, kan du se æblerne derovre?"
       },
       {
@@ -122,7 +122,7 @@
       },
       {
        "id": "d.23",
-       "en": "Mrs Miller, please eat an apple too!",
+       "en": "Mrs Miller, please also eat an apple!",
        "lv": "Fru Miller, vær så venlig også at spise et æble!"
       },
       {
@@ -408,6 +408,18 @@
        "en": "taste",
        "lv": "smage",
        "ipa": "tæist"
+      },
+      {
+       "id": "v.45",
+       "en": "Mum",
+       "lv": "mor",
+       "ipa": "mam"
+      },
+      {
+       "id": "v.46",
+       "en": "taste good",
+       "lv": "smage godt",
+       "ipa": "tæist gud"
       }
      ]
     }

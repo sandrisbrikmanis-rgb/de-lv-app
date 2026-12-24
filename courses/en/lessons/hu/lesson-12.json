@@ -131,12 +131,6 @@
     {
      "items": [
       {
-       "id": "v.1",
-       "en": "be called",
-       "lv": "hívni, nevezni (valahogy)",
-       "ipa": "bí kóld"
-      },
-      {
        "id": "v.2",
        "en": "what is your name?",
        "lv": "hogy hívnak?",
@@ -321,6 +315,36 @@
        "en": "the son, the daughter",
        "lv": "a fiú, a lány (valaki gyermeke)",
        "ipa": "dhe szán, dhe DÓtá"
+      },
+      {
+       "id": "v.33",
+       "en": "your",
+       "lv": "a te …; a ti …; az Ön …, az Önök …",
+       "ipa": "jó"
+      },
+      {
+       "id": "v.34",
+       "en": "his",
+       "lv": "az ő … (férfié)",
+       "ipa": "hiz"
+      },
+      {
+       "id": "v.35",
+       "en": "her",
+       "lv": "az ő … (nőé)",
+       "ipa": "hő"
+      },
+      {
+       "id": "v.36",
+       "en": "their",
+       "lv": "az ő … (többeké)",
+       "ipa": "dheá"
+      },
+      {
+       "id": "v.37",
+       "en": "what colour is it?",
+       "lv": "milyen színű?",
+       "ipa": "wot KÁLe iz it"
       }
      ]
     }

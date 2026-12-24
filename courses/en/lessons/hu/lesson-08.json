@@ -12,8 +12,8 @@
      "items": [
       {
        "id": "d.1",
-       "en": "The teacher comes in. All the pupils stand up and greet the teacher. They say, “Good morning, sir!”",
-       "lv": "A tanár bejön. Minden tanuló feláll, és köszönti a tanárt. Azt mondják: „Jó reggelt, tanár úr!”"
+       "en": "The teacher comes. All the pupils stand up and greet the teacher. They say, “Good morning, sir!”",
+       "lv": "Jön a tanár. Minden tanuló feláll, és köszönti a tanárt. Azt mondják: „Jó reggelt, tanár úr!”"
       },
       {
        "id": "d.2",
@@ -27,7 +27,7 @@
       },
       {
        "id": "d.4",
-       "en": "The teacher asks the pupils questions, but Paul speaks very quietly.",
+       "en": "The teacher asks the pupils, but Paul speaks very quietly.",
        "lv": "A tanár kérdéseket tesz fel a tanulóknak, de Paul nagyon halkan beszél."
       },
       {
@@ -112,7 +112,7 @@
       },
       {
        "id": "d.21",
-       "lv": "Ha egymás után következő eseményeket mesélünk el, az egyszerű jelen időt használjuk: *The teacher comes in. The pupils stand up.* A *now* — most — mellett az -ing végű alak áll: *Now Paul is speaking loudly.*"
+       "lv": "Ha egymás után következő eseményeket mesélünk el, az egyszerű jelen időt használjuk: *The teacher comes. The pupils stand up.* A *now* — most — mellett az -ing végű alak áll: *Now Paul is speaking loudly.*"
       }
      ]
     }
@@ -343,6 +343,12 @@
        "en": "the shoemaker",
        "lv": "a cipész",
        "ipa": "dhe SÚmejká"
+      },
+      {
+       "id": "v.37",
+       "en": "the young woman",
+       "lv": "a fiatal nő",
+       "ipa": "dhe jáng WUmen"
       }
      ]
     }
@@ -580,8 +586,8 @@
       {
        "id": "f.3",
        "type": "fill",
-       "en": "The boy ... the girl.",
-       "answer": "The boy greets the girl."
+       "en": "The child ... the girl.",
+       "answer": "The child greets the girl."
       },
       {
        "id": "f.4",
@@ -728,21 +734,21 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "Kinyitottad az ablakot?",
-       "en": "Did you open the window?",
+       "lv": "Kinyitod az ablakot?",
+       "en": "Are you opening the window?",
        "also": [
-        "Have you opened the window?"
+        "Do you open the window?"
        ]
       },
       {
        "id": "t.7",
        "type": "translate",
-       "lv": "Nem, nem nyitottam ki az ablakot.",
-       "en": "No, I did not open the window.",
+       "lv": "Nem, nem nyitom ki az ablakot.",
+       "en": "No, I am not opening the window.",
        "also": [
-        "No, I didn't open the window.",
-        "No, I have not opened the window.",
-        "No, I haven't opened the window."
+        "No, I'm not opening the window.",
+        "No, I do not open the window.",
+        "No, I don't open the window."
        ]
       },
       {

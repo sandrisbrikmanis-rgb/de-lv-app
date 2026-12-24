@@ -102,7 +102,7 @@
       },
       {
        "id": "d.19",
-       "en": "I have to carry the firewood up to the third floor.",
+       "en": "I have to carry the firewood to the third floor.",
        "lv": "Ma pean küttepuud neljandale korrusele viima."
       },
       {
@@ -149,9 +149,9 @@
       },
       {
        "id": "v.3",
-       "en": "the stone wall",
-       "lv": "müür",
-       "ipa": "dhe stoun wool"
+       "en": "the outside wall",
+       "lv": "müür, välissein",
+       "ipa": "dhe AUTsaid wool"
       },
       {
        "id": "v.4",
@@ -320,6 +320,24 @@
        "en": "the person, the people",
        "lv": "inimene, inimesed",
        "ipa": "dhe PÖÖsen, dhe PIIpl"
+      },
+      {
+       "id": "v.32",
+       "en": "the inside wall",
+       "lv": "sisesein",
+       "ipa": "dhe INsaid wool"
+      },
+      {
+       "id": "v.33",
+       "en": "tall",
+       "lv": "kõrge (maja, puu kohta)",
+       "ipa": "tool"
+      },
+      {
+       "id": "v.34",
+       "en": "the third floor",
+       "lv": "neljas korrus",
+       "ipa": "dhe thööd floo"
       }
      ]
     }
@@ -558,11 +576,11 @@
      "items": [
       {
        "id": "g8.1",
-       "lv": "*carry* — kandma, *climb* — ronima. Kui kantakse üles, lisatakse *up*. Sõnade *he* ja *she* järel: *he carries* (y → ies), *he climbs*."
+       "lv": "*carry* — kandma, *climb* — ronima. Sõnade *he* ja *she* järel: *he carries* (y → ies), *he climbs*."
       },
       {
        "id": "g8.2",
-       "en": "I am carrying the firewood up to the third floor.",
+       "en": "I am carrying the firewood to the third floor.",
        "lv": "Ma viin küttepuud neljandale korrusele."
       },
       {
@@ -703,8 +721,8 @@
       {
        "id": "f.15",
        "type": "fill",
-       "en": "The child likes running ... the street.",
-       "answer": "The child likes running into the street."
+       "en": "The child likes going ... the street.",
+       "answer": "The child likes going into the street."
       },
       {
        "id": "f.16",

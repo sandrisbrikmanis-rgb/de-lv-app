@@ -107,8 +107,8 @@
       },
       {
        "id": "d.20",
-       "en": "She is taking the milk.",
-       "lv": "Она берёт молоко."
+       "en": "She is fetching the milk.",
+       "lv": "Она приносит молоко."
       },
       {
        "id": "d.21",
@@ -329,9 +329,9 @@
       },
       {
        "id": "v.33",
-       "en": "arrive",
-       "lv": "приходить, прибывать",
-       "ipa": "эРАЙВ"
+       "en": "take off",
+       "lv": "снимать",
+       "ipa": "тэйк оф"
       }
      ]
     }
@@ -592,7 +592,7 @@
       },
       {
        "id": "i.4",
-       "lv": "В словах *climb* (клайм), *find* (файнд) и *arrive* (эРАЙВ) буква i звучит как ай."
+       "lv": "В словах *climb* (клайм) и *find* (файнд) буква i звучит как ай."
       },
       {
        "id": "i.5",
@@ -824,9 +824,10 @@
        "id": "t.14",
        "type": "translate",
        "lv": "Все идут от друга или от учителя.",
-       "en": "Everyone is coming from a friend's house or from the teacher's house.",
+       "en": "They are all coming from a friend's house or from the teacher's house.",
        "also": [
-        "Everyone is coming from a friend's or the teacher's house."
+        "They're all coming from a friend's house or from the teacher's house.",
+        "Everyone is coming from a friend's house or from the teacher's house."
        ]
       }
      ]

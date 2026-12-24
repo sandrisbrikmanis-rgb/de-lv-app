@@ -7,10 +7,10 @@ r d.3 | Edward takes one knife, two knives, three knives. | Edvards ņem vienu n
 r d.4 | He puts the knives down again. | Viņš atkal noliek nažus.
 r d.5 | All the knives are sharp. | Visi naži ir asi.
 r d.6 | Then he takes a knife again. | Tad viņš atkal ņem nazi.
-r d.7 | He opens the penknife. | Viņš attaisa saliekamo nazi.
+r d.7 | He opens the knife. | Viņš attaisa nazi.
 r d.8 | He takes the pencil. | Viņš ņem zīmuli.
 r d.9 | He sharpens the pencil. | Viņš uzsmailina zīmuli.
-r d.10 | He puts down the penknife. | Viņš noliek saliekamo nazi.
+r d.10 | He puts down the knife. | Viņš noliek nazi.
 r d.11 | He sits down and draws. | Viņš apsēžas un zīmē.
 r d.12 | What is he drawing? He is drawing a key. | Ko viņš zīmē? Viņš zīmē atslēgu.
 r d.13 | Grace is drawing a window and a board. | Greisa zīmē logu un tāfeli.
@@ -41,7 +41,6 @@ r v.3 | some | daži, dažas | sam
 r v.4 | put down | nolikt | put daun
 r v.5 | again | atkal | eGEN
 r v.6 | open | attaisīt, atvērt | OUpen
-r v.7 | the penknife | saliekamais nazis | dhe PENnaif
 r v.8 | sharpen | uzsmailināt | ŠĀpen
 r v.9 | he sharpens | viņš uzsmailina | hī ŠĀpenz
 r v.10 | sit down | apsēsties | sit daun
@@ -72,6 +71,7 @@ r v.34 | how many? | cik? | hau MEni
 r v.35 | how many needles? | cik adatu? | hau MEni NĪdlz
 r v.36 | here, there | šeit, tur | hia, dhea
 r v.37 | all | visi, visas | ōl
+r v.38 | these are | tie ir, tās ir | dhīz ā
 S izruna | Izruna
 G
 n i.1 | Divskaņus izrunā vienā zilbē: *five* (faiv), *plate* (pleit), *count* (kaunt), *open* (OUpen).

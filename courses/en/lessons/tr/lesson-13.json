@@ -32,7 +32,7 @@
       },
       {
        "id": "d.5",
-       "en": "The arm is long too.",
+       "en": "The arm is also long.",
        "lv": "Kol da uzun."
       },
       {
@@ -340,6 +340,12 @@
        "en": "deeply",
        "lv": "derin",
        "ipa": "Dİ:Pli"
+      },
+      {
+       "id": "v.42",
+       "en": "our",
+       "lv": "bizim",
+       "ipa": "aua"
       }
      ]
     }
@@ -966,9 +972,9 @@
        "id": "t.28",
        "type": "translate",
        "lv": "Robert de jimnastik yapıyor mu?",
-       "en": "Is Robert doing exercises too?",
+       "en": "Is Robert also doing exercises?",
        "also": [
-        "Is Robert also doing exercises?",
+        "Is Robert doing exercises too?",
         "Is Robert exercising too?"
        ]
       },

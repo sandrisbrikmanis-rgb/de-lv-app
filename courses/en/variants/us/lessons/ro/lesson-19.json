@@ -66,16 +66,20 @@
  "t.5": {
   "en": "Then the teacher calls a student."
  },
- "t.6": {
-  "en": "The student goes up to the map.",
-  "also": [
-   "The student is going up to the map."
-  ]
- },
  "v.10": {
   "ipa": "dhă UO:Rdroub"
  },
  "v.34": {
   "ipa": "dhă SIdi"
+ },
+ "t.6": {
+  "en": "The student goes to the map.",
+  "also": [
+   "The student is going to the map.",
+   "The student goes up to the map."
+  ]
+ },
+ "v.41": {
+  "ipa": "a:n dhă uo:l"
  }
 }

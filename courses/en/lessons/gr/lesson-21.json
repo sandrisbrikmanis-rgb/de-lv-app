@@ -107,8 +107,8 @@
       },
       {
        "id": "d.20",
-       "en": "She is taking the milk.",
-       "lv": "Παίρνει το γάλα."
+       "en": "She is fetching the milk.",
+       "lv": "Πηγαίνει να φέρει το γάλα."
       },
       {
        "id": "d.21",
@@ -329,9 +329,9 @@
       },
       {
        "id": "v.33",
-       "en": "arrive",
-       "lv": "φτάνω",
-       "ipa": "εΡΑΪΒ"
+       "en": "take off",
+       "lv": "βγάζω, κατεβάζω",
+       "ipa": "τεϊκ οφ"
       }
      ]
     }
@@ -592,7 +592,7 @@
       },
       {
        "id": "i.4",
-       "lv": "Στις λέξεις *climb* (κλαϊμ), *find* (φαϊνντ) και *arrive* (εΡΑΪΒ) το γράμμα i ακούγεται αϊ."
+       "lv": "Στις λέξεις *climb* (κλαϊμ) και *find* (φαϊνντ) το γράμμα i ακούγεται αϊ."
       },
       {
        "id": "i.5",
@@ -824,9 +824,10 @@
        "id": "t.14",
        "type": "translate",
        "lv": "Όλοι έρχονται από το σπίτι ενός φίλου ή από το σπίτι του δασκάλου.",
-       "en": "Everyone is coming from a friend's house or from the teacher's house.",
+       "en": "They are all coming from a friend's house or from the teacher's house.",
        "also": [
-        "Everyone is coming from a friend's or the teacher's house."
+        "They're all coming from a friend's house or from the teacher's house.",
+        "Everyone is coming from a friend's house or from the teacher's house."
        ]
       }
      ]

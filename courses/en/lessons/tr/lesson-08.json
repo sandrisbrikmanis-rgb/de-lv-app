@@ -12,8 +12,8 @@
      "items": [
       {
        "id": "d.1",
-       "en": "The teacher comes in. All the pupils stand up and greet the teacher. They say, “Good morning, sir!”",
-       "lv": "Öğretmen içeri giriyor. Bütün öğrenciler ayağa kalkıyor ve öğretmene selam veriyor. “Günaydın öğretmenim!” diyorlar."
+       "en": "The teacher comes. All the pupils stand up and greet the teacher. They say, “Good morning, sir!”",
+       "lv": "Öğretmen geliyor. Bütün öğrenciler ayağa kalkıyor ve öğretmene selam veriyor. “Günaydın öğretmenim!” diyorlar."
       },
       {
        "id": "d.2",
@@ -27,7 +27,7 @@
       },
       {
        "id": "d.4",
-       "en": "The teacher asks the pupils questions, but Paul speaks very quietly.",
+       "en": "The teacher asks the pupils, but Paul speaks very quietly.",
        "lv": "Öğretmen öğrencilere soru soruyor, ama Paul çok alçak sesle konuşuyor."
       },
       {
@@ -112,7 +112,7 @@
       },
       {
        "id": "d.21",
-       "lv": "Birbirini izleyen olaylar anlatılırken geniş zaman kullanılır: *The teacher comes in. The pupils stand up.* Türkçede burada çoğu zaman şimdiki zaman kullanılır. *now* — şimdi — ile -ing ekli biçim kullanılır: *Now Paul is speaking loudly.*"
+       "lv": "Birbirini izleyen olaylar anlatılırken geniş zaman kullanılır: *The teacher comes. The pupils stand up.* Türkçede burada çoğu zaman şimdiki zaman kullanılır. *now* — şimdi — ile -ing ekli biçim kullanılır: *Now Paul is speaking loudly.*"
       }
      ]
     }
@@ -343,6 +343,12 @@
        "en": "the shoemaker",
        "lv": "ayakkabıcı",
        "ipa": "dhı ŞU:meyka"
+      },
+      {
+       "id": "v.37",
+       "en": "the young woman",
+       "lv": "genç kadın",
+       "ipa": "dhı yang WUmın"
       }
      ]
     }
@@ -580,8 +586,8 @@
       {
        "id": "f.3",
        "type": "fill",
-       "en": "The boy ... the girl.",
-       "answer": "The boy greets the girl."
+       "en": "The child ... the girl.",
+       "answer": "The child greets the girl."
       },
       {
        "id": "f.4",
@@ -728,21 +734,21 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "Pencereyi açtın mı?",
-       "en": "Did you open the window?",
+       "lv": "Pencereyi açıyor musun?",
+       "en": "Are you opening the window?",
        "also": [
-        "Have you opened the window?"
+        "Do you open the window?"
        ]
       },
       {
        "id": "t.7",
        "type": "translate",
-       "lv": "Hayır, pencereyi açmadım.",
-       "en": "No, I did not open the window.",
+       "lv": "Hayır, pencereyi açmıyorum.",
+       "en": "No, I am not opening the window.",
        "also": [
-        "No, I didn't open the window.",
-        "No, I have not opened the window.",
-        "No, I haven't opened the window."
+        "No, I'm not opening the window.",
+        "No, I do not open the window.",
+        "No, I don't open the window."
        ]
       },
       {

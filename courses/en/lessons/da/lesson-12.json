@@ -131,12 +131,6 @@
     {
      "items": [
       {
-       "id": "v.1",
-       "en": "be called",
-       "lv": "hedde",
-       "ipa": "bi: kå:ld"
-      },
-      {
        "id": "v.2",
        "en": "what is your name?",
        "lv": "hvad hedder du?",
@@ -321,6 +315,36 @@
        "en": "the son, the daughter",
        "lv": "søn, datter",
        "ipa": "dhe san, dhe DÅ:ta"
+      },
+      {
+       "id": "v.33",
+       "en": "your",
+       "lv": "din, dit, dine; jeres; Deres",
+       "ipa": "jå:"
+      },
+      {
+       "id": "v.34",
+       "en": "his",
+       "lv": "hans",
+       "ipa": "hiz"
+      },
+      {
+       "id": "v.35",
+       "en": "her",
+       "lv": "hendes (tilhørsforhold)",
+       "ipa": "hø:"
+      },
+      {
+       "id": "v.36",
+       "en": "their",
+       "lv": "deres (tilhørsforhold)",
+       "ipa": "dhæa"
+      },
+      {
+       "id": "v.37",
+       "en": "what colour is it?",
+       "lv": "hvilken farve har det?",
+       "ipa": "wåt KALe iz it"
       }
      ]
     }

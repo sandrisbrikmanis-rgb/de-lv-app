@@ -42,8 +42,8 @@
       },
       {
        "id": "d.7",
-       "en": "He opens the penknife.",
-       "lv": "Otvírá kapesní nůž."
+       "en": "He opens the knife.",
+       "lv": "Otvírá nůž."
       },
       {
        "id": "d.8",
@@ -57,8 +57,8 @@
       },
       {
        "id": "d.10",
-       "en": "He puts down the penknife.",
-       "lv": "Odkládá kapesní nůž."
+       "en": "He puts down the knife.",
+       "lv": "Odkládá nůž."
       },
       {
        "id": "d.11",
@@ -214,12 +214,6 @@
        "en": "open",
        "lv": "otevřít, otvírat",
        "ipa": "OUpen"
-      },
-      {
-       "id": "v.7",
-       "en": "the penknife",
-       "lv": "kapesní nůž",
-       "ipa": "dhe PENnajf"
       },
       {
        "id": "v.8",
@@ -400,6 +394,12 @@
        "en": "all",
        "lv": "všichni, všechny",
        "ipa": "ól"
+      },
+      {
+       "id": "v.38",
+       "en": "these are",
+       "lv": "to jsou",
+       "ipa": "dhíz á"
       }
      ]
     }

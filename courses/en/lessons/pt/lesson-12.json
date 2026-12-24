@@ -131,12 +131,6 @@
     {
      "items": [
       {
-       "id": "v.1",
-       "en": "be called",
-       "lv": "chamar-se",
-       "ipa": "bi: kó:ld"
-      },
-      {
        "id": "v.2",
        "en": "what is your name?",
        "lv": "como te chamas?",
@@ -321,6 +315,36 @@
        "en": "the son, the daughter",
        "lv": "o filho, a filha",
        "ipa": "dhe san, dhe DÓ:ta"
+      },
+      {
+       "id": "v.33",
+       "en": "your",
+       "lv": "teu, tua; vosso, vossa; do senhor, da senhora",
+       "ipa": "yó:"
+      },
+      {
+       "id": "v.34",
+       "en": "his",
+       "lv": "seu, sua (dele)",
+       "ipa": "hiz"
+      },
+      {
+       "id": "v.35",
+       "en": "her",
+       "lv": "seu, sua (dela)",
+       "ipa": "he:"
+      },
+      {
+       "id": "v.36",
+       "en": "their",
+       "lv": "seu, sua (deles, delas)",
+       "ipa": "dhéa"
+      },
+      {
+       "id": "v.37",
+       "en": "what colour is it?",
+       "lv": "de que cor é?",
+       "ipa": "uót KALe iz it"
       }
      ]
     }

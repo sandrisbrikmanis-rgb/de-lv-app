@@ -107,8 +107,8 @@
       },
       {
        "id": "d.20",
-       "en": "She is taking the milk.",
-       "lv": "Está a pegar no leite."
+       "en": "She is fetching the milk.",
+       "lv": "Vai buscar o leite."
       },
       {
        "id": "d.21",
@@ -329,9 +329,9 @@
       },
       {
        "id": "v.33",
-       "en": "arrive",
-       "lv": "chegar",
-       "ipa": "eRAIV"
+       "en": "take off",
+       "lv": "tirar",
+       "ipa": "teik óf"
       }
      ]
     }
@@ -592,7 +592,7 @@
       },
       {
        "id": "i.4",
-       "lv": "Nas palavras *climb* (klaim), *find* (faind) e *arrive* (eRAIV), a letra i soa como ai."
+       "lv": "Nas palavras *climb* (klaim) e *find* (faind), a letra i soa como ai."
       },
       {
        "id": "i.5",
@@ -824,9 +824,10 @@
        "id": "t.14",
        "type": "translate",
        "lv": "Todos vêm de casa de um amigo ou de casa do professor.",
-       "en": "Everyone is coming from a friend's house or from the teacher's house.",
+       "en": "They are all coming from a friend's house or from the teacher's house.",
        "also": [
-        "Everyone is coming from a friend's or the teacher's house."
+        "They're all coming from a friend's house or from the teacher's house.",
+        "Everyone is coming from a friend's house or from the teacher's house."
        ]
       }
      ]

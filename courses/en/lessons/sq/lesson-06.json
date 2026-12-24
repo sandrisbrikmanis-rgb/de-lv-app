@@ -42,8 +42,8 @@
       },
       {
        "id": "d.7",
-       "en": "He opens the penknife.",
-       "lv": "Ai hap biçakun."
+       "en": "He opens the knife.",
+       "lv": "Ai hap thikën."
       },
       {
        "id": "d.8",
@@ -57,8 +57,8 @@
       },
       {
        "id": "d.10",
-       "en": "He puts down the penknife.",
-       "lv": "Ai lë biçakun."
+       "en": "He puts down the knife.",
+       "lv": "Ai lë thikën."
       },
       {
        "id": "d.11",
@@ -214,12 +214,6 @@
        "en": "open",
        "lv": "hap",
        "ipa": "OUpën"
-      },
-      {
-       "id": "v.7",
-       "en": "the penknife",
-       "lv": "biçak",
-       "ipa": "dhë PENnajf"
       },
       {
        "id": "v.8",
@@ -400,6 +394,12 @@
        "en": "all",
        "lv": "të gjithë, të gjitha",
        "ipa": "o:l"
+      },
+      {
+       "id": "v.38",
+       "en": "these are",
+       "lv": "këta janë, këto janë",
+       "ipa": "dhi:z a:"
       }
      ]
     }

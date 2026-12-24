@@ -42,8 +42,8 @@
       },
       {
        "id": "d.7",
-       "en": "He opens the penknife.",
-       "lv": "Otwiera scyzoryk."
+       "en": "He opens the knife.",
+       "lv": "Otwiera nóż."
       },
       {
        "id": "d.8",
@@ -57,8 +57,8 @@
       },
       {
        "id": "d.10",
-       "en": "He puts down the penknife.",
-       "lv": "Odkłada scyzoryk."
+       "en": "He puts down the knife.",
+       "lv": "Odkłada nóż."
       },
       {
        "id": "d.11",
@@ -214,12 +214,6 @@
        "en": "open",
        "lv": "otwierać",
        "ipa": "OŁpen"
-      },
-      {
-       "id": "v.7",
-       "en": "the penknife",
-       "lv": "scyzoryk",
-       "ipa": "dhe PENnajf"
       },
       {
        "id": "v.8",
@@ -400,6 +394,12 @@
        "en": "all",
        "lv": "wszyscy, wszystkie",
        "ipa": "o:l"
+      },
+      {
+       "id": "v.38",
+       "en": "these are",
+       "lv": "to są",
+       "ipa": "dhi:z a:"
       }
      ]
     }

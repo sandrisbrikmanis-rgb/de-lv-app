@@ -42,8 +42,8 @@
       },
       {
        "id": "d.7",
-       "en": "He opens the penknife.",
-       "lv": "Çakıyı açıyor."
+       "en": "He opens the knife.",
+       "lv": "Bıçağı açıyor."
       },
       {
        "id": "d.8",
@@ -57,8 +57,8 @@
       },
       {
        "id": "d.10",
-       "en": "He puts down the penknife.",
-       "lv": "Çakıyı bırakıyor."
+       "en": "He puts down the knife.",
+       "lv": "Bıçağı bırakıyor."
       },
       {
        "id": "d.11",
@@ -214,12 +214,6 @@
        "en": "open",
        "lv": "açmak",
        "ipa": "OUpın"
-      },
-      {
-       "id": "v.7",
-       "en": "the penknife",
-       "lv": "çakı",
-       "ipa": "dhı PENnayf"
       },
       {
        "id": "v.8",
@@ -400,6 +394,12 @@
        "en": "all",
        "lv": "bütün, hepsi",
        "ipa": "o:l"
+      },
+      {
+       "id": "v.38",
+       "en": "these are",
+       "lv": "bunlar",
+       "ipa": "dhi:z a:"
       }
      ]
     }

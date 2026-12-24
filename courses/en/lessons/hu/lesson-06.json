@@ -42,8 +42,8 @@
       },
       {
        "id": "d.7",
-       "en": "He opens the penknife.",
-       "lv": "Kinyitja a zsebkést."
+       "en": "He opens the knife.",
+       "lv": "Kinyitja a kést."
       },
       {
        "id": "d.8",
@@ -57,8 +57,8 @@
       },
       {
        "id": "d.10",
-       "en": "He puts down the penknife.",
-       "lv": "Leteszi a zsebkést."
+       "en": "He puts down the knife.",
+       "lv": "Leteszi a kést."
       },
       {
        "id": "d.11",
@@ -214,12 +214,6 @@
        "en": "open",
        "lv": "kinyitni",
        "ipa": "OUpen"
-      },
-      {
-       "id": "v.7",
-       "en": "the penknife",
-       "lv": "a zsebkés",
-       "ipa": "dhe PENnájf"
       },
       {
        "id": "v.8",
@@ -400,6 +394,12 @@
        "en": "all",
        "lv": "minden, mind, az összes",
        "ipa": "ól"
+      },
+      {
+       "id": "v.38",
+       "en": "these are",
+       "lv": "ezek",
+       "ipa": "dhíz á:"
       }
      ]
     }

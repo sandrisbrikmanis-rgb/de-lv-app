@@ -102,7 +102,7 @@
       },
       {
        "id": "d.19",
-       "en": "I have to carry the firewood up to the third floor.",
+       "en": "I have to carry the firewood to the third floor.",
        "lv": "Trebuie să duc lemnele la etajul al treilea."
       },
       {
@@ -149,9 +149,9 @@
       },
       {
        "id": "v.3",
-       "en": "the stone wall",
-       "lv": "zid",
-       "ipa": "dhă stoun uo:l"
+       "en": "the outside wall",
+       "lv": "zid exterior",
+       "ipa": "dhă AUTsaid uo:l"
       },
       {
        "id": "v.4",
@@ -320,6 +320,24 @@
        "en": "the person, the people",
        "lv": "om, oameni",
        "ipa": "dhă PĂ:săn, dhă PI:pl"
+      },
+      {
+       "id": "v.32",
+       "en": "the inside wall",
+       "lv": "perete interior",
+       "ipa": "dhă INsaid uo:l"
+      },
+      {
+       "id": "v.33",
+       "en": "tall",
+       "lv": "înalt (despre o casă, un copac)",
+       "ipa": "to:l"
+      },
+      {
+       "id": "v.34",
+       "en": "the third floor",
+       "lv": "etajul al treilea",
+       "ipa": "dhă thă:d flo:"
       }
      ]
     }
@@ -558,11 +576,11 @@
      "items": [
       {
        "id": "g8.1",
-       "lv": "*carry* — a duce, *climb* — a urca. Dacă duci ceva în sus, adaugi *up*. După *he* și *she*: *he carries* (y → ies), *he climbs*."
+       "lv": "*carry* — a duce, *climb* — a urca. După *he* și *she*: *he carries* (y → ies), *he climbs*."
       },
       {
        "id": "g8.2",
-       "en": "I am carrying the firewood up to the third floor.",
+       "en": "I am carrying the firewood to the third floor.",
        "lv": "Duc lemnele sus, la etajul al treilea."
       },
       {
@@ -703,8 +721,8 @@
       {
        "id": "f.15",
        "type": "fill",
-       "en": "The child likes running ... the street.",
-       "answer": "The child likes running into the street."
+       "en": "The child likes going ... the street.",
+       "answer": "The child likes going into the street."
       },
       {
        "id": "f.16",

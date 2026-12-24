@@ -42,8 +42,8 @@
       },
       {
        "id": "d.7",
-       "en": "He opens the penknife.",
-       "lv": "Hän avaa taskuveitsen."
+       "en": "He opens the knife.",
+       "lv": "Hän avaa veitsen."
       },
       {
        "id": "d.8",
@@ -57,8 +57,8 @@
       },
       {
        "id": "d.10",
-       "en": "He puts down the penknife.",
-       "lv": "Hän panee taskuveitsen pois."
+       "en": "He puts down the knife.",
+       "lv": "Hän panee veitsen pois."
       },
       {
        "id": "d.11",
@@ -214,12 +214,6 @@
        "en": "open",
        "lv": "avata",
        "ipa": "OUpen"
-      },
-      {
-       "id": "v.7",
-       "en": "the penknife",
-       "lv": "taskuveitsi, linkkuveitsi",
-       "ipa": "dhe PENnaif"
       },
       {
        "id": "v.8",
@@ -400,6 +394,12 @@
        "en": "all",
        "lv": "kaikki",
        "ipa": "ool"
+      },
+      {
+       "id": "v.38",
+       "en": "these are",
+       "lv": "nämä ovat",
+       "ipa": "dhiiz aa"
       }
      ]
     }

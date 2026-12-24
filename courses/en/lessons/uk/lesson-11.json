@@ -127,7 +127,7 @@
       },
       {
        "id": "d.24",
-       "en": "Anna is writing and asks, “Frank, are you writing too?”",
+       "en": "Anna is writing and asks, “Frank, are you also writing?”",
        "lv": "Анна пише й питає: «Френку, ти теж пишеш?»"
       },
       {
@@ -137,8 +137,8 @@
       },
       {
        "id": "d.26",
-       "en": "Anna says, “Take this exercise book and this pencil. We will work together.”",
-       "lv": "Анна каже: «Візьми цей зошит і цей олівець. Ми працюватимемо разом»."
+       "en": "Anna says, “Take this exercise book and this pencil. We are working together.”",
+       "lv": "Анна каже: «Візьми цей зошит і цей олівець. Ми працюємо разом»."
       },
       {
        "id": "d.27",
@@ -376,6 +376,12 @@
        "en": "the sisters",
        "lv": "сестри",
        "ipa": "ðе СИСтаз"
+      },
+      {
+       "id": "v.33",
+       "en": "not ... or",
+       "lv": "ні ... ні",
+       "ipa": "нот о:"
       }
      ]
     }
@@ -675,9 +681,9 @@
        "id": "t.5",
        "type": "translate",
        "lv": "Пані Міллер, у Вас є зошити?",
-       "en": "Mrs Miller, do you have any exercise books?",
+       "en": "Mrs Miller, do you have exercise books?",
        "also": [
-        "Mrs Miller, do you have exercise books?",
+        "Mrs Miller, do you have any exercise books?",
         "Mrs Miller, have you got any exercise books?"
        ]
       },
@@ -799,9 +805,9 @@
        "id": "t.18",
        "type": "translate",
        "lv": "Френк теж пише?",
-       "en": "Is Frank writing too?",
+       "en": "Is Frank also writing?",
        "also": [
-        "Is Frank also writing?"
+        "Is Frank writing too?"
        ]
       },
       {

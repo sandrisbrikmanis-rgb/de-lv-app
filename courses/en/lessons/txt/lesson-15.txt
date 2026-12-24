@@ -9,7 +9,7 @@ r d.5 | The child should not take the knife because the child must not peel the 
 r d.6 | We should not take the knife because we must not peel the apple. | Mums nevajag ņemt nazi, jo mēs nedrīkstam mizot ābolu.
 r d.7 | You should not take the knife because you must not peel the apple. | Jums nevajag ņemt nazi, jo jūs nedrīkstat mizot ābolu.
 r d.8 | They should not take the knife because they must not peel the apple. | Viņiem nevajag ņemt nazi, jo viņi nedrīkst mizot ābolu.
-r d.9 | Fred, do you see the apples over there? | Fred, vai tu redzi tur ābolus?
+r d.9 | Fred, do you see the apples there? | Fred, vai tu redzi tur ābolus?
 r d.10 | May I take a knife? | Vai es drīkstu paņemt nazi?
 r d.11 | Yes, take a knife! | Jā, ņem nazi!
 r d.12 | What is the boy doing? | Ko dara zēns?
@@ -23,7 +23,7 @@ r d.19 | The children like eating apples, pears, plums and cherries. | Bērni la
 r d.20 | Eat the apple! | Ēd ābolu!
 r d.21 | What is Lucy doing? | Ko dara Lūsija?
 r d.22 | She is eating the apple. | Viņa ēd ābolu.
-r d.23 | Mrs Miller, please eat an apple too! | Millera kundze, lūdzu, ēdiet arī Jūs ābolu!
+r d.23 | Mrs Miller, please also eat an apple! | Millera kundze, lūdzu, ēdiet arī Jūs ābolu!
 r d.24 | Mum, may we eat these pears? | Mamma, vai mēs drīkstam ēst šos bumbierus?
 r d.25 | No, children, you should not eat these pears; they are not ripe, they are unripe. | Nē, bērni, šos bumbierus jums nevajag ēst; tie nav ienākušies, tie ir neienākušies.
 S vardini | Vārdiņi
@@ -72,6 +72,8 @@ r v.40 | we eat | mēs ēdam | wī īt
 r v.41 | you eat | jūs ēdat | jū īt
 r v.42 | they eat | viņi / viņas ēd | dhei īt
 r v.44 | taste | garšot (par ēdiena garšu) | teist
+r v.45 | Mum | mamma | mam
+r v.46 | taste good | labi garšot | teist gud
 S gramatika | Gramatika
 G *should* — vajadzēt (pienākums) | g-should
 n g1.1 | *should* + darbības vārda pamatforma nozīmē „vajag” pienākuma vai padoma nozīmē: tā ir jādara, jo tā pieklājas vai tā ir pareizi. Latviski bieži saka arī „vajadzētu”.

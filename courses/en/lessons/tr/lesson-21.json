@@ -107,8 +107,8 @@
       },
       {
        "id": "d.20",
-       "en": "She is taking the milk.",
-       "lv": "Sütü alıyor."
+       "en": "She is fetching the milk.",
+       "lv": "Sütü getiriyor."
       },
       {
        "id": "d.21",
@@ -329,9 +329,9 @@
       },
       {
        "id": "v.33",
-       "en": "arrive",
-       "lv": "varmak, ulaşmak",
-       "ipa": "ıRAYV"
+       "en": "take off",
+       "lv": "indirmek, çıkarmak",
+       "ipa": "teyk of"
       }
      ]
     }
@@ -592,7 +592,7 @@
       },
       {
        "id": "i.4",
-       "lv": "*climb* (klaym), *find* (faynd) ve *arrive* (ıRAYV) kelimelerindeki i harfi ay gibi okunur."
+       "lv": "*climb* (klaym) ve *find* (faynd) kelimelerindeki i harfi ay gibi okunur."
       },
       {
        "id": "i.5",
@@ -824,9 +824,10 @@
        "id": "t.14",
        "type": "translate",
        "lv": "Herkes bir arkadaşın evinden veya öğretmenin evinden geliyor.",
-       "en": "Everyone is coming from a friend's house or from the teacher's house.",
+       "en": "They are all coming from a friend's house or from the teacher's house.",
        "also": [
-        "Everyone is coming from a friend's or the teacher's house."
+        "They're all coming from a friend's house or from the teacher's house.",
+        "Everyone is coming from a friend's house or from the teacher's house."
        ]
       }
      ]

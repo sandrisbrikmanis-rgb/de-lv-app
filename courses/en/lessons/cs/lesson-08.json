@@ -12,8 +12,8 @@
      "items": [
       {
        "id": "d.1",
-       "en": "The teacher comes in. All the pupils stand up and greet the teacher. They say, “Good morning, sir!”",
-       "lv": "Učitel vchází. Všichni žáci vstávají a zdraví učitele. Říkají: „Dobré ráno, pane učiteli!“"
+       "en": "The teacher comes. All the pupils stand up and greet the teacher. They say, “Good morning, sir!”",
+       "lv": "Učitel přichází. Všichni žáci vstávají a zdraví učitele. Říkají: „Dobré ráno, pane učiteli!“"
       },
       {
        "id": "d.2",
@@ -27,7 +27,7 @@
       },
       {
        "id": "d.4",
-       "en": "The teacher asks the pupils questions, but Paul speaks very quietly.",
+       "en": "The teacher asks the pupils, but Paul speaks very quietly.",
        "lv": "Učitel klade žákům otázky, ale Paul mluví velmi potichu."
       },
       {
@@ -112,7 +112,7 @@
       },
       {
        "id": "d.21",
-       "lv": "Vyprávíme-li o dějích, které následují jeden po druhém, používáme přítomný čas prostý: *The teacher comes in. The pupils stand up.* U slova *now* — teď — je tvar s -ing: *Now Paul is speaking loudly.*"
+       "lv": "Vyprávíme-li o dějích, které následují jeden po druhém, používáme přítomný čas prostý: *The teacher comes. The pupils stand up.* U slova *now* — teď — je tvar s -ing: *Now Paul is speaking loudly.*"
       }
      ]
     }
@@ -343,6 +343,12 @@
        "en": "the shoemaker",
        "lv": "švec",
        "ipa": "dhe ŠÚmejka"
+      },
+      {
+       "id": "v.37",
+       "en": "the young woman",
+       "lv": "mladá žena",
+       "ipa": "dhe jang WUmen"
       }
      ]
     }
@@ -580,8 +586,8 @@
       {
        "id": "f.3",
        "type": "fill",
-       "en": "The boy ... the girl.",
-       "answer": "The boy greets the girl."
+       "en": "The child ... the girl.",
+       "answer": "The child greets the girl."
       },
       {
        "id": "f.4",
@@ -728,21 +734,21 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "Otevřel jsi okno?",
-       "en": "Did you open the window?",
+       "lv": "Otvíráš okno?",
+       "en": "Are you opening the window?",
        "also": [
-        "Have you opened the window?"
+        "Do you open the window?"
        ]
       },
       {
        "id": "t.7",
        "type": "translate",
-       "lv": "Ne, neotevřel jsem okno.",
-       "en": "No, I did not open the window.",
+       "lv": "Ne, neotvírám okno.",
+       "en": "No, I am not opening the window.",
        "also": [
-        "No, I didn't open the window.",
-        "No, I have not opened the window.",
-        "No, I haven't opened the window."
+        "No, I'm not opening the window.",
+        "No, I do not open the window.",
+        "No, I don't open the window."
        ]
       },
       {

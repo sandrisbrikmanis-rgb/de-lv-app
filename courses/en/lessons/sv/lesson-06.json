@@ -42,8 +42,8 @@
       },
       {
        "id": "d.7",
-       "en": "He opens the penknife.",
-       "lv": "Han öppnar fällkniven."
+       "en": "He opens the knife.",
+       "lv": "Han öppnar kniven."
       },
       {
        "id": "d.8",
@@ -57,8 +57,8 @@
       },
       {
        "id": "d.10",
-       "en": "He puts down the penknife.",
-       "lv": "Han lägger ner fällkniven."
+       "en": "He puts down the knife.",
+       "lv": "Han lägger ner kniven."
       },
       {
        "id": "d.11",
@@ -214,12 +214,6 @@
        "en": "open",
        "lv": "öppna",
        "ipa": "ÅOpen"
-      },
-      {
-       "id": "v.7",
-       "en": "the penknife",
-       "lv": "fällkniven",
-       "ipa": "dhe PENnajf"
       },
       {
        "id": "v.8",
@@ -400,6 +394,12 @@
        "en": "all",
        "lv": "alla",
        "ipa": "å:l"
+      },
+      {
+       "id": "v.38",
+       "en": "these are",
+       "lv": "det här är (om flera)",
+       "ipa": "dhi:z a:"
       }
      ]
     }

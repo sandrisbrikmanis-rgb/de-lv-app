@@ -127,7 +127,7 @@
       },
       {
        "id": "d.24",
-       "en": "Anna is writing and asks, “Frank, are you writing too?”",
+       "en": "Anna is writing and asks, “Frank, are you also writing?”",
        "lv": "Anna kirjutab ja küsib: „Frank, kas sina kirjutad ka?”"
       },
       {
@@ -137,7 +137,7 @@
       },
       {
        "id": "d.26",
-       "en": "Anna says, “Take this exercise book and this pencil. We will work together.”",
+       "en": "Anna says, “Take this exercise book and this pencil. We are working together.”",
        "lv": "Anna ütleb: „Võta see vihik ja see pliiats. Me töötame koos.”"
       },
       {
@@ -376,6 +376,12 @@
        "en": "the sisters",
        "lv": "õed",
        "ipa": "dhe SIStaz"
+      },
+      {
+       "id": "v.33",
+       "en": "not ... or",
+       "lv": "ei ... ega",
+       "ipa": "not oo"
       }
      ]
     }
@@ -675,9 +681,9 @@
        "id": "t.5",
        "type": "translate",
        "lv": "Proua Miller, kas Teil on vihikuid?",
-       "en": "Mrs Miller, do you have any exercise books?",
+       "en": "Mrs Miller, do you have exercise books?",
        "also": [
-        "Mrs Miller, do you have exercise books?",
+        "Mrs Miller, do you have any exercise books?",
         "Mrs Miller, have you got any exercise books?"
        ]
       },
@@ -799,9 +805,9 @@
        "id": "t.18",
        "type": "translate",
        "lv": "Kas Frank kirjutab ka?",
-       "en": "Is Frank writing too?",
+       "en": "Is Frank also writing?",
        "also": [
-        "Is Frank also writing?"
+        "Is Frank writing too?"
        ]
       },
       {

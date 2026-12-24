@@ -42,8 +42,8 @@
       },
       {
        "id": "d.7",
-       "en": "He opens the penknife.",
-       "lv": "Jis atlenkia lenktinį peilį."
+       "en": "He opens the knife.",
+       "lv": "Jis atlenkia peilį."
       },
       {
        "id": "d.8",
@@ -57,8 +57,8 @@
       },
       {
        "id": "d.10",
-       "en": "He puts down the penknife.",
-       "lv": "Jis padeda lenktinį peilį."
+       "en": "He puts down the knife.",
+       "lv": "Jis padeda peilį."
       },
       {
        "id": "d.11",
@@ -214,12 +214,6 @@
        "en": "open",
        "lv": "atidaryti, atverti",
        "ipa": "OUpen"
-      },
-      {
-       "id": "v.7",
-       "en": "the penknife",
-       "lv": "lenktinis peilis",
-       "ipa": "dhe PENnaif"
       },
       {
        "id": "v.8",
@@ -400,6 +394,12 @@
        "en": "all",
        "lv": "visi, visos",
        "ipa": "o:l"
+      },
+      {
+       "id": "v.38",
+       "en": "these are",
+       "lv": "tai yra (apie kelis)",
+       "ipa": "dhyz a:"
       }
      ]
     }

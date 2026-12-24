@@ -107,8 +107,8 @@
       },
       {
        "id": "d.20",
-       "en": "She is taking the milk.",
-       "lv": "Si hëlt d’Mëllech."
+       "en": "She is fetching the milk.",
+       "lv": "Si geet d’Mëllech sichen."
       },
       {
        "id": "d.21",
@@ -329,9 +329,9 @@
       },
       {
        "id": "v.33",
-       "en": "arrive",
-       "lv": "ukommen",
-       "ipa": "ëRAIW"
+       "en": "take off",
+       "lv": "ofhuelen",
+       "ipa": "téik of"
       }
      ]
     }
@@ -592,7 +592,7 @@
       },
       {
        "id": "i.4",
-       "lv": "An de Wierder *climb* (klaim), *find* (faind) an *arrive* (ëRAIW) kléngt den i wéi ai."
+       "lv": "An de Wierder *climb* (klaim) an *find* (faind) kléngt den i wéi ai."
       },
       {
        "id": "i.5",
@@ -824,9 +824,10 @@
        "id": "t.14",
        "type": "translate",
        "lv": "Jiddweree kënnt vun engem Frënd oder vum Léierer.",
-       "en": "Everyone is coming from a friend's house or from the teacher's house.",
+       "en": "They are all coming from a friend's house or from the teacher's house.",
        "also": [
-        "Everyone is coming from a friend's or the teacher's house."
+        "They're all coming from a friend's house or from the teacher's house.",
+        "Everyone is coming from a friend's house or from the teacher's house."
        ]
       }
      ]

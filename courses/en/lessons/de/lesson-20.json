@@ -102,7 +102,7 @@
       },
       {
        "id": "d.19",
-       "en": "I have to carry the firewood up to the third floor.",
+       "en": "I have to carry the firewood to the third floor.",
        "lv": "Ich muss das Brennholz in den dritten Stock tragen."
       },
       {
@@ -149,9 +149,9 @@
       },
       {
        "id": "v.3",
-       "en": "the stone wall",
-       "lv": "die Mauer",
-       "ipa": "dhe ßtoun uohl"
+       "en": "the outside wall",
+       "lv": "die Mauer, die Außenwand",
+       "ipa": "dhe AUTßaid uohl"
       },
       {
        "id": "v.4",
@@ -320,6 +320,24 @@
        "en": "the person, the people",
        "lv": "der Mensch, die Menschen",
        "ipa": "dhe PÖHßen, dhe PIEpl"
+      },
+      {
+       "id": "v.32",
+       "en": "the inside wall",
+       "lv": "die Innenwand",
+       "ipa": "dhe INßaid uohl"
+      },
+      {
+       "id": "v.33",
+       "en": "tall",
+       "lv": "hoch (von Häusern, Bäumen)",
+       "ipa": "tohl"
+      },
+      {
+       "id": "v.34",
+       "en": "the third floor",
+       "lv": "der dritte Stock",
+       "ipa": "dhe thöhd floh"
       }
      ]
     }
@@ -558,11 +576,11 @@
      "items": [
       {
        "id": "g8.1",
-       "lv": "*carry* — tragen, *climb* — steigen. Trägt man etwas nach oben, fügt man *up* hinzu. Nach *he* und *she*: *he carries* (y → ies), *he climbs*."
+       "lv": "*carry* — tragen, *climb* — steigen. Nach *he* und *she*: *he carries* (y → ies), *he climbs*."
       },
       {
        "id": "g8.2",
-       "en": "I am carrying the firewood up to the third floor.",
+       "en": "I am carrying the firewood to the third floor.",
        "lv": "Ich trage das Brennholz in den dritten Stock."
       },
       {
@@ -703,8 +721,8 @@
       {
        "id": "f.15",
        "type": "fill",
-       "en": "The child likes running ... the street.",
-       "answer": "The child likes running into the street."
+       "en": "The child likes going ... the street.",
+       "answer": "The child likes going into the street."
       },
       {
        "id": "f.16",

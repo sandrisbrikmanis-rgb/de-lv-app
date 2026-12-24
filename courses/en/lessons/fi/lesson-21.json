@@ -107,8 +107,8 @@
       },
       {
        "id": "d.20",
-       "en": "She is taking the milk.",
-       "lv": "Hän ottaa maidon."
+       "en": "She is fetching the milk.",
+       "lv": "Hän hakee maidon."
       },
       {
        "id": "d.21",
@@ -329,9 +329,9 @@
       },
       {
        "id": "v.33",
-       "en": "arrive",
-       "lv": "saapua",
-       "ipa": "eRAIV"
+       "en": "take off",
+       "lv": "ottaa pois",
+       "ipa": "teik of"
       }
      ]
     }
@@ -592,7 +592,7 @@
       },
       {
        "id": "i.4",
-       "lv": "Sanoissa *climb* (klaim), *find* (faind) ja *arrive* (eRAIV) kirjain i ääntyy ai."
+       "lv": "Sanoissa *climb* (klaim) ja *find* (faind) kirjain i ääntyy ai."
       },
       {
        "id": "i.5",
@@ -824,9 +824,10 @@
        "id": "t.14",
        "type": "translate",
        "lv": "Kaikki tulevat ystävän luota tai opettajan luota.",
-       "en": "Everyone is coming from a friend's house or from the teacher's house.",
+       "en": "They are all coming from a friend's house or from the teacher's house.",
        "also": [
-        "Everyone is coming from a friend's or the teacher's house."
+        "They're all coming from a friend's house or from the teacher's house.",
+        "Everyone is coming from a friend's house or from the teacher's house."
        ]
       }
      ]

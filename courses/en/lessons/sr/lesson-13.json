@@ -32,7 +32,7 @@
       },
       {
        "id": "d.5",
-       "en": "The arm is long too.",
+       "en": "The arm is also long.",
        "lv": "I ruka je duga."
       },
       {
@@ -340,6 +340,12 @@
        "en": "deeply",
        "lv": "duboko",
        "ipa": "DI:Pli"
+      },
+      {
+       "id": "v.42",
+       "en": "our",
+       "lv": "naš, naša",
+       "ipa": "aua"
       }
      ]
     }
@@ -966,9 +972,9 @@
        "id": "t.28",
        "type": "translate",
        "lv": "Da li i Robert vežba?",
-       "en": "Is Robert doing exercises too?",
+       "en": "Is Robert also doing exercises?",
        "also": [
-        "Is Robert also doing exercises?",
+        "Is Robert doing exercises too?",
         "Is Robert exercising too?"
        ]
       },

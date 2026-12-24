@@ -107,8 +107,8 @@
       },
       {
        "id": "d.20",
-       "en": "She is taking the milk.",
-       "lv": "Bierze mleko."
+       "en": "She is fetching the milk.",
+       "lv": "Przynosi mleko."
       },
       {
        "id": "d.21",
@@ -329,9 +329,9 @@
       },
       {
        "id": "v.33",
-       "en": "arrive",
-       "lv": "docierać, przybywać",
-       "ipa": "eRAJW"
+       "en": "take off",
+       "lv": "zdejmować",
+       "ipa": "tejk of"
       }
      ]
     }
@@ -592,7 +592,7 @@
       },
       {
        "id": "i.4",
-       "lv": "W słowach *climb* (klajm), *find* (fajnd) i *arrive* (eRAJW) litera i brzmi jak aj."
+       "lv": "W słowach *climb* (klajm) i *find* (fajnd) litera i brzmi jak aj."
       },
       {
        "id": "i.5",
@@ -824,9 +824,10 @@
        "id": "t.14",
        "type": "translate",
        "lv": "Wszyscy idą od przyjaciela albo od nauczyciela.",
-       "en": "Everyone is coming from a friend's house or from the teacher's house.",
+       "en": "They are all coming from a friend's house or from the teacher's house.",
        "also": [
-        "Everyone is coming from a friend's or the teacher's house."
+        "They're all coming from a friend's house or from the teacher's house.",
+        "Everyone is coming from a friend's house or from the teacher's house."
        ]
       }
      ]

@@ -102,7 +102,7 @@
       },
       {
        "id": "d.19",
-       "en": "I have to carry the firewood up to the third floor.",
+       "en": "I have to carry the firewood to the third floor.",
        "lv": "Ik moet het brandhout naar de derde verdieping dragen."
       },
       {
@@ -149,9 +149,9 @@
       },
       {
        "id": "v.3",
-       "en": "the stone wall",
-       "lv": "de stenen muur",
-       "ipa": "dhe stoown wool"
+       "en": "the outside wall",
+       "lv": "de stenen muur, de buitenmuur",
+       "ipa": "dhe AUTsajd wool"
       },
       {
        "id": "v.4",
@@ -320,6 +320,24 @@
        "en": "the person, the people",
        "lv": "de mens, de mensen",
        "ipa": "dhe PEUsen, dhe PIEpl"
+      },
+      {
+       "id": "v.32",
+       "en": "the inside wall",
+       "lv": "de binnenmuur",
+       "ipa": "dhe INsajd wool"
+      },
+      {
+       "id": "v.33",
+       "en": "tall",
+       "lv": "hoog (over een huis, een boom)",
+       "ipa": "tool"
+      },
+      {
+       "id": "v.34",
+       "en": "the third floor",
+       "lv": "de derde verdieping",
+       "ipa": "dhe theud floo"
       }
      ]
     }
@@ -558,11 +576,11 @@
      "items": [
       {
        "id": "g8.1",
-       "lv": "*carry* — dragen, *climb* — klimmen. Draag je iets naar boven, dan voeg je *up* toe. Na *he* en *she*: *he carries* (y → ies), *he climbs*."
+       "lv": "*carry* — dragen, *climb* — klimmen. Na *he* en *she*: *he carries* (y → ies), *he climbs*."
       },
       {
        "id": "g8.2",
-       "en": "I am carrying the firewood up to the third floor.",
+       "en": "I am carrying the firewood to the third floor.",
        "lv": "Ik draag het brandhout naar de derde verdieping."
       },
       {
@@ -703,8 +721,8 @@
       {
        "id": "f.15",
        "type": "fill",
-       "en": "The child likes running ... the street.",
-       "answer": "The child likes running into the street."
+       "en": "The child likes going ... the street.",
+       "answer": "The child likes going into the street."
       },
       {
        "id": "f.16",

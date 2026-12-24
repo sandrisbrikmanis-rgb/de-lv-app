@@ -131,12 +131,6 @@
     {
      "items": [
       {
-       "id": "v.1",
-       "en": "be called",
-       "lv": "s’appeler",
-       "ipa": "bi: ko:ld"
-      },
-      {
        "id": "v.2",
        "en": "what is your name?",
        "lv": "comment t’appelles-tu ?",
@@ -321,6 +315,36 @@
        "en": "the son, the daughter",
        "lv": "le fils, la fille",
        "ipa": "dhe sann, dhe DO:ta"
+      },
+      {
+       "id": "v.33",
+       "en": "your",
+       "lv": "ton, ta, tes ; votre, vos ; votre, vos (politesse)",
+       "ipa": "yo:"
+      },
+      {
+       "id": "v.34",
+       "en": "his",
+       "lv": "son, sa, ses (à un homme)",
+       "ipa": "hiz"
+      },
+      {
+       "id": "v.35",
+       "en": "her",
+       "lv": "son, sa, ses (à une femme)",
+       "ipa": "heu:"
+      },
+      {
+       "id": "v.36",
+       "en": "their",
+       "lv": "leur, leurs (à eux, à elles)",
+       "ipa": "dhèa"
+      },
+      {
+       "id": "v.37",
+       "en": "what colour is it?",
+       "lv": "de quelle couleur est-ce ?",
+       "ipa": "wot KALe iz it"
       }
      ]
     }

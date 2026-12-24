@@ -107,8 +107,8 @@
       },
       {
        "id": "d.20",
-       "en": "She is taking the milk.",
-       "lv": "Ajo po merr qumështin."
+       "en": "She is fetching the milk.",
+       "lv": "Ajo po shkon të marrë qumështin."
       },
       {
        "id": "d.21",
@@ -329,9 +329,9 @@
       },
       {
        "id": "v.33",
-       "en": "arrive",
-       "lv": "arrij, mbërrij",
-       "ipa": "ëRAJV"
+       "en": "take off",
+       "lv": "heq",
+       "ipa": "tejk of"
       }
      ]
     }
@@ -592,7 +592,7 @@
       },
       {
        "id": "i.4",
-       "lv": "Në fjalët *climb* (klajm), *find* (fajnd) dhe *arrive* (ëRAJV) shkronja i tingëllon si aj."
+       "lv": "Në fjalët *climb* (klajm) dhe *find* (fajnd) shkronja i tingëllon si aj."
       },
       {
        "id": "i.5",
@@ -824,9 +824,10 @@
        "id": "t.14",
        "type": "translate",
        "lv": "Të gjithë po vijnë nga një mik ose nga mësuesi.",
-       "en": "Everyone is coming from a friend's house or from the teacher's house.",
+       "en": "They are all coming from a friend's house or from the teacher's house.",
        "also": [
-        "Everyone is coming from a friend's or the teacher's house."
+        "They're all coming from a friend's house or from the teacher's house.",
+        "Everyone is coming from a friend's house or from the teacher's house."
        ]
       }
      ]

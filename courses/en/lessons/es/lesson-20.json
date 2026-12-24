@@ -102,7 +102,7 @@
       },
       {
        "id": "d.19",
-       "en": "I have to carry the firewood up to the third floor.",
+       "en": "I have to carry the firewood to the third floor.",
        "lv": "Tengo que subir la leña a la tercera planta."
       },
       {
@@ -149,9 +149,9 @@
       },
       {
        "id": "v.3",
-       "en": "the stone wall",
-       "lv": "el muro de piedra",
-       "ipa": "dhe stoun uo:l"
+       "en": "the outside wall",
+       "lv": "el muro exterior",
+       "ipa": "dhe AUTsaid uo:l"
       },
       {
        "id": "v.4",
@@ -320,6 +320,24 @@
        "en": "the person, the people",
        "lv": "la persona, las personas",
        "ipa": "dhe PE:sen, dhe PI:pl"
+      },
+      {
+       "id": "v.32",
+       "en": "the inside wall",
+       "lv": "la pared interior",
+       "ipa": "dhe INsaid uo:l"
+      },
+      {
+       "id": "v.33",
+       "en": "tall",
+       "lv": "alto (dicho de una casa, de un árbol)",
+       "ipa": "to:l"
+      },
+      {
+       "id": "v.34",
+       "en": "the third floor",
+       "lv": "la tercera planta",
+       "ipa": "dhe the:d flo:"
       }
      ]
     }
@@ -558,11 +576,11 @@
      "items": [
       {
        "id": "g8.1",
-       "lv": "*carry* — llevar, *climb* — subir. Si se lleva algo hacia arriba, se añade *up*. Con *he* y *she*: *he carries* (y → ies), *he climbs*."
+       "lv": "*carry* — llevar, *climb* — subir. Con *he* y *she*: *he carries* (y → ies), *he climbs*."
       },
       {
        "id": "g8.2",
-       "en": "I am carrying the firewood up to the third floor.",
+       "en": "I am carrying the firewood to the third floor.",
        "lv": "Estoy subiendo la leña a la tercera planta."
       },
       {
@@ -703,8 +721,8 @@
       {
        "id": "f.15",
        "type": "fill",
-       "en": "The child likes running ... the street.",
-       "answer": "The child likes running into the street."
+       "en": "The child likes going ... the street.",
+       "answer": "The child likes going into the street."
       },
       {
        "id": "f.16",

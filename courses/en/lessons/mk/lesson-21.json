@@ -107,8 +107,8 @@
       },
       {
        "id": "d.20",
-       "en": "She is taking the milk.",
-       "lv": "Таа го зема млекото."
+       "en": "She is fetching the milk.",
+       "lv": "Таа го донесува млекото."
       },
       {
        "id": "d.21",
@@ -329,9 +329,9 @@
       },
       {
        "id": "v.33",
-       "en": "arrive",
-       "lv": "стигнува, пристигнува",
-       "ipa": "еРАЈВ"
+       "en": "take off",
+       "lv": "симнува",
+       "ipa": "тејк оф"
       }
      ]
     }
@@ -592,7 +592,7 @@
       },
       {
        "id": "i.4",
-       "lv": "Во зборовите *climb* (клајм), *find* (фајнд) и *arrive* (еРАЈВ) буквата i звучи како ај."
+       "lv": "Во зборовите *climb* (клајм) и *find* (фајнд) буквата i звучи како ај."
       },
       {
        "id": "i.5",
@@ -824,9 +824,10 @@
        "id": "t.14",
        "type": "translate",
        "lv": "Сите доаѓаат од некој пријател или од учителот.",
-       "en": "Everyone is coming from a friend's house or from the teacher's house.",
+       "en": "They are all coming from a friend's house or from the teacher's house.",
        "also": [
-        "Everyone is coming from a friend's or the teacher's house."
+        "They're all coming from a friend's house or from the teacher's house.",
+        "Everyone is coming from a friend's house or from the teacher's house."
        ]
       }
      ]

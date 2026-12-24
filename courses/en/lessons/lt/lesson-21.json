@@ -107,8 +107,8 @@
       },
       {
        "id": "d.20",
-       "en": "She is taking the milk.",
-       "lv": "Ji paima pieną."
+       "en": "She is fetching the milk.",
+       "lv": "Ji atneša pieną."
       },
       {
        "id": "d.21",
@@ -329,9 +329,9 @@
       },
       {
        "id": "v.33",
-       "en": "arrive",
-       "lv": "atvykti, ateiti",
-       "ipa": "eRAIV"
+       "en": "take off",
+       "lv": "nuimti",
+       "ipa": "teik of"
       }
      ]
     }
@@ -592,7 +592,7 @@
       },
       {
        "id": "i.4",
-       "lv": "Žodžiuose *climb* (klaim), *find* (faind) ir *arrive* (eRAIV) raidė i skamba kaip ai."
+       "lv": "Žodžiuose *climb* (klaim) ir *find* (faind) raidė i skamba kaip ai."
       },
       {
        "id": "i.5",
@@ -824,9 +824,10 @@
        "id": "t.14",
        "type": "translate",
        "lv": "Visi ateina iš draugo arba iš mokytojo.",
-       "en": "Everyone is coming from a friend's house or from the teacher's house.",
+       "en": "They are all coming from a friend's house or from the teacher's house.",
        "also": [
-        "Everyone is coming from a friend's or the teacher's house."
+        "They're all coming from a friend's house or from the teacher's house.",
+        "Everyone is coming from a friend's house or from the teacher's house."
        ]
       }
      ]

@@ -42,8 +42,8 @@
       },
       {
        "id": "d.7",
-       "en": "He opens the penknife.",
-       "lv": "Ta teeb taskunoa lahti."
+       "en": "He opens the knife.",
+       "lv": "Ta teeb noa lahti."
       },
       {
        "id": "d.8",
@@ -57,8 +57,8 @@
       },
       {
        "id": "d.10",
-       "en": "He puts down the penknife.",
-       "lv": "Ta paneb taskunoa maha."
+       "en": "He puts down the knife.",
+       "lv": "Ta paneb noa maha."
       },
       {
        "id": "d.11",
@@ -214,12 +214,6 @@
        "en": "open",
        "lv": "avama, lahti tegema",
        "ipa": "OUpen"
-      },
-      {
-       "id": "v.7",
-       "en": "the penknife",
-       "lv": "taskunuga",
-       "ipa": "dhe PENnaif"
       },
       {
        "id": "v.8",
@@ -400,6 +394,12 @@
        "en": "all",
        "lv": "kõik",
        "ipa": "ool"
+      },
+      {
+       "id": "v.38",
+       "en": "these are",
+       "lv": "need on",
+       "ipa": "dhiiz aa"
       }
      ]
     }

@@ -19,7 +19,7 @@ r d.15 | Many people live in the flats. | Dzīvokļos dzīvo daudz cilvēku.
 r d.16 | All the people work. | Visi cilvēki strādā.
 r d.17 | All the people have to work. | Visiem cilvēkiem jāstrādā.
 r d.18 | We live on the third floor. | Mēs dzīvojam ceturtajā stāvā.
-r d.19 | I have to carry the firewood up to the third floor. | Man jānes malka uz ceturto stāvu.
+r d.19 | I have to carry the firewood to the third floor. | Man jānes malka uz ceturto stāvu.
 r d.20 | I am carrying the firewood to the kitchen. | Es nesu malku uz virtuvi.
 r d.21 | I am putting the firewood into the stove. | Es lieku malku krāsnī.
 r d.22 | I am lighting the firewood. | Es aizdedzinu malku.
@@ -28,7 +28,7 @@ S vardini | Vārdiņi
 G
 r v.1 | the house | māja | dhe haus
 r v.2 | the floor | stāvs; grīda | dhe flō
-r v.3 | the stone wall | mūris | dhe stoun wōl
+r v.3 | the outside wall | mūris, ārsiena | dhe AUTsaid wōl
 r v.4 | the stone | akmens | dhe stoun
 r v.5 | the wood | koks (materiāls) | dhe wud
 r v.6 | the firewood | malka | dhe FAIewud
@@ -57,6 +57,9 @@ r v.28 | bright | spožs, gaišs | brait
 r v.29 | the door | durvis | dhe dō
 r v.30 | the window | logs | dhe WINdou
 r v.31 | the person, the people | cilvēks, cilvēki | dhe PĒsen, dhe PĪpl
+r v.32 | the inside wall | iekšējā siena | dhe INsaid wōl
+r v.33 | tall | augsts (par māju, koku) | tōl
+r v.34 | the third floor | ceturtais stāvs | dhe thēd flō
 S gramatika | Gramatika
 G Stāvs un dzīvoklis | g-stavs
 n g1.1 | Lielbritānijā pirmais stāvs ir *the ground floor*, bet *the first floor* ir mūsu otrais stāvs. Tāpēc „ceturtais stāvs” ir *the third floor*. ASV stāvus skaita tāpat kā latviski.
@@ -104,8 +107,8 @@ r g7.4 | we light | mēs aizdedzinām
 r g7.5 | you light | jūs aizdedzināt
 r g7.6 | they light | viņi / viņas aizdedzina
 G *carry* un *climb* | g-subir
-n g8.1 | *carry* — nest, *climb* — kāpt. Ja nes augšā, pieliek *up*. Pēc *he* un *she*: *he carries* (y → ies), *he climbs*.
-r g8.2 | I am carrying the firewood up to the third floor. | Es nesu malku uz ceturto stāvu.
+n g8.1 | *carry* — nest, *climb* — kāpt. Pēc *he* un *she*: *he carries* (y → ies), *he climbs*.
+r g8.2 | I am carrying the firewood to the third floor. | Es nesu malku uz ceturto stāvu.
 r g8.3 | The chimney sweep is climbing onto the roof. | Skursteņslaucītājs kāpj uz jumta.
 S izruna | Izruna
 G
@@ -131,7 +134,7 @@ f f.11 | This man is crossing ... bridge. | This man is crossing the bridge.
 f f.12 | That man is standing under ... bridge. | That man is standing under the bridge.
 f f.13 | There is a mirror ... the wall. | There is a mirror on the wall.
 f f.14 | The brother is putting the vase in front ... the mirror. | The brother is putting the vase in front of the mirror.
-f f.15 | The child likes running ... the street. | The child likes running into the street.
+f f.15 | The child likes going ... the street. | The child likes going into the street.
 f f.16 | The child likes playing ... the street. | The child likes playing in the street.
 f f.17 | The child likes playing ... the garden. | The child likes playing in the garden.
 S partulko | Pārtulko | Pasaki angliski. Kartītē pēc tam redzama atbilde.

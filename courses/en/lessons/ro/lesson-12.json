@@ -131,12 +131,6 @@
     {
      "items": [
       {
-       "id": "v.1",
-       "en": "be called",
-       "lv": "a se numi",
-       "ipa": "bi: ko:ld"
-      },
-      {
        "id": "v.2",
        "en": "what is your name?",
        "lv": "cum te cheamă?",
@@ -321,6 +315,36 @@
        "en": "the son, the daughter",
        "lv": "fiu, fiică",
        "ipa": "dhă san, dhă DO:ta"
+      },
+      {
+       "id": "v.33",
+       "en": "your",
+       "lv": "tău, ta; vostru, voastră; dumneavoastră",
+       "ipa": "io:"
+      },
+      {
+       "id": "v.34",
+       "en": "his",
+       "lv": "lui (al unui bărbat)",
+       "ipa": "hiz"
+      },
+      {
+       "id": "v.35",
+       "en": "her",
+       "lv": "ei (al unei femei)",
+       "ipa": "hă:"
+      },
+      {
+       "id": "v.36",
+       "en": "their",
+       "lv": "lor (al mai multor persoane)",
+       "ipa": "dhe-a"
+      },
+      {
+       "id": "v.37",
+       "en": "what colour is it?",
+       "lv": "ce culoare are?",
+       "ipa": "uot KALă iz it"
       }
      ]
     }

@@ -102,7 +102,7 @@
       },
       {
        "id": "d.19",
-       "en": "I have to carry the firewood up to the third floor.",
+       "en": "I have to carry the firewood to the third floor.",
        "lv": "Fel kell vinnem a tűzifát a harmadik emeletre."
       },
       {
@@ -149,9 +149,9 @@
       },
       {
        "id": "v.3",
-       "en": "the stone wall",
-       "lv": "a kőfal",
-       "ipa": "dhe sztoun wól"
+       "en": "the outside wall",
+       "lv": "a kőfal, a külső fal",
+       "ipa": "dhe ÁUTszájd wól"
       },
       {
        "id": "v.4",
@@ -320,6 +320,24 @@
        "en": "the person, the people",
        "lv": "az ember, az emberek",
        "ipa": "dhe PŐszen, dhe PÍpl"
+      },
+      {
+       "id": "v.32",
+       "en": "the inside wall",
+       "lv": "a belső fal",
+       "ipa": "dhe INszájd wól"
+      },
+      {
+       "id": "v.33",
+       "en": "tall",
+       "lv": "magas (házról, fáról)",
+       "ipa": "tól"
+      },
+      {
+       "id": "v.34",
+       "en": "the third floor",
+       "lv": "a harmadik emelet",
+       "ipa": "dhe thőd fló"
       }
      ]
     }
@@ -558,11 +576,11 @@
      "items": [
       {
        "id": "g8.1",
-       "lv": "*carry* — vinni, *climb* — mászni, felmenni. Ha felfelé viszünk valamit, hozzátesszük: *up*. A *he* és *she* után: *he carries* (y → ies), *he climbs*."
+       "lv": "*carry* — vinni, *climb* — mászni, felmenni. A *he* és *she* után: *he carries* (y → ies), *he climbs*."
       },
       {
        "id": "g8.2",
-       "en": "I am carrying the firewood up to the third floor.",
+       "en": "I am carrying the firewood to the third floor.",
        "lv": "Felviszem a tűzifát a harmadik emeletre."
       },
       {
@@ -703,8 +721,8 @@
       {
        "id": "f.15",
        "type": "fill",
-       "en": "The child likes running ... the street.",
-       "answer": "The child likes running into the street."
+       "en": "The child likes going ... the street.",
+       "answer": "The child likes going into the street."
       },
       {
        "id": "f.16",

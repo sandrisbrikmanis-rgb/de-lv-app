@@ -42,8 +42,8 @@
       },
       {
        "id": "d.7",
-       "en": "He opens the penknife.",
-       "lv": "Hie mécht d’Täschemesser op."
+       "en": "He opens the knife.",
+       "lv": "Hie mécht d’Messer op."
       },
       {
        "id": "d.8",
@@ -57,8 +57,8 @@
       },
       {
        "id": "d.10",
-       "en": "He puts down the penknife.",
-       "lv": "Hie leet d’Täschemesser of."
+       "en": "He puts down the knife.",
+       "lv": "Hie leet d’Messer of."
       },
       {
        "id": "d.11",
@@ -214,12 +214,6 @@
        "en": "open",
        "lv": "opmaachen",
        "ipa": "OUpën"
-      },
-      {
-       "id": "v.7",
-       "en": "the penknife",
-       "lv": "d’Täschemesser",
-       "ipa": "dhë PÉNnaif"
       },
       {
        "id": "v.8",
@@ -400,6 +394,12 @@
        "en": "all",
        "lv": "all",
        "ipa": "ool"
+      },
+      {
+       "id": "v.38",
+       "en": "these are",
+       "lv": "dat sinn",
+       "ipa": "dhiis aa"
       }
      ]
     }

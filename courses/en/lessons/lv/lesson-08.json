@@ -12,8 +12,8 @@
      "items": [
       {
        "id": "d.1",
-       "en": "The teacher comes in. All the pupils stand up and greet the teacher. They say, “Good morning, sir!”",
-       "lv": "Skolotājs ienāk. Visi skolnieki pieceļas un sveicina skolotāju. Viņi saka: „Labrīt, skolotāja kungs!”"
+       "en": "The teacher comes. All the pupils stand up and greet the teacher. They say, “Good morning, sir!”",
+       "lv": "Skolotājs nāk. Visi skolnieki pieceļas un sveicina skolotāju. Viņi saka: „Labrīt, skolotāja kungs!”"
       },
       {
        "id": "d.2",
@@ -27,7 +27,7 @@
       },
       {
        "id": "d.4",
-       "en": "The teacher asks the pupils questions, but Paul speaks very quietly.",
+       "en": "The teacher asks the pupils, but Paul speaks very quietly.",
        "lv": "Skolotājs jautā skolniekiem, bet Pols runā ļoti klusi."
       },
       {
@@ -112,7 +112,7 @@
       },
       {
        "id": "d.21",
-       "lv": "Ja stāsta par notikumiem, kas notiek cits pēc cita, lieto parasto tagadni: *The teacher comes in. The pupils stand up.* Pie *now* — tagad — ir forma ar -ing: *Now Paul is speaking loudly.*"
+       "lv": "Ja stāsta par notikumiem, kas notiek cits pēc cita, lieto parasto tagadni: *The teacher comes. The pupils stand up.* Pie *now* — tagad — ir forma ar -ing: *Now Paul is speaking loudly.*"
       }
      ]
     }
@@ -343,6 +343,12 @@
        "en": "the shoemaker",
        "lv": "kurpnieks",
        "ipa": "dhe ŠŪmeika"
+      },
+      {
+       "id": "v.37",
+       "en": "the young woman",
+       "lv": "jauniete, jauna sieviete",
+       "ipa": "dhe jang WUmen"
       }
      ]
     }
@@ -580,8 +586,8 @@
       {
        "id": "f.3",
        "type": "fill",
-       "en": "The boy ... the girl.",
-       "answer": "The boy greets the girl."
+       "en": "The child ... the girl.",
+       "answer": "The child greets the girl."
       },
       {
        "id": "f.4",
@@ -728,21 +734,21 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "Vai tu atvēri logu?",
-       "en": "Did you open the window?",
+       "lv": "Vai tu atver logu?",
+       "en": "Are you opening the window?",
        "also": [
-        "Have you opened the window?"
+        "Do you open the window?"
        ]
       },
       {
        "id": "t.7",
        "type": "translate",
-       "lv": "Nē, es neatvēru logu.",
-       "en": "No, I did not open the window.",
+       "lv": "Nē, es neatveru logu.",
+       "en": "No, I am not opening the window.",
        "also": [
-        "No, I didn't open the window.",
-        "No, I have not opened the window.",
-        "No, I haven't opened the window."
+        "No, I'm not opening the window.",
+        "No, I do not open the window.",
+        "No, I don't open the window."
        ]
       },
       {

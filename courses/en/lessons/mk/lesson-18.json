@@ -768,9 +768,10 @@
        "id": "t.9",
        "type": "translate",
        "lv": "Тие наоѓаат многу бобинки во шумата.",
-       "en": "They are finding a lot of berries in the forest.",
+       "en": "They are finding many berries in the forest.",
        "also": [
-        "They're finding a lot of berries in the forest.",
+        "They're finding many berries in the forest.",
+        "They are finding a lot of berries in the forest.",
         "They find a lot of berries in the forest.",
         "They find many berries in the forest."
        ]
@@ -779,18 +780,18 @@
        "id": "t.10",
        "type": "translate",
        "lv": "Мајката ја става кошницата на орманот.",
-       "en": "The mother is putting the basket on top of the wardrobe.",
+       "en": "The mother is putting the basket on the wardrobe.",
        "also": [
-        "The mother is putting the basket on the wardrobe."
+        "The mother is putting the basket on top of the wardrobe."
        ]
       },
       {
        "id": "t.11",
        "type": "translate",
        "lv": "Кошницата стои на орманот.",
-       "en": "The basket is on top of the wardrobe.",
+       "en": "The basket is on the wardrobe.",
        "also": [
-        "The basket is on the wardrobe."
+        "The basket is on top of the wardrobe."
        ]
       },
       {

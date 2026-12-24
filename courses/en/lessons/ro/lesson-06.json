@@ -42,8 +42,8 @@
       },
       {
        "id": "d.7",
-       "en": "He opens the penknife.",
-       "lv": "El deschide briceagul."
+       "en": "He opens the knife.",
+       "lv": "El deschide cuțitul."
       },
       {
        "id": "d.8",
@@ -57,8 +57,8 @@
       },
       {
        "id": "d.10",
-       "en": "He puts down the penknife.",
-       "lv": "El pune jos briceagul."
+       "en": "He puts down the knife.",
+       "lv": "El pune jos cuțitul."
       },
       {
        "id": "d.11",
@@ -214,12 +214,6 @@
        "en": "open",
        "lv": "a deschide",
        "ipa": "OUpăn"
-      },
-      {
-       "id": "v.7",
-       "en": "the penknife",
-       "lv": "briceag",
-       "ipa": "dhă PENnaif"
       },
       {
        "id": "v.8",
@@ -400,6 +394,12 @@
        "en": "all",
        "lv": "toți, toate",
        "ipa": "o:l"
+      },
+      {
+       "id": "v.38",
+       "en": "these are",
+       "lv": "aceștia sunt, acestea sunt",
+       "ipa": "dhi:z a:"
       }
      ]
     }

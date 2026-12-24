@@ -131,12 +131,6 @@
     {
      "items": [
       {
-       "id": "v.1",
-       "en": "be called",
-       "lv": "volať sa",
-       "ipa": "bí kóld"
-      },
-      {
        "id": "v.2",
        "en": "what is your name?",
        "lv": "ako sa voláš?",
@@ -321,6 +315,36 @@
        "en": "the son, the daughter",
        "lv": "syn, dcéra",
        "ipa": "dhe san, dhe DÓta"
+      },
+      {
+       "id": "v.33",
+       "en": "your",
+       "lv": "tvoj, tvoja; váš, vaša; Váš, Vaša",
+       "ipa": "jó"
+      },
+      {
+       "id": "v.34",
+       "en": "his",
+       "lv": "jeho (muža)",
+       "ipa": "hiz"
+      },
+      {
+       "id": "v.35",
+       "en": "her",
+       "lv": "jej (patriaci žene)",
+       "ipa": "hé"
+      },
+      {
+       "id": "v.36",
+       "en": "their",
+       "lv": "ich (patriaci im)",
+       "ipa": "dhea"
+      },
+      {
+       "id": "v.37",
+       "en": "what colour is it?",
+       "lv": "akej je to farby?",
+       "ipa": "wot KALe iz it"
       }
      ]
     }

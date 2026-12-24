@@ -52,7 +52,7 @@
       },
       {
        "id": "d.9",
-       "en": "Fred, do you see the apples over there?",
+       "en": "Fred, do you see the apples there?",
        "lv": "Fred, ali vidiš tam jabolka?"
       },
       {
@@ -122,7 +122,7 @@
       },
       {
        "id": "d.23",
-       "en": "Mrs Miller, please eat an apple too!",
+       "en": "Mrs Miller, please also eat an apple!",
        "lv": "Gospa Miller, prosim, pojejte tudi vi jabolko!"
       },
       {
@@ -408,6 +408,18 @@
        "en": "taste",
        "lv": "imeti okus (o hrani)",
        "ipa": "tejst"
+      },
+      {
+       "id": "v.45",
+       "en": "Mum",
+       "lv": "mama",
+       "ipa": "mam"
+      },
+      {
+       "id": "v.46",
+       "en": "taste good",
+       "lv": "imeti dober okus",
+       "ipa": "tejst gud"
       }
      ]
     }

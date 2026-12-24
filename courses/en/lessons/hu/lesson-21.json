@@ -107,8 +107,8 @@
       },
       {
        "id": "d.20",
-       "en": "She is taking the milk.",
-       "lv": "Elveszi a tejet."
+       "en": "She is fetching the milk.",
+       "lv": "Hozza a tejet."
       },
       {
        "id": "d.21",
@@ -329,9 +329,9 @@
       },
       {
        "id": "v.33",
-       "en": "arrive",
-       "lv": "megérkezni, odaérni",
-       "ipa": "eRÁJV"
+       "en": "take off",
+       "lv": "levenni",
+       "ipa": "tejk of"
       }
      ]
     }
@@ -592,7 +592,7 @@
       },
       {
        "id": "i.4",
-       "lv": "A *climb* (klájm), *find* (fájnd) és *arrive* (eRÁJV) szóban az i betű áj-nak hangzik."
+       "lv": "A *climb* (klájm) és a *find* (fájnd) szóban az i betű áj-nak hangzik."
       },
       {
        "id": "i.5",
@@ -824,9 +824,10 @@
        "id": "t.14",
        "type": "translate",
        "lv": "Mindenki egy baráttól vagy a tanártól jön.",
-       "en": "Everyone is coming from a friend's house or from the teacher's house.",
+       "en": "They are all coming from a friend's house or from the teacher's house.",
        "also": [
-        "Everyone is coming from a friend's or the teacher's house."
+        "They're all coming from a friend's house or from the teacher's house.",
+        "Everyone is coming from a friend's house or from the teacher's house."
        ]
       }
      ]
