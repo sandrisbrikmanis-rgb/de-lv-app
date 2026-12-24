@@ -1,0 +1,347 @@
+{
+ "id": "pageAdjectivePlace",
+ "title": "Oblik i mjesto pridjeva",
+ "subtitle": "un buen libro, un viejo amigo",
+ "intro": "U španskom pridjev obično stoji iza imenice. Neke riječi ispred imenice postaju kraće, a kod nekih od mjesta zavisi značenje.",
+ "sections": [
+  {
+   "title": "Kratak pregled",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo un coche rojo.",
+       "Imam crven auto."
+      ],
+      [
+       "Pablo es un buen amigo.",
+       "Pablo je dobar prijatelj."
+      ],
+      [
+       "Pablo es un viejo amigo.",
+       "Pablo je stari prijatelj. (dugogodišnji)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguno, alguna",
+       "neki, neka"
+      ],
+      [
+       "cualquiera",
+       "bilo koji, bilo koja"
+      ],
+      [
+       "nuevo, nueva",
+       "nov, nova"
+      ],
+      [
+       "viejo, vieja",
+       "star, stara"
+      ],
+      [
+       "solo, sola",
+       "sam, sama"
+      ],
+      [
+       "comprar",
+       "kupiti, kupovati"
+      ],
+      [
+       "pobre",
+       "siromašan; jadan"
+      ],
+      [
+       "el dinero",
+       "novac"
+      ],
+      [
+       "el pintor",
+       "slikar"
+      ],
+      [
+       "la camisa",
+       "košulja"
+      ],
+      [
+       "la idea",
+       "ideja, zamisao"
+      ],
+      [
+       "el mes",
+       "mjesec (u godini)"
+      ],
+      [
+       "enero",
+       "januar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kratki oblik: *buen*, *algún*, *gran*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ove riječi gube *-o* neposredno ispred imenice muškog roda u jednini. *ningún*, *primer* i *tercer* već znaš."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*bueno → un buen día*",
+       "dobar dan (ne pozdrav)",
+       "ali *una buena idea*"
+      ],
+      [
+       "*malo → un mal día*",
+       "loš dan",
+       "ali *una mala idea*"
+      ],
+      [
+       "*alguno → algún libro*",
+       "neka knjiga",
+       "ali *alguna casa*"
+      ],
+      [
+       "*ninguno → ningún libro*",
+       "nijedna knjiga",
+       "ali *ninguna casa*"
+      ],
+      [
+       "*primero → el primer día*",
+       "prvi dan",
+       "ali *la primera casa*"
+      ],
+      [
+       "*tercero → el tercer día*",
+       "treći dan",
+       "ali *la tercera casa*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dvije riječi su kraće ispred imenica oba roda u jednini:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*grande → un gran pintor, una gran idea*",
+       "veliki slikar, sjajna ideja"
+      ],
+      [
+       "*cualquiera → cualquier día, cualquier casa*",
+       "bilo koji dan, bilo koja kuća"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy es un mal día.",
+       "Danas je loš dan."
+      ],
+      [
+       "¿Hay algún libro en la mesa?",
+       "Ima li na stolu neka knjiga?"
+      ],
+      [
+       "Enero es el primer mes del año.",
+       "Januar je prvi mjesec u godini."
+      ],
+      [
+       "Puedes venir cualquier día.",
+       "Možeš doći bilo koji dan."
+      ],
+      [
+       "¿Qué lápiz quieres? — Cualquiera.",
+       "Koju olovku želiš? — Bilo koju."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U posljednjem odgovoru nema imenice, zato stoji puni oblik *cualquiera*. I u množini je oblik pun: *buenos amigos*, *grandes ideas*."
+    }
+   ]
+  },
+  {
+   "title": "Uobičajeno mjesto — iza imenice",
+   "b": [
+    {
+     "t": "text",
+     "s": "Iza imenice obično stoje pridjevi koji označavaju boju, oblik ili veličinu. *bueno* i *malo* često stoje i ispred nje."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis compra una camisa blanca.",
+       "Luis kupuje bijelu košulju."
+      ],
+      [
+       "María tiene una mochila pequeña.",
+       "María ima malu torbu."
+      ],
+      [
+       "Es una buena idea.",
+       "To je dobra ideja."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mjesto može promijeniti značenje",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*un viejo amigo*",
+       "stari, dugogodišnji prijatelj",
+       "prijateljstvo dugo traje"
+      ],
+      [
+       "*un amigo viejo*",
+       "star prijatelj",
+       "ima mnogo godina"
+      ],
+      [
+       "*un pobre hombre*",
+       "jadan čovjek",
+       "žao nam ga je"
+      ],
+      [
+       "*un hombre pobre*",
+       "siromašan čovjek",
+       "nema novca"
+      ],
+      [
+       "*un gran hombre*",
+       "veliki, izuzetan čovjek",
+       "po svojim djelima"
+      ],
+      [
+       "*un hombre grande*",
+       "krupan muškarac",
+       "po tjelesnoj veličini"
+      ],
+      [
+       "*mi nuevo coche*",
+       "moj novi auto",
+       "drugi, ne onaj raniji; može biti i polovan"
+      ],
+      [
+       "*un coche nuevo*",
+       "nov auto",
+       "obično: potpuno nov, nekorišten"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana es una vieja amiga de mi madre.",
+       "Ana je stara prijateljica moje majke. (dugogodišnja)"
+      ],
+      [
+       "El abuelo tiene un amigo muy viejo.",
+       "Djed ima vrlo starog prijatelja. (prijatelj ima mnogo godina)"
+      ],
+      [
+       "El pobre hombre está enfermo.",
+       "Jadni čovjek je bolestan. (žao nam ga je)"
+      ],
+      [
+       "Es un hombre pobre, no tiene dinero.",
+       "On je siromašan čovjek, nema novca."
+      ],
+      [
+       "Goya es un gran pintor.",
+       "Goya je veliki slikar."
+      ],
+      [
+       "Mario es un hombre grande.",
+       "Mario je krupan muškarac."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "To nije strogo pravilo: ponekad značenje pokazuje tek ostatak rečenice. Na primjer, *una gran ciudad* može biti i sjajan i velik grad."
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "U bosanskom se kaže „crveni cvijet“, a u španskom *una flor roja*, a ne *una roja flor*."
+    },
+    {
+     "t": "text",
+     "s": "Kratki oblik se koristi samo ispred imenice: *un buen libro*, ali *El libro es bueno.* — Knjiga je dobra."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Imam crnog psa.",
+       "Tengo un perro negro."
+      ],
+      [
+       "Danas je dobar dan. (pridjev ispred imenice)",
+       "Hoy es un buen día."
+      ],
+      [
+       "Imaš li neku olovku? (kratki oblik od *alguno*)",
+       "¿Tienes algún lápiz?"
+      ],
+      [
+       "Možeš uzeti bilo koju knjigu. (s *coger*)",
+       "Puedes coger cualquier libro."
+      ],
+      [
+       "Danas je treći dan.",
+       "Hoy es el tercer día."
+      ],
+      [
+       "Luis i Pablo su stari prijatelji. (prijateljstvo dugo traje)",
+       "Luis y Pablo son viejos amigos."
+      ],
+      [
+       "Madrid je velik grad. (pridjev iza imenice)",
+       "Madrid es una ciudad grande."
+      ],
+      [
+       "Jadna žena je sama. (žao nam je)",
+       "La pobre mujer está sola."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon 20. lekcije"
+}
