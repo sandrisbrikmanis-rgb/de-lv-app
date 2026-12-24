@@ -293,7 +293,7 @@
   ],
   "important": [
    "İyileşmek, se ile recuperarse demektir: Ya me he recuperado.",
-   "Bir sınavı ilk seferde geçmek aprobar demektir, recuperar değil."
+   "Bir sınavı ilk seferde geçmek için aprobar denir, recuperar değil."
   ],
   "sectionAccents": {
    "explanation": [
@@ -510,8 +510,8 @@
    "Al final „sonunda, neticede” anlamına da gelebilir: Al final no vino. — Sonunda gelmedi."
   ],
   "important": [
-   "Filmin sonu el final demektir, „la final” değil.",
-   "Bir yarışmanın finali la final demektir, „el final” değil."
+   "Filmin sonu için el final denir, „la final” değil.",
+   "Bir yarışmanın finali için la final denir, „el final” değil."
   ],
   "sectionAccents": {
    "explanation": [
@@ -743,7 +743,7 @@
   ],
   "important": [
    "el recurso ile el curso sözcüklerini karıştırma: el curso kurs ya da öğretim yılı demektir.",
-   "Temizlik maddesi el recurso değildir. Ona el producto de limpieza denir."
+   "Ulaşım aracı gibi bir araç el recurso değildir. Ona el medio denir: el medio de transporte."
   ],
   "sectionAccents": {
    "explanation": [
@@ -909,7 +909,8 @@
     {
      "blue": [
       "el recurso",
-      "el producto de limpieza"
+      "el medio",
+      "el medio de transporte"
      ]
     }
    ]
@@ -1188,7 +1189,7 @@
    },
    {
     "word": "el modelo",
-    "meaning": "model",
+    "meaning": "model; örnek",
     "example": "Este modelo es más barato. – Bu model daha ucuz."
    }
   ],
@@ -1197,7 +1198,7 @@
    "Sözcüğün içinde ejemplo gizlidir: örnek bir insan başkalarına iyi model olur."
   ],
   "important": [
-   "Bir şeyi açıklamak için verilen örnek el ejemplo demektir, el ejemplar değil: por ejemplo — örneğin.",
+   "Bir şeyi açıklamak için verilen örnek için el ejemplo denir, el ejemplar değil: por ejemplo — örneğin.",
    "Dişilde sonek değişmez: una madre ejemplar, „ejemplara” değil."
   ],
   "sectionAccents": {
@@ -1320,7 +1321,8 @@
      },
      "meaning": {
       "purple": [
-       "model"
+       "model",
+       "örnek"
       ]
      }
     }
@@ -1423,7 +1425,7 @@
    "İki anlamı tek bir düşünce birleştirir: görünmeyen şey görünür olur."
   ],
   "important": [
-   "Yeni bir ülkeyi ya da ilacı keşfetmek descubrir demektir. Revelar ise başkalarının bilmediği bir şeyi onlara söylemektir.",
+   "Yeni bir ülkeyi ya da ilacı keşfetmek için descubrir denir. Revelar ise başkalarının bilmediği bir şeyi onlara söylemektir.",
    "revelar ile rebelarse fiillerini karıştırma: rebelarse birine karşı ayaklanmak demektir."
   ],
   "sectionAccents": {
@@ -1879,7 +1881,7 @@
   ],
   "important": [
    "Büyük harfle yazılan La Liga genellikle İspanya’nın en üst futbol ligidir.",
-   "Kupa turnuvası la copa demektir, la liga değil: bunlar iki ayrı yarışmadır."
+   "Kupa turnuvası için la copa denir, la liga değil: bunlar iki ayrı yarışmadır."
   ],
   "sectionAccents": {
    "explanation": [
@@ -2104,7 +2106,7 @@
   ],
   "important": [
    "Kapı ve pencere için destapar kullanılmaz. Orada abrir gerekir.",
-   "Gece uykuda kendi üstünü açmak destaparse demektir: El niño se destapa mucho."
+   "Gece uykuda kendi üstünü açmak için destaparse denir: El niño se destapa mucho."
   ],
   "sectionAccents": {
    "explanation": [
@@ -2334,7 +2336,7 @@
    "Los animales de compañía evcil hayvanlar demektir: insana eşlik ederler."
   ],
   "important": [
-   "Bir ülkedeki bütün insanlar, yani toplum la sociedad demektir, la compañía değil.",
+   "Bir ülkedeki bütün insanlar, yani toplum için la sociedad denir, la compañía değil.",
    "i üzerindeki vurgu işareti zorunludur: compañía, „compañia” değil."
   ],
   "sectionAccents": {
@@ -3228,7 +3230,7 @@
   ],
   "tip": [
    "Formlarda ve boş zaman konuşmalarında uğraş, tarihte ve savaş haberlerinde işgal demektir.",
-   "Temelinde ocupar fiili vardır: zamanı, yeri ya da toprağı doldurmak, kaplamak."
+   "Temelinde ocupar fiili vardır: zamanı doldurmak, yeri kaplamak ya da toprağı işgal etmek."
   ],
   "important": [
    "„Ne iş yapıyorsun?” günlük dilde ¿A qué te dedicas? diye sorulur. Ocupación sözcüğünü genellikle formlarda görürsün.",
@@ -3369,6 +3371,9 @@
     {
      "blue": [
       "ocupar"
+     ],
+     "purple": [
+      "işgal"
      ]
     }
    ],
@@ -3669,11 +3674,11 @@
    }
   ],
   "tip": [
-   "Bir isimden sonra (centro, calle, relación) ticari demektir. Artikelle ya da insandan söz ederken ser fiilinden sonra satış temsilcisi anlamına gelir.",
+   "Bir isimden sonra (centro, calle, relación) ticari ya da alışveriş anlamındadır. Artikelle ya da insandan söz ederken ser fiilinden sonra satış temsilcisi anlamına gelir.",
    "Una película comercial geniş kitleler için, kâr amacıyla yapılmış film demektir."
   ],
   "important": [
-   "Televizyon reklamı İspanya’da el anuncio demektir, „el comercial” değil.",
+   "Televizyon reklamı İspanya’da için el anuncio denir, „el comercial” değil.",
    "Mağazadaki satıcı el vendedor ya da el dependiente demektir. El comercial ise genellikle müşterilere kendisi gider."
   ],
   "sectionAccents": {
@@ -3684,7 +3689,8 @@
       "un centro comercial"
      ],
      "purple": [
-      "ticari"
+      "ticari",
+      "alışveriş"
      ]
     },
     {
@@ -3814,6 +3820,7 @@
      ],
      "purple": [
       "ticari",
+      "alışveriş",
       "satış temsilcisi"
      ]
     },
@@ -3898,7 +3905,7 @@
   ],
   "important": [
    "Toplantının gündemi için daha kesin ifade el orden del día olur.",
-   "Duyguların yazıldığı günlük el diario demektir, la agenda değil."
+   "Duyguların yazıldığı günlük için el diario denir, la agenda değil."
   ],
   "sectionAccents": {
    "explanation": [
@@ -4121,7 +4128,7 @@
    "Sözcük geçmişi çağrıştırsa da pasado mañana öbür gün demektir."
   ],
   "important": [
-   "„Geçen yıl” el año pasado demektir; el ile ve en olmadan söylenir: „en año pasado” değil.",
+   "„Geçen yıl” için el año pasado denir; el ile ve en olmadan söylenir: „en año pasado” değil.",
    "Bir yıl önce hace un año, geçen yıl ise el año pasado demektir."
   ],
   "sectionAccents": {
@@ -4361,7 +4368,7 @@
    "İki şeyi birbirinden ayırt etmek için: discriminar entre lo bueno y lo malo."
   ],
   "important": [
-   "Günlük dilde ayırt etmek distinguir demektir; discriminar bu anlamda bilimsel metinlerde geçer.",
+   "Günlük dilde ayırt etmek için distinguir denir; discriminar bu anlamda bilimsel metinlerde geçer.",
    "İnsan bildiren sözcüklerden önce a edatını unutma: discriminar a los extranjeros."
   ],
   "sectionAccents": {
@@ -4589,7 +4596,7 @@
   ],
   "important": [
    "La estatua yalnızca insanı ya da hayvanı gösteren heykeldir. Escultura soyut da olabilir.",
-   "Heykel yapan kişi el escultor demektir, „el esculturista” değil."
+   "Heykel yapan kişi için el escultor denir, „el esculturista” değil."
   ],
   "sectionAccents": {
    "explanation": [
@@ -4816,7 +4823,7 @@
   ],
   "important": [
    "Banka şubesine genellikle la sucursal denir, la delegación değil.",
-   "Bir şirketin merkez ofisi la sede demektir; la delegación yalnızca birimlerden biridir."
+   "Bir şirketin merkez ofisi için la sede denir; la delegación yalnızca birimlerden biridir."
   ],
   "sectionAccents": {
    "explanation": [
@@ -5260,7 +5267,7 @@
   ],
   "important": [
    "Criticar haklı bir eleştiri olabilir, descalificar ise kişinin kendisine saldırıdır.",
-   "Kaybedip elenmek ser eliminado demektir. Ser descalificado ise kural ihlalinin cezasıdır."
+   "Kaybedip elenmek için ser eliminado denir. Ser descalificado ise kural ihlalinin cezasıdır."
   ],
   "sectionAccents": {
    "explanation": [
@@ -6142,7 +6149,7 @@
    {
     "word": "el castigo",
     "meaning": "ceza (çocuğa, suçluya)",
-    "example": "El castigo fue demasiado duro. – Ceza çok ağırdı."
+    "example": "El castigo fue demasiado duro. – Ceza fazla ağırdı."
    },
    {
     "word": "el premio",
@@ -6155,7 +6162,7 @@
    "Neredeyse her zaman hoş olmayan bir şeydir; onay anlamına yalnızca hukuk metinlerinde rastlarsın."
   ],
   "important": [
-   "Hız yaptığı için kesilen para cezası günlük dilde la multa demektir.",
+   "Hız yaptığı için kesilen para cezası günlük dilde için la multa denir.",
    "Evde çocuğa verilen ceza un castigo olur, una sanción değil."
   ],
   "sectionAccents": {
@@ -6334,7 +6341,7 @@
   ],
   "explanation": [
    "Temel anlam: sancionar kural ihlali nedeniyle cezalandırmak demektir: para cezası kesmek, oynamayı yasaklamak.",
-   "Hukuk dilinde neredeyse tam tersidir: bir yasayı resmen onaylamak. İspanya’da yasaları kral onaylar; bunun fiili sanciona olur.",
+   "Hukuk dilinde neredeyse tam tersidir: bir yasayı resmen onaylamak. İspanya’da yasaları kral onaylar: sanciona.",
    "Fiil düzenlidir: sanciono, sancionas, sanciona."
   ],
   "examples": [
@@ -6352,7 +6359,7 @@
    },
    {
     "es": "Sancionaron al jugador con dos partidos.",
-    "lv": "Oyuncuyu iki maç men vererek cezalandırdılar."
+    "lv": "Oyuncuyu iki maçtan men ederek cezalandırdılar."
    },
    {
     "es": "El rey sancionó la nueva ley en junio.",
@@ -6399,7 +6406,8 @@
       "sanciona"
      ],
      "purple": [
-      "onaylamak"
+      "onaylamak",
+      "onaylar"
      ]
     },
     {
@@ -7065,8 +7073,8 @@
    "Kibarca şöyle sorulur: ¿Tiene algún inconveniente? — Bir itirazınız var mı?"
   ],
   "important": [
-   "Yoldaki somut engel el obstáculo demektir, el inconveniente değil.",
-   "Para ya da mal eksikliği la falta demektir: falta de dinero. Inconveniente ise bir şeyin kötü yanıdır."
+   "Yoldaki somut engel için el obstáculo denir, el inconveniente değil.",
+   "Para ya da mal eksikliği için la falta denir: falta de dinero. Inconveniente ise bir şeyin kötü yanıdır."
   ],
   "sectionAccents": {
    "explanation": [
@@ -7517,7 +7525,7 @@
    }
   ],
   "tip": [
-   "Büyük harfle anayasa, de ve bir kuruluş ile kuruluş, fuerte ya da delgada ile beden yapısı demektir.",
+   "Büyük harfle anayasa, de ve bir şirket ya da kurum adıyla kuruluş, fuerte ya da delgada ile beden yapısı demektir.",
    "İspanya’da el Día de la Constitución 6 Aralık’ta kutlanır."
   ],
   "important": [
@@ -8872,7 +8880,7 @@
    },
    {
     "es": "Llevó flores a su mujer a la maternidad.",
-    "lv": "Karısına doğumevine çiçek götürdü."
+    "lv": "Doğumevindeki karısına çiçek götürdü."
    },
    {
     "es": "En la ciudad hay dos maternidades.",
@@ -8901,7 +8909,7 @@
    "baja ile annelik (doğum izni), nacer en ile doğumevi anlamındadır."
   ],
   "important": [
-   "Maternidad hamilelik demek değildir. Hamilelik el embarazo demektir.",
+   "Maternidad hamilelik demek değildir. Hamilelik için el embarazo denir.",
    "-dad ile biten bütün sözcükler gibi bu da İspanyolcada dişildir: la maternidad, la ciudad."
   ],
   "sectionAccents": {
@@ -8975,7 +8983,7 @@
      },
      "lv": {
       "purple": [
-       "doğumevine"
+       "Doğumevindeki"
       ]
      }
     },
@@ -9125,7 +9133,7 @@
   ],
   "important": [
    "al contrario ile en cambio ifadelerini karıştırma: al contrario söyleneni reddeder, en cambio iki şeyi karşılaştırır.",
-   "„Ben karşıyım” Estoy en contra demektir, „Estoy contrario” değil."
+   "„Ben karşıyım” için Estoy en contra denir, „Estoy contrario” değil."
   ],
   "sectionAccents": {
    "explanation": [
@@ -9352,7 +9360,7 @@
    "Türkçedeki „zirve” sözcüğü de iki anlamı taşır: en yüksek nokta ve en üst düzey yöneticilerin toplantısı."
   ],
   "important": [
-   "Sıradan bir iş toplantısı la reunión demektir, la cumbre değil.",
+   "Sıradan bir iş toplantısı için la reunión denir, la cumbre değil.",
    "Dağın zirvesine la cima da denir. Siyasetçilerin toplantısı için la cima kullanılmaz."
   ],
   "sectionAccents": {
@@ -9559,7 +9567,7 @@
    {
     "word": "la noche",
     "meaning": "akşam (hava karanlıkken); gece",
-    "example": "Cenamos a las diez de la noche. – Akşam yemeğini saat onda yiyoruz."
+    "example": "Cenamos a las diez de la noche. – Akşam yemeğini gece saat onda yiyoruz."
    },
    {
     "word": "la mañana",
@@ -9578,7 +9586,7 @@
   ],
   "important": [
    "İspanya’da la tarde uzun sürer, çoğu zaman akşam sekize ya da dokuza kadar.",
-   "„Öğleden sonra” por la tarde demektir, „en la tarde” değil."
+   "„Öğleden sonra” için por la tarde denir, „en la tarde” değil."
   ],
   "sectionAccents": {
    "explanation": [
@@ -10750,7 +10758,7 @@
   ],
   "important": [
    "El baño aynı zamanda banyo ya da tuvalet demektir: ¿Dónde está el baño?",
-   "„Yüzme biliyorum” Sé nadar demektir, „Sé bañarme” değil."
+   "„Yüzme biliyorum” için Sé nadar denir, „Sé bañarme” değil."
   ],
   "sectionAccents": {
    "explanation": [

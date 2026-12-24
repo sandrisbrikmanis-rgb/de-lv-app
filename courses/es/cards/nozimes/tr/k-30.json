@@ -2052,7 +2052,7 @@
   "explanation": [
    "Temel anlam: instancia İspanya'da bir kuruma verilen resmî yazılı dilekçe demektir.",
    "Yargıda ve yönetimde derece anlamına gelir: primera instancia — ilk derece.",
-   "Dilekçe vermek presentar una instancia demektir."
+   "Dilekçe vermek için presentar una instancia denir."
   ],
   "examples": [
    {
@@ -2099,7 +2099,7 @@
   ],
   "important": [
    "İş veya burs başvurusu genellikle la solicitud olur.",
-   "Boş form el formulario demektir; la instancia ise kuruma sunulan talebin kendisidir."
+   "Boş form için el formulario denir; la instancia ise kuruma sunulan talebin kendisidir."
   ],
   "sectionAccents": {
    "explanation": [
@@ -3431,7 +3431,7 @@
    },
    {
     "es": "La introducción de los billetes de euro fue en 2002.",
-    "lv": "Avro banknotlarının kullanıma sokulması 2002'de oldu."
+    "lv": "Avro banknotları 2002'de kullanıma sokuldu."
    },
    {
     "es": "Es un curso de introducción a la fotografía.",
@@ -3465,7 +3465,7 @@
   ],
   "tip": [
    "Kitap, konuşma veya kursta giriş, para, yasa veya teknolojide kullanıma sokma demektir.",
-   "Fiili introducir olur: kullanıma sokmak, içine koymak, veri girmek."
+   "Fiil olarak introducir kullanılır: kullanıma sokmak, içine koymak, veri girmek."
   ],
   "important": [
    "İnsanları tanıştırmak la introducción değil, la presentación olur.",
@@ -3520,7 +3520,7 @@
      },
      "lv": {
       "purple": [
-       "kullanıma sokulması"
+       "kullanıma sokuldu"
       ]
      }
     },
@@ -3642,8 +3642,8 @@
   ],
   "explanation": [
    "Temel anlam: apuesta ne olacağı üzerine girilen bahis, aynı zamanda ortaya konan para, yani bahis miktarı demektir.",
-   "Bahse girmek hacer una apuesta demektir. Tek bir bahis için tekil kullanılır: una apuesta.",
-   "Fiili apostar olur: apuesto, apuestas, apuesta."
+   "Bahse girmek için hacer una apuesta denir. Tek bir bahis için tekil kullanılır: una apuesta.",
+   "Fiil olarak apostar kullanılır: apuesto, apuestas, apuesta."
   ],
   "examples": [
    {
@@ -4145,7 +4145,7 @@
   ],
   "tip": [
    "İnsan, cilt veya a ile hassas, mejora, subida veya diferencia ile belirgin demektir.",
-   "Hassaslık la sensibilidad demektir."
+   "Hassaslık için la sensibilidad denir."
   ],
   "important": [
    "Sensible „mantıklı” demek değildir: mantıklı bir insan una persona sensata olur.",
@@ -5280,7 +5280,7 @@
   ],
   "tip": [
    "Yiyecek, krem veya yağ ile sürmek, a ve bir görevli ile rüşvet vermek demektir.",
-   "Aklında tutmak için şöyle düşün: çark yağla, dürüst olmayan memur ise parayla döner."
+   "Aklında tutmak için şöyle düşün: ekmeğe yağ sürülür, dürüst olmayan memurun eline ise gizlice para sıkıştırılır."
   ],
   "important": [
    "Resmî dilde ve haberlerde rüşvet vermek sobornar olur; untar konuşma dilidir.",
@@ -5422,7 +5422,11 @@
       "rüşvet vermek"
      ]
     },
-    {}
+    {
+     "purple": [
+      "sürülür"
+     ]
+    }
    ],
    "important": [
     {
@@ -7103,7 +7107,7 @@
   ],
   "tip": [
    "el veya pedir ile af, cümle başında tek başına „affedersiniz” demektir.",
-   "Fiili perdonar olur: Perdona — affedersin, Perdone — affedersiniz."
+   "Fiil olarak perdonar kullanılır: Perdona — affedersin, Perdone — affedersiniz."
   ],
   "important": [
    "„Af dilemek” artikelsiz söylenir: „pedir el perdón” değil, pedir perdón.",
@@ -8941,7 +8945,7 @@
   ],
   "tip": [
    "pagar ve euros ile ek ücret, periódico veya revista ile ek, vitamina ile gıda takviyesi demektir.",
-   "Fark ödemek pagar un suplemento, „ek ücretsiz” ise sin suplemento demektir."
+   "Ek ücret ödemek pagar un suplemento, „ek ücretsiz” ise sin suplemento demektir."
   ],
   "important": [
    "E-postaya eklenen dosya el suplemento değil, el archivo adjunto olur.",
@@ -9096,6 +9100,7 @@
       "sin suplemento"
      ],
      "purple": [
+      "Ek ücret",
       "ek ücretsiz"
      ]
     }

@@ -522,7 +522,7 @@
    "Saat söyleniyorsa öğle yemeğini düşün: la comida de las dos."
   ],
   "important": [
-   "Akşam yemeği la cena demektir, la comida değil.",
+   "Akşam yemeği için la cena denir, la comida değil.",
    "Menü la carta, menüdeki tek bir yemek ise el plato demektir."
   ],
   "sectionAccents": {
@@ -724,7 +724,7 @@
    },
    {
     "es": "En la carnicería siempre pido la vez.",
-    "lv": "Kasapta her zaman sıranın kimde olduğunu sorarım."
+    "lv": "Kasapta her zaman sıramın kimden sonra geldiğini sorarım."
    },
    {
     "es": "Te lo he dicho mil veces.",
@@ -753,7 +753,7 @@
    "Kuyrukta şu soruyu duyarsın: ¿Quién da la vez? — Son kim?"
   ],
   "important": [
-   "„Zamanım yok” No tengo tiempo demektir, „No tengo vez” değil.",
+   "„Zamanım yok” için No tengo tiempo denir, „No tengo vez” değil.",
    "Oyunda „sıra sende” te toca ya da es tu turno demektir, „es tu vez” değil."
   ],
   "sectionAccents": {
@@ -833,7 +833,7 @@
      },
      "lv": {
       "purple": [
-       "sıranın"
+       "sıramın"
       ]
      }
     },
@@ -981,8 +981,8 @@
    "¡Hombre! ünlemi şaşkınlık ya da sevinç bildirir: ¡Hombre, qué sorpresa!"
   ],
   "important": [
-   "„Kocam” mi marido demektir; hombre bu anlamda yalnızca konuşma dilinde kullanılır.",
-   "Kadınları da kastediyorsan „çok insan” mucha gente demektir, „muchos hombres” değil."
+   "„Kocam” için mi marido denir; hombre bu anlamda yalnızca konuşma dilinde kullanılır.",
+   "Kadınları da kastediyorsan „çok insan” için mucha gente denir, „muchos hombres” değil."
   ],
   "sectionAccents": {
    "explanation": [
@@ -1187,7 +1187,7 @@
    },
    {
     "es": "¿Algo más?",
-    "lv": "Başka bir şey daha?"
+    "lv": "Bir şey daha?"
    }
   ],
   "comparison": [
@@ -1675,7 +1675,7 @@
   ],
   "important": [
    "quiero que kalıbından sonra subjuntivo gelir: Quiero que vengas, „que vienes” değil.",
-   "„Sinemayı severim” Me gusta el cine demektir; „Quiero el cine” denmez."
+   "„Sinemayı severim” için Me gusta el cine denir; „Quiero el cine” denmez."
   ],
   "sectionAccents": {
    "explanation": [
@@ -1910,7 +1910,7 @@
    "Öbür gün pasado mañana, bu sabah ise esta mañana olur."
   ],
   "important": [
-   "„Günaydın” buenos días demektir, „buena mañana” değil.",
+   "„Günaydın” için buenos días denir, „buena mañana” değil.",
    "„Yarın görüşürüz!” artikelsiz söylenir: ¡Hasta mañana!"
   ],
   "sectionAccents": {
@@ -2606,7 +2606,7 @@
   ],
   "important": [
    "Birine telefon etmek llamar a ile söylenir: Llamo a Ana, „Llamo Ana” değil.",
-   "„Adım Ilze” Me llamo Ilze demektir, „Me llama Ilze” değil."
+   "„Adım Ilze” için Me llamo Ilze denir, „Me llama Ilze” değil."
   ],
   "sectionAccents": {
    "explanation": [
@@ -2782,7 +2782,7 @@
   ],
   "explanation": [
    "Temel anlam: vurgu işaretsiz si koşul bildirir: eğer, -se. no sé ve preguntar ile ise -ip -mediği anlamına gelir.",
-   "Koşul bir şeyin ne zaman gerçekleşeceğini gösterir: Si llueve, no salgo. İkinci anlam dolaylı bir soru başlatır: No sé si viene.",
+   "Eğer anlamında bir şeyin hangi koşulda gerçekleşeceğini gösterir: Si llueve, no salgo. İkinci anlam dolaylı bir soru başlatır: No sé si viene.",
    "Sözcük hiç değişmez ve kendi fiili olan bir yan cümle başlatır."
   ],
   "examples": [
@@ -2851,6 +2851,9 @@
      "blue": [
       "Si llueve, no salgo.",
       "No sé si viene."
+     ],
+     "purple": [
+      "Eğer"
      ]
     },
     {}
@@ -3012,7 +3015,7 @@
    },
    {
     "es": "Mi amiga tiene el papel principal en la obra.",
-    "lv": "Arkadaşım oyunda baş rolde."
+    "lv": "Arkadaşım oyunda başrolde."
    },
    {
     "es": "¿Tiene usted todos los papeles?",
@@ -3050,7 +3053,7 @@
   ],
   "important": [
    "Gazete el papel değil, el periódico demektir.",
-   "Günlük dilde „rol yapmak” hacer un papel olur, „jugar un rol” değil."
+   "Günlük dilde „rol oynamak” hacer un papel olur, „jugar un rol” değil."
   ],
   "sectionAccents": {
    "explanation": [
@@ -3104,7 +3107,7 @@
      },
      "lv": {
       "purple": [
-       "rolde"
+       "başrolde"
       ]
      }
     },
@@ -3521,7 +3524,7 @@
   ],
   "important": [
    "„probo” deme; doğrusu pruebo olur.",
-   "„Uyumaya çalışıyorum” Intento dormir demektir, „Pruebo dormir” değil."
+   "„Uyumaya çalışıyorum” için Intento dormir denir, „Pruebo dormir” değil."
   ],
   "sectionAccents": {
    "explanation": [
@@ -3747,7 +3750,7 @@
   ],
   "important": [
    "„la programa” deme; doğrusu el programa olur.",
-   "Yayın saatlerini gösteren televizyon akışı la programación demektir."
+   "Yayın saatlerini gösteren televizyon akışı için la programación denir."
   ],
   "sectionAccents": {
    "explanation": [
@@ -3977,7 +3980,7 @@
   ],
   "important": [
    "Pablo es malo Pablo’nun hasta olduğu anlamına gelmez; „o hasta” Está malo demektir.",
-   "„Kendimi kötü hissediyorum” Me siento mal demektir, „Me siento malo” değil."
+   "„Kendimi kötü hissediyorum” için Me siento mal denir, „Me siento malo” değil."
   ],
   "sectionAccents": {
    "explanation": [
@@ -4176,7 +4179,7 @@
    },
    {
     "es": "¿Ya has comido?",
-    "lv": "Yemeğini çoktan yedin mi?"
+    "lv": "Yemeğini yedin mi bile?"
    },
    {
     "es": "Ya no me duele la cabeza.",
@@ -4206,7 +4209,7 @@
   ],
   "important": [
    "Ya no „çoktan hayır” değil, olumsuz cümledeki artık demektir.",
-   "„Henüz değil” todavía no demektir, „ya no” değil."
+   "„Henüz değil” için todavía no denir, „ya no” değil."
   ],
   "sectionAccents": {
    "explanation": [
@@ -4284,7 +4287,7 @@
      },
      "lv": {
       "purple": [
-       "çoktan"
+       "bile"
       ]
      }
     },
@@ -4908,7 +4911,7 @@
    "Por un lado …, por otro lado … „bir yandan …, öbür yandan …” demektir."
   ],
   "important": [
-   "Kitabın sayfası la página demektir, el lado değil.",
+   "Kitabın sayfası için la página denir, el lado değil.",
    "al lado kalıbından sonra de gerekir: al lado de mi casa, „al lado mi casa” değil."
   ],
   "sectionAccents": {
@@ -5339,7 +5342,7 @@
    },
    {
     "es": "¿Estás segura de que es aquí?",
-    "lv": "Buranın olduğundan emin misin?"
+    "lv": "Yerin burası olduğundan emin misin?"
    },
    {
     "es": "¿Tienes seguro de viaje?",
@@ -5376,7 +5379,7 @@
    "Cümle başında Seguro que „kesin, mutlaka” demektir: Seguro que te gusta."
   ],
   "important": [
-   "„Eminim” Estoy seguro demektir, „Soy seguro” değil.",
+   "„Eminim” için Estoy seguro denir, „Soy seguro” değil.",
    "que sözcüğünden önce de gerekir: Estoy seguro de que viene."
   ],
   "sectionAccents": {
@@ -6034,7 +6037,7 @@
    },
    {
     "es": "Se me ha roto un plato.",
-    "lv": "Bir tabak kırdım."
+    "lv": "Elimde bir tabak kırıldı."
    },
    {
     "es": "De segundo plato quiero pescado.",
@@ -6536,7 +6539,7 @@
   ],
   "important": [
    "„perdo” deme; doğrusu pierdo olur.",
-   "Randevuya geç kalmak llegar tarde demektir, perder değil."
+   "Randevuya geç kalmak için llegar tarde denir, perder değil."
   ],
   "sectionAccents": {
    "explanation": [
@@ -7003,7 +7006,7 @@
   ],
   "important": [
    "Como „gibi” ya da „-diği için” de olabilir; „yiyorum” biçimi de aynı görünür.",
-   "„Akşam yemeği yemek” tek sözcükle cenar demektir, „comer la cena” değil."
+   "„Akşam yemeği yemek” tek sözcükle için cenar denir, „comer la cena” değil."
   ],
   "sectionAccents": {
    "explanation": [
@@ -7190,7 +7193,7 @@
   "explanation": [
    "Temel anlam: büyük harfle el Estado yönetim ve kurumlar olarak devlet, küçük harfle el estado ise durum demektir.",
    "Durum genellikle de ile açıklanır: el estado de salud — sağlık durumu. Eşyalar için en buen estado denir — iyi durumda.",
-   "Seyahat edilen ülke el país demektir, el Estado değil."
+   "Seyahat edilen ülke için el país denir, el Estado değil."
   ],
   "examples": [
    {
@@ -7461,7 +7464,7 @@
   ],
   "tip": [
    "en el ya da al sözcüklerinden sonra genellikle yurt dışı, un artikelinden sonra yabancı bir kişi, başka bir isimden sonra yabancı sıfatı demektir.",
-   "Yabancı dil una lengua extranjera demektir."
+   "Yabancı dil için una lengua extranjera denir."
   ],
   "important": [
    "Yurt dışı çoğul söylenmez: en el extranjero de, „en los extranjeros” değil.",
@@ -8392,7 +8395,7 @@
   ],
   "important": [
    "Günlük dilde yola çıkmak için daha çok salir ya da irse denir; partir daha ağırbaşlı durur.",
-   "Biriyle paylaşmak compartir demektir, partir değil."
+   "Biriyle paylaşmak için compartir denir, partir değil."
   ],
   "sectionAccents": {
    "explanation": [
@@ -10034,7 +10037,7 @@
    "Aplicarse gayretle çalışmak demektir: Tienes que aplicarte más."
   ],
   "important": [
-   "İspanya’da bir işe başvurmak solicitar un puesto demektir, aplicar değil.",
+   "İspanya’da bir işe başvurmak için solicitar un puesto denir, aplicar değil.",
    "„aplicé” yazma; doğrusu apliqué olur."
   ],
   "sectionAccents": {
@@ -10217,7 +10220,7 @@
   "explanation": [
    "Temel anlam: registrar verileri ya da şirketi kaydetmek, polis haberlerinde ise bir yeri aramak demektir.",
    "una marca, una empresa, los datos ile kaydetmek, una casa, el bolso, el coche ile genellikle aramak demektir.",
-   "Kendini kaydetmek, yani kaydolmak registrarse demektir: me registro, te registras, se registra."
+   "Kendini kaydetmek, yani kaydolmak için registrarse denir: me registro, te registras, se registra."
   ],
   "examples": [
    {
@@ -10708,7 +10711,7 @@
    },
    {
     "es": "Los nombres están por orden alfabético.",
-    "lv": "Adlar alfabetik düzende."
+    "lv": "Adlar alfabetik sırada."
    }
   ],
   "comparison": [
@@ -10734,7 +10737,7 @@
   ],
   "important": [
    "Odanın düzeni için „la orden” deme; doğrusu el orden olur.",
-   "İspanya’da kafede verilen sipariş el pedido demektir, la orden değil."
+   "İspanya’da kafede verilen sipariş için el pedido denir, la orden değil."
   ],
   "sectionAccents": {
    "explanation": [
@@ -10822,7 +10825,7 @@
      },
      "lv": {
       "purple": [
-       "düzende"
+       "sırada"
       ]
      }
     }
