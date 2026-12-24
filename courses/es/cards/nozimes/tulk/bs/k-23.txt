@@ -96,7 +96,7 @@ C trešnja = Trešnje su crvene.
 C malina = U kolaču su maline.
 C bušilica = Treba mi bušilica za zid.
 T Ako je u blizini hrana, to je _jagoda_, a uz *madera*, *metal* ili *taller* _glodalo_.
-T Okus se izražava s *de*: *yogur de fresa* — jogurt od _jagode_.
+T Okus se izražava s prijedlogom *de*: *yogur de fresa* — jogurt od _jagode_.
 I Okus se obično navodi u jednini: *helado de fresa*, a plodovi se broje u množini: *cinco fresas*.
 I Šumske jagode su *las fresas silvestres*, a velike baštenske jagode na pijaci često se zovu *los fresones*.
 
@@ -214,7 +214,7 @@ E Ovog sudiju niko neće _potkupiti_.
 C prodati = Prodajem svoj bicikl.
 C platiti = Gdje se plaća?
 C podmititi = Htio je podmititi gradonačelnika.
-T Gledaj šta stoji iza glagola: stvar se _kupuje_, a službena osoba _potkupljuje_.
+T Gledaj šta stoji iza glagola: stvar _se kupuje_, a službena osoba _potkupljuje_.
 T *Ir de compras* znači ići u kupovinu iz užitka, a *hacer la compra* kupiti namirnice za kuću.
 I *Le compro flores a mi madre* znači „_kupujem_ majci cvijeće“. Tu *a* pokazuje kome se kupuje, i niko nije _potkupljen_.
 I Neutralna riječ za _potkupiti_ je *sobornar*; *comprar* je u tom značenju slikovitije.
@@ -255,7 +255,7 @@ I _Glava_ porodice je *el cabeza de familia* ako je muškarac, a *la cabeza de f
 
 @ el pastel | Kolač • Pastel
 X Glavna ideja: *pastel* je _kolač_, a u umjetnosti _pastel_ — meka kreda u boji i djelo nacrtano njome.
-X Okus _kolača_ izražava se s *de*: *un pastel de manzana* — _kolač_ od jabuka.
+X Okus _kolača_ izražava se s prijedlogom *de*: *un pastel de manzana* — _kolač_ od jabuka.
 X Nježne, svijetle boje su *colores pastel* — _pastelne_ boje. Tu se *pastel* u množini obično ne mijenja.
 E Želim komad _kolača_.
 E Moja mama pravi čokoladni _kolač_.
@@ -268,7 +268,7 @@ C olovka = Piši olovkom.
 T Uz *comer*, *trozo* ili *chocolate* to je _kolač_, a uz *dibujar*, *retrato* ili *color* _pastel_.
 T *Descubrir el pastel* znači otkriti tajnu.
 I Okrugla svečana torta u Španiji se češće zove *la tarta*, a *el pastel* je često mali _kolač_.
-I Ne miješaj s *la pasta*: to je tjestenina.
+I Ne miješaj s riječju *la pasta*: to je tjestenina.
 
 @ la vaca | Krava • Govedina
 X Glavna ideja: *vaca* je _krava_, a na tanjiru i u mesnici _govedina_.
@@ -317,7 +317,7 @@ C ukusan; bogat = Kako je ukusna riža!
 C ljut (o jelu) = Sos je ljut.
 C neslan, bljutav = Supa je neslana.
 T Misli na imenicu: ako je to jelo, *sabroso* znači _ukusan_, a uz *historia* ili *comentario* _pikantan_.
-T Riječ dolazi od *el sabor* — okus.
+T Riječ dolazi od imenice *el sabor* — okus.
 I Ljuto, začinjeno jelo je *picante*, a ne *sabroso*. *Sabroso* ne govori da je jelo ljuto.
 I U svakodnevnom govoru u Španiji za ukusno jelo češće se kaže *rico* ili *bueno*: *está muy rico*.
 
@@ -353,7 +353,7 @@ C ušće = Ušće Ebra je široko.
 T Gledaj šta stoji iza *de*: *cueva*, *pozo*, *metro* — _otvor_ ili _ulaz_, *río* — _ušće_.
 T *Boca abajo* znači na stomaku, a *boca arriba* na leđima.
 I _Ušće_ rijeke obično se zove *la desembocadura*; *la boca* je u tom značenju rjeđe.
-I Ne miješaj s *el bocadillo*: to je sendvič.
+I Ne miješaj s riječju *el bocadillo*: to je sendvič.
 
 @ el tío | Ujak, stric • Tip, stari
 X Glavna ideja: *tío* je u porodici _ujak_ ili _stric_, a u razgovoru među prijateljima _tip_.
@@ -443,7 +443,7 @@ I Suprotan uzvik je *¡Viva!* — „Živio!“.
 @ desconectar | Isključiti • Odmoriti se
 X Glavna ideja: *desconectar* znači _isključiti_ uređaj iz struje ili mreže, a za osobu _odmoriti se_, ne misliti na posao.
 X _Isključiti_: iza glagola stoji uređaj — *desconectar el ordenador*.
-X _Odmoriti se_: bez objekta ili s *de* — *desconectar del trabajo*.
+X _Odmoriti se_: bez objekta ili s prijedlogom *de* — *desconectar del trabajo*.
 E _Isključi_ peglu prije nego što izađeš.
 E Tehničar je _isključio_ struju.
 E Na godišnjem _se odmaram_ od posla.
@@ -523,7 +523,7 @@ C prisutan = Svi učenici su prisutni.
 T Ako je ispred *buena* ili *mala*, a riječ je o osobi, to je _izgled_, a inače _prisustvo_.
 T U oglasima za posao *buena presencia* je vrlo čest izraz.
 I Za zdrav ili umoran izgled kaže se *el aspecto*: *tienes mal aspecto*.
-I Ne miješaj s *el presente*: to je sadašnjost.
+I Ne miješaj s riječju *el presente*: to je sadašnjost.
 
 @ el aparato | Uređaj, aparat • Aparatić za zube • Sistem organa
 X Glavna ideja: *aparato* je _uređaj_ ili _aparat_, u ustima _aparatić za zube_, a u tijelu _sistem organa_.
@@ -544,7 +544,7 @@ I U ovom izrazu nema člana: *llevo aparato* — nosim _aparatić_.
 
 @ la manga | Rukav • Slastičarska vrećica
 X Glavna ideja: *manga* je _rukav_ na odjeći, a u kuhinji je *manga pastelera* _slastičarska vrećica_ za kremu.
-X Dužina _rukava_ izražava se s *de*: *de manga corta* — kratkih _rukava_, *de manga larga* — dugih _rukava_.
+X Dužina _rukava_ izražava se s prijedlogom *de*: *de manga corta* — kratkih _rukava_, *de manga larga* — dugih _rukava_.
 X _Slastičarska vrećica_ može se zvati i kraće — *la manga*, ako je riječ o kolačima.
 E Košulja ima duge _rukave_.
 E Ljeti nosim odjeću kratkih _rukava_.
@@ -589,7 +589,7 @@ C soba = Soba ima balkon.
 C posjeta = Posjeta muzeju traje jedan sat.
 C stanica; godišnje doba = Željeznička stanica je daleko.
 T Uz *durante*, *días* ili *noches* to je _boravak_, a kad se govori o kući ili palati, _prostorija_.
-T Riječ je srodna s *estar* — biti, nalaziti se.
+T Riječ je srodna s glagolom *estar* — biti, nalaziti se.
 I U svakodnevnom govoru soba je *la habitación* ili *el cuarto*; *estancia* zvuči svečanije.
 I Ne miješaj *la estancia* i *la estación*: to su različite riječi.
 
@@ -629,7 +629,7 @@ I Akcenat je na *á*: *automático*, *automática*.
 
 @ acompañar | Pratiti • Priložiti
 X Glavna ideja: *acompañar* znači _pratiti_ osobu, a u pismu ili zahtjevu _priložiti_ dokument.
-X _Pratiti_: iza glagola stoji osoba s *a* — *acompañar a un amigo*.
+X _Pratiti_: iza glagola stoji osoba s prijedlogom *a* — *acompañar a un amigo*.
 X _Priložiti_: iza glagola stoje papiri — *acompañar una copia*, *acompañar los documentos*.
 E _Otpratit_ ću te do stanice.
 E Hoćeš li me _otpratiti_ ljekaru?
@@ -639,7 +639,7 @@ E Pismu su _priložene_ dvije fotografije.
 C slijediti; nastaviti = Mačak me slijedi.
 C priložiti (fajl, dokument) = Prilažem fajl.
 C pokupiti = Po djecu idem u pet.
-T Ako je objekt osoba, znači _pratiti_, a uz *documento*, *copia* ili *foto* _priložiti_.
+T Ako je objekat osoba, znači _pratiti_, a uz *documento*, *copia* ili *foto* _priložiti_.
 T *Te acompaño en el sentimiento* kaže se na sahrani: „Primi moje saučešće.“
 I _Priložiti_ fajl uz e-poruku obično je *adjuntar*. *Acompañar* je u tom značenju službenije.
 I Slijediti nekoga krišom ili hodajući iza njega je *seguir*, a ne *acompañar*.
@@ -663,7 +663,7 @@ I *La cómoda* kao imenica je komoda.
 
 @ rezar | Moliti se • Glasiti
 X Glavna ideja: *rezar* znači _moliti se_, a za natpis ili tekst _glasiti_ — tako tamo piše.
-X Kome se neko _moli_, izražava se s *a*, a za koga s *por*: *rezar a Dios por un enfermo*.
+X Kome se neko _moli_, izražava se s prijedlogom *a*, a za koga s prijedlogom *por*: *rezar a Dios por un enfermo*.
 X _Glasiti_: subjekat je tekst — *el cartel reza*, *la carta reza*.
 E Moja baka _se moli_ svake večeri.
 E Monasi _se mole_ u tišini.

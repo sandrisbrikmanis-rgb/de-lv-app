@@ -13,7 +13,10 @@ def err(*a):
     global E;E+=1;print('E',*a)
 def warn(*a):
     global W;W+=1;print('W',*a)
-try: SP=K.load_dict(cfg['hun'])
+class _M:
+    def __init__(s,d): s.d=d
+    def lookup(s,w): return any(x.lookup(w) for x in s.d)
+try: SP=_M([K.load_dict(x) for x in cfg['hun'].split('|')]) if '|' in cfg['hun'] else K.load_dict(cfg['hun'])
 except Exception as e: SP=None;print('Pareizrakstības vārdnīcas nav:',e)
 OKF=f'{N}tulk/{l}/ok.txt';OK=set(open(OKF).read().split()) if os.path.exists(OKF) else set()
 def parse(p):

@@ -1,0 +1,2303 @@
+[
+ {
+  "id": "a1:109",
+  "level": "A1",
+  "es": "la carta",
+  "type": "POLY",
+  "translation": "Писмо • Меню • Карта за игра",
+  "forms": [
+   "carta",
+   "cartas"
+  ],
+  "explanation": [
+   "Накратко: carta е писмо, което се изпраща по пощата, но също и меню в ресторанта и карта за игра.",
+   "Значението се разбира от изречението: escribir una carta — пиша писмо, pedir la carta — искам менюто, jugar a las cartas — играя на карти.",
+   "Множественото число е еднакво за всички значения: las cartas."
+  ],
+  "examples": [
+   {
+    "es": "He recibido una carta de mi abuela.",
+    "lv": "Получих писмо от баба ми."
+   },
+   {
+    "es": "¿Nos trae la carta, por favor?",
+    "lv": "Ще ни донесете ли менюто, моля?"
+   },
+   {
+    "es": "Por la noche jugamos a las cartas.",
+    "lv": "Вечер играем на карти."
+   },
+   {
+    "es": "Tienes que firmar esta carta.",
+    "lv": "Трябва да подпишеш това писмо."
+   },
+   {
+    "es": "En la carta hay mucho pescado.",
+    "lv": "В менюто има много риба."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el mapa",
+    "meaning": "географска карта",
+    "example": "El mapa está en el coche. – Картата е в колата."
+   },
+   {
+    "word": "la tarjeta",
+    "meaning": "карта (банкова, поздравителна)",
+    "example": "¿Puedo pagar con tarjeta? – Мога ли да платя с карта?"
+   },
+   {
+    "word": "el menú",
+    "meaning": "меню на деня; меню",
+    "example": "El menú del día cuesta doce euros. – Менюто на деня струва дванайсет евро."
+   }
+  ],
+  "tip": [
+   "В ресторанта мисли за меню, до пощенската кутия — за писмо, на масата за игра — за карти.",
+   "Изразът a la carta означава да си избереш ястия от менюто, а не да вземеш менюто на деня."
+  ],
+  "important": [
+   "Carta не показва пътя: географската карта е el mapa.",
+   "За плащане се използва la tarjeta, а не la carta."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "carta"
+     ],
+     "purple": [
+      "писмо",
+      "меню",
+      "карта за игра"
+     ]
+    },
+    {
+     "blue": [
+      "escribir una carta",
+      "pedir la carta",
+      "jugar a las cartas"
+     ],
+     "purple": [
+      "писмо",
+      "менюто",
+      "карти"
+     ]
+    },
+    {
+     "blue": [
+      "las cartas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "писмо"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "менюто"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cartas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "карти"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "писмо"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "менюто"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el mapa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "географска карта"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la tarjeta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "карта"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el menú"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "меню на деня",
+       "меню"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "меню",
+      "писмо",
+      "карти"
+     ]
+    },
+    {
+     "blue": [
+      "a la carta"
+     ],
+     "purple": [
+      "менюто"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Carta",
+      "el mapa"
+     ]
+    },
+    {
+     "blue": [
+      "la tarjeta",
+      "la carta"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:194",
+  "level": "A2",
+  "es": "el banco",
+  "type": "POLY",
+  "translation": "Банка • Пейка • Рибен пасаж",
+  "forms": [
+   "banco",
+   "bancos"
+  ],
+  "explanation": [
+   "Накратко: banco е банка, в която се пазят пари, но в парка е пейка, на която се сяда.",
+   "В морето un banco de peces е рибен пасаж.",
+   "Във всички значения думата е от мъжки род: el banco, los bancos."
+  ],
+  "examples": [
+   {
+    "es": "El banco abre a las nueve.",
+    "lv": "Банката отваря в девет."
+   },
+   {
+    "es": "Nos sentamos en un banco del parque.",
+    "lv": "Седнахме на една пейка в парка."
+   },
+   {
+    "es": "Mi hermana trabaja en un banco.",
+    "lv": "Сестра ми работи в банка."
+   },
+   {
+    "es": "Este banco está recién pintado.",
+    "lv": "Тази пейка е прясно боядисана."
+   },
+   {
+    "es": "Los buzos vieron un banco de peces.",
+    "lv": "Водолазите видяха рибен пасаж."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la silla",
+    "meaning": "стол",
+    "example": "La silla es muy cómoda. – Столът е много удобен."
+   },
+   {
+    "word": "el cajero",
+    "meaning": "банкомат",
+    "example": "¿Hay un cajero cerca? – Има ли банкомат наблизо?"
+   },
+   {
+    "word": "la caja",
+    "meaning": "каса; кутия",
+    "example": "Pague en la caja, por favor. – Моля, платете на касата."
+   }
+  ],
+  "tip": [
+   "Гледай глагола: sentarse en un banco — сядам на пейка, sacar dinero del banco — тегля пари от банката.",
+   "До думата peces (риби) banco винаги е пасаж."
+  ],
+  "important": [
+   "Изречението Estoy en el banco може да означава „в банката съм“ или „на пейката съм“; разбира се от ситуацията.",
+   "Столът с облегалка за един човек е la silla, а не el banco."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "banco"
+     ],
+     "purple": [
+      "банка",
+      "пейка"
+     ]
+    },
+    {
+     "blue": [
+      "un banco de peces"
+     ],
+     "purple": [
+      "рибен пасаж"
+     ]
+    },
+    {
+     "blue": [
+      "el banco",
+      "los bancos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Банката"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "пейка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "банка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "пейка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "рибен пасаж"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la silla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "стол"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cajero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "банкомат"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la caja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "каса",
+       "кутия"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sentarse en un banco",
+      "sacar dinero del banco"
+     ],
+     "purple": [
+      "пейка",
+      "банката"
+     ]
+    },
+    {
+     "blue": [
+      "peces",
+      "banco"
+     ],
+     "purple": [
+      "пасаж"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Estoy en el banco"
+     ],
+     "purple": [
+      "банката",
+      "пейката"
+     ]
+    },
+    {
+     "blue": [
+      "la silla",
+      "el banco"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:658",
+  "level": "A1",
+  "es": "el tiempo",
+  "type": "POLY",
+  "translation": "Време (което минава) • Време (навън) • Полувреме",
+  "forms": [
+   "tiempo"
+  ],
+  "explanation": [
+   "Накратко: tiempo е времето, което минава, но също и времето навън — слънце, дъжд, студ.",
+   "За времето навън се пита: ¿Qué tiempo hace? За това колко дълго трае нещо се пита: ¿Cuánto tiempo?",
+   "В спорта el primer tiempo е първото полувреме, el segundo tiempo — второто полувреме."
+  ],
+  "examples": [
+   {
+    "es": "No tengo tiempo hoy.",
+    "lv": "Днес нямам време."
+   },
+   {
+    "es": "Hoy hace buen tiempo.",
+    "lv": "Днес времето е хубаво."
+   },
+   {
+    "es": "El tiempo cambia mucho en abril.",
+    "lv": "През април времето се мени често."
+   },
+   {
+    "es": "¿Cuánto tiempo necesitas?",
+    "lv": "Колко време ти трябва?"
+   },
+   {
+    "es": "Marcaron dos goles en el primer tiempo.",
+    "lv": "Вкараха два гола през първото полувреме."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la hora",
+    "meaning": "час",
+    "example": "¿Qué hora es? – Колко е часът?"
+   },
+   {
+    "word": "la vez",
+    "meaning": "път (веднъж, два пъти)",
+    "example": "Lo he leído una vez. – Чел съм го един път."
+   },
+   {
+    "word": "el clima",
+    "meaning": "климат",
+    "example": "El clima del sur es seco. – Климатът на юг е сух."
+   }
+  ],
+  "tip": [
+   "Ако до думата стои buen или mal, обикновено става дума за времето навън: hace mal tiempo — времето е лошо. Но hace mucho tiempo означава „отдавна“.",
+   "И на български „време“ означава и двете: „нямам време“ и „лошо време“."
+  ],
+  "important": [
+   "За часа не се пита с tiempo: кажи ¿Qué hora es?",
+   "„Три пъти“ е tres veces, а не „tres tiempos“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tiempo"
+     ],
+     "purple": [
+      "времето"
+     ]
+    },
+    {
+     "blue": [
+      "¿Qué tiempo hace?",
+      "¿Cuánto tiempo?"
+     ],
+     "purple": [
+      "времето"
+     ]
+    },
+    {
+     "blue": [
+      "el primer tiempo",
+      "el segundo tiempo"
+     ],
+     "purple": [
+      "полувреме"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "време"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "времето"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "времето"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "време"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "полувреме"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la hora"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "час"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la vez"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "път"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el clima"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "климат"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "buen",
+      "mal",
+      "hace mal tiempo",
+      "hace mucho tiempo"
+     ],
+     "purple": [
+      "времето"
+     ]
+    },
+    {
+     "purple": [
+      "време"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tiempo",
+      "¿Qué hora es?"
+     ]
+    },
+    {
+     "blue": [
+      "tres veces"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:349",
+  "level": "A1",
+  "es": "la tienda",
+  "type": "POLY",
+  "translation": "Магазин • Палатка",
+  "forms": [
+   "tienda",
+   "tiendas"
+  ],
+  "explanation": [
+   "Накратко: tienda обикновено е магазин, но на поход е палатка.",
+   "За да е ясно, палатката се нарича с пълното си име: la tienda de campaña.",
+   "Видът на магазина се посочва с de: una tienda de ropa — магазин за дрехи."
+  ],
+  "examples": [
+   {
+    "es": "La tienda cierra a las ocho.",
+    "lv": "Магазинът затваря в осем."
+   },
+   {
+    "es": "Dormimos en una tienda de campaña.",
+    "lv": "Спахме в палатка."
+   },
+   {
+    "es": "Hay una tienda de zapatos en esta calle.",
+    "lv": "На тази улица има магазин за обувки."
+   },
+   {
+    "es": "La tienda es para tres personas.",
+    "lv": "Палатката е за трима души."
+   },
+   {
+    "es": "¿Me ayudas a montar la tienda?",
+    "lv": "Ще ми помогнеш ли да опъна палатката?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el supermercado",
+    "meaning": "супермаркет",
+    "example": "Compro la leche en el supermercado. – Купувам млякото от супермаркета."
+   },
+   {
+    "word": "el mercado",
+    "meaning": "пазар",
+    "example": "El mercado abre los sábados. – Пазарът е отворен в събота."
+   },
+   {
+    "word": "el centro comercial",
+    "meaning": "търговски център",
+    "example": "Quedamos en el centro comercial. – Ще се видим в търговския център."
+   }
+  ],
+  "tip": [
+   "С montar (опъвам) и dormir en (спя в) tienda е палатка, с comprar (купувам) и abrir (отварям) — магазин.",
+   "Изразът ir de tiendas означава да обикаляш по магазините."
+  ],
+  "important": [
+   "Големият магазин за храна обикновено се нарича el supermercado, а не la tienda.",
+   "И в двете значения думата е от женски род: una tienda pequeña — малък магазин или малка палатка."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tienda"
+     ],
+     "purple": [
+      "магазин",
+      "палатка"
+     ]
+    },
+    {
+     "blue": [
+      "la tienda de campaña"
+     ],
+     "purple": [
+      "палатката"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "una tienda de ropa"
+     ],
+     "purple": [
+      "магазина",
+      "магазин"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Магазинът"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "палатка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "магазин"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Палатката"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "палатката"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el supermercado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "супермаркет"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el mercado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "пазар"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el centro comercial"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "търговски център"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "montar",
+      "dormir en",
+      "tienda",
+      "comprar",
+      "abrir"
+     ],
+     "purple": [
+      "палатка",
+      "магазин"
+     ]
+    },
+    {
+     "blue": [
+      "ir de tiendas"
+     ],
+     "purple": [
+      "магазините"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el supermercado",
+      "la tienda"
+     ],
+     "purple": [
+      "магазин"
+     ]
+    },
+    {
+     "blue": [
+      "una tienda pequeña"
+     ],
+     "purple": [
+      "магазин",
+      "палатка"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1227",
+  "level": "A2",
+  "es": "la cola",
+  "type": "POLY",
+  "translation": "Опашка (от хора) • Опашка (на животно) • Лепило",
+  "forms": [
+   "cola"
+  ],
+  "explanation": [
+   "Накратко: cola е опашката на животно, но също и опашка от чакащи хора.",
+   "Чакам на опашка е hacer cola. Нареждам се на опашката — ponerse a la cola.",
+   "Cola е също лепило, особено за дърво и хартия."
+  ],
+  "examples": [
+   {
+    "es": "Hay mucha cola en la panadería.",
+    "lv": "В хлебарницата има голяма опашка."
+   },
+   {
+    "es": "El gato tiene la cola negra.",
+    "lv": "Котката има черна опашка."
+   },
+   {
+    "es": "Hicimos cola media hora.",
+    "lv": "Чакахме на опашка половин час."
+   },
+   {
+    "es": "Pega la madera con cola.",
+    "lv": "Залепи дървото с лепило."
+   },
+   {
+    "es": "El perro mueve la cola.",
+    "lv": "Кучето маха с опашка."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la fila",
+    "meaning": "ред, редица (от места или хора)",
+    "example": "Estamos en la segunda fila. – Ние сме на втория ред."
+   },
+   {
+    "word": "el pegamento",
+    "meaning": "лепило",
+    "example": "¿Tienes pegamento? – Имаш ли лепило?"
+   },
+   {
+    "word": "el rabo",
+    "meaning": "опашка",
+    "example": "El perro tiene el rabo corto. – Кучето има къса опашка."
+   }
+  ],
+  "tip": [
+   "И на български редицата от чакащи хора се нарича опашка като тази на животните, така че двете значения се помнят лесно.",
+   "Ако до думата е hacer, става дума за опашка от хора, ако до нея е животно — за неговата опашка."
+  ],
+  "important": [
+   "Редът с места в киното е la fila, а не la cola.",
+   "Напитката се нарича la Coca-Cola или el refresco de cola; това е друга дума със същия правопис."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cola"
+     ],
+     "purple": [
+      "опашката",
+      "опашка"
+     ]
+    },
+    {
+     "blue": [
+      "hacer cola",
+      "ponerse a la cola"
+     ],
+     "purple": [
+      "опашка",
+      "опашката"
+     ]
+    },
+    {
+     "blue": [
+      "Cola"
+     ],
+     "purple": [
+      "лепило"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "опашка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "опашка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "опашка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "лепило"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "опашка"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la fila"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ред",
+       "редица"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pegamento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "лепило"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el rabo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "опашка"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "опашка"
+     ]
+    },
+    {
+     "blue": [
+      "hacer"
+     ],
+     "purple": [
+      "опашка"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la fila",
+      "la cola"
+     ]
+    },
+    {
+     "blue": [
+      "la Coca-Cola",
+      "el refresco de cola"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:791",
+  "level": "A2",
+  "es": "la vela",
+  "type": "POLY",
+  "translation": "Свещ • Платно (на кораб)",
+  "forms": [
+   "vela",
+   "velas"
+  ],
+  "explanation": [
+   "Накратко: vela е свещ, която гори, но също и платно на кораб.",
+   "За свещи се говори с encender (паля) и apagar (гася). За платна — с думите barco (кораб) и viento (вятър).",
+   "Ветроходството като спорт е la vela, а платноходката — el barco de vela."
+  ],
+  "examples": [
+   {
+    "es": "Enciende una vela, por favor.",
+    "lv": "Запали една свещ, моля."
+   },
+   {
+    "es": "El barco tiene una vela blanca.",
+    "lv": "Лодката има бяло платно."
+   },
+   {
+    "es": "La tarta tiene diez velas.",
+    "lv": "На тортата има десет свещи."
+   },
+   {
+    "es": "El viento rompió la vela.",
+    "lv": "Вятърът скъса платното."
+   },
+   {
+    "es": "Cenamos a la luz de las velas.",
+    "lv": "Вечеряхме на светлината на свещи."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la lámpara",
+    "meaning": "лампа",
+    "example": "La lámpara no funciona. – Лампата не работи."
+   },
+   {
+    "word": "la bombilla",
+    "meaning": "крушка",
+    "example": "Hay que cambiar la bombilla. – Крушката трябва да се смени."
+   },
+   {
+    "word": "el barco",
+    "meaning": "кораб; лодка",
+    "example": "El barco sale a las diez. – Корабът тръгва в десет."
+   }
+  ],
+  "tip": [
+   "На торта и на маса е свещ, на кораб — платно.",
+   "Изразът pasar la noche en vela означава да не спиш цяла нощ. Някога хората будували на светлината на свещ и така се помни лесно."
+  ],
+  "important": [
+   "И в двете значения думата е от женски род: la vela, las velas.",
+   "Не бъркай vela с velo: el velo е воал."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "vela"
+     ],
+     "purple": [
+      "свещ",
+      "платно"
+     ]
+    },
+    {
+     "blue": [
+      "encender",
+      "apagar",
+      "barco",
+      "viento"
+     ],
+     "purple": [
+      "свещи",
+      "платна"
+     ]
+    },
+    {
+     "blue": [
+      "la vela",
+      "el barco de vela"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "свещ"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "платно"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "свещи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "платното"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "свещи"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la lámpara"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "лампа"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la bombilla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "крушка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el barco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "кораб",
+       "лодка"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "свещ",
+      "платно"
+     ]
+    },
+    {
+     "blue": [
+      "pasar la noche en vela"
+     ],
+     "purple": [
+      "свещ"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la vela",
+      "las velas"
+     ]
+    },
+    {
+     "blue": [
+      "vela",
+      "velo",
+      "el velo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:830",
+  "level": "A2",
+  "es": "la cuenta",
+  "type": "POLY",
+  "translation": "Сметка (в банка) • Сметка (в ресторант) • Сметка (пресмятане)",
+  "forms": [
+   "cuenta",
+   "cuentas"
+  ],
+  "explanation": [
+   "Накратко: cuenta е банкова сметка, сметката в ресторанта и сметка по математика — също както на български.",
+   "В банката се казва abrir una cuenta — откривам сметка. В кафенето се казва pedir la cuenta — искам сметката.",
+   "В множествено число hacer cuentas означава „правя си сметка, пресмятам“."
+  ],
+  "examples": [
+   {
+    "es": "La cuenta, por favor.",
+    "lv": "Сметката, моля!"
+   },
+   {
+    "es": "Quiero abrir una cuenta en este banco.",
+    "lv": "Искам да си открия сметка в тази банка."
+   },
+   {
+    "es": "Esta cuenta está mal: dos y dos son cuatro.",
+    "lv": "Тази сметка е грешна: две и две е четири."
+   },
+   {
+    "es": "¿Quién paga la cuenta?",
+    "lv": "Кой ще плати сметката?"
+   },
+   {
+    "es": "He olvidado la contraseña de mi cuenta.",
+    "lv": "Забравих паролата за сметката си."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la factura",
+    "meaning": "фактура; сметка (за услуга или стока)",
+    "example": "La factura de la luz es muy alta. – Сметката за ток е много висока."
+   },
+   {
+    "word": "el cuento",
+    "meaning": "приказка; разказ",
+    "example": "Léeme un cuento. – Прочети ми една приказка."
+   },
+   {
+    "word": "el recibo",
+    "meaning": "касова бележка; разписка",
+    "example": "Guarda el recibo. – Запази касовата бележка."
+   }
+  ],
+  "tip": [
+   "В ресторанта cuenta е сметката, която плащаш, в банката — сметката с парите ти (а в интернет — профилът ти), в математиката — пресмятане.",
+   "Изразът darse cuenta de означава „забелязвам“ или „осъзнавам“: Me di cuenta tarde. — Осъзнах го твърде късно."
+  ],
+  "important": [
+   "Сметката за ток или телефон обикновено е la factura, а не la cuenta.",
+   "Не бъркай la cuenta и el cuento: една буква променя значението от „сметка“ на „приказка“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cuenta"
+     ],
+     "purple": [
+      "сметка",
+      "сметката"
+     ]
+    },
+    {
+     "blue": [
+      "abrir una cuenta",
+      "pedir la cuenta"
+     ],
+     "purple": [
+      "сметка",
+      "сметката"
+     ]
+    },
+    {
+     "blue": [
+      "hacer cuentas"
+     ],
+     "purple": [
+      "сметка"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Сметката"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "сметка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "сметка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "сметката"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "сметката"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la factura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "фактура",
+       "сметка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cuento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "приказка",
+       "разказ"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el recibo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "касова бележка",
+       "разписка"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cuenta"
+     ],
+     "purple": [
+      "сметката",
+      "пресмятане"
+     ]
+    },
+    {
+     "blue": [
+      "darse cuenta de",
+      "Me di cuenta tarde."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la factura",
+      "la cuenta"
+     ]
+    },
+    {
+     "blue": [
+      "la cuenta",
+      "el cuento"
+     ],
+     "purple": [
+      "сметка"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1363",
+  "level": "A2",
+  "es": "la estación",
+  "type": "POLY",
+  "translation": "Гара (станция) • Годишно време",
+  "forms": [
+   "estación",
+   "estaciones"
+  ],
+  "explanation": [
+   "Накратко: estación е гара, на която спира влакът, но също и годишно време.",
+   "За да е ясно, се казва la estación de tren — железопътна гара, и la estación del año — годишно време.",
+   "В множествено число ударението не се пише: la estación, las estaciones."
+  ],
+  "examples": [
+   {
+    "es": "El tren llega a la estación a las seis.",
+    "lv": "Влакът пристига на гарата в шест."
+   },
+   {
+    "es": "El otoño es mi estación favorita.",
+    "lv": "Есента е любимото ми годишно време."
+   },
+   {
+    "es": "¿Dónde está la estación de metro?",
+    "lv": "Къде е станцията на метрото?"
+   },
+   {
+    "es": "El año tiene cuatro estaciones.",
+    "lv": "Годината има четири годишни времена."
+   },
+   {
+    "es": "Te espero delante de la estación.",
+    "lv": "Чакам те пред гарата."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la parada",
+    "meaning": "спирка",
+    "example": "La parada de autobús está allí. – Автобусната спирка е там."
+   },
+   {
+    "word": "la temporada",
+    "meaning": "сезон",
+    "example": "La temporada de fútbol empieza en agosto. – Футболният сезон започва през август."
+   },
+   {
+    "word": "el andén",
+    "meaning": "перон",
+    "example": "El tren sale del andén dos. – Влакът тръгва от втори перон."
+   }
+  ],
+  "tip": [
+   "Ако в изречението има tren, metro или autobús, това е гара или станция, ако има año, verano или invierno — годишно време.",
+   "Годишните времена на испански: la primavera, el verano, el otoño, el invierno."
+  ],
+  "important": [
+   "Автобусната спирка на улицата е la parada, а автогарата — la estación de autobuses.",
+   "Спортният или туристическият сезон е la temporada, а не la estación."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "estación"
+     ],
+     "purple": [
+      "гара",
+      "годишно време"
+     ]
+    },
+    {
+     "blue": [
+      "la estación de tren",
+      "la estación del año"
+     ],
+     "purple": [
+      "гара",
+      "годишно време"
+     ]
+    },
+    {
+     "blue": [
+      "la estación",
+      "las estaciones"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "гарата"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "годишно време"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "станцията"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "годишни времена"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "гарата"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la parada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "спирка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la temporada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "сезон"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el andén"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "перон"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tren",
+      "metro",
+      "autobús",
+      "año",
+      "verano",
+      "invierno"
+     ],
+     "purple": [
+      "гара",
+      "станция",
+      "годишно време"
+     ]
+    },
+    {
+     "blue": [
+      "la primavera",
+      "el verano",
+      "el otoño",
+      "el invierno"
+     ],
+     "purple": [
+      "Годишните времена"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la parada",
+      "la estación de autobuses"
+     ]
+    },
+    {
+     "blue": [
+      "la temporada",
+      "la estación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1224",
+  "level": "A2",
+  "es": "el sueño",
+  "type": "POLY",
+  "translation": "Сън (спане) • Сън (съновидение), мечта",
+  "forms": [
+   "sueño",
+   "sueños"
+  ],
+  "explanation": [
+   "Накратко: sueño е сънят, когато спим, но също и сънят, който сънуваме нощем, или мечтата ни в живота.",
+   "Tengo sueño означава „спи ми се“. He tenido un sueño означава „сънувах сън“.",
+   "Членът un обикновено сочи към нещо сънувано или към мечта: un sueño. Множественото число los sueños са сънищата или мечтите."
+  ],
+  "examples": [
+   {
+    "es": "Tengo mucho sueño.",
+    "lv": "Много ми се спи."
+   },
+   {
+    "es": "Esta noche he tenido un sueño raro.",
+    "lv": "Тази нощ сънувах странен сън."
+   },
+   {
+    "es": "El café me quita el sueño.",
+    "lv": "Кафето прогонва съня ми."
+   },
+   {
+    "es": "Su sueño es vivir en la playa.",
+    "lv": "Мечтата ѝ е да живее край морето."
+   },
+   {
+    "es": "Por fin se cumplieron sus sueños.",
+    "lv": "Най-после мечтите му се сбъднаха."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dormir",
+    "meaning": "спя",
+    "example": "Los niños duermen. – Децата спят."
+   },
+   {
+    "word": "soñar",
+    "meaning": "сънувам; мечтая",
+    "example": "Sueño con viajar mucho. – Мечтая да пътувам много."
+   },
+   {
+    "word": "cansado",
+    "meaning": "уморен",
+    "example": "Estoy cansado del viaje. – Уморен съм от пътуването."
+   }
+  ],
+  "tip": [
+   "С tener без член става дума за спане: tener sueño. С un или mi обикновено е съновидение или мечта.",
+   "Sueño е и форма на глагола soñar: yo sueño — сънувам, мечтая."
+  ],
+  "important": [
+   "„Спи ми се“ е tengo sueño, а не „soy sueño“ или „estoy sueño“.",
+   "Сънувам някого или нещо е soñar con: Sueño contigo. — Сънувам те."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sueño"
+     ],
+     "purple": [
+      "сънят",
+      "мечтата"
+     ]
+    },
+    {
+     "blue": [
+      "Tengo sueño",
+      "He tenido un sueño"
+     ],
+     "purple": [
+      "спи",
+      "сън"
+     ]
+    },
+    {
+     "blue": [
+      "un",
+      "un sueño",
+      "los sueños"
+     ],
+     "purple": [
+      "мечта",
+      "сънищата",
+      "мечтите"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "спи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "сън"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "съня"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Мечтата"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueños"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "мечтите"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dormir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "спя"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "soñar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "сънувам",
+       "мечтая"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cansado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "уморен"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tener",
+      "tener sueño",
+      "un",
+      "mi"
+     ],
+     "purple": [
+      "спане",
+      "съновидение",
+      "мечта"
+     ]
+    },
+    {
+     "blue": [
+      "Sueño",
+      "soñar",
+      "yo sueño"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tengo sueño"
+     ],
+     "purple": [
+      "Спи"
+     ]
+    },
+    {
+     "blue": [
+      "soñar con",
+      "Sueño contigo."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1456",
+  "level": "A2",
+  "es": "llevar",
+  "type": "POLY",
+  "translation": "Нося • Водя • Нося (дреха) • Вече съм (от известно време)",
+  "forms": [
+   "llevar",
+   "llevo",
+   "lleva",
+   "llevas"
+  ],
+  "explanation": [
+   "Накратко: llevar означава нося нещо или водя някого на друго място, но също и нося дреха.",
+   "Заедно с период от време llevar показва колко дълго вече продължава нещо: Llevo una hora aquí. — Вече един час съм тук.",
+   "Формите за сегашно време са правилни: llevo, llevas, lleva."
+  ],
+  "examples": [
+   {
+    "es": "El camarero lleva los platos a la mesa.",
+    "lv": "Сервитьорът носи чиниите на масата."
+   },
+   {
+    "es": "¿Me llevas a la estación?",
+    "lv": "Ще ме заведеш ли до гарата?"
+   },
+   {
+    "es": "Hoy llevo una camisa azul.",
+    "lv": "Днес нося синя риза."
+   },
+   {
+    "es": "Mi abuelo lleva gafas.",
+    "lv": "Дядо ми носи очила."
+   },
+   {
+    "es": "Llevo dos años en España.",
+    "lv": "Вече две години съм в Испания."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "traer",
+    "meaning": "донасям; довеждам (насам)",
+    "example": "¿Me traes un vaso de agua? – Ще ми донесеш ли чаша вода?"
+   },
+   {
+    "word": "ponerse",
+    "meaning": "обличам си",
+    "example": "Me pongo el abrigo. – Обличам си палтото."
+   },
+   {
+    "word": "coger",
+    "meaning": "вземам",
+    "example": "Coge las llaves. – Вземи ключовете."
+   }
+  ],
+  "tip": [
+   "Llevar е в посока „натам“, а traer — в посока „насам“.",
+   "Ако след llevar стои дреха или очила, обикновено значи нося ги върху себе си, ако стои време (una hora, dos años) — нещо вече продължава толкова."
+  ],
+  "important": [
+   "Llevar описва това, което вече е облечено. За самото обличане се казва ponerse: Me pongo el abrigo.",
+   "„Вече една година съм тук“ обикновено е Llevo un año aquí, а не „Estoy un año aquí“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "llevar"
+     ],
+     "purple": [
+      "нося",
+      "водя"
+     ]
+    },
+    {
+     "blue": [
+      "llevar",
+      "Llevo una hora aquí."
+     ],
+     "purple": [
+      "вече",
+      "Вече",
+      "съм"
+     ]
+    },
+    {
+     "blue": [
+      "llevo",
+      "llevas",
+      "lleva"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "lleva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "носи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llevas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "заведеш"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llevo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "нося"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lleva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "носи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Llevo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Вече",
+       "съм"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "traer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "донасям",
+       "довеждам"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ponerse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "обличам си"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "coger"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "вземам"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Llevar",
+      "traer"
+     ]
+    },
+    {
+     "blue": [
+      "llevar",
+      "una hora",
+      "dos años"
+     ],
+     "purple": [
+      "нося",
+      "вече"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Llevar",
+      "ponerse",
+      "Me pongo el abrigo."
+     ]
+    },
+    {
+     "blue": [
+      "Llevo un año aquí"
+     ],
+     "purple": [
+      "Вече",
+      "съм"
+     ]
+    }
+   ]
+  }
+ }
+]

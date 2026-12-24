@@ -1,0 +1,11043 @@
+[
+ {
+  "id": "a2:1643",
+  "level": "A2",
+  "es": "la formación",
+  "type": "POLY",
+  "translation": "Образование, обучение • Образуване",
+  "forms": [
+   "formación",
+   "formaciones"
+  ],
+  "explanation": [
+   "Накратко: formación е образование или обучение за работа, а в природата и обществото — образуване на нещо.",
+   "Професионалното обучение е la formación profesional, което в Испания се съкращава FP.",
+   "Какво се образува, се посочва с de: la formación de hielo — образуване на лед."
+  ],
+  "examples": [
+   {
+    "es": "Tiene una buena formación en informática.",
+    "lv": "Тя има добро образование по информатика."
+   },
+   {
+    "es": "El frío ayuda a la formación de hielo.",
+    "lv": "Студът помага за образуването на лед."
+   },
+   {
+    "es": "La empresa paga la formación de sus empleados.",
+    "lv": "Фирмата плаща обучението на служителите си."
+   },
+   {
+    "es": "Estudiamos la formación de las montañas.",
+    "lv": "Учим за образуването на планините."
+   },
+   {
+    "es": "Busco trabajo, pero no tengo formación.",
+    "lv": "Търся работа, но нямам образование."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la educación",
+    "meaning": "образование; възпитание",
+    "example": "Todos tienen derecho a la educación. – Всички имат право на образование."
+   },
+   {
+    "word": "la forma",
+    "meaning": "форма; начин",
+    "example": "La mesa tiene forma de corazón. – Масата има форма на сърце."
+   },
+   {
+    "word": "los estudios",
+    "meaning": "следване; обучение",
+    "example": "Terminó sus estudios en junio. – Той завърши следването си през юни."
+   }
+  ],
+  "tip": [
+   "Ако става дума за работа или професия, това е образование или обучение. С de и природно явление (de hielo, de nubes) е образуване.",
+   "Глаголът е formar: образувам или обучавам."
+  ],
+  "important": [
+   "Училищното образование като цяло обикновено се нарича la educación, а подготовката за работа — la formación.",
+   "В множествено число ударението не се пише: las formaciones."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "formación"
+     ],
+     "purple": [
+      "образование",
+      "обучение",
+      "образуване"
+     ]
+    },
+    {
+     "blue": [
+      "la formación profesional",
+      "FP"
+     ],
+     "purple": [
+      "обучение"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "la formación de hielo"
+     ],
+     "purple": [
+      "образува",
+      "образуване"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "formación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "образование"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "formación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "образуването"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "formación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "обучението"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "formación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "образуването"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "formación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "образование"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la educación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "образование",
+       "възпитание"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la forma"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "форма",
+       "начин"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "los estudios"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "следване",
+       "обучение"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de",
+      "de hielo",
+      "de nubes"
+     ],
+     "purple": [
+      "образование",
+      "обучение",
+      "образуване"
+     ]
+    },
+    {
+     "blue": [
+      "formar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la educación",
+      "la formación"
+     ]
+    },
+    {
+     "blue": [
+      "las formaciones"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1652",
+  "level": "A2",
+  "es": "la obra",
+  "type": "POLY",
+  "translation": "Произведение • Строителни работи, ремонт • Пиеса",
+  "forms": [
+   "obra",
+   "obras"
+  ],
+  "explanation": [
+   "Накратко: obra е произведение, което някой е създал: картина, книга, музика.",
+   "Obras в множествено число на улицата или вкъщи са строителни работи или ремонт: estar de obras.",
+   "В театъра una obra или una obra de teatro е пиеса, представление."
+  ],
+  "examples": [
+   {
+    "es": "Este cuadro es una obra de Goya.",
+    "lv": "Тази картина е произведение на Гоя."
+   },
+   {
+    "es": "La calle está cortada por obras.",
+    "lv": "Улицата е затворена заради строителни работи."
+   },
+   {
+    "es": "Anoche vimos una obra de teatro muy divertida.",
+    "lv": "Снощи гледахме много забавна пиеса."
+   },
+   {
+    "es": "El museo tiene más de mil obras.",
+    "lv": "Музеят има повече от хиляда произведения."
+   },
+   {
+    "es": "Los vecinos están de obras.",
+    "lv": "Съседите правят ремонт."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el trabajo",
+    "meaning": "работа (платена)",
+    "example": "Mi trabajo empieza a las ocho. – Работата ми започва в осем."
+   },
+   {
+    "word": "el edificio",
+    "meaning": "сграда",
+    "example": "Es un edificio moderno. – Това е модерна сграда."
+   },
+   {
+    "word": "el cuadro",
+    "meaning": "картина",
+    "example": "El cuadro está en el salón. – Картината е в хола."
+   }
+  ],
+  "tip": [
+   "С името на автора това е произведение, с de teatro — пиеса, с calle или ruido — строителни работи.",
+   "Una obra maestra е шедьовър."
+  ],
+  "important": [
+   "Работата, на която се ходи всеки ден, е el trabajo, а не la obra.",
+   "Строителният работник е el obrero."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "obra"
+     ],
+     "purple": [
+      "произведение"
+     ]
+    },
+    {
+     "blue": [
+      "Obras",
+      "estar de obras"
+     ],
+     "purple": [
+      "строителни работи",
+      "ремонт"
+     ]
+    },
+    {
+     "blue": [
+      "una obra",
+      "una obra de teatro"
+     ],
+     "purple": [
+      "пиеса"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "obra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "произведение"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "obras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "строителни работи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "obra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "пиеса"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "obras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "произведения"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "obras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ремонт"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el trabajo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "работа"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el edificio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "сграда"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cuadro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "картина"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de teatro",
+      "calle",
+      "ruido"
+     ],
+     "purple": [
+      "произведение",
+      "пиеса",
+      "строителни работи"
+     ]
+    },
+    {
+     "blue": [
+      "Una obra maestra"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el trabajo",
+      "la obra"
+     ]
+    },
+    {
+     "blue": [
+      "el obrero"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1654",
+  "level": "A2",
+  "es": "terminar",
+  "type": "POLY",
+  "translation": "Приключвам • Свършвам • Скъсвам (с някого)",
+  "forms": [
+   "terminar",
+   "termina",
+   "terminado",
+   "terminaron"
+  ],
+  "explanation": [
+   "Накратко: terminar е приключвам нещо, а ако подлогът е събитие или период, е свършвам.",
+   "Terminar de и глагол означава да приключиш с действието: terminar de comer — приключвам с яденето.",
+   "За двойка terminar con alguien означава скъсвам с някого."
+  ],
+  "examples": [
+   {
+    "es": "¿Has terminado los deberes?",
+    "lv": "Приключи ли с домашните?"
+   },
+   {
+    "es": "La película termina a las once.",
+    "lv": "Филмът свършва в единайсет."
+   },
+   {
+    "es": "Lucía ha terminado con su novio.",
+    "lv": "Лусия скъса с приятеля си."
+   },
+   {
+    "es": "Cuando termines de comer, llámame.",
+    "lv": "Когато приключиш с яденето, обади ми се."
+   },
+   {
+    "es": "Las clases terminaron en junio.",
+    "lv": "Учебните занятия свършиха през юни."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "empezar",
+    "meaning": "започвам",
+    "example": "La clase empieza ya. – Урокът вече започва."
+   },
+   {
+    "word": "acabar",
+    "meaning": "завършвам; свършвам",
+    "example": "El café se ha acabado. – Кафето свърши."
+   },
+   {
+    "word": "dejar de",
+    "meaning": "преставам",
+    "example": "Dejó de fumar. – Той престана да пуши."
+   }
+  ],
+  "tip": [
+   "Ако човек прави нещо, това е приключвам. Ако подлогът е la película или la clase, е свършвам.",
+   "Terminar и acabar в тези значения обикновено могат да се заменят един с друг."
+  ],
+  "important": [
+   "След terminar пред глагол трябва de: He terminado de leer, а не „he terminado leer“.",
+   "„Преставам да пуша“ е dejar de fumar, а не „terminar de fumar“: това би означавало да си допушиш цигарата."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "terminar"
+     ],
+     "purple": [
+      "приключвам",
+      "свършвам"
+     ]
+    },
+    {
+     "blue": [
+      "Terminar de",
+      "terminar de comer"
+     ],
+     "purple": [
+      "приключиш",
+      "приключвам"
+     ]
+    },
+    {
+     "blue": [
+      "terminar con alguien"
+     ],
+     "purple": [
+      "скъсвам"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "terminado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Приключи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "termina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "свършва"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "terminado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "скъса"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "termines"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "приключиш"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "terminaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "свършиха"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "empezar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "започвам"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "acabar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "завършвам",
+       "свършвам"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "dejar de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "преставам"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "la película",
+      "la clase"
+     ],
+     "purple": [
+      "приключвам",
+      "свършвам"
+     ]
+    },
+    {
+     "blue": [
+      "Terminar",
+      "acabar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "terminar",
+      "de",
+      "He terminado de leer"
+     ]
+    },
+    {
+     "blue": [
+      "dejar de fumar"
+     ],
+     "purple": [
+      "допушиш"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1682",
+  "level": "A2",
+  "es": "el concierto",
+  "type": "POLY",
+  "translation": "Концерт • Споразумение",
+  "forms": [
+   "concierto"
+  ],
+  "explanation": [
+   "Накратко: concierto обикновено е концерт, а в официалния език може да бъде и споразумение между институции или фирми.",
+   "Concierto е и музикално произведение: un concierto para violín — концерт за цигулка.",
+   "Второто значение се среща в новините и договорите: firmar un concierto — подписвам споразумение."
+  ],
+  "examples": [
+   {
+    "es": "El concierto empieza a las nueve y media.",
+    "lv": "Концертът започва в девет и половина."
+   },
+   {
+    "es": "El hospital tiene un concierto con mi seguro.",
+    "lv": "Болницата има споразумение с моя застраховател."
+   },
+   {
+    "es": "El concierto dura más de dos horas.",
+    "lv": "Концертът трае повече от два часа."
+   },
+   {
+    "es": "El Gobierno firmó un concierto con las escuelas.",
+    "lv": "Правителството подписа споразумение с училищата."
+   },
+   {
+    "es": "Fue un concierto al aire libre.",
+    "lv": "Беше концерт на открито."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el acuerdo",
+    "meaning": "споразумение; съгласие",
+    "example": "Por fin hay un acuerdo. – Най-после има споразумение."
+   },
+   {
+    "word": "la orquesta",
+    "meaning": "оркестър",
+    "example": "La orquesta toca muy bien. – Оркестърът свири много добре."
+   },
+   {
+    "word": "el espectáculo",
+    "meaning": "представление; шоу",
+    "example": "El espectáculo dura una hora. – Представлението трае един час."
+   }
+  ],
+  "tip": [
+   "С entrada, música или tocar това е концерт, с firmar и институция — споразумение.",
+   "Un colegio concertado в Испания е частно училище, което има споразумение с държавата за финансиране."
+  ],
+  "important": [
+   "В ежедневието споразумението е el acuerdo; concierto в това значение е официална дума.",
+   "„Отивам на концерт“ се казва с a: ir a un concierto."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "concierto"
+     ],
+     "purple": [
+      "концерт",
+      "споразумение"
+     ]
+    },
+    {
+     "blue": [
+      "Concierto",
+      "un concierto para violín"
+     ],
+     "purple": [
+      "концерт"
+     ]
+    },
+    {
+     "blue": [
+      "firmar un concierto"
+     ],
+     "purple": [
+      "споразумение"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "concierto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Концертът"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "concierto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "споразумение"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "concierto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Концертът"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "concierto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "споразумение"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "concierto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "концерт"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el acuerdo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "споразумение",
+       "съгласие"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la orquesta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "оркестър"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el espectáculo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "представление",
+       "шоу"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "entrada",
+      "música",
+      "tocar",
+      "firmar"
+     ],
+     "purple": [
+      "концерт",
+      "споразумение"
+     ]
+    },
+    {
+     "blue": [
+      "Un colegio concertado"
+     ],
+     "purple": [
+      "споразумение"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el acuerdo",
+      "concierto"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "ir a un concierto"
+     ],
+     "purple": [
+      "концерт"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1687",
+  "level": "A2",
+  "es": "el enlace",
+  "type": "POLY",
+  "translation": "Линк • Връзка (в транспорта) • Бракосъчетание",
+  "forms": [
+   "enlace"
+  ],
+  "explanation": [
+   "Накратко: enlace е линк в интернет, но и връзка, например между влакове или пътища.",
+   "В тържествения език el enlace е бракосъчетание: така се пише в покани и вестници.",
+   "Глаголът е enlazar — свързвам."
+  ],
+  "examples": [
+   {
+    "es": "Te mando el enlace del vídeo.",
+    "lv": "Изпращам ти линка към видеото."
+   },
+   {
+    "es": "En esta estación hay enlace con el metro.",
+    "lv": "На тази гара има връзка с метрото."
+   },
+   {
+    "es": "El enlace se celebró en una iglesia pequeña.",
+    "lv": "Бракосъчетанието се състоя в малка църква."
+   },
+   {
+    "es": "Este enlace no funciona.",
+    "lv": "Този линк не работи."
+   },
+   {
+    "es": "Perdimos el enlace con el tren de Sevilla.",
+    "lv": "Изпуснахме връзката с влака за Севиля."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la página",
+    "meaning": "страница",
+    "example": "La página no se abre. – Страницата не се отваря."
+   },
+   {
+    "word": "la boda",
+    "meaning": "сватба",
+    "example": "La boda es en mayo. – Сватбата е през май."
+   },
+   {
+    "word": "la conexión",
+    "meaning": "връзка; свързване",
+    "example": "La conexión a internet es lenta. – Интернет връзката е бавна."
+   }
+  ],
+  "tip": [
+   "С vídeo, página или correo това е линк, с tren или metro — връзка, с celebrar — бракосъчетание.",
+   "Общата идея на всички значения е „това, което свързва“: страници, пътища или двама души."
+  ],
+  "important": [
+   "В разговор сватбата се нарича la boda. El enlace звучи тържествено.",
+   "В компютъра се кликва върху линка: haz clic en el enlace, с en."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "enlace"
+     ],
+     "purple": [
+      "линк",
+      "връзка"
+     ]
+    },
+    {
+     "blue": [
+      "el enlace"
+     ],
+     "purple": [
+      "бракосъчетание"
+     ]
+    },
+    {
+     "blue": [
+      "enlazar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "enlace"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "линка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "enlace"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "връзка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "enlace"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Бракосъчетанието"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "enlace"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "линк"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "enlace"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "връзката"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la página"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "страница"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la boda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "сватба"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la conexión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "връзка",
+       "свързване"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "vídeo",
+      "página",
+      "correo",
+      "tren",
+      "metro",
+      "celebrar"
+     ],
+     "purple": [
+      "линк",
+      "връзка",
+      "бракосъчетание"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "la boda",
+      "El enlace"
+     ]
+    },
+    {
+     "blue": [
+      "haz clic en el enlace",
+      "en"
+     ],
+     "purple": [
+      "линка"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1695",
+  "level": "A2",
+  "es": "el nombre",
+  "type": "POLY",
+  "translation": "Име • Название • Съществително",
+  "forms": [
+   "nombre"
+  ],
+  "explanation": [
+   "Накратко: nombre е името на човек, а за предмет, място или фирма — название.",
+   "В граматиката el nombre е съществително, също като el sustantivo.",
+   "Nombre y apellidos във формуляр означава „име и фамилии“: испанците обикновено имат две фамилии."
+  ],
+  "examples": [
+   {
+    "es": "Mi nombre es Laura.",
+    "lv": "Името ми е Лаура."
+   },
+   {
+    "es": "No recuerdo el nombre del restaurante.",
+    "lv": "Не помня названието на ресторанта."
+   },
+   {
+    "es": "«Mesa» es un nombre femenino.",
+    "lv": "„Mesa“ (маса) е съществително от женски род."
+   },
+   {
+    "es": "¿Qué nombre le ponéis al gato?",
+    "lv": "Какво име ще дадете на котката?"
+   },
+   {
+    "es": "El pueblo tiene un nombre muy raro.",
+    "lv": "Селото има много странно название."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el apellido",
+    "meaning": "фамилия",
+    "example": "¿Cómo se escribe tu apellido? – Как се пише фамилията ти?"
+   },
+   {
+    "word": "la palabra",
+    "meaning": "дума",
+    "example": "No entiendo esta palabra. – Не разбирам тази дума."
+   },
+   {
+    "word": "el título",
+    "meaning": "заглавие",
+    "example": "El título del libro es corto. – Заглавието на книгата е кратко."
+   }
+  ],
+  "tip": [
+   "Човекът и животното имат име, мястото и фирмата — название, а в часа по граматика е съществително.",
+   "При резервация се казва a nombre de: una mesa a nombre de Ozola."
+  ],
+  "important": [
+   "Не бъркай двете думи: името на човек е el nombre, а думата в езика е la palabra.",
+   "„Казвам се Анна“ е me llamo Anna или mi nombre es Anna, а не „mi llamo Anna“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "nombre"
+     ],
+     "purple": [
+      "името",
+      "название"
+     ]
+    },
+    {
+     "blue": [
+      "el nombre",
+      "el sustantivo"
+     ],
+     "purple": [
+      "съществително"
+     ]
+    },
+    {
+     "blue": [
+      "Nombre y apellidos"
+     ],
+     "purple": [
+      "име"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "nombre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Името"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "nombre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "названието"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "nombre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "съществително"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "nombre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "име"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "nombre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "название"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el apellido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "фамилия"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la palabra"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "дума"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el título"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "заглавие"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "име",
+      "название",
+      "съществително"
+     ]
+    },
+    {
+     "blue": [
+      "a nombre de",
+      "una mesa a nombre de Ozola"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el nombre",
+      "la palabra"
+     ],
+     "purple": [
+      "името"
+     ]
+    },
+    {
+     "blue": [
+      "me llamo Anna",
+      "mi nombre es Anna"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1698",
+  "level": "A2",
+  "es": "próximo",
+  "type": "POLY",
+  "translation": "Следващ • Близък",
+  "forms": [
+   "próximo",
+   "próxima",
+   "próximos"
+  ],
+  "explanation": [
+   "Накратко: próximo е следващ поред, а с a — близък до някое място или време.",
+   "В значение „следващ“ обикновено стои пред съществителното: la próxima semana, el próximo tren.",
+   "В значение „близък“ стои след съществителното: un pueblo próximo a la costa."
+  ],
+  "examples": [
+   {
+    "es": "La próxima parada es la nuestra.",
+    "lv": "Следващата спирка е нашата."
+   },
+   {
+    "es": "Vivo en un pueblo próximo a Valencia.",
+    "lv": "Живея в село близо до Валенсия."
+   },
+   {
+    "es": "El próximo verano vamos a Italia.",
+    "lv": "Следващото лято ще ходим в Италия."
+   },
+   {
+    "es": "El hotel está próximo a la playa.",
+    "lv": "Хотелът е близо до плажа."
+   },
+   {
+    "es": "Los próximos días va a llover.",
+    "lv": "През следващите дни ще вали."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "siguiente",
+    "meaning": "следващ; последващ",
+    "example": "Al día siguiente volvimos a casa. – На следващия ден се върнахме вкъщи."
+   },
+   {
+    "word": "cercano",
+    "meaning": "близък",
+    "example": "Es un amigo cercano. – Той е близък приятел."
+   },
+   {
+    "word": "pasado",
+    "meaning": "минал",
+    "example": "El año pasado viajé mucho. – Миналата година пътувах много."
+   }
+  ],
+  "tip": [
+   "Пред semana, mes, parada или vez това е следващ, с a и място — близо до.",
+   "При сбогуване може да се каже ¡Hasta la próxima! — „До следващия път!“"
+  ],
+  "important": [
+   "В разказ за миналото „на следващия ден“ е al día siguiente, а не „el próximo día“.",
+   "В ежедневието „близо до“ по-често е cerca de: Vivo cerca de Valencia."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "próximo",
+      "a"
+     ],
+     "purple": [
+      "следващ",
+      "близък"
+     ]
+    },
+    {
+     "blue": [
+      "la próxima semana",
+      "el próximo tren"
+     ],
+     "purple": [
+      "следващ"
+     ]
+    },
+    {
+     "blue": [
+      "un pueblo próximo a la costa"
+     ],
+     "purple": [
+      "близък"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "próxima"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Следващата"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "próximo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "близо"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "próximo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Следващото"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "próximo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "близо"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "próximos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "следващите"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "siguiente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "следващ",
+       "последващ"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cercano"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "близък"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pasado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "минал"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "semana",
+      "mes",
+      "parada",
+      "vez",
+      "a"
+     ],
+     "purple": [
+      "следващ",
+      "близо"
+     ]
+    },
+    {
+     "blue": [
+      "¡Hasta la próxima!"
+     ],
+     "purple": [
+      "следващия"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "al día siguiente"
+     ]
+    },
+    {
+     "blue": [
+      "cerca de",
+      "Vivo cerca de Valencia."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1703",
+  "level": "A2",
+  "es": "económico",
+  "type": "POLY",
+  "translation": "Евтин • Икономически, икономичен",
+  "forms": [
+   "económico",
+   "económica",
+   "económicos"
+  ],
+  "explanation": [
+   "Накратко: económico е евтин, изгоден, а също и икономически, тоест свързан с икономиката и парите.",
+   "За кола или уред económico може да означава, че харчи малко: икономична кола.",
+   "Думата се съгласува със съществителното: un menú económico, la crisis económica."
+  ],
+  "examples": [
+   {
+    "es": "Buscamos un hotel económico.",
+    "lv": "Търсим евтин хотел."
+   },
+   {
+    "es": "El país tiene problemas económicos.",
+    "lv": "Страната има икономически проблеми."
+   },
+   {
+    "es": "Aquí el menú es muy económico.",
+    "lv": "Тук дневното меню е много евтино."
+   },
+   {
+    "es": "La crisis económica duró tres años.",
+    "lv": "Икономическата криза продължи три години."
+   },
+   {
+    "es": "Mi coche es económico: gasta poca gasolina.",
+    "lv": "Колата ми е икономична: харчи малко бензин."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "barato",
+    "meaning": "евтин",
+    "example": "Estos zapatos son baratos. – Тези обувки са евтини."
+   },
+   {
+    "word": "caro",
+    "meaning": "скъп",
+    "example": "El piso es muy caro. – Апартаментът е много скъп."
+   },
+   {
+    "word": "la economía",
+    "meaning": "икономика",
+    "example": "La economía crece poco. – Икономиката расте слабо."
+   }
+  ],
+  "tip": [
+   "С hotel, menú или precio това е евтин, с crisis, problema или situación — икономически.",
+   "Económico звучи по-учтиво от barato, затова често се използва в рекламите."
+  ],
+  "important": [
+   "Barato може да означава и лошо качество, а económico обикновено — само добра цена.",
+   "„Икономически проблеми“ е problemas económicos, защото problema е от мъжки род."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "económico"
+     ],
+     "purple": [
+      "евтин",
+      "икономически"
+     ]
+    },
+    {
+     "blue": [
+      "económico"
+     ],
+     "purple": [
+      "икономична"
+     ]
+    },
+    {
+     "blue": [
+      "un menú económico",
+      "la crisis económica"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "económico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "евтин"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "económicos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "икономически"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "económico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "евтино"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "económica"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Икономическата"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "económico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "икономична"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "barato"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "евтин"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "caro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "скъп"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la economía"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "икономика"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "hotel",
+      "menú",
+      "precio",
+      "crisis",
+      "problema",
+      "situación"
+     ],
+     "purple": [
+      "евтин",
+      "икономически"
+     ]
+    },
+    {
+     "blue": [
+      "Económico",
+      "barato"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Barato",
+      "económico"
+     ]
+    },
+    {
+     "blue": [
+      "problemas económicos",
+      "problema"
+     ],
+     "purple": [
+      "Икономически"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1708",
+  "level": "A2",
+  "es": "fuera",
+  "type": "POLY",
+  "translation": "Навън • Заминал • Извън",
+  "forms": [
+   "fuera"
+  ],
+  "explanation": [
+   "Накратко: fuera е навън, тоест не на закрито. Ако човек е на път, означава, че е заминал.",
+   "С de е извън: fuera de la ciudad — извън града.",
+   "Думата не се променя. Противоположното е dentro — вътре."
+  ],
+  "examples": [
+   {
+    "es": "Los niños juegan fuera.",
+    "lv": "Децата играят навън."
+   },
+   {
+    "es": "Mi jefa está fuera esta semana.",
+    "lv": "Тази седмица шефката ми е заминала."
+   },
+   {
+    "es": "Vivimos fuera de la ciudad.",
+    "lv": "Живеем извън града."
+   },
+   {
+    "es": "Hace mucho frío ahí fuera.",
+    "lv": "Там навън е много студено."
+   },
+   {
+    "es": "Hoy cenamos fuera.",
+    "lv": "Днес ще вечеряме навън."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dentro",
+    "meaning": "вътре",
+    "example": "El gato está dentro. – Котката е вътре."
+   },
+   {
+    "word": "afuera",
+    "meaning": "навън",
+    "example": "Salimos afuera un momento. – Излязохме навън за момент."
+   },
+   {
+    "word": "lejos",
+    "meaning": "далече",
+    "example": "La playa está lejos. – Плажът е далече."
+   }
+  ],
+  "tip": [
+   "С de това е извън. С време (una semana, dos días) обикновено означава, че някой е заминал.",
+   "Възклицанието ¡Fuera! означава „Вън!“ и звучи грубо."
+  ],
+  "important": [
+   "„Извън дома“ е fuera de casa, с de, а не „fuera la casa“.",
+   "Fuera е и форма на глаголите ser и ir: si yo fuera rico — ако бях богат."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fuera"
+     ],
+     "purple": [
+      "навън",
+      "заминал"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "fuera de la ciudad"
+     ],
+     "purple": [
+      "извън"
+     ]
+    },
+    {
+     "blue": [
+      "dentro"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fuera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "навън"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fuera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "заминала"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fuera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "извън"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fuera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "навън"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fuera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "навън"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dentro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "вътре"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "afuera"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "навън"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "lejos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "далече"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de",
+      "una semana",
+      "dos días"
+     ],
+     "purple": [
+      "извън",
+      "заминал"
+     ]
+    },
+    {
+     "blue": [
+      "¡Fuera!"
+     ],
+     "purple": [
+      "Вън"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "fuera de casa",
+      "de"
+     ],
+     "purple": [
+      "Извън"
+     ]
+    },
+    {
+     "blue": [
+      "Fuera",
+      "ser",
+      "ir",
+      "si yo fuera rico"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1710",
+  "level": "A2",
+  "es": "reformar",
+  "type": "POLY",
+  "translation": "Ремонтирам • Реформирам",
+  "forms": [
+   "reformar",
+   "reforman",
+   "reformado"
+  ],
+  "explanation": [
+   "Накратко: reformar е ремонтирам или преустройвам апартамент или къща, а в политиката — реформирам закон или система.",
+   "Съществителното е la reforma: ремонт или реформа.",
+   "Формите са правилни: reformo, reformas, reforma."
+  ],
+  "examples": [
+   {
+    "es": "Queremos reformar la cocina este año.",
+    "lv": "Тази година искаме да ремонтираме кухнята."
+   },
+   {
+    "es": "El Gobierno quiere reformar la ley.",
+    "lv": "Правителството иска да реформира закона."
+   },
+   {
+    "es": "Hemos reformado todo el piso.",
+    "lv": "Ремонтирахме целия апартамент."
+   },
+   {
+    "es": "Hay que reformar el sistema de exámenes.",
+    "lv": "Системата на изпитите трябва да се реформира."
+   },
+   {
+    "es": "Reforman el hotel en invierno.",
+    "lv": "Ще ремонтират хотела през зимата."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "reparar",
+    "meaning": "поправям",
+    "example": "¿Puedes reparar la radio? – Можеш ли да поправиш радиото?"
+   },
+   {
+    "word": "pintar",
+    "meaning": "боядисвам; рисувам",
+    "example": "Pintamos la pared de blanco. – Боядисваме стената в бяло."
+   },
+   {
+    "word": "construir",
+    "meaning": "строя",
+    "example": "Allí van a construir un puente. – Там ще строят мост."
+   }
+  ],
+  "tip": [
+   "С casa, piso или baño това е ремонтирам, с ley или sistema — реформирам.",
+   "Надписът Cerrado por reformas означава „затворено поради ремонт“."
+  ],
+  "important": [
+   "Да поправиш кола или телефон е reparar или arreglar, а не reformar.",
+   "Да преправиш или скъсиш дреха е arreglar la ropa, а не reformar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "reformar"
+     ],
+     "purple": [
+      "ремонтирам",
+      "реформирам"
+     ]
+    },
+    {
+     "blue": [
+      "la reforma"
+     ]
+    },
+    {
+     "blue": [
+      "reformo",
+      "reformas",
+      "reforma"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "reformar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ремонтираме"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reformar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "реформира"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reformado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ремонтирахме"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reformar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "реформира"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Reforman"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ремонтират"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "reparar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "поправям"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pintar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "боядисвам",
+       "рисувам"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "construir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "строя"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "casa",
+      "piso",
+      "baño",
+      "ley",
+      "sistema"
+     ],
+     "purple": [
+      "ремонтирам",
+      "реформирам"
+     ]
+    },
+    {
+     "blue": [
+      "Cerrado por reformas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "reparar",
+      "arreglar",
+      "reformar"
+     ]
+    },
+    {
+     "blue": [
+      "arreglar la ropa",
+      "reformar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1731",
+  "level": "A2",
+  "es": "la tableta",
+  "type": "POLY",
+  "translation": "Таблет • Таблетка • Плочка (шоколад)",
+  "forms": [
+   "tableta",
+   "tabletas"
+  ],
+  "explanation": [
+   "Накратко: tableta е таблет, таблетка лекарство или плочка шоколад.",
+   "И трите неща са плоски; думата е свързана с tabla (дъска).",
+   "За шоколада обикновено се добавя de chocolate: una tableta de chocolate."
+  ],
+  "examples": [
+   {
+    "es": "Leo las noticias en la tableta.",
+    "lv": "Чета новините на таблета."
+   },
+   {
+    "es": "Tome una tableta después de comer.",
+    "lv": "Вземете една таблетка след хранене."
+   },
+   {
+    "es": "Hemos comido una tableta de chocolate entera.",
+    "lv": "Изядохме цяла плочка шоколад."
+   },
+   {
+    "es": "La tableta no tiene batería.",
+    "lv": "Батерията на таблета е изтощена."
+   },
+   {
+    "es": "Quedan dos tabletas en la caja.",
+    "lv": "В кутията са останали две таблетки."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el ordenador",
+    "meaning": "компютър",
+    "example": "Mi ordenador es muy lento. – Компютърът ми е много бавен."
+   },
+   {
+    "word": "la pastilla",
+    "meaning": "хапче; таблетка",
+    "example": "Esta pastilla es para el dolor. – Това хапче е против болка."
+   },
+   {
+    "word": "el móvil",
+    "meaning": "мобилен телефон",
+    "example": "He perdido el móvil. – Загубих си мобилния телефон."
+   }
+  ],
+  "tip": [
+   "С batería или pantalla това е таблет, с tomar — таблетка, с de chocolate — плочка.",
+   "На шега коремните „плочки“ също се наричат tableta de chocolate."
+  ],
+  "important": [
+   "В ежедневието таблетката обикновено се нарича la pastilla.",
+   "Таблетът в Испания често се нарича и на английски: la tablet."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tableta"
+     ],
+     "purple": [
+      "таблет",
+      "таблетка",
+      "плочка"
+     ]
+    },
+    {
+     "blue": [
+      "tabla"
+     ]
+    },
+    {
+     "blue": [
+      "de chocolate",
+      "una tableta de chocolate"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tableta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "таблета"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tableta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "таблетка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tableta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "плочка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tableta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "таблета"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tabletas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "таблетки"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el ordenador"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "компютър"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pastilla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "хапче",
+       "таблетка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el móvil"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "мобилен телефон"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "batería",
+      "pantalla",
+      "tomar",
+      "de chocolate"
+     ],
+     "purple": [
+      "таблет",
+      "таблетка",
+      "плочка"
+     ]
+    },
+    {
+     "blue": [
+      "tableta de chocolate"
+     ],
+     "purple": [
+      "плочки"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la pastilla"
+     ],
+     "purple": [
+      "таблетката"
+     ]
+    },
+    {
+     "blue": [
+      "la tablet"
+     ],
+     "purple": [
+      "Таблетът"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1733",
+  "level": "A2",
+  "es": "el equipo",
+  "type": "POLY",
+  "translation": "Отбор, екип • Екипировка",
+  "forms": [
+   "equipo",
+   "equipos"
+  ],
+  "explanation": [
+   "Накратко: equipo е отбор в спорта или екип в работата, а също и екипировка — нещата, нужни за определена работа или спорт.",
+   "Видът на екипировката се посочва с de: equipo de esquí — ски екипировка.",
+   "Un equipo de música е музикална уредба за вкъщи."
+  ],
+  "examples": [
+   {
+    "es": "Nuestro equipo lleva camisetas verdes.",
+    "lv": "Нашият отбор носи зелени фланелки."
+   },
+   {
+    "es": "El equipo de esquí es caro.",
+    "lv": "Ски екипировката е скъпа."
+   },
+   {
+    "es": "Trabajo en un equipo de ocho personas.",
+    "lv": "Работя в екип от осем души."
+   },
+   {
+    "es": "Los bomberos revisan su equipo.",
+    "lv": "Пожарникарите проверяват екипировката си."
+   },
+   {
+    "es": "Hay doce equipos en la liga.",
+    "lv": "В лигата има дванайсет отбора."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el grupo",
+    "meaning": "група",
+    "example": "Viajamos en un grupo pequeño. – Пътуваме в малка група."
+   },
+   {
+    "word": "el equipaje",
+    "meaning": "багаж",
+    "example": "Mi equipaje pesa veinte kilos. – Багажът ми тежи двайсет килограма."
+   },
+   {
+    "word": "la herramienta",
+    "meaning": "инструмент",
+    "example": "Necesito una herramienta. – Трябва ми инструмент."
+   }
+  ],
+  "tip": [
+   "Ако става дума за хора, това е отбор или екип, ако става дума за вещи — екипировка.",
+   "„Работя в екип“ е trabajar en equipo, без член."
+  ],
+  "important": [
+   "Не бъркай el equipo с el equipaje: el equipaje е багажът за пътуване.",
+   "Дори ако в отбора има много хора, глаголът е в единствено число: El equipo juega bien."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "equipo"
+     ],
+     "purple": [
+      "отбор",
+      "екип",
+      "екипировка"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "equipo de esquí"
+     ],
+     "purple": [
+      "екипировката",
+      "екипировка"
+     ]
+    },
+    {
+     "blue": [
+      "Un equipo de música"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "equipo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "отбор"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "equipo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "екипировката"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "equipo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "екип"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "equipo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "екипировката"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "equipos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "отбора"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el grupo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "група"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el equipaje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "багаж"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la herramienta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "инструмент"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "отбор",
+      "екип",
+      "екипировка"
+     ]
+    },
+    {
+     "blue": [
+      "trabajar en equipo"
+     ],
+     "purple": [
+      "екип"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el equipo",
+      "el equipaje"
+     ]
+    },
+    {
+     "blue": [
+      "El equipo juega bien."
+     ],
+     "purple": [
+      "отбора"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1735",
+  "level": "A2",
+  "es": "el consejo",
+  "type": "POLY",
+  "translation": "Съвет (към някого) • Съвет (група хора)",
+  "forms": [
+   "consejo",
+   "consejos"
+  ],
+  "explanation": [
+   "Накратко: consejo е съвет, който даваш на приятел, а официално е и съвет — група хора, която взима решения.",
+   "Във второто значение съветът обикновено е с допълнение: el Consejo de Ministros — Министерският съвет.",
+   "„Давам съвет“ е dar un consejo, „искам съвет“ — pedir consejo."
+  ],
+  "examples": [
+   {
+    "es": "¿Me das un consejo?",
+    "lv": "Ще ми дадеш ли един съвет?"
+   },
+   {
+    "es": "El Consejo de Ministros se reúne los martes.",
+    "lv": "Министерският съвет заседава всеки вторник."
+   },
+   {
+    "es": "Sigo siempre los consejos de mi abuela.",
+    "lv": "Винаги следвам съветите на баба ми."
+   },
+   {
+    "es": "El consejo escolar decide el horario.",
+    "lv": "Училищният съвет определя разписанието."
+   },
+   {
+    "es": "Es un buen consejo, gracias.",
+    "lv": "Това е добър съвет, благодаря."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "aconsejar",
+    "meaning": "съветвам; препоръчвам",
+    "example": "Te aconsejo este vino. – Препоръчвам ти това вино."
+   },
+   {
+    "word": "la ayuda",
+    "meaning": "помощ",
+    "example": "Gracias por tu ayuda. – Благодаря ти за помощта."
+   },
+   {
+    "word": "la reunión",
+    "meaning": "събрание; среща",
+    "example": "La reunión es a las cuatro. – Събранието е в четири."
+   }
+  ],
+  "tip": [
+   "С dar, pedir и seguir това е съвет към някого, с de Ministros, escolar или europeo — съвет от хора.",
+   "И на български думата „съвет“ има същите две значения."
+  ],
+  "important": [
+   "Не бъркай el consejo с el conejo, което е заек.",
+   "Градската община или кметството е el ayuntamiento, а не el consejo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "consejo"
+     ],
+     "purple": [
+      "съвет"
+     ]
+    },
+    {
+     "blue": [
+      "el Consejo de Ministros"
+     ],
+     "purple": [
+      "съветът",
+      "съвет"
+     ]
+    },
+    {
+     "blue": [
+      "dar un consejo",
+      "pedir consejo"
+     ],
+     "purple": [
+      "съвет"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "consejo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "съвет"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Consejo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "съвет"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "consejos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "съветите"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "consejo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "съвет"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "consejo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "съвет"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "aconsejar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "съветвам",
+       "препоръчвам"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la ayuda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "помощ"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la reunión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "събрание",
+       "среща"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "dar",
+      "pedir",
+      "seguir",
+      "de Ministros",
+      "escolar",
+      "europeo"
+     ],
+     "purple": [
+      "съвет"
+     ]
+    },
+    {
+     "purple": [
+      "съвет"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el consejo",
+      "el conejo"
+     ]
+    },
+    {
+     "blue": [
+      "el ayuntamiento",
+      "el consejo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1747",
+  "level": "A2",
+  "es": "el salón",
+  "type": "POLY",
+  "translation": "Хол • Салон • Изложение",
+  "forms": [
+   "salón",
+   "salones"
+  ],
+  "explanation": [
+   "Накратко: salón вкъщи е хол, а в града — салон или зала.",
+   "Голямото изложение в даден бранш също се нарича salón: el salón del automóvil — автомобилно изложение.",
+   "Видът на салона се посочва с de: salón de belleza — салон за красота."
+  ],
+  "examples": [
+   {
+    "es": "Vemos la tele en el salón.",
+    "lv": "Гледаме телевизия в хола."
+   },
+   {
+    "es": "Mi vecina tiene un salón de belleza.",
+    "lv": "Съседката ми има салон за красота."
+   },
+   {
+    "es": "El salón del automóvil abre el jueves.",
+    "lv": "Автомобилното изложение се открива в четвъртък."
+   },
+   {
+    "es": "El salón tiene dos ventanas grandes.",
+    "lv": "Холът има два големи прозореца."
+   },
+   {
+    "es": "Los salones de peluquería cierran los lunes.",
+    "lv": "Фризьорските салони са затворени всеки понеделник."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la habitación",
+    "meaning": "стая",
+    "example": "Mi habitación es pequeña. – Стаята ми е малка."
+   },
+   {
+    "word": "el comedor",
+    "meaning": "трапезария",
+    "example": "Cenamos en el comedor. – Вечеряме в трапезарията."
+   },
+   {
+    "word": "la feria",
+    "meaning": "панаир; изложение",
+    "example": "La feria del libro es en junio. – Панаирът на книгата е през юни."
+   }
+  ],
+  "tip": [
+   "Със sofá или tele това е хол, с de belleza — салон, с del automóvil или del cómic — изложение.",
+   "El salón de actos е актовата зала в училище или учреждение."
+  ],
+  "important": [
+   "Спалнята е el dormitorio, а не el salón.",
+   "В множествено число ударението не се пише: el salón, los salones."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "salón"
+     ],
+     "purple": [
+      "хол",
+      "салон"
+     ]
+    },
+    {
+     "blue": [
+      "salón",
+      "el salón del automóvil"
+     ],
+     "purple": [
+      "изложение"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "salón de belleza"
+     ],
+     "purple": [
+      "салона",
+      "салон"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "salón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "хола"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "салон"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "изложение"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Холът"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "салони"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la habitación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "стая"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el comedor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "трапезария"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la feria"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "панаир",
+       "изложение"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sofá",
+      "tele",
+      "de belleza",
+      "del automóvil",
+      "del cómic"
+     ],
+     "purple": [
+      "хол",
+      "салон",
+      "изложение"
+     ]
+    },
+    {
+     "blue": [
+      "El salón de actos"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el dormitorio",
+      "el salón"
+     ]
+    },
+    {
+     "blue": [
+      "el salón",
+      "los salones"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1754",
+  "level": "A2",
+  "es": "el diente",
+  "type": "POLY",
+  "translation": "Зъб • Скилидка чесън",
+  "forms": [
+   "diente",
+   "dientes"
+  ],
+  "explanation": [
+   "Накратко: diente е зъб в устата, а в кухнята un diente de ajo е скилидка чесън.",
+   "Предните зъби са los dientes, а кътниците — las muelas.",
+   "И трионът, и гребенът имат зъби: los dientes de la sierra."
+  ],
+  "examples": [
+   {
+    "es": "Me lavo los dientes dos veces al día.",
+    "lv": "Мия си зъбите два пъти на ден."
+   },
+   {
+    "es": "Añade dos dientes de ajo.",
+    "lv": "Добави две скилидки чесън."
+   },
+   {
+    "es": "Al bebé le ha salido un diente.",
+    "lv": "На бебето му поникна зъб."
+   },
+   {
+    "es": "Un diente de ajo es suficiente.",
+    "lv": "Една скилидка чесън е достатъчна."
+   },
+   {
+    "es": "Tienes algo entre los dientes.",
+    "lv": "Имаш нещо между зъбите."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la muela",
+    "meaning": "кътник",
+    "example": "Me duele una muela. – Боли ме един кътник."
+   },
+   {
+    "word": "la boca",
+    "meaning": "уста",
+    "example": "No hables con la boca llena. – Не говори с пълна уста."
+   },
+   {
+    "word": "el ajo",
+    "meaning": "чесън",
+    "example": "No me gusta el ajo. – Не обичам чесън."
+   }
+  ],
+  "tip": [
+   "Ако наблизо има de ajo, това е скилидка. Иначе почти винаги е зъб.",
+   "El diente de león е глухарче: буквално „лъвски зъб“."
+  ],
+  "important": [
+   "„Мия си зъбите“ е lavarse los dientes, с члена los, а не с mis.",
+   "За „боли ме зъб“ обикновено се казва me duele una muela, защото често боли точно кътникът."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "diente",
+      "un diente de ajo"
+     ],
+     "purple": [
+      "зъб",
+      "скилидка чесън"
+     ]
+    },
+    {
+     "blue": [
+      "los dientes",
+      "las muelas"
+     ],
+     "purple": [
+      "зъби"
+     ]
+    },
+    {
+     "blue": [
+      "los dientes de la sierra"
+     ],
+     "purple": [
+      "зъби"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "dientes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "зъбите"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dientes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "скилидки чесън"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "diente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "зъб"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "diente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "скилидка чесън"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dientes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "зъбите"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la muela"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "кътник"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la boca"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "уста"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el ajo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "чесън"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de ajo"
+     ],
+     "purple": [
+      "скилидка",
+      "зъб"
+     ]
+    },
+    {
+     "blue": [
+      "El diente de león"
+     ],
+     "purple": [
+      "зъб"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "lavarse los dientes",
+      "los",
+      "mis"
+     ],
+     "purple": [
+      "зъбите"
+     ]
+    },
+    {
+     "blue": [
+      "me duele una muela"
+     ],
+     "purple": [
+      "зъб"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3",
+  "level": "B1",
+  "es": "el hábito",
+  "type": "POLY",
+  "translation": "Навик • Монашеско расо",
+  "forms": [
+   "hábito",
+   "hábitos"
+  ],
+  "explanation": [
+   "Накратко: hábito е навик, който се повтаря редовно, а в манастира е монашеско расо — на монах или монахиня.",
+   "За навик се казва tener el hábito de и глагол: tener el hábito de leer.",
+   "Множественото число е los hábitos: hábitos sanos — здравословни навици."
+  ],
+  "examples": [
+   {
+    "es": "Leer antes de dormir es un buen hábito.",
+    "lv": "Четенето преди сън е добър навик."
+   },
+   {
+    "es": "El monje lleva un hábito marrón.",
+    "lv": "Монахът носи кафяво расо."
+   },
+   {
+    "es": "Quiero cambiar mis hábitos.",
+    "lv": "Искам да променя навиците си."
+   },
+   {
+    "es": "La monja se quitó el hábito.",
+    "lv": "Монахинята съблече расото си."
+   },
+   {
+    "es": "Fumar es un mal hábito.",
+    "lv": "Пушенето е лош навик."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la costumbre",
+    "meaning": "обичай; навик",
+    "example": "Es una costumbre española. – Това е испански обичай."
+   },
+   {
+    "word": "la rutina",
+    "meaning": "ежедневие; рутина",
+    "example": "Mi rutina empieza a las siete. – Ежедневието ми започва в седем."
+   },
+   {
+    "word": "el traje",
+    "meaning": "костюм",
+    "example": "Lleva un traje gris. – Той носи сив костюм."
+   }
+  ],
+  "tip": [
+   "С monje или monja това е расо, с bueno, malo или sano — навик.",
+   "Поговорката El hábito no hace al monje означава: расото не прави монаха, тоест външността може да лъже."
+  ],
+  "important": [
+   "Народният обичай е la costumbre, а не el hábito.",
+   "Буквата h не се произнася: hábito започва със звука „а“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hábito"
+     ],
+     "purple": [
+      "навик",
+      "монашеско расо"
+     ]
+    },
+    {
+     "blue": [
+      "tener el hábito de",
+      "tener el hábito de leer"
+     ],
+     "purple": [
+      "навик"
+     ]
+    },
+    {
+     "blue": [
+      "los hábitos",
+      "hábitos sanos"
+     ],
+     "purple": [
+      "навици"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "hábito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "навик"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hábito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "расо"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hábitos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "навиците"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hábito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "расото"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hábito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "навик"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la costumbre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "обичай",
+       "навик"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la rutina"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ежедневие",
+       "рутина"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el traje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "костюм"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "monje",
+      "monja",
+      "bueno",
+      "malo",
+      "sano"
+     ],
+     "purple": [
+      "расо",
+      "навик"
+     ]
+    },
+    {
+     "blue": [
+      "El hábito no hace al monje"
+     ],
+     "purple": [
+      "расото"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la costumbre",
+      "el hábito"
+     ]
+    },
+    {
+     "blue": [
+      "hábito"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:10",
+  "level": "B1",
+  "es": "el acento",
+  "type": "POLY",
+  "translation": "Акцент • Ударение",
+  "forms": [
+   "acento"
+  ],
+  "explanation": [
+   "Накратко: acento е акцентът, с който говори някой, а също и ударението в думата.",
+   "При писане acento е знакът за ударение над гласната: á, é, í, ó, ú.",
+   "„Говоря с акцент“ е tener acento, „поставям ударение върху нещо важно“ — poner el acento en algo."
+  ],
+  "examples": [
+   {
+    "es": "Habla español con acento francés.",
+    "lv": "Той говори испански с френски акцент."
+   },
+   {
+    "es": "En «café» el acento está en la última sílaba.",
+    "lv": "В „café“ ударението е на последната сричка."
+   },
+   {
+    "es": "Me encanta el acento de Andalucía.",
+    "lv": "Много ми харесва андалуският акцент."
+   },
+   {
+    "es": "Esta palabra lleva acento en la «i».",
+    "lv": "Тази дума има ударение върху „i“."
+   },
+   {
+    "es": "Casi no tienes acento.",
+    "lv": "Почти нямаш акцент."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la tilde",
+    "meaning": "знак за ударение",
+    "example": "«Árbol» lleva tilde. – „Árbol“ се пише с ударение."
+   },
+   {
+    "word": "la pronunciación",
+    "meaning": "произношение",
+    "example": "Tu pronunciación es muy buena. – Произношението ти е много добро."
+   },
+   {
+    "word": "la sílaba",
+    "meaning": "сричка",
+    "example": "Esta palabra tiene tres sílabas. – Тази дума има три срички."
+   }
+  ],
+  "tip": [
+   "С народност или място (francés, de Andalucía) това е акцент, със sílaba или palabra — ударение.",
+   "Писменият знак точно се нарича la tilde или el acento gráfico."
+  ],
+  "important": [
+   "Ударението може да промени значението: papa е папа, а papá — татко.",
+   "И на български, и на испански ударението може да е на различни срички, но на испански често е на предпоследната, затова слушай внимателно."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "acento"
+     ],
+     "purple": [
+      "акцентът",
+      "ударението"
+     ]
+    },
+    {
+     "blue": [
+      "acento"
+     ],
+     "purple": [
+      "ударение"
+     ]
+    },
+    {
+     "blue": [
+      "tener acento",
+      "poner el acento en algo"
+     ],
+     "purple": [
+      "акцент",
+      "ударение"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "acento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "акцент"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ударението"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "акцент"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ударение"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "акцент"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la tilde"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "знак за ударение"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pronunciación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "произношение"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la sílaba"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "сричка"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "francés",
+      "de Andalucía",
+      "sílaba",
+      "palabra"
+     ],
+     "purple": [
+      "акцент",
+      "ударение"
+     ]
+    },
+    {
+     "blue": [
+      "la tilde",
+      "el acento gráfico"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "papa",
+      "papá"
+     ],
+     "purple": [
+      "Ударението"
+     ]
+    },
+    {
+     "purple": [
+      "ударението"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:11",
+  "level": "B1",
+  "es": "la alarma",
+  "type": "POLY",
+  "translation": "Тревога • Аларма",
+  "forms": [
+   "alarma"
+  ],
+  "explanation": [
+   "Накратко: alarma е тревога при опасност, а също и аларма в дома или колата.",
+   "„Вдигам тревога“ е dar la alarma. Ако алармата се задейства, се казва salta la alarma.",
+   "В телефона la alarma е будилникът: poner la alarma a las siete."
+  ],
+  "examples": [
+   {
+    "es": "Un vecino dio la alarma.",
+    "lv": "Един съсед вдигна тревога."
+   },
+   {
+    "es": "La alarma del coche no me deja dormir.",
+    "lv": "Алармата на колата не ме оставя да спя."
+   },
+   {
+    "es": "Fue una falsa alarma.",
+    "lv": "Беше фалшива тревога."
+   },
+   {
+    "es": "Han puesto una alarma en la tienda.",
+    "lv": "В магазина сложиха аларма."
+   },
+   {
+    "es": "Si hay fuego, suena la alarma.",
+    "lv": "Ако има пожар, звучи алармата."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el despertador",
+    "meaning": "будилник",
+    "example": "El despertador suena a las seis. – Будилникът звъни в шест."
+   },
+   {
+    "word": "el peligro",
+    "meaning": "опасност",
+    "example": "No hay peligro. – Няма опасност."
+   },
+   {
+    "word": "el aviso",
+    "meaning": "съобщение; предупреждение",
+    "example": "Hay un aviso en la puerta. – На вратата има съобщение."
+   }
+  ],
+  "tip": [
+   "С dar и falsa това е тревога, с coche и casa — обикновено аларма.",
+   "Надписът Edificio con alarma предупреждава, че сградата има аларма."
+  ],
+  "important": [
+   "Глаголът alarmar означава „тревожа“, а не „включвам алармата“.",
+   "Думата alarma е от женски род: la alarma, una alarma."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "alarma"
+     ],
+     "purple": [
+      "тревога",
+      "аларма"
+     ]
+    },
+    {
+     "blue": [
+      "dar la alarma",
+      "salta la alarma"
+     ],
+     "purple": [
+      "тревога",
+      "алармата"
+     ]
+    },
+    {
+     "blue": [
+      "la alarma",
+      "poner la alarma a las siete"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "alarma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "тревога"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alarma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Алармата"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alarma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "тревога"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alarma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "аларма"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alarma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "алармата"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el despertador"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "будилник"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el peligro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "опасност"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el aviso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "съобщение",
+       "предупреждение"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "dar",
+      "falsa",
+      "coche",
+      "casa"
+     ],
+     "purple": [
+      "тревога",
+      "аларма"
+     ]
+    },
+    {
+     "blue": [
+      "Edificio con alarma"
+     ],
+     "purple": [
+      "аларма"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "alarmar"
+     ],
+     "purple": [
+      "алармата"
+     ]
+    },
+    {
+     "blue": [
+      "alarma",
+      "la alarma",
+      "una alarma"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:23",
+  "level": "B1",
+  "es": "el/la familiar",
+  "type": "POLY",
+  "translation": "Роднина • Семеен • Познат",
+  "forms": [
+   "familiar",
+   "familiares"
+  ],
+  "explanation": [
+   "Накратко: un familiar е роднина мъж, а una familiar — роднина жена.",
+   "Като прилагателно familiar стои след съществителното и означава семеен: una cena familiar — семейна вечеря.",
+   "Ако глас или лице е familiar, изглежда познато."
+  ],
+  "examples": [
+   {
+    "es": "Un familiar mío vive en Chile.",
+    "lv": "Един мой роднина живее в Чили."
+   },
+   {
+    "es": "Es una empresa familiar.",
+    "lv": "Това е семейна фирма."
+   },
+   {
+    "es": "Tu cara me resulta familiar.",
+    "lv": "Лицето ти ми изглежда познато."
+   },
+   {
+    "es": "Solo pueden entrar los familiares del paciente.",
+    "lv": "Могат да влизат само роднините на пациента."
+   },
+   {
+    "es": "El domingo tenemos una comida familiar.",
+    "lv": "В неделя имаме семеен обяд."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la familia",
+    "meaning": "семейство",
+    "example": "Mi familia es grande. – Семейството ми е голямо."
+   },
+   {
+    "word": "el pariente",
+    "meaning": "роднина",
+    "example": "Es un pariente lejano. – Той ми е далечен роднина."
+   },
+   {
+    "word": "conocido",
+    "meaning": "известен; познат",
+    "example": "Es una canción conocida. – Това е известна песен."
+   }
+  ],
+  "tip": [
+   "С un, los или mis това обикновено е роднина, след съществително — семеен, с me resulta или me suena — познат.",
+   "Формата за двата рода е една: el familiar, la familiar."
+  ],
+  "important": [
+   "Los familiares са роднините, а la familia — семейството.",
+   "Прочутият човек е famoso, а не familiar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "un familiar",
+      "una familiar"
+     ],
+     "purple": [
+      "роднина"
+     ]
+    },
+    {
+     "blue": [
+      "familiar",
+      "una cena familiar"
+     ],
+     "purple": [
+      "семеен",
+      "семейна"
+     ]
+    },
+    {
+     "blue": [
+      "familiar"
+     ],
+     "purple": [
+      "познато"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "familiar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "роднина"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "familiar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "семейна"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "familiar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "познато"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "familiares"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "роднините"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "familiar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "семеен"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la familia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "семейство"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pariente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "роднина"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "conocido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "известен",
+       "познат"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "un",
+      "los",
+      "mis",
+      "me resulta",
+      "me suena"
+     ],
+     "purple": [
+      "роднина",
+      "семеен",
+      "познат"
+     ]
+    },
+    {
+     "blue": [
+      "el familiar",
+      "la familiar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Los familiares",
+      "la familia"
+     ],
+     "purple": [
+      "роднините"
+     ]
+    },
+    {
+     "blue": [
+      "famoso",
+      "familiar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:52",
+  "level": "B1",
+  "es": "el/la pendiente",
+  "type": "POLY",
+  "translation": "Склон • Обеца • Недовършен",
+  "forms": [
+   "pendiente",
+   "pendientes"
+  ],
+  "explanation": [
+   "Накратко: la pendiente в женски род е склон, а el pendiente в мъжки род е обеца.",
+   "Като прилагателно pendiente е недовършен или нерешен: un problema pendiente.",
+   "Estar pendiente de означава следя, наглеждам: Estoy pendiente del niño."
+  ],
+  "examples": [
+   {
+    "es": "La casa está en una pendiente.",
+    "lv": "Къщата е на склон."
+   },
+   {
+    "es": "He perdido un pendiente de oro.",
+    "lv": "Загубих една златна обеца."
+   },
+   {
+    "es": "Tengo mucho trabajo pendiente.",
+    "lv": "Имам много недовършена работа."
+   },
+   {
+    "es": "La pendiente es peligrosa con nieve.",
+    "lv": "Склонът е опасен, когато има сняг."
+   },
+   {
+    "es": "¿Te gustan mis pendientes nuevos?",
+    "lv": "Харесват ли ти новите ми обеци?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la cuesta",
+    "meaning": "нагорнище; наклон",
+    "example": "La cuesta es muy larga. – Нагорнището е много дълго."
+   },
+   {
+    "word": "el anillo",
+    "meaning": "пръстен",
+    "example": "El anillo es de mi abuela. – Пръстенът е на баба ми."
+   },
+   {
+    "word": "el collar",
+    "meaning": "огърлица",
+    "example": "Este collar es muy bonito. – Тази огърлица е много красива."
+   }
+  ],
+  "tip": [
+   "Гледай члена: la е склон, el — обеца. След друго съществително е недовършен.",
+   "Представи си нещо, което виси: обецата виси на ухото, а недовършената работа още „виси“."
+  ],
+  "important": [
+   "За обеците обикновено се говори в множествено число: los pendientes, unos pendientes de plata.",
+   "Не бъркай pendiente с independiente, което означава „независим“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la pendiente",
+      "el pendiente"
+     ],
+     "purple": [
+      "склон",
+      "обеца"
+     ]
+    },
+    {
+     "blue": [
+      "pendiente",
+      "un problema pendiente"
+     ],
+     "purple": [
+      "недовършен"
+     ]
+    },
+    {
+     "blue": [
+      "Estar pendiente de",
+      "Estoy pendiente del niño."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pendiente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "склон"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pendiente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "обеца"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pendiente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "недовършена"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pendiente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Склонът"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pendientes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "обеци"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la cuesta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "нагорнище",
+       "наклон"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el anillo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "пръстен"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el collar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "огърлица"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "la",
+      "el"
+     ],
+     "purple": [
+      "склон",
+      "обеца",
+      "недовършен"
+     ]
+    },
+    {
+     "purple": [
+      "обецата",
+      "недовършената"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "los pendientes",
+      "unos pendientes de plata"
+     ],
+     "purple": [
+      "обеците"
+     ]
+    },
+    {
+     "blue": [
+      "pendiente",
+      "independiente"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:94",
+  "level": "B1",
+  "es": "la ausencia",
+  "type": "POLY",
+  "translation": "Отсъствие • Липса",
+  "forms": [
+   "ausencia"
+  ],
+  "explanation": [
+   "Накратко: ausencia е отсъствие, когато човекът не е на място, а също и липса на нещо.",
+   "Какво липсва, се посочва с de: ausencia de luz — липса на светлина.",
+   "Прилагателното е ausente — отсъстващ. Противоположното е la presencia — присъствие."
+  ],
+  "examples": [
+   {
+    "es": "Nadie notó mi ausencia.",
+    "lv": "Никой не забеляза отсъствието ми."
+   },
+   {
+    "es": "La ausencia de lluvia es un problema.",
+    "lv": "Липсата на дъжд е проблем."
+   },
+   {
+    "es": "Durante su ausencia, yo cuido las plantas.",
+    "lv": "По време на нейното отсъствие аз се грижа за растенията."
+   },
+   {
+    "es": "Se nota la ausencia de interés.",
+    "lv": "Усеща се липсата на интерес."
+   },
+   {
+    "es": "Volvió después de una larga ausencia.",
+    "lv": "Той се върна след дълго отсъствие."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la falta",
+    "meaning": "липса; грешка",
+    "example": "La falta de sueño es mala. – Липсата на сън е вредна."
+   },
+   {
+    "word": "la presencia",
+    "meaning": "присъствие",
+    "example": "Tu presencia me ayuda. – Присъствието ти ми помага."
+   },
+   {
+    "word": "el viaje",
+    "meaning": "пътуване",
+    "example": "El viaje dura dos días. – Пътуването трае два дни."
+   }
+  ],
+  "tip": [
+   "С mi, tu, su или larga това е отсъствие, с de и предмет — липса.",
+   "Изразът brillar por su ausencia е ироничен: „блести с отсъствието си“."
+  ],
+  "important": [
+   "В ежедневието липсата по-често е la falta: falta de tiempo — липса на време.",
+   "Недостатъкът в характера е el defecto, а не la ausencia."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ausencia"
+     ],
+     "purple": [
+      "отсъствие",
+      "липса"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "ausencia de luz"
+     ],
+     "purple": [
+      "липсва",
+      "липса"
+     ]
+    },
+    {
+     "blue": [
+      "ausente",
+      "la presencia"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "ausencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "отсъствието"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ausencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Липсата"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ausencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "отсъствие"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ausencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "липсата"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ausencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "отсъствие"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la falta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "липса",
+       "грешка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la presencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "присъствие"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el viaje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "пътуване"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mi",
+      "tu",
+      "su",
+      "larga",
+      "de"
+     ],
+     "purple": [
+      "отсъствие",
+      "липса"
+     ]
+    },
+    {
+     "blue": [
+      "brillar por su ausencia"
+     ],
+     "purple": [
+      "отсъствието"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la falta",
+      "falta de tiempo"
+     ],
+     "purple": [
+      "липсата",
+      "липса"
+     ]
+    },
+    {
+     "blue": [
+      "el defecto",
+      "la ausencia"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:102",
+  "level": "B1",
+  "es": "agudo",
+  "type": "POLY",
+  "translation": "Остър (за болест, болка) • Остроумен • Писклив • Заострен",
+  "forms": [
+   "agudo",
+   "aguda"
+  ],
+  "explanation": [
+   "Накратко: agudo е „остър“ в различен смисъл. За болест и болка е остър, силен.",
+   "За човек или забележка е остроумен, за звук — писклив, висок, за форма — заострен.",
+   "Думата се съгласува със съществителното: un dolor agudo, una voz aguda."
+  ],
+  "examples": [
+   {
+    "es": "Tiene una bronquitis aguda.",
+    "lv": "Той има остър бронхит."
+   },
+   {
+    "es": "Tu comentario fue muy agudo.",
+    "lv": "Забележката ти беше много остроумна."
+   },
+   {
+    "es": "La niña dio un grito agudo.",
+    "lv": "Момиченцето нададе писклив вик."
+   },
+   {
+    "es": "El pájaro tiene el pico agudo.",
+    "lv": "Птицата има заострена човка."
+   },
+   {
+    "es": "Sentí un dolor agudo en la rodilla.",
+    "lv": "Усетих остра болка в коляното."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "grave",
+    "meaning": "нисък (за звук); тежък",
+    "example": "Tiene una voz grave. – Той има нисък глас."
+   },
+   {
+    "word": "afilado",
+    "meaning": "остър (за нож)",
+    "example": "El cuchillo está muy afilado. – Ножът е много остър."
+   },
+   {
+    "word": "gracioso",
+    "meaning": "забавен; смешен",
+    "example": "Es un chiste gracioso. – Това е смешен виц."
+   }
+  ],
+  "tip": [
+   "С dolor или enfermedad това е остър, с comentario — остроумен, с voz или sonido — писклив, с pico или punta — заострен.",
+   "В граматиката una palabra aguda е дума с ударение на последната сричка: café, reloj."
+  ],
+  "important": [
+   "Острият нож е afilado, а не agudo. Лютият сос е picante.",
+   "Противоположното за звук е grave (нисък), а не bajo: bajo за звук обикновено означава „тих“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "agudo"
+     ],
+     "purple": [
+      "остър"
+     ]
+    },
+    {
+     "purple": [
+      "остроумен",
+      "писклив",
+      "заострен"
+     ]
+    },
+    {
+     "blue": [
+      "un dolor agudo",
+      "una voz aguda"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "aguda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "остър"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "agudo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "остроумна"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "agudo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "писклив"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "agudo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "заострена"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "agudo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "остра"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "grave"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "нисък",
+       "тежък"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "afilado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "остър"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "gracioso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "забавен",
+       "смешен"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "dolor",
+      "enfermedad",
+      "comentario",
+      "voz",
+      "sonido",
+      "pico",
+      "punta"
+     ],
+     "purple": [
+      "остър",
+      "остроумен",
+      "писклив",
+      "заострен"
+     ]
+    },
+    {
+     "blue": [
+      "una palabra aguda",
+      "café",
+      "reloj"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "afilado",
+      "agudo",
+      "picante"
+     ]
+    },
+    {
+     "blue": [
+      "grave",
+      "bajo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:110",
+  "level": "B1",
+  "es": "animado",
+  "type": "POLY",
+  "translation": "Оживен • Весел • Анимационен, анимиран",
+  "forms": [
+   "animado",
+   "animada",
+   "animados"
+  ],
+  "explanation": [
+   "Накратко: animado за място или събитие е оживен, пълен с хора, а за човек — весел, в добро настроение.",
+   "За филми и изображения animado е анимационен или анимиран: dibujos animados — анимационни филми.",
+   "Estar animado a и глагол означава, че човек има желание да направи нещо."
+  ],
+  "examples": [
+   {
+    "es": "Por la noche el barrio está muy animado.",
+    "lv": "Вечер кварталът е много оживен."
+   },
+   {
+    "es": "Hoy te veo más animada.",
+    "lv": "Днес ми изглеждаш по-весела."
+   },
+   {
+    "es": "A mi hijo le encantan los dibujos animados.",
+    "lv": "Синът ми обожава анимационни филми."
+   },
+   {
+    "es": "Fue una fiesta muy animada.",
+    "lv": "Беше много оживено парти."
+   },
+   {
+    "es": "Me mandó una imagen animada de un gato.",
+    "lv": "Тя ми изпрати анимирана картинка на котка."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "tranquilo",
+    "meaning": "спокоен; тих",
+    "example": "Es un barrio tranquilo. – Това е спокоен квартал."
+   },
+   {
+    "word": "alegre",
+    "meaning": "радостен; весел",
+    "example": "Mi tía es una persona alegre. – Леля ми е весел човек."
+   },
+   {
+    "word": "aburrido",
+    "meaning": "скучен; отегчен",
+    "example": "El niño está aburrido. – Детето е отегчено."
+   }
+  ],
+  "tip": [
+   "С calle, bar или barrio това е оживен, с човек — весел, с dibujos, película или imagen — анимационен или анимиран.",
+   "Глаголът animar означава окуражавам: ¡Anímate! — „Горе главата!“"
+  ],
+  "important": [
+   "За настроението на човек се казва estar animado, а човекът, който винаги е весел, е alegre.",
+   "Анимационните филми на испански обикновено са в множествено число: los dibujos animados."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "animado"
+     ],
+     "purple": [
+      "оживен",
+      "весел"
+     ]
+    },
+    {
+     "blue": [
+      "animado",
+      "dibujos animados"
+     ],
+     "purple": [
+      "анимационен",
+      "анимиран",
+      "анимационни"
+     ]
+    },
+    {
+     "blue": [
+      "Estar animado a"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "animado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "оживен"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "animada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "по-весела"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "animados"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "анимационни"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "animada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "оживено"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "animada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "анимирана"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "tranquilo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "спокоен",
+       "тих"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "alegre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "радостен",
+       "весел"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aburrido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "скучен",
+       "отегчен"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "calle",
+      "bar",
+      "barrio",
+      "dibujos",
+      "película",
+      "imagen"
+     ],
+     "purple": [
+      "оживен",
+      "весел",
+      "анимационен",
+      "анимиран"
+     ]
+    },
+    {
+     "blue": [
+      "animar",
+      "¡Anímate!"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "estar animado",
+      "alegre"
+     ]
+    },
+    {
+     "blue": [
+      "los dibujos animados"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:124",
+  "level": "B1",
+  "es": "la observación",
+  "type": "POLY",
+  "translation": "Наблюдение • Забележка",
+  "forms": [
+   "observación",
+   "observaciones"
+  ],
+  "explanation": [
+   "Накратко: observación е наблюдение, когато нещо се гледа внимателно, а също и забележка, която се казва или пише.",
+   "Глаголът е observar — наблюдавам, забелязвам.",
+   "За забележка се използва hacer: hacer una observación."
+  ],
+  "examples": [
+   {
+    "es": "La observación de aves es su afición.",
+    "lv": "Наблюдението на птици е хобито му."
+   },
+   {
+    "es": "¿Puedo hacer una observación?",
+    "lv": "Може ли да направя една забележка?"
+   },
+   {
+    "es": "El científico escribe sus observaciones.",
+    "lv": "Ученият записва наблюденията си."
+   },
+   {
+    "es": "La profesora puso una observación en mi trabajo.",
+    "lv": "Учителката написа забележка на работата ми."
+   },
+   {
+    "es": "Es una observación muy interesante.",
+    "lv": "Това е много интересна забележка."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la nota",
+    "meaning": "бележка; оценка",
+    "example": "Te he dejado una nota. – Оставих ти бележка."
+   },
+   {
+    "word": "el comentario",
+    "meaning": "коментар; забележка",
+    "example": "Gracias por tu comentario. – Благодаря за коментара ти."
+   },
+   {
+    "word": "mirar",
+    "meaning": "гледам",
+    "example": "Mira esa casa. – Погледни онази къща."
+   }
+  ],
+  "tip": [
+   "С hacer или poner това обикновено е забележка, с de aves, de estrellas или наука — наблюдение.",
+   "Във формуляр полето Observaciones означава „Забележки“: там се пише допълнителна информация."
+  ],
+  "important": [
+   "В болницата estar en observación означава, че пациентът е под наблюдение от лекарите.",
+   "Училищната оценка е la nota, а не la observación."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "observación"
+     ],
+     "purple": [
+      "наблюдение",
+      "забележка"
+     ]
+    },
+    {
+     "blue": [
+      "observar"
+     ]
+    },
+    {
+     "blue": [
+      "hacer",
+      "hacer una observación"
+     ],
+     "purple": [
+      "забележка"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "observación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Наблюдението"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "observación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "забележка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "observaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "наблюденията"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "observación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "забележка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "observación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "забележка"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la nota"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "бележка",
+       "оценка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el comentario"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "коментар",
+       "забележка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mirar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "гледам"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "hacer",
+      "poner",
+      "de aves",
+      "de estrellas"
+     ],
+     "purple": [
+      "забележка",
+      "наблюдение"
+     ]
+    },
+    {
+     "blue": [
+      "Observaciones"
+     ],
+     "purple": [
+      "Забележки"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "estar en observación"
+     ],
+     "purple": [
+      "наблюдение"
+     ]
+    },
+    {
+     "blue": [
+      "la nota",
+      "la observación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:134",
+  "level": "B1",
+  "es": "la llamada",
+  "type": "POLY",
+  "translation": "Обаждане • Призив",
+  "forms": [
+   "llamada",
+   "llamadas"
+  ],
+  "explanation": [
+   "Накратко: llamada обикновено е телефонно обаждане, но може да бъде и призив да се направи нещо.",
+   "Обаждането може да се направи или получи: hacer una llamada, recibir una llamada.",
+   "Думата идва от llamar — обаждам се, викам."
+  ],
+  "examples": [
+   {
+    "es": "Tienes tres llamadas perdidas.",
+    "lv": "Имаш три пропуснати обаждания."
+   },
+   {
+    "es": "El alcalde hizo una llamada a la calma.",
+    "lv": "Кметът отправи призив за спокойствие."
+   },
+   {
+    "es": "Ayer recibí cinco llamadas de trabajo.",
+    "lv": "Вчера получих пет служебни обаждания."
+   },
+   {
+    "es": "Espero una llamada importante.",
+    "lv": "Чакам важно обаждане."
+   },
+   {
+    "es": "Nadie respondió a su llamada de ayuda.",
+    "lv": "Никой не откликна на нейния призив за помощ."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "llamar",
+    "meaning": "обаждам се; викам",
+    "example": "Te llamo esta tarde. – Ще ти се обадя днес следобед."
+   },
+   {
+    "word": "el timbre",
+    "meaning": "звънец",
+    "example": "Suena el timbre. – Звънецът звъни."
+   },
+   {
+    "word": "el mensaje",
+    "meaning": "съобщение",
+    "example": "Te he mandado un mensaje. – Изпратих ти съобщение."
+   }
+  ],
+  "tip": [
+   "С teléfono или perdida това е обаждане, с a la calma или a la paz — призив.",
+   "„Обаждам се“ е hacer una llamada или просто llamar."
+  ],
+  "important": [
+   "Звънецът на вратата е el timbre, църковната камбана — la campana, а не la llamada.",
+   "Поканата за празник е la invitación, а не la llamada."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "llamada"
+     ],
+     "purple": [
+      "обаждане",
+      "призив"
+     ]
+    },
+    {
+     "blue": [
+      "hacer una llamada",
+      "recibir una llamada"
+     ],
+     "purple": [
+      "Обаждането"
+     ]
+    },
+    {
+     "blue": [
+      "llamar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "llamadas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "обаждания"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llamada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "призив"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llamadas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "обаждания"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llamada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "обаждане"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llamada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "призив"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "llamar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "обаждам се",
+       "викам"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el timbre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "звънец"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el mensaje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "съобщение"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "teléfono",
+      "perdida",
+      "a la calma",
+      "a la paz"
+     ],
+     "purple": [
+      "обаждане",
+      "призив"
+     ]
+    },
+    {
+     "blue": [
+      "hacer una llamada",
+      "llamar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el timbre",
+      "la campana",
+      "la llamada"
+     ]
+    },
+    {
+     "blue": [
+      "la invitación",
+      "la llamada"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:161",
+  "level": "B1",
+  "es": "la instrucción",
+  "type": "POLY",
+  "translation": "Указание • Обучение, образование",
+  "forms": [
+   "instrucción",
+   "instrucciones"
+  ],
+  "explanation": [
+   "Накратко: instrucción е указание как се прави нещо, а също и обучение или образование.",
+   "В значение „указание“ обикновено се използва в множествено число: seguir las instrucciones.",
+   "Las instrucciones de uso са указанията за употреба."
+  ],
+  "examples": [
+   {
+    "es": "Sigue las instrucciones del médico.",
+    "lv": "Следвай указанията на лекаря."
+   },
+   {
+    "es": "Los soldados reciben instrucción durante tres meses.",
+    "lv": "Войниците преминават обучение в продължение на три месеца."
+   },
+   {
+    "es": "No entiendo las instrucciones de la lavadora.",
+    "lv": "Не разбирам указанията на пералнята."
+   },
+   {
+    "es": "Mi bisabuelo no tuvo mucha instrucción.",
+    "lv": "Прадядо ми нямаше голямо образование."
+   },
+   {
+    "es": "La primera instrucción es muy clara.",
+    "lv": "Първото указание е много ясно."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la formación",
+    "meaning": "обучение; образуване",
+    "example": "La formación dura un año. – Обучението трае една година."
+   },
+   {
+    "word": "la orden",
+    "meaning": "заповед",
+    "example": "El capitán da una orden. – Капитанът дава заповед."
+   },
+   {
+    "word": "el consejo",
+    "meaning": "съвет",
+    "example": "Necesito un consejo. – Трябва ми съвет."
+   }
+  ],
+  "tip": [
+   "В множествено число това обикновено са указания, а в единствено число без член (recibir instrucción) — обучение.",
+   "El manual de instrucciones е ръководството за уреда."
+  ],
+  "important": [
+   "За преподаването на език в училище се казва enseñar и la enseñanza; la instrucción звучи по-официално.",
+   "В множествено число ударението не се пише: la instrucción, las instrucciones."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "instrucción"
+     ],
+     "purple": [
+      "указание",
+      "обучение",
+      "образование"
+     ]
+    },
+    {
+     "blue": [
+      "seguir las instrucciones"
+     ],
+     "purple": [
+      "указание"
+     ]
+    },
+    {
+     "blue": [
+      "Las instrucciones de uso"
+     ],
+     "purple": [
+      "указанията"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "instrucciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "указанията"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "instrucción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "обучение"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "instrucciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "указанията"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "instrucción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "образование"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "instrucción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "указание"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la formación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "обучение",
+       "образуване"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la orden"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "заповед"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el consejo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "съвет"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "recibir instrucción"
+     ],
+     "purple": [
+      "указания",
+      "обучение"
+     ]
+    },
+    {
+     "blue": [
+      "El manual de instrucciones"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "enseñar",
+      "la enseñanza",
+      "la instrucción"
+     ]
+    },
+    {
+     "blue": [
+      "la instrucción",
+      "las instrucciones"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:173",
+  "level": "B1",
+  "es": "el asilo",
+  "type": "POLY",
+  "translation": "Убежище • Старчески дом",
+  "forms": [
+   "asilo"
+  ],
+  "explanation": [
+   "Накратко: asilo е убежище, което държавата дава на човек, бягащ от опасност, а също и старчески дом.",
+   "„Искам убежище“ е pedir asilo, без член.",
+   "Пълното название на старческия дом е un asilo de ancianos."
+  ],
+  "examples": [
+   {
+    "es": "La familia pidió asilo en España.",
+    "lv": "Семейството поиска убежище в Испания."
+   },
+   {
+    "es": "La señora vive en un asilo de ancianos.",
+    "lv": "Госпожата живее в старчески дом."
+   },
+   {
+    "es": "El país dio asilo a los refugiados.",
+    "lv": "Страната даде убежище на бежанците."
+   },
+   {
+    "es": "El viejo asilo está al lado de la iglesia.",
+    "lv": "Старият дом за възрастни е до църквата."
+   },
+   {
+    "es": "El periodista tiene derecho a asilo.",
+    "lv": "Журналистът има право на убежище."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el refugio",
+    "meaning": "подслон; планинска хижа",
+    "example": "Dormimos en un refugio de montaña. – Спахме в планинска хижа."
+   },
+   {
+    "word": "la residencia",
+    "meaning": "местожителство; дом за възрастни",
+    "example": "Mi abuelo está en una residencia. – Дядо ми е в дом за възрастни."
+   },
+   {
+    "word": "el refugiado",
+    "meaning": "бежанец",
+    "example": "Los refugiados necesitan ayuda. – Бежанците имат нужда от помощ."
+   }
+  ],
+  "tip": [
+   "С pedir, dar или político това е убежище, с de ancianos — старчески дом.",
+   "Политическото убежище е el asilo político."
+  ],
+  "important": [
+   "Днес домът за възрастни обикновено се нарича la residencia de mayores; el asilo звучи старомодно.",
+   "Мястото, където се криеш от дъжда, е el refugio, а не el asilo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "asilo"
+     ],
+     "purple": [
+      "убежище",
+      "старчески дом"
+     ]
+    },
+    {
+     "blue": [
+      "pedir asilo"
+     ],
+     "purple": [
+      "убежище"
+     ]
+    },
+    {
+     "blue": [
+      "un asilo de ancianos"
+     ],
+     "purple": [
+      "старческия дом"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "asilo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "убежище"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asilo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "старчески дом"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asilo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "убежище"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asilo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "дом за възрастни"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asilo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "убежище"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el refugio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "подслон",
+       "планинска хижа"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la residencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "местожителство",
+       "дом за възрастни"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el refugiado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "бежанец"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pedir",
+      "dar",
+      "político",
+      "de ancianos"
+     ],
+     "purple": [
+      "убежище",
+      "старчески дом"
+     ]
+    },
+    {
+     "blue": [
+      "el asilo político"
+     ],
+     "purple": [
+      "убежище"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la residencia de mayores",
+      "el asilo"
+     ]
+    },
+    {
+     "blue": [
+      "el refugio",
+      "el asilo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:184",
+  "level": "B1",
+  "es": "la redacción",
+  "type": "POLY",
+  "translation": "Съчинение • Редакция",
+  "forms": [
+   "redacción",
+   "redacciones"
+  ],
+  "explanation": [
+   "Накратко: redacción в училище е съчинение, а във вестник или телевизия е редакцията — помещенията и хората, които подготвят новините.",
+   "Глаголът е redactar — пиша, съставям текст.",
+   "Редакторът е el redactor, редакторката — la redactora."
+  ],
+  "examples": [
+   {
+    "es": "Tengo que escribir una redacción sobre mis vacaciones.",
+    "lv": "Трябва да напиша съчинение за ваканцията си."
+   },
+   {
+    "es": "Marta trabaja en la redacción de un periódico.",
+    "lv": "Марта работи в редакцията на вестник."
+   },
+   {
+    "es": "Tu redacción tiene pocas faltas.",
+    "lv": "В твоето съчинение има малко грешки."
+   },
+   {
+    "es": "La redacción está en la tercera planta.",
+    "lv": "Редакцията е на третия етаж."
+   },
+   {
+    "es": "El profesor corrige las redacciones.",
+    "lv": "Учителят проверява съчиненията."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el artículo",
+    "meaning": "статия; член (в граматиката)",
+    "example": "El artículo sale mañana. – Статията излиза утре."
+   },
+   {
+    "word": "la editorial",
+    "meaning": "издателство",
+    "example": "La editorial publica novelas. – Издателството публикува романи."
+   },
+   {
+    "word": "el texto",
+    "meaning": "текст",
+    "example": "Lee el texto dos veces. – Прочети текста два пъти."
+   }
+  ],
+  "tip": [
+   "С escribir и sobre това е съчинение, с periódico или revista — редакция.",
+   "Запомни: la tercera planta е третият етаж, защото партерът, la planta baja, не се брои."
+  ],
+  "important": [
+   "Издателството за книги е la editorial, а не la redacción.",
+   "В множествено число ударението не се пише: las redacciones."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "redacción"
+     ],
+     "purple": [
+      "съчинение",
+      "редакцията"
+     ]
+    },
+    {
+     "blue": [
+      "redactar"
+     ]
+    },
+    {
+     "blue": [
+      "el redactor",
+      "la redactora"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "redacción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "съчинение"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "redacción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "редакцията"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "redacción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "съчинение"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "redacción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Редакцията"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "redacciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "съчиненията"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el artículo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "статия",
+       "член"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la editorial"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "издателство"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el texto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "текст"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "escribir",
+      "sobre",
+      "periódico",
+      "revista"
+     ],
+     "purple": [
+      "съчинение",
+      "редакция"
+     ]
+    },
+    {
+     "blue": [
+      "la tercera planta",
+      "la planta baja"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la editorial",
+      "la redacción"
+     ]
+    },
+    {
+     "blue": [
+      "las redacciones"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:190",
+  "level": "B1",
+  "es": "el ascenso",
+  "type": "POLY",
+  "translation": "Изкачване, покачване • Повишение",
+  "forms": [
+   "ascenso"
+  ],
+  "explanation": [
+   "Накратко: ascenso е изкачване на планина или покачване на температура и числа, а в работата е повишение в длъжност.",
+   "В спорта el ascenso a primera е влизане в най-горната дивизия.",
+   "Глаголът е ascender — изкачвам се, получавам повишение."
+  ],
+  "examples": [
+   {
+    "es": "El ascenso a la cima dura seis horas.",
+    "lv": "Изкачването до върха трае шест часа."
+   },
+   {
+    "es": "Mi compañera ha conseguido un ascenso.",
+    "lv": "Колежката ми получи повишение."
+   },
+   {
+    "es": "Hay un ascenso de las temperaturas.",
+    "lv": "Има покачване на температурите."
+   },
+   {
+    "es": "Con el ascenso gana más dinero.",
+    "lv": "След повишението тя печели повече пари."
+   },
+   {
+    "es": "El equipo celebra el ascenso a primera división.",
+    "lv": "Отборът празнува влизането в първа дивизия."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la subida",
+    "meaning": "изкачване; повишаване",
+    "example": "La subida de precios es enorme. – Повишаването на цените е огромно."
+   },
+   {
+    "word": "el descenso",
+    "meaning": "спускане; спадане",
+    "example": "El descenso fue más fácil. – Спускането беше по-лесно."
+   },
+   {
+    "word": "el ascensor",
+    "meaning": "асансьор",
+    "example": "El ascensor no funciona. – Асансьорът не работи."
+   }
+  ],
+  "tip": [
+   "С trabajo, jefe или conseguir това е повишение, с temperatura — покачване, с cima — изкачване.",
+   "Противоположното е el descenso: спадане или спускане."
+  ],
+  "important": [
+   "Не бъркай el ascenso с el ascensor, което е асансьор.",
+   "Увеличението на заплатата е el aumento de sueldo. El ascenso означава нова, по-висока длъжност."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ascenso"
+     ],
+     "purple": [
+      "изкачване",
+      "покачване",
+      "повишение"
+     ]
+    },
+    {
+     "blue": [
+      "el ascenso a primera"
+     ],
+     "purple": [
+      "влизане"
+     ]
+    },
+    {
+     "blue": [
+      "ascender"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "ascenso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Изкачването"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ascenso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "повишение"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ascenso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "покачване"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ascenso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "повишението"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ascenso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "влизането"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la subida"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "изкачване",
+       "повишаване"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el descenso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "спускане",
+       "спадане"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el ascensor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "асансьор"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "trabajo",
+      "jefe",
+      "conseguir",
+      "temperatura",
+      "cima"
+     ],
+     "purple": [
+      "повишение",
+      "покачване",
+      "изкачване"
+     ]
+    },
+    {
+     "blue": [
+      "el descenso"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el ascenso",
+      "el ascensor"
+     ]
+    },
+    {
+     "blue": [
+      "el aumento de sueldo",
+      "El ascenso"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:201",
+  "level": "B1",
+  "es": "la actuación",
+  "type": "POLY",
+  "translation": "Изпълнение (на сцена) • Действия",
+  "forms": [
+   "actuación",
+   "actuaciones"
+  ],
+  "explanation": [
+   "Накратко: actuación е изпълнението на артист на сцената, а в новините често са и действията, например на полицията.",
+   "Глаголът е actuar — излизам на сцена, играя роля или действам.",
+   "Изпълнението на живо е una actuación en directo."
+  ],
+  "examples": [
+   {
+    "es": "La actuación del grupo empieza a las diez.",
+    "lv": "Изпълнението на групата започва в десет."
+   },
+   {
+    "es": "La rápida actuación de los médicos le salvó la vida.",
+    "lv": "Бързите действия на лекарите му спасиха живота."
+   },
+   {
+    "es": "El público aplaudió su actuación.",
+    "lv": "Публиката аплодира нейното изпълнение."
+   },
+   {
+    "es": "Muchos critican la actuación de la policía.",
+    "lv": "Мнозина критикуват действията на полицията."
+   },
+   {
+    "es": "Hoy hay dos actuaciones en el teatro.",
+    "lv": "Днес в театъра има две изпълнения."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el concierto",
+    "meaning": "концерт; споразумение",
+    "example": "El concierto es gratis. – Концертът е безплатен."
+   },
+   {
+    "word": "el acto",
+    "meaning": "постъпка; събитие; действие (в пиеса)",
+    "example": "El acto empieza a mediodía. – Събитието започва по обяд."
+   },
+   {
+    "word": "el actor",
+    "meaning": "актьор",
+    "example": "El actor es muy joven. – Актьорът е много млад."
+   }
+  ],
+  "tip": [
+   "С grupo, teatro или cantante това е изпълнение, с policía, médicos или Gobierno — действия.",
+   "Думите actor, actriz, actuar и actuación имат общ корен."
+  ],
+  "important": [
+   "Лекцията или речта пред публика е la charla или el discurso, а не la actuación.",
+   "В множествено число ударението не се пише: las actuaciones."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "actuación"
+     ],
+     "purple": [
+      "изпълнението",
+      "действията"
+     ]
+    },
+    {
+     "blue": [
+      "actuar"
+     ]
+    },
+    {
+     "blue": [
+      "una actuación en directo"
+     ],
+     "purple": [
+      "Изпълнението"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "actuación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Изпълнението"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "actuación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "действия"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "actuación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "изпълнение"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "actuación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "действията"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "actuaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "изпълнения"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el concierto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "концерт",
+       "споразумение"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el acto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "постъпка",
+       "събитие",
+       "действие"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el actor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "актьор"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "grupo",
+      "teatro",
+      "cantante",
+      "policía",
+      "médicos",
+      "Gobierno"
+     ],
+     "purple": [
+      "изпълнение",
+      "действия"
+     ]
+    },
+    {
+     "blue": [
+      "actor",
+      "actriz",
+      "actuar",
+      "actuación"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la charla",
+      "el discurso",
+      "la actuación"
+     ]
+    },
+    {
+     "blue": [
+      "las actuaciones"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:212",
+  "level": "B1",
+  "es": "pronunciar",
+  "type": "POLY",
+  "translation": "Произнасям (звук, дума) • Произнасям (реч)",
+  "forms": [
+   "pronunciar",
+   "pronuncia",
+   "pronuncias",
+   "pronunció"
+  ],
+  "explanation": [
+   "Накратко: pronunciar е произнасям звук или дума, а заедно с discurso е произнасям реч.",
+   "В съда pronunciar sentencia означава да се обяви присъда.",
+   "Формите са правилни: pronuncio, pronuncias, pronuncia. Съществителното е la pronunciación — произношение."
+  ],
+  "examples": [
+   {
+    "es": "¿Cómo se pronuncia esta palabra?",
+    "lv": "Как се произнася тази дума?"
+   },
+   {
+    "es": "El rey pronunció un discurso muy corto.",
+    "lv": "Кралят произнесе много кратка реч."
+   },
+   {
+    "es": "Pronuncias muy bien la erre.",
+    "lv": "Много добре произнасяш буквата „r“."
+   },
+   {
+    "es": "La directora va a pronunciar unas palabras.",
+    "lv": "Директорката ще каже няколко думи."
+   },
+   {
+    "es": "En español la hache no se pronuncia.",
+    "lv": "На испански буквата „h“ не се произнася."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "decir",
+    "meaning": "казвам",
+    "example": "Dime la verdad. – Кажи ми истината."
+   },
+   {
+    "word": "hablar",
+    "meaning": "говоря",
+    "example": "Habla más despacio, por favor. – Говори по-бавно, моля."
+   },
+   {
+    "word": "deletrear",
+    "meaning": "казвам буква по буква",
+    "example": "¿Puede deletrear su apellido? – Може ли да кажете фамилията си буква по буква?"
+   }
+  ],
+  "tip": [
+   "С palabra, letra или sonido става дума за произношение, а с discurso или unas palabras — за реч.",
+   "Pronunciarse sobre algo означава да изкажеш мнението си за нещо."
+  ],
+  "important": [
+   "В ежедневието „казвам“ е decir. Pronunciar в това значение се използва само за тържествени речи.",
+   "„Произношение“ е la pronunciación, с ударение; „pronunciacion“ без него е грешка."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pronunciar",
+      "discurso"
+     ],
+     "purple": [
+      "произнасям"
+     ]
+    },
+    {
+     "blue": [
+      "pronunciar sentencia"
+     ]
+    },
+    {
+     "blue": [
+      "pronuncio",
+      "pronuncias",
+      "pronuncia",
+      "la pronunciación"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pronuncia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "произнася"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pronunció"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "произнесе"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Pronuncias"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "произнасяш"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pronunciar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "каже"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pronuncia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "произнася"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "decir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "казвам"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hablar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "говоря"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "deletrear"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "казвам буква по буква"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "palabra",
+      "letra",
+      "sonido",
+      "discurso",
+      "unas palabras"
+     ]
+    },
+    {
+     "blue": [
+      "Pronunciarse sobre algo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "decir",
+      "Pronunciar"
+     ]
+    },
+    {
+     "blue": [
+      "la pronunciación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:244",
+  "level": "B1",
+  "es": "la base",
+  "type": "POLY",
+  "translation": "Основа • База",
+  "forms": [
+   "base"
+  ],
+  "explanation": [
+   "Накратко: base е основа, върху която се крепи нещо, а също и база, например военна база.",
+   "В компютрите una base de datos е база данни.",
+   "Изразът a base de означава „от, с“: una sopa a base de verduras — супа от зеленчуци."
+  ],
+  "examples": [
+   {
+    "es": "La confianza es la base de la amistad.",
+    "lv": "Доверието е основата на приятелството."
+   },
+   {
+    "es": "Hay una base militar cerca del puerto.",
+    "lv": "Близо до пристанището има военна база."
+   },
+   {
+    "es": "La base de la estatua es de piedra.",
+    "lv": "Основата на статуята е от камък."
+   },
+   {
+    "es": "Guardamos los nombres en una base de datos.",
+    "lv": "Пазим имената в база данни."
+   },
+   {
+    "es": "Los aviones vuelven a la base.",
+    "lv": "Самолетите се връщат в базата."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el fondo",
+    "meaning": "дъно; фон",
+    "example": "El anillo está en el fondo del lago. – Пръстенът е на дъното на езерото."
+   },
+   {
+    "word": "básico",
+    "meaning": "основен; елементарен",
+    "example": "Tengo un nivel básico. – Имам основно ниво."
+   },
+   {
+    "word": "el motivo",
+    "meaning": "причина",
+    "example": "No sé el motivo. – Не знам причината."
+   }
+  ],
+  "tip": [
+   "С militar или de datos това е база, с de la amistad, de la torre — основа.",
+   "Глаголът е basarse en — основавам се на."
+  ],
+  "important": [
+   "Причината за нещо е la razón или el motivo, а не la base.",
+   "„Основавам се на“ е basarse en, а не „basarse a“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "base"
+     ],
+     "purple": [
+      "основа",
+      "база"
+     ]
+    },
+    {
+     "blue": [
+      "una base de datos"
+     ],
+     "purple": [
+      "база"
+     ]
+    },
+    {
+     "blue": [
+      "a base de",
+      "una sopa a base de verduras"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "base"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "основата"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "base"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "база"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "base"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Основата"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "base"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "база"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "base"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "базата"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el fondo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "дъно",
+       "фон"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "básico"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "основен",
+       "елементарен"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el motivo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "причина"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "militar",
+      "de datos",
+      "de la amistad",
+      "de la torre"
+     ],
+     "purple": [
+      "база",
+      "основа"
+     ]
+    },
+    {
+     "blue": [
+      "basarse en"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la razón",
+      "el motivo",
+      "la base"
+     ]
+    },
+    {
+     "blue": [
+      "basarse en"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:265",
+  "level": "B1",
+  "es": "la condición",
+  "type": "POLY",
+  "translation": "Условие • Състояние",
+  "forms": [
+   "condición",
+   "condiciones"
+  ],
+  "explanation": [
+   "Накратко: condición е условие, което трябва да се изпълни, а също и състоянието, в което е нещо или някой.",
+   "Състоянието обикновено се изразява в множествено число: en buenas condiciones — в добро състояние.",
+   "„При условие че“ е con la condición de que и subjuntivo."
+  ],
+  "examples": [
+   {
+    "es": "Te ayudo con una condición.",
+    "lv": "Ще ти помогна при едно условие."
+   },
+   {
+    "es": "El piso está en malas condiciones.",
+    "lv": "Апартаментът е в лошо състояние."
+   },
+   {
+    "es": "No acepto esas condiciones.",
+    "lv": "Не приемам тези условия."
+   },
+   {
+    "es": "El jugador está en buena condición física.",
+    "lv": "Играчът е в добро физическо състояние."
+   },
+   {
+    "es": "La única condición es llegar a tiempo.",
+    "lv": "Единственото условие е да се дойде навреме."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el estado",
+    "meaning": "състояние; държава",
+    "example": "El coche está en buen estado. – Колата е в добро състояние."
+   },
+   {
+    "word": "la situación",
+    "meaning": "ситуация; положение",
+    "example": "La situación es difícil. – Положението е трудно."
+   },
+   {
+    "word": "el requisito",
+    "meaning": "изискване",
+    "example": "El requisito es tener carné. – Изискването е да имаш шофьорска книжка."
+   }
+  ],
+  "tip": [
+   "С con una, aceptar или poner това е условие, с en buenas или en malas — състояние.",
+   "Las condiciones de trabajo са условията на труд."
+  ],
+  "important": [
+   "Семейното положение е el estado civil, а не „la condición civil“.",
+   "No estoy en condiciones de conducir означава „не съм в състояние да карам кола“, а не „не съм съгласен да карам“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "condición"
+     ],
+     "purple": [
+      "условие",
+      "състоянието"
+     ]
+    },
+    {
+     "blue": [
+      "en buenas condiciones"
+     ],
+     "purple": [
+      "Състоянието",
+      "състояние"
+     ]
+    },
+    {
+     "blue": [
+      "con la condición de que"
+     ],
+     "purple": [
+      "условие"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "condición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "условие"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "condiciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "състояние"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "condiciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "условия"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "condición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "състояние"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "condición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "условие"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el estado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "състояние",
+       "държава"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la situación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ситуация",
+       "положение"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el requisito"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "изискване"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "con una",
+      "aceptar",
+      "poner",
+      "en buenas",
+      "en malas"
+     ],
+     "purple": [
+      "условие",
+      "състояние"
+     ]
+    },
+    {
+     "blue": [
+      "Las condiciones de trabajo"
+     ],
+     "purple": [
+      "условията"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el estado civil"
+     ]
+    },
+    {
+     "blue": [
+      "No estoy en condiciones de conducir"
+     ],
+     "purple": [
+      "състояние"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:274",
+  "level": "B1",
+  "es": "fijar",
+  "type": "POLY",
+  "translation": "Закрепвам • Определям",
+  "forms": [
+   "fijar",
+   "fija",
+   "fijado",
+   "fijarse",
+   "fíjate"
+  ],
+  "explanation": [
+   "Накратко: fijar е закрепвам нещо, за да не мърда, а също и определям дата, цена или правило.",
+   "Възвратната форма с en означава обръщам внимание: fijarse en algo — забелязвам нещо.",
+   "Формите са правилни: fijo, fijas, fija."
+  ],
+  "examples": [
+   {
+    "es": "Hay que fijar el espejo a la pared.",
+    "lv": "Огледалото трябва да се закрепи за стената."
+   },
+   {
+    "es": "Ya hemos fijado la fecha de la boda.",
+    "lv": "Вече определихме датата на сватбата."
+   },
+   {
+    "es": "Fija la estantería con dos tornillos.",
+    "lv": "Закрепи рафта с два винта."
+   },
+   {
+    "es": "El Gobierno fija el precio del pan.",
+    "lv": "Правителството определя цената на хляба."
+   },
+   {
+    "es": "Prohibido fijar carteles.",
+    "lv": "Забранено е закрепването на плакати."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "pegar",
+    "meaning": "залепвам; удрям",
+    "example": "Pega la foto en el álbum. – Залепи снимката в албума."
+   },
+   {
+    "word": "colgar",
+    "meaning": "закачам",
+    "example": "Cuelga el abrigo aquí. – Закачи палтото тук."
+   },
+   {
+    "word": "decidir",
+    "meaning": "решавам",
+    "example": "Tenemos que decidir hoy. – Трябва да решим днес."
+   }
+  ],
+  "tip": [
+   "С a la pared или con tornillos това е закрепвам, с fecha, precio или hora — определям.",
+   "¡Fíjate! в разговор означава „Виж ти!“ или „Представи си!“"
+  ],
+  "important": [
+   "„Обръщам внимание“ е fijarse en, а не fijar: Fíjate en los detalles.",
+   "Прилагателното fijo означава „постоянен, неподвижен“: un trabajo fijo — постоянна работа."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fijar"
+     ],
+     "purple": [
+      "закрепвам",
+      "определям"
+     ]
+    },
+    {
+     "blue": [
+      "en",
+      "fijarse en algo"
+     ]
+    },
+    {
+     "blue": [
+      "fijo",
+      "fijas",
+      "fija"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fijar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "закрепи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fijado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "определихме"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Fija"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Закрепи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fija"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "определя"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fijar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "закрепването"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "pegar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "залепвам",
+       "удрям"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "colgar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "закачам"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "decidir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "решавам"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a la pared",
+      "con tornillos",
+      "fecha",
+      "precio",
+      "hora"
+     ],
+     "purple": [
+      "закрепвам",
+      "определям"
+     ]
+    },
+    {
+     "blue": [
+      "¡Fíjate!"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "fijarse en",
+      "fijar",
+      "Fíjate en los detalles."
+     ]
+    },
+    {
+     "blue": [
+      "fijo",
+      "un trabajo fijo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:298",
+  "level": "B1",
+  "es": "limitar",
+  "type": "POLY",
+  "translation": "Ограничавам • Гранича",
+  "forms": [
+   "limitar",
+   "limita",
+   "limitan",
+   "limitado",
+   "limitarse"
+  ],
+  "explanation": [
+   "Накратко: limitar е ограничавам, например скорост или време, а с con — гранича с друго място.",
+   "Limitarse a означава ограничавам се до нещо: Me limito a escuchar. — Само слушам.",
+   "Съществителното е el límite — граница, лимит."
+  ],
+  "examples": [
+   {
+    "es": "Tenemos que limitar los gastos.",
+    "lv": "Трябва да ограничим разходите."
+   },
+   {
+    "es": "España limita con Portugal y Francia.",
+    "lv": "Испания граничи с Португалия и Франция."
+   },
+   {
+    "es": "Han limitado la velocidad a treinta.",
+    "lv": "Ограничиха скоростта до трийсет."
+   },
+   {
+    "es": "Nuestro jardín limita con el bosque.",
+    "lv": "Градината ни граничи с гората."
+   },
+   {
+    "es": "Mis padres limitan el uso del móvil.",
+    "lv": "Родителите ми ограничават използването на телефона."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la frontera",
+    "meaning": "граница (държавна)",
+    "example": "Cruzamos la frontera de noche. – Пресичаме границата през нощта."
+   },
+   {
+    "word": "prohibir",
+    "meaning": "забранявам",
+    "example": "Aquí prohíben fumar. – Тук забраняват да се пуши."
+   },
+   {
+    "word": "reducir",
+    "meaning": "намалявам",
+    "example": "Queremos reducir el ruido. – Искаме да намалим шума."
+   }
+  ],
+  "tip": [
+   "Предлогът прави разликата: limitar con е гранича с, а без con е ограничавам.",
+   "Прилагателното limitado е ограничен: plazas limitadas — ограничен брой места."
+  ],
+  "important": [
+   "Държавната граница е la frontera, а el límite е граница, която не бива да се преминава.",
+   "Limitar не означава пълна забрана, а да се позволява по-малко. Забранявам е prohibir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "limitar",
+      "con"
+     ],
+     "purple": [
+      "ограничавам",
+      "гранича"
+     ]
+    },
+    {
+     "blue": [
+      "Limitarse a",
+      "Me limito a escuchar."
+     ],
+     "purple": [
+      "ограничавам се"
+     ]
+    },
+    {
+     "blue": [
+      "el límite"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "limitar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ограничим"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "limita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "граничи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "limitado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ограничиха"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "limita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "граничи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "limitan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ограничават"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la frontera"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "граница"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "prohibir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "забранявам"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "reducir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "намалявам"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "limitar con",
+      "con"
+     ],
+     "purple": [
+      "гранича",
+      "ограничавам"
+     ]
+    },
+    {
+     "blue": [
+      "limitado",
+      "plazas limitadas"
+     ],
+     "purple": [
+      "ограничен"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la frontera",
+      "el límite"
+     ]
+    },
+    {
+     "blue": [
+      "Limitar",
+      "prohibir"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:304",
+  "level": "B1",
+  "es": "el tratamiento",
+  "type": "POLY",
+  "translation": "Лечение • Обработка • Обръщение",
+  "forms": [
+   "tratamiento"
+  ],
+  "explanation": [
+   "Накратко: tratamiento обикновено е лечение, а в техниката и компютрите — обработка.",
+   "В езика el tratamiento е обръщение: tú, usted, señor, doña.",
+   "Какво се обработва, се посочва с de: tratamiento de textos — обработка на текстове."
+  ],
+  "examples": [
+   {
+    "es": "El tratamiento dura seis semanas.",
+    "lv": "Лечението трае шест седмици."
+   },
+   {
+    "es": "Esta fábrica se dedica al tratamiento de residuos.",
+    "lv": "Тази фабрика се занимава с обработка на отпадъци."
+   },
+   {
+    "es": "«Usted» es un tratamiento formal.",
+    "lv": "„Usted“ е официално обръщение."
+   },
+   {
+    "es": "El médico me ha cambiado el tratamiento.",
+    "lv": "Лекарят ми смени лечението."
+   },
+   {
+    "es": "Uso un programa de tratamiento de textos.",
+    "lv": "Използвам програма за обработка на текстове."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la cura",
+    "meaning": "лек; излекуване",
+    "example": "No hay cura para el resfriado. – Няма лек за настинката."
+   },
+   {
+    "word": "el trato",
+    "meaning": "отношение; уговорка",
+    "example": "El trato con los clientes es bueno. – Отношението към клиентите е добро."
+   },
+   {
+    "word": "la medicina",
+    "meaning": "лекарство; медицина",
+    "example": "Tómate la medicina. – Изпий си лекарството."
+   }
+  ],
+  "tip": [
+   "С médico или paciente това е лечение, с de textos, de aguas или de residuos — обработка, с usted — обръщение.",
+   "„На лечение съм“ е estar en tratamiento."
+  ],
+  "important": [
+   "Начинът, по който човек се държи с другите, е el trato, а не el tratamiento.",
+   "Изборът между „ти“ и „Вие“ на български е същият като между tú и usted на испански."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tratamiento"
+     ],
+     "purple": [
+      "лечение",
+      "обработка"
+     ]
+    },
+    {
+     "blue": [
+      "el tratamiento",
+      "tú",
+      "usted",
+      "señor",
+      "doña"
+     ],
+     "purple": [
+      "обръщение"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "tratamiento de textos"
+     ],
+     "purple": [
+      "обработва",
+      "обработка"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tratamiento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Лечението"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tratamiento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "обработка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tratamiento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "обръщение"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tratamiento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "лечението"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tratamiento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "обработка"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la cura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "лек",
+       "излекуване"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el trato"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "отношение",
+       "уговорка"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la medicina"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "лекарство",
+       "медицина"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "médico",
+      "paciente",
+      "de textos",
+      "de aguas",
+      "de residuos",
+      "usted"
+     ],
+     "purple": [
+      "лечение",
+      "обработка",
+      "обръщение"
+     ]
+    },
+    {
+     "blue": [
+      "estar en tratamiento"
+     ],
+     "purple": [
+      "лечение"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el trato",
+      "el tratamiento"
+     ]
+    },
+    {
+     "blue": [
+      "tú",
+      "usted"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:306",
+  "level": "B1",
+  "es": "dominar",
+  "type": "POLY",
+  "translation": "Господствам • Владея • Овладявам • Извисявам се над",
+  "forms": [
+   "dominar",
+   "domina",
+   "dominaron",
+   "dominarse"
+  ],
+  "explanation": [
+   "Накратко: dominar е господствам над някого или нещо, а за език или занаят — владея.",
+   "За гняв, страх или животно е овладявам, а dominarse — овладявам се.",
+   "За планина, кула или замък dominar означава извисявам се над околността."
+  ],
+  "examples": [
+   {
+    "es": "Los romanos dominaron la península durante siglos.",
+    "lv": "Римляните господстваха над полуострова векове наред."
+   },
+   {
+    "es": "Mi colega domina tres idiomas.",
+    "lv": "Колегата ми владее три езика."
+   },
+   {
+    "es": "No puede dominar su miedo.",
+    "lv": "Тя не може да овладее страха си."
+   },
+   {
+    "es": "El castillo domina el pueblo.",
+    "lv": "Замъкът се извисява над селото."
+   },
+   {
+    "es": "Quiero dominar el español.",
+    "lv": "Искам да владея испански."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "saber",
+    "meaning": "знам; умея",
+    "example": "Sé tocar el piano. – Умея да свиря на пиано."
+   },
+   {
+    "word": "controlar",
+    "meaning": "контролирам",
+    "example": "Un guardia controla la entrada. – Охранител контролира входа."
+   },
+   {
+    "word": "vencer",
+    "meaning": "побеждавам; преодолявам",
+    "example": "Venció a su rival. – Той победи съперника си."
+   }
+  ],
+  "tip": [
+   "С idioma, técnica или tema това е владея, с miedo или caballo — овладявам, с castillo или torre — извисявам се над.",
+   "Прилагателното dominante означава „преобладаващ“: el color dominante."
+  ],
+  "important": [
+   "Dominar un idioma означава да владееш езика много добре. Ако знаеш само основите, кажи hablar un poco.",
+   "„Карам кола“ е conducir, а не dominar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "dominar"
+     ],
+     "purple": [
+      "господствам",
+      "владея"
+     ]
+    },
+    {
+     "blue": [
+      "dominarse"
+     ],
+     "purple": [
+      "овладявам",
+      "овладявам се"
+     ]
+    },
+    {
+     "blue": [
+      "dominar"
+     ],
+     "purple": [
+      "извисявам се над"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "dominaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "господстваха"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "domina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "владее"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dominar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "овладее"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "domina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "се извисява над"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dominar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "владея"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "saber"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "знам",
+       "умея"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "controlar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "контролирам"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vencer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "побеждавам",
+       "преодолявам"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "idioma",
+      "técnica",
+      "tema",
+      "miedo",
+      "caballo",
+      "castillo",
+      "torre"
+     ],
+     "purple": [
+      "владея",
+      "овладявам",
+      "извисявам се над"
+     ]
+    },
+    {
+     "blue": [
+      "dominante",
+      "el color dominante"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Dominar un idioma",
+      "hablar un poco"
+     ],
+     "purple": [
+      "владееш"
+     ]
+    },
+    {
+     "blue": [
+      "conducir",
+      "dominar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:315",
+  "level": "B1",
+  "es": "la guarnición",
+  "type": "POLY",
+  "translation": "Гарнитура • Гарнизон",
+  "forms": [
+   "guarnición"
+  ],
+  "explanation": [
+   "Накратко: guarnición в ресторанта е гарнитура към месо или риба, а в армията е гарнизон.",
+   "Гарнитурата се назовава с de: guarnición de patatas — гарнитура от картофи.",
+   "В основата на двете значения е идеята „допълвам и осигурявам“: ястие или град."
+  ],
+  "examples": [
+   {
+    "es": "¿Qué guarnición lleva el pescado?",
+    "lv": "Каква гарнитура има към рибата?"
+   },
+   {
+    "es": "La guarnición defendió el castillo.",
+    "lv": "Гарнизонът отбраняваше замъка."
+   },
+   {
+    "es": "De guarnición quiero ensalada.",
+    "lv": "За гарнитура искам салата."
+   },
+   {
+    "es": "En la ciudad hay una guarnición pequeña.",
+    "lv": "В града има малък гарнизон."
+   },
+   {
+    "es": "El filete viene con guarnición de arroz.",
+    "lv": "Филето е с гарнитура от ориз."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el acompañamiento",
+    "meaning": "гарнитура; съпровод",
+    "example": "El acompañamiento es arroz blanco. – Гарнитурата е бял ориз."
+   },
+   {
+    "word": "el postre",
+    "meaning": "десерт",
+    "example": "De postre hay helado. – За десерт има сладолед."
+   },
+   {
+    "word": "el ejército",
+    "meaning": "армия",
+    "example": "Mi primo está en el ejército. – Братовчед ми е в армията."
+   }
+  ],
+  "tip": [
+   "С carne, pescado или patatas това е гарнитура, с castillo, soldados или militar — гарнизон.",
+   "В ресторант е полезен въпросът ¿Lleva guarnición? — Има ли гарнитура?"
+  ],
+  "important": [
+   "Гарнизон е дума от историята и армията; в ежедневието guarnición почти винаги е гарнитура.",
+   "Сосът не е la guarnición: сосът е la salsa."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "guarnición"
+     ],
+     "purple": [
+      "гарнитура",
+      "гарнизон"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "guarnición de patatas"
+     ],
+     "purple": [
+      "Гарнитурата",
+      "гарнитура"
+     ]
+    },
+    {}
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "guarnición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "гарнитура"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "guarnición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Гарнизонът"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "guarnición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "гарнитура"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "guarnición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "гарнизон"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "guarnición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "гарнитура"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el acompañamiento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "гарнитура",
+       "съпровод"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el postre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "десерт"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el ejército"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "армия"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "carne",
+      "pescado",
+      "patatas",
+      "castillo",
+      "soldados",
+      "militar"
+     ],
+     "purple": [
+      "гарнитура",
+      "гарнизон"
+     ]
+    },
+    {
+     "blue": [
+      "¿Lleva guarnición?"
+     ],
+     "purple": [
+      "гарнитура"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "guarnición"
+     ],
+     "purple": [
+      "Гарнизон",
+      "гарнитура"
+     ]
+    },
+    {
+     "blue": [
+      "la guarnición",
+      "la salsa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:321",
+  "level": "B1",
+  "es": "la contribución",
+  "type": "POLY",
+  "translation": "Принос • Данък",
+  "forms": [
+   "contribución"
+  ],
+  "explanation": [
+   "Накратко: contribución е принос към обща работа, а също и данък, който се плаща на държавата или общината.",
+   "„Давам принос за нещо“ е hacer una contribución a algo.",
+   "Глаголът е contribuir — допринасям: contribuyo, contribuye."
+  ],
+  "examples": [
+   {
+    "es": "Gracias por tu contribución al proyecto.",
+    "lv": "Благодаря ти за приноса към проекта."
+   },
+   {
+    "es": "Pagamos la contribución de la casa en otoño.",
+    "lv": "Плащаме данъка за къщата през есента."
+   },
+   {
+    "es": "Fue una contribución importante a la ciencia.",
+    "lv": "Това беше важен принос към науката."
+   },
+   {
+    "es": "Este año ha subido la contribución municipal.",
+    "lv": "Тази година общинският данък се увеличи."
+   },
+   {
+    "es": "Cada contribución cuenta.",
+    "lv": "Всеки принос е важен."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el impuesto",
+    "meaning": "данък",
+    "example": "Los impuestos son altos. – Данъците са високи."
+   },
+   {
+    "word": "la ayuda",
+    "meaning": "помощ",
+    "example": "La ayuda llegó tarde. – Помощта пристигна късно."
+   },
+   {
+    "word": "la donación",
+    "meaning": "дарение",
+    "example": "Hizo una donación al hospital. – Тя направи дарение на болницата."
+   }
+  ],
+  "tip": [
+   "С a и обща цел това е принос, с pagar или municipal — данък.",
+   "Човекът, който плаща данъци, е el contribuyente."
+  ],
+  "important": [
+   "Данъкът обикновено е el impuesto; la contribución по-често е данък върху недвижим имот.",
+   "Влагането на пари с цел печалба е la inversión, а не la contribución."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "contribución"
+     ],
+     "purple": [
+      "принос",
+      "данък"
+     ]
+    },
+    {
+     "blue": [
+      "hacer una contribución a algo"
+     ],
+     "purple": [
+      "принос"
+     ]
+    },
+    {
+     "blue": [
+      "contribuir",
+      "contribuyo",
+      "contribuye"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "contribución"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "приноса"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "contribución"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "данъка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "contribución"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "принос"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "contribución"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "данък"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "contribución"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "принос"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el impuesto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "данък"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la ayuda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "помощ"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la donación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "дарение"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a",
+      "pagar",
+      "municipal"
+     ],
+     "purple": [
+      "принос",
+      "данък"
+     ]
+    },
+    {
+     "blue": [
+      "el contribuyente"
+     ],
+     "purple": [
+      "данъци"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el impuesto",
+      "la contribución"
+     ],
+     "purple": [
+      "Данъкът",
+      "данък"
+     ]
+    },
+    {
+     "blue": [
+      "la inversión",
+      "la contribución"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:325",
+  "level": "B1",
+  "es": "el trato",
+  "type": "POLY",
+  "translation": "Отношение • Уговорка",
+  "forms": [
+   "trato",
+   "tratos"
+  ],
+  "explanation": [
+   "Накратко: trato е отношение към някого, а също и уговорка между двама души.",
+   "„Правя уговорка“ е hacer un trato или cerrar un trato.",
+   "Глаголът е tratar: Me tratan bien. — Отнасят се добре с мен."
+  ],
+  "examples": [
+   {
+    "es": "El trato en este hotel es excelente.",
+    "lv": "Отношението към гостите в този хотел е отлично."
+   },
+   {
+    "es": "Hacemos un trato: tú cocinas y yo friego.",
+    "lv": "Да направим уговорка: ти готвиш, а аз мия чиниите."
+   },
+   {
+    "es": "Los animales merecen un buen trato.",
+    "lv": "Животните заслужават добро отношение."
+   },
+   {
+    "es": "El trato era volver antes de las doce.",
+    "lv": "Уговорката беше да се върнем преди дванайсет."
+   },
+   {
+    "es": "¡Trato hecho!",
+    "lv": "Уговорихме се!"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el tratamiento",
+    "meaning": "лечение; обработка; обръщение",
+    "example": "El tratamiento es caro. – Лечението е скъпо."
+   },
+   {
+    "word": "el contrato",
+    "meaning": "договор",
+    "example": "He firmado el contrato. – Подписах договора."
+   },
+   {
+    "word": "el acuerdo",
+    "meaning": "споразумение",
+    "example": "No hay acuerdo entre ellos. – Между тях няма споразумение."
+   }
+  ],
+  "tip": [
+   "С hacer, cerrar или hecho това е уговорка, с bueno, malo или amable — отношение.",
+   "Los malos tratos е насилие, например в семейството."
+  ],
+  "important": [
+   "El trato е устна уговорка, а писменият договор е el contrato.",
+   "Лечението на болест е el tratamiento, а не el trato."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "trato"
+     ],
+     "purple": [
+      "отношение",
+      "уговорка"
+     ]
+    },
+    {
+     "blue": [
+      "hacer un trato",
+      "cerrar un trato"
+     ],
+     "purple": [
+      "уговорка"
+     ]
+    },
+    {
+     "blue": [
+      "tratar",
+      "Me tratan bien."
+     ],
+     "purple": [
+      "Отнасят се"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "trato"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Отношението"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "trato"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "уговорка"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "trato"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "отношение"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "trato"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Уговорката"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Trato"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Уговорихме се"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el tratamiento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "лечение",
+       "обработка",
+       "обръщение"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el contrato"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "договор"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el acuerdo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "споразумение"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "hacer",
+      "cerrar",
+      "hecho",
+      "bueno",
+      "malo",
+      "amable"
+     ],
+     "purple": [
+      "уговорка",
+      "отношение"
+     ]
+    },
+    {
+     "blue": [
+      "Los malos tratos"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "El trato",
+      "el contrato"
+     ],
+     "purple": [
+      "уговорка"
+     ]
+    },
+    {
+     "blue": [
+      "el tratamiento",
+      "el trato"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:351",
+  "level": "B1",
+  "es": "el cálculo",
+  "type": "POLY",
+  "translation": "Изчисление • Камък в бъбрека",
+  "forms": [
+   "cálculo",
+   "cálculos"
+  ],
+  "explanation": [
+   "Накратко: cálculo е изчисление с числа, а в медицината — камък в бъбреците или жлъчката.",
+   "Камъните в бъбреците са cálculos en el riñón или cálculos renales.",
+   "Глаголът е calcular — изчислявам."
+  ],
+  "examples": [
+   {
+    "es": "Tu cálculo es correcto.",
+    "lv": "Твоето изчисление е вярно."
+   },
+   {
+    "es": "Lo operaron de un cálculo en el riñón.",
+    "lv": "Оперираха го от камък в бъбрека."
+   },
+   {
+    "es": "Según mis cálculos, llegamos a las ocho.",
+    "lv": "По моите изчисления ще пристигнем в осем."
+   },
+   {
+    "es": "Los cálculos duelen muchísimo.",
+    "lv": "Камъните в бъбреците болят ужасно."
+   },
+   {
+    "es": "Hay un error en el cálculo.",
+    "lv": "Има грешка в изчислението."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la cuenta",
+    "meaning": "сметка (банкова, за плащане); изчисление",
+    "example": "La cuenta sale a diez euros por persona. – Сметката излиза по десет евро на човек."
+   },
+   {
+    "word": "la piedra",
+    "meaning": "камък",
+    "example": "Me senté en una piedra. – Седнах на един камък."
+   },
+   {
+    "word": "la calculadora",
+    "meaning": "калкулатор",
+    "example": "¿Me dejas la calculadora? – Ще ми дадеш ли калкулатора?"
+   }
+  ],
+  "tip": [
+   "С riñón или médico това е камък в бъбрека, с error, según или hacer — изчисление.",
+   "На латински тази дума е означавала „камъче“: някога са смятали с камъчета."
+  ],
+  "important": [
+   "Обикновеният камък край пътя е la piedra, а не el cálculo.",
+   "Съществителното има ударение: el cálculo. Без него calculo е „аз изчислявам“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cálculo"
+     ],
+     "purple": [
+      "изчисление",
+      "камък"
+     ]
+    },
+    {
+     "blue": [
+      "cálculos en el riñón",
+      "cálculos renales"
+     ],
+     "purple": [
+      "Камъните в бъбреците"
+     ]
+    },
+    {
+     "blue": [
+      "calcular"
+     ],
+     "purple": [
+      "изчислявам"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cálculo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "изчисление"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cálculo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "камък в бъбрека"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cálculos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "изчисления"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cálculos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Камъните в бъбреците"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cálculo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "изчислението"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la cuenta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "сметка",
+       "изчисление"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la piedra"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "камък"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la calculadora"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "калкулатор"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "riñón",
+      "médico",
+      "error",
+      "según",
+      "hacer"
+     ],
+     "purple": [
+      "камък в бъбрека",
+      "изчисление"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "la piedra",
+      "el cálculo"
+     ]
+    },
+    {
+     "blue": [
+      "el cálculo",
+      "calculo"
+     ],
+     "purple": [
+      "изчислявам"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:385",
+  "level": "B1",
+  "es": "eliminar",
+  "type": "POLY",
+  "translation": "Премахвам • Елиминирам (от състезание)",
+  "forms": [
+   "eliminar",
+   "elimina",
+   "eliminado",
+   "eliminaron"
+  ],
+  "explanation": [
+   "Накратко: eliminar е премахвам: грешка, петно, файл.",
+   "В спорта и конкурсите eliminar означава елиминирам някого от по-нататъшната борба: quedar eliminado — отпадам от турнира.",
+   "Формите са правилни: elimino, eliminas, elimina."
+  ],
+  "examples": [
+   {
+    "es": "Este jabón elimina las manchas.",
+    "lv": "Този сапун премахва петната."
+   },
+   {
+    "es": "Nos eliminaron en la semifinal.",
+    "lv": "Елиминираха ни на полуфинала."
+   },
+   {
+    "es": "¿Has eliminado el archivo?",
+    "lv": "Изтри ли файла?"
+   },
+   {
+    "es": "Quieren eliminar todos los errores.",
+    "lv": "Те искат да премахнат всички грешки."
+   },
+   {
+    "es": "Francia quedó eliminada en cuartos de final.",
+    "lv": "Франция беше елиминирана на четвъртфинала."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "borrar",
+    "meaning": "изтривам",
+    "example": "Borra la pizarra. – Изтрий дъската."
+   },
+   {
+    "word": "quitar",
+    "meaning": "махам; прибирам",
+    "example": "Quita los platos de la mesa. – Прибери чиниите от масата."
+   },
+   {
+    "word": "ganar",
+    "meaning": "печеля; побеждавам",
+    "example": "Han ganado la final. – Те спечелиха финала."
+   }
+  ],
+  "tip": [
+   "С mancha, error или archivo това е премахвам, със semifinal, concurso или equipo — елиминирам.",
+   "La fase eliminatoria е елиминационната фаза на турнира."
+  ],
+  "important": [
+   "В компютъра файл се изтрива и с eliminar, и с borrar.",
+   "„Гася лампата“ е apagar la luz, а не „eliminar la luz“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "eliminar"
+     ],
+     "purple": [
+      "премахвам"
+     ]
+    },
+    {
+     "blue": [
+      "eliminar",
+      "quedar eliminado"
+     ],
+     "purple": [
+      "елиминирам",
+      "отпадам"
+     ]
+    },
+    {
+     "blue": [
+      "elimino",
+      "eliminas",
+      "elimina"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "elimina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "премахва"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "eliminaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Елиминираха"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "eliminado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Изтри"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "eliminar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "премахнат"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "eliminada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "елиминирана"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "borrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "изтривам"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "quitar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "махам",
+       "прибирам"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ganar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "печеля",
+       "побеждавам"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mancha",
+      "error",
+      "archivo",
+      "semifinal",
+      "concurso",
+      "equipo"
+     ],
+     "purple": [
+      "премахвам",
+      "елиминирам"
+     ]
+    },
+    {
+     "blue": [
+      "La fase eliminatoria"
+     ],
+     "purple": [
+      "елиминационната"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "eliminar",
+      "borrar"
+     ],
+     "purple": [
+      "изтрива"
+     ]
+    },
+    {
+     "blue": [
+      "apagar la luz"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:386",
+  "level": "B1",
+  "es": "tomar",
+  "type": "POLY",
+  "translation": "Взимам • Пия, ям • Превземам (град)",
+  "forms": [
+   "tomar",
+   "tomo",
+   "toma",
+   "tomado",
+   "tomaron"
+  ],
+  "explanation": [
+   "Накратко: tomar е взимам, а за храна и напитки — пия или ям.",
+   "За лекарство tomar също е взимам, а за град — превземам: tomar una pastilla, tomar la ciudad.",
+   "Много изрази са готови: tomar una decisión — взимам решение, tomar el sol — правя слънчеви бани."
+  ],
+  "examples": [
+   {
+    "es": "Toma un mapa, es gratis.",
+    "lv": "Вземи си карта, безплатна е."
+   },
+   {
+    "es": "Con el desayuno tomo un zumo de manzana.",
+    "lv": "На закуска пия ябълков сок."
+   },
+   {
+    "es": "¿Has tomado la medicina?",
+    "lv": "Взе ли си лекарството?"
+   },
+   {
+    "es": "Los soldados tomaron la ciudad.",
+    "lv": "Войниците превзеха града."
+   },
+   {
+    "es": "De postre voy a tomar fruta.",
+    "lv": "За десерт ще ям плодове."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "beber",
+    "meaning": "пия",
+    "example": "Bebe más agua. – Пий повече вода."
+   },
+   {
+    "word": "comer",
+    "meaning": "ям; обядвам",
+    "example": "Comemos a las dos. – Обядваме в два."
+   },
+   {
+    "word": "coger",
+    "meaning": "взимам; пътувам с (превозно средство)",
+    "example": "Cojo el metro cada día. – Всеки ден пътувам с метрото."
+   }
+  ],
+  "tip": [
+   "С café, zumo или cerveza това е пия, с fruta или sopa — ям, с pastilla — взимам.",
+   "¿Qué vas a tomar? в бар означава „Какво ще пиеш или ядеш?“"
+  ],
+  "important": [
+   "„Взимам решение“ е tomar una decisión, а не „hacer una decisión“.",
+   "В Испания „взимам“ в ежедневието по-често е coger: coger el autobús, coger las llaves."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tomar"
+     ],
+     "purple": [
+      "взимам",
+      "пия",
+      "ям"
+     ]
+    },
+    {
+     "blue": [
+      "tomar",
+      "tomar una pastilla",
+      "tomar la ciudad"
+     ],
+     "purple": [
+      "взимам",
+      "превземам"
+     ]
+    },
+    {
+     "blue": [
+      "tomar una decisión",
+      "tomar el sol"
+     ],
+     "purple": [
+      "взимам"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Toma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Вземи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tomo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "пия"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tomado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Взе"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tomaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "превзеха"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tomar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ям"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "beber"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "пия"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "comer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ям",
+       "обядвам"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "coger"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "взимам",
+       "пътувам с"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "café",
+      "zumo",
+      "cerveza",
+      "fruta",
+      "sopa",
+      "pastilla"
+     ],
+     "purple": [
+      "пия",
+      "ям",
+      "взимам"
+     ]
+    },
+    {
+     "blue": [
+      "¿Qué vas a tomar?"
+     ],
+     "purple": [
+      "пиеш",
+      "ядеш"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tomar una decisión"
+     ],
+     "purple": [
+      "Взимам"
+     ]
+    },
+    {
+     "blue": [
+      "coger",
+      "coger el autobús",
+      "coger las llaves"
+     ],
+     "purple": [
+      "взимам"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:418",
+  "level": "B1",
+  "es": "la población",
+  "type": "POLY",
+  "translation": "Население • Населено място",
+  "forms": [
+   "población",
+   "poblaciones"
+  ],
+  "explanation": [
+   "Накратко: población е населението — всички хора, които живеят някъде. Това е и самото населено място.",
+   "В първото значение думата е в единствено число, макар че хората са много: la población crece.",
+   "Във второто значение може да е село или град: una población pequeña."
+  ],
+  "examples": [
+   {
+    "es": "La población de la isla es muy joven.",
+    "lv": "Населението на острова е много младо."
+   },
+   {
+    "es": "Pasamos por varias poblaciones pequeñas.",
+    "lv": "Минахме през няколко малки населени места."
+   },
+   {
+    "es": "La población del país ha crecido.",
+    "lv": "Населението на страната се е увеличило."
+   },
+   {
+    "es": "Es una población de la costa con mil habitantes.",
+    "lv": "Това е крайбрежно населено място с хиляда жители."
+   },
+   {
+    "es": "Parte de la población vive en el campo.",
+    "lv": "Част от населението живее на село."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el habitante",
+    "meaning": "жител",
+    "example": "El pueblo tiene pocos habitantes. – Селото има малко жители."
+   },
+   {
+    "word": "el pueblo",
+    "meaning": "село; народ",
+    "example": "Mi pueblo está en la montaña. – Моето село е в планината."
+   },
+   {
+    "word": "la ciudad",
+    "meaning": "град",
+    "example": "La ciudad es muy antigua. – Градът е много стар."
+   }
+  ],
+  "tip": [
+   "С crece, joven или del país това е население, с pequeña, costera или pasar por — населено място.",
+   "Думата е сродна с pueblo и poblado."
+  ],
+  "important": [
+   "Глаголът е в единствено число: la población vive, а не „la población viven“.",
+   "Един жител е un habitante, а не „una población“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "población"
+     ],
+     "purple": [
+      "населението",
+      "населено място"
+     ]
+    },
+    {
+     "blue": [
+      "la población crece"
+     ]
+    },
+    {
+     "blue": [
+      "una población pequeña"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "población"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Населението"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "poblaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "населени места"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "población"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Населението"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "población"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "населено място"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "población"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "населението"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el habitante"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "жител"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pueblo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "село",
+       "народ"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la ciudad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "град"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "crece",
+      "joven",
+      "del país",
+      "pequeña",
+      "costera",
+      "pasar por"
+     ],
+     "purple": [
+      "население",
+      "населено място"
+     ]
+    },
+    {
+     "blue": [
+      "pueblo",
+      "poblado"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la población vive"
+     ]
+    },
+    {
+     "blue": [
+      "un habitante"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:440",
+  "level": "B1",
+  "es": "doblar",
+  "type": "POLY",
+  "translation": "Сгъвам • Завивам • Удвоявам • Дублирам (филм)",
+  "forms": [
+   "doblar",
+   "dobla",
+   "doblan",
+   "doblado",
+   "doblada"
+  ],
+  "explanation": [
+   "Накратко: doblar е сгъвам, например дрехи, хартия или коляно.",
+   "На улицата doblar la esquina е завивам зад ъгъла. С числа doblar е удвоявам.",
+   "В киното doblar означава дублирам филм на друг език."
+  ],
+  "examples": [
+   {
+    "es": "¿Me ayudas a doblar las sábanas?",
+    "lv": "Ще ми помогнеш ли да сгъна чаршафите?"
+   },
+   {
+    "es": "Dobla a la derecha en el semáforo.",
+    "lv": "На светофара завий надясно."
+   },
+   {
+    "es": "La empresa ha doblado sus ventas.",
+    "lv": "Фирмата удвои продажбите си."
+   },
+   {
+    "es": "En España doblan casi todas las películas.",
+    "lv": "В Испания дублират почти всички филми."
+   },
+   {
+    "es": "No puedo doblar la rodilla.",
+    "lv": "Не мога да сгъна коляното си."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "girar",
+    "meaning": "въртя; завивам",
+    "example": "Gira a la izquierda. – Завий наляво."
+   },
+   {
+    "word": "planchar",
+    "meaning": "гладя",
+    "example": "Plancho las camisas los domingos. – Всяка неделя гладя ризите."
+   },
+   {
+    "word": "el doble",
+    "meaning": "двойно повече",
+    "example": "Cuesta el doble. – Струва двойно повече."
+   }
+  ],
+  "tip": [
+   "С ropa или papel това е сгъвам, с esquina — завивам, с ventas или precio — удвоявам, с película — дублирам.",
+   "Mi padre me dobla la edad означава: баща ми е два пъти по-възрастен от мен."
+  ],
+  "important": [
+   "Дублираният филм е una película doblada, а филмът със субтитри — una película subtitulada.",
+   "В Испания за „завий надясно“ по-често се казва gira a la derecha."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "doblar"
+     ],
+     "purple": [
+      "сгъвам"
+     ]
+    },
+    {
+     "blue": [
+      "doblar la esquina",
+      "doblar"
+     ],
+     "purple": [
+      "завивам",
+      "удвоявам"
+     ]
+    },
+    {
+     "blue": [
+      "doblar"
+     ],
+     "purple": [
+      "дублирам"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "doblar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "сгъна"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Dobla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "завий"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "doblado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "удвои"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "doblan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "дублират"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "doblar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "сгъна"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "girar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "въртя",
+       "завивам"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "planchar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "гладя"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el doble"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "двойно повече"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ropa",
+      "papel",
+      "esquina",
+      "ventas",
+      "precio",
+      "película"
+     ],
+     "purple": [
+      "сгъвам",
+      "завивам",
+      "удвоявам",
+      "дублирам"
+     ]
+    },
+    {
+     "blue": [
+      "Mi padre me dobla la edad"
+     ],
+     "purple": [
+      "два пъти"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "una película doblada",
+      "una película subtitulada"
+     ],
+     "purple": [
+      "Дублираният"
+     ]
+    },
+    {
+     "blue": [
+      "gira a la derecha"
+     ],
+     "purple": [
+      "завий"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:444",
+  "level": "B1",
+  "es": "la educación",
+  "type": "POLY",
+  "translation": "Образование • Възпитание",
+  "forms": [
+   "educación"
+  ],
+  "explanation": [
+   "Накратко: educación е образованието в училище, а също и възпитанието вкъщи, тоест добрите обноски.",
+   "Tener educación означава да си учтив, sin educación — без възпитание.",
+   "La educación física е физическото като учебен предмет."
+  ],
+  "examples": [
+   {
+    "es": "La educación pública es gratuita.",
+    "lv": "Държавното образование е безплатно."
+   },
+   {
+    "es": "Saludar es una cuestión de educación.",
+    "lv": "Да поздравяваш е въпрос на възпитание."
+   },
+   {
+    "es": "El Ministerio de Educación cambia los exámenes.",
+    "lv": "Министерството на образованието променя изпитите."
+   },
+   {
+    "es": "Sus padres le dieron una buena educación.",
+    "lv": "Родителите му дадоха добро възпитание."
+   },
+   {
+    "es": "¡Qué falta de educación!",
+    "lv": "Каква липса на възпитание!"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la formación",
+    "meaning": "обучение (за работа); образуване",
+    "example": "Necesito más formación. – Имам нужда от повече обучение."
+   },
+   {
+    "word": "la enseñanza",
+    "meaning": "преподаване; образование",
+    "example": "Se dedica a la enseñanza. – Тя се занимава с преподаване."
+   },
+   {
+    "word": "educado",
+    "meaning": "учтив; възпитан",
+    "example": "Es un chico muy educado. – Той е много възпитано момче."
+   }
+  ],
+  "tip": [
+   "С pública, primaria или ministerio това е образование, с buena, mala или falta de — по-често възпитание.",
+   "Степени в училище: educación infantil, educación primaria, educación secundaria."
+  ],
+  "important": [
+   "Una persona educada е учтив, възпитан човек. Образованият човек е una persona culta.",
+   "„Без образование“ е sin estudios; sin educación се разбира като „груб, невъзпитан“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "educación"
+     ],
+     "purple": [
+      "образованието",
+      "възпитанието"
+     ]
+    },
+    {
+     "blue": [
+      "Tener educación",
+      "sin educación"
+     ],
+     "purple": [
+      "възпитание"
+     ]
+    },
+    {
+     "blue": [
+      "La educación física"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "educación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "образование"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "educación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "възпитание"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Educación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "образованието"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "educación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "възпитание"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "educación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "възпитание"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la formación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "обучение",
+       "образуване"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la enseñanza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "преподаване",
+       "образование"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "educado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "учтив",
+       "възпитан"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pública",
+      "primaria",
+      "ministerio",
+      "buena",
+      "mala",
+      "falta de"
+     ],
+     "purple": [
+      "образование",
+      "възпитание"
+     ]
+    },
+    {
+     "blue": [
+      "educación infantil",
+      "educación primaria",
+      "educación secundaria"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Una persona educada",
+      "una persona culta"
+     ],
+     "purple": [
+      "възпитан"
+     ]
+    },
+    {
+     "blue": [
+      "sin estudios",
+      "sin educación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:448",
+  "level": "B1",
+  "es": "la cervecería",
+  "type": "POLY",
+  "translation": "Бирария • Пивоварна",
+  "forms": [
+   "cervecería",
+   "cervecerías"
+  ],
+  "explanation": [
+   "Накратко: cervecería обикновено е бирария, където се пие и хапва, но може да бъде и пивоварна.",
+   "Думата идва от cerveza (бира). Окончанието -ería показва мястото, където се продава или произвежда нещо.",
+   "По същия начин са образувани panadería (хлебарница) и heladería (сладоледен салон)."
+  ],
+  "examples": [
+   {
+    "es": "Quedamos en la cervecería de la esquina.",
+    "lv": "Ще се видим в бирарията на ъгъла."
+   },
+   {
+    "es": "Esta cervecería fabrica cerveza negra.",
+    "lv": "Тази пивоварна произвежда тъмна бира."
+   },
+   {
+    "es": "En la cervecería sirven buenas tapas.",
+    "lv": "В бирарията сервират хубави тапас."
+   },
+   {
+    "es": "Visitamos una cervecería antigua en Bélgica.",
+    "lv": "Посетихме стара пивоварна в Белгия."
+   },
+   {
+    "es": "Las cervecerías del centro están llenas.",
+    "lv": "Бирариите в центъра са пълни."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la cerveza",
+    "meaning": "бира",
+    "example": "Una cerveza, por favor. – Една бира, моля."
+   },
+   {
+    "word": "el bar",
+    "meaning": "бар; кафене",
+    "example": "Desayuno en el bar. – Закусвам в кафенето."
+   },
+   {
+    "word": "la fábrica de cerveza",
+    "meaning": "пивоварна",
+    "example": "La fábrica de cerveza está en las afueras. – Пивоварната е в покрайнините."
+   }
+  ],
+  "tip": [
+   "С quedar, tapas или camarero това е бирария, с fabricar или producir — пивоварна.",
+   "Una caña е малка наливна бира: в бирарията най-често се поръчва тя."
+  ],
+  "important": [
+   "За да няма недоразумение, пивоварната се нарича la fábrica de cerveza.",
+   "Пиши с c и двата пъти: cervecería, а не „cervezería“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cervecería"
+     ],
+     "purple": [
+      "бирария",
+      "пивоварна"
+     ]
+    },
+    {
+     "blue": [
+      "cerveza",
+      "-ería"
+     ]
+    },
+    {
+     "blue": [
+      "panadería",
+      "heladería"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cervecería"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "бирарията"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cervecería"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "пивоварна"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cervecería"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "бирарията"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cervecería"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "пивоварна"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cervecerías"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Бирариите"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la cerveza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "бира"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el bar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "бар",
+       "кафене"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la fábrica de cerveza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "пивоварна"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "quedar",
+      "tapas",
+      "camarero",
+      "fabricar",
+      "producir"
+     ],
+     "purple": [
+      "бирария",
+      "пивоварна"
+     ]
+    },
+    {
+     "blue": [
+      "Una caña"
+     ],
+     "purple": [
+      "бирарията"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la fábrica de cerveza"
+     ],
+     "purple": [
+      "пивоварната"
+     ]
+    },
+    {
+     "blue": [
+      "cervecería"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:463",
+  "level": "B1",
+  "es": "el rayo",
+  "type": "POLY",
+  "translation": "Лъч • Мълния",
+  "forms": [
+   "rayo",
+   "rayos"
+  ],
+  "explanation": [
+   "Накратко: rayo е лъч светлина, а също и мълния, която удря земята.",
+   "Слънчевите лъчи са los rayos del sol, рентгеновите лъчи — los rayos X.",
+   "За удар на мълния се използва caer: Ha caído un rayo."
+  ],
+  "examples": [
+   {
+    "es": "Un rayo de sol entra por la ventana.",
+    "lv": "През прозореца влиза слънчев лъч."
+   },
+   {
+    "es": "Un rayo cayó en la torre.",
+    "lv": "Мълния удари кулата."
+   },
+   {
+    "es": "Los rayos del sol son fuertes en julio.",
+    "lv": "Слънчевите лъчи са силни през юли."
+   },
+   {
+    "es": "Mi perro tiene miedo de los rayos.",
+    "lv": "Кучето ми се страхува от мълнии."
+   },
+   {
+    "es": "Salió como un rayo.",
+    "lv": "Той излетя като мълния."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el relámpago",
+    "meaning": "светкавица",
+    "example": "Vi un relámpago a lo lejos. – Видях светкавица в далечината."
+   },
+   {
+    "word": "el trueno",
+    "meaning": "гръм",
+    "example": "El trueno despertó al bebé. – Гръмът събуди бебето."
+   },
+   {
+    "word": "la tormenta",
+    "meaning": "буря",
+    "example": "Esta noche habrá tormenta. – Тази нощ ще има буря."
+   }
+  ],
+  "tip": [
+   "Със sol, luz или X това е лъч, с tormenta или caer — мълния.",
+   "Ser un rayo или como un rayo означава „много бърз, светкавичен“."
+  ],
+  "important": [
+   "El rayo е мълнията, която удря, el relámpago — проблясъкът в небето, el trueno — шумът.",
+   "Рентгеновата снимка е la radiografía, а не el rayo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "rayo"
+     ],
+     "purple": [
+      "лъч",
+      "мълния"
+     ]
+    },
+    {
+     "blue": [
+      "los rayos del sol",
+      "los rayos X"
+     ],
+     "purple": [
+      "лъчи"
+     ]
+    },
+    {
+     "blue": [
+      "caer",
+      "Ha caído un rayo."
+     ],
+     "purple": [
+      "мълния"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "rayo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "лъч"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rayo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Мълния"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rayos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "лъчи"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rayos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "мълнии"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rayo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "мълния"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el relámpago"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "светкавица"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el trueno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "гръм"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la tormenta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "буря"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sol",
+      "luz",
+      "X",
+      "tormenta",
+      "caer"
+     ],
+     "purple": [
+      "лъч",
+      "мълния"
+     ]
+    },
+    {
+     "blue": [
+      "Ser un rayo",
+      "como un rayo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "El rayo",
+      "el relámpago",
+      "el trueno"
+     ],
+     "purple": [
+      "мълнията"
+     ]
+    },
+    {
+     "blue": [
+      "la radiografía",
+      "el rayo"
+     ]
+    }
+   ]
+  }
+ }
+]

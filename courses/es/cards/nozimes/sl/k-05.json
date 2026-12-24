@@ -1,0 +1,11021 @@
+[
+ {
+  "id": "a2:1230",
+  "level": "A2",
+  "es": "grave",
+  "type": "POLY",
+  "translation": "Resen • Hud • Globok (o zvoku)",
+  "forms": [
+   "grave",
+   "graves"
+  ],
+  "explanation": [
+   "Glavna misel: grave pomeni resen, če je govor o težavi ali napaki, in hud, če je govor o bolezni ali poškodbi.",
+   "Kadar govorimo o zvoku in glasu, grave pomeni globok: una voz grave — globok glas.",
+   "Oblika je za moški in ženski spol ista: un error grave, una herida grave. Množina je graves."
+  ],
+  "examples": [
+   {
+    "es": "Tenemos un problema grave con el dinero.",
+    "lv": "Imamo resno težavo z denarjem."
+   },
+   {
+    "es": "Su abuelo tiene una enfermedad grave.",
+    "lv": "Njegov dedek ima hudo bolezen."
+   },
+   {
+    "es": "El cantante tiene una voz muy grave.",
+    "lv": "Pevec ima zelo globok glas."
+   },
+   {
+    "es": "Nadie está grave después del accidente.",
+    "lv": "Po nesreči ni nihče hudo poškodovan."
+   },
+   {
+    "es": "No es una falta grave.",
+    "lv": "To ni resna napaka."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "serio",
+    "meaning": "resen (človek ali delo)",
+    "example": "Mi jefe es muy serio. – Moj šef je zelo resen."
+   },
+   {
+    "word": "pesado",
+    "meaning": "težek (po teži)",
+    "example": "La maleta es muy pesada. – Kovček je zelo težek."
+   },
+   {
+    "word": "agudo",
+    "meaning": "visok, oster (o zvoku)",
+    "example": "El violín tiene un sonido agudo. – Violina ima visok zvok."
+   }
+  ],
+  "tip": [
+   "Ob besedah enfermedad (bolezen) in herida (rana) grave pomeni hud, ob besedah voz (glas) in sonido (zvok) pa globok.",
+   "Estar grave pri človeku pomeni, da je hudo bolan ali hudo poškodovan."
+  ],
+  "important": [
+   "Torba ne more biti »grave«: za težo uporabi pesado.",
+   "Človek, ki se redko nasmehne, je serio. Está grave pomeni, da je nekdo hudo bolan."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "grave"
+     ],
+     "purple": [
+      "resen",
+      "hud"
+     ]
+    },
+    {
+     "blue": [
+      "grave",
+      "una voz grave"
+     ],
+     "purple": [
+      "globok"
+     ]
+    },
+    {
+     "blue": [
+      "un error grave",
+      "una herida grave",
+      "graves"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "grave"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "resno"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "grave"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hudo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "grave"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "globok"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "grave"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hudo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "grave"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "resna"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "serio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "resen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pesado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "težek"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "agudo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "visok",
+       "oster"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "enfermedad",
+      "herida",
+      "grave",
+      "voz",
+      "sonido"
+     ],
+     "purple": [
+      "hud",
+      "globok"
+     ]
+    },
+    {
+     "blue": [
+      "Estar grave"
+     ],
+     "purple": [
+      "hudo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pesado"
+     ]
+    },
+    {
+     "blue": [
+      "serio",
+      "Está grave"
+     ],
+     "purple": [
+      "hudo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1241",
+  "level": "A2",
+  "es": "cortar",
+  "type": "POLY",
+  "translation": "Rezati • Odklopiti • Prekiniti",
+  "forms": [
+   "cortar",
+   "corta",
+   "cortó",
+   "cortado"
+  ],
+  "explanation": [
+   "Glavna misel: cortar pomeni rezati z nožem ali škarjami, pa tudi odklopiti vodo ali elektriko in prekiniti pogovor ali promet.",
+   "V vseh pomenih se nekaj prereže ali ustavi: kruh, elektrika, pogovor.",
+   "Oblike so pravilne: corto, cortas, corta, v preteklosti corté, cortó."
+  ],
+  "examples": [
+   {
+    "es": "¿Me cortas un trozo de pan?",
+    "lv": "Mi odrežeš kos kruha?"
+   },
+   {
+    "es": "Mañana van a cortar el agua.",
+    "lv": "Jutri bodo odklopili vodo."
+   },
+   {
+    "es": "El ruido cortó la conversación.",
+    "lv": "Hrup je prekinil pogovor."
+   },
+   {
+    "es": "Corta el queso en trozos pequeños.",
+    "lv": "Sir nareži na majhne koščke."
+   },
+   {
+    "es": "Nos han cortado la luz.",
+    "lv": "Odklopili so nam elektriko."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "romper",
+    "meaning": "razbiti; zlomiti",
+    "example": "He roto un vaso. – Razbil sem kozarec."
+   },
+   {
+    "word": "apagar",
+    "meaning": "ugasniti; pogasiti",
+    "example": "Apaga la televisión. – Ugasni televizor."
+   },
+   {
+    "word": "interrumpir",
+    "meaning": "prekiniti",
+    "example": "No me interrumpas, por favor. – Prosim, ne prekinjaj me."
+   }
+  ],
+  "tip": [
+   "Poglej, kaj stoji za glagolom: cortar el pan — rezati kruh, cortar la luz — odklopiti elektriko, cortar una calle — prekiniti promet na ulici.",
+   "Fraza cortar con alguien pomeni raziti se: prekiniti zvezo s fantom ali dekletom."
+  ],
+  "important": [
+   "Ko sam ugasneš luč, rečeš apagar la luz. Cortar la luz pomeni, da elektriko odklopijo vsej hiši.",
+   "»Pri frizerju sem se dal ostriči« je v španščini me he cortado el pelo, čeprav je lase rezal frizer."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cortar"
+     ],
+     "purple": [
+      "rezati",
+      "odklopiti",
+      "prekiniti"
+     ]
+    },
+    {},
+    {
+     "blue": [
+      "corto",
+      "cortas",
+      "corta",
+      "corté",
+      "cortó"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cortas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "odrežeš"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cortar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "odklopili"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cortó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prekinil"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Corta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nareži"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cortado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Odklopili"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "romper"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "razbiti",
+       "zlomiti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "apagar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ugasniti",
+       "pogasiti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "interrumpir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "prekiniti"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cortar el pan",
+      "cortar la luz",
+      "cortar una calle"
+     ],
+     "purple": [
+      "rezati",
+      "odklopiti",
+      "prekiniti"
+     ]
+    },
+    {
+     "blue": [
+      "cortar con alguien"
+     ],
+     "purple": [
+      "prekiniti"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "apagar la luz",
+      "Cortar la luz"
+     ],
+     "purple": [
+      "odklopijo"
+     ]
+    },
+    {
+     "blue": [
+      "me he cortado el pelo"
+     ],
+     "purple": [
+      "rezal"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1249",
+  "level": "A2",
+  "es": "escrito",
+  "type": "POLY",
+  "translation": "Pisni • Dopis, spis",
+  "forms": [
+   "escrito",
+   "escrita",
+   "escritos"
+  ],
+  "explanation": [
+   "Glavna misel: pridevnik escrito pomeni pisni, samostalnik un escrito pa je dopis ali spis, na primer vloga ali literarno besedilo.",
+   "Pridevnik se ujema s samostalnikom: un examen escrito, una prueba escrita.",
+   "Escrito je tudi nepravilni deležnik glagola escribir: he escrito — napisal sem."
+  ],
+  "examples": [
+   {
+    "es": "El examen escrito es el lunes.",
+    "lv": "Pisni izpit je v ponedeljek."
+   },
+   {
+    "es": "El vecino ha enviado un escrito al ayuntamiento.",
+    "lv": "Sosed je na občino poslal dopis."
+   },
+   {
+    "es": "Necesito una respuesta escrita.",
+    "lv": "Potrebujem pisni odgovor."
+   },
+   {
+    "es": "En la biblioteca hay escritos muy antiguos.",
+    "lv": "V knjižnici so zelo stari spisi."
+   },
+   {
+    "es": "Quiero el contrato por escrito.",
+    "lv": "Pogodbo hočem v pisni obliki."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "oral",
+    "meaning": "ustni",
+    "example": "El examen oral dura diez minutos. – Ustni izpit traja deset minut."
+   },
+   {
+    "word": "el artículo",
+    "meaning": "članek; člen",
+    "example": "He leído un artículo sobre Riga. – Prebral sem članek o Rigi."
+   },
+   {
+    "word": "la carta",
+    "meaning": "pismo",
+    "example": "La carta es para ti. – Pismo je zate."
+   }
+  ],
+  "tip": [
+   "Če pred besedo stoji un, el ali los in zraven ni drugega samostalnika, je escrito dopis ali spis. Če stoji za samostalnikom, pomeni pisni.",
+   "Zapomni si frazo por escrito — pisno."
+  ],
+  "important": [
+   "Deležnik je escrito, ne »escribido«.",
+   "Časopisni članek je el artículo. Un escrito je pogosteje uradni dopis ali literarni spis."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "escrito",
+      "un escrito"
+     ],
+     "purple": [
+      "pisni",
+      "dopis",
+      "spis"
+     ]
+    },
+    {
+     "blue": [
+      "un examen escrito",
+      "una prueba escrita"
+     ]
+    },
+    {
+     "blue": [
+      "Escrito",
+      "escribir",
+      "he escrito"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "escrito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pisni"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escrito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dopis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escrita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pisni"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escritos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "spisi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escrito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pisni"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "oral"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ustni"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el artículo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "članek",
+       "člen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la carta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pismo"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "un",
+      "el",
+      "los",
+      "escrito"
+     ],
+     "purple": [
+      "dopis",
+      "spis",
+      "pisni"
+     ]
+    },
+    {
+     "blue": [
+      "por escrito"
+     ],
+     "purple": [
+      "pisno"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "escrito"
+     ]
+    },
+    {
+     "blue": [
+      "el artículo",
+      "Un escrito"
+     ],
+     "purple": [
+      "dopis",
+      "spis"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1251",
+  "level": "A2",
+  "es": "el paso",
+  "type": "POLY",
+  "translation": "Korak • Prehod • Minevanje (časa)",
+  "forms": [
+   "paso",
+   "pasos"
+  ],
+  "explanation": [
+   "Glavna misel: paso je korak, ki ga naredimo z nogo, in tudi prehod, po katerem pridemo na drugo stran.",
+   "Pri času je el paso del tiempo minevanje časa, con el paso de los años — z minevanjem let.",
+   "Beseda je povezana z glagolom pasar — iti mimo, miniti."
+  ],
+  "examples": [
+   {
+    "es": "El bebé ha dado sus primeros pasos.",
+    "lv": "Dojenček je naredil prve korake."
+   },
+   {
+    "es": "Cruza por el paso de peatones.",
+    "lv": "Ulico prečkaj na prehodu za pešce."
+   },
+   {
+    "es": "Con el paso del tiempo todo cambia.",
+    "lv": "Z minevanjem časa se vse spremeni."
+   },
+   {
+    "es": "Oigo pasos en la escalera.",
+    "lv": "Na stopnicah slišim korake."
+   },
+   {
+    "es": "El paso de montaña está cerrado por la nieve.",
+    "lv": "Gorski prehod je zaprt zaradi snega."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el pasillo",
+    "meaning": "hodnik",
+    "example": "El baño está al final del pasillo. – Kopalnica je na koncu hodnika."
+   },
+   {
+    "word": "el escalón",
+    "meaning": "stopnica",
+    "example": "Cuidado con el escalón. – Pazi na stopnico."
+   },
+   {
+    "word": "la pisada",
+    "meaning": "stopinja; korak (zvok)",
+    "example": "Hay pisadas en la nieve. – V snegu so stopinje."
+   }
+  ],
+  "tip": [
+   "Ob glagolu dar je to korak: dar un paso. Ob besedah peatones (pešci) ali montaña (gora) je to prehod.",
+   "Fraza paso a paso pomeni »korak za korakom«."
+  ],
+  "important": [
+   "Napis Prohibido el paso pomeni, da je prehod prepovedan.",
+   "Stopnica je el escalón, ne »el paso«."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "paso"
+     ],
+     "purple": [
+      "korak",
+      "prehod"
+     ]
+    },
+    {
+     "blue": [
+      "el paso del tiempo",
+      "con el paso de los años"
+     ],
+     "purple": [
+      "minevanje",
+      "minevanjem"
+     ]
+    },
+    {
+     "blue": [
+      "pasar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pasos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "korake"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "paso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prehodu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "paso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "minevanjem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pasos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "korake"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "paso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prehod"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el pasillo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hodnik"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el escalón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stopnica"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pisada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stopinja",
+       "korak"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "dar",
+      "dar un paso",
+      "peatones",
+      "montaña"
+     ],
+     "purple": [
+      "korak",
+      "prehod"
+     ]
+    },
+    {
+     "blue": [
+      "paso a paso"
+     ],
+     "purple": [
+      "korak",
+      "korakom"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Prohibido el paso"
+     ],
+     "purple": [
+      "prehod"
+     ]
+    },
+    {
+     "blue": [
+      "el escalón"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1261",
+  "level": "A2",
+  "es": "callar",
+  "type": "POLY",
+  "translation": "Molčati • Zamolčati",
+  "forms": [
+   "callar",
+   "calla",
+   "callarse",
+   "cállate",
+   "calló"
+  ],
+  "explanation": [
+   "Glavna misel: callar pomeni molčati, torej ne govoriti, s predmetom pa zamolčati kaj, na primer resnico.",
+   "Povratna oblika callarse pomeni utihniti: ¡Cállate! — Utihni!",
+   "Oblike so pravilne: callo, callas, calla."
+  ],
+  "examples": [
+   {
+    "es": "Mi hermano calla cuando está enfadado.",
+    "lv": "Moj brat molči, kadar je jezen."
+   },
+   {
+    "es": "El testigo calló la verdad.",
+    "lv": "Priča je zamolčala resnico."
+   },
+   {
+    "es": "¡Cállate, que empieza la película!",
+    "lv": "Utihni, film se začenja!"
+   },
+   {
+    "es": "A veces es mejor callar.",
+    "lv": "Včasih je bolje molčati."
+   },
+   {
+    "es": "No quiero callar un error tan importante.",
+    "lv": "Nočem zamolčati tako pomembne napake."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "hablar",
+    "meaning": "govoriti; pogovarjati se",
+    "example": "Hablamos por teléfono cada día. – Vsak dan se pogovarjava po telefonu."
+   },
+   {
+    "word": "el silencio",
+    "meaning": "tišina",
+    "example": "Me gusta el silencio de la noche. – Všeč mi je nočna tišina."
+   },
+   {
+    "word": "esconder",
+    "meaning": "skriti",
+    "example": "El niño esconde el regalo. – Otrok skrije darilo."
+   }
+  ],
+  "tip": [
+   "Če za glagolom callar stoji to, česar kdo ne pove (la verdad, un secreto), pomeni zamolčati. Brez predmeta pomeni molčati.",
+   "Pregovor Quien calla, otorga pomeni: kdor molči, se strinja."
+  ],
+  "important": [
+   "¡Cállate! zveni grobo. Vljudneje je Silencio, por favor.",
+   "Ne zamenjuj besed callar in la calle (ulica): calla pomeni »molči«, calle pa »ulica«."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "callar"
+     ],
+     "purple": [
+      "molčati",
+      "zamolčati"
+     ]
+    },
+    {
+     "blue": [
+      "callarse",
+      "¡Cállate!"
+     ],
+     "purple": [
+      "utihniti",
+      "Utihni"
+     ]
+    },
+    {
+     "blue": [
+      "callo",
+      "callas",
+      "calla"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "calla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "molči"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "calló"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zamolčala"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cállate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Utihni"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "callar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "molčati"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "callar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zamolčati"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "hablar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "govoriti",
+       "pogovarjati se"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el silencio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tišina"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "esconder"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skriti"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "callar",
+      "la verdad",
+      "un secreto"
+     ],
+     "purple": [
+      "zamolčati",
+      "molčati"
+     ]
+    },
+    {
+     "blue": [
+      "Quien calla, otorga"
+     ],
+     "purple": [
+      "molči"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "¡Cállate!",
+      "Silencio, por favor"
+     ]
+    },
+    {
+     "blue": [
+      "callar",
+      "la calle",
+      "calla",
+      "calle"
+     ],
+     "purple": [
+      "molči"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1270",
+  "level": "A2",
+  "es": "la cuerda",
+  "type": "POLY",
+  "translation": "Vrv • Struna",
+  "forms": [
+   "cuerda",
+   "cuerdas"
+  ],
+  "explanation": [
+   "Glavna misel: cuerda je vrv, s katero kaj zvežemo, in tudi struna glasbila.",
+   "Ob vrvi se uporabljata izraza atar (zavezati) in tirar de (vleči), ob strunah pa besedi guitarra (kitara) in violín (violina).",
+   "Glasbilo s strunami je un instrumento de cuerda."
+  ],
+  "examples": [
+   {
+    "es": "Ata la caja con una cuerda.",
+    "lv": "Škatlo zaveži z vrvjo."
+   },
+   {
+    "es": "La guitarra tiene seis cuerdas.",
+    "lv": "Kitara ima šest strun."
+   },
+   {
+    "es": "Los niños saltan a la cuerda en el patio.",
+    "lv": "Otroci na dvorišču skačejo čez kolebnico."
+   },
+   {
+    "es": "Se ha roto una cuerda del violín.",
+    "lv": "Na violini je počila struna."
+   },
+   {
+    "es": "Necesitamos una cuerda más larga.",
+    "lv": "Potrebujemo daljšo vrv."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el hilo",
+    "meaning": "sukanec; nit",
+    "example": "Necesito hilo negro. – Potrebujem črn sukanec."
+   },
+   {
+    "word": "el cable",
+    "meaning": "kabel; žica",
+    "example": "El cable es demasiado corto. – Kabel je prekratek."
+   },
+   {
+    "word": "el cordón",
+    "meaning": "vrvica; vezalka",
+    "example": "Átate los cordones. – Zaveži si vezalke."
+   }
+  ],
+  "tip": [
+   "Pomisli, kaj je zraven: ob čolnu ali škatli je to vrv, ob glasbilu pa struna.",
+   "Fraza dar cuerda al reloj pomeni naviti uro."
+  ],
+  "important": [
+   "Vezalke so los cordones, ne »las cuerdas«.",
+   "Električni kabel je el cable, ne la cuerda."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cuerda"
+     ],
+     "purple": [
+      "vrv",
+      "struna"
+     ]
+    },
+    {
+     "blue": [
+      "atar",
+      "tirar de",
+      "guitarra",
+      "violín"
+     ],
+     "purple": [
+      "vrvi",
+      "strunah"
+     ]
+    },
+    {
+     "blue": [
+      "un instrumento de cuerda"
+     ],
+     "purple": [
+      "strunami"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cuerda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vrvjo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuerdas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "strun"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuerda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kolebnico"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuerda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "struna"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuerda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vrv"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el hilo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sukanec",
+       "nit"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cable"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kabel",
+       "žica"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cordón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vrvica",
+       "vezalka"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "vrv",
+      "struna"
+     ]
+    },
+    {
+     "blue": [
+      "dar cuerda al reloj"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "los cordones"
+     ]
+    },
+    {
+     "blue": [
+      "el cable",
+      "la cuerda"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1274",
+  "level": "A2",
+  "es": "mismo",
+  "type": "POLY",
+  "translation": "Isti • Sam",
+  "forms": [
+   "mismo",
+   "misma",
+   "mismos"
+  ],
+  "explanation": [
+   "Glavna misel: el mismo pred samostalnikom pomeni isti, mismo za zaimkom pa sam: yo mismo — jaz sam.",
+   "Beseda se ujema s samostalnikom: el mismo día, la misma calle, los mismos zapatos.",
+   "Lo mismo brez samostalnika pomeni »isto« na splošno: Pienso lo mismo. — Mislim isto."
+  ],
+  "examples": [
+   {
+    "es": "Vivimos en la misma calle.",
+    "lv": "Živimo v isti ulici."
+   },
+   {
+    "es": "Yo mismo he hecho la cena.",
+    "lv": "Večerjo sem pripravil jaz sam."
+   },
+   {
+    "es": "Siempre pide lo mismo.",
+    "lv": "Vedno naroči isto."
+   },
+   {
+    "es": "Ella misma me lo contó.",
+    "lv": "Ona sama mi je to povedala."
+   },
+   {
+    "es": "Tenemos los mismos libros.",
+    "lv": "Imamo iste knjige."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "igual",
+    "meaning": "enak",
+    "example": "Tu móvil es igual que el mío. – Tvoj telefon je enak kot moj."
+   },
+   {
+    "word": "solo",
+    "meaning": "sam (brez drugih)",
+    "example": "Vivo solo. – Živim sam."
+   },
+   {
+    "word": "otro",
+    "meaning": "drug; še en",
+    "example": "Quiero otro color. – Hočem drugo barvo."
+   }
+  ],
+  "tip": [
+   "Poglej na mesto v stavku: la misma mujer — ista ženska, la mujer misma — ženska sama.",
+   "Za besedo, ki označuje čas ali kraj, mismo pomeni »prav«: ahora mismo — takoj zdaj, aquí mismo — prav tukaj."
+  ],
+  "important": [
+   "»Isti … kot« je el mismo … que: Tengo el mismo coche que tú. — Imam isti avto kot ti.",
+   "Če ženska govori o sebi, reče yo misma, ne »yo mismo«."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el mismo",
+      "mismo",
+      "yo mismo"
+     ],
+     "purple": [
+      "isti",
+      "sam"
+     ]
+    },
+    {
+     "blue": [
+      "el mismo día",
+      "la misma calle",
+      "los mismos zapatos"
+     ]
+    },
+    {
+     "blue": [
+      "Lo mismo",
+      "Pienso lo mismo."
+     ],
+     "purple": [
+      "isto"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "misma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "isti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mismo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mismo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "isto"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "misma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sama"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mismos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iste"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "igual"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "enak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "solo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sam"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "otro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "drug",
+       "še en"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "la misma mujer",
+      "la mujer misma"
+     ],
+     "purple": [
+      "ista",
+      "sama"
+     ]
+    },
+    {
+     "blue": [
+      "mismo",
+      "ahora mismo",
+      "aquí mismo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el mismo … que",
+      "Tengo el mismo coche que tú."
+     ],
+     "purple": [
+      "Isti",
+      "isti"
+     ]
+    },
+    {
+     "blue": [
+      "yo misma"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1279",
+  "level": "A2",
+  "es": "el servicio",
+  "type": "POLY",
+  "translation": "Storitev, postrežba • Služba • Stranišče • Servis (v športu)",
+  "forms": [
+   "servicio",
+   "servicios"
+  ],
+  "explanation": [
+   "Glavna misel: servicio je storitev ali postrežba, pa tudi služba, na primer v vojski.",
+   "V kavarni ali na postaji je el servicio ali los servicios stranišče.",
+   "Pri tenisu in odbojki je servicio servis, s katerim se začne točka."
+  ],
+  "examples": [
+   {
+    "es": "Este hotel ofrece un buen servicio.",
+    "lv": "V tem hotelu je postrežba dobra."
+   },
+   {
+    "es": "Mi abuelo hizo el servicio militar en Cádiz.",
+    "lv": "Moj dedek je vojaško službo opravil v Cádizu."
+   },
+   {
+    "es": "Perdone, ¿dónde están los servicios?",
+    "lv": "Oprostite, kje je stranišče?"
+   },
+   {
+    "es": "El tenista tiene un servicio muy rápido.",
+    "lv": "Tenisač ima zelo hiter servis."
+   },
+   {
+    "es": "El servicio de limpieza es gratis.",
+    "lv": "Storitev čiščenja je brezplačna."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el baño",
+    "meaning": "kopalnica; stranišče",
+    "example": "El baño está arriba. – Kopalnica je zgoraj."
+   },
+   {
+    "word": "el camarero",
+    "meaning": "natakar",
+    "example": "El camarero trae el café. – Natakar prinese kavo."
+   },
+   {
+    "word": "servir",
+    "meaning": "postreči; koristiti",
+    "example": "¿Te sirvo más sopa? – Ti nalijem še malo juhe?"
+   }
+  ],
+  "tip": [
+   "V vprašanju ¿Dónde está el servicio? je to skoraj vedno stranišče.",
+   "Napis Fuera de servicio pomeni, da naprava ne deluje."
+  ],
+  "important": [
+   "Stranišču doma navadno rečejo el baño, na javnem kraju pa los servicios.",
+   "Fraza estar de servicio pomeni »biti v službi, dežuren«, ne »biti na stranišču«."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "servicio"
+     ],
+     "purple": [
+      "storitev",
+      "postrežba",
+      "služba"
+     ]
+    },
+    {
+     "blue": [
+      "el servicio",
+      "los servicios"
+     ],
+     "purple": [
+      "stranišče"
+     ]
+    },
+    {
+     "blue": [
+      "servicio"
+     ],
+     "purple": [
+      "servis"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "servicio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "postrežba"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "servicio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "službo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "servicios"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stranišče"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "servicio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "servis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "servicio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Storitev"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el baño"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kopalnica",
+       "stranišče"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el camarero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "natakar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "servir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "postreči",
+       "koristiti"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "¿Dónde está el servicio?"
+     ],
+     "purple": [
+      "stranišče"
+     ]
+    },
+    {
+     "blue": [
+      "Fuera de servicio"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el baño",
+      "los servicios"
+     ],
+     "purple": [
+      "Stranišču"
+     ]
+    },
+    {
+     "blue": [
+      "estar de servicio"
+     ],
+     "purple": [
+      "službi",
+      "stranišču"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1314",
+  "level": "A2",
+  "es": "la señal",
+  "type": "POLY",
+  "translation": "Znak • Signal • Ara",
+  "forms": [
+   "señal",
+   "señales"
+  ],
+  "explanation": [
+   "Glavna misel: señal je znak, ki kaj pokaže, in tudi signal, ki ga damo ali sprejmemo.",
+   "Pri nakupu dejar una señal pomeni plačati aro, prvi del zneska, da ti blago ali stanovanje rezervirajo.",
+   "Beseda je ženskega spola, množina je las señales."
+  ],
+  "examples": [
+   {
+    "es": "Esa señal prohíbe aparcar.",
+    "lv": "Ta znak prepoveduje parkiranje."
+   },
+   {
+    "es": "Aquí no hay señal de móvil.",
+    "lv": "Tukaj ni mobilnega signala."
+   },
+   {
+    "es": "Hemos dejado una señal de cien euros por el piso.",
+    "lv": "Za stanovanje smo plačali sto evrov are."
+   },
+   {
+    "es": "El fuego es una señal de peligro.",
+    "lv": "Ogenj je znak za nevarnost."
+   },
+   {
+    "es": "Espera mi señal y corre.",
+    "lv": "Počakaj na moj signal in steci."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el signo",
+    "meaning": "znak; znamenje (tudi zodiakalno)",
+    "example": "¿De qué signo eres? – Katero nebesno znamenje si?"
+   },
+   {
+    "word": "el cartel",
+    "meaning": "plakat; napis",
+    "example": "Hay un cartel en la puerta. – Na vratih je napis."
+   },
+   {
+    "word": "la seña",
+    "meaning": "kretnja; znamenje",
+    "example": "Me hizo una seña con la mano. – Z roko mi je dal znamenje."
+   }
+  ],
+  "tip": [
+   "Na cesti je to znak, pri telefonu in v športu signal, pri nakupu pa ara.",
+   "Fraza es buena señal pomeni »to je dober znak«."
+  ],
+  "important": [
+   "Ločila so los signos de puntuación, ne »las señales«.",
+   "Množina las señas pomeni tudi naslov; ne zamenjuj je z besedo las señales."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "señal"
+     ],
+     "purple": [
+      "znak",
+      "signal"
+     ]
+    },
+    {
+     "blue": [
+      "dejar una señal"
+     ],
+     "purple": [
+      "aro"
+     ]
+    },
+    {
+     "blue": [
+      "las señales"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "señal"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "znak"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "señal"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "signala"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "señal"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "are"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "señal"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "znak"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "señal"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "signal"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el signo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "znak",
+       "znamenje"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cartel"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "plakat",
+       "napis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la seña"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kretnja",
+       "znamenje"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "znak",
+      "signal",
+      "ara"
+     ]
+    },
+    {
+     "blue": [
+      "es buena señal"
+     ],
+     "purple": [
+      "znak"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "los signos de puntuación"
+     ]
+    },
+    {
+     "blue": [
+      "las señas",
+      "las señales"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1315",
+  "level": "A2",
+  "es": "la plata",
+  "type": "POLY",
+  "translation": "Srebro • Denar",
+  "forms": [
+   "plata"
+  ],
+  "explanation": [
+   "Glavna misel: plata je srebro, iz katerega izdelujejo nakit, v Latinski Ameriki pa v pogovornem jeziku tudi denar.",
+   "Da je kaj iz srebra, povemo z izrazom de plata: un anillo de plata — srebrn prstan.",
+   "V Španiji denarju navadno rečejo el dinero."
+  ],
+  "examples": [
+   {
+    "es": "Llevo un collar de plata.",
+    "lv": "Nosim srebrno ogrlico."
+   },
+   {
+    "es": "Mi amigo argentino dice que no tiene plata.",
+    "lv": "Moj argentinski prijatelj pravi, da nima denarja."
+   },
+   {
+    "es": "La plata es más barata que el oro.",
+    "lv": "Srebro je cenejše od zlata."
+   },
+   {
+    "es": "Ganó la medalla de plata en natación.",
+    "lv": "V plavanju je osvojila srebrno medaljo."
+   },
+   {
+    "es": "En Colombia me preguntaron: «¿Cuánta plata llevas?».",
+    "lv": "V Kolumbiji so me vprašali: »Koliko denarja imaš pri sebi?«."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el dinero",
+    "meaning": "denar",
+    "example": "No llevo dinero. – Pri sebi nimam denarja."
+   },
+   {
+    "word": "el oro",
+    "meaning": "zlato",
+    "example": "El reloj es de oro. – Ura je iz zlata."
+   },
+   {
+    "word": "el plato",
+    "meaning": "krožnik; jed",
+    "example": "El plato está vacío. – Krožnik je prazen."
+   }
+  ],
+  "tip": [
+   "Če je zraven beseda anillo (prstan), medalla ali oro, je to srebro. Če kdo iz Latinske Amerike govori o plačevanju, je to denar.",
+   "Las bodas de plata je srebrna poroka, 25 let zakona."
+  ],
+  "important": [
+   "V trgovini v Španiji reci dinero, ne plata.",
+   "Ne zamenjuj besed la plata in el plato: el plato je krožnik."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "plata"
+     ],
+     "purple": [
+      "srebro",
+      "denar"
+     ]
+    },
+    {
+     "blue": [
+      "de plata",
+      "un anillo de plata"
+     ],
+     "purple": [
+      "srebra",
+      "srebrn"
+     ]
+    },
+    {
+     "blue": [
+      "el dinero"
+     ],
+     "purple": [
+      "denarju"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "plata"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "srebrno"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "plata"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "denarja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "plata"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Srebro"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "plata"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "srebrno"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "plata"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "denarja"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el dinero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "denar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el oro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zlato"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el plato"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "krožnik",
+       "jed"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "anillo",
+      "medalla",
+      "oro"
+     ],
+     "purple": [
+      "srebro",
+      "denar"
+     ]
+    },
+    {
+     "blue": [
+      "Las bodas de plata"
+     ],
+     "purple": [
+      "srebrna"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "dinero",
+      "plata"
+     ]
+    },
+    {
+     "blue": [
+      "la plata",
+      "el plato"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1322",
+  "level": "A2",
+  "es": "tanto",
+  "type": "POLY",
+  "translation": "Toliko • Točka (v športu)",
+  "forms": [
+   "tanto",
+   "tanta",
+   "tantos",
+   "tantas"
+  ],
+  "explanation": [
+   "Glavna misel: tanto pomeni toliko, samostalnik un tanto pa je točka ali gol pri športu.",
+   "Pred samostalnikom se z njim ujema: tanto ruido, tanta gente, tantos libros, tantas veces.",
+   "Ob glagolu se oblika ne spreminja: No trabajes tanto. — Ne delaj toliko."
+  ],
+  "examples": [
+   {
+    "es": "No comas tanto chocolate.",
+    "lv": "Ne jej toliko čokolade."
+   },
+   {
+    "es": "Nuestro equipo ganó por un tanto.",
+    "lv": "Naša ekipa je zmagala za eno točko."
+   },
+   {
+    "es": "¿Por qué hay tanta gente en la plaza?",
+    "lv": "Zakaj je na trgu toliko ljudi?"
+   },
+   {
+    "es": "La jugadora marcó tres tantos.",
+    "lv": "Igralka je dosegla tri točke."
+   },
+   {
+    "es": "Mi hija habla tanto como yo.",
+    "lv": "Moja hči govori toliko kot jaz."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "tan",
+    "meaning": "tako",
+    "example": "El café está tan caliente. – Kava je tako vroča."
+   },
+   {
+    "word": "mucho",
+    "meaning": "veliko",
+    "example": "Tengo mucho trabajo. – Imam veliko dela."
+   },
+   {
+    "word": "el punto",
+    "meaning": "pika; točka",
+    "example": "Falta un punto al final. – Na koncu manjka pika."
+   }
+  ],
+  "tip": [
+   "Če za besedo tanto stoji samostalnik ali como, pomeni toliko. Ob glagolu marcar (doseči) in športni igri je to točka.",
+   "Fraza por lo tanto pomeni »torej«, mientras tanto pa »medtem«."
+  ],
+  "important": [
+   "Pred pridevnikom stoji tan: tan caro, ne »tanto caro«.",
+   "Pri primerjanju se reče tanto … como, ne »tanto … que«: Tengo tantos libros como tú."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tanto",
+      "un tanto"
+     ],
+     "purple": [
+      "toliko",
+      "točka"
+     ]
+    },
+    {
+     "blue": [
+      "tanto ruido",
+      "tanta gente",
+      "tantos libros",
+      "tantas veces"
+     ]
+    },
+    {
+     "blue": [
+      "No trabajes tanto."
+     ],
+     "purple": [
+      "toliko"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "toliko"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "točko"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tanta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "toliko"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tantos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "točke"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "toliko"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "tan"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tako"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mucho"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "veliko"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el punto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pika",
+       "točka"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tanto",
+      "como",
+      "marcar"
+     ],
+     "purple": [
+      "toliko",
+      "točka"
+     ]
+    },
+    {
+     "blue": [
+      "por lo tanto",
+      "mientras tanto"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tan",
+      "tan caro"
+     ]
+    },
+    {
+     "blue": [
+      "tanto … como",
+      "Tengo tantos libros como tú."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1337",
+  "level": "A2",
+  "es": "la salsa",
+  "type": "POLY",
+  "translation": "Omaka • Salsa (ples)",
+  "forms": [
+   "salsa",
+   "salsas"
+  ],
+  "explanation": [
+   "Glavna misel: salsa je omaka k jedi in tudi salsa — ples in glasba s Karibov.",
+   "Vrsto omake povemo s predlogom de: salsa de tomate — paradižnikova omaka.",
+   "Pri plesu se reče bailar salsa, brez člena."
+  ],
+  "examples": [
+   {
+    "es": "La carne lleva una salsa de setas.",
+    "lv": "Meso je v gobovi omaki."
+   },
+   {
+    "es": "Los jueves bailamos salsa.",
+    "lv": "Ob četrtkih plešemo salso."
+   },
+   {
+    "es": "Esta salsa pica mucho.",
+    "lv": "Ta omaka je zelo pekoča."
+   },
+   {
+    "es": "¿Quieres venir a clase de salsa?",
+    "lv": "Bi prišel na tečaj salse?"
+   },
+   {
+    "es": "Pon la salsa aparte, por favor.",
+    "lv": "Omako, prosim, daj posebej."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el caldo",
+    "meaning": "jušna osnova; bujon",
+    "example": "El caldo está caliente. – Jušna osnova je vroča."
+   },
+   {
+    "word": "el aliño",
+    "meaning": "solatni preliv; začimba",
+    "example": "Falta el aliño de la ensalada. – Manjka solatni preliv."
+   },
+   {
+    "word": "el baile",
+    "meaning": "ples",
+    "example": "Este baile es fácil. – Ta ples je lahek."
+   }
+  ],
+  "tip": [
+   "V kuhinji in restavraciji je to omaka, ob besedah bailar, música in clase pa salsa.",
+   "Predstavljaj si: salsa je »pikantna« kot dobra omaka."
+  ],
+  "important": [
+   "Beseda izhaja iz besede sal (sol), vendar omaka ni nujno slana: obstaja tudi salsa de chocolate.",
+   "Solatni preliv iz olja in kisa je navadno el aliño, ne la salsa."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "salsa"
+     ],
+     "purple": [
+      "omaka",
+      "salsa"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "salsa de tomate"
+     ],
+     "purple": [
+      "omake",
+      "omaka"
+     ]
+    },
+    {
+     "blue": [
+      "bailar salsa"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "salsa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "omaki"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salsa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "salso"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salsa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "omaka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salsa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "salse"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salsa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Omako"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el caldo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jušna osnova",
+       "bujon"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el aliño"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "solatni preliv",
+       "začimba"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el baile"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ples"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "bailar",
+      "música",
+      "clase"
+     ],
+     "purple": [
+      "omaka",
+      "salsa"
+     ]
+    },
+    {
+     "purple": [
+      "salsa",
+      "omaka"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "sal",
+      "salsa de chocolate"
+     ],
+     "purple": [
+      "omaka"
+     ]
+    },
+    {
+     "blue": [
+      "el aliño",
+      "la salsa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1344",
+  "level": "A2",
+  "es": "el paseo",
+  "type": "POLY",
+  "translation": "Sprehod • Promenada",
+  "forms": [
+   "paseo",
+   "paseos"
+  ],
+  "explanation": [
+   "Glavna misel: paseo je sprehod, v mestu pa je lahko tudi promenada — široka ulica ali pot za sprehajanje.",
+   "Iti na sprehod je dar un paseo. Lahko je tudi izlet z vozilom: un paseo en barco — vožnja z ladjico.",
+   "Promenada ob morju je el paseo marítimo."
+  ],
+  "examples": [
+   {
+    "es": "Damos un paseo después de cenar.",
+    "lv": "Po večerji gremo na sprehod."
+   },
+   {
+    "es": "En el paseo marítimo hay muchas palmeras.",
+    "lv": "Na obmorski promenadi je veliko palm."
+   },
+   {
+    "es": "El paseo por el bosque fue muy bonito.",
+    "lv": "Sprehod po gozdu je bil zelo lep."
+   },
+   {
+    "es": "Nuestro hotel está en el paseo, enfrente del mar.",
+    "lv": "Naš hotel je na promenadi, nasproti morja."
+   },
+   {
+    "es": "El perro necesita tres paseos al día.",
+    "lv": "Pes potrebuje tri sprehode na dan."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la caminata",
+    "meaning": "dolg pohod",
+    "example": "La caminata duró cinco horas. – Pohod je trajal pet ur."
+   },
+   {
+    "word": "la excursión",
+    "meaning": "izlet",
+    "example": "Mañana hay excursión al lago. – Jutri je izlet k jezeru."
+   },
+   {
+    "word": "la calle",
+    "meaning": "ulica",
+    "example": "Esta calle es muy tranquila. – Ta ulica je zelo mirna."
+   }
+  ],
+  "tip": [
+   "Ob glagolu dar je to sprehod: dar un paseo. V naslovu ali ob besedi marítimo je to promenada.",
+   "Paseo del Prado je ime ulice v Madridu."
+  ],
+  "important": [
+   "Reče se dar un paseo, ne »hacer un paseo«.",
+   "Ne zamenjuj besed el paseo in el paso: paso je korak ali prehod."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "paseo"
+     ],
+     "purple": [
+      "sprehod",
+      "promenada"
+     ]
+    },
+    {
+     "blue": [
+      "dar un paseo",
+      "un paseo en barco"
+     ],
+     "purple": [
+      "sprehod"
+     ]
+    },
+    {
+     "blue": [
+      "el paseo marítimo"
+     ],
+     "purple": [
+      "Promenada"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "paseo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sprehod"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "paseo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "promenadi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "paseo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sprehod"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "paseo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "promenadi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "paseos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sprehode"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la caminata"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dolg pohod"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la excursión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "izlet"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la calle"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ulica"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "dar",
+      "dar un paseo",
+      "marítimo"
+     ],
+     "purple": [
+      "sprehod",
+      "promenada"
+     ]
+    },
+    {
+     "blue": [
+      "Paseo del Prado"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "dar un paseo"
+     ]
+    },
+    {
+     "blue": [
+      "el paseo",
+      "el paso",
+      "paso"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1362",
+  "level": "A2",
+  "es": "arrancar",
+  "type": "POLY",
+  "translation": "Zagnati, vžgati • Izruvati, iztrgati",
+  "forms": [
+   "arrancar",
+   "arranca",
+   "arrancado",
+   "arrancó"
+  ],
+  "explanation": [
+   "Glavna misel: arrancar pomeni zagnati motor ali avto, pa tudi izruvati ali iztrgati kaj s silo.",
+   "Če je osebek avto, arrancar pomeni vžgati: El coche no arranca.",
+   "V pisavi se črka c pred e spremeni v qu: arranco, vendar arranqué."
+  ],
+  "examples": [
+   {
+    "es": "No puedo arrancar la moto.",
+    "lv": "Ne morem zagnati motorja."
+   },
+   {
+    "es": "El dentista me ha arrancado una muela.",
+    "lv": "Zobozdravnik mi je izruval kočnik."
+   },
+   {
+    "es": "En invierno el coche no arranca bien.",
+    "lv": "Pozimi avto slabo vžge."
+   },
+   {
+    "es": "El viento arrancó dos árboles.",
+    "lv": "Veter je izruval dve drevesi."
+   },
+   {
+    "es": "No arranques las flores del parque.",
+    "lv": "Ne trgaj rož v parku."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "encender",
+    "meaning": "prižgati",
+    "example": "Enciende la luz. – Prižgi luč."
+   },
+   {
+    "word": "sacar",
+    "meaning": "vzeti ven",
+    "example": "Saca la leche de la nevera. – Vzemi mleko iz hladilnika."
+   },
+   {
+    "word": "apagar",
+    "meaning": "ugasniti",
+    "example": "Apaga el motor. – Ugasni motor."
+   }
+  ],
+  "tip": [
+   "Če je zraven beseda coche, moto ali motor, pomeni zagnati. Če je zraven beseda planta, muela ali página, pomeni izruvati ali iztrgati.",
+   "Arrancar a llorar pomeni planiti v jok."
+  ],
+  "important": [
+   "Pri luči ali televizorju ne moreš reči »arrancar«: uporabi encender.",
+   "Arrancar v pomenu izruvati vedno pomeni uporabo sile. Mirno vzeti ven je sacar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "arrancar"
+     ],
+     "purple": [
+      "zagnati",
+      "izruvati",
+      "iztrgati"
+     ]
+    },
+    {
+     "blue": [
+      "arrancar",
+      "El coche no arranca."
+     ],
+     "purple": [
+      "vžgati"
+     ]
+    },
+    {
+     "blue": [
+      "arranco",
+      "arranqué"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "arrancar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zagnati"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "arrancado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izruval"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "arranca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vžge"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "arrancó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "izruval"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "arranques"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "trgaj"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "encender"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "prižgati"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sacar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vzeti ven"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "apagar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ugasniti"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "coche",
+      "moto",
+      "motor",
+      "planta",
+      "muela",
+      "página"
+     ],
+     "purple": [
+      "zagnati",
+      "izruvati",
+      "iztrgati"
+     ]
+    },
+    {
+     "blue": [
+      "Arrancar a llorar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "encender"
+     ]
+    },
+    {
+     "blue": [
+      "Arrancar",
+      "sacar"
+     ],
+     "purple": [
+      "izruvati"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1366",
+  "level": "A2",
+  "es": "el polvo",
+  "type": "POLY",
+  "translation": "Prah (umazanija) • Prašek, prah (snov)",
+  "forms": [
+   "polvo",
+   "polvos"
+  ],
+  "explanation": [
+   "Glavna misel: polvo je prah na pohištvu in tudi prašek, na primer kakav ali zdravilo.",
+   "Beseda za prah je v španščini navadno v ednini: Hay polvo — prah je.",
+   "Izdelek v prahu označuje izraz en polvo: leche en polvo — mleko v prahu."
+  ],
+  "examples": [
+   {
+    "es": "Hay mucho polvo debajo de la cama.",
+    "lv": "Pod posteljo je veliko prahu."
+   },
+   {
+    "es": "Compra cacao en polvo.",
+    "lv": "Kupi kakav v prahu."
+   },
+   {
+    "es": "Los sábados limpio el polvo.",
+    "lv": "Ob sobotah brišem prah."
+   },
+   {
+    "es": "La medicina es un polvo blanco.",
+    "lv": "Zdravilo je bel prašek."
+   },
+   {
+    "es": "El polvo me hace estornudar.",
+    "lv": "Zaradi prahu kiham."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la arena",
+    "meaning": "pesek",
+    "example": "Tengo arena en los zapatos. – V čevljih imam pesek."
+   },
+   {
+    "word": "la harina",
+    "meaning": "moka",
+    "example": "Falta harina para el pan. – Za kruh manjka moke."
+   },
+   {
+    "word": "la suciedad",
+    "meaning": "umazanija",
+    "example": "El jabón quita la suciedad. – Milo odstrani umazanijo."
+   }
+  ],
+  "tip": [
+   "Ob glagolih limpiar ali quitar (odstraniti) je to prah na pohištvu, ob besedah en polvo pa snov v prahu.",
+   "V pogovornem jeziku Estoy hecho polvo pomeni »čisto sem izčrpan«."
+  ],
+  "important": [
+   "Tako kot slovenski »prah« je tudi el polvo v ednini: reče se el polvo está, ne »los polvos están«.",
+   "Množina los polvos je navadno kozmetični puder."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "polvo"
+     ],
+     "purple": [
+      "prah",
+      "prašek"
+     ]
+    },
+    {
+     "blue": [
+      "Hay polvo"
+     ],
+     "purple": [
+      "prah"
+     ]
+    },
+    {
+     "blue": [
+      "en polvo",
+      "leche en polvo"
+     ],
+     "purple": [
+      "prahu"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "polvo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prahu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "polvo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prahu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "polvo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prah"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "polvo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prašek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "polvo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prahu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la arena"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pesek"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la harina"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "moka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la suciedad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "umazanija"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "limpiar",
+      "quitar",
+      "en polvo"
+     ],
+     "purple": [
+      "prah",
+      "prahu"
+     ]
+    },
+    {
+     "blue": [
+      "Estoy hecho polvo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el polvo",
+      "el polvo está"
+     ],
+     "purple": [
+      "prah"
+     ]
+    },
+    {
+     "blue": [
+      "los polvos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1379",
+  "level": "A2",
+  "es": "el sello",
+  "type": "POLY",
+  "translation": "Poštna znamka • Žig",
+  "forms": [
+   "sello",
+   "sellos"
+  ],
+  "explanation": [
+   "Glavna misel: sello je poštna znamka na kuverti in tudi žig na dokumentu.",
+   "Znamko kupimo in nalepimo (pegar), žig pa pritisnemo (poner).",
+   "Množina je los sellos. Zbirati znamke je coleccionar sellos."
+  ],
+  "examples": [
+   {
+    "es": "Necesito un sello para esta postal.",
+    "lv": "Potrebujem znamko za to razglednico."
+   },
+   {
+    "es": "El documento no lleva sello.",
+    "lv": "Na dokumentu ni žiga."
+   },
+   {
+    "es": "Mi tío colecciona sellos.",
+    "lv": "Moj stric zbira znamke."
+   },
+   {
+    "es": "La secretaria puso el sello en el papel.",
+    "lv": "Tajnica je na papir pritisnila žig."
+   },
+   {
+    "es": "¿Cuánto cuesta un sello para Letonia?",
+    "lv": "Koliko stane znamka za Latvijo?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el sobre",
+    "meaning": "kuverta",
+    "example": "Escribe la dirección en el sobre. – Napiši naslov na kuverto."
+   },
+   {
+    "word": "la firma",
+    "meaning": "podpis; podjetje",
+    "example": "Falta su firma aquí. – Tukaj manjka vaš podpis."
+   },
+   {
+    "word": "la marca",
+    "meaning": "blagovna znamka; znak",
+    "example": "¿De qué marca es tu bici? – Katere znamke je tvoje kolo?"
+   }
+  ],
+  "tip": [
+   "Na pismu ali razglednici je to znamka, na dokumentu ali v potnem listu pa žig.",
+   "Sello je lahko tudi pečatni prstan ali glasbena založba (sello discográfico)."
+  ],
+  "important": [
+   "Poštna znamka ni »la marca«: la marca je blagovna znamka.",
+   "V Španiji znamke prodajajo ne le na pošti, ampak tudi v trafiki: el estanco."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sello"
+     ],
+     "purple": [
+      "poštna znamka",
+      "žig"
+     ]
+    },
+    {
+     "blue": [
+      "pegar",
+      "poner"
+     ],
+     "purple": [
+      "Znamko",
+      "žig"
+     ]
+    },
+    {
+     "blue": [
+      "los sellos",
+      "coleccionar sellos"
+     ],
+     "purple": [
+      "znamke"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sello"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "znamko"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sello"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "žiga"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sellos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "znamke"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sello"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "žig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sello"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "znamka"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el sobre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kuverta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la firma"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "podpis",
+       "podjetje"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la marca"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "blagovna znamka",
+       "znak"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "znamka",
+      "žig"
+     ]
+    },
+    {
+     "blue": [
+      "Sello",
+      "sello discográfico"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la marca"
+     ],
+     "purple": [
+      "Poštna znamka"
+     ]
+    },
+    {
+     "blue": [
+      "el estanco"
+     ],
+     "purple": [
+      "znamke"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1385",
+  "level": "A2",
+  "es": "la voz",
+  "type": "POLY",
+  "translation": "Glas • Krik",
+  "forms": [
+   "voz",
+   "voces"
+  ],
+  "explanation": [
+   "Glavna misel: voz je glas, s katerim govorimo in pojemo. V množini so voces lahko tudi kriki.",
+   "Kričati je dar voces. Na glas je en voz alta, s tihim glasom pa en voz baja.",
+   "V množini se črka z spremeni v c: la voz, las voces."
+  ],
+  "examples": [
+   {
+    "es": "Tu madre tiene una voz muy bonita.",
+    "lv": "Tvoja mama ima zelo lep glas."
+   },
+   {
+    "es": "Los vecinos discuten y se oyen voces.",
+    "lv": "Sosedje se prepirajo in slišijo se kriki."
+   },
+   {
+    "es": "Lee el texto en voz alta.",
+    "lv": "Preberi besedilo na glas."
+   },
+   {
+    "es": "No me des voces, por favor.",
+    "lv": "Prosim, ne kriči name."
+   },
+   {
+    "es": "Hoy estoy sin voz.",
+    "lv": "Danes sem brez glasu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el grito",
+    "meaning": "krik",
+    "example": "Oí un grito en la noche. – Ponoči sem slišal krik."
+   },
+   {
+    "word": "el ruido",
+    "meaning": "hrup",
+    "example": "No hagáis ruido. – Ne delajte hrupa."
+   },
+   {
+    "word": "el voto",
+    "meaning": "glas (na volitvah)",
+    "example": "Cada voto cuenta. – Vsak glas šteje."
+   }
+  ],
+  "tip": [
+   "Ob glagolu dar in v množini so to navadno kriki: dar voces. Ob besedah alta, baja in bonita je to glas.",
+   "Dos voces sta lahko tudi dva glasova; to pove stavek: una canción a dos voces — pesem za dva glasova."
+  ],
+  "important": [
+   "Glas na volitvah je el voto, ne la voz.",
+   "En sam glasen krik je navadno un grito."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "voz",
+      "voces"
+     ],
+     "purple": [
+      "glas",
+      "kriki"
+     ]
+    },
+    {
+     "blue": [
+      "dar voces",
+      "en voz alta",
+      "en voz baja"
+     ],
+     "purple": [
+      "Kričati",
+      "glas",
+      "glasom"
+     ]
+    },
+    {
+     "blue": [
+      "la voz",
+      "las voces"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "voz"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "glas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "voces"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kriki"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "voz"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "glas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "voces"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kriči"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "voz"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "glasu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el grito"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "krik"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el ruido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hrup"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el voto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "glas"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "dar",
+      "dar voces",
+      "alta",
+      "baja",
+      "bonita"
+     ],
+     "purple": [
+      "kriki",
+      "glas"
+     ]
+    },
+    {
+     "blue": [
+      "Dos voces",
+      "una canción a dos voces"
+     ],
+     "purple": [
+      "glasova"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el voto",
+      "la voz"
+     ]
+    },
+    {
+     "blue": [
+      "un grito"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1397",
+  "level": "A2",
+  "es": "el tráfico",
+  "type": "POLY",
+  "translation": "Promet • Nezakonita trgovina",
+  "forms": [
+   "tráfico"
+  ],
+  "explanation": [
+   "Glavna misel: tráfico je promet na ulicah in cestah, pa tudi nezakonita trgovina, na primer z mamili.",
+   "Nezakonito trgovino navadno natančneje določimo s predlogom de: tráfico de drogas, tráfico de armas.",
+   "Beseda se uporablja v ednini: hay mucho tráfico — promet je gost."
+  ],
+  "examples": [
+   {
+    "es": "A las ocho hay mucho tráfico.",
+    "lv": "Ob osmih je promet zelo gost."
+   },
+   {
+    "es": "La policía lucha contra el tráfico de drogas.",
+    "lv": "Policija se bori proti trgovini z mamili."
+   },
+   {
+    "es": "Llego tarde por el tráfico.",
+    "lv": "Zamujam zaradi prometa."
+   },
+   {
+    "es": "El tráfico de animales es un delito.",
+    "lv": "Nezakonita trgovina z živalmi je kaznivo dejanje."
+   },
+   {
+    "es": "Los domingos hay poco tráfico.",
+    "lv": "Ob nedeljah je malo prometa."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el atasco",
+    "meaning": "zastoj",
+    "example": "Estamos en un atasco. – Smo v zastoju."
+   },
+   {
+    "word": "el comercio",
+    "meaning": "trgovina",
+    "example": "El comercio con Asia crece. – Trgovina z Azijo raste."
+   },
+   {
+    "word": "la circulación",
+    "meaning": "promet; kroženje",
+    "example": "La circulación es lenta hoy. – Promet je danes počasen."
+   }
+  ],
+  "tip": [
+   "Če za besedo tráfico stoji de drogas, de armas ali de personas, je to nezakonita trgovina. Sicer je navadno promet.",
+   "Semafor je el semáforo, prometni znak pa la señal de tráfico."
+  ],
+  "important": [
+   "Običajna, zakonita trgovina je el comercio, ne el tráfico.",
+   "Tráfico ne pomeni zastoja: zastoj je el atasco."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tráfico"
+     ],
+     "purple": [
+      "promet",
+      "nezakonita trgovina"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "tráfico de drogas",
+      "tráfico de armas"
+     ],
+     "purple": [
+      "Nezakonito trgovino"
+     ]
+    },
+    {
+     "blue": [
+      "hay mucho tráfico"
+     ],
+     "purple": [
+      "promet"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tráfico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "promet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tráfico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "trgovini"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tráfico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prometa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tráfico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nezakonita trgovina"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tráfico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prometa"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el atasco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zastoj"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el comercio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "trgovina"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la circulación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "promet",
+       "kroženje"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tráfico",
+      "de drogas",
+      "de armas",
+      "de personas"
+     ],
+     "purple": [
+      "nezakonita trgovina",
+      "promet"
+     ]
+    },
+    {
+     "blue": [
+      "el semáforo",
+      "la señal de tráfico"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el comercio",
+      "el tráfico"
+     ]
+    },
+    {
+     "blue": [
+      "Tráfico",
+      "el atasco"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1401",
+  "level": "A2",
+  "es": "la discusión",
+  "type": "POLY",
+  "translation": "Prepir • Razprava",
+  "forms": [
+   "discusión",
+   "discusiones"
+  ],
+  "explanation": [
+   "Glavna misel: discusión je v vsakdanjem življenju pogosto prepir, v službi ali politiki pa razprava o neki temi.",
+   "Glagol je discutir: prepirati se ali razpravljati.",
+   "V množini ostrivec izgine: la discusión, las discusiones."
+  ],
+  "examples": [
+   {
+    "es": "Tuve una discusión con mi novio.",
+    "lv": "S fantom sva imela prepir."
+   },
+   {
+    "es": "La discusión sobre el clima fue interesante.",
+    "lv": "Razprava o podnebju je bila zanimiva."
+   },
+   {
+    "es": "No me gustan las discusiones en familia.",
+    "lv": "Ne maram družinskih prepirov."
+   },
+   {
+    "es": "Después de la charla hay una discusión.",
+    "lv": "Po predavanju je razprava."
+   },
+   {
+    "es": "La discusión empezó por una tontería.",
+    "lv": "Prepir se je začel zaradi neumnosti."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el debate",
+    "meaning": "debata; soočenje",
+    "example": "Vimos el debate en la tele. – Debato smo gledali po televiziji."
+   },
+   {
+    "word": "la pelea",
+    "meaning": "pretep; prepir",
+    "example": "Hubo una pelea en el bar. – V lokalu je prišlo do pretepa."
+   },
+   {
+    "word": "la conversación",
+    "meaning": "pogovor",
+    "example": "Fue una conversación agradable. – To je bil prijeten pogovor."
+   }
+  ],
+  "tip": [
+   "Ob besedah con mi novio ali con mi madre je to navadno prepir, ob predlogu sobre in temi pa pogosteje razprava.",
+   "Sin discusión pomeni »brez dvoma«."
+  ],
+  "important": [
+   "Beseda je podobna slovenski »diskusija«, vendar Hemos tenido una discusión navadno pomeni, da so se ljudje sprli.",
+   "Miren pogovor je la conversación, ne la discusión."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "discusión"
+     ],
+     "purple": [
+      "prepir",
+      "razprava"
+     ]
+    },
+    {
+     "blue": [
+      "discutir"
+     ]
+    },
+    {
+     "blue": [
+      "la discusión",
+      "las discusiones"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "discusión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prepir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "discusión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Razprava"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "discusiones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prepirov"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "discusión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "razprava"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "discusión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Prepir"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el debate"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "debata",
+       "soočenje"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pelea"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pretep",
+       "prepir"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la conversación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pogovor"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "con mi novio",
+      "con mi madre",
+      "sobre"
+     ],
+     "purple": [
+      "prepir",
+      "razprava"
+     ]
+    },
+    {
+     "blue": [
+      "Sin discusión"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Hemos tenido una discusión"
+     ],
+     "purple": [
+      "sprli"
+     ]
+    },
+    {
+     "blue": [
+      "la conversación",
+      "la discusión"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1404",
+  "level": "A2",
+  "es": "la media",
+  "type": "POLY",
+  "translation": "Nogavica (dolga) • Povprečje",
+  "forms": [
+   "media",
+   "medias"
+  ],
+  "explanation": [
+   "Glavna misel: media je dolga nogavica, v statistiki pa povprečje.",
+   "O nogavicah navadno govorimo v množini: unas medias negras — črne dolge nogavice.",
+   "V povprečju je de media: Duermo siete horas de media. — V povprečju spim sedem ur."
+  ],
+  "examples": [
+   {
+    "es": "Lleva medias negras con el vestido.",
+    "lv": "K obleki nosi črne nogavice."
+   },
+   {
+    "es": "La media de la clase es un siete.",
+    "lv": "Povprečje razreda je sedem."
+   },
+   {
+    "es": "Se me ha roto una media.",
+    "lv": "Strgala se mi je nogavica."
+   },
+   {
+    "es": "Leo dos libros al mes de media.",
+    "lv": "V povprečju preberem dve knjigi na mesec."
+   },
+   {
+    "es": "La media de edad es de treinta años.",
+    "lv": "Povprečje starosti je trideset let."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el calcetín",
+    "meaning": "nogavica (kratka)",
+    "example": "Me falta un calcetín. – Manjka mi ena nogavica."
+   },
+   {
+    "word": "los leotardos",
+    "meaning": "debele hlačne nogavice",
+    "example": "La niña lleva leotardos rojos. – Deklica nosi rdeče hlačne nogavice."
+   },
+   {
+    "word": "medio",
+    "meaning": "pol",
+    "example": "Quiero medio kilo de uvas. – Rad bi pol kilograma grozdja."
+   }
+  ],
+  "tip": [
+   "Pri oblačilih je to nogavica, pri številkah, ocenah in starosti pa povprečje.",
+   "Pri uri je y media druga beseda, »pol«: las dos y media — pol treh."
+  ],
+  "important": [
+   "Kratke nogavice so v Španiji los calcetines, ne las medias.",
+   "Media hora je pol ure, ne »povprečna ura«: tam je media pridevnik medio v ženskem spolu."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "media"
+     ],
+     "purple": [
+      "nogavica",
+      "povprečje"
+     ]
+    },
+    {
+     "blue": [
+      "unas medias negras"
+     ],
+     "purple": [
+      "nogavicah",
+      "nogavice"
+     ]
+    },
+    {
+     "blue": [
+      "de media",
+      "Duermo siete horas de media."
+     ],
+     "purple": [
+      "povprečju"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "medias"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nogavice"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "media"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Povprečje"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "media"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nogavica"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "media"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "povprečju"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "media"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Povprečje"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el calcetín"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nogavica"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "los leotardos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "debele hlačne nogavice"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "medio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pol"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "nogavica",
+      "povprečje"
+     ]
+    },
+    {
+     "blue": [
+      "y media",
+      "las dos y media"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "los calcetines",
+      "las medias"
+     ]
+    },
+    {
+     "blue": [
+      "Media hora",
+      "media",
+      "medio"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1405",
+  "level": "A2",
+  "es": "estudiar",
+  "type": "POLY",
+  "translation": "Učiti se • Študirati • Preučevati",
+  "forms": [
+   "estudiar",
+   "estudio",
+   "estudia",
+   "estudian",
+   "estudiando"
+  ],
+  "explanation": [
+   "Glavna misel: estudiar pomeni učiti se iz knjig in študirati na univerzi, pa tudi preučevati kako vprašanje.",
+   "Pred učnim predmetom pogosto ni člena: estudio español, estudia medicina.",
+   "Oblike so pravilne: estudio, estudias, estudia."
+  ],
+  "examples": [
+   {
+    "es": "Hoy no salgo, tengo que estudiar.",
+    "lv": "Danes ne grem ven, učiti se moram."
+   },
+   {
+    "es": "Mi prima estudia medicina en Granada.",
+    "lv": "Moja sestrična v Granadi študira medicino."
+   },
+   {
+    "es": "Los científicos estudian el agua del lago.",
+    "lv": "Znanstveniki preučujejo vodo iz jezera."
+   },
+   {
+    "es": "Estudio español dos horas al día.",
+    "lv": "Španščino se učim dve uri na dan."
+   },
+   {
+    "es": "Estamos estudiando tu propuesta.",
+    "lv": "Preučujemo tvoj predlog."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "aprender",
+    "meaning": "naučiti se; učiti se",
+    "example": "Quiero aprender a nadar. – Rad bi se naučil plavati."
+   },
+   {
+    "word": "enseñar",
+    "meaning": "poučevati; pokazati",
+    "example": "Mi padre enseña historia. – Moj oče poučuje zgodovino."
+   },
+   {
+    "word": "investigar",
+    "meaning": "preiskovati; raziskovati",
+    "example": "La policía investiga el robo. – Policija preiskuje krajo."
+   }
+  ],
+  "tip": [
+   "Če je v stavku beseda examen (izpit), pomeni učiti se, ob besedi universidad študirati, ob besedah problema ali propuesta pa preučevati.",
+   "Estudiar je proces, aprender pa rezultat: Estudio mucho y aprendo rápido."
+  ],
+  "important": [
+   "»Naučiti se plavati« je aprender a nadar, ne »estudiar nadar«.",
+   "»Učiti koga drugega« je enseñar, ne estudiar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "estudiar"
+     ],
+     "purple": [
+      "učiti se",
+      "študirati",
+      "preučevati"
+     ]
+    },
+    {
+     "blue": [
+      "estudio español",
+      "estudia medicina"
+     ]
+    },
+    {
+     "blue": [
+      "estudio",
+      "estudias",
+      "estudia"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "estudiar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "učiti se"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estudia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "študira"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estudian"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "preučujejo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Estudio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "se učim"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estudiando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Preučujemo"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "aprender"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "naučiti se",
+       "učiti se"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "enseñar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "poučevati",
+       "pokazati"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "investigar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "preiskovati",
+       "raziskovati"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "examen",
+      "universidad",
+      "problema",
+      "propuesta"
+     ],
+     "purple": [
+      "učiti se",
+      "študirati",
+      "preučevati"
+     ]
+    },
+    {
+     "blue": [
+      "Estudiar",
+      "aprender",
+      "Estudio mucho y aprendo rápido."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "aprender a nadar"
+     ]
+    },
+    {
+     "blue": [
+      "enseñar",
+      "estudiar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1407",
+  "level": "A2",
+  "es": "la suma",
+  "type": "POLY",
+  "translation": "Vsota • Seštevanje",
+  "forms": [
+   "suma",
+   "sumas"
+  ],
+  "explanation": [
+   "Glavna misel: suma je vsota — rezultat računa ali znesek denarja — in tudi samo seštevanje.",
+   "Glagol je sumar — sešteti.",
+   "Pri matematiki hacer sumas pomeni reševati račune seštevanja."
+  ],
+  "examples": [
+   {
+    "es": "Pagaron una suma enorme por la casa.",
+    "lv": "Za hišo so plačali ogromno vsoto."
+   },
+   {
+    "es": "Los niños aprenden la suma y la resta.",
+    "lv": "Otroci se učijo seštevanja in odštevanja."
+   },
+   {
+    "es": "La suma de tres y cuatro es siete.",
+    "lv": "Vsota števil tri in štiri je sedem."
+   },
+   {
+    "es": "Esta suma es muy fácil.",
+    "lv": "Ta račun seštevanja je zelo lahek."
+   },
+   {
+    "es": "Es una suma pequeña de dinero.",
+    "lv": "To je majhna vsota denarja."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la resta",
+    "meaning": "odštevanje",
+    "example": "No entiendo esta resta. – Tega računa odštevanja ne razumem."
+   },
+   {
+    "word": "el total",
+    "meaning": "skupni znesek",
+    "example": "El total es de veinte euros. – Skupni znesek je dvajset evrov."
+   },
+   {
+    "word": "la cantidad",
+    "meaning": "količina",
+    "example": "Usa una cantidad pequeña de sal. – Uporabi majhno količino soli."
+   }
+  ],
+  "tip": [
+   "Ob besedah dinero ali euros je to vsota, ob besedi resta (odštevanje) pa seštevanje.",
+   "Fraza en suma pomeni »skratka«."
+  ],
+  "important": [
+   "Končni znesek na računu je navadno el total, ne la suma.",
+   "Ne zamenjuj besed la suma in el zumo: el zumo je sok."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "suma"
+     ],
+     "purple": [
+      "vsota",
+      "seštevanje"
+     ]
+    },
+    {
+     "blue": [
+      "sumar"
+     ]
+    },
+    {
+     "blue": [
+      "hacer sumas"
+     ],
+     "purple": [
+      "seštevanja"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "suma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vsoto"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "seštevanja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vsota"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "seštevanja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vsota"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la resta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "odštevanje"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el total"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skupni znesek"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la cantidad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "količina"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "dinero",
+      "euros",
+      "resta"
+     ],
+     "purple": [
+      "vsota",
+      "seštevanje"
+     ]
+    },
+    {
+     "blue": [
+      "en suma"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el total",
+      "la suma"
+     ]
+    },
+    {
+     "blue": [
+      "la suma",
+      "el zumo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1411",
+  "level": "A2",
+  "es": "la tabla",
+  "type": "POLY",
+  "translation": "Deska • Tabela",
+  "forms": [
+   "tabla",
+   "tablas"
+  ],
+  "explanation": [
+   "Glavna misel: tabla je ploščata lesena deska in tudi tabela z vrsticami in stolpci.",
+   "Namen deske povemo s predlogom de: tabla de cortar — deska za rezanje, tabla de surf — deska za surfanje.",
+   "V šoli je la tabla de multiplicar poštevanka, torej tabela množenja."
+  ],
+  "examples": [
+   {
+    "es": "Corta la cebolla en la tabla.",
+    "lv": "Čebulo nareži na deski."
+   },
+   {
+    "es": "Mira los precios en la tabla.",
+    "lv": "Cene poglej v tabeli."
+   },
+   {
+    "es": "He comprado una tabla de surf.",
+    "lv": "Kupil sem desko za surfanje."
+   },
+   {
+    "es": "Mi hijo ya sabe la tabla del siete.",
+    "lv": "Moj sin že zna poštevanko števila sedem."
+   },
+   {
+    "es": "El suelo es de tablas de madera.",
+    "lv": "Tla so iz lesenih desk."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la mesa",
+    "meaning": "miza",
+    "example": "La mesa es redonda. – Miza je okrogla."
+   },
+   {
+    "word": "la pizarra",
+    "meaning": "šolska tabla",
+    "example": "Escribe tu nombre en la pizarra. – Napiši svoje ime na tablo."
+   },
+   {
+    "word": "el tablero",
+    "meaning": "igralna plošča; armaturna plošča",
+    "example": "El tablero de ajedrez es viejo. – Šahovnica je stara."
+   }
+  ],
+  "tip": [
+   "Če lahko stvar primeš v roke, je to deska, če so v njej številke in stolpci, pa tabela.",
+   "Pri šahu quedar en tablas pomeni remizirati."
+  ],
+  "important": [
+   "Miza, za katero jemo, je la mesa, ne la tabla.",
+   "Šolska tabla je la pizarra, ne »la tabla«."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tabla"
+     ],
+     "purple": [
+      "deska",
+      "tabela"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "tabla de cortar",
+      "tabla de surf"
+     ],
+     "purple": [
+      "deske",
+      "deska"
+     ]
+    },
+    {
+     "blue": [
+      "la tabla de multiplicar"
+     ],
+     "purple": [
+      "tabela"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tabla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "deski"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tabla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tabeli"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tabla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "desko"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tabla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "poštevanko"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tablas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "desk"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la mesa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "miza"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pizarra"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "šolska tabla"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el tablero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "igralna plošča",
+       "armaturna plošča"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "deska",
+      "tabela"
+     ]
+    },
+    {
+     "blue": [
+      "quedar en tablas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la mesa",
+      "la tabla"
+     ]
+    },
+    {
+     "blue": [
+      "la pizarra"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1420",
+  "level": "A2",
+  "es": "el baile",
+  "type": "POLY",
+  "translation": "Ples (gibanje) • Ples (prireditev)",
+  "forms": [
+   "baile"
+  ],
+  "explanation": [
+   "Glavna misel: baile je ples kot gibanje ob glasbi in tudi ples kot prireditev, na kateri ljudje plešejo.",
+   "Glagol je bailar — plesati, plesalec je el bailarín, plesalka pa la bailarina.",
+   "Vrsto plesa pove pridevnik: un baile moderno — sodobni ples."
+  ],
+  "examples": [
+   {
+    "es": "El flamenco es un baile español.",
+    "lv": "Flamenko je španski ples."
+   },
+   {
+    "es": "El sábado hay un baile en la plaza.",
+    "lv": "V soboto je na trgu ples."
+   },
+   {
+    "es": "Voy a clases de baile con mi hermana.",
+    "lv": "S sestro hodim na plesne vaje."
+   },
+   {
+    "es": "Conocí a mi marido en un baile.",
+    "lv": "Svojega moža sem spoznala na plesu."
+   },
+   {
+    "es": "Es un baile muy rápido.",
+    "lv": "To je zelo hiter ples."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "bailar",
+    "meaning": "plesati",
+    "example": "No sé bailar. – Ne znam plesati."
+   },
+   {
+    "word": "la danza",
+    "meaning": "ples (umetnost)",
+    "example": "Estudia danza clásica. – Uči se klasični ples."
+   },
+   {
+    "word": "la fiesta",
+    "meaning": "zabava; praznik",
+    "example": "La fiesta es en mi casa. – Zabava je pri meni doma."
+   }
+  ],
+  "tip": [
+   "Ob besedah en un baile in hay un baile je to navadno prireditev, ob besedah clase de ali ob imenu naroda pa ples kot gibanje.",
+   "Zaključni ples v šoli je el baile de graduación."
+  ],
+  "important": [
+   "Zabava s prijatelji doma je la fiesta, ne el baile.",
+   "Yo bailé pomeni »plesal sem«. Od samostalnika el baile se loči po ostrivcu."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "baile"
+     ],
+     "purple": [
+      "ples"
+     ]
+    },
+    {
+     "blue": [
+      "bailar",
+      "el bailarín",
+      "la bailarina"
+     ]
+    },
+    {
+     "blue": [
+      "un baile moderno"
+     ],
+     "purple": [
+      "plesa",
+      "ples"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "baile"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ples"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "baile"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ples"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "baile"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "plesne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "baile"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "plesu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "baile"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ples"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "bailar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "plesati"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la danza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ples"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la fiesta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zabava",
+       "praznik"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en un baile",
+      "hay un baile",
+      "clase de"
+     ],
+     "purple": [
+      "ples"
+     ]
+    },
+    {
+     "blue": [
+      "el baile de graduación"
+     ],
+     "purple": [
+      "ples"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la fiesta",
+      "el baile"
+     ]
+    },
+    {
+     "blue": [
+      "Yo bailé",
+      "el baile"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1450",
+  "level": "A2",
+  "es": "la portería",
+  "type": "POLY",
+  "translation": "Gol (vrata) • Vratarnica",
+  "forms": [
+   "portería",
+   "porterías"
+  ],
+  "explanation": [
+   "Glavna misel: portería je gol pri nogometu in drugih igrah z žogo, v stavbi pa je to vratarnica pri vhodu.",
+   "Beseda je povezana z besedo portero: vratar v športu stoji v golu, vratar v stavbi pa sedi v vratarnici.",
+   "En nogometni gol je v ednini: la portería. Dva gola sta las porterías."
+  ],
+  "examples": [
+   {
+    "es": "El balón entró en la portería.",
+    "lv": "Žoga je šla v gol."
+   },
+   {
+    "es": "Deja el paquete en la portería.",
+    "lv": "Paket pusti v vratarnici."
+   },
+   {
+    "es": "Hay dos porterías en el campo.",
+    "lv": "Na igrišču sta dva gola."
+   },
+   {
+    "es": "La portería del edificio cierra a las diez.",
+    "lv": "Vratarnico v stavbi zaprejo ob desetih."
+   },
+   {
+    "es": "Nadie quiere jugar en la portería.",
+    "lv": "Nihče noče igrati v golu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la puerta",
+    "meaning": "vrata",
+    "example": "Cierra la puerta, por favor. – Zapri vrata, prosim."
+   },
+   {
+    "word": "el gol",
+    "meaning": "gol (zadetek)",
+    "example": "Marcó un gol en el último minuto. – V zadnji minuti je dosegla gol."
+   },
+   {
+    "word": "la recepción",
+    "meaning": "recepcija",
+    "example": "Pregunta en la recepción del hotel. – Vprašaj na hotelski recepciji."
+   }
+  ],
+  "tip": [
+   "Če je zraven beseda balón ali campo, je to gol. Če je zraven beseda edificio ali paquete, je to vratarnica.",
+   "Zapomni si: na obeh krajih dela el portero."
+  ],
+  "important": [
+   "»Doseči gol« je marcar un gol, ne »marcar una portería«.",
+   "Vrtna ali dvoriščna vrata so la puerta ali la verja, ne la portería."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "portería"
+     ],
+     "purple": [
+      "gol",
+      "vratarnica"
+     ]
+    },
+    {
+     "blue": [
+      "portero"
+     ],
+     "purple": [
+      "golu",
+      "vratarnici"
+     ]
+    },
+    {
+     "blue": [
+      "la portería",
+      "las porterías"
+     ],
+     "purple": [
+      "gol",
+      "gola"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "portería"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gol"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "portería"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vratarnici"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "porterías"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gola"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "portería"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vratarnico"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "portería"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "golu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la puerta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vrata"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el gol"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gol"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la recepción"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "recepcija"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "balón",
+      "campo",
+      "edificio",
+      "paquete"
+     ],
+     "purple": [
+      "gol",
+      "vratarnica"
+     ]
+    },
+    {
+     "blue": [
+      "el portero"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "marcar un gol"
+     ]
+    },
+    {
+     "blue": [
+      "la puerta",
+      "la verja",
+      "la portería"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1452",
+  "level": "A2",
+  "es": "el portero",
+  "type": "POLY",
+  "translation": "Vratar (v športu) • Vratar (v stavbi)",
+  "forms": [
+   "portero",
+   "portera",
+   "porteros"
+  ],
+  "explanation": [
+   "Glavna misel: portero je v športu vratar, ki brani gol, v stanovanjski hiši ali ustanovi pa vratar pri vhodu.",
+   "Ženska v tem poklicu je la portera: vratarka.",
+   "Beseda izhaja iz besede puerta (vrata): eden varuje vrata stavbe, drugi pa vrata na igrišču."
+  ],
+  "examples": [
+   {
+    "es": "El portero paró el penalti.",
+    "lv": "Vratar je ubranil enajstmetrovko."
+   },
+   {
+    "es": "El portero de mi edificio es muy amable.",
+    "lv": "Vratar v moji stavbi je zelo prijazen."
+   },
+   {
+    "es": "El equipo busca un portero nuevo.",
+    "lv": "Ekipa išče novega vratarja."
+   },
+   {
+    "es": "La portera tiene la llave del garaje.",
+    "lv": "Ključ od garaže ima vratarka."
+   },
+   {
+    "es": "Los porteros llevan guantes.",
+    "lv": "Vratarji nosijo rokavice."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la portería",
+    "meaning": "gol (vrata); vratarnica",
+    "example": "La portería está vacía. – Gol je prazen."
+   },
+   {
+    "word": "el vigilante",
+    "meaning": "varnostnik; čuvaj",
+    "example": "El vigilante del museo está cansado. – Čuvaj v muzeju je utrujen."
+   },
+   {
+    "word": "el conserje",
+    "meaning": "hišnik; vratar (v šoli ali ustanovi)",
+    "example": "El conserje abre el colegio a las ocho. – Hišnik odpre šolo ob osmih."
+   }
+  ],
+  "tip": [
+   "Če je v stavku beseda equipo, penalti ali balón, je to vratar v športu. Če je v stavku beseda edificio ali llave, je to vratar v stavbi.",
+   "El portero automático je domofon pri hišnih vratih."
+  ],
+  "important": [
+   "Ne zamenjuj besed el portero (človek) in la portería (kraj).",
+   "Varnostnik v trgovini ali muzeju je navadno el vigilante, ne el portero."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "portero"
+     ],
+     "purple": [
+      "vratar"
+     ]
+    },
+    {
+     "blue": [
+      "la portera"
+     ],
+     "purple": [
+      "vratarka"
+     ]
+    },
+    {
+     "blue": [
+      "puerta"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "portero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vratar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "portero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vratar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "portero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vratarja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "portera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vratarka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "porteros"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vratarji"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la portería"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gol",
+       "vratarnica"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el vigilante"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "varnostnik",
+       "čuvaj"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el conserje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hišnik",
+       "vratar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "equipo",
+      "penalti",
+      "balón",
+      "edificio",
+      "llave"
+     ],
+     "purple": [
+      "vratar"
+     ]
+    },
+    {
+     "blue": [
+      "El portero automático"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el portero",
+      "la portería"
+     ]
+    },
+    {
+     "blue": [
+      "el vigilante",
+      "el portero"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1454",
+  "level": "A2",
+  "es": "total",
+  "type": "POLY",
+  "translation": "Skupni • Popoln • Skupni znesek • Skratka",
+  "forms": [
+   "total",
+   "totales"
+  ],
+  "explanation": [
+   "Glavna misel: total pomeni skupni ali popoln, samostalnik el total pa je skupni znesek.",
+   "V pogovornem jeziku total na začetku stavka pomeni »skratka«: z njim poveš, kako se je zgodba končala.",
+   "Oblika je za moški in ženski spol ista: precio total, cantidad total. Množina je totales."
+  ],
+  "examples": [
+   {
+    "es": "El precio total es de noventa euros.",
+    "lv": "Skupna cena je devetdeset evrov."
+   },
+   {
+    "es": "El viaje fue un desastre total.",
+    "lv": "Potovanje je bilo popolna katastrofa."
+   },
+   {
+    "es": "El total está al final de la factura.",
+    "lv": "Skupni znesek je na koncu računa."
+   },
+   {
+    "es": "Total, que perdimos el tren.",
+    "lv": "Skratka, zamudili smo vlak."
+   },
+   {
+    "es": "En total somos doce personas.",
+    "lv": "Skupaj nas je dvanajst."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "todo",
+    "meaning": "vse; ves",
+    "example": "Todo está listo. – Vse je pripravljeno."
+   },
+   {
+    "word": "completo",
+    "meaning": "poln; popoln",
+    "example": "El hotel está completo. – Hotel je poln."
+   },
+   {
+    "word": "la suma",
+    "meaning": "vsota; seštevanje",
+    "example": "La suma es correcta. – Vsota je pravilna."
+   }
+  ],
+  "tip": [
+   "S členom el je to skupni znesek, za samostalnikom pomeni skupni ali popoln, na začetku stavka z vejico pa skratka.",
+   "En total pomeni »skupaj«: tako rečeš, ko vse sešteješ."
+  ],
+  "important": [
+   "»Skupaj s prijatelji« je junto con mis amigos, ne »en total«.",
+   "Oblika »totala« ne obstaja: reče se una sorpresa total."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "total",
+      "el total"
+     ],
+     "purple": [
+      "skupni",
+      "popoln",
+      "skupni znesek"
+     ]
+    },
+    {
+     "blue": [
+      "total"
+     ],
+     "purple": [
+      "skratka"
+     ]
+    },
+    {
+     "blue": [
+      "precio total",
+      "cantidad total",
+      "totales"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "total"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Skupna"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "total"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "popolna"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "total"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Skupni znesek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Total"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Skratka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "total"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Skupaj"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "todo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vse",
+       "ves"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "completo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "poln",
+       "popoln"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la suma"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vsota",
+       "seštevanje"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el"
+     ],
+     "purple": [
+      "skupni znesek",
+      "skupni",
+      "popoln",
+      "skratka"
+     ]
+    },
+    {
+     "blue": [
+      "En total"
+     ],
+     "purple": [
+      "skupaj"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "junto con mis amigos"
+     ]
+    },
+    {
+     "blue": [
+      "una sorpresa total"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1470",
+  "level": "A2",
+  "es": "seco",
+  "type": "POLY",
+  "translation": "Suh (brez vode) • Suh (mršav) • Odrezav",
+  "forms": [
+   "seco",
+   "seca",
+   "secos"
+  ],
+  "explanation": [
+   "Glavna misel: seco pomeni suh: brez vode, brez dežja ali, pri vinu, nesladek.",
+   "Pri človeškem telesu seco pomeni suh, zelo mršav, pri značaju ali tonu pa odrezav, neprijazen.",
+   "Beseda se ujema s samostalnikom: la toalla seca, los zapatos secos."
+  ],
+  "examples": [
+   {
+    "es": "La ropa ya está seca.",
+    "lv": "Perilo je že suho."
+   },
+   {
+    "es": "El pastor era un hombre alto y seco.",
+    "lv": "Pastir je bil visok in suh mož."
+   },
+   {
+    "es": "Me contestó con un «no» muy seco.",
+    "lv": "Odgovoril mi je z zelo odrezavim »ne«."
+   },
+   {
+    "es": "Prefiero el vino blanco seco.",
+    "lv": "Raje imam suho belo vino."
+   },
+   {
+    "es": "El jefe es un poco seco, pero justo.",
+    "lv": "Šef je malo odrezav, a pravičen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "mojado",
+    "meaning": "moker",
+    "example": "Tengo el pelo mojado. – Imam mokre lase."
+   },
+   {
+    "word": "delgado",
+    "meaning": "vitek; suh",
+    "example": "Mi primo es alto y delgado. – Moj bratranec je visok in vitek."
+   },
+   {
+    "word": "antipático",
+    "meaning": "neprijazen; zoprn",
+    "example": "El vecino es antipático. – Sosed je neprijazen."
+   }
+  ],
+  "tip": [
+   "Poglej, o čem je govor: ropa, clima, vino — suh (brez vode ali sladkorja), hombre alto y seco — suh (mršav), tono, respuesta — odrezav.",
+   "Los frutos secos so oreščki in suho sadje, en seco pa pomeni nenadoma: El coche paró en seco."
+  ],
+  "important": [
+   "Za vitkega človeka je vljudneje reči delgado; seco v tem pomenu zveni neprijazno.",
+   "Seco je lastnost, secar pa dejanje: secar los platos — obrisati posodo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "seco"
+     ],
+     "purple": [
+      "suh"
+     ]
+    },
+    {
+     "blue": [
+      "seco"
+     ],
+     "purple": [
+      "suh",
+      "odrezav"
+     ]
+    },
+    {
+     "blue": [
+      "la toalla seca",
+      "los zapatos secos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "seca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "suho"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "seco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "suh"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "seco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "odrezavim"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "seco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "suho"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "seco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "odrezav"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "mojado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "moker"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "delgado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vitek",
+       "suh"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "antipático"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "neprijazen",
+       "zoprn"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ropa",
+      "clima",
+      "vino",
+      "hombre alto y seco",
+      "tono",
+      "respuesta"
+     ],
+     "purple": [
+      "suh",
+      "odrezav"
+     ]
+    },
+    {
+     "blue": [
+      "Los frutos secos",
+      "en seco",
+      "El coche paró en seco."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "delgado",
+      "seco"
+     ]
+    },
+    {
+     "blue": [
+      "Seco",
+      "secar",
+      "secar los platos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1473",
+  "level": "A2",
+  "es": "la gota",
+  "type": "POLY",
+  "translation": "Kaplja • Protin",
+  "forms": [
+   "gota",
+   "gotas"
+  ],
+  "explanation": [
+   "Glavna misel: gota je kaplja — vode, dežja ali zdravila. V medicini je la gota protin, bolezen sklepov.",
+   "Zdravilo v kapljicah so gotas: gotas para los ojos — kapljice za oči.",
+   "Protin je vedno v ednini: tener gota."
+  ],
+  "examples": [
+   {
+    "es": "Ha caído una gota de agua en el libro.",
+    "lv": "Na knjigo je padla kaplja vode."
+   },
+   {
+    "es": "El médico dice que tengo gota.",
+    "lv": "Zdravnik pravi, da imam protin."
+   },
+   {
+    "es": "Estas gotas son para los ojos.",
+    "lv": "Te kapljice so za oči."
+   },
+   {
+    "es": "Con la gota me duele el pie.",
+    "lv": "Zaradi protina me boli stopalo."
+   },
+   {
+    "es": "Ya caen las primeras gotas de lluvia.",
+    "lv": "Prve dežne kaplje že padajo."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la lluvia",
+    "meaning": "dež",
+    "example": "La lluvia es buena para el campo. – Dež je dober za polja."
+   },
+   {
+    "word": "la pastilla",
+    "meaning": "tableta",
+    "example": "Tomo una pastilla por la mañana. – Zjutraj vzamem tableto."
+   },
+   {
+    "word": "la gripe",
+    "meaning": "gripa",
+    "example": "Toda la clase tiene gripe. – Ves razred ima gripo."
+   }
+  ],
+  "tip": [
+   "Ob besedah de agua ali de lluvia je to kaplja. Tener gota brez člena je bolezen — protin.",
+   "Fraza Son como dos gotas de agua pomeni, da sta si človeka podobna kot dve kaplji vode."
+  ],
+  "important": [
+   "Ni gota pomeni »prav nič«: No queda ni gota de leche. — Ni ostalo niti kapljice mleka.",
+   "Ne zamenjuj besed gota in gato: el gato je mačka."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "gota",
+      "la gota"
+     ],
+     "purple": [
+      "kaplja",
+      "protin"
+     ]
+    },
+    {
+     "blue": [
+      "gotas",
+      "gotas para los ojos"
+     ],
+     "purple": [
+      "kapljicah",
+      "kapljice"
+     ]
+    },
+    {
+     "blue": [
+      "tener gota"
+     ],
+     "purple": [
+      "Protin"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "gota"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kaplja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gota"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "protin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gotas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kapljice"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gota"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "protina"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gotas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kaplje"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la lluvia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dež"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pastilla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tableta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la gripe"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gripa"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de agua",
+      "de lluvia",
+      "Tener gota"
+     ],
+     "purple": [
+      "kaplja",
+      "protin"
+     ]
+    },
+    {
+     "blue": [
+      "Son como dos gotas de agua"
+     ],
+     "purple": [
+      "kaplji"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Ni gota",
+      "No queda ni gota de leche."
+     ],
+     "purple": [
+      "kapljice"
+     ]
+    },
+    {
+     "blue": [
+      "gota",
+      "gato",
+      "el gato"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1474",
+  "level": "A2",
+  "es": "el pañuelo",
+  "type": "POLY",
+  "translation": "Robec • Ruta",
+  "forms": [
+   "pañuelo",
+   "pañuelos"
+  ],
+  "explanation": [
+   "Glavna misel: pañuelo je robec za brisanje nosu in tudi ruta, ki si jo zavežemo okoli vratu ali na glavo.",
+   "Papirnati robček je un pañuelo de papel.",
+   "Pomen razkrije kraj: en el bolsillo (v žepu) ali en el cuello, en la cabeza (okoli vratu, na glavi)."
+  ],
+  "examples": [
+   {
+    "es": "¿Tienes un pañuelo? Estoy resfriada.",
+    "lv": "Imaš robec? Prehlajena sem."
+   },
+   {
+    "es": "Mi abuela lleva un pañuelo en la cabeza.",
+    "lv": "Moja babica nosi na glavi ruto."
+   },
+   {
+    "es": "Compra pañuelos de papel en la farmacia.",
+    "lv": "V lekarni kupi papirnate robčke."
+   },
+   {
+    "es": "Este pañuelo de seda es un regalo.",
+    "lv": "Ta svilena ruta je darilo."
+   },
+   {
+    "es": "Se seca las lágrimas con un pañuelo.",
+    "lv": "Z robcem si briše solze."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la bufanda",
+    "meaning": "šal",
+    "example": "En invierno llevo bufanda. – Pozimi nosim šal."
+   },
+   {
+    "word": "la servilleta",
+    "meaning": "prtiček",
+    "example": "Falta una servilleta en la mesa. – Na mizi manjka prtiček."
+   },
+   {
+    "word": "la toalla",
+    "meaning": "brisača",
+    "example": "La toalla está en el baño. – Brisača je v kopalnici."
+   }
+  ],
+  "tip": [
+   "Ob besedah de papel je to robec, ob besedah de seda (iz svile) pa navadno ruta.",
+   "Izraz El mundo es un pañuelo pomeni »svet je majhen«."
+  ],
+  "important": [
+   "Debel zimski šal je la bufanda, ne el pañuelo.",
+   "Pri mizi uporabljamo la servilleta (prtiček), ne el pañuelo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pañuelo"
+     ],
+     "purple": [
+      "robec",
+      "ruta"
+     ]
+    },
+    {
+     "blue": [
+      "un pañuelo de papel"
+     ],
+     "purple": [
+      "robček"
+     ]
+    },
+    {
+     "blue": [
+      "en el bolsillo",
+      "en el cuello",
+      "en la cabeza"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pañuelo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "robec"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pañuelo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ruto"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pañuelos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "robčke"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pañuelo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ruta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pañuelo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "robcem"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la bufanda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "šal"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la servilleta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "prtiček"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la toalla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "brisača"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de papel",
+      "de seda"
+     ],
+     "purple": [
+      "robec",
+      "ruta"
+     ]
+    },
+    {
+     "blue": [
+      "El mundo es un pañuelo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la bufanda",
+      "el pañuelo"
+     ]
+    },
+    {
+     "blue": [
+      "la servilleta",
+      "el pañuelo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1480",
+  "level": "A2",
+  "es": "el tipo",
+  "type": "POLY",
+  "translation": "Vrsta • Tip (moški) • Postava • Obrestna mera",
+  "forms": [
+   "tipo"
+  ],
+  "explanation": [
+   "Glavna misel: tipo je vrsta česa, v pogovornem jeziku pa je un tipo tip, moški, ki ga ne poznamo dobro.",
+   "Tener buen tipo pomeni, da ima človek lepo postavo.",
+   "V banki je tipo mera: el tipo de interés — obrestna mera."
+  ],
+  "examples": [
+   {
+    "es": "¿Qué tipo de música te gusta?",
+    "lv": "Katera vrsta glasbe ti je všeč?"
+   },
+   {
+    "es": "Hay un tipo raro en la puerta.",
+    "lv": "Pri vratih stoji čuden tip."
+   },
+   {
+    "es": "La actriz tiene muy buen tipo.",
+    "lv": "Igralka ima zelo lepo postavo."
+   },
+   {
+    "es": "El banco ha subido el tipo de interés.",
+    "lv": "Banka je zvišala obrestno mero."
+   },
+   {
+    "es": "Vendemos todo tipo de zapatos.",
+    "lv": "Prodajamo vse vrste čevljev."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la clase",
+    "meaning": "vrsta; razred",
+    "example": "Hay muchas clases de té. – Obstaja veliko vrst čaja."
+   },
+   {
+    "word": "el chico",
+    "meaning": "fant",
+    "example": "Ese chico es mi primo. – Ta fant je moj bratranec."
+   },
+   {
+    "word": "el cuerpo",
+    "meaning": "telo",
+    "example": "Me duele todo el cuerpo. – Boli me vse telo."
+   }
+  ],
+  "tip": [
+   "Če za besedo tipo stojita de in stvar, je to vrsta, ob besedah de interés ali de cambio pa obrestna mera ali menjalni tečaj.",
+   "Ob besedah raro, simpático ali listo je to navadno tip: un tipo simpático."
+  ],
+  "important": [
+   "Za človeka je tipo pogovorna beseda. Uradno se reče el hombre ali el señor.",
+   "Tiene buen tipo govori o postavi, ne o značaju. Dober človek je una buena persona."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tipo",
+      "un tipo"
+     ],
+     "purple": [
+      "vrsta",
+      "tip"
+     ]
+    },
+    {
+     "blue": [
+      "Tener buen tipo"
+     ],
+     "purple": [
+      "postavo"
+     ]
+    },
+    {
+     "blue": [
+      "tipo",
+      "el tipo de interés"
+     ],
+     "purple": [
+      "mera",
+      "obrestna mera"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tipo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vrsta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tipo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tip"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tipo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "postavo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tipo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "obrestno mero"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tipo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vrste"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la clase"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vrsta",
+       "razred"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el chico"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fant"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cuerpo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "telo"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tipo",
+      "de",
+      "de interés",
+      "de cambio"
+     ],
+     "purple": [
+      "vrsta",
+      "obrestna mera"
+     ]
+    },
+    {
+     "blue": [
+      "raro",
+      "simpático",
+      "listo",
+      "un tipo simpático"
+     ],
+     "purple": [
+      "tip"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tipo",
+      "el hombre",
+      "el señor"
+     ]
+    },
+    {
+     "blue": [
+      "Tiene buen tipo",
+      "una buena persona"
+     ],
+     "purple": [
+      "postavi"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1483",
+  "level": "A2",
+  "es": "sorprender",
+  "type": "POLY",
+  "translation": "Presenetiti • Zasačiti",
+  "forms": [
+   "sorprender",
+   "sorprende",
+   "sorprendió",
+   "sorprendieron"
+  ],
+  "explanation": [
+   "Glavna misel: sorprender pomeni presenetiti z nečim nepričakovanim, pa tudi zasačiti koga pri nedovoljenem dejanju.",
+   "Me sorprende pomeni »to me preseneča«: Me sorprende su respuesta.",
+   "Sorprenderse pomeni »biti presenečen, čuditi se«. Samostalnik je la sorpresa."
+  ],
+  "examples": [
+   {
+    "es": "Tu regalo me sorprendió mucho.",
+    "lv": "Tvoje darilo me je zelo presenetilo."
+   },
+   {
+    "es": "Sorprendieron al ladrón en la cocina.",
+    "lv": "Tatu so zasačili v kuhinji."
+   },
+   {
+    "es": "Quiero sorprender a mi madre con una tarta.",
+    "lv": "Mamo hočem presenetiti s torto."
+   },
+   {
+    "es": "El profesor sorprendió a dos alumnos copiando.",
+    "lv": "Učitelj je zasačil dva učenca pri prepisovanju."
+   },
+   {
+    "es": "No me sorprende tu decisión.",
+    "lv": "Tvoja odločitev me ne preseneča."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la sorpresa",
+    "meaning": "presenečenje",
+    "example": "¡Qué sorpresa verte! – Kakšno presenečenje, da te vidim!"
+   },
+   {
+    "word": "pillar",
+    "meaning": "zasačiti; ujeti (pogovorno)",
+    "example": "La policía pilló al ladrón. – Policija je ujela tatu."
+   },
+   {
+    "word": "asustar",
+    "meaning": "prestrašiti",
+    "example": "El perro asustó al niño. – Pes je prestrašil otroka."
+   }
+  ],
+  "tip": [
+   "Če za osebo stoji dejanje na -ando ali -iendo (copiando, robando), navadno pomeni zasačiti.",
+   "Če je v stavku beseda regalo, noticia ali respuesta, pomeni presenetiti."
+  ],
+  "important": [
+   "Pred besedo, ki označuje osebo, mora stati a: sorprender a mi madre, ne »sorprender mi madre«.",
+   "»Presenečen sem« je estoy sorprendido, ženska pa reče estoy sorprendida."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sorprender"
+     ],
+     "purple": [
+      "presenetiti",
+      "zasačiti"
+     ]
+    },
+    {
+     "blue": [
+      "Me sorprende",
+      "Me sorprende su respuesta."
+     ],
+     "purple": [
+      "preseneča"
+     ]
+    },
+    {
+     "blue": [
+      "Sorprenderse",
+      "la sorpresa"
+     ],
+     "purple": [
+      "presenečen"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sorprendió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "presenetilo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Sorprendieron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zasačili"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sorprender"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "presenetiti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sorprendió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zasačil"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sorprende"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "preseneča"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la sorpresa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "presenečenje"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pillar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zasačiti",
+       "ujeti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "asustar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "prestrašiti"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "-ando",
+      "-iendo",
+      "copiando",
+      "robando"
+     ],
+     "purple": [
+      "zasačiti"
+     ]
+    },
+    {
+     "blue": [
+      "regalo",
+      "noticia",
+      "respuesta"
+     ],
+     "purple": [
+      "presenetiti"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "a",
+      "sorprender a mi madre"
+     ]
+    },
+    {
+     "blue": [
+      "estoy sorprendido",
+      "estoy sorprendida"
+     ],
+     "purple": [
+      "Presenečen"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1495",
+  "level": "A2",
+  "es": "desconocido",
+  "type": "POLY",
+  "translation": "Neznan • Neznanec",
+  "forms": [
+   "desconocido",
+   "desconocida",
+   "desconocidos"
+  ],
+  "explanation": [
+   "Glavna misel: pridevnik desconocido pomeni neznan, un desconocido pa je neznanec.",
+   "Beseda je sestavljena iz des- in conocido: nasprotje besede »znan«.",
+   "Ženska je una desconocida — neznanka. Množina je desconocidos."
+  ],
+  "examples": [
+   {
+    "es": "Me llamó un número desconocido.",
+    "lv": "Poklicala me je neznana številka."
+   },
+   {
+    "es": "No abras la puerta a un desconocido.",
+    "lv": "Ne odpiraj vrat neznancu."
+   },
+   {
+    "es": "La causa del incendio es desconocida.",
+    "lv": "Vzrok požara je neznan."
+   },
+   {
+    "es": "Una desconocida me ayudó con las maletas.",
+    "lv": "Neka neznanka mi je pomagala s kovčki."
+   },
+   {
+    "es": "El niño no habla con desconocidos.",
+    "lv": "Otrok ne govori z neznanci."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "conocido",
+    "meaning": "znan; znanec",
+    "example": "Es un actor muy conocido. – To je zelo znan igralec."
+   },
+   {
+    "word": "extranjero",
+    "meaning": "tuj; tujec",
+    "example": "Muchos estudiantes son extranjeros. – Veliko študentov je tujcev."
+   },
+   {
+    "word": "extraño",
+    "meaning": "čuden; tuj",
+    "example": "Oigo un ruido extraño. – Slišim čuden zvok."
+   }
+  ],
+  "tip": [
+   "S členom un ali una in brez drugega samostalnika je to neznanec ali neznanka, za samostalnikom (número, lugar) pa pomeni neznan.",
+   "Estás desconocido v pogovornem jeziku pomeni »ne bi te prepoznal«."
+  ],
+  "important": [
+   "Človek iz druge države je el extranjero, tujec. El desconocido je človek, ki ga ne poznaš.",
+   "Neznanec v španščini ni »el no conocido«, temveč el desconocido."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "desconocido",
+      "un desconocido"
+     ],
+     "purple": [
+      "neznan",
+      "neznanec"
+     ]
+    },
+    {
+     "blue": [
+      "des-",
+      "conocido"
+     ]
+    },
+    {
+     "blue": [
+      "una desconocida",
+      "desconocidos"
+     ],
+     "purple": [
+      "neznanka"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "desconocido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neznana"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desconocido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neznancu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desconocida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neznan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desconocida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neznanka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desconocidos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neznanci"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "conocido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "znan",
+       "znanec"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "extranjero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tuj",
+       "tujec"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "extraño"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "čuden",
+       "tuj"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "un",
+      "una",
+      "número",
+      "lugar"
+     ],
+     "purple": [
+      "neznanec",
+      "neznanka",
+      "neznan"
+     ]
+    },
+    {
+     "blue": [
+      "Estás desconocido"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el extranjero",
+      "El desconocido"
+     ]
+    },
+    {
+     "blue": [
+      "el desconocido"
+     ],
+     "purple": [
+      "Neznanec"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1500",
+  "level": "A2",
+  "es": "la clase",
+  "type": "POLY",
+  "translation": "Razred • Ura (pouka) • Vrsta",
+  "forms": [
+   "clase",
+   "clases"
+  ],
+  "explanation": [
+   "Glavna misel: clase je v šoli razred — skupina učencev ali prostor —, pa tudi učna ura.",
+   "S predlogom de in stvarjo je clase vrsta: muchas clases de queso — veliko vrst sira.",
+   "Na vlaku ali letalu je primera clase prvi razred."
+  ],
+  "examples": [
+   {
+    "es": "En mi clase somos veinte alumnos.",
+    "lv": "V mojem razredu nas je dvajset učencev."
+   },
+   {
+    "es": "La clase de inglés empieza a las nueve.",
+    "lv": "Ura angleščine se začne ob devetih."
+   },
+   {
+    "es": "¿Qué clase de libros lees?",
+    "lv": "Katero vrsto knjig bereš?"
+   },
+   {
+    "es": "Hoy no hay clase.",
+    "lv": "Danes ni pouka."
+   },
+   {
+    "es": "Aquí venden todas las clases de pan.",
+    "lv": "Tukaj prodajajo vse vrste kruha."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el aula",
+    "meaning": "učilnica",
+    "example": "El aula está vacía. – Učilnica je prazna."
+   },
+   {
+    "word": "la hora",
+    "meaning": "ura (60 minut)",
+    "example": "La película dura dos horas. – Film traja dve uri."
+   },
+   {
+    "word": "el curso",
+    "meaning": "tečaj; šolsko leto",
+    "example": "El curso empieza en septiembre. – Šolsko leto se začne septembra."
+   }
+  ],
+  "tip": [
+   "Ob učnem predmetu (clase de inglés) je to ura. V vprašanju ¿Qué clase de…? je to vrsta.",
+   "Dar clase navadno pomeni učiti: Doy clase de música. — Poučujem glasbo."
+  ],
+  "important": [
+   "Šestdeset minut je una hora, ne una clase, čeprav v slovenščini obojemu rečemo »ura«.",
+   "Iti k pouku je ir a clase, brez člena."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "clase"
+     ],
+     "purple": [
+      "razred",
+      "ura"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "clase",
+      "muchas clases de queso"
+     ],
+     "purple": [
+      "vrsta",
+      "vrst"
+     ]
+    },
+    {
+     "blue": [
+      "primera clase"
+     ],
+     "purple": [
+      "razred"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "clase"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "razredu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clase"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ura"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clase"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vrsto"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clase"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pouka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clases"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vrste"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el aula"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "učilnica"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la hora"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ura"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el curso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tečaj",
+       "šolsko leto"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "clase de inglés",
+      "¿Qué clase de…?"
+     ],
+     "purple": [
+      "ura",
+      "vrsta"
+     ]
+    },
+    {
+     "blue": [
+      "Dar clase",
+      "Doy clase de música."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "una hora",
+      "una clase"
+     ]
+    },
+    {
+     "blue": [
+      "ir a clase"
+     ],
+     "purple": [
+      "pouku"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1502",
+  "level": "A2",
+  "es": "la diferencia",
+  "type": "POLY",
+  "translation": "Razlika (v lastnostih) • Razlika (v številkah) • Nesoglasja",
+  "forms": [
+   "diferencia",
+   "diferencias"
+  ],
+  "explanation": [
+   "Glavna misel: diferencia je razlika med stvarmi in tudi razlika v številkah, ceni ali starosti.",
+   "V množini tener diferencias con alguien pomeni, da imajo ljudje nesoglasja.",
+   "Uporablja se skupaj s predlogom entre: la diferencia entre tú y yo — razlika med tabo in mano."
+  ],
+  "examples": [
+   {
+    "es": "¿Cuál es la diferencia entre estos dos móviles?",
+    "lv": "Kakšna je razlika med tema dvema telefonoma?"
+   },
+   {
+    "es": "La diferencia de precio es de diez euros.",
+    "lv": "Razlika v ceni je deset evrov."
+   },
+   {
+    "es": "Tiene diferencias con su jefa.",
+    "lv": "S šefinjo ima nesoglasja."
+   },
+   {
+    "es": "No veo ninguna diferencia.",
+    "lv": "Ne vidim nobene razlike."
+   },
+   {
+    "es": "Entre los hermanos hay una diferencia de seis años.",
+    "lv": "Med bratoma je šest let razlike."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "diferente",
+    "meaning": "drugačen; različen",
+    "example": "Mi hermana es muy diferente. – Moja sestra je zelo drugačna."
+   },
+   {
+    "word": "la discusión",
+    "meaning": "prepir; razprava",
+    "example": "La discusión duró una hora. – Prepir je trajal eno uro."
+   },
+   {
+    "word": "el parecido",
+    "meaning": "podobnost",
+    "example": "El parecido con su padre es enorme. – Podobnost z očetom je ogromna."
+   }
+  ],
+  "tip": [
+   "Ob številu (de diez euros, de seis años) je to razlika v številkah. V množini s predlogom con in osebo so to nesoglasja.",
+   "A diferencia de pomeni »za razliko od«: A diferencia de ti, yo madrugo."
+  ],
+  "important": [
+   "Ne zamenjuj samostalnika la diferencia s pridevnikom diferente.",
+   "»Vseeno mi je« je v španščini me da igual, ne »no tengo diferencia«."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "diferencia"
+     ],
+     "purple": [
+      "razlika"
+     ]
+    },
+    {
+     "blue": [
+      "tener diferencias con alguien"
+     ],
+     "purple": [
+      "nesoglasja"
+     ]
+    },
+    {
+     "blue": [
+      "entre",
+      "la diferencia entre tú y yo"
+     ],
+     "purple": [
+      "razlika"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "diferencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "razlika"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "diferencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Razlika"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "diferencias"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nesoglasja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "diferencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "razlike"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "diferencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "razlike"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "diferente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "drugačen",
+       "različen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la discusión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "prepir",
+       "razprava"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el parecido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "podobnost"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de diez euros",
+      "de seis años",
+      "con"
+     ],
+     "purple": [
+      "razlika",
+      "nesoglasja"
+     ]
+    },
+    {
+     "blue": [
+      "A diferencia de",
+      "A diferencia de ti, yo madrugo."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la diferencia",
+      "diferente"
+     ]
+    },
+    {
+     "blue": [
+      "me da igual"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1504",
+  "level": "A2",
+  "es": "la firma",
+  "type": "POLY",
+  "translation": "Podpis • Firma (podjetje)",
+  "forms": [
+   "firma",
+   "firmas"
+  ],
+  "explanation": [
+   "Glavna misel: firma je navadno podpis na dokumentu, lahko pa je tudi firma, torej podjetje.",
+   "Glagol je firmar — podpisati: firmo, firmas, firma.",
+   "V pomenu podjetja je firma pogosto znano ime: una firma de moda — modna firma."
+  ],
+  "examples": [
+   {
+    "es": "Falta tu firma en la última página.",
+    "lv": "Na zadnji strani manjka tvoj podpis."
+   },
+   {
+    "es": "Trabaja para una firma italiana de moda.",
+    "lv": "Dela za italijansko modno firmo."
+   },
+   {
+    "es": "Su firma es imposible de leer.",
+    "lv": "Njegovega podpisa ni mogoče prebrati."
+   },
+   {
+    "es": "Es una firma de abogados muy conocida.",
+    "lv": "To je zelo znana odvetniška firma."
+   },
+   {
+    "es": "Necesitamos cien firmas para salvar el parque.",
+    "lv": "Za rešitev parka potrebujemo sto podpisov."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la empresa",
+    "meaning": "podjetje",
+    "example": "La empresa tiene cien empleados. – Podjetje ima sto zaposlenih."
+   },
+   {
+    "word": "el sello",
+    "meaning": "žig; poštna znamka",
+    "example": "El sello es azul. – Žig je moder."
+   },
+   {
+    "word": "el nombre",
+    "meaning": "ime",
+    "example": "Escriba aquí su nombre. – Tukaj napišite svoje ime."
+   }
+  ],
+  "tip": [
+   "Ob besedah documento, contrato ali página je to podpis, ob besedah moda ali abogados pa firma.",
+   "Firma je lahko tudi glagolska oblika: Ella firma la carta. — Ona podpiše pismo."
+  ],
+  "important": [
+   "Običajnemu podjetju pogosteje rečejo la empresa. Če rečeš mi firma, bo Španec najprej razumel »moj podpis«.",
+   "Ne zamenjuj besede la firma s pridevnikom firme, ki pomeni »trden, stabilen«."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "firma"
+     ],
+     "purple": [
+      "podpis",
+      "firma"
+     ]
+    },
+    {
+     "blue": [
+      "firmar",
+      "firmo",
+      "firmas",
+      "firma"
+     ]
+    },
+    {
+     "blue": [
+      "firma",
+      "una firma de moda"
+     ],
+     "purple": [
+      "firma"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "firma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "podpis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "firma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "firmo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "firma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "podpisa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "firma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "firma"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "firmas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "podpisov"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la empresa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "podjetje"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el sello"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "žig",
+       "poštna znamka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el nombre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ime"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "documento",
+      "contrato",
+      "página",
+      "moda",
+      "abogados"
+     ],
+     "purple": [
+      "podpis",
+      "firma"
+     ]
+    },
+    {
+     "blue": [
+      "Firma",
+      "Ella firma la carta."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la empresa",
+      "mi firma"
+     ],
+     "purple": [
+      "podpis"
+     ]
+    },
+    {
+     "blue": [
+      "la firma",
+      "firme"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1505",
+  "level": "A2",
+  "es": "el platillo",
+  "type": "POLY",
+  "translation": "Krožniček • Činela • Leteči krožnik",
+  "forms": [
+   "platillo",
+   "platillos"
+  ],
+  "explanation": [
+   "Glavna misel: platillo je majhen krožniček, ki ga postavimo pod skodelico.",
+   "V glasbi so los platillos kovinske činele — tolkalo.",
+   "Un platillo volante je leteči krožnik."
+  ],
+  "examples": [
+   {
+    "es": "Pon la taza en el platillo.",
+    "lv": "Postavi skodelico na krožniček."
+   },
+   {
+    "es": "Mi hijo toca los platillos en la banda.",
+    "lv": "Moj sin v godbi igra činele."
+   },
+   {
+    "es": "En la película sale un platillo volante.",
+    "lv": "V filmu se pojavi leteči krožnik."
+   },
+   {
+    "es": "La cucharilla está en el platillo.",
+    "lv": "Žlička je na krožničku."
+   },
+   {
+    "es": "El batería golpea el platillo.",
+    "lv": "Bobnar udari po čineli."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el plato",
+    "meaning": "krožnik; jed",
+    "example": "El plato está muy caliente. – Krožnik je zelo vroč."
+   },
+   {
+    "word": "la taza",
+    "meaning": "skodelica",
+    "example": "Quiero una taza de té. – Rad bi skodelico čaja."
+   },
+   {
+    "word": "la bandeja",
+    "meaning": "pladenj",
+    "example": "Lleva los vasos en una bandeja. – Kozarce nesi na pladnju."
+   }
+  ],
+  "tip": [
+   "Ob besedi taza je to krožniček, ob besedah tocar ali batería činela, ob besedi volante pa leteči krožnik.",
+   "Pripona -illo pomeni »majhen«: plato — krožnik, platillo — krožniček."
+  ],
+  "important": [
+   "Krožnik, s katerega jemo, je el plato, ne el platillo.",
+   "Tudi tehtnica z dvema skledicama ima platillos: to sta skledici tehtnice."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "platillo"
+     ],
+     "purple": [
+      "krožniček"
+     ]
+    },
+    {
+     "blue": [
+      "los platillos"
+     ],
+     "purple": [
+      "činele"
+     ]
+    },
+    {
+     "blue": [
+      "Un platillo volante"
+     ],
+     "purple": [
+      "leteči krožnik"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "platillo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "krožniček"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "platillos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "činele"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "platillo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "leteči krožnik"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "platillo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "krožničku"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "platillo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "čineli"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el plato"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "krožnik",
+       "jed"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la taza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skodelica"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la bandeja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pladenj"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "taza",
+      "tocar",
+      "batería",
+      "volante"
+     ],
+     "purple": [
+      "krožniček",
+      "činela",
+      "leteči krožnik"
+     ]
+    },
+    {
+     "blue": [
+      "-illo",
+      "plato",
+      "platillo"
+     ],
+     "purple": [
+      "krožniček"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el plato",
+      "el platillo"
+     ]
+    },
+    {
+     "blue": [
+      "platillos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1512",
+  "level": "A2",
+  "es": "ganar",
+  "type": "POLY",
+  "translation": "Zaslužiti • Zmagati • Pridobiti",
+  "forms": [
+   "ganar",
+   "gano",
+   "gana",
+   "ganó",
+   "ganado"
+  ],
+  "explanation": [
+   "Glavna misel: ganar pomeni zaslužiti denar z delom, v igri ali na tekmovanju pa zmagati ali zadeti nagrado.",
+   "Ganar pomeni tudi pridobiti: ganar tiempo — pridobiti čas, ganar experiencia — pridobiti izkušnje.",
+   "Oblike so pravilne: gano, ganas, gana, v preteklosti gané, ganó."
+  ],
+  "examples": [
+   {
+    "es": "Gano mil quinientos euros al mes.",
+    "lv": "Zaslužim tisoč petsto evrov na mesec."
+   },
+   {
+    "es": "¿Quién ganó el partido de ayer?",
+    "lv": "Kdo je zmagal na včerajšnji tekmi?"
+   },
+   {
+    "es": "Si vamos en metro, ganamos tiempo.",
+    "lv": "Če gremo z metrojem, pridobimo čas."
+   },
+   {
+    "es": "Mi abuela ha ganado la lotería.",
+    "lv": "Moja babica je zadela na loteriji."
+   },
+   {
+    "es": "Un camarero gana poco.",
+    "lv": "Natakar malo zasluži."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "perder",
+    "meaning": "izgubiti; zamuditi",
+    "example": "Hemos perdido el partido. – Izgubili smo tekmo."
+   },
+   {
+    "word": "ahorrar",
+    "meaning": "varčevati; prihraniti",
+    "example": "Ahorro para un coche. – Varčujem za avto."
+   },
+   {
+    "word": "conseguir",
+    "meaning": "dobiti; doseči",
+    "example": "Consiguió un trabajo mejor. – Dobil je boljšo službo."
+   }
+  ],
+  "tip": [
+   "Ob besedah euros al mes ali sueldo (plača) pomeni zaslužiti, ob besedah partido ali carrera zmagati, ob besedah tiempo in experiencia pa pridobiti.",
+   "Ganarse la vida pomeni zaslužiti si za življenje."
+  ],
+  "important": [
+   "Zmagati na tekmi je ganar el partido, brez predloga en.",
+   "Premagati koga je ganar a: He ganado a mi hermano. — Premagal sem brata."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ganar"
+     ],
+     "purple": [
+      "zaslužiti",
+      "zmagati"
+     ]
+    },
+    {
+     "blue": [
+      "Ganar",
+      "ganar tiempo",
+      "ganar experiencia"
+     ],
+     "purple": [
+      "pridobiti"
+     ]
+    },
+    {
+     "blue": [
+      "gano",
+      "ganas",
+      "gana",
+      "gané",
+      "ganó"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Gano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Zaslužim"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ganó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zmagal"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ganamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pridobimo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ganado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zadela"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gana"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zasluži"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "perder"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "izgubiti",
+       "zamuditi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ahorrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "varčevati",
+       "prihraniti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "conseguir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dobiti",
+       "doseči"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "euros al mes",
+      "sueldo",
+      "partido",
+      "carrera",
+      "tiempo",
+      "experiencia"
+     ],
+     "purple": [
+      "zaslužiti",
+      "zmagati",
+      "pridobiti"
+     ]
+    },
+    {
+     "blue": [
+      "Ganarse la vida"
+     ],
+     "purple": [
+      "zaslužiti"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ganar el partido",
+      "en"
+     ],
+     "purple": [
+      "Zmagati"
+     ]
+    },
+    {
+     "blue": [
+      "ganar a",
+      "He ganado a mi hermano."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1558",
+  "level": "A2",
+  "es": "el lavabo",
+  "type": "POLY",
+  "translation": "Umivalnik • Stranišče",
+  "forms": [
+   "lavabo",
+   "lavabos"
+  ],
+  "explanation": [
+   "Glavna misel: lavabo je umivalnik v kopalnici, kjer si umijemo roke, in tudi stranišče na javnem kraju.",
+   "Beseda ima isti koren kot glagol lavar (umiti, prati).",
+   "Kdor išče stranišče, pogosto uporabi množino: ¿Dónde están los lavabos?"
+  ],
+  "examples": [
+   {
+    "es": "Lávate las manos en el lavabo.",
+    "lv": "Umij si roke v umivalniku."
+   },
+   {
+    "es": "Perdona, ¿el lavabo?",
+    "lv": "Oprosti, kje je stranišče?"
+   },
+   {
+    "es": "El lavabo del baño está sucio.",
+    "lv": "Umivalnik v kopalnici je umazan."
+   },
+   {
+    "es": "Los lavabos están al fondo del bar.",
+    "lv": "Stranišča so na koncu lokala."
+   },
+   {
+    "es": "El cepillo de dientes está en el lavabo.",
+    "lv": "Zobna ščetka je na umivalniku."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el fregadero",
+    "meaning": "pomivalno korito",
+    "example": "Los platos están en el fregadero. – Krožniki so v pomivalnem koritu."
+   },
+   {
+    "word": "la bañera",
+    "meaning": "kad",
+    "example": "La bañera es muy grande. – Kad je zelo velika."
+   },
+   {
+    "word": "la lavadora",
+    "meaning": "pralni stroj",
+    "example": "La lavadora hace mucho ruido. – Pralni stroj je zelo glasen."
+   }
+  ],
+  "tip": [
+   "Ob besedah manos (roke) in cepillo (ščetka) je to umivalnik, v vprašanju ¿Dónde está…? v lokalu pa stranišče.",
+   "Na vratih lahko vidiš tudi napisa aseos ali servicios: vse to so stranišča."
+  ],
+  "important": [
+   "Korito v kuhinji je el fregadero, ne el lavabo.",
+   "Ne zamenjuj besed el lavabo in la lavadora: la lavadora je pralni stroj."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "lavabo"
+     ],
+     "purple": [
+      "umivalnik",
+      "stranišče"
+     ]
+    },
+    {
+     "blue": [
+      "lavar"
+     ]
+    },
+    {
+     "blue": [
+      "¿Dónde están los lavabos?"
+     ],
+     "purple": [
+      "stranišče"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "lavabo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "umivalniku"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lavabo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stranišče"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lavabo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Umivalnik"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lavabos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Stranišča"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lavabo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "umivalniku"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el fregadero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pomivalno korito"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la bañera"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kad"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la lavadora"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pralni stroj"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "manos",
+      "cepillo",
+      "¿Dónde está…?"
+     ],
+     "purple": [
+      "umivalnik",
+      "stranišče"
+     ]
+    },
+    {
+     "blue": [
+      "aseos",
+      "servicios"
+     ],
+     "purple": [
+      "stranišča"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el fregadero",
+      "el lavabo"
+     ]
+    },
+    {
+     "blue": [
+      "el lavabo",
+      "la lavadora"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1573",
+  "level": "A2",
+  "es": "la manera",
+  "type": "POLY",
+  "translation": "Način • Manire",
+  "forms": [
+   "manera",
+   "maneras"
+  ],
+  "explanation": [
+   "Glavna misel: manera je način, kako kaj naredimo. V množini lahko maneras pomeni tudi manire, vedenje.",
+   "Pogosta je zveza la manera de z glagolom: su manera de hablar — njegov način govorjenja.",
+   "Lepe manire so buenas maneras, grde pa malas maneras."
+  ],
+  "examples": [
+   {
+    "es": "Me gusta su manera de cantar.",
+    "lv": "Všeč mi je njen način petja."
+   },
+   {
+    "es": "Ese cliente no tiene buenas maneras.",
+    "lv": "Ta stranka nima lepih manir."
+   },
+   {
+    "es": "Hay muchas maneras de hacer una tortilla.",
+    "lv": "Tortiljo lahko pripraviš na veliko načinov."
+   },
+   {
+    "es": "De esta manera es más fácil.",
+    "lv": "Na ta način je lažje."
+   },
+   {
+    "es": "Nos echó del bar de malas maneras.",
+    "lv": "Grobo, brez manir nas je vrgel iz lokala."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el modo",
+    "meaning": "način",
+    "example": "¿Hay otro modo de pagar? – Je mogoče plačati na drug način?"
+   },
+   {
+    "word": "la clase",
+    "meaning": "vrsta; razred",
+    "example": "¿Qué clase de árbol es? – Katera vrsta drevesa je to?"
+   },
+   {
+    "word": "la educación",
+    "meaning": "vzgoja; izobrazba",
+    "example": "Es una cuestión de educación. – To je vprašanje vzgoje."
+   }
+  ],
+  "tip": [
+   "Ob besedah buenas ali malas v množini so to navadno manire, s predlogom de in glagolom pa način.",
+   "Koristni frazi: de todas maneras — vsekakor, de ninguna manera — nikakor."
+  ],
+  "important": [
+   "Vrsta stvari je la clase ali el tipo. Manera je način, kako kaj naredimo.",
+   "Reče se de esta manera s predlogom de, ne »en esta manera«."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "manera",
+      "maneras"
+     ],
+     "purple": [
+      "način",
+      "manire"
+     ]
+    },
+    {
+     "blue": [
+      "la manera de",
+      "su manera de hablar"
+     ],
+     "purple": [
+      "način"
+     ]
+    },
+    {
+     "blue": [
+      "buenas maneras",
+      "malas maneras"
+     ],
+     "purple": [
+      "manire"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "manera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "način"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "maneras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "manir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "maneras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "načinov"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "način"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "maneras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "manir"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el modo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "način"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la clase"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vrsta",
+       "razred"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la educación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vzgoja",
+       "izobrazba"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "buenas",
+      "malas",
+      "de"
+     ],
+     "purple": [
+      "manire",
+      "način"
+     ]
+    },
+    {
+     "blue": [
+      "de todas maneras",
+      "de ninguna manera"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la clase",
+      "el tipo",
+      "Manera"
+     ],
+     "purple": [
+      "način"
+     ]
+    },
+    {
+     "blue": [
+      "de esta manera",
+      "de"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1578",
+  "level": "A2",
+  "es": "tirar",
+  "type": "POLY",
+  "translation": "Vreči • Zavreči • Vleči • Streljati",
+  "forms": [
+   "tirar",
+   "tira",
+   "tirado",
+   "tiró"
+  ],
+  "explanation": [
+   "Glavna misel: tirar pomeni vreči, na primer žogo, pa tudi zavreči, česar ne potrebujemo več.",
+   "S predlogom de je pomen drugačen: tirar de la cuerda — vleči vrv.",
+   "Pri orožju ali nogometu tirar pomeni streljati: tirar a puerta — streljati na gol."
+  ],
+  "examples": [
+   {
+    "es": "Los niños tiran piedras al río.",
+    "lv": "Otroci mečejo kamenje v reko."
+   },
+   {
+    "es": "Tira esos papeles a la basura.",
+    "lv": "Te papirje vrzi v smeti."
+   },
+   {
+    "es": "El caballo tira del carro.",
+    "lv": "Konj vleče voz."
+   },
+   {
+    "es": "El soldado tiró al aire.",
+    "lv": "Vojak je ustrelil v zrak."
+   },
+   {
+    "es": "He tirado los zapatos viejos.",
+    "lv": "Zavrgel sem stare čevlje."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "empujar",
+    "meaning": "potisniti; riniti",
+    "example": "Empuja la puerta, no tires. – Vrata potisni, ne vleci."
+   },
+   {
+    "word": "lanzar",
+    "meaning": "vreči",
+    "example": "Lanza la pelota más alto. – Vrzi žogo višje."
+   },
+   {
+    "word": "recoger",
+    "meaning": "pobrati; pospraviti",
+    "example": "Recoge tus juguetes. – Pospravi svoje igrače."
+   }
+  ],
+  "tip": [
+   "Tirar de pomeni vleči, tirar a la basura zavreči, tirar a puerta pa streljati. Sicer navadno pomeni vreči.",
+   "Na vratih trgovine Tirar pomeni »vleci«, Empujar pa »potisni«."
+  ],
+  "important": [
+   "Vleči vrv je tirar de la cuerda. Brez predloga de tirar la cuerda pomeni »vreči vrv«.",
+   "Tirarse pomeni skočiti ali vreči se: Se tiró a la piscina. — Skočil je v bazen."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tirar"
+     ],
+     "purple": [
+      "vreči",
+      "zavreči"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "tirar de la cuerda"
+     ],
+     "purple": [
+      "vleči"
+     ]
+    },
+    {
+     "blue": [
+      "tirar",
+      "tirar a puerta"
+     ],
+     "purple": [
+      "streljati"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tiran"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mečejo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Tira"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vrzi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tira"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vleče"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ustrelil"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tirado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Zavrgel"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "empujar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "potisniti",
+       "riniti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "lanzar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vreči"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "recoger"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pobrati",
+       "pospraviti"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Tirar de",
+      "tirar a la basura",
+      "tirar a puerta"
+     ],
+     "purple": [
+      "vleči",
+      "zavreči",
+      "streljati",
+      "vreči"
+     ]
+    },
+    {
+     "blue": [
+      "Tirar",
+      "Empujar"
+     ],
+     "purple": [
+      "vleci"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tirar de la cuerda",
+      "de",
+      "tirar la cuerda"
+     ],
+     "purple": [
+      "Vleči",
+      "vreči"
+     ]
+    },
+    {
+     "blue": [
+      "Tirarse",
+      "Se tiró a la piscina."
+     ],
+     "purple": [
+      "vreči se"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1579",
+  "level": "A2",
+  "es": "el taller",
+  "type": "POLY",
+  "translation": "Delavnica (prostor) • Delavnica (tečaj)",
+  "forms": [
+   "taller",
+   "talleres"
+  ],
+  "explanation": [
+   "Glavna misel: taller je delavnica, kjer kaj popravljajo ali izdelujejo, in tudi praktična delavnica, na kateri se učimo z delom.",
+   "Če je pokvarjen avto, je el taller avtomehanična delavnica.",
+   "Temo praktične delavnice povemo s predlogom de: un taller de cocina — kuharska delavnica."
+  ],
+  "examples": [
+   {
+    "es": "El coche está en el taller.",
+    "lv": "Avto je v delavnici."
+   },
+   {
+    "es": "Este sábado hago un taller de fotografía.",
+    "lv": "To soboto grem na fotografsko delavnico."
+   },
+   {
+    "es": "El carpintero trabaja en su taller.",
+    "lv": "Mizar dela v svoji delavnici."
+   },
+   {
+    "es": "El museo organiza talleres para niños.",
+    "lv": "Muzej prireja delavnice za otroke."
+   },
+   {
+    "es": "En este taller arreglan bicicletas.",
+    "lv": "V tej delavnici popravljajo kolesa."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la fábrica",
+    "meaning": "tovarna",
+    "example": "Mi padre trabaja en una fábrica. – Moj oče dela v tovarni."
+   },
+   {
+    "word": "el curso",
+    "meaning": "tečaj; šolsko leto",
+    "example": "Hago un curso de italiano. – Obiskujem tečaj italijanščine."
+   },
+   {
+    "word": "el garaje",
+    "meaning": "garaža",
+    "example": "La moto está en el garaje. – Motor je v garaži."
+   }
+  ],
+  "tip": [
+   "Ob besedah coche, arreglar ali mecánico je to prostor za popravila, ob besedah de cocina ali para niños pa tečaj.",
+   "Tudi v slovenščini »delavnica« pomeni oboje, zato si oba pomena zlahka zapomniš."
+  ],
+  "important": [
+   "Velik proizvodni obrat je la fábrica, ne el taller.",
+   "Prostor, kjer avto stoji ponoči, je el garaje, popravijo pa ga en el taller."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "taller"
+     ],
+     "purple": [
+      "delavnica"
+     ]
+    },
+    {
+     "blue": [
+      "el taller"
+     ],
+     "purple": [
+      "delavnica"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "un taller de cocina"
+     ],
+     "purple": [
+      "delavnice",
+      "delavnica"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "taller"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "delavnici"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "taller"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "delavnico"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "taller"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "delavnici"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "talleres"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "delavnice"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "taller"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "delavnici"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la fábrica"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tovarna"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el curso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tečaj",
+       "šolsko leto"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el garaje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "garaža"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "coche",
+      "arreglar",
+      "mecánico",
+      "de cocina",
+      "para niños"
+     ]
+    },
+    {
+     "purple": [
+      "delavnica"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la fábrica",
+      "el taller"
+     ]
+    },
+    {
+     "blue": [
+      "el garaje",
+      "en el taller"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1598",
+  "level": "A2",
+  "es": "el objetivo",
+  "type": "POLY",
+  "translation": "Cilj • Objektiv",
+  "forms": [
+   "objetivo",
+   "objetiva",
+   "objetivos"
+  ],
+  "explanation": [
+   "Glavna misel: objetivo je cilj, ki ga želimo doseči, in tudi objektiv fotoaparata.",
+   "Kot pridevnik objetivo pomeni objektiven, nepristranski: una opinión objetiva — objektivno mnenje.",
+   "Doseči cilj je alcanzar un objetivo ali conseguir un objetivo."
+  ],
+  "examples": [
+   {
+    "es": "Mi objetivo es hablar bien español.",
+    "lv": "Moj cilj je dobro govoriti špansko."
+   },
+   {
+    "es": "El objetivo de la cámara está sucio.",
+    "lv": "Objektiv fotoaparata je umazan."
+   },
+   {
+    "es": "Un juez tiene que ser objetivo.",
+    "lv": "Sodnik mora biti objektiven."
+   },
+   {
+    "es": "Este año tenemos dos objetivos.",
+    "lv": "Letos imamo dva cilja."
+   },
+   {
+    "es": "Quiero una opinión objetiva.",
+    "lv": "Želim objektivno mnenje."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la meta",
+    "meaning": "cilj (tudi pri teku)",
+    "example": "El corredor llegó a la meta. – Tekač je prišel na cilj."
+   },
+   {
+    "word": "el objeto",
+    "meaning": "predmet",
+    "example": "Hay un objeto extraño en la mesa. – Na mizi je čuden predmet."
+   },
+   {
+    "word": "el fin",
+    "meaning": "konec; namen",
+    "example": "Es el fin de la historia. – To je konec zgodbe."
+   }
+  ],
+  "tip": [
+   "Ob besedah cámara ali foto je to objektiv, ob besedah mi in es pa navadno cilj.",
+   "Tudi slovenski besedi »objektiv« (del fotoaparata) in »objektiven« (nepristranski) sta si podobni."
+  ],
+  "important": [
+   "Ne zamenjuj besed el objetivo in el objeto, ki pomeni predmet.",
+   "Pridevnik se mora ujemati: una opinión objetiva, ne »una opinión objetivo«."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "objetivo"
+     ],
+     "purple": [
+      "cilj",
+      "objektiv"
+     ]
+    },
+    {
+     "blue": [
+      "objetivo",
+      "una opinión objetiva"
+     ],
+     "purple": [
+      "objektiven",
+      "objektivno"
+     ]
+    },
+    {
+     "blue": [
+      "alcanzar un objetivo",
+      "conseguir un objetivo"
+     ],
+     "purple": [
+      "cilj"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "objetivo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cilj"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "objetivo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Objektiv"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "objetivo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "objektiven"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "objetivos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cilja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "objetiva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "objektivno"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la meta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "cilj"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el objeto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "predmet"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el fin"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "konec",
+       "namen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cámara",
+      "foto",
+      "mi",
+      "es"
+     ],
+     "purple": [
+      "objektiv",
+      "cilj"
+     ]
+    },
+    {
+     "purple": [
+      "objektiv",
+      "objektiven"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el objetivo",
+      "el objeto"
+     ]
+    },
+    {
+     "blue": [
+      "una opinión objetiva"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1605",
+  "level": "A2",
+  "es": "tapar",
+  "type": "POLY",
+  "translation": "Zakriti • Pokriti • Zamašiti",
+  "forms": [
+   "tapar",
+   "tapa",
+   "tapas",
+   "tápate",
+   "tapado"
+  ],
+  "explanation": [
+   "Glavna misel: tapar pomeni zakriti ali pokriti koga ali kaj, da se ne vidi ali da ga ne zebe.",
+   "Pri luknji, steklenici ali cevi tapar pomeni zamašiti.",
+   "Povratna oblika taparse pomeni pokriti se ali zakriti si oči: taparse los ojos."
+  ],
+  "examples": [
+   {
+    "es": "Ese árbol tapa la vista al mar.",
+    "lv": "To drevo zakriva pogled na morje."
+   },
+   {
+    "es": "La madre tapa al niño con una manta.",
+    "lv": "Mama pokrije otroka z odejo."
+   },
+   {
+    "es": "Hay que tapar este agujero.",
+    "lv": "To luknjo je treba zamašiti."
+   },
+   {
+    "es": "Tápate, hace frío.",
+    "lv": "Pokrij se, mrzlo je."
+   },
+   {
+    "es": "Los pelos han tapado el desagüe.",
+    "lv": "Lasje so zamašili odtok."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cubrir",
+    "meaning": "prekriti; pokriti",
+    "example": "La nieve cubre los tejados. – Sneg prekriva strehe."
+   },
+   {
+    "word": "destapar",
+    "meaning": "odpreti; odmašiti",
+    "example": "Destapa la botella. – Odpri steklenico."
+   },
+   {
+    "word": "cerrar",
+    "meaning": "zapreti",
+    "example": "Cierra la ventana, por favor. – Zapri okno, prosim."
+   }
+  ],
+  "tip": [
+   "Ob besedah vista ali sol pomeni zakriti, ob besedi manta (odeja) pokriti, ob besedi agujero (luknja) pa zamašiti.",
+   "Pokrov je la tapa, zamašek pa el tapón: z njima posodo pokrijemo ali steklenico zamašimo."
+  ],
+  "important": [
+   "Tapas je lahko glagolska oblika »ti zakrivaš« ali pa majhni prigrizki v lokalu.",
+   "Za okno ali vrata se uporablja cerrar, ne tapar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tapar"
+     ],
+     "purple": [
+      "zakriti",
+      "pokriti"
+     ]
+    },
+    {
+     "blue": [
+      "tapar"
+     ],
+     "purple": [
+      "zamašiti"
+     ]
+    },
+    {
+     "blue": [
+      "taparse",
+      "taparse los ojos"
+     ],
+     "purple": [
+      "pokriti se",
+      "zakriti"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tapa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zakriva"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tapa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pokrije"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tapar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zamašiti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Tápate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pokrij se"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tapado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zamašili"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "cubrir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "prekriti",
+       "pokriti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "destapar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "odpreti",
+       "odmašiti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cerrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zapreti"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "vista",
+      "sol",
+      "manta",
+      "agujero"
+     ],
+     "purple": [
+      "zakriti",
+      "pokriti",
+      "zamašiti"
+     ]
+    },
+    {
+     "blue": [
+      "la tapa",
+      "el tapón"
+     ],
+     "purple": [
+      "pokrijemo",
+      "zamašimo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Tapas"
+     ],
+     "purple": [
+      "zakrivaš"
+     ]
+    },
+    {
+     "blue": [
+      "cerrar",
+      "tapar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1609",
+  "level": "A2",
+  "es": "el futuro",
+  "type": "POLY",
+  "translation": "Prihodnost • Bodoči",
+  "forms": [
+   "futuro",
+   "futura",
+   "futuros"
+  ],
+  "explanation": [
+   "Glavna misel: el futuro je prihodnost, ob samostalniku pa futuro pomeni bodoči, torej nekdo ali nekaj, kar šele bo.",
+   "Pridevnik se ujema s samostalnikom: mi futuro marido, mi futura casa, los futuros médicos.",
+   "V slovnici je el futuro prihodnjik: hablaré, comeré."
+  ],
+  "examples": [
+   {
+    "es": "Pienso mucho en el futuro.",
+    "lv": "Veliko razmišljam o prihodnosti."
+   },
+   {
+    "es": "Ella es mi futura suegra.",
+    "lv": "Ona je moja bodoča tašča."
+   },
+   {
+    "es": "En el futuro quiero vivir en el campo.",
+    "lv": "V prihodnosti želim živeti na podeželju."
+   },
+   {
+    "es": "Los futuros padres están nerviosos.",
+    "lv": "Bodoči starši so živčni."
+   },
+   {
+    "es": "Este trabajo no tiene futuro.",
+    "lv": "Ta služba nima prihodnosti."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el pasado",
+    "meaning": "preteklost",
+    "example": "No pienses en el pasado. – Ne misli na preteklost."
+   },
+   {
+    "word": "próximo",
+    "meaning": "naslednji; prihodnji",
+    "example": "Nos vemos el próximo martes. – Vidimo se naslednji torek."
+   },
+   {
+    "word": "el presente",
+    "meaning": "sedanjost",
+    "example": "Vive en el presente. – Živi v sedanjosti."
+   }
+  ],
+  "tip": [
+   "S členom el ali z izrazom en el in brez drugega samostalnika je to prihodnost, pred samostalnikom (mi futuro jefe) pa pomeni bodoči.",
+   "Končnice prihodnjika so za vse glagole enake: -é, -ás, -á, -emos, -éis, -án."
+  ],
+  "important": [
+   "»Naslednji teden« je la próxima semana ali la semana que viene, ne »la futura semana«.",
+   "»V prihodnosti« je en el futuro, s členom."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el futuro",
+      "futuro"
+     ],
+     "purple": [
+      "prihodnost",
+      "bodoči"
+     ]
+    },
+    {
+     "blue": [
+      "mi futuro marido",
+      "mi futura casa",
+      "los futuros médicos"
+     ]
+    },
+    {
+     "blue": [
+      "el futuro",
+      "hablaré",
+      "comeré"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "futuro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prihodnosti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "futura"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bodoča"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "futuro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prihodnosti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "futuros"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Bodoči"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "futuro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prihodnosti"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el pasado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "preteklost"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "próximo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "naslednji",
+       "prihodnji"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el presente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sedanjost"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el",
+      "en el",
+      "mi futuro jefe"
+     ],
+     "purple": [
+      "prihodnost",
+      "bodoči"
+     ]
+    },
+    {
+     "blue": [
+      "-é",
+      "-ás",
+      "-á",
+      "-emos",
+      "-éis",
+      "-án"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la próxima semana",
+      "la semana que viene"
+     ]
+    },
+    {
+     "blue": [
+      "en el futuro"
+     ],
+     "purple": [
+      "prihodnosti"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1613",
+  "level": "A2",
+  "es": "la lengua",
+  "type": "POLY",
+  "translation": "Jezik (v ustih) • Jezik (ki ga govorimo)",
+  "forms": [
+   "lengua",
+   "lenguas"
+  ],
+  "explanation": [
+   "Glavna misel: lengua je jezik v ustih in tudi jezik, ki ga govorimo.",
+   "Materni jezik je la lengua materna, tuji jezik pa la lengua extranjera.",
+   "Beseda je v obeh pomenih ženskega spola: la lengua, las lenguas."
+  ],
+  "examples": [
+   {
+    "es": "Me he quemado la lengua con la sopa.",
+    "lv": "Z juho sem si opekel jezik."
+   },
+   {
+    "es": "Su lengua materna es el letón.",
+    "lv": "Njen materni jezik je latvijščina."
+   },
+   {
+    "es": "El perro tiene la lengua fuera.",
+    "lv": "Psu visi jezik iz gobca."
+   },
+   {
+    "es": "En Suiza se hablan cuatro lenguas.",
+    "lv": "V Švici govorijo štiri jezike."
+   },
+   {
+    "es": "Saca la lengua, por favor.",
+    "lv": "Pokaži jezik, prosim."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el idioma",
+    "meaning": "jezik (ki ga govorimo)",
+    "example": "¿Cuántos idiomas hablas? – Koliko jezikov govoriš?"
+   },
+   {
+    "word": "la boca",
+    "meaning": "usta",
+    "example": "Abre la boca. – Odpri usta."
+   },
+   {
+    "word": "el labio",
+    "meaning": "ustnica",
+    "example": "Tengo los labios secos. – Imam suhe ustnice."
+   }
+  ],
+  "tip": [
+   "Pri zdravniku in pri jedi je to jezik v ustih, ob besedah materna, extranjera ali hablar pa jezik, ki ga govorimo.",
+   "Fraza Lo tengo en la punta de la lengua pomeni »na koncu jezika imam«."
+  ],
+  "important": [
+   "Jezik, ki ga govorimo, je la lengua ali el idioma. Beseda idioma je moškega spola, čeprav se konča na -a.",
+   "Šolski predmet Lengua je v Španiji navadno španski jezik s književnostjo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "lengua"
+     ],
+     "purple": [
+      "jezik"
+     ]
+    },
+    {
+     "blue": [
+      "la lengua materna",
+      "la lengua extranjera"
+     ],
+     "purple": [
+      "jezik"
+     ]
+    },
+    {
+     "blue": [
+      "la lengua",
+      "las lenguas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "lengua"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jezik"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lengua"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jezik"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lengua"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jezik"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lenguas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jezike"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lengua"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jezik"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el idioma"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jezik"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la boca"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "usta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el labio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ustnica"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "materna",
+      "extranjera",
+      "hablar"
+     ],
+     "purple": [
+      "jezik"
+     ]
+    },
+    {
+     "blue": [
+      "Lo tengo en la punta de la lengua"
+     ],
+     "purple": [
+      "jezika"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la lengua",
+      "el idioma",
+      "idioma",
+      "-a"
+     ],
+     "purple": [
+      "Jezik"
+     ]
+    },
+    {
+     "blue": [
+      "Lengua"
+     ],
+     "purple": [
+      "jezik"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1639",
+  "level": "A2",
+  "es": "como",
+  "type": "POLY",
+  "translation": "Kot • Ker • Če",
+  "forms": [
+   "como"
+  ],
+  "explanation": [
+   "Glavna misel: como najpogosteje pomeni kot: pri primerjanju (blanco como la nieve) ali pri vlogi (trabajar como médico — delati kot zdravnik).",
+   "Na začetku stavka como z navadnim sedanjikom ali preteklikom uvaja vzrok: ker.",
+   "Če mu sledi subjuntivo, como pomeni če in pogosto zveni kot opozorilo: como no vengas…"
+  ],
+  "examples": [
+   {
+    "es": "Mi hermana canta como un pájaro.",
+    "lv": "Moja sestra poje kot ptica."
+   },
+   {
+    "es": "Como llueve, nos quedamos en casa.",
+    "lv": "Ker dežuje, ostanemo doma."
+   },
+   {
+    "es": "Como no comas, no hay postre.",
+    "lv": "Če ne boš jedel, ne bo sladice."
+   },
+   {
+    "es": "Trabaja como camarera en verano.",
+    "lv": "Poleti dela kot natakarica."
+   },
+   {
+    "es": "Como no tenía dinero, no compré nada.",
+    "lv": "Ker nisem imel denarja, nisem ničesar kupil."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cómo",
+    "meaning": "kako",
+    "example": "¿Cómo te llamas? – Kako ti je ime?"
+   },
+   {
+    "word": "porque",
+    "meaning": "ker",
+    "example": "No salgo porque estoy enfermo. – Ne grem ven, ker sem bolan."
+   },
+   {
+    "word": "si",
+    "meaning": "če",
+    "example": "Si tienes tiempo, llámame. – Če imaš čas, me pokliči."
+   }
+  ],
+  "tip": [
+   "Na začetku stavka poglej glagol: como llueve — ker dežuje, como llueva — če bo deževalo.",
+   "Como je tudi oblika glagola comer: yo como — jem."
+  ],
+  "important": [
+   "V vprašanju in vzkliku se piše cómo z ostrivcem, pri primerjanju pa como brez njega.",
+   "Vzrok z besedo como stoji na začetku stavka. Sredi stavka se uporablja porque."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "como",
+      "blanco como la nieve",
+      "trabajar como médico"
+     ],
+     "purple": [
+      "kot"
+     ]
+    },
+    {
+     "blue": [
+      "como"
+     ],
+     "purple": [
+      "ker"
+     ]
+    },
+    {
+     "blue": [
+      "como",
+      "como no vengas…"
+     ],
+     "purple": [
+      "če"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "como"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kot"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Como"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ker"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Como"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Če"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "como"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kot"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Como"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ker"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "cómo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kako"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "porque"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ker"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "si"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "če"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "como llueve",
+      "como llueva"
+     ],
+     "purple": [
+      "ker",
+      "če"
+     ]
+    },
+    {
+     "blue": [
+      "Como",
+      "comer",
+      "yo como"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "cómo",
+      "como"
+     ]
+    },
+    {
+     "blue": [
+      "como",
+      "porque"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1642",
+  "level": "A2",
+  "es": "emocionante",
+  "type": "POLY",
+  "translation": "Razburljiv • Ganljiv",
+  "forms": [
+   "emocionante",
+   "emocionantes"
+  ],
+  "explanation": [
+   "Glavna misel: emocionante pomeni razburljiv, na primer tekma ali potovanje, pa tudi ganljiv, na primer slovo ali govor.",
+   "V obeh primerih gre za močna čustva: bodisi napetost bodisi solze v očeh.",
+   "Oblika je za moški in ženski spol ista, množina je emocionantes."
+  ],
+  "examples": [
+   {
+    "es": "El final del partido fue muy emocionante.",
+    "lv": "Konec tekme je bil zelo razburljiv."
+   },
+   {
+    "es": "La boda fue tan emocionante que lloré.",
+    "lv": "Poroka je bila tako ganljiva, da sem jokala."
+   },
+   {
+    "es": "Viajar sola es emocionante.",
+    "lv": "Potovati sama je razburljivo."
+   },
+   {
+    "es": "Leyó una carta emocionante de su padre.",
+    "lv": "Prebrala je ganljivo očetovo pismo."
+   },
+   {
+    "es": "Me gustan las historias emocionantes.",
+    "lv": "Všeč so mi razburljive zgodbe."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "emocionado",
+    "meaning": "ganjen; vznemirjen",
+    "example": "Estoy emocionado por el viaje. – Vznemirjen sem zaradi potovanja."
+   },
+   {
+    "word": "interesante",
+    "meaning": "zanimiv",
+    "example": "Es un libro interesante. – To je zanimiva knjiga."
+   },
+   {
+    "word": "aburrido",
+    "meaning": "dolgočasen",
+    "example": "La película es aburrida. – Film je dolgočasen."
+   }
+  ],
+  "tip": [
+   "Ob besedah partido, viaje ali aventura pomeni razburljiv, ob besedah boda, carta ali despedida pa navadno ganljiv.",
+   "Glagol je emocionar — ganiti."
+  ],
+  "important": [
+   "Stvar ali dogodek je emocionante, človek, ki to občuti, pa je emocionado ali emocionada.",
+   "Za vznemirjenega človeka se ne reče »estoy emocionante«."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "emocionante"
+     ],
+     "purple": [
+      "razburljiv",
+      "ganljiv"
+     ]
+    },
+    {},
+    {
+     "blue": [
+      "emocionantes"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "emocionante"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "razburljiv"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "emocionante"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ganljiva"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "emocionante"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "razburljivo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "emocionante"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ganljivo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "emocionantes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "razburljive"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "emocionado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ganjen",
+       "vznemirjen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "interesante"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zanimiv"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aburrido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dolgočasen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "partido",
+      "viaje",
+      "aventura",
+      "boda",
+      "carta",
+      "despedida"
+     ],
+     "purple": [
+      "razburljiv",
+      "ganljiv"
+     ]
+    },
+    {
+     "blue": [
+      "emocionar"
+     ],
+     "purple": [
+      "ganiti"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "emocionante",
+      "emocionado",
+      "emocionada"
+     ]
+    },
+    {}
+   ]
+  }
+ }
+]

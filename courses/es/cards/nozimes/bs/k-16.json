@@ -295,7 +295,7 @@
   ],
   "important": [
    "Za „oporaviti se“ kaže se recuperarse, sa zamjenicom se: Ya me he recuperado.",
-   "Položiti ispit iz prve kaže se aprobar, a ne recuperar."
+   "„Položiti ispit iz prve“ kaže se aprobar, a ne recuperar."
   ],
   "sectionAccents": {
    "explanation": [
@@ -2117,8 +2117,8 @@
       "destapar"
      ],
      "purple": [
-      "otvori",
-      "otkrije"
+      "se otvori",
+      "se otkrije"
      ]
     },
     {
@@ -7931,21 +7931,21 @@
   "level": "C1",
   "es": "reservado",
   "type": "POLY",
-  "translation": "Rezerviran • Suzdržan • Povjerljiv",
+  "translation": "Rezervisan • Suzdržan • Povjerljiv",
   "forms": [
    "reservado",
    "reservada",
    "reservados"
   ],
   "explanation": [
-   "Glavna ideja: reservado znači rezerviran: sto, mjesto ili soba. Kad je riječ o osobi, znači suzdržan, onaj koji malo priča o sebi.",
+   "Glavna ideja: reservado znači rezervisan: sto, mjesto ili soba. Kad je riječ o osobi, znači suzdržan, onaj koji malo priča o sebi.",
    "Uz dokumente i informacije znači povjerljiv: información reservada.",
    "Slaže se s imenicom: reservado, reservada, reservados, reservadas."
   ],
   "examples": [
    {
     "es": "Esta mesa está reservada.",
-    "lv": "Ovaj sto je rezerviran."
+    "lv": "Ovaj sto je rezervisan."
    },
    {
     "es": "Mi padre es un hombre muy reservado.",
@@ -7957,7 +7957,7 @@
    },
    {
     "es": "Los asientos reservados son para personas mayores.",
-    "lv": "Rezervirana mjesta su za starije osobe."
+    "lv": "Rezervisana mjesta su za starije osobe."
    },
    {
     "es": "Es reservada y no habla de su vida.",
@@ -7982,7 +7982,7 @@
    }
   ],
   "tip": [
-   "Uz glagol estar i sto znači rezerviran, uz glagol ser i osobu suzdržan, a uz riječi información ili documento povjerljiv.",
+   "Uz glagol estar i sto znači rezervisan, uz glagol ser i osobu suzdržan, a uz riječi información ili documento povjerljiv.",
    "Na pločici u restoranu Reservado znači da je sto već zauzet."
   ],
   "important": [
@@ -7996,7 +7996,7 @@
       "reservado"
      ],
      "purple": [
-      "rezerviran",
+      "rezervisan",
       "suzdržan"
      ]
     },
@@ -8026,7 +8026,7 @@
      },
      "lv": {
       "purple": [
-       "rezerviran"
+       "rezervisan"
       ]
      }
     },
@@ -8062,7 +8062,7 @@
      },
      "lv": {
       "purple": [
-       "Rezervirana"
+       "Rezervisana"
       ]
      }
     },
@@ -8126,7 +8126,7 @@
       "documento"
      ],
      "purple": [
-      "rezerviran",
+      "rezervisan",
       "suzdržan",
       "povjerljiv"
      ]
@@ -9899,7 +9899,7 @@
      },
      "lv": {
       "purple": [
-       "je doživjela"
+       "doživjela"
       ]
      }
     }
