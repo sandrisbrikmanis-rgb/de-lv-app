@@ -1,0 +1,588 @@
+{
+ "id": "pageIrregularPresent",
+ "title": "Ik weet, hoor, zie: onregelmatige tegenwoordige tijd",
+ "subtitle": "sé, oigo, veo, traigo, conduzco",
+ "intro": "Sommige veelgebruikte werkwoorden hebben in de tegenwoordige tijd ongewone vormen. Meestal is alleen de vorm voor *yo* (‘ik’) ongewoon.",
+ "sections": [
+  {
+   "title": "Kort overzicht",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé.",
+       "Ik weet het niet."
+      ],
+      [
+       "No oigo nada.",
+       "Ik hoor niets."
+      ],
+      [
+       "Veo el río.",
+       "Ik zie de rivier."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Een aantal van deze vormen voor *yo* ken je al:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hago, pongo, salgo*",
+       "ik doe, ik zet neer, ik ga naar buiten",
+       "de andere vormen zijn regelmatig"
+      ],
+      [
+       "*tengo, vengo, digo*",
+       "ik heb, ik kom, ik zeg",
+       "ook andere vormen veranderen: *tienes, vienes, dices*"
+      ],
+      [
+       "*doy, voy, estoy, soy*",
+       "ik geef, ik ga, ik ben (*estar*), ik ben (*ser*)",
+       "eindigt op *-oy*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Op deze pagina leer je nog drie groepen: alleen de vorm voor *yo* (*sé, veo, traigo*), *-zco* (*conduzco*) en *-y-* (*huyo, oyes*). Aan het einde komen er nog twee losse werkwoorden: *oler* en *reír*."
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "saber",
+       "weten; kunnen (wat je geleerd hebt)"
+      ],
+      [
+       "ver",
+       "zien; kijken"
+      ],
+      [
+       "traer",
+       "brengen, meebrengen (hierheen)"
+      ],
+      [
+       "caer, caerse",
+       "vallen"
+      ],
+      [
+       "conocer",
+       "kennen"
+      ],
+      [
+       "conducir",
+       "rijden, besturen (een auto)"
+      ],
+      [
+       "traducir",
+       "vertalen"
+      ],
+      [
+       "ofrecer",
+       "aanbieden"
+      ],
+      [
+       "agradecer",
+       "dankbaar zijn, bedanken (voor)"
+      ],
+      [
+       "huir",
+       "vluchten"
+      ],
+      [
+       "construir",
+       "bouwen"
+      ],
+      [
+       "oír",
+       "horen"
+      ],
+      [
+       "oler",
+       "ruiken"
+      ],
+      [
+       "reír, reírse",
+       "lachen"
+      ],
+      [
+       "la cena",
+       "het avondeten"
+      ],
+      [
+       "la televisión",
+       "de televisie"
+      ],
+      [
+       "la cama",
+       "het bed"
+      ],
+      [
+       "a veces",
+       "soms"
+      ],
+      [
+       "nada",
+       "niets"
+      ],
+      [
+       "tu",
+       "jouw, je"
+      ],
+      [
+       "mi",
+       "mijn"
+      ],
+      [
+       "el ruido",
+       "het lawaai"
+      ],
+      [
+       "el ratón",
+       "de muis"
+      ],
+      [
+       "el vecino",
+       "de buurman"
+      ],
+      [
+       "nadar",
+       "zwemmen"
+      ],
+      [
+       "la ayuda",
+       "de hulp"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Alleen de vorm voor *yo* is ongewoon",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*saber*",
+      "*ver*",
+      "*traer*",
+      "*caer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sé",
+       "veo",
+       "traigo",
+       "caigo"
+      ],
+      [
+       "tú",
+       "sabes",
+       "ves",
+       "traes",
+       "caes"
+      ],
+      [
+       "él / ella",
+       "sabe",
+       "ve",
+       "trae",
+       "cae"
+      ],
+      [
+       "nosotros",
+       "sabemos",
+       "vemos",
+       "traemos",
+       "caemos"
+      ],
+      [
+       "vosotros",
+       "sabéis",
+       "veis",
+       "traéis",
+       "caéis"
+      ],
+      [
+       "ellos / ellas",
+       "saben",
+       "ven",
+       "traen",
+       "caen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar.",
+       "Ik kan zwemmen. (ik heb het geleerd)"
+      ],
+      [
+       "No sé quién canta.",
+       "Ik weet niet wie er zingt."
+      ],
+      [
+       "No veo mucho la televisión.",
+       "Ik kijk niet veel televisie."
+      ],
+      [
+       "Traigo pan para la cena.",
+       "Ik breng brood mee voor het avondeten."
+      ],
+      [
+       "A veces me caigo de la cama.",
+       "Soms val ik uit bed."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*traer* — hierheen brengen, meebrengen; *llevar* — daarheen brengen, wegbrengen: *Te traigo un vaso de agua.* — Ik breng je een glas water."
+    }
+   ]
+  },
+  {
+   "title": "*-zco*: *conozco, conduzco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Staat er een klinker vóór *-cer* of *-cir*, dan eindigt de vorm voor *yo* meestal op *-zco*. De andere vormen zijn regelmatig. De uitzonderingen *hacer* → *hago* en *decir* → *digo* ken je al."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*conocer*",
+      "*conducir*",
+      "*ofrecer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "conozco",
+       "conduzco",
+       "ofrezco"
+      ],
+      [
+       "tú",
+       "conoces",
+       "conduces",
+       "ofreces"
+      ],
+      [
+       "él / ella",
+       "conoce",
+       "conduce",
+       "ofrece"
+      ],
+      [
+       "nosotros",
+       "conocemos",
+       "conducimos",
+       "ofrecemos"
+      ],
+      [
+       "vosotros",
+       "conocéis",
+       "conducís",
+       "ofrecéis"
+      ],
+      [
+       "ellos / ellas",
+       "conocen",
+       "conducen",
+       "ofrecen"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "traducir → *traduzco*",
+       "ik vertaal"
+      ],
+      [
+       "agradecer → *agradezco*",
+       "ik bedank, ik ben dankbaar"
+      ],
+      [
+       "obedecer → *obedezco*",
+       "ik gehoorzaam (les 16)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Conduces tú o conduzco yo?",
+       "Rijd jij of rijd ik?"
+      ],
+      [
+       "Traduzco una carta.",
+       "Ik vertaal een brief."
+      ],
+      [
+       "Te agradezco la ayuda.",
+       "Ik dank je voor je hulp."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*conducir* zeg je in Spanje. In Mexico is ‘autorijden’ meestal *manejar*."
+    }
+   ]
+  },
+  {
+   "title": "*sé* of *conozco*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*saber*",
+       "een feit weten; iets kunnen wat je geleerd hebt"
+      ],
+      [
+       "*conocer*",
+       "een persoon, een plaats of een ding kennen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé dónde vive Ana.",
+       "Ik weet waar Ana woont."
+      ],
+      [
+       "Conozco a Ana.",
+       "Ik ken Ana."
+      ],
+      [
+       "¿Conoces esta ciudad?",
+       "Ken je deze stad?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Noem je na *conocer* een persoon, dan zet je er *a* voor: *Conozco a tu padre.* — Ik ken je vader."
+    }
+   ]
+  },
+  {
+   "title": "Met *y*: *huyo, oyes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bij werkwoorden op *-uir* en bij *oír* komt er een *y* vóór de uitgangen *-o, -es, -e, -en*. In de vormen voor *nosotros* en *vosotros* staat die niet. Een uitzondering is *yo oigo*. Voor *seguir* geldt dit niet: *sigo, sigues* (les 16)."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*huir*",
+      "*construir*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huyo",
+       "construyo",
+       "oigo"
+      ],
+      [
+       "tú",
+       "huyes",
+       "construyes",
+       "oyes"
+      ],
+      [
+       "él / ella",
+       "huye",
+       "construye",
+       "oye"
+      ],
+      [
+       "nosotros",
+       "huimos",
+       "construimos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "huis",
+       "construís",
+       "oís"
+      ],
+      [
+       "ellos / ellas",
+       "huyen",
+       "construyen",
+       "oyen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El ratón huye del gato.",
+       "De muis vlucht voor de kat."
+      ],
+      [
+       "Mi vecino construye una casa.",
+       "Mijn buurman bouwt een huis."
+      ],
+      [
+       "¿Me oyes? — No, no te oigo.",
+       "Hoor je me? — Nee, ik hoor je niet."
+      ],
+      [
+       "Los niños oyen un ruido.",
+       "De kinderen horen een geluid."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nog twee: *huele* en *río*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*oler* verandert zoals *poder* (o → ue), maar aan het begin van een woord schrijf je vóór *ue* een *h*. *reír* verandert zoals *decir* (e → i), en alle vormen hebben een accentteken op de *í*. In een gesprek zeg je vaak *reírse*: *me río*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*oler*",
+      "*reír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huelo",
+       "río"
+      ],
+      [
+       "tú",
+       "hueles",
+       "ríes"
+      ],
+      [
+       "él / ella",
+       "huele",
+       "ríe"
+      ],
+      [
+       "nosotros",
+       "olemos",
+       "reímos"
+      ],
+      [
+       "vosotros",
+       "oléis",
+       "reís"
+      ],
+      [
+       "ellos / ellas",
+       "huelen",
+       "ríen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué bien huele la sopa!",
+       "Wat ruikt de soep lekker!"
+      ],
+      [
+       "Los niños se ríen mucho.",
+       "De kinderen lachen veel."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pas op",
+   "b": [
+    {
+     "t": "text",
+     "s": "Gebruik de ongewone vorm voor *yo* niet bij andere personen: *conduzco*, maar *conduces*; *traigo*, maar *traes*."
+    },
+    {
+     "t": "text",
+     "s": "*sé* met accentteken is ‘ik weet’, maar *se* zonder accentteken is ‘zich’. *río* is zowel ‘ik lach’ als ‘de rivier’."
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ik weet niet waar Pablo is.",
+       "No sé dónde está Pablo."
+      ],
+      [
+       "Ik zie twee katten.",
+       "Veo dos gatos."
+      ],
+      [
+       "Ik hoor je goed.",
+       "Te oigo bien."
+      ],
+      [
+       "Ik breng water mee. (hierheen; tegenwoordige tijd)",
+       "Traigo agua."
+      ],
+      [
+       "Ik ken je zus niet.",
+       "No conozco a tu hermana."
+      ],
+      [
+       "Vandaag rijd ik niet. (met *conducir*)",
+       "Hoy no conduzco."
+      ],
+      [
+       "De katten vluchten voor de hond.",
+       "Los gatos huyen del perro."
+      ],
+      [
+       "Wij bouwen een huis.",
+       "Construimos una casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na les 21"
+}

@@ -1,0 +1,534 @@
+{
+ "id": "pageNumbers",
+ "title": "Getallen en hoeveelheden",
+ "subtitle": "treinta y uno, doscientas, la mitad",
+ "intro": "De getallen van 1 tot en met 10 ken je al. Hier vind je grotere getallen, rekenen, delen van een geheel en hoe je ‘een liter melk’ en ‘meer dan honderd’ zegt.",
+ "sections": [
+  {
+   "title": "Kort overzicht",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo treinta y dos libros.",
+       "Ik heb tweeëndertig boeken."
+      ],
+      [
+       "Dos más dos son cuatro.",
+       "Twee plus twee is vier."
+      ],
+      [
+       "Compro un litro de leche.",
+       "Ik koop een liter melk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "costar (cuesta, cuestan)",
+       "kosten"
+      ],
+      [
+       "el euro",
+       "de euro"
+      ],
+      [
+       "la página",
+       "de bladzijde"
+      ],
+      [
+       "la persona",
+       "de persoon, de mens"
+      ],
+      [
+       "el pueblo",
+       "het dorp"
+      ],
+      [
+       "el litro",
+       "de liter"
+      ],
+      [
+       "el kilo",
+       "de kilo"
+      ],
+      [
+       "la harina",
+       "de bloem, het meel"
+      ],
+      [
+       "la patata",
+       "de aardappel"
+      ],
+      [
+       "entender (entiendo)",
+       "begrijpen"
+      ],
+      [
+       "dormir (duermo)",
+       "slapen"
+      ],
+      [
+       "comprar",
+       "kopen"
+      ],
+      [
+       "necesitar",
+       "nodig hebben"
+      ],
+      [
+       "beber",
+       "drinken"
+      ],
+      [
+       "estudiar",
+       "leren"
+      ],
+      [
+       "caro, cara",
+       "duur"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Van 11 tot en met 100",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "once",
+       "11"
+      ],
+      [
+       "doce",
+       "12"
+      ],
+      [
+       "trece",
+       "13"
+      ],
+      [
+       "catorce",
+       "14"
+      ],
+      [
+       "quince",
+       "15"
+      ],
+      [
+       "dieciséis",
+       "16"
+      ],
+      [
+       "diecisiete",
+       "17"
+      ],
+      [
+       "dieciocho",
+       "18"
+      ],
+      [
+       "diecinueve",
+       "19"
+      ],
+      [
+       "veinte",
+       "20"
+      ],
+      [
+       "veintiuno",
+       "21"
+      ],
+      [
+       "veintidós",
+       "22"
+      ],
+      [
+       "treinta",
+       "30"
+      ],
+      [
+       "treinta y uno",
+       "31"
+      ],
+      [
+       "treinta y dos",
+       "32"
+      ],
+      [
+       "cuarenta",
+       "40"
+      ],
+      [
+       "cincuenta",
+       "50"
+      ],
+      [
+       "sesenta",
+       "60"
+      ],
+      [
+       "setenta",
+       "70"
+      ],
+      [
+       "ochenta",
+       "80"
+      ],
+      [
+       "noventa",
+       "90"
+      ],
+      [
+       "cien",
+       "100"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In het Spaans noem je vanaf 16 eerst de tientallen en dan de eenheden, dus andersom dan in ‘vierentwintig’. Tot en met 29 schrijf je het getal als één woord: *veinticuatro* (24). Van 31 tot en met 99 staat er *y* tussen: *cuarenta y cinco* (45). Een accentteken hebben *dieciséis, veintidós, veintitrés, veintiséis* en ook de vorm *veintiún*."
+    },
+    {
+     "t": "text",
+     "s": "Eindigt het getal op ‘één’, zoals 21 en 31, dan zeg je vóór een mannelijk zelfstandig naamwoord *veintiún*, *treinta y un*, maar vóór een vrouwelijk *veintiuna*, *treinta y una*. Het zelfstandig naamwoord staat in het meervoud."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi padre tiene cuarenta y un años.",
+       "Mijn vader is eenenveertig jaar."
+      ],
+      [
+       "En la escuela hay veintiuna mesas.",
+       "In de school staan eenentwintig tafels."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cien*, *ciento*, *doscientos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Precies honderd is *cien*; dat zeg je ook vóór *mil*: *cien mil*. Van 101 tot en met 199 zeg je *ciento*, en daarna komt geen *y*: *ciento uno* (101), *ciento veinte* (120)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doscientos, doscientas",
+       "200"
+      ],
+      [
+       "trescientos, trescientas",
+       "300"
+      ],
+      [
+       "cuatrocientos, cuatrocientas",
+       "400"
+      ],
+      [
+       "quinientos, quinientas",
+       "500",
+       "bijzondere vorm"
+      ],
+      [
+       "seiscientos, seiscientas",
+       "600"
+      ],
+      [
+       "setecientos, setecientas",
+       "700",
+       "*sete-*, niet *siete-*"
+      ],
+      [
+       "ochocientos, ochocientas",
+       "800"
+      ],
+      [
+       "novecientos, novecientas",
+       "900",
+       "*nove-*, niet *nueve-*"
+      ],
+      [
+       "mil",
+       "1000"
+      ],
+      [
+       "dos mil",
+       "2000"
+      ],
+      [
+       "un millón",
+       "1 000 000"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "De honderdtallen van 200 tot en met 900 richten zich naar het zelfstandig naamwoord: *doscientos libros*, *doscientas casas*. *cien* en *mil* hebben maar één vorm voor mannelijk en vrouwelijk. Duizend is gewoon *mil*, zonder *un*. Staat het zelfstandig naamwoord direct achter *millón*, dan komt er *de* tussen: *un millón de euros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El coche cuesta cien mil euros.",
+       "De auto kost honderdduizend euro."
+      ],
+      [
+       "El libro tiene ciento veinte páginas.",
+       "Het boek heeft honderdtwintig bladzijden."
+      ],
+      [
+       "En el pueblo hay doscientas casas.",
+       "In het dorp staan tweehonderd huizen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Een jaartal lees je als een gewoon getal: 2026 is *dos mil veintiséis*, 1985 is *mil novecientos ochenta y cinco*, dus met ‘duizend’ en niet met ‘negentienhonderd’."
+    }
+   ]
+  },
+  {
+   "title": "Rekenen",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*más*",
+       "plus"
+      ],
+      [
+       "*menos*",
+       "min"
+      ],
+      [
+       "*por*",
+       "keer"
+      ],
+      [
+       "*entre*",
+       "gedeeld door"
+      ],
+      [
+       "*son*",
+       "is (het resultaat)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Diez menos tres son siete.",
+       "Tien min drie is zeven."
+      ],
+      [
+       "Tres por cinco son quince.",
+       "Drie keer vijf is vijftien."
+      ],
+      [
+       "Veinte entre cuatro son cinco.",
+       "Twintig gedeeld door vier is vijf."
+      ],
+      [
+       "¿Cuánto es siete más ocho?",
+       "Hoeveel is zeven plus acht?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In het Nederlands zeg je altijd ‘is’, in het Spaans meestal *son*. Alleen als het resultaat één is, zeg je *es*: *Tres menos dos es uno.*"
+    }
+   ]
+  },
+  {
+   "title": "De helft, een kwart, een liter melk",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la mitad de*",
+       "de helft van"
+      ],
+      [
+       "*un tercio de*",
+       "een derde van"
+      ],
+      [
+       "*un cuarto de*",
+       "een kwart",
+       "vaak met een maat: *un cuarto de kilo*"
+      ],
+      [
+       "*una cuarta parte de*",
+       "een kwart van",
+       "vaak over een groep of een grotere hoeveelheid"
+      ],
+      [
+       "*medio, media*",
+       "half, halve",
+       "zonder *un*: *medio litro*, *media hora*"
+      ],
+      [
+       "*… y medio, … y media*",
+       "en een half",
+       "*un kilo y medio* — anderhalve kilo, *dos horas y media* — tweeënhalf uur"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Na een liter, een kilo of een glas zet je *de*, en daarna staat er meestal geen lidwoord: *un litro de leche*, *un vaso de agua*. Het Nederlands zet er niets tussen: ‘een liter melk’."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La mitad de los alumnos tienen hermanos.",
+       "De helft van de leerlingen heeft broers of zussen."
+      ],
+      [
+       "Una cuarta parte de los alumnos son niñas.",
+       "Een kwart van de leerlingen is meisje."
+      ],
+      [
+       "Necesito medio kilo de harina.",
+       "Ik heb een halve kilo bloem nodig."
+      ],
+      [
+       "El abuelo bebe un vaso de agua.",
+       "Grootvader drinkt een glas water."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Na *la mitad de los alumnos* en *una cuarta parte de los alumnos* staat het werkwoord vaak in het meervoud, maar het enkelvoud is ook goed: *La mitad de los alumnos tiene hermanos.*"
+    }
+   ]
+  },
+  {
+   "title": "Meer dan honderd; hoe … hoe …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vóór een getal is ‘meer dan’ *más de* en ‘minder dan’ *menos de*. Vergelijk je mensen of dingen, dan blijft het *que* (les 12): *más alto que yo*. ‘Ongeveer’ is *unos* of *unas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuesta más de cien euros.",
+       "Het kost meer dan honderd euro."
+      ],
+      [
+       "Aquí trabajan menos de diez personas.",
+       "Hier werken minder dan tien mensen."
+      ],
+      [
+       "La profesora tiene unos treinta años.",
+       "De lerares is ongeveer dertig jaar."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "‘Hoe …, hoe …’ is *cuanto más…, más…* of *cuanto más…, menos…*. Vóór een zelfstandig naamwoord past *cuanto* zich aan: *cuantos más libros*, *cuantas más casas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuanto más estudio, más entiendo.",
+       "Hoe meer ik leer, hoe meer ik begrijp."
+      ],
+      [
+       "Cuanto más trabaja Luis, menos duerme.",
+       "Hoe meer Luis werkt, hoe minder hij slaapt."
+      ],
+      [
+       "Cuanto más grande es la casa, más cara es.",
+       "Hoe groter het huis is, hoe duurder het is."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pas op",
+   "b": [
+    {
+     "t": "text",
+     "s": "In het Nederlands zeg je ‘eenentwintig jaar’, met ‘jaar’ in het enkelvoud. In het Spaans staat er een meervoud: *veintiún años*. Zo ook ‘honderd euro’ — *cien euros*."
+    },
+    {
+     "t": "text",
+     "s": "*cuarto* betekent zowel ‘vierde’ als ‘kwart’: *el cuarto día* — de vierde dag, *un cuarto de kilo* — een kwart kilo."
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mijn moeder is vijftig jaar.",
+       "Mi madre tiene cincuenta años."
+      ],
+      [
+       "Het boek kost vijftien euro.",
+       "El libro cuesta quince euros."
+      ],
+      [
+       "In de school zijn vijfhonderd ramen.",
+       "En la escuela hay quinientas ventanas."
+      ],
+      [
+       "Tien min vier is zes.",
+       "Diez menos cuatro son seis."
+      ],
+      [
+       "Ik koop een kilo aardappelen.",
+       "Compro un kilo de patatas."
+      ],
+      [
+       "Ik eet de helft van deze appel. (met *la mitad*)",
+       "Como la mitad de esta manzana."
+      ],
+      [
+       "Ik heb meer dan twintig schriften.",
+       "Tengo más de veinte cuadernos."
+      ],
+      [
+       "Hoe meer ik lees, hoe meer ik begrijp.",
+       "Cuanto más leo, más entiendo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na les 20"
+}

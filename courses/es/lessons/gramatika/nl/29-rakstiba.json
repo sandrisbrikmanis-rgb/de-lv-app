@@ -1,0 +1,586 @@
+{
+ "id": "pageSpelling",
+ "title": "Letterwisseling en accentteken",
+ "subtitle": "busqué, cojo, lápices, envío",
+ "intro": "In sommige vormen verandert er een letter, zodat de klank hetzelfde blijft. En een klein accentteken kan de betekenis van een woord veranderen.",
+ "sections": [
+  {
+   "title": "De klank blijft, de letter verandert",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer busqué la llave.",
+       "Gisteren heb ik de sleutel gezocht. (*buscar*)"
+      ],
+      [
+       "Cojo una manzana de la cesta.",
+       "Ik pak een appel uit de mand. (*coger*)"
+      ],
+      [
+       "Los lápices son rojos.",
+       "De potloden zijn rood. (*el lápiz*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "De letters *c* en *g* klinken vóór *e* en *i* anders dan vóór *a*, *o* en *u*. Verandert de uitgang, dan moet daarom soms ook de letter ervoor veranderen. De letter *z* schrijf je meestal niet vóór *e* en *i*; je schrijft dan *c*."
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "buscar",
+       "zoeken"
+      ],
+      [
+       "llegar",
+       "aankomen"
+      ],
+      [
+       "empezar",
+       "beginnen"
+      ],
+      [
+       "pagar",
+       "betalen"
+      ],
+      [
+       "sacar",
+       "eruit halen"
+      ],
+      [
+       "recoger",
+       "opruimen, oprapen"
+      ],
+      [
+       "proteger",
+       "beschermen"
+      ],
+      [
+       "seguir",
+       "volgen"
+      ],
+      [
+       "enviar",
+       "sturen, opsturen"
+      ],
+      [
+       "continuar",
+       "doorgaan, voortzetten"
+      ],
+      [
+       "esquiar",
+       "skiën"
+      ],
+      [
+       "el pez",
+       "de vis (als dier)"
+      ],
+      [
+       "la vez",
+       "de keer"
+      ],
+      [
+       "el examen",
+       "het examen"
+      ],
+      [
+       "el joven",
+       "de jongere"
+      ],
+      [
+       "el regalo",
+       "het cadeau"
+      ],
+      [
+       "el camino",
+       "de weg"
+      ],
+      [
+       "el té",
+       "de thee"
+      ],
+      [
+       "la tienda",
+       "de winkel"
+      ],
+      [
+       "tarde",
+       "laat"
+      ],
+      [
+       "ayer",
+       "gisteren"
+      ],
+      [
+       "siempre",
+       "altijd"
+      ],
+      [
+       "nuevo, nueva",
+       "nieuw"
+      ],
+      [
+       "llorar",
+       "huilen"
+      ],
+      [
+       "el sábado",
+       "de zaterdag, (op) zaterdag"
+      ],
+      [
+       "las fotos",
+       "de foto’s"
+      ],
+      [
+       "tocar",
+       "aanraken"
+      ],
+      [
+       "cambiar",
+       "veranderen, ruilen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vóór *e*: *busqué*, *llegué*, *empecé*",
+   "b": [
+    {
+     "t": "text",
+     "s": "In de verleden tijd *canté* hebben werkwoorden op *-ar* bij *yo* de uitgang *-é*. Staat daar *c*, *g* of *z* voor, dan verandert die letter:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "c → qu",
+       "*buscar → busqué*, *sacar → saqué*, *tocar → toqué*"
+      ],
+      [
+       "g → gu",
+       "*llegar → llegué*, *jugar → jugué*, *pagar → pagué*"
+      ],
+      [
+       "z → c",
+       "*empezar → empecé*, *cruzar → crucé*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bij de andere personen begint de uitgang niet met *e*, dus blijft de letter staan:"
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*buscar*",
+      "*llegar*",
+      "*empezar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "busqué",
+       "llegué",
+       "empecé"
+      ],
+      [
+       "tú",
+       "buscaste",
+       "llegaste",
+       "empezaste"
+      ],
+      [
+       "él / ella",
+       "buscó",
+       "llegó",
+       "empezó"
+      ],
+      [
+       "nosotros",
+       "buscamos",
+       "llegamos",
+       "empezamos"
+      ],
+      [
+       "vosotros",
+       "buscasteis",
+       "llegasteis",
+       "empezasteis"
+      ],
+      [
+       "ellos / ellas",
+       "buscaron",
+       "llegaron",
+       "empezaron"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer llegué tarde a la escuela.",
+       "Gisteren kwam ik te laat op school."
+      ],
+      [
+       "El lunes empecé un libro nuevo.",
+       "Maandag ben ik in een nieuw boek begonnen."
+      ],
+      [
+       "El sábado jugué con mi hermano.",
+       "Zaterdag heb ik met mijn broer gespeeld."
+      ],
+      [
+       "Pagué el pan y salí de la tienda.",
+       "Ik betaalde het brood en ging de winkel uit."
+      ],
+      [
+       "Saqué las llaves de la mochila.",
+       "Ik haalde de sleutels uit de schooltas."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dezelfde wisseling zie je in andere vormen waarvan de uitgang met *e* begint, bijvoorbeeld in de gebiedende wijs: *¡Busque usted!* — Zoekt u! *¡No toques!* — Raak het niet aan!"
+    }
+   ]
+  },
+  {
+   "title": "Vóór *o* en *a*: *cojo*, *sigo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Hier is het andersom: de uitgang van het hele werkwoord begint met *e* of *i* (*-er*, *-ir*), maar in de vorm voor *yo* is de uitgang *-o*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "g → j",
+       "*coger → cojo*, *recoger → recojo*, *proteger → protejo*"
+      ],
+      [
+       "gu → g",
+       "*seguir → sigo*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In de andere vormen van de tegenwoordige tijd blijft de letter zoals in het hele werkwoord: *coges, coge*; *sigues, sigue*. Vóór *a* is de wisseling dezelfde: *¡No cojas el cuchillo!* — Pak het mes niet!"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Recojo los platos de la mesa.",
+       "Ik haal de borden van de tafel."
+      ],
+      [
+       "Sigo al perro.",
+       "Ik volg de hond."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "In het meervoud: *lápices*, *jóvenes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Woorden op *-z* krijgen in het meervoud *-ces*. Dat geldt ook voor bijvoeglijke naamwoorden."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lápiz → los lápices*",
+       "het potlood → de potloden"
+      ],
+      [
+       "*la vez → las veces*",
+       "de keer → de keren"
+      ],
+      [
+       "*el pez → los peces*",
+       "de vis → de vissen"
+      ],
+      [
+       "*feliz → felices*",
+       "gelukkig (enkelvoud → meervoud)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "De klemtoon blijft in het meervoud meestal op dezelfde klinker. Daarom kan het accentteken verdwijnen of juist verschijnen:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la canción → las canciones*",
+       "het lied → de liederen",
+       "het accentteken verdwijnt"
+      ],
+      [
+       "*el joven → los jóvenes*",
+       "de jongere → de jongeren",
+       "er komt een accentteken bij"
+      ],
+      [
+       "*el examen → los exámenes*",
+       "het examen → de examens",
+       "er komt een accentteken bij"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En el lago hay muchos peces.",
+       "Er zitten veel vissen in het meer."
+      ],
+      [
+       "Voy al médico dos veces al año.",
+       "Ik ga twee keer per jaar naar de dokter."
+      ],
+      [
+       "Los jóvenes tienen dos exámenes.",
+       "De jongeren hebben twee examens."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*envío*, *continúo* — accentteken op *í* en *ú*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bij sommige werkwoorden op *-iar* en *-uar* ligt de klemtoon in de tegenwoordige tijd op de *i* of de *u*, en daar schrijf je een accentteken. In de vormen voor *nosotros* en *vosotros* ligt de klemtoon op de uitgang, dus staat er geen accentteken op de *i* en de *u*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*enviar*",
+      "*continuar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "envío",
+       "continúo"
+      ],
+      [
+       "tú",
+       "envías",
+       "continúas"
+      ],
+      [
+       "él / ella",
+       "envía",
+       "continúa"
+      ],
+      [
+       "nosotros",
+       "enviamos",
+       "continuamos"
+      ],
+      [
+       "vosotros",
+       "enviáis",
+       "continuáis"
+      ],
+      [
+       "ellos / ellas",
+       "envían",
+       "continúan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy te envío las fotos.",
+       "Vandaag stuur ik je de foto’s."
+      ],
+      [
+       "El camino continúa en el bosque.",
+       "De weg loopt door in het bos."
+      ],
+      [
+       "Mi padre esquía muy bien.",
+       "Mijn vader skiet heel goed."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dat is niet bij al zulke werkwoorden zo. Bij *estudiar*, *limpiar* en *cambiar* staat er geen accentteken op de *i*: *estudio*, *limpio*, *cambio*."
+    }
+   ]
+  },
+  {
+   "title": "Het accentteken verandert de betekenis",
+   "b": [
+    {
+     "t": "text",
+     "s": "Deze woorden klinken gelijk of bijna gelijk, maar betekenen iets anders."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por qué — porque*",
+       "waarom — omdat, want"
+      ],
+      [
+       "*qué — que*",
+       "wat, welk — dat, die"
+      ],
+      [
+       "*cuándo — cuando*",
+       "wanneer? — wanneer, als, toen"
+      ],
+      [
+       "*sí — si*",
+       "ja — als, of"
+      ],
+      [
+       "*él — el*",
+       "hij — de, het (lidwoord)"
+      ],
+      [
+       "*tú — tu*",
+       "jij — jouw, je"
+      ],
+      [
+       "*mí — mi*",
+       "mij (na een voorzetsel) — mijn"
+      ],
+      [
+       "*té — te*",
+       "thee — jou, je"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué no comes? — Porque no tengo hambre.",
+       "Waarom eet je niet? — Omdat ik geen honger heb."
+      ],
+      [
+       "Sí, voy si tú vas.",
+       "Ja, ik ga als jij gaat."
+      ],
+      [
+       "El libro es de él.",
+       "Het boek is van hem."
+      ],
+      [
+       "Este té es para mí.",
+       "Deze thee is voor mij."
+      ],
+      [
+       "No sé cuándo viene Ana.",
+       "Ik weet niet wanneer Ana komt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In de laatste zin staat geen vraagteken, maar er zit wel een vraag in (‘wanneer?’). Daarom schrijf je *cuándo*. Zo ook: *No sé qué hacer.* — Ik weet niet wat ik moet doen. Bij *dónde*, *cómo* en *quién* is dat net zo."
+    },
+    {
+     "t": "text",
+     "s": "Het woord *solo* (alleen, slechts) heeft tegenwoordig geen accentteken nodig. In sommige teksten zie je nog *sólo* — ‘slechts’."
+    }
+   ]
+  },
+  {
+   "title": "Pas op",
+   "b": [
+    {
+     "t": "text",
+     "s": "Het accentteken laat ook de persoon en de tijd zien:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*envío — envió*",
+       "ik stuur — hij stuurde"
+      ],
+      [
+       "*busque — busqué*",
+       "zoekt u! — ik zocht"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Gisteren heb ik het schrift gezocht.",
+       "Ayer busqué el cuaderno."
+      ],
+      [
+       "Gisteren ben ik begonnen met werken.",
+       "Ayer empecé a trabajar."
+      ],
+      [
+       "Ik pak altijd de muts. (met *coger*)",
+       "Siempre cojo el gorro."
+      ],
+      [
+       "De vissen zijn in het water.",
+       "Los peces están en el agua."
+      ],
+      [
+       "Ik stuur grootmoeder een cadeau. (met *enviar*)",
+       "Le envío un regalo a la abuela."
+      ],
+      [
+       "De leerlingen zijn gelukkig. (met *ser*)",
+       "Los alumnos son felices."
+      ],
+      [
+       "Waarom huil je?",
+       "¿Por qué lloras?"
+      ],
+      [
+       "Ik weet niet waar de sleutel is.",
+       "No sé dónde está la llave."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na de pagina ‘De verleden tijd’"
+}

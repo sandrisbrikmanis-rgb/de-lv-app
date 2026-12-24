@@ -1,0 +1,395 @@
+{
+ "id": "pageFalseFriends",
+ "title": "Misleidende woorden",
+ "subtitle": "carta, éxito, gimnasio",
+ "intro": "Sommige Spaanse woorden zien er bekend uit, maar betekenen iets anders. Hier staan de woorden waarbij je je makkelijk vergist.",
+ "sections": [
+  {
+   "title": "Ziet er bekend uit, betekent iets anders",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermana está en el gimnasio.",
+       "Mijn zus is in de sportschool. (niet op het gymnasium)"
+      ],
+      [
+       "El conductor abre la puerta.",
+       "De bestuurder opent de deur. (niet de conducteur)"
+      ],
+      [
+       "La película tiene mucho éxito.",
+       "De film heeft veel succes. (niet het Engelse *exit*, uitgang)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el autobús",
+       "de bus"
+      ],
+      [
+       "la película",
+       "de film"
+      ],
+      [
+       "el curso",
+       "de cursus"
+      ],
+      [
+       "la estación",
+       "het station"
+      ],
+      [
+       "el vestido",
+       "de jurk"
+      ],
+      [
+       "la tía",
+       "de tante"
+      ],
+      [
+       "sucio, sucia",
+       "vuil, vies"
+      ],
+      [
+       "comprar",
+       "kopen"
+      ],
+      [
+       "necesitar",
+       "nodig hebben"
+      ],
+      [
+       "buscar",
+       "zoeken"
+      ],
+      [
+       "estudiar",
+       "leren"
+      ],
+      [
+       "cerca de",
+       "dicht bij, in de buurt van"
+      ],
+      [
+       "el restaurante",
+       "het restaurant"
+      ],
+      [
+       "trae",
+       "brengt (hierheen)"
+      ],
+      [
+       "interesante",
+       "interessant"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lijkt op een Nederlands woord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la carta*",
+       "de brief",
+       "lijkt op ‘kaart’"
+      ],
+      [
+       "*el conductor*",
+       "de bestuurder (van een auto, een bus)",
+       "lijkt op ‘conducteur’, maar die controleert de kaartjes"
+      ],
+      [
+       "*la firma*",
+       "de handtekening",
+       "lijkt op ‘firma’; betekent soms ook een bedrijf"
+      ],
+      [
+       "*el gimnasio*",
+       "de sportschool, de gymzaal",
+       "lijkt op ‘gymnasium’"
+      ],
+      [
+       "*el instituto*",
+       "de middelbare school (in Spanje)",
+       "lijkt op ‘instituut’; betekent soms ook echt een instituut"
+      ],
+      [
+       "*la mermelada*",
+       "de jam",
+       "lijkt op ‘marmelade’, maar die is van citrusvruchten; *mermelada* is jam van alle soorten fruit"
+      ],
+      [
+       "*la novela*",
+       "de roman",
+       "lijkt op ‘novelle’"
+      ],
+      [
+       "*el profesor*",
+       "de leraar, ook de docent",
+       "lijkt op ‘professor’"
+      ],
+      [
+       "*asistir a*",
+       "bijwonen, aanwezig zijn bij",
+       "lijkt op ‘assisteren’"
+      ],
+      [
+       "*actualmente*",
+       "op dit moment, tegenwoordig",
+       "verwant met ‘actueel’; verwar het niet met het Engelse *actually* (eigenlijk)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito tu firma aquí.",
+       "Ik heb hier je handtekening nodig."
+      ],
+      [
+       "Mi hermano estudia en el instituto.",
+       "Mijn broer zit op de middelbare school."
+      ],
+      [
+       "Los niños comen pan con mermelada.",
+       "De kinderen eten brood met jam."
+      ],
+      [
+       "Leo una novela muy larga.",
+       "Ik lees een heel lange roman."
+      ],
+      [
+       "Luis asiste a un curso de español.",
+       "Luis volgt een cursus Spaans."
+      ],
+      [
+       "Actualmente vivimos en Riga.",
+       "Op dit moment wonen we in Riga."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lijkt op een Engels woord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*constipado*",
+       "verkouden",
+       "lijkt op *constipated* en op ‘geconstipeerd’ (verstopt)"
+      ],
+      [
+       "*embarazada*",
+       "zwanger",
+       "lijkt op *embarrassed* (verlegen, beschaamd)"
+      ],
+      [
+       "*el éxito*",
+       "het succes",
+       "lijkt op *exit* (uitgang)"
+      ],
+      [
+       "*largo*",
+       "lang",
+       "lijkt op *large* (groot); een lang persoon is *alto*"
+      ],
+      [
+       "*la librería*",
+       "de boekwinkel",
+       "lijkt op *library* (bibliotheek)"
+      ],
+      [
+       "*once*",
+       "elf",
+       "lijkt op *once* (één keer)"
+      ],
+      [
+       "*el pariente*",
+       "het familielid",
+       "lijkt op *parent* (vader of moeder)"
+      ],
+      [
+       "*la ropa*",
+       "de kleren",
+       "lijkt op *rope* (touw); in het Spaans enkelvoud: *la ropa está …*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo está constipado y se queda en casa.",
+       "Pablo is verkouden en blijft thuis."
+      ],
+      [
+       "Mi tía está embarazada.",
+       "Mijn tante is zwanger."
+      ],
+      [
+       "El vestido es muy largo.",
+       "De jurk is heel lang."
+      ],
+      [
+       "Compro libros en esta librería.",
+       "Ik koop boeken in deze boekwinkel."
+      ],
+      [
+       "Mis parientes viven en Sevilla.",
+       "Mijn familieleden wonen in Sevilla."
+      ],
+      [
+       "La ropa está en el armario.",
+       "De kleren liggen in de kast."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*constipado* zeg je in deze betekenis in Spanje. Overal begrijpt men ook *resfriado*."
+    }
+   ]
+  },
+  {
+   "title": "Hoe zeg je het dan wel?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "de kaart (landkaart, plattegrond)",
+       "*el mapa*"
+      ],
+      [
+       "de bankpas",
+       "*la tarjeta*"
+      ],
+      [
+       "de firma, het bedrijf",
+       "*la empresa*"
+      ],
+      [
+       "de bibliotheek",
+       "*la biblioteca*"
+      ],
+      [
+       "de uitgang",
+       "*la salida*"
+      ],
+      [
+       "groot",
+       "*grande*"
+      ],
+      [
+       "de ouders (vader en moeder)",
+       "*los padres*"
+      ],
+      [
+       "één keer",
+       "*una vez*"
+      ],
+      [
+       "eigenlijk, in werkelijkheid",
+       "*en realidad*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Busco la estación en el mapa.",
+       "Ik zoek het station op de kaart."
+      ],
+      [
+       "¿Dónde está la salida?",
+       "Waar is de uitgang?"
+      ],
+      [
+       "Mis padres trabajan en una empresa grande.",
+       "Mijn ouders werken in een groot bedrijf."
+      ],
+      [
+       "En realidad, no tengo tiempo.",
+       "Eigenlijk heb ik geen tijd."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pas op",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eén woord kan meerdere betekenissen hebben. In een restaurant is *la carta* wél de kaart, namelijk de menukaart: *¿Nos trae la carta?* — Brengt u ons de menukaart?"
+    },
+    {
+     "t": "text",
+     "s": "Toch betekenen veel internationale woorden gewoon wat je denkt: *el hotel, el restaurante, la música*. Lijkt een woord vreemd in de zin, zoek het dan op in het woordenboek."
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "De brief van grootvader is heel lang.",
+       "La carta del abuelo es muy larga."
+      ],
+      [
+       "Waar is je handtekening?",
+       "¿Dónde está tu firma?"
+      ],
+      [
+       "De bestuurder van de bus is ziek. (een man)",
+       "El conductor del autobús está enfermo."
+      ],
+      [
+       "Op dit moment werk ik op een school. (met *actualmente*)",
+       "Actualmente trabajo en una escuela."
+      ],
+      [
+       "De boekwinkel is dicht bij de bibliotheek.",
+       "La librería está cerca de la biblioteca."
+      ],
+      [
+       "María is zwanger.",
+       "María está embarazada."
+      ],
+      [
+       "De kleren zijn vuil.",
+       "La ropa está sucia."
+      ],
+      [
+       "Deze roman is interessant.",
+       "Esta novela es interesante."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na les 21"
+}
