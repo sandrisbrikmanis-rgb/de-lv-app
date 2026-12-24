@@ -1,0 +1,582 @@
+{
+ "id": "pagePastForms",
+ "title": "Vergaangenheet: Formen, déi sech änneren",
+ "subtitle": "pidió, durmió, leyó, trajo, resuelto",
+ "intro": "D’Vergaangenheetsforme *canté* an *he cantado* kenns du schonn. Bei e puer heefege Verben ännert sech do e Buschtaf oder d’Endung. Hei gesäis du, bei wéi engen a wéini.",
+ "sections": [
+  {
+   "title": "Kuerzen Iwwerbléck",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana pidió un café.",
+       "D’Ana huet e Kaffi bestallt."
+      ],
+      [
+       "El niño leyó el libro.",
+       "De Jong huet d’Buch gelies."
+      ],
+      [
+       "El abuelo trajo manzanas.",
+       "De Bopa huet Äppel matbruecht."
+      ],
+      [
+       "He resuelto el problema.",
+       "Ech hunn de Problem geléist."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "An den éischten zwee Sätz ännere sech nëmmen d’Forme fir *él / ella* a fir *ellos / ellas*. Am drëtte Saz ännert sech d’Form an all Persoun. Am véierte Saz ännert sech d’Form no *he, has, ha*."
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pedir",
+       "froen (ëm eppes), bestellen"
+      ],
+      [
+       "dormir",
+       "schlofen"
+      ],
+      [
+       "traer",
+       "bréngen, matbréngen"
+      ],
+      [
+       "conducir",
+       "fueren (Auto)"
+      ],
+      [
+       "el juego",
+       "d’Spill"
+      ],
+      [
+       "rápido",
+       "séier"
+      ],
+      [
+       "ayer",
+       "gëschter"
+      ],
+      [
+       "el café",
+       "de Kaffi"
+      ],
+      [
+       "el problema",
+       "de Problem"
+      ],
+      [
+       "el ruido",
+       "de Kaméidi, d’Geräisch"
+      ],
+      [
+       "la historia",
+       "d’Geschicht"
+      ],
+      [
+       "la noticia",
+       "d’Noriicht, d’Neiegkeet"
+      ],
+      [
+       "el paraguas",
+       "de Prabbeli"
+      ],
+      [
+       "traducir",
+       "iwwersetzen"
+      ],
+      [
+       "construir",
+       "bauen"
+      ],
+      [
+       "resolver",
+       "léisen"
+      ],
+      [
+       "morir",
+       "stierwen"
+      ],
+      [
+       "devolver",
+       "zeréckginn"
+      ],
+      [
+       "descubrir",
+       "entdecken"
+      ],
+      [
+       "mal",
+       "schlecht"
+      ],
+      [
+       "el vecino",
+       "den Noper"
+      ],
+      [
+       "los abuelos",
+       "d’Grousselteren"
+      ],
+      [
+       "tarde",
+       "spéit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*pidió*, *durmió*: Verben op *-ir*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ännert sech bei engem Verb op *-ir* am Present de Vokal (*pido*, *duermo*), da geschitt dat an der Vergaangenheetsform *canté* nëmme bei *él / ella* a bei *ellos / ellas*: *e* gëtt zu *i*, an *o* gëtt zu *u*. Déi aner Forme si reegelméisseg. Ausname si *venir* an *decir*: *vino*, *dijo*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*pedir*",
+      "*dormir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "pedí",
+       "dormí"
+      ],
+      [
+       "tú",
+       "pediste",
+       "dormiste"
+      ],
+      [
+       "él / ella",
+       "pidió",
+       "durmió"
+      ],
+      [
+       "nosotros",
+       "pedimos",
+       "dormimos"
+      ],
+      [
+       "vosotros",
+       "pedisteis",
+       "dormisteis"
+      ],
+      [
+       "ellos / ellas",
+       "pidieron",
+       "durmieron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "sentir → *sintió*, *sintieron*",
+       "hien huet gefillt, si hu gefillt"
+      ],
+      [
+       "preferir → *prefirió*, *prefirieron*",
+       "hien huet léiwer gehat, si hu léiwer gehat"
+      ],
+      [
+       "servir → *sirvió*, *sirvieron*",
+       "hien huet zerwéiert, si hunn zerwéiert"
+      ],
+      [
+       "vestirse → *se vistió*, *se vistieron*",
+       "hien huet sech ugedoen, si hu sech ugedoen"
+      ],
+      [
+       "morir → *murió*, *murieron*",
+       "hien ass gestuerwen, si si gestuerwen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer dormí bien, pero Ana durmió mal.",
+       "Gëschter hunn ech gutt geschlof, awer d’Ana huet schlecht geschlof."
+      ],
+      [
+       "Los niños pidieron agua.",
+       "D’Kanner hunn ëm Waasser gefrot."
+      ],
+      [
+       "El perro del vecino murió ayer.",
+       "Gëschter ass dem Noper säin Hond gestuerwen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cerré*, *conté*: Verben op *-ar* an *-er*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bei Verben op *-ar* an *-er* fält de Wiessel aus dem Present an der Vergaangenheetsform *canté* meeschtens ewech: *cierro*, awer *cerré*; *cuento*, awer *conté*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cerrar: *cierro* → *cerré*",
+       "ech maachen zou → ech hunn zougemaach"
+      ],
+      [
+       "contar: *cuento* → *conté*",
+       "ech erzielen → ech hunn erzielt"
+      ],
+      [
+       "volver: *vuelvo* → *volví*",
+       "ech kommen zeréck → ech sinn zeréckkomm"
+      ],
+      [
+       "perder: *pierdo* → *perdí*",
+       "ech verléieren (elo) → ech hu verluer (gëschter)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer cerré la ventana.",
+       "Gëschter hunn ech d’Fënster zougemaach."
+      ],
+      [
+       "La abuela contó una historia.",
+       "D’Bomi huet eng Geschicht erzielt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Déi heefegst Ausname si *tener*, *querer* a *poder*: *tuve*, *tuvo* — ech hat, hien hat; *quise*, *quiso* — ech wollt, hie wollt; *pude*, *pudo* — ech konnt, hie konnt."
+    }
+   ]
+  },
+  {
+   "title": "*leyó*, *oyó*: *y* tëschent Vokaler",
+   "b": [
+    {
+     "t": "text",
+     "s": "Stinn *-ió* an *-ieron* hannert engem Vokal, deen een ausschwätzt, da schreift een *y* amplaz *i*. Och dat geschitt nëmme bei *él / ella* a bei *ellos / ellas*. An deenen anere Formen hu *leer* an *oír* en Accent op dem *í*: *leíste*, *oíste*. *construir* huet an dëse Forme keen Accent: *construiste*; en Accent hunn nëmme *construí* a *construyó*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*leer*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "leí",
+       "oí"
+      ],
+      [
+       "tú",
+       "leíste",
+       "oíste"
+      ],
+      [
+       "él / ella",
+       "leyó",
+       "oyó"
+      ],
+      [
+       "nosotros",
+       "leímos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "leísteis",
+       "oísteis"
+      ],
+      [
+       "ellos / ellas",
+       "leyeron",
+       "oyeron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "creer → *creyó*, *creyeron*",
+       "hien huet gegleeft, si hu gegleeft"
+      ],
+      [
+       "caerse → *se cayó*, *se cayeron*",
+       "hien ass gefall, si si gefall"
+      ],
+      [
+       "construir → *construyó*, *construyeron*",
+       "hien huet gebaut, si hu gebaut"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los padres leyeron la carta.",
+       "D’Elteren hunn de Bréif gelies."
+      ],
+      [
+       "Pablo oyó un ruido en la cocina.",
+       "De Pablo huet an der Kichen e Geräisch héieren."
+      ],
+      [
+       "Mi abuelo construyó esta casa.",
+       "Mäi Bopa huet dëst Haus gebaut."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*traje*, *traduje*: Forme mat *j*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*traer*, *decir* an d’Verben op *-ducir* kréien an der Vergaangenheetsform *canté* e *j*, an zwar an all Persoun. Bei *ellos / ellas* ass d’Endung *-eron*, net *-ieron*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*traer*",
+      "*conducir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "traje",
+       "conduje"
+      ],
+      [
+       "tú",
+       "trajiste",
+       "condujiste"
+      ],
+      [
+       "él / ella",
+       "trajo",
+       "condujo"
+      ],
+      [
+       "nosotros",
+       "trajimos",
+       "condujimos"
+      ],
+      [
+       "vosotros",
+       "trajisteis",
+       "condujisteis"
+      ],
+      [
+       "ellos / ellas",
+       "trajeron",
+       "condujeron"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Um leschte Buschtaf steet hei keen Accent: *trajo*, *condujo*. Genee esou ass et bei *hizo*, *tuvo*, *vino*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los abuelos trajeron pan y leche.",
+       "D’Grousselteren hu Brout a Mëllech matbruecht."
+      ],
+      [
+       "Ayer conduje yo.",
+       "Gëschter souz ech um Steier."
+      ],
+      [
+       "Elena tradujo la carta.",
+       "D’Elena huet de Bréif iwwersat."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*muerto*, *resuelto*: no *he, has, ha*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Déi heefegst Ausnamen hues du schonn op der Säit „Vergaangenheet“ gesinn. Hei sinn nach e puer."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "morir → *muerto*",
+       "gestuerwen"
+      ],
+      [
+       "cubrir → *cubierto*",
+       "zougedeckt, bedeckt"
+      ],
+      [
+       "descubrir → *descubierto*",
+       "entdeckt"
+      ],
+      [
+       "resolver → *resuelto*",
+       "geléist"
+      ],
+      [
+       "devolver → *devuelto*",
+       "zeréckginn"
+      ],
+      [
+       "describir → *descrito*",
+       "beschriwwen"
+      ],
+      [
+       "leer → *leído*",
+       "gelies",
+       "mat Accent op dem *í*"
+      ],
+      [
+       "traer → *traído*",
+       "bruecht, matbruecht",
+       "mat Accent op dem *í*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Has devuelto el libro?",
+       "Hues du d’Buch zeréckginn?"
+      ],
+      [
+       "Hemos leído la noticia.",
+       "Mir hunn d’Noriicht gelies."
+      ],
+      [
+       "Ana ha traído el paraguas.",
+       "D’Ana huet de Prabbeli matbruecht."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ofgeleet Verben ännere sech wéi d’Grondverb",
+   "b": [
+    {
+     "t": "text",
+     "s": "Gesäis du an engem Verb en anert Verb, dat s du scho kenns, da passen deem seng Forme meeschtens och: *tener* → *tuvo*, dofir *mantener* → *mantuvo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "poner → *proponer*: *propuso*",
+       "virschloen: hien huet virgeschloen"
+      ],
+      [
+       "tener → *mantener*: *mantuvo*",
+       "erhalen, behalen: hien huet erhalen"
+      ],
+      [
+       "hacer → *deshacer*: *deshizo*",
+       "auserneenhuelen: hien huet auserneegeholl"
+      ],
+      [
+       "volver → *devolver*: *devolvió*",
+       "zeréckginn: hien huet zeréckginn"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis propuso un juego.",
+       "De Luis huet e Spill virgeschloen."
+      ],
+      [
+       "Ana devolvió la llave.",
+       "D’Ana huet de Schlëssel zeréckginn."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "D’Kanner hu schlecht geschlof. (gëschter)",
+       "Los niños durmieron mal."
+      ],
+      [
+       "Ech hunn ëm Brout gefrot. (gëschter; mat *pedir*)",
+       "Pedí pan."
+      ],
+      [
+       "D’María huet gëschter de Bréif gelies.",
+       "María leyó la carta ayer."
+      ],
+      [
+       "Gëschter hu si Äppel matbruecht.",
+       "Ayer trajeron manzanas."
+      ],
+      [
+       "Gëschter hunn ech eng Geschicht erzielt.",
+       "Ayer conté una historia."
+      ],
+      [
+       "De Bopa huet den Hond héieren. (gëschter)",
+       "El abuelo oyó al perro."
+      ],
+      [
+       "Hues du de Problem geléist? (elo, mat *has*)",
+       "¿Has resuelto el problema?"
+      ],
+      [
+       "D’Kanner hu sech séier ugedoen. (gëschter)",
+       "Los niños se vistieron rápido."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no der Säit „Vergaangenheet“"
+}

@@ -1,0 +1,407 @@
+{
+ "id": "pageWishPast",
+ "title": "Ech wollt, datt s du …",
+ "subtitle": "quería que vinieras, ojalá tuviera, como si",
+ "intro": "Op der Säit „Ech wëll, datt s du …“ hues du geléiert, *Quiero que vengas* ze soen. Geet et ëm d’Vergaangenheet oder wënschs du dir eppes, wat net esou ass, da brauchs du eng aner Form: *vinieras*.",
+ "sections": [
+  {
+   "title": "Kuerzen Iwwerbléck",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero que vengas.",
+       "Ech wëll, datt s du kënns."
+      ],
+      [
+       "Quería que vinieras.",
+       "Ech wollt, datt s du kéims."
+      ],
+      [
+       "¡Ojalá tuviera más tiempo!",
+       "Wann ech nëmme méi Zäit hätt!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*vengas* ass de Subjonctif am Present, *vinieras* de Subjonctif an der Vergaangenheet. Op Lëtzebuergesch steet am zweeten Deel dacks „géif“ + Grondform oder eng Form wéi „kéims“, „wier“, „hätt“, „wéisst“."
+    }
+   ]
+  },
+  {
+   "title": "Wierder",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "quería",
+       "ech wollt, hie wollt"
+      ],
+      [
+       "pidió",
+       "hien huet gefrot, hien huet gebieden"
+      ],
+      [
+       "esperaba",
+       "ech hu gehofft, hien huet gehofft"
+      ],
+      [
+       "era importante",
+       "et war wichteg"
+      ],
+      [
+       "el médico",
+       "den Dokter"
+      ],
+      [
+       "descansar",
+       "sech raschten"
+      ],
+      [
+       "el tiempo",
+       "d’Zäit"
+      ],
+      [
+       "más",
+       "méi"
+      ],
+      [
+       "la luz",
+       "d’Luucht"
+      ],
+      [
+       "apagar → *apagué*",
+       "ausmaachen → ech hunn ausgemaach"
+      ],
+      [
+       "el jefe",
+       "de Chef"
+      ],
+      [
+       "rico, rica",
+       "räich"
+      ],
+      [
+       "conocer",
+       "kennen"
+      ],
+      [
+       "ojalá",
+       "hoffentlech; wann … nëmmen"
+      ],
+      [
+       "cerca, más cerca",
+       "no, méi no"
+      ],
+      [
+       "solo, sola",
+       "eleng"
+      ],
+      [
+       "llover",
+       "reenen"
+      ],
+      [
+       "hace sol",
+       "d’Sonn schéngt"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wéi een d’Forme bilt",
+   "b": [
+    {
+     "t": "text",
+     "s": "Huel d’Vergaangenheetsform fir *ellos*, looss *-ron* ewech an hänk *-ra, -ras, -ra, -ramos, -rais, -ran* drun: *cantaron* → *cantara*, *comieron* → *comiera*. D’Forme fir *yo* a fir *él / ella* si gläich."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantara",
+       "comiera",
+       "viviera"
+      ],
+      [
+       "tú",
+       "cantaras",
+       "comieras",
+       "vivieras"
+      ],
+      [
+       "él / ella",
+       "cantara",
+       "comiera",
+       "viviera"
+      ],
+      [
+       "nosotros",
+       "cantáramos",
+       "comiéramos",
+       "viviéramos"
+      ],
+      [
+       "vosotros",
+       "cantarais",
+       "comierais",
+       "vivierais"
+      ],
+      [
+       "ellos / ellas",
+       "cantaran",
+       "comieran",
+       "vivieran"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Déi selwecht Reegel gëllt och fir déi onreegelméisseg Verben. Et gi keng Ausnamen, et muss een nëmmen d’Form fir *ellos* kennen. D’Form fir *nosotros* brauch en Accent."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser, ir*",
+      "*tener*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "fuera",
+       "tuviera",
+       "viniera"
+      ],
+      [
+       "tú",
+       "fueras",
+       "tuvieras",
+       "vinieras"
+      ],
+      [
+       "él / ella",
+       "fuera",
+       "tuviera",
+       "viniera"
+      ],
+      [
+       "nosotros",
+       "fuéramos",
+       "tuviéramos",
+       "viniéramos"
+      ],
+      [
+       "vosotros",
+       "fuerais",
+       "tuvierais",
+       "vinierais"
+      ],
+      [
+       "ellos / ellas",
+       "fueran",
+       "tuvieran",
+       "vinieran"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "estar: *estuvieron* → *estuviera*",
+       "sinn"
+      ],
+      [
+       "hacer: *hicieron* → *hiciera*",
+       "maachen"
+      ],
+      [
+       "poder: *pudieron* → *pudiera*",
+       "kënnen"
+      ],
+      [
+       "decir: *dijeron* → *dijera*",
+       "soen"
+      ],
+      [
+       "saber: *supieron* → *supiera*",
+       "wëssen"
+      ],
+      [
+       "dormir: *durmieron* → *durmiera*",
+       "schlofen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A Bicher gesäis du och Formen op *-se*: *cantase*, *tuviese*. Si heeschen d’selwecht. Beim Schwätze geet *-ra* duer."
+    }
+   ]
+  },
+  {
+   "title": "Ech wollt, datt …",
+   "b": [
+    {
+     "t": "text",
+     "s": "No deene selwechten Ausdréck, no deene *venga* steet (*querer que*, *pedir que*, *esperar que*, *es importante que*), seet een an der Vergaangenheet meeschtens *viniera*. Kuck op dat éischt Verb: *quiero* → *vengas*, *quería* → *vinieras*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quería que los niños durmieran.",
+       "D’Mamm wollt, datt d’Kanner géife schlofen."
+      ],
+      [
+       "Pablo me pidió que le ayudara.",
+       "De Pablo huet mech gebieden, him ze hëllefen."
+      ],
+      [
+       "El médico me aconsejó que descansara.",
+       "Den Dokter huet mir geroden, mech ze raschten."
+      ],
+      [
+       "Era importante que Ana lo supiera.",
+       "Et war wichteg, datt d’Ana dat wousst."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Genee esou ass et no *para que* an *antes de que*, wann een iwwer d’Vergaangenheet schwätzt:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Apagué la luz para que el niño durmiera.",
+       "Ech hunn d’Luucht ausgemaach, fir datt d’Kand schlofe konnt."
+      ],
+      [
+       "Llegamos a casa antes de que lloviera.",
+       "Mir sinn doheem ukomm, ier et ugefaangen huet ze reenen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡Ojalá tuviera!* — wann ech nëmmen … hätt!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mat *ojalá venga* hoffs du, datt et esou gëtt. Mat *ojalá viniera* sees du, datt et net esou ass oder kaum esou wäert ginn. Op Lëtzebuergesch seet een am éischte Fall „hoffentlech“, am zweete „wann … nëmmen“ mat „hätt“, „wier“ oder „géif“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga sol mañana!",
+       "Hoffentlech schéngt muer d’Sonn! (dat ass méiglech)"
+      ],
+      [
+       "¡Ojalá fuera rico!",
+       "Wann ech nëmme räich wier! (ech sinn et awer net)"
+      ],
+      [
+       "¡Ojalá la abuela viviera más cerca!",
+       "Wann d’Bomi nëmme méi no géif wunnen!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*como si* — wéi wann",
+   "b": [
+    {
+     "t": "text",
+     "s": "No *como si* benotzt een déi selwecht Form, och wann et ëm elo geet."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis habla como si fuera el jefe.",
+       "De Luis schwätzt, wéi wann hien de Chef wier."
+      ],
+      [
+       "Me saluda como si me conociera.",
+       "Hie gréisst mech, wéi wann hie mech géif kennen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Opgepasst",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wann déi selwecht Persoun béides mécht, geet och an der Vergaangenheet d’Grondform duer: *Quería venir.* — Ech wollt kommen."
+    },
+    {
+     "t": "text",
+     "s": "No *sabía que* (ech wousst, datt) a *vi que* (ech hu gesinn, datt) benotzt een dës Form net: *Sabía que Ana estaba en casa.* — Ech wousst, datt d’Ana doheem war."
+    }
+   ]
+  },
+  {
+   "title": "Iwwersetz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ech wollt, datt s du mir géifs hëllefen.",
+       "Quería que me ayudaras."
+      ],
+      [
+       "De Léierer wollt, datt mir géife léieren.",
+       "El profesor quería que estudiáramos."
+      ],
+      [
+       "Wann ech nëmmen en Hond hätt! (ech hunn awer keen)",
+       "¡Ojalá tuviera un perro!"
+      ],
+      [
+       "D’Ana séngt, wéi wann hatt eleng wier.",
+       "Ana canta como si estuviera sola."
+      ],
+      [
+       "Ech hunn d’Dier opgemaach, fir datt d’Kaz erausgoe konnt. (gëschter; mat *salir*)",
+       "Abrí la puerta para que saliera el gato."
+      ],
+      [
+       "Et war wichteg, datt s du kéims.",
+       "Era importante que vinieras."
+      ],
+      [
+       "Ech wollt sangen.",
+       "Quería cantar."
+      ],
+      [
+       "Wann ech dat nëmme wéisst! (ech weess et awer net)",
+       "¡Ojalá lo supiera!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommandéiert no de Säite „Vergaangenheet: Formen, déi sech änneren“, „Wann, fir datt, ier“ an „Zweiwel, Wënsch, Gefiller, ‚och wann‘“"
+}
