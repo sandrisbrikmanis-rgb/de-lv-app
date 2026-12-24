@@ -1,0 +1,343 @@
+{
+ "id": "pageWhenSoThat",
+ "title": "Quand, pour que, avant que",
+ "subtitle": "cuando, para que, antes de que",
+ "intro": "On emploie aussi le subjonctif après « quand » si l’on parle du futur, et après « pour que » et « avant que » si quelqu’un d’autre fait la deuxième action.",
+ "sections": [
+  {
+   "title": "En bref",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cuando*",
+       "quand",
+       "subjonctif, si cela n’est pas encore arrivé"
+      ],
+      [
+       "*para que*",
+       "pour que",
+       "subjonctif"
+      ],
+      [
+       "*antes de que*",
+       "avant que",
+       "subjonctif"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando llegues a casa, llámame.",
+       "Quand tu arriveras à la maison, appelle-moi."
+      ],
+      [
+       "Hablo despacio para que me entiendas.",
+       "Je parle lentement pour que tu me comprennes."
+      ],
+      [
+       "Vamos a casa antes de que llueva.",
+       "Allons à la maison avant qu’il pleuve."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cuando",
+       "quand"
+      ],
+      [
+       "para que",
+       "pour que"
+      ],
+      [
+       "antes de",
+       "avant de"
+      ],
+      [
+       "hasta que",
+       "jusqu’à ce que"
+      ],
+      [
+       "en cuanto",
+       "dès que"
+      ],
+      [
+       "el tiempo",
+       "le temps"
+      ],
+      [
+       "llámame",
+       "appelle-moi"
+      ],
+      [
+       "entender",
+       "comprendre"
+      ],
+      [
+       "llover",
+       "pleuvoir"
+      ],
+      [
+       "lavarse",
+       "se laver"
+      ],
+      [
+       "esperar",
+       "attendre"
+      ],
+      [
+       "encender la lámpara",
+       "allumer la lampe"
+      ],
+      [
+       "mañana",
+       "demain"
+      ],
+      [
+       "empezar",
+       "commencer"
+      ],
+      [
+       "terminar",
+       "terminer, finir"
+      ],
+      [
+       "vámonos",
+       "allons-nous-en"
+      ],
+      [
+       "escríbeme",
+       "écris-moi"
+      ],
+      [
+       "la música",
+       "la musique"
+      ],
+      [
+       "ir a dormir",
+       "aller dormir"
+      ],
+      [
+       "oír → oiga",
+       "entendre"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Les formes utiles ici",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*llegar*",
+      "*volver*",
+      "*poder*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "tú",
+       "llegues",
+       "vuelvas",
+       "puedas"
+      ],
+      [
+       "él / ella",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "nosotros",
+       "lleguemos",
+       "volvamos",
+       "podamos"
+      ],
+      [
+       "vosotros",
+       "lleguéis",
+       "volváis",
+       "podáis"
+      ],
+      [
+       "ellos / ellas",
+       "lleguen",
+       "vuelvan",
+       "puedan"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Les autres formes se trouvent à la page « Je veux que tu… »."
+    }
+   ]
+  },
+  {
+   "title": "*cuando* — quand",
+   "b": [
+    {
+     "t": "text",
+     "s": "Si quelque chose arrive d’habitude ou à chaque fois, on emploie le présent ordinaire après *cuando*. Si cela n’est pas encore arrivé, on emploie le subjonctif, alors que le français met le futur : « quand j’arriverai »."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando tengo tiempo, leo.",
+       "Quand j’ai le temps, je lis."
+      ],
+      [
+       "Cuando tenga tiempo, te ayudo.",
+       "Quand j’aurai le temps, je t’aiderai."
+      ],
+      [
+       "Cuando vuelva Pablo, comemos.",
+       "Quand Pablo reviendra, nous mangerons."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*en cuanto* (dès que) et *hasta que* (jusqu’à ce que) s’emploient de la même façon."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En cuanto llegue Ana, empezamos.",
+       "Dès qu’Ana arrivera, nous commencerons."
+      ],
+      [
+       "Espera aquí hasta que vuelva.",
+       "Attends ici jusqu’à ce que je revienne."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dans une question, *¿cuándo?* porte un accent, et on n’emploie pas cette forme après lui : *¿Cuándo vienes?* — Quand viens-tu ?"
+    }
+   ]
+  },
+  {
+   "title": "*para que* — pour que",
+   "b": [
+    {
+     "t": "text",
+     "s": "Une personne fait quelque chose pour qu’une autre puisse faire autre chose. Si une seule personne fait les deux actions, *para* + infinitif suffit."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Enciendo la lámpara para que puedas leer.",
+       "J’allume la lampe pour que tu puisses lire."
+      ],
+      [
+       "Enciendo la lámpara para leer.",
+       "J’allume la lampe pour lire."
+      ],
+      [
+       "Abro la puerta para que salga el gato.",
+       "J’ouvre la porte pour que le chat sorte."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*antes de que* — avant que",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ici aussi, comme en français : si la personne change, *antes de que* + subjonctif ; si c’est la même personne, *antes de* + infinitif."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cierra la ventana antes de que entre el gato.",
+       "Ferme la fenêtre avant que le chat entre."
+      ],
+      [
+       "Limpiamos la cocina antes de que vuelva mamá.",
+       "Nous nettoyons la cuisine avant que maman revienne."
+      ],
+      [
+       "Me lavo las manos antes de comer.",
+       "Je me lave les mains avant de manger."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Attention",
+   "b": [
+    {
+     "t": "text",
+     "s": "*cuando* et *si* se comportent différemment : après *si*, on garde le présent ordinaire. *Si tengo tiempo, te ayudo.* — Si j’ai le temps, je t’aiderai. *Cuando tenga tiempo, te ayudo.* — Quand j’aurai le temps, je t’aiderai."
+    }
+   ]
+  },
+  {
+   "title": "Traduis",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Quand tu seras à la maison, écris-moi.",
+       "Cuando estés en casa, escríbeme."
+      ],
+      [
+       "Quand je suis à la maison, j’écoute de la musique.",
+       "Cuando estoy en casa, escucho música."
+      ],
+      [
+       "Je te donne ce livre pour que tu étudies.",
+       "Te doy este libro para que estudies."
+      ],
+      [
+       "Allons-nous-en avant que le professeur arrive.",
+       "Vámonos antes de que llegue el profesor."
+      ],
+      [
+       "Dès que j’aurai terminé, je t’appellerai.",
+       "En cuanto termine, te llamo."
+      ],
+      [
+       "La grand-mère parle à voix haute pour que le grand-père l’entende.",
+       "La abuela habla en voz alta para que el abuelo la oiga."
+      ],
+      [
+       "Je ferme la porte avant d’aller dormir.",
+       "Cierro la puerta antes de ir a dormir."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Conseillé après la page « Je veux que tu… »"
+}

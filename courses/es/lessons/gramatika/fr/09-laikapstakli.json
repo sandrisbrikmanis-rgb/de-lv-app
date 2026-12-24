@@ -1,0 +1,389 @@
+{
+ "id": "pageWeather",
+ "title": "Le temps qu’il fait, la faim",
+ "subtitle": "hace frío, llueve, tengo hambre",
+ "intro": "Le français dit « il fait froid » et « j’ai faim ». L’espagnol fait de même : il n’emploie pas « être », mais *hace* (il fait) et *tengo* (j’ai).",
+ "sections": [
+  {
+   "title": "Trois façons de le dire",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "il fait froid",
+       "*hace* + nom : le temps qu’il fait"
+      ],
+      [
+       "*llueve*",
+       "il pleut",
+       "un seul mot suffit"
+      ],
+      [
+       "*tengo hambre*",
+       "j’ai faim",
+       "*tener* + nom : ce que ressent la personne"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy hace frío.",
+       "Aujourd’hui, il fait froid."
+      ],
+      [
+       "Llueve mucho.",
+       "Il pleut beaucoup."
+      ],
+      [
+       "Tengo hambre.",
+       "J’ai faim."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el frío",
+       "le froid"
+      ],
+      [
+       "el calor",
+       "la chaleur"
+      ],
+      [
+       "el sol",
+       "le soleil"
+      ],
+      [
+       "el viento",
+       "le vent"
+      ],
+      [
+       "el tiempo",
+       "le temps"
+      ],
+      [
+       "la niebla",
+       "le brouillard"
+      ],
+      [
+       "llover",
+       "pleuvoir",
+       "*llueve* — il pleut"
+      ],
+      [
+       "nevar",
+       "neiger",
+       "*nieva* — il neige"
+      ],
+      [
+       "el invierno",
+       "l’hiver"
+      ],
+      [
+       "la nube",
+       "le nuage"
+      ],
+      [
+       "el hambre",
+       "la faim (nom féminin)"
+      ],
+      [
+       "la sed",
+       "la soif"
+      ],
+      [
+       "el sueño",
+       "le sommeil"
+      ],
+      [
+       "el miedo",
+       "la peur"
+      ],
+      [
+       "la prisa",
+       "la hâte"
+      ],
+      [
+       "la razón",
+       "la raison ; le motif"
+      ],
+      [
+       "frío, fría",
+       "froid, froide"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hace* — le temps qu’il fait",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "il fait froid"
+      ],
+      [
+       "*hace calor*",
+       "il fait chaud"
+      ],
+      [
+       "*hace sol*",
+       "il y a du soleil"
+      ],
+      [
+       "*hace viento*",
+       "il y a du vent"
+      ],
+      [
+       "*hace buen tiempo*",
+       "il fait beau"
+      ],
+      [
+       "*hace mal tiempo*",
+       "il fait mauvais"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ici, la forme *hace* ne change pas. *bueno* et *malo* perdent leur -o devant *tiempo* : *buen tiempo*, *mal tiempo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué tiempo hace?",
+       "Quel temps fait-il ?"
+      ],
+      [
+       "En verano hace mucho calor.",
+       "En été, il fait très chaud."
+      ],
+      [
+       "Hoy hace sol, pero también hace viento.",
+       "Aujourd’hui, il y a du soleil, mais il y a aussi du vent."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*llueve*, *nieva*, *hay niebla*",
+   "b": [
+    {
+     "t": "text",
+     "s": "« Pleuvoir » se dit *llover*, « neiger » *nevar*. Pour le temps, on n’emploie qu’une forme : *llueve* (il pleut), *nieva* (il neige). Pour le brouillard et les nuages, on dit *hay*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llueve y los niños están en casa.",
+       "Il pleut et les enfants sont à la maison."
+      ],
+      [
+       "En enero nieva mucho.",
+       "En janvier, il neige beaucoup."
+      ],
+      [
+       "Hay niebla en el bosque.",
+       "Il y a du brouillard dans la forêt."
+      ],
+      [
+       "Hoy hay muchas nubes.",
+       "Aujourd’hui, il y a beaucoup de nuages."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*tengo hambre* — j’ai faim",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*tener hambre*",
+       "avoir faim"
+      ],
+      [
+       "*tener sed*",
+       "avoir soif"
+      ],
+      [
+       "*tener sueño*",
+       "avoir sommeil"
+      ],
+      [
+       "*tener frío*",
+       "avoir froid"
+      ],
+      [
+       "*tener calor*",
+       "avoir chaud"
+      ],
+      [
+       "*tener miedo*",
+       "avoir peur"
+      ],
+      [
+       "*tener prisa*",
+       "être pressé"
+      ],
+      [
+       "*tener razón*",
+       "avoir raison"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "On ne conjugue que *tener* : *tengo, tienes, tiene* … Le mot qui suit ne change pas : un homme, une femme et plusieurs personnes disent la même chose."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños tienen hambre.",
+       "Les enfants ont faim."
+      ],
+      [
+       "¿Tienes sed?",
+       "As-tu soif ?"
+      ],
+      [
+       "María tiene frío.",
+       "María a froid."
+      ],
+      [
+       "Tenemos prisa.",
+       "Nous sommes pressés."
+      ],
+      [
+       "Elena tiene razón.",
+       "Elena a raison."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "« Très » se dit ici *mucho* ou *mucha*, et non *muy*, car *frío*, *hambre*, *sed* sont des noms. Le français, lui, dit « très faim »."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mucho*",
+       "*frío, calor, sol, viento, sueño, miedo*"
+      ],
+      [
+       "*mucha*",
+       "*hambre, sed, prisa, razón*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo mucho sueño.",
+       "J’ai très sommeil."
+      ],
+      [
+       "Pablo tiene mucha sed.",
+       "Pablo a très soif."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Attention",
+   "b": [
+    {
+     "t": "text",
+     "s": "Comme le français, l’espagnol exprime « froid » de trois façons. Regarde qui a froid ou ce qui est froid :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En la montaña hace frío.",
+       "En montagne, il fait froid. (le temps)"
+      ],
+      [
+       "Tengo frío.",
+       "J’ai froid. (une personne ressent le froid)"
+      ],
+      [
+       "La sopa está fría.",
+       "La soupe est froide. (une chose)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Soy frío* ne signifie pas « j’ai froid » : on le dit d’une personne froide avec les autres."
+    }
+   ]
+  },
+  {
+   "title": "Traduis",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Aujourd’hui, il fait chaud.",
+       "Hoy hace calor."
+      ],
+      [
+       "En hiver, il fait très froid.",
+       "En invierno hace mucho frío."
+      ],
+      [
+       "Il pleut et il y a du vent.",
+       "Llueve y hace viento."
+      ],
+      [
+       "J’ai très faim.",
+       "Tengo mucha hambre."
+      ],
+      [
+       "Êtes-vous pressés ? (à plusieurs amis)",
+       "¿Tenéis prisa?"
+      ],
+      [
+       "Le grand-père a sommeil.",
+       "El abuelo tiene sueño."
+      ],
+      [
+       "Tu as raison.",
+       "Tienes razón."
+      ],
+      [
+       "L’eau est froide.",
+       "El agua está fría."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Conseillé après la leçon 20"
+}

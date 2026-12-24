@@ -1,0 +1,263 @@
+{
+ "id": "pageIf",
+ "title": "Si",
+ "subtitle": "si + tagadne",
+ "intro": "Avec *si*, on exprime une condition : si j’ai le temps, si tu veux, s’il pleut. Après *si*, on emploie le présent ordinaire, même si l’on parle du futur, comme en français.",
+ "sections": [
+  {
+   "title": "En bref",
+   "b": [
+    {
+     "t": "text",
+     "s": "*si* + présent, et dans l’autre partie : le présent, le futur ou l’impératif."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si quieres, te ayudo.",
+       "Si tu veux, je t’aide."
+      ],
+      [
+       "Si llueve, jugamos en casa.",
+       "S’il pleut, nous jouons à la maison."
+      ],
+      [
+       "Si tienes tiempo, ven.",
+       "Si tu as le temps, viens."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el tiempo",
+       "le temps"
+      ],
+      [
+       "llueve",
+       "il pleut"
+      ],
+      [
+       "hace frío",
+       "il fait froid"
+      ],
+      [
+       "mañana",
+       "demain"
+      ],
+      [
+       "el hambre",
+       "la faim"
+      ],
+      [
+       "tener hambre",
+       "avoir faim"
+      ],
+      [
+       "la sed",
+       "la soif"
+      ],
+      [
+       "tener sed",
+       "avoir soif"
+      ],
+      [
+       "tarde",
+       "tard"
+      ],
+      [
+       "llegar tarde",
+       "arriver en retard"
+      ],
+      [
+       "saber",
+       "savoir"
+      ],
+      [
+       "no sé",
+       "je ne sais pas"
+      ],
+      [
+       "entender (entiendo)",
+       "comprendre (je comprends)"
+      ],
+      [
+       "quédate",
+       "reste"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Après *si* : le présent, pas le futur",
+   "b": [
+    {
+     "t": "text",
+     "s": "On dit « s’il pleut », et non « s’il pleuvra ». L’espagnol fait de même : après *si*, on n’emploie pas le futur dans ces phrases."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "s’il pleut",
+       "*si llueve*"
+      ],
+      [
+       "si tu as le temps",
+       "*si tienes tiempo*"
+      ],
+      [
+       "s’ils viennent",
+       "*si vienen*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si mañana hace frío, no vamos al lago.",
+       "S’il fait froid demain, nous n’allons pas au lac."
+      ],
+      [
+       "Si estás enfermo, quédate en casa.",
+       "Si tu es malade, reste à la maison."
+      ],
+      [
+       "Puedes coger una manzana si tienes hambre.",
+       "Tu peux prendre une pomme si tu as faim."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Si la phrase commence par *si*, on met une virgule après cette partie. Si *si* est au milieu, on ne met généralement pas de virgule."
+    },
+    {
+     "t": "text",
+     "s": "Il s’agit ici de ce qui peut vraiment arriver. Une phrase comme « si j’avais une voiture » demande d’autres formes, que tu n’apprendras pas sur cette page."
+    }
+   ]
+  },
+  {
+   "title": "*por si* et *si no*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*por si* — au cas où. Après *por si*, on peut aussi mettre le présent ordinaire, alors que « au cas où » demande le conditionnel."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo el gorro por si hace frío.",
+       "Je prends mon bonnet au cas où il ferait froid."
+      ],
+      [
+       "Lleva agua por si tienes sed.",
+       "Emporte de l’eau au cas où tu aurais soif."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*si no* — sinon. On l’écrit en deux mots, contrairement au français. En un seul mot, *sino* signifie « mais » (pas ceci, mais cela)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si no quieres la sopa, come pan.",
+       "Si tu ne veux pas de soupe, mange du pain."
+      ],
+      [
+       "Corre; si no, llegamos tarde.",
+       "Cours, sinon nous arriverons en retard."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*si* — aussi après « je ne sais pas »",
+   "b": [
+    {
+     "t": "text",
+     "s": "Après « je ne sais pas », « demander » et d’autres verbes semblables, *si* introduit une question, comme « si » en français."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé si Ana está en casa.",
+       "Je ne sais pas si Ana est à la maison."
+      ],
+      [
+       "¿Sabes si hay pan?",
+       "Sais-tu s’il y a du pain ?"
+      ],
+      [
+       "El profesor pregunta si entendemos el libro.",
+       "Le professeur demande si nous comprenons le livre."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dans une question ordinaire, l’espagnol n’a pas d’équivalent de « est-ce que » : *¿Vienes?* — Est-ce que tu viens ?"
+    },
+    {
+     "t": "text",
+     "s": "Attention à l’accent : *sí* — oui, *si* — si (condition ou question indirecte)."
+    }
+   ]
+  },
+  {
+   "title": "Traduis",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Si tu veux, tu peux venir avec moi.",
+       "Si quieres, puedes venir conmigo."
+      ],
+      [
+       "S’il pleut demain, je reste à la maison.",
+       "Si mañana llueve, me quedo en casa."
+      ],
+      [
+       "Si j’ai le temps, je t’écris une lettre.",
+       "Si tengo tiempo, te escribo una carta."
+      ],
+      [
+       "Ouvre la fenêtre si tu peux.",
+       "Abre la ventana si puedes."
+      ],
+      [
+       "Je ne sais pas si Pablo vient aujourd’hui.",
+       "No sé si Pablo viene hoy."
+      ],
+      [
+       "Je prends de l’eau au cas où les enfants auraient soif.",
+       "Cojo agua por si los niños tienen sed."
+      ],
+      [
+       "Si tu ne comprends pas, demande au professeur.",
+       "Si no entiendes, pregunta al profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Conseillé après la leçon 21"
+}

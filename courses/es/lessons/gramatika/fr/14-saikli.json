@@ -1,0 +1,363 @@
+{
+ "id": "pageConnectors",
+ "title": "Les conjonctions",
+ "subtitle": "por eso, como, aunque, sino",
+ "intro": "Les conjonctions relient des mots et des phrases. Tu connais déjà *y*, *o*, *pero* et *porque*. En voici d’autres, que l’on emploie très souvent.",
+ "sections": [
+  {
+   "title": "En bref",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por eso*",
+       "c’est pourquoi, donc"
+      ],
+      [
+       "*como*",
+       "comme, puisque",
+       "au début de la phrase"
+      ],
+      [
+       "*aunque*",
+       "bien que"
+      ],
+      [
+       "*en cambio*",
+       "en revanche"
+      ],
+      [
+       "*ni… ni*",
+       "ni… ni"
+      ],
+      [
+       "*no…, sino*",
+       "pas…, mais"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Estoy enfermo, por eso no trabajo.",
+       "Je suis malade, c’est pourquoi je ne travaille pas."
+      ],
+      [
+       "Aunque estoy enfermo, trabajo.",
+       "Bien que je sois malade, je travaille."
+      ],
+      [
+       "No tengo ni perro ni gato.",
+       "Je n’ai ni chien ni chat."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hace frío",
+       "il fait froid"
+      ],
+      [
+       "el tiempo",
+       "le temps"
+      ],
+      [
+       "el dinero",
+       "l’argent"
+      ],
+      [
+       "caro",
+       "cher"
+      ],
+      [
+       "barato",
+       "bon marché, pas cher"
+      ],
+      [
+       "nuevo",
+       "neuf, nouveau (pour les choses)"
+      ],
+      [
+       "cansado",
+       "fatigué"
+      ],
+      [
+       "la bici",
+       "le vélo"
+      ],
+      [
+       "ir en bici",
+       "aller à vélo"
+      ],
+      [
+       "el té",
+       "le thé"
+      ],
+      [
+       "el café",
+       "le café"
+      ],
+      [
+       "beber",
+       "boire"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "La cause : *por eso* et *como*",
+   "b": [
+    {
+     "t": "text",
+     "s": "On peut dire la même idée de trois façons. Après *por eso* vient la conséquence, mais après *como* et *porque* vient la cause."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace frío, por eso cierro la ventana.",
+       "Il fait froid, c’est pourquoi je ferme la fenêtre."
+      ],
+      [
+       "Como hace frío, cierro la ventana.",
+       "Comme il fait froid, je ferme la fenêtre."
+      ],
+      [
+       "Cierro la ventana porque hace frío.",
+       "Je ferme la fenêtre parce qu’il fait froid."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Quand *como* exprime la cause, on dit la cause en premier, comme avec « comme » en français. Si la cause est à la fin de la phrase, on emploie *porque*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Como no tengo coche, voy en bici.",
+       "Comme je n’ai pas de voiture, je vais à vélo."
+      ],
+      [
+       "Ana quiere avanzar, por eso estudia mucho.",
+       "Ana veut progresser, c’est pourquoi elle étudie beaucoup."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sans accent, *como* sert aussi à comparer : *tan alto como yo* — aussi grand que moi. Dans une question, on écrit l’accent : *¿Cómo estás?* — Comment vas-tu ?"
+    }
+   ]
+  },
+  {
+   "title": "L’opposition : *aunque* et *en cambio*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Après *aunque* (bien que), on emploie ici le présent ordinaire, car il s’agit d’un fait réel ; le français, lui, met le subjonctif après « bien que ». La partie avec *aunque* peut se trouver au début ou à la fin de la phrase."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque la casa es pequeña, nos gusta mucho.",
+       "Bien que la maison soit petite, elle nous plaît beaucoup."
+      ],
+      [
+       "Luis juega en el patio aunque hace frío.",
+       "Luis joue dans la cour bien qu’il fasse froid."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*aunque* peut aussi signifier « même si », et le verbe a alors souvent une autre forme. C’est le sujet de la page « Doute, souhait, sentiments »."
+    },
+    {
+     "t": "text",
+     "s": "*en cambio* oppose deux personnes ou deux choses. On le met entre virgules, souvent après ce que l’on compare."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano es alto; yo, en cambio, soy bajo.",
+       "Mon frère est grand ; moi, en revanche, je suis petit."
+      ],
+      [
+       "El coche es caro; la bici, en cambio, es barata.",
+       "La voiture est chère ; le vélo, en revanche, est bon marché."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ni… ni* — ni… ni",
+   "b": [
+    {
+     "t": "text",
+     "s": "Si *ni… ni* est après le verbe, il faut *no* devant le verbe. Si la phrase commence par *ni*, on ne met pas *no*, alors que le français garde « ne »."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo ni tiempo ni dinero.",
+       "Je n’ai ni temps ni argent."
+      ],
+      [
+       "Hoy no quiero ni leer ni escribir.",
+       "Aujourd’hui, je ne veux ni lire ni écrire."
+      ],
+      [
+       "Ni Ana ni Pablo tienen coche.",
+       "Ni Ana ni Pablo n’ont de voiture."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sino* ou *pero* ?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Les deux se traduisent par « mais ». On emploie *sino* après une négation, quand la deuxième partie corrige la première : pas ceci, mais cela. *pero* ne corrige rien, il ajoute seulement quelque chose."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lápiz no es rojo, sino azul.",
+       "Le crayon n’est pas rouge, mais bleu."
+      ],
+      [
+       "No es mi hermana, sino mi prima.",
+       "Ce n’est pas ma sœur, mais ma cousine."
+      ],
+      [
+       "El lápiz no es nuevo, pero escribe bien.",
+       "Le crayon n’est pas neuf, mais il écrit bien."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Si « mais » est suivi d’un autre verbe conjugué, on dit *sino que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo no lee, sino que dibuja.",
+       "Pablo ne lit pas, il dessine."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*y* → *e*, *o* → *u*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Deux sons identiques côte à côte sont difficiles à prononcer. C’est pourquoi *y* devient *e* si le mot suivant commence par le son i (*i-* ou *hi-*), et *o* devient *u* s’il commence par le son o (*o-* ou *ho-*)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "padre *e* hijo",
+       "père et fils"
+      ],
+      [
+       "Ana *e* Inés",
+       "Ana et Inés"
+      ],
+      [
+       "siete *u* ocho",
+       "sept ou huit"
+      ],
+      [
+       "mujer *u* hombre",
+       "femme ou homme"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo e Inés cantan juntos.",
+       "Pablo et Inés chantent ensemble."
+      ],
+      [
+       "El niño tiene siete u ocho años.",
+       "Le garçon a sept ou huit ans."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Devant *hie-*, on garde *y*, car le mot commence par le son y de « yaourt » : *agua y hielo* — de l’eau et de la glace."
+    }
+   ]
+  },
+  {
+   "title": "Traduis",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Je n’ai pas le temps, c’est pourquoi je ne joue pas.",
+       "No tengo tiempo, por eso no juego."
+      ],
+      [
+       "Comme je suis fatigué, je reste à la maison.",
+       "Como estoy cansado, me quedo en casa."
+      ],
+      [
+       "Bien que la soupe soit bonne, l’enfant ne la mange pas.",
+       "Aunque la sopa está buena, el niño no la come."
+      ],
+      [
+       "Je ne bois ni thé ni café.",
+       "No bebo ni té ni café."
+      ],
+      [
+       "Ce n’est pas un chien, mais un loup.",
+       "No es un perro, sino un lobo."
+      ],
+      [
+       "Ana étudie beaucoup ; Luis, en revanche, est paresseux.",
+       "Ana estudia mucho; Luis, en cambio, es perezoso."
+      ],
+      [
+       "María et Isabel travaillent dans le jardin.",
+       "María e Isabel trabajan en el jardín."
+      ],
+      [
+       "La maison n’est pas grande, mais elle est lumineuse.",
+       "La casa no es grande, pero es luminosa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Conseillé après la leçon 21"
+}

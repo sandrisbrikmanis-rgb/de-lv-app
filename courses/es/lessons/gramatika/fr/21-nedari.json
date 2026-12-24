@@ -1,0 +1,372 @@
+{
+ "id": "pageDont",
+ "title": "Ne fais pas ça !",
+ "subtitle": "no comas, no te sientes, no lo hagas",
+ "intro": "Pour interdire quelque chose, il ne suffit pas d’ajouter « no » : en espagnol, le verbe change aussi, alors que le français garde la même forme (« mange ! », « ne mange pas ! »).",
+ "sections": [
+  {
+   "title": "Une autre forme que « fais-le ! »",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tu connais déjà l’impératif *come* (mange !). Mais « ne mange pas ! » ne se dit pas *no come* : on dit *no comas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Come la sopa!",
+       "Mange la soupe !"
+      ],
+      [
+       "¡No comas las bayas!",
+       "Ne mange pas les baies !"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Les formes sont celles de la page « Je veux que tu… ». On peut aussi les retenir ainsi : prends l’impératif de politesse (leçon 7) et ajoute *-s*. *cante* → *no cantes*, *abra* → *no abras*."
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "gritar",
+       "crier"
+      ],
+      [
+       "tocar",
+       "toucher"
+      ],
+      [
+       "esperar",
+       "attendre"
+      ],
+      [
+       "olvidar",
+       "oublier"
+      ],
+      [
+       "preocuparse",
+       "s’inquiéter"
+      ],
+      [
+       "fumar",
+       "fumer"
+      ],
+      [
+       "nada",
+       "rien"
+      ],
+      [
+       "sin",
+       "sans"
+      ],
+      [
+       "todavía",
+       "encore, toujours"
+      ],
+      [
+       "por favor",
+       "s’il te plaît, s’il vous plaît"
+      ],
+      [
+       "triste",
+       "triste"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Comment la former",
+   "b": [
+    {
+     "t": "text",
+     "s": "Les verbes en *-ar* ont *e* dans la terminaison, et les verbes en *-er* et en *-ir* ont *a*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*canta* → *no cantes*",
+       "chante ! → ne chante pas !"
+      ],
+      [
+       "*come* → *no comas*",
+       "mange ! → ne mange pas !"
+      ],
+      [
+       "*abre* → *no abras*",
+       "ouvre ! → n’ouvre pas !"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "La terminaison montre à qui l’on s’adresse :"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*no cantes*, *no comas*, *no abras*",
+       "ne chante pas, ne mange pas, n’ouvre pas",
+       "tú — à un ami"
+      ],
+      [
+       "*no cantéis*, *no comáis*, *no abráis*",
+       "ne chantez pas, ne mangez pas, n’ouvrez pas",
+       "vosotros — à plusieurs amis"
+      ],
+      [
+       "*no cante*, *no coma*, *no abra*",
+       "ne chantez pas, ne mangez pas, n’ouvrez pas",
+       "usted — à une personne, politesse"
+      ],
+      [
+       "*no canten*, *no coman*, *no abran*",
+       "ne chantez pas, ne mangez pas, n’ouvrez pas",
+       "ustedes — à plusieurs personnes, politesse"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No cantes ahora.",
+       "Ne chante pas maintenant !"
+      ],
+      [
+       "No abráis la ventana.",
+       "N’ouvrez pas la fenêtre ! (à plusieurs amis)"
+      ],
+      [
+       "Señora García, no abra la puerta.",
+       "Madame García, n’ouvrez pas la porte !"
+      ],
+      [
+       "No griten, por favor.",
+       "Ne criez pas, s’il vous plaît ! (politesse, à plusieurs personnes)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Avec *usted* et *ustedes*, la forme est la même qu’à l’impératif ordinaire : *abra* — *no abra*. Au Mexique, on ne dit pas *vosotros* : même à des amis, on dit *no canten*."
+    }
+   ]
+  },
+  {
+   "title": "Les irréguliers fréquents",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pour beaucoup d’entre eux, la forme *yo* aide : *hago* → *no hagas*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer (*hago*) → *no hagas*",
+       "ne fais pas"
+      ],
+      [
+       "decir (*digo*) → *no digas*",
+       "ne dis pas"
+      ],
+      [
+       "salir (*salgo*) → *no salgas*",
+       "ne sors pas"
+      ],
+      [
+       "venir (*vengo*) → *no vengas*",
+       "ne viens pas"
+      ],
+      [
+       "poner (*pongo*) → *no pongas*",
+       "ne mets pas, ne pose pas"
+      ],
+      [
+       "cerrar (*cierro*) → *no cierres*",
+       "ne ferme pas"
+      ],
+      [
+       "ir → *no vayas*",
+       "ne va pas"
+      ],
+      [
+       "ser → *no seas*",
+       "ne sois pas",
+       "comment tu es : *no seas perezoso*"
+      ],
+      [
+       "estar → *no estés*",
+       "ne sois pas",
+       "comment tu te sens : *no estés triste*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Parfois, une lettre change pour que le son reste le même : *tocar* → *no toques*, *jugar* → *no juegues*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salgas sin el gorro.",
+       "Ne sors pas sans ton bonnet !"
+      ],
+      [
+       "No digas nada.",
+       "Ne dis rien !"
+      ],
+      [
+       "No vayas al bosque de noche.",
+       "Ne va pas dans la forêt la nuit !"
+      ],
+      [
+       "No seas perezoso.",
+       "Ne sois pas paresseux !"
+      ],
+      [
+       "No toques el cuchillo.",
+       "Ne touche pas le couteau !"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Où placer *me, te, lo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "À l’impératif ordinaire, ces petits mots s’écrivent à la fin, attachés au verbe, sans trait d’union. À la forme négative, ils sont séparés, entre *no* et le verbe."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siéntate* → *no te sientes*",
+       "assieds-toi ! → ne t’assieds pas !"
+      ],
+      [
+       "*sentaos* → *no os sentéis*",
+       "asseyez-vous ! → ne vous asseyez pas ! (à plusieurs amis)"
+      ],
+      [
+       "*siéntese* → *no se siente*",
+       "asseyez-vous ! → ne vous asseyez pas ! (politesse, à une personne)"
+      ],
+      [
+       "*ayúdame* → *no me ayudes*",
+       "aide-moi ! → ne m’aide pas !"
+      ],
+      [
+       "*hazlo* → *no lo hagas*",
+       "fais-le ! → ne le fais pas !"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No te levantes.",
+       "Ne te lève pas !"
+      ],
+      [
+       "No me esperes.",
+       "Ne m’attends pas !"
+      ],
+      [
+       "No os sentéis en el suelo.",
+       "Ne vous asseyez pas par terre ! (à plusieurs amis)"
+      ],
+      [
+       "No lo abras todavía.",
+       "Ne l’ouvre pas encore !"
+      ],
+      [
+       "No te preocupes.",
+       "Ne t’inquiète pas !"
+      ],
+      [
+       "Señora García, no se preocupe.",
+       "Madame García, ne vous inquiétez pas !"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "S’il y a deux petits mots, on dit d’abord à qui, puis quoi : *No me lo digas.* — Ne me le dis pas !"
+    }
+   ]
+  },
+  {
+   "title": "Attention",
+   "b": [
+    {
+     "t": "text",
+     "s": "*No canta.* n’est pas un ordre. Cela signifie « il ne chante pas » ou « elle ne chante pas ». « Ne chante pas ! » se dit *No cantes.*"
+    },
+    {
+     "t": "text",
+     "s": "Sur les panneaux destinés à tous, on emploie souvent l’infinitif, comme en français : *No tocar.* — Ne pas toucher. *No fumar.* — Ne pas fumer."
+    }
+   ]
+  },
+  {
+   "title": "Traduis",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ne mange pas maintenant !",
+       "No comas ahora."
+      ],
+      [
+       "N’ouvre pas la fenêtre !",
+       "No abras la ventana."
+      ],
+      [
+       "Ne parlez pas ! (à plusieurs amis)",
+       "No habléis."
+      ],
+      [
+       "Ne t’assieds pas sur la table !",
+       "No te sientes en la mesa."
+      ],
+      [
+       "Ne crie pas !",
+       "No grites."
+      ],
+      [
+       "Ne le fais pas !",
+       "No lo hagas."
+      ],
+      [
+       "Madame García, ne venez pas aujourd’hui !",
+       "Señora García, no venga hoy."
+      ],
+      [
+       "N’oublie pas les clés !",
+       "No olvides las llaves."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Conseillé après la page « Je veux que tu… »"
+}

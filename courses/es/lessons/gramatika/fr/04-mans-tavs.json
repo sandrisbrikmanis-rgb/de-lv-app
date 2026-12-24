@@ -1,0 +1,363 @@
+{
+ "id": "pagePossessives",
+ "title": "Mon, ton, son",
+ "subtitle": "mi, tu, su, mío",
+ "intro": "Les possessifs montrent à qui appartient quelque chose. L’espagnol a une forme courte, devant le nom, et une forme longue, qui peut s’employer seule.",
+ "sections": [
+  {
+   "title": "La forme courte et la forme longue",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mi libro*",
+       "mon livre",
+       "forme courte : devant le nom"
+      ],
+      [
+       "*El libro es mío.*",
+       "Le livre est à moi.",
+       "forme longue : aucun nom ne la suit"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano vive en Riga.",
+       "Mon frère vit à Riga."
+      ],
+      [
+       "¿Dónde está tu mochila?",
+       "Où est ton cartable ?"
+      ],
+      [
+       "Este bolígrafo es mío.",
+       "Ce stylo est à moi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "los padres",
+       "les parents"
+      ],
+      [
+       "el abrigo",
+       "le manteau"
+      ],
+      [
+       "el paraguas",
+       "le parapluie"
+      ],
+      [
+       "las gafas",
+       "les lunettes"
+      ],
+      [
+       "la maleta",
+       "la valise"
+      ],
+      [
+       "el vecino, la vecina",
+       "le voisin, la voisine"
+      ],
+      [
+       "el nombre",
+       "le nom, le prénom"
+      ],
+      [
+       "nuevo, nueva",
+       "nouveau, nouvelle ; neuf, neuve"
+      ],
+      [
+       "simpático, simpática",
+       "sympathique, gentil, gentille"
+      ],
+      [
+       "¿de quién?",
+       "à qui ? (appartenance)"
+      ],
+      [
+       "¿cuál?",
+       "lequel ?, laquelle ?, quel ?"
+      ],
+      [
+       "los hijos",
+       "les enfants (fils et filles) ; aussi les fils"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mi, tu, su* — devant le nom",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "une seule chose",
+      "plusieurs choses"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mi",
+       "mis"
+      ],
+      [
+       "tú",
+       "tu",
+       "tus"
+      ],
+      [
+       "él / ella",
+       "su",
+       "sus"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "su",
+       "sus"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "La terminaison *-s* montre qu’il y a plusieurs choses, et non plusieurs propriétaires : *su libro* — son livre ou leur livre, *sus libros* — ses livres ou leurs livres."
+    },
+    {
+     "t": "text",
+     "s": "Seuls *nuestro* et *vuestro* changent selon le genre, et ils s’accordent avec la chose : *nuestro coche*, *nuestra casa*. *mi* vaut donc pour « mon » et pour « ma ». On ne met pas d’article devant : *mi casa*, et non *la mi casa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mis padres trabajan mucho.",
+       "Mes parents travaillent beaucoup."
+      ],
+      [
+       "Tus amigos son muy simpáticos.",
+       "Tes amis sont très sympathiques."
+      ],
+      [
+       "Nuestra casa es pequeña.",
+       "Notre maison est petite."
+      ],
+      [
+       "¿Vuestros hijos van a la escuela?",
+       "Vos enfants vont-ils à l’école ? (à plusieurs amis)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Au Mexique, on n’emploie pas *vosotros* ; au lieu de *vuestro*, on y dit donc *su*."
+    }
+   ]
+  },
+  {
+   "title": "*su* — son, leur ou votre",
+   "b": [
+    {
+     "t": "text",
+     "s": "*su* peut avoir beaucoup de sens : son, sa, leur, votre. En général, c’est la conversation qui l’éclaire. Pour être plus clair, on dit *de él, de ella, de ellos, de usted* ou on nomme la personne."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Señora García, ¿es este su abrigo?",
+       "Madame García, est-ce votre manteau ?"
+      ],
+      [
+       "Luis y Ana viven aquí. La casa es de ella.",
+       "Luis et Ana vivent ici. La maison est à elle."
+      ],
+      [
+       "El coche de Pablo es nuevo.",
+       "La voiture de Pablo est neuve."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mío, tuyo, suyo* — sans nom après",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "une seule chose",
+      "plusieurs choses"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mío, mía",
+       "míos, mías"
+      ],
+      [
+       "tú",
+       "tuyo, tuya",
+       "tuyos, tuyas"
+      ],
+      [
+       "él / ella",
+       "suyo, suya",
+       "suyos, suyas"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "suyo, suya",
+       "suyos, suyas"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ces formes s’accordent avec la chose en genre et en nombre : *el abrigo es mío*, *la maleta es mía*, *las gafas son mías*. Après *ser*, on ne met généralement pas d’article ; le français dit ici « à moi, à toi »."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Es tuyo este paraguas?",
+       "Ce parapluie est-il à toi ?"
+      ],
+      [
+       "Estas llaves no son mías.",
+       "Ces clés ne sont pas à moi."
+      ],
+      [
+       "Mi coche es rojo y el tuyo es azul.",
+       "Ma voiture est rouge et la tienne est bleue."
+      ],
+      [
+       "Elena es amiga mía.",
+       "Elena est une amie à moi. (une de mes amies)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Avec l’article, cela signifie « le mien, le tien » : *el mío, la mía, los tuyos*. On peut aussi mettre la forme longue après un nom : *un amigo mío* — un ami à moi."
+    }
+   ]
+  },
+  {
+   "title": "À qui est-ce ?",
+   "b": [
+    {
+     "t": "text",
+     "s": "On demande *¿De quién es …?* s’il y a une seule chose, et *¿De quién son …?* s’il y en a plusieurs. On répond *Es de* + la personne, ou *Es mío*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿De quién es este abrigo? — Es de mi hermana.",
+       "À qui est ce manteau ? — Il est à ma sœur."
+      ],
+      [
+       "¿De quién son estas gafas? — Son mías.",
+       "À qui sont ces lunettes ? — Elles sont à moi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Attention",
+   "b": [
+    {
+     "t": "text",
+     "s": "On choisit *mi, tu, su* selon le possesseur : *Busco mi libro.* — Je cherche mon livre. *Pablo busca su libro.* — Pablo cherche son livre. Comme « son », *su* ne dit pas s’il s’agit du livre de Pablo ou de celui de quelqu’un d’autre : c’est la conversation qui l’éclaire."
+    },
+    {
+     "t": "text",
+     "s": "Pour les parties du corps, on emploie souvent l’article, et non *mi*, comme en français : *Levanto la mano.* — Je lève la main. C’est aussi le cas pour les vêtements que l’on porte, alors que le français dit plutôt « mon, ton »."
+    },
+    {
+     "t": "text",
+     "s": "L’accent change le sens : *tu* — ton, ta, *tú* — tu ; *mi* — mon, ma, *mí* — moi (après une préposition : *para mí*)."
+    }
+   ]
+  },
+  {
+   "title": "Traduis",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ma sœur travaille dans une école.",
+       "Mi hermana trabaja en una escuela."
+      ],
+      [
+       "Où sont tes clés ?",
+       "¿Dónde están tus llaves?"
+      ],
+      [
+       "Nos voisins sont sympathiques.",
+       "Nuestros vecinos son simpáticos."
+      ],
+      [
+       "Quel est ton prénom ?",
+       "¿Cuál es tu nombre?"
+      ],
+      [
+       "Cette valise n’est pas à moi.",
+       "Esta maleta no es mía."
+      ],
+      [
+       "À qui est ce cartable ?",
+       "¿De quién es esta mochila?"
+      ],
+      [
+       "C’est le cartable de Pablo.",
+       "Es la mochila de Pablo."
+      ],
+      [
+       "María écrit à sa mère.",
+       "María le escribe a su madre."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Conseillé après la leçon 20"
+}

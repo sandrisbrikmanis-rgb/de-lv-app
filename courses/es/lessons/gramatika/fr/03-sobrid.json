@@ -1,0 +1,333 @@
+{
+ "id": "pageNow",
+ "title": "Ce qui se passe en ce moment",
+ "subtitle": "estoy cantando",
+ "intro": "En français, « je chante » peut vouloir dire « en ce moment » ou « en général ». L’espagnol a une forme spéciale pour ce qui se passe en ce moment ; elle ressemble à « je suis en train de chanter », mais elle est bien plus fréquente.",
+ "sections": [
+  {
+   "title": "*estoy cantando* — je suis en train de chanter",
+   "b": [
+    {
+     "t": "text",
+     "s": "*estar* + la forme en *-ndo* montre que l’action est en cours : elle a commencé et n’est pas encore terminée."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué estás haciendo?",
+       "Que fais-tu ? (en ce moment)"
+      ],
+      [
+       "Estoy escribiendo una carta.",
+       "Je suis en train d’écrire une lettre."
+      ],
+      [
+       "Los niños están jugando en el jardín.",
+       "Les enfants jouent dans le jardin."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ahora",
+       "maintenant"
+      ],
+      [
+       "ahora mismo",
+       "en ce moment même, tout de suite"
+      ],
+      [
+       "todavía",
+       "encore, toujours"
+      ],
+      [
+       "el bebé",
+       "le bébé"
+      ],
+      [
+       "las gafas",
+       "les lunettes"
+      ],
+      [
+       "la cena",
+       "le dîner"
+      ],
+      [
+       "dormir",
+       "dormir"
+      ],
+      [
+       "llorar",
+       "pleurer"
+      ],
+      [
+       "llover",
+       "pleuvoir"
+      ],
+      [
+       "cocinar",
+       "cuisiner, faire à manger"
+      ],
+      [
+       "buscar",
+       "chercher"
+      ],
+      [
+       "esperar",
+       "attendre"
+      ],
+      [
+       "mis",
+       "mes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Comment la former ?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Prends *estar* au présent et ajoute le deuxième mot : *-ar* → *-ando*, *-er* et *-ir* → *-iendo*. Le deuxième mot ne change ni selon la personne ni selon le genre."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*estar*",
+      "*cantar*",
+      "*comer*",
+      "*escribir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estoy",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "tú",
+       "estás",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "él / ella",
+       "está",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "nosotros",
+       "estamos",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "vosotros",
+       "estáis",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "ellos / ellas",
+       "están",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dans certains mots, la voyelle change : e → i, o → u. Quand *-iendo* se trouverait après une voyelle, on écrit *-yendo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dormir → *durmiendo*",
+       "en train de dormir"
+      ],
+      [
+       "decir → *diciendo*",
+       "en train de dire"
+      ],
+      [
+       "venir → *viniendo*",
+       "en train de venir"
+      ],
+      [
+       "seguir → *siguiendo*",
+       "en train de suivre"
+      ],
+      [
+       "leer → *leyendo*",
+       "en train de lire"
+      ],
+      [
+       "oír → *oyendo*",
+       "en train d’entendre"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé está durmiendo.",
+       "Le bébé dort."
+      ],
+      [
+       "¿Qué estás leyendo?",
+       "Que lis-tu ?"
+      ],
+      [
+       "Está lloviendo.",
+       "Il pleut."
+      ],
+      [
+       "Ana no está trabajando ahora.",
+       "Ana ne travaille pas en ce moment."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* se place devant *estar*. Les mots *me, te, lo, se* se mettent devant *estar* ou s’attachent à la fin ; dans ce cas, on écrit l’accent : *Lo estoy buscando* ou *Estoy buscándolo* — je le cherche."
+    }
+   ]
+  },
+  {
+   "title": "*canta* ou *está cantando* ?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis trabaja en una escuela.",
+       "Luis travaille dans une école. (en général, c’est son métier)"
+      ],
+      [
+       "Luis está trabajando.",
+       "Luis travaille. (en ce moment même)"
+      ],
+      [
+       "Elena canta muy bien.",
+       "Elena chante très bien. (en général)"
+      ],
+      [
+       "Elena está cantando en la cocina.",
+       "Elena chante dans la cuisine. (en ce moment même)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Le présent ordinaire peut aussi s’employer pour le moment présent : *¿Qué haces?* — Que fais-tu ? La forme en *-ndo* insiste sur ce moment."
+    }
+   ]
+  },
+  {
+   "title": "Continuer à faire : *seguir* + *-ndo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tu connais *seguir* au sens de « suivre ». Avec *-ndo*, il signifie « continuer à faire, être encore en train de faire ». *continuar* s’emploie de la même façon."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño sigue llorando.",
+       "L’enfant pleure encore."
+      ],
+      [
+       "Sigo viviendo en Riga.",
+       "Je vis toujours à Riga."
+      ],
+      [
+       "El bebé todavía está durmiendo.",
+       "Le bébé dort encore."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Attention",
+   "b": [
+    {
+     "t": "text",
+     "s": "« Être assis » et « être debout » ne se disent pas avec *-ndo* : *está sentado* — il est assis, *está de pie* — il est debout."
+    },
+    {
+     "t": "text",
+     "s": "Avec *ser, estar, tener, querer* et *poder*, on emploie généralement le présent simple pour ce qui se passe en ce moment : *Ahora tengo tiempo.* — Maintenant, j’ai le temps. De même avec *ir* et *venir* : *¿Adónde vas?* — Où vas-tu ?"
+    },
+    {
+     "t": "text",
+     "s": "Contrairement à l’anglais, on n’emploie pas cette forme pour des projets. « Demain, je travaille » se dit *Mañana trabajo*, avec le présent simple, comme en français."
+    }
+   ]
+  },
+  {
+   "title": "Traduis",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Le grand-père dort en ce moment même.",
+       "El abuelo está durmiendo ahora mismo."
+      ],
+      [
+       "Nous préparons le dîner. (en ce moment)",
+       "Estamos cocinando la cena."
+      ],
+      [
+       "Avec qui parles-tu ? (en ce moment)",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "María lit un livre. (en ce moment)",
+       "María está leyendo un libro."
+      ],
+      [
+       "Je cherche mes lunettes. (en ce moment)",
+       "Estoy buscando mis gafas."
+      ],
+      [
+       "Il pleut toujours. (avec *seguir*)",
+       "Sigue lloviendo."
+      ],
+      [
+       "Ils sont assis dans le jardin.",
+       "Están sentados en el jardín."
+      ],
+      [
+       "Je t’attends. (en ce moment)",
+       "Te estoy esperando."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Conseillé après la leçon 19"
+}

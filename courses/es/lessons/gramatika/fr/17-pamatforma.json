@@ -1,0 +1,419 @@
+{
+ "id": "pageInfinitive",
+ "title": "Verbe + infinitif",
+ "subtitle": "acabar de, empezar a, soler",
+ "intro": "Tu sais déjà dire *tengo que estudiar* et *quiero comer*. De la même façon, on peut dire : je viens de manger, je commence à travailler, je sais nager.",
+ "sections": [
+  {
+   "title": "En bref",
+   "b": [
+    {
+     "t": "text",
+     "s": "Le deuxième verbe reste à l’infinitif. Le premier change selon la personne, mais *hay que*, *para* et *sin* ne changent pas."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*acabar de*",
+       "venir de (faire)"
+      ],
+      [
+       "*empezar a*",
+       "commencer à"
+      ],
+      [
+       "*dejar de*",
+       "arrêter de"
+      ],
+      [
+       "*soler*",
+       "avoir l’habitude de"
+      ],
+      [
+       "*hay que*",
+       "il faut"
+      ],
+      [
+       "*saber*",
+       "savoir"
+      ],
+      [
+       "*para*",
+       "pour"
+      ],
+      [
+       "*sin*",
+       "sans"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Acabo de comer.",
+       "Je viens de manger."
+      ],
+      [
+       "Empiezo a trabajar mañana.",
+       "Je commence à travailler demain."
+      ],
+      [
+       "¿Sabes nadar?",
+       "Sais-tu nager ?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "acabar",
+       "finir, terminer"
+      ],
+      [
+       "empezar",
+       "commencer"
+      ],
+      [
+       "soler",
+       "avoir l’habitude de"
+      ],
+      [
+       "saber",
+       "savoir"
+      ],
+      [
+       "nadar",
+       "nager"
+      ],
+      [
+       "tocar el piano",
+       "jouer du piano"
+      ],
+      [
+       "llorar",
+       "pleurer"
+      ],
+      [
+       "gritar",
+       "crier"
+      ],
+      [
+       "mañana",
+       "demain"
+      ],
+      [
+       "por la mañana",
+       "le matin"
+      ],
+      [
+       "en verano",
+       "en été"
+      ],
+      [
+       "todo el día",
+       "toute la journée"
+      ],
+      [
+       "temprano",
+       "tôt"
+      ],
+      [
+       "cuando",
+       "quand"
+      ],
+      [
+       "el bebé",
+       "le bébé"
+      ],
+      [
+       "irse",
+       "s’en aller, partir"
+      ],
+      [
+       "nada",
+       "rien"
+      ],
+      [
+       "para",
+       "pour"
+      ],
+      [
+       "sin",
+       "sans"
+      ],
+      [
+       "llegar",
+       "arriver"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Les formes",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*empezar*",
+      "*soler*",
+      "*saber*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "empiezo",
+       "suelo",
+       "sé"
+      ],
+      [
+       "tú",
+       "empiezas",
+       "sueles",
+       "sabes"
+      ],
+      [
+       "él / ella",
+       "empieza",
+       "suele",
+       "sabe"
+      ],
+      [
+       "nosotros",
+       "empezamos",
+       "solemos",
+       "sabemos"
+      ],
+      [
+       "vosotros",
+       "empezáis",
+       "soléis",
+       "sabéis"
+      ],
+      [
+       "ellos / ellas",
+       "empiezan",
+       "suelen",
+       "saben"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*acabar* et *dejar* se conjuguent comme *cantar*. *hay que* ne change pas."
+    }
+   ]
+  },
+  {
+   "title": "*acabar de*, *empezar a*, *dejar de*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*acabar de* montre que quelque chose est arrivé il y a un instant. *acabar* est au présent, comme « venir » dans « je viens de manger », mais on n’emploie pas *venir* ici."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo acaba de salir.",
+       "Pablo vient de sortir."
+      ],
+      [
+       "Acabamos de limpiar la cocina.",
+       "Nous venons de nettoyer la cuisine."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "N’oublie pas les petits mots *a* et *de* : *empezar a*, *dejar de*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a llorar.",
+       "L’enfant commence à pleurer."
+      ],
+      [
+       "¿Cuándo empiezas a estudiar?",
+       "Quand commences-tu à étudier ?"
+      ],
+      [
+       "¡Deja de gritar!",
+       "Arrête de crier !"
+      ],
+      [
+       "El bebé deja de llorar cuando viene mamá.",
+       "Le bébé arrête de pleurer quand maman arrive."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sans *de*, *dejar* signifie généralement « poser » ou « laisser » : *Dejo el libro en la mesa.* — Je pose le livre sur la table. Devant un infinitif sans *de*, il signifie « laisser (faire), permettre »."
+    }
+   ]
+  },
+  {
+   "title": "*soler* et *hay que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*soler* — ce que quelqu’un fait d’habitude. Le français ajoute souvent simplement « d’habitude »."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En verano solemos ir al lago.",
+       "En été, nous allons d’habitude au lac."
+      ],
+      [
+       "¿Qué sueles comer por la mañana?",
+       "Que manges-tu d’habitude le matin ?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*hay que* — il faut, sans dire qui doit le faire. Si tu dis qui doit le faire, emploie *tener que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hay que comprar pan.",
+       "Il faut acheter du pain."
+      ],
+      [
+       "Tengo que comprar pan.",
+       "Je dois acheter du pain."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no tener que* signifie « ne pas être obligé de », et non « ne pas devoir » : *No tienes que venir.* — Tu n’es pas obligé de venir. « Tu ne dois pas » au sens d’une interdiction se dit *no puedes* ou *no debes*."
+    }
+   ]
+  },
+  {
+   "title": "*saber* ou *poder* ?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*saber* — j’ai appris et je sais faire. *poder* — je peux maintenant ou j’ai la permission."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar, pero hoy no puedo.",
+       "Je sais nager, mais aujourd’hui, je ne peux pas."
+      ],
+      [
+       "La abuela sabe hacer pan.",
+       "La grand-mère sait faire du pain."
+      ],
+      [
+       "¿Puedo abrir la ventana?",
+       "Est-ce que je peux ouvrir la fenêtre ?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* et *sin* + infinitif",
+   "b": [
+    {
+     "t": "text",
+     "s": "*para* + infinitif — pour faire quelque chose. *sin* + infinitif — sans faire quelque chose."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo las tijeras para cortar el papel.",
+       "Je prends les ciseaux pour couper le papier."
+      ],
+      [
+       "Ana sale sin cerrar la puerta.",
+       "Ana sort sans fermer la porte."
+      ],
+      [
+       "Luis trabaja todo el día sin comer.",
+       "Luis travaille toute la journée sans manger."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "On le dit quand une seule et même personne fait les deux actions. « Pour que tu… » se dit *para que* ; c’est le sujet de la page « Quand, pour que, avant que »."
+    }
+   ]
+  },
+  {
+   "title": "Attention",
+   "b": [
+    {
+     "t": "text",
+     "s": "*me, te, lo* … peuvent s’attacher à la fin de l’infinitif ou se placer devant le premier verbe : *Acabo de verlo.* = *Lo acabo de ver.* — Je viens de le voir. Avec *hay que*, ils ne se placent qu’à la fin : *Hay que hacerlo.* — Il faut le faire."
+    }
+   ]
+  },
+  {
+   "title": "Traduis",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nous venons d’arriver.",
+       "Acabamos de llegar."
+      ],
+      [
+       "Arrête de jouer et viens manger !",
+       "¡Deja de jugar y ven a comer!"
+      ],
+      [
+       "María commence à chanter.",
+       "María empieza a cantar."
+      ],
+      [
+       "Le grand-père a l’habitude de se lever très tôt.",
+       "El abuelo suele levantarse muy temprano."
+      ],
+      [
+       "Il faut fermer la fenêtre.",
+       "Hay que cerrar la ventana."
+      ],
+      [
+       "Ma sœur sait jouer du piano.",
+       "Mi hermana sabe tocar el piano."
+      ],
+      [
+       "J’étudie pour progresser.",
+       "Estudio para avanzar."
+      ],
+      [
+       "Il s’en va sans rien dire.",
+       "Se va sin decir nada."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Conseillé après la leçon 21"
+}

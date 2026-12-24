@@ -1,0 +1,388 @@
+{
+ "id": "pageTime",
+ "title": "L’heure et le temps",
+ "subtitle": "¿Qué hora es? ¿A qué hora?",
+ "intro": "Ici, tu apprendras à dire quelle heure il est, à quelle heure quelque chose a lieu et dans combien de temps.",
+ "sections": [
+  {
+   "title": "Les deux questions principales",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿Qué hora es?*",
+       "Quelle heure est-il ?",
+       "on répond par *es la* … ou *son las* …"
+      ],
+      [
+       "*¿A qué hora?*",
+       "À quelle heure ?",
+       "on répond par *a la* … ou *a las* …"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué hora es? — Son las cinco.",
+       "Quelle heure est-il ? — Il est cinq heures."
+      ],
+      [
+       "¿A qué hora cenas? — A las ocho.",
+       "À quelle heure dînes-tu ? — À huit heures."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la hora",
+       "l’heure"
+      ],
+      [
+       "el minuto",
+       "la minute"
+      ],
+      [
+       "el cuarto",
+       "le quart"
+      ],
+      [
+       "media",
+       "demie"
+      ],
+      [
+       "once",
+       "onze"
+      ],
+      [
+       "doce",
+       "douze"
+      ],
+      [
+       "veinte",
+       "vingt"
+      ],
+      [
+       "la mañana",
+       "le matin"
+      ],
+      [
+       "el mediodía",
+       "midi"
+      ],
+      [
+       "la tarde",
+       "l’après-midi"
+      ],
+      [
+       "la noche",
+       "le soir, la nuit"
+      ],
+      [
+       "la medianoche",
+       "minuit"
+      ],
+      [
+       "el lunes",
+       "lundi"
+      ],
+      [
+       "el sábado",
+       "samedi"
+      ],
+      [
+       "estudiar",
+       "étudier, apprendre"
+      ],
+      [
+       "la reunión",
+       "la réunion"
+      ],
+      [
+       "el tren",
+       "le train"
+      ],
+      [
+       "la película",
+       "le film"
+      ],
+      [
+       "empezar (empieza)",
+       "commencer (il commence)"
+      ],
+      [
+       "cenar",
+       "dîner"
+      ],
+      [
+       "llamar",
+       "appeler, téléphoner"
+      ],
+      [
+       "dormir",
+       "dormir"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Quelle heure est-il ?",
+   "b": [
+    {
+     "t": "text",
+     "s": "« Il est une heure » se dit *es la una* ; pour les autres heures, on dit *son las*. L’article *la, las* est nécessaire, car on sous-entend *la hora, las horas*. Le mot « heures » ne se dit pas."
+    },
+    {
+     "t": "text",
+     "s": "Jusqu’à la demie, on ajoute les minutes avec *y*. Après la demie, on les retire de l’heure suivante avec *menos*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Es la una.*",
+       "Il est une heure.",
+       "1.00"
+      ],
+      [
+       "*Son las dos.*",
+       "Il est deux heures.",
+       "2.00"
+      ],
+      [
+       "*Son las dos y diez.*",
+       "Il est deux heures dix.",
+       "2.10"
+      ],
+      [
+       "*Son las dos y cuarto.*",
+       "Il est deux heures et quart.",
+       "2.15"
+      ],
+      [
+       "*Son las dos y media.*",
+       "Il est deux heures et demie.",
+       "2.30"
+      ],
+      [
+       "*Son las tres menos cuarto.*",
+       "Il est trois heures moins le quart.",
+       "2.45"
+      ],
+      [
+       "*Son las tres menos cinco.*",
+       "Il est trois heures moins cinq.",
+       "2.55"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Au Mexique, on emploie souvent *para* au lieu de *menos* : *cuarto para las tres* — trois heures moins le quart."
+    }
+   ]
+  },
+  {
+   "title": "À quelle heure ?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Devant l’heure, on met *a* : *a la una*, *a las dos*. On précise ensuite le moment de la journée avec *de* : *de la mañana, de la tarde, de la noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La reunión es a las cinco de la tarde.",
+       "La réunion est à cinq heures de l’après-midi."
+      ],
+      [
+       "El tren sale a las siete y media de la mañana.",
+       "Le train part à sept heures et demie du matin."
+      ],
+      [
+       "La película empieza a las nueve menos cuarto.",
+       "Le film commence à neuf heures moins le quart."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sobre las seis*",
+       "vers six heures"
+      ],
+      [
+       "*a mediodía*",
+       "à midi"
+      ],
+      [
+       "*a medianoche*",
+       "à minuit"
+      ],
+      [
+       "*de dos a cuatro*",
+       "de deux heures à quatre heures"
+      ],
+      [
+       "*desde las dos hasta las cuatro*",
+       "de deux heures jusqu’à quatre heures"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Le matin, le soir, lundi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Si l’on ne donne pas l’heure, on dit *por la mañana, por la tarde, por la noche*, là où le français dit « le matin » sans préposition. Avec « ce, cette », il n’y a pas de préposition : *esta tarde, esta noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Por la mañana bebo café.",
+       "Le matin, je bois du café."
+      ],
+      [
+       "¿Qué haces esta noche?",
+       "Que fais-tu ce soir ?"
+      ],
+      [
+       "El sábado por la tarde jugamos en el patio.",
+       "Samedi après-midi, nous jouons dans la cour."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Avec les jours de la semaine, on ne met pas la préposition *en* : *el lunes* — lundi, *los lunes* — le lundi, tous les lundis."
+    }
+   ]
+  },
+  {
+   "title": "Dans une heure, il y a une heure",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dentro de una hora*",
+       "dans une heure",
+       "on compte à partir de maintenant, vers l’avenir"
+      ],
+      [
+       "*hace una hora*",
+       "il y a une heure",
+       "on compte à partir de maintenant, vers le passé"
+      ],
+      [
+       "*después de la cena*",
+       "après le dîner",
+       "après un événement"
+      ],
+      [
+       "*antes de comer*",
+       "avant de manger",
+       "avant un événement"
+      ],
+      [
+       "*a partir del lunes*",
+       "à partir de lundi"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te llamo dentro de diez minutos.",
+       "Je t’appelle dans dix minutes."
+      ],
+      [
+       "Después de comer, el abuelo duerme una hora.",
+       "Après avoir mangé, le grand-père dort une heure."
+      ],
+      [
+       "A partir del lunes trabajo por la tarde.",
+       "À partir de lundi, je travaille l’après-midi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Attention",
+   "b": [
+    {
+     "t": "text",
+     "s": "Comme en français, la demie se compte à partir de l’heure déjà passée : 2 h 30 se dit *las dos y media*, et non *las tres y media*."
+    },
+    {
+     "t": "text",
+     "s": "Le mot *el reloj* désigne l’objet : la montre, l’horloge. L’heure qu’il est se dit *la hora*."
+    },
+    {
+     "t": "text",
+     "s": "Ne confonds pas *dentro de* (dans) et *después de* (après). « Dans une heure », à compter de maintenant, se dit *dentro de una hora*."
+    }
+   ]
+  },
+  {
+   "title": "Traduis",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Il est une heure.",
+       "Es la una."
+      ],
+      [
+       "Il est cinq heures et demie.",
+       "Son las cinco y media."
+      ],
+      [
+       "Il est dix heures moins le quart.",
+       "Son las diez menos cuarto."
+      ],
+      [
+       "À quelle heure commence le film ?",
+       "¿A qué hora empieza la película?"
+      ],
+      [
+       "Nous dînons à neuf heures du soir.",
+       "Cenamos a las nueve de la noche."
+      ],
+      [
+       "L’après-midi, María travaille dans le jardin.",
+       "Por la tarde María trabaja en el jardín."
+      ],
+      [
+       "Le train part dans cinq minutes.",
+       "El tren sale dentro de cinco minutos."
+      ],
+      [
+       "Le lundi, j’étudie de deux heures à quatre heures. (avec *de … a*)",
+       "Los lunes estudio de dos a cuatro."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Conseillé après la leçon 20"
+}

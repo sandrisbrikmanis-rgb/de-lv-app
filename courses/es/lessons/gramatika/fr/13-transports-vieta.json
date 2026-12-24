@@ -1,0 +1,382 @@
+{
+ "id": "pageTransport",
+ "title": "Les transports et le lieu",
+ "subtitle": "en coche, en casa de Ana, lejos de",
+ "intro": "Aller en voiture, être chez Ana, habiter loin de la ville : ici, la préposition espagnole est parfois la même qu’en français, parfois une autre.",
+ "sections": [
+  {
+   "title": "Comment, chez qui, à quelle distance",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Voy a la escuela en autobús.",
+       "Je vais à l’école en bus."
+      ],
+      [
+       "Estoy en casa de Ana.",
+       "Je suis chez Ana."
+      ],
+      [
+       "La escuela está lejos del río.",
+       "L’école est loin de la rivière."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el autobús",
+       "le bus"
+      ],
+      [
+       "el tren",
+       "le train"
+      ],
+      [
+       "el avión",
+       "l’avion"
+      ],
+      [
+       "la bicicleta, la bici",
+       "le vélo"
+      ],
+      [
+       "el trabajo",
+       "le travail"
+      ],
+      [
+       "la estación",
+       "la gare"
+      ],
+      [
+       "el hotel",
+       "l’hôtel"
+      ],
+      [
+       "la tienda",
+       "le magasin"
+      ],
+      [
+       "viajar",
+       "voyager"
+      ],
+      [
+       "dormir",
+       "dormir",
+       "*duermo*, *duerme*"
+      ],
+      [
+       "el médico",
+       "le médecin"
+      ],
+      [
+       "mañana",
+       "demain"
+      ],
+      [
+       "mi",
+       "mon, ma"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Avec quel moyen de transport ? — *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en coche*",
+       "en voiture"
+      ],
+      [
+       "*en autobús*",
+       "en bus"
+      ],
+      [
+       "*en tren*",
+       "en train"
+      ],
+      [
+       "*en avión*",
+       "en avion"
+      ],
+      [
+       "*en bici*",
+       "à vélo"
+      ],
+      [
+       "*a pie*",
+       "à pied"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Le moyen de transport s’exprime généralement avec *en* et sans article, même pour le vélo : *en bici*. *ir* signifie « aller », à pied comme en voiture."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis va al trabajo en bici.",
+       "Luis va au travail à vélo."
+      ],
+      [
+       "Viajamos a España en avión.",
+       "Nous voyageons en Espagne en avion."
+      ],
+      [
+       "Los niños van a la escuela a pie.",
+       "Les enfants vont à l’école à pied."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Si l’on parle d’une voiture précise, on met l’article : *en el coche de Ana* — dans la voiture d’Ana."
+    },
+    {
+     "t": "text",
+     "s": "« Monter dans » se dit *subir a*, et « descendre de » *bajar de* :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Subimos al tren.",
+       "Nous montons dans le train."
+      ],
+      [
+       "Bajo del autobús.",
+       "Je descends du bus."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chez quelqu’un",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en casa* — *en casa de Ana*",
+       "à la maison — chez Ana",
+       "où ?"
+      ],
+      [
+       "*a casa* — *a casa de Ana*",
+       "à la maison — chez Ana",
+       "vers où ?"
+      ],
+      [
+       "*de casa* — *de casa de Ana*",
+       "de la maison — de chez Ana",
+       "d’où ?"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy comemos en casa de la abuela.",
+       "Aujourd’hui, nous mangeons chez la grand-mère."
+      ],
+      [
+       "Voy a casa de Luis.",
+       "Je vais chez Luis."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pour aller chez le médecin, on n’emploie pas le mot *casa* :"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana voy al médico.",
+       "Demain, je vais chez le médecin."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Près, loin, en face",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cerca de*",
+       "près de"
+      ],
+      [
+       "*lejos de*",
+       "loin de"
+      ],
+      [
+       "*enfrente de*",
+       "en face de"
+      ],
+      [
+       "*dentro de*",
+       "dans, à l’intérieur de"
+      ],
+      [
+       "*fuera de*",
+       "hors de, à l’extérieur de"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Vivo cerca de la estación.",
+       "J’habite près de la gare."
+      ],
+      [
+       "La tienda está enfrente del hotel.",
+       "Le magasin est en face de l’hôtel."
+      ],
+      [
+       "El perro duerme fuera de la casa.",
+       "Le chien dort à l’extérieur de la maison."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Si l’on ne nomme pas le lieu, *de* n’est pas nécessaire : *Vivo cerca.* — J’habite tout près."
+    }
+   ]
+  },
+  {
+   "title": "*aquí*, *ahí*, *allí*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*aquí*",
+       "ici",
+       "près de moi"
+      ],
+      [
+       "*ahí*",
+       "là",
+       "près de toi ou pas loin"
+      ],
+      [
+       "*allí*",
+       "là-bas",
+       "plus loin de nous deux"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aquí está mi mochila.",
+       "Mon cartable est ici."
+      ],
+      [
+       "¿Qué tienes ahí?",
+       "Qu’est-ce que tu as là ?"
+      ],
+      [
+       "Allí, en la montaña, hay un molino.",
+       "Là-bas, sur la montagne, il y a un moulin."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "C’est la même chose avec *este*, *ese*, *aquel* (leçon 9). Dans la conversation, la limite entre *ahí* et *allí* n’est pas stricte."
+    }
+   ]
+  },
+  {
+   "title": "Attention",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*a pie* — *de pie*",
+       "à pied — debout"
+      ],
+      [
+       "*ahí* — *hay*",
+       "là — il y a"
+      ],
+      [
+       "*a casa* — *a la casa*",
+       "à la maison (chez soi) — à la maison (une maison précise)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduis",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nous allons en ville en train.",
+       "Vamos a la ciudad en tren."
+      ],
+      [
+       "Nous allons à la maison à pied. (chez nous)",
+       "Vamos a casa a pie."
+      ],
+      [
+       "Aujourd’hui, je vais chez la grand-mère.",
+       "Hoy voy a casa de la abuela."
+      ],
+      [
+       "Les enfants jouent chez Pablo.",
+       "Los niños juegan en casa de Pablo."
+      ],
+      [
+       "Ana habite loin de la ville.",
+       "Ana vive lejos de la ciudad."
+      ],
+      [
+       "L’école est près de la forêt.",
+       "La escuela está cerca del bosque."
+      ],
+      [
+       "Il monte dans le bus.",
+       "Sube al autobús."
+      ],
+      [
+       "L’hôtel est en face de la gare.",
+       "El hotel está enfrente de la estación."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Conseillé après la leçon 21"
+}
