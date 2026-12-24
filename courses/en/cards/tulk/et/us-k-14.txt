@@ -1,0 +1,116 @@
+@ player | Mängija (inimene) • Mängija (seade)
+C sportlane = Sportlased treenivad iga päev.
+
+@ station | Jaam • Jaoskond (politsei) • Depoo (tuletõrje)
+X _Bensiinijaam_ on ameeriklastel *gas station*, brittidel *petrol station*.
+C perroon = Oota mind perroonil.
+
+@ appointment | Vastuvõtuaeg (arsti juures) • Ametisse nimetamine
+T Arst, juuksur, pank – *appointment*. Laud restoranis või hotell – *reservation*.
+
+@ theater | Teater • Kino
+X Põhiidee: *theater* on koht, kus vaadatakse etendusi ehk _teater_, või filme ehk _kino_.
+X _Kino_ täielik nimetus on *movie theater*, aga kui jutt on filmist, piisab sõnast *theater*.
+X _Teatrikunst_ üldiselt on ilma artiklita: *She studies theater.* – Ta õpib _teatrikunsti_.
+E Me vaatasime laupäeval _teatris_ näidendit.
+E Seda filmi näidatakse ainult _kinodes_.
+E _Teater_ oli täis.
+E _Kinost_ saab popkorni osta.
+E New Yorgis on palju kuulsaid _teatreid_.
+C kino = Lähme täna õhtul kinno.
+C näidend, etendus = Näidendil on kolm vaatust.
+C lava = Laulja astus lavale.
+T Kui kõrval on *movie* või *popcorn*, on tähendus _kino_; kui *play* või *actors*, siis _teater_.
+T _Teatris_ vaadatakse näidendit (*a play*), _kinos_ filmi (*a movie*).
+I Ameeriklased kirjutavad *theater*, britid *theatre*. Kino on brittidel *cinema*.
+I Briti inglise keeles tähendab *theatre* ka operatsioonisaali. USA-s on see *operating room*.
+
+@ deep | Sügav • Madal (hääl)
+X Mõõt on sõna ees: *two meters deep* – kahe meetri _sügavune_.
+
+@ practice | Harjutama • Praktiseerima (kutsealal)
+X Põhiidee: *practice* tähendab tegusõnana midagi ikka ja jälle teha: _harjutada_, et paremini osata, või oma kutsealal _praktiseerida_.
+X Sõna *practice* järel on tegusõna vormis lõpuga -ing: *practice speaking* – rääkimist _harjutama_.
+X Tähendust „_praktiseerima_“ kasutatakse arstide, juristide ja usu puhul: *practice law* – _juristina töötama_.
+E Ta _harjutab_ iga päev klaverit.
+E Doktor Brown on siin _praktiseerinud_ alates 2005. aastast.
+E Me _harjutasime_ õues oma tantsu.
+E Sa pead parkimist _harjutama_.
+E Ta on _praktiseeriv_ jurist.
+C treenima = Nad treenivad kaks korda nädalas.
+C kordama = Korda lauset minu järel.
+C õppima = Ma pean kontrolltööks õppima.
+T Kui sõna *practice* järel on oskus (*the guitar*, *English*), on tähendus „_harjutama_“; kui kutseala (*medicine*, *law*), siis „_praktiseerima_“.
+T Ameeriklased kirjutavad tegusõna ja nimisõna ühtemoodi, c-ga: *to practice*, *the practice*.
+I Britid kirjutavad tegusõna s-iga: *practise*, nimisõna aga c-ga: *practice*.
+I Ütle *practice swimming*, mitte „practice to swim“.
+
+@ exercise | Harjutus (õppimiseks) • Trenn • Kasutama (õigust)
+X Üldiselt liikumise kohta on sõna loendamatu (*get some exercise*), aga üks _harjutus_ või _ülesanne_ on *an exercise*.
+
+@ practice | Harjutamine • Praksis (arsti) • Tavapärane kord
+C arstipraksis, arsti kabinet = Arstipraksis avatakse kell kaheksa.
+I Ameeriklased kirjutavad nii nimisõna kui ka tegusõna *practice*. Britid kirjutavad tegusõna s-iga: *practise*.
+I Üliõpilase praktika ettevõttes ei ole *practice*. Ütle *internship*.
+
+@ hike | Matk • Hinnatõus
+X Põhiidee: *hike* on pikk retk looduses ehk _matk_. Uudistes on see ka järsk _hinnatõus_.
+X Tegusõnana tähendab *hike* „_matkama_“: *go hiking* – _matkama_ minema.
+X _Tõusu_ täpsustab eesolev sõna: *a price hike* – _hinnatõus_, *a tax hike* – _maksutõus_.
+E Me käisime küngastel pikal _matkal_.
+E Inimesed on _hinnatõusu_ pärast vihased.
+E Nad _matkasid_ joani.
+E Võta _matkale_ head saapad kaasa.
+E Jaanuaris on tulemas järjekordne _üüritõus_.
+C jalutuskäik = Lähme jalutama.
+C ronima = Me ronisime tippu.
+C kasv; kasvama = Müük on kasvanud.
+T Kui kõrval on *price*, *rent* või *tax*, on tähendus _tõus_; kui *boots*, *hills* või *trail*, siis _matk_.
+T *Walk* on lühike ja kerge, *hike* pikk ja looduses.
+I Ütle *go on a hike* või *go hiking*, mitte „go to hike“.
+I Ametlikus tekstis on _hinnatõusu_ kohta kindlam kasutada sõna *increase* või *rise*; *hike* on kõnekeele ja uudiste sõna.
+
+@ laundry | Pesu • Pesumaja
+C masinatäis (pesu) = Mul on vaja pesta kaks masinatäit pesu.
+
+@ far | Kaugel • Palju (parem)
+X Keskvõrre on *farther* või *further* – _kaugemal_. Kauguse kohta ütlevad ameeriklased sagedamini *farther*.
+I Koos arvuga sõna *far* ei kasutata: *It's two kilometers away*, mitte „It's two kilometers far“.
+
+@ further | Kaugemal, kaugemale • Täiendav
+X Kauguse kohta sobivad nii *further* kui ka *farther* (ameeriklased valivad sagedamini *farther*). Tähenduses _täiendav_ sobib ainult *further*.
+
+@ workshop | Töökoda • Õpituba
+C autoremonditöökoda, remonditöökoda = Mu auto on remonditöökojas.
+
+@ fairly | Üsna • Õiglaselt
+C päris, üsna (kõnekeeles) = Film oli päris hea.
+
+@ fork | Kahvel • Teeharu
+I *Fork* on koht, kus ühest teest saab kaks, *intersection* aga koht, kus teed ristuvad.
+
+@ nurse | Meditsiiniõde • Imetama (last)
+T *Nursery* on lastetuba, haigete põetamine aga on *nursing*.
+
+@ quiz | Lühike kontrolltöö • Viktoriin
+X Põhiidee: *quiz* on küsimused, millele tuleb vastata: koolis _lühike kontrolltöö_, meelelahutuseks _viktoriin_.
+X Mitmuses z kahekordistub: *quizzes*.
+X _Televisiooniviktoriin_ on *quiz show* või *game show*. Ootamatu _kontrolltöö_ koolis on *a pop quiz*.
+E Me võitsime _raadioviktoriini_.
+E Meil on homme _lühike_ matemaatika _kontrolltöö_.
+E Lahenda see _viktoriin_ ja saa teada, kui palju sa tead.
+E Mu väike õde armastab _viktoriine_ loomade kohta.
+E Õpetaja tegi meile ootamatu _kontrolltöö_.
+C kontrolltöö, test = Ma sain testist läbi.
+C eksam = Eksam on juunis.
+C mõistatus, pusle = Sellel puslel on 500 tükki.
+T Kui *quiz* on televisioonis, raadios või ajakirjas, on tähendus _viktoriin_; kui koolis, siis _lühike kontrolltöö_.
+T Pikkuse järgi: *quiz* – *test* – *exam*, lühemast pikemani.
+I Briti koolis on _kontrolltöö_ tavaliselt *test*, mitte *quiz*.
+I Matemaatika on ameeriklastel *math*, brittidel *maths*.
+
+@ tour | Ekskursioon • Turnee
+I _Kooliekskursioon_ on *a field trip*, mitte *a school tour*.
+
+@ magazine | Ajakiri • Padrunisalv
+I *Magazine* ei ole pood, kuigi see kõlab sarnaselt poodi tähistava venekeelse sõnaga. Pood on *store* või *shop*.

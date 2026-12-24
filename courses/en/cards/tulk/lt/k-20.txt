@@ -45,7 +45,7 @@ C skųstis = Noriu pasiskųsti dėl triukšmo.
 C verkti = Kūdikis verkia.
 C atsidusti = Ji atsiduso ir užvertė knygą.
 T Skausmas ir liga rodo reikšmę _stenėti_, *about* – _dejuoti_.
-T Kas nuolat *moans*, tas kitiems greitai įkyri. Šia reikšme žodis kiek smerkiamas.
+T Kas nuolat *moans*, tas kitiems greitai įkyri. Šia reikšme žodis turi kiek smerkiamąjį atspalvį.
 I Viešbutyje ar parduotuvėje oficialiai sakoma *complain*, o ne *moan*.
 I *Moan* ir *groan* labai artimi. *Groan* paprastai yra trumpesnė ir duslesnė _aimana_.
 
@@ -98,7 +98,7 @@ C šviesa = Čia prasta šviesa.
 T Saulė, šviesa ir viltis rodo reikšmę _spindulys_, jūra ir akvariumas – _raja_.
 T Medicinoje *X-ray* yra _rentgeno nuotrauka_: *an X-ray of my hand*.
 I *Ray* paprastai sklinda iš saulės. Apie žibintuvėlį, prožektorių ir lazerį sakoma *beam*.
-I _Raja_ dažnai vadinama tiksliau, pavyzdžiui, *stingray* – _dygliuotoji raja_.
+I _Raja_ dažnai vadinama tiksliau, pavyzdžiui, *stingray* – _dygliauodegė raja_.
 
 @ whirlpool | Sūkurys • Sūkurinė vonia
 X Pagrindinė mintis: *whirlpool* yra _sūkurys_ – vieta upėje ar jūroje, kur vanduo smarkiai sukasi. Viešbutyje tai gali būti ir _sūkurinė vonia_.
@@ -118,7 +118,7 @@ I _Sūkurinė vonia_ kasdienėje kalboje dažnai vadinama *jacuzzi* arba *hot tu
 I *Whirlpool* yra pavojinga vieta gamtoje. Ramus plaukimo baseinas yra *swimming pool*.
 
 @ mute | Nebylus • Išjungti garsą
-X Pagrindinė mintis: būdvardis *mute* reiškia _nebylus_, tylus. Veiksmažodis reiškia _išjungti_ telefono, televizoriaus ar mikrofono _garsą_.
+X Pagrindinė mintis: būdvardis *mute* reiškia _nebylų_, tylų. Veiksmažodis reiškia _išjungti_ telefono, televizoriaus ar mikrofono _garsą_.
 X *On mute* reiškia _su išjungtu garsu_: *You're on mute!* – tavo _garsas išjungtas_!
 X Priešingas veiksmas yra *unmute* – _įjungti garsą_.
 E Prašau per filmą _išjungti_ telefono _garsą_.
@@ -135,7 +135,7 @@ I Apie žmogų, kuris negali kalbėti, žodis *mute* gali skambėti įžeidžiam
 I *Mute* išjungia tik garsą. Kai išjungiamas pats prietaisas, sakoma *turn off*.
 
 @ blunt | Bukas • Tiesmukas
-X Pagrindinė mintis: kai kalbama apie peilį ar pieštuką, *blunt* reiškia _bukas_. Kai kalbama apie žmogų ar atsakymą, jis reiškia _tiesmukas_, be mandagybių.
+X Pagrindinė mintis: kai kalbama apie peilį ar pieštuką, *blunt* reiškia _buką_. Kai kalbama apie žmogų ar atsakymą, jis reiškia _tiesmuką_, be mandagybių.
 X Posakis *to be blunt* reiškia _atvirai kalbant_ ir įspėja, kad bus pasakyta kas nors nemalonaus.
 X Prieveiksmis *bluntly* reiškia _tiesmukai_: *He said it bluntly*.
 E Šis peilis _bukas_.
@@ -237,7 +237,7 @@ I Apie automobilio greitį sakoma *speed*, o ne *pace*. *Pace* tinka ėjimui, da
 I _Žingsnis_ kasdienėje kalboje yra *step*. *Pace* vartojamas, kai _žingsniais_ matuojamas atstumas.
 
 @ fatal | Mirtinas • Lemtingas
-X Pagrindinė mintis: *fatal* dažniausiai reiškia _mirtinas_ – kas nors nuo to miršta. Kai kalbama apie klaidą ar sprendimą, jis reiškia _lemtingas_, sukeliantis labai sunkių padarinių.
+X Pagrindinė mintis: *fatal* dažniausiai reiškia _mirtiną_ – kas nors nuo to miršta. Kai kalbama apie klaidą ar sprendimą, jis reiškia _lemtingą_, sukeliantį labai sunkių padarinių.
 X _Mirtinas_: *a fatal accident*, *a fatal disease*. _Lemtingas_: *a fatal mistake*.
 X Tai, kam kas nors kenkia, nurodoma po *to*: *fatal to dogs* – šunims _mirtinas_.
 E Šokoladas šunims gali būti _mirtinas_.
@@ -347,7 +347,7 @@ E Teismas _panaikino_ sprendimą.
 E Įpykę sirgaliai _apvertė_ automobilį.
 E Vėl pastatėme _apverstas_ kėdes.
 E Teisėjas gali _panaikinti_ draudimą.
-C nuversti, parversti (netyčia) = Netyčia apverčiau stiklinę pieno.
+C nuversti, parversti (netyčia) = Netyčia nuverčiau stiklinę pieno.
 C atšaukti (planą, rezervaciją) = Atšaukiau viešbučio kambario rezervaciją.
 C nugriūti, parvirsti = Dviratis nugriuvo.
 T Valtis, automobilis ir kėdė rodo reikšmę _apversti_, teismas ir sprendimas – _panaikinti_.
@@ -356,7 +356,7 @@ I Apie koncerto ar susitikimo atšaukimą sakoma *cancel*, o ne *overturn*.
 I Nesupainiok su *turn over*: *turn over a page* yra versti puslapį, o *overturn a boat* – _apversti_ valtį.
 
 @ drawn | Nupieštas • Pasibaigęs lygiosiomis • Išvargęs
-X Pagrindinė mintis: *drawn* yra trečioji veiksmažodžio *draw* forma – _nupieštas_. Sporte tai reiškia _pasibaigęs lygiosiomis_, o kai kalbama apie veidą – _išvargęs_.
+X Pagrindinė mintis: *drawn* yra trečioji veiksmažodžio *draw* forma – _nupieštas_. Sporte tai reiškia _pasibaigęs lygiosiomis_, o kai kalbama apie veidą – _išvargusį_.
 X Formos: *draw*, *drew*, *drawn*.
 X Reikšme _išvargęs_ žodis paprastai vartojamas su *look* arba *face*: *look drawn* – atrodyti _išvargusiam_.
 E Šį paveikslėlį _nupiešė_ vaikas.
@@ -368,12 +368,12 @@ C nutapytas, nudažytas = Durys nudažytos žaliai.
 C pavargęs = Atrodai pavargęs.
 C pralaimėtas; dingęs = Žaidimas pralaimėtas.
 T Pieštukas ir paveikslėlis rodo reikšmę _nupieštas_, rungtynės – _pasibaigęs lygiosiomis_, veidas – _išvargęs_.
-T Posakyje *a horse-drawn carriage* žodis *drawn* reiškia _traukiamas_: _arklių traukiama_ karieta.
+T Posakyje *a horse-drawn carriage* žodis *drawn* reiškia _traukiamą_: _arklių traukiama_ karieta.
 I Nesakyk „I have drew“. Po *have* reikia *drawn*.
 I Daiktavardis „lygiosios“ yra *a draw* (britų) arba *a tie* (amerikiečių).
 
 @ tremendous | Milžiniškas • Nuostabus
-X Pagrindinė mintis: *tremendous* reiškia _milžiniškas_ – labai didelis kiekis, jėga ar triukšmas. Šnekamojoje kalboje jis reiškia ir _nuostabus_.
+X Pagrindinė mintis: *tremendous* reiškia _milžinišką_ – labai didelis kiekis, jėga ar triukšmas. Šnekamojoje kalboje jis reiškia ir _nuostabų_.
 X _Milžiniškas_: *a tremendous amount of work*, *tremendous pressure*. _Nuostabus_: *a tremendous player*.
 X Prieveiksmis *tremendously* reiškia _nepaprastai_: *tremendously important*.
 E Pasigirdo _milžiniškas_ triukšmas.
@@ -384,13 +384,13 @@ E Tavo apsilankymas buvo _milžiniška_ pagalba.
 C didžiulis = Jie gyvena didžiuliame name.
 C puikus = Tai puiki mintis!
 C siaubingas = Oras siaubingas.
-T Su *amount*, *noise* ar *pressure* tai reiškia _milžiniškas_, su *player*, *job* ar *fun* – _nuostabus_.
+T Su *amount*, *noise* ar *pressure* tai reiškia _milžinišką_, su *player*, *job* ar *fun* – _nuostabų_.
 T Abi reikšmes sieja viena mintis: kas nors gerokai viršija tai, kas įprasta.
 I Žodis panašus į *terrible*, bet *tremendous* paprastai yra teigiamas arba neutralus.
-I Apie namo ar šuns dydį paprastai sakoma *huge*. *Tremendous* dažniau vartojamas apie jėgą, kiekį ir įspūdį.
+I Apie namo ar šuns dydį paprastai sakoma *huge*. *Tremendous* dažniau vartojamas kalbant apie jėgą, kiekį ir įspūdį.
 
 @ invalid | Negaliojantis • Invalidas
-X Pagrindinė mintis: būdvardis *invalid* reiškia _negaliojantis_ (bilietas, slaptažodis, sutartis). Daiktavardis reiškia _invalidas_, bet šis žodis pasenęs.
+X Pagrindinė mintis: būdvardis *invalid* reiškia _negaliojantį_ (bilietas, slaptažodis, sutartis). Daiktavardis reiškia _invalidą_, bet šis žodis pasenęs.
 X Kirtis skiriasi. Reikšme _negaliojantis_ kirčiuojamas antrasis skiemuo, reikšme _invalidas_ – pirmasis.
 X _Negaliojantis_ yra *valid* (galiojantis) su priešdėliu *in-*.
 E Jūsų bilietas _negalioja_.
@@ -407,7 +407,7 @@ I Apie žmones šiais laikais *invalid* nesakoma, nes tai skamba įžeidžiamai.
 I Dokumentas, kurio galiojimo laikas baigėsi, yra *expired* arba *out of date*, o *invalid* jis gali būti ir dėl kitų priežasčių.
 
 @ immediate | Neatidėliotinas • Artimiausias
-X Pagrindinė mintis: *immediate* reiškia _neatidėliotinas_ – be delsimo. Kai kalbama apie šeimą, vietą ar laiką, jis reiškia _artimiausias_.
+X Pagrindinė mintis: *immediate* reiškia _neatidėliotiną_ – be delsimo. Kai kalbama apie šeimą, vietą ar laiką, jis reiškia _artimiausią_.
 X _Artimiausia_ šeima: *immediate family* – tėvai, vaikai, broliai, seserys, vyras arba žmona.
 X Prieveiksmis *immediately* reiškia _tuoj pat_: *Call me immediately!*
 E Mums reikia _neatidėliotino_ atsakymo.
@@ -418,9 +418,9 @@ E _Artimiausioje_ aplinkoje nėra jokių parduotuvių.
 C greitas = Čia greitas internetas.
 C skubus = Turiu tau skubią žinią.
 C artimas = Esame artimi draugai.
-T Su *answer*, *help* ar *effect* tai reiškia _neatidėliotinas_, su *family*, *area* ar *future* – _artimiausias_.
+T Su *answer* ar *help* tai reiškia _neatidėliotiną_, su *effect* – vykstantis _iš karto_, su *family*, *area* ar *future* – _artimiausią_.
 T Abi reikšmes sieja viena mintis: tarp dalykų nieko nėra – nei laiko, nei atstumo.
-I *Urgent* yra _skubus_ (reikia padaryti greitai), *immediate* – _neatidėliotinas_ (vyksta iš karto).
+I *Urgent* yra _skubus_ (reikia padaryti greitai), *immediate* – _neatidėliotinas_, be jokio delsimo (vyksta _iš karto_).
 I „Artimiausia parduotuvė“ nėra „the immediate shop“. Sakyk *the nearest shop*.
 
 @ distinguish | Atskirti • Įžiūrėti • Pasižymėti
@@ -436,7 +436,7 @@ C atskirti (šnekamojoje kalboje) = Negaliu atskirti tų dviejų brolių.
 C atpažinti = Aš tavęs neatpažinau!
 C atidalyti, atskirti (vieną dalį nuo kitos) = Prašau atskirti kiaušinių baltymus nuo trynių.
 T Du dalykai ir *from* ar *between* rodo reikšmę _atskirti_, rūkas ar tamsa – _įžiūrėti_, *himself* – _pasižymėti_.
-T Būdvardis *distinguished* reiškia _žymus, iškilus_: *a distinguished scientist*.
+T Būdvardis *distinguished* reiškia _žymų, iškilų_: *a distinguished scientist*.
 I Kai kalbama apie dvynius, paprastai sakoma *tell apart* arba *tell the difference*. *Distinguish* skamba oficialiau.
 I „Skirtis“ yra *differ* arba *be different*, o ne *distinguish*.
 
@@ -509,7 +509,7 @@ I Britų rašyba yra *offence*, amerikiečių – *offense*. JAV sporte *offense
 I *Offence* gali būti ir nedidelis _pažeidimas_, pavyzdžiui, automobilio statymas neleistinoje vietoje. *Crime* paprastai yra sunkesnis.
 
 @ extend | Pratęsti • Driektis
-X Pagrindinė mintis: *extend* reiškia _pratęsti_ laiką ar pailginti. Kai kalbama apie kelią, mišką ar žemę, jis reiškia _driektis_ iki kokios nors vietos.
+X Pagrindinė mintis: *extend* reiškia _pratęsti_ laiką arba ką nors _pailginti_. Kai kalbama apie kelią, mišką ar žemę, jis reiškia _driektis_ iki kokios nors vietos.
 X Reikšme _pratęsti_ žodžiui reikia papildinio: *extend a visa*, *extend the deadline*. Reikšme _driektis_ jis vartojamas be papildinio: *The forest extends to the sea*.
 X Daiktavardis *extension* yra _pratęsimas_ arba namo _priestatas_.
 E Ar galiu _pratęsti_ viešnagę dviem naktimis?
@@ -538,7 +538,7 @@ C abejoti = Abejoju, ar jis ateis.
 C kaltinti = Ji apkaltino mane melu.
 C spėti = Atspėk, kiek man metų!
 T Policija, vagystė ir *of* rodo reikšmę _įtarti_, *that* ir po jo einantis visas sakinys – _nujausti_.
-T *Suspicious* reiškia _įtartinas_, *suspicion* – _įtarimas_.
+T *Suspicious* reiškia _įtartiną_, *suspicion* – _įtarimą_.
 I *Suspect* ir *doubt* yra priešingi: *I suspect he is ill* – manau, kad jis serga, *I doubt he is ill* – manau, kad neserga.
 I *Suspect* dar nėra kaltinimas. Kai kas nors kaltinamas garsiai ar oficialiai, vartojama *accuse* arba *charge*.
 
@@ -596,7 +596,7 @@ I Apie drabužių nusivilkimą sakoma *take off*, o ne *put off*.
 @ represent | Atstovauti • Vaizduoti • Simbolizuoti
 X Pagrindinė mintis: *represent* reiškia būti vietoj ko nors: _atstovauti_ žmonėms ar šaliai, _vaizduoti_ piešinyje arba _simbolizuoti_ kokią nors idėją.
 X _Atstovauti_: *represent a client*, *represent your country*. Asmuo, kuris _atstovauja_, yra *representative*.
-X Reikšmėmis _vaizduoti_ ir _simbolizuoti_ žodis vartojamas apie paveikslus, spalvas ir ženklus: *Red represents love*.
+X Reikšmėmis _vaizduoti_ ir _simbolizuoti_ žodis vartojamas kalbant apie paveikslus, spalvas ir ženklus: *Red represents love*.
 E Ji _atstovaus_ Latvijai žaidynėse.
 E Šis paveikslas _vaizduoja_ kaimo vestuves.
 E Balandis _simbolizuoja_ taiką.
@@ -611,7 +611,7 @@ I *Represent* nereiškia „prezentuoti“. Apie idėjos ar projekto pristatymą
 I Kai kalbama apie simbolius, *represent* forma su galūne -ing paprastai nevartojama: *The star represents hope*.
 
 @ representative | Atstovas • Būdingas
-X Pagrindinė mintis: daiktavardis *representative* yra _atstovas_, kuris kalba kitų vardu. Būdvardis reiškia _būdingas_ visai grupei.
+X Pagrindinė mintis: daiktavardis *representative* yra _atstovas_, kuris kalba kitų vardu. Būdvardis reiškia _būdingą_ visai grupei.
 X Tai, kam kas nors _būdinga_, nurodoma po *of*: *representative of young people* – _būdingas_ jaunimui.
 X Įmonės _atstovas_, kuris parduoda prekes, yra *sales representative*, šnekamojoje kalboje – *sales rep*.
 E Man paskambino įmonės _atstovas_.
@@ -622,13 +622,13 @@ E Mūsų _atstovas_ pasitiks jus oro uoste.
 C tipiškas = Tai tipiški angliški pusryčiai.
 C agentas, tarpininkas = Aktorius turi naują agentą.
 C narys = Ji yra mūsų klubo narė.
-T Jei priekyje yra *a*, *our* ar *two*, tai _atstovas_. Jei yra *is representative of*, tai reiškia _būdingas_.
+T Jei priekyje yra *a*, *our* ar *two*, tai _atstovas_. Jei yra *is representative of*, tai reiškia _būdingą_.
 T Žemieji JAV Kongreso rūmai yra *the House of Representatives* – _Atstovų_ rūmai.
 I Lietuvių „reprezentatyvus“ reikšme „solidus, puošnus“ angliškai nėra *representative*. Sakyk *smart* arba *impressive*.
 I Šnekamojoje kalboje _būdingas_ paprastai yra *typical*. *Representative* vartojamas kalbant apie apklausas, imtis ir grupes.
 
 @ available | Prieinamas • Laisvas
-X Pagrindinė mintis: *available* reiškia _prieinamas_ – jį galima gauti, nusipirkti ar naudoti. Kai kalbama apie žmogų, jis reiškia _laisvas_, turintis laiko.
+X Pagrindinė mintis: *available* reiškia _prieinamą_ – jį galima gauti, nusipirkti ar naudoti. Kai kalbama apie žmogų, jis reiškia _laisvą_, turintį laiko.
 X Tai, kam kas nors _prieinama_, nurodoma po *to* arba *for*: *available to everyone*, *available for children*.
 X _Laisvas_ žmogus: *Are you available on Monday?* Abiejų reikšmių priešingybė yra *unavailable*.
 E Ar šiuos marškinius _galima gauti_ mėlynos spalvos?
