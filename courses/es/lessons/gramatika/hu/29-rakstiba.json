@@ -1,0 +1,586 @@
+{
+ "id": "pageSpelling",
+ "title": "Betűváltás és ékezet",
+ "subtitle": "busqué, cojo, lápices, envío",
+ "intro": "Néhány alakban megváltozik egy betű, hogy a hang ugyanaz maradjon. Egy kis ékezet pedig a szó jelentését is megváltoztathatja.",
+ "sections": [
+  {
+   "title": "A hang marad, a betű változik",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer busqué la llave.",
+       "Tegnap a kulcsot kerestem. (*buscar*)"
+      ],
+      [
+       "Cojo una manzana de la cesta.",
+       "Kiveszek egy almát a kosárból. (*coger*)"
+      ],
+      [
+       "Los lápices son rojos.",
+       "A ceruzák pirosak. (*el lápiz*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *c* és a *g* betűt *e* és *i* előtt másképp ejtjük, mint *a*, *o* és *u* előtt. Ezért ha változik a végződés, néha az előtte álló betűt is meg kell változtatni. A *z* betűt *e* és *i* előtt általában nem használjuk, helyette *c* áll."
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "buscar",
+       "keresni"
+      ],
+      [
+       "llegar",
+       "megérkezni"
+      ],
+      [
+       "empezar",
+       "elkezdeni"
+      ],
+      [
+       "pagar",
+       "fizetni, kifizetni"
+      ],
+      [
+       "sacar",
+       "kivenni"
+      ],
+      [
+       "recoger",
+       "összeszedni, leszedni (az asztalról)"
+      ],
+      [
+       "proteger",
+       "védeni, megvédeni"
+      ],
+      [
+       "seguir",
+       "követni"
+      ],
+      [
+       "enviar",
+       "küldeni, elküldeni"
+      ],
+      [
+       "continuar",
+       "folytatni, folytatódni"
+      ],
+      [
+       "esquiar",
+       "síelni"
+      ],
+      [
+       "el pez",
+       "hal (élő állat)"
+      ],
+      [
+       "la vez",
+       "alkalom (hányszor?)"
+      ],
+      [
+       "el examen",
+       "vizsga"
+      ],
+      [
+       "el joven",
+       "fiatalember"
+      ],
+      [
+       "el regalo",
+       "ajándék"
+      ],
+      [
+       "el camino",
+       "út"
+      ],
+      [
+       "el té",
+       "tea"
+      ],
+      [
+       "la tienda",
+       "bolt, üzlet"
+      ],
+      [
+       "tarde",
+       "késő, későn"
+      ],
+      [
+       "ayer",
+       "tegnap"
+      ],
+      [
+       "siempre",
+       "mindig"
+      ],
+      [
+       "nuevo, nueva",
+       "új"
+      ],
+      [
+       "llorar",
+       "sírni"
+      ],
+      [
+       "el sábado",
+       "szombat; szombaton"
+      ],
+      [
+       "las fotos",
+       "fényképek"
+      ],
+      [
+       "tocar",
+       "hozzányúlni, megérinteni"
+      ],
+      [
+       "cambiar",
+       "megváltoztatni, megváltozni; cserélni"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*e* előtt: *busqué*, *llegué*, *empecé*",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *canté* típusú múlt időben az *-ar* végű igék *yo* alakja *-é* végződést kap. Ha előtte *c*, *g* vagy *z* áll, a betű megváltozik:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "c → qu",
+       "*buscar → busqué*, *sacar → saqué*, *tocar → toqué*"
+      ],
+      [
+       "g → gu",
+       "*llegar → llegué*, *jugar → jugué*, *pagar → pagué*"
+      ],
+      [
+       "z → c",
+       "*empezar → empecé*, *cruzar → crucé*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A többi személyben a végződés nem *e* betűvel kezdődik, ezért a betű marad:"
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*buscar*",
+      "*llegar*",
+      "*empezar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "busqué",
+       "llegué",
+       "empecé"
+      ],
+      [
+       "tú",
+       "buscaste",
+       "llegaste",
+       "empezaste"
+      ],
+      [
+       "él / ella",
+       "buscó",
+       "llegó",
+       "empezó"
+      ],
+      [
+       "nosotros",
+       "buscamos",
+       "llegamos",
+       "empezamos"
+      ],
+      [
+       "vosotros",
+       "buscasteis",
+       "llegasteis",
+       "empezasteis"
+      ],
+      [
+       "ellos / ellas",
+       "buscaron",
+       "llegaron",
+       "empezaron"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer llegué tarde a la escuela.",
+       "Tegnap későn értem az iskolába."
+      ],
+      [
+       "El lunes empecé un libro nuevo.",
+       "Hétfőn elkezdtem egy új könyvet."
+      ],
+      [
+       "El sábado jugué con mi hermano.",
+       "Szombaton a fivéremmel játszottam."
+      ],
+      [
+       "Pagué el pan y salí de la tienda.",
+       "Kifizettem a kenyeret, és kimentem a boltból."
+      ],
+      [
+       "Saqué las llaves de la mochila.",
+       "Kivettem a kulcsokat a táskából."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ugyanez a váltás más alakokban is megvan, ha a végződés *e* betűvel kezdődik, például felszólításban: *¡Busque usted!* — Keressen! *¡No toques!* — Ne nyúlj hozzá!"
+    }
+   ]
+  },
+  {
+   "title": "*o* és *a* előtt: *cojo*, *sigo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Itt fordítva van: az alapalak végződése *e* vagy *i* betűvel kezdődik (*-er*, *-ir*), a *yo* alaké viszont *-o*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "g → j",
+       "*coger → cojo*, *recoger → recojo*, *proteger → protejo*"
+      ],
+      [
+       "gu → g",
+       "*seguir → sigo*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jelen időben a többi alak betűje ugyanaz, mint az alapalaké: *coges, coge*; *sigues, sigue*. Az *a* előtt ugyanígy változik: *¡No cojas el cuchillo!* — Ne vedd el a kést!"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Recojo los platos de la mesa.",
+       "Leszedem a tányérokat az asztalról."
+      ],
+      [
+       "Sigo al perro.",
+       "Követem a kutyát."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Többes számban: *lápices*, *jóvenes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *-z* végű szavak többes száma *-ces*. Ez a melléknevekre is érvényes."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lápiz → los lápices*",
+       "ceruza → ceruzák"
+      ],
+      [
+       "*la vez → las veces*",
+       "alkalom → alkalmak"
+      ],
+      [
+       "*el pez → los peces*",
+       "hal → halak"
+      ],
+      [
+       "*feliz → felices*",
+       "boldog → boldogok"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Többes számban a hangsúly általában ugyanazon a magánhangzón marad. Ezért az ékezet eltűnhet vagy megjelenhet:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la canción → las canciones*",
+       "dal → dalok",
+       "az ékezet eltűnik"
+      ],
+      [
+       "*el joven → los jóvenes*",
+       "fiatal → fiatalok",
+       "az ékezet megjelenik"
+      ],
+      [
+       "*el examen → los exámenes*",
+       "vizsga → vizsgák",
+       "az ékezet megjelenik"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En el lago hay muchos peces.",
+       "A tóban sok hal van."
+      ],
+      [
+       "Voy al médico dos veces al año.",
+       "Évente kétszer megyek orvoshoz."
+      ],
+      [
+       "Los jóvenes tienen dos exámenes.",
+       "A fiataloknak két vizsgájuk van."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*envío*, *continúo* — ékezet az *í* és az *ú* betűn",
+   "b": [
+    {
+     "t": "text",
+     "s": "Néhány *-iar* és *-uar* végű igében jelen időben az *i* vagy az *u* hangsúlyos, és oda ékezetet írunk. A *nosotros* és a *vosotros* alakban a végződés hangsúlyos, ezért az *i* és az *u* betűn nincs ékezet."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*enviar*",
+      "*continuar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "envío",
+       "continúo"
+      ],
+      [
+       "tú",
+       "envías",
+       "continúas"
+      ],
+      [
+       "él / ella",
+       "envía",
+       "continúa"
+      ],
+      [
+       "nosotros",
+       "enviamos",
+       "continuamos"
+      ],
+      [
+       "vosotros",
+       "enviáis",
+       "continuáis"
+      ],
+      [
+       "ellos / ellas",
+       "envían",
+       "continúan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy te envío las fotos.",
+       "Ma elküldöm neked a fényképeket."
+      ],
+      [
+       "El camino continúa en el bosque.",
+       "Az út az erdőben folytatódik."
+      ],
+      [
+       "Mi padre esquía muy bien.",
+       "Apám nagyon jól síel."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nem minden ilyen ige viselkedik így. Az *estudiar*, a *limpiar* és a *cambiar* alakjaiban nincs ékezet az *i* betűn: *estudio*, *limpio*, *cambio*."
+    }
+   ]
+  },
+  {
+   "title": "Az ékezet megváltoztatja a jelentést",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ezek a szavak egyformán vagy majdnem egyformán hangzanak, de mást jelentenek."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por qué — porque*",
+       "miért — mert"
+      ],
+      [
+       "*qué — que*",
+       "mi, mit, milyen — hogy; aki, ami"
+      ],
+      [
+       "*cuándo — cuando*",
+       "mikor? — amikor"
+      ],
+      [
+       "*sí — si*",
+       "igen — ha; -e"
+      ],
+      [
+       "*él — el*",
+       "ő (férfi) — névelő"
+      ],
+      [
+       "*tú — tu*",
+       "te — a te …"
+      ],
+      [
+       "*mí — mi*",
+       "engem, nekem (elöljárószó után) — az én …"
+      ],
+      [
+       "*té — te*",
+       "tea — téged, neked"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué no comes? — Porque no tengo hambre.",
+       "Miért nem eszel? — Mert nem vagyok éhes."
+      ],
+      [
+       "Sí, voy si tú vas.",
+       "Igen, megyek, ha te is mész."
+      ],
+      [
+       "El libro es de él.",
+       "A könyv az övé. (a férfié)"
+      ],
+      [
+       "Este té es para mí.",
+       "Ez a tea nekem van. (nekem szánták)"
+      ],
+      [
+       "No sé cuándo viene Ana.",
+       "Nem tudom, mikor jön Ana."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Az utolsó mondatban nincs kérdőjel, a kérdés mégis benne van, ezért írunk *cuándo* szót. A magyarban is „mikor” áll itt, nem „amikor”. Ugyanígy: *No sé qué hacer.* — Nem tudom, mit csináljak. Így van ez a *dónde*, a *cómo* és a *quién* esetében is."
+    },
+    {
+     "t": "text",
+     "s": "A *solo* (csak; egyedül) szóra ma már nem kell ékezet. Néhány szövegben még láthatod a *sólo* alakot „csak” jelentésben."
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Az ékezet a személyt és az időt is mutatja:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*envío — envió*",
+       "küldök — ő elküldött"
+      ],
+      [
+       "*busque — busqué*",
+       "keressen! (Ön) — kerestem"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Tegnap a füzetet kerestem.",
+       "Ayer busqué el cuaderno."
+      ],
+      [
+       "Tegnap elkezdtem dolgozni.",
+       "Ayer empecé a trabajar."
+      ],
+      [
+       "Mindig viszem a sapkát. (a *coger* igével)",
+       "Siempre cojo el gorro."
+      ],
+      [
+       "A halak a vízben vannak.",
+       "Los peces están en el agua."
+      ],
+      [
+       "Ajándékot küldök nagymamának. (az *enviar* igével)",
+       "Le envío un regalo a la abuela."
+      ],
+      [
+       "A tanulók boldogok. (a *ser* igével)",
+       "Los alumnos son felices."
+      ],
+      [
+       "Miért sírsz?",
+       "¿Por qué lloras?"
+      ],
+      [
+       "Nem tudom, hol van a kulcs.",
+       "No sé dónde está la llave."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A „Múlt idő” oldal után ajánlott"
+}

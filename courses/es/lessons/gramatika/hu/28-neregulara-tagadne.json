@@ -1,0 +1,588 @@
+{
+ "id": "pageIrregularPresent",
+ "title": "Tudom, hallom, látom: rendhagyó jelen idő",
+ "subtitle": "sé, oigo, veo, traigo, conduzco",
+ "intro": "Néhány gyakran használt igének szokatlan alakjai vannak jelen időben. Legtöbbször csak a *yo*, vagyis az „én” alak szokatlan.",
+ "sections": [
+  {
+   "title": "Rövid áttekintés",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé.",
+       "Nem tudom."
+      ],
+      [
+       "No oigo nada.",
+       "Nem hallok semmit."
+      ],
+      [
+       "Veo el río.",
+       "Látom a folyót."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Több ilyen *yo* alakot már ismersz:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hago, pongo, salgo*",
+       "csinálok, leteszek, kimegyek",
+       "a többi alak szabályos"
+      ],
+      [
+       "*tengo, vengo, digo*",
+       "van valamim, jövök, mondok",
+       "más alakok is változnak: *tienes, vienes, dices*"
+      ],
+      [
+       "*doy, voy, estoy, soy*",
+       "adok, megyek, vagyok (*estar*), vagyok (*ser*)",
+       "a végükön *-oy* áll"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ezen az oldalon még három csoportot tanulsz meg: csak a *yo* alak rendhagyó (*sé, veo, traigo*), *-zco* végű (*conduzco*) és *-y-* betűs (*huyo, oyes*). A végén két különálló ige is szerepel: *oler* és *reír*."
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "saber",
+       "tudni"
+      ],
+      [
+       "ver",
+       "látni; nézni"
+      ],
+      [
+       "traer",
+       "hozni, idehozni"
+      ],
+      [
+       "caer, caerse",
+       "esni, leesni"
+      ],
+      [
+       "conocer",
+       "ismerni"
+      ],
+      [
+       "conducir",
+       "vezetni (autót)"
+      ],
+      [
+       "traducir",
+       "fordítani (más nyelvre)"
+      ],
+      [
+       "ofrecer",
+       "kínálni, felajánlani"
+      ],
+      [
+       "agradecer",
+       "hálásnak lenni, megköszönni (valamit)"
+      ],
+      [
+       "huir",
+       "menekülni"
+      ],
+      [
+       "construir",
+       "építeni"
+      ],
+      [
+       "oír",
+       "hallani"
+      ],
+      [
+       "oler",
+       "illatozni, valamilyen szagúnak lenni; szagolni"
+      ],
+      [
+       "reír, reírse",
+       "nevetni"
+      ],
+      [
+       "la cena",
+       "vacsora"
+      ],
+      [
+       "la televisión",
+       "televízió, tévé"
+      ],
+      [
+       "la cama",
+       "ágy"
+      ],
+      [
+       "a veces",
+       "néha"
+      ],
+      [
+       "nada",
+       "semmi, semmit"
+      ],
+      [
+       "tu",
+       "a te (egy dolog)"
+      ],
+      [
+       "mi",
+       "az én"
+      ],
+      [
+       "el ruido",
+       "zaj"
+      ],
+      [
+       "el ratón",
+       "egér"
+      ],
+      [
+       "el vecino",
+       "szomszéd"
+      ],
+      [
+       "nadar",
+       "úszni"
+      ],
+      [
+       "la ayuda",
+       "segítség"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Csak a *yo* alak rendhagyó",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*saber*",
+      "*ver*",
+      "*traer*",
+      "*caer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sé",
+       "veo",
+       "traigo",
+       "caigo"
+      ],
+      [
+       "tú",
+       "sabes",
+       "ves",
+       "traes",
+       "caes"
+      ],
+      [
+       "él / ella",
+       "sabe",
+       "ve",
+       "trae",
+       "cae"
+      ],
+      [
+       "nosotros",
+       "sabemos",
+       "vemos",
+       "traemos",
+       "caemos"
+      ],
+      [
+       "vosotros",
+       "sabéis",
+       "veis",
+       "traéis",
+       "caéis"
+      ],
+      [
+       "ellos / ellas",
+       "saben",
+       "ven",
+       "traen",
+       "caen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar.",
+       "Tudok úszni."
+      ],
+      [
+       "No sé quién canta.",
+       "Nem tudom, ki énekel."
+      ],
+      [
+       "No veo mucho la televisión.",
+       "Nem nézek sok tévét."
+      ],
+      [
+       "Traigo pan para la cena.",
+       "Kenyeret hozok a vacsorához."
+      ],
+      [
+       "A veces me caigo de la cama.",
+       "Néha leesem az ágyról."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*traer* — hozni, *llevar* — vinni, ugyanúgy, mint a magyarban: *Te traigo un vaso de agua.* — Hozok neked egy pohár vizet."
+    }
+   ]
+  },
+  {
+   "title": "*-zco*: *conozco, conduzco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ha a *-cer* vagy a *-cir* előtt magánhangzó áll, a *yo* alak általában *-zco* végű. A többi alak szabályos. A kivételek, az *hacer* → *hago* és a *decir* → *digo*, már ismerősek."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*conocer*",
+      "*conducir*",
+      "*ofrecer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "conozco",
+       "conduzco",
+       "ofrezco"
+      ],
+      [
+       "tú",
+       "conoces",
+       "conduces",
+       "ofreces"
+      ],
+      [
+       "él / ella",
+       "conoce",
+       "conduce",
+       "ofrece"
+      ],
+      [
+       "nosotros",
+       "conocemos",
+       "conducimos",
+       "ofrecemos"
+      ],
+      [
+       "vosotros",
+       "conocéis",
+       "conducís",
+       "ofrecéis"
+      ],
+      [
+       "ellos / ellas",
+       "conocen",
+       "conducen",
+       "ofrecen"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "traducir → *traduzco*",
+       "fordítok"
+      ],
+      [
+       "agradecer → *agradezco*",
+       "megköszönök"
+      ],
+      [
+       "obedecer → *obedezco*",
+       "engedelmeskedem (16. lecke)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Conduces tú o conduzco yo?",
+       "Te vezetsz, vagy én vezetek?"
+      ],
+      [
+       "Traduzco una carta.",
+       "Egy levelet fordítok."
+      ],
+      [
+       "Te agradezco la ayuda.",
+       "Köszönöm neked a segítséget."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *conducir* igét Spanyolországban használják. Mexikóban az „autót vezetni” általában *manejar*."
+    }
+   ]
+  },
+  {
+   "title": "*sé* vagy *conozco*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*saber*",
+       "tudni valamit (tényt); tudni valamit csinálni"
+      ],
+      [
+       "*conocer*",
+       "ismerni egy embert, helyet vagy dolgot"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé dónde vive Ana.",
+       "Tudom, hol lakik Ana."
+      ],
+      [
+       "Conozco a Ana.",
+       "Ismerem Anát."
+      ],
+      [
+       "¿Conoces esta ciudad?",
+       "Ismered ezt a várost?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ha a *conocer* után egy embert nevezünk meg, *a* kerül elé: *Conozco a tu padre.* — Ismerem az apádat."
+    }
+   ]
+  },
+  {
+   "title": "*y* betűvel: *huyo, oyes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Az *-uir* végű igékben és az *oír* igében az *-o, -es, -e, -en* végződés előtt megjelenik az *y*. A *nosotros* és a *vosotros* alakban nincs ott. Kivétel a *yo oigo*. A *seguir* nem tartozik ide: *sigo, sigues* (16. lecke)."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*huir*",
+      "*construir*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huyo",
+       "construyo",
+       "oigo"
+      ],
+      [
+       "tú",
+       "huyes",
+       "construyes",
+       "oyes"
+      ],
+      [
+       "él / ella",
+       "huye",
+       "construye",
+       "oye"
+      ],
+      [
+       "nosotros",
+       "huimos",
+       "construimos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "huis",
+       "construís",
+       "oís"
+      ],
+      [
+       "ellos / ellas",
+       "huyen",
+       "construyen",
+       "oyen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El ratón huye del gato.",
+       "Az egér menekül a macska elől."
+      ],
+      [
+       "Mi vecino construye una casa.",
+       "A szomszédom házat épít."
+      ],
+      [
+       "¿Me oyes? — No, no te oigo.",
+       "Hallasz engem? — Nem, nem hallak."
+      ],
+      [
+       "Los niños oyen un ruido.",
+       "A gyerekek zajt hallanak."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Még kettő: *huele* és *río*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Az *oler* úgy változik, mint a *poder* (o → ue), de a szó elején az *ue* elé *h* betűt írunk. A *reír* úgy változik, mint a *decir* (e → i), és minden alakjában ékezet van az *í* betűn. A beszélgetésben gyakran a *reírse* alakot mondják: *me río*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*oler*",
+      "*reír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huelo",
+       "río"
+      ],
+      [
+       "tú",
+       "hueles",
+       "ríes"
+      ],
+      [
+       "él / ella",
+       "huele",
+       "ríe"
+      ],
+      [
+       "nosotros",
+       "olemos",
+       "reímos"
+      ],
+      [
+       "vosotros",
+       "oléis",
+       "reís"
+      ],
+      [
+       "ellos / ellas",
+       "huelen",
+       "ríen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué bien huele la sopa!",
+       "Milyen jó illata van a levesnek!"
+      ],
+      [
+       "Los niños se ríen mucho.",
+       "A gyerekek sokat nevetnek."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "A rendhagyó *yo* alakot ne vidd át más személyekre: *conduzco*, de *conduces*; *traigo*, de *traes*."
+    },
+    {
+     "t": "text",
+     "s": "Az ékezetes *sé* jelentése „tudom”, az ékezet nélküli *se* viszont „magát, magának”. A *río* jelentése „nevetek” és „folyó” is lehet."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nem tudom, hol van Pablo.",
+       "No sé dónde está Pablo."
+      ],
+      [
+       "Két macskát látok.",
+       "Veo dos gatos."
+      ],
+      [
+       "Jól hallak téged.",
+       "Te oigo bien."
+      ],
+      [
+       "Vizet hozok.",
+       "Traigo agua."
+      ],
+      [
+       "Nem ismerem a lánytestvéredet.",
+       "No conozco a tu hermana."
+      ],
+      [
+       "Ma nem vezetek. (autót; a *conducir* igével)",
+       "Hoy no conduzco."
+      ],
+      [
+       "A macskák menekülnek a kutya elől.",
+       "Los gatos huyen del perro."
+      ],
+      [
+       "Házat építünk.",
+       "Construimos una casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 21. lecke után ajánlott"
+}

@@ -1,0 +1,364 @@
+{
+ "id": "pageItThat",
+ "title": "Az, azt és „nekem azt”",
+ "subtitle": "lo, eso, me lo, se lo",
+ "intro": "Hogyan mondjuk azt, hogy „az” vagy „azt” egy egész gondolatról, és hogyan fejezzük ki egy mondatban azt is, kinek, és azt is, mit: „odaadom neked”. Külön-külön a *me, te, lo, le* szócskákat már ismered a „Névmások” oldalról.",
+ "sections": [
+  {
+   "title": "Rövid áttekintés",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No lo entiendo.",
+       "Ezt nem értem."
+      ],
+      [
+       "Eso no es verdad.",
+       "Ez nem igaz."
+      ],
+      [
+       "¿El libro? Te lo doy.",
+       "A könyvet? Odaadom neked."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "entender (entiendo)",
+       "érteni"
+      ],
+      [
+       "saber (sé)",
+       "tudni (tudom)"
+      ],
+      [
+       "la verdad",
+       "igazság, igaz"
+      ],
+      [
+       "fácil",
+       "könnyű (nem nehéz)"
+      ],
+      [
+       "la montaña",
+       "hegy"
+      ],
+      [
+       "la foto",
+       "fénykép"
+      ],
+      [
+       "enseñar",
+       "megmutatni; tanítani"
+      ],
+      [
+       "explicar",
+       "elmagyarázni"
+      ],
+      [
+       "los abuelos",
+       "nagyszülők"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*lo* — „azt” egy egész gondolatról",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *lo* nemcsak azt jelentheti, hogy „őt” vagy „azt” egyetlen dologról, hanem mindazt is, amit az imént mondtak. Ilyenkor a *lo* nem változik."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana está enferma. — Ya lo sé.",
+       "Ana beteg. — Már tudom."
+      ],
+      [
+       "¿Quién lo dice?",
+       "Ki mondja ezt?"
+      ],
+      [
+       "No lo sé.",
+       "Nem tudom. (azt; a *lo* szócskával)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ha az „ez” vagy az „az” a mondat alanya, és nem hangsúlyozzuk külön, elhagyjuk: *Es fácil.* — Ez könnyű."
+    }
+   ]
+  },
+  {
+   "title": "*esto*, *eso*, *aquello*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*esto*",
+       "ez, ezt",
+       "nálam van; amit most mondok vagy mutatok"
+      ],
+      [
+       "*eso*",
+       "az, azt",
+       "nálad van; amit az imént mondtál"
+      ],
+      [
+       "*aquello*",
+       "az ott, amaz",
+       "messze van tőlünk, vagy régen volt"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ezeket a szavakat akkor használjuk, ha nem nevezzük meg a dolgot, vagy ha egy egész gondolatról beszélünk. Nem változnak, és nem áll utánuk főnév: *ese libro* — az a könyv, de *eso* — az."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué es eso?",
+       "Mi az?"
+      ],
+      [
+       "Esto me gusta mucho.",
+       "Ez nagyon tetszik nekem. (ami nálam van)"
+      ],
+      [
+       "¿Ves aquello en la montaña?",
+       "Látod azt ott, a hegyen?"
+      ],
+      [
+       "No quiero hablar de eso.",
+       "Nem akarok arról beszélni."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Elöljárószó után egy gondolatról *eso* vagy *esto* áll, nem pedig *lo*: *con eso* — azzal. Ha az „azt” a mondat elejére kerül, a *lo* szócskát általában megismételjük: *Eso ya lo sé.* — Azt már tudom."
+    }
+   ]
+  },
+  {
+   "title": "Kinek és mit: *me lo*, *te la*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Először azt mondjuk meg, kinek (*me, te, nos, os*), aztán azt, hogy mit (*lo, la, los, las*). Mindkettő az ige előtt áll. A *lo, la, los, las* a dologgal egyezik."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿La llave? Ana me la da.",
+       "A kulcsot? Ana odaadja nekem."
+      ],
+      [
+       "¿Las fotos? Os las enseño mañana.",
+       "A fényképeket? Holnap megmutatom nektek."
+      ],
+      [
+       "¿Los platos? La abuela nos los da.",
+       "A tányérokat? Nagymama odaadja nekünk."
+      ],
+      [
+       "No te lo digo.",
+       "Nem mondom meg neked."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ugyanígy van a *me pongo*, *me lavo* esetében: *¿El gorro? Me lo pongo.* — A sapkát? Felveszem."
+    }
+   ]
+  },
+  {
+   "title": "A *le* helyett *se* áll",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *lo, la, los, las* előtt nem állhat *le* vagy *les*. Helyettük *se* a helyes."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*le* + *lo* → *se lo*",
+       "neki vagy Önnek — azt (hímnemű dolog)"
+      ],
+      [
+       "*le* + *la* → *se la*",
+       "neki vagy Önnek — azt (nőnemű dolog)"
+      ],
+      [
+       "*les* + *lo* → *se lo*",
+       "nekik vagy Önöknek — azt (hímnemű dolog)"
+      ],
+      [
+       "*les* + *las* → *se las*",
+       "nekik vagy Önöknek — azokat (nőnemű dolgok)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Le doy el libro.",
+       "Odaadom neki a könyvet."
+      ],
+      [
+       "Se lo doy.",
+       "Odaadom neki. (a könyvet)"
+      ],
+      [
+       "¿Las flores? Se las doy a los abuelos.",
+       "A virágokat? A nagyszülőknek adom."
+      ],
+      [
+       "Señora García, se lo explico mañana.",
+       "García asszony, holnap elmagyarázom Önnek."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *Se lo doy* jelentheti azt, hogy „neki” (férfinak vagy nőnek), „nekik” vagy „Önnek”. Ha nem világos, kinek, hozzátesszük az *a él*, *a ella*, *a Pablo* szavakat: *Se lo doy a ella.* — Neki adom oda. (a nőnek)"
+    }
+   ]
+  },
+  {
+   "title": "*dármelo*, *dámelo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Az alapalakkal és a felszólítással mindkét szócskát egybeírjuk. A sorrend ugyanaz marad: kinek, aztán mit. Ékezetet is írunk, mert a hangsúly a régi helyén marad. Ha két ige van (*puedes dar*, *quiero decir*), a két szócska az első ige elé is kerülhet: *¿Puedes dármelo?* = *¿Me lo puedes dar?*"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dar → *dármelo*",
+       "ideadni nekem (azt)"
+      ],
+      [
+       "decir → *decírselo*",
+       "megmondani neki (azt)"
+      ],
+      [
+       "¡da! → *¡dámelo!*",
+       "add ide nekem!"
+      ],
+      [
+       "¡di! → *¡dímelo!*",
+       "mondd meg nekem!"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Puedes dármelo?",
+       "Ide tudod adni nekem?"
+      ],
+      [
+       "¿Me lo puedes dar?",
+       "Ide tudod adni nekem?"
+      ],
+      [
+       "Quiero decírselo a Ana.",
+       "Meg akarom mondani Anának."
+      ],
+      [
+       "¿La carta? ¡Dámela, por favor!",
+       "A levelet? Add ide nekem, kérlek!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tagadó felszólításban a szócskák külön állnak, az ige előtt: *No me lo digas.* — Ne mondd meg nekem! Erről a „Ne csináld!” oldal szól."
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Magyarul „ezt neked adom” és „neked adom ezt” is mondható. A spanyolban csak egy sorrend van: *te lo doy*, nem pedig *lo te doy*."
+    },
+    {
+     "t": "text",
+     "s": "Magyarul elég a „nem tudom” vagy a „nem értem”, mert az „azt” az ige végződéséből kiderül. Ha a spanyolban egy konkrét gondolatról van szó, általában kitesszük a *lo* szócskát: *No lo sé.* — Nem tudom."
+    },
+    {
+     "t": "text",
+     "s": "A *Se lo doy* nem azt jelenti, hogy „magának”: ez a *se* csak a *le* vagy a *les* másik alakja."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ki tudja ezt? (egy egész gondolatról)",
+       "¿Quién lo sabe?"
+      ],
+      [
+       "Az nem tetszik nekem. (amit az imént mondtál; kezdd az *eso* szóval)",
+       "Eso no me gusta."
+      ],
+      [
+       "Mit csinálsz azzal? (a dolog nálad van)",
+       "¿Qué haces con eso?"
+      ],
+      [
+       "A ceruzákat? A tanár odaadja nekünk.",
+       "¿Los lápices? El profesor nos los da."
+      ],
+      [
+       "A kenyeret? Nagyapának adom.",
+       "¿El pan? Se lo doy al abuelo."
+      ],
+      [
+       "A füzetet? Add ide nekem!",
+       "¿El cuaderno? ¡Dámelo!"
+      ],
+      [
+       "Meg akarom mondani neked. (azt; a szócskák az ige végén állnak)",
+       "Quiero decírtelo."
+      ],
+      [
+       "Luis nem mondja meg nekünk. (azt)",
+       "Luis no nos lo dice."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 21. lecke után ajánlott"
+}

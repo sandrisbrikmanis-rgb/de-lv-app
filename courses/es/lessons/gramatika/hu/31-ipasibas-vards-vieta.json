@@ -1,0 +1,347 @@
+{
+ "id": "pageAdjectivePlace",
+ "title": "A melléknév alakja és helye",
+ "subtitle": "un buen libro, un viejo amigo",
+ "intro": "A spanyolban a melléknév általában a főnév után áll. Néhány szó a főnév előtt megrövidül, másoknak pedig a helyüktől függ a jelentésük.",
+ "sections": [
+  {
+   "title": "Rövid áttekintés",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo un coche rojo.",
+       "Piros autóm van."
+      ],
+      [
+       "Pablo es un buen amigo.",
+       "Pablo jó barát."
+      ],
+      [
+       "Pablo es un viejo amigo.",
+       "Pablo régi barát."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguno, alguna",
+       "valamelyik, valamilyen"
+      ],
+      [
+       "cualquiera",
+       "bármelyik, akármelyik"
+      ],
+      [
+       "nuevo, nueva",
+       "új"
+      ],
+      [
+       "viejo, vieja",
+       "öreg, régi"
+      ],
+      [
+       "solo, sola",
+       "egyedül"
+      ],
+      [
+       "comprar",
+       "venni, vásárolni"
+      ],
+      [
+       "pobre",
+       "szegény"
+      ],
+      [
+       "el dinero",
+       "pénz"
+      ],
+      [
+       "el pintor",
+       "festő (művész)"
+      ],
+      [
+       "la camisa",
+       "ing"
+      ],
+      [
+       "la idea",
+       "ötlet, gondolat"
+      ],
+      [
+       "el mes",
+       "hónap"
+      ],
+      [
+       "enero",
+       "január"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Rövid alak: *buen*, *algún*, *gran*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ezek a szavak közvetlenül egyes számú hímnemű főnév előtt elveszítik az *-o* végződést. A *ningún*, a *primer* és a *tercer* már ismerős."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*bueno → un buen día*",
+       "jó nap",
+       "de *una buena idea*"
+      ],
+      [
+       "*malo → un mal día*",
+       "rossz nap",
+       "de *una mala idea*"
+      ],
+      [
+       "*alguno → algún libro*",
+       "valamilyen könyv",
+       "de *alguna casa*"
+      ],
+      [
+       "*ninguno → ningún libro*",
+       "egyetlen könyv sem",
+       "de *ninguna casa*"
+      ],
+      [
+       "*primero → el primer día*",
+       "az első nap",
+       "de *la primera casa*"
+      ],
+      [
+       "*tercero → el tercer día*",
+       "a harmadik nap",
+       "de *la tercera casa*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Két szó egyes számban a hímnemű és a nőnemű főnevek előtt is rövidebb:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*grande → un gran pintor, una gran idea*",
+       "kiváló festő, nagyszerű ötlet"
+      ],
+      [
+       "*cualquiera → cualquier día, cualquier casa*",
+       "bármelyik nap, bármelyik ház"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy es un mal día.",
+       "Ma rossz nap van."
+      ],
+      [
+       "¿Hay algún libro en la mesa?",
+       "Van valamilyen könyv az asztalon?"
+      ],
+      [
+       "Enero es el primer mes del año.",
+       "A január az év első hónapja."
+      ],
+      [
+       "Puedes venir cualquier día.",
+       "Bármelyik nap eljöhetsz."
+      ],
+      [
+       "¿Qué lápiz quieres? — Cualquiera.",
+       "Melyik ceruzát kéred? — Bármelyiket."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Az utolsó válaszban nincs főnév, ezért a teljes *cualquiera* alak áll. Többes számban is teljes az alak: *buenos amigos*, *grandes ideas*."
+    }
+   ]
+  },
+  {
+   "title": "A szokásos hely — a főnév után",
+   "b": [
+    {
+     "t": "text",
+     "s": "A főnév után általában a színt, a formát vagy a méretet kifejező melléknevek állnak. A *bueno* és a *malo* gyakran a főnév elé kerül."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis compra una camisa blanca.",
+       "Luis egy fehér inget vesz."
+      ],
+      [
+       "María tiene una mochila pequeña.",
+       "Maríának kis táskája van."
+      ],
+      [
+       "Es una buena idea.",
+       "Ez jó ötlet."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A hely megváltoztathatja a jelentést",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*un viejo amigo*",
+       "régi barát",
+       "a barátság tart régóta"
+      ],
+      [
+       "*un amigo viejo*",
+       "idős barát",
+       "a barát már idős"
+      ],
+      [
+       "*un pobre hombre*",
+       "szegény ember, szerencsétlen ember",
+       "sajnáljuk"
+      ],
+      [
+       "*un hombre pobre*",
+       "szegény ember",
+       "nincs pénze"
+      ],
+      [
+       "*un gran hombre*",
+       "kiváló ember",
+       "a tettei miatt"
+      ],
+      [
+       "*un hombre grande*",
+       "nagy termetű férfi",
+       "a termete miatt"
+      ],
+      [
+       "*mi nuevo coche*",
+       "az új autóm",
+       "másik, mint korábban; lehet használt is"
+      ],
+      [
+       "*un coche nuevo*",
+       "új autó",
+       "általában vadonatúj, nem használt"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana es una vieja amiga de mi madre.",
+       "Ana az anyám egyik régi barátnője."
+      ],
+      [
+       "El abuelo tiene un amigo muy viejo.",
+       "Nagyapának van egy nagyon idős barátja."
+      ],
+      [
+       "El pobre hombre está enfermo.",
+       "Szegény ember beteg. (sajnáljuk)"
+      ],
+      [
+       "Es un hombre pobre, no tiene dinero.",
+       "Ő szegény ember, nincs pénze."
+      ],
+      [
+       "Goya es un gran pintor.",
+       "Goya kiváló festő."
+      ],
+      [
+       "Mario es un hombre grande.",
+       "Mario nagy termetű férfi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ez nem szigorú szabály: néha csak a mondat többi része mutatja meg a jelentést. Az *una gran ciudad* például nagyszerű várost és nagy várost is jelenthet."
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Magyarul azt mondjuk: „piros virág”, vagyis a melléknév elöl áll. Spanyolul viszont *una flor roja* a helyes, nem pedig *una roja flor*."
+    },
+    {
+     "t": "text",
+     "s": "A rövid alakot csak főnév előtt használjuk: *un buen libro*, de *El libro es bueno.* — A könyv jó."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Van egy fekete kutyám.",
+       "Tengo un perro negro."
+      ],
+      [
+       "Ma jó nap van. (a melléknév a főnév előtt áll)",
+       "Hoy es un buen día."
+      ],
+      [
+       "Van valamilyen ceruzád? (az *alguno* rövid alakjával)",
+       "¿Tienes algún lápiz?"
+      ],
+      [
+       "Bármelyik könyvet elveheted. (a *coger* igével)",
+       "Puedes coger cualquier libro."
+      ],
+      [
+       "Ma van a harmadik nap.",
+       "Hoy es el tercer día."
+      ],
+      [
+       "Luis és Pablo régi barátok. (a barátság tart régóta)",
+       "Luis y Pablo son viejos amigos."
+      ],
+      [
+       "Madrid nagy város. (a melléknév a főnév után áll)",
+       "Madrid es una ciudad grande."
+      ],
+      [
+       "Szegény nő egyedül van. (sajnáljuk)",
+       "La pobre mujer está sola."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 20. lecke után ajánlott"
+}

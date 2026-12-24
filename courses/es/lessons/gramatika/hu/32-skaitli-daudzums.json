@@ -1,0 +1,534 @@
+{
+ "id": "pageNumbers",
+ "title": "Számok és mennyiség",
+ "subtitle": "treinta y uno, doscientas, la mitad",
+ "intro": "A számokat 1-től 10-ig már ismered. Itt nagyobb számokról, számolásról és törtekről lesz szó, és arról, hogyan mondjuk azt, hogy „egy liter tej” és „több mint száz”.",
+ "sections": [
+  {
+   "title": "Rövid áttekintés",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo treinta y dos libros.",
+       "Harminckét könyvem van."
+      ],
+      [
+       "Dos más dos son cuatro.",
+       "Kettő plusz kettő az négy."
+      ],
+      [
+       "Compro un litro de leche.",
+       "Veszek egy liter tejet."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "costar (cuesta, cuestan)",
+       "kerülni valamennyibe"
+      ],
+      [
+       "el euro",
+       "euró"
+      ],
+      [
+       "la página",
+       "oldal (könyvben)"
+      ],
+      [
+       "la persona",
+       "ember, személy"
+      ],
+      [
+       "el pueblo",
+       "falu"
+      ],
+      [
+       "el litro",
+       "liter"
+      ],
+      [
+       "el kilo",
+       "kiló, kilogramm"
+      ],
+      [
+       "la harina",
+       "liszt"
+      ],
+      [
+       "la patata",
+       "burgonya, krumpli"
+      ],
+      [
+       "entender (entiendo)",
+       "érteni"
+      ],
+      [
+       "dormir (duermo)",
+       "aludni"
+      ],
+      [
+       "comprar",
+       "venni, vásárolni"
+      ],
+      [
+       "necesitar",
+       "szüksége van valamire"
+      ],
+      [
+       "beber",
+       "inni"
+      ],
+      [
+       "estudiar",
+       "tanulni"
+      ],
+      [
+       "caro, cara",
+       "drága"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "11-től 100-ig",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "once",
+       "11"
+      ],
+      [
+       "doce",
+       "12"
+      ],
+      [
+       "trece",
+       "13"
+      ],
+      [
+       "catorce",
+       "14"
+      ],
+      [
+       "quince",
+       "15"
+      ],
+      [
+       "dieciséis",
+       "16"
+      ],
+      [
+       "diecisiete",
+       "17"
+      ],
+      [
+       "dieciocho",
+       "18"
+      ],
+      [
+       "diecinueve",
+       "19"
+      ],
+      [
+       "veinte",
+       "20"
+      ],
+      [
+       "veintiuno",
+       "21"
+      ],
+      [
+       "veintidós",
+       "22"
+      ],
+      [
+       "treinta",
+       "30"
+      ],
+      [
+       "treinta y uno",
+       "31"
+      ],
+      [
+       "treinta y dos",
+       "32"
+      ],
+      [
+       "cuarenta",
+       "40"
+      ],
+      [
+       "cincuenta",
+       "50"
+      ],
+      [
+       "sesenta",
+       "60"
+      ],
+      [
+       "setenta",
+       "70"
+      ],
+      [
+       "ochenta",
+       "80"
+      ],
+      [
+       "noventa",
+       "90"
+      ],
+      [
+       "cien",
+       "100"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A számokat 29-ig egybeírjuk: *veinticuatro* (24). 31-től 99-ig a tízesek és az egyesek közé *y* kerül: *cuarenta y cinco* (45). Ékezet van a *dieciséis, veintidós, veintitrés, veintiséis* szavakon és a *veintiún* alakon is."
+    },
+    {
+     "t": "text",
+     "s": "Ha a szám „egy”-re végződik, hímnemű főnév előtt *veintiún*, *treinta y un*, nőnemű főnév előtt pedig *veintiuna*, *treinta y una* a helyes. A főnév többes számban áll."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi padre tiene cuarenta y un años.",
+       "Apám negyvenegy éves."
+      ],
+      [
+       "En la escuela hay veintiuna mesas.",
+       "Az iskolában huszonegy asztal van."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cien*, *ciento*, *doscientos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "A pontosan száz *cien*, és ezt mondjuk a *mil* előtt is: *cien mil*. 101-től 199-ig *ciento* a helyes, és utána nem áll *y*: *ciento uno* (101), *ciento veinte* (120)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doscientos, doscientas",
+       "200"
+      ],
+      [
+       "trescientos, trescientas",
+       "300"
+      ],
+      [
+       "cuatrocientos, cuatrocientas",
+       "400"
+      ],
+      [
+       "quinientos, quinientas",
+       "500",
+       "különleges alak"
+      ],
+      [
+       "seiscientos, seiscientas",
+       "600"
+      ],
+      [
+       "setecientos, setecientas",
+       "700",
+       "*sete-*, nem pedig *siete-*"
+      ],
+      [
+       "ochocientos, ochocientas",
+       "800"
+      ],
+      [
+       "novecientos, novecientas",
+       "900",
+       "*nove-*, nem pedig *nueve-*"
+      ],
+      [
+       "mil",
+       "1000"
+      ],
+      [
+       "dos mil",
+       "2000"
+      ],
+      [
+       "un millón",
+       "1 000 000"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A százasok 200-tól 900-ig egyeznek a főnévvel: *doscientos libros*, *doscientas casas*. A *cien* és a *mil* nem szerint nem változik. Az ezer egyszerűen *mil*, *un* nélkül. Ha a főnév közvetlenül a *millón* után áll, *de* kerül elé: *un millón de euros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El coche cuesta cien mil euros.",
+       "Az autó százezer euróba kerül."
+      ],
+      [
+       "El libro tiene ciento veinte páginas.",
+       "A könyv százhúsz oldalas."
+      ],
+      [
+       "En el pueblo hay doscientas casas.",
+       "A faluban kétszáz ház van."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Az évszámot úgy olvassuk ki, mint bármely más számot: 2026 *dos mil veintiséis*, 1985 pedig *mil novecientos ochenta y cinco*."
+    }
+   ]
+  },
+  {
+   "title": "Számolás",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*más*",
+       "plusz"
+      ],
+      [
+       "*menos*",
+       "mínusz"
+      ],
+      [
+       "*por*",
+       "-szor, -szer, -ször (szorzás)"
+      ],
+      [
+       "*entre*",
+       "osztva"
+      ],
+      [
+       "*son*",
+       "az, egyenlő (eredmény)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Diez menos tres son siete.",
+       "Tíz mínusz három az hét."
+      ],
+      [
+       "Tres por cinco son quince.",
+       "Háromszor öt az tizenöt."
+      ],
+      [
+       "Veinte entre cuatro son cinco.",
+       "Húsz osztva néggyel az öt."
+      ],
+      [
+       "¿Cuánto es siete más ocho?",
+       "Mennyi hét plusz nyolc?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ha az eredmény egy, az *es* alakot használjuk: *Tres menos dos es uno.*"
+    }
+   ]
+  },
+  {
+   "title": "Fél, negyed, egy liter tej",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la mitad de*",
+       "valaminek a fele"
+      ],
+      [
+       "*un tercio de*",
+       "valaminek a harmada"
+      ],
+      [
+       "*un cuarto de*",
+       "valaminek a negyede, negyed",
+       "gyakran mértékegységgel: *un cuarto de kilo*"
+      ],
+      [
+       "*una cuarta parte de*",
+       "valaminek a negyedrésze",
+       "gyakran csoportról vagy nagyobb mennyiségről"
+      ],
+      [
+       "*medio, media*",
+       "fél",
+       "*un* nélkül: *medio litro*, *media hora*"
+      ],
+      [
+       "*… y medio, … y media*",
+       "… és fél",
+       "*un kilo y medio* — másfél kiló, *dos horas y media* — két és fél óra"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A liter, a kiló vagy a pohár után *de* áll, és utána általában nincs névelő: *un litro de leche*, *un vaso de agua*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La mitad de los alumnos tienen hermanos.",
+       "A tanulók felének van testvére."
+      ],
+      [
+       "Una cuarta parte de los alumnos son niñas.",
+       "A tanulók negyedrésze lány."
+      ],
+      [
+       "Necesito medio kilo de harina.",
+       "Fél kiló lisztre van szükségem."
+      ],
+      [
+       "El abuelo bebe un vaso de agua.",
+       "Nagyapa megiszik egy pohár vizet."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *la mitad de los alumnos* és az *una cuarta parte de los alumnos* után az ige gyakran többes számban áll, de az egyes szám is helyes: *La mitad de los alumnos tiene hermanos.*"
+    }
+   ]
+  },
+  {
+   "title": "Több mint száz; minél…, annál…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Szám előtt a „több mint” *más de*, a „kevesebb mint” pedig *menos de*. Ha embereket vagy dolgokat hasonlítunk össze, megmarad a *que* (12. lecke): *más alto que yo*. A „körülbelül” *unos* vagy *unas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuesta más de cien euros.",
+       "Több mint száz euróba kerül."
+      ],
+      [
+       "Aquí trabajan menos de diez personas.",
+       "Itt kevesebb mint tíz ember dolgozik."
+      ],
+      [
+       "La profesora tiene unos treinta años.",
+       "A tanárnő körülbelül harmincéves."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A „minél…, annál…” megfelelője *cuanto más…, más…* vagy *cuanto más…, menos…*. Főnév előtt a *cuanto* egyezik a főnévvel: *cuantos más libros*, *cuantas más casas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuanto más estudio, más entiendo.",
+       "Minél többet tanulok, annál többet értek."
+      ],
+      [
+       "Cuanto más trabaja Luis, menos duerme.",
+       "Minél többet dolgozik Luis, annál kevesebbet alszik."
+      ],
+      [
+       "Cuanto más grande es la casa, más cara es.",
+       "Minél nagyobb a ház, annál drágább."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Magyarul a számok után egyes szám áll: „huszonegy év”. A spanyolban többes szám kell: *veintiún años*."
+    },
+    {
+     "t": "text",
+     "s": "A *cuarto* jelentése „negyedik” és „negyed” is lehet: *el cuarto día* — a negyedik nap, *un cuarto de kilo* — negyed kiló."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Anyám ötvenéves.",
+       "Mi madre tiene cincuenta años."
+      ],
+      [
+       "A könyv tizenöt euróba kerül.",
+       "El libro cuesta quince euros."
+      ],
+      [
+       "Az iskolában ötszáz ablak van.",
+       "En la escuela hay quinientas ventanas."
+      ],
+      [
+       "Tíz mínusz négy az hat.",
+       "Diez menos cuatro son seis."
+      ],
+      [
+       "Veszek egy kiló krumplit.",
+       "Compro un kilo de patatas."
+      ],
+      [
+       "Megeszem ennek az almának a felét. (a *la mitad* szóval)",
+       "Como la mitad de esta manzana."
+      ],
+      [
+       "Több mint húsz füzetem van.",
+       "Tengo más de veinte cuadernos."
+      ],
+      [
+       "Minél többet olvasok, annál többet értek.",
+       "Cuanto más leo, más entiendo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A 20. lecke után ajánlott"
+}
