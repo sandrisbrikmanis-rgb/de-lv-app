@@ -1,0 +1,395 @@
+{
+ "id": "pageFalseFriends",
+ "title": "Falske venner",
+ "subtitle": "carta, éxito, gimnasio",
+ "intro": "Noen spanske ord ser kjente ut, men betyr noe annet. Her er de som det er lett å ta feil av.",
+ "sections": [
+  {
+   "title": "Ser kjent ut, betyr noe annet",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermana está en el gimnasio.",
+       "Søsteren min er på treningssenteret. (ikke på gymnaset)"
+      ],
+      [
+       "El conductor abre la puerta.",
+       "Sjåføren åpner døren. (ikke konduktøren)"
+      ],
+      [
+       "La película tiene mucho éxito.",
+       "Filmen har stor suksess. (ikke engelsk *exit*, utgang)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el autobús",
+       "buss"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "el curso",
+       "kurs"
+      ],
+      [
+       "la estación",
+       "stasjon"
+      ],
+      [
+       "el vestido",
+       "kjole"
+      ],
+      [
+       "la tía",
+       "tante"
+      ],
+      [
+       "sucio, sucia",
+       "skitten"
+      ],
+      [
+       "comprar",
+       "å kjøpe"
+      ],
+      [
+       "necesitar",
+       "å trenge"
+      ],
+      [
+       "buscar",
+       "å lete etter"
+      ],
+      [
+       "estudiar",
+       "å studere"
+      ],
+      [
+       "cerca de",
+       "i nærheten av"
+      ],
+      [
+       "el restaurante",
+       "restaurant"
+      ],
+      [
+       "trae",
+       "kommer med, tar med (hit)"
+      ],
+      [
+       "interesante",
+       "interessant"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Minner om et internasjonalt ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la carta*",
+       "brev",
+       "ligner på «kart»"
+      ],
+      [
+       "*el conductor*",
+       "sjåfør, fører (av bil, buss)",
+       "ligner på «konduktør»"
+      ],
+      [
+       "*la firma*",
+       "underskrift",
+       "ligner på «firma»; betyr sjeldnere også firma"
+      ],
+      [
+       "*el gimnasio*",
+       "treningssenter, gymsal",
+       "ligner på «gymnas»"
+      ],
+      [
+       "*el instituto*",
+       "videregående skole (i Spania)",
+       "ligner på «institutt»; betyr noen ganger også institutt"
+      ],
+      [
+       "*la mermelada*",
+       "syltetøy",
+       "ligner på «marmelade», som på norsk oftest er av sitrusfrukter"
+      ],
+      [
+       "*la novela*",
+       "roman",
+       "ligner på «novelle»"
+      ],
+      [
+       "*el profesor*",
+       "lærer, også ved universitetet",
+       "ligner på «professor»"
+      ],
+      [
+       "*asistir a*",
+       "å gå på, å være til stede ved",
+       "ligner på «å assistere»"
+      ],
+      [
+       "*actualmente*",
+       "for tiden, nå",
+       "ligner på «aktuelt»; er heller ikke engelsk *actually*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito tu firma aquí.",
+       "Jeg trenger underskriften din her."
+      ],
+      [
+       "Mi hermano estudia en el instituto.",
+       "Broren min går på videregående skole."
+      ],
+      [
+       "Los niños comen pan con mermelada.",
+       "Barna spiser brød med syltetøy."
+      ],
+      [
+       "Leo una novela muy larga.",
+       "Jeg leser en veldig lang roman."
+      ],
+      [
+       "Luis asiste a un curso de español.",
+       "Luis går på spanskkurs."
+      ],
+      [
+       "Actualmente vivimos en Riga.",
+       "For tiden bor vi i Riga."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Minner om et engelsk ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*constipado*",
+       "forkjølet",
+       "ligner på *constipated* og norsk «konstipert» (forstoppet)"
+      ],
+      [
+       "*embarazada*",
+       "gravid",
+       "ligner på *embarrassed* (flau)"
+      ],
+      [
+       "*el éxito*",
+       "suksess",
+       "ligner på *exit* (utgang)"
+      ],
+      [
+       "*largo*",
+       "lang",
+       "ligner på *large* (stor); en høy person er *alto*"
+      ],
+      [
+       "*la librería*",
+       "bokhandel",
+       "ligner på *library* (bibliotek)"
+      ],
+      [
+       "*once*",
+       "elleve",
+       "ligner på *once* (én gang)"
+      ],
+      [
+       "*el pariente*",
+       "slektning",
+       "ligner på *parent* (mor eller far)"
+      ],
+      [
+       "*la ropa*",
+       "klær",
+       "ligner på *rope* (tau) og norsk «å rope»; entall på spansk: *la ropa está …*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo está constipado y se queda en casa.",
+       "Pablo er forkjølet og blir hjemme."
+      ],
+      [
+       "Mi tía está embarazada.",
+       "Tanten min er gravid."
+      ],
+      [
+       "El vestido es muy largo.",
+       "Kjolen er veldig lang."
+      ],
+      [
+       "Compro libros en esta librería.",
+       "Jeg kjøper bøker i denne bokhandelen."
+      ],
+      [
+       "Mis parientes viven en Sevilla.",
+       "Slektningene mine bor i Sevilla."
+      ],
+      [
+       "La ropa está en el armario.",
+       "Klærne er i skapet."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*constipado* i denne betydningen sier man i Spania. Overalt forstår man også *resfriado*."
+    }
+   ]
+  },
+  {
+   "title": "Hvordan sier man det, da?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "kart (geografisk)",
+       "*el mapa*"
+      ],
+      [
+       "bankkort",
+       "*la tarjeta*"
+      ],
+      [
+       "firma, bedrift",
+       "*la empresa*"
+      ],
+      [
+       "bibliotek",
+       "*la biblioteca*"
+      ],
+      [
+       "utgang",
+       "*la salida*"
+      ],
+      [
+       "stor",
+       "*grande*"
+      ],
+      [
+       "foreldre (far og mor)",
+       "*los padres*"
+      ],
+      [
+       "én gang",
+       "*una vez*"
+      ],
+      [
+       "egentlig, faktisk",
+       "*en realidad*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Busco la estación en el mapa.",
+       "Jeg leter etter stasjonen på kartet."
+      ],
+      [
+       "¿Dónde está la salida?",
+       "Hvor er utgangen?"
+      ],
+      [
+       "Mis padres trabajan en una empresa grande.",
+       "Foreldrene mine arbeider i en stor bedrift."
+      ],
+      [
+       "En realidad, no tengo tiempo.",
+       "Egentlig har jeg ikke tid."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ett ord kan ha flere betydninger. På restaurant er *la carta* menyen, jamfør «à la carte» på norsk: *¿Nos trae la carta?* — Kan vi få menyen?"
+    },
+    {
+     "t": "text",
+     "s": "Mange internasjonale ord betyr likevel det du tror: *el hotel, el restaurante, la música*. Hvis et ord virker rart i setningen, bør du slå det opp i ordboken."
+    }
+   ]
+  },
+  {
+   "title": "Oversett",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Brevet fra bestefar er veldig langt.",
+       "La carta del abuelo es muy larga."
+      ],
+      [
+       "Hvor er underskriften din?",
+       "¿Dónde está tu firma?"
+      ],
+      [
+       "Bussjåføren er syk. (en mann)",
+       "El conductor del autobús está enfermo."
+      ],
+      [
+       "For tiden arbeider jeg på en skole. (med *actualmente*)",
+       "Actualmente trabajo en una escuela."
+      ],
+      [
+       "Bokhandelen er i nærheten av biblioteket.",
+       "La librería está cerca de la biblioteca."
+      ],
+      [
+       "María er gravid.",
+       "María está embarazada."
+      ],
+      [
+       "Klærne er skitne.",
+       "La ropa está sucia."
+      ],
+      [
+       "Denne romanen er interessant.",
+       "Esta novela es interesante."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales etter leksjon 21"
+}

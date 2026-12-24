@@ -1,0 +1,534 @@
+{
+ "id": "pageNumbers",
+ "title": "Tall og mengder",
+ "subtitle": "treinta y uno, doscientas, la mitad",
+ "intro": "Tallene fra 1 til 10 kan du allerede. Her finner du større tall, regning, brøker og hvordan man sier «en liter melk» og «mer enn hundre».",
+ "sections": [
+  {
+   "title": "Kort oversikt",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo treinta y dos libros.",
+       "Jeg har trettito bøker."
+      ],
+      [
+       "Dos más dos son cuatro.",
+       "To pluss to er fire."
+      ],
+      [
+       "Compro un litro de leche.",
+       "Jeg kjøper en liter melk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "costar (cuesta, cuestan)",
+       "å koste"
+      ],
+      [
+       "el euro",
+       "euro"
+      ],
+      [
+       "la página",
+       "side (i bok)"
+      ],
+      [
+       "la persona",
+       "person, menneske"
+      ],
+      [
+       "el pueblo",
+       "landsby"
+      ],
+      [
+       "el litro",
+       "liter"
+      ],
+      [
+       "el kilo",
+       "kilo"
+      ],
+      [
+       "la harina",
+       "mel"
+      ],
+      [
+       "la patata",
+       "potet"
+      ],
+      [
+       "entender (entiendo)",
+       "å forstå"
+      ],
+      [
+       "dormir (duermo)",
+       "å sove"
+      ],
+      [
+       "comprar",
+       "å kjøpe"
+      ],
+      [
+       "necesitar",
+       "å trenge"
+      ],
+      [
+       "beber",
+       "å drikke"
+      ],
+      [
+       "estudiar",
+       "å studere"
+      ],
+      [
+       "caro, cara",
+       "dyr (om pris)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fra 11 til 100",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "once",
+       "11"
+      ],
+      [
+       "doce",
+       "12"
+      ],
+      [
+       "trece",
+       "13"
+      ],
+      [
+       "catorce",
+       "14"
+      ],
+      [
+       "quince",
+       "15"
+      ],
+      [
+       "dieciséis",
+       "16"
+      ],
+      [
+       "diecisiete",
+       "17"
+      ],
+      [
+       "dieciocho",
+       "18"
+      ],
+      [
+       "diecinueve",
+       "19"
+      ],
+      [
+       "veinte",
+       "20"
+      ],
+      [
+       "veintiuno",
+       "21"
+      ],
+      [
+       "veintidós",
+       "22"
+      ],
+      [
+       "treinta",
+       "30"
+      ],
+      [
+       "treinta y uno",
+       "31"
+      ],
+      [
+       "treinta y dos",
+       "32"
+      ],
+      [
+       "cuarenta",
+       "40"
+      ],
+      [
+       "cincuenta",
+       "50"
+      ],
+      [
+       "sesenta",
+       "60"
+      ],
+      [
+       "setenta",
+       "70"
+      ],
+      [
+       "ochenta",
+       "80"
+      ],
+      [
+       "noventa",
+       "90"
+      ],
+      [
+       "cien",
+       "100"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Til og med 29 skriver man tallet i ett ord: *veinticuatro* (24). Fra 31 til 99 setter man *y* mellom tierne og enerne: *cuarenta y cinco* (45). Aksenttegn har *dieciséis, veintidós, veintitrés, veintiséis* og også formen *veintiún*."
+    },
+    {
+     "t": "text",
+     "s": "Hvis tallet slutter på «én», sier man *veintiún*, *treinta y un* foran et hankjønnsord, men *veintiuna*, *treinta y una* foran et hunkjønnsord. Substantivet står i flertall."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi padre tiene cuarenta y un años.",
+       "Faren min er førtiett år."
+      ],
+      [
+       "En la escuela hay veintiuna mesas.",
+       "Det er tjueett bord på skolen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cien*, *ciento*, *doscientos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nøyaktig hundre er *cien*; det sier man også foran *mil*: *cien mil*. Fra 101 til 199 sier man *ciento*, og etter det setter man ikke *y*: *ciento uno* (101), *ciento veinte* (120). Norsk har derimot «og»: «hundre og tjue»."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doscientos, doscientas",
+       "200"
+      ],
+      [
+       "trescientos, trescientas",
+       "300"
+      ],
+      [
+       "cuatrocientos, cuatrocientas",
+       "400"
+      ],
+      [
+       "quinientos, quinientas",
+       "500",
+       "egen form"
+      ],
+      [
+       "seiscientos, seiscientas",
+       "600"
+      ],
+      [
+       "setecientos, setecientas",
+       "700",
+       "*sete-*, ikke *siete-*"
+      ],
+      [
+       "ochocientos, ochocientas",
+       "800"
+      ],
+      [
+       "novecientos, novecientas",
+       "900",
+       "*nove-*, ikke *nueve-*"
+      ],
+      [
+       "mil",
+       "1000"
+      ],
+      [
+       "dos mil",
+       "2000"
+      ],
+      [
+       "un millón",
+       "1 000 000"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Hundrerne fra 200 til 900 retter seg etter substantivet: *doscientos libros*, *doscientas casas*. *cien* og *mil* endrer seg ikke etter kjønn. Tusen er bare *mil*, uten *un*. Hvis substantivet kommer rett etter *millón*, setter man *de* foran det: *un millón de euros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El coche cuesta cien mil euros.",
+       "Bilen koster hundre tusen euro."
+      ],
+      [
+       "El libro tiene ciento veinte páginas.",
+       "Boken har hundre og tjue sider."
+      ],
+      [
+       "En el pueblo hay doscientas casas.",
+       "Det er to hundre hus i landsbyen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Årstall leser man som et vanlig tall: 2026 er *dos mil veintiséis*, 1985 er *mil novecientos ochenta y cinco*."
+    }
+   ]
+  },
+  {
+   "title": "Regning",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*más*",
+       "pluss"
+      ],
+      [
+       "*menos*",
+       "minus"
+      ],
+      [
+       "*por*",
+       "ganger"
+      ],
+      [
+       "*entre*",
+       "delt på"
+      ],
+      [
+       "*son*",
+       "er (resultatet)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Diez menos tres son siete.",
+       "Ti minus tre er sju."
+      ],
+      [
+       "Tres por cinco son quince.",
+       "Tre ganger fem er femten."
+      ],
+      [
+       "Veinte entre cuatro son cinco.",
+       "Tjue delt på fire er fem."
+      ],
+      [
+       "¿Cuánto es siete más ocho?",
+       "Hvor mye er sju pluss åtte?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Hvis resultatet er én, sier man *es*: *Tres menos dos es uno.*"
+    }
+   ]
+  },
+  {
+   "title": "Halvparten, en fjerdedel, en liter melk",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la mitad de*",
+       "halvparten av"
+      ],
+      [
+       "*un tercio de*",
+       "en tredjedel av"
+      ],
+      [
+       "*un cuarto de*",
+       "en kvart",
+       "ofte med en måleenhet: *un cuarto de kilo*"
+      ],
+      [
+       "*una cuarta parte de*",
+       "en fjerdedel",
+       "ofte om en gruppe eller en større mengde"
+      ],
+      [
+       "*medio, media*",
+       "halv, halvt",
+       "uten *un*: *medio litro*, *media hora*"
+      ],
+      [
+       "*… y medio, … y media*",
+       "… og en halv",
+       "*un kilo y medio* — halvannen kilo, *dos horas y media* — to og en halv time"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Etter liter, kilo eller glass setter man *de*, og etter det er det vanligvis ingen artikkel: *un litro de leche*, *un vaso de agua*. På norsk er det ingen preposisjon her: «en liter melk»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La mitad de los alumnos tienen hermanos.",
+       "Halvparten av elevene har søsken."
+      ],
+      [
+       "Una cuarta parte de los alumnos son niñas.",
+       "En fjerdedel av elevene er jenter."
+      ],
+      [
+       "Necesito medio kilo de harina.",
+       "Jeg trenger en halv kilo mel."
+      ],
+      [
+       "El abuelo bebe un vaso de agua.",
+       "Bestefar drikker et glass vann."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Etter *la mitad de los alumnos* og *una cuarta parte de los alumnos* står verbet ofte i flertall, men entall er også riktig: *La mitad de los alumnos tiene hermanos.*"
+    }
+   ]
+  },
+  {
+   "title": "Mer enn hundre; jo …, desto …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Foran et tall heter «mer enn» *más de* og «mindre enn» *menos de*. Når man sammenligner personer eller ting, blir *que* stående (leksjon 12): *más alto que yo*. «Omtrent» heter *unos* eller *unas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuesta más de cien euros.",
+       "Det koster mer enn hundre euro."
+      ],
+      [
+       "Aquí trabajan menos de diez personas.",
+       "Her arbeider det mindre enn ti personer."
+      ],
+      [
+       "La profesora tiene unos treinta años.",
+       "Lærerinnen er omtrent tretti år."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "«Jo …, desto …» heter *cuanto más…, más…* eller *cuanto más…, menos…*. Foran et substantiv retter *cuanto* seg etter det: *cuantos más libros*, *cuantas más casas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuanto más estudio, más entiendo.",
+       "Jo mer jeg studerer, desto mer forstår jeg."
+      ],
+      [
+       "Cuanto más trabaja Luis, menos duerme.",
+       "Jo mer Luis arbeider, desto mindre sover han."
+      ],
+      [
+       "Cuanto más grande es la casa, más cara es.",
+       "Jo større huset er, desto dyrere er det."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "Etter tall som slutter på «én», står substantivet i flertall på spansk, akkurat som i norsk «tjueén bøker»: *veintiún libros*, *veintiún años*. Husk også kjønnet: *veintiuna casas*."
+    },
+    {
+     "t": "text",
+     "s": "*cuarto* betyr både «fjerde» og «kvart»: *el cuarto día* — den fjerde dagen, *un cuarto de kilo* — en kvart kilo."
+    }
+   ]
+  },
+  {
+   "title": "Oversett",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Moren min er femti år.",
+       "Mi madre tiene cincuenta años."
+      ],
+      [
+       "Boken koster femten euro.",
+       "El libro cuesta quince euros."
+      ],
+      [
+       "Det er fem hundre vinduer på skolen.",
+       "En la escuela hay quinientas ventanas."
+      ],
+      [
+       "Ti minus fire er seks.",
+       "Diez menos cuatro son seis."
+      ],
+      [
+       "Jeg kjøper en kilo poteter.",
+       "Compro un kilo de patatas."
+      ],
+      [
+       "Jeg spiser halvparten av dette eplet. (med *la mitad*)",
+       "Como la mitad de esta manzana."
+      ],
+      [
+       "Jeg har mer enn tjue skrivebøker.",
+       "Tengo más de veinte cuadernos."
+      ],
+      [
+       "Jo mer jeg leser, desto mer forstår jeg.",
+       "Cuanto más leo, más entiendo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales etter leksjon 20"
+}
