@@ -38607,7 +38607,7 @@ const A2_WORDS = [
   },
   {
     "de": "sich setzen",
-    "lv": "sech sëtzen",
+    "lv": "sech setzen",
     "level": "A2"
   },
   {
