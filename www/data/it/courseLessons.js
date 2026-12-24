@@ -1532,7 +1532,8 @@ const COURSE_LESSON_DATA = {
           "dreizehn (draitseen) — tredici",
           "zwanzig (tsvantsih) — venti",
           "das Lineal (lineaal) — il righello",
-          "der Sohn (soon) — il figlio"
+          "der Sohn (soon) — il figlio",
+          "die Tochter — la figlia"
         ]
       },
       {

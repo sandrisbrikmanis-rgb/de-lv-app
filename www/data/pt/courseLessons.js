@@ -1532,7 +1532,8 @@ const COURSE_LESSON_DATA = {
           "dreizehn (draitsên) — treze",
           "zwanzig (tsvántsich) — vinte",
           "das Lineal (lineál) — a régua",
-          "der Sohn (zôn) — o filho"
+          "der Sohn (zôn) — o filho",
+          "die Tochter — a filha"
         ]
       },
       {

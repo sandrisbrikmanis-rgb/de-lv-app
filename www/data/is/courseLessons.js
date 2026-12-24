@@ -1532,7 +1532,8 @@ const COURSE_LESSON_DATA = {
           "dreizehn (drætsen) — þrettán",
           "zwanzig (tsvantsihj) — tuttugu",
           "das Lineal (lineal) — reglustikan",
-          "der Sohn (son) — sonurinn"
+          "der Sohn (son) — sonurinn",
+          "die Tochter — dóttirin"
         ]
       },
       {

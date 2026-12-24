@@ -1532,7 +1532,8 @@ const COURSE_LESSON_DATA = {
           "dreizehn (drajceen) — trembëdhjetë",
           "zwanzig (cvancihj) — njëzet",
           "das Lineal (lineaal) — vizore",
-          "der Sohn (zoon) — bir"
+          "der Sohn (zoon) — bir",
+          "die Tochter — bijë"
         ]
       },
       {

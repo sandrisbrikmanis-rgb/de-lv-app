@@ -1532,7 +1532,8 @@ const COURSE_LESSON_DATA = {
           "dreizehn (draitseen) — kolmetoista",
           "zwanzig (tsvantsih) — kaksikymmentä",
           "das Lineal (lineaal) — viivoitin",
-          "der Sohn (zoon) — poika (jonkun lapsi)"
+          "der Sohn (zoon) — poika (jonkun lapsi)",
+          "die Tochter — tytär"
         ]
       },
       {

@@ -1532,7 +1532,8 @@ const COURSE_LESSON_DATA = {
           "dreizehn (drajtsen) — tretton",
           "zwanzig (tsvantsich) — tjugo",
           "das Lineal (lineal) — linjalen",
-          "der Sohn (zån) — sonen"
+          "der Sohn (zån) — sonen",
+          "die Tochter — dottern"
         ]
       },
       {

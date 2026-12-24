@@ -1532,7 +1532,8 @@ const COURSE_LESSON_DATA = {
           "dreizehn (drajcén) — trinásť",
           "zwanzig (cvancich) — dvadsať",
           "das Lineal (lineál) — pravítko",
-          "der Sohn (zón) — syn"
+          "der Sohn (zón) — syn",
+          "die Tochter — dcéra"
         ]
       },
       {

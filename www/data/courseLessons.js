@@ -1373,7 +1373,8 @@ const COURSE_LESSON_DATA = {
           "dreizehn (dreicēn) — trīspadsmit",
           "zwanzig (cvancich) — divdesmit",
           "das Lineal (lineāl) — lineāls",
-          "der Sohn (zōn) — dēls"
+          "der Sohn (zōn) — dēls",
+          "die Tochter — meita"
         ]
       },
       {

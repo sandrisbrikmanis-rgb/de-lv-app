@@ -1532,7 +1532,8 @@ const COURSE_LESSON_DATA = {
           "dreizehn (draicėn) — trylika",
           "zwanzig (cvancich) — dvidešimt",
           "das Lineal (lineal) — liniuotė",
-          "der Sohn (zon) — sūnus"
+          "der Sohn (zon) — sūnus",
+          "die Tochter — duktė"
         ]
       },
       {

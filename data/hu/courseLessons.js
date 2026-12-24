@@ -1532,7 +1532,8 @@ const COURSE_LESSON_DATA = {
           "dreizehn (drájcén) — tizenhárom",
           "zwanzig (cvancih) — húsz",
           "das Lineal (lineál) — a vonalzó",
-          "der Sohn (zón) — a fiú (valaki gyermeke)"
+          "der Sohn (zón) — a fiú (valaki gyermeke)",
+          "die Tochter — a lány (valaki gyermeke)"
         ]
       },
       {

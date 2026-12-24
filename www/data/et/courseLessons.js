@@ -1532,7 +1532,8 @@ const COURSE_LESSON_DATA = {
           "dreizehn (draitseen) — kolmteist",
           "zwanzig (tsvantsih) — kakskümmend",
           "das Lineal (lineaal) — joonlaud",
-          "der Sohn (zoon) — poeg"
+          "der Sohn (zoon) — poeg",
+          "die Tochter — tütar"
         ]
       },
       {

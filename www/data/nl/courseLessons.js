@@ -1532,7 +1532,8 @@ const COURSE_LESSON_DATA = {
           "dreizehn (draitseen) — dertien",
           "zwanzig (tsvantsich) — twintig",
           "das Lineal (lineaal) — de liniaal",
-          "der Sohn (zoon) — de zoon"
+          "der Sohn (zoon) — de zoon",
+          "die Tochter — de dochter"
         ]
       },
       {

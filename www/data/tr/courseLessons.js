@@ -1532,7 +1532,8 @@ const COURSE_LESSON_DATA = {
           "dreizehn (draytseen) — on üç",
           "zwanzig (tsvantsih) — yirmi",
           "das Lineal (lineaal) — cetvel",
-          "der Sohn (zoon) — oğul"
+          "der Sohn (zoon) — oğul",
+          "die Tochter — kız evlat"
         ]
       },
       {

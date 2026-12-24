@@ -1532,7 +1532,8 @@ const COURSE_LESSON_DATA = {
           "dreizehn (драйце́н) — тринадцять",
           "zwanzig (цванціх) — двадцять",
           "das Lineal (лінеа́ль) — лінійка",
-          "der Sohn (зо́н) — син"
+          "der Sohn (зо́н) — син",
+          "die Tochter — дочка"
         ]
       },
       {

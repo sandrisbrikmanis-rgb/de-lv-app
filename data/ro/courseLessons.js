@@ -1532,7 +1532,8 @@ const COURSE_LESSON_DATA = {
           "dreizehn (draițen) — treisprezece",
           "zwanzig (țvanțih) — douăzeci",
           "das Lineal (lineal) — riglă",
-          "der Sohn (zon) — fiu"
+          "der Sohn (zon) — fiu",
+          "die Tochter — fiică"
         ]
       },
       {

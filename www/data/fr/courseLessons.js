@@ -1532,7 +1532,8 @@ const COURSE_LESSON_DATA = {
           "dreizehn (draïtsénn) — treize",
           "zwanzig (tsvanntsich) — vingt",
           "das Lineal (linéâl) — la règle",
-          "der Sohn (zônn) — le fils"
+          "der Sohn (zônn) — le fils",
+          "die Tochter — la fille"
         ]
       },
       {

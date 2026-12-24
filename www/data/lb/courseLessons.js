@@ -1532,7 +1532,8 @@ const COURSE_LESSON_DATA = {
           "dreizehn (dreizeen) — dräizéng",
           "zwanzig (zwanzich) — zwanzeg",
           "das Lineal (lineaal) — de Lineal",
-          "der Sohn (soon) — de Jong"
+          "der Sohn (soon) — de Jong",
+          "die Tochter — d'Duechter"
         ]
       },
       {

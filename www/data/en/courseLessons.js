@@ -1532,7 +1532,8 @@ const COURSE_LESSON_DATA = {
           "dreizehn (dry-tsayn) — thirteen",
           "zwanzig (tsvahn-tsikh) — twenty",
           "das Lineal (linay-ahl) — the ruler",
-          "der Sohn (zohn) — the son"
+          "der Sohn (zohn) — the son",
+          "die Tochter — the daughter"
         ]
       },
       {

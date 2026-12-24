@@ -1532,7 +1532,8 @@ const COURSE_LESSON_DATA = {
           "dreizehn (drajtseen) — tretten",
           "zwanzig (tsvantsich) — tyve",
           "das Lineal (lineaal) — lineal",
-          "der Sohn (zoon) — søn"
+          "der Sohn (zoon) — søn",
+          "die Tochter — datter"
         ]
       },
       {

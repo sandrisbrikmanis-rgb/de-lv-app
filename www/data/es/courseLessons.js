@@ -1532,7 +1532,8 @@ const COURSE_LESSON_DATA = {
           "dreizehn (dráitseen) — trece",
           "zwanzig (tsvántsij) — veinte",
           "das Lineal (lineáal) — la regla",
-          "der Sohn (soon) — el hijo"
+          "der Sohn (soon) — el hijo",
+          "die Tochter — la hija"
         ]
       },
       {

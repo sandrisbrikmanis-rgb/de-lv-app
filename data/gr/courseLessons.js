@@ -1532,7 +1532,8 @@ const COURSE_LESSON_DATA = {
           "dreizehn (ντράιτσεν) — δεκατρία",
           "zwanzig (τσβάντσιχ) — είκοσι",
           "das Lineal (λινεάλ) — ο χάρακας",
-          "der Sohn (ζον) — ο γιος"
+          "der Sohn (ζον) — ο γιος",
+          "die Tochter — η κόρη"
         ]
       },
       {
