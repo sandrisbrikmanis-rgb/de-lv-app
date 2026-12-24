@@ -1,0 +1,179 @@
+E	a2:423	reconocer	e0	No te reconozco con esas gafas.	No te reconozco con esos lentes.	gafas → lentes	A
+E	a2:456	caer	e2	El vaso cayó al suelo.	El vaso cayó al piso.	suelo → piso	B
+E	a2:456	caer	c1e	No tires papeles al suelo.	No tires papeles al piso.	suelo → piso	B
+E	a2:467	faltar	c0e	Necesito un bolígrafo.	Necesito una pluma.	bolígrafo → pluma	B
+E	a2:467	faltar	c2w	echar de menos	extrañar	echar de menos → extrañar	A
+E	a2:467	faltar	c2e	Echo de menos a mi familia.	Extraño a mi familia.	echar de menos → extrañar	A
+E	a2:508	seguir	e3	Si sigues comiendo así, te va a doler la tripa.	Si sigues comiendo así, te va a doler la panza.	tripa → panza	A
+E	a2:569	el objeto	c2w	la asignatura	la materia	asignatura → materia	B
+E	a2:569	el objeto	c2e	Mi asignatura favorita es Historia.	Mi materia favorita es Historia.	asignatura → materia	B
+F	a2:569	el objeto	i1	la asignatura	la materia	asignatura → materia	B
+E	a2:631	colgar	e0	Cuelga el abrigo en la percha.	Cuelga el abrigo en el gancho.	percha → gancho	A
+E	a2:631	colgar	e2	No cuelgues, ahora se pone mi madre.	No cuelgues, ahorita habla contigo mi madre.	ponerse (al teléfono) → hablar	A
+E	a2:631	colgar	e4	Se enfadó y me colgó el teléfono.	Se enojó y me colgó el teléfono.	enfadarse → enojarse	A
+E	a2:673	bajar	e1	Por la noche baja la temperatura.	En la noche baja la temperatura.	por la noche → en la noche	B
+E	a2:751	frío	c1e	Por la noche hace fresco.	En la noche hace fresco.	por la noche → en la noche	B
+F	a2:807	pegar	x1	Me has pegado la gripe	Me has pegado la gripa	gripe → gripa	B
+E	a2:807	pegar	e0	Pega el sello en el sobre.	Pega el timbre en el sobre.	sello → timbre	A
+E	a2:807	pegar	e1	No pegues a tu hermano.	No le pegues a tu hermano.	pegar a → pegarle a	B
+E	a2:807	pegar	c2w	la cola	el pegamento	cola → pegamento	A
+T	a2:807	pegar	c2m	līme; rinda; aste	līme	cola → pegamento	A
+E	a2:807	pegar	c2e	Usa cola para la madera.	Usa pegamento para la madera.	cola → pegamento	A
+F	a2:807	pegar	t0	sello	timbre	sello → timbre	A
+E	a2:817	sonar	e3	Suena el teléfono, ¿lo coges tú?	Suena el teléfono, ¿contestas tú?	coger → contestar	A
+E	a2:874	enseñar	e0	Mi madre enseña matemáticas en un instituto.	Mi madre enseña matemáticas en una preparatoria.	instituto → preparatoria	A
+E	a2:874	enseñar	e1	¿Me enseñas tu habitación?	¿Me enseñas tu cuarto?	habitación → cuarto	B
+E	a2:874	enseñar	e2	Mi padre me enseñó a conducir.	Mi padre me enseñó a manejar.	conducir → manejar	A
+E	a2:988	el clavo	e4	Hay un clavo en la rueda.	Hay un clavo en la llanta.	rueda → llanta	A
+E	a2:1018	la nota	e1	Te he dejado una nota en la nevera.	Te he dejado una nota en el refrigerador.	nevera → refrigerador	B
+T	a2:1018	la nota	c0m	banknote; biļete	banknote	billete (biļete) → boleto	A
+E	a2:1018	la nota	c1e	¿Me dejas tus apuntes?	¿Me prestas tus apuntes?	dejar → prestar	B
+T	a2:1018	la nota	t1	Dabūt atzīmi ir sacar una nota: sacar un diez — dabūt desmitnieku.	Dabūt atzīmi ir sacar una nota: sacar un diez — dabūt desmitnieku. Atzīmi bieži sauc arī la calificación.	nota → calificación	B
+V	a2:1025	la matrícula	virsraksts	Numura zīme • Reģistrācija	Studenta numurs • Audzēkņu skaits	matrícula (auto) → placa; matrícula (curso) → inscripción	A
+T	a2:1025	la matrícula	x0	Galvenā doma: automašīnai la matrícula ir numura zīme, skolā vai universitātē — reģistrācija mācībām.	Galvenā doma: la matrícula ir studenta vai skolēna numurs, ko raksta apliecībā un dokumentos.	matrícula (auto) → placa; matrícula (curso) → inscripción	A
+T	a2:1025	la matrícula	x1	Par mācībām bieži saka el plazo de matrícula (reģistrācijas termiņš) un pagar la matrícula (samaksāt par reģistrāciju).	Tā sauc arī skolas vai universitātes audzēkņu kopskaitu: La matrícula subió. — Audzēkņu skaits pieauga.	matrícula (auto) → placa; matrícula (curso) → inscripción	A
+T	a2:1025	la matrícula	x2	Darbības vārds ir matricularse: Me matriculo en un curso. — Es piesakos kursam.	Pieteikties kursam ir inscribirse: Me inscribo en un curso. — Es piesakos kursam.	matricularse → inscribirse	B
+N	a2:1025	la matrícula	e0	El coche tiene matrícula francesa.	Escribe tu matrícula en el examen. = Uzraksti uz eksāmena darba savu studenta numuru.	matrícula (auto) → placa; matrícula (curso) → inscripción	A
+N	a2:1025	la matrícula	e1	La matrícula del curso termina el viernes.	La matrícula de la escuela bajó este año. = Šogad skolas audzēkņu skaits samazinājās.	matrícula (auto) → placa; matrícula (curso) → inscripción	A
+N	a2:1025	la matrícula	e2	Apunta la matrícula de ese taxi.	No recuerdo mi matrícula. = Es neatceros savu studenta numuru.	matrícula (auto) → placa; matrícula (curso) → inscripción	A
+N	a2:1025	la matrícula	e3	¿Cuánto cuesta la matrícula en esta escuela?	Esta universidad tiene una matrícula de diez mil alumnos. = Šajā universitātē ir desmit tūkstoši studentu.	matrícula (auto) → placa; matrícula (curso) → inscripción	A
+N	a2:1025	la matrícula	e4	No recuerdo la matrícula de mi coche.	La matrícula está en la credencial. = Studenta numurs ir rakstīts apliecībā.	matrícula (auto) → placa; matrícula (curso) → inscripción	A
+E	a2:1025	la matrícula	c2w	el carné de conducir	la licencia de manejo	carné de conducir → licencia de manejo	A
+E	a2:1025	la matrícula	c2e	He perdido el carné de conducir.	He perdido la licencia de manejo.	carné de conducir → licencia de manejo	A
+T	a2:1025	la matrícula	t0	Ja blakus ir coche, moto vai taxi, tā ir numura zīme, ja curso vai universidad — reģistrācija.	Ja blakus ir credencial, examen vai mi, tu, su, tas ir studenta numurs, ja escuela vai universidad un runa ir par to, cik daudz, — audzēkņu skaits.	matrícula (auto) → placa; matrícula (curso) → inscripción	A
+T	a2:1025	la matrícula	t1	Matrícula de honor ir augstākais novērtējums Spānijas skolā un universitātē.	Samaksāt par reģistrāciju mācībām ir pagar la inscripción.	matrícula → inscripción	B
+T	a2:1025	la matrícula	i0	Mašīnas numuru nesauc el número: tā ir la matrícula.	Mašīnas numura zīme parasti ir la placa vai las placas, nevis la matrícula.	matrícula → placa	A
+E	a2:1063	el/la paciente	e0	La paciente de la habitación tres duerme.	La paciente del cuarto tres duerme.	habitación → cuarto	B
+N	a2:1091	la placa	c0	la matrícula = numura zīme; reģistrācija = La matrícula del coche es nueva. – Mašīnas numura zīme ir jauna.	la matrícula = studenta numurs = No recuerdo mi matrícula. – Es neatceros savu studenta numuru.	matrícula → placa	A
+T	a2:1091	la placa	i0	Spānijā mašīnas numura zīmi parasti sauc la matrícula, retāk la placa.	Mašīnas numura zīmi bieži sauc daudzskaitlī: las placas del coche.	matrícula → placas	A
+E	a2:1109	el examen	c1w	los deberes	la tarea	los deberes → la tarea	A
+E	a2:1109	el examen	c1e	Hago los deberes por la tarde.	Hago la tarea en la tarde.	los deberes → la tarea; por la tarde → en la tarde	A
+F	a2:1109	el examen	t1	suspender	reprobar	suspender → reprobar	A
+E	a2:1110	el público	e4	La piscina pública abre en junio.	La alberca pública abre en junio.	piscina → alberca	A
+E	a2:1137	regular	e4	Un policía regula el tráfico.	Un policía regula el tránsito.	tráfico → tránsito	B
+V	a2:1170	el rollo	virsraksts	Rullis • Garlaicība	Rullis • Gara, garlaicīga runa	ser un rollo (garlaicība) → echar un rollo (gara runa)	B
+T	a2:1170	el rollo	x1	Sarunā un rollo ir kaut kas garš un garlaicīgs: ¡Qué rollo! — Kāda garlaicība!	Sarunā un rollo ir gara un garlaicīga runa: ¡Qué rollo nos echó! — Cik garu runu viņš mums teica!	ser un rollo (garlaicība) → echar un rollo (gara runa)	B
+N	a2:1170	el rollo	e1	¡Qué rollo de película!	El director nos echó un rollo de una hora. = Direktors mums stundu teica garu un garlaicīgu runu.	ser un rollo (garlaicība) → echar un rollo (gara runa)	B
+N	a2:1170	el rollo	e3	Esta clase es un rollo.	No me eches ese rollo otra vez. = Nesāc man atkal to garo runu!	ser un rollo (garlaicība) → echar un rollo (gara runa)	B
+T	a2:1170	el rollo	t0	Ja aiz rollo ir de papel vai cits materiāls, tas ir rullis, ja priekšā ir qué vai ser un — garlaicība.	Ja aiz rollo ir de papel vai cits materiāls, tas ir rullis, ja blakus ir echar — gara, garlaicīga runa.	ser un rollo (garlaicība) → echar un rollo (gara runa)	B
+T	a2:1170	el rollo	t1	Buen rollo sarunvalodā nozīmē labas attiecības vai labu noskaņu: En el equipo hay buen rollo.	Labu noskaņu sarunvalodā sauc buena onda: En el equipo hay buena onda.	buen rollo → buena onda	A
+T	a2:1170	el rollo	i0	Nozīme garlaicība ir sarunvalodas: draugiem tā der, bet oficiālā vēstulē raksti aburrido.	Nozīme gara runa ir sarunvalodas: draugiem tā der, bet oficiālā vēstulē raksti un discurso largo.	ser un rollo (garlaicība) → echar un rollo (gara runa)	B
+T	a2:1170	el rollo	i1	Par filmu saka es un rollo, nevis „está un rollo”.	Par garlaicīgu filmu saka es aburrida, nevis „es un rollo”.	es un rollo → es aburrido	B
+E	a2:1214	parecer	c1e	El gato apareció por la noche.	El gato apareció en la noche.	por la noche → en la noche	B
+E	a2:1300	encontrarse	c1w	quedar	verse	quedar → verse	B
+T	a2:1300	encontrarse	c1m	norunāt tikties	satikties; redzēties	quedar → verse	B
+E	a2:1300	encontrarse	c1e	¿Quedamos el sábado?	¿Nos vemos el sábado?	quedar → verse	B
+T	a2:1300	encontrarse	i1	Par norunātu tikšanos Spānijā biežāk saka quedar: He quedado con Marta.	Par norunātu tikšanos biežāk saka verse: Nos vemos a las cinco. — Tiekamies piecos.	quedar → verse	B
+V	a2:1304	quedar	virsraksts	Palikt pāri • Norunāt tikties • Piestāvēt	Palikt pāri • Norunāt • Piestāvēt	quedar con alguien → quedar en / quedar de	B
+T	a2:1304	quedar	x1	Ar draugiem quedar ir norunāt tikties: quedar con alguien.	Ar citiem cilvēkiem quedar en vai quedar de ir norunāt: quedar en verse — norunāt tikties.	quedar con alguien → quedar en / quedar de	B
+E	a2:1304	quedar	e1	He quedado con Ana a las seis.	He quedado de ver a Ana a las seis.	quedar con alguien → quedar en / quedar de	B
+N	a2:1304	quedar	e3	¿Quedamos mañana para comer?	Quedamos en comer juntos mañana. = Mēs norunājām rīt kopā paēst pusdienas.	quedar con alguien → quedar en / quedar de	B
+E	a2:1304	quedar	c1e	Ha sobrado mucha tarta.	Ha sobrado mucho pastel.	tarta → pastel	A
+T	a2:1304	quedar	t0	Skaties, kas ir blakus: con un cilvēks — norunāt tikties, me, te, le un apģērbs — piestāvēt, daudzums — palikt pāri.	Skaties, kas ir blakus: en vai de un darbības vārds — norunāt, me, te, le un apģērbs — piestāvēt, daudzums — palikt pāri.	quedar con alguien → quedar en / quedar de	B
+T	a2:1304	quedar	t1	¿Quedamos? draugu sarunā nozīmē „Satiekamies?”	¿En qué quedamos? nozīmē „Ko tad mēs norunājām?”	¿Quedamos? → ¿Nos vemos?	B
+T	a2:1304	quedar	i1	Saki quedar con Ana, nevis „quedar a Ana”.	Saki quedé de ver a Ana vai quedé en ver a Ana, nevis „quedé a Ana”.	quedar con alguien → quedar en / quedar de	B
+F	a2:1376	subir	t0	vídeo	video	vídeo → video	A
+V	a2:1381	conducir	virsraksts	Vadīt • Vest	Vest uz kaut ko • Vadīt raidījumu	conducir (coche) → manejar	A
+T	a2:1381	conducir	x0	Galvenā doma: conducir nozīmē vadīt mašīnu, autobusu vai motociklu.	Galvenā doma: conducir nozīmē vadīt raidījumu televīzijā vai radio.	conducir (coche) → manejar	A
+N	a2:1381	conducir	e0	Mi hermana conduce muy bien.	Mi hermana conduce un programa de televisión. = Mana māsa vada televīzijas raidījumu.	conducir (coche) → manejar	A
+N	a2:1381	conducir	e2	No me gusta conducir de noche.	Un periodista famoso conduce el programa. = Raidījumu vada slavens žurnālists.	conducir (coche) → manejar	A
+N	a2:1381	conducir	e4	Yo conduzco y tú miras el mapa.	¿Quién conduce este programa de radio? = Kas vada šo radio raidījumu?	conducir (coche) → manejar	A
+T	a2:1381	conducir	c2m	vadītājs; šoferis	šoferis; raidījuma vadītājs	conducir (coche) → manejar	A
+T	a2:1381	conducir	t0	Ja teikuma priekšmets ir cilvēks, tas ir vadīt, ja ceļš, durvis vai rīcība un aiz tā a — vest.	Ja teikuma priekšmets ir cilvēks un blakus ir programa, tas ir vadīt raidījumu, ja ceļš, durvis vai rīcība un aiz tā a — vest.	conducir (coche) → manejar	A
+T	a2:1381	conducir	t1	Vadītāja apliecība ir el carné de conducir.	Vadīt mašīnu ir manejar, un vadītāja apliecība ir la licencia de manejo.	conducir → manejar; carné de conducir → licencia de manejo	A
+E	a2:1388	el/la frente	e2	El frente del edificio es de cristal.	El frente del edificio es de vidrio.	cristal → vidrio	B
+E	a2:1392	detener	c2e	Soltaron al detenido por la tarde.	Soltaron al detenido en la tarde.	por la tarde → en la tarde	B
+T	a2:1429	el/la parte	x2	Vīriešu dzimtē el parte ir ziņojums: el parte meteorológico — laika ziņas.	Vīriešu dzimtē el parte ir oficiāls ziņojums: el parte médico — ārstu ziņojums par pacientu.	el parte del tiempo → el reporte del tiempo	A
+N	a2:1429	el/la parte	e4	Escucho el parte del tiempo en la radio.	El hospital publicó un parte médico. = Slimnīca publicēja ārstu ziņojumu.	el parte del tiempo → el reporte del tiempo	A
+E	a2:1429	el/la parte	c0e	Quiero un trozo de tarta.	Quiero un trozo de pastel.	tarta → pastel	A
+E	a2:1429	la pieza	e0	Falta una pieza del puzle.	Falta una pieza del rompecabezas.	puzle → rompecabezas	B
+F	a2:1429	la pieza	t0	puzle	rompecabezas	puzle → rompecabezas	B
+F	a2:1429	la pieza	t1	Una pieza de recambio	Una pieza de refacción	recambio → refacción	A
+T	a2:1436	la cita	i1	Ar draugiem Spānijā parasti saka He quedado con unos amigos; una cita bieži izklausās pēc romantiskas tikšanās.	Par tikšanos ar draugiem parasti saka Voy a ver a unos amigos; una cita bieži izklausās pēc romantiskas tikšanās.	quedar con → ver a	B
+T	a2:1436	el plazo	i1	Pirkt uz nomaksu ir comprar a plazos, daudzskaitlī, nevis „comprar a plazo”.	Pirkt uz nomaksu ir comprar a plazos, daudzskaitlī, nevis „comprar a plazo”. Bieži saka arī comprar en abonos.	a plazos → en abonos	B
+F	a2:1542	presentar	i1	conducir	manejar	conducir → manejar	A
+E	a2:1587	pesar	c2w	la pena	la lástima	dar pena → dar lástima	A
+T	a2:1587	pesar	c2m	skumjas; žēlums	žēlums	dar pena → dar lástima	A
+E	a2:1587	pesar	c2e	Me da pena el perro.	Me da lástima el perro.	dar pena → dar lástima	A
+T	a2:1587	pesar	i1	Ikdienā par bēdām biežāk saka la pena vai la tristeza, nevis el pesar.	Ikdienā par bēdām biežāk saka la tristeza, nevis el pesar.	la pena → la tristeza	B
+E	a2:1615	volver	c1w	devolver	regresar algo	devolver → regresar	B
+E	a2:1615	volver	c1e	Devuélveme el libro.	Regrésame el libro.	devolver → regresar	B
+F	a2:1615	volver	i1	devolver	regresar	devolver → regresar	B
+V	a2:1619	el gemelo	virsraksts	Dvīnis • Aproču poga • Ikru muskulis	Dvīnis • Ikru muskulis	gemelos (aproču pogas) → mancuernillas	A
+T	a2:1619	el gemelo	x1	Pie krekla los gemelos ir aproču pogas, ko liek piedurkņu galos.	Kājā el gemelo ir ikru muskulis, un šo nozīmi parasti lieto daudzskaitlī: los gemelos.	gemelos (aproču pogas) → mancuernillas	A
+T	a2:1619	el gemelo	x2	Kājā el gemelo ir ikru muskulis. Pēdējās divas nozīmes parasti lieto daudzskaitlī.	Ikdienā ikrus biežāk sauc las pantorrillas; los gemelos vairāk saka sportā un pie ārsta.	gemelos → pantorrillas	B
+N	a2:1619	el gemelo	e2	Lleva una camisa blanca y gemelos de plata.	Este ejercicio es bueno para los gemelos. = Šis vingrinājums ir labs ikru muskuļiem.	gemelos (aproču pogas) → mancuernillas	A
+N	a2:1619	el gemelo	e4	Le regalé unos gemelos a mi padre para la boda.	Mi amiga tiene una hermana gemela. = Manai draudzenei ir dvīņumāsa.	gemelos (aproču pogas) → mancuernillas	A
+E	a2:1619	el gemelo	c0w	el mellizo	el cuate	mellizo → cuate	B
+E	a2:1619	el gemelo	c0e	Son mellizos, pero no se parecen.	Son cuates, pero no se parecen.	mellizo → cuate	B
+T	a2:1619	el gemelo	t0	Skaties, kas ir blakus: hermano vai vecums — dvīnis, camisa — aproču pogas, correr vai doler — ikru muskuļi.	Skaties, kas ir blakus: hermano vai vecums — dvīnis, correr vai doler — ikru muskuļi.	gemelos (aproču pogas) → mancuernillas	A
+T	a2:1619	el gemelo	t1	Visas nozīmes vieno doma „divi vienādi”: dvīņi, divas pogas, divi muskuļi.	Abas nozīmes vieno doma „divi vienādi”: divi dvīņi, divi muskuļi.	gemelos (aproču pogas) → mancuernillas	A
+T	a2:1619	el gemelo	i1	Parasta krekla poga ir el botón, nevis el gemelo.	Aproču pogas ir las mancuernillas, nevis los gemelos.	gemelos (aproču pogas) → mancuernillas	A
+F	a2:1636	igual	x2	Igual viene mañana	Igual y viene mañana	igual (varbūt) → igual y	B
+E	a2:1636	igual	e2	Igual llueve esta tarde.	Igual y llueve esta tarde.	igual (varbūt) → igual y	B
+E	a2:1636	igual	e3	Tu bolso es igual que el mío.	Tu bolsa es igual que la mía.	bolso → bolsa	A
+E	a2:1661	discutir	c2w	charlar	platicar	charlar → platicar	B
+E	a2:1661	discutir	c2e	Charlamos toda la tarde.	Platicamos toda la tarde.	charlar → platicar	B
+V	b1:40	suspender	virsraksts	Pārtraukt, atcelt • Izkrist • Pakārt	Pārtraukt, atcelt • Atstādināt • Pakārt	suspender (examen) → reprobar	A
+T	b1:40	suspender	x1	Skolā suspender ir izkrist eksāmenā: suspender Matemáticas.	Skolā vai darbā suspender cilvēku nozīmē uz laiku atstādināt: Lo suspendieron tres días.	suspender (examen) → reprobar	A
+N	b1:40	suspender	e1	Mi hermano ha suspendido el examen de Física.	Suspendieron a mi hermano tres días de la escuela. = Manu brāli uz trim dienām atstādināja no skolas.	suspender (examen) → reprobar	A
+N	b1:40	suspender	e4	Si no estudias, vas a suspender.	El jefe lo suspendió una semana. = Priekšnieks viņu uz nedēļu atstādināja no darba.	suspender (examen) → reprobar	A
+T	b1:40	suspender	t0	Ja blakus ir examen vai mācību priekšmets, tas ir izkrist, ja pasākums — pārtraukt vai atcelt.	Ja aiz suspender ir a un cilvēks, tas ir atstādināt, ja pasākums — pārtraukt vai atcelt.	suspender (examen) → reprobar	A
+T	b1:40	suspender	t1	Nesekmīga atzīme ir un suspenso: He sacado un suspenso.	Izkrist eksāmenā ir reprobar, nevis suspender: He reprobado Matemáticas.	suspender (examen) → reprobar	A
+F	b1:40	suspender	i1	suspender un examen	reprobar un examen	suspender (examen) → reprobar	A
+E	b1:62	distraer	e0	El móvil me distrae mucho.	El celular me distrae mucho.	móvil → celular	A
+E	b1:85	reproducir	e0	Este altavoz reproduce música del móvil.	Esta bocina reproduce música del celular.	altavoz → bocina; móvil → celular	A
+E	b1:85	reproducir	e3	No puedo reproducir el vídeo.	No puedo reproducir el video.	vídeo → video	A
+E	b1:85	reproducir	c2e	Grabé el concierto con el móvil.	Grabé el concierto con el celular.	móvil → celular	A
+F	b1:85	reproducir	t0	vídeo	video	vídeo → video	A
+E	b1:191	el encargo	e1	Hacemos tartas por encargo.	Hacemos pasteles por encargo.	tarta → pastel	A
+F	b1:191	el encargo	i1	los deberes	la tarea	los deberes → la tarea	A
+T	b1:209	la vista	x1	Par ainavu bieži saka daudzskaitlī: una habitación con vistas al mar — istaba ar skatu uz jūru.	Par skatu no istabas saka con vista a: una habitación con vista al mar — istaba ar skatu uz jūru.	con vistas a → con vista a	B
+E	b1:209	la vista	e3	Queremos una habitación con vistas al mar.	Queremos una habitación con vista al mar.	con vistas a → con vista a	B
+V	b1:225	el extracto	virsraksts	Izraksts • Kopsavilkums • Ekstrakts	Fragments • Kopsavilkums • Ekstrakts	extracto (de cuenta) → estado de cuenta	A
+T	b1:225	el extracto	x0	Galvenā doma: bankā el extracto ir konta izraksts, un arī fragments no garāka teksta ir izraksts.	Galvenā doma: el extracto ir fragments no garāka teksta, piemēram, no vēstules vai runas.	extracto (de cuenta) → estado de cuenta	A
+N	b1:225	el extracto	e0	Necesito el extracto de mi cuenta.	El profesor leyó un extracto de la carta. = Skolotājs nolasīja vēstules fragmentu.	extracto (de cuenta) → estado de cuenta	A
+N	b1:225	el extracto	e3	El banco manda los extractos por correo.	El periódico publicó un extracto del discurso. = Avīze publicēja runas fragmentu.	extracto (de cuenta) → estado de cuenta	A
+T	b1:225	el extracto	t0	Skaties, kas ir blakus: banco vai cuenta — izraksts, libro vai informe — kopsavilkums, augs vai garša — ekstrakts.	Skaties, kas ir blakus: carta vai discurso — fragments, libro vai informe — bieži kopsavilkums, augs vai garša — ekstrakts.	extracto (de cuenta) → estado de cuenta	A
+T	b1:225	el extracto	t1	Bankā pilnais nosaukums ir el extracto bancario vai el extracto de cuenta.	Bankas konta izraksts ir el estado de cuenta, nevis el extracto.	extracto (de cuenta) → estado de cuenta	A
+E	b1:375	procurar	c1e	He conseguido dos entradas.	He conseguido dos boletos.	entrada → boleto	A
+E	b1:375	procurar	c2e	Busco un piso en el centro.	Busco un departamento en el centro.	piso → departamento	A
+E	b1:396	aprobar	e0	He aprobado el examen de conducir.	He aprobado el examen de manejo.	examen de conducir → examen de manejo	A
+E	b1:396	aprobar	c0w	suspender	reprobar	suspender → reprobar	A
+T	b1:396	aprobar	c0m	izkrist; pārtraukt	izkrist (eksāmenā)	suspender → reprobar	A
+E	b1:396	aprobar	c0e	Ha suspendido Química.	Ha reprobado Química.	suspender → reprobar	A
+T	b1:396	aprobar	t1	Zemākā sekmīgā atzīme Spānijā ir pieci, un to sauc un aprobado.	Zemākā sekmīgā atzīme parasti ir seši, un sekmīga atzīme ir una calificación aprobatoria.	un aprobado → una calificación aprobatoria	A
+E	b1:628	ejecutar	e1	El ordenador ejecuta el programa muy rápido.	La computadora ejecuta el programa muy rápido.	ordenador → computadora	A
+F	b1:628	ejecutar	i0	hacer los deberes	hacer la tarea	los deberes → la tarea	A
+F	b1:653	propio	i0	cogió su abrigo	tomó su abrigo	coger → tomar	A
+E	b1:666	la impresión	e3	Tengo la impresión de que está enfadado.	Tengo la impresión de que está enojado.	enfadado → enojado	A
+E	b1:825	ahogarse	e3	El perro casi se ahoga en la piscina.	El perro casi se ahoga en la alberca.	piscina → alberca	A
+E	b1:872	perezoso	c0w	vago	flojo	vago → flojo	B
+E	b1:872	perezoso	c0e	Su primo es un vago.	Su primo es un flojo.	vago → flojo	B
+E	b1:872	perezoso	c2w	la pereza	la flojera	pereza → flojera	B
+E	b1:872	perezoso	c2e	Me da pereza cocinar.	Me da flojera cocinar.	pereza → flojera	B
+F	b1:872	perezoso	i0	pereza: Me da pereza salir	flojera: Me da flojera salir	pereza → flojera	B
+E	b1:1021	relleno	e1	El relleno de la tarta es de fresa.	El relleno del pastel es de fresa.	tarta → pastel	A
+E	b1:1086	el sexo	e0	¿Ya sabéis el sexo del bebé?	¿Ya saben el sexo del bebé?	vosotros → ustedes	A
+E	b1:1086	el sexo	c2e	Me gusta el fútbol femenino.	Me gusta el futbol femenino.	fútbol → futbol	A
+E	b1:1144	el mango	e2	Coge la sartén por el mango.	Agarra el sartén por el mango.	coger → agarrar; la sartén → el sartén	A
+F	b1:1144	el mango	t0	zumo	jugo	zumo → jugo	A
+F	b1:1144	el mango	t1	tener la sartén por el mango	tener el sartén por el mango	la sartén → el sartén	A
+F	b1:1144	el mango	i0	el pomo	la perilla	pomo → perilla	A
+F	b1:1144	el mango	i0	la manilla	la manija	manilla → manija	A
+E	b1:1247	editar	e1	Tengo que editar el vídeo antes de subirlo.	Tengo que editar el video antes de subirlo.	vídeo → video	A
+E	b1:1247	editar	e3	Siempre edito mis fotos en el móvil.	Siempre edito mis fotos en el celular.	móvil → celular	A
+F	b1:1247	editar	t0	vídeo	video	vídeo → video	A
+F	b1:1333	guardar	t0	en la nevera	en el refrigerador	nevera → refrigerador	B
+F	b1:1392	invertir	i1	dar la vuelta	voltear	dar la vuelta → voltear	B
+N	b1:1444	la plantilla	c0	la planta = augs; stāvs; pēda = Vivo en la segunda planta. – Es dzīvoju trešajā stāvā.	la planta = augs; pēda = Riego las plantas los lunes. – Es laistu augus pirmdienās.	planta (stāvs) → piso	B
+F	b1:1444	la plantilla	t1	estar en plantilla	estar de planta	estar en plantilla → estar de planta	A
+Z	b1:1567	el/la cometa	kartīte	Komēta • Pūķis		la cometa (pūķis) → el papalote; paliek tikai viena nozīme (komēta)	A
+T	b1:1678	el curso	x0	Galvenā doma: curso ir mācību kurss, bet skolā arī viss mācību gads vai klase.	Galvenā doma: curso ir mācību kurss, bet skolā arī viss mācību gads.	curso (klase) → año, grado	A
+T	b1:1678	el curso	x2	Klasi pasaka ar kārtas skaitli: estar en tercer curso — mācīties trešajā klasē vai kursā.	Klasi pasaka ar kārtas skaitli un vārdu año vai grado: estar en tercer año — mācīties trešajā klasē vai kursā.	tercer curso → tercer año	A
+E	b1:1710	el castaño	c1w	marrón	café	marrón → café	A
+E	b1:1710	el castaño	c1e	Llevo unos zapatos marrones.	Llevo unos zapatos cafés.	marrón → café	A
+T	b1:1710	el castaño	i0	Brūni mati ir pelo castaño, nevis „pelo marrón”.	Brūni mati parasti ir pelo castaño, retāk pelo café.	marrón → café	B
+F	b1:1797	la suerte	t1	echar a suertes	echar a la suerte	echar a suertes → echar a la suerte	B
+E	b1:1800	resolver	c2w	devolver	regresar algo	devolver → regresar	B
+E	b1:1800	resolver	c2e	Tengo que devolver este libro.	Tengo que regresar este libro.	devolver → regresar	B

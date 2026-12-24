@@ -1,0 +1,200 @@
+V	b1:1891	móvil	virsraksts	Mobilais tālrunis • Motīvs • Kustīgs	Motīvs • Kustīgs	móvil → celular	A
+T	b1:1891	móvil	x0	Galvenā doma: el móvil ir mobilais tālrunis, bet policijas valodā arī nozieguma motīvs.	Galvenā doma: el móvil ir motīvs, kāpēc kāds izdarījis noziegumu, bet kā īpašības vārds móvil ir kustīgs.	móvil → celular	A
+T	b1:1891	móvil	x1	Kā īpašības vārds móvil nozīmē kustīgs vai pārvietojams: una pieza móvil.	Kustīgs vai pārvietojams ir tas, ko var kustināt: una pieza móvil.	móvil → celular	A
+N	b1:1891	móvil	e0	He dejado el móvil en casa. = Es atstāju mobilo tālruni mājās.	El móvil fueron los celos. = Motīvs bija greizsirdība.	móvil → celular	A
+N	b1:1891	móvil	e3	Apagad los móviles, por favor. = Lūdzu, izslēdziet mobilos tālruņus!	Este robot tiene un brazo móvil. = Šim robotam ir kustīga roka.	móvil → celular	A
+N	b1:1891	móvil	c0	el teléfono fijo = stacionārais tālrunis = Ya no tenemos teléfono fijo. – Mums vairs nav stacionārā tālruņa.	el celular = mobilais tālrunis = He dejado el celular en casa. – Es atstāju mobilo tālruni mājās.	móvil → celular	A
+T	b1:1891	móvil	t0	Ja blakus ir crimen, robo vai policía, tas var būt motīvs, ja blakus ir llamar vai mensaje — tālrunis.	Ja blakus ir crimen, robo vai policía, tas parasti ir motīvs, ja pieza vai objeto — kustīgs.	móvil → celular	A
+E	b1:1909	la bata	c0w	el albornoz	la bata de baño	albornoz → bata de baño	A
+E	b1:1909	la bata	c0e	El albornoz está en el baño.	La bata de baño está en el baño.	albornoz → bata de baño	A
+T	b1:1909	la bata	i0	Frotē halāts pēc dušas ir el albornoz, nevis la bata.	Frotē halāts pēc dušas ir la bata de baño.	albornoz → bata de baño	A
+E	b1:1909	la bata	e4	Abrió la puerta en bata y zapatillas.	Abrió la puerta en bata y pantuflas.	zapatillas → pantuflas	A
+E	b1:1909	la bata	c1w	el pijama	la pijama	el pijama → la pijama	A
+E	b1:1909	la bata	c1e	Los niños ya llevan el pijama.	Los niños ya llevan la pijama.	el pijama → la pijama	A
+E	b1:1919	laborioso	c2w	perezoso	flojo	perezoso → flojo	B
+E	b1:1919	laborioso	c2e	Mi gato es muy perezoso.	Mi gato es muy flojo.	perezoso → flojo	B
+E	b1:1930	murmurar	c2w	cotillear	chismear	cotillear → chismear	A
+E	b1:1930	murmurar	c2e	Pasan la tarde cotilleando.	Pasan la tarde chismeando.	cotillear → chismear	A
+E	b1:1958	la costura	e2	Las costuras de esta chaqueta son muy fuertes.	Las costuras de esta chamarra son muy fuertes.	chaqueta → chamarra	A
+T	b1:1986	el nivel	c1m	stāvs; dzīvoklis	stāvs; grīda	piso (dzīvoklis) → departamento	A
+T	b1:1986	el nivel	i1	Mājas stāvs ir el piso vai la planta, nevis el nivel.	Mājas stāvs ir el piso, nevis el nivel.	planta → piso	B
+E	b1:2001	inútil	c2w	estropeado	descompuesto	estropeado → descompuesto	B
+E	b1:2001	inútil	c2e	El horno está estropeado.	El horno está descompuesto.	estropeado → descompuesto	B
+E	b1:2037	el órgano	c2e	El piano está en el salón.	El piano está en la sala.	salón → sala	A
+E	b1:2039	el organismo	e1	Este organismo público ayuda a los parados.	Este organismo público ayuda a los desempleados.	parado → desempleado	A
+F	b1:2043	local	x1	alquilar un local	rentar un local	alquilar → rentar	B
+E	b1:2043	local	c0w	la habitación	el cuarto	habitación → cuarto	B
+E	b1:2043	local	c0e	La habitación tiene dos ventanas.	El cuarto tiene dos ventanas.	habitación → cuarto	B
+F	b1:2043	local	i0	la habitación	el cuarto	habitación → cuarto	B
+E	b1:2044	la localidad	c0w	la entrada	el boleto	entrada → boleto	A
+E	b1:2044	la localidad	c0e	He comprado dos entradas para el teatro.	He comprado dos boletos para el teatro.	entrada → boleto	A
+T	b1:2044	la localidad	c0m	biļete; ieeja	biļete	entrada → boleto	A
+F	b1:2044	la localidad	t1	la entrada	el boleto	entrada → boleto	A
+F	b1:2044	la localidad	i0	el billete	el boleto	billete → boleto	A
+N	b1:2055	el tanque	c0	el depósito = tvertne; bāka (automašīnai) = El depósito del coche está lleno. – Mašīnas bāka ir pilna.	el depósito = tvertne = El depósito de agua está lleno. – Ūdens tvertne ir pilna.	depósito (mašīnai) → tanque	A
+T	b1:2055	el tanque	i0	Spānijā mašīnas degvielas bāka ir el depósito, nevis el tanque.	Arī mašīnas degvielas bāka ir el tanque: el tanque de gasolina.	depósito (mašīnai) → tanque	A
+E	b1:2055	el tanque	c2e	La botella está en la nevera.	La botella está en el refrigerador.	nevera → refrigerador	B
+T	b1:2064	la partida	t1	Dokumentu nosaukumos partida ir izraksts: la partida de nacimiento ir dzimšanas apliecība.	Dzimšanas apliecība ir el acta de nacimiento, nevis la partida.	partida de nacimiento → acta de nacimiento	A
+V	b1:2066	el pase	virsraksts	Caurlaide • Piespēle • Seanss	Caurlaide • Piespēle	pase (kino) → función	A
+T	b1:2066	el pase	x1	Kinoteātrī el pase ir filmas seanss: el pase de las ocho — seanss astoņos.	Kinoteātrī filmas seanss ir la función: la función de las ocho — seanss astoņos.	pase (kino) → función	A
+N	b1:2066	el pase	e2	Vamos al último pase de la película. = Mēs ejam uz filmas pēdējo seansu.	Muéstrale tu pase al guardia. = Parādi sargam savu caurlaidi!	pase (kino) → función	A
+T	b1:2066	el pase	t0	Ieeja un apsargs — caurlaide, bumba — piespēle, kino — seanss.	Ieeja un apsargs — caurlaide, bumba — piespēle.	pase (kino) → función	A
+E	b1:2066	el pase	c1w	la entrada	el boleto	entrada → boleto	A
+E	b1:2066	el pase	c1e	La entrada cuesta ocho euros.	El boleto cuesta ocho euros.	entrada → boleto	A
+T	b1:2066	el pase	c1m	biļete; ieeja	biļete	entrada → boleto	A
+V	b1:2067	la pasta	virsraksts	Makaroni • Pasta • Nauda	Makaroni • Pasta	pasta (nauda) → lana	A
+T	b1:2067	la pasta	x1	Sarunvalodā la pasta ir nauda: tener pasta — būt pie naudas.	Sarunvalodā nauda ir la lana, nevis la pasta: tener lana — būt pie naudas.	pasta (nauda) → lana	A
+E	b1:2067	la pasta	e0	Hoy comemos pasta con tomate.	Hoy comemos pasta con jitomate.	tomate → jitomate	A
+N	b1:2067	la pasta	e2	Ese coche cuesta mucha pasta. = Tā mašīna maksā lielu naudu.	Mezcla el polvo con agua hasta formar una pasta. = Maisi pulveri ar ūdeni, līdz rodas bieza pasta!	pasta (nauda) → lana	A
+N	b1:2067	la pasta	e4	No tengo pasta para ir al cine. = Man nav naudas, lai ietu uz kino.	Esta pasta de dientes sabe a menta. = Šī zobu pasta garšo pēc piparmētras.	pasta (nauda) → lana	A
+T	b1:2067	la pasta	t0	Ar comer un cocer tie ir makaroni, ar de dientes — pasta, ar costar un ganar sarunvalodā — nauda.	Ar comer un cocer tie ir makaroni, ar de dientes — zobu pasta.	pasta (nauda) → lana	A
+T	b1:2067	la pasta	t1	Daudzskaitlis las pastas parasti ir mazi cepumi pie tējas: té con pastas.	Mazi cepumi pie tējas ir las galletas: té con galletas.	pastas → galletas	B
+T	b1:2067	la pasta	i0	Nauda nozīmē pasta tikai draugu sarunās; bankā vai vēstulē saki el dinero.	Vārdu la lana par naudu lieto tikai draugu sarunās; bankā vai vēstulē saki el dinero.	pasta (nauda) → lana	A
+E	b1:2085	la prenda	c1e	La fianza del piso es de mil euros.	La fianza del departamento es de mil euros.	piso → departamento	A
+V	b1:2089	la pipa	virsraksts	Pīpe • Saulespuķu sēkla	Pīpe • Cisternas mašīna	pipa (sēkla) → semilla de girasol	A
+T	b1:2089	la pipa	x0	Galvenā doma: pipa ir pīpe, ko smēķē, un arī grauzdēta saulespuķu sēkla, ko Spānijā ēd kā uzkodu.	Galvenā doma: pipa ir pīpe, ko smēķē, un arī cisternas mašīna, kas ved ūdeni vai gāzi.	pipa (sēkla) → semilla de girasol	A
+T	b1:2089	la pipa	x1	Smēķēt pīpi ir fumar en pipa. Ēst saulespuķu sēklas ir comer pipas.	Smēķēt pīpi ir fumar en pipa. Mašīna, kas ved ūdeni, ir una pipa de agua.	pipa (sēkla) → semilla de girasol	A
+T	b1:2089	la pipa	x2	Sēklas parasti min daudzskaitlī: las pipas, una bolsa de pipas.	Abas nozīmes ir sieviešu dzimtē: la pipa, las pipas.	pipa (sēkla) → semilla de girasol	A
+N	b1:2089	la pipa	e1	Comemos pipas en el parque. = Mēs parkā ēdam saulespuķu sēklas.	La pipa trae agua al pueblo. = Cisternas mašīna ved ūdeni uz ciematu.	pipa (sēkla) → semilla de girasol	A
+N	b1:2089	la pipa	e3	¿Me das una pipa de tu bolsa? = Vai iedosi man vienu saulespuķu sēklu no sava maisiņa?	Pedimos una pipa porque no hay agua. = Mēs pasūtījām cisternas mašīnu, jo nav ūdens.	pipa (sēkla) → semilla de girasol	A
+N	b1:2089	la pipa	e4	El suelo está lleno de cáscaras de pipas. = Grīda ir pilna ar saulespuķu sēklu čaumalām.	El chofer de la pipa llegó temprano. = Cisternas mašīnas šoferis atbrauca agri.	pipa (sēkla) → semilla de girasol	A
+T	b1:2089	la pipa	t0	Ja blakus ir fumar, tā ir pīpe, ja comer vai bolsa — saulespuķu sēklas.	Ja blakus ir fumar, tā ir pīpe, ja agua, gas vai chofer — cisternas mašīna.	pipa (sēkla) → semilla de girasol	A
+T	b1:2089	la pipa	t1	Sarunvalodā pasarlo pipa nozīmē lieliski pavadīt laiku: Lo pasamos pipa.	Ko mašīna ved, pasaka ar de: una pipa de agua, una pipa de gas.	pasarlo pipa → pasarla muy bien	A
+T	b1:2089	la pipa	i1	Sēklas, ko sēj dārzā, ir las semillas; las pipas ir tās, ko ēd vai kas ir auglī.	Saulespuķu sēklas, ko ēd kā uzkodu, ir las semillas de girasol, nevis las pipas.	pipa (sēkla) → semilla de girasol	A
+E	b1:2096	el cuidado	c1e	Escuchad con atención.	Escuchen con atención.	escuchad → escuchen	A
+V	b1:2105	el tapón	virsraksts	Korķis • Sastrēgums	Korķis • Ausu aizbāznis	tapón (sastrēgums) → embotellamiento	A
+T	b1:2105	el tapón	x0	Galvenā doma: tapón ir kaut kas, kas aizsprosto: pudelei tas ir korķis, ceļam — sastrēgums.	Galvenā doma: tapón ir kaut kas, kas aizsprosto caurumu: pudelei tas ir korķis, ausij — aizbāznis.	tapón (sastrēgums) → embotellamiento	A
+N	b1:2105	el tapón	e1	Hay un tapón en la entrada de la ciudad. = Pie iebrauktuves pilsētā ir sastrēgums.	Duermo con tapones en los oídos. = Es guļu ar aizbāžņiem ausīs.	tapón (sastrēgums) → embotellamiento	A
+E	b1:2105	el tapón	e2	Pon el tapón en la bañera.	Pon el tapón en la tina.	bañera → tina	A
+N	b1:2105	el tapón	e3	Llegué tarde por culpa de un tapón. = Es nokavēju sastrēguma dēļ.	Los tapones protegen los oídos del ruido. = Aizbāžņi aizsargā ausis no trokšņa.	tapón (sastrēgums) → embotellamiento	A
+E	b1:2105	el tapón	c0w	el atasco	el embotellamiento	atasco → embotellamiento	B
+E	b1:2105	el tapón	c0e	Hay un atasco en la autopista.	Hay un embotellamiento en la autopista.	atasco → embotellamiento	B
+T	b1:2105	el tapón	c2m	vāks; uzkoda	vāks	tapa (uzkoda) → botana	A
+T	b1:2105	el tapón	t0	Pudele un vanna — korķis, ceļš un mašīnas — sastrēgums.	Pudele un vanna — korķis, ausis un troksnis — aizbāznis.	tapón (sastrēgums) → embotellamiento	A
+T	b1:2105	el tapón	i0	Biežākais vārds sastrēgumam Spānijā ir el atasco; el tapón ir sarunvalodīgāks.	Sastrēgums uz ceļa ir el embotellamiento, nevis el tapón.	tapón (sastrēgums) → embotellamiento	A
+F	b1:2122	estallar	x1	un neumático	una llanta	neumático → llanta	A
+E	b1:2122	estallar	c0e	La caldera explotó por la noche.	La caldera explotó en la noche.	por la noche → en la noche	B
+E	b1:2130	la poesía	c2e	Leo una novela policíaca.	Leo una novela policiaca.	policíaca → policiaca	A
+V	b1:2132	el polo	virsraksts	Pols • Polo krekls • Saldējums uz kociņa	Pols • Polo krekls • Polo (sporta spēle)	polo (saldējums) → paleta	A
+T	b1:2132	el polo	x0	Galvenā doma: polo ir Zemes pols, bet ikdienā arī polo krekls ar apkakli un augļu saldējums uz kociņa.	Galvenā doma: polo ir Zemes pols, bet ikdienā arī polo krekls ar apkakli un sporta spēle polo.	polo (saldējums) → paleta	A
+E	b1:2132	el polo	e1	Lleva un polo azul y vaqueros.	Lleva un polo azul y pantalones de mezclilla.	vaqueros → pantalones de mezclilla	A
+N	b1:2132	el polo	e2	Los niños quieren un polo de limón. = Bērni grib citronu saldējumu uz kociņa.	Los jugadores de polo montan a caballo. = Polo spēlētāji jāj ar zirgiem.	polo (saldējums) → paleta	A
+N	b1:2132	el polo	e4	Se me ha caído el polo al suelo. = Man saldējums nokrita zemē.	El polo es un deporte caro. = Polo ir dārgs sporta veids.	polo (saldējums) → paleta	A
+E	b1:2132	el polo	c1w	la camiseta	la playera	camiseta → playera	B
+E	b1:2132	el polo	c1e	Esta camiseta es de algodón.	Esta playera es de algodón.	camiseta → playera	B
+T	b1:2132	el polo	t0	Karte un ledus — pols, skapis — polo krekls, vasara un kiosks — saldējums uz kociņa.	Karte un ledus — pols, skapis — polo krekls, zirgi un spēlētāji — sporta spēle.	polo (saldējums) → paleta	A
+T	b1:2132	el polo	i0	Krēmīgs saldējums vafelē ir el helado; el polo parasti ir sasaldēta sula uz kociņa.	Saldējums uz kociņa ir la paleta, nevis el polo; krēmīgs saldējums vafelē ir el helado.	polo (saldējums) → paleta	A
+T	b1:2183	la bomba	t1	Sarunvalodā pasarlo bomba nozīmē lieliski pavadīt laiku: Lo pasamos bomba.	La bomba atómica ir atombumba.	pasarlo bomba → pasarla muy bien	A
+E	b1:2268	la limpieza	c0e	El suelo ya está limpio.	El piso ya está limpio.	suelo → piso	B
+E	b1:2281	reclamar	e4	El dueño reclama el dinero del alquiler.	El dueño reclama el dinero de la renta.	alquiler → renta	B
+E	b1:2294	la reserva	c1w	la entrada	el boleto	entrada → boleto	A
+E	b1:2294	la reserva	c1e	Las entradas se compran por internet.	Los boletos se compran por internet.	entrada → boleto	A
+T	b1:2294	la reserva	c1m	biļete; ieeja	biļete	entrada → boleto	A
+E	b1:2298	el rescate	c0e	Rescataron a un gato del tejado.	Rescataron a un gato del techo.	tejado → techo	B
+F	b1:2298	el rescate	i0	el socorrista	el salvavidas	socorrista → salvavidas	B
+V	b1:2364	la trompa	virsraksts	Snuķis • Mežrags	Snuķis • Cūkas purns	trompa (mežrags) → corno francés	A
+T	b1:2364	la trompa	x0	Galvenā doma: trompa ir ziloņa snuķis un arī pūšamais instruments mežrags.	Galvenā doma: trompa ir ziloņa snuķis un arī cūkas purns.	trompa (mežrags) → corno francés	A
+T	b1:2364	la trompa	x2	Mūzikā saka tocar la trompa — spēlēt mežragu.	Sarunvalodā la trompa ir arī cilvēka lūpas: parar la trompa — uzmest lūpu.	trompa (mežrags) → corno francés	A
+N	b1:2364	la trompa	e1	Mi primo toca la trompa en una orquesta. = Mans brālēns orķestrī spēlē mežragu.	El cerdo busca comida con la trompa. = Cūka ar purnu meklē ēdienu.	trompa (mežrags) → corno francés	A
+N	b1:2364	la trompa	e3	La trompa es un instrumento de viento. = Mežrags ir pūšamais instruments.	El cerdo tiene lodo en la trompa. = Cūkai uz purna ir dubļi.	trompa (mežrags) → corno francés	A
+T	b1:2364	la trompa	t0	Ja teikumā ir dzīvnieks, tas ir snuķis, ja tocar vai orquesta — mežrags.	Zilonis un tauriņš — snuķis, cūka — purns.	trompa (mežrags) → corno francés	A
+T	b1:2364	la trompa	t1	Iztēlojies mežragu kā saritinātu ziloņa snuķi: abi ir garas caurules.	Mūzikas instruments mežrags ir el corno francés.	trompa (mežrags) → corno francés	A
+E	b1:2368	agitar	c1w	remover	revolver	remover → revolver	B
+E	b1:2368	agitar	c1e	Remueve la sopa con la cuchara.	Revuelve la sopa con la cuchara.	remover → revolver	B
+F	b1:2368	agitar	i0	remover	revolver	remover → revolver	B
+V	b1:2384	el sanitario	virsraksts	Mediķis • Tualetes pods • Sanitārs	Tualete • Tualetes pods • Sanitārs	sanitario (mediķis) → personal de salud	A
+T	b1:2384	el sanitario	x0	Galvenā doma: el sanitario var būt cilvēks — mediķis, vai priekšmets — tualetes pods.	Galvenā doma: el sanitario ir tualete sabiedriskā vietā vai pats tualetes pods.	sanitario (mediķis) → personal de salud	A
+T	b1:2384	el sanitario	x2	Sieviete ir la sanitaria. Daudzskaitlī los sanitarios var būt gan mediķi, gan vannasistabas iekārtas.	Uz tualetes durvīm bieži raksta Sanitarios. Īpašības vārds saskaņojas ar lietvārdu: normas sanitarias.	sanitario (mediķis) → personal de salud	A
+N	b1:2384	el sanitario	e0	Los sanitarios atendieron a los heridos. = Mediķi sniedza palīdzību ievainotajiem.	Los sanitarios están al fondo del pasillo. = Tualetes ir gaiteņa galā.	sanitario (mediķis) → personal de salud	A
+N	b1:2384	el sanitario	e3	Una sanitaria me tomó la tensión. = Mediķe man izmērīja asinsspiedienu.	El sanitario de la gasolinera está limpio. = Degvielas uzpildes stacijas tualete ir tīra.	sanitario (mediķis) → personal de salud	A
+E	b1:2384	el sanitario	c1w	el váter	el excusado	váter → excusado	A
+E	b1:2384	el sanitario	c1e	El váter está atascado.	El excusado está tapado.	váter → excusado	A
+T	b1:2384	el sanitario	t0	Ja sanitario kaut ko dara (palīdz, strādā), tas ir mediķis, ja to tīra vai labo — tualetes pods.	Ja sanitario ir telpa, kurā ieiet, tā ir tualete, ja to maina vai labo — tualetes pods.	sanitario (mediķis) → personal de salud	A
+T	b1:2384	el sanitario	t1	Izteiciens el personal sanitario nozīmē medicīnas personāls.	Medicīnas personāls ir el personal de salud.	sanitario (mediķis) → personal de salud	A
+F	b1:2384	el sanitario	i0	¿Dónde están los servicios?	¿Dónde están los sanitarios?	servicios → sanitarios	A
+E	b1:2420	aparente	e1	Se enfadó sin motivo aparente.	Se enojó sin motivo aparente.	enfadarse → enojarse	A
+Z	b1:2437	regañar	kartīte	Rāt • Strīdēties		regañar con (strīdēties) → pelearse con; paliek tikai viena nozīme „rāt”	A
+E	b1:2448	el palo	e1	Remueve el arroz con una cuchara de palo.	Revuelve el arroz con una cuchara de palo.	remover → revolver	B
+V	b1:2456	el lazo	virsraksts	Bante • Saikne • Laso	Virve • Saikne • Laso	lazo (bante) → moño	A
+T	b1:2456	el lazo	x0	Galvenā doma: lazo ir kaut kas sasiets: bante matos vai uz dāvanas, saikne starp cilvēkiem un kovboja laso.	Galvenā doma: lazo ir kaut kas, kas sien: virve, saikne starp cilvēkiem un kovboja laso.	lazo (bante) → moño	A
+N	b1:2456	el lazo	e0	La niña lleva un lazo rojo en el pelo. = Meitenei matos ir sarkana bante.	Amarra la caja con un lazo. = Sasien kasti ar virvi!	lazo (bante) → moño	A
+E	b1:2456	el lazo	e2	El vaquero cogió el caballo con el lazo.	El vaquero agarró el caballo con el lazo.	coger → agarrar	A
+N	b1:2456	el lazo	e3	Pon un lazo en el regalo. = Uzliec dāvanai banti!	Cuelga la ropa en el lazo. = Izkar drēbes uz virves!	lazo (bante) → moño	A
+N	b1:2456	el lazo	c1	la cinta = lente = La cinta es de seda. – Lente ir no zīda.	el moño = bante = La niña lleva un moño rojo en el pelo. – Meitenei matos ir sarkana bante.	lazo (bante) → moño	A
+E	b1:2456	el lazo	c2e	Ata la barca con una cuerda.	Amarra la lancha con una cuerda.	atar → amarrar; barca → lancha	B
+T	b1:2456	el lazo	t0	Mati un dāvana — bante, ģimene un draudzība — saikne, zirgs — laso.	Kaste un drēbes — virve, ģimene un draudzība — saikne, zirgs — laso.	lazo (bante) → moño	A
+T	b1:2456	el lazo	t1	Visās nozīmēs lazo kaut ko satur kopā: matus, cilvēkus vai zirgu.	Visās nozīmēs lazo kaut ko satur: lietas, cilvēkus vai zirgu.	lazo (bante) → moño	A
+T	b1:2456	el lazo	i0	Pati lente bez mezgla ir la cinta; el lazo ir jau sasieta bante.	Bante matos vai uz dāvanas ir el moño, nevis el lazo.	lazo (bante) → moño	A
+E	b1:2461	arrojar	c2e	Recoge los papeles del suelo.	Recoge los papeles del piso.	suelo → piso	B
+E	b1:2519	la escritura	e4	Guarda la escritura del piso en un lugar seguro.	Guarda la escritura del departamento en un lugar seguro.	piso → departamento	A
+E	b1:2561	el mareo	e2	Mi abuela tiene mareos por la mañana.	Mi abuela tiene mareos en la mañana.	por la mañana → en la mañana	B
+T	b1:2564	jurar	i0	Lādēties ikdienā biežāk ir decir tacos vai soltar palabrotas; jurar šajā nozīmē ir retāks.	Lādēties ikdienā biežāk ir decir groserías; jurar šajā nozīmē ir retāks.	decir tacos → decir groserías	A
+E	b1:2569	el juramento	c1w	la palabrota	la grosería	palabrota → grosería	B
+E	b1:2569	el juramento	c1e	No digas palabrotas.	No digas groserías.	palabrota → grosería	B
+T	b1:2569	el juramento	i0	Lamuvārdu ikdienā parasti sauc el taco vai la palabrota; el juramento skan grāmatiskāk.	Lamuvārdu ikdienā parasti sauc la grosería; el juramento skan grāmatiskāk.	taco → grosería	A
+E	b1:2590	la sección	e4	La sección de señoras está en la segunda planta.	La sección de señoras está en el segundo piso.	planta → piso	B
+E	b1:2591	autónomo	es	autónomo	independiente	autónomo → independiente	B
+E	b1:2591	autónomo	f	autónomo, autónoma, autónomos	independiente, independientes	autónomo → independiente	B
+T	b1:2591	autónomo	x0	Galvenā doma: autónomo ir patstāvīgs, tāds, kas iztiek bez citu palīdzības, bet un autónomo ir pašnodarbinātais, kas strādā pats sev.	Galvenā doma: independiente ir patstāvīgs, tāds, kas iztiek bez citu palīdzības, bet un independiente ir pašnodarbinātais, kas strādā pats sev.	autónomo → independiente	B
+F	b1:2591	autónomo	x1	trabajar como autónomo	trabajar como independiente	autónomo → independiente	B
+F	b1:2591	autónomo	x1	ser autónomo	ser independiente	autónomo → independiente	B
+T	b1:2591	autónomo	x2	Formas saskaņo: autónomo, autónoma, autónomos, autónomas.	Forma abām dzimtēm ir viena: un hombre independiente, una mujer independiente. Daudzskaitlī ir independientes.	autónomo → independiente	B
+E	b1:2591	autónomo	e0	Mi abuelo tiene noventa años y es muy autónomo.	Mi abuelo tiene noventa años y es muy independiente.	autónomo → independiente	B
+E	b1:2591	autónomo	e1	Mi hermana es fotógrafa y trabaja como autónoma.	Mi hermana es fotógrafa y trabaja como independiente.	autónomo → independiente	B
+E	b1:2591	autónomo	e2	Los autónomos pagan una cuota cada mes.	Los trabajadores independientes pagan una cuota cada mes.	autónomo → independiente	B
+E	b1:2591	autónomo	e3	Los niños aprenden a ser más autónomos.	Los niños aprenden a ser más independientes.	autónomo → independiente	B
+E	b1:2591	autónomo	e4	El fontanero es autónomo, no tiene jefe.	El plomero es independiente, no tiene jefe.	autónomo → independiente; fontanero → plomero	A
+N	b1:2591	autónomo	c0	independiente = neatkarīgs = Quiero ser independiente. – Es gribu būt neatkarīgs.	autónomo = autonoms = Es una universidad autónoma. – Tā ir autonoma universitāte.	autónomo → independiente	B
+N	b1:2591	autónomo	c2	automático = automātisks = La puerta es automática. – Durvis ir automātiskas.	solo = viens = Vivo solo desde enero. – Kopš janvāra es dzīvoju viens.	autónomo → independiente	B
+T	b1:2591	autónomo	t1	Spānija ir sadalīta autonomajos apgabalos: una comunidad autónoma, piemēram, Galisija.	Vārdā ir in- (ne-) un dependiente (atkarīgs): independiente ir tāds, kas nav atkarīgs no citiem.	autónomo → independiente	B
+T	b1:2591	autónomo	i0	Uzsvara zīme ir vajadzīga visās formās: autónomo, autónoma.	Uzsvara zīmes nav nevienā formā: independiente, independientes.	autónomo → independiente	B
+T	b1:2591	autónomo	i1	Nejauc ar automático: tas ir automātisks.	Par valsti independiente nozīmē neatkarīgs: un país independiente.	autónomo → independiente	B
+T	b1:2632	la sesión	x0	Galvenā doma: sesión ir sēde, kurā cilvēki apspriežas, un arī filmas seanss vai nodarbība pie speciālista.	Galvenā doma: sesión ir sēde, kurā cilvēki apspriežas, un arī seanss jeb nodarbība pie speciālista.	sesión (kino) → función	A
+T	b1:2632	la sesión	x1	Sēdi atklāj un slēdz: abrir la sesión, cerrar la sesión. Uz seansu iet: ir a la sesión de las ocho.	Sēdi atklāj un slēdz: abrir la sesión, cerrar la sesión. Kinoteātrī seanss ir la función: ir a la función de las ocho.	sesión (kino) → función	A
+N	b1:2632	la sesión	e1	Vamos a la sesión de las ocho. = Mēs ejam uz seansu astoņos.	La sesión con el psicólogo dura una hora. = Seanss pie psihologa ilgst stundu.	sesión (kino) → función	A
+N	b1:2632	la sesión	e3	La última sesión termina a medianoche. = Pēdējais seanss beidzas pusnaktī.	Después de cada sesión me duele menos la espalda. = Pēc katra seansa man mazāk sāp mugura.	sesión (kino) → función	A
+T	b1:2632	la sesión	t0	Parlaments vai tiesa — sēde, kino, masāža vai psihologs — seanss.	Parlaments vai tiesa — sēde, masāža vai psihologs — seanss.	sesión (kino) → función	A
+E	b1:2633	el escándalo	e1	Los vecinos arman mucho escándalo por la noche.	Los vecinos arman mucho escándalo en la noche.	por la noche → en la noche	B
+E	b1:2633	el escándalo	e2	El ministro dimitió por un escándalo.	El ministro renunció por un escándalo.	dimitir → renunciar	B
+E	b1:2655	la variedad	e3	Cultivan tres variedades de tomate.	Cultivan tres variedades de jitomate.	tomate → jitomate	A
+V	b1:2695	la consulta	virsraksts	Konsultācija • Ārsta prakse	Konsultācija • Vizīte pie ārsta	consulta (telpa) → consultorio	A
+T	b1:2695	la consulta	x0	Galvenā doma: consulta ir konsultācija, kad kādam prasa padomu, un arī ārsta prakse, kur pieņem slimniekus.	Galvenā doma: consulta ir konsultācija, kad kādam prasa padomu, un arī vizīte pie ārsta.	consulta (telpa) → consultorio	A
+T	b1:2695	la consulta	x1	Ja la consulta ir vieta, saka ir a la consulta vai en la consulta. Ja tā ir saruna, saka hacer una consulta.	Lūgt padomu ir hacer una consulta. Par ārstu, kas pieņem pacientus, saka dar consulta. Pati ārsta prakse kā vieta ir el consultorio.	consulta (telpa) → consultorio	A
+N	b1:2695	la consulta	e1	La consulta está en el primer piso. = Ārsta prakse ir otrajā stāvā.	Tengo consulta con el dentista a las cinco. = Man piecos ir vizīte pie zobārsta.	consulta (telpa) → consultorio	A
+N	b1:2695	la consulta	e3	Hay mucha gente en la consulta del dentista. = Zobārsta praksē ir daudz cilvēku.	La consulta duró solo diez minutos. = Vizīte pie ārsta ilga tikai desmit minūtes.	consulta (telpa) → consultorio	A
+N	b1:2695	la consulta	e4	La doctora abrió su propia consulta. = Ārste atvēra pati savu praksi.	La doctora da consulta los lunes. = Ārste pieņem pacientus pirmdienās.	consulta (telpa) → consultorio	A
+T	b1:2695	la consulta	t0	Ja tur var ieiet, tā ir ārsta prakse, ja to lūdz vai saņem — konsultācija.	Advokāts vai cits padomdevējs — konsultācija, ārsts vai zobārsts — vizīte.	consulta (telpa) → consultorio	A
+V	b1:2698	la fuente	virsraksts	Strūklaka • Avots • Bļoda	Strūklaka • Avots	fuente (bļoda) → platón	A
+T	b1:2698	la fuente	x1	Virtuvē la fuente ir liela bļoda vai šķīvis, kurā ēdienu pasniedz galdā.	Liela bļoda vai šķīvis, kurā ēdienu pasniedz galdā, ir el platón, nevis la fuente.	fuente (bļoda) → platón	A
+N	b1:2698	la fuente	e2	Pon la ensalada en la fuente. = Ieliec salātus bļodā!	La noticia viene de una fuente segura. = Ziņa nāk no droša avota.	fuente (bļoda) → platón	A
+T	b1:2698	la fuente	t0	Pilsēta un laukums — strūklaka, ziņas, nauda un enerģija — avots, galds un ēdiens — bļoda.	Pilsēta un laukums — strūklaka, ziņas, nauda un enerģija — avots.	fuente (bļoda) → platón	A
+T	b1:2698	la fuente	t1	Dzeramā ūdens krānu parkā arī sauc la fuente.	Dzeramā ūdens krāns parkā ir el bebedero.	fuente (dzeramais ūdens) → bebedero	A
+F	b1:2722	permanente	x0	la permanente	el permanente	la permanente → el permanente	A
+F	b1:2722	permanente	x2	hacerse la permanente	hacerse el permanente	la permanente → el permanente	A
+E	b1:2722	permanente	e1	Mi tía se ha hecho la permanente.	Mi tía se ha hecho el permanente.	la permanente → el permanente	A
+E	b1:2722	permanente	e3	En los años ochenta la permanente estaba de moda.	En los años ochenta el permanente estaba de moda.	la permanente → el permanente	A
+T	b1:2722	permanente	t0	Ar la un vārdiem peluquería vai pelo tie ir ilgviļņi, aiz cita lietvārda — pastāvīgs.	Ar el un vārdiem peluquería vai pelo tie ir ilgviļņi, aiz cita lietvārda — pastāvīgs.	la permanente → el permanente	A
+T	b1:2725	la barra	x2	Lūpu krāsa arī ir maza nūjiņa: la barra de labios.	Arī šokolādes tāfelīte un ziepju gabals ir barra: una barra de chocolate, una barra de jabón.	barra de labios → lápiz labial	A
+N	b1:2729	la presa	c0	el embalse = ūdenskrātuve = Nos bañamos en el embalse. – Mēs peldējāmies ūdenskrātuvē.	el lago = ezers = Nos bañamos en el lago. – Mēs peldējāmies ezerā.	embalse → presa	B
+Z	b1:2730	pinchar	kartīte	Durt • Pārdurt riepu • Injicēt		pinchar → ponchar (riepa), inyectar (zāles), picar (durt); vārdu Meksikā šajās nozīmēs parasti nelieto	A
+Z	b1:2747	el pinchazo	kartīte	Dūriens • Pārdurta riepa		pinchazo → ponchadura (riepa), piquete (dūriens); vārdu Meksikā šajās nozīmēs parasti nelieto	A
+E	b1:2770	la alteración	c1w	la avería	la falla	avería → falla	B
+E	b1:2770	la alteración	c1e	El coche tiene una avería.	El coche tiene una falla.	avería → falla	B
+F	b1:2770	la alteración	i1	la avería	la falla	avería → falla	B
+E	b1:2777	el haz	e4	Ata las ramas en un haz.	Amarra las ramas en un haz.	atar → amarrar	B
+E	b1:2806	el estudio	c0w	el piso	el departamento	piso → departamento; habitación → recámara	A
+E	b1:2806	el estudio	c0e	Buscamos un piso de tres habitaciones.	Buscamos un departamento de tres recámaras.	piso → departamento; habitación → recámara	A
+T	b1:2806	el estudio	c0m	dzīvoklis; stāvs	dzīvoklis; nodaļa	piso → departamento; habitación → recámara	A
+F	b1:2806	el estudio	t0	alquilar un estudio	rentar un estudio	alquilar → rentar	B
+E	b1:2815	la caída	c2w	la subida	el aumento	subida → aumento; alquiler → renta	B
+E	b1:2815	la caída	c2e	La subida del alquiler es enorme.	El aumento de la renta es enorme.	subida → aumento; alquiler → renta	B
+T	b1:2815	la caída	c2m	kāpums; kāpšana	kāpums; palielinājums	subida → aumento; alquiler → renta	B
+E	b1:2850	el hecho	e1	Los hechos ocurrieron el lunes por la noche.	Los hechos ocurrieron el lunes en la noche.	por la noche → en la noche	B
+N	b1:2850	el hecho	e3	Me gusta el filete muy hecho. = Man patīk labi izcepts steiks.	La tarea ya está hecha. = Mājasdarbs jau ir gatavs.	muy hecho (gaļa) → bien cocido	A
+T	b1:2978	el desvío	x1	Uz ceļa zīmēm vārds desvío brīdina, ka parastais ceļš ir slēgts un jābrauc apkārt.	Uz ceļa zīmēm parasti raksta Desviación: parastais ceļš ir slēgts un jābrauc apkārt.	desvío (ceļa zīme) → desviación	A
+F	b1:2978	el desvío	t0	tráfico	tránsito	tráfico → tránsito	B
+F	b1:2983	el rodeo	i1	el desvío	la desviación	desvío (ceļa zīme) → desviación	B
+E	b1:2987	desatento	e1	El camarero fue muy desatento con nosotros.	El mesero fue muy desatento con nosotros.	camarero → mesero	A
+E	b1:3005	inválido	e3	El ordenador dice que el código es inválido.	La computadora dice que el código es inválido.	ordenador → computadora	A
+E	b1:3005	inválido	c0e	El billete es válido hasta mañana.	El boleto es válido hasta mañana.	billete → boleto	A
+E	b1:3014	la tontería	e1	Se enfadaron por una tontería.	Se enojaron por una tontería.	enfadarse → enojarse	A

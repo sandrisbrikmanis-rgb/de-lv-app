@@ -1,0 +1,198 @@
+Z	a2:440	el búho	kartīte	Pūce • Nakts autobuss		nakts autobusu tā nesauc, paliek tikai „pūce”	A
+E	a2:483	la grasa	c0e	Pon aceite en la sartén.	Pon aceite en el sartén.	la sartén → el sartén	B
+Z	a2:499	la mosca	kartīte	Muša • Tāds, kam ir aizdomas		estar mosca (aizdomas) Meksikā nesaka, paliek tikai „muša”	A
+E	a2:540	llenar	e2	He llenado el depósito del coche.	He llenado el tanque del coche.	depósito → tanque	B
+T	a2:540	llenar	i1	Veidlapu Spānijā biežāk aizpilda ar rellenar: rellenar un formulario.	Veidlapu parasti aizpilda ar llenar: llenar un formulario. Vārdu rellenar šajā nozīmē arī saprot.	rellenar → llenar	B
+V	a2:615	el pasador	virsraksts	Matu sprādze • Aizbīdnis	Matadata • Aizbīdnis	pasador (sprādze) → pasador (matadata)	A
+T	a2:615	el pasador	x0	Galvenā doma: pasador ir matu sprādze, bet pie durvīm tas ir aizbīdnis, ar ko tās noslēdz.	Galvenā doma: pasador ir matadata, bet pie durvīm tas ir aizbīdnis, ar ko tās noslēdz.	pasador (sprādze) → pasador (matadata)	A
+T	a2:615	el pasador	x1	Abas lietas kaut ko satur kopā: matu sprādze — matus, aizbīdnis — durvis.	Abas lietas kaut ko satur kopā: matadata — matus, aizbīdnis — durvis.	pasador (sprādze) → pasador (matadata)	A
+N	a2:615	el pasador	e0	Lleva un pasador rojo en el pelo. = Viņai matos ir sarkana sprādze.	Lleva un pasador rojo en el pelo. = Viņai matos ir sarkana matadata.	pasador (sprādze) → pasador (matadata)	A
+N	a2:615	el pasador	e1	He perdido mi pasador favorito. = Esmu pazaudējusi savu mīļāko matu sprādzi.	He perdido mi pasador favorito. = Esmu pazaudējusi savu mīļāko matadatu.	pasador (sprādze) → pasador (matadata)	A
+N	a2:615	el pasador	e2	Compré dos pasadores para mi hija. = Es nopirku meitai divas matu sprādzes.	Compré dos pasadores para mi hija. = Es nopirku meitai divas matadatas.	pasador (sprādze) → pasador (matadata)	A
+N	a2:615	el pasador	c0	la horquilla = matadata = Necesito más horquillas para el moño. – Man matu mezglam vajag vēl matadatas.	el broche = matu sprādze = Lleva un broche azul en el pelo. – Viņai matos ir zila sprādze.	horquilla → pasador; pasador → broche	A
+E	a2:615	el pasador	c2w	la goma	la liga	goma → liga	A
+E	a2:615	el pasador	c2e	Átate el pelo con una goma.	Amárrate el pelo con una liga.	atar → amarrar; goma → liga	A
+T	a2:615	el pasador	t0	Ja ir pelo, tā ir matu sprādze, ja puerta vai ventana — aizbīdnis.	Ja ir pelo, tā ir matadata, ja puerta vai ventana — aizbīdnis.	pasador (sprādze) → pasador (matadata)	A
+V	a2:623	el pabellón	virsraksts	Sporta halle • Paviljons • Karogs	Paviljons • Karogs	pabellón (sporta halle) → gimnasio	A
+T	a2:623	el pabellón	x0	Galvenā doma: pabellón visbiežāk ir sporta halle, izstādē vai slimnīcā tas ir paviljons, bet uz kuģa — karogs.	Galvenā doma: pabellón izstādē vai slimnīcā ir paviljons, bet uz kuģa un svinīgā valodā tas ir karogs.	pabellón (sporta halle) → gimnasio	A
+T	a2:623	el pabellón	x1	Sporta halli sauc arī pilnā vārdā: el pabellón de deportes.	Valsts karogu svinīgi sauc el pabellón nacional.	pabellón de deportes → gimnasio	A
+N	a2:623	el pabellón	e0	Jugamos al baloncesto en el pabellón. = Mēs spēlējam basketbolu sporta hallē.	Mi abuelo está en el pabellón tres del hospital. = Mans vectēvs ir slimnīcas trešajā paviljonā.	pabellón (sporta halle) → gimnasio	A
+N	a2:623	el pabellón	e1	El pabellón del colegio es nuevo. = Skolas sporta halle ir jauna.	El pabellón nacional es verde, blanco y rojo. = Valsts karogs ir zaļš, balts un sarkans.	pabellón (sporta halle) → gimnasio	A
+T	a2:623	el pabellón	t0	Skaties uz vietu: baloncesto — sporta halle, feria — paviljons, barco — karogs.	Skaties uz vietu: feria vai hospital — paviljons, barco vai nacional — karogs.	baloncesto, pabellón → gimnasio	A
+E	a2:660	el corazón	c2e	El melocotón tiene un hueso grande.	El durazno tiene un hueso grande.	melocotón → durazno	A
+E	a2:816	el timbre	e1	El timbre no funciona, llama a la puerta.	El timbre no funciona, toca la puerta.	llamar a la puerta → tocar la puerta	B
+T	a2:816	el timbre	i1	Pastmarka Spānijā ir el sello, nevis el timbre.	Arī pastmarka ir el timbre, pilnāk — el timbre postal.	sello → timbre	A
+E	a2:832	la copia	c1e	Las fotocopias cuestan diez céntimos.	Las fotocopias cuestan diez centavos.	céntimo → centavo	B
+E	a2:837	gratuitamente	c2e	Se enfadó sin motivo.	Se enojó sin motivo.	enfadar → enojar	A
+Z	a2:846	la cruz	kartīte	Krusts • Monētas otra puse		¿Cara o cruz? → ¿Águila o sol?, paliek tikai „krusts”	A
+V	a2:848	la bola	virsraksts	Bumba • Meli	Bumba • Vesels bars, kaudze	bola (meli) → bola (liels daudzums)	A
+T	a2:848	la bola	x0	Galvenā doma: bola ir bumba, apaļš priekšmets, bet sarunvalodā tie ir meli.	Galvenā doma: bola ir bumba, apaļš priekšmets, bet sarunvalodā una bola de ir vesels bars vai kaudze — ļoti daudz.	bola (meli) → bola (liels daudzums)	A
+T	a2:848	la bola	x2	Par meliem saka contar bolas vai meter una bola — samelot.	Par lielu daudzumu saka una bola de: una bola de gente, una bola de problemas.	contar bolas → una bola de	A
+N	a2:848	la bola	e2	El árbol de Navidad tiene bolas rojas. = Eglītē ir sarkanas bumbiņas.	Haz una bola con la masa. = Izveido no mīklas bumbu.	bolas (eglītē) → esferas	A
+N	a2:848	la bola	e3	Eso es una bola, no te creo. = Tie ir meli, es tev neticu.	Había una bola de gente en la plaza. = Laukumā bija vesels bars cilvēku.	bola (meli) → bola (liels daudzums)	A
+N	a2:848	la bola	e4	Siempre cuenta bolas a sus padres. = Viņš vienmēr stāsta vecākiem melus.	Tengo una bola de cosas que hacer. = Man ir vesela kaudze darāmā.	bola (meli) → bola (liels daudzums)	A
+N	a2:848	la bola	c2	la mentira = meli = No digas mentiras. – Nestāsti melus!	un montón = vesela kaudze, ļoti daudz = Tengo un montón de trabajo. – Man ir vesela kaudze darba.	bola (meli) → bola (liels daudzums)	A
+T	a2:848	la bola	t0	Ja ir contar, creer vai meter, tie parasti ir meli, ja aiz de ir materiāls — bumba.	Ja aiz una bola de ir gente vai daudzskaitlis, piemēram, cosas, tas ir liels daudzums, ja materiāls, piemēram, nieve, — bumba.	bola (meli) → bola (liels daudzums)	A
+T	a2:848	la bola	t1	La bola del mundo ir globuss.	Globuss ir el globo terráqueo, nevis la bola.	la bola del mundo → el globo terráqueo	B
+T	a2:848	la bola	i1	Melu nozīme ir sarunvaloda; neitrāls vārds ir la mentira.	Nozīme „vesels bars, kaudze” ir sarunvaloda; neitrāli saka mucho: mucha gente.	bola (meli) → bola (liels daudzums)	A
+E	a2:916	la máquina	e2	Compra los billetes en la máquina.	Compra los boletos en la máquina.	billete → boleto	A
+F	a2:916	la máquina	t0	billetes	boletos	billete → boleto	A
+E	a2:953	el mueble	e0	Este mueble no cabe en el ascensor.	Este mueble no cabe en el elevador.	ascensor → elevador	A
+E	a2:953	el mueble	e2	Los muebles del salón son de madera.	Los muebles de la sala son de madera.	salón → sala	A
+E	a2:953	el mueble	c1e	Busco un piso amueblado.	Busco un departamento amueblado.	piso → departamento	A
+E	a2:1029	útil	e4	Guarda los útiles de pesca en el garaje.	Guarda los útiles de pesca en la cochera.	garaje → cochera	B
+E	a2:1046	el lugar	c0w	el sitio	el espacio	sitio → espacio	B
+E	a2:1046	el lugar	c0e	No hay sitio en el coche.	No hay espacio en el coche.	sitio → espacio	B
+T	a2:1046	el lugar	i1	Brīvu vietu mašīnā vai skapī parasti sauc el sitio: no hay sitio.	Brīvu vietu mašīnā vai skapī arī sauc el lugar: no hay lugar.	sitio → lugar	B
+Z	a2:1055	aparcar	kartīte	Novietot auto • Atlikt		aparcar → estacionar, un tam nav nozīmes „atlikt”	A
+F	a2:1076	plantar	x1	plantar tomates	plantar jitomates	tomate → jitomate	A
+E	a2:1076	plantar	e0	En primavera plantamos tomates.	En primavera plantamos jitomates.	tomate → jitomate	A
+E	a2:1076	plantar	c2w	quedar	quedar de verse	quedar → quedar de verse	B
+E	a2:1076	plantar	c2e	Hemos quedado a las siete.	Quedamos de vernos a las siete.	quedar → quedar de verse	B
+T	a2:1083	la pastilla	x0	Galvenā doma: pastilla ir tablete, zāles, bet ziepēm vai buljonam tas ir neliels, ciets gabaliņš.	Galvenā doma: pastilla ir tablete, zāles, bet ziepēm tas ir neliels, ciets gabaliņš.	pastilla de caldo → cubo de caldo	A
+T	a2:1083	la pastilla	x2	Gabaliņu precizē ar de: una pastilla de jabón — ziepju gabaliņš, una pastilla de caldo — buljona kubiņš.	Gabaliņu precizē ar de: una pastilla de jabón — ziepju gabaliņš. Buljona kubiņš ir el cubo de caldo.	pastilla de caldo → cubo de caldo	A
+N	a2:1083	la pastilla	e4	Echa una pastilla de caldo en el agua. = Iemet ūdenī buljona kubiņu.	Esta pastilla de jabón huele a limón. = Šis ziepju gabaliņš smaržo pēc citrona.	pastilla de caldo → cubo de caldo	A
+T	a2:1083	la pastilla	t0	Ja aiz de ir jabón vai caldo, tas ir gabaliņš, ja aiz para ir slimība — tablete.	Ja aiz de ir jabón, tas ir gabaliņš, ja aiz para ir slimība — tablete.	pastilla de caldo → cubo de caldo	A
+T	a2:1083	la pastilla	t1	Ir a toda pastilla sarunvalodā nozīmē braukt vai skriet ļoti ātri.	Vārds nāk no pasta (masa): gan tablete, gan ziepes ir ciets masas gabaliņš.	a toda pastilla → a toda velocidad	A
+V	a2:1108	examinar	virsraksts	Pārbaudīt • Izmeklēt • Kārtot eksāmenu	Pārbaudīt • Izmeklēt	examinarse → presentar un examen	A
+E	a2:1108	examinar	f	examinar, examina, examinó, examinarse, examino, examinan	examinar, examina, examinó, examino, examinan	examinarse → presentar un examen	A
+T	a2:1108	examinar	x0	Galvenā doma: examinar ir pārbaudīt zināšanas vai lietu, ārstam — izmeklēt pacientu, bet examinarse ir pašam kārtot eksāmenu.	Galvenā doma: examinar ir pārbaudīt zināšanas vai lietu, bet ārstam — izmeklēt pacientu.	examinarse → presentar un examen	A
+T	a2:1108	examinar	x1	Kārtot eksāmenu vienmēr ir ar atgriezenisko vietniekvārdu: me examino, te examinas, se examina.	Zināšanas pārbauda skolotājs: la profesora examina a los alumnos. Skolēns kārto eksāmenu: presenta un examen.	examinarse → presentar un examen	A
+T	a2:1108	examinar	x2	Priekšmetu pasaka ar de: examinarse de inglés.	Izmeklēt var cilvēku vai ķermeņa daļu: examinar al paciente, examinar los ojos.	examinarse → presentar un examen	A
+N	a2:1108	examinar	e3	Mañana me examino de matemáticas. = Rīt es kārtoju eksāmenu matemātikā.	El médico me examinó los ojos. = Ārsts man izmeklēja acis.	examinarse → presentar un examen	A
+N	a2:1108	examinar	e4	Mis alumnos se examinan en junio. = Mani skolēni kārto eksāmenu jūnijā.	Los técnicos examinan el motor del avión. = Tehniķi pārbauda lidmašīnas motoru.	examinarse → presentar un examen	A
+E	a2:1108	examinar	c1e	He aprobado el examen de conducir.	He aprobado el examen de manejo.	examen de conducir → examen de manejo	A
+E	a2:1108	examinar	c2w	suspender	reprobar	suspender → reprobar	A
+E	a2:1108	examinar	c2e	Suspendió dos asignaturas.	Reprobó dos materias.	suspender → reprobar; asignatura → materia	A
+T	a2:1108	examinar	t0	Kurš ko dara: skolotājs examina, skolēns se examina.	Kurš ko dara: skolotājs examina, skolēns presenta un examen.	examinarse → presentar un examen	A
+T	a2:1108	examinar	t1	Ar médico un paciente tas ir izmeklēt, ar me, te, se un de — kārtot eksāmenu.	Ar médico un paciente tas ir izmeklēt, ar profesora, policía vai documentos — pārbaudīt.	examinarse → presentar un examen	A
+T	a2:1108	examinar	i0	Kārtot eksāmenu nav to nokārtot: nokārtot ir aprobar.	Kārtot eksāmenu nav to nokārtot: kārtot ir presentar un examen, nokārtot — aprobar.	examinarse → presentar un examen	A
+T	a2:1108	examinar	i1	„Es kārtoju eksāmenu” ir me examino vai hago un examen, nevis „examino”.	„Es kārtoju eksāmenu” ir presento un examen, nevis „examino”.	me examino → presento un examen	A
+E	a2:1111	puntual	e2	Sed puntuales, por favor.	Sean puntuales, por favor.	vosotros → ustedes	A
+E	a2:1117	el recibo	c0w	el tique	el ticket	tique → ticket	B
+E	a2:1117	el recibo	c0e	¿Quiere el tique?	¿Quiere el ticket?	tique → ticket	B
+T	a2:1117	el recibo	i1	Par elektrības rēķinu saka gan el recibo de la luz, gan la factura de la luz.	Par elektrības rēķinu saka el recibo de la luz; la factura parasti ir oficiāls rēķins, ko vajag nodokļiem.	factura de la luz → recibo de la luz	B
+Z	a2:1121	el borde	kartīte	Mala • Nejauks		borde (nejauks) Meksikā nesaka, paliek tikai „mala”	A
+F	a2:1157	reservar	x1	reservar una habitación	reservar un cuarto	habitación → cuarto	B
+E	a2:1157	reservar	e1	Hemos reservado una habitación con vistas al mar.	Hemos reservado un cuarto con vista al mar.	habitación → cuarto; con vistas → con vista	B
+E	a2:1157	reservar	e2	¿Has reservado los billetes de avión?	¿Has reservado los boletos de avión?	billete → boleto	A
+E	a2:1157	reservar	c0e	Guarda la leche en la nevera.	Guarda la leche en el refrigerador.	nevera → refrigerador	B
+E	a2:1157	reservar	c2e	Quiero cancelar la reserva.	Quiero cancelar la reservación.	reserva → reservación	B
+T	a2:1157	reservar	t1	Lietvārds ir la reserva — rezervācija; tengo una reserva — man ir rezervācija.	Lietvārds ir la reservación — rezervācija; tengo una reservación — man ir rezervācija.	reserva → reservación	B
+T	a2:1157	reservar	i0	„Rezervācija” ir la reserva, nevis „la reservación”.	„Rezervācija” parasti ir la reservación; la reserva biežāk ir krājums.	reserva → reservación	B
+T	a2:1160	salvar	i0	Failu datorā Spānijā saglabā ar guardar, nevis salvar.	Failu datorā parasti saglabā ar guardar, lai gan dzird arī salvar el archivo.	guardar → guardar, salvar	B
+Z	a2:1185	la nata	kartīte	Saldais krējums • Plēvīte		nata (saldais krējums) → crema, paliek tikai „plēvīte”	A
+E	a2:1278	la serie	e0	Ponen una serie nueva en la tele.	Pasan una serie nueva en la tele.	poner (en la tele) → pasar	B
+E	a2:1361	el arranque	e3	El arranque del ordenador tarda un minuto.	El arranque de la computadora tarda un minuto.	ordenador → computadora	A
+F	a2:1370	la clavija	x2	enchufe	contacto	enchufe → contacto	A
+E	a2:1370	la clavija	e0	Esta clavija no entra en el enchufe.	Esta clavija no entra en el contacto.	enchufe → contacto	A
+E	a2:1370	la clavija	c0w	el enchufe	el contacto	enchufe → contacto	A
+T	a2:1370	la clavija	c0m	kontaktligzda; kontaktdakša	kontaktligzda	enchufe → contacto	A
+E	a2:1370	la clavija	c0e	Hay un enchufe detrás del sofá.	Hay un contacto detrás del sofá.	enchufe → contacto	A
+T	a2:1370	la clavija	i0	Ikdienā arī kontaktdakšu bieži sauc el enchufe; vārds clavija ir precīzāks.	Kontaktligzda sienā ir el contacto, nevis la clavija.	enchufe → contacto	A
+F	a2:1382	la bota	x1	botas de agua	botas de lluvia	botas de agua → botas de lluvia	A
+E	a2:1382	la bota	e3	Llueve mucho: ponte las botas de agua.	Llueve mucho: ponte las botas de lluvia.	botas de agua → botas de lluvia	A
+E	a2:1382	la bota	c2e	Abre el bote de tomate.	Abre el bote de jitomate.	tomate → jitomate	A
+T	a2:1382	la bota	i1	Futbola apavi ir las botas de fútbol, lai gan latviski tos nesauc par zābakiem.	Futbola apavi ir los zapatos de futbol, nevis las botas.	botas de fútbol → zapatos de futbol	A
+Z	a2:1412	la bandeja	kartīte	Paplāte • Iesūtne		bandeja (paplāte) → charola, paliek tikai „iesūtne”	A
+Z	a2:1449	la olla	kartīte	Katls • Sautējums		olla kā ēdiens Meksikā nav, paliek tikai „katls”	B
+E	a2:1471	secar	c2w	fregar	lavar los trastes	fregar → lavar los trastes	A
+T	a2:1471	secar	c2m	mazgāt (traukus vai grīdu)	mazgāt traukus	fregar → lavar los trastes	A
+E	a2:1471	secar	c2e	Hoy te toca fregar.	Hoy te toca lavar los trastes.	fregar → lavar los trastes	A
+V	a2:1514	la venta	virsraksts	Pārdošana • Ceļmalas krogs	Pārdošana • Pārdošanas apjoms	venta (krogs) → fonda	A
+T	a2:1514	la venta	x0	Galvenā doma: venta ir pārdošana, bet vecākā nozīmē arī ceļmalas krogs, kur ceļotāji ēd un nakšņo.	Galvenā doma: venta ir pārdošana, bet daudzskaitlī las ventas uzņēmumā ir pārdošanas apjoms.	venta (krogs) → fonda	A
+T	a2:1514	la venta	x2	Daudzskaitlis las ventas uzņēmumā ir pārdošanas apjoms.	Veikala vakara akciju ar atlaidēm sauc la venta nocturna.	venta (krogs) → fonda	A
+E	a2:1514	la venta	e1	La venta de entradas empieza mañana.	La venta de boletos empieza mañana.	entrada → boleto	A
+N	a2:1514	la venta	e2	Comimos en una venta de la carretera. = Mēs paēdām ceļmalas krogā.	Las ventas de la tienda bajaron en enero. = Janvārī veikala pārdošanas apjoms samazinājās.	venta (krogs) → fonda	A
+N	a2:1514	la venta	e4	Don Quijote durmió en una venta. = Dons Kihots pārnakšņoja ceļmalas krogā.	La venta de la casa tardó seis meses. = Mājas pārdošana ilga sešus mēnešus.	venta (krogs) → fonda	A
+E	a2:1514	la venta	c0e	Hago la compra los lunes.	Hago las compras los lunes.	hacer la compra → hacer las compras	B
+T	a2:1514	la venta	t0	Ja blakus ir biļetes, cena vai uzņēmums, tā ir pārdošana, ja ceļš, ēdiens un nakšņošana — krogs.	Skaties uz skaitli: vienskaitlī tā ir pārdošana, daudzskaitlī las ventas — parasti pārdošanas apjoms.	venta (krogs) → fonda	A
+F	a2:1514	la venta	i0	de rebajas	en oferta	de rebajas → en oferta	B
+E	a2:1570	blando	e4	Cuece las patatas hasta que estén blandas.	Cuece las papas hasta que estén blandas.	patata → papa	A
+E	a2:1673	el tenedor	e3	Come la tarta con tenedor.	Come el pastel con tenedor.	tarta → pastel	A
+V	a2:1719	deportivo	virsraksts	Sportisks • Sporta auto • Sporta apavi	Sportisks • Sporta auto	deportivas → tenis	A
+T	a2:1719	deportivo	x1	Sporta apavus sauc sieviešu dzimtē daudzskaitlī: las deportivas. Tas ir saīsinājums no zapatillas deportivas.	Sporta apavi ir los tenis: unos tenis nuevos.	deportivas → tenis	A
+N	a2:1719	deportivo	e2	Necesito unas deportivas nuevas para correr. = Man skriešanai vajag jaunus sporta apavus.	Necesito ropa deportiva nueva para correr. = Man skriešanai vajag jaunu sporta apģērbu.	deportivas → tenis	A
+E	a2:1719	deportivo	c2w	las zapatillas	las pantuflas	zapatillas → pantuflas	A
+T	a2:1719	deportivo	c2m	sporta apavi; čības	čības	zapatillas → pantuflas	A
+E	a2:1719	deportivo	c2e	Deja las zapatillas en la entrada.	Deja las pantuflas en la entrada.	zapatillas → pantuflas	A
+T	a2:1719	deportivo	t0	Pēc artikula to viegli atšķirt: un deportivo ir sporta auto, unas deportivas — sporta apavi.	To viegli atšķirt: un deportivo viens pats ir sporta auto, bet aiz lietvārda (ropa deportiva) tas ir sportisks vai sporta.	deportivas → tenis	A
+E	a2:1740	antes	e2	Antes andar que esperar una hora el autobús.	Antes caminar que esperar una hora el autobús.	andar → caminar	B
+E	b1:21	la referencia	e3	Piden dos referencias para alquilar el piso.	Piden dos referencias para rentar el departamento.	alquilar → rentar; piso → departamento	A
+V	b1:55	la dependencia	virsraksts	Atkarība • Telpa • Filiāle	Atkarība • Telpa • Valsts iestāde	dependencia (filiāle) → sucursal	A
+T	b1:55	la dependencia	x0	Galvenā doma: dependencia ir atkarība no kāda vai kaut kā, bet ēkā un iestādē tā ir telpa vai filiāle.	Galvenā doma: dependencia ir atkarība no kāda vai kaut kā, bet tā var būt arī valsts iestāde vai telpa lielā ēkā.	dependencia (filiāle) → sucursal	A
+T	b1:55	la dependencia	x2	Filiāle vai nodaļa ir iestādes daļa, kas pakļauta galvenajai: una dependencia del ministerio.	Valsts iestādi bieži sauc una dependencia del gobierno vai una dependencia pública.	dependencia (filiāle) → sucursal	A
+E	b1:55	la dependencia	e0	Su dependencia del móvil es preocupante.	Su dependencia del celular es preocupante.	móvil → celular	A
+N	b1:55	la dependencia	e2	La empresa abre una dependencia en Sevilla. = Uzņēmums atver filiāli Seviljā.	Trabaja en una dependencia del gobierno. = Viņa strādā valsts iestādē.	dependencia (filiāle) → sucursal	A
+T	b1:55	la dependencia	i0	Bankas vai veikala filiāle ikdienā ir la sucursal; dependencia skan oficiālāk.	Bankas vai veikala filiāle ir la sucursal, nevis la dependencia.	dependencia (filiāle) → sucursal	A
+E	b1:64	relevar	e2	Mi hermana me relevó en el hospital por la noche.	Mi hermana me relevó en el hospital en la noche.	por la noche → en la noche	B
+E	b1:77	remitir	e2	La fiebre remitió por la noche.	La fiebre remitió en la noche.	por la noche → en la noche	B
+E	b1:77	remitir	c2e	El ruido disminuye por la noche.	El ruido disminuye en la noche.	por la noche → en la noche	B
+E	b1:89	alternar	c2w	quedar	verse	quedar → verse	B
+T	b1:89	alternar	c2m	sarunāt tikšanos	satikties	quedar → verse	B
+E	b1:89	alternar	c2e	¿Quedamos a las siete?	¿Nos vemos a las siete?	quedar → verse	B
+F	b1:89	alternar	i1	quedar con un amigo	verse con un amigo	quedar → verse	B
+E	b1:92	el/la agente	e0	El agente me pidió el carné de conducir.	El agente me pidió la licencia de manejo.	carné de conducir → licencia de manejo	A
+F	b1:95	restar	i1	Me ha quitado el móvil	Me ha quitado el celular	móvil → celular	A
+Z	b1:185	el fiambre	kartīte	Aukstā gaļa • Līķis		fiambre (aukstā gaļa) → carnes frías, paliek tikai „līķis”	A
+F	b1:319	aparte	i0	una habitación aparte	un cuarto aparte	habitación → cuarto	B
+E	b1:371	rozar	e3	La puerta roza el suelo al abrirse.	La puerta roza el piso al abrirse.	suelo → piso	B
+V	b1:450	el/la contable	virsraksts	Grāmatvedis • Skaitāms	Grāmatvedības • Skaitāms	el contable → el contador	A
+E	b1:450	el/la contable	es	el/la contable	contable	el contable → el contador	A
+T	b1:450	el/la contable	x0	Galvenā doma: el contable vai la contable ir grāmatvedis vai grāmatvede, bet kā īpašības vārds contable nozīmē skaitāms.	Galvenā doma: contable ir grāmatvedības — tāds, kas saistīts ar grāmatvedību, bet gramatikā tas nozīmē skaitāms.	el contable → el contador	A
+T	b1:450	el/la contable	x1	Cilvēka dzimti rāda tikai artikuls: el contable, la contable.	Grāmatvedis ir el contador, grāmatvede — la contadora.	el contable → el contador	A
+N	b1:450	el/la contable	e0	El contable prepara las facturas. = Grāmatvedis sagatavo rēķinus.	La empresa tiene un nuevo sistema contable. = Uzņēmumam ir jauna grāmatvedības sistēma.	el contable → el contador	A
+N	b1:450	el/la contable	e2	Mi tía es contable en una fábrica. = Mana tante ir grāmatvede rūpnīcā.	Hay un error contable en el informe. = Pārskatā ir grāmatvedības kļūda.	el contable → el contador	A
+N	b1:450	el/la contable	e4	Pregunta a la contable cuándo pagan el sueldo. = Pajautā grāmatvedei, kad maksās algu.	Necesito los documentos contables del año pasado. = Man vajag pagājušā gada grāmatvedības dokumentus.	el contable → el contador	A
+E	b1:450	el/la contable	c0e	Estudio contabilidad por la tarde.	Estudio contabilidad en la tarde.	por la tarde → en la tarde	B
+T	b1:450	el/la contable	t0	Uzņēmumā tas ir grāmatvedis, gramatikas stundā — skaitāms.	Uzņēmumā tas ir grāmatvedības, gramatikas stundā — skaitāms.	el contable → el contador	A
+T	b1:450	el/la contable	t1	Abas nozīmes nāk no contar (skaitīt): grāmatvedis skaita naudu.	Abas nozīmes nāk no contar (skaitīt): grāmatvedībā skaita naudu.	el contable → el contador	A
+T	b1:450	el/la contable	i0	Profesiju saka bez artikula: Soy contable, nevis „Soy un contable”.	Vārds stāv aiz lietvārda: un error contable, un nombre contable.	el contable → el contador	A
+V	b1:458	el plomo	virsraksts	Svins • Drošinātāji • Apnicīgs cilvēks	Svins • Apnicīgs cilvēks	plomos → fusibles	A
+T	b1:458	el plomo	x1	Daudzskaitlī los plomos ir elektrības drošinātāji dzīvoklī.	Elektrības drošinātāji dzīvoklī ir los fusibles.	plomos → fusibles	A
+N	b1:458	el plomo	e2	Se han fundido los plomos y no hay luz. = Ir izdeguši drošinātāji, un nav gaismas.	La pintura vieja puede tener plomo. = Vecā krāsā var būt svins.	plomos → fusibles	A
+T	b1:458	el plomo	t1	Los plomos un tumšs dzīvoklis — drošinātāji, ser un plomo — apnicīgs.	De plomo pasaka materiālu — no svina, ser un plomo — būt apnicīgam.	plomos → fusibles	A
+E	b1:507	el broche	e4	El bolso se cierra con un broche.	La bolsa se cierra con un broche.	bolso → bolsa	A
+E	b1:507	el broche	c1w	la cremallera	el cierre	cremallera → cierre	A
+E	b1:507	el broche	c1e	Sube la cremallera.	Sube el cierre.	cremallera → cierre	A
+F	b1:782	refrescar	x2	Por la noche refresca	En la noche refresca	por la noche → en la noche	B
+E	b1:782	refrescar	e1	Coge una chaqueta, que por la noche refresca.	Toma una chamarra, que en la noche refresca.	coger → tomar; chaqueta → chamarra; por la noche → en la noche	A
+E	b1:782	refrescar	e3	Voy a la piscina para refrescarme.	Voy a la alberca para refrescarme.	piscina → alberca	A
+E	b1:782	refrescar	c0e	Enfría el vino en la nevera.	Enfría el vino en el refrigerador.	nevera → refrigerador	B
+E	b1:803	cansar	e2	Leer en el móvil cansa los ojos.	Leer en el celular cansa los ojos.	móvil → celular	A
+E	b1:824	el rendimiento	e3	Hay que declarar los rendimientos del alquiler.	Hay que declarar los rendimientos de la renta.	alquiler → renta	B
+Z	b1:883	la peña	kartīte	Klints • Draugu pulks • Fanu klubs		peña (draugu pulks, fanu klubs) Meksikā nesaka, paliek tikai „klints”	B
+E	b1:896	filtrar	e4	Las gafas de sol filtran la luz.	Los lentes de sol filtran la luz.	gafas → lentes	A
+E	b1:912	fluido	e0	El tráfico es fluido esta mañana.	El tránsito es fluido esta mañana.	tráfico → tránsito	B
+E	b1:912	fluido	c1e	El tráfico es lento.	El tránsito es lento.	tráfico → tránsito	B
+Z	b1:917	la balsa	kartīte	Plosts • Dīķītis		balsa (dīķītis) → estanque, paliek tikai „plosts”	B
+E	b1:967	la chispa	e0	Una chispa cayó en la alfombra.	Una chispa cayó en el tapete.	alfombra → tapete	B
+E	b1:1041	el terreno	c2w	el suelo	el piso	suelo → piso	B
+E	b1:1041	el terreno	c2e	El vaso cayó al suelo.	El vaso cayó al piso.	suelo → piso	B
+F	b1:1041	el terreno	i0	el suelo	el piso	suelo → piso	B
+V	b1:1053	la comunidad	virsraksts	Kopiena • Autonomais apgabals • Īpašnieku biedrība	Kopiena • Neliels ciemats	comunidad autónoma, comunidad de vecinos → comunidad (ciemats)	A
+T	b1:1053	la comunidad	x0	Galvenā doma: comunidad ir kopiena — cilvēki, kurus kaut kas vieno.	Galvenā doma: comunidad ir kopiena — cilvēki, kurus kaut kas vieno, un arī neliels ciemats laukos.	comunidad autónoma, comunidad de vecinos → comunidad (ciemats)	A
+T	b1:1053	la comunidad	x1	La comunidad autónoma ir Spānijas autonomais apgabals, piemēram, Andalūzija; tādu ir septiņpadsmit.	Kopienu precizē īpašības vārds: la comunidad religiosa, la comunidad internacional.	comunidad autónoma → comunidad	A
+T	b1:1053	la comunidad	x2	La comunidad de vecinos ir dzīvokļu īpašnieku biedrība, kas kopā maksā, piemēram, par liftu.	Ciematu pazīst pēc vietas: una comunidad de la sierra, una comunidad rural.	comunidad de vecinos → comunidad (ciemats)	A
+N	b1:1053	la comunidad	e1	Galicia es una comunidad autónoma. = Galisija ir autonomais apgabals.	Mi abuela nació en una comunidad de la sierra. = Mana vecmāmiņa piedzima kalnu ciematā.	comunidad autónoma → comunidad (ciemats)	A
+N	b1:1053	la comunidad	e2	La comunidad de vecinos paga el ascensor nuevo. = Jauno liftu apmaksā īpašnieku biedrība.	En esta comunidad viven doscientas personas. = Šajā ciematā dzīvo divi simti cilvēku.	comunidad de vecinos → comunidad (ciemats)	A
+N	b1:1053	la comunidad	e3	Cada comunidad tiene su propio gobierno. = Katram autonomajam apgabalam ir sava valdība.	El médico visita las comunidades rurales cada mes. = Ārsts katru mēnesi apmeklē lauku ciematus.	comunidad autónoma → comunidad (ciemats)	A
+N	b1:1053	la comunidad	c0	la provincia = province = Málaga es una provincia de Andalucía. – Malaga ir Andalūzijas province.	el pueblo = mazpilsēta; tauta = El pueblo tiene una plaza bonita. – Mazpilsētā ir skaists laukums.	comunidad autónoma → comunidad (ciemats)	A
+T	b1:1053	la comunidad	t0	Ziņās par valdību un reģioniem tas ir autonomais apgabals, pie mājas ziņojumu dēļa — īpašnieku biedrība, citur — kopiena.	Ja blakus ir sierra vai rural, tas parasti ir ciemats, citur — kopiena.	comunidad autónoma, comunidad de vecinos → comunidad (ciemats)	A
+T	b1:1053	la comunidad	t1	Pagar la comunidad sarunvalodā nozīmē samaksāt mājas kopējos izdevumus.	Vārds ir radniecīgs vārdam común (kopīgs): kopienai ir kaut kas kopīgs.	pagar la comunidad → pagar el mantenimiento	A
+T	b1:1053	la comunidad	i0	La provincia ir mazāka: vienā autonomajā apgabalā var būt vairākas provinces.	Pilsēta ir la ciudad, mazpilsēta — el pueblo; la comunidad parasti ir vēl mazāka.	comunidad autónoma → comunidad (ciemats)	A
+E	b1:1059	genial	e2	Lo pasamos genial en la playa.	La pasamos genial en la playa.	pasarlo bien → pasarla bien	B
+F	b1:1059	genial	t1	Pasarlo genial	Pasarla genial	pasarlo bien → pasarla bien	B
+F	b1:1059	genial	i1	pasarlo	pasarla	pasarlo bien → pasarla bien	B
+F	b1:1059	genial	i1	Lo pasamos genial	La pasamos genial	pasarlo bien → pasarla bien	B
+E	b1:1095	el gesto	e3	Por su gesto sé que está enfadado.	Por su gesto sé que está enojado.	enfadado → enojado	A
+F	b1:1109	acostumbrar	i0	Suelo cenar pronto	Suelo cenar temprano	pronto → temprano	B
+F	b1:1215	doméstico	i1	los deberes	la tarea	deberes → tarea	A
+F	b1:1218	la palanca	x1	la palanca de cambio	la palanca de velocidades	palanca de cambio → palanca de velocidades	B
+E	b1:1218	la palanca	e2	La palanca de cambio está dura.	La palanca de velocidades está dura.	palanca de cambio → palanca de velocidades	B
+T	b1:1218	la palanca	i0	Spānijā par pazīšanos, kas palīdz dabūt darbu, daudz biežāk saka tener enchufe.	Par pazīšanos, kas palīdz dabūt darbu, ikdienā bieži saka daudzskaitlī: tener palancas.	tener enchufe → tener palancas	A
+F	b1:1224	la grapa	x1	la grapadora	la engrapadora	grapar → engrapar	B
+F	b1:1224	la grapa	t1	grapar	engrapar	grapar → engrapar	B
+F	b1:1224	la grapa	t1	Grapa las hojas	Engrapa las hojas	grapar → engrapar	B
+E	b1:1224	la grapa	c1w	la chincheta	la chinche	chincheta → chinche	B
+E	b1:1224	la grapa	c1e	El cartel está sujeto con chinchetas.	El cartel está sujeto con chinches.	chincheta → chinche	B

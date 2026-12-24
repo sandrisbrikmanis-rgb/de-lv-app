@@ -1,0 +1,162 @@
+E	b2:802	la aleta	e1	Para bucear necesitas aletas y gafas.	Para bucear necesitas aletas y lentes.	gafas → lentes	A
+V	b2:802	la aleta	virsraksts	Spura • Peldplezna • Spārns	Spura • Peldplezna	aleta (mašīnai) → salpicadera	A
+T	b2:802	la aleta	x1	Automašīnai la aleta ir spārns, virsbūves daļa virs riteņa.	Daudzskaitlī las aletas bieži ir peldpleznas, jo tās velk abās kājās.	aleta (mašīnai) → salpicadera	A
+N	b2:802	la aleta	e2	El coche tiene un golpe en la aleta derecha. = Mašīnai ir iebuktēts labais spārns.	Los delfines tienen una aleta en la espalda. = Delfīniem uz muguras ir spura.	aleta (mašīnai) → salpicadera	A
+N	b2:802	la aleta	c2	la rueda = ritenis = Hay que cambiar la rueda. – Jānomaina ritenis.	la salpicadera = spārns (mašīnai) = El coche tiene un golpe en la salpicadera derecha. – Mašīnai ir iebuktēts labais spārns.	aleta (mašīnai) → salpicadera	A
+T	b2:802	la aleta	t0	Pie zivs tā ir spura, pie nirēja kājām — peldplezna, pie mašīnas — spārns.	Pie zivs tā ir spura, pie nirēja kājām — peldplezna.	aleta (mašīnai) → salpicadera	A
+E	b2:826	la fracción	c2e	Quiero la mitad del bocadillo.	Quiero la mitad de la torta.	bocadillo → torta	A
+E	b2:854	el surco	e3	Las patatas crecen en el surco.	Las papas crecen en el surco.	patata → papa	A
+E	b2:878	el cubierto	e1	El cielo está cubierto, coge el paraguas.	El cielo está cubierto, toma el paraguas.	coger → tomar	A
+E	b2:878	el cubierto	e3	Nadamos en una piscina cubierta.	Nadamos en una alberca cubierta.	piscina → alberca	A
+E	b2:895	debido	e1	Conduce con el debido cuidado.	Maneja con el debido cuidado.	conducir → manejar	A
+E	b2:895	debido	e2	Llegamos tarde debido al tráfico.	Llegamos tarde debido al tránsito.	tráfico → tránsito	B
+F	b2:975	el tejido	i1	un jersey tejido	un suéter tejido	jersey → suéter	A
+E	b2:988	la escayola	es	la escayola	el yeso	escayola → yeso	A
+E	b2:988	la escayola	f	escayola	yeso	escayola → yeso	A
+F	b2:988	la escayola	x0	escayola	yeso	escayola → yeso	A
+F	b2:988	la escayola	x1	una figura de escayola	una figura de yeso	escayola → yeso	A
+F	b2:988	la escayola	x2	poner la escayola	poner el yeso	escayola → yeso	A
+F	b2:988	la escayola	x2	quitar la escayola	quitar el yeso	escayola → yeso	A
+E	b2:988	la escayola	e0	El techo tiene adornos de escayola.	El techo tiene adornos de yeso.	escayola → yeso	A
+E	b2:988	la escayola	e1	Mañana me quitan la escayola.	Mañana me quitan el yeso.	escayola → yeso	A
+E	b2:988	la escayola	e2	Todos mis amigos firmaron en mi escayola.	Todos mis amigos firmaron en mi yeso.	escayola → yeso	A
+E	b2:988	la escayola	e3	Hicimos una figura de escayola en clase.	Hicimos una figura de yeso en clase.	escayola → yeso	A
+E	b2:988	la escayola	e4	Lleva una escayola en el brazo izquierdo.	Lleva un yeso en el brazo izquierdo.	escayola → yeso	A
+N	b2:988	la escayola	c0	el yeso = ģipsis (materiāls) = La pared es de yeso. – Siena ir no ģipša.	el cemento = cements = La pared es de cemento. – Siena ir no cementa.	yeso ir pats galvenais vārds	A
+F	b2:988	la escayola	t1	escayolar: Me escayolaron la pierna.	enyesar: Me enyesaron la pierna.	escayolar → enyesar	A
+F	b2:988	la escayola	i0	la escayola	el yeso	escayola → yeso	A
+F	b2:988	la escayola	i1	llevar una escayola	llevar un yeso	escayola → yeso	A
+Z	b2:989	el cristalero	kartīte	Stiklinieks • Logu mazgātājs		cristalero → vidriero (tikai stiklinieks); logu mazgātājs ir limpiavidrios	A
+T	b2:993	el esmalte	t1	Vēl vienkāršāk nagu laku sauc el pintaúñas.	Nagu laku sauc arī el barniz de uñas.	pintaúñas → barniz de uñas	A
+E	b2:1058	la postura	c2e	Busca un puesto de camarero.	Busca un puesto de mesero.	camarero → mesero	A
+E	b2:1067	endurecer	e4	Endurecieron las normas de tráfico.	Endurecieron las normas de tránsito.	tráfico → tránsito	B
+V	b2:1094	abordar	virsraksts	Ķerties klāt • Uzrunāt • Uzbrukt kuģim	Ķerties klāt • Uzrunāt • Iekāpt • Uzbrukt kuģim	embarcar → abordar	A
+T	b2:1094	abordar	x1	Jūrā abordar un barco ir uzbrukt kuģim un uzkāpt uz tā klāja, kā to dara pirāti.	Abordar el avión ir iekāpt lidmašīnā. Pirātiem abordar un barco ir uzbrukt kuģim un uzkāpt uz tā klāja.	embarcar → abordar	A
+E	b2:1094	abordar	e2	Los piratas abordaron el barco por la noche.	Los piratas abordaron el barco en la noche.	por la noche → en la noche	B
+N	b2:1094	abordar	e3	El libro aborda temas difíciles. = Grāmata pievēršas sarežģītiem tematiem.	Los pasajeros abordaron el avión a las nueve. = Pasažieri iekāpa lidmašīnā deviņos.	embarcar → abordar	A
+T	b2:1094	abordar	t0	Ja aiz abordar ir tema vai problema, tas ir ķerties klāt, ja cilvēks — uzrunāt, ja barco — uzbrukt.	Ja aiz abordar ir tema vai problema, tas ir ķerties klāt, ja cilvēks — uzrunāt, ja avión — iekāpt, bet pirātiem ar barco — uzbrukt.	embarcar → abordar	A
+T	b2:1094	abordar	i0	Parasti iekāpt lidmašīnā Spānijā ir embarcar vai subir al avión, nevis abordar.	Lidostā iekāpšanas karte ir el pase de abordar. Iekāpt lidmašīnā var teikt arī subir al avión.	embarcar → abordar	A
+T	b2:1100	sacar	x1	Ar vārdu nota tas ir dabūt: sacar buena nota — dabūt labu atzīmi, bet sacar entradas ir nopirkt biļetes. Par grāmatu vai disku tas ir izlaist tirgū.	Ar vārdu calificación tas ir dabūt: sacar buena calificación — dabūt labu atzīmi, bet sacar boletos ir nopirkt biļetes. Par grāmatu vai disku tas ir izlaist tirgū.	nota → calificación; entrada → boleto	A
+E	b2:1100	sacar	e0	Saca las llaves del bolso.	Saca las llaves de la bolsa.	bolso → bolsa	A
+F	b2:1100	sacar	t0	nota	calificación	nota → calificación	B
+F	b2:1100	sacar	i1	hacer una foto	tomar una foto	hacer una foto → tomar una foto	A
+F	b2:1239	el editor	t1	de vídeo	de video	vídeo → video	A
+T	b2:1239	el editor	i1	Avīzes galvenais redaktors parasti ir el redactor jefe vai el director, nevis el editor.	Avīzes galvenais redaktors ir el editor en jefe vai el director; el editor viens pats var būt jebkurš redaktors.	redactor jefe → editor en jefe	A
+F	b2:1243	negar	x2	negamos, negáis	negamos	negáis → niegan (vosotros → ustedes)	A
+E	b2:1243	negar	e1	Le negaron el visado.	Le negaron la visa.	visado → visa	A
+E	b2:1281	el manifiesto	e3	Su enfado era manifiesto.	Su enojo era manifiesto.	enfado → enojo	A
+E	b2:1283	el manuscrito	c1e	Necesito el billete impreso.	Necesito el boleto impreso.	billete → boleto	A
+E	b2:1319	menor	c1e	Tenemos un piso pequeño.	Tenemos un departamento pequeño.	piso → departamento	A
+F	b2:1335	moderar	i0	conducir	manejar	conducir → manejar	A
+T	b2:1409	la oposición	x1	Spānijā las oposiciones ir valsts konkurss uz amatu, eksāmeni, lai kļūtu, piemēram, par skolotāju.	El examen de oposición vai el concurso de oposición ir konkurss uz amatu, piemēram, skolā vai universitātē.	oposiciones → examen/concurso de oposición	A
+T	b2:1409	la oposición	x2	Šajā nozīmē vārds parasti ir daudzskaitlī: hacer oposiciones.	Šajā nozīmē vārds parasti stāv aiz examen vai concurso, nevis viens pats.	oposiciones → examen/concurso de oposición	A
+E	b2:1409	la oposición	e2	Marta estudia para las oposiciones de maestra.	Marta estudia para el examen de oposición de maestra.	oposiciones → examen de oposición	A
+N	b2:1409	la oposición	e4	Aprobó la oposición y ahora es policía. = Viņš izturēja konkursu un tagad ir policists.	Ganó el concurso de oposición y ahora es profesora. = Viņa uzvarēja konkursā un tagad ir skolotāja.	oposición → concurso de oposición	A
+E	b2:1409	la oposición	c1e	El examen de conducir es el lunes.	El examen de manejo es el lunes.	examen de conducir → examen de manejo	A
+T	b2:1409	la oposición	t0	Ar estudiar, aprobar vai presentarse a tas ir konkurss uz amatu, ar gobierno un partido — opozīcija.	Ar examen vai concurso tas ir konkurss uz amatu, ar gobierno un partido — opozīcija.	oposiciones → examen/concurso de oposición	A
+T	b2:1409	la oposición	t1	Cilvēks, kas gatavojas šādam konkursam, ir el opositor vai la opositora.	El opositor vai la opositora ir opozīcijas pārstāvis vai kādas idejas pretinieks.	opositor (konkursa dalībnieks) → aspirante	A
+E	b2:1422	arrendar	c0w	alquilar	rentar	alquilar → rentar	B
+E	b2:1422	arrendar	c0e	Alquilamos un piso en la playa.	Rentamos un departamento en la playa.	alquilar → rentar; piso → departamento	A
+T	b2:1422	arrendar	i0	Dzīvoklim, mašīnai vai ritenim Spānijā parasti saka alquilar; arrendar skan oficiālāk.	Dzīvoklim, mašīnai vai ritenim parasti saka rentar; arrendar skan oficiālāk.	alquilar → rentar	B
+V	b2:1426	la consigna	virsraksts	Lozungs • Bagāžas glabātava	Lozungs • Norādījums	consigna (bagāžai) → depósito de equipaje	A
+T	b2:1426	la consigna	x0	Galvenā doma: consigna stacijā ir bagāžas glabātava, kur uz laiku atstāj somas.	Galvenā doma: consigna ir lozungs, īsa frāze, ko atkārto, piemēram, demonstrācijā.	consigna (bagāžai) → depósito de equipaje	A
+T	b2:1426	la consigna	x1	Politikā la consigna ir lozungs, īsa frāze, ko atkārto, piemēram, demonstrācijā, vai norādījums partijas biedriem.	Otra nozīme ir norādījums, kas jāizpilda, piemēram, sargiem, karavīriem vai partijas biedriem.	consigna (bagāžai) → depósito de equipaje	A
+T	b2:1426	la consigna	x2	Skapīšus stacijā, kas darbojas ar kodu vai monētu, sauc la consigna automática.	Bagāžas glabātava stacijā vai lidostā ir el depósito de equipaje, nevis la consigna.	consigna (bagāžai) → depósito de equipaje	A
+N	b2:1426	la consigna	e0	Dejé la maleta en la consigna de la estación. = Es atstāju koferi stacijas bagāžas glabātavā.	Los guardias tenían la consigna de no abrir la puerta. = Sargiem bija norādījums neatvērt durvis.	consigna (bagāžai) → depósito de equipaje	A
+N	b2:1426	la consigna	e2	¿A qué hora cierra la consigna? = Cikos slēdz bagāžas glabātavu?	La consigna era clara: no hablar con nadie. = Norādījums bija skaidrs: ne ar vienu nerunāt.	consigna (bagāžai) → depósito de equipaje	A
+N	b2:1426	la consigna	e4	La consigna cuesta cinco euros al día. = Bagāžas glabātava maksā piecus eiro dienā.	El jefe les dio la consigna de esperar. = Priekšnieks viņiem deva norādījumu gaidīt.	consigna (bagāžai) → depósito de equipaje	A
+N	b2:1426	la consigna	c0	el equipaje = bagāža = Mi equipaje no ha llegado. – Mana bagāža nav pienākusi.	la orden = pavēle = El capitán da las órdenes. – Kapteinis dod pavēles.	consigna (bagāžai) → depósito de equipaje	A
+T	b2:1426	la consigna	t0	Ar maleta, estación vai aeropuerto tā ir bagāžas glabātava, ar gritar vai partido — lozungs.	Ar gritar vai calle tas ir lozungs, ar dar vai tener un de — norādījums.	consigna (bagāžai) → depósito de equipaje	A
+T	b2:1426	la consigna	t1	Doma „atstāt drošībā” palīdz atcerēties staciju: dejar algo en consigna.	Abās nozīmēs tie ir īsi, skaidri vārdi, kas domāti visai grupai.	consigna (bagāžai) → depósito de equipaje	A
+E	b2:1442	embargar	c1e	Le quitaron el carné de conducir.	Le quitaron la licencia de manejo.	carné de conducir → licencia de manejo	A
+E	b2:1471	la propaganda	e3	Ese vídeo es propaganda del gobierno.	Ese video es propaganda del gobierno.	vídeo → video	A
+E	b2:1471	la propaganda	e4	Aquí pone: „No se admite propaganda”.	Aquí dice: „No se admite propaganda”.	aquí pone → aquí dice	A
+E	b2:1491	áspero	e4	Esta manta vieja es muy áspera.	Esta cobija vieja es muy áspera.	manta → cobija	A
+T	b2:1529	el respaldo	t1	Datorā una copia de respaldo ir rezerves kopija; Spānijā biežāk saka copia de seguridad.	Datorā rezerves kopija ir una copia de respaldo vai vienkārši un respaldo.	copia de seguridad → respaldo	A
+E	b2:1552	precipitarse	c0w	darse prisa	apurarse	darse prisa → apurarse	B
+E	b2:1552	precipitarse	c0e	Date prisa, el tren sale ya.	Apúrate, el tren sale ya.	darse prisa → apurarse	B
+F	b2:1552	precipitarse	i0	¡Date prisa!	¡Apúrate!	darse prisa → apurarse	B
+E	b2:1589	el parásito	c1w	vago	flojo	vago → flojo	B
+E	b2:1589	el parásito	c1e	Mi hermano es muy vago.	Mi hermano es muy flojo.	vago → flojo	B
+F	b2:1589	el parásito	i1	vago	flojo	vago → flojo	B
+E	b2:1602	brusco	c1e	El camarero es muy amable.	El mesero es muy amable.	camarero → mesero	A
+E	b2:1602	brusco	c2e	Este ordenador es muy lento.	Esta computadora es muy lenta.	ordenador → computadora	A
+F	b2:1678	el brote	x1	un brote de gripe	un brote de influenza	gripe → influenza	B
+E	b2:1678	el brote	e1	Hay un brote de gripe en la escuela.	Hay un brote de influenza en la escuela.	gripe → influenza	B
+E	b2:1678	el brote	e4	Me gusta la ensalada con brotes de soja.	Me gusta la ensalada con brotes de soya.	soja → soya	A
+T	b2:1730	la tesis	i1	Bakalaura noslēguma darbs ir el trabajo de fin de grado, nevis la tesis.	Arī bakalaura noslēguma darbs bieži ir la tesis: la tesis de licenciatura.	trabajo de fin de grado → tesis de licenciatura	A
+E	b2:1732	la rabia	c0w	el enfado	el enojo	enfado → enojo	A
+E	b2:1732	la rabia	c0e	Se le pasó el enfado.	Se le pasó el enojo.	enfado → enojo	A
+E	b2:1732	la rabia	c1w	enfadado	enojado	enfadado → enojado	A
+E	b2:1732	la rabia	c1e	Mi jefe está enfadado.	Mi jefe está enojado.	enfadado → enojado	A
+F	b2:1732	la rabia	i0	estoy enfadado	estoy enojado	enfadado → enojado	A
+E	b2:1743	el tránsito	c1w	el atasco	el embotellamiento	atasco → embotellamiento	B
+E	b2:1743	el tránsito	c1e	Llegué tarde por un atasco.	Llegué tarde por un embotellamiento.	atasco → embotellamiento	B
+T	b2:1743	el tránsito	i0	Spānijā ikdienā par satiksmi parasti saka el tráfico; el tránsito skan oficiālāk.	Ikdienā par satiksmi saka gan el tránsito, gan el tráfico.	tráfico → tránsito	B
+F	b2:1743	el tránsito	i1	el atasco	el embotellamiento	atasco → embotellamiento	B
+F	b2:1822	gratuito	x2	entradas gratuitas	boletos gratuitos	entrada → boleto	A
+E	b2:1822	gratuito	e2	El hotel tiene aparcamiento gratuito.	El hotel tiene estacionamiento gratuito.	aparcamiento → estacionamiento	A
+F	b2:1822	gratuito	t0	aparcamiento	estacionamiento	aparcamiento → estacionamiento	A
+F	b2:1876	diluir	x2	diluimos, diluís	diluimos	diluís → diluyen (vosotros → ustedes)	A
+E	b2:1876	diluir	e2	Siempre diluyo el zumo, es muy dulce.	Siempre diluyo el jugo, es muy dulce.	zumo → jugo	A
+V	b2:1912	el cierre	virsraksts	Slēgšana • Aizdare	Slēgšana • Rāvējslēdzējs	cremallera → cierre; cierre (kaklarotai) → broche	A
+T	b2:1912	el cierre	x0	Galvenā doma: cierre ir slēgšana, kad kaut ko aizver uz laiku vai pavisam, un arī aizdare somai, rotai vai apģērbam.	Galvenā doma: cierre ir slēgšana, kad kaut ko aizver uz laiku vai pavisam, un arī rāvējslēdzējs somai vai apģērbam.	cremallera → cierre	A
+N	b2:1912	el cierre	e1	El cierre del collar está roto. = Kaklarotas aizdare ir salauzta.	El cierre de la chamarra está roto. = Jakas rāvējslēdzējs ir saplīsis.	cierre (kaklarotai) → broche	A
+N	b2:1912	el cierre	e3	Este bolso tiene un cierre muy seguro. = Šai somai ir ļoti droša aizdare.	Súbete el cierre, hace frío. = Aizvelc rāvējslēdzēju, ir auksts.	cremallera → cierre	A
+N	b2:1912	el cierre	c0	la cremallera = rāvējslēdzējs = Súbete la cremallera. – Aizvelc rāvējslēdzēju.	el broche = aizdare = El broche del collar está roto. – Kaklarotas aizdare ir salauzta.	cremallera → cierre; cierre (kaklarotai) → broche	A
+T	b2:1912	el cierre	t0	Ar fábrica, tienda vai hora de tā ir slēgšana, ar bolso, collar vai pulsera — aizdare.	Ar fábrica, tienda vai hora de tā ir slēgšana, ar chamarra, pantalón vai bolsa — rāvējslēdzējs.	cremallera → cierre	A
+T	b2:1912	el cierre	i0	Rāvējslēdzējs Spānijā ir la cremallera, nevis el cierre.	Kaklarotas vai rokassprādzes aizdare ir el broche, nevis el cierre.	cierre (kaklarotai) → broche	A
+E	b2:1920	multiplicar	c2e	El ruido aumenta por la noche.	El ruido aumenta en la noche.	por la noche → en la noche	B
+E	b2:1929	empeñar	e2	Empeñó las joyas para pagar el alquiler.	Empeñó las joyas para pagar la renta.	alquiler → renta	B
+E	b2:1932	fallar	e2	El delantero falló el penalti.	El delantero falló el penal.	penalti → penal	B
+E	b2:1932	fallar	e4	El ordenador falla cada dos días.	La computadora falla cada dos días.	ordenador → computadora	A
+E	b2:1932	fallar	c0e	El ascensor no funciona.	El elevador no funciona.	ascensor → elevador	A
+F	b2:1932	fallar	t0	el penalti	el penal	penalti → penal	B
+F	b2:1932	fallar	i1	suspender	reprobar	suspender → reprobar	A
+T	b2:1951	administrar	t1	Mājas pārvaldnieks Spānijā ir el administrador de fincas.	Daudzdzīvokļu mājas pārvaldnieks ir el administrador del edificio.	administrador de fincas → administrador del edificio	A
+E	b2:1982	el volumen	e3	La radio está a todo volumen.	El radio está a todo volumen.	la radio → el radio	B
+E	b2:2035	tejer	e1	En este pueblo tejen alfombras a mano.	En este pueblo tejen tapetes a mano.	alfombra → tapete	B
+E	b2:2035	tejer	e2	Ana teje un jersey para su nieto.	Ana teje un suéter para su nieto.	jersey → suéter	A
+N	b2:2035	tejer	c0	hacer punto = adīt = Hago punto por las noches. – Vakaros es adu.	bordar = izšūt = Mi abuela borda flores. – Mana vecmāmiņa izšuj puķes.	hacer punto → tejer	A
+F	b2:2035	tejer	t0	jersey	suéter	jersey → suéter	A
+F	b2:2035	tejer	t0	alfombra	tapete	alfombra → tapete	B
+T	b2:2035	tejer	i0	Spānijā par adīšanu ļoti bieži saka hacer punto.	Adīt ar adatām ir tejer, bet tamborēt — tejer con gancho.	hacer punto → tejer	A
+E	b2:2055	el trabajador	c2w	vago	flojo	vago → flojo	B
+E	b2:2055	el trabajador	c2e	No seas vago y ayúdame.	No seas flojo y ayúdame.	vago → flojo	B
+E	b2:2079	la cría	c1e	El bebé llora por la noche.	El bebé llora en la noche.	por la noche → en la noche	B
+E	b2:2122	la captura	c2e	Te hago una foto.	Te tomo una foto.	hacer una foto → tomar una foto	A
+V	b2:2131	la valla	virsraksts	Žogs • Barjera • Reklāmas stends	Barjera • Reklāmas stends	valla (dārzam) → cerca, barda	B
+T	b2:2131	la valla	x0	Galvenā doma: valla ir žogs, kas norobežo dārzu, lauku vai ielu.	Galvenā doma: valla ir barjera, kas norobežo ielu vai laukumu, piemēram, koncertā vai gājienā.	valla (dārzam) → cerca, barda	B
+N	b2:2131	la valla	e0	El perro saltó la valla del jardín. = Suns pārlēca pār dārza žogu.	La policía puso vallas en la plaza. = Policija laukumā uzstādīja barjeras.	valla (dārzam) → cerca, barda	B
+N	b2:2131	la valla	e3	Tenemos que pintar la valla. = Mums jānokrāso žogs.	El público espera detrás de las vallas. = Skatītāji gaida aiz barjerām.	valla (dārzam) → cerca, barda	B
+T	b2:2131	la valla	t0	Ja blakus ir jardín vai campo, tas ir žogs, ja carrera vai atleta — barjera, ja publicitaria — reklāmas stends.	Ja blakus ir calle, policía, carrera vai atleta, tā ir barjera, ja publicitaria — reklāmas stends.	valla (dārzam) → cerca, barda	B
+F	b2:2131	la valla	i0	la valla (žogs)	la valla (barjera)	valla (dārzam) → cerca, barda	B
+T	b2:2131	la valla	i1	Valla ir no koka vai metāla. No akmeņiem mūrētu sauc el muro.	Dārza žogs no koka vai stieples ir la cerca, bet mūrēts žogs — la barda.	valla (dārzam) → cerca, barda	B
+T	b2:2212	anticipar	c1m	pārcelt agrāk; apdzīt	pārcelt agrāk	adelantar (apdzīt) → rebasar	A
+E	b2:2215	la celda	c2e	Mi cámara hace buenas fotos.	Mi cámara toma buenas fotos.	hacer fotos → tomar fotos	A
+E	b2:2222	la libra	c2e	Un kilo de tomates, por favor.	Un kilo de jitomates, por favor.	tomate → jitomate	A
+E	b2:2230	tocar	c0e	Los niños juegan al fútbol.	Los niños juegan futbol.	jugar al fútbol → jugar futbol	A
+N	b2:2230	tocar	c2	coger = paņemt = Coge el teléfono, por favor. – Lūdzu, pacel klausuli.	agarrar = satvert; paņemt = Agarra mi mano. – Satver manu roku.	coger → agarrar	A
+T	b2:2230	tocar	t1	Tocar el timbre ir piezvanīt pie durvīm. Par laimestu saka Me ha tocado la lotería — esmu laimējis loterijā.	Tocar el timbre ir piezvanīt pie durvīm, bet tocar la puerta — pieklauvēt.	me ha tocado la lotería → me saqué la lotería	A
+F	b2:2241	quitar	x1	Le quitó el móvil	Le quitó el celular	móvil → celular	A
+E	b2:2241	quitar	e1	La profesora le quitó el móvil.	La profesora le quitó el celular.	móvil → celular	A
+E	b2:2241	quitar	e3	Le quitaron el carné por beber.	Le quitaron la licencia por beber.	carné de conducir → licencia de manejo	A
+E	b2:2241	quitar	c2e	Quítate la chaqueta.	Quítate la chamarra.	chaqueta → chamarra	A
+F	b2:2267	armar	x1	armar jaleo	armar relajo	jaleo → relajo, escándalo	B
+E	b2:2267	armar	e2	Los vecinos armaron mucho jaleo anoche.	Los vecinos armaron mucho escándalo anoche.	jaleo → escándalo	B
+E	b2:2267	armar	c0e	Montamos la tienda junto al río.	Montamos la casa de campaña junto al río.	tienda de campaña → casa de campaña	A
+F	b2:2267	armar	t0	jaleo	escándalo	jaleo → escándalo	B
+T	b2:2267	armar	i0	Spānijā par mēbelēm biežāk saka montar: montar un armario.	Par mēbelēm parasti saka armar: armar un mueble.	montar (mēbeles) → armar	A
+E	b2:2286	el inodoro	e4	El baño tiene ducha, lavabo e inodoro.	El baño tiene regadera, lavabo e inodoro.	ducha → regadera	A
+E	b2:2286	el inodoro	c0w	el váter	el excusado	váter → excusado	A
+E	b2:2286	el inodoro	c0e	El váter no funciona.	El excusado no funciona.	váter → excusado	A
+E	b2:2286	el inodoro	c1w	el servicio	el baño	servicio → baño	A
+E	b2:2286	el inodoro	c1e	¿Dónde está el servicio?	¿Dónde está el baño?	servicio → baño	A
+F	b2:2286	el inodoro	i0	¿Dónde está el servicio?	¿Dónde está el baño?	servicio → baño	A
+E	b2:2287	arruinar	c0w	estropear	descomponer	estropear → descomponer	B
+E	b2:2287	arruinar	c0e	Has estropeado la lavadora.	Has descompuesto la lavadora.	estropear → descomponer	B
+F	b2:2287	arruinar	i1	Está estropeado	Está descompuesto	estropeado → descompuesto	B
+E	b2:2303	la visión	e3	Con estas gafas mejora la visión.	Con estos lentes mejora la visión.	gafas → lentes	A
+F	b2:2303	la visión	t0	gafas	lentes	gafas → lentes	A
+E	b2:2305	el caballero	e3	La ropa de caballero está en la segunda planta.	La ropa de caballero está en el segundo piso.	planta → piso	B
+T	b2:2315	la lección	i1	Lección raksti ar diviem c: vienu izrunā kā k, otru Spānijā kā angļu „th”.	Lección raksti ar diviem c: pirmo izrunā kā k, otru — kā s.	c kā angļu „th” → c kā s	A

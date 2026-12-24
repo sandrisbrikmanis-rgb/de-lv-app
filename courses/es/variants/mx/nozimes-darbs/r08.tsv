@@ -1,0 +1,106 @@
+T	b2:2379	el diario	i0	Avīzi Spānijā ikdienā biežāk sauc el periódico.	Avīzi ikdienā biežāk sauc el periódico.	Spānijā → vispārīgi	A
+F	b2:2390	el/la asistente	t1	El asistente social	El trabajador social	asistente social → trabajador social	A
+Z	b2:2397	el vaquero	kartīte	Kovbojs • Džinsi		džinsi Meksikā ir pantalones de mezclilla; paliek tikai „kovbojs” (vaqueros → pantalones de mezclilla)	A
+T	b2:2404	la banda	i0	Popgrupu Spānijā bieži sauc arī el grupo. Pilsētas pūtēju orķestris ir la banda.	Popgrupu bieži sauc arī el grupo. Pilsētas pūtēju orķestris ir la banda.	Spānijā → vispārīgi	A
+E	b2:2421	atracar	c2w	el atraco	el asalto	atraco → asalto	B
+E	b2:2421	atracar	c2e	Hubo un atraco en la joyería.	Hubo un asalto en la joyería.	atraco → asalto	B
+E	b2:2578	complejo	e1	Han abierto un complejo deportivo con piscina.	Han abierto un complejo deportivo con alberca.	piscina → alberca	A
+E	b2:2663	captar	e0	La radio no capta la señal aquí.	El radio no capta la señal aquí.	la radio → el radio	B
+E	b2:2693	intervenir	e3	No quiero intervenir en vuestra discusión.	No quiero intervenir en su discusión.	vuestra → su	A
+Z	b2:2696	el pantano	kartīte	Purvs • Ūdenskrātuve		ūdenskrātuve Meksikā ir la presa; paliek tikai „purvs” (pantano → presa)	A
+E	b2:2720	cobrar	e2	El fontanero cobra treinta euros por hora.	El plomero cobra treinta euros por hora.	fontanero → plomero	A
+E	b2:2720	cobrar	e3	El camarero ya ha cobrado la cena.	El mesero ya ha cobrado la cena.	camarero → mesero	A
+F	b2:2729	recuperar	x1	recuperar una asignatura	recuperar una materia	asignatura → materia	B
+E	b2:2729	recuperar	c1w	suspender	reprobar	suspender → reprobar	A
+E	b2:2729	recuperar	c1e	He suspendido el examen.	He reprobado el examen.	suspender → reprobar	A
+T	b2:2729	recuperar	t1	Atkārtotu eksāmenu Spānijā sauc la recuperación vai el examen de recuperación.	Atkārtotu eksāmenu sauc el examen extraordinario vai el examen de recuperación.	la recuperación → el examen extraordinario	B
+E	b2:2741	la fuga	e4	El fontanero ha encontrado la fuga de agua.	El plomero ha encontrado la fuga de agua.	fontanero → plomero	A
+E	b2:2741	la fuga	c2e	Hay una gotera en el salón.	Hay una gotera en la sala.	salón → sala	A
+F	b2:2782	revelar	x1	revelar un carrete	revelar un rollo	carrete → rollo	A
+E	b2:2782	revelar	e3	Mi abuelo sabe revelar carretes.	Mi abuelo sabe revelar rollos.	carrete → rollo	A
+F	b2:2782	revelar	t0	carrete	rollo	carrete → rollo	A
+E	b2:2811	el archivo	e3	El archivo de la ciudad abre solo por la mañana.	El archivo de la ciudad abre solo en la mañana.	por la mañana → en la mañana	B
+T	b2:2811	el archivo	i1	Datni sauc arī el fichero. Abi vārdi Spānijā ir pareizi.	Datni datorā sauc el archivo. Vārdu el fichero šajā nozīmē gandrīz nelieto.	fichero → archivo	A
+E	b2:2817	destapar	c0e	Tapa la sartén.	Tapa el sartén.	la sartén → el sartén	B
+T	b2:2817	destapar	c2m	vāks; uzkoda	vāks	tapa (uzkoda) → botana	B
+Z	c1:19	la variante	kartīte	Variants • Apvedceļš		apvedceļš Meksikā ir el libramiento; paliek tikai „variants” (variante → libramiento)	A
+V	c1:71	comercial	virsraksts	Tirdzniecības • Tirdzniecības pārstāvis	Tirdzniecības • Reklāma (televīzijā)	comercial (pārstāvis) → representante de ventas; anuncio de tele → comercial	A
+T	c1:71	comercial	x1	Par cilvēku el comercial vai la comercial ir tirdzniecības pārstāvis, kas meklē klientus un pārdod.	Kā lietvārds el comercial ir reklāma televīzijā, radio vai internetā: un comercial de coches — automašīnu reklāma.	comercial (pārstāvis) → representante de ventas; anuncio de tele → comercial	A
+N	c1:71	comercial	e1	Mi marido es comercial y viaja mucho. = Mans vīrs ir tirdzniecības pārstāvis un daudz ceļo.	Este comercial sale mucho en la tele. = Šo reklāmu bieži rāda televīzijā.	comercial (pārstāvis) → representante de ventas; anuncio de tele → comercial	A
+N	c1:71	comercial	e3	La comercial nos enseñó el nuevo modelo. = Tirdzniecības pārstāve mums parādīja jauno modeli.	Me gusta la música de ese comercial. = Man patīk tās reklāmas mūzika.	comercial (pārstāvis) → representante de ventas; anuncio de tele → comercial	A
+T	c1:71	comercial	t0	Aiz lietvārda (centro, calle, relación) tas ir tirdzniecības. Ar artikulu vai aiz ser par cilvēku — tirdzniecības pārstāvis.	Aiz lietvārda (centro, calle, relación) tas ir tirdzniecības. Ar artikulu, runājot par televīziju vai radio, — reklāma.	comercial (pārstāvis) → representante de ventas; anuncio de tele → comercial	A
+T	c1:71	comercial	i0	Televīzijas reklāma Spānijā ir el anuncio, nevis „el comercial”.	Tirdzniecības pārstāvis ir el representante de ventas, nevis „el comercial”.	comercial (pārstāvis) → representante de ventas; anuncio de tele → comercial	A
+T	c1:71	comercial	i1	Pārdevējs veikalā ir el vendedor vai el dependiente. El comercial parasti pats brauc pie klientiem.	Pārdevējs veikalā ir el vendedor. Reklāma vai sludinājums avīzē ir el anuncio, nevis el comercial.	comercial (pārstāvis) → representante de ventas; anuncio de tele → comercial	A
+E	c1:171	el pasado	c1e	El próximo lunes es fiesta.	El próximo lunes es día festivo.	fiesta (brīvdiena) → día festivo	B
+E	c1:308	el estreno	e3	Celebramos el estreno del piso con los amigos.	Celebramos el estreno del departamento con los amigos.	piso → departamento	A
+E	c1:308	el estreno	c2e	Tengo un móvil nuevo.	Tengo un celular nuevo.	móvil → celular	A
+E	c1:460	la sanción	e3	La sanción por aparcar aquí es de cien euros.	La sanción por estacionarse aquí es de cien euros.	aparcar → estacionarse	A
+E	c1:492	coincidir	e4	Siempre coincido con mi vecina en el ascensor.	Siempre coincido con mi vecina en el elevador.	ascensor → elevador	A
+E	c1:492	coincidir	c0w	quedar	verse	quedar → verse	B
+T	c1:492	coincidir	c0m	sarunāt tikšanos	tikties (pēc norunas)	quedar → verse	B
+E	c1:492	coincidir	c0e	Quedamos a las cinco.	Nos vemos a las cinco.	quedar → verse	B
+F	c1:492	coincidir	i0	quedar	verse	quedar → verse	B
+E	c1:495	el inconveniente	e1	El único inconveniente del piso es el ruido.	El único inconveniente del departamento es el ruido.	piso → departamento	A
+E	c1:495	el inconveniente	c2e	Es conveniente llegar pronto.	Es conveniente llegar temprano.	pronto → temprano	B
+E	c1:506	violar	c0e	Infringió las normas de tráfico.	Infringió las normas de tránsito.	tráfico → tránsito	B
+E	c1:538	el pleno	c2e	La nevera está vacía.	El refrigerador está vacío.	nevera → refrigerador	B
+F	c2:41	el índice	x1	el índice de paro	el índice de desempleo	paro → desempleo	A
+E	c2:41	el índice	e2	El índice de paro ha bajado este año.	El índice de desempleo ha bajado este año.	paro → desempleo	A
+E	c2:41	el índice	c2e	Haz una lista de la compra.	Haz una lista del súper.	compra → súper	B
+F	c2:111	la maternidad	x1	La baja por maternidad	La incapacidad por maternidad	baja → incapacidad	A
+E	c2:111	la maternidad	e2	Nuria está de baja por maternidad.	Nuria está de incapacidad por maternidad.	baja → incapacidad	A
+E	c2:111	la maternidad	c0e	Está de baja por paternidad.	Tiene permiso de paternidad.	baja por paternidad → permiso de paternidad	A
+F	c2:111	la maternidad	t1	baja	incapacidad	baja → incapacidad	A
+E	c2:112	contrario	c1e	Tu móvil es igual que el mío.	Tu celular es igual que el mío.	móvil → celular	A
+E	a1:18	la tarde	e0	Trabajo por la tarde.	Trabajo en la tarde.	por la tarde → en la tarde	B
+E	a1:18	la tarde	e3	Los sábados por la tarde jugamos al tenis.	Los sábados en la tarde jugamos tenis.	por la tarde → en la tarde; jugar al tenis → jugar tenis	B
+T	a1:18	la tarde	i0	Spānijā la tarde ilgst ilgi — bieži līdz astoņiem vai deviņiem vakarā.	La tarde beidzas, kad satumst, — parasti ap septiņiem vai astoņiem vakarā.	Spānijas dienas ritms → Meksikas	B
+T	a1:18	la tarde	i1	„Pēcpusdienā” ir por la tarde, nevis „en la tarde”.	„Pēcpusdienā” parasti ir en la tarde. Dzirdēsi arī por la tarde — abi ir pareizi.	por la tarde → en la tarde	B
+V	a1:28	llegar	virsraksts	Ierasties • Sasniegt • Pietikt	Ierasties • Sasniegt	llegar (pietikt) → alcanzar	B
+T	a1:28	llegar	x1	Tas ir arī sasniegt vecumu, skaitli vai augstumu: llegar a los cien años. Ja runa ir par naudu vai ēdienu, llega nozīmē pietiek.	Tas ir arī sasniegt vecumu, skaitli vai augstumu: llegar a los cien años. Ja naudas vai ēdiena pietiek, saka alcanza, nevis llega.	llegar (pietikt) → alcanzar	B
+N	a1:28	llegar	e2	El dinero no llega para todo. = Naudas visam nepietiek.	La temperatura llega a treinta grados. = Temperatūra sasniedz trīsdesmit grādus.	llegar (pietikt) → alcanzar	B
+T	a1:28	llegar	t0	Ar pilsētu vai māju tas ir ierasties, ar skaitli vai augstumu — sasniegt, ar dinero un no — bieži nepietikt.	Ar pilsētu vai māju tas ir ierasties, ar vecumu, skaitli vai augstumu — sasniegt.	llegar (pietikt) → alcanzar	B
+E	a1:30	ponerse	c2e	Hoy llevo vaqueros.	Hoy llevo pantalones de mezclilla.	vaqueros → pantalones de mezclilla	A
+T	a1:30	ponerse	i1	Apģērbam neliek „savu”: Me pongo la chaqueta, nevis „Me pongo mi chaqueta”.	Apģērbam „savu” var nelikt: Me pongo la chamarra. Sarunvalodā bieži dzirdēsi arī Me pongo mi chamarra.	chaqueta → chamarra	A
+V	a1:49	sobre	virsraksts	Uz • Par • Ap • Aploksne	Uz • Par • Aploksne	sobre las ocho → como a las ocho	B
+T	a1:49	sobre	x1	Ar pulksteņa laiku sobre ir ap, aptuveni: sobre las ocho — ap astoņiem.	Aptuvenu pulksteņa laiku saka ar como a: como a las ocho — ap astoņiem.	sobre las ocho → como a las ocho	B
+N	a1:49	sobre	e2	Llegaremos sobre las ocho. = Mēs ieradīsimies ap astoņiem.	El gato duerme sobre la cama. = Kaķis guļ uz gultas.	sobre las ocho → como a las ocho	B
+E	a1:49	sobre	e4	Necesito dos sobres y un sello.	Necesito dos sobres y un timbre.	sello → timbre	A
+F	a1:57	de	x1	hablar de fútbol	hablar de futbol	fútbol → futbol	A
+V	a1:68	bañarse	virsraksts	Peldēties • Mazgāties vannā	Peldēties • Mazgāties (dušā vai vannā)	ducharse → bañarse	A
+T	a1:68	bañarse	x0	Galvenā doma: bañarse ir peldēties jūrā vai baseinā un arī mazgāties vannā. Ar se darbību dara pats ar sevi.	Galvenā doma: bañarse ir mazgāties — dušā vai vannā — un arī peldēties jūrā vai baseinā. Ar se darbību dara pats ar sevi.	ducharse → bañarse	A
+T	a1:68	bañarse	x1	Nozīmi parāda vieta: en el mar, en la piscina — peldēties, en la bañera — mazgāties vannā.	Nozīmi parāda vieta: en el mar, en la alberca — peldēties, en la regadera — mazgāties dušā, en la tina — mazgāties vannā.	piscina → alberca; bañera → tina; ducha → regadera	A
+E	a1:68	bañarse	e1	¿Te bañas o te duchas?	¿Te bañas en la tina o en la regadera?	ducharse → bañarse en la regadera	A
+E	a1:68	bañarse	e2	Me baño en la piscina todos los días.	Me baño en la alberca todos los días.	piscina → alberca	A
+E	a1:68	bañarse	e4	Me gusta bañarme con agua muy caliente.	Me gusta bañarme en la tina con agua muy caliente.	bañarse (vannā) → bañarse en la tina	A
+N	a1:68	bañarse	c1	ducharse = iet dušā = Me ducho por la mañana. – Es no rīta eju dušā.	la regadera = duša = La regadera no funciona. – Duša nedarbojas.	ducha → regadera	A
+E	a1:82	recibir	c1w	coger	tomar	coger → tomar	A
+E	a1:82	recibir	c1e	Coge un paraguas.	Toma un paraguas.	coger → tomar	A
+F	a1:98	pedir	x2	pedimos, pedís	pedimos	vosotros forma → izlaista	A
+E	a1:98	pedir	e2	Piden mil euros por este piso.	Piden mil euros por este departamento.	piso → departamento	A
+N	a1:101	quedarse	c0	quedar = norunāt tikšanos; palikt pāri = ¿Quedamos mañana? – Vai rīt satiekamies?	quedar = palikt pāri = Quedan dos manzanas. – Ir palikuši divi āboli.	quedar (tikties) → verse	B
+T	a1:101	quedarse	i0	Bez se nozīme ir cita: Quedo con Ana — es satiekos ar Annu, bet Me quedo con Ana — es palieku pie Annas.	Bez se nozīme ir cita: Quedan dos días — ir atlikušas divas dienas, bet Me quedo dos días — es palieku divas dienas.	quedar (tikties) → verse	B
+F	a1:133	pensar	x2	pensamos, pensáis	pensamos	vosotros forma → izlaista	A
+F	a1:150	poder	x2	podemos, podéis	podemos	vosotros forma → izlaista	A
+E	a1:150	poder	e3	Aquí no se puede aparcar.	Aquí no se puede estacionar.	aparcar → estacionar	A
+E	a1:150	poder	c0e	Sé conducir.	Sé manejar.	conducir → manejar	A
+E	a1:157	el helado	c0e	Un zumo con hielo, por favor.	Un jugo con hielo, por favor.	zumo → jugo	A
+E	a1:164	la tierra	e2	Echo de menos mi tierra.	Extraño mi tierra.	echar de menos → extrañar	A
+E	a1:164	la tierra	c0w	el suelo	el piso	suelo → piso	B
+E	a1:164	la tierra	c0e	El vaso cayó al suelo.	El vaso cayó al piso.	suelo → piso	B
+F	a1:164	la tierra	i1	al suelo	al piso	suelo → piso	B
+F	a1:165	solo	x1	solo dos plazas	solo dos lugares	plaza → lugar	B
+T	a1:165	solo	x2	Vārda tikai garākā forma ir solamente. Frāze café solo ir melna kafija.	Vārda tikai garākā forma ir solamente. Melna kafija ir café negro, nevis „café solo”.	café solo → café negro	A
+E	a1:165	solo	e2	Hay solo dos plazas libres.	Hay solo dos lugares libres.	plaza → lugar	B
+E	a1:183	listo	e2	¿Estáis listos para salir?	¿Están listos para salir?	vosotros → ustedes	A
+E	a1:187	encontrar	e0	No encuentro mis gafas.	No encuentro mis lentes.	gafas → lentes	A
+E	a1:187	encontrar	c1e	He perdido el móvil.	He perdido el celular.	móvil → celular	A
+E	a1:187	encontrar	c2w	quedar	quedar de verse	quedar → quedar de verse	B
+E	a1:187	encontrar	c2e	He quedado con Marta.	He quedado de verme con Marta.	quedar → quedar de verse	B
+F	a1:192	volar	x2	volamos, voláis	volamos	vosotros forma → izlaista	A
+T	a1:216	por	x2	Par diennakts daļām saka por la mañana (no rīta), por la tarde (pēcpusdienā), por la noche (vakarā, naktī).	Diennakts daļām parasti lieto en: en la mañana (no rīta), en la tarde (pēcpusdienā), en la noche (vakarā, naktī). Dzirdēsi arī por la mañana.	por la mañana → en la mañana	B
+F	a1:223	dar	x2	damos, dais, dan	damos, dan	vosotros forma → izlaista	A
+F	a1:223	dar	x2	dimos, disteis, dieron	dimos, dieron	vosotros forma → izlaista	A
+F	a1:227	ir	x2	vamos, vais, van	vamos, van	vosotros forma → izlaista	A
+E	a1:227	ir	c2w	andar	caminar	andar → caminar	B
+E	a1:227	ir	c2e	Me gusta andar.	Me gusta caminar.	andar → caminar	B

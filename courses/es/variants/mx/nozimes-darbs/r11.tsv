@@ -1,0 +1,159 @@
+E	b1:1942	la demanda	e4	Hay poca demanda de pisos grandes.	Hay poca demanda de departamentos grandes.	piso → departamento	A
+F	b1:1942	la demanda	i0	la demanda de pisos	la demanda de departamentos	piso → departamento	A
+E	b1:1943	ceder	e3	Me ha cedido su habitación por una noche.	Me ha cedido su cuarto por una noche.	habitación → cuarto	B
+F	b1:1943	ceder	t0	sitio	lugar	sitio → lugar	B
+F	b1:1943	ceder	i1	devolver	regresar	devolver → regresar	B
+E	b1:1972	la inclinación	e3	El tejado tiene poca inclinación.	El techo tiene poca inclinación.	tejado → techo	B
+E	b1:1972	la inclinación	c2e	Se inclinó para coger la llave.	Se inclinó para recoger la llave.	coger → recoger	A
+T	b1:2058	el/la papa	x1	Lielākajā daļā Spānijas kartupelis ir la patata; la papa saka Kanāriju salās, daļā Andalūzijas un Latīņamerikā.	Kartupelis ir la papa: tā saka visā Latīņamerikā, bet Spānijā biežāk dzirdēsi la patata.	patata → papa	A
+N	b1:2058	el/la papa	c1	la patata = kartupelis = Quiero una tortilla de patatas. – Es gribu kartupeļu omleti.	el camote = batāte, saldais kartupelis = El camote es más dulce que la papa. – Batāte ir saldāka par kartupeli.	patata → papa	A
+E	b1:2079	el periodo	c0e	En aquella época no había móviles.	En aquella época no había celulares.	móvil → celular	A
+E	b1:2148	el puesto	e0	Busco un puesto de camarero.	Busco un puesto de mesero.	camarero → mesero	A
+T	b1:2148	el puesto	c2m	veikals; telts	veikals	tienda de campaña → casa de campaña	B
+E	b1:2210	sobresalir	c2e	Tengo un sobresaliente en Historia.	Tengo una calificación sobresaliente en Historia.	un sobresaliente → una calificación sobresaliente	A
+N	b1:2224	la cuota	c0	el plazo = termiņš; daļmaksājums = Compramos la lavadora a plazos. – Mēs nopirkām veļasmašīnu uz nomaksu.	el abono = daļmaksājums = Compramos la lavadora en abonos. – Mēs nopirkām veļasmašīnu uz nomaksu.	a plazos → en abonos	B
+T	b1:2224	la cuota	i1	Pirkt uz nomaksu Spānijā parasti ir comprar a plazos.	Pirkt uz nomaksu parasti ir comprar en abonos.	a plazos → en abonos	B
+E	b1:2234	despejar	e1	Por la tarde el cielo se despejó.	En la tarde el cielo se despejó.	por la tarde → en la tarde	B
+E	b1:2264	maduro	e2	Compra tomates maduros para la ensalada.	Compra jitomates maduros para la ensalada.	tomate → jitomate	A
+E	b1:2330	rodar	e2	La pelota rueda por el suelo.	La pelota rueda por el piso.	suelo → piso	B
+E	b1:2330	rodar	c1e	Grabé la fiesta con el móvil.	Grabé la fiesta con el celular.	móvil → celular	A
+E	b1:2426	la capa	e2	La tarta tiene tres capas de chocolate.	El pastel tiene tres capas de chocolate.	tarta → pastel	A
+E	b1:2426	la capa	c2w	la manta	la cobija	manta → cobija	A
+E	b1:2426	la capa	c2e	Dame una manta, por favor.	Dame una cobija, por favor.	manta → cobija	A
+F	b1:2446	el golpe	i1	el calambre	el toque	calambre (elektrība) → toque	A
+E	b1:2601	descender	e1	Por la noche descienden las temperaturas.	En la noche descienden las temperaturas.	por la noche → en la noche	B
+E	b1:2601	descender	c2e	El vaso cayó al suelo.	El vaso cayó al piso.	suelo → piso	B
+V	b1:2665	la tensión	virsraksts	Spriedze • Spriegums • Asinsspiediens	Spriedze • Spriegums	tensión (asinsspiediens) → presión	B
+T	b1:2665	la tensión	x0	Galvenā doma: tensión ir spriedze starp cilvēkiem vai valstīm, elektrībā — spriegums, bet pie ārsta — asinsspiediens.	Galvenā doma: tensión ir spriedze starp cilvēkiem vai valstīm, bet elektrībā — spriegums.	tensión (asinsspiediens) → presión	B
+T	b1:2665	la tensión	x1	Par asinsspiedienu saka tener la tensión alta vai baja — augsts vai zems asinsspiediens.	Asinsspiediens ir la presión: tener la presión alta vai baja — augsts vai zems asinsspiediens.	tensión (asinsspiediens) → presión	B
+N	b1:2665	la tensión	e2	Mi abuelo tiene la tensión alta. = Manam vectēvam ir augsts asinsspiediens.	La tensión entre los vecinos es muy grande. = Spriedze starp kaimiņiem ir ļoti liela.	tensión (asinsspiediens) → presión	B
+N	b1:2665	la tensión	e3	El médico me tomó la tensión. = Ārsts man izmērīja asinsspiedienu.	No toques ese cable, es de alta tensión. = Neaiztiec to vadu, tas ir augstsprieguma vads!	tensión (asinsspiediens) → presión	B
+T	b1:2665	la tensión	c1m	spiediens	spiediens; asinsspiediens	tensión (asinsspiediens) → presión	B
+T	b1:2665	la tensión	t0	Ar médico, tomar, alta vai baja tas parasti ir asinsspiediens, ar cable — spriegums, ar entre — spriedze.	Ar cable vai alta tas parasti ir spriegums, ar entre — spriedze.	tensión (asinsspiediens) → presión	B
+T	b1:2665	la tensión	t1	Visas nozīmes vieno doma par nostieptu auklu: starp cilvēkiem, vados un asinsvados.	Abas nozīmes vieno doma par nostieptu auklu: starp cilvēkiem un vados.	tensión (asinsspiediens) → presión	B
+T	b1:2665	la tensión	i0	Asinsspiedienu mēra ar tomar: tomar la tensión, nevis „hacer la tensión”.	Asinsspiedienu mēra ar tomar: tomar la presión, nevis „hacer la presión”.	tensión (asinsspiediens) → presión	B
+F	b1:2665	la tensión	i1	el suspense: una película de suspense	el suspenso: una película de suspenso	suspense → suspenso	A
+F	b1:2827	la escena	t1	montar una escena	hacer una escena	montar una escena → hacer una escena	B
+V	b1:2838	el depósito	virsraksts	Tvertne, bāka • Noguldījums • Noliktava	Tvertne • Noguldījums • Noliktava	depósito (degvielas bāka) → tanque	A
+T	b1:2838	el depósito	x0	Galvenā doma: depósito ir tvertne ūdenim vai mašīnas degvielas bāka, bankā — noguldījums.	Galvenā doma: depósito ir tvertne, piemēram, ūdenim, bet bankā — noguldījums.	depósito (degvielas bāka) → tanque	A
+T	b1:2838	el depósito	x2	Visas nozīmes nāk no domas „nolikt un glabāt”: degvielu, naudu vai preces.	Visas nozīmes nāk no domas „nolikt un glabāt”: ūdeni, naudu vai preces.	depósito (degvielas bāka) → tanque	A
+N	b1:2838	el depósito	e0	El depósito del coche está casi vacío. = Mašīnas bāka ir gandrīz tukša.	El depósito de agua está casi vacío. = Ūdens tvertne ir gandrīz tukša.	depósito (degvielas bāka) → tanque	A
+E	b1:2838	el depósito	e3	En el tejado hay un depósito de agua.	En el techo hay un depósito de agua.	tejado → techo	B
+T	b1:2838	el depósito	t0	Ar agua, gasolina vai coche tā ir tvertne, ar banco un dinero — noguldījums, ar precēm un mēbelēm — noliktava.	Ar agua tā ir tvertne, ar banco un dinero — noguldījums, ar precēm un mēbelēm — noliktava.	depósito (degvielas bāka) → tanque	A
+T	b1:2838	el depósito	t1	Uzpildīt pilnu bāku ir llenar el depósito.	Mašīnas degvielas bāka ir el tanque: llenar el tanque — uzpildīt pilnu bāku.	depósito (degvielas bāka) → tanque	A
+E	b1:2854	el cabo	e0	Ata los dos cabos de la cuerda.	Amarra los dos cabos de la cuerda.	atar → amarrar	B
+V	b1:2948	adelantar	virsraksts	Apdzīt • Pārcelt agrāk • Steigties	Pārcelt agrāk • Steigties	adelantar (apdzīt) → rebasar	A
+T	b1:2948	adelantar	x0	Galvenā doma: adelantar uz ceļa nozīmē apdzīt, bet par tikšanos vai braucienu — pārcelt agrāk.	Galvenā doma: adelantar par tikšanos vai braucienu nozīmē pārcelt agrāk, bet par pulksteni — steigties.	adelantar (apdzīt) → rebasar	A
+N	b1:2948	adelantar	e0	Un camión nos adelantó en la autopista. = Uz šosejas mūs apdzina kravas mašīna.	Adelantamos la cena a las siete. = Mēs pārcēlām vakariņas agrāk — uz septiņiem.	adelantar (apdzīt) → rebasar	A
+N	b1:2948	adelantar	e3	Está prohibido adelantar en la curva. = Līkumā apdzīt ir aizliegts.	Este reloj siempre adelanta un poco. = Šis pulkstenis vienmēr mazliet steidzas.	adelantar (apdzīt) → rebasar	A
+E	b1:2948	adelantar	c2w	darse prisa	apurarse	darse prisa → apurarse	B
+E	b1:2948	adelantar	c2e	Date prisa, es tarde.	Apúrate, es tarde.	darse prisa → apurarse	B
+T	b1:2948	adelantar	t0	Ar coche, camión vai carretera tas ir apdzīt, ar reunión, viaje vai cita — pārcelt agrāk, ar reloj — steigties.	Ar reunión, viaje vai cita tas ir pārcelt agrāk, ar reloj — steigties.	adelantar (apdzīt) → rebasar	A
+T	b1:2948	adelantar	t1	Atceries adelante (uz priekšu): mašīna, datums vai pulkstenis tiek uz priekšu.	Atceries adelante (uz priekšu): datums vai pulkstenis tiek uz priekšu.	adelantar (apdzīt) → rebasar	A
+F	b1:2948	adelantar	i0	darse prisa	apurarse	darse prisa → apurarse	B
+T	b1:2948	adelantar	i1	Pretstats visām nozīmēm par laiku ir atrasar.	Pretstats abām nozīmēm ir atrasar. Apdzīt uz ceļa ir cits vārds: rebasar.	adelantar (apdzīt) → rebasar	A
+F	b1:3022	diferir	t1	en directo	en vivo	en directo → en vivo	B
+E	b1:3069	la relación	c0e	Haz una lista de la compra.	Haz una lista de compras.	compra → compras	B
+E	b1:3262	el boletín	es	el boletín	la boleta	boletín de notas → boleta de calificaciones	A
+E	b1:3262	el boletín	f	boletín, boletines	boleta, boletas	boletín de notas → boleta de calificaciones	A
+V	b1:3262	el boletín	virsraksts	Biļetens, ziņu izlaidums • Liecība	Liecība • Vēlēšanu biļetens	boletín de notas → boleta de calificaciones	A
+T	b1:3262	el boletín	x0	Galvenā doma: boletín ir īss biļetens vai ziņu izlaidums, bet skolā — liecība ar atzīmēm.	Galvenā doma: boleta skolā ir liecība ar atzīmēm, bet vēlēšanās — vēlēšanu biļetens.	boletín de notas → boleta de calificaciones	A
+T	b1:3262	el boletín	x1	Ziņu izlaidums radio ir el boletín de noticias, un liecība — el boletín de notas.	Pilnā vārdā liecība ir la boleta de calificaciones, bet vēlēšanu biļetens — la boleta electoral.	boletín de notas → boleta de calificaciones	A
+T	b1:3262	el boletín	x2	Internetā el boletín ir arī jaunumu vēstule, ko saņem e-pastā.	Vārds ir sieviešu dzimtē: la boleta, las boletas.	boletín de notas → boleta de calificaciones	A
+N	b1:3262	el boletín	e0	Escucho el boletín de noticias de las ocho. = Es klausos astoņu ziņu izlaidumu.	Cada votante recibe una boleta. = Katrs vēlētājs saņem vienu vēlēšanu biļetenu.	boletín de notas → boleta de calificaciones	A
+E	b1:3262	el boletín	e1	Mi hijo ha traído el boletín de notas.	Mi hijo ha traído la boleta de calificaciones.	boletín de notas → boleta de calificaciones	A
+N	b1:3262	el boletín	e2	La asociación publica un boletín cada mes. = Biedrība katru mēnesi izdod biļetenu.	Marca la boleta con una cruz. = Atzīmē vēlēšanu biļetenu ar krustiņu!	boletín de notas → boleta de calificaciones	A
+E	b1:3262	el boletín	e3	En su boletín solo hay buenas notas.	En su boleta solo hay buenas calificaciones.	boletín de notas → boleta de calificaciones; notas → calificaciones	A
+N	b1:3262	el boletín	e4	Los boletines del tiempo son cada hora. = Laika ziņu izlaidumi ir katru stundu.	Esta noche cuentan las boletas. = Šovakar skaita vēlēšanu biļetenus.	boletín de notas → boleta de calificaciones	A
+N	b1:3262	el boletín	c0	la nota = atzīme; zīmīte = He sacado una buena nota. – Es dabūju labu atzīmi.	la calificación = atzīme = He sacado una buena calificación. – Es dabūju labu atzīmi.	nota → calificación	B
+N	b1:3262	el boletín	c1	la revista = žurnāls = Compro esta revista cada semana. – Es katru nedēļu pērku šo žurnālu.	el boletín = biļetens; ziņu izlaidums = Escucho el boletín de noticias. – Es klausos ziņu izlaidumu.	boletín de notas → boleta de calificaciones	A
+N	b1:3262	el boletín	c2	el billete = biļete; banknote = Tengo dos billetes para el tren. – Man ir divas vilciena biļetes.	el boleto = biļete = Tengo dos boletos para el tren. – Man ir divas vilciena biļetes.	billete → boleto	A
+T	b1:3262	el boletín	t0	Ar notas, colegio vai hijo tā ir liecība, ar noticias vai radio — ziņu izlaidums.	Ar calificaciones, escuela vai hijo tā ir liecība, ar votar vai elecciones — vēlēšanu biļetens.	boletín de notas → boleta de calificaciones	A
+T	b1:3262	el boletín	t1	El Boletín Oficial del Estado (BOE) ir Spānijas oficiālais izdevums, kurā publicē likumus.	Abās nozīmēs tā ir oficiāla lapa: vienā ir atzīmes, otrā — kandidāti.	boletín de notas → boleta de calificaciones	A
+T	b1:3262	el boletín	i0	Vilciena biļete ir el billete, nevis el boletín.	Vilciena biļete ir el boleto, nevis la boleta.	billete → boleto	A
+E	b1:3359	torcer	e2	Me torcí el tobillo jugando al fútbol.	Me torcí el tobillo jugando futbol.	jugar al fútbol → jugar futbol	A
+E	b1:3404	transmitir	e1	La radio transmite el concierto en directo.	La radio transmite el concierto en vivo.	en directo → en vivo	B
+F	b1:3404	transmitir	t0	en directo	en vivo	en directo → en vivo	B
+F	b1:3404	transmitir	i1	Dale recuerdos	Dale saludos	dar recuerdos → dar saludos	B
+E	b1:3524	romper	c0w	estropear	arruinar	estropear → arruinar	B
+E	b1:3524	romper	c0e	La lluvia estropeó la fiesta.	La lluvia arruinó la fiesta.	estropear → arruinar	B
+F	b1:3524	romper	i1	Se me ha roto el móvil	Se me ha roto el celular	móvil → celular	A
+E	b2:45	agotado	e1	Las entradas del concierto están agotadas.	Los boletos del concierto están agotados.	entrada → boleto	A
+E	b2:329	el/la cólera	c1w	el enfado	el enojo	enfado → enojo	A
+E	b2:329	el/la cólera	c1e	Se le pasó el enfado.	Se le pasó el enojo.	enfado → enojo	A
+E	b2:329	el/la cólera	c2w	la gripe	la gripa	gripe → gripa	B
+E	b2:329	el/la cólera	c2e	Tengo la gripe.	Tengo gripa.	gripe → gripa	B
+F	b2:329	el/la cólera	i0	el enfado	el enojo	enfado → enojo	A
+F	b2:329	el/la cólera	i0	estoy enfadado	estoy enojado	enfadado → enojado	A
+E	b2:363	la cubierta	e4	La piscina tiene una cubierta de plástico.	La alberca tiene una cubierta de plástico.	piscina → alberca	A
+E	b2:363	la cubierta	c0w	el tejado	el techo	tejado → techo	B
+E	b2:363	la cubierta	c0e	Hay un gato en el tejado.	Hay un gato en el techo.	tejado → techo	B
+E	b2:1819	inconsciente	e0	El hombre estaba inconsciente en el suelo.	El hombre estaba inconsciente en el piso.	suelo → piso	B
+E	b2:1886	disponer	e3	El hotel dispone de piscina y garaje.	El hotel dispone de alberca y garaje.	piscina → alberca	A
+E	b2:1886	disponer	c2e	Ordena tu habitación.	Ordena tu cuarto.	habitación → cuarto	B
+E	b2:2109	brindar	e2	Vamos a brindar con zumo.	Vamos a brindar con jugo.	zumo → jugo	A
+T	b2:2109	brindar	t1	Saskandinot spāņi saka ¡Salud! vai ¡Chinchín!, un pats tosts ir el brindis.	Saskandinot glāzes, saka ¡Salud!, un pats tosts ir el brindis.	¡Chinchín! → ¡Salud!	B
+E	c1:119	el partido	e0	Hoy hay un partido de fútbol.	Hoy hay un partido de futbol.	fútbol → futbol	A
+F	c1:119	el partido	t0	fútbol	futbol	fútbol → futbol	A
+E	a1:36	responder	e2	Este piso responde a nuestras necesidades.	Este departamento responde a nuestras necesidades.	piso → departamento	A
+E	a1:54	el ojo	c2w	las gafas	los lentes	gafas → lentes	A
+E	a1:54	el ojo	c2e	No veo nada sin gafas.	No veo nada sin lentes.	gafas → lentes	A
+T	a1:76	la fresa	i1	Meža zemenes sauc las fresas silvestres, bet lielās dārza zemenes tirgū bieži ir los fresones.	Meža zemenes sauc las fresas silvestres, bet dārza zemenes, arī lielās, ir vienkārši las fresas.	fresón → fresa	A
+F	a1:83	usar	x1	usar un ordenador	usar una computadora	ordenador → computadora	A
+E	a1:83	usar	e2	Mi padre usa gafas para leer.	Mi padre usa lentes para leer.	gafas → lentes	A
+T	a1:83	usar	t1	Frāze de usar y tirar nozīmē „vienreizlietojams”: platos de usar y tirar.	„Vienreizlietojams” ir desechable, nevis vārds no usar: platos desechables — vienreizlietojamie šķīvji.	de usar y tirar → desechable	B
+F	a1:83	usar	i1	uso el ordenador	uso la computadora	ordenador → computadora	A
+F	a1:83	usar	i1	uso con el ordenador	uso con la computadora	ordenador → computadora	A
+E	a1:84	la montaña	c0e	Subimos al monte por la mañana.	Subimos al monte en la mañana.	por la mañana → en la mañana	B
+E	a1:84	la montaña	c2e	Hay un montón de libros en el suelo.	Hay un montón de libros en el piso.	suelo → piso	B
+V	a1:124	el primo	virsraksts	Brālēns • Vientiesis • Pirmskaitlis	Brālēns • Pirmskaitlis	hacer el primo / primo (vientiesis) Meksikā nelieto	A
+T	a1:124	el primo	x0	Galvenā doma: primo ir brālēns, bet sarunvalodā arī vientiesis, kuru viegli apmānīt.	Galvenā doma: primo ir brālēns, bet matemātikā número primo ir pirmskaitlis.	hacer el primo / primo (vientiesis) Meksikā nelieto	A
+T	a1:124	el primo	x1	Hacer el primo nozīmē ļaut sevi apmānīt, izrādīties vientiesim.	Radniecību var precizēt: primo hermano ir pirmās pakāpes brālēns, primo segundo — otrās pakāpes brālēns.	hacer el primo / primo (vientiesis) Meksikā nelieto	A
+N	a1:124	el primo	e2	He pagado demasiado: he hecho el primo. = Esmu samaksājis par daudz: izrādījos vientiesis.	Mi primo es mayor que yo. = Mans brālēns ir vecāks par mani.	hacer el primo / primo (vientiesis) Meksikā nelieto	A
+N	a1:124	el primo	e3	No seas primo, eso no vale cien euros. = Neesi vientiesis, tas nav simt eiro vērts.	El dos es el único número primo par. = Divi ir vienīgais pāra pirmskaitlis.	hacer el primo / primo (vientiesis) Meksikā nelieto	A
+T	a1:124	el primo	t0	Ar mi, tu vai su tas gandrīz vienmēr ir brālēns, ar hacer el — vientiesis, pēc número — pirmskaitlis.	Ar mi, tu vai su tas gandrīz vienmēr ir brālēns, pēc número — pirmskaitlis.	hacer el primo / primo (vientiesis) Meksikā nelieto	A
+T	a1:124	el primo	i1	Hacer el primo ir sarunvalodas frāze; draugu lokā tā der, oficiālā vēstulē ne.	Daudzskaitlī mainās abi vārdi: los números primos — pirmskaitļi.	hacer el primo / primo (vientiesis) Meksikā nelieto	A
+E	a1:211	quinto	e3	Mi hijo está en quinto curso.	Mi hijo está en quinto grado.	curso (klase) → grado	A
+F	a1:307	comprar	t1	hacer la compra	hacer el súper	hacer la compra → hacer el súper	B
+N	a1:345	el pastel	c0	la tarta = torte = La tarta es para ocho personas. – Torte ir astoņiem cilvēkiem.	el pay = saldais pīrāgs = Este pay es de manzana. – Šis pīrāgs ir ar āboliem.	tarta → pastel	A
+T	a1:345	el pastel	i0	Apaļu svētku torti Spānijā biežāk sauc la tarta, bet el pastel bieži ir maza kūciņa.	Arī apaļa svētku torte ir el pastel, bet mazu kūciņu bieži sauc el pastelito.	tarta → pastel	A
+Z	a1:346	la vaca	kartīte	Govs • Liellopu gaļa		carne de vaca → carne de res; paliek tikai nozīme „govs”	A
+F	a1:360	vivir	t1	vivimos, vivís, viven	vivimos, viven	vosotros vivís → ustedes viven	A
+E	a1:361	sabroso	e1	Estos tomates son sabrosos.	Estos jitomates son sabrosos.	tomate → jitomate	A
+T	a1:361	sabroso	i1	Ikdienā Spānijā par gardu ēdienu biežāk saka rico vai bueno: está muy rico.	Ikdienā par gardu ēdienu bieži saka arī rico vai bueno: está muy rico.	teikums par Spāniju → vispārīgs teikums	A
+E	a1:421	la boca	e3	Quedamos en la boca del metro.	Nos vemos en la boca del metro.	quedar → verse	B
+T	a1:421	la boca	i1	Nejauc ar el bocadillo: tā ir sviestmaize.	Nejauc ar el bocado: tas ir kumoss.	bocadillo → torta	A
+Z	a1:465	el tío	kartīte	Tēvocis • Vecis		tío (vecis, uzruna) → tipo, amigo; paliek tikai nozīme „tēvocis”	A
+E	a1:487	limpiar	e4	Le limpiaron el móvil en la playa.	Le limpiaron el celular en la playa.	móvil → celular	A
+E	a1:487	limpiar	c1e	No ensucies el suelo.	No ensucies el piso.	suelo → piso	B
+V	a1:557	cantar	virsraksts	Dziedāt • Atzīties • Smirdēt	Dziedāt • Atzīties	cantar (smirdēt) → apestar	A
+T	a1:557	cantar	x0	Galvenā doma: cantar ir dziedāt. Sarunvalodā tas ir arī atzīties policijai un smirdēt.	Galvenā doma: cantar ir dziedāt, bet sarunvalodā arī atzīties policijai.	cantar (smirdēt) → apestar	A
+T	a1:557	cantar	x2	Atzīties saka par noziedznieku, kurš visu izstāsta. Smirdēt parasti saka par kājām vai padusēm.	Atzīties saka par noziedznieku, kurš visu izstāsta.	cantar (smirdēt) → apestar	A
+E	a1:557	cantar	e2	El ladrón cantó en la comisaría.	El ladrón cantó en la estación de policía.	comisaría → estación de policía	B
+N	a1:557	cantar	e3	Quítate los calcetines, te cantan los pies. = Novelc zeķes, tev smird kājas.	El detenido no quiso cantar. = Aizturētais negribēja atzīties.	cantar (smirdēt) → apestar	A
+E	a1:557	cantar	e4	Los pájaros cantan por la mañana.	Los pájaros cantan en la mañana.	por la mañana → en la mañana	B
+N	a1:557	cantar	c2	oler = smaržot; ost = La cocina huele a café. – Virtuvē smaržo pēc kafijas.	gritar = kliegt = No grites, por favor. – Lūdzu, nekliedz!	cantar (smirdēt) → apestar	A
+T	a1:557	cantar	t0	Skaties, kas ir teikuma priekšmets: putns vai cilvēks dzied, zaglis policijā atzīstas, kājas smird.	Skaties, kas ir teikuma priekšmets: putns vai cilvēks dzied, zaglis policijā atzīstas.	cantar (smirdēt) → apestar	A
+T	a1:557	cantar	i0	Atzīties un smirdēt ir tikai sarunvaloda. Neitrāli saka confesar un oler mal.	Atzīties ar cantar ir tikai sarunvaloda. Neitrāli saka confesar.	cantar (smirdēt) → apestar	A
+F	a2:12	desconectar	x1	desconectar el ordenador	desconectar la computadora	ordenador → computadora	A
+E	a2:58	la solicitud	e4	El camarero nos atendió con gran solicitud.	El mesero nos atendió con gran solicitud.	camarero → mesero	A
+N	a2:58	la inscripción	c0	la matrícula = uzņemšana mācību iestādē; auto numurs = La matrícula del coche es nueva. – Automašīnas numurs ir jauns.	la placa = auto numurs; plāksne = La placa del coche es nueva. – Automašīnas numurs ir jauns.	matrícula (coche) → placa	A
+E	a2:61	la disposición	c1e	La distribución del piso es buena.	La distribución del departamento es buena.	piso → departamento	A
+E	a2:72	la presencia	e3	Buscamos un camarero con buena presencia.	Buscamos un mesero con buena presencia.	camarero → mesero	A
+V	a2:77	el aparato	virsraksts	Aparāts • Breketes • Orgānu sistēma	Aparāts • Orgānu sistēma	aparato (breketes) → frenos	A
+T	a2:77	el aparato	x0	Galvenā doma: aparato ir aparāts, ierīce, bet mutē tās ir breketes un ķermenī — orgānu sistēma.	Galvenā doma: aparato ir aparāts, ierīce, bet ķermenī — orgānu sistēma.	aparato (breketes) → frenos	A
+T	a2:77	el aparato	x1	Breketes pilnā vārdā ir el aparato de ortodoncia, bet sarunā pietiek ar aparato: llevar aparato.	Ierīci bieži precizē īpašības vārds: un aparato eléctrico — elektriska ierīce.	aparato (breketes) → frenos	A
+N	a2:77	el aparato	e2	Mi hermana lleva aparato en los dientes. = Manai māsai ir breketes.	El aparato no funciona sin pilas. = Aparāts bez baterijām nedarbojas.	aparato (breketes) → frenos	A
+T	a2:77	el aparato	t0	Ar dientes vai llevar tās parasti ir breketes, ar digestivo un respiratorio — orgānu sistēma, citādi — aparāts.	Ar digestivo un respiratorio tā ir orgānu sistēma, citādi — aparāts.	aparato (breketes) → frenos	A
+T	a2:77	el aparato	t1	Pa tālruni ¿Quién está al aparato? nozīmē „Kas runā?”.	Pa tālruni „Kas runā?” ir ¿Quién habla?	¿Quién está al aparato? → ¿Quién habla?	A
+T	a2:77	el aparato	i1	Breketes spāniski šajā frāzē ir vienskaitlī: llevo aparato.	Zobu breketes ir cits vārds: los frenos.	aparato (breketes) → frenos	A
+E	a2:87	la manga	e4	Decoro la tarta con una manga.	Decoro el pastel con una manga.	tarta → pastel	A
+F	a2:87	la manga	t0	tarta	pastel	tarta → pastel	A
+E	a2:110	la estancia	e4	El salón es la estancia más grande de la casa.	La sala es la estancia más grande de la casa.	salón → sala	A
+E	a2:131	animar	e4	Las flores animan mucho el salón.	Las flores animan mucho la sala.	salón → sala	A
+Z	a2:174	automático	kartīte	Automātisks • Spiedpoga		automático (spiedpoga) → broche de presión; paliek tikai nozīme „automātisks”	A
+E	a2:232	cómodo	c1w	vago	flojo	vago → flojo	B
+E	a2:232	cómodo	c1e	Mi hijo es un poco vago.	Mi hijo es un poco flojo.	vago → flojo	B
+T	a2:246	rezar	i1	Vēstīt ar rezar ir rakstu valoda. Sarunā saka pone vai dice: El cartel pone…	Vēstīt ar rezar ir rakstu valoda. Sarunā saka dice: El cartel dice…	el cartel pone → el cartel dice	A
+T	a2:344	directo	t1	Mūziku „dzīvajā” arī sauc música en directo.	Mūzika „dzīvajā” ir música en vivo; arī par tiešraidi bieži saka en vivo.	en directo → en vivo	B
+F	a2:344	directo	i0	ir todo recto	ir derecho	todo recto → derecho	A

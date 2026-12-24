@@ -1,0 +1,185 @@
+F	b1:689	la renta	x1	la declaración de la renta	la declaración del impuesto sobre la renta	declaración de la renta → declaración del impuesto sobre la renta	A
+F	b1:689	la renta	x2	pagar un piso	pagar un departamento	piso → departamento	A
+E	b1:689	la renta	e0	En primavera hago la declaración de la renta.	En primavera hago la declaración del impuesto sobre la renta.	declaración de la renta → declaración del impuesto sobre la renta	A
+E	b1:689	la renta	e1	La renta del piso sube cada año.	La renta del departamento sube cada año.	piso → departamento	A
+T	b1:689	la renta	t1	Sarunā bieži saka tikai hacer la renta: tas nozīmē aizpildīt ienākumu deklarāciju.	Sarunā bieži saka tikai hacer la declaración: tas nozīmē aizpildīt ienākumu deklarāciju.	hacer la renta → hacer la declaración	A
+T	b1:689	la renta	i0	Ikdienā Spānijā par īres maksu biežāk saka el alquiler. La renta vairāk dzirdēsi līgumos.	Ikdienā īres maksu parasti sauc la renta. El alquiler arī saprot, bet saka retāk.	alquiler → renta	B
+E	b1:691	meter	e0	Mete la leche en la nevera.	Mete la leche en el refrigerador.	nevera → refrigerador	B
+F	b1:749	el conjunto	x2	un conjunto de falda y chaqueta	un conjunto de falda y saco	chaqueta (kostīmam) → saco	A
+E	b1:800	facilitar	c2e	La nieve dificulta el tráfico.	La nieve dificulta el tránsito.	tráfico → tránsito	B
+E	b1:847	explotar	c1e	Uso el móvil para todo.	Uso el celular para todo.	móvil → celular	A
+E	b1:860	la facultad	e3	Comemos en el bar de la facultad.	Comemos en la cafetería de la facultad.	bar → cafetería	A
+T	b1:877	la pluma	x0	Galvenā doma: pluma ir putna spalva un arī tintes pildspalva, ar ko raksta.	Galvenā doma: pluma ir putna spalva un arī pildspalva, ar ko raksta.	bolígrafo → pluma	A
+F	b1:877	la pluma	x2	la pluma estilográfica	la pluma fuente	pluma estilográfica → pluma fuente	A
+E	b1:877	la pluma	c0e	¿Me dejas un bolígrafo?	¿Me prestas un bolígrafo?	dejar → prestar	B
+T	b1:877	la pluma	i0	Parastā lodīšu pildspalva Spānijā ir el bolígrafo jeb el boli, nevis la pluma.	Parastu lodīšu pildspalvu ikdienā sauc vienkārši la pluma. El bolígrafo arī saprot, bet saka retāk.	bolígrafo → pluma	B
+V	b1:887	el talón	virsraksts	Papēdis • Čeks	Papēdis • Pasaknis, kvīts	talón (čeks) → cheque	A
+T	b1:887	el talón	x0	Galvenā doma: talón ir pēdas aizmugure — papēdis, bet bankā tas ir čeks.	Galvenā doma: talón ir pēdas aizmugure — papēdis, bet papīriem tas ir pasaknis vai kvīts.	talón (čeks) → cheque	A
+T	b1:887	el talón	x2	Čeku izraksta vai iekasē: hacer un talón, cobrar un talón. Daudzskaitlī uzsvara zīmes nav: los talones.	Algas lapiņa ir el talón de pago, biļetes pasaknis — el talón del boleto. Daudzskaitlī uzsvara zīmes nav: los talones.	talón (čeks) → cheque	A
+N	b1:887	el talón	e1	Me pagó con un talón. = Viņš man samaksāja ar čeku.	Me dieron mi talón de pago. = Man iedeva algas lapiņu.	talón (čeks) → cheque	A
+N	b1:887	el talón	e3	Voy al banco a cobrar este talón. = Es eju uz banku saņemt naudu pret šo čeku.	Guarda el talón del boleto. = Saglabā biļetes pasakni.	talón (čeks) → cheque	A
+E	b1:887	el talón	c2w	el tique	el ticket	tique → ticket	B
+E	b1:887	el talón	c2e	Guarda el tique de la compra.	Guarda el ticket de compra.	tique de la compra → ticket de compra	B
+T	b1:887	el talón	t0	Ja teikumā ir kāja vai zeķe, tas ir papēdis. Ja teikumā ir nauda vai banka, tas ir čeks.	Ja teikumā ir kāja vai zeķe, tas ir papēdis. Ja teikumā ir biļete vai alga, tas ir pasaknis vai kvīts.	talón (čeks) → cheque	A
+T	b1:887	el talón	t1	Mūsdienās bankas čeku bieži sauc arī el cheque.	Bankas čeks ir el cheque, nevis el talón.	talón (čeks) → cheque	A
+F	b1:887	el talón	i1	el tique	el ticket	tique → ticket	B
+E	b1:904	la superficie	e3	¿Qué superficie tiene el piso?	¿Qué superficie tiene el departamento?	piso → departamento	A
+E	b1:904	la superficie	c1w	el suelo	el piso	suelo → piso	B
+E	b1:904	la superficie	c1e	El suelo está mojado.	El piso está mojado.	suelo → piso	B
+T	b1:904	la superficie	i0	Lielveikalu mēdz saukt una gran superficie: domāta veikala platība.	Par platību var jautāt arī vienkāršāk: ¿Cuántos metros cuadrados tiene? — Cik tur ir kvadrātmetru?	gran superficie → supermercado	B
+E	b1:909	la lila	e1	Se ha comprado un bolso lila.	Se ha comprado una bolsa lila.	bolso → bolsa	A
+E	b1:909	la lila	c1e	Quiero una camiseta rosa.	Quiero una playera rosa.	camiseta → playera	B
+F	b1:909	la lila	t0	un bolso lila	una bolsa lila	bolso → bolsa	A
+F	b1:909	la lila	i0	un bolso lilo	un vestido lilo	bolso → vestido (bolsa ir sieviešu dzimtē)	A
+E	b1:925	líquido	e2	No tenemos dinero líquido para la reforma.	No tenemos dinero líquido para la remodelación.	reforma → remodelación	B
+E	b1:930	la lámina	e3	He colgado una lámina de Picasso en el salón.	He colgado una lámina de Picasso en la sala.	salón → sala	A
+E	b1:934	investigar	c1e	Busco mis gafas.	Busco mis lentes.	gafas → lentes	A
+E	b1:961	el/la guía	c2e	Los turistas hacen fotos.	Los turistas toman fotos.	hacer fotos → tomar fotos	B
+F	b1:1001	la tasa	x2	la tasa de paro	la tasa de desempleo	paro → desempleo	A
+E	b1:1001	la tasa	e1	La tasa de paro ha bajado.	La tasa de desempleo ha bajado.	paro → desempleo	A
+V	b1:1008	impreso	virsraksts	Iespiests • Veidlapa	Iespiests • Drukāts materiāls	impreso (veidlapa) → formulario, forma	A
+T	b1:1008	impreso	x0	Galvenā doma: impreso ir iespiests vai izdrukāts, bet el impreso ar artikulu ir veidlapa, ko aizpilda.	Galvenā doma: impreso ir iespiests vai izdrukāts, bet el impreso ar artikulu ir drukāts materiāls, piemēram, lapiņa vai brošūra.	impreso (veidlapa) → formulario, forma	A
+T	b1:1008	impreso	x2	Veidlapu aizpilda: rellenar un impreso.	Drukātus materiālus bieži min daudzskaitlī: repartir impresos — dalīt iespiestas lapiņas.	impreso (veidlapa) → formulario, forma	A
+E	b1:1008	impreso	e0	Tengo el billete impreso.	Tengo el boleto impreso.	billete → boleto	A
+N	b1:1008	impreso	e1	Rellene este impreso, por favor. = Lūdzu, aizpildiet šo veidlapu.	En la entrada reparten impresos sobre el museo. = Pie ieejas dala iespiestas lapiņas par muzeju.	impreso (veidlapa) → formulario, forma	A
+N	b1:1008	impreso	e3	Los impresos están en la ventanilla tres. = Veidlapas ir pie trešā lodziņa.	Los impresos están en la mesa. = Drukātie materiāli ir uz galda.	impreso (veidlapa) → formulario, forma	A
+T	b1:1008	impreso	t0	Iestādē ar darbības vārdu rellenar (aizpildīt) tā ir veidlapa.	Ar artikulu un bez cita lietvārda (un impreso, los impresos) tas ir drukāts materiāls.	impreso (veidlapa) → formulario, forma	A
+E	b1:1058	la generación	e4	Es un móvil de última generación.	Es un celular de última generación.	móvil → celular	A
+V	b1:1062	el género	virsraksts	Žanrs • Dzimte • Veids • Prece	Žanrs • Dzimte • Veids	género (prece) → mercancía	A
+T	b1:1062	el género	x1	Veikalā el género ir prece, ko pārdod: género fresco — svaiga prece.	Gramatikā saka género masculino — vīriešu dzimte un género femenino — sieviešu dzimte.	género (prece) → mercancía	A
+N	b1:1062	el género	e2	El pescadero recibe el género por la mañana. = Zivju pārdevējs preci saņem no rīta.	En alemán hay tres géneros. = Vācu valodā ir trīs dzimtes.	género (prece) → mercancía	A
+E	b1:1062	el género	c1e	¿Sabéis ya el sexo del bebé?	¿Saben ya el sexo del bebé?	sabéis → saben	A
+T	b1:1062	el género	t0	Filma, grāmata, mūzika — žanrs, gramatika — dzimte, tirgus vai veikals — prece.	Filma, grāmata, mūzika — žanrs, gramatika — dzimte, todo género de — veids.	género (prece) → mercancía	A
+E	b1:1078	el rumor	c2w	el cotilleo	el chisme	cotilleo → chisme	A
+E	b1:1078	el rumor	c2e	No me gustan los cotilleos.	No me gustan los chismes.	cotilleo → chisme	A
+N	b1:1087	la velocidad	c0	la marcha = pārnesums; gājiens = Mete la segunda marcha. – Ieslēdz otro pārnesumu.	la marcha = gājiens = Mucha gente va a la marcha. – Uz gājienu iet daudz cilvēku.	marcha (pārnesums) → velocidad	A
+T	b1:1087	la velocidad	i0	Mašīnas pārnesumu biežāk sauc la marcha: meter la primera marcha.	Arī mašīnas pārnesumi ir las velocidades: meter la primera velocidad — ieslēgt pirmo pārnesumu.	marcha → velocidad	A
+E	b1:1107	la conciencia	e4	Devolvió el dinero por mala conciencia.	Regresó el dinero por mala conciencia.	devolver → regresar	B
+T	b1:1136	el grado	x2	Pakāpe ir, piemēram, apdegumam: quemadura de segundo grado. Universitātē el grado ir bakalaura grāds un studijas.	Pakāpe ir, piemēram, apdegumam: quemadura de segundo grado. Skolā el grado ir klase: tercer grado — trešā klase.	grado (universitātē) → licenciatura	A
+N	b1:1136	el grado	c1	el curso = kurss; mācību gads = Está en tercer curso. – Viņš mācās trešajā kursā.	el curso = kurss = Tomo un curso de inglés. – Es apmeklēju angļu valodas kursu.	curso (mācību gads) → año, grado	A
+T	b1:1172	picar	x2	Picar algo pirms maltītes nozīmē mazliet uzkost. La carne picada ir maltā gaļa.	Picar algo pirms maltītes nozīmē mazliet uzkost. Maltā gaļa ir la carne molida, bet la carne picada ir smalki sagriezta gaļa.	carne picada → carne molida	A
+F	b1:1172	picar	t1	algo de picar	algo para picar	algo de picar → algo para picar	B
+T	b1:1192	el comercio	c0m	veikals; telts	veikals	tienda (telts) → casa de campaña	A
+V	b1:1200	el rastrillo	virsraksts	Grābeklis • Krāmu tirgus	Grābeklis • Skuveklis	rastrillo (krāmu tirgus) → tianguis, bazar	A
+T	b1:1200	el rastrillo	x0	Galvenā doma: rastrillo ir dārza grābeklis un arī krāmu tirgus, kur pārdod lietotas lietas.	Galvenā doma: rastrillo ir dārza grābeklis un arī skuveklis, ar ko skuj bārdu vai kājas.	rastrillo (krāmu tirgus) → tianguis, bazar	A
+T	b1:1200	el rastrillo	x2	Krāmu tirgu rīko: organizar un rastrillo. Bieži naudu ziedo labdarībai: un rastrillo benéfico.	Ar skuvekli skujas: rasurarse con un rastrillo. Vienreizlietojams skuveklis ir un rastrillo desechable.	rastrillo (krāmu tirgus) → tianguis, bazar	A
+N	b1:1200	el rastrillo	e1	Compré esta lámpara en un rastrillo. = Šo lampu es nopirku krāmu tirgū.	Compré un rastrillo para rasurarme. = Es nopirku skuvekli, lai noskūtos.	rastrillo (krāmu tirgus) → tianguis, bazar	A
+N	b1:1200	el rastrillo	e3	El colegio organiza un rastrillo en Navidad. = Skola Ziemassvētkos rīko krāmu tirgu.	El rastrillo está en el baño, junto al jabón. = Skuveklis ir vannasistabā blakus ziepēm.	rastrillo (krāmu tirgus) → tianguis, bazar	A
+E	b1:1200	el rastrillo	e4	Los rastrillos están en el garaje.	Los rastrillos están en la cochera.	garaje → cochera	B
+N	b1:1200	el rastrillo	c1	el mercadillo = tirdziņš = El mercadillo es los jueves. – Tirdziņš ir ceturtdienās.	la rasuradora = skujamais aparāts = La rasuradora no funciona. – Skujamais aparāts nedarbojas.	mercadillo → tianguis (vairs neder salīdzinājumam)	A
+T	b1:1200	el rastrillo	t0	Dārzs, lapas, smiltis — grābeklis, vecas lietas un zemas cenas — krāmu tirgus.	Dārzs, lapas, smiltis — grābeklis, vannasistaba, bārda, kājas — skuveklis.	rastrillo (krāmu tirgus) → tianguis, bazar	A
+T	b1:1200	el rastrillo	t1	Madrides slaveno krāmu tirgu sauc el Rastro: tas ir tās pašas saimes vārds.	Abām lietām ir kāts un gals, ko velk pa virsmu: tā nozīmes ir viegli atcerēties.	rastrillo (krāmu tirgus) → tianguis, bazar	A
+T	b1:1200	el rastrillo	i0	Parasts ielas tirdziņš ar drēbēm un augļiem ir el mercadillo.	Ielas tirgus, kur pārdod arī lietotas lietas, ir el tianguis, nevis el rastrillo.	mercadillo, rastrillo → tianguis	A
+V	b1:1213	el portal	virsraksts	Ēkas ieeja • Portāls (internetā)	Arkāde • Portāls (internetā)	portal (ēkas ieeja) → entrada del edificio	A
+E	b1:1213	el portal	f	portal	portal, portales	portales (arkādes) lieto daudzskaitlī	A
+T	b1:1213	el portal	x0	Galvenā doma: portal ir daudzdzīvokļu ēkas ieeja ar priekštelpu un arī interneta portāls.	Galvenā doma: portal ir arkāde — segta eja ar kolonnām gar laukumu vai ēku — un arī interneta portāls.	portal (ēkas ieeja) → entrada del edificio	A
+T	b1:1213	el portal	x1	Pie ieejas ir numurs un zvani: el portal número ocho. Satikties pie ieejas — quedar en el portal.	Par arkādēm parasti runā daudzskaitlī: los portales de la plaza — laukuma arkādes.	portal (ēkas ieeja) → entrada del edificio	A
+N	b1:1213	el portal	e0	Te espero en el portal. = Es tevi gaidu pie ēkas ieejas.	Te espero en los portales de la plaza. = Es tevi gaidu laukuma arkādēs.	portal (ēkas ieeja) → entrada del edificio	A
+N	b1:1213	el portal	e2	El portal está abierto. = Ēkas ieeja ir atvērta.	Comimos en un restaurante de los portales. = Mēs paēdām restorānā, kas atrodas arkādēs.	portal (ēkas ieeja) → entrada del edificio	A
+E	b1:1213	el portal	e3	Hay un portal para buscar piso.	Hay un portal para buscar departamento.	piso → departamento	A
+N	b1:1213	el portal	e4	El cartero deja las cartas en el portal. = Pastnieks atstāj vēstules ēkas priekštelpā.	En los portales venden flores. = Arkādēs pārdod puķes.	portal (ēkas ieeja) → entrada del edificio	A
+T	b1:1213	el portal	t0	Ja blakus ir māja, kaimiņi vai pastkastītes, tā ir ēkas ieeja, ja lasa vai meklē — portāls.	Ja blakus ir laukums, kolonnas vai kafejnīcas, tā ir arkāde, ja lasa vai meklē — portāls.	portal (ēkas ieeja) → entrada del edificio	A
+T	b1:1213	el portal	i0	Dzīvokļa durvis ir la puerta. El portal ir visas ēkas kopējā ieeja.	Daudzdzīvokļu ēkas ieeja ir la entrada del edificio, nevis el portal.	portal (ēkas ieeja) → entrada del edificio	A
+V	b1:1241	el casco	virsraksts	Ķivere • Austiņas • Pilsētas centrs • Nags	Ķivere • Nags • Kuģa korpuss	cascos (austiņas) → audífonos; casco antiguo → centro histórico	A
+T	b1:1241	el casco	x0	Galvenā doma: casco ir ķivere, kas sargā galvu, bet daudzskaitlī los cascos sarunvalodā ir austiņas.	Galvenā doma: casco ir ciets apvalks: ķivere, kas sargā galvu, zirga nags vai kuģa korpuss.	cascos (austiņas) → audífonos	A
+T	b1:1241	el casco	x1	Pilsētā el casco antiguo vai el casco histórico ir vecais centrs.	Kuģim el casco ir korpuss: el casco del barco.	casco antiguo → centro histórico	A
+N	b1:1241	el casco	e1	Escucho música con los cascos. = Es klausos mūziku ar austiņām.	El casco del barco es de metal. = Kuģa korpuss ir no metāla.	cascos (austiņas) → audífonos	A
+N	b1:1241	el casco	e2	El casco antiguo es muy bonito. = Vecpilsēta ir ļoti skaista.	El barco tiene un agujero en el casco. = Kuģim korpusā ir caurums.	casco antiguo → centro histórico	A
+T	b1:1241	el casco	t0	Motocikls vai būvlaukums — ķivere, mūzika — austiņas, antiguo vai histórico — pilsētas centrs, zirgs — nags.	Motocikls vai būvlaukums — ķivere, zirgs — nags, kuģis — korpuss.	cascos (austiņas) → audífonos; casco antiguo → centro histórico	A
+T	b1:1241	el casco	i1	Austiņām šajā nozīmē lieto daudzskaitli: los cascos. Oficiālāks vārds ir los auriculares.	Austiņas ir los audífonos, nevis los cascos. Vecpilsēta ir el centro histórico.	cascos (austiņas) → audífonos; casco antiguo → centro histórico	A
+E	b1:1275	cruzar	e1	La niña cruza los brazos, está enfadada.	La niña cruza los brazos, está enojada.	enfadado → enojado	A
+E	b1:1275	cruzar	e2	Ayer crucé el río en barca.	Ayer crucé el río en lancha.	barca → lancha	B
+E	b1:1296	hueco	e1	El gato pasa por el hueco de la valla.	El gato pasa por el hueco de la cerca.	valla → cerca	B
+E	b1:1296	hueco	e4	No hay ni un hueco para aparcar.	No hay ni un hueco para estacionarse.	aparcar → estacionarse	A
+T	b1:1341	la ilusión	x0	Galvenā doma: ilusión Spānijā visbiežāk ir prieks par kaut ko gaidāmu, bet tas ir arī cerība un ilūzija.	Galvenā doma: ilusión ir prieks par kaut ko gaidāmu, bet tas ir arī cerība un ilūzija.	izņemts „Spānijā visbiežāk”	B
+Z	b1:1381	el instituto	kartīte	Vidusskola • Institūts		instituto (vidusskola) → preparatoria; paliek tikai viena nozīme „institūts”	A
+E	b1:1437	el jurado	e0	El jurado eligió la mejor tarta.	El jurado eligió el mejor pastel.	tarta → pastel	A
+T	b1:1447	el bote	x1	Trauka saturu pasaka ar de: un bote de mermelada — ievārījuma burka.	Trauka saturu pasaka ar de: un bote de pintura — krāsas bundža. Atkritumu spainis ir el bote de basura.	bote de mermelada → frasco de mermelada; cubo de basura → bote de basura	A
+E	b1:1447	el bote	e1	Falta un bote de tomate para la salsa.	Falta un bote de jitomate para la salsa.	tomate → jitomate	A
+Z	b1:1448	el muelle	kartīte	Piestātne • Atspere		muelle (atspere) → resorte; paliek tikai viena nozīme „piestātne”	A
+V	b1:1453	la manzanilla	virsraksts	Kumelīte • Kumelīšu tēja • Šerija vīns	Kumelīte • Kumelīšu tēja	manzanilla (šerija vīns) Meksikā nav	A
+T	b1:1453	la manzanilla	x1	Kafejnīcā pasūta una manzanilla: tev atnesīs tēju, nevis ziedu.	Kafejnīcā pasūta un té de manzanilla. Mājās bieži saka arī vienkārši una manzanilla.	una manzanilla → un té de manzanilla	B
+T	b1:1453	la manzanilla	x2	Andalūzijā la manzanilla ir arī sauss balts šerija vīns no pilsētas Sanlūkaras.	Kumelītes liek arī šampūnos un krēmos: champú de manzanilla — kumelīšu šampūns.	manzanilla (šerija vīns) Meksikā nav	A
+E	b1:1453	la manzanilla	e1	Me duele la barriga, quiero una manzanilla.	Me duele la barriga, quiero un té de manzanilla.	una manzanilla → un té de manzanilla	B
+N	b1:1453	la manzanilla	e2	En Sevilla bebimos una copa de manzanilla fría. = Seviljā mēs izdzērām glāzi auksta šerija vīna.	Mi abuela seca la manzanilla al sol. = Mana vecmāmiņa kumelītes žāvē saulē.	manzanilla (šerija vīns) Meksikā nav	A
+E	b1:1453	la manzanilla	e3	Dos manzanillas con miel, por favor.	Dos tés de manzanilla con miel, por favor.	una manzanilla → un té de manzanilla	B
+T	b1:1453	la manzanilla	c0m	tēja (melnā vai zaļā)	tēja (melnā, zaļā vai zāļu)	infusión → té	A
+T	b1:1453	la manzanilla	t0	Karsta, ar medu, sāp vēders — tēja, auksta, glāzē Andalūzijā — vīns, lauks — kumelīte.	Karsta, ar medu, sāp vēders — tēja, lauks vai šampūns — kumelīte.	manzanilla (šerija vīns) Meksikā nav	A
+T	b1:1453	la manzanilla	i0	Kumelīšu tēju spāniski nesauc té: tā ir una manzanilla vai una infusión de manzanilla.	Par zāļu tējām arī saka té: kumelīšu tēja ir un té de manzanilla, piparmētru tēja — un té de menta.	infusión → té	A
+E	b1:1454	la chimenea	e4	Hay un pájaro en la chimenea del tejado.	Hay un pájaro en la chimenea del techo.	tejado → techo	B
+N	b1:1454	la chimenea	c1	la estufa = krāsns (telpas sildīšanai) = La estufa calienta la habitación. – Krāsns silda istabu.	el calefactor = sildītājs = El calefactor calienta el cuarto. – Sildītājs silda istabu.	estufa → calefactor; habitación → cuarto	A
+E	b1:1454	la chimenea	c2w	el tejado	el techo	tejado → techo	B
+E	b1:1454	la chimenea	c2e	El tejado es rojo.	El techo es rojo.	tejado → techo	B
+F	b1:1454	la chimenea	i0	la cocina	la estufa	cocina (plīts) → estufa	A
+T	b1:1465	el comedor	c0m	virtuve; plīts	virtuve	cocina (plīts) → estufa	A
+E	b1:1465	el comedor	c1w	el salón	la sala	salón → sala	A
+E	b1:1465	el comedor	c1e	La tele está en el salón.	La tele está en la sala.	salón → sala	A
+F	b1:1465	el comedor	t1	el salón comedor	la sala comedor	salón → sala	A
+Z	b1:1477	el fichero	kartīte	Datne • Kartotēka		fichero (datne) → archivo; paliek tikai viena nozīme „kartotēka”	A
+F	b1:1478	la ficha	x1	rellenar una ficha	llenar una ficha	rellenar → llenar	B
+E	b1:1499	la cadena	e1	Esta cadena solo pone películas.	Esta cadena solo pasa películas.	poner (en la tele) → pasar	B
+F	b1:1499	la cadena	i0	tirar de la cadena	jalar la cadena	tirar de → jalar	A
+V	b1:1517	aclarar	virsraksts	Paskaidrot, noskaidrot • Skalot • Padarīt gaišāku	Paskaidrot, noskaidrot • Padarīt gaišāku	aclarar (skalot) → enjuagar	A
+T	b1:1517	aclarar	x0	Galvenā doma: aclarar nozīmē kaut ko padarīt skaidru vai gaišu: paskaidrot, skalot vai padarīt gaišāku.	Galvenā doma: aclarar nozīmē kaut ko padarīt skaidru vai gaišu: paskaidrot vai padarīt gaišāku.	aclarar (skalot) → enjuagar	A
+T	b1:1517	aclarar	x1	Jautājumu vai pārpratumu noskaidro: aclarar una duda. Matus vai veļu pēc ziepēm skalo: aclarar el pelo.	Jautājumu vai pārpratumu noskaidro: aclarar una duda. Skalot matus vai veļu ir cits vārds — enjuagar.	aclarar (skalot) → enjuagar	A
+N	b1:1517	aclarar	e1	Aclara el pelo con agua tibia. = Izskalo matus ar siltu ūdeni.	Quiero aclararme el pelo para el verano. = Es gribu vasarai padarīt matus gaišākus.	aclarar (skalot) → enjuagar	A
+N	b1:1517	aclarar	e4	La lavadora está aclarando la ropa. = Veļasmašīna skalo veļu.	Aclara el color con un poco de blanco. = Padari krāsu gaišāku ar mazliet baltās!	aclarar (skalot) → enjuagar	A
+E	b1:1517	aclarar	c2e	En invierno oscurece pronto.	En invierno oscurece temprano.	pronto → temprano	B
+T	b1:1517	aclarar	t0	Skaties uz papildinātāju: duda vai caso — noskaidrot, pelo vai ropa ar ūdeni — skalot, color — padarīt gaišāku.	Skaties uz papildinātāju: duda vai caso — noskaidrot, color vai pelo — padarīt gaišāku.	aclarar (skalot) → enjuagar	A
+T	b1:1517	aclarar	i0	Aclararse sarunvalodā nozīmē „tikt skaidrībā”: No me aclaro — es netieku skaidrībā.	Aclararse saka arī par debesīm: El cielo se aclara — debesis noskaidrojas.	no me aclaro → no entiendo	A
+V	b1:1539	el taco	virsraksts	Lamuvārds • Klucis • Biljarda kija • Tako (ēdiens)	Tako (ēdiens) • Biljarda kija • Klucis	taco (lamuvārds) → grosería	A
+T	b1:1539	el taco	x0	Galvenā doma: taco ir lamuvārds sarunvalodā un arī neliels koka klucis.	Galvenā doma: taco ir ēdiens tako — pildīts kukurūzas plācenis, un arī biljarda kija vai neliels koka klucis.	taco (lamuvārds) → grosería	A
+T	b1:1539	el taco	x1	Lamāties ir decir tacos vai soltar tacos.	Tako pildījumu pasaka ar de: tacos de pollo — vistas tako.	decir tacos → decir groserías	A
+T	b1:1539	el taco	x2	Biljardā el taco ir kija, bet restorānā — meksikāņu ēdiens tako: pildīts kukurūzas plācenis.	Biljardā el taco ir kija. Un taco de madera ir koka klucis, ko kaut kam paliek apakšā.	taco (lamuvārds) → grosería	A
+N	b1:1539	el taco	e0	No digas tacos delante de los niños. = Nesaki lamuvārdus bērnu priekšā.	Quiero tres tacos con todo, por favor. = Lūdzu, trīs tako ar visām piedevām!	decir tacos → decir groserías	A
+E	b1:1539	el taco	e2	Coge el taco y empieza la partida.	Agarra el taco y empieza la partida.	coger → agarrar	A
+N	b1:1539	el taco	e4	Se le escapó un taco. = Viņam paspruka lamuvārds.	Me invitó a comer unos tacos. = Viņš mani uzaicināja uz tako.	taco (lamuvārds) → grosería	A
+N	b1:1539	el taco	c0	la palabra = vārds = No entiendo esta palabra. – Es nesaprotu šo vārdu.	la tortilla = kukurūzas plācenis = Compro un kilo de tortillas. – Es pērku kilogramu kukurūzas plāceņu.	salīdzinājums ar lamuvārdu vairs neder	A
+N	b1:1539	el taco	c2	el insulto = apvainojums = Eso es un insulto. – Tas ir apvainojums.	la grosería = lamuvārds = No digas groserías. – Nesaki lamuvārdus!	taco (lamuvārds) → grosería	A
+T	b1:1539	el taco	t0	Darbības vārds palīdz: decir un soltar — lamuvārds, comer — tako, jugar — kija.	Blakus vārdi palīdz: comer — tako, jugar un billar — kija, madera — klucis.	taco (lamuvārds) → grosería	A
+T	b1:1539	el taco	t1	Virtuvē un bārā tacos de jamón ir biezi šķiņķa kubiņi: arī tie ir kā mazi kluci.	Vieta, kur pārdod tako, ir la taquería, un cilvēks, kas tos gatavo, ir el taquero.	tacos de jamón → cubos de jamón	A
+T	b1:1539	el taco	i0	Apvainojums kādam ir el insulto. El taco ir rupjš vārds, ko var pateikt arī bez adresāta.	Lamuvārds ir la grosería, nevis el taco. Lamāties ir decir groserías.	taco (lamuvārds) → grosería	A
+V	b1:1565	la colonia	virsraksts	Odekolons • Kolonija • Bērnu nometne	Pilsētas rajons • Odekolons • Kolonija	colonias (nometne) → campamento; barrio → colonia	A
+T	b1:1565	la colonia	x0	Galvenā doma: colonia ikdienā bieži ir odekolons, bet vēsturē tā ir kolonija.	Galvenā doma: colonia ir pilsētas rajons un arī odekolons, bet vēsturē tā ir kolonija.	barrio → colonia	A
+T	b1:1565	la colonia	x1	Daudzskaitlī las colonias ir bērnu nometne brīvlaikā: ir de colonias.	Rajona nosaukumu liek aiz vārda colonia: la colonia Roma — Roma, rajons Mehiko pilsētā.	colonias (nometne) → campamento	A
+N	b1:1565	la colonia	e2	Mis hijos están de colonias en la montaña. = Mani bērni ir nometnē kalnos.	¿En qué colonia vives? = Kurā rajonā tu dzīvo?	colonias (nometne) → campamento	A
+T	b1:1565	la colonia	t0	Vannasistaba un smarža — odekolons, vēsture vai dzīvnieki — kolonija, bērni un vasara — nometne.	Vannasistaba un smarža — odekolons, vēsture vai dzīvnieki — kolonija, adrese un iela — pilsētas rajons.	colonias (nometne) → campamento	A
+T	b1:1565	la colonia	i1	Nometnes nozīmē lieto daudzskaitli: las colonias.	Bērnu nometne ir el campamento, nevis las colonias.	colonias (nometne) → campamento	A
+T	b1:1578	la conferencia	x2	La conferencia de prensa ir preses konference. Spānijā biežāk saka la rueda de prensa.	La conferencia de prensa ir preses konference. To sauc arī la rueda de prensa.	rueda de prensa → conferencia de prensa	A
+F	b1:1578	la conferencia	t1	el conferenciante	el conferencista	conferenciante → conferencista	A
+E	b1:1603	precioso	e2	Tenéis una casa preciosa.	Tienen una casa preciosa.	tenéis → tienen	A
+Z	b1:1613	el calambre	kartīte	Krampis • Strāvas sitiens		calambre (strāvas sitiens) → toque; paliek tikai viena nozīme „krampis”	A
+E	b1:1631	la circulación	c0w	el tráfico	el tránsito	tráfico → tránsito	B
+E	b1:1631	la circulación	c0e	Hay mucho tráfico esta mañana.	Hay mucho tránsito esta mañana.	tráfico → tránsito	B
+E	b1:1631	la circulación	c1w	el atasco	el embotellamiento	atasco → embotellamiento	B
+E	b1:1631	la circulación	c1e	Estamos en un atasco.	Estamos en un embotellamiento.	atasco → embotellamiento	B
+F	b1:1631	la circulación	t1	el código de circulación	el reglamento de tránsito	código de circulación → reglamento de tránsito	A
+F	b1:1631	la circulación	i0	el tráfico	el tránsito	tráfico → tránsito	B
+T	b1:1641	el cristal	x0	Galvenā doma: cristal Spānijā parasti ir stikls, īpaši loga stikls, un retāk — kristāls.	Galvenā doma: cristal ir loga, mašīnas vai pulksteņa stikls un arī kristāls.	vaso de cristal → vaso de vidrio	B
+T	b1:1641	el cristal	x1	No stikla taisīts ir de cristal: una mesa de cristal.	Par stikla galdu vai durvīm saka de cristal: una mesa de cristal.	vaso de cristal → vaso de vidrio	B
+N	b1:1641	el cristal	e2	Bebo agua en un vaso de cristal. = Es dzeru ūdeni no stikla glāzes.	El cristal de mi reloj está rayado. = Mana pulksteņa stikls ir saskrāpēts.	vaso de cristal → vaso de vidrio	A
+T	b1:1641	el cristal	t0	Logs, brilles, mašīna, glāze — stikls, sāls, sniegs, ķīmija — kristāls.	Logs, brilles, mašīna, pulkstenis — stikls, sāls, sniegs, ķīmija — kristāls.	vaso de cristal → vaso de vidrio	A
+T	b1:1641	el cristal	i0	Nedomā uzreiz par kristālu: un vaso de cristal parasti ir vienkārša stikla glāze.	Parasta stikla glāze ir un vaso de vidrio. Una copa de cristal bieži ir no smalka kristāla.	vaso de cristal → vaso de vidrio	A
+T	b1:1651	la corteza	c0m	čaumala; miza (olai, riekstam, banānam)	čaumala; miza (olai, riekstam, banānam, ābolam)	piel (ābolam) → cáscara	B
+N	b1:1651	la corteza	c1	la piel = āda; miza (ābolam, tomātam) = Como la manzana con piel. – Es ēdu ābolu ar visu mizu.	la piel = āda; plāna miza (persikam) = La piel del durazno es suave. – Persika miza ir maiga.	piel (ābolam) → cáscara; melocotón → durazno	B
+F	b1:1651	la corteza	i0	la piel	la cáscara	piel (ābolam, kartupelim) → cáscara	B
+T	b1:1675	el/la cura	x2	Daudzskaitlī arī skaties uz artikulu: las curas parasti ir brūces kopšana, los curas — priesteri.	Daudzskaitlī arī skaties uz artikulu: las curas ir līdzekļi pret slimībām, los curas — priesteri.	cura (brūces kopšana) → curación	A
+E	b1:1690	la costa	c1w	el coste	el costo	coste → costo	A
+E	b1:1690	la costa	c1e	El coste del viaje es alto.	El costo del viaje es alto.	coste → costo	A
+F	b1:1690	la costa	i0	el coste	el costo	coste → costo	A
+E	b1:1702	la carga	c2e	He perdido el cargador del móvil.	He perdido el cargador del celular.	móvil → celular	A
+F	b1:1702	la carga	t0	móvil	celular	móvil → celular	A
+E	b1:1734	el corredor	e1	Mi habitación está al final del corredor.	Mi cuarto está al final del corredor.	habitación → cuarto	B
+E	b1:1734	el corredor	c2e	El agente inmobiliario nos enseñó el piso.	El agente inmobiliario nos enseñó el departamento.	piso → departamento	A
+V	b1:1762	manejar	virsraksts	Rīkoties ar • Vadīt • Manipulēt	Vadīt (mašīnu, uzņēmumu) • Rīkoties ar • Manipulēt	conducir → manejar	A
+T	b1:1762	manejar	x0	Galvenā doma: manejar nozīmē prasmīgi rīkoties ar kādu lietu, piemēram, instrumentu, datoru vai naudu.	Galvenā doma: manejar visbiežāk nozīmē vadīt mašīnu, bet arī prasmīgi rīkoties ar kādu lietu, piemēram, instrumentu vai naudu.	conducir → manejar	A
+N	b1:1762	manejar	e4	No me gusta la gente que maneja a los demás. = Man nepatīk cilvēki, kas manipulē ar citiem.	Mi madre maneja muy bien. = Mana māte ļoti labi vada mašīnu.	conducir → manejar	A
+E	b1:1762	manejar	c0e	Uso el ordenador todos los días.	Uso la computadora todos los días.	ordenador → computadora	A
+N	b1:1762	manejar	c2	conducir = vadīt (automašīnu) = Mi madre conduce muy bien. – Mana māte ļoti labi vada mašīnu.	conducir = vadīt (raidījumu; retāk — mašīnu) = Conduce un programa de radio. – Viņa vada radio raidījumu.	conducir (auto) → manejar	A
+T	b1:1762	manejar	t0	Lieta aiz manejar nozīmē rīkoties ar, uzņēmums — vadīt, cilvēks — manipulēt.	Mašīna vai uzņēmums aiz manejar nozīmē vadīt, instruments vai cita lieta — rīkoties ar, cilvēks — manipulēt.	conducir → manejar	A
+T	b1:1762	manejar	i0	Spānijā automašīnu vada ar vārdu conducir: Conduzco un coche rojo.	Automašīnu vada ar vārdu manejar: Manejo un coche rojo. Autovadītāja apliecība ir la licencia de manejo.	conducir → manejar	A
+E	b1:1768	el faro	c0w	la farola	el farol	farola → farol	B
+E	b1:1768	el faro	c0e	Hay una farola delante de mi casa.	Hay un farol delante de mi casa.	farola → farol	B
+F	b1:1768	el faro	i0	la farola	el farol	farola → farol	B
+T	b1:1838	marchar	x1	Formā marcharse tas nozīmē doties prom: me marcho — es dodos prom. Šo nozīmi Spānijā dzird visbiežāk.	Formā marcharse tas nozīmē doties prom: me marcho — es dodos prom. Sarunā daudz biežāk saka me voy.	marcharse → irse	B
+E	b1:1838	marchar	c2e	El ascensor no funciona.	El elevador no funciona.	ascensor → elevador	A

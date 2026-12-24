@@ -1,0 +1,219 @@
+E	b1:3021	distinguir	c1e	No te reconocí con gafas.	No te reconocí con lentes.	gafas → lentes	A
+F	b1:3033	la causa	i0	a causa del tráfico	a causa del tránsito	tráfico → tránsito	B
+V	b1:3039	el cambio	virsraksts	Maiņa • Sīknauda • Valūtas kurss • Ātrumkārba	Maiņa • Sīknauda, atlikums • Valūtas kurss	cambio (ātrumkārba) → caja de velocidades	A
+T	b1:3039	el cambio	x0	Galvenā doma: cambio ir maiņa vai pārmaiņa. Veikalā tā ir sīknauda vai atlikums, bankā — valūtas kurss, mašīnā — ātrumkārba.	Galvenā doma: cambio ir maiņa vai pārmaiņa. Veikalā tā ir sīknauda vai atlikums, bankā — valūtas kurss.	cambio (ātrumkārba) → caja de velocidades	A
+T	b1:3039	el cambio	x1	Pilnie nosaukumi ir el tipo de cambio — valūtas kurss un la caja de cambios vai el cambio de marchas — ātrumkārba, ātrumu pārslēgšana.	Valūtas kursa pilnais nosaukums ir el tipo de cambio. Ātrumkārba mašīnā ir la caja de velocidades.	cambio (ātrumkārba) → caja de velocidades	A
+N	b1:3039	el cambio	e3	El coche tiene cambio automático. = Mašīnai ir automātiskā ātrumkārba.	Quédese con el cambio, por favor. = Lūdzu, atlikumu paturiet sev!	cambio (ātrumkārba) → caja de velocidades	A
+N	b1:3039	el cambio	c0	la vuelta = atlikums; atpakaļceļš = Quédese con la vuelta. – Atlikumu paturiet sev.	la vuelta = aplis; atgriešanās = Damos una vuelta por el parque. – Mēs izmetam loku pa parku.	la vuelta (atlikums) → el cambio	A
+T	b1:3039	el cambio	t0	Veikalā ¿Tiene cambio? nozīmē „Vai jums ir sīknauda?”, bankā pie valūtām cambio ir kurss, mašīnā — ātrumkārba.	Veikalā ¿Tiene cambio? nozīmē „Vai jums ir sīknauda?”, bet el cambio, ko tev atdod pēc pirkuma, ir atlikums. Bankā pie valūtām cambio ir kurss.	cambio (ātrumkārba) → caja de velocidades	A
+T	b1:3039	el cambio	i1	Naudu, ko pārdevējs atdod pēc pirkuma, Spānijā parasti sauc la vuelta vai las vueltas.	Naudu, ko pārdevējs atdod pēc pirkuma, sauc el cambio, nevis la vuelta.	la vuelta (atlikums) → el cambio	A
+E	b1:3040	procesar	e0	El ordenador procesa los datos.	La computadora procesa los datos.	ordenador → computadora	A
+E	b1:3072	extraviarse	c1e	No encuentro mis gafas.	No encuentro mis lentes.	gafas → lentes	A
+E	b1:3073	circular	c1w	conducir	manejar	conducir → manejar	A
+E	b1:3073	circular	c1e	Mi madre conduce muy bien.	Mi madre maneja muy bien.	conducir → manejar	A
+E	b1:3077	la razón	e1	No entiendo la razón de su enfado.	No entiendo la razón de su enojo.	enfado → enojo	A
+Z	b1:3112	el escondite	kartīte	Paslēptuve • Paslēpes		jugar al escondite → jugar a las escondidas; paliek tikai nozīme „paslēptuve”	B
+E	b1:3124	la administración	e1	La administración del medicamento es por la mañana.	La administración del medicamento es en la mañana.	por la mañana → en la mañana	B
+E	b1:3124	la administración	e2	La administración pública cierra los festivos.	La administración pública cierra los días festivos.	los festivos → los días festivos	B
+E	b1:3124	la administración	c1e	La dirección está en la segunda planta.	La dirección está en el segundo piso.	planta → piso	B
+T	b1:3124	la administración	t1	Loterijas biļetes Spānijā pārdod la administración de lotería.	Darbības vārds administrar arī nozīmē abus: pārvaldīt uzņēmumu un dot zāles.	administración de lotería → expendio de lotería	A
+E	b1:3129	emplear	c0e	¿Puedo usar tu móvil?	¿Puedo usar tu celular?	móvil → celular	A
+N	b1:3144	íntegro	c0	completo = pilns; pilnīgs = El hotel está completo. – Viesnīca ir pilna.	completo = pilns; pilnīgs = Necesito la lista completa. – Man vajag pilnu sarakstu.	hotel completo → hotel lleno	B
+T	b1:3158	apuntar	x0	Galvenā doma: apuntar visbiežāk nozīmē pierakstīt, lai neaizmirstu. Ar ieroci vai pirkstu tas ir tēmēt vai rādīt, bet teātrī un skolā — teikt priekšā.	Galvenā doma: apuntar visbiežāk nozīmē pierakstīt, lai neaizmirstu. Ar ieroci vai pirkstu tas ir tēmēt vai rādīt, bet teātrī — teikt priekšā aktieriem.	apuntar (skolā) → soplar	B
+N	b1:3158	apuntar	e2	Un compañero me apuntó la respuesta. = Klasesbiedrs man pateica priekšā atbildi.	En el teatro alguien apunta el texto a los actores. = Teātrī kāds aktieriem saka priekšā tekstu.	apuntar (skolā) → soplar	B
+E	b1:3158	apuntar	e3	Lo apunto todo en el móvil.	Lo apunto todo en el celular.	móvil → celular	A
+T	b1:3158	apuntar	t0	Ja blakus ir numurs, adrese vai en el cuaderno, tas ir pierakstīt, ja a un mērķis — tēmēt, ja aktieris vai eksāmens — teikt priekšā.	Ja blakus ir numurs, adrese vai en el cuaderno, tas ir pierakstīt, ja a un mērķis — tēmēt, ja aktieris vai teātris — teikt priekšā. Skolā „teikt priekšā” ir soplar.	apuntar (skolā) → soplar	B
+F	b1:3158	apuntar	t1	¿Me dejas tus apuntes?	¿Me prestas tus apuntes?	dejar → prestar	B
+Z	b1:3197	estanco	kartīte	Tabakas veikals • Necaurlaidīgs		estanco → tabaquería; tabakas veikalu tā nesauc, paliek tikai reta nozīme „necaurlaidīgs”	A
+E	b1:3210	retirar	e0	El camarero retira los platos.	El mesero retira los platos.	camarero → mesero	A
+E	b1:3210	retirar	c1e	Saca el móvil del bolsillo.	Saca el celular del bolsillo.	móvil → celular	A
+E	b1:3210	retirar	c2w	ingresar	depositar	ingresar → depositar	B
+E	b1:3210	retirar	c2e	Ingresé el dinero ayer.	Deposité el dinero ayer.	ingresar → depositar	B
+E	b1:3270	citar	c1w	quedar	verse	quedar → verse	B
+T	b1:3270	citar	c1m	norunāt satikties	satikties	quedar → verse	B
+E	b1:3270	citar	c1e	¿Quedamos el sábado?	¿Nos vemos el sábado?	quedar → verse	B
+F	b1:3270	citar	i0	quedar con: He quedado con Ana.	verse con: Voy a verme con Ana.	quedar → verse	B
+T	b1:3283	el acceso	c0m	ieeja; ieejas biļete	ieeja	entrada (biļete) → boleto	A
+T	b1:3308	el departamento	x0	Galvenā doma: departamento ir daļa no kaut kā lielāka: nodaļa uzņēmumā vai universitātē un nodalījums somā, kastē vai vagonā.	Galvenā doma: departamento ir dzīvoklis un arī daļa no kaut kā lielāka: nodaļa uzņēmumā vai universitātē un nodalījums somā, kastē vai vagonā.	piso → departamento	A
+T	b1:3308	el departamento	x2	Daudzviet Latīņamerikā departamento ir arī dzīvoklis. Spānijā to sauc el piso.	Par dzīvokli saka: rentar un departamento — īrēt dzīvokli.	piso → departamento	A
+E	b1:3308	el departamento	e2	En Lima alquilamos un departamento.	En Lima rentamos un departamento.	alquilar → rentar	B
+E	b1:3308	el departamento	e3	El departamento de historia está en la tercera planta.	El departamento de historia está en el tercer piso.	planta → piso	B
+N	b1:3308	el departamento	c0	el piso = dzīvoklis; stāvs = Nuestro piso tiene dos baños. – Mūsu dzīvoklī ir divas vannasistabas.	el piso = grīda; stāvs = El piso está mojado. – Grīda ir slapja.	piso → departamento	A
+T	b1:3308	el departamento	t0	Uzņēmumā un universitātē tā ir nodaļa, somā vai kastē — nodalījums, Latīņamerikas īres sludinājumā — dzīvoklis.	Uzņēmumā un universitātē tā ir nodaļa, somā vai kastē — nodalījums, īres sludinājumā — dzīvoklis.	piso → departamento	A
+T	b1:3308	el departamento	i0	Spānijā par dzīvokli saki el piso vai el apartamento, nevis el departamento.	Dzīvoklis ir el departamento, nevis el piso: el piso ir grīda vai stāvs.	piso → departamento	A
+E	b1:3309	la función	e4	Compré entradas para la última función.	Compré boletos para la última función.	entrada → boleto	A
+F	b1:3309	la función	t0	entradas	boletos	entrada → boleto	A
+F	b1:3309	la función	t1	El ascensor no funciona.	El elevador no funciona.	ascensor → elevador	A
+N	b1:3309	la función	c2	la sesión = seanss; sēde = Vamos a la sesión de las diez. – Mēs ejam uz seansu desmitos.	la sesión = sēde; nodarbība = La sesión empieza a las nueve. – Sēde sākas deviņos.	sesión (kino) → función	B
+V	b1:3364	el abono	virsraksts	Abonements • Mēslojums • Samaksa	Abonements • Mēslojums • Iemaksa pa daļām	abono (samaksa) → abono (iemaksa, maksājot pa daļām)	A
+T	b1:3364	el abono	x0	Galvenā doma: abono ir abonements transportam, teātrim vai sportam, dārzā — mēslojums, bankas valodā — samaksa.	Galvenā doma: abono ir abonements transportam, teātrim vai sportam, dārzā — mēslojums, bet naudas lietās — iemaksa, ar ko pirkumu vai parādu samaksā pa daļām.	abono (samaksa) → abono (iemaksa, maksājot pa daļām)	A
+T	b1:3364	el abono	x2	Darbības vārdam abonar ir tās pašas nozīmes: mēslot un samaksāt. Abonarse a ir abonēt.	Darbības vārdam abonar ir līdzīgas nozīmes: mēslot un iemaksāt daļu parāda. Abonarse a ir abonēt.	abono (samaksa) → abono (iemaksa, maksājot pa daļām)	A
+N	b1:3364	el abono	e2	El abono de la factura es por transferencia. = Rēķina samaksa notiek ar pārskaitījumu.	Compré la tele en abonos. = Es nopirku televizoru uz nomaksu.	a plazos → en abonos	A
+E	b1:3364	el abono	c0w	el billete	el boleto	billete → boleto	A
+T	b1:3364	el abono	c0m	biļete; banknote	biļete	billete → boleto	A
+E	b1:3364	el abono	c0e	Un billete de ida, por favor.	Un boleto de ida, por favor.	billete → boleto	A
+T	b1:3364	el abono	t0	Ja blakus ir metro, teatro vai mensual, tas ir abonements, ja plantas vai tierra — mēslojums, ja factura vai cuenta — samaksa.	Ja blakus ir metro, teatro vai mensual, tas ir abonements, ja plantas vai tierra — mēslojums, ja deuda vai pagar en — iemaksa pa daļām.	abono (samaksa) → abono (iemaksa, maksājot pa daļām)	A
+F	b1:3364	el abono	i0	el billete	el boleto	billete → boleto	A
+T	b1:3364	el abono	i1	Parastā sarunā samaksa ir el pago; el abono šajā nozīmē ir oficiāls vārds.	Jebkurš maksājums ir el pago, bet el abono ir tikai daļa no summas. Pagar en abonos nozīmē maksāt pa daļām.	abono (samaksa) → abono (iemaksa, maksājot pa daļām)	A
+E	b1:3369	la academia	e0	Voy a una academia de inglés por las tardes.	Voy a una academia de inglés en las tardes.	por las tardes → en las tardes	B
+F	b1:3369	la academia	i0	el colegio	la escuela	colegio → escuela	B
+E	b1:3388	denunciar	e0	Quiero denunciar el robo de mi bolso.	Quiero denunciar el robo de mi bolsa.	bolso → bolsa	A
+F	b1:3388	denunciar	t0	comisaría	estación de policía	comisaría → estación de policía	B
+E	b1:3393	la expresión	e3	Su expresión cambió al ver la nota.	Su expresión cambió al ver la calificación.	nota → calificación	B
+E	b1:3415	limitado	f	limitado, limitada, limitadas	limitado, limitada, limitados, limitadas	plazas → lugares	B
+E	b1:3415	limitado	e0	Las plazas son limitadas.	Los lugares son limitados.	plazas → lugares	B
+F	b1:3415	limitado	t0	plazas	lugares	plazas → lugares	B
+E	b1:3421	la confirmación	e4	Sin confirmación no compro el billete.	Sin confirmación no compro el boleto.	billete → boleto	A
+E	b1:3450	el ladrón	e1	Necesito un ladrón para enchufar la lámpara y la radio.	Necesito un ladrón para conectar la lámpara y el radio.	enchufar → conectar, la radio → el radio	B
+E	b1:3450	el ladrón	e4	No pongas la estufa en un ladrón.	No pongas el calefactor en un ladrón.	estufa → calefactor	A
+E	b1:3450	el ladrón	c0w	el enchufe	el contacto	enchufe → contacto	A
+T	b1:3450	el ladrón	c0m	kontaktligzda; kontaktdakša	kontaktligzda	enchufe → contacto	A
+E	b1:3450	el ladrón	c0e	El enchufe está detrás de la cama.	El contacto está detrás de la cama.	enchufe → contacto	A
+E	b1:3450	el ladrón	c2e	Me han robado el bolso.	Me han robado la bolsa.	bolso → bolsa	A
+F	b1:3450	el ladrón	t0	enchufe	contacto	enchufe → contacto	A
+V	b1:3454	ingresar	virsraksts	Iemaksāt • Iestāties • Ievietot slimnīcā	Iestāties • Ievietot slimnīcā • Ievadīt (paroli)	ingresar (naudu) → depositar	B
+T	b1:3454	ingresar	x0	Galvenā doma: ingresar nozīmē, ka kaut kas vai kāds nonāk iekšā: naudu iemaksā kontā, cilvēks iestājas augstskolā, bet slimnieku ievieto slimnīcā.	Galvenā doma: ingresar nozīmē, ka kaut kas vai kāds nonāk iekšā: cilvēks iestājas augstskolā, slimnieku ievieto slimnīcā, bet paroli ievada datorā.	ingresar (naudu) → depositar	B
+F	b1:3454	ingresar	x1	en: ingresar en el ejército	a: ingresar al ejército	ingresar en → ingresar a	B
+N	b1:3454	ingresar	e0	Quiero ingresar dinero en mi cuenta. = Es gribu iemaksāt naudu savā kontā.	Ingresa tu contraseña en la página. = Ievadi lapā savu paroli!	ingresar (naudu) → depositar	B
+E	b1:3454	ingresar	e1	Mi hermano ingresó en la universidad en septiembre.	Mi hermano ingresó a la universidad en septiembre.	ingresar en → ingresar a	B
+N	b1:3454	ingresar	e3	La empresa me ingresa el sueldo el día uno. = Uzņēmums man algu ieskaita pirmajā datumā.	Mi hija quiere ingresar a la preparatoria. = Mana meita grib iestāties vidusskolā.	ingresar (naudu) → depositar	B
+E	b1:3454	ingresar	c2w	dar el alta	dar de alta	dar el alta → dar de alta	B
+E	b1:3454	ingresar	c2e	Mañana le dan el alta.	Mañana lo dan de alta.	dar el alta → dar de alta	B
+T	b1:3454	ingresar	t0	Ja blakus ir dinero vai cuenta, tas ir iemaksāt, ja universidad vai ejército — iestāties, ja hospital vai slimība — ievietot slimnīcā.	Ja blakus ir universidad vai ejército, tas ir iestāties, ja hospital vai slimība — ievietot slimnīcā, ja contraseña vai código — ievadīt.	ingresar (naudu) → depositar	B
+T	b1:3454	ingresar	t1	Lietvārds el ingreso saglabā visas šīs nozīmes.	Lietvārds el ingreso nozīmē gan iestāšanos, gan ievietošanu slimnīcā.	ingresar (naudu) → depositar	B
+T	b1:3454	ingresar	i1	Naudu kontā ingresas, bet no konta sacas.	Iemaksāt naudu kontā ir depositar, bet izņemt no konta — sacar.	ingresar (naudu) → depositar	B
+V	b1:3455	el ingreso	virsraksts	Iemaksa • Iestāšanās • Ienākumi	Iestāšanās • Ievietošana slimnīcā • Ienākumi	ingreso (iemaksa) → depósito	B
+T	b1:3455	el ingreso	x0	Galvenā doma: ingreso ir naudas iemaksa kontā un iestāšanās skolā vai organizācijā. Daudzskaitlī los ingresos ir ienākumi.	Galvenā doma: ingreso ir iestāšanās skolā vai organizācijā un ievietošana slimnīcā. Daudzskaitlī los ingresos ir ienākumi.	ingreso (iemaksa) → depósito	B
+T	b1:3455	el ingreso	x2	Ievietošana slimnīcā arī ir el ingreso: el ingreso en el hospital.	Vietu pasaka ar a: el ingreso al hospital — ievietošana slimnīcā. Naudas iemaksa kontā ir el depósito.	ingreso (iemaksa) → depósito	B
+N	b1:3455	el ingreso	e0	Hice un ingreso de cincuenta euros. = Es veicu piecdesmit eiro iemaksu.	El ingreso al hospital fue anoche. = Ievietošana slimnīcā notika vakar vakarā.	ingreso (iemaksa) → depósito	B
+N	b1:3455	el ingreso	e3	El ingreso llega a la cuenta en un día. = Iemaksa kontā nonāk vienas dienas laikā.	El ingreso a la universidad es difícil. = Iestāšanās universitātē ir grūta.	ingreso (iemaksa) → depósito	B
+T	b1:3455	el ingreso	c2m	ieeja; ieejas biļete	ieeja	entrada (biļete) → boleto	A
+T	b1:3455	el ingreso	t0	Daudzskaitlis ar mis vai sus parasti ir ienākumi, hacer un ingreso — veikt iemaksu, examen de ingreso — iestāšanās.	Daudzskaitlis ar mis vai sus parasti ir ienākumi, examen de ingreso — iestāšanās, ingreso al hospital — ievietošana slimnīcā.	ingreso (iemaksa) → depósito	B
+T	b1:3455	el ingreso	t1	Ingreso ir arī darbības vārda ingresar forma: Ingreso el dinero hoy. — Es iemaksāju naudu šodien.	Ingreso ir arī darbības vārda ingresar forma: Ingreso a la universidad en agosto. — Es augustā iestājos universitātē.	ingreso (iemaksa) → depósito	B
+E	b1:3459	desechar	e0	Desecha las pilas viejas en el punto limpio.	Desecha las pilas viejas en el centro de reciclaje.	punto limpio → centro de reciclaje	A
+V	b1:3534	la competencia	virsraksts	Konkurence • Kompetence	Konkurence • Kompetence • Sacensības	competición → competencia	A
+T	b1:3534	la competencia	x0	Galvenā doma: competencia ir konkurence starp uzņēmumiem vai cilvēkiem un arī kompetence — prasme vai tiesības kaut ko darīt.	Galvenā doma: competencia ir konkurence starp uzņēmumiem vai cilvēkiem, kompetence — prasme vai tiesības kaut ko darīt — un arī sporta sacensības.	competición → competencia	A
+N	b1:3534	la competencia	e4	Sin competencia los precios suben. = Bez konkurences cenas ceļas.	La competencia de natación es el sábado. = Peldēšanas sacensības ir sestdien.	competición → competencia	A
+N	b1:3534	la competencia	c0	la competición = sacensības = La competición es el sábado. – Sacensības ir sestdien.	el concurso = konkurss = Ganó un concurso de canto. – Viņa uzvarēja dziedāšanas konkursā.	competición → competencia	A
+T	b1:3534	la competencia	t0	Ja runa ir par veikaliem, cenām un tirgu, tā ir konkurence, ja par pienākumiem un prasmēm — kompetence.	Ja runa ir par veikaliem, cenām un tirgu, tā ir konkurence, ja par pienākumiem un prasmēm — kompetence, ja par sportu — sacensības.	competición → competencia	A
+T	b1:3534	la competencia	i0	Sporta sacensības Spānijā ir la competición, nevis la competencia.	Sporta sacensības ir la competencia, nevis la competición: una competencia de atletismo.	competición → competencia	A
+F	b1:3590	operar	i0	El móvil no funciona.	El celular no funciona.	móvil → celular	A
+Z	b1:3617	la reforma	kartīte	Reforma • Remonts		reforma (remonts) → remodelación; paliek tikai nozīme „reforma”	B
+V	b1:3626	salado	virsraksts	Sāļš • Asprātīgs	Sāļš • Tāds, kam neveicas	salado (asprātīgs) → salado (kam neveicas)	A
+T	b1:3626	salado	x0	Galvenā doma: salado par ēdienu ir sāļš, bet par cilvēku — asprātīgs un piemīlīgs.	Galvenā doma: salado par ēdienu ir sāļš, bet par cilvēku sarunvalodā — tāds, kam neveicas.	salado (asprātīgs) → salado (kam neveicas)	A
+T	b1:3626	salado	x1	Par ēdienu, kurā ir par daudz sāls, saka estar salado. Par cilvēka raksturu saka ser salado.	Par ēdienu, kurā ir par daudz sāls, saka estar salado. Tāpat saka par cilvēku, kam neveicas: Estoy salado. — Man neveicas.	salado (asprātīgs) → salado (kam neveicas)	A
+N	b1:3626	salado	e1	Tu primo es muy salado. = Tavs brālēns ir ļoti asprātīgs.	Estoy salado, siempre pierdo. = Man neveicas, es vienmēr zaudēju.	salado (asprātīgs) → salado (kam neveicas)	A
+N	b1:3626	salado	e3	¡Qué niña más salada! = Cik jauka un asprātīga meitene!	¡Qué salada estás! Otra vez perdiste el autobús. = Kā tev neveicas! Tu atkal nokavēji autobusu.	salado (asprātīgs) → salado (kam neveicas)	A
+T	b1:3626	salado	t0	Ja runa ir par ēdienu vai ūdeni, tas ir sāļš, ja par cilvēku — asprātīgs.	Ja runa ir par ēdienu vai ūdeni, tas ir sāļš, ja par cilvēku — tāds, kam neveicas.	salado (asprātīgs) → salado (kam neveicas)	A
+T	b1:3626	salado	i0	Par cilvēku salado ir kompliments, nevis kritika.	Par cilvēku salado nav kompliments. Asprātīgs cilvēks ir gracioso.	salado (asprātīgs) → salado (kam neveicas)	A
+E	b1:3635	el espectáculo	c0e	La habitación tiene una vista bonita.	El cuarto tiene una vista bonita.	habitación → cuarto	B
+T	b1:3676	la terminal	x1	Lidostā parasti ir numurs: la terminal 1. Ja domāta datora vai bankas karšu ierīce, bieži saka el terminal.	Lidostā parasti ir numurs: la terminal 1. Arī bankas karšu ierīci veikalā sauc la terminal.	el terminal → la terminal	B
+E	b1:3705	la charla	es	la charla	la plática	charla → plática	B
+E	b1:3705	la charla	f	charla, charlas	plática, pláticas	charla → plática	B
+F	b1:3705	la charla	x0	charla	plática	charla → plática	B
+F	b1:3705	la charla	x1	están de charla	están de plática	charla → plática	B
+F	b1:3705	la charla	x1	tienen una charla	tienen una plática	charla → plática	B
+F	b1:3705	la charla	x2	dar una charla sobre	dar una plática sobre	charla → plática	B
+E	b1:3705	la charla	e0	Tuvimos una charla muy agradable.	Tuvimos una plática muy agradable.	charla → plática	B
+E	b1:3705	la charla	e1	Una médica da una charla en el colegio.	Una médica da una plática en el colegio.	charla → plática	B
+E	b1:3705	la charla	e2	Después de comer estamos de charla.	Después de comer estamos de plática.	charla → plática	B
+E	b1:3705	la charla	e3	La charla sobre reciclaje empieza a las cinco.	La plática sobre reciclaje empieza a las cinco.	charla → plática	B
+E	b1:3705	la charla	e4	Me gustan nuestras charlas en la cocina.	Me gustan nuestras pláticas en la cocina.	charla → plática	B
+F	b1:3705	la charla	t1	charlar	platicar	charlar → platicar	B
+F	b1:3705	la charla	t1	Charlamos una hora.	Platicamos una hora.	charlar → platicar	B
+F	b1:3705	la charla	i0	La charla	La plática	charla → plática	B
+F	b1:3705	la charla	i1	la charla	la plática	charla → plática	B
+E	b1:3761	el signo	c0e	No vi la señal de tráfico.	No vi la señal de tránsito.	señal de tráfico → señal de tránsito	B
+E	b1:3761	el signo	c1e	La fiebre es un síntoma de la gripe.	La fiebre es un síntoma de la influenza.	gripe → influenza	B
+F	b1:3761	el signo	i0	la señal de tráfico	la señal de tránsito	señal de tráfico → señal de tránsito	B
+T	b1:3762	el dibujo	x1	Multfilmas ir los dibujos animados, sarunā bieži tikai los dibujos.	Multfilmas parasti sauc las caricaturas, bet saprot arī los dibujos animados.	dibujos animados → caricaturas	B
+E	b1:3762	el dibujo	e0	Hay un dibujo de mi hija en la nevera.	Hay un dibujo de mi hija en el refrigerador.	nevera → refrigerador	B
+E	b1:3762	el dibujo	e4	Me gusta el dibujo de esta alfombra.	Me gusta el dibujo de este tapete.	alfombra → tapete	B
+E	b1:3762	el dibujo	c2e	¿Nos haces una foto?	¿Nos tomas una foto?	hacer una foto → tomar una foto	B
+E	b1:3766	central	e0	El piso tiene calefacción central.	El departamento tiene calefacción central.	piso → departamento	A
+T	b1:3768	el certificado	x1	Kas tas par dokumentu, pasaka nākamais vārds: el certificado médico — ārsta izziņa, el certificado de nacimiento — dzimšanas apliecība.	Kas tas par dokumentu, pasaka nākamais vārds: el certificado médico — ārsta izziņa, el certificado de estudios — izziņa par mācībām. Dzimšanas apliecība ir el acta de nacimiento.	certificado de nacimiento → acta de nacimiento	A
+N	b1:3768	el certificado	c0	el carné = apliecība = ¿Tienes carné de conducir? – Vai tev ir autovadītāja apliecība?	la credencial = apliecība = ¿Traes tu credencial? – Vai tev apliecība ir līdzi?	carné → credencial	A
+F	b1:3768	el certificado	i0	el carné	la credencial	carné → credencial	A
+Z	b1:3769	el testigo	kartīte	Liecinieks • Stafetes kociņš		testigo (stafetes kociņš) → estafeta; paliek tikai nozīme „liecinieks”	A
+E	b2:15	el cultivo	e0	El cultivo de tomates necesita mucho sol.	El cultivo de jitomates necesita mucho sol.	tomate → jitomate	A
+F	b2:15	el cultivo	t1	Cultivo tomates.	Cultivo jitomates.	tomate → jitomate	A
+E	b2:30	invertido	c0e	Llevas el jersey al revés.	Llevas el suéter al revés.	jersey → suéter	A
+F	b2:30	invertido	t1	el inversor	el inversionista	inversor → inversionista	B
+E	b2:85	la gracia	e3	Os doy las gracias por todo.	Les doy las gracias por todo.	os → les	A
+E	b2:96	la explotación	c0e	La explosión rompió los cristales.	La explosión rompió los vidrios.	cristales → vidrios	B
+E	b2:112	disputar	e3	Los hermanos se disputan la habitación grande.	Los hermanos se disputan el cuarto grande.	habitación → cuarto	B
+E	b2:112	disputar	c1e	Jugamos al tenis los lunes.	Jugamos tenis los lunes.	jugar al tenis → jugar tenis	B
+V	b2:113	echar	virsraksts	Mest • Ieliet • Izdzīt • Ilgoties	Mest • Ieliet • Izdzīt	echar de menos → extrañar	A
+T	b2:113	echar	x1	Atsevišķa frāze ir echar de menos — ilgoties, just, ka kāda trūkst: Te echo de menos. — Es pēc tevis ilgojos.	Ilgoties pēc kāda ir cits vārds — extrañar: Te extraño. — Es pēc tevis ilgojos.	echar de menos → extrañar	A
+E	b2:113	echar	e1	¿Te echo más zumo?	¿Te echo más jugo?	zumo → jugo	A
+N	b2:113	echar	e3	Echo de menos a mi familia. = Es ilgojos pēc savas ģimenes.	Siempre le echo mucha sal a la sopa. = Es zupai vienmēr pieberu daudz sāls.	echar de menos → extrañar	A
+T	b2:113	echar	c0m	mest; izmest; vilkt	mest; izmest	tirar de → jalar	A
+E	b2:113	echar	c1e	Vierte la leche en el bol.	Vierte la leche en el tazón.	bol → tazón	B
+T	b2:113	echar	t0	Skaties uz papildinājumu: carta vai basura — mest, zumo, aceite vai leche — ieliet, cilvēks un de ar vietu — izdzīt, de menos — ilgoties.	Skaties uz papildinājumu: carta vai basura — mest, jugo, aceite vai leche — ieliet, cilvēks un de ar vietu — izdzīt.	echar de menos → extrañar, zumo → jugo	A
+T	b2:113	echar	i1	„Es pēc tevis ilgojos” ir te echo de menos, nevis „te echo menos”.	„Es pēc tevis ilgojos” ir te extraño, nevis „te echo de menos”.	echar de menos → extrañar	A
+F	b2:115	exterior	t1	piso exterior	departamento exterior	piso → departamento	A
+E	b2:147	precisar	e3	Se precisa camarero con experiencia.	Se precisa mesero con experiencia.	camarero → mesero	A
+T	b2:147	precisar	t1	Darba sludinājumos bieži raksta Se precisa… — vajadzīgs…	Darba sludinājumos parasti raksta Se solicita… — vajadzīgs…, bet saprot arī Se precisa…	se precisa → se solicita	B
+E	b2:161	el complemento	e2	Venden bolsos y otros complementos.	Venden bolsas y otros complementos.	bolso → bolsa	A
+T	b2:161	el complemento	t1	Pie apģērbu veikala uzraksts Complementos nozīmē „Aksesuāri”.	Pie apģērbu veikala uzraksts parasti ir Accesorios — „Aksesuāri”.	complementos → accesorios	B
+E	b2:227	el botín	e4	Estos botines son cómodos para andar.	Estos botines son cómodos para caminar.	andar → caminar	B
+E	b2:248	consentir	e0	Mi padre no consiente el móvil en la mesa.	Mi padre no consiente el celular en la mesa.	móvil → celular	A
+E	b2:263	blanquear	c2w	la lejía	el cloro	lejía → cloro	A
+E	b2:263	blanquear	c2e	No mezcles la lejía con otros productos.	No mezcles el cloro con otros productos.	lejía → cloro	A
+F	b2:263	blanquear	t1	el blanqueo de dinero	el lavado de dinero	blanqueo → lavado de dinero	B
+T	b2:263	blanquear	i0	Latviski naudu „mazgā”, bet Spānijā to „balina”: blanquear dinero.	Par naudu biežāk saka lavar dinero — tāpat kā latviski „mazgāt”. Blanquear dinero nozīmē to pašu.	blanquear dinero → lavar dinero	B
+E	b2:263	desteñirse	e0	Los vaqueros se han desteñido.	Los pantalones de mezclilla se han desteñido.	vaqueros → pantalones de mezclilla	A
+E	b2:263	desteñirse	e2	La camiseta se destiñó al sol.	La playera se destiñó al sol.	camiseta → playera	B
+E	b2:263	desteñirse	c2e	El jersey ha encogido.	El suéter ha encogido.	jersey → suéter	A
+E	b2:340	el dique	e4	Llevaron el ferri al dique para pintarlo.	Llevaron el transbordador al dique para pintarlo.	ferri → transbordador	B
+E	b2:341	amanecer	e0	En verano amanece muy pronto.	En verano amanece muy temprano.	pronto → temprano	B
+F	b2:350	el préstamo	x1	devolver un préstamo	pagar un préstamo	devolver un préstamo → pagar un préstamo	B
+N	b2:350	el préstamo	e1	La palabra fútbol es un préstamo del inglés. = Vārds „fútbol” ir aizguvums no angļu valodas.	La palabra futbol es un préstamo del inglés. = Vārds „futbol” ir aizguvums no angļu valodas.	fútbol → futbol	A
+E	b2:350	el préstamo	e3	Tardaré diez años en devolver el préstamo.	Tardaré diez años en pagar el préstamo.	devolver un préstamo → pagar un préstamo	B
+E	b2:350	el préstamo	c2w	el alquiler	la renta	alquiler → renta	B
+E	b2:350	el préstamo	c2e	El alquiler sube otra vez.	La renta sube otra vez.	alquiler → renta	B
+F	b2:350	el préstamo	t0	devolver	pagar	devolver un préstamo → pagar un préstamo	B
+F	b2:350	el préstamo	i0	¿Me prestas un boli?	¿Me prestas una pluma?	boli → pluma	A
+T	b2:366	elástico	i0	Dzēšgumija un materiāls ir la goma, bet gumija biksēs vai zeķēs — el elástico vai la goma.	Dzēšgumija ir la goma, gumija kā materiāls — el hule, bet gumija biksēs vai zeķēs — el elástico vai el resorte.	goma → hule, resorte	B
+E	b2:372	delicado	c0e	El cristal es frágil.	El vidrio es frágil.	cristal → vidrio	B
+V	b2:439	la vuelta	virsraksts	Atgriešanās • Pagrieziens • Aplis • Atlikums	Atgriešanās • Pagrieziens • Aplis	la vuelta (atlikums) → el cambio	A
+T	b2:439	la vuelta	x1	Veikalā la vuelta ir naudas atlikums, ko pārdevējs dod atpakaļ.	Uz ielas dar vuelta nozīmē nogriezties: dar vuelta a la derecha — nogriezties pa labi.	la vuelta (atlikums) → el cambio	A
+F	b2:439	la vuelta	x2	dar la vuelta a la tortilla	dar la vuelta al omelette	tortilla → omelette	A
+N	b2:439	la vuelta	e3	Aquí tiene la vuelta: dos euros. = Lūdzu, jūsu atlikums: divi eiro.	El coche dio vuelta en la esquina. = Mašīna uz stūra nogriezās.	la vuelta (atlikums) → el cambio	A
+T	b2:439	la vuelta	c2m	maiņa; sīknauda	maiņa; sīknauda; atlikums	la vuelta (atlikums) → el cambio	A
+T	b2:439	la vuelta	t0	Biļešu kasē ida y vuelta nozīmē „turp un atpakaļ”.	Ida y vuelta nozīmē „turp un atpakaļ”, bet biļete turp un atpakaļ ir el boleto de viaje redondo.	billete de ida y vuelta → boleto de viaje redondo	A
+T	b2:439	la vuelta	t1	Veikala kasē la vuelta ir atlikums, stadionā — aplis, dejā — pagrieziens, ceļojumā — atgriešanās.	Stadionā la vuelta ir aplis, dejā un uz ielas — pagrieziens, ceļojumā — atgriešanās. Atlikums veikalā ir el cambio.	la vuelta (atlikums) → el cambio	A
+E	b2:448	sofocar	e4	Sofocó las llamas con una manta.	Sofocó las llamas con una cobija.	manta → cobija	A
+E	b2:448	sofocar	c1e	El niño casi se ahoga en la piscina.	El niño casi se ahoga en la alberca.	piscina → alberca	A
+E	b2:549	encogerse	e0	El jersey se encogió en la lavadora.	El suéter se encogió en la lavadora.	jersey → suéter	A
+E	b2:553	el reconocimiento	c2e	No te reconocí con gafas.	No te reconocí con lentes.	gafas → lentes	A
+E	b2:589	ensayar	e4	El grupo no tiene sitio para ensayar.	El grupo no tiene lugar para ensayar.	sitio → lugar	B
+V	b2:630	desvelar	virsraksts	Atklāt • Neļaut gulēt	Neļaut gulēt • Palikt nomodā līdz vēlai naktij (desvelarse)	desvelar (atklāt) → revelar; desvelarse = palikt nomodā	A
+E	b2:630	desvelar	f	desvelar, desveló, desvela, desvelado, desvelan	desvelar, desvelé, desveló, desvela, desvelado, desvelan	desvelar (atklāt) → revelar; desvelarse = palikt nomodā	A
+T	b2:630	desvelar	x0	Galvenā doma: desvelar nozīmē atklāt to, kas bija slēpts, piemēram, noslēpumu.	Galvenā doma: desvelar nozīmē neļaut gulēt: tā dara kafija, troksnis vai rūpes.	desvelar (atklāt) → revelar; desvelarse = palikt nomodā	A
+T	b2:630	desvelar	x1	Otra nozīme ir neļaut gulēt: tā dara kafija, troksnis vai rūpes.	Forma desvelarse nozīmē palikt nomodā līdz vēlai naktij, piemēram, strādājot vai svinot.	desvelar (atklāt) → revelar; desvelarse = palikt nomodā	A
+T	b2:630	desvelar	x2	Forma desvelarse nozīmē, ka cilvēkam pazūd miegs un viņš nevar aizmigt.	Kurš naktī maz gulējis, tas nākamajā dienā ir desvelado — neizgulējies.	desvelar (atklāt) → revelar; desvelarse = palikt nomodā	A
+N	b2:630	desvelar	e0	El periódico desveló el secreto. = Avīze atklāja noslēpumu.	Anoche me desvelé por el trabajo. = Vakar es darba dēļ paliku nomodā līdz vēlai naktij.	desvelar (atklāt) → revelar; desvelarse = palikt nomodā	A
+E	b2:630	desvelar	e1	El café por la noche me desvela.	El café en la noche me desvela.	por la noche → en la noche	B
+N	b2:630	desvelar	e2	No quiero desvelar el final de la película. = Es negribu atklāt filmas beigas.	Mi hermano se desveló viendo películas. = Mans brālis līdz vēlai naktij skatījās filmas.	desvelar (atklāt) → revelar; desvelarse = palikt nomodā	A
+N	b2:630	desvelar	e3	Me he desvelado a las cuatro. = Es pamodos četros un vairs nevarēju aizmigt.	Hoy estoy desvelado y muy cansado. = Šodien es esmu neizgulējies un ļoti noguris.	desvelar (atklāt) → revelar; desvelarse = palikt nomodā	A
+N	b2:630	desvelar	c0	descubrir = atklāt; uzzināt = Descubrieron una isla nueva. – Viņi atklāja jaunu salu.	dormir = gulēt = Duermo ocho horas. – Es guļu astoņas stundas.	desvelar (atklāt) → revelar; desvelarse = palikt nomodā	A
+N	b2:630	desvelar	c2	revelar = atklāt = No revelaré tu secreto. – Es neatklāšu tavu noslēpumu.	acostarse = iet gulēt = Me acuesto a las once. – Es eju gulēt vienpadsmitos.	desvelar (atklāt) → revelar; desvelarse = palikt nomodā	A
+T	b2:630	desvelar	t0	Ja aiz desvelar ir noslēpums vai patiesība, tas ir atklāt, ja runa ir par cilvēku naktī — neļaut gulēt.	Ja kaut kas tev neļauj gulēt, saki me desvela, ja tu pats ilgi neej gulēt — me desvelo.	desvelar (atklāt) → revelar; desvelarse = palikt nomodā	A
+T	b2:630	desvelar	t1	Pirmajā nozīmē palīdz vārds velo (plīvurs): atklāt ir noņemt plīvuru.	Iedomājies sveci (la vela): kurš se desvela, tas līdz vēlai naktij sēž pie sveces.	desvelar (atklāt) → revelar; desvelarse = palikt nomodā	A
+T	b2:630	desvelar	i1	Atklāt jaunu zemi vai planētu ir descubrir, nevis desvelar.	Atklāt noslēpumu ir revelar, atklāt jaunu zemi vai planētu — descubrir, nevis desvelar.	desvelar (atklāt) → revelar; desvelarse = palikt nomodā	A
+F	b2:636	apartado	t1	El apartado de correos	El apartado postal	apartado de correos → apartado postal	A
+F	b2:638	extraer	i0	sacar del bolso	sacar de la bolsa	bolso → bolsa	A
+E	b2:649	el borrador	e1	El profesor busca el borrador para limpiar la pizarra.	El profesor busca el borrador para limpiar el pizarrón.	pizarra → pizarrón	B
+E	b2:649	el borrador	e3	El borrador está lleno de tiza.	El borrador está lleno de gis.	tiza → gis	A
+E	b2:649	el borrador	c0e	¿Me dejas la goma?	¿Me prestas la goma?	dejar → prestar	B
+E	b2:649	el borrador	c2w	la pizarra	el pizarrón	pizarra → pizarrón	B
+E	b2:649	el borrador	c2e	Escribe tu nombre en la pizarra.	Escribe tu nombre en el pizarrón.	pizarra → pizarrón	B
+F	b2:649	el borrador	t0	pizarra	pizarrón	pizarra → pizarrón	B
+F	b2:649	el borrador	t0	tiza	gis	tiza → gis	A
+E	b2:666	oprimir	c0w	pulsar	presionar	pulsar → presionar	B
+E	b2:666	oprimir	c0e	Pulsa la tecla verde.	Presiona la tecla verde.	pulsar → presionar	B
+T	b2:666	oprimir	i0	Spānijā par pogu parasti saka pulsar vai apretar; oprimir skan oficiāli, kā instrukcijā.	Par pogu var teikt arī apretar vai presionar; oprimir bieži lasīsi instrukcijās.	pulsar → presionar	B
+E	b2:768	la montura	e0	Quiero unas gafas con montura negra.	Quiero unos lentes con montura negra.	gafas → lentes	A
+F	b2:768	la montura	t0	gafas	lentes	gafas → lentes	A
+E	b2:775	el tacto	e2	Esta manta es suave al tacto.	Esta cobija es suave al tacto.	manta → cobija	A

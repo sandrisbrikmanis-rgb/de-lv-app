@@ -1,0 +1,188 @@
+E	a1:250	grande	e4	Mi habitación no es muy grande.	Mi cuarto no es muy grande.	habitación → cuarto	B
+E	a1:250	grande	c2e	El piso es pequeño.	El departamento es pequeño.	piso → departamento	A
+T	a1:250	grande	i1	Par cilvēka gadiem Spānijā saka mayor: mi hermano mayor — mans vecākais brālis.	Par cilvēka gadiem parasti saka mayor: mi hermano mayor — mans vecākais brālis. Sarunā grande var nozīmēt arī „pieaudzis”: cuando sea grande.	mayor → mayor, grande	A
+E	a1:254	verde	e4	Los tomates todavía están verdes.	Los jitomates todavía están verdes.	tomate → jitomate	A
+F	a1:254	verde	i0	Los tomates están verdes	Los jitomates están verdes	tomate → jitomate	A
+F	a1:261	tener	x2	tenemos, tenéis, tienen	tenemos, tienen	vosotros → ustedes	A
+E	a1:265	sostener	c0e	¿Me sujetas el bolso?	¿Me sujetas la bolsa?	bolso → bolsa	A
+T	a1:272	el/la capital	i1	Provinces galveno pilsētu arī sauc la capital, tāpēc ne vienmēr tā ir valsts galvaspilsēta.	Štata galveno pilsētu arī sauc la capital, tāpēc ne vienmēr tā ir valsts galvaspilsēta.	provincia → estado	A
+T	a1:285	alto	i1	Ceļazīmē „Stāt!” Spānijā parasti raksta STOP, nevis ALTO.	Uz ceļazīmes „Stāt!” ir rakstīts ALTO, nevis STOP.	STOP → ALTO	A
+E	a1:295	en	e0	Vivo en un piso pequeño.	Vivo en un departamento pequeño.	piso → departamento	A
+E	a1:295	en	e3	La leche está en la nevera.	La leche está en el refrigerador.	nevera → refrigerador	B
+E	a1:304	joven	e3	Eres demasiado joven para conducir.	Eres demasiado joven para manejar.	conducir → manejar	A
+E	a1:304	joven	c0e	Este móvil es nuevo.	Este celular es nuevo.	móvil → celular	A
+F	a1:311	saber	x2	sabemos, sabéis, saben	sabemos, saben	vosotros → ustedes	A
+E	a1:320	costar	e2	Las entradas cuestan veinte euros.	Los boletos cuestan veinte euros.	entrada → boleto	A
+E	a1:352	largo	e2	La piscina tiene veinte metros de largo.	La alberca tiene veinte metros de largo.	piscina → alberca	A
+V	a1:356	dejar	virsraksts	Atstāt • Ļaut • Aizdot • Pārtraukt (dejar de)	Atstāt • Ļaut • Pārtraukt (dejar de)	dejar (aizdot) → prestar	A
+T	a1:356	dejar	x1	Jautājumā ¿Me dejas el boli? tas ir aizdot. Ar de un nenoteiksmi tas ir pārtraukt: dejar de fumar — pārtraukt smēķēt.	Ar de un nenoteiksmi tas ir pārtraukt: dejar de fumar — pārtraukt smēķēt. Aizdot ir cits vārds — prestar: ¿Me prestas tu pluma?	dejar (aizdot) → prestar	A
+N	a1:356	dejar	e2	¿Me dejas tu bici? = Vai aizdosi man savu velosipēdu?	¿Me dejas ver tus fotos? = Vai ļausi man apskatīt tavas fotogrāfijas?	dejar (aizdot) → prestar	A
+E	a1:356	dejar	e4	Deja la bolsa en el suelo.	Deja la bolsa en el piso.	suelo → piso	B
+T	a1:356	dejar	i1	Atstāt aiz neuzmanības, tas ir, aizmirst kaut kur, ir olvidar vai dejarse.	Aizmirst kaut ko kādā vietā parasti ir olvidar: Olvidé las llaves en casa.	dejarse → olvidar	B
+E	a1:357	correr	c1w	darse prisa	apurarse	darse prisa → apurarse	B
+E	a1:357	correr	c1e	Date prisa, por favor.	Apúrate, por favor.	darse prisa → apurarse	B
+V	a1:363	poner	virsraksts	Nolikt • Ieslēgt • Rādīt (filmu)	Nolikt • Ieslēgt	poner (en la tele) → pasar	B
+T	a1:363	poner	x1	Par kino un televīziju saka ponen una película — rāda filmu.	Arī par mūziku poner nozīmē ieslēgt: poner una canción — uzlikt dziesmu.	poner (en la tele) → pasar	B
+E	a1:363	poner	e1	¿Puedes poner la radio?	¿Puedes poner el radio?	la radio → el radio	B
+N	a1:363	poner	e2	¿Qué ponen esta noche en el cine? = Ko šovakar rāda kinoteātrī?	Mi hermana siempre pone música en el coche. = Mana māsa mašīnā vienmēr ieslēdz mūziku.	poner (en la tele) → pasar	B
+E	a1:363	poner	e3	He puesto la leche en la nevera.	He puesto la leche en el refrigerador.	nevera → refrigerador	B
+E	a1:363	poner	c2e	Ponte la chaqueta.	Ponte la chamarra.	chaqueta → chamarra	A
+T	a1:363	poner	t0	Skaties uz vārdu aiz poner: priekšmets un vieta — nolikt, ierīce — ieslēgt, filma — rādīt.	Skaties uz vārdu aiz poner: priekšmets un vieta — nolikt, ierīce vai mūzika — ieslēgt.	poner (en la tele) → pasar	B
+T	a1:363	poner	i1	„Rāda filmu” saka daudzskaitlī bez teikuma priekšmeta: ponen una película.	„Rāda filmu” parasti saka ar pasar, nevis poner: pasan una película.	poner (en la tele) → pasar	B
+F	a1:386	hacer	x0	hacer una tarta	hacer un pastel	tarta → pastel	A
+E	a1:386	hacer	e3	¿Has hecho los deberes?	¿Has hecho la tarea?	deberes → tarea	A
+T	a1:388	la comida	x0	Galvenā doma: comida ir ēdiens vispār, viena maltīte un Spānijā arī pusdienas.	Galvenā doma: comida ir ēdiens vispār, viena maltīte un arī pusdienas.	Spānijā → Meksikā	A
+T	a1:388	la comida	x2	Spānijā pusdienas ēd vēlu, parasti ap diviem vai trijiem.	Meksikā pusdienas ēd vēlu, parasti ap diviem vai trijiem.	Spānijā → Meksikā	A
+T	a1:388	la comida	t0	Vārds nāk no comer — ēst. Arī comer Spānijā var nozīmēt „pusdienot”.	Vārds nāk no comer — ēst. Arī comer var nozīmēt „pusdienot”.	Spānijā → Meksikā	A
+Z	a1:390	la vez	kartīte	Reize • Kārta (rindā)		la vez (kārta rindā) → el turno; paliek tikai „reize”	A
+E	a1:409	llevarse	e0	Llévate una chaqueta, hace frío.	Llévate una chamarra, hace frío.	chaqueta → chamarra	A
+E	a1:409	llevarse	e4	Los ladrones se llevaron el ordenador.	Los ladrones se llevaron la computadora.	ordenador → computadora	A
+E	a1:409	llevarse	c0e	Hoy llevo gafas.	Hoy llevo lentes.	gafas → lentes	A
+F	a1:413	querer	x2	queremos, queréis	queremos	vosotros → ustedes	A
+F	a1:417	mañana	x1	Trabajo por la mañana	Trabajo en la mañana	por la mañana → en la mañana	B
+E	a1:417	mañana	e1	Me ducho por la mañana.	Me baño en la mañana.	ducharse → bañarse; por la mañana → en la mañana	A
+E	a1:417	mañana	e2	Mañana por la mañana tengo médico.	Mañana en la mañana tengo médico.	por la mañana → en la mañana	B
+E	a1:420	cansado	e1	Conducir de noche es cansado.	Manejar de noche es cansado.	conducir → manejar	A
+Z	a1:435	coger	kartīte	Ņemt • Noķert • Braukt ar • Saslimt ar		coger → tomar, agarrar (Meksikā rupjš)	A
+V	a1:437	llamar	virsraksts	Saukt • Zvanīt • Klauvēt	Saukt • Zvanīt	llamar a la puerta → tocar la puerta	B
+T	a1:437	llamar	x1	Ar a la puerta (pie durvīm) tas ir klauvēt vai zvanīt pie durvīm: Llaman a la puerta.	Klauvēt vai zvanīt pie durvīm ir cits vārds — tocar: Tocan la puerta.	llamar a la puerta → tocar la puerta	B
+N	a1:437	llamar	e2	Llaman a la puerta, ¿abres tú? = Pie durvīm klauvē. Vai tu atvērsi?	Mis amigos me llaman Nacho. = Draugi mani sauc par Načo.	llamar a la puerta → tocar la puerta	B
+F	a1:471	servir	x2	servimos, servís	servimos	vosotros → ustedes	A
+E	a1:471	servir	e1	El camarero nos sirvió la cena en la terraza.	El mesero nos sirvió la cena en la terraza.	camarero → mesero	A
+E	a1:471	servir	c1e	Esta entrada no vale.	Este boleto no vale.	entrada → boleto	A
+F	a1:482	probar	x2	probamos, probáis	probamos	vosotros → ustedes	A
+E	a1:482	probar	c0e	Intenta llegar pronto.	Intenta llegar temprano.	pronto → temprano	B
+F	a1:484	el programa	x1	ordenador	computadora	ordenador → computadora	A
+E	a1:484	el programa	e4	El programa no funciona en mi ordenador.	El programa no funciona en mi computadora.	ordenador → computadora	A
+E	a1:484	el programa	c2e	¿En qué canal ponen el partido?	¿En qué canal pasan el partido?	poner (en la tele) → pasar	B
+V	a1:513	malo	virsraksts	Slikts • Slims • Ļauns	Slikts • Ļauns	estar malo → estar enfermo	A
+T	a1:513	malo	x0	Galvenā doma: malo ar ser ir slikts vai ļauns, bet ar estar par cilvēku — slims.	Galvenā doma: malo par lietu ir slikts, bet par cilvēku vai pasakas tēlu — ļauns.	estar malo → estar enfermo	A
+T	a1:513	malo	x1	Es malo par lietu ir slikts, par cilvēku vai pasakas tēlu — ļauns. Está malo par ēdienu nozīmē, ka tas ir sabojājies.	Ja cilvēks ir slims, saka está enfermo; ja ēdiens ir sabojājies — está echado a perder.	estar malo → estar enfermo, echado a perder	A
+N	a1:513	malo	e1	Mi hijo está malo, tiene fiebre. = Mans dēls ir slims, viņam ir temperatūra.	El café de la oficina es muy malo. = Kafija birojā ir ļoti slikta.	estar malo → estar enfermo	A
+T	a1:513	malo	t0	Ar ser runā par īpašību, ar estar — par veselību vai svaigumu.	Malo parasti lieto ar ser, jo tas runā par īpašību; par veselību saka estar enfermo vai estar mal.	estar malo → estar enfermo	A
+F	a1:513	malo	t1	La leche está mala	La leche está echada a perder	estar malo → echado a perder	A
+F	a1:513	malo	i0	Está malo	Está enfermo	estar malo → estar enfermo	A
+F	a1:539	ver	x2	vemos, veis, ven	vemos, ven	vosotros → ustedes	A
+E	a1:539	ver	e0	Sin gafas no veo nada.	Sin lentes no veo nada.	gafas → lentes	A
+F	a1:542	ser	x2	somos, sois, son	somos, son	vosotros → ustedes	A
+E	a1:544	el lado	c1e	Abrid el libro en la página diez.	Abran el libro en la página diez.	vosotros → ustedes	A
+E	a1:544	el lado	c2w	el sitio	el lugar	sitio → lugar	B
+E	a1:544	el lado	c2e	¿Hay sitio para mí?	¿Hay lugar para mí?	sitio → lugar	B
+F	a1:547	se	t1	nos lavamos, os laváis, se lavan	nos lavamos, se lavan	vosotros → ustedes	A
+T	a1:564	deber	x1	Lietvārds el deber ir pienākums. Daudzskaitlī los deberes visbiežāk ir mājasdarbi.	Lietvārds el deber ir pienākums. Daudzskaitlis los deberes ir pienākumi, bet mājasdarbi ir la tarea.	deberes → tarea	A
+T	a1:572	jugar	x1	Spēli pievieno ar a: jugar al fútbol, jugar a las cartas. Rotaļlietu vai draugu — ar con: jugar con el perro.	Sporta veidu un šahu parasti pievieno bez prievārda: jugar futbol, jugar ajedrez. Kārtīm liek a: jugar a las cartas. Rotaļlietu vai draugu pievieno ar con: jugar con el perro.	jugar al fútbol → jugar futbol	B
+F	a1:572	jugar	x2	jugamos, jugáis	jugamos	vosotros → ustedes	A
+E	a1:572	jugar	e0	Los sábados juego al tenis.	Los sábados juego tenis.	jugar al tenis → jugar tenis	B
+E	a1:572	jugar	e2	¿Jugamos al ajedrez?	¿Jugamos ajedrez?	jugar al ajedrez → jugar ajedrez	B
+T	a1:572	jugar	t0	Aiz jugar skaties uz prievārdu: a rāda spēli, con — ar ko rotaļājas.	Skaties, kas seko aiz jugar: spēles vai sporta nosaukums — spēlēt, con — ar ko rotaļājas.	jugar al tenis → jugar tenis	B
+T	a1:595	el plato	x2	Spānijā pusdienās ir el primer plato (pirmais ēdiens), el segundo plato (otrais ēdiens) un deserts.	Pusdienās bieži ir la sopa (zupa), el plato fuerte (galvenais ēdiens) un deserts.	segundo plato → plato fuerte	A
+E	a1:595	el plato	e3	De segundo plato quiero pescado.	De plato fuerte quiero pescado.	segundo plato → plato fuerte	A
+T	a1:595	el plato	t0	Lavar los platos nozīmē mazgāt traukus, ne tikai šķīvjus.	Visus traukus kopā sauc los trastes: lavar los trastes nozīmē mazgāt traukus.	lavar los platos → lavar los trastes	B
+F	a1:620	perder	x2	perdemos, perdéis	perdemos	vosotros → ustedes	A
+E	a1:620	perder	e2	Date prisa o pierdes el autobús.	Apúrate o pierdes el autobús.	darse prisa → apurarse	B
+E	a1:620	perder	e3	Mi abuela siempre pierde las gafas.	Mi abuela siempre pierde los lentes.	gafas → lentes	A
+E	a1:620	perder	c1e	Encontré mi móvil.	Encontré mi celular.	móvil → celular	A
+E	a1:642	esperar	e4	¡Espera, he olvidado el bolso!	¡Espera, he olvidado la bolsa!	bolso → bolsa	A
+T	a1:690	comer	x0	Galvenā doma: comer ir ēst, bet Spānijā, runājot par dienas vidu, tas ir pusdienot.	Galvenā doma: comer ir ēst, bet, runājot par dienas vidu, tas ir pusdienot.	Spānijā → Meksikā	A
+E	a1:690	comer	e1	¿A qué hora coméis en tu casa?	¿A qué hora comen en su casa?	vosotros → ustedes	A
+T	a1:690	comer	t0	Dienas kārtība Spānijā: desayunar, comer, cenar.	Ēdienreizes dienā: desayunar, comer, cenar.	Spānijā → Meksikā	A
+F	a1:690	comer	t1	Se ha comido toda la tarta	Se ha comido todo el pastel	tarta → pastel	A
+T	a1:697	el Estado	i0	Par izcelsmi jautā ¿De qué país eres?, nevis „¿De qué Estado eres?”.	Par valsti, no kuras kāds nāk, jautā ¿De qué país eres?; ¿De qué estado eres? jautā par štatu.	Estado → estado (štats)	A
+E	a1:711	el extranjero	c1e	El turista hace fotos.	El turista toma fotos.	hacer fotos → tomar fotos	B
+E	a1:713	apagar	e4	La niña apagó las velas de la tarta.	La niña apagó las velas del pastel.	tarta → pastel	A
+V	a1:733	el billete	virsraksts	Biļete • Banknote • Loze	Banknote • Loze	billete (biļete) → boleto	A
+T	a1:733	el billete	x0	Galvenā doma: billete ir vilciena, autobusa vai lidmašīnas biļete un arī banknote, tas ir, papīra nauda.	Galvenā doma: billete ir banknote, tas ir, papīra nauda, un arī loterijas loze.	billete (biļete) → boleto	A
+T	a1:733	el billete	x1	Ar de tren, de avión, de ida y vuelta (turp un atpakaļ) tā ir biļete. Ar de veinte euros tā ir banknote.	Ar de veinte euros tā ir banknote. Vilciena, autobusa vai lidmašīnas biļete ir cits vārds — el boleto.	billete (biļete) → boleto	A
+N	a1:733	el billete	e0	He comprado un billete de tren a Granada. = Es nopirku vilciena biļeti uz Granadu.	Encontré un billete en el bolsillo del abrigo. = Es mēteļa kabatā atradu banknoti.	billete (biļete) → boleto	A
+N	a1:733	el billete	e3	¿Dónde se compran los billetes de autobús? = Kur var nopirkt autobusa biļetes?	¿Dónde se compran los billetes de lotería? = Kur var nopirkt loterijas lozes?	billete (biļete) → boleto	A
+E	a1:733	el billete	c0w	la entrada	el boleto	entrada → boleto	A
+T	a1:733	el billete	c0m	biļete (uz pasākumu); ieeja	biļete (braucienam vai pasākumam)	entrada → boleto	A
+E	a1:733	el billete	c0e	Tengo dos entradas para el concierto.	Tengo dos boletos para el concierto.	entrada → boleto	A
+T	a1:733	el billete	t0	Stacijā domā par biļeti, veikalā — par banknoti, loterijā — par lozi.	Veikalā domā par banknoti, loterijā — par lozi.	billete (biļete) → boleto	A
+T	a1:733	el billete	t1	Billete de ida ir biļete vienā virzienā, billete de ida y vuelta — turp un atpakaļ.	Biļete vienā virzienā ir boleto sencillo, turp un atpakaļ — boleto de viaje redondo.	billete de ida y vuelta → boleto de viaje redondo	A
+T	a1:733	el billete	i0	Uz kino, muzeju vai koncertu vajag una entrada, nevis un billete.	Vilcienam, kino vai koncertam vajag un boleto, nevis un billete.	billete, entrada → boleto	A
+E	a1:749	conseguir	e2	Al final conseguimos entradas para el partido.	Al final conseguimos boletos para el partido.	entrada → boleto	A
+E	a2:10	partir	e0	Mi madre parte la tarta en ocho trozos.	Mi madre parte el pastel en ocho trozos.	tarta → pastel	A
+E	a2:10	partir	c2e	Comparto piso con dos amigos.	Comparto departamento con dos amigos.	piso → departamento	A
+E	a2:13	concluir	c0e	He terminado los deberes.	He terminado la tarea.	deberes → tarea	A
+F	a2:18	el compartimento	x1	un compartimento para el portátil	un compartimento para la laptop	portátil → laptop	A
+E	a2:18	el compartimento	e1	La mochila tiene un compartimento para el portátil.	La mochila tiene un compartimento para la laptop.	portátil → laptop	A
+E	a2:35	cambiar	c2w	devolver	regresar	devolver → regresar	B
+E	a2:35	cambiar	c2e	Quiero devolver estos zapatos.	Quiero regresar estos zapatos.	devolver → regresar	B
+E	a2:41	aplicado	c1w	vago	flojo	vago → flojo	B
+E	a2:41	aplicado	c1e	No seas vago.	No seas flojo.	vago → flojo	B
+E	a2:53	el motivo	e2	Se enfadó sin motivo.	Se enojó sin motivo.	enfadar → enojar	A
+E	a2:55	aplicar	c0e	Pon una tirita en el dedo.	Pon una curita en el dedo.	tirita → curita	A
+T	a2:55	aplicar	i0	Pieteikties darbam Spānijā ir solicitar un puesto, nevis aplicar.	Pieteikties darbam ir solicitar un puesto; sarunā dzirdēsi arī aplicar para un puesto.	Spānijā → Meksikā	B
+F	a2:57	registrar	x1	el bolso	la bolsa	bolso → bolsa	A
+F	a2:57	registrar	i0	registrar el bolso	registrar la bolsa	bolso → bolsa	A
+F	a2:60	ordenar	x1	la habitación	el cuarto	habitación → cuarto	B
+E	a2:60	ordenar	e0	Ordena tu habitación, por favor.	Ordena tu cuarto, por favor.	habitación → cuarto	B
+T	a2:60	ordenar	i0	Pasūtīt ēdienu Spānijā nav ordenar, bet pedir.	Restorānā ordenar nozīmē arī pasūtīt ēdienu: ¿Ya van a ordenar? Tikpat labi der pedir.	pedir → ordenar, pedir	A
+T	a2:61	el/la orden	i1	Kafejnīcas pasūtījums Spānijā ir el pedido, nevis la orden.	Pasūtījums kafejnīcā arī ir la orden: ¿Ya está mi orden?	pedido → orden	A
+E	a2:63	prender	e1	Se prendió una flor en la chaqueta.	Se prendió una flor en la chamarra.	chaqueta → chamarra	A
+E	a2:63	prender	c0e	Enciende una cerilla.	Enciende un cerillo.	cerilla → cerillo	A
+T	a2:63	prender	i0	Spānijā gaismu un ierīces ieslēdz ar encender, nevis prender.	Ar prender arī ieslēdz gaismu un ierīces: Prende la luz. Encender nozīmē to pašu.	encender → prender, encender	A
+E	a2:65	encender	e1	Mi abuela enciende las velas con una cerilla.	Mi abuela enciende las velas con un cerillo.	cerilla → cerillo	A
+E	a2:65	encender	e2	Primero enciendo el ordenador.	Primero enciendo la computadora.	ordenador → computadora	A
+E	a2:65	encender	c1e	Pon la radio, por favor.	Pon el radio, por favor.	la radio → el radio	B
+F	a2:65	encender	t0	ordenador	computadora	ordenador → computadora	A
+E	a2:84	irritar	c1w	enfadar	enojar	enfadar → enojar	A
+E	a2:84	irritar	c1e	Sus palabras me enfadaron.	Sus palabras me enojaron.	enfadar → enojar	A
+E	a2:116	salir	e3	La tarta me ha salido muy bien.	El pastel me ha salido muy bien.	tarta → pastel	A
+E	a2:118	levantar	c1e	Sube las maletas a la habitación.	Sube las maletas al cuarto.	habitación → cuarto	B
+E	a2:130	atento	e1	El camarero es muy atento con los clientes.	El mesero es muy atento con los clientes.	camarero → mesero	A
+E	a2:130	atento	e4	Estad atentos, ahora sale nuestro tren.	Estén atentos, ahora sale nuestro tren.	vosotros → ustedes	A
+F	a2:146	encargar	x1	encargar una tarta	encargar un pastel	tarta → pastel	A
+E	a2:146	encargar	e0	He encargado una tarta para el sábado.	He encargado un pastel para el sábado.	tarta → pastel	A
+F	a2:150	grabar	x1	grabar un vídeo	grabar un video	vídeo → video	A
+E	a2:150	grabar	e0	¿Puedo grabar la clase con el móvil?	¿Puedo grabar la clase con el celular?	móvil → celular	A
+F	a2:150	grabar	t0	vídeo, canción vai móvil	video, canción vai celular	vídeo → video; móvil → celular	A
+E	a2:159	retirarse	e3	Los soldados se retiraron por la noche.	Los soldados se retiraron en la noche.	por la noche → en la noche	B
+F	a2:169	mudarse	x2	me, te, se, nos, os	me, te, se, nos	vosotros → ustedes	A
+E	a2:169	mudarse	e0	Nos mudamos a un piso más grande.	Nos mudamos a un departamento más grande.	piso → departamento	A
+V	a2:187	la pista	virsraksts	Trase, laukums • Pēdas, pavediens • Skrejceļš	Trase, deju grīda • Pēdas, pavediens • Skrejceļš	pista de tenis → cancha de tenis	A
+T	a2:187	la pista	x0	Galvenā doma: pista ir vieta sportam vai dejām: slēpošanas trase, tenisa laukums, deju grīda.	Galvenā doma: pista ir vieta sportam vai dejām, piemēram, slēpošanas trase vai deju grīda.	pista de tenis → cancha de tenis	A
+N	a2:187	la pista	e3	Hay dos pistas de tenis en el parque. = Parkā ir divi tenisa laukumi.	Hay mucha gente en la pista de baile. = Uz deju grīdas ir daudz cilvēku.	pista de tenis → cancha de tenis	A
+E	a2:187	la pista	c0w	el campo	la cancha	campo de fútbol → cancha de futbol	A
+T	a2:187	la pista	c0m	laukums (futbolam); lauki	laukums (futbolam, tenisam)	campo de fútbol → cancha de futbol	A
+E	a2:187	la pista	c0e	El campo de fútbol está cerrado.	La cancha de futbol está cerrada.	campo de fútbol → cancha de futbol	A
+T	a2:187	la pista	t0	Skaties, kas ir aiz de: pista de esquí — trase, pista de tenis — laukums, pista de aterrizaje — nosēšanās skrejceļš.	Skaties, kas ir aiz de: pista de esquí — trase, pista de baile — deju grīda, pista de aterrizaje — nosēšanās skrejceļš.	pista de tenis → cancha de tenis	A
+T	a2:187	la pista	i0	Futbola laukums ir el campo, nevis la pista.	Futbola vai tenisa laukums ir la cancha, nevis la pista.	campo, pista → cancha	A
+E	a2:213	atender	e3	Un camarero muy simpático nos atendió.	Un mesero muy simpático nos atendió.	camarero → mesero	A
+E	a2:213	atender	c0e	El camarero sirve la sopa.	El mesero sirve la sopa.	camarero → mesero	A
+F	a2:213	atender	t0	el camarero	el mesero	camarero → mesero	A
+V	a2:272	el suelo	virsraksts	Grīda • Zeme	Zeme • Augsne	suelo (grīda) → piso	B
+T	a2:272	el suelo	x0	Galvenā doma: suelo ir tas, kas ir zem kājām: telpā grīda, ārā zeme.	Galvenā doma: suelo ir zeme, uz kuras stāvam ārā, un arī augsne. Grīda telpā parasti ir el piso.	suelo (grīda) → piso	B
+N	a2:272	el suelo	e0	Friego el suelo de la cocina. = Es mazgāju virtuves grīdu.	El suelo de esta región es muy fértil. = Šī reģiona augsne ir ļoti auglīga.	suelo (grīda) → piso	B
+N	a2:272	el suelo	e2	El niño juega en el suelo de su habitación. = Bērns spēlējas uz savas istabas grīdas.	Nos sentamos en el suelo, debajo de un árbol. = Mēs apsēdāmies uz zemes zem koka.	suelo (grīda) → piso	B
+E	a2:272	el suelo	e4	En este suelo crecen bien las patatas.	En este suelo crecen bien las papas.	patata → papa	A
+T	a2:272	el suelo	c2m	dzīvoklis; stāvs	grīda; stāvs	piso (dzīvoklis) → departamento; suelo → piso	A
+T	a2:272	el suelo	t0	Istabā tulko ar grīda, mežā vai uz ielas — ar zeme.	Mežā vai uz ielas tulko ar zeme, runājot par augiem un lauksaimniecību — ar augsne.	suelo (grīda) → piso	B
+T	a2:272	el suelo	t1	Pretstats istabā ir el techo (griesti): del suelo al techo — no grīdas līdz griestiem.	Istabā grīda ir el piso, un tās pretstats ir el techo (griesti): del piso al techo — no grīdas līdz griestiem.	suelo (grīda) → piso	B
+Z	a2:297	la librería	kartīte	Grāmatnīca • Grāmatplaukts		librería (grāmatplaukts) → librero; paliek tikai „grāmatnīca”	A
+E	a2:324	encima	e1	Llega tarde y encima se enfada.	Llega tarde y encima se enoja.	enfadar → enojar	A
+E	a2:324	encima	e2	Pon la manta encima.	Pon la cobija encima.	manta → cobija	A
+E	a2:324	encima	c0e	Las zapatillas están debajo de la cama.	Las pantuflas están debajo de la cama.	zapatilla (de casa) → pantufla	A
+E	a2:324	encima	c2e	El piso es barato y, además, céntrico.	El departamento es barato y, además, céntrico.	piso → departamento	A
+E	a2:353	girar	c2e	Sigue recto.	Sigue derecho.	recto → derecho	A
+V	a2:364	fino	virsraksts	Plāns • Smalks • Sauss šerijs	Plāns • Smalks	un fino (šerijs) → Meksikā nelieto	A
+T	a2:364	fino	x1	Lietvārds el fino ir sauss šerijs — gaišs vīns no Spānijas dienvidiem.	Par precēm fino var nozīmēt arī augstas kvalitātes: joyas finas — smalkas rotaslietas.	un fino (šerijs) → Meksikā nelieto	A
+E	a2:364	fino	e0	Quiero el jamón en lonchas finas.	Quiero el jamón en rebanadas finas.	loncha → rebanada	B
+N	a2:364	fino	e2	Un fino y unas aceitunas, por favor. = Lūdzu, glāzi sausā šerija un olīvas.	Quiero una tela fina para las cortinas. = Es gribu plānu audumu aizkariem.	un fino (šerijs) → Meksikā nelieto	A
+E	a2:364	fino	e3	Esta chaqueta es demasiado fina para el invierno.	Esta chamarra es demasiado fina para el invierno.	chaqueta → chamarra	A
+T	a2:364	fino	t0	Ja fino stāv aiz lietas nosaukuma, tas ir plāns vai smalks, ja bārā pasūta un fino — šerijs.	Ja runa ir par biezumu, fino ir plāns; ja par smiltīm, dzirdi vai manierēm — smalks.	un fino (šerijs) → Meksikā nelieto	A
+T	a2:364	fino	i1	Dzēriens ir vīriešu dzimtē: el fino, dos finos.	Nejauc fino ar el fin: tas nozīmē „beigas”.	un fino (šerijs) → Meksikā nelieto	A
+V	a2:383	la entrada	virsraksts	Ieeja • Biļete • Uzkoda • Pirmā iemaksa	Ieeja • Uzkoda	entrada (biļete) → boleto; entrada (iemaksa) → enganche	A
+T	a2:383	la entrada	x0	Galvenā doma: entrada ir ieeja ēkā un arī biļete, ar kuru ieiet kinoteātrī, muzejā vai koncertā.	Galvenā doma: entrada ir ieeja ēkā un arī uzkoda maltītes sākumā.	entrada (biļete) → boleto	A
+T	a2:383	la entrada	x2	Pērkot dzīvokli vai mašīnu, la entrada ir pirmā iemaksa: dar la entrada.	Biļete uz kino vai koncertu ir el boleto, bet pirmā iemaksa par mašīnu — el enganche.	entrada (iemaksa) → enganche	A
+N	a2:383	la entrada	e1	Tengo dos entradas para el concierto. = Man ir divas biļetes uz koncertu.	La entrada al museo es gratis los domingos. = Svētdienās ieeja muzejā ir bez maksas.	entrada (biļete) → boleto	A
+N	a2:383	la entrada	e3	Ahorramos para la entrada del piso. = Mēs krājam naudu dzīvokļa pirmajai iemaksai.	Las entradas de este restaurante son muy ricas. = Šī restorāna uzkodas ir ļoti garšīgas.	entrada (iemaksa) → enganche	A
+N	a2:383	la entrada	e4	La entrada del cine cuesta ocho euros. = Kino biļete maksā astoņus eiro.	Nos vemos en la entrada del cine. = Tiekamies pie kinoteātra ieejas.	entrada (biļete) → boleto	A
+E	a2:383	la entrada	c0w	el billete	el boleto	billete → boleto	A
+T	a2:383	la entrada	c0m	biļete (braucienam); banknote	biļete (braucienam vai pasākumam)	billete → boleto	A
+E	a2:383	la entrada	c0e	He comprado un billete de tren.	He comprado un boleto de tren.	billete → boleto	A
+T	a2:383	la entrada	t0	Kinoteātrī comprar la entrada ir pirkt biļeti, bet esperar en la entrada — gaidīt pie ieejas.	Kinoteātrī comprar un boleto ir pirkt biļeti, bet esperar en la entrada — gaidīt pie ieejas.	entrada (biļete) → boleto	A
+T	a2:383	la entrada	t1	Visām nozīmēm kopīga ir doma „sākums”: ieeja ēkā, maltītes sākums, pirmā nauda.	Abām nozīmēm kopīga ir doma „sākums”: ieeja ēkā un maltītes sākums.	entrada (biļete) → boleto	A
+T	a2:383	la entrada	i0	Vilciena, autobusa vai lidmašīnas biļete ir el billete, nevis la entrada.	Biļete ir el boleto, nevis la entrada: un boleto de avión, un boleto de cine.	billete, entrada → boleto	A
+E	a2:410	estrecho	c1e	Mi habitación es pequeña.	Mi cuarto es pequeño.	habitación → cuarto	B

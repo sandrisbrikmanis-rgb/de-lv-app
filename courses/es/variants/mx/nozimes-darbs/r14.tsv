@@ -1,0 +1,178 @@
+V	b2:2292	pitar	virsraksts	Svilpt • Taurēt • Labi iet	Svilpt • Taurēt	pitar (labi iet) → irle bien	A
+F	b2:2292	pitar	x1	pitar un penalti	pitar un penal	penalti → penal	B
+T	b2:2292	pitar	x2	Sarunvalodā par lietu vai darījumu pitar nozīmē labi iet, darboties: el negocio pita.	Par mašīnu bieži saka arī tocar el claxon — taurēt.	pitar (labi iet) → irle bien; pitar (coche) → tocar el claxon	A
+N	b2:2292	pitar	e2	El nuevo bar pita muy bien. = Jaunajam bāram iet ļoti labi.	El taxi pitó dos veces. = Taksometrs divreiz uztaurēja.	pitar (labi iet) → irle bien	A
+N	b2:2292	pitar	e4	El público pitó al portero. = Publika vārtsargu izsvilpa.	El policía pitó y todos pararon. = Policists nosvilpa, un visi apstājās.	pitar (izsvilpt) → abuchear	B
+E	b2:2292	pitar	c0e	Mi padre silba en la ducha.	Mi padre silba en la regadera.	ducha → regadera	A
+E	b2:2292	pitar	c1w	el pito	el silbato	pito → silbato	A
+E	b2:2292	pitar	c1e	El entrenador tiene un pito.	El entrenador tiene un silbato.	pito → silbato	A
+E	b2:2292	pitar	c2e	El ascensor no funciona.	El elevador no funciona.	ascensor → elevador	A
+T	b2:2292	pitar	t0	Tiesnesis svilpj, šoferis taurē, bet par biznesu vai plānu pita nozīmē, ka tam labi iet.	Skaties, kas ir darītājs: tiesnesis svilpj, bet šoferis taurē.	pitar (labi iet) → irle bien	A
+T	b2:2292	pitar	t1	Salir pitando nozīmē ļoti steidzīgi aizskriet: Me voy pitando.	Uztaurēt kādam ir pitarle a alguien: El taxi me pitó. — Taksometrs man uztaurēja.	salir pitando → salir disparado	A
+F	b2:2292	pitar	i1	Me pitan los oídos	Me zumban los oídos	pitar los oídos → zumbar los oídos	B
+V	b2:2395	el/la teniente	virsraksts	Leitnants • Mēra vietnieks • Pakurls	Leitnants • Pakurls	teniente de alcalde → Meksikā tāda amata nosaukuma nav	A
+T	b2:2395	el/la teniente	x0	Galvenā doma: teniente ir leitnants armijā, bet frāzē teniente de alcalde — mēra vietnieks.	Galvenā doma: teniente ir leitnants armijā vai policijā.	teniente de alcalde → Meksikā tāda amata nosaukuma nav	A
+N	b2:2395	el/la teniente	e1	La teniente de alcalde abrió la feria. = Mēra vietniece atklāja gadatirgu.	La teniente habló con los soldados. = Leitnante runāja ar karavīriem.	teniente de alcalde → Meksikā tāda amata nosaukuma nav	A
+E	b2:2395	el/la teniente	c2w	el alcalde	el presidente municipal	alcalde → presidente municipal	B
+E	b2:2395	el/la teniente	c2e	El alcalde vive en mi calle.	El presidente municipal vive en mi calle.	alcalde → presidente municipal	B
+T	b2:2395	el/la teniente	t0	Armijā tas ir leitnants, ar de alcalde — mēra vietnieks, ar estar — pakurls.	Armijā un policijā tas ir leitnants, bet ar estar — pakurls.	teniente de alcalde → Meksikā tāda amata nosaukuma nav	A
+T	b2:2395	el/la teniente	t1	Vārds burtiski nozīmē „kas tur” (cita vietu), tāpēc arī vietnieks.	Vārds burtiski nozīmē „kas tur” (cita vietu), tāpēc el lugarteniente ir vietnieks.	teniente de alcalde → Meksikā tāda amata nosaukuma nav	A
+Z	b2:2558	la combinación	kartīte	Kombinācija • Apakškleita		combinación (apakškleita) → fondo; paliek tikai „kombinācija”	A
+Z	b2:2562	notable	kartīte	Ievērojams • Atzīme „labi”		notable (atzīme) → ocho; Meksikā atzīmes ir skaitļi, paliek tikai „ievērojams”	A
+T	b2:2819	la chinche	x1	Spānijā piespraudi parasti sauc la chincheta, bet la chinche šajā nozīmē dzird retāk.	Piespraudi parasti sauc tieši la chinche; tas ir ikdienas vārds.	chincheta → chinche	A
+N	b2:2819	la chinche	c0	la chincheta = piespraude = Necesito una chincheta para esta foto. – Man vajag piespraudi šai fotogrāfijai.	el clip = saspraude = Necesito un clip para estas hojas. – Man vajag saspraudi šīm lapām.	chincheta → chinche	A
+T	b2:2819	la chinche	t1	Spānijā veikalā, meklējot piespraudes, prasi chinchetas — tā tevi noteikti sapratīs.	Veikalā, meklējot piespraudes, prasi una caja de chinches — kārbiņu piespraužu.	chincheta → chinche	A
+E	c1:56	tachar	e3	Siempre me tachan de vago.	Siempre me tachan de flojo.	vago → flojo	B
+E	c1:56	tachar	c0e	Borra la pizarra, por favor.	Borra el pizarrón, por favor.	pizarra → pizarrón	B
+E	c1:184	el concurso	c0w	la competición	la competencia	competición → competencia	A
+E	c1:184	el concurso	c0e	La competición de natación es mañana.	La competencia de natación es mañana.	competición → competencia	A
+F	c1:184	el concurso	t0	presentador	conductor	presentador → conductor	B
+F	c1:184	el concurso	t1	concurso de acreedores	concurso mercantil	concurso de acreedores → concurso mercantil	A
+F	c1:184	el concurso	i0	la competición	la competencia	la competición → la competencia	A
+E	c2:1	frustrar	c2w	estropear	arruinar	estropear → arruinar	B
+E	c2:1	frustrar	c2e	La lluvia estropeó la fiesta.	La lluvia arruinó la fiesta.	estropear → arruinar	B
+E	a1:63	el coche	e3	El coche restaurante está al final del tren.	El coche comedor está al final del tren.	coche restaurante → coche comedor	B
+E	a1:63	el coche	e4	¿Dónde has aparcado el coche?	¿Dónde has estacionado el coche?	aparcar → estacionar	A
+F	a1:63	el coche	t0	billete	boleto	billete → boleto	A
+F	a1:63	el coche	t0	aparcar	estacionar	aparcar → estacionar	A
+F	a1:63	el coche	t0	conducir	manejar	conducir → manejar	A
+F	a1:63	el coche	t1	el coche cama	el coche dormitorio	el coche cama → el coche dormitorio	B
+E	a1:288	bonito	e4	Hoy comemos bonito con tomate.	Hoy comemos bonito con jitomate.	tomate → jitomate	A
+F	a1:318	venir	x2	venimos, venís, vienen	venimos, vienen	vosotros → ustedes	A
+T	a1:410	el mediodía	t1	Spānijā pusdienas ēd vēlu, tāpēc mediodía sarunā bieži ilgst līdz diviem vai trijiem.	Pusdienas ēd vēlu, bieži ap diviem vai trijiem, bet mediodía parasti ir ap pulksten divpadsmitiem.	Spānijas dienas ritms → Meksikas dienas ritms	B
+F	a1:542	estar	x2	estamos, estáis, están	estamos, están	vosotros → ustedes	A
+E	a2:41	práctico	e1	Este bolso es muy práctico para viajar.	Esta bolsa es muy práctica para viajar.	bolso → bolsa	A
+E	a2:41	práctico	e4	Los zapatos sin cordones son muy prácticos.	Los zapatos sin agujetas son muy prácticos.	cordón → agujeta	A
+F	a2:49	vestir	x2	vestimos, vestís, visten	vestimos, visten	vosotros → ustedes	A
+E	a2:49	vestir	e3	Los camareros visten camisa blanca.	Los meseros visten camisa blanca.	camarero → mesero	A
+V	a2:127	la tirada	virsraksts	Tirāža • Metiens	Metiens • Nodoms	tirada (tirāža) → tiraje	A
+T	a2:127	la tirada	x0	Galvenā doma: tirada ir tirāža, tas ir, cik eksemplāru iespiež, un spēlē tā ir metiens.	Galvenā doma: tirada spēlē ir metiens, bet sarunvalodā arī nodoms — tas, ko kāds grib panākt.	tirada (tirāža) → tiraje	A
+T	a2:127	la tirada	x1	Vārds nāk no tirar — mest; šis darbības vārds var nozīmēt arī „iespiest”.	Vārds nāk no tirar — mest. Par nodomu saka la tirada es… vai mi tirada es…	tirada (tirāža) → tiraje	A
+T	a2:127	la tirada	x2	Frāze de una tirada nozīmē „vienā rāvienā”, bez apstāšanās.	Grāmatas vai avīzes tirāža ir cits vārds: el tiraje.	tirada (tirāža) → tiraje	A
+N	a2:127	la tirada	e0	Es el periódico de mayor tirada del país. = Tas ir laikraksts ar vislielāko tirāžu valstī.	La tirada es terminar antes del viernes. = Nodoms ir pabeigt līdz piektdienai.	tirada (tirāža) → tiraje	A
+N	a2:127	la tirada	e2	La tirada del libro fue de mil ejemplares. = Grāmatas tirāža bija tūkstoš eksemplāru.	Su tirada es abrir un restaurante. = Viņa nodoms ir atvērt restorānu.	tirada (tirāža) → tiraje	A
+T	a2:127	la tirada	t0	Pie grāmatām un avīzēm tā ir tirāža, pie kauliņiem un spēles galda — metiens.	Pie kauliņiem un spēles galda tas ir metiens, bet, ja aiz tirada es seko darbības vārds, — nodoms.	tirada (tirāža) → tiraje	A
+T	a2:127	la tirada	t1	Piemērs frāzei: Leí el libro de una tirada. — Es izlasīju grāmatu vienā rāvienā.	„Vienā rāvienā” ir de un tirón: Leí el libro de un tirón. — Es izlasīju grāmatu vienā rāvienā.	de una tirada → de un tirón	B
+T	a2:127	la tirada	i0	La edición ir izdevums, bet la tirada — eksemplāru skaits.	La edición ir izdevums, bet el tiraje — eksemplāru skaits.	tirada (tirāža) → tiraje	A
+E	a2:128	disolver	e4	El presidente quiere disolver las Cortes.	El presidente quiere disolver el Parlamento.	las Cortes → el Parlamento	A
+T	a2:149	gastar	t1	Gastar una broma nozīmē izjokot: Me gastaron una broma. — Mani izjokoja.	Nolietotas lietas apraksta ar gastado: unos zapatos gastados — nolietotas kurpes.	gastar una broma → hacer una broma	A
+V	a2:193	la cinta	virsraksts	Lente • Skrejceliņš • Transportieris	Lente • Līmlente • Filma	cinta (skrejceliņš, transportieris) → caminadora, banda	A
+T	a2:193	la cinta	x0	Galvenā doma: cinta ir lente — šaura, gara auduma, papīra vai plastmasas strēmele.	Galvenā doma: cinta ir lente — šaura, gara strēmele, visbiežāk līmlente vai mērlente.	cinta (skrejceliņš, transportieris) → caminadora, banda	A
+T	a2:193	la cinta	x1	Sporta zālē la cinta ir skrejceliņš, bet lidostā vai rūpnīcā — transportieris, kustīga lente mantām.	Ziņās un rakstos par kino la cinta ir arī filma.	cinta (skrejceliņš, transportieris) → caminadora, banda	A
+T	a2:193	la cinta	x2	Pilnie nosaukumi ir la cinta de correr (skrejceliņš) un la cinta transportadora (transportieris).	Skrejceliņš ir la caminadora, transportieris — la banda, bet auduma lente dāvanai vai matiem — el listón.	cinta (skrejceliņš, transportieris) → caminadora, banda	A
+N	a2:193	la cinta	e0	El regalo lleva una cinta roja. = Dāvanai apsieta sarkana lente.	Pásame la cinta métrica, por favor. = Lūdzu, padod man mērlenti.	cinta (dāvanai) → listón	A
+N	a2:193	la cinta	e1	Corro media hora en la cinta del gimnasio. = Es pusstundu skrienu uz sporta zāles skrejceliņa.	La cinta ganó un premio en Cannes. = Filma ieguva balvu Kannās.	cinta (skrejceliņš) → caminadora	A
+N	a2:193	la cinta	e2	Las maletas salen por la cinta número tres. = Koferi izbrauc pa trešo transportieri.	La cinta dura dos horas. = Filma ilgst divas stundas.	cinta (transportieris) → banda	A
+N	a2:193	la cinta	e4	Se ha parado la cinta de la caja del supermercado. = Lielveikala kasē ir apstājies transportieris.	Pega el cartel con cinta. = Pielīmē plakātu ar līmlenti.	cinta (transportieris) → banda	A
+E	a2:193	la cinta	c0e	Ata la caja con una cuerda.	Amarra la caja con una cuerda.	atar → amarrar	B
+E	a2:193	la cinta	c2w	el lazo	el moño	lazo → moño	A
+T	a2:193	la cinta	c2m	bante; cilpa	bante	lazo → moño	A
+E	a2:193	la cinta	c2e	Lleva un lazo en el pelo.	Lleva un moño en el pelo.	lazo → moño	A
+T	a2:193	la cinta	t0	Pie dāvanas un matiem tā ir lente, pie correr un gimnasio — skrejceliņš, pie maletas un caja — transportieris.	Pie caja un pegar tā ir līmlente, ar métrica — mērlente, ar premio, actor vai director — filma.	cinta (skrejceliņš, transportieris) → caminadora, banda	A
+T	a2:193	la cinta	i1	Sarunā līmlenti Spānijā bieži sauc el celo.	Sarunā līmlenti bieži sauc arī el diurex.	celo → diurex	A
+E	a2:221	conservar	c0e	Guarda la leche en la nevera.	Guarda la leche en el refrigerador.	nevera → refrigerador	B
+E	a2:276	prestar	c1w	devolver	regresar	devolver → regresar	B
+E	a2:276	prestar	c1e	Mañana te devuelvo el libro.	Mañana te regreso el libro.	devolver → regresar	B
+E	a2:276	prestar	c2w	alquilar	rentar	alquilar → rentar	B
+E	a2:276	prestar	c2e	Alquilamos un coche.	Rentamos un coche.	alquilar → rentar	B
+V	a2:418	enterarse	virsraksts	Uzzināt • Pamanīt • Saprast	Uzzināt • Pamanīt	enterarse (saprast) → entender	B
+T	a2:418	enterarse	x1	Noliegumā tas bieži ir pamanīt vai saprast: No me entero de nada. — Es neko nesaprotu.	Noliegumā tas bieži ir pamanīt: Ni me enteré. — Es pat nepamanīju.	enterarse (saprast) → entender	B
+N	a2:418	enterarse	e2	Hablan tan rápido que no me entero de nada. = Viņi runā tik ātri, ka es neko nesaprotu.	Estaba leyendo y no me enteré de que llegaste. = Es lasīju un nepamanīju, ka tu atnāci.	enterarse (saprast) → entender	B
+T	a2:418	enterarse	t0	Ar vārdiem noticia, boda vai por la radio tas ir uzzināt, ar de nada — parasti pamanīt vai saprast.	Ar vārdiem noticia, boda vai por la radio tas ir uzzināt, noliegumā ar no vai ni — bieži pamanīt.	enterarse (saprast) → entender	B
+T	a2:418	enterarse	t1	Sarunā ¿Te enteras? nozīmē „Vai saproti?”, un tas var skanēt asi.	Jaunumu sarunā bieži sāk ar jautājumu ¿Ya te enteraste? — Vai tu jau dzirdēji?	¿Te enteras? → ¿Entiendes?	B
+E	a2:579	recto	e0	Siga todo recto y luego a la derecha.	Siga derecho y luego a la derecha.	todo recto → derecho	A
+F	a2:579	recto	x2	todo recto	derecho	todo recto → derecho	A
+F	a2:579	recto	i0	todo recto	derecho	todo recto → derecho	A
+T	a2:782	apenas	t1	Sarunā tiklīdz Spānijā biežāk ir en cuanto.	Sarunā tiklīdz bieži ir arī en cuanto.	frāze par Spāniju → Meksikas lietojums	B
+T	a2:782	apenas	i1	„Es tikko paēdu” ir Acabo de comer, nevis „Apenas como”.	Ar pagātni apenas bieži nozīmē arī „tikko”: Apenas llegué. — Es tikko atnācu.	acabar de → apenas (tikko)	A
+F	a2:883	lucir	x2	lucimos, lucís, lucen	lucimos, lucen	vosotros → ustedes	A
+E	a2:883	lucir	c1e	Lleva una chaqueta gris.	Lleva una chamarra gris.	chaqueta → chamarra	A
+F	a2:936	medir	x2	medimos, medís, miden	medimos, miden	vosotros → ustedes	A
+T	a2:1118	la rueda	x0	Galvenā doma: rueda ir ritenis mašīnai, velosipēdam vai koferim.	Galvenā doma: rueda ir ritenis velosipēdam, koferim vai ratiņiem.	rueda (coche) → llanta	A
+N	a2:1118	la rueda	e0	Hay que cambiar la rueda. = Jānomaina ritenis.	Hay que cambiar la rueda de la bici. = Velosipēdam jānomaina ritenis.	rueda (coche) → llanta	A
+N	a2:1118	la rueda	e4	¿Llevas rueda de repuesto? = Vai tev ir līdzi rezerves ritenis?	El carrito perdió una rueda. = Ratiņiem nokrita viens ritenis.	rueda de repuesto → llanta de refacción	A
+E	a2:1118	la rueda	c0w	el neumático	la llanta	neumático → llanta	A
+T	a2:1118	la rueda	c0m	riepa	riepa; mašīnas ritenis	neumático, rueda (coche) → llanta	A
+E	a2:1118	la rueda	c0e	Los neumáticos están viejos.	Las llantas están viejas.	neumático → llanta	A
+T	a2:1118	la rueda	t0	Pie mašīnas un velosipēda tas ir ritenis, pie merluza vai piña — šķēle.	Pie velosipēda un kofera tas ir ritenis, pie merluza vai piña — šķēle.	rueda (coche) → llanta	A
+T	a2:1118	la rueda	i1	Maizes šķēle ir la rebanada, siera vai šķiņķa šķēle — la loncha, nevis la rueda.	Maizes, siera vai šķiņķa šķēle ir la rebanada, nevis la rueda.	loncha → rebanada	B
+V	a2:1179	remover	virsraksts	Maisīt • Novākt	Novākt • Atcelt no amata	remover (maisīt) → revolver	A
+T	a2:1179	remover	x0	Galvenā doma: remover nozīmē maisīt zupu, kafiju vai mērci.	Galvenā doma: remover nozīmē novākt to, kas traucē: remover obstáculos — novākt šķēršļus.	remover (maisīt) → revolver	A
+T	a2:1179	remover	x1	Formālā valodā tas ir arī novākt to, kas traucē: remover obstáculos — novākt šķēršļus.	Par cilvēku tas ir atcelt no amata: remover a alguien de su cargo.	remover (maisīt) → revolver	A
+F	a2:1179	remover	x2	removemos, removéis, remueven	removemos, remueven	vosotros → ustedes	A
+N	a2:1179	remover	e0	Remueve el café con la cucharilla. = Apmaisi kafiju ar karotīti.	Removieron al director de su cargo. = Direktoru atcēla no amata.	remover (maisīt) → revolver	A
+N	a2:1179	remover	e2	Remuevo la salsa para que no se pegue. = Es maisu mērci, lai tā nepiedeg.	El presidente removió a dos ministros. = Prezidents atcēla no amata divus ministrus.	remover (maisīt) → revolver	A
+E	a2:1179	remover	e3	El nuevo alcalde quiere remover todos los obstáculos.	El nuevo presidente municipal quiere remover todos los obstáculos.	alcalde → presidente municipal	B
+N	a2:1179	remover	e4	Hay que remover la sopa de vez en cuando. = Zupa laiku pa laikam jāapmaisa.	Hay que remover la nieve de la entrada. = Jānovāc sniegs no ieejas.	remover (maisīt) → revolver	A
+N	a2:1179	remover	c0	mezclar = sajaukt = Mezcla la harina con el azúcar. – Sajauc miltus ar cukuru.	revolver = maisīt = Revuelve la sopa de vez en cuando. – Laiku pa laikam apmaisi zupu.	remover (maisīt) → revolver	A
+T	a2:1179	remover	t0	Ja teikumā ir ēdiens vai karote, tas ir maisīt, ja šķērslis vai akmeņi — novākt.	Ja papildinātājs ir šķērslis vai akmeņi, tas ir novākt, ja cilvēks un cargo — atcelt no amata.	remover (maisīt) → revolver	A
+F	a2:1179	remover	i1	Quita la chaqueta de la silla	Quita la chamarra de la silla	chaqueta → chamarra	A
+Z	a2:1305	despedirse	kartīte	Atvadīties • Uzteikt darbu		despedirse del trabajo → renunciar; paliek tikai „atvadīties”	A
+F	a2:1323	en cuanto	x2	me ducho	me baño	me ducho → me baño	A
+E	a2:1326	mientras	e1	Voy a ducharme; mientras, pon la mesa.	Voy a bañarme; mientras, pon la mesa.	ducharse → bañarse	A
+F	a2:1329	sino	x2	lo alquilé	lo renté	lo alquilé → lo renté	B
+E	a2:1329	sino	c1e	Si no vienes, me enfado.	Si no vienes, me enojo.	enfadarse → enojarse	A
+E	a2:1481	practicar	c1e	Juego al tenis con mi padre.	Juego tenis con mi padre.	jugar al tenis → jugar tenis	B
+F	a2:1481	practicar	i1	jugar a: Juego al fútbol	jugar: Juego futbol	jugar al fútbol → jugar futbol	B
+E	b1:18	cultivar	e0	Mi abuelo cultiva tomates en su huerto.	Mi abuelo cultiva jitomates en su huerto.	tomate → jitomate	A
+E	b1:60	depositar	e0	Depositen las bandejas junto a la puerta.	Depositen las charolas junto a la puerta.	bandeja → charola	A
+N	b1:60	depositar	c1	ingresar = iemaksāt (kontā) = He ingresado el dinero en el banco. – Esmu iemaksājis naudu bankā.	transferir = pārskaitīt = Te transfiero el dinero hoy. – Es tev šodien pārskaitīšu naudu.	ingresar → depositar (sakrīt ar galveno vārdu)	B
+T	b1:60	depositar	i1	El depósito ir gan noguldījums, gan tvertne: llenar el depósito — piepildīt degvielas bāku.	El depósito ir noguldījums vai iemaksa kontā, bet degvielas bāka ir el tanque: llenar el tanque.	depósito (bāka) → tanque	A
+V	b1:157	la instancia	virsraksts	Iesniegums • Instance	Instance • Iestāde	instancia (iesniegums) → solicitud	A
+T	b1:157	la instancia	x0	Galvenā doma: instancia Spānijā ir oficiāls rakstisks iesniegums iestādei.	Galvenā doma: instancia ir instance — pakāpe, kurā tiesa izskata lietu.	instancia (iesniegums) → solicitud	A
+T	b1:157	la instancia	x1	Tiesā un pārvaldē tā ir instance: primera instancia — pirmā instance.	Tā sauc arī iestādi: las instancias correspondientes — atbildīgās iestādes.	instancia (iesniegums) → solicitud	A
+T	b1:157	la instancia	x2	Iesniegt iesniegumu ir presentar una instancia.	Pirmā instance ir primera instancia, pēdējā — última instancia.	instancia (iesniegums) → solicitud	A
+N	b1:157	la instancia	e0	Hay que presentar una instancia en el ayuntamiento. = Pašvaldībā jāiesniedz iesniegums.	Hay que acudir a la instancia correspondiente. = Jāvēršas atbildīgajā iestādē.	instancia (iesniegums) → solicitud	A
+N	b1:157	la instancia	e2	Rellene la instancia con letra clara. = Aizpildiet iesniegumu salasāmā rokrakstā.	Varias instancias de gobierno participan en el proyecto. = Projektā piedalās vairākas valsts iestādes.	instancia (iesniegums) → solicitud	A
+N	b1:157	la instancia	e4	La instancia debe llevar su firma. = Uz iesnieguma jābūt jūsu parakstam.	La instancia federal va a revisar el caso. = Federālā iestāde izskatīs lietu.	instancia (iesniegums) → solicitud	A
+T	b1:157	la instancia	t0	Ar presentar vai rellenar tas ir iesniegums, ar primera, segunda vai última parasti — instance.	Ar primera, segunda vai última tā parasti ir instance, ar correspondiente, federal vai de gobierno — iestāde.	instancia (iesniegums) → solicitud	A
+T	b1:157	la instancia	i0	Pieteikums darbam vai stipendijai parasti ir la solicitud.	Iesniegums vai pieteikums ir la solicitud, nevis la instancia.	instancia (iesniegums) → solicitud	A
+T	b1:157	la instancia	i1	Tukša veidlapa ir el formulario; la instancia ir pats lūgums iestādei.	Veidlapa, ko aizpilda iestādē, ir el formulario.	instancia (iesniegums) → solicitud	A
+E	b1:209	la perspectiva	c1e	La habitación tiene vistas al mar.	El cuarto tiene vista al mar.	habitación → cuarto	B
+F	b1:443	la pantalla	x2	la pantalla del móvil	la pantalla del celular	móvil → celular	A
+E	b1:443	la pantalla	e0	Se me ha roto la pantalla del móvil.	Se me ha roto la pantalla del celular.	móvil → celular	A
+E	b1:443	la pantalla	c1w	la bombilla	el foco	bombilla → foco	A
+E	b1:443	la pantalla	c1e	La bombilla está fundida.	El foco está fundido.	bombilla → foco	A
+F	b1:443	la pantalla	t0	móvil	celular	móvil → celular	A
+F	b1:443	la pantalla	t0	ordenador	computadora	ordenador → computadora	A
+F	b1:495	quebrar	x2	quebramos, quebráis, quiebran	quebramos, quiebran	vosotros → ustedes	A
+T	b1:495	quebrar	i0	Spānijā ikdienā roku vai glāzi „lauž” ar romper: Me he roto el brazo; quebrar skan literāri.	Ikdienā par plīsušu vai salauztu lietu saka gan romper, gan quebrar: Se quebró el vaso. — Glāze saplīsa.	quebrar (literārs) → quebrar (ikdienas vārds)	A
+F	b1:625	atravesar	x2	atravesamos, atravesáis, atraviesan	atravesamos, atraviesan	vosotros → ustedes	A
+F	b1:701	la apuesta	i1	el tipo de interés	la tasa de interés	el tipo de interés → la tasa de interés	A
+E	b1:715	distribuir	c1e	Divide la tarta en ocho partes.	Divide el pastel en ocho partes.	tarta → pastel	A
+E	b1:744	sensible	e1	Hay una mejora sensible en sus notas.	Hay una mejora sensible en sus calificaciones.	notas → calificaciones	B
+E	b1:744	sensible	e3	Este invierno notamos una subida sensible de los precios.	Este invierno notamos un aumento sensible de los precios.	subida → aumento	B
+F	b1:744	sensible	t0	subida	aumento	subida → aumento	B
+E	b1:1115	la reja	c0w	la valla	la cerca	valla → cerca	B
+E	b1:1115	la reja	c0e	El perro saltó la valla.	El perro saltó la cerca.	valla → cerca	B
+E	b1:1998	sobrio	e0	No conduzcas si no estás sobrio.	No manejes si no estás sobrio.	conducir → manejar	A
+E	b1:1998	sobrio	e2	El salón tiene una decoración sobria.	La sala tiene una decoración sobria.	salón → sala	A
+E	b1:2483	untar	e0	Unta la tostada con mermelada.	Unta el pan tostado con mermelada.	tostada → pan tostado	A
+T	b1:2553	hincharse	x2	Bez se hinchar nozīmē piepūst: hinchar un globo.	Piepūst balonu ikdienā ir inflar un globo, nevis hinchar.	hinchar un globo → inflar un globo	B
+E	b1:2553	hincharse	e4	La picadura se hinchó enseguida.	El piquete se hinchó enseguida.	picadura → piquete	B
+E	b1:2767	tropezar	e2	Mira al suelo o vas a tropezar.	Mira al piso o vas a tropezar.	suelo → piso	B
+E	b1:2767	tropezar	e3	El camarero tropezó con una silla.	El mesero tropezó con una silla.	camarero → mesero	A
+E	b1:2767	tropezar	c2w	quedar con	quedar de verse con	quedar con → quedar de verse con	A
+E	b1:2767	tropezar	c2e	He quedado con Luis a las seis.	He quedado de verme con Luis a las seis.	quedar con → quedar de verse con	A
+F	b1:2767	tropezar	i1	quedar con	quedar de verse con	quedar con → quedar de verse con	A
+F	b1:2893	el tono	t0	móvil	celular	móvil → celular	A
+F	b1:2903	confiar	x2	bet confiamos, confiáis	bet confiamos	vosotros → ustedes	A
+F	b1:3148	demostrar	x2	demostramos, demostráis, demuestran	demostramos, demuestran	vosotros → ustedes	A
+T	b1:3273	vacilar	x1	Spānijas sarunvalodā vacilar a alguien ir ķircināt vai āzēt kādu.	Sarunvalodā vacilar a alguien ir ķircināt vai āzēt kādu.	frāze par Spāniju → lieto arī Meksikā	A
+E	b1:3426	borracho	e0	No conduzcas, estás borracho.	No manejes, estás borracho.	conducir → manejar	A
+E	b2:2097	destinar	e0	Destinan mucho dinero a la sanidad.	Destinan mucho dinero a la salud.	sanidad → salud	B
+E	b2:2097	destinar	e1	Lo destinaron a una comisaría de Málaga.	Lo destinaron a una estación de policía de Málaga.	comisaría → estación de policía	B
+E	a1:109	la carta	e2	Por la noche jugamos a las cartas.	En la noche jugamos a las cartas.	por la noche → en la noche	B
+Z	a1:349	la tienda	kartīte	Veikals • Telts		tienda (telts) → casa de campaña; paliek tikai „veikals”	A
+E	a2:791	la vela	e2	La tarta tiene diez velas.	El pastel tiene diez velas.	tarta → pastel	A
+E	a2:791	la vela	c1w	la bombilla	el foco	bombilla → foco	A
+E	a2:791	la vela	c1e	Hay que cambiar la bombilla.	Hay que cambiar el foco.	bombilla → foco	A
+N	a2:830	la cuenta	c0	la factura = rēķins (par pakalpojumu vai preci) = La factura de la luz es muy alta. – Elektrības rēķins ir ļoti liels.	la factura = rēķins (oficiāls, par pakalpojumu vai preci) = Necesito la factura del hotel. – Man vajag viesnīcas rēķinu.	factura de la luz → recibo de la luz	B
+T	a2:830	la cuenta	c2m	kvīts	kvīts; elektrības vai telefona rēķins	factura de la luz → recibo de la luz	B
+F	a2:830	la cuenta	i0	la factura	el recibo	factura de la luz → recibo de la luz	B
+E	a2:1363	la estación	c1e	La temporada de fútbol empieza en agosto.	La temporada de futbol empieza en agosto.	fútbol → futbol	A
+F	a2:1363	la estación	i0	la estación de autobuses	la central de autobuses	la estación de autobuses → la central de autobuses	B
+E	a2:1456	llevar	e0	El camarero lleva los platos a la mesa.	El mesero lleva los platos a la mesa.	camarero → mesero	A
+E	a2:1456	llevar	e3	Mi abuelo lleva gafas.	Mi abuelo lleva lentes.	gafas → lentes	A
+E	a2:1456	llevar	c2w	coger	agarrar	coger → agarrar	A
+E	a2:1456	llevar	c2e	Coge las llaves.	Agarra las llaves.	coger → agarrar	A

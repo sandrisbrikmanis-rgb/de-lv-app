@@ -1,0 +1,165 @@
+E	b1:1293	el patio	e1	Tenemos entradas en el patio de butacas.	Tenemos boletos en el patio de butacas.	entrada → boleto	A
+E	b1:1321	el gallinero	e1	Compramos entradas de gallinero porque son baratas.	Compramos boletos de gallinero porque son baratas.	entrada → boleto	A
+E	b1:1321	el gallinero	c2e	El piso tiene balcón.	El departamento tiene balcón.	piso → departamento	A
+F	b1:1324	la vaina	x1	la vaina del guisante	la vaina del chícharo	guisante → chícharo	A
+E	b1:1324	la vaina	e0	Hay seis guisantes en la vaina.	Hay seis chícharos en la vaina.	guisante → chícharo	A
+E	b1:1324	la vaina	c1w	la judía verde	el ejote	judía verde → ejote	A
+E	b1:1324	la vaina	c1e	De primero hay judías verdes.	De primero hay ejotes.	judía verde → ejote	A
+E	b1:1330	la barrera	e0	La barrera del aparcamiento no sube.	La barrera del estacionamiento no sube.	aparcamiento → estacionamiento	A
+E	b1:1330	la barrera	c1w	la valla	la cerca	valla → cerca	B
+E	b1:1330	la barrera	c1e	El perro saltó la valla.	El perro saltó la cerca.	valla → cerca	B
+F	b1:1330	la barrera	i0	la valla	la cerca	valla → cerca	B
+F	b1:1456	la campaña	x2	tienda de campaña	casa de campaña	tienda de campaña → casa de campaña	A
+V	b1:1466	el despacho	virsraksts	Birojs • Nosūtīšana • Tirgotava	Birojs • Nosūtīšana	despacho de pan → expendio de pan, panadería	A
+T	b1:1466	el despacho	x0	Galvenā doma: despacho ir birojs — viena cilvēka darba telpa, bet tirdzniecībā arī preču nosūtīšana vai maza tirgotava.	Galvenā doma: despacho ir birojs — viena cilvēka darba telpa, bet tirdzniecībā arī preču nosūtīšana.	despacho de pan → expendio de pan, panadería	A
+T	b1:1466	el despacho	x2	Tirgotavu pazīst pēc de un preces: un despacho de pan — maizes tirgotava.	Par despacho sauc arī advokātu biroju: un despacho de abogados.	despacho de pan → expendio de pan, panadería	A
+E	b1:1466	el despacho	e1	El despacho de los paquetes se hace por la mañana.	El despacho de los paquetes se hace en la mañana.	por la mañana → en la mañana	B
+N	b1:1466	el despacho	e2	En mi calle hay un despacho de pan.	Mi tío abrió un despacho de abogados. = Mans tēvocis atvēra advokātu biroju.	despacho de pan → expendio de pan, panadería	A
+T	b1:1466	el despacho	t0	Cilvēks un durvis — birojs, pakas un pasūtījumi — nosūtīšana, maize vai biļetes — tirgotava.	Cilvēks un durvis — birojs, pakas un pasūtījumi — nosūtīšana.	despacho de pan → expendio de pan, panadería	A
+E	b1:1491	la cuña	e3	Entre las noticias ponen dos cuñas publicitarias.	Entre las noticias pasan dos cuñas publicitarias.	poner (radio) → pasar	B
+E	b1:1529	quisquilloso	e3	Está quisquilloso y se enfada por todo.	Está quisquilloso y se enoja por todo.	enfadar → enojar	A
+E	b1:1627	el crédito	e0	Pedimos un crédito para comprar el piso.	Pedimos un crédito para comprar el departamento.	piso → departamento	A
+T	b1:1634	el cruce	x2	Gājēju pāreja var būt el cruce de peatones, bet Spānijā biežāk saka el paso de peatones.	Gājēju pāreja ir el cruce peatonal vai el paso peatonal.	paso de peatones → paso peatonal	B
+E	b1:1634	el cruce	c1w	la rotonda	la glorieta	rotonda → glorieta	B
+E	b1:1634	el cruce	c1e	En la rotonda, toma la segunda salida.	En la glorieta, toma la segunda salida.	rotonda → glorieta	B
+T	b1:1705	cojo	t1	Frāze a la pata coja nozīmē uz vienas kājas: saltar a la pata coja.	Frāze de cojito nozīmē uz vienas kājas: brincar de cojito.	a la pata coja → de cojito	A
+T	b1:1705	cojo	i0	Cojo ir arī darbības vārda coger forma: Cojo el autobús nozīmē „es braucu ar autobusu”, nevis „es kliboju”.	Cojo var būt arī lietvārds: el cojo ir klibs vīrietis, la coja — kliba sieviete.	coger → tomar	A
+E	b1:1723	el trapo	e0	El camarero pasa un trapo por la mesa.	El mesero pasa un trapo por la mesa.	camarero → mesero	A
+E	b1:1723	el trapo	e2	El trapo está sucio, coge otro.	El trapo está sucio, toma otro.	coger → tomar	A
+Z	b1:1728	el farol	kartīte	Laterna • Blefs		blefs: farol → blof, tirarse un farol → blofear; paliek tikai „laterna”	B
+T	b1:1757	la correa	x2	Biksēm la correa ir ādas josta, bet Spānijā par to biežāk saka el cinturón.	Biksēm la correa ir ādas josta, bet biežāk par to saka el cinturón.	norāde „Spānijā” → bez norādes	A
+E	b1:1757	la correa	c2e	Ata la caja con una cuerda.	Amarra la caja con una cuerda.	atar → amarrar	B
+E	b1:1759	el lienzo	c0e	El cuadro está en el salón.	El cuadro está en la sala.	salón → sala	A
+F	b1:1785	la licencia	x1	licencia de obras	licencia de construcción	licencia de obras → licencia de construcción	B
+E	b1:1785	la licencia	e4	El ayuntamiento da las licencias de obras.	El ayuntamiento da las licencias de construcción.	licencia de obras → licencia de construcción	B
+F	b1:1785	la licencia	t0	de obras	de construcción	licencia de obras → licencia de construcción	B
+E	b1:1785	la licencia	c2w	el carné de conducir	la licencia de manejo	carné de conducir → licencia de manejo	A
+E	b1:1785	la licencia	c2e	He sacado el carné de conducir.	He sacado la licencia de manejo.	carné de conducir → licencia de manejo	A
+T	b1:1785	la licencia	i1	Spānijā vadītāja apliecība ir el carné de conducir vai el permiso de conducir.	Vadītāja apliecība ir la licencia de manejo, sarunā bieži vienkārši la licencia.	carné de conducir → licencia de manejo	A
+T	b1:1793	la logia	i1	Dzīvokļa lodžiju Spānijā parasti sauc la terraza vai la galería.	Dzīvokļa lodžiju parasti sauc la terraza vai el balcón.	galería → balcón	B
+T	b1:1851	mate	t1	Skolēnu valodā las mates ir matemātika: Tengo examen de mates.	Skolēnu valodā mate ir matemātika: Tengo examen de mate.	las mates → mate	A
+E	b1:1854	el topo	e4	El topo ha hecho tres agujeros en el césped.	El topo ha hecho tres agujeros en el pasto.	césped → pasto	A
+E	b1:1854	el topo	c2e	El erizo sale por la noche.	El erizo sale en la noche.	por la noche → en la noche	B
+E	b1:1868	el rasgo	c1e	¿Qué características tiene este móvil?	¿Qué características tiene este celular?	móvil → celular	A
+T	b1:1996	la emergencia	i0	Slimnīcas neatliekamās palīdzības nodaļa Spānijā ir Urgencias, nevis „Emergencia”.	Slimnīcas neatliekamās palīdzības nodaļa ir Urgencias, nevis „Emergencia”.	norāde „Spānijā” → bez norādes	A
+F	b1:2231	arrebatar	x1	me arrebató el bolso	me arrebató la bolsa	bolso → bolsa	A
+E	b1:2231	arrebatar	e0	El ladrón le arrebató el bolso a la turista.	El ladrón le arrebató la bolsa a la turista.	bolso → bolsa	A
+F	b1:2231	arrebatar	i0	coger	tomar	coger → tomar	A
+E	b1:2265	madurar	e0	Los tomates maduran al sol.	Los jitomates maduran al sol.	tomate → jitomate	A
+E	b1:2280	encantador	c2e	La camarera fue muy amable.	La mesera fue muy amable.	camarera → mesera	A
+E	b1:2362	desplumar	e1	Lo desplumaron jugando al póquer.	Lo desplumaron jugando póquer.	jugar al póquer → jugar póquer	B
+E	b1:2362	desplumar	c0e	Pela las patatas, por favor.	Pela las papas, por favor.	patata → papa	A
+F	b1:2362	desplumar	i1	coger flores	cortar flores	coger → cortar	A
+F	b1:2414	la espuma	x1	la espuma de afeitar	la espuma para rasurar	afeitar → rasurar	B
+F	b1:2414	la espuma	i1	la gomaespuma	el hule espuma	gomaespuma → hule espuma	A
+E	b1:2460	arrastrar	e2	El soldado se arrastra por el suelo.	El soldado se arrastra por el piso.	suelo → piso	B
+E	b1:2460	arrastrar	c0w	tirar	jalar	tirar de → jalar	A
+T	b1:2460	arrastrar	c0m	vilkt; mest	vilkt	tirar de → jalar	A
+E	b1:2460	arrastrar	c0e	Tira de la cuerda.	Jala la cuerda.	tirar de → jalar	A
+F	b1:2460	arrastrar	i1	Tirar	Jale	tirar de → jalar	A
+E	b1:2474	escurrirse	e3	Mi tía se escurrió en el suelo mojado.	Mi tía se escurrió en el piso mojado.	suelo → piso	B
+E	b1:2474	escurrirse	c2e	Seca los platos con el paño.	Seca los platos con el trapo.	paño → trapo	B
+Z	b1:2536	el tirador	kartīte	Rokturis • Šāvējs		rokturis: tirador → jaladera; paliek tikai „šāvējs”	A
+E	b1:2567	bochornoso	e3	Es bochornoso gritar así a un camarero.	Es bochornoso gritar así a un mesero.	camarero → mesero	A
+E	b1:2567	bochornoso	c1e	Por la noche hace fresco.	En la noche hace fresco.	por la noche → en la noche	B
+E	b1:2607	suspirar	e4	Al ver la nota, suspiró de alivio.	Al ver la calificación, suspiró de alivio.	nota → calificación	B
+E	b1:2607	suspirar	c2w	echar de menos	extrañar	echar de menos → extrañar	A
+E	b1:2607	suspirar	c2e	Echo de menos a mis amigos.	Extraño a mis amigos.	echar de menos → extrañar	A
+F	b1:2607	suspirar	i0	te echo de menos	te extraño	echar de menos → extrañar	A
+Z	b1:2682	el/la especialista	kartīte	Speciālists • Kaskadieris		kaskadieris: especialista → doble de acción; paliek tikai „speciālists”	A
+E	b1:2697	brotar	c2e	No sale agua del grifo.	No sale agua de la llave.	grifo → llave	A
+F	b1:2697	brotar	t1	un brote de gripe	un brote de influenza	gripe → influenza	B
+E	b1:2731	clavar	c1w	pinchar	ponchar	pinchar → ponchar, rueda → llanta	A
+T	b1:2731	clavar	c1m	iedurt; pārdurt	pārdurt (riepu)	pinchar → ponchar, rueda → llanta	A
+E	b1:2731	clavar	c1e	La rueda está pinchada.	La llanta está ponchada.	pinchar → ponchar, rueda → llanta	A
+E	b1:2732	el alfiler	e2	Me he pinchado con un alfiler.	Me he picado con un alfiler.	pincharse → picarse	B
+E	b1:2732	el alfiler	e4	Se me ha caído un alfiler en la alfombra.	Se me ha caído un alfiler en el tapete.	alfombra → tapete	B
+E	b1:2732	el alfiler	c2w	el imperdible	el seguro	imperdible → seguro	A
+E	b1:2732	el alfiler	c2e	Cierra la bolsa con un imperdible.	Cierra la bolsa con un seguro.	imperdible → seguro	A
+V	b1:2858	el buzo	virsraksts	Nirējs • Kombinezons	Nirējs • Modrs, attapīgs	buzo (kombinezons) → overol; ponerse buzo = būt modram	A
+T	b1:2858	el buzo	x0	Galvenā doma: buzo ir nirējs, kas strādā vai peld zem ūdens, un dažviet arī darba kombinezons.	Galvenā doma: buzo ir nirējs, kas strādā vai peld zem ūdens, bet sarunvalodā — modrs, attapīgs cilvēks.	buzo (kombinezons) → overol; ponerse buzo = būt modram	A
+T	b1:2858	el buzo	x1	Nirēju atpazīsti pēc mar, barco vai agua, kombinezonu — pēc ponerse, llevar vai taller.	Nirēju atpazīsti pēc mar, barco vai agua, otru nozīmi — pēc estar vai ponerse: ponte buzo — esi modrs!	buzo (kombinezons) → overol; ponerse buzo = būt modram	A
+N	b1:2858	el buzo	e1	El mecánico lleva un buzo azul.	Ponte buzo, aquí hay muchos ladrones. = Esi modrs, te ir daudz zagļu!	buzo (kombinezons) → overol; ponerse buzo = būt modram	A
+N	b1:2858	el buzo	e3	Ponte el buzo antes de pintar la pared.	Hay que estar buzo para no perder el autobús. = Jābūt modram, lai nenokavētu autobusu.	buzo (kombinezons) → overol; ponerse buzo = būt modram	A
+N	b1:2858	el buzo	c0	el mono = kombinezons; pērtiķis = El pintor lleva un mono blanco. – Krāsotājam mugurā ir balts kombinezons.	atento = uzmanīgs = Es un alumno muy atento. – Viņš ir ļoti uzmanīgs skolnieks.	mono → overol; kombinezona nozīmes vairs nav	A
+T	b1:2858	el buzo	t0	Ja buzo kaut ko dara, tas ir cilvēks — nirējs, ja to velk mugurā, tas ir kombinezons.	Ja buzo strādā zem ūdens, tas ir nirējs, ja teikumā ir estar buzo vai ponerse buzo — modrs.	buzo (kombinezons) → overol; ponerse buzo = būt modram	A
+T	b1:2858	el buzo	t1	Atceries: nirējam arī ir īpašs tērps, tāpēc abas nozīmes viegli savienot.	Atceries: nirējam zem ūdens vienmēr jābūt modram, tāpēc abas nozīmes viegli savienot.	buzo (kombinezons) → overol; ponerse buzo = būt modram	A
+T	b1:2858	el buzo	i0	Lielākajā daļā Spānijas darba kombinezons ir el mono. El buzo to sauc tikai dažos apgabalos.	Otrā nozīme ir sarunvaloda. Neitrāli saki atento: Hay que estar atento.	buzo (kombinezons) → overol; ponerse buzo = būt modram	A
+V	b1:2868	la participación	virsraksts	Piedalīšanās • Daļa uzņēmumā • Loterijas biļetes daļa	Piedalīšanās • Daļa uzņēmumā	participación de lotería → cachito	A
+T	b1:2868	la participación	x2	Spānijā pirms Ziemassvētkiem pērk participaciones de lotería: tās ir biļetes daļas par nelielu summu.	Runājot par vēlēšanām, la participación ir vēlētāju aktivitāte: una participación alta.	participación de lotería → cachito	A
+N	b1:2868	la participación	e2	He comprado una participación de lotería en el bar.	Su participación en el debate fue muy interesante. = Viņas piedalīšanās debatēs bija ļoti interesanta.	participación de lotería → cachito	A
+T	b1:2868	la participación	t0	Ja ir concurso, elecciones vai debate, tā ir piedalīšanās, ja procenti — daļa uzņēmumā, ja lotería — biļetes daļa.	Ja ir concurso, elecciones vai debate, tā ir piedalīšanās, ja procenti — daļa uzņēmumā.	participación de lotería → cachito	A
+E	b1:2868	la participación	c2w	el billete	el boleto	billete → boleto	A
+T	b1:2868	la participación	c2m	biļete; banknote	biļete	billete → boleto	A
+E	b1:2868	la participación	c2e	El billete de tren cuesta diez euros.	El boleto de tren cuesta diez euros.	billete → boleto	A
+Z	b1:2942	la travesía	kartīte	Šķērsojums • Šķērsiela		šķērsiela: travesía → calle, callejón; paliek tikai „šķērsojums”	A
+Z	b1:3000	insuficiente	kartīte	Nepietiekams • Nesekmīga atzīme		nesekmīga atzīme: sacar un insuficiente → reprobar; paliek tikai „nepietiekams”	B
+E	b1:3113	atascar	e0	Los pelos han atascado la ducha.	Los pelos han atascado la regadera.	ducha → regadera	A
+E	b1:3113	atascar	e2	No tires papel, vas a atascar el váter.	No tires papel, vas a atascar el excusado.	váter → excusado	A
+E	b1:3113	atascar	e4	El ascensor está atascado entre dos pisos.	El elevador está atascado entre dos pisos.	ascensor → elevador	A
+E	b1:3113	atascar	c0w	el atasco	el embotellamiento	atasco → embotellamiento	B
+E	b1:3113	atascar	c0e	Hay un atasco en el centro.	Hay un embotellamiento en el centro.	atasco → embotellamiento	B
+E	b1:3113	atascar	c2e	El fontanero desatascó la cocina.	El plomero desatascó la cocina.	fontanero → plomero	B
+F	b1:3113	atascar	t0	atascar el váter	atascar el excusado	váter → excusado	A
+T	b1:3113	atascar	t1	Domā par el atasco: sastrēgumā ceļš ir aizsprostots un tu esi iestrēdzis.	Domā par sastrēgumu: ceļš ir aizsprostots, un tu esi iestrēdzis.	atasco → embotellamiento	B
+E	b1:3302	vano	c2e	La nevera está vacía.	El refrigerador está vacío.	nevera → refrigerador	B
+F	b1:3533	la comunicación	i1	el tráfico	el tránsito	tráfico → tránsito	B
+E	b2:15	el anexo	c1e	El edificio tiene ocho plantas.	El edificio tiene ocho pisos.	planta → piso	B
+E	b2:50	derivar	e3	La policía derivó el tráfico hacia otra calle.	La policía derivó el tránsito hacia otra calle.	tráfico → tránsito	B
+E	b2:117	acreditar	c1w	el carné	la licencia de manejo	carné de conducir → licencia de manejo	A
+T	b2:117	acreditar	c1m	apliecība	vadītāja apliecība	carné de conducir → licencia de manejo	A
+E	b2:117	acreditar	c1e	¿Llevas el carné de conducir?	¿Traes la licencia de manejo?	carné de conducir → licencia de manejo, llevar → traer	A
+E	b2:192	rescatar	e0	Los bomberos rescataron a un gato del tejado.	Los bomberos rescataron a un gato del techo.	tejado → techo	B
+E	b2:192	rescatar	e1	El técnico rescató las fotos del ordenador roto.	El técnico rescató las fotos de la computadora rota.	ordenador → computadora	A
+E	b2:195	reventar	e2	La rueda reventó en la autopista.	La llanta reventó en la autopista.	rueda → llanta	A
+Z	b2:258	hinchar	kartīte	Piepūst • Pārspīlēt • Pietūkt		piepūst, pārspīlēt: hinchar → inflar; paliek tikai „pietūkt”	A
+F	b2:304	incubar	x1	incubar una gripe	incubar una gripa	gripe → gripa	B
+E	b2:304	incubar	e3	Creo que estoy incubando una gripe.	Creo que estoy incubando una gripa.	gripe → gripa	B
+F	b2:304	incubar	t0	gripe	gripa	gripe → gripa	B
+E	b2:374	desmentir	c2e	El hotel confirmó la reserva.	El hotel confirmó la reservación.	reserva → reservación	B
+E	b2:436	el rodaje	c0e	El montaje del vídeo es difícil.	El montaje del video es difícil.	vídeo → video	A
+V	b2:483	calar	virsraksts	Izmērcēt • Redzēt cauri • Iesakņoties • Noslāpt	Izmērcēt • Redzēt cauri • Iesakņoties	calarse (motors) → apagarse	A
+T	b2:483	calar	x2	Par motoru saka calarse: se me ha calado el coche — man noslāpa mašīna.	Par ideju vai vēstījumu saka calar en: calar en la gente — iesakņoties cilvēku prātos.	calarse (motors) → apagarse	A
+N	b2:483	calar	e3	Se me caló el coche en el semáforo.	La idea caló en todo el país. = Ideja iesakņojās visā valstī.	calarse (motors) → apagarse	A
+T	b2:483	calar	t0	Lietus — izmērcēt, cilvēks — redzēt cauri, ideja — iesakņoties, mašīna ar se — noslāpt.	Lietus — izmērcēt, cilvēks — redzēt cauri, ideja — iesakņoties.	calarse (motors) → apagarse	A
+E	b2:484	colar	e2	Se coló en el concierto sin entrada.	Se coló en el concierto sin boleto.	entrada → boleto	A
+E	b2:623	desplegar	c2e	Te muestro mi habitación.	Te muestro mi cuarto.	habitación → cuarto	B
+T	b2:969	la fianza	x0	Galvenā doma: fianza ir drošības nauda, ko iemaksā, īrējot dzīvokli vai mašīnu, un vēlāk saņem atpakaļ.	Galvenā doma: fianza ir drošības nauda, ko iemaksā, lai aizturēto atbrīvotu līdz tiesai.	fianza (īrējot) → depósito	A
+T	b2:969	la fianza	x1	Tiesā fianza ir drošības nauda, par kuru aizturēto atbrīvo līdz tiesai: en libertad bajo fianza.	Bieža frāze ir en libertad bajo fianza — brīvībā pret drošības naudu.	fianza (īrējot) → depósito	A
+N	b2:969	la fianza	e0	Pagamos dos meses de fianza por el piso.	Su familia pagó la fianza y salió de la cárcel. = Ģimene samaksāja drošības naudu, un viņš iznāca no cietuma.	fianza (īrējot) → depósito	A
+N	b2:969	la fianza	e3	¿Me devuelven la fianza al final?	¿De cuánto es la fianza? = Cik liela ir drošības nauda?	fianza (īrējot) → depósito	A
+E	b2:969	la fianza	c0w	el alquiler	la renta	alquiler → renta	B
+E	b2:969	la fianza	c0e	El alquiler sube cada año.	La renta sube cada año.	alquiler → renta	B
+E	b2:969	la fianza	c1e	El móvil tiene tres años de garantía.	El celular tiene tres años de garantía.	móvil → celular	A
+T	b2:969	la fianza	t0	Ja naudu iemaksā un saņem atpakaļ, tā ir drošības nauda, ja paraksta par citu cilvēku — galvojums.	Ja runa ir par tiesu un cietumu, tā ir drošības nauda, ja paraksta par citu cilvēku — galvojums.	fianza (īrējot) → depósito	A
+T	b2:969	la fianza	i0	Preces garantija veikalā ir la garantía, nevis la fianza.	Preces garantija veikalā ir la garantía, bet drošības nauda, īrējot dzīvokli, ir el depósito.	fianza (īrējot) → depósito	A
+E	b2:977	curtido	e1	El bolso es de piel curtida.	La bolsa es de piel curtida.	bolso → bolsa	A
+E	b2:977	curtido	c0w	moreno	bronceado	moreno (no saules) → bronceado	B
+T	b2:977	curtido	c0m	iededzis; tumšmatains	iededzis	moreno (no saules) → bronceado	B
+E	b2:977	curtido	c0e	Has vuelto muy moreno de la playa.	Has vuelto muy bronceado de la playa.	moreno (no saules) → bronceado	B
+F	b2:977	curtido	i0	moreno	bronceado	moreno (no saules) → bronceado	B
+F	b2:1045	la fundición	x1	una estufa de fundición	un sartén de fundición	estufa → sartén (estufa Meksikā ir plīts)	B
+N	b2:1045	la fundición	e2	Tenemos una estufa de fundición.	Cocino en un sartén de fundición. = Es gatavoju čuguna pannā.	estufa → sartén (estufa Meksikā ir plīts)	B
+E	b2:1264	hermético	e3	El bote tiene una tapa hermética.	El frasco tiene una tapa hermética.	bote → frasco	B
+E	b2:1462	acuñar	c1e	¿Quién inventó la bombilla?	¿Quién inventó el foco?	bombilla → foco	A
+E	b2:1641	filtrarse	c0e	El grifo gotea toda la noche.	La llave gotea toda la noche.	grifo → llave	A
+E	b2:1644	el simulador	e4	En la autoescuela hay dos simuladores.	En la escuela de manejo hay dos simuladores.	autoescuela → escuela de manejo	A
+F	b2:1644	el simulador	t0	conducción	manejo	conducir → manejar	A
+E	b2:1955	la amonestación	c1e	Me pusieron una multa por aparcar mal.	Me pusieron una multa por estacionarme mal.	aparcar → estacionarse	A
+F	b2:1955	la amonestación	i1	una bronca vai una regañina	un regaño	bronca, regañina → regaño	A
+E	b2:1964	el listado	e3	El camarero lleva un chaleco listado.	El mesero lleva un chaleco listado.	camarero → mesero	A
+E	b2:1964	el listado	c0e	He hecho la lista de la compra.	He hecho la lista del súper.	lista de la compra → lista del súper	B
+E	b2:1964	el listado	c1e	Tengo un jersey de rayas.	Tengo un suéter de rayas.	jersey → suéter	A
+E	b2:2081	adjudicar	e3	Les adjudicaron un piso barato.	Les adjudicaron un departamento barato.	piso → departamento	A
+E	b2:2135	la villa	e0	Alquilaron una villa con piscina.	Rentaron una villa con alberca.	alquilar → rentar, piscina → alberca	A
+E	b2:2135	la villa	e2	La villa del actor tiene diez habitaciones.	La villa del actor tiene diez cuartos.	habitación → cuarto	B
+E	b2:2135	la villa	c0w	el chalé	la casa	chalé → casa	B
+T	b2:2135	la villa	c0m	savrupmāja	māja; savrupmāja	chalé → casa	B
+E	b2:2135	la villa	c0e	Viven en un chalé a las afueras.	Viven en una casa a las afueras.	chalé → casa	B
+F	b2:2135	la villa	t0	piscina	alberca	piscina → alberca	A
+E	b2:2277	la maldición	e3	El camionero gritaba maldiciones en el atasco.	El camionero gritaba maldiciones en el embotellamiento.	atasco → embotellamiento	B
+E	b2:2277	la maldición	c0w	la palabrota	la grosería	palabrota → grosería	B
+E	b2:2277	la maldición	c0e	No digas palabrotas.	No digas groserías.	palabrota → grosería	B
+F	b2:2277	la maldición	i0	las palabrotas	las groserías	palabrota → grosería	B
+E	b2:2281	el encanto	e2	Nos alojamos en un hotel con encanto.	Nos hospedamos en un hotel con encanto.	alojarse → hospedarse	B
+T	b2:2281	el encanto	i0	Spānijā encanto ir arī mīļa uzruna: Hola, encanto.	Mīļi uzrunājot cilvēku, parasti saka corazón vai mi amor, nevis encanto.	encanto (uzruna) → corazón, mi amor	B

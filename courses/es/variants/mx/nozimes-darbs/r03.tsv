@@ -1,0 +1,194 @@
+F	a2:1337	la salsa	x1	salsa de tomate	salsa de jitomate	tomate → jitomate	A
+E	a2:1337	la salsa	e0	La carne lleva una salsa de setas.	La carne lleva una salsa de hongos.	seta → hongo	B
+E	a2:1337	la salsa	c1w	el aliño	el aderezo	aliño → aderezo	B
+E	a2:1337	la salsa	c1e	Falta el aliño de la ensalada.	Falta el aderezo de la ensalada.	aliño → aderezo	B
+F	a2:1337	la salsa	i1	el aliño	el aderezo	aliño → aderezo	B
+E	a2:1362	arrancar	c1e	Saca la leche de la nevera.	Saca la leche del refrigerador.	nevera → refrigerador	B
+V	a2:1379	el sello	virsraksts	Pastmarka • Zīmogs	Zīmogs • Mūzikas izdevniecība	sello (pastmarka) → timbre	A
+T	a2:1379	el sello	x0	Galvenā doma: sello ir pastmarka uz aploksnes un arī zīmogs uz dokumenta.	Galvenā doma: sello ir zīmogs uz dokumenta un arī mūzikas izdevniecība, kas izdod ierakstus.	sello (pastmarka) → timbre	A
+T	a2:1379	el sello	x1	Pastmarku pērk un līmē (pegar), zīmogu uzspiež (poner).	Zīmogu uzspiež (poner). Izdevniecību pilnā vārdā sauc el sello discográfico.	sello (pastmarka) → timbre	A
+T	a2:1379	el sello	x2	Daudzskaitlis ir los sellos. Krāt pastmarkas ir coleccionar sellos.	Daudzskaitlis ir los sellos. Apzīmogot ir sellar: sellar el pasaporte.	sello (pastmarka) → timbre	A
+N	a2:1379	el sello	e0	Necesito un sello para esta postal. = Man vajag pastmarku šai pastkartei.	Necesito el sello de la escuela en este papel. = Man uz šīs lapas vajag skolas zīmogu.	sello (pastmarka) → timbre	A
+N	a2:1379	el sello	e2	Mi tío colecciona sellos. = Mans tēvocis krāj pastmarkas.	La cantante firmó con un sello mexicano. = Dziedātāja parakstīja līgumu ar meksikāņu izdevniecību.	sello (pastmarka) → timbre	A
+N	a2:1379	el sello	e4	¿Cuánto cuesta un sello para Letonia? = Cik maksā pastmarka uz Latviju?	El grupo busca un sello nuevo. = Grupa meklē jaunu izdevniecību.	sello (pastmarka) → timbre	A
+T	a2:1379	el sello	t0	Pie vēstules vai pastkartes tā ir pastmarka, pie dokumenta vai pases — zīmogs.	Pie dokumenta vai pases tas ir zīmogs, pie grupas, dziedātāja vai diska — izdevniecība.	sello (pastmarka) → timbre	A
+T	a2:1379	el sello	t1	Sello var būt arī gredzens ar zīmogu vai mūzikas izdevniecība (sello discográfico).	Sello var būt arī gredzens ar zīmogu.	sello (pastmarka) → timbre	A
+T	a2:1379	el sello	i1	Spānijā pastmarkas pērk ne tikai pastā, bet arī tabakas veikalā: el estanco.	Pastmarku nesauc par el sello: tā ir el timbre, un to pērk pastā.	sello (pastmarka) → timbre	A
+E	a2:1385	la voz	c1e	No hagáis ruido.	No hagan ruido.	vosotros → ustedes	A
+E	a2:1397	el tráfico	c0w	el atasco	el embotellamiento	atasco → embotellamiento	B
+E	a2:1397	el tráfico	c0e	Estamos en un atasco.	Estamos en un embotellamiento.	atasco → embotellamiento	B
+F	a2:1397	el tráfico	t1	la señal de tráfico	la señal de tránsito	señal de tráfico → señal de tránsito	B
+T	a2:1397	el tráfico	i1	Tráfico nenozīmē sastrēgumu: sastrēgums ir el atasco.	Hay tráfico ikdienā bieži nozīmē, ka ir sastrēgums. Pats sastrēgums ir el embotellamiento.	atasco → embotellamiento	B
+F	a2:1404	la media	x2	de media: Duermo siete horas de media	en promedio: Duermo siete horas en promedio	de media → en promedio	A
+N	a2:1404	la media	e3	Leo dos libros al mes de media. = Es lasu vidēji divas grāmatas mēnesī.	La media nacional es más baja. = Valsts vidējais rādītājs ir zemāks.	de media → en promedio	A
+E	a2:1404	la media	c1w	los leotardos	las mallas	leotardos → mallas	B
+E	a2:1404	la media	c1e	La niña lleva leotardos rojos.	La niña lleva mallas rojas.	leotardos → mallas	B
+T	a2:1404	la media	i0	Īsās zeķes Spānijā ir los calcetines, nevis las medias.	Īsās zeķes ir los calcetines, nevis las medias.	Spānijā → (bez norādes)	A
+T	a2:1407	la suma	i1	Nejauc la suma ar el zumo: el zumo ir sula.	Nejauc lietvārdu la suma ar darbības vārda formu: él suma ir „viņš saskaita”.	zumo → jugo	A
+F	a2:1411	la tabla	x1	tabla de cortar	tabla de picar	tabla de cortar → tabla de picar	B
+E	a2:1411	la tabla	e4	El suelo es de tablas de madera.	El piso es de tablas de madera.	suelo → piso	B
+E	a2:1411	la tabla	c1w	la pizarra	el pizarrón	pizarra → pizarrón	B
+E	a2:1411	la tabla	c1e	Escribe tu nombre en la pizarra.	Escribe tu nombre en el pizarrón.	pizarra → pizarrón	B
+F	a2:1411	la tabla	i1	la pizarra	el pizarrón	pizarra → pizarrón	B
+E	a2:1450	la portería	e2	Hay dos porterías en el campo.	Hay dos porterías en la cancha.	campo (de fútbol) → cancha	A
+F	a2:1450	la portería	t0	campo	cancha	campo (de fútbol) → cancha	A
+F	a2:1450	la portería	i1	la verja	el portón	verja → portón	B
+E	a2:1452	el portero	e0	El portero paró el penalti.	El portero paró el penal.	penalti → penal	B
+E	a2:1452	el portero	e3	La portera tiene la llave del garaje.	La portera tiene la llave de la cochera.	garaje → cochera	B
+F	a2:1452	el portero	t0	penalti	penal	penalti → penal	B
+F	a2:1452	el portero	t1	El portero automático	El interfón	portero automático → interfón	A
+E	a2:1473	la gota	c1e	Tomo una pastilla por la mañana.	Tomo una pastilla en la mañana.	por la mañana → en la mañana	B
+E	a2:1473	la gota	c2w	la gripe	la gripa	gripe → gripa	B
+E	a2:1473	la gota	c2e	Toda la clase tiene gripe.	Toda la clase tiene gripa.	gripe → gripa	B
+F	a2:1474	el pañuelo	x1	un pañuelo de papel	un pañuelo desechable	pañuelo de papel → pañuelo desechable	B
+E	a2:1474	el pañuelo	e2	Compra pañuelos de papel en la farmacia.	Compra pañuelos desechables en la farmacia.	pañuelo de papel → pañuelo desechable	B
+F	a2:1474	el pañuelo	t0	de papel	desechable	pañuelo de papel → pañuelo desechable	B
+V	a2:1480	el tipo	virsraksts	Veids • Puisis • Figūra • Likme	Veids • Puisis • Valūtas kurss	tipo de interés → tasa de interés; tener buen tipo → tener buen cuerpo	A
+T	a2:1480	el tipo	x1	Tener buen tipo nozīmē, ka cilvēkam ir laba figūra.	Nozīmē „veids” aiz tipo parasti ir de: un tipo de queso — siera veids.	tener buen tipo → tener buen cuerpo	A
+T	a2:1480	el tipo	x2	Bankā tipo ir likme: el tipo de interés — procentu likme.	Bankā el tipo de cambio ir valūtas kurss, bet procentu likme ir la tasa de interés.	tipo de interés → tasa de interés	A
+N	a2:1480	el tipo	e2	La actriz tiene muy buen tipo. = Aktrisei ir ļoti laba figūra.	¿Cuál es el tipo de cambio hoy? = Kāds šodien ir valūtas kurss?	tener buen tipo → tener buen cuerpo	A
+N	a2:1480	el tipo	e3	El banco ha subido el tipo de interés. = Banka ir paaugstinājusi procentu likmi.	El tipo de cambio subió otra vez. = Valūtas kurss atkal pieauga.	tipo de interés → tasa de interés	A
+N	a2:1480	el tipo	c2	el cuerpo = ķermenis = Me duele todo el cuerpo. – Man sāp viss ķermenis.	la tasa = likme = La tasa de interés es alta. – Procentu likme ir augsta.	tipo de interés → tasa de interés	A
+T	a2:1480	el tipo	t0	Ja aiz tipo ir de un lieta, tas ir veids, ja de interés vai de cambio — likme vai kurss.	Ja aiz tipo ir de un lieta, tas ir veids, bet tipo de cambio ir valūtas kurss.	tipo de interés → tasa de interés	A
+T	a2:1480	el tipo	i1	Tiene buen tipo runā par figūru, nevis par raksturu. Labs cilvēks ir una buena persona.	Par labu figūru saka tener buen cuerpo, nevis „tener buen tipo”. Labs cilvēks ir una buena persona.	tener buen tipo → tener buen cuerpo	A
+E	a2:1483	sorprender	e2	Quiero sorprender a mi madre con una tarta.	Quiero sorprender a mi madre con un pastel.	tarta → pastel	A
+E	a2:1483	sorprender	c1w	pillar	cachar	pillar → cachar	A
+E	a2:1483	sorprender	c1e	La policía pilló al ladrón.	La policía cachó al ladrón.	pillar → cachar	A
+E	a2:1502	la diferencia	e0	¿Cuál es la diferencia entre estos dos móviles?	¿Cuál es la diferencia entre estos dos celulares?	móvil → celular	A
+T	a2:1504	la firma	c1m	zīmogs; pastmarka	zīmogs	sello (pastmarka) → timbre	A
+T	a2:1504	la firma	i0	Parastu uzņēmumu biežāk sauc la empresa. Ja saki mi firma, spānis vispirms sapratīs „mans paraksts”.	Parastu uzņēmumu biežāk sauc la empresa. Ja saki mi firma, meksikānis vispirms sapratīs „mans paraksts”.	spānis → meksikānis	A
+V	a2:1505	el platillo	virsraksts	Apakštase • Šķīvis (mūzikā) • Lidojošais šķīvītis	Ēdiens • Šķīvis (mūzikā) • Lidojošais šķīvītis	platillo (apakštase) → platito; platillo = ēdiens	A
+T	a2:1505	el platillo	x0	Galvenā doma: platillo ir mazs šķīvītis, ko liek zem tases, tas ir, apakštase.	Galvenā doma: platillo ir gatavots ēdiens, piemēram, restorānā vai svētku galdā.	platillo (apakštase) → platito; platillo = ēdiens	A
+F	a2:1505	el platillo	x2	Un platillo volante	Un platillo volador	platillo volante → platillo volador	A
+N	a2:1505	el platillo	e0	Pon la taza en el platillo. = Noliec tasi uz apakštases.	El mole es un platillo mexicano. = Mole ir meksikāņu ēdiens.	platillo (apakštase) → platito; platillo = ēdiens	A
+E	a2:1505	el platillo	e2	En la película sale un platillo volante.	En la película sale un platillo volador.	platillo volante → platillo volador	A
+N	a2:1505	el platillo	e3	La cucharilla está en el platillo. = Karotīte ir uz apakštases.	¿Cuál es el platillo del día? = Kāds ir dienas ēdiens?	platillo (apakštase) → platito; platillo = ēdiens	A
+E	a2:1505	el platillo	e4	El batería golpea el platillo.	El baterista golpea el platillo.	batería (cilvēks) → baterista	A
+E	a2:1505	el platillo	c2w	la bandeja	la charola	bandeja → charola	A
+E	a2:1505	el platillo	c2e	Lleva los vasos en una bandeja.	Lleva los vasos en una charola.	bandeja → charola	A
+T	a2:1505	el platillo	t0	Ar taza tā ir apakštase, ar tocar vai batería — mūzikas šķīvis, ar volante — lidojošais šķīvītis.	Restorānā vai virtuvē tas ir ēdiens, ar tocar vai baterista — mūzikas šķīvis, ar volador — lidojošais šķīvītis.	platillo (apakštase) → platito; platillo = ēdiens	A
+E	a2:1512	ganar	e4	Un camarero gana poco.	Un mesero gana poco.	camarero → mesero	A
+Z	a2:1558	el lavabo	kartīte	Izlietne • Tualete		lavabo Meksikā ir tikai izlietne; tualete: lavabo → baño	A
+E	a2:1573	la manera	e2	Hay muchas maneras de hacer una tortilla.	Hay muchas maneras de hacer un omelette.	tortilla → omelette	A
+V	a2:1578	tirar	virsraksts	Mest • Izmest • Vilkt • Šaut	Mest • Izmest • Nogāzt • Šaut	tirar de → jalar	A
+T	a2:1578	tirar	x1	Ar prievārdu de nozīme ir cita: tirar de la cuerda — vilkt virvi.	Ja kaut kas nejauši nokrīt vai apgāžas, arī lieto tirar: Tiré el vaso. — Es nometu glāzi.	tirar de → jalar	A
+F	a2:1578	tirar	x2	tirar a puerta	tirar a gol	tirar a puerta → tirar a gol	B
+N	a2:1578	tirar	e2	El caballo tira del carro. = Zirgs velk ratus.	El gato tiró el florero. = Kaķis nogāza vāzi.	tirar de → jalar	A
+E	a2:1578	tirar	c0e	Empuja la puerta, no tires.	Empuja la puerta, no jales.	tirar de → jalar	A
+T	a2:1578	tirar	t0	Tirar de ir vilkt, tirar a la basura — izmest, tirar a puerta — šaut. Citādi tas parasti ir mest.	Tirar a la basura ir izmest, tirar a gol — šaut pa vārtiem, tirar el vaso — nogāzt glāzi. Citādi tas parasti ir mest.	tirar de → jalar	A
+T	a2:1578	tirar	t1	Uz veikala durvīm Tirar nozīmē „vilkt”, bet Empujar — „grūst”.	Uz veikala durvīm Jale nozīmē „velciet”, bet Empuje — „grūdiet”.	tirar de → jalar	A
+T	a2:1578	tirar	i0	Vilkt virvi ir tirar de la cuerda. Bez de teikums tirar la cuerda nozīmē „mest virvi”.	Vilkt ir jalar, nevis tirar: jalar la cuerda — vilkt virvi. Teikums tirar la cuerda nozīmē „mest virvi”.	tirar de → jalar	A
+F	a2:1578	tirar	i1	Se tiró a la piscina	Se tiró a la alberca	piscina → alberca	A
+E	a2:1579	el taller	c2w	el garaje	la cochera	garaje → cochera	B
+E	a2:1579	el taller	c2e	La moto está en el garaje.	La moto está en la cochera.	garaje → cochera	B
+F	a2:1579	el taller	i1	el garaje	la cochera	garaje → cochera	B
+E	a2:1605	tapar	e1	La madre tapa al niño con una manta.	La madre tapa al niño con una cobija.	manta → cobija	A
+E	a2:1605	tapar	c0e	La nieve cubre los tejados.	La nieve cubre los techos.	tejado → techo	B
+F	a2:1605	tapar	t0	manta	cobija	manta → cobija	A
+T	a2:1605	tapar	i0	Tapas var būt gan darbības vārda forma „tu aizsedz”, gan mazas uzkodas bārā.	Tapas var būt gan darbības vārda forma „tu aizsedz”, gan lietvārda la tapa (vāks) daudzskaitlis.	tapas (uzkodas) → botanas	B
+F	a2:1609	el futuro	t1	-emos, -éis, -án	-emos, -án	vosotros → ustedes	A
+T	a2:1613	la lengua	i1	Skolā Lengua kā priekšmets Spānijā parasti ir spāņu valoda un literatūra.	Skolā spāņu valodas stundu parasti sauc Español, nevis Lengua.	Lengua (priekšmets) → Español	B
+E	a2:1639	como	e3	Trabaja como camarera en verano.	Trabaja como mesera en verano.	camarero → mesero	A
+T	a2:1643	la formación	x1	Arodizglītība ir la formación profesional, ko Spānijā saīsina FP.	Sagatavošanu profesijai sauc la formación profesional, bet kursus darbiniekiem bieži sauc la capacitación.	FP (Spānijas izglītības pakāpe) → capacitación	B
+F	a2:1652	la obra	x1	estar de obras	estar en obras	estar de obras → estar en obras	B
+E	a2:1652	la obra	e1	La calle está cortada por obras.	La calle está cerrada por obras.	calle cortada → calle cerrada	B
+E	a2:1652	la obra	e4	Los vecinos están de obras.	La casa de los vecinos está en obras.	estar de obras → estar en obras	B
+E	a2:1652	la obra	c2e	El cuadro está en el salón.	El cuadro está en la sala.	salón → sala	A
+E	a2:1654	terminar	e0	¿Has terminado los deberes?	¿Has terminado la tarea?	deberes → tarea	A
+Z	a2:1682	el concierto	kartīte	Koncerts • Vienošanās		concierto Meksikā ir tikai koncerts; vienošanās: concierto → convenio	A
+E	a2:1687	el enlace	e0	Te mando el enlace del vídeo.	Te mando el enlace del video.	vídeo → video	A
+F	a2:1687	el enlace	t0	vídeo	video	vídeo → video	A
+E	a2:1695	el nombre	e3	¿Qué nombre le ponéis al gato?	¿Qué nombre le ponen al gato?	vosotros → ustedes	A
+E	a2:1703	económico	c1e	El piso es muy caro.	El departamento es muy caro.	piso → departamento	A
+Z	a2:1710	reformar	kartīte	Remontēt • Reformēt		reformar (remontēt) → remodelar; paliek tikai „reformēt”	B
+E	a2:1731	la tableta	c0w	el ordenador	la computadora	ordenador → computadora	A
+E	a2:1731	la tableta	c0e	Mi ordenador es muy lento.	Mi computadora es muy lenta.	ordenador → computadora	A
+E	a2:1731	la tableta	c2w	el móvil	el celular	móvil → celular	A
+E	a2:1731	la tableta	c2e	He perdido el móvil.	He perdido el celular.	móvil → celular	A
+T	a2:1731	la tableta	t1	Jokojot par presītes muskuļiem, saka tableta de chocolate.	Jokojot par presītes muskuļiem, saka el lavadero: burtiski „veļas mazgājamais dēlis”.	tableta de chocolate (presīte) → lavadero	B
+T	a2:1731	la tableta	i1	Planšetdatoru Spānijā bieži sauc arī angliski: la tablet.	Planšetdatoru bieži sauc arī angliski: la tablet.	Spānijā → (bez norādes)	A
+F	a2:1733	el equipo	x2	Un equipo de música	Un equipo de sonido	equipo de música → equipo de sonido	B
+E	a2:1733	el equipo	e0	Nuestro equipo lleva camisetas verdes.	Nuestro equipo lleva playeras verdes.	camiseta → playera	B
+V	a2:1747	el salón	virsraksts	Dzīvojamā istaba • Salons • Izstāde	Klases telpa • Zāle • Salons • Izstāde	salón (dzīvojamā istaba) → sala; salón = klases telpa, zāle	A
+T	a2:1747	el salón	x0	Galvenā doma: salón mājās ir dzīvojamā istaba, bet pilsētā — salons vai zāle.	Galvenā doma: salón skolā ir klases telpa, bet pilsētā — zāle vai salons.	salón (dzīvojamā istaba) → sala; salón = klases telpa, zāle	A
+N	a2:1747	el salón	e0	Vemos la tele en el salón. = Mēs skatāmies televizoru dzīvojamā istabā.	Los alumnos están en el salón. = Skolēni ir klasē.	salón (dzīvojamā istaba) → sala; salón = klases telpa, zāle	A
+N	a2:1747	el salón	e3	El salón tiene dos ventanas grandes. = Dzīvojamā istabā ir divi lieli logi.	Buscamos un salón grande para la boda. = Mēs meklējam lielu zāli kāzām.	salón (dzīvojamā istaba) → sala; salón = klases telpa, zāle	A
+N	a2:1747	el salón	c0	la habitación = istaba = Mi habitación es pequeña. – Mana istaba ir maza.	la sala = dzīvojamā istaba = La tele está en la sala. – Televizors ir dzīvojamā istabā.	salón (dzīvojamā istaba) → sala; salón = klases telpa, zāle	A
+T	a2:1747	el salón	t0	Ar sofá vai tele tā ir dzīvojamā istaba, ar de belleza — salons, ar del automóvil vai del cómic — izstāde.	Ar alumnos vai clase tā ir klases telpa, ar boda vai fiesta — zāle, ar de belleza — salons, ar del automóvil vai del cómic — izstāde.	salón (dzīvojamā istaba) → sala; salón = klases telpa, zāle	A
+F	a2:1747	el salón	t1	El salón de actos	El auditorio	salón de actos → auditorio	B
+T	a2:1747	el salón	i0	Guļamistaba ir el dormitorio, nevis el salón.	Dzīvojamā istaba ir la sala, nevis el salón.	salón (dzīvojamā istaba) → sala; salón = klases telpa, zāle	A
+E	b1:3	el hábito	e1	El monje lleva un hábito marrón.	El monje lleva un hábito café.	marrón → café	A
+F	b1:11	la alarma	x1	salta la alarma	se activa la alarma	salta la alarma → se activa la alarma	B
+V	b1:52	el/la pendiente	virsraksts	Nogāze • Auskars • Neizdarīts	Nogāze • Nokārtojama lieta • Neizdarīts	pendiente (auskars) → arete; el pendiente = nokārtojama lieta	A
+T	b1:52	el/la pendiente	x0	Galvenā doma: la pendiente sieviešu dzimtē ir nogāze, bet el pendiente vīriešu dzimtē ir auskars.	Galvenā doma: la pendiente sieviešu dzimtē ir nogāze, bet el pendiente vīriešu dzimtē ir lieta, kas vēl jānokārto.	pendiente (auskars) → arete; el pendiente = nokārtojama lieta	A
+N	b1:52	el/la pendiente	e1	He perdido un pendiente de oro. = Es pazaudēju zelta auskaru.	Hoy tengo tres pendientes en la oficina. = Šodien man birojā jānokārto trīs lietas.	pendiente (auskars) → arete; el pendiente = nokārtojama lieta	A
+N	b1:52	el/la pendiente	e4	¿Te gustan mis pendientes nuevos? = Vai tev patīk mani jaunie auskari?	Primero termino mis pendientes y luego salgo. = Vispirms es pabeigšu savus darāmos darbus un tad iešu ārā.	pendiente (auskars) → arete; el pendiente = nokārtojama lieta	A
+N	b1:52	el/la pendiente	c1	el anillo = gredzens = El anillo es de mi abuela. – Gredzens ir vecmāmiņas.	el arete = auskars = He perdido un arete de oro. – Es pazaudēju zelta auskaru.	pendiente (auskars) → arete; el pendiente = nokārtojama lieta	A
+N	b1:52	el/la pendiente	c2	el collar = kaklarota = Este collar es muy bonito. – Šī kaklarota ir ļoti skaista.	la tarea = uzdevums; mājasdarbs = Esta tarea es fácil. – Šis uzdevums ir viegls.	pendiente (auskars) → arete; el pendiente = nokārtojama lieta	A
+T	b1:52	el/la pendiente	t0	Skaties uz artikulu: la ir nogāze, el — auskars. Aiz cita lietvārda tas ir neizdarīts.	Skaties uz artikulu: la ir nogāze, el — nokārtojama lieta. Aiz cita lietvārda tas ir neizdarīts.	pendiente (auskars) → arete; el pendiente = nokārtojama lieta	A
+T	b1:52	el/la pendiente	t1	Visas nozīmes nāk no vārda „karāties”: auskars karājas, un arī neizdarīts darbs vēl „karājas gaisā”.	Visas nozīmes nāk no vārda „karāties”: neizdarīts darbs vēl „karājas gaisā”.	pendiente (auskars) → arete; el pendiente = nokārtojama lieta	A
+T	b1:52	el/la pendiente	i0	Par auskariem parasti runā daudzskaitlī: los pendientes, unos pendientes de plata.	Auskars ir el arete, nevis el pendiente: unos aretes de plata — sudraba auskari.	pendiente (auskars) → arete; el pendiente = nokārtojama lieta	A
+F	b1:110	animado	x1	dibujos animados	películas animadas	dibujos animados → caricaturas	B
+E	b1:110	animado	e0	Por la noche el barrio está muy animado.	En la noche el barrio está muy animado.	por la noche → en la noche	B
+E	b1:110	animado	e2	A mi hijo le encantan los dibujos animados.	A mi hijo le encantan las películas animadas.	dibujos animados → caricaturas	B
+F	b1:110	animado	t0	dibujos, película	película, video	dibujos animados → caricaturas	B
+T	b1:110	animado	i1	Multfilma spāniski parasti ir daudzskaitlī: los dibujos animados.	Multfilmas ikdienā parasti sauc las caricaturas.	dibujos animados → caricaturas	B
+T	b1:124	la observación	c0m	piezīme; atzīme	piezīme; zīmīte	nota (atzīme) → calificación	B
+F	b1:124	la observación	i1	la nota	la calificación	nota (atzīme) → calificación	B
+V	b1:134	la llamada	virsraksts	Zvans • Aicinājums	Zvans • Aizrādījums	llamada (aicinājums) → llamado	B
+T	b1:134	la llamada	x0	Galvenā doma: llamada parasti ir telefona zvans, bet tā var būt arī aicinājums kaut ko darīt.	Galvenā doma: llamada parasti ir telefona zvans, bet una llamada de atención ir aizrādījums.	llamada (aicinājums) → llamado	B
+N	b1:134	la llamada	e1	El alcalde hizo una llamada a la calma. = Mērs izteica aicinājumu saglabāt mieru.	Recibió una llamada de atención de su jefa. = Viņš saņēma aizrādījumu no priekšnieces.	llamada (aicinājums) → llamado	B
+N	b1:134	la llamada	e4	Nadie respondió a su llamada de ayuda. = Neviens neatsaucās viņas aicinājumam palīdzēt.	Es tu segunda llamada de atención. = Tas ir tavs otrais aizrādījums.	llamada (aicinājums) → llamado	B
+T	b1:134	la llamada	t0	Ar teléfono vai perdida tas ir zvans, ar a la calma vai a la paz — aicinājums.	Ar teléfono vai perdida tas ir zvans, ar de atención — aizrādījums.	llamada (aicinājums) → llamado	B
+T	b1:134	la llamada	i1	Ielūgums uz svētkiem ir la invitación, nevis la llamada.	Aicinājums kaut ko darīt ir el llamado: un llamado a la calma — aicinājums saglabāt mieru.	llamada (aicinājums) → llamado	B
+N	b1:173	el asilo	c1	la residencia = dzīvesvieta; pansionāts = Mi abuelo está en una residencia. – Mans vectēvs ir pansionātā.	la residencia = dzīvesvieta = Cambió su lugar de residencia. – Viņa mainīja dzīvesvietu.	residencia (de mayores) → casa de retiro, asilo	B
+T	b1:173	el asilo	i0	Mūsdienās pansionātu parasti sauc la residencia de mayores; el asilo skan vecmodīgi.	Pansionātu sauc arī la casa de retiro; tas skan maigāk nekā el asilo.	residencia (de mayores) → casa de retiro, asilo	B
+E	b1:184	la redacción	e3	La redacción está en la tercera planta.	La redacción está en el tercer piso.	planta → piso	B
+T	b1:184	la redacción	t1	Atceries: la tercera planta latviski ir ceturtais stāvs, jo spāņi pirmo stāvu sauc la planta baja.	Atceries: el tercer piso latviski bieži ir ceturtais stāvs, jo pirmo stāvu sauc la planta baja.	planta → piso	B
+E	b1:190	el ascenso	c0w	la subida	el aumento	subida → aumento	B
+E	b1:190	el ascenso	c0e	La subida de precios es enorme.	El aumento de precios es enorme.	subida → aumento	B
+E	b1:190	el ascenso	c2w	el ascensor	el elevador	ascensor → elevador	A
+E	b1:190	el ascenso	c2e	El ascensor no funciona.	El elevador no funciona.	ascensor → elevador	A
+T	b1:190	el ascenso	i0	Nejauc el ascenso ar el ascensor, kas ir lifts.	Lifts ir el elevador, nevis el ascenso.	ascensor → elevador	A
+F	b1:201	la actuación	x2	en directo	en vivo	en directo → en vivo	B
+T	b1:201	la actuación	c0m	koncerts; vienošanās	koncerts	concierto (vienošanās) → convenio	A
+E	b1:265	la condición	e1	El piso está en malas condiciones.	El departamento está en malas condiciones.	piso → departamento	A
+E	b1:265	la condición	c2e	El requisito es tener carné.	El requisito es tener licencia de manejo.	carné (de conducir) → licencia de manejo	A
+F	b1:265	la condición	i1	conducir	manejar	conducir → manejar	A
+E	b1:298	limitar	e4	Mis padres limitan el uso del móvil.	Mis padres limitan el uso del celular.	móvil → celular	A
+T	b1:304	el tratamiento	x2	Ko apstrādā, to pasaka ar de: tratamiento de textos — tekstu apstrāde.	Ko apstrādā, to pasaka ar de: tratamiento de aguas — ūdens apstrāde.	tratamiento de textos → procesamiento de textos	B
+N	b1:304	el tratamiento	e4	Uso un programa de tratamiento de textos. = Es lietoju tekstu apstrādes programmu.	La ciudad tiene una planta de tratamiento de aguas. = Pilsētā ir ūdens apstrādes stacija.	tratamiento de textos → procesamiento de textos	B
+F	b1:304	el tratamiento	t0	de textos	de datos	tratamiento de textos → procesamiento de textos	B
+F	b1:306	dominar	i1	conducir	manejar	conducir → manejar	A
+F	b1:315	la guarnición	x1	patatas	papas	patata → papa	A
+F	b1:315	la guarnición	t0	patatas	papas	patata → papa	A
+E	b1:321	la contribución	f	contribución	contribución, contribuciones	contribución (mājas nodoklis) → predial	B
+N	b1:321	la contribución	e1	Pagamos la contribución de la casa en otoño. = Mājas nodokli mēs maksājam rudenī.	Las empresas pagan sus contribuciones cada mes. = Uzņēmumi savus nodokļus maksā katru mēnesi.	contribución (mājas nodoklis) → predial	B
+T	b1:321	la contribución	i0	Nodoklis parasti ir el impuesto; la contribución biežāk ir nekustamā īpašuma nodoklis.	Nodoklis parasti ir el impuesto; la contribución ir oficiālāks vārds. Mājas nodokli sauc el predial.	contribución (mājas nodoklis) → predial	B
+E	b1:325	el trato	e1	Hacemos un trato: tú cocinas y yo friego.	Hacemos un trato: tú cocinas y yo lavo los trastes.	fregar los platos → lavar los trastes	A
+F	b1:325	el trato	t1	Los malos tratos	El maltrato	malos tratos → maltrato	B
+E	b1:351	el cálculo	c2e	¿Me dejas la calculadora?	¿Me prestas la calculadora?	dejar (aizdot) → prestar	B
+E	b1:385	eliminar	c0e	Borra la pizarra.	Borra el pizarrón.	pizarra → pizarrón	B
+V	b1:386	tomar	virsraksts	Ņemt • Dzert, ēst • Ieņemt	Ņemt • Dzert • Ieņemt	tomar (ēst) → comer	B
+T	b1:386	tomar	x0	Galvenā doma: tomar ir ņemt, bet par ēdienu un dzērienu — dzert vai ēst.	Galvenā doma: tomar ir ņemt, bet par dzērienu — dzert.	tomar (ēst) → comer	B
+E	b1:386	tomar	e1	Con el desayuno tomo un zumo de manzana.	Con el desayuno tomo un jugo de manzana.	zumo → jugo	A
+N	b1:386	tomar	e4	De postre voy a tomar fruta. = Saldajā es ēdīšu augļus.	Voy a tomar un café con leche. = Es dzeršu kafiju ar pienu.	tomar (ēst) → comer	B
+N	b1:386	tomar	c2	coger = paņemt; braukt (ar transportu) = Cojo el metro cada día. – Es katru dienu braucu ar metro.	agarrar = paņemt; satvert = Agarra tu abrigo. – Paņem savu mēteli!	coger → tomar, agarrar	A
+T	b1:386	tomar	t0	Ar café, zumo vai cerveza tas ir dzert, ar fruta vai sopa — ēst, ar pastilla — ieņemt.	Ar café, jugo vai cerveza tas ir dzert, ar pastilla — ieņemt, ar mapa vai llaves — ņemt.	zumo → jugo; tomar (ēst) → comer	B
+T	b1:386	tomar	t1	¿Qué vas a tomar? bārā nozīmē „Ko tu dzersi vai ēdīsi?”	¿Qué vas a tomar? bārā nozīmē „Ko tu dzersi?”	tomar (ēst) → comer	B
+T	b1:386	tomar	i1	Spānijā „ņemt” ikdienā biežāk ir coger: coger el autobús, coger las llaves.	Tomar lieto arī par transportu: tomar el autobús — braukt ar autobusu.	coger → tomar, agarrar	A
+T	b1:440	doblar	i1	Spānijā „nogriezies pa labi” biežāk saka gira a la derecha.	„Nogriezies pa labi” bieži saka arī da vuelta a la derecha.	gira → da vuelta	B
+E	b1:444	la educación	e2	El Ministerio de Educación cambia los exámenes.	La Secretaría de Educación cambia los exámenes.	Ministerio de Educación → Secretaría de Educación	A
+F	b1:444	la educación	t0	ministerio	secretaría	Ministerio de Educación → Secretaría de Educación	A
+F	b1:444	la educación	t1	educación infantil	educación preescolar	educación infantil → educación preescolar	A
+E	b1:448	la cervecería	e0	Quedamos en la cervecería de la esquina.	Nos vemos en la cervecería de la esquina.	quedar (con alguien) → verse	B
+E	b1:448	la cervecería	e2	En la cervecería sirven buenas tapas.	En la cervecería sirven buenas botanas.	tapas → botanas	B
+F	b1:448	la cervecería	t0	quedar, tapas vai camarero	verse, botanas vai mesero	quedar → verse; tapas → botanas; camarero → mesero	A
+T	b1:448	la cervecería	t1	Una caña ir neliela glāze izlejamā alus: to alus krodziņā pasūta visbiežāk.	Izlejamo alu sauc la cerveza de barril.	caña → cerveza de barril	A
+E	b1:518	la lata	e0	Abre una lata de tomate, por favor.	Abre una lata de jitomate, por favor.	tomate → jitomate	A
+N	b1:518	la lata	c0	el bote = burka; bundža = Hay un bote de miel en el armario. – Skapī ir medus burka.	el frasco = burka = Hay un frasco de miel en el armario. – Skapī ir medus burka.	bote (burka) → frasco	B
+F	b1:518	la lata	i0	el bote vai el tarro	el frasco	bote, tarro → frasco	B
+T	b1:547	el código	t1	Ceļu satiksmes noteikumi ir el código de circulación: tas ir braucēju „kodekss”.	Ceļu satiksmes noteikumi ir el reglamento de tránsito, nevis el código.	código de circulación → reglamento de tránsito	A
+Z	b1:583	la dieta	kartīte	Diēta • Dienas nauda		dietas (dienas nauda) → viáticos; paliek tikai „diēta”	A
+E	b1:602	la yema	e4	Me gusta la yema muy hecha.	Me gusta la yema bien cocida.	muy hecho → bien cocido	B
+E	b1:624	el desorden	e0	¡Qué desorden hay en tu habitación!	¡Qué desorden hay en tu cuarto!	habitación → cuarto	B

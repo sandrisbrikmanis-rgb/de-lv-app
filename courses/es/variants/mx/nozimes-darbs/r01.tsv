@@ -1,0 +1,209 @@
+Z	a1:0	la manzana	kartīte	Ābols • Kvartāls		manzana (kvartāls) → cuadra; paliek tikai „ābols”	A
+E	a1:9	todo	c1e	No hay nada en la nevera.	No hay nada en el refrigerador.	nevera → refrigerador	B
+E	a1:22	observar	e1	Por la noche observamos las estrellas.	En la noche observamos las estrellas.	por la noche → en la noche	B
+E	a1:22	observar	c1e	No veo nada sin gafas.	No veo nada sin lentes.	gafas → lentes	A
+E	a1:23	la dirección	c2e	Es una calle de sentido único.	Es una calle de un solo sentido.	de sentido único → de un solo sentido	B
+T	a1:23	la dirección	i1	Vienvirziena ielu var saukt arī calle de dirección única: ar adresi tam nav nekāda sakara.	Vienvirziena iela ir la calle de un solo sentido: vārdu dirección tur nelieto.	dirección única → un solo sentido	B
+V	a1:24	el mono	virsraksts	Pērtiķis • Kombinezons • Mīlīgs	Pērtiķis • Mīlīgs	mono (kombinezons) → overol	A
+T	a1:24	el mono	x0	Galvenā doma: el mono ir pērtiķis, bet darbā tas ir kombinezons — bikses un augšdaļa vienā gabalā.	Galvenā doma: el mono ir pērtiķis, bet kā īpašības vārds mono ir mīlīgs.	mono (kombinezons) → overol	A
+N	a1:24	el mono	e1	El mecánico lleva un mono azul. = Mehāniķim mugurā ir zils kombinezons.	El bebé lleva un gorro muy mono. = Mazulim galvā ir ļoti mīlīga cepurīte.	mono (kombinezons) → overol	A
+E	a1:24	el mono	e4	Tu habitación es muy mona.	Tu cuarto es muy mono.	habitación → cuarto	B
+E	a1:24	el mono	c2w	los vaqueros	los pantalones de mezclilla	vaqueros → pantalones de mezclilla	A
+E	a1:24	el mono	c2e	Estos vaqueros son nuevos.	Estos pantalones de mezclilla son nuevos.	vaqueros → pantalones de mezclilla	A
+T	a1:24	el mono	t0	Zoodārzā mono ir pērtiķis, darbnīcā — kombinezons, pēc qué vai muy — mīlīgs.	Zoodārzā mono ir pērtiķis, pēc qué vai muy — mīlīgs.	mono (kombinezons) → overol	A
+E	a1:39	la naranja	e0	Esta naranja tiene mucho zumo.	Esta naranja tiene mucho jugo.	zumo → jugo	A
+E	a1:39	la naranja	e1	Llevas una camiseta naranja.	Llevas una playera naranja.	camiseta → playera	B
+E	a1:39	la naranja	e4	¿Quieres un zumo de naranja?	¿Quieres un jugo de naranja?	zumo → jugo	A
+Z	a1:69	pronto	kartīte	Drīz • Agri		pronto (agri) → temprano; paliek tikai „drīz”	B
+F	a1:99	la hoja	x2	una hoja de afeitar	una hoja de rasurar	afeitar → rasurar	B
+E	a1:99	la hoja	e4	Necesito hojas de afeitar nuevas.	Necesito hojas de rasurar nuevas.	afeitar → rasurar	B
+E	a1:99	la hoja	c0e	Abre el libro por la página diez.	Abre el libro en la página diez.	por la página → en la página	B
+F	a1:99	la hoja	t1	afeitar	rasurar	afeitar → rasurar	B
+E	a1:161	el fin	e2	Pagamos el alquiler a fin de mes.	Pagamos la renta a fin de mes.	alquiler → renta	B
+E	a1:161	el fin	e4	Al final de la película pone „Fin”.	Al final de la película dice „Fin”.	pone (ir rakstīts) → dice	A
+E	a1:204	fresco	e1	Por la noche el aire es fresco.	En la noche el aire es fresco.	por la noche → en la noche	B
+F	a1:204	fresco	x2	agua fresca	fruta fresca	agua fresca (Meksikā augļu dzēriens) → fruta fresca	A
+N	a1:204	fresco	e2	Quiero un vaso de agua fresca. = Es gribu glāzi vēsa ūdens.	La noche está fresca. = Nakts ir vēsa.	agua fresca (Meksikā augļu dzēriens) → cits piemērs	A
+T	a1:235	la cara	t1	Metot monētu, spāņi saka ¿Cara o cruz? Tā puse, uz kuras ir galva, ir cara.	Metot monētu, saka ¿Águila o sol? — „ērglis vai saule”. Vārdu cara te nelieto.	cara o cruz → águila o sol	A
+E	a1:248	la hierba	c0w	el césped	el pasto	césped → pasto	A
+E	a1:248	la hierba	c0e	Mi padre corta el césped.	Mi padre corta el pasto.	césped → pasto	A
+T	a1:248	la hierba	i1	Vārdu var rakstīt arī yerba, bet Spānijā ierastā forma ir hierba. Burts h nav dzirdams.	Vārdu var rakstīt arī yerba, bet ierastākā forma ir hierba. Burts h nav dzirdams.	Spānijā → vispārīgi	B
+T	a1:262	medio	t0	Vieta teikumā palīdz: media hora ir pusstunda, bet la nota media — vidējā atzīme.	Vieta teikumā palīdz: media hora ir pusstunda, bet la temperatura media — vidējā temperatūra.	nota media → promedio	A
+F	a1:264	el cuello	t1	un jersey de cuello alto	un suéter de cuello alto	jersey → suéter	A
+E	a1:330	el café	e0	Quiero un café con leche y una tostada.	Quiero un café con leche y un pan tostado.	tostada → pan tostado	A
+F	a1:330	el café	t1	café solo	café negro	café solo → café negro	A
+F	a1:330	el café	i0	un café solo	un café negro	café solo → café negro	A
+F	a1:332	la cámara	x2	la cámara de fotos	la cámara fotográfica	cámara de fotos → cámara fotográfica	B
+E	a1:332	la cámara	e2	Mi móvil tiene una cámara muy buena.	Mi celular tiene una cámara muy buena.	móvil → celular	A
+E	a1:332	la cámara	c0e	¿Nos haces una foto?	¿Nos tomas una foto?	hacer una foto → tomar una foto	A
+E	a1:332	la cámara	c1w	la habitación	el cuarto	habitación → cuarto	B
+E	a1:332	la cámara	c1e	Mi habitación da al jardín.	Mi cuarto da al jardín.	habitación → cuarto	B
+F	a1:332	la cámara	t0	móvil	celular	móvil → celular	A
+F	a1:332	la cámara	t0	vídeo	video	vídeo → video	A
+F	a1:336	el gato	x1	rueda	llanta	rueda → llanta	A
+E	a1:336	el gato	e1	Necesito un gato para cambiar la rueda.	Necesito un gato para cambiar la llanta.	rueda → llanta	A
+E	a1:336	el gato	c2w	la rueda	la llanta	rueda → llanta	A
+E	a1:336	el gato	c2e	La rueda está pinchada.	La llanta está ponchada.	rueda pinchada → llanta ponchada	A
+V	a1:344	la cocina	virsraksts	Virtuve • Plīts • Ēdienu gatavošana	Virtuve • Ēdienu gatavošana	cocina (plīts) → estufa	A
+T	a1:344	la cocina	x0	Galvenā doma: cocina ir telpa virtuve, bet arī ierīce plīts, uz kuras vāra.	Galvenā doma: cocina ir telpa virtuve. Plīts, uz kuras vāra, ir la estufa.	cocina (plīts) → estufa	A
+N	a1:344	la cocina	e1	La cocina eléctrica no funciona. = Elektriskā plīts nedarbojas.	La cocina mexicana es muy variada. = Meksikāņu virtuve ir ļoti daudzveidīga.	cocina (plīts) → estufa	A
+E	a1:344	la cocina	e3	El piso tiene una cocina grande.	El departamento tiene una cocina grande.	piso → departamento	A
+N	a1:344	la cocina	e4	Tenemos una cocina de gas. = Mums ir gāzes plīts.	Los platos están en la cocina. = Šķīvji ir virtuvē.	cocina (plīts) → estufa	A
+T	a1:344	la cocina	t0	En la cocina parasti ir virtuvē. Ar de gas vai eléctrica tā ir plīts, ar curso, libro vai receta — ēdienu gatavošana.	En la cocina parasti ir virtuvē. Ar curso, libro vai receta tā ir ēdienu gatavošana.	cocina (plīts) → estufa	A
+E	a1:372	la luz	e3	En esta habitación hay mucha luz.	En este cuarto hay mucha luz.	habitación → cuarto	B
+E	a1:379	la regla	e2	Me duele la tripa porque tengo la regla.	Me duele la panza porque tengo la regla.	tripa → panza	A
+E	a1:379	la regla	c0e	En la piscina hay normas.	En la alberca hay normas.	piscina → alberca	A
+F	a1:404	el metro	x2	coger	tomar	coger → tomar	A
+E	a1:404	el metro	e3	La piscina está a cien metros.	La alberca está a cien metros.	piscina → alberca	A
+F	a1:429	la noche	x2	Por la noche	En la noche	por la noche → en la noche	B
+E	a1:429	la noche	e3	El sábado por la noche vamos al teatro.	El sábado en la noche vamos al teatro.	por la noche → en la noche	B
+E	a1:429	la noche	c0e	Trabajo por la tarde.	Trabajo en la tarde.	por la tarde → en la tarde	B
+F	a1:429	la noche	i1	las once por la noche	las once en la noche	por la noche → en la noche	B
+T	a1:475	la planta	x0	Galvenā doma: planta ir augs, bet ēkā tas ir stāvs.	Galvenā doma: planta ir augs, bet savienojumos la planta baja un la planta alta tas ir ēkas stāvs.	planta → piso	B
+N	a1:475	la planta	e1	En cada planta hay cuatro pisos. = Katrā stāvā ir četri dzīvokļi.	La cocina está en la planta baja. = Virtuve ir pirmajā stāvā.	planta → piso; piso → departamento	A
+N	a1:475	la planta	e4	El restaurante está en la última planta. = Restorāns ir pēdējā stāvā.	Las recámaras están en la planta alta. = Guļamistabas ir augšstāvā.	planta → piso	A
+N	a1:475	la planta	c0	el piso = dzīvoklis; stāvs = Busco un piso pequeño. – Es meklēju mazu dzīvokli.	el piso = stāvs; grīda = El piso está limpio. – Grīda ir tīra.	piso (dzīvoklis) → departamento	A
+T	a1:475	la planta	t0	Ar regar (laistīt) tas ir augs, ar primera, segunda vai baja — stāvs, ar del pie — pēdas apakša.	Ar regar (laistīt) tas ir augs, ar baja vai alta — stāvs, ar del pie — pēdas apakša.	planta → piso	B
+T	a1:475	la planta	i0	Uzmanies ar skaitīšanu: la primera planta Spānijā ir viens stāvs virs la planta baja, tātad latviski otrais.	Ar kārtas skaitļa vārdu stāvu sauc el piso: el segundo piso, nevis la segunda planta.	planta → piso	B
+N	a1:478	el sitio	c1	la plaza = laukums; vieta (autobusā, kursā) = No quedan plazas en el curso. – Kursā vairs nav brīvu vietu.	la plaza = laukums = La plaza está llena de gente. – Laukums ir pilns ar cilvēkiem.	plaza (vieta kursā) → lugar	B
+E	a1:479	el/la policía	c0e	El agente me pidió el carné.	El agente me pidió la credencial.	carné → credencial	A
+E	a1:479	el/la policía	c1w	la comisaría	la estación de policía	comisaría → estación de policía	B
+E	a1:479	el/la policía	c1e	La comisaría está cerca.	La estación de policía está cerca.	comisaría → estación de policía	B
+T	a1:480	el correo	x2	Correos ar lielo burtu un bez artikula ir Spānijas pasta uzņēmums: Voy a Correos.	Ikdienā „eju uz pastu” ir Voy al correo. Pasta uzņēmums ir Correos de México.	voy a Correos → voy al correo	A
+E	a1:480	el correo	e2	El correo llega por la mañana.	El correo llega en la mañana.	por la mañana → en la mañana	B
+T	a1:480	el correo	i1	Pasta nodaļa ir la oficina de Correos, nevis „el correo”.	Pasta nodaļa ir la oficina de correos, bet ikdienā to sauc arī vienkārši el correo.	voy a Correos → voy al correo	A
+V	a1:486	el punto	virsraksts	Punkts • Adījums • Šuve	Punkts • Šuve	de punto → tejido	A
+T	a1:486	el punto	x1	Hacer punto nozīmē adīt, un de punto ir adīts: una chaqueta de punto — adīta jaka.	Spēlē los puntos ir punkti, ko kāds iegūst: ganar por dos puntos — uzvarēt ar divu punktu pārsvaru.	hacer punto → tejer	A
+N	a1:486	el punto	e1	El punto de este jersey es muy fino. = Šī džempera adījums ir ļoti smalks.	Este punto del plan es importante. = Šis plāna punkts ir svarīgs.	punto (adījums) → tejido	A
+N	a1:486	el punto	e4	Me gustan los guantes de punto. = Man patīk adīti cimdi.	Marca un punto en el mapa. = Atzīmē kartē punktu!	de punto → tejido	A
+N	a1:486	el punto	c2	tejer = adīt; aust = Mi abuela teje una bufanda. – Mana vecmāmiņa ada šalli.	la puntada = dūriens; šuve = El médico le dio tres puntadas. – Ārsts viņam uzlika trīs šuves.	punto (adījums) → tejido	A
+T	a1:486	el punto	t0	Ar hacer vai de pie apģērba domā par adījumu, pie ārsta — par šuvēm, citur — par punktu.	Pie ārsta domā par šuvēm, citur — par punktu.	hacer punto → tejer	A
+E	a1:498	rosa	e0	Me gusta tu bolso rosa.	Me gusta tu bolsa rosa.	bolso → bolsa	A
+E	a1:498	rosa	c1e	Lleva un jersey morado.	Lleva un suéter morado.	jersey → suéter	A
+T	a1:511	mandar	i1	El mando ir lietvārds: el mando a distancia ir televizora pults.	El mando ir lietvārds „vadība, vara”, bet televizora pults ir el control remoto.	mando a distancia → control remoto	A
+E	a1:514	la llave	e4	Hay agua en el suelo, cierra la llave de paso.	Hay agua en el piso, cierra la llave de paso.	suelo → piso	B
+N	a1:514	la llave	c1	el grifo = krāns (izlietnei) = El grifo de la cocina gotea. – Virtuves krāns pil.	la regadera = duša = La regadera gotea. – Duša pil.	grifo → llave (pats kartītes vārds)	A
+T	a1:514	la llave	i0	Krāns virs izlietnes, no kura tek ūdens, Spānijā ir el grifo, nevis la llave.	Arī krāns virs izlietnes, no kura tek ūdens, ir la llave: La llave de la cocina gotea. — Virtuves krāns pil.	grifo → llave	A
+E	a1:529	el cerdo	e1	Hoy comemos cerdo con patatas.	Hoy comemos cerdo con papas.	patata → papa	A
+E	a1:529	el cerdo	c0e	Quiero un bocadillo de jamón.	Quiero una torta de jamón.	bocadillo → torta	A
+T	a1:545	el segundo	t1	Restorānā de segundo nozīmē „otrajā ēdienā”: De segundo quiero pescado.	Restorānā otro ēdienu sauc el plato fuerte: De plato fuerte quiero pescado.	de segundo → de plato fuerte	A
+E	a1:571	el juego	e4	En el móvil tengo muchos juegos.	En el celular tengo muchos juegos.	móvil → celular	A
+E	a1:571	el juego	c2e	Jugamos al ajedrez.	Jugamos ajedrez.	jugar al → jugar	B
+F	a1:571	el juego	t1	El bolso	La bolsa	bolso → bolsa	A
+E	a1:575	fuerte	c0e	Todavía está débil después de la gripe.	Todavía está débil después de la gripa.	gripe → gripa	B
+F	a1:577	la estrella	x2	Es una estrella del fútbol	Es una estrella del futbol	fútbol → futbol	A
+F	a1:582	la silla	i1	el sillín	el asiento	sillín → asiento	B
+E	a1:585	dulce	e4	Después de comer me apetece un dulce.	Después de comer se me antoja un dulce.	me apetece → se me antoja	B
+F	a1:585	dulce	i1	una tarta dulce	una fruta dulce	tarta → pastel (vajag sieviešu dzimti: fruta)	A
+F	a1:585	dulce	i1	una tarta dulza	una fruta dulza	tarta → pastel (vajag sieviešu dzimti: fruta)	A
+T	a1:589	la bolsa	x0	Galvenā doma: bolsa ir maisiņš vai vienkārša soma, kurā kaut ko nes.	Galvenā doma: bolsa ir maisiņš vai soma, arī sievietes rokassomiņa.	bolso → bolsa	A
+N	a1:589	la bolsa	c0	el bolso = rokassomiņa = Mi bolso es de piel. – Mana rokassomiņa ir no ādas.	la cartera = maks = La cartera está en mi bolsa. – Maks ir manā somā.	bolso → bolsa (pats kartītes vārds)	A
+T	a1:589	la bolsa	t1	Atceries virkni: bolsillo (kabata), bolso (rokassomiņa), bolsa (maisiņš).	Atceries pāri: bolsillo (kabata) un bolsa (maisiņš, soma).	bolso → bolsa	A
+T	a1:589	la bolsa	i0	Sievietes rokassomiņa Spānijā ir el bolso, nevis la bolsa.	Arī sievietes rokassomiņa ir la bolsa: Mi bolsa es de piel. — Mana rokassomiņa ir no ādas.	bolso → bolsa	A
+T	a1:589	la bolsa	i1	Viens burts maina dzimti un nozīmi: el bolso, bet la bolsa.	Vārds ir sieviešu dzimtē: la bolsa, nevis „el bolso”.	bolso → bolsa	A
+V	a1:601	el aseo	virsraksts	Tualete • Ķermeņa kopšana	Uzkopšana • Ķermeņa kopšana	aseo (tualete) → baño	A
+T	a1:601	el aseo	x0	Galvenā doma: el aseo ir tualete, īpaši restorānā, stacijā vai skolā.	Galvenā doma: el aseo ir uzkopšana, kad tīra māju vai citas telpas, un arī ķermeņa kopšana.	aseo (tualete) → baño	A
+T	a1:601	el aseo	x2	Uz durvīm un norādēm bieži redzēsi daudzskaitli Aseos.	Uzkopt māju ir hacer el aseo.	aseo (tualete) → baño	A
+N	a1:601	el aseo	e0	¿Dónde está el aseo, por favor? = Kur, lūdzu, ir tualete?	Los sábados hacemos el aseo de la casa. = Sestdienās mēs uzkopjam māju.	aseo (tualete) → baño	A
+N	a1:601	el aseo	e2	Los aseos están al fondo a la derecha. = Tualetes ir gaiteņa galā pa labi.	Una señora hace el aseo de la oficina. = Kāda kundze uzkopj biroju.	aseo (tualete) → baño	A
+N	a1:601	el aseo	e4	El piso tiene un baño y un aseo. = Dzīvoklī ir vannas istaba un tualete.	Después del aseo la cocina está limpia. = Pēc uzkopšanas virtuve ir tīra.	aseo (tualete) → baño; piso → departamento	A
+N	a1:601	el aseo	c1	el servicio = tualete; pakalpojums = ¿El servicio, por favor? – Kur, lūdzu, ir tualete?	el servicio = pakalpojums; apkalpošana = El servicio de este hotel es bueno. – Šīs viesnīcas apkalpošana ir laba.	servicio (tualete) → baño	A
+T	a1:601	el aseo	t0	Ja jautā „kur?”, tā ir tualete. Ar personal vai productos de tā ir ķermeņa kopšana.	Ar casa vai oficina tā ir uzkopšana. Ar personal vai productos de tā ir ķermeņa kopšana.	aseo (tualete) → baño	A
+T	a1:601	el aseo	t1	Dzīvokļu sludinājumos un aseo ir maza telpa ar podu un izlietni, bez vannas.	Abas nozīmes vieno tīrība: tīra māja un tīrs ķermenis.	aseo (tualete) → baño	A
+T	a1:601	el aseo	i0	Mājas tīrīšana ir la limpieza, nevis el aseo.	Uzkopšanu sauc arī la limpieza: hacer el aseo un hacer la limpieza nozīmē gandrīz to pašu.	aseo (tualete) → baño	A
+T	a1:601	el aseo	i1	Sarunā draugu mājās parasti jautā pēc el baño. Aseo vairāk redzams norādēs.	Tualete ir el baño, nevis el aseo: ¿Dónde está el baño? — Kur ir tualete?	aseo (tualete) → baño	A
+E	a1:606	la puerta	e2	Alguien llama a la puerta.	Alguien toca la puerta.	llamar a la puerta → tocar la puerta	B
+T	a1:606	la puerta	c1m	ieeja; biļete	ieeja	entrada (biļete) → boleto	A
+E	a1:623	mucho	e4	En la nevera hay mucha fruta.	En el refrigerador hay mucha fruta.	nevera → refrigerador	B
+E	a1:627	cuarto	e2	Póngame un cuarto de kilo de queso.	Deme un cuarto de kilo de queso, por favor.	póngame → deme	B
+E	a1:627	cuarto	c2w	el cuarto de baño	el baño	cuarto de baño → baño	B
+E	a1:627	cuarto	c2e	El cuarto de baño está ocupado.	El baño está ocupado.	cuarto de baño → baño	B
+F	a1:627	cuarto	t0	menos cuarto	cuarto para	menos cuarto → cuarto para	B
+T	a1:674	atrás	x2	Vārds ir apstākļa vārds, tāpēc tā forma nemainās un aiz tā neliek lietvārdu.	Vārds ir apstākļa vārds, tāpēc tā forma nemainās. Pirms lietvārda vajag de: atrás de la casa — aiz mājas.	detrás de → atrás de	B
+T	a1:674	atrás	t1	La marcha atrás ir mašīnas atpakaļgaita.	Mašīnas atpakaļgaita ir la reversa, bet kājām atpakaļ iet hacia atrás.	marcha atrás → reversa	A
+T	a1:674	atrás	i0	Ja aiz vārda ir lieta, saki detrás de: detrás de la casa, nevis „atrás de la casa”.	Ja aiz vārda ir lieta, neaizmirsti de: detrás de la casa vai atrás de la casa, nevis „atrás la casa”.	detrás de → atrás de	B
+E	a1:702	despegar	c1e	Pega el sello en el sobre.	Pega el timbre en el sobre.	sello → timbre	A
+E	a1:708	rellenar	e2	Rellenamos la tarta de crema.	Rellenamos el pastel de crema.	tarta → pastel	A
+T	a1:709	la salida	c0m	ieeja; biļete	ieeja	entrada (biļete) → boleto	A
+T	a1:753	menos	x1	Matemātikā un temperatūrā tas ir mīnus: diez menos dos. Pulkstenī tas rāda, cik trūkst: las tres menos diez.	Matemātikā un temperatūrā tas ir mīnus: diez menos dos. Par pulksteni saka citādi: diez para las tres — bez desmit trīs.	las tres menos diez → diez para las tres	B
+E	a1:765	la prueba	c1w	la competición	la competencia	competición → competencia	A
+E	a1:765	la prueba	c1e	Participo en una competición de baile.	Participo en una competencia de baile.	competición → competencia	A
+F	a1:765	la prueba	i1	Prueba esta tarta	Prueba este pastel	tarta → pastel	A
+V	a1:775	el piso	virsraksts	Dzīvoklis • Stāvs • Grīda	Grīda • Stāvs	piso (dzīvoklis) → departamento	A
+T	a1:775	el piso	x0	Galvenā doma: Spānijā piso visbiežāk ir dzīvoklis, bet ar kārtas skaitļa vārdu tas ir stāvs: el tercer piso.	Galvenā doma: piso ir grīda, bet ar kārtas skaitļa vārdu tas ir stāvs: el tercer piso.	piso (dzīvoklis) → departamento; suelo → piso	A
+T	a1:775	el piso	x1	Retāk piso ir grīda vai ceļa virsma, pa kuru staigā: el piso mojado — slapja grīda.	Piso ir virsma, pa kuru staigā: el piso mojado — slapja grīda.	suelo → piso	A
+T	a1:775	el piso	x2	Compartir piso nozīmē īrēt dzīvokli kopā ar citiem.	Dzīvoklis ir cits vārds: el departamento.	piso (dzīvoklis) → departamento	A
+N	a1:775	el piso	e0	Hemos alquilado un piso en el centro. = Mēs esam noīrējuši dzīvokli centrā.	El vaso se cayó al piso. = Glāze nokrita uz grīdas.	piso (dzīvoklis) → departamento; suelo → piso	A
+E	a1:775	el piso	e1	Mi despacho está en el último piso.	Mi oficina está en el último piso.	despacho → oficina	B
+N	a1:775	el piso	e4	Buscan un piso con dos habitaciones. = Viņi meklē dzīvokli ar divām guļamistabām.	Los niños juegan en el piso. = Bērni spēlējas uz grīdas.	piso (dzīvoklis) → departamento; suelo → piso	A
+N	a1:775	el piso	c0	el suelo = grīda; zeme = El vaso se cayó al suelo. – Glāze nokrita uz grīdas.	el suelo = zeme; augsne = El suelo aquí es muy seco. – Zeme šeit ir ļoti sausa.	suelo (grīda) → piso	B
+N	a1:775	el piso	c2	la casa = māja; mājas = Tienen una casa con jardín. – Viņiem ir māja ar dārzu.	el departamento = dzīvoklis = Rento un departamento en el centro. – Es īrēju dzīvokli centrā.	piso (dzīvoklis) → departamento	A
+T	a1:775	el piso	t0	Ar alquilar, comprar vai compartir tas ir dzīvoklis, ar primer, segundo vai último — stāvs, ar mojado — grīda.	Ar primer, segundo vai último tas ir stāvs, ar mojado, sucio vai limpiar — grīda.	piso (dzīvoklis) → departamento	A
+T	a1:775	el piso	t1	Adresē vispirms raksta stāvu, tad dzīvokli: 3.º B nozīmē tercer piso, dzīvoklis B.	Abas nozīmes ir viegli sasaistīt: katram stāvam ir sava grīda.	piso (dzīvoklis) → departamento	A
+T	a1:775	el piso	i0	Grīdu mājās Spānijā parasti sauc el suelo, nevis el piso.	Par dzīvokli nesaki el piso: Busco un departamento — es meklēju dzīvokli.	piso (dzīvoklis) → departamento	A
+F	a1:779	el periódico	i1	Lo pone en el periódico	Eso dice en el periódico	pone (ir rakstīts) → dice	A
+T	a2:33	general	t1	La medicina general ir vispārējā medicīna, bet ģimenes ārstu Spānijā parasti sauc el médico de cabecera vai el médico de familia.	La medicina general ir vispārējā medicīna, bet ģimenes ārstu parasti sauc el médico familiar.	médico de cabecera → médico familiar	B
+E	a2:70	la aplicación	c1e	El uso del móvil está prohibido.	El uso del celular está prohibido.	móvil → celular	A
+F	a2:70	la aplicación	t0	móvil	celular	móvil → celular	A
+E	a2:74	el anuncio	e3	Encontré el piso por un anuncio.	Encontré el departamento por un anuncio.	piso → departamento	A
+E	a2:74	el anuncio	c1e	Hay un aviso en el ascensor.	Hay un aviso en el elevador.	ascensor → elevador	A
+F	a2:74	el anuncio	t0	piso	departamento	piso → departamento	A
+T	a2:74	el aviso	i0	Sludinājums par pārdošanu Spānijā ir el anuncio, nevis el aviso.	Sludinājums par pārdošanu parasti ir el anuncio, nevis el aviso.	Spānijā → parasti	B
+V	a2:81	el parado	virsraksts	Bezdarbnieks • Stāvošs	Stāvošs kājās • Apstājies	parado (bezdarbnieks) → desempleado; de pie → parado	A
+E	a2:81	el parado	es	el parado	parado	el parado (bezdarbnieks) → desempleado; de pie → parado	A
+T	a2:81	el parado	x0	Galvenā doma: el parado ir bezdarbnieks — cilvēks bez darba, bet aiz lietvārda vai pie estar šis vārds nozīmē stāvošs — tāds, kas nekustas.	Galvenā doma: par cilvēku parado ir stāvošs kājās, bet par mašīnu, vilcienu vai pulksteni — apstājies, tāds, kas nekustas.	parado (bezdarbnieks) → desempleado; de pie → parado	A
+T	a2:81	el parado	x2	Estar parado par cilvēku var nozīmēt gan „būt bez darba”, gan „stāvēt un nekustēties”.	Estar parado par cilvēku nozīmē „stāvēt kājās”.	parado (bezdarbnieks) → desempleado; de pie → parado	A
+N	a2:81	el parado	e0	El parado busca trabajo en internet. = Bezdarbnieks meklē darbu internetā.	El profesor está parado junto a la puerta. = Skolotājs stāv pie durvīm.	parado (bezdarbnieks) → desempleado; de pie → parado	A
+N	a2:81	el parado	e2	En esta región hay muchos parados. = Šajā reģionā ir daudz bezdarbnieku.	En el autobús vamos parados. = Autobusā mēs braucam, stāvot kājās.	parado (bezdarbnieks) → desempleado; de pie → parado	A
+E	a2:81	el parado	e3	El ascensor está parado.	El elevador está parado.	ascensor → elevador	A
+N	a2:81	el parado	e4	Hacen un curso para parados. = Viņi rīko kursu bezdarbniekiem.	Estoy parada desde hace una hora. = Es jau stundu stāvu kājās.	parado (bezdarbnieks) → desempleado; de pie → parado	A
+N	a2:81	el parado	c0	el paro = bezdarbs = El paro ha bajado este año. – Bezdarbs šogad ir samazinājies.	sentado = sēdošs; sēdus = El abuelo está sentado en el sofá. – Vectēvs sēž uz dīvāna.	paro → desempleo	A
+N	a2:81	el parado	c2	jubilado = pensionēts; pensionārs = Mi abuelo está jubilado. – Mans vectēvs ir pensijā.	acostado = guļošs; guļus = El niño está acostado en la cama. – Zēns guļ gultā.	parado (bezdarbnieks) → desempleado	A
+T	a2:81	el parado	t0	Ar el, un vai muchos tas ir cilvēks — bezdarbnieks. Pie mašīnas, vilciena vai pulksteņa tas ir stāvošs.	Ja teikumā ir cilvēks, parado parasti ir stāvošs kājās, ja mašīna, vilciens vai pulkstenis — apstājies.	parado (bezdarbnieks) → desempleado	A
+T	a2:81	el parado	t1	Estar en paro nozīmē būt bez darba.	Piecelties kājās ir pararse: Párate, por favor. — Lūdzu, piecelies!	estar en paro → estar desempleado; ponerse de pie → pararse	A
+T	a2:81	el parado	i0	Sieviete bez darba ir la parada; tāpat izskatās vārds la parada — autobusa pietura.	Nejauc ar lietvārdu la parada: tā ir autobusa pietura.	parada (bezdarbniece) → desempleada	A
+T	a2:81	el parado	i1	Oficiālāk bezdarbnieks ir el desempleado.	Cilvēks bez darba ir el desempleado, nevis el parado.	parado (bezdarbnieks) → desempleado	A
+F	a2:91	el médico	t1	el médico de cabecera	el médico familiar	médico de cabecera → médico familiar	B
+T	a2:120	alcanzar	i1	Par naudu, kuras pietiek, Spānijā biežāk saka llegar: No me llega el dinero.	Par naudu, kuras nepietiek, saki No me alcanza el dinero.	no me llega → no me alcanza	A
+E	a2:126	cargar	e0	Tengo que cargar el móvil.	Tengo que cargar el celular.	móvil → celular	A
+E	a2:126	cargar	c2e	Quiero encargar una tarta.	Quiero encargar un pastel.	tarta → pastel	A
+F	a2:126	cargar	t0	móvil	celular	móvil → celular	A
+T	a2:129	la marcha	t1	Poner en marcha nozīmē „iedarbināt”, bet ir de marcha — „iet izklaidēties naktī”.	Poner en marcha nozīmē „iedarbināt”: poner en marcha el motor — iedarbināt motoru.	ir de marcha → salir de fiesta	A
+T	a2:129	la marcha	i0	Mašīnā la marcha ir pārnesums: la marcha atrás — atpakaļgaita.	Mašīnā pārnesums ir la velocidad, bet atpakaļgaita — la reversa, nevis la marcha.	marcha → velocidad; marcha atrás → reversa	A
+E	a2:129	la manifestación	e4	Las manifestaciones cortaron el tráfico.	Las manifestaciones cortaron el tránsito.	tráfico → tránsito	B
+T	a2:129	la manifestación	t1	Sarunvalodā to bieži saīsina: la mani.	Sarunvalodā un ziņās to bieži sauc arī la marcha.	la mani → la marcha	A
+E	a2:134	el impacto	e0	El impacto rompió el cristal del coche.	El impacto rompió el vidrio del coche.	cristal → vidrio	B
+V	a2:143	montar	virsraksts	Jāt • Iekāpt • Salikt	Jāt • Salikt • Iekārtot	montar en (iekāpt) → subirse a	A
+T	a2:143	montar	x0	Galvenā doma: montar a caballo ir jāt ar zirgu, bet montar en un transportlīdzeklis — iekāpt vai braukt.	Galvenā doma: montar a caballo ir jāt ar zirgu, bet montar kādu lietu — salikt to kopā.	montar en (iekāpt) → subirse a	A
+T	a2:143	montar	x1	Mēbeles vai telti montar ir salikt kopā no daļām.	Mēbeles vai telti montar ir salikt kopā no daļām; tā vietā bieži saka armar. Izstādi montar ir iekārtot.	montar (salikt) → armar	B
+T	a2:143	montar	x2	Prievārds palīdz: a caballo, en bici, en el coche, bet montar un armario ir bez prievārda.	Prievārds palīdz: montar a caballo ir ar a, bet montar un armario un montar una exposición — bez prievārda.	montar en (iekāpt) → subirse a	A
+N	a2:143	montar	e1	Los niños montan en el autobús. = Bērni iekāpj autobusā.	Los alumnos montaron una exposición de fotos. = Skolēni iekārtoja fotogrāfiju izstādi.	montar en (iekāpt) → subirse a	A
+T	a2:143	montar	t0	Ar a caballo tas ir jāt, ar en — iekāpt vai braukt, ar mēbelēm un aparātiem — salikt.	Ar a caballo tas ir jāt, ar mēbelēm un aparātiem — salikt, ar exposición — iekārtot.	montar en (iekāpt) → subirse a	A
+T	a2:143	montar	t1	Montar en bici nozīmē braukt ar velosipēdu.	Braukt ar velosipēdu ir andar en bici.	montar en bici → andar en bici	B
+T	a2:143	montar	i0	Par jāšanu ierasti saka montar a caballo ar prievārdu a, bet par velosipēdu montar en bici ar en.	Iekāpt mašīnā vai autobusā ir subirse, nevis montar: Me subo al autobús. — Es iekāpju autobusā.	montar en (iekāpt) → subirse a	A
+E	a2:151	criar	c1e	Cultivamos tomates en el jardín.	Cultivamos jitomates en el jardín.	tomate → jitomate	A
+E	a2:192	el globo	c2w	la bombona	el tanque de gas	bombona → tanque de gas	A
+E	a2:192	el globo	c2e	Hay que cambiar la bombona de gas.	Hay que cambiar el tanque de gas.	bombona → tanque de gas	A
+F	a2:192	el globo	i0	la bombona	el tanque de gas	bombona → tanque de gas	A
+E	a2:201	la barba	e2	Se afeita la barba todos los días.	Se rasura la barba todos los días.	afeitarse → rasurarse	B
+F	a2:201	la barba	t0	afeitarse	rasurarse	afeitarse → rasurarse	B
+V	a2:203	la pila	virsraksts	Baterija • Kaudze • Izlietne	Baterija • Kaudze	pila (izlietne) → fregadero	A
+T	a2:203	la pila	x0	Galvenā doma: pila ir baterija ierīcē, kaudze ar lietām, kas saliktas cita uz citas, un arī izlietne virtuvē.	Galvenā doma: pila ir baterija ierīcē un arī kaudze ar lietām, kas saliktas cita uz citas.	pila (izlietne) → fregadero	A
+T	a2:203	la pila	x2	Baznīcā la pila bautismal ir kristāmtrauks, un tas arī ir trauks ūdenim, tāpat kā izlietne.	Baznīcā la pila bautismal ir kristāmtrauks.	pila (izlietne) → fregadero	A
+E	a2:203	la pila	e0	El mando no tiene pilas.	El control remoto no tiene pilas.	mando → control remoto	A
+N	a2:203	la pila	e2	Deja los vasos en la pila. = Atstāj glāzes izlietnē.	En la mesa hay una pila de periódicos. = Uz galda ir avīžu kaudze.	pila (izlietne) → fregadero	A
+E	a2:203	la pila	c0e	El móvil tiene poca batería.	El celular tiene poca batería.	móvil → celular	A
+E	a2:203	la pila	c2e	Hay un montón de ropa en el suelo.	Hay un montón de ropa en el piso.	suelo → piso	B
+T	a2:203	la pila	t0	Pults, pulkstenis, rotaļlieta — baterija. Šķīvji un ūdens — izlietne. Pila de un daudz vienādu lietu — kaudze.	Pults, pulkstenis, rotaļlieta — baterija. Pila de un daudz vienādu lietu — kaudze.	pila (izlietne) → fregadero	A
+T	a2:203	la pila	i1	Mazgājamā izlietne vannasistabā ir el lavabo, nevis la pila.	Izlietne virtuvē ir el fregadero, bet vannasistabā — el lavabo, nevis la pila.	pila (izlietne) → fregadero	A
+E	a2:209	el algodón	e0	Esta camiseta es de algodón.	Esta playera es de algodón.	camiseta → playera	B
+E	a2:209	el algodón	c0e	El jersey es de lana.	El suéter es de lana.	jersey → suéter	A
+V	a2:251	abonar	virsraksts	Samaksāt • Mēslot • Abonēt	Iemaksāt • Mēslot • Abonēt	abonar (samaksāt) → pagar; a plazos → en abonos	B
+T	a2:251	abonar	x0	Galvenā doma: abonar oficiālā valodā ir samaksāt, bet dārzā un uz lauka — mēslot zemi.	Galvenā doma: abonar ir iemaksāt daļu no summas, bet dārzā un uz lauka — mēslot zemi.	abonar (samaksāt) → pagar; a plazos → en abonos	B
+N	a2:251	abonar	e0	Puede abonar la factura en el banco. = Jūs varat samaksāt rēķinu bankā.	Cada mes abono cien euros a la deuda. = Katru mēnesi es iemaksāju simt eiro parāda dzēšanai.	abonar (samaksāt) → pagar; a plazos → en abonos	A
+E	a2:251	abonar	e1	Mi padre abona los tomates en mayo.	Mi padre abona los jitomates en mayo.	tomate → jitomate	A
+N	a2:251	abonar	e3	Ya he abonado el alquiler. = Es jau esmu samaksājis īri.	Ya he abonado la mitad del precio. = Es jau esmu iemaksājis pusi no cenas.	abonar (samaksāt) → pagar; alquiler → renta	A
+E	a2:251	abonar	c2e	Riega las plantas por la tarde.	Riega las plantas en la tarde.	por la tarde → en la tarde	B
+T	a2:251	abonar	t0	Ja blakus ir factura vai euros, tas ir samaksāt, ja tierra vai plantas — mēslot, ja abonarse a — abonēt.	Ja blakus ir deuda vai euros, tas ir iemaksāt, ja tierra vai plantas — mēslot, ja abonarse a — abonēt.	abonar (samaksāt) → pagar	B
+T	a2:251	abonar	t1	Lietvārds el abono nozīmē gan mēslojumu, gan abonementu, piemēram, el abono de transporte ir transporta mēnešbiļete.	Lietvārds el abono nozīmē gan iemaksu, gan mēslojumu: pagar en abonos ir maksāt pa daļām.	a plazos → en abonos	A
+T	a2:251	abonar	i0	Ikdienas sarunā par maksāšanu saka pagar. Abonar skan oficiāli, to redz rēķinos un paziņojumos.	Samaksāt visu uzreiz ir pagar. Abonar parasti ir iemaksāt tikai daļu.	abonar (samaksāt) → pagar	B
