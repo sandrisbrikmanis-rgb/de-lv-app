@@ -1,0 +1,116 @@
+@ player | Pelaaja • Soitin
+C urheilija = Urheilijat harjoittelevat joka päivä.
+
+@ station | Asema (junien) • Poliisiasema • Paloasema
+X _Huoltoasema_ on amerikkalaisille *gas station*, briteille *petrol station*.
+C laituri = Odota minua laiturilla.
+
+@ appointment | Varattu aika (lääkäriin) • Nimitys virkaan
+T Lääkäri, kampaaja, pankki — *appointment*. Ravintolapöytä tai hotelli — *reservation*.
+
+@ theater | Teatteri • Elokuvateatteri
+X Perusajatus: *theater* on paikka, jossa katsotaan näytelmiä, siis _teatteri_, tai elokuvia, siis _elokuvateatteri_.
+X _Elokuvateatterin_ täysi nimi on *movie theater*, mutta jos puhutaan elokuvasta, pelkkä *theater* riittää.
+X _Teatteritaiteesta_ yleensä puhutaan ilman artikkelia: *She studies theater.* — Hän opiskelee _teatteritaidetta_.
+E Näimme lauantaina _teatterissa_ näytelmän.
+E Tätä elokuvaa esitetään vain _elokuvateattereissa_.
+E _Teatteri_ oli täynnä.
+E Popcornia voi ostaa _elokuvateatterista_.
+E New Yorkissa on monta kuuluisaa _teatteria_.
+C elokuvat = Mennään tänä iltana elokuviin.
+C näytelmä = Näytelmässä on kolme näytöstä.
+C näyttämö, lava = Laulaja käveli lavalle.
+T Jos vieressä on *movie* tai *popcorn*, merkitys on _elokuvateatteri_; jos *play* tai *actors*, merkitys on _teatteri_.
+T _Teatterissa_ katsotaan näytelmää (*a play*), _elokuvateatterissa_ elokuvaa (*a movie*).
+I Amerikkalaiset kirjoittavat *theater*, britit *theatre*. Elokuvateatteri on briteille *cinema*.
+I Brittienglannissa *theatre* tarkoittaa myös leikkaussalia. Yhdysvalloissa se on *operating room*.
+
+@ deep | Syvä • Matala (ääni)
+X Mitta tulee sanan eteen: *two meters deep* — kaksi metriä _syvä_.
+
+@ practice | Harjoitella • Harjoittaa (ammattia)
+X Perusajatus: *practice* on verbinä tehdä jotakin yhä uudelleen: _harjoitella_, jotta osaisi paremmin, tai _harjoittaa_ ammattiaan.
+X Verbin *practice* jälkeen toinen verbi on muodossa, jonka lopussa on -ing: *practice speaking* — _harjoitella_ puhumista.
+X Merkitys _harjoittaa_ sopii lääkäreihin, juristeihin ja uskontoon: *practice law* — _toimia juristina_.
+E Hän _harjoittelee_ pianonsoittoa joka päivä.
+E Tohtori Brown on _harjoittanut_ ammattiaan täällä vuodesta 2005.
+E _Harjoittelimme_ tanssiamme pihalla.
+E Sinun täytyy _harjoitella_ pysäköimistä.
+E Hän on ammattiaan _harjoittava_ juristi.
+C harjoitella, treenata = He harjoittelevat kaksi kertaa viikossa.
+C toistaa = Toista lause minun jälkeeni.
+C opiskella, lukea (kokeeseen) = Minun täytyy lukea kokeeseen.
+T Jos verbin *practice* jälkeen on taito (*the guitar*, *English*), merkitys on _harjoitella_; jos ammattiala (*medicine*, *law*), merkitys on _harjoittaa_.
+T Amerikkalaiset kirjoittavat verbin ja substantiivin samalla tavalla, c-kirjaimella: *to practice*, *the practice*.
+I Britit kirjoittavat verbin s-kirjaimella: *practise*, mutta substantiivin c-kirjaimella: *practice*.
+I Sano *practice swimming*, älä ”practice to swim”.
+
+@ exercise | Tehtävä (oppikirjassa) • Liikunta • Käyttää (oikeutta)
+X Liikkumisesta yleensä sanaa ei voi laskea (*get some exercise*), mutta yksi _harjoitus_ tai _tehtävä_ on *an exercise*.
+
+@ practice | Harjoittelu • Vastaanotto (lääkärin) • Käytäntö
+C lääkärin vastaanotto = Lääkärin vastaanotto avataan kahdeksalta.
+I Amerikkalaiset kirjoittavat sekä substantiivin että verbin *practice*. Britit kirjoittavat verbin s-kirjaimella: *practise*.
+I Opiskelijan harjoittelu yrityksessä ei ole *practice*. Sano *internship*.
+
+@ hike | Vaellus • Hinnankorotus
+X Perusajatus: *hike* on pitkä kävelyretki luonnossa eli _vaellus_. Uutisissa se on myös jyrkkä _hinnankorotus_.
+X Verbinä *hike* on _vaeltaa_: *go hiking* — lähteä _vaeltamaan_.
+X _Korotusta_ tarkentaa edessä oleva sana: *a price hike* — _hinnankorotus_, *a tax hike* — _veronkorotus_.
+E Teimme pitkän _vaelluksen_ kukkuloilla.
+E Ihmiset ovat vihaisia _hinnankorotuksesta_.
+E He _vaelsivat_ vesiputoukselle.
+E Ota _vaellukselle_ mukaan hyvät saappaat.
+E Tammikuussa on tulossa taas uusi _vuokrankorotus_.
+C kävely = Lähdetään kävelylle.
+C kiivetä = Kiipesimme huipulle.
+C kasvu, lisäys; kasvaa = Myynnissä oli kasvua.
+T Jos vieressä on *price*, *rent* tai *tax*, merkitys on _korotus_; jos *boots*, *hills* tai *trail*, merkitys on _vaellus_.
+T *Walk* on lyhyt ja helppo, *hike* on pitkä ja kulkee luonnossa.
+I Sano *go on a hike* tai *go hiking*, älä ”go to hike”.
+I Virallisessa tekstissä _hinnankorotuksesta_ on varmempi käyttää sanaa *increase* tai *rise*; *hike* on puhekielen ja uutisten sana.
+
+@ laundry | Pyykki • Pesula
+C koneellinen (pyykkiä) = Minulla on kaksi koneellista pyykkiä pestävänä.
+
+@ far | Kaukana • Paljon (parempi)
+X Komparatiivi on *farther* tai *further* — _kauempana_, _kauemmas_. Etäisyydestä amerikkalaiset sanovat useammin *farther*.
+I Luvun kanssa ei käytetä sanaa *far*: *It's two kilometers away*, ei ”It's two kilometers far”.
+
+@ further | Kauemmas • Lisää
+X Etäisyydestä puhuttaessa sopivat sekä *further* että *farther* (amerikkalaiset valitsevat useammin sanan *farther*). Merkityksessä _lisää_ sopii vain *further*.
+
+@ workshop | Verstas • Työpaja (kurssi)
+C korjaamo = Autoni on korjaamolla.
+
+@ fairly | Melko • Reilusti
+C aika, melko (puhekielessä) = Elokuva oli aika hyvä.
+
+@ fork | Haarukka • Tienhaara
+I *Fork* tarkoittaa, että yhdestä tiestä tulee kaksi, *intersection* on paikka, jossa tiet risteävät.
+
+@ nurse | Sairaanhoitaja • Imettää
+T *Nursery* on lastenhuone, mutta sairaiden hoitaminen on *nursing*.
+
+@ quiz | Pieni koe • Tietovisa
+X Perusajatus: *quiz* on joukko kysymyksiä, joihin täytyy vastata: koulussa _pieni koe_, viihteenä _tietovisa_.
+X Monikossa z kahdentuu: *quizzes*.
+X Television _tietovisa_ on *quiz show* tai *game show*. Yllättävä _koe_ koulussa on *a pop quiz*.
+E Voitimme radion _tietovisan_.
+E Meillä on huomenna _pieni_ matematiikan _koe_.
+E Tee tämä _tietovisa_ ja ota selvää, kuinka paljon tiedät.
+E Pikkusiskoni rakastaa eläinaiheisia _tietovisoja_.
+E Opettaja piti meille yllättävän _kokeen_.
+C koe = Pääsin kokeesta läpi.
+C tentti, loppukoe = Tentti on kesäkuussa.
+C palapeli, arvoitus = Tässä palapelissä on 500 palaa.
+T Jos *quiz* on televisiossa, radiossa tai lehdessä, merkitys on _tietovisa_; jos koulussa, merkitys on _pieni koe_.
+T Pituuden mukaan: *quiz* – *test* – *exam*, lyhimmästä pisimpään.
+I Brittikoulussa _koe_ on yleensä *test*, ei *quiz*.
+I Matematiikka on amerikkalaisille *math*, briteille *maths*.
+
+@ tour | Kierros (nähtävyyksillä) • Kiertue
+I Koulun retki on *a field trip*, ei *a school tour*.
+
+@ magazine | Aikakauslehti • Lipas (aseen)
+I *Magazine* ei ole myymälä, vaikka joissakin kielissä samannäköinen sana tarkoittaa kauppaa. Kauppa on *store* tai *shop*.
