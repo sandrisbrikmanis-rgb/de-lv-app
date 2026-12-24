@@ -1,8 +1,8 @@
 {
  "id": "pageVerbs",
  "title": "Darbības vārdu pamati",
- "subtitle": "-ar, -er, -ir; 1. un 2. lekcijas darbības vārdi",
- "intro": "1. un 2. lekcijas darbības vārdi un to formas tagadnē.",
+ "subtitle": "-ar, -er, -ir; 1. un 2. nodarbības darbības vārdi",
+ "intro": "1. un 2. nodarbības darbības vārdi un to formas tagadnē.",
  "sections": [
   {
    "key": "grupas",
@@ -43,7 +43,7 @@
   },
   {
    "key": "l1",
-   "title": "1. lekcijas darbības vārdi",
+   "title": "1. nodarbības darbības vārdi",
    "groups": [
     {
      "items": [
@@ -217,7 +217,7 @@
   },
   {
    "key": "l2",
-   "title": "2. lekcijas darbības vārdi",
+   "title": "2. nodarbības darbības vārdi",
    "groups": [
     {
      "items": [

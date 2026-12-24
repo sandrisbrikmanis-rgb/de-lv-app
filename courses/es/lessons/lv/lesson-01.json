@@ -1,8 +1,8 @@
 {
  "id": "lesson1",
- "title": "Lekcija 1",
+ "title": "1. nodarbība",
  "subtitle": "Darbības vārdi tagadnē, vārdiņi, gramatika un pārtulko",
- "intro": "Pirmā lekcija: darbības vārdi tagadnē, vārdiņi, izruna, gramatika un pārtulko.",
+ "intro": "Pirmā nodarbība: darbības vārdi tagadnē, vārdiņi, izruna, gramatika un pārtulko.",
  "sections": [
   {"key": "verbi", "title": "Darbības vārdi tagadnē", "intro": "Darbības vārdi un to locījumi tagadnē.", "groups": [
    {"title": "*venir* — nākt", "items": [
@@ -41,7 +41,7 @@
     {"id": "p.5", "es": "¿Vais vosotros? Sí, vamos.", "lv": "Vai jūs ejat? Jā, mēs ejam."},
     {"id": "p.6", "es": "¿Quién está de pie y canta? Alberto y Marta están de pie y cantan.", "lv": "Kas stāv un dzied? Alberto un Marta stāv un dzied."}]}
   ]},
-  {"key": "vardini", "title": "Vārdiņi", "intro": "Vārdu aptuvenā izruna ir dota iekavās ar latviešu burtiem. Ar lielajiem burtiem rakstīta uzsvērtā zilbe. To jāievēro arī turpmākajās lekcijās.", "groups": [
+  {"key": "vardini", "title": "Vārdiņi", "intro": "Vārdu aptuvenā izruna ir dota iekavās ar latviešu burtiem. Ar lielajiem burtiem rakstīta uzsvērtā zilbe. To jāievēro arī turpmākajās nodarbībās.", "groups": [
    {"items": [
     {"id": "v.1", "es": "nosotros", "ipa": "noSOtros", "lv": "mēs"},
     {"id": "v.2", "lv": "Spāņu patskaņi vienmēr ir īsi un skaidri. Burts o vārdā *nosotros* skan kā vārdā „foto”."},
@@ -58,7 +58,7 @@
   ]},
   {"key": "izruna", "title": "Izruna", "groups": [
    {"items": [
-    {"id": "i.1", "lv": "Vārdu pareiza izruna, apzīmēta latviešu burtiem, ir dota lekcijās."},
+    {"id": "i.1", "lv": "Vārdu pareiza izruna, apzīmēta latviešu burtiem, ir dota nodarbībās."},
     {"id": "i.2", "lv": "Burtu v izrunā tāpat kā b: *venir* (beNIR), *vienes* (BJEnes)."},
     {"id": "i.3", "lv": "Burti ll skan gandrīz kā latviešu j: *ella* (Eja)."},
     {"id": "i.4", "lv": "Burtus qu izrunā kā k: *quién* (kjen)."}]}
@@ -78,7 +78,7 @@
     {"id": "g2.8", "es": "nosotros → -amos", "lv": ""},
     {"id": "g2.9", "es": "vosotros → -áis", "lv": ""},
     {"id": "g2.10", "es": "ellos / ellas → -an", "lv": ""},
-    {"id": "g2.11", "lv": "*venir*, *ir* un *estar* ir neregulāri darbības vārdi. To formas iemācies no tabulām lekcijas sākumā."}]},
+    {"id": "g2.11", "lv": "*venir*, *ir* un *estar* ir neregulāri darbības vārdi. To formas iemācies no tabulām nodarbības sākumā."}]},
    {"title": "Piemēri", "items": [
     {"id": "g3.1", "es": "yo canto", "lv": "es dziedu"},
     {"id": "g3.2", "es": "tú cantas", "lv": "tu dziedi"},
