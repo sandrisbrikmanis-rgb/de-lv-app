@@ -1,0 +1,407 @@
+{
+ "id": "pageWishPast",
+ "title": "Ήθελα εσύ να…",
+ "subtitle": "quería que vinieras, ojalá tuviera, como si",
+ "intro": "Στη σελίδα «Θέλω εσύ να…» έμαθες να λες *Quiero que vengas*. Αν μιλάς για το παρελθόν ή αν εύχεσαι κάτι που δεν ισχύει, χρειάζεται άλλος τύπος: *vinieras*.",
+ "sections": [
+  {
+   "title": "Με μια ματιά",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero que vengas.",
+       "Θέλω να έρθεις."
+      ],
+      [
+       "Quería que vinieras.",
+       "Ήθελα να έρθεις."
+      ],
+      [
+       "¡Ojalá tuviera más tiempo!",
+       "Μακάρι να είχα περισσότερο χρόνο!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Το *vengas* είναι υποτακτική στον ενεστώτα, το *vinieras* υποτακτική στο παρελθόν. Στα ελληνικά μετά το «θέλω» και το «ήθελα» το δεύτερο ρήμα μένει ίδιο: «να έρθεις». Στα ισπανικά αλλάζει κι αυτό."
+    }
+   ]
+  },
+  {
+   "title": "Λεξιλόγιο",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "quería",
+       "ήθελα, ήθελε"
+      ],
+      [
+       "pidió",
+       "ζήτησε"
+      ],
+      [
+       "esperaba",
+       "ήλπιζα, ήλπιζε"
+      ],
+      [
+       "era importante",
+       "ήταν σημαντικό"
+      ],
+      [
+       "el médico",
+       "ο γιατρός"
+      ],
+      [
+       "descansar",
+       "ξεκουράζομαι"
+      ],
+      [
+       "el tiempo",
+       "ο χρόνος"
+      ],
+      [
+       "más",
+       "περισσότερο, πιο"
+      ],
+      [
+       "la luz",
+       "το φως"
+      ],
+      [
+       "apagar → *apagué*",
+       "σβήνω → έσβησα"
+      ],
+      [
+       "el jefe",
+       "ο προϊστάμενος, το αφεντικό"
+      ],
+      [
+       "rico, rica",
+       "πλούσιος, πλούσια"
+      ],
+      [
+       "conocer",
+       "γνωρίζω"
+      ],
+      [
+       "ojalá",
+       "μακάρι"
+      ],
+      [
+       "cerca, más cerca",
+       "κοντά, πιο κοντά"
+      ],
+      [
+       "solo, sola",
+       "μόνος, μόνη"
+      ],
+      [
+       "llover",
+       "βρέχει"
+      ],
+      [
+       "hace sol",
+       "έχει ήλιο"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Πώς σχηματίζονται οι τύποι",
+   "b": [
+    {
+     "t": "text",
+     "s": "Πάρε τον τύπο *ellos* του παρελθόντος, βγάλε το *-ron* και πρόσθεσε *-ra, -ras, -ra, -ramos, -rais, -ran*: *cantaron* → *cantara*, *comieron* → *comiera*. Οι τύποι για το *yo* και για τα *él / ella* είναι ίδιοι."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantara",
+       "comiera",
+       "viviera"
+      ],
+      [
+       "tú",
+       "cantaras",
+       "comieras",
+       "vivieras"
+      ],
+      [
+       "él / ella",
+       "cantara",
+       "comiera",
+       "viviera"
+      ],
+      [
+       "nosotros",
+       "cantáramos",
+       "comiéramos",
+       "viviéramos"
+      ],
+      [
+       "vosotros",
+       "cantarais",
+       "comierais",
+       "vivierais"
+      ],
+      [
+       "ellos / ellas",
+       "cantaran",
+       "comieran",
+       "vivieran"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ο ίδιος κανόνας ισχύει και για τα ανώμαλα ρήματα. Εξαιρέσεις δεν υπάρχουν, αρκεί να ξέρεις τον τύπο *ellos*. Στον τύπο *nosotros* χρειάζεται τόνος."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser, ir*",
+      "*tener*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "fuera",
+       "tuviera",
+       "viniera"
+      ],
+      [
+       "tú",
+       "fueras",
+       "tuvieras",
+       "vinieras"
+      ],
+      [
+       "él / ella",
+       "fuera",
+       "tuviera",
+       "viniera"
+      ],
+      [
+       "nosotros",
+       "fuéramos",
+       "tuviéramos",
+       "viniéramos"
+      ],
+      [
+       "vosotros",
+       "fuerais",
+       "tuvierais",
+       "vinierais"
+      ],
+      [
+       "ellos / ellas",
+       "fueran",
+       "tuvieran",
+       "vinieran"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "estar: *estuvieron* → *estuviera*",
+       "είμαι, βρίσκομαι"
+      ],
+      [
+       "hacer: *hicieron* → *hiciera*",
+       "κάνω"
+      ],
+      [
+       "poder: *pudieron* → *pudiera*",
+       "μπορώ"
+      ],
+      [
+       "decir: *dijeron* → *dijera*",
+       "λέω"
+      ],
+      [
+       "saber: *supieron* → *supiera*",
+       "ξέρω"
+      ],
+      [
+       "dormir: *durmieron* → *durmiera*",
+       "κοιμάμαι"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Στα βιβλία θα δεις και τύπους με *-se*: *cantase*, *tuviese*. Σημαίνουν το ίδιο. Στον προφορικό λόγο φτάνει το *-ra*."
+    }
+   ]
+  },
+  {
+   "title": "Ήθελα να…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Μετά από τις ίδιες εκφράσεις που παίρνουν *venga* (*querer que*, *pedir que*, *esperar que*, *es importante que*), στο παρελθόν λέμε συνήθως *viniera*. Κοίτα το πρώτο ρήμα: *quiero* → *vengas*, *quería* → *vinieras*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quería que los niños durmieran.",
+       "Η μητέρα ήθελε να κοιμηθούν τα παιδιά."
+      ],
+      [
+       "Pablo me pidió que le ayudara.",
+       "Ο Πάμπλο μου ζήτησε να τον βοηθήσω."
+      ],
+      [
+       "El médico me aconsejó que descansara.",
+       "Ο γιατρός με συμβούλεψε να ξεκουραστώ."
+      ],
+      [
+       "Era importante que Ana lo supiera.",
+       "Ήταν σημαντικό να το ξέρει η Άνα."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Το ίδιο γίνεται και μετά τα *para que* και *antes de que*, αν διηγούμαστε κάτι από το παρελθόν:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Apagué la luz para que el niño durmiera.",
+       "Έσβησα το φως για να κοιμηθεί το παιδί."
+      ],
+      [
+       "Llegamos a casa antes de que lloviera.",
+       "Φτάσαμε στο σπίτι πριν βρέξει."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡Ojalá tuviera!* — μακάρι να είχα!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Με το *ojalá venga* ελπίζεις ότι θα γίνει: «μακάρι να έρθει». Με το *ojalá viniera* λες ότι δεν ισχύει ή ότι μάλλον δεν θα γίνει: «μακάρι να ερχόταν»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga sol mañana!",
+       "Μακάρι να έχει ήλιο αύριο! (είναι πιθανό)"
+      ],
+      [
+       "¡Ojalá fuera rico!",
+       "Μακάρι να ήμουν πλούσιος! (αλλά δεν είμαι)"
+      ],
+      [
+       "¡Ojalá la abuela viviera más cerca!",
+       "Μακάρι να έμενε πιο κοντά η γιαγιά!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*como si* — σαν να",
+   "b": [
+    {
+     "t": "text",
+     "s": "Μετά το *como si* βάζουμε τον ίδιο τύπο, ακόμα κι αν μιλάμε για το παρόν."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis habla como si fuera el jefe.",
+       "Ο Λουίς μιλάει σαν να ήταν το αφεντικό."
+      ],
+      [
+       "Me saluda como si me conociera.",
+       "Με χαιρετάει σαν να με ήξερε."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Προσοχή",
+   "b": [
+    {
+     "t": "text",
+     "s": "Αν και τις δύο πράξεις τις κάνει ο ίδιος άνθρωπος, και στο παρελθόν φτάνει ο βασικός τύπος: *Quería venir.* — Ήθελα να έρθω."
+    },
+    {
+     "t": "text",
+     "s": "Μετά το *sabía que* (ήξερα ότι) και το *vi que* (είδα ότι) δεν βάζουμε αυτόν τον τύπο: *Sabía que Ana estaba en casa.* — Ήξερα ότι η Άνα ήταν στο σπίτι."
+    }
+   ]
+  },
+  {
+   "title": "Μετάφρασε",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ήθελα να με βοηθήσεις.",
+       "Quería que me ayudaras."
+      ],
+      [
+       "Ο δάσκαλος ήθελε να μελετάμε.",
+       "El profesor quería que estudiáramos."
+      ],
+      [
+       "Μακάρι να είχα έναν σκύλο! (αλλά δεν έχω)",
+       "¡Ojalá tuviera un perro!"
+      ],
+      [
+       "Η Άνα τραγουδάει σαν να ήταν μόνη της.",
+       "Ana canta como si estuviera sola."
+      ],
+      [
+       "Άνοιξα την πόρτα για να βγει η γάτα. (χθες)",
+       "Abrí la puerta para que saliera el gato."
+      ],
+      [
+       "Ήταν σημαντικό να έρθεις.",
+       "Era importante que vinieras."
+      ],
+      [
+       "Ήθελα να τραγουδήσω.",
+       "Quería cantar."
+      ],
+      [
+       "Μακάρι να το ήξερα! (αλλά δεν το ξέρω)",
+       "¡Ojalá lo supiera!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Προτείνεται μετά τις σελίδες «Παρελθόν: τύποι που αλλάζουν», «Όταν, για να, πριν» και «Αμφιβολίες, ευχές, συναισθήματα, “ακόμα κι αν”»"
+}
