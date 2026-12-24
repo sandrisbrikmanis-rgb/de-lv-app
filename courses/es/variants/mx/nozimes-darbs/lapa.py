@@ -41,6 +41,11 @@ def why(r):
     if (e,l) in W: return W[(e,l)]
     if e in P and (r[6].startswith('sk.') or T.search(r[6]) or 'saskaņot' in r[6] or e in('fino','la reserva','la barra')): return P[e]
     w=r[6]; assert not T.search(w),(e,l,w)
+    m=re.fullmatch(r'([^→;:]{1,45}) → ([^→;:]{1,45})',w)
+    if m:
+        def q(x):
+            y=re.match(r'([^(]+?)(\s*\(.*)?$',x.strip().rstrip('.')); return f'„{y[1]}”'+(y[2] or '')
+        return f'Spānijā: {q(m[1])}; Meksikā: {q(m[2])}.'
     return w[0].upper()+w[1:]+('' if w[-1] in '.!?' else '.')
 N={'x':'Skaidrojums','e':'Piemērs','c':'Salīdzinājums','t':'Padoms','i':'Svarīgi'}
 def txt(c,l):
