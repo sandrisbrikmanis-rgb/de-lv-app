@@ -82,12 +82,12 @@
       },
       {
        "id": "d.15",
-       "es": "¿Dónde está el cuadro?",
+       "es": "¿Dónde cuelga el cuadro?",
        "lv": "Where is the picture hanging?"
       },
       {
        "id": "d.16",
-       "es": "El cuadro está encima del piano.",
+       "es": "El cuadro cuelga encima del piano.",
        "lv": "The picture is hanging above the piano."
       },
       {
@@ -379,6 +379,12 @@
        "es": "así",
        "lv": "so, thus",
        "ipa": "ah-SEE"
+      },
+      {
+       "id": "v.41",
+       "es": "ponerse",
+       "lv": "to go and stand (somewhere)",
+       "ipa": "poh-NEHR-seh"
       }
      ]
     }
@@ -805,9 +811,9 @@
        "id": "t.1",
        "type": "translate",
        "lv": "The teacher comes into the classroom.",
-       "es": "El profesor entra en el aula.",
+       "es": "El profesor viene al aula.",
        "also": [
-        "El profesor viene al aula."
+        "El profesor entra en el aula."
        ]
       },
       {
@@ -835,9 +841,9 @@
        "id": "t.5",
        "type": "translate",
        "lv": "Then the teacher calls on a pupil.",
-       "es": "Luego el profesor llama a un alumno.",
+       "es": "Después el profesor llama a un alumno.",
        "also": [
-        "Después el profesor llama a un alumno."
+        "Luego el profesor llama a un alumno."
        ]
       },
       {

@@ -87,8 +87,8 @@
       },
       {
        "id": "d.16",
-       "es": "Saluda al hombre y entra con él en la habitación.",
-       "lv": "El îl salută pe bărbat și intră cu el în cameră."
+       "es": "Saluda al hombre y va con él a la habitación.",
+       "lv": "El îl salută pe bărbat și merge cu el în cameră."
       },
       {
        "id": "d.17",
@@ -164,12 +164,6 @@
        "es": "de",
        "lv": "no",
        "ipa": "de"
-      },
-      {
-       "id": "v.6",
-       "es": "desde",
-       "lv": "de la, din (dintr-un loc)",
-       "ipa": "DESde"
       },
       {
        "id": "v.7",
@@ -332,6 +326,24 @@
        "es": "llegar",
        "lv": "a ajunge, a sosi",
        "ipa": "ieGAR"
+      },
+      {
+       "id": "v.34",
+       "es": "sacar de",
+       "lv": "a scoate din",
+       "ipa": "saKAR de"
+      },
+      {
+       "id": "v.35",
+       "es": "quitar de",
+       "lv": "a lua de pe",
+       "ipa": "kiTAR de"
+      },
+      {
+       "id": "v.36",
+       "es": "me quito",
+       "lv": "îmi scot (de pe mine)",
+       "ipa": "me KIto"
       }
      ]
     }
@@ -718,9 +730,9 @@
        "id": "t.5",
        "type": "translate",
        "lv": "Scot găleata din pivniță.",
-       "es": "Saco el cubo del sótano.",
+       "es": "Subo el cubo del sótano.",
        "also": [
-        "Subo el cubo del sótano."
+        "Saco el cubo del sótano."
        ]
       },
       {
@@ -736,9 +748,9 @@
        "id": "t.7",
        "type": "translate",
        "lv": "Tabloul atârnă pe perete.",
-       "es": "El cuadro está en la pared.",
+       "es": "El cuadro cuelga de la pared.",
        "also": [
-        "El cuadro cuelga de la pared."
+        "El cuadro está en la pared."
        ]
       },
       {

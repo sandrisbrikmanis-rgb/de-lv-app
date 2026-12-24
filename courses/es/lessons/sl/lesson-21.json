@@ -87,8 +87,8 @@
       },
       {
        "id": "d.16",
-       "es": "Saluda al hombre y entra con él en la habitación.",
-       "lv": "Pozdravi moškega in z njim vstopi v sobo."
+       "es": "Saluda al hombre y va con él a la habitación.",
+       "lv": "Pozdravi moškega in gre z njim v sobo."
       },
       {
        "id": "d.17",
@@ -164,12 +164,6 @@
        "es": "de",
        "lv": "no",
        "ipa": "de"
-      },
-      {
-       "id": "v.6",
-       "es": "desde",
-       "lv": "od, iz, z / s (od nekod)",
-       "ipa": "DESde"
       },
       {
        "id": "v.7",
@@ -332,6 +326,24 @@
        "es": "llegar",
        "lv": "priti, prispeti",
        "ipa": "jeGAR"
+      },
+      {
+       "id": "v.34",
+       "es": "sacar de",
+       "lv": "vzeti iz, izvleči iz",
+       "ipa": "saKAR de"
+      },
+      {
+       "id": "v.35",
+       "es": "quitar de",
+       "lv": "sneti s",
+       "ipa": "kiTAR de"
+      },
+      {
+       "id": "v.36",
+       "es": "me quito",
+       "lv": "snamem (s sebe)",
+       "ipa": "me KIto"
       }
      ]
     }
@@ -718,15 +730,15 @@
        "id": "t.5",
        "type": "translate",
        "lv": "Vedro nesem iz kleti.",
-       "es": "Saco el cubo del sótano.",
+       "es": "Subo el cubo del sótano.",
        "also": [
-        "Subo el cubo del sótano."
+        "Saco el cubo del sótano."
        ]
       },
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "S glave snamem kapo.",
+       "lv": "Z glave snamem kapo.",
        "es": "Me quito el gorro de la cabeza.",
        "also": [
         "Me quito el gorro."
@@ -736,9 +748,9 @@
        "id": "t.7",
        "type": "translate",
        "lv": "Slika visi na steni.",
-       "es": "El cuadro está en la pared.",
+       "es": "El cuadro cuelga de la pared.",
        "also": [
-        "El cuadro cuelga de la pared."
+        "El cuadro está en la pared."
        ]
       },
       {

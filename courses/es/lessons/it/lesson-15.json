@@ -376,6 +376,18 @@
        "id": "v.42",
        "es": "ellos comen",
        "lv": "loro mangiano"
+      },
+      {
+       "id": "v.43",
+       "es": "mamá",
+       "lv": "mamma",
+       "ipa": "maMA"
+      },
+      {
+       "id": "v.44",
+       "es": "está bueno, está buena",
+       "lv": "è buono, è buona (di sapore)",
+       "ipa": "esTA BUEno, esTA BUEna"
       }
      ]
     }
@@ -695,7 +707,10 @@
        "id": "t.9",
        "type": "translate",
        "lv": "Com’è la pera?",
-       "es": "¿Qué tal está la pera?"
+       "es": "¿Cómo está la pera?",
+       "also": [
+        "¿Qué tal está la pera?"
+       ]
       },
       {
        "id": "t.10",

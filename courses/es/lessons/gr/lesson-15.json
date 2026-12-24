@@ -376,6 +376,18 @@
        "id": "v.42",
        "es": "ellos comen",
        "lv": "αυτοί / αυτές τρώνε"
+      },
+      {
+       "id": "v.43",
+       "es": "mamá",
+       "lv": "μαμά",
+       "ipa": "μαΜΑ"
+      },
+      {
+       "id": "v.44",
+       "es": "está bueno, está buena",
+       "lv": "είναι νόστιμο",
+       "ipa": "εσΤΑ ΜΠΟΥΕνο, εσΤΑ ΜΠΟΥΕνα"
       }
      ]
     }
@@ -695,7 +707,10 @@
        "id": "t.9",
        "type": "translate",
        "lv": "Τι γεύση έχει το αχλάδι;",
-       "es": "¿Qué tal está la pera?"
+       "es": "¿Cómo está la pera?",
+       "also": [
+        "¿Qué tal está la pera?"
+       ]
       },
       {
        "id": "t.10",

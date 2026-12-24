@@ -27,17 +27,17 @@
       },
       {
        "id": "d.4",
-       "es": "El profesor pregunta a los alumnos, pero Pablo habla muy bajo.",
+       "es": "El profesor pregunta a los alumnos, pero Pablo habla en voz muy baja.",
        "lv": "De Léierer freet d’Schüler, awer de Pablo schwätzt ganz lues."
       },
       {
        "id": "d.5",
-       "es": "El profesor dice: «Pablo, ¡no hables bajo, habla alto!».",
+       "es": "El profesor dice: «Pablo, ¡no hables en voz baja, habla en voz alta!».",
        "lv": "De Léierer seet: „Pablo, schwätz net lues, schwätz haart!“"
       },
       {
        "id": "d.6",
-       "es": "Ahora Pablo habla alto, todos los alumnos hablan alto.",
+       "es": "Ahora Pablo habla en voz alta, todos los alumnos hablan en voz alta.",
        "lv": "Elo schwätzt de Pablo haart, all d’Schüler schwätzen haart."
       },
       {
@@ -335,6 +335,12 @@
        "es": "el zapatero",
        "lv": "de Schouster",
        "ipa": "él thapaTÉro"
+      },
+      {
+       "id": "v.37",
+       "es": "la joven",
+       "lv": "déi jonk Fra",
+       "ipa": "la CHObén"
       }
      ]
     }
@@ -513,7 +519,7 @@
       },
       {
        "id": "g4.3",
-       "lv": "De verneinten Imperativ huet eng aner Form: *¡No hables bajo!* — Schwätz net lues! Léier dës Form fir den Ufank als fäerdege Saz."
+       "lv": "De verneinten Imperativ huet eng aner Form: *¡No hables en voz baja!* — Schwätz net lues! Léier dës Form fir den Ufank als fäerdege Saz."
       }
      ],
      "id": "g-pav"
@@ -689,14 +695,14 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "Hues du d’Fënster opgemaach?",
-       "es": "¿Has abierto la ventana?"
+       "lv": "Méchs du d’Fënster op?",
+       "es": "¿Abres la ventana?"
       },
       {
        "id": "t.7",
        "type": "translate",
-       "lv": "Nee, ech hunn d’Fënster net opgemaach.",
-       "es": "No, no he abierto la ventana."
+       "lv": "Nee, ech maachen d’Fënster net op.",
+       "es": "No, no abro la ventana."
       },
       {
        "id": "t.8",
@@ -720,9 +726,9 @@
        "id": "t.11",
        "type": "translate",
        "lv": "Schwätz net lues!",
-       "es": "¡No hables bajo!",
+       "es": "¡No hables en voz baja!",
        "also": [
-        "¡No hables en voz baja!"
+        "¡No hables bajo!"
        ]
       },
       {
@@ -738,9 +744,9 @@
        "id": "t.13",
        "type": "translate",
        "lv": "All d’Schüler schwätzen haart.",
-       "es": "Todos los alumnos hablan alto.",
+       "es": "Todos los alumnos hablan en voz alta.",
        "also": [
-        "Todos los alumnos hablan en voz alta."
+        "Todos los alumnos hablan alto."
        ]
       },
       {

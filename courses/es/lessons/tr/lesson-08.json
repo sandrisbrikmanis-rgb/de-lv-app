@@ -27,17 +27,17 @@
       },
       {
        "id": "d.4",
-       "es": "El profesor pregunta a los alumnos, pero Pablo habla muy bajo.",
+       "es": "El profesor pregunta a los alumnos, pero Pablo habla en voz muy baja.",
        "lv": "Öğretmen öğrencilere soruyor ama Pablo çok alçak sesle konuşuyor."
       },
       {
        "id": "d.5",
-       "es": "El profesor dice: «Pablo, ¡no hables bajo, habla alto!».",
+       "es": "El profesor dice: «Pablo, ¡no hables en voz baja, habla en voz alta!».",
        "lv": "Öğretmen “Pablo, alçak sesle konuşma, yüksek sesle konuş!” diyor."
       },
       {
        "id": "d.6",
-       "es": "Ahora Pablo habla alto, todos los alumnos hablan alto.",
+       "es": "Ahora Pablo habla en voz alta, todos los alumnos hablan en voz alta.",
        "lv": "Şimdi Pablo yüksek sesle konuşuyor, bütün öğrenciler yüksek sesle konuşuyor."
       },
       {
@@ -335,6 +335,12 @@
        "es": "el zapatero",
        "lv": "ayakkabıcı",
        "ipa": "el thapaTEro"
+      },
+      {
+       "id": "v.37",
+       "es": "la joven",
+       "lv": "genç kadın",
+       "ipa": "la HOben"
       }
      ]
     }
@@ -513,7 +519,7 @@
       },
       {
        "id": "g4.3",
-       "lv": "Olumsuz emrin biçimi farklıdır: *¡No hables bajo!* — Alçak sesle konuşma! Bu biçimi şimdilik kalıp olarak öğren."
+       "lv": "Olumsuz emrin biçimi farklıdır: *¡No hables en voz baja!* — Alçak sesle konuşma! Bu biçimi şimdilik kalıp olarak öğren."
       }
      ],
      "id": "g-pav"
@@ -689,14 +695,14 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "Pencereyi açtın mı?",
-       "es": "¿Has abierto la ventana?"
+       "lv": "Pencereyi açıyor musun?",
+       "es": "¿Abres la ventana?"
       },
       {
        "id": "t.7",
        "type": "translate",
-       "lv": "Hayır, pencereyi açmadım.",
-       "es": "No, no he abierto la ventana."
+       "lv": "Hayır, pencereyi açmıyorum.",
+       "es": "No, no abro la ventana."
       },
       {
        "id": "t.8",
@@ -720,9 +726,9 @@
        "id": "t.11",
        "type": "translate",
        "lv": "Alçak sesle konuşma!",
-       "es": "¡No hables bajo!",
+       "es": "¡No hables en voz baja!",
        "also": [
-        "¡No hables en voz baja!"
+        "¡No hables bajo!"
        ]
       },
       {
@@ -738,9 +744,9 @@
        "id": "t.13",
        "type": "translate",
        "lv": "Bütün öğrenciler yüksek sesle konuşuyor.",
-       "es": "Todos los alumnos hablan alto.",
+       "es": "Todos los alumnos hablan en voz alta.",
        "also": [
-        "Todos los alumnos hablan en voz alta."
+        "Todos los alumnos hablan alto."
        ]
       },
       {

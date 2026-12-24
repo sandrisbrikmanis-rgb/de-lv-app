@@ -181,7 +181,7 @@
       {
        "id": "v.9",
        "es": "mayor",
-       "lv": "постар",
+       "lv": "постар; стар (за човек)",
        "ipa": "маЈОР"
       },
       {
@@ -321,6 +321,12 @@
        "es": "el hijo, la hija",
        "lv": "син, ќерка",
        "ipa": "ел Ихо, ла Иха"
+      },
+      {
+       "id": "v.33",
+       "es": "e",
+       "lv": "и (наместо *y* пред i)",
+       "ipa": "е"
       }
      ]
     }
@@ -636,9 +642,9 @@
        "id": "t.24",
        "type": "translate",
        "lv": "Какво е мастилото?",
-       "es": "¿De qué color es la tinta?",
+       "es": "¿Cómo es la tinta?",
        "also": [
-        "¿Cómo es la tinta?"
+        "¿De qué color es la tinta?"
        ]
       },
       {
@@ -651,9 +657,9 @@
        "id": "t.26",
        "type": "translate",
        "lv": "Каква е кредата?",
-       "es": "¿De qué color es la tiza?",
+       "es": "¿Cómo es la tiza?",
        "also": [
-        "¿Cómo es la tiza?"
+        "¿De qué color es la tiza?"
        ]
       },
       {
@@ -666,9 +672,9 @@
        "id": "t.28",
        "type": "translate",
        "lv": "Какви се цвеќињата?",
-       "es": "¿De qué color son las flores?",
+       "es": "¿Cómo son las flores?",
        "also": [
-        "¿Cómo son las flores?"
+        "¿De qué color son las flores?"
        ]
       },
       {

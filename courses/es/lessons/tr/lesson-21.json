@@ -87,8 +87,8 @@
       },
       {
        "id": "d.16",
-       "es": "Saluda al hombre y entra con él en la habitación.",
-       "lv": "Adama selam veriyor ve onunla birlikte odaya giriyor."
+       "es": "Saluda al hombre y va con él a la habitación.",
+       "lv": "Adama selam veriyor ve onunla birlikte odaya gidiyor."
       },
       {
        "id": "d.17",
@@ -164,12 +164,6 @@
        "es": "de",
        "lv": "no",
        "ipa": "de"
-      },
-      {
-       "id": "v.6",
-       "es": "desde",
-       "lv": "-den/-dan (bir yerden)",
-       "ipa": "DESde"
       },
       {
        "id": "v.7",
@@ -332,6 +326,24 @@
        "es": "llegar",
        "lv": "varmak, ulaşmak",
        "ipa": "yeGAR"
+      },
+      {
+       "id": "v.34",
+       "es": "sacar de",
+       "lv": "(bir şeyin içinden) çıkarmak, çekip çıkarmak",
+       "ipa": "saKAR de"
+      },
+      {
+       "id": "v.35",
+       "es": "quitar de",
+       "lv": "(bir yerden) indirmek, çıkarmak",
+       "ipa": "kiTAR de"
+      },
+      {
+       "id": "v.36",
+       "es": "me quito",
+       "lv": "çıkarıyorum (üstümden)",
+       "ipa": "me Kİto"
       }
      ]
     }
@@ -718,9 +730,9 @@
        "id": "t.5",
        "type": "translate",
        "lv": "Kovayı bodrumdan çıkarıyorum.",
-       "es": "Saco el cubo del sótano.",
+       "es": "Subo el cubo del sótano.",
        "also": [
-        "Subo el cubo del sótano."
+        "Saco el cubo del sótano."
        ]
       },
       {
@@ -736,9 +748,9 @@
        "id": "t.7",
        "type": "translate",
        "lv": "Resim duvarda asılı.",
-       "es": "El cuadro está en la pared.",
+       "es": "El cuadro cuelga de la pared.",
        "also": [
-        "El cuadro cuelga de la pared."
+        "El cuadro está en la pared."
        ]
       },
       {

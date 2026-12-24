@@ -87,8 +87,8 @@
       },
       {
        "id": "d.16",
-       "es": "Saluda al hombre y entra con él en la habitación.",
-       "lv": "Він вітає чоловіка й заходить разом із ним до кімнати."
+       "es": "Saluda al hombre y va con él a la habitación.",
+       "lv": "Він вітає чоловіка й іде разом із ним до кімнати."
       },
       {
        "id": "d.17",
@@ -164,12 +164,6 @@
        "es": "de",
        "lv": "но",
        "ipa": "де"
-      },
-      {
-       "id": "v.6",
-       "es": "desde",
-       "lv": "від, з (з якогось місця)",
-       "ipa": "ДЕСде"
       },
       {
        "id": "v.7",
@@ -332,6 +326,24 @@
        "es": "llegar",
        "lv": "прибувати, приходити",
        "ipa": "єҐАР"
+      },
+      {
+       "id": "v.34",
+       "es": "sacar de",
+       "lv": "виймати з, витягати з",
+       "ipa": "саКАР де"
+      },
+      {
+       "id": "v.35",
+       "es": "quitar de",
+       "lv": "знімати з",
+       "ipa": "кіТАР де"
+      },
+      {
+       "id": "v.36",
+       "es": "me quito",
+       "lv": "я знімаю (із себе)",
+       "ipa": "ме КІто"
       }
      ]
     }
@@ -718,9 +730,9 @@
        "id": "t.5",
        "type": "translate",
        "lv": "Я виношу відро з підвалу.",
-       "es": "Saco el cubo del sótano.",
+       "es": "Subo el cubo del sótano.",
        "also": [
-        "Subo el cubo del sótano."
+        "Saco el cubo del sótano."
        ]
       },
       {
@@ -736,9 +748,9 @@
        "id": "t.7",
        "type": "translate",
        "lv": "Картина висить на стіні.",
-       "es": "El cuadro está en la pared.",
+       "es": "El cuadro cuelga de la pared.",
        "also": [
-        "El cuadro cuelga de la pared."
+        "El cuadro está en la pared."
        ]
       },
       {

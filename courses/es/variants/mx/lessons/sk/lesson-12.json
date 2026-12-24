@@ -26,12 +26,6 @@
  "g6.1": {
   "lv": "Farby sú prídavné mená a zhodujú sa s podstatným menom: *la flor es roja, el árbol es verde*. Slová zakončené na -e alebo na spoluhlásku (verde, azul, gris) a slovo café sa podľa rodu nemenia."
  },
- "t.26": {
-  "es": "¿De qué color es el gis?",
-  "also": [
-   "¿Cómo es el gis?"
-  ]
- },
  "t.27": {
   "es": "Es blanco."
  },
@@ -39,6 +33,12 @@
   "es": "¿Son felices?",
   "also": [
    "¿Ustedes son felices?"
+  ]
+ },
+ "t.26": {
+  "es": "¿Cómo es el gis?",
+  "also": [
+   "¿De qué color es el gis?"
   ]
  }
 }

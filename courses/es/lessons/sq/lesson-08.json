@@ -27,17 +27,17 @@
       },
       {
        "id": "d.4",
-       "es": "El profesor pregunta a los alumnos, pero Pablo habla muy bajo.",
+       "es": "El profesor pregunta a los alumnos, pero Pablo habla en voz muy baja.",
        "lv": "Mësuesi pyet nxënësit, por Pablo flet me zë shumë të ulët."
       },
       {
        "id": "d.5",
-       "es": "El profesor dice: «Pablo, ¡no hables bajo, habla alto!».",
+       "es": "El profesor dice: «Pablo, ¡no hables en voz baja, habla en voz alta!».",
        "lv": "Mësuesi thotë: “Pablo, mos fol me zë të ulët, fol me zë të lartë!”"
       },
       {
        "id": "d.6",
-       "es": "Ahora Pablo habla alto, todos los alumnos hablan alto.",
+       "es": "Ahora Pablo habla en voz alta, todos los alumnos hablan en voz alta.",
        "lv": "Tani Pablo flet me zë të lartë, të gjithë nxënësit flasin me zë të lartë."
       },
       {
@@ -335,6 +335,12 @@
        "es": "el zapatero",
        "lv": "këpucar",
        "ipa": "el thapaTEro"
+      },
+      {
+       "id": "v.37",
+       "es": "la joven",
+       "lv": "vajzë e re, grua e re",
+       "ipa": "la HOben"
       }
      ]
     }
@@ -513,7 +519,7 @@
       },
       {
        "id": "g4.3",
-       "lv": "Urdhërorja mohore ka një trajtë tjetër: *¡No hables bajo!* — Mos fol me zë të ulët! Tani për tani mësoje këtë trajtë si shprehje të gatshme."
+       "lv": "Urdhërorja mohore ka një trajtë tjetër: *¡No hables en voz baja!* — Mos fol me zë të ulët! Tani për tani mësoje këtë trajtë si shprehje të gatshme."
       }
      ],
      "id": "g-pav"
@@ -689,14 +695,14 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "A e ke hapur dritaren?",
-       "es": "¿Has abierto la ventana?"
+       "lv": "A e hap dritaren?",
+       "es": "¿Abres la ventana?"
       },
       {
        "id": "t.7",
        "type": "translate",
-       "lv": "Jo, unë nuk e kam hapur dritaren.",
-       "es": "No, no he abierto la ventana."
+       "lv": "Jo, unë nuk e hap dritaren.",
+       "es": "No, no abro la ventana."
       },
       {
        "id": "t.8",
@@ -720,9 +726,9 @@
        "id": "t.11",
        "type": "translate",
        "lv": "Mos fol me zë të ulët!",
-       "es": "¡No hables bajo!",
+       "es": "¡No hables en voz baja!",
        "also": [
-        "¡No hables en voz baja!"
+        "¡No hables bajo!"
        ]
       },
       {
@@ -738,9 +744,9 @@
        "id": "t.13",
        "type": "translate",
        "lv": "Të gjithë nxënësit flasin me zë të lartë.",
-       "es": "Todos los alumnos hablan alto.",
+       "es": "Todos los alumnos hablan en voz alta.",
        "also": [
-        "Todos los alumnos hablan en voz alta."
+        "Todos los alumnos hablan alto."
        ]
       },
       {

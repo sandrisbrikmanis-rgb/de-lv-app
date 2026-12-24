@@ -26,12 +26,6 @@
  "g6.1": {
   "lv": "Barve so pridevniki in se ujemajo s samostalnikom: *la flor es roja, el árbol es verde*. Besede na -e ali na soglasnik (verde, azul, gris) in beseda café se po spolu ne spreminjajo."
  },
- "t.26": {
-  "es": "¿De qué color es el gis?",
-  "also": [
-   "¿Cómo es el gis?"
-  ]
- },
  "t.27": {
   "es": "Es blanco."
  },
@@ -39,6 +33,12 @@
   "es": "¿Son felices?",
   "also": [
    "¿Ustedes son felices?"
+  ]
+ },
+ "t.26": {
+  "es": "¿Cómo es el gis?",
+  "also": [
+   "¿De qué color es el gis?"
   ]
  }
 }

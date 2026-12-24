@@ -27,17 +27,17 @@
       },
       {
        "id": "d.4",
-       "es": "El profesor pregunta a los alumnos, pero Pablo habla muy bajo.",
+       "es": "El profesor pregunta a los alumnos, pero Pablo habla en voz muy baja.",
        "lv": "Læreren spør elevene, men Pablo snakker veldig lavt."
       },
       {
        "id": "d.5",
-       "es": "El profesor dice: «Pablo, ¡no hables bajo, habla alto!».",
+       "es": "El profesor dice: «Pablo, ¡no hables en voz baja, habla en voz alta!».",
        "lv": "Læreren sier: «Pablo, ikke snakk lavt, snakk høyt!»"
       },
       {
        "id": "d.6",
-       "es": "Ahora Pablo habla alto, todos los alumnos hablan alto.",
+       "es": "Ahora Pablo habla en voz alta, todos los alumnos hablan en voz alta.",
        "lv": "Nå snakker Pablo høyt, alle elevene snakker høyt."
       },
       {
@@ -335,6 +335,12 @@
        "es": "el zapatero",
        "lv": "skomaker",
        "ipa": "el thapaTErå"
+      },
+      {
+       "id": "v.37",
+       "es": "la joven",
+       "lv": "ung kvinne",
+       "ipa": "la HÅben"
       }
      ]
     }
@@ -513,7 +519,7 @@
       },
       {
        "id": "g4.3",
-       "lv": "Nektende imperativ har en annen form: *¡No hables bajo!* — Ikke snakk lavt! Foreløpig lærer du denne formen som en fast frase."
+       "lv": "Nektende imperativ har en annen form: *¡No hables en voz baja!* — Ikke snakk lavt! Foreløpig lærer du denne formen som en fast frase."
       }
      ],
      "id": "g-pav"
@@ -689,14 +695,14 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "Har du åpnet vinduet?",
-       "es": "¿Has abierto la ventana?"
+       "lv": "Åpner du vinduet?",
+       "es": "¿Abres la ventana?"
       },
       {
        "id": "t.7",
        "type": "translate",
-       "lv": "Nei, jeg har ikke åpnet vinduet.",
-       "es": "No, no he abierto la ventana."
+       "lv": "Nei, jeg åpner ikke vinduet.",
+       "es": "No, no abro la ventana."
       },
       {
        "id": "t.8",
@@ -720,9 +726,9 @@
        "id": "t.11",
        "type": "translate",
        "lv": "Ikke snakk lavt!",
-       "es": "¡No hables bajo!",
+       "es": "¡No hables en voz baja!",
        "also": [
-        "¡No hables en voz baja!"
+        "¡No hables bajo!"
        ]
       },
       {
@@ -738,9 +744,9 @@
        "id": "t.13",
        "type": "translate",
        "lv": "Alle elevene snakker høyt.",
-       "es": "Todos los alumnos hablan alto.",
+       "es": "Todos los alumnos hablan en voz alta.",
        "also": [
-        "Todos los alumnos hablan en voz alta."
+        "Todos los alumnos hablan alto."
        ]
       },
       {

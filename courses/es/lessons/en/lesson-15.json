@@ -376,6 +376,18 @@
        "id": "v.42",
        "es": "ellos comen",
        "lv": "they eat"
+      },
+      {
+       "id": "v.43",
+       "es": "mamá",
+       "lv": "mum",
+       "ipa": "mah-MAH"
+      },
+      {
+       "id": "v.44",
+       "es": "está bueno, está buena",
+       "lv": "tastes good",
+       "ipa": "ess-TAH BWEH-noh, ess-TAH BWEH-nah"
       }
      ]
     }
@@ -695,7 +707,10 @@
        "id": "t.9",
        "type": "translate",
        "lv": "How does the pear taste?",
-       "es": "¿Qué tal está la pera?"
+       "es": "¿Cómo está la pera?",
+       "also": [
+        "¿Qué tal está la pera?"
+       ]
       },
       {
        "id": "t.10",

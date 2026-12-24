@@ -87,7 +87,7 @@
       },
       {
        "id": "d.16",
-       "es": "Saluda al hombre y entra con él en la habitación.",
+       "es": "Saluda al hombre y va con él a la habitación.",
        "lv": "Hän tervehtii miestä ja menee hänen kanssaan huoneeseen."
       },
       {
@@ -164,12 +164,6 @@
        "es": "de",
        "lv": "no",
        "ipa": "de"
-      },
-      {
-       "id": "v.6",
-       "es": "desde",
-       "lv": "-sta/-stä, -lta/-ltä (jostakin paikasta)",
-       "ipa": "DESde"
       },
       {
        "id": "v.7",
@@ -332,6 +326,24 @@
        "es": "llegar",
        "lv": "saapua",
        "ipa": "jeGAR"
+      },
+      {
+       "id": "v.34",
+       "es": "sacar de",
+       "lv": "ottaa jostakin, vetää jostakin",
+       "ipa": "saKAR de"
+      },
+      {
+       "id": "v.35",
+       "es": "quitar de",
+       "lv": "ottaa pois jostakin",
+       "ipa": "kiTAR de"
+      },
+      {
+       "id": "v.36",
+       "es": "me quito",
+       "lv": "otan (yltäni) pois",
+       "ipa": "me KIto"
       }
      ]
     }
@@ -718,9 +730,9 @@
        "id": "t.5",
        "type": "translate",
        "lv": "Kannan ämpärin kellarista.",
-       "es": "Saco el cubo del sótano.",
+       "es": "Subo el cubo del sótano.",
        "also": [
-        "Subo el cubo del sótano."
+        "Saco el cubo del sótano."
        ]
       },
       {
@@ -736,9 +748,9 @@
        "id": "t.7",
        "type": "translate",
        "lv": "Kuva riippuu seinällä.",
-       "es": "El cuadro está en la pared.",
+       "es": "El cuadro cuelga de la pared.",
        "also": [
-        "El cuadro cuelga de la pared."
+        "El cuadro está en la pared."
        ]
       },
       {

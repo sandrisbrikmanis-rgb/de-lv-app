@@ -82,12 +82,12 @@
       },
       {
        "id": "d.15",
-       "es": "¿Dónde está el cuadro?",
+       "es": "¿Dónde cuelga el cuadro?",
        "lv": "Gde visi slika?"
       },
       {
        "id": "d.16",
-       "es": "El cuadro está encima del piano.",
+       "es": "El cuadro cuelga encima del piano.",
        "lv": "Slika visi iznad klavira."
       },
       {
@@ -379,6 +379,12 @@
        "es": "así",
        "lv": "tako",
        "ipa": "aSI"
+      },
+      {
+       "id": "v.41",
+       "es": "ponerse",
+       "lv": "stati (ispred nečega)",
+       "ipa": "poNERse"
       }
      ]
     }
@@ -805,9 +811,9 @@
        "id": "t.1",
        "type": "translate",
        "lv": "Učitelj ulazi u učionicu.",
-       "es": "El profesor entra en el aula.",
+       "es": "El profesor viene al aula.",
        "also": [
-        "El profesor viene al aula."
+        "El profesor entra en el aula."
        ]
       },
       {
@@ -835,9 +841,9 @@
        "id": "t.5",
        "type": "translate",
        "lv": "Onda učitelj proziva jednog učenika.",
-       "es": "Luego el profesor llama a un alumno.",
+       "es": "Después el profesor llama a un alumno.",
        "also": [
-        "Después el profesor llama a un alumno."
+        "Luego el profesor llama a un alumno."
        ]
       },
       {

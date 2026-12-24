@@ -57,12 +57,6 @@
  "i.6": {
   "lv": "In Mexico the letter c before e and i sounds like s: *encima* (en-SEE-mah), *crecer* (kreh-SEHR)."
  },
- "t.1": {
-  "es": "El profesor entra al salón de clases.",
-  "also": [
-   "El profesor viene al salón de clases."
-  ]
- },
  "t.7": {
   "es": "Se queda parado delante del mapa."
  },
@@ -86,5 +80,11 @@
  },
  "v.34": {
   "ipa": "lah syoo-DAHD"
+ },
+ "t.1": {
+  "es": "El profesor viene al salón de clases.",
+  "also": [
+   "El profesor entra al salón de clases."
+  ]
  }
 }

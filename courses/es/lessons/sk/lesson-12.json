@@ -181,7 +181,7 @@
       {
        "id": "v.9",
        "es": "mayor",
-       "lv": "starší",
+       "lv": "starší; starý (o človeku)",
        "ipa": "maJOR"
       },
       {
@@ -321,6 +321,12 @@
        "es": "el hijo, la hija",
        "lv": "syn, dcéra",
        "ipa": "el Icho, la Icha"
+      },
+      {
+       "id": "v.33",
+       "es": "e",
+       "lv": "a (namiesto *y* pred hláskou i)",
+       "ipa": "e"
       }
      ]
     }
@@ -636,9 +642,9 @@
        "id": "t.24",
        "type": "translate",
        "lv": "Akej farby je atrament?",
-       "es": "¿De qué color es la tinta?",
+       "es": "¿Cómo es la tinta?",
        "also": [
-        "¿Cómo es la tinta?"
+        "¿De qué color es la tinta?"
        ]
       },
       {
@@ -651,9 +657,9 @@
        "id": "t.26",
        "type": "translate",
        "lv": "Akej farby je krieda?",
-       "es": "¿De qué color es la tiza?",
+       "es": "¿Cómo es la tiza?",
        "also": [
-        "¿Cómo es la tiza?"
+        "¿De qué color es la tiza?"
        ]
       },
       {
@@ -666,9 +672,9 @@
        "id": "t.28",
        "type": "translate",
        "lv": "Akej farby sú kvety?",
-       "es": "¿De qué color son las flores?",
+       "es": "¿Cómo son las flores?",
        "also": [
-        "¿Cómo son las flores?"
+        "¿De qué color son las flores?"
        ]
       },
       {
