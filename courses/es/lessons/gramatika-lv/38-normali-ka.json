@@ -1,0 +1,483 @@
+{
+ "id": "pageWishMore",
+ "title": "Ir normāli, ka… / nevajag, lai…",
+ "subtitle": "es normal que, no hace falta que, sin que",
+ "intro": "Vēlējuma formu (*venga*, *esté*) tu jau zini. Šeit ir vēl daži bieži gadījumi, kad tā vajadzīga: vērtējums, vajadzība, atļauja un nosacījums.",
+ "sections": [
+  {
+   "title": "Īss pārskats",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es normal que estés cansado.",
+       "Ir normāli, ka tu esi noguris."
+      ],
+      [
+       "No hace falta que vengas.",
+       "Nav vajadzīgs, lai tu nāktu."
+      ],
+      [
+       "Deja que los niños jueguen.",
+       "Ļauj bērniem spēlēties."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Visur ir divas daļas ar *que*, un katrā ir cits darītājs. Ja darītāju nenosauc, pietiek ar pamatformu: *Es normal estar cansado.* — Ir normāli būt nogurušam."
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "llorar",
+       "raudāt"
+      ],
+      [
+       "terminar",
+       "beigties, pabeigt"
+      ],
+      [
+       "dormir",
+       "gulēt"
+      ],
+      [
+       "cansado, cansada",
+       "noguris, nogurusi"
+      ],
+      [
+       "raro",
+       "dīvaini, dīvains"
+      ],
+      [
+       "lógico",
+       "loģiski, loģisks"
+      ],
+      [
+       "necesario",
+       "nepieciešami, nepieciešams"
+      ],
+      [
+       "hace falta",
+       "vajag, vajadzīgs"
+      ],
+      [
+       "dejar",
+       "ļaut (arī: nolikt, atstāt)"
+      ],
+      [
+       "permitir",
+       "atļaut"
+      ],
+      [
+       "prohibir → *prohíbo*, *prohíbe*",
+       "aizliegt"
+      ],
+      [
+       "sorprender",
+       "pārsteigt"
+      ],
+      [
+       "preocupar",
+       "satraukt"
+      ],
+      [
+       "contestar",
+       "atbildēt"
+      ],
+      [
+       "cuidar",
+       "saudzēt, rūpēties"
+      ],
+      [
+       "el móvil",
+       "mobilais telefons"
+      ],
+      [
+       "la reunión",
+       "sanāksme"
+      ],
+      [
+       "la verdad",
+       "patiesība"
+      ],
+      [
+       "fumar",
+       "smēķēt"
+      ],
+      [
+       "alguien",
+       "kāds"
+      ],
+      [
+       "temprano",
+       "agri"
+      ],
+      [
+       "llover → *llueva*",
+       "līt"
+      ],
+      [
+       "su",
+       "viņa, viņas; savs"
+      ],
+      [
+       "seguro",
+       "noteikti (arī: drošs)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vērtējums: *es normal que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pēc *es* + īpašības vārds + *que*, ja kaut ko vērtē, lieto vēlējuma formu. Tā ir arī tad, ja tas tiešām notiek."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*es normal que*",
+       "ir normāli, ka"
+      ],
+      [
+       "*es raro que*",
+       "dīvaini, ka"
+      ],
+      [
+       "*es lógico que*",
+       "ir loģiski, ka"
+      ],
+      [
+       "*es probable que*",
+       "ir ticams, ka; droši vien"
+      ],
+      [
+       "*es una pena que*",
+       "žēl, ka"
+      ],
+      [
+       "*qué bien que*",
+       "cik labi, ka"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es raro que Ana no conteste.",
+       "Dīvaini, ka Ana neatbild."
+      ],
+      [
+       "Es probable que llueva mañana.",
+       "Ir ticams, ka rīt līs."
+      ],
+      [
+       "¡Qué bien que estés aquí!",
+       "Cik labi, ka tu esi šeit!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ja saki, ka kaut kas ir patiess vai skaidrs, paliek parastā forma: *es verdad que*, *está claro que*, *seguro que*: *Seguro que Ana viene.* — Ana noteikti nāks."
+    }
+   ]
+  },
+  {
+   "title": "Vajadzība: *hace falta que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace falta que*",
+       "vajag, lai"
+      ],
+      [
+       "*no hace falta que*",
+       "nav vajadzīgs, lai"
+      ],
+      [
+       "*es necesario que*",
+       "ir nepieciešams, lai"
+      ],
+      [
+       "*conviene que*",
+       "ir ieteicams, lai"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace falta que alguien compre pan.",
+       "Vajag, lai kāds nopērk maizi."
+      ],
+      [
+       "Hace falta comprar leche.",
+       "Jānopērk piens."
+      ],
+      [
+       "Conviene que llegues temprano.",
+       "Ir ieteicams, lai tu ierodies agri."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ļaut un aizliegt",
+   "b": [
+    {
+     "t": "text",
+     "s": "Biežāk saka īso veidu: *me, te, le* … + *dejar, permitir, prohibir* + pamatforma, bez prievārda. Pie *dejar* saka arī *lo, la*: *La dejo salir.* — Es ļauju viņai iet ārā. Var arī ar *que* un vēlējuma formu."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi madre no me deja salir.",
+       "Mana māte man neļauj iet ārā."
+      ],
+      [
+       "Mi madre no deja que los niños salgan.",
+       "Mana māte neļauj bērniem iet ārā."
+      ],
+      [
+       "El médico me prohíbe fumar.",
+       "Ārsts man aizliedz smēķēt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Ir aizliegts” saka ar *estar*: *Está prohibido fumar.* — Smēķēt ir aizliegts. Uz uzrakstiem bieži ir tikai *Prohibido fumar*."
+    }
+   ]
+  },
+  {
+   "title": "Jūtas: *me sorprende que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Šie vārdi veidojas tāpat kā *me gusta que*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me sorprende que*",
+       "mani pārsteidz, ka"
+      ],
+      [
+       "*me preocupa que*",
+       "mani satrauc, ka"
+      ],
+      [
+       "*me molesta que*",
+       "mani kaitina, ka"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me sorprende que Luis cante tan bien.",
+       "Mani pārsteidz, ka Luiss tik labi dzied."
+      ],
+      [
+       "Me preocupa que el niño no coma.",
+       "Mani satrauc, ka bērns neēd."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sin que*, *siempre que*, *en caso de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Aiz *sin que*, *en caso de que* un *siempre que* (ja vien) lieto vēlējuma formu. Aiz *después de que* to lieto, ja tas vēl tikai notiks, tāpat kā aiz *cuando*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sin que*",
+       "tā, ka … ne-"
+      ],
+      [
+       "*siempre que*",
+       "ja vien"
+      ],
+      [
+       "*en caso de que*",
+       "gadījumā, ja"
+      ],
+      [
+       "*después de que*",
+       "pēc tam, kad"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana sale sin que su madre la vea.",
+       "Ana iziet tā, ka māte viņu neredz."
+      ],
+      [
+       "Te doy mi móvil siempre que lo cuides.",
+       "Es tev iedošu savu telefonu, ja vien tu to saudzēsi."
+      ],
+      [
+       "En caso de que llueva, nos quedamos en casa.",
+       "Gadījumā, ja līs, mēs paliksim mājās."
+      ],
+      [
+       "Te llamo después de que termine la reunión.",
+       "Es tev piezvanīšu pēc tam, kad beigsies sanāksme."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*siempre que* ar parasto formu nozīmē „katru reizi, kad”: *Siempre que voy a Madrid, veo a Ana.* — Katru reizi, kad braucu uz Madridi, es satieku Anu."
+    }
+   ]
+  },
+  {
+   "title": "*durmamos*, *pidamos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-ir* vārdiem, kuriem tagadnē mainās patskanis, vēlējuma formā maiņa ir visās personās. Formās *nosotros* un *vosotros* ir *i* vai *u*. Izņēmums ir *venir*: *vengamos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*dormir*",
+      "*pedir*",
+      "*sentir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "tú",
+       "duermas",
+       "pidas",
+       "sientas"
+      ],
+      [
+       "él / ella",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "nosotros",
+       "durmamos",
+       "pidamos",
+       "sintamos"
+      ],
+      [
+       "vosotros",
+       "durmáis",
+       "pidáis",
+       "sintáis"
+      ],
+      [
+       "ellos / ellas",
+       "duerman",
+       "pidan",
+       "sientan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá quiere que durmamos.",
+       "Mamma grib, lai mēs guļam."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pēc *si* (ja) paliek parastā tagadne, bet pēc *en caso de que* un *siempre que* (ja vien) vajag vēlējuma formu: *si llueve*, bet *en caso de que llueva*."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dīvaini, ka Pablo nav mājās.",
+       "Es raro que Pablo no esté en casa."
+      ],
+      [
+       "Nav vajadzīgs, lai tu strādātu. (ar *hacer falta*)",
+       "No hace falta que trabajes."
+      ],
+      [
+       "Ir normāli, ka bērns raud.",
+       "Es normal que el niño llore."
+      ],
+      [
+       "Mans tēvs man neļauj dziedāt. (ar *dejar*)",
+       "Mi padre no me deja cantar."
+      ],
+      [
+       "Cik labi, ka jūs varat nākt! (draugiem)",
+       "¡Qué bien que podáis venir!"
+      ],
+      [
+       "Mani satrauc, ka vectēvs ir slims.",
+       "Me preocupa que el abuelo esté enfermo."
+      ],
+      [
+       "Zēns iziet tā, ka skolotājs viņu neredz.",
+       "El niño sale sin que el profesor lo vea."
+      ],
+      [
+       "Ana noteikti ir mājās. (ar *seguro*)",
+       "Seguro que Ana está en casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc lapas „Šaubas, vēlēšanās, jūtas, „pat ja””"
+}

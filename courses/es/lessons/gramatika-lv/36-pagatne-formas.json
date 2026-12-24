@@ -1,0 +1,582 @@
+{
+ "id": "pagePastForms",
+ "title": "Pagātne: formas, kas mainās",
+ "subtitle": "pidió, durmió, leyó, trajo, resuelto",
+ "intro": "Pagātnes formas *canté* un *he cantado* tu jau zini. Dažiem bieži lietotiem vārdiem tajās mainās burts vai galotne. Šeit redzēsi, kuriem un kad.",
+ "sections": [
+  {
+   "title": "Īss pārskats",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana pidió un café.",
+       "Ana palūdza kafiju."
+      ],
+      [
+       "El niño leyó el libro.",
+       "Zēns izlasīja grāmatu."
+      ],
+      [
+       "El abuelo trajo manzanas.",
+       "Vectēvs atnesa ābolus."
+      ],
+      [
+       "He resuelto el problema.",
+       "Es esmu atrisinājis problēmu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pirmajos divos teikumos mainās tikai *él / ella* un *ellos / ellas* formas. Trešajā mainās visas personas. Ceturtajā mainās forma aiz *he, has, ha*."
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pedir",
+       "lūgt, palūgt"
+      ],
+      [
+       "dormir",
+       "gulēt"
+      ],
+      [
+       "traer",
+       "atnest, atvest"
+      ],
+      [
+       "conducir",
+       "vadīt (mašīnu)"
+      ],
+      [
+       "el juego",
+       "spēle"
+      ],
+      [
+       "rápido",
+       "ātri"
+      ],
+      [
+       "ayer",
+       "vakar"
+      ],
+      [
+       "el café",
+       "kafija"
+      ],
+      [
+       "el problema",
+       "problēma"
+      ],
+      [
+       "el ruido",
+       "troksnis"
+      ],
+      [
+       "la historia",
+       "stāsts"
+      ],
+      [
+       "la noticia",
+       "ziņa, jaunums"
+      ],
+      [
+       "el paraguas",
+       "lietussargs"
+      ],
+      [
+       "traducir",
+       "tulkot"
+      ],
+      [
+       "construir",
+       "būvēt"
+      ],
+      [
+       "resolver",
+       "atrisināt"
+      ],
+      [
+       "morir",
+       "mirt, nomirt"
+      ],
+      [
+       "devolver",
+       "atdot"
+      ],
+      [
+       "descubrir",
+       "atklāt"
+      ],
+      [
+       "mal",
+       "slikti"
+      ],
+      [
+       "el vecino",
+       "kaimiņš"
+      ],
+      [
+       "los abuelos",
+       "vecvecāki"
+      ],
+      [
+       "tarde",
+       "vēlu"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*pidió*, *durmió*: *-ir* vārdi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ja *-ir* vārdam tagadnē mainās patskanis (*pido*, *duermo*), tad pagātnes formā *canté* tas mainās tikai *él / ella* un *ellos / ellas* formā: *e* kļūst par *i*, bet *o* — par *u*. Pārējās formas ir regulāras. Izņēmumi ir *venir* un *decir*: *vino*, *dijo*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*pedir*",
+      "*dormir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "pedí",
+       "dormí"
+      ],
+      [
+       "tú",
+       "pediste",
+       "dormiste"
+      ],
+      [
+       "él / ella",
+       "pidió",
+       "durmió"
+      ],
+      [
+       "nosotros",
+       "pedimos",
+       "dormimos"
+      ],
+      [
+       "vosotros",
+       "pedisteis",
+       "dormisteis"
+      ],
+      [
+       "ellos / ellas",
+       "pidieron",
+       "durmieron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "sentir → *sintió*, *sintieron*",
+       "viņš juta, viņi juta"
+      ],
+      [
+       "preferir → *prefirió*, *prefirieron*",
+       "viņš deva priekšroku, viņi deva priekšroku"
+      ],
+      [
+       "servir → *sirvió*, *sirvieron*",
+       "viņš pasniedza, viņi pasniedza"
+      ],
+      [
+       "vestirse → *se vistió*, *se vistieron*",
+       "viņš apģērbās, viņi apģērbās"
+      ],
+      [
+       "morir → *murió*, *murieron*",
+       "viņš nomira, viņi nomira"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer dormí bien, pero Ana durmió mal.",
+       "Vakar es gulēju labi, bet Ana gulēja slikti."
+      ],
+      [
+       "Los niños pidieron agua.",
+       "Bērni palūdza ūdeni."
+      ],
+      [
+       "El perro del vecino murió ayer.",
+       "Vakar nomira kaimiņa suns."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cerré*, *conté*: *-ar* un *-er* vārdi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Darbības vārdiem ar *-ar* un *-er* tagadnes maiņa pagātnes formā *canté* parasti pazūd: *cierro*, bet *cerré*; *cuento*, bet *conté*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cerrar: *cierro* → *cerré*",
+       "aizveru → aizvēru"
+      ],
+      [
+       "contar: *cuento* → *conté*",
+       "stāstu → pastāstīju"
+      ],
+      [
+       "volver: *vuelvo* → *volví*",
+       "atgriežos → atgriezos"
+      ],
+      [
+       "perder: *pierdo* → *perdí*",
+       "pazaudēju (tagad) → pazaudēju (vakar)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer cerré la ventana.",
+       "Vakar es aizvēru logu."
+      ],
+      [
+       "La abuela contó una historia.",
+       "Vecmāmiņa pastāstīja stāstu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Biežākie izņēmumi ir *tener*, *querer* un *poder*: *tuve*, *tuvo* — man bija, viņam bija; *quise*, *quiso* — es gribēju, viņš gribēja; *pude*, *pudo* — es varēju, viņš varēja."
+    }
+   ]
+  },
+  {
+   "title": "*leyó*, *oyó*: *y* starp patskaņiem",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ja *-ió* un *-ieron* nonāk aiz patskaņa, ko izrunā, *i* vietā raksta *y*. Arī tas notiek tikai *él / ella* un *ellos / ellas* formā. Pārējās formās vārdiem *leer* un *oír* ir zīme uz *í*: *leíste*, *oíste*. Vārdam *construir* tās tur nav: *construiste*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*leer*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "leí",
+       "oí"
+      ],
+      [
+       "tú",
+       "leíste",
+       "oíste"
+      ],
+      [
+       "él / ella",
+       "leyó",
+       "oyó"
+      ],
+      [
+       "nosotros",
+       "leímos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "leísteis",
+       "oísteis"
+      ],
+      [
+       "ellos / ellas",
+       "leyeron",
+       "oyeron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "creer → *creyó*, *creyeron*",
+       "viņš ticēja, viņi ticēja"
+      ],
+      [
+       "caerse → *se cayó*, *se cayeron*",
+       "viņš nokrita, viņi nokrita"
+      ],
+      [
+       "construir → *construyó*, *construyeron*",
+       "viņš uzbūvēja, viņi uzbūvēja"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los padres leyeron la carta.",
+       "Vecāki izlasīja vēstuli."
+      ],
+      [
+       "Pablo oyó un ruido en la cocina.",
+       "Pablo izdzirdēja troksni virtuvē."
+      ],
+      [
+       "Mi abuelo construyó esta casa.",
+       "Mans vectēvs uzbūvēja šo māju."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*traje*, *traduje*: formas ar *j*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*traer*, *decir* un vārdi ar *-ducir* pagātnes formā *canté* dabū *j* visās personās. Formā *ellos / ellas* galotne ir *-eron*, nevis *-ieron*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*traer*",
+      "*conducir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "traje",
+       "conduje"
+      ],
+      [
+       "tú",
+       "trajiste",
+       "condujiste"
+      ],
+      [
+       "él / ella",
+       "trajo",
+       "condujo"
+      ],
+      [
+       "nosotros",
+       "trajimos",
+       "condujimos"
+      ],
+      [
+       "vosotros",
+       "trajisteis",
+       "condujisteis"
+      ],
+      [
+       "ellos / ellas",
+       "trajeron",
+       "condujeron"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Zīmes uz pēdējā burta šeit nav: *trajo*, *condujo*. Tāpat ir *hizo*, *tuvo*, *vino*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los abuelos trajeron pan y leche.",
+       "Vecvecāki atnesa maizi un pienu."
+      ],
+      [
+       "Ayer conduje yo.",
+       "Vakar pie stūres biju es."
+      ],
+      [
+       "Elena tradujo la carta.",
+       "Elena iztulkoja vēstuli."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*muerto*, *resuelto*: aiz *he, has, ha*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Biežākie izņēmumi jau bija lapā „Pagātne”. Šeit ir vēl daži."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "morir → *muerto*",
+       "miris"
+      ],
+      [
+       "cubrir → *cubierto*",
+       "apklāts, pārklāts"
+      ],
+      [
+       "descubrir → *descubierto*",
+       "atklāts"
+      ],
+      [
+       "resolver → *resuelto*",
+       "atrisināts"
+      ],
+      [
+       "devolver → *devuelto*",
+       "atdots"
+      ],
+      [
+       "describir → *descrito*",
+       "aprakstīts"
+      ],
+      [
+       "leer → *leído*",
+       "lasīts, izlasīts",
+       "ar zīmi uz *í*"
+      ],
+      [
+       "traer → *traído*",
+       "atnests",
+       "ar zīmi uz *í*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Has devuelto el libro?",
+       "Vai tu esi atdevis grāmatu?"
+      ],
+      [
+       "Hemos leído la noticia.",
+       "Mēs esam izlasījuši ziņu."
+      ],
+      [
+       "Ana ha traído el paraguas.",
+       "Ana ir atnesusi lietussargu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atvasināti vārdi mainās kā pamatvārds",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ja vārdā redzi pazīstamu darbības vārdu, parasti der tā formas: *tener* → *tuvo*, tāpēc *mantener* → *mantuvo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "poner → *proponer*: *propuso*",
+       "ierosināt: viņš ierosināja"
+      ],
+      [
+       "tener → *mantener*: *mantuvo*",
+       "saglabāt, uzturēt: viņš saglabāja"
+      ],
+      [
+       "hacer → *deshacer*: *deshizo*",
+       "izjaukt: viņš izjauca"
+      ],
+      [
+       "volver → *devolver*: *devolvió*",
+       "atdot: viņš atdeva"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis propuso un juego.",
+       "Luiss ierosināja spēli."
+      ],
+      [
+       "Ana devolvió la llave.",
+       "Ana atdeva atslēgu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Bērni slikti gulēja. (vakar)",
+       "Los niños durmieron mal."
+      ],
+      [
+       "Es palūdzu maizi. (vakar)",
+       "Pedí pan."
+      ],
+      [
+       "Marija vakar izlasīja vēstuli.",
+       "María leyó la carta ayer."
+      ],
+      [
+       "Vakar viņi atnesa ābolus.",
+       "Ayer trajeron manzanas."
+      ],
+      [
+       "Vakar es pastāstīju stāstu.",
+       "Ayer conté una historia."
+      ],
+      [
+       "Vectēvs izdzirdēja suni. (vakar)",
+       "El abuelo oyó al perro."
+      ],
+      [
+       "Vai tu esi atrisinājis problēmu?",
+       "¿Has resuelto el problema?"
+      ],
+      [
+       "Bērni ātri apģērbās. (vakar)",
+       "Los niños se vistieron rápido."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc lapas „Pagātne”"
+}

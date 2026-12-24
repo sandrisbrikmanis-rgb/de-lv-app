@@ -1,0 +1,407 @@
+{
+ "id": "pageWishPast",
+ "title": "Es gribēju, lai tu…",
+ "subtitle": "quería que vinieras, ojalá tuviera, como si",
+ "intro": "Lapā „Es gribu, lai tu…” iemācījies teikt *Quiero que vengas*. Ja runa ir par pagātni vai ja vēlies ko tādu, kā nav, vajag citu formu: *vinieras*.",
+ "sections": [
+  {
+   "title": "Īss pārskats",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero que vengas.",
+       "Es gribu, lai tu atnāc."
+      ],
+      [
+       "Quería que vinieras.",
+       "Es gribēju, lai tu atnāktu."
+      ],
+      [
+       "¡Ojalá tuviera más tiempo!",
+       "Kaut man būtu vairāk laika!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*vengas* ir vēlējuma forma tagadnē, *vinieras* — vēlējuma forma pagātnē. Latviski otrajā daļā parasti ir „atnāktu”, „būtu”, „zinātu”."
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "quería",
+       "es gribēju, viņš gribēja"
+      ],
+      [
+       "pidió",
+       "viņš palūdza"
+      ],
+      [
+       "esperaba",
+       "es cerēju, viņš cerēja"
+      ],
+      [
+       "era importante",
+       "bija svarīgi"
+      ],
+      [
+       "el médico",
+       "ārsts"
+      ],
+      [
+       "descansar",
+       "atpūsties"
+      ],
+      [
+       "el tiempo",
+       "laiks"
+      ],
+      [
+       "más",
+       "vairāk"
+      ],
+      [
+       "la luz",
+       "gaisma"
+      ],
+      [
+       "apagar → *apagué*",
+       "izslēgt → es izslēdzu"
+      ],
+      [
+       "el jefe",
+       "priekšnieks"
+      ],
+      [
+       "rico, rica",
+       "bagāts, bagāta"
+      ],
+      [
+       "conocer",
+       "pazīt"
+      ],
+      [
+       "ojalá",
+       "kaut"
+      ],
+      [
+       "cerca, más cerca",
+       "tuvu, tuvāk"
+      ],
+      [
+       "solo, sola",
+       "viens, viena"
+      ],
+      [
+       "llover",
+       "līt"
+      ],
+      [
+       "hace sol",
+       "spīd saule"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kā veidot formas",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ņem pagātnes formu *ellos*, atmet *-ron* un pieliec *-ra, -ras, -ra, -ramos, -rais, -ran*: *cantaron* → *cantara*, *comieron* → *comiera*. Formas *yo* un *él / ella* ir vienādas."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantara",
+       "comiera",
+       "viviera"
+      ],
+      [
+       "tú",
+       "cantaras",
+       "comieras",
+       "vivieras"
+      ],
+      [
+       "él / ella",
+       "cantara",
+       "comiera",
+       "viviera"
+      ],
+      [
+       "nosotros",
+       "cantáramos",
+       "comiéramos",
+       "viviéramos"
+      ],
+      [
+       "vosotros",
+       "cantarais",
+       "comierais",
+       "vivierais"
+      ],
+      [
+       "ellos / ellas",
+       "cantaran",
+       "comieran",
+       "vivieran"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tas pats likums der arī neregulārajiem vārdiem. Izņēmumu nav, tikai jāzina *ellos* forma. Formā *nosotros* vajag uzsvara zīmi."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser, ir*",
+      "*tener*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "fuera",
+       "tuviera",
+       "viniera"
+      ],
+      [
+       "tú",
+       "fueras",
+       "tuvieras",
+       "vinieras"
+      ],
+      [
+       "él / ella",
+       "fuera",
+       "tuviera",
+       "viniera"
+      ],
+      [
+       "nosotros",
+       "fuéramos",
+       "tuviéramos",
+       "viniéramos"
+      ],
+      [
+       "vosotros",
+       "fuerais",
+       "tuvierais",
+       "vinierais"
+      ],
+      [
+       "ellos / ellas",
+       "fueran",
+       "tuvieran",
+       "vinieran"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "estar: *estuvieron* → *estuviera*",
+       "būt"
+      ],
+      [
+       "hacer: *hicieron* → *hiciera*",
+       "darīt"
+      ],
+      [
+       "poder: *pudieron* → *pudiera*",
+       "varēt"
+      ],
+      [
+       "decir: *dijeron* → *dijera*",
+       "teikt"
+      ],
+      [
+       "saber: *supieron* → *supiera*",
+       "zināt"
+      ],
+      [
+       "dormir: *durmieron* → *durmiera*",
+       "gulēt"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Grāmatās redzēsi arī formas ar *-se*: *cantase*, *tuviese*. Tās nozīmē to pašu. Runājot pietiek ar *-ra*."
+    }
+   ]
+  },
+  {
+   "title": "Es gribēju, lai…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pēc tiem pašiem vārdiem, pēc kuriem saka *venga* (*querer que*, *pedir que*, *esperar que*, *es importante que*), pagātnē parasti saka *viniera*. Skaties uz pirmo darbības vārdu: *quiero* → *vengas*, *quería* → *vinieras*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quería que los niños durmieran.",
+       "Māte gribēja, lai bērni gulētu."
+      ],
+      [
+       "Pablo me pidió que le ayudara.",
+       "Pablo palūdza, lai es viņam palīdzētu."
+      ],
+      [
+       "El médico me aconsejó que descansara.",
+       "Ārsts man ieteica atpūsties."
+      ],
+      [
+       "Era importante que Ana lo supiera.",
+       "Bija svarīgi, lai Ana to zinātu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tāpat ir pēc *para que* un *antes de que*, ja stāsta par pagātni:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Apagué la luz para que el niño durmiera.",
+       "Es izslēdzu gaismu, lai bērns gulētu."
+      ],
+      [
+       "Llegamos a casa antes de que lloviera.",
+       "Mēs atnācām mājās, pirms sāka līt."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡Ojalá tuviera!* — kaut man būtu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ar *ojalá venga* tu ceri, ka tā būs. Ar *ojalá viniera* tu saki, ka tā nav vai diez vai būs."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga sol mañana!",
+       "Kaut rīt spīdētu saule! (tas ir iespējams)"
+      ],
+      [
+       "¡Ojalá fuera rico!",
+       "Kaut es būtu bagāts! (bet neesmu)"
+      ],
+      [
+       "¡Ojalá la abuela viviera más cerca!",
+       "Kaut vecmāmiņa dzīvotu tuvāk!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*como si* — it kā",
+   "b": [
+    {
+     "t": "text",
+     "s": "Aiz *como si* lieto šo pašu formu, arī ja runa ir par tagadni."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis habla como si fuera el jefe.",
+       "Luiss runā tā, it kā būtu priekšnieks."
+      ],
+      [
+       "Me saluda como si me conociera.",
+       "Viņš mani sveicina, it kā mani pazītu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ja abas darbības dara viens un tas pats cilvēks, arī pagātnē pietiek ar pamatformu: *Quería venir.* — Es gribēju atnākt."
+    },
+    {
+     "t": "text",
+     "s": "Pēc *sabía que* (es zināju, ka) un *vi que* (es redzēju, ka) šo formu nelieto: *Sabía que Ana estaba en casa.* — Es zināju, ka Ana ir mājās."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Es gribēju, lai tu man palīdzētu.",
+       "Quería que me ayudaras."
+      ],
+      [
+       "Skolotājs gribēja, lai mēs mācītos.",
+       "El profesor quería que estudiáramos."
+      ],
+      [
+       "Kaut man būtu suns! (bet nav)",
+       "¡Ojalá tuviera un perro!"
+      ],
+      [
+       "Ana dzied tā, it kā būtu viena.",
+       "Ana canta como si estuviera sola."
+      ],
+      [
+       "Es atvēru durvis, lai kaķis izietu ārā. (vakar)",
+       "Abrí la puerta para que saliera el gato."
+      ],
+      [
+       "Bija svarīgi, lai tu atnāktu.",
+       "Era importante que vinieras."
+      ],
+      [
+       "Es gribēju dziedāt.",
+       "Quería cantar."
+      ],
+      [
+       "Kaut es to zinātu! (bet nezinu)",
+       "¡Ojalá lo supiera!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc lapām „Pagātne: formas, kas mainās”, „Kad, lai, pirms” un „Šaubas, vēlēšanās, jūtas, „pat ja””"
+}
