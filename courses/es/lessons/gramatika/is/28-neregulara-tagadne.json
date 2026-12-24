@@ -1,0 +1,588 @@
+{
+ "id": "pageIrregularPresent",
+ "title": "Ég veit, heyri, sé: óregluleg nútíð",
+ "subtitle": "sé, oigo, veo, traigo, conduzco",
+ "intro": "Sumar algengar sagnir hafa óvenjulegar myndir í nútíð. Oftast er það aðeins myndin með *yo* — „ég“ — sem er óvenjuleg.",
+ "sections": [
+  {
+   "title": "Stutt yfirlit",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé.",
+       "Ég veit það ekki."
+      ],
+      [
+       "No oigo nada.",
+       "Ég heyri ekkert."
+      ],
+      [
+       "Veo el río.",
+       "Ég sé ána."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nokkrar slíkar *yo*-myndir þekkir þú nú þegar:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hago, pongo, salgo*",
+       "ég geri, ég set, ég fer út",
+       "hinar myndirnar eru reglulegar"
+      ],
+      [
+       "*tengo, vengo, digo*",
+       "ég á, ég kem, ég segi",
+       "fleiri myndir breytast: *tienes, vienes, dices*"
+      ],
+      [
+       "*doy, voy, estoy, soy*",
+       "ég gef, ég fer, ég er (*estar*), ég er (*ser*)",
+       "endar á *-oy*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Á þessari síðu lærir þú þrjá hópa í viðbót: aðeins myndin með *yo* (*sé, veo, traigo*), *-zco* (*conduzco*) og *-y-* (*huyo, oyes*). Síðast koma tvær stakar sagnir: *oler* og *reír*."
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "saber",
+       "vita; kunna"
+      ],
+      [
+       "ver",
+       "sjá; horfa á"
+      ],
+      [
+       "traer",
+       "koma með (hingað)"
+      ],
+      [
+       "caer, caerse",
+       "detta"
+      ],
+      [
+       "conocer",
+       "þekkja"
+      ],
+      [
+       "conducir",
+       "aka, keyra"
+      ],
+      [
+       "traducir",
+       "þýða"
+      ],
+      [
+       "ofrecer",
+       "bjóða"
+      ],
+      [
+       "agradecer",
+       "þakka fyrir, vera þakklátur fyrir"
+      ],
+      [
+       "huir",
+       "flýja"
+      ],
+      [
+       "construir",
+       "byggja"
+      ],
+      [
+       "oír",
+       "heyra"
+      ],
+      [
+       "oler",
+       "lykta, ilma"
+      ],
+      [
+       "reír, reírse",
+       "hlæja"
+      ],
+      [
+       "la cena",
+       "kvöldmaturinn"
+      ],
+      [
+       "la televisión",
+       "sjónvarpið"
+      ],
+      [
+       "la cama",
+       "rúmið"
+      ],
+      [
+       "a veces",
+       "stundum"
+      ],
+      [
+       "nada",
+       "ekkert"
+      ],
+      [
+       "tu",
+       "þinn, þín, þitt"
+      ],
+      [
+       "mi",
+       "minn, mín"
+      ],
+      [
+       "el ruido",
+       "hávaðinn"
+      ],
+      [
+       "el ratón",
+       "músin"
+      ],
+      [
+       "el vecino",
+       "nágranninn"
+      ],
+      [
+       "nadar",
+       "synda"
+      ],
+      [
+       "la ayuda",
+       "hjálpin"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Aðeins myndin með *yo* er óvenjuleg",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*saber*",
+      "*ver*",
+      "*traer*",
+      "*caer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sé",
+       "veo",
+       "traigo",
+       "caigo"
+      ],
+      [
+       "tú",
+       "sabes",
+       "ves",
+       "traes",
+       "caes"
+      ],
+      [
+       "él / ella",
+       "sabe",
+       "ve",
+       "trae",
+       "cae"
+      ],
+      [
+       "nosotros",
+       "sabemos",
+       "vemos",
+       "traemos",
+       "caemos"
+      ],
+      [
+       "vosotros",
+       "sabéis",
+       "veis",
+       "traéis",
+       "caéis"
+      ],
+      [
+       "ellos / ellas",
+       "saben",
+       "ven",
+       "traen",
+       "caen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar.",
+       "Ég kann að synda."
+      ],
+      [
+       "No sé quién canta.",
+       "Ég veit ekki hver syngur."
+      ],
+      [
+       "No veo mucho la televisión.",
+       "Ég horfi ekki mikið á sjónvarp."
+      ],
+      [
+       "Traigo pan para la cena.",
+       "Ég kem með brauð í kvöldmatinn."
+      ],
+      [
+       "A veces me caigo de la cama.",
+       "Stundum dett ég fram úr rúminu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*traer* — koma með eitthvað hingað, *llevar* — fara með eitthvað þangað, burt: *Te traigo un vaso de agua.* — Ég kem með vatnsglas handa þér."
+    }
+   ]
+  },
+  {
+   "title": "*-zco*: *conozco, conduzco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ef sérhljóði er á undan *-cer* eða *-cir* endar myndin með *yo* yfirleitt á *-zco*. Hinar myndirnar eru reglulegar. Undantekningarnar *hacer* → *hago* og *decir* → *digo* þekkir þú nú þegar."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*conocer*",
+      "*conducir*",
+      "*ofrecer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "conozco",
+       "conduzco",
+       "ofrezco"
+      ],
+      [
+       "tú",
+       "conoces",
+       "conduces",
+       "ofreces"
+      ],
+      [
+       "él / ella",
+       "conoce",
+       "conduce",
+       "ofrece"
+      ],
+      [
+       "nosotros",
+       "conocemos",
+       "conducimos",
+       "ofrecemos"
+      ],
+      [
+       "vosotros",
+       "conocéis",
+       "conducís",
+       "ofrecéis"
+      ],
+      [
+       "ellos / ellas",
+       "conocen",
+       "conducen",
+       "ofrecen"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "traducir → *traduzco*",
+       "ég þýði"
+      ],
+      [
+       "agradecer → *agradezco*",
+       "ég þakka"
+      ],
+      [
+       "obedecer → *obedezco*",
+       "ég hlýði (16. kennslustund)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Conduces tú o conduzco yo?",
+       "Ekur þú eða ek ég?"
+      ],
+      [
+       "Traduzco una carta.",
+       "Ég er að þýða bréf."
+      ],
+      [
+       "Te agradezco la ayuda.",
+       "Ég þakka þér fyrir hjálpina."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*conducir* er sagt á Spáni. Í Mexíkó er „keyra bíl“ yfirleitt *manejar*."
+    }
+   ]
+  },
+  {
+   "title": "*sé* eða *conozco*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*saber*",
+       "vita staðreynd; kunna að gera eitthvað"
+      ],
+      [
+       "*conocer*",
+       "þekkja manneskju, stað eða hlut"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé dónde vive Ana.",
+       "Ég veit hvar Ana býr."
+      ],
+      [
+       "Conozco a Ana.",
+       "Ég þekki Önu."
+      ],
+      [
+       "¿Conoces esta ciudad?",
+       "Þekkir þú þessa borg?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ef manneskja er nefnd á eftir *conocer* er *a* sett á undan henni: *Conozco a tu padre.* — Ég þekki pabba þinn."
+    }
+   ]
+  },
+  {
+   "title": "Með *y*: *huyo, oyes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Í sögnum á *-uir* og í sögninni *oír* kemur *y* á undan endingunum *-o, -es, -e, -en*. Það er ekki í myndunum með *nosotros* og *vosotros*. Undantekning er *yo oigo*. Þetta á ekki við um *seguir*: *sigo, sigues* (16. kennslustund)."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*huir*",
+      "*construir*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huyo",
+       "construyo",
+       "oigo"
+      ],
+      [
+       "tú",
+       "huyes",
+       "construyes",
+       "oyes"
+      ],
+      [
+       "él / ella",
+       "huye",
+       "construye",
+       "oye"
+      ],
+      [
+       "nosotros",
+       "huimos",
+       "construimos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "huis",
+       "construís",
+       "oís"
+      ],
+      [
+       "ellos / ellas",
+       "huyen",
+       "construyen",
+       "oyen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El ratón huye del gato.",
+       "Músin flýr undan kettinum."
+      ],
+      [
+       "Mi vecino construye una casa.",
+       "Nágranni minn er að byggja hús."
+      ],
+      [
+       "¿Me oyes? — No, no te oigo.",
+       "Heyrir þú í mér? — Nei, ég heyri ekki í þér."
+      ],
+      [
+       "Los niños oyen un ruido.",
+       "Börnin heyra hávaða."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tvær í viðbót: *huele* og *río*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*oler* beygist eins og *poder* (o → ue) en í upphafi orðs er skrifað *h* á undan *ue*. *reír* beygist eins og *decir* (e → i) og í öllum myndum er áherslumerki á *í*. Í talmáli er oft sagt *reírse*: *me río*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*oler*",
+      "*reír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huelo",
+       "río"
+      ],
+      [
+       "tú",
+       "hueles",
+       "ríes"
+      ],
+      [
+       "él / ella",
+       "huele",
+       "ríe"
+      ],
+      [
+       "nosotros",
+       "olemos",
+       "reímos"
+      ],
+      [
+       "vosotros",
+       "oléis",
+       "reís"
+      ],
+      [
+       "ellos / ellas",
+       "huelen",
+       "ríen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué bien huele la sopa!",
+       "En hvað súpan ilmar vel!"
+      ],
+      [
+       "Los niños se ríen mucho.",
+       "Börnin hlæja mikið."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ekki nota óvenjulegu *yo*-myndina með öðrum persónum: *conduzco*, hins vegar *conduces*; *traigo*, hins vegar *traes*."
+    },
+    {
+     "t": "text",
+     "s": "*sé* með áherslumerki er „ég veit“ en án merkis er *se* „sig, sér“. *río* er bæði „ég hlæ“ og „á“ (sem rennur)."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ég veit ekki hvar Pablo er.",
+       "No sé dónde está Pablo."
+      ],
+      [
+       "Ég sé tvo ketti.",
+       "Veo dos gatos."
+      ],
+      [
+       "Ég heyri vel í þér.",
+       "Te oigo bien."
+      ],
+      [
+       "Ég kem með vatn. (hingað, með *traer*)",
+       "Traigo agua."
+      ],
+      [
+       "Ég þekki ekki systur þína.",
+       "No conozco a tu hermana."
+      ],
+      [
+       "Í dag keyri ég ekki. (með *conducir*)",
+       "Hoy no conduzco."
+      ],
+      [
+       "Kettirnir flýja undan hundinum.",
+       "Los gatos huyen del perro."
+      ],
+      [
+       "Við byggjum hús. (eitt)",
+       "Construimos una casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 21. kennslustund"
+}

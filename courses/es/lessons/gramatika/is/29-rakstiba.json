@@ -1,0 +1,586 @@
+{
+ "id": "pageSpelling",
+ "title": "Stafabreytingar og áherslumerki",
+ "subtitle": "busqué, cojo, lápices, envío",
+ "intro": "Í sumum myndum breytist bókstafur svo að hljóðið haldist óbreytt. Lítið áherslumerki getur hins vegar breytt merkingu orðsins.",
+ "sections": [
+  {
+   "title": "Hljóðið helst, stafurinn breytist",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer busqué la llave.",
+       "Í gær leitaði ég að lyklinum. (*buscar*)"
+      ],
+      [
+       "Cojo una manzana de la cesta.",
+       "Ég tek epli úr körfunni. (*coger*)"
+      ],
+      [
+       "Los lápices son rojos.",
+       "Blýantarnir eru rauðir. (*el lápiz*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Stafirnir *c* og *g* hljóma öðruvísi á undan *e* og *i* en á undan *a*, *o* og *u*. Þess vegna þarf stundum að breyta stafnum á undan endingunni þegar hún breytist. *z* er yfirleitt ekki skrifað á undan *e* og *i*, heldur *c*."
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "buscar",
+       "leita að"
+      ],
+      [
+       "llegar",
+       "koma, mæta"
+      ],
+      [
+       "empezar",
+       "byrja"
+      ],
+      [
+       "pagar",
+       "borga"
+      ],
+      [
+       "sacar",
+       "taka út, taka upp úr"
+      ],
+      [
+       "recoger",
+       "taka saman, taka af borðinu"
+      ],
+      [
+       "proteger",
+       "vernda"
+      ],
+      [
+       "seguir",
+       "fylgja, elta"
+      ],
+      [
+       "enviar",
+       "senda"
+      ],
+      [
+       "continuar",
+       "halda áfram"
+      ],
+      [
+       "esquiar",
+       "fara á skíði, skíða"
+      ],
+      [
+       "el pez",
+       "fiskurinn (lifandi)"
+      ],
+      [
+       "la vez",
+       "skiptið"
+      ],
+      [
+       "el examen",
+       "prófið"
+      ],
+      [
+       "el joven",
+       "unglingurinn, ungi maðurinn"
+      ],
+      [
+       "el regalo",
+       "gjöfin"
+      ],
+      [
+       "el camino",
+       "vegurinn, leiðin"
+      ],
+      [
+       "el té",
+       "teið"
+      ],
+      [
+       "la tienda",
+       "búðin"
+      ],
+      [
+       "tarde",
+       "seint"
+      ],
+      [
+       "ayer",
+       "í gær"
+      ],
+      [
+       "siempre",
+       "alltaf"
+      ],
+      [
+       "nuevo, nueva",
+       "nýr, ný"
+      ],
+      [
+       "llorar",
+       "gráta"
+      ],
+      [
+       "el sábado",
+       "laugardagurinn; á laugardaginn"
+      ],
+      [
+       "las fotos",
+       "ljósmyndirnar"
+      ],
+      [
+       "tocar",
+       "snerta, koma við"
+      ],
+      [
+       "cambiar",
+       "breyta, skipta um"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Á undan *e*: *busqué*, *llegué*, *empecé*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Í þátíðarmyndinni *canté* hafa sagnir á *-ar* endinguna *-é* með *yo*. Ef *c*, *g* eða *z* er á undan henni breytist stafurinn:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "c → qu",
+       "*buscar → busqué*, *sacar → saqué*, *tocar → toqué*"
+      ],
+      [
+       "g → gu",
+       "*llegar → llegué*, *jugar → jugué*, *pagar → pagué*"
+      ],
+      [
+       "z → c",
+       "*empezar → empecé*, *cruzar → crucé*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Með öðrum persónum byrjar endingin ekki á *e* og því helst stafurinn:"
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*buscar*",
+      "*llegar*",
+      "*empezar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "busqué",
+       "llegué",
+       "empecé"
+      ],
+      [
+       "tú",
+       "buscaste",
+       "llegaste",
+       "empezaste"
+      ],
+      [
+       "él / ella",
+       "buscó",
+       "llegó",
+       "empezó"
+      ],
+      [
+       "nosotros",
+       "buscamos",
+       "llegamos",
+       "empezamos"
+      ],
+      [
+       "vosotros",
+       "buscasteis",
+       "llegasteis",
+       "empezasteis"
+      ],
+      [
+       "ellos / ellas",
+       "buscaron",
+       "llegaron",
+       "empezaron"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer llegué tarde a la escuela.",
+       "Í gær kom ég of seint í skólann."
+      ],
+      [
+       "El lunes empecé un libro nuevo.",
+       "Á mánudaginn byrjaði ég á nýrri bók."
+      ],
+      [
+       "El sábado jugué con mi hermano.",
+       "Á laugardaginn lék ég mér við bróður minn."
+      ],
+      [
+       "Pagué el pan y salí de la tienda.",
+       "Ég borgaði brauðið og fór út úr búðinni."
+      ],
+      [
+       "Saqué las llaves de la mochila.",
+       "Ég tók lyklana upp úr töskunni."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sama breyting er í öðrum myndum þar sem endingin byrjar á *e*, til dæmis í boðhætti: *¡Busque usted!* — Leitið þér! *¡No toques!* — Snertu ekki!"
+    }
+   ]
+  },
+  {
+   "title": "Á undan *o* og *a*: *cojo*, *sigo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Hér er þessu öfugt farið: ending nafnháttarins byrjar á *e* eða *i* (*-er*, *-ir*) en í myndinni með *yo* er endingin *-o*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "g → j",
+       "*coger → cojo*, *recoger → recojo*, *proteger → protejo*"
+      ],
+      [
+       "gu → g",
+       "*seguir → sigo*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í öðrum myndum nútíðar helst stafurinn eins og í nafnhætti: *coges, coge*; *sigues, sigue*. Á undan *a* er breytingin sú sama: *¡No cojas el cuchillo!* — Taktu ekki hnífinn!"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Recojo los platos de la mesa.",
+       "Ég tek diskana af borðinu."
+      ],
+      [
+       "Sigo al perro.",
+       "Ég elti hundinn."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Í fleirtölu: *lápices*, *jóvenes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Orð sem enda á *-z* fá *-ces* í fleirtölu. Það á líka við um lýsingarorð."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lápiz → los lápices*",
+       "blýantur → blýantar"
+      ],
+      [
+       "*la vez → las veces*",
+       "skipti → skipti (fleirtala)"
+      ],
+      [
+       "*el pez → los peces*",
+       "fiskur → fiskar"
+      ],
+      [
+       "*feliz → felices*",
+       "hamingjusamur → hamingjusamir"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í fleirtölu er áherslan yfirleitt áfram á sama sérhljóða. Þess vegna getur áherslumerkið horfið eða bæst við:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la canción → las canciones*",
+       "lag → lög",
+       "merkið hverfur"
+      ],
+      [
+       "*el joven → los jóvenes*",
+       "unglingur → unglingar",
+       "merkið bætist við"
+      ],
+      [
+       "*el examen → los exámenes*",
+       "próf → próf (fleirtala)",
+       "merkið bætist við"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En el lago hay muchos peces.",
+       "Í vatninu eru margir fiskar."
+      ],
+      [
+       "Voy al médico dos veces al año.",
+       "Ég fer til læknis tvisvar á ári."
+      ],
+      [
+       "Los jóvenes tienen dos exámenes.",
+       "Unglingarnir eiga að fara í tvö próf."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*envío*, *continúo* — merki á *í* og *ú*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Í nokkrum sögnum á *-iar* og *-uar* er áherslan í nútíð á *i* eða *u* og þar er merkið skrifað. Í myndunum með *nosotros* og *vosotros* er áherslan á endingunni og því er ekkert merki á *i* og *u*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*enviar*",
+      "*continuar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "envío",
+       "continúo"
+      ],
+      [
+       "tú",
+       "envías",
+       "continúas"
+      ],
+      [
+       "él / ella",
+       "envía",
+       "continúa"
+      ],
+      [
+       "nosotros",
+       "enviamos",
+       "continuamos"
+      ],
+      [
+       "vosotros",
+       "enviáis",
+       "continuáis"
+      ],
+      [
+       "ellos / ellas",
+       "envían",
+       "continúan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy te envío las fotos.",
+       "Í dag sendi ég þér ljósmyndirnar. (nútíð)"
+      ],
+      [
+       "El camino continúa en el bosque.",
+       "Vegurinn heldur áfram í skóginum."
+      ],
+      [
+       "Mi padre esquía muy bien.",
+       "Pabbi minn er mjög góður á skíðum."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Þetta á ekki við um allar slíkar sagnir. Í *estudiar*, *limpiar* og *cambiar* er ekkert merki á *i*: *estudio*, *limpio*, *cambio*."
+    }
+   ]
+  },
+  {
+   "title": "Merkið breytir merkingunni",
+   "b": [
+    {
+     "t": "text",
+     "s": "Þessi orð hljóma eins eða næstum eins en þýða sitt hvað."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por qué — porque*",
+       "hvers vegna — því að, af því að"
+      ],
+      [
+       "*qué — que*",
+       "hvað, hvaða — sem, að"
+      ],
+      [
+       "*cuándo — cuando*",
+       "hvenær? — þegar"
+      ],
+      [
+       "*sí — si*",
+       "já — ef, hvort"
+      ],
+      [
+       "*él — el*",
+       "hann — greinir"
+      ],
+      [
+       "*tú — tu*",
+       "þú — þinn, þín"
+      ],
+      [
+       "*mí — mi*",
+       "mér, mig (á eftir forsetningu) — minn, mín"
+      ],
+      [
+       "*té — te*",
+       "te — þér, þig"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué no comes? — Porque no tengo hambre.",
+       "Hvers vegna borðar þú ekki? — Af því að ég er ekki svangur."
+      ],
+      [
+       "Sí, voy si tú vas.",
+       "Já, ég fer ef þú ferð."
+      ],
+      [
+       "El libro es de él.",
+       "Hann á bókina."
+      ],
+      [
+       "Este té es para mí.",
+       "Þetta te er handa mér."
+      ],
+      [
+       "No sé cuándo viene Ana.",
+       "Ég veit ekki hvenær Ana kemur."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í síðasta dæminu er ekkert spurningarmerki en spurningin er samt til staðar og því er skrifað *cuándo*. Íslenska hjálpar: „hvenær“ er *cuándo*, „þegar“ er *cuando*. Eins er: *No sé qué hacer.* — Ég veit ekki hvað ég á að gera. Þetta gildir líka um *dónde*, *cómo* og *quién*."
+    },
+    {
+     "t": "text",
+     "s": "Orðið *solo* (aðeins; einn) þarf ekki áherslumerki nú á dögum. Í sumum textum sérðu enn *sólo* — „aðeins“."
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Merkið sýnir líka persónu og tíð:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*envío — envió*",
+       "ég sendi (nútíð) — hann sendi (þátíð)"
+      ],
+      [
+       "*busque — busqué*",
+       "leitið þér! (kurteisisform) — ég leitaði"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Í gær leitaði ég að stílabókinni.",
+       "Ayer busqué el cuaderno."
+      ],
+      [
+       "Í gær byrjaði ég að vinna.",
+       "Ayer empecé a trabajar."
+      ],
+      [
+       "Ég tek alltaf húfuna. (með *coger*)",
+       "Siempre cojo el gorro."
+      ],
+      [
+       "Fiskarnir eru í vatninu. (með *agua*)",
+       "Los peces están en el agua."
+      ],
+      [
+       "Ég sendi ömmu gjöf. (nútíð, með *enviar*)",
+       "Le envío un regalo a la abuela."
+      ],
+      [
+       "Nemendurnir eru hamingjusamir. (með *ser*)",
+       "Los alumnos son felices."
+      ],
+      [
+       "Hvers vegna grætur þú?",
+       "¿Por qué lloras?"
+      ],
+      [
+       "Ég veit ekki hvar lykillinn er.",
+       "No sé dónde está la llave."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir síðunni „Þátíð“"
+}

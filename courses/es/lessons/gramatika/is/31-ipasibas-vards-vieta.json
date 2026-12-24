@@ -1,0 +1,347 @@
+{
+ "id": "pageAdjectivePlace",
+ "title": "Mynd og staða lýsingarorðs",
+ "subtitle": "un buen libro, un viejo amigo",
+ "intro": "Á spænsku stendur lýsingarorðið yfirleitt á eftir nafnorðinu. Nokkur orð styttast á undan nafnorði og hjá sumum fer merkingin eftir stöðunni.",
+ "sections": [
+  {
+   "title": "Stutt yfirlit",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo un coche rojo.",
+       "Ég á rauðan bíl."
+      ],
+      [
+       "Pablo es un buen amigo.",
+       "Pablo er góður vinur."
+      ],
+      [
+       "Pablo es un viejo amigo.",
+       "Pablo er gamall vinur. (við höfum lengi verið vinir)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguno, alguna",
+       "einhver, nokkur"
+      ],
+      [
+       "cualquiera",
+       "hver sem er, hvaða … sem er"
+      ],
+      [
+       "nuevo, nueva",
+       "nýr, ný"
+      ],
+      [
+       "viejo, vieja",
+       "gamall, gömul"
+      ],
+      [
+       "solo, sola",
+       "einn, ein (án annarra)"
+      ],
+      [
+       "comprar",
+       "kaupa"
+      ],
+      [
+       "pobre",
+       "fátækur; vesalings"
+      ],
+      [
+       "el dinero",
+       "peningarnir"
+      ],
+      [
+       "el pintor",
+       "málarinn (listmálari)"
+      ],
+      [
+       "la camisa",
+       "skyrtan"
+      ],
+      [
+       "la idea",
+       "hugmyndin"
+      ],
+      [
+       "el mes",
+       "mánuðurinn"
+      ],
+      [
+       "enero",
+       "janúar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Stutt mynd: *buen*, *algún*, *gran*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Þessi orð missa *-o* beint á undan karlkynsnafnorði í eintölu. *ningún*, *primer* og *tercer* þekkir þú nú þegar."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*bueno → un buen día*",
+       "góður dagur",
+       "hins vegar *una buena idea*"
+      ],
+      [
+       "*malo → un mal día*",
+       "slæmur dagur",
+       "hins vegar *una mala idea*"
+      ],
+      [
+       "*alguno → algún libro*",
+       "einhver bók",
+       "hins vegar *alguna casa*"
+      ],
+      [
+       "*ninguno → ningún libro*",
+       "engin bók",
+       "hins vegar *ninguna casa*"
+      ],
+      [
+       "*primero → el primer día*",
+       "fyrsti dagurinn",
+       "hins vegar *la primera casa*"
+      ],
+      [
+       "*tercero → el tercer día*",
+       "þriðji dagurinn",
+       "hins vegar *la tercera casa*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tvö orð eru styttri á undan nafnorðum í eintölu, bæði karlkyns og kvenkyns:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*grande → un gran pintor, una gran idea*",
+       "frábær málari, frábær hugmynd"
+      ],
+      [
+       "*cualquiera → cualquier día, cualquier casa*",
+       "hvaða dagur sem er, hvaða hús sem er"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy es un mal día.",
+       "Í dag er slæmur dagur."
+      ],
+      [
+       "¿Hay algún libro en la mesa?",
+       "Er einhver bók á borðinu?"
+      ],
+      [
+       "Enero es el primer mes del año.",
+       "Janúar er fyrsti mánuður ársins."
+      ],
+      [
+       "Puedes venir cualquier día.",
+       "Þú getur komið hvaða dag sem er."
+      ],
+      [
+       "¿Qué lápiz quieres? — Cualquiera.",
+       "Hvaða blýant vilt þú? — Hvern sem er."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í síðasta svarinu er ekkert nafnorð og því er notuð fulla myndin *cualquiera*. Í fleirtölu er myndin líka óstytt: *buenos amigos*, *grandes ideas*."
+    }
+   ]
+  },
+  {
+   "title": "Venjuleg staða — á eftir nafnorðinu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lýsingarorð um lit, lögun eða stærð standa yfirleitt á eftir nafnorðinu. *bueno* og *malo* standa oft líka á undan."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis compra una camisa blanca.",
+       "Luis kaupir hvíta skyrtu."
+      ],
+      [
+       "María tiene una mochila pequeña.",
+       "María er með litla tösku."
+      ],
+      [
+       "Es una buena idea.",
+       "Þetta er góð hugmynd."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Staðan getur breytt merkingunni",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*un viejo amigo*",
+       "gamall vinur",
+       "vináttan er löng"
+      ],
+      [
+       "*un amigo viejo*",
+       "aldraður vinur",
+       "hann er gamall að árum"
+      ],
+      [
+       "*un pobre hombre*",
+       "vesalings maður",
+       "maður vorkennir honum"
+      ],
+      [
+       "*un hombre pobre*",
+       "fátækur maður",
+       "hann á enga peninga"
+      ],
+      [
+       "*un gran hombre*",
+       "mikilmenni",
+       "vegna verka sinna"
+      ],
+      [
+       "*un hombre grande*",
+       "stór maður",
+       "að vexti"
+      ],
+      [
+       "*mi nuevo coche*",
+       "nýi bíllinn minn",
+       "annar en áður, getur verið notaður"
+      ],
+      [
+       "*un coche nuevo*",
+       "nýr bíll",
+       "yfirleitt: glænýr, ónotaður"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana es una vieja amiga de mi madre.",
+       "Ana er gömul vinkona mömmu minnar. (þær hafa lengi verið vinkonur)"
+      ],
+      [
+       "El abuelo tiene un amigo muy viejo.",
+       "Afi á mjög gamlan vin. (vinurinn er aldraður)"
+      ],
+      [
+       "El pobre hombre está enfermo.",
+       "Vesalings maðurinn er veikur."
+      ],
+      [
+       "Es un hombre pobre, no tiene dinero.",
+       "Hann er fátækur maður, hann á enga peninga."
+      ],
+      [
+       "Goya es un gran pintor.",
+       "Goya er frábær málari."
+      ],
+      [
+       "Mario es un hombre grande.",
+       "Mario er stór maður. (að vexti)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Þetta er ekki ströng regla: stundum sýnir aðeins restin af setningunni merkinguna. *una gran ciudad* getur til dæmis bæði verið frábær borg og stór borg."
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Á íslensku er lýsingarorðið á undan: „rautt blóm“. Á spænsku er sagt *una flor roja*, ekki *una roja flor*."
+    },
+    {
+     "t": "text",
+     "s": "Stutta myndin er aðeins notuð á undan nafnorði: *un buen libro*, hins vegar *El libro es bueno.* — Bókin er góð."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ég á svartan hund.",
+       "Tengo un perro negro."
+      ],
+      [
+       "Í dag er góður dagur. (lýsingarorðið á undan nafnorðinu)",
+       "Hoy es un buen día."
+      ],
+      [
+       "Ert þú með einhvern blýant? (með stuttu myndinni af *alguno*)",
+       "¿Tienes algún lápiz?"
+      ],
+      [
+       "Þú getur tekið hvaða bók sem er. (með *coger*)",
+       "Puedes coger cualquier libro."
+      ],
+      [
+       "Í dag er þriðji dagurinn.",
+       "Hoy es el tercer día."
+      ],
+      [
+       "Luis og Pablo eru gamlir vinir. (vináttan er löng)",
+       "Luis y Pablo son viejos amigos."
+      ],
+      [
+       "Madríd er stór borg. (lýsingarorðið á eftir nafnorðinu)",
+       "Madrid es una ciudad grande."
+      ],
+      [
+       "Vesalings konan er alein. (maður vorkennir henni)",
+       "La pobre mujer está sola."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 20. kennslustund"
+}
