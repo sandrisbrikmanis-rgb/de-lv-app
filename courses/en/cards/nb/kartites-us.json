@@ -6862,7 +6862,7 @@
 ],
 "important": [
 "Det brukes uten to foran personen: ask me, ikke «ask to me».",
-"Ask money er feil. Si ask for money — be om penger."
+"«Ask money» er feil. Si ask for money — be om penger."
 ],
 "sectionAccents": {
 "explanation": [
@@ -7024,7 +7024,6 @@
 },
 {
 "blue": [
-"Ask money",
 "ask for money"
 ],
 "purple": [
@@ -18402,7 +18401,7 @@
 ],
 "important": [
 "Ikke si «I live here since May». Det riktige er I have lived here since May.",
-"«For et år siden» er a year ago, ikke since a year."
+"«For et år siden» er a year ago, ikke «since a year»."
 ],
 "sectionAccents": {
 "explanation": [
@@ -18559,8 +18558,7 @@
 },
 {
 "blue": [
-"a year ago",
-"since a year"
+"a year ago"
 ]
 }
 ]
@@ -96555,7 +96553,7 @@
 },
 {
 "word": "chip",
-"meaning": "sjetong (i kasino); potetgull",
+"meaning": "sjetong (i kasino)",
 "example": "He put all his chips on red. – Han satset alle sjetongene på rødt."
 },
 {
@@ -96683,8 +96681,7 @@
 },
 "meaning": {
 "purple": [
-"sjetong (i kasino)",
-"potetgull"
+"sjetong (i kasino)"
 ]
 }
 },
@@ -96833,7 +96830,7 @@
 "Dr.",
 "Mr.",
 "Mrs.",
-"Ms"
+"Ms."
 ],
 "purple": [
 "tiltaleform"
@@ -183521,7 +183518,7 @@
 ],
 "important": [
 "På engelsk brukes ikke sing om en hane. Si The rooster crows, ikke «The rooster sings».",
-"Ikke bland det med crowd (folkemengde) eller crown (krone): bare siste bokstav er forskjellig."
+"Ikke bland det med crowd (folkemengde) eller crown (krone): de har én bokstav mer på slutten."
 ],
 "sectionAccents": {
 "explanation": [
@@ -208602,7 +208599,7 @@
 ],
 "explanation": [
 "Hovedpoeng: stagger er å vakle — å gå ustøtt, som om man snart skal falle. I overført betydning er det å ryste noen, å overraske dem kraftig.",
-"Preposisjonen viser retningen: stagger home, stagger to the door.",
+"Preposisjonen eller adverbet viser retningen: stagger home, stagger to the door.",
 "I betydningen ryste bruker man ofte be staggered by eller adjektivet staggering — rystende, svimlende."
 ],
 "examples": [
@@ -239331,9 +239328,6 @@
 "blue": [
 "Come up",
 "come up with"
-],
-"purple": [
-"komme på"
 ]
 }
 ]
@@ -242117,7 +242111,7 @@
 ],
 "explanation": [
 "Hovedpoeng: landing er landingen til et fly og også en trappeavsats i et hus.",
-"I krig er en landing en landgang — soldater går i land fra skip eller fly.",
+"I krig er en landing en landgang — soldater går i land fra skip eller lander med fly.",
 "Ordet kommer av land — lande eller legge til ved land."
 ],
 "examples": [
@@ -249251,9 +249245,6 @@
 "blue": [
 "apt.",
 "apartment"
-],
-"purple": [
-"leilighet"
 ]
 }
 ]

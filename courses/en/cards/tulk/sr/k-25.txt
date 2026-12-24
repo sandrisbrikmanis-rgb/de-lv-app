@@ -759,7 +759,7 @@ C desert = Desert je bio presladak.
 C kolač, torta = Hoćeš li malo kolača?
 C predjelo = Za predjelo sam jeo supu.
 T Izraz *for pudding* gotovo uvek znači _za desert_.
-T Ako ispred stoji naziv jela (*rice*, *Christmas*), to je _puding_.
+T Ako ispred stoji naziv jela ili praznika (*rice*, *Christmas*), to je _puding_.
 I U američkom engleskom *pudding* je mek _puding_ nalik kremu, a _desert_ je *dessert*.
 I Nije svaki *pudding* sladak: *black pudding* je _krvavica_, a *Yorkshire pudding* se jede uz meso.
 

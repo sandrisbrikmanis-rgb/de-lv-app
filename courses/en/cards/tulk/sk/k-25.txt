@@ -759,7 +759,7 @@ C dezert, zákusok = Dezert bol príliš sladký.
 C koláč, torta = Dáš si koláč?
 C predjedlo = Ako predjedlo som mala polievku.
 T *For pudding* takmer vždy znamená _na dezert_.
-T Ak je pred slovom názov jedla (*rice*, *Christmas*), je to _puding_.
+T Ak je pred slovom názov jedla alebo sviatku (*rice*, *Christmas*), je to _puding_.
 I V americkej angličtine je *pudding* mäkký krémový _puding_ a _dezert_ je *dessert*.
 I Nie každý *pudding* je sladký: *black pudding* je _krvavnička_ a *Yorkshire pudding* sa je s mäsom.
 
