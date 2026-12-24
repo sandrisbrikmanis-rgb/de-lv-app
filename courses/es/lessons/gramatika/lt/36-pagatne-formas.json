@@ -1,0 +1,582 @@
+{
+ "id": "pagePastForms",
+ "title": "Būtasis laikas: formos, kurios keičiasi",
+ "subtitle": "pidió, durmió, leyó, trajo, resuelto",
+ "intro": "Būtojo laiko formas *canté* ir *he cantado* jau žinai. Kai kurių dažnai vartojamų veiksmažodžių jose keičiasi raidė arba galūnė. Čia pamatysi, kurių ir kada.",
+ "sections": [
+  {
+   "title": "Trumpa apžvalga",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana pidió un café.",
+       "Ana paprašė kavos."
+      ],
+      [
+       "El niño leyó el libro.",
+       "Berniukas perskaitė knygą."
+      ],
+      [
+       "El abuelo trajo manzanas.",
+       "Senelis atnešė obuolių."
+      ],
+      [
+       "He resuelto el problema.",
+       "Aš išsprendžiau problemą. (ką tik)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pirmuosiuose dviejuose sakiniuose keičiasi tik *él / ella* ir *ellos / ellas* formos. Trečiajame keičiasi visų asmenų formos. Ketvirtajame keičiasi forma po *he, has, ha*."
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pedir",
+       "prašyti, paprašyti"
+      ],
+      [
+       "dormir",
+       "miegoti"
+      ],
+      [
+       "traer",
+       "atnešti, atvežti"
+      ],
+      [
+       "conducir",
+       "vairuoti (automobilį)"
+      ],
+      [
+       "el juego",
+       "žaidimas"
+      ],
+      [
+       "rápido",
+       "greitai"
+      ],
+      [
+       "ayer",
+       "vakar"
+      ],
+      [
+       "el café",
+       "kava"
+      ],
+      [
+       "el problema",
+       "problema"
+      ],
+      [
+       "el ruido",
+       "triukšmas"
+      ],
+      [
+       "la historia",
+       "istorija, pasakojimas"
+      ],
+      [
+       "la noticia",
+       "žinia, naujiena"
+      ],
+      [
+       "el paraguas",
+       "skėtis"
+      ],
+      [
+       "traducir",
+       "versti (į kitą kalbą)"
+      ],
+      [
+       "construir",
+       "statyti"
+      ],
+      [
+       "resolver",
+       "išspręsti"
+      ],
+      [
+       "morir",
+       "mirti, numirti"
+      ],
+      [
+       "devolver",
+       "grąžinti"
+      ],
+      [
+       "descubrir",
+       "atrasti, atskleisti"
+      ],
+      [
+       "mal",
+       "blogai"
+      ],
+      [
+       "el vecino",
+       "kaimynas"
+      ],
+      [
+       "los abuelos",
+       "seneliai (senelis ir senelė)"
+      ],
+      [
+       "tarde",
+       "vėlu, vėlai"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*pidió*, *durmió*: *-ir* veiksmažodžiai",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei *-ir* veiksmažodžio esamajame laike keičiasi balsis (*pido*, *duermo*), būtojo laiko formoje *canté* jis keičiasi tik *él / ella* ir *ellos / ellas* formose: *e* virsta *i*, o *o* — *u*. Kitos formos yra taisyklingos. Išimtys yra *venir* ir *decir*: *vino*, *dijo*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*pedir*",
+      "*dormir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "pedí",
+       "dormí"
+      ],
+      [
+       "tú",
+       "pediste",
+       "dormiste"
+      ],
+      [
+       "él / ella",
+       "pidió",
+       "durmió"
+      ],
+      [
+       "nosotros",
+       "pedimos",
+       "dormimos"
+      ],
+      [
+       "vosotros",
+       "pedisteis",
+       "dormisteis"
+      ],
+      [
+       "ellos / ellas",
+       "pidieron",
+       "durmieron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "sentir → *sintió*, *sintieron*",
+       "jis jautė, jie jautė"
+      ],
+      [
+       "preferir → *prefirió*, *prefirieron*",
+       "jis labiau norėjo, jie labiau norėjo"
+      ],
+      [
+       "servir → *sirvió*, *sirvieron*",
+       "jis patiekė, jie patiekė"
+      ],
+      [
+       "vestirse → *se vistió*, *se vistieron*",
+       "jis apsirengė, jie apsirengė"
+      ],
+      [
+       "morir → *murió*, *murieron*",
+       "jis mirė, jie mirė"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer dormí bien, pero Ana durmió mal.",
+       "Vakar aš miegojau gerai, o Ana miegojo blogai."
+      ],
+      [
+       "Los niños pidieron agua.",
+       "Vaikai paprašė vandens."
+      ],
+      [
+       "El perro del vecino murió ayer.",
+       "Vakar nugaišo kaimyno šuo."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cerré*, *conté*: *-ar* ir *-er* veiksmažodžiai",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-ar* ir *-er* veiksmažodžių esamojo laiko kaita būtojo laiko formoje *canté* paprastai dingsta: *cierro*, bet *cerré*; *cuento*, bet *conté*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cerrar: *cierro* → *cerré*",
+       "uždarau → uždariau"
+      ],
+      [
+       "contar: *cuento* → *conté*",
+       "pasakoju → papasakojau"
+      ],
+      [
+       "volver: *vuelvo* → *volví*",
+       "grįžtu → grįžau"
+      ],
+      [
+       "perder: *pierdo* → *perdí*",
+       "pametu → pamečiau"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer cerré la ventana.",
+       "Vakar aš uždariau langą."
+      ],
+      [
+       "La abuela contó una historia.",
+       "Senelė papasakojo istoriją."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dažniausios išimtys yra *tener*, *querer* ir *poder*: *tuve*, *tuvo* — aš turėjau, jis turėjo; *quise*, *quiso* — aš norėjau, jis norėjo; *pude*, *pudo* — aš galėjau, jis galėjo."
+    }
+   ]
+  },
+  {
+   "title": "*leyó*, *oyó*: *y* tarp balsių",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei *-ió* ir *-ieron* atsiduria po tariamo balsio, vietoj *i* rašoma *y*. Tai irgi vyksta tik *él / ella* ir *ellos / ellas* formose. Kitose veiksmažodžių *leer* ir *oír* formose ženklas rašomas ant *í*: *leíste*, *oíste*. Veiksmažodžio *construir* šiose formose ženklo nėra: *construiste*; jis yra tik formose *construí* ir *construyó*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*leer*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "leí",
+       "oí"
+      ],
+      [
+       "tú",
+       "leíste",
+       "oíste"
+      ],
+      [
+       "él / ella",
+       "leyó",
+       "oyó"
+      ],
+      [
+       "nosotros",
+       "leímos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "leísteis",
+       "oísteis"
+      ],
+      [
+       "ellos / ellas",
+       "leyeron",
+       "oyeron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "creer → *creyó*, *creyeron*",
+       "jis tikėjo, jie tikėjo"
+      ],
+      [
+       "caerse → *se cayó*, *se cayeron*",
+       "jis nukrito, jie nukrito"
+      ],
+      [
+       "construir → *construyó*, *construyeron*",
+       "jis pastatė, jie pastatė"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los padres leyeron la carta.",
+       "Tėvai perskaitė laišką."
+      ],
+      [
+       "Pablo oyó un ruido en la cocina.",
+       "Pablas išgirdo triukšmą virtuvėje."
+      ],
+      [
+       "Mi abuelo construyó esta casa.",
+       "Mano senelis pastatė šį namą."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*traje*, *traduje*: formos su *j*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*traer*, *decir* ir veiksmažodžiai, kurie baigiasi *-ducir*, būtojo laiko formoje *canté* visuose asmenyse turi *j*. Formos *ellos / ellas* galūnė yra *-eron*, o ne *-ieron*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*traer*",
+      "*conducir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "traje",
+       "conduje"
+      ],
+      [
+       "tú",
+       "trajiste",
+       "condujiste"
+      ],
+      [
+       "él / ella",
+       "trajo",
+       "condujo"
+      ],
+      [
+       "nosotros",
+       "trajimos",
+       "condujimos"
+      ],
+      [
+       "vosotros",
+       "trajisteis",
+       "condujisteis"
+      ],
+      [
+       "ellos / ellas",
+       "trajeron",
+       "condujeron"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ant paskutinės raidės čia ženklo nėra: *trajo*, *condujo*. Taip pat ir *hizo*, *tuvo*, *vino*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los abuelos trajeron pan y leche.",
+       "Seneliai atnešė duonos ir pieno."
+      ],
+      [
+       "Ayer conduje yo.",
+       "Vakar vairavau aš."
+      ],
+      [
+       "Elena tradujo la carta.",
+       "Elena išvertė laišką."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*muerto*, *resuelto*: po *he, has, ha*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dažniausios išimtys jau buvo puslapyje „Būtasis laikas“. Čia yra dar kelios."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "morir → *muerto*",
+       "miręs"
+      ],
+      [
+       "cubrir → *cubierto*",
+       "uždengtas, apklotas"
+      ],
+      [
+       "descubrir → *descubierto*",
+       "atrastas, atskleistas"
+      ],
+      [
+       "resolver → *resuelto*",
+       "išspręstas"
+      ],
+      [
+       "devolver → *devuelto*",
+       "grąžintas"
+      ],
+      [
+       "describir → *descrito*",
+       "aprašytas"
+      ],
+      [
+       "leer → *leído*",
+       "skaitytas, perskaitytas",
+       "su ženklu ant *í*"
+      ],
+      [
+       "traer → *traído*",
+       "atneštas",
+       "su ženklu ant *í*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Has devuelto el libro?",
+       "Ar tu grąžinai knygą? (šiandien)"
+      ],
+      [
+       "Hemos leído la noticia.",
+       "Mes perskaitėme naujieną. (ką tik)"
+      ],
+      [
+       "Ana ha traído el paraguas.",
+       "Ana atnešė skėtį. (ką tik)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Išvestiniai veiksmažodžiai keičiasi kaip pagrindinis",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei žodyje matai pažįstamą veiksmažodį, paprastai tinka jo formos: *tener* → *tuvo*, todėl *mantener* → *mantuvo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "poner → *proponer*: *propuso*",
+       "pasiūlyti: jis pasiūlė"
+      ],
+      [
+       "tener → *mantener*: *mantuvo*",
+       "išlaikyti, palaikyti: jis išlaikė"
+      ],
+      [
+       "hacer → *deshacer*: *deshizo*",
+       "išardyti: jis išardė"
+      ],
+      [
+       "volver → *devolver*: *devolvió*",
+       "grąžinti: jis grąžino"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis propuso un juego.",
+       "Luisas pasiūlė žaidimą."
+      ],
+      [
+       "Ana devolvió la llave.",
+       "Ana grąžino raktą."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vaikai blogai miegojo. (vakar)",
+       "Los niños durmieron mal."
+      ],
+      [
+       "Aš paprašiau duonos. (vakar)",
+       "Pedí pan."
+      ],
+      [
+       "Marija vakar perskaitė laišką.",
+       "María leyó la carta ayer."
+      ],
+      [
+       "Vakar jie atnešė obuolių.",
+       "Ayer trajeron manzanas."
+      ],
+      [
+       "Vakar aš papasakojau istoriją.",
+       "Ayer conté una historia."
+      ],
+      [
+       "Senelis išgirdo šunį. (vakar)",
+       "El abuelo oyó al perro."
+      ],
+      [
+       "Ar tu išsprendei problemą? (šiandien)",
+       "¿Has resuelto el problema?"
+      ],
+      [
+       "Vaikai greitai apsirengė. (vakar)",
+       "Los niños se vistieron rápido."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po puslapio „Būtasis laikas“"
+}

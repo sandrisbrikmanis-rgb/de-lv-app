@@ -1,0 +1,407 @@
+{
+ "id": "pageWishPast",
+ "title": "Norėjau, kad tu…",
+ "subtitle": "quería que vinieras, ojalá tuviera, como si",
+ "intro": "Puslapyje „Noriu, kad tu…“ išmokai sakyti *Quiero que vengas*. Jei kalbama apie praeitį arba jei nori to, ko nėra, reikia kitos formos: *vinieras*.",
+ "sections": [
+  {
+   "title": "Trumpa apžvalga",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero que vengas.",
+       "Aš noriu, kad tu ateitum."
+      ],
+      [
+       "Quería que vinieras.",
+       "Aš norėjau, kad tu ateitum."
+      ],
+      [
+       "¡Ojalá tuviera más tiempo!",
+       "O kad turėčiau daugiau laiko!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*vengas* yra tariamosios nuosakos esamasis laikas, *vinieras* — tariamosios nuosakos būtasis laikas. Lietuviškai abiem atvejais sakome „kad tu ateitum“, o laiką rodo tik pirmasis veiksmažodis: „noriu“ arba „norėjau“. Ispaniškai keičiasi abu."
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "quería",
+       "aš norėjau, jis norėjo"
+      ],
+      [
+       "pidió",
+       "jis paprašė"
+      ],
+      [
+       "esperaba",
+       "aš tikėjausi, jis tikėjosi"
+      ],
+      [
+       "era importante",
+       "buvo svarbu"
+      ],
+      [
+       "el médico",
+       "gydytojas"
+      ],
+      [
+       "descansar",
+       "ilsėtis, pailsėti"
+      ],
+      [
+       "el tiempo",
+       "laikas"
+      ],
+      [
+       "más",
+       "daugiau"
+      ],
+      [
+       "la luz",
+       "šviesa"
+      ],
+      [
+       "apagar → *apagué*",
+       "išjungti → aš išjungiau"
+      ],
+      [
+       "el jefe",
+       "viršininkas"
+      ],
+      [
+       "rico, rica",
+       "turtingas, turtinga"
+      ],
+      [
+       "conocer",
+       "pažinti"
+      ],
+      [
+       "ojalá",
+       "kad tik; o kad"
+      ],
+      [
+       "cerca, más cerca",
+       "arti, arčiau"
+      ],
+      [
+       "solo, sola",
+       "vienas, viena"
+      ],
+      [
+       "llover",
+       "lyti"
+      ],
+      [
+       "hace sol",
+       "šviečia saulė"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kaip sudaromos formos",
+   "b": [
+    {
+     "t": "text",
+     "s": "Imk būtojo laiko formą *ellos*, atmesk *-ron* ir pridėk *-ra, -ras, -ra, -ramos, -rais, -ran*: *cantaron* → *cantara*, *comieron* → *comiera*. Formos *yo* ir *él / ella* yra vienodos."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantara",
+       "comiera",
+       "viviera"
+      ],
+      [
+       "tú",
+       "cantaras",
+       "comieras",
+       "vivieras"
+      ],
+      [
+       "él / ella",
+       "cantara",
+       "comiera",
+       "viviera"
+      ],
+      [
+       "nosotros",
+       "cantáramos",
+       "comiéramos",
+       "viviéramos"
+      ],
+      [
+       "vosotros",
+       "cantarais",
+       "comierais",
+       "vivierais"
+      ],
+      [
+       "ellos / ellas",
+       "cantaran",
+       "comieran",
+       "vivieran"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ta pati taisyklė tinka ir netaisyklingiems veiksmažodžiams. Išimčių nėra, tik reikia žinoti *ellos* formą. Formoje *nosotros* reikia kirčio ženklo."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser, ir*",
+      "*tener*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "fuera",
+       "tuviera",
+       "viniera"
+      ],
+      [
+       "tú",
+       "fueras",
+       "tuvieras",
+       "vinieras"
+      ],
+      [
+       "él / ella",
+       "fuera",
+       "tuviera",
+       "viniera"
+      ],
+      [
+       "nosotros",
+       "fuéramos",
+       "tuviéramos",
+       "viniéramos"
+      ],
+      [
+       "vosotros",
+       "fuerais",
+       "tuvierais",
+       "vinierais"
+      ],
+      [
+       "ellos / ellas",
+       "fueran",
+       "tuvieran",
+       "vinieran"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "estar: *estuvieron* → *estuviera*",
+       "būti"
+      ],
+      [
+       "hacer: *hicieron* → *hiciera*",
+       "daryti"
+      ],
+      [
+       "poder: *pudieron* → *pudiera*",
+       "galėti"
+      ],
+      [
+       "decir: *dijeron* → *dijera*",
+       "sakyti"
+      ],
+      [
+       "saber: *supieron* → *supiera*",
+       "žinoti"
+      ],
+      [
+       "dormir: *durmieron* → *durmiera*",
+       "miegoti"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Knygose pamatysi ir formų su *-se*: *cantase*, *tuviese*. Jos reiškia tą patį. Kalbant pakanka *-ra*."
+    }
+   ]
+  },
+  {
+   "title": "Aš norėjau, kad…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po tų pačių žodžių, po kurių sakoma *venga* (*querer que*, *pedir que*, *esperar que*, *es importante que*), kalbant apie praeitį paprastai sakoma *viniera*. Žiūrėk į pirmąjį veiksmažodį: *quiero* → *vengas*, *quería* → *vinieras*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quería que los niños durmieran.",
+       "Motina norėjo, kad vaikai miegotų."
+      ],
+      [
+       "Pablo me pidió que le ayudara.",
+       "Pablas paprašė, kad aš jam padėčiau."
+      ],
+      [
+       "El médico me aconsejó que descansara.",
+       "Gydytojas man patarė pailsėti."
+      ],
+      [
+       "Era importante que Ana lo supiera.",
+       "Buvo svarbu, kad Ana tai žinotų."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Taip pat ir po *para que* bei *antes de que*, jei pasakojama apie praeitį:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Apagué la luz para que el niño durmiera.",
+       "Aš išjungiau šviesą, kad vaikas miegotų."
+      ],
+      [
+       "Llegamos a casa antes de que lloviera.",
+       "Mes parėjome namo, kol nepradėjo lyti."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡Ojalá tuviera!* — o kad turėčiau!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Su *ojalá venga* tikiesi, kad taip bus. Su *ojalá viniera* sakai, kad taip nėra arba vargu ar bus. Lietuviškai pirmuoju atveju tinka „kad tik“, antruoju — „o kad“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga sol mañana!",
+       "Kad tik rytoj šviestų saulė! (tai įmanoma)"
+      ],
+      [
+       "¡Ojalá fuera rico!",
+       "O kad būčiau turtingas! (bet nesu)"
+      ],
+      [
+       "¡Ojalá la abuela viviera más cerca!",
+       "O kad senelė gyventų arčiau!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*como si* — lyg, tarsi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *como si* vartojama ta pati forma, net jei kalbama apie dabartį."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis habla como si fuera el jefe.",
+       "Luisas kalba taip, lyg būtų viršininkas."
+      ],
+      [
+       "Me saluda como si me conociera.",
+       "Jis sveikinasi su manimi taip, lyg mane pažinotų."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei abu veiksmus atlieka tas pats žmogus, ir kalbant apie praeitį pakanka bendraties: *Quería venir.* — Aš norėjau ateiti."
+    },
+    {
+     "t": "text",
+     "s": "Po *sabía que* (žinojau, kad) ir *vi que* (mačiau, kad) ši forma nevartojama: *Sabía que Ana estaba en casa.* — Aš žinojau, kad Ana yra namuose."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Aš norėjau, kad tu man padėtum.",
+       "Quería que me ayudaras."
+      ],
+      [
+       "Mokytojas norėjo, kad mes mokytumės.",
+       "El profesor quería que estudiáramos."
+      ],
+      [
+       "O kad turėčiau šunį! (bet neturiu)",
+       "¡Ojalá tuviera un perro!"
+      ],
+      [
+       "Ana dainuoja taip, lyg būtų viena.",
+       "Ana canta como si estuviera sola."
+      ],
+      [
+       "Aš atidariau duris, kad katė išeitų. (vakar)",
+       "Abrí la puerta para que saliera el gato."
+      ],
+      [
+       "Buvo svarbu, kad tu ateitum.",
+       "Era importante que vinieras."
+      ],
+      [
+       "Aš norėjau dainuoti.",
+       "Quería cantar."
+      ],
+      [
+       "O kad aš tai žinočiau! (bet nežinau)",
+       "¡Ojalá lo supiera!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po puslapių „Būtasis laikas: formos, kurios keičiasi“, „Kai, kad, prieš“ ir „Abejonės, norai, jausmai, ‚net jei‘“"
+}

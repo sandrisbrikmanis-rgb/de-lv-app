@@ -1,0 +1,483 @@
+{
+ "id": "pageWishMore",
+ "title": "Normalu, kad… / nereikia, kad…",
+ "subtitle": "es normal que, no hace falta que, sin que",
+ "intro": "Tariamąją nuosaką (*venga*, *esté*) jau pažįsti. Čia yra dar keli dažni atvejai, kai jos reikia: vertinimas, būtinybė, leidimas ir sąlyga.",
+ "sections": [
+  {
+   "title": "Trumpa apžvalga",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es normal que estés cansado.",
+       "Normalu, kad tu pavargęs."
+      ],
+      [
+       "No hace falta que vengas.",
+       "Nereikia, kad tu ateitum."
+      ],
+      [
+       "Deja que los niños jueguen.",
+       "Leisk vaikams žaisti."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Visur ispaniškai yra dvi dalys su *que*, ir kiekvienoje veikėjas yra kitas. Jei veikėjas neįvardijamas, pakanka bendraties: *Es normal estar cansado.* — Normalu būti pavargusiam."
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "llorar",
+       "verkti"
+      ],
+      [
+       "terminar",
+       "baigtis, baigti"
+      ],
+      [
+       "dormir",
+       "miegoti"
+      ],
+      [
+       "cansado, cansada",
+       "pavargęs, pavargusi"
+      ],
+      [
+       "raro",
+       "keista, keistas"
+      ],
+      [
+       "lógico",
+       "logiška, logiškas"
+      ],
+      [
+       "necesario",
+       "būtina, būtinas"
+      ],
+      [
+       "hace falta",
+       "reikia"
+      ],
+      [
+       "dejar",
+       "leisti (taip pat: padėti, palikti)"
+      ],
+      [
+       "permitir",
+       "leisti"
+      ],
+      [
+       "prohibir → *prohíbo*, *prohíbe*",
+       "drausti, uždrausti"
+      ],
+      [
+       "sorprender",
+       "stebinti, nustebinti"
+      ],
+      [
+       "preocupar",
+       "kelti nerimą"
+      ],
+      [
+       "contestar",
+       "atsakyti"
+      ],
+      [
+       "cuidar",
+       "saugoti, rūpintis"
+      ],
+      [
+       "el móvil",
+       "mobilusis telefonas"
+      ],
+      [
+       "la reunión",
+       "susirinkimas"
+      ],
+      [
+       "la verdad",
+       "tiesa"
+      ],
+      [
+       "fumar",
+       "rūkyti"
+      ],
+      [
+       "alguien",
+       "kas nors, kažkas (žmogus)"
+      ],
+      [
+       "temprano",
+       "anksti"
+      ],
+      [
+       "llover → *llueva*",
+       "lyti"
+      ],
+      [
+       "su",
+       "jo, jos; savo"
+      ],
+      [
+       "seguro",
+       "tikrai (taip pat: tikras, saugus)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vertinimas: *es normal que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *es* + būdvardis + *que*, jei kas nors vertinama, vartojama tariamoji nuosaka. Taip yra ir tada, kai tai tikrai vyksta."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*es normal que*",
+       "normalu, kad"
+      ],
+      [
+       "*es raro que*",
+       "keista, kad"
+      ],
+      [
+       "*es lógico que*",
+       "logiška, kad"
+      ],
+      [
+       "*es probable que*",
+       "tikėtina, kad; tikriausiai"
+      ],
+      [
+       "*es una pena que*",
+       "gaila, kad"
+      ],
+      [
+       "*qué bien que*",
+       "kaip gerai, kad"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es raro que Ana no conteste.",
+       "Keista, kad Ana neatsako."
+      ],
+      [
+       "Es probable que llueva mañana.",
+       "Tikėtina, kad rytoj lis."
+      ],
+      [
+       "¡Qué bien que estés aquí!",
+       "Kaip gerai, kad tu čia!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jei sakai, kad kas nors yra tiesa arba aišku, lieka įprasta forma: *es verdad que*, *está claro que*, *seguro que*: *Seguro que Ana viene.* — Ana tikrai ateis."
+    }
+   ]
+  },
+  {
+   "title": "Būtinybė: *hace falta que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace falta que*",
+       "reikia, kad"
+      ],
+      [
+       "*no hace falta que*",
+       "nereikia, kad"
+      ],
+      [
+       "*es necesario que*",
+       "būtina, kad"
+      ],
+      [
+       "*conviene que*",
+       "patartina, kad"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace falta que alguien compre pan.",
+       "Reikia, kad kas nors nupirktų duonos."
+      ],
+      [
+       "Hace falta comprar leche.",
+       "Reikia nupirkti pieno."
+      ],
+      [
+       "Conviene que llegues temprano.",
+       "Patartina, kad tu atvyktum anksti."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Leisti ir drausti",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dažniau sakoma trumpai: *me, te, le* … + *dejar, permitir, prohibir* + bendratis, be prielinksnio. Su *dejar* sakoma ir *lo, la*: *La dejo salir.* — Aš leidžiu jai išeiti. Galima ir su *que* bei tariamąja nuosaka."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi madre no me deja salir.",
+       "Mano mama neleidžia man išeiti iš namų."
+      ],
+      [
+       "Mi madre no deja que los niños salgan.",
+       "Mano mama neleidžia vaikams išeiti iš namų."
+      ],
+      [
+       "El médico me prohíbe fumar.",
+       "Gydytojas man draudžia rūkyti."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Draudžiama“ sakoma su *estar*: *Está prohibido fumar.* — Rūkyti draudžiama. Užrašuose dažnai būna tik *Prohibido fumar*."
+    }
+   ]
+  },
+  {
+   "title": "Jausmai: *me sorprende que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Šie posakiai sudaromi taip pat kaip *me gusta que*, nors lietuviškai vienur sakome „mane“, o kitur „man“."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me sorprende que*",
+       "mane stebina, kad"
+      ],
+      [
+       "*me preocupa que*",
+       "man kelia nerimą, kad"
+      ],
+      [
+       "*me molesta que*",
+       "mane erzina, kad"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me sorprende que Luis cante tan bien.",
+       "Mane stebina, kad Luisas taip gerai dainuoja."
+      ],
+      [
+       "Me preocupa que el niño no coma.",
+       "Man kelia nerimą, kad vaikas nevalgo."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sin que*, *siempre que*, *en caso de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *sin que*, *en caso de que* ir *siempre que* (su sąlyga, kad) vartojama tariamoji nuosaka. Po *después de que* ji vartojama, jei tai dar tik įvyks, taip pat kaip po *cuando*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sin que*",
+       "taip, kad … ne-"
+      ],
+      [
+       "*siempre que*",
+       "su sąlyga, kad"
+      ],
+      [
+       "*en caso de que*",
+       "tuo atveju, jei"
+      ],
+      [
+       "*después de que*",
+       "po to, kai"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana sale sin que su madre la vea.",
+       "Ana išeina taip, kad motina jos nemato."
+      ],
+      [
+       "Te doy mi móvil siempre que lo cuides.",
+       "Aš tau duosiu savo telefoną su sąlyga, kad jį saugosi."
+      ],
+      [
+       "En caso de que llueva, nos quedamos en casa.",
+       "Tuo atveju, jei lis, mes liksime namuose."
+      ],
+      [
+       "Te llamo después de que termine la reunión.",
+       "Aš tau paskambinsiu po to, kai baigsis susirinkimas."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*siempre que* su įprasta forma reiškia „kaskart, kai“: *Siempre que voy a Madrid, veo a Ana.* — Kaskart, kai važiuoju į Madridą, aš susitinku su Ana."
+    }
+   ]
+  },
+  {
+   "title": "*durmamos*, *pidamos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei *-ir* veiksmažodžio esamajame laike keičiasi balsis, tariamojoje nuosakoje jis keičiasi visuose asmenyse. Formose *nosotros* ir *vosotros* yra *i* arba *u*. Išimtis yra *venir*: *vengamos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*dormir*",
+      "*pedir*",
+      "*sentir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "tú",
+       "duermas",
+       "pidas",
+       "sientas"
+      ],
+      [
+       "él / ella",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "nosotros",
+       "durmamos",
+       "pidamos",
+       "sintamos"
+      ],
+      [
+       "vosotros",
+       "durmáis",
+       "pidáis",
+       "sintáis"
+      ],
+      [
+       "ellos / ellas",
+       "duerman",
+       "pidan",
+       "sientan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá quiere que durmamos.",
+       "Mama nori, kad mes miegotume."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *si* (jei) lieka įprastas esamasis laikas, o po *en caso de que* ir *siempre que* (su sąlyga, kad) reikia tariamosios nuosakos: *si llueve*, bet *en caso de que llueva*."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Keista, kad Pablo nėra namuose.",
+       "Es raro que Pablo no esté en casa."
+      ],
+      [
+       "Nereikia, kad tu dirbtum. (su *hacer falta*)",
+       "No hace falta que trabajes."
+      ],
+      [
+       "Normalu, kad vaikas verkia.",
+       "Es normal que el niño llore."
+      ],
+      [
+       "Mano tėvas neleidžia man dainuoti. (su *dejar*)",
+       "Mi padre no me deja cantar."
+      ],
+      [
+       "Kaip gerai, kad jūs galite ateiti! (draugams)",
+       "¡Qué bien que podáis venir!"
+      ],
+      [
+       "Man kelia nerimą, kad senelis serga.",
+       "Me preocupa que el abuelo esté enfermo."
+      ],
+      [
+       "Berniukas išeina taip, kad mokytojas jo nemato.",
+       "El niño sale sin que el profesor lo vea."
+      ],
+      [
+       "Ana tikrai yra namuose. (su *seguro*)",
+       "Seguro que Ana está en casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po puslapio „Abejonės, norai, jausmai, ‚net jei‘“"
+}
