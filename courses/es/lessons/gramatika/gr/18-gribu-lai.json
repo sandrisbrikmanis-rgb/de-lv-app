@@ -1,0 +1,471 @@
+{
+ "id": "pageWish",
+ "title": "Θέλω εσύ να…",
+ "subtitle": "quiero que vengas",
+ "intro": "Στα ελληνικά λέμε και «θέλω να φάω» και «θέλω να φας». Στα ισπανικά, αν θέλω να κάνει κάτι κάποιος άλλος, το δεύτερο ρήμα παίρνει άλλον τύπο. Αυτός ο τύπος λέγεται *subjuntivo*· στα ελληνικά τον λέμε υποτακτική.",
+ "sections": [
+  {
+   "title": "Με μια ματιά",
+   "b": [
+    {
+     "t": "text",
+     "s": "Θέλω να το κάνω εγώ ο ίδιος — βασικός τύπος. Θέλω να το κάνει άλλος — *que* + υποτακτική."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero cantar.",
+       "Θέλω να τραγουδήσω."
+      ],
+      [
+       "Quiero que cantes.",
+       "Θέλω να τραγουδήσεις."
+      ],
+      [
+       "Espero que estés bien.",
+       "Ελπίζω να είσαι καλά."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Μερικούς από αυτούς τους τύπους τους ξέρεις ήδη από την ευγενική προστακτική στο μάθημα 7: *¡cante!*, *¡abra!*, *¡venga!*. Και στις φράσεις *¡Que estés sano!* και *¡No hables en voz baja!* έχουμε αυτόν τον τύπο."
+    }
+   ]
+  },
+  {
+   "title": "Λεξιλόγιο",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "esperar",
+       "ελπίζω (επίσης: περιμένω)"
+      ],
+      [
+       "necesitar",
+       "χρειάζομαι"
+      ],
+      [
+       "aconsejar",
+       "συμβουλεύω"
+      ],
+      [
+       "pedir",
+       "ζητάω, παρακαλώ"
+      ],
+      [
+       "pido, pide",
+       "ζητάω, ζητάει"
+      ],
+      [
+       "importante",
+       "σημαντικός, σημαντικό"
+      ],
+      [
+       "es importante que",
+       "είναι σημαντικό να"
+      ],
+      [
+       "mejor",
+       "καλύτερα, καλύτερος"
+      ],
+      [
+       "es mejor que",
+       "είναι καλύτερα να"
+      ],
+      [
+       "la verdad",
+       "η αλήθεια"
+      ],
+      [
+       "el tiempo",
+       "ο χρόνος"
+      ],
+      [
+       "mañana",
+       "αύριο"
+      ],
+      [
+       "temprano",
+       "νωρίς"
+      ],
+      [
+       "ir al médico",
+       "πηγαίνω στον γιατρό"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ομαλοί τύποι",
+   "b": [
+    {
+     "t": "text",
+     "s": "Οι καταλήξεις σαν να αλλάζουν θέση: τα ρήματα σε *-ar* έχουν *e*, και τα ρήματα σε *-er* και *-ir* έχουν *a*. Οι τύποι για το *yo* και για τα *él / ella* είναι ίδιοι."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "tú",
+       "cantes",
+       "comas",
+       "vivas"
+      ],
+      [
+       "él / ella",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "nosotros",
+       "cantemos",
+       "comamos",
+       "vivamos"
+      ],
+      [
+       "vosotros",
+       "cantéis",
+       "comáis",
+       "viváis"
+      ],
+      [
+       "ellos / ellas",
+       "canten",
+       "coman",
+       "vivan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quiere que los niños coman la sopa.",
+       "Η μητέρα θέλει να φάνε τα παιδιά τη σούπα."
+      ],
+      [
+       "El profesor quiere que hablemos en voz alta.",
+       "Ο δάσκαλος θέλει να μιλάμε δυνατά."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Μερικές φορές αλλάζει ένα γράμμα, για να μείνει ίδιος ο ήχος: *llegar* → *llegue*, *buscar* → *busque*, *coger* → *coja*."
+    }
+   ]
+  },
+  {
+   "title": "Ανώμαλοι τύποι",
+   "b": [
+    {
+     "t": "text",
+     "s": "Συχνά βοηθάει ο τύπος *yo* του ενεστώτα. Βγάλε το *-o* και βάλε *-a, -as, -a* …: *tengo* → *tenga*, *hago* → *haga*, *vengo* → *venga*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*tener*",
+      "*hacer*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "tú",
+       "tengas",
+       "hagas",
+       "vengas"
+      ],
+      [
+       "él / ella",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "tengamos",
+       "hagamos",
+       "vengamos"
+      ],
+      [
+       "vosotros",
+       "tengáis",
+       "hagáis",
+       "vengáis"
+      ],
+      [
+       "ellos / ellas",
+       "tengan",
+       "hagan",
+       "vengan"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decir → *diga*",
+       "λέω"
+      ],
+      [
+       "salir → *salga*",
+       "βγαίνω"
+      ],
+      [
+       "poner → *ponga*",
+       "βάζω"
+      ],
+      [
+       "ver → *vea*",
+       "βλέπω"
+      ],
+      [
+       "saber → *sepa*",
+       "ξέρω",
+       "πρέπει να τον μάθεις, δεν ακολουθεί αυτόν τον κανόνα"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Τους τύπους των *ser* και *ir* πρέπει να τους μάθεις. Στους τύπους του *estar* πρόσεχε τον τόνο: *esté*, αλλά *estemos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*estar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "tú",
+       "seas",
+       "vayas",
+       "estés"
+      ],
+      [
+       "él / ella",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "nosotros",
+       "seamos",
+       "vayamos",
+       "estemos"
+      ],
+      [
+       "vosotros",
+       "seáis",
+       "vayáis",
+       "estéis"
+      ],
+      [
+       "ellos / ellas",
+       "sean",
+       "vayan",
+       "estén"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Στα ρήματα σε *-ar* και *-er* με *ie* και *ue* η αλλαγή γίνεται όπως στον ενεστώτα: *cerrar* → *cierre*, αλλά *cerremos*· *poder* → *pueda*, αλλά *podamos*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito que vengas mañana.",
+       "Πρέπει να έρθεις αύριο. (κατά λέξη: χρειάζομαι να έρθεις)"
+      ],
+      [
+       "Quiero que seas feliz.",
+       "Θέλω να είσαι ευτυχισμένος."
+      ],
+      [
+       "La abuela quiere que Pablo vaya a la escuela.",
+       "Η γιαγιά θέλει να πάει ο Πάμπλο στο σχολείο."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Μετά από ποιες λέξεις βάζουμε υποτακτική;",
+   "b": [
+    {
+     "t": "text",
+     "s": "Μετά από λέξεις με τις οποίες θέλουμε, ζητάμε, συμβουλεύουμε ή ελπίζουμε κάτι, όταν τη δεύτερη πράξη την κάνει άλλος άνθρωπος."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*querer que*",
+       "θέλω να"
+      ],
+      [
+       "*necesitar que*",
+       "χρειάζομαι να"
+      ],
+      [
+       "*pedir que*",
+       "ζητάω να"
+      ],
+      [
+       "*aconsejar que*",
+       "συμβουλεύω να"
+      ],
+      [
+       "*esperar que*",
+       "ελπίζω να, ελπίζω ότι"
+      ],
+      [
+       "*es importante que*",
+       "είναι σημαντικό να"
+      ],
+      [
+       "*es mejor que*",
+       "είναι καλύτερα να"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te pido que me ayudes.",
+       "Σου ζητάω να με βοηθήσεις."
+      ],
+      [
+       "Te aconsejo que hables con el profesor.",
+       "Σε συμβουλεύω να μιλήσεις με τον δάσκαλο."
+      ],
+      [
+       "Espero que Ana tenga tiempo.",
+       "Ελπίζω να έχει χρόνο η Άνα."
+      ],
+      [
+       "Es importante que estudies.",
+       "Είναι σημαντικό να μελετάς."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Αν και τις δύο πράξεις τις κάνει ο ίδιος άνθρωπος, μετά τα *querer*, *necesitar* και *esperar* βάζουμε συνήθως βασικό τύπο: *Espero avanzar.* — Ελπίζω να προοδεύσω."
+    }
+   ]
+  },
+  {
+   "title": "Προσοχή",
+   "b": [
+    {
+     "t": "text",
+     "s": "Μετά το *quiero* δεν λέμε *para que*: αυτό σημαίνει «για να» και δείχνει σκοπό. Το σωστό είναι *Quiero que vengas.*"
+    },
+    {
+     "t": "text",
+     "s": "Μετά το *sé que* (ξέρω ότι) και το *veo que* (βλέπω ότι) βάζουμε απλό ενεστώτα: *Sé que vienes.* — Ξέρω ότι έρχεσαι."
+    },
+    {
+     "t": "text",
+     "s": "Μετά το *decir* γίνονται και τα δύο, και η σημασία αλλάζει, όπως στα ελληνικά με το «ότι» και το «να»:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá dice que Luis viene.",
+       "Η μαμά λέει ότι ο Λουίς έρχεται."
+      ],
+      [
+       "Mamá dice que Luis venga.",
+       "Η μαμά λέει να έρθει ο Λουίς."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Μετάφρασε",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Θέλω να γράψεις ένα γράμμα.",
+       "Quiero que escribas una carta."
+      ],
+      [
+       "Δεν θέλω να βγεις έξω.",
+       "No quiero que salgas."
+      ],
+      [
+       "Ελπίζω να είναι υγιής ο παππούς.",
+       "Espero que el abuelo esté sano."
+      ],
+      [
+       "Χρειάζομαι να το κάνεις σήμερα.",
+       "Necesito que lo hagas hoy."
+      ],
+      [
+       "Σε συμβουλεύω να πας στον γιατρό. (με *que*)",
+       "Te aconsejo que vayas al médico."
+      ],
+      [
+       "Είναι καλύτερα να μείνουν τα παιδιά στο σπίτι.",
+       "Es mejor que los niños se queden en casa."
+      ],
+      [
+       "Η Μαρία θέλει να έρθουμε νωρίς.",
+       "María quiere que vengamos temprano."
+      ],
+      [
+       "Θέλω να πω την αλήθεια.",
+       "Quiero decir la verdad."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Προτείνεται μετά το μάθημα 21"
+}

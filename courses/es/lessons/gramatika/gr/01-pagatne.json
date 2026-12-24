@@ -1,0 +1,610 @@
+{
+ "id": "pagePast",
+ "title": "Παρελθόν",
+ "subtitle": "he cantado, canté, cantaba",
+ "intro": "Για το παρελθόν τα ισπανικά χρησιμοποιούν συνήθως τρεις τύπους. Μοιάζουν με τους ελληνικούς «έχω τραγουδήσει», «τραγούδησα» και «τραγουδούσα», αλλά δεν χρησιμοποιούνται πάντα με τον ίδιο τρόπο.",
+ "sections": [
+  {
+   "title": "Τρεις τύποι για το παρελθόν",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*he cantado*",
+       "έχω τραγουδήσει",
+       "η πράξη έχει τελειώσει, αλλά συνδέεται με το παρόν: σήμερα, αυτή την εβδομάδα, ήδη"
+      ],
+      [
+       "*canté*",
+       "τραγούδησα",
+       "η πράξη έγινε και τελείωσε: χθες, τη Δευτέρα, πέρυσι"
+      ],
+      [
+       "*cantaba*",
+       "τραγουδούσα (παλιά, συνήθως)",
+       "πώς ήταν τα πράγματα παλιά, τι επαναλαμβανόταν ή τι συνεχιζόταν ακόμα εκείνη τη στιγμή"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy he comido una manzana.",
+       "Σήμερα έφαγα ένα μήλο."
+      ],
+      [
+       "Ayer comí una manzana.",
+       "Χθες έφαγα ένα μήλο."
+      ],
+      [
+       "Antes comía manzanas todos los días.",
+       "Παλιά έτρωγα μήλα κάθε μέρα."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Στους πίνακες το *usted* έχει τον ίδιο τύπο με τα *él / ella*, και το *ustedes* με το *ellos*. Το *vosotros* το λένε μόνο στην Ισπανία, στο Μεξικό λένε *ustedes*."
+    }
+   ]
+  },
+  {
+   "title": "Λεξιλόγιο",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ayer",
+       "χθες"
+      ],
+      [
+       "hoy",
+       "σήμερα"
+      ],
+      [
+       "ya",
+       "ήδη, πια"
+      ],
+      [
+       "antes",
+       "παλιά, πριν"
+      ],
+      [
+       "cuando",
+       "όταν"
+      ],
+      [
+       "todos los días",
+       "κάθε μέρα"
+      ],
+      [
+       "el año pasado",
+       "πέρυσι"
+      ],
+      [
+       "el lunes",
+       "τη Δευτέρα"
+      ],
+      [
+       "esta semana",
+       "αυτή την εβδομάδα"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*he cantado* — έχω τραγουδήσει",
+   "b": [
+    {
+     "t": "text",
+     "s": "Πάρε το *he, has, ha* … και πρόσθεσε τη δεύτερη λέξη: *-ar* → *-ado*, *-er* και *-ir* → *-ido*. Η δεύτερη λέξη δεν αλλάζει: άντρας και γυναίκα το λένε το ίδιο."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*haber*",
+      "*cantar*",
+      "*comer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "he",
+       "cantado",
+       "comido"
+      ],
+      [
+       "tú",
+       "has",
+       "cantado",
+       "comido"
+      ],
+      [
+       "él / ella",
+       "ha",
+       "cantado",
+       "comido"
+      ],
+      [
+       "nosotros",
+       "hemos",
+       "cantado",
+       "comido"
+      ],
+      [
+       "vosotros",
+       "habéis",
+       "cantado",
+       "comido"
+      ],
+      [
+       "ellos / ellas",
+       "han",
+       "cantado",
+       "comido"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Οι πιο συχνές εξαιρέσεις:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer → *hecho*",
+       "(έχω) κάνει"
+      ],
+      [
+       "decir → *dicho*",
+       "(έχω) πει"
+      ],
+      [
+       "escribir → *escrito*",
+       "(έχω) γράψει"
+      ],
+      [
+       "abrir → *abierto*",
+       "(έχω) ανοίξει"
+      ],
+      [
+       "ver → *visto*",
+       "(έχω) δει"
+      ],
+      [
+       "poner → *puesto*",
+       "(έχω) βάλει"
+      ],
+      [
+       "romper → *roto*",
+       "(έχω) σπάσει, σκίσει"
+      ],
+      [
+       "volver → *vuelto*",
+       "(έχω) γυρίσει"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Has escrito la carta?",
+       "Έχεις γράψει το γράμμα;"
+      ],
+      [
+       "Los niños han abierto la ventana.",
+       "Τα παιδιά έχουν ανοίξει το παράθυρο."
+      ],
+      [
+       "Hoy no hemos estudiado.",
+       "Σήμερα δεν έχουμε μελετήσει."
+      ],
+      [
+       "El abuelo ya ha vuelto.",
+       "Ο παππούς έχει ήδη γυρίσει."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Το *he* και η δεύτερη λέξη δεν χωρίζονται. Το *no* και τα *me, te, lo* μπαίνουν μπροστά: *No lo he visto.* — Δεν τον (το) έχω δει."
+    }
+   ]
+  },
+  {
+   "title": "*canté* — έγινε και τελείωσε",
+   "b": [
+    {
+     "t": "text",
+     "s": "Τα ρήματα σε *-er* και *-ir* έχουν τις ίδιες καταλήξεις."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "canté",
+       "comí",
+       "viví"
+      ],
+      [
+       "tú",
+       "cantaste",
+       "comiste",
+       "viviste"
+      ],
+      [
+       "él / ella",
+       "cantó",
+       "comió",
+       "vivió"
+      ],
+      [
+       "nosotros",
+       "cantamos",
+       "comimos",
+       "vivimos"
+      ],
+      [
+       "vosotros",
+       "cantasteis",
+       "comisteis",
+       "vivisteis"
+      ],
+      [
+       "ellos / ellas",
+       "cantaron",
+       "comieron",
+       "vivieron"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Πρόσεχε τον τόνο: *canto* — τραγουδάω, αλλά *cantó* — αυτός τραγούδησε. Οι τύποι *cantamos* και *vivimos* είναι ίδιοι με του ενεστώτα."
+    },
+    {
+     "t": "text",
+     "s": "Ανώμαλα ρήματα που χρησιμοποιούνται συχνά. Σε αυτόν τον τύπο τα *ser* και *ir* είναι ίδια: *fui* — ήμουν ή πήγα."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ir, ser*",
+      "*hacer*",
+      "*tener*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "fui",
+       "hice",
+       "tuve"
+      ],
+      [
+       "tú",
+       "fuiste",
+       "hiciste",
+       "tuviste"
+      ],
+      [
+       "él / ella",
+       "fue",
+       "hizo",
+       "tuvo"
+      ],
+      [
+       "nosotros",
+       "fuimos",
+       "hicimos",
+       "tuvimos"
+      ],
+      [
+       "vosotros",
+       "fuisteis",
+       "hicisteis",
+       "tuvisteis"
+      ],
+      [
+       "ellos / ellas",
+       "fueron",
+       "hicieron",
+       "tuvieron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "estar → *estuve*, *estuvo*",
+       "ήμουν, ήταν"
+      ],
+      [
+       "venir → *vine*, *vino*",
+       "ήρθα, ήρθε"
+      ],
+      [
+       "decir → *dije*, *dijo*",
+       "είπα, είπε (είπαν — *dijeron*)"
+      ],
+      [
+       "poner → *puse*, *puso*",
+       "έβαλα, έβαλε"
+      ],
+      [
+       "poder → *pude*, *pudo*",
+       "μπόρεσα, μπόρεσε"
+      ],
+      [
+       "dar → *di*, *dio*",
+       "έδωσα, έδωσε"
+      ],
+      [
+       "ver → *vi*, *vio*",
+       "είδα, είδε"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer compré pan y leche.",
+       "Χθες αγόρασα ψωμί και γάλα."
+      ],
+      [
+       "El niño abrió la puerta y salió.",
+       "Το αγόρι άνοιξε την πόρτα και βγήκε έξω."
+      ],
+      [
+       "El lunes Pablo fue al bosque.",
+       "Τη Δευτέρα ο Πάμπλο πήγε στο δάσος."
+      ],
+      [
+       "¿Qué hiciste ayer?",
+       "Τι έκανες χθες;"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cantaba* — παλιά, συνήθως",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-ar* → *-aba*, *-er* και *-ir* → *-ía*. Οι τύποι για το *yo* και για τα *él / ella* είναι ίδιοι. Ανώμαλα είναι μόνο τρία ρήματα: *ser*, *ir* και *ver*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantaba",
+       "comía",
+       "vivía"
+      ],
+      [
+       "tú",
+       "cantabas",
+       "comías",
+       "vivías"
+      ],
+      [
+       "él / ella",
+       "cantaba",
+       "comía",
+       "vivía"
+      ],
+      [
+       "nosotros",
+       "cantábamos",
+       "comíamos",
+       "vivíamos"
+      ],
+      [
+       "vosotros",
+       "cantabais",
+       "comíais",
+       "vivíais"
+      ],
+      [
+       "ellos / ellas",
+       "cantaban",
+       "comían",
+       "vivían"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*ver*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "era",
+       "iba",
+       "veía"
+      ],
+      [
+       "tú",
+       "eras",
+       "ibas",
+       "veías"
+      ],
+      [
+       "él / ella",
+       "era",
+       "iba",
+       "veía"
+      ],
+      [
+       "nosotros",
+       "éramos",
+       "íbamos",
+       "veíamos"
+      ],
+      [
+       "vosotros",
+       "erais",
+       "ibais",
+       "veíais"
+      ],
+      [
+       "ellos / ellas",
+       "eran",
+       "iban",
+       "veían"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando era niño, vivía en Madrid.",
+       "Όταν ήμουν παιδί, ζούσα στη Μαδρίτη. (μια γυναίκα λέει *niña*)"
+      ],
+      [
+       "El abuelo tenía un perro.",
+       "Ο παππούς είχε έναν σκύλο."
+      ],
+      [
+       "La casa era grande y luminosa.",
+       "Το σπίτι ήταν μεγάλο και φωτεινό."
+      ],
+      [
+       "Los niños jugaban en el patio todos los días.",
+       "Τα παιδιά έπαιζαν στην αυλή κάθε μέρα."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ποιον τύπο να διαλέξω;",
+   "b": [
+    {
+     "t": "text",
+     "s": "Η διαφορά είναι ίδια με του ελληνικού αορίστου («μελέτησα») και του παρατατικού («μελετούσα»):"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer estudié mucho.",
+       "Χθες μελέτησα πολύ. (χθες, και αυτό τελείωσε)"
+      ],
+      [
+       "Antes estudiaba mucho.",
+       "Παλιά μελετούσα πολύ. (συνήθως)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Σε μία πρόταση μπορεί να υπάρχουν και οι δύο: το *-aba / -ía* δείχνει τι συνεχιζόταν εκείνη τη στιγμή, και ο τύπος *canté* τι έγινε στο μεταξύ."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Leía un libro cuando llegó mi hermano.",
+       "Διάβαζα ένα βιβλίο όταν ήρθε ο αδελφός μου."
+      ],
+      [
+       "Los niños jugaban en el jardín cuando el gato subió al tejado.",
+       "Τα παιδιά έπαιζαν στον κήπο όταν η γάτα ανέβηκε στη στέγη."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Για κάτι που έγινε σήμερα ή πριν από λίγο, στην Ισπανία λένε συνήθως *he comprado*, στο Μεξικό πιο συχνά *compré*. Τα ελληνικά προτιμούν εδώ τον αόριστο:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy he comprado pan.",
+       "Σήμερα αγόρασα ψωμί. (στην Ισπανία)"
+      ],
+      [
+       "Hoy compré pan.",
+       "Σήμερα αγόρασα ψωμί. (στο Μεξικό)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Μετάφρασε",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Χθες έφαγα δύο μήλα.",
+       "Ayer comí dos manzanas."
+      ],
+      [
+       "Σήμερα έχω δουλέψει πολύ.",
+       "Hoy he trabajado mucho."
+      ],
+      [
+       "Όταν ήμουν παιδί, είχα μια γάτα.",
+       "Cuando era niño, tenía un gato."
+      ],
+      [
+       "Η Μαρία άνοιξε το παράθυρο.",
+       "María abrió la ventana."
+      ],
+      [
+       "Έχεις δει τον αδελφό μου;",
+       "¿Has visto a mi hermano?"
+      ],
+      [
+       "Χθες πήγαμε στο δάσος.",
+       "Ayer fuimos al bosque."
+      ],
+      [
+       "Παλιά η γιαγιά ζούσε σε ένα σπίτι δίπλα στη λίμνη.",
+       "Antes la abuela vivía en una casa junto al lago."
+      ],
+      [
+       "Τι είπε;",
+       "¿Qué dijo?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Προτείνεται μετά το μάθημα 21"
+}
