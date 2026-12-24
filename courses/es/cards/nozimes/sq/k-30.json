@@ -1,0 +1,9103 @@
+[
+ {
+  "id": "a2:1323",
+  "level": "A2",
+  "es": "en cuanto",
+  "type": "POLY",
+  "translation": "Sapo • Sa i përket",
+  "forms": [
+   "en cuanto",
+   "en cuanto a",
+   "en cuanto al"
+  ],
+  "explanation": [
+   "Ideja kryesore: en cuanto do të thotë sapo, kurse en cuanto a — sa i përket një teme.",
+   "Nëse pas fjalës sapo flitet për të ardhmen, duhet subjuntivo: En cuanto termine, te llamo.",
+   "Për të shkuarën ose për një zakon përdoren format e zakonshme: En cuanto llego a casa, me ducho."
+  ],
+  "examples": [
+   {
+    "es": "En cuanto llegue, te aviso.",
+    "lv": "Sapo të mbërrij, do të të njoftoj."
+   },
+   {
+    "es": "En cuanto a la comida, todo estaba muy rico.",
+    "lv": "Sa i përket ushqimit, gjithçka ishte shumë e shijshme."
+   },
+   {
+    "es": "En cuanto salió el sol, fuimos a la playa.",
+    "lv": "Sapo doli dielli, shkuam në plazh."
+   },
+   {
+    "es": "Te llamo en cuanto pueda.",
+    "lv": "Do të të telefonoj sapo të mundem."
+   },
+   {
+    "es": "En cuanto al precio, podemos hablar.",
+    "lv": "Sa i përket çmimit, mund të flasim."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cuando",
+    "meaning": "kur",
+    "example": "Cuando era niño, vivía en el campo. – Kur isha fëmijë, jetoja në fshat."
+   },
+   {
+    "word": "tan pronto como",
+    "meaning": "sapo",
+    "example": "Tan pronto como sepa algo, te lo digo. – Sapo të mësoj diçka, do ta them."
+   },
+   {
+    "word": "sobre",
+    "meaning": "për; mbi",
+    "example": "Hablamos sobre el trabajo. – Folëm për punën."
+   }
+  ],
+  "tip": [
+   "Nëse menjëherë pas saj vjen një folje, kuptimi është sapo; nëse vjen a dhe një emër — sa i përket.",
+   "En cuanto a shpesh e hap fjalinë për të kaluar te tema tjetër."
+  ],
+  "important": [
+   "Thuaj En cuanto llegue, jo „En cuanto llegaré“.",
+   "A dhe el shkrihen bashkë: en cuanto al precio, jo „en cuanto a el precio“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "en cuanto",
+      "en cuanto a"
+     ],
+     "purple": [
+      "sapo",
+      "sa i përket"
+     ]
+    },
+    {
+     "blue": [
+      "subjuntivo",
+      "En cuanto termine, te llamo."
+     ],
+     "purple": [
+      "sapo"
+     ]
+    },
+    {
+     "blue": [
+      "En cuanto llego a casa, me ducho."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "En cuanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sapo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "En cuanto a"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sa i përket"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "En cuanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sapo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en cuanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sapo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "En cuanto al"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sa i përket"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "cuando"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tan pronto como"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sapo"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sobre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "për",
+       "mbi"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a"
+     ],
+     "purple": [
+      "sapo",
+      "sa i përket"
+     ]
+    },
+    {
+     "blue": [
+      "En cuanto a"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "En cuanto llegue"
+     ]
+    },
+    {
+     "blue": [
+      "A",
+      "el",
+      "en cuanto al precio"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1326",
+  "level": "A2",
+  "es": "mientras",
+  "type": "POLY",
+  "translation": "Ndërsa • Ndërkohë",
+  "forms": [
+   "mientras"
+  ],
+  "explanation": [
+   "Ideja kryesore: mientras do të thotë ndërsa — dy veprime ndodhin njëkohësisht.",
+   "Nëse pas saj ka presje, do të thotë ndërkohë, gjatë asaj kohe: Tú cocinas; mientras, yo limpio.",
+   "Në kuptimin „për sa kohë që“ duhet subjuntivo: Mientras no llueva, jugamos fuera."
+  ],
+  "examples": [
+   {
+    "es": "Mientras tú duermes, yo trabajo.",
+    "lv": "Ndërsa ti fle, unë punoj."
+   },
+   {
+    "es": "Voy a ducharme; mientras, pon la mesa.",
+    "lv": "Po shkoj të bëj dush; ndërkohë, shtroje tryezën."
+   },
+   {
+    "es": "Escucho música mientras cocino.",
+    "lv": "Dëgjoj muzikë ndërsa gatuaj."
+   },
+   {
+    "es": "El tren sale dentro de una hora. Mientras, tomamos un café.",
+    "lv": "Treni niset pas një ore. Ndërkohë, pimë një kafe."
+   },
+   {
+    "es": "Mientras no llueva, podemos salir.",
+    "lv": "Për sa kohë nuk bie shi, mund të dalim."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "durante",
+    "meaning": "gjatë",
+    "example": "Durante la cena hablamos mucho. – Gjatë darkës folëm shumë."
+   },
+   {
+    "word": "hasta que",
+    "meaning": "derisa",
+    "example": "Espera hasta que llegue. – Prit derisa të vijë ai."
+   },
+   {
+    "word": "mientras tanto",
+    "meaning": "ndërkohë",
+    "example": "Mientras tanto, prepara las maletas. – Ndërkohë, përgatiti valixhet."
+   }
+  ],
+  "tip": [
+   "Nëse mientras lidh dy folje pa presje, kuptimi është ndërsa; nëse qëndron më vete me presje — ndërkohë.",
+   "Mientras que shpreh një kundërvënie: Yo leo, mientras que él juega. — Unë lexoj, kurse ai luan."
+  ],
+  "important": [
+   "Me një emër përdoret durante, me një folje mientras: durante la cena, mientras cenamos.",
+   "„Prit derisa të vij“ është Espera hasta que llegue, jo mientras: kjo e fundit tregon dy veprime në të njëjtën kohë."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "mientras"
+     ],
+     "purple": [
+      "ndërsa"
+     ]
+    },
+    {
+     "blue": [
+      "Tú cocinas; mientras, yo limpio."
+     ],
+     "purple": [
+      "ndërkohë"
+     ]
+    },
+    {
+     "blue": [
+      "subjuntivo",
+      "Mientras no llueva, jugamos fuera."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Mientras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ndërsa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mientras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ndërkohë"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mientras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ndërsa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Mientras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ndërkohë"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Mientras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Për sa kohë"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "durante"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gjatë"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hasta que"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "derisa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mientras tanto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ndërkohë"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mientras"
+     ],
+     "purple": [
+      "ndërsa",
+      "ndërkohë"
+     ]
+    },
+    {
+     "blue": [
+      "Mientras que",
+      "Yo leo, mientras que él juega."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "durante",
+      "mientras",
+      "durante la cena",
+      "mientras cenamos"
+     ]
+    },
+    {
+     "blue": [
+      "Espera hasta que llegue",
+      "mientras"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1329",
+  "level": "A2",
+  "es": "sino",
+  "type": "POLY",
+  "translation": "Por (pas mohimit) • Fat",
+  "forms": [
+   "sino"
+  ],
+  "explanation": [
+   "Ideja kryesore: sino do të thotë por pas një mohimi: ajo e korrigjon atë që u tha më parë.",
+   "Emri el sino është fati. Është fjalë librore.",
+   "Nëse pas sino vjen një folje e zgjedhuar, thuhet sino que: No lo compré, sino que lo alquilé."
+  ],
+  "examples": [
+   {
+    "es": "No es azul, sino verde.",
+    "lv": "Nuk është blu, por e gjelbër."
+   },
+   {
+    "es": "Nadie conoce su sino.",
+    "lv": "Askush nuk e njeh fatin e vet."
+   },
+   {
+    "es": "No vivo en Madrid, sino en Sevilla.",
+    "lv": "Nuk jetoj në Madrid, por në Sevilje."
+   },
+   {
+    "es": "Su sino era viajar siempre solo.",
+    "lv": "Fati i tij ishte të udhëtonte gjithmonë vetëm."
+   },
+   {
+    "es": "No quiero té, sino café.",
+    "lv": "Nuk dua çaj, por kafe."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "pero",
+    "meaning": "por (pa korrigjim)",
+    "example": "Quiero ir, pero no tengo tiempo. – Dua të shkoj, por nuk kam kohë."
+   },
+   {
+    "word": "si no",
+    "meaning": "nëse nuk",
+    "example": "Si no vienes, me enfado. – Nëse nuk vjen, do të zemërohem."
+   },
+   {
+    "word": "el destino",
+    "meaning": "fat; destinacion",
+    "example": "El destino del tren es Bilbao. – Destinacioni i trenit është Bilbao."
+   }
+  ],
+  "tip": [
+   "Nëse para saj ka no dhe një korrigjim, kuptimi është por; nëse ka el, su ose mi — fat.",
+   "„Jo vetëm …, por edhe …“ është no solo…, sino también…"
+  ],
+  "important": [
+   "Thuaj No es azul, sino verde, jo „No es azul, pero verde“.",
+   "Sino shkruhet si një fjalë, kurse si no („nëse nuk“) — e ndarë. Në jetën e përditshme, fati është el destino."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sino"
+     ],
+     "purple": [
+      "por"
+     ]
+    },
+    {
+     "blue": [
+      "el sino"
+     ],
+     "purple": [
+      "fati"
+     ]
+    },
+    {
+     "blue": [
+      "sino",
+      "sino que",
+      "No lo compré, sino que lo alquilé."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "por"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fatin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "por"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Fati"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "por"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "pero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "por"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "si no"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nëse nuk"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el destino"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fat",
+       "destinacion"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "no",
+      "el",
+      "su",
+      "mi"
+     ],
+     "purple": [
+      "por",
+      "fat"
+     ]
+    },
+    {
+     "blue": [
+      "no solo…, sino también…"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "No es azul, sino verde"
+     ]
+    },
+    {
+     "blue": [
+      "Sino",
+      "si no",
+      "el destino"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1481",
+  "level": "A2",
+  "es": "practicar",
+  "type": "POLY",
+  "translation": "Ushtrohem • Merrem (me një sport)",
+  "forms": [
+   "practicar",
+   "practico",
+   "practica",
+   "practican",
+   "practiqué"
+  ],
+  "explanation": [
+   "Ideja kryesore: practicar do të thotë ushtrohem, përsërit diçka që të dalë më mirë.",
+   "Me një sport ose veprimtari do të thotë merrem me të: practicar deporte — merrem me sport.",
+   "Folja është e rregullt, vetëm para e shkruhet qu: practiqué, que practique."
+  ],
+  "examples": [
+   {
+    "es": "Tengo que practicar más el español.",
+    "lv": "Duhet të ushtrohem më shumë në spanjisht."
+   },
+   {
+    "es": "Mis hijos practican natación.",
+    "lv": "Fëmijët e mi merren me not."
+   },
+   {
+    "es": "Practico el piano todos los días.",
+    "lv": "Ushtrohem në piano çdo ditë."
+   },
+   {
+    "es": "¿Practicas algún deporte?",
+    "lv": "A merresh me ndonjë sport?"
+   },
+   {
+    "es": "El equipo practica los pases antes del partido.",
+    "lv": "Skuadra ushtrohet në pasime para ndeshjes."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "entrenar",
+    "meaning": "stërvitem",
+    "example": "Entrenamos los martes y jueves. – Stërvitemi të martave dhe të enjteve."
+   },
+   {
+    "word": "jugar",
+    "meaning": "luaj",
+    "example": "Juego al tenis con mi padre. – Luaj tenis me babanë."
+   },
+   {
+    "word": "estudiar",
+    "meaning": "mësoj; studioj",
+    "example": "Estudio para el examen. – Po mësoj për provimin."
+   }
+  ],
+  "tip": [
+   "Me një gjuhë, me pianon ose me një lëvizje kuptimi është ushtrohem, me deporte ose yoga — merrem.",
+   "Emri është la práctica: Es cuestión de práctica. — Është çështje ushtrimi."
+  ],
+  "important": [
+   "Veprimtaria vihet pa parafjalë: practicar deporte, jo „practicar con deporte“.",
+   "Për lojërat me top, në bisedë përdoret më shpesh jugar a: Juego al fútbol."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "practicar"
+     ],
+     "purple": [
+      "ushtrohem"
+     ]
+    },
+    {
+     "blue": [
+      "practicar deporte"
+     ],
+     "purple": [
+      "merrem"
+     ]
+    },
+    {
+     "blue": [
+      "e",
+      "qu",
+      "practiqué",
+      "que practique"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "practicar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ushtrohem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "practican"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "merren"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Practico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ushtrohem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Practicas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "merresh"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "practica"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ushtrohet"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "entrenar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stërvitem"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "jugar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "luaj"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estudiar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mësoj",
+       "studioj"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "deporte",
+      "yoga"
+     ],
+     "purple": [
+      "ushtrohem",
+      "merrem"
+     ]
+    },
+    {
+     "blue": [
+      "la práctica",
+      "Es cuestión de práctica."
+     ],
+     "purple": [
+      "ushtrimi"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "practicar deporte"
+     ]
+    },
+    {
+     "blue": [
+      "jugar a",
+      "Juego al fútbol."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1546",
+  "level": "A2",
+  "es": "despierto",
+  "type": "POLY",
+  "translation": "Zgjuar (jo në gjumë) • I zgjuar (nga mendja)",
+  "forms": [
+   "despierto",
+   "despierta",
+   "despiertos",
+   "despiertas"
+  ],
+  "explanation": [
+   "Ideja kryesore: despierto me estar do të thotë zgjuar, dikush që nuk është në gjumë.",
+   "Me ser do të thotë i zgjuar, me mendje të shpejtë: Es un niño muy despierto.",
+   "Fjala ndryshon: despierto, despierta, despiertos, despiertas."
+  ],
+  "examples": [
+   {
+    "es": "¿Estás despierto?",
+    "lv": "A je zgjuar?"
+   },
+   {
+    "es": "Es una niña muy despierta.",
+    "lv": "Është vajzë shumë e zgjuar."
+   },
+   {
+    "es": "A las seis los niños ya están despiertos.",
+    "lv": "Në orën gjashtë fëmijët janë tashmë zgjuar."
+   },
+   {
+    "es": "Tu hija es despierta y aprende rápido.",
+    "lv": "Vajza jote është e zgjuar dhe mëson shpejt."
+   },
+   {
+    "es": "Me quedé despierta hasta las tres.",
+    "lv": "Ndenja zgjuar deri në orën tre."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dormido",
+    "meaning": "në gjumë",
+    "example": "El bebé está dormido. – Foshnja është në gjumë."
+   },
+   {
+    "word": "listo",
+    "meaning": "i mençur; gati",
+    "example": "Tu perro es muy listo. – Qeni yt është shumë i mençur."
+   },
+   {
+    "word": "despertarse",
+    "meaning": "zgjohem",
+    "example": "Me desperté tarde. – U zgjova vonë."
+   }
+  ],
+  "tip": [
+   "Estar despierto — jam zgjuar, nuk fle; ser despierto — jam i zgjuar nga mendja.",
+   "Soñar despierto do të thotë ëndërroj me sy hapur."
+  ],
+  "important": [
+   "„Jam zgjuar“, pra nuk fle, është Estoy despierto, jo „Soy despierto“.",
+   "Me despierto është folja „zgjohem“, kurse estoy despierto është gjendje."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "despierto",
+      "estar"
+     ],
+     "purple": [
+      "zgjuar"
+     ]
+    },
+    {
+     "blue": [
+      "ser",
+      "Es un niño muy despierto."
+     ],
+     "purple": [
+      "i zgjuar"
+     ]
+    },
+    {
+     "blue": [
+      "despierto",
+      "despierta",
+      "despiertos",
+      "despiertas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "despierto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zgjuar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despierta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "e zgjuar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despiertos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zgjuar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despierta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "e zgjuar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despierta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zgjuar"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dormido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "në gjumë"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "listo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "i mençur",
+       "gati"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "despertarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zgjohem"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Estar despierto",
+      "ser despierto"
+     ],
+     "purple": [
+      "zgjuar",
+      "i zgjuar"
+     ]
+    },
+    {
+     "blue": [
+      "Soñar despierto"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Estoy despierto"
+     ],
+     "purple": [
+      "zgjuar"
+     ]
+    },
+    {
+     "blue": [
+      "Me despierto",
+      "estoy despierto"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:18",
+  "level": "B1",
+  "es": "cultivar",
+  "type": "POLY",
+  "translation": "Kultivoj (bimë) • Punoj (tokën) • Kultivoj (një miqësi)",
+  "forms": [
+   "cultivar",
+   "cultiva",
+   "cultivan",
+   "cultivo",
+   "cultivó"
+  ],
+  "explanation": [
+   "Ideja kryesore: cultivar do të thotë kultivoj bimë: perime, fruta, lule.",
+   "Me la tierra do të thotë punoj tokën, me la amistad ose el talento — kultivoj, pra kujdesem që diçka të rritet.",
+   "Folja është e rregullt: cultivo, cultivas, cultiva."
+  ],
+  "examples": [
+   {
+    "es": "Mi abuelo cultiva tomates en su huerto.",
+    "lv": "Gjyshi im kultivon domate në kopshtin e tij."
+   },
+   {
+    "es": "En el pueblo todavía cultivan la tierra.",
+    "lv": "Në fshat ende e punojnë tokën."
+   },
+   {
+    "es": "Hay que cultivar la amistad.",
+    "lv": "Miqësia duhet kultivuar."
+   },
+   {
+    "es": "En esta zona se cultivan naranjas.",
+    "lv": "Në këtë zonë kultivohen portokaj."
+   },
+   {
+    "es": "Esta familia cultivó el mismo campo durante cien años.",
+    "lv": "Kjo familje e punoi të njëjtën arë për njëqind vjet."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "plantar",
+    "meaning": "mbjell",
+    "example": "Plantamos un árbol. – Mbollëm një pemë."
+   },
+   {
+    "word": "crecer",
+    "meaning": "rritem",
+    "example": "Las plantas crecen rápido. – Bimët rriten shpejt."
+   },
+   {
+    "word": "criar",
+    "meaning": "rrit; mbarështoj",
+    "example": "Crían ovejas en la montaña. – Ata rritin dele në mal."
+   }
+  ],
+  "tip": [
+   "Shiko kundrinorin: një bimë ose amistad — kultivoj, tierra ose campo — punoj.",
+   "Emri el cultivo është edhe kultivimi, edhe vetë bima e kultivuar."
+  ],
+  "important": [
+   "Për të rritur kafshë ose fëmijë përdoret criar, jo cultivar.",
+   "Kur bima rritet vetë, thuhet crecer; cultivar e bën njeriu."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cultivar"
+     ],
+     "purple": [
+      "kultivoj"
+     ]
+    },
+    {
+     "blue": [
+      "la tierra",
+      "la amistad",
+      "el talento"
+     ],
+     "purple": [
+      "punoj",
+      "kultivoj"
+     ]
+    },
+    {
+     "blue": [
+      "cultivo",
+      "cultivas",
+      "cultiva"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cultiva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kultivon"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cultivan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "punojnë"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cultivar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kultivuar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cultivan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kultivohen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cultivó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "punoi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "plantar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mbjell"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "crecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rritem"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "criar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rrit",
+       "mbarështoj"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "amistad",
+      "tierra",
+      "campo"
+     ],
+     "purple": [
+      "kultivoj",
+      "punoj"
+     ]
+    },
+    {
+     "blue": [
+      "el cultivo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "criar",
+      "cultivar"
+     ]
+    },
+    {
+     "blue": [
+      "crecer",
+      "cultivar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:60",
+  "level": "B1",
+  "es": "depositar",
+  "type": "POLY",
+  "translation": "Vendos • Depozitoj (para)",
+  "forms": [
+   "depositar",
+   "deposite",
+   "depositó",
+   "depositen"
+  ],
+  "explanation": [
+   "Ideja kryesore: depositar do të thotë vendos diçka në vendin e caktuar për të dhe depozitoj para në bankë.",
+   "Është fjalë zyrtare. Shpesh shihet në njoftime, në urdhërore: Deposite aquí las llaves.",
+   "Folja është e rregullt: deposito, depositas, deposita."
+  ],
+  "examples": [
+   {
+    "es": "Depositen las bandejas junto a la puerta.",
+    "lv": "Vendosini tabakatë pranë derës."
+   },
+   {
+    "es": "Quiero depositar mil euros en mi cuenta.",
+    "lv": "Dua të depozitoj një mijë euro në llogarinë time."
+   },
+   {
+    "es": "Deposite aquí las llaves del hotel.",
+    "lv": "Vendosni këtu çelësat e hotelit."
+   },
+   {
+    "es": "Depositó todo su dinero en un banco suizo.",
+    "lv": "Ai i depozitoi të gjitha paratë në një bankë zvicerane."
+   },
+   {
+    "es": "Alguien depositó flores delante del monumento.",
+    "lv": "Dikush vendosi lule para monumentit."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dejar",
+    "meaning": "lë",
+    "example": "Deja la maleta en la entrada. – Lëre valixhen te hyrja."
+   },
+   {
+    "word": "ingresar",
+    "meaning": "derdh (para në llogari)",
+    "example": "He ingresado el dinero en el banco. – I kam derdhur paratë në bankë."
+   },
+   {
+    "word": "sacar",
+    "meaning": "nxjerr, tërheq",
+    "example": "Voy a sacar dinero. – Do të shkoj të tërheq para."
+   }
+  ],
+  "tip": [
+   "Te dinero, euros ose cuenta kuptimi është depozitoj, te sendet — vendos.",
+   "Depositar la confianza en alguien do të thotë ia jap besimin tim dikujt."
+  ],
+  "important": [
+   "Në shtëpi dhe në bisedë, për të vënë diçka diku thuhet dejar ose poner: Deja el abrigo aquí.",
+   "El depósito është edhe depozita në bankë, edhe depozita e karburantit: llenar el depósito — mbush depozitën e makinës."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "depositar"
+     ],
+     "purple": [
+      "vendos",
+      "depozitoj"
+     ]
+    },
+    {
+     "blue": [
+      "Deposite aquí las llaves."
+     ]
+    },
+    {
+     "blue": [
+      "deposito",
+      "depositas",
+      "deposita"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Depositen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vendosini"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "depositar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "depozitoj"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Deposite"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vendosni"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Depositó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "depozitoi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "depositó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vendosi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dejar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lë"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ingresar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "derdh"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sacar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nxjerr",
+       "tërheq"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "dinero",
+      "euros",
+      "cuenta"
+     ],
+     "purple": [
+      "depozitoj",
+      "vendos"
+     ]
+    },
+    {
+     "blue": [
+      "Depositar la confianza en alguien"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "dejar",
+      "poner",
+      "Deja el abrigo aquí."
+     ]
+    },
+    {
+     "blue": [
+      "El depósito",
+      "llenar el depósito"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:120",
+  "level": "B1",
+  "es": "apoyar",
+  "type": "POLY",
+  "translation": "Mbështes (një njeri) • Mbështes (një send)",
+  "forms": [
+   "apoyar",
+   "apoya",
+   "apoyó",
+   "apoyan",
+   "apoyes"
+  ],
+  "explanation": [
+   "Ideja kryesore: apoyar do të thotë mbështes një njeri ose ide dhe gjithashtu mbështes një send pas diçkaje.",
+   "Vendi shprehet me en ose contra: apoyar la bici en la pared — mbështes biçikletën pas murit.",
+   "Me se do të thotë mbështetem vetë: Me apoyo en la mesa."
+  ],
+  "examples": [
+   {
+    "es": "Mi familia siempre me apoya.",
+    "lv": "Familja ime më mbështet gjithmonë."
+   },
+   {
+    "es": "Apoya la escalera en el árbol.",
+    "lv": "Mbështete shkallën pas pemës!"
+   },
+   {
+    "es": "Muchos vecinos apoyan el proyecto.",
+    "lv": "Shumë banorë e mbështesin projektin."
+   },
+   {
+    "es": "Apoyó la bicicleta contra la pared.",
+    "lv": "Ai e mbështeti biçikletën pas murit."
+   },
+   {
+    "es": "No apoyes los codos en la mesa.",
+    "lv": "Mos i mbështet bërrylat mbi tryezë!"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ayudar",
+    "meaning": "ndihmoj",
+    "example": "¿Me ayudas con las bolsas? – A më ndihmon me çantat?"
+   },
+   {
+    "word": "soportar",
+    "meaning": "duroj",
+    "example": "No soporto este calor. – Nuk e duroj dot këtë vapë."
+   },
+   {
+    "word": "colgar",
+    "meaning": "var",
+    "example": "Cuelga el abrigo aquí. – Vare pallton këtu."
+   }
+  ],
+  "tip": [
+   "Nëse pas saj vjen një njeri ose ide, dikë e mbështesim me ndihmë ose me fjalë; nëse vjen një send dhe en ose contra, sendin e mbështesim pas diçkaje.",
+   "Emri el apoyo është mbështetja: Gracias por tu apoyo."
+  ],
+  "important": [
+   "Mbështes nuk është soportar: No lo soporto do të thotë „nuk e duroj dot“.",
+   "Para fjalës që tregon një njeri duhet a: Apoyo a mi hermano."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "apoyar"
+     ],
+     "purple": [
+      "mbështes"
+     ]
+    },
+    {
+     "blue": [
+      "en",
+      "contra",
+      "apoyar la bici en la pared"
+     ],
+     "purple": [
+      "mbështes"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "Me apoyo en la mesa."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "apoya"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mbështet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Apoya"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Mbështete"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "apoyan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mbështesin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Apoyó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mbështeti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "apoyes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mbështet"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ayudar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ndihmoj"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "soportar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "duroj"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "colgar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "var"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en",
+      "contra"
+     ],
+     "purple": [
+      "mbështesim"
+     ]
+    },
+    {
+     "blue": [
+      "el apoyo",
+      "Gracias por tu apoyo."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "soportar",
+      "No lo soporto"
+     ],
+     "purple": [
+      "Mbështes"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "Apoyo a mi hermano."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:140",
+  "level": "B1",
+  "es": "la conexión",
+  "type": "POLY",
+  "translation": "Lidhje (teknike) • Lidhje (mes njerëzve ose fakteve) • Ndërrim (në udhëtim)",
+  "forms": [
+   "conexión",
+   "conexiones"
+  ],
+  "explanation": [
+   "Ideja kryesore: conexión është lidhje — interneti, telefoni ose energjie elektrike.",
+   "Edhe mes njerëzve, fakteve ose ngjarjeve është lidhje.",
+   "Në udhëtim është ndërrim: un vuelo de conexión — një fluturim me ndërrim për të vazhduar rrugën."
+  ],
+  "examples": [
+   {
+    "es": "Aquí no hay conexión a internet.",
+    "lv": "Këtu nuk ka lidhje interneti."
+   },
+   {
+    "es": "No hay conexión entre los dos robos.",
+    "lv": "Nuk ka lidhje mes dy vjedhjeve."
+   },
+   {
+    "es": "Tengo una conexión en París y llego de noche.",
+    "lv": "Kam një ndërrim në Paris dhe mbërrij natën."
+   },
+   {
+    "es": "La conexión es muy lenta hoy.",
+    "lv": "Lidhja sot është shumë e ngadaltë."
+   },
+   {
+    "es": "Hay una conexión especial entre los gemelos.",
+    "lv": "Mes binjakëve ka një lidhje të veçantë."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el enlace",
+    "meaning": "link (në internet)",
+    "example": "Mándame el enlace. – Ma dërgo linkun."
+   },
+   {
+    "word": "la red",
+    "meaning": "rrjet",
+    "example": "No me puedo conectar a la red. – Nuk lidhem dot me rrjetin."
+   },
+   {
+    "word": "el transbordo",
+    "meaning": "ndërrim (në metro, në tren)",
+    "example": "Hay que hacer transbordo en Sol. – Duhet të ndërrojmë trenin në stacionin Sol."
+   }
+  ],
+  "tip": [
+   "Me internet është lidhje teknike, me entre — lidhje mes njerëzve ose fakteve, me vuelo dhe aeropuerto — ndërrim.",
+   "Lidhem me rrjetin është conectarse: No puedo conectarme."
+  ],
+  "important": [
+   "Shkruhet me x: conexión. Në shumës shenja e theksit zhduket: conexiones.",
+   "Linku në internet është el enlace, jo la conexión."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "conexión"
+     ],
+     "purple": [
+      "lidhje"
+     ]
+    },
+    {
+     "purple": [
+      "lidhje"
+     ]
+    },
+    {
+     "blue": [
+      "un vuelo de conexión"
+     ],
+     "purple": [
+      "ndërrim"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "conexión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lidhje"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conexión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lidhje"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conexión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ndërrim"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conexión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Lidhja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conexión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lidhje"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el enlace"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "link"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la red"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rrjet"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el transbordo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ndërrim"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "internet",
+      "entre",
+      "vuelo",
+      "aeropuerto"
+     ],
+     "purple": [
+      "lidhje",
+      "ndërrim"
+     ]
+    },
+    {
+     "blue": [
+      "conectarse",
+      "No puedo conectarme."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "x",
+      "conexión",
+      "conexiones"
+     ]
+    },
+    {
+     "blue": [
+      "el enlace",
+      "la conexión"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:157",
+  "level": "B1",
+  "es": "la instancia",
+  "type": "POLY",
+  "translation": "Kërkesë me shkrim • Instancë",
+  "forms": [
+   "instancia"
+  ],
+  "explanation": [
+   "Ideja kryesore: instancia në Spanjë është kërkesë zyrtare me shkrim drejtuar një institucioni.",
+   "Në gjyq dhe në administratë është instancë: primera instancia — instanca e parë.",
+   "Paraqes një kërkesë me shkrim është presentar una instancia."
+  ],
+  "examples": [
+   {
+    "es": "Hay que presentar una instancia en el ayuntamiento.",
+    "lv": "Në bashki duhet paraqitur një kërkesë me shkrim."
+   },
+   {
+    "es": "El caso llegó a la última instancia.",
+    "lv": "Çështja arriti në instancën e fundit."
+   },
+   {
+    "es": "Rellene la instancia con letra clara.",
+    "lv": "Plotësojeni kërkesën me shkrim të qartë."
+   },
+   {
+    "es": "Perdió el juicio en primera instancia.",
+    "lv": "Ai e humbi gjyqin në instancën e parë."
+   },
+   {
+    "es": "La instancia debe llevar su firma.",
+    "lv": "Kërkesa duhet të ketë nënshkrimin tuaj."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la solicitud",
+    "meaning": "aplikim",
+    "example": "Han rechazado mi solicitud. – Ma kanë refuzuar aplikimin."
+   },
+   {
+    "word": "el formulario",
+    "meaning": "formular",
+    "example": "Este formulario tiene dos páginas. – Ky formular ka dy faqe."
+   },
+   {
+    "word": "el tribunal",
+    "meaning": "gjykatë",
+    "example": "El tribunal decide mañana. – Gjykata vendos nesër."
+   }
+  ],
+  "tip": [
+   "Me presentar ose rellenar është kërkesë me shkrim, me primera, segunda ose última zakonisht — instancë.",
+   "En última instancia do të thotë „në fund të fundit“."
+  ],
+  "important": [
+   "Aplikimi për një punë ose bursë zakonisht është la solicitud.",
+   "Formulari bosh është el formulario; la instancia është vetë kërkesa drejtuar institucionit."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "instancia"
+     ],
+     "purple": [
+      "kërkesë",
+      "me shkrim"
+     ]
+    },
+    {
+     "blue": [
+      "primera instancia"
+     ],
+     "purple": [
+      "instancë",
+      "instanca"
+     ]
+    },
+    {
+     "blue": [
+      "presentar una instancia"
+     ],
+     "purple": [
+      "kërkesë me shkrim"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "instancia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kërkesë me shkrim"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "instancia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "instancën"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "instancia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kërkesën"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "instancia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "instancën"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "instancia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kërkesa"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la solicitud"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aplikim"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el formulario"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "formular"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el tribunal"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gjykatë"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "presentar",
+      "rellenar",
+      "primera",
+      "segunda",
+      "última"
+     ],
+     "purple": [
+      "kërkesë me shkrim",
+      "instancë"
+     ]
+    },
+    {
+     "blue": [
+      "En última instancia"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la solicitud"
+     ]
+    },
+    {
+     "blue": [
+      "el formulario",
+      "la instancia"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:209",
+  "level": "B1",
+  "es": "la perspectiva",
+  "type": "POLY",
+  "translation": "Këndvështrim • Perspektiva (për të ardhmen) • Perspektivë (në vizatim)",
+  "forms": [
+   "perspectiva",
+   "perspectivas"
+  ],
+  "explanation": [
+   "Ideja kryesore: perspectiva është këndvështrim — mënyra si i sheh gjërat.",
+   "Në shumës, las perspectivas shpesh janë perspektivat, ajo që mund të pritet në të ardhmen.",
+   "Në vizatim është perspektivë: një pamje ku gjërat e largëta janë më të vogla."
+  ],
+  "examples": [
+   {
+    "es": "Desde mi perspectiva, es un error.",
+    "lv": "Nga këndvështrimi im, është gabim."
+   },
+   {
+    "es": "Las perspectivas de trabajo son buenas.",
+    "lv": "Perspektivat për punë janë të mira."
+   },
+   {
+    "es": "Hoy aprendemos a dibujar en perspectiva.",
+    "lv": "Sot mësojmë të vizatojmë në perspektivë."
+   },
+   {
+    "es": "Este libro cuenta la guerra desde otra perspectiva.",
+    "lv": "Ky libër e tregon luftën nga një këndvështrim tjetër."
+   },
+   {
+    "es": "No hay perspectivas de paz.",
+    "lv": "Nuk ka perspektiva për paqe."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el punto de vista",
+    "meaning": "pikëpamje",
+    "example": "Entiendo tu punto de vista. – E kuptoj pikëpamjen tënde."
+   },
+   {
+    "word": "la vista",
+    "meaning": "pamje; shikim",
+    "example": "La habitación tiene vistas al mar. – Dhoma ka pamje nga deti."
+   },
+   {
+    "word": "la esperanza",
+    "meaning": "shpresë",
+    "example": "No pierdas la esperanza. – Mos e humb shpresën."
+   }
+  ],
+  "tip": [
+   "Me desde zakonisht është këndvështrim, me buenas, malas ose de futuro — perspektiva për të ardhmen, me dibujar — perspektivë në vizatim.",
+   "Ver algo con perspectiva do të thotë e shoh diçka nga një largësi, më me qetësi."
+  ],
+  "important": [
+   "Pamja nga dritarja është la vista ose las vistas, jo la perspectiva.",
+   "Shkruhet dhe shqiptohet per-, jo pre-: perspectiva, jo „prespectiva“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "perspectiva"
+     ],
+     "purple": [
+      "këndvështrim"
+     ]
+    },
+    {
+     "blue": [
+      "las perspectivas"
+     ],
+     "purple": [
+      "perspektivat"
+     ]
+    },
+    {
+     "purple": [
+      "perspektivë"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "perspectiva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "këndvështrimi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "perspectivas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Perspektivat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "perspectiva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "perspektivë"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "perspectiva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "këndvështrim"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "perspectivas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "perspektiva"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el punto de vista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pikëpamje"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la vista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pamje",
+       "shikim"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la esperanza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "shpresë"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "desde",
+      "buenas",
+      "malas",
+      "de futuro",
+      "dibujar"
+     ],
+     "purple": [
+      "këndvështrim",
+      "perspektiva",
+      "perspektivë"
+     ]
+    },
+    {
+     "blue": [
+      "Ver algo con perspectiva"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la vista",
+      "las vistas",
+      "la perspectiva"
+     ]
+    },
+    {
+     "blue": [
+      "per-",
+      "pre-",
+      "perspectiva"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:430",
+  "level": "B1",
+  "es": "consciente",
+  "type": "POLY",
+  "translation": "I vetëdijshëm • Në vete (jo pa ndjenja)",
+  "forms": [
+   "consciente",
+   "conscientes"
+  ],
+  "explanation": [
+   "Ideja kryesore: consciente do të thotë i vetëdijshëm, kurse ser consciente de do të thotë jam i vetëdijshëm për diçka.",
+   "Me estar do të thotë në vete, pra jo pa ndjenja: El herido está consciente.",
+   "Forma është e njëjtë për të dyja gjinitë, në shumës — conscientes."
+  ],
+  "examples": [
+   {
+    "es": "Fue una decisión consciente.",
+    "lv": "Ishte një vendim i vetëdijshëm."
+   },
+   {
+    "es": "El conductor está consciente.",
+    "lv": "Shoferi është në vete."
+   },
+   {
+    "es": "Somos conscientes del problema.",
+    "lv": "Jemi të vetëdijshëm për problemin."
+   },
+   {
+    "es": "Después de la caída seguía consciente.",
+    "lv": "Pas rrëzimit ajo ishte ende në vete."
+   },
+   {
+    "es": "No es consciente del peligro.",
+    "lv": "Ai nuk është i vetëdijshëm për rrezikun."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "inconsciente",
+    "meaning": "pa ndjenja; i papërgjegjshëm",
+    "example": "Lo encontraron inconsciente. – E gjetën pa ndjenja."
+   },
+   {
+    "word": "a propósito",
+    "meaning": "me qëllim",
+    "example": "No lo hice a propósito. – Nuk e bëra me qëllim."
+   },
+   {
+    "word": "la conciencia",
+    "meaning": "ndërgjegje; vetëdije",
+    "example": "Tengo la conciencia tranquila. – E kam ndërgjegjen të qetë."
+   }
+  ],
+  "tip": [
+   "Ser consciente de — jam i vetëdijshëm për diçka, estar consciente — jam në vete.",
+   "Ajo për të cilën dikush është i vetëdijshëm shprehet me de: consciente del riesgo."
+  ],
+  "important": [
+   "Shkruaj consciente me sc, kurse conciencia — vetëm me c.",
+   "Kur dikujt i bie të fikët, pyetet ¿Está consciente?, jo „¿Es consciente?“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "consciente",
+      "ser consciente de"
+     ],
+     "purple": [
+      "i vetëdijshëm"
+     ]
+    },
+    {
+     "blue": [
+      "estar",
+      "El herido está consciente."
+     ],
+     "purple": [
+      "në vete"
+     ]
+    },
+    {
+     "blue": [
+      "conscientes"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "consciente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "i vetëdijshëm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "consciente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "në vete"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conscientes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "të vetëdijshëm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "consciente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "në vete"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "consciente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "i vetëdijshëm"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "inconsciente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pa ndjenja",
+       "i papërgjegjshëm"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "a propósito"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "me qëllim"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la conciencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ndërgjegje",
+       "vetëdije"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Ser consciente de",
+      "estar consciente"
+     ],
+     "purple": [
+      "i vetëdijshëm",
+      "në vete"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "consciente del riesgo"
+     ],
+     "purple": [
+      "i vetëdijshëm"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "consciente",
+      "sc",
+      "conciencia",
+      "c"
+     ]
+    },
+    {
+     "blue": [
+      "¿Está consciente?"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:443",
+  "level": "B1",
+  "es": "la pantalla",
+  "type": "POLY",
+  "translation": "Ekran • Abazhur",
+  "forms": [
+   "pantalla"
+  ],
+  "explanation": [
+   "Ideja kryesore: pantalla është ekrani i telefonit, i kompjuterit, i televizorit ose i kinemasë.",
+   "Te një llambë, la pantalla është abazhuri, që e zbut dritën.",
+   "Për të qenë i qartë, thuaj la pantalla del móvil (ekrani) ose la pantalla de la lámpara (abazhuri)."
+  ],
+  "examples": [
+   {
+    "es": "Se me ha roto la pantalla del móvil.",
+    "lv": "M’u thye ekrani i celularit."
+   },
+   {
+    "es": "La lámpara tiene una pantalla de papel.",
+    "lv": "Llamba ka një abazhur letre."
+   },
+   {
+    "es": "Pasas demasiadas horas delante de la pantalla.",
+    "lv": "Kalon tepër orë para ekranit."
+   },
+   {
+    "es": "Quiero una pantalla blanca para esta lámpara.",
+    "lv": "Dua një abazhur të bardhë për këtë llambë."
+   },
+   {
+    "es": "La pantalla del cine es enorme.",
+    "lv": "Ekrani i kinemasë është i stërmadh."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el monitor",
+    "meaning": "monitor",
+    "example": "Enciende el monitor. – Ndize monitorin."
+   },
+   {
+    "word": "la bombilla",
+    "meaning": "poç elektrik",
+    "example": "La bombilla está fundida. – Poçi është djegur."
+   },
+   {
+    "word": "el teclado",
+    "meaning": "tastierë",
+    "example": "El teclado no funciona. – Tastiera nuk funksionon."
+   }
+  ],
+  "tip": [
+   "Te móvil, ordenador ose cine është ekran, te lámpara — abazhur.",
+   "Pamja e ekranit e ruajtur si foto është la captura de pantalla, ekrani me prekje — la pantalla táctil."
+  ],
+  "important": [
+   "Fjala është e gjinisë femërore: la pantalla, ndonëse në shqip si ekrani, ashtu edhe abazhuri janë të gjinisë mashkullore.",
+   "La lámpara është e gjithë llamba, la pantalla — vetëm abazhuri i saj."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pantalla"
+     ],
+     "purple": [
+      "ekrani"
+     ]
+    },
+    {
+     "blue": [
+      "la pantalla"
+     ],
+     "purple": [
+      "abazhuri"
+     ]
+    },
+    {
+     "blue": [
+      "la pantalla del móvil",
+      "la pantalla de la lámpara"
+     ],
+     "purple": [
+      "ekrani",
+      "abazhuri"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pantalla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ekrani"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pantalla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "abazhur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pantalla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ekranit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pantalla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "abazhur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pantalla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ekrani"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el monitor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "monitor"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la bombilla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "poç elektrik"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el teclado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tastierë"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "móvil",
+      "ordenador",
+      "cine",
+      "lámpara"
+     ],
+     "purple": [
+      "ekran",
+      "abazhur"
+     ]
+    },
+    {
+     "blue": [
+      "la captura de pantalla",
+      "la pantalla táctil"
+     ],
+     "purple": [
+      "ekranit",
+      "ekrani"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la pantalla"
+     ],
+     "purple": [
+      "ekrani",
+      "abazhuri"
+     ]
+    },
+    {
+     "blue": [
+      "La lámpara",
+      "la pantalla"
+     ],
+     "purple": [
+      "abazhuri"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:495",
+  "level": "B1",
+  "es": "quebrar",
+  "type": "POLY",
+  "translation": "Thyej • Falimentoj",
+  "forms": [
+   "quebrar",
+   "quiebra",
+   "quebró",
+   "quebraron"
+  ],
+  "explanation": [
+   "Ideja kryesore: quebrar do të thotë thyej diçka të fortë, kurse për një ndërmarrje do të thotë falimentoj.",
+   "Në kuptimin e dytë nuk ka kundrinor: La empresa quebró. — Ndërmarrja falimentoi.",
+   "Në kohën e tashme e kthehet në ie: quiebro, quiebras, quiebra, quebramos, quebráis, quiebran."
+  ],
+  "examples": [
+   {
+    "es": "El viento quebró las ramas del árbol.",
+    "lv": "Era i theu degët e pemës."
+   },
+   {
+    "es": "Muchas tiendas quebraron durante la crisis.",
+    "lv": "Gjatë krizës falimentuan shumë dyqane."
+   },
+   {
+    "es": "El hielo se quebró bajo sus pies.",
+    "lv": "Akulli u thye nën këmbët e tij."
+   },
+   {
+    "es": "Si no vendemos más, la empresa va a quebrar.",
+    "lv": "Nëse nuk shesim më shumë, ndërmarrja do të falimentojë."
+   },
+   {
+    "es": "Su banco quebró hace diez años.",
+    "lv": "Banka e tij falimentoi dhjetë vjet më parë."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "romper",
+    "meaning": "thyej; gris",
+    "example": "He roto un vaso. – Kam thyer një gotë."
+   },
+   {
+    "word": "doblar",
+    "meaning": "palos; përkul",
+    "example": "Dobla la hoja por la mitad. – Palose fletën përgjysmë."
+   },
+   {
+    "word": "la quiebra",
+    "meaning": "falimentim",
+    "example": "La fábrica está en quiebra. – Fabrika është në falimentim."
+   }
+  ],
+  "tip": [
+   "Nëse kryefjala është ndërmarrje, bankë ose dyqan, kuptimi është falimentoj; nëse pas foljes vjen një send i fortë — thyej.",
+   "Se le quebró la voz do të thotë se dikujt iu thye zëri."
+  ],
+  "important": [
+   "Në Spanjë, për të thyer krahun ose një gotë, në jetën e përditshme thuhet romper: Me he roto el brazo; quebrar tingëllon letrare.",
+   "Thuaj quiebra, jo „quebra“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "quebrar"
+     ],
+     "purple": [
+      "thyej",
+      "falimentoj"
+     ]
+    },
+    {
+     "blue": [
+      "La empresa quebró."
+     ],
+     "purple": [
+      "falimentoi"
+     ]
+    },
+    {
+     "blue": [
+      "e",
+      "ie",
+      "quiebro",
+      "quiebras",
+      "quiebra",
+      "quebramos",
+      "quebráis",
+      "quiebran"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "quebró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "theu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quebraron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "falimentuan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quebró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "thye"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quebrar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "falimentojë"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quebró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "falimentoi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "romper"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "thyej",
+       "gris"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "doblar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "palos",
+       "përkul"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la quiebra"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "falimentim"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "falimentoj",
+      "thyej"
+     ]
+    },
+    {
+     "blue": [
+      "Se le quebró la voz"
+     ],
+     "purple": [
+      "thye"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "romper",
+      "Me he roto el brazo",
+      "quebrar"
+     ]
+    },
+    {
+     "blue": [
+      "quiebra"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:625",
+  "level": "B1",
+  "es": "atravesar",
+  "type": "POLY",
+  "translation": "Përshkoj • Kaloj (një kohë të vështirë)",
+  "forms": [
+   "atravesar",
+   "atraviesa",
+   "atravesamos",
+   "atravesando",
+   "atravesó"
+  ],
+  "explanation": [
+   "Ideja kryesore: atravesar do të thotë përshkoj, dal nga njëra anë në tjetrën: një rrugë, një pyll, një vend.",
+   "Me fjalët crisis ose momento do të thotë kaloj një kohë të vështirë.",
+   "Në kohën e tashme e kthehet në ie: atravieso, atraviesas, atraviesa, atravesamos, atravesáis, atraviesan."
+  ],
+  "examples": [
+   {
+    "es": "Atravesamos el país en coche.",
+    "lv": "E përshkuam vendin me makinë."
+   },
+   {
+    "es": "La empresa está atravesando una crisis.",
+    "lv": "Ndërmarrja po kalon një krizë."
+   },
+   {
+    "es": "La carretera atraviesa el bosque.",
+    "lv": "Rruga e përshkon pyllin."
+   },
+   {
+    "es": "Mi amiga atraviesa un momento difícil.",
+    "lv": "Mikja ime po kalon një moment të vështirë."
+   },
+   {
+    "es": "El perro atravesó el río nadando.",
+    "lv": "Qeni e përshkoi lumin me not."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cruzar",
+    "meaning": "kaloj (në anën tjetër)",
+    "example": "Cruza la calle con cuidado. – Kaloje rrugën me kujdes."
+   },
+   {
+    "word": "recorrer",
+    "meaning": "bredh, vizitoj",
+    "example": "Recorrimos toda la isla. – E vizituam gjithë ishullin."
+   },
+   {
+    "word": "pasar por",
+    "meaning": "kaloj nga",
+    "example": "El tren pasa por Zaragoza. – Treni kalon nga Saragosa."
+   }
+  ],
+  "tip": [
+   "Shiko kundrinorin: një vend — përshkoj, crisis, etapa ose momento — kaloj.",
+   "Për një gjilpërë ose plumb, atravesar do të thotë e shpoj diçka tejpërtej."
+  ],
+  "important": [
+   "Thuaj atraviesa, jo „atravesa“.",
+   "Vendi vihet pa parafjalë: atravesar la plaza. Për një kohë të vështirë dëgjohet edhe atravesar por una crisis."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "atravesar"
+     ],
+     "purple": [
+      "përshkoj"
+     ]
+    },
+    {
+     "blue": [
+      "crisis",
+      "momento"
+     ],
+     "purple": [
+      "kaloj"
+     ]
+    },
+    {
+     "blue": [
+      "e",
+      "ie",
+      "atravieso",
+      "atraviesas",
+      "atraviesa",
+      "atravesamos",
+      "atravesáis",
+      "atraviesan"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Atravesamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "përshkuam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atravesando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kalon"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atraviesa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "përshkon"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atraviesa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kalon"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atravesó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "përshkoi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "cruzar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kaloj"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "recorrer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bredh",
+       "vizitoj"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pasar por"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kaloj nga"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "crisis",
+      "etapa",
+      "momento"
+     ],
+     "purple": [
+      "përshkoj",
+      "kaloj"
+     ]
+    },
+    {
+     "blue": [
+      "atravesar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "atraviesa"
+     ]
+    },
+    {
+     "blue": [
+      "atravesar la plaza",
+      "atravesar por una crisis"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:675",
+  "level": "B1",
+  "es": "la introducción",
+  "type": "POLY",
+  "translation": "Hyrje • Futje në përdorim",
+  "forms": [
+   "introducción",
+   "introducciones"
+  ],
+  "explanation": [
+   "Ideja kryesore: introducción është hyrja e një libri, e një fjalimi ose e një teme.",
+   "Është edhe futja në përdorim e diçkaje të re, për shembull la introducción del euro.",
+   "Hyrja në një temë shprehet me a: introducción a la economía."
+  ],
+  "examples": [
+   {
+    "es": "Lee primero la introducción.",
+    "lv": "Lexoje së pari hyrjen."
+   },
+   {
+    "es": "La introducción de los billetes de euro fue en 2002.",
+    "lv": "Futja në përdorim e kartëmonedhave të euros ishte në vitin 2002."
+   },
+   {
+    "es": "Es un curso de introducción a la fotografía.",
+    "lv": "Është një kurs hyrës për fotografinë."
+   },
+   {
+    "es": "La introducción de las nuevas normas es difícil.",
+    "lv": "Futja në përdorim e rregullave të reja është e vështirë."
+   },
+   {
+    "es": "La introducción del libro es demasiado larga.",
+    "lv": "Hyrja e librit është tepër e gjatë."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la presentación",
+    "meaning": "prezantim",
+    "example": "La presentación dura diez minutos. – Prezantimi zgjat dhjetë minuta."
+   },
+   {
+    "word": "el prólogo",
+    "meaning": "parathënie",
+    "example": "El prólogo es de otro autor. – Parathënia është e një autori tjetër."
+   },
+   {
+    "word": "la conclusión",
+    "meaning": "përfundim",
+    "example": "La conclusión es clara. – Përfundimi është i qartë."
+   }
+  ],
+  "tip": [
+   "Te një libër, fjalim ose kurs është hyrje, te paraja, ligji ose teknika — futje në përdorim.",
+   "Folja është introducir: fus, fus në përdorim, vendos brenda."
+  ],
+  "important": [
+   "Kur njerëzit njihen me njëri-tjetrin, prezantimi është la presentación, jo la introducción.",
+   "Shkruhet me cc: introducción, në shumës pa shenjë theksi: introducciones."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "introducción"
+     ],
+     "purple": [
+      "hyrja"
+     ]
+    },
+    {
+     "blue": [
+      "la introducción del euro"
+     ],
+     "purple": [
+      "futja në përdorim"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "introducción a la economía"
+     ],
+     "purple": [
+      "Hyrja"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "introducción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hyrjen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "introducción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Futja në përdorim"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "introducción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hyrës"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "introducción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Futja në përdorim"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "introducción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Hyrja"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la presentación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "prezantim"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el prólogo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "parathënie"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la conclusión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "përfundim"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "hyrje",
+      "futje në përdorim"
+     ]
+    },
+    {
+     "blue": [
+      "introducir"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la presentación",
+      "la introducción"
+     ]
+    },
+    {
+     "blue": [
+      "cc",
+      "introducción",
+      "introducciones"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:701",
+  "level": "B1",
+  "es": "la apuesta",
+  "type": "POLY",
+  "translation": "Bast (me dikë) • Bast (shuma e vënë)",
+  "forms": [
+   "apuesta",
+   "apuestas"
+  ],
+  "explanation": [
+   "Ideja kryesore: apuesta është basti për atë që do të ndodhë, dhe gjithashtu basti si shumë parash që vihet në lojë.",
+   "Vë bast është hacer una apuesta. Një bast i vetëm është në njëjës: una apuesta.",
+   "Folja është apostar: apuesto, apuestas, apuesta."
+  ],
+  "examples": [
+   {
+    "es": "Hicimos una apuesta y gané yo.",
+    "lv": "Vumë bast dhe fitova unë."
+   },
+   {
+    "es": "La apuesta mínima es de dos euros.",
+    "lv": "Basti minimal është dy euro."
+   },
+   {
+    "es": "Perdió la apuesta y tuvo que cocinar.",
+    "lv": "Ai e humbi bastin dhe iu desh të gatuante."
+   },
+   {
+    "es": "Subió la apuesta a cien euros.",
+    "lv": "Ajo e rriti bastin në njëqind euro."
+   },
+   {
+    "es": "Las apuestas deportivas son peligrosas.",
+    "lv": "Bastet sportive janë të rrezikshme."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el juego",
+    "meaning": "lojë; lojëra fati",
+    "example": "El juego no es un trabajo. – Lojërat e fatit nuk janë punë."
+   },
+   {
+    "word": "el premio",
+    "meaning": "çmim, shpërblim",
+    "example": "Le tocó el primer premio. – I ra çmimi i parë."
+   },
+   {
+    "word": "la lotería",
+    "meaning": "lotari",
+    "example": "Compro lotería en Navidad. – Blej biletë lotarie për Krishtlindje."
+   }
+  ],
+  "tip": [
+   "Me hacer, ganar ose perder zakonisht është basti me dikë, me një shumë eurosh — basti që vihet në lojë.",
+   "Apostar por algo në kuptim të figurshëm do të thotë i var shpresat te diçka."
+  ],
+  "important": [
+   "Në shumës, las apuestas shpesh janë bastet si lojë fati; një bast i vetëm është una apuesta.",
+   "Norma e interesit në bankë është el tipo de interés, jo la apuesta."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "apuesta"
+     ],
+     "purple": [
+      "basti"
+     ]
+    },
+    {
+     "blue": [
+      "hacer una apuesta",
+      "una apuesta"
+     ],
+     "purple": [
+      "bast"
+     ]
+    },
+    {
+     "blue": [
+      "apostar",
+      "apuesto",
+      "apuestas",
+      "apuesta"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "apuesta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bast"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "apuesta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Basti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "apuesta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bastin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "apuesta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bastin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "apuestas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Bastet"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el juego"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lojë",
+       "lojëra fati"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el premio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "çmim",
+       "shpërblim"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la lotería"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lotari"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "hacer",
+      "ganar",
+      "perder"
+     ],
+     "purple": [
+      "basti"
+     ]
+    },
+    {
+     "blue": [
+      "Apostar por algo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "las apuestas",
+      "una apuesta"
+     ],
+     "purple": [
+      "bastet",
+      "bast"
+     ]
+    },
+    {
+     "blue": [
+      "el tipo de interés",
+      "la apuesta"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:715",
+  "level": "B1",
+  "es": "distribuir",
+  "type": "POLY",
+  "translation": "Ndaj • Shpërndaj (mallra)",
+  "forms": [
+   "distribuir",
+   "distribuye",
+   "distribuyó",
+   "distribuyen"
+  ],
+  "explanation": [
+   "Ideja kryesore: distribuir do të thotë ndaj diçka mes njerëzve, grupeve ose vendeve.",
+   "Në tregti dhe në shtyp do të thotë shpërndaj: çoj mallra, filma ose gazeta në shumë vende.",
+   "Para a, e dhe o shfaqet y: distribuyo, distribuye, distribuyen; në të shkuarën distribuyó."
+  ],
+  "examples": [
+   {
+    "es": "La profesora distribuye a los niños en grupos.",
+    "lv": "Mësuesja i ndan fëmijët në grupe."
+   },
+   {
+    "es": "Esta empresa distribuye fruta por toda España.",
+    "lv": "Kjo ndërmarrje shpërndan fruta në të gjithë Spanjën."
+   },
+   {
+    "es": "El jefe distribuyó las tareas.",
+    "lv": "Shefi i ndau detyrat."
+   },
+   {
+    "es": "Van a distribuir la película en veinte países.",
+    "lv": "Filmin do ta shpërndajnë në njëzet vende."
+   },
+   {
+    "es": "Las tierras se distribuyeron entre los campesinos.",
+    "lv": "Tokat u ndanë mes fshatarëve."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "repartir",
+    "meaning": "shpërndaj, dorëzoj",
+    "example": "Reparte las cartas, por favor. – Shpërndaji letrat, të lutem."
+   },
+   {
+    "word": "dividir",
+    "meaning": "ndaj, pjesëtoj",
+    "example": "Divide la tarta en ocho partes. – Ndaje tortën në tetë pjesë."
+   },
+   {
+    "word": "vender",
+    "meaning": "shes",
+    "example": "Venden pan y leche. – Ata shesin bukë dhe qumësht."
+   }
+  ],
+  "tip": [
+   "Me entre ose en grupos kuptimi është ndaj, me mallra dhe por todo el país — shpërndaj.",
+   "Njeriu ose ndërmarrja që shpërndan mallra është el distribuidor."
+  ],
+  "important": [
+   "Thuaj distribuye, jo „distribue“.",
+   "Për të përhapur thashetheme thuhet difundir, jo distribuir: difundir un rumor."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "distribuir"
+     ],
+     "purple": [
+      "ndaj"
+     ]
+    },
+    {
+     "purple": [
+      "shpërndaj"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "e",
+      "o",
+      "y",
+      "distribuyo",
+      "distribuye",
+      "distribuyen",
+      "distribuyó"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "distribuye"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ndan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distribuye"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "shpërndan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distribuyó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ndau"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distribuir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "shpërndajnë"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distribuyeron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ndanë"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "repartir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "shpërndaj",
+       "dorëzoj"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "dividir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ndaj",
+       "pjesëtoj"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vender"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "shes"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "entre",
+      "en grupos",
+      "por todo el país"
+     ],
+     "purple": [
+      "ndaj",
+      "shpërndaj"
+     ]
+    },
+    {
+     "blue": [
+      "el distribuidor"
+     ],
+     "purple": [
+      "shpërndan"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "distribuye"
+     ]
+    },
+    {
+     "blue": [
+      "difundir",
+      "distribuir",
+      "difundir un rumor"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:744",
+  "level": "B1",
+  "es": "sensible",
+  "type": "POLY",
+  "translation": "I ndjeshëm (që ndien shumë) • I ndjeshëm (i dukshëm)",
+  "forms": [
+   "sensible",
+   "sensibles"
+  ],
+  "explanation": [
+   "Ideja kryesore: sensible do të thotë i ndjeshëm — për lëkurën, sytë, pajisjet dhe gjithashtu për ndjenjat e njeriut.",
+   "Me fjalë për ndryshime do të thotë i ndjeshëm në kuptimin „i dukshëm“: una mejora sensible.",
+   "Ajo ndaj së cilës dikush është i ndjeshëm shprehet me a: sensible al frío. Forma është e njëjtë për të dyja gjinitë."
+  ],
+  "examples": [
+   {
+    "es": "Tengo la piel muy sensible al sol.",
+    "lv": "E kam lëkurën shumë të ndjeshme ndaj diellit."
+   },
+   {
+    "es": "Hay una mejora sensible en sus notas.",
+    "lv": "Në notat e tij ka një përmirësim të ndjeshëm."
+   },
+   {
+    "es": "Es un niño sensible y llora con las películas.",
+    "lv": "Është fëmijë i ndjeshëm dhe qan kur shikon filma."
+   },
+   {
+    "es": "Este invierno notamos una subida sensible de los precios.",
+    "lv": "Këtë dimër vëmë re një rritje të ndjeshme të çmimeve."
+   },
+   {
+    "es": "Este jabón es para pieles sensibles.",
+    "lv": "Ky sapun është për lëkurë të ndjeshme."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sensato",
+    "meaning": "i arsyeshëm",
+    "example": "Fue una decisión sensata. – Ishte një vendim i arsyeshëm."
+   },
+   {
+    "word": "delicado",
+    "meaning": "i brishtë; delikat",
+    "example": "Es un tema delicado. – Është temë delikate."
+   },
+   {
+    "word": "sentimental",
+    "meaning": "sentimental",
+    "example": "Es una canción sentimental. – Është këngë sentimentale."
+   }
+  ],
+  "tip": [
+   "Me një njeri, me lëkurën ose me a, dikush është i ndjeshëm ndaj diçkaje; me mejora, subida ose diferencia, ndryshimi është i ndjeshëm, pra i dukshëm.",
+   "Ndjeshmëria është la sensibilidad."
+  ],
+  "important": [
+   "Sensible nuk do të thotë „i arsyeshëm“: një njeri i arsyeshëm është una persona sensata.",
+   "Thuaj sensible a la luz, jo „sensible contra la luz“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sensible"
+     ],
+     "purple": [
+      "i ndjeshëm"
+     ]
+    },
+    {
+     "blue": [
+      "una mejora sensible"
+     ],
+     "purple": [
+      "i ndjeshëm"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "sensible al frío"
+     ],
+     "purple": [
+      "i ndjeshëm"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sensible"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "të ndjeshme"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sensible"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "të ndjeshëm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sensible"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "i ndjeshëm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sensible"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "të ndjeshme"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sensibles"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "të ndjeshme"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sensato"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "i arsyeshëm"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "delicado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "i brishtë",
+       "delikat"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sentimental"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sentimental"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a",
+      "mejora",
+      "subida",
+      "diferencia"
+     ],
+     "purple": [
+      "i ndjeshëm"
+     ]
+    },
+    {
+     "blue": [
+      "la sensibilidad"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Sensible",
+      "una persona sensata"
+     ]
+    },
+    {
+     "blue": [
+      "sensible a la luz"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:904",
+  "level": "B1",
+  "es": "el área",
+  "type": "POLY",
+  "translation": "Sipërfaqe • Fushë • Zonë",
+  "forms": [
+   "área",
+   "áreas"
+  ],
+  "explanation": [
+   "Ideja kryesore: área është sipërfaqja që matet në metra katrorë, dhe gjithashtu zonë, një territor i caktuar.",
+   "Në punë dhe në shkencë është fushë: el área de la salud — fusha e shëndetësisë.",
+   "Fjala është e gjinisë femërore. Në njëjës thuhet el área dhe un área, sepse fillon me një a të theksuar, por las áreas."
+  ],
+  "examples": [
+   {
+    "es": "Calcula el área del triángulo.",
+    "lv": "Llogarite sipërfaqen e trekëndëshit."
+   },
+   {
+    "es": "Es experta en el área de la educación.",
+    "lv": "Ajo është eksperte në fushën e arsimit."
+   },
+   {
+    "es": "Esta es un área protegida.",
+    "lv": "Kjo është zonë e mbrojtur."
+   },
+   {
+    "es": "El parque tiene un área de dos mil metros cuadrados.",
+    "lv": "Parku ka një sipërfaqe prej dy mijë metrash katrorë."
+   },
+   {
+    "es": "Hay varias áreas de juego para niños.",
+    "lv": "Ka disa zona lojërash për fëmijë."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la superficie",
+    "meaning": "sipërfaqe",
+    "example": "La superficie del lago está helada. – Sipërfaqja e liqenit ka ngrirë."
+   },
+   {
+    "word": "la zona",
+    "meaning": "zonë",
+    "example": "Es una zona tranquila. – Është zonë e qetë."
+   },
+   {
+    "word": "el campo",
+    "meaning": "arë; fushë",
+    "example": "Trabaja en el campo de la medicina. – Ajo punon në fushën e mjekësisë."
+   }
+  ],
+  "tip": [
+   "Me metros është sipërfaqe, me protegida ose de juego — zonë, me një shkencë ose punë — fushë.",
+   "Vendi i pushimit pranë autostradës është el área de descanso."
+  ],
+  "important": [
+   "Mbiemri vihet në gjininë femërore: el área protegida, jo „el área protegido“.",
+   "Thuaj esta área dhe toda el área, jo „este área“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "área"
+     ],
+     "purple": [
+      "sipërfaqja",
+      "zonë"
+     ]
+    },
+    {
+     "blue": [
+      "el área de la salud"
+     ],
+     "purple": [
+      "fushë",
+      "fusha"
+     ]
+    },
+    {
+     "blue": [
+      "el área",
+      "un área",
+      "a",
+      "las áreas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "área"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sipërfaqen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "área"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fushën"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "área"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zonë"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "área"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sipërfaqe"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "áreas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zona"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la superficie"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sipërfaqe"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la zona"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zonë"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el campo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "arë",
+       "fushë"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "metros",
+      "protegida",
+      "de juego"
+     ],
+     "purple": [
+      "sipërfaqe",
+      "zonë",
+      "fushë"
+     ]
+    },
+    {
+     "blue": [
+      "el área de descanso"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el área protegida"
+     ]
+    },
+    {
+     "blue": [
+      "esta área",
+      "toda el área"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1051",
+  "level": "B1",
+  "es": "mezquino",
+  "type": "POLY",
+  "translation": "I poshtër • Koprrac",
+  "forms": [
+   "mezquino",
+   "mezquina",
+   "mezquinos",
+   "mezquinas"
+  ],
+  "explanation": [
+   "Ideja kryesore: mezquino do të thotë i poshtër, i ulët — për një njeri ose për një veprim.",
+   "Do të thotë edhe koprrac, dikush që i dhimbsen paratë edhe për gjëra të vogla.",
+   "Fjala ndryshon: mezquino, mezquina, mezquinos, mezquinas."
+  ],
+  "examples": [
+   {
+    "es": "Fue un comentario mezquino.",
+    "lv": "Ishte një koment i poshtër."
+   },
+   {
+    "es": "Es tan mezquino que no da propina nunca.",
+    "lv": "Është aq koprrac, sa nuk lë kurrë bakshish."
+   },
+   {
+    "es": "Es mezquino reírse de los débiles.",
+    "lv": "Është e poshtër të qeshësh me të dobëtit."
+   },
+   {
+    "es": "Su tío, rico pero mezquino, no le prestó nada.",
+    "lv": "Xhaxhai i tij, i pasur, por koprrac, nuk i dha hua asgjë."
+   },
+   {
+    "es": "Usó una mentira mezquina para ganar.",
+    "lv": "Ai përdori një gënjeshtër të poshtër për të fituar."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "tacaño",
+    "meaning": "koprrac",
+    "example": "Mi jefe es muy tacaño. – Shefi im është shumë koprrac."
+   },
+   {
+    "word": "malo",
+    "meaning": "i keq",
+    "example": "No seas malo. – Mos u bëj i keq."
+   },
+   {
+    "word": "generoso",
+    "meaning": "bujar",
+    "example": "Es generosa con sus amigos. – Ajo është bujare me miqtë e saj."
+   }
+  ],
+  "tip": [
+   "Me comentario, mentira ose venganza kuptimi është i poshtër, me para dhe propina — koprrac.",
+   "E kundërta për të dy kuptimet është generoso: bujar dhe zemërgjerë."
+  ],
+  "important": [
+   "Është fjalë e fortë e gjuhës së shkruar. Në bisedë, koprrac është tacaño.",
+   "Shkronjat qui shqiptohen „ki“: shkronja u këtu nuk dëgjohet."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "mezquino"
+     ],
+     "purple": [
+      "i poshtër"
+     ]
+    },
+    {
+     "purple": [
+      "koprrac"
+     ]
+    },
+    {
+     "blue": [
+      "mezquino",
+      "mezquina",
+      "mezquinos",
+      "mezquinas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "mezquino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "i poshtër"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mezquino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "koprrac"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mezquino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "e poshtër"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mezquino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "koprrac"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mezquina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "të poshtër"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "tacaño"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "koprrac"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "malo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "i keq"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "generoso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bujar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "comentario",
+      "mentira",
+      "venganza",
+      "propina"
+     ],
+     "purple": [
+      "i poshtër",
+      "koprrac"
+     ]
+    },
+    {
+     "blue": [
+      "generoso"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tacaño"
+     ],
+     "purple": [
+      "koprrac"
+     ]
+    },
+    {
+     "blue": [
+      "qui",
+      "u"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1115",
+  "level": "B1",
+  "es": "la reja",
+  "type": "POLY",
+  "translation": "Kangjella • Plor",
+  "forms": [
+   "reja",
+   "rejas"
+  ],
+  "explanation": [
+   "Ideja kryesore: reja janë kangjellat metalike të një dritareje ose dere.",
+   "Në fshat, la reja del arado është plori i parmendës, pjesa e mprehtë që e çan tokën.",
+   "Fjala është e gjinisë femërore: la reja, las rejas."
+  ],
+  "examples": [
+   {
+    "es": "La ventana tiene una reja de hierro.",
+    "lv": "Dritarja ka kangjella hekuri."
+   },
+   {
+    "es": "La reja del arado corta la tierra.",
+    "lv": "Plori i parmendës e çan tokën."
+   },
+   {
+    "es": "El gato pasa entre las rejas.",
+    "lv": "Macja kalon mes kangjellave."
+   },
+   {
+    "es": "El campesino limpia la reja después de arar.",
+    "lv": "Fshatari e pastron plorin pasi lëron."
+   },
+   {
+    "es": "Pusieron rejas en las ventanas de la planta baja.",
+    "lv": "Vunë kangjella në dritaret e katit përdhes."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la valla",
+    "meaning": "gardh",
+    "example": "El perro saltó la valla. – Qeni e kapërceu gardhin."
+   },
+   {
+    "word": "la verja",
+    "meaning": "gardh hekuri, portë",
+    "example": "La verja del jardín está abierta. – Porta e kopshtit është e hapur."
+   },
+   {
+    "word": "el arado",
+    "meaning": "parmendë",
+    "example": "El arado es muy viejo. – Parmenda është shumë e vjetër."
+   }
+  ],
+  "tip": [
+   "Te dritarja ose burgu janë kangjella, te arado dhe toka — plor.",
+   "Estar entre rejas do të thotë jam në burg, „pas hekurave“."
+  ],
+  "important": [
+   "Mos e ngatërro la reja me la oreja: la oreja është veshi.",
+   "Tingulli j shqiptohet si një „h“ e fortë: reja."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "reja"
+     ],
+     "purple": [
+      "kangjellat"
+     ]
+    },
+    {
+     "blue": [
+      "la reja del arado"
+     ],
+     "purple": [
+      "plori"
+     ]
+    },
+    {
+     "blue": [
+      "la reja",
+      "las rejas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "reja"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kangjella"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reja"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Plori"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rejas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kangjellave"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reja"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "plorin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rejas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kangjella"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la valla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gardh"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la verja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gardh hekuri",
+       "portë"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el arado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "parmendë"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "arado"
+     ],
+     "purple": [
+      "kangjella",
+      "plor"
+     ]
+    },
+    {
+     "blue": [
+      "Estar entre rejas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la reja",
+      "la oreja"
+     ]
+    },
+    {
+     "blue": [
+      "j",
+      "reja"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1998",
+  "level": "B1",
+  "es": "sobrio",
+  "type": "POLY",
+  "translation": "Esëll (pa pirë) • I përmbajtur • I thjeshtë",
+  "forms": [
+   "sobrio",
+   "sobria",
+   "sobrios",
+   "sobrias"
+  ],
+  "explanation": [
+   "Ideja kryesore: sobrio me estar do të thotë esëll, pra jo i dehur.",
+   "Për natyrën e njeriut, me ser, do të thotë i përmbajtur, i matur. Për stilin do të thotë i thjeshtë, pa zbukurime të tepërta.",
+   "Fjala ndryshon: sobrio, sobria, sobrios, sobrias."
+  ],
+  "examples": [
+   {
+    "es": "No conduzcas si no estás sobrio.",
+    "lv": "Mos e ngit makinën nëse nuk je esëll."
+   },
+   {
+    "es": "Es un hombre sobrio: come poco y habla poco.",
+    "lv": "Është burrë i përmbajtur: ha pak dhe flet pak."
+   },
+   {
+    "es": "El salón tiene una decoración sobria.",
+    "lv": "Salloni ka një dekor të thjeshtë."
+   },
+   {
+    "es": "Solo Ana está sobria esta noche.",
+    "lv": "Vetëm Ana është esëll sonte."
+   },
+   {
+    "es": "Lleva un traje sobrio y elegante.",
+    "lv": "Ai ka veshur një kostum të thjeshtë dhe elegant."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "borracho",
+    "meaning": "i dehur",
+    "example": "Está un poco borracho. – Është pak i dehur."
+   },
+   {
+    "word": "sencillo",
+    "meaning": "i thjeshtë",
+    "example": "Es una receta sencilla. – Është një recetë e thjeshtë."
+   },
+   {
+    "word": "en ayunas",
+    "meaning": "esëll, pa ngrënë",
+    "example": "Venga en ayunas, por favor. – Ejani pa ngrënë, ju lutem."
+   }
+  ],
+  "tip": [
+   "Me alkoolin dhe estar kuptimi është esëll, me karakterin e njeriut — i përmbajtur, me estilo, traje ose decoración — i thjeshtë.",
+   "Të ndihmon e kundërta: borracho — i dehur, llamativo — që bie në sy."
+  ],
+  "important": [
+   "Está sobrio do të thotë „tani është esëll“, kurse es sobrio — „është njeri i përmbajtur“.",
+   "Në shqip „esëll“ është edhe ai që nuk ka ngrënë, për shembull para analizave, por në spanjisht kjo është en ayunas, jo sobrio."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sobrio",
+      "estar"
+     ],
+     "purple": [
+      "esëll"
+     ]
+    },
+    {
+     "blue": [
+      "ser"
+     ],
+     "purple": [
+      "i përmbajtur",
+      "i thjeshtë"
+     ]
+    },
+    {
+     "blue": [
+      "sobrio",
+      "sobria",
+      "sobrios",
+      "sobrias"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sobrio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "esëll"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sobrio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "i përmbajtur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sobria"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "të thjeshtë"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sobria"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "esëll"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sobrio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "të thjeshtë"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "borracho"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "i dehur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sencillo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "i thjeshtë"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "en ayunas"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "esëll",
+       "pa ngrënë"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "estar",
+      "estilo",
+      "traje",
+      "decoración"
+     ],
+     "purple": [
+      "esëll",
+      "i përmbajtur",
+      "i thjeshtë"
+     ]
+    },
+    {
+     "blue": [
+      "borracho",
+      "llamativo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Está sobrio",
+      "es sobrio"
+     ],
+     "purple": [
+      "esëll",
+      "i përmbajtur"
+     ]
+    },
+    {
+     "blue": [
+      "en ayunas",
+      "sobrio"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2483",
+  "level": "B1",
+  "es": "untar",
+  "type": "POLY",
+  "translation": "Lyej • I jap ryshfet",
+  "forms": [
+   "untar",
+   "unta",
+   "untó",
+   "untaron"
+  ],
+  "explanation": [
+   "Ideja kryesore: untar do të thotë lyej: bukën me gjalpë, lëkurën me krem, tiganin me vaj.",
+   "Në gjuhën e folur, untar a alguien do të thotë i jap ryshfet dikujt.",
+   "Mund të thuhet në dy mënyra: untar el pan con mantequilla dhe untar mantequilla en el pan."
+  ],
+  "examples": [
+   {
+    "es": "Unta la tostada con mermelada.",
+    "lv": "Lyeje bukën e thekur me reçel."
+   },
+   {
+    "es": "Untaron al policía para entrar.",
+    "lv": "I dhanë ryshfet policit për të hyrë."
+   },
+   {
+    "es": "¿Me pasas el queso para untar?",
+    "lv": "A ma jep djathin për të lyer bukën?"
+   },
+   {
+    "es": "Untó el molde con aceite.",
+    "lv": "Ajo e leu tavën me vaj."
+   },
+   {
+    "es": "Dicen que untaron a un político.",
+    "lv": "Thonë se i dhanë ryshfet një politikani."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sobornar",
+    "meaning": "korruptoj, jap ryshfet",
+    "example": "Intentaron sobornar al juez. – U përpoqën ta korruptonin gjykatësin."
+   },
+   {
+    "word": "manchar",
+    "meaning": "ndot, njollos",
+    "example": "Te has manchado la camisa. – E ke njollosur këmishën."
+   },
+   {
+    "word": "mojar",
+    "meaning": "lag; ngjyej",
+    "example": "Moja el pan en la leche. – Ngjyeje bukën në qumësht."
+   }
+  ],
+  "tip": [
+   "Te ushqimi, kremi ose vaji kuptimi është lyej, te një zyrtar me a — i jap ryshfet.",
+   "Edhe në shqip thuhet „ia lyej dorën dikujt“ për ryshfetin: figura është e njëjtë."
+  ],
+  "important": [
+   "Në gjuhën zyrtare dhe në lajme, ryshfeti shprehet me sobornar; untar është e gjuhës së folur.",
+   "Kur i ndot rrobat pa dashje, thuhet manchar, jo untar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "untar"
+     ],
+     "purple": [
+      "lyej"
+     ]
+    },
+    {
+     "blue": [
+      "untar a alguien"
+     ],
+     "purple": [
+      "i jap ryshfet"
+     ]
+    },
+    {
+     "blue": [
+      "untar el pan con mantequilla",
+      "untar mantequilla en el pan"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Unta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Lyeje"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Untaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "I dhanë ryshfet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "untar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lyer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Untó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "leu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "untaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "i dhanë ryshfet"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sobornar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "korruptoj",
+       "jap ryshfet"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "manchar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ndot",
+       "njollos"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mojar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lag",
+       "ngjyej"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a"
+     ],
+     "purple": [
+      "lyej",
+      "i jap ryshfet"
+     ]
+    },
+    {
+     "purple": [
+      "lyej"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "sobornar",
+      "untar"
+     ]
+    },
+    {
+     "blue": [
+      "manchar",
+      "untar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2553",
+  "level": "B1",
+  "es": "hincharse",
+  "type": "POLY",
+  "translation": "Ënjtem • Dendem (me ushqim)",
+  "forms": [
+   "hincharse",
+   "hinchó",
+   "hinchamos",
+   "hinchado",
+   "hincharon"
+  ],
+  "explanation": [
+   "Ideja kryesore: hincharse do të thotë ënjtem — për këmbën, dorën ose fytyrën.",
+   "Në gjuhën e folur do të thotë dendem, ha tepër: hincharse de pasteles ose hincharse a comer.",
+   "Pa se, hinchar do të thotë fryj: hinchar un globo."
+  ],
+  "examples": [
+   {
+    "es": "Se me ha hinchado el pie.",
+    "lv": "Më është ënjtur këmba."
+   },
+   {
+    "es": "En Navidad nos hinchamos de dulces.",
+    "lv": "Për Krishtlindje dendemi me ëmbëlsira."
+   },
+   {
+    "es": "Con el calor se me hinchan las piernas.",
+    "lv": "Nga vapa më ënjten këmbët."
+   },
+   {
+    "es": "Los niños se hincharon de helado.",
+    "lv": "Fëmijët u dendën me akullore."
+   },
+   {
+    "es": "La picadura se hinchó enseguida.",
+    "lv": "Vendi i pickimit u ënjt menjëherë."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "inflar",
+    "meaning": "fryj",
+    "example": "Infla el colchón. – Fryje dyshekun."
+   },
+   {
+    "word": "crecer",
+    "meaning": "rritem; shtohem",
+    "example": "El río ha crecido mucho. – Lumi është rritur shumë."
+   },
+   {
+    "word": "estar lleno",
+    "meaning": "jam i ngopur",
+    "example": "No quiero más, estoy lleno. – Nuk dua më, jam i ngopur."
+   }
+  ],
+  "tip": [
+   "Nëse kryefjala është një pjesë trupi, kuptimi është ënjtem; nëse është një njeri dhe vjen de ose a comer — dendem.",
+   "Hincharse a me një folje do të thotë bëj diçka pa masë: hincharse a reír."
+  ],
+  "important": [
+   "Atë që i ënjtet diçka e tregojnë me, te, le: Se me hinchó el dedo, jo „Mi dedo hinchó“.",
+   "Fjala fillon me një h që nuk shqiptohet."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hincharse"
+     ],
+     "purple": [
+      "ënjtem"
+     ]
+    },
+    {
+     "blue": [
+      "hincharse de pasteles",
+      "hincharse a comer"
+     ],
+     "purple": [
+      "dendem"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "hinchar",
+      "hinchar un globo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "hinchado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ënjtur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hinchamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dendemi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hinchan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ënjten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hincharon"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dendën"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hinchó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ënjt"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "inflar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fryj"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "crecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rritem",
+       "shtohem"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estar lleno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jam i ngopur"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de",
+      "a comer"
+     ],
+     "purple": [
+      "ënjtem",
+      "dendem"
+     ]
+    },
+    {
+     "blue": [
+      "Hincharse a",
+      "hincharse a reír"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "me",
+      "te",
+      "le",
+      "Se me hinchó el dedo"
+     ],
+     "purple": [
+      "ënjtet"
+     ]
+    },
+    {
+     "blue": [
+      "h"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2626",
+  "level": "B1",
+  "es": "hundirse",
+  "type": "POLY",
+  "translation": "Fundosem • Shembem",
+  "forms": [
+   "hundirse",
+   "hunde",
+   "hundió",
+   "hundieron"
+  ],
+  "explanation": [
+   "Ideja kryesore: hundirse do të thotë fundosem në ujë ose në baltë.",
+   "Për një ndërtesë, çati ose ndërmarrje do të thotë shembem; kështu thuhet edhe për një njeri që e thyen hidhërimi.",
+   "Pa se, hundir do të thotë fundos: Hundieron el barco. — E fundosën anijen."
+  ],
+  "examples": [
+   {
+    "es": "El barco se hundió en diez minutos.",
+    "lv": "Anija u fundos brenda dhjetë minutash."
+   },
+   {
+    "es": "El techo se hundió por la nieve.",
+    "lv": "Çatia u shemb nga bora."
+   },
+   {
+    "es": "Las botas se hunden en el barro.",
+    "lv": "Çizmet fundosen në baltë."
+   },
+   {
+    "es": "La casa abandonada se hundió anoche.",
+    "lv": "Shtëpia e braktisur u shemb mbrëmë."
+   },
+   {
+    "es": "Se hundió cuando murió su padre.",
+    "lv": "Ai u shemb kur i vdiq babai."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "caerse",
+    "meaning": "bie, rrëzohem",
+    "example": "Se cayó por la escalera. – Ai u rrëzua nga shkallët."
+   },
+   {
+    "word": "ahogarse",
+    "meaning": "mbytem",
+    "example": "Un hombre se ahogó en el lago. – Një burrë u mbyt në liqen."
+   },
+   {
+    "word": "flotar",
+    "meaning": "qëndroj mbi ujë",
+    "example": "La madera flota. – Druri qëndron mbi ujë."
+   }
+  ],
+  "tip": [
+   "Nëse ka barco, agua ose barro, kuptimi është fundosem; nëse ka techo, casa ose empresa — shembem.",
+   "El hundimiento është edhe fundosja, edhe shembja."
+  ],
+  "important": [
+   "Për një njeri që mbytet thuhet ahogarse, jo hundirse.",
+   "Kur anija fundoset vetë, duhet se: El barco se hunde, jo „El barco hunde“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hundirse"
+     ],
+     "purple": [
+      "fundosem"
+     ]
+    },
+    {
+     "purple": [
+      "shembem"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "hundir",
+      "Hundieron el barco."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "hundió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fundos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hundió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "shemb"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hunden"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fundosen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hundió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "shemb"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hundió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "shemb"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "caerse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bie",
+       "rrëzohem"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ahogarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mbytem"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "flotar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "qëndroj mbi ujë"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "barco",
+      "agua",
+      "barro",
+      "techo",
+      "casa",
+      "empresa"
+     ],
+     "purple": [
+      "fundosem",
+      "shembem"
+     ]
+    },
+    {
+     "blue": [
+      "El hundimiento"
+     ],
+     "purple": [
+      "fundosja",
+      "shembja"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ahogarse",
+      "hundirse"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "El barco se hunde"
+     ],
+     "purple": [
+      "fundoset"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2767",
+  "level": "B1",
+  "es": "tropezar",
+  "type": "POLY",
+  "translation": "Pengohem • Takoj rastësisht",
+  "forms": [
+   "tropezar",
+   "tropecé",
+   "tropiezo",
+   "tropiezas",
+   "tropezó",
+   "tropezamos"
+  ],
+  "explanation": [
+   "Ideja kryesore: tropezar do të thotë pengohem, më zë këmba diku: Tropecé con una piedra.",
+   "Tropezar con alguien ose tropezarse con alguien do të thotë takoj rastësisht dikë.",
+   "Në kohën e tashme e kthehet në ie: tropiezo, tropiezas, tropieza; para e shkruhet c: tropecé."
+  ],
+  "examples": [
+   {
+    "es": "Tropecé con el escalón y casi me caigo.",
+    "lv": "U pengova te shkalla dhe për pak sa nuk u rrëzova."
+   },
+   {
+    "es": "Ayer tropecé con tu hermano en el mercado.",
+    "lv": "Dje takova rastësisht vëllanë tënd në treg."
+   },
+   {
+    "es": "Mira al suelo o vas a tropezar.",
+    "lv": "Shiko poshtë, se do të pengohesh!"
+   },
+   {
+    "es": "El camarero tropezó con una silla.",
+    "lv": "Kamerieri u pengua te një karrige."
+   },
+   {
+    "es": "Nos tropezamos con unos vecinos en Roma.",
+    "lv": "Në Romë takuam rastësisht disa fqinj."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "resbalar",
+    "meaning": "rrëshqas",
+    "example": "Resbalé en el hielo. – Rrëshqita në akull."
+   },
+   {
+    "word": "encontrarse con",
+    "meaning": "takohem me",
+    "example": "Me encontré con Ana en el tren. – U takova me Anën në tren."
+   },
+   {
+    "word": "quedar con",
+    "meaning": "lë takim me",
+    "example": "He quedado con Luis a las seis. – Kam lënë takim me Luisin në orën gjashtë."
+   }
+  ],
+  "tip": [
+   "Pas con vjen një send — pengohem, pas con vjen një njeri — zakonisht takoj rastësisht.",
+   "Tropezar con un problema do të thotë has në një problem."
+  ],
+  "important": [
+   "Thuaj tropiezo, jo „tropezo“, dhe shkruaj tropecé, jo „tropezé“.",
+   "Nëse takimi është lënë më parë, tropezar nuk përshtatet: thuhet quedar con."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tropezar",
+      "Tropecé con una piedra."
+     ],
+     "purple": [
+      "pengohem"
+     ]
+    },
+    {
+     "blue": [
+      "Tropezar con alguien",
+      "tropezarse con alguien"
+     ],
+     "purple": [
+      "takoj rastësisht"
+     ]
+    },
+    {
+     "blue": [
+      "e",
+      "ie",
+      "tropiezo",
+      "tropiezas",
+      "tropieza",
+      "c",
+      "tropecé"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Tropecé"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pengova"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tropecé"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "takova rastësisht"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tropezar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pengohesh"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tropezó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pengua"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tropezamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "takuam rastësisht"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "resbalar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rrëshqas"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "encontrarse con"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "takohem me"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "quedar con"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lë takim me"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "con"
+     ],
+     "purple": [
+      "pengohem",
+      "takoj rastësisht"
+     ]
+    },
+    {
+     "blue": [
+      "Tropezar con un problema"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tropiezo",
+      "tropecé"
+     ]
+    },
+    {
+     "blue": [
+      "tropezar",
+      "quedar con"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2893",
+  "level": "B1",
+  "es": "el tono",
+  "type": "POLY",
+  "translation": "Ton • Sinjal (telefoni)",
+  "forms": [
+   "tono",
+   "tonos"
+  ],
+  "explanation": [
+   "Ideja kryesore: tono është toni i zërit, i ngjyrës ose i muzikës.",
+   "Te telefoni është sinjali: el tono de llamada — sinjali i ziles.",
+   "Fjala është e gjinisë mashkullore: el tono, los tonos."
+  ],
+  "examples": [
+   {
+    "es": "No me hables en ese tono.",
+    "lv": "Mos më fol me atë ton!"
+   },
+   {
+    "es": "He cambiado el tono de llamada.",
+    "lv": "E kam ndryshuar sinjalin e ziles."
+   },
+   {
+    "es": "¿Tiene esta camisa en un tono más claro?",
+    "lv": "A e keni këtë këmishë në një ton më të çelur?"
+   },
+   {
+    "es": "Deje su mensaje después del tono.",
+    "lv": "Lini mesazhin tuaj pas sinjalit."
+   },
+   {
+    "es": "Lo dijo con un tono muy serio.",
+    "lv": "Ai e tha me një ton shumë serioz."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el sonido",
+    "meaning": "tingull",
+    "example": "Me gusta el sonido de la lluvia. – Më pëlqen tingulli i shiut."
+   },
+   {
+    "word": "la nota",
+    "meaning": "notë",
+    "example": "Esta nota es muy alta. – Kjo notë është shumë e lartë."
+   },
+   {
+    "word": "la señal",
+    "meaning": "shenjë; sinjal",
+    "example": "Espera mi señal. – Prite shenjën time."
+   }
+  ],
+  "tip": [
+   "Me voz, serio ose një ngjyrë është ton, me llamada, móvil ose mensaje — sinjal.",
+   "Fuera de tono do të thotë „i pavend“: un comentario fuera de tono."
+  ],
+  "important": [
+   "Tingulli në përgjithësi është el sonido, jo el tono.",
+   "Në shqip „ton“ është edhe njësi peshe, por në spanjisht ajo është fjalë tjetër: la tonelada."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tono"
+     ],
+     "purple": [
+      "toni"
+     ]
+    },
+    {
+     "blue": [
+      "el tono de llamada"
+     ],
+     "purple": [
+      "sinjali"
+     ]
+    },
+    {
+     "blue": [
+      "el tono",
+      "los tonos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tono"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ton"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tono"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sinjalin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tono"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ton"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tono"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sinjalit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tono"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ton"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el sonido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tingull"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la nota"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "notë"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la señal"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "shenjë",
+       "sinjal"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "voz",
+      "serio",
+      "llamada",
+      "móvil",
+      "mensaje"
+     ],
+     "purple": [
+      "ton",
+      "sinjal"
+     ]
+    },
+    {
+     "blue": [
+      "Fuera de tono",
+      "un comentario fuera de tono"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el sonido",
+      "el tono"
+     ]
+    },
+    {
+     "blue": [
+      "la tonelada"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2903",
+  "level": "B1",
+  "es": "confiar",
+  "type": "POLY",
+  "translation": "Kam besim • Ia besoj (dikujt)",
+  "forms": [
+   "confiar",
+   "confío",
+   "confía",
+   "confió",
+   "confían"
+  ],
+  "explanation": [
+   "Ideja kryesore: confiar en do të thotë kam besim te dikush: Confío en ti.",
+   "Confiar algo a alguien do të thotë ia besoj dikujt një send, një punë ose një sekret.",
+   "Mbi i ka shenjë theksi: confío, confías, confía, confían, por confiamos, confiáis."
+  ],
+  "examples": [
+   {
+    "es": "Confía en mí, todo saldrá bien.",
+    "lv": "Ki besim tek unë, gjithçka do të shkojë mirë."
+   },
+   {
+    "es": "Le confió su secreto a su mejor amiga.",
+    "lv": "Ajo ia besoi sekretin e saj mikes më të mirë."
+   },
+   {
+    "es": "No confío en las noticias de internet.",
+    "lv": "Nuk kam besim te lajmet në internet."
+   },
+   {
+    "es": "Me han confiado las llaves de la oficina.",
+    "lv": "M’i kanë besuar çelësat e zyrës."
+   },
+   {
+    "es": "Los niños confían en su maestra.",
+    "lv": "Fëmijët kanë besim te mësuesja e tyre."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "fiarse de",
+    "meaning": "kam besim, i besoj",
+    "example": "No me fío de él. – Nuk i besoj atij."
+   },
+   {
+    "word": "la confianza",
+    "meaning": "besim",
+    "example": "Gracias por tu confianza. – Faleminderit për besimin."
+   },
+   {
+    "word": "dudar de",
+    "meaning": "dyshoj për",
+    "example": "Dudo de sus palabras. – Dyshoj për fjalët e tij."
+   }
+  ],
+  "tip": [
+   "Me en kuptimi është kam besim, me një send dhe a — ia besoj.",
+   "Edhe në shqip ndërtimet ndryshojnë: kam besim te dikush, por ia besoj diçka dikujt."
+  ],
+  "important": [
+   "„Kam besim te ti“ është Confío en ti, jo „Te confío“ ose „Confío a ti“.",
+   "Parafjalët ndryshojnë: confiar en, por fiarse de."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "confiar en",
+      "Confío en ti."
+     ],
+     "purple": [
+      "kam besim"
+     ]
+    },
+    {
+     "blue": [
+      "Confiar algo a alguien"
+     ],
+     "purple": [
+      "ia besoj"
+     ]
+    },
+    {
+     "blue": [
+      "i",
+      "confío",
+      "confías",
+      "confía",
+      "confían",
+      "confiamos",
+      "confiáis"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Confía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ki besim"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "confió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ia besoi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "confío"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kam besim"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "confiado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "M’i kanë besuar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "confían"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kanë besim"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "fiarse de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kam besim",
+       "i besoj"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la confianza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "besim"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "dudar de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dyshoj për"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en",
+      "a"
+     ],
+     "purple": [
+      "kam besim",
+      "ia besoj"
+     ]
+    },
+    {
+     "purple": [
+      "kam besim",
+      "ia besoj"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Confío en ti"
+     ],
+     "purple": [
+      "Kam besim"
+     ]
+    },
+    {
+     "blue": [
+      "confiar en",
+      "fiarse de"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2914",
+  "level": "B1",
+  "es": "fiel",
+  "type": "POLY",
+  "translation": "Besnik • I saktë • Besimtar",
+  "forms": [
+   "fiel",
+   "fieles"
+  ],
+  "explanation": [
+   "Ideja kryesore: fiel do të thotë besnik ndaj një njeriu, ideje ose premtimi. „Ndaj“ shprehet me a.",
+   "Për një përkthim, kopje ose rrëfim do të thotë i saktë, afër origjinalit.",
+   "Emri el fiel, zakonisht në shumës los fieles, është besimtari në kishë."
+  ],
+  "examples": [
+   {
+    "es": "El perro es un animal muy fiel.",
+    "lv": "Qeni është kafshë shumë besnike."
+   },
+   {
+    "es": "Es una traducción muy fiel.",
+    "lv": "Është një përkthim shumë i saktë."
+   },
+   {
+    "es": "Los fieles rezan en la iglesia.",
+    "lv": "Besimtarët luten në kishë."
+   },
+   {
+    "es": "Siempre ha sido fiel a sus ideas.",
+    "lv": "Ajo u ka qenë gjithmonë besnike ideve të saj."
+   },
+   {
+    "es": "La plaza se llenó de fieles.",
+    "lv": "Sheshi u mbush me besimtarë."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "leal",
+    "meaning": "i besës, besnik",
+    "example": "Es un amigo leal. – Është mik i besës."
+   },
+   {
+    "word": "infiel",
+    "meaning": "i pabesë",
+    "example": "Su marido le fue infiel. – Burri i saj e tradhtoi."
+   },
+   {
+    "word": "exacto",
+    "meaning": "i saktë",
+    "example": "Dame la hora exacta. – Ma thuaj orën e saktë."
+   }
+  ],
+  "tip": [
+   "Me a kuptimi është besnik, me traducción ose copia — i saktë, me los dhe kishën — besimtarë.",
+   "Besnikëria është la fidelidad; klienti besnik i një dyqani është un cliente fiel."
+  ],
+  "important": [
+   "Thuaj fiel a alguien, jo „fiel con alguien“.",
+   "Fjala nuk ndryshon sipas gjinisë: un perro fiel, una amiga fiel; në shumës fieles."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fiel",
+      "a"
+     ],
+     "purple": [
+      "besnik"
+     ]
+    },
+    {
+     "purple": [
+      "i saktë"
+     ]
+    },
+    {
+     "blue": [
+      "el fiel",
+      "los fieles"
+     ],
+     "purple": [
+      "besimtari"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fiel"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "besnike"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fiel"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "i saktë"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fieles"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Besimtarët"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fiel"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "besnike"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fieles"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "besimtarë"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "leal"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "i besës",
+       "besnik"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "infiel"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "i pabesë"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "exacto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "i saktë"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a",
+      "traducción",
+      "copia",
+      "los"
+     ],
+     "purple": [
+      "besnik",
+      "i saktë",
+      "besimtarë"
+     ]
+    },
+    {
+     "blue": [
+      "la fidelidad",
+      "un cliente fiel"
+     ],
+     "purple": [
+      "Besnikëria",
+      "besnik"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "fiel a alguien"
+     ]
+    },
+    {
+     "blue": [
+      "un perro fiel",
+      "una amiga fiel",
+      "fieles"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3042",
+  "level": "B1",
+  "es": "la asociación",
+  "type": "POLY",
+  "translation": "Shoqatë • Asociacion (idesh)",
+  "forms": [
+   "asociación",
+   "asociaciones"
+  ],
+  "explanation": [
+   "Ideja kryesore: asociación është shoqatë — njerëz të bashkuar për një qëllim të përbashkët.",
+   "Në mendje është asociacion: një gjë të kujton një tjetër.",
+   "Asociacioni në mendje shpesh quhet la asociación de ideas."
+  ],
+  "examples": [
+   {
+    "es": "Trabaja en una asociación de vecinos.",
+    "lv": "Ajo punon në një shoqatë banorësh."
+   },
+   {
+    "es": "El juego es fácil: una palabra y una asociación.",
+    "lv": "Loja është e lehtë: një fjalë dhe një asociacion."
+   },
+   {
+    "es": "La asociación ayuda a los animales sin casa.",
+    "lv": "Shoqata ndihmon kafshët pa shtëpi."
+   },
+   {
+    "es": "Por asociación de ideas, pensé en mi abuela.",
+    "lv": "Nga një asociacion idesh, m’u kujtua gjyshja."
+   },
+   {
+    "es": "Para mí, la asociación entre mar y verano es natural.",
+    "lv": "Për mua, asociacioni mes detit dhe verës është i natyrshëm."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la empresa",
+    "meaning": "ndërmarrje",
+    "example": "La empresa tiene veinte empleados. – Ndërmarrja ka njëzet punonjës."
+   },
+   {
+    "word": "el club",
+    "meaning": "klub",
+    "example": "Soy socio de un club de tenis. – Jam anëtar i një klubi tenisi."
+   },
+   {
+    "word": "la sociedad",
+    "meaning": "shoqëri",
+    "example": "La sociedad cambia rápido. – Shoqëria ndryshon shpejt."
+   }
+  ],
+  "tip": [
+   "Me de vecinos ose de padres është shoqatë, me de ideas, palabra ose entre — asociacion.",
+   "Anëtari është el socio ose la socia, anëtarësohem — hacerse socio."
+  ],
+  "important": [
+   "Shoqëria në tërësi është la sociedad, jo la asociación.",
+   "Në shumës shenja e theksit zhduket: las asociaciones."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "asociación"
+     ],
+     "purple": [
+      "shoqatë"
+     ]
+    },
+    {
+     "purple": [
+      "asociacion"
+     ]
+    },
+    {
+     "blue": [
+      "la asociación de ideas"
+     ],
+     "purple": [
+      "Asociacioni"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "asociación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "shoqatë"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asociación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "asociacion"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asociación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Shoqata"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asociación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "asociacion"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asociación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "asociacioni"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la empresa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ndërmarrje"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el club"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "klub"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la sociedad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "shoqëri"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de vecinos",
+      "de padres",
+      "de ideas",
+      "palabra",
+      "entre"
+     ],
+     "purple": [
+      "shoqatë",
+      "asociacion"
+     ]
+    },
+    {
+     "blue": [
+      "el socio",
+      "la socia",
+      "hacerse socio"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la sociedad",
+      "la asociación"
+     ]
+    },
+    {
+     "blue": [
+      "las asociaciones"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3131",
+  "level": "B1",
+  "es": "el perdón",
+  "type": "POLY",
+  "translation": "Falje • Më falni",
+  "forms": [
+   "perdón"
+  ],
+  "explanation": [
+   "Ideja kryesore: el perdón është falja, kurse thirrja ¡Perdón! do të thotë „Më falni!“.",
+   "Pedir perdón do të thotë kërkoj falje: Le pedí perdón a mi madre.",
+   "Me intonacion pyetës, ¿Perdón? do të thotë „Më falni, çfarë thatë?“."
+  ],
+  "examples": [
+   {
+    "es": "Me pidió perdón por llegar tarde.",
+    "lv": "Ai më kërkoi falje sepse erdhi me vonesë."
+   },
+   {
+    "es": "Perdón, ¿dónde está la salida?",
+    "lv": "Më falni, ku është dalja?"
+   },
+   {
+    "es": "El perdón no siempre es fácil.",
+    "lv": "Falja nuk është gjithmonë e lehtë."
+   },
+   {
+    "es": "¡Perdón! No la había visto.",
+    "lv": "Më falni! Nuk ju kisha parë."
+   },
+   {
+    "es": "Con el tiempo llegó el perdón.",
+    "lv": "Me kalimin e kohës erdhi falja."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "lo siento",
+    "meaning": "më vjen keq",
+    "example": "Lo siento mucho. – Më vjen shumë keq."
+   },
+   {
+    "word": "la disculpa",
+    "meaning": "ndjesë",
+    "example": "Acepto tus disculpas. – E pranoj ndjesën tënde."
+   },
+   {
+    "word": "gracias",
+    "meaning": "faleminderit",
+    "example": "Gracias por venir. – Faleminderit që erdhe."
+   }
+  ],
+  "tip": [
+   "Me el ose pedir është falje, vetëm në fillim të fjalisë — „më falni“.",
+   "Folja është perdonar: Perdona — më fal, Perdone — më falni."
+  ],
+  "important": [
+   "„Kërkoj falje“ është pedir perdón, pa nyjë, jo „pedir el perdón“.",
+   "Për të ngushëlluar dikë në hidhërim thuhet Lo siento, jo Perdón."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el perdón",
+      "¡Perdón!"
+     ],
+     "purple": [
+      "falja",
+      "Më falni"
+     ]
+    },
+    {
+     "blue": [
+      "Pedir perdón",
+      "Le pedí perdón a mi madre."
+     ],
+     "purple": [
+      "falje"
+     ]
+    },
+    {
+     "blue": [
+      "¿Perdón?"
+     ],
+     "purple": [
+      "Më falni"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "perdón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "falje"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Perdón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Më falni"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "perdón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Falja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Perdón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Më falni"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "perdón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "falja"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "lo siento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "më vjen keq"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la disculpa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ndjesë"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "gracias"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "faleminderit"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el",
+      "pedir"
+     ],
+     "purple": [
+      "falje",
+      "më falni"
+     ]
+    },
+    {
+     "blue": [
+      "perdonar",
+      "Perdona",
+      "Perdone"
+     ],
+     "purple": [
+      "më falni"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pedir perdón"
+     ],
+     "purple": [
+      "falje"
+     ]
+    },
+    {
+     "blue": [
+      "Lo siento",
+      "Perdón"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3148",
+  "level": "B1",
+  "es": "demostrar",
+  "type": "POLY",
+  "translation": "Provoj (me fakte) • Tregoj",
+  "forms": [
+   "demostrar",
+   "demuestra",
+   "demuestran",
+   "demostró"
+  ],
+  "explanation": [
+   "Ideja kryesore: demostrar do të thotë provoj se diçka është e vërtetë.",
+   "Do të thotë edhe tregoj: ndjenja, aftësi ose si bëhet diçka.",
+   "Në kohën e tashme o kthehet në ue: demuestro, demuestras, demuestra, demostramos, demostráis, demuestran."
+  ],
+  "examples": [
+   {
+    "es": "Los datos demuestran que tenía razón.",
+    "lv": "Të dhënat provojnë se ai kishte të drejtë."
+   },
+   {
+    "es": "El técnico nos demostró cómo usar la máquina.",
+    "lv": "Tekniku na tregoi si përdoret makineria."
+   },
+   {
+    "es": "No pueden demostrar que fue él.",
+    "lv": "Nuk mund të provojnë se ishte ai."
+   },
+   {
+    "es": "Nunca demuestra sus sentimientos.",
+    "lv": "Ai nuk i tregon kurrë ndjenjat e tij."
+   },
+   {
+    "es": "La abogada demostró su inocencia.",
+    "lv": "Avokatja e provoi pafajësinë e tij."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "mostrar",
+    "meaning": "tregoj",
+    "example": "Me mostró su casa. – Ai më tregoi shtëpinë e tij."
+   },
+   {
+    "word": "enseñar",
+    "meaning": "tregoj; mësoj (dikë)",
+    "example": "Te enseño las fotos. – Po t’i tregoj fotografitë."
+   },
+   {
+    "word": "probar",
+    "meaning": "provoj; shijoj",
+    "example": "Prueba esta sopa. – Provoje këtë supë."
+   }
+  ],
+  "tip": [
+   "Me que dhe fakte kuptimi është provoj, me sentimientos, interés ose cómo — tregoj.",
+   "Emri la demostración është edhe provë, edhe demonstrim."
+  ],
+  "important": [
+   "Të tregosh thjesht një send ose fotografi është enseñar ose mostrar, jo demostrar.",
+   "Demonstrata në rrugë është la manifestación, jo la demostración."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "demostrar"
+     ],
+     "purple": [
+      "provoj"
+     ]
+    },
+    {
+     "purple": [
+      "tregoj"
+     ]
+    },
+    {
+     "blue": [
+      "o",
+      "ue",
+      "demuestro",
+      "demuestras",
+      "demuestra",
+      "demostramos",
+      "demostráis",
+      "demuestran"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "demuestran"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "provojnë"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "demostró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tregoi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "demostrar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "provojnë"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "demuestra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tregon"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "demostró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "provoi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "mostrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tregoj"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "enseñar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tregoj",
+       "mësoj"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "probar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "provoj",
+       "shijoj"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "que",
+      "sentimientos",
+      "interés",
+      "cómo"
+     ],
+     "purple": [
+      "provoj",
+      "tregoj"
+     ]
+    },
+    {
+     "blue": [
+      "la demostración"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "enseñar",
+      "mostrar",
+      "demostrar"
+     ]
+    },
+    {
+     "blue": [
+      "la manifestación",
+      "la demostración"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3273",
+  "level": "B1",
+  "es": "vacilar",
+  "type": "POLY",
+  "translation": "Ngurroj • Tallem (me dikë)",
+  "forms": [
+   "vacilar",
+   "vaciló",
+   "vacilando"
+  ],
+  "explanation": [
+   "Ideja kryesore: vacilar do të thotë ngurroj, lëkundem para një vendimi.",
+   "Në gjuhën e folur të Spanjës, vacilar a alguien do të thotë tallem me dikë, e ngacmoj me shaka.",
+   "Para një foljeje vihet en: vacilar en contestar — ngurroj të përgjigjem."
+  ],
+  "examples": [
+   {
+    "es": "No vaciló ni un segundo.",
+    "lv": "Ai nuk ngurroi asnjë sekondë."
+   },
+   {
+    "es": "¿Me estás vacilando?",
+    "lv": "A po tallesh me mua?"
+   },
+   {
+    "es": "Respondió sin vacilar.",
+    "lv": "Ajo u përgjigj pa ngurruar."
+   },
+   {
+    "es": "Sus amigos lo vacilan por su peinado.",
+    "lv": "Miqtë tallen me të për modelin e flokëve."
+   },
+   {
+    "es": "Vaciló un momento antes de firmar.",
+    "lv": "Ai ngurroi një çast para se të nënshkruante."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dudar",
+    "meaning": "dyshoj; ngurroj",
+    "example": "No dudes en llamarme. – Mos ngurro të më telefonosh."
+   },
+   {
+    "word": "bromear",
+    "meaning": "bëj shaka",
+    "example": "Solo estaba bromeando. – Po bëja vetëm shaka."
+   },
+   {
+    "word": "decidir",
+    "meaning": "vendos",
+    "example": "Tienes que decidir hoy. – Duhet të vendosësh sot."
+   }
+  ],
+  "tip": [
+   "Nëse ka me, te, lo ose a dhe një njeri, kuptimi është tallem; nëse ka en, sin ose antes de — ngurroj.",
+   "Emri el vacile në gjuhën e folur është shaka në kurriz të dikujt."
+  ],
+  "important": [
+   "Në kuptimin tallem, vacilar është e gjuhës së folur; mos e përdor me shefin ose me të panjohur.",
+   "Në jetën e përditshme, „mos ngurro“ zakonisht është No dudes en…"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "vacilar"
+     ],
+     "purple": [
+      "ngurroj"
+     ]
+    },
+    {
+     "blue": [
+      "vacilar a alguien"
+     ],
+     "purple": [
+      "tallem"
+     ]
+    },
+    {
+     "blue": [
+      "en",
+      "vacilar en contestar"
+     ],
+     "purple": [
+      "ngurroj"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vaciló"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ngurroi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vacilando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tallesh"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vacilar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ngurruar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vacilan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tallen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Vaciló"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ngurroi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dudar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dyshoj",
+       "ngurroj"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "bromear"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bëj shaka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "decidir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vendos"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "me",
+      "te",
+      "lo",
+      "a",
+      "en",
+      "sin",
+      "antes de"
+     ],
+     "purple": [
+      "tallem",
+      "ngurroj"
+     ]
+    },
+    {
+     "blue": [
+      "el vacile"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "vacilar"
+     ],
+     "purple": [
+      "tallem"
+     ]
+    },
+    {
+     "blue": [
+      "No dudes en…"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:3426",
+  "level": "B1",
+  "es": "borracho",
+  "type": "POLY",
+  "translation": "I dehur • Pijanec",
+  "forms": [
+   "borracho",
+   "borracha",
+   "borrachos"
+  ],
+  "explanation": [
+   "Ideja kryesore: borracho me estar do të thotë i dehur tani.",
+   "Si emër, un borracho ose una borracha është pijanec, njeri që pi vazhdimisht.",
+   "Fjala ndryshon: borracho, borracha, borrachos, borrachas."
+  ],
+  "examples": [
+   {
+    "es": "No conduzcas, estás borracho.",
+    "lv": "Mos e ngit makinën, je i dehur!"
+   },
+   {
+    "es": "Su tío era un borracho.",
+    "lv": "Xhaxhai i saj ishte pijanec."
+   },
+   {
+    "es": "Anoche volvieron borrachos a casa.",
+    "lv": "Mbrëmë ata u kthyen në shtëpi të dehur."
+   },
+   {
+    "es": "En la puerta del bar duerme un borracho.",
+    "lv": "Te dera e barit fle një pijanec."
+   },
+   {
+    "es": "Con dos copas ya está borracha.",
+    "lv": "Me dy gota ajo është tashmë e dehur."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sobrio",
+    "meaning": "esëll, i padehur",
+    "example": "Hoy está sobrio. – Sot ai është esëll."
+   },
+   {
+    "word": "emborracharse",
+    "meaning": "dehem",
+    "example": "Se emborrachó en la boda. – Ai u deh në dasmë."
+   },
+   {
+    "word": "el alcohólico",
+    "meaning": "alkoolik",
+    "example": "Mi vecino es alcohólico. – Fqinji im është alkoolik."
+   }
+  ],
+  "tip": [
+   "Estar borracho — jam i dehur, ser un borracho — jam pijanec.",
+   "Në kuzhinë, borracho është edhe një ëmbëlsirë e lagur me liker ose shurup."
+  ],
+  "important": [
+   "„Jam i dehur“ është Estoy borracho, jo „Soy borracho“.",
+   "Un borracho tingëllon e vrazhdë. Në mënyrë asnjanëse, për sëmundjen thuhet alcohólico."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "borracho",
+      "estar"
+     ],
+     "purple": [
+      "i dehur"
+     ]
+    },
+    {
+     "blue": [
+      "un borracho",
+      "una borracha"
+     ],
+     "purple": [
+      "pijanec"
+     ]
+    },
+    {
+     "blue": [
+      "borracho",
+      "borracha",
+      "borrachos",
+      "borrachas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "borracho"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "i dehur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "borracho"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pijanec"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "borrachos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "të dehur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "borracho"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pijanec"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "borracha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "e dehur"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sobrio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "esëll",
+       "i padehur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "emborracharse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dehem"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el alcohólico"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "alkoolik"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Estar borracho",
+      "ser un borracho"
+     ],
+     "purple": [
+      "i dehur",
+      "pijanec"
+     ]
+    },
+    {
+     "blue": [
+      "borracho"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Estoy borracho"
+     ],
+     "purple": [
+      "i dehur"
+     ]
+    },
+    {
+     "blue": [
+      "Un borracho",
+      "alcohólico"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:109",
+  "level": "B2",
+  "es": "extinguirse",
+  "type": "POLY",
+  "translation": "Zhdukem (një specie) • Shuhem",
+  "forms": [
+   "extinguirse",
+   "extingue",
+   "extinguieron",
+   "extinguió"
+  ],
+  "explanation": [
+   "Ideja kryesore: extinguirse do të thotë zhdukem — për një specie kafshësh ose bimësh.",
+   "Për zjarrin, dritën ose zërin do të thotë shuhem, humb ngadalë.",
+   "Pa se, extinguir do të thotë shuaj: extinguir un incendio. Para o dhe a shkruhet vetëm g: extingo."
+  ],
+  "examples": [
+   {
+    "es": "Los dinosaurios se extinguieron hace millones de años.",
+    "lv": "Dinosaurët u zhdukën miliona vjet më parë."
+   },
+   {
+    "es": "El fuego se extinguió solo.",
+    "lv": "Zjarri u shua vetë."
+   },
+   {
+    "es": "Muchas plantas se van a extinguir.",
+    "lv": "Shumë bimë do të zhduken."
+   },
+   {
+    "es": "La luz del día se extingue poco a poco.",
+    "lv": "Drita e ditës shuhet pak nga pak."
+   },
+   {
+    "es": "Esa especie de pájaro se extinguió en 1900.",
+    "lv": "Ajo specie zogu u zhduk në vitin 1900."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "apagarse",
+    "meaning": "fiket",
+    "example": "Se ha apagado la vela. – Qiriu u fik."
+   },
+   {
+    "word": "desaparecer",
+    "meaning": "humb, zhdukem",
+    "example": "Mi gato ha desaparecido. – Më ka humbur macja."
+   },
+   {
+    "word": "morir",
+    "meaning": "vdes",
+    "example": "Su perro murió ayer. – Qeni i tij vdiq dje."
+   }
+  ],
+  "tip": [
+   "Me especie, me një kafshë ose bimë kuptimi është zhdukem, me fuego, luz ose voz — shuhem.",
+   "Një specie që rrezikon të zhduket është una especie en peligro de extinción."
+  ],
+  "important": [
+   "Për një kafshë të vetme thuhet morir; extinguirse është për gjithë specien.",
+   "Në jetën e përditshme, për një qiri ose dritë që fiket thuhet apagarse; extinguirse tingëllon më zyrtare."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "extinguirse"
+     ],
+     "purple": [
+      "zhdukem"
+     ]
+    },
+    {
+     "purple": [
+      "shuhem"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "extinguir",
+      "extinguir un incendio",
+      "o",
+      "a",
+      "g",
+      "extingo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "extinguieron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zhdukën"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "extinguió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "shua"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "extinguir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zhduken"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "extingue"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "shuhet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "extinguió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zhduk"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "apagarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fiket"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "desaparecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "humb",
+       "zhdukem"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "morir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vdes"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "especie",
+      "fuego",
+      "luz",
+      "voz"
+     ],
+     "purple": [
+      "zhdukem",
+      "shuhem"
+     ]
+    },
+    {
+     "blue": [
+      "una especie en peligro de extinción"
+     ],
+     "purple": [
+      "zhduket"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "morir",
+      "extinguirse"
+     ]
+    },
+    {
+     "blue": [
+      "apagarse",
+      "extinguirse"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1341",
+  "level": "B2",
+  "es": "desembocar",
+  "type": "POLY",
+  "translation": "Derdhet • Del në • Përfundon në",
+  "forms": [
+   "desembocar",
+   "desemboca",
+   "desembocó",
+   "desembocaron"
+  ],
+  "explanation": [
+   "Ideja kryesore: desembocar en për një lumë do të thotë se ai derdhet në det ose në një lumë tjetër.",
+   "Për një rrugë do të thotë se ajo del në një shesh ose rrugë tjetër, për ngjarjet — se diçka përfundon në një rezultat.",
+   "Në të gjitha kuptimet duhet en. Para e shkruhet qu: desembocó, por desemboque."
+  ],
+  "examples": [
+   {
+    "es": "El Ebro desemboca en el Mediterráneo.",
+    "lv": "Ebri derdhet në Mesdhe."
+   },
+   {
+    "es": "Esta calle desemboca en la plaza Mayor.",
+    "lv": "Kjo rrugë del në sheshin kryesor."
+   },
+   {
+    "es": "La discusión desembocó en una pelea.",
+    "lv": "Grindja përfundoi në përleshje."
+   },
+   {
+    "es": "¿Dónde desemboca este río?",
+    "lv": "Ku derdhet ky lumë?"
+   },
+   {
+    "es": "Las protestas desembocaron en una huelga.",
+    "lv": "Protestat përfunduan në një grevë."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "nacer",
+    "meaning": "lind; buron (lumi)",
+    "example": "El río nace en la montaña. – Lumi buron në mal."
+   },
+   {
+    "word": "llevar a",
+    "meaning": "të çon në",
+    "example": "Este camino lleva al pueblo. – Kjo rrugë të çon në fshat."
+   },
+   {
+    "word": "la desembocadura",
+    "meaning": "grykëderdhje",
+    "example": "Hay muchas aves en la desembocadura. – Në grykëderdhje ka shumë zogj."
+   }
+  ],
+  "tip": [
+   "Shiko kryefjalën: río — derdhet, calle — del në, crisis, discusión ose protesta — përfundon në.",
+   "Brenda fjalës fshihet la boca — goja: lumi sikur del nga goja e vet në det."
+  ],
+  "important": [
+   "Thuaj desembocar en el mar, jo „desembocar al mar“.",
+   "Për fillimin e një lumi përdoret nacer, jo empezar: El Tajo nace en España."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "desembocar en"
+     ],
+     "purple": [
+      "derdhet"
+     ]
+    },
+    {
+     "purple": [
+      "del në",
+      "përfundon në"
+     ]
+    },
+    {
+     "blue": [
+      "en",
+      "e",
+      "qu",
+      "desembocó",
+      "desemboque"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "desemboca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "derdhet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desemboca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "del në"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desembocó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "përfundoi në"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desemboca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "derdhet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desembocaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "përfunduan në"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "nacer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lind",
+       "buron"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "llevar a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "të çon në"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la desembocadura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "grykëderdhje"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "río",
+      "calle",
+      "crisis",
+      "discusión",
+      "protesta"
+     ],
+     "purple": [
+      "derdhet",
+      "del në",
+      "përfundon në"
+     ]
+    },
+    {
+     "blue": [
+      "la boca"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "desembocar en el mar"
+     ]
+    },
+    {
+     "blue": [
+      "nacer",
+      "empezar",
+      "El Tajo nace en España."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2097",
+  "level": "B2",
+  "es": "destinar",
+  "type": "POLY",
+  "translation": "Caktoj (për një qëllim) • Caktoj (në një vend pune)",
+  "forms": [
+   "destinar",
+   "destinaron",
+   "destinado",
+   "destinan"
+  ],
+  "explanation": [
+   "Ideja kryesore: destinar do të thotë caktoj para, një vend ose kohë për një qëllim.",
+   "Për një ushtarak, polic ose nëpunës do të thotë e caktoj të punojë në një vend të dhënë.",
+   "Qëllimi dhe vendi shprehen me a: destinar dinero a la escuela, destinar a alguien a Madrid."
+  ],
+  "examples": [
+   {
+    "es": "Destinan mucho dinero a la sanidad.",
+    "lv": "Caktojnë shumë para për shëndetësinë."
+   },
+   {
+    "es": "Lo destinaron a una comisaría de Málaga.",
+    "lv": "E caktuan në një komisariat të Malagës."
+   },
+   {
+    "es": "Esta sala está destinada a los niños.",
+    "lv": "Kjo sallë është caktuar për fëmijët."
+   },
+   {
+    "es": "A mi padre, que es militar, lo han destinado a Ceuta.",
+    "lv": "Babanë tim, që është ushtarak, e kanë caktuar në Ceuta."
+   },
+   {
+    "es": "Quiero destinar una hora al día a leer.",
+    "lv": "Dua të caktoj një orë në ditë për të lexuar."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dedicar",
+    "meaning": "kushtoj",
+    "example": "Dedica mucho tiempo a su familia. – Ai i kushton shumë kohë familjes."
+   },
+   {
+    "word": "enviar",
+    "meaning": "dërgoj",
+    "example": "Te envío la dirección. – Po të dërgoj adresën."
+   },
+   {
+    "word": "el destino",
+    "meaning": "destinacion; fat",
+    "example": "¿Cuál es su destino? – Cili është destinacioni juaj?"
+   }
+  ],
+  "tip": [
+   "Nëse kundrinori është para, kohë ose sallë, diçka caktohet për një qëllim; nëse është një njeri dhe një vend, dikush caktohet në punë.",
+   "Edhe vendi i punës ku e caktojnë dikë quhet el destino."
+  ],
+  "important": [
+   "Duhet a: destinado a los niños. Para këtu përdoret më rrallë.",
+   "„Parashikoj të ardhmen“ është prever, jo destinar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "destinar"
+     ],
+     "purple": [
+      "caktoj"
+     ]
+    },
+    {
+     "purple": [
+      "caktoj"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "destinar dinero a la escuela",
+      "destinar a alguien a Madrid"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Destinan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Caktojnë"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "destinaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "caktuan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "destinada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "caktuar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "destinado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "caktuar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "destinar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "caktoj"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dedicar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kushtoj"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "enviar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dërgoj"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el destino"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "destinacion",
+       "fat"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "caktohet"
+     ]
+    },
+    {
+     "blue": [
+      "el destino"
+     ],
+     "purple": [
+      "caktojnë"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "a",
+      "destinado a los niños",
+      "Para"
+     ]
+    },
+    {
+     "blue": [
+      "prever",
+      "destinar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2837",
+  "level": "B2",
+  "es": "pasarse",
+  "type": "POLY",
+  "translation": "Kaloj nga • E teproj • E kaloj (stacionin)",
+  "forms": [
+   "pasarse",
+   "paso",
+   "pásate",
+   "pasado",
+   "pasé",
+   "pases"
+  ],
+  "explanation": [
+   "Ideja kryesore: pasarse por do të thotë kaloj nga një vend për pak kohë: Pásate por casa.",
+   "Me con ose vetëm Te has pasado do të thotë e teproj, e kaloj kufirin.",
+   "Me një stacion ose dalje autostrade do të thotë se e kaloj pa u ndalur: pasarse de parada."
+  ],
+  "examples": [
+   {
+    "es": "Pásate por mi casa esta tarde.",
+    "lv": "Kalo nga shtëpia ime sot pasdite."
+   },
+   {
+    "es": "Te has pasado con la sal.",
+    "lv": "E ke tepruar me kripën."
+   },
+   {
+    "es": "Iba leyendo y me pasé de parada.",
+    "lv": "Po lexoja dhe e kalova stacionin."
+   },
+   {
+    "es": "Luego me paso por la oficina.",
+    "lv": "Më vonë do të kaloj nga zyra."
+   },
+   {
+    "es": "No te pases, solo era una broma.",
+    "lv": "Mos e tepro, ishte vetëm një shaka!"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "visitar",
+    "meaning": "vizitoj",
+    "example": "Visitamos el museo el domingo. – E vizituam muzeun të dielën."
+   },
+   {
+    "word": "exagerar",
+    "meaning": "ekzagjeroj",
+    "example": "No exageres, no hace tanto frío. – Mos ekzagjero, nuk bën aq ftohtë."
+   },
+   {
+    "word": "pasar",
+    "meaning": "kaloj; ndodh",
+    "example": "¿Qué ha pasado? – Çfarë ka ndodhur?"
+   }
+  ],
+  "tip": [
+   "Pas pasarse shiko parafjalën: por dhe një vend — kaloj nga, con — e teproj, de parada — e kaloj stacionin.",
+   "Thirrja ¡Te has pasado! mund të jetë qortim, por mes miqsh ndonjëherë edhe lavdërim."
+  ],
+  "important": [
+   "Se me ha pasado është diçka tjetër: „e harrova“ ose „më kaloi“.",
+   "Për një histori të fryrë thuhet exagerar, për një sjellje që e kalon masën — pasarse."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pasarse por",
+      "Pásate por casa."
+     ],
+     "purple": [
+      "kaloj nga"
+     ]
+    },
+    {
+     "blue": [
+      "con",
+      "Te has pasado"
+     ],
+     "purple": [
+      "e teproj"
+     ]
+    },
+    {
+     "blue": [
+      "pasarse de parada"
+     ],
+     "purple": [
+      "e kaloj"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Pásate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kalo nga"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pasado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "E ke tepruar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pasé"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "e kalova"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "paso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kaloj nga"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pases"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "e tepro"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "visitar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vizitoj"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "exagerar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ekzagjeroj"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pasar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kaloj",
+       "ndodh"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pasarse",
+      "por",
+      "con",
+      "de parada"
+     ],
+     "purple": [
+      "kaloj nga",
+      "e teproj",
+      "e kaloj"
+     ]
+    },
+    {
+     "blue": [
+      "¡Te has pasado!"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Se me ha pasado"
+     ]
+    },
+    {
+     "blue": [
+      "exagerar",
+      "pasarse"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c1:558",
+  "level": "C1",
+  "es": "el suplemento",
+  "type": "POLY",
+  "translation": "Shtesë (çmimi) • Shtojcë • Suplement ushqimor",
+  "forms": [
+   "suplemento"
+  ],
+  "explanation": [
+   "Ideja kryesore: suplemento është shtesë — para që paguhen mbi çmimin e zakonshëm.",
+   "Për një gazetë ose libër është shtojcë: el suplemento del domingo.",
+   "Kur flitet për shëndetin, el suplemento alimenticio është suplement ushqimor: vitamina, minerale."
+  ],
+  "examples": [
+   {
+    "es": "Hay que pagar un suplemento por la terraza.",
+    "lv": "Për tarracën duhet paguar një shtesë."
+   },
+   {
+    "es": "El periódico trae un suplemento de viajes.",
+    "lv": "Gazeta ka një shtojcë për udhëtimet."
+   },
+   {
+    "es": "Toma un suplemento de vitamina D en invierno.",
+    "lv": "Në dimër ajo merr një suplement të vitaminës D."
+   },
+   {
+    "es": "La habitación con vistas tiene un suplemento de diez euros.",
+    "lv": "Dhoma me pamje ka një shtesë prej dhjetë eurosh."
+   },
+   {
+    "es": "Los domingos leo el suplemento de cultura.",
+    "lv": "Të dielave lexoj shtojcën e kulturës."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el complemento",
+    "meaning": "plotësim; aksesor",
+    "example": "El cinturón es un buen complemento. – Rripi është një aksesor i mirë."
+   },
+   {
+    "word": "el descuento",
+    "meaning": "zbritje",
+    "example": "Tienen un descuento del diez por ciento. – Kanë një zbritje prej dhjetë për qind."
+   },
+   {
+    "word": "la propina",
+    "meaning": "bakshish",
+    "example": "Deja una propina. – Lër një bakshish."
+   }
+  ],
+  "tip": [
+   "Me pagar dhe euros është shtesë, me periódico ose revista — shtojcë, me vitamina — suplement ushqimor.",
+   "Paguaj një shtesë është pagar un suplemento, kurse sin suplemento do të thotë „pa shtesë“."
+  ],
+  "important": [
+   "Skedari i bashkëngjitur në një e-mail është el archivo adjunto, jo el suplemento.",
+   "El descuento e ul çmimin, el suplemento — e rrit."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "suplemento"
+     ],
+     "purple": [
+      "shtesë"
+     ]
+    },
+    {
+     "blue": [
+      "el suplemento del domingo"
+     ],
+     "purple": [
+      "shtojcë"
+     ]
+    },
+    {
+     "blue": [
+      "el suplemento alimenticio"
+     ],
+     "purple": [
+      "suplement ushqimor"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "suplemento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "shtesë"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suplemento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "shtojcë"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suplemento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "suplement"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suplemento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "shtesë"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suplemento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "shtojcën"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el complemento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "plotësim",
+       "aksesor"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el descuento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zbritje"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la propina"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bakshish"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pagar",
+      "euros",
+      "periódico",
+      "revista",
+      "vitamina"
+     ],
+     "purple": [
+      "shtesë",
+      "shtojcë",
+      "suplement ushqimor"
+     ]
+    },
+    {
+     "blue": [
+      "pagar un suplemento",
+      "sin suplemento"
+     ],
+     "purple": [
+      "shtesë"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el archivo adjunto",
+      "el suplemento"
+     ]
+    },
+    {
+     "blue": [
+      "El descuento",
+      "el suplemento"
+     ]
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,10584 @@
+[
+ {
+  "id": "a1:0",
+  "level": "A1",
+  "es": "la manzana",
+  "type": "POLY",
+  "translation": "Apel • Heiserblock",
+  "forms": [
+   "manzana",
+   "manzanas"
+  ],
+  "explanation": [
+   "Haaptiddi: manzana ass d'Fruucht Apel, an der Stad awer en Heiserblock — eng Grupp Haiser, déi op alle Säite vu Stroossen ëmgi sinn.",
+   "D'Bedeitung erkenns du um Saz: comer una manzana — en Apel iessen, dar la vuelta a la manzana — ëm den Heiserblock goen.",
+   "D'Méizuel ass bei deenen zwou Bedeitungen d'selwecht: las manzanas."
+  ],
+  "examples": [
+   {
+    "es": "Me como una manzana cada día.",
+    "lv": "Ech iessen all Dag en Apel."
+   },
+   {
+    "es": "La farmacia está en la misma manzana.",
+    "lv": "D'Apdikt ass am selwechten Heiserblock."
+   },
+   {
+    "es": "Estas manzanas son muy dulces.",
+    "lv": "Dës Äppel si ganz séiss."
+   },
+   {
+    "es": "El hotel está a dos manzanas de aquí.",
+    "lv": "Den Hotel ass zwee Heiserbléck vun hei ewech."
+   },
+   {
+    "es": "He dado una vuelta a la manzana con el perro.",
+    "lv": "Ech si mam Hond eng Kéier ëm den Heiserblock gaangen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el manzano",
+    "meaning": "Apelbam",
+    "example": "Hay un manzano en el jardín. – Am Gaart steet en Apelbam."
+   },
+   {
+    "word": "la pera",
+    "meaning": "Bir",
+    "example": "Esta pera está muy dura. – Dës Bir ass ganz haart."
+   },
+   {
+    "word": "el barrio",
+    "meaning": "Quartier (Deel vun enger Stad)",
+    "example": "Vivimos en un barrio tranquilo. – Mir wunnen an engem rouege Quartier."
+   }
+  ],
+  "tip": [
+   "Wann et am Saz ëm Iessen, Goût oder Faarf geet, ass et en Apel, wann et ëm eng Strooss, en Haus oder eng Distanz geet, en Heiserblock.",
+   "Wann een dir de Wee erkläert, heescht a dos manzanas „zwee Heiserbléck ewech“."
+  ],
+  "important": [
+   "De Bam ass net la manzana: Den Apelbam ass el manzano, a männlech.",
+   "E ganze Quartier vun enger Stad ass el barrio, net la manzana."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "manzana"
+     ],
+     "purple": [
+      "Apel",
+      "Heiserblock"
+     ]
+    },
+    {
+     "blue": [
+      "comer una manzana",
+      "dar la vuelta a la manzana"
+     ],
+     "purple": [
+      "Apel",
+      "Heiserblock"
+     ]
+    },
+    {
+     "blue": [
+      "las manzanas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "manzana"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Apel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manzana"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Heiserblock"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manzanas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Äppel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manzanas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Heiserbléck"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manzana"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Heiserblock"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el manzano"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Apelbam"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pera"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Bir"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el barrio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Quartier"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "Apel",
+      "Heiserblock"
+     ]
+    },
+    {
+     "blue": [
+      "a dos manzanas"
+     ],
+     "purple": [
+      "Heiserbléck"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la manzana",
+      "el manzano"
+     ]
+    },
+    {
+     "blue": [
+      "el barrio",
+      "la manzana"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:9",
+  "level": "A1",
+  "es": "todo",
+  "type": "POLY",
+  "translation": "Alles, ganz • All (Dag, Méindeg …)",
+  "forms": [
+   "todo",
+   "toda",
+   "todos",
+   "todas"
+  ],
+  "explanation": [
+   "Haaptiddi: todo heescht alles, mee mat engem Wuert fir eng Zäit an der Méizuel iwwersetzt een et mat all: todos los días — all Dag.",
+   "D'Wuert riicht sech nom Substantiv: todo el pan, toda la casa, todos los libros, todas las mesas.",
+   "Ouni Substantiv ass todo alles, todos awer all d'Leit."
+  ],
+  "examples": [
+   {
+    "es": "Todo está listo.",
+    "lv": "Alles ass prett."
+   },
+   {
+    "es": "Voy al gimnasio todos los lunes.",
+    "lv": "Ech ginn all Méindeg an de Fitnessstudio."
+   },
+   {
+    "es": "Toda la familia está aquí.",
+    "lv": "Déi ganz Famill ass hei."
+   },
+   {
+    "es": "Mi padre lee el periódico todas las mañanas.",
+    "lv": "Mäi Papp liest all Moien d'Zeitung."
+   },
+   {
+    "es": "Todos quieren ir a la playa.",
+    "lv": "Si wëllen all op d'Plage goen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cada",
+    "meaning": "all (eenzelen)",
+    "example": "Cada niño tiene un libro. – All Kand huet e Buch."
+   },
+   {
+    "word": "nada",
+    "meaning": "näischt",
+    "example": "No hay nada en la nevera. – Am Frigo ass näischt."
+   },
+   {
+    "word": "algo",
+    "meaning": "eppes",
+    "example": "¿Quieres comer algo? – Wëlls du eppes iessen?"
+   }
+  ],
+  "tip": [
+   "Bei Wierder fir eng Zäit an der Méizuel denk un all: todos los años — all Joer. An der Eenzuel denk u ganz: todo el año — dat ganzt Joer.",
+   "Den Ausdrock todo el mundo heescht „all d'Leit“, an d'Verb duerno steet an der Eenzuel: Todo el mundo lo sabe. — All d'Leit wëssen et."
+  ],
+  "important": [
+   "Tëscht todo an dem Substantiv steet normalerweis en Artikel: todos los días, net „todos días“.",
+   "Verwiessel todo el día (de ganzen Dag, vu moies bis owes) net mat todos los días (all Dag)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "todo",
+      "todos los días"
+     ],
+     "purple": [
+      "alles",
+      "all"
+     ]
+    },
+    {
+     "blue": [
+      "todo el pan",
+      "toda la casa",
+      "todos los libros",
+      "todas las mesas"
+     ]
+    },
+    {
+     "blue": [
+      "todo",
+      "todos"
+     ],
+     "purple": [
+      "alles",
+      "all"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Todo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Alles"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "todos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "all"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Toda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ganz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "todas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "all"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Todos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "all"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "cada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "all"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "nada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "näischt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "algo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "eppes"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "todos los años",
+      "todo el año"
+     ],
+     "purple": [
+      "all",
+      "ganz",
+      "ganzt"
+     ]
+    },
+    {
+     "blue": [
+      "todo el mundo",
+      "Todo el mundo lo sabe."
+     ],
+     "purple": [
+      "all",
+      "All"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "todo",
+      "todos los días"
+     ]
+    },
+    {
+     "blue": [
+      "todo el día",
+      "todos los días"
+     ],
+     "purple": [
+      "all"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:22",
+  "level": "A1",
+  "es": "respetar",
+  "type": "POLY",
+  "translation": "Respektéieren • Anhalen",
+  "forms": [
+   "respetar",
+   "respeta",
+   "respetan",
+   "respetamos",
+   "respeto"
+  ],
+  "explanation": [
+   "Haaptiddi: Wann et ëm e Mënsch geet, heescht respetar respektéieren, wann et ëm Reegele geet, anhalen.",
+   "D'Bedeitung erkenns du um Objet: respetar a los padres — d'Elteren respektéieren, respetar las normas — d'Reegelen anhalen.",
+   "D'Verb ass reegelméisseg: respeto, respetas, respeta."
+  ],
+  "examples": [
+   {
+    "es": "Los alumnos respetan a su profesora.",
+    "lv": "D'Schüler respektéieren hir Léierin."
+   },
+   {
+    "es": "Hay que respetar las normas.",
+    "lv": "Et muss een d'Reegelen anhalen."
+   },
+   {
+    "es": "Mi hermano no respeta los semáforos.",
+    "lv": "Mäi Brudder hält sech net un d'Verkéiersluuchten."
+   },
+   {
+    "es": "Respeto mucho a mi jefa.",
+    "lv": "Ech respektéiere meng Chefin ganz vill."
+   },
+   {
+    "es": "Respetamos el silencio en la biblioteca.",
+    "lv": "An der Bibliothéik hale mir d'Rou an."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cumplir",
+    "meaning": "erfëllen; halen",
+    "example": "Siempre cumple sus promesas. – Hien hält ëmmer seng Verspriechen."
+   },
+   {
+    "word": "admirar",
+    "meaning": "bewonneren",
+    "example": "Admiro a los médicos. – Ech bewonneren d'Dokteren."
+   },
+   {
+    "word": "obedecer",
+    "meaning": "follegen",
+    "example": "El perro obedece a su dueño. – Den Hond follegt sengem Meeschter."
+   }
+  ],
+  "tip": [
+   "D'Präpositioun a hëlleft: respetar a alguien heescht meeschtens, e Mënsch respektéieren.",
+   "Bei de Wierder las normas, la ley (Gesetz) an el turno (Rei, Tour) heescht respetar anhalen."
+  ],
+  "important": [
+   "Virun engem Wuert fir eng Persoun vergiess d'Präpositioun a net: Respeto a mi abuelo, net „Respeto mi abuelo“.",
+   "El respeto ass och e Substantiv, „Respekt“: con respeto — mat Respekt."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "respetar"
+     ],
+     "purple": [
+      "respektéieren",
+      "anhalen"
+     ]
+    },
+    {
+     "blue": [
+      "respetar a los padres",
+      "respetar las normas"
+     ],
+     "purple": [
+      "respektéieren",
+      "anhalen"
+     ]
+    },
+    {
+     "blue": [
+      "respeto",
+      "respetas",
+      "respeta"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "respetan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "respektéieren"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "respetar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "anhalen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "respeta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hält",
+       "un"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Respeto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "respektéiere"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Respetamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hale",
+       "an"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "cumplir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "erfëllen",
+       "halen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "admirar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bewonneren"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "obedecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "follegen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a",
+      "respetar a alguien"
+     ],
+     "purple": [
+      "respektéieren"
+     ]
+    },
+    {
+     "blue": [
+      "las normas",
+      "la ley",
+      "el turno",
+      "respetar"
+     ],
+     "purple": [
+      "anhalen"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "a",
+      "Respeto a mi abuelo"
+     ]
+    },
+    {
+     "blue": [
+      "El respeto",
+      "con respeto"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:22",
+  "level": "A1",
+  "es": "observar",
+  "type": "POLY",
+  "translation": "Observéieren • Bemierken • Anhalen",
+  "forms": [
+   "observar",
+   "observa",
+   "observo",
+   "observamos",
+   "observado"
+  ],
+  "explanation": [
+   "Haaptiddi: observar heescht, eppes opmierksam observéieren, awer och, beim Kucken eppes bemierken.",
+   "An der offizieller Sprooch heescht observar las normas d'Reegelen anhalen.",
+   "Wann no observar e que steet, heescht et meeschtens bemierken: He observado que… — Ech hu bemierkt, datt…"
+  ],
+  "examples": [
+   {
+    "es": "El gato observa a los pájaros.",
+    "lv": "D'Kaz observéiert d'Vullen."
+   },
+   {
+    "es": "Por la noche observamos las estrellas.",
+    "lv": "Nuets observéiere mir d'Stären."
+   },
+   {
+    "es": "He observado que comes poco.",
+    "lv": "Ech hu bemierkt, datt s du wéineg ëss."
+   },
+   {
+    "es": "Desde aquí observo toda la calle.",
+    "lv": "Vun hei aus observéieren ech déi ganz Strooss."
+   },
+   {
+    "es": "Todos deben observar las normas del museo.",
+    "lv": "Jidderee muss d'Reegele vum Musée anhalen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "mirar",
+    "meaning": "kucken",
+    "example": "Mira esta foto. – Kuck dës Foto."
+   },
+   {
+    "word": "ver",
+    "meaning": "gesinn",
+    "example": "No veo nada sin gafas. – Ouni Brëll gesinn ech näischt."
+   },
+   {
+    "word": "notar",
+    "meaning": "mierken; spieren",
+    "example": "¿Notas la diferencia? – Mierks du den Ënnerscheed?"
+   }
+  ],
+  "tip": [
+   "Wann ee laang an opmierksam kuckt, ass et observéieren, wann een op eemol eppes gesäit oder versteet, bemierken.",
+   "Bei de Wierder las normas an las reglas denk un anhalen."
+  ],
+  "important": [
+   "Am Alldag seet ee bei Reegele méi dacks respetar oder cumplir. Observar kléngt an dëser Bedeitung offiziell.",
+   "D'Tëlee gëtt net „observéiert“: Tëlee kucken heescht ver la televisión, net „observar la televisión“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "observar"
+     ],
+     "purple": [
+      "observéieren",
+      "bemierken"
+     ]
+    },
+    {
+     "blue": [
+      "observar las normas"
+     ],
+     "purple": [
+      "anhalen"
+     ]
+    },
+    {
+     "blue": [
+      "observar",
+      "que",
+      "He observado que…"
+     ],
+     "purple": [
+      "bemierken",
+      "bemierkt"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "observa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "observéiert"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "observamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "observéiere"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "observado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bemierkt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "observo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "observéieren"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "observar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "anhalen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "mirar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kucken"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ver"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gesinn"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "notar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mierken",
+       "spieren"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "observéieren",
+      "bemierken"
+     ]
+    },
+    {
+     "blue": [
+      "las normas",
+      "las reglas"
+     ],
+     "purple": [
+      "anhalen"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "respetar",
+      "cumplir",
+      "Observar"
+     ]
+    },
+    {
+     "blue": [
+      "ver la televisión"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:23",
+  "level": "A1",
+  "es": "la dirección",
+  "type": "POLY",
+  "translation": "Adress • Richtung • Direktioun",
+  "forms": [
+   "dirección",
+   "direcciones"
+  ],
+  "explanation": [
+   "Haaptiddi: dirección ass d'Adress, wou ee wunnt, d'Richtung, an déi ee fiert, an d'Direktioun vun enger Firma oder Schoul.",
+   "D'Bedeitung erkenns du um Saz: escribir la dirección — d'Adress schreiwen, en dirección a Madrid — a Richtung Madrid, hablar con la dirección — mat der Direktioun schwätzen.",
+   "An der Méizuel fält den Accent ewech: la dirección, las direcciones."
+  ],
+  "examples": [
+   {
+    "es": "¿Me das tu dirección?",
+    "lv": "Gëss du mir deng Adress?"
+   },
+   {
+    "es": "El tren va en dirección a Sevilla.",
+    "lv": "Den Zuch fiert a Richtung Sevilla."
+   },
+   {
+    "es": "La dirección de la escuela ha cambiado el horario.",
+    "lv": "D'Direktioun vun der Schoul huet de Stonneplang geännert."
+   },
+   {
+    "es": "Vas en la dirección equivocada.",
+    "lv": "Du gees an déi falsch Richtung."
+   },
+   {
+    "es": "He apuntado las dos direcciones.",
+    "lv": "Ech hu béid Adressen opgeschriwwen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la calle",
+    "meaning": "Strooss",
+    "example": "Mi calle es muy corta. – Meng Strooss ass ganz kuerz."
+   },
+   {
+    "word": "el director",
+    "meaning": "Direkter; Chef",
+    "example": "El director llega a las ocho. – Den Direkter kënnt um aacht Auer."
+   },
+   {
+    "word": "el sentido",
+    "meaning": "Richtung; Sënn",
+    "example": "Es una calle de sentido único. – Dat ass eng Strooss mat Sens unique."
+   }
+  ],
+  "tip": [
+   "Op engem Enveloppe an op engem Formulaire ass dirección d'Adress, um Wee d'Richtung, an der Schoul oder an der Firma d'Direktioun.",
+   "D'E-Mail-Adress ass la dirección de correo electrónico."
+  ],
+  "important": [
+   "D'Wuert ass weiblech: la dirección, net „el dirección“.",
+   "Eng Strooss mat Sens unique kann och calle de dirección única heeschen: Mat enger Adress huet dat näischt ze dinn."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "dirección"
+     ],
+     "purple": [
+      "Adress",
+      "Richtung",
+      "Direktioun"
+     ]
+    },
+    {
+     "blue": [
+      "escribir la dirección",
+      "en dirección a Madrid",
+      "hablar con la dirección"
+     ],
+     "purple": [
+      "Adress",
+      "Richtung",
+      "Direktioun"
+     ]
+    },
+    {
+     "blue": [
+      "la dirección",
+      "las direcciones"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "dirección"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Adress"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dirección"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Richtung"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dirección"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Direktioun"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dirección"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Richtung"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "direcciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Adressen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la calle"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Strooss"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el director"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Direkter",
+       "Chef"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el sentido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Richtung",
+       "Sënn"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "dirección"
+     ],
+     "purple": [
+      "Adress",
+      "Richtung",
+      "Direktioun"
+     ]
+    },
+    {
+     "blue": [
+      "la dirección de correo electrónico"
+     ],
+     "purple": [
+      "Adress"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la dirección"
+     ]
+    },
+    {
+     "blue": [
+      "calle de dirección única"
+     ],
+     "purple": [
+      "Adress"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:24",
+  "level": "A1",
+  "es": "el mono",
+  "type": "POLY",
+  "translation": "Af • Overall • Séiss",
+  "forms": [
+   "mono",
+   "monos",
+   "mona"
+  ],
+  "explanation": [
+   "Haaptiddi: el mono ass en Af, op der Aarbecht awer en Overall — Box an Uewerdeel an engem Stéck.",
+   "Ouni Artikel ass mono en Adjektiv aus der Ëmgangssprooch, séiss: ¡Qué mono! — Wéi séiss!",
+   "D'Adjektiv riicht sech nom Substantiv: un gatito mono, una niña mona."
+  ],
+  "examples": [
+   {
+    "es": "El mono come un plátano.",
+    "lv": "Den Af ësst eng Banann."
+   },
+   {
+    "es": "El mecánico lleva un mono azul.",
+    "lv": "De Mecanicien huet e bloen Overall un."
+   },
+   {
+    "es": "¡Qué mono es tu perrito!",
+    "lv": "Wéi séiss däin Hondchen ass!"
+   },
+   {
+    "es": "Los monos saltan de árbol en árbol.",
+    "lv": "D'Afe sprange vu Bam zu Bam."
+   },
+   {
+    "es": "Tu habitación es muy mona.",
+    "lv": "Däin Zëmmer ass ganz séiss."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "guapo",
+    "meaning": "schéin (vun enger Persoun)",
+    "example": "Tu hermano es muy guapo. – Däi Brudder gesäit ganz gutt aus."
+   },
+   {
+    "word": "bonito",
+    "meaning": "schéin; léif",
+    "example": "Es un pueblo muy bonito. – Dat ass e ganz schéint Duerf."
+   },
+   {
+    "word": "los vaqueros",
+    "meaning": "Jeans",
+    "example": "Estos vaqueros son nuevos. – Dës Jeans ass nei."
+   }
+  ],
+  "tip": [
+   "Am Zoo ass mono en Af, am Atelier en Overall, no qué oder muy heescht et séiss.",
+   "Mono fir séiss seet ee meeschtens bei Kanner, Déieren, Kleeder a klenge, schéine Saachen."
+  ],
+  "important": [
+   "Fir en erwuessene Mënsch, dee gutt ausgesäit, seet een, wann ee serieux schwätzt, guapo oder guapa, net mono.",
+   "Mat ser an dem Artikel un ännert sech de Saz: Es un mono — dat ass en Af, Es mono awer — hien ass séiss."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el mono"
+     ],
+     "purple": [
+      "Af",
+      "Overall"
+     ]
+    },
+    {
+     "blue": [
+      "mono",
+      "¡Qué mono!"
+     ],
+     "purple": [
+      "séiss"
+     ]
+    },
+    {
+     "blue": [
+      "un gatito mono",
+      "una niña mona"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "mono"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Af"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mono"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Overall"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mono"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "séiss"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "monos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Afe"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mona"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "séiss"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "guapo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "schéin"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "bonito"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "schéin",
+       "léif"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "los vaqueros"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Jeans"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mono",
+      "qué",
+      "muy"
+     ],
+     "purple": [
+      "Af",
+      "Overall",
+      "séiss"
+     ]
+    },
+    {
+     "blue": [
+      "Mono"
+     ],
+     "purple": [
+      "séiss"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "guapo",
+      "guapa",
+      "mono"
+     ]
+    },
+    {
+     "blue": [
+      "ser",
+      "un",
+      "Es un mono",
+      "Es mono"
+     ],
+     "purple": [
+      "Af",
+      "séiss"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:31",
+  "level": "A1",
+  "es": "parar",
+  "type": "POLY",
+  "translation": "Stoppen • Stoe bleiwen • Ophalen",
+  "forms": [
+   "parar",
+   "para",
+   "paró",
+   "parado"
+  ],
+  "explanation": [
+   "Haaptiddi: parar heescht, selwer stoe bleiwen oder eppes anescht stoppen.",
+   "Zesumme mat de an engem Verb heescht et ophalen: parar de comer — ophale mat iessen.",
+   "D'Verb ass reegelméisseg: paro, paras, para."
+  ],
+  "examples": [
+   {
+    "es": "El autobús para delante del colegio.",
+    "lv": "De Bus bleift virun der Schoul stoen."
+   },
+   {
+    "es": "¿Puedes parar el coche aquí?",
+    "lv": "Kanns du den Auto hei stoppen?"
+   },
+   {
+    "es": "Ha parado de llover.",
+    "lv": "Et huet opgehale mat reenen."
+   },
+   {
+    "es": "El bebé no para de llorar.",
+    "lv": "De Puppelche hält net op mat kräischen."
+   },
+   {
+    "es": "El árbitro paró el partido.",
+    "lv": "Den Arbitter huet de Match gestoppt."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dejar de",
+    "meaning": "ophalen (mat eppes)",
+    "example": "Quiero dejar de fumar. – Ech wëll ophale mat fëmmen."
+   },
+   {
+    "word": "terminar",
+    "meaning": "fäerdeg maachen; ophalen",
+    "example": "La clase termina a las dos. – De Cours hält um zwou Auer op."
+   },
+   {
+    "word": "quedarse",
+    "meaning": "bleiwen",
+    "example": "Hoy me quedo en casa. – Haut bleiwen ech doheem."
+   }
+  ],
+  "tip": [
+   "Fro dech: Gëtt et en Objet? Para el coche — hie stoppt den Auto. Ouni Objet: El coche para — den Auto bleift stoen.",
+   "Den Ausdrock sin parar heescht „ouni Paus“: Habla sin parar. — Hie schwätzt ouni Paus."
+  ],
+  "important": [
+   "D'Form para gesäit aus wéi d'Präpositioun para (fir). D'Verb weist am Saz eng Handlung: El tren para aquí. — Den Zuch bleift hei stoen.",
+   "Virun engem Verb brauch een de: parar de hablar, net „parar hablar“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "parar"
+     ],
+     "purple": [
+      "stoe bleiwen",
+      "stoppen"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "parar de comer"
+     ],
+     "purple": [
+      "ophalen",
+      "ophale"
+     ]
+    },
+    {
+     "blue": [
+      "paro",
+      "paras",
+      "para"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "para"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bleift",
+       "stoen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "parar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stoppen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "parado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "opgehale"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "para"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hält",
+       "op"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "paró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gestoppt"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dejar de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ophalen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "terminar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fäerdeg maachen",
+       "ophalen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "quedarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bleiwen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Para el coche",
+      "El coche para"
+     ],
+     "purple": [
+      "stoppt",
+      "bleift stoen"
+     ]
+    },
+    {
+     "blue": [
+      "sin parar",
+      "Habla sin parar."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "para",
+      "El tren para aquí."
+     ],
+     "purple": [
+      "bleift",
+      "stoen"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "parar de hablar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:39",
+  "level": "A1",
+  "es": "la naranja",
+  "type": "POLY",
+  "translation": "Orange (Fruucht) • Orange (Faarf)",
+  "forms": [
+   "naranja",
+   "naranjas"
+  ],
+  "explanation": [
+   "Haaptiddi: la naranja ass d'Fruucht Orange, no engem Substantiv awer ass naranja d'Faarf orange.",
+   "D'Faarfwuert ännert sech net nom Geschlecht: un coche naranja, una camisa naranja, net „naranjo“.",
+   "D'Faarf selwer als Substantiv ass männlech: el naranja — d'Faarf Orange."
+  ],
+  "examples": [
+   {
+    "es": "Esta naranja tiene mucho zumo.",
+    "lv": "Dës Orange huet vill Jus."
+   },
+   {
+    "es": "Llevas una camiseta naranja.",
+    "lv": "Du hues en orangen T-Shirt un."
+   },
+   {
+    "es": "Compra un kilo de naranjas.",
+    "lv": "Kaf ee Kilo Orangen."
+   },
+   {
+    "es": "El gato naranja es de mi vecina.",
+    "lv": "Déi orange Kaz gehéiert menger Nopesch."
+   },
+   {
+    "es": "¿Quieres un zumo de naranja?",
+    "lv": "Wëlls du en Orangëjus?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el limón",
+    "meaning": "Zitroun",
+    "example": "Pon un poco de limón en el té. – Maach e bëssen Zitroun an den Téi."
+   },
+   {
+    "word": "la mandarina",
+    "meaning": "Mandarinn",
+    "example": "Las mandarinas son fáciles de pelar. – Mandarinne si liicht ze schielen."
+   },
+   {
+    "word": "el naranjo",
+    "meaning": "Orangëbam",
+    "example": "Hay naranjos en la plaza. – Op der Plaz stinn Orangëbeem."
+   }
+  ],
+  "tip": [
+   "Mat la oder una virdrun ass et d'Fruucht Orange, no engem anere Substantiv d'Faarf orange.",
+   "Mi media naranja ass wuertwiertlech „meng hallef Orange“. Sou nennt een am Spaass de Mënsch, deen ee gär huet."
+  ],
+  "important": [
+   "„En oranget Hiem“ ass una camisa naranja: D'Faarf steet nom Substantiv. D'Wuert la naranjada ass e Gedrénks.",
+   "De Bam ass el naranjo, d'Fruucht awer la naranja."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la naranja",
+      "naranja"
+     ],
+     "purple": [
+      "Orange",
+      "orange"
+     ]
+    },
+    {
+     "blue": [
+      "un coche naranja",
+      "una camisa naranja"
+     ]
+    },
+    {
+     "blue": [
+      "el naranja"
+     ],
+     "purple": [
+      "Orange"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "naranja"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Orange"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "naranja"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "orangen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "naranjas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Orangen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "naranja"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "orange"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "naranja"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Orangëjus"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el limón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Zitroun"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la mandarina"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Mandarinn"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el naranjo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Orangëbam"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "la",
+      "una"
+     ],
+     "purple": [
+      "Orange",
+      "orange"
+     ]
+    },
+    {
+     "blue": [
+      "Mi media naranja"
+     ],
+     "purple": [
+      "Orange"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "una camisa naranja",
+      "la naranjada"
+     ],
+     "purple": [
+      "oranget"
+     ]
+    },
+    {
+     "blue": [
+      "el naranjo",
+      "la naranja"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:69",
+  "level": "A1",
+  "es": "pronto",
+  "type": "POLY",
+  "translation": "Geschwënn • Fréi",
+  "forms": [
+   "pronto"
+  ],
+  "explanation": [
+   "Haaptiddi: pronto heescht geschwënn, bei der Zäit vum Dag oder vum Joer awer fréi.",
+   "Zesumme mat levantarse (opstoen), acostarse (schlofe goen) oder muy heescht et dacks fréi.",
+   "Hei ass pronto en Adverb, dofir ännert d'Form net."
+  ],
+  "examples": [
+   {
+    "es": "Vuelvo pronto.",
+    "lv": "Ech komme geschwënn erëm."
+   },
+   {
+    "es": "Mañana me levanto pronto.",
+    "lv": "Muer stinn ech fréi op."
+   },
+   {
+    "es": "Pronto llegará el verano.",
+    "lv": "Geschwënn ass et Summer."
+   },
+   {
+    "es": "Es muy pronto para cenar.",
+    "lv": "Et ass nach ganz fréi, fir z'Owend ze iessen."
+   },
+   {
+    "es": "Mejórate pronto.",
+    "lv": "Gëff geschwënn erëm gesond!"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "temprano",
+    "meaning": "fréi",
+    "example": "Los domingos no me levanto temprano. – Sonndes stinn ech net fréi op."
+   },
+   {
+    "word": "tarde",
+    "meaning": "spéit",
+    "example": "Ya es tarde. – Et ass scho spéit."
+   },
+   {
+    "word": "luego",
+    "meaning": "duerno; méi spéit",
+    "example": "Primero comemos y luego salimos. – Fir d'éischt iesse mir an duerno gi mir eraus."
+   }
+  ],
+  "tip": [
+   "Wann s du tarde (spéit) als Géigendeel huele kanns, heescht pronto fréi. Wann s du frees „Wéini geschitt dat?“, heescht et geschwënn.",
+   "Léier den Äddi ¡Hasta pronto! — Bis geschwënn!"
+  ],
+  "important": [
+   "De pronto heescht weder geschwënn nach fréi: Et heescht „op eemol“.",
+   "Fir „fréi moies“ kann een a Spuenie souwuel pronto wéi temprano soen; dat zweet Wuert heescht ni geschwënn."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pronto"
+     ],
+     "purple": [
+      "geschwënn",
+      "fréi"
+     ]
+    },
+    {
+     "blue": [
+      "levantarse",
+      "acostarse",
+      "muy"
+     ],
+     "purple": [
+      "fréi"
+     ]
+    },
+    {
+     "blue": [
+      "pronto"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pronto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "geschwënn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pronto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fréi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Pronto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Geschwënn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pronto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fréi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pronto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "geschwënn"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "temprano"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fréi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tarde"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "spéit"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "luego"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "duerno",
+       "méi spéit"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tarde",
+      "pronto"
+     ],
+     "purple": [
+      "fréi",
+      "geschwënn"
+     ]
+    },
+    {
+     "blue": [
+      "¡Hasta pronto!"
+     ],
+     "purple": [
+      "geschwënn"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "De pronto"
+     ],
+     "purple": [
+      "geschwënn",
+      "fréi"
+     ]
+    },
+    {
+     "blue": [
+      "pronto",
+      "temprano"
+     ],
+     "purple": [
+      "fréi",
+      "geschwënn"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:92",
+  "level": "A1",
+  "es": "poco",
+  "type": "POLY",
+  "translation": "Wéineg • E bëssen",
+  "forms": [
+   "poco",
+   "poca",
+   "pocos",
+   "pocas"
+  ],
+  "explanation": [
+   "Haaptiddi: poco ouni Artikel heescht wéineg, un poco awer e bëssen.",
+   "Den Ënnerscheed ass wichteg: Tengo poco dinero — ech hu wéineg Suen (et geet net duer), Tengo un poco de dinero — ech hunn e bësse Suen (eppes ass do).",
+   "Virun engem Substantiv riicht sech poco dono: poco tiempo, poca agua, pocos libros, pocas personas."
+  ],
+  "examples": [
+   {
+    "es": "Mi abuela duerme poco.",
+    "lv": "Meng Boma schléift wéineg."
+   },
+   {
+    "es": "Hablo un poco de español.",
+    "lv": "Ech schwätzen e bësse Spuenesch."
+   },
+   {
+    "es": "Hay poca gente en el cine.",
+    "lv": "Am Kino si wéineg Leit."
+   },
+   {
+    "es": "Espera un poco, por favor.",
+    "lv": "Waart wannechgelift e bëssen."
+   },
+   {
+    "es": "Tenemos pocos huevos.",
+    "lv": "Mir hu wéineg Eeër."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "mucho",
+    "meaning": "vill",
+    "example": "Bebo mucho café. – Ech drénke vill Kaffi."
+   },
+   {
+    "word": "algo",
+    "meaning": "eppes; e bëssen",
+    "example": "Estoy algo cansada. – Ech sinn e bësse midd."
+   },
+   {
+    "word": "bastante",
+    "meaning": "genuch; zimmlech",
+    "example": "Ya tenemos bastante pan. – Mir hu scho genuch Brout."
+   }
+  ],
+  "tip": [
+   "Kuck, ob un virdru steet. Mat un heescht et e bëssen, ouni un wéineg.",
+   "Den Ausdrock poco a poco heescht „lues a lues“."
+  ],
+  "important": [
+   "Virun engem Substantiv so un poco de: un poco de sal, net „un poco sal“.",
+   "Un poco ännert sech an dësem Ausdrock net: un poco de agua, net „una poca de agua“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "poco",
+      "un poco"
+     ],
+     "purple": [
+      "wéineg",
+      "e bëssen"
+     ]
+    },
+    {
+     "blue": [
+      "Tengo poco dinero",
+      "Tengo un poco de dinero"
+     ],
+     "purple": [
+      "wéineg",
+      "e bësse"
+     ]
+    },
+    {
+     "blue": [
+      "poco",
+      "poco tiempo",
+      "poca agua",
+      "pocos libros",
+      "pocas personas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "poco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "wéineg"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "poco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "e bësse"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "poca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "wéineg"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "poco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "e bëssen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pocos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "wéineg"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "mucho"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vill"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "algo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "eppes",
+       "e bëssen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "bastante"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "genuch",
+       "zimmlech"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "un"
+     ],
+     "purple": [
+      "e bëssen",
+      "wéineg"
+     ]
+    },
+    {
+     "blue": [
+      "poco a poco"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "un poco de",
+      "un poco de sal"
+     ]
+    },
+    {
+     "blue": [
+      "Un poco",
+      "un poco de agua"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:99",
+  "level": "A1",
+  "es": "la hoja",
+  "type": "POLY",
+  "translation": "Blat • Schneid",
+  "forms": [
+   "hoja",
+   "hojas"
+  ],
+  "explanation": [
+   "Haaptiddi: hoja ass e Blat vun engem Bam an och e Blat Pabeier.",
+   "Bei engem Messer oder Raséierer ass hoja d'Schneid: la hoja del cuchillo — d'Schneid vum Messer.",
+   "Fir datt et kloer ass, seet een una hoja de papel — e Blat Pabeier, una hoja de afeitar — d'Schneid vun engem Raséierer."
+  ],
+  "examples": [
+   {
+    "es": "En noviembre los árboles ya no tienen hojas.",
+    "lv": "Am November hunn d'Beem keng Blieder méi."
+   },
+   {
+    "es": "¿Me das una hoja de papel?",
+    "lv": "Gëss du mir e Blat Pabeier?"
+   },
+   {
+    "es": "La hoja del cuchillo está sucia.",
+    "lv": "D'Schneid vum Messer ass knaschteg."
+   },
+   {
+    "es": "Escribe tu nombre en esta hoja.",
+    "lv": "Schreif däin Numm op dëst Blat."
+   },
+   {
+    "es": "Necesito hojas de afeitar nuevas.",
+    "lv": "Ech brauch nei Schneide fir de Raséierer."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la página",
+    "meaning": "Säit",
+    "example": "Abre el libro por la página diez. – Maach d'Buch op der Säit zéng op."
+   },
+   {
+    "word": "el papel",
+    "meaning": "Pabeier",
+    "example": "Este papel es muy fino. – Dëse Pabeier ass ganz dënn."
+   },
+   {
+    "word": "la flor",
+    "meaning": "Blumm; Bléi",
+    "example": "La flor es blanca. – D'Blumm ass wäiss."
+   }
+  ],
+  "tip": [
+   "Och op Lëtzebuergesch passt „Blat“ souwuel fir de Bam wéi fir de Pabeier, dofir muss du dir nëmmen d'Schneid mierken.",
+   "Wann cuchillo, espada (Schwäert) oder afeitar (raséieren) dobäi steet, ass et d'Schneid."
+  ],
+  "important": [
+   "Eng Säit mat enger Nummer am Buch ass la página, net la hoja. Ee Blat huet zwou Säiten.",
+   "De Buschtaf h héiert een net. Verwiessel hoja net mat ojo, dat ass d'A."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hoja"
+     ],
+     "purple": [
+      "Blat"
+     ]
+    },
+    {
+     "blue": [
+      "hoja",
+      "la hoja del cuchillo"
+     ],
+     "purple": [
+      "Schneid"
+     ]
+    },
+    {
+     "blue": [
+      "una hoja de papel",
+      "una hoja de afeitar"
+     ],
+     "purple": [
+      "Blat",
+      "Schneid"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "hojas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Blieder"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hoja"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Blat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hoja"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Schneid"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hoja"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Blat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hojas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Schneide"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la página"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Säit"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el papel"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Pabeier"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la flor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Blumm",
+       "Bléi"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "Blat",
+      "Schneid"
+     ]
+    },
+    {
+     "blue": [
+      "cuchillo",
+      "espada",
+      "afeitar"
+     ],
+     "purple": [
+      "Schneid"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la página",
+      "la hoja"
+     ],
+     "purple": [
+      "Blat"
+     ]
+    },
+    {
+     "blue": [
+      "h",
+      "hoja",
+      "ojo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:117",
+  "level": "A1",
+  "es": "la letra",
+  "type": "POLY",
+  "translation": "Buschtaf • Schrëft • Text (vun engem Lidd)",
+  "forms": [
+   "letra",
+   "letras"
+  ],
+  "explanation": [
+   "Haaptiddi: letra ass e Buschtaf, awer och d'Schrëft vun engem Mënsch.",
+   "An der Musek ass la letra den Text: la letra de la canción.",
+   "Vun der Schrëft schwätzt ee meeschtens an der Eenzuel: Tienes una letra bonita. — Du hues eng schéi Schrëft."
+  ],
+  "examples": [
+   {
+    "es": "Mi nombre tiene cuatro letras.",
+    "lv": "Mäin Numm huet véier Buschtawen."
+   },
+   {
+    "es": "No entiendo la letra del médico.",
+    "lv": "Ech verstinn d'Schrëft vum Dokter net."
+   },
+   {
+    "es": "Me gusta la música, pero no la letra.",
+    "lv": "D'Musek gefält mir, den Text awer net."
+   },
+   {
+    "es": "¿Con qué letra empieza tu apellido?",
+    "lv": "Mat wéi engem Buschtaf fänkt däi Familljennumm un?"
+   },
+   {
+    "es": "¿Te sabes la letra de esta canción?",
+    "lv": "Kenns du den Text vun dësem Lidd?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la carta",
+    "meaning": "Bréif",
+    "example": "Le escribo una carta a mi tía. – Ech schreiwe menger Tatta e Bréif."
+   },
+   {
+    "word": "la palabra",
+    "meaning": "Wuert",
+    "example": "No conozco esta palabra. – Ech kennen dëst Wuert net."
+   },
+   {
+    "word": "el texto",
+    "meaning": "Text",
+    "example": "Lee el texto en voz alta. – Lies den Text haart vir."
+   }
+  ],
+  "tip": [
+   "Wann et ëm den Alphabet geet, ass et e Buschtaf, wann et ëm e Lidd geet, den Text, wann et drëm geet, wéi gutt een eppes liese kann, wat een aneren opgeschriwwen huet, d'Schrëft.",
+   "De grousse Buschtaf ass la letra mayúscula, de klengen la letra minúscula."
+  ],
+  "important": [
+   "E Bréif ass net la letra, mee la carta.",
+   "Den Text vun engem Lidd steet an der Eenzuel: la letra, net „las letras“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "letra"
+     ],
+     "purple": [
+      "Buschtaf",
+      "Schrëft"
+     ]
+    },
+    {
+     "blue": [
+      "la letra",
+      "la letra de la canción"
+     ],
+     "purple": [
+      "Text"
+     ]
+    },
+    {
+     "blue": [
+      "Tienes una letra bonita."
+     ],
+     "purple": [
+      "Schrëft"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "letras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Buschtawen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "letra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Schrëft"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "letra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Text"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "letra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Buschtaf"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "letra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Text"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la carta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Bréif"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la palabra"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Wuert"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el texto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Text"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "Buschtaf",
+      "Text",
+      "Schrëft"
+     ]
+    },
+    {
+     "blue": [
+      "la letra mayúscula",
+      "la letra minúscula"
+     ],
+     "purple": [
+      "Buschtaf"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la letra",
+      "la carta"
+     ]
+    },
+    {
+     "blue": [
+      "la letra"
+     ],
+     "purple": [
+      "Text"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:125",
+  "level": "A1",
+  "es": "la prima",
+  "type": "POLY",
+  "translation": "Cousine • Prime",
+  "forms": [
+   "prima",
+   "primas"
+  ],
+  "explanation": [
+   "Haaptiddi: An der Famill ass la prima d'Cousine, op der Aarbecht a bei der Versécherung awer eng Prime.",
+   "D'Cousine steet meeschtens mat mi, tu, su: mi prima Ana. Bei der Prime stinn dacks cobrar (Sue kréien) a pagar (bezuelen).",
+   "Dat männlecht Wuert el primo ass de Cousin. D'Bedeitung „Prime“ huet et net."
+  ],
+  "examples": [
+   {
+    "es": "Mi prima vive en Barcelona.",
+    "lv": "Meng Cousine wunnt zu Barcelona."
+   },
+   {
+    "es": "Los jugadores cobran una prima si ganan.",
+    "lv": "D'Spiller kréien eng Prime, wa si gewannen."
+   },
+   {
+    "es": "Tengo tres primas y un primo.",
+    "lv": "Ech hunn dräi Cousineën an ee Cousin."
+   },
+   {
+    "es": "La prima del seguro es muy alta.",
+    "lv": "D'Prime vun der Versécherung ass ganz héich."
+   },
+   {
+    "es": "Voy al cine con mi prima.",
+    "lv": "Ech gi mat menger Cousine an de Kino."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el primo",
+    "meaning": "Cousin",
+    "example": "Mi primo tiene diez años. – Mäi Cousin ass zéng Joer al."
+   },
+   {
+    "word": "la hermana",
+    "meaning": "Schwëster",
+    "example": "Mi hermana estudia medicina. – Meng Schwëster studéiert Medezin."
+   },
+   {
+    "word": "el premio",
+    "meaning": "Präis",
+    "example": "Ha ganado un premio. – Si huet e Präis gewonnen."
+   }
+  ],
+  "tip": [
+   "Wann et am Saz ëm en Numm, en Alter oder d'Famill geet, ass et d'Cousine, wann et ëm Suen, Aarbecht oder Versécherung geet, d'Prime.",
+   "D'Méizuel los primos kann nëmmen d'Cousinen oder d'Cousinen an d'Cousineën zesummen heeschen."
+  ],
+  "important": [
+   "E Präis bei engem Concours oder an der Lotterie ass el premio, net la prima.",
+   "Verwiessel prima net mat primera: la primera heescht „déi éischt“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la prima"
+     ],
+     "purple": [
+      "Cousine",
+      "Prime"
+     ]
+    },
+    {
+     "blue": [
+      "mi",
+      "tu",
+      "su",
+      "mi prima Ana",
+      "cobrar",
+      "pagar"
+     ],
+     "purple": [
+      "Cousine",
+      "Prime"
+     ]
+    },
+    {
+     "blue": [
+      "el primo"
+     ],
+     "purple": [
+      "Prime"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "prima"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Cousine"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "prima"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Prime"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "primas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Cousineën"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "prima"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Prime"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "prima"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Cousine"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el primo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Cousin"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la hermana"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Schwëster"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el premio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Präis"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "Cousine",
+      "Prime"
+     ]
+    },
+    {
+     "blue": [
+      "los primos"
+     ],
+     "purple": [
+      "Cousineën"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el premio",
+      "la prima"
+     ]
+    },
+    {
+     "blue": [
+      "prima",
+      "primera",
+      "la primera"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:128",
+  "level": "A1",
+  "es": "entonces",
+  "type": "POLY",
+  "translation": "Dann • Deemools • Also",
+  "forms": [
+   "entonces"
+  ],
+  "explanation": [
+   "Haaptiddi: entonces heescht dann — an deem Moment oder duerno.",
+   "Wann ee vu fréier erzielt, heescht et deemools: Entonces no había internet. — Deemools gouf et keen Internet.",
+   "Um Ufank vum Saz weist et dacks eng Schlussfolgerung, also: Entonces, ¿vienes? — Also, kënns du?"
+  ],
+  "examples": [
+   {
+    "es": "Abrí la puerta y entonces lo vi.",
+    "lv": "Ech hunn d'Dier opgemaach, an dann hunn ech hie gesinn."
+   },
+   {
+    "es": "Entonces yo era muy joven.",
+    "lv": "Deemools war ech ganz jonk."
+   },
+   {
+    "es": "Entonces, ¿no te gusta la idea?",
+    "lv": "Also gefält dir d'Iddi net?"
+   },
+   {
+    "es": "Si llueve, entonces nos quedamos en casa.",
+    "lv": "Wann et reent, da bleiwe mir doheem."
+   },
+   {
+    "es": "Desde entonces no come carne.",
+    "lv": "Zënter deemools ësst si kee Fleesch."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "luego",
+    "meaning": "duerno; méi spéit",
+    "example": "Luego te llamo. – Ech ruffen dech méi spéit un."
+   },
+   {
+    "word": "ahora",
+    "meaning": "elo",
+    "example": "Ahora no puedo hablar. – Elo kann ech net schwätzen."
+   },
+   {
+    "word": "por eso",
+    "meaning": "dofir",
+    "example": "Estaba enfermo, por eso no vine. – Ech war krank, dofir sinn ech net komm."
+   }
+  ],
+  "tip": [
+   "Wann s du dir d'Fro „Wat schléisst een doraus?“ virstelle kanns, heescht entonces also.",
+   "Den Ausdrock en aquel entonces heescht „deemools, zu där Zäit“."
+  ],
+  "important": [
+   "Wann s du just Handlungen hannerteneen opziels, benotz normalerweis luego oder después, an net an all Saz entonces.",
+   "Um Enn vum Wuert steet ëmmer en s: entonces, net „entonce“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "entonces"
+     ],
+     "purple": [
+      "dann"
+     ]
+    },
+    {
+     "blue": [
+      "Entonces no había internet."
+     ],
+     "purple": [
+      "deemools",
+      "Deemools"
+     ]
+    },
+    {
+     "blue": [
+      "Entonces, ¿vienes?"
+     ],
+     "purple": [
+      "also",
+      "Also"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "entonces"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dann"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Entonces"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Deemools"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Entonces"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Also"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entonces"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "da"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entonces"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "deemools"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "luego"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "duerno",
+       "méi spéit"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ahora"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "elo"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "por eso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dofir"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "entonces"
+     ],
+     "purple": [
+      "also"
+     ]
+    },
+    {
+     "blue": [
+      "en aquel entonces"
+     ],
+     "purple": [
+      "deemools"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "luego",
+      "después",
+      "entonces"
+     ]
+    },
+    {
+     "blue": [
+      "s",
+      "entonces"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:161",
+  "level": "A1",
+  "es": "el fin",
+  "type": "POLY",
+  "translation": "Enn • Zweck",
+  "forms": [
+   "fin",
+   "fines"
+  ],
+  "explanation": [
+   "Haaptiddi: fin ass d'Enn, an der méi formeller Sprooch awer och den Zweck, fir deen een eppes mécht.",
+   "Déi heefegst Verbindung ass el fin de semana — de Weekend, wuertwiertlech d'Enn vun der Woch.",
+   "D'Bedeitung „Zweck“ steet dacks an der Méizuel oder mat con: con este fin — zu dësem Zweck."
+  ],
+  "examples": [
+   {
+    "es": "Es el fin de la historia.",
+    "lv": "Dat ass d'Enn vun der Geschicht."
+   },
+   {
+    "es": "El fin del viaje es aprender.",
+    "lv": "Den Zweck vun der Rees ass, eppes ze léieren."
+   },
+   {
+    "es": "Pagamos el alquiler a fin de mes.",
+    "lv": "Mir bezuelen de Loyer um Enn vum Mount."
+   },
+   {
+    "es": "Recogen dinero con fines benéficos.",
+    "lv": "Si sammele Sue fir e gudden Zweck."
+   },
+   {
+    "es": "Al final de la película pone „Fin”.",
+    "lv": "Um Schluss vum Film steet „Enn“."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el final",
+    "meaning": "Enn; Schluss",
+    "example": "No me gusta el final del libro. – D'Enn vum Buch gefält mir net."
+   },
+   {
+    "word": "el objetivo",
+    "meaning": "Zil",
+    "example": "Mi objetivo es hablar bien español. – Mäin Zil ass et, gutt Spuenesch ze schwätzen."
+   },
+   {
+    "word": "el principio",
+    "meaning": "Ufank",
+    "example": "El principio es difícil. – Den Ufank ass schwéier."
+   }
+  ],
+  "tip": [
+   "Wann een „Woufir?“ froe kann, ass et den Zweck, bei „Wéini?“ oder „Wou?“ d'Enn.",
+   "Por fin heescht „endlech“: ¡Por fin es viernes! — Endlech ass et Freideg!"
+  ],
+  "important": [
+   "D'Enn vun engem Film oder engem Buch heescht am Alldag meeschtens el final. Fin gesäis du als Opschrëft.",
+   "D'Wuert ass männlech: el fin, an der Méizuel los fines de semana."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fin"
+     ],
+     "purple": [
+      "Enn",
+      "Zweck"
+     ]
+    },
+    {
+     "blue": [
+      "el fin de semana"
+     ],
+     "purple": [
+      "Enn"
+     ]
+    },
+    {
+     "blue": [
+      "con",
+      "con este fin"
+     ],
+     "purple": [
+      "Zweck"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fin"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Enn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fin"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Zweck"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fin"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Enn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fines"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Zweck"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Fin"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Enn"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el final"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Enn",
+       "Schluss"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el objetivo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Zil"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el principio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Ufank"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "Zweck",
+      "Enn"
+     ]
+    },
+    {
+     "blue": [
+      "Por fin",
+      "¡Por fin es viernes!"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el final",
+      "Fin"
+     ],
+     "purple": [
+      "Enn"
+     ]
+    },
+    {
+     "blue": [
+      "el fin",
+      "los fines de semana"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:204",
+  "level": "A1",
+  "es": "fresco",
+  "type": "POLY",
+  "translation": "Frësch • Kill • Frech",
+  "forms": [
+   "fresco",
+   "fresca",
+   "frescos",
+   "frescas"
+  ],
+  "explanation": [
+   "Haaptiddi: Beim Iesse heescht fresco frësch, bei Loft, Gedrénks oder Wieder awer kill.",
+   "An der Ëmgangssprooch heescht fresco bei engem Mënsch frech: ¡Qué fresco!",
+   "D'Wuert riicht sech nom Substantiv: pan fresco, agua fresca, huevos frescos."
+  ],
+  "examples": [
+   {
+    "es": "El pescado está muy fresco.",
+    "lv": "De Fësch ass ganz frësch."
+   },
+   {
+    "es": "Por la noche el aire es fresco.",
+    "lv": "Nuets ass d'Loft kill."
+   },
+   {
+    "es": "Quiero un vaso de agua fresca.",
+    "lv": "Ech wëll e Glas killt Waasser."
+   },
+   {
+    "es": "¡Qué fresco es! Nunca paga.",
+    "lv": "Wéi frech hien ass! Hie bezilt ni."
+   },
+   {
+    "es": "Compramos verduras frescas en el mercado.",
+    "lv": "Mir kafe frëscht Geméis um Maart."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "frío",
+    "meaning": "kal",
+    "example": "La sopa está fría. – D'Zopp ass kal."
+   },
+   {
+    "word": "reciente",
+    "meaning": "rezent; vu kuerzem",
+    "example": "Es una foto reciente. – Dat ass eng rezent Foto."
+   },
+   {
+    "word": "congelado",
+    "meaning": "gefruer",
+    "example": "Compro pescado congelado. – Ech kafe gefruerene Fësch."
+   }
+  ],
+  "tip": [
+   "Bei Iessen denk fir d'éischt u frësch, bei Wieder a Gedrénks u kill, beim Verhale vun engem Mënsch u frech.",
+   "Iwwer d'Wieder seet een hace fresco — et ass kill dobaussen."
+  ],
+  "important": [
+   "Fresco ass net esou kal wéi frío: Et ass agreabel oder liicht kill.",
+   "Pass op, wann s du dat iwwer e Mënsch sees: Es un fresco ass e Virworf a kee Kompliment."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fresco"
+     ],
+     "purple": [
+      "frësch",
+      "kill"
+     ]
+    },
+    {
+     "blue": [
+      "fresco",
+      "¡Qué fresco!"
+     ],
+     "purple": [
+      "frech"
+     ]
+    },
+    {
+     "blue": [
+      "pan fresco",
+      "agua fresca",
+      "huevos frescos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fresco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "frësch"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fresco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kill"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fresca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "killt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fresco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "frech"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "frescas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "frëscht"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "frío"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kal"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "reciente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rezent",
+       "vu kuerzem"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "congelado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gefruer"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "frësch",
+      "kill",
+      "frech"
+     ]
+    },
+    {
+     "blue": [
+      "hace fresco"
+     ],
+     "purple": [
+      "kill"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Fresco",
+      "frío"
+     ],
+     "purple": [
+      "kill"
+     ]
+    },
+    {
+     "blue": [
+      "Es un fresco"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:230",
+  "level": "A1",
+  "es": "bastante",
+  "type": "POLY",
+  "translation": "Genuch • Zimmlech",
+  "forms": [
+   "bastante",
+   "bastantes"
+  ],
+  "explanation": [
+   "Haaptiddi: bastante heescht genuch — esou vill, wéi ee brauch, oder zimmlech — méi wéi e bëssen.",
+   "Virun engem Adjektiv heescht et meeschtens zimmlech: bastante caro — zimmlech deier.",
+   "Virun engem Substantiv an der Méizuel seet ee bastantes: bastantes sillas. Nom Geschlecht ännert sech d'Wuert net."
+  ],
+  "examples": [
+   {
+    "es": "La casa es bastante grande.",
+    "lv": "D'Haus ass zimmlech grouss."
+   },
+   {
+    "es": "¿Tenemos bastante leche?",
+    "lv": "Hu mir genuch Mëllech?"
+   },
+   {
+    "es": "Hoy hace bastante calor.",
+    "lv": "Haut ass et zimmlech waarm."
+   },
+   {
+    "es": "No hay bastantes sillas para todos.",
+    "lv": "Et sinn net genuch Still fir jiddereen do."
+   },
+   {
+    "es": "Mi hija nada bastante bien.",
+    "lv": "Meng Duechter schwëmmt zimmlech gutt."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "suficiente",
+    "meaning": "genuch",
+    "example": "No hay tiempo suficiente. – Et ass net genuch Zäit."
+   },
+   {
+    "word": "muy",
+    "meaning": "ganz",
+    "example": "El café está muy caliente. – De Kaffi ass ganz waarm."
+   },
+   {
+    "word": "demasiado",
+    "meaning": "ze; ze vill",
+    "example": "Este abrigo es demasiado caro. – Dëse Mantel ass ze deier."
+   }
+  ],
+  "tip": [
+   "Stell dir eng Trap vir: un poco (e bëssen), bastante (zimmlech), muy (ganz), demasiado (ze).",
+   "Wann para an en Zweck am Saz stinn, ass dacks genuch gemengt: bastante dinero para el viaje."
+  ],
+  "important": [
+   "Virun engem Substantiv an der Méizuel vergiess den s net: bastantes amigos, net „bastante amigos“.",
+   "Virun engem Adjektiv kënnt keen s drun: Son bastante altos, net „bastantes altos“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "bastante"
+     ],
+     "purple": [
+      "genuch",
+      "zimmlech"
+     ]
+    },
+    {
+     "blue": [
+      "bastante caro"
+     ],
+     "purple": [
+      "zimmlech"
+     ]
+    },
+    {
+     "blue": [
+      "bastantes",
+      "bastantes sillas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "bastante"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zimmlech"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bastante"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "genuch"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bastante"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zimmlech"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bastantes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "genuch"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bastante"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zimmlech"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "suficiente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "genuch"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "muy"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ganz"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "demasiado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ze",
+       "ze vill"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "un poco",
+      "bastante",
+      "muy",
+      "demasiado"
+     ],
+     "purple": [
+      "zimmlech"
+     ]
+    },
+    {
+     "blue": [
+      "para",
+      "bastante dinero para el viaje"
+     ],
+     "purple": [
+      "genuch"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "s",
+      "bastantes amigos"
+     ]
+    },
+    {
+     "blue": [
+      "s",
+      "Son bastante altos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:235",
+  "level": "A1",
+  "es": "la cara",
+  "type": "POLY",
+  "translation": "Gesiicht • Säit • Frechheet",
+  "forms": [
+   "cara",
+   "caras"
+  ],
+  "explanation": [
+   "Haaptiddi: la cara ass d'Gesiicht vun engem Mënsch, bei enger Mënz, engem Blat oder enger Plack awer eng Säit.",
+   "An der Ëmgangssprooch heescht tener cara oder tener mucha cara frech sinn, wuertwiertlech „vill Frechheet hunn“.",
+   "Wéi een ausgesäit, seet ee mat tener buena cara oder tener mala cara."
+  ],
+  "examples": [
+   {
+    "es": "Me lavo la cara con agua fría.",
+    "lv": "Ech wäsche mir d'Gesiicht mat kalem Waasser."
+   },
+   {
+    "es": "Escribe solo en una cara de la hoja.",
+    "lv": "Schreif nëmmen op eng Säit vum Blat."
+   },
+   {
+    "es": "¡Qué cara tienes!",
+    "lv": "Wat eng Frechheet vun dir!"
+   },
+   {
+    "es": "El niño tiene la cara sucia.",
+    "lv": "D'Kand huet e knaschtegt Gesiicht."
+   },
+   {
+    "es": "Un dado tiene seis caras.",
+    "lv": "E Wierfel huet sechs Säiten."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la cabeza",
+    "meaning": "Kapp",
+    "example": "Me duele la cabeza. – De Kapp deet mir wéi."
+   },
+   {
+    "word": "el lado",
+    "meaning": "Säit",
+    "example": "Vivo al otro lado de la calle. – Ech wunnen op der anerer Säit vun der Strooss."
+   },
+   {
+    "word": "la mejilla",
+    "meaning": "Bak",
+    "example": "Le da un beso en la mejilla. – Si gëtt him e Kuss op de Bak."
+   }
+  ],
+  "tip": [
+   "Wann et ëm Wäschen, Aen oder e Laache geet, ass et d'Gesiicht, wann et ëm e Blat, eng Mënz oder e Wierfel geet, eng Säit.",
+   "Wa si eng Mënz werfen, soen d'Spuenier ¿Cara o cruz? Déi Säit mam Kapp drop ass cara."
+  ],
+  "important": [
+   "D'weiblech Form vum Adjektiv caro (deier) gesäit genausou aus: una casa cara ass en deiert Haus.",
+   "D'Säit vun enger Strooss oder engem Floss ass el lado, net la cara."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la cara"
+     ],
+     "purple": [
+      "Gesiicht",
+      "Säit"
+     ]
+    },
+    {
+     "blue": [
+      "tener cara",
+      "tener mucha cara"
+     ],
+     "purple": [
+      "Frechheet"
+     ]
+    },
+    {
+     "blue": [
+      "tener buena cara",
+      "tener mala cara"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cara"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Gesiicht"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cara"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Säit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cara"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Frechheet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cara"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Gesiicht"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "caras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Säiten"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la cabeza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Kapp"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el lado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Säit"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la mejilla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Bak"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "Gesiicht",
+      "Säit"
+     ]
+    },
+    {
+     "blue": [
+      "¿Cara o cruz?",
+      "cara"
+     ],
+     "purple": [
+      "Säit"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "caro",
+      "una casa cara"
+     ]
+    },
+    {
+     "blue": [
+      "el lado",
+      "la cara"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:237",
+  "level": "A1",
+  "es": "sano",
+  "type": "POLY",
+  "translation": "Gesond (net krank) • Gesond (gutt fir d'Gesondheet)",
+  "forms": [
+   "sano",
+   "sana",
+   "sanos",
+   "sanas"
+  ],
+  "explanation": [
+   "Haaptiddi: E Mënsch, deen net krank ass, ass sano — gesond, an och Iessen oder e Liewensstil, déi engem gutt doen, sinn sano — gesond.",
+   "D'Substantiv bestëmmt d'Bedeitung: un niño sano — e gesond Kand, una comida sana — e gesond Iessen.",
+   "D'Wuert riicht sech nom Substantiv: sano, sana, sanos, sanas."
+  ],
+  "examples": [
+   {
+    "es": "El bebé está sano.",
+    "lv": "De Puppelchen ass gesond."
+   },
+   {
+    "es": "La fruta es muy sana.",
+    "lv": "Uebst ass ganz gesond."
+   },
+   {
+    "es": "Mis abuelos todavía están sanos.",
+    "lv": "Meng Grousseltere sinn nach gesond."
+   },
+   {
+    "es": "Quiero llevar una vida más sana.",
+    "lv": "Ech wëll e méi gesond Liewe féieren."
+   },
+   {
+    "es": "Tiene los dientes sanos.",
+    "lv": "Hien huet gesond Zänn."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "enfermo",
+    "meaning": "krank",
+    "example": "Mi jefe está enfermo. – Mäi Chef ass krank."
+   },
+   {
+    "word": "santo",
+    "meaning": "helleg",
+    "example": "Hoy es Viernes Santo. – Haut ass Karfreideg."
+   },
+   {
+    "word": "la salud",
+    "meaning": "Gesondheet",
+    "example": "La salud es lo más importante. – D'Gesondheet ass dat Wichtegst."
+   }
+  ],
+  "tip": [
+   "Fro dech: Wien oder wat ass sano? E Mënsch, en Déier oder en Zant ass normalerweis gesond am Sënn vun „net krank“, Iessen, Sport oder eng Gewunnecht ass gesond am Sënn vu „gutt fir d'Gesondheet“.",
+   "Léier zesummen sano y salvo — gesond a monter."
+  ],
+  "important": [
+   "Sano heescht net „ganz, komplett“: E ganzen Dag ass un día entero, net „un día sano“.",
+   "Verwiessel sano net mat santo (helleg): Den Ënnerscheed ass ee Buschtaf."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sano"
+     ],
+     "purple": [
+      "gesond"
+     ]
+    },
+    {
+     "blue": [
+      "un niño sano",
+      "una comida sana"
+     ],
+     "purple": [
+      "gesond"
+     ]
+    },
+    {
+     "blue": [
+      "sano",
+      "sana",
+      "sanos",
+      "sanas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gesond"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sana"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gesond"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sanos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gesond"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sana"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gesond"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sanos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gesond"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "enfermo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "krank"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "santo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "helleg"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la salud"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Gesondheet"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sano"
+     ],
+     "purple": [
+      "gesond"
+     ]
+    },
+    {
+     "blue": [
+      "sano y salvo"
+     ],
+     "purple": [
+      "gesond"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Sano",
+      "un día entero"
+     ]
+    },
+    {
+     "blue": [
+      "sano",
+      "santo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:248",
+  "level": "A1",
+  "es": "la hierba",
+  "type": "POLY",
+  "translation": "Gras • Kichekraut",
+  "forms": [
+   "hierba",
+   "hierbas"
+  ],
+  "explanation": [
+   "Haaptiddi: hierba ass d'Gras, dat op der Wiss oder am Park wiisst, an der Kichen awer e Kichekraut.",
+   "Déi Kichekraider stinn meeschtens an der Méizuel: las hierbas aromáticas.",
+   "D'Eenzuel la hierba ouni Erklärung ass normalerweis d'Gras."
+  ],
+  "examples": [
+   {
+    "es": "Las vacas comen hierba.",
+    "lv": "D'Kéi friesse Gras."
+   },
+   {
+    "es": "Pongo hierbas en la ensalada.",
+    "lv": "Ech maache Kichekraider an den Zalot."
+   },
+   {
+    "es": "Nos sentamos en la hierba.",
+    "lv": "Mir setzen eis an d'Gras."
+   },
+   {
+    "es": "Esta hierba da buen sabor a la carne.",
+    "lv": "Dëst Kichekraut gëtt dem Fleesch e gudde Goût."
+   },
+   {
+    "es": "Después de la lluvia la hierba está mojada.",
+    "lv": "Nom Reen ass d'Gras naass."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el césped",
+    "meaning": "Wues",
+    "example": "Mi padre corta el césped. – Mäi Papp méit de Wues."
+   },
+   {
+    "word": "la planta",
+    "meaning": "Planz",
+    "example": "Esta planta necesita sol. – Dës Planz brauch Sonn."
+   },
+   {
+    "word": "la especia",
+    "meaning": "Gewierz",
+    "example": "La pimienta es una especia. – De Peffer ass e Gewierz."
+   }
+  ],
+  "tip": [
+   "Wa Kéi, eng Wiss oder e Park am Saz stinn, ass et d'Gras, bei Kichen, Fleesch oder Zalot e Kichekraut.",
+   "Una infusión de hierbas ass e Kraidertéi, las malas hierbas awer sinn Onkraut."
+  ],
+  "important": [
+   "D'Medikament, dat e Kranken hëlt, ass la medicina oder el medicamento, net la hierba.",
+   "Et kann een och yerba schreiwen, mee a Spuenien ass hierba déi üblech Form. De Buschtaf h héiert een net."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hierba"
+     ],
+     "purple": [
+      "Gras",
+      "Kichekraut"
+     ]
+    },
+    {
+     "blue": [
+      "las hierbas aromáticas"
+     ],
+     "purple": [
+      "Kichekraider"
+     ]
+    },
+    {
+     "blue": [
+      "la hierba"
+     ],
+     "purple": [
+      "Gras"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "hierba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Gras"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hierbas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kichekraider"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hierba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Gras"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hierba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kichekraut"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hierba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Gras"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el césped"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Wues"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la planta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Planz"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la especia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Gewierz"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "Gras",
+      "Kichekraut"
+     ]
+    },
+    {
+     "blue": [
+      "Una infusión de hierbas",
+      "las malas hierbas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la medicina",
+      "el medicamento",
+      "la hierba"
+     ]
+    },
+    {
+     "blue": [
+      "yerba",
+      "hierba",
+      "h"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:262",
+  "level": "A1",
+  "es": "medio",
+  "type": "POLY",
+  "translation": "Hallef • Mëtt • Duerchschnëttlech • Mëttel",
+  "forms": [
+   "medio",
+   "media"
+  ],
+  "explanation": [
+   "Haaptiddi: medio virun engem Substantiv heescht hallef: medio kilo — en hallwe Kilo.",
+   "Mat en ass et d'Mëtt: en medio de la calle — an der Mëtt vun der Strooss. Nom Substantiv heescht et duerchschnëttlech: la edad media de la clase — den duerchschnëttlechen Alter vun der Klass.",
+   "Als Substantiv ass el medio och e Mëttel: un medio de transporte — en Transportmëttel."
+  ],
+  "examples": [
+   {
+    "es": "Quiero medio kilo de queso.",
+    "lv": "Ech wëll en hallwe Kilo Kéis."
+   },
+   {
+    "es": "Hay un árbol en medio del jardín.",
+    "lv": "An der Mëtt vum Gaart steet e Bam."
+   },
+   {
+    "es": "La temperatura media es de veinte grados.",
+    "lv": "Déi duerchschnëttlech Temperatur ass zwanzeg Grad."
+   },
+   {
+    "es": "La bicicleta es un medio de transporte barato.",
+    "lv": "De Vëlo ass e bëllegt Transportmëttel."
+   },
+   {
+    "es": "Me he comido media pizza.",
+    "lv": "Ech hunn eng hallef Pizza giess."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la mitad",
+    "meaning": "Hallschent",
+    "example": "La mitad de la clase está enferma. – D'Hallschent vun der Klass ass krank."
+   },
+   {
+    "word": "el centro",
+    "meaning": "Zentrum",
+    "example": "Trabajo en el centro. – Ech schaffen am Zentrum."
+   },
+   {
+    "word": "mediano",
+    "meaning": "mëttelgrouss",
+    "example": "Quiero un café mediano. – Ech wëll e mëttelgrousse Kaffi."
+   }
+  ],
+  "tip": [
+   "D'Plaz am Saz hëlleft: media hora ass eng hallef Stonn, la nota media awer déi duerchschnëttlech Nott.",
+   "Bei der Auerzäit heescht y media, datt eng hallef Stonn no der voller Stonn vergaangen ass: las cuatro y media — hallwer fënnef."
+  ],
+  "important": [
+   "Wann medio hallef heescht, steet keen un virdrun: medio litro, net „un medio litro“.",
+   "Mat de so la mitad: la mitad de los alumnos, net „medio de los alumnos“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "medio",
+      "medio kilo"
+     ],
+     "purple": [
+      "hallef",
+      "hallwe"
+     ]
+    },
+    {
+     "blue": [
+      "en",
+      "en medio de la calle",
+      "la edad media de la clase"
+     ],
+     "purple": [
+      "Mëtt",
+      "duerchschnëttlech",
+      "duerchschnëttlechen"
+     ]
+    },
+    {
+     "blue": [
+      "el medio",
+      "un medio de transporte"
+     ],
+     "purple": [
+      "Mëttel",
+      "Transportmëttel"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "medio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hallwe"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "medio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Mëtt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "media"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "duerchschnëttlech"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "medio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Transportmëttel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "media"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hallef"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la mitad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Hallschent"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el centro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Zentrum"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mediano"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mëttelgrouss"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "media hora",
+      "la nota media"
+     ],
+     "purple": [
+      "hallef",
+      "duerchschnëttlech"
+     ]
+    },
+    {
+     "blue": [
+      "y media",
+      "las cuatro y media"
+     ],
+     "purple": [
+      "hallef",
+      "hallwer"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "medio",
+      "un",
+      "medio litro"
+     ],
+     "purple": [
+      "hallef"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "la mitad",
+      "la mitad de los alumnos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:264",
+  "level": "A1",
+  "es": "el cuello",
+  "type": "POLY",
+  "translation": "Hals • Kolli",
+  "forms": [
+   "cuello"
+  ],
+  "explanation": [
+   "Haaptiddi: Um Kierper ass cuello den Hals, um Hiem oder um Mantel de Kolli.",
+   "Dat aner Wuert dobäi weist d'Bedeitung: el cuello de la jirafa — den Hals vun der Giraff, el cuello de la camisa — de Kolli vum Hiem.",
+   "Och eng Fläsch huet en Hals: el cuello de la botella."
+  ],
+  "examples": [
+   {
+    "es": "Me duele el cuello.",
+    "lv": "Den Hals deet mir wéi."
+   },
+   {
+    "es": "El cuello de la camisa está sucio.",
+    "lv": "De Kolli vum Hiem ass knaschteg."
+   },
+   {
+    "es": "Lleva una cadena en el cuello.",
+    "lv": "Si huet eng Ketten um Hals."
+   },
+   {
+    "es": "Este abrigo tiene un cuello muy ancho.",
+    "lv": "Dëse Mantel huet e ganz breede Kolli."
+   },
+   {
+    "es": "Las jirafas tienen el cuello largo.",
+    "lv": "D'Giraffen hunn e laangen Hals."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la garganta",
+    "meaning": "Hals (bannen)",
+    "example": "Me duele la garganta y tengo tos. – Ech hunn Halswéi an ech houschten."
+   },
+   {
+    "word": "la bufanda",
+    "meaning": "Schal",
+    "example": "Ponte la bufanda, hace frío. – Do de Schal un, et ass kal."
+   },
+   {
+    "word": "la manga",
+    "meaning": "Aarm (vun engem Kleedungsstéck)",
+    "example": "Esta camisa tiene las mangas cortas. – Dëst Hiem huet kuerz Äerm."
+   }
+  ],
+  "tip": [
+   "Wann en Hiem, e Mantel oder e Kleed am Saz steet, ass cuello de Kolli, soss den Hals.",
+   "E Pullover mat engem héije Kolli ass un jersey de cuello alto."
+  ],
+  "important": [
+   "Wann s du erkaalt bass an Halswéi hues, so Me duele la garganta, net Me duele el cuello.",
+   "Me duele el cuello heescht, datt d'Muskele vum Hals wéidinn, zum Beispill well ee schlecht geleeën huet."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cuello"
+     ],
+     "purple": [
+      "Hals",
+      "Kolli"
+     ]
+    },
+    {
+     "blue": [
+      "el cuello de la jirafa",
+      "el cuello de la camisa"
+     ],
+     "purple": [
+      "Hals",
+      "Kolli"
+     ]
+    },
+    {
+     "blue": [
+      "el cuello de la botella"
+     ],
+     "purple": [
+      "Hals"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cuello"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Hals"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuello"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kolli"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuello"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Hals"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuello"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kolli"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuello"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Hals"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la garganta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Hals"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la bufanda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Schal"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la manga"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Aarm"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cuello"
+     ],
+     "purple": [
+      "Kolli",
+      "Hals"
+     ]
+    },
+    {
+     "blue": [
+      "un jersey de cuello alto"
+     ],
+     "purple": [
+      "Kolli"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Me duele la garganta",
+      "Me duele el cuello"
+     ]
+    },
+    {
+     "blue": [
+      "Me duele el cuello"
+     ],
+     "purple": [
+      "Hals"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:314",
+  "level": "A1",
+  "es": "el niño",
+  "type": "POLY",
+  "translation": "Kand • Jong",
+  "forms": [
+   "niño",
+   "niña",
+   "niños"
+  ],
+  "explanation": [
+   "Haaptiddi: el niño ass e Jong, awer och e Kand, wann d'Geschlecht net wichteg ass.",
+   "D'Méizuel los niños ka Jongen oder Kanner heeschen — Jongen a Meedercher zesummen.",
+   "E Meedchen ass la niña, an der Méizuel las niñas."
+  ],
+  "examples": [
+   {
+    "es": "Este niño se llama Pablo.",
+    "lv": "Dëse Jong heescht Pablo."
+   },
+   {
+    "es": "Los niños juegan en el parque.",
+    "lv": "D'Kanner spillen am Park."
+   },
+   {
+    "es": "Tienen un niño y una niña.",
+    "lv": "Si hunn e Jong an e Meedchen."
+   },
+   {
+    "es": "De niño vivía en un pueblo.",
+    "lv": "Als Kand hunn ech an engem Duerf gewunnt."
+   },
+   {
+    "es": "Un niño de tres años no sabe leer.",
+    "lv": "E Kand vun dräi Joer kann net liesen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el hijo",
+    "meaning": "Jong; Kand (dat eegent)",
+    "example": "Tenemos dos hijos. – Mir hunn zwee Kanner."
+   },
+   {
+    "word": "el chico",
+    "meaning": "Jong; jonke Mann",
+    "example": "Ese chico estudia conmigo. – Dee Jong studéiert mat mir."
+   },
+   {
+    "word": "el bebé",
+    "meaning": "Puppelchen",
+    "example": "El bebé duerme en su cuna. – De Puppelche schléift a sengem Bettchen."
+   }
+  ],
+  "tip": [
+   "Wann niña dobäi steet, ass niño e Jong. Wann et ëm den Alter oder ëm all zesumme geet, ass et e Kand.",
+   "De niño seet e Mann, de niña eng Fra: Béides heescht „als Kand“."
+  ],
+  "important": [
+   "No den eegene Kanner freet ee mat ¿Tienes hijos? Dat kléngt méi präzis wéi ¿Tienes niños?",
+   "Vergiess den ñ net: n an ñ sinn op Spuenesch zwee verschidde Buschtawen."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el niño"
+     ],
+     "purple": [
+      "Jong",
+      "Kand"
+     ]
+    },
+    {
+     "blue": [
+      "los niños"
+     ],
+     "purple": [
+      "Jongen",
+      "Kanner"
+     ]
+    },
+    {
+     "blue": [
+      "la niña",
+      "las niñas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "niño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Jong"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "niños"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kanner"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "niño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Jong"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "niño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kand"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "niño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kand"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el hijo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Jong",
+       "Kand"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el chico"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Jong",
+       "jonke Mann"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el bebé"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Puppelchen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "niña",
+      "niño"
+     ],
+     "purple": [
+      "Jong",
+      "Kand"
+     ]
+    },
+    {
+     "blue": [
+      "De niño",
+      "de niña"
+     ],
+     "purple": [
+      "Kand"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "¿Tienes hijos?",
+      "¿Tienes niños?"
+     ]
+    },
+    {
+     "blue": [
+      "ñ",
+      "n"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:330",
+  "level": "A1",
+  "es": "el café",
+  "type": "POLY",
+  "translation": "Kaffi • Café",
+  "forms": [
+   "café",
+   "cafés"
+  ],
+  "explanation": [
+   "Haaptiddi: café ass d'Gedrénks Kaffi an och de Café, wou een en drénkt.",
+   "D'Bedeitung erkenns du um Saz: tomar un café — e Kaffi drénken, en el café de la plaza — am Café op der Plaz.",
+   "Un café ass eng Taass Kaffi, dos cafés sinn zwou Taassen."
+  ],
+  "examples": [
+   {
+    "es": "Quiero un café con leche y una tostada.",
+    "lv": "Ech wëll e Kaffi mat Mëllech an en Toast."
+   },
+   {
+    "es": "Hay un café pequeño en la esquina.",
+    "lv": "Um Eck ass e klenge Café."
+   },
+   {
+    "es": "Dos cafés, por favor.",
+    "lv": "Zwee Kaffien, wannechgelift."
+   },
+   {
+    "es": "Nos vemos en el café de la plaza.",
+    "lv": "Mir gesinn eis am Café op der Plaz."
+   },
+   {
+    "es": "Este café está frío.",
+    "lv": "Dëse Kaffi ass kal."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la cafetería",
+    "meaning": "Café; Cafeteria",
+    "example": "Desayuno en la cafetería. – Ech huelen de Kaffi moies an der Cafeteria."
+   },
+   {
+    "word": "el té",
+    "meaning": "Téi",
+    "example": "¿Prefieres té o café? – Hues du léiwer Téi oder Kaffi?"
+   },
+   {
+    "word": "el bar",
+    "meaning": "Bar",
+    "example": "El bar está lleno. – D'Bar ass voll."
+   }
+  ],
+  "tip": [
+   "Mat tomar, leche oder azúcar ass et Kaffi, bei enger Plaz (en, en la esquina) meeschtens e Café.",
+   "Léier dräi Bestellungen: café solo (schwaarze Kaffi), cortado (mat e bësse Mëllech), café con leche (mat vill Mëllech)."
+  ],
+  "important": [
+   "D'Wuert ass männlech: el café, un café solo, net „una café“.",
+   "Schreif den Accent: café, an der Méizuel cafés."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "café"
+     ],
+     "purple": [
+      "Kaffi",
+      "Café"
+     ]
+    },
+    {
+     "blue": [
+      "tomar un café",
+      "en el café de la plaza"
+     ],
+     "purple": [
+      "Kaffi",
+      "Café"
+     ]
+    },
+    {
+     "blue": [
+      "Un café",
+      "dos cafés"
+     ],
+     "purple": [
+      "Kaffi"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "café"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kaffi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "café"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Café"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cafés"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kaffien"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "café"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Café"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "café"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kaffi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la cafetería"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Café",
+       "Cafeteria"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el té"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Téi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el bar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Bar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tomar",
+      "leche",
+      "azúcar",
+      "en",
+      "en la esquina"
+     ],
+     "purple": [
+      "Kaffi",
+      "Café"
+     ]
+    },
+    {
+     "blue": [
+      "café solo",
+      "cortado",
+      "café con leche"
+     ],
+     "purple": [
+      "Kaffi"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el café",
+      "un café solo"
+     ]
+    },
+    {
+     "blue": [
+      "café",
+      "cafés"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:332",
+  "level": "A1",
+  "es": "la cámara",
+  "type": "POLY",
+  "translation": "Kamera • Chamber",
+  "forms": [
+   "cámara",
+   "cámaras"
+  ],
+  "explanation": [
+   "Haaptiddi: cámara ass meeschtens eng Kamera, mat där ee Fotoen oder Filmer mécht.",
+   "An der Politik ass cámara eng Chamber vum Parlament: la cámara alta — déi iewescht Chamber, la cámara baja — déi ënnescht Chamber.",
+   "E Fotoapparat heescht la cámara de fotos, eng Iwwerwaachungskamera heescht la cámara de vigilancia."
+  ],
+  "examples": [
+   {
+    "es": "He olvidado la cámara en casa.",
+    "lv": "Ech hunn d'Kamera doheem vergiess."
+   },
+   {
+    "es": "El Parlamento español tiene dos cámaras.",
+    "lv": "De spuenesche Parlament huet zwou Chamberen."
+   },
+   {
+    "es": "Mi móvil tiene una cámara muy buena.",
+    "lv": "Mäin Handy huet eng ganz gutt Kamera."
+   },
+   {
+    "es": "La ley se vota mañana en la cámara.",
+    "lv": "Iwwer d'Gesetz gëtt muer an der Chamber ofgestëmmt."
+   },
+   {
+    "es": "Sonríe a la cámara.",
+    "lv": "Laach an d'Kamera!"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la foto",
+    "meaning": "Foto",
+    "example": "¿Nos haces una foto? – Méchs du eng Foto vun eis?"
+   },
+   {
+    "word": "la habitación",
+    "meaning": "Zëmmer",
+    "example": "Mi habitación da al jardín. – Mäin Zëmmer geet op de Gaart eraus."
+   },
+   {
+    "word": "la pantalla",
+    "meaning": "Ecran",
+    "example": "La pantalla está rota. – Den Ecran ass futti."
+   }
+  ],
+  "tip": [
+   "Mat de Wierder foto, móvil oder vídeo ass et eng Kamera, mat ley, votar oder parlamento eng Chamber.",
+   "A cámara lenta heescht „a Zäitlup“."
+  ],
+  "important": [
+   "En Zëmmer am Spidol ass la habitación, net la cámara.",
+   "D'Betounung läit op der éischter Silb, dofir schreif cámara mat Accent, och an der Méizuel cámaras."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cámara"
+     ],
+     "purple": [
+      "Kamera"
+     ]
+    },
+    {
+     "blue": [
+      "cámara",
+      "la cámara alta",
+      "la cámara baja"
+     ],
+     "purple": [
+      "Chamber"
+     ]
+    },
+    {
+     "blue": [
+      "la cámara de fotos",
+      "la cámara de vigilancia"
+     ],
+     "purple": [
+      "Iwwerwaachungskamera"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cámara"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kamera"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cámaras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Chamberen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cámara"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kamera"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cámara"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Chamber"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cámara"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kamera"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la foto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Foto"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la habitación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Zëmmer"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pantalla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Ecran"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "foto",
+      "móvil",
+      "vídeo",
+      "ley",
+      "votar",
+      "parlamento"
+     ],
+     "purple": [
+      "Kamera",
+      "Chamber"
+     ]
+    },
+    {
+     "blue": [
+      "A cámara lenta"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la habitación",
+      "la cámara"
+     ]
+    },
+    {
+     "blue": [
+      "cámara",
+      "cámaras"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:336",
+  "level": "A1",
+  "es": "el gato",
+  "type": "POLY",
+  "translation": "Kaz • Cric",
+  "forms": [
+   "gato",
+   "gatos",
+   "gata"
+  ],
+  "explanation": [
+   "Haaptiddi: gato ass d'Déier Kaz, fir en Autofuerer awer de Cric — en Apparat, mat deem een den Auto ophieft.",
+   "De Cric erkenns du un de Wierder coche, rueda (Rad) an levantar (ophiewen).",
+   "Eng weiblech Kaz ass la gata. Fir de Cric gëtt et nëmmen déi männlech Form."
+  ],
+  "examples": [
+   {
+    "es": "El gato duerme en el sofá.",
+    "lv": "D'Kaz schléift um Canapé."
+   },
+   {
+    "es": "Necesito un gato para cambiar la rueda.",
+    "lv": "Ech brauch e Cric, fir d'Rad ze wiesselen."
+   },
+   {
+    "es": "Tenemos dos gatos y un perro.",
+    "lv": "Mir hunn zwou Kazen an en Hond."
+   },
+   {
+    "es": "Levanta el coche con el gato.",
+    "lv": "Hief den Auto mam Cric op."
+   },
+   {
+    "es": "A mi gato no le gusta el agua.",
+    "lv": "Meng Kaz huet d'Waasser net gär."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el perro",
+    "meaning": "Hond",
+    "example": "El perro quiere salir. – Den Hond wëll eraus."
+   },
+   {
+    "word": "el pato",
+    "meaning": "Int",
+    "example": "Hay patos en el lago. – Um Séi sinn Inten."
+   },
+   {
+    "word": "la rueda",
+    "meaning": "Rad",
+    "example": "La rueda está pinchada. – D'Rad ass platt."
+   }
+  ],
+  "tip": [
+   "Stell dir eng Kaz vir, déi ënner den Auto kraucht an e mam Réck ophieft: Dat ass de Cric.",
+   "Den Ausdrock Hay cuatro gatos heescht „et si ganz wéineg Leit do“, net „véier Kazen“."
+  ],
+  "important": [
+   "Fir eng Kaz, vun där een d'Geschlecht net kennt, so el gato. La gata ass nëmmen eng weiblech Kaz.",
+   "Verwiessel gato net mat pato: el pato ass d'Int."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "gato"
+     ],
+     "purple": [
+      "Kaz",
+      "Cric"
+     ]
+    },
+    {
+     "blue": [
+      "coche",
+      "rueda",
+      "levantar"
+     ],
+     "purple": [
+      "Cric"
+     ]
+    },
+    {
+     "blue": [
+      "la gata"
+     ],
+     "purple": [
+      "Cric"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "gato"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kaz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gato"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Cric"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gatos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kazen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gato"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Cric"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gato"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kaz"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el perro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Hond"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pato"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Int"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la rueda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Rad"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "Kaz",
+      "Cric"
+     ]
+    },
+    {
+     "blue": [
+      "Hay cuatro gatos"
+     ],
+     "purple": [
+      "Kazen"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el gato",
+      "La gata"
+     ],
+     "purple": [
+      "Kaz"
+     ]
+    },
+    {
+     "blue": [
+      "gato",
+      "pato",
+      "el pato"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:337",
+  "level": "A1",
+  "es": "el vestido",
+  "type": "POLY",
+  "translation": "Kleed • Ugedoen",
+  "forms": [
+   "vestido",
+   "vestida",
+   "vestidos"
+  ],
+  "explanation": [
+   "Haaptiddi: el vestido ass e Kleed, ouni Artikel heescht vestido awer ugedoen.",
+   "Déi zweet Bedeitung ass de Partizip vum Verb vestir (undoen): estar vestido — ugedoe sinn, vestido de negro — schwaarz ugedoen.",
+   "De Partizip riicht sech no der Persoun: Ana va vestida de blanco, Los niños ya están vestidos."
+  ],
+  "examples": [
+   {
+    "es": "Mi hermana lleva un vestido rojo.",
+    "lv": "Meng Schwëster huet e rout Kleed un."
+   },
+   {
+    "es": "El hombre va vestido de negro.",
+    "lv": "De Mann ass schwaarz ugedoen."
+   },
+   {
+    "es": "Quiero comprarme un vestido para la boda.",
+    "lv": "Ech wëll mir e Kleed fir d'Hochzäit kafen."
+   },
+   {
+    "es": "Los niños ya están vestidos.",
+    "lv": "D'Kanner si schonn ugedoen."
+   },
+   {
+    "es": "Este vestido me queda corto.",
+    "lv": "Dëst Kleed ass mir ze kuerz."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la ropa",
+    "meaning": "Kleeder; Gezei",
+    "example": "La ropa está en el armario. – D'Kleeder sinn am Schaf."
+   },
+   {
+    "word": "la falda",
+    "meaning": "Jupe",
+    "example": "Esta falda es muy larga. – Dës Jupe ass ganz laang."
+   },
+   {
+    "word": "desnudo",
+    "meaning": "plakeg",
+    "example": "El bebé está desnudo. – De Puppelchen ass plakeg."
+   }
+  ],
+  "tip": [
+   "Mat un, el oder este ass et e Kleed, mat ir oder estar heescht et ugedoen.",
+   "No vestido de kann eng Faarf oder e Kostüm stoen: vestido de payaso — als Clown ugedoen."
+  ],
+  "important": [
+   "Kleeder am Allgemengen heeschen la ropa, net „los vestidos“.",
+   "D'Substantiv ass männlech, och wann et e Kleedungsstéck fir Fraen ass: el vestido, net „la vestida“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el vestido",
+      "vestido"
+     ],
+     "purple": [
+      "Kleed",
+      "ugedoen"
+     ]
+    },
+    {
+     "blue": [
+      "vestir",
+      "estar vestido",
+      "vestido de negro"
+     ],
+     "purple": [
+      "ugedoe",
+      "ugedoen"
+     ]
+    },
+    {
+     "blue": [
+      "Ana va vestida de blanco",
+      "Los niños ya están vestidos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vestido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kleed"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vestido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ugedoen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vestido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kleed"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vestidos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ugedoen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vestido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kleed"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la ropa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Kleeder",
+       "Gezei"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la falda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Jupe"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "desnudo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "plakeg"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "un",
+      "el",
+      "este",
+      "ir",
+      "estar"
+     ],
+     "purple": [
+      "Kleed",
+      "ugedoen"
+     ]
+    },
+    {
+     "blue": [
+      "vestido de",
+      "vestido de payaso"
+     ],
+     "purple": [
+      "ugedoen"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la ropa"
+     ]
+    },
+    {
+     "blue": [
+      "el vestido"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:344",
+  "level": "A1",
+  "es": "la cocina",
+  "type": "POLY",
+  "translation": "Kichen • Kachmaschinn • Kachen",
+  "forms": [
+   "cocina"
+  ],
+  "explanation": [
+   "Haaptiddi: cocina ass de Raum Kichen, awer och d'Kachmaschinn, op där ee kacht.",
+   "Cocina kann och d'Kachen als Fäegkeet sinn: un curso de cocina — e Cours fir ze kachen.",
+   "Och d'Iesse vun engem Land heescht cocina: la cocina española — déi spuenesch Kichen."
+  ],
+  "examples": [
+   {
+    "es": "Mi madre está en la cocina.",
+    "lv": "Meng Mamm ass an der Kichen."
+   },
+   {
+    "es": "La cocina eléctrica no funciona.",
+    "lv": "Déi elektresch Kachmaschinn geet net."
+   },
+   {
+    "es": "Me he apuntado a un curso de cocina.",
+    "lv": "Ech hu mech fir e Kachcours ugemellt."
+   },
+   {
+    "es": "El piso tiene una cocina grande.",
+    "lv": "D'Wunneng huet eng grouss Kichen."
+   },
+   {
+    "es": "Tenemos una cocina de gas.",
+    "lv": "Mir hunn eng Kachmaschinn mat Gas."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cocinar",
+    "meaning": "kachen",
+    "example": "Hoy cocino yo. – Haut kachen ech."
+   },
+   {
+    "word": "el horno",
+    "meaning": "Uewen",
+    "example": "El pollo está en el horno. – De Poulet ass am Uewen."
+   },
+   {
+    "word": "el cocinero",
+    "meaning": "Kach",
+    "example": "El cocinero prepara la cena. – De Kach mécht d'Owesiessen."
+   }
+  ],
+  "tip": [
+   "En la cocina heescht meeschtens „an der Kichen“. Mat de gas oder eléctrica ass et d'Kachmaschinn, mat curso, libro oder receta d'Kachen.",
+   "E Kachbuch ass el libro de cocina."
+  ],
+  "important": [
+   "D'Form cocina kann och e Verb sinn: Mi padre cocina bien. — Mäi Papp kacht gutt.",
+   "Verwiessel la cocina (d'Kichen) net mat el cocinero (de Kach)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cocina"
+     ],
+     "purple": [
+      "Kichen",
+      "Kachmaschinn"
+     ]
+    },
+    {
+     "blue": [
+      "Cocina",
+      "un curso de cocina"
+     ],
+     "purple": [
+      "Kachen",
+      "kachen"
+     ]
+    },
+    {
+     "blue": [
+      "cocina",
+      "la cocina española"
+     ],
+     "purple": [
+      "Kichen"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cocina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kichen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cocina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kachmaschinn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cocina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kachcours"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cocina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kichen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cocina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kachmaschinn"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "cocinar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kachen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el horno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Uewen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cocinero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Kach"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "En la cocina",
+      "de gas",
+      "eléctrica",
+      "curso",
+      "libro",
+      "receta"
+     ],
+     "purple": [
+      "Kichen",
+      "Kachmaschinn",
+      "Kachen"
+     ]
+    },
+    {
+     "blue": [
+      "el libro de cocina"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "cocina",
+      "Mi padre cocina bien."
+     ]
+    },
+    {
+     "blue": [
+      "la cocina",
+      "el cocinero"
+     ],
+     "purple": [
+      "Kichen"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:372",
+  "level": "A1",
+  "es": "la luz",
+  "type": "POLY",
+  "translation": "Liicht • Stroum",
+  "forms": [
+   "luz",
+   "luces"
+  ],
+  "explanation": [
+   "Haaptiddi: luz ass d'Liicht, mee am Alldag nennen d'Spuenier och de Stroum am Haus esou.",
+   "Ëm de Stroum geet et bei enger Rechnung oder enger Pann: la factura de la luz — d'Stroumrechnung, Se ha ido la luz. — De Stroum ass ausgefall.",
+   "An der Méizuel gëtt den z zu c: la luz, las luces."
+  ],
+  "examples": [
+   {
+    "es": "Apaga la luz, por favor.",
+    "lv": "Maach wannechgelift d'Liicht aus."
+   },
+   {
+    "es": "Este mes pagamos mucho por la luz.",
+    "lv": "Dëse Mount bezuele mir vill fir de Stroum."
+   },
+   {
+    "es": "Se ha ido la luz en todo el edificio.",
+    "lv": "Am ganze Gebai ass de Stroum ausgefall."
+   },
+   {
+    "es": "En esta habitación hay mucha luz.",
+    "lv": "An dësem Zëmmer ass vill Liicht."
+   },
+   {
+    "es": "De noche se ven las luces de la ciudad.",
+    "lv": "Nuets gesäit een d'Luuchte vun der Stad."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la electricidad",
+    "meaning": "Stroum; Elektrizitéit",
+    "example": "Este coche funciona con electricidad. – Dësen Auto fiert mat Stroum."
+   },
+   {
+    "word": "la lámpara",
+    "meaning": "Luucht",
+    "example": "He comprado una lámpara nueva. – Ech hunn eng nei Luucht kaaft."
+   },
+   {
+    "word": "la oscuridad",
+    "meaning": "Däischtert",
+    "example": "El niño tiene miedo a la oscuridad. – D'Kand huet Angscht virun der Däischtert."
+   }
+  ],
+  "tip": [
+   "Mat encender (umaachen) an apagar (ausmaachen) ass et d'Liicht, mat pagar a factura de Stroum.",
+   "Den Ausdrock dar a luz heescht „e Kand op d'Welt bréngen“."
+  ],
+  "important": [
+   "D'Wuert ass weiblech: la luz, net „el luz“.",
+   "D'Méizuel schreift ee mat c: luces, net „luzes“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "luz"
+     ],
+     "purple": [
+      "Liicht",
+      "Stroum"
+     ]
+    },
+    {
+     "blue": [
+      "la factura de la luz",
+      "Se ha ido la luz."
+     ],
+     "purple": [
+      "Stroum",
+      "Stroumrechnung"
+     ]
+    },
+    {
+     "blue": [
+      "z",
+      "c",
+      "la luz",
+      "las luces"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "luz"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Liicht"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "luz"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Stroum"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "luz"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Stroum"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "luz"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Liicht"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "luces"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Luuchte"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la electricidad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Stroum",
+       "Elektrizitéit"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la lámpara"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Luucht"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la oscuridad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Däischtert"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "encender",
+      "apagar",
+      "pagar",
+      "factura"
+     ],
+     "purple": [
+      "Liicht",
+      "Stroum"
+     ]
+    },
+    {
+     "blue": [
+      "dar a luz"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la luz"
+     ]
+    },
+    {
+     "blue": [
+      "c",
+      "luces"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:379",
+  "level": "A1",
+  "es": "la regla",
+  "type": "POLY",
+  "translation": "Lineal • Reegel • Period",
+  "forms": [
+   "regla",
+   "reglas"
+  ],
+  "explanation": [
+   "Haaptiddi: regla ass an der Schoultäsch e Lineal, am Spill oder an der Grammaire awer eng Reegel.",
+   "An der Ëmgangssprooch ass la regla och d'Period: tener la regla — seng Period hunn.",
+   "D'Méizuel las reglas heescht meeschtens Reegelen: las reglas del juego — d'Reegele vum Spill."
+  ],
+  "examples": [
+   {
+    "es": "Necesito una regla para dibujar una línea.",
+    "lv": "Ech brauch e Lineal, fir eng Linn ze zeechnen."
+   },
+   {
+    "es": "No conozco las reglas del juego.",
+    "lv": "Ech kennen d'Reegele vum Spill net."
+   },
+   {
+    "es": "Me duele la tripa porque tengo la regla.",
+    "lv": "De Bauch deet mir wéi, well ech meng Period hunn."
+   },
+   {
+    "es": "Mi regla mide treinta centímetros.",
+    "lv": "Mäi Lineal ass drësseg Zentimeter laang."
+   },
+   {
+    "es": "Esta regla de gramática es fácil.",
+    "lv": "Dës Reegel an der Grammaire ass einfach."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la norma",
+    "meaning": "Norm; Reegel",
+    "example": "En la piscina hay normas. – An der Schwämm ginn et Reegelen."
+   },
+   {
+    "word": "la ley",
+    "meaning": "Gesetz",
+    "example": "La ley es igual para todos. – D'Gesetz ass fir jiddereen d'selwecht."
+   },
+   {
+    "word": "el metro",
+    "meaning": "Miessband; Meter",
+    "example": "Mide la mesa con el metro. – Miess den Dësch mam Miessband."
+   }
+  ],
+  "tip": [
+   "Mat dibujar oder medir ass et e Lineal, mat juego oder gramática eng Reegel, mat tener la d'Period.",
+   "Por regla general heescht „normalerweis, meeschtens“."
+  ],
+  "important": [
+   "Fir d'Period steet d'Wuert an der Eenzuel: la regla. D'Méizuel las reglas versteet ee meeschtens als Reegelen.",
+   "E Gesetz vum Staat ass la ley, net la regla."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "regla"
+     ],
+     "purple": [
+      "Lineal",
+      "Reegel"
+     ]
+    },
+    {
+     "blue": [
+      "la regla",
+      "tener la regla"
+     ],
+     "purple": [
+      "Period"
+     ]
+    },
+    {
+     "blue": [
+      "las reglas",
+      "las reglas del juego"
+     ],
+     "purple": [
+      "Reegelen",
+      "Reegele"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "regla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Lineal"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reglas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Reegele"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "regla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Period"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "regla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Lineal"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "regla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Reegel"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la norma"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Norm",
+       "Reegel"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la ley"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Gesetz"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el metro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Miessband",
+       "Meter"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "dibujar",
+      "medir",
+      "juego",
+      "gramática",
+      "tener la"
+     ],
+     "purple": [
+      "Lineal",
+      "Reegel",
+      "Period"
+     ]
+    },
+    {
+     "blue": [
+      "Por regla general"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la regla",
+      "las reglas"
+     ],
+     "purple": [
+      "Period",
+      "Reegelen"
+     ]
+    },
+    {
+     "blue": [
+      "la ley",
+      "la regla"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:384",
+  "level": "A1",
+  "es": "el aire",
+  "type": "POLY",
+  "translation": "Loft • Wand • Ausgesinn",
+  "forms": [
+   "aire"
+  ],
+  "explanation": [
+   "Haaptiddi: aire ass d'Loft, déi mir ootmen, an an der Ëmgangssprooch och de Wand: Hace aire. — Et geet Wand.",
+   "Bei engem Mënsch ass aire d'Ausgesinn, den Androck, deen hie mécht: un aire triste — en traureg Ausgesinn.",
+   "Al aire libre heescht „dobaussen, an der frëscher Loft“."
+  ],
+  "examples": [
+   {
+    "es": "Abre la ventana, necesito aire.",
+    "lv": "Maach d'Fënster op, ech brauch Loft."
+   },
+   {
+    "es": "Hoy hace mucho aire en la playa.",
+    "lv": "Haut geet vill Wand op der Plage."
+   },
+   {
+    "es": "Tu profesor tiene un aire simpático.",
+    "lv": "Däi Proff huet e sympathescht Ausgesinn."
+   },
+   {
+    "es": "El aire de la montaña es muy limpio.",
+    "lv": "D'Loft an de Bierger ass ganz propper."
+   },
+   {
+    "es": "El aire se ha llevado mi sombrero.",
+    "lv": "De Wand huet mäin Hutt matgeholl."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el viento",
+    "meaning": "Wand",
+    "example": "El viento viene del norte. – De Wand kënnt aus dem Norden."
+   },
+   {
+    "word": "el aspecto",
+    "meaning": "Ausgesinn",
+    "example": "Tienes muy buen aspecto. – Du gesäis ganz gutt aus."
+   },
+   {
+    "word": "el cielo",
+    "meaning": "Himmel",
+    "example": "El cielo está azul. – Den Himmel ass blo."
+   }
+  ],
+  "tip": [
+   "Mat hace ass et de Wand, mat respirar (ootmen) oder limpio d'Loft, mat tener un aire an engem Adjektiv d'Ausgesinn.",
+   "El aire acondicionado ass d'Klimaanlag."
+  ],
+  "important": [
+   "Am Wiederbericht heescht de Wand el viento. Hace aire ass Alldagssprooch.",
+   "D'Wuert ass männlech: el aire fresco, net „la aire fresca“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "aire",
+      "Hace aire."
+     ],
+     "purple": [
+      "Loft",
+      "Wand"
+     ]
+    },
+    {
+     "blue": [
+      "aire",
+      "un aire triste"
+     ],
+     "purple": [
+      "Ausgesinn"
+     ]
+    },
+    {
+     "blue": [
+      "Al aire libre"
+     ],
+     "purple": [
+      "Loft"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "aire"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Loft"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aire"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Wand"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aire"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ausgesinn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aire"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Loft"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aire"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Wand"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el viento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Wand"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el aspecto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Ausgesinn"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cielo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Himmel"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "hace",
+      "respirar",
+      "limpio",
+      "tener un aire"
+     ],
+     "purple": [
+      "Wand",
+      "Loft",
+      "Ausgesinn"
+     ]
+    },
+    {
+     "blue": [
+      "El aire acondicionado"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el viento",
+      "Hace aire"
+     ],
+     "purple": [
+      "Wand"
+     ]
+    },
+    {
+     "blue": [
+      "el aire fresco"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:391",
+  "level": "A1",
+  "es": "pintar",
+  "type": "POLY",
+  "translation": "Usträichen • Molen",
+  "forms": [
+   "pintar",
+   "pinta",
+   "pinto",
+   "pintó",
+   "pintado"
+  ],
+  "explanation": [
+   "Haaptiddi: pintar heescht bei enger Mauer usträichen, bei engem Bild awer molen.",
+   "D'Bedeitung erkenns du um Objet: pintar la pared — d'Mauer usträichen, pintar un cuadro — e Bild molen.",
+   "D'Faarf kënnt mat de dobäi: pintar la puerta de verde — d'Dier gréng usträichen."
+  ],
+  "examples": [
+   {
+    "es": "Mañana voy a pintar la cocina.",
+    "lv": "Muer sträichen ech d'Kichen un."
+   },
+   {
+    "es": "Mi tía pinta flores y paisajes.",
+    "lv": "Meng Tatta moolt Blummen a Landschaften."
+   },
+   {
+    "es": "Hemos pintado la puerta de azul.",
+    "lv": "Mir hunn d'Dier blo ugestrach."
+   },
+   {
+    "es": "Picasso pintó este cuadro.",
+    "lv": "De Picasso huet dëst Bild gemoolt."
+   },
+   {
+    "es": "Los fines de semana pinto en el jardín.",
+    "lv": "De Weekend molen ech am Gaart."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dibujar",
+    "meaning": "zeechnen",
+    "example": "Dibuja una casa con lápiz. – Zeechen en Haus mam Bläistëft."
+   },
+   {
+    "word": "teñir",
+    "meaning": "fierwen (Hoer, Stoff)",
+    "example": "Me tiño el pelo en casa. – Ech fierwe mir d'Hoer doheem."
+   },
+   {
+    "word": "la pintura",
+    "meaning": "Faarf; Molerei",
+    "example": "La pintura todavía está fresca. – D'Faarf ass nach frësch."
+   }
+  ],
+  "tip": [
+   "Wann um Enn e Bild do ass (un cuadro), ass et molen, wann eng Mauer, eng Dier oder e Stull eng aner Faarf huet, usträichen.",
+   "Pintarse heescht sech schminken: Se pinta los labios. — Si mécht sech Lëpsestëft op d'Lëpsen."
+  ],
+  "important": [
+   "Hoer fierwen heescht teñir, net pintar.",
+   "Mam Bläistëft zeechnen heescht dibujar, net pintar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pintar"
+     ],
+     "purple": [
+      "usträichen",
+      "molen"
+     ]
+    },
+    {
+     "blue": [
+      "pintar la pared",
+      "pintar un cuadro"
+     ],
+     "purple": [
+      "usträichen",
+      "molen"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "pintar la puerta de verde"
+     ],
+     "purple": [
+      "usträichen"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pintar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sträichen",
+       "un"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pinta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "moolt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pintado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ugestrach"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pintó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gemoolt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pinto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "molen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dibujar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zeechnen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "teñir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fierwen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pintura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Faarf",
+       "Molerei"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "un cuadro"
+     ],
+     "purple": [
+      "molen",
+      "usträichen"
+     ]
+    },
+    {
+     "blue": [
+      "Pintarse",
+      "Se pinta los labios."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "teñir",
+      "pintar"
+     ]
+    },
+    {
+     "blue": [
+      "dibujar",
+      "pintar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:404",
+  "level": "A1",
+  "es": "el metro",
+  "type": "POLY",
+  "translation": "Meter • Metro • Miessband",
+  "forms": [
+   "metro",
+   "metros"
+  ],
+  "explanation": [
+   "Haaptiddi: metro ass d'Moossunitéit Meter an och den Zuch ënnert dem Buedem, d'Metro.",
+   "Doheem an am Atelier ass el metro e Miessband.",
+   "Mat enger Zuel ass et de Meter: cien metros. Mat en, coger oder estación ass et d'Metro."
+  ],
+  "examples": [
+   {
+    "es": "La mesa mide un metro.",
+    "lv": "Den Dësch ass ee Meter laang."
+   },
+   {
+    "es": "Voy al trabajo en metro.",
+    "lv": "Ech fuere mat der Metro op d'Aarbecht."
+   },
+   {
+    "es": "¿Tienes un metro para medir la ventana?",
+    "lv": "Hues du e Miessband, fir d'Fënster ze moossen?"
+   },
+   {
+    "es": "La piscina está a cien metros.",
+    "lv": "D'Schwämm ass honnert Meter vun hei ewech."
+   },
+   {
+    "es": "El metro de Madrid es muy grande.",
+    "lv": "D'Metro vu Madrid ass ganz grouss."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el kilómetro",
+    "meaning": "Kilometer",
+    "example": "El pueblo está a dos kilómetros. – D'Duerf ass zwee Kilometer vun hei ewech."
+   },
+   {
+    "word": "la regla",
+    "meaning": "Lineal",
+    "example": "Usa la regla para la línea. – Benotz de Lineal fir d'Linn."
+   },
+   {
+    "word": "el tren",
+    "meaning": "Zuch",
+    "example": "El tren llega tarde. – Den Zuch huet Verspéidung."
+   }
+  ],
+  "tip": [
+   "Kuck op d'Verb: medir con el metro — mam Miessband moossen, ir en metro — mat der Metro fueren.",
+   "E Quadratmeter ass el metro cuadrado."
+  ],
+  "important": [
+   "Fir ze soen, datt ee mat der Metro fiert, benotzt een en metro, net „con metro“.",
+   "Op Lëtzebuergesch sinn de „Meter“ an d'„Metro“ zwee verschidde Wierder. Op Spuenesch ass béides dat selwecht Wuert metro."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "metro"
+     ],
+     "purple": [
+      "Meter",
+      "Metro"
+     ]
+    },
+    {
+     "blue": [
+      "el metro"
+     ],
+     "purple": [
+      "Miessband"
+     ]
+    },
+    {
+     "blue": [
+      "cien metros",
+      "en",
+      "coger",
+      "estación"
+     ],
+     "purple": [
+      "Meter",
+      "Metro"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "metro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Meter"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "metro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Metro"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "metro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Miessband"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "metros"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Meter"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "metro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Metro"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el kilómetro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Kilometer"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la regla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Lineal"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el tren"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Zuch"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "medir con el metro",
+      "ir en metro"
+     ],
+     "purple": [
+      "Miessband",
+      "Metro"
+     ]
+    },
+    {
+     "blue": [
+      "el metro cuadrado"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "en metro"
+     ],
+     "purple": [
+      "Metro"
+     ]
+    },
+    {
+     "blue": [
+      "metro"
+     ],
+     "purple": [
+      "Meter",
+      "Metro"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:429",
+  "level": "A1",
+  "es": "la noche",
+  "type": "POLY",
+  "translation": "Nuecht • Owend",
+  "forms": [
+   "noche",
+   "noches"
+  ],
+  "explanation": [
+   "Haaptiddi: noche ass d'Nuecht, d'Spuenier nennen awer och de spéiden Owend esou, wann et schonn däischter ass.",
+   "Esta noche heescht dacks „haut den Owend“: Esta noche cenamos fuera. — Haut den Owend iesse mir auswäerts.",
+   "Por la noche ka souwuel „an der Nuecht“ wéi „den Owend“ heeschen; dat weist d'Handlung."
+  ],
+  "examples": [
+   {
+    "es": "Los búhos cazan de noche.",
+    "lv": "D'Eile ginn an der Nuecht op d'Juegd."
+   },
+   {
+    "es": "A las diez de la noche cenamos.",
+    "lv": "Owes um zéng Auer iesse mir z'Owend."
+   },
+   {
+    "es": "He dormido mal toda la noche.",
+    "lv": "Ech hunn déi ganz Nuecht schlecht geschlof."
+   },
+   {
+    "es": "El sábado por la noche vamos al teatro.",
+    "lv": "Samschdeg den Owend gi mir an den Theater."
+   },
+   {
+    "es": "El hotel cuesta ochenta euros por noche.",
+    "lv": "Den Hotel kascht achtzeg Euro d'Nuecht."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la tarde",
+    "meaning": "Nomëtteg; fréien Owend",
+    "example": "Trabajo por la tarde. – Ech schaffen nomëttes."
+   },
+   {
+    "word": "la medianoche",
+    "meaning": "Mëtternuecht",
+    "example": "El tren sale a medianoche. – Den Zuch fiert um Mëtternuecht fort."
+   },
+   {
+    "word": "el día",
+    "meaning": "Dag",
+    "example": "Hoy hace un día precioso. – Haut ass e wonnerschéinen Dag."
+   }
+  ],
+  "tip": [
+   "Wann d'Leit z'Owend iessen, e Film kucken oder op Besuch ginn, ass noche den Owend, wa si schlofen, d'Nuecht.",
+   "De Grouss Buenas noches passt souwuel owes („gudden Owend“) wéi och virum Schlofegoen („gutt Nuecht“)."
+  ],
+  "important": [
+   "Gëschter den Owend heescht anoche: an engem Wuert, ouni la.",
+   "Bei der Auerzäit benotz de: las once de la noche, net „las once por la noche“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "noche"
+     ],
+     "purple": [
+      "Nuecht",
+      "Owend"
+     ]
+    },
+    {
+     "blue": [
+      "Esta noche",
+      "Esta noche cenamos fuera."
+     ],
+     "purple": [
+      "Owend"
+     ]
+    },
+    {
+     "blue": [
+      "Por la noche"
+     ],
+     "purple": [
+      "Nuecht",
+      "Owend"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "noche"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nuecht"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "noche"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Owes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "noche"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nuecht"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "noche"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Owend"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "noche"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nuecht"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la tarde"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Nomëtteg",
+       "fréien Owend"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la medianoche"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Mëtternuecht"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el día"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Dag"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "noche"
+     ],
+     "purple": [
+      "Owend",
+      "Nuecht"
+     ]
+    },
+    {
+     "blue": [
+      "Buenas noches"
+     ],
+     "purple": [
+      "owes",
+      "Owend",
+      "Nuecht"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "anoche",
+      "la"
+     ],
+     "purple": [
+      "Owend"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "las once de la noche"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:436",
+  "level": "A1",
+  "es": "no",
+  "type": "POLY",
+  "translation": "Neen • Net",
+  "forms": [
+   "no"
+  ],
+  "explanation": [
+   "Haaptiddi: no als Äntwert heescht neen, virun engem Verb awer net. Op Lëtzebuergesch steet dat „net“ meeschtens nom Verb.",
+   "An engem Saz kann béides stoen: No, no quiero. — Neen, ech wëll net.",
+   "No steet direkt virum Verb oder viru me, te, lo: No lo sé. — Ech weess et net."
+  ],
+  "examples": [
+   {
+    "es": "¿Tienes hambre? No, gracias.",
+    "lv": "Hues du Honger? Neen, merci."
+   },
+   {
+    "es": "Hoy no trabajo.",
+    "lv": "Haut schaffen ech net."
+   },
+   {
+    "es": "Mi hermano no come carne.",
+    "lv": "Mäi Brudder ësst kee Fleesch."
+   },
+   {
+    "es": "No, el museo está cerrado.",
+    "lv": "Neen, de Musée ass zou."
+   },
+   {
+    "es": "No me gusta el invierno.",
+    "lv": "De Wanter gefält mir net."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sí",
+    "meaning": "jo",
+    "example": "Sí, claro que voy. – Jo, kloer ginn ech dohinner."
+   },
+   {
+    "word": "nunca",
+    "meaning": "ni",
+    "example": "Nunca llega a tiempo. – Hie kënnt ni mat Zäit."
+   },
+   {
+    "word": "tampoco",
+    "meaning": "och net",
+    "example": "Yo tampoco lo sé. – Ech weess et och net."
+   }
+  ],
+  "tip": [
+   "Wann no no e Komma steet, heescht et neen, wann e Verb dono steet, net.",
+   "Um Enn vum Saz heescht ¿no? „net wouer?“: Eres Pedro, ¿no? — Du bass de Pedro, net wouer?"
+  ],
+  "important": [
+   "Zwou Negatiounen an engem Saz sinn op Spuenesch richteg: No veo nada. — Ech gesinn näischt.",
+   "Wann nunca oder nadie virum Verb steet, brauch ee keen no méi: Nunca bebo café, net „Nunca no bebo café“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "no"
+     ],
+     "purple": [
+      "neen",
+      "net"
+     ]
+    },
+    {
+     "blue": [
+      "No, no quiero."
+     ],
+     "purple": [
+      "Neen",
+      "net"
+     ]
+    },
+    {
+     "blue": [
+      "No",
+      "me",
+      "te",
+      "lo",
+      "No lo sé."
+     ],
+     "purple": [
+      "net"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "No"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Neen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "no"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "net"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "no"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kee"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "No"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Neen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "No"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "net"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sí"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jo"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "nunca"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ni"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tampoco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "och net"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "no"
+     ],
+     "purple": [
+      "neen",
+      "net"
+     ]
+    },
+    {
+     "blue": [
+      "¿no?",
+      "Eres Pedro, ¿no?"
+     ],
+     "purple": [
+      "net"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "No veo nada."
+     ]
+    },
+    {
+     "blue": [
+      "nunca",
+      "nadie",
+      "no",
+      "Nunca bebo café"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:455",
+  "level": "A1",
+  "es": "el número",
+  "type": "POLY",
+  "translation": "Zuel • Nummer • Unzuel",
+  "forms": [
+   "número",
+   "números"
+  ],
+  "explanation": [
+   "Haaptiddi: número ass an der Mathematik eng Zuel, beim Telefon, bei engem Haus oder bei Schong awer eng Nummer.",
+   "El número de mat engem Substantiv an der Méizuel ass d'Unzuel: el número de alumnos — d'Unzuel vu Schüler.",
+   "Och d'Ausgab vun enger Zeitung oder Zäitschrëft ass eng Nummer: el último número de la revista."
+  ],
+  "examples": [
+   {
+    "es": "El siete es mi número favorito.",
+    "lv": "Siwen ass meng léifst Zuel."
+   },
+   {
+    "es": "¿Cuál es tu número de teléfono?",
+    "lv": "Wat ass deng Telefonsnummer?"
+   },
+   {
+    "es": "El número de turistas crece cada año.",
+    "lv": "D'Unzuel vun den Touriste wiisst all Joer."
+   },
+   {
+    "es": "Escribe los números del uno al diez.",
+    "lv": "Schreif d'Zuele vun eent bis zéng op."
+   },
+   {
+    "es": "Mi habitación es la número doce.",
+    "lv": "Mäin Zëmmer ass d'Nummer zwielef."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la cifra",
+    "meaning": "Ziffer; Zuel",
+    "example": "El código tiene cuatro cifras. – De Code huet véier Zifferen."
+   },
+   {
+    "word": "la cantidad",
+    "meaning": "Quantitéit",
+    "example": "Usa una pequeña cantidad de aceite. – Huel eng kleng Quantitéit Ueleg."
+   },
+   {
+    "word": "la talla",
+    "meaning": "Gréisst (bei Kleeder)",
+    "example": "¿Qué talla usas? – Wéi eng Gréisst hues du?"
+   }
+  ],
+  "tip": [
+   "Wann een eppes ziele kann a „Wéi vill?“ freet, ass el número de d'Unzuel. Wann een domat eppes fënnt oder erkennt, ass et eng Nummer.",
+   "Eng gerued Zuel ass número par, eng ongerued número impar."
+  ],
+  "important": [
+   "D'Gréisst vu Schong ass el número, d'Gréisst vu Kleeder awer la talla.",
+   "Vergiess den Accent net: número. Ouni Accent heescht numero „ech nummeréieren“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "número"
+     ],
+     "purple": [
+      "Zuel",
+      "Nummer"
+     ]
+    },
+    {
+     "blue": [
+      "El número de",
+      "el número de alumnos"
+     ],
+     "purple": [
+      "Unzuel"
+     ]
+    },
+    {
+     "blue": [
+      "el último número de la revista"
+     ],
+     "purple": [
+      "Nummer"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "número"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Zuel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "número"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Telefonsnummer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "número"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Unzuel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "números"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Zuele"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "número"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nummer"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la cifra"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Ziffer",
+       "Zuel"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la cantidad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Quantitéit"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la talla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Gréisst"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el número de"
+     ],
+     "purple": [
+      "Unzuel",
+      "Nummer"
+     ]
+    },
+    {
+     "blue": [
+      "número par",
+      "número impar"
+     ],
+     "purple": [
+      "Zuel"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el número",
+      "la talla"
+     ]
+    },
+    {
+     "blue": [
+      "número",
+      "numero"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:468",
+  "level": "A1",
+  "es": "el par",
+  "type": "POLY",
+  "translation": "Puer • Gerued Zuel",
+  "forms": [
+   "par",
+   "pares"
+  ],
+  "explanation": [
+   "Haaptiddi: un par ass e Puer — zwou Saachen, déi zesummegehéieren: un par de zapatos — e Puer Schong.",
+   "An der Ëmgangssprooch heescht un par de och „e puer“, also eng kleng Unzuel: un par de días — e puer Deeg.",
+   "An der Mathematik ass par en Adjektiv: un número par ass eng gerued Zuel, déi een duerch zwee deele kann."
+  ],
+  "examples": [
+   {
+    "es": "He comprado un par de calcetines.",
+    "lv": "Ech hunn e Puer Strëmp kaaft."
+   },
+   {
+    "es": "Ocho es un número par.",
+    "lv": "Aacht ass eng gerued Zuel."
+   },
+   {
+    "es": "Vuelvo en un par de minutos.",
+    "lv": "Ech sinn an e puer Minutten erëm do."
+   },
+   {
+    "es": "Tengo tres pares de botas.",
+    "lv": "Ech hunn dräi Puer Stiwwelen."
+   },
+   {
+    "es": "Los números pares están a la derecha.",
+    "lv": "Déi gerued Zuele sinn op der rietser Säit."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la pareja",
+    "meaning": "Koppel (zwee Mënschen); Partner",
+    "example": "Son una pareja feliz. – Si sinn eng glécklech Koppel."
+   },
+   {
+    "word": "impar",
+    "meaning": "ongerued (Zuel)",
+    "example": "El cinco es un número impar. – Fënnef ass eng ongerued Zuel."
+   },
+   {
+    "word": "doble",
+    "meaning": "duebel; fir zwou Persounen",
+    "example": "Quiero una habitación doble. – Ech wëll en Zëmmer fir zwou Persounen."
+   }
+  ],
+  "tip": [
+   "Mat un an de ass et e Puer oder e puer, nom Wuert número eng gerued Zuel.",
+   "D'Wuert par ass kuerz a männlech: el par, los pares."
+  ],
+  "important": [
+   "Zwee Mënschen, déi sech gär hunn, sinn una pareja, net „un par“.",
+   "Op Lëtzebuergesch schreift een zwou zesummegehéierend Saache grouss, „e Puer Schong“, an eng kleng Unzuel kleng, „e puer Deeg“. Op Spuenesch ass béides un par de."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "un par",
+      "un par de zapatos"
+     ],
+     "purple": [
+      "Puer"
+     ]
+    },
+    {
+     "blue": [
+      "un par de",
+      "un par de días"
+     ],
+     "purple": [
+      "puer"
+     ]
+    },
+    {
+     "blue": [
+      "par",
+      "un número par"
+     ],
+     "purple": [
+      "gerued Zuel"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "par"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Puer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "par"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gerued Zuel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "par"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "puer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pares"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Puer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pares"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gerued Zuele"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la pareja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Koppel",
+       "Partner"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "impar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ongerued"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "doble"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "duebel",
+       "fir zwou Persounen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "un",
+      "de",
+      "número"
+     ],
+     "purple": [
+      "Puer",
+      "puer",
+      "gerued Zuel"
+     ]
+    },
+    {
+     "blue": [
+      "par",
+      "el par",
+      "los pares"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "una pareja"
+     ]
+    },
+    {
+     "blue": [
+      "un par de"
+     ],
+     "purple": [
+      "Puer",
+      "puer"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:468",
+  "level": "A1",
+  "es": "la pareja",
+  "type": "POLY",
+  "translation": "Koppel • Partner",
+  "forms": [
+   "pareja",
+   "parejas"
+  ],
+  "explanation": [
+   "Haaptiddi: pareja sinn zwee Mënschen zesummen — eng Koppel, mat mi, tu, su awer een eenzege Mënsch — de Partner oder d'Partnerin.",
+   "D'Wuert ass ëmmer weiblech, och bei engem Mann: Mi pareja se llama Juan.",
+   "Och a Spiller a beim Danzen ass pareja de Partner, an en parejas heescht „zu zwee“."
+  ],
+  "examples": [
+   {
+    "es": "Son una pareja muy simpática.",
+    "lv": "Si sinn eng ganz sympathesch Koppel."
+   },
+   {
+    "es": "Vivo con mi pareja desde hace un año.",
+    "lv": "Ech wunnen zënter engem Joer mat mengem Partner zesummen."
+   },
+   {
+    "es": "En clase trabajamos en parejas.",
+    "lv": "Am Cours schaffe mir mat engem Partner."
+   },
+   {
+    "es": "¿Tu pareja también habla español?",
+    "lv": "Schwätzt däi Partner och Spuenesch?"
+   },
+   {
+    "es": "Una pareja joven ha comprado la casa.",
+    "lv": "Eng jonk Koppel huet d'Haus kaaft."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el par",
+    "meaning": "Puer (Saachen)",
+    "example": "Necesito un par de guantes. – Ech brauch e Puer Händschen."
+   },
+   {
+    "word": "el marido",
+    "meaning": "Mann (bestuet)",
+    "example": "Mi marido trabaja en casa. – Mäi Mann schafft doheem."
+   },
+   {
+    "word": "el novio",
+    "meaning": "Frënd; Bräitchemann",
+    "example": "Mi novio vive en Málaga. – Mäi Frënd wunnt zu Málaga."
+   }
+  ],
+  "tip": [
+   "Wann et am Saz ëm zwee Mënschen an una pareja geet, ass et eng Koppel, bei mi pareja de Partner.",
+   "Mi pareja verréit näischt iwwer d'Geschlecht. Dat ass e praktescht, neutraalt Wuert."
+  ],
+  "important": [
+   "Och bei engem Mann seet een mi pareja, net „mi parejo“.",
+   "E Puer Schong oder Strëmp ass un par, net „una pareja“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pareja",
+      "mi",
+      "tu",
+      "su"
+     ],
+     "purple": [
+      "Koppel",
+      "Partner",
+      "Partnerin"
+     ]
+    },
+    {
+     "blue": [
+      "Mi pareja se llama Juan."
+     ]
+    },
+    {
+     "blue": [
+      "pareja",
+      "en parejas"
+     ],
+     "purple": [
+      "Partner"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pareja"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Koppel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pareja"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Partner"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "parejas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Partner"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pareja"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Partner"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pareja"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Koppel"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el par"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Puer"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el marido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Mann"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el novio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Frënd",
+       "Bräitchemann"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "una pareja",
+      "mi pareja"
+     ],
+     "purple": [
+      "Koppel",
+      "Partner"
+     ]
+    },
+    {
+     "blue": [
+      "Mi pareja"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "mi pareja"
+     ]
+    },
+    {
+     "blue": [
+      "un par"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:475",
+  "level": "A1",
+  "es": "la planta",
+  "type": "POLY",
+  "translation": "Planz • Stack • Fousssuel • Fabrick",
+  "forms": [
+   "planta",
+   "plantas"
+  ],
+  "explanation": [
+   "Haaptiddi: planta ass eng Planz, an engem Gebai awer e Stack.",
+   "La planta del pie ass d'Fousssuel.",
+   "An der Industrie ass planta eng Fabrick oder en Deel dovun: la planta de coches — d'Fabrick fir Autoen."
+  ],
+  "examples": [
+   {
+    "es": "Riego las plantas dos veces por semana.",
+    "lv": "Ech begéissen d'Planzen zweemol an der Woch."
+   },
+   {
+    "es": "En cada planta hay cuatro pisos.",
+    "lv": "Op all Stack si véier Wunnengen."
+   },
+   {
+    "es": "Me duele la planta del pie.",
+    "lv": "D'Fousssuel deet mir wéi."
+   },
+   {
+    "es": "En esta planta fabrican coches.",
+    "lv": "An dëser Fabrick ginn Autoe gebaut."
+   },
+   {
+    "es": "El restaurante está en la última planta.",
+    "lv": "De Restaurant ass um leschte Stack."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el piso",
+    "meaning": "Wunneng; Stack",
+    "example": "Busco un piso pequeño. – Ech sichen eng kleng Wunneng."
+   },
+   {
+    "word": "la flor",
+    "meaning": "Blumm; Bléi",
+    "example": "Te he traído una flor. – Ech hunn dir eng Blumm matbruecht."
+   },
+   {
+    "word": "la fábrica",
+    "meaning": "Fabrick",
+    "example": "Mi tío trabaja en una fábrica. – Mäi Monni schafft an enger Fabrick."
+   }
+  ],
+  "tip": [
+   "Mat regar (begéissen) ass et eng Planz, mat primera, segunda oder baja e Stack, mat del pie d'Fousssuel.",
+   "La planta baja ass de Rez-de-chaussée."
+  ],
+  "important": [
+   "Pass op beim Zielen: la primera planta ass den éischte Stack, also deen iwwer la planta baja, genee wéi zu Lëtzebuerg.",
+   "Eng Zëmmerplanz ass la planta de interior, net „la planta de habitación“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "planta"
+     ],
+     "purple": [
+      "Planz",
+      "Stack"
+     ]
+    },
+    {
+     "blue": [
+      "La planta del pie"
+     ],
+     "purple": [
+      "Fousssuel"
+     ]
+    },
+    {
+     "blue": [
+      "planta",
+      "la planta de coches"
+     ],
+     "purple": [
+      "Fabrick"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "plantas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Planzen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "planta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Stack"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "planta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Fousssuel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "planta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Fabrick"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "planta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Stack"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el piso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Wunneng",
+       "Stack"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la flor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Blumm",
+       "Bléi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la fábrica"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Fabrick"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "regar",
+      "primera",
+      "segunda",
+      "baja",
+      "del pie"
+     ],
+     "purple": [
+      "Planz",
+      "Stack",
+      "Fousssuel"
+     ]
+    },
+    {
+     "blue": [
+      "La planta baja"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la primera planta",
+      "la planta baja"
+     ],
+     "purple": [
+      "Stack"
+     ]
+    },
+    {
+     "blue": [
+      "la planta de interior"
+     ],
+     "purple": [
+      "Zëmmerplanz"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:478",
+  "level": "A1",
+  "es": "el sitio",
+  "type": "POLY",
+  "translation": "Plaz • Belagerung",
+  "forms": [
+   "sitio",
+   "sitios"
+  ],
+  "explanation": [
+   "Haaptiddi: sitio ass eng Plaz — souwuel e Punkt op der Kaart wéi och eng fräi Plaz, wou ee sech hisetzen oder eppes histelle kann.",
+   "An der Geschicht an a Krichsberichter ass el sitio d'Belagerung vun enger Stad: el sitio de Zaragoza — d'Belagerung vu Saragossa.",
+   "Bei enger fräier Plaz steet keen Artikel: No hay sitio. — Et ass keng Plaz."
+  ],
+  "examples": [
+   {
+    "es": "Este es un sitio muy bonito.",
+    "lv": "Dat ass eng ganz schéi Plaz."
+   },
+   {
+    "es": "El sitio de la ciudad duró dos meses.",
+    "lv": "D'Belagerung vun der Stad huet zwee Méint gedauert."
+   },
+   {
+    "es": "¿Hay sitio para mí?",
+    "lv": "Ass do Plaz fir mech?"
+   },
+   {
+    "es": "He estado en muchos sitios de España.",
+    "lv": "Ech war schonn op ville Plazen a Spuenien."
+   },
+   {
+    "es": "Deja las llaves en su sitio.",
+    "lv": "Lee d'Schlësselen op hir Plaz."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el lugar",
+    "meaning": "Uert; Plaz",
+    "example": "Es un lugar tranquilo. – Dat ass eng roueg Plaz."
+   },
+   {
+    "word": "la plaza",
+    "meaning": "Plaz (an der Stad, am Bus, am Cours)",
+    "example": "No quedan plazas en el curso. – Am Cours si keng Plaze méi fräi."
+   },
+   {
+    "word": "el asiento",
+    "meaning": "Sëtz; Sëtzplaz",
+    "example": "Este asiento está libre. – Dës Sëtzplaz ass fräi."
+   }
+  ],
+  "tip": [
+   "Am Alldag ass sitio bal ëmmer eng Plaz. D'Belagerung fënns du a Geschichtsbicher, bei de Wierder ciudad, castillo (Schlass) oder ejército (Arméi).",
+   "Um Internet ass el sitio web en Internetsite."
+  ],
+  "important": [
+   "Hacer sitio heescht Plaz maachen: ¿Me haces sitio? — Méchs du mir Plaz?",
+   "En ningún sitio heescht „néierens“, en todos los sitios awer „iwwerall“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sitio"
+     ],
+     "purple": [
+      "Plaz"
+     ]
+    },
+    {
+     "blue": [
+      "el sitio",
+      "el sitio de Zaragoza"
+     ],
+     "purple": [
+      "Belagerung"
+     ]
+    },
+    {
+     "blue": [
+      "No hay sitio."
+     ],
+     "purple": [
+      "Plaz"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sitio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Plaz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sitio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Belagerung"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sitio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Plaz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sitios"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Plazen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sitio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Plaz"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el lugar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Uert",
+       "Plaz"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la plaza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Plaz"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el asiento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Sëtz",
+       "Sëtzplaz"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sitio",
+      "ciudad",
+      "castillo",
+      "ejército"
+     ],
+     "purple": [
+      "Plaz",
+      "Belagerung"
+     ]
+    },
+    {
+     "blue": [
+      "el sitio web"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Hacer sitio",
+      "¿Me haces sitio?"
+     ],
+     "purple": [
+      "Plaz"
+     ]
+    },
+    {
+     "blue": [
+      "En ningún sitio",
+      "en todos los sitios"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:479",
+  "level": "A1",
+  "es": "el/la policía",
+  "type": "POLY",
+  "translation": "Police • Polizist",
+  "forms": [
+   "policía",
+   "policías"
+  ],
+  "explanation": [
+   "Haaptiddi: la policía ass d'Police als Institutioun, el policía awer een eenzege Polizist.",
+   "Den Artikel ass wichteg: el policía — de Polizist, la policía — d'Police oder d'Polizistin.",
+   "No la policía (d'Police) steet d'Verb an der Eenzuel: La policía viene."
+  ],
+  "examples": [
+   {
+    "es": "Hay que llamar a la policía.",
+    "lv": "Et muss een d'Police ruffen."
+   },
+   {
+    "es": "El policía nos enseñó el camino.",
+    "lv": "De Polizist huet eis de Wee gewisen."
+   },
+   {
+    "es": "La policía busca un coche negro.",
+    "lv": "D'Police sicht e schwaarzen Auto."
+   },
+   {
+    "es": "Dos policías están en la puerta.",
+    "lv": "Zwee Poliziste stinn un der Dier."
+   },
+   {
+    "es": "Mi vecina es policía.",
+    "lv": "Meng Nopesch ass Polizistin."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el agente",
+    "meaning": "Polizist; Agent",
+    "example": "El agente me pidió el carné. – De Polizist huet mech no mengem Ausweis gefrot."
+   },
+   {
+    "word": "la comisaría",
+    "meaning": "Policebüro",
+    "example": "La comisaría está cerca. – De Policebüro ass hei an der Géigend."
+   },
+   {
+    "word": "el bombero",
+    "meaning": "Pompjee",
+    "example": "Los bomberos apagaron el fuego. – D'Pompjeeën hunn d'Feier geläscht."
+   }
+  ],
+  "tip": [
+   "Mat el oder un ass et ëmmer e Polizist. Mat la ass meeschtens d'Police gemengt.",
+   "Zuelen an d'Méizuel weisen op Persounen hin: tres policías — dräi Polizisten."
+  ],
+  "important": [
+   "Op Spuenesch brauch „d'Police ruffen“ d'Präpositioun a: llamar a la policía.",
+   "Vergiess den Accent um í net: policía."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la policía",
+      "el policía"
+     ],
+     "purple": [
+      "Police",
+      "Polizist"
+     ]
+    },
+    {
+     "blue": [
+      "el policía",
+      "la policía"
+     ],
+     "purple": [
+      "Polizist",
+      "Police",
+      "Polizistin"
+     ]
+    },
+    {
+     "blue": [
+      "la policía",
+      "La policía viene."
+     ],
+     "purple": [
+      "Police"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "policía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Police"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "policía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Polizist"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "policía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Police"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "policías"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Poliziste"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "policía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Polizistin"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el agente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Polizist",
+       "Agent"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la comisaría"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Policebüro"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el bombero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Pompjee"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el",
+      "un",
+      "la"
+     ],
+     "purple": [
+      "Polizist",
+      "Police"
+     ]
+    },
+    {
+     "blue": [
+      "tres policías"
+     ],
+     "purple": [
+      "Polizisten"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "a",
+      "llamar a la policía"
+     ],
+     "purple": [
+      "Police"
+     ]
+    },
+    {
+     "blue": [
+      "í",
+      "policía"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:480",
+  "level": "A1",
+  "es": "el correo",
+  "type": "POLY",
+  "translation": "Post • E-Mail",
+  "forms": [
+   "correo",
+   "correos"
+  ],
+  "explanation": [
+   "Haaptiddi: correo ass d'Post — Bréiwer a Päck, haut awer dacks och eng E-Mail.",
+   "De ganzen Numm fir d'E-Mail ass el correo electrónico, am Alldag seet een einfach un correo.",
+   "Correos mat grousse Buschtaf an ouni Artikel ass d'spuenesch Postentreprise: Voy a Correos."
+  ],
+  "examples": [
+   {
+    "es": "Te envío el paquete por correo.",
+    "lv": "Ech schécken dir de Pak mat der Post."
+   },
+   {
+    "es": "¿Has leído mi correo?",
+    "lv": "Hues du meng E-Mail gelies?"
+   },
+   {
+    "es": "El correo llega por la mañana.",
+    "lv": "D'Post kënnt moies."
+   },
+   {
+    "es": "Tengo veinte correos sin leer.",
+    "lv": "Ech hunn zwanzeg net geliesen E-Mailen."
+   },
+   {
+    "es": "Escríbeme un correo con los detalles.",
+    "lv": "Schreif mir eng E-Mail mat den Detailer."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la carta",
+    "meaning": "Bréif",
+    "example": "Esta carta es para ti. – Dëse Bréif ass fir dech."
+   },
+   {
+    "word": "el mensaje",
+    "meaning": "Message; Noriicht",
+    "example": "Te dejo un mensaje. – Ech loossen dir e Message do."
+   },
+   {
+    "word": "el cartero",
+    "meaning": "Bréifdréier",
+    "example": "El cartero viene en moto. – De Bréifdréier kënnt mam Motorrad."
+   }
+  ],
+  "tip": [
+   "Mat un oder enger Zuel ass correo meeschtens eng E-Mail: un correo, dos correos. Por correo heescht meeschtens „mat der Post“.",
+   "Och el email gëtt verstanen, el correo ass awer dat richtegt spuenescht Wuert."
+  ],
+  "important": [
+   "Correo ass net een eenzele Bréif aus Pabeier: Dat ass la carta.",
+   "De Postbüro ass la oficina de Correos, net „el correo“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "correo"
+     ],
+     "purple": [
+      "Post",
+      "E-Mail"
+     ]
+    },
+    {
+     "blue": [
+      "el correo electrónico",
+      "un correo"
+     ],
+     "purple": [
+      "E-Mail"
+     ]
+    },
+    {
+     "blue": [
+      "Correos",
+      "Voy a Correos."
+     ],
+     "purple": [
+      "Postentreprise"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "correo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Post"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "correo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "E-Mail"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "correo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Post"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "correos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "E-Mailen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "correo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "E-Mail"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la carta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Bréif"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el mensaje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Message",
+       "Noriicht"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cartero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Bréifdréier"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "un",
+      "correo",
+      "un correo",
+      "dos correos",
+      "Por correo"
+     ],
+     "purple": [
+      "E-Mail",
+      "Post"
+     ]
+    },
+    {
+     "blue": [
+      "el email",
+      "el correo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Correo",
+      "la carta"
+     ]
+    },
+    {
+     "blue": [
+      "la oficina de Correos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:486",
+  "level": "A1",
+  "es": "el punto",
+  "type": "POLY",
+  "translation": "Punkt • Gestrécks • Stéch (vun enger Wonn)",
+  "forms": [
+   "punto",
+   "puntos"
+  ],
+  "explanation": [
+   "Haaptiddi: punto ass e Punkt — um Enn vum Saz, am Spill oder op der Kaart.",
+   "Hacer punto heescht strécken, an de punto heescht gestréckt: una chaqueta de punto — eng gestréckt Jackett.",
+   "An der Medezin sinn los puntos d'Stéch, mat deenen eng Wonn zougebitzt gëtt: Me han dado tres puntos. — Ech hunn dräi Stéch kritt."
+  ],
+  "examples": [
+   {
+    "es": "Al final de la frase va un punto.",
+    "lv": "Um Enn vum Saz kënnt e Punkt."
+   },
+   {
+    "es": "El punto de este jersey es muy fino.",
+    "lv": "D'Gestrécks vun dësem Pullover ass ganz fein."
+   },
+   {
+    "es": "Le han dado cinco puntos en la rodilla.",
+    "lv": "Hien huet fënnef Stéch um Knéi kritt."
+   },
+   {
+    "es": "Mi equipo tiene diez puntos.",
+    "lv": "Meng Equipe huet zéng Punkten."
+   },
+   {
+    "es": "Me gustan los guantes de punto.",
+    "lv": "Gestréckt Händsche gefale mir."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la coma",
+    "meaning": "Komma",
+    "example": "Aquí falta una coma. – Hei feelt e Komma."
+   },
+   {
+    "word": "la punta",
+    "meaning": "Spëtzt",
+    "example": "La punta del lápiz está rota. – D'Spëtzt vum Bläistëft ass ofgebrach."
+   },
+   {
+    "word": "tejer",
+    "meaning": "strécken; wiewen",
+    "example": "Mi abuela teje una bufanda. – Meng Boma stréckt e Schal."
+   }
+  ],
+  "tip": [
+   "Mat hacer oder de bei Kleeder denk un d'Gestrécks, beim Dokter un d'Stéch, soss un de Punkt.",
+   "El punto de vista ass de Standpunkt, wuertwiertlech de „Punkt vun der Siicht“."
+  ],
+  "important": [
+   "Bei der Auerzäit heescht en punto „genee“: las dos en punto — genee zwou Auer.",
+   "Verwiessel el punto (de Punkt) net mat la punta (d'Spëtzt)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "punto"
+     ],
+     "purple": [
+      "Punkt"
+     ]
+    },
+    {
+     "blue": [
+      "Hacer punto",
+      "de punto",
+      "una chaqueta de punto"
+     ],
+     "purple": [
+      "gestréckt"
+     ]
+    },
+    {
+     "blue": [
+      "los puntos",
+      "Me han dado tres puntos."
+     ],
+     "purple": [
+      "Stéch"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "punto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Punkt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "punto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Gestrécks"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "puntos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Stéch"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "puntos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Punkten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "punto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Gestréckt"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la coma"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Komma"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la punta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Spëtzt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tejer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "strécken",
+       "wiewen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "hacer",
+      "de"
+     ],
+     "purple": [
+      "Gestrécks",
+      "Stéch",
+      "Punkt"
+     ]
+    },
+    {
+     "blue": [
+      "El punto de vista"
+     ],
+     "purple": [
+      "Punkt"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "en punto",
+      "las dos en punto"
+     ]
+    },
+    {
+     "blue": [
+      "el punto",
+      "la punta"
+     ],
+     "purple": [
+      "Punkt"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:498",
+  "level": "A1",
+  "es": "rosa",
+  "type": "POLY",
+  "translation": "Rosa • Rous",
+  "forms": [
+   "rosa",
+   "rosas"
+  ],
+  "explanation": [
+   "Haaptiddi: la rosa ass d'Blumm Rous, no engem Substantiv awer ass rosa d'Faarf rosa.",
+   "D'Faarfwuert ännert sech net nom Geschlecht: un vestido rosa, una falda rosa, net „roso“.",
+   "D'Faarf als Substantiv ass männlech: el rosa — d'Faarf Rosa, d'Blumm awer weiblech: la rosa."
+  ],
+  "examples": [
+   {
+    "es": "Me gusta tu bolso rosa.",
+    "lv": "Deng rosa Posch gefält mir."
+   },
+   {
+    "es": "Le regala una rosa a su madre.",
+    "lv": "Hie schenkt senger Mamm eng Rous."
+   },
+   {
+    "es": "Las rosas del jardín huelen muy bien.",
+    "lv": "D'Rousen am Gaart richen immens gutt."
+   },
+   {
+    "es": "El rosa es el color favorito de mi hija.",
+    "lv": "Rosa ass déi léifst Faarf vu menger Duechter."
+   },
+   {
+    "es": "La rosa tiene espinas.",
+    "lv": "D'Rous huet Dären."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "rojo",
+    "meaning": "rout",
+    "example": "Quiero la manzana roja. – Ech wëll de rouden Apel."
+   },
+   {
+    "word": "morado",
+    "meaning": "mof",
+    "example": "Lleva un jersey morado. – Si huet e mofe Pullover un."
+   },
+   {
+    "word": "la flor",
+    "meaning": "Blumm; Bléi",
+    "example": "Las flores están en el agua. – D'Blumme stinn am Waasser."
+   }
+  ],
+  "tip": [
+   "Mat la oder una ass et d'Rous, no engem anere Substantiv oder mat el d'Faarf rosa.",
+   "Och op Lëtzebuergesch si „rosa“ an „Rous“ änlech Wierder, dofir behält ee béid Bedeitunge liicht."
+  ],
+  "important": [
+   "„E rosa Hiem“ ass una camisa rosa: D'Faarf steet nom Substantiv, net virdrun.",
+   "Rosa kann och e Fraennumm sinn; dee schreift ee mat grousse Buschtaf."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la rosa",
+      "rosa"
+     ],
+     "purple": [
+      "Rous",
+      "rosa"
+     ]
+    },
+    {
+     "blue": [
+      "un vestido rosa",
+      "una falda rosa"
+     ]
+    },
+    {
+     "blue": [
+      "el rosa",
+      "la rosa"
+     ],
+     "purple": [
+      "Rosa"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "rosa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rosa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rosa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Rous"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rosas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Rousen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rosa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Rosa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rosa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Rous"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "rojo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rout"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "morado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mof"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la flor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Blumm",
+       "Bléi"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "la",
+      "una",
+      "el"
+     ],
+     "purple": [
+      "Rous",
+      "rosa"
+     ]
+    },
+    {
+     "purple": [
+      "rosa",
+      "Rous"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "una camisa rosa"
+     ],
+     "purple": [
+      "rosa"
+     ]
+    },
+    {
+     "blue": [
+      "Rosa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:511",
+  "level": "A1",
+  "es": "mandar",
+  "type": "POLY",
+  "translation": "Schécken • Befeelen",
+  "forms": [
+   "mandar",
+   "manda",
+   "mando",
+   "mandado"
+  ],
+  "explanation": [
+   "Haaptiddi: mandar heescht meeschtens e Bréif, e Message oder e Mënsch schécken, awer och befeelen an de Chef sinn.",
+   "Mat enger Saach an engem Empfänger heescht et schécken: mandar un correo a Luis. Ouni Objet heescht et befeelen, kommandéieren: Aquí mando yo.",
+   "D'Verb ass reegelméisseg: mando, mandas, manda."
+  ],
+  "examples": [
+   {
+    "es": "Te mando una foto.",
+    "lv": "Ech schécken dir eng Foto."
+   },
+   {
+    "es": "En esta oficina manda la directora.",
+    "lv": "An dësem Büro befeelt d'Direktesch."
+   },
+   {
+    "es": "Mis tíos me han mandado un regalo.",
+    "lv": "Mäi Monni a meng Tatta hu mir e Kaddo geschéckt."
+   },
+   {
+    "es": "El rey mandó cerrar las puertas.",
+    "lv": "De Kinnek huet befuel, d'Dieren zouzemaachen."
+   },
+   {
+    "es": "¿Puedes mandar el paquete hoy?",
+    "lv": "Kanns du de Pak haut schécken?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "enviar",
+    "meaning": "schécken",
+    "example": "Envíe su solicitud por correo. – Schéckt Är Demande mat der Post."
+   },
+   {
+    "word": "pedir",
+    "meaning": "froen; bestellen",
+    "example": "Te pido un favor. – Ech froen dech ëm e Gefalen."
+   },
+   {
+    "word": "recibir",
+    "meaning": "kréien",
+    "example": "Hoy he recibido dos paquetes. – Haut hunn ech zwee Päck kritt."
+   }
+  ],
+  "tip": [
+   "Wann e Message, e Pak oder eng Foto am Saz steet, heescht et schécken, wann et drëm geet, wien de Chef ass, befeelen.",
+   "Mandar an enviar heeschen allebéid „schécken“. Enviar kléngt e bësse méi offiziell."
+  ],
+  "important": [
+   "Am Café eppes bestellen heescht pedir, net mandar: Quiero pedir un café.",
+   "El mando ass e Substantiv: el mando a distancia ass d'Telecommande vun der Tëlee."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "mandar"
+     ],
+     "purple": [
+      "schécken",
+      "befeelen"
+     ]
+    },
+    {
+     "blue": [
+      "mandar un correo a Luis",
+      "Aquí mando yo."
+     ],
+     "purple": [
+      "schécken",
+      "befeelen"
+     ]
+    },
+    {
+     "blue": [
+      "mando",
+      "mandas",
+      "manda"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "mando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "schécken"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "manda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "befeelt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mandado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "geschéckt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mandó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "befuel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mandar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "schécken"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "enviar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "schécken"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pedir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "froen",
+       "bestellen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "recibir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kréien"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "schécken",
+      "befeelen"
+     ]
+    },
+    {
+     "blue": [
+      "Mandar",
+      "enviar",
+      "Enviar"
+     ],
+     "purple": [
+      "schécken"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pedir",
+      "mandar",
+      "Quiero pedir un café."
+     ]
+    },
+    {
+     "blue": [
+      "El mando",
+      "el mando a distancia"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:514",
+  "level": "A1",
+  "es": "la llave",
+  "type": "POLY",
+  "translation": "Schlëssel (fir d'Dier) • Krunn • Schlëssel (fir Schrauwen)",
+  "forms": [
+   "llave",
+   "llaves"
+  ],
+  "explanation": [
+   "Haaptiddi: llave ass de Schlëssel, mat deem een d'Dieren opspäert.",
+   "Un enger Waasser- oder Gasleitung ass la llave de Krunn, deen een zoudréit: la llave del agua, la llave del gas.",
+   "An der Geschirkëscht ass llave de Schlëssel fir Schrauwen; dee verstellbare Schlëssel heescht la llave inglesa."
+  ],
+  "examples": [
+   {
+    "es": "No encuentro las llaves del coche.",
+    "lv": "Ech fannen d'Schlëssele vum Auto net."
+   },
+   {
+    "es": "Cierra la llave del gas antes de salir.",
+    "lv": "Dréi de Gaskrunn zou, ier s du erausgees."
+   },
+   {
+    "es": "Aprieta la tuerca con esta llave.",
+    "lv": "Zéi d'Schrauwemutter mat dësem Schlëssel un."
+   },
+   {
+    "es": "La llave no entra en la cerradura.",
+    "lv": "De Schlëssel geet net an d'Schlass."
+   },
+   {
+    "es": "Hay agua en el suelo, cierra la llave de paso.",
+    "lv": "Um Buedem ass Waasser, dréi den Haaptkrunn zou."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la cerradura",
+    "meaning": "Schlass (vun der Dier)",
+    "example": "Hay que cambiar la cerradura. – D'Schlass muss gewiesselt ginn."
+   },
+   {
+    "word": "el grifo",
+    "meaning": "Krunn (um Spullsteen)",
+    "example": "El grifo de la cocina gotea. – De Krunn an der Kichen drëpst."
+   },
+   {
+    "word": "la clave",
+    "meaning": "Passwuert; Schlëssel (fir eng Léisung)",
+    "example": "He olvidado la clave del wifi. – Ech hunn d'Passwuert vum Wifi vergiess."
+   }
+  ],
+  "tip": [
+   "Dier an Auto — Schlëssel, Waasser a Gas — Krunn, Schrauwen — de Schlëssel aus der Geschirkëscht.",
+   "Cerrar con llave heescht d'Dier ofspären."
+  ],
+  "important": [
+   "De Krunn iwwer dem Spullsteen, aus deem d'Waasser leeft, ass a Spuenien el grifo, net la llave.",
+   "Um Ufank stinn zwee l: llave. Verwiessel et net mat clave, dat ass e Passwuert oder e Code."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "llave"
+     ],
+     "purple": [
+      "Schlëssel"
+     ]
+    },
+    {
+     "blue": [
+      "la llave",
+      "la llave del agua",
+      "la llave del gas"
+     ],
+     "purple": [
+      "Krunn"
+     ]
+    },
+    {
+     "blue": [
+      "llave",
+      "la llave inglesa"
+     ],
+     "purple": [
+      "Schlëssel"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "llaves"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Schlëssele"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llave"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Gaskrunn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llave"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Schlëssel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llave"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Schlëssel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llave"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Haaptkrunn"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la cerradura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Schlass"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el grifo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Krunn"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la clave"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Passwuert",
+       "Schlëssel"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "Schlëssel",
+      "Krunn"
+     ]
+    },
+    {
+     "blue": [
+      "Cerrar con llave"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el grifo",
+      "la llave"
+     ],
+     "purple": [
+      "Krunn"
+     ]
+    },
+    {
+     "blue": [
+      "l",
+      "llave",
+      "clave"
+     ]
+    }
+   ]
+  }
+ }
+]
