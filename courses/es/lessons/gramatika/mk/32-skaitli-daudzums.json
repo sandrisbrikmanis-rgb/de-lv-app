@@ -1,0 +1,534 @@
+{
+ "id": "pageNumbers",
+ "title": "Броеви и количество",
+ "subtitle": "treinta y uno, doscientas, la mitad",
+ "intro": "Броевите од 1 до 10 веќе ги знаеш. Тука се поголемите броеви, сметањето, деловите и начинот да се каже „литар млеко“ и „повеќе од сто“.",
+ "sections": [
+  {
+   "title": "Краток преглед",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo treinta y dos libros.",
+       "Имам триесет и две книги."
+      ],
+      [
+       "Dos más dos son cuatro.",
+       "Два плус два е четири."
+      ],
+      [
+       "Compro un litro de leche.",
+       "Купувам литар млеко."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Зборови",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "costar (cuesta, cuestan)",
+       "чини (пари)"
+      ],
+      [
+       "el euro",
+       "евро"
+      ],
+      [
+       "la página",
+       "страница"
+      ],
+      [
+       "la persona",
+       "човек, лице"
+      ],
+      [
+       "el pueblo",
+       "село"
+      ],
+      [
+       "el litro",
+       "литар"
+      ],
+      [
+       "el kilo",
+       "килограм"
+      ],
+      [
+       "la harina",
+       "брашно"
+      ],
+      [
+       "la patata",
+       "компир"
+      ],
+      [
+       "entender (entiendo)",
+       "разбира"
+      ],
+      [
+       "dormir (duermo)",
+       "спие"
+      ],
+      [
+       "comprar",
+       "купува"
+      ],
+      [
+       "necesitar",
+       "му треба"
+      ],
+      [
+       "beber",
+       "пие"
+      ],
+      [
+       "estudiar",
+       "учи"
+      ],
+      [
+       "caro, cara",
+       "скап, скапа"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Од 11 до 100",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "once",
+       "11"
+      ],
+      [
+       "doce",
+       "12"
+      ],
+      [
+       "trece",
+       "13"
+      ],
+      [
+       "catorce",
+       "14"
+      ],
+      [
+       "quince",
+       "15"
+      ],
+      [
+       "dieciséis",
+       "16"
+      ],
+      [
+       "diecisiete",
+       "17"
+      ],
+      [
+       "dieciocho",
+       "18"
+      ],
+      [
+       "diecinueve",
+       "19"
+      ],
+      [
+       "veinte",
+       "20"
+      ],
+      [
+       "veintiuno",
+       "21"
+      ],
+      [
+       "veintidós",
+       "22"
+      ],
+      [
+       "treinta",
+       "30"
+      ],
+      [
+       "treinta y uno",
+       "31"
+      ],
+      [
+       "treinta y dos",
+       "32"
+      ],
+      [
+       "cuarenta",
+       "40"
+      ],
+      [
+       "cincuenta",
+       "50"
+      ],
+      [
+       "sesenta",
+       "60"
+      ],
+      [
+       "setenta",
+       "70"
+      ],
+      [
+       "ochenta",
+       "80"
+      ],
+      [
+       "noventa",
+       "90"
+      ],
+      [
+       "cien",
+       "100"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "До 29 бројот се пишува како еден збор: *veinticuatro* (24). Од 31 до 99 меѓу десетките и единиците стои *y*, како македонското „и“: *cuarenta y cinco* (45). Знак за акцент имаат зборовите *dieciséis, veintidós, veintitrés, veintiséis*, а и формата *veintiún*."
+    },
+    {
+     "t": "text",
+     "s": "Ако бројот завршува на „еден“, пред именка од машки род се вели *veintiún*, *treinta y un*, а пред именка од женски род — *veintiuna*, *treinta y una*. Именката е во множина."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi padre tiene cuarenta y un años.",
+       "Татко ми има четириесет и една година."
+      ],
+      [
+       "En la escuela hay veintiuna mesas.",
+       "Во училиштето има дваесет и една маса."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cien*, *ciento*, *doscientos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Точно сто е *cien*; така се вели и пред *mil*: *cien mil*. Од 101 до 199 се вели *ciento*, а по него не се става *y*, за разлика од македонското „сто и еден“: *ciento uno* (101), *ciento veinte* (120)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doscientos, doscientas",
+       "200"
+      ],
+      [
+       "trescientos, trescientas",
+       "300"
+      ],
+      [
+       "cuatrocientos, cuatrocientas",
+       "400"
+      ],
+      [
+       "quinientos, quinientas",
+       "500",
+       "посебна форма"
+      ],
+      [
+       "seiscientos, seiscientas",
+       "600"
+      ],
+      [
+       "setecientos, setecientas",
+       "700",
+       "*sete-*, а не *siete-*"
+      ],
+      [
+       "ochocientos, ochocientas",
+       "800"
+      ],
+      [
+       "novecientos, novecientas",
+       "900",
+       "*nove-*, а не *nueve-*"
+      ],
+      [
+       "mil",
+       "1000"
+      ],
+      [
+       "dos mil",
+       "2000"
+      ],
+      [
+       "un millón",
+       "1 000 000"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Стотките од 200 до 900 се согласуваат со именката: *doscientos libros*, *doscientas casas*. *cien* и *mil* не се менуваат според родот. Илјада е само *mil*, без *un*. Ако именката стои веднаш по *millón*, пред неа се става *de*: *un millón de euros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El coche cuesta cien mil euros.",
+       "Автомобилот чини сто илјади евра."
+      ],
+      [
+       "El libro tiene ciento veinte páginas.",
+       "Книгата има сто и дваесет страници."
+      ],
+      [
+       "En el pueblo hay doscientas casas.",
+       "Во селото има двесте куќи."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Годината се чита како обичен број: 2026 е *dos mil veintiséis*, 1985 — *mil novecientos ochenta y cinco*."
+    }
+   ]
+  },
+  {
+   "title": "Сметање",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*más*",
+       "плус"
+      ],
+      [
+       "*menos*",
+       "минус"
+      ],
+      [
+       "*por*",
+       "по, пати"
+      ],
+      [
+       "*entre*",
+       "поделено со"
+      ],
+      [
+       "*son*",
+       "е (резултат)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Diez menos tres son siete.",
+       "Десет минус три е седум."
+      ],
+      [
+       "Tres por cinco son quince.",
+       "Три по пет е петнаесет."
+      ],
+      [
+       "Veinte entre cuatro son cinco.",
+       "Дваесет поделено со четири е пет."
+      ],
+      [
+       "¿Cuánto es siete más ocho?",
+       "Колку е седум плус осум?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ако резултатот е еден, се вели *es*: *Tres menos dos es uno.*"
+    }
+   ]
+  },
+  {
+   "title": "Половина, четвртина, литар млеко",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la mitad de*",
+       "половина (од нешто)"
+      ],
+      [
+       "*un tercio de*",
+       "третина (од нешто)"
+      ],
+      [
+       "*un cuarto de*",
+       "четвртина",
+       "често со мерна единица: *un cuarto de kilo*"
+      ],
+      [
+       "*una cuarta parte de*",
+       "четвртина",
+       "често за група или поголемо количество"
+      ],
+      [
+       "*medio, media*",
+       "половина, пол",
+       "без *un*: *medio litro*, *media hora*"
+      ],
+      [
+       "*… y medio, … y media*",
+       "и пол",
+       "*un kilo y medio* — килограм и пол, *dos horas y media* — два часа и пол"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "По литар, килограм или чаша се става *de*, а по него обично нема член: *un litro de leche*, *un vaso de agua*. На македонски тука нема предлог: „литар млеко“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La mitad de los alumnos tienen hermanos.",
+       "Половина од учениците имаат браќа или сестри."
+      ],
+      [
+       "Una cuarta parte de los alumnos son niñas.",
+       "Четвртина од учениците се девојчиња."
+      ],
+      [
+       "Necesito medio kilo de harina.",
+       "Ми треба половина килограм брашно."
+      ],
+      [
+       "El abuelo bebe un vaso de agua.",
+       "Дедото пие чаша вода."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "По *la mitad de los alumnos* и *una cuarta parte de los alumnos* глаголот често е во множина, но правилна е и еднината: *La mitad de los alumnos tiene hermanos.*"
+    }
+   ]
+  },
+  {
+   "title": "Повеќе од сто; колку… толку…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Пред број „повеќе од“ е *más de*, а „помалку од“ — *menos de*. Кога се споредуваат луѓе или предмети, останува *que* (лекција 12): *más alto que yo*. На македонски и во двата случаја велиме „од“. „Околу, приближно“ е *unos* или *unas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuesta más de cien euros.",
+       "Чини повеќе од сто евра."
+      ],
+      [
+       "Aquí trabajan menos de diez personas.",
+       "Тука работат помалку од десет луѓе."
+      ],
+      [
+       "La profesora tiene unos treinta años.",
+       "Учителката има околу триесет години."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Колку…, толку…“ е *cuanto más…, más…* или *cuanto más…, menos…*. Пред именка *cuanto* се согласува со неа: *cuantos más libros*, *cuantas más casas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuanto más estudio, más entiendo.",
+       "Колку повеќе учам, толку повеќе разбирам."
+      ],
+      [
+       "Cuanto más trabaja Luis, menos duerme.",
+       "Колку повеќе работи Луис, толку помалку спие."
+      ],
+      [
+       "Cuanto más grande es la casa, más cara es.",
+       "Колку е поголема куќата, толку е поскапа."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Внимавај",
+   "b": [
+    {
+     "t": "text",
+     "s": "На македонски велиме „дваесет и една година“ во еднина, а на шпански — во множина: *veintiún años*."
+    },
+    {
+     "t": "text",
+     "s": "*cuarto* значи и „четврти“ и „четвртина“: *el cuarto día* — четвртиот ден, *un cuarto de kilo* — четвртина килограм."
+    }
+   ]
+  },
+  {
+   "title": "Преведи",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Мајка ми има педесет години.",
+       "Mi madre tiene cincuenta años."
+      ],
+      [
+       "Книгата чини петнаесет евра.",
+       "El libro cuesta quince euros."
+      ],
+      [
+       "Во училиштето има петстотини прозорци.",
+       "En la escuela hay quinientas ventanas."
+      ],
+      [
+       "Десет минус четири е шест.",
+       "Diez menos cuatro son seis."
+      ],
+      [
+       "Купувам килограм компири.",
+       "Compro un kilo de patatas."
+      ],
+      [
+       "Јадам половина од ова јаболко. (со *la mitad*)",
+       "Como la mitad de esta manzana."
+      ],
+      [
+       "Имам повеќе од дваесет тетратки.",
+       "Tengo más de veinte cuadernos."
+      ],
+      [
+       "Колку повеќе читам, толку повеќе разбирам.",
+       "Cuanto más leo, más entiendo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Се препорачува по лекција 20"
+}

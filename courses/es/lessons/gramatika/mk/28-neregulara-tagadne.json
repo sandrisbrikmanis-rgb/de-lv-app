@@ -1,0 +1,588 @@
+{
+ "id": "pageIrregularPresent",
+ "title": "Знам, чујам, гледам: неправилно сегашно време",
+ "subtitle": "sé, oigo, veo, traigo, conduzco",
+ "intro": "Некои чести глаголи во сегашно време имаат необични форми. Најчесто е необична само формата за *yo* — „јас“.",
+ "sections": [
+  {
+   "title": "Краток преглед",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé.",
+       "Не знам."
+      ],
+      [
+       "No oigo nada.",
+       "Ништо не чујам."
+      ],
+      [
+       "Veo el río.",
+       "Ја гледам реката."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Неколку вакви форми за *yo* веќе знаеш:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hago, pongo, salgo*",
+       "правам, ставам, излегувам",
+       "другите форми се обични"
+      ],
+      [
+       "*tengo, vengo, digo*",
+       "имам, доаѓам, велам",
+       "се менуваат и други: *tienes, vienes, dices*"
+      ],
+      [
+       "*doy, voy, estoy, soy*",
+       "давам, одам, сум (*estar*), сум (*ser*)",
+       "на крајот стои *-oy*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "На оваа страница ќе научиш уште три групи: само формата за *yo* (*sé, veo, traigo*), *-zco* (*conduzco*) и *-y-* (*huyo, oyes*). На крајот има и два одделни збора: *oler* и *reír*."
+    }
+   ]
+  },
+  {
+   "title": "Зборови",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "saber",
+       "знае; умее"
+      ],
+      [
+       "ver",
+       "гледа"
+      ],
+      [
+       "traer",
+       "носи, донесува (ваму)"
+      ],
+      [
+       "caer, caerse",
+       "паѓа"
+      ],
+      [
+       "conocer",
+       "познава"
+      ],
+      [
+       "conducir",
+       "вози (автомобил)"
+      ],
+      [
+       "traducir",
+       "преведува"
+      ],
+      [
+       "ofrecer",
+       "нуди"
+      ],
+      [
+       "agradecer",
+       "е благодарен, се заблагодарува (за нешто)"
+      ],
+      [
+       "huir",
+       "бега"
+      ],
+      [
+       "construir",
+       "гради"
+      ],
+      [
+       "oír",
+       "чуе, слуша"
+      ],
+      [
+       "oler",
+       "мириса"
+      ],
+      [
+       "reír, reírse",
+       "се смее"
+      ],
+      [
+       "la cena",
+       "вечера"
+      ],
+      [
+       "la televisión",
+       "телевизор, телевизија"
+      ],
+      [
+       "la cama",
+       "кревет"
+      ],
+      [
+       "a veces",
+       "понекогаш"
+      ],
+      [
+       "nada",
+       "ништо"
+      ],
+      [
+       "tu",
+       "твој, твоја"
+      ],
+      [
+       "mi",
+       "мој, моја"
+      ],
+      [
+       "el ruido",
+       "бучава"
+      ],
+      [
+       "el ratón",
+       "глушец"
+      ],
+      [
+       "el vecino",
+       "сосед"
+      ],
+      [
+       "nadar",
+       "плива"
+      ],
+      [
+       "la ayuda",
+       "помош"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Необична е само формата за *yo*",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*saber*",
+      "*ver*",
+      "*traer*",
+      "*caer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sé",
+       "veo",
+       "traigo",
+       "caigo"
+      ],
+      [
+       "tú",
+       "sabes",
+       "ves",
+       "traes",
+       "caes"
+      ],
+      [
+       "él / ella",
+       "sabe",
+       "ve",
+       "trae",
+       "cae"
+      ],
+      [
+       "nosotros",
+       "sabemos",
+       "vemos",
+       "traemos",
+       "caemos"
+      ],
+      [
+       "vosotros",
+       "sabéis",
+       "veis",
+       "traéis",
+       "caéis"
+      ],
+      [
+       "ellos / ellas",
+       "saben",
+       "ven",
+       "traen",
+       "caen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar.",
+       "Знам да пливам."
+      ],
+      [
+       "No sé quién canta.",
+       "Не знам кој пее."
+      ],
+      [
+       "No veo mucho la televisión.",
+       "Не гледам многу телевизија."
+      ],
+      [
+       "Traigo pan para la cena.",
+       "Носам леб за вечерата."
+      ],
+      [
+       "A veces me caigo de la cama.",
+       "Понекогаш паѓам од креветот."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*traer* — носи или донесува ваму, *llevar* — носи или однесува таму: *Te traigo un vaso de agua.* — Ти носам чаша вода."
+    }
+   ]
+  },
+  {
+   "title": "*-zco*: *conozco, conduzco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ако пред *-cer* или *-cir* стои самогласка, формата за *yo* обично завршува на *-zco*. Другите форми се обични. Исклучоците *hacer* → *hago* и *decir* → *digo* веќе ги знаеш."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*conocer*",
+      "*conducir*",
+      "*ofrecer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "conozco",
+       "conduzco",
+       "ofrezco"
+      ],
+      [
+       "tú",
+       "conoces",
+       "conduces",
+       "ofreces"
+      ],
+      [
+       "él / ella",
+       "conoce",
+       "conduce",
+       "ofrece"
+      ],
+      [
+       "nosotros",
+       "conocemos",
+       "conducimos",
+       "ofrecemos"
+      ],
+      [
+       "vosotros",
+       "conocéis",
+       "conducís",
+       "ofrecéis"
+      ],
+      [
+       "ellos / ellas",
+       "conocen",
+       "conducen",
+       "ofrecen"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "traducir → *traduzco*",
+       "преведувам"
+      ],
+      [
+       "agradecer → *agradezco*",
+       "се заблагодарувам"
+      ],
+      [
+       "obedecer → *obedezco*",
+       "се покорувам (лекција 16)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Conduces tú o conduzco yo?",
+       "Ти ќе возиш или јас? (на шпански — сегашно време)"
+      ],
+      [
+       "Traduzco una carta.",
+       "Преведувам писмо."
+      ],
+      [
+       "Te agradezco la ayuda.",
+       "Ти благодарам за помошта."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*conducir* се вели во Шпанија. Во Мексико за возење автомобил обично се вели *manejar*."
+    }
+   ]
+  },
+  {
+   "title": "*sé* или *conozco*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*saber*",
+       "знае некој факт; знае (умее) да прави нешто"
+      ],
+      [
+       "*conocer*",
+       "познава човек, место или предмет"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé dónde vive Ana.",
+       "Знам каде живее Ана."
+      ],
+      [
+       "Conozco a Ana.",
+       "Ја познавам Ана."
+      ],
+      [
+       "¿Conoces esta ciudad?",
+       "Дали го познаваш овој град?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ако по *conocer* се именува човек, пред него се става *a*: *Conozco a tu padre.* — Го познавам татко ти."
+    }
+   ]
+  },
+  {
+   "title": "Со *y*: *huyo, oyes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Кај глаголите на *-uir* и кај *oír*, пред наставките *-o, -es, -e, -en* се појавува *y*. Во формите за *nosotros* и *vosotros* го нема. Исклучок е *yo oigo*. За *seguir* ова не важи: *sigo, sigues* (лекција 16)."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*huir*",
+      "*construir*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huyo",
+       "construyo",
+       "oigo"
+      ],
+      [
+       "tú",
+       "huyes",
+       "construyes",
+       "oyes"
+      ],
+      [
+       "él / ella",
+       "huye",
+       "construye",
+       "oye"
+      ],
+      [
+       "nosotros",
+       "huimos",
+       "construimos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "huis",
+       "construís",
+       "oís"
+      ],
+      [
+       "ellos / ellas",
+       "huyen",
+       "construyen",
+       "oyen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El ratón huye del gato.",
+       "Глушецот бега од мачката."
+      ],
+      [
+       "Mi vecino construye una casa.",
+       "Мојот сосед гради куќа."
+      ],
+      [
+       "¿Me oyes? — No, no te oigo.",
+       "Дали ме чуеш? — Не, не те чујам."
+      ],
+      [
+       "Los niños oyen un ruido.",
+       "Децата чујат некаква бучава."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Уште два: *huele* и *río*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*oler* се менува како *poder* (o → ue), но на почетокот на зборот пред *ue* се пишува *h*. *reír* се менува како *decir* (e → i), а во сите форми има знак за акцент на *í*. Во разговор често се вели *reírse*: *me río*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*oler*",
+      "*reír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huelo",
+       "río"
+      ],
+      [
+       "tú",
+       "hueles",
+       "ríes"
+      ],
+      [
+       "él / ella",
+       "huele",
+       "ríe"
+      ],
+      [
+       "nosotros",
+       "olemos",
+       "reímos"
+      ],
+      [
+       "vosotros",
+       "oléis",
+       "reís"
+      ],
+      [
+       "ellos / ellas",
+       "huelen",
+       "ríen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué bien huele la sopa!",
+       "Колку убаво мириса супата!"
+      ],
+      [
+       "Los niños se ríen mucho.",
+       "Децата многу се смеат."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Внимавај",
+   "b": [
+    {
+     "t": "text",
+     "s": "Не ја пренесувај необичната форма за *yo* на другите лица: *conduzco*, но *conduces*; *traigo*, но *traes*."
+    },
+    {
+     "t": "text",
+     "s": "*sé* со знак е „знам“, а *se* без знак е „се“ или „си“. *río* значи и „се смеам“ и „река“."
+    }
+   ]
+  },
+  {
+   "title": "Преведи",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Не знам каде е Пабло.",
+       "No sé dónde está Pablo."
+      ],
+      [
+       "Гледам две мачки. (со *ver*)",
+       "Veo dos gatos."
+      ],
+      [
+       "Те чујам добро.",
+       "Te oigo bien."
+      ],
+      [
+       "Носам вода. (ваму)",
+       "Traigo agua."
+      ],
+      [
+       "Не ја познавам сестра ти.",
+       "No conozco a tu hermana."
+      ],
+      [
+       "Денес не возам. (со *conducir*)",
+       "Hoy no conduzco."
+      ],
+      [
+       "Мачките бегаат од кучето.",
+       "Los gatos huyen del perro."
+      ],
+      [
+       "Градиме куќа.",
+       "Construimos una casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Се препорачува по лекција 21"
+}
