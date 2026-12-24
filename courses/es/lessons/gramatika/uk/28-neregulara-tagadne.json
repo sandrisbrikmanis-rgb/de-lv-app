@@ -1,0 +1,588 @@
+{
+ "id": "pageIrregularPresent",
+ "title": "Я знаю, чую, бачу: неправильні дієслова в теперішньому часі",
+ "subtitle": "sé, oigo, veo, traigo, conduzco",
+ "intro": "Деякі часто вживані дієслова мають у теперішньому часі незвичні форми. Найчастіше незвичною є лише форма *yo* — «я».",
+ "sections": [
+  {
+   "title": "Короткий огляд",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé.",
+       "Я не знаю."
+      ],
+      [
+       "No oigo nada.",
+       "Я нічого не чую."
+      ],
+      [
+       "Veo el río.",
+       "Я бачу річку."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Кілька таких форм *yo* ти вже знаєш:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hago, pongo, salgo*",
+       "я роблю, кладу, виходжу",
+       "решта форм звичайні"
+      ],
+      [
+       "*tengo, vengo, digo*",
+       "я маю, приходжу, кажу",
+       "змінюються й інші: *tienes, vienes, dices*"
+      ],
+      [
+       "*doy, voy, estoy, soy*",
+       "я даю, іду, перебуваю (*estar*), є (*ser*)",
+       "у кінці стоїть *-oy*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "На цій сторінці ти вивчиш ще три групи: лише форма *yo* (*sé, veo, traigo*), *-zco* (*conduzco*) та *-y-* (*huyo, oyes*). Наприкінці будуть також два окремі слова: *oler* та *reír*."
+    }
+   ]
+  },
+  {
+   "title": "Слова",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "saber",
+       "знати; уміти"
+      ],
+      [
+       "ver",
+       "бачити; дивитися"
+      ],
+      [
+       "traer",
+       "приносити, привозити (сюди)"
+      ],
+      [
+       "caer, caerse",
+       "падати, упасти"
+      ],
+      [
+       "conocer",
+       "знати, бути знайомим"
+      ],
+      [
+       "conducir",
+       "водити (автомобіль)"
+      ],
+      [
+       "traducir",
+       "перекладати"
+      ],
+      [
+       "ofrecer",
+       "пропонувати"
+      ],
+      [
+       "agradecer",
+       "бути вдячним, дякувати (за щось)"
+      ],
+      [
+       "huir",
+       "тікати"
+      ],
+      [
+       "construir",
+       "будувати"
+      ],
+      [
+       "oír",
+       "чути"
+      ],
+      [
+       "oler",
+       "пахнути; нюхати"
+      ],
+      [
+       "reír, reírse",
+       "сміятися"
+      ],
+      [
+       "la cena",
+       "вечеря"
+      ],
+      [
+       "la televisión",
+       "телевізор, телебачення"
+      ],
+      [
+       "la cama",
+       "ліжко"
+      ],
+      [
+       "a veces",
+       "іноді"
+      ],
+      [
+       "nada",
+       "ніщо, нічого"
+      ],
+      [
+       "tu",
+       "твій, твоя"
+      ],
+      [
+       "mi",
+       "мій, моя"
+      ],
+      [
+       "el ruido",
+       "шум"
+      ],
+      [
+       "el ratón",
+       "миша"
+      ],
+      [
+       "el vecino",
+       "сусід"
+      ],
+      [
+       "nadar",
+       "плавати"
+      ],
+      [
+       "la ayuda",
+       "допомога"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Незвична лише форма *yo*",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*saber*",
+      "*ver*",
+      "*traer*",
+      "*caer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sé",
+       "veo",
+       "traigo",
+       "caigo"
+      ],
+      [
+       "tú",
+       "sabes",
+       "ves",
+       "traes",
+       "caes"
+      ],
+      [
+       "él / ella",
+       "sabe",
+       "ve",
+       "trae",
+       "cae"
+      ],
+      [
+       "nosotros",
+       "sabemos",
+       "vemos",
+       "traemos",
+       "caemos"
+      ],
+      [
+       "vosotros",
+       "sabéis",
+       "veis",
+       "traéis",
+       "caéis"
+      ],
+      [
+       "ellos / ellas",
+       "saben",
+       "ven",
+       "traen",
+       "caen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar.",
+       "Я вмію плавати."
+      ],
+      [
+       "No sé quién canta.",
+       "Я не знаю, хто співає."
+      ],
+      [
+       "No veo mucho la televisión.",
+       "Я мало дивлюся телевізор."
+      ],
+      [
+       "Traigo pan para la cena.",
+       "Я несу хліб на вечерю."
+      ],
+      [
+       "A veces me caigo de la cama.",
+       "Іноді я падаю з ліжка."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*traer* — нести або везти сюди, *llevar* — нести або везти звідси, туди: *Te traigo un vaso de agua.* — Я несу тобі склянку води."
+    }
+   ]
+  },
+  {
+   "title": "*-zco*: *conozco, conduzco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Якщо перед *-cer* або *-cir* стоїть голосний, форма *yo* зазвичай закінчується на *-zco*. Решта форм звичайні. Винятки *hacer* → *hago* та *decir* → *digo* ти вже знаєш."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*conocer*",
+      "*conducir*",
+      "*ofrecer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "conozco",
+       "conduzco",
+       "ofrezco"
+      ],
+      [
+       "tú",
+       "conoces",
+       "conduces",
+       "ofreces"
+      ],
+      [
+       "él / ella",
+       "conoce",
+       "conduce",
+       "ofrece"
+      ],
+      [
+       "nosotros",
+       "conocemos",
+       "conducimos",
+       "ofrecemos"
+      ],
+      [
+       "vosotros",
+       "conocéis",
+       "conducís",
+       "ofrecéis"
+      ],
+      [
+       "ellos / ellas",
+       "conocen",
+       "conducen",
+       "ofrecen"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "traducir → *traduzco*",
+       "я перекладаю"
+      ],
+      [
+       "agradecer → *agradezco*",
+       "я дякую"
+      ],
+      [
+       "obedecer → *obedezco*",
+       "я слухаюся (урок 16)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Conduces tú o conduzco yo?",
+       "Ти поведеш чи я? (іспанською — теперішній час)"
+      ],
+      [
+       "Traduzco una carta.",
+       "Я перекладаю листа."
+      ],
+      [
+       "Te agradezco la ayuda.",
+       "Я вдячний тобі за допомогу."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*conducir* кажуть в Іспанії. У Мексиці «водити автомобіль» — зазвичай *manejar*."
+    }
+   ]
+  },
+  {
+   "title": "*sé* чи *conozco*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*saber*",
+       "знати факт; уміти щось робити"
+      ],
+      [
+       "*conocer*",
+       "знати людину, місце або річ, бути знайомим"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé dónde vive Ana.",
+       "Я знаю, де живе Ана."
+      ],
+      [
+       "Conozco a Ana.",
+       "Я знаю Ану."
+      ],
+      [
+       "¿Conoces esta ciudad?",
+       "Ти знаєш це місто?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Українською в обох випадках кажемо «знаю», а іспанською слова різні. Якщо після *conocer* названо людину, перед нею ставлять *a*: *Conozco a tu padre.* — Я знаю твого батька."
+    }
+   ]
+  },
+  {
+   "title": "З *y*: *huyo, oyes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "У дієсловах на *-uir* та в дієслові *oír* перед закінченнями *-o, -es, -e, -en* з’являється *y*. У формах *nosotros* і *vosotros* її немає. Виняток — *yo oigo*. Дієслова *seguir* це не стосується: *sigo, sigues* (урок 16)."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*huir*",
+      "*construir*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huyo",
+       "construyo",
+       "oigo"
+      ],
+      [
+       "tú",
+       "huyes",
+       "construyes",
+       "oyes"
+      ],
+      [
+       "él / ella",
+       "huye",
+       "construye",
+       "oye"
+      ],
+      [
+       "nosotros",
+       "huimos",
+       "construimos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "huis",
+       "construís",
+       "oís"
+      ],
+      [
+       "ellos / ellas",
+       "huyen",
+       "construyen",
+       "oyen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El ratón huye del gato.",
+       "Миша тікає від кота."
+      ],
+      [
+       "Mi vecino construye una casa.",
+       "Мій сусід будує будинок."
+      ],
+      [
+       "¿Me oyes? — No, no te oigo.",
+       "Ти мене чуєш? — Ні, я тебе не чую."
+      ],
+      [
+       "Los niños oyen un ruido.",
+       "Діти чують якийсь шум."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ще два: *huele* та *río*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*oler* змінюється як *poder* (o → ue), але на початку слова перед *ue* пишуть *h*. *reír* змінюється як *decir* (e → i), і в усіх формах над *í* є знак наголосу. У розмові часто кажуть *reírse*: *me río*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*oler*",
+      "*reír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huelo",
+       "río"
+      ],
+      [
+       "tú",
+       "hueles",
+       "ríes"
+      ],
+      [
+       "él / ella",
+       "huele",
+       "ríe"
+      ],
+      [
+       "nosotros",
+       "olemos",
+       "reímos"
+      ],
+      [
+       "vosotros",
+       "oléis",
+       "reís"
+      ],
+      [
+       "ellos / ellas",
+       "huelen",
+       "ríen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué bien huele la sopa!",
+       "Як смачно пахне суп!"
+      ],
+      [
+       "Los niños se ríen mucho.",
+       "Діти багато сміються."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Зверни увагу",
+   "b": [
+    {
+     "t": "text",
+     "s": "Не перенось незвичну форму *yo* на інші особи: *conduzco*, але *conduces*; *traigo*, але *traes*."
+    },
+    {
+     "t": "text",
+     "s": "*sé* зі знаком — це «я знаю», а *se* без знака — «себе, собі». *río* — це і «я сміюся», і «річка»."
+    }
+   ]
+  },
+  {
+   "title": "Переклади",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Я не знаю, де Пабло.",
+       "No sé dónde está Pablo."
+      ],
+      [
+       "Я бачу двох котів.",
+       "Veo dos gatos."
+      ],
+      [
+       "Я добре тебе чую.",
+       "Te oigo bien."
+      ],
+      [
+       "Я несу воду. (сюди, теперішній час)",
+       "Traigo agua."
+      ],
+      [
+       "Я не знаю твоєї сестри.",
+       "No conozco a tu hermana."
+      ],
+      [
+       "Сьогодні я не веду автомобіль. (з *conducir*, без слова «автомобіль»)",
+       "Hoy no conduzco."
+      ],
+      [
+       "Коти тікають від собаки.",
+       "Los gatos huyen del perro."
+      ],
+      [
+       "Ми будуємо будинок.",
+       "Construimos una casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Рекомендовано після уроку 21"
+}

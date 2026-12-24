@@ -1,0 +1,534 @@
+{
+ "id": "pageNumbers",
+ "title": "Числа й кількість",
+ "subtitle": "treinta y uno, doscientas, la mitad",
+ "intro": "Числа від 1 до 10 ти вже знаєш. Тут — більші числа, обчислення, частини й те, як сказати «літр молока» і «більше ніж сто».",
+ "sections": [
+  {
+   "title": "Короткий огляд",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo treinta y dos libros.",
+       "У мене тридцять дві книжки."
+      ],
+      [
+       "Dos más dos son cuatro.",
+       "Два плюс два — чотири."
+      ],
+      [
+       "Compro un litro de leche.",
+       "Я купую літр молока."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Слова",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "costar (cuesta, cuestan)",
+       "коштувати"
+      ],
+      [
+       "el euro",
+       "євро"
+      ],
+      [
+       "la página",
+       "сторінка"
+      ],
+      [
+       "la persona",
+       "людина, особа"
+      ],
+      [
+       "el pueblo",
+       "село"
+      ],
+      [
+       "el litro",
+       "літр"
+      ],
+      [
+       "el kilo",
+       "кілограм"
+      ],
+      [
+       "la harina",
+       "борошно"
+      ],
+      [
+       "la patata",
+       "картоплина, картопля"
+      ],
+      [
+       "entender (entiendo)",
+       "розуміти"
+      ],
+      [
+       "dormir (duermo)",
+       "спати"
+      ],
+      [
+       "comprar",
+       "купувати"
+      ],
+      [
+       "necesitar",
+       "потребувати"
+      ],
+      [
+       "beber",
+       "пити"
+      ],
+      [
+       "estudiar",
+       "учитися"
+      ],
+      [
+       "caro, cara",
+       "дорогий, дорога"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Від 11 до 100",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "once",
+       "11"
+      ],
+      [
+       "doce",
+       "12"
+      ],
+      [
+       "trece",
+       "13"
+      ],
+      [
+       "catorce",
+       "14"
+      ],
+      [
+       "quince",
+       "15"
+      ],
+      [
+       "dieciséis",
+       "16"
+      ],
+      [
+       "diecisiete",
+       "17"
+      ],
+      [
+       "dieciocho",
+       "18"
+      ],
+      [
+       "diecinueve",
+       "19"
+      ],
+      [
+       "veinte",
+       "20"
+      ],
+      [
+       "veintiuno",
+       "21"
+      ],
+      [
+       "veintidós",
+       "22"
+      ],
+      [
+       "treinta",
+       "30"
+      ],
+      [
+       "treinta y uno",
+       "31"
+      ],
+      [
+       "treinta y dos",
+       "32"
+      ],
+      [
+       "cuarenta",
+       "40"
+      ],
+      [
+       "cincuenta",
+       "50"
+      ],
+      [
+       "sesenta",
+       "60"
+      ],
+      [
+       "setenta",
+       "70"
+      ],
+      [
+       "ochenta",
+       "80"
+      ],
+      [
+       "noventa",
+       "90"
+      ],
+      [
+       "cien",
+       "100"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "До 29 число пишуть одним словом: *veinticuatro* (24). Від 31 до 99 між десятками й одиницями ставлять *y*: *cuarenta y cinco* (45). Знак наголосу є в словах *dieciséis, veintidós, veintitrés, veintiséis*, а також у формі *veintiún*."
+    },
+    {
+     "t": "text",
+     "s": "Якщо число закінчується на «один», перед іменником чоловічого роду кажуть *veintiún*, *treinta y un*, а перед іменником жіночого роду — *veintiuna*, *treinta y una*. Іменник стоїть у множині."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi padre tiene cuarenta y un años.",
+       "Моєму батькові сорок один рік."
+      ],
+      [
+       "En la escuela hay veintiuna mesas.",
+       "У школі двадцять один стіл."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cien*, *ciento*, *doscientos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Рівно сто — це *cien*; так кажуть і перед *mil*: *cien mil*. Від 101 до 199 кажуть *ciento*, і після нього *y* не ставлять: *ciento uno* (101), *ciento veinte* (120)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doscientos, doscientas",
+       "200"
+      ],
+      [
+       "trescientos, trescientas",
+       "300"
+      ],
+      [
+       "cuatrocientos, cuatrocientas",
+       "400"
+      ],
+      [
+       "quinientos, quinientas",
+       "500",
+       "особлива форма"
+      ],
+      [
+       "seiscientos, seiscientas",
+       "600"
+      ],
+      [
+       "setecientos, setecientas",
+       "700",
+       "*sete-*, а не *siete-*"
+      ],
+      [
+       "ochocientos, ochocientas",
+       "800"
+      ],
+      [
+       "novecientos, novecientas",
+       "900",
+       "*nove-*, а не *nueve-*"
+      ],
+      [
+       "mil",
+       "1000"
+      ],
+      [
+       "dos mil",
+       "2000"
+      ],
+      [
+       "un millón",
+       "1 000 000"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Сотні від 200 до 900 узгоджуються з іменником: *doscientos libros*, *doscientas casas*. *cien* та *mil* за родами не змінюються. Тисяча — це просто *mil*, без *un*. Якщо іменник стоїть одразу після *millón*, перед ним ставлять *de*: *un millón de euros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El coche cuesta cien mil euros.",
+       "Автомобіль коштує сто тисяч євро."
+      ],
+      [
+       "El libro tiene ciento veinte páginas.",
+       "У книжці сто двадцять сторінок."
+      ],
+      [
+       "En el pueblo hay doscientas casas.",
+       "У селі двісті будинків."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Рік читають як звичайне число, а не як порядковий числівник: 2026 — це *dos mil veintiséis*, 1985 — *mil novecientos ochenta y cinco*."
+    }
+   ]
+  },
+  {
+   "title": "Обчислення",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*más*",
+       "плюс"
+      ],
+      [
+       "*menos*",
+       "мінус"
+      ],
+      [
+       "*por*",
+       "помножити на"
+      ],
+      [
+       "*entre*",
+       "поділити на"
+      ],
+      [
+       "*son*",
+       "дорівнює (результат)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Diez menos tres son siete.",
+       "Десять мінус три — сім."
+      ],
+      [
+       "Tres por cinco son quince.",
+       "Три помножити на п’ять — п’ятнадцять."
+      ],
+      [
+       "Veinte entre cuatro son cinco.",
+       "Двадцять поділити на чотири — п’ять."
+      ],
+      [
+       "¿Cuánto es siete más ocho?",
+       "Скільки буде сім плюс вісім?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Якщо результат — один, кажуть *es*: *Tres menos dos es uno.*"
+    }
+   ]
+  },
+  {
+   "title": "Половина, чверть, літр молока",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la mitad de*",
+       "половина (чогось)"
+      ],
+      [
+       "*un tercio de*",
+       "третина (чогось)"
+      ],
+      [
+       "*un cuarto de*",
+       "чверть",
+       "часто з одиницею виміру: *un cuarto de kilo*"
+      ],
+      [
+       "*una cuarta parte de*",
+       "чверть, четверта частина",
+       "часто про групу або більшу кількість"
+      ],
+      [
+       "*medio, media*",
+       "пів",
+       "без *un*: *medio litro*, *media hora*"
+      ],
+      [
+       "*… y medio, … y media*",
+       "з половиною",
+       "*un kilo y medio* — півтора кілограма, *dos horas y media* — дві з половиною години"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Після літра, кілограма чи склянки ставлять *de*, а після нього артикля зазвичай немає: *un litro de leche*, *un vaso de agua*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La mitad de los alumnos tienen hermanos.",
+       "Половина учнів має братів або сестер."
+      ],
+      [
+       "Una cuarta parte de los alumnos son niñas.",
+       "Чверть учнів — дівчатка."
+      ],
+      [
+       "Necesito medio kilo de harina.",
+       "Мені потрібно пів кілограма борошна."
+      ],
+      [
+       "El abuelo bebe un vaso de agua.",
+       "Дідусь п’є склянку води."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Після *la mitad de los alumnos* та *una cuarta parte de los alumnos* дієслово часто стоїть у множині, але правильна й однина: *La mitad de los alumnos tiene hermanos.*"
+    }
+   ]
+  },
+  {
+   "title": "Більше ніж сто; що… то…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Перед числом «більше ніж» — це *más de*, а «менше ніж» — *menos de*. Коли порівнюють людей або речі, залишається *que* (урок 12): *más alto que yo*. «Приблизно» — це *unos* або *unas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuesta más de cien euros.",
+       "Це коштує більше ніж сто євро."
+      ],
+      [
+       "Aquí trabajan menos de diez personas.",
+       "Тут працює менше ніж десять людей."
+      ],
+      [
+       "La profesora tiene unos treinta años.",
+       "Учительці приблизно тридцять років."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "«Що…, то…» — це *cuanto más…, más…* або *cuanto más…, menos…*. Перед іменником *cuanto* узгоджується: *cuantos más libros*, *cuantas más casas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuanto más estudio, más entiendo.",
+       "Що більше я вчуся, то більше розумію."
+      ],
+      [
+       "Cuanto más trabaja Luis, menos duerme.",
+       "Що більше Луїс працює, то менше він спить."
+      ],
+      [
+       "Cuanto más grande es la casa, más cara es.",
+       "Що більший будинок, то він дорожчий."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Зверни увагу",
+   "b": [
+    {
+     "t": "text",
+     "s": "Українською після «двадцять один» стоїть однина: «двадцять один рік», а іспанською — множина: *veintiún años*."
+    },
+    {
+     "t": "text",
+     "s": "*cuarto* означає і «четвертий», і «чверть»: *el cuarto día* — четвертий день, *un cuarto de kilo* — чверть кілограма."
+    }
+   ]
+  },
+  {
+   "title": "Переклади",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Моїй мамі п’ятдесят років.",
+       "Mi madre tiene cincuenta años."
+      ],
+      [
+       "Книжка коштує п’ятнадцять євро.",
+       "El libro cuesta quince euros."
+      ],
+      [
+       "У школі п’ятсот вікон.",
+       "En la escuela hay quinientas ventanas."
+      ],
+      [
+       "Десять мінус чотири — шість.",
+       "Diez menos cuatro son seis."
+      ],
+      [
+       "Я купую кілограм картоплі.",
+       "Compro un kilo de patatas."
+      ],
+      [
+       "Я їм половину цього яблука. (з *la mitad*)",
+       "Como la mitad de esta manzana."
+      ],
+      [
+       "У мене більше ніж двадцять зошитів.",
+       "Tengo más de veinte cuadernos."
+      ],
+      [
+       "Що більше я читаю, то більше розумію.",
+       "Cuanto más leo, más entiendo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Рекомендовано після уроку 20"
+}
