@@ -137,7 +137,7 @@ const COURSE_LESSON_HTML = {
               <summary><span class="lesson1-number lesson1-number-red">1.</span><span>Dialogi / teikumi</span><span class="lesson1-chevron">⌃</span></summary>
               <div class="lesson1-content"><div class="lesson1-card-grid"><div class="kurss-example">Hans, singe ein Lied! Was tust du? Ich singe ein Lied.</div><div class="kurss-example">Hans und Olga, singt ein Lied! Was tut ihr? Wir singen ein Lied.</div><div class="kurss-example">Fräulein Müller, singen Sie, bitte, ein Lied! Was tun Sie? Ich singe ein Lied.</div><div class="kurss-example">Hans, zähle die Teller! Was tut Hans? Er zählt die Teller.</div><div class="kurss-example">Hans und Olga, zählt die Teller! Was tun Hans und Olga? Sie zählen die Teller.</div><div class="kurss-example">Fräulein Müller, zählen Sie, bitte, die Teller!</div><div class="kurss-example">Hans, öffne das Fenster! Was tut Hans? Er öffnet das Fenster.</div><div class="kurss-example">Hans und Olga, öffnet die Fenster! Was tun Hans und Olga? Sie öffnen die Fenster.</div><div class="kurss-example">Fräulein Müller, öffnen Sie, bitte, alle Fenster!</div><div class="kurss-example">Fräulein Müller öffnet alle Fenster.</div><div class="kurss-example">Das ist der Spiegel. Das sind die Spiegel.</div><div class="kurss-example">Das ist der Lappen. Das sind die Lappen.</div><div class="kurss-example">Das ist der Spaten. Das sind die Spaten.</div><div class="kurss-example">Das ist der Besen. Das sind die Besen.</div><div class="kurss-example">Das ist die Schaufel. Das sind die Schaufeln.</div><div class="kurss-example">Das ist die Schüssel. Das sind die Schüsseln.</div><div class="kurss-example">Das ist das Zimmer. Das sind die Zimmer.</div><div class="kurss-example">Das ist das Ufer. Das sind die Ufer.</div></div></div>
             </details>
-            <details class="lesson1-accordion"><summary><span class="lesson1-number lesson1-number-green">2.</span><span>Vārdi</span><span class="lesson1-chevron">⌄</span></summary><div class="lesson1-content"><div class="lesson1-card-grid"><div class="kurss-example">singen — dziedāt</div><div class="kurss-example">singe — dziedi</div><div class="kurss-example">singt — dziediet</div><div class="kurss-example">singen Sie — dziediet</div><div class="kurss-example">das Lied (das līt) — dziesma</div><div class="kurss-example">Sie — Jūs</div><div class="kurss-example">zählen — skaitīt</div><div class="kurss-example">das Fräulein (froilein) — jaunkundze</div><div class="kurss-example">der Müller — dzirnavnieks</div><div class="kurss-example">öffnen — atvērt</div><div class="kurss-example">das Fenster (fenster) — logs</div><div class="kurss-example">alle — visi</div><div class="kurss-example">der Spiegel (špīgel) — spogulis</div><div class="kurss-example">der Lappen — lupata, slaukis</div><div class="kurss-example">der Spaten — lāpsta</div><div class="kurss-example">der Besen — slota</div><div class="kurss-example">die Schaufel — lāpstiņa</div><div class="kurss-example">die Schüssel — bļoda</div><div class="kurss-example">das Zimmer — istaba</div><div class="kurss-example">das Ufer (ūfer) — krasts</div></div></div></details>
+            <details class="lesson1-accordion"><summary><span class="lesson1-number lesson1-number-green">2.</span><span>Vārdi</span><span class="lesson1-chevron">⌄</span></summary><div class="lesson1-content"><div class="lesson1-card-grid"><div class="kurss-example">singen — dziedāt</div><div class="kurss-example">singe — dziedi</div><div class="kurss-example">singt — dziediet</div><div class="kurss-example">singen Sie — dziediet</div><div class="kurss-example">das Lied (das līt) — dziesma</div><div class="kurss-example">Sie — Jūs</div><div class="kurss-example">zählen — skaitīt</div><div class="kurss-example">das Fräulein (froilein) — jaunkundze</div><div class="kurss-example">der Müller — dzirnavnieks</div><div class="kurss-example">öffnen — atvērt</div><div class="kurss-example">das Fenster (fenster) — logs</div><div class="kurss-example">alle — visi</div><div class="kurss-example">der Spiegel (špīgel) — spogulis</div><div class="kurss-example">der Lappen — lupata, slaukis</div><div class="kurss-example">der Spaten — lāpsta</div><div class="kurss-example">der Besen — slota</div><div class="kurss-example">die Schaufel — lāpstiņa</div><div class="kurss-example">die Schüssel — bļoda</div><div class="kurss-example">das Zimmer — istaba</div><div class="kurss-example">das Ufer (ūfer) — krasts</div><div class="kurss-example">bitte (bite) — lūdzu</div></div></div></details>
             <details class="lesson1-accordion"><summary><span class="lesson1-number lesson1-number-purple">3.</span><span>Izruna</span><span class="lesson1-chevron">⌄</span></summary><div class="lesson1-content"><div class="lesson1-card-grid"><div class="kurss-example">sp vārda vai zilbes sākumā izrunā kā šp: der Spiegel (dēr špīgel).</div><div class="kurss-example">sch izrunā kā latviešu š: die Schaufel (dī šaufel), die Schüssel (dī šūsel).</div><div class="kurss-example">Divskani äu izrunā kā latviešu oi: das Fräulein (das froilein).</div></div></div></details>
             <details class="lesson1-accordion"><summary><span class="lesson1-number lesson1-number-blue">4.</span><span>Gramatika</span><span class="lesson1-chevron">⌄</span></summary><div class="lesson1-content lesson1-grammar-content"><section class="lesson1-block"><h4 class="lesson1-grammar-header"><span>1</span>Pavēles izteiksme</h4><div class="lesson1-card-grid"><div class="kurss-example">Pavēles izteiksme vienskaitļa 2. personā atbilst darbības vārda 2. personai vienskaitlī bez personu galotnes -st, pieliekot galotni -e.</div><div class="kurss-example">Piemēri: antworte!, arbeite!, öffne!, zeichne!</div><div class="kurss-example">Ļoti bieži galotne -e netiek lietota, ja pavēles forma ar to kļūst vienzilbīga: geh!, steh!, komm!, tu!, sing!, frag!</div></div></section><section class="lesson1-block"><h4 class="lesson1-grammar-header"><span>2</span>Daudzskaitļa pavēle</h4><div class="lesson1-card-grid"><div class="kurss-example">Pavēles forma 2. personā daudzskaitlī līdzinās tagadnes daudzskaitļa 2. personai, bet tiek lietota bez vietniekvārda.</div><div class="kurss-example">Piemēri: antwortet!, arbeitet!, öffnet!, zeichnet!, geht!, steht!, tut!</div></div></section><section class="lesson1-block"><h4 class="lesson1-grammar-header"><span>3</span>Uzrunas forma ar Sie</h4><div class="lesson1-card-grid"><div class="kurss-example">Uzrunas forma ar “Jūs” līdzinās daudzskaitļa 3. personai. Vietniekvārds Sie rakstāms ar lielo burtu un stāv pēc darbības vārda.</div><div class="kurss-example">Piemēri: antworten Sie!, arbeiten Sie!, öffnen Sie!, zeichnen Sie!, gehen Sie!, stehen Sie!, tun Sie!</div></div></section><section class="lesson1-block"><h4 class="lesson1-grammar-header"><span>4</span>öffnen</h4><div class="lesson1-card-grid"><div class="kurss-example">Darbības vārdam öffnen vieglākas izrunas dēļ 2. un 3. personā vienskaitlī un 2. personā daudzskaitlī starp celmu un galotni iesprauž e: du öffnest, er öffnet, ihr öffnet.</div></div></section></div></details>
             <details class="lesson1-accordion"><summary><span class="lesson1-number lesson1-number-orange">5.</span><span>Übung / Vingrinājums</span><span class="lesson1-chevron">⌄</span></summary><div class="lesson1-content"><div class="lesson1-training-wrap"><button class="lesson1-training-flashcard" type="button" data-lesson7-exercise-card data-training-index="0" data-showing-back="false" aria-label="Lekcija 7 vingrinājuma kartīte"><span class="lesson1-training-progress">Lekcija 7 · Übung: 1 / 16</span><span class="lesson1-training-text">fragen — jautāt</span></button><p class="lesson1-training-hint">Pieskaries kartītei, lai redzētu pavēles formas.</p></div></div></details>`,
@@ -258,7 +258,9 @@ const COURSE_LESSON_DATA = {
           "der Gärtner (dēr gertner) — dārznieks",
           "der Schuster — kurpnieks",
           "ich habe geöffnet — es atvēru",
-          "du hast geöffnet — tu atvēri"
+          "du hast geöffnet — tu atvēri",
+          "viele (fīle) — daudzi, daudzas",
+          "sagen (zāgen) — teikt"
         ]
       },
       {
@@ -621,7 +623,8 @@ const COURSE_LESSON_DATA = {
           "die Briefe — vēstules",
           "kurz (kurc) — īss",
           "rein — tīrs",
-          "schmutzig (šmucich) — netīrs"
+          "schmutzig (šmucich) — netīrs",
+          "lang — garš"
         ]
       },
       {
@@ -893,7 +896,8 @@ const COURSE_LESSON_DATA = {
           "alt — vecs",
           "das Jahr (jār) — gads",
           "die Jahre — gadi",
-          "wie — kā, kāds, cik"
+          "wie — kā, kāds, cik",
+          "die Großmutter — vecmāmiņa"
         ]
       },
       {
@@ -1160,7 +1164,8 @@ const COURSE_LESSON_DATA = {
           "glücklich — laimīgs",
           "denn — jo",
           "die Schwester (dī švester) — māsa",
-          "die Schwestern — māsas"
+          "die Schwestern — māsas",
+          "warm (varm) — silts"
         ]
       },
       {
@@ -1366,7 +1371,9 @@ const COURSE_LESSON_DATA = {
           "gesund — vesels",
           "zwölf (cvölf) — divpadsmit",
           "dreizehn (dreicēn) — trīspadsmit",
-          "zwanzig (cvancich) — divdesmit"
+          "zwanzig (cvancich) — divdesmit",
+          "das Lineal (lineāl) — lineāls",
+          "der Sohn (zōn) — dēls"
         ]
       },
       {
@@ -1533,7 +1540,7 @@ const COURSE_LESSON_DATA = {
         "müssen — vajadzēt / būt jādara", "ich muss — man vajag / man jādara", "du musst — tev vajag / tev jādara", "er muss — viņam vajag / viņam jādara", "sie muss — viņai vajag / viņai jādara", "es muss — tam vajag / tam jādara", "wir müssen — mums vajag / mums jādara", "ihr müsst — jums vajag / jums jādara", "sie müssen — viņiem / viņām vajag",
         "lernen — mācīties", "vorwärts — uz priekšu", "vorwärts kommen — tikt uz priekšu", "wollen — gribēt", "ich will — es gribu", "du willst — tu gribi", "er will — viņš grib", "sie will — viņa grib", "es will — tas grib", "wir wollen — mēs gribam", "ihr wollt — jūs gribat", "sie wollen — viņi / viņas grib",
         "mögen — gribēt / vēlēties / patikt", "ich mag — es gribu / man patīk", "du magst — tu gribi / tev patīk", "er mag — viņš grib / viņam patīk", "sie mag — viņa grib / viņai patīk", "es mag — tas grib / tam patīk", "wir mögen — mēs gribam", "ihr mögt — jūs gribat", "sie mögen — viņi / viņas grib",
-        "die Suppe — zupa", "munden — labi garšot", "mir — man", "dir — tev", "ihm — viņam", "ihr — viņai", "uns — mums", "euch — jums", "ihnen — viņiem / viņām", "denn — jo"
+        "die Suppe — zupa", "munden — labi garšot", "mir — man", "dir — tev", "ihm — viņam", "ihr — viņai", "uns — mums", "euch — jums", "ihnen — viņiem / viņām", "denn — jo", "kaufen — pirkt"
       ] },
       { title: "Gramatika", items: [
         { heading: "Modālie darbības vārdi", text: "Darbības vārdi müssen, wollen un mögen ir modālie darbības vārdi." },
@@ -1663,7 +1670,7 @@ const COURSE_LESSON_DATA = {
         "Wem folgt der Hund?", "Der Hund folgt dem Jäger.", "Der Hund ist dem Jäger treu."
       ] },
       { title: "Vārdiņi", items: [
-        "wem — kam?", "schenken — dāvināt", "dem Sohne — dēlam", "den Söhnen — dēliem", "sich nähern — tuvoties", "ich nähere mich — es tuvojos", "du näherst dich — tu tuvojies", "geben — dot", "ich gebe — es dodu", "du gibst — tu dod", "er gibt — viņš dod", "die Magd — kalpone", "Brot — maize", "Milch — piens", "gehorchen — paklausīt", "der Knecht — kalps", "gehören — piederēt", "das Feld — lauks / tīrums", "die Felder — lauki / tīrumi", "die Wiese — pļava", "die Wiesen — pļavas", "der Wald — mežs", "die Wälder — meži", "der Bauer — zemnieks", "die Bäuerin — zemniece", "folgen — sekot", "der Jäger — mednieks", "treu — uzticīgs", "der Hund — suns", "die Tante — tante", "rufen — saukt"
+        "wem — kam?", "schenken — dāvināt", "dem Sohne — dēlam", "den Söhnen — dēliem", "sich nähern — tuvoties", "ich nähere mich — es tuvojos", "du näherst dich — tu tuvojies", "geben — dot", "ich gebe — es dodu", "du gibst — tu dod", "er gibt — viņš dod", "die Magd — kalpone", "Brot — maize", "Milch — piens", "gehorchen — paklausīt", "der Knecht — kalps", "gehören — piederēt", "das Feld — lauks / tīrums", "die Felder — lauki / tīrumi", "die Wiese — pļava", "die Wiesen — pļavas", "der Wald — mežs", "die Wälder — meži", "der Bauer — zemnieks", "die Bäuerin — zemniece", "folgen — sekot", "der Jäger — mednieks", "treu — uzticīgs", "der Hund — suns", "die Tante — tante", "rufen — saukt", "die Eltern — vecāki"
       ] },
       { title: "Gramatika", items: [
         { heading: "Dativs", text: "Dativs atbild uz jautājumu: wem? — kam?" },
@@ -1707,7 +1714,7 @@ const COURSE_LESSON_DATA = {
         "Mit wem spricht der Bruder?", "Er spricht mit dem Freunde, mit der Freundin, mit dem Mädchen.", "Er spricht mit den Freunden, mit den Freundinnen, mit den Mädchen."
       ] },
       { title: "Vārdiņi", items: [
-        "der Spaten — lāpsta", "die Grube — bedre", "graben — rakt", "womit — ar ko?", "der Ball — bumba", "werfen — mest", "fangen — ķert", "auffangen — uzķert / noķert", "wieder — atkal", "der Schuldiener — skolas apkalpotājs", "der Besen — slota", "fegen — slaucīt ar slotu", "die Diele — grīda", "der Lappen — lupata / drāna", "wischen — slaucīt / tīrīt", "abwischen — noslaucīt", "helfen — palīdzēt", "danken — pateikties", "der Freund — draugs", "die Freundin — draudzene", "die Freundinnen — draudzenes", "mit — ar", "mit wem — ar ko? / ar kuru?", "der Staub — putekļi", "der Bruder — brālis", "die Schwester — māsa", "die Dienerin — kalpone", "die Tür — durvis", "das Beil — cirvis", "die Säge — zāģis", "das Papier (papīr) — papīrs", "die Schere (šēre) — šķēres", "das Auge — acs", "die Augen — acis", "hören — dzirdēt", "das Ohr — auss", "die Ohren — ausis", "der Onkel — onkulis", "die Base (bāze) — māsīca"
+        "der Spaten — lāpsta", "die Grube — bedre", "graben — rakt", "womit — ar ko?", "der Ball — bumba", "werfen — mest", "fangen — ķert", "auffangen — uzķert / noķert", "wieder — atkal", "der Schuldiener — skolas apkalpotājs", "der Besen — slota", "fegen — slaucīt ar slotu", "die Diele — grīda", "der Lappen — lupata / drāna", "wischen — slaucīt / tīrīt", "abwischen — noslaucīt", "helfen — palīdzēt", "danken — pateikties", "der Freund — draugs", "die Freundin — draudzene", "die Freundinnen — draudzenes", "mit — ar", "mit wem — ar ko? / ar kuru?", "der Staub — putekļi", "der Bruder — brālis", "die Schwester — māsa", "die Dienerin — kalpone", "die Tür — durvis", "das Beil — cirvis", "die Säge — zāģis", "das Papier (papīr) — papīrs", "die Schere (šēre) — šķēres", "das Auge — acs", "die Augen — acis", "hören — dzirdēt", "das Ohr — auss", "die Ohren — ausis", "der Onkel — onkulis", "die Base (bāze) — māsīca", "schneiden (šneiden) — griezt"
       ] },
       { title: "Gramatika", items: [
         { heading: "mit + Dativ", text: "Prievārds mit vienmēr stāv ar datīvu. Latviski: mit = ar." },
@@ -1780,7 +1787,7 @@ const COURSE_LESSON_DATA = {
         "Wo ist das Wasser jetzt?", "Das Wasser ist jetzt in dem Kruge."
       ] },
       { title: "Vārdiņi", items: [
-        "wohin — kurp?", "wo — kur?", "tragen — nest", "ich trage — es nesu", "du trägst — tu nes", "er/sie/es trägt — viņš/viņa/tas nes", "der Korb — grozs / kurvis", "die Körbe — grozi / kurvji", "das Körbchen — groziņš / kurvītis", "stellen — novietot / nolikt stāvus", "legen — likt / nolikt guļus", "das Wasser — ūdens", "gießen — liet", "der Krug — krūze", "die Krüge — krūzes", "jetzt — tagad", "an — pie", "auf — uz", "in — iekšā / uz iekšpusi", "der Tisch — galds", "die Bank — sols", "die Diele — grīda", "der Eimer — spainis", "der Hof — pagalms", "die Küche — virtuve", "der Keller — pagrabs", "die Wand — siena", "finden — atrast", "der Saal (zāl) — zāle", "das Fensterbrett — palodze", "die Beere — oga", "die Beeren — ogas", "suchen (zūchen) — meklēt; lasīt (ogas)", "die Klasse — klase"
+        "wohin — kurp?", "wo — kur?", "tragen — nest", "ich trage — es nesu", "du trägst — tu nes", "er/sie/es trägt — viņš/viņa/tas nes", "der Korb — grozs / kurvis", "die Körbe — grozi / kurvji", "das Körbchen — groziņš / kurvītis", "stellen — novietot / nolikt stāvus", "legen — likt / nolikt guļus", "das Wasser — ūdens", "gießen — liet", "der Krug — krūze", "die Krüge — krūzes", "jetzt — tagad", "an — pie", "auf — uz", "in — iekšā / uz iekšpusi", "der Tisch — galds", "die Bank — sols", "die Diele — grīda", "der Eimer — spainis", "der Hof — pagalms", "die Küche — virtuve", "der Keller — pagrabs", "die Wand — siena", "finden — atrast", "der Saal (zāl) — zāle", "das Fensterbrett — palodze", "die Beere — oga", "die Beeren — ogas", "suchen (zūchen) — meklēt; lasīt (ogas)", "die Klasse — klase", "die Mappe — soma (skolas soma)"
       ] },
       { title: "Gramatika", items: [
         { heading: "an / in / auf", text: "Prievārdi an, in, auf var stāvēt gan ar Akkusativ, gan ar Dativ." },
@@ -1901,7 +1908,7 @@ const COURSE_LESSON_DATA = {
         "Wir wohnen in dem vierten Stockwerk.", "Ich muss das Holz in das vierte Stockwerk tragen.", "Ich bringe das Holz in die Küche.", "Ich stecke das Holz in den Ofen.", "Ich zünde das Holz an.", "Bald brennt das Holz licht und hell."
       ] },
       { title: "Vārdiņi", items: [
-        "das Haus — māja", "das Stockwerk — stāvs", "die Mauer — mūris", "der Stein — akmens", "das Holz — koks / malka", "das Glas — stikls", "aus Glas — no stikla", "die Wohnung — dzīvoklis", "das Vorhaus — priekšnams / gaitenis", "die Küche — virtuve", "das Dach — jumts", "der Boden — bēniņi / grīda / zeme", "der Keller — pagrabs", "der Schornstein — skurstenis", "der Schornsteinfeger — skursteņslaucītājs", "die Stadt — pilsēta", "leben — dzīvot", "tragen — nest", "bringen — nest / atnest", "stecken — bāzt / ielikt", "der Ofen — krāsns", "anzünden — aizdedzināt", "bald — drīz", "brennen — degt", "licht — gaišs", "hell — gaišs / spožs", "die Tür — durvis", "das Fenster — logs", "der Mensch — cilvēks", "der Wolf — vilks", "der Holzhauer — malkas cirtējs", "sägen — zāģēt", "das Glas — glāze", "die Katze (kace) — kaķis", "kriechen (krīchen) — līst, rāpot", "rollen — ripot", "die Vase (vāze) — vāze", "die Straße (štrāse) — iela", "die Kommode — kumode"
+        "das Haus — māja", "das Stockwerk — stāvs", "die Mauer — mūris", "der Stein — akmens", "das Holz — koks / malka", "das Glas — stikls", "aus Glas — no stikla", "die Wohnung — dzīvoklis", "das Vorhaus — priekšnams / gaitenis", "die Küche — virtuve", "das Dach — jumts", "der Boden — bēniņi / grīda / zeme", "der Keller — pagrabs", "der Schornstein — skurstenis", "der Schornsteinfeger — skursteņslaucītājs", "die Stadt — pilsēta", "leben — dzīvot", "tragen — nest", "bringen — nest / atnest", "stecken — bāzt / ielikt", "der Ofen — krāsns", "anzünden — aizdedzināt", "bald — drīz", "brennen — degt", "licht — gaišs", "hell — gaišs / spožs", "die Tür — durvis", "das Fenster — logs", "der Mensch — cilvēks", "der Wolf — vilks", "der Holzhauer — malkas cirtējs", "sägen — zāģēt", "das Glas — glāze", "die Katze (kace) — kaķis", "kriechen (krīchen) — līst, rāpot", "rollen — ripot", "die Vase (vāze) — vāze", "die Straße (štrāse) — iela", "die Kommode — kumode", "wohnen (vōnen) — dzīvot (kādā vietā)", "vierte (fīrte) — ceturtais", "steigen (šteigen) — kāpt", "woraus (vōraus) — no kā?"
       ] },
       { title: "Gramatika", items: [
         { heading: "Dativs ar wann?", text: "Satiksmes vārdi, kas 19. un 20. lekcijā atbild uz jautājumu wann? — kad?, stāv ar Dativ. Dativs atbild ne tikai uz wo? — kur?, bet arī uz wann? — kad?.", examples: ["an dem Tage / am Tage — dienā", "in der Nacht — naktī", "in dem Sommer / im Sommer — vasarā", "in dem Januar / im Januar — janvārī", "vor drei Tagen — pirms trīs dienām"] },
@@ -1982,7 +1989,7 @@ const COURSE_LESSON_DATA = {
         "Die Magd kommt aus der Küche.", "Sie muss Milch holen.", "Sie eilt in den Keller.", "Sie holt Milch.", "Sie steigt mit einem Eimer aus dem Keller.", "Sie geht in die Küche zurück.", "Sie arbeitet fleißig in der Küche."
       ] },
       { title: "Vārdiņi", items: [
-        "der Holzhauer — malkas cirtējs", "sägen — zāģēt", "spalten — skaldīt", "die Axt — cirvis", "von — no", "aus — no / iz", "mit — ar", "helfen — palīdzēt", "treten — iet / nākt / spert soli", "du trittst — tu ej / tu sper soli", "er tritt — viņš iet / sper soli", "rufen — saukt", "holen — atnest / atgādāt", "eilen — steigties", "zurück — atpakaļ", "finden — atrast", "sehen — redzēt", "du siehst — tu redzi", "er sieht — viņš redz", "fleißig — čakli", "die Scheune — šķūnis", "das Feld — lauks", "der Berg — kalns", "die Brücke — tilts", "der Hof — pagalms", "der Keller — pagrabs", "die Küche — virtuve", "die Milch — piens", "der Eimer — spainis", "die Säge — zāģis", "das Beil — cirvis", "die Uhr (ūr) — pulkstenis", "die Tasche (taše) — kabata", "die Mütze (müce) — cepure", "die Noten — notis"
+        "der Holzhauer — malkas cirtējs", "sägen — zāģēt", "spalten — skaldīt", "die Axt — cirvis", "von — no", "aus — no / iz", "mit — ar", "helfen — palīdzēt", "treten — iet / nākt / spert soli", "du trittst — tu ej / tu sper soli", "er tritt — viņš iet / sper soli", "rufen — saukt", "holen — atnest / atgādāt", "eilen — steigties", "zurück — atpakaļ", "finden — atrast", "sehen — redzēt", "du siehst — tu redzi", "er sieht — viņš redz", "fleißig — čakli", "die Scheune — šķūnis", "das Feld — lauks", "der Berg — kalns", "die Brücke — tilts", "der Hof — pagalms", "der Keller — pagrabs", "die Küche — virtuve", "die Milch — piens", "der Eimer — spainis", "die Säge — zāģis", "das Beil — cirvis", "die Uhr (ūr) — pulkstenis", "die Tasche (taše) — kabata", "die Mütze (müce) — cepure", "die Noten — notis", "ziehen (cīen) — vilkt"
       ] },
       { title: "Gramatika", items: [
         { heading: "mit / von / aus + Dativ", text: "Prepozīcijas mit, von un aus vienmēr stāv ar Dativ.", examples: ["mit — ar", "von — no", "aus — no / iz", "mit dem Mann — ar vīru", "von dem Felde / vom Felde — no lauka", "aus der Küche — no virtuves"] },
