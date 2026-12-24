@@ -22,7 +22,7 @@
    },
    {
     "es": "Es preciso llegar antes de las ocho.",
-    "lv": "Nyolc óra előtt oda kell érni, ez szükséges."
+    "lv": "Szükséges nyolc óra előtt megérkezni."
    },
    {
     "es": "Este reloj es muy preciso.",
@@ -116,7 +116,7 @@
      },
      "lv": {
       "purple": [
-       "szükséges"
+       "Szükséges"
       ]
      }
     },
@@ -268,7 +268,7 @@
    {
     "word": "el periódico",
     "meaning": "újság",
-    "example": "Compra el periódico en el quiosco. – A standon veszi meg az újságot."
+    "example": "Compra el periódico en el quiosco. – Az újságosnál veszi meg az újságot."
    },
    {
     "word": "la prisa",
@@ -2654,7 +2654,8 @@
      },
      "lv": {
       "purple": [
-       "fel kell rázni"
+       "fel",
+       "rázni"
       ]
      }
     }
@@ -3016,7 +3017,7 @@
   ],
   "tip": [
    "A laboratóriumban sav, gyümölcsnél savanyú.",
-   "Az ácido a humorra is vonatkozhat: a humor ácido csípős humor."
+   "Az ácido a humorra is vonatkozhat: az humor ácido csípős humor."
   ],
   "important": [
    "A megsavanyodott tej agrio, nem ácido.",
@@ -3208,7 +3209,7 @@
    },
    {
     "es": "Le da vergüenza hablar en público.",
-    "lv": "Szégyenlősségből nem szeret nyilvánosan beszélni."
+    "lv": "Szégyenlős, ha nyilvánosan kell beszélnie."
    },
    {
     "es": "¡Qué vergüenza, he olvidado tu nombre!",
@@ -3295,7 +3296,7 @@
      },
      "lv": {
       "purple": [
-       "Szégyenlősségből"
+       "Szégyenlős"
       ]
      }
     },
@@ -5678,7 +5679,7 @@
    "escrituras"
   ],
   "explanation": [
-   "A lényeg: az escritura írás, vagyis az írás folyamata és az írásjelek rendszere, a közjegyzőnél viszont közjegyzői okirat.",
+   "A lényeg: az escritura írás, vagyis az írás folyamata és az írásjegyek rendszere, a közjegyzőnél viszont közjegyzői okirat.",
    "Házvásárláskor aláírják a la escritura de la casa nevű iratot: ez az a közjegyzői okirat, amely igazolja, kié a ház.",
    "Nagybetűvel a las Sagradas Escrituras a Szentírás, vagyis a Biblia."
   ],

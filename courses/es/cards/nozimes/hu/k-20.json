@@ -1623,7 +1623,7 @@
    },
    {
     "es": "Esta placa recuerda a un poeta famoso.",
-    "lv": "Ez a tábla egy híres költőre emlékeztet."
+    "lv": "Ez a tábla egy híres költőnek állít emléket."
    },
    {
     "es": "La placa del policía es de metal.",
@@ -2113,7 +2113,7 @@
   ],
   "tip": [
    "Ha a público főnév után áll, a jelentése nyilvános, ha a mondat alanya el público, akkor közönség.",
-   "A hablar en público azt jelenti, hogy valaki emberek előtt beszél."
+   "Az hablar en público azt jelenti, hogy valaki emberek előtt beszél."
   ],
   "important": [
    "Az ige egyes számban áll: El público canta, nem „El público cantan”.",
@@ -3009,7 +3009,7 @@
    },
    {
     "es": "¿Qué te parecen estos zapatos?",
-    "lv": "Milyennek tűnik ez a cipő?"
+    "lv": "Milyennek tűnik neked ez a cipő?"
    }
   ],
   "comparison": [
@@ -4867,7 +4867,7 @@
   "comparison": [
    {
     "word": "el trozo",
-    "meaning": "darab",
+    "meaning": "darab, szelet",
     "example": "Quiero un trozo de tarta. – Kérek egy szelet tortát."
    },
    {
@@ -4990,7 +4990,8 @@
      },
      "meaning": {
       "purple": [
-       "darab"
+       "darab",
+       "szelet"
       ]
      }
     },
@@ -5307,7 +5308,7 @@
   "examples": [
    {
     "es": "Tengo una cita con el médico a las diez.",
-    "lv": "Tízkor találkozóm van az orvossal."
+    "lv": "Tízkor időpontom van az orvosnál."
    },
    {
     "es": "El libro empieza con una cita de Cervantes.",
@@ -5323,7 +5324,7 @@
    },
    {
     "es": "He olvidado la cita con el dentista.",
-    "lv": "Elfelejtettem a találkozót a fogorvossal."
+    "lv": "Elfelejtettem a fogorvosi időpontomat."
    }
   ],
   "comparison": [
@@ -5386,7 +5387,7 @@
      },
      "lv": {
       "purple": [
-       "találkozóm"
+       "időpontom"
       ]
      }
     },
@@ -5434,7 +5435,7 @@
      },
      "lv": {
       "purple": [
-       "találkozót"
+       "időpontomat"
       ]
      }
     }
@@ -7160,7 +7161,7 @@
   "explanation": [
    "A lényeg: az igual jelentése egyforma vagy ugyanolyan, például Son iguales.",
    "A me da igual kifejezés azt jelenti: „nekem mindegy”.",
-   "A beszélt nyelvben a mondat elején álló igual azt jelenti: lehet, hogy: Igual viene mañana."
+   "A beszélt nyelvben a mondat elején álló igual azt jelenti: lehet, hogy, például Igual viene mañana."
   ],
   "examples": [
    {
@@ -7440,8 +7441,8 @@
    "A la discusión főnév is jelenthet veszekedést és megbeszélést egyaránt."
   ],
   "important": [
-   "A hétköznapokban a Hemos discutido szinte mindig azt jelenti: „összevesztünk”, nem azt, hogy „beszélgettünk”.",
-   "Ha nyugodt beszélgetésre gondolsz, biztonságosabb a hablar de: Hablamos del tema."
+   "A hétköznapokban az Hemos discutido szinte mindig azt jelenti: „összevesztünk”, nem azt, hogy „beszélgettünk”.",
+   "Ha nyugodt beszélgetésre gondolsz, biztonságosabb az hablar de: Hablamos del tema."
   ],
   "sectionAccents": {
    "explanation": [
@@ -7668,7 +7669,7 @@
   ],
   "tip": [
    "Ha növényekről, állatokról vagy érmékről van szó, a jelentése inkább ritka, embernél vagy zajnál furcsa.",
-   "A rara vez kifejezés azt jelenti: „ritkán”: Rara vez salgo de noche."
+   "A rara vez kifejezés azt jelenti: „ritkán”, például Rara vez salgo de noche."
   ],
   "important": [
    "Una persona rara furcsa ember, nem pedig „ritka ember”.",
@@ -9741,7 +9742,7 @@
   ],
   "important": [
    "A tekintet, amellyel valakire nézünk, la mirada, nem la vista.",
-   "A de vista azt jelenti: „látásból”: La conozco de vista. – Csak látásból ismerem."
+   "A de vista azt jelenti: „látásból”, például La conozco de vista. – Csak látásból ismerem."
   ],
   "sectionAccents": {
    "explanation": [
@@ -10389,7 +10390,7 @@
   ],
   "explanation": [
    "A lényeg: ha a dirigirse a után hely áll, azt jelenti, hogy valaki tart valahová, ha a dirigirse a után ember áll, azt, hogy fordul valakihez.",
-   "Az irányt a hacia szóval is ki lehet fejezni: Se dirige hacia la salida.",
+   "Az irányt az hacia szóval is ki lehet fejezni: Se dirige hacia la salida.",
    "Az o és az a előtt j betűt írunk: me dirijo, diríjase, de te diriges, se dirige."
   ],
   "examples": [
@@ -10662,7 +10663,7 @@
   ],
   "tip": [
    "Ha a procurar után ige áll, a jelentése igyekszik, ha főnév és me, te, le, akkor szerez.",
-   "A procura que azt jelenti: „gondoskodj róla, hogy”: Procura que no llegue tarde."
+   "A procura que azt jelenti: „gondoskodj róla, hogy”, például Procura que no llegue tarde."
   ],
   "important": [
    "Az ige előtt nincs sem a, sem de: Procuro ayudar, nem „procuro de ayudar”.",

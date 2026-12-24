@@ -251,7 +251,7 @@
   ],
   "explanation": [
    "A lényeg: ha emberről van szó, az irritar jelentése idegesít, ha bőrről, szemről vagy torokról, akkor irritál.",
-   "Az ige szabályos. Gyakran 3. személyben használják: me irrita – idegesít engem, vagy irritálja valamimet.",
+   "Az ige szabályos. Gyakran 3. személyben használják: me irrita – idegesít engem, vagy irritálja például a bőrömet.",
    "A se névmással azt jelenti, hogy valaki felbosszantja magát, vagy hogy valami begyullad: Se me irrita la piel. – Begyullad a bőröm."
   ],
   "examples": [
@@ -295,7 +295,7 @@
   ],
   "tip": [
    "Nézd meg, mi áll az ige után: la piel (bőr), los ojos (szem), la garganta (torok) – irritál, ember – idegesít.",
-   "Magyarul az irritál szó emberre is mondható, tehát az idegesít és az irritál jelentést egyaránt az irritar fejezi ki."
+   "Magyarul az irritál szó emberre is mondható; spanyolul az idegesít és az irritál jelentést egyaránt az irritar fejezi ki."
   ],
   "important": [
    "Az a mondat alanya, ami idegesít: Me irrita el ruido, viszont Me irritan los ruidos.",
@@ -475,7 +475,7 @@
   "level": "A2",
   "es": "el artículo",
   "type": "POLY",
-  "translation": "Cikk • Árucikk • Névelő • Törvénycikk",
+  "translation": "Cikk • Árucikk • Névelő • Paragrafus",
   "forms": [
    "artículo",
    "artículos"
@@ -483,7 +483,7 @@
   "explanation": [
    "A lényeg: az artículo újságban vagy folyóiratban cikk, boltban viszont árucikk.",
    "A nyelvtanban az el artículo névelő: el, la, un, una.",
-   "A törvényben az artículo törvénycikk: el artículo 5 – az 5. cikk."
+   "A törvényben az artículo paragrafus: el artículo 5 – az 5. paragrafus."
   ],
   "examples": [
    {
@@ -500,7 +500,7 @@
    },
    {
     "es": "El artículo tres de la ley es muy corto.",
-    "lv": "A törvény harmadik cikke nagyon rövid."
+    "lv": "A törvény harmadik paragrafusa nagyon rövid."
    },
    {
     "es": "Mi prima escribe artículos para una revista.",
@@ -525,7 +525,7 @@
    }
   ],
   "tip": [
-   "Figyeld a szomszédos szót: periódico (újság) – cikk, tienda (bolt) – árucikk, ley (törvény) – törvénycikk.",
+   "Figyeld a szomszédos szót: periódico (újság) – cikk, tienda (bolt) – árucikk, ley (törvény) – paragrafus.",
    "A főneveket névelővel együtt tanuld: ne csak azt, hogy „casa”, hanem azt, hogy la casa."
   ],
   "important": [
@@ -561,8 +561,7 @@
       "el artículo 5"
      ],
      "purple": [
-      "törvénycikk",
-      "cikk"
+      "paragrafus"
      ]
     }
    ],
@@ -611,7 +610,7 @@
      },
      "lv": {
       "purple": [
-       "cikke"
+       "paragrafusa"
       ]
      }
     },
@@ -676,7 +675,7 @@
      "purple": [
       "cikk",
       "árucikk",
-      "törvénycikk"
+      "paragrafus"
      ]
     },
     {
@@ -3265,7 +3264,7 @@
    "atendió"
   ],
   "explanation": [
-   "A lényeg: boltban vagy étteremben az atender azt jelenti, hogy valaki kiszolgálja a vendéget, kórházban azt, hogy ellátja a beteget.",
+   "A lényeg: boltban vagy étteremben az atender azt jelenti, hogy valaki kiszolgálja a vevőt vagy a vendéget, kórházban azt, hogy ellátja a beteget.",
    "Órán és beszélgetés közben az atender jelentése figyel, odahallgat: atender a la profesora.",
    "Jelen időben az e gyakran ie lesz: atiendo, atiende, atienden, viszont atendemos."
   ],
@@ -4877,13 +4876,13 @@
   ],
   "explanation": [
    "A lényeg: az encima azt jelenti, hogy rajta vagy a tetején, a beszélt nyelvben pedig azt is, hogy ráadásul, ha valami még pluszban történik.",
-   "Főnév előtt kell a de: encima de la mesa – az asztalon. Főnév nélkül nincs de: Ponlo encima.",
+   "Főnév előtt kell a de: encima de la mesa – az asztal tetején. Főnév nélkül nincs de: Ponlo encima.",
    "„Ráadásul” jelentésben akkor mondják, ha valami bosszantó: y encima – „és ráadásul még”."
   ],
   "examples": [
    {
     "es": "El gato duerme encima de la cama.",
-    "lv": "A macska az ágyon alszik."
+    "lv": "A macska az ágy tetején alszik."
    },
    {
     "es": "Llega tarde y encima se enfada.",
@@ -4946,7 +4945,7 @@
       "Ponlo encima."
      ],
      "purple": [
-      "asztalon"
+      "tetején"
      ]
     },
     {
@@ -4968,7 +4967,7 @@
      },
      "lv": {
       "purple": [
-       "ágyon"
+       "tetején"
       ]
      }
     },

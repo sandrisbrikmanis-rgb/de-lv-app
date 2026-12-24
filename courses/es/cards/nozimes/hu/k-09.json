@@ -588,6 +588,7 @@
      },
      "lv": {
       "purple": [
+       "be",
        "gyógyulni"
       ]
      }
@@ -1616,7 +1617,7 @@
   "examples": [
    {
     "es": "El corredor llegó primero a la meta.",
-    "lv": "Ez a futó ért elsőként célba."
+    "lv": "A futó ért elsőként célba."
    },
    {
     "es": "Mi habitación está al final del corredor.",
@@ -1872,7 +1873,7 @@
    {
     "word": "usar",
     "meaning": "használ",
-    "example": "Uso el ordenador todos los días. – Minden nap használom a számítógépet."
+    "example": "Uso el ordenador todos los días. – Mindennap használom a számítógépet."
    },
    {
     "word": "dirigir",
@@ -3085,6 +3086,7 @@
      },
      "lv": {
       "purple": [
+       "Meg",
        "dönteni"
       ]
      }
@@ -3228,7 +3230,7 @@
    "humanidades"
   ],
   "explanation": [
-   "A lényeg: a humanidad emberiség, vagyis minden ember együtt, de emberség, azaz mások iránti jóság is.",
+   "A lényeg: az humanidad emberiség, vagyis minden ember együtt, de emberség, azaz mások iránti jóság is.",
    "„Emberiség” jelentésben általában névelővel áll: la humanidad. „Emberség” jelentésben gyakran con vagy de után: con humanidad.",
    "A többes számú las humanidades a bölcsészettudományokat jelenti."
   ],
@@ -3454,7 +3456,7 @@
    "humanos"
   ],
   "explanation": [
-   "A lényeg: a humano mindarra vonatkozik, ami emberi, de arra is, aki emberséges és jó másokhoz.",
+   "A lényeg: az humano mindarra vonatkozik, ami emberi, de arra is, aki emberséges és jó másokhoz.",
    "Az első jelentésben magyarul is melléknév felel meg neki: el cuerpo humano – az emberi test.",
    "Az alakja a főnévhez igazodik: humano, humana, humanos, humanas."
   ],
@@ -3503,7 +3505,7 @@
   ],
   "important": [
    "Egy ember spanyolul una persona; az un humano úgy hangzik, mint egy tudományos-fantasztikus filmben.",
-   "A humano a főnév után áll: el cuerpo humano, nem pedig „el humano cuerpo”."
+   "Az humano a főnév után áll: el cuerpo humano, nem pedig „el humano cuerpo”."
   ],
   "sectionAccents": {
    "explanation": [
@@ -5321,7 +5323,7 @@
   ],
   "tip": [
    "Bőrnél és arcnál anyajegy, ruhánál pötty, másik főnév után (eclipse, luz) hold- előtagú szóval fordítható.",
-   "A nagy pöttyös ruha a flamencotáncosnők jellegzetes viselete: el vestido de lunares."
+   "A nagy pöttyökkel díszített ruha a flamencotáncosnők jellegzetes viselete: el vestido de lunares."
   ],
   "important": [
    "Maga az égitest la luna, nem el lunar.",
@@ -5476,7 +5478,7 @@
       "el vestido de lunares"
      ],
      "purple": [
-      "pöttyös"
+      "pöttyökkel"
      ]
     }
    ],
@@ -5509,7 +5511,7 @@
   "explanation": [
    "A lényeg: a costura az a varrás, amely két darab anyagot összetart, de maga a tevékenység, a varrás is.",
    "Ha látható vagy felfeslik, akkor a ruha varrása. Ha tanulják vagy foglalkoznak vele, akkor a varrás mint tevékenység.",
-   "Az la alta costura kifejezés az elegáns, egyedi divattervezést jelenti."
+   "A la alta costura kifejezés az elegáns, egyedi divattervezést jelenti."
   ],
   "examples": [
    {
@@ -5996,7 +5998,7 @@
    }
   ],
   "tip": [
-   "Az es inútil után álló igével azt jelenti, hogy valamit „hiábavaló” megtenni: Es inútil esperar. – Hiábavaló várni.",
+   "Ha az es inútil után ige áll, azt jelenti, hogy „hiábavaló” valamit megtenni: Es inútil esperar. – Hiábavaló várni.",
    "Az elején álló in- tagadást fejez ki: útil hasznos, inútil hasznavehetetlen."
   ],
   "important": [
@@ -7336,7 +7338,7 @@
   "examples": [
    {
     "es": "Compramos fruta local en el mercado.",
-    "lv": "Helyi gyümölcsöt vettünk a piacon."
+    "lv": "Helyi gyümölcsöt veszünk a piacon."
    },
    {
     "es": "Buscan un local para abrir un bar.",
@@ -9410,7 +9412,7 @@
    },
    {
     "es": "El gato se lava las patas.",
-    "lv": "A macska a mancsát mosogatja."
+    "lv": "A macska a mancsát tisztogatja."
    },
    {
     "es": "Esta silla cojea, le falta un trozo de pata.",
@@ -9648,7 +9650,7 @@
    },
    {
     "word": "la tapa",
-    "meaning": "fedő; tapasz (falatka)",
+    "meaning": "fedő; tapas (falatka)",
     "example": "¿Dónde está la tapa de la olla? – Hol van a lábas fedője?"
    }
   ],
@@ -9783,7 +9785,7 @@
      "meaning": {
       "purple": [
        "fedő",
-       "tapasz"
+       "tapas"
       ]
      }
     }
