@@ -1,0 +1,534 @@
+{
+ "id": "pageNumbers",
+ "title": "Sayılar ve miktar",
+ "subtitle": "treinta y uno, doscientas, la mitad",
+ "intro": "1’den 10’a kadar olan sayıları zaten biliyorsun. Burada daha büyük sayılar, hesaplama, kesirler ve “bir litre süt”, “yüzden fazla” demenin yolu var.",
+ "sections": [
+  {
+   "title": "Kısa özet",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo treinta y dos libros.",
+       "Otuz iki kitabım var."
+      ],
+      [
+       "Dos más dos son cuatro.",
+       "İki artı iki dört eder."
+      ],
+      [
+       "Compro un litro de leche.",
+       "Bir litre süt alıyorum."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "costar (cuesta, cuestan)",
+       "fiyatı … olmak, (para) tutmak"
+      ],
+      [
+       "el euro",
+       "avro"
+      ],
+      [
+       "la página",
+       "sayfa"
+      ],
+      [
+       "la persona",
+       "kişi, insan"
+      ],
+      [
+       "el pueblo",
+       "köy"
+      ],
+      [
+       "el litro",
+       "litre"
+      ],
+      [
+       "el kilo",
+       "kilo"
+      ],
+      [
+       "la harina",
+       "un"
+      ],
+      [
+       "la patata",
+       "patates"
+      ],
+      [
+       "entender (entiendo)",
+       "anlamak"
+      ],
+      [
+       "dormir (duermo)",
+       "uyumak"
+      ],
+      [
+       "comprar",
+       "satın almak"
+      ],
+      [
+       "necesitar",
+       "ihtiyacı olmak"
+      ],
+      [
+       "beber",
+       "içmek"
+      ],
+      [
+       "estudiar",
+       "ders çalışmak, öğrenmek"
+      ],
+      [
+       "caro, cara",
+       "pahalı"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "11’den 100’e kadar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "once",
+       "11"
+      ],
+      [
+       "doce",
+       "12"
+      ],
+      [
+       "trece",
+       "13"
+      ],
+      [
+       "catorce",
+       "14"
+      ],
+      [
+       "quince",
+       "15"
+      ],
+      [
+       "dieciséis",
+       "16"
+      ],
+      [
+       "diecisiete",
+       "17"
+      ],
+      [
+       "dieciocho",
+       "18"
+      ],
+      [
+       "diecinueve",
+       "19"
+      ],
+      [
+       "veinte",
+       "20"
+      ],
+      [
+       "veintiuno",
+       "21"
+      ],
+      [
+       "veintidós",
+       "22"
+      ],
+      [
+       "treinta",
+       "30"
+      ],
+      [
+       "treinta y uno",
+       "31"
+      ],
+      [
+       "treinta y dos",
+       "32"
+      ],
+      [
+       "cuarenta",
+       "40"
+      ],
+      [
+       "cincuenta",
+       "50"
+      ],
+      [
+       "sesenta",
+       "60"
+      ],
+      [
+       "setenta",
+       "70"
+      ],
+      [
+       "ochenta",
+       "80"
+      ],
+      [
+       "noventa",
+       "90"
+      ],
+      [
+       "cien",
+       "100"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "29’a kadar sayılar tek kelime olarak yazılır: *veinticuatro* (24). 31’den 99’a kadar onluklarla birliklerin arasına *y* konur: *cuarenta y cinco* (45). *dieciséis, veintidós, veintitrés, veintiséis* kelimelerinde ve *veintiún* biçiminde vurgu işareti vardır."
+    },
+    {
+     "t": "text",
+     "s": "Sayı “bir” ile bitiyorsa eril isimden önce *veintiún*, *treinta y un*, dişil isimden önce ise *veintiuna*, *treinta y una* denir. İsim çoğul olur."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi padre tiene cuarenta y un años.",
+       "Babam kırk bir yaşında."
+      ],
+      [
+       "En la escuela hay veintiuna mesas.",
+       "Okulda yirmi bir masa var."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cien*, *ciento*, *doscientos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tam yüz *cien* demektir; *mil* önünde de böyle denir: *cien mil*. 101’den 199’a kadar *ciento* denir ve ondan sonra *y* konmaz: *ciento uno* (101), *ciento veinte* (120)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doscientos, doscientas",
+       "200"
+      ],
+      [
+       "trescientos, trescientas",
+       "300"
+      ],
+      [
+       "cuatrocientos, cuatrocientas",
+       "400"
+      ],
+      [
+       "quinientos, quinientas",
+       "500",
+       "özel biçim"
+      ],
+      [
+       "seiscientos, seiscientas",
+       "600"
+      ],
+      [
+       "setecientos, setecientas",
+       "700",
+       "*sete-*, *siete-* değil"
+      ],
+      [
+       "ochocientos, ochocientas",
+       "800"
+      ],
+      [
+       "novecientos, novecientas",
+       "900",
+       "*nove-*, *nueve-* değil"
+      ],
+      [
+       "mil",
+       "1000"
+      ],
+      [
+       "dos mil",
+       "2000"
+      ],
+      [
+       "un millón",
+       "1 000 000"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "200’den 900’e kadar yüzlükler isme uyar: *doscientos libros*, *doscientas casas*. *cien* ve *mil* cinsiyete göre değişmez. Türkçedeki “bin” gibi *mil* de tek başına söylenir, *un* almaz. İsim *millón* kelimesinden hemen sonra geliyorsa önüne *de* konur: *un millón de euros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El coche cuesta cien mil euros.",
+       "Arabanın fiyatı yüz bin avro."
+      ],
+      [
+       "El libro tiene ciento veinte páginas.",
+       "Kitap yüz yirmi sayfa."
+      ],
+      [
+       "En el pueblo hay doscientas casas.",
+       "Köyde iki yüz ev var."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Yıl, normal bir sayı gibi okunur: 2026 *dos mil veintiséis*, 1985 ise *mil novecientos ochenta y cinco* olur."
+    }
+   ]
+  },
+  {
+   "title": "Hesaplama",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*más*",
+       "artı"
+      ],
+      [
+       "*menos*",
+       "eksi"
+      ],
+      [
+       "*por*",
+       "çarpı"
+      ],
+      [
+       "*entre*",
+       "bölü"
+      ],
+      [
+       "*son*",
+       "eder (sonuç)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Diez menos tres son siete.",
+       "On eksi üç yedi eder."
+      ],
+      [
+       "Tres por cinco son quince.",
+       "Üç çarpı beş on beş eder."
+      ],
+      [
+       "Veinte entre cuatro son cinco.",
+       "Yirmi bölü dört beş eder."
+      ],
+      [
+       "¿Cuánto es siete más ocho?",
+       "Yedi artı sekiz kaç eder?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sonuç bir ise *es* denir: *Tres menos dos es uno.*"
+    }
+   ]
+  },
+  {
+   "title": "Yarım, çeyrek, bir litre süt",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la mitad de*",
+       "(bir şeyin) yarısı"
+      ],
+      [
+       "*un tercio de*",
+       "(bir şeyin) üçte biri"
+      ],
+      [
+       "*un cuarto de*",
+       "çeyrek, dörtte bir",
+       "çoğu zaman ölçü birimiyle: *un cuarto de kilo*"
+      ],
+      [
+       "*una cuarta parte de*",
+       "(bir şeyin) dörtte biri",
+       "çoğu zaman bir grup ya da daha büyük bir miktar için"
+      ],
+      [
+       "*medio, media*",
+       "yarım",
+       "*un* olmadan: *medio litro*, *media hora*"
+      ],
+      [
+       "*… y medio, … y media*",
+       "… buçuk",
+       "*un kilo y medio* — bir buçuk kilo, *dos horas y media* — iki buçuk saat"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Litre, kilo ya da bardaktan sonra *de* konur ve onun arkasında genellikle artikel yoktur: *un litro de leche*, *un vaso de agua*. Türkçede arada hiçbir şey yoktur: “bir litre süt”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La mitad de los alumnos tienen hermanos.",
+       "Öğrencilerin yarısının kardeşi var."
+      ],
+      [
+       "Una cuarta parte de los alumnos son niñas.",
+       "Öğrencilerin dörtte biri kız."
+      ],
+      [
+       "Necesito medio kilo de harina.",
+       "Yarım kilo una ihtiyacım var."
+      ],
+      [
+       "El abuelo bebe un vaso de agua.",
+       "Dede bir bardak su içiyor."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*la mitad de los alumnos* ve *una cuarta parte de los alumnos* ifadelerinden sonra fiil çoğu zaman çoğuldur, ama tekil de doğrudur: *La mitad de los alumnos tiene hermanos.*"
+    }
+   ]
+  },
+  {
+   "title": "Yüzden fazla; ne kadar… o kadar…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sayıdan önce “-den fazla” *más de*, “-den az” ise *menos de* demektir. İnsanları ya da nesneleri karşılaştırırken *que* kalır (12. ders): *más alto que yo*. Türkçede ikisinde de -den kullanılır (“yüzden fazla”, “benden uzun”), bu yüzden dikkat et. “Yaklaşık” ise *unos* ya da *unas* demektir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuesta más de cien euros.",
+       "Fiyatı yüz avrodan fazla."
+      ],
+      [
+       "Aquí trabajan menos de diez personas.",
+       "Burada ondan az kişi çalışıyor."
+      ],
+      [
+       "La profesora tiene unos treinta años.",
+       "Öğretmen yaklaşık otuz yaşında. (kadın)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "“Ne kadar çok… o kadar çok…” *cuanto más…, más…*, “ne kadar çok… o kadar az…” ise *cuanto más…, menos…* demektir. İsimden önce *cuanto* isme uyar: *cuantos más libros*, *cuantas más casas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuanto más estudio, más entiendo.",
+       "Ne kadar çok ders çalışırsam o kadar çok anlarım."
+      ],
+      [
+       "Cuanto más trabaja Luis, menos duerme.",
+       "Luis ne kadar çok çalışırsa o kadar az uyur."
+      ],
+      [
+       "Cuanto más grande es la casa, más cara es.",
+       "Ev ne kadar büyükse o kadar pahalıdır."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Türkçede sayıdan sonra isim tekil kalır: “yirmi bir yıl”, “beş kitap”. İspanyolcada ise çoğul olur: *veintiún años*, *cinco libros*."
+    },
+    {
+     "t": "text",
+     "s": "*cuarto* hem “dördüncü” hem de “çeyrek” demektir: *el cuarto día* — dördüncü gün, *un cuarto de kilo* — çeyrek kilo."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Annem elli yaşında.",
+       "Mi madre tiene cincuenta años."
+      ],
+      [
+       "Kitabın fiyatı on beş avro. (*costar* ile)",
+       "El libro cuesta quince euros."
+      ],
+      [
+       "Okulda beş yüz pencere var.",
+       "En la escuela hay quinientas ventanas."
+      ],
+      [
+       "On eksi dört altı eder.",
+       "Diez menos cuatro son seis."
+      ],
+      [
+       "Bir kilo patates alıyorum.",
+       "Compro un kilo de patatas."
+      ],
+      [
+       "Bu elmanın yarısını yiyorum. (*la mitad* ile)",
+       "Como la mitad de esta manzana."
+      ],
+      [
+       "Yirmiden fazla defterim var.",
+       "Tengo más de veinte cuadernos."
+      ],
+      [
+       "Ne kadar çok okursam o kadar çok anlarım.",
+       "Cuanto más leo, más entiendo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "20. dersten sonra önerilir"
+}

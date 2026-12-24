@@ -1,0 +1,586 @@
+{
+ "id": "pageSpelling",
+ "title": "Harf değişimi ve vurgu işareti",
+ "subtitle": "busqué, cojo, lápices, envío",
+ "intro": "Bazı biçimlerde ses aynı kalsın diye harf değişir. Küçük bir vurgu işareti ise kelimenin anlamını değiştirebilir.",
+ "sections": [
+  {
+   "title": "Ses kalır, harf değişir",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer busqué la llave.",
+       "Dün anahtarı aradım. (*buscar*)"
+      ],
+      [
+       "Cojo una manzana de la cesta.",
+       "Sepetten bir elma alıyorum. (*coger*)"
+      ],
+      [
+       "Los lápices son rojos.",
+       "Kurşun kalemler kırmızı. (*el lápiz*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*c* ve *g* harfleri *e* ve *i* önünde, *a*, *o* ve *u* önünde olduğundan farklı okunur. Bu yüzden ek değişince bazen ondan önceki harfi de değiştirmek gerekir. *z* harfi *e* ve *i* önünde genellikle yazılmaz, yerine *c* yazılır."
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "buscar",
+       "aramak"
+      ],
+      [
+       "llegar",
+       "gelmek, varmak"
+      ],
+      [
+       "empezar",
+       "başlamak"
+      ],
+      [
+       "pagar",
+       "ödemek"
+      ],
+      [
+       "sacar",
+       "çıkarmak"
+      ],
+      [
+       "recoger",
+       "toplamak"
+      ],
+      [
+       "proteger",
+       "korumak"
+      ],
+      [
+       "seguir",
+       "takip etmek, izlemek"
+      ],
+      [
+       "enviar",
+       "göndermek, yollamak"
+      ],
+      [
+       "continuar",
+       "devam etmek, sürdürmek"
+      ],
+      [
+       "esquiar",
+       "kayak yapmak"
+      ],
+      [
+       "el pez",
+       "balık (canlı)"
+      ],
+      [
+       "la vez",
+       "kez, defa"
+      ],
+      [
+       "el examen",
+       "sınav"
+      ],
+      [
+       "el joven",
+       "genç"
+      ],
+      [
+       "el regalo",
+       "hediye"
+      ],
+      [
+       "el camino",
+       "yol"
+      ],
+      [
+       "el té",
+       "çay"
+      ],
+      [
+       "la tienda",
+       "dükkân, mağaza"
+      ],
+      [
+       "tarde",
+       "geç"
+      ],
+      [
+       "ayer",
+       "dün"
+      ],
+      [
+       "siempre",
+       "her zaman"
+      ],
+      [
+       "nuevo, nueva",
+       "yeni"
+      ],
+      [
+       "llorar",
+       "ağlamak"
+      ],
+      [
+       "el sábado",
+       "cumartesi, cumartesi günü"
+      ],
+      [
+       "las fotos",
+       "fotoğraflar"
+      ],
+      [
+       "tocar",
+       "dokunmak, ellemek"
+      ],
+      [
+       "cambiar",
+       "değiştirmek, değişmek"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*e* önünde: *busqué*, *llegué*, *empecé*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Geçmiş zamanın *canté* biçiminde *-ar* fiilleri *yo* için *-é* ekini alır. Ondan önce *c*, *g* ya da *z* varsa harf değişir:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "c → qu",
+       "*buscar → busqué*, *sacar → saqué*, *tocar → toqué*"
+      ],
+      [
+       "g → gu",
+       "*llegar → llegué*, *jugar → jugué*, *pagar → pagué*"
+      ],
+      [
+       "z → c",
+       "*empezar → empecé*, *cruzar → crucé*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Diğer kişilerde ek *e* ile başlamaz, bu yüzden harf aynı kalır:"
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*buscar*",
+      "*llegar*",
+      "*empezar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "busqué",
+       "llegué",
+       "empecé"
+      ],
+      [
+       "tú",
+       "buscaste",
+       "llegaste",
+       "empezaste"
+      ],
+      [
+       "él / ella",
+       "buscó",
+       "llegó",
+       "empezó"
+      ],
+      [
+       "nosotros",
+       "buscamos",
+       "llegamos",
+       "empezamos"
+      ],
+      [
+       "vosotros",
+       "buscasteis",
+       "llegasteis",
+       "empezasteis"
+      ],
+      [
+       "ellos / ellas",
+       "buscaron",
+       "llegaron",
+       "empezaron"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer llegué tarde a la escuela.",
+       "Dün okula geç geldim."
+      ],
+      [
+       "El lunes empecé un libro nuevo.",
+       "Pazartesi günü yeni bir kitaba başladım."
+      ],
+      [
+       "El sábado jugué con mi hermano.",
+       "Cumartesi günü erkek kardeşimle oynadım."
+      ],
+      [
+       "Pagué el pan y salí de la tienda.",
+       "Ekmeğin parasını ödedim ve dükkândan çıktım."
+      ],
+      [
+       "Saqué las llaves de la mochila.",
+       "Anahtarları çantadan çıkardım."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Aynı değişim, ekin *e* ile başladığı diğer biçimlerde de vardır, örneğin emirde: *¡Busque usted!* — Arayın! *¡No toques!* — Dokunma!"
+    }
+   ]
+  },
+  {
+   "title": "*o* ve *a* önünde: *cojo*, *sigo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Burada tersi olur: mastarın eki *e* ya da *i* ile başlar (*-er*, *-ir*), ama *yo* biçiminde ek *-o* olur."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "g → j",
+       "*coger → cojo*, *recoger → recojo*, *proteger → protejo*"
+      ],
+      [
+       "gu → g",
+       "*seguir → sigo*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Şimdiki zamanın diğer biçimlerinde harf mastardaki gibi kalır: *coges, coge*; *sigues, sigue*. *a* önünde de aynı değişim olur: *¡No cojas el cuchillo!* — Bıçağı alma!"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Recojo los platos de la mesa.",
+       "Tabakları masadan topluyorum."
+      ],
+      [
+       "Sigo al perro.",
+       "Köpeği takip ediyorum."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Çoğulda: *lápices*, *jóvenes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-z* ile biten kelimelerin çoğulu *-ces* ile biter. Bu, sıfatlar için de geçerlidir."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lápiz → los lápices*",
+       "kurşun kalem → kurşun kalemler"
+      ],
+      [
+       "*la vez → las veces*",
+       "defa → defalar"
+      ],
+      [
+       "*el pez → los peces*",
+       "balık → balıklar"
+      ],
+      [
+       "*feliz → felices*",
+       "mutlu → mutlu (çoğul)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Çoğulda vurgu genellikle aynı ünlüde kalır. Bu yüzden vurgu işareti düşebilir ya da ortaya çıkabilir:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la canción → las canciones*",
+       "şarkı → şarkılar",
+       "işaret düşer"
+      ],
+      [
+       "*el joven → los jóvenes*",
+       "genç → gençler",
+       "işaret ortaya çıkar"
+      ],
+      [
+       "*el examen → los exámenes*",
+       "sınav → sınavlar",
+       "işaret ortaya çıkar"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En el lago hay muchos peces.",
+       "Gölde çok balık var."
+      ],
+      [
+       "Voy al médico dos veces al año.",
+       "Yılda iki kez doktora giderim."
+      ],
+      [
+       "Los jóvenes tienen dos exámenes.",
+       "Gençlerin iki sınavı var."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*envío*, *continúo* — *í* ve *ú* üzerinde işaret",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-iar* ve *-uar* ile biten bazı fiillerde şimdiki zamanda vurgu *i* ya da *u* üzerindedir ve oraya işaret konur. *nosotros* ve *vosotros* biçimlerinde vurgu ektedir, bu yüzden *i* ve *u* üzerinde işaret yoktur."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*enviar*",
+      "*continuar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "envío",
+       "continúo"
+      ],
+      [
+       "tú",
+       "envías",
+       "continúas"
+      ],
+      [
+       "él / ella",
+       "envía",
+       "continúa"
+      ],
+      [
+       "nosotros",
+       "enviamos",
+       "continuamos"
+      ],
+      [
+       "vosotros",
+       "enviáis",
+       "continuáis"
+      ],
+      [
+       "ellos / ellas",
+       "envían",
+       "continúan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy te envío las fotos.",
+       "Bugün sana fotoğrafları gönderiyorum."
+      ],
+      [
+       "El camino continúa en el bosque.",
+       "Yol ormanda devam ediyor."
+      ],
+      [
+       "Mi padre esquía muy bien.",
+       "Babam çok iyi kayak yapar."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bu tür fiillerin hepsi böyle değildir. *estudiar*, *limpiar* ve *cambiar* fiillerinde *i* üzerinde işaret yoktur: *estudio*, *limpio*, *cambio*."
+    }
+   ]
+  },
+  {
+   "title": "Vurgu işareti anlamı değiştirir",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bu kelimeler aynı ya da neredeyse aynı okunur, ama anlamları farklıdır."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por qué — porque*",
+       "neden? — çünkü"
+      ],
+      [
+       "*qué — que*",
+       "ne? hangi? — ki; -en, -diği"
+      ],
+      [
+       "*cuándo — cuando*",
+       "ne zaman? — -ince, -diğinde"
+      ],
+      [
+       "*sí — si*",
+       "evet — eğer, -ip -mediği"
+      ],
+      [
+       "*él — el*",
+       "o (erkek) — artikel"
+      ],
+      [
+       "*tú — tu*",
+       "sen — senin"
+      ],
+      [
+       "*mí — mi*",
+       "ben, bana, beni (edattan sonra) — benim"
+      ],
+      [
+       "*té — te*",
+       "çay — sana, seni"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué no comes? — Porque no tengo hambre.",
+       "Neden yemiyorsun? — Çünkü aç değilim."
+      ],
+      [
+       "Sí, voy si tú vas.",
+       "Evet, sen gidersen ben de giderim."
+      ],
+      [
+       "El libro es de él.",
+       "Kitap onun. (erkeğin)"
+      ],
+      [
+       "Este té es para mí.",
+       "Bu çay benim için."
+      ],
+      [
+       "No sé cuándo viene Ana.",
+       "Ana’nın ne zaman geleceğini bilmiyorum."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Son cümlede soru işareti yoktur, ama soru anlamı (“ne zaman?”) kalır, bu yüzden *cuándo* yazılır. Aynı şekilde: *No sé qué hacer.* — Ne yapacağımı bilmiyorum. *dónde*, *cómo* ve *quién* için de böyledir."
+    },
+    {
+     "t": "text",
+     "s": "*solo* (yalnızca; yalnız) kelimesinde bugün vurgu işareti gerekmez. Bazı metinlerde hâlâ *sólo* — “yalnızca” görürsün."
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vurgu işareti kişiyi ve zamanı da gösterir:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*envío — envió*",
+       "gönderiyorum — gönderdi"
+      ],
+      [
+       "*busque — busqué*",
+       "arayın! (kibarca, tek kişiye) — aradım"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dün defteri aradım.",
+       "Ayer busqué el cuaderno."
+      ],
+      [
+       "Dün çalışmaya başladım. (*empezar* ile)",
+       "Ayer empecé a trabajar."
+      ],
+      [
+       "Her zaman şapkayı alırım. (*coger* ile)",
+       "Siempre cojo el gorro."
+      ],
+      [
+       "Balıklar suda.",
+       "Los peces están en el agua."
+      ],
+      [
+       "Büyükanneye bir hediye gönderiyorum. (*enviar* ile)",
+       "Le envío un regalo a la abuela."
+      ],
+      [
+       "Öğrenciler mutlu. (*ser* ile)",
+       "Los alumnos son felices."
+      ],
+      [
+       "Neden ağlıyorsun?",
+       "¿Por qué lloras?"
+      ],
+      [
+       "Anahtarın nerede olduğunu bilmiyorum.",
+       "No sé dónde está la llave."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "“Geçmiş zaman” sayfasından sonra önerilir"
+}

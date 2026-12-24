@@ -1,0 +1,395 @@
+{
+ "id": "pageFalseFriends",
+ "title": "Yanıltıcı kelimeler",
+ "subtitle": "carta, éxito, gimnasio",
+ "intro": "Bazı İspanyolca kelimeler tanıdık görünür, ama başka bir anlama gelir. Burada kolayca karıştırılanlar var.",
+ "sections": [
+  {
+   "title": "Tanıdık görünür, anlamı başkadır",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermana está en el gimnasio.",
+       "Kız kardeşim spor salonunda. (“jimnastik” değil, bir yer)"
+      ],
+      [
+       "El conductor abre la puerta.",
+       "Sürücü kapıyı açıyor. (kondüktör değil)"
+      ],
+      [
+       "La película tiene mucho éxito.",
+       "Film çok başarılı. (İngilizce *exit*, yani çıkış değil)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el autobús",
+       "otobüs"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "el curso",
+       "kurs"
+      ],
+      [
+       "la estación",
+       "istasyon, gar"
+      ],
+      [
+       "el vestido",
+       "elbise"
+      ],
+      [
+       "la tía",
+       "teyze, hala"
+      ],
+      [
+       "sucio, sucia",
+       "kirli"
+      ],
+      [
+       "comprar",
+       "satın almak"
+      ],
+      [
+       "necesitar",
+       "ihtiyacı olmak"
+      ],
+      [
+       "buscar",
+       "aramak"
+      ],
+      [
+       "estudiar",
+       "ders çalışmak, öğrenmek"
+      ],
+      [
+       "cerca de",
+       "-e yakın"
+      ],
+      [
+       "el restaurante",
+       "restoran"
+      ],
+      [
+       "trae",
+       "getiriyor, getirir"
+      ],
+      [
+       "interesante",
+       "ilginç"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Türkçede bildiğin bir kelimeyi andırır",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la carta*",
+       "mektup",
+       "“kart” gibi görünür"
+      ],
+      [
+       "*el conductor*",
+       "(araba, otobüs) sürücüsü, şoför",
+       "“kondüktör” gibi görünür"
+      ],
+      [
+       "*la firma*",
+       "imza",
+       "“firma” gibi görünür; daha seyrek olarak şirket anlamına da gelir"
+      ],
+      [
+       "*el gimnasio*",
+       "spor salonu",
+       "“jimnastik” kelimesini andırır, ama bir yerin adıdır"
+      ],
+      [
+       "*el instituto*",
+       "lise (İspanya’da)",
+       "“enstitü” gibi görünür; bazen enstitü anlamına da gelir"
+      ],
+      [
+       "*la mermelada*",
+       "reçel, marmelat",
+       "“marmelat” ile akrabadır, ama sıradan reçel için de söylenir"
+      ],
+      [
+       "*la novela*",
+       "roman",
+       "İngilizce *novel* gibi; “novella” (kısa roman) değil"
+      ],
+      [
+       "*el profesor*",
+       "öğretmen, öğretim görevlisi",
+       "“profesör” gibi görünür"
+      ],
+      [
+       "*asistir a*",
+       "(bir yere) katılmak, (bir yerde) hazır bulunmak",
+       "“asistan” kelimesini andırır, ama burada “yardım etmek” anlamına gelmez"
+      ],
+      [
+       "*actualmente*",
+       "şu anda, bugünlerde",
+       "“aktüel” (güncel) ile akrabadır; İngilizce *actually* (aslında) değildir"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito tu firma aquí.",
+       "Burada imzana ihtiyacım var."
+      ],
+      [
+       "Mi hermano estudia en el instituto.",
+       "Erkek kardeşim lisede okuyor."
+      ],
+      [
+       "Los niños comen pan con mermelada.",
+       "Çocuklar reçelli ekmek yiyor."
+      ],
+      [
+       "Leo una novela muy larga.",
+       "Çok uzun bir roman okuyorum."
+      ],
+      [
+       "Luis asiste a un curso de español.",
+       "Luis bir İspanyolca kursuna katılıyor."
+      ],
+      [
+       "Actualmente vivimos en Riga.",
+       "Şu anda Riga’da yaşıyoruz."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "İngilizce bir kelimeyi andırır",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*constipado*",
+       "nezleli, üşütmüş",
+       "*constipated* (kabız) gibi görünür"
+      ],
+      [
+       "*embarazada*",
+       "hamile",
+       "*embarrassed* (utanmış) gibi görünür"
+      ],
+      [
+       "*el éxito*",
+       "başarı",
+       "*exit* (çıkış) gibi görünür"
+      ],
+      [
+       "*largo*",
+       "uzun",
+       "*large* (büyük) gibi görünür; uzun boylu insan için *alto* denir"
+      ],
+      [
+       "*la librería*",
+       "kitapçı",
+       "*library* (kütüphane) gibi görünür"
+      ],
+      [
+       "*once*",
+       "on bir",
+       "*once* (bir kez) gibi görünür; Türkçedeki “önce”yi de andırır"
+      ],
+      [
+       "*el pariente*",
+       "akraba",
+       "*parent* (anne ya da baba) gibi görünür"
+      ],
+      [
+       "*la ropa*",
+       "giysi, giysiler",
+       "*rope* (ip) gibi görünür; İspanyolcada tekildir: *la ropa está …*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo está constipado y se queda en casa.",
+       "Pablo üşütmüş ve evde kalıyor."
+      ],
+      [
+       "Mi tía está embarazada.",
+       "Teyzem hamile."
+      ],
+      [
+       "El vestido es muy largo.",
+       "Elbise çok uzun."
+      ],
+      [
+       "Compro libros en esta librería.",
+       "Bu kitapçıdan kitap alıyorum."
+      ],
+      [
+       "Mis parientes viven en Sevilla.",
+       "Akrabalarım Sevilla’da yaşıyor."
+      ],
+      [
+       "La ropa está en el armario.",
+       "Giysiler dolapta."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*constipado* bu anlamda İspanya’da söylenir. *resfriado* da her yerde anlaşılır."
+    }
+   ]
+  },
+  {
+   "title": "Peki bunlar nasıl söylenir?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "harita",
+       "*el mapa*"
+      ],
+      [
+       "banka kartı",
+       "*la tarjeta*"
+      ],
+      [
+       "firma, şirket",
+       "*la empresa*"
+      ],
+      [
+       "kütüphane",
+       "*la biblioteca*"
+      ],
+      [
+       "çıkış",
+       "*la salida*"
+      ],
+      [
+       "büyük",
+       "*grande*"
+      ],
+      [
+       "anne baba",
+       "*los padres*"
+      ],
+      [
+       "bir kez",
+       "*una vez*"
+      ],
+      [
+       "aslında",
+       "*en realidad*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Busco la estación en el mapa.",
+       "Haritada istasyonu arıyorum."
+      ],
+      [
+       "¿Dónde está la salida?",
+       "Çıkış nerede?"
+      ],
+      [
+       "Mis padres trabajan en una empresa grande.",
+       "Annemle babam büyük bir şirkette çalışıyor."
+      ],
+      [
+       "En realidad, no tengo tiempo.",
+       "Aslında vaktim yok."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bir kelimenin birden fazla anlamı olabilir. Restoranda *la carta* menü demektir: *¿Nos trae la carta?* — Bize menüyü getirir misiniz?"
+    },
+    {
+     "t": "text",
+     "s": "Yine de birçok uluslararası kelime düşündüğün anlama gelir: *el hotel, el restaurante, la música*. Bir kelime cümlede tuhaf geliyorsa sözlüğe bak."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dedenin mektubu çok uzun.",
+       "La carta del abuelo es muy larga."
+      ],
+      [
+       "İmzan nerede?",
+       "¿Dónde está tu firma?"
+      ],
+      [
+       "Otobüs şoförü hasta. (erkek; *conductor* ile)",
+       "El conductor del autobús está enfermo."
+      ],
+      [
+       "Şu anda bir okulda çalışıyorum. (*actualmente* ile)",
+       "Actualmente trabajo en una escuela."
+      ],
+      [
+       "Kitapçı kütüphaneye yakın.",
+       "La librería está cerca de la biblioteca."
+      ],
+      [
+       "María hamile.",
+       "María está embarazada."
+      ],
+      [
+       "Giysiler kirli. (*la ropa* ile)",
+       "La ropa está sucia."
+      ],
+      [
+       "Bu roman ilginç.",
+       "Esta novela es interesante."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "21. dersten sonra önerilir"
+}

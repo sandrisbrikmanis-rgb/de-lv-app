@@ -1,0 +1,347 @@
+{
+ "id": "pageAdjectivePlace",
+ "title": "Sıfatın biçimi ve yeri",
+ "subtitle": "un buen libro, un viejo amigo",
+ "intro": "İspanyolcada sıfat genellikle isimden sonra gelir. Bazı sıfatlar isimden önce kısalır, bazılarının ise anlamı yerine göre değişir.",
+ "sections": [
+  {
+   "title": "Kısa özet",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo un coche rojo.",
+       "Kırmızı bir arabam var."
+      ],
+      [
+       "Pablo es un buen amigo.",
+       "Pablo iyi bir arkadaş."
+      ],
+      [
+       "Pablo es un viejo amigo.",
+       "Pablo eski bir arkadaş."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguno, alguna",
+       "bir, herhangi bir; bazı"
+      ],
+      [
+       "cualquiera",
+       "herhangi bir, hangisi olursa olsun"
+      ],
+      [
+       "nuevo, nueva",
+       "yeni"
+      ],
+      [
+       "viejo, vieja",
+       "yaşlı; eski"
+      ],
+      [
+       "solo, sola",
+       "yalnız, tek başına"
+      ],
+      [
+       "comprar",
+       "satın almak"
+      ],
+      [
+       "pobre",
+       "fakir; zavallı"
+      ],
+      [
+       "el dinero",
+       "para"
+      ],
+      [
+       "el pintor",
+       "ressam"
+      ],
+      [
+       "la camisa",
+       "gömlek"
+      ],
+      [
+       "la idea",
+       "fikir"
+      ],
+      [
+       "el mes",
+       "ay"
+      ],
+      [
+       "enero",
+       "ocak"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kısa biçim: *buen*, *algún*, *gran*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bu kelimeler tekil eril bir isimden hemen önce sondaki *-o* harfini kaybeder. *ningún*, *primer* ve *tercer* biçimlerini zaten biliyorsun."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*bueno → un buen día*",
+       "iyi bir gün",
+       "ama *una buena idea*"
+      ],
+      [
+       "*malo → un mal día*",
+       "kötü bir gün",
+       "ama *una mala idea*"
+      ],
+      [
+       "*alguno → algún libro*",
+       "bir kitap, herhangi bir kitap",
+       "ama *alguna casa*"
+      ],
+      [
+       "*ninguno → ningún libro*",
+       "hiçbir kitap",
+       "ama *ninguna casa*"
+      ],
+      [
+       "*primero → el primer día*",
+       "birinci gün, ilk gün",
+       "ama *la primera casa*"
+      ],
+      [
+       "*tercero → el tercer día*",
+       "üçüncü gün",
+       "ama *la tercera casa*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "İki kelime hem eril hem dişil tekil isimlerden önce kısalır:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*grande → un gran pintor, una gran idea*",
+       "büyük bir ressam, harika bir fikir"
+      ],
+      [
+       "*cualquiera → cualquier día, cualquier casa*",
+       "hangi gün olursa olsun, hangi ev olursa olsun"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy es un mal día.",
+       "Bugün kötü bir gün."
+      ],
+      [
+       "¿Hay algún libro en la mesa?",
+       "Masada herhangi bir kitap var mı?"
+      ],
+      [
+       "Enero es el primer mes del año.",
+       "Ocak, yılın ilk ayıdır."
+      ],
+      [
+       "Puedes venir cualquier día.",
+       "Hangi gün istersen gelebilirsin."
+      ],
+      [
+       "¿Qué lápiz quieres? — Cualquiera.",
+       "Hangi kurşun kalemi istiyorsun? — Hangisi olursa olsun."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Son cevapta isim yoktur, bu yüzden tam biçim *cualquiera* kullanılır. Çoğulda da biçim tamdır: *buenos amigos*, *grandes ideas*."
+    }
+   ]
+  },
+  {
+   "title": "Olağan yeri — isimden sonra",
+   "b": [
+    {
+     "t": "text",
+     "s": "Renk, şekil ya da boyut bildiren sıfatlar genellikle isimden sonra gelir. *bueno* ve *malo* çoğu zaman isimden önce de gelir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis compra una camisa blanca.",
+       "Luis beyaz bir gömlek alıyor."
+      ],
+      [
+       "María tiene una mochila pequeña.",
+       "María’nın küçük bir çantası var."
+      ],
+      [
+       "Es una buena idea.",
+       "Bu iyi bir fikir."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Yer, anlamı değiştirebilir",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*un viejo amigo*",
+       "eski bir arkadaş",
+       "arkadaşlık uzun süredir var"
+      ],
+      [
+       "*un amigo viejo*",
+       "yaşlı bir arkadaş",
+       "yaşı büyük"
+      ],
+      [
+       "*un pobre hombre*",
+       "zavallı bir adam",
+       "insan ona acır"
+      ],
+      [
+       "*un hombre pobre*",
+       "fakir bir adam",
+       "parası yok"
+      ],
+      [
+       "*un gran hombre*",
+       "büyük bir insan",
+       "yaptıklarıyla"
+      ],
+      [
+       "*un hombre grande*",
+       "iri yarı bir adam",
+       "vücut ölçüsüyle"
+      ],
+      [
+       "*mi nuevo coche*",
+       "yeni arabam",
+       "öncekinden başka bir araba, kullanılmış olabilir"
+      ],
+      [
+       "*un coche nuevo*",
+       "yeni bir araba",
+       "genellikle: sıfır, kullanılmamış"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana es una vieja amiga de mi madre.",
+       "Ana, annemin eski bir arkadaşı."
+      ],
+      [
+       "El abuelo tiene un amigo muy viejo.",
+       "Dedenin çok yaşlı bir arkadaşı var."
+      ],
+      [
+       "El pobre hombre está enfermo.",
+       "Zavallı adam hasta."
+      ],
+      [
+       "Es un hombre pobre, no tiene dinero.",
+       "O fakir bir adam, parası yok."
+      ],
+      [
+       "Goya es un gran pintor.",
+       "Goya büyük bir ressamdır."
+      ],
+      [
+       "Mario es un hombre grande.",
+       "Mario iri yarı bir adam."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bu kesin bir kural değildir: bazen anlamı yalnızca cümlenin geri kalanı gösterir. Örneğin *una gran ciudad* hem harika bir şehir hem de büyük bir şehir olabilir."
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Türkçede sıfat isimden önce gelir: “kırmızı bir çiçek”. İspanyolcada ise *una flor roja* denir, *una roja flor* değil."
+    },
+    {
+     "t": "text",
+     "s": "Kısa biçim yalnızca isimden önce kullanılır: *un buen libro*, ama *El libro es bueno.* — Kitap iyi."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Siyah bir köpeğim var.",
+       "Tengo un perro negro."
+      ],
+      [
+       "Bugün iyi bir gün. (İspanyolcada sıfat isimden önce)",
+       "Hoy es un buen día."
+      ],
+      [
+       "Kurşun kalemin var mı? (*alguno* kelimesinin kısa biçimiyle)",
+       "¿Tienes algún lápiz?"
+      ],
+      [
+       "Hangi kitabı istersen alabilirsin. (*cualquiera* kelimesinin kısa biçimi ve *coger* ile)",
+       "Puedes coger cualquier libro."
+      ],
+      [
+       "Bugün üçüncü gün.",
+       "Hoy es el tercer día."
+      ],
+      [
+       "Luis ve Pablo eski arkadaşlar. (arkadaşlık uzun süredir var)",
+       "Luis y Pablo son viejos amigos."
+      ],
+      [
+       "Madrid büyük bir şehir. (İspanyolcada sıfat isimden sonra)",
+       "Madrid es una ciudad grande."
+      ],
+      [
+       "Zavallı kadın yalnız. (insan ona acır)",
+       "La pobre mujer está sola."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "20. dersten sonra önerilir"
+}

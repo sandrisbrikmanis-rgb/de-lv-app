@@ -1,0 +1,409 @@
+{
+ "id": "pageArticlePlural",
+ "title": "Artikel ve çoğul",
+ "subtitle": "el lunes, en casa, las gafas",
+ "intro": "Artikelin temellerini zaten biliyorsun. Burada artikelin anlamı değiştirdiği ya da gerekmediği durumlar ve çoğulu alışılmadık kelimeler var.",
+ "sections": [
+  {
+   "title": "Kısa özet",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lunes tengo un examen.",
+       "Pazartesi günü bir sınavım var."
+      ],
+      [
+       "Los lunes trabajo en casa.",
+       "Pazartesileri evde çalışırım."
+      ],
+      [
+       "Tenemos dos paraguas.",
+       "İki şemsiyemiz var."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el lunes",
+       "pazartesi, pazartesi günü"
+      ],
+      [
+       "el martes",
+       "salı, salı günü"
+      ],
+      [
+       "el viernes",
+       "cuma, cuma günü"
+      ],
+      [
+       "el sábado",
+       "cumartesi, cumartesi günü"
+      ],
+      [
+       "el domingo",
+       "pazar, pazar günü"
+      ],
+      [
+       "el fin de semana",
+       "hafta sonu"
+      ],
+      [
+       "el paraguas",
+       "şemsiye"
+      ],
+      [
+       "el cumpleaños",
+       "doğum günü"
+      ],
+      [
+       "las gafas",
+       "gözlük"
+      ],
+      [
+       "los pantalones",
+       "pantolon"
+      ],
+      [
+       "las tijeras",
+       "makas"
+      ],
+      [
+       "los deberes",
+       "ödev"
+      ],
+      [
+       "las vacaciones",
+       "tatil"
+      ],
+      [
+       "la gente",
+       "insanlar"
+      ],
+      [
+       "el autobús",
+       "otobüs"
+      ],
+      [
+       "necesitar",
+       "ihtiyacı olmak, gerekmek"
+      ],
+      [
+       "esperar",
+       "beklemek"
+      ],
+      [
+       "los abuelos",
+       "büyükanne ile dede"
+      ],
+      [
+       "mi, mis",
+       "benim (tek şey); benim (birden fazla şey)"
+      ],
+      [
+       "nuevo, nueva",
+       "yeni"
+      ],
+      [
+       "caro, cara",
+       "pahalı"
+      ],
+      [
+       "el miércoles",
+       "çarşamba, çarşamba günü"
+      ],
+      [
+       "el jueves",
+       "perşembe, perşembe günü"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*el lunes* ve *los lunes*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lunes*",
+       "pazartesi günü",
+       "belirli bir pazartesi"
+      ],
+      [
+       "*los lunes*",
+       "pazartesileri",
+       "her pazartesi"
+      ],
+      [
+       "*el sábado — los sábados*",
+       "cumartesi günü — cumartesileri"
+      ],
+      [
+       "*el fin de semana — los fines de semana*",
+       "hafta sonu — hafta sonları"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El domingo vamos al lago.",
+       "Pazar günü göle gidiyoruz."
+      ],
+      [
+       "Los domingos comemos con los abuelos.",
+       "Pazar günleri büyükannem ve dedemle yemek yeriz."
+      ],
+      [
+       "Hoy es martes.",
+       "Bugün salı."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Burada *en* edatı kullanılmaz. Bugünün hangi gün olduğunu söylerken artikel yoktur: *Hoy es martes.*"
+    }
+   ]
+  },
+  {
+   "title": "Artikel olmadığında",
+   "b": [
+    {
+     "t": "text",
+     "s": "*casa* “insanın yaşadığı ev, yuva” anlamına geldiğinde *en*, *a* ve *de* edatlarından sonra genellikle artikel kullanılmaz: *en casa* — evde, *a casa* — eve, *de casa* — evden."
+    },
+    {
+     "t": "text",
+     "s": "*ser* fiilinden sonra meslek genellikle artikelsiz söylenir. Kişinin nasıl biri olduğu da söylenirse *un* ya da *una* kullanılır. Türkçede de benzerdir: “öğretmenim”, ama “iyi bir öğretmenim”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños están en casa.",
+       "Çocuklar evde."
+      ],
+      [
+       "Soy profesor.",
+       "Ben öğretmenim. (kadın *profesora* der)"
+      ],
+      [
+       "Mi hermana es médica.",
+       "Kız kardeşim doktor."
+      ],
+      [
+       "Luis es un profesor muy bueno.",
+       "Luis çok iyi bir öğretmen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Artikel gerektiğinde: genel olarak konuşurken",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bir şeyden genel olarak, yani bütün kahveden, bütün köpeklerden söz ediyorsan *el, la, los, las* kullanılır. *me gusta* ifadesinden sonra da böyledir. Türkçede burada isim yalın kalır: “kahve pahalıdır”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me gusta el café.",
+       "Kahve severim."
+      ],
+      [
+       "El café es caro.",
+       "Kahve pahalıdır."
+      ],
+      [
+       "A los gatos les gusta la leche.",
+       "Kediler süt sever."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Belirsiz bir miktar kastediliyorsa genellikle artikel yoktur: *Bebo café.* — Kahve içiyorum."
+    }
+   ]
+  },
+  {
+   "title": "Çoğulda değişmeyenler",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kelime *-s* ile bitiyor ve son hecesi vurgulu değilse tekil ile çoğul genellikle aynıdır. Sayıyı artikel gösterir."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el paraguas — los paraguas*",
+       "şemsiye — şemsiyeler"
+      ],
+      [
+       "*el cumpleaños — los cumpleaños*",
+       "doğum günü — doğum günleri"
+      ],
+      [
+       "*el viernes — los viernes*",
+       "cuma — cumalar"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*lunes, martes, miércoles* ve *jueves* de böyledir. Ama: *el sábado — los sábados*, *el domingo — los domingos*."
+    },
+    {
+     "t": "text",
+     "s": "Son hece vurguluysa *-es* eklenir: *el autobús — los autobuses*, *el mes — los meses* (ay — aylar)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El paraguas es negro.",
+       "Şemsiye siyah."
+      ],
+      [
+       "Los paraguas están en el armario.",
+       "Şemsiyeler dolapta."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Genellikle çoğul kullanılanlar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*las gafas*",
+       "gözlük"
+      ],
+      [
+       "*los pantalones*",
+       "pantolon",
+       "*el pantalón* da duyarsın"
+      ],
+      [
+       "*las tijeras*",
+       "makas"
+      ],
+      [
+       "*los deberes*",
+       "ödev"
+      ],
+      [
+       "*las vacaciones*",
+       "tatil"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito unas tijeras.",
+       "Bir makasa ihtiyacım var."
+      ],
+      [
+       "Estos pantalones son nuevos.",
+       "Bu pantolon yeni."
+      ],
+      [
+       "Hoy no tengo deberes.",
+       "Bugün ödevim yok."
+      ],
+      [
+       "Las vacaciones son en verano.",
+       "Tatil yaz aylarında."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Türkçede “gözlük”, “pantolon”, “makas” tek bir nesne için tekildir, İspanyolcada ise çoğul kullanılır: tek bir gözlük *unas gafas* demektir. İki gözlük genellikle *dos pares de gafas* (iki çift) diye söylenir."
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "*la gente* “insanlar” demektir, ama İspanyolcada tekildir. Fiil de tekil olur."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La gente canta en la calle.",
+       "İnsanlar sokakta şarkı söylüyor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Salı günü doktora gidiyorum.",
+       "El martes voy al médico."
+      ],
+      [
+       "Cumartesileri ormana gideriz.",
+       "Los sábados vamos al bosque."
+      ],
+      [
+       "Bugün cuma.",
+       "Hoy es viernes."
+      ],
+      [
+       "Dedem bahçıvan.",
+       "Mi abuelo es jardinero."
+      ],
+      [
+       "Süt severim. (*gustar* ile)",
+       "Me gusta la leche."
+      ],
+      [
+       "Gözlüğüm nerede?",
+       "¿Dónde están mis gafas?"
+      ],
+      [
+       "Bu şemsiyeler yeni.",
+       "Estos paraguas son nuevos."
+      ],
+      [
+       "İnsanlar otobüsü bekliyor. (*la gente* ile)",
+       "La gente espera el autobús."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "20. dersten sonra önerilir"
+}

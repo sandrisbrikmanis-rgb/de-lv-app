@@ -1,0 +1,588 @@
+{
+ "id": "pageIrregularPresent",
+ "title": "Biliyorum, duyuyorum, görüyorum: düzensiz şimdiki zaman",
+ "subtitle": "sé, oigo, veo, traigo, conduzco",
+ "intro": "Sık kullanılan bazı fiillerin şimdiki zamanda alışılmadık biçimleri vardır. Çoğu zaman yalnızca *yo* (“ben”) biçimi alışılmadıktır.",
+ "sections": [
+  {
+   "title": "Kısa özet",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé.",
+       "Bilmiyorum."
+      ],
+      [
+       "No oigo nada.",
+       "Hiçbir şey duymuyorum."
+      ],
+      [
+       "Veo el río.",
+       "Nehri görüyorum."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Böyle *yo* biçimlerinden birkaçını zaten biliyorsun:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hago, pongo, salgo*",
+       "yapıyorum, koyuyorum, dışarı çıkıyorum",
+       "diğer biçimler normaldir"
+      ],
+      [
+       "*tengo, vengo, digo*",
+       "(bende) var, geliyorum, söylüyorum",
+       "bazı başka biçimler de değişir: *tienes, vienes, dices*"
+      ],
+      [
+       "*doy, voy, estoy, soy*",
+       "veriyorum, gidiyorum, …-im (*estar*), …-im (*ser*)",
+       "sonunda *-oy* vardır"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bu sayfada üç grup daha öğreneceksin: yalnızca *yo* biçimi (*sé, veo, traigo*), *-zco* (*conduzco*) ve *-y-* (*huyo, oyes*). Sonda iki ayrı kelime daha var: *oler* ve *reír*."
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "saber",
+       "bilmek; (bir şey yapmayı) bilmek"
+      ],
+      [
+       "ver",
+       "görmek; izlemek"
+      ],
+      [
+       "traer",
+       "(buraya) getirmek"
+      ],
+      [
+       "caer, caerse",
+       "düşmek"
+      ],
+      [
+       "conocer",
+       "tanımak"
+      ],
+      [
+       "conducir",
+       "(araba) kullanmak, sürmek"
+      ],
+      [
+       "traducir",
+       "çevirmek, tercüme etmek"
+      ],
+      [
+       "ofrecer",
+       "sunmak, teklif etmek"
+      ],
+      [
+       "agradecer",
+       "(bir şey için) teşekkür etmek, minnettar olmak"
+      ],
+      [
+       "huir",
+       "kaçmak"
+      ],
+      [
+       "construir",
+       "inşa etmek, yapmak"
+      ],
+      [
+       "oír",
+       "duymak, işitmek"
+      ],
+      [
+       "oler",
+       "kokmak, koklamak"
+      ],
+      [
+       "reír, reírse",
+       "gülmek"
+      ],
+      [
+       "la cena",
+       "akşam yemeği"
+      ],
+      [
+       "la televisión",
+       "televizyon"
+      ],
+      [
+       "la cama",
+       "yatak"
+      ],
+      [
+       "a veces",
+       "bazen"
+      ],
+      [
+       "nada",
+       "hiçbir şey"
+      ],
+      [
+       "tu",
+       "senin"
+      ],
+      [
+       "mi",
+       "benim"
+      ],
+      [
+       "el ruido",
+       "gürültü"
+      ],
+      [
+       "el ratón",
+       "fare"
+      ],
+      [
+       "el vecino",
+       "komşu"
+      ],
+      [
+       "nadar",
+       "yüzmek"
+      ],
+      [
+       "la ayuda",
+       "yardım"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Yalnızca *yo* biçimi alışılmadık",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*saber*",
+      "*ver*",
+      "*traer*",
+      "*caer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sé",
+       "veo",
+       "traigo",
+       "caigo"
+      ],
+      [
+       "tú",
+       "sabes",
+       "ves",
+       "traes",
+       "caes"
+      ],
+      [
+       "él / ella",
+       "sabe",
+       "ve",
+       "trae",
+       "cae"
+      ],
+      [
+       "nosotros",
+       "sabemos",
+       "vemos",
+       "traemos",
+       "caemos"
+      ],
+      [
+       "vosotros",
+       "sabéis",
+       "veis",
+       "traéis",
+       "caéis"
+      ],
+      [
+       "ellos / ellas",
+       "saben",
+       "ven",
+       "traen",
+       "caen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar.",
+       "Yüzmeyi biliyorum."
+      ],
+      [
+       "No sé quién canta.",
+       "Kimin şarkı söylediğini bilmiyorum."
+      ],
+      [
+       "No veo mucho la televisión.",
+       "Çok televizyon izlemem."
+      ],
+      [
+       "Traigo pan para la cena.",
+       "Akşam yemeği için ekmek getiriyorum."
+      ],
+      [
+       "A veces me caigo de la cama.",
+       "Bazen yataktan düşüyorum."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*traer* — buraya getirmek, *llevar* — başka bir yere götürmek: *Te traigo un vaso de agua.* — Sana bir bardak su getiriyorum."
+    }
+   ]
+  },
+  {
+   "title": "*-zco*: *conozco, conduzco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-cer* ya da *-cir* ekinden önce ünlü varsa *yo* biçimi genellikle *-zco* ile biter. Diğer biçimler normaldir. *hacer* → *hago* ve *decir* → *digo* istisnalarını zaten biliyorsun."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*conocer*",
+      "*conducir*",
+      "*ofrecer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "conozco",
+       "conduzco",
+       "ofrezco"
+      ],
+      [
+       "tú",
+       "conoces",
+       "conduces",
+       "ofreces"
+      ],
+      [
+       "él / ella",
+       "conoce",
+       "conduce",
+       "ofrece"
+      ],
+      [
+       "nosotros",
+       "conocemos",
+       "conducimos",
+       "ofrecemos"
+      ],
+      [
+       "vosotros",
+       "conocéis",
+       "conducís",
+       "ofrecéis"
+      ],
+      [
+       "ellos / ellas",
+       "conocen",
+       "conducen",
+       "ofrecen"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "traducir → *traduzco*",
+       "çeviriyorum, tercüme ediyorum"
+      ],
+      [
+       "agradecer → *agradezco*",
+       "teşekkür ediyorum"
+      ],
+      [
+       "obedecer → *obedezco*",
+       "söz dinliyorum (16. ders)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Conduces tú o conduzco yo?",
+       "Arabayı sen mi kullanıyorsun, yoksa ben mi kullanıyorum?"
+      ],
+      [
+       "Traduzco una carta.",
+       "Bir mektubu çeviriyorum."
+      ],
+      [
+       "Te agradezco la ayuda.",
+       "Yardımın için sana teşekkür ediyorum."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*conducir* İspanya’da söylenir. Meksika’da “araba kullanmak” genellikle *manejar* demektir."
+    }
+   ]
+  },
+  {
+   "title": "*sé* mi, *conozco* mu?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*saber*",
+       "bir bilgiyi bilmek; bir şey yapmayı bilmek"
+      ],
+      [
+       "*conocer*",
+       "bir insanı, yeri ya da şeyi tanımak"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé dónde vive Ana.",
+       "Ana’nın nerede yaşadığını biliyorum."
+      ],
+      [
+       "Conozco a Ana.",
+       "Ana’yı tanıyorum."
+      ],
+      [
+       "¿Conoces esta ciudad?",
+       "Bu şehri biliyor musun?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Türkçede bir şehir için “biliyorum” da denir, ama İspanyolcada burada *conocer* gerekir. *conocer* fiilinden sonra bir insan söylenirse önüne *a* konur: *Conozco a tu padre.* — Babanı tanıyorum."
+    }
+   ]
+  },
+  {
+   "title": "*y* ile: *huyo, oyes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-uir* ile biten fiillerde ve *oír* fiilinde *-o, -es, -e, -en* eklerinden önce *y* ortaya çıkar. *nosotros* ve *vosotros* biçimlerinde *y* yoktur. İstisna: *yo oigo*. *seguir* bu gruba girmez: *sigo, sigues* (16. ders)."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*huir*",
+      "*construir*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huyo",
+       "construyo",
+       "oigo"
+      ],
+      [
+       "tú",
+       "huyes",
+       "construyes",
+       "oyes"
+      ],
+      [
+       "él / ella",
+       "huye",
+       "construye",
+       "oye"
+      ],
+      [
+       "nosotros",
+       "huimos",
+       "construimos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "huis",
+       "construís",
+       "oís"
+      ],
+      [
+       "ellos / ellas",
+       "huyen",
+       "construyen",
+       "oyen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El ratón huye del gato.",
+       "Fare kediden kaçıyor."
+      ],
+      [
+       "Mi vecino construye una casa.",
+       "Komşum bir ev yapıyor."
+      ],
+      [
+       "¿Me oyes? — No, no te oigo.",
+       "Beni duyuyor musun? — Hayır, seni duymuyorum."
+      ],
+      [
+       "Los niños oyen un ruido.",
+       "Çocuklar bir gürültü duyuyor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "İki fiil daha: *huele* ve *río*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*oler*, *poder* gibi değişir (o → ue), ama kelimenin başında *ue* önüne *h* yazılır. *reír*, *decir* gibi değişir (e → i) ve bütün biçimlerinde *í* üzerinde vurgu işareti vardır. Konuşurken çoğu zaman *reírse* denir: *me río*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*oler*",
+      "*reír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huelo",
+       "río"
+      ],
+      [
+       "tú",
+       "hueles",
+       "ríes"
+      ],
+      [
+       "él / ella",
+       "huele",
+       "ríe"
+      ],
+      [
+       "nosotros",
+       "olemos",
+       "reímos"
+      ],
+      [
+       "vosotros",
+       "oléis",
+       "reís"
+      ],
+      [
+       "ellos / ellas",
+       "huelen",
+       "ríen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué bien huele la sopa!",
+       "Çorba ne güzel kokuyor!"
+      ],
+      [
+       "Los niños se ríen mucho.",
+       "Çocuklar çok gülüyor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Alışılmadık *yo* biçimini diğer kişilere taşıma: *conduzco*, ama *conduces*; *traigo*, ama *traes*."
+    },
+    {
+     "t": "text",
+     "s": "Vurgu işaretli *sé* “biliyorum”, işaretsiz *se* ise “kendini, kendine” demektir. *río* hem “gülüyorum” hem de “nehir” anlamına gelir."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Pablo’nun nerede olduğunu bilmiyorum.",
+       "No sé dónde está Pablo."
+      ],
+      [
+       "İki kedi görüyorum.",
+       "Veo dos gatos."
+      ],
+      [
+       "Seni iyi duyuyorum.",
+       "Te oigo bien."
+      ],
+      [
+       "Su getiriyorum. (buraya)",
+       "Traigo agua."
+      ],
+      [
+       "Kız kardeşini tanımıyorum.",
+       "No conozco a tu hermana."
+      ],
+      [
+       "Bugün araba kullanmıyorum. (*conducir* ile, “araba” kelimesi olmadan)",
+       "Hoy no conduzco."
+      ],
+      [
+       "Kediler köpekten kaçıyor.",
+       "Los gatos huyen del perro."
+      ],
+      [
+       "Bir ev yapıyoruz. (*construir* ile)",
+       "Construimos una casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "21. dersten sonra önerilir"
+}
