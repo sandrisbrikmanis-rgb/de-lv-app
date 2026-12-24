@@ -1,0 +1,133 @@
+g = 1: LOD nav piemērota vārda vai jāizlemj vadītājam (kartītēs atstāts, kā bija)
+k-01:120,122 arm — darbības vārds „bewaffnen” nav LOD (ir tikai īpašības vārdi bewaffnet, arméiert); atstāts virsrakstā
+k-01:477–490 plane — „Fläch” LOD = area; ģeometrijas plaknei LOD vārda nav (Plang = līmenis, plāns)
+k-03:103–115, us-k-03:9 state — „Bundesstaat” nav LOD; LOD ir Bundesland, bet tikai ar Vācijas/Austrijas piemēru; ASV štatam atstāts Bundesstaat
+k-03:681–693, us-k-03:78–81 service — „Gottesdéngscht” nav LOD kā saliktenis; LOD Déngscht (arī dievkalpojums) un Mass (katoļu); atstāts
+KOPĪGS VISĀM GRUPĀM: Méizuel → Meerzal, Eenzuel → Einzal (abi f, artikuli nemainās); jāmaina arī lb/NOTEIKUMI.md
+Tie paši vārdi citu grupu failos: Mëndung k-18, us-k-18; Sait k-15; Groussbuschtaf/Klengbuschtaf k-11, k-15, k-16; kenneléieren/kennegeléiert (raksta šķirti) k-05, k-06, k-08, k-26; aklammen k-04, k-07, k-12; uschalten k-25; Wiederbericht k-07, k-25; Ënnertaass k-12; ofhiewen k-10, k-22; bedéngen/Bedéngung jāpārbauda k-07, k-17, k-18, k-21, k-22, k-25, k-26, us-k-19
+subject (k-04:222,224,229,234; us-k-04:23,24): Ënnertan — LOD nav, līdzvērtīga vārda nav (Bierger = citizen, tā ir pretstata C rinda); atstāts.
+pass (k-05:511,512,518,523): Passéierschäin — LOD nav; LOD Pass (m.) = arī Passierschein, bet C rinda „Pass = Mäi Pass…” to pretstata pasei; atstāts.
+ring (k-05:18,19,24; us-k-05:1): Ring (beim Boxen) — LOD ir tikai Rank = gredzens, boksa ringam vārda nav; atstāts.
+g = 3: LOD nav piemērota vārda vai jāizlemj vadītājam (kartītēs atstāts, kā bija)
+k-07:596–608, us-k-07:68 dull — „domp” (trulas sāpes) un „stiechend” nav LOD; „dumpf” LOD neatrod neko
+k-07:439 board — „Bordkaart” nav LOD kā saliktenis (daļas ir)
+k-07:511–518, us-k-07:40 plain — „Flaachland” nav LOD kā saliktenis (daļas ir); „plaine/Flachland” LOD neatrod neko
+k-07:267 helpful — „hëlleflos” nav LOD („hilflos/helpless” neatrod neko)
+k-07:791 content — „Fettgehalt”: LOD Gehalt = tikai alga; satura nozīmes nav
+k-08:424 column — „Kolumnist” nav LOD; k-08:609 level — „gestrachenen Téiläffel” (forma no sträichen, LOD šādas nozīmes nav)
+k-08:732–736, us-k-08:97 deposit — LOD Depot = noliktava/autobusu parks; bankas noguldījuma nozīmes nav (Versement = iemaksa)
+k-09:120–133, us-k-09:20–23 conductor — „Stroumleeder”: LOD Leeder = tikai kāpnes; darbības vārds leeden (Stroum) ir
+k-09:358–370 stuff — „vollstoppen” nav LOD (stoppen, fëllen ir)
+k-09:392–404 strike — „Schlag (militäresch)”, „Loftschlag”: LOD Schlag bez militārās nozīmes; militārs uzbrukums = Ugrëff
+k-09:630–645 related — „verwandt” nav LOD; LOD dod tikai „Famill sinn (mat)” cilvēkiem un zesummenhänken; valodām/dzīvniekiem nekā
+JĀSASKAŅO: k-08:33 fare „Fuerpräis” → Tarif ar k-25 un us-k-25; k-07:409 Bug pārfrāzēts „viischten Deel (vum Schëff)”
+Tie paši vārdi citu grupu failos: Doktoraarbecht → Dokteraarbecht k-24, us-k-24; Befërderung/befërdert → Avancement/avancéieren k-21, us-k-21; Verwirrung k-24; Puls → Bols k-18, us-k-18; Gaaschtgeber k-18; Economie → Ekonomie k-23, k-24; Ofdeelung → Abteilung k-11, k-16, k-25, us-k-25; Mäercher → Märercher k-25; Aeliicht → Vue k-10, k-25; Verdeedegungsminister → Verteidegungsminister us-k-13; allebéid k-11, k-19; Liiblings- → Liblings- (visi faili); Loftlinn, Stylo → Bic k-23; Virsilb → Prefix k-10, k-22
+k-12:52,53,58,59,64,67 + us-k-12:24 (ash): Esch (koks) — LOD tikai vietvārds, koka nosaukuma nav; atstāts
+k-12:647 u. c. (port): Portwäin — LOD nav, arī pēc FR porto / DE Portwein; atstāts
+k-12:1 u. c. + us-k-12:1 (trailer): Trailer (filmai) — LOD nav, arī pēc FR bande-annonce / DE Vorschau; atstāts
+k-10:375 u. c. (plaster cast): Gipsverband, Gipsofdrock — LOD nav kā salikteņu, daļas ir (Gips, Verband, Ofdrock)
+k-10:270 (preserve): Konservéierungsstoff — LOD nav; atstāts
+k-10:426 u. c. (propagate): transitīvs „vermeeren“ (augus) — LOD rāda tikai „sech vermeeren“; B, izlemj Claude
+us-k-10:43 (mate): soul mate — LOD vārda nav; pārfrāzēts „Partner fir d’Séil“, B
+g = 5 (k-13…k-15 + us): LOD nav un piemērota LOD aizstājēja nav — rindas atstātas
+Bernsteen	k-15:562–577 (amber)	LOD nav ne vārda, ne tulkojuma „Bernstein / amber / ambre“
+Wäscherei	k-14:375–389, us-k-14:73 (laundry)	LOD tikai Botzerei = ķīmiskā tīrītava (cita nozīme)
+Laverie	k-14:385	LOD nav pašapkalpošanās veļas mazgātavas
+Büffel	k-14:329	LOD nav (arī Buffalo, Bison nav)
+Wikinger	k-14:719	LOD nav (tautas nosaukums)
+bumm	k-15:259	skaņas atdarinājums; LOD ir tikai boufdeg, bumsdeg
+beleidegend, beréierend, ënnerhalend, zoustëmmend	divdabji no LOD darbības vārdiem, atstāti (paši LOD nav)
+VISĀ KURSĀ: Eenzuel, Méizuel (termins no lb/NOTEIKUMI.md) LOD nav; LOD: Einzal / Meerzal (F) vai Singulier / Pluriel (M) — jāizlemj visiem failiem kopā
+LOD nav, neko piemērotu neatradu — atstāts (g = 6)
+k-16 bay (+us): Bucht (līcis) — LOD tikai „buchen“; Mieresbucht
+k-16 convertible: Ëmwandelbar — LOD tikai verbs ëmwandelen
+k-16 casting (+us): Casting — LOD dod Auditioun ar nozīmi „Casting“, bet kartītē tas vajadzīgs vārdam audition; Gossstéck (Goss + Stéck)
+k-16 clip: Videoclip; C rindā Trailer, Filmvirschau
+k-16 patience: Patience (kāršu spēle); barrel: Barrel
+k-17 spirit (+us): Spirituosen — LOD tuvākais Drëpp / Branntewäin (šaurāka nozīme)
+k-17 manual (+us): Handbuch — LOD Gebrauchsanweisung (instrukcija) ir skaidrojumā
+k-17 domestic: Inlännesch — LOD einheimesch „vietējs“ (cilvēki, augi), lidojumiem neder
+k-17 log: Logbuch; craft (+us): Fluchgerät (Fluch + Gerät)
+k-17 lump (+us): Klomp — LOD tikai verbs klompen; māla gabals LOD ir Knupp, bet kartītē Knupp ir puns
+k-17 cone: Kegel (ģeometrijā) — LOD Keel ir tikai boulinga ķegļi
+k-17 crawl: Crawl kā lietvārds — LOD tikai verbs crawlen
+k-18 paraffin: Paraffin — LOD tikai Bougie, Wuess (vasks)
+k-18 paste: Pasta (mëll Mass) — LOD tikai makaroni; Zanpasta šo nozīmi pamato
+k-18 scout: Opklärer, Talentsicher — LOD Scout tikai skauts
+k-18 rider (+us): Fuerer atsevišķi — LOD tikai Vëlosfuerer, Motorradfuerer
+us-k-18 pump: Pumps — LOD Tallekeschong ir „high heel“, kas ir C rindā
+Visam kursam: Eenzuel, Méizuel, zielbar (NOTEIKUMI.md termini) LOD nav; LOD ir Einzal / Singulier, Meerzal / Pluriel
+g = 7: LOD nav piemērota vārda vai jāizlemj vadītājam (kartītēs atstāts, kā bija)
+k-20:86–101 ray — „Rochen” (zivs) nav LOD, arī pēc FR raie / EN ray; atstāts
+k-20:205–218 stagger — „sproochlos maachen” nav LOD (sprachlos = platt/paff, tikai ar „sinn”); atstāts, arī k-22:600
+k-20:256–268, us-k-20:17 carrier — „Iwwerdréier” nav LOD; veidots no iwwerdroen (LOD: „de Virus gëtt … iwwerdroen”) kā Gepäckdréier; atstāts
+k-20:171–184 striker — „Streikenden” nav LOD kā lietvārds; divdabis no streiken (LOD); atstāts
+k-20:273 u. c., us-k-20 crossing — „Foussgängersträifen” nav LOD; LOD ir Zeebrasträifen un „Iwwergang fir Foussgänger”; atstāts (Foussgänger + Sträifen)
+k-20:749–761, us-k-20:112 web — „Spannennetz” nav LOD; LOD Spaweck ir putekļains tīkls; atstāts (Spann + Netz), Spaweck ielikts tikai cobweb rindā
+k-21:52–65 western — „Western” (filma) nav LOD; atstāts
+k-21:477–489 economy — „Spuersamkeet” nav LOD; atvasināts no spuersam (LOD); atstāts
+k-21:647–659 grace — „Dëschgebiet” nav LOD, daļas ir (Dësch + Gebiet); atstāts
+k-21:701,706 pardon — „Begnodegung” nav LOD; darbības vārds begnodegen ir; atstāts
+k-21:766–773 stout — „Stout” (alus) nav LOD; atstāts
+k-19:698–710 pin — „festdrécken” nav LOD kā saliktenis; daļas ir; atstāts
+k-19:171–183 apparent — LOD „scheinbar” ir tikai apstākļa vārds, īpašības vārds = vermeintlech; atstāts
+k-19:613–626 clasp — LOD festhalen piemēri ir tikai „aizturēt, piefiksēt”, Verschloss tikai „ënner Verschloss”; labāka vārda nav; atstāts
+Enclos → Auslaf (k-20 pen, B): k-26 enclosure lieto Enclos; abās kartītēs jālieto viens vārds
+Grupa 8 (k-22…24 + us): vārdi, kuru LOD nav un kuriem LOD nedod drošu aizstājēju — kartītēs atstāti
+k-22 deck: Deck (kuģa klājs) — LOD nav lietvārda
+k-22/us dock: Dock, Dréchendock — LOD tikai Quai (M); Uklobänk — LOD Uklo + Bänk; us C rinda: Pier, Mole — LOD nav
+k-22 brood (2. nozīme): „sech mat däischtere Gedanke ploen” pareizi; LOD īsāk: brucken / kalenneren = to brood (over)
+k-22 sustain: Erleiden, erlidden — LOD nav; ausstoen/ofkréien teikumiem par zaudējumiem neder
+k-22/us executive: Féierungskraaft, Exekutiv, Judikativ — LOD nav (executive → CEO, Generaldirekter)
+k-22 conclusion: k-25 kartītē arī jāmaina Schlussfolgerung → Schlussfollgerung (LOD), schlussfolgeren LOD nav (k-25:494–509)
+k-23 scholar: Boursier — LOD nav (ir Bourse)
+k-23 patron: Mäzen, Mäzenin — LOD nav (Sponsor, Donateur = cita nozīme)
+k-23/us flask: Kollef, Kollewen, Flachmann — LOD nav (Kolben = tikai virzulis)
+k-23 marrow: Markkürbis — LOD nav (Kürbis = ķirbis, Courgette = cukini)
+k-23 persistent: Unhalend — LOD tikai darbības vārds unhalen (= andauern)
+k-23 void: Eidelkeet — LOD nav (Lach, Vakuum, Huelraum)
+k-24 shoal: Sandbank — LOD nav (Sand + Bänk)
+k-24 custody (2. nozīme): Haft — LOD tikai Untersuchungshaft
+Citās grupās tie paši vārdi: vernënfteg k-04:582, k-16:486, 491, k-17:174; Doktoraarbecht k-07:696; Verwirrung k-09:660; Annexe k-26:60 pareizi (n-likums)
+g = 9: LOD nav piemērota vārda vai jāizlemj vadītājam (kartītēs atstāts, kā bija)
+k-25:494–508 deduction — „Ofzuch” (algas atvilkums) nav LOD; ir darbības vārds ofzéien. Nodokļu teikumā (k-25:502) piedāvāts Abattement
+k-25:766–779 jet — „Jet” nav LOD (ir jetten, Jetlag); atstāts
+k-25:664–676 charm — Unhänger LOD ir tikai piekabe un piekritējs, kulona nozīmes nav; cita vārda LOD nav
+k-25:409–421 scum — „Dreckspak” nav LOD, bet daļas (Dreck, Pak) ir; LOD vārdi ir Krätz (Abschaum), Pak, Krom, visi divdomīgi
+k-25:630–644 formula — „Babymëllech” nav LOD (daļas Baby + Mëllech ir); atstāts
+k-25:800–812 suite — „Miwwelgarnitur” nav LOD (daļas ir); LOD Sëtzgrupp der tikai viesistabai, tāpēc ielikts tikai k-25:803
+k-26:290–304 forthcoming — „bevirstoend” LOD nav kā īpašības vārds, tikai darbības vārds bevirstoen; atstāts
+us-papildus:18–30 pitcher — „Werfer”, „Fänger” nav LOD (ir werfen, fänken); atstāts
+us-papildus:52–67, 135 yard — mērvienība „Yard” nav LOD; atstāts
+us-papildus:86–98 soda — „Natron” nav LOD, sinonīma nav; atstāts
+us-papildus:154–167 host — „Gastgeber” nav LOD, sinonīma nav; atstāts
+SASKAŅOT AR CITĀM GRUPĀM: Enclos → Auslaf arī k-20:1–16; Ofdeelung → Abteilung k-08, k-11, k-16; Schlussfolgerung → Schlussfollgerung k-22; Erlaabnis → Erlabnes k-21; Schléierei → Kläpperei k-06; dovukommen → dervukommen k-12
+LOD nav derīga aizstājēja (vai LOD vārds kartītē neder) — atstāts, kā bija
+Brongbier k-03:634 — brūnais lācis (nevis ogas); salikts no brong + Bier (M)
+Ofzuch, Ofzich k-25:494–506 — algas atvilkums; LOD ir tikai darbības vārds ofzéien, Abattement = nodokļu atlaide
+Kegel k-17:579–592 — ģeometrijā; LOD Hittchen, Dännenzapp, Cornet ir citas kartītes nozīmes
+Käch k-07:692, k-17:519 — pareizi (Kach, dsk.); Leen k-16:535 — pareizi (ofleenen, pavēle); hair — angļu piemērs
+Spannennetz, Spannennetzer k-13:283, k-20:749–757 — LOD Spaweck glosē „cobweb, spiderweb”, bet piemērs ir putekļains tīkls; pirmajā kārtā apzināti atstāts
+Foussgängersträifen k-20, us-k-20 — LOD ir Zeebrasträifen (zebra), Iwwergang; pirmajā kārtā apzināti atstāts
+Inlännesch k-17:290–302 — LOD einheimesch (cilvēki, augi, produkti), lidojumiem neder
+Erleiden, erlidden k-22:528–540 — LOD ausstoen, ofkréien; zaudējumiem neder
+scheinbar kā īpašības vārds k-19:171–183 — LOD tikai apstākļa vārds; vermeintlech = kļūdaini uzskatīts
+Gastgeber us-papildus:154–167 — nav arī Gaaschtgeber
+Gipsverband, Gipsofdrock k-10:375–387 — daļas ir; LOD vienkārši Gips = arī ģipša pārsējs
+Autosfabréck/-fabrick, Mënzfabréck, Fabrécksaarbechter — LOD ir gan Fabréck, gan Fabrick; abi pareizi
+Tasteninstrument, Tastebriet, Prabbelisstänner, Auerzär, Stonnenzär, Minuttenzär — LOD ir daļas (Zär M, Pl. Zären); paraugsalikteņa nav
+Nav ne vārda, ne sinonīma: Bernsteen, Natron, Paraffin, Büffel, Rochen, Markkürbis, Kollef, Flachmann, Kolumnist, Boursier, Mäzen, Opklärer, Ënnertan, Exekutiv, Croquet, Stout, Western, Patience, Trailer, Casting, Clip, Dock, Pier, Pumps, Jet, Barrel, Yard, Portwäin, Laverie, Wäscherei, Loftwaff, Zifferblat, Wielscheif, Handbuch, Logbuch, Spirituosen, Eidelkeet, Spuersamkeet, Zerbriechlechkeet, Bestiechungsgeld, Blëtzofleeder, Bambussprossen, Wikinger, Fligerdréier, Handysoperateur, Fräiloossung, Gesamtwäertung, Geeschteswëssenschaften, Sandkäerchen, Multiplikatiounstabell
+Nav kā vārdšķiras, bet pareizi atvasināti no LOD darbības vārda: bevirstoend, erausstoend, unhalend, ënnerhalend, beleidegend, beréierend, stralend, zoustëmmend, kachend, kräischend, droend, Streikend
+domp, hëlleflos, sproochlos, verwandt, verstellbar, ëmwandelbar, récksiichtsvoll, eejäreg — LOD nav, sinonīms neder visos teikumos
+NEIZLEMTS / ATSTĀTS (nod.tsv šīs vietas nemaina, ja nav rakstīts citādi)
+2444	Themse — LOD upes nosaukuma nav; atstāts, jo kartītēs arī ir „Themse”.
+704, 825, 904, 912	„sir” uzruna: nod.tsv liek „Här Professer” (LOD Professer = Lehrer), nevis „Här Enseignant”; ja vajag vienu vārdu arī uzrunā, nomaini uz „Här Enseignant”.
+2178, 2179, 2180, 2201, 2222, 2248, 2289	Baussemauer(en), Bannemauer(en) — LOD šo salikteņu nav (daļas baussen, bannen, Mauer ir); atstāti.
+292, 296, 309, 377	stomp — LOD ir šķirklis bez nozīmes; nazim LOD dod „stompeg” (blunt). Kartītēs galvenokārt „stomp”; atstāts.
+Visur	Plural, Singular, Präpositioun — LOD ir kā varianti (pamatforma Pluriel, Prepositioun); kartītēs lieto Meerzal, Einzal, Prepositioun. Nodarbības un kartītes nesakrīt; jāizlemj.
+Visur	Koseng (→ Cousin), dréinen (→ dréien), dierfen (→ däerfen), Schratt (→ Schrëtt), Resumé (→ Resümmee), Vergläich (→ Verglach), jiddwer (→ jidder) — LOD atzīti varianti; atstāti.
+2175, 2238, 2239, 2442	Uerdnungszuel → Ordinalzuel (LOD) ir nod.tsv, bet kartītēs 3 vietās palicis „Uerdnungszuel”.
+1201	Cousine: LOD ir variants, pamatforma Kusin; kartītēs 3 × Cousine, 1 × Kusinn (LOD nav).
+2751	Interrogativpronomen: „where / wou” LOD ir apstākļa vārds, tātad termins tam nav pilnīgi precīzs.
+2197, 2215, 2266–2273, 2307	ustiechen — LOD „anzünden, to set fire to”; krāsnij un ugunij LOD piemēros parastāks „ufänken”. Atstāts.
+245, 2144	Grammairessäit, Gléckwonschkaart — LOD nav, daļas ir; atstāti.
