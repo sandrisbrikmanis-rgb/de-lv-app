@@ -1,0 +1,419 @@
+{
+ "id": "pageInfinitive",
+ "title": "Darbības vārds + pamatforma",
+ "subtitle": "acabar de, empezar a, soler",
+ "intro": "Tu jau proti teikt *tengo que estudiar* un *quiero comer*. Tāpat var pateikt: es tikko paēdu, sāku strādāt, protu peldēt.",
+ "sections": [
+  {
+   "title": "Īss pārskats",
+   "b": [
+    {
+     "t": "text",
+     "s": "Otrais darbības vārds paliek pamatformā. Pirmais mainās pa personām, bet *hay que*, *para* un *sin* nemainās."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*acabar de*",
+       "tikko (izdarīt)"
+      ],
+      [
+       "*empezar a*",
+       "sākt"
+      ],
+      [
+       "*dejar de*",
+       "pārstāt, beigt"
+      ],
+      [
+       "*soler*",
+       "mēgt, parasti darīt"
+      ],
+      [
+       "*hay que*",
+       "vajag, jādara"
+      ],
+      [
+       "*saber*",
+       "prast"
+      ],
+      [
+       "*para*",
+       "lai"
+      ],
+      [
+       "*sin*",
+       "bez; kaut ko nedarot"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Acabo de comer.",
+       "Es tikko paēdu."
+      ],
+      [
+       "Empiezo a trabajar mañana.",
+       "Rīt es sāku strādāt."
+      ],
+      [
+       "¿Sabes nadar?",
+       "Vai tu proti peldēt?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "acabar",
+       "beigt, pabeigt"
+      ],
+      [
+       "empezar",
+       "sākt"
+      ],
+      [
+       "soler",
+       "mēgt, parasti darīt"
+      ],
+      [
+       "saber",
+       "zināt, prast"
+      ],
+      [
+       "nadar",
+       "peldēt"
+      ],
+      [
+       "tocar el piano",
+       "spēlēt klavieres"
+      ],
+      [
+       "llorar",
+       "raudāt"
+      ],
+      [
+       "gritar",
+       "kliegt"
+      ],
+      [
+       "mañana",
+       "rīt"
+      ],
+      [
+       "por la mañana",
+       "no rīta"
+      ],
+      [
+       "en verano",
+       "vasarā"
+      ],
+      [
+       "todo el día",
+       "visu dienu"
+      ],
+      [
+       "temprano",
+       "agri"
+      ],
+      [
+       "cuando",
+       "kad"
+      ],
+      [
+       "el bebé",
+       "mazulis"
+      ],
+      [
+       "irse",
+       "aiziet"
+      ],
+      [
+       "nada",
+       "nekas, neko"
+      ],
+      [
+       "para",
+       "lai"
+      ],
+      [
+       "sin",
+       "bez"
+      ],
+      [
+       "llegar",
+       "ierasties, atnākt"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Formas",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*empezar*",
+      "*soler*",
+      "*saber*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "empiezo",
+       "suelo",
+       "sé"
+      ],
+      [
+       "tú",
+       "empiezas",
+       "sueles",
+       "sabes"
+      ],
+      [
+       "él / ella",
+       "empieza",
+       "suele",
+       "sabe"
+      ],
+      [
+       "nosotros",
+       "empezamos",
+       "solemos",
+       "sabemos"
+      ],
+      [
+       "vosotros",
+       "empezáis",
+       "soléis",
+       "sabéis"
+      ],
+      [
+       "ellos / ellas",
+       "empiezan",
+       "suelen",
+       "saben"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*acabar* un *dejar* loka tāpat kā *cantar*. *hay que* nemainās."
+    }
+   ]
+  },
+  {
+   "title": "*acabar de*, *empezar a*, *dejar de*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*acabar de* rāda, ka kaut kas notika pirms brīža. Latviski lietojam pagātni, bet spāniski *acabar* ir tagadnē."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo acaba de salir.",
+       "Pablo tikko izgāja."
+      ],
+      [
+       "Acabamos de limpiar la cocina.",
+       "Mēs tikko iztīrījām virtuvi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Neaizmirsti mazos vārdus *a* un *de*: *empezar a*, *dejar de*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a llorar.",
+       "Bērns sāk raudāt."
+      ],
+      [
+       "¿Cuándo empiezas a estudiar?",
+       "Kad tu sāksi mācīties?"
+      ],
+      [
+       "¡Deja de gritar!",
+       "Beidz kliegt!"
+      ],
+      [
+       "El bebé deja de llorar cuando viene mamá.",
+       "Mazulis pārstāj raudāt, kad atnāk mamma."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bez *de* vārds *dejar* parasti nozīmē „nolikt” vai „atstāt”: *Dejo el libro en la mesa.* — Es nolieku grāmatu uz galda. Ar pamatformu bez *de* tas nozīmē „ļaut”."
+    }
+   ]
+  },
+  {
+   "title": "*soler* un *hay que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*soler* — tas, ko kāds parasti dara. Latviski bieži sakām vienkārši „parasti”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En verano solemos ir al lago.",
+       "Vasarā mēs parasti ejam uz ezeru."
+      ],
+      [
+       "¿Qué sueles comer por la mañana?",
+       "Ko tu parasti ēd no rīta?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*hay que* — vajag, bet nav pateikts, kuram. Ja saki, kuram tas jādara, lieto *tener que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hay que comprar pan.",
+       "Jānopērk maize."
+      ],
+      [
+       "Tengo que comprar pan.",
+       "Man jānopērk maize."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no tener que* nozīmē „nav jādara”, nevis „nedrīkst”: *No tienes que venir.* — Tev nav jānāk. „Tu nedrīksti” ir *no puedes* vai *no debes*."
+    }
+   ]
+  },
+  {
+   "title": "*saber* vai *poder*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*saber* — esmu iemācījies un protu. *poder* — varu tagad vai drīkstu."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar, pero hoy no puedo.",
+       "Es protu peldēt, bet šodien nevaru."
+      ],
+      [
+       "La abuela sabe hacer pan.",
+       "Vecmāmiņa prot cept maizi."
+      ],
+      [
+       "¿Puedo abrir la ventana?",
+       "Vai es drīkstu atvērt logu?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* un *sin* + pamatforma",
+   "b": [
+    {
+     "t": "text",
+     "s": "*para* + pamatforma — lai kaut ko darītu. *sin* + pamatforma — kaut ko nedarot."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo las tijeras para cortar el papel.",
+       "Es ņemu šķēres, lai sagrieztu papīru."
+      ],
+      [
+       "Ana sale sin cerrar la puerta.",
+       "Ana iziet, neaizverot durvis."
+      ],
+      [
+       "Luis trabaja todo el día sin comer.",
+       "Luiss visu dienu strādā neēdis."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tā saka, ja abas darbības dara viens un tas pats cilvēks. „Lai tu…” ir *para que*; par to ir lapa „Kad, lai, pirms”."
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "*me, te, lo* … var pievienot pamatformas beigās vai likt pirms pirmā vārda: *Acabo de verlo.* = *Lo acabo de ver.* — Es viņu tikko redzēju. Ar *hay que* tie stāv tikai beigās: *Hay que hacerlo.* — Tas jāizdara."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mēs tikko ieradāmies.",
+       "Acabamos de llegar."
+      ],
+      [
+       "Beidz spēlēties un nāc ēst!",
+       "¡Deja de jugar y ven a comer!"
+      ],
+      [
+       "Marija sāk dziedāt.",
+       "María empieza a cantar."
+      ],
+      [
+       "Vectēvs parasti ceļas ļoti agri.",
+       "El abuelo suele levantarse muy temprano."
+      ],
+      [
+       "Jāaizver logs.",
+       "Hay que cerrar la ventana."
+      ],
+      [
+       "Mana māsa prot spēlēt klavieres.",
+       "Mi hermana sabe tocar el piano."
+      ],
+      [
+       "Es mācos, lai tiktu uz priekšu.",
+       "Estudio para avanzar."
+      ],
+      [
+       "Viņš aiziet, neko nesakot.",
+       "Se va sin decir nada."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 21. lekcijas"
+}

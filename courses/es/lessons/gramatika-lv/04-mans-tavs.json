@@ -1,0 +1,363 @@
+{
+ "id": "pagePossessives",
+ "title": "Mans, tavs, viņa",
+ "subtitle": "mi, tu, su, mío",
+ "intro": "Piederības vārdi rāda, kam kaut kas pieder. Spāniski ir īsā forma lietvārda priekšā un garā forma, ko var lietot vienu pašu.",
+ "sections": [
+  {
+   "title": "Īsā un garā forma",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mi libro*",
+       "mana grāmata",
+       "īsā forma: pirms lietvārda"
+      ],
+      [
+       "*El libro es mío.*",
+       "Grāmata ir mana.",
+       "garā forma: aiz tās lietvārda nav"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano vive en Riga.",
+       "Mans brālis dzīvo Rīgā."
+      ],
+      [
+       "¿Dónde está tu mochila?",
+       "Kur ir tava soma?"
+      ],
+      [
+       "Este bolígrafo es mío.",
+       "Šī pildspalva ir mana."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "los padres",
+       "vecāki"
+      ],
+      [
+       "el abrigo",
+       "mētelis"
+      ],
+      [
+       "el paraguas",
+       "lietussargs"
+      ],
+      [
+       "las gafas",
+       "brilles"
+      ],
+      [
+       "la maleta",
+       "koferis"
+      ],
+      [
+       "el vecino, la vecina",
+       "kaimiņš, kaimiņiene"
+      ],
+      [
+       "el nombre",
+       "vārds (cilvēka)"
+      ],
+      [
+       "nuevo, nueva",
+       "jauns, jauna (par lietu)"
+      ],
+      [
+       "simpático, simpática",
+       "jauks, jauka"
+      ],
+      [
+       "¿de quién?",
+       "kam (pieder)?"
+      ],
+      [
+       "¿cuál?",
+       "kurš?, kāds?"
+      ],
+      [
+       "los hijos",
+       "bērni (dēli un meitas); arī dēli"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mi, tu, su* — pirms lietvārda",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "viena lieta",
+      "vairākas lietas"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mi",
+       "mis"
+      ],
+      [
+       "tú",
+       "tu",
+       "tus"
+      ],
+      [
+       "él / ella",
+       "su",
+       "sus"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "su",
+       "sus"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Galotne *-s* rāda, ka lietas ir vairākas, nevis ka ir vairāki īpašnieki: *su libro* — viņa, viņas vai viņu grāmata, *sus libros* — viņa, viņas vai viņu grāmatas."
+    },
+    {
+     "t": "text",
+     "s": "Dzimtē mainās tikai *nuestro* un *vuestro*, un tie saskaņojas ar lietu: *nuestro coche*, *nuestra casa*. Artikulu priekšā neliek: *mi casa*, nevis *la mi casa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mis padres trabajan mucho.",
+       "Mani vecāki daudz strādā."
+      ],
+      [
+       "Tus amigos son muy simpáticos.",
+       "Tavi draugi ir ļoti jauki."
+      ],
+      [
+       "Nuestra casa es pequeña.",
+       "Mūsu māja ir maza."
+      ],
+      [
+       "¿Vuestros hijos van a la escuela?",
+       "Vai jūsu bērni iet skolā?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Meksikā *vosotros* nelieto, tāpēc *vuestro* vietā tur saka *su*."
+    }
+   ]
+  },
+  {
+   "title": "*su* — viņa, viņas, viņu vai Jūsu",
+   "b": [
+    {
+     "t": "text",
+     "s": "*su* var nozīmēt ļoti daudz ko. Parasti nozīmi saprot no sarunas. Ja vajag skaidrāk, saka *de él, de ella, de ellos, de usted* vai nosauc cilvēku."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Señora García, ¿es este su abrigo?",
+       "Garsijas kundze, vai šis ir Jūsu mētelis?"
+      ],
+      [
+       "Luis y Ana viven aquí. La casa es de ella.",
+       "Luiss un Ana dzīvo šeit. Māja pieder viņai."
+      ],
+      [
+       "El coche de Pablo es nuevo.",
+       "Pablo mašīna ir jauna."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mío, tuyo, suyo* — bez lietvārda aiz tā",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "viena lieta",
+      "vairākas lietas"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mío, mía",
+       "míos, mías"
+      ],
+      [
+       "tú",
+       "tuyo, tuya",
+       "tuyos, tuyas"
+      ],
+      [
+       "él / ella",
+       "suyo, suya",
+       "suyos, suyas"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "suyo, suya",
+       "suyos, suyas"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Šīs formas saskaņojas ar lietu dzimtē un skaitlī: *el abrigo es mío*, *la maleta es mía*, *las gafas son mías*. Pēc *ser* artikulu parasti neliek."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Es tuyo este paraguas?",
+       "Vai šis lietussargs ir tavs?"
+      ],
+      [
+       "Estas llaves no son mías.",
+       "Šīs atslēgas nav manas."
+      ],
+      [
+       "Mi coche es rojo y el tuyo es azul.",
+       "Mana mašīna ir sarkana, un tavējā ir zila."
+      ],
+      [
+       "Elena es amiga mía.",
+       "Elena ir mana draudzene. (viena no manām draudzenēm)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ar artikulu tas nozīmē „manējais, tavējais”: *el mío, la mía, los tuyos*. Garo formu var likt arī aiz lietvārda: *un amigo mío* — viens mans draugs."
+    }
+   ]
+  },
+  {
+   "title": "Kam tas pieder?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jautā *¿De quién es …?*, ja lieta ir viena, un *¿De quién son …?*, ja to ir vairākas. Atbildē saka *Es de* + cilvēks vai *Es mío*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿De quién es este abrigo? — Es de mi hermana.",
+       "Kam pieder šis mētelis? — Tas ir manas māsas."
+      ],
+      [
+       "¿De quién son estas gafas? — Son mías.",
+       "Kam pieder šīs brilles? — Tās ir manas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "Latviešu vārdam „savs” spāniski nav atsevišķa vārda. Saka *mi, tu, su* pēc tā, kurš dara: *Busco mi libro.* — Es meklēju savu grāmatu. *Pablo busca su libro.* — Pablo meklē savu grāmatu (vai kāda cita — to saprot no sarunas)."
+    },
+    {
+     "t": "text",
+     "s": "Par ķermeņa daļām un drēbēm, kas ir mugurā, bieži lieto artikulu, nevis *mi*: *Levanto la mano.* — Es paceļu (savu) roku."
+    },
+    {
+     "t": "text",
+     "s": "Zīme maina nozīmi: *tu* — tavs, *tú* — tu; *mi* — mans, *mí* — man, mani (pēc prievārda: *para mí*)."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mana māsa strādā skolā.",
+       "Mi hermana trabaja en una escuela."
+      ],
+      [
+       "Kur ir tavas atslēgas?",
+       "¿Dónde están tus llaves?"
+      ],
+      [
+       "Mūsu kaimiņi ir jauki.",
+       "Nuestros vecinos son simpáticos."
+      ],
+      [
+       "Kāds ir tavs vārds?",
+       "¿Cuál es tu nombre?"
+      ],
+      [
+       "Šis koferis nav mans.",
+       "Esta maleta no es mía."
+      ],
+      [
+       "Kam pieder šī soma?",
+       "¿De quién es esta mochila?"
+      ],
+      [
+       "Tā ir Pablo soma.",
+       "Es la mochila de Pablo."
+      ],
+      [
+       "Marija raksta savai mātei.",
+       "María le escribe a su madre."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 20. lekcijas"
+}

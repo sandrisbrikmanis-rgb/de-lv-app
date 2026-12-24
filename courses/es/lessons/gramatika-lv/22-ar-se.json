@@ -1,0 +1,381 @@
+{
+ "id": "pageReflexive",
+ "title": "Vārds ar se un bez se",
+ "subtitle": "levantar — levantarse, ir — irse",
+ "intro": "Latviski saka „celt” un „celties”: mainās galotne. Spāniski pieliek mazu vārdiņu, un dažreiz mainās arī nozīme.",
+ "sections": [
+  {
+   "title": "Citam vai pašam?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bez *se* darītājs kaut ko dara ar citu cilvēku vai lietu. Ar *se* tas notiek ar viņu pašu."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Levanto la silla.",
+       "Es paceļu krēslu."
+      ],
+      [
+       "Me levanto.",
+       "Es pieceļos."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vārdiņš mainās līdzi personai: *me, te, se, nos, os, se* (8. lekcija). Vārdnīcā raksta *levantarse*, bet teikumā saka *me levanto, te levantas*."
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "despertar → *despierto*",
+       "modināt"
+      ],
+      [
+       "acostar → *acuesto*",
+       "guldīt, likt gulēt"
+      ],
+      [
+       "lavar",
+       "mazgāt"
+      ],
+      [
+       "vestir → *visto*",
+       "ģērbt"
+      ],
+      [
+       "dormir → *duermo*",
+       "gulēt"
+      ],
+      [
+       "parecer",
+       "šķist, izskatīties"
+      ],
+      [
+       "el café",
+       "kafejnīca (arī kafija)"
+      ],
+      [
+       "cansado, cansada",
+       "noguris, nogurusi"
+      ],
+      [
+       "temprano",
+       "agri"
+      ],
+      [
+       "tarde",
+       "vēlu, vēls"
+      ],
+      [
+       "siempre",
+       "vienmēr"
+      ],
+      [
+       "su",
+       "viņa, viņas; savs"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Celt — celties",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*levantar* — *levantarse*",
+       "celt — celties"
+      ],
+      [
+       "*sentar* — *sentarse*",
+       "sēdināt — sēsties"
+      ],
+      [
+       "*despertar* — *despertarse*",
+       "modināt — mosties"
+      ],
+      [
+       "*acostar* — *acostarse*",
+       "guldīt — iet gulēt"
+      ],
+      [
+       "*lavar* — *lavarse*",
+       "mazgāt — mazgāties"
+      ],
+      [
+       "*vestir* — *vestirse*",
+       "ģērbt — ģērbties"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre despierta a los niños.",
+       "Māte modina bērnus."
+      ],
+      [
+       "Los niños se despiertan.",
+       "Bērni mostas."
+      ],
+      [
+       "Acostamos a la niña.",
+       "Mēs liekam meiteni gulēt."
+      ],
+      [
+       "Nos acostamos tarde.",
+       "Mēs ejam gulēt vēlu."
+      ],
+      [
+       "Lavo el coche.",
+       "Es mazgāju mašīnu."
+      ],
+      [
+       "Me lavo las manos.",
+       "Es mazgāju rokas."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ar *se* var pateikt arī to, ka ar lietu kaut kas notiek it kā pats no sevis:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana abre la puerta.",
+       "Ana atver durvis."
+      ],
+      [
+       "La puerta se abre.",
+       "Durvis atveras."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cita nozīme",
+   "b": [
+    {
+     "t": "text",
+     "s": "Šos pārus labāk iemācīties pa vienam: ar *se* nozīme ir cita."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*llamar* — *llamarse*",
+       "saukt, zvanīt — saukties"
+      ],
+      [
+       "*ir* — *irse*",
+       "iet — iet prom"
+      ],
+      [
+       "*dormir* — *dormirse*",
+       "gulēt — aizmigt"
+      ],
+      [
+       "*poner* — *ponerse*",
+       "nolikt — uzvilkt, uzlikt sev"
+      ],
+      [
+       "*quedar con* — *quedarse*",
+       "norunāt tikšanos ar — palikt"
+      ],
+      [
+       "*parecer* — *parecerse a*",
+       "izskatīties, šķist — būt līdzīgam"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*irse*",
+      "*dormirse*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "me voy",
+       "me duermo"
+      ],
+      [
+       "tú",
+       "te vas",
+       "te duermes"
+      ],
+      [
+       "él / ella",
+       "se va",
+       "se duerme"
+      ],
+      [
+       "nosotros",
+       "nos vamos",
+       "nos dormimos"
+      ],
+      [
+       "vosotros",
+       "os vais",
+       "os dormís"
+      ],
+      [
+       "ellos / ellas",
+       "se van",
+       "se duermen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llamo a mi hermana.",
+       "Es zvanu savai māsai."
+      ],
+      [
+       "Mi hermana se llama Elena.",
+       "Manu māsu sauc Elena."
+      ],
+      [
+       "Voy a la escuela.",
+       "Es eju uz skolu."
+      ],
+      [
+       "Ya es tarde, me voy.",
+       "Ir jau vēls, es eju prom."
+      ],
+      [
+       "El abuelo duerme.",
+       "Vectēvs guļ."
+      ],
+      [
+       "El abuelo se duerme en el sofá.",
+       "Vectēvs aizmieg uz dīvāna."
+      ],
+      [
+       "Pongo el gorro en la mesa.",
+       "Es nolieku cepuri uz galda."
+      ],
+      [
+       "Me pongo el gorro.",
+       "Es uzlieku cepuri galvā."
+      ],
+      [
+       "Hoy quedo con Pablo en el café.",
+       "Šodien es tiekos ar Pablo kafejnīcā."
+      ],
+      [
+       "Hoy me quedo en casa.",
+       "Šodien es palieku mājās."
+      ],
+      [
+       "Luis parece cansado.",
+       "Luiss izskatās noguris."
+      ],
+      [
+       "Luis se parece a su padre.",
+       "Luiss ir līdzīgs savam tēvam."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*comer* un *comerse*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ar *comer* un *beber* vārdiņš *se* rāda, ka apēd vai izdzer visu. To lieto tad, kad pasaka, ko vai cik daudz."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo come pan.",
+       "Pablo ēd maizi."
+      ],
+      [
+       "Pablo se come todo el pan.",
+       "Pablo apēd visu maizi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "Latviešu „-ties” ne vienmēr nozīmē *se*. Bez *se* ir *jugar* (spēlēties), *estudiar* (mācīties), *volver* (atgriezties). Un otrādi: *quedarse* (palikt) un *dormirse* (aizmigt) ir ar *se*, lai gan latviski „-ties” nav."
+    },
+    {
+     "t": "text",
+     "s": "Arī pie pamatformas vārdiņš mainās līdzi personai: *Quiero irme.* — Es gribu iet prom. *Tienes que levantarte.* — Tev jāceļas."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Es mostos agri.",
+       "Me despierto temprano."
+      ],
+      [
+       "Tēvs modina Elenu.",
+       "El padre despierta a Elena."
+      ],
+      [
+       "Kā tevi sauc?",
+       "¿Cómo te llamas?"
+      ],
+      [
+       "Mēs ejam prom.",
+       "Nos vamos."
+      ],
+      [
+       "Bērns aizmieg.",
+       "El niño se duerme."
+      ],
+      [
+       "Vai tu šodien paliec mājās?",
+       "¿Te quedas hoy en casa?"
+      ],
+      [
+       "Ana mazgā suni.",
+       "Ana lava al perro."
+      ],
+      [
+       "Viņš vienmēr apsēžas pie loga.",
+       "Siempre se sienta junto a la ventana."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 21. lekcijas"
+}

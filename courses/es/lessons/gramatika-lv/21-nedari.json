@@ -1,0 +1,372 @@
+{
+ "id": "pageDont",
+ "title": "Nedari!",
+ "subtitle": "no comas, no te sientes, no lo hagas",
+ "intro": "Kad kādam kaut ko aizliedz, ar „no” vien nepietiek: spāniski mainās arī darbības vārds.",
+ "sections": [
+  {
+   "title": "Cita forma nekā „dari!”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pavēli *come* (ēd!) tu jau zini. Bet „neēd!” nav *no come*, tas ir *no comas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Come la sopa!",
+       "Ēd zupu!"
+      ],
+      [
+       "¡No comas las bayas!",
+       "Neēd ogas!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Formas ir tās pašas, ko māca lapa „Es gribu, lai tu…”. Var atcerēties arī tā: ņem pieklājīgo pavēli (7. lekcija) un pieliec *-s*. *cante* → *no cantes*, *abra* → *no abras*."
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "gritar",
+       "kliegt"
+      ],
+      [
+       "tocar",
+       "aiztikt, pieskarties"
+      ],
+      [
+       "esperar",
+       "gaidīt"
+      ],
+      [
+       "olvidar",
+       "aizmirst"
+      ],
+      [
+       "preocuparse",
+       "uztraukties"
+      ],
+      [
+       "fumar",
+       "smēķēt"
+      ],
+      [
+       "nada",
+       "nekas, neko"
+      ],
+      [
+       "sin",
+       "bez"
+      ],
+      [
+       "todavía",
+       "vēl"
+      ],
+      [
+       "por favor",
+       "lūdzu"
+      ],
+      [
+       "triste",
+       "bēdīgs, bēdīga"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kā to veido",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-ar* darbības vārdiem galotnē ir *e*, bet *-er* un *-ir* darbības vārdiem — *a*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*canta* → *no cantes*",
+       "dziedi! → nedziedi!"
+      ],
+      [
+       "*come* → *no comas*",
+       "ēd! → neēd!"
+      ],
+      [
+       "*abre* → *no abras*",
+       "atver! → neatver!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Galotne rāda, kuru uzrunā:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*no cantes*, *no comas*, *no abras*",
+       "nedziedi, neēd, neatver",
+       "tú — vienam draugam"
+      ],
+      [
+       "*no cantéis*, *no comáis*, *no abráis*",
+       "nedziediet, neēdiet, neatveriet",
+       "vosotros — vairākiem draugiem"
+      ],
+      [
+       "*no cante*, *no coma*, *no abra*",
+       "nedziediet, neēdiet, neatveriet",
+       "usted — vienam cilvēkam, pieklājīgi"
+      ],
+      [
+       "*no canten*, *no coman*, *no abran*",
+       "nedziediet, neēdiet, neatveriet",
+       "ustedes — vairākiem, pieklājīgi"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No cantes ahora.",
+       "Nedziedi tagad!"
+      ],
+      [
+       "No abráis la ventana.",
+       "Neatveriet logu! (draugiem)"
+      ],
+      [
+       "Señora García, no abra la puerta.",
+       "Garsijas kundze, neatveriet durvis!"
+      ],
+      [
+       "No griten, por favor.",
+       "Lūdzu, nekliedziet! (pieklājīgi, vairākiem)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ar *usted* un *ustedes* forma ir tā pati, ko lieto parastajā pavēlē: *abra* — *no abra*. Meksikā *vosotros* nesaka: arī draugiem saka *no canten*."
+    }
+   ]
+  },
+  {
+   "title": "Bieži lietotie neregulārie",
+   "b": [
+    {
+     "t": "text",
+     "s": "Daudziem palīdz forma *yo*: *hago* → *no hagas*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer (*hago*) → *no hagas*",
+       "nedari"
+      ],
+      [
+       "decir (*digo*) → *no digas*",
+       "nesaki"
+      ],
+      [
+       "salir (*salgo*) → *no salgas*",
+       "neej ārā"
+      ],
+      [
+       "venir (*vengo*) → *no vengas*",
+       "nenāc"
+      ],
+      [
+       "poner (*pongo*) → *no pongas*",
+       "neliec"
+      ],
+      [
+       "cerrar (*cierro*) → *no cierres*",
+       "neaizver"
+      ],
+      [
+       "ir → *no vayas*",
+       "neej"
+      ],
+      [
+       "ser → *no seas*",
+       "neesi",
+       "kāds esi: *no seas perezoso*"
+      ],
+      [
+       "estar → *no estés*",
+       "neesi",
+       "kā jūties: *no estés triste*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dažreiz mainās burts, lai skaņa paliktu tā pati: *tocar* → *no toques*, *jugar* → *no juegues*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salgas sin el gorro.",
+       "Neej ārā bez cepures!"
+      ],
+      [
+       "No digas nada.",
+       "Nesaki neko!"
+      ],
+      [
+       "No vayas al bosque de noche.",
+       "Neej naktī uz mežu!"
+      ],
+      [
+       "No seas perezoso.",
+       "Neesi slinks!"
+      ],
+      [
+       "No toques el cuchillo.",
+       "Neaiztiec nazi!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kur liek *me, te, lo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Parastajā pavēlē šos vārdiņus raksta beigās, kopā ar darbības vārdu. Noliegtajā tie stāv atsevišķi, starp *no* un darbības vārdu."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siéntate* → *no te sientes*",
+       "apsēdies! → nesēdies!"
+      ],
+      [
+       "*sentaos* → *no os sentéis*",
+       "apsēdieties! → nesēdieties! (draugiem)"
+      ],
+      [
+       "*siéntese* → *no se siente*",
+       "apsēdieties! → nesēdieties! (pieklājīgi, vienam)"
+      ],
+      [
+       "*ayúdame* → *no me ayudes*",
+       "palīdzi man! → nepalīdzi man!"
+      ],
+      [
+       "*hazlo* → *no lo hagas*",
+       "izdari to! → nedari to!"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No te levantes.",
+       "Necelies!"
+      ],
+      [
+       "No me esperes.",
+       "Negaidi mani!"
+      ],
+      [
+       "No os sentéis en el suelo.",
+       "Nesēdieties uz grīdas! (draugiem)"
+      ],
+      [
+       "No lo abras todavía.",
+       "Vēl neatver to!"
+      ],
+      [
+       "No te preocupes.",
+       "Neuztraucies!"
+      ],
+      [
+       "Señora García, no se preocupe.",
+       "Garsijas kundze, neuztraucieties!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ja ir divi vārdiņi, vispirms saka, kam, tad — ko: *No me lo digas.* — Nesaki man to!"
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "*No canta.* nav pavēle. Tas nozīmē „viņš nedzied” vai „viņa nedzied”. „Nedziedi!” ir *No cantes.*"
+    },
+    {
+     "t": "text",
+     "s": "Uzrakstos visiem bieži lieto pamatformu, tāpat kā latviski: *No tocar.* — Neaiztikt! *No fumar.* — Nesmēķēt!"
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Neēd tagad!",
+       "No comas ahora."
+      ],
+      [
+       "Neatver logu!",
+       "No abras la ventana."
+      ],
+      [
+       "Nerunājiet! (draugiem)",
+       "No habléis."
+      ],
+      [
+       "Nesēdies uz galda!",
+       "No te sientes en la mesa."
+      ],
+      [
+       "Nekliedz!",
+       "No grites."
+      ],
+      [
+       "Nedari to!",
+       "No lo hagas."
+      ],
+      [
+       "Garsijas kundze, nenāciet šodien!",
+       "Señora García, no venga hoy."
+      ],
+      [
+       "Neaizmirsti atslēgas!",
+       "No olvides las llaves."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc lapas „Es gribu, lai tu…”"
+}

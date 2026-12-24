@@ -1,0 +1,471 @@
+{
+ "id": "pageWish",
+ "title": "Es gribu, lai tu…",
+ "subtitle": "quiero que vengas",
+ "intro": "Ja es gribu, lai kaut ko dara cits cilvēks, spāniski otrais darbības vārds maina formu. Šo formu sauc par *subjuntivo*; mēs to saucam par vēlējuma formu.",
+ "sections": [
+  {
+   "title": "Īss pārskats",
+   "b": [
+    {
+     "t": "text",
+     "s": "Es gribu darīt pats — pamatforma. Es gribu, lai dara cits, — *que* + vēlējuma forma."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero cantar.",
+       "Es gribu dziedāt."
+      ],
+      [
+       "Quiero que cantes.",
+       "Es gribu, lai tu dziedi."
+      ],
+      [
+       "Espero que estés bien.",
+       "Ceru, ka tev viss ir labi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Daļu formu tu jau zini no pieklājīgās pavēles 7. lekcijā: *¡cante!*, *¡abra!*, *¡venga!*. Arī frāzēs *¡Que estés sano!* un *¡No hables en voz baja!* ir šī forma."
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "esperar",
+       "cerēt (arī: gaidīt)"
+      ],
+      [
+       "necesitar",
+       "vajadzēt"
+      ],
+      [
+       "aconsejar",
+       "ieteikt"
+      ],
+      [
+       "pedir",
+       "lūgt"
+      ],
+      [
+       "pido, pide",
+       "es lūdzu, viņš lūdz"
+      ],
+      [
+       "importante",
+       "svarīgi, svarīgs"
+      ],
+      [
+       "es importante que",
+       "ir svarīgi, lai"
+      ],
+      [
+       "mejor",
+       "labāk, labāks"
+      ],
+      [
+       "es mejor que",
+       "labāk, lai"
+      ],
+      [
+       "la verdad",
+       "patiesība"
+      ],
+      [
+       "el tiempo",
+       "laiks"
+      ],
+      [
+       "mañana",
+       "rīt"
+      ],
+      [
+       "temprano",
+       "agri"
+      ],
+      [
+       "ir al médico",
+       "iet pie ārsta"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Regulārās formas",
+   "b": [
+    {
+     "t": "text",
+     "s": "Galotnes it kā samainās vietām: *-ar* vārdiem ir *e*, bet *-er* un *-ir* vārdiem ir *a*. Formas *yo* un *él / ella* ir vienādas."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "tú",
+       "cantes",
+       "comas",
+       "vivas"
+      ],
+      [
+       "él / ella",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "nosotros",
+       "cantemos",
+       "comamos",
+       "vivamos"
+      ],
+      [
+       "vosotros",
+       "cantéis",
+       "comáis",
+       "viváis"
+      ],
+      [
+       "ellos / ellas",
+       "canten",
+       "coman",
+       "vivan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quiere que los niños coman la sopa.",
+       "Māte grib, lai bērni ēd zupu."
+      ],
+      [
+       "El profesor quiere que hablemos en voz alta.",
+       "Skolotājs grib, lai mēs runājam skaļi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dažreiz mainās burts, lai skaņa paliktu tāda pati: *llegar* → *llegue*, *buscar* → *busque*, *coger* → *coja*."
+    }
+   ]
+  },
+  {
+   "title": "Neregulārās formas",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bieži palīdz tagadnes forma *yo*. Atmet *-o* un pieliec *-a, -as, -a* …: *tengo* → *tenga*, *hago* → *haga*, *vengo* → *venga*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*tener*",
+      "*hacer*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "tú",
+       "tengas",
+       "hagas",
+       "vengas"
+      ],
+      [
+       "él / ella",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "tengamos",
+       "hagamos",
+       "vengamos"
+      ],
+      [
+       "vosotros",
+       "tengáis",
+       "hagáis",
+       "vengáis"
+      ],
+      [
+       "ellos / ellas",
+       "tengan",
+       "hagan",
+       "vengan"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decir → *diga*",
+       "teikt"
+      ],
+      [
+       "salir → *salga*",
+       "iziet"
+      ],
+      [
+       "poner → *ponga*",
+       "nolikt"
+      ],
+      [
+       "ver → *vea*",
+       "redzēt"
+      ],
+      [
+       "saber → *sepa*",
+       "zināt, prast",
+       "jāiemācās, šim likumam neseko"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*ser* un *ir* formas ir jāiemācās. *estar* formām pievērs uzmanību zīmei: *esté*, bet *estemos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*estar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "tú",
+       "seas",
+       "vayas",
+       "estés"
+      ],
+      [
+       "él / ella",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "nosotros",
+       "seamos",
+       "vayamos",
+       "estemos"
+      ],
+      [
+       "vosotros",
+       "seáis",
+       "vayáis",
+       "estéis"
+      ],
+      [
+       "ellos / ellas",
+       "sean",
+       "vayan",
+       "estén"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*-ar* un *-er* vārdiem ar *ie* un *ue* maiņa ir tāpat kā tagadnē: *cerrar* → *cierre*, bet *cerremos*; *poder* → *pueda*, bet *podamos*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito que vengas mañana.",
+       "Man vajag, lai tu rīt atnāc."
+      ],
+      [
+       "Quiero que seas feliz.",
+       "Es gribu, lai tu esi laimīgs."
+      ],
+      [
+       "La abuela quiere que Pablo vaya a la escuela.",
+       "Vecmāmiņa grib, lai Pablo iet uz skolu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pēc kuriem vārdiem to lieto?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pēc vārdiem, ar kuriem kaut ko grib, lūdz, iesaka vai cer, ja otru darbību dara cits cilvēks."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*querer que*",
+       "gribēt, lai"
+      ],
+      [
+       "*necesitar que*",
+       "vajadzēt, lai"
+      ],
+      [
+       "*pedir que*",
+       "lūgt, lai"
+      ],
+      [
+       "*aconsejar que*",
+       "ieteikt, lai"
+      ],
+      [
+       "*esperar que*",
+       "cerēt, ka"
+      ],
+      [
+       "*es importante que*",
+       "ir svarīgi, lai"
+      ],
+      [
+       "*es mejor que*",
+       "labāk, lai"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te pido que me ayudes.",
+       "Es lūdzu, lai tu man palīdzi."
+      ],
+      [
+       "Te aconsejo que hables con el profesor.",
+       "Es tev iesaku parunāt ar skolotāju."
+      ],
+      [
+       "Espero que Ana tenga tiempo.",
+       "Ceru, ka Anai būs laiks."
+      ],
+      [
+       "Es importante que estudies.",
+       "Ir svarīgi, lai tu mācies."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ja abas darbības dara viens cilvēks, pēc *querer*, *necesitar* un *esperar* parasti lieto pamatformu: *Espero avanzar.* — Ceru tikt uz priekšu."
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pēc *quiero* nesaka *para que*, lai gan latviski ir „lai”. Pareizi ir *Quiero que vengas.*"
+    },
+    {
+     "t": "text",
+     "s": "Pēc *sé que* (es zinu, ka) un *veo que* (es redzu, ka) lieto parasto tagadni: *Sé que vienes.* — Es zinu, ka tu nāc."
+    },
+    {
+     "t": "text",
+     "s": "Pēc *decir* iespējams abējādi, un nozīme mainās:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá dice que Luis viene.",
+       "Mamma saka, ka Luiss nāk."
+      ],
+      [
+       "Mamá dice que Luis venga.",
+       "Mamma saka, lai Luiss nāk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Es gribu, lai tu raksti vēstuli.",
+       "Quiero que escribas una carta."
+      ],
+      [
+       "Es negribu, lai tu ej ārā.",
+       "No quiero que salgas."
+      ],
+      [
+       "Ceru, ka vectēvs ir vesels.",
+       "Espero que el abuelo esté sano."
+      ],
+      [
+       "Man vajag, lai tu to izdari šodien.",
+       "Necesito que lo hagas hoy."
+      ],
+      [
+       "Es tev iesaku iet pie ārsta. (ar *que*)",
+       "Te aconsejo que vayas al médico."
+      ],
+      [
+       "Labāk, lai bērni paliek mājās.",
+       "Es mejor que los niños se queden en casa."
+      ],
+      [
+       "Marija grib, lai mēs atnākam agri.",
+       "María quiere que vengamos temprano."
+      ],
+      [
+       "Es gribu teikt patiesību.",
+       "Quiero decir la verdad."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 21. lekcijas"
+}

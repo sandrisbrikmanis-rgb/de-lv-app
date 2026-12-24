@@ -1,0 +1,354 @@
+{
+ "id": "pageLikeGustar",
+ "title": "Man sāp, mani interesē",
+ "subtitle": "me duele, me interesa",
+ "intro": "Vārdu *gustar* jau zini: *me gusta la sopa* — man garšo zupa. Tieši tāpat lieto vēl vairākus bieži vajadzīgus vārdus.",
+ "sections": [
+  {
+   "title": "Tāpat kā *me gusta*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Latviski sakām „man sāp galva”: sāp galva, un sāp tas man. Spāniski ir tāpat: *me duele la cabeza*. Darbības vārds saskaņojas ar to, kas sāp vai interesē, nevis ar cilvēku."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me duele la cabeza.",
+       "Man sāp galva."
+      ],
+      [
+       "Me duelen los pies.",
+       "Man sāp pēdas."
+      ],
+      [
+       "¿Te interesa este libro?",
+       "Vai tevi interesē šī grāmata?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doler (duele, duelen)",
+       "sāpēt"
+      ],
+      [
+       "interesar",
+       "interesēt"
+      ],
+      [
+       "encantar",
+       "ļoti patikt"
+      ],
+      [
+       "importar",
+       "būt svarīgam, rūpēt"
+      ],
+      [
+       "parecer (parece, parecen)",
+       "šķist, likties"
+      ],
+      [
+       "faltar",
+       "trūkt"
+      ],
+      [
+       "quedar bien",
+       "derēt, piestāvēt"
+      ],
+      [
+       "quedar grande, pequeño",
+       "būt par lielu, par mazu"
+      ],
+      [
+       "la barriga",
+       "vēders"
+      ],
+      [
+       "el deporte",
+       "sports"
+      ],
+      [
+       "la música",
+       "mūzika"
+      ],
+      [
+       "la película",
+       "filma"
+      ],
+      [
+       "la idea",
+       "ideja"
+      ],
+      [
+       "el dinero",
+       "nauda"
+      ],
+      [
+       "el vestido",
+       "kleita"
+      ],
+      [
+       "la camisa",
+       "krekls"
+      ],
+      [
+       "los pantalones",
+       "bikses"
+      ],
+      [
+       "los zapatos",
+       "kurpes"
+      ],
+      [
+       "el vino",
+       "vīns"
+      ],
+      [
+       "aburrido, aburrida",
+       "garlaicīgs, garlaicīga"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kā to veido?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "kam?",
+      "viena lieta",
+      "vairākas lietas"
+     ],
+     "rows": [
+      [
+       "a mí",
+       "me",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ti",
+       "te",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a él / a ella",
+       "le",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a nosotros",
+       "nos",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a vosotros",
+       "os",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ellos / a ellas",
+       "les",
+       "duele",
+       "duelen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*me, te, le* … ir vajadzīgs, bet *a mí, a ti* … pieliek tikai tad, kad grib uzsvērt vai salīdzināt. Ja cilvēku nosauc, pirms viņa liek *a*, un *le* vai *les* parasti paliek. *le* un *les* lieto arī pieklājīgi: *¿Le duele la cabeza?* — Vai Jums sāp galva?"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A Pablo le duele la pierna.",
+       "Pablo sāp kāja."
+      ],
+      [
+       "A los niños les encanta la música.",
+       "Bērniem ļoti patīk mūzika."
+      ],
+      [
+       "A mí me interesa el deporte, pero a ella no.",
+       "Mani interesē sports, bet viņu ne."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* stāv pirms *me, te, le*: *No me duele nada.* — Man nekas nesāp."
+    }
+   ]
+  },
+  {
+   "title": "Interesē, patīk, trūkst, šķiet",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me interesa*",
+       "mani interesē"
+      ],
+      [
+       "*me encanta*",
+       "man ļoti patīk"
+      ],
+      [
+       "*me importa*",
+       "man ir svarīgi, man rūp"
+      ],
+      [
+       "*me parece*",
+       "man šķiet"
+      ],
+      [
+       "*me falta*",
+       "man trūkst"
+      ],
+      [
+       "*me da igual*",
+       "man vienalga"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me encanta cantar.",
+       "Man ļoti patīk dziedāt."
+      ],
+      [
+       "Nos falta dinero.",
+       "Mums trūkst naudas."
+      ],
+      [
+       "La película me parece aburrida.",
+       "Filma man šķiet garlaicīga."
+      ],
+      [
+       "¿Vino o agua? — Me da igual.",
+       "Vīnu vai ūdeni? — Man vienalga."
+      ],
+      [
+       "Me parece que Ana está enferma.",
+       "Man šķiet, ka Ana ir slima."
+      ],
+      [
+       "No me importa el dinero.",
+       "Man nauda nav svarīga."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ja aiz tā ir darbības vārda pamatforma, lieto vienskaitli: *me encanta cantar*. Vārdam *encantar* nepieliek *mucho*, jo tas jau nozīmē „ļoti patikt”."
+    }
+   ]
+  },
+  {
+   "title": "Der, par lielu, par mazu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Par drēbēm un kurpēm saka *me queda, me quedan*. Īpašības vārds saskaņojas ar lietu."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Este vestido te queda muy bien.",
+       "Šī kleita tev ļoti piestāv."
+      ],
+      [
+       "Los zapatos me quedan pequeños.",
+       "Kurpes man ir par mazu."
+      ],
+      [
+       "La camisa le queda grande.",
+       "Krekls viņam ir par lielu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "Latviski „mani interesē”, bet „man sāp”. Spāniski abos gadījumos ir viena un tā pati rinda: *me, te, le, nos, os, les*. Tāpēc „viņu interesē” ir *le interesa*, nevis *lo interesa*."
+    },
+    {
+     "t": "text",
+     "s": "Ar ķermeņa daļām lieto artikulu: *me duele la cabeza*, nevis *me duele mi cabeza*. Kam sāp, jau parāda *me*."
+    },
+    {
+     "t": "text",
+     "s": "„Man arī” šādos teikumos ir *a mí también*, bet „man arī ne” — *a mí tampoco*."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Man sāp vēders.",
+       "Me duele la barriga."
+      ],
+      [
+       "Vai tev sāp rokas? (plaukstas)",
+       "¿Te duelen las manos?"
+      ],
+      [
+       "Vectēvam sāp mugura.",
+       "Al abuelo le duele la espalda."
+      ],
+      [
+       "Mūs interesē šī pilsēta.",
+       "Nos interesa esta ciudad."
+      ],
+      [
+       "Marijai ļoti patīk puķes.",
+       "A María le encantan las flores."
+      ],
+      [
+       "Tā man šķiet laba ideja.",
+       "Me parece una buena idea."
+      ],
+      [
+       "Man trūkst divu grāmatu.",
+       "Me faltan dos libros."
+      ],
+      [
+       "Bikses man ir par lielu.",
+       "Los pantalones me quedan grandes."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 19. lekcijas"
+}

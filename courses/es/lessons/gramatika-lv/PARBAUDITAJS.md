@@ -1,0 +1,4 @@
+Tu esi neatkarīgs pārbaudītājs; šīs lapas neesi rakstījis. Tikai ziņo, neko nelabo; tīmekli un git nelieto, palīgus nelaid.
+Izlasi `/home/claude/w/lapas/NOTEIKUMI.md`, tad katru norādīto lapu pilnībā, rindu pa rindai. Pārbaudi:
+(1) katru spāņu formu un teikumu (zīmes, dabiskums, artikuli); (2) vai skaidrojumi ir patiesi, saprotami iesācējam, nav par stingri vai maldinoši; (3) katru latviešu tulkojumu un latviešu valodu (laiks, persona, locījumi, dabiskums); (4) vai piemērs rāda to, ko sadaļa sola; (5) vai „Ieteicams pēc…” ir patiess (Kurss: `/home/claude/w/gram/kurss-gramatika.txt`); (6) vai trūkst kā būtiska; (7) vai kartītes „Pārtulko” ir viennozīmīgas.
+Atbildi īsā tabulā: fails | esošais PILNAIS teikums | kas nav labi | ieteiktais PILNAIS teikums | droši/šaubas. Sīkus gaumes jautājumus neraksti. Beigās: cik teikumu pārbaudīts.

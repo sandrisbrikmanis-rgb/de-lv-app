@@ -1,0 +1,389 @@
+{
+ "id": "pageWeather",
+ "title": "Laikapstākļi, izsalkums",
+ "subtitle": "hace frío, llueve, tengo hambre",
+ "intro": "Latviski sakām „ir auksts” un „esmu izsalcis”. Spāniski te lieto nevis „būt”, bet *hace* (dara) un *tengo* (man ir).",
+ "sections": [
+  {
+   "title": "Trīs veidi, kā to pateikt",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "ir auksts",
+       "*hace* + lietvārds: kāds ir laiks"
+      ],
+      [
+       "*llueve*",
+       "līst",
+       "pietiek ar vienu vārdu"
+      ],
+      [
+       "*tengo hambre*",
+       "esmu izsalcis",
+       "*tener* + lietvārds: kā cilvēks jūtas"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy hace frío.",
+       "Šodien ir auksts."
+      ],
+      [
+       "Llueve mucho.",
+       "Stipri līst."
+      ],
+      [
+       "Tengo hambre.",
+       "Es esmu izsalcis."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el frío",
+       "aukstums"
+      ],
+      [
+       "el calor",
+       "karstums"
+      ],
+      [
+       "el sol",
+       "saule"
+      ],
+      [
+       "el viento",
+       "vējš"
+      ],
+      [
+       "el tiempo",
+       "laiks"
+      ],
+      [
+       "la niebla",
+       "migla"
+      ],
+      [
+       "llover",
+       "līt",
+       "*llueve* — līst"
+      ],
+      [
+       "nevar",
+       "snigt",
+       "*nieva* — snieg"
+      ],
+      [
+       "el invierno",
+       "ziema"
+      ],
+      [
+       "la nube",
+       "mākonis"
+      ],
+      [
+       "el hambre",
+       "izsalkums (sieviešu dzimte)"
+      ],
+      [
+       "la sed",
+       "slāpes"
+      ],
+      [
+       "el sueño",
+       "miegs"
+      ],
+      [
+       "el miedo",
+       "bailes"
+      ],
+      [
+       "la prisa",
+       "steiga"
+      ],
+      [
+       "la razón",
+       "taisnība; iemesls"
+      ],
+      [
+       "frío, fría",
+       "auksts, auksta"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hace* — kāds ir laiks",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "ir auksts"
+      ],
+      [
+       "*hace calor*",
+       "ir karsts"
+      ],
+      [
+       "*hace sol*",
+       "spīd saule"
+      ],
+      [
+       "*hace viento*",
+       "pūš vējš"
+      ],
+      [
+       "*hace buen tiempo*",
+       "ir labs laiks"
+      ],
+      [
+       "*hace mal tiempo*",
+       "ir slikts laiks"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Forma *hace* te nemainās. *bueno* un *malo* pirms *tiempo* zaudē -o: *buen tiempo*, *mal tiempo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué tiempo hace?",
+       "Kāds ir laiks?"
+      ],
+      [
+       "En verano hace mucho calor.",
+       "Vasarā ir ļoti karsts."
+      ],
+      [
+       "Hoy hace sol, pero también hace viento.",
+       "Šodien spīd saule, bet pūš arī vējš."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*llueve*, *nieva*, *hay niebla*",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Līt” ir *llover*, „snigt” — *nevar*. Par laiku lieto tikai vienu formu: *llueve* (līst), *nieva* (snieg). Par miglu un mākoņiem saka *hay*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llueve y los niños están en casa.",
+       "Līst, un bērni ir mājās."
+      ],
+      [
+       "En enero nieva mucho.",
+       "Janvārī daudz snieg."
+      ],
+      [
+       "Hay niebla en el bosque.",
+       "Mežā ir migla."
+      ],
+      [
+       "Hoy hay muchas nubes.",
+       "Šodien ir daudz mākoņu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*tengo hambre* — esmu izsalcis",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*tener hambre*",
+       "būt izsalkušam, gribēt ēst"
+      ],
+      [
+       "*tener sed*",
+       "būt izslāpušam, gribēt dzert"
+      ],
+      [
+       "*tener sueño*",
+       "gribēt gulēt (nāk miegs)"
+      ],
+      [
+       "*tener frío*",
+       "salt"
+      ],
+      [
+       "*tener calor*",
+       "būt karsti"
+      ],
+      [
+       "*tener miedo*",
+       "baidīties"
+      ],
+      [
+       "*tener prisa*",
+       "steigties"
+      ],
+      [
+       "*tener razón*",
+       "būt taisnībai"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Loki tikai *tener*: *tengo, tienes, tiene* … Vārds aiz tā nemainās: vīrietis, sieviete un vairāki cilvēki saka vienādi."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños tienen hambre.",
+       "Bērni ir izsalkuši."
+      ],
+      [
+       "¿Tienes sed?",
+       "Vai tev slāpst?"
+      ],
+      [
+       "María tiene frío.",
+       "Marijai salst."
+      ],
+      [
+       "Tenemos prisa.",
+       "Mēs steidzamies."
+      ],
+      [
+       "Elena tiene razón.",
+       "Elenai ir taisnība."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Ļoti” te ir *mucho* vai *mucha*, nevis *muy*, jo *frío*, *hambre*, *sed* ir lietvārdi."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mucho*",
+       "*frío, calor, sol, viento, sueño, miedo*"
+      ],
+      [
+       "*mucha*",
+       "*hambre, sed, prisa, razón*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo mucho sueño.",
+       "Man ļoti nāk miegs."
+      ],
+      [
+       "Pablo tiene mucha sed.",
+       "Pablo ļoti slāpst."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "Latviešu „auksts” spāniski izsaka trīs veidos. Skaties, kam ir auksti vai kas ir auksts:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En la montaña hace frío.",
+       "Kalnos ir auksts. (laiks)"
+      ],
+      [
+       "Tengo frío.",
+       "Man salst. (cilvēks jūt aukstumu)"
+      ],
+      [
+       "La sopa está fría.",
+       "Zupa ir auksta. (lieta)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Soy frío* nenozīmē „man salst”: tā saka par cilvēku, kurš ir vēss pret citiem."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Šodien ir karsts.",
+       "Hoy hace calor."
+      ],
+      [
+       "Ziemā ir ļoti auksts.",
+       "En invierno hace mucho frío."
+      ],
+      [
+       "Līst, un pūš vējš.",
+       "Llueve y hace viento."
+      ],
+      [
+       "Es esmu ļoti izsalcis.",
+       "Tengo mucha hambre."
+      ],
+      [
+       "Vai jūs steidzaties? (draugiem)",
+       "¿Tenéis prisa?"
+      ],
+      [
+       "Vectēvam nāk miegs.",
+       "El abuelo tiene sueño."
+      ],
+      [
+       "Tev ir taisnība.",
+       "Tienes razón."
+      ],
+      [
+       "Ūdens ir auksts.",
+       "El agua está fría."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 20. lekcijas"
+}

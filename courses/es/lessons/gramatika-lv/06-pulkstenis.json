@@ -1,0 +1,388 @@
+{
+ "id": "pageTime",
+ "title": "Pulkstenis un laiks",
+ "subtitle": "¿Qué hora es? ¿A qué hora?",
+ "intro": "Šeit iemācīsies pateikt, cik ir pulkstenis, cikos kaut kas notiek un pēc cik ilga laika tas būs.",
+ "sections": [
+  {
+   "title": "Divi galvenie jautājumi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿Qué hora es?*",
+       "Cik ir pulkstenis?",
+       "atbild ar *es la* … vai *son las* …"
+      ],
+      [
+       "*¿A qué hora?*",
+       "Cikos?",
+       "atbild ar *a la* … vai *a las* …"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué hora es? — Son las cinco.",
+       "Cik ir pulkstenis? — Ir pieci."
+      ],
+      [
+       "¿A qué hora cenas? — A las ocho.",
+       "Cikos tu vakariņo? — Astoņos."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la hora",
+       "stunda; pulksteņa laiks"
+      ],
+      [
+       "el minuto",
+       "minūte"
+      ],
+      [
+       "el cuarto",
+       "ceturksnis, ceturtdaļa"
+      ],
+      [
+       "media",
+       "puse"
+      ],
+      [
+       "once",
+       "vienpadsmit"
+      ],
+      [
+       "doce",
+       "divpadsmit"
+      ],
+      [
+       "veinte",
+       "divdesmit"
+      ],
+      [
+       "la mañana",
+       "rīts"
+      ],
+      [
+       "el mediodía",
+       "pusdienlaiks"
+      ],
+      [
+       "la tarde",
+       "pēcpusdiena"
+      ],
+      [
+       "la noche",
+       "vakars, nakts"
+      ],
+      [
+       "la medianoche",
+       "pusnakts"
+      ],
+      [
+       "el lunes",
+       "pirmdien"
+      ],
+      [
+       "el sábado",
+       "sestdien"
+      ],
+      [
+       "estudiar",
+       "mācīties"
+      ],
+      [
+       "la reunión",
+       "sanāksme"
+      ],
+      [
+       "el tren",
+       "vilciens"
+      ],
+      [
+       "la película",
+       "filma"
+      ],
+      [
+       "empezar (empieza)",
+       "sākt, sākties (sākas)"
+      ],
+      [
+       "cenar",
+       "vakariņot"
+      ],
+      [
+       "llamar",
+       "piezvanīt"
+      ],
+      [
+       "dormir",
+       "gulēt"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cik ir pulkstenis?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pulksten viens ir *es la una*, pārējām stundām saka *son las*. Artikuls *la, las* ir vajadzīgs, jo domāts *la hora, las horas*."
+    },
+    {
+     "t": "text",
+     "s": "Līdz pusei minūtes pieskaita ar *y*. Pēc puses tās atņem no nākamās stundas ar *menos*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Es la una.*",
+       "Ir viens.",
+       "1.00"
+      ],
+      [
+       "*Son las dos.*",
+       "Ir divi.",
+       "2.00"
+      ],
+      [
+       "*Son las dos y diez.*",
+       "Ir desmit pāri diviem.",
+       "2.10"
+      ],
+      [
+       "*Son las dos y cuarto.*",
+       "Ir piecpadsmit pāri diviem.",
+       "2.15"
+      ],
+      [
+       "*Son las dos y media.*",
+       "Ir pustrīs.",
+       "2.30"
+      ],
+      [
+       "*Son las tres menos cuarto.*",
+       "Ir bez piecpadsmit trīs.",
+       "2.45"
+      ],
+      [
+       "*Son las tres menos cinco.*",
+       "Ir bez piecām trīs.",
+       "2.55"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Meksikā *menos* vietā bieži lieto *para*: *cuarto para las tres* — bez piecpadsmit trīs."
+    }
+   ]
+  },
+  {
+   "title": "Cikos?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pirms stundas liek *a*: *a la una*, *a las dos*. Dienas daļu pēc stundas pievieno ar *de*: *de la mañana, de la tarde, de la noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La reunión es a las cinco de la tarde.",
+       "Sanāksme ir piecos pēcpusdienā."
+      ],
+      [
+       "El tren sale a las siete y media de la mañana.",
+       "Vilciens atiet pusastoņos no rīta."
+      ],
+      [
+       "La película empieza a las nueve menos cuarto.",
+       "Filma sākas bez piecpadsmit deviņos."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sobre las seis*",
+       "ap sešiem"
+      ],
+      [
+       "*a mediodía*",
+       "pusdienlaikā"
+      ],
+      [
+       "*a medianoche*",
+       "pusnaktī"
+      ],
+      [
+       "*de dos a cuatro*",
+       "no diviem līdz četriem"
+      ],
+      [
+       "*desde las dos hasta las cuatro*",
+       "no diviem līdz četriem"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "No rīta, vakarā, pirmdien",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ja stundu nenosauc, saka *por la mañana, por la tarde, por la noche*. „Šo” dienas daļu saka bez prievārda: *esta tarde, esta noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Por la mañana bebo café.",
+       "No rīta es dzeru kafiju."
+      ],
+      [
+       "¿Qué haces esta noche?",
+       "Ko tu dari šovakar?"
+      ],
+      [
+       "El sábado por la tarde jugamos en el patio.",
+       "Sestdienas pēcpusdienā mēs spēlējamies pagalmā."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ar nedēļas dienām prievārdu *en* neliek: *el lunes* — pirmdien, *los lunes* — pirmdienās."
+    }
+   ]
+  },
+  {
+   "title": "Pēc stundas, pirms stundas",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dentro de una hora*",
+       "pēc stundas",
+       "skaita no šī brīža uz priekšu"
+      ],
+      [
+       "*hace una hora*",
+       "pirms stundas",
+       "skaita no šī brīža atpakaļ"
+      ],
+      [
+       "*después de la cena*",
+       "pēc vakariņām",
+       "pēc kāda notikuma"
+      ],
+      [
+       "*antes de comer*",
+       "pirms ēšanas",
+       "pirms kāda notikuma"
+      ],
+      [
+       "*a partir del lunes*",
+       "sākot ar pirmdienu"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te llamo dentro de diez minutos.",
+       "Es tev piezvanīšu pēc desmit minūtēm."
+      ],
+      [
+       "Después de comer, el abuelo duerme una hora.",
+       "Pēc ēšanas vectēvs stundu guļ."
+      ],
+      [
+       "A partir del lunes trabajo por la tarde.",
+       "Sākot ar pirmdienu, es strādāju pēcpusdienās."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "Latviešu „pustrīs” nosauc nākamo stundu, bet spāniski nosauc iepriekšējo: 2.30 ir *las dos y media*, nevis *las tres y media*."
+    },
+    {
+     "t": "text",
+     "s": "Vārds *el reloj* ir pulkstenis kā lieta. Pulksteņa laiks ir *la hora*."
+    },
+    {
+     "t": "text",
+     "s": "Latviešu „pēc” ir gan *dentro de*, gan *después de*. „Pēc stundas”, skaitot no šī brīža, ir *dentro de una hora*."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ir viens.",
+       "Es la una."
+      ],
+      [
+       "Ir pusseši.",
+       "Son las cinco y media."
+      ],
+      [
+       "Ir bez piecpadsmit desmit.",
+       "Son las diez menos cuarto."
+      ],
+      [
+       "Cikos sākas filma?",
+       "¿A qué hora empieza la película?"
+      ],
+      [
+       "Mēs vakariņojam deviņos vakarā.",
+       "Cenamos a las nueve de la noche."
+      ],
+      [
+       "Pēcpusdienā Marija strādā dārzā.",
+       "Por la tarde María trabaja en el jardín."
+      ],
+      [
+       "Vilciens atiet pēc piecām minūtēm.",
+       "El tren sale dentro de cinco minutos."
+      ],
+      [
+       "Pirmdienās es mācos no diviem līdz četriem. (ar *de … a*)",
+       "Los lunes estudio de dos a cuatro."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 20. lekcijas"
+}

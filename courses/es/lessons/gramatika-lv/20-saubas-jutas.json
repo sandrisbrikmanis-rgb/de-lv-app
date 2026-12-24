@@ -1,0 +1,385 @@
+{
+ "id": "pageDoubt",
+ "title": "Šaubas, vēlēšanās, jūtas, „pat ja”",
+ "subtitle": "dudo que venga, ojalá venga, aunque llueva",
+ "intro": "Kad šaubies, kaut ko vēlies vai saki, kā jūties, spāniski darbības vārds bieži maina formu.",
+ "sections": [
+  {
+   "title": "Fakts vai nav fakts?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ja kaut ko saki kā faktu, lieto parasto formu: *viene*. Ja šaubies, vēlies vai saki, kā par to jūties, lieto vēlējuma formu (*subjuntivo*): *venga*. Kā to veido, māca lapa „Es gribu, lai tu…”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que Pablo viene hoy.",
+       "Es domāju, ka Pablo šodien nāks."
+      ],
+      [
+       "No creo que Pablo venga hoy.",
+       "Es nedomāju, ka Pablo šodien nāks."
+      ],
+      [
+       "Siento que Pablo no venga hoy.",
+       "Žēl, ka Pablo šodien nenāks."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*venga* var nozīmēt gan „nāk”, gan „nāks”. Par to, kas vēl būs, latviski lietojam nākotni, bet spāniski paliek *venga*."
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dudar",
+       "šaubīties"
+      ],
+      [
+       "creer",
+       "domāt, ticēt"
+      ],
+      [
+       "sentir → *siento*",
+       "just; nožēlot"
+      ],
+      [
+       "alegrarse de",
+       "priecāties par"
+      ],
+      [
+       "tener miedo de",
+       "baidīties no"
+      ],
+      [
+       "seguro, segura",
+       "pārliecināts, pārliecināta"
+      ],
+      [
+       "es verdad",
+       "tā ir tiesa"
+      ],
+      [
+       "posible",
+       "iespējams"
+      ],
+      [
+       "quizás, tal vez",
+       "varbūt"
+      ],
+      [
+       "a lo mejor",
+       "varbūt"
+      ],
+      [
+       "ojalá",
+       "kaut, cerams"
+      ],
+      [
+       "aunque",
+       "lai gan; pat ja"
+      ],
+      [
+       "llover → *llueve*, *llueva*",
+       "līt"
+      ],
+      [
+       "hace buen tiempo",
+       "ir labs laiks"
+      ],
+      [
+       "mañana",
+       "rīt"
+      ],
+      [
+       "la tienda",
+       "veikals"
+      ],
+      [
+       "cansado, cansada",
+       "noguris, nogurusi"
+      ],
+      [
+       "siempre",
+       "vienmēr"
+      ],
+      [
+       "abierto, abierta",
+       "vaļā, atvērts, atvērta"
+      ],
+      [
+       "su",
+       "viņa, viņas; savs"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Šaubas: *dudo que*, *no creo que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dudo que*",
+       "šaubos, vai"
+      ],
+      [
+       "*no creo que*",
+       "nedomāju, ka"
+      ],
+      [
+       "*es posible que*",
+       "iespējams, ka"
+      ],
+      [
+       "*no es verdad que*",
+       "nav tiesa, ka"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Dudo que la tienda esté abierta.",
+       "Šaubos, vai veikals ir vaļā."
+      ],
+      [
+       "No creo que llueva mañana.",
+       "Es nedomāju, ka rīt līs."
+      ],
+      [
+       "Es posible que el abuelo esté enfermo.",
+       "Iespējams, ka vectēvs ir slims."
+      ],
+      [
+       "No es verdad que Ana viva en Sevilla.",
+       "Nav tiesa, ka Ana dzīvo Seviljā."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ja esi pārliecināts, paliek parastā forma. Tā ir aiz *creo que*, *es verdad que*, *estoy seguro de que*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que el abuelo está enfermo.",
+       "Es domāju, ka vectēvs ir slims."
+      ],
+      [
+       "Estoy seguro de que Ana vive en Madrid.",
+       "Esmu pārliecināts, ka Ana dzīvo Madridē. (sieviete saka *segura*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Aiz *quizás* un *tal vez* der abas formas; ar vēlējuma formu tas skan mazliet nedrošāk. Aiz *a lo mejor* lieto parasto formu."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quizás venga Elena.",
+       "Varbūt atnāks Elena."
+      ],
+      [
+       "A lo mejor viene Elena.",
+       "Varbūt atnāks Elena."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vēlēšanās: *ojalá*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*ojalá* nozīmē „kaut” vai „cerams, ka”. Aiz tā lieto vēlējuma formu. Vārdu *que* var pielikt vai izlaist: *ojalá venga* un *ojalá que venga* nozīmē to pašu."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga buen tiempo mañana!",
+       "Kaut rīt būtu labs laiks!"
+      ],
+      [
+       "¡Ojalá encuentres la llave!",
+       "Kaut tu atrastu atslēgu!"
+      ],
+      [
+       "Ojalá la abuela esté mejor.",
+       "Cerams, ka vecmāmiņai ir labāk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jūtas: *siento que*, *me alegro de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Te vēlējuma formu lieto arī par to, kas tiešām notiek. Galvenais nav pats fakts, bet tas, kā tu par to jūties."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siento que*",
+       "žēl, ka"
+      ],
+      [
+       "*me alegro de que*",
+       "priecājos, ka"
+      ],
+      [
+       "*me gusta que*",
+       "man patīk, ka"
+      ],
+      [
+       "*tengo miedo de que*",
+       "baidos, ka"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Siento que estés enfermo.",
+       "Žēl, ka tu esi slims."
+      ],
+      [
+       "Me alegro de que estéis aquí.",
+       "Priecājos, ka jūs esat šeit."
+      ],
+      [
+       "Me gusta que me escribas cartas.",
+       "Man patīk, ka tu man raksti vēstules."
+      ],
+      [
+       "Tengo miedo de que el perro salga a la calle.",
+       "Baidos, ka suns izies uz ielas."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ja abas daļas ir par vienu un to pašu cilvēku, parasti pietiek ar pamatformu bez *que*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me alegro de estar aquí.",
+       "Priecājos, ka esmu šeit."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*aunque*: „lai gan” un „pat ja”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ar parasto formu *aunque* nozīmē „lai gan”: tas ir fakts. Ar vēlējuma formu tas parasti nozīmē „pat ja”: nezinām, vai tā ir vai būs."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque llueve, voy a la playa.",
+       "Lai gan līst, es eju uz pludmali."
+      ],
+      [
+       "Aunque mañana llueva, voy a la playa.",
+       "Pat ja rīt līs, es iešu uz pludmali."
+      ],
+      [
+       "Aunque está cansado, Luis trabaja.",
+       "Lai gan Luiss ir noguris, viņš strādā."
+      ],
+      [
+       "Aunque esté cansado, Luis siempre ayuda a su madre.",
+       "Pat ja Luiss ir noguris, viņš vienmēr palīdz savai mātei."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "Latviski „domāju, ka nāks” un „nedomāju, ka nāks” beidzas vienādi. Spāniski forma mainās: *creo que viene*, bet *no creo que venga*."
+    },
+    {
+     "t": "text",
+     "s": "*siento que* var nozīmēt arī „jūtu, ka”. Tad lieto parasto formu: *Siento que estás cansado.* — Jūtu, ka tu esi noguris. Ar *estés* tas būtu „žēl, ka tu esi noguris”."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Šaubos, vai Pablo ir mājās.",
+       "Dudo que Pablo esté en casa."
+      ],
+      [
+       "Es nedomāju, ka tā ir tiesa.",
+       "No creo que sea verdad."
+      ],
+      [
+       "Es domāju, ka tā ir tiesa.",
+       "Creo que es verdad."
+      ],
+      [
+       "Kaut rīt nelītu!",
+       "¡Ojalá no llueva mañana!"
+      ],
+      [
+       "Žēl, ka tu nevari nākt.",
+       "Siento que no puedas venir."
+      ],
+      [
+       "Priecājos, ka tev ir labi.",
+       "Me alegro de que estés bien."
+      ],
+      [
+       "Iespējams, ka Marija šodien strādā.",
+       "Es posible que María trabaje hoy."
+      ],
+      [
+       "Pat ja līs, mēs iesim uz mežu. (ar tagadni)",
+       "Aunque llueva, vamos al bosque."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc lapas „Es gribu, lai tu…”"
+}

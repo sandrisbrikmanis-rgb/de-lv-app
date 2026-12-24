@@ -1,0 +1,263 @@
+{
+ "id": "pageIf",
+ "title": "Ja",
+ "subtitle": "si + tagadne",
+ "intro": "Ar *si* pasaka nosacījumu: ja būs laiks, ja gribi, ja līs. Pēc *si* lieto parasto tagadni, arī tad, ja runa ir par nākotni.",
+ "sections": [
+  {
+   "title": "Īss pārskats",
+   "b": [
+    {
+     "t": "text",
+     "s": "*si* + tagadne, un otrā daļā — tagadne, nākotne vai pavēle."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si quieres, te ayudo.",
+       "Ja gribi, es tev palīdzēšu."
+      ],
+      [
+       "Si llueve, jugamos en casa.",
+       "Ja līs, mēs spēlēsimies mājās."
+      ],
+      [
+       "Si tienes tiempo, ven.",
+       "Ja tev ir laiks, nāc."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el tiempo",
+       "laiks"
+      ],
+      [
+       "llueve",
+       "līst"
+      ],
+      [
+       "hace frío",
+       "ir auksts"
+      ],
+      [
+       "mañana",
+       "rīt"
+      ],
+      [
+       "el hambre",
+       "izsalkums"
+      ],
+      [
+       "tener hambre",
+       "būt izsalkušam"
+      ],
+      [
+       "la sed",
+       "slāpes"
+      ],
+      [
+       "tener sed",
+       "gribēt dzert, būt izslāpušam"
+      ],
+      [
+       "tarde",
+       "vēlu"
+      ],
+      [
+       "llegar tarde",
+       "nokavēt, ierasties par vēlu"
+      ],
+      [
+       "saber",
+       "zināt"
+      ],
+      [
+       "no sé",
+       "es nezinu"
+      ],
+      [
+       "entender (entiendo)",
+       "saprast (es saprotu)"
+      ],
+      [
+       "quédate",
+       "paliec"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pēc *si* — tagadne, nevis nākotne",
+   "b": [
+    {
+     "t": "text",
+     "s": "Latviski sakām „ja līs”, „ja būs”. Spāniski pēc *si* šādos teikumos nākotni nelieto."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ja līs",
+       "*si llueve*"
+      ],
+      [
+       "ja tev būs laiks",
+       "*si tienes tiempo*"
+      ],
+      [
+       "ja viņi atnāks",
+       "*si vienen*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si mañana hace frío, no vamos al lago.",
+       "Ja rīt būs auksts, mēs neiesim uz ezeru."
+      ],
+      [
+       "Si estás enfermo, quédate en casa.",
+       "Ja esi slims, paliec mājās."
+      ],
+      [
+       "Puedes coger una manzana si tienes hambre.",
+       "Vari paņemt ābolu, ja esi izsalcis."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ja teikums sākas ar *si*, aiz šīs daļas liek komatu. Ja *si* ir vidū, komatu parasti neliek."
+    },
+    {
+     "t": "text",
+     "s": "Šeit runa ir par to, kas tiešām var notikt. Teikumam „ja man būtu mašīna” vajag citas formas, un tās šajā lapā nemācīsies."
+    }
+   ]
+  },
+  {
+   "title": "*por si* un *si no*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*por si* — ja nu; katram gadījumam, ja. Arī pēc *por si* var likt parasto tagadni."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo el gorro por si hace frío.",
+       "Es ņemu cepuri, ja nu būs auksts."
+      ],
+      [
+       "Lleva agua por si tienes sed.",
+       "Ņem līdzi ūdeni, ja nu gribēsi dzert."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*si no* — ja ne, citādi. To raksta divos vārdos. *sino* vienā vārdā nozīmē „bet” (nevis tas, bet cits)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si no quieres la sopa, come pan.",
+       "Ja negribi zupu, ēd maizi."
+      ],
+      [
+       "Corre; si no, llegamos tarde.",
+       "Skrien, citādi mēs nokavēsim."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*si* — arī „vai”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pēc „es nezinu”, „jautāt” un līdzīgiem vārdiem *si* nozīmē „vai”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé si Ana está en casa.",
+       "Es nezinu, vai Ana ir mājās."
+      ],
+      [
+       "¿Sabes si hay pan?",
+       "Vai tu zini, vai ir maize?"
+      ],
+      [
+       "El profesor pregunta si entendemos el libro.",
+       "Skolotājs jautā, vai mēs saprotam grāmatu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Parastā jautājumā „vai” spāniski nesaka: *¿Vienes?* — Vai tu nāc?"
+    },
+    {
+     "t": "text",
+     "s": "Uzmanies ar zīmi: *sí* — jā, *si* — ja, vai."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ja gribi, vari nākt ar mani.",
+       "Si quieres, puedes venir conmigo."
+      ],
+      [
+       "Ja rīt līs, es palikšu mājās.",
+       "Si mañana llueve, me quedo en casa."
+      ],
+      [
+       "Ja man būs laiks, es tev uzrakstīšu vēstuli.",
+       "Si tengo tiempo, te escribo una carta."
+      ],
+      [
+       "Atver logu, ja vari.",
+       "Abre la ventana si puedes."
+      ],
+      [
+       "Es nezinu, vai Pablo šodien nāk.",
+       "No sé si Pablo viene hoy."
+      ],
+      [
+       "Es ņemu ūdeni, ja nu bērni gribēs dzert.",
+       "Cojo agua por si los niños tienen sed."
+      ],
+      [
+       "Ja nesaproti, jautā skolotājam.",
+       "Si no entiendes, pregunta al profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 21. lekcijas"
+}

@@ -1,0 +1,299 @@
+{
+ "id": "pageAccident",
+ "title": "Nejauši: man aizmirsās, man nokrita",
+ "subtitle": "se me ha olvidado, se me cayó",
+ "intro": "Kad kaut kas notiek netīšām, latviski sakām „man nokrita”. Spāniski doma ir ļoti līdzīga.",
+ "sections": [
+  {
+   "title": "„Man nokrita”, nevis „es nometu”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Saka *se*, tad *me, te, le* … (man, tev, viņam) un darbības vārdu. Tā parāda, ka kaut kas gadījās, nevis ka kāds to gribēja."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha caído el vaso.",
+       "Man nokrita glāze."
+      ],
+      [
+       "Se me ha olvidado la llave.",
+       "Man aizmirsās atslēga."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "caerse → *caído*",
+       "nokrist"
+      ],
+      [
+       "olvidarse",
+       "aizmirsties"
+      ],
+      [
+       "romperse → *roto*",
+       "saplīst, salūzt"
+      ],
+      [
+       "quemarse",
+       "piedegt, sadegt"
+      ],
+      [
+       "acabarse",
+       "beigties"
+      ],
+      [
+       "ocurrirse",
+       "ienākt prātā"
+      ],
+      [
+       "ayer",
+       "vakar"
+      ],
+      [
+       "las gafas",
+       "brilles"
+      ],
+      [
+       "el móvil",
+       "mobilais telefons"
+      ],
+      [
+       "el café",
+       "kafija"
+      ],
+      [
+       "la idea",
+       "ideja, doma"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kā to veido",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me ha caído*",
+       "man nokrita"
+      ],
+      [
+       "*se te ha caído*",
+       "tev nokrita"
+      ],
+      [
+       "*se le ha caído*",
+       "viņam, viņai nokrita",
+       "arī „Jums”, ja saki *usted*"
+      ],
+      [
+       "*se nos ha caído*",
+       "mums nokrita"
+      ],
+      [
+       "*se os ha caído*",
+       "jums nokrita"
+      ],
+      [
+       "*se les ha caído*",
+       "viņiem, viņām nokrita"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*se* nemainās; mainās *me, te, le* … Noliegumu *no* liek pašā priekšā: *No se me ha olvidado.* — Man tas nav aizmirsies."
+    },
+    {
+     "t": "text",
+     "s": "Darbības vārds saskaņojas ar lietu, nevis ar cilvēku. Viena lieta — *ha*, vairākas — *han*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha roto el plato.",
+       "Man saplīsa šķīvis."
+      ],
+      [
+       "Se me han roto los platos.",
+       "Man saplīsa šķīvji."
+      ],
+      [
+       "Se te ha olvidado el gorro.",
+       "Tev aizmirsās cepure."
+      ],
+      [
+       "¿Se os han olvidado las llaves?",
+       "Vai jums aizmirsās atslēgas?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ja cilvēku nosauc, pirms viņa liek *a*, un *le* vai *les* paliek:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A María se le ha caído la cuchara.",
+       "Marijai nokrita karote."
+      ],
+      [
+       "A los niños se les ha roto el trineo.",
+       "Bērniem salūza ragavas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vakar: *se me cayó*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Par to, kas notika vakar vai agrāk, lieto to pagātni, kurā ir *canté* (lapa „Pagātne”):"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me cayó* — *se me cayeron*",
+       "man nokrita",
+       "viena lieta — vairākas"
+      ],
+      [
+       "*se me olvidó* — *se me olvidaron*",
+       "man aizmirsās"
+      ],
+      [
+       "*se me rompió* — *se me rompieron*",
+       "man saplīsa"
+      ],
+      [
+       "*se me quemó* — *se me quemaron*",
+       "man piedega"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer se me cayeron las gafas al agua.",
+       "Vakar man brilles iekrita ūdenī."
+      ],
+      [
+       "El lunes se le olvidó el cuaderno.",
+       "Pirmdien viņam aizmirsās burtnīca."
+      ],
+      [
+       "Ayer se nos quemó la sopa.",
+       "Vakar mums piedega zupa."
+      ],
+      [
+       "A la abuela se le rompió el espejo.",
+       "Vecmāmiņai saplīsa spogulis."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vēl trīs bieži teicieni",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha acabado el café.",
+       "Man ir beigusies kafija."
+      ],
+      [
+       "Se me ha ocurrido una idea.",
+       "Man ienāca prātā ideja."
+      ],
+      [
+       "Se me olvidó llamar a Ana.",
+       "Es aizmirsu piezvanīt Anai."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pēdējā teikumā aiz *se me olvidó* ir pamatforma: aizmirsu ko izdarīt."
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kārtība ir *se me*, nevis *me se*."
+    },
+    {
+     "t": "text",
+     "s": "*He roto el plato.* nozīmē „es saplēsu šķīvi”: to izdarīju es. *Se me ha roto el plato.* nozīmē „man saplīsa šķīvis”: tā gadījās."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Man saplīsa glāze. (tikko)",
+       "Se me ha roto el vaso."
+      ],
+      [
+       "Šodien man aizmirsās burtnīca.",
+       "Hoy se me ha olvidado el cuaderno."
+      ],
+      [
+       "Vakar viņai nokrita telefons.",
+       "Ayer se le cayó el móvil."
+      ],
+      [
+       "Vai tev aizmirsās atslēga? (šodien)",
+       "¿Se te ha olvidado la llave?"
+      ],
+      [
+       "Mums ir beidzies piens.",
+       "Se nos ha acabado la leche."
+      ],
+      [
+       "Vakar Luisam saplīsa brilles.",
+       "Ayer a Luis se le rompieron las gafas."
+      ],
+      [
+       "Man nokrita šķīvji. (tikko)",
+       "Se me han caído los platos."
+      ],
+      [
+       "Vakar man piedega maize.",
+       "Ayer se me quemó el pan."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc lapas „Pagātne”"
+}

@@ -1,0 +1,267 @@
+{
+ "id": "pageLoQue",
+ "title": "Tas, ko… / tas, kas…",
+ "subtitle": "que, lo que, quien",
+ "intro": "Ar šiem vārdiem teikumam pievieno vēl vienu daļu: grāmata, ko es lasu; tas, ko tu saki; draugs, ar kuru es runāju.",
+ "sections": [
+  {
+   "title": "Īss pārskats",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*que*",
+       "kas, ko, kurš, kuru",
+       "aiz lietvārda: *el libro que…*"
+      ],
+      [
+       "*lo que*",
+       "tas, kas; tas, ko",
+       "ja lietvārda nav"
+      ],
+      [
+       "*con quien*, *a quien*",
+       "ar kuru, kuram",
+       "par cilvēku, aiz prievārda"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El libro que leo es largo.",
+       "Grāmata, ko es lasu, ir gara."
+      ],
+      [
+       "Lo que dices es interesante.",
+       "Tas, ko tu saki, ir interesanti."
+      ],
+      [
+       "La niña con quien juego es mi prima.",
+       "Meitene, ar kuru es spēlējos, ir mana māsīca."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "interesante",
+       "interesants"
+      ],
+      [
+       "la verdad",
+       "patiesība, taisnība"
+      ],
+      [
+       "entender",
+       "saprast"
+      ],
+      [
+       "no entiendo",
+       "es nesaprotu"
+      ],
+      [
+       "todo",
+       "viss"
+      ],
+      [
+       "la película",
+       "filma"
+      ],
+      [
+       "la ropa",
+       "drēbes"
+      ],
+      [
+       "necesitar",
+       "vajadzēt (kaut ko)"
+      ],
+      [
+       "necesito",
+       "man vajag"
+      ],
+      [
+       "oír (oigo)",
+       "dzirdēt (es dzirdu)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*que* — kas, ko, kurš",
+   "b": [
+    {
+     "t": "text",
+     "s": "*que* nemainās: tas der vīriešu un sieviešu dzimtei, vienskaitlim un daudzskaitlim, cilvēkiem un lietām."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña que canta es mi hermana.",
+       "Meitene, kas dzied, ir mana māsa."
+      ],
+      [
+       "El hombre que vive aquí es carpintero.",
+       "Vīrietis, kurš šeit dzīvo, ir galdnieks."
+      ],
+      [
+       "Las manzanas que están en la cesta son rojas.",
+       "Āboli, kas ir grozā, ir sarkani."
+      ],
+      [
+       "La película que vemos es muy larga.",
+       "Filma, ko mēs skatāmies, ir ļoti gara."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*que* nozīmē arī „ka”: *Ana dice que está enferma.* — Ana saka, ka ir slima."
+    }
+   ]
+  },
+  {
+   "title": "*lo que* — tas, kas; tas, ko",
+   "b": [
+    {
+     "t": "text",
+     "s": "*lo que* lieto, ja lietu nenosauc vārdā. Latviski „tas” dažreiz izlaiž, bet spāniski *lo* paliek."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No entiendo lo que dices.",
+       "Es nesaprotu, ko tu saki."
+      ],
+      [
+       "Lo que hay en la cesta es para ti.",
+       "Tas, kas ir grozā, ir tev."
+      ],
+      [
+       "Esto es lo que necesito.",
+       "Tas ir tas, kas man vajadzīgs."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*todo lo que* — viss, kas; viss, ko. *lo que más me gusta* — tas, kas man patīk visvairāk."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Todo lo que dice Pablo es verdad.",
+       "Viss, ko saka Pablo, ir taisnība."
+      ],
+      [
+       "Lo que más me gusta es cantar.",
+       "Visvairāk man patīk dziedāt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Rakstos vari redzēt arī *aquello que*. Nozīme ir tā pati, bet skan svinīgāk."
+    }
+   ]
+  },
+  {
+   "title": "*con quien* — ar kuru",
+   "b": [
+    {
+     "t": "text",
+     "s": "Aiz prievārda (*con*, *a*, *para*, *de*) par cilvēku var teikt *quien*, par vairākiem — *quienes*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El hombre con quien hablo es el profesor.",
+       "Vīrietis, ar kuru es runāju, ir skolotājs."
+      ],
+      [
+       "La señora a quien ayudo es mi tía.",
+       "Kundze, kurai es palīdzu, ir mana tante."
+      ],
+      [
+       "Los amigos con quienes juego viven en esta calle.",
+       "Draugi, ar kuriem es spēlējos, dzīvo šajā ielā."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sarunā bieži saka arī *con el que*, *con la que*: *el hombre con el que hablo*. Tā saka arī par lietām, kur *quien* neder: *la pala con la que cavo* — lāpsta, ar kuru es roku."
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bez prievārda par cilvēku saka *que*, nevis *quien*: *el hombre que habla* — vīrietis, kurš runā."
+    },
+    {
+     "t": "text",
+     "s": "Latviski pirms „kas” un „kurš” liek komatu. Spāniski komata nav, ja šī daļa paskaidro, tieši kurš cilvēks vai kura lieta tā ir: *El libro que leo es largo.*"
+    },
+    {
+     "t": "text",
+     "s": "Jautājumā ir zīme: *¿Qué lees?* — Ko tu lasi? Savienojot teikuma daļas, zīmes nav: *el libro que lees* — grāmata, ko tu lasi."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Zēns, kas skrien, ir mans brālis.",
+       "El niño que corre es mi hermano."
+      ],
+      [
+       "Maize, ko pērk vecmāmiņa, garšo labi.",
+       "El pan que compra la abuela está bueno."
+      ],
+      [
+       "Tas, ko tu dari, ir ļoti labi.",
+       "Lo que haces está muy bien."
+      ],
+      [
+       "Es nedzirdu, ko saka skolotājs.",
+       "No oigo lo que dice el profesor."
+      ],
+      [
+       "Viss, kas ir skapī, ir vecs.",
+       "Todo lo que hay en el armario es viejo."
+      ],
+      [
+       "Draudzene, ar kuru es runāju, ir Ana.",
+       "La amiga con quien hablo es Ana."
+      ],
+      [
+       "Drēbes, kas ir uz krēsla, ir netīras.",
+       "La ropa que está en la silla está sucia."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 21. lekcijas"
+}

@@ -1,0 +1,369 @@
+{
+ "id": "pageBecome",
+ "title": "Kļūt",
+ "subtitle": "ponerse, quedarse, hacerse, volverse, convertirse en",
+ "intro": "Latviski bieži pietiek ar vienu vārdu „kļūt”. Spāniski vārdu izvēlas pēc tā, kas un kā mainās.",
+ "sections": [
+  {
+   "title": "Pieci vārdi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ponerse*",
+       "kļūt uz kādu laiku",
+       "garastāvoklis, izskats, veselība"
+      ],
+      [
+       "*quedarse*",
+       "palikt, kļūt pēc kāda notikuma",
+       "viens, kluss, akls"
+      ],
+      [
+       "*hacerse*",
+       "kļūt pamazām vai paša spēkiem",
+       "profesija, bagāts, vecs"
+      ],
+      [
+       "*volverse*",
+       "kļūt citādam",
+       "mainās raksturs, bieži uz ilgu laiku"
+      ],
+      [
+       "*convertirse en*",
+       "kļūt par ko citu, pārvērsties",
+       "liela pārmaiņa"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña se puso nerviosa.",
+       "Meitene kļuva nervoza."
+      ],
+      [
+       "Mi primo se hizo jardinero.",
+       "Mans brālēns kļuva par dārznieku."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Robežas nav stingras: dažreiz der divi vārdi. Sāc ar piemēriem un iemācies tos kā gatavus teicienus."
+    },
+    {
+     "t": "text",
+     "s": "Pagātnē tos lieto bieži:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me puse*, *se puso*",
+       "es kļuvu, viņš kļuva",
+       "ponerse"
+      ],
+      [
+       "*me quedé*, *se quedó*",
+       "es paliku, viņš palika",
+       "quedarse"
+      ],
+      [
+       "*me hice*, *se hizo*",
+       "es kļuvu, viņš kļuva",
+       "hacerse"
+      ],
+      [
+       "*me volví*, *se volvió*",
+       "es kļuvu, viņš kļuva",
+       "volverse"
+      ],
+      [
+       "*me convertí*, *se convirtió*",
+       "es pārvērtos, viņš pārvērtās",
+       "convertirse"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "nervioso, nerviosa",
+       "nervozs, nervoza"
+      ],
+      [
+       "triste",
+       "bēdīgs, bēdīga"
+      ],
+      [
+       "solo, sola",
+       "viens, viena"
+      ],
+      [
+       "callado, callada",
+       "kluss, klusa"
+      ],
+      [
+       "ciego, ciega",
+       "akls, akla"
+      ],
+      [
+       "rico, rica",
+       "bagāts, bagāta"
+      ],
+      [
+       "famoso, famosa",
+       "slavens, slavena"
+      ],
+      [
+       "loco, loca",
+       "traks, traka"
+      ],
+      [
+       "tranquilo, tranquila",
+       "mierīgs, mierīga"
+      ],
+      [
+       "vacío, vacía",
+       "tukšs, tukša"
+      ],
+      [
+       "el accidente",
+       "negadījums"
+      ],
+      [
+       "el hielo",
+       "ledus"
+      ],
+      [
+       "el hotel",
+       "viesnīca"
+      ],
+      [
+       "el pintor",
+       "gleznotājs"
+      ],
+      [
+       "el otoño",
+       "rudens"
+      ],
+      [
+       "con los años",
+       "ar gadiem"
+      ],
+      [
+       "ayer",
+       "vakar"
+      ],
+      [
+       "siempre",
+       "vienmēr"
+      ],
+      [
+       "tarde",
+       "vēls, vēlu"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ponerse* — uz kādu laiku",
+   "b": [
+    {
+     "t": "text",
+     "s": "Aiz *ponerse* liek īpašības vārdu. Tas saskaņojas ar cilvēku: *se puso nervioso*, *se puso nerviosa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Elena se puso muy nerviosa.",
+       "Elena kļuva ļoti nervoza."
+      ],
+      [
+       "Luis se ha puesto rojo.",
+       "Luiss ir nosarcis. (burtiski: kļuvis sarkans)"
+      ],
+      [
+       "El niño se puso enfermo.",
+       "Bērns saslima."
+      ],
+      [
+       "En otoño siempre me pongo triste.",
+       "Rudenī es vienmēr kļūstu bēdīgs."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*quedarse* — pēc kāda notikuma",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kaut kas ir noticis, un cilvēks vai lieta paliek tādā stāvoklī. Latviski te bieži der „palikt”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El abuelo se quedó solo.",
+       "Vectēvs palika viens."
+      ],
+      [
+       "La niña se quedó callada.",
+       "Meitene apklusa."
+      ],
+      [
+       "La casa se ha quedado vacía.",
+       "Māja ir palikusi tukša."
+      ],
+      [
+       "Después del accidente, Mario se quedó ciego.",
+       "Pēc negadījuma Mario kļuva akls."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hacerse* — pamazām vai paša spēkiem",
+   "b": [
+    {
+     "t": "text",
+     "s": "Der lietvārds vai īpašības vārds. Pirms profesijas artikulu parasti neliek."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano se hizo médico.",
+       "Mans brālis kļuva par ārstu."
+      ],
+      [
+       "El jardinero se hizo rico.",
+       "Dārznieks kļuva bagāts."
+      ],
+      [
+       "Ana y Luis se hicieron amigos.",
+       "Ana un Luiss kļuva par draugiem."
+      ],
+      [
+       "Se hace tarde.",
+       "Kļūst vēls."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*volverse* un *convertirse en*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*volverse* bieži saka par raksturu: cilvēks kļūst citāds, nekā bija."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mario se ha vuelto muy perezoso.",
+       "Mario ir kļuvis ļoti slinks."
+      ],
+      [
+       "El molinero se volvió loco.",
+       "Dzirnavnieks sajuka prātā."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Aiz *convertirse* vajag *en* un lietvārdu. Te kāds vai kaut kas kļūst par ko citu."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El agua se convirtió en hielo.",
+       "Ūdens pārvērtās ledū."
+      ],
+      [
+       "La casa vieja se ha convertido en un hotel.",
+       "Vecā māja ir kļuvusi par viesnīcu."
+      ],
+      [
+       "Goya se convirtió en un pintor famoso.",
+       "Goija kļuva par slavenu gleznotāju."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Es gribu kļūt par ārstu” visvienkāršāk ir *Quiero ser médico.*"
+    },
+    {
+     "t": "text",
+     "s": "Dažreiz „kļūt” vietā ir atsevišķs vārds, tāpat kā latviski: *cansarse* — nogurt, *enfadarse* — sadusmoties."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Marija kļuva ļoti bēdīga.",
+       "María se puso muy triste."
+      ],
+      [
+       "Vakar Luiss saslima.",
+       "Ayer Luis se puso enfermo."
+      ],
+      [
+       "Vecmāmiņa palika viena.",
+       "La abuela se quedó sola."
+      ],
+      [
+       "Mans brālēns kļuva par galdnieku.",
+       "Mi primo se hizo carpintero."
+      ],
+      [
+       "Viņi kļuva bagāti.",
+       "Se hicieron ricos."
+      ],
+      [
+       "Ar gadiem tante kļuva mierīgāka. (mainījās raksturs)",
+       "Con los años, la tía se volvió más tranquila."
+      ],
+      [
+       "Šķūnis ir kļuvis par skolu.",
+       "El granero se ha convertido en una escuela."
+      ],
+      [
+       "Es gribu kļūt par skolotāju. (visvienkāršāk)",
+       "Quiero ser profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc lapas „Pagātne”"
+}

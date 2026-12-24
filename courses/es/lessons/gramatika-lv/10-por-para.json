@@ -1,0 +1,278 @@
+{
+ "id": "pagePorPara",
+ "title": "Por un para",
+ "subtitle": "por ti, para ti",
+ "intro": "*para* rāda, kam vai kādam mērķim kaut kas ir domāts. *por* rāda iemeslu, cenu vai ceļu.",
+ "sections": [
+  {
+   "title": "Galvenā atšķirība",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*para*",
+       "kam? kādam mērķim?",
+       "mērķis, saņēmējs, termiņš"
+      ],
+      [
+       "*por*",
+       "kāpēc? par cik? pa kurieni?",
+       "iemesls, cena, ceļš"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El regalo es para Ana.",
+       "Dāvana ir Anai."
+      ],
+      [
+       "Lo hago por Ana.",
+       "Es to daru Anas dēļ."
+      ],
+      [
+       "Paseamos por el bosque.",
+       "Mēs pastaigājamies pa mežu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el regalo",
+       "dāvana"
+      ],
+      [
+       "pasear",
+       "pastaigāties"
+      ],
+      [
+       "el español",
+       "spāņu valoda"
+      ],
+      [
+       "la tarea",
+       "uzdevums, mājasdarbs"
+      ],
+      [
+       "la lluvia",
+       "lietus"
+      ],
+      [
+       "la ayuda",
+       "palīdzība"
+      ],
+      [
+       "el euro",
+       "eiro"
+      ],
+      [
+       "el teléfono",
+       "tālrunis"
+      ],
+      [
+       "mi",
+       "mans, mana"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* — kam un kādam mērķim",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Compro flores para mi madre.",
+       "Es pērku puķes savai mātei. (saņēmējs)"
+      ],
+      [
+       "Ana estudia español para trabajar en España.",
+       "Ana mācās spāņu valodu, lai strādātu Spānijā. (mērķis)"
+      ],
+      [
+       "El vaso es para el agua.",
+       "Glāze ir ūdenim. (kam tā paredzēta)"
+      ],
+      [
+       "La tarea es para el lunes.",
+       "Uzdevums ir uz pirmdienu. (termiņš)"
+      ],
+      [
+       "Para mí, es el mejor libro.",
+       "Manuprāt, tā ir vislabākā grāmata. (viedoklis)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ja abas darbības dara viens un tas pats cilvēks, aiz *para* darbības vārds stāv pamatformā: *para trabajar* — lai strādātu."
+    }
+   ]
+  },
+  {
+   "title": "*por* — iemesls, cena, ceļš",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salimos por la lluvia.",
+       "Mēs neejam ārā lietus dēļ. (iemesls)"
+      ],
+      [
+       "Gracias por la ayuda.",
+       "Paldies par palīdzību. (par ko pateicas)"
+      ],
+      [
+       "Compro el libro por diez euros.",
+       "Es pērku grāmatu par desmit eiro. (cena)"
+      ],
+      [
+       "El gato entra por la ventana.",
+       "Kaķis ienāk pa logu. (ceļš)"
+      ],
+      [
+       "Hablo con la abuela por teléfono.",
+       "Es runāju ar vecmāmiņu pa tālruni. (saziņas veids)"
+      ],
+      [
+       "Luis está enfermo y hoy trabajo por él.",
+       "Luiss ir slims, un šodien es strādāju viņa vietā. (kāda vietā)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Gatavi izteicieni ar *por*:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "por eso",
+       "tāpēc"
+      ],
+      [
+       "por favor",
+       "lūdzu"
+      ],
+      [
+       "por ejemplo",
+       "piemēram"
+      ],
+      [
+       "por fin",
+       "beidzot"
+      ],
+      [
+       "por la mañana",
+       "no rīta"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Viens vārds maina nozīmi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Šajos pāros atšķiras tikai *por* un *para*, bet nozīme ir cita."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué estudias?",
+       "Kāpēc tu mācies? (iemesls)"
+      ],
+      [
+       "¿Para qué estudias?",
+       "Kādam mērķim tu mācies?"
+      ],
+      [
+       "Lo hago por ti.",
+       "Es to daru tevis dēļ."
+      ],
+      [
+       "Lo hago para ti.",
+       "Es to daru tev. (tu to saņemsi)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "Latviešu „par” ne vienmēr ir *por*. Kad runā par kādu tēmu, saka *hablar de*: *Hablamos de la casa.* — Mēs runājam par māju."
+    },
+    {
+     "t": "text",
+     "s": "„Lai strādātu” ir *para trabajar*, nevis *por trabajar*."
+    },
+    {
+     "t": "text",
+     "s": "*porque* (jo) raksta kopā, bet jautājumu *¿por qué?* (kāpēc?) — divos vārdos un ar uzsvara zīmi."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vēstule ir domāta vectēvam.",
+       "La carta es para el abuelo."
+      ],
+      [
+       "Es pērku ābolus par diviem eiro.",
+       "Compro manzanas por dos euros."
+      ],
+      [
+       "Paldies par grāmatu.",
+       "Gracias por el libro."
+      ],
+      [
+       "Suns iziet pa durvīm.",
+       "El perro sale por la puerta."
+      ],
+      [
+       "Luiss strādā, lai nopirktu mašīnu.",
+       "Luis trabaja para comprar un coche."
+      ],
+      [
+       "Es to daru bērnu dēļ.",
+       "Lo hago por los niños."
+      ],
+      [
+       "Es esmu slims, tāpēc šodien nestrādāju.",
+       "Estoy enfermo, por eso hoy no trabajo."
+      ],
+      [
+       "Šī soma ir domāta tev.",
+       "Esta mochila es para ti."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 21. lekcijas"
+}

@@ -1,0 +1,382 @@
+{
+ "id": "pageTransport",
+ "title": "Transports un vieta",
+ "subtitle": "en coche, en casa de Ana, lejos de",
+ "intro": "Braukt ar mašīnu, būt pie Anas, dzīvot tālu no pilsētas: šeit spāņu prievārds bieži ir cits nekā latviski.",
+ "sections": [
+  {
+   "title": "Ar ko, pie kā, cik tālu",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Voy a la escuela en autobús.",
+       "Es braucu uz skolu ar autobusu."
+      ],
+      [
+       "Estoy en casa de Ana.",
+       "Es esmu pie Anas mājās."
+      ],
+      [
+       "La escuela está lejos del río.",
+       "Skola ir tālu no upes."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el autobús",
+       "autobuss"
+      ],
+      [
+       "el tren",
+       "vilciens"
+      ],
+      [
+       "el avión",
+       "lidmašīna"
+      ],
+      [
+       "la bicicleta, la bici",
+       "velosipēds, ritenis"
+      ],
+      [
+       "el trabajo",
+       "darbs"
+      ],
+      [
+       "la estación",
+       "stacija"
+      ],
+      [
+       "el hotel",
+       "viesnīca"
+      ],
+      [
+       "la tienda",
+       "veikals"
+      ],
+      [
+       "viajar",
+       "ceļot"
+      ],
+      [
+       "dormir",
+       "gulēt",
+       "*duermo*, *duerme*"
+      ],
+      [
+       "el médico",
+       "ārsts"
+      ],
+      [
+       "mañana",
+       "rīt"
+      ],
+      [
+       "mi",
+       "mans, mana"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ar ko brauc? — *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en coche*",
+       "ar mašīnu"
+      ],
+      [
+       "*en autobús*",
+       "ar autobusu"
+      ],
+      [
+       "*en tren*",
+       "ar vilcienu"
+      ],
+      [
+       "*en avión*",
+       "ar lidmašīnu"
+      ],
+      [
+       "*en bici*",
+       "ar velosipēdu"
+      ],
+      [
+       "*a pie*",
+       "kājām"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Transportu parasti nosauc ar *en* un bez artikula. *ir* nozīmē gan „iet”, gan „braukt”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis va al trabajo en bici.",
+       "Luiss brauc uz darbu ar velosipēdu."
+      ],
+      [
+       "Viajamos a España en avión.",
+       "Mēs ceļojam uz Spāniju ar lidmašīnu."
+      ],
+      [
+       "Los niños van a la escuela a pie.",
+       "Bērni iet uz skolu kājām."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ja runa ir par noteiktu mašīnu, artikulu lieto: *en el coche de Ana* — ar Anas mašīnu."
+    },
+    {
+     "t": "text",
+     "s": "„Iekāpt” ir *subir a*, „izkāpt” — *bajar de*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Subimos al tren.",
+       "Mēs iekāpjam vilcienā."
+      ],
+      [
+       "Bajo del autobús.",
+       "Es izkāpju no autobusa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pie kāda mājās",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en casa* — *en casa de Ana*",
+       "mājās — pie Anas",
+       "kur?"
+      ],
+      [
+       "*a casa* — *a casa de Ana*",
+       "uz mājām — pie Anas",
+       "kurp?"
+      ],
+      [
+       "*de casa* — *de casa de Ana*",
+       "no mājām — no Anas",
+       "no kurienes?"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy comemos en casa de la abuela.",
+       "Šodien mēs ēdam pie vecmāmiņas."
+      ],
+      [
+       "Voy a casa de Luis.",
+       "Es eju pie Luisa."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pie ārsta iet bez vārda *casa*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana voy al médico.",
+       "Rīt es eju pie ārsta."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tuvu, tālu, pretī",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cerca de*",
+       "tuvu (kam), netālu no"
+      ],
+      [
+       "*lejos de*",
+       "tālu no"
+      ],
+      [
+       "*enfrente de*",
+       "pretī (kam)"
+      ],
+      [
+       "*dentro de*",
+       "iekšā (kur)"
+      ],
+      [
+       "*fuera de*",
+       "ārpus (kā)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Vivo cerca de la estación.",
+       "Es dzīvoju netālu no stacijas."
+      ],
+      [
+       "La tienda está enfrente del hotel.",
+       "Veikals ir pretī viesnīcai."
+      ],
+      [
+       "El perro duerme fuera de la casa.",
+       "Suns guļ ārpus mājas."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ja vietu nenosauc, *de* nav vajadzīgs: *Vivo cerca.* — Es dzīvoju tuvu."
+    }
+   ]
+  },
+  {
+   "title": "*aquí*, *ahí*, *allí*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*aquí*",
+       "šeit",
+       "pie manis"
+      ],
+      [
+       "*ahí*",
+       "tur",
+       "pie tevis vai netālu"
+      ],
+      [
+       "*allí*",
+       "tur",
+       "tālāk no mums abiem"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aquí está mi mochila.",
+       "Šeit ir mana soma."
+      ],
+      [
+       "¿Qué tienes ahí?",
+       "Kas tev tur ir?"
+      ],
+      [
+       "Allí, en la montaña, hay un molino.",
+       "Tur, kalnā, ir dzirnavas."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tāpat ir ar *este*, *ese*, *aquel* (9. lekcija). Sarunā robeža starp *ahí* un *allí* nav stingra."
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*a pie* — *de pie*",
+       "kājām — stāvus"
+      ],
+      [
+       "*ahí* — *hay*",
+       "tur — ir, atrodas"
+      ],
+      [
+       "*a casa* — *a la casa*",
+       "uz mājām — uz (noteiktu) māju"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mēs braucam uz pilsētu ar vilcienu.",
+       "Vamos a la ciudad en tren."
+      ],
+      [
+       "Mēs ejam mājās kājām.",
+       "Vamos a casa a pie."
+      ],
+      [
+       "Šodien es eju pie vecmāmiņas.",
+       "Hoy voy a casa de la abuela."
+      ],
+      [
+       "Bērni spēlējas pie Pablo mājās.",
+       "Los niños juegan en casa de Pablo."
+      ],
+      [
+       "Ana dzīvo tālu no pilsētas.",
+       "Ana vive lejos de la ciudad."
+      ],
+      [
+       "Skola ir netālu no meža.",
+       "La escuela está cerca del bosque."
+      ],
+      [
+       "Viņš iekāpj autobusā.",
+       "Sube al autobús."
+      ],
+      [
+       "Viesnīca ir pretī stacijai.",
+       "El hotel está enfrente de la estación."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 21. lekcijas"
+}

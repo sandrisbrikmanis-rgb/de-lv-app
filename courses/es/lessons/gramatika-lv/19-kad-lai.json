@@ -1,0 +1,343 @@
+{
+ "id": "pageWhenSoThat",
+ "title": "Kad, lai, pirms",
+ "subtitle": "cuando, para que, antes de que",
+ "intro": "Vēlējuma formu lieto arī pēc „kad”, ja runa ir par nākotni, un pēc „lai” un „pirms”, ja otru darbību dara kāds cits.",
+ "sections": [
+  {
+   "title": "Īss pārskats",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cuando*",
+       "kad",
+       "vēlējuma forma, ja tas vēl tikai notiks"
+      ],
+      [
+       "*para que*",
+       "lai",
+       "vēlējuma forma"
+      ],
+      [
+       "*antes de que*",
+       "pirms",
+       "vēlējuma forma"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando llegues a casa, llámame.",
+       "Kad atnāksi mājās, piezvani man."
+      ],
+      [
+       "Hablo despacio para que me entiendas.",
+       "Es runāju lēni, lai tu mani saprastu."
+      ],
+      [
+       "Vamos a casa antes de que llueva.",
+       "Ejam mājās, pirms sāk līt."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cuando",
+       "kad"
+      ],
+      [
+       "para que",
+       "lai"
+      ],
+      [
+       "antes de",
+       "pirms"
+      ],
+      [
+       "hasta que",
+       "kamēr, līdz"
+      ],
+      [
+       "en cuanto",
+       "tiklīdz"
+      ],
+      [
+       "el tiempo",
+       "laiks"
+      ],
+      [
+       "llámame",
+       "piezvani man"
+      ],
+      [
+       "entender",
+       "saprast"
+      ],
+      [
+       "llover",
+       "līt"
+      ],
+      [
+       "lavarse",
+       "mazgāties"
+      ],
+      [
+       "esperar",
+       "gaidīt"
+      ],
+      [
+       "encender la lámpara",
+       "ieslēgt lampu"
+      ],
+      [
+       "mañana",
+       "rīt"
+      ],
+      [
+       "empezar",
+       "sākt"
+      ],
+      [
+       "terminar",
+       "pabeigt"
+      ],
+      [
+       "vámonos",
+       "ejam (projām)"
+      ],
+      [
+       "escríbeme",
+       "uzraksti man"
+      ],
+      [
+       "la música",
+       "mūzika"
+      ],
+      [
+       "ir a dormir",
+       "iet gulēt"
+      ],
+      [
+       "oír → oiga",
+       "dzirdēt"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Formas, kas te noder",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*llegar*",
+      "*volver*",
+      "*poder*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "tú",
+       "llegues",
+       "vuelvas",
+       "puedas"
+      ],
+      [
+       "él / ella",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "nosotros",
+       "lleguemos",
+       "volvamos",
+       "podamos"
+      ],
+      [
+       "vosotros",
+       "lleguéis",
+       "volváis",
+       "podáis"
+      ],
+      [
+       "ellos / ellas",
+       "lleguen",
+       "vuelvan",
+       "puedan"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pārējās formas ir lapā „Es gribu, lai tu…”."
+    }
+   ]
+  },
+  {
+   "title": "*cuando* — kad",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ja kaut kas notiek parasti vai katru reizi, pēc *cuando* lieto parasto tagadni. Ja tas vēl tikai notiks, lieto vēlējuma formu. Latviski tad parasti ir nākotne: „kad atnākšu”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando tengo tiempo, leo.",
+       "Kad man ir laiks, es lasu."
+      ],
+      [
+       "Cuando tenga tiempo, te ayudo.",
+       "Kad man būs laiks, es tev palīdzēšu."
+      ],
+      [
+       "Cuando vuelva Pablo, comemos.",
+       "Kad Pablo atgriezīsies, mēs ēdīsim."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tāpat lieto *en cuanto* (tiklīdz) un *hasta que* (kamēr, līdz)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En cuanto llegue Ana, empezamos.",
+       "Tiklīdz atnāks Ana, mēs sāksim."
+      ],
+      [
+       "Espera aquí hasta que vuelva.",
+       "Gaidi šeit, līdz es atgriezīšos."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jautājumā *¿cuándo?* ir ar zīmi, un aiz tā šo formu nelieto: *¿Cuándo vienes?* — Kad tu nāksi?"
+    }
+   ]
+  },
+  {
+   "title": "*para que* — lai",
+   "b": [
+    {
+     "t": "text",
+     "s": "Viens cilvēks kaut ko dara, lai cits varētu darīt ko citu. Ja abas darbības dara viens cilvēks, pietiek ar *para* + pamatformu."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Enciendo la lámpara para que puedas leer.",
+       "Es ieslēdzu lampu, lai tu varētu lasīt."
+      ],
+      [
+       "Enciendo la lámpara para leer.",
+       "Es ieslēdzu lampu, lai lasītu."
+      ],
+      [
+       "Abro la puerta para que salga el gato.",
+       "Es atveru durvis, lai kaķis izietu ārā."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*antes de que* — pirms",
+   "b": [
+    {
+     "t": "text",
+     "s": "Arī šeit: cits darītājs — *antes de que* + vēlējuma forma, tas pats darītājs — *antes de* + pamatforma."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cierra la ventana antes de que entre el gato.",
+       "Aizver logu, pirms ienāk kaķis."
+      ],
+      [
+       "Limpiamos la cocina antes de que vuelva mamá.",
+       "Mēs iztīrīsim virtuvi, pirms atgriezīsies mamma."
+      ],
+      [
+       "Me lavo las manos antes de comer.",
+       "Es mazgāju rokas pirms ēšanas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "*cuando* un *si* atšķiras: pēc *si* (ja) paliek parastā tagadne. *Si tengo tiempo, te ayudo.* — Ja man būs laiks, es tev palīdzēšu. *Cuando tenga tiempo, te ayudo.* — Kad man būs laiks, es tev palīdzēšu."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kad būsi mājās, uzraksti man.",
+       "Cuando estés en casa, escríbeme."
+      ],
+      [
+       "Kad esmu mājās, es klausos mūziku.",
+       "Cuando estoy en casa, escucho música."
+      ],
+      [
+       "Es tev dodu šo grāmatu, lai tu mācītos.",
+       "Te doy este libro para que estudies."
+      ],
+      [
+       "Ejam, pirms atnāk skolotājs.",
+       "Vámonos antes de que llegue el profesor."
+      ],
+      [
+       "Tiklīdz pabeigšu, es tev piezvanīšu.",
+       "En cuanto termine, te llamo."
+      ],
+      [
+       "Vecmāmiņa runā skaļi, lai vectēvs viņu dzirdētu.",
+       "La abuela habla en voz alta para que el abuelo la oiga."
+      ],
+      [
+       "Es aizveru durvis, pirms eju gulēt.",
+       "Cierro la puerta antes de ir a dormir."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc lapas „Es gribu, lai tu…”"
+}

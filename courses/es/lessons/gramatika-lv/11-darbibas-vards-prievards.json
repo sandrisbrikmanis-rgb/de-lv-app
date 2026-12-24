@@ -1,0 +1,442 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Darbības vārds ar prievārdu",
+ "subtitle": "pensar en, soñar con, hablar de",
+ "intro": "Daudziem darbības vārdiem ir savs prievārds. Tas bieži nesakrīt ar latviešu valodu, tāpēc mācies abus kopā.",
+ "sections": [
+  {
+   "title": "Katram savs prievārds",
+   "b": [
+    {
+     "t": "text",
+     "s": "Latviski visos trīs teikumos ir „par”, bet spāniski katrā ir cits prievārds:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso en ti.",
+       "Es domāju par tevi."
+      ],
+      [
+       "Sueño con una casa grande.",
+       "Es sapņoju par lielu māju."
+      ],
+      [
+       "Hablamos de la escuela.",
+       "Mēs runājam par skolu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Aiz prievārda var būt lietvārds, *mí, ti, él* … vai darbības vārds pamatformā. Jautājumā prievārds stāv pašā sākumā: *¿De qué habláis?* — Par ko jūs runājat?"
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la fiesta",
+       "svētki, ballīte"
+      ],
+      [
+       "el fútbol",
+       "futbols"
+      ],
+      [
+       "el tiempo",
+       "laiks"
+      ],
+      [
+       "la familia",
+       "ģimene"
+      ],
+      [
+       "el juego",
+       "spēle"
+      ],
+      [
+       "el viaje",
+       "ceļojums"
+      ],
+      [
+       "el mar",
+       "jūra"
+      ],
+      [
+       "la música",
+       "mūzika"
+      ],
+      [
+       "llorar",
+       "raudāt"
+      ],
+      [
+       "siempre",
+       "vienmēr"
+      ],
+      [
+       "mi, mis",
+       "mans, mana; mani, manas"
+      ],
+      [
+       "su",
+       "viņa, viņas (kam pieder)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ar *a*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ayudar a*",
+       "palīdzēt (kādam; ko darīt)"
+      ],
+      [
+       "*empezar a*",
+       "sākt (ko darīt)",
+       "*empiezo, empieza*"
+      ],
+      [
+       "*aprender a*",
+       "iemācīties (ko darīt)"
+      ],
+      [
+       "*jugar a*",
+       "spēlēt (kādu spēli)",
+       "*juego, juega*"
+      ],
+      [
+       "*invitar a*",
+       "uzaicināt uz"
+      ],
+      [
+       "*parecerse a*",
+       "būt līdzīgam",
+       "*me parezco, se parece*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a leer.",
+       "Zēns sāk lasīt."
+      ],
+      [
+       "Los niños juegan al fútbol.",
+       "Bērni spēlē futbolu."
+      ],
+      [
+       "Invito a mis amigos a la fiesta.",
+       "Es uzaicinu savus draugus uz ballīti."
+      ],
+      [
+       "Ana se parece a su madre.",
+       "Ana ir līdzīga savai mātei."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ar *de*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hablar de*",
+       "runāt par"
+      ],
+      [
+       "*acordarse de*",
+       "atcerēties",
+       "*me acuerdo, se acuerda*"
+      ],
+      [
+       "*olvidarse de*",
+       "aizmirst"
+      ],
+      [
+       "*depender de*",
+       "būt atkarīgam no"
+      ],
+      [
+       "*reírse de*",
+       "smieties par",
+       "*me río, se ríe*"
+      ],
+      [
+       "*enamorarse de*",
+       "iemīlēties"
+      ],
+      [
+       "*dejar de*",
+       "pārstāt (ko darīt)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me acuerdo de la canción.",
+       "Es neatceros dziesmu."
+      ],
+      [
+       "Depende del tiempo.",
+       "Tas ir atkarīgs no laika."
+      ],
+      [
+       "Luis se ríe del gato.",
+       "Luiss smejas par kaķi."
+      ],
+      [
+       "La niña deja de llorar.",
+       "Meitene pārstāj raudāt."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ar *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*pensar en*",
+       "domāt par",
+       "*pienso, piensa*"
+      ],
+      [
+       "*creer en*",
+       "ticēt (kam)"
+      ],
+      [
+       "*confiar en*",
+       "uzticēties",
+       "*confío, confía*"
+      ],
+      [
+       "*participar en*",
+       "piedalīties"
+      ],
+      [
+       "*fijarse en*",
+       "pievērst uzmanību"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso mucho en mi familia.",
+       "Es daudz domāju par savu ģimeni."
+      ],
+      [
+       "Confío en ti.",
+       "Es tev uzticos."
+      ],
+      [
+       "Los alumnos participan en el juego.",
+       "Skolnieki piedalās spēlē."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ar *con*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*soñar con*",
+       "sapņot par, redzēt sapnī",
+       "*sueño, sueña*"
+      ],
+      [
+       "*casarse con*",
+       "apprecēties ar"
+      ],
+      [
+       "*encontrarse con*",
+       "satikt",
+       "*me encuentro, se encuentra*"
+      ],
+      [
+       "*contar con*",
+       "paļauties uz",
+       "*cuento, cuenta*"
+      ],
+      [
+       "*enfadarse con*",
+       "sadusmoties uz"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sueño con vivir junto al mar.",
+       "Es sapņoju dzīvot pie jūras."
+      ],
+      [
+       "Elena se casa con Pablo.",
+       "Elena apprecas ar Pablo."
+      ],
+      [
+       "Siempre cuento contigo.",
+       "Es vienmēr paļaujos uz tevi."
+      ],
+      [
+       "La madre se enfada con el perro.",
+       "Māte sadusmojas uz suni."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ar *por*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*preocuparse por*",
+       "uztraukties par"
+      ],
+      [
+       "*preguntar por*",
+       "jautāt pēc, apjautāties par"
+      ],
+      [
+       "*interesarse por*",
+       "interesēties par"
+      ],
+      [
+       "*dar las gracias por*",
+       "pateikties par"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La abuela se preocupa por nosotros.",
+       "Vecmāmiņa uztraucas par mums."
+      ],
+      [
+       "Un hombre pregunta por ti.",
+       "Kāds vīrietis jautā pēc tevis."
+      ],
+      [
+       "María se interesa por la música.",
+       "Marija interesējas par mūziku."
+      ],
+      [
+       "Te doy las gracias por la carta.",
+       "Es tev pateicos par vēstuli."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "Prievārds var mainīt darbības vārda nozīmi:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "contar — *contar con*",
+       "skaitīt, stāstīt — paļauties uz"
+      ],
+      [
+       "dejar — *dejar de*",
+       "nolikt, atstāt — pārstāt"
+      ],
+      [
+       "preguntar a — *preguntar por*",
+       "jautāt kādam — jautāt pēc kāda"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dažreiz prievārds ir latviski, bet spāniski tā nav: *mirar el árbol* — skatīties uz koku."
+    },
+    {
+     "t": "text",
+     "s": "*acordarse de* un *recordar* abi nozīmē „atcerēties”, bet aiz *recordar* prievārda nav: *Recuerdo la canción.* — Es atceros dziesmu."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Par ko tu sapņo?",
+       "¿Con qué sueñas?"
+      ],
+      [
+       "Mēs domājam par ceļojumu.",
+       "Pensamos en el viaje."
+      ],
+      [
+       "Zēns ir līdzīgs savam tēvam.",
+       "El niño se parece a su padre."
+      ],
+      [
+       "Mēs sākam strādāt.",
+       "Empezamos a trabajar."
+      ],
+      [
+       "Vai tu atceries mani?",
+       "¿Te acuerdas de mí?"
+      ],
+      [
+       "Viņi runā par grāmatu.",
+       "Hablan del libro."
+      ],
+      [
+       "Skolotāja uztraucas par skolniekiem.",
+       "La profesora se preocupa por los alumnos."
+      ],
+      [
+       "Ana apprecas ar Luisu.",
+       "Ana se casa con Luis."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 21. lekcijas"
+}

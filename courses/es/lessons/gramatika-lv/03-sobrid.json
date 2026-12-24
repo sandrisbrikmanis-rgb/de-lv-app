@@ -1,0 +1,333 @@
+{
+ "id": "pageNow",
+ "title": "Kas notiek tieši šobrīd",
+ "subtitle": "estoy cantando",
+ "intro": "Latviski „es dziedu” var nozīmēt gan „tieši tagad”, gan „vispār”. Spāniski ir īpaša forma tam, kas notiek šajā brīdī.",
+ "sections": [
+  {
+   "title": "*estoy cantando* — es tieši tagad dziedu",
+   "b": [
+    {
+     "t": "text",
+     "s": "*estar* + forma ar *-ndo* rāda, ka darbība šobrīd ir pusceļā: tā ir sākusies un vēl nav beigusies."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué estás haciendo?",
+       "Ko tu (šobrīd) dari?"
+      ],
+      [
+       "Estoy escribiendo una carta.",
+       "Es rakstu vēstuli."
+      ],
+      [
+       "Los niños están jugando en el jardín.",
+       "Bērni spēlējas dārzā."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ahora",
+       "tagad"
+      ],
+      [
+       "ahora mismo",
+       "tieši tagad"
+      ],
+      [
+       "todavía",
+       "vēl, joprojām"
+      ],
+      [
+       "el bebé",
+       "mazulis"
+      ],
+      [
+       "las gafas",
+       "brilles"
+      ],
+      [
+       "la cena",
+       "vakariņas"
+      ],
+      [
+       "dormir",
+       "gulēt"
+      ],
+      [
+       "llorar",
+       "raudāt"
+      ],
+      [
+       "llover",
+       "līt"
+      ],
+      [
+       "cocinar",
+       "gatavot ēst"
+      ],
+      [
+       "buscar",
+       "meklēt"
+      ],
+      [
+       "esperar",
+       "gaidīt"
+      ],
+      [
+       "mis",
+       "mani, manas; savi, savas"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kā to veido?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ņem *estar* tagadnē un pieliec otro vārdu: *-ar* → *-ando*, *-er* un *-ir* → *-iendo*. Otrais vārds nemainās ne pēc personas, ne pēc dzimtes."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*estar*",
+      "*cantar*",
+      "*comer*",
+      "*escribir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estoy",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "tú",
+       "estás",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "él / ella",
+       "está",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "nosotros",
+       "estamos",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "vosotros",
+       "estáis",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "ellos / ellas",
+       "están",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dažiem vārdiem mainās patskanis: e → i, o → u. Ja *-iendo* nonāktu aiz patskaņa, raksta *-yendo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dormir → *durmiendo*",
+       "guļ"
+      ],
+      [
+       "decir → *diciendo*",
+       "saka"
+      ],
+      [
+       "venir → *viniendo*",
+       "nāk"
+      ],
+      [
+       "seguir → *siguiendo*",
+       "seko"
+      ],
+      [
+       "leer → *leyendo*",
+       "lasa"
+      ],
+      [
+       "oír → *oyendo*",
+       "dzird"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé está durmiendo.",
+       "Mazulis guļ."
+      ],
+      [
+       "¿Qué estás leyendo?",
+       "Ko tu lasi?"
+      ],
+      [
+       "Está lloviendo.",
+       "Līst."
+      ],
+      [
+       "Ana no está trabajando ahora.",
+       "Ana tagad nestrādā."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* stāv pirms *estar*. Vārdus *me, te, lo, se* liek pirms *estar* vai pievieno beigās; tad raksta uzsvara zīmi: *Lo estoy buscando* vai *Estoy buscándolo* — es to meklēju."
+    }
+   ]
+  },
+  {
+   "title": "*canta* vai *está cantando*?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis trabaja en una escuela.",
+       "Luiss strādā skolā. (vispār, tas ir viņa darbs)"
+      ],
+      [
+       "Luis está trabajando.",
+       "Luiss strādā. (tieši tagad)"
+      ],
+      [
+       "Elena canta muy bien.",
+       "Elena ļoti labi dzied. (vispār)"
+      ],
+      [
+       "Elena está cantando en la cocina.",
+       "Elena dzied virtuvē. (tieši tagad)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Arī parasto tagadni var lietot par šo brīdi: *¿Qué haces?* — Ko tu dari? Forma ar *-ndo* šo brīdi uzsver."
+    }
+   ]
+  },
+  {
+   "title": "Joprojām darīt: *seguir* + *-ndo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*seguir* zini kā „sekot”. Kopā ar *-ndo* tas nozīmē „turpināt, joprojām darīt”. Tāpat lieto *continuar*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño sigue llorando.",
+       "Bērns joprojām raud."
+      ],
+      [
+       "Sigo viviendo en Riga.",
+       "Es joprojām dzīvoju Rīgā."
+      ],
+      [
+       "El bebé todavía está durmiendo.",
+       "Mazulis vēl guļ."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Sēdēt” un „stāvēt” spāniski nav forma ar *-ndo*: *está sentado* — viņš sēž, *está de pie* — viņš stāv."
+    },
+    {
+     "t": "text",
+     "s": "Ar *ser, estar, tener, querer* un *poder* šobrīd notiekošo parasti saka vienkāršā tagadnē: *Ahora tengo tiempo.* — Tagad man ir laiks. Tāpat *ir* un *venir*: *¿Adónde vas?* — Kurp tu ej?"
+    },
+    {
+     "t": "text",
+     "s": "Par nākotnes plāniem šo formu nelieto, lai gan angliski tā dara. „Rīt es strādāju” ir *Mañana trabajo*."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vectēvs tieši tagad guļ.",
+       "El abuelo está durmiendo ahora mismo."
+      ],
+      [
+       "Mēs gatavojam vakariņas. (šobrīd)",
+       "Estamos cocinando la cena."
+      ],
+      [
+       "Ar ko tu runā? (šobrīd)",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "Marija lasa grāmatu. (šobrīd)",
+       "María está leyendo un libro."
+      ],
+      [
+       "Es meklēju savas brilles. (šobrīd)",
+       "Estoy buscando mis gafas."
+      ],
+      [
+       "Joprojām līst. (ar *seguir*)",
+       "Sigue lloviendo."
+      ],
+      [
+       "Viņi sēž dārzā.",
+       "Están sentados en el jardín."
+      ],
+      [
+       "Es tevi gaidu. (šobrīd)",
+       "Te estoy esperando."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 19. lekcijas"
+}

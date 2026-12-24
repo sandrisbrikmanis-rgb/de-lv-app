@@ -1,0 +1,348 @@
+{
+ "id": "pageNegation",
+ "title": "Neviens, nekas, nekad, arī ne",
+ "subtitle": "nadie, nada, nunca, tampoco",
+ "intro": "Spāniski, tāpat kā latviski, vienā teikumā var būt divi noliegumi. Atšķiras tikai tas, kad vajadzīgs vārds „no”.",
+ "sections": [
+  {
+   "title": "Galvenie vārdi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nadie*",
+       "neviens",
+       "par cilvēkiem"
+      ],
+      [
+       "*nada*",
+       "nekas, neko",
+       "par lietām"
+      ],
+      [
+       "*nunca*",
+       "nekad"
+      ],
+      [
+       "*ninguno, ninguna*",
+       "neviens, neviena",
+       "no noteiktas grupas"
+      ],
+      [
+       "*tampoco*",
+       "arī ne"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No hay nadie en casa.",
+       "Mājās neviena nav."
+      ],
+      [
+       "No quiero nada.",
+       "Es neko negribu."
+      ],
+      [
+       "Luis no canta nunca.",
+       "Luiss nekad nedzied."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguien",
+       "kāds"
+      ],
+      [
+       "algo",
+       "kaut kas, kaut ko"
+      ],
+      [
+       "también",
+       "arī"
+      ],
+      [
+       "todavía",
+       "vēl"
+      ],
+      [
+       "ya no",
+       "vairs ne"
+      ],
+      [
+       "todavía no",
+       "vēl ne"
+      ],
+      [
+       "la carne",
+       "gaļa"
+      ],
+      [
+       "el tiempo",
+       "laiks"
+      ],
+      [
+       "la verdad",
+       "patiesība"
+      ],
+      [
+       "saber (yo sé)",
+       "zināt (es zinu)"
+      ],
+      [
+       "conocer (yo conozco)",
+       "pazīt (es pazīstu)"
+      ],
+      [
+       "mis",
+       "mani, manas"
+      ],
+      [
+       "fumar",
+       "smēķēt"
+      ],
+      [
+       "dormir",
+       "gulēt"
+      ],
+      [
+       "el bebé",
+       "mazulis"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kad vajag *no*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ja *nadie, nada, nunca, ninguno* vai *tampoco* stāv aiz darbības vārda, pirms darbības vārda vajag *no*. Ja tie stāv pirms darbības vārda, *no* neliek."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*No viene nadie.*",
+       "Neviens nenāk.",
+       "*no* + darbības vārds + *nadie*"
+      ],
+      [
+       "*Nadie viene.*",
+       "Neviens nenāk.",
+       "*nadie* + darbības vārds, bez *no*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Nunca como carne.",
+       "Es nekad neēdu gaļu."
+      ],
+      [
+       "No como carne nunca.",
+       "Es nekad neēdu gaļu."
+      ],
+      [
+       "Nadie sabe la verdad.",
+       "Neviens nezina patiesību."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* kā papildinātājs („neko”) parasti stāv aiz darbības vārda: *No veo nada.* — Es neko neredzu."
+    },
+    {
+     "t": "text",
+     "s": "Vienā teikumā var būt arī vairāki šādi vārdi: *Nunca dice nada.* — Viņš nekad neko nesaka."
+    }
+   ]
+  },
+  {
+   "title": "*nadie, nada, ninguno*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ja „nevienu” vai „nevienam” ir papildinātājs, pirms *nadie* liek *a*, tāpat kā pirms citiem cilvēkiem."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No conozco a nadie aquí.",
+       "Es šeit nevienu nepazīstu."
+      ],
+      [
+       "No le digo nada a nadie.",
+       "Es nevienam neko nesaku."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*ninguno, ninguna* saka, ja runa ir par noteiktu grupu: neviens no tiem. Pirms vīriešu dzimtes lietvārda ir *ningún* (11. lekcija)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ninguno de mis amigos fuma.",
+       "Neviens no maniem draugiem nesmēķē."
+      ],
+      [
+       "No conozco a ninguna de estas mujeres.",
+       "Es nepazīstu nevienu no šīm sievietēm."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* var nozīmēt arī „nemaz”: *No me gusta nada.* — Man tas nemaz nepatīk."
+    }
+   ]
+  },
+  {
+   "title": "*también* un *tampoco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*también* — arī (jā), *tampoco* — arī ne. *también no* šādā nozīmē nesaka."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo tiempo. — Yo tampoco.",
+       "Man nav laika. — Man arī ne."
+      ],
+      [
+       "Pablo no viene y Ana tampoco.",
+       "Pablo nenāk, un Ana arī ne."
+      ],
+      [
+       "Yo tampoco lo sé.",
+       "Arī es to nezinu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Uz teikumu ar *me gusta* atbild *a mí también* vai *a mí tampoco*, nevis *yo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me gusta esta sopa. — A mí tampoco.",
+       "Man negaršo šī zupa. — Man arī ne."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*todavía no* un *ya no*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*todavía no*",
+       "vēl ne",
+       "tas vēl nav sācies vai noticis"
+      ],
+      [
+       "*ya no*",
+       "vairs ne",
+       "agrāk bija, tagad nav"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé todavía no habla.",
+       "Mazulis vēl nerunā."
+      ],
+      [
+       "El abuelo ya no trabaja.",
+       "Vectēvs vairs nestrādā."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "Latviski saka „neviens nenāk”, bet spāniski *Nadie no viene* šajā nozīmē ir kļūda. Pareizi: *Nadie viene* vai *No viene nadie*."
+    },
+    {
+     "t": "text",
+     "s": "Noliegtā teikumā „kāds” un „kaut kas” pārvēršas: *alguien* → *nadie*, *algo* → *nada*. *¿Ves algo? — No, no veo nada.* — Vai tu kaut ko redzi? — Nē, es neko neredzu."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Pagalmā neviena nav.",
+       "No hay nadie en el patio."
+      ],
+      [
+       "Viņa nekad nesmēķē. (sāc ar *nunca*)",
+       "Nunca fuma."
+      ],
+      [
+       "Es šodien neko nedaru.",
+       "Hoy no hago nada."
+      ],
+      [
+       "Neviens nestrādā. (sāc ar *nadie*)",
+       "Nadie trabaja."
+      ],
+      [
+       "Es nepalīdzu nevienam.",
+       "No ayudo a nadie."
+      ],
+      [
+       "Marija negrib dziedāt. Es arī ne.",
+       "María no quiere cantar. Yo tampoco."
+      ],
+      [
+       "Bērni vēl neguļ.",
+       "Los niños todavía no duermen."
+      ],
+      [
+       "Mēs vairs nedzīvojam šeit.",
+       "Ya no vivimos aquí."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 20. lekcijas"
+}

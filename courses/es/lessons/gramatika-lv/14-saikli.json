@@ -1,0 +1,363 @@
+{
+ "id": "pageConnectors",
+ "title": "Saikļi",
+ "subtitle": "por eso, como, aunque, sino",
+ "intro": "Saikļi savieno vārdus un teikumus. *y*, *o*, *pero* un *porque* tu jau zini. Šeit ir vēl daži, kurus lieto ļoti bieži.",
+ "sections": [
+  {
+   "title": "Īss pārskats",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por eso*",
+       "tāpēc"
+      ],
+      [
+       "*como*",
+       "tā kā",
+       "teikuma sākumā"
+      ],
+      [
+       "*aunque*",
+       "lai gan"
+      ],
+      [
+       "*en cambio*",
+       "turpretim, toties"
+      ],
+      [
+       "*ni… ni*",
+       "ne… ne"
+      ],
+      [
+       "*no…, sino*",
+       "nevis…, bet"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Estoy enfermo, por eso no trabajo.",
+       "Es esmu slims, tāpēc nestrādāju."
+      ],
+      [
+       "Aunque estoy enfermo, trabajo.",
+       "Lai gan esmu slims, es strādāju."
+      ],
+      [
+       "No tengo ni perro ni gato.",
+       "Man nav ne suņa, ne kaķa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hace frío",
+       "ir auksts"
+      ],
+      [
+       "el tiempo",
+       "laiks"
+      ],
+      [
+       "el dinero",
+       "nauda"
+      ],
+      [
+       "caro",
+       "dārgs"
+      ],
+      [
+       "barato",
+       "lēts"
+      ],
+      [
+       "nuevo",
+       "jauns (par lietām)"
+      ],
+      [
+       "cansado",
+       "noguris"
+      ],
+      [
+       "la bici",
+       "velosipēds"
+      ],
+      [
+       "ir en bici",
+       "braukt ar velosipēdu"
+      ],
+      [
+       "el té",
+       "tēja"
+      ],
+      [
+       "el café",
+       "kafija"
+      ],
+      [
+       "beber",
+       "dzert"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Iemesls: *por eso* un *como*",
+   "b": [
+    {
+     "t": "text",
+     "s": "To pašu domu var pateikt trijos veidos. Pēc *por eso* nāk sekas, bet pēc *como* un *porque* — iemesls."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace frío, por eso cierro la ventana.",
+       "Ir auksts, tāpēc es aizveru logu."
+      ],
+      [
+       "Como hace frío, cierro la ventana.",
+       "Tā kā ir auksts, es aizveru logu."
+      ],
+      [
+       "Cierro la ventana porque hace frío.",
+       "Es aizveru logu, jo ir auksts."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ja *como* nozīmē „tā kā”, iemeslu saka vispirms. Ja iemesls ir teikuma beigās, lieto *porque*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Como no tengo coche, voy en bici.",
+       "Tā kā man nav mašīnas, es braucu ar velosipēdu."
+      ],
+      [
+       "Ana quiere avanzar, por eso estudia mucho.",
+       "Ana grib tikt uz priekšu, tāpēc daudz mācās."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*como* bez zīmes ir arī „kā” salīdzinājumā: *tan alto como yo* — tikpat garš kā es. Jautājumā raksta zīmi: *¿Cómo estás?* — Kā tev klājas?"
+    }
+   ]
+  },
+  {
+   "title": "Pretstats: *aunque* un *en cambio*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pēc *aunque* (lai gan) šeit lieto parasto tagadni, jo runa ir par to, kas tiešām tā ir. *aunque* daļa var būt teikuma sākumā vai beigās."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque la casa es pequeña, nos gusta mucho.",
+       "Lai gan māja ir maza, tā mums ļoti patīk."
+      ],
+      [
+       "Luis juega en el patio aunque hace frío.",
+       "Luiss spēlējas pagalmā, lai gan ir auksts."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*aunque* var nozīmēt arī „pat ja”, un tad darbības vārdam bieži ir cita forma. Par to ir lapa „Šaubas, vēlēšanās, jūtas”."
+    },
+    {
+     "t": "text",
+     "s": "*en cambio* rāda pretstatu starp diviem cilvēkiem vai divām lietām. To atdala ar komatiem un bieži liek aiz tā, ko salīdzina."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano es alto; yo, en cambio, soy bajo.",
+       "Mans brālis ir garš, es turpretim esmu maza auguma."
+      ],
+      [
+       "El coche es caro; la bici, en cambio, es barata.",
+       "Mašīna ir dārga, velosipēds turpretim ir lēts."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ni… ni* — ne… ne",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ja *ni… ni* stāv aiz darbības vārda, pirms darbības vārda vajag *no*. Ja teikums sākas ar *ni*, *no* nelieto."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo ni tiempo ni dinero.",
+       "Man nav ne laika, ne naudas."
+      ],
+      [
+       "Hoy no quiero ni leer ni escribir.",
+       "Šodien es negribu ne lasīt, ne rakstīt."
+      ],
+      [
+       "Ni Ana ni Pablo tienen coche.",
+       "Ne Anai, ne Pablo nav mašīnas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sino* vai *pero*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Abus latviski var tulkot ar „bet”. *sino* lieto pēc nolieguma, ja otrā daļa izlabo pirmo: nevis tas, bet cits. *pero* neko neizlabo, tikai kaut ko piebilst."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lápiz no es rojo, sino azul.",
+       "Zīmulis nav sarkans, bet zils."
+      ],
+      [
+       "No es mi hermana, sino mi prima.",
+       "Tā nav mana māsa, bet māsīca."
+      ],
+      [
+       "El lápiz no es nuevo, pero escribe bien.",
+       "Zīmulis nav jauns, bet raksta labi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ja pēc „bet” ir vēl viens darbības vārds ar personas galotni, saka *sino que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo no lee, sino que dibuja.",
+       "Pablo nevis lasa, bet zīmē."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*y* → *e*, *o* → *u*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Divas vienādas skaņas blakus grūti izrunāt. Tāpēc *y* kļūst par *e*, ja nākamais vārds sākas ar skaņu i (*i-* vai *hi-*), bet *o* kļūst par *u*, ja tas sākas ar skaņu o (*o-* vai *ho-*)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "padre *e* hijo",
+       "tēvs un dēls"
+      ],
+      [
+       "Ana *e* Inés",
+       "Ana un Inesa"
+      ],
+      [
+       "siete *u* ocho",
+       "septiņi vai astoņi"
+      ],
+      [
+       "mujer *u* hombre",
+       "sieviete vai vīrietis"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo e Inés cantan juntos.",
+       "Pablo un Inesa dzied kopā."
+      ],
+      [
+       "El niño tiene siete u ocho años.",
+       "Zēnam ir septiņi vai astoņi gadi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pirms *hie-* paliek *y*, jo šis vārds sākas ar skaņu j: *agua y hielo* — ūdens un ledus."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Man nav laika, tāpēc es nespēlēju.",
+       "No tengo tiempo, por eso no juego."
+      ],
+      [
+       "Tā kā esmu noguris, es palieku mājās.",
+       "Como estoy cansado, me quedo en casa."
+      ],
+      [
+       "Lai gan zupa garšo labi, bērns to neēd.",
+       "Aunque la sopa está buena, el niño no la come."
+      ],
+      [
+       "Es nedzeru ne tēju, ne kafiju.",
+       "No bebo ni té ni café."
+      ],
+      [
+       "Tas nav suns, bet vilks.",
+       "No es un perro, sino un lobo."
+      ],
+      [
+       "Ana daudz mācās, Luiss turpretim ir slinks.",
+       "Ana estudia mucho; Luis, en cambio, es perezoso."
+      ],
+      [
+       "Marija un Izabela strādā dārzā.",
+       "María e Isabel trabajan en el jardín."
+      ],
+      [
+       "Māja nav liela, bet ir gaiša.",
+       "La casa no es grande, pero es luminosa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 21. lekcijas"
+}

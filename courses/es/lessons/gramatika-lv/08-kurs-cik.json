@@ -1,0 +1,315 @@
+{
+ "id": "pageWhich",
+ "title": "Kurš un cik",
+ "subtitle": "¿cuál?, ¿qué?, ¡qué…!",
+ "intro": "Ar *¿cuál?* jautā „kurš no tiem?”. Ar *¡qué…!* izsaucas „cik skaisti!”, „cik liels!”.",
+ "sections": [
+  {
+   "title": "Kurš? Kāds? Cik…!",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿cuál?*, *¿cuáles?*",
+       "kurš, kura? kuri, kuras?",
+       "izvēle no vairākiem; lietvārds tūlīt aiz tā parasti nestāv"
+      ],
+      [
+       "*¿qué libro?*",
+       "kura grāmata? kāda grāmata?",
+       "tūlīt aiz *qué* ir lietvārds"
+      ],
+      [
+       "*¡qué grande!*",
+       "cik liels!",
+       "izsauciens"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu mochila?",
+       "Kura ir tava soma?"
+      ],
+      [
+       "¿Qué libro lees?",
+       "Kādu grāmatu tu lasi?"
+      ],
+      [
+       "¡Qué grande es el perro!",
+       "Cik liels ir suns!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tu, tus",
+       "tavs, tava; tavi, tavas"
+      ],
+      [
+       "bonito, bonita",
+       "skaists, skaista"
+      ],
+      [
+       "el nombre",
+       "vārds (cilvēka vārds)"
+      ],
+      [
+       "la dirección",
+       "adrese"
+      ],
+      [
+       "el número de teléfono",
+       "tālruņa numurs"
+      ],
+      [
+       "preferir",
+       "labāk gribēt, dot priekšroku",
+       "*prefiero*, *prefieres*, *prefiere*"
+      ],
+      [
+       "tarde",
+       "vēlu"
+      ],
+      [
+       "el frío",
+       "aukstums"
+      ],
+      [
+       "la suerte",
+       "veiksme"
+      ],
+      [
+       "el zapato",
+       "kurpe"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¿cuál?* — kurš no tiem?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ar *¿cuál?* jautā, ja jāizvēlas no vairākiem. Ja atbildē gaidi vairākus, saki *¿cuáles?*. Vīriešu un sieviešu dzimtē forma ir vienāda."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál quieres, el rojo o el azul?",
+       "Kuru tu gribi — sarkano vai zilo?"
+      ],
+      [
+       "¿Cuál de las casas es más vieja?",
+       "Kura no mājām ir vecāka?"
+      ],
+      [
+       "¿Cuáles son tus zapatos?",
+       "Kuras ir tavas kurpes?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ar *¿cuál es…?* jautā arī pēc vārda, adreses vai numura. Latviski tad parasti sakām „kāds?”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu nombre?",
+       "Kāds ir tavs vārds?"
+      ],
+      [
+       "¿Cuál es tu dirección?",
+       "Kāda ir tava adrese?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ar *¿qué es…?* lūdz paskaidrot, kas tas ir: *¿Qué es un granero?* — Kas ir šķūnis?"
+    }
+   ]
+  },
+  {
+   "title": "Pirms lietvārda — *¿qué?*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ja tūlīt aiz jautājamā vārda ir lietvārds, parasti saka *qué*, arī tad, ja latviski jautā „kurš?”. *qué* nemainās. Prievārds stāv tam priekšā: *¿en qué…?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué color te gusta más?",
+       "Kura krāsa tev patīk visvairāk?"
+      ],
+      [
+       "¿Qué día viene la abuela?",
+       "Kurā dienā nāk vecmāmiņa?"
+      ],
+      [
+       "¿En qué planta vives?",
+       "Kurā stāvā tu dzīvo?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡qué…!* — cik…!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Aiz *qué* liek īpašības vārdu vai tādu vārdu kā *bien* un *tarde*. Tad seko darbības vārds."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué altos son los árboles!",
+       "Cik augsti ir koki!"
+      ],
+      [
+       "¡Qué bien cantas!",
+       "Cik labi tu dziedi!"
+      ],
+      [
+       "¡Qué tarde es!",
+       "Cik ir vēls!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Aiz *qué* var būt arī lietvārds. Ja tam klāt ir īpašības vārds, starp tiem bieži liek *más*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué frío!",
+       "Cik auksti!"
+      ],
+      [
+       "¡Qué suerte tienes!",
+       "Kā tev veicas!"
+      ],
+      [
+       "¡Qué flores más bonitas!",
+       "Cik skaistas puķes!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Gatavi izsaucieni, ko dzirdēsi bieži:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "¡Qué bien!",
+       "Cik labi!"
+      ],
+      [
+       "¡Qué pena!",
+       "Cik žēl!"
+      ],
+      [
+       "¡Qué rico!",
+       "Cik garšīgi!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "Latviešu „cik” spāniski ir divi dažādi vārdi. Ja jautā pēc skaita vai daudzuma, saka *cuánto*, *cuánta*, *cuántos*, *cuántas*. Ja brīnies par īpašību, saka *qué*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuántos años tienes?",
+       "Cik tev gadu?"
+      ],
+      [
+       "¡Qué alto eres!",
+       "Cik tu esi garš!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ja „kurš?” nozīmē „kas?” un runa ir par cilvēku, saka *¿quién?*: *¿Quién canta?* — Kurš dzied?"
+    },
+    {
+     "t": "text",
+     "s": "Jautājumos un izsaucienos *qué*, *cuál* un *cuánto* raksta ar uzsvara zīmi."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kura ir tava māja?",
+       "¿Cuál es tu casa?"
+      ],
+      [
+       "Kuras ir tavas atslēgas?",
+       "¿Cuáles son tus llaves?"
+      ],
+      [
+       "Kādu dziesmu tu dziedi?",
+       "¿Qué canción cantas?"
+      ],
+      [
+       "Kāds ir tavs tālruņa numurs?",
+       "¿Cuál es tu número de teléfono?"
+      ],
+      [
+       "Kuru (suni) tu labāk gribi — lielo vai mazo?",
+       "¿Cuál prefieres, el grande o el pequeño?"
+      ],
+      [
+       "Cik maza ir māja!",
+       "¡Qué pequeña es la casa!"
+      ],
+      [
+       "Cik labi tu zīmē!",
+       "¡Qué bien dibujas!"
+      ],
+      [
+       "Cik skaists dārzs! (ar *más*)",
+       "¡Qué jardín más bonito!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 20. lekcijas"
+}

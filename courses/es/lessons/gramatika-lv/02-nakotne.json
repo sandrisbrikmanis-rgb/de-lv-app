@@ -1,0 +1,438 @@
+{
+ "id": "pageFuture",
+ "title": "Nākotne",
+ "subtitle": "voy a cantar, cantaré",
+ "intro": "Nākotnei spāniski visbiežāk lieto divas formas. Vispirms iemācies pirmo: tā ir vieglāka, un sarunā to lieto ļoti bieži.",
+ "sections": [
+  {
+   "title": "Divas nākotnes formas",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*voy a cantar*",
+       "es dziedāšu, es grasos dziedāt",
+       "plāni un tas, kas drīz notiks; biežākā forma sarunā"
+      ],
+      [
+       "*cantaré*",
+       "es dziedāšu",
+       "solījumi, prognozes, minējumi; bieži arī rakstos un ziņās"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana voy a trabajar.",
+       "Rīt es strādāšu."
+      ],
+      [
+       "Te ayudaré.",
+       "Es tev palīdzēšu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Latviski abas formas parasti tulko vienādi, un bieži der gan viena, gan otra."
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "mañana",
+       "rīt"
+      ],
+      [
+       "esta tarde",
+       "šopēcpusdien"
+      ],
+      [
+       "esta noche",
+       "šovakar, šonakt"
+      ],
+      [
+       "el lunes",
+       "pirmdien"
+      ],
+      [
+       "la semana que viene",
+       "nākamnedēļ"
+      ],
+      [
+       "el año que viene",
+       "nākamgad"
+      ],
+      [
+       "pronto",
+       "drīz"
+      ],
+      [
+       "el tiempo",
+       "laiks, laikapstākļi"
+      ],
+      [
+       "buen tiempo",
+       "labs laiks"
+      ],
+      [
+       "la fiesta",
+       "ballīte, svētki"
+      ],
+      [
+       "la gente",
+       "cilvēki"
+      ],
+      [
+       "el médico",
+       "ārsts"
+      ],
+      [
+       "la verdad",
+       "patiesība"
+      ],
+      [
+       "cenar",
+       "vakariņot"
+      ],
+      [
+       "llamar",
+       "piezvanīt, saukt"
+      ],
+      [
+       "volver",
+       "atgriezties"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*voy a* + pamatforma",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ņem *ir* tagadnes formu, pieliec *a* un darbības vārda pamatformu. Mainās tikai *ir* forma, pārējais paliek nemainīgs."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ir*",
+      "*a* + pamatforma"
+     ],
+     "rows": [
+      [
+       "yo",
+       "voy",
+       "a cantar"
+      ],
+      [
+       "tú",
+       "vas",
+       "a cantar"
+      ],
+      [
+       "él / ella",
+       "va",
+       "a cantar"
+      ],
+      [
+       "nosotros",
+       "vamos",
+       "a cantar"
+      ],
+      [
+       "vosotros",
+       "vais",
+       "a cantar"
+      ],
+      [
+       "ellos / ellas",
+       "van",
+       "a cantar"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Esta tarde voy a comprar pan.",
+       "Šopēcpusdien es nopirkšu maizi."
+      ],
+      [
+       "¿Qué vas a hacer mañana?",
+       "Ko tu rīt darīsi?"
+      ],
+      [
+       "Los niños van a jugar en el patio.",
+       "Bērni spēlēsies pagalmā."
+      ],
+      [
+       "María no va a venir hoy.",
+       "Marija šodien nenāks."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* stāv pirms *voy, vas, va* … Vārdus *me, te, lo* liek vai nu tieši pirms *voy, vas, va* …, vai pievieno pamatformai: *Lo voy a comprar* vai *Voy a comprarlo* — es to nopirkšu. Ar noliegumu: *No lo voy a comprar.* — Es to nepirkšu."
+    },
+    {
+     "t": "text",
+     "s": "Ar *vamos a* var arī aicināt: *¡Vamos a comer!* — Ejam ēst!"
+    }
+   ]
+  },
+  {
+   "title": "*cantaré* — viena forma bez *ir*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Galotni pieliek visai pamatformai, neko nenoņemot. Galotnes ir vienādas darbības vārdiem ar *-ar*, *-er* un *-ir*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantaré",
+       "comeré",
+       "viviré"
+      ],
+      [
+       "tú",
+       "cantarás",
+       "comerás",
+       "vivirás"
+      ],
+      [
+       "él / ella",
+       "cantará",
+       "comerá",
+       "vivirá"
+      ],
+      [
+       "nosotros",
+       "cantaremos",
+       "comeremos",
+       "viviremos"
+      ],
+      [
+       "vosotros",
+       "cantaréis",
+       "comeréis",
+       "viviréis"
+      ],
+      [
+       "ellos / ellas",
+       "cantarán",
+       "comerán",
+       "vivirán"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Uzsvars ir uz galotnes. Uzsvara zīme ir visās formās, izņemot *nosotros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El abuelo volverá pronto.",
+       "Vectēvs drīz atgriezīsies."
+      ],
+      [
+       "El año que viene viviremos en Madrid.",
+       "Nākamgad mēs dzīvosim Madridē."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dažiem bieži lietotiem darbības vārdiem mainās daļa pirms galotnes, bet galotnes paliek tās pašas: *haré, harás, hará* …"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer → *haré*",
+       "es darīšu"
+      ],
+      [
+       "decir → *diré*",
+       "es teikšu"
+      ],
+      [
+       "tener → *tendré*",
+       "man būs"
+      ],
+      [
+       "venir → *vendré*",
+       "es atnākšu"
+      ],
+      [
+       "salir → *saldré*",
+       "es iziešu"
+      ],
+      [
+       "poner → *pondré*",
+       "es nolikšu"
+      ],
+      [
+       "poder → *podré*",
+       "es varēšu"
+      ],
+      [
+       "querer → *querré*",
+       "es gribēšu"
+      ],
+      [
+       "hay → *habrá*",
+       "būs (kaut kur atradīsies)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana hará buen tiempo.",
+       "Rīt būs labs laiks."
+      ],
+      [
+       "¿Cuándo vendrás?",
+       "Kad tu atnāksi?"
+      ],
+      [
+       "Mañana no podré ayudarte.",
+       "Rīt es nevarēšu tev palīdzēt."
+      ],
+      [
+       "En la fiesta habrá mucha gente.",
+       "Ballītē būs daudz cilvēku."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kuru formu izvēlēties?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ja nezini, kuru ņemt, runājot parasti derēs *voy a* + pamatforma. Solījumam un prognozei labi der arī *cantaré*."
+    },
+    {
+     "t": "text",
+     "s": "Ja viss jau ir sarunāts, bieži pietiek ar tagadni un laika vārdu, tāpat kā latviski:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lunes voy al médico.",
+       "Pirmdien es eju pie ārsta."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ar otro formu var arī minēt, kas ir tagad. Latviski tad sakām „droši vien” vai „laikam”:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Dónde está Pablo? — Estará en la cocina.",
+       "Kur ir Pablo? — Viņš droši vien ir virtuvē."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Voy a la cocina.*",
+       "Es eju uz virtuvi.",
+       "pēc *a* ir vieta: tā ir iešana"
+      ],
+      [
+       "*Voy a comer.*",
+       "Es ēdīšu.",
+       "pēc *a* ir pamatforma: tā parasti ir nākotne"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Neaizmirsti *a*: pareizi ir *voy a cantar*, nevis *voy cantar*."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Šovakar es lasīšu grāmatu. (ar *ir a*)",
+       "Esta noche voy a leer un libro."
+      ],
+      [
+       "Ko jūs rīt darīsiet? (draugiem; ar *ir a*)",
+       "¿Qué vais a hacer mañana?"
+      ],
+      [
+       "Mēs nevakariņosim mājās. (ar *ir a*)",
+       "No vamos a cenar en casa."
+      ],
+      [
+       "Ana rakstīs vēstuli. (ar *ir a*)",
+       "Ana va a escribir una carta."
+      ],
+      [
+       "Es tev piezvanīšu pirmdien. (viena forma, bez *ir*)",
+       "Te llamaré el lunes."
+      ],
+      [
+       "Es teikšu patiesību. (bez *ir*)",
+       "Diré la verdad."
+      ],
+      [
+       "Nākamnedēļ man būs daudz laika. (bez *ir*)",
+       "La semana que viene tendré mucho tiempo."
+      ],
+      [
+       "Bērni drīz atnāks. (bez *ir*)",
+       "Los niños vendrán pronto."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 20. lekcijas"
+}
