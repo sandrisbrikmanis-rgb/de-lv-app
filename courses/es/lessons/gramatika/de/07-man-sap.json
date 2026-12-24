@@ -1,0 +1,354 @@
+{
+ "id": "pageLikeGustar",
+ "title": "Mir tut weh, mich interessiert",
+ "subtitle": "me duele, me interesa",
+ "intro": "Das Wort *gustar* kennst du schon: *me gusta la sopa* — mir schmeckt die Suppe. Genauso benutzt man noch einige andere Verben, die man oft braucht.",
+ "sections": [
+  {
+   "title": "Genauso wie *me gusta*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Im Deutschen sagt man „mir tut der Kopf weh“: Der Kopf tut weh, und zwar mir. Im Spanischen ist es genauso: *me duele la cabeza*. Das Verb richtet sich nach dem, was wehtut oder interessiert, nicht nach der Person."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me duele la cabeza.",
+       "Mir tut der Kopf weh."
+      ],
+      [
+       "Me duelen los pies.",
+       "Mir tun die Füße weh."
+      ],
+      [
+       "¿Te interesa este libro?",
+       "Interessiert dich dieses Buch?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doler (duele, duelen)",
+       "wehtun"
+      ],
+      [
+       "interesar",
+       "interessieren"
+      ],
+      [
+       "encantar",
+       "sehr gefallen"
+      ],
+      [
+       "importar",
+       "wichtig sein"
+      ],
+      [
+       "parecer (parece, parecen)",
+       "scheinen, vorkommen"
+      ],
+      [
+       "faltar",
+       "fehlen"
+      ],
+      [
+       "quedar bien",
+       "gut passen, gut stehen"
+      ],
+      [
+       "quedar grande, pequeño",
+       "zu groß, zu klein sein"
+      ],
+      [
+       "la barriga",
+       "der Bauch"
+      ],
+      [
+       "el deporte",
+       "der Sport"
+      ],
+      [
+       "la música",
+       "die Musik"
+      ],
+      [
+       "la película",
+       "der Film"
+      ],
+      [
+       "la idea",
+       "die Idee"
+      ],
+      [
+       "el dinero",
+       "das Geld"
+      ],
+      [
+       "el vestido",
+       "das Kleid"
+      ],
+      [
+       "la camisa",
+       "das Hemd"
+      ],
+      [
+       "los pantalones",
+       "die Hose (im Spanischen meistens Plural)"
+      ],
+      [
+       "los zapatos",
+       "die Schuhe"
+      ],
+      [
+       "el vino",
+       "der Wein"
+      ],
+      [
+       "aburrido, aburrida",
+       "langweilig"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wie bildet man das?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "wem?",
+      "eine Sache",
+      "mehrere Sachen"
+     ],
+     "rows": [
+      [
+       "a mí",
+       "me",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ti",
+       "te",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a él / a ella",
+       "le",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a nosotros",
+       "nos",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a vosotros",
+       "os",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ellos / a ellas",
+       "les",
+       "duele",
+       "duelen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*me, te, le* … braucht man immer, *a mí, a ti* … setzt man nur dazu, wenn man etwas betonen oder vergleichen will. Nennt man die Person, steht *a* davor, und *le* oder *les* bleibt meistens. *le* und *les* benutzt man auch in der höflichen Anrede: *¿Le duele la cabeza?* — Tut Ihnen der Kopf weh?"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A Pablo le duele la pierna.",
+       "Pablo tut das Bein weh."
+      ],
+      [
+       "A los niños les encanta la música.",
+       "Den Kindern gefällt die Musik sehr."
+      ],
+      [
+       "A mí me interesa el deporte, pero a ella no.",
+       "Mich interessiert Sport, aber sie nicht."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* steht vor *me, te, le*: *No me duele nada.* — Mir tut nichts weh."
+    }
+   ]
+  },
+  {
+   "title": "Interessieren, gefallen, fehlen, scheinen",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me interesa*",
+       "mich interessiert"
+      ],
+      [
+       "*me encanta*",
+       "mir gefällt sehr, ich liebe"
+      ],
+      [
+       "*me importa*",
+       "mir ist wichtig"
+      ],
+      [
+       "*me parece*",
+       "mir scheint, ich finde"
+      ],
+      [
+       "*me falta*",
+       "mir fehlt"
+      ],
+      [
+       "*me da igual*",
+       "mir ist egal"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me encanta cantar.",
+       "Ich singe sehr gern."
+      ],
+      [
+       "Nos falta dinero.",
+       "Uns fehlt Geld."
+      ],
+      [
+       "La película me parece aburrida.",
+       "Ich finde den Film langweilig."
+      ],
+      [
+       "¿Vino o agua? — Me da igual.",
+       "Wein oder Wasser? — Mir egal."
+      ],
+      [
+       "Me parece que Ana está enferma.",
+       "Mir scheint, dass Ana krank ist."
+      ],
+      [
+       "No me importa el dinero.",
+       "Geld ist mir nicht wichtig."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Steht danach die Grundform eines Verbs, benutzt man den Singular: *me encanta cantar*. Zu *encantar* setzt man kein *mucho*, denn es bedeutet schon „sehr gefallen“."
+    }
+   ]
+  },
+  {
+   "title": "Passt, zu groß, zu klein",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bei Kleidung und Schuhen sagt man *me queda, me quedan*. Das Adjektiv richtet sich nach der Sache."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Este vestido te queda muy bien.",
+       "Dieses Kleid steht dir sehr gut."
+      ],
+      [
+       "Los zapatos me quedan pequeños.",
+       "Die Schuhe sind mir zu klein."
+      ],
+      [
+       "La camisa le queda grande.",
+       "Das Hemd ist ihm zu groß."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Achtung",
+   "b": [
+    {
+     "t": "text",
+     "s": "Im Deutschen heißt es „mich interessiert“, aber „mir tut weh“. Im Spanischen benutzt man in beiden Fällen dieselbe Reihe: *me, te, le, nos, os, les*. Deshalb ist „ihn interessiert“ *le interesa*, nicht *lo interesa*."
+    },
+    {
+     "t": "text",
+     "s": "Bei Körperteilen benutzt man den Artikel: *me duele la cabeza*, nicht *me duele mi cabeza*. Wem etwas wehtut, zeigt schon *me*."
+    },
+    {
+     "t": "text",
+     "s": "„Mir auch“ oder „mich auch“ ist in solchen Sätzen *a mí también*, „mir auch nicht“ oder „mich auch nicht“ ist *a mí tampoco*."
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mir tut der Bauch weh.",
+       "Me duele la barriga."
+      ],
+      [
+       "Tun dir die Hände weh?",
+       "¿Te duelen las manos?"
+      ],
+      [
+       "Dem Großvater tut der Rücken weh.",
+       "Al abuelo le duele la espalda."
+      ],
+      [
+       "Uns interessiert diese Stadt.",
+       "Nos interesa esta ciudad."
+      ],
+      [
+       "María gefallen Blumen sehr. („sehr gefallen“ in einem Wort)",
+       "A María le encantan las flores."
+      ],
+      [
+       "Ich finde, das ist eine gute Idee. (mir scheint)",
+       "Me parece una buena idea."
+      ],
+      [
+       "Mir fehlen zwei Bücher.",
+       "Me faltan dos libros."
+      ],
+      [
+       "Die Hose ist mir zu groß.",
+       "Los pantalones me quedan grandes."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach Lektion 19"
+}

@@ -1,0 +1,348 @@
+{
+ "id": "pageNegation",
+ "title": "Niemand, nichts, nie, auch nicht",
+ "subtitle": "nadie, nada, nunca, tampoco",
+ "intro": "Anders als im Deutschen können im Spanischen zwei Verneinungen in einem Satz stehen, und der Satz bleibt trotzdem verneint. Wichtig ist, wann man das Wort „no“ braucht.",
+ "sections": [
+  {
+   "title": "Die wichtigsten Wörter",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nadie*",
+       "niemand",
+       "bei Personen"
+      ],
+      [
+       "*nada*",
+       "nichts",
+       "bei Sachen"
+      ],
+      [
+       "*nunca*",
+       "nie"
+      ],
+      [
+       "*ninguno, ninguna*",
+       "keiner, keine, keins",
+       "aus einer bestimmten Gruppe"
+      ],
+      [
+       "*tampoco*",
+       "auch nicht"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No hay nadie en casa.",
+       "Es ist niemand zu Hause."
+      ],
+      [
+       "No quiero nada.",
+       "Ich will nichts."
+      ],
+      [
+       "Luis no canta nunca.",
+       "Luis singt nie."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguien",
+       "jemand"
+      ],
+      [
+       "algo",
+       "etwas"
+      ],
+      [
+       "también",
+       "auch"
+      ],
+      [
+       "todavía",
+       "noch"
+      ],
+      [
+       "ya no",
+       "nicht mehr"
+      ],
+      [
+       "todavía no",
+       "noch nicht"
+      ],
+      [
+       "la carne",
+       "das Fleisch"
+      ],
+      [
+       "el tiempo",
+       "die Zeit"
+      ],
+      [
+       "la verdad",
+       "die Wahrheit"
+      ],
+      [
+       "saber (yo sé)",
+       "wissen (ich weiß)"
+      ],
+      [
+       "conocer (yo conozco)",
+       "kennen (ich kenne)"
+      ],
+      [
+       "mis",
+       "meine (mehrere Dinge oder Personen)"
+      ],
+      [
+       "fumar",
+       "rauchen"
+      ],
+      [
+       "dormir",
+       "schlafen"
+      ],
+      [
+       "el bebé",
+       "das Baby"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wann braucht man *no*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wenn *nadie, nada, nunca, ninguno* oder *tampoco* nach dem Verb steht, braucht man *no* vor dem Verb. Stehen sie vor dem Verb, lässt man *no* weg."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*No viene nadie.*",
+       "Niemand kommt.",
+       "*no* + Verb + *nadie*"
+      ],
+      [
+       "*Nadie viene.*",
+       "Niemand kommt.",
+       "*nadie* + Verb, ohne *no*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Nunca como carne.",
+       "Ich esse nie Fleisch."
+      ],
+      [
+       "No como carne nunca.",
+       "Ich esse nie Fleisch."
+      ],
+      [
+       "Nadie sabe la verdad.",
+       "Niemand weiß die Wahrheit."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* als Objekt steht meistens nach dem Verb: *No veo nada.* — Ich sehe nichts."
+    },
+    {
+     "t": "text",
+     "s": "In einem Satz können auch mehrere solche Wörter stehen: *Nunca dice nada.* — Er sagt nie etwas (wörtlich: nie nichts)."
+    }
+   ]
+  },
+  {
+   "title": "*nadie, nada, ninguno*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wenn „niemanden“ oder „niemandem“ das Objekt ist, steht vor *nadie* ein *a*, wie auch sonst vor Personen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No conozco a nadie aquí.",
+       "Ich kenne hier niemanden."
+      ],
+      [
+       "No le digo nada a nadie.",
+       "Ich sage niemandem etwas."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*ninguno, ninguna* sagt man, wenn es um eine bestimmte Gruppe geht: keiner davon. Vor einem männlichen Nomen steht *ningún* (Lektion 11)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ninguno de mis amigos fuma.",
+       "Keiner meiner Freunde raucht."
+      ],
+      [
+       "No conozco a ninguna de estas mujeres.",
+       "Ich kenne keine von diesen Frauen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* kann auch „überhaupt nicht“ bedeuten: *No me gusta nada.* — Das gefällt mir überhaupt nicht."
+    }
+   ]
+  },
+  {
+   "title": "*también* und *tampoco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*también* — auch, *tampoco* — auch nicht. *también no* sagt man in dieser Bedeutung nicht."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo tiempo. — Yo tampoco.",
+       "Ich habe keine Zeit. — Ich auch nicht."
+      ],
+      [
+       "Pablo no viene y Ana tampoco.",
+       "Pablo kommt nicht, und Ana auch nicht."
+      ],
+      [
+       "Yo tampoco lo sé.",
+       "Ich weiß es auch nicht."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Auf einen Satz mit *me gusta* antwortet man *a mí también* oder *a mí tampoco*, nicht *yo*. Im Deutschen ist es ähnlich: „mir auch“, „mir auch nicht“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me gusta esta sopa. — A mí tampoco.",
+       "Mir schmeckt diese Suppe nicht. — Mir auch nicht."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*todavía no* und *ya no*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*todavía no*",
+       "noch nicht",
+       "es hat noch nicht angefangen oder ist noch nicht passiert"
+      ],
+      [
+       "*ya no*",
+       "nicht mehr",
+       "früher war es so, jetzt nicht"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé todavía no habla.",
+       "Das Baby spricht noch nicht."
+      ],
+      [
+       "El abuelo ya no trabaja.",
+       "Der Großvater arbeitet nicht mehr."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Achtung",
+   "b": [
+    {
+     "t": "text",
+     "s": "Im Deutschen reicht eine Verneinung: „Niemand kommt.“ Im Spanischen hängt es von der Stellung ab: *Nadie viene* oder *No viene nadie*. *Nadie no viene* ist in dieser Bedeutung falsch."
+    },
+    {
+     "t": "text",
+     "s": "In einem verneinten Satz werden „jemand“ und „etwas“ zu anderen Wörtern: *alguien* → *nadie*, *algo* → *nada*. *¿Ves algo? — No, no veo nada.* — Siehst du etwas? — Nein, ich sehe nichts."
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Im Hof ist niemand.",
+       "No hay nadie en el patio."
+      ],
+      [
+       "Sie raucht nie. (beginne mit *nunca*)",
+       "Nunca fuma."
+      ],
+      [
+       "Ich mache heute nichts.",
+       "Hoy no hago nada."
+      ],
+      [
+       "Niemand arbeitet. (beginne mit *nadie*)",
+       "Nadie trabaja."
+      ],
+      [
+       "Ich helfe niemandem.",
+       "No ayudo a nadie."
+      ],
+      [
+       "María will nicht singen. Ich auch nicht.",
+       "María no quiere cantar. Yo tampoco."
+      ],
+      [
+       "Die Kinder schlafen noch nicht.",
+       "Los niños todavía no duermen."
+      ],
+      [
+       "Wir wohnen nicht mehr hier.",
+       "Ya no vivimos aquí."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach Lektion 20"
+}

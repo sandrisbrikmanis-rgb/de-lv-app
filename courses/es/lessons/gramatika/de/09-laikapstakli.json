@@ -1,0 +1,389 @@
+{
+ "id": "pageWeather",
+ "title": "Wetter, Hunger",
+ "subtitle": "hace frío, llueve, tengo hambre",
+ "intro": "Im Deutschen sagt man „es ist kalt“, aber „ich habe Hunger“. Im Spanischen steht beim Wetter *hace* (macht) und nicht „sein“. Mit *tengo* (ich habe) sagt man nicht nur „ich habe Hunger“, sondern auch „mir ist kalt“.",
+ "sections": [
+  {
+   "title": "Drei Arten, es zu sagen",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "es ist kalt",
+       "*hace* + Nomen: wie das Wetter ist"
+      ],
+      [
+       "*llueve*",
+       "es regnet",
+       "ein einziges Wort reicht"
+      ],
+      [
+       "*tengo hambre*",
+       "ich habe Hunger",
+       "*tener* + Nomen: wie man sich fühlt"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy hace frío.",
+       "Heute ist es kalt."
+      ],
+      [
+       "Llueve mucho.",
+       "Es regnet stark."
+      ],
+      [
+       "Tengo hambre.",
+       "Ich habe Hunger."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el frío",
+       "die Kälte"
+      ],
+      [
+       "el calor",
+       "die Hitze, die Wärme"
+      ],
+      [
+       "el sol",
+       "die Sonne"
+      ],
+      [
+       "el viento",
+       "der Wind"
+      ],
+      [
+       "el tiempo",
+       "die Zeit"
+      ],
+      [
+       "la niebla",
+       "der Nebel"
+      ],
+      [
+       "llover",
+       "regnen",
+       "*llueve* — es regnet"
+      ],
+      [
+       "nevar",
+       "schneien",
+       "*nieva* — es schneit"
+      ],
+      [
+       "el invierno",
+       "der Winter"
+      ],
+      [
+       "la nube",
+       "die Wolke"
+      ],
+      [
+       "el hambre",
+       "der Hunger (im Spanischen weiblich)"
+      ],
+      [
+       "la sed",
+       "der Durst"
+      ],
+      [
+       "el sueño",
+       "die Müdigkeit, der Schlaf"
+      ],
+      [
+       "el miedo",
+       "die Angst"
+      ],
+      [
+       "la prisa",
+       "die Eile"
+      ],
+      [
+       "la razón",
+       "recht (in „recht haben“); der Grund"
+      ],
+      [
+       "frío, fría",
+       "kalt"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hace* — wie das Wetter ist",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "es ist kalt"
+      ],
+      [
+       "*hace calor*",
+       "es ist heiß"
+      ],
+      [
+       "*hace sol*",
+       "die Sonne scheint"
+      ],
+      [
+       "*hace viento*",
+       "es ist windig"
+      ],
+      [
+       "*hace buen tiempo*",
+       "das Wetter ist schön"
+      ],
+      [
+       "*hace mal tiempo*",
+       "das Wetter ist schlecht"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Die Form *hace* ändert sich hier nicht. *bueno* und *malo* verlieren vor *tiempo* das -o: *buen tiempo*, *mal tiempo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué tiempo hace?",
+       "Wie ist das Wetter?"
+      ],
+      [
+       "En verano hace mucho calor.",
+       "Im Sommer ist es sehr heiß."
+      ],
+      [
+       "Hoy hace sol, pero también hace viento.",
+       "Heute scheint die Sonne, aber es ist auch windig."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*llueve*, *nieva*, *hay niebla*",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Regnen“ ist *llover*, „schneien“ ist *nevar*. Beim Wetter benutzt man nur eine Form: *llueve* (es regnet), *nieva* (es schneit). Für das deutsche „es“ steht im Spanischen kein Wort. Bei Nebel und Wolken sagt man *hay*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llueve y los niños están en casa.",
+       "Es regnet, und die Kinder sind zu Hause."
+      ],
+      [
+       "En enero nieva mucho.",
+       "Im Januar schneit es viel."
+      ],
+      [
+       "Hay niebla en el bosque.",
+       "Im Wald ist Nebel."
+      ],
+      [
+       "Hoy hay muchas nubes.",
+       "Heute sind viele Wolken am Himmel."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*tengo hambre* — ich habe Hunger",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*tener hambre*",
+       "Hunger haben"
+      ],
+      [
+       "*tener sed*",
+       "Durst haben"
+      ],
+      [
+       "*tener sueño*",
+       "müde sein (schlafen wollen)"
+      ],
+      [
+       "*tener frío*",
+       "frieren (mir ist kalt)"
+      ],
+      [
+       "*tener calor*",
+       "mir ist heiß"
+      ],
+      [
+       "*tener miedo*",
+       "Angst haben"
+      ],
+      [
+       "*tener prisa*",
+       "es eilig haben"
+      ],
+      [
+       "*tener razón*",
+       "recht haben"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nur *tener* ändert sich: *tengo, tienes, tiene* … Das Wort danach bleibt gleich: Ein Mann, eine Frau und mehrere Personen sagen dasselbe."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños tienen hambre.",
+       "Die Kinder haben Hunger."
+      ],
+      [
+       "¿Tienes sed?",
+       "Hast du Durst?"
+      ],
+      [
+       "María tiene frío.",
+       "María friert. (ihr ist kalt)"
+      ],
+      [
+       "Tenemos prisa.",
+       "Wir haben es eilig."
+      ],
+      [
+       "Elena tiene razón.",
+       "Elena hat recht."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Sehr“ oder „groß“ (großer Hunger) heißt hier *mucho* oder *mucha*, nicht *muy*, denn *frío*, *hambre*, *sed* sind Nomen."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mucho*",
+       "*frío, calor, sol, viento, sueño, miedo*"
+      ],
+      [
+       "*mucha*",
+       "*hambre, sed, prisa, razón*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo mucho sueño.",
+       "Ich bin sehr müde. (ich will schlafen)"
+      ],
+      [
+       "Pablo tiene mucha sed.",
+       "Pablo hat großen Durst."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Achtung",
+   "b": [
+    {
+     "t": "text",
+     "s": "Das deutsche „kalt“ drückt man im Spanischen auf drei Arten aus. Achte darauf, wem kalt ist oder was kalt ist:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En la montaña hace frío.",
+       "In den Bergen ist es kalt. (Wetter)"
+      ],
+      [
+       "Tengo frío.",
+       "Mir ist kalt. (ein Mensch spürt Kälte)"
+      ],
+      [
+       "La sopa está fría.",
+       "Die Suppe ist kalt. (eine Sache)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Soy frío* bedeutet nicht „mir ist kalt“: So spricht man über einen Menschen, der anderen gegenüber kühl ist."
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Heute ist es heiß.",
+       "Hoy hace calor."
+      ],
+      [
+       "Im Winter ist es sehr kalt.",
+       "En invierno hace mucho frío."
+      ],
+      [
+       "Es regnet und es ist windig.",
+       "Llueve y hace viento."
+      ],
+      [
+       "Ich habe großen Hunger.",
+       "Tengo mucha hambre."
+      ],
+      [
+       "Habt ihr es eilig?",
+       "¿Tenéis prisa?"
+      ],
+      [
+       "Der Großvater ist müde. (er will schlafen)",
+       "El abuelo tiene sueño."
+      ],
+      [
+       "Du hast recht.",
+       "Tienes razón."
+      ],
+      [
+       "Das Wasser ist kalt.",
+       "El agua está fría."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach Lektion 20"
+}

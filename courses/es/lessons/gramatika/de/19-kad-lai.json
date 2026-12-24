@@ -1,0 +1,343 @@
+{
+ "id": "pageWhenSoThat",
+ "title": "Wenn, damit, bevor",
+ "subtitle": "cuando, para que, antes de que",
+ "intro": "Den Konjunktiv benutzt man auch nach „wenn“ (*cuando*), wenn es um die Zukunft geht, und nach „damit“ und „bevor“, wenn jemand anderes die zweite Handlung ausführt.",
+ "sections": [
+  {
+   "title": "Kurzer Überblick",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cuando*",
+       "wenn",
+       "Konjunktiv, wenn es erst noch passieren wird"
+      ],
+      [
+       "*para que*",
+       "damit",
+       "Konjunktiv"
+      ],
+      [
+       "*antes de que*",
+       "bevor",
+       "Konjunktiv"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando llegues a casa, llámame.",
+       "Wenn du zu Hause ankommst, ruf mich an."
+      ],
+      [
+       "Hablo despacio para que me entiendas.",
+       "Ich spreche langsam, damit du mich verstehst."
+      ],
+      [
+       "Vamos a casa antes de que llueva.",
+       "Gehen wir nach Hause, bevor es regnet."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cuando",
+       "als, wenn"
+      ],
+      [
+       "para que",
+       "damit"
+      ],
+      [
+       "antes de",
+       "vor, bevor"
+      ],
+      [
+       "hasta que",
+       "bis"
+      ],
+      [
+       "en cuanto",
+       "sobald"
+      ],
+      [
+       "el tiempo",
+       "die Zeit"
+      ],
+      [
+       "llámame",
+       "ruf mich an"
+      ],
+      [
+       "entender",
+       "verstehen"
+      ],
+      [
+       "llover",
+       "regnen"
+      ],
+      [
+       "lavarse",
+       "sich waschen"
+      ],
+      [
+       "esperar",
+       "warten"
+      ],
+      [
+       "encender la lámpara",
+       "die Lampe anmachen"
+      ],
+      [
+       "mañana",
+       "morgen"
+      ],
+      [
+       "empezar",
+       "anfangen"
+      ],
+      [
+       "terminar",
+       "beenden, fertig werden"
+      ],
+      [
+       "vámonos",
+       "gehen wir (weg von hier)"
+      ],
+      [
+       "escríbeme",
+       "schreib mir"
+      ],
+      [
+       "la música",
+       "die Musik"
+      ],
+      [
+       "ir a dormir",
+       "schlafen gehen"
+      ],
+      [
+       "oír → oiga",
+       "hören"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Formen, die du brauchst",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*llegar*",
+      "*volver*",
+      "*poder*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "tú",
+       "llegues",
+       "vuelvas",
+       "puedas"
+      ],
+      [
+       "él / ella",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "nosotros",
+       "lleguemos",
+       "volvamos",
+       "podamos"
+      ],
+      [
+       "vosotros",
+       "lleguéis",
+       "volváis",
+       "podáis"
+      ],
+      [
+       "ellos / ellas",
+       "lleguen",
+       "vuelvan",
+       "puedan"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Die anderen Formen stehen auf der Seite „Ich will, dass du …“."
+    }
+   ]
+  },
+  {
+   "title": "*cuando* — wenn",
+   "b": [
+    {
+     "t": "text",
+     "s": "Passiert etwas gewöhnlich oder jedes Mal, steht nach *cuando* das normale Präsens. Wird es erst noch passieren, steht der Konjunktiv. Im Deutschen sieht man diesen Unterschied nicht: „wenn ich Zeit habe“ passt für beides."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando tengo tiempo, leo.",
+       "Wenn ich Zeit habe, lese ich. (immer wenn)"
+      ],
+      [
+       "Cuando tenga tiempo, te ayudo.",
+       "Wenn ich Zeit habe, helfe ich dir. (später, in der Zukunft)"
+      ],
+      [
+       "Cuando vuelva Pablo, comemos.",
+       "Wenn Pablo zurückkommt, essen wir."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Genauso benutzt man *en cuanto* (sobald) und *hasta que* (bis)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En cuanto llegue Ana, empezamos.",
+       "Sobald Ana kommt, fangen wir an."
+      ],
+      [
+       "Espera aquí hasta que vuelva.",
+       "Warte hier, bis ich zurückkomme."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In der Frage hat *¿cuándo?* (wann?) einen Akzent, und danach benutzt man diese Form nicht: *¿Cuándo vienes?* — Wann kommst du?"
+    }
+   ]
+  },
+  {
+   "title": "*para que* — damit",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eine Person tut etwas, damit eine andere etwas tun kann. Wenn eine Person beides tut, reicht *para* + Grundform."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Enciendo la lámpara para que puedas leer.",
+       "Ich mache die Lampe an, damit du lesen kannst."
+      ],
+      [
+       "Enciendo la lámpara para leer.",
+       "Ich mache die Lampe an, um zu lesen."
+      ],
+      [
+       "Abro la puerta para que salga el gato.",
+       "Ich öffne die Tür, damit die Katze hinauskann."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*antes de que* — bevor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Auch hier: Tut es jemand anderes, steht *antes de que* + Konjunktiv, tut es dieselbe Person, steht *antes de* + Grundform."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cierra la ventana antes de que entre el gato.",
+       "Mach das Fenster zu, bevor die Katze hereinkommt."
+      ],
+      [
+       "Limpiamos la cocina antes de que vuelva mamá.",
+       "Wir putzen die Küche, bevor Mama zurückkommt."
+      ],
+      [
+       "Me lavo las manos antes de comer.",
+       "Ich wasche mir vor dem Essen die Hände."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Achtung",
+   "b": [
+    {
+     "t": "text",
+     "s": "Das deutsche „wenn“ kann *cuando* oder *si* sein. Nach *si* (falls) bleibt das normale Präsens: *Si tengo tiempo, te ayudo.* — Wenn ich Zeit habe (vielleicht), helfe ich dir. Nach *cuando* steht für die Zukunft der Konjunktiv: *Cuando tenga tiempo, te ayudo.* — Wenn ich Zeit habe (dann, zu diesem Zeitpunkt), helfe ich dir."
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Wenn du zu Hause bist, schreib mir. (später, in der Zukunft)",
+       "Cuando estés en casa, escríbeme."
+      ],
+      [
+       "Wenn ich zu Hause bin, höre ich Musik. (immer wenn)",
+       "Cuando estoy en casa, escucho música."
+      ],
+      [
+       "Ich gebe dir dieses Buch, damit du lernst.",
+       "Te doy este libro para que estudies."
+      ],
+      [
+       "Gehen wir, bevor der Lehrer kommt!",
+       "Vámonos antes de que llegue el profesor."
+      ],
+      [
+       "Sobald ich fertig bin, rufe ich dich an.",
+       "En cuanto termine, te llamo."
+      ],
+      [
+       "Die Großmutter spricht laut, damit der Großvater sie hört.",
+       "La abuela habla en voz alta para que el abuelo la oiga."
+      ],
+      [
+       "Ich mache die Tür zu, bevor ich schlafen gehe.",
+       "Cierro la puerta antes de ir a dormir."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach der Seite „Ich will, dass du …“"
+}

@@ -1,0 +1,381 @@
+{
+ "id": "pageReflexive",
+ "title": "Verb mit se und ohne se",
+ "subtitle": "levantar — levantarse, ir — irse",
+ "intro": "Im Deutschen sagt man „setzen“ und „sich setzen“, aber „wecken“ und „aufwachen“. Im Spanischen setzt man in beiden Fällen ein kleines Wörtchen dazu, und manchmal ändert sich auch die Bedeutung.",
+ "sections": [
+  {
+   "title": "Mit jemand anderem oder mit sich selbst?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ohne *se* tut jemand etwas mit einer anderen Person oder Sache. Mit *se* passiert es mit ihm selbst."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Levanto la silla.",
+       "Ich hebe den Stuhl hoch."
+      ],
+      [
+       "Me levanto.",
+       "Ich stehe auf."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Das Wörtchen ändert sich mit der Person: *me, te, se, nos, os, se* (Lektion 8). Im Wörterbuch steht *levantarse*, aber im Satz sagt man *me levanto, te levantas*."
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "despertar → *despierto*",
+       "wecken"
+      ],
+      [
+       "acostar → *acuesto*",
+       "ins Bett bringen"
+      ],
+      [
+       "lavar",
+       "waschen"
+      ],
+      [
+       "vestir → *visto*",
+       "anziehen"
+      ],
+      [
+       "dormir → *duermo*",
+       "schlafen"
+      ],
+      [
+       "parecer",
+       "scheinen, aussehen"
+      ],
+      [
+       "el café",
+       "das Café (auch: der Kaffee)"
+      ],
+      [
+       "cansado, cansada",
+       "müde"
+      ],
+      [
+       "temprano",
+       "früh"
+      ],
+      [
+       "tarde",
+       "spät"
+      ],
+      [
+       "siempre",
+       "immer"
+      ],
+      [
+       "su",
+       "sein, ihr"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Heben — aufstehen",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*levantar* — *levantarse*",
+       "heben — aufstehen"
+      ],
+      [
+       "*sentar* — *sentarse*",
+       "setzen — sich setzen"
+      ],
+      [
+       "*despertar* — *despertarse*",
+       "wecken — aufwachen"
+      ],
+      [
+       "*acostar* — *acostarse*",
+       "ins Bett bringen — ins Bett gehen"
+      ],
+      [
+       "*lavar* — *lavarse*",
+       "waschen — sich waschen"
+      ],
+      [
+       "*vestir* — *vestirse*",
+       "anziehen — sich anziehen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre despierta a los niños.",
+       "Die Mutter weckt die Kinder."
+      ],
+      [
+       "Los niños se despiertan.",
+       "Die Kinder wachen auf."
+      ],
+      [
+       "Acostamos a la niña.",
+       "Wir bringen das Mädchen ins Bett."
+      ],
+      [
+       "Nos acostamos tarde.",
+       "Wir gehen spät ins Bett."
+      ],
+      [
+       "Lavo el coche.",
+       "Ich wasche das Auto."
+      ],
+      [
+       "Me lavo las manos.",
+       "Ich wasche mir die Hände."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mit *se* kann man auch sagen, dass mit einer Sache etwas wie von selbst passiert:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana abre la puerta.",
+       "Ana öffnet die Tür."
+      ],
+      [
+       "La puerta se abre.",
+       "Die Tür öffnet sich."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Andere Bedeutung",
+   "b": [
+    {
+     "t": "text",
+     "s": "Diese Paare lernst du am besten einzeln: Mit *se* ist die Bedeutung anders."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*llamar* — *llamarse*",
+       "rufen, anrufen — heißen"
+      ],
+      [
+       "*ir* — *irse*",
+       "gehen — weggehen"
+      ],
+      [
+       "*dormir* — *dormirse*",
+       "schlafen — einschlafen"
+      ],
+      [
+       "*poner* — *ponerse*",
+       "stellen, legen — sich anziehen, sich aufsetzen"
+      ],
+      [
+       "*quedar con* — *quedarse*",
+       "sich verabreden mit — bleiben"
+      ],
+      [
+       "*parecer* — *parecerse a*",
+       "aussehen, scheinen — ähneln"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*irse*",
+      "*dormirse*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "me voy",
+       "me duermo"
+      ],
+      [
+       "tú",
+       "te vas",
+       "te duermes"
+      ],
+      [
+       "él / ella",
+       "se va",
+       "se duerme"
+      ],
+      [
+       "nosotros",
+       "nos vamos",
+       "nos dormimos"
+      ],
+      [
+       "vosotros",
+       "os vais",
+       "os dormís"
+      ],
+      [
+       "ellos / ellas",
+       "se van",
+       "se duermen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llamo a mi hermana.",
+       "Ich rufe meine Schwester an."
+      ],
+      [
+       "Mi hermana se llama Elena.",
+       "Meine Schwester heißt Elena."
+      ],
+      [
+       "Voy a la escuela.",
+       "Ich gehe zur Schule."
+      ],
+      [
+       "Ya es tarde, me voy.",
+       "Es ist schon spät, ich gehe."
+      ],
+      [
+       "El abuelo duerme.",
+       "Der Großvater schläft."
+      ],
+      [
+       "El abuelo se duerme en el sofá.",
+       "Der Großvater schläft auf dem Sofa ein."
+      ],
+      [
+       "Pongo el gorro en la mesa.",
+       "Ich lege die Mütze auf den Tisch."
+      ],
+      [
+       "Me pongo el gorro.",
+       "Ich setze die Mütze auf."
+      ],
+      [
+       "Hoy quedo con Pablo en el café.",
+       "Heute treffe ich mich mit Pablo im Café."
+      ],
+      [
+       "Hoy me quedo en casa.",
+       "Heute bleibe ich zu Hause."
+      ],
+      [
+       "Luis parece cansado.",
+       "Luis sieht müde aus."
+      ],
+      [
+       "Luis se parece a su padre.",
+       "Luis ähnelt seinem Vater."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*comer* und *comerse*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bei *comer* und *beber* zeigt das Wörtchen *se*, dass jemand alles isst oder trinkt, so wie im Deutschen „aufessen“ und „austrinken“. Man benutzt es, wenn man sagt, was oder wie viel."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo come pan.",
+       "Pablo isst Brot."
+      ],
+      [
+       "Pablo se come todo el pan.",
+       "Pablo isst das ganze Brot auf."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Achtung",
+   "b": [
+    {
+     "t": "text",
+     "s": "Das deutsche „sich“ ist nicht immer *se*. Ohne *se* stehen zum Beispiel *quedar con* (sich verabreden mit) und *descansar* (sich ausruhen). Und umgekehrt: *levantarse* (aufstehen), *quedarse* (bleiben) und *dormirse* (einschlafen) haben *se*, obwohl im Deutschen kein „sich“ steht."
+    },
+    {
+     "t": "text",
+     "s": "Auch bei der Grundform ändert sich das Wörtchen mit der Person: *Quiero irme.* — Ich will weggehen. *Tienes que levantarte.* — Du musst aufstehen."
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ich wache früh auf.",
+       "Me despierto temprano."
+      ],
+      [
+       "Der Vater weckt Elena.",
+       "El padre despierta a Elena."
+      ],
+      [
+       "Wie heißt du?",
+       "¿Cómo te llamas?"
+      ],
+      [
+       "Wir gehen weg.",
+       "Nos vamos."
+      ],
+      [
+       "Das Kind schläft ein.",
+       "El niño se duerme."
+      ],
+      [
+       "Bleibst du heute zu Hause?",
+       "¿Te quedas hoy en casa?"
+      ],
+      [
+       "Ana wäscht den Hund.",
+       "Ana lava al perro."
+      ],
+      [
+       "Er setzt sich immer ans Fenster.",
+       "Siempre se sienta junto a la ventana."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach Lektion 21"
+}

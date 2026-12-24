@@ -1,0 +1,610 @@
+{
+ "id": "pagePast",
+ "title": "Vergangenheit",
+ "subtitle": "he cantado, canté, cantaba",
+ "intro": "Für die Vergangenheit benutzt man im Spanischen am häufigsten drei Formen. Im Deutschen reicht beim Sprechen oft eine: „ich habe gesungen“.",
+ "sections": [
+  {
+   "title": "Drei Formen der Vergangenheit",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*he cantado*",
+       "ich habe gesungen",
+       "die Handlung ist abgeschlossen, hat aber mit der Gegenwart zu tun: heute, diese Woche, schon"
+      ],
+      [
+       "*canté*",
+       "ich sang, ich habe gesungen",
+       "die Handlung ist passiert und vorbei: gestern, am Montag, letztes Jahr"
+      ],
+      [
+       "*cantaba*",
+       "ich sang (früher, normalerweise)",
+       "wie es früher war, was sich wiederholte oder in dem Moment noch andauerte"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy he comido una manzana.",
+       "Heute habe ich einen Apfel gegessen."
+      ],
+      [
+       "Ayer comí una manzana.",
+       "Gestern habe ich einen Apfel gegessen."
+      ],
+      [
+       "Antes comía manzanas todos los días.",
+       "Früher aß ich jeden Tag Äpfel."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In den Tabellen hat *usted* dieselbe Form wie *él / ella*, und *ustedes* dieselbe wie *ellos*. *vosotros* sagt man nur in Spanien, in Mexiko sagt man *ustedes*."
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ayer",
+       "gestern"
+      ],
+      [
+       "hoy",
+       "heute"
+      ],
+      [
+       "ya",
+       "schon"
+      ],
+      [
+       "antes",
+       "früher"
+      ],
+      [
+       "cuando",
+       "als, wenn"
+      ],
+      [
+       "todos los días",
+       "jeden Tag"
+      ],
+      [
+       "el año pasado",
+       "letztes Jahr"
+      ],
+      [
+       "el lunes",
+       "am Montag"
+      ],
+      [
+       "esta semana",
+       "diese Woche"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*he cantado* — ich habe gesungen",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nimm *he, has, ha* … und setze das zweite Wort dazu: *-ar* → *-ado*, *-er* und *-ir* → *-ido*. Das zweite Wort ändert sich nicht: Ein Mann und eine Frau sagen es gleich. *he* steht auch dort, wo man im Deutschen „ich bin“ sagt: *he venido* — ich bin gekommen."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*haber*",
+      "*cantar*",
+      "*comer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "he",
+       "cantado",
+       "comido"
+      ],
+      [
+       "tú",
+       "has",
+       "cantado",
+       "comido"
+      ],
+      [
+       "él / ella",
+       "ha",
+       "cantado",
+       "comido"
+      ],
+      [
+       "nosotros",
+       "hemos",
+       "cantado",
+       "comido"
+      ],
+      [
+       "vosotros",
+       "habéis",
+       "cantado",
+       "comido"
+      ],
+      [
+       "ellos / ellas",
+       "han",
+       "cantado",
+       "comido"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Die häufigsten Ausnahmen:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer → *hecho*",
+       "gemacht"
+      ],
+      [
+       "decir → *dicho*",
+       "gesagt"
+      ],
+      [
+       "escribir → *escrito*",
+       "geschrieben"
+      ],
+      [
+       "abrir → *abierto*",
+       "geöffnet"
+      ],
+      [
+       "ver → *visto*",
+       "gesehen"
+      ],
+      [
+       "poner → *puesto*",
+       "gestellt, gelegt"
+      ],
+      [
+       "romper → *roto*",
+       "zerrissen, zerbrochen"
+      ],
+      [
+       "volver → *vuelto*",
+       "zurückgekommen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Has escrito la carta?",
+       "Hast du den Brief geschrieben?"
+      ],
+      [
+       "Los niños han abierto la ventana.",
+       "Die Kinder haben das Fenster geöffnet."
+      ],
+      [
+       "Hoy no hemos estudiado.",
+       "Heute haben wir nicht gelernt."
+      ],
+      [
+       "El abuelo ya ha vuelto.",
+       "Der Großvater ist schon zurückgekommen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*he* und das zweite Wort trennt man nicht. *no* und *me, te, lo* stehen davor: *No lo he visto.* — Ich habe ihn (es) nicht gesehen."
+    }
+   ]
+  },
+  {
+   "title": "*canté* — passiert und vorbei",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bei Verben auf *-er* und *-ir* sind die Endungen gleich."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "canté",
+       "comí",
+       "viví"
+      ],
+      [
+       "tú",
+       "cantaste",
+       "comiste",
+       "viviste"
+      ],
+      [
+       "él / ella",
+       "cantó",
+       "comió",
+       "vivió"
+      ],
+      [
+       "nosotros",
+       "cantamos",
+       "comimos",
+       "vivimos"
+      ],
+      [
+       "vosotros",
+       "cantasteis",
+       "comisteis",
+       "vivisteis"
+      ],
+      [
+       "ellos / ellas",
+       "cantaron",
+       "comieron",
+       "vivieron"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Achte auf den Akzent: *canto* — ich singe, aber *cantó* — er sang. Die Formen *cantamos* und *vivimos* sind dieselben wie im Präsens."
+    },
+    {
+     "t": "text",
+     "s": "Häufige unregelmäßige Verben. In dieser Form sind *ser* und *ir* gleich: *fui* — ich war oder ich ging."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ir, ser*",
+      "*hacer*",
+      "*tener*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "fui",
+       "hice",
+       "tuve"
+      ],
+      [
+       "tú",
+       "fuiste",
+       "hiciste",
+       "tuviste"
+      ],
+      [
+       "él / ella",
+       "fue",
+       "hizo",
+       "tuvo"
+      ],
+      [
+       "nosotros",
+       "fuimos",
+       "hicimos",
+       "tuvimos"
+      ],
+      [
+       "vosotros",
+       "fuisteis",
+       "hicisteis",
+       "tuvisteis"
+      ],
+      [
+       "ellos / ellas",
+       "fueron",
+       "hicieron",
+       "tuvieron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "estar → *estuve*, *estuvo*",
+       "ich war, er war"
+      ],
+      [
+       "venir → *vine*, *vino*",
+       "ich kam, er kam"
+      ],
+      [
+       "decir → *dije*, *dijo*",
+       "ich sagte, er sagte (sie sagten — *dijeron*)"
+      ],
+      [
+       "poner → *puse*, *puso*",
+       "ich stellte, er stellte"
+      ],
+      [
+       "poder → *pude*, *pudo*",
+       "ich konnte, er konnte"
+      ],
+      [
+       "dar → *di*, *dio*",
+       "ich gab, er gab"
+      ],
+      [
+       "ver → *vi*, *vio*",
+       "ich sah, er sah"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer compré pan y leche.",
+       "Gestern habe ich Brot und Milch gekauft."
+      ],
+      [
+       "El niño abrió la puerta y salió.",
+       "Der Junge öffnete die Tür und ging hinaus."
+      ],
+      [
+       "El lunes Pablo fue al bosque.",
+       "Am Montag ging Pablo in den Wald."
+      ],
+      [
+       "¿Qué hiciste ayer?",
+       "Was hast du gestern gemacht?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cantaba* — früher, normalerweise",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-ar* → *-aba*, *-er* und *-ir* → *-ía*. Die Formen für *yo* und *él / ella* sind gleich. Unregelmäßig sind nur drei Verben: *ser*, *ir* und *ver*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantaba",
+       "comía",
+       "vivía"
+      ],
+      [
+       "tú",
+       "cantabas",
+       "comías",
+       "vivías"
+      ],
+      [
+       "él / ella",
+       "cantaba",
+       "comía",
+       "vivía"
+      ],
+      [
+       "nosotros",
+       "cantábamos",
+       "comíamos",
+       "vivíamos"
+      ],
+      [
+       "vosotros",
+       "cantabais",
+       "comíais",
+       "vivíais"
+      ],
+      [
+       "ellos / ellas",
+       "cantaban",
+       "comían",
+       "vivían"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*ver*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "era",
+       "iba",
+       "veía"
+      ],
+      [
+       "tú",
+       "eras",
+       "ibas",
+       "veías"
+      ],
+      [
+       "él / ella",
+       "era",
+       "iba",
+       "veía"
+      ],
+      [
+       "nosotros",
+       "éramos",
+       "íbamos",
+       "veíamos"
+      ],
+      [
+       "vosotros",
+       "erais",
+       "ibais",
+       "veíais"
+      ],
+      [
+       "ellos / ellas",
+       "eran",
+       "iban",
+       "veían"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando era niño, vivía en Madrid.",
+       "Als ich ein Kind war, wohnte ich in Madrid. (eine Frau sagt *niña*)"
+      ],
+      [
+       "El abuelo tenía un perro.",
+       "Der Großvater hatte einen Hund."
+      ],
+      [
+       "La casa era grande y luminosa.",
+       "Das Haus war groß und hell."
+      ],
+      [
+       "Los niños jugaban en el patio todos los días.",
+       "Die Kinder spielten jeden Tag im Hof."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Welche Form wählt man?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Im Deutschen steht in beiden Sätzen „habe … gelernt“, im Spanischen sind die Formen verschieden:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer estudié mucho.",
+       "Gestern habe ich viel gelernt. (gestern, und das ist vorbei)"
+      ],
+      [
+       "Antes estudiaba mucho.",
+       "Früher habe ich viel gelernt. (normalerweise)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In einem Satz können beide stehen: *-aba / -ía* zeigt, was gerade andauerte, und die Form *canté* zeigt, was in dieser Zeit passierte."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Leía un libro cuando llegó mi hermano.",
+       "Ich las ein Buch, als mein Bruder kam."
+      ],
+      [
+       "Los niños jugaban en el jardín cuando el gato subió al tejado.",
+       "Die Kinder spielten im Garten, als die Katze auf das Dach kletterte."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Über heute und über etwas, das gerade erst passiert ist, sagt man in Spanien meistens *he comprado*, in Mexiko häufiger *compré*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy he comprado pan.",
+       "Heute habe ich Brot gekauft. (in Spanien)"
+      ],
+      [
+       "Hoy compré pan.",
+       "Heute habe ich Brot gekauft. (in Mexiko)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Gestern habe ich zwei Äpfel gegessen.",
+       "Ayer comí dos manzanas."
+      ],
+      [
+       "Heute habe ich viel gearbeitet.",
+       "Hoy he trabajado mucho."
+      ],
+      [
+       "Als ich ein Kind war, hatte ich eine Katze.",
+       "Cuando era niño, tenía un gato."
+      ],
+      [
+       "María öffnete das Fenster. (einmal, vorbei)",
+       "María abrió la ventana."
+      ],
+      [
+       "Hast du meinen Bruder gesehen? (heute)",
+       "¿Has visto a mi hermano?"
+      ],
+      [
+       "Gestern sind wir in den Wald gegangen.",
+       "Ayer fuimos al bosque."
+      ],
+      [
+       "Früher wohnte die Großmutter in einem Haus am See.",
+       "Antes la abuela vivía en una casa junto al lago."
+      ],
+      [
+       "Was sagte er? (damals, einmal)",
+       "¿Qué dijo?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach Lektion 21"
+}

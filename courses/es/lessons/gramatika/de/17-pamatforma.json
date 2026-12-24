@@ -1,0 +1,419 @@
+{
+ "id": "pageInfinitive",
+ "title": "Verb + Grundform",
+ "subtitle": "acabar de, empezar a, soler",
+ "intro": "Du kannst schon *tengo que estudiar* und *quiero comer* sagen. Genauso kann man sagen: Ich habe gerade gegessen, ich fange an zu arbeiten, ich kann schwimmen.",
+ "sections": [
+  {
+   "title": "Kurzer Überblick",
+   "b": [
+    {
+     "t": "text",
+     "s": "Das zweite Verb bleibt in der Grundform. Das erste ändert sich nach der Person, aber *hay que*, *para* und *sin* ändern sich nicht."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*acabar de*",
+       "gerade (etwas getan haben)"
+      ],
+      [
+       "*empezar a*",
+       "anfangen"
+      ],
+      [
+       "*dejar de*",
+       "aufhören"
+      ],
+      [
+       "*soler*",
+       "gewöhnlich etwas tun"
+      ],
+      [
+       "*hay que*",
+       "man muss"
+      ],
+      [
+       "*saber*",
+       "können (gelernt haben)"
+      ],
+      [
+       "*para*",
+       "um … zu"
+      ],
+      [
+       "*sin*",
+       "ohne … zu"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Acabo de comer.",
+       "Ich habe gerade gegessen."
+      ],
+      [
+       "Empiezo a trabajar mañana.",
+       "Morgen fange ich an zu arbeiten."
+      ],
+      [
+       "¿Sabes nadar?",
+       "Kannst du schwimmen?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "acabar",
+       "beenden, zu Ende machen"
+      ],
+      [
+       "empezar",
+       "anfangen"
+      ],
+      [
+       "soler",
+       "gewöhnlich etwas tun"
+      ],
+      [
+       "saber",
+       "wissen, können"
+      ],
+      [
+       "nadar",
+       "schwimmen"
+      ],
+      [
+       "tocar el piano",
+       "Klavier spielen"
+      ],
+      [
+       "llorar",
+       "weinen"
+      ],
+      [
+       "gritar",
+       "schreien"
+      ],
+      [
+       "mañana",
+       "morgen"
+      ],
+      [
+       "por la mañana",
+       "morgens, am Morgen"
+      ],
+      [
+       "en verano",
+       "im Sommer"
+      ],
+      [
+       "todo el día",
+       "den ganzen Tag"
+      ],
+      [
+       "temprano",
+       "früh"
+      ],
+      [
+       "cuando",
+       "als, wenn"
+      ],
+      [
+       "el bebé",
+       "das Baby"
+      ],
+      [
+       "irse",
+       "weggehen"
+      ],
+      [
+       "nada",
+       "nichts"
+      ],
+      [
+       "para",
+       "um … zu"
+      ],
+      [
+       "sin",
+       "ohne"
+      ],
+      [
+       "llegar",
+       "ankommen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Formen",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*empezar*",
+      "*soler*",
+      "*saber*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "empiezo",
+       "suelo",
+       "sé"
+      ],
+      [
+       "tú",
+       "empiezas",
+       "sueles",
+       "sabes"
+      ],
+      [
+       "él / ella",
+       "empieza",
+       "suele",
+       "sabe"
+      ],
+      [
+       "nosotros",
+       "empezamos",
+       "solemos",
+       "sabemos"
+      ],
+      [
+       "vosotros",
+       "empezáis",
+       "soléis",
+       "sabéis"
+      ],
+      [
+       "ellos / ellas",
+       "empiezan",
+       "suelen",
+       "saben"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*acabar* und *dejar* haben dieselben Endungen wie *cantar*. *hay que* ändert sich nicht."
+    }
+   ]
+  },
+  {
+   "title": "*acabar de*, *empezar a*, *dejar de*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*acabar de* zeigt, dass etwas gerade eben passiert ist. Im Deutschen benutzt man die Vergangenheit und „gerade“, im Spanischen steht *acabar* im Präsens."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo acaba de salir.",
+       "Pablo ist gerade hinausgegangen."
+      ],
+      [
+       "Acabamos de limpiar la cocina.",
+       "Wir haben gerade die Küche geputzt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vergiss die kleinen Wörter *a* und *de* nicht: *empezar a*, *dejar de*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a llorar.",
+       "Das Kind fängt an zu weinen."
+      ],
+      [
+       "¿Cuándo empiezas a estudiar?",
+       "Wann fängst du an zu lernen?"
+      ],
+      [
+       "¡Deja de gritar!",
+       "Hör auf zu schreien!"
+      ],
+      [
+       "El bebé deja de llorar cuando viene mamá.",
+       "Das Baby hört auf zu weinen, wenn Mama kommt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ohne *de* bedeutet *dejar* meistens „hinlegen“ oder „zurücklassen“: *Dejo el libro en la mesa.* — Ich lege das Buch auf den Tisch. Mit der Grundform ohne *de* bedeutet es „lassen, erlauben“."
+    }
+   ]
+  },
+  {
+   "title": "*soler* und *hay que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*soler* — das, was jemand gewöhnlich tut. Im Deutschen sagt man meistens einfach „normalerweise“, „gewöhnlich“ oder „meistens“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En verano solemos ir al lago.",
+       "Im Sommer gehen wir gewöhnlich zum See."
+      ],
+      [
+       "¿Qué sueles comer por la mañana?",
+       "Was isst du gewöhnlich am Morgen?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*hay que* — „man muss“, aber es wird nicht gesagt, wer. Sagst du, wer es tun muss, benutzt du *tener que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hay que comprar pan.",
+       "Man muss Brot kaufen."
+      ],
+      [
+       "Tengo que comprar pan.",
+       "Ich muss Brot kaufen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no tener que* bedeutet „nicht müssen“, nicht „nicht dürfen“: *No tienes que venir.* — Du musst nicht kommen. „Du darfst nicht“ ist *no puedes* oder *no debes*."
+    }
+   ]
+  },
+  {
+   "title": "*saber* oder *poder*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Im Deutschen sagt man oft für beides „können“. *saber* — ich habe es gelernt und kann es. *poder* — es ist mir jetzt möglich, oder ich darf es."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar, pero hoy no puedo.",
+       "Ich kann schwimmen, aber heute kann ich nicht."
+      ],
+      [
+       "La abuela sabe hacer pan.",
+       "Die Großmutter kann Brot backen."
+      ],
+      [
+       "¿Puedo abrir la ventana?",
+       "Darf ich das Fenster öffnen?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* und *sin* + Grundform",
+   "b": [
+    {
+     "t": "text",
+     "s": "*para* + Grundform — um etwas zu tun. *sin* + Grundform — ohne etwas zu tun."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo las tijeras para cortar el papel.",
+       "Ich nehme die Schere, um das Papier zu schneiden."
+      ],
+      [
+       "Ana sale sin cerrar la puerta.",
+       "Ana geht hinaus, ohne die Tür zu schließen."
+      ],
+      [
+       "Luis trabaja todo el día sin comer.",
+       "Luis arbeitet den ganzen Tag, ohne zu essen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "So sagt man es, wenn dieselbe Person beides tut. „Damit du …“ ist *para que*; darum geht es auf der Seite „Wenn, damit, bevor“."
+    }
+   ]
+  },
+  {
+   "title": "Achtung",
+   "b": [
+    {
+     "t": "text",
+     "s": "*me, te, lo* … kann man hinten an die Grundform anhängen oder vor das erste Verb stellen: *Acabo de verlo.* = *Lo acabo de ver.* — Ich habe ihn gerade gesehen. Bei *hay que* stehen sie nur hinten: *Hay que hacerlo.* — Man muss es machen."
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Wir sind gerade angekommen.",
+       "Acabamos de llegar."
+      ],
+      [
+       "Hör auf zu spielen und komm essen!",
+       "¡Deja de jugar y ven a comer!"
+      ],
+      [
+       "María fängt an zu singen.",
+       "María empieza a cantar."
+      ],
+      [
+       "Der Großvater steht gewöhnlich sehr früh auf.",
+       "El abuelo suele levantarse muy temprano."
+      ],
+      [
+       "Man muss das Fenster zumachen.",
+       "Hay que cerrar la ventana."
+      ],
+      [
+       "Meine Schwester kann Klavier spielen. (sie hat es gelernt)",
+       "Mi hermana sabe tocar el piano."
+      ],
+      [
+       "Ich lerne, um vorwärtszukommen.",
+       "Estudio para avanzar."
+      ],
+      [
+       "Er geht weg, ohne etwas zu sagen.",
+       "Se va sin decir nada."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach Lektion 21"
+}

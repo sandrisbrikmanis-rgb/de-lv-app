@@ -1,0 +1,278 @@
+{
+ "id": "pagePorPara",
+ "title": "Por und para",
+ "subtitle": "por ti, para ti",
+ "intro": "*para* zeigt, für wen oder für welchen Zweck etwas bestimmt ist. *por* zeigt den Grund, den Preis oder den Weg.",
+ "sections": [
+  {
+   "title": "Der wichtigste Unterschied",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*para*",
+       "für wen? wozu?",
+       "Zweck, Empfänger, Termin"
+      ],
+      [
+       "*por*",
+       "warum? für wie viel? wo entlang?",
+       "Grund, Preis, Weg"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El regalo es para Ana.",
+       "Das Geschenk ist für Ana."
+      ],
+      [
+       "Lo hago por Ana.",
+       "Ich tue das wegen Ana."
+      ],
+      [
+       "Paseamos por el bosque.",
+       "Wir gehen im Wald spazieren."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el regalo",
+       "das Geschenk"
+      ],
+      [
+       "pasear",
+       "spazieren gehen"
+      ],
+      [
+       "el español",
+       "Spanisch, die spanische Sprache"
+      ],
+      [
+       "la tarea",
+       "die Aufgabe, die Hausaufgabe"
+      ],
+      [
+       "la lluvia",
+       "der Regen"
+      ],
+      [
+       "la ayuda",
+       "die Hilfe"
+      ],
+      [
+       "el euro",
+       "der Euro"
+      ],
+      [
+       "el teléfono",
+       "das Telefon"
+      ],
+      [
+       "mi",
+       "mein, meine"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* — für wen und wozu",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Compro flores para mi madre.",
+       "Ich kaufe Blumen für meine Mutter. (Empfänger)"
+      ],
+      [
+       "Ana estudia español para trabajar en España.",
+       "Ana lernt Spanisch, um in Spanien zu arbeiten. (Zweck)"
+      ],
+      [
+       "El vaso es para el agua.",
+       "Das Glas ist für das Wasser. (wofür es gedacht ist)"
+      ],
+      [
+       "La tarea es para el lunes.",
+       "Die Aufgabe ist für Montag. (Termin)"
+      ],
+      [
+       "Para mí, es el mejor libro.",
+       "Für mich ist es das beste Buch. (Meinung)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Wenn dieselbe Person beides tut, steht nach *para* das Verb in der Grundform: *para trabajar* — um zu arbeiten."
+    }
+   ]
+  },
+  {
+   "title": "*por* — Grund, Preis, Weg",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salimos por la lluvia.",
+       "Wegen des Regens gehen wir nicht hinaus. (Grund)"
+      ],
+      [
+       "Gracias por la ayuda.",
+       "Danke für die Hilfe. (wofür man dankt)"
+      ],
+      [
+       "Compro el libro por diez euros.",
+       "Ich kaufe das Buch für zehn Euro. (Preis)"
+      ],
+      [
+       "El gato entra por la ventana.",
+       "Die Katze kommt durch das Fenster herein. (Weg)"
+      ],
+      [
+       "Hablo con la abuela por teléfono.",
+       "Ich spreche mit der Großmutter am Telefon. (Art der Verständigung)"
+      ],
+      [
+       "Luis está enfermo y hoy trabajo por él.",
+       "Luis ist krank, und heute arbeite ich für ihn. (an seiner Stelle)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Feste Ausdrücke mit *por*:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "por eso",
+       "deshalb"
+      ],
+      [
+       "por favor",
+       "bitte"
+      ],
+      [
+       "por ejemplo",
+       "zum Beispiel"
+      ],
+      [
+       "por fin",
+       "endlich"
+      ],
+      [
+       "por la mañana",
+       "morgens, am Morgen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ein Wort verändert die Bedeutung",
+   "b": [
+    {
+     "t": "text",
+     "s": "In diesen Paaren sind nur *por* und *para* verschieden, aber die Bedeutung ist anders."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué estudias?",
+       "Warum lernst du? (Grund)"
+      ],
+      [
+       "¿Para qué estudias?",
+       "Wozu lernst du? (Zweck)"
+      ],
+      [
+       "Lo hago por ti.",
+       "Ich tue das deinetwegen."
+      ],
+      [
+       "Lo hago para ti.",
+       "Ich mache das für dich. (du bekommst es)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Achtung",
+   "b": [
+    {
+     "t": "text",
+     "s": "Das deutsche „für“ ist nicht immer *para*: Bei Dank und Preis steht *por*, zum Beispiel *gracias por la ayuda* — danke für die Hilfe. Und spricht man über ein Thema, sagt man *hablar de*: *Hablamos de la casa.* — Wir sprechen über das Haus."
+    },
+    {
+     "t": "text",
+     "s": "„Um zu arbeiten“ heißt *para trabajar*, nicht *por trabajar*."
+    },
+    {
+     "t": "text",
+     "s": "*porque* (weil) schreibt man zusammen, die Frage *¿por qué?* (warum?) in zwei Wörtern und mit Akzent."
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Der Brief ist für den Großvater.",
+       "La carta es para el abuelo."
+      ],
+      [
+       "Ich kaufe Äpfel für zwei Euro.",
+       "Compro manzanas por dos euros."
+      ],
+      [
+       "Danke für das Buch.",
+       "Gracias por el libro."
+      ],
+      [
+       "Der Hund geht durch die Tür hinaus.",
+       "El perro sale por la puerta."
+      ],
+      [
+       "Luis arbeitet, um ein Auto zu kaufen.",
+       "Luis trabaja para comprar un coche."
+      ],
+      [
+       "Ich tue das wegen der Kinder.",
+       "Lo hago por los niños."
+      ],
+      [
+       "Ich bin krank, deshalb arbeite ich heute nicht.",
+       "Estoy enfermo, por eso hoy no trabajo."
+      ],
+      [
+       "Diese Schultasche ist für dich.",
+       "Esta mochila es para ti."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach Lektion 21"
+}

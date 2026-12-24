@@ -1,0 +1,442 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Verb mit Präposition",
+ "subtitle": "pensar en, soñar con, hablar de",
+ "intro": "Viele Verben haben eine feste Präposition. Oft ist es eine andere als im Deutschen, deshalb lernst du am besten beides zusammen.",
+ "sections": [
+  {
+   "title": "Jedes Verb hat seine Präposition",
+   "b": [
+    {
+     "t": "text",
+     "s": "Auch im Deutschen hat jedes dieser Verben eine eigene Präposition („an“, „von“, „über“), aber die spanische kann man daraus nicht erraten:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso en ti.",
+       "Ich denke an dich."
+      ],
+      [
+       "Sueño con una casa grande.",
+       "Ich träume von einem großen Haus."
+      ],
+      [
+       "Hablamos de la escuela.",
+       "Wir sprechen über die Schule."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nach der Präposition kann ein Nomen, *mí, ti, él* … oder ein Verb in der Grundform stehen. In der Frage steht die Präposition ganz am Anfang: *¿De qué habláis?* — Worüber sprecht ihr?"
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la fiesta",
+       "das Fest, die Party"
+      ],
+      [
+       "el fútbol",
+       "der Fußball"
+      ],
+      [
+       "el tiempo",
+       "die Zeit"
+      ],
+      [
+       "la familia",
+       "die Familie"
+      ],
+      [
+       "el juego",
+       "das Spiel"
+      ],
+      [
+       "el viaje",
+       "die Reise"
+      ],
+      [
+       "el mar",
+       "das Meer"
+      ],
+      [
+       "la música",
+       "die Musik"
+      ],
+      [
+       "llorar",
+       "weinen"
+      ],
+      [
+       "siempre",
+       "immer"
+      ],
+      [
+       "mi, mis",
+       "mein, meine"
+      ],
+      [
+       "su",
+       "sein, ihr"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mit *a*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ayudar a*",
+       "helfen (jemandem; etwas zu tun)"
+      ],
+      [
+       "*empezar a*",
+       "anfangen (etwas zu tun)",
+       "*empiezo, empieza*"
+      ],
+      [
+       "*aprender a*",
+       "lernen (etwas zu tun)"
+      ],
+      [
+       "*jugar a*",
+       "spielen (ein Spiel)",
+       "*juego, juega*"
+      ],
+      [
+       "*invitar a*",
+       "einladen zu"
+      ],
+      [
+       "*parecerse a*",
+       "ähnlich sein, ähneln",
+       "*me parezco, se parece*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a leer.",
+       "Der Junge fängt an zu lesen."
+      ],
+      [
+       "Los niños juegan al fútbol.",
+       "Die Kinder spielen Fußball."
+      ],
+      [
+       "Invito a mis amigos a la fiesta.",
+       "Ich lade meine Freunde zur Party ein."
+      ],
+      [
+       "Ana se parece a su madre.",
+       "Ana ähnelt ihrer Mutter."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mit *de*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hablar de*",
+       "sprechen über"
+      ],
+      [
+       "*acordarse de*",
+       "sich erinnern an",
+       "*me acuerdo, se acuerda*"
+      ],
+      [
+       "*olvidarse de*",
+       "vergessen"
+      ],
+      [
+       "*depender de*",
+       "abhängen von"
+      ],
+      [
+       "*reírse de*",
+       "lachen über",
+       "*me río, se ríe*"
+      ],
+      [
+       "*enamorarse de*",
+       "sich verlieben in"
+      ],
+      [
+       "*dejar de*",
+       "aufhören (etwas zu tun)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me acuerdo de la canción.",
+       "Ich erinnere mich nicht an das Lied."
+      ],
+      [
+       "Depende del tiempo.",
+       "Das hängt vom Wetter ab."
+      ],
+      [
+       "Luis se ríe del gato.",
+       "Luis lacht über die Katze."
+      ],
+      [
+       "La niña deja de llorar.",
+       "Das Mädchen hört auf zu weinen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mit *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*pensar en*",
+       "denken an",
+       "*pienso, piensa*"
+      ],
+      [
+       "*creer en*",
+       "glauben an"
+      ],
+      [
+       "*confiar en*",
+       "vertrauen",
+       "*confío, confía*"
+      ],
+      [
+       "*participar en*",
+       "teilnehmen an"
+      ],
+      [
+       "*fijarse en*",
+       "achten auf"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso mucho en mi familia.",
+       "Ich denke viel an meine Familie."
+      ],
+      [
+       "Confío en ti.",
+       "Ich vertraue dir."
+      ],
+      [
+       "Los alumnos participan en el juego.",
+       "Die Schüler nehmen an dem Spiel teil."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mit *con*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*soñar con*",
+       "träumen von",
+       "*sueño, sueña*"
+      ],
+      [
+       "*casarse con*",
+       "heiraten"
+      ],
+      [
+       "*encontrarse con*",
+       "treffen, sich treffen mit",
+       "*me encuentro, se encuentra*"
+      ],
+      [
+       "*contar con*",
+       "sich verlassen auf",
+       "*cuento, cuenta*"
+      ],
+      [
+       "*enfadarse con*",
+       "böse werden auf"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sueño con vivir junto al mar.",
+       "Ich träume davon, am Meer zu wohnen."
+      ],
+      [
+       "Elena se casa con Pablo.",
+       "Elena heiratet Pablo."
+      ],
+      [
+       "Siempre cuento contigo.",
+       "Ich verlasse mich immer auf dich."
+      ],
+      [
+       "La madre se enfada con el perro.",
+       "Die Mutter wird böse auf den Hund."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mit *por*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*preocuparse por*",
+       "sich Sorgen machen um"
+      ],
+      [
+       "*preguntar por*",
+       "fragen nach"
+      ],
+      [
+       "*interesarse por*",
+       "sich interessieren für"
+      ],
+      [
+       "*dar las gracias por*",
+       "sich bedanken für"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La abuela se preocupa por nosotros.",
+       "Die Großmutter macht sich Sorgen um uns."
+      ],
+      [
+       "Un hombre pregunta por ti.",
+       "Ein Mann fragt nach dir."
+      ],
+      [
+       "María se interesa por la música.",
+       "María interessiert sich für Musik."
+      ],
+      [
+       "Te doy las gracias por la carta.",
+       "Ich danke dir für den Brief."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Achtung",
+   "b": [
+    {
+     "t": "text",
+     "s": "Die Präposition kann die Bedeutung des Verbs verändern:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "contar — *contar con*",
+       "zählen, erzählen — sich verlassen auf"
+      ],
+      [
+       "dejar — *dejar de*",
+       "hinlegen, zurücklassen — aufhören"
+      ],
+      [
+       "preguntar a — *preguntar por*",
+       "jemanden fragen — nach jemandem fragen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Manchmal steht im Deutschen eine Präposition, im Spanischen aber nicht: *mirar el árbol* — auf den Baum schauen."
+    },
+    {
+     "t": "text",
+     "s": "*acordarse de* und *recordar* bedeuten beide „sich erinnern an“, aber nach *recordar* steht keine Präposition: *Recuerdo la canción.* — Ich erinnere mich an das Lied."
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Wovon träumst du?",
+       "¿Con qué sueñas?"
+      ],
+      [
+       "Wir denken an die Reise.",
+       "Pensamos en el viaje."
+      ],
+      [
+       "Der Junge ähnelt seinem Vater.",
+       "El niño se parece a su padre."
+      ],
+      [
+       "Wir fangen an zu arbeiten.",
+       "Empezamos a trabajar."
+      ],
+      [
+       "Erinnerst du dich an mich?",
+       "¿Te acuerdas de mí?"
+      ],
+      [
+       "Sie sprechen über das Buch.",
+       "Hablan del libro."
+      ],
+      [
+       "Die Lehrerin macht sich Sorgen um die Schüler.",
+       "La profesora se preocupa por los alumnos."
+      ],
+      [
+       "Ana heiratet Luis.",
+       "Ana se casa con Luis."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach Lektion 21"
+}

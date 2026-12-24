@@ -1,0 +1,372 @@
+{
+ "id": "pageDont",
+ "title": "Tu das nicht!",
+ "subtitle": "no comas, no te sientes, no lo hagas",
+ "intro": "Wenn man jemandem etwas verbietet, reicht „no“ allein nicht: Im Spanischen ändert sich auch das Verb.",
+ "sections": [
+  {
+   "title": "Eine andere Form als „tu das!“",
+   "b": [
+    {
+     "t": "text",
+     "s": "Den Imperativ *come* (iss!) kennst du schon. Aber „iss nicht!“ heißt nicht *no come*, sondern *no comas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Come la sopa!",
+       "Iss die Suppe!"
+      ],
+      [
+       "¡No comas las bayas!",
+       "Iss die Beeren nicht!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Die Formen sind dieselben wie auf der Seite „Ich will, dass du …“. Man kann es sich auch so merken: Nimm den höflichen Imperativ (Lektion 7) und hänge *-s* an. *cante* → *no cantes*, *abra* → *no abras*."
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "gritar",
+       "schreien"
+      ],
+      [
+       "tocar",
+       "anfassen, berühren"
+      ],
+      [
+       "esperar",
+       "warten"
+      ],
+      [
+       "olvidar",
+       "vergessen"
+      ],
+      [
+       "preocuparse",
+       "sich Sorgen machen"
+      ],
+      [
+       "fumar",
+       "rauchen"
+      ],
+      [
+       "nada",
+       "nichts"
+      ],
+      [
+       "sin",
+       "ohne"
+      ],
+      [
+       "todavía",
+       "noch"
+      ],
+      [
+       "por favor",
+       "bitte"
+      ],
+      [
+       "triste",
+       "traurig"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wie man das bildet",
+   "b": [
+    {
+     "t": "text",
+     "s": "Verben auf *-ar* haben in der Endung ein *e*, Verben auf *-er* und *-ir* ein *a*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*canta* → *no cantes*",
+       "sing! → sing nicht!"
+      ],
+      [
+       "*come* → *no comas*",
+       "iss! → iss nicht!"
+      ],
+      [
+       "*abre* → *no abras*",
+       "öffne! → öffne nicht!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Die Endung zeigt, wen man anspricht:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*no cantes*, *no comas*, *no abras*",
+       "sing nicht, iss nicht, öffne nicht",
+       "tú — zu einem Freund oder einer Freundin"
+      ],
+      [
+       "*no cantéis*, *no comáis*, *no abráis*",
+       "singt nicht, esst nicht, öffnet nicht",
+       "vosotros — zu mehreren Freunden"
+      ],
+      [
+       "*no cante*, *no coma*, *no abra*",
+       "singen Sie nicht, essen Sie nicht, öffnen Sie nicht",
+       "usted — zu einer Person, höflich"
+      ],
+      [
+       "*no canten*, *no coman*, *no abran*",
+       "singen Sie nicht, essen Sie nicht, öffnen Sie nicht",
+       "ustedes — zu mehreren, höflich"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No cantes ahora.",
+       "Sing jetzt nicht!"
+      ],
+      [
+       "No abráis la ventana.",
+       "Öffnet das Fenster nicht!"
+      ],
+      [
+       "Señora García, no abra la puerta.",
+       "Frau García, öffnen Sie die Tür nicht!"
+      ],
+      [
+       "No griten, por favor.",
+       "Schreien Sie bitte nicht! (höflich, zu mehreren)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bei *usted* und *ustedes* ist die Form dieselbe wie im normalen Imperativ: *abra* — *no abra*. In Mexiko sagt man *vosotros* nicht: Auch zu Freunden sagt man *no canten*."
+    }
+   ]
+  },
+  {
+   "title": "Häufige unregelmäßige Verben",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bei vielen hilft die Form für *yo*: *hago* → *no hagas*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer (*hago*) → *no hagas*",
+       "mach nicht"
+      ],
+      [
+       "decir (*digo*) → *no digas*",
+       "sag nicht"
+      ],
+      [
+       "salir (*salgo*) → *no salgas*",
+       "geh nicht hinaus"
+      ],
+      [
+       "venir (*vengo*) → *no vengas*",
+       "komm nicht"
+      ],
+      [
+       "poner (*pongo*) → *no pongas*",
+       "stell nicht, leg nicht"
+      ],
+      [
+       "cerrar (*cierro*) → *no cierres*",
+       "mach nicht zu"
+      ],
+      [
+       "ir → *no vayas*",
+       "geh nicht"
+      ],
+      [
+       "ser → *no seas*",
+       "sei nicht",
+       "wie du bist: *no seas perezoso*"
+      ],
+      [
+       "estar → *no estés*",
+       "sei nicht",
+       "wie du dich fühlst: *no estés triste*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Manchmal ändert sich ein Buchstabe, damit der Laut gleich bleibt: *tocar* → *no toques*, *jugar* → *no juegues*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salgas sin el gorro.",
+       "Geh nicht ohne die Mütze hinaus!"
+      ],
+      [
+       "No digas nada.",
+       "Sag nichts!"
+      ],
+      [
+       "No vayas al bosque de noche.",
+       "Geh nachts nicht in den Wald!"
+      ],
+      [
+       "No seas perezoso.",
+       "Sei nicht faul!"
+      ],
+      [
+       "No toques el cuchillo.",
+       "Fass das Messer nicht an!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wohin kommen *me, te, lo*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Im normalen Imperativ schreibt man diese Wörtchen hinten mit dem Verb zusammen. Im verneinten stehen sie getrennt, zwischen *no* und dem Verb."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siéntate* → *no te sientes*",
+       "setz dich! → setz dich nicht!"
+      ],
+      [
+       "*sentaos* → *no os sentéis*",
+       "setzt euch! → setzt euch nicht!"
+      ],
+      [
+       "*siéntese* → *no se siente*",
+       "setzen Sie sich! → setzen Sie sich nicht! (zu einer Person)"
+      ],
+      [
+       "*ayúdame* → *no me ayudes*",
+       "hilf mir! → hilf mir nicht!"
+      ],
+      [
+       "*hazlo* → *no lo hagas*",
+       "mach das! → mach das nicht!"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No te levantes.",
+       "Steh nicht auf!"
+      ],
+      [
+       "No me esperes.",
+       "Warte nicht auf mich!"
+      ],
+      [
+       "No os sentéis en el suelo.",
+       "Setzt euch nicht auf den Boden!"
+      ],
+      [
+       "No lo abras todavía.",
+       "Mach es noch nicht auf!"
+      ],
+      [
+       "No te preocupes.",
+       "Mach dir keine Sorgen!"
+      ],
+      [
+       "Señora García, no se preocupe.",
+       "Frau García, machen Sie sich keine Sorgen!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sind es zwei Wörtchen, sagt man zuerst, wem, und dann, was: *No me lo digas.* — Sag es mir nicht! Im Deutschen ist die Reihenfolge hier umgekehrt."
+    }
+   ]
+  },
+  {
+   "title": "Achtung",
+   "b": [
+    {
+     "t": "text",
+     "s": "*No canta.* ist kein Imperativ. Es bedeutet „er singt nicht“ oder „sie singt nicht“. „Sing nicht!“ heißt *No cantes.*"
+    },
+    {
+     "t": "text",
+     "s": "Auf Schildern, die sich an alle richten, steht oft die Grundform, genauso wie im Deutschen: *No tocar.* — Nicht berühren! *No fumar.* — Nicht rauchen!"
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Iss jetzt nicht!",
+       "No comas ahora."
+      ],
+      [
+       "Mach das Fenster nicht auf!",
+       "No abras la ventana."
+      ],
+      [
+       "Sprecht nicht!",
+       "No habléis."
+      ],
+      [
+       "Setz dich nicht auf den Tisch!",
+       "No te sientes en la mesa."
+      ],
+      [
+       "Schrei nicht!",
+       "No grites."
+      ],
+      [
+       "Mach das nicht!",
+       "No lo hagas."
+      ],
+      [
+       "Frau García, kommen Sie heute nicht!",
+       "Señora García, no venga hoy."
+      ],
+      [
+       "Vergiss die Schlüssel nicht!",
+       "No olvides las llaves."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach der Seite „Ich will, dass du …“"
+}

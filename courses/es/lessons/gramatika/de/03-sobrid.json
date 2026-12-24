@@ -1,0 +1,333 @@
+{
+ "id": "pageNow",
+ "title": "Was gerade jetzt passiert",
+ "subtitle": "estoy cantando",
+ "intro": "Im Deutschen kann „ich singe“ sowohl „jetzt gerade“ als auch „allgemein“ bedeuten. Im Spanischen gibt es eine besondere Form für das, was in diesem Moment passiert.",
+ "sections": [
+  {
+   "title": "*estoy cantando* — ich singe gerade",
+   "b": [
+    {
+     "t": "text",
+     "s": "*estar* + Form auf *-ndo* zeigt, dass eine Handlung gerade läuft: Sie hat angefangen und ist noch nicht zu Ende."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué estás haciendo?",
+       "Was machst du gerade?"
+      ],
+      [
+       "Estoy escribiendo una carta.",
+       "Ich schreibe gerade einen Brief."
+      ],
+      [
+       "Los niños están jugando en el jardín.",
+       "Die Kinder spielen gerade im Garten."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ahora",
+       "jetzt"
+      ],
+      [
+       "ahora mismo",
+       "jetzt gerade, genau jetzt"
+      ],
+      [
+       "todavía",
+       "noch, immer noch"
+      ],
+      [
+       "el bebé",
+       "das Baby"
+      ],
+      [
+       "las gafas",
+       "die Brille (im Spanischen Plural)"
+      ],
+      [
+       "la cena",
+       "das Abendessen"
+      ],
+      [
+       "dormir",
+       "schlafen"
+      ],
+      [
+       "llorar",
+       "weinen"
+      ],
+      [
+       "llover",
+       "regnen"
+      ],
+      [
+       "cocinar",
+       "kochen"
+      ],
+      [
+       "buscar",
+       "suchen"
+      ],
+      [
+       "esperar",
+       "warten"
+      ],
+      [
+       "mis",
+       "meine (mehrere Dinge oder Personen)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wie bildet man das?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nimm *estar* im Präsens und setze das zweite Wort dazu: *-ar* → *-ando*, *-er* und *-ir* → *-iendo*. Das zweite Wort ändert sich weder nach der Person noch nach dem Geschlecht."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*estar*",
+      "*cantar*",
+      "*comer*",
+      "*escribir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estoy",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "tú",
+       "estás",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "él / ella",
+       "está",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "nosotros",
+       "estamos",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "vosotros",
+       "estáis",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "ellos / ellas",
+       "están",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bei einigen Verben ändert sich der Vokal: e → i, o → u. Würde *-iendo* nach einem Vokal stehen, schreibt man *-yendo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dormir → *durmiendo*",
+       "schläft gerade"
+      ],
+      [
+       "decir → *diciendo*",
+       "sagt gerade"
+      ],
+      [
+       "venir → *viniendo*",
+       "kommt gerade"
+      ],
+      [
+       "seguir → *siguiendo*",
+       "folgt gerade"
+      ],
+      [
+       "leer → *leyendo*",
+       "liest gerade"
+      ],
+      [
+       "oír → *oyendo*",
+       "hört gerade"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé está durmiendo.",
+       "Das Baby schläft gerade."
+      ],
+      [
+       "¿Qué estás leyendo?",
+       "Was liest du gerade?"
+      ],
+      [
+       "Está lloviendo.",
+       "Es regnet gerade."
+      ],
+      [
+       "Ana no está trabajando ahora.",
+       "Ana arbeitet jetzt nicht. (in diesem Moment)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* steht vor *estar*. Die Wörter *me, te, lo, se* stehen vor *estar* oder man hängt sie hinten an; dann schreibt man einen Akzent: *Lo estoy buscando* oder *Estoy buscándolo* — ich suche es gerade."
+    }
+   ]
+  },
+  {
+   "title": "*canta* oder *está cantando*?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis trabaja en una escuela.",
+       "Luis arbeitet in einer Schule. (allgemein, das ist sein Beruf)"
+      ],
+      [
+       "Luis está trabajando.",
+       "Luis arbeitet gerade."
+      ],
+      [
+       "Elena canta muy bien.",
+       "Elena singt sehr gut. (allgemein)"
+      ],
+      [
+       "Elena está cantando en la cocina.",
+       "Elena singt gerade in der Küche."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Auch mit dem normalen Präsens kann man über diesen Moment sprechen: *¿Qué haces?* — Was machst du? Die Form auf *-ndo* betont diesen Moment."
+    }
+   ]
+  },
+  {
+   "title": "Immer noch etwas tun: *seguir* + *-ndo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*seguir* kennst du als „folgen“. Zusammen mit *-ndo* bedeutet es „weiter etwas tun, immer noch etwas tun“. Genauso benutzt man *continuar*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño sigue llorando.",
+       "Das Kind weint immer noch."
+      ],
+      [
+       "Sigo viviendo en Riga.",
+       "Ich wohne immer noch in Riga."
+      ],
+      [
+       "El bebé todavía está durmiendo.",
+       "Das Baby schläft noch."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Achtung",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Sitzen“ und „stehen“ drückt man im Spanischen nicht mit der Form auf *-ndo* aus: *está sentado* — er sitzt, *está de pie* — er steht."
+    },
+    {
+     "t": "text",
+     "s": "Bei *ser, estar, tener, querer* und *poder* benutzt man für das, was gerade ist, meistens das einfache Präsens: *Ahora tengo tiempo.* — Jetzt habe ich Zeit. Genauso bei *ir* und *venir*: *¿Adónde vas?* — Wohin gehst du?"
+    },
+    {
+     "t": "text",
+     "s": "Für Pläne in der Zukunft benutzt man diese Form nicht, obwohl man das im Englischen tut. „Morgen arbeite ich“ heißt *Mañana trabajo*."
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Der Großvater schläft jetzt gerade.",
+       "El abuelo está durmiendo ahora mismo."
+      ],
+      [
+       "Wir kochen gerade das Abendessen.",
+       "Estamos cocinando la cena."
+      ],
+      [
+       "Mit wem sprichst du gerade?",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "María liest gerade ein Buch.",
+       "María está leyendo un libro."
+      ],
+      [
+       "Ich suche gerade meine Brille.",
+       "Estoy buscando mis gafas."
+      ],
+      [
+       "Es regnet immer noch. (mit *seguir*)",
+       "Sigue lloviendo."
+      ],
+      [
+       "Sie sitzen im Garten.",
+       "Están sentados en el jardín."
+      ],
+      [
+       "Ich warte gerade auf dich.",
+       "Te estoy esperando."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach Lektion 19"
+}

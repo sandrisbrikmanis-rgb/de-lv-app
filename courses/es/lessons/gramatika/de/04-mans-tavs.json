@@ -1,0 +1,363 @@
+{
+ "id": "pagePossessives",
+ "title": "Mein, dein, sein",
+ "subtitle": "mi, tu, su, mío",
+ "intro": "Possessivpronomen zeigen, wem etwas gehört. Im Spanischen gibt es eine kurze Form vor dem Nomen und eine lange Form, die allein stehen kann.",
+ "sections": [
+  {
+   "title": "Kurze und lange Form",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mi libro*",
+       "mein Buch",
+       "kurze Form: vor dem Nomen"
+      ],
+      [
+       "*El libro es mío.*",
+       "Das Buch ist meins.",
+       "lange Form: Danach steht kein Nomen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano vive en Riga.",
+       "Mein Bruder wohnt in Riga."
+      ],
+      [
+       "¿Dónde está tu mochila?",
+       "Wo ist deine Schultasche?"
+      ],
+      [
+       "Este bolígrafo es mío.",
+       "Dieser Kugelschreiber ist meiner."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "los padres",
+       "die Eltern"
+      ],
+      [
+       "el abrigo",
+       "der Mantel"
+      ],
+      [
+       "el paraguas",
+       "der Regenschirm"
+      ],
+      [
+       "las gafas",
+       "die Brille (im Spanischen Plural)"
+      ],
+      [
+       "la maleta",
+       "der Koffer"
+      ],
+      [
+       "el vecino, la vecina",
+       "der Nachbar, die Nachbarin"
+      ],
+      [
+       "el nombre",
+       "der Name (einer Person)"
+      ],
+      [
+       "nuevo, nueva",
+       "neu (von Dingen)"
+      ],
+      [
+       "simpático, simpática",
+       "nett, sympathisch"
+      ],
+      [
+       "¿de quién?",
+       "wem gehört?, wessen?"
+      ],
+      [
+       "¿cuál?",
+       "welcher?, welche?, welches?"
+      ],
+      [
+       "los hijos",
+       "die Kinder (Söhne und Töchter); auch: die Söhne"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mi, tu, su* — vor dem Nomen",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "eine Sache",
+      "mehrere Sachen"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mi",
+       "mis"
+      ],
+      [
+       "tú",
+       "tu",
+       "tus"
+      ],
+      [
+       "él / ella",
+       "su",
+       "sus"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "su",
+       "sus"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Die Endung *-s* zeigt, dass es mehrere Sachen sind, nicht mehrere Besitzer: *su libro* — sein oder ihr Buch, *sus libros* — seine oder ihre Bücher."
+    },
+    {
+     "t": "text",
+     "s": "Nach dem Geschlecht ändern sich nur *nuestro* und *vuestro*, und sie richten sich nach der Sache: *nuestro coche*, *nuestra casa*. Davor steht kein Artikel: *mi casa*, nicht *la mi casa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mis padres trabajan mucho.",
+       "Meine Eltern arbeiten viel."
+      ],
+      [
+       "Tus amigos son muy simpáticos.",
+       "Deine Freunde sind sehr nett."
+      ],
+      [
+       "Nuestra casa es pequeña.",
+       "Unser Haus ist klein."
+      ],
+      [
+       "¿Vuestros hijos van a la escuela?",
+       "Gehen eure Kinder in die Schule?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In Mexiko benutzt man *vosotros* nicht, deshalb sagt man dort *su* statt *vuestro*."
+    }
+   ]
+  },
+  {
+   "title": "*su* — sein, ihr oder Ihr",
+   "b": [
+    {
+     "t": "text",
+     "s": "*su* kann sehr vieles bedeuten. Meistens versteht man es aus dem Gespräch. Wenn es klarer sein soll, sagt man *de él, de ella, de ellos, de usted* oder nennt die Person."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Señora García, ¿es este su abrigo?",
+       "Frau García, ist das Ihr Mantel?"
+      ],
+      [
+       "Luis y Ana viven aquí. La casa es de ella.",
+       "Luis und Ana wohnen hier. Das Haus gehört ihr."
+      ],
+      [
+       "El coche de Pablo es nuevo.",
+       "Pablos Auto ist neu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mío, tuyo, suyo* — ohne Nomen danach",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "eine Sache",
+      "mehrere Sachen"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mío, mía",
+       "míos, mías"
+      ],
+      [
+       "tú",
+       "tuyo, tuya",
+       "tuyos, tuyas"
+      ],
+      [
+       "él / ella",
+       "suyo, suya",
+       "suyos, suyas"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "suyo, suya",
+       "suyos, suyas"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Diese Formen richten sich in Geschlecht und Zahl nach der Sache: *el abrigo es mío*, *la maleta es mía*, *las gafas son mías*. Nach *ser* steht meistens kein Artikel."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Es tuyo este paraguas?",
+       "Ist dieser Regenschirm deiner?"
+      ],
+      [
+       "Estas llaves no son mías.",
+       "Diese Schlüssel sind nicht meine."
+      ],
+      [
+       "Mi coche es rojo y el tuyo es azul.",
+       "Mein Auto ist rot und deins ist blau."
+      ],
+      [
+       "Elena es amiga mía.",
+       "Elena ist eine Freundin von mir."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mit Artikel bedeutet es „meiner, meine, deine …“ als Ersatz für das Nomen: *el mío, la mía, los tuyos*. Die lange Form kann auch hinter dem Nomen stehen: *un amigo mío* — ein Freund von mir."
+    }
+   ]
+  },
+  {
+   "title": "Wem gehört das?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Man fragt *¿De quién es …?*, wenn es eine Sache ist, und *¿De quién son …?*, wenn es mehrere sind. In der Antwort sagt man *Es de* + Person oder *Es mío*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿De quién es este abrigo? — Es de mi hermana.",
+       "Wem gehört dieser Mantel? — Er gehört meiner Schwester."
+      ],
+      [
+       "¿De quién son estas gafas? — Son mías.",
+       "Wem gehört diese Brille? — Das ist meine."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Achtung",
+   "b": [
+    {
+     "t": "text",
+     "s": "Im Deutschen unterscheidet man „sein“ und „ihr“, im Spanischen steht für beides *su*. *Busco mi libro.* — Ich suche mein Buch. *Pablo busca su libro.* — Pablo sucht sein Buch (oder das Buch von jemand anderem — das versteht man aus dem Gespräch). Man wählt *mi, tu, su* also danach, wem die Sache gehört, aber nicht danach, ob es ein Mann oder eine Frau ist."
+    },
+    {
+     "t": "text",
+     "s": "Bei Körperteilen und bei Kleidung, die man trägt, benutzt man oft den Artikel und nicht *mi*: *Levanto la mano.* — Ich hebe die Hand."
+    },
+    {
+     "t": "text",
+     "s": "Der Akzent verändert die Bedeutung: *tu* — dein, *tú* — du; *mi* — mein, *mí* — mir, mich (nach einer Präposition: *para mí*)."
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Meine Schwester arbeitet in einer Schule.",
+       "Mi hermana trabaja en una escuela."
+      ],
+      [
+       "Wo sind deine Schlüssel?",
+       "¿Dónde están tus llaves?"
+      ],
+      [
+       "Unsere Nachbarn sind nett.",
+       "Nuestros vecinos son simpáticos."
+      ],
+      [
+       "Wie ist dein Name?",
+       "¿Cuál es tu nombre?"
+      ],
+      [
+       "Dieser Koffer ist nicht meiner.",
+       "Esta maleta no es mía."
+      ],
+      [
+       "Wem gehört diese Schultasche?",
+       "¿De quién es esta mochila?"
+      ],
+      [
+       "Das ist Pablos Schultasche.",
+       "Es la mochila de Pablo."
+      ],
+      [
+       "María schreibt ihrer Mutter.",
+       "María le escribe a su madre."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach Lektion 20"
+}
