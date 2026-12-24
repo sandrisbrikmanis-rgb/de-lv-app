@@ -1,0 +1,582 @@
+{
+ "id": "pagePastForms",
+ "title": "Geçmiş zaman: değişen biçimler",
+ "subtitle": "pidió, durmió, leyó, trajo, resuelto",
+ "intro": "Geçmiş zamanın *canté* ve *he cantado* biçimlerini zaten biliyorsun. Sık kullanılan bazı fiillerde bu biçimlerde bir harf ya da ek değişir. Burada bunun hangi fiillerde ve ne zaman olduğunu göreceksin.",
+ "sections": [
+  {
+   "title": "Kısa özet",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana pidió un café.",
+       "Ana bir kahve istedi."
+      ],
+      [
+       "El niño leyó el libro.",
+       "Çocuk kitabı okudu."
+      ],
+      [
+       "El abuelo trajo manzanas.",
+       "Dede elma getirdi."
+      ],
+      [
+       "He resuelto el problema.",
+       "Sorunu çözdüm."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "İlk iki cümlede yalnızca *él / ella* ve *ellos / ellas* biçimleri değişir. Üçüncüsünde bütün kişiler değişir. Dördüncüsünde *he, has, ha* sonrasındaki biçim değişir."
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pedir",
+       "istemek, rica etmek"
+      ],
+      [
+       "dormir",
+       "uyumak"
+      ],
+      [
+       "traer",
+       "getirmek"
+      ],
+      [
+       "conducir",
+       "araba kullanmak"
+      ],
+      [
+       "el juego",
+       "oyun"
+      ],
+      [
+       "rápido",
+       "hızlı, çabuk"
+      ],
+      [
+       "ayer",
+       "dün"
+      ],
+      [
+       "el café",
+       "kahve"
+      ],
+      [
+       "el problema",
+       "sorun, problem"
+      ],
+      [
+       "el ruido",
+       "gürültü"
+      ],
+      [
+       "la historia",
+       "hikâye"
+      ],
+      [
+       "la noticia",
+       "haber"
+      ],
+      [
+       "el paraguas",
+       "şemsiye"
+      ],
+      [
+       "traducir",
+       "çevirmek, tercüme etmek"
+      ],
+      [
+       "construir",
+       "inşa etmek, (ev) yapmak"
+      ],
+      [
+       "resolver",
+       "çözmek"
+      ],
+      [
+       "morir",
+       "ölmek"
+      ],
+      [
+       "devolver",
+       "geri vermek, iade etmek"
+      ],
+      [
+       "descubrir",
+       "keşfetmek, ortaya çıkarmak"
+      ],
+      [
+       "mal",
+       "kötü (nasıl?)"
+      ],
+      [
+       "el vecino",
+       "komşu"
+      ],
+      [
+       "los abuelos",
+       "büyükanne ile dede"
+      ],
+      [
+       "tarde",
+       "geç"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*pidió*, *durmió*: *-ir* fiilleri",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bir *-ir* fiilinde şimdiki zamanda ünlü değişiyorsa (*pido*, *duermo*), geçmiş zamanın *canté* biçiminde ünlü yalnızca *él / ella* ve *ellos / ellas* biçimlerinde değişir: *e* yerine *i*, *o* yerine *u* gelir. Diğer biçimler düzenlidir. İstisnalar *venir* ve *decir* fiilleridir: *vino*, *dijo*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*pedir*",
+      "*dormir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "pedí",
+       "dormí"
+      ],
+      [
+       "tú",
+       "pediste",
+       "dormiste"
+      ],
+      [
+       "él / ella",
+       "pidió",
+       "durmió"
+      ],
+      [
+       "nosotros",
+       "pedimos",
+       "dormimos"
+      ],
+      [
+       "vosotros",
+       "pedisteis",
+       "dormisteis"
+      ],
+      [
+       "ellos / ellas",
+       "pidieron",
+       "durmieron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "sentir → *sintió*, *sintieron*",
+       "hissetti, hissettiler"
+      ],
+      [
+       "preferir → *prefirió*, *prefirieron*",
+       "tercih etti, tercih ettiler"
+      ],
+      [
+       "servir → *sirvió*, *sirvieron*",
+       "servis yaptı, servis yaptılar"
+      ],
+      [
+       "vestirse → *se vistió*, *se vistieron*",
+       "giyindi, giyindiler"
+      ],
+      [
+       "morir → *murió*, *murieron*",
+       "öldü, öldüler"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer dormí bien, pero Ana durmió mal.",
+       "Dün ben iyi uyudum, ama Ana kötü uyudu."
+      ],
+      [
+       "Los niños pidieron agua.",
+       "Çocuklar su istedi."
+      ],
+      [
+       "El perro del vecino murió ayer.",
+       "Komşunun köpeği dün öldü."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cerré*, *conté*: *-ar* ve *-er* fiilleri",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-ar* ve *-er* ile biten fiillerde şimdiki zamandaki değişim, geçmiş zamanın *canté* biçiminde genellikle kaybolur: *cierro*, ama *cerré*; *cuento*, ama *conté*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cerrar: *cierro* → *cerré*",
+       "kapatıyorum → kapattım"
+      ],
+      [
+       "contar: *cuento* → *conté*",
+       "anlatıyorum → anlattım"
+      ],
+      [
+       "volver: *vuelvo* → *volví*",
+       "dönüyorum → döndüm"
+      ],
+      [
+       "perder: *pierdo* → *perdí*",
+       "kaybediyorum → kaybettim"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer cerré la ventana.",
+       "Dün pencereyi kapattım."
+      ],
+      [
+       "La abuela contó una historia.",
+       "Büyükanne bir hikâye anlattı."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "En sık görülen istisnalar *tener*, *querer* ve *poder* fiilleridir: *tuve*, *tuvo* — bende vardı, onda vardı; *quise*, *quiso* — istedim, istedi; *pude*, *pudo* — yapabildim, yapabildi."
+    }
+   ]
+  },
+  {
+   "title": "*leyó*, *oyó*: ünlüler arasında *y*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-ió* ve *-ieron*, okunan bir ünlüden sonra gelirse *i* yerine *y* yazılır. Bu da yalnızca *él / ella* ve *ellos / ellas* biçimlerinde olur. *leer* ve *oír* fiillerinin diğer biçimlerinde *í* üzerinde vurgu işareti vardır: *leíste*, *oíste*. *construir* fiilinin bu biçimlerinde işaret yoktur: *construiste*; işaret yalnızca *construí* ve *construyó* biçimlerinde vardır."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*leer*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "leí",
+       "oí"
+      ],
+      [
+       "tú",
+       "leíste",
+       "oíste"
+      ],
+      [
+       "él / ella",
+       "leyó",
+       "oyó"
+      ],
+      [
+       "nosotros",
+       "leímos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "leísteis",
+       "oísteis"
+      ],
+      [
+       "ellos / ellas",
+       "leyeron",
+       "oyeron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "creer → *creyó*, *creyeron*",
+       "inandı, inandılar"
+      ],
+      [
+       "caerse → *se cayó*, *se cayeron*",
+       "düştü, düştüler"
+      ],
+      [
+       "construir → *construyó*, *construyeron*",
+       "inşa etti, inşa ettiler"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los padres leyeron la carta.",
+       "Anne ve baba mektubu okudu."
+      ],
+      [
+       "Pablo oyó un ruido en la cocina.",
+       "Pablo mutfakta bir gürültü duydu."
+      ],
+      [
+       "Mi abuelo construyó esta casa.",
+       "Bu evi dedem yaptı."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*traje*, *traduje*: *j* ile kurulan biçimler",
+   "b": [
+    {
+     "t": "text",
+     "s": "*traer*, *decir* ve *-ducir* ile biten fiiller, geçmiş zamanın *canté* biçiminde bütün kişilerde *j* alır. *ellos / ellas* biçiminde ek *-ieron* değil, *-eron* olur."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*traer*",
+      "*conducir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "traje",
+       "conduje"
+      ],
+      [
+       "tú",
+       "trajiste",
+       "condujiste"
+      ],
+      [
+       "él / ella",
+       "trajo",
+       "condujo"
+      ],
+      [
+       "nosotros",
+       "trajimos",
+       "condujimos"
+      ],
+      [
+       "vosotros",
+       "trajisteis",
+       "condujisteis"
+      ],
+      [
+       "ellos / ellas",
+       "trajeron",
+       "condujeron"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Burada son harfte vurgu işareti yoktur: *trajo*, *condujo*. *hizo*, *tuvo*, *vino* da böyledir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los abuelos trajeron pan y leche.",
+       "Büyükanneyle dede ekmek ve süt getirdi."
+      ],
+      [
+       "Ayer conduje yo.",
+       "Dün arabayı ben kullandım."
+      ],
+      [
+       "Elena tradujo la carta.",
+       "Elena mektubu çevirdi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*muerto*, *resuelto*: *he, has, ha* sonrasında",
+   "b": [
+    {
+     "t": "text",
+     "s": "En sık görülen istisnalar “Geçmiş zaman” sayfasında vardı. Burada birkaç tane daha var."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "morir → *muerto*",
+       "ölmüş, ölü"
+      ],
+      [
+       "cubrir → *cubierto*",
+       "örtülmüş, kaplanmış"
+      ],
+      [
+       "descubrir → *descubierto*",
+       "keşfedilmiş"
+      ],
+      [
+       "resolver → *resuelto*",
+       "çözülmüş"
+      ],
+      [
+       "devolver → *devuelto*",
+       "geri verilmiş"
+      ],
+      [
+       "describir → *descrito*",
+       "tarif edilmiş, betimlenmiş"
+      ],
+      [
+       "leer → *leído*",
+       "okunmuş",
+       "*í* üzerinde vurgu işaretiyle"
+      ],
+      [
+       "traer → *traído*",
+       "getirilmiş",
+       "*í* üzerinde vurgu işaretiyle"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Has devuelto el libro?",
+       "Kitabı geri verdin mi?"
+      ],
+      [
+       "Hemos leído la noticia.",
+       "Haberi okuduk."
+      ],
+      [
+       "Ana ha traído el paraguas.",
+       "Ana şemsiyeyi getirdi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Türemiş fiiller temel fiil gibi değişir",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bir fiilin içinde tanıdığın bir fiili görüyorsan genellikle onun biçimleri geçerlidir: *tener* → *tuvo*, bu yüzden *mantener* → *mantuvo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "poner → *proponer*: *propuso*",
+       "önermek: önerdi"
+      ],
+      [
+       "tener → *mantener*: *mantuvo*",
+       "korumak, sürdürmek: korudu"
+      ],
+      [
+       "hacer → *deshacer*: *deshizo*",
+       "bozmak, sökmek: bozdu"
+      ],
+      [
+       "volver → *devolver*: *devolvió*",
+       "geri vermek: geri verdi"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis propuso un juego.",
+       "Luis bir oyun önerdi."
+      ],
+      [
+       "Ana devolvió la llave.",
+       "Ana anahtarı geri verdi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Çocuklar kötü uyudu. (dün)",
+       "Los niños durmieron mal."
+      ],
+      [
+       "Ekmek istedim. (dün; *pedir* ile)",
+       "Pedí pan."
+      ],
+      [
+       "María dün mektubu okudu.",
+       "María leyó la carta ayer."
+      ],
+      [
+       "Dün elma getirdiler.",
+       "Ayer trajeron manzanas."
+      ],
+      [
+       "Dün bir hikâye anlattım.",
+       "Ayer conté una historia."
+      ],
+      [
+       "Dede köpeği duydu. (dün)",
+       "El abuelo oyó al perro."
+      ],
+      [
+       "Sorunu çözdün mü? (bugün)",
+       "¿Has resuelto el problema?"
+      ],
+      [
+       "Çocuklar çabucak giyindi. (dün)",
+       "Los niños se vistieron rápido."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "“Geçmiş zaman” sayfasından sonra önerilir"
+}
