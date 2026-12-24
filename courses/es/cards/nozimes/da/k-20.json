@@ -1,0 +1,11134 @@
+[
+ {
+  "id": "a2:898",
+  "level": "A2",
+  "es": "suelto",
+  "type": "POLY",
+  "translation": "Løs • Småpenge • Enkeltvis, løs",
+  "forms": [
+   "suelto",
+   "suelta",
+   "sueltos",
+   "sueltas"
+  ],
+  "explanation": [
+   "Hovedidé: suelto er det der ikke sidder fast eller er bundet: en løs knap, udslået hår, en hund uden snor.",
+   "Når det gælder penge, er suelto småpenge: dinero suelto eller bare suelto.",
+   "Om ting der ikke er del af et sæt eller en pakke, betyder suelto enkeltvis eller løs: hojas sueltas — løse ark."
+  ],
+  "examples": [
+   {
+    "es": "Este botón está suelto.",
+    "lv": "Den her knap er løs."
+   },
+   {
+    "es": "¿Tienes suelto para el autobús?",
+    "lv": "Har du småpenge til bussen?"
+   },
+   {
+    "es": "Vendemos también platos sueltos.",
+    "lv": "Vi sælger også tallerkener enkeltvis."
+   },
+   {
+    "es": "Hoy llevo el pelo suelto.",
+    "lv": "I dag har jeg udslået hår."
+   },
+   {
+    "es": "Tengo muchas hojas sueltas en la carpeta.",
+    "lv": "Jeg har mange løse ark i mappen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "soltar",
+    "meaning": "give slip på; løslade",
+    "example": "Suelta la cuerda. – Giv slip på rebet."
+   },
+   {
+    "word": "la moneda",
+    "meaning": "mønt",
+    "example": "Necesito una moneda de un euro. – Jeg mangler en mønt på en euro."
+   },
+   {
+    "word": "libre",
+    "meaning": "ledig; fri",
+    "example": "¿Está libre esta silla? – Er den her stol ledig?"
+   }
+  ],
+  "tip": [
+   "Handler det om at betale, er det småpenge, men med pelo, botón eller perro er det udslået eller løs.",
+   "Det modsatte er om hår recogido: el pelo recogido — opsat hår."
+  ],
+  "important": [
+   "Fritid eller en ledig plads er libre, ikke suelto.",
+   "Tilstanden udtrykkes med estar: El perro está suelto, ikke »es suelto«."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "suelto"
+     ],
+     "purple": [
+      "løs",
+      "udslået"
+     ]
+    },
+    {
+     "blue": [
+      "suelto",
+      "dinero suelto"
+     ],
+     "purple": [
+      "småpenge"
+     ]
+    },
+    {
+     "blue": [
+      "suelto",
+      "hojas sueltas"
+     ],
+     "purple": [
+      "enkeltvis",
+      "løs",
+      "løse"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "suelto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "løs"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suelto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "småpenge"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueltos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "enkeltvis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suelto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "udslået"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueltas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "løse"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "soltar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "give slip på",
+       "løslade"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la moneda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mønt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "libre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ledig",
+       "fri"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pelo",
+      "botón",
+      "perro"
+     ],
+     "purple": [
+      "småpenge",
+      "udslået",
+      "løs"
+     ]
+    },
+    {
+     "blue": [
+      "recogido",
+      "el pelo recogido"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "libre",
+      "suelto"
+     ]
+    },
+    {
+     "blue": [
+      "estar",
+      "El perro está suelto"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:988",
+  "level": "A2",
+  "es": "el clavo",
+  "type": "POLY",
+  "translation": "Søm • Kryddernellike",
+  "forms": [
+   "clavo",
+   "clavos"
+  ],
+  "explanation": [
+   "Hovedidé: clavo er et søm af metal som man slår i med en hammer.",
+   "I køkkenet er el clavo en kryddernellike — et krydderi der ligner et lille søm.",
+   "Begge betydninger er hankøn: el clavo, los clavos."
+  ],
+  "examples": [
+   {
+    "es": "Necesito un martillo y dos clavos.",
+    "lv": "Jeg skal bruge en hammer og to søm."
+   },
+   {
+    "es": "Este té lleva canela y clavo.",
+    "lv": "Der er kanel og kryddernelliker i den her te."
+   },
+   {
+    "es": "El cuadro cuelga de un clavo.",
+    "lv": "Maleriet hænger på et søm."
+   },
+   {
+    "es": "Pon tres clavos en la salsa de manzana.",
+    "lv": "Kom tre kryddernelliker i æblesovsen."
+   },
+   {
+    "es": "Hay un clavo en la rueda.",
+    "lv": "Der sidder et søm i dækket."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el tornillo",
+    "meaning": "skrue",
+    "example": "Falta un tornillo en la silla. – Der mangler en skrue i stolen."
+   },
+   {
+    "word": "la uña",
+    "meaning": "negl",
+    "example": "Tengo las uñas cortas. – Jeg har korte negle."
+   },
+   {
+    "word": "el martillo",
+    "meaning": "hammer",
+    "example": "El martillo está en la caja. – Hammeren ligger i kassen."
+   }
+  ],
+  "tip": [
+   "Står der martillo eller pared i nærheden, er det et søm, men med canela (kanel) eller té er det en kryddernellike.",
+   "Krydderiet har fået navn efter formen: en tørret kryddernellike ligner et lille søm, så de to betydninger er lette at huske sammen."
+  ],
+  "important": [
+   "En fingernegl er la uña, ikke el clavo.",
+   "Udtrykket dar en el clavo betyder at ramme plet, at sige det helt rigtige."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "clavo"
+     ],
+     "purple": [
+      "søm"
+     ]
+    },
+    {
+     "blue": [
+      "el clavo"
+     ],
+     "purple": [
+      "kryddernellike",
+      "søm"
+     ]
+    },
+    {
+     "blue": [
+      "el clavo",
+      "los clavos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "clavos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "søm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clavo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kryddernelliker"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clavo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "søm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clavos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kryddernelliker"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clavo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "søm"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el tornillo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skrue"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la uña"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "negl"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el martillo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hammer"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "martillo",
+      "pared",
+      "canela",
+      "té"
+     ],
+     "purple": [
+      "søm",
+      "kryddernellike"
+     ]
+    },
+    {
+     "purple": [
+      "kryddernellike",
+      "søm"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la uña",
+      "el clavo"
+     ]
+    },
+    {
+     "blue": [
+      "dar en el clavo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1018",
+  "level": "A2",
+  "es": "la nota",
+  "type": "POLY",
+  "translation": "Karakter • Besked, seddel • Node",
+  "forms": [
+   "nota",
+   "notas"
+  ],
+  "explanation": [
+   "Hovedidé: i skolen er nota en karakter, men på køleskabet eller bordet er det en seddel med en besked.",
+   "I musik er una nota en node: la nota do — noden c.",
+   "Til en forelæsning betyder tomar notas at skrive det vigtigste ned."
+  ],
+  "examples": [
+   {
+    "es": "He sacado una buena nota en Historia.",
+    "lv": "Jeg har fået en god karakter i historie."
+   },
+   {
+    "es": "Te he dejado una nota en la nevera.",
+    "lv": "Jeg har lagt en besked til dig på køleskabet."
+   },
+   {
+    "es": "Esta nota es muy alta para mí.",
+    "lv": "Den her node er for høj for mig."
+   },
+   {
+    "es": "Las notas salen el viernes.",
+    "lv": "Karaktererne kommer på fredag."
+   },
+   {
+    "es": "En la mesa hay una nota de Carmen.",
+    "lv": "Der ligger en seddel fra Carmen på bordet."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el billete",
+    "meaning": "pengeseddel; billet",
+    "example": "Tengo un billete de veinte euros. – Jeg har en tyveeuroseddel."
+   },
+   {
+    "word": "los apuntes",
+    "meaning": "noter",
+    "example": "¿Me dejas tus apuntes? – Må jeg låne dine noter?"
+   },
+   {
+    "word": "el mensaje",
+    "meaning": "besked",
+    "example": "Te mando un mensaje. – Jeg sender dig en besked."
+   }
+  ],
+  "tip": [
+   "Med sacar og examen er det en karakter, med dejar og escribir en seddel og med cantar og tocar en node.",
+   "At få en karakter hedder sacar una nota: sacar un diez — at få et tital."
+  ],
+  "important": [
+   "En pengeseddel er el billete, ikke la nota.",
+   "Når man taler om karakterer, bruger man sacar, ikke recibir: He sacado un ocho."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "nota"
+     ],
+     "purple": [
+      "karakter",
+      "seddel",
+      "besked"
+     ]
+    },
+    {
+     "blue": [
+      "una nota",
+      "la nota do"
+     ],
+     "purple": [
+      "node",
+      "noden"
+     ]
+    },
+    {
+     "blue": [
+      "tomar notas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "nota"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "karakter"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "nota"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "besked"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "nota"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "node"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "notas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Karaktererne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "nota"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "seddel"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el billete"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pengeseddel",
+       "billet"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "los apuntes"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "noter"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el mensaje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "besked"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sacar",
+      "examen",
+      "dejar",
+      "escribir",
+      "cantar",
+      "tocar"
+     ],
+     "purple": [
+      "karakter",
+      "seddel",
+      "node"
+     ]
+    },
+    {
+     "blue": [
+      "sacar una nota",
+      "sacar un diez"
+     ],
+     "purple": [
+      "karakter"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el billete",
+      "la nota"
+     ]
+    },
+    {
+     "blue": [
+      "sacar",
+      "recibir",
+      "He sacado un ocho."
+     ],
+     "purple": [
+      "karakterer"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1025",
+  "level": "A2",
+  "es": "la matrícula",
+  "type": "POLY",
+  "translation": "Nummerplade • Tilmelding",
+  "forms": [
+   "matrícula"
+  ],
+  "explanation": [
+   "Hovedidé: på en bil er la matrícula en nummerplade, på en skole eller et universitet er det tilmelding til undervisningen.",
+   "Om studier siger man ofte el plazo de matrícula (fristen for tilmelding) og pagar la matrícula (at betale for sin tilmelding).",
+   "Verbet er matricularse: Me matriculo en un curso. — Jeg melder mig til et kursus."
+  ],
+  "examples": [
+   {
+    "es": "El coche tiene matrícula francesa.",
+    "lv": "Bilen har fransk nummerplade."
+   },
+   {
+    "es": "La matrícula del curso termina el viernes.",
+    "lv": "Tilmeldingen til kurset slutter på fredag."
+   },
+   {
+    "es": "Apunta la matrícula de ese taxi.",
+    "lv": "Skriv nummerpladen på den taxa ned."
+   },
+   {
+    "es": "¿Cuánto cuesta la matrícula en esta escuela?",
+    "lv": "Hvad koster tilmeldingen på den her skole?"
+   },
+   {
+    "es": "No recuerdo la matrícula de mi coche.",
+    "lv": "Jeg kan ikke huske nummerpladen på min bil."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el número",
+    "meaning": "nummer; tal",
+    "example": "¿Cuál es tu número de teléfono? – Hvad er dit telefonnummer?"
+   },
+   {
+    "word": "la inscripción",
+    "meaning": "tilmelding",
+    "example": "La inscripción es gratis. – Tilmeldingen er gratis."
+   },
+   {
+    "word": "el carné de conducir",
+    "meaning": "kørekort",
+    "example": "He perdido el carné de conducir. – Jeg har mistet mit kørekort."
+   }
+  ],
+  "tip": [
+   "Står der coche, moto eller taxi i nærheden, er det en nummerplade, men med curso eller universidad er det tilmelding.",
+   "Matrícula de honor er den højeste karakter på spanske skoler og universiteter."
+  ],
+  "important": [
+   "Bilens nummer hedder ikke el número: det er la matrícula.",
+   "Ordet skrives med accenttegn på í: matrícula."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la matrícula"
+     ],
+     "purple": [
+      "nummerplade",
+      "tilmelding"
+     ]
+    },
+    {
+     "blue": [
+      "el plazo de matrícula",
+      "pagar la matrícula"
+     ],
+     "purple": [
+      "tilmelding"
+     ]
+    },
+    {
+     "blue": [
+      "matricularse",
+      "Me matriculo en un curso."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "matrícula"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nummerplade"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "matrícula"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tilmeldingen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "matrícula"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nummerpladen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "matrícula"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tilmeldingen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "matrícula"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nummerpladen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el número"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nummer",
+       "tal"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la inscripción"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tilmelding"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el carné de conducir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kørekort"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "coche",
+      "moto",
+      "taxi",
+      "curso",
+      "universidad"
+     ],
+     "purple": [
+      "nummerplade",
+      "tilmelding"
+     ]
+    },
+    {
+     "blue": [
+      "Matrícula de honor"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el número",
+      "la matrícula"
+     ]
+    },
+    {
+     "blue": [
+      "í",
+      "matrícula"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1061",
+  "level": "A2",
+  "es": "pasar",
+  "type": "POLY",
+  "translation": "Ske • Tilbringe • Gå forbi • Række",
+  "forms": [
+   "pasar",
+   "paso",
+   "pasa",
+   "pasas",
+   "pasó",
+   "pasado",
+   "pasamos"
+  ],
+  "explanation": [
+   "Hovedidé: pasar betyder at ske: ¿Qué pasa? — Hvad sker der?",
+   "Sammen med et tidsrum er det at tilbringe: pasar el verano en el campo. Med por og et sted er det at gå forbi eller komme igennem.",
+   "Ved bordet betyder ¿Me pasas…? »vil du række mig …?«"
+  ],
+  "examples": [
+   {
+    "es": "¿Qué ha pasado en la calle?",
+    "lv": "Hvad er der sket på gaden?"
+   },
+   {
+    "es": "Pasamos las vacaciones en Galicia.",
+    "lv": "Vi tilbringer ferien i Galicien."
+   },
+   {
+    "es": "Cada día paso por esta plaza.",
+    "lv": "Hver dag går jeg forbi den her plads."
+   },
+   {
+    "es": "¿Me pasas la sal?",
+    "lv": "Vil du række mig saltet?"
+   },
+   {
+    "es": "Eso pasó hace mucho tiempo.",
+    "lv": "Det skete for længe siden."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ocurrir",
+    "meaning": "ske",
+    "example": "El accidente ocurrió de noche. – Ulykken skete om natten."
+   },
+   {
+    "word": "pasear",
+    "meaning": "gå tur",
+    "example": "Paseamos por el parque. – Vi går tur i parken."
+   },
+   {
+    "word": "quedarse",
+    "meaning": "blive",
+    "example": "Me quedo en casa. – Jeg bliver hjemme."
+   }
+  ],
+  "tip": [
+   "Se på hvad der står ved siden af: qué — ske, las vacaciones eller el día — tilbringe, por og et sted — gå forbi, me og en ting — række.",
+   "No pasa nada betyder »det gør ikke noget, alt er i orden«."
+  ],
+  "important": [
+   "»Hvad er der i vejen med dig?« hedder ¿Qué te pasa?: glem ikke te.",
+   "Forveksl ikke pasar med pasear: Paso por el parque — jeg går gennem parken, Paseo por el parque — jeg går tur i parken."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pasar",
+      "¿Qué pasa?"
+     ],
+     "purple": [
+      "ske",
+      "sker"
+     ]
+    },
+    {
+     "blue": [
+      "pasar el verano en el campo",
+      "por"
+     ],
+     "purple": [
+      "tilbringe",
+      "gå forbi"
+     ]
+    },
+    {
+     "blue": [
+      "¿Me pasas…?"
+     ],
+     "purple": [
+      "række"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pasado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sket"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Pasamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tilbringer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "paso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "går",
+       "forbi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pasas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "række"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pasó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skete"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ocurrir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ske"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pasear"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gå tur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "quedarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "blive"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "qué",
+      "las vacaciones",
+      "el día",
+      "por",
+      "me"
+     ],
+     "purple": [
+      "ske",
+      "tilbringe",
+      "gå forbi",
+      "række"
+     ]
+    },
+    {
+     "blue": [
+      "No pasa nada"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "¿Qué te pasa?",
+      "te"
+     ]
+    },
+    {
+     "blue": [
+      "pasar",
+      "pasear",
+      "Paso por el parque",
+      "Paseo por el parque"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1063",
+  "level": "A2",
+  "es": "el/la paciente",
+  "type": "POLY",
+  "translation": "Patient • Tålmodig",
+  "forms": [
+   "paciente",
+   "pacientes"
+  ],
+  "explanation": [
+   "Hovedidé: el paciente eller la paciente er en patient — en person der bliver behandlet.",
+   "Som adjektiv betyder paciente tålmodig: una profesora paciente.",
+   "Formen er den samme i hankøn og hunkøn, og i flertal er den pacientes."
+  ],
+  "examples": [
+   {
+    "es": "La paciente de la habitación tres duerme.",
+    "lv": "Patienten på stue tre sover."
+   },
+   {
+    "es": "Mi madre es muy paciente.",
+    "lv": "Min mor er meget tålmodig."
+   },
+   {
+    "es": "El dentista tiene muchos pacientes.",
+    "lv": "Tandlægen har mange patienter."
+   },
+   {
+    "es": "Con los niños hay que ser paciente.",
+    "lv": "Man skal være tålmodig med børn."
+   },
+   {
+    "es": "El paciente ya puede comer sopa.",
+    "lv": "Patienten må godt spise suppe nu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la paciencia",
+    "meaning": "tålmodighed",
+    "example": "Ten paciencia, ya viene. – Hav tålmodighed, han kommer nu."
+   },
+   {
+    "word": "el enfermo",
+    "meaning": "syg person",
+    "example": "El enfermo necesita descansar. – Den syge har brug for at hvile sig."
+   },
+   {
+    "word": "impaciente",
+    "meaning": "utålmodig",
+    "example": "Mi hijo es muy impaciente. – Min søn er meget utålmodig."
+   }
+  ],
+  "tip": [
+   "Står der el, la eller et tal foran, og er der en læge i nærheden, er det en patient, men med ser og muy er det tålmodig.",
+   "Begge betydninger går tilbage til et latinsk ord for at tåle og lide: patienten lider, og den der er tålmodig, holder ud."
+  ],
+  "important": [
+   "En kvinde er la paciente, ikke »la pacienta«.",
+   "»Jeg har tålmodighed« hedder Tengo paciencia, men »jeg er tålmodig« hedder Soy paciente."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el paciente",
+      "la paciente"
+     ],
+     "purple": [
+      "patient"
+     ]
+    },
+    {
+     "blue": [
+      "paciente",
+      "una profesora paciente"
+     ],
+     "purple": [
+      "tålmodig"
+     ]
+    },
+    {
+     "blue": [
+      "pacientes"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "paciente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Patienten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "paciente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tålmodig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pacientes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "patienter"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "paciente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tålmodig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "paciente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Patienten"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la paciencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tålmodighed"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el enfermo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "syg person"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "impaciente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "utålmodig"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el",
+      "la",
+      "ser",
+      "muy"
+     ],
+     "purple": [
+      "patient",
+      "tålmodig"
+     ]
+    },
+    {
+     "purple": [
+      "patienten",
+      "tålmodig"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la paciente"
+     ]
+    },
+    {
+     "blue": [
+      "Tengo paciencia",
+      "Soy paciente"
+     ],
+     "purple": [
+      "tålmodig"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1067",
+  "level": "A2",
+  "es": "el personal",
+  "type": "POLY",
+  "translation": "Personale • Personlig",
+  "forms": [
+   "personal",
+   "personales"
+  ],
+  "explanation": [
+   "Hovedidé: el personal er personalet — alle medarbejderne tilsammen.",
+   "Som adjektiv betyder personal personlig: una pregunta personal.",
+   "Adjektivet er ens i hankøn og hunkøn, og i flertal hedder det personales. I den betydning er el ikke nødvendigt."
+  ],
+  "examples": [
+   {
+    "es": "El personal del hotel es muy amable.",
+    "lv": "Hotellets personale er meget venligt."
+   },
+   {
+    "es": "Es una pregunta muy personal.",
+    "lv": "Det er et meget personligt spørgsmål."
+   },
+   {
+    "es": "En verano necesitamos más personal.",
+    "lv": "Om sommeren har vi brug for mere personale."
+   },
+   {
+    "es": "No puedo ir por motivos personales.",
+    "lv": "Jeg kan ikke komme af personlige grunde."
+   },
+   {
+    "es": "Esta puerta es solo para el personal.",
+    "lv": "Denne dør er kun for personalet."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el empleado",
+    "meaning": "medarbejder, ansat",
+    "example": "Es empleado de un banco. – Han er ansat i en bank."
+   },
+   {
+    "word": "la persona",
+    "meaning": "person; menneske",
+    "example": "Es una persona muy tranquila. – Han er et meget roligt menneske."
+   },
+   {
+    "word": "privado",
+    "meaning": "privat",
+    "example": "Es una fiesta privada. – Det er en privat fest."
+   }
+  ],
+  "tip": [
+   "Står ordet efter et substantiv, betyder det personlig: datos personales. Står der el foran, er det som regel personalet.",
+   "Los datos personales er personoplysninger: navn, adresse, fødselsdato."
+  ],
+  "important": [
+   "Verbet står i ental: El personal trabaja, ikke »El personal trabajan«.",
+   "En enkelt medarbejder er un empleado, ikke »un personal«."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el personal"
+     ],
+     "purple": [
+      "personalet"
+     ]
+    },
+    {
+     "blue": [
+      "personal",
+      "una pregunta personal"
+     ],
+     "purple": [
+      "personlig"
+     ]
+    },
+    {
+     "blue": [
+      "personales",
+      "el"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "personal"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "personale"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "personal"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "personligt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "personal"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "personale"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "personales"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "personlige"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "personal"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "personalet"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el empleado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "medarbejder",
+       "ansat"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la persona"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "person",
+       "menneske"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "privado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "privat"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "datos personales",
+      "el"
+     ],
+     "purple": [
+      "personlig",
+      "personalet"
+     ]
+    },
+    {
+     "blue": [
+      "Los datos personales"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "El personal trabaja"
+     ]
+    },
+    {
+     "blue": [
+      "un empleado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1091",
+  "level": "A2",
+  "es": "la placa",
+  "type": "POLY",
+  "translation": "Plade, skilt • Nummerplade • Politiskilt",
+  "forms": [
+   "placa",
+   "placas"
+  ],
+  "explanation": [
+   "Hovedidé: placa er en flad plade af metal, glas eller sten, ofte et skilt med tekst på.",
+   "På en bil er la placa en nummerplade, hos en betjent er det politiskiltet som han eller hun viser frem.",
+   "Ordet er hunkøn: la placa, las placas."
+  ],
+  "examples": [
+   {
+    "es": "En la puerta hay una placa con su nombre.",
+    "lv": "På døren er der et skilt med hans navn."
+   },
+   {
+    "es": "El policía nos enseñó la placa.",
+    "lv": "Betjenten viste os sit politiskilt."
+   },
+   {
+    "es": "El coche no lleva placa.",
+    "lv": "Bilen har ingen nummerplade."
+   },
+   {
+    "es": "Esta placa recuerda a un poeta famoso.",
+    "lv": "Denne plade minder om en berømt digter."
+   },
+   {
+    "es": "La placa del policía es de metal.",
+    "lv": "Betjentens politiskilt er af metal."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la matrícula",
+    "meaning": "nummerplade; tilmelding",
+    "example": "La matrícula del coche es nueva. – Bilens nummerplade er ny."
+   },
+   {
+    "word": "el cartel",
+    "meaning": "plakat; skilt",
+    "example": "El cartel dice «Cerrado». – På skiltet står der »Lukket«."
+   },
+   {
+    "word": "el plato",
+    "meaning": "tallerken; ret",
+    "example": "Los platos están limpios. – Tallerkenerne er rene."
+   }
+  ],
+  "tip": [
+   "Se på ordet ved siden af: policía — politiskilt, coche — nummerplade, puerta eller pared — plade eller skilt.",
+   "Når tandlægen taler om la placa dental, er det plak på tænderne."
+  ],
+  "important": [
+   "I Spanien hedder en bils nummerplade som regel la matrícula, sjældnere la placa.",
+   "Forveksl ikke la placa med la plaza (plads, torv) og la playa (strand)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "placa"
+     ],
+     "purple": [
+      "plade",
+      "skilt"
+     ]
+    },
+    {
+     "blue": [
+      "la placa"
+     ],
+     "purple": [
+      "nummerplade",
+      "politiskiltet"
+     ]
+    },
+    {
+     "blue": [
+      "la placa",
+      "las placas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "placa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skilt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "placa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "politiskilt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "placa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nummerplade"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "placa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "plade"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "placa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "politiskilt"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la matrícula"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nummerplade",
+       "tilmelding"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cartel"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "plakat",
+       "skilt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el plato"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tallerken",
+       "ret"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "policía",
+      "coche",
+      "puerta",
+      "pared"
+     ],
+     "purple": [
+      "politiskilt",
+      "nummerplade",
+      "plade",
+      "skilt"
+     ]
+    },
+    {
+     "blue": [
+      "la placa dental"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la matrícula",
+      "la placa"
+     ],
+     "purple": [
+      "nummerplade"
+     ]
+    },
+    {
+     "blue": [
+      "la placa",
+      "la plaza",
+      "la playa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1109",
+  "level": "A2",
+  "es": "el examen",
+  "type": "POLY",
+  "translation": "Eksamen • Undersøgelse",
+  "forms": [
+   "examen",
+   "exámenes"
+  ],
+  "explanation": [
+   "Hovedidé: i skolen er examen en eksamen, hos lægen er det en undersøgelse.",
+   "I lægesprog siger man ofte un examen médico: en undersøgelse hos lægen.",
+   "I flertal kommer der et accenttegn: el examen, los exámenes."
+  ],
+  "examples": [
+   {
+    "es": "Mañana tengo un examen de inglés.",
+    "lv": "I morgen har jeg eksamen i engelsk."
+   },
+   {
+    "es": "El médico le hizo un examen completo.",
+    "lv": "Lægen gav ham en grundig undersøgelse."
+   },
+   {
+    "es": "He aprobado todos los exámenes.",
+    "lv": "Jeg har bestået alle eksamenerne."
+   },
+   {
+    "es": "El examen de los ojos dura diez minutos.",
+    "lv": "Undersøgelsen af øjnene varer ti minutter."
+   },
+   {
+    "es": "Estamos nerviosos por el examen.",
+    "lv": "Vi er nervøse på grund af eksamenen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la prueba",
+    "meaning": "prøve; bevis",
+    "example": "La prueba tiene dos partes. – Prøven har to dele."
+   },
+   {
+    "word": "los deberes",
+    "meaning": "lektier",
+    "example": "Hago los deberes por la tarde. – Jeg laver lektier om eftermiddagen."
+   },
+   {
+    "word": "la consulta",
+    "meaning": "konsultation; rådgivning",
+    "example": "La consulta empieza a las nueve. – Konsultationen begynder klokken ni."
+   }
+  ],
+  "tip": [
+   "Står der aprobar, profesor eller et skolefag i nærheden, er det en eksamen, men med médico eller en kropsdel er det en undersøgelse.",
+   "At bestå en eksamen hedder aprobar, at dumpe hedder suspender."
+  ],
+  "important": [
+   "I ental er der intet accenttegn: examen; i flertal er der et: exámenes.",
+   "At gå til eksamen hedder hacer un examen, ikke »escribir un examen«."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "examen"
+     ],
+     "purple": [
+      "eksamen",
+      "undersøgelse"
+     ]
+    },
+    {
+     "blue": [
+      "un examen médico"
+     ],
+     "purple": [
+      "undersøgelse"
+     ]
+    },
+    {
+     "blue": [
+      "el examen",
+      "los exámenes"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "examen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "eksamen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "examen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "undersøgelse"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "exámenes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "eksamenerne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "examen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Undersøgelsen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "examen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "eksamenen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la prueba"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "prøve",
+       "bevis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "los deberes"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lektier"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la consulta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "konsultation",
+       "rådgivning"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "aprobar",
+      "profesor",
+      "médico"
+     ],
+     "purple": [
+      "eksamen",
+      "undersøgelse"
+     ]
+    },
+    {
+     "blue": [
+      "aprobar",
+      "suspender"
+     ],
+     "purple": [
+      "eksamen"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "examen",
+      "exámenes"
+     ]
+    },
+    {
+     "blue": [
+      "hacer un examen"
+     ],
+     "purple": [
+      "eksamen"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1110",
+  "level": "A2",
+  "es": "el público",
+  "type": "POLY",
+  "translation": "Publikum • Offentlig",
+  "forms": [
+   "público",
+   "pública",
+   "públicos",
+   "públicas"
+  ],
+  "explanation": [
+   "Hovedidé: el público er publikum — tilskuerne eller tilhørerne.",
+   "Som adjektiv betyder público offentlig — åben for alle eller statslig: un parque público.",
+   "Adjektivet retter sig efter substantivet: público, pública, públicos, públicas."
+  ],
+  "examples": [
+   {
+    "es": "El público aplaudió diez minutos.",
+    "lv": "Publikum klappede i ti minutter."
+   },
+   {
+    "es": "Voy al trabajo en transporte público.",
+    "lv": "Jeg tager på arbejde med offentlig transport."
+   },
+   {
+    "es": "Al público le gustó la obra.",
+    "lv": "Publikum kunne lide stykket."
+   },
+   {
+    "es": "Este jardín es público.",
+    "lv": "Denne have er offentlig."
+   },
+   {
+    "es": "La piscina pública abre en junio.",
+    "lv": "Det offentlige svømmebad åbner i juni."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "privado",
+    "meaning": "privat",
+    "example": "Es una playa privada. – Det er en privat strand."
+   },
+   {
+    "word": "el espectador",
+    "meaning": "tilskuer",
+    "example": "Había mil espectadores. – Der var tusind tilskuere."
+   },
+   {
+    "word": "la gente",
+    "meaning": "folk; mennesker",
+    "example": "Hay mucha gente en la calle. – Der er mange mennesker på gaden."
+   }
+  ],
+  "tip": [
+   "Står público efter et substantiv, betyder det offentlig, men er el público sætningens subjekt, er det publikum.",
+   "Hablar en público betyder at tale foran andre mennesker."
+  ],
+  "important": [
+   "Verbet står i ental: El público canta, ikke »El público cantan«.",
+   "Accenttegnet er vigtigt: público er publikum, men publico er »jeg udgiver«."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el público"
+     ],
+     "purple": [
+      "publikum"
+     ]
+    },
+    {
+     "blue": [
+      "público",
+      "un parque público"
+     ],
+     "purple": [
+      "offentlig"
+     ]
+    },
+    {
+     "blue": [
+      "público",
+      "pública",
+      "públicos",
+      "públicas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "público"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Publikum"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "público"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "offentlig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "público"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Publikum"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "público"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "offentlig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pública"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "offentlige"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "privado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "privat"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el espectador"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tilskuer"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la gente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "folk",
+       "mennesker"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "público",
+      "el público"
+     ],
+     "purple": [
+      "offentlig",
+      "publikum"
+     ]
+    },
+    {
+     "blue": [
+      "Hablar en público"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "El público canta"
+     ]
+    },
+    {
+     "blue": [
+      "público",
+      "publico"
+     ],
+     "purple": [
+      "publikum"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1137",
+  "level": "A2",
+  "es": "regular",
+  "type": "POLY",
+  "translation": "Regelmæssig • Middelmådig • Regulere",
+  "forms": [
+   "regular",
+   "regulares",
+   "regula"
+  ],
+  "explanation": [
+   "Hovedidé: som adjektiv betyder regular regelmæssig: un verbo regular, vuelos regulares.",
+   "I daglig tale betyder det også middelmådig — hverken god eller dårlig: La comida estaba regular.",
+   "Som verbum betyder regular at regulere temperatur, lydstyrke eller trafik."
+  ],
+  "examples": [
+   {
+    "es": "«Hablar» es un verbo regular.",
+    "lv": "»Hablar« er et regelmæssigt verbum."
+   },
+   {
+    "es": "La película es regular, no me gustó mucho.",
+    "lv": "Filmen er middelmådig, jeg var ikke så vild med den."
+   },
+   {
+    "es": "Con este botón regulas la temperatura.",
+    "lv": "Med den her knap regulerer du temperaturen."
+   },
+   {
+    "es": "Hay vuelos regulares a la isla.",
+    "lv": "Der er regelmæssige flyafgange til øen."
+   },
+   {
+    "es": "Un policía regula el tráfico.",
+    "lv": "En betjent regulerer trafikken."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "normal",
+    "meaning": "normal; almindelig",
+    "example": "Es un día normal. – Det er en almindelig dag."
+   },
+   {
+    "word": "irregular",
+    "meaning": "uregelmæssig",
+    "example": "«Ir» es un verbo irregular. – »Ir« er et uregelmæssigt verbum."
+   },
+   {
+    "word": "malo",
+    "meaning": "dårlig",
+    "example": "El tiempo es malo hoy. – Vejret er dårligt i dag."
+   }
+  ],
+  "tip": [
+   "Hvis nogen spørger ¿Qué tal?, og svaret er Regular, betyder det »så som så«, altså middelmådigt.",
+   "Følger der en artikel og et substantiv efter regular, betyder det at regulere: regular el volumen."
+  ],
+  "important": [
+   "Regular er ikke ros i daglig tale: det betyder at noget ikke er særlig godt.",
+   "Adverbiet »regelmæssigt« hedder regularmente eller con regularidad: Hago deporte con regularidad."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "regular",
+      "un verbo regular",
+      "vuelos regulares"
+     ],
+     "purple": [
+      "regelmæssig"
+     ]
+    },
+    {
+     "blue": [
+      "La comida estaba regular."
+     ],
+     "purple": [
+      "middelmådig"
+     ]
+    },
+    {
+     "blue": [
+      "regular"
+     ],
+     "purple": [
+      "regulere"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "regular"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "regelmæssigt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "regular"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "middelmådig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "regulas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "regulerer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "regulares"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "regelmæssige"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "regula"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "regulerer"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "normal"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "normal",
+       "almindelig"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "irregular"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uregelmæssig"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "malo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dårlig"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "¿Qué tal?",
+      "Regular"
+     ],
+     "purple": [
+      "middelmådigt"
+     ]
+    },
+    {
+     "blue": [
+      "regular",
+      "regular el volumen"
+     ],
+     "purple": [
+      "regulere"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Regular"
+     ]
+    },
+    {
+     "blue": [
+      "regularmente",
+      "con regularidad",
+      "Hago deporte con regularidad."
+     ],
+     "purple": [
+      "regelmæssigt"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1170",
+  "level": "A2",
+  "es": "el rollo",
+  "type": "POLY",
+  "translation": "Rulle • Noget kedeligt",
+  "forms": [
+   "rollo",
+   "rollos"
+  ],
+  "explanation": [
+   "Hovedidé: rollo er en rulle: papir, stof eller tape.",
+   "I daglig tale er un rollo noget langt og kedeligt: ¡Qué rollo! — Hvor kedeligt!",
+   "Begge betydninger er hankøn: el rollo, los rollos."
+  ],
+  "examples": [
+   {
+    "es": "Compra dos rollos de papel de cocina.",
+    "lv": "Køb to ruller køkkenpapir."
+   },
+   {
+    "es": "¡Qué rollo de película!",
+    "lv": "Sikke en kedelig film!"
+   },
+   {
+    "es": "Queda un rollo de papel higiénico.",
+    "lv": "Der er en rulle toiletpapir tilbage."
+   },
+   {
+    "es": "Esta clase es un rollo.",
+    "lv": "Den her time er virkelig kedelig."
+   },
+   {
+    "es": "Necesito un rollo de cinta adhesiva.",
+    "lv": "Jeg skal bruge en rulle tape."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "aburrido",
+    "meaning": "kedelig; som keder sig",
+    "example": "El libro es muy aburrido. – Bogen er meget kedelig."
+   },
+   {
+    "word": "la rueda",
+    "meaning": "hjul",
+    "example": "La rueda está rota. – Hjulet er i stykker."
+   },
+   {
+    "word": "divertido",
+    "meaning": "sjov",
+    "example": "La fiesta fue muy divertida. – Festen var meget sjov."
+   }
+  ],
+  "tip": [
+   "Følger der de papel eller et andet materiale efter rollo, er det en rulle, men står der qué eller ser un foran, er det noget kedeligt.",
+   "Buen rollo betyder i daglig tale et godt forhold eller en god stemning: En el equipo hay buen rollo."
+  ],
+  "important": [
+   "Betydningen noget kedeligt hører til daglig tale: den går fint blandt venner, men i et formelt brev skriver du aburrido.",
+   "Om en film siger man es un rollo, ikke »está un rollo«."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "rollo"
+     ],
+     "purple": [
+      "rulle"
+     ]
+    },
+    {
+     "blue": [
+      "un rollo",
+      "¡Qué rollo!"
+     ],
+     "purple": [
+      "kedeligt"
+     ]
+    },
+    {
+     "blue": [
+      "el rollo",
+      "los rollos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "rollos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ruller"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rollo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kedelig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rollo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rulle"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rollo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kedelig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rollo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rulle"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "aburrido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kedelig",
+       "som keder sig"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la rueda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hjul"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "divertido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sjov"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de papel",
+      "rollo",
+      "qué",
+      "ser un"
+     ],
+     "purple": [
+      "rulle",
+      "kedeligt"
+     ]
+    },
+    {
+     "blue": [
+      "Buen rollo",
+      "En el equipo hay buen rollo."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "aburrido"
+     ],
+     "purple": [
+      "kedeligt"
+     ]
+    },
+    {
+     "blue": [
+      "es un rollo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1192",
+  "level": "A2",
+  "es": "la oración",
+  "type": "POLY",
+  "translation": "Sætning • Bøn",
+  "forms": [
+   "oración",
+   "oraciones"
+  ],
+  "explanation": [
+   "Hovedidé: i grammatikken er oración en sætning, i religionen er det en bøn.",
+   "At bede en bøn hedder rezar una oración eller decir una oración.",
+   "I flertal forsvinder accenttegnet: la oración, las oraciones."
+  ],
+  "examples": [
+   {
+    "es": "Escribe una oración con esta palabra.",
+    "lv": "Skriv en sætning med dette ord."
+   },
+   {
+    "es": "Mi abuela reza una oración cada noche.",
+    "lv": "Min bedstemor beder en bøn hver aften."
+   },
+   {
+    "es": "La primera oración del texto es muy larga.",
+    "lv": "Den første sætning i teksten er meget lang."
+   },
+   {
+    "es": "En la iglesia leyeron una oración.",
+    "lv": "I kirken læste de en bøn op."
+   },
+   {
+    "es": "Estas oraciones no tienen verbo.",
+    "lv": "Der er intet verbum i disse sætninger."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la frase",
+    "meaning": "sætning; frase",
+    "example": "No entiendo esta frase. – Jeg forstår ikke denne sætning."
+   },
+   {
+    "word": "la palabra",
+    "meaning": "ord",
+    "example": "¿Qué significa esta palabra? – Hvad betyder dette ord?"
+   },
+   {
+    "word": "rezar",
+    "meaning": "bede",
+    "example": "Rezan antes de comer. – De beder før de spiser."
+   }
+  ],
+  "tip": [
+   "Står der verbo, texto eller escribir i nærheden, er det en sætning, men med iglesia, Dios eller rezar er det en bøn.",
+   "Til daglig hedder en sætning oftest la frase, men i lærebøger bruger man la oración."
+  ],
+  "important": [
+   "I flertal skriver man oraciones, ikke »oraciónes«.",
+   "Ordet er hunkøn: una oración corta."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "oración"
+     ],
+     "purple": [
+      "sætning",
+      "bøn"
+     ]
+    },
+    {
+     "blue": [
+      "rezar una oración",
+      "decir una oración"
+     ],
+     "purple": [
+      "bøn"
+     ]
+    },
+    {
+     "blue": [
+      "la oración",
+      "las oraciones"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "oración"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sætning"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "oración"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bøn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "oración"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sætning"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "oración"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bøn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "oraciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sætninger"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la frase"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sætning",
+       "frase"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la palabra"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ord"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "rezar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bede"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "verbo",
+      "texto",
+      "escribir",
+      "iglesia",
+      "Dios",
+      "rezar"
+     ],
+     "purple": [
+      "sætning",
+      "bøn"
+     ]
+    },
+    {
+     "blue": [
+      "la frase",
+      "la oración"
+     ],
+     "purple": [
+      "sætning"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "oraciones"
+     ]
+    },
+    {
+     "blue": [
+      "una oración corta"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1214",
+  "level": "A2",
+  "es": "parecer",
+  "type": "POLY",
+  "translation": "Synes • Se ud • Mening",
+  "forms": [
+   "parecer",
+   "parezco",
+   "pareces",
+   "parece",
+   "parecen"
+  ],
+  "explanation": [
+   "Hovedidé: parecer bruges når man synes noget: Me parece bien. — Det synes jeg er fint.",
+   "Om det ydre betyder det at se ud: Pareces cansado.",
+   "Substantivet el parecer er en mening: a mi parecer — efter min mening."
+  ],
+  "examples": [
+   {
+    "es": "Me parece una buena idea.",
+    "lv": "Jeg synes det er en god idé."
+   },
+   {
+    "es": "Pareces cansada, ¿has dormido mal?",
+    "lv": "Du ser træt ud, har du sovet dårligt?"
+   },
+   {
+    "es": "Quiero saber tu parecer.",
+    "lv": "Jeg vil gerne høre din mening."
+   },
+   {
+    "es": "Tu padre parece muy joven.",
+    "lv": "Din far ser meget ung ud."
+   },
+   {
+    "es": "¿Qué te parecen estos zapatos?",
+    "lv": "Hvad synes du om de her sko?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "parecerse",
+    "meaning": "ligne",
+    "example": "Te pareces a tu madre. – Du ligner din mor."
+   },
+   {
+    "word": "aparecer",
+    "meaning": "dukke op",
+    "example": "El gato apareció por la noche. – Katten dukkede op om natten."
+   },
+   {
+    "word": "la opinión",
+    "meaning": "mening; holdning",
+    "example": "Quiero oír tu opinión. – Jeg vil gerne høre din mening."
+   }
+  ],
+  "tip": [
+   "Står der me, te eller le, betyder det som regel at synes, men følger der et adjektiv om en person lige efter parecer, betyder det at se ud.",
+   "Parece que va a llover betyder »det ser ud til at blive regnvejr«."
+  ],
+  "important": [
+   "I første person er der zc: parezco, ikke »pareco«.",
+   "Forveksl ikke parecer med parecerse a: Parece médico — han ser ud som en læge, Se parece a su padre — han ligner sin far."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "parecer",
+      "Me parece bien."
+     ],
+     "purple": [
+      "synes"
+     ]
+    },
+    {
+     "blue": [
+      "Pareces cansado."
+     ],
+     "purple": [
+      "se ud"
+     ]
+    },
+    {
+     "blue": [
+      "el parecer",
+      "a mi parecer"
+     ],
+     "purple": [
+      "mening"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "parece"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "synes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Pareces"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ser",
+       "ud"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "parecer"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mening"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "parece"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ser",
+       "ud"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "parecen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "synes"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "parecerse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ligne"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aparecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dukke op"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la opinión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mening",
+       "holdning"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "me",
+      "te",
+      "le",
+      "parecer"
+     ],
+     "purple": [
+      "synes",
+      "se ud"
+     ]
+    },
+    {
+     "blue": [
+      "Parece que va a llover"
+     ],
+     "purple": [
+      "ser ud"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "zc",
+      "parezco"
+     ]
+    },
+    {
+     "blue": [
+      "parecer",
+      "parecerse a",
+      "Parece médico",
+      "Se parece a su padre"
+     ],
+     "purple": [
+      "ser ud"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1264",
+  "level": "A2",
+  "es": "pesado",
+  "type": "POLY",
+  "translation": "Tung • Trættende",
+  "forms": [
+   "pesado",
+   "pesada",
+   "pesados",
+   "pesadas"
+  ],
+  "explanation": [
+   "Hovedidé: om en ting betyder pesado tung, om en person eller et arbejde ofte trættende.",
+   "Om en person betyder ser pesado eller ponerse pesado at vedkommende snakker eller plager for meget.",
+   "Formerne retter sig efter substantivet: pesado, pesada, pesados, pesadas."
+  ],
+  "examples": [
+   {
+    "es": "Esta mochila es muy pesada.",
+    "lv": "Den her rygsæk er meget tung."
+   },
+   {
+    "es": "Mi vecino es un poco pesado.",
+    "lv": "Min nabo er lidt trættende."
+   },
+   {
+    "es": "No levantes cosas pesadas.",
+    "lv": "Lad være med at løfte tunge ting."
+   },
+   {
+    "es": "¡No seas pesado, ya te he dicho que no!",
+    "lv": "Vær nu ikke så trættende, jeg har jo sagt nej!"
+   },
+   {
+    "es": "Limpiar las ventanas es un trabajo pesado.",
+    "lv": "Det er et trættende arbejde at pudse vinduer."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ligero",
+    "meaning": "let",
+    "example": "Es una bicicleta muy ligera. – Det er en meget let cykel."
+   },
+   {
+    "word": "aburrido",
+    "meaning": "kedelig; som keder sig",
+    "example": "El viaje fue aburrido. – Rejsen var kedelig."
+   },
+   {
+    "word": "difícil",
+    "meaning": "svær",
+    "example": "Es una pregunta difícil. – Det er et svært spørgsmål."
+   }
+  ],
+  "tip": [
+   "Hvis man kan løfte eller bære tingen, er den tung; hvis nogen hele tiden snakker eller plager, er vedkommende trættende.",
+   "Ordet kommer af pesar (veje): Pesa mucho, es muy pesado."
+  ],
+  "important": [
+   "En svær opgave er difícil, ikke pesado.",
+   "Es pesado om en person handler ikke om vægt: det betyder at vedkommende er trættende."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pesado"
+     ],
+     "purple": [
+      "tung",
+      "trættende"
+     ]
+    },
+    {
+     "blue": [
+      "ser pesado",
+      "ponerse pesado"
+     ]
+    },
+    {
+     "blue": [
+      "pesado",
+      "pesada",
+      "pesados",
+      "pesadas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pesada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tung"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pesado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "trættende"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pesadas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tunge"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pesado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "trættende"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pesado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "trættende"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ligero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "let"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aburrido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kedelig",
+       "som keder sig"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "difícil"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "svær"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "tung",
+      "trættende"
+     ]
+    },
+    {
+     "blue": [
+      "pesar",
+      "Pesa mucho, es muy pesado."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "difícil",
+      "pesado"
+     ]
+    },
+    {
+     "blue": [
+      "Es pesado"
+     ],
+     "purple": [
+      "trættende"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1300",
+  "level": "A2",
+  "es": "encontrarse",
+  "type": "POLY",
+  "translation": "Møde, mødes • Ligge, befinde sig • Have det",
+  "forms": [
+   "encontrarse",
+   "encuentro",
+   "encuentras",
+   "encuentra",
+   "encontramos"
+  ],
+  "explanation": [
+   "Hovedidé: encontrarse con alguien er at møde nogen, ofte tilfældigt.",
+   "Om en bygning eller en by betyder encontrarse at ligge, om en persons helbred at have det på en bestemt måde.",
+   "Formerne skifter: me encuentro, te encuentras, se encuentra, men nos encontramos."
+  ],
+  "examples": [
+   {
+    "es": "Ayer me encontré con Luis en el mercado.",
+    "lv": "I går mødte jeg Luis på markedet."
+   },
+   {
+    "es": "El hotel se encuentra cerca de la playa.",
+    "lv": "Hotellet ligger tæt på stranden."
+   },
+   {
+    "es": "¿Cómo te encuentras hoy?",
+    "lv": "Hvordan har du det i dag?"
+   },
+   {
+    "es": "Nos encontramos a las cinco en la entrada.",
+    "lv": "Vi mødes klokken fem ved indgangen."
+   },
+   {
+    "es": "No me encuentro bien, me voy a la cama.",
+    "lv": "Jeg har det ikke godt, jeg går i seng."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "encontrar",
+    "meaning": "finde",
+    "example": "No encuentro mis llaves. – Jeg kan ikke finde mine nøgler."
+   },
+   {
+    "word": "quedar",
+    "meaning": "aftale at mødes",
+    "example": "¿Quedamos el sábado? – Skal vi ses på lørdag?"
+   },
+   {
+    "word": "sentirse",
+    "meaning": "føle sig",
+    "example": "Me siento muy sola. – Jeg føler mig meget ensom."
+   }
+  ],
+  "tip": [
+   "Se på hvad der står ved siden af: con og en person — møde, et sted — ligge, bien, mal eller mejor — have det.",
+   "Lægen spørger ¿Cómo se encuentra?, og det betyder »Hvordan har De det?«"
+  ],
+  "important": [
+   "Uden me, te, se er betydningen »finde«: Encuentro las llaves. — Jeg finder nøglerne.",
+   "Om et aftalt møde siger man i Spanien oftere quedar: He quedado con Marta."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "encontrarse con alguien"
+     ],
+     "purple": [
+      "møde"
+     ]
+    },
+    {
+     "blue": [
+      "encontrarse"
+     ],
+     "purple": [
+      "ligge",
+      "have det"
+     ]
+    },
+    {
+     "blue": [
+      "me encuentro",
+      "te encuentras",
+      "se encuentra",
+      "nos encontramos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "encontré"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mødte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encuentra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ligger"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encuentras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "har",
+       "det"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encontramos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mødes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encuentro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "har det"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "encontrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "finde"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "quedar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aftale at mødes"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sentirse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "føle sig"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "con",
+      "bien",
+      "mal",
+      "mejor"
+     ],
+     "purple": [
+      "møde",
+      "ligge",
+      "have det"
+     ]
+    },
+    {
+     "blue": [
+      "¿Cómo se encuentra?"
+     ],
+     "purple": [
+      "har",
+      "det"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "me",
+      "te",
+      "se",
+      "Encuentro las llaves."
+     ]
+    },
+    {
+     "blue": [
+      "quedar",
+      "He quedado con Marta."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1304",
+  "level": "A2",
+  "es": "quedar",
+  "type": "POLY",
+  "translation": "Være tilbage • Aftale at mødes • Klæde",
+  "forms": [
+   "quedar",
+   "queda",
+   "quedan",
+   "quedamos",
+   "quedado"
+  ],
+  "explanation": [
+   "Hovedidé: quedar betyder at være tilbage: Queda un poco de leche. — Der er lidt mælk tilbage.",
+   "Med venner betyder quedar at aftale at mødes: quedar con alguien.",
+   "Om tøj betyder quedar bien at klæde en: Te queda bien."
+  ],
+  "examples": [
+   {
+    "es": "Solo quedan dos huevos.",
+    "lv": "Der er kun to æg tilbage."
+   },
+   {
+    "es": "He quedado con Ana a las seis.",
+    "lv": "Jeg har aftalt at mødes med Ana klokken seks."
+   },
+   {
+    "es": "Este vestido te queda muy bien.",
+    "lv": "Den her kjole klæder dig virkelig godt."
+   },
+   {
+    "es": "¿Quedamos mañana para comer?",
+    "lv": "Skal vi mødes til frokost i morgen?"
+   },
+   {
+    "es": "No queda pan en casa.",
+    "lv": "Der er ikke mere brød tilbage derhjemme."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "quedarse",
+    "meaning": "blive (et sted)",
+    "example": "Hoy me quedo en casa. – I dag bliver jeg hjemme."
+   },
+   {
+    "word": "sobrar",
+    "meaning": "blive tilovers",
+    "example": "Ha sobrado mucha tarta. – Der er blevet meget kage tilovers."
+   },
+   {
+    "word": "encontrarse",
+    "meaning": "møde, mødes; ligge",
+    "example": "Me encontré con un amigo. – Jeg mødte en ven."
+   }
+  ],
+  "tip": [
+   "Se på hvad der står ved siden af: con og en person — aftale at mødes, me, te, le og et stykke tøj — klæde, en mængde — være tilbage.",
+   "¿Quedamos? blandt venner betyder »Skal vi mødes?«"
+  ],
+  "important": [
+   "At blive et sted hedder quedarse med se: Me quedo aquí, ikke »Quedo aquí«.",
+   "Sig quedar con Ana, ikke »quedar a Ana«."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "quedar",
+      "Queda un poco de leche."
+     ],
+     "purple": [
+      "være tilbage",
+      "er",
+      "tilbage"
+     ]
+    },
+    {
+     "blue": [
+      "quedar",
+      "quedar con alguien"
+     ],
+     "purple": [
+      "aftale at mødes"
+     ]
+    },
+    {
+     "blue": [
+      "quedar bien",
+      "Te queda bien."
+     ],
+     "purple": [
+      "klæde"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "quedan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "er",
+       "tilbage"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quedado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aftalt at mødes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "queda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "klæder"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Quedamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mødes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "queda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "er",
+       "tilbage"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "quedarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "blive"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sobrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "blive tilovers"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "encontrarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "møde",
+       "mødes",
+       "ligge"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "con",
+      "me",
+      "te",
+      "le"
+     ],
+     "purple": [
+      "aftale at mødes",
+      "klæde",
+      "være tilbage"
+     ]
+    },
+    {
+     "blue": [
+      "¿Quedamos?"
+     ],
+     "purple": [
+      "mødes"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "quedarse",
+      "se",
+      "Me quedo aquí"
+     ]
+    },
+    {
+     "blue": [
+      "quedar con Ana"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1376",
+  "level": "A2",
+  "es": "subir",
+  "type": "POLY",
+  "translation": "Gå op • Stige ind, stige på • Stige • Uploade",
+  "forms": [
+   "subir",
+   "sube",
+   "suben",
+   "subido",
+   "subimos"
+  ],
+  "explanation": [
+   "Hovedidé: subir er at bevæge sig opad: at gå op ad en trappe eller et bjerg.",
+   "Med a og et transportmiddel er det at stige ind eller stige på: subir al tren. Om priser og temperatur er det at stige.",
+   "På internettet er subir una foto at uploade et billede."
+  ],
+  "examples": [
+   {
+    "es": "Subimos al tercer piso a pie.",
+    "lv": "Vi går til fods op på tredje sal."
+   },
+   {
+    "es": "Sube al coche, nos vamos.",
+    "lv": "Stig ind i bilen, vi kører nu."
+   },
+   {
+    "es": "Los precios suben cada año.",
+    "lv": "Priserne stiger hvert år."
+   },
+   {
+    "es": "He subido las fotos a internet.",
+    "lv": "Jeg har uploadet billederne til internettet."
+   },
+   {
+    "es": "Mi hija sube sola la escalera.",
+    "lv": "Min datter går selv op ad trappen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "bajar",
+    "meaning": "gå ned, stå af; falde",
+    "example": "Bajamos en la próxima parada. – Vi står af ved næste stoppested."
+   },
+   {
+    "word": "levantar",
+    "meaning": "løfte",
+    "example": "Levanta el brazo. – Løft armen."
+   },
+   {
+    "word": "levantarse",
+    "meaning": "stå op; rejse sig",
+    "example": "Me levanto a las siete. – Jeg står op klokken syv."
+   }
+  ],
+  "tip": [
+   "Se på hvad der står ved siden af: escalera — gå op, tren eller autobús — stige på, precio — stige, foto eller vídeo — uploade.",
+   "Det modsatte er i alle betydninger bajar."
+  ],
+  "important": [
+   "At stige på toget hedder subir al tren eller subirse al tren; udelad ikke artiklen: ikke »subir a tren«.",
+   "At stå op af sengen hedder levantarse, ikke subir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "subir"
+     ],
+     "purple": [
+      "gå op"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "subir al tren"
+     ],
+     "purple": [
+      "stige ind",
+      "stige på",
+      "stige"
+     ]
+    },
+    {
+     "blue": [
+      "subir una foto"
+     ],
+     "purple": [
+      "uploade"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Subimos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "går",
+       "op"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Sube"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Stig ind"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suben"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stiger"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "subido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uploadet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sube"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "går",
+       "op"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "bajar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gå ned",
+       "stå af",
+       "falde"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "levantar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "løfte"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "levantarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stå op",
+       "rejse sig"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "escalera",
+      "tren",
+      "autobús",
+      "precio",
+      "foto",
+      "vídeo"
+     ],
+     "purple": [
+      "gå op",
+      "stige på",
+      "stige",
+      "uploade"
+     ]
+    },
+    {
+     "blue": [
+      "bajar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "subir al tren",
+      "subirse al tren"
+     ],
+     "purple": [
+      "stige på"
+     ]
+    },
+    {
+     "blue": [
+      "levantarse",
+      "subir"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1381",
+  "level": "A2",
+  "es": "conducir",
+  "type": "POLY",
+  "translation": "Køre • Føre",
+  "forms": [
+   "conducir",
+   "conduzco",
+   "conduce",
+   "conducen",
+   "condujo"
+  ],
+  "explanation": [
+   "Hovedidé: conducir betyder at køre bil, bus eller motorcykel.",
+   "Om en vej, en dør eller en handling betyder conducir a at føre til noget: El camino conduce al río.",
+   "I første person er der zc: conduzco, i datid conduje, condujo."
+  ],
+  "examples": [
+   {
+    "es": "Mi hermana conduce muy bien.",
+    "lv": "Min søster kører rigtig godt."
+   },
+   {
+    "es": "Esta calle conduce al puerto.",
+    "lv": "Denne gade fører til havnen."
+   },
+   {
+    "es": "No me gusta conducir de noche.",
+    "lv": "Jeg kan ikke lide at køre om natten."
+   },
+   {
+    "es": "Los gritos no conducen a nada.",
+    "lv": "Det fører ikke til noget at råbe."
+   },
+   {
+    "es": "Yo conduzco y tú miras el mapa.",
+    "lv": "Jeg kører, og du kigger på kortet."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "llevar",
+    "meaning": "bære; køre, bringe; have på",
+    "example": "Te llevo a casa. – Jeg kører dig hjem."
+   },
+   {
+    "word": "dirigir",
+    "meaning": "lede; dirigere",
+    "example": "Dirige una escuela. – Hun leder en skole."
+   },
+   {
+    "word": "el conductor",
+    "meaning": "chauffør; fører",
+    "example": "El conductor del autobús es amable. – Buschaufføren er venlig."
+   }
+  ],
+  "tip": [
+   "Er subjektet en person, betyder det at køre, men er det en vej, en dør eller en handling fulgt af a, betyder det at føre.",
+   "Et kørekort hedder el carné de conducir."
+  ],
+  "important": [
+   "I datid hedder det conduje, condujo, condujeron, ikke »conducí«.",
+   "At lede en virksomhed er dirigir, ikke conducir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "conducir"
+     ],
+     "purple": [
+      "køre"
+     ]
+    },
+    {
+     "blue": [
+      "conducir a",
+      "El camino conduce al río."
+     ],
+     "purple": [
+      "føre"
+     ]
+    },
+    {
+     "blue": [
+      "zc",
+      "conduzco",
+      "conduje",
+      "condujo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "conduce"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kører"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conduce"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fører"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conducir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "køre"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conducen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fører"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conduzco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kører"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "llevar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bære",
+       "køre",
+       "bringe",
+       "have på"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "dirigir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lede",
+       "dirigere"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el conductor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "chauffør",
+       "fører"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a"
+     ],
+     "purple": [
+      "køre",
+      "føre"
+     ]
+    },
+    {
+     "blue": [
+      "el carné de conducir"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "conduje",
+      "condujo",
+      "condujeron"
+     ]
+    },
+    {
+     "blue": [
+      "dirigir",
+      "conducir"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1388",
+  "level": "A2",
+  "es": "el/la frente",
+  "type": "POLY",
+  "translation": "Pande (i ansigtet) • Front • Facade",
+  "forms": [
+   "frente"
+  ],
+  "explanation": [
+   "Hovedidé: la frente i hunkøn er panden.",
+   "I hankøn er el frente en front i krig eller i vejret og også en bygnings facade.",
+   "Uden artikel betyder frente a »over for«: frente al hotel — over for hotellet."
+  ],
+  "examples": [
+   {
+    "es": "Tienes la frente muy caliente.",
+    "lv": "Du er meget varm i panden."
+   },
+   {
+    "es": "Mañana llega un frente frío.",
+    "lv": "I morgen kommer der en koldfront."
+   },
+   {
+    "es": "El frente del edificio es de cristal.",
+    "lv": "Bygningens facade er af glas."
+   },
+   {
+    "es": "Su abuelo luchó en el frente.",
+    "lv": "Hans bedstefar kæmpede ved fronten."
+   },
+   {
+    "es": "Mi hijo se dio un golpe en la frente.",
+    "lv": "Min søn har slået panden."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la cara",
+    "meaning": "ansigt",
+    "example": "Me lavo la cara con agua fría. – Jeg vasker ansigt i koldt vand."
+   },
+   {
+    "word": "la fuente",
+    "meaning": "springvand; kilde",
+    "example": "La fuente está en la plaza. – Springvandet står på pladsen."
+   },
+   {
+    "word": "enfrente",
+    "meaning": "overfor, over for",
+    "example": "Vivo enfrente de la farmacia. – Jeg bor over for apoteket."
+   }
+  ],
+  "tip": [
+   "Artiklen afgør betydningen: la frente — pande, el frente — front eller facade.",
+   "I vejrudsigten er un frente frío en koldfront og un frente cálido en varmfront."
+  ],
+  "important": [
+   "Om panden siger man ikke el frente: det rigtige er Me duele la frente.",
+   "Forveksl ikke la frente med la fuente (springvand)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la frente"
+     ],
+     "purple": [
+      "panden"
+     ]
+    },
+    {
+     "blue": [
+      "el frente"
+     ],
+     "purple": [
+      "front",
+      "facade"
+     ]
+    },
+    {
+     "blue": [
+      "frente a",
+      "frente al hotel"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "frente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "panden"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "frente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "koldfront"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "frente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "facade"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "frente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fronten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "frente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "panden"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la cara"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ansigt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la fuente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "springvand",
+       "kilde"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "enfrente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "overfor",
+       "over for"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "la frente",
+      "el frente"
+     ],
+     "purple": [
+      "pande",
+      "front",
+      "facade"
+     ]
+    },
+    {
+     "blue": [
+      "un frente frío",
+      "un frente cálido"
+     ],
+     "purple": [
+      "koldfront",
+      "varmfront"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el frente",
+      "Me duele la frente."
+     ],
+     "purple": [
+      "panden"
+     ]
+    },
+    {
+     "blue": [
+      "la frente",
+      "la fuente"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1392",
+  "level": "A2",
+  "es": "detener",
+  "type": "POLY",
+  "translation": "Standse • Anholde",
+  "forms": [
+   "detener",
+   "detiene",
+   "detuvo",
+   "detenido",
+   "detuvieron"
+  ],
+  "explanation": [
+   "Hovedidé: detener betyder at standse en bevægelse eller en proces, men når politiet gør det ved en person, betyder det at anholde.",
+   "Formerne er som ved tener: detengo, detienes, detiene, i datid detuvo, detuvieron.",
+   "Med se betyder det selv at stoppe: El tren se detiene. — Toget stopper."
+  ],
+  "examples": [
+   {
+    "es": "La policía detuvo al ladrón.",
+    "lv": "Politiet anholdt tyven."
+   },
+   {
+    "es": "El conductor detuvo el autobús.",
+    "lv": "Chaufføren standsede bussen."
+   },
+   {
+    "es": "Han detenido a dos hombres en el aeropuerto.",
+    "lv": "De har anholdt to mænd i lufthavnen."
+   },
+   {
+    "es": "Nadie puede detener el tiempo.",
+    "lv": "Ingen kan standse tiden."
+   },
+   {
+    "es": "Los médicos quieren detener la enfermedad.",
+    "lv": "Lægerne vil standse sygdommen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "parar",
+    "meaning": "stoppe",
+    "example": "Para el coche aquí. – Stop bilen her."
+   },
+   {
+    "word": "arrestar",
+    "meaning": "arrestere",
+    "example": "Lo arrestaron anoche. – De arresterede ham i går aftes."
+   },
+   {
+    "word": "soltar",
+    "meaning": "give slip på; løslade",
+    "example": "Soltaron al detenido por la tarde. – De løslod den anholdte om eftermiddagen."
+   }
+  ],
+  "tip": [
+   "Er subjektet la policía, og følger der en person, betyder det at anholde, ellers som regel at standse.",
+   "El detenido er den anholdte, la detención er anholdelsen."
+  ],
+  "important": [
+   "I datid hedder det detuvo, ikke »detenió«.",
+   "Til daglig hedder det at standse en bil eller musik som regel parar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "detener"
+     ],
+     "purple": [
+      "standse",
+      "anholde"
+     ]
+    },
+    {
+     "blue": [
+      "tener",
+      "detengo",
+      "detienes",
+      "detiene",
+      "detuvo",
+      "detuvieron"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "El tren se detiene."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "detuvo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "anholdt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "detuvo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "standsede"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "detenido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "anholdt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "detener"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "standse"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "detener"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "standse"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "parar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stoppe"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "arrestar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "arrestere"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "soltar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "give slip på",
+       "løslade"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "la policía"
+     ],
+     "purple": [
+      "anholde",
+      "standse"
+     ]
+    },
+    {
+     "blue": [
+      "El detenido",
+      "la detención"
+     ],
+     "purple": [
+      "anholdte",
+      "anholdelsen"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "detuvo"
+     ]
+    },
+    {
+     "blue": [
+      "parar"
+     ],
+     "purple": [
+      "standse"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1429",
+  "level": "A2",
+  "es": "el/la parte",
+  "type": "POLY",
+  "translation": "Del • Part • Rapport, melding",
+  "forms": [
+   "parte",
+   "partes"
+  ],
+  "explanation": [
+   "Hovedidé: la parte er en del af noget: una parte de la clase — en del af klassen.",
+   "I en kontrakt eller en strid er la parte en part: las dos partes — begge parter.",
+   "I hankøn er el parte en rapport eller melding: el parte meteorológico — vejrmeldingen."
+  ],
+  "examples": [
+   {
+    "es": "La primera parte del libro es aburrida.",
+    "lv": "Den første del af bogen er kedelig."
+   },
+   {
+    "es": "Las dos partes firmaron el contrato.",
+    "lv": "Begge parter skrev under på kontrakten."
+   },
+   {
+    "es": "El médico escribe un parte cada mañana.",
+    "lv": "Lægen skriver en rapport hver morgen."
+   },
+   {
+    "es": "Una parte del dinero es para ti.",
+    "lv": "En del af pengene er til dig."
+   },
+   {
+    "es": "Escucho el parte del tiempo en la radio.",
+    "lv": "Jeg hører vejrmeldingen i radioen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el trozo",
+    "meaning": "stykke",
+    "example": "Quiero un trozo de tarta. – Jeg vil gerne have et stykke kage."
+   },
+   {
+    "word": "el lado",
+    "meaning": "side",
+    "example": "Vive al otro lado del río. – Han bor på den anden side af floden."
+   },
+   {
+    "word": "la mitad",
+    "meaning": "halvdel",
+    "example": "Me comí la mitad de la pizza. – Jeg spiste halvdelen af pizzaen."
+   }
+  ],
+  "tip": [
+   "Artiklen afgør betydningen: la parte — del eller part, el parte — rapport eller melding.",
+   "En ninguna parte betyder »ingen steder«, en todas partes — »overalt«."
+  ],
+  "important": [
+   "Det halve af et æble eller en time er la mitad eller medio, ikke la parte.",
+   "I telefonen betyder ¿De parte de quién? »Hvem taler jeg med?«"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la parte",
+      "una parte de la clase"
+     ],
+     "purple": [
+      "del"
+     ]
+    },
+    {
+     "blue": [
+      "la parte",
+      "las dos partes"
+     ],
+     "purple": [
+      "part",
+      "parter"
+     ]
+    },
+    {
+     "blue": [
+      "el parte",
+      "el parte meteorológico"
+     ],
+     "purple": [
+      "rapport",
+      "melding",
+      "vejrmeldingen"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "parte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "del"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "partes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "parter"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "parte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rapport"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "parte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "del"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "parte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vejrmeldingen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el trozo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stykke"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el lado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "side"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la mitad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "halvdel"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "la parte",
+      "el parte"
+     ],
+     "purple": [
+      "del",
+      "part",
+      "rapport",
+      "melding"
+     ]
+    },
+    {
+     "blue": [
+      "En ninguna parte",
+      "en todas partes"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la mitad",
+      "medio",
+      "la parte"
+     ]
+    },
+    {
+     "blue": [
+      "¿De parte de quién?"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1429",
+  "level": "A2",
+  "es": "la pieza",
+  "type": "POLY",
+  "translation": "Del, brik • Stykke • Teaterstykke, musikstykke",
+  "forms": [
+   "pieza",
+   "piezas"
+  ],
+  "explanation": [
+   "Hovedidé: pieza er en enkelt del af en større helhed: en maskine, et puslespil eller et ur.",
+   "I butikker og på museer er una pieza et enkelt stykke eller en genstand: una pieza de fruta — et stykke frugt.",
+   "På teatret er una pieza et teaterstykke, i musik et musikstykke."
+  ],
+  "examples": [
+   {
+    "es": "Falta una pieza del puzle.",
+    "lv": "Der mangler en brik i puslespillet."
+   },
+   {
+    "es": "Este pan se vende por piezas, no por kilos.",
+    "lv": "Det her brød sælges pr. stykke, ikke efter vægt."
+   },
+   {
+    "es": "La orquesta toca una pieza de Falla.",
+    "lv": "Orkestret spiller et musikstykke af de Falla."
+   },
+   {
+    "es": "El mecánico pidió una pieza nueva.",
+    "lv": "Mekanikeren bestilte en ny del."
+   },
+   {
+    "es": "Hoy representan una pieza de Lorca.",
+    "lv": "I dag opfører de et teaterstykke af Lorca."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el trozo",
+    "meaning": "stykke",
+    "example": "Dame un trozo de queso. – Giv mig et stykke ost."
+   },
+   {
+    "word": "la parte",
+    "meaning": "del; part",
+    "example": "Esta parte de la ciudad es antigua. – Denne del af byen er gammel."
+   },
+   {
+    "word": "la obra",
+    "meaning": "værk; teaterstykke",
+    "example": "Es una obra de teatro famosa. – Det er et berømt teaterstykke."
+   }
+  ],
+  "tip": [
+   "Se på hvad der står ved siden af: puzle, motor eller máquina — del eller brik, música eller piano — musikstykke, teatro — teaterstykke.",
+   "Una pieza de recambio er en reservedel."
+  ],
+  "important": [
+   "Et afskåret stykke brød eller ost er un trozo, ikke una pieza.",
+   "Til daglig hedder et teaterstykke oftere la obra de teatro."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pieza"
+     ],
+     "purple": [
+      "del"
+     ]
+    },
+    {
+     "blue": [
+      "una pieza",
+      "una pieza de fruta"
+     ],
+     "purple": [
+      "stykke"
+     ]
+    },
+    {
+     "blue": [
+      "una pieza"
+     ],
+     "purple": [
+      "teaterstykke",
+      "musikstykke"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pieza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "brik"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "piezas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stykke"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pieza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "musikstykke"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pieza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "del"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pieza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "teaterstykke"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el trozo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stykke"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la parte"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "del",
+       "part"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la obra"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "værk",
+       "teaterstykke"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "puzle",
+      "motor",
+      "máquina",
+      "música",
+      "piano",
+      "teatro"
+     ],
+     "purple": [
+      "del",
+      "brik",
+      "musikstykke",
+      "teaterstykke"
+     ]
+    },
+    {
+     "blue": [
+      "Una pieza de recambio"
+     ],
+     "purple": [
+      "reservedel"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "un trozo",
+      "una pieza"
+     ],
+     "purple": [
+      "stykke"
+     ]
+    },
+    {
+     "blue": [
+      "la obra de teatro"
+     ],
+     "purple": [
+      "teaterstykke"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1436",
+  "level": "A2",
+  "es": "la cita",
+  "type": "POLY",
+  "translation": "Aftale, date • Citat",
+  "forms": [
+   "cita"
+  ],
+  "explanation": [
+   "Hovedidé: cita er en aftale om at mødes: med en ven, en læge eller en kæreste.",
+   "I en tekst eller en tale er una cita et citat: una cita de Cervantes.",
+   "Hos lægen svarer cita til det danske »tid«. Pedir cita betyder at bestille tid."
+  ],
+  "examples": [
+   {
+    "es": "Tengo una cita con el médico a las diez.",
+    "lv": "Jeg har en aftale hos lægen klokken ti."
+   },
+   {
+    "es": "El libro empieza con una cita de Cervantes.",
+    "lv": "Bogen begynder med et citat af Cervantes."
+   },
+   {
+    "es": "Esta noche Laura tiene una cita.",
+    "lv": "I aften skal Laura på date."
+   },
+   {
+    "es": "Escribe la cita entre comillas.",
+    "lv": "Skriv citatet i anførselstegn."
+   },
+   {
+    "es": "He olvidado la cita con el dentista.",
+    "lv": "Jeg har glemt min aftale hos tandlægen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la reunión",
+    "meaning": "møde",
+    "example": "La reunión dura una hora. – Mødet varer en time."
+   },
+   {
+    "word": "el plazo",
+    "meaning": "frist",
+    "example": "El plazo termina mañana. – Fristen udløber i morgen."
+   },
+   {
+    "word": "la frase",
+    "meaning": "sætning; frase",
+    "example": "Me gusta esta frase. – Jeg kan godt lide denne sætning."
+   }
+  ],
+  "tip": [
+   "Står der et tidspunkt, con og en person, er det en aftale, men med en forfatter eller en bog er det et citat.",
+   "Verbet citar har også to betydninger: at indkalde og at citere."
+  ],
+  "important": [
+   "Et møde på arbejdet er la reunión, ikke la cita.",
+   "Om venner siger man i Spanien som regel He quedado con unos amigos; una cita lyder ofte som en romantisk date."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cita"
+     ],
+     "purple": [
+      "aftale"
+     ]
+    },
+    {
+     "blue": [
+      "una cita",
+      "una cita de Cervantes"
+     ],
+     "purple": [
+      "citat"
+     ]
+    },
+    {
+     "blue": [
+      "cita",
+      "Pedir cita"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aftale"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "citat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "date"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "citatet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aftale"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la reunión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "møde"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el plazo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "frist"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la frase"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sætning",
+       "frase"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "con"
+     ],
+     "purple": [
+      "aftale",
+      "citat"
+     ]
+    },
+    {
+     "blue": [
+      "citar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la reunión",
+      "la cita"
+     ]
+    },
+    {
+     "blue": [
+      "He quedado con unos amigos",
+      "una cita"
+     ],
+     "purple": [
+      "date"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1436",
+  "level": "A2",
+  "es": "el plazo",
+  "type": "POLY",
+  "translation": "Frist • Rate, afdrag",
+  "forms": [
+   "plazo",
+   "plazos"
+  ],
+  "explanation": [
+   "Hovedidé: plazo er en frist — den tid man har til at gøre noget.",
+   "Når man køber a plazos, betaler man varen i rater, altså på afbetaling, og hver rate er un plazo.",
+   "A corto plazo betyder »på kort sigt«, a largo plazo — »på langt sigt«."
+  ],
+  "examples": [
+   {
+    "es": "El plazo termina el lunes.",
+    "lv": "Fristen udløber på mandag."
+   },
+   {
+    "es": "Compramos el sofá a plazos.",
+    "lv": "Vi købte sofaen på afbetaling."
+   },
+   {
+    "es": "Tengo un plazo de dos semanas para contestar.",
+    "lv": "Jeg har en frist på to uger til at svare."
+   },
+   {
+    "es": "Mañana pago el último plazo del coche.",
+    "lv": "I morgen betaler jeg den sidste rate på bilen."
+   },
+   {
+    "es": "Necesitamos un plazo más largo.",
+    "lv": "Vi har brug for en længere frist."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la fecha",
+    "meaning": "dato",
+    "example": "¿Qué fecha es hoy? – Hvilken dato er det i dag?"
+   },
+   {
+    "word": "la plaza",
+    "meaning": "plads, torv",
+    "example": "La plaza está llena de gente. – Pladsen er fuld af mennesker."
+   },
+   {
+    "word": "la cuota",
+    "meaning": "bidrag; kontingent",
+    "example": "La cuota del club es de veinte euros. – Klubbens kontingent er på tyve euro."
+   }
+  ],
+  "tip": [
+   "Står der termina, semanas eller días i nærheden, er det en frist, men med pagar eller a plazos er det en rate.",
+   "Det modsatte af køb på afbetaling er pagar al contado — at betale det hele på én gang."
+  ],
+  "important": [
+   "Forveksl ikke el plazo med la plaza (plads, torv).",
+   "At købe på afbetaling hedder comprar a plazos i flertal, ikke »comprar a plazo«."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "plazo"
+     ],
+     "purple": [
+      "frist"
+     ]
+    },
+    {
+     "blue": [
+      "a plazos",
+      "un plazo"
+     ],
+     "purple": [
+      "rater",
+      "afbetaling",
+      "rate"
+     ]
+    },
+    {
+     "blue": [
+      "A corto plazo",
+      "a largo plazo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "plazo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Fristen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "plazos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "afbetaling"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "plazo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "frist"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "plazo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rate"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "plazo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "frist"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la fecha"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dato"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la plaza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "plads",
+       "torv"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la cuota"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bidrag",
+       "kontingent"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "termina",
+      "semanas",
+      "días",
+      "pagar",
+      "a plazos"
+     ],
+     "purple": [
+      "frist",
+      "rate"
+     ]
+    },
+    {
+     "blue": [
+      "pagar al contado"
+     ],
+     "purple": [
+      "afbetaling"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el plazo",
+      "la plaza"
+     ]
+    },
+    {
+     "blue": [
+      "comprar a plazos"
+     ],
+     "purple": [
+      "afbetaling"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1542",
+  "level": "A2",
+  "es": "presentar",
+  "type": "POLY",
+  "translation": "Præsentere • Aflevere, indsende • Være vært",
+  "forms": [
+   "presentar",
+   "presento",
+   "presenta",
+   "presentado"
+  ],
+  "explanation": [
+   "Hovedidé: om en person betyder presentar at præsentere: Te presento a mi hermana.",
+   "Om et dokument eller en opgave er presentar at aflevere eller indsende, og om et tv- eller radioprogram er det at være vært.",
+   "Verbet er regelmæssigt: presento, presentas, presenta."
+  ],
+  "examples": [
+   {
+    "es": "Te presento a mi novio, Carlos.",
+    "lv": "Må jeg præsentere dig for min kæreste, Carlos?"
+   },
+   {
+    "es": "Tienes que presentar el trabajo el jueves.",
+    "lv": "Du skal aflevere opgaven på torsdag."
+   },
+   {
+    "es": "Mi prima presenta un programa de radio.",
+    "lv": "Min kusine er vært på et radioprogram."
+   },
+   {
+    "es": "¿Ya has presentado la solicitud?",
+    "lv": "Har du allerede indsendt ansøgningen?"
+   },
+   {
+    "es": "Quiero presentarte a mis padres.",
+    "lv": "Jeg vil gerne præsentere dig for mine forældre."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "conocer",
+    "meaning": "kende; lære at kende",
+    "example": "Encantada de conocerte. – Det glæder mig at lære dig at kende."
+   },
+   {
+    "word": "entregar",
+    "meaning": "aflevere; overrække",
+    "example": "Entregué las llaves ayer. – Jeg afleverede nøglerne i går."
+   },
+   {
+    "word": "presentarse",
+    "meaning": "præsentere sig; melde sig",
+    "example": "Me presento: soy Laura. – Lad mig præsentere mig: Jeg er Laura."
+   }
+  ],
+  "tip": [
+   "Se på hvad der følger: a og en person — præsentere, et dokument — aflevere, un programa — være vært.",
+   "Værten på et program er el presentador, og en kvindelig vært er la presentadora."
+  ],
+  "important": [
+   "På dansk præsenterer man nogen »for« en anden, men på spansk bruger man a: Te presento a Marta, ikke »Te presento con Marta«.",
+   "At køre bil hedder conducir, ikke presentar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "presentar",
+      "Te presento a mi hermana."
+     ],
+     "purple": [
+      "præsentere"
+     ]
+    },
+    {
+     "blue": [
+      "presentar"
+     ],
+     "purple": [
+      "aflevere",
+      "indsende",
+      "være vært"
+     ]
+    },
+    {
+     "blue": [
+      "presento",
+      "presentas",
+      "presenta"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "presento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "præsentere"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "presentar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aflevere"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "presenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "er vært"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "presentado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "indsendt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "presentarte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "præsentere"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "conocer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kende",
+       "lære at kende"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "entregar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aflevere",
+       "overrække"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "presentarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "præsentere sig",
+       "melde sig"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a",
+      "un programa"
+     ],
+     "purple": [
+      "præsentere",
+      "aflevere",
+      "være vært"
+     ]
+    },
+    {
+     "blue": [
+      "el presentador",
+      "la presentadora"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "a",
+      "Te presento a Marta"
+     ]
+    },
+    {
+     "blue": [
+      "conducir",
+      "presentar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1557",
+  "level": "A2",
+  "es": "advertir",
+  "type": "POLY",
+  "translation": "Advare • Bemærke",
+  "forms": [
+   "advertir",
+   "advierto",
+   "adviertes",
+   "advierte",
+   "advertimos",
+   "advirtió"
+  ],
+  "explanation": [
+   "Hovedidé: advertir betyder at advare nogen om en fare eller et problem.",
+   "I skriftsprog er det også at bemærke: Advirtió un error. — Han bemærkede en fejl.",
+   "Formerne skifter: advierto, adviertes, advierte, men advertimos, i datid advirtió."
+  ],
+  "examples": [
+   {
+    "es": "Te advierto que el perro muerde.",
+    "lv": "Jeg advarer dig om at hunden bider."
+   },
+   {
+    "es": "Nadie advirtió el error.",
+    "lv": "Ingen bemærkede fejlen."
+   },
+   {
+    "es": "La radio advierte del mal tiempo.",
+    "lv": "Radioen advarer om dårligt vejr."
+   },
+   {
+    "es": "Advertí un cambio en su voz.",
+    "lv": "Jeg bemærkede en ændring i hendes stemme."
+   },
+   {
+    "es": "Mi madre ya me lo advirtió.",
+    "lv": "Det har min mor allerede advaret mig om."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "avisar",
+    "meaning": "give besked; advare",
+    "example": "Avísame cuando llegues. – Giv mig besked når du er fremme."
+   },
+   {
+    "word": "notar",
+    "meaning": "mærke",
+    "example": "No noto la diferencia. – Jeg kan ikke mærke forskellen."
+   },
+   {
+    "word": "aconsejar",
+    "meaning": "råde, anbefale",
+    "example": "Te aconsejo este hotel. – Jeg anbefaler dig dette hotel."
+   }
+  ],
+  "tip": [
+   "Står der te, me, le eller de og en fare, betyder det at advare, men er det en fejl eller en ændring uden nogen person, betyder det at bemærke.",
+   "Substantivet la advertencia er en advarsel."
+  ],
+  "important": [
+   "At advare om noget hedder advertir de: advertir del peligro.",
+   "Til daglig hedder »bemærke« oftere darse cuenta de eller notar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "advertir"
+     ],
+     "purple": [
+      "advare"
+     ]
+    },
+    {
+     "blue": [
+      "Advirtió un error."
+     ],
+     "purple": [
+      "bemærke",
+      "bemærkede"
+     ]
+    },
+    {
+     "blue": [
+      "advierto",
+      "adviertes",
+      "advierte",
+      "advertimos",
+      "advirtió"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "advierto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "advarer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "advirtió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bemærkede"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "advierte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "advarer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Advertí"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bemærkede"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "advirtió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "advaret"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "avisar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "give besked",
+       "advare"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "notar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mærke"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aconsejar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "råde",
+       "anbefale"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "te",
+      "me",
+      "le",
+      "de"
+     ],
+     "purple": [
+      "advare",
+      "bemærke"
+     ]
+    },
+    {
+     "blue": [
+      "la advertencia"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "advertir de",
+      "advertir del peligro"
+     ],
+     "purple": [
+      "advare"
+     ]
+    },
+    {
+     "blue": [
+      "darse cuenta de",
+      "notar"
+     ],
+     "purple": [
+      "bemærke"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1581",
+  "level": "A2",
+  "es": "el valor",
+  "type": "POLY",
+  "translation": "Værdi • Mod • Værdipapirer",
+  "forms": [
+   "valor",
+   "valores"
+  ],
+  "explanation": [
+   "Hovedidé: valor er værdi: hvor meget noget er værd i penge eller for et menneske.",
+   "Om en person er valor mod: tener valor — at have mod.",
+   "I finansverdenen er flertalsformen los valores værdipapirer, men i livet er det de værdier man tror på."
+  ],
+  "examples": [
+   {
+    "es": "¿Cuál es el valor de este anillo?",
+    "lv": "Hvad er værdien af denne ring?"
+   },
+   {
+    "es": "No tengo valor para saltar.",
+    "lv": "Jeg har ikke mod til at springe."
+   },
+   {
+    "es": "Mi tío compra valores en la bolsa.",
+    "lv": "Min onkel køber værdipapirer på børsen."
+   },
+   {
+    "es": "Las fotos tienen un gran valor para mí.",
+    "lv": "Billederne har stor værdi for mig."
+   },
+   {
+    "es": "La bombera demostró mucho valor.",
+    "lv": "Den kvindelige brandmand viste stort mod."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el precio",
+    "meaning": "pris",
+    "example": "El precio es muy alto. – Prisen er meget høj."
+   },
+   {
+    "word": "valer",
+    "meaning": "koste; være værd",
+    "example": "¿Cuánto vale esta camisa? – Hvad koster den her skjorte?"
+   },
+   {
+    "word": "el miedo",
+    "meaning": "frygt",
+    "example": "Tengo miedo a las arañas. – Jeg er bange for edderkopper."
+   }
+  ],
+  "tip": [
+   "Følger der de og en ting efter valor, er det værdi, med para og en handling er det mod, og med bolsa eller banco er det værdipapirer.",
+   "Objetos de valor er værdigenstande som man ikke bør lade ligge i bilen."
+  ],
+  "important": [
+   "Det noget koster i butikken, er el precio, ikke el valor.",
+   "Ordet er hankøn: el valor, mucho valor."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "valor"
+     ],
+     "purple": [
+      "værdi"
+     ]
+    },
+    {
+     "blue": [
+      "valor",
+      "tener valor"
+     ],
+     "purple": [
+      "mod"
+     ]
+    },
+    {
+     "blue": [
+      "los valores"
+     ],
+     "purple": [
+      "værdipapirer",
+      "værdier"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "valor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "værdien"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "valor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mod"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "valores"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "værdipapirer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "valor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "værdi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "valor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mod"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el precio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pris"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "valer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "koste",
+       "være værd"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el miedo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "frygt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de",
+      "valor",
+      "para",
+      "bolsa",
+      "banco"
+     ],
+     "purple": [
+      "værdi",
+      "mod",
+      "værdipapirer"
+     ]
+    },
+    {
+     "blue": [
+      "Objetos de valor"
+     ],
+     "purple": [
+      "værdigenstande"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el precio",
+      "el valor"
+     ]
+    },
+    {
+     "blue": [
+      "el valor",
+      "mucho valor"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1587",
+  "level": "A2",
+  "es": "pesar",
+  "type": "POLY",
+  "translation": "Veje • Sorg",
+  "forms": [
+   "pesar",
+   "peso",
+   "pesa"
+  ],
+  "explanation": [
+   "Hovedidé: pesar betyder at veje: både hvor meget noget vejer, og at lægge noget på vægten.",
+   "Substantivet el pesar er sorg eller beklagelse og bruges især i skriftsprog.",
+   "Udtrykket a pesar de betyder »trods«: a pesar de la lluvia — trods regnen."
+  ],
+  "examples": [
+   {
+    "es": "La maleta pesa veinte kilos.",
+    "lv": "Kufferten vejer tyve kilo."
+   },
+   {
+    "es": "Sentimos un gran pesar por su muerte.",
+    "lv": "Vi føler stor sorg over hans død."
+   },
+   {
+    "es": "¿Me pesa estas naranjas, por favor?",
+    "lv": "Vil du være så venlig at veje de her appelsiner for mig?"
+   },
+   {
+    "es": "Mi gato pesa seis kilos.",
+    "lv": "Min kat vejer seks kilo."
+   },
+   {
+    "es": "Lloró de pesar por su amigo.",
+    "lv": "Hun græd af sorg over sin ven."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el peso",
+    "meaning": "vægt",
+    "example": "¿Cuál es el peso de la caja? – Hvad er kassens vægt?"
+   },
+   {
+    "word": "medir",
+    "meaning": "måle; være høj",
+    "example": "Mido un metro setenta. – Jeg er en meter og halvfjerds høj."
+   },
+   {
+    "word": "la pena",
+    "meaning": "sorg; medlidenhed",
+    "example": "Me da pena el perro. – Jeg har ondt af hunden."
+   }
+  ],
+  "tip": [
+   "Står der kilos eller gramos, betyder det at veje, men med sentir, con eller gran er det sorg.",
+   "I sætningen Me pesa mucho kan det også handle om beklagelse: »Det er jeg meget ked af.«"
+  ],
+  "important": [
+   "Sig Peso sesenta kilos, ikke »Soy sesenta kilos«.",
+   "Til daglig siger man om sorg oftere la pena eller la tristeza, ikke el pesar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pesar"
+     ],
+     "purple": [
+      "veje",
+      "vejer"
+     ]
+    },
+    {
+     "blue": [
+      "el pesar"
+     ],
+     "purple": [
+      "sorg"
+     ]
+    },
+    {
+     "blue": [
+      "a pesar de",
+      "a pesar de la lluvia"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pesa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vejer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pesar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sorg"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pesa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "veje"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pesa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vejer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pesar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sorg"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el peso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vægt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "medir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "måle",
+       "være høj"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pena"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sorg",
+       "medlidenhed"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "kilos",
+      "gramos",
+      "sentir",
+      "con",
+      "gran"
+     ],
+     "purple": [
+      "veje",
+      "sorg"
+     ]
+    },
+    {
+     "blue": [
+      "Me pesa mucho"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Peso sesenta kilos"
+     ]
+    },
+    {
+     "blue": [
+      "la pena",
+      "la tristeza",
+      "el pesar"
+     ],
+     "purple": [
+      "sorg"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1615",
+  "level": "A2",
+  "es": "volver",
+  "type": "POLY",
+  "translation": "Komme tilbage, komme hjem • Gøre igen • Dreje",
+  "forms": [
+   "volver",
+   "vuelvo",
+   "vuelves",
+   "vuelve",
+   "volvemos",
+   "vuelto",
+   "volvió"
+  ],
+  "explanation": [
+   "Hovedidé: volver betyder at komme tilbage: volver a casa — at komme hjem.",
+   "Volver a og et verbum i infinitiv betyder at gøre noget igen: volver a leer — at læse igen.",
+   "Med en ting eller en kropsdel er det at dreje: volver la cabeza. Former: vuelvo, vuelves, vuelve, volvemos."
+  ],
+  "examples": [
+   {
+    "es": "¿A qué hora vuelves del trabajo?",
+    "lv": "Hvornår kommer du hjem fra arbejde?"
+   },
+   {
+    "es": "Ha vuelto a llover.",
+    "lv": "Det er begyndt at regne igen."
+   },
+   {
+    "es": "Volvió la cabeza y me vio.",
+    "lv": "Hun drejede hovedet og fik øje på mig."
+   },
+   {
+    "es": "Volvemos de las vacaciones el domingo.",
+    "lv": "Vi kommer hjem fra ferie på søndag."
+   },
+   {
+    "es": "Quiero volver a ver esta serie.",
+    "lv": "Jeg vil gerne se den her serie igen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "regresar",
+    "meaning": "vende tilbage",
+    "example": "Regresó a su país. – Han vendte tilbage til sit land."
+   },
+   {
+    "word": "devolver",
+    "meaning": "give tilbage",
+    "example": "Devuélveme el libro. – Giv mig bogen tilbage."
+   },
+   {
+    "word": "volverse",
+    "meaning": "blive; vende sig",
+    "example": "Se ha vuelto muy serio. – Han er blevet meget alvorlig."
+   }
+  ],
+  "tip": [
+   "Følger der et sted efter volver a, betyder det at komme tilbage, men følger der et verbum, betyder det at gøre noget igen.",
+   "Vuelvo enseguida betyder »jeg kommer tilbage om et øjeblik«."
+  ],
+  "important": [
+   "I førnutid hedder det vuelto, ikke »volvido«: Ha vuelto.",
+   "At give en ting tilbage hedder devolver, ikke volver."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "volver",
+      "volver a casa"
+     ],
+     "purple": [
+      "komme tilbage",
+      "komme hjem"
+     ]
+    },
+    {
+     "blue": [
+      "Volver a",
+      "volver a leer"
+     ],
+     "purple": [
+      "igen"
+     ]
+    },
+    {
+     "blue": [
+      "volver la cabeza",
+      "vuelvo",
+      "vuelves",
+      "vuelve",
+      "volvemos"
+     ],
+     "purple": [
+      "dreje"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vuelves"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kommer",
+       "hjem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vuelto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "igen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Volvió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "drejede"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Volvemos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kommer hjem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "volver"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "igen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "regresar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vende tilbage"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "devolver"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "give tilbage"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "volverse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "blive",
+       "vende sig"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "volver a"
+     ],
+     "purple": [
+      "komme tilbage",
+      "igen"
+     ]
+    },
+    {
+     "blue": [
+      "Vuelvo enseguida"
+     ],
+     "purple": [
+      "kommer tilbage"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "vuelto",
+      "Ha vuelto."
+     ]
+    },
+    {
+     "blue": [
+      "devolver",
+      "volver"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1619",
+  "level": "A2",
+  "es": "el gemelo",
+  "type": "POLY",
+  "translation": "Tvilling • Manchetknap • Lægmuskel",
+  "forms": [
+   "gemelo",
+   "gemela",
+   "gemelos"
+  ],
+  "explanation": [
+   "Hovedidé: gemelo er en tvilling; om en pige siger man gemela.",
+   "Ved en skjorte er los gemelos de manchetknapper man sætter yderst i ærmerne.",
+   "I benet er el gemelo lægmusklen. De to sidste betydninger bruges som regel i flertal."
+  ],
+  "examples": [
+   {
+    "es": "Pedro es mi hermano gemelo.",
+    "lv": "Pedro er min tvillingebror."
+   },
+   {
+    "es": "Me duelen los gemelos después de correr.",
+    "lv": "Jeg har ondt i lægmusklerne efter at have løbet."
+   },
+   {
+    "es": "Lleva una camisa blanca y gemelos de plata.",
+    "lv": "Han har en hvid skjorte og manchetknapper af sølv på."
+   },
+   {
+    "es": "Los gemelos tienen cinco años.",
+    "lv": "Tvillingerne er fem år."
+   },
+   {
+    "es": "Le regalé unos gemelos a mi padre para la boda.",
+    "lv": "Jeg gav min far et par manchetknapper til brylluppet."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el mellizo",
+    "meaning": "tvilling (tveægget)",
+    "example": "Son mellizos, pero no se parecen. – De er tvillinger, men de ligner ikke hinanden."
+   },
+   {
+    "word": "el botón",
+    "meaning": "knap",
+    "example": "Falta un botón en la camisa. – Der mangler en knap i skjorten."
+   },
+   {
+    "word": "el hermano",
+    "meaning": "bror",
+    "example": "Tengo dos hermanos. – Jeg har to brødre."
+   }
+  ],
+  "tip": [
+   "Se på hvad der står ved siden af: hermano eller en alder — tvilling, camisa — manchetknapper, correr eller doler — lægmuskler.",
+   "Alle betydningerne har tanken »to ens« til fælles: tvillinger, to manchetknapper, to lægmuskler."
+  ],
+  "important": [
+   "En pige er la gemela, og søstrene er hermanas gemelas.",
+   "En almindelig skjorteknap er el botón, ikke el gemelo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "gemelo",
+      "gemela"
+     ],
+     "purple": [
+      "tvilling"
+     ]
+    },
+    {
+     "blue": [
+      "los gemelos"
+     ],
+     "purple": [
+      "manchetknapper"
+     ]
+    },
+    {
+     "blue": [
+      "el gemelo"
+     ],
+     "purple": [
+      "lægmusklen"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "gemelo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tvillingebror"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gemelos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lægmusklerne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gemelos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "manchetknapper"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gemelos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tvillingerne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gemelos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "manchetknapper"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el mellizo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tvilling"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el botón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "knap"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el hermano"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bror"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "hermano",
+      "camisa",
+      "correr",
+      "doler"
+     ],
+     "purple": [
+      "tvilling",
+      "manchetknapper",
+      "lægmuskler"
+     ]
+    },
+    {
+     "purple": [
+      "tvillinger",
+      "manchetknapper",
+      "lægmuskler"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la gemela",
+      "hermanas gemelas"
+     ]
+    },
+    {
+     "blue": [
+      "el botón",
+      "el gemelo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1636",
+  "level": "A2",
+  "es": "igual",
+  "type": "POLY",
+  "translation": "Ens, magen til • Lige meget • Måske",
+  "forms": [
+   "igual",
+   "iguales"
+  ],
+  "explanation": [
+   "Hovedidé: igual betyder ens eller magen til: Son iguales.",
+   "Udtrykket me da igual betyder »det er mig lige meget«.",
+   "I daglig tale betyder igual først i sætningen måske: Igual viene mañana."
+  ],
+  "examples": [
+   {
+    "es": "Los dos vasos son iguales.",
+    "lv": "De to glas er ens."
+   },
+   {
+    "es": "Me da igual, elige tú.",
+    "lv": "Det er mig lige meget, vælg du."
+   },
+   {
+    "es": "Igual llueve esta tarde.",
+    "lv": "Måske regner det i eftermiddag."
+   },
+   {
+    "es": "Tu bolso es igual que el mío.",
+    "lv": "Din taske er magen til min."
+   },
+   {
+    "es": "¿Té o café? Me da igual.",
+    "lv": "Te eller kaffe? Det er mig lige meget."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "mismo",
+    "meaning": "samme",
+    "example": "Vivimos en la misma calle. – Vi bor i den samme gade."
+   },
+   {
+    "word": "parecido",
+    "meaning": "lignende",
+    "example": "Tenemos ideas parecidas. – Vi har lignende idéer."
+   },
+   {
+    "word": "quizás",
+    "meaning": "måske",
+    "example": "Quizás vamos al cine. – Måske går vi i biografen."
+   }
+  ],
+  "tip": [
+   "Står der me da, te da eller le da, betyder det lige meget, med ser betyder det ens, og først i sætningen ofte måske.",
+   "Betydningen måske hører til daglig tale; på skrift passer quizás eller tal vez bedre."
+  ],
+  "important": [
+   "I sammenligninger siger man igual que, ikke »igual como«: Es igual que su padre.",
+   "Ordet skifter ikke form efter køn, men i flertal hedder det iguales: dos casas iguales."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "igual",
+      "Son iguales."
+     ],
+     "purple": [
+      "ens",
+      "magen til"
+     ]
+    },
+    {
+     "blue": [
+      "me da igual"
+     ],
+     "purple": [
+      "lige meget"
+     ]
+    },
+    {
+     "blue": [
+      "igual",
+      "Igual viene mañana."
+     ],
+     "purple": [
+      "måske"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "iguales"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ens"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "igual"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lige meget"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Igual"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Måske"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "igual"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "magen til"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "igual"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lige meget"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "mismo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "samme"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "parecido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lignende"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "quizás"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "måske"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "me da",
+      "te da",
+      "le da",
+      "ser"
+     ],
+     "purple": [
+      "lige meget",
+      "ens",
+      "måske"
+     ]
+    },
+    {
+     "blue": [
+      "quizás",
+      "tal vez"
+     ],
+     "purple": [
+      "måske"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "igual que",
+      "Es igual que su padre."
+     ]
+    },
+    {
+     "blue": [
+      "iguales",
+      "dos casas iguales"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1661",
+  "level": "A2",
+  "es": "discutir",
+  "type": "POLY",
+  "translation": "Diskutere • Skændes",
+  "forms": [
+   "discutir",
+   "discuto",
+   "discute",
+   "discuten",
+   "discutimos"
+  ],
+  "explanation": [
+   "Hovedidé: discutir betyder at diskutere eller drøfte, men også at skændes.",
+   "Med nogen hedder discutir con, om noget hedder discutir sobre eller discutir por: Discuten por dinero.",
+   "Verbet er regelmæssigt: discuto, discutes, discute."
+  ],
+  "examples": [
+   {
+    "es": "Mis vecinos discuten todas las noches.",
+    "lv": "Mine naboer skændes hver aften."
+   },
+   {
+    "es": "En clase discutimos sobre el libro.",
+    "lv": "I timen diskuterer vi bogen."
+   },
+   {
+    "es": "No quiero discutir contigo.",
+    "lv": "Jeg vil ikke skændes med dig."
+   },
+   {
+    "es": "Los médicos discuten el caso.",
+    "lv": "Lægerne diskuterer sagen."
+   },
+   {
+    "es": "Siempre discuto con mi hermano por la tele.",
+    "lv": "Jeg skændes altid med min bror om fjernsynet."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "pelearse",
+    "meaning": "slås; skændes",
+    "example": "Los niños se pelean por el balón. – Børnene slås om bolden."
+   },
+   {
+    "word": "hablar",
+    "meaning": "tale",
+    "example": "Hablamos del viaje. – Vi taler om rejsen."
+   },
+   {
+    "word": "charlar",
+    "meaning": "snakke",
+    "example": "Charlamos toda la tarde. – Vi snakkede hele eftermiddagen."
+   }
+  ],
+  "tip": [
+   "Står der siempre, gritar eller et familiemedlem i nærheden, betyder det ofte at skændes, men med plan, libro eller reunión at diskutere.",
+   "Substantivet la discusión er også både et skænderi og en diskussion."
+  ],
+  "important": [
+   "Til daglig betyder Hemos discutido næsten altid »vi har skændtes«, ikke »vi har talt sammen«.",
+   "Mener du en rolig samtale, er det sikrere at sige hablar de: Hablamos del tema."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "discutir"
+     ],
+     "purple": [
+      "diskutere",
+      "skændes"
+     ]
+    },
+    {
+     "blue": [
+      "discutir con",
+      "discutir sobre",
+      "discutir por",
+      "Discuten por dinero."
+     ]
+    },
+    {
+     "blue": [
+      "discuto",
+      "discutes",
+      "discute"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "discuten"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skændes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "discutimos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "diskuterer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "discutir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skændes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "discuten"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "diskuterer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "discuto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skændes"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "pelearse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "slås",
+       "skændes"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hablar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tale"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "charlar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "snakke"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "siempre",
+      "gritar",
+      "plan",
+      "libro",
+      "reunión"
+     ],
+     "purple": [
+      "skændes",
+      "diskutere"
+     ]
+    },
+    {
+     "blue": [
+      "la discusión"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Hemos discutido"
+     ],
+     "purple": [
+      "skændtes"
+     ]
+    },
+    {
+     "blue": [
+      "hablar de",
+      "Hablamos del tema."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1680",
+  "level": "A2",
+  "es": "raro",
+  "type": "POLY",
+  "translation": "Mærkelig • Sjælden",
+  "forms": [
+   "raro",
+   "rara",
+   "raros",
+   "raras"
+  ],
+  "explanation": [
+   "Hovedidé: raro betyder som regel mærkelig, men også sjælden når man kun ser noget meget lidt.",
+   "Ser raro er at være mærkelig af natur, estar raro er at opføre sig mærkeligt i dag.",
+   "Formerne retter sig efter substantivet: raro, rara, raros, raras."
+  ],
+  "examples": [
+   {
+    "es": "Oigo un ruido muy raro.",
+    "lv": "Jeg hører en meget mærkelig lyd."
+   },
+   {
+    "es": "Es una planta muy rara en Europa.",
+    "lv": "Det er en meget sjælden plante i Europa."
+   },
+   {
+    "es": "Hoy estás raro, ¿qué te pasa?",
+    "lv": "Du er mærkelig i dag, hvad er der i vejen?"
+   },
+   {
+    "es": "Mi tío colecciona monedas raras.",
+    "lv": "Min onkel samler på sjældne mønter."
+   },
+   {
+    "es": "¡Qué raro! La puerta está abierta.",
+    "lv": "Hvor mærkeligt! Døren står åben."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "extraño",
+    "meaning": "mærkelig; fremmed",
+    "example": "Ha pasado algo extraño. – Der er sket noget mærkeligt."
+   },
+   {
+    "word": "normal",
+    "meaning": "normal; almindelig",
+    "example": "Es una casa normal. – Det er et almindeligt hus."
+   },
+   {
+    "word": "gracioso",
+    "meaning": "sjov, morsom",
+    "example": "Tu primo es muy gracioso. – Din fætter er meget morsom."
+   }
+  ],
+  "tip": [
+   "Handler det om planter, dyr eller mønter, så tænk på sjælden, men handler det om en person eller en lyd, så tænk på mærkelig.",
+   "Udtrykket rara vez betyder »sjældent«: Rara vez salgo de noche."
+  ],
+  "important": [
+   "Una persona rara er en mærkelig person, ikke »en sjælden person«.",
+   "Morsom hedder gracioso, ikke raro."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "raro"
+     ],
+     "purple": [
+      "mærkelig",
+      "sjælden"
+     ]
+    },
+    {
+     "blue": [
+      "Ser raro",
+      "estar raro"
+     ],
+     "purple": [
+      "mærkelig",
+      "mærkeligt"
+     ]
+    },
+    {
+     "blue": [
+      "raro",
+      "rara",
+      "raros",
+      "raras"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "raro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mærkelig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rara"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sjælden"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "raro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mærkelig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "raras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sjældne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "raro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mærkeligt"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "extraño"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mærkelig",
+       "fremmed"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "normal"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "normal",
+       "almindelig"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "gracioso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sjov",
+       "morsom"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "sjælden",
+      "mærkelig"
+     ]
+    },
+    {
+     "blue": [
+      "rara vez",
+      "Rara vez salgo de noche."
+     ],
+     "purple": [
+      "sjældent"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Una persona rara"
+     ],
+     "purple": [
+      "mærkelig"
+     ]
+    },
+    {
+     "blue": [
+      "gracioso",
+      "raro"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1700",
+  "level": "A2",
+  "es": "planear",
+  "type": "POLY",
+  "translation": "Planlægge • Svæve",
+  "forms": [
+   "planear",
+   "planeo",
+   "planea",
+   "planean",
+   "planeamos"
+  ],
+  "explanation": [
+   "Hovedidé: når mennesker planean en rejse eller en fest, planlægger de den.",
+   "Når fugle og fly planean i luften, svæver de uden at bevæge vingerne eller uden motor.",
+   "Verbet er regelmæssigt: planeo, planeas, planea."
+  ],
+  "examples": [
+   {
+    "es": "Planeamos un viaje a Portugal.",
+    "lv": "Vi planlægger en rejse til Portugal."
+   },
+   {
+    "es": "El águila planea sobre el valle.",
+    "lv": "Ørnen svæver over dalen."
+   },
+   {
+    "es": "Mis amigas planean una fiesta sorpresa.",
+    "lv": "Mine veninder planlægger en overraskelsesfest."
+   },
+   {
+    "es": "El avión planeó sin motor hasta la pista.",
+    "lv": "Flyet svævede uden motor hen til landingsbanen."
+   },
+   {
+    "es": "¿Qué planeas para el verano?",
+    "lv": "Hvad planlægger du til sommer?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "organizar",
+    "meaning": "organisere; arrangere",
+    "example": "Organizan un concierto en el parque. – De arrangerer en koncert i parken."
+   },
+   {
+    "word": "volar",
+    "meaning": "flyve",
+    "example": "Los pájaros vuelan alto. – Fuglene flyver højt."
+   },
+   {
+    "word": "preparar",
+    "meaning": "forberede; lave",
+    "example": "Preparo la cena. – Jeg laver aftensmad."
+   }
+  ],
+  "tip": [
+   "Se på subjektet: et menneske — planlægge, en fugl eller et fly — svæve.",
+   "To betydninger deler ét ord, planear: planlægge hænger sammen med el plan, og svæve med el planeador — et svævefly."
+  ],
+  "important": [
+   "Hvis fuglen slår med vingerne, hedder det volar, ikke planear.",
+   "»Jeg planlægger at gøre noget« kan også siges med pensar: Pienso viajar en mayo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "planean"
+     ],
+     "purple": [
+      "planlægger"
+     ]
+    },
+    {
+     "blue": [
+      "planean"
+     ],
+     "purple": [
+      "svæver"
+     ]
+    },
+    {
+     "blue": [
+      "planeo",
+      "planeas",
+      "planea"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Planeamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "planlægger"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "planea"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "svæver"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "planean"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "planlægger"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "planeó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "svævede"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "planeas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "planlægger"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "organizar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "organisere",
+       "arrangere"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "volar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "flyve"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "preparar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "forberede",
+       "lave"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "planlægge",
+      "svæve"
+     ]
+    },
+    {
+     "blue": [
+      "planear",
+      "el plan",
+      "el planeador"
+     ],
+     "purple": [
+      "planlægge",
+      "svæve"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "volar",
+      "planear"
+     ]
+    },
+    {
+     "blue": [
+      "pensar",
+      "Pienso viajar en mayo."
+     ],
+     "purple": [
+      "planlægger"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:38",
+  "level": "B1",
+  "es": "recortar",
+  "type": "POLY",
+  "translation": "Klippe ud • Skære ned på",
+  "forms": [
+   "recortar",
+   "recorta",
+   "recortado",
+   "recortan"
+  ],
+  "explanation": [
+   "Hovedidé: recortar betyder at klippe noget ud med en saks eller klippe det til og også at skære ned på udgifter.",
+   "Man klipper et billede, en artikel eller en figur ud: recortar una foto. Man skærer ned på penge, lønninger eller arbejdspladser: recortar gastos.",
+   "Verbet er regelmæssigt: recorto, recortas, recorta."
+  ],
+  "examples": [
+   {
+    "es": "Los niños recortan estrellas de papel.",
+    "lv": "Børnene klipper stjerner ud af papir."
+   },
+   {
+    "es": "La empresa quiere recortar gastos.",
+    "lv": "Virksomheden vil skære ned på udgifterne."
+   },
+   {
+    "es": "He recortado una receta de la revista.",
+    "lv": "Jeg har klippet en opskrift ud af bladet."
+   },
+   {
+    "es": "El Gobierno recorta las ayudas a los estudiantes.",
+    "lv": "Regeringen skærer ned på støtten til de studerende."
+   },
+   {
+    "es": "Recorta la foto por esta línea.",
+    "lv": "Klip billedet ud langs denne linje."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cortar",
+    "meaning": "skære; klippe",
+    "example": "Corta el pan, por favor. – Skær brødet, tak."
+   },
+   {
+    "word": "reducir",
+    "meaning": "mindske, nedsætte",
+    "example": "Tenemos que reducir el ruido. – Vi er nødt til at mindske støjen."
+   },
+   {
+    "word": "aumentar",
+    "meaning": "øge; stige",
+    "example": "Este año aumentan los precios. – I år stiger priserne."
+   }
+  ],
+  "tip": [
+   "Står der papel, foto eller tijeras (saks) i nærheden, betyder det at klippe ud, men med gastos, sueldos eller presupuesto (budget) at skære ned på noget.",
+   "Substantivet los recortes betyder i nyhederne nedskæringer, men derhjemme avisudklip."
+  ],
+  "important": [
+   "At skære brød eller kød hedder cortar, ikke recortar.",
+   "At sætte farten ned eller mindske stress hedder reducir, ikke recortar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "recortar"
+     ],
+     "purple": [
+      "klippe",
+      "ud",
+      "skære ned på"
+     ]
+    },
+    {
+     "blue": [
+      "recortar una foto",
+      "recortar gastos"
+     ],
+     "purple": [
+      "klipper",
+      "ud",
+      "skærer ned på"
+     ]
+    },
+    {
+     "blue": [
+      "recorto",
+      "recortas",
+      "recorta"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "recortan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "klipper",
+       "ud"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "recortar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skære ned på"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "recortado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "klippet",
+       "ud"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "recorta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skærer ned på"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Recorta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Klip",
+       "ud"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "cortar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skære",
+       "klippe"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "reducir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mindske",
+       "nedsætte"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aumentar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "øge",
+       "stige"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "papel",
+      "foto",
+      "tijeras",
+      "gastos",
+      "sueldos",
+      "presupuesto"
+     ],
+     "purple": [
+      "klippe ud",
+      "skære ned på"
+     ]
+    },
+    {
+     "blue": [
+      "los recortes"
+     ],
+     "purple": [
+      "nedskæringer"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "cortar",
+      "recortar"
+     ]
+    },
+    {
+     "blue": [
+      "reducir",
+      "recortar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:40",
+  "level": "B1",
+  "es": "suspender",
+  "type": "POLY",
+  "translation": "Afbryde, aflyse • Dumpe • Hænge op",
+  "forms": [
+   "suspender",
+   "suspendido",
+   "suspendieron"
+  ],
+  "explanation": [
+   "Hovedidé: suspender betyder at afbryde eller aflyse en kamp, et møde eller en koncert.",
+   "I skolen er suspender at dumpe til en eksamen: suspender Matemáticas.",
+   "I bogstavelig forstand er det at hænge noget op så det svæver, som regel suspender del techo — at hænge op i loftet."
+  ],
+  "examples": [
+   {
+    "es": "Han suspendido el partido por la nieve.",
+    "lv": "Kampen er aflyst på grund af sneen."
+   },
+   {
+    "es": "Mi hermano ha suspendido el examen de Física.",
+    "lv": "Min bror er dumpet til eksamen i fysik."
+   },
+   {
+    "es": "Suspendieron una gran lámpara del techo.",
+    "lv": "De hængte en stor lampe op i loftet."
+   },
+   {
+    "es": "El director suspendió la reunión a las doce.",
+    "lv": "Direktøren afbrød mødet klokken tolv."
+   },
+   {
+    "es": "Si no estudias, vas a suspender.",
+    "lv": "Hvis du ikke læser, dumper du."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "aprobar",
+    "meaning": "bestå; godkende",
+    "example": "¡He aprobado el examen! – Jeg har bestået eksamen!"
+   },
+   {
+    "word": "interrumpir",
+    "meaning": "afbryde (en der taler, et arbejde)",
+    "example": "No me interrumpas, por favor. – Lad være med at afbryde mig, tak."
+   },
+   {
+    "word": "colgar",
+    "meaning": "hænge op; hænge",
+    "example": "Cuelga la toalla en el baño. – Hæng håndklædet op på badeværelset."
+   }
+  ],
+  "tip": [
+   "Står der examen eller et skolefag i nærheden, betyder det at dumpe, men handler det om et arrangement, betyder det at afbryde eller aflyse.",
+   "En dumpekarakter er un suspenso: He sacado un suspenso."
+  ],
+  "important": [
+   "Når man hænger en frakke eller et maleri op derhjemme, hedder det colgar; suspender lyder teknisk i den betydning.",
+   "På dansk dumper man »til« en eksamen, men på spansk siger man suspender un examen uden præposition."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "suspender"
+     ],
+     "purple": [
+      "afbryde",
+      "aflyse"
+     ]
+    },
+    {
+     "blue": [
+      "suspender",
+      "suspender Matemáticas"
+     ],
+     "purple": [
+      "dumpe"
+     ]
+    },
+    {
+     "blue": [
+      "suspender del techo"
+     ],
+     "purple": [
+      "hænge",
+      "op",
+      "hænge op"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "suspendido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aflyst"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suspendido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dumpet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Suspendieron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hængte",
+       "op"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suspendió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "afbrød"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suspender"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dumper"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "aprobar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bestå",
+       "godkende"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "interrumpir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "afbryde"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "colgar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hænge op",
+       "hænge"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "examen"
+     ],
+     "purple": [
+      "dumpe",
+      "afbryde",
+      "aflyse"
+     ]
+    },
+    {
+     "blue": [
+      "un suspenso",
+      "He sacado un suspenso."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "colgar",
+      "suspender"
+     ]
+    },
+    {
+     "blue": [
+      "suspender un examen"
+     ],
+     "purple": [
+      "dumper"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:54",
+  "level": "B1",
+  "es": "dependiente",
+  "type": "POLY",
+  "translation": "Afhængig • Ekspedient",
+  "forms": [
+   "dependiente",
+   "dependienta",
+   "dependientes"
+  ],
+  "explanation": [
+   "Hovedidé: som adjektiv betyder dependiente afhængig, men i en butik er el dependiente ekspedienten.",
+   "Det man er afhængig af, står med de: dependiente de sus padres.",
+   "En kvindelig ekspedient er la dependienta, men adjektivet ændrer sig ikke: una persona dependiente."
+  ],
+  "examples": [
+   {
+    "es": "Todavía es dependiente de sus padres.",
+    "lv": "Han er stadig afhængig af sine forældre."
+   },
+   {
+    "es": "El dependiente me trajo otra talla.",
+    "lv": "Ekspedienten hentede en anden størrelse til mig."
+   },
+   {
+    "es": "Pregunta a la dependienta cuánto cuesta.",
+    "lv": "Spørg ekspedienten hvad det koster."
+   },
+   {
+    "es": "La isla es dependiente del turismo.",
+    "lv": "Øen er afhængig af turismen."
+   },
+   {
+    "es": "En esta zapatería trabajan tres dependientes.",
+    "lv": "Der arbejder tre ekspedienter i den her skobutik."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "independiente",
+    "meaning": "uafhængig; selvstændig",
+    "example": "Mi hija ya es muy independiente. – Min datter er allerede meget selvstændig."
+   },
+   {
+    "word": "el vendedor",
+    "meaning": "sælger",
+    "example": "El vendedor de fruta grita mucho. – Frugtsælgeren råber højt."
+   },
+   {
+    "word": "depender",
+    "meaning": "afhænge",
+    "example": "Todo depende del tiempo. – Alt afhænger af vejret."
+   }
+  ],
+  "tip": [
+   "Står der el eller la foran, og handler det om en butik, er det en ekspedient, men følger der de og en person eller ting, betyder det afhængig.",
+   "»Det kommer an på« hedder til daglig ganske enkelt Depende."
+  ],
+  "important": [
+   "»Afhængig af« hedder dependiente de, ikke »dependiente a«.",
+   "Om afhængighed af cigaretter eller spil siger man adicto a: adicto al juego."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "dependiente",
+      "el dependiente"
+     ],
+     "purple": [
+      "afhængig",
+      "ekspedienten"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "dependiente de sus padres"
+     ],
+     "purple": [
+      "afhængig"
+     ]
+    },
+    {
+     "blue": [
+      "la dependienta",
+      "una persona dependiente"
+     ],
+     "purple": [
+      "ekspedient"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "dependiente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "afhængig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dependiente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ekspedienten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dependienta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ekspedienten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dependiente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "afhængig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dependientes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ekspedienter"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "independiente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uafhængig",
+       "selvstændig"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el vendedor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sælger"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "depender"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "afhænge"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el",
+      "la",
+      "de"
+     ],
+     "purple": [
+      "ekspedient",
+      "afhængig"
+     ]
+    },
+    {
+     "blue": [
+      "Depende."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "dependiente de"
+     ],
+     "purple": [
+      "Afhængig"
+     ]
+    },
+    {
+     "blue": [
+      "adicto a",
+      "adicto al juego"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:62",
+  "level": "B1",
+  "es": "distraer",
+  "type": "POLY",
+  "translation": "Distrahere • Underholde",
+  "forms": [
+   "distraer",
+   "distraigo",
+   "distraes",
+   "distrae",
+   "distrajo",
+   "distraigas"
+  ],
+  "explanation": [
+   "Hovedidé: distraer betyder at distrahere nogen fra arbejde eller skole og også at underholde så tiden går hurtigere.",
+   "Med se betyder det selv at blive distraheret eller at underholde sig: Me distraigo con la radio.",
+   "Formerne er som ved traer: distraigo, distraes, distrae, i datid distrajo."
+  ],
+  "examples": [
+   {
+    "es": "El móvil me distrae mucho.",
+    "lv": "Mobilen distraherer mig meget."
+   },
+   {
+    "es": "El payaso distrae a los niños en el hospital.",
+    "lv": "Klovnen underholder børnene på hospitalet."
+   },
+   {
+    "es": "No distraigas al conductor.",
+    "lv": "Lad være med at distrahere chaufføren."
+   },
+   {
+    "es": "Necesito algo para distraer a mi hija durante el viaje.",
+    "lv": "Jeg har brug for noget der kan underholde min datter under rejsen."
+   },
+   {
+    "es": "Un ruido distrajo a los alumnos.",
+    "lv": "En lyd distraherede eleverne."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "molestar",
+    "meaning": "forstyrre",
+    "example": "No quiero molestarte. – Jeg vil ikke forstyrre dig."
+   },
+   {
+    "word": "divertir",
+    "meaning": "more",
+    "example": "Sus historias me divierten. – Hans historier morer mig."
+   },
+   {
+    "word": "concentrarse",
+    "meaning": "koncentrere sig",
+    "example": "No puedo concentrarme aquí. – Jeg kan ikke koncentrere mig her."
+   }
+  ],
+  "tip": [
+   "Handler det om arbejde, undervisning eller bilkørsel, betyder det at distrahere, men handler det om kedsomhed eller børn, betyder det ofte at underholde.",
+   "Adjektivet distraído betyder »distræt«: Es muy distraído."
+  ],
+  "important": [
+   "Det rigtige er distraigo og distrajo, ikke »distrao« og »distraió«.",
+   "At more sig til en fest hedder divertirse, ikke distraerse."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "distraer"
+     ],
+     "purple": [
+      "distrahere",
+      "underholde"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "Me distraigo con la radio."
+     ],
+     "purple": [
+      "distraheret",
+      "underholde"
+     ]
+    },
+    {
+     "blue": [
+      "traer",
+      "distraigo",
+      "distraes",
+      "distrae",
+      "distrajo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "distrae"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "distraherer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distrae"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "underholder"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distraigas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "distrahere"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distraer"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "underholde"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distrajo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "distraherede"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "molestar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "forstyrre"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "divertir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "more"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "concentrarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "koncentrere sig"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "distrahere",
+      "underholde"
+     ]
+    },
+    {
+     "blue": [
+      "distraído",
+      "Es muy distraído."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "distraigo",
+      "distrajo"
+     ]
+    },
+    {
+     "blue": [
+      "divertirse",
+      "distraerse"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:73",
+  "level": "B1",
+  "es": "la conclusión",
+  "type": "POLY",
+  "translation": "Konklusion • Afslutning",
+  "forms": [
+   "conclusión",
+   "conclusiones"
+  ],
+  "explanation": [
+   "Hovedidé: conclusión er en konklusion som man når frem til ved at tænke, og også afslutningen på et arbejde eller en tekst.",
+   "At nå frem til en konklusion hedder llegar a la conclusión de que.",
+   "I flertal forsvinder accenttegnet: la conclusión, las conclusiones."
+  ],
+  "examples": [
+   {
+    "es": "Hemos llegado a una conclusión.",
+    "lv": "Vi er nået frem til en konklusion."
+   },
+   {
+    "es": "La conclusión del texto es muy corta.",
+    "lv": "Tekstens afslutning er meget kort."
+   },
+   {
+    "es": "Mi conclusión es que el plan no funciona.",
+    "lv": "Min konklusion er at planen ikke fungerer."
+   },
+   {
+    "es": "Celebraron la conclusión de las obras.",
+    "lv": "De fejrede afslutningen på byggearbejdet."
+   },
+   {
+    "es": "No saques conclusiones tan rápido.",
+    "lv": "Drag ikke konklusioner så hurtigt."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el final",
+    "meaning": "slutning",
+    "example": "El final de la película es triste. – Filmens slutning er trist."
+   },
+   {
+    "word": "la decisión",
+    "meaning": "beslutning",
+    "example": "Es una decisión difícil. – Det er en svær beslutning."
+   },
+   {
+    "word": "el resultado",
+    "meaning": "resultat",
+    "example": "El resultado es bueno. – Resultatet er godt."
+   }
+  ],
+  "tip": [
+   "Med llegar a eller sacar er det en konklusion, med de og en tekst, et arbejde eller et projekt er det som regel en afslutning.",
+   "En conclusión sidst i en tekst betyder »som afslutning« eller »altså«."
+  ],
+  "important": [
+   "At drage konklusioner hedder sacar conclusiones, ikke »hacer conclusiones«.",
+   "Slutningen på en film eller en dag er som regel el final, ikke la conclusión."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "conclusión"
+     ],
+     "purple": [
+      "konklusion",
+      "afslutningen"
+     ]
+    },
+    {
+     "blue": [
+      "llegar a la conclusión de que"
+     ],
+     "purple": [
+      "konklusion"
+     ]
+    },
+    {
+     "blue": [
+      "la conclusión",
+      "las conclusiones"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "conclusión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "konklusion"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conclusión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "afslutning"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conclusión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "konklusion"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conclusión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "afslutningen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conclusiones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "konklusioner"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el final"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "slutning"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la decisión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "beslutning"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el resultado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "resultat"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "llegar a",
+      "sacar",
+      "de"
+     ],
+     "purple": [
+      "konklusion",
+      "afslutning"
+     ]
+    },
+    {
+     "blue": [
+      "En conclusión"
+     ],
+     "purple": [
+      "afslutning"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "sacar conclusiones"
+     ],
+     "purple": [
+      "konklusioner"
+     ]
+    },
+    {
+     "blue": [
+      "el final",
+      "la conclusión"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:85",
+  "level": "B1",
+  "es": "reproducir",
+  "type": "POLY",
+  "translation": "Afspille • Mangfoldiggøre • Gengive",
+  "forms": [
+   "reproducir",
+   "reproduzco",
+   "reproduces",
+   "reproduce",
+   "reproducen",
+   "reprodujo"
+  ],
+  "explanation": [
+   "Hovedidé: reproducir betyder at afspille musik eller video og også at mangfoldiggøre — at fremstille kopier.",
+   "Om et maleri, en fortælling eller en model er det at gengive: at vise noget som det er i virkeligheden.",
+   "Formerne er som ved conducir: reproduzco, reproduces, reproduce, i datid reprodujo."
+  ],
+  "examples": [
+   {
+    "es": "Este altavoz reproduce música del móvil.",
+    "lv": "Den her højttaler afspiller musik fra mobilen."
+   },
+   {
+    "es": "Está prohibido reproducir este libro.",
+    "lv": "Det er forbudt at mangfoldiggøre denne bog."
+   },
+   {
+    "es": "El cuadro reproduce la plaza del pueblo.",
+    "lv": "Maleriet gengiver landsbyens torv."
+   },
+   {
+    "es": "No puedo reproducir el vídeo.",
+    "lv": "Jeg kan ikke afspille videoen."
+   },
+   {
+    "es": "La maqueta reproduce un barco antiguo.",
+    "lv": "Modellen gengiver et gammelt skib."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "poner",
+    "meaning": "sætte (musik) på; lægge",
+    "example": "Pon otra canción. – Sæt en anden sang på."
+   },
+   {
+    "word": "copiar",
+    "meaning": "kopiere; skrive af",
+    "example": "Copia este texto en el cuaderno. – Skriv denne tekst af i hæftet."
+   },
+   {
+    "word": "grabar",
+    "meaning": "optage; indgravere",
+    "example": "Grabé el concierto con el móvil. – Jeg optog koncerten med mobilen."
+   }
+  ],
+  "tip": [
+   "Se på hvad der står ved siden af: vídeo eller música — afspille, libro eller copias — mangfoldiggøre, cuadro eller maqueta — gengive.",
+   "Med se betyder det at formere sig: Los conejos se reproducen rápido. — Kaniner formerer sig hurtigt."
+  ],
+  "important": [
+   "Til daglig hedder »sætte musik på« poner música; reproducir lyder teknisk.",
+   "Det rigtige er reprodujo, ikke »reprodució«."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "reproducir"
+     ],
+     "purple": [
+      "afspille",
+      "mangfoldiggøre"
+     ]
+    },
+    {
+     "purple": [
+      "gengive"
+     ]
+    },
+    {
+     "blue": [
+      "conducir",
+      "reproduzco",
+      "reproduces",
+      "reproduce",
+      "reprodujo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "reproduce"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "afspiller"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reproducir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mangfoldiggøre"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reproduce"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gengiver"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reproducir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "afspille"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reproduce"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gengiver"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "poner"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sætte på",
+       "lægge"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "copiar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kopiere",
+       "skrive af"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "grabar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "optage",
+       "indgravere"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "vídeo",
+      "música",
+      "libro",
+      "copias",
+      "cuadro",
+      "maqueta"
+     ],
+     "purple": [
+      "afspille",
+      "mangfoldiggøre",
+      "gengive"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "Los conejos se reproducen rápido."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "poner música",
+      "reproducir"
+     ]
+    },
+    {
+     "blue": [
+      "reprodujo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:191",
+  "level": "B1",
+  "es": "el encargo",
+  "type": "POLY",
+  "translation": "Opgave, ærinde • Bestilling",
+  "forms": [
+   "encargo",
+   "encargos"
+  ],
+  "explanation": [
+   "Hovedidé: encargo er en opgave som nogen betror dig, og også en bestilling som nogen laver specielt til dig.",
+   "Por encargo eller de encargo betyder »på bestilling«.",
+   "Verbet encargar har de samme betydninger: at give en opgave og at bestille."
+  ],
+  "examples": [
+   {
+    "es": "Mi jefe me dio un encargo importante.",
+    "lv": "Min chef gav mig en vigtig opgave."
+   },
+   {
+    "es": "Hacemos tartas por encargo.",
+    "lv": "Vi laver kager på bestilling."
+   },
+   {
+    "es": "Mi abuela me ha dado un encargo: comprar pan y leche.",
+    "lv": "Min bedstemor har givet mig et ærinde: at købe brød og mælk."
+   },
+   {
+    "es": "El carpintero tiene muchos encargos este mes.",
+    "lv": "Snedkeren har mange bestillinger i denne måned."
+   },
+   {
+    "es": "Vengo a recoger un encargo.",
+    "lv": "Jeg kommer for at hente en bestilling."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el pedido",
+    "meaning": "bestilling, ordre (i butik, på nettet)",
+    "example": "Tu pedido llega mañana. – Din ordre kommer i morgen."
+   },
+   {
+    "word": "la tarea",
+    "meaning": "opgave; arbejde",
+    "example": "Hoy tengo muchas tareas en casa. – I dag har jeg mange opgaver derhjemme."
+   },
+   {
+    "word": "el regalo",
+    "meaning": "gave",
+    "example": "El regalo es para Elena. – Gaven er til Elena."
+   }
+  ],
+  "tip": [
+   "Står der dar eller tener og en person der beder om noget, er det en opgave, men med et bageri, en snedker eller por er det en bestilling.",
+   "Begge betydninger har én tanke til fælles: en anden beder dig om at gøre noget."
+  ],
+  "important": [
+   "En bestilling i en netbutik hedder som regel el pedido, ikke el encargo.",
+   "Lektier i skolen er los deberes, ikke los encargos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "encargo"
+     ],
+     "purple": [
+      "opgave",
+      "bestilling"
+     ]
+    },
+    {
+     "blue": [
+      "Por encargo",
+      "de encargo"
+     ],
+     "purple": [
+      "bestilling"
+     ]
+    },
+    {
+     "blue": [
+      "encargar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "encargo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "opgave"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encargo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bestilling"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encargo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ærinde"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encargos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bestillinger"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encargo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bestilling"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el pedido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bestilling",
+       "ordre"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la tarea"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "opgave",
+       "arbejde"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el regalo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gave"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "dar",
+      "tener",
+      "por"
+     ],
+     "purple": [
+      "opgave",
+      "bestilling"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "el pedido",
+      "el encargo"
+     ],
+     "purple": [
+      "bestilling"
+     ]
+    },
+    {
+     "blue": [
+      "los deberes",
+      "los encargos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:209",
+  "level": "B1",
+  "es": "la vista",
+  "type": "POLY",
+  "translation": "Syn • Udsigt • Retsmøde",
+  "forms": [
+   "vista",
+   "vistas"
+  ],
+  "explanation": [
+   "Hovedidé: vista er synet — evnen til at se — og også udsigten fra et vindue eller et bjerg.",
+   "Om landskab bruger man ofte flertal: una habitación con vistas al mar — et værelse med udsigt til havet.",
+   "I juridisk sprog er la vista et retsmøde."
+  ],
+  "examples": [
+   {
+    "es": "Mi abuelo tiene mala vista.",
+    "lv": "Min bedstefar har dårligt syn."
+   },
+   {
+    "es": "La vista desde la torre es preciosa.",
+    "lv": "Udsigten fra tårnet er vidunderlig."
+   },
+   {
+    "es": "La vista empieza a las diez en la sala dos.",
+    "lv": "Retsmødet begynder klokken ti i sal to."
+   },
+   {
+    "es": "Queremos una habitación con vistas al mar.",
+    "lv": "Vi vil gerne have et værelse med udsigt til havet."
+   },
+   {
+    "es": "Las zanahorias son buenas para la vista.",
+    "lv": "Gulerødder er gode for synet."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la mirada",
+    "meaning": "blik",
+    "example": "Tiene una mirada triste. – Han har et trist blik."
+   },
+   {
+    "word": "el ojo",
+    "meaning": "øje",
+    "example": "Me duele un ojo. – Jeg har ondt i det ene øje."
+   },
+   {
+    "word": "el paisaje",
+    "meaning": "landskab",
+    "example": "El paisaje es muy verde. – Landskabet er meget grønt."
+   }
+  ],
+  "tip": [
+   "Med buena, mala eller perder er det synet, med desde, mar eller montaña er det udsigten, og med juez (dommer) er det et retsmøde.",
+   "¡Hasta la vista! betyder »på gensyn!«, og også i det danske ord gemmer »syn« sig."
+  ],
+  "important": [
+   "Et blik man sender nogen, er la mirada, ikke la vista.",
+   "De vista betyder »af udseende«: La conozco de vista. — Jeg kender hende kun af udseende."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "vista"
+     ],
+     "purple": [
+      "synet",
+      "udsigten"
+     ]
+    },
+    {
+     "blue": [
+      "una habitación con vistas al mar"
+     ],
+     "purple": [
+      "udsigt"
+     ]
+    },
+    {
+     "blue": [
+      "la vista"
+     ],
+     "purple": [
+      "retsmøde"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vista"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "syn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vista"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Udsigten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vista"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Retsmødet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vistas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "udsigt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vista"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "synet"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la mirada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "blik"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el ojo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "øje"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el paisaje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "landskab"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "buena",
+      "mala",
+      "perder",
+      "desde",
+      "mar",
+      "montaña",
+      "juez"
+     ],
+     "purple": [
+      "synet",
+      "udsigten",
+      "retsmøde"
+     ]
+    },
+    {
+     "blue": [
+      "¡Hasta la vista!"
+     ],
+     "purple": [
+      "syn"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la mirada",
+      "la vista"
+     ]
+    },
+    {
+     "blue": [
+      "De vista",
+      "La conozco de vista."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:213",
+  "level": "B1",
+  "es": "exponer",
+  "type": "POLY",
+  "translation": "Udstille • Fremlægge • Udsætte for",
+  "forms": [
+   "exponer",
+   "expongo",
+   "expone",
+   "expuso",
+   "expuesto"
+  ],
+  "explanation": [
+   "Hovedidé: exponer betyder at udstille malerier eller varer så andre kan se dem.",
+   "Om idéer, en plan eller et emne er det at fremlægge, men exponer a solen eller en fare er at udsætte for den.",
+   "Formerne er som ved poner: expongo, expones, expone, i datid expuso, i førnutid expuesto."
+  ],
+  "examples": [
+   {
+    "es": "El museo expone cuadros de Goya.",
+    "lv": "Museet udstiller malerier af Goya."
+   },
+   {
+    "es": "Ana expuso su plan en la reunión.",
+    "lv": "Ana fremlagde sin plan på mødet."
+   },
+   {
+    "es": "No expongas al bebé al sol.",
+    "lv": "Lad være med at udsætte babyen for solen."
+   },
+   {
+    "es": "Mañana expongo mi tema en clase.",
+    "lv": "I morgen fremlægger jeg mit emne i klassen."
+   },
+   {
+    "es": "Ha expuesto sus fotos en una galería.",
+    "lv": "Hun har udstillet sine fotos på et galleri."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "mostrar",
+    "meaning": "vise",
+    "example": "Muéstrame tus dibujos. – Vis mig dine tegninger."
+   },
+   {
+    "word": "explicar",
+    "meaning": "forklare",
+    "example": "El profesor explica la regla. – Læreren forklarer reglen."
+   },
+   {
+    "word": "proteger",
+    "meaning": "beskytte",
+    "example": "La crema protege la piel. – Cremen beskytter huden."
+   }
+  ],
+  "tip": [
+   "Se på hvad der står ved siden af: museo eller cuadros — udstille, tema, plan eller idea — fremlægge, al sol eller a un peligro — udsætte for.",
+   "Substantivet la exposición er både en udstilling og en fremlæggelse."
+  ],
+  "important": [
+   "Det rigtige er expongo og expuesto, ikke »expono« og »exponido«.",
+   "At udsætte sig selv for fare hedder exponerse a: Se expone a un peligro."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "exponer"
+     ],
+     "purple": [
+      "udstille"
+     ]
+    },
+    {
+     "blue": [
+      "exponer a"
+     ],
+     "purple": [
+      "fremlægge",
+      "udsætte for"
+     ]
+    },
+    {
+     "blue": [
+      "poner",
+      "expongo",
+      "expones",
+      "expone",
+      "expuso",
+      "expuesto"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "expone"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "udstiller"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "expuso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fremlagde"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "expongas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "udsætte",
+       "for"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "expongo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fremlægger"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "expuesto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "udstillet"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "mostrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vise"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "explicar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "forklare"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "proteger"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "beskytte"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "museo",
+      "cuadros",
+      "tema",
+      "plan",
+      "idea",
+      "al sol",
+      "a un peligro"
+     ],
+     "purple": [
+      "udstille",
+      "fremlægge",
+      "udsætte for"
+     ]
+    },
+    {
+     "blue": [
+      "la exposición"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "expongo",
+      "expuesto"
+     ]
+    },
+    {
+     "blue": [
+      "exponerse a",
+      "Se expone a un peligro."
+     ],
+     "purple": [
+      "udsætte",
+      "for"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:225",
+  "level": "B1",
+  "es": "el extracto",
+  "type": "POLY",
+  "translation": "Kontoudtog, uddrag • Resumé • Ekstrakt",
+  "forms": [
+   "extracto",
+   "extractos"
+  ],
+  "explanation": [
+   "Hovedidé: i banken er el extracto et kontoudtog, og et stykke af en længere tekst er et uddrag.",
+   "Om en bog eller en rapport kan extracto være et kort resumé.",
+   "I køkkenet og i medicin er extracto en ekstrakt: extracto de vainilla — vaniljeekstrakt."
+  ],
+  "examples": [
+   {
+    "es": "Necesito el extracto de mi cuenta.",
+    "lv": "Jeg skal bruge kontoudtoget for min konto."
+   },
+   {
+    "es": "Añade un poco de extracto de vainilla.",
+    "lv": "Tilsæt lidt vaniljeekstrakt."
+   },
+   {
+    "es": "La alumna escribió un extracto de la novela en una página.",
+    "lv": "Eleven skrev et resumé af romanen på én side."
+   },
+   {
+    "es": "El banco manda los extractos por correo.",
+    "lv": "Banken sender kontoudtogene med posten."
+   },
+   {
+    "es": "Esta crema lleva extracto de limón.",
+    "lv": "Der er citronekstrakt i den her creme."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el resumen",
+    "meaning": "resumé",
+    "example": "Escribe un resumen del cuento. – Skriv et resumé af fortællingen."
+   },
+   {
+    "word": "el recibo",
+    "meaning": "kvittering",
+    "example": "¿Me da el recibo, por favor? – Må jeg få kvitteringen, tak?"
+   },
+   {
+    "word": "el fragmento",
+    "meaning": "fragment, uddrag",
+    "example": "Leemos un fragmento de la novela. – Vi læser et uddrag af romanen."
+   }
+  ],
+  "tip": [
+   "Se på hvad der står ved siden af: banco eller cuenta — kontoudtog, libro eller informe — resumé, en plante eller smag — ekstrakt.",
+   "I banken er det fulde navn el extracto bancario eller el extracto de cuenta."
+  ],
+  "important": [
+   "I skolen hedder et resumé som regel el resumen, ikke el extracto.",
+   "Ordet skrives med x: extracto, ikke »estracto«."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el extracto"
+     ],
+     "purple": [
+      "kontoudtog",
+      "uddrag"
+     ]
+    },
+    {
+     "blue": [
+      "extracto"
+     ],
+     "purple": [
+      "resumé"
+     ]
+    },
+    {
+     "blue": [
+      "extracto",
+      "extracto de vainilla"
+     ],
+     "purple": [
+      "ekstrakt",
+      "vaniljeekstrakt"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "extracto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kontoudtoget"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "extracto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vaniljeekstrakt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "extracto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "resumé"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "extractos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kontoudtogene"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "extracto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "citronekstrakt"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el resumen"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "resumé"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el recibo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kvittering"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el fragmento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fragment",
+       "uddrag"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "banco",
+      "cuenta",
+      "libro",
+      "informe"
+     ],
+     "purple": [
+      "kontoudtog",
+      "resumé",
+      "ekstrakt"
+     ]
+    },
+    {
+     "blue": [
+      "el extracto bancario",
+      "el extracto de cuenta"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el resumen",
+      "el extracto"
+     ],
+     "purple": [
+      "resumé"
+     ]
+    },
+    {
+     "blue": [
+      "x",
+      "extracto"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:286",
+  "level": "B1",
+  "es": "dirigirse",
+  "type": "POLY",
+  "translation": "Være på vej til • Henvende sig",
+  "forms": [
+   "dirigirse",
+   "dirijo",
+   "dirige",
+   "dirigió",
+   "diríjase",
+   "dirigimos"
+  ],
+  "explanation": [
+   "Hovedidé: dirigirse a et sted betyder at være på vej dertil, dirigirse a en person betyder at henvende sig til vedkommende.",
+   "Retningen kan også udtrykkes med hacia: Se dirige hacia la salida.",
+   "Foran o og a skriver man j: me dirijo, diríjase, men te diriges, se dirige."
+  ],
+  "examples": [
+   {
+    "es": "El tren se dirige a Barcelona.",
+    "lv": "Toget er på vej til Barcelona."
+   },
+   {
+    "es": "Diríjase a la ventanilla tres, por favor.",
+    "lv": "Henvend dig ved skranke tre, tak."
+   },
+   {
+    "es": "Nos dirigimos al aeropuerto.",
+    "lv": "Vi er på vej til lufthavnen."
+   },
+   {
+    "es": "La directora se dirigió a los padres.",
+    "lv": "Skolelederen henvendte sig til forældrene."
+   },
+   {
+    "es": "Me dirijo a usted para pedir información.",
+    "lv": "Jeg henvender mig til Dem for at bede om oplysninger."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ir",
+    "meaning": "gå; tage, køre",
+    "example": "Voy al centro en metro. – Jeg tager metroen ind til centrum."
+   },
+   {
+    "word": "dirigir",
+    "meaning": "lede; dirigere",
+    "example": "Dirige una orquesta. – Han dirigerer et orkester."
+   },
+   {
+    "word": "preguntar",
+    "meaning": "spørge",
+    "example": "Pregunta a la profesora. – Spørg læreren."
+   }
+  ],
+  "tip": [
+   "Følger der et sted efter a, betyder det at være på vej til, men følger der en person eller en institution, betyder det at henvende sig.",
+   "Et formelt brev begynder ofte med Me dirijo a usted para… — »Jeg henvender mig til Dem for at …«"
+  ],
+  "important": [
+   "Det rigtige er me dirijo med j, ikke »me dirigo«.",
+   "Til daglig hedder »jeg går« voy; dirigirse lyder formelt og høres ofte på stationer og i lufthavne."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "dirigirse a"
+     ],
+     "purple": [
+      "være på vej",
+      "henvende sig"
+     ]
+    },
+    {
+     "blue": [
+      "hacia",
+      "Se dirige hacia la salida."
+     ]
+    },
+    {
+     "blue": [
+      "o",
+      "a",
+      "j",
+      "me dirijo",
+      "diríjase",
+      "te diriges",
+      "se dirige"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "dirige"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "er på vej til"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Diríjase"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Henvend dig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dirigimos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "er på vej til"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dirigió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "henvendte sig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dirijo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "henvender mig"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gå",
+       "tage",
+       "køre"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "dirigir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lede",
+       "dirigere"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "preguntar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "spørge"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a"
+     ],
+     "purple": [
+      "være på vej til",
+      "henvende sig"
+     ]
+    },
+    {
+     "blue": [
+      "Me dirijo a usted para…"
+     ],
+     "purple": [
+      "henvender mig"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "me dirijo",
+      "j"
+     ]
+    },
+    {
+     "blue": [
+      "voy",
+      "dirigirse"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:375",
+  "level": "B1",
+  "es": "procurar",
+  "type": "POLY",
+  "translation": "Bestræbe sig på, prøve • Skaffe",
+  "forms": [
+   "procurar",
+   "procuro",
+   "procura",
+   "procuró"
+  ],
+  "explanation": [
+   "Hovedidé: procurar og et verbum i infinitiv betyder at bestræbe sig på eller prøve: Procuro dormir bien.",
+   "Med et substantiv er det at skaffe nogen noget de har brug for: procurar trabajo a alguien.",
+   "Verbet er regelmæssigt: procuro, procuras, procura."
+  ],
+  "examples": [
+   {
+    "es": "Procura no hacer ruido.",
+    "lv": "Prøv at lade være med at larme."
+   },
+   {
+    "es": "Su tío le procuró un trabajo.",
+    "lv": "Hans onkel skaffede ham et arbejde."
+   },
+   {
+    "es": "Procuro comer fruta todos los días.",
+    "lv": "Jeg bestræber mig på at spise frugt hver dag."
+   },
+   {
+    "es": "La ciudad les procura comida y ropa.",
+    "lv": "Byen skaffer dem mad og tøj."
+   },
+   {
+    "es": "Procuramos llegar siempre a tiempo.",
+    "lv": "Vi bestræber os på altid at komme til tiden."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "intentar",
+    "meaning": "prøve, forsøge",
+    "example": "Intenta abrir la ventana. – Prøv at åbne vinduet."
+   },
+   {
+    "word": "conseguir",
+    "meaning": "få fat i; skaffe",
+    "example": "He conseguido dos entradas. – Jeg har fået fat i to billetter."
+   },
+   {
+    "word": "buscar",
+    "meaning": "lede efter, søge",
+    "example": "Busco un piso en el centro. – Jeg søger en lejlighed i centrum."
+   }
+  ],
+  "tip": [
+   "Følger der et verbum efter procurar, betyder det at bestræbe sig på, men følger der et substantiv sammen med me, te, le, betyder det at skaffe.",
+   "Procura que betyder »sørg for at«: Procura que no llegue tarde."
+  ],
+  "important": [
+   "Foran verbet står der hverken a eller de: Procuro ayudar, ikke »procuro de ayudar«.",
+   "Til daglig hedder »skaffe, få fat i« som regel conseguir; procurar lyder formelt i den betydning."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "procurar",
+      "Procuro dormir bien."
+     ],
+     "purple": [
+      "bestræbe sig på",
+      "prøve"
+     ]
+    },
+    {
+     "blue": [
+      "procurar trabajo a alguien"
+     ],
+     "purple": [
+      "skaffe"
+     ]
+    },
+    {
+     "blue": [
+      "procuro",
+      "procuras",
+      "procura"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Procura"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Prøv"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "procuró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skaffede"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Procuro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bestræber mig på"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "procura"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skaffer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Procuramos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bestræber os på"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "intentar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "prøve",
+       "forsøge"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "conseguir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "få fat i",
+       "skaffe"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "buscar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lede efter",
+       "søge"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "procurar",
+      "me",
+      "te",
+      "le"
+     ],
+     "purple": [
+      "bestræbe sig på",
+      "skaffe"
+     ]
+    },
+    {
+     "blue": [
+      "Procura que",
+      "Procura que no llegue tarde."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "a",
+      "de",
+      "Procuro ayudar"
+     ]
+    },
+    {
+     "blue": [
+      "conseguir",
+      "procurar"
+     ],
+     "purple": [
+      "skaffe"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:396",
+  "level": "B1",
+  "es": "aprobar",
+  "type": "POLY",
+  "translation": "Bestå • Godkende, vedtage",
+  "forms": [
+   "aprobar",
+   "apruebo",
+   "aprueba",
+   "aprobamos",
+   "aprobado",
+   "aprobó"
+  ],
+  "explanation": [
+   "Hovedidé: i skolen er aprobar at bestå en eksamen, i regeringen eller på arbejdet er det at godkende en plan eller vedtage en lov.",
+   "En lærer kan også aprobar en elev: det betyder at give en karakter som man består med.",
+   "I nutid skifter o ofte til ue: apruebo, aprueba, men aprobamos."
+  ],
+  "examples": [
+   {
+    "es": "He aprobado el examen de conducir.",
+    "lv": "Jeg har bestået køreprøven."
+   },
+   {
+    "es": "El Parlamento aprobó la ley.",
+    "lv": "Parlamentet vedtog loven."
+   },
+   {
+    "es": "La jefa ha aprobado nuestro plan.",
+    "lv": "Chefen har godkendt vores plan."
+   },
+   {
+    "es": "Si apruebo todo, me voy de viaje.",
+    "lv": "Hvis jeg består det hele, tager jeg ud at rejse."
+   },
+   {
+    "es": "Solo aprobaron diez alumnos.",
+    "lv": "Kun ti elever bestod."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "suspender",
+    "meaning": "dumpe; afbryde, aflyse",
+    "example": "Ha suspendido Química. – Han er dumpet i kemi."
+   },
+   {
+    "word": "probar",
+    "meaning": "prøve; smage",
+    "example": "¿Quieres probar el queso? – Vil du smage osten?"
+   },
+   {
+    "word": "aceptar",
+    "meaning": "tage imod; acceptere",
+    "example": "Acepto el trabajo. – Jeg tager imod jobbet."
+   }
+  ],
+  "tip": [
+   "Står der examen eller et skolefag i nærheden, betyder det at bestå, men med ley, plan eller proyecto at vedtage eller godkende.",
+   "Den laveste karakter man kan bestå med i Spanien, er fem, og den kaldes un aprobado."
+  ],
+  "important": [
+   "Forveksl ikke aprobar med probar (prøve, smage).",
+   "At tage imod en gave eller en invitation hedder aceptar, ikke aprobar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "aprobar"
+     ],
+     "purple": [
+      "bestå",
+      "godkende",
+      "vedtage"
+     ]
+    },
+    {
+     "blue": [
+      "aprobar"
+     ]
+    },
+    {
+     "blue": [
+      "o",
+      "ue",
+      "apruebo",
+      "aprueba",
+      "aprobamos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "aprobado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bestået"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aprobó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vedtog"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aprobado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "godkendt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "apruebo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "består"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aprobaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bestod"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "suspender"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dumpe",
+       "afbryde",
+       "aflyse"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "probar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "prøve",
+       "smage"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aceptar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tage imod",
+       "acceptere"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "examen",
+      "ley",
+      "plan",
+      "proyecto"
+     ],
+     "purple": [
+      "bestå",
+      "vedtage",
+      "godkende"
+     ]
+    },
+    {
+     "blue": [
+      "un aprobado"
+     ],
+     "purple": [
+      "bestå"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "aprobar",
+      "probar"
+     ]
+    },
+    {
+     "blue": [
+      "aceptar",
+      "aprobar"
+     ]
+    }
+   ]
+  }
+ }
+]
