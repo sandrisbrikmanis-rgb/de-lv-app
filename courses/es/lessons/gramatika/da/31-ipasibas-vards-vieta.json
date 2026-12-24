@@ -1,0 +1,347 @@
+{
+ "id": "pageAdjectivePlace",
+ "title": "Tillægsordets form og plads",
+ "subtitle": "un buen libro, un viejo amigo",
+ "intro": "På spansk står tillægsordet som regel efter navneordet. Nogle ord bliver kortere foran navneordet, og for nogle afhænger betydningen af pladsen.",
+ "sections": [
+  {
+   "title": "Kort oversigt",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo un coche rojo.",
+       "Jeg har en rød bil."
+      ],
+      [
+       "Pablo es un buen amigo.",
+       "Pablo er en god ven."
+      ],
+      [
+       "Pablo es un viejo amigo.",
+       "Pablo er en gammel ven. (venskabet har varet længe)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguno, alguna",
+       "nogen, en eller anden"
+      ],
+      [
+       "cualquiera",
+       "hvilken som helst"
+      ],
+      [
+       "nuevo, nueva",
+       "ny"
+      ],
+      [
+       "viejo, vieja",
+       "gammel"
+      ],
+      [
+       "solo, sola",
+       "alene"
+      ],
+      [
+       "comprar",
+       "købe"
+      ],
+      [
+       "pobre",
+       "fattig; stakkels"
+      ],
+      [
+       "el dinero",
+       "penge"
+      ],
+      [
+       "el pintor",
+       "maler (kunstner)"
+      ],
+      [
+       "la camisa",
+       "skjorte"
+      ],
+      [
+       "la idea",
+       "idé"
+      ],
+      [
+       "el mes",
+       "måned"
+      ],
+      [
+       "enero",
+       "januar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Den korte form: *buen*, *algún*, *gran*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Disse ord mister *-o* lige foran et navneord i hankøn ental. *ningún*, *primer* og *tercer* kender du allerede."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*bueno → un buen día*",
+       "en god dag",
+       "men *una buena idea*"
+      ],
+      [
+       "*malo → un mal día*",
+       "en dårlig dag",
+       "men *una mala idea*"
+      ],
+      [
+       "*alguno → algún libro*",
+       "en eller anden bog",
+       "men *alguna casa*"
+      ],
+      [
+       "*ninguno → ningún libro*",
+       "ingen bog",
+       "men *ninguna casa*"
+      ],
+      [
+       "*primero → el primer día*",
+       "den første dag",
+       "men *la primera casa*"
+      ],
+      [
+       "*tercero → el tercer día*",
+       "den tredje dag",
+       "men *la tercera casa*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "To ord er kortere foran navneord i ental i begge køn:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*grande → un gran pintor, una gran idea*",
+       "en stor maler, en fantastisk idé"
+      ],
+      [
+       "*cualquiera → cualquier día, cualquier casa*",
+       "hvilken som helst dag, hvilket som helst hus"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy es un mal día.",
+       "I dag er en dårlig dag."
+      ],
+      [
+       "¿Hay algún libro en la mesa?",
+       "Er der en eller anden bog på bordet?"
+      ],
+      [
+       "Enero es el primer mes del año.",
+       "Januar er årets første måned."
+      ],
+      [
+       "Puedes venir cualquier día.",
+       "Du kan komme hvilken som helst dag."
+      ],
+      [
+       "¿Qué lápiz quieres? — Cualquiera.",
+       "Hvilken blyant vil du have? — Hvilken som helst."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I det sidste svar er der intet navneord, og derfor står der den fulde form *cualquiera*. I flertal er formen også fuld: *buenos amigos*, *grandes ideas*."
+    }
+   ]
+  },
+  {
+   "title": "Den almindelige plads — efter navneordet",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tillægsord, der angiver farve, form eller størrelse, sætter man som regel efter navneordet. *bueno* og *malo* står ofte også foran."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis compra una camisa blanca.",
+       "Luis køber en hvid skjorte."
+      ],
+      [
+       "María tiene una mochila pequeña.",
+       "María har en lille skoletaske."
+      ],
+      [
+       "Es una buena idea.",
+       "Det er en god idé."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pladsen kan ændre betydningen",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*un viejo amigo*",
+       "en gammel ven",
+       "venskabet har varet længe"
+      ],
+      [
+       "*un amigo viejo*",
+       "en ven, der er gammel",
+       "han er oppe i årene"
+      ],
+      [
+       "*un pobre hombre*",
+       "en stakkels mand",
+       "man har ondt af ham"
+      ],
+      [
+       "*un hombre pobre*",
+       "en fattig mand",
+       "han har ingen penge"
+      ],
+      [
+       "*un gran hombre*",
+       "et stort menneske",
+       "på grund af det, han har udrettet"
+      ],
+      [
+       "*un hombre grande*",
+       "en stor mand",
+       "af størrelse"
+      ],
+      [
+       "*mi nuevo coche*",
+       "min nye bil",
+       "en anden end før, den kan være brugt"
+      ],
+      [
+       "*un coche nuevo*",
+       "en ny bil",
+       "som regel: helt ny, ubrugt"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana es una vieja amiga de mi madre.",
+       "Ana er en gammel veninde af min mor. (venskabet har varet længe)"
+      ],
+      [
+       "El abuelo tiene un amigo muy viejo.",
+       "Bedstefar har en meget gammel ven. (vennen er oppe i årene)"
+      ],
+      [
+       "El pobre hombre está enfermo.",
+       "Den stakkels mand er syg."
+      ],
+      [
+       "Es un hombre pobre, no tiene dinero.",
+       "Han er en fattig mand, han har ingen penge."
+      ],
+      [
+       "Goya es un gran pintor.",
+       "Goya er en stor maler."
+      ],
+      [
+       "Mario es un hombre grande.",
+       "Mario er en stor mand. (af størrelse)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Reglen er ikke fast: Nogle gange er det kun resten af sætningen, der viser betydningen. For eksempel kan *una gran ciudad* være både en fantastisk by og en stor by."
+    }
+   ]
+  },
+  {
+   "title": "Vær opmærksom",
+   "b": [
+    {
+     "t": "text",
+     "s": "På dansk siger vi »en rød blomst«, men på spansk *una flor roja*, ikke *una roja flor*."
+    },
+    {
+     "t": "text",
+     "s": "Den korte form bruger man kun foran navneordet: *un buen libro*, men *El libro es bueno.* — Bogen er god."
+    }
+   ]
+  },
+  {
+   "title": "Oversæt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jeg har en sort hund.",
+       "Tengo un perro negro."
+      ],
+      [
+       "I dag er en god dag. (tillægsordet foran navneordet)",
+       "Hoy es un buen día."
+      ],
+      [
+       "Har du en eller anden blyant? (med den korte form af *alguno*)",
+       "¿Tienes algún lápiz?"
+      ],
+      [
+       "Du kan tage hvilken som helst bog. (med *coger*)",
+       "Puedes coger cualquier libro."
+      ],
+      [
+       "I dag er det den tredje dag.",
+       "Hoy es el tercer día."
+      ],
+      [
+       "Luis og Pablo er gamle venner. (venskabet har varet længe)",
+       "Luis y Pablo son viejos amigos."
+      ],
+      [
+       "Madrid er en stor by. (tillægsordet efter navneordet)",
+       "Madrid es una ciudad grande."
+      ],
+      [
+       "Den stakkels kvinde er alene.",
+       "La pobre mujer está sola."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales efter lektion 20"
+}

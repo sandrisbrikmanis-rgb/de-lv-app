@@ -1,0 +1,586 @@
+{
+ "id": "pageSpelling",
+ "title": "Bogstavskift og accenttegn",
+ "subtitle": "busqué, cojo, lápices, envío",
+ "intro": "I nogle former skifter et bogstav, for at lyden kan forblive den samme. Og et lille accenttegn kan ændre et ords betydning.",
+ "sections": [
+  {
+   "title": "Lyden er den samme, bogstavet skifter",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer busqué la llave.",
+       "I går ledte jeg efter nøglen. (*buscar*)"
+      ],
+      [
+       "Cojo una manzana de la cesta.",
+       "Jeg tager et æble fra kurven. (*coger*)"
+      ],
+      [
+       "Los lápices son rojos.",
+       "Blyanterne er røde. (*el lápiz*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bogstaverne *c* og *g* lyder anderledes foran *e* og *i* end foran *a*, *o* og *u*. Når endelsen skifter, skal man derfor nogle gange også ændre bogstavet foran. Bogstavet *z* skriver man som regel ikke foran *e* og *i*; i stedet skriver man *c*."
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "buscar",
+       "lede efter"
+      ],
+      [
+       "llegar",
+       "ankomme, komme"
+      ],
+      [
+       "empezar",
+       "begynde"
+      ],
+      [
+       "pagar",
+       "betale"
+      ],
+      [
+       "sacar",
+       "tage ud, tage op"
+      ],
+      [
+       "recoger",
+       "rydde væk, samle sammen"
+      ],
+      [
+       "proteger",
+       "beskytte"
+      ],
+      [
+       "seguir",
+       "følge"
+      ],
+      [
+       "enviar",
+       "sende"
+      ],
+      [
+       "continuar",
+       "fortsætte"
+      ],
+      [
+       "esquiar",
+       "stå på ski"
+      ],
+      [
+       "el pez",
+       "fisk (levende)"
+      ],
+      [
+       "la vez",
+       "gang (én gang, to gange)"
+      ],
+      [
+       "el examen",
+       "eksamen"
+      ],
+      [
+       "el joven",
+       "ung mand"
+      ],
+      [
+       "el regalo",
+       "gave"
+      ],
+      [
+       "el camino",
+       "vej"
+      ],
+      [
+       "el té",
+       "te"
+      ],
+      [
+       "la tienda",
+       "butik"
+      ],
+      [
+       "tarde",
+       "sent"
+      ],
+      [
+       "ayer",
+       "i går"
+      ],
+      [
+       "siempre",
+       "altid"
+      ],
+      [
+       "nuevo, nueva",
+       "ny"
+      ],
+      [
+       "llorar",
+       "græde"
+      ],
+      [
+       "el sábado",
+       "lørdag, på lørdag"
+      ],
+      [
+       "las fotos",
+       "fotos, billeder"
+      ],
+      [
+       "tocar",
+       "røre ved"
+      ],
+      [
+       "cambiar",
+       "ændre, skifte"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Foran *e*: *busqué*, *llegué*, *empecé*",
+   "b": [
+    {
+     "t": "text",
+     "s": "I fortidsformen *canté* har verber på *-ar* endelsen *-é* for *yo*. Hvis der står *c*, *g* eller *z* foran, skifter bogstavet:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "c → qu",
+       "*buscar → busqué*, *sacar → saqué*, *tocar → toqué*"
+      ],
+      [
+       "g → gu",
+       "*llegar → llegué*, *jugar → jugué*, *pagar → pagué*"
+      ],
+      [
+       "z → c",
+       "*empezar → empecé*, *cruzar → crucé*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "For de andre personer begynder endelsen ikke med *e*, så bogstavet er det samme:"
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*buscar*",
+      "*llegar*",
+      "*empezar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "busqué",
+       "llegué",
+       "empecé"
+      ],
+      [
+       "tú",
+       "buscaste",
+       "llegaste",
+       "empezaste"
+      ],
+      [
+       "él / ella",
+       "buscó",
+       "llegó",
+       "empezó"
+      ],
+      [
+       "nosotros",
+       "buscamos",
+       "llegamos",
+       "empezamos"
+      ],
+      [
+       "vosotros",
+       "buscasteis",
+       "llegasteis",
+       "empezasteis"
+      ],
+      [
+       "ellos / ellas",
+       "buscaron",
+       "llegaron",
+       "empezaron"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer llegué tarde a la escuela.",
+       "I går kom jeg for sent i skole."
+      ],
+      [
+       "El lunes empecé un libro nuevo.",
+       "I mandags begyndte jeg på en ny bog."
+      ],
+      [
+       "El sábado jugué con mi hermano.",
+       "I lørdags legede jeg med min bror."
+      ],
+      [
+       "Pagué el pan y salí de la tienda.",
+       "Jeg betalte for brødet og gik ud af butikken."
+      ],
+      [
+       "Saqué las llaves de la mochila.",
+       "Jeg tog nøglerne op af skoletasken."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Det samme skift sker også i andre former, hvor endelsen begynder med *e*, for eksempel i bydemåde: *¡Busque usted!* — Led efter det! (høfligt) *¡No toques!* — Rør ikke!"
+    }
+   ]
+  },
+  {
+   "title": "Foran *o* og *a*: *cojo*, *sigo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Her er det omvendt: Infinitivens endelse begynder med *e* eller *i* (*-er*, *-ir*), men i formen for *yo* er endelsen *-o*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "g → j",
+       "*coger → cojo*, *recoger → recojo*, *proteger → protejo*"
+      ],
+      [
+       "gu → g",
+       "*seguir → sigo*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I de andre former i nutid er bogstavet det samme som i infinitiv: *coges, coge*; *sigues, sigue*. Foran *a* er skiftet det samme: *¡No cojas el cuchillo!* — Tag ikke kniven!"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Recojo los platos de la mesa.",
+       "Jeg tager tallerkenerne af bordet."
+      ],
+      [
+       "Sigo al perro.",
+       "Jeg følger efter hunden."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "I flertal: *lápices*, *jóvenes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ord på *-z* har *-ces* i flertal. Det gælder også tillægsord."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lápiz → los lápices*",
+       "blyant → blyanter"
+      ],
+      [
+       "*la vez → las veces*",
+       "gang → gange"
+      ],
+      [
+       "*el pez → los peces*",
+       "fisk → fisk (flere)"
+      ],
+      [
+       "*feliz → felices*",
+       "lykkelig → lykkelige"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Trykket bliver som regel på den samme vokal i flertal. Derfor kan accenttegnet forsvinde eller komme til:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la canción → las canciones*",
+       "sang → sange",
+       "accenttegnet forsvinder"
+      ],
+      [
+       "*el joven → los jóvenes*",
+       "ung mand → unge mennesker",
+       "accenttegnet kommer til"
+      ],
+      [
+       "*el examen → los exámenes*",
+       "eksamen → eksamener",
+       "accenttegnet kommer til"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En el lago hay muchos peces.",
+       "Der er mange fisk i søen."
+      ],
+      [
+       "Voy al médico dos veces al año.",
+       "Jeg går til lægen to gange om året."
+      ],
+      [
+       "Los jóvenes tienen dos exámenes.",
+       "De unge har to eksamener."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*envío*, *continúo* — accenttegn på *í* og *ú*",
+   "b": [
+    {
+     "t": "text",
+     "s": "I nogle verber på *-iar* og *-uar* ligger trykket i nutid på *i* eller *u*, og der skriver man accenttegn. I formerne for *nosotros* og *vosotros* ligger trykket på endelsen, så der er ikke accenttegn på *i* og *u*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*enviar*",
+      "*continuar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "envío",
+       "continúo"
+      ],
+      [
+       "tú",
+       "envías",
+       "continúas"
+      ],
+      [
+       "él / ella",
+       "envía",
+       "continúa"
+      ],
+      [
+       "nosotros",
+       "enviamos",
+       "continuamos"
+      ],
+      [
+       "vosotros",
+       "enviáis",
+       "continuáis"
+      ],
+      [
+       "ellos / ellas",
+       "envían",
+       "continúan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy te envío las fotos.",
+       "I dag sender jeg dig billederne."
+      ],
+      [
+       "El camino continúa en el bosque.",
+       "Vejen fortsætter i skoven."
+      ],
+      [
+       "Mi padre esquía muy bien.",
+       "Min far er rigtig god til at stå på ski."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sådan er det ikke med alle verber af den slags. I *estudiar*, *limpiar* og *cambiar* er der ikke accenttegn på *i*: *estudio*, *limpio*, *cambio*."
+    }
+   ]
+  },
+  {
+   "title": "Accenttegnet ændrer betydningen",
+   "b": [
+    {
+     "t": "text",
+     "s": "Disse ord lyder ens eller næsten ens, men betyder noget forskelligt."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por qué — porque*",
+       "hvorfor — fordi"
+      ],
+      [
+       "*qué — que*",
+       "hvad, hvilken — at, der, som"
+      ],
+      [
+       "*cuándo — cuando*",
+       "hvornår? — når, da"
+      ],
+      [
+       "*sí — si*",
+       "ja — hvis, om"
+      ],
+      [
+       "*él — el*",
+       "han — kendeord"
+      ],
+      [
+       "*tú — tu*",
+       "du — din, dit"
+      ],
+      [
+       "*mí — mi*",
+       "mig (efter et forholdsord) — min, mit"
+      ],
+      [
+       "*té — te*",
+       "te — dig"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué no comes? — Porque no tengo hambre.",
+       "Hvorfor spiser du ikke? — Fordi jeg ikke er sulten."
+      ],
+      [
+       "Sí, voy si tú vas.",
+       "Ja, jeg går, hvis du går."
+      ],
+      [
+       "El libro es de él.",
+       "Bogen er hans."
+      ],
+      [
+       "Este té es para mí.",
+       "Denne te er til mig."
+      ],
+      [
+       "No sé cuándo viene Ana.",
+       "Jeg ved ikke, hvornår Ana kommer."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I den sidste sætning er der intet spørgsmålstegn, men der ligger stadig et spørgsmål i den (»hvornår?«), og derfor skriver man *cuándo*. På samme måde: *No sé qué hacer.* — Jeg ved ikke, hvad jeg skal gøre. Det gælder også *dónde*, *cómo* og *quién*."
+    },
+    {
+     "t": "text",
+     "s": "Ordet *solo* (kun; alene) behøver ikke accenttegn i dag. I nogle tekster vil du stadig se *sólo* — »kun«."
+    }
+   ]
+  },
+  {
+   "title": "Vær opmærksom",
+   "b": [
+    {
+     "t": "text",
+     "s": "Accenttegnet viser også person og tid:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*envío — envió*",
+       "jeg sender — han sendte"
+      ],
+      [
+       "*busque — busqué*",
+       "led! (høfligt) — jeg ledte"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oversæt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "I går ledte jeg efter hæftet.",
+       "Ayer busqué el cuaderno."
+      ],
+      [
+       "I går begyndte jeg at arbejde.",
+       "Ayer empecé a trabajar."
+      ],
+      [
+       "Jeg tager altid huen med. (med *coger*)",
+       "Siempre cojo el gorro."
+      ],
+      [
+       "Fiskene er i vandet.",
+       "Los peces están en el agua."
+      ],
+      [
+       "Jeg sender en gave til bedstemor. (med *enviar*)",
+       "Le envío un regalo a la abuela."
+      ],
+      [
+       "Eleverne er lykkelige. (med *ser*)",
+       "Los alumnos son felices."
+      ],
+      [
+       "Hvorfor græder du?",
+       "¿Por qué lloras?"
+      ],
+      [
+       "Jeg ved ikke, hvor nøglen er.",
+       "No sé dónde está la llave."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales efter siden »Fortid«"
+}
