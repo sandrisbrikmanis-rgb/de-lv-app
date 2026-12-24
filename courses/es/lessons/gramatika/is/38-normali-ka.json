@@ -1,0 +1,483 @@
+{
+ "id": "pageWishMore",
+ "title": "Það er eðlilegt að … / það er óþarfi að …",
+ "subtitle": "es normal que, no hace falta que, sin que",
+ "intro": "Viðtengingarhátt (*venga*, *esté*) þekkir þú nú þegar. Hér eru nokkur algeng tilvik í viðbót þar sem hans er þörf: mat, þörf, leyfi og skilyrði.",
+ "sections": [
+  {
+   "title": "Stutt yfirlit",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es normal que estés cansado.",
+       "Það er eðlilegt að þú sért þreyttur."
+      ],
+      [
+       "No hace falta que vengas.",
+       "Það er óþarfi að þú komir."
+      ],
+      [
+       "Deja que los niños jueguen.",
+       "Leyfðu börnunum að leika sér."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Alls staðar eru tveir hlutar með *que* og sinn gerandinn í hvorum. Ef gerandinn er ekki nefndur nægir nafnháttur: *Es normal estar cansado.* — Það er eðlilegt að vera þreyttur."
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "llorar",
+       "gráta"
+      ],
+      [
+       "terminar",
+       "klárast, enda; klára, ljúka við"
+      ],
+      [
+       "dormir",
+       "sofa"
+      ],
+      [
+       "cansado, cansada",
+       "þreyttur, þreytt"
+      ],
+      [
+       "raro",
+       "skrýtið, skrýtinn"
+      ],
+      [
+       "lógico",
+       "rökrétt, rökréttur"
+      ],
+      [
+       "necesario",
+       "nauðsynlegt, nauðsynlegur"
+      ],
+      [
+       "hace falta",
+       "það þarf, það vantar"
+      ],
+      [
+       "dejar",
+       "leyfa (líka: leggja frá sér, skilja eftir)"
+      ],
+      [
+       "permitir",
+       "leyfa, heimila"
+      ],
+      [
+       "prohibir → *prohíbo*, *prohíbe*",
+       "banna"
+      ],
+      [
+       "sorprender",
+       "koma á óvart"
+      ],
+      [
+       "preocupar",
+       "valda áhyggjum"
+      ],
+      [
+       "contestar",
+       "svara"
+      ],
+      [
+       "cuidar",
+       "fara vel með, hugsa um"
+      ],
+      [
+       "el móvil",
+       "farsíminn"
+      ],
+      [
+       "la reunión",
+       "fundurinn"
+      ],
+      [
+       "la verdad",
+       "sannleikurinn"
+      ],
+      [
+       "fumar",
+       "reykja"
+      ],
+      [
+       "alguien",
+       "einhver"
+      ],
+      [
+       "temprano",
+       "snemma"
+      ],
+      [
+       "llover → *llueva*",
+       "rigna"
+      ],
+      [
+       "su",
+       "hans, hennar; sinn"
+      ],
+      [
+       "seguro",
+       "örugglega (líka: öruggur, viss)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mat: *es normal que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Á eftir *es* + lýsingarorð + *que* er notaður viðtengingarháttur ef verið er að meta eitthvað. Þannig er það líka þegar þetta gerist í raun."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*es normal que*",
+       "það er eðlilegt að"
+      ],
+      [
+       "*es raro que*",
+       "það er skrýtið að"
+      ],
+      [
+       "*es lógico que*",
+       "það er rökrétt að"
+      ],
+      [
+       "*es probable que*",
+       "það er líklegt að; sennilega"
+      ],
+      [
+       "*es una pena que*",
+       "það er synd að"
+      ],
+      [
+       "*qué bien que*",
+       "en hvað það er gott að"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es raro que Ana no conteste.",
+       "Það er skrýtið að Ana skuli ekki svara."
+      ],
+      [
+       "Es probable que llueva mañana.",
+       "Það er líklegt að það rigni á morgun."
+      ],
+      [
+       "¡Qué bien que estés aquí!",
+       "En hvað það er gott að þú skulir vera hér!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ef þú segir að eitthvað sé satt eða ljóst helst venjulega myndin: *es verdad que*, *está claro que*, *seguro que*: *Seguro que Ana viene.* — Ana kemur örugglega."
+    }
+   ]
+  },
+  {
+   "title": "Þörf: *hace falta que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace falta que*",
+       "það þarf að"
+      ],
+      [
+       "*no hace falta que*",
+       "það er óþarfi að, það þarf ekki að"
+      ],
+      [
+       "*es necesario que*",
+       "það er nauðsynlegt að"
+      ],
+      [
+       "*conviene que*",
+       "það er ráðlegt að"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace falta que alguien compre pan.",
+       "Einhver þarf að kaupa brauð."
+      ],
+      [
+       "Hace falta comprar leche.",
+       "Það þarf að kaupa mjólk."
+      ],
+      [
+       "Conviene que llegues temprano.",
+       "Það er ráðlegt að þú komir snemma."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Að leyfa og banna",
+   "b": [
+    {
+     "t": "text",
+     "s": "Styttri leiðin er algengari: *me, te, le* … + *dejar, permitir, prohibir* + nafnháttur, án forsetningar. Með *dejar* er líka sagt *lo, la*: *La dejo salir.* — Ég leyfi henni að fara út. Einnig má nota *que* og viðtengingarhátt."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi madre no me deja salir.",
+       "Móðir mín leyfir mér ekki að fara út."
+      ],
+      [
+       "Mi madre no deja que los niños salgan.",
+       "Móðir mín leyfir börnunum ekki að fara út."
+      ],
+      [
+       "El médico me prohíbe fumar.",
+       "Læknirinn bannar mér að reykja."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Það er bannað“ er sagt með *estar*: *Está prohibido fumar.* — Það er bannað að reykja. Á skiltum stendur oft aðeins *Prohibido fumar*."
+    }
+   ]
+  },
+  {
+   "title": "Tilfinningar: *me sorprende que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Þessi orðasambönd eru mynduð eins og *me gusta que*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me sorprende que*",
+       "það kemur mér á óvart að"
+      ],
+      [
+       "*me preocupa que*",
+       "ég hef áhyggjur af því að"
+      ],
+      [
+       "*me molesta que*",
+       "það fer í taugarnar á mér að"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me sorprende que Luis cante tan bien.",
+       "Það kemur mér á óvart að Luis skuli syngja svona vel."
+      ],
+      [
+       "Me preocupa que el niño no coma.",
+       "Ég hef áhyggjur af því að barnið skuli ekki borða."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sin que*, *siempre que*, *en caso de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Á eftir *sin que*, *en caso de que* og *siempre que* (svo framarlega sem) er notaður viðtengingarháttur. Á eftir *después de que* er hann notaður ef þetta á eftir að gerast, rétt eins og á eftir *cuando*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sin que*",
+       "án þess að"
+      ],
+      [
+       "*siempre que*",
+       "svo framarlega sem"
+      ],
+      [
+       "*en caso de que*",
+       "ef svo fer að"
+      ],
+      [
+       "*después de que*",
+       "eftir að"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana sale sin que su madre la vea.",
+       "Ana fer út án þess að móðir hennar sjái hana."
+      ],
+      [
+       "Te doy mi móvil siempre que lo cuides.",
+       "Ég læt þig fá farsímann minn svo framarlega sem þú ferð vel með hann."
+      ],
+      [
+       "En caso de que llueva, nos quedamos en casa.",
+       "Ef svo fer að það rigni verðum við heima."
+      ],
+      [
+       "Te llamo después de que termine la reunión.",
+       "Ég hringi í þig eftir að fundinum lýkur."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Með venjulegri mynd þýðir *siempre que* „í hvert skipti sem“: *Siempre que voy a Madrid, veo a Ana.* — Í hvert skipti sem ég fer til Madrídar hitti ég Önu."
+    }
+   ]
+  },
+  {
+   "title": "*durmamos*, *pidamos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sagnir á *-ir* sem skipta um sérhljóða í nútíð gera það í öllum persónum í viðtengingarhætti. Í myndunum með *nosotros* og *vosotros* er *i* eða *u*. Undantekning er *venir*: *vengamos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*dormir*",
+      "*pedir*",
+      "*sentir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "tú",
+       "duermas",
+       "pidas",
+       "sientas"
+      ],
+      [
+       "él / ella",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "nosotros",
+       "durmamos",
+       "pidamos",
+       "sintamos"
+      ],
+      [
+       "vosotros",
+       "durmáis",
+       "pidáis",
+       "sintáis"
+      ],
+      [
+       "ellos / ellas",
+       "duerman",
+       "pidan",
+       "sientan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá quiere que durmamos.",
+       "Mamma vill að við sofum."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Á eftir *si* (ef) helst venjuleg nútíð en á eftir *en caso de que* og *siempre que* (svo framarlega sem) þarf viðtengingarhátt: *si llueve*, aftur á móti *en caso de que llueva*."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Það er skrýtið að Pablo skuli ekki vera heima.",
+       "Es raro que Pablo no esté en casa."
+      ],
+      [
+       "Það er óþarfi að þú vinnir. (með *hacer falta*)",
+       "No hace falta que trabajes."
+      ],
+      [
+       "Það er eðlilegt að barnið gráti.",
+       "Es normal que el niño llore."
+      ],
+      [
+       "Faðir minn leyfir mér ekki að syngja. (með *dejar*)",
+       "Mi padre no me deja cantar."
+      ],
+      [
+       "En hvað það er gott að þið skulið geta komið! (við vini)",
+       "¡Qué bien que podáis venir!"
+      ],
+      [
+       "Ég hef áhyggjur af því að afi skuli vera veikur. (með *me preocupa*)",
+       "Me preocupa que el abuelo esté enfermo."
+      ],
+      [
+       "Drengurinn fer út án þess að kennarinn sjái hann.",
+       "El niño sale sin que el profesor lo vea."
+      ],
+      [
+       "Ana er örugglega heima. (með *seguro*)",
+       "Seguro que Ana está en casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir síðunni „Efi, óskir, tilfinningar, ‚jafnvel þótt‘“"
+}

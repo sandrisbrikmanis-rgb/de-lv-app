@@ -1,0 +1,582 @@
+{
+ "id": "pagePastForms",
+ "title": "Þátíð: myndir sem breytast",
+ "subtitle": "pidió, durmió, leyó, trajo, resuelto",
+ "intro": "Þátíðarmyndirnar *canté* og *he cantado* þekkir þú nú þegar. Í nokkrum algengum sögnum breytist bókstafur eða ending í þeim. Hér sérðu í hvaða sögnum og hvenær.",
+ "sections": [
+  {
+   "title": "Stutt yfirlit",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana pidió un café.",
+       "Ana bað um kaffi."
+      ],
+      [
+       "El niño leyó el libro.",
+       "Drengurinn las bókina."
+      ],
+      [
+       "El abuelo trajo manzanas.",
+       "Afi kom með epli."
+      ],
+      [
+       "He resuelto el problema.",
+       "Ég hef leyst vandamálið."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í fyrstu tveimur setningunum breytast aðeins myndirnar með *él / ella* og *ellos / ellas*. Í þeirri þriðju breytast allar persónur. Í þeirri fjórðu breytist myndin á eftir *he, has, ha*."
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pedir",
+       "biðja um"
+      ],
+      [
+       "dormir",
+       "sofa"
+      ],
+      [
+       "traer",
+       "koma með"
+      ],
+      [
+       "conducir",
+       "keyra (bíl)"
+      ],
+      [
+       "el juego",
+       "leikurinn"
+      ],
+      [
+       "rápido",
+       "hratt, fljótt"
+      ],
+      [
+       "ayer",
+       "í gær"
+      ],
+      [
+       "el café",
+       "kaffið"
+      ],
+      [
+       "el problema",
+       "vandamálið"
+      ],
+      [
+       "el ruido",
+       "hávaðinn"
+      ],
+      [
+       "la historia",
+       "sagan"
+      ],
+      [
+       "la noticia",
+       "fréttin"
+      ],
+      [
+       "el paraguas",
+       "regnhlífin"
+      ],
+      [
+       "traducir",
+       "þýða"
+      ],
+      [
+       "construir",
+       "byggja"
+      ],
+      [
+       "resolver",
+       "leysa"
+      ],
+      [
+       "morir",
+       "deyja"
+      ],
+      [
+       "devolver",
+       "skila"
+      ],
+      [
+       "descubrir",
+       "uppgötva"
+      ],
+      [
+       "mal",
+       "illa"
+      ],
+      [
+       "el vecino",
+       "nágranninn"
+      ],
+      [
+       "los abuelos",
+       "afi og amma"
+      ],
+      [
+       "tarde",
+       "seint"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*pidió*, *durmió*: sagnir á *-ir*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ef sérhljóði breytist í nútíð sagnar á *-ir* (*pido*, *duermo*) breytist hann í þátíðarmyndinni *canté* aðeins með *él / ella* og *ellos / ellas*: *e* verður að *i* og *o* verður að *u*. Hinar myndirnar eru reglulegar. Undantekningar eru *venir* og *decir*: *vino*, *dijo*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*pedir*",
+      "*dormir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "pedí",
+       "dormí"
+      ],
+      [
+       "tú",
+       "pediste",
+       "dormiste"
+      ],
+      [
+       "él / ella",
+       "pidió",
+       "durmió"
+      ],
+      [
+       "nosotros",
+       "pedimos",
+       "dormimos"
+      ],
+      [
+       "vosotros",
+       "pedisteis",
+       "dormisteis"
+      ],
+      [
+       "ellos / ellas",
+       "pidieron",
+       "durmieron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "sentir → *sintió*, *sintieron*",
+       "hann fann, þeir fundu"
+      ],
+      [
+       "preferir → *prefirió*, *prefirieron*",
+       "hann vildi frekar, þeir vildu frekar"
+      ],
+      [
+       "servir → *sirvió*, *sirvieron*",
+       "hann bar fram, þeir báru fram"
+      ],
+      [
+       "vestirse → *se vistió*, *se vistieron*",
+       "hann klæddi sig, þeir klæddu sig"
+      ],
+      [
+       "morir → *murió*, *murieron*",
+       "hann dó, þeir dóu"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer dormí bien, pero Ana durmió mal.",
+       "Í gær svaf ég vel en Ana svaf illa."
+      ],
+      [
+       "Los niños pidieron agua.",
+       "Börnin báðu um vatn."
+      ],
+      [
+       "El perro del vecino murió ayer.",
+       "Hundur nágrannans dó í gær."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cerré*, *conté*: sagnir á *-ar* og *-er*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Í sögnum á *-ar* og *-er* hverfur breytingin úr nútíðinni yfirleitt í þátíðarmyndinni *canté*: *cierro*, aftur á móti *cerré*; *cuento*, aftur á móti *conté*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cerrar: *cierro* → *cerré*",
+       "ég loka → ég lokaði"
+      ],
+      [
+       "contar: *cuento* → *conté*",
+       "ég segi frá → ég sagði frá"
+      ],
+      [
+       "volver: *vuelvo* → *volví*",
+       "ég kem aftur → ég kom aftur"
+      ],
+      [
+       "perder: *pierdo* → *perdí*",
+       "ég týni → ég týndi"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer cerré la ventana.",
+       "Í gær lokaði ég glugganum."
+      ],
+      [
+       "La abuela contó una historia.",
+       "Amma sagði sögu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Algengustu undantekningarnar eru *tener*, *querer* og *poder*: *tuve*, *tuvo* — ég hafði, hann hafði; *quise*, *quiso* — ég vildi, hann vildi; *pude*, *pudo* — ég gat, hann gat."
+    }
+   ]
+  },
+  {
+   "title": "*leyó*, *oyó*: *y* á milli sérhljóða",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ef *-ió* og *-ieron* lenda á eftir sérhljóða sem er borinn fram er skrifað *y* í stað *i*. Þetta gerist líka aðeins í myndunum með *él / ella* og *ellos / ellas*. Í hinum myndunum hafa *leer* og *oír* áherslumerki á *í*: *leíste*, *oíste*. Sögnin *construir* hefur ekkert áherslumerki í þeim myndum: *construiste*; það er aðeins í *construí* og *construyó*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*leer*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "leí",
+       "oí"
+      ],
+      [
+       "tú",
+       "leíste",
+       "oíste"
+      ],
+      [
+       "él / ella",
+       "leyó",
+       "oyó"
+      ],
+      [
+       "nosotros",
+       "leímos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "leísteis",
+       "oísteis"
+      ],
+      [
+       "ellos / ellas",
+       "leyeron",
+       "oyeron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "creer → *creyó*, *creyeron*",
+       "hann trúði, þeir trúðu"
+      ],
+      [
+       "caerse → *se cayó*, *se cayeron*",
+       "hann datt, þeir duttu"
+      ],
+      [
+       "construir → *construyó*, *construyeron*",
+       "hann byggði, þeir byggðu"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los padres leyeron la carta.",
+       "Foreldrarnir lásu bréfið."
+      ],
+      [
+       "Pablo oyó un ruido en la cocina.",
+       "Pablo heyrði hávaða í eldhúsinu."
+      ],
+      [
+       "Mi abuelo construyó esta casa.",
+       "Afi minn byggði þetta hús."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*traje*, *traduje*: myndir með *j*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sagnirnar *traer*, *decir* og sagnir á *-ducir* fá *j* í öllum persónum í þátíðarmyndinni *canté*. Með *ellos / ellas* er endingin *-eron*, ekki *-ieron*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*traer*",
+      "*conducir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "traje",
+       "conduje"
+      ],
+      [
+       "tú",
+       "trajiste",
+       "condujiste"
+      ],
+      [
+       "él / ella",
+       "trajo",
+       "condujo"
+      ],
+      [
+       "nosotros",
+       "trajimos",
+       "condujimos"
+      ],
+      [
+       "vosotros",
+       "trajisteis",
+       "condujisteis"
+      ],
+      [
+       "ellos / ellas",
+       "trajeron",
+       "condujeron"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Hér er ekkert áherslumerki á síðasta stafnum: *trajo*, *condujo*. Eins er með *hizo*, *tuvo*, *vino*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los abuelos trajeron pan y leche.",
+       "Afi og amma komu með brauð og mjólk."
+      ],
+      [
+       "Ayer conduje yo.",
+       "Í gær var það ég sem keyrði."
+      ],
+      [
+       "Elena tradujo la carta.",
+       "Elena þýddi bréfið."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*muerto*, *resuelto*: á eftir *he, has, ha*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Algengustu undantekningarnar voru á síðunni „Þátíð“. Hér eru nokkrar í viðbót."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "morir → *muerto*",
+       "dáið"
+      ],
+      [
+       "cubrir → *cubierto*",
+       "þakið, hulið"
+      ],
+      [
+       "descubrir → *descubierto*",
+       "uppgötvað"
+      ],
+      [
+       "resolver → *resuelto*",
+       "leyst"
+      ],
+      [
+       "devolver → *devuelto*",
+       "skilað"
+      ],
+      [
+       "describir → *descrito*",
+       "lýst"
+      ],
+      [
+       "leer → *leído*",
+       "lesið",
+       "með áherslumerki á *í*"
+      ],
+      [
+       "traer → *traído*",
+       "komið með",
+       "með áherslumerki á *í*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Has devuelto el libro?",
+       "Hefur þú skilað bókinni?"
+      ],
+      [
+       "Hemos leído la noticia.",
+       "Við höfum lesið fréttina."
+      ],
+      [
+       "Ana ha traído el paraguas.",
+       "Ana hefur komið með regnhlífina."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Samsettar sagnir breytast eins og grunnsögnin",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ef þú sérð kunnuglega sögn inni í orðinu gilda yfirleitt sömu myndir: *tener* → *tuvo*, þess vegna *mantener* → *mantuvo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "poner → *proponer*: *propuso*",
+       "stinga upp á: hann stakk upp á"
+      ],
+      [
+       "tener → *mantener*: *mantuvo*",
+       "halda við, viðhalda: hann hélt við"
+      ],
+      [
+       "hacer → *deshacer*: *deshizo*",
+       "taka í sundur, ónýta: hann tók í sundur"
+      ],
+      [
+       "volver → *devolver*: *devolvió*",
+       "skila: hann skilaði"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis propuso un juego.",
+       "Luis stakk upp á leik."
+      ],
+      [
+       "Ana devolvió la llave.",
+       "Ana skilaði lyklinum."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Börnin sváfu illa. (í gær)",
+       "Los niños durmieron mal."
+      ],
+      [
+       "Ég bað um brauð. (í gær)",
+       "Pedí pan."
+      ],
+      [
+       "María las bréfið í gær.",
+       "María leyó la carta ayer."
+      ],
+      [
+       "Í gær komu þeir með epli. (með *traer*)",
+       "Ayer trajeron manzanas."
+      ],
+      [
+       "Í gær sagði ég sögu.",
+       "Ayer conté una historia."
+      ],
+      [
+       "Afi heyrði í hundinum. (í gær)",
+       "El abuelo oyó al perro."
+      ],
+      [
+       "Hefur þú leyst vandamálið?",
+       "¿Has resuelto el problema?"
+      ],
+      [
+       "Börnin klæddu sig hratt. (í gær)",
+       "Los niños se vistieron rápido."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir síðunni „Þátíð“"
+}

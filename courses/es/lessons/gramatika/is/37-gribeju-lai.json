@@ -1,0 +1,407 @@
+{
+ "id": "pageWishPast",
+ "title": "Ég vildi að þú …",
+ "subtitle": "quería que vinieras, ojalá tuviera, como si",
+ "intro": "Á síðunni „Ég vil að þú …“ lærðir þú að segja *Quiero que vengas*. Ef talað er um liðinn tíma eða ef þú óskar þér einhvers sem er ekki raunin þarf aðra mynd: *vinieras*.",
+ "sections": [
+  {
+   "title": "Stutt yfirlit",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero que vengas.",
+       "Ég vil að þú komir."
+      ],
+      [
+       "Quería que vinieras.",
+       "Ég vildi að þú kæmir. (í liðinni tíð)"
+      ],
+      [
+       "¡Ojalá tuviera más tiempo!",
+       "Bara að ég hefði meiri tíma!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*vengas* er viðtengingarháttur nútíðar, *vinieras* er viðtengingarháttur þátíðar. Munurinn er sá sami á íslensku: „komir“ og „kæmir“, „sért“ og „værir“, „vitir“ og „vissir“."
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "quería",
+       "ég vildi, hann vildi"
+      ],
+      [
+       "pidió",
+       "hann bað um"
+      ],
+      [
+       "esperaba",
+       "ég vonaði, hann vonaði"
+      ],
+      [
+       "era importante",
+       "það var mikilvægt"
+      ],
+      [
+       "el médico",
+       "læknirinn"
+      ],
+      [
+       "descansar",
+       "hvíla sig"
+      ],
+      [
+       "el tiempo",
+       "tíminn"
+      ],
+      [
+       "más",
+       "meira"
+      ],
+      [
+       "la luz",
+       "ljósið"
+      ],
+      [
+       "apagar → *apagué*",
+       "slökkva → ég slökkti"
+      ],
+      [
+       "el jefe",
+       "yfirmaðurinn"
+      ],
+      [
+       "rico, rica",
+       "ríkur, rík"
+      ],
+      [
+       "conocer",
+       "þekkja"
+      ],
+      [
+       "ojalá",
+       "bara að, vonandi"
+      ],
+      [
+       "cerca, más cerca",
+       "nálægt, nær"
+      ],
+      [
+       "solo, sola",
+       "einn, ein"
+      ],
+      [
+       "llover",
+       "rigna"
+      ],
+      [
+       "hace sol",
+       "það er sól, sólin skín"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvernig eru myndirnar búnar til?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Taktu þátíðarmyndina með *ellos*, slepptu *-ron* og bættu við *-ra, -ras, -ra, -ramos, -rais, -ran*: *cantaron* → *cantara*, *comieron* → *comiera*. Myndirnar með *yo* og *él / ella* eru eins."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantara",
+       "comiera",
+       "viviera"
+      ],
+      [
+       "tú",
+       "cantaras",
+       "comieras",
+       "vivieras"
+      ],
+      [
+       "él / ella",
+       "cantara",
+       "comiera",
+       "viviera"
+      ],
+      [
+       "nosotros",
+       "cantáramos",
+       "comiéramos",
+       "viviéramos"
+      ],
+      [
+       "vosotros",
+       "cantarais",
+       "comierais",
+       "vivierais"
+      ],
+      [
+       "ellos / ellas",
+       "cantaran",
+       "comieran",
+       "vivieran"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sama regla gildir líka um óreglulegar sagnir. Engar undantekningar eru til, aðeins þarf að kunna myndina með *ellos*. Í myndinni með *nosotros* þarf áherslumerki."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser, ir*",
+      "*tener*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "fuera",
+       "tuviera",
+       "viniera"
+      ],
+      [
+       "tú",
+       "fueras",
+       "tuvieras",
+       "vinieras"
+      ],
+      [
+       "él / ella",
+       "fuera",
+       "tuviera",
+       "viniera"
+      ],
+      [
+       "nosotros",
+       "fuéramos",
+       "tuviéramos",
+       "viniéramos"
+      ],
+      [
+       "vosotros",
+       "fuerais",
+       "tuvierais",
+       "vinierais"
+      ],
+      [
+       "ellos / ellas",
+       "fueran",
+       "tuvieran",
+       "vinieran"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "estar: *estuvieron* → *estuviera*",
+       "vera"
+      ],
+      [
+       "hacer: *hicieron* → *hiciera*",
+       "gera"
+      ],
+      [
+       "poder: *pudieron* → *pudiera*",
+       "geta"
+      ],
+      [
+       "decir: *dijeron* → *dijera*",
+       "segja"
+      ],
+      [
+       "saber: *supieron* → *supiera*",
+       "vita"
+      ],
+      [
+       "dormir: *durmieron* → *durmiera*",
+       "sofa"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í bókum sérðu líka myndir á *-se*: *cantase*, *tuviese*. Þær þýða það sama. Í talmáli nægir *-ra*."
+    }
+   ]
+  },
+  {
+   "title": "Ég vildi að …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Á eftir sömu orðum og taka með sér *venga* (*querer que*, *pedir que*, *esperar que*, *es importante que*) er yfirleitt sagt *viniera* í þátíð. Líttu á fyrri sögnina: *quiero* → *vengas*, *quería* → *vinieras*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quería que los niños durmieran.",
+       "Móðirin vildi að börnin svæfu."
+      ],
+      [
+       "Pablo me pidió que le ayudara.",
+       "Pablo bað mig að hjálpa sér."
+      ],
+      [
+       "El médico me aconsejó que descansara.",
+       "Læknirinn ráðlagði mér að hvíla mig."
+      ],
+      [
+       "Era importante que Ana lo supiera.",
+       "Það var mikilvægt að Ana vissi það."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Eins er á eftir *para que* og *antes de que* þegar sagt er frá liðnum tíma:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Apagué la luz para que el niño durmiera.",
+       "Ég slökkti ljósið til þess að barnið svæfi."
+      ],
+      [
+       "Llegamos a casa antes de que lloviera.",
+       "Við komum heim áður en það fór að rigna."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡Ojalá tuviera!* — bara að ég hefði!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Með *ojalá venga* vonar þú að þetta verði. Með *ojalá viniera* segir þú að þetta sé ekki svona eða að það sé ólíklegt."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga sol mañana!",
+       "Vonandi verður sól á morgun! (það er mögulegt)"
+      ],
+      [
+       "¡Ojalá fuera rico!",
+       "Bara að ég væri ríkur! (en ég er það ekki)"
+      ],
+      [
+       "¡Ojalá la abuela viviera más cerca!",
+       "Bara að amma byggi nær!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*como si* — eins og",
+   "b": [
+    {
+     "t": "text",
+     "s": "Á eftir *como si* er þessi sama mynd notuð, líka þegar talað er um nútíðina. Á íslensku er það svipað: „eins og hann væri“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis habla como si fuera el jefe.",
+       "Luis talar eins og hann væri yfirmaðurinn."
+      ],
+      [
+       "Me saluda como si me conociera.",
+       "Hann heilsar mér eins og hann þekkti mig."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ef sama manneskjan gerir hvort tveggja nægir nafnháttur líka í þátíð: *Quería venir.* — Ég vildi koma."
+    },
+    {
+     "t": "text",
+     "s": "Á eftir *sabía que* (ég vissi að) og *vi que* (ég sá að) er þessi mynd ekki notuð: *Sabía que Ana estaba en casa.* — Ég vissi að Ana var heima."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ég vildi að þú hjálpaðir mér. (í liðinni tíð, með *querer*)",
+       "Quería que me ayudaras."
+      ],
+      [
+       "Kennarinn vildi að við lærðum.",
+       "El profesor quería que estudiáramos."
+      ],
+      [
+       "Bara að ég ætti hund! (en ég á hann ekki)",
+       "¡Ojalá tuviera un perro!"
+      ],
+      [
+       "Ana syngur eins og hún væri ein.",
+       "Ana canta como si estuviera sola."
+      ],
+      [
+       "Ég opnaði dyrnar til þess að kötturinn kæmist út. (í gær)",
+       "Abrí la puerta para que saliera el gato."
+      ],
+      [
+       "Það var mikilvægt að þú kæmir.",
+       "Era importante que vinieras."
+      ],
+      [
+       "Ég vildi syngja.",
+       "Quería cantar."
+      ],
+      [
+       "Bara að ég vissi það! (en ég veit það ekki)",
+       "¡Ojalá lo supiera!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir síðunum „Þátíð: myndir sem breytast“, „Þegar, til þess að, áður en“ og „Efi, óskir, tilfinningar, ‚jafnvel þótt‘“"
+}
