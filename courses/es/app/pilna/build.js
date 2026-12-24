@@ -34,7 +34,7 @@ for (const f of ['groups.js', 'storage.js', 'confetti.browser.js', 'premium.js',
 put('wordRain.js', rd('wordRain.js').split('der|die|das').join(ART));
 put('languages/language-context.js', sub(rd('languages/language-context.js'), 'const TARGET_LANGUAGE = "de";', 'const TARGET_LANGUAGE = "es";'));
 put('languages/datasets.js', rd('languages/datasets.js'));
-put('es-dati.js', me('es-dati.js'));
+put('es-dati.js', me('es-dati.js')); put('es-ielade.js', me('es-ielade.js'));
 for (const f of ['assets/home-eagle.webp', 'assets/icon-only.png', 'assets/splash/base.webp', 'assets/splash/bub_A.webp', 'assets/splash/bub_ahi.webp', 'assets/splash/bub_ain.webp', 'assets/splash/bub_ajp.webp', 'assets/splash/bub_wen.webp', 'assets/splash/globe.webp', 'assets/splash/splash.mp3']) put(f, cp.execFileSync('git', ['show', 'HEAD:' + f], { cwd: R, maxBuffer: 1e8 }));
 
 // valodas: visas izejas valodas + vācu, bez spāņu
@@ -72,8 +72,21 @@ h = sub(h, './languages/data-loader.js', './es-dati.js');
 const panel = kurssHtml.match(/<section class="kurss-overlay" id="kurssPanel"[\s\S]*?<\/section>/)[0].replace('id="kurssPanel"', 'id="esKurss" hidden');
 const names = Object.fromEntries(codes.map(l => { const r = new Intl.DisplayNames([{ gr: 'el', sr: 'sr-Latn' }[l] || l], { type: 'region' }); return [l, [r.of('ES'), r.of('MX')]]; }));
 const L = kurssHtml.match(/window\.LANGS=(\[\[.*?\]\]);/)[1];
-h = sub(h, '<script src="./storage.js"></script>', panel + `\n  <script>window.LANGS=${L};window.ES_APP=true;window.ES_NAMES=${JSON.stringify(names)};</script>\n  <script src="./kurss.js"></script>\n  <script src="./storage.js"></script>`);
+h = sub(h, '<script src="./storage.js"></script>', panel + `\n  <script>window.LANGS=${L};window.ES_APP=true;window.ES_NAMES=${JSON.stringify(names)};</script>\n  <script src="./es-ielade.js"></script>\n  <script src="./kurss.js"></script>\n  <script src="./storage.js"></script>`);
 put('index.html', h);
 put('es.css', me('es.css'));
 cp.execFileSync('python3', [path.join(__dirname, 'dati.py'), out], { stdio: 'inherit' });
+// saspiež datus (sk. es-ielade.js)
+const zlib = require('zlib'), D = path.join(out, 'data'), raw = {};
+for (const f of fs.readdirSync(D)) { const [, v, d] = fs.readFileSync(path.join(D, f), 'utf8').match(/^window\.(\w+)=([\s\S]*);\n$/); raw[f.slice(0, -3)] = [v, d]; }
+const strings = (x, a = []) => { if (typeof x === 'number') throw Error('skaitlis'); if (typeof x === 'string') a.push(x); else if (x && typeof x === 'object') Object.values(x).forEach(y => strings(y, a)); return a; };
+for (const [n, [v, d]] of Object.entries(raw)) {
+  let t = d, base = '';
+  if (/^\w\w-mx$/.test(n) && raw[n.slice(0, 2)]) {
+    base = n.slice(0, 2); const m = new Map(); strings(JSON.parse(raw[base][1])).forEach((x, i) => m.has(x) || m.set(x, i));
+    const o = JSON.parse(d); strings(o); t = JSON.stringify(o, (k, x) => typeof x === 'string' && m.has(x) ? m.get(x) : x);
+  } else JSON.parse(d);
+  put(`data/${n}.js`, `window.ES_Z=${JSON.stringify([v, zlib.gzipSync(t, { level: 9 }).toString('base64'), ...(base ? [base] : [])])};\n`);
+}
+cp.execFileSync('python3', ['-c', `from PIL import Image; p='${out}/assets/icon-only.png'; Image.open(p).convert('RGBA').resize((480,480), Image.LANCZOS).save(p, optimize=True)`]);
 console.log('gatavs', out);

@@ -1,9 +1,10 @@
 """Spāņu A1–C2, teikumu un darbības vārdu dati un audio pilnajai darba versijai: python3 dati.py <izvades mape>
-data/v-es.js, v-mx.js = spāņu puse; data/v-<l>.js = tulkojumi tajā pašā secībā; audio/<v>-NNN.mp3 = ap 1 MB gabali, audio/<v>.js = teksts -> [gabals, sākums, garums]."""
+data/v-es.js, v-mx.js = spāņu puse; data/v-<l>.js = tulkojumi tajā pašā secībā; audio/<v>-NNN.mp3 = ap 1 MB gabali, data/ix-<v>.js = teksts -> [gabals, sākums, garums]."""
 import sys,os,csv,glob,json,re
 OUT=os.path.abspath(sys.argv[1]); C=os.path.abspath(os.path.dirname(os.path.abspath(__file__))+'/../..'); os.chdir(C)
 sys.path.insert(0,'tools'); from audio_saraksts import runa,sp
 T=lambda p:list(csv.DictReader(open(p,encoding='utf-8'),delimiter='\t',quoting=csv.QUOTE_NONE))
+MP3=os.path.abspath(os.environ['ES_MP3']) if 'ES_MP3' in os.environ else 'audio/mp3'
 F=['infinitivo','presente','indefinido','imperfecto','futuro','subjuntivo','participio']
 def w(n,v,d): open(f'{OUT}/{n}.js','w',encoding='utf-8').write(f'window.{v}='+json.dumps(d,ensure_ascii=False,separators=(',',':'))+';\n')
 os.makedirs(OUT+'/data',exist_ok=True); os.makedirs(OUT+'/audio',exist_ok=True)
@@ -29,7 +30,7 @@ for n in D:
     IX={}; buf=b''; c=1; tot=0; miss=[]
     L=[x.split('\t') for x in open(f'audio/{n}.tsv',encoding='utf-8').read().split('\n') if x]
     for f,t in L:
-        b=open(f'audio/mp3/{n}/{f}','rb').read()
+        b=open(f'{MP3}/{n}/{f}','rb').read()
         if len(buf)+len(b)>1000000: open(f'{OUT}/audio/{n}-{c:03}.mp3','wb').write(buf); buf=b''; c+=1
         IX[t]=[c,len(buf),len(b)]; buf+=b; tot+=len(b)
     open(f'{OUT}/audio/{n}-{c:03}.mp3','wb').write(buf)
@@ -40,4 +41,4 @@ for n in D:
         for x in sp(r[1]):
             if runa(x) not in IX: miss.append(x)
     assert not miss,(n,miss[:10])
-    w('audio/'+n,'ES_AUDIO',IX); print(n,'audio',len(IX),'teksti',c,'gabali',round(tot/1e6,1),'MB; visiem vārdiem, daudzskaitļiem un teikumiem skaņa ir')
+    w('data/ix-'+n,'ES_AUDIO',{'t':list(IX),'g':[' '.join(map(str,x)) for x in IX.values()]}); print(n,'audio',len(IX),'teksti',c,'gabali',round(tot/1e6,1),'MB; visiem vārdiem, daudzskaitļiem un teikumiem skaņa ir')

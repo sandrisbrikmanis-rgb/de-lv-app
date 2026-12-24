@@ -2,7 +2,6 @@
 (function () {
   const VK = "es-kurss-v";
   let variant = "es"; try { if (localStorage.getItem(VK) === "mx") variant = "mx"; } catch (e) {}
-  const js = (src) => new Promise((ok, no) => { const s = document.createElement("script"); s.src = src; s.onload = () => { s.remove(); ok(); }; s.onerror = () => no(new Error("Nav: " + src)); document.head.append(s); });
   const V = {}, G = {}, K = {}, KX = {}; let KE = null;
   const levels = ["A1", "A2", "B1", "B2", "C1", "C2"];
 
@@ -21,12 +20,12 @@
 
   async function loadNativeLanguageData(l) {
     const v = variant, need = [];
-    if (!V[v]) need.push(js(`data/v-${v}.js`).then(() => { V[v] = window.ES_V; }));
+    if (!V[v]) need.push(window.esLoad(`v-${v}`).then(() => { V[v] = window.ES_V; }));
     await Promise.all(need);
-    if (!G[l]) { await js(`data/v-${l}.js`); G[l] = window.ES_G; }
-    if (!KE) { await js("data/k-es.js"); KE = window.ES_KART_ES; }
-    if (!K[l]) { await js(`data/k-${l}.js`); K[l] = window.ES_KART; }
-    if (v === "mx" && !KX[l]) { await js(`data/k-${l}-mx.js`); KX[l] = window.ES_KART_MX; }
+    if (!G[l]) { await window.esLoad(`v-${l}`); G[l] = window.ES_G; }
+    if (!KE) { await window.esLoad("k-es"); KE = window.ES_KART_ES; }
+    if (!K[l]) { await window.esLoad(`k-${l}`); K[l] = window.ES_KART; }
+    if (v === "mx" && !KX[l]) { await window.esLoad(`k-${l}-mx`); KX[l] = window.ES_KART_MX; }
     await window.EsAudio.index(v);
     const st = studies(l), g = G[l];
     for (const q of levels) window[q + "_WORDS"] = [];
@@ -62,7 +61,7 @@
   const parts = (t) => String(t || "").split("•").map((x) => say(x.trim())).filter(Boolean);
   const file = (v, n) => { const f = `audio/${v}-${String(n).padStart(3, "0")}.mp3`; return files[f] || (files[f] = fetch(f).then((r) => { if (!r.ok) throw new Error(f + " " + r.status); return r.arrayBuffer(); }).catch((e) => { delete files[f]; throw e; })); };
   window.EsAudio = {
-    async index(v) { if (!IX[v]) { await js(`audio/${v}.js`); IX[v] = new Map(Object.entries(window.ES_AUDIO)); } },
+    async index(v) { if (!IX[v]) { await window.esLoad("ix-" + v); IX[v] = new Map(window.ES_AUDIO.t.map((x, i) => [x, window.ES_AUDIO.g[i].split(" ").map(Number)])); } },
     src(text) { const p = parts(text), ix = IX[variant]; return p.length && ix && p.every((x) => ix.has(x)) ? `es-audio:${variant}:${p.join("•")}` : null; },
     async prepare(src) {
       if (urls[src]) return urls[src];

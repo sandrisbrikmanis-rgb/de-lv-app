@@ -41,7 +41,7 @@
   // skaidrojošās kartītes: K = [id, līmenis, es, formas, piemēri es, salīdzinājums es, tulkojums, skaidrojums, piemēri, salīdzinājums, padoms, svarīgi]
   let K = null, KL = '', find = '';
   const LV = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'], base = {};
-  const js = f => new Promise((ok, no) => { const s = document.createElement('script'); s.src = 'data/' + f + '.js'; s.onload = () => { s.remove(); ok(); }; s.onerror = no; document.head.append(s); });
+  const js = f => window.esLoad ? window.esLoad(f) : new Promise((ok, no) => { const s = document.createElement('script'); s.src = 'data/' + f + '.js'; s.onload = () => { s.remove(); ok(); }; s.onerror = no; document.head.append(s); });
   async function cards() {
     const l = D.l, id = l + D.v; if (KL === id) return;
     if (!window.ES_KART_ES) await js('k-es');
@@ -109,11 +109,7 @@ ${sec('study-section study-important', '❗', S.important, ps(c[9]))}</div></art
   const isK = v => /^(kart|kl|k)$/.test(v[0]);
   const go = async v => { pos[view.join('/')] = body.scrollTop; if (isK(v)) await cards(); if (v[0] === 'kart') find = ''; view = v; show(); };
   let vr = 'es'; try { if (localStorage.getItem('es-kurss-v') === 'mx') vr = 'mx'; } catch (e) {}
-  function load(l) {
-    const s = document.createElement('script'); s.src = 'data/' + l + (vr === 'mx' ? '-mx' : '') + '.js';
-    s.onload = () => { D = window.ES_KURSS; s.remove(); show(); try { localStorage.setItem('es-kurss-l', l); localStorage.setItem('es-kurss-v', vr); } catch (e) {} };
-    document.head.append(s);
-  }
+  const load = l => js(l + (vr === 'mx' ? '-mx' : '')).then(() => { D = window.ES_KURSS; show(); try { localStorage.setItem('es-kurss-l', l); localStorage.setItem('es-kurss-v', vr); } catch (e) {} });
   document.addEventListener('input', e => { if (e.target.id === 'kfind') { find = e.target.value; $('klist').innerHTML = kMenu(); } });
   document.addEventListener('click', e => {
     const b = e.target.closest('[data-go]'); if (b) return go(b.dataset.go.split('/'));
