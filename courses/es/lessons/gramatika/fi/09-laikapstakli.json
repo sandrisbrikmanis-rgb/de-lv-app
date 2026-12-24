@@ -1,0 +1,389 @@
+{
+ "id": "pageWeather",
+ "title": "Sää ja nälkä",
+ "subtitle": "hace frío, llueve, tengo hambre",
+ "intro": "Suomeksi sanotaan ”on kylmä” ja ”minulla on nälkä”. Espanjassa säästä sanotaan *hace* (tekee), mutta nälästä melkein kuten suomessa *tengo* (minulla on).",
+ "sections": [
+  {
+   "title": "Kolme tapaa sanoa se",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "on kylmä",
+       "*hace* + substantiivi: millainen sää on"
+      ],
+      [
+       "*llueve*",
+       "sataa",
+       "yksi sana riittää"
+      ],
+      [
+       "*tengo hambre*",
+       "minulla on nälkä",
+       "*tener* + substantiivi: miltä ihmisestä tuntuu"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy hace frío.",
+       "Tänään on kylmä."
+      ],
+      [
+       "Llueve mucho.",
+       "Sataa kovasti."
+      ],
+      [
+       "Tengo hambre.",
+       "Minulla on nälkä."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el frío",
+       "kylmyys"
+      ],
+      [
+       "el calor",
+       "kuumuus"
+      ],
+      [
+       "el sol",
+       "aurinko"
+      ],
+      [
+       "el viento",
+       "tuuli"
+      ],
+      [
+       "el tiempo",
+       "aika"
+      ],
+      [
+       "la niebla",
+       "sumu"
+      ],
+      [
+       "llover",
+       "sataa (vettä)",
+       "*llueve* — sataa"
+      ],
+      [
+       "nevar",
+       "sataa lunta",
+       "*nieva* — sataa lunta"
+      ],
+      [
+       "el invierno",
+       "talvi"
+      ],
+      [
+       "la nube",
+       "pilvi"
+      ],
+      [
+       "el hambre",
+       "nälkä (feminiini)"
+      ],
+      [
+       "la sed",
+       "jano"
+      ],
+      [
+       "el sueño",
+       "uni, väsymys"
+      ],
+      [
+       "el miedo",
+       "pelko"
+      ],
+      [
+       "la prisa",
+       "kiire"
+      ],
+      [
+       "la razón",
+       "(olla) oikeassa; syy"
+      ],
+      [
+       "frío, fría",
+       "kylmä"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hace* — millainen sää on",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "on kylmä"
+      ],
+      [
+       "*hace calor*",
+       "on kuuma"
+      ],
+      [
+       "*hace sol*",
+       "aurinko paistaa"
+      ],
+      [
+       "*hace viento*",
+       "tuulee"
+      ],
+      [
+       "*hace buen tiempo*",
+       "on hyvä sää"
+      ],
+      [
+       "*hace mal tiempo*",
+       "on huono sää"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Muoto *hace* ei tässä muutu. Sanoista *bueno* ja *malo* jää sanan *tiempo* edellä -o pois: *buen tiempo*, *mal tiempo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué tiempo hace?",
+       "Millainen sää on?"
+      ],
+      [
+       "En verano hace mucho calor.",
+       "Kesällä on hyvin kuuma."
+      ],
+      [
+       "Hoy hace sol, pero también hace viento.",
+       "Tänään aurinko paistaa, mutta myös tuulee."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*llueve*, *nieva*, *hay niebla*",
+   "b": [
+    {
+     "t": "text",
+     "s": "”Sataa vettä” on *llover*, ”sataa lunta” on *nevar*. Säästä käytetään vain yhtä muotoa: *llueve* (sataa vettä), *nieva* (sataa lunta). Sumusta ja pilvistä sanotaan *hay*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llueve y los niños están en casa.",
+       "Sataa, ja lapset ovat kotona."
+      ],
+      [
+       "En enero nieva mucho.",
+       "Tammikuussa sataa paljon lunta."
+      ],
+      [
+       "Hay niebla en el bosque.",
+       "Metsässä on sumua."
+      ],
+      [
+       "Hoy hay muchas nubes.",
+       "Tänään on paljon pilviä."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*tengo hambre* — minulla on nälkä",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*tener hambre*",
+       "olla nälkä"
+      ],
+      [
+       "*tener sed*",
+       "olla jano"
+      ],
+      [
+       "*tener sueño*",
+       "olla uninen, nukuttaa"
+      ],
+      [
+       "*tener frío*",
+       "olla kylmä, palella"
+      ],
+      [
+       "*tener calor*",
+       "olla kuuma"
+      ],
+      [
+       "*tener miedo*",
+       "pelätä"
+      ],
+      [
+       "*tener prisa*",
+       "olla kiire"
+      ],
+      [
+       "*tener razón*",
+       "olla oikeassa"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vain *tener* taipuu: *tengo, tienes, tiene* … Sen jälkeinen sana ei muutu: mies, nainen ja useat ihmiset sanovat samalla tavalla."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños tienen hambre.",
+       "Lapsilla on nälkä."
+      ],
+      [
+       "¿Tienes sed?",
+       "Onko sinulla jano?"
+      ],
+      [
+       "María tiene frío.",
+       "Maríalla on kylmä."
+      ],
+      [
+       "Tenemos prisa.",
+       "Meillä on kiire."
+      ],
+      [
+       "Elena tiene razón.",
+       "Elena on oikeassa."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "”Kovasti” on tässä *mucho* tai *mucha*, ei *muy*, koska *frío*, *hambre*, *sed* ovat substantiiveja. Vertaa suomen ilmaukseen ”kova nälkä”."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mucho*",
+       "*frío, calor, sol, viento, sueño, miedo*"
+      ],
+      [
+       "*mucha*",
+       "*hambre, sed, prisa, razón*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo mucho sueño.",
+       "Minua nukuttaa kovasti."
+      ],
+      [
+       "Pablo tiene mucha sed.",
+       "Pablolla on kova jano."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "Suomen ”kylmä” sanotaan espanjaksi kolmella tavalla. Katso, kenellä on kylmä tai mikä on kylmää:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En la montaña hace frío.",
+       "Vuorilla on kylmä. (sää)"
+      ],
+      [
+       "Tengo frío.",
+       "Minulla on kylmä. (ihminen tuntee kylmää)"
+      ],
+      [
+       "La sopa está fría.",
+       "Keitto on kylmää. (asia)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Soy frío* ei tarkoita ”minulla on kylmä”: niin sanotaan ihmisestä, joka on viileä muita kohtaan."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Tänään on kuuma.",
+       "Hoy hace calor."
+      ],
+      [
+       "Talvella on hyvin kylmä.",
+       "En invierno hace mucho frío."
+      ],
+      [
+       "Sataa ja tuulee.",
+       "Llueve y hace viento."
+      ],
+      [
+       "Minulla on kova nälkä.",
+       "Tengo mucha hambre."
+      ],
+      [
+       "Onko teillä kiire? (ystäville)",
+       "¿Tenéis prisa?"
+      ],
+      [
+       "Isoisää nukuttaa.",
+       "El abuelo tiene sueño."
+      ],
+      [
+       "Olet oikeassa.",
+       "Tienes razón."
+      ],
+      [
+       "Vesi on kylmää.",
+       "El agua está fría."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 20 jälkeen"
+}

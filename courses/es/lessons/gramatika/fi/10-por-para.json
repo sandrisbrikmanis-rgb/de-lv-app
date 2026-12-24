@@ -1,0 +1,278 @@
+{
+ "id": "pagePorPara",
+ "title": "Por ja para",
+ "subtitle": "por ti, para ti",
+ "intro": "*para* kertoo, kenelle tai mihin tarkoitukseen jokin on. *por* kertoo syyn, hinnan tai reitin.",
+ "sections": [
+  {
+   "title": "Tärkein ero",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*para*",
+       "kenelle? mihin tarkoitukseen?",
+       "tarkoitus, saaja, määräaika"
+      ],
+      [
+       "*por*",
+       "miksi? mihin hintaan? mitä kautta?",
+       "syy, hinta, reitti"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El regalo es para Ana.",
+       "Lahja on Analle."
+      ],
+      [
+       "Lo hago por Ana.",
+       "Teen sen Anan vuoksi."
+      ],
+      [
+       "Paseamos por el bosque.",
+       "Kävelemme metsässä."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el regalo",
+       "lahja"
+      ],
+      [
+       "pasear",
+       "kävellä, olla kävelyllä"
+      ],
+      [
+       "el español",
+       "espanjan kieli"
+      ],
+      [
+       "la tarea",
+       "tehtävä, läksy"
+      ],
+      [
+       "la lluvia",
+       "sade"
+      ],
+      [
+       "la ayuda",
+       "apu"
+      ],
+      [
+       "el euro",
+       "euro"
+      ],
+      [
+       "el teléfono",
+       "puhelin"
+      ],
+      [
+       "mi",
+       "minun"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* — kenelle ja mihin tarkoitukseen",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Compro flores para mi madre.",
+       "Ostan kukkia äidilleni. (saaja)"
+      ],
+      [
+       "Ana estudia español para trabajar en España.",
+       "Ana opiskelee espanjaa tehdäkseen työtä Espanjassa. (tarkoitus)"
+      ],
+      [
+       "El vaso es para el agua.",
+       "Lasi on vettä varten. (mihin se on tarkoitettu)"
+      ],
+      [
+       "La tarea es para el lunes.",
+       "Tehtävä on maanantaiksi. (määräaika)"
+      ],
+      [
+       "Para mí, es el mejor libro.",
+       "Minun mielestäni se on paras kirja. (mielipide)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jos sama ihminen tekee molemmat asiat, sanan *para* jälkeen verbi on perusmuodossa: *para trabajar* — tehdäkseen työtä."
+    }
+   ]
+  },
+  {
+   "title": "*por* — syy, hinta, reitti",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salimos por la lluvia.",
+       "Emme mene ulos sateen vuoksi. (syy)"
+      ],
+      [
+       "Gracias por la ayuda.",
+       "Kiitos avusta. (mistä kiitetään)"
+      ],
+      [
+       "Compro el libro por diez euros.",
+       "Ostan kirjan kymmenellä eurolla. (hinta)"
+      ],
+      [
+       "El gato entra por la ventana.",
+       "Kissa tulee sisään ikkunasta. (reitti)"
+      ],
+      [
+       "Hablo con la abuela por teléfono.",
+       "Puhun isoäidin kanssa puhelimessa. (viestintätapa)"
+      ],
+      [
+       "Luis está enfermo y hoy trabajo por él.",
+       "Luis on sairas, ja tänään teen työtä hänen sijastaan. (kenen sijasta)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Valmiita ilmauksia, joissa on *por*:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "por eso",
+       "siksi"
+      ],
+      [
+       "por favor",
+       "ole hyvä, olkaa hyvä (pyynnössä)"
+      ],
+      [
+       "por ejemplo",
+       "esimerkiksi"
+      ],
+      [
+       "por fin",
+       "vihdoin"
+      ],
+      [
+       "por la mañana",
+       "aamulla"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Yksi sana muuttaa merkityksen",
+   "b": [
+    {
+     "t": "text",
+     "s": "Näissä pareissa vain *por* ja *para* vaihtuvat, mutta merkitys on eri."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué estudias?",
+       "Miksi opiskelet? (syy)"
+      ],
+      [
+       "¿Para qué estudias?",
+       "Mitä varten opiskelet?"
+      ],
+      [
+       "Lo hago por ti.",
+       "Teen sen sinun vuoksesi."
+      ],
+      [
+       "Lo hago para ti.",
+       "Teen sen sinulle. (sinä saat sen)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "”Kiitos avusta” sanotaan sanalla *por*, mutta suomen pääte -sta/-stä ei aina ole sama prepositio. Kun puhutaan jostakin aiheesta, sanotaan *hablar de*: *Hablamos de la casa.* — Puhumme talosta."
+    },
+    {
+     "t": "text",
+     "s": "”Tehdäkseen työtä” on *para trabajar*, ei *por trabajar*."
+    },
+    {
+     "t": "text",
+     "s": "*porque* (koska) kirjoitetaan yhteen, mutta kysymys *¿por qué?* (miksi?) kahtena sanana ja painomerkin kanssa."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kirje on isoisälle. (hän saa sen)",
+       "La carta es para el abuelo."
+      ],
+      [
+       "Ostan omenoita kahdella eurolla.",
+       "Compro manzanas por dos euros."
+      ],
+      [
+       "Kiitos kirjasta.",
+       "Gracias por el libro."
+      ],
+      [
+       "Koira menee ulos ovesta.",
+       "El perro sale por la puerta."
+      ],
+      [
+       "Luis tekee työtä ostaakseen auton.",
+       "Luis trabaja para comprar un coche."
+      ],
+      [
+       "Teen sen lasten vuoksi.",
+       "Lo hago por los niños."
+      ],
+      [
+       "Olen sairas, siksi en tee tänään työtä. (mies puhuu)",
+       "Estoy enfermo, por eso hoy no trabajo."
+      ],
+      [
+       "Tämä reppu on sinulle.",
+       "Esta mochila es para ti."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 21 jälkeen"
+}

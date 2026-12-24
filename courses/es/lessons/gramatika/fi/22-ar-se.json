@@ -1,0 +1,381 @@
+{
+ "id": "pageReflexive",
+ "title": "Verbi sanan ”se” kanssa ja ilman",
+ "subtitle": "levantar — levantarse, ir — irse",
+ "intro": "Suomessa sanotaan ”herättää” ja ”herätä”: verbin loppuosa vaihtuu. Espanjassa lisätään pieni sana, ja joskus myös merkitys muuttuu.",
+ "sections": [
+  {
+   "title": "Toiselle vai itselle?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ilman sanaa *se* tekijä tekee jotakin toiselle ihmiselle tai asialle. Sanan *se* kanssa se tapahtuu hänelle itselleen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Levanto la silla.",
+       "Nostan tuolin."
+      ],
+      [
+       "Me levanto.",
+       "Nousen ylös."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pikkusana vaihtuu persoonan mukaan: *me, te, se, nos, os, se* (oppitunti 8). Sanakirjassa on *levantarse*, mutta lauseessa sanotaan *me levanto, te levantas*."
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "despertar → *despierto*",
+       "herättää"
+      ],
+      [
+       "acostar → *acuesto*",
+       "panna nukkumaan"
+      ],
+      [
+       "lavar",
+       "pestä"
+      ],
+      [
+       "vestir → *visto*",
+       "pukea"
+      ],
+      [
+       "dormir → *duermo*",
+       "nukkua"
+      ],
+      [
+       "parecer",
+       "näyttää joltakin"
+      ],
+      [
+       "el café",
+       "kahvila (myös kahvi)"
+      ],
+      [
+       "cansado, cansada",
+       "väsynyt"
+      ],
+      [
+       "temprano",
+       "aikaisin"
+      ],
+      [
+       "tarde",
+       "myöhään, myöhä"
+      ],
+      [
+       "siempre",
+       "aina"
+      ],
+      [
+       "su",
+       "hänen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nostaa — nousta",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*levantar* — *levantarse*",
+       "nostaa — nousta ylös"
+      ],
+      [
+       "*sentar* — *sentarse*",
+       "panna istumaan — istuutua"
+      ],
+      [
+       "*despertar* — *despertarse*",
+       "herättää — herätä"
+      ],
+      [
+       "*acostar* — *acostarse*",
+       "panna nukkumaan — mennä nukkumaan"
+      ],
+      [
+       "*lavar* — *lavarse*",
+       "pestä — peseytyä"
+      ],
+      [
+       "*vestir* — *vestirse*",
+       "pukea — pukeutua"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre despierta a los niños.",
+       "Äiti herättää lapset."
+      ],
+      [
+       "Los niños se despiertan.",
+       "Lapset heräävät."
+      ],
+      [
+       "Acostamos a la niña.",
+       "Panemme tytön nukkumaan."
+      ],
+      [
+       "Nos acostamos tarde.",
+       "Menemme nukkumaan myöhään."
+      ],
+      [
+       "Lavo el coche.",
+       "Pesen auton."
+      ],
+      [
+       "Me lavo las manos.",
+       "Pesen kädet."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sanan *se* kanssa voi sanoa myös, että asialle tapahtuu jotakin ikään kuin itsestään:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana abre la puerta.",
+       "Ana avaa oven."
+      ],
+      [
+       "La puerta se abre.",
+       "Ovi avautuu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Eri merkitys",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nämä parit on parasta opetella yksi kerrallaan: sanan *se* kanssa merkitys on eri."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*llamar* — *llamarse*",
+       "kutsua, soittaa — olla nimeltään"
+      ],
+      [
+       "*ir* — *irse*",
+       "mennä — lähteä pois"
+      ],
+      [
+       "*dormir* — *dormirse*",
+       "nukkua — nukahtaa"
+      ],
+      [
+       "*poner* — *ponerse*",
+       "panna — panna päälleen, pukea ylleen"
+      ],
+      [
+       "*quedar con* — *quedarse*",
+       "sopia tapaaminen jonkun kanssa — jäädä"
+      ],
+      [
+       "*parecer* — *parecerse a*",
+       "näyttää joltakin — muistuttaa jotakuta"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*irse*",
+      "*dormirse*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "me voy",
+       "me duermo"
+      ],
+      [
+       "tú",
+       "te vas",
+       "te duermes"
+      ],
+      [
+       "él / ella",
+       "se va",
+       "se duerme"
+      ],
+      [
+       "nosotros",
+       "nos vamos",
+       "nos dormimos"
+      ],
+      [
+       "vosotros",
+       "os vais",
+       "os dormís"
+      ],
+      [
+       "ellos / ellas",
+       "se van",
+       "se duermen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llamo a mi hermana.",
+       "Soitan sisarelleni."
+      ],
+      [
+       "Mi hermana se llama Elena.",
+       "Sisareni nimi on Elena."
+      ],
+      [
+       "Voy a la escuela.",
+       "Menen kouluun."
+      ],
+      [
+       "Ya es tarde, me voy.",
+       "On jo myöhä, lähden pois."
+      ],
+      [
+       "El abuelo duerme.",
+       "Isoisä nukkuu."
+      ],
+      [
+       "El abuelo se duerme en el sofá.",
+       "Isoisä nukahtaa sohvalle."
+      ],
+      [
+       "Pongo el gorro en la mesa.",
+       "Panen lakin pöydälle."
+      ],
+      [
+       "Me pongo el gorro.",
+       "Panen lakin päähäni."
+      ],
+      [
+       "Hoy quedo con Pablo en el café.",
+       "Tänään tapaan Pablon kahvilassa."
+      ],
+      [
+       "Hoy me quedo en casa.",
+       "Tänään jään kotiin."
+      ],
+      [
+       "Luis parece cansado.",
+       "Luis näyttää väsyneeltä."
+      ],
+      [
+       "Luis se parece a su padre.",
+       "Luis on isänsä näköinen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*comer* ja *comerse*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Verbien *comer* ja *beber* kanssa pikkusana *se* näyttää, että syödään tai juodaan kaikki. Sitä käytetään, kun sanotaan, mitä tai kuinka paljon. Suomessa saman eron tekee usein sijamuoto: ”syö leipää” — ”syö leivän”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo come pan.",
+       "Pablo syö leipää."
+      ],
+      [
+       "Pablo se come todo el pan.",
+       "Pablo syö koko leivän."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "Suomen verbistä ei aina näe, tarvitaanko *se*. Ilman sanaa *se* ovat *jugar* (leikkiä), *estudiar* (opiskella), *volver* (palata). Sanan *se* kanssa taas ovat *quedarse* (jäädä) ja *dormirse* (nukahtaa). Opettele ne sellaisinaan."
+    },
+    {
+     "t": "text",
+     "s": "Myös perusmuodossa pikkusana vaihtuu persoonan mukaan: *Quiero irme.* — Haluan lähteä pois. *Tienes que levantarte.* — Sinun täytyy nousta ylös."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Herään aikaisin.",
+       "Me despierto temprano."
+      ],
+      [
+       "Isä herättää Elenan.",
+       "El padre despierta a Elena."
+      ],
+      [
+       "Mikä sinun nimesi on? (käytä verbiä, ei sanaa ”nimi”)",
+       "¿Cómo te llamas?"
+      ],
+      [
+       "Lähdemme pois.",
+       "Nos vamos."
+      ],
+      [
+       "Lapsi nukahtaa.",
+       "El niño se duerme."
+      ],
+      [
+       "Jäätkö tänään kotiin?",
+       "¿Te quedas hoy en casa?"
+      ],
+      [
+       "Ana pesee koiran.",
+       "Ana lava al perro."
+      ],
+      [
+       "Hän istuutuu aina ikkunan ääreen.",
+       "Siempre se sienta junto a la ventana."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 21 jälkeen"
+}

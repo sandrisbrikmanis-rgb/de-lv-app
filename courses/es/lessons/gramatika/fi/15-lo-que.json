@@ -1,0 +1,267 @@
+{
+ "id": "pageLoQue",
+ "title": "Se, mikä… / se, mitä…",
+ "subtitle": "que, lo que, quien",
+ "intro": "Näillä sanoilla lauseeseen lisätään vielä yksi osa: kirja, jota luen; se, mitä sanot; ystävä, jonka kanssa puhun.",
+ "sections": [
+  {
+   "title": "Lyhyesti",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*que*",
+       "joka, jota, jonka",
+       "substantiivin jäljessä: *el libro que…*"
+      ],
+      [
+       "*lo que*",
+       "se, mikä; se, mitä",
+       "kun substantiivia ei ole"
+      ],
+      [
+       "*con quien*, *a quien*",
+       "jonka kanssa, jolle",
+       "ihmisestä, preposition jälkeen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El libro que leo es largo.",
+       "Kirja, jota luen, on pitkä."
+      ],
+      [
+       "Lo que dices es interesante.",
+       "Se, mitä sanot, on kiinnostavaa."
+      ],
+      [
+       "La niña con quien juego es mi prima.",
+       "Tyttö, jonka kanssa leikin, on serkkuni."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "interesante",
+       "kiinnostava"
+      ],
+      [
+       "la verdad",
+       "totuus"
+      ],
+      [
+       "entender",
+       "ymmärtää"
+      ],
+      [
+       "no entiendo",
+       "en ymmärrä"
+      ],
+      [
+       "todo",
+       "kaikki"
+      ],
+      [
+       "la película",
+       "elokuva"
+      ],
+      [
+       "la ropa",
+       "vaatteet"
+      ],
+      [
+       "necesitar",
+       "tarvita"
+      ],
+      [
+       "necesito",
+       "tarvitsen"
+      ],
+      [
+       "oír (oigo)",
+       "kuulla (minä kuulen)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*que* — joka, jota, jonka",
+   "b": [
+    {
+     "t": "text",
+     "s": "Suomen ”joka” taipuu (jota, jonka, jotka), mutta *que* ei muutu koskaan: se sopii maskuliiniin ja feminiiniin, yksikköön ja monikkoon, ihmisiin ja asioihin."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña que canta es mi hermana.",
+       "Tyttö, joka laulaa, on sisareni."
+      ],
+      [
+       "El hombre que vive aquí es carpintero.",
+       "Mies, joka asuu täällä, on puuseppä."
+      ],
+      [
+       "Las manzanas que están en la cesta son rojas.",
+       "Omenat, jotka ovat korissa, ovat punaisia."
+      ],
+      [
+       "La película que vemos es muy larga.",
+       "Elokuva, jota katsomme, on hyvin pitkä."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*que* tarkoittaa myös ”että”: *Ana dice que está enferma.* — Ana sanoo, että hän on sairas."
+    }
+   ]
+  },
+  {
+   "title": "*lo que* — se, mikä; se, mitä",
+   "b": [
+    {
+     "t": "text",
+     "s": "*lo que* on käytössä, kun asiaa ei mainita nimeltä. Suomessa sana ”se” jää joskus pois (”en ymmärrä, mitä sanot”), mutta espanjassa *lo* pysyy."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No entiendo lo que dices.",
+       "En ymmärrä, mitä sanot."
+      ],
+      [
+       "Lo que hay en la cesta es para ti.",
+       "Se, mitä korissa on, on sinulle."
+      ],
+      [
+       "Esto es lo que necesito.",
+       "Tämä on se, mitä tarvitsen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*todo lo que* — kaikki, mikä; kaikki, mitä. *lo que más me gusta* — se, mistä pidän eniten."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Todo lo que dice Pablo es verdad.",
+       "Kaikki, mitä Pablo sanoo, on totta."
+      ],
+      [
+       "Lo que más me gusta es cantar.",
+       "Eniten pidän laulamisesta."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kirjoituksissa voi nähdä myös ilmauksen *aquello que*. Merkitys on sama, mutta sävy on juhlallisempi."
+    }
+   ]
+  },
+  {
+   "title": "*con quien* — jonka kanssa",
+   "b": [
+    {
+     "t": "text",
+     "s": "Preposition (*con*, *a*, *para*, *de*) jälkeen ihmisestä voi sanoa *quien* ja useista ihmisistä *quienes*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El hombre con quien hablo es el profesor.",
+       "Mies, jonka kanssa puhun, on opettaja."
+      ],
+      [
+       "La señora a quien ayudo es mi tía.",
+       "Rouva, jota autan, on tätini."
+      ],
+      [
+       "Los amigos con quienes juego viven en esta calle.",
+       "Ystävät, joiden kanssa leikin, asuvat tällä kadulla."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Puheessa sanotaan usein myös *con el que*, *con la que*: *el hombre con el que hablo*. Niin sanotaan myös asioista, joihin *quien* ei sovi: *la pala con la que cavo* — lapio, jolla kaivan."
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ilman prepositiota ihmisestä sanotaan *que*, ei *quien*: *el hombre que habla* — mies, joka puhuu."
+    },
+    {
+     "t": "text",
+     "s": "Suomessa sanan ”joka” edellä on pilkku. Espanjassa pilkkua ei ole, jos tämä osa kertoo, kenestä ihmisestä tai mistä asiasta tarkalleen puhutaan: *El libro que leo es largo.*"
+    },
+    {
+     "t": "text",
+     "s": "Kysymyksessä on painomerkki: *¿Qué lees?* — Mitä sinä luet? Kun yhdistetään lauseen osia, painomerkkiä ei ole: *el libro que lees* — kirja, jota luet."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Poika, joka juoksee, on veljeni.",
+       "El niño que corre es mi hermano."
+      ],
+      [
+       "Leipä, jonka isoäiti ostaa, on hyvää.",
+       "El pan que compra la abuela está bueno."
+      ],
+      [
+       "Se, mitä teet, on oikein hyvää.",
+       "Lo que haces está muy bien."
+      ],
+      [
+       "En kuule, mitä opettaja sanoo.",
+       "No oigo lo que dice el profesor."
+      ],
+      [
+       "Kaikki, mitä kaapissa on, on vanhaa.",
+       "Todo lo que hay en el armario es viejo."
+      ],
+      [
+       "Ystävä, jonka kanssa puhun, on Ana.",
+       "La amiga con quien hablo es Ana."
+      ],
+      [
+       "Vaatteet, jotka ovat tuolilla, ovat likaisia.",
+       "La ropa que está en la silla está sucia."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 21 jälkeen"
+}

@@ -1,0 +1,385 @@
+{
+ "id": "pageDoubt",
+ "title": "Epäily, toiveet, tunteet, ”vaikka”",
+ "subtitle": "dudo que venga, ojalá venga, aunque llueva",
+ "intro": "Kun epäilet, toivot jotakin tai kerrot, miltä sinusta tuntuu, espanjan verbi muuttaa usein muotoaan.",
+ "sections": [
+  {
+   "title": "Tosiasia vai ei?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jos sanot jotakin tosiasiana, käytä tavallista muotoa: *viene*. Jos epäilet, toivot tai kerrot, miltä asia sinusta tuntuu, käytä subjunktiivia (*subjuntivo*): *venga*. Miten se muodostetaan, opetetaan sivulla ”Haluan, että sinä…”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que Pablo viene hoy.",
+       "Uskon, että Pablo tulee tänään."
+      ],
+      [
+       "No creo que Pablo venga hoy.",
+       "En usko, että Pablo tulee tänään."
+      ],
+      [
+       "Siento que Pablo no venga hoy.",
+       "Harmi, että Pablo ei tule tänään."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*venga* voi tarkoittaa sekä ”tulee nyt” että ”tulee myöhemmin”. Suomen ”tulee” sopii samoin molempiin, joten myös tulevasta ajasta sanotaan *venga*."
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dudar",
+       "epäillä"
+      ],
+      [
+       "creer",
+       "uskoa, luulla"
+      ],
+      [
+       "sentir → *siento*",
+       "tuntea; olla pahoillaan"
+      ],
+      [
+       "alegrarse de",
+       "iloita jostakin"
+      ],
+      [
+       "tener miedo de",
+       "pelätä jotakin"
+      ],
+      [
+       "seguro, segura",
+       "varma"
+      ],
+      [
+       "es verdad",
+       "se on totta"
+      ],
+      [
+       "posible",
+       "mahdollinen"
+      ],
+      [
+       "quizás, tal vez",
+       "ehkä"
+      ],
+      [
+       "a lo mejor",
+       "ehkä, kenties"
+      ],
+      [
+       "ojalá",
+       "kunpa, toivottavasti"
+      ],
+      [
+       "aunque",
+       "vaikka (on tai olisi)"
+      ],
+      [
+       "llover → *llueve*, *llueva*",
+       "sataa (vettä)"
+      ],
+      [
+       "hace buen tiempo",
+       "on hyvä sää"
+      ],
+      [
+       "mañana",
+       "huomenna"
+      ],
+      [
+       "la tienda",
+       "kauppa"
+      ],
+      [
+       "cansado, cansada",
+       "väsynyt"
+      ],
+      [
+       "siempre",
+       "aina"
+      ],
+      [
+       "abierto, abierta",
+       "auki, avoin"
+      ],
+      [
+       "su",
+       "hänen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Epäily: *dudo que*, *no creo que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dudo que*",
+       "epäilen, onko"
+      ],
+      [
+       "*no creo que*",
+       "en usko, että"
+      ],
+      [
+       "*es posible que*",
+       "on mahdollista, että"
+      ],
+      [
+       "*no es verdad que*",
+       "ei ole totta, että"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Dudo que la tienda esté abierta.",
+       "Epäilen, onko kauppa auki."
+      ],
+      [
+       "No creo que llueva mañana.",
+       "En usko, että huomenna sataa."
+      ],
+      [
+       "Es posible que el abuelo esté enfermo.",
+       "On mahdollista, että isoisä on sairas."
+      ],
+      [
+       "No es verdad que Ana viva en Sevilla.",
+       "Ei ole totta, että Ana asuu Sevillassa."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jos olet varma, muoto pysyy tavallisena. Niin on ilmausten *creo que*, *es verdad que*, *estoy seguro de que* jälkeen:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que el abuelo está enfermo.",
+       "Uskon, että isoisä on sairas."
+      ],
+      [
+       "Estoy seguro de que Ana vive en Madrid.",
+       "Olen varma, että Ana asuu Madridissa. (nainen sanoo *segura*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sanojen *quizás* ja *tal vez* jälkeen sopivat molemmat muodot; subjunktiivi kuulostaa hiukan epävarmemmalta. Ilmauksen *a lo mejor* jälkeen käytetään tavallista muotoa."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quizás venga Elena.",
+       "Ehkä Elena tulee."
+      ],
+      [
+       "A lo mejor viene Elena.",
+       "Ehkä Elena tulee."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Toiveet: *ojalá*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*ojalá* tarkoittaa ”kunpa” tai ”toivottavasti”. Sen jälkeen käytetään subjunktiivia. Sanan *que* voi lisätä tai jättää pois: *ojalá venga* ja *ojalá que venga* tarkoittavat samaa."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga buen tiempo mañana!",
+       "Kunpa huomenna olisi hyvä sää!"
+      ],
+      [
+       "¡Ojalá encuentres la llave!",
+       "Kunpa löytäisit avaimen!"
+      ],
+      [
+       "Ojalá la abuela esté mejor.",
+       "Toivottavasti isoäiti voi paremmin."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tunteet: *siento que*, *me alegro de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tässä subjunktiivia käytetään myös siitä, mikä todella tapahtuu. Tärkeintä ei ole itse tosiasia vaan se, miltä se sinusta tuntuu."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siento que*",
+       "harmi, että; olen pahoillani, että"
+      ],
+      [
+       "*me alegro de que*",
+       "olen iloinen, että"
+      ],
+      [
+       "*me gusta que*",
+       "pidän siitä, että"
+      ],
+      [
+       "*tengo miedo de que*",
+       "pelkään, että"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Siento que estés enfermo.",
+       "Harmi, että olet sairas."
+      ],
+      [
+       "Me alegro de que estéis aquí.",
+       "Olen iloinen, että olette täällä."
+      ],
+      [
+       "Me gusta que me escribas cartas.",
+       "Pidän siitä, että kirjoitat minulle kirjeitä."
+      ],
+      [
+       "Tengo miedo de que el perro salga a la calle.",
+       "Pelkään, että koira menee kadulle."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jos molemmissa osissa on sama ihminen, yleensä riittää perusmuoto ilman sanaa *que*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me alegro de estar aquí.",
+       "Olen iloinen, että olen täällä."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*aunque*: ”vaikka on” ja ”vaikka olisi”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tavallisen muodon kanssa *aunque* on ”vaikka jokin on niin”: se on tosiasia. Subjunktiivin kanssa se on yleensä ”vaikka jokin olisi niin”: emme tiedä, onko niin nyt tai myöhemmin. Suomessa eron näyttää verbi: ”vaikka sataa” — ”vaikka sataisi”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque llueve, voy a la playa.",
+       "Vaikka sataa, menen uimarannalle."
+      ],
+      [
+       "Aunque mañana llueva, voy a la playa.",
+       "Vaikka huomenna sataisi, menen uimarannalle."
+      ],
+      [
+       "Aunque está cansado, Luis trabaja.",
+       "Vaikka Luis on väsynyt, hän tekee työtä."
+      ],
+      [
+       "Aunque esté cansado, Luis siempre ayuda a su madre.",
+       "Vaikka Luis olisi väsynyt, hän auttaa aina äitiään."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "Suomessa ”uskon, että hän tulee” ja ”en usko, että hän tulee” loppuvat samaan muotoon. Espanjassa muoto vaihtuu: *creo que viene*, mutta *no creo que venga*."
+    },
+    {
+     "t": "text",
+     "s": "*siento que* voi tarkoittaa myös ”tunnen, että”. Silloin käytetään tavallista muotoa: *Siento que estás cansado.* — Tunnen, että olet väsynyt. Muodon *estés* kanssa se olisi ”harmi, että olet väsynyt”."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Epäilen, onko Pablo kotona.",
+       "Dudo que Pablo esté en casa."
+      ],
+      [
+       "En usko, että se on totta.",
+       "No creo que sea verdad."
+      ],
+      [
+       "Uskon, että se on totta.",
+       "Creo que es verdad."
+      ],
+      [
+       "Kunpa huomenna ei sataisi!",
+       "¡Ojalá no llueva mañana!"
+      ],
+      [
+       "Harmi, että et voi tulla.",
+       "Siento que no puedas venir."
+      ],
+      [
+       "Olen iloinen, että sinulla on kaikki hyvin.",
+       "Me alegro de que estés bien."
+      ],
+      [
+       "On mahdollista, että María tekee tänään työtä.",
+       "Es posible que María trabaje hoy."
+      ],
+      [
+       "Vaikka sataisi, menemme metsään. (menemme: preesens)",
+       "Aunque llueva, vamos al bosque."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan sivun ”Haluan, että sinä…” jälkeen"
+}

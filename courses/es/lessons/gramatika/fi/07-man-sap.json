@@ -1,0 +1,354 @@
+{
+ "id": "pageLikeGustar",
+ "title": "Minuun sattuu, minua kiinnostaa",
+ "subtitle": "me duele, me interesa",
+ "intro": "Tunnet jo verbin *gustar*: *me gusta la sopa* — keitto maistuu minulle. Aivan samoin käytetään monia muitakin tarpeellisia verbejä.",
+ "sections": [
+  {
+   "title": "Samoin kuin *me gusta*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Suomeksi sanotaan ”päätäni särkee”. Espanjassa pää on lauseen subjekti, ja verbin edellä oleva pikkusana kertoo, kenen pää se on: *me duele la cabeza*. Verbi mukautuu siihen, mihin sattuu tai mikä kiinnostaa, ei ihmiseen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me duele la cabeza.",
+       "Päätäni särkee."
+      ],
+      [
+       "Me duelen los pies.",
+       "Jalkateriäni särkee."
+      ],
+      [
+       "¿Te interesa este libro?",
+       "Kiinnostaako tämä kirja sinua?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doler (duele, duelen)",
+       "särkeä, sattua"
+      ],
+      [
+       "interesar",
+       "kiinnostaa"
+      ],
+      [
+       "encantar",
+       "pitää kovasti jostakin"
+      ],
+      [
+       "importar",
+       "olla tärkeää, kiinnostaa"
+      ],
+      [
+       "parecer (parece, parecen)",
+       "vaikuttaa joltakin, tuntua joltakin"
+      ],
+      [
+       "faltar",
+       "puuttua"
+      ],
+      [
+       "quedar bien",
+       "sopia, pukea (jotakuta)"
+      ],
+      [
+       "quedar grande, pequeño",
+       "olla liian suuri, liian pieni"
+      ],
+      [
+       "la barriga",
+       "vatsa"
+      ],
+      [
+       "el deporte",
+       "urheilu"
+      ],
+      [
+       "la música",
+       "musiikki"
+      ],
+      [
+       "la película",
+       "elokuva"
+      ],
+      [
+       "la idea",
+       "idea, ajatus"
+      ],
+      [
+       "el dinero",
+       "raha"
+      ],
+      [
+       "el vestido",
+       "mekko"
+      ],
+      [
+       "la camisa",
+       "paita"
+      ],
+      [
+       "los pantalones",
+       "housut"
+      ],
+      [
+       "los zapatos",
+       "kengät"
+      ],
+      [
+       "el vino",
+       "viini"
+      ],
+      [
+       "aburrido, aburrida",
+       "tylsä, ikävystyttävä"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Miten se muodostetaan?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "kenelle?",
+      "yksi asia",
+      "useita asioita"
+     ],
+     "rows": [
+      [
+       "a mí",
+       "me",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ti",
+       "te",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a él / a ella",
+       "le",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a nosotros",
+       "nos",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a vosotros",
+       "os",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ellos / a ellas",
+       "les",
+       "duele",
+       "duelen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*me, te, le* … on pakollinen, mutta *a mí, a ti* … lisätään vain, kun halutaan korostaa tai verrata. Jos ihminen mainitaan nimeltä, hänen edelleen tulee *a*, ja *le* tai *les* jää yleensä lauseeseen. *le* ja *les* ovat myös kohteliaita muotoja: *¿Le duele la cabeza?* — Särkeekö Teidän päätänne?"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A Pablo le duele la pierna.",
+       "Pablon jalkaa särkee."
+      ],
+      [
+       "A los niños les encanta la música.",
+       "Lapset pitävät kovasti musiikista."
+      ],
+      [
+       "A mí me interesa el deporte, pero a ella no.",
+       "Minua kiinnostaa urheilu, mutta häntä ei. (nainen)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* on sanojen *me, te, le* edellä: *No me duele nada.* — Minuun ei satu mihinkään."
+    }
+   ]
+  },
+  {
+   "title": "Kiinnostaa, miellyttää, puuttuu, tuntuu",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me interesa*",
+       "minua kiinnostaa"
+      ],
+      [
+       "*me encanta*",
+       "pidän kovasti"
+      ],
+      [
+       "*me importa*",
+       "minulle on tärkeää, välitän"
+      ],
+      [
+       "*me parece*",
+       "minusta tuntuu, minusta on"
+      ],
+      [
+       "*me falta*",
+       "minulta puuttuu"
+      ],
+      [
+       "*me da igual*",
+       "minulle on aivan sama"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me encanta cantar.",
+       "Pidän kovasti laulamisesta."
+      ],
+      [
+       "Nos falta dinero.",
+       "Meiltä puuttuu rahaa."
+      ],
+      [
+       "La película me parece aburrida.",
+       "Elokuva on minusta tylsä."
+      ],
+      [
+       "¿Vino o agua? — Me da igual.",
+       "Viiniä vai vettä? — Minulle on aivan sama."
+      ],
+      [
+       "Me parece que Ana está enferma.",
+       "Minusta tuntuu, että Ana on sairas."
+      ],
+      [
+       "No me importa el dinero.",
+       "Raha ei ole minulle tärkeää."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jos perässä on verbin perusmuoto, käytetään yksikköä: *me encanta cantar*. Verbiin *encantar* ei lisätä sanaa *mucho*, koska se tarkoittaa jo ”pitää kovasti”."
+    }
+   ]
+  },
+  {
+   "title": "Sopii, liian suuri, liian pieni",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vaatteista ja kengistä sanotaan *me queda, me quedan*. Adjektiivi mukautuu vaatteeseen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Este vestido te queda muy bien.",
+       "Tämä mekko sopii sinulle oikein hyvin."
+      ],
+      [
+       "Los zapatos me quedan pequeños.",
+       "Kengät ovat minulle liian pienet."
+      ],
+      [
+       "La camisa le queda grande.",
+       "Paita on hänelle liian suuri."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "Suomessa sijamuoto vaihtelee: ”minua kiinnostaa”, ”minulta puuttuu”, ”minusta tuntuu”. Espanjassa on aina sama sarja: *me, te, le, nos, os, les*. Siksi ”häntä kiinnostaa” on *le interesa*, ei *lo interesa*."
+    },
+    {
+     "t": "text",
+     "s": "Ruumiinosien kanssa käytetään artikkelia: *me duele la cabeza*, ei *me duele mi cabeza*. Sana *me* näyttää jo, kenen pää on kipeä."
+    },
+    {
+     "t": "text",
+     "s": "”Minua myös” on tällaisissa lauseissa *a mí también* ja ”ei minuakaan” on *a mí tampoco*."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vatsaani särkee.",
+       "Me duele la barriga."
+      ],
+      [
+       "Särkeekö käsiäsi?",
+       "¿Te duelen las manos?"
+      ],
+      [
+       "Isoisän selkää särkee.",
+       "Al abuelo le duele la espalda."
+      ],
+      [
+       "Meitä kiinnostaa tämä kaupunki.",
+       "Nos interesa esta ciudad."
+      ],
+      [
+       "María pitää kovasti kukista.",
+       "A María le encantan las flores."
+      ],
+      [
+       "Se on minusta hyvä idea.",
+       "Me parece una buena idea."
+      ],
+      [
+       "Minulta puuttuu kaksi kirjaa.",
+       "Me faltan dos libros."
+      ],
+      [
+       "Housut ovat minulle liian suuret.",
+       "Los pantalones me quedan grandes."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 19 jälkeen"
+}

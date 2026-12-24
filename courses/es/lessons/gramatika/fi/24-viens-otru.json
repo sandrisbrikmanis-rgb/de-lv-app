@@ -1,0 +1,267 @@
+{
+ "id": "pageEachOther",
+ "title": "Toisiaan; tekijää ei mainita",
+ "subtitle": "se abrazan, se vende, se habla",
+ "intro": "Pieni sana ”se” voi tarkoittaa myös ”toisiaan”. Sen avulla voi myös kertoa, mitä tehdään, mainitsematta tekijää.",
+ "sections": [
+  {
+   "title": "Vielä kaksi sanan *se* merkitystä",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jos tekijöitä on useita, *se* voi tarkoittaa ”toisiaan”. Jos tekijää ei mainita lainkaan, *se* näyttää, että sen tekee joku, jota emme mainitse, tai ihmiset yleensä."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana y Luis se abrazan.",
+       "Ana ja Luis halaavat toisiaan."
+      ],
+      [
+       "Aquí se vende pan.",
+       "Täällä myydään leipää."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "abrazar",
+       "halata"
+      ],
+      [
+       "besar",
+       "suudella"
+      ],
+      [
+       "conocer → *conozco*",
+       "tuntea (joku)"
+      ],
+      [
+       "mirar",
+       "katsoa"
+      ],
+      [
+       "vender",
+       "myydä"
+      ],
+      [
+       "fumar",
+       "polttaa (tupakkaa)"
+      ],
+      [
+       "el español",
+       "espanjan kieli"
+      ],
+      [
+       "el nombre",
+       "nimi"
+      ],
+      [
+       "mañana",
+       "huomenna"
+      ],
+      [
+       "a menudo",
+       "usein"
+      ],
+      [
+       "tarde",
+       "myöhään"
+      ],
+      [
+       "todos los días",
+       "joka päivä"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Toisiaan",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tässä on ainakin kaksi ihmistä, joten verbi on monikossa ja sen edellä on *nos*, *os* tai *se*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nos abrazamos*",
+       "halaamme toisiamme"
+      ],
+      [
+       "*os abrazáis*",
+       "halaatte toisianne"
+      ],
+      [
+       "*se abrazan*",
+       "he halaavat toisiaan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los amigos se saludan.",
+       "Ystävät tervehtivät toisiaan."
+      ],
+      [
+       "Mañana nos vemos en la escuela.",
+       "Huomenna näemme toisemme koulussa."
+      ],
+      [
+       "¿Os conocéis?",
+       "Tunnetteko te toisenne?"
+      ],
+      [
+       "Pablo y yo nos escribimos cartas.",
+       "Pablo ja minä kirjoitamme toisillemme kirjeitä."
+      ],
+      [
+       "Las hermanas se ayudan.",
+       "Sisaret auttavat toisiaan."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ilman sanaa *se* tekeminen kulkee vain yhteen suuntaan: *Ana abraza a Luis.* — Ana halaa Luisia."
+    },
+    {
+     "t": "text",
+     "s": "Joskus lauseen voi ymmärtää kahdella tavalla: *Se miran.* voi olla ”he katsovat toisiaan” tai ”kumpikin katsoo itseään”. Selvyyden vuoksi lisätään *el uno al otro* (toinen toistaan) tai, jos molemmat ovat naisia, *la una a la otra*: *Se miran el uno al otro.*"
+    }
+   ]
+  },
+  {
+   "title": "Tekijää ei mainita",
+   "b": [
+    {
+     "t": "text",
+     "s": "Suomessa sanotaan ”täällä myydään leipää”, eikä kerrota, kuka myy. Espanjassa tähän käytetään usein sanaa *se*. Suomen ”myydään” ei muutu, mutta espanjassa verbi on yksikössä, jos asioita on yksi, ja monikossa, jos niitä on useita."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se vende esta casa.",
+       "Tämä talo myydään."
+      ],
+      [
+       "Aquí se venden manzanas.",
+       "Täällä myydään omenoita."
+      ],
+      [
+       "Aquí se habla español.",
+       "Täällä puhutaan espanjaa."
+      ],
+      [
+       "¿Cómo se dice esto en español?",
+       "Miten tämä sanotaan espanjaksi?"
+      ],
+      [
+       "¿Cómo se escribe tu nombre?",
+       "Miten sinun nimesi kirjoitetaan?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ilmauksella *se puede* + perusmuoto kerrotaan, mitä saa tai voi tehdä, ja ilmauksella *no se puede*, mitä ei saa tai ei voi tehdä:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Se puede entrar?",
+       "Saako tulla sisään?"
+      ],
+      [
+       "Aquí no se puede jugar.",
+       "Täällä ei saa leikkiä."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "On myös toinen tapa: verbi monikossa ilman sanaa *se*. Niin sanotaan usein esimerkiksi *dicen que* — sanotaan, että; puhutaan, että."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Dicen que el invierno aquí es largo.",
+       "Sanotaan, että talvi täällä on pitkä."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "Älä jätä pois sanaa *se*. *Aquí se habla español.* on ”täällä puhutaan espanjaa”, mutta *Aquí habla español.* tarkoittaa ”täällä hän puhuu espanjaa”."
+    },
+    {
+     "t": "text",
+     "s": "Katso, kuinka monta asiaa on: *se vende pan*, mutta *se venden libros*."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Veljet auttavat toisiaan.",
+       "Los hermanos se ayudan."
+      ],
+      [
+       "Näemme toisemme joka päivä.",
+       "Nos vemos todos los días."
+      ],
+      [
+       "Kirjoitatteko usein toisillenne? (ystäville)",
+       "¿Os escribís a menudo?"
+      ],
+      [
+       "Pablo ja Ana suutelevat toisiaan.",
+       "Pablo y Ana se besan."
+      ],
+      [
+       "Täällä myydään kukkia.",
+       "Aquí se venden flores."
+      ],
+      [
+       "Täällä ei saa polttaa.",
+       "Aquí no se puede fumar."
+      ],
+      [
+       "Miten tämä kirjoitetaan?",
+       "¿Cómo se escribe esto?"
+      ],
+      [
+       "Espanjassa syödään myöhään. (yleisesti)",
+       "En España se come tarde."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 21 jälkeen"
+}

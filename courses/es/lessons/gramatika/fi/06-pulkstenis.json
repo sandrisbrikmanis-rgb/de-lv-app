@@ -1,0 +1,388 @@
+{
+ "id": "pageTime",
+ "title": "Kello ja aika",
+ "subtitle": "¿Qué hora es? ¿A qué hora?",
+ "intro": "Tässä opit sanomaan, paljonko kello on, mihin aikaan jotakin tapahtuu ja kuinka pitkän ajan kuluttua se on.",
+ "sections": [
+  {
+   "title": "Kaksi tärkeintä kysymystä",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿Qué hora es?*",
+       "Paljonko kello on?",
+       "vastataan *es la* … tai *son las* …"
+      ],
+      [
+       "*¿A qué hora?*",
+       "Mihin aikaan?",
+       "vastataan *a la* … tai *a las* …"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué hora es? — Son las cinco.",
+       "Paljonko kello on? — Kello on viisi."
+      ],
+      [
+       "¿A qué hora cenas? — A las ocho.",
+       "Mihin aikaan syöt illallista? — Kahdeksalta."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la hora",
+       "tunti; kellonaika"
+      ],
+      [
+       "el minuto",
+       "minuutti"
+      ],
+      [
+       "el cuarto",
+       "vartti, neljännes"
+      ],
+      [
+       "media",
+       "puoli"
+      ],
+      [
+       "once",
+       "yksitoista"
+      ],
+      [
+       "doce",
+       "kaksitoista"
+      ],
+      [
+       "veinte",
+       "kaksikymmentä"
+      ],
+      [
+       "la mañana",
+       "aamu"
+      ],
+      [
+       "el mediodía",
+       "keskipäivä"
+      ],
+      [
+       "la tarde",
+       "iltapäivä"
+      ],
+      [
+       "la noche",
+       "ilta, yö"
+      ],
+      [
+       "la medianoche",
+       "keskiyö"
+      ],
+      [
+       "el lunes",
+       "maanantaina"
+      ],
+      [
+       "el sábado",
+       "lauantaina"
+      ],
+      [
+       "estudiar",
+       "opiskella"
+      ],
+      [
+       "la reunión",
+       "kokous"
+      ],
+      [
+       "el tren",
+       "juna"
+      ],
+      [
+       "la película",
+       "elokuva"
+      ],
+      [
+       "empezar (empieza)",
+       "aloittaa, alkaa (se alkaa)"
+      ],
+      [
+       "cenar",
+       "syödä illallista"
+      ],
+      [
+       "llamar",
+       "soittaa (puhelimella)"
+      ],
+      [
+       "dormir",
+       "nukkua"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Paljonko kello on?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kello yksi on *es la una*, muista tunneista sanotaan *son las*. Artikkeli *la, las* on pakollinen, koska tarkoitetaan sanaa *la hora, las horas*."
+    },
+    {
+     "t": "text",
+     "s": "Puoleen asti minuutit lisätään sanalla *y*. Puolen jälkeen ne vähennetään seuraavasta tunnista sanalla *menos*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Es la una.*",
+       "Kello on yksi.",
+       "1.00"
+      ],
+      [
+       "*Son las dos.*",
+       "Kello on kaksi.",
+       "2.00"
+      ],
+      [
+       "*Son las dos y diez.*",
+       "Kello on kymmenen yli kaksi.",
+       "2.10"
+      ],
+      [
+       "*Son las dos y cuarto.*",
+       "Kello on varttia yli kaksi.",
+       "2.15"
+      ],
+      [
+       "*Son las dos y media.*",
+       "Kello on puoli kolme.",
+       "2.30"
+      ],
+      [
+       "*Son las tres menos cuarto.*",
+       "Kello on varttia vaille kolme.",
+       "2.45"
+      ],
+      [
+       "*Son las tres menos cinco.*",
+       "Kello on viittä vaille kolme.",
+       "2.55"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Meksikossa käytetään sanan *menos* sijasta usein sanaa *para*: *cuarto para las tres* — varttia vaille kolme."
+    }
+   ]
+  },
+  {
+   "title": "Mihin aikaan?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tunnin eteen tulee *a*: *a la una*, *a las dos*. Vuorokaudenaika lisätään tunnin jälkeen sanalla *de*: *de la mañana, de la tarde, de la noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La reunión es a las cinco de la tarde.",
+       "Kokous on viideltä iltapäivällä."
+      ],
+      [
+       "El tren sale a las siete y media de la mañana.",
+       "Juna lähtee puoli kahdeksalta aamulla."
+      ],
+      [
+       "La película empieza a las nueve menos cuarto.",
+       "Elokuva alkaa varttia vaille yhdeksän."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sobre las seis*",
+       "kuuden aikaan"
+      ],
+      [
+       "*a mediodía*",
+       "keskipäivällä"
+      ],
+      [
+       "*a medianoche*",
+       "keskiyöllä"
+      ],
+      [
+       "*de dos a cuatro*",
+       "kahdesta neljään"
+      ],
+      [
+       "*desde las dos hasta las cuatro*",
+       "kahdesta neljään"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Aamulla, illalla, maanantaina",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jos kellonaikaa ei mainita, sanotaan *por la mañana, por la tarde, por la noche*. Kun puhutaan tästä illasta tai iltapäivästä, prepositiota ei ole: *esta tarde, esta noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Por la mañana bebo café.",
+       "Aamulla juon kahvia."
+      ],
+      [
+       "¿Qué haces esta noche?",
+       "Mitä sinä teet tänä iltana?"
+      ],
+      [
+       "El sábado por la tarde jugamos en el patio.",
+       "Lauantaina iltapäivällä leikimme pihalla."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Viikonpäivien edelle ei tule prepositiota *en*: *el lunes* — maanantaina, *los lunes* — maanantaisin."
+    }
+   ]
+  },
+  {
+   "title": "Tunnin kuluttua, tunti sitten",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dentro de una hora*",
+       "tunnin kuluttua",
+       "lasketaan tästä hetkestä eteenpäin"
+      ],
+      [
+       "*hace una hora*",
+       "tunti sitten",
+       "lasketaan tästä hetkestä taaksepäin"
+      ],
+      [
+       "*después de la cena*",
+       "illallisen jälkeen",
+       "jonkin tapahtuman jälkeen"
+      ],
+      [
+       "*antes de comer*",
+       "ennen ruokailua",
+       "ennen jotakin tapahtumaa"
+      ],
+      [
+       "*a partir del lunes*",
+       "maanantaista alkaen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te llamo dentro de diez minutos.",
+       "Soitan sinulle kymmenen minuutin kuluttua."
+      ],
+      [
+       "Después de comer, el abuelo duerme una hora.",
+       "Ruokailun jälkeen isoisä nukkuu tunnin."
+      ],
+      [
+       "A partir del lunes trabajo por la tarde.",
+       "Maanantaista alkaen teen työtä iltapäivisin."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "Suomen ”puoli kolme” nimeää seuraavan tunnin, mutta espanjassa nimetään edellinen: 2.30 on *las dos y media*, ei *las tres y media*."
+    },
+    {
+     "t": "text",
+     "s": "Sana *el reloj* on kello esineenä. Kellonaika on *la hora*."
+    },
+    {
+     "t": "text",
+     "s": "Suomen ”kuluttua” ja ”päästä” ovat *dentro de*, mutta ”jälkeen” on *después de*. ”Tunnin kuluttua” tästä hetkestä laskien on *dentro de una hora*."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kello on yksi.",
+       "Es la una."
+      ],
+      [
+       "Kello on puoli kuusi.",
+       "Son las cinco y media."
+      ],
+      [
+       "Kello on varttia vaille kymmenen.",
+       "Son las diez menos cuarto."
+      ],
+      [
+       "Mihin aikaan elokuva alkaa?",
+       "¿A qué hora empieza la película?"
+      ],
+      [
+       "Syömme illallista yhdeksältä illalla.",
+       "Cenamos a las nueve de la noche."
+      ],
+      [
+       "Iltapäivällä María tekee työtä puutarhassa.",
+       "Por la tarde María trabaja en el jardín."
+      ],
+      [
+       "Juna lähtee viiden minuutin kuluttua.",
+       "El tren sale dentro de cinco minutos."
+      ],
+      [
+       "Maanantaisin opiskelen kahdesta neljään. (käytä: *de … a*)",
+       "Los lunes estudio de dos a cuatro."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 20 jälkeen"
+}

@@ -1,0 +1,315 @@
+{
+ "id": "pageWhich",
+ "title": "Mikä, kumpi ja miten",
+ "subtitle": "¿cuál?, ¿qué?, ¡qué…!",
+ "intro": "Sanalla *¿cuál?* kysytään ”mikä niistä?”. Sanalla *¡qué…!* huudahdetaan ”miten kaunis!”, ”miten iso!”.",
+ "sections": [
+  {
+   "title": "Mikä? Kumpi? Miten…!",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿cuál?*, *¿cuáles?*",
+       "mikä? kumpi? mitkä?",
+       "valinta useammasta; heti perässä ei yleensä ole substantiivia"
+      ],
+      [
+       "*¿qué libro?*",
+       "mikä kirja? millainen kirja?",
+       "heti sanan *qué* jälkeen on substantiivi"
+      ],
+      [
+       "*¡qué grande!*",
+       "miten iso!",
+       "huudahdus"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu mochila?",
+       "Mikä näistä on sinun reppusi?"
+      ],
+      [
+       "¿Qué libro lees?",
+       "Mitä kirjaa sinä luet?"
+      ],
+      [
+       "¡Qué grande es el perro!",
+       "Miten iso koira on!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tu, tus",
+       "sinun"
+      ],
+      [
+       "bonito, bonita",
+       "kaunis"
+      ],
+      [
+       "el nombre",
+       "nimi (ihmisen)"
+      ],
+      [
+       "la dirección",
+       "osoite"
+      ],
+      [
+       "el número de teléfono",
+       "puhelinnumero"
+      ],
+      [
+       "preferir",
+       "pitää parempana, haluta mieluummin",
+       "*prefiero*, *prefieres*, *prefiere*"
+      ],
+      [
+       "tarde",
+       "myöhään"
+      ],
+      [
+       "el frío",
+       "kylmyys"
+      ],
+      [
+       "la suerte",
+       "onni, hyvä tuuri"
+      ],
+      [
+       "el zapato",
+       "kenkä"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¿cuál?* — mikä niistä?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sanalla *¿cuál?* kysytään, kun täytyy valita useammasta. Jos odotat vastaukseksi useita, sano *¿cuáles?*. Maskuliinissa ja feminiinissä muoto on sama."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál quieres, el rojo o el azul?",
+       "Kumman haluat, punaisen vai sinisen?"
+      ],
+      [
+       "¿Cuál de las casas es más vieja?",
+       "Kumpi taloista on vanhempi?"
+      ],
+      [
+       "¿Cuáles son tus zapatos?",
+       "Mitkä ovat sinun kenkäsi?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ilmauksella *¿cuál es…?* kysytään myös nimeä, osoitetta tai numeroa. Suomeksi sanotaan silloin yksinkertaisesti ”mikä?”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu nombre?",
+       "Mikä sinun nimesi on?"
+      ],
+      [
+       "¿Cuál es tu dirección?",
+       "Mikä sinun osoitteesi on?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ilmauksella *¿qué es…?* pyydetään selittämään, mitä jokin on: *¿Qué es un granero?* — Mikä on lato?"
+    }
+   ]
+  },
+  {
+   "title": "Substantiivin edessä — *¿qué?*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jos heti kysymyssanan jälkeen on substantiivi, sanotaan yleensä *qué*, myös silloin kun suomeksi kysytään ”kumpi?”. *qué* ei taivu. Prepositio on sen edellä: *¿en qué…?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué color te gusta más?",
+       "Mistä väristä pidät eniten?"
+      ],
+      [
+       "¿Qué día viene la abuela?",
+       "Minä päivänä isoäiti tulee?"
+      ],
+      [
+       "¿En qué planta vives?",
+       "Missä kerroksessa asut?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡qué…!* — miten…!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sanan *qué* jälkeen tulee adjektiivi tai esimerkiksi sana *bien* tai *tarde*. Sitten tulee verbi."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué altos son los árboles!",
+       "Miten korkeita puut ovat!"
+      ],
+      [
+       "¡Qué bien cantas!",
+       "Miten hyvin sinä laulat!"
+      ],
+      [
+       "¡Qué tarde es!",
+       "Miten myöhä jo on!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sanan *qué* jälkeen voi olla myös substantiivi. Jos sillä on adjektiivi, väliin tulee usein *más*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué frío!",
+       "Miten kylmä!"
+      ],
+      [
+       "¡Qué suerte tienes!",
+       "Miten hyvä onni sinulla on!"
+      ],
+      [
+       "¡Qué flores más bonitas!",
+       "Miten kauniita kukkia!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Valmiita huudahduksia, joita kuulet usein:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "¡Qué bien!",
+       "Miten hienoa!"
+      ],
+      [
+       "¡Qué pena!",
+       "Miten harmillista!"
+      ],
+      [
+       "¡Qué rico!",
+       "Miten herkullista!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "Suomen ”kuinka” on espanjaksi kaksi eri sanaa. Jos kysyt lukumäärää tai määrää (”kuinka monta?”, ”kuinka paljon?”), sano *cuánto*, *cuánta*, *cuántos*, *cuántas*. Jos ihmettelet ominaisuutta (”kuinka iso!”), sano *qué*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuántos años tienes?",
+       "Kuinka vanha sinä olet?"
+      ],
+      [
+       "¡Qué alto eres!",
+       "Miten pitkä sinä olet!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jos kysyt ihmisestä ”kuka?”, sano *¿quién?*: *¿Quién canta?* — Kuka laulaa?"
+    },
+    {
+     "t": "text",
+     "s": "Kysymyksissä ja huudahduksissa sanoihin *qué*, *cuál* ja *cuánto* kirjoitetaan painomerkki."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mikä niistä on sinun talosi?",
+       "¿Cuál es tu casa?"
+      ],
+      [
+       "Mitkä niistä ovat sinun avaimesi?",
+       "¿Cuáles son tus llaves?"
+      ],
+      [
+       "Mitä laulua sinä laulat?",
+       "¿Qué canción cantas?"
+      ],
+      [
+       "Mikä sinun puhelinnumerosi on?",
+       "¿Cuál es tu número de teléfono?"
+      ],
+      [
+       "Kumman (koiran) haluat mieluummin, ison vai pienen?",
+       "¿Cuál prefieres, el grande o el pequeño?"
+      ],
+      [
+       "Miten pieni talo on!",
+       "¡Qué pequeña es la casa!"
+      ],
+      [
+       "Miten hyvin sinä piirrät!",
+       "¡Qué bien dibujas!"
+      ],
+      [
+       "Miten kaunis puutarha! (käytä: *más*)",
+       "¡Qué jardín más bonito!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 20 jälkeen"
+}

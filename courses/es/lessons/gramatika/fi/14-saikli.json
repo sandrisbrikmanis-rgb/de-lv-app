@@ -1,0 +1,363 @@
+{
+ "id": "pageConnectors",
+ "title": "Konjunktiot",
+ "subtitle": "por eso, como, aunque, sino",
+ "intro": "Konjunktiot yhdistävät sanoja ja lauseita. *y*, *o*, *pero* ja *porque* ovat jo tuttuja. Tässä on vielä muutama, joita käytetään hyvin usein.",
+ "sections": [
+  {
+   "title": "Lyhyesti",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por eso*",
+       "siksi"
+      ],
+      [
+       "*como*",
+       "koska",
+       "lauseen alussa"
+      ],
+      [
+       "*aunque*",
+       "vaikka"
+      ],
+      [
+       "*en cambio*",
+       "sitä vastoin, sen sijaan"
+      ],
+      [
+       "*ni… ni*",
+       "ei… eikä"
+      ],
+      [
+       "*no…, sino*",
+       "ei…, vaan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Estoy enfermo, por eso no trabajo.",
+       "Olen sairas, siksi en tee työtä."
+      ],
+      [
+       "Aunque estoy enfermo, trabajo.",
+       "Vaikka olen sairas, teen työtä."
+      ],
+      [
+       "No tengo ni perro ni gato.",
+       "Minulla ei ole koiraa eikä kissaa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hace frío",
+       "on kylmä"
+      ],
+      [
+       "el tiempo",
+       "aika"
+      ],
+      [
+       "el dinero",
+       "raha"
+      ],
+      [
+       "caro",
+       "kallis"
+      ],
+      [
+       "barato",
+       "halpa"
+      ],
+      [
+       "nuevo",
+       "uusi"
+      ],
+      [
+       "cansado",
+       "väsynyt"
+      ],
+      [
+       "la bici",
+       "pyörä"
+      ],
+      [
+       "ir en bici",
+       "mennä pyörällä"
+      ],
+      [
+       "el té",
+       "tee"
+      ],
+      [
+       "el café",
+       "kahvi"
+      ],
+      [
+       "beber",
+       "juoda"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Syy: *por eso* ja *como*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Saman ajatuksen voi sanoa kolmella tavalla. Ilmauksen *por eso* jälkeen tulee seuraus, mutta sanojen *como* ja *porque* jälkeen tulee syy."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace frío, por eso cierro la ventana.",
+       "On kylmä, siksi suljen ikkunan."
+      ],
+      [
+       "Como hace frío, cierro la ventana.",
+       "Koska on kylmä, suljen ikkunan."
+      ],
+      [
+       "Cierro la ventana porque hace frío.",
+       "Suljen ikkunan, koska on kylmä."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Suomen ”koska” sopii sekä lauseen alkuun että keskelle, mutta espanjassa sanat ovat eri: jos syy sanotaan ensin, käytetään sanaa *como*, ja jos syy on lauseen lopussa, sanaa *porque*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Como no tengo coche, voy en bici.",
+       "Koska minulla ei ole autoa, menen pyörällä."
+      ],
+      [
+       "Ana quiere avanzar, por eso estudia mucho.",
+       "Ana haluaa päästä eteenpäin, siksi hän opiskelee paljon."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*como* ilman painomerkkiä on myös vertailun ”kuin”: *tan alto como yo* — yhtä pitkä kuin minä. Kysymyksessä kirjoitetaan painomerkki: *¿Cómo estás?* — Mitä sinulle kuuluu?"
+    }
+   ]
+  },
+  {
+   "title": "Vastakohta: *aunque* ja *en cambio*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sanan *aunque* (vaikka) jälkeen käytetään tässä tavallista preesensiä, koska puhutaan siitä, mikä todella on niin. Osa, jossa on *aunque*, voi olla lauseen alussa tai lopussa."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque la casa es pequeña, nos gusta mucho.",
+       "Vaikka talo on pieni, pidämme siitä kovasti."
+      ],
+      [
+       "Luis juega en el patio aunque hace frío.",
+       "Luis leikkii pihalla, vaikka on kylmä."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*aunque* voi tarkoittaa myös ”vaikka olisikin”, ja silloin verbillä on usein toinen muoto. Siitä kertoo sivu ”Epäily, toiveet, tunteet”."
+    },
+    {
+     "t": "text",
+     "s": "*en cambio* näyttää kahden ihmisen tai asian vastakohdan. Se erotetaan pilkuilla ja on usein vertailtavan sanan jäljessä."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano es alto; yo, en cambio, soy bajo.",
+       "Veljeni on pitkä, minä sitä vastoin olen lyhyt."
+      ],
+      [
+       "El coche es caro; la bici, en cambio, es barata.",
+       "Auto on kallis, pyörä sitä vastoin on halpa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ni… ni* — ei… eikä",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jos *ni… ni* on verbin jäljessä, verbin edellä täytyy olla *no*. Jos lause alkaa sanalla *ni*, sanaa *no* ei käytetä."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo ni tiempo ni dinero.",
+       "Minulla ei ole aikaa eikä rahaa."
+      ],
+      [
+       "Hoy no quiero ni leer ni escribir.",
+       "Tänään en halua lukea enkä kirjoittaa."
+      ],
+      [
+       "Ni Ana ni Pablo tienen coche.",
+       "Ei Analla eikä Pablolla ole autoa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sino* vai *pero*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ero on sama kuin suomen sanoissa ”vaan” ja ”mutta”. *sino* on ”vaan”: se tulee kiellon jälkeen, kun toinen osa korjaa ensimmäisen. *pero* on ”mutta”: se ei korjaa mitään, vaan lisää jotakin."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lápiz no es rojo, sino azul.",
+       "Lyijykynä ei ole punainen vaan sininen."
+      ],
+      [
+       "No es mi hermana, sino mi prima.",
+       "Hän ei ole sisareni vaan serkkuni."
+      ],
+      [
+       "El lápiz no es nuevo, pero escribe bien.",
+       "Lyijykynä ei ole uusi, mutta se kirjoittaa hyvin."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jos sanan ”vaan” jälkeen on vielä toinen persoonamuotoinen verbi, sanotaan *sino que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo no lee, sino que dibuja.",
+       "Pablo ei lue vaan piirtää."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*y* → *e*, *o* → *u*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kahta samaa äännettä peräkkäin on vaikea ääntää. Siksi *y* muuttuu muotoon *e*, jos seuraava sana alkaa i-äänteellä (*i-* tai *hi-*), ja *o* muuttuu muotoon *u*, jos se alkaa o-äänteellä (*o-* tai *ho-*)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "padre *e* hijo",
+       "isä ja poika"
+      ],
+      [
+       "Ana *e* Inés",
+       "Ana ja Inés"
+      ],
+      [
+       "siete *u* ocho",
+       "seitsemän tai kahdeksan"
+      ],
+      [
+       "mujer *u* hombre",
+       "nainen tai mies"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo e Inés cantan juntos.",
+       "Pablo ja Inés laulavat yhdessä."
+      ],
+      [
+       "El niño tiene siete u ocho años.",
+       "Poika on seitsemän tai kahdeksan vuotta vanha."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kirjainten *hie-* edellä pysyy *y*, koska sana alkaa j-äänteellä: *agua y hielo* — vesi ja jää."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Minulla ei ole aikaa, siksi en pelaa.",
+       "No tengo tiempo, por eso no juego."
+      ],
+      [
+       "Koska olen väsynyt, jään kotiin. (syy ensin; mies puhuu)",
+       "Como estoy cansado, me quedo en casa."
+      ],
+      [
+       "Vaikka keitto on hyvää, lapsi ei syö sitä.",
+       "Aunque la sopa está buena, el niño no la come."
+      ],
+      [
+       "En juo teetä enkä kahvia.",
+       "No bebo ni té ni café."
+      ],
+      [
+       "Se ei ole koira vaan susi.",
+       "No es un perro, sino un lobo."
+      ],
+      [
+       "Ana opiskelee paljon, Luis sitä vastoin on laiska.",
+       "Ana estudia mucho; Luis, en cambio, es perezoso."
+      ],
+      [
+       "María ja Isabel tekevät työtä puutarhassa.",
+       "María e Isabel trabajan en el jardín."
+      ],
+      [
+       "Talo ei ole iso, mutta se on valoisa.",
+       "La casa no es grande, pero es luminosa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 21 jälkeen"
+}

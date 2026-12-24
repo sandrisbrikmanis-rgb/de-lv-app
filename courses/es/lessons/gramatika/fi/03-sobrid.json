@@ -1,0 +1,333 @@
+{
+ "id": "pageNow",
+ "title": "Mitä tapahtuu juuri nyt",
+ "subtitle": "estoy cantando",
+ "intro": "Suomen ”laulan” voi tarkoittaa sekä ”juuri nyt” että ”yleensä”. Espanjassa on erityinen muoto sille, mitä tapahtuu tällä hetkellä.",
+ "sections": [
+  {
+   "title": "*estoy cantando* — laulan juuri nyt",
+   "b": [
+    {
+     "t": "text",
+     "s": "*estar* + muoto, jonka lopussa on *-ndo*, kertoo, että tekeminen on nyt kesken: se on alkanut eikä ole vielä päättynyt."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué estás haciendo?",
+       "Mitä sinä teet (juuri nyt)?"
+      ],
+      [
+       "Estoy escribiendo una carta.",
+       "Olen kirjoittamassa kirjettä."
+      ],
+      [
+       "Los niños están jugando en el jardín.",
+       "Lapset ovat leikkimässä puutarhassa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ahora",
+       "nyt"
+      ],
+      [
+       "ahora mismo",
+       "juuri nyt"
+      ],
+      [
+       "todavía",
+       "vielä, yhä"
+      ],
+      [
+       "el bebé",
+       "vauva"
+      ],
+      [
+       "las gafas",
+       "silmälasit"
+      ],
+      [
+       "la cena",
+       "illallinen"
+      ],
+      [
+       "dormir",
+       "nukkua"
+      ],
+      [
+       "llorar",
+       "itkeä"
+      ],
+      [
+       "llover",
+       "sataa (vettä)"
+      ],
+      [
+       "cocinar",
+       "laittaa ruokaa"
+      ],
+      [
+       "buscar",
+       "etsiä"
+      ],
+      [
+       "esperar",
+       "odottaa"
+      ],
+      [
+       "mis",
+       "minun (useita asioita)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Miten se muodostetaan?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ota *estar* preesensissä ja lisää toinen sana: *-ar* → *-ando*, *-er* ja *-ir* → *-iendo*. Toinen sana ei muutu persoonan eikä suvun mukaan."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*estar*",
+      "*cantar*",
+      "*comer*",
+      "*escribir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estoy",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "tú",
+       "estás",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "él / ella",
+       "está",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "nosotros",
+       "estamos",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "vosotros",
+       "estáis",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "ellos / ellas",
+       "están",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Joissakin verbeissä vokaali vaihtuu: e → i, o → u. Jos *-iendo* tulisi vokaalin jälkeen, kirjoitetaan *-yendo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dormir → *durmiendo*",
+       "nukkuu"
+      ],
+      [
+       "decir → *diciendo*",
+       "sanoo"
+      ],
+      [
+       "venir → *viniendo*",
+       "tulee"
+      ],
+      [
+       "seguir → *siguiendo*",
+       "seuraa"
+      ],
+      [
+       "leer → *leyendo*",
+       "lukee"
+      ],
+      [
+       "oír → *oyendo*",
+       "kuulee"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé está durmiendo.",
+       "Vauva nukkuu."
+      ],
+      [
+       "¿Qué estás leyendo?",
+       "Mitä sinä luet?"
+      ],
+      [
+       "Está lloviendo.",
+       "Sataa."
+      ],
+      [
+       "Ana no está trabajando ahora.",
+       "Ana ei tee nyt työtä."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* on verbin *estar* edellä. Sanat *me, te, lo, se* pannaan verbin *estar* eteen tai liitetään loppuun; silloin kirjoitetaan painomerkki: *Lo estoy buscando* tai *Estoy buscándolo* — etsin sitä."
+    }
+   ]
+  },
+  {
+   "title": "*canta* vai *está cantando*?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis trabaja en una escuela.",
+       "Luis tekee työtä koulussa. (yleensä, se on hänen työnsä)"
+      ],
+      [
+       "Luis está trabajando.",
+       "Luis tekee työtä. (juuri nyt)"
+      ],
+      [
+       "Elena canta muy bien.",
+       "Elena laulaa oikein hyvin. (yleensä)"
+      ],
+      [
+       "Elena está cantando en la cocina.",
+       "Elena laulaa keittiössä. (juuri nyt)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Myös tavallinen preesens sopii tähän hetkeen: *¿Qué haces?* — Mitä sinä teet? Muoto, jonka lopussa on *-ndo*, korostaa juuri tätä hetkeä."
+    }
+   ]
+  },
+  {
+   "title": "Tehdä yhä: *seguir* + *-ndo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tunnet verbin *seguir* merkityksessä ”seurata”. Yhdessä muodon *-ndo* kanssa se tarkoittaa ”jatkaa, tehdä yhä”. Samoin käytetään verbiä *continuar*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño sigue llorando.",
+       "Lapsi itkee yhä."
+      ],
+      [
+       "Sigo viviendo en Riga.",
+       "Asun yhä Riiassa."
+      ],
+      [
+       "El bebé todavía está durmiendo.",
+       "Vauva nukkuu vielä."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "”Istua” ja ”seistä” eivät ole espanjassa muotoja, joiden lopussa on *-ndo*: *está sentado* — hän istuu, *está de pie* — hän seisoo."
+    },
+    {
+     "t": "text",
+     "s": "Verbit *ser, estar, tener, querer* ja *poder* ovat yleensä tavallisessa preesensissä, vaikka puhutaan juuri tästä hetkestä: *Ahora tengo tiempo.* — Nyt minulla on aikaa. Samoin *ir* ja *venir*: *¿Adónde vas?* — Mihin sinä menet?"
+    },
+    {
+     "t": "text",
+     "s": "Tulevaisuuden suunnitelmista tätä muotoa ei käytetä, vaikka englannissa niin tehdään. ”Huomenna teen työtä” on *Mañana trabajo*."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Isoisä nukkuu juuri nyt.",
+       "El abuelo está durmiendo ahora mismo."
+      ],
+      [
+       "Laitamme illallista. (juuri nyt)",
+       "Estamos cocinando la cena."
+      ],
+      [
+       "Kenen kanssa sinä puhut? (juuri nyt)",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "María lukee kirjaa. (juuri nyt)",
+       "María está leyendo un libro."
+      ],
+      [
+       "Etsin silmälasejani. (juuri nyt)",
+       "Estoy buscando mis gafas."
+      ],
+      [
+       "Sataa yhä. (käytä: *seguir*)",
+       "Sigue lloviendo."
+      ],
+      [
+       "He istuvat puutarhassa.",
+       "Están sentados en el jardín."
+      ],
+      [
+       "Odotan sinua. (juuri nyt)",
+       "Te estoy esperando."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 19 jälkeen"
+}

@@ -1,0 +1,471 @@
+{
+ "id": "pageWish",
+ "title": "Haluan, että sinä…",
+ "subtitle": "quiero que vengas",
+ "intro": "Kun haluan, että joku toinen tekee jotakin, toinen verbi muuttaa espanjassa muotoaan. Tämän muodon nimi on *subjuntivo*, ja me kutsumme sitä subjunktiiviksi.",
+ "sections": [
+  {
+   "title": "Lyhyesti",
+   "b": [
+    {
+     "t": "text",
+     "s": "Haluan tehdä itse — perusmuoto. Haluan, että toinen tekee — *que* + subjunktiivi."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero cantar.",
+       "Haluan laulaa."
+      ],
+      [
+       "Quiero que cantes.",
+       "Haluan, että sinä laulat."
+      ],
+      [
+       "Espero que estés bien.",
+       "Toivon, että sinulla on kaikki hyvin."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Osan muodoista tunnet jo oppitunnin 7 kohteliaasta käskystä: *¡cante!*, *¡abra!*, *¡venga!*. Sama muoto on myös lauseissa *¡Que estés sano!* ja *¡No hables en voz baja!*"
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "esperar",
+       "toivoa (myös: odottaa)"
+      ],
+      [
+       "necesitar",
+       "tarvita"
+      ],
+      [
+       "aconsejar",
+       "neuvoa, suositella"
+      ],
+      [
+       "pedir",
+       "pyytää"
+      ],
+      [
+       "pido, pide",
+       "minä pyydän, hän pyytää"
+      ],
+      [
+       "importante",
+       "tärkeää, tärkeä"
+      ],
+      [
+       "es importante que",
+       "on tärkeää, että"
+      ],
+      [
+       "mejor",
+       "paremmin, parempi"
+      ],
+      [
+       "es mejor que",
+       "on parempi, että"
+      ],
+      [
+       "la verdad",
+       "totuus"
+      ],
+      [
+       "el tiempo",
+       "aika"
+      ],
+      [
+       "mañana",
+       "huomenna"
+      ],
+      [
+       "temprano",
+       "aikaisin"
+      ],
+      [
+       "ir al médico",
+       "mennä lääkäriin"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Säännölliset muodot",
+   "b": [
+    {
+     "t": "text",
+     "s": "Päätteet ikään kuin vaihtavat paikkaa: jos verbin lopussa on *-ar*, päätteessä on *e*, mutta jos lopussa on *-er* tai *-ir*, päätteessä on *a*. Muodot *yo* ja *él / ella* ovat samat."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "tú",
+       "cantes",
+       "comas",
+       "vivas"
+      ],
+      [
+       "él / ella",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "nosotros",
+       "cantemos",
+       "comamos",
+       "vivamos"
+      ],
+      [
+       "vosotros",
+       "cantéis",
+       "comáis",
+       "viváis"
+      ],
+      [
+       "ellos / ellas",
+       "canten",
+       "coman",
+       "vivan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quiere que los niños coman la sopa.",
+       "Äiti haluaa, että lapset syövät keiton."
+      ],
+      [
+       "El profesor quiere que hablemos en voz alta.",
+       "Opettaja haluaa, että puhumme kovaa."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Joskus kirjain vaihtuu, jotta äänne pysyisi samana: *llegar* → *llegue*, *buscar* → *busque*, *coger* → *coja*."
+    }
+   ]
+  },
+  {
+   "title": "Epäsäännölliset muodot",
+   "b": [
+    {
+     "t": "text",
+     "s": "Usein auttaa preesensin muoto *yo*. Ota *-o* pois ja lisää *-a, -as, -a* …: *tengo* → *tenga*, *hago* → *haga*, *vengo* → *venga*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*tener*",
+      "*hacer*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "tú",
+       "tengas",
+       "hagas",
+       "vengas"
+      ],
+      [
+       "él / ella",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "tengamos",
+       "hagamos",
+       "vengamos"
+      ],
+      [
+       "vosotros",
+       "tengáis",
+       "hagáis",
+       "vengáis"
+      ],
+      [
+       "ellos / ellas",
+       "tengan",
+       "hagan",
+       "vengan"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decir → *diga*",
+       "sanoa"
+      ],
+      [
+       "salir → *salga*",
+       "mennä ulos"
+      ],
+      [
+       "poner → *ponga*",
+       "panna"
+      ],
+      [
+       "ver → *vea*",
+       "nähdä"
+      ],
+      [
+       "saber → *sepa*",
+       "tietää, osata",
+       "täytyy opetella, ei noudata tätä sääntöä"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Verbien *ser* ja *ir* muodot täytyy opetella. Katso verbin *estar* painomerkkiä: *esté*, mutta *estemos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*estar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "tú",
+       "seas",
+       "vayas",
+       "estés"
+      ],
+      [
+       "él / ella",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "nosotros",
+       "seamos",
+       "vayamos",
+       "estemos"
+      ],
+      [
+       "vosotros",
+       "seáis",
+       "vayáis",
+       "estéis"
+      ],
+      [
+       "ellos / ellas",
+       "sean",
+       "vayan",
+       "estén"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jos verbin lopussa on *-ar* tai *-er* ja siinä on *ie* tai *ue*, vokaali vaihtuu kuten preesensissä: *cerrar* → *cierre*, mutta *cerremos*; *poder* → *pueda*, mutta *podamos*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito que vengas mañana.",
+       "Tarvitsen sitä, että tulet huomenna."
+      ],
+      [
+       "Quiero que seas feliz.",
+       "Haluan, että olet onnellinen."
+      ],
+      [
+       "La abuela quiere que Pablo vaya a la escuela.",
+       "Isoäiti haluaa, että Pablo menee kouluun."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Minkä sanojen jälkeen sitä käytetään?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Haluamista, pyytämistä, neuvomista ja toivomista ilmaisevien verbien jälkeen, kun toisen asian tekee toinen ihminen."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*querer que*",
+       "haluta, että"
+      ],
+      [
+       "*necesitar que*",
+       "tarvita sitä, että"
+      ],
+      [
+       "*pedir que*",
+       "pyytää, että"
+      ],
+      [
+       "*aconsejar que*",
+       "neuvoa jotakuta tekemään jotakin"
+      ],
+      [
+       "*esperar que*",
+       "toivoa, että"
+      ],
+      [
+       "*es importante que*",
+       "on tärkeää, että"
+      ],
+      [
+       "*es mejor que*",
+       "on parempi, että"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te pido que me ayudes.",
+       "Pyydän sinua auttamaan minua."
+      ],
+      [
+       "Te aconsejo que hables con el profesor.",
+       "Neuvon sinua puhumaan opettajan kanssa."
+      ],
+      [
+       "Espero que Ana tenga tiempo.",
+       "Toivon, että Analla on aikaa."
+      ],
+      [
+       "Es importante que estudies.",
+       "On tärkeää, että opiskelet."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jos sama ihminen tekee molemmat asiat, verbien *querer*, *necesitar* ja *esperar* jälkeen on yleensä perusmuoto: *Espero avanzar.* — Toivon pääseväni eteenpäin."
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "Muodon *quiero* jälkeen ei sanota *para que*. Suomessakin on ”haluan, että” eikä ”haluan, jotta”. Oikein on *Quiero que vengas.*"
+    },
+    {
+     "t": "text",
+     "s": "Ilmausten *sé que* (tiedän, että) ja *veo que* (näen, että) jälkeen on tavallinen preesens: *Sé que vienes.* — Tiedän, että tulet."
+    },
+    {
+     "t": "text",
+     "s": "Verbin *decir* jälkeen molemmat ovat mahdollisia, ja merkitys muuttuu:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá dice que Luis viene.",
+       "Äiti sanoo, että Luis tulee."
+      ],
+      [
+       "Mamá dice que Luis venga.",
+       "Äiti sanoo, että Luisin pitää tulla."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Haluan, että kirjoitat kirjeen.",
+       "Quiero que escribas una carta."
+      ],
+      [
+       "En halua, että menet ulos.",
+       "No quiero que salgas."
+      ],
+      [
+       "Toivon, että isoisä on terve.",
+       "Espero que el abuelo esté sano."
+      ],
+      [
+       "Tarvitsen sitä, että teet sen tänään.",
+       "Necesito que lo hagas hoy."
+      ],
+      [
+       "Neuvon sinua menemään lääkäriin. (käytä: *que*)",
+       "Te aconsejo que vayas al médico."
+      ],
+      [
+       "On parempi, että lapset jäävät kotiin.",
+       "Es mejor que los niños se queden en casa."
+      ],
+      [
+       "María haluaa, että tulemme aikaisin.",
+       "María quiere que vengamos temprano."
+      ],
+      [
+       "Haluan sanoa totuuden.",
+       "Quiero decir la verdad."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 21 jälkeen"
+}

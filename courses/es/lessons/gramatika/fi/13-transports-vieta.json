@@ -1,0 +1,382 @@
+{
+ "id": "pageTransport",
+ "title": "Kulkuneuvot ja paikka",
+ "subtitle": "en coche, en casa de Ana, lejos de",
+ "intro": "Mennä autolla, olla Anan luona, asua kaukana kaupungista: suomessa tähän riittää usein pääte tai sana ”luona”, espanjassa tarvitaan prepositio.",
+ "sections": [
+  {
+   "title": "Millä, kenen luona, kuinka kaukana",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Voy a la escuela en autobús.",
+       "Menen kouluun bussilla."
+      ],
+      [
+       "Estoy en casa de Ana.",
+       "Olen Anan luona."
+      ],
+      [
+       "La escuela está lejos del río.",
+       "Koulu on kaukana joesta."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el autobús",
+       "bussi"
+      ],
+      [
+       "el tren",
+       "juna"
+      ],
+      [
+       "el avión",
+       "lentokone"
+      ],
+      [
+       "la bicicleta, la bici",
+       "polkupyörä, pyörä"
+      ],
+      [
+       "el trabajo",
+       "työ"
+      ],
+      [
+       "la estación",
+       "asema"
+      ],
+      [
+       "el hotel",
+       "hotelli"
+      ],
+      [
+       "la tienda",
+       "kauppa"
+      ],
+      [
+       "viajar",
+       "matkustaa"
+      ],
+      [
+       "dormir",
+       "nukkua",
+       "*duermo*, *duerme*"
+      ],
+      [
+       "el médico",
+       "lääkäri"
+      ],
+      [
+       "mañana",
+       "huomenna"
+      ],
+      [
+       "mi",
+       "minun"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Millä mennään? — *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en coche*",
+       "autolla"
+      ],
+      [
+       "*en autobús*",
+       "bussilla"
+      ],
+      [
+       "*en tren*",
+       "junalla"
+      ],
+      [
+       "*en avión*",
+       "lentokoneella"
+      ],
+      [
+       "*en bici*",
+       "pyörällä"
+      ],
+      [
+       "*a pie*",
+       "jalan, kävellen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kulkuneuvo sanotaan yleensä preposition *en* kanssa ja ilman artikkelia. *ir* sopii suomen ”mennä”-verbin tavoin sekä kävelemiseen että kulkuneuvolla menemiseen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis va al trabajo en bici.",
+       "Luis menee työhön pyörällä."
+      ],
+      [
+       "Viajamos a España en avión.",
+       "Matkustamme Espanjaan lentokoneella."
+      ],
+      [
+       "Los niños van a la escuela a pie.",
+       "Lapset menevät kouluun jalan."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jos puhutaan tietystä autosta, käytetään artikkelia: *en el coche de Ana* — Anan autolla."
+    },
+    {
+     "t": "text",
+     "s": "”Nousta kulkuneuvoon” on *subir a*, ”nousta pois kulkuneuvosta” on *bajar de*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Subimos al tren.",
+       "Nousemme junaan."
+      ],
+      [
+       "Bajo del autobús.",
+       "Nousen pois bussista."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jonkun luona",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en casa* — *en casa de Ana*",
+       "kotona — Anan luona",
+       "missä?"
+      ],
+      [
+       "*a casa* — *a casa de Ana*",
+       "kotiin — Anan luo",
+       "mihin?"
+      ],
+      [
+       "*de casa* — *de casa de Ana*",
+       "kotoa — Anan luota",
+       "mistä?"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy comemos en casa de la abuela.",
+       "Tänään syömme isoäidin luona."
+      ],
+      [
+       "Voy a casa de Luis.",
+       "Menen Luisin luo."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Lääkäriin mennään ilman sanaa *casa*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana voy al médico.",
+       "Huomenna menen lääkäriin."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lähellä, kaukana, vastapäätä",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cerca de*",
+       "lähellä jotakin"
+      ],
+      [
+       "*lejos de*",
+       "kaukana jostakin"
+      ],
+      [
+       "*enfrente de*",
+       "vastapäätä jotakin"
+      ],
+      [
+       "*dentro de*",
+       "jonkin sisällä"
+      ],
+      [
+       "*fuera de*",
+       "jonkin ulkopuolella"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Vivo cerca de la estación.",
+       "Asun lähellä asemaa."
+      ],
+      [
+       "La tienda está enfrente del hotel.",
+       "Kauppa on hotellia vastapäätä."
+      ],
+      [
+       "El perro duerme fuera de la casa.",
+       "Koira nukkuu talon ulkopuolella."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jos paikkaa ei mainita, sanaa *de* ei tarvita: *Vivo cerca.* — Asun lähellä."
+    }
+   ]
+  },
+  {
+   "title": "*aquí*, *ahí*, *allí*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*aquí*",
+       "täällä, tässä",
+       "minun luonani"
+      ],
+      [
+       "*ahí*",
+       "siellä, siinä",
+       "sinun luonasi tai lähellä"
+      ],
+      [
+       "*allí*",
+       "tuolla",
+       "kauempana meistä molemmista"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aquí está mi mochila.",
+       "Tässä on minun reppuni."
+      ],
+      [
+       "¿Qué tienes ahí?",
+       "Mitä sinulla on siinä?"
+      ],
+      [
+       "Allí, en la montaña, hay un molino.",
+       "Tuolla vuorella on mylly."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Samoin on sanoissa *este*, *ese*, *aquel* (oppitunti 9). Puheessa raja sanojen *ahí* ja *allí* välillä ei ole jyrkkä."
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*a pie* — *de pie*",
+       "jalan — seisaallaan"
+      ],
+      [
+       "*ahí* — *hay*",
+       "siellä — on (olemassa)"
+      ],
+      [
+       "*a casa* — *a la casa*",
+       "kotiin — (tiettyyn) taloon"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Menemme kaupunkiin junalla.",
+       "Vamos a la ciudad en tren."
+      ],
+      [
+       "Menemme kotiin jalan.",
+       "Vamos a casa a pie."
+      ],
+      [
+       "Tänään menen isoäidin luo.",
+       "Hoy voy a casa de la abuela."
+      ],
+      [
+       "Lapset leikkivät Pablon luona.",
+       "Los niños juegan en casa de Pablo."
+      ],
+      [
+       "Ana asuu kaukana kaupungista.",
+       "Ana vive lejos de la ciudad."
+      ],
+      [
+       "Koulu on lähellä metsää.",
+       "La escuela está cerca del bosque."
+      ],
+      [
+       "Hän nousee bussiin.",
+       "Sube al autobús."
+      ],
+      [
+       "Hotelli on asemaa vastapäätä.",
+       "El hotel está enfrente de la estación."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 21 jälkeen"
+}

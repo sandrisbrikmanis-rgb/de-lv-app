@@ -1,0 +1,363 @@
+{
+ "id": "pagePossessives",
+ "title": "Minun, sinun, hänen",
+ "subtitle": "mi, tu, su, mío",
+ "intro": "Omistussanat kertovat, kenelle jokin kuuluu. Espanjassa on lyhyt muoto substantiivin edessä ja pitkä muoto, jota voi käyttää yksinään.",
+ "sections": [
+  {
+   "title": "Lyhyt ja pitkä muoto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mi libro*",
+       "minun kirjani",
+       "lyhyt muoto: substantiivin edessä"
+      ],
+      [
+       "*El libro es mío.*",
+       "Kirja on minun.",
+       "pitkä muoto: sen jälkeen ei tule substantiivia"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano vive en Riga.",
+       "Veljeni asuu Riiassa."
+      ],
+      [
+       "¿Dónde está tu mochila?",
+       "Missä sinun reppusi on?"
+      ],
+      [
+       "Este bolígrafo es mío.",
+       "Tämä kynä on minun."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "los padres",
+       "vanhemmat"
+      ],
+      [
+       "el abrigo",
+       "takki (päällystakki)"
+      ],
+      [
+       "el paraguas",
+       "sateenvarjo"
+      ],
+      [
+       "las gafas",
+       "silmälasit"
+      ],
+      [
+       "la maleta",
+       "matkalaukku"
+      ],
+      [
+       "el vecino, la vecina",
+       "naapuri (mies), naapuri (nainen)"
+      ],
+      [
+       "el nombre",
+       "nimi (ihmisen)"
+      ],
+      [
+       "nuevo, nueva",
+       "uusi"
+      ],
+      [
+       "simpático, simpática",
+       "mukava (ihminen)"
+      ],
+      [
+       "¿de quién?",
+       "kenen?"
+      ],
+      [
+       "¿cuál?",
+       "mikä?, kumpi?"
+      ],
+      [
+       "los hijos",
+       "lapset (omat: pojat ja tyttäret); myös pojat"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mi, tu, su* — substantiivin edessä",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "yksi asia",
+      "useita asioita"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mi",
+       "mis"
+      ],
+      [
+       "tú",
+       "tu",
+       "tus"
+      ],
+      [
+       "él / ella",
+       "su",
+       "sus"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "su",
+       "sus"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pääte *-s* kertoo, että asioita on useita, ei sitä, että omistajia on useita: *su libro* — hänen tai heidän kirjansa (yksi kirja), *sus libros* — hänen tai heidän kirjansa (useita kirjoja)."
+    },
+    {
+     "t": "text",
+     "s": "Suvun mukaan muuttuvat vain *nuestro* ja *vuestro*, ja ne mukautuvat asiaan: *nuestro coche*, *nuestra casa*. Eteen ei tule artikkelia: *mi casa*, ei *la mi casa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mis padres trabajan mucho.",
+       "Vanhempani tekevät paljon työtä."
+      ],
+      [
+       "Tus amigos son muy simpáticos.",
+       "Ystäväsi ovat hyvin mukavia."
+      ],
+      [
+       "Nuestra casa es pequeña.",
+       "Meidän talomme on pieni."
+      ],
+      [
+       "¿Vuestros hijos van a la escuela?",
+       "Käyvätkö teidän lapsenne koulua?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Meksikossa ei käytetä muotoa *vosotros*, joten sanan *vuestro* sijasta siellä sanotaan *su*."
+    }
+   ]
+  },
+  {
+   "title": "*su* — hänen, heidän tai Teidän",
+   "b": [
+    {
+     "t": "text",
+     "s": "*su* voi tarkoittaa hyvin monta asiaa. Yleensä merkitys selviää keskustelusta. Jos täytyy sanoa selvemmin, sanotaan *de él, de ella, de ellos, de usted* tai mainitaan ihmisen nimi."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Señora García, ¿es este su abrigo?",
+       "Rouva García, onko tämä Teidän takkinne?"
+      ],
+      [
+       "Luis y Ana viven aquí. La casa es de ella.",
+       "Luis ja Ana asuvat täällä. Talo on hänen. (Anan)"
+      ],
+      [
+       "El coche de Pablo es nuevo.",
+       "Pablon auto on uusi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mío, tuyo, suyo* — ilman substantiivia perässä",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "yksi asia",
+      "useita asioita"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mío, mía",
+       "míos, mías"
+      ],
+      [
+       "tú",
+       "tuyo, tuya",
+       "tuyos, tuyas"
+      ],
+      [
+       "él / ella",
+       "suyo, suya",
+       "suyos, suyas"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "suyo, suya",
+       "suyos, suyas"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nämä muodot mukautuvat asian sukuun ja lukuun: *el abrigo es mío*, *la maleta es mía*, *las gafas son mías*. Verbin *ser* jälkeen ei yleensä tule artikkelia."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Es tuyo este paraguas?",
+       "Onko tämä sateenvarjo sinun?"
+      ],
+      [
+       "Estas llaves no son mías.",
+       "Nämä avaimet eivät ole minun."
+      ],
+      [
+       "Mi coche es rojo y el tuyo es azul.",
+       "Minun autoni on punainen ja sinun sininen."
+      ],
+      [
+       "Elena es amiga mía.",
+       "Elena on ystäväni. (yksi ystävistäni)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Artikkelin kanssa merkitys on ”minun (omani), sinun (omasi)”: *el mío, la mía, los tuyos*. Pitkä muoto voi olla myös substantiivin jäljessä: *un amigo mío* — eräs ystäväni."
+    }
+   ]
+  },
+  {
+   "title": "Kenen se on?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kysy *¿De quién es …?*, jos asioita on yksi, ja *¿De quién son …?*, jos niitä on useita. Vastauksessa sanotaan *Es de* + ihminen tai *Es mío*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿De quién es este abrigo? — Es de mi hermana.",
+       "Kenen tämä takki on? — Se on sisareni."
+      ],
+      [
+       "¿De quién son estas gafas? — Son mías.",
+       "Kenen nämä silmälasit ovat? — Ne ovat minun."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "Espanjassa ei ole erikseen sanaa ”oma” tähän käyttöön, vaan *mi, tu, su* valitaan tekijän mukaan: *Busco mi libro.* — Etsin kirjaani. Suomessa ”etsii kirjaansa” ja ”etsii hänen kirjaansa” ovat eri asia, mutta espanjassa molemmat ovat *Pablo busca su libro.* Merkitys selviää keskustelusta."
+    },
+    {
+     "t": "text",
+     "s": "Ruumiinosista ja päällä olevista vaatteista käytetään usein artikkelia eikä sanaa *mi*: *Levanto la mano.* — Nostan käteni."
+    },
+    {
+     "t": "text",
+     "s": "Painomerkki muuttaa merkityksen: *tu* — sinun, *tú* — sinä; *mi* — minun, *mí* — minulle, minua (preposition jälkeen: *para mí*)."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Sisareni tekee työtä koulussa.",
+       "Mi hermana trabaja en una escuela."
+      ],
+      [
+       "Missä sinun avaimesi ovat?",
+       "¿Dónde están tus llaves?"
+      ],
+      [
+       "Naapurimme ovat mukavia.",
+       "Nuestros vecinos son simpáticos."
+      ],
+      [
+       "Mikä sinun nimesi on?",
+       "¿Cuál es tu nombre?"
+      ],
+      [
+       "Tämä matkalaukku ei ole minun.",
+       "Esta maleta no es mía."
+      ],
+      [
+       "Kenen tämä reppu on?",
+       "¿De quién es esta mochila?"
+      ],
+      [
+       "Se on Pablon reppu.",
+       "Es la mochila de Pablo."
+      ],
+      [
+       "María kirjoittaa äidilleen.",
+       "María le escribe a su madre."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 20 jälkeen"
+}

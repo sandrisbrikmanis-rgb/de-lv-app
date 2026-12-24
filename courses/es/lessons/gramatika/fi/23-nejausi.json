@@ -1,0 +1,299 @@
+{
+ "id": "pageAccident",
+ "title": "Vahingossa: minulta unohtui, minulta putosi",
+ "subtitle": "se me ha olvidado, se me cayó",
+ "intro": "Kun jotakin tapahtuu vahingossa, suomessa voi sanoa ”minulta putosi”. Espanjassa ajatus on hyvin samanlainen.",
+ "sections": [
+  {
+   "title": "”Minulta putosi”, ei ”minä pudotin”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sanotaan *se*, sitten *me, te, le* … (minulta, sinulta, häneltä) ja verbi. Näin kerrotaan, että jotakin vain sattui, eikä kukaan halunnut sitä."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha caído el vaso.",
+       "Minulta on pudonnut lasi."
+      ],
+      [
+       "Se me ha olvidado la llave.",
+       "Minulta on unohtunut avain."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "caerse → *caído*",
+       "pudota"
+      ],
+      [
+       "olvidarse",
+       "unohtua"
+      ],
+      [
+       "romperse → *roto*",
+       "mennä rikki"
+      ],
+      [
+       "quemarse",
+       "palaa (pohjaan)"
+      ],
+      [
+       "acabarse",
+       "loppua"
+      ],
+      [
+       "ocurrirse",
+       "tulla mieleen"
+      ],
+      [
+       "ayer",
+       "eilen"
+      ],
+      [
+       "las gafas",
+       "silmälasit"
+      ],
+      [
+       "el móvil",
+       "matkapuhelin, kännykkä"
+      ],
+      [
+       "el café",
+       "kahvi"
+      ],
+      [
+       "la idea",
+       "idea, ajatus"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Miten se muodostetaan",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me ha caído*",
+       "minulta on pudonnut"
+      ],
+      [
+       "*se te ha caído*",
+       "sinulta on pudonnut"
+      ],
+      [
+       "*se le ha caído*",
+       "häneltä on pudonnut",
+       "myös ”Teiltä”, jos sanot *usted*"
+      ],
+      [
+       "*se nos ha caído*",
+       "meiltä on pudonnut"
+      ],
+      [
+       "*se os ha caído*",
+       "teiltä on pudonnut"
+      ],
+      [
+       "*se les ha caído*",
+       "heiltä on pudonnut"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*se* ei muutu; *me, te, le* … vaihtuvat. Kieltosana *no* tulee aivan alkuun: *No se me ha olvidado.* — Se ei ole unohtunut minulta."
+    },
+    {
+     "t": "text",
+     "s": "Verbi mukautuu asiaan, ei ihmiseen. Yksi asia — *ha*, useita — *han*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha roto el plato.",
+       "Minulta on mennyt lautanen rikki."
+      ],
+      [
+       "Se me han roto los platos.",
+       "Minulta ovat menneet lautaset rikki."
+      ],
+      [
+       "Se te ha olvidado el gorro.",
+       "Sinulta on unohtunut lakki."
+      ],
+      [
+       "¿Se os han olvidado las llaves?",
+       "Ovatko teiltä unohtuneet avaimet?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jos ihminen mainitaan, hänen edelleen tulee *a*, ja *le* tai *les* jää lauseeseen:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A María se le ha caído la cuchara.",
+       "Maríalta on pudonnut lusikka."
+      ],
+      [
+       "A los niños se les ha roto el trineo.",
+       "Lapsilta on mennyt kelkka rikki."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Eilen: *se me cayó*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Siitä, mitä tapahtui eilen tai aiemmin, käytetään sitä menneen ajan muotoa, johon kuuluu *canté* (sivu ”Mennyt aika”):"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me cayó* — *se me cayeron*",
+       "minulta putosi",
+       "yksi asia — useita"
+      ],
+      [
+       "*se me olvidó* — *se me olvidaron*",
+       "minulta unohtui"
+      ],
+      [
+       "*se me rompió* — *se me rompieron*",
+       "minulta meni rikki"
+      ],
+      [
+       "*se me quemó* — *se me quemaron*",
+       "minulta paloi (pohjaan)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer se me cayeron las gafas al agua.",
+       "Eilen minulta putosivat silmälasit veteen."
+      ],
+      [
+       "El lunes se le olvidó el cuaderno.",
+       "Maanantaina häneltä unohtui vihko."
+      ],
+      [
+       "Ayer se nos quemó la sopa.",
+       "Eilen meiltä paloi keitto pohjaan."
+      ],
+      [
+       "A la abuela se le rompió el espejo.",
+       "Isoäidiltä meni peili rikki."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vielä kolme tavallista ilmausta",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha acabado el café.",
+       "Minulta on loppunut kahvi."
+      ],
+      [
+       "Se me ha ocurrido una idea.",
+       "Mieleeni on tullut idea."
+      ],
+      [
+       "Se me olvidó llamar a Ana.",
+       "Minulta unohtui soittaa Analle."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Viimeisessä lauseessa ilmauksen *se me olvidó* jälkeen on perusmuoto: unohtui tehdä jotakin."
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "Järjestys on *se me*, ei *me se*."
+    },
+    {
+     "t": "text",
+     "s": "*He roto el plato.* tarkoittaa ”olen rikkonut lautasen”: minä tein sen. *Se me ha roto el plato.* tarkoittaa ”minulta on mennyt lautanen rikki”: niin vain sattui."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Minulta on mennyt lasi rikki. (juuri äsken)",
+       "Se me ha roto el vaso."
+      ],
+      [
+       "Tänään minulta on unohtunut vihko.",
+       "Hoy se me ha olvidado el cuaderno."
+      ],
+      [
+       "Eilen häneltä putosi kännykkä.",
+       "Ayer se le cayó el móvil."
+      ],
+      [
+       "Onko sinulta unohtunut avain? (tänään)",
+       "¿Se te ha olvidado la llave?"
+      ],
+      [
+       "Meiltä on loppunut maito.",
+       "Se nos ha acabado la leche."
+      ],
+      [
+       "Eilen Luisilta menivät silmälasit rikki.",
+       "Ayer a Luis se le rompieron las gafas."
+      ],
+      [
+       "Minulta ovat pudonneet lautaset. (juuri äsken)",
+       "Se me han caído los platos."
+      ],
+      [
+       "Eilen minulta paloi leipä.",
+       "Ayer se me quemó el pan."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan sivun ”Mennyt aika” jälkeen"
+}

@@ -1,0 +1,343 @@
+{
+ "id": "pageWhenSoThat",
+ "title": "Kun, jotta, ennen kuin",
+ "subtitle": "cuando, para que, antes de que",
+ "intro": "Subjunktiivia käytetään myös sanan ”kun” jälkeen, jos puhutaan tulevasta, sekä sanojen ”jotta” ja ”ennen kuin” jälkeen, jos toisen asian tekee joku toinen.",
+ "sections": [
+  {
+   "title": "Lyhyesti",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cuando*",
+       "kun",
+       "subjunktiivi, jos se vasta tapahtuu"
+      ],
+      [
+       "*para que*",
+       "jotta",
+       "subjunktiivi"
+      ],
+      [
+       "*antes de que*",
+       "ennen kuin",
+       "subjunktiivi"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando llegues a casa, llámame.",
+       "Kun tulet kotiin, soita minulle."
+      ],
+      [
+       "Hablo despacio para que me entiendas.",
+       "Puhun hitaasti, jotta ymmärrät minua."
+      ],
+      [
+       "Vamos a casa antes de que llueva.",
+       "Mennään kotiin, ennen kuin alkaa sataa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cuando",
+       "kun"
+      ],
+      [
+       "para que",
+       "jotta"
+      ],
+      [
+       "antes de",
+       "ennen"
+      ],
+      [
+       "hasta que",
+       "kunnes, siihen asti kun"
+      ],
+      [
+       "en cuanto",
+       "heti kun"
+      ],
+      [
+       "el tiempo",
+       "aika"
+      ],
+      [
+       "llámame",
+       "soita minulle"
+      ],
+      [
+       "entender",
+       "ymmärtää"
+      ],
+      [
+       "llover",
+       "sataa (vettä)"
+      ],
+      [
+       "lavarse",
+       "peseytyä"
+      ],
+      [
+       "esperar",
+       "odottaa"
+      ],
+      [
+       "encender la lámpara",
+       "sytyttää lamppu"
+      ],
+      [
+       "mañana",
+       "huomenna"
+      ],
+      [
+       "empezar",
+       "alkaa, aloittaa"
+      ],
+      [
+       "terminar",
+       "saada valmiiksi, lopettaa"
+      ],
+      [
+       "vámonos",
+       "lähdetään"
+      ],
+      [
+       "escríbeme",
+       "kirjoita minulle"
+      ],
+      [
+       "la música",
+       "musiikki"
+      ],
+      [
+       "ir a dormir",
+       "mennä nukkumaan"
+      ],
+      [
+       "oír → oiga",
+       "kuulla"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Muotoja, joita tarvitset tässä",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*llegar*",
+      "*volver*",
+      "*poder*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "tú",
+       "llegues",
+       "vuelvas",
+       "puedas"
+      ],
+      [
+       "él / ella",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "nosotros",
+       "lleguemos",
+       "volvamos",
+       "podamos"
+      ],
+      [
+       "vosotros",
+       "lleguéis",
+       "volváis",
+       "podáis"
+      ],
+      [
+       "ellos / ellas",
+       "lleguen",
+       "vuelvan",
+       "puedan"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Muut muodot ovat sivulla ”Haluan, että sinä…”."
+    }
+   ]
+  },
+  {
+   "title": "*cuando* — kun",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jos jotakin tapahtuu yleensä tai joka kerta, sanan *cuando* jälkeen on tavallinen preesens. Jos se vasta tapahtuu, käytetään subjunktiivia. Suomessa molemmat sanotaan samalla tavalla: ”kun tulen kotiin”. Mieti siis, tarkoitatko tapaa vai tulevaa."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando tengo tiempo, leo.",
+       "Kun minulla on aikaa, luen. (aina)"
+      ],
+      [
+       "Cuando tenga tiempo, te ayudo.",
+       "Kun minulla on aikaa, autan sinua. (myöhemmin)"
+      ],
+      [
+       "Cuando vuelva Pablo, comemos.",
+       "Kun Pablo palaa, syömme. (myöhemmin)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Samoin käytetään ilmauksia *en cuanto* (heti kun) ja *hasta que* (kunnes)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En cuanto llegue Ana, empezamos.",
+       "Heti kun Ana tulee, aloitamme."
+      ],
+      [
+       "Espera aquí hasta que vuelva.",
+       "Odota täällä, kunnes palaan."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kysymyksessä *¿cuándo?* saa painomerkin, eikä sen jälkeen käytetä tätä muotoa: *¿Cuándo vienes?* — Milloin sinä tulet?"
+    }
+   ]
+  },
+  {
+   "title": "*para que* — jotta",
+   "b": [
+    {
+     "t": "text",
+     "s": "Yksi ihminen tekee jotakin, jotta toinen voisi tehdä jotakin muuta. Jos sama ihminen tekee molemmat asiat, riittää *para* + perusmuoto."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Enciendo la lámpara para que puedas leer.",
+       "Sytytän lampun, jotta voit lukea."
+      ],
+      [
+       "Enciendo la lámpara para leer.",
+       "Sytytän lampun lukeakseni."
+      ],
+      [
+       "Abro la puerta para que salga el gato.",
+       "Avaan oven, jotta kissa pääsee ulos."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*antes de que* — ennen kuin",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sama tässäkin: eri tekijä — *antes de que* + subjunktiivi, sama tekijä — *antes de* + perusmuoto."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cierra la ventana antes de que entre el gato.",
+       "Sulje ikkuna, ennen kuin kissa tulee sisään."
+      ],
+      [
+       "Limpiamos la cocina antes de que vuelva mamá.",
+       "Siivoamme keittiön, ennen kuin äiti palaa."
+      ],
+      [
+       "Me lavo las manos antes de comer.",
+       "Pesen kädet ennen ruokailua."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "*cuando* ja *si* ovat erilaisia: sanan *si* (jos) jälkeen pysyy tavallinen preesens. *Si tengo tiempo, te ayudo.* — Jos minulla on aikaa, autan sinua. *Cuando tenga tiempo, te ayudo.* — Kun minulla on aikaa, autan sinua."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kun olet kotona, kirjoita minulle. (myöhemmin)",
+       "Cuando estés en casa, escríbeme."
+      ],
+      [
+       "Kun olen kotona, kuuntelen musiikkia. (aina)",
+       "Cuando estoy en casa, escucho música."
+      ],
+      [
+       "Annan sinulle tämän kirjan, jotta opiskelisit.",
+       "Te doy este libro para que estudies."
+      ],
+      [
+       "Lähdetään, ennen kuin opettaja saapuu.",
+       "Vámonos antes de que llegue el profesor."
+      ],
+      [
+       "Heti kun saan tämän valmiiksi, soitan sinulle.",
+       "En cuanto termine, te llamo."
+      ],
+      [
+       "Isoäiti puhuu kovaa, jotta isoisä kuulee hänet.",
+       "La abuela habla en voz alta para que el abuelo la oiga."
+      ],
+      [
+       "Suljen oven, ennen kuin menen nukkumaan. (sama tekijä)",
+       "Cierro la puerta antes de ir a dormir."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan sivun ”Haluan, että sinä…” jälkeen"
+}

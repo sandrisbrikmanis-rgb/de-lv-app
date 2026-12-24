@@ -1,0 +1,438 @@
+{
+ "id": "pageFuture",
+ "title": "Tuleva aika",
+ "subtitle": "voy a cantar, cantaré",
+ "intro": "Tulevasta ajasta käytetään espanjassa useimmiten kahta muotoa. Opettele ensin ensimmäinen: se on helpompi, ja puheessa sitä käytetään hyvin usein.",
+ "sections": [
+  {
+   "title": "Kaksi tulevan ajan muotoa",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*voy a cantar*",
+       "laulan, aion laulaa",
+       "suunnitelmat ja se, mitä pian tapahtuu; puheessa tavallisin muoto"
+      ],
+      [
+       "*cantaré*",
+       "laulan, tulen laulamaan",
+       "lupaukset, ennusteet, arvelut; usein myös kirjoituksissa ja uutisissa"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana voy a trabajar.",
+       "Huomenna teen työtä."
+      ],
+      [
+       "Te ayudaré.",
+       "Minä autan sinua."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Suomessa ei ole omaa tulevan ajan muotoa: molemmat käännetään yleensä preesensillä, ja usein sopii kumpi tahansa."
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "mañana",
+       "huomenna"
+      ],
+      [
+       "esta tarde",
+       "tänään iltapäivällä"
+      ],
+      [
+       "esta noche",
+       "tänä iltana, ensi yönä"
+      ],
+      [
+       "el lunes",
+       "maanantaina"
+      ],
+      [
+       "la semana que viene",
+       "ensi viikolla"
+      ],
+      [
+       "el año que viene",
+       "ensi vuonna"
+      ],
+      [
+       "pronto",
+       "pian"
+      ],
+      [
+       "el tiempo",
+       "aika; sää"
+      ],
+      [
+       "buen tiempo",
+       "hyvä sää"
+      ],
+      [
+       "la fiesta",
+       "juhla, juhlat"
+      ],
+      [
+       "la gente",
+       "ihmiset, väki"
+      ],
+      [
+       "el médico",
+       "lääkäri"
+      ],
+      [
+       "la verdad",
+       "totuus"
+      ],
+      [
+       "cenar",
+       "syödä illallista"
+      ],
+      [
+       "llamar",
+       "soittaa (puhelimella), kutsua"
+      ],
+      [
+       "volver",
+       "palata"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*voy a* + perusmuoto",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ota verbin *ir* preesensmuoto ja lisää *a* ja verbin perusmuoto. Vain *ir* taipuu, muu pysyy samana."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ir*",
+      "*a* + perusmuoto"
+     ],
+     "rows": [
+      [
+       "yo",
+       "voy",
+       "a cantar"
+      ],
+      [
+       "tú",
+       "vas",
+       "a cantar"
+      ],
+      [
+       "él / ella",
+       "va",
+       "a cantar"
+      ],
+      [
+       "nosotros",
+       "vamos",
+       "a cantar"
+      ],
+      [
+       "vosotros",
+       "vais",
+       "a cantar"
+      ],
+      [
+       "ellos / ellas",
+       "van",
+       "a cantar"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Esta tarde voy a comprar pan.",
+       "Tänään iltapäivällä ostan leipää."
+      ],
+      [
+       "¿Qué vas a hacer mañana?",
+       "Mitä sinä teet huomenna?"
+      ],
+      [
+       "Los niños van a jugar en el patio.",
+       "Lapset leikkivät pihalla. (kohta)"
+      ],
+      [
+       "María no va a venir hoy.",
+       "María ei tule tänään."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* on muotojen *voy, vas, va* … edellä. Sanat *me, te, lo* tulevat joko heti muotojen *voy, vas, va* … eteen tai kiinni perusmuotoon: *Lo voy a comprar* tai *Voy a comprarlo* — ostan sen. Kieltolauseessa: *No lo voy a comprar.* — En osta sitä."
+    },
+    {
+     "t": "text",
+     "s": "Ilmauksella *vamos a* voi myös ehdottaa: *¡Vamos a comer!* — Mennään syömään!"
+    }
+   ]
+  },
+  {
+   "title": "*cantaré* — yksi muoto ilman verbiä *ir*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pääte lisätään koko perusmuotoon, mitään ei oteta pois. Päätteet ovat samat verbeillä, joiden lopussa on *-ar*, *-er* tai *-ir*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantaré",
+       "comeré",
+       "viviré"
+      ],
+      [
+       "tú",
+       "cantarás",
+       "comerás",
+       "vivirás"
+      ],
+      [
+       "él / ella",
+       "cantará",
+       "comerá",
+       "vivirá"
+      ],
+      [
+       "nosotros",
+       "cantaremos",
+       "comeremos",
+       "viviremos"
+      ],
+      [
+       "vosotros",
+       "cantaréis",
+       "comeréis",
+       "viviréis"
+      ],
+      [
+       "ellos / ellas",
+       "cantarán",
+       "comerán",
+       "vivirán"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Paino on päätteellä. Painomerkki on kaikissa muodoissa paitsi muodossa *nosotros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El abuelo volverá pronto.",
+       "Isoisä palaa pian."
+      ],
+      [
+       "El año que viene viviremos en Madrid.",
+       "Ensi vuonna asumme Madridissa."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Joillakin usein käytetyillä verbeillä päätteen edellä oleva osa muuttuu, mutta päätteet pysyvät samoina: *haré, harás, hará* …"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer → *haré*",
+       "minä teen"
+      ],
+      [
+       "decir → *diré*",
+       "minä sanon"
+      ],
+      [
+       "tener → *tendré*",
+       "minulla on"
+      ],
+      [
+       "venir → *vendré*",
+       "minä tulen"
+      ],
+      [
+       "salir → *saldré*",
+       "minä menen ulos"
+      ],
+      [
+       "poner → *pondré*",
+       "minä panen"
+      ],
+      [
+       "poder → *podré*",
+       "minä voin"
+      ],
+      [
+       "querer → *querré*",
+       "minä haluan"
+      ],
+      [
+       "hay → *habrá*",
+       "on (jossakin on jotakin)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana hará buen tiempo.",
+       "Huomenna on hyvä sää."
+      ],
+      [
+       "¿Cuándo vendrás?",
+       "Milloin sinä tulet?"
+      ],
+      [
+       "Mañana no podré ayudarte.",
+       "Huomenna en voi auttaa sinua."
+      ],
+      [
+       "En la fiesta habrá mucha gente.",
+       "Juhlissa on paljon ihmisiä."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mikä muoto valitaan?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jos et tiedä, kumman valitset, puheessa sopii yleensä *voy a* + perusmuoto. Lupauksiin ja ennusteisiin sopii hyvin myös *cantaré*."
+    },
+    {
+     "t": "text",
+     "s": "Jos kaikki on jo sovittu, usein riittävät preesens ja ajan ilmaus, aivan kuten suomessa:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lunes voy al médico.",
+       "Maanantaina menen lääkäriin."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Toisella muodolla voi myös arvella, mitä nyt on. Suomessa sanotaan silloin ”varmaankin” tai ”luultavasti”:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Dónde está Pablo? — Estará en la cocina.",
+       "Missä Pablo on? — Hän on varmaankin keittiössä."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Voy a la cocina.*",
+       "Menen keittiöön.",
+       "sanan *a* jälkeen on paikka: se on menemistä"
+      ],
+      [
+       "*Voy a comer.*",
+       "Syön kohta. Aion syödä.",
+       "sanan *a* jälkeen on perusmuoto: se on yleensä tulevaa aikaa"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Älä unohda sanaa *a*: oikein on *voy a cantar*, ei *voy cantar*."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Tänä iltana luen kirjaa. (käytä: *ir a*)",
+       "Esta noche voy a leer un libro."
+      ],
+      [
+       "Mitä te teette huomenna? (ystäville; käytä: *ir a*)",
+       "¿Qué vais a hacer mañana?"
+      ],
+      [
+       "Emme syö illallista kotona. (käytä: *ir a*)",
+       "No vamos a cenar en casa."
+      ],
+      [
+       "Ana kirjoittaa kirjeen. (käytä: *ir a*)",
+       "Ana va a escribir una carta."
+      ],
+      [
+       "Soitan sinulle maanantaina. (yksi tulevan ajan muoto, ilman verbiä *ir*)",
+       "Te llamaré el lunes."
+      ],
+      [
+       "Sanon totuuden. (tuleva aika ilman verbiä *ir*)",
+       "Diré la verdad."
+      ],
+      [
+       "Ensi viikolla minulla on paljon aikaa. (tuleva aika ilman verbiä *ir*)",
+       "La semana que viene tendré mucho tiempo."
+      ],
+      [
+       "Lapset tulevat pian. (tuleva aika ilman verbiä *ir*)",
+       "Los niños vendrán pronto."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 20 jälkeen"
+}

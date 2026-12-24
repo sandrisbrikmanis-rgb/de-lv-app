@@ -1,0 +1,372 @@
+{
+ "id": "pageDont",
+ "title": "Älä tee!",
+ "subtitle": "no comas, no te sientes, no lo hagas",
+ "intro": "Kun jotakin kielletään, sana ”no” ei yksin riitä: espanjassa myös verbi muuttuu.",
+ "sections": [
+  {
+   "title": "Eri muoto kuin ”tee!”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Käskyn *come* (syö!) tunnet jo. Mutta ”älä syö!” ei ole *no come* vaan *no comas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Come la sopa!",
+       "Syö keitto!"
+      ],
+      [
+       "¡No comas las bayas!",
+       "Älä syö marjoja!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Muodot ovat samat, jotka opetetaan sivulla ”Haluan, että sinä…”. Voit muistaa ne myös näin: ota kohtelias käsky (oppitunti 7) ja lisää *-s*. *cante* → *no cantes*, *abra* → *no abras*."
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "gritar",
+       "huutaa"
+      ],
+      [
+       "tocar",
+       "koskea, koskettaa"
+      ],
+      [
+       "esperar",
+       "odottaa"
+      ],
+      [
+       "olvidar",
+       "unohtaa"
+      ],
+      [
+       "preocuparse",
+       "huolestua, olla huolissaan"
+      ],
+      [
+       "fumar",
+       "polttaa (tupakkaa)"
+      ],
+      [
+       "nada",
+       "ei mikään, ei mitään"
+      ],
+      [
+       "sin",
+       "ilman"
+      ],
+      [
+       "todavía",
+       "vielä"
+      ],
+      [
+       "por favor",
+       "ole hyvä, olkaa hyvä (pyynnössä)"
+      ],
+      [
+       "triste",
+       "surullinen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Miten se muodostetaan",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jos verbin lopussa on *-ar*, päätteessä on *e*, mutta jos lopussa on *-er* tai *-ir*, päätteessä on *a*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*canta* → *no cantes*",
+       "laula! → älä laula!"
+      ],
+      [
+       "*come* → *no comas*",
+       "syö! → älä syö!"
+      ],
+      [
+       "*abre* → *no abras*",
+       "avaa! → älä avaa!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pääte näyttää, ketä puhutellaan:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*no cantes*, *no comas*, *no abras*",
+       "älä laula, älä syö, älä avaa",
+       "tú — yhdelle ystävälle"
+      ],
+      [
+       "*no cantéis*, *no comáis*, *no abráis*",
+       "älkää laulako, älkää syökö, älkää avatko",
+       "vosotros — usealle ystävälle"
+      ],
+      [
+       "*no cante*, *no coma*, *no abra*",
+       "älkää laulako, älkää syökö, älkää avatko",
+       "usted — yhdelle ihmiselle, kohteliaasti"
+      ],
+      [
+       "*no canten*, *no coman*, *no abran*",
+       "älkää laulako, älkää syökö, älkää avatko",
+       "ustedes — usealle, kohteliaasti"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No cantes ahora.",
+       "Älä laula nyt!"
+      ],
+      [
+       "No abráis la ventana.",
+       "Älkää avatko ikkunaa! (ystäville)"
+      ],
+      [
+       "Señora García, no abra la puerta.",
+       "Rouva García, älkää avatko ovea!"
+      ],
+      [
+       "No griten, por favor.",
+       "Älkää huutako, olkaa hyvä! (kohteliaasti, usealle)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Muodoissa *usted* ja *ustedes* kielto on samanlainen kuin tavallinen käsky: *abra* — *no abra*. Meksikossa ei sanota *vosotros*: myös ystäville sanotaan *no canten*."
+    }
+   ]
+  },
+  {
+   "title": "Usein käytettyjä epäsäännöllisiä verbejä",
+   "b": [
+    {
+     "t": "text",
+     "s": "Monissa auttaa muoto *yo*: *hago* → *no hagas*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer (*hago*) → *no hagas*",
+       "älä tee"
+      ],
+      [
+       "decir (*digo*) → *no digas*",
+       "älä sano"
+      ],
+      [
+       "salir (*salgo*) → *no salgas*",
+       "älä mene ulos"
+      ],
+      [
+       "venir (*vengo*) → *no vengas*",
+       "älä tule"
+      ],
+      [
+       "poner (*pongo*) → *no pongas*",
+       "älä pane"
+      ],
+      [
+       "cerrar (*cierro*) → *no cierres*",
+       "älä sulje"
+      ],
+      [
+       "ir → *no vayas*",
+       "älä mene"
+      ],
+      [
+       "ser → *no seas*",
+       "älä ole",
+       "millainen olet: *no seas perezoso*"
+      ],
+      [
+       "estar → *no estés*",
+       "älä ole",
+       "miltä sinusta tuntuu: *no estés triste*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Joskus kirjain vaihtuu, jotta äänne pysyisi samana: *tocar* → *no toques*, *jugar* → *no juegues*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salgas sin el gorro.",
+       "Älä mene ulos ilman lakkia!"
+      ],
+      [
+       "No digas nada.",
+       "Älä sano mitään!"
+      ],
+      [
+       "No vayas al bosque de noche.",
+       "Älä mene yöllä metsään!"
+      ],
+      [
+       "No seas perezoso.",
+       "Älä ole laiska!"
+      ],
+      [
+       "No toques el cuchillo.",
+       "Älä koske veitseen!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Minne *me, te, lo* pannaan",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tavallisessa käskyssä nämä pikkusanat kirjoitetaan loppuun, yhteen verbin kanssa. Kiellossa ne ovat erikseen, sanan *no* ja verbin välissä."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siéntate* → *no te sientes*",
+       "istuudu! → älä istuudu!"
+      ],
+      [
+       "*sentaos* → *no os sentéis*",
+       "istuutukaa! → älkää istuutuko! (ystäville)"
+      ],
+      [
+       "*siéntese* → *no se siente*",
+       "istuutukaa! → älkää istuutuko! (kohteliaasti, yhdelle)"
+      ],
+      [
+       "*ayúdame* → *no me ayudes*",
+       "auta minua! → älä auta minua!"
+      ],
+      [
+       "*hazlo* → *no lo hagas*",
+       "tee se! → älä tee sitä!"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No te levantes.",
+       "Älä nouse ylös!"
+      ],
+      [
+       "No me esperes.",
+       "Älä odota minua!"
+      ],
+      [
+       "No os sentéis en el suelo.",
+       "Älkää istuutuko lattialle! (ystäville)"
+      ],
+      [
+       "No lo abras todavía.",
+       "Älä avaa sitä vielä!"
+      ],
+      [
+       "No te preocupes.",
+       "Älä ole huolissasi!"
+      ],
+      [
+       "Señora García, no se preocupe.",
+       "Rouva García, älkää olko huolissanne!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jos pikkusanoja on kaksi, ensin sanotaan kenelle, sitten mitä: *No me lo digas.* — Älä sano sitä minulle!"
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "*No canta.* ei ole käsky. Se tarkoittaa ”hän ei laula”. ”Älä laula!” on *No cantes.*"
+    },
+    {
+     "t": "text",
+     "s": "Kylteissä, jotka on tarkoitettu kaikille, käytetään usein perusmuotoa. Suomeksi niissä sanotaan usein ”ei saa”: *No tocar.* — Ei saa koskea! *No fumar.* — Ei saa polttaa!"
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Älä syö nyt!",
+       "No comas ahora."
+      ],
+      [
+       "Älä avaa ikkunaa!",
+       "No abras la ventana."
+      ],
+      [
+       "Älkää puhuko! (ystäville)",
+       "No habléis."
+      ],
+      [
+       "Älä istuudu pöydälle!",
+       "No te sientes en la mesa."
+      ],
+      [
+       "Älä huuda!",
+       "No grites."
+      ],
+      [
+       "Älä tee sitä!",
+       "No lo hagas."
+      ],
+      [
+       "Rouva García, älkää tulko tänään!",
+       "Señora García, no venga hoy."
+      ],
+      [
+       "Älä unohda avaimia!",
+       "No olvides las llaves."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan sivun ”Haluan, että sinä…” jälkeen"
+}

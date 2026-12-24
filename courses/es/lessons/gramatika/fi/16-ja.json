@@ -1,0 +1,263 @@
+{
+ "id": "pageIf",
+ "title": "Jos",
+ "subtitle": "si + tagadne",
+ "intro": "Sanalla *si* ilmaistaan ehto: jos on aikaa, jos haluat, jos sataa. Sanan *si* jälkeen käytetään tavallista preesensiä myös silloin, kun puhutaan tulevasta.",
+ "sections": [
+  {
+   "title": "Lyhyesti",
+   "b": [
+    {
+     "t": "text",
+     "s": "*si* + preesens, ja toisessa osassa preesens, tuleva aika tai käsky."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si quieres, te ayudo.",
+       "Jos haluat, autan sinua."
+      ],
+      [
+       "Si llueve, jugamos en casa.",
+       "Jos sataa, leikimme kotona."
+      ],
+      [
+       "Si tienes tiempo, ven.",
+       "Jos sinulla on aikaa, tule."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el tiempo",
+       "aika"
+      ],
+      [
+       "llueve",
+       "sataa"
+      ],
+      [
+       "hace frío",
+       "on kylmä"
+      ],
+      [
+       "mañana",
+       "huomenna"
+      ],
+      [
+       "el hambre",
+       "nälkä"
+      ],
+      [
+       "tener hambre",
+       "olla nälkä"
+      ],
+      [
+       "la sed",
+       "jano"
+      ],
+      [
+       "tener sed",
+       "olla jano"
+      ],
+      [
+       "tarde",
+       "myöhään"
+      ],
+      [
+       "llegar tarde",
+       "myöhästyä, tulla liian myöhään"
+      ],
+      [
+       "saber",
+       "tietää"
+      ],
+      [
+       "no sé",
+       "en tiedä"
+      ],
+      [
+       "entender (entiendo)",
+       "ymmärtää (minä ymmärrän)"
+      ],
+      [
+       "quédate",
+       "jää (käsky verbistä ”jäädä”)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanan *si* jälkeen — preesens, ei tuleva aika",
+   "b": [
+    {
+     "t": "text",
+     "s": "Suomeksikin sanotaan ”jos sataa”, vaikka puhutaan huomisesta. Espanjassa on samoin: sanan *si* jälkeen ei tällaisissa lauseissa käytetä tulevan ajan muotoa."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "jos sataa",
+       "*si llueve*"
+      ],
+      [
+       "jos sinulla on aikaa",
+       "*si tienes tiempo*"
+      ],
+      [
+       "jos he tulevat",
+       "*si vienen*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si mañana hace frío, no vamos al lago.",
+       "Jos huomenna on kylmä, emme mene järvelle."
+      ],
+      [
+       "Si estás enfermo, quédate en casa.",
+       "Jos olet sairas, jää kotiin."
+      ],
+      [
+       "Puedes coger una manzana si tienes hambre.",
+       "Voit ottaa omenan, jos sinulla on nälkä."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jos lause alkaa sanalla *si*, tämän osan jälkeen tulee pilkku. Jos *si* on keskellä, pilkkua ei yleensä käytetä, toisin kuin suomessa."
+    },
+    {
+     "t": "text",
+     "s": "Tässä puhutaan siitä, mikä voi todella tapahtua. Lause ”jos minulla olisi auto” vaatii muita muotoja, eikä niitä opeteta tällä sivulla."
+    }
+   ]
+  },
+  {
+   "title": "*por si* ja *si no*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*por si* — siltä varalta, että. Myös ilmauksen *por si* jälkeen voi käyttää tavallista preesensiä."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo el gorro por si hace frío.",
+       "Otan lakin siltä varalta, että on kylmä."
+      ],
+      [
+       "Lleva agua por si tienes sed.",
+       "Ota mukaan vettä siltä varalta, että sinulla on jano."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*si no* — jos ei, muuten. Se kirjoitetaan kahtena sanana. *sino* yhtenä sanana tarkoittaa ”vaan” (ei tämä vaan tuo)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si no quieres la sopa, come pan.",
+       "Jos et halua keittoa, syö leipää."
+      ],
+      [
+       "Corre; si no, llegamos tarde.",
+       "Juokse, muuten myöhästymme."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*si* — myös suomen ”-ko/-kö”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ilmausten ”en tiedä”, ”kysyä” ja muiden samanlaisten jälkeen *si* vastaa suomen päätettä ”-ko/-kö”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé si Ana está en casa.",
+       "En tiedä, onko Ana kotona."
+      ],
+      [
+       "¿Sabes si hay pan?",
+       "Tiedätkö, onko leipää?"
+      ],
+      [
+       "El profesor pregunta si entendemos el libro.",
+       "Opettaja kysyy, ymmärrämmekö kirjan."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tavallisessa kysymyksessä pääte ”-ko/-kö” jää espanjassa kokonaan pois: *¿Vienes?* — Tuletko sinä?"
+    },
+    {
+     "t": "text",
+     "s": "Katso tarkasti painomerkkiä: *sí* — kyllä, *si* — jos, -ko/-kö."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jos haluat, voit tulla minun kanssani.",
+       "Si quieres, puedes venir conmigo."
+      ],
+      [
+       "Jos huomenna sataa, jään kotiin.",
+       "Si mañana llueve, me quedo en casa."
+      ],
+      [
+       "Jos minulla on aikaa, kirjoitan sinulle kirjeen.",
+       "Si tengo tiempo, te escribo una carta."
+      ],
+      [
+       "Avaa ikkuna, jos voit.",
+       "Abre la ventana si puedes."
+      ],
+      [
+       "En tiedä, tuleeko Pablo tänään.",
+       "No sé si Pablo viene hoy."
+      ],
+      [
+       "Otan vettä siltä varalta, että lapsilla on jano.",
+       "Cojo agua por si los niños tienen sed."
+      ],
+      [
+       "Jos et ymmärrä, kysy opettajalta.",
+       "Si no entiendes, pregunta al profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 21 jälkeen"
+}

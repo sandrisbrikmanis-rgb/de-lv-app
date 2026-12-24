@@ -1,0 +1,348 @@
+{
+ "id": "pageNegation",
+ "title": "Ei kukaan, ei mitään, ei koskaan, ei myöskään",
+ "subtitle": "nadie, nada, nunca, tampoco",
+ "intro": "Suomessa kieltoverbi on aina mukana: ”kukaan ei tule”. Espanjassa sana ”no” tarvitaan tällaisissa lauseissa vain joskus. Tällä sivulla opit, milloin.",
+ "sections": [
+  {
+   "title": "Tärkeimmät sanat",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nadie*",
+       "ei kukaan",
+       "ihmisistä"
+      ],
+      [
+       "*nada*",
+       "ei mikään, ei mitään",
+       "asioista"
+      ],
+      [
+       "*nunca*",
+       "ei koskaan"
+      ],
+      [
+       "*ninguno, ninguna*",
+       "ei kukaan, ei yksikään",
+       "tietystä joukosta"
+      ],
+      [
+       "*tampoco*",
+       "ei myöskään"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No hay nadie en casa.",
+       "Kotona ei ole ketään."
+      ],
+      [
+       "No quiero nada.",
+       "En halua mitään."
+      ],
+      [
+       "Luis no canta nunca.",
+       "Luis ei koskaan laula."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguien",
+       "joku"
+      ],
+      [
+       "algo",
+       "jokin, jotakin"
+      ],
+      [
+       "también",
+       "myös"
+      ],
+      [
+       "todavía",
+       "vielä"
+      ],
+      [
+       "ya no",
+       "ei enää"
+      ],
+      [
+       "todavía no",
+       "ei vielä"
+      ],
+      [
+       "la carne",
+       "liha"
+      ],
+      [
+       "el tiempo",
+       "aika"
+      ],
+      [
+       "la verdad",
+       "totuus"
+      ],
+      [
+       "saber (yo sé)",
+       "tietää (minä tiedän)"
+      ],
+      [
+       "conocer (yo conozco)",
+       "tuntea (minä tunnen)"
+      ],
+      [
+       "mis",
+       "minun (useita asioita)"
+      ],
+      [
+       "fumar",
+       "polttaa (tupakkaa)"
+      ],
+      [
+       "dormir",
+       "nukkua"
+      ],
+      [
+       "el bebé",
+       "vauva"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Milloin tarvitaan *no*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jos *nadie, nada, nunca, ninguno* tai *tampoco* on verbin jäljessä, verbin edellä täytyy olla *no*. Jos ne ovat verbin edellä, sanaa *no* ei käytetä."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*No viene nadie.*",
+       "Kukaan ei tule.",
+       "*no* + verbi + *nadie*"
+      ],
+      [
+       "*Nadie viene.*",
+       "Kukaan ei tule.",
+       "*nadie* + verbi, ilman sanaa *no*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Nunca como carne.",
+       "En koskaan syö lihaa."
+      ],
+      [
+       "No como carne nunca.",
+       "En syö lihaa koskaan."
+      ],
+      [
+       "Nadie sabe la verdad.",
+       "Kukaan ei tiedä totuutta."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kun *nada* on objekti (”ei mitään”), se on yleensä verbin jäljessä: *No veo nada.* — En näe mitään."
+    },
+    {
+     "t": "text",
+     "s": "Samassa lauseessa voi olla useampikin tällainen sana: *Nunca dice nada.* — Hän ei koskaan sano mitään."
+    }
+   ]
+  },
+  {
+   "title": "*nadie, nada, ninguno*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jos *nadie* on objekti (ei ketään, ei kenellekään), sen eteen tulee *a*, kuten muidenkin ihmisten eteen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No conozco a nadie aquí.",
+       "En tunne täällä ketään."
+      ],
+      [
+       "No le digo nada a nadie.",
+       "En sano kenellekään mitään."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*ninguno, ninguna* sanotaan, kun puhutaan tietystä joukosta: ei kukaan heistä, ei yksikään niistä. Maskuliinisen substantiivin edessä on *ningún* (oppitunti 11)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ninguno de mis amigos fuma.",
+       "Kukaan ystävistäni ei polta."
+      ],
+      [
+       "No conozco a ninguna de estas mujeres.",
+       "En tunne ketään näistä naisista."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* voi tarkoittaa myös ”ei yhtään”: *No me gusta nada.* — En pidä siitä yhtään."
+    }
+   ]
+  },
+  {
+   "title": "*también* ja *tampoco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*también* — myös, *tampoco* — ei myöskään. Ilmausta *también no* ei tässä merkityksessä sanota."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo tiempo. — Yo tampoco.",
+       "Minulla ei ole aikaa. — Ei minullakaan."
+      ],
+      [
+       "Pablo no viene y Ana tampoco.",
+       "Pablo ei tule, eikä Anakaan."
+      ],
+      [
+       "Yo tampoco lo sé.",
+       "En minäkään tiedä sitä."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Lauseeseen, jossa on *me gusta*, vastataan *a mí también* tai *a mí tampoco*, ei *yo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me gusta esta sopa. — A mí tampoco.",
+       "Tämä keitto ei maistu minulle. — Ei minullekaan."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*todavía no* ja *ya no*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*todavía no*",
+       "ei vielä",
+       "se ei ole vielä alkanut tai tapahtunut"
+      ],
+      [
+       "*ya no*",
+       "ei enää",
+       "ennen oli, nyt ei ole"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé todavía no habla.",
+       "Vauva ei puhu vielä."
+      ],
+      [
+       "El abuelo ya no trabaja.",
+       "Isoisä ei tee enää työtä."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "Suomessa kieltoverbi on mukana myös silloin, kun lause alkaa sanalla ”kukaan”: ”kukaan ei tule”. Espanjassa *Nadie no viene* on tässä merkityksessä virhe. Oikein on *Nadie viene* tai *No viene nadie*."
+    },
+    {
+     "t": "text",
+     "s": "Kieltolauseessa sanat vaihtuvat, kuten suomessa ”joku” → ”kukaan” ja ”jotakin” → ”mitään”: *alguien* → *nadie*, *algo* → *nada*. *¿Ves algo? — No, no veo nada.* — Näetkö jotakin? — Ei, en näe mitään."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Pihalla ei ole ketään.",
+       "No hay nadie en el patio."
+      ],
+      [
+       "Hän ei koskaan polta. (aloita sanalla *nunca*)",
+       "Nunca fuma."
+      ],
+      [
+       "En tee tänään mitään.",
+       "Hoy no hago nada."
+      ],
+      [
+       "Kukaan ei tee työtä. (aloita sanalla *nadie*)",
+       "Nadie trabaja."
+      ],
+      [
+       "En auta ketään.",
+       "No ayudo a nadie."
+      ],
+      [
+       "María ei halua laulaa. En minäkään.",
+       "María no quiere cantar. Yo tampoco."
+      ],
+      [
+       "Lapset eivät nuku vielä.",
+       "Los niños todavía no duermen."
+      ],
+      [
+       "Emme asu enää täällä.",
+       "Ya no vivimos aquí."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 20 jälkeen"
+}

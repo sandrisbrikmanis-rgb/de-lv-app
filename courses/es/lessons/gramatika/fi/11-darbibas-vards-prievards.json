@@ -1,0 +1,442 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Verbi ja prepositio",
+ "subtitle": "pensar en, soñar con, hablar de",
+ "intro": "Monilla verbeillä on oma prepositionsa. Sitä ei voi päätellä suomen sijamuodosta, joten opettele molemmat yhdessä.",
+ "sections": [
+  {
+   "title": "Jokaisella oma prepositionsa",
+   "b": [
+    {
+     "t": "text",
+     "s": "Suomessa verbi vaatii tietyn sijamuodon, espanjassa tietyn preposition. Näissä kolmessa lauseessa on joka kerta eri prepositio:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso en ti.",
+       "Ajattelen sinua."
+      ],
+      [
+       "Sueño con una casa grande.",
+       "Haaveilen isosta talosta."
+      ],
+      [
+       "Hablamos de la escuela.",
+       "Puhumme koulusta."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Preposition jälkeen voi olla substantiivi, *mí, ti, él* … tai verbi perusmuodossa. Kysymyksessä prepositio on aivan alussa: *¿De qué habláis?* — Mistä te puhutte?"
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la fiesta",
+       "juhla, juhlat"
+      ],
+      [
+       "el fútbol",
+       "jalkapallo"
+      ],
+      [
+       "el tiempo",
+       "aika"
+      ],
+      [
+       "la familia",
+       "perhe"
+      ],
+      [
+       "el juego",
+       "peli, leikki"
+      ],
+      [
+       "el viaje",
+       "matka"
+      ],
+      [
+       "el mar",
+       "meri"
+      ],
+      [
+       "la música",
+       "musiikki"
+      ],
+      [
+       "llorar",
+       "itkeä"
+      ],
+      [
+       "siempre",
+       "aina"
+      ],
+      [
+       "mi, mis",
+       "minun"
+      ],
+      [
+       "su",
+       "hänen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prepositio *a*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ayudar a*",
+       "auttaa (jotakuta; tekemään jotakin)"
+      ],
+      [
+       "*empezar a*",
+       "alkaa (tehdä jotakin)",
+       "*empiezo, empieza*"
+      ],
+      [
+       "*aprender a*",
+       "oppia (tekemään jotakin)"
+      ],
+      [
+       "*jugar a*",
+       "pelata (jotakin peliä)",
+       "*juego, juega*"
+      ],
+      [
+       "*invitar a*",
+       "kutsua johonkin"
+      ],
+      [
+       "*parecerse a*",
+       "muistuttaa jotakuta, olla jonkun näköinen",
+       "*me parezco, se parece*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a leer.",
+       "Poika alkaa lukea."
+      ],
+      [
+       "Los niños juegan al fútbol.",
+       "Lapset pelaavat jalkapalloa."
+      ],
+      [
+       "Invito a mis amigos a la fiesta.",
+       "Kutsun ystäväni juhliin."
+      ],
+      [
+       "Ana se parece a su madre.",
+       "Ana on äitinsä näköinen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prepositio *de*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hablar de*",
+       "puhua jostakin"
+      ],
+      [
+       "*acordarse de*",
+       "muistaa",
+       "*me acuerdo, se acuerda*"
+      ],
+      [
+       "*olvidarse de*",
+       "unohtaa"
+      ],
+      [
+       "*depender de*",
+       "riippua jostakin"
+      ],
+      [
+       "*reírse de*",
+       "nauraa jollekin",
+       "*me río, se ríe*"
+      ],
+      [
+       "*enamorarse de*",
+       "rakastua"
+      ],
+      [
+       "*dejar de*",
+       "lakata (tekemästä jotakin)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me acuerdo de la canción.",
+       "En muista laulua."
+      ],
+      [
+       "Depende del tiempo.",
+       "Se riippuu säästä."
+      ],
+      [
+       "Luis se ríe del gato.",
+       "Luis nauraa kissalle."
+      ],
+      [
+       "La niña deja de llorar.",
+       "Tyttö lakkaa itkemästä."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prepositio *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*pensar en*",
+       "ajatella jotakin",
+       "*pienso, piensa*"
+      ],
+      [
+       "*creer en*",
+       "uskoa johonkin"
+      ],
+      [
+       "*confiar en*",
+       "luottaa johonkuhun",
+       "*confío, confía*"
+      ],
+      [
+       "*participar en*",
+       "osallistua"
+      ],
+      [
+       "*fijarse en*",
+       "kiinnittää huomiota"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso mucho en mi familia.",
+       "Ajattelen paljon perhettäni."
+      ],
+      [
+       "Confío en ti.",
+       "Luotan sinuun."
+      ],
+      [
+       "Los alumnos participan en el juego.",
+       "Oppilaat osallistuvat peliin."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prepositio *con*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*soñar con*",
+       "haaveilla jostakin, nähdä unta jostakin",
+       "*sueño, sueña*"
+      ],
+      [
+       "*casarse con*",
+       "mennä naimisiin jonkun kanssa"
+      ],
+      [
+       "*encontrarse con*",
+       "tavata, kohdata",
+       "*me encuentro, se encuentra*"
+      ],
+      [
+       "*contar con*",
+       "laskea jonkun varaan, luottaa saavansa apua",
+       "*cuento, cuenta*"
+      ],
+      [
+       "*enfadarse con*",
+       "suuttua jollekulle"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sueño con vivir junto al mar.",
+       "Haaveilen asumisesta meren rannalla."
+      ],
+      [
+       "Elena se casa con Pablo.",
+       "Elena menee naimisiin Pablon kanssa."
+      ],
+      [
+       "Siempre cuento contigo.",
+       "Lasken aina sinun varaasi."
+      ],
+      [
+       "La madre se enfada con el perro.",
+       "Äiti suuttuu koiralle."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prepositio *por*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*preocuparse por*",
+       "olla huolissaan jostakusta"
+      ],
+      [
+       "*preguntar por*",
+       "kysyä jotakuta, tiedustella"
+      ],
+      [
+       "*interesarse por*",
+       "olla kiinnostunut jostakin"
+      ],
+      [
+       "*dar las gracias por*",
+       "kiittää jostakin"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La abuela se preocupa por nosotros.",
+       "Isoäiti on huolissaan meistä."
+      ],
+      [
+       "Un hombre pregunta por ti.",
+       "Eräs mies kysyy sinua."
+      ],
+      [
+       "María se interesa por la música.",
+       "María on kiinnostunut musiikista."
+      ],
+      [
+       "Te doy las gracias por la carta.",
+       "Kiitän sinua kirjeestä."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "Prepositio voi muuttaa verbin merkityksen:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "contar — *contar con*",
+       "laskea, kertoa — laskea jonkun varaan"
+      ],
+      [
+       "dejar — *dejar de*",
+       "panna, jättää — lakata"
+      ],
+      [
+       "preguntar a — *preguntar por*",
+       "kysyä joltakulta — kysyä jotakuta"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Joskus verbi ei tarvitse prepositiota lainkaan: *mirar el árbol* — katsoa puuta."
+    },
+    {
+     "t": "text",
+     "s": "*acordarse de* ja *recordar* tarkoittavat molemmat ”muistaa”, mutta verbin *recordar* jälkeen ei tule prepositiota: *Recuerdo la canción.* — Muistan laulun."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mistä sinä haaveilet?",
+       "¿Con qué sueñas?"
+      ],
+      [
+       "Ajattelemme matkaa.",
+       "Pensamos en el viaje."
+      ],
+      [
+       "Poika on isänsä näköinen. (verbi, ei adjektiivi)",
+       "El niño se parece a su padre."
+      ],
+      [
+       "Alamme tehdä työtä.",
+       "Empezamos a trabajar."
+      ],
+      [
+       "Muistatko minut? (verbi, jonka jälkeen on prepositio)",
+       "¿Te acuerdas de mí?"
+      ],
+      [
+       "He puhuvat kirjasta.",
+       "Hablan del libro."
+      ],
+      [
+       "Opettaja on huolissaan oppilaista. (nainen; käytä verbiä)",
+       "La profesora se preocupa por los alumnos."
+      ],
+      [
+       "Ana menee naimisiin Luisin kanssa.",
+       "Ana se casa con Luis."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 21 jälkeen"
+}
