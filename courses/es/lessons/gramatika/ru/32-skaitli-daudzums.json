@@ -1,0 +1,534 @@
+{
+ "id": "pageNumbers",
+ "title": "Числа и количество",
+ "subtitle": "treinta y uno, doscientas, la mitad",
+ "intro": "Числа от 1 до 10 ты уже знаешь. Здесь — числа побольше, счёт, дроби и то, как сказать «литр молока» и «больше ста».",
+ "sections": [
+  {
+   "title": "Краткий обзор",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo treinta y dos libros.",
+       "У меня тридцать две книги."
+      ],
+      [
+       "Dos más dos son cuatro.",
+       "Два плюс два — четыре."
+      ],
+      [
+       "Compro un litro de leche.",
+       "Я покупаю литр молока."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Слова",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "costar (cuesta, cuestan)",
+       "стоить"
+      ],
+      [
+       "el euro",
+       "евро"
+      ],
+      [
+       "la página",
+       "страница"
+      ],
+      [
+       "la persona",
+       "человек"
+      ],
+      [
+       "el pueblo",
+       "деревня"
+      ],
+      [
+       "el litro",
+       "литр"
+      ],
+      [
+       "el kilo",
+       "килограмм"
+      ],
+      [
+       "la harina",
+       "мука"
+      ],
+      [
+       "la patata",
+       "картофелина"
+      ],
+      [
+       "entender (entiendo)",
+       "понимать"
+      ],
+      [
+       "dormir (duermo)",
+       "спать"
+      ],
+      [
+       "comprar",
+       "покупать"
+      ],
+      [
+       "necesitar",
+       "нуждаться"
+      ],
+      [
+       "beber",
+       "пить"
+      ],
+      [
+       "estudiar",
+       "учиться"
+      ],
+      [
+       "caro, cara",
+       "дорогой, дорогая"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "От 11 до 100",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "once",
+       "11"
+      ],
+      [
+       "doce",
+       "12"
+      ],
+      [
+       "trece",
+       "13"
+      ],
+      [
+       "catorce",
+       "14"
+      ],
+      [
+       "quince",
+       "15"
+      ],
+      [
+       "dieciséis",
+       "16"
+      ],
+      [
+       "diecisiete",
+       "17"
+      ],
+      [
+       "dieciocho",
+       "18"
+      ],
+      [
+       "diecinueve",
+       "19"
+      ],
+      [
+       "veinte",
+       "20"
+      ],
+      [
+       "veintiuno",
+       "21"
+      ],
+      [
+       "veintidós",
+       "22"
+      ],
+      [
+       "treinta",
+       "30"
+      ],
+      [
+       "treinta y uno",
+       "31"
+      ],
+      [
+       "treinta y dos",
+       "32"
+      ],
+      [
+       "cuarenta",
+       "40"
+      ],
+      [
+       "cincuenta",
+       "50"
+      ],
+      [
+       "sesenta",
+       "60"
+      ],
+      [
+       "setenta",
+       "70"
+      ],
+      [
+       "ochenta",
+       "80"
+      ],
+      [
+       "noventa",
+       "90"
+      ],
+      [
+       "cien",
+       "100"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "До 29 число пишут в одно слово: *veinticuatro* (24). От 31 до 99 между десятками и единицами ставят *y*: *cuarenta y cinco* (45). Знак ударения есть в словах *dieciséis, veintidós, veintitrés, veintiséis* и в форме *veintiún*."
+    },
+    {
+     "t": "text",
+     "s": "Если число оканчивается на «один», перед существительным мужского рода говорят *veintiún*, *treinta y un*, а перед существительным женского рода — *veintiuna*, *treinta y una*. Существительное стоит во множественном числе."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi padre tiene cuarenta y un años.",
+       "Моему отцу сорок один год."
+      ],
+      [
+       "En la escuela hay veintiuna mesas.",
+       "В школе двадцать один стол."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cien*, *ciento*, *doscientos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ровно сто — *cien*; так говорят и перед *mil*: *cien mil*. От 101 до 199 говорят *ciento*, и после него *y* не ставят: *ciento uno* (101), *ciento veinte* (120)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doscientos, doscientas",
+       "200"
+      ],
+      [
+       "trescientos, trescientas",
+       "300"
+      ],
+      [
+       "cuatrocientos, cuatrocientas",
+       "400"
+      ],
+      [
+       "quinientos, quinientas",
+       "500",
+       "особая форма"
+      ],
+      [
+       "seiscientos, seiscientas",
+       "600"
+      ],
+      [
+       "setecientos, setecientas",
+       "700",
+       "*sete-*, а не *siete-*"
+      ],
+      [
+       "ochocientos, ochocientas",
+       "800"
+      ],
+      [
+       "novecientos, novecientas",
+       "900",
+       "*nove-*, а не *nueve-*"
+      ],
+      [
+       "mil",
+       "1000"
+      ],
+      [
+       "dos mil",
+       "2000"
+      ],
+      [
+       "un millón",
+       "1 000 000"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Сотни от 200 до 900 согласуются с существительным: *doscientos libros*, *doscientas casas*. *cien* и *mil* по родам не меняются. Тысяча — просто *mil*, без *un*. Если существительное стоит сразу после *millón*, перед ним ставят *de*: *un millón de euros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El coche cuesta cien mil euros.",
+       "Машина стоит сто тысяч евро."
+      ],
+      [
+       "El libro tiene ciento veinte páginas.",
+       "В книге сто двадцать страниц."
+      ],
+      [
+       "En el pueblo hay doscientas casas.",
+       "В деревне двести домов."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Год читают как обычное число, а не как порядковое, в отличие от русского: 2026 — *dos mil veintiséis*, 1985 — *mil novecientos ochenta y cinco*."
+    }
+   ]
+  },
+  {
+   "title": "Счёт",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*más*",
+       "плюс"
+      ],
+      [
+       "*menos*",
+       "минус"
+      ],
+      [
+       "*por*",
+       "умножить на"
+      ],
+      [
+       "*entre*",
+       "разделить на"
+      ],
+      [
+       "*son*",
+       "будет, равно (результат)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Diez menos tres son siete.",
+       "Десять минус три — семь."
+      ],
+      [
+       "Tres por cinco son quince.",
+       "Три умножить на пять — пятнадцать."
+      ],
+      [
+       "Veinte entre cuatro son cinco.",
+       "Двадцать разделить на четыре — пять."
+      ],
+      [
+       "¿Cuánto es siete más ocho?",
+       "Сколько будет семь плюс восемь?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Если результат — один, говорят *es*: *Tres menos dos es uno.*"
+    }
+   ]
+  },
+  {
+   "title": "Половина, четверть, литр молока",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la mitad de*",
+       "половина (чего)"
+      ],
+      [
+       "*un tercio de*",
+       "треть (чего)"
+      ],
+      [
+       "*un cuarto de*",
+       "четверть",
+       "часто с единицей измерения: *un cuarto de kilo*"
+      ],
+      [
+       "*una cuarta parte de*",
+       "четверть, четвёртая часть",
+       "часто о группе или о большем количестве"
+      ],
+      [
+       "*medio, media*",
+       "пол-, половина",
+       "без *un*: *medio litro*, *media hora*"
+      ],
+      [
+       "*… y medio, … y media*",
+       "с половиной",
+       "*un kilo y medio* — полтора килограмма, *dos horas y media* — два с половиной часа"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "После литра, килограмма или стакана ставят *de*, а артикля после него обычно нет: *un litro de leche*, *un vaso de agua*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La mitad de los alumnos tienen hermanos.",
+       "У половины учеников есть братья или сёстры."
+      ],
+      [
+       "Una cuarta parte de los alumnos son niñas.",
+       "Четверть учеников — девочки."
+      ],
+      [
+       "Necesito medio kilo de harina.",
+       "Мне нужно полкило муки."
+      ],
+      [
+       "El abuelo bebe un vaso de agua.",
+       "Дедушка пьёт стакан воды."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "После *la mitad de los alumnos* и *una cuarta parte de los alumnos* глагол часто стоит во множественном числе, но правильно и единственное: *La mitad de los alumnos tiene hermanos.*"
+    }
+   ]
+  },
+  {
+   "title": "Больше ста; чем…, тем…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Перед числом «больше» — это *más de*, а «меньше» — *menos de*. Когда сравнивают людей или предметы, остаётся *que* (урок 12): *más alto que yo*. «Примерно» — *unos* или *unas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuesta más de cien euros.",
+       "Это стоит больше ста евро."
+      ],
+      [
+       "Aquí trabajan menos de diez personas.",
+       "Здесь работает меньше десяти человек."
+      ],
+      [
+       "La profesora tiene unos treinta años.",
+       "Учительнице примерно тридцать лет."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "«Чем…, тем…» — это *cuanto más…, más…* или *cuanto más…, menos…*. Перед существительным *cuanto* согласуется с ним: *cuantos más libros*, *cuantas más casas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuanto más estudio, más entiendo.",
+       "Чем больше я занимаюсь, тем больше понимаю."
+      ],
+      [
+       "Cuanto más trabaja Luis, menos duerme.",
+       "Чем больше Луис работает, тем меньше он спит."
+      ],
+      [
+       "Cuanto más grande es la casa, más cara es.",
+       "Чем больше дом, тем он дороже."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Обрати внимание",
+   "b": [
+    {
+     "t": "text",
+     "s": "По-русски в «двадцать один год» существительное стоит в единственном числе, а по-испански — во множественном: *veintiún años*."
+    },
+    {
+     "t": "text",
+     "s": "*cuarto* значит и «четвёртый», и «четверть»: *el cuarto día* — четвёртый день, *un cuarto de kilo* — четверть килограмма."
+    }
+   ]
+  },
+  {
+   "title": "Переведи",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Моей маме пятьдесят лет.",
+       "Mi madre tiene cincuenta años."
+      ],
+      [
+       "Книга стоит пятнадцать евро.",
+       "El libro cuesta quince euros."
+      ],
+      [
+       "В школе пятьсот окон.",
+       "En la escuela hay quinientas ventanas."
+      ],
+      [
+       "Десять минус четыре — шесть.",
+       "Diez menos cuatro son seis."
+      ],
+      [
+       "Я покупаю килограмм картошки.",
+       "Compro un kilo de patatas."
+      ],
+      [
+       "Я ем половину этого яблока. (с *la mitad*)",
+       "Como la mitad de esta manzana."
+      ],
+      [
+       "У меня больше двадцати тетрадей.",
+       "Tengo más de veinte cuadernos."
+      ],
+      [
+       "Чем больше я читаю, тем больше понимаю.",
+       "Cuanto más leo, más entiendo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Рекомендуется после урока 20"
+}
