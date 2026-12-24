@@ -1,0 +1,483 @@
+{
+ "id": "pageWishMore",
+ "title": "Është normale që… / nuk është nevoja që…",
+ "subtitle": "es normal que, no hace falta que, sin que",
+ "intro": "Lidhoren (*venga*, *esté*) e njeh tashmë. Këtu janë edhe disa raste të shpeshta kur ajo duhet: vlerësimi, nevoja, leja dhe kushti.",
+ "sections": [
+  {
+   "title": "Përmbledhje e shkurtër",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es normal que estés cansado.",
+       "Është normale që je i lodhur."
+      ],
+      [
+       "No hace falta que vengas.",
+       "Nuk është nevoja që ti të vish."
+      ],
+      [
+       "Deja que los niños jueguen.",
+       "Lëri fëmijët të luajnë."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kudo ka dy pjesë me *que*, dhe në secilën vepron dikush tjetër. Nëse nuk thuhet kush vepron, mjafton trajta bazë: *Es normal estar cansado.* — Është normale të jesh i lodhur."
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "llorar",
+       "qaj"
+      ],
+      [
+       "terminar",
+       "mbaron, mbaroj"
+      ],
+      [
+       "dormir",
+       "fle"
+      ],
+      [
+       "cansado, cansada",
+       "i lodhur, e lodhur"
+      ],
+      [
+       "raro",
+       "i çuditshëm, e çuditshme"
+      ],
+      [
+       "lógico",
+       "logjik, logjike"
+      ],
+      [
+       "necesario",
+       "i nevojshëm, e nevojshme"
+      ],
+      [
+       "hace falta",
+       "duhet, është nevoja"
+      ],
+      [
+       "dejar",
+       "lë, lejoj (edhe: vendos diku)"
+      ],
+      [
+       "permitir",
+       "lejoj"
+      ],
+      [
+       "prohibir → *prohíbo*, *prohíbe*",
+       "ndaloj, nuk lejoj"
+      ],
+      [
+       "sorprender",
+       "habit, befasoj"
+      ],
+      [
+       "preocupar",
+       "shqetësoj"
+      ],
+      [
+       "contestar",
+       "përgjigjem"
+      ],
+      [
+       "cuidar",
+       "kujdesem për, ruaj"
+      ],
+      [
+       "el móvil",
+       "celular"
+      ],
+      [
+       "la reunión",
+       "mbledhje"
+      ],
+      [
+       "la verdad",
+       "e vërteta"
+      ],
+      [
+       "fumar",
+       "pi duhan"
+      ],
+      [
+       "alguien",
+       "dikush"
+      ],
+      [
+       "temprano",
+       "herët"
+      ],
+      [
+       "llover → *llueva*",
+       "bie shi"
+      ],
+      [
+       "su",
+       "i tij, i saj; i vet"
+      ],
+      [
+       "seguro",
+       "me siguri (edhe: i sigurt)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vlerësimi: *es normal que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pas *es* + mbiemër + *que*, kur vlerësohet diçka, përdoret lidhorja. Kështu është edhe kur kjo ndodh vërtet. Në shqip atëherë shpesh mbetet trajta e zakonshme (“sa mirë që je këtu”), prandaj ki kujdes."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*es normal que*",
+       "është normale që"
+      ],
+      [
+       "*es raro que*",
+       "është e çuditshme që"
+      ],
+      [
+       "*es lógico que*",
+       "është logjike që"
+      ],
+      [
+       "*es probable que*",
+       "ka të ngjarë që, ka shumë gjasa që"
+      ],
+      [
+       "*es una pena que*",
+       "sa keq që, është për të ardhur keq që"
+      ],
+      [
+       "*qué bien que*",
+       "sa mirë që"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es raro que Ana no conteste.",
+       "Është e çuditshme që Ana nuk përgjigjet."
+      ],
+      [
+       "Es probable que llueva mañana.",
+       "Ka të ngjarë që nesër të bjerë shi."
+      ],
+      [
+       "¡Qué bien que estés aquí!",
+       "Sa mirë që je këtu!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kur thua se diçka është e vërtetë ose e qartë, mbetet trajta e zakonshme: *es verdad que*, *está claro que*, *seguro que*: *Seguro que Ana viene.* — Ana do të vijë me siguri."
+    }
+   ]
+  },
+  {
+   "title": "Nevoja: *hace falta que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace falta que*",
+       "duhet që"
+      ],
+      [
+       "*no hace falta que*",
+       "nuk është nevoja që"
+      ],
+      [
+       "*es necesario que*",
+       "është e nevojshme që"
+      ],
+      [
+       "*conviene que*",
+       "këshillohet që, është mirë që"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace falta que alguien compre pan.",
+       "Duhet që dikush të blejë bukë."
+      ],
+      [
+       "Hace falta comprar leche.",
+       "Duhet blerë qumësht."
+      ],
+      [
+       "Conviene que llegues temprano.",
+       "Është mirë që ti të arrish herët."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lejoj dhe ndaloj",
+   "b": [
+    {
+     "t": "text",
+     "s": "Më shpesh përdoret mënyra e shkurtër: *me, te, le* … + *dejar, permitir, prohibir* + trajta bazë, pa parafjalë. Me *dejar* thuhet edhe *lo, la*: *La dejo salir.* — E lë të dalë jashtë. Mund të përdoret edhe *que* me lidhoren."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi madre no me deja salir.",
+       "Nëna ime nuk më lë të dal jashtë."
+      ],
+      [
+       "Mi madre no deja que los niños salgan.",
+       "Nëna ime nuk i lë fëmijët të dalin jashtë."
+      ],
+      [
+       "El médico me prohíbe fumar.",
+       "Mjeku më ndalon të pi duhan."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "“Është e ndaluar” thuhet me *estar*: *Está prohibido fumar.* — Është e ndaluar të pihet duhan. Në mbishkrime shpesh ka vetëm *Prohibido fumar*."
+    }
+   ]
+  },
+  {
+   "title": "Ndjenjat: *me sorprende que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Këto shprehje ndërtohen njësoj si *me gusta que*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me sorprende que*",
+       "më habit që"
+      ],
+      [
+       "*me preocupa que*",
+       "më shqetëson që"
+      ],
+      [
+       "*me molesta que*",
+       "më bezdis që"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me sorprende que Luis cante tan bien.",
+       "Më habit që Luisi këndon kaq mirë."
+      ],
+      [
+       "Me preocupa que el niño no coma.",
+       "Më shqetëson që fëmija nuk ha."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sin que*, *siempre que*, *en caso de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pas *sin que*, *en caso de que* dhe *siempre que* (me kusht që) përdoret lidhorja. Pas *después de que* ajo përdoret kur diçka ende do të ndodhë, ashtu si pas *cuando*. Shqipja pas “pa” ka një trajtë tjetër: “pa e parë nëna”."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sin que*",
+       "pa (kur vepron dikush tjetër)"
+      ],
+      [
+       "*siempre que*",
+       "me kusht që"
+      ],
+      [
+       "*en caso de que*",
+       "në rast se"
+      ],
+      [
+       "*después de que*",
+       "pasi"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana sale sin que su madre la vea.",
+       "Ana del pa e parë nëna."
+      ],
+      [
+       "Te doy mi móvil siempre que lo cuides.",
+       "Po ta jap celularin tim, me kusht që ta ruash."
+      ],
+      [
+       "En caso de que llueva, nos quedamos en casa.",
+       "Në rast se bie shi, do të rrimë në shtëpi."
+      ],
+      [
+       "Te llamo después de que termine la reunión.",
+       "Do të të telefonoj pasi të mbarojë mbledhja."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*siempre que* me trajtën e zakonshme do të thotë “sa herë që”: *Siempre que voy a Madrid, veo a Ana.* — Sa herë që shkoj në Madrid, takoj Anën."
+    }
+   ]
+  },
+  {
+   "title": "*durmamos*, *pidamos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Te foljet me *-ir* që e ndryshojnë zanoren në kohën e tashme, në lidhore ndryshimi është në të gjitha vetat. Te *nosotros* dhe *vosotros* del *i* ose *u*. Përjashtim është *venir*: *vengamos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*dormir*",
+      "*pedir*",
+      "*sentir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "tú",
+       "duermas",
+       "pidas",
+       "sientas"
+      ],
+      [
+       "él / ella",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "nosotros",
+       "durmamos",
+       "pidamos",
+       "sintamos"
+      ],
+      [
+       "vosotros",
+       "durmáis",
+       "pidáis",
+       "sintáis"
+      ],
+      [
+       "ellos / ellas",
+       "duerman",
+       "pidan",
+       "sientan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá quiere que durmamos.",
+       "Mami do që ne të flemë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pas *si* (nëse) mbetet e tashmja e zakonshme, kurse pas *en caso de que* dhe *siempre que* (me kusht që) duhet lidhorja: *si llueve*, por *en caso de que llueva*."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Është e çuditshme që Pablo nuk është në shtëpi.",
+       "Es raro que Pablo no esté en casa."
+      ],
+      [
+       "Nuk është nevoja që ti të punosh. (me *hacer falta*)",
+       "No hace falta que trabajes."
+      ],
+      [
+       "Është normale që fëmija qan.",
+       "Es normal que el niño llore."
+      ],
+      [
+       "Babai im nuk më lë të këndoj. (me *dejar*)",
+       "Mi padre no me deja cantar."
+      ],
+      [
+       "Sa mirë që mund të vini! (miqve)",
+       "¡Qué bien que podáis venir!"
+      ],
+      [
+       "Më shqetëson që gjyshi është i sëmurë.",
+       "Me preocupa que el abuelo esté enfermo."
+      ],
+      [
+       "Djali del pa e parë mësuesi.",
+       "El niño sale sin que el profesor lo vea."
+      ],
+      [
+       "Me siguri Ana është në shtëpi. (me *seguro*)",
+       "Seguro que Ana está en casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas faqes “Dyshimi, dëshira, ndjenjat, «edhe sikur»”"
+}
