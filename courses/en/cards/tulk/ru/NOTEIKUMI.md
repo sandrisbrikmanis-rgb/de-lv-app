@@ -1,5 +1,5 @@
 # Krievu valoda (ru)
-- Kirilica; „Главное:”, aiz tā mazais burts; uzruna „ты”; pēdiņas «…», iekšējās „…“; ё raksti vārdos все/всё, где nozīme mainās, un pēc vārdnīcas pieņemtā: konsekventi bez ё citur.
+- Kirilica; „Главное:”, aiz tā mazais burts; uzruna „ты”; pēdiņas «…», iekšējās „…“; ё raksti visur, kur tas vajadzīgs (ещё, её, тётя, четвёртый, всё) — kā vācu kursa krievu tekstos. Trūkstošus ё ieliek programma, par tiem pārbaudītājs neziņo.
 - Virsrakstā viss ar lielo sākumburtu; darbības vārdi nenoteiksmē, vids pēc nozīmes piemēros.
 - Termini: существительное, глагол, прилагательное, наречие, предлог, артикль, единственное/множественное число, мужской/женский род, знак ударения; „sarunvalodā” = „в разговорной речи”.
 - Krievu valodā nav artikulu: LV piezīmes par to parasti der. Dzimtes piezīmes tikai par angļu vārdu, salīdzinājums ar krievu dzimti tikai, ja patiess.
