@@ -1,0 +1,408 @@
+{
+ "id": "pagePairsFeelings",
+ "title": "Pary wyrazów i odczucia",
+ "subtitle": "sentirse, perderse, me da vergüenza",
+ "intro": "Jeszcze kilka par z *se* i bez *se*, z *ser* i *estar* oraz zwroty o tym, jak się czujesz i jak dogadujesz się z innymi.",
+ "sections": [
+  {
+   "title": "Krótki przegląd",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy me siento mal.",
+       "Dziś źle się czuję."
+      ],
+      [
+       "Me da vergüenza cantar.",
+       "Wstydzę się śpiewać."
+      ],
+      [
+       "Estoy de acuerdo contigo.",
+       "Zgadzam się z tobą."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "mal",
+       "źle"
+      ],
+      [
+       "el frío",
+       "zimno, chłód"
+      ],
+      [
+       "el abrigo",
+       "płaszcz"
+      ],
+      [
+       "la empresa",
+       "przedsiębiorstwo, firma"
+      ],
+      [
+       "siempre",
+       "zawsze"
+      ],
+      [
+       "el lunes",
+       "poniedziałek; w poniedziałek"
+      ],
+      [
+       "el humor",
+       "nastrój; humor"
+      ],
+      [
+       "el vecino",
+       "sąsiad"
+      ],
+      [
+       "el español",
+       "język hiszpański"
+      ],
+      [
+       "el inglés",
+       "język angielski"
+      ],
+      [
+       "la fiebre",
+       "gorączka"
+      ],
+      [
+       "la tos",
+       "kaszel"
+      ],
+      [
+       "la palabra",
+       "słowo, wyraz"
+      ],
+      [
+       "su",
+       "jego, jej; swój"
+      ],
+      [
+       "otro, otra",
+       "inny, inna"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pary z *se* i bez *se*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sentir* — *sentirse*",
+       "czuć (coś) — czuć się"
+      ],
+      [
+       "*quitar* — *quitarse*",
+       "zdejmować, usuwać — zdejmować (z siebie)"
+      ],
+      [
+       "*perder* — *perderse*",
+       "gubić, spóźniać się na — gubić się"
+      ],
+      [
+       "*despedir* — *despedirse de*",
+       "zwalniać z pracy — żegnać się z"
+      ],
+      [
+       "*acordar* — *acordarse de*",
+       "uzgadniać — pamiętać, przypominać sobie"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Siento frío en las manos.",
+       "Czuję zimno w rękach."
+      ],
+      [
+       "Me siento muy bien aquí.",
+       "Bardzo dobrze się tu czuję."
+      ],
+      [
+       "Me quito el abrigo.",
+       "Zdejmuję płaszcz."
+      ],
+      [
+       "Pablo siempre pierde las llaves.",
+       "Pablo zawsze gubi klucze."
+      ],
+      [
+       "Siempre me pierdo en esta ciudad.",
+       "Zawsze gubię się w tym mieście."
+      ],
+      [
+       "La empresa despide a Luis.",
+       "Firma zwalnia Luisa z pracy."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*me siento* może znaczyć i „czuję się” (*sentirse*), i „siadam” (*sentarse*). W innych osobach widać różnicę: *te sientes* — czujesz się, *te sientas* — siadasz."
+    },
+    {
+     "t": "text",
+     "s": "Gdy zakłada się lub zdejmuje ubranie, mówi się zwykle *el, la*, a nie *mi*: *Me quito el abrigo.*"
+    }
+   ]
+  },
+  {
+   "title": "Pary z *ser* i *estar*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ser libre* — *estar libre*",
+       "być wolnym, niezależnym — być wolnym, niezajętym"
+      ],
+      [
+       "*ser abierto* — *estar abierto*",
+       "być otwartym, towarzyskim — być otwartym, niezamkniętym"
+      ],
+      [
+       "*estar de acuerdo con*",
+       "zgadzać się z"
+      ],
+      [
+       "*estar de buen humor*",
+       "być w dobrym humorze"
+      ],
+      [
+       "*estar de mal humor*",
+       "być w złym humorze"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Está libre esta silla?",
+       "Czy to krzesło jest wolne?"
+      ],
+      [
+       "Elena es muy abierta y habla con todos.",
+       "Elena jest bardzo otwarta i rozmawia ze wszystkimi."
+      ],
+      [
+       "Hoy el abuelo está de buen humor.",
+       "Dziś dziadek jest w dobrym humorze."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*me da miedo*, *me cae bien*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Te zwroty tworzy się tak samo jak *me gusta*: osobę pokazuje *me, te, le, nos, os, les*, a czasownik zgadza się z tym, co wywołuje uczucie."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me da miedo*",
+       "boję się (czegoś)"
+      ],
+      [
+       "*me da vergüenza*",
+       "wstydzę się"
+      ],
+      [
+       "*me da pena*",
+       "żal mi"
+      ],
+      [
+       "*me cae bien, mal*",
+       "lubię, nie lubię (kogoś)"
+      ],
+      [
+       "*me sienta bien, mal*",
+       "służy mi, nie służy mi (np. jedzenie)"
+      ],
+      [
+       "*me viene bien, mal*",
+       "pasuje mi, nie pasuje mi (termin)"
+      ],
+      [
+       "*me va bien, mal*",
+       "dobrze mi się wiedzie, źle mi się wiedzie",
+       "w tym znaczeniu zwykle *va*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me dan miedo los perros.",
+       "Boję się psów."
+      ],
+      [
+       "A Ana le cae bien el vecino.",
+       "Ana lubi sąsiada. (jako człowieka)"
+      ],
+      [
+       "El café me sienta mal.",
+       "Kawa mi nie służy."
+      ],
+      [
+       "El lunes me viene bien.",
+       "Poniedziałek mi pasuje."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*llevarse bien*, *querer decir*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*llevarse bien con*",
+       "dobrze dogadywać się z"
+      ],
+      [
+       "*llevarse mal con*",
+       "źle dogadywać się z"
+      ],
+      [
+       "*querer decir*",
+       "znaczyć; chcieć powiedzieć"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me llevo bien con mi hermano.",
+       "Dobrze dogaduję się ze swoim bratem."
+      ],
+      [
+       "¿Qué quiere decir esta palabra?",
+       "Co znaczy to słowo?"
+      ],
+      [
+       "¿Qué quieres decir?",
+       "Co chcesz przez to powiedzieć?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Drobne uwagi o rodzajniku",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nazwę języka pisze się małą literą. Po *hablar* jest zwykle bez rodzajnika. Bez rodzajnika po *tener* mówi się też *fiebre* i *tos*: *tengo fiebre* — mam gorączkę."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermana habla inglés y español.",
+       "Moja siostra mówi po angielsku i po hiszpańsku."
+      ],
+      [
+       "El niño tiene fiebre y tos.",
+       "Dziecko ma gorączkę i kaszel."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*el agua* jest rodzaju żeńskiego, tak jak polska „woda”. *el* stoi tylko bezpośrednio przed tym wyrazem; w innych miejscach używa się form żeńskich: *esta agua, mucha agua, la otra agua*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Esta agua está muy fría.",
+       "Ta woda jest bardzo zimna."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uwaga",
+   "b": [
+    {
+     "t": "text",
+     "s": "Uważaj na *gustar*, gdy mowa o człowieku: *me gusta el vecino* często znaczy „podoba mi się sąsiad”, w sensie romantycznym. Jeśli po prostu go lubisz, powiedz *me cae bien*."
+    },
+    {
+     "t": "text",
+     "s": "„Zgadzam się” to *estoy de acuerdo*, a nie *soy de acuerdo*."
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jak się dziś czujesz?",
+       "¿Cómo te sientes hoy?"
+      ],
+      [
+       "Ana zdejmuje płaszcz.",
+       "Ana se quita el abrigo."
+      ],
+      [
+       "Nie zgadzamy się z tobą.",
+       "No estamos de acuerdo contigo."
+      ],
+      [
+       "Boję się wilka. (z *dar*)",
+       "Me da miedo el lobo."
+      ],
+      [
+       "María dobrze dogaduje się ze swoją siostrą.",
+       "María se lleva bien con su hermana."
+      ],
+      [
+       "Dzieci gubią się w lesie.",
+       "Los niños se pierden en el bosque."
+      ],
+      [
+       "Czy drzwi są otwarte?",
+       "¿Está abierta la puerta?"
+      ],
+      [
+       "Czy mówisz po hiszpańsku?",
+       "¿Hablas español?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po stronach „Czasownik z se i bez se” i „Boli mnie, interesuje mnie”"
+}

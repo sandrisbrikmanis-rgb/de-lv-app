@@ -1,0 +1,483 @@
+{
+ "id": "pageWishMore",
+ "title": "To normalne, że… / nie ma potrzeby, żeby…",
+ "subtitle": "es normal que, no hace falta que, sin que",
+ "intro": "Tryb łączący (*venga*, *esté*) już znasz. Tutaj jest jeszcze kilka częstych przypadków, w których jest potrzebny: ocena, potrzeba, pozwolenie i warunek.",
+ "sections": [
+  {
+   "title": "Krótki przegląd",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es normal que estés cansado.",
+       "To normalne, że jesteś zmęczony."
+      ],
+      [
+       "No hace falta que vengas.",
+       "Nie ma potrzeby, żebyś przychodził."
+      ],
+      [
+       "Deja que los niños jueguen.",
+       "Pozwól dzieciom się bawić."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Wszędzie są dwie części połączone wyrazem *que*, a w każdej jest inny wykonawca. Jeśli wykonawcy się nie wymienia, wystarczy bezokolicznik: *Es normal estar cansado.* — To normalne, że człowiek jest zmęczony."
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "llorar",
+       "płakać"
+      ],
+      [
+       "terminar",
+       "kończyć się, kończyć"
+      ],
+      [
+       "dormir",
+       "spać"
+      ],
+      [
+       "cansado, cansada",
+       "zmęczony, zmęczona"
+      ],
+      [
+       "raro",
+       "dziwne, dziwny"
+      ],
+      [
+       "lógico",
+       "logiczne, logiczny"
+      ],
+      [
+       "necesario",
+       "konieczne, konieczny"
+      ],
+      [
+       "hace falta",
+       "trzeba, potrzeba"
+      ],
+      [
+       "dejar",
+       "pozwalać (także: odkładać, zostawiać)"
+      ],
+      [
+       "permitir",
+       "pozwalać, zezwalać"
+      ],
+      [
+       "prohibir → *prohíbo*, *prohíbe*",
+       "zabraniać"
+      ],
+      [
+       "sorprender",
+       "dziwić, zaskakiwać"
+      ],
+      [
+       "preocupar",
+       "martwić, niepokoić"
+      ],
+      [
+       "contestar",
+       "odpowiadać"
+      ],
+      [
+       "cuidar",
+       "dbać, opiekować się"
+      ],
+      [
+       "el móvil",
+       "telefon komórkowy"
+      ],
+      [
+       "la reunión",
+       "zebranie"
+      ],
+      [
+       "la verdad",
+       "prawda"
+      ],
+      [
+       "fumar",
+       "palić (papierosy)"
+      ],
+      [
+       "alguien",
+       "ktoś"
+      ],
+      [
+       "temprano",
+       "wcześnie"
+      ],
+      [
+       "llover → *llueva*",
+       "padać (o deszczu)"
+      ],
+      [
+       "su",
+       "jego, jej; swój"
+      ],
+      [
+       "seguro",
+       "na pewno (także: pewny, bezpieczny)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ocena: *es normal que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *es* + przymiotnik + *que*, jeśli coś się ocenia, używa się trybu łączącego. Tak jest również wtedy, gdy to się naprawdę dzieje."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*es normal que*",
+       "to normalne, że"
+      ],
+      [
+       "*es raro que*",
+       "dziwne, że"
+      ],
+      [
+       "*es lógico que*",
+       "to logiczne, że"
+      ],
+      [
+       "*es probable que*",
+       "prawdopodobne, że; prawdopodobnie"
+      ],
+      [
+       "*es una pena que*",
+       "szkoda, że"
+      ],
+      [
+       "*qué bien que*",
+       "jak dobrze, że"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es raro que Ana no conteste.",
+       "Dziwne, że Ana nie odpowiada."
+      ],
+      [
+       "Es probable que llueva mañana.",
+       "Prawdopodobnie jutro będzie padać."
+      ],
+      [
+       "¡Qué bien que estés aquí!",
+       "Jak dobrze, że tu jesteś!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jeśli mówisz, że coś jest prawdą albo jest jasne, zostaje zwykła forma: *es verdad que*, *está claro que*, *seguro que*: *Seguro que Ana viene.* — Ana na pewno przyjdzie."
+    }
+   ]
+  },
+  {
+   "title": "Potrzeba: *hace falta que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace falta que*",
+       "trzeba, żeby"
+      ],
+      [
+       "*no hace falta que*",
+       "nie ma potrzeby, żeby"
+      ],
+      [
+       "*es necesario que*",
+       "konieczne jest, żeby"
+      ],
+      [
+       "*conviene que*",
+       "dobrze by było, żeby"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace falta que alguien compre pan.",
+       "Trzeba, żeby ktoś kupił chleb."
+      ],
+      [
+       "Hace falta comprar leche.",
+       "Trzeba kupić mleko."
+      ],
+      [
+       "Conviene que llegues temprano.",
+       "Dobrze by było, żebyś przyszedł wcześnie."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozwalać i zabraniać",
+   "b": [
+    {
+     "t": "text",
+     "s": "Częściej używa się krótszej konstrukcji: *me, te, le* … + *dejar, permitir, prohibir* + bezokolicznik, bez przyimka. Przy *dejar* mówi się też *lo, la*: *La dejo salir.* — Pozwalam jej wyjść. Można też użyć *que* i trybu łączącego."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi madre no me deja salir.",
+       "Moja matka nie pozwala mi wychodzić."
+      ],
+      [
+       "Mi madre no deja que los niños salgan.",
+       "Moja matka nie pozwala dzieciom wychodzić."
+      ],
+      [
+       "El médico me prohíbe fumar.",
+       "Lekarz zabrania mi palić."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Jest zabronione” mówi się z *estar*: *Está prohibido fumar.* — Palenie jest zabronione. Na tabliczkach jest często tylko *Prohibido fumar*."
+    }
+   ]
+  },
+  {
+   "title": "Uczucia: *me sorprende que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Te zwroty tworzy się tak samo jak *me gusta que*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me sorprende que*",
+       "dziwi mnie, że"
+      ],
+      [
+       "*me preocupa que*",
+       "martwi mnie, że"
+      ],
+      [
+       "*me molesta que*",
+       "denerwuje mnie, że"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me sorprende que Luis cante tan bien.",
+       "Dziwi mnie, że Luis tak dobrze śpiewa."
+      ],
+      [
+       "Me preocupa que el niño no coma.",
+       "Martwi mnie, że dziecko nie je."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sin que*, *siempre que*, *en caso de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *sin que*, *en caso de que* i *siempre que* (pod warunkiem że) używa się trybu łączącego. Po *después de que* używa się go, jeśli coś się dopiero wydarzy, tak samo jak po *cuando*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sin que*",
+       "tak, że … nie"
+      ],
+      [
+       "*siempre que*",
+       "pod warunkiem że"
+      ],
+      [
+       "*en caso de que*",
+       "w razie gdyby"
+      ],
+      [
+       "*después de que*",
+       "po tym, jak"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana sale sin que su madre la vea.",
+       "Ana wychodzi tak, że matka jej nie widzi."
+      ],
+      [
+       "Te doy mi móvil siempre que lo cuides.",
+       "Dam ci swój telefon, pod warunkiem że będziesz o niego dbać."
+      ],
+      [
+       "En caso de que llueva, nos quedamos en casa.",
+       "W razie gdyby padało, zostaniemy w domu."
+      ],
+      [
+       "Te llamo después de que termine la reunión.",
+       "Zadzwonię do ciebie po tym, jak skończy się zebranie."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*siempre que* ze zwykłą formą znaczy „za każdym razem, kiedy”: *Siempre que voy a Madrid, veo a Ana.* — Za każdym razem, kiedy jadę do Madrytu, widuję się z Aną."
+    }
+   ]
+  },
+  {
+   "title": "*durmamos*, *pidamos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "W czasownikach na *-ir*, w których w czasie teraźniejszym zmienia się samogłoska, w trybie łączącym zmiana jest we wszystkich osobach. W formach *nosotros* i *vosotros* jest *i* lub *u*. Wyjątek to *venir*: *vengamos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*dormir*",
+      "*pedir*",
+      "*sentir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "tú",
+       "duermas",
+       "pidas",
+       "sientas"
+      ],
+      [
+       "él / ella",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "nosotros",
+       "durmamos",
+       "pidamos",
+       "sintamos"
+      ],
+      [
+       "vosotros",
+       "durmáis",
+       "pidáis",
+       "sintáis"
+      ],
+      [
+       "ellos / ellas",
+       "duerman",
+       "pidan",
+       "sientan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá quiere que durmamos.",
+       "Mama chce, żebyśmy spali."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uwaga",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *si* (jeśli) zostaje zwykły czas teraźniejszy, a po *en caso de que* i *siempre que* (pod warunkiem że) potrzebny jest tryb łączący: *si llueve*, ale *en caso de que llueva*."
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dziwne, że Pabla nie ma w domu.",
+       "Es raro que Pablo no esté en casa."
+      ],
+      [
+       "Nie ma potrzeby, żebyś pracował. (z *hacer falta*)",
+       "No hace falta que trabajes."
+      ],
+      [
+       "To normalne, że dziecko płacze.",
+       "Es normal que el niño llore."
+      ],
+      [
+       "Mój ojciec nie pozwala mi śpiewać. (z *dejar*)",
+       "Mi padre no me deja cantar."
+      ],
+      [
+       "Jak dobrze, że możecie przyjść! (do przyjaciół)",
+       "¡Qué bien que podáis venir!"
+      ],
+      [
+       "Martwi mnie, że dziadek jest chory.",
+       "Me preocupa que el abuelo esté enfermo."
+      ],
+      [
+       "Chłopiec wychodzi tak, że nauczyciel go nie widzi.",
+       "El niño sale sin que el profesor lo vea."
+      ],
+      [
+       "Ana na pewno jest w domu. (z *seguro*)",
+       "Seguro que Ana está en casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po stronie „Wątpliwości, życzenia, uczucia, «nawet jeśli»”"
+}
