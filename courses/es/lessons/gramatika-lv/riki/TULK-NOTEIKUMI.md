@@ -1,0 +1,21 @@
+# Spāņu gramatikas lapu tulkošana no latviešu valodas (<l> = tava valoda)
+Avots `/home/claude/w/gt/lv.txt`: `nr | latviešu teksts | [veids] spāņu konteksts`. 25 lapas cilvēkiem, kas mācās SPĀŅU valodu un kuru dzimtā valoda ir <l>.
+Raksti `/home/claude/w/gt/<l>.txt`: katrā rindā `nr|tulkojums` — visi 1 627 numuri, neviena izlaista, bez veida un konteksta. Raksti pa daļām (ap 400 rindu failā `<l>-1.txt` …, tad apvieno).
+Pirms darba izlasi: valodas noteikumus `/home/claude/sv/courses/es/cards/nozimes/tulk/<l>/NOTEIKUMI.md` (uzruna, pēdiņas, termini; kartīšu krāsu zīmes `_…_` un „Galvenā doma” te NEATTIECAS) un 2–3 jau tulkotas lekcijas `/home/claude/sv/courses/es/lessons/<l>/lesson-14.json`, `lesson-18.json`, `page-pronouns.json`: lieto TOS PAŠUS terminus un sadaļu nosaukumus (Vārdiņi, Pārtulko, lekcija, pamatforma, tagadne, galotne, prievārds, vietniekvārds).
+
+1. Tulko NOZĪMI; spāņu teikums (konteksts) ir noteicošais. Piemēros un kartītēs laiks, persona, skaitlis kā spāņu teikumā; dabiski, kā runā dzimtais runātājs. tú → tu, usted → pieklājīgi, vosotros → jūs draugiem.
+2. `*…*` ir spāņu teksts: paliek burtiski, ar zvaigznītēm, tikpat reižu. Pārējais nedrīkst palikt latviski.
+3. **Salīdzinājumi ar latviešu valodu.** Lasītājs latviski nezina. Tas attiecas uz rindām ar „latviski/latviešu” UN uz visām citām, kur slēpjas latviešu skatījums. Pārraksti tā, lai teiktais būtu PATIESS par <l>. Ja <l> tādas līdzības vai slazda nav, tajā pašā rindā uzraksti patiesu, noderīgu piezīmi par to pašu spāņu likumu (vari pieminēt <l>). Latviešu valodu nepiemini. Īpaši uzmanies:
+   - trīs pagātnes pret vienu; „esmu dziedājis”; nākotne „domāju, ka nāks” (forma nemainās latviski, bet daudzās valodās mainās);
+   - „man ir / man sāp / man salst / man nokrita / man gribas” (daudzās valodās ir „I have”, „I dropped”): piemēru tulko dabiski, bet skaidrojumu raksti no spāņu puses;
+   - „savs”; „-ties” un atgriezeniskie; „pustrīs” (2.30: skandināvu, vācu, slāvu valodās līdzīgi latviešu, angļu, franču — citādi); „neviens nenāk” divi noliegumi; „jādara”; komats pirms „kas”; „bet” = pero/sino; „kļūt”; „viens vārds «par»” (pienso en, sueño con, hablo de); „cik”; „pēc stundas”; lietvārds bez artikula; dzimte; „kāds/kurš”.
+   - ja <l> ir tuva spāņu valodai (it, pt, fr, ro), līdzības drīkst izmantot, atšķirības paskaidrot.
+4. Kartītēs un piemēros piezīmes iekavās „(draugiem)”, „(ar *ir a*)”, „(šobrīd)”, „(sieviete saka *segura*)” pārtulko. Ja <l> forma jau pati pasaka to, ko iekavas (piem., „I am reading”), iekavas drīkst izlaist. Kartītei jābūt tādai, lai pareizā atbilde būtu tieši dotais spāņu teikums; ja <l> ir neskaidrs, pieliec īsu norādi iekavās.
+5. Personvārdi spāņu formā (Luis, María, Carmen, Isabel, Inés, Mario, Pablo, Elena; señora García → „Mrs García” valodas veidā); kirilicā un grieķu valodā transliterē. Vietvārdi pēc <l> tradīcijas. Goija = Goya.
+6. Virsraksti īsi. Virsraksti „Es gribu, lai tu…”, „Kad, lai, pirms”, „Darbības vārds ar prievārdu”, „Šaubas, vēlēšanās, jūtas”, „Pagātne”, „Nākotne” tekstā tiek pieminēti kā lapu nosaukumi — nosaukumam visur jābūt vienādam. Lapu „Vietniekvārdi”, „Izruna”, „Artikuli” nosaukumus ņem no esošajām lapām.
+7. „vēlējuma forma” = subjuntivo: izvēlies saprotamu <l> terminu (piem., Konjunktiv, subjunctive) un lieto visur vienādi. „viena forma” 2. lapā = nākotne vienā vārdā (cantaré).
+8. „Līst” = lietus līst; „nevar” spāniski = snigt; „drīkstēt/varēt”; „nolikt” = novietot; „atstāt” ≠ „ļaut”; „celt/celties” = lift / get up; „pāri desmit” = minūtes pāri.
+9. Neko neizdomā. Ja LV vai ES šķiet kļūdains, tulko pareizi un pieraksti atskaitē.
+Pārbaude: `python3 /home/claude/sv/courses/es/lessons/gramatika-lv/riki/tulk.py check <l>` → KĻŪDAS 0; katru brīdinājumu izskati. Pēc tam pats pārlasi visu tulkojumu un izlabo kalkus. Tīmekli un git nelieto, citus palīgus nelaid, citus failus nemaini. Atbildi īsi: rindu skaits, kā pielāgoti salīdzinājumi (3 piemēri), šaubas.
+**Papildinājums:** ja valodas noteikumi (kartītēm) un esošās lekcijas atšķiras (piem., pieklājīgā uzruna ar lielo vai mazo burtu, ё, termini), dari kā LEKCIJĀS, jo šīs lapas stāv blakus tām.
+Kartītēm, kur <l> dabiskais teikums vedinātu uz citu atbildi, pieliec īsu norādi (piem., RU „я забыл (нечаянно)”).

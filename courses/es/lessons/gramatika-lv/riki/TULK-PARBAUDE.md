@@ -1,0 +1,5 @@
+# Tulkojuma pārbaude (<l>). Tu tulkojumu neesi rakstījis; tikai ziņo, failā <l>.txt neko nelabo.
+Palaid `python3 /home/claude/sv/courses/es/lessons/gramatika-lv/riki/tulk.py view <l>` un izlasi VISU `/home/claude/w/gt/<l>-view.txt` (nr | ES | LV | TULK), kā dzimtais <l> redaktors, kas prot spāniski. Noteikumi: `/home/claude/w/gt/NOTEIKUMI.md`, valodas: `/home/claude/sv/courses/es/cards/nozimes/tulk/<l>/NOTEIKUMI.md`.
+Meklē: nepareiza nozīme, laiks, persona pret spāņu teikumu; gramatikas un pareizrakstības kļūdas; kalki no latviešu valodas, nedabiski teikumi; **skaidrojumi, kas par <l> NAV patiesi**; salīdzinājumi, kas <l> lasītājam nav loģiski; nevienādi termini vai lapu nosaukumi; kartītes, kam pareizā atbilde nav skaidra; nepareiza uzruna.
+Raksti `/home/claude/w/gt/<l>-rev.txt`: katrā rindā `nr|pilns ieteiktais tulkojums|īss iemesls (latviski)|D vai S` (D = droša kļūda, S = šaubas/ieteikums). Pirmajā laukā tikai nr; `|` tekstā nelieto; `*…*` burtiski kā LV. Gaumes jautājumus neraksti. Tīmekli un git nelieto, palīgus nelaid.
+Atbildi īsi: izlasītas rindas, D un S skaits, 5 nopietnākie.

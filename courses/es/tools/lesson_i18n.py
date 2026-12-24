@@ -23,6 +23,13 @@ SRC = [('lessons/lv', 'lessons/{l}'), ('variants/mx/lessons/lv', 'variants/mx/le
 def key(t): return hashlib.sha1(t.encode('utf8')).hexdigest()[:12]
 
 
+# Šie LV teksti ir gan nozīme, gan izruna („es” = yo un es [es]); tiem katram lietojumam sava atslēga.
+DUAL = ('jo', 'no', 'ir', 'es')
+
+
+def fkey(t, field): return key(('ipa|' if field == 'ipa' else 'txt|') + t) if t in DUAL else key(t)
+
+
 def files():
     for src, dst in SRC:
         for f in sorted(glob.glob(os.path.join(ES, src, '*.json'))):
@@ -32,7 +39,7 @@ def files():
 def walk(x, fn):
     if isinstance(x, dict):
         for k, v in list(x.items()):
-            if k in FIELDS and isinstance(v, str) and v: x[k] = fn(v)
+            if k in FIELDS and isinstance(v, str) and v: x[k] = fn(v, k)
             else: walk(v, fn)
     elif isinstance(x, list):
         for v in x: walk(v, fn)
@@ -55,7 +62,7 @@ def problems(lv, tr):
 def extract():
     out = {}
     for f, _ in files():
-        walk(json.load(open(f, encoding='utf8')), lambda t: out.setdefault(key(t), t) and t)
+        walk(json.load(open(f, encoding='utf8')), lambda t, f: out.setdefault(fkey(t, f), t) and t)
     os.makedirs(I18N, exist_ok=True)
     json.dump(out, open(os.path.join(I18N, 'lv.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=0, sort_keys=True)
     print(len(out), 'teksti,', sum(map(len, out.values())), 'zīmes')
@@ -76,7 +83,7 @@ def build(l):
     tr = json.load(open(os.path.join(I18N, f'{l}.json'), encoding='utf8'))
     for f, dst in files():
         d = json.load(open(f, encoding='utf8'))
-        walk(d, lambda t: tr[key(t)])
+        walk(d, lambda t, f: tr[fkey(t, f)])
         o = os.path.join(ES, dst.format(l=l), os.path.basename(f))
         os.makedirs(os.path.dirname(o), exist_ok=True)
         json.dump(d, open(o, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
