@@ -97,7 +97,7 @@ C kural = Bu kural yeni.
 C PIN kodu = PIN kodunuzu buraya girin.
 T Rakamlar, kapılar ve bilgisayarlar — _kod_; davranış ve kıyafet — _kurallar_.
 T Posta koduna İngilizler *postcode*, Amerikalılar *zip code* der.
-I Programlamada *code* sayılamaz bir isimdir: *some code*, *a lot of code* denir, „codes” denmez.
+I Programlamada *code* sayılamayan bir isimdir: *some code*, *a lot of code* denir, „codes” denmez.
 I Tek bir kural *rule* olur. *Code* ise kuralların _bütünüdür_.
 
 @ tin | Konserve kutusu • Kalay
@@ -113,13 +113,13 @@ C teneke içecek kutusu; konserve kutusu (ABD) = Bir kutu kola içti.
 C cam kavanoz = Rafta bir kavanoz bal var.
 C (karton, tahta) kutu = Ayakkabılar kutuda.
 T *a* veya çoğul eki varsa _kutu_ demektir; artikel yoksa _kalay_ metalidir.
-T _Konserve kutusu_ açacağı *tin opener* olur, Amerikalılar ise *can opener* der.
+T _Konserve_ açacağı *tin opener* olur, Amerikalılar ise *can opener* der.
 I Amerikalılar _konserve kutusuna_ *can* der. İngilizler de içecek kutusu için *can* der.
 I Konserve yiyecek için İngilizler *tinned*, Amerikalılar *canned* der: *tinned fish*.
 
 @ wire | Tel • Kablo
 X Temel anlam: *wire* uzun, ince metal bir ipliktir: _tel_. Aynı zamanda elektrik _kablosudur_.
-X Malzeme olarak sayılamaz bir isimdir: *a piece of wire* — bir parça _tel_.
+X Malzeme olarak sayılamayan bir isimdir: *a piece of wire* — bir parça _tel_.
 X Elektrik _kabloları_ sayılabilir: *two wires* — iki _kablo_.
 E Çit _telden_ yapılmış.
 E O _kabloya_ dokunma!
@@ -132,7 +132,7 @@ C ip; (çalgıda) tel = Kutuyu iple bağla.
 T Çit, kafes ve el işi — _tel_; elektrik, lamba ve priz — _kablo_.
 T Kablosuz cihaza *wireless* denir: *wire* + *less* — _kablo_ olmadan.
 I Dikenli tel *barbed wire* olur.
-I *Wire* en ince _kablodur_. Bir cihazın fişli, kalın kablosuna *cable* veya *lead* (İngiliz İngilizcesinde) denir.
+I *Wire* ince _kablonun_ kendisidir. Bir cihazın fişli, kalın kablosuna *cable* veya *lead* (İngiliz İngilizcesinde) denir.
 
 @ print | Yazdırmak, basmak • İz
 X Temel anlam: *print* kâğıda _basmak_ demektir, isim olarak ise parmağın veya ayağın bıraktığı _izdir_.
@@ -228,7 +228,7 @@ E Yeni yasa pazartesiden itibaren _yürürlükte_.
 E Yürümek, sağlıklı kalmanın _etkili_ bir yoludur.
 E Yeni fiyatlar hemen _yürürlüğe giriyor_.
 E Konuşması kısa ama _etkiliydi_.
-C verimli (zaman ve enerji harcamayan) = Yeni ısıtma sistemi daha verimli.
+C verimli (zamanı ve enerjiyi boşa harcamayan) = Yeni ısıtma sistemi daha verimli.
 C yararlı = Teşekkürler, bu yararlı oldu.
 C geçerli (belge) = Pasaportum hâlâ geçerli.
 T *effective* kelimesinden sonra tarih veya *from* geliyorsa _yürürlükte_, yoksa _etkili_ demektir.
@@ -293,7 +293,7 @@ X _İzlenim bırakmak_ İngilizcede *make an impression* olur: *make a good impr
 X İkinci anlamı _taklittir_: *do an impression of someone* — başkalarını güldürmek için birini _taklit etmek_.
 E Onunla ilgili ilk _izlenimim_ iyiydi.
 E Patronumuzun harika bir _taklidini_ yapıyor.
-E Şehir bizde büyük bir _izlenim_ bıraktı.
+E Şehir bizde derin bir _izlenim_ bıraktı.
 E Yorgun olduğu _izlenimine_ kapıldım.
 E Ünlü şarkıcıların _taklitlerini_ çok komik yapıyor.
 C görüş = Bence bu çok pahalı.
@@ -624,7 +624,7 @@ C hayatta kalmak = Kimse susuz hayatta kalamaz.
 C yemek yemek = Yedide yemek yeriz.
 T *on* kelimesinden sonra para veya yiyecek geliyorsa _geçinmek, beslenmek_; cümle *on* ile bitiyorsa _yaşamaya devam etmek_ demektir.
 T Aynı *on*, *go on* ve *carry on* (devam etmek) ifadelerinde de vardır.
-I Sokak adıyla kullanılan *live on* yalnızca yer bildirir: *I live on Park Street* — Park Caddesi'nde oturuyorum.
+I Sokak adı veya katla kullanılan *live on* yalnızca yer bildirir: *I live on Park Street* — Park Caddesi'nde oturuyorum.
 I Yiyecek *on* ile söylenir: *live on bread*, „live from bread” değil.
 
 @ renew | Yeniden başlatmak • Süresini uzatmak
@@ -799,7 +799,7 @@ I *boundary* (sınır) ve *bond* (bağ) ile karıştırma.
 
 @ patience | Sabır • Pasyans
 X Temel anlam: *patience* _sabırdır_, yani sakince bekleyebilmektir. İngilizlerde bir kâğıt oyununun da adıdır: _pasyans_.
-X _Sabır_ anlamında sayılamaz bir isimdir: *a lot of patience* — çok _sabır_.
+X _Sabır_ anlamında sayılamayan bir isimdir: *a lot of patience* — çok _sabır_.
 X _Pasyans_ tek başına oynanır: *play patience* — _pasyans_ açmak.
 E _Sabrınız_ için teşekkür ederim.
 E Dedem her akşam _pasyans_ açar.
