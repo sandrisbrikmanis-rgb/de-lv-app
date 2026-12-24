@@ -1,0 +1,408 @@
+{
+ "id": "pagePairsFeelings",
+ "title": "Sõnapaarid ja tunded",
+ "subtitle": "sentirse, perderse, me da vergüenza",
+ "intro": "Veel mõned paarid sõnaga *se* ja ilma *se*-ta, verbidega *ser* ja *estar* ning väljendid selle kohta, kuidas sa end tunned ja kuidas teistega läbi saad.",
+ "sections": [
+  {
+   "title": "Lühike ülevaade",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy me siento mal.",
+       "Täna tunnen ma end halvasti."
+      ],
+      [
+       "Me da vergüenza cantar.",
+       "Mul on häbi laulda."
+      ],
+      [
+       "Estoy de acuerdo contigo.",
+       "Ma olen sinuga nõus."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "mal",
+       "halvasti"
+      ],
+      [
+       "el frío",
+       "külm (nimisõna)"
+      ],
+      [
+       "el abrigo",
+       "mantel"
+      ],
+      [
+       "la empresa",
+       "ettevõte"
+      ],
+      [
+       "siempre",
+       "alati"
+      ],
+      [
+       "el lunes",
+       "esmaspäev; esmaspäeval"
+      ],
+      [
+       "el humor",
+       "tuju; huumor"
+      ],
+      [
+       "el vecino",
+       "naaber"
+      ],
+      [
+       "el español",
+       "hispaania keel"
+      ],
+      [
+       "el inglés",
+       "inglise keel"
+      ],
+      [
+       "la fiebre",
+       "palavik"
+      ],
+      [
+       "la tos",
+       "köha"
+      ],
+      [
+       "la palabra",
+       "sõna"
+      ],
+      [
+       "su",
+       "tema; oma"
+      ],
+      [
+       "otro, otra",
+       "teine"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Paarid sõnaga *se* ja ilma *se*-ta",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sentir* — *sentirse*",
+       "tundma (midagi) — end tundma"
+      ],
+      [
+       "*quitar* — *quitarse*",
+       "ära võtma — endal seljast, jalast või peast võtma"
+      ],
+      [
+       "*perder* — *perderse*",
+       "kaotama, maha jääma — ära eksima"
+      ],
+      [
+       "*despedir* — *despedirse de*",
+       "vallandama — hüvasti jätma"
+      ],
+      [
+       "*acordar* — *acordarse de*",
+       "kokku leppima (milleski) — mäletama, meenutama"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Siento frío en las manos.",
+       "Ma tunnen kätes külma."
+      ],
+      [
+       "Me siento muy bien aquí.",
+       "Ma tunnen end siin väga hästi."
+      ],
+      [
+       "Me quito el abrigo.",
+       "Ma võtan mantli seljast."
+      ],
+      [
+       "Pablo siempre pierde las llaves.",
+       "Pablo kaotab alati võtmed ära."
+      ],
+      [
+       "Siempre me pierdo en esta ciudad.",
+       "Ma eksin selles linnas alati ära."
+      ],
+      [
+       "La empresa despide a Luis.",
+       "Ettevõte vallandab Luisi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*me siento* võib olla nii „ma tunnen end” (*sentirse*) kui ka „ma istun maha” (*sentarse*). Teistes isikutes on vahet näha: *te sientes* — sa tunned end, *te sientas* — sa istud maha."
+    },
+    {
+     "t": "text",
+     "s": "Kui riideid selga pannakse või seljast võetakse, öeldakse tavaliselt *el, la*, mitte *mi*: *Me quito el abrigo.*"
+    }
+   ]
+  },
+  {
+   "title": "Paarid verbidega *ser* ja *estar*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ser libre* — *estar libre*",
+       "vaba ja sõltumatu olema — vaba olema (mitte hõivatud)"
+      ],
+      [
+       "*ser abierto* — *estar abierto*",
+       "avatud ja seltskondlik olema — lahti olema"
+      ],
+      [
+       "*estar de acuerdo con*",
+       "nõus olema (kellegagi)"
+      ],
+      [
+       "*estar de buen humor*",
+       "heas tujus olema"
+      ],
+      [
+       "*estar de mal humor*",
+       "halvas tujus olema"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Está libre esta silla?",
+       "Kas see tool on vaba?"
+      ],
+      [
+       "Elena es muy abierta y habla con todos.",
+       "Elena on väga avatud ja räägib kõigiga."
+      ],
+      [
+       "Hoy el abuelo está de buen humor.",
+       "Täna on vanaisa heas tujus."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*me da miedo*, *me cae bien*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Neid väljendeid moodustatakse nagu *me gusta*: inimest näitavad *me, te, le, nos, os, les*, aga verb ühildub sellega, mis tunnet tekitab."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me da miedo*",
+       "mul on hirm (kellegi, millegi ees)"
+      ],
+      [
+       "*me da vergüenza*",
+       "mul on häbi"
+      ],
+      [
+       "*me da pena*",
+       "mul on kahju"
+      ],
+      [
+       "*me cae bien, mal*",
+       "(keegi) meeldib, ei meeldi mulle inimesena"
+      ],
+      [
+       "*me sienta bien, mal*",
+       "mõjub mulle hästi, halvasti"
+      ],
+      [
+       "*me viene bien, mal*",
+       "sobib, ei sobi mulle (aeg)"
+      ],
+      [
+       "*me va bien, mal*",
+       "mul läheb hästi, halvasti",
+       "selles tähenduses tavaliselt *va*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me dan miedo los perros.",
+       "Mul on koerte ees hirm."
+      ],
+      [
+       "A Ana le cae bien el vecino.",
+       "Anale meeldib naaber. (inimesena)"
+      ],
+      [
+       "El café me sienta mal.",
+       "Kohv mõjub mulle halvasti."
+      ],
+      [
+       "El lunes me viene bien.",
+       "Esmaspäev sobib mulle."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*llevarse bien*, *querer decir*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*llevarse bien con*",
+       "hästi läbi saama (kellegagi)"
+      ],
+      [
+       "*llevarse mal con*",
+       "halvasti läbi saama (kellegagi)"
+      ],
+      [
+       "*querer decir*",
+       "tähendama; öelda tahtma"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me llevo bien con mi hermano.",
+       "Ma saan oma vennaga hästi läbi."
+      ],
+      [
+       "¿Qué quiere decir esta palabra?",
+       "Mida see sõna tähendab?"
+      ],
+      [
+       "¿Qué quieres decir?",
+       "Mida sa sellega öelda tahad?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pisiasju artikli kohta",
+   "b": [
+    {
+     "t": "text",
+     "s": "Keele nimetus kirjutatakse väikese tähega. Verbi *hablar* järel on see tavaliselt ilma artiklita. Ilma artiklita öeldakse verbi *tener* järel ka *fiebre* ja *tos*: *tengo fiebre* — mul on palavik."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermana habla inglés y español.",
+       "Minu õde räägib inglise ja hispaania keelt."
+      ],
+      [
+       "El niño tiene fiebre y tos.",
+       "Lapsel on palavik ja köha."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*el agua* on naissoost sõna. *el* on ainult vahetult selle ees; mujal kasutatakse naissoo vorme: *esta agua, mucha agua, la otra agua*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Esta agua está muy fría.",
+       "See vesi on väga külm."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ole verbiga *gustar* ettevaatlik, kui jutt on inimesest: *me gusta el vecino* tähendab sageli, et naaber meeldib sulle romantiliselt. Kui ta meeldib sulle inimesena, ütle *me cae bien*."
+    },
+    {
+     "t": "text",
+     "s": "„Ma olen nõus” on *estoy de acuerdo*, mitte *soy de acuerdo*."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kuidas sa end täna tunned?",
+       "¿Cómo te sientes hoy?"
+      ],
+      [
+       "Ana võtab mantli seljast.",
+       "Ana se quita el abrigo."
+      ],
+      [
+       "Me ei ole sinuga nõus.",
+       "No estamos de acuerdo contigo."
+      ],
+      [
+       "Mul on hundi ees hirm. (verbiga *dar*)",
+       "Me da miedo el lobo."
+      ],
+      [
+       "María saab oma õega hästi läbi.",
+       "María se lleva bien con su hermana."
+      ],
+      [
+       "Lapsed eksivad metsas ära.",
+       "Los niños se pierden en el bosque."
+      ],
+      [
+       "Kas uks on lahti?",
+       "¿Está abierta la puerta?"
+      ],
+      [
+       "Kas sa räägid hispaania keelt?",
+       "¿Hablas español?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast lehti „Verb sõnaga se ja ilma” ja „Mul valutab, mind huvitab”"
+}

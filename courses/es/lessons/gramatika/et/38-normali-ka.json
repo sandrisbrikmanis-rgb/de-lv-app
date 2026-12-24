@@ -1,0 +1,483 @@
+{
+ "id": "pageWishMore",
+ "title": "On normaalne, et … / ei ole vaja, et …",
+ "subtitle": "es normal que, no hace falta que, sin que",
+ "intro": "Subjunktiivi (*venga*, *esté*) sa juba tunned. Siin on veel mõned sagedased juhtumid, kus seda on vaja: hinnang, vajadus, luba ja tingimus.",
+ "sections": [
+  {
+   "title": "Lühike ülevaade",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es normal que estés cansado.",
+       "On normaalne, et sa oled väsinud."
+      ],
+      [
+       "No hace falta que vengas.",
+       "Ei ole vaja, et sa tuleksid."
+      ],
+      [
+       "Deja que los niños jueguen.",
+       "Lase lastel mängida."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Igas hispaania lauses on kaks osa, mida ühendab *que*, ja kummalgi osal on oma tegija. Kui tegijat ei nimetata, piisab põhivormist: *Es normal estar cansado.* — On normaalne olla väsinud."
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "llorar",
+       "nutma"
+      ],
+      [
+       "terminar",
+       "lõppema, lõpetama"
+      ],
+      [
+       "dormir",
+       "magama"
+      ],
+      [
+       "cansado, cansada",
+       "väsinud"
+      ],
+      [
+       "raro",
+       "imelik"
+      ],
+      [
+       "lógico",
+       "loogiline"
+      ],
+      [
+       "necesario",
+       "vajalik"
+      ],
+      [
+       "hace falta",
+       "on vaja"
+      ],
+      [
+       "dejar",
+       "laskma, lubama (ka: maha panema, jätma)"
+      ],
+      [
+       "permitir",
+       "lubama"
+      ],
+      [
+       "prohibir → *prohíbo*, *prohíbe*",
+       "keelama"
+      ],
+      [
+       "sorprender",
+       "üllatama"
+      ],
+      [
+       "preocupar",
+       "muret tegema"
+      ],
+      [
+       "contestar",
+       "vastama"
+      ],
+      [
+       "cuidar",
+       "hoidma, hoolitsema"
+      ],
+      [
+       "el móvil",
+       "mobiiltelefon"
+      ],
+      [
+       "la reunión",
+       "koosolek"
+      ],
+      [
+       "la verdad",
+       "tõde"
+      ],
+      [
+       "fumar",
+       "suitsetama"
+      ],
+      [
+       "alguien",
+       "keegi"
+      ],
+      [
+       "temprano",
+       "vara"
+      ],
+      [
+       "llover → *llueva*",
+       "vihma sadama"
+      ],
+      [
+       "su",
+       "tema; oma"
+      ],
+      [
+       "seguro",
+       "kindlasti (ka: kindel)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hinnang: *es normal que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui midagi hinnatakse, kasutatakse väljendi *es* + omadussõna + *que* järel subjunktiivi. Nii on ka siis, kui see tõesti toimub."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*es normal que*",
+       "on normaalne, et"
+      ],
+      [
+       "*es raro que*",
+       "on imelik, et"
+      ],
+      [
+       "*es lógico que*",
+       "on loogiline, et"
+      ],
+      [
+       "*es probable que*",
+       "on tõenäoline, et; tõenäoliselt"
+      ],
+      [
+       "*es una pena que*",
+       "kahju, et"
+      ],
+      [
+       "*qué bien que*",
+       "kui hea, et"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es raro que Ana no conteste.",
+       "On imelik, et Ana ei vasta."
+      ],
+      [
+       "Es probable que llueva mañana.",
+       "On tõenäoline, et homme sajab vihma."
+      ],
+      [
+       "¡Qué bien que estés aquí!",
+       "Kui hea, et sa siin oled!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kui ütled, et miski on tõsi või selge, jääb tavaline vorm: *es verdad que*, *está claro que*, *seguro que*: *Seguro que Ana viene.* — Ana tuleb kindlasti."
+    }
+   ]
+  },
+  {
+   "title": "Vajadus: *hace falta que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace falta que*",
+       "on vaja, et"
+      ],
+      [
+       "*no hace falta que*",
+       "ei ole vaja, et"
+      ],
+      [
+       "*es necesario que*",
+       "on vajalik, et"
+      ],
+      [
+       "*conviene que*",
+       "on soovitatav, et"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace falta que alguien compre pan.",
+       "On vaja, et keegi leiba ostaks."
+      ],
+      [
+       "Hace falta comprar leche.",
+       "On vaja piima osta."
+      ],
+      [
+       "Conviene que llegues temprano.",
+       "On soovitatav, et sa vara kohale jõuaksid."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lubamine ja keelamine",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sagedamini kasutatakse lühikest varianti: *me, te, le* … + *dejar, permitir, prohibir* + põhivorm, ilma eessõnata. Verbiga *dejar* öeldakse ka *lo, la*: *La dejo salir.* — Ma lasen tal (naisel) välja minna. Võib öelda ka sõnaga *que* ja subjunktiiviga."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi madre no me deja salir.",
+       "Minu ema ei lase mul välja minna."
+      ],
+      [
+       "Mi madre no deja que los niños salgan.",
+       "Minu ema ei lase lastel välja minna."
+      ],
+      [
+       "El médico me prohíbe fumar.",
+       "Arst keelab mul suitsetada."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„On keelatud” öeldakse verbiga *estar*: *Está prohibido fumar.* — Suitsetamine on keelatud. Siltidel on sageli ainult *Prohibido fumar*."
+    }
+   ]
+  },
+  {
+   "title": "Tunded: *me sorprende que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Neid väljendeid moodustatakse samamoodi nagu *me gusta que*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me sorprende que*",
+       "mind üllatab, et"
+      ],
+      [
+       "*me preocupa que*",
+       "mulle teeb muret, et"
+      ],
+      [
+       "*me molesta que*",
+       "mind häirib, et"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me sorprende que Luis cante tan bien.",
+       "Mind üllatab, et Luis nii hästi laulab."
+      ],
+      [
+       "Me preocupa que el niño no coma.",
+       "Mulle teeb muret, et laps ei söö."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sin que*, *siempre que*, *en caso de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Väljendite *sin que*, *en caso de que* ja *siempre que* (tingimusel, et) järel kasutatakse subjunktiivi. Väljendi *después de que* järel kasutatakse seda siis, kui see on alles ees, nii nagu *cuando* järel."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sin que*",
+       "ilma et"
+      ],
+      [
+       "*siempre que*",
+       "tingimusel, et"
+      ],
+      [
+       "*en caso de que*",
+       "juhul kui"
+      ],
+      [
+       "*después de que*",
+       "pärast seda, kui"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana sale sin que su madre la vea.",
+       "Ana läheb välja, ilma et ema teda näeks."
+      ],
+      [
+       "Te doy mi móvil siempre que lo cuides.",
+       "Ma annan sulle oma telefoni tingimusel, et sa seda hoiad."
+      ],
+      [
+       "En caso de que llueva, nos quedamos en casa.",
+       "Juhul kui vihma sajab, jääme me koju."
+      ],
+      [
+       "Te llamo después de que termine la reunión.",
+       "Ma helistan sulle pärast seda, kui koosolek lõpeb."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*siempre que* tavalise vormiga tähendab „iga kord, kui”: *Siempre que voy a Madrid, veo a Ana.* — Iga kord, kui ma Madridi sõidan, kohtun ma Anaga."
+    }
+   ]
+  },
+  {
+   "title": "*durmamos*, *pidamos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-ir*-lõpulistel verbidel, mille täishäälik olevikus muutub, on subjunktiivis muutus kõigis isikutes. Vormides *nosotros* ja *vosotros* on *i* või *u*. Erand on *venir*: *vengamos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*dormir*",
+      "*pedir*",
+      "*sentir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "tú",
+       "duermas",
+       "pidas",
+       "sientas"
+      ],
+      [
+       "él / ella",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "nosotros",
+       "durmamos",
+       "pidamos",
+       "sintamos"
+      ],
+      [
+       "vosotros",
+       "durmáis",
+       "pidáis",
+       "sintáis"
+      ],
+      [
+       "ellos / ellas",
+       "duerman",
+       "pidan",
+       "sientan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá quiere que durmamos.",
+       "Ema tahab, et me magaksime."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sõna *si* (kui) järel jääb tavaline olevik, aga väljendite *en caso de que* (juhul kui) ja *siempre que* (tingimusel, et) järel on vaja subjunktiivi: *si llueve*, aga *en caso de que llueva*."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "On imelik, et Pablot ei ole kodus.",
+       "Es raro que Pablo no esté en casa."
+      ],
+      [
+       "Ei ole vaja, et sa töötaksid. (väljendiga *hacer falta*)",
+       "No hace falta que trabajes."
+      ],
+      [
+       "On normaalne, et laps nutab.",
+       "Es normal que el niño llore."
+      ],
+      [
+       "Minu isa ei lase mul laulda. (verbiga *dejar*)",
+       "Mi padre no me deja cantar."
+      ],
+      [
+       "Kui hea, et te saate tulla! (sõpradele)",
+       "¡Qué bien que podáis venir!"
+      ],
+      [
+       "Mulle teeb muret, et vanaisa on haige.",
+       "Me preocupa que el abuelo esté enfermo."
+      ],
+      [
+       "Poiss läheb välja, ilma et õpetaja teda näeks.",
+       "El niño sale sin que el profesor lo vea."
+      ],
+      [
+       "Ana on kindlasti kodus. (sõnaga *seguro*)",
+       "Seguro que Ana está en casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast lehte „Kahtlused, soovid, tunded, „isegi kui””"
+}

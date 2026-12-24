@@ -1,0 +1,407 @@
+{
+ "id": "pageWishPast",
+ "title": "Ma tahtsin, et sa …",
+ "subtitle": "quería que vinieras, ojalá tuviera, como si",
+ "intro": "Lehel „Ma tahan, et sa …” õppisid sa ütlema *Quiero que vengas*. Kui jutt on minevikust või kui soovid midagi, mida tegelikult ei ole, on vaja teist vormi: *vinieras*.",
+ "sections": [
+  {
+   "title": "Lühike ülevaade",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero que vengas.",
+       "Ma tahan, et sa tuleksid."
+      ],
+      [
+       "Quería que vinieras.",
+       "Ma tahtsin, et sa tuleksid."
+      ],
+      [
+       "¡Ojalá tuviera más tiempo!",
+       "Oleks mul ometi rohkem aega!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*vengas* on subjunktiivi olevik, *vinieras* subjunktiivi minevik. Eesti keeles on mõlemas lauses „tuleksid”, hispaania keeles aga on kaks eri vormi."
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "quería",
+       "ma tahtsin, ta tahtis"
+      ],
+      [
+       "pidió",
+       "ta palus"
+      ],
+      [
+       "esperaba",
+       "ma lootsin, ta lootis"
+      ],
+      [
+       "era importante",
+       "oli tähtis"
+      ],
+      [
+       "el médico",
+       "arst"
+      ],
+      [
+       "descansar",
+       "puhkama"
+      ],
+      [
+       "el tiempo",
+       "aeg"
+      ],
+      [
+       "más",
+       "rohkem"
+      ],
+      [
+       "la luz",
+       "valgus, tuli"
+      ],
+      [
+       "apagar → *apagué*",
+       "kustutama, välja lülitama → ma kustutasin"
+      ],
+      [
+       "el jefe",
+       "ülemus"
+      ],
+      [
+       "rico, rica",
+       "rikas"
+      ],
+      [
+       "conocer",
+       "tundma (kedagi või midagi)"
+      ],
+      [
+       "ojalá",
+       "kui ometi"
+      ],
+      [
+       "cerca, más cerca",
+       "lähedal, lähemal"
+      ],
+      [
+       "solo, sola",
+       "üksi"
+      ],
+      [
+       "llover",
+       "vihma sadama"
+      ],
+      [
+       "hace sol",
+       "päike paistab"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kuidas vorme moodustada",
+   "b": [
+    {
+     "t": "text",
+     "s": "Võta minevikuvorm *ellos*, jäta ära *-ron* ja lisa *-ra, -ras, -ra, -ramos, -rais, -ran*: *cantaron* → *cantara*, *comieron* → *comiera*. Vormid *yo* ja *él / ella* on ühesugused."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantara",
+       "comiera",
+       "viviera"
+      ],
+      [
+       "tú",
+       "cantaras",
+       "comieras",
+       "vivieras"
+      ],
+      [
+       "él / ella",
+       "cantara",
+       "comiera",
+       "viviera"
+      ],
+      [
+       "nosotros",
+       "cantáramos",
+       "comiéramos",
+       "viviéramos"
+      ],
+      [
+       "vosotros",
+       "cantarais",
+       "comierais",
+       "vivierais"
+      ],
+      [
+       "ellos / ellas",
+       "cantaran",
+       "comieran",
+       "vivieran"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sama reegel kehtib ka ebareeglipäraste verbide kohta. Erandeid ei ole, tuleb ainult teada vormi *ellos*. Vormis *nosotros* on vaja rõhumärki."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser, ir*",
+      "*tener*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "fuera",
+       "tuviera",
+       "viniera"
+      ],
+      [
+       "tú",
+       "fueras",
+       "tuvieras",
+       "vinieras"
+      ],
+      [
+       "él / ella",
+       "fuera",
+       "tuviera",
+       "viniera"
+      ],
+      [
+       "nosotros",
+       "fuéramos",
+       "tuviéramos",
+       "viniéramos"
+      ],
+      [
+       "vosotros",
+       "fuerais",
+       "tuvierais",
+       "vinierais"
+      ],
+      [
+       "ellos / ellas",
+       "fueran",
+       "tuvieran",
+       "vinieran"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "estar: *estuvieron* → *estuviera*",
+       "olema"
+      ],
+      [
+       "hacer: *hicieron* → *hiciera*",
+       "tegema"
+      ],
+      [
+       "poder: *pudieron* → *pudiera*",
+       "saama, võima"
+      ],
+      [
+       "decir: *dijeron* → *dijera*",
+       "ütlema"
+      ],
+      [
+       "saber: *supieron* → *supiera*",
+       "teadma, oskama"
+      ],
+      [
+       "dormir: *durmieron* → *durmiera*",
+       "magama"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Raamatutes näed ka *-se*-lõpulisi vorme: *cantase*, *tuviese*. Need tähendavad sama. Kõnes piisab *-ra*-lõpulistest vormidest."
+    }
+   ]
+  },
+  {
+   "title": "Ma tahtsin, et …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Samade väljendite järel, mille järel öeldakse *venga* (*querer que*, *pedir que*, *esperar que*, *es importante que*), öeldakse minevikus tavaliselt *viniera*. Vaata esimest verbi: *quiero* → *vengas*, *quería* → *vinieras*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quería que los niños durmieran.",
+       "Ema tahtis, et lapsed magaksid."
+      ],
+      [
+       "Pablo me pidió que le ayudara.",
+       "Pablo palus, et ma teda aitaksin."
+      ],
+      [
+       "El médico me aconsejó que descansara.",
+       "Arst soovitas mul puhata."
+      ],
+      [
+       "Era importante que Ana lo supiera.",
+       "Oli tähtis, et Ana seda teaks."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Samamoodi on see ka *para que* ja *antes de que* järel, kui jutustatakse minevikust:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Apagué la luz para que el niño durmiera.",
+       "Ma kustutasin tule, et laps magaks."
+      ],
+      [
+       "Llegamos a casa antes de que lloviera.",
+       "Me jõudsime koju, enne kui vihma hakkas sadama."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡Ojalá tuviera!* — oleks mul ometi!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui ütled *ojalá venga*, siis loodad, et nii läheb. Kui ütled *ojalá viniera*, siis tegelikult nii ei ole või vaevalt nii läheb."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga sol mañana!",
+       "Loodetavasti paistab homme päike! (see on võimalik)"
+      ],
+      [
+       "¡Ojalá fuera rico!",
+       "Oleksin ma ometi rikas! (aga ei ole)"
+      ],
+      [
+       "¡Ojalá la abuela viviera más cerca!",
+       "Elaks vanaema ometi lähemal!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*como si* — nagu, justkui",
+   "b": [
+    {
+     "t": "text",
+     "s": "*como si* järel kasutatakse sama vormi, ka siis, kui jutt on olevikust."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis habla como si fuera el jefe.",
+       "Luis räägib nii, nagu oleks ta ülemus."
+      ],
+      [
+       "Me saluda como si me conociera.",
+       "Ta tervitab mind nii, nagu tunneks ta mind."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui mõlemat tegevust teeb sama inimene, piisab ka minevikus põhivormist: *Quería venir.* — Ma tahtsin tulla."
+    },
+    {
+     "t": "text",
+     "s": "Väljendite *sabía que* (ma teadsin, et) ja *vi que* (ma nägin, et) järel seda vormi ei kasutata: *Sabía que Ana estaba en casa.* — Ma teadsin, et Ana on kodus."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ma tahtsin, et sa mind aitaksid.",
+       "Quería que me ayudaras."
+      ],
+      [
+       "Õpetaja tahtis, et me õpiksime.",
+       "El profesor quería que estudiáramos."
+      ],
+      [
+       "Oleks mul ometi koer! (aga ei ole)",
+       "¡Ojalá tuviera un perro!"
+      ],
+      [
+       "Ana laulab nii, nagu oleks ta üksi.",
+       "Ana canta como si estuviera sola."
+      ],
+      [
+       "Ma tegin ukse lahti, et kass välja läheks. (eile)",
+       "Abrí la puerta para que saliera el gato."
+      ],
+      [
+       "Oli tähtis, et sa tuleksid.",
+       "Era importante que vinieras."
+      ],
+      [
+       "Ma tahtsin laulda.",
+       "Quería cantar."
+      ],
+      [
+       "Kui ma seda ometi teaksin! (aga ei tea)",
+       "¡Ojalá lo supiera!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast lehti „Minevik: muutuvad vormid”, „Siis kui, selleks et, enne kui” ja „Kahtlused, soovid, tunded, „isegi kui””"
+}

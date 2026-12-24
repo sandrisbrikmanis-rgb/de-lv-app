@@ -1,0 +1,582 @@
+{
+ "id": "pagePastForms",
+ "title": "Minevik: muutuvad vormid",
+ "subtitle": "pidió, durmió, leyó, trajo, resuelto",
+ "intro": "Minevikuvorme *canté* ja *he cantado* sa juba tunned. Mõnel sageli kasutataval verbil muutub neis täht või lõpp. Siin näed, millistel verbidel ja millal.",
+ "sections": [
+  {
+   "title": "Lühike ülevaade",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana pidió un café.",
+       "Ana palus kohvi."
+      ],
+      [
+       "El niño leyó el libro.",
+       "Poiss luges raamatu läbi."
+      ],
+      [
+       "El abuelo trajo manzanas.",
+       "Vanaisa tõi õunu."
+      ],
+      [
+       "He resuelto el problema.",
+       "Ma olen probleemi lahendanud."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kahes esimeses lauses muutuvad ainult vormid *él / ella* ja *ellos / ellas*. Kolmandas muutuvad kõigi isikute vormid. Neljandas muutub vorm, mis on *he, has, ha* järel."
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pedir",
+       "paluma"
+      ],
+      [
+       "dormir",
+       "magama"
+      ],
+      [
+       "traer",
+       "tooma"
+      ],
+      [
+       "conducir",
+       "(autot) juhtima"
+      ],
+      [
+       "el juego",
+       "mäng"
+      ],
+      [
+       "rápido",
+       "kiiresti"
+      ],
+      [
+       "ayer",
+       "eile"
+      ],
+      [
+       "el café",
+       "kohv"
+      ],
+      [
+       "el problema",
+       "probleem"
+      ],
+      [
+       "el ruido",
+       "müra"
+      ],
+      [
+       "la historia",
+       "lugu, jutt"
+      ],
+      [
+       "la noticia",
+       "uudis"
+      ],
+      [
+       "el paraguas",
+       "vihmavari"
+      ],
+      [
+       "traducir",
+       "tõlkima"
+      ],
+      [
+       "construir",
+       "ehitama"
+      ],
+      [
+       "resolver",
+       "lahendama"
+      ],
+      [
+       "morir",
+       "surema"
+      ],
+      [
+       "devolver",
+       "tagasi andma"
+      ],
+      [
+       "descubrir",
+       "avastama"
+      ],
+      [
+       "mal",
+       "halvasti"
+      ],
+      [
+       "el vecino",
+       "naaber"
+      ],
+      [
+       "los abuelos",
+       "vanavanemad"
+      ],
+      [
+       "tarde",
+       "hilja"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*pidió*, *durmió*: *-ir*-lõpulised verbid",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui *-ir*-lõpulisel verbil muutub olevikus täishäälik (*pido*, *duermo*), siis minevikuvormis *canté* muutub see ainult vormides *él / ella* ja *ellos / ellas*: *e* asemel on *i* ja *o* asemel *u*. Ülejäänud vormid on reeglipärased. Erandid on *venir* ja *decir*: *vino*, *dijo*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*pedir*",
+      "*dormir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "pedí",
+       "dormí"
+      ],
+      [
+       "tú",
+       "pediste",
+       "dormiste"
+      ],
+      [
+       "él / ella",
+       "pidió",
+       "durmió"
+      ],
+      [
+       "nosotros",
+       "pedimos",
+       "dormimos"
+      ],
+      [
+       "vosotros",
+       "pedisteis",
+       "dormisteis"
+      ],
+      [
+       "ellos / ellas",
+       "pidieron",
+       "durmieron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "sentir → *sintió*, *sintieron*",
+       "ta tundis, nad tundsid"
+      ],
+      [
+       "preferir → *prefirió*, *prefirieron*",
+       "ta eelistas, nad eelistasid"
+      ],
+      [
+       "servir → *sirvió*, *sirvieron*",
+       "ta serveeris, nad serveerisid"
+      ],
+      [
+       "vestirse → *se vistió*, *se vistieron*",
+       "ta riietus, nad riietusid"
+      ],
+      [
+       "morir → *murió*, *murieron*",
+       "ta suri, nad surid"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer dormí bien, pero Ana durmió mal.",
+       "Eile magasin ma hästi, aga Ana magas halvasti."
+      ],
+      [
+       "Los niños pidieron agua.",
+       "Lapsed palusid vett."
+      ],
+      [
+       "El perro del vecino murió ayer.",
+       "Eile suri naabri koer."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cerré*, *conté*: *-ar*- ja *-er*-lõpulised verbid",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-ar*- ja *-er*-lõpulistel verbidel kaob oleviku täishäälikumuutus minevikuvormis *canté* tavaliselt ära: *cierro*, aga *cerré*; *cuento*, aga *conté*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cerrar: *cierro* → *cerré*",
+       "ma panen kinni → ma panin kinni"
+      ],
+      [
+       "contar: *cuento* → *conté*",
+       "ma jutustan → ma jutustasin"
+      ],
+      [
+       "volver: *vuelvo* → *volví*",
+       "ma tulen tagasi → ma tulin tagasi"
+      ],
+      [
+       "perder: *pierdo* → *perdí*",
+       "ma kaotan → ma kaotasin"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer cerré la ventana.",
+       "Eile panin ma akna kinni."
+      ],
+      [
+       "La abuela contó una historia.",
+       "Vanaema jutustas ühe loo."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sagedasemad erandid on *tener*, *querer* ja *poder*: *tuve*, *tuvo* — mul oli, tal oli; *quise*, *quiso* — ma tahtsin, ta tahtis; *pude*, *pudo* — ma sain, ta sai (teha)."
+    }
+   ]
+  },
+  {
+   "title": "*leyó*, *oyó*: *y* täishäälikute vahel",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui *-ió* ja *-ieron* satuvad hääldatava täishääliku järele, kirjutatakse *i* asemel *y*. Ka see juhtub ainult vormides *él / ella* ja *ellos / ellas*. Ülejäänud vormides on verbidel *leer* ja *oír* rõhumärk *í* peal: *leíste*, *oíste*. Verbil *construir* neis vormides rõhumärki ei ole: *construiste*; see on ainult vormides *construí* ja *construyó*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*leer*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "leí",
+       "oí"
+      ],
+      [
+       "tú",
+       "leíste",
+       "oíste"
+      ],
+      [
+       "él / ella",
+       "leyó",
+       "oyó"
+      ],
+      [
+       "nosotros",
+       "leímos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "leísteis",
+       "oísteis"
+      ],
+      [
+       "ellos / ellas",
+       "leyeron",
+       "oyeron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "creer → *creyó*, *creyeron*",
+       "ta uskus, nad uskusid"
+      ],
+      [
+       "caerse → *se cayó*, *se cayeron*",
+       "ta kukkus, nad kukkusid"
+      ],
+      [
+       "construir → *construyó*, *construyeron*",
+       "ta ehitas, nad ehitasid"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los padres leyeron la carta.",
+       "Vanemad lugesid kirja läbi."
+      ],
+      [
+       "Pablo oyó un ruido en la cocina.",
+       "Pablo kuulis köögis müra."
+      ],
+      [
+       "Mi abuelo construyó esta casa.",
+       "Minu vanaisa ehitas selle maja."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*traje*, *traduje*: *j*-ga vormid",
+   "b": [
+    {
+     "t": "text",
+     "s": "Verbid *traer*, *decir* ja *-ducir*-lõpulised verbid saavad minevikuvormis *canté* kõigis isikutes tähe *j*. Vormis *ellos / ellas* on lõpp *-eron*, mitte *-ieron*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*traer*",
+      "*conducir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "traje",
+       "conduje"
+      ],
+      [
+       "tú",
+       "trajiste",
+       "condujiste"
+      ],
+      [
+       "él / ella",
+       "trajo",
+       "condujo"
+      ],
+      [
+       "nosotros",
+       "trajimos",
+       "condujimos"
+      ],
+      [
+       "vosotros",
+       "trajisteis",
+       "condujisteis"
+      ],
+      [
+       "ellos / ellas",
+       "trajeron",
+       "condujeron"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Viimasel tähel siin rõhumärki ei ole: *trajo*, *condujo*. Samamoodi on *hizo*, *tuvo*, *vino*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los abuelos trajeron pan y leche.",
+       "Vanavanemad tõid leiba ja piima."
+      ],
+      [
+       "Ayer conduje yo.",
+       "Eile juhtisin autot mina."
+      ],
+      [
+       "Elena tradujo la carta.",
+       "Elena tõlkis kirja ära."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*muerto*, *resuelto*: sõnade *he, has, ha* järel",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sagedasemad erandid olid juba lehel „Minevik”. Siin on veel mõned."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "morir → *muerto*",
+       "surnud"
+      ],
+      [
+       "cubrir → *cubierto*",
+       "katnud, kaetud"
+      ],
+      [
+       "descubrir → *descubierto*",
+       "avastanud, avastatud"
+      ],
+      [
+       "resolver → *resuelto*",
+       "lahendanud, lahendatud"
+      ],
+      [
+       "devolver → *devuelto*",
+       "tagasi andnud, tagasi antud"
+      ],
+      [
+       "describir → *descrito*",
+       "kirjeldanud, kirjeldatud"
+      ],
+      [
+       "leer → *leído*",
+       "lugenud, loetud",
+       "rõhumärk *í* peal"
+      ],
+      [
+       "traer → *traído*",
+       "toonud, toodud",
+       "rõhumärk *í* peal"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Has devuelto el libro?",
+       "Kas sa oled raamatu tagasi andnud?"
+      ],
+      [
+       "Hemos leído la noticia.",
+       "Me oleme uudise läbi lugenud."
+      ],
+      [
+       "Ana ha traído el paraguas.",
+       "Ana on vihmavarju toonud."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tuletatud verbid muutuvad nagu alusverb",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui näed verbi sees tuttavat verbi, sobivad tavaliselt selle vormid: *tener* → *tuvo*, seepärast *mantener* → *mantuvo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "poner → *proponer*: *propuso*",
+       "välja pakkuma: ta pakkus välja"
+      ],
+      [
+       "tener → *mantener*: *mantuvo*",
+       "säilitama, alal hoidma: ta säilitas"
+      ],
+      [
+       "hacer → *deshacer*: *deshizo*",
+       "lahti võtma, lahti harutama: ta võttis lahti"
+      ],
+      [
+       "volver → *devolver*: *devolvió*",
+       "tagasi andma: ta andis tagasi"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis propuso un juego.",
+       "Luis pakkus välja ühe mängu."
+      ],
+      [
+       "Ana devolvió la llave.",
+       "Ana andis võtme tagasi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Lapsed magasid halvasti. (eile)",
+       "Los niños durmieron mal."
+      ],
+      [
+       "Ma palusin leiba. (eile)",
+       "Pedí pan."
+      ],
+      [
+       "María luges eile kirja läbi.",
+       "María leyó la carta ayer."
+      ],
+      [
+       "Eile tõid nad õunu.",
+       "Ayer trajeron manzanas."
+      ],
+      [
+       "Eile jutustasin ma ühe loo.",
+       "Ayer conté una historia."
+      ],
+      [
+       "Vanaisa kuulis koera. (eile)",
+       "El abuelo oyó al perro."
+      ],
+      [
+       "Kas sa oled probleemi lahendanud?",
+       "¿Has resuelto el problema?"
+      ],
+      [
+       "Lapsed riietusid kiiresti. (eile)",
+       "Los niños se vistieron rápido."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast lehte „Minevik”"
+}
