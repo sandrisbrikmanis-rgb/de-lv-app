@@ -13,7 +13,7 @@
   ],
   "explanation": [
    "Hovedpoeng: derivar de betyr å komme av eller stamme fra noe: deriva del latín.",
-   "I språk og matematikk betyr derivar å avlede: å danne et nytt ord eller en ny funksjon ut fra en annen.",
+   "I språk betyr derivar å avlede: å danne et nytt ord ut fra et annet. I matematikk heter det å derivere en funksjon.",
    "Med objekt og a eller hacia betyr det å sende videre til et annet sted: en pasient, trafikken eller en samtale."
   ],
   "examples": [
@@ -79,7 +79,8 @@
       "derivar"
      ],
      "purple": [
-      "avlede"
+      "avlede",
+      "derivere"
      ]
     },
     {
@@ -931,7 +932,7 @@
   "examples": [
    {
     "es": "El globo reventó en mi mano.",
-    "lv": "Ballongen sprakk i hånden min."
+    "lv": "Ballongen sprakk i hånda mi."
    },
    {
     "es": "Me revienta la gente que habla en el cine.",
@@ -2508,7 +2509,7 @@
   "level": "B2",
   "es": "colar",
   "type": "POLY",
-  "translation": "Sile • Lure på • Snike seg inn",
+  "translation": "Sile • Lure på noen noe • Snike seg inn",
   "forms": [
    "colar",
    "cuela",
@@ -7473,7 +7474,7 @@
    },
    {
     "es": "El público pitó al portero.",
-    "lv": "Publikum pep på keeperen."
+    "lv": "Publikum pep ut keeperen."
    }
   ],
   "comparison": [
@@ -7589,7 +7590,7 @@
      },
      "lv": {
       "purple": [
-       "pep"
+       "pep ut"
       ]
      }
     }

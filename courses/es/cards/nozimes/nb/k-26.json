@@ -263,7 +263,7 @@
    {
     "word": "colar",
     "meaning": "sile",
-    "example": "Cuela la sopa antes de servirla. – Sil suppen før du serverer den."
+    "example": "Cuela la sopa antes de servirla. – Sil suppa før du serverer den."
    },
    {
     "word": "publicar",
@@ -464,7 +464,7 @@
   "examples": [
    {
     "es": "El tráfico es fluido esta mañana.",
-    "lv": "Trafikken går flytende i dag tidlig."
+    "lv": "Trafikken flyter godt denne morgenen."
    },
    {
     "es": "El médico habla de los fluidos del cuerpo.",
@@ -546,7 +546,7 @@
      },
      "lv": {
       "purple": [
-       "flytende"
+       "flyter"
       ]
      }
     },
@@ -688,7 +688,7 @@
   "examples": [
    {
     "es": "Cruzamos el río en una balsa.",
-    "lv": "Vi krysset elven på en flåte."
+    "lv": "Vi krysset elva på en flåte."
    },
    {
     "es": "El campesino riega con el agua de la balsa.",
@@ -1355,11 +1355,11 @@
    },
    {
     "es": "La frescura del pan se nota enseguida.",
-    "lv": "Friskheten i brødet merkes med en gang."
+    "lv": "Man merker ferskheten i brødet med en gang."
    },
    {
     "es": "Tuvo la frescura de pedirme más dinero.",
-    "lv": "Hun hadde den frekkheten å be meg om mer penger."
+    "lv": "Hun hadde frekkheten til å be meg om mer penger."
    },
    {
     "es": "Sus canciones tienen mucha frescura.",
@@ -1454,7 +1454,7 @@
      },
      "lv": {
       "purple": [
-       "Friskheten"
+       "ferskheten"
       ]
      }
     },
@@ -1803,7 +1803,7 @@
   ],
   "explanation": [
    "Hovedpoeng: favor er en vennlig tjeneste man gjør for noen, og også gunst eller støtte.",
-   "Man ber om en tjeneste med pedir og gjør den med hacer: hacer un favor a un amigo.",
+   "Å be om en tjeneste uttrykkes med pedir, å gjøre en tjeneste med hacer: hacer un favor a un amigo.",
    "Estar a favor de betyr å være for noe, å støtte det; det motsatte er estar en contra de."
   ],
   "examples": [
@@ -2060,7 +2060,7 @@
    {
     "word": "la tierra",
     "meaning": "jord",
-    "example": "La tierra está seca. – Jorden er tørr."
+    "example": "La tierra está seca. – Jorda er tørr."
    },
    {
     "word": "el campo",
@@ -2079,7 +2079,7 @@
   ],
   "important": [
    "Gulvet i et rom er el suelo, ikke el terreno.",
-   "Planeten Jorden er la Tierra, ikke el terreno."
+   "Planeten Jorda er la Tierra, ikke el terreno."
   ],
   "sectionAccents": {
    "explanation": [
@@ -2308,7 +2308,7 @@
    {
     "word": "el grupo",
     "meaning": "gruppe",
-    "example": "El grupo es pequeño. – Gruppen er liten."
+    "example": "El grupo es pequeño. – Gruppa er liten."
    }
   ],
   "tip": [
@@ -2504,7 +2504,7 @@
    },
    {
     "es": "Lo pasamos genial en la playa.",
-    "lv": "Vi hadde det flott på stranden."
+    "lv": "Vi hadde det flott på stranda."
    },
    {
     "es": "Tuvo una idea genial y se hizo rico.",
@@ -2712,14 +2712,14 @@
    "gestos"
   ],
   "explanation": [
-   "Hovedpoeng: gesto er en gest med hånden eller hodet og også et ansiktsuttrykk.",
+   "Hovedpoeng: gesto er en gest med hånda eller hodet og også et ansiktsuttrykk.",
    "En gest kan også være en god handling: un gesto bonito — en fin gest.",
    "Om ansiktsuttrykk bruker man ordene serio, triste, de dolor: un gesto de dolor — et ansiktsuttrykk preget av smerte."
   ],
   "examples": [
    {
     "es": "Me hizo un gesto con la mano para que entrara.",
-    "lv": "Han gjorde en gest med hånden for at jeg skulle komme inn."
+    "lv": "Han gjorde en gest med hånda for at jeg skulle komme inn."
    },
    {
     "es": "Escuchó la noticia con gesto serio.",
@@ -3383,9 +3383,6 @@
      "blue": [
       "el certificado",
       "la fe"
-     ],
-     "purple": [
-      "attest"
      ]
     }
    ]
@@ -3434,7 +3431,7 @@
    {
     "word": "dar",
     "meaning": "gi",
-    "example": "Dame la mano. – Gi meg hånden."
+    "example": "Dame la mano. – Gi meg hånda."
    },
    {
     "word": "admitir",
@@ -4088,7 +4085,7 @@
    },
    {
     "es": "En la novela, un doméstico abre la puerta.",
-    "lv": "I romanen er det en tjener som åpner døren."
+    "lv": "I romanen er det en tjener som åpner døra."
    },
    {
     "es": "Repartimos las tareas domésticas.",
@@ -4306,7 +4303,7 @@
   "examples": [
    {
     "es": "Baja la palanca para abrir la puerta.",
-    "lv": "Trekk ned spaken for å åpne døren."
+    "lv": "Trekk ned spaken for å åpne døra."
    },
    {
     "es": "Tiene mucha palanca en el ayuntamiento.",
@@ -4759,7 +4756,7 @@
    },
    {
     "es": "Tenemos entradas en el patio de butacas.",
-    "lv": "Vi har billetter i parketten."
+    "lv": "Vi har billetter på parkett."
    },
    {
     "es": "La casa tiene un patio con flores.",
@@ -4846,7 +4843,7 @@
      },
      "lv": {
       "purple": [
-       "parketten"
+       "parkett"
       ]
      }
     },
@@ -6088,7 +6085,7 @@
    },
    {
     "es": "En mi calle hay un despacho de pan.",
-    "lv": "I gaten min er det et brødutsalg."
+    "lv": "I gata mi er det et brødutsalg."
    },
    {
     "es": "Los abogados comparten despacho.",
@@ -6301,7 +6298,7 @@
   "examples": [
    {
     "es": "Pon una cuña debajo de la puerta.",
-    "lv": "Sett en kile under døren."
+    "lv": "Sett en kile under døra."
    },
    {
     "es": "La cuña de radio dura veinte segundos.",
@@ -6509,7 +6506,7 @@
    "tréboles"
   ],
   "explanation": [
-   "Hovedpoeng: trébol er planten kløver som vokser på enga, og akkurat som på norsk er det også kløver i kortspill.",
+   "Hovedpoeng: trébol er planta kløver som vokser på enga, og akkurat som på norsk er det også kløver i kortspill.",
    "Tegnet på kortet ligner et tredelt kløverblad, og derfra kommer navnet.",
    "I kortspill bruker man vanligvis flertall: el rey de tréboles — kløverkongen."
   ],
@@ -6553,7 +6550,7 @@
    }
   ],
   "tip": [
-   "På enga er det planten kløver, ved kortbordet er det fargen kløver.",
+   "På enga er det planta kløver, ved kortbordet er det fargen kløver.",
    "De andre fargene på spansk: corazones (hjerter), diamantes (ruter), picas (spar)."
   ],
   "important": [
@@ -7404,7 +7401,7 @@
   ],
   "explanation": [
    "Hovedpoeng: crédito er kreditt i banken, men om ord og mennesker er det troverdighet eller tillit.",
-   "Man søker om kreditt med pedir, og banken gir den med conceder: pedir un crédito al banco.",
+   "Å søke om kreditt uttrykkes med pedir, og å innvilge den uttrykkes med conceder: pedir un crédito al banco.",
    "Dar crédito a algo betyr å tro på noe: No doy crédito a esa historia."
   ],
   "examples": [
@@ -7635,7 +7632,7 @@
    },
    {
     "es": "El cruce del río fue peligroso.",
-    "lv": "Kryssingen av elven var farlig."
+    "lv": "Kryssingen av elva var farlig."
    },
    {
     "es": "Mi perro es un cruce de pastor y labrador.",
@@ -7857,7 +7854,7 @@
   "explanation": [
    "Hovedpoeng: muleta er en krykke man støtter seg til når beinet er skadet, men i tyrefekting er det en muleta, matadorens røde klut.",
    "Om krykker bruker man vanligvis flertall: andar con muletas.",
-   "Matadoren holder sin muleta i hånden i siste del av kampen."
+   "Matadoren holder sin muleta i hånda i siste del av kampen."
   ],
   "examples": [
    {
@@ -8750,7 +8747,7 @@
    "faroles"
   ],
   "explanation": [
-   "Hovedpoeng: farol er en lykt på gaten eller i hånden, men i kortspill og samtaler er det en bløff.",
+   "Hovedpoeng: farol er en lykt på gata eller i hånda, men i kortspill og samtaler er det en bløff.",
    "Å bløffe er tirarse un farol eller ir de farol.",
    "Gatebelysning kalles også la farola: den er vanligvis høy og står på en stolpe."
   ],
@@ -8773,7 +8770,7 @@
    },
    {
     "es": "El guarda lleva un farol en la mano.",
-    "lv": "Vakten har en lykt i hånden."
+    "lv": "Vakten har en lykt i hånda."
    }
   ],
   "comparison": [
@@ -8980,7 +8977,7 @@
    },
    {
     "es": "Se puso una correa de cuero en los pantalones.",
-    "lv": "Han tok på seg et belte av skinn i buksen."
+    "lv": "Han tok på seg et belte av skinn i buksa."
    },
    {
     "es": "Se ha roto la correa de la mochila.",
@@ -9005,7 +9002,7 @@
    {
     "word": "la cuerda",
     "meaning": "tau; streng",
-    "example": "Ata la caja con una cuerda. – Bind sammen esken med et tau."
+    "example": "Ata la caja con una cuerda. – Bind sammen eska med et tau."
    }
   ],
   "tip": [
@@ -9014,7 +9011,7 @@
   ],
   "important": [
    "Bilbeltet er el cinturón de seguridad, ikke la correa.",
-   "Halsbåndet til hunden er el collar, men båndet man holder i hånden, er la correa."
+   "Halsbåndet til hunden er el collar, men båndet man holder i hånda, er la correa."
   ],
   "sectionAccents": {
    "explanation": [
@@ -9224,7 +9221,7 @@
    {
     "word": "el cuadro",
     "meaning": "maleri, bilde",
-    "example": "El cuadro está en el salón. – Bildet henger i stuen."
+    "example": "El cuadro está en el salón. – Bildet henger i stua."
    },
    {
     "word": "la pintura",
@@ -9645,7 +9642,7 @@
   "explanation": [
    "Hovedpoeng: logia er en loggia — en åpen hall med tak og søyler i en bygning, og også en frimurerlosje.",
    "Ordet loggia brukes når man beskriver gamle bygninger: la logia de un palacio.",
-   "En frimurerlosje er både gruppen og stedet der den møtes: una logia masónica."
+   "En frimurerlosje er både gruppa og stedet der den møtes: una logia masónica."
   ],
   "examples": [
    {

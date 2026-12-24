@@ -1,0 +1,10881 @@
+[
+ {
+  "id": "b1:518",
+  "level": "B1",
+  "es": "la lata",
+  "type": "POLY",
+  "translation": "Blikje • Iets vervelends",
+  "forms": [
+   "lata",
+   "latas"
+  ],
+  "explanation": [
+   "Kern: lata is een metalen blikje met eten of drinken, maar in de spreektaal is het iets vervelends.",
+   "Wat er in het blikje zit, zeg je met una lata de en de naam van het product: una lata de atún – een blikje tonijn.",
+   "De uitroep ¡Qué lata! betekent “wat vervelend!”, en dar la lata betekent iemand lastigvallen met gepraat of verzoeken."
+  ],
+  "examples": [
+   {
+    "es": "Abre una lata de tomate, por favor.",
+    "lv": "Maak een blik tomaten open, alsjeblieft."
+   },
+   {
+    "es": "Tengo que esperar tres horas, ¡qué lata!",
+    "lv": "Ik moet drie uur wachten, wat vervelend!"
+   },
+   {
+    "es": "Las latas vacías van al contenedor amarillo.",
+    "lv": "De lege blikjes gaan in de gele container."
+   },
+   {
+    "es": "Deja de dar la lata a tu hermano.",
+    "lv": "Hou op je broer lastig te vallen."
+   },
+   {
+    "es": "Limpiar las ventanas es una lata.",
+    "lv": "Ramen lappen is vervelend."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el bote",
+    "meaning": "pot; bus",
+    "example": "Hay un bote de miel en el armario. – Er staat een pot honing in de kast."
+   },
+   {
+    "word": "la caja",
+    "meaning": "doos",
+    "example": "Mete los libros en la caja. – Doe de boeken in de doos."
+   },
+   {
+    "word": "aburrido",
+    "meaning": "saai; verveeld",
+    "example": "El programa es muy aburrido. – Het programma is heel saai."
+   }
+  ],
+  "tip": [
+   "Volgt er na lata de en een product, dan is het een blikje. Na qué of dar la is het iets vervelends.",
+   "Stel je een leeg blikje voor dat de hele dag rammelt: dat wordt al snel vervelend."
+  ],
+  "important": [
+   "Een glazen pot is niet una lata: die heet el bote of el tarro.",
+   "In de betekenis iets vervelends gebruik je lata in de spreektaal, niet in een formele brief."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "lata"
+     ],
+     "purple": [
+      "blikje",
+      "iets vervelends"
+     ]
+    },
+    {
+     "blue": [
+      "una lata de",
+      "una lata de atún"
+     ],
+     "purple": [
+      "blikje"
+     ]
+    },
+    {
+     "blue": [
+      "¡Qué lata!",
+      "dar la lata"
+     ],
+     "purple": [
+      "vervelend",
+      "lastigvallen"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "lata"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "blik"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lata"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vervelend"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "latas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "blikjes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lata"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lastig te vallen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lata"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vervelend"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el bote"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pot",
+       "bus"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la caja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "doos"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aburrido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "saai",
+       "verveeld"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "lata",
+      "de",
+      "qué",
+      "dar la"
+     ],
+     "purple": [
+      "blikje",
+      "iets vervelends"
+     ]
+    },
+    {
+     "purple": [
+      "blikje",
+      "vervelend"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "una lata",
+      "el bote",
+      "el tarro"
+     ]
+    },
+    {
+     "blue": [
+      "lata"
+     ],
+     "purple": [
+      "iets vervelends"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:523",
+  "level": "B1",
+  "es": "el escenario",
+  "type": "POLY",
+  "translation": "Podium • Plaats (van een gebeurtenis) • Scenario (mogelijke situatie)",
+  "forms": [
+   "escenario",
+   "escenarios"
+  ],
+  "explanation": [
+   "Kern: escenario is het podium in een theater of bij een concert, en ook de plaats waar iets gebeurt in het echt, in een film of in een boek.",
+   "Op het podium is en el escenario, het podium op gaan is subir al escenario.",
+   "Gaat het over de toekomst, dan is escenario een scenario: en el peor de los escenarios – in het ergste geval."
+  ],
+  "examples": [
+   {
+    "es": "La cantante sube al escenario.",
+    "lv": "De zangeres gaat het podium op."
+   },
+   {
+    "es": "La policía llegó pronto al escenario del crimen.",
+    "lv": "De politie was snel op de plaats van het misdrijf."
+   },
+   {
+    "es": "Desde aquí no veo bien el escenario.",
+    "lv": "Vanaf hier zie ik het podium niet goed."
+   },
+   {
+    "es": "Este castillo fue escenario de una gran batalla.",
+    "lv": "Dit kasteel was de plaats van een grote veldslag."
+   },
+   {
+    "es": "El gobierno estudia varios escenarios.",
+    "lv": "De regering bestudeert verschillende scenario’s."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la escena",
+    "meaning": "scène",
+    "example": "La última escena es muy triste. – De laatste scène is heel verdrietig."
+   },
+   {
+    "word": "el lugar",
+    "meaning": "plaats; plek",
+    "example": "Es un lugar tranquilo. – Het is een rustige plek."
+   },
+   {
+    "word": "la pantalla",
+    "meaning": "scherm",
+    "example": "La pantalla es muy grande. – Het scherm is heel groot."
+   }
+  ],
+  "tip": [
+   "Staat er een acteur, zanger of concert bij, dan is het een podium.",
+   "Gaat het over een misdrijf, een veldslag of een filmverhaal, dan is het de plaats van de gebeurtenis; gaat het over plannen voor de toekomst, dan is het een scenario."
+  ],
+  "important": [
+   "Verwar het niet met la escena: dat is één scène in een film of toneelstuk.",
+   "Het script van een film is el guion, niet el escenario, ook al noem je dat in het Nederlands ook wel “scenario”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "escenario"
+     ],
+     "purple": [
+      "podium",
+      "plaats"
+     ]
+    },
+    {
+     "blue": [
+      "en el escenario",
+      "subir al escenario"
+     ],
+     "purple": [
+      "podium"
+     ]
+    },
+    {
+     "blue": [
+      "escenario",
+      "en el peor de los escenarios"
+     ],
+     "purple": [
+      "scenario"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "escenario"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "podium"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escenario"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "plaats"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escenario"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "podium"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escenario"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "plaats"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escenarios"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "scenario’s"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la escena"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "scène"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el lugar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "plaats",
+       "plek"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pantalla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "scherm"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "podium"
+     ]
+    },
+    {
+     "purple": [
+      "plaats",
+      "scenario"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la escena"
+     ]
+    },
+    {
+     "blue": [
+      "el guion",
+      "el escenario"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:546",
+  "level": "B1",
+  "es": "el clip",
+  "type": "POLY",
+  "translation": "Paperclip • Videoclip",
+  "forms": [
+   "clip",
+   "clips"
+  ],
+  "explanation": [
+   "Kern: clip is een metalen paperclip en ook een korte videoclip bij muziek.",
+   "Op kantoor houdt een clip papieren bij elkaar. In de muziek en op internet kijk je ernaar: ver un clip.",
+   "Het meervoud is voor beide betekenissen los clips."
+  ],
+  "examples": [
+   {
+    "es": "¿Tienes un clip para estas hojas?",
+    "lv": "Heb je een paperclip voor deze blaadjes?"
+   },
+   {
+    "es": "El grupo ha grabado un clip en la playa.",
+    "lv": "De band heeft op het strand een videoclip opgenomen."
+   },
+   {
+    "es": "Los clips están en el cajón.",
+    "lv": "De paperclips liggen in de la."
+   },
+   {
+    "es": "Su nuevo clip tiene un millón de visitas.",
+    "lv": "Haar nieuwe videoclip is een miljoen keer bekeken."
+   },
+   {
+    "es": "Une las fotos con un clip.",
+    "lv": "Maak de foto’s aan elkaar vast met een paperclip."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la grapa",
+    "meaning": "nietje",
+    "example": "La grapa está rota. – Het nietje is kapot."
+   },
+   {
+    "word": "la pinza",
+    "meaning": "wasknijper; pincet",
+    "example": "Cuelga la camisa con dos pinzas. – Hang het overhemd op met twee wasknijpers."
+   },
+   {
+    "word": "la canción",
+    "meaning": "liedje",
+    "example": "Esta canción es muy antigua. – Dit liedje is heel oud."
+   }
+  ],
+  "tip": [
+   "Papieren en kantoor: paperclip; een band en een liedje: videoclip.",
+   "Een videoclip kun je ook voluit noemen: el videoclip."
+  ],
+  "important": [
+   "Een paperclip haal je eraf zonder het papier te beschadigen. Een nietje van een nietmachine is la grapa.",
+   "Het woord is mannelijk: un clip, niet “una clip”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "clip"
+     ],
+     "purple": [
+      "paperclip",
+      "videoclip"
+     ]
+    },
+    {
+     "blue": [
+      "clip",
+      "ver un clip"
+     ]
+    },
+    {
+     "blue": [
+      "los clips"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "clip"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "paperclip"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clip"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "videoclip"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clips"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "paperclips"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clip"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "videoclip"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clip"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "paperclip"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la grapa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nietje"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pinza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "wasknijper",
+       "pincet"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la canción"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "liedje"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "paperclip",
+      "videoclip"
+     ]
+    },
+    {
+     "blue": [
+      "el videoclip"
+     ],
+     "purple": [
+      "videoclip"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la grapa"
+     ],
+     "purple": [
+      "paperclip"
+     ]
+    },
+    {
+     "blue": [
+      "un clip"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:547",
+  "level": "B1",
+  "es": "el código",
+  "type": "POLY",
+  "translation": "Code • Wetboek",
+  "forms": [
+   "código",
+   "códigos"
+  ],
+  "explanation": [
+   "Kern: código is een code van cijfers of tekens en ook een verzameling wetten – een wetboek.",
+   "Een code voer je in of scan je: el código postal is de postcode, el código de barras de streepjescode.",
+   "In een juridische tekst staat er na código een bijvoeglijk naamwoord: el Código Penal – het Wetboek van Strafrecht."
+  ],
+  "examples": [
+   {
+    "es": "Escribe el código de la puerta.",
+    "lv": "Voer de code van de deur in."
+   },
+   {
+    "es": "El Código Civil regula el matrimonio.",
+    "lv": "Het Burgerlijk Wetboek regelt het huwelijk."
+   },
+   {
+    "es": "No recuerdo mi código postal.",
+    "lv": "Ik weet mijn postcode niet meer."
+   },
+   {
+    "es": "El mensaje estaba escrito en código.",
+    "lv": "Het bericht was in code geschreven."
+   },
+   {
+    "es": "Los abogados estudian el nuevo código.",
+    "lv": "De advocaten bestuderen het nieuwe wetboek."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la contraseña",
+    "meaning": "wachtwoord",
+    "example": "Cambia la contraseña cada año. – Verander het wachtwoord elk jaar."
+   },
+   {
+    "word": "la ley",
+    "meaning": "wet",
+    "example": "La ley es igual para todos. – De wet is voor iedereen gelijk."
+   },
+   {
+    "word": "el número",
+    "meaning": "nummer; getal",
+    "example": "¿Cuál es tu número de teléfono? – Wat is je telefoonnummer?"
+   }
+  ],
+  "tip": [
+   "Cijfers, een deur, een computer: code; de rechtbank en wetten: wetboek.",
+   "De verkeersregels zijn el código de circulación: dat is het “wetboek” van de weggebruikers."
+  ],
+  "important": [
+   "Een persoonlijk wachtwoord heet la contraseña, niet el código.",
+   "Vergeet het accentteken niet: código, códigos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "código"
+     ],
+     "purple": [
+      "code",
+      "wetboek"
+     ]
+    },
+    {
+     "blue": [
+      "el código postal",
+      "el código de barras"
+     ],
+     "purple": [
+      "code",
+      "postcode",
+      "streepjescode"
+     ]
+    },
+    {
+     "blue": [
+      "código",
+      "el Código Penal"
+     ],
+     "purple": [
+      "Wetboek"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "código"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "code"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Código"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Wetboek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "código"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "postcode"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "código"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "code"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "código"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "wetboek"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la contraseña"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "wachtwoord"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la ley"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "wet"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el número"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nummer",
+       "getal"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "code",
+      "wetboek"
+     ]
+    },
+    {
+     "blue": [
+      "el código de circulación"
+     ],
+     "purple": [
+      "wetboek"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la contraseña",
+      "el código"
+     ]
+    },
+    {
+     "blue": [
+      "código",
+      "códigos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:549",
+  "level": "B1",
+  "es": "la copa",
+  "type": "POLY",
+  "translation": "Glas (op een voet) • Beker • Kroon (van een boom)",
+  "forms": [
+   "copa",
+   "copas"
+  ],
+  "explanation": [
+   "Kern: copa is een glas op een voet, bijvoorbeeld voor wijn, een beker in de sport en ook de kroon van een boom, dus de takken en bladeren boven de stam.",
+   "Bij drank zeg je una copa de vino – een glas wijn. In de sport zeg je ganar la copa – de beker winnen.",
+   "Tomar una copa betekent een alcoholisch drankje drinken, meestal met vrienden."
+  ],
+  "examples": [
+   {
+    "es": "¿Quieres una copa de vino blanco?",
+    "lv": "Wil je een glas witte wijn?"
+   },
+   {
+    "es": "Nuestro equipo ha ganado la copa.",
+    "lv": "Ons team heeft de beker gewonnen."
+   },
+   {
+    "es": "Hay un nido en la copa del árbol.",
+    "lv": "Er zit een nest in de kroon van de boom."
+   },
+   {
+    "es": "Pon las copas en la mesa.",
+    "lv": "Zet de glazen op tafel."
+   },
+   {
+    "es": "El capitán levanta la copa.",
+    "lv": "De aanvoerder houdt de beker omhoog."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el vaso",
+    "meaning": "glas (zonder voet)",
+    "example": "Bebo un vaso de leche. – Ik drink een glas melk."
+   },
+   {
+    "word": "la taza",
+    "meaning": "kopje; mok",
+    "example": "La taza está caliente. – Het kopje is heet."
+   },
+   {
+    "word": "la botella",
+    "meaning": "fles",
+    "example": "La botella está vacía. – De fles is leeg."
+   }
+  ],
+  "tip": [
+   "Kijk naar het woord ernaast: de vino – glas, ganar – beker, del árbol – kroon van een boom.",
+   "Een wijnglas en een beker in de sport lijken qua vorm op elkaar: allebei hebben ze een voet."
+  ],
+  "important": [
+   "Water drink je meestal uit un vaso. Una copa heeft een voet.",
+   "Verwar la copa niet met la capa: la capa is een cape of een laag."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "copa"
+     ],
+     "purple": [
+      "glas",
+      "beker",
+      "kroon"
+     ]
+    },
+    {
+     "blue": [
+      "una copa de vino",
+      "ganar la copa"
+     ],
+     "purple": [
+      "glas",
+      "beker"
+     ]
+    },
+    {
+     "blue": [
+      "Tomar una copa"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "copa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "glas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "copa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "beker"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "copa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kroon"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "copas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "glazen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "copa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "beker"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el vaso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "glas"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la taza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kopje",
+       "mok"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la botella"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fles"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de vino",
+      "ganar",
+      "del árbol"
+     ],
+     "purple": [
+      "glas",
+      "beker",
+      "kroon"
+     ]
+    },
+    {
+     "purple": [
+      "beker"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "un vaso",
+      "Una copa"
+     ]
+    },
+    {
+     "blue": [
+      "la copa",
+      "la capa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:580",
+  "level": "B1",
+  "es": "el detalle",
+  "type": "POLY",
+  "translation": "Detail • Attentie (aardig gebaar)",
+  "forms": [
+   "detalle",
+   "detalles"
+  ],
+  "explanation": [
+   "Kern: detalle is een klein detail en ook een kleine, vriendelijke attentie, bijvoorbeeld bloemen of een kaartje.",
+   "Bij details horen explicar en recordar. Con detalle betekent “uitgebreid, gedetailleerd”.",
+   "Voor een aardig gebaar zeg je tener un detalle con alguien – attent zijn voor iemand."
+  ],
+  "examples": [
+   {
+    "es": "Recuerdo cada detalle de aquel día.",
+    "lv": "Ik herinner me elk detail van die dag."
+   },
+   {
+    "es": "Me trajo flores, ¡qué detalle!",
+    "lv": "Hij bracht bloemen voor me mee, wat attent!"
+   },
+   {
+    "es": "Cuéntame los detalles del viaje.",
+    "lv": "Vertel me de details van de reis."
+   },
+   {
+    "es": "Es solo un detalle para darte las gracias.",
+    "lv": "Het is maar een kleine attentie om je te bedanken."
+   },
+   {
+    "es": "El dibujo tiene muchos detalles.",
+    "lv": "De tekening heeft veel details."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el regalo",
+    "meaning": "cadeau",
+    "example": "Tengo un regalo para ti. – Ik heb een cadeau voor je."
+   },
+   {
+    "word": "la pieza",
+    "meaning": "onderdeel (van een machine); stuk",
+    "example": "Falta una pieza del motor. – Er ontbreekt een onderdeel van de motor."
+   },
+   {
+    "word": "la información",
+    "meaning": "informatie",
+    "example": "Necesito más información. – Ik heb meer informatie nodig."
+   }
+  ],
+  "tip": [
+   "Met de uitroep ¡Qué detalle! bedank je iemand bijna altijd voor een attentie.",
+   "Gaat de zin over een verhaal, plan of afbeelding, dan is het een detail."
+  ],
+  "important": [
+   "Een onderdeel van een auto of apparaat is la pieza, niet el detalle.",
+   "Het woord is in het Spaans mannelijk: un detalle, terwijl het in het Nederlands onzijdig is: “het detail”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "detalle"
+     ],
+     "purple": [
+      "detail",
+      "attentie"
+     ]
+    },
+    {
+     "blue": [
+      "explicar",
+      "recordar",
+      "Con detalle"
+     ],
+     "purple": [
+      "details",
+      "gedetailleerd"
+     ]
+    },
+    {
+     "blue": [
+      "tener un detalle con alguien"
+     ],
+     "purple": [
+      "attent"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "detalle"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "detail"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "detalle"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "attent"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "detalles"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "details"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "detalle"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "attentie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "detalles"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "details"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el regalo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "cadeau"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pieza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "onderdeel",
+       "stuk"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la información"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "informatie"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "¡Qué detalle!"
+     ],
+     "purple": [
+      "attentie"
+     ]
+    },
+    {
+     "purple": [
+      "detail"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la pieza",
+      "el detalle"
+     ]
+    },
+    {
+     "blue": [
+      "un detalle"
+     ],
+     "purple": [
+      "detail"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:583",
+  "level": "B1",
+  "es": "la dieta",
+  "type": "POLY",
+  "translation": "Dieet • Dagvergoeding",
+  "forms": [
+   "dieta",
+   "dietas"
+  ],
+  "explanation": [
+   "Kern: dieta is een dieet of manier van eten, maar het meervoud las dietas is de dagvergoeding op een zakenreis.",
+   "Op dieet zijn is estar a dieta, op dieet gaan ponerse a dieta.",
+   "Een dagvergoeding betaalt het bedrijf voor eten en andere kosten op een werkreis: cobrar dietas."
+  ],
+  "examples": [
+   {
+    "es": "No quiero tarta, estoy a dieta.",
+    "lv": "Ik wil geen taart, ik ben op dieet."
+   },
+   {
+    "es": "La empresa me paga dietas cuando viajo.",
+    "lv": "Als ik op reis ben, betaalt het bedrijf me een dagvergoeding."
+   },
+   {
+    "es": "La dieta mediterránea es muy sana.",
+    "lv": "Het mediterrane dieet is heel gezond."
+   },
+   {
+    "es": "Las dietas son de cuarenta euros al día.",
+    "lv": "De dagvergoeding is veertig euro per dag."
+   },
+   {
+    "es": "El médico me ha puesto una dieta sin sal.",
+    "lv": "De dokter heeft me een zoutloos dieet voorgeschreven."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la comida",
+    "meaning": "eten; lunch",
+    "example": "La comida está lista. – Het eten is klaar."
+   },
+   {
+    "word": "el sueldo",
+    "meaning": "salaris",
+    "example": "Mi sueldo llega el día treinta. – Mijn salaris komt op de dertigste binnen."
+   },
+   {
+    "word": "adelgazar",
+    "meaning": "afvallen",
+    "example": "Quiero adelgazar un poco. – Ik wil een beetje afvallen."
+   }
+  ],
+  "tip": [
+   "Staat er estar a of eten bij, dan is het een dieet. Staat er pagar, cobrar of een reis bij, dan is het een dagvergoeding.",
+   "Dieta betekent niet altijd afvallen: het kan ook iemands gewone manier van eten zijn."
+  ],
+  "important": [
+   "Zeg estar a dieta, niet “estar en dieta”.",
+   "In de betekenis dagvergoeding staat het woord meestal in het meervoud: las dietas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "dieta",
+      "las dietas"
+     ],
+     "purple": [
+      "dieet",
+      "dagvergoeding"
+     ]
+    },
+    {
+     "blue": [
+      "estar a dieta",
+      "ponerse a dieta"
+     ],
+     "purple": [
+      "dieet"
+     ]
+    },
+    {
+     "blue": [
+      "cobrar dietas"
+     ],
+     "purple": [
+      "dagvergoeding"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "dieta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dieet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dietas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dagvergoeding"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dieta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dieet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dietas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dagvergoeding"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dieta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dieet"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la comida"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "eten",
+       "lunch"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el sueldo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "salaris"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "adelgazar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "afvallen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "estar a",
+      "pagar",
+      "cobrar"
+     ],
+     "purple": [
+      "dieet",
+      "dagvergoeding"
+     ]
+    },
+    {
+     "blue": [
+      "Dieta"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "estar a dieta"
+     ]
+    },
+    {
+     "blue": [
+      "las dietas"
+     ],
+     "purple": [
+      "dagvergoeding"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:593",
+  "level": "B1",
+  "es": "dictar",
+  "type": "POLY",
+  "translation": "Dicteren • Uitspreken (een vonnis)",
+  "forms": [
+   "dictar",
+   "dicta",
+   "dictó",
+   "dictado"
+  ],
+  "explanation": [
+   "Kern: dictar betekent een tekst dicteren die een ander opschrijft, en ook officieel een vonnis uitspreken.",
+   "In de rechtbank zeg je dictar sentencia – een vonnis uitspreken. Dat doet de rechter.",
+   "De vormen zijn regelmatig: dicto, dicta, dictó, ha dictado."
+  ],
+  "examples": [
+   {
+    "es": "La profesora dicta un texto corto.",
+    "lv": "De lerares dicteert een korte tekst."
+   },
+   {
+    "es": "El juez dictó sentencia ayer.",
+    "lv": "De rechter heeft gisteren het vonnis uitgesproken."
+   },
+   {
+    "es": "¿Me puedes dictar el número?",
+    "lv": "Kun je me het nummer dicteren?"
+   },
+   {
+    "es": "El tribunal ha dictado una sentencia justa.",
+    "lv": "De rechtbank heeft een rechtvaardig vonnis uitgesproken."
+   },
+   {
+    "es": "El jefe dicta las cartas a su secretario.",
+    "lv": "De baas dicteert de brieven aan zijn secretaris."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "decir",
+    "meaning": "zeggen; vertellen",
+    "example": "Dime la verdad. – Vertel me de waarheid."
+   },
+   {
+    "word": "escribir",
+    "meaning": "schrijven",
+    "example": "Escribo un correo. – Ik schrijf een e-mail."
+   },
+   {
+    "word": "anunciar",
+    "meaning": "aankondigen; bekendmaken",
+    "example": "Van a anunciar los resultados. – Ze gaan de uitslagen bekendmaken."
+   }
+  ],
+  "tip": [
+   "Staat er texto, carta of número bij, dan is het dicteren. Staat er sentencia bij, dan is het uitspreken.",
+   "Een dictee op school is el dictado: Hoy tenemos un dictado. – Vandaag hebben we een dictee."
+  ],
+  "important": [
+   "Voor gewoon nieuws gebruik je dictar niet: dan zeg je anunciar.",
+   "In de uitdrukking dictar sentencia staat meestal geen lidwoord."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "dictar"
+     ],
+     "purple": [
+      "dicteren",
+      "uitspreken"
+     ]
+    },
+    {
+     "blue": [
+      "dictar sentencia"
+     ],
+     "purple": [
+      "uitspreken"
+     ]
+    },
+    {
+     "blue": [
+      "dicto",
+      "dicta",
+      "dictó",
+      "ha dictado"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "dicta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dicteert"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dictó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uitgesproken"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dictar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dicteren"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dictado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uitgesproken"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dicta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dicteert"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "decir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zeggen",
+       "vertellen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "escribir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "schrijven"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "anunciar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aankondigen",
+       "bekendmaken"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "texto",
+      "carta",
+      "número",
+      "sentencia"
+     ],
+     "purple": [
+      "dicteren",
+      "uitspreken"
+     ]
+    },
+    {
+     "blue": [
+      "el dictado",
+      "Hoy tenemos un dictado."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "dictar",
+      "anunciar"
+     ]
+    },
+    {
+     "blue": [
+      "dictar sentencia"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:598",
+  "level": "B1",
+  "es": "el/la intérprete",
+  "type": "POLY",
+  "translation": "Tolk • Vertolker",
+  "forms": [
+   "intérprete",
+   "intérpretes"
+  ],
+  "explanation": [
+   "Kern: intérprete is een tolk die gesproken taal vertaalt, en ook de vertolker van een lied of rol.",
+   "Zijn er twee talen, dan is het een tolk: un intérprete de ruso. Is er een lied, film of toneelstuk, dan is het een vertolker.",
+   "De vorm van het woord verandert niet, het lidwoord toont het geslacht: el intérprete, la intérprete."
+  ],
+  "examples": [
+   {
+    "es": "Necesitamos un intérprete para la reunión.",
+    "lv": "We hebben een tolk nodig voor de vergadering."
+   },
+   {
+    "es": "La intérprete de esta canción es italiana.",
+    "lv": "De vertolkster van dit lied is Italiaanse."
+   },
+   {
+    "es": "Mi prima es intérprete de japonés.",
+    "lv": "Mijn nicht is tolk Japans."
+   },
+   {
+    "es": "El público aplaudió a los intérpretes.",
+    "lv": "Het publiek applaudisseerde voor de vertolkers."
+   },
+   {
+    "es": "El intérprete habla cuatro idiomas.",
+    "lv": "De tolk spreekt vier talen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el traductor",
+    "meaning": "vertaler (schriftelijk)",
+    "example": "El traductor trabaja en casa. – De vertaler werkt thuis."
+   },
+   {
+    "word": "el actor",
+    "meaning": "acteur",
+    "example": "El actor es muy joven. – De acteur is heel jong."
+   },
+   {
+    "word": "el cantante",
+    "meaning": "zanger",
+    "example": "El cantante tiene buena voz. – De zanger heeft een goede stem."
+   }
+  ],
+  "tip": [
+   "De naam van een taal ernaast wijst op een tolk: intérprete de alemán.",
+   "In de kunst kan een intérprete een acteur, zanger of muzikant zijn: het zijn allemaal vertolkers."
+  ],
+  "important": [
+   "Een boek wordt vertaald door el traductor. El intérprete vertaalt mondeling.",
+   "Zeg niet “la intérpreta”: ook voor een vrouw is de vorm la intérprete."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "intérprete"
+     ],
+     "purple": [
+      "tolk",
+      "vertolker"
+     ]
+    },
+    {
+     "blue": [
+      "un intérprete de ruso"
+     ],
+     "purple": [
+      "tolk",
+      "vertolker"
+     ]
+    },
+    {
+     "blue": [
+      "el intérprete",
+      "la intérprete"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "intérprete"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tolk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "intérprete"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vertolkster"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "intérprete"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tolk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "intérpretes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vertolkers"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "intérprete"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tolk"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el traductor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vertaler"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el actor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "acteur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cantante"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zanger"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "intérprete de alemán"
+     ],
+     "purple": [
+      "tolk"
+     ]
+    },
+    {
+     "blue": [
+      "intérprete"
+     ],
+     "purple": [
+      "vertolkers"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el traductor",
+      "El intérprete"
+     ]
+    },
+    {
+     "blue": [
+      "la intérprete"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:602",
+  "level": "B1",
+  "es": "la yema",
+  "type": "POLY",
+  "translation": "Eidooier • Vingertop",
+  "forms": [
+   "yema",
+   "yemas"
+  ],
+  "explanation": [
+   "Kern: yema is een eidooier, maar la yema del dedo is een vingertop waarmee je iets aanraakt.",
+   "In de keuken is één woord meestal genoeg: la yema. Bij de hand zeg je het vollediger: la yema del dedo.",
+   "Het meervoud las yemas kan dooiers betekenen, maar ook las yemas de los dedos – de vingertoppen."
+  ],
+  "examples": [
+   {
+    "es": "Separa la yema de la clara.",
+    "lv": "Scheid de dooier van het eiwit."
+   },
+   {
+    "es": "Me he quemado la yema del dedo.",
+    "lv": "Ik heb mijn vingertop verbrand."
+   },
+   {
+    "es": "La crema lleva cuatro yemas.",
+    "lv": "Er zitten vier eidooiers in de crème."
+   },
+   {
+    "es": "Toca la tela con las yemas de los dedos.",
+    "lv": "Raak de stof aan met je vingertoppen."
+   },
+   {
+    "es": "Me gusta la yema muy hecha.",
+    "lv": "Ik heb de dooier graag hardgekookt."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la clara",
+    "meaning": "eiwit",
+    "example": "Bate las claras diez minutos. – Klop de eiwitten tien minuten."
+   },
+   {
+    "word": "el huevo",
+    "meaning": "ei",
+    "example": "Desayuno un huevo. – Ik eet een ei als ontbijt."
+   },
+   {
+    "word": "la uña",
+    "meaning": "nagel",
+    "example": "Se me ha roto una uña. – Er is een nagel van me gebroken."
+   }
+  ],
+  "tip": [
+   "Staat er huevo of clara bij, dan is het een eidooier. Staat er dedo bij, dan is het een vingertop.",
+   "Beide zijn zacht en rond, dus je kunt ze makkelijk samen onthouden."
+  ],
+  "important": [
+   "Het eiwit is la clara, niet “la blanca”.",
+   "De kleur geel is amarillo. La yema is geen naam van een kleur."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "yema",
+      "la yema del dedo"
+     ],
+     "purple": [
+      "eidooier",
+      "vingertop"
+     ]
+    },
+    {
+     "blue": [
+      "la yema",
+      "la yema del dedo"
+     ]
+    },
+    {
+     "blue": [
+      "las yemas",
+      "las yemas de los dedos"
+     ],
+     "purple": [
+      "dooiers",
+      "vingertoppen"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "yema"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dooier"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "yema"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vingertop"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "yemas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "eidooiers"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "yemas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vingertoppen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "yema"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dooier"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la clara"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "eiwit"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el huevo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ei"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la uña"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nagel"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "huevo",
+      "clara",
+      "dedo"
+     ],
+     "purple": [
+      "eidooier",
+      "vingertop"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "la clara"
+     ]
+    },
+    {
+     "blue": [
+      "amarillo",
+      "La yema"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:606",
+  "level": "B1",
+  "es": "el guion",
+  "type": "POLY",
+  "translation": "Script (scenario) • Koppelteken (streepje)",
+  "forms": [
+   "guion",
+   "guiones"
+  ],
+  "explanation": [
+   "Kern: guion is het script van een film of serie en ook een kort streepje tussen delen van een woord – een koppelteken.",
+   "Een script schrijf je: escribir un guion. Een koppelteken zet je tussen twee delen: con guion – met een koppelteken.",
+   "Het meervoud is los guiones."
+  ],
+  "examples": [
+   {
+    "es": "El guion de la película es excelente.",
+    "lv": "Het script van de film is uitstekend."
+   },
+   {
+    "es": "Esta palabra se escribe con guion.",
+    "lv": "Dit woord schrijf je met een koppelteken."
+   },
+   {
+    "es": "Los actores leen el guion en voz alta.",
+    "lv": "De acteurs lezen het script hardop."
+   },
+   {
+    "es": "Escribe el número sin guiones.",
+    "lv": "Schrijf het nummer zonder streepjes."
+   },
+   {
+    "es": "Ha escrito guiones para la televisión.",
+    "lv": "Ze heeft scripts voor de televisie geschreven."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la raya",
+    "meaning": "gedachtestreepje; streep",
+    "example": "El diálogo empieza con una raya. – De dialoog begint met een gedachtestreepje."
+   },
+   {
+    "word": "la coma",
+    "meaning": "komma",
+    "example": "Aquí falta una coma. – Hier ontbreekt een komma."
+   },
+   {
+    "word": "la obra",
+    "meaning": "werk; toneelstuk",
+    "example": "La obra dura dos horas. – Het toneelstuk duurt twee uur."
+   }
+  ],
+  "tip": [
+   "Film, serie, acteurs: script; spelling en nummers: koppelteken.",
+   "Het lage streepje in een e-mailadres is el guion bajo."
+  ],
+  "important": [
+   "Tegenwoordig schrijf je guion zonder accentteken. In oudere teksten zie je nog “guión”.",
+   "Het lange streepje in een dialoog is la raya, niet el guion."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "guion"
+     ],
+     "purple": [
+      "script",
+      "koppelteken"
+     ]
+    },
+    {
+     "blue": [
+      "escribir un guion",
+      "con guion"
+     ],
+     "purple": [
+      "script",
+      "koppelteken"
+     ]
+    },
+    {
+     "blue": [
+      "los guiones"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "guion"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "script"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "guion"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "koppelteken"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "guion"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "script"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "guiones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "streepjes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "guiones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "scripts"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la raya"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gedachtestreepje",
+       "streep"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la coma"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "komma"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la obra"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "werk",
+       "toneelstuk"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "script",
+      "koppelteken"
+     ]
+    },
+    {
+     "blue": [
+      "el guion bajo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "guion"
+     ]
+    },
+    {
+     "blue": [
+      "la raya",
+      "el guion"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:624",
+  "level": "B1",
+  "es": "el desorden",
+  "type": "POLY",
+  "translation": "Wanorde (rommel) • Ongeregeldheden • Stoornis",
+  "forms": [
+   "desorden",
+   "desórdenes"
+  ],
+  "explanation": [
+   "Kern: desorden is wanorde of rommel, bijvoorbeeld in een kamer, maar het meervoud los desórdenes zijn vaak ongeregeldheden op straat.",
+   "In de geneeskunde is desorden een stoornis: un desorden alimentario – een eetstoornis.",
+   "In het meervoud komt er een accentteken bij: el desorden, los desórdenes."
+  ],
+  "examples": [
+   {
+    "es": "¡Qué desorden hay en tu habitación!",
+    "lv": "Wat een rommel is het in je kamer!"
+   },
+   {
+    "es": "Hubo desórdenes en el centro de la ciudad.",
+    "lv": "Er waren ongeregeldheden in het centrum van de stad."
+   },
+   {
+    "es": "El insomnio es un desorden del sueño.",
+    "lv": "Slapeloosheid is een slaapstoornis."
+   },
+   {
+    "es": "No encuentro nada en este desorden.",
+    "lv": "Ik kan niets vinden in deze rommel."
+   },
+   {
+    "es": "La policía paró los desórdenes.",
+    "lv": "De politie maakte een einde aan de ongeregeldheden."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el orden",
+    "meaning": "orde",
+    "example": "Me gusta el orden. – Ik hou van orde."
+   },
+   {
+    "word": "el lío",
+    "meaning": "warboel; gedoe",
+    "example": "¡Qué lío de cables! – Wat een warboel van snoeren!"
+   },
+   {
+    "word": "el trastorno",
+    "meaning": "stoornis (medisch)",
+    "example": "Tiene un trastorno del sueño. – Hij heeft een slaapstoornis."
+   }
+  ],
+  "tip": [
+   "Een kamer of bureau: wanorde; straat en politie: ongeregeldheden; de dokter: stoornis.",
+   "Het voorvoegsel des- geeft het tegenovergestelde aan: orden is orde, desorden is wanorde."
+  ],
+  "important": [
+   "Vergeet het accentteken in het meervoud niet: desórdenes, niet “desordenes”.",
+   "Is een kamer rommelig, dan zeg je está desordenada, niet “es desorden”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "desorden",
+      "los desórdenes"
+     ],
+     "purple": [
+      "wanorde",
+      "rommel",
+      "ongeregeldheden"
+     ]
+    },
+    {
+     "blue": [
+      "desorden",
+      "un desorden alimentario"
+     ],
+     "purple": [
+      "stoornis",
+      "eetstoornis"
+     ]
+    },
+    {
+     "blue": [
+      "el desorden",
+      "los desórdenes"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "desorden"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rommel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desórdenes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ongeregeldheden"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desorden"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "slaapstoornis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desorden"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rommel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desórdenes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ongeregeldheden"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el orden"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "orde"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el lío"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "warboel",
+       "gedoe"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el trastorno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stoornis"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "wanorde",
+      "ongeregeldheden",
+      "stoornis"
+     ]
+    },
+    {
+     "blue": [
+      "des-",
+      "orden",
+      "desorden"
+     ],
+     "purple": [
+      "wanorde"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "desórdenes"
+     ]
+    },
+    {
+     "blue": [
+      "está desordenada"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:655",
+  "level": "B1",
+  "es": "la propiedad",
+  "type": "POLY",
+  "translation": "Eigendom • Eigenschap",
+  "forms": [
+   "propiedad",
+   "propiedades"
+  ],
+  "explanation": [
+   "Kern: propiedad is eigendom, iets wat van iemand is, en ook een eigenschap van een stof of ding.",
+   "Bij eigendom zeg je ser propiedad de alguien – iemands eigendom zijn.",
+   "Eigenschappen noem je meestal in het meervoud: las propiedades del agua – de eigenschappen van water."
+  ],
+  "examples": [
+   {
+    "es": "Esta casa es propiedad de mi tío.",
+    "lv": "Dit huis is eigendom van mijn oom."
+   },
+   {
+    "es": "El ajo tiene muchas propiedades buenas.",
+    "lv": "Knoflook heeft veel goede eigenschappen."
+   },
+   {
+    "es": "Prohibido el paso, es propiedad privada.",
+    "lv": "Verboden toegang, dit is privé-eigendom."
+   },
+   {
+    "es": "La familia vendió todas sus propiedades.",
+    "lv": "De familie heeft al haar eigendommen verkocht."
+   },
+   {
+    "es": "Estudiamos las propiedades de los metales.",
+    "lv": "We leren over de eigenschappen van metalen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el dueño",
+    "meaning": "eigenaar",
+    "example": "El dueño del perro vive aquí. – De eigenaar van de hond woont hier."
+   },
+   {
+    "word": "la cualidad",
+    "meaning": "goede eigenschap (van een persoon)",
+    "example": "Su mejor cualidad es la paciencia. – Haar beste eigenschap is haar geduld."
+   },
+   {
+    "word": "la finca",
+    "meaning": "landgoed",
+    "example": "Tienen una finca con caballos. – Ze hebben een landgoed met paarden."
+   }
+  ],
+  "tip": [
+   "Een huis, grond, geld: eigendom; water, een plant of metaal: eigenschap.",
+   "In het Nederlands lijken de woorden ook op elkaar: eigendom is wat van mij is, een eigenschap is wat bij een ding hoort."
+  ],
+  "important": [
+   "Goede eigenschappen van een mens heten las cualidades, niet las propiedades.",
+   "Het woord is vrouwelijk: la propiedad privada."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "propiedad"
+     ],
+     "purple": [
+      "eigendom",
+      "eigenschap"
+     ]
+    },
+    {
+     "blue": [
+      "ser propiedad de alguien"
+     ],
+     "purple": [
+      "eigendom"
+     ]
+    },
+    {
+     "blue": [
+      "las propiedades del agua"
+     ],
+     "purple": [
+      "Eigenschappen",
+      "eigenschappen"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "propiedad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "eigendom"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "propiedades"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "eigenschappen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "propiedad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "privé-eigendom"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "propiedades"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "eigendommen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "propiedades"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "eigenschappen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el dueño"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "eigenaar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la cualidad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "goede eigenschap"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la finca"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "landgoed"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "eigendom",
+      "eigenschap"
+     ]
+    },
+    {
+     "purple": [
+      "eigendom",
+      "eigenschap"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "las cualidades",
+      "las propiedades"
+     ]
+    },
+    {
+     "blue": [
+      "la propiedad privada"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:688",
+  "level": "B1",
+  "es": "anual",
+  "type": "POLY",
+  "translation": "Jaarlijks (jaar-) • Eenjarig",
+  "forms": [
+   "anual",
+   "anuales"
+  ],
+  "explanation": [
+   "Kern: anual betekent jaarlijks of per jaar, maar bij planten eenjarig.",
+   "Una planta anual groeit, bloeit en sterft binnen één jaar: het is een eenjarige plant.",
+   "De vorm is voor mannelijk en vrouwelijk hetzelfde: el informe anual, la reunión anual. In het meervoud is het anuales."
+  ],
+  "examples": [
+   {
+    "es": "La cuota anual es de treinta euros.",
+    "lv": "De jaarlijkse bijdrage is dertig euro."
+   },
+   {
+    "es": "Es una planta anual, muere en invierno.",
+    "lv": "Het is een eenjarige plant, hij gaat in de winter dood."
+   },
+   {
+    "es": "Mañana es la reunión anual de vecinos.",
+    "lv": "Morgen is de jaarlijkse bewonersvergadering."
+   },
+   {
+    "es": "En el balcón tengo flores anuales.",
+    "lv": "Op mijn balkon heb ik eenjarige bloemen."
+   },
+   {
+    "es": "¿Cuál es tu sueldo anual?",
+    "lv": "Wat is je jaarsalaris?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "mensual",
+    "meaning": "maandelijks",
+    "example": "El pago mensual es bajo. – De maandelijkse betaling is laag."
+   },
+   {
+    "word": "diario",
+    "meaning": "dagelijks",
+    "example": "Es mi paseo diario. – Het is mijn dagelijkse wandeling."
+   },
+   {
+    "word": "el año",
+    "meaning": "jaar",
+    "example": "Un año tiene doce meses. – Een jaar heeft twaalf maanden."
+   }
+  ],
+  "tip": [
+   "Staat er planta of flores bij, vertaal dan met eenjarig. In andere gevallen past meestal jaarlijks.",
+   "Andere woorden worden net zo gevormd: mes – mensual, semana – semanal, año – anual."
+  ],
+  "important": [
+   "Een kind van één jaar is geen “niño anual”: zeg un niño de un año.",
+   "Anual staat na het zelfstandig naamwoord: el informe anual."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "anual"
+     ],
+     "purple": [
+      "jaarlijks",
+      "eenjarig"
+     ]
+    },
+    {
+     "blue": [
+      "Una planta anual"
+     ],
+     "purple": [
+      "eenjarige"
+     ]
+    },
+    {
+     "blue": [
+      "el informe anual",
+      "la reunión anual",
+      "anuales"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "anual"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jaarlijkse"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anual"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "eenjarige"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anual"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jaarlijkse"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anuales"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "eenjarige"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anual"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jaarsalaris"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "mensual"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "maandelijks"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "diario"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dagelijks"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el año"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jaar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "planta",
+      "flores"
+     ],
+     "purple": [
+      "eenjarig",
+      "jaarlijks"
+     ]
+    },
+    {
+     "blue": [
+      "mes",
+      "mensual",
+      "semana",
+      "semanal",
+      "año",
+      "anual"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "un niño de un año"
+     ]
+    },
+    {
+     "blue": [
+      "Anual",
+      "el informe anual"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:689",
+  "level": "B1",
+  "es": "la renta",
+  "type": "POLY",
+  "translation": "Inkomen • Huur",
+  "forms": [
+   "renta",
+   "rentas"
+  ],
+  "explanation": [
+   "Kern: renta is het inkomen dat iemand ontvangt, en ook de huur die je voor een woning betaalt.",
+   "In officiële teksten zie je vaak la declaración de la renta – de aangifte inkomstenbelasting.",
+   "Staan er pagar en piso of local bij, dan is het de huur."
+  ],
+  "examples": [
+   {
+    "es": "En primavera hago la declaración de la renta.",
+    "lv": "In het voorjaar doe ik aangifte inkomstenbelasting."
+   },
+   {
+    "es": "La renta del piso sube cada año.",
+    "lv": "De huur van het appartement stijgt elk jaar."
+   },
+   {
+    "es": "Las familias con rentas bajas reciben ayuda.",
+    "lv": "Gezinnen met een laag inkomen krijgen hulp."
+   },
+   {
+    "es": "Pagamos la renta el primer día del mes.",
+    "lv": "We betalen de huur op de eerste dag van de maand."
+   },
+   {
+    "es": "Vive de las rentas de su familia.",
+    "lv": "Hij leeft van het inkomen van zijn familie."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el alquiler",
+    "meaning": "huur",
+    "example": "El alquiler incluye el agua. – De huur is inclusief water."
+   },
+   {
+    "word": "la pensión",
+    "meaning": "pensioen; pension",
+    "example": "Mi abuela cobra una pensión. – Mijn oma krijgt een pensioen."
+   },
+   {
+    "word": "el impuesto",
+    "meaning": "belasting",
+    "example": "Los impuestos son altos. – De belastingen zijn hoog."
+   }
+  ],
+  "tip": [
+   "Belasting en aangifte: inkomen; een woning en een contract: huur.",
+   "In de spreektaal zeg je vaak alleen hacer la renta: dat betekent je aangifte inkomstenbelasting doen."
+  ],
+  "important": [
+   "In het dagelijks leven zeg je in Spanje voor huur vaker el alquiler. La renta kom je vooral in contracten tegen.",
+   "Een ouderdomspensioen is la pensión of la jubilación, niet la renta."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "renta"
+     ],
+     "purple": [
+      "inkomen",
+      "huur"
+     ]
+    },
+    {
+     "blue": [
+      "la declaración de la renta"
+     ],
+     "purple": [
+      "inkomstenbelasting"
+     ]
+    },
+    {
+     "blue": [
+      "pagar",
+      "piso",
+      "local"
+     ],
+     "purple": [
+      "huur"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "renta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "inkomstenbelasting"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "renta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "huur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rentas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "inkomen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "renta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "huur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rentas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "inkomen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el alquiler"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "huur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pensión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pensioen",
+       "pension"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el impuesto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "belasting"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "inkomen",
+      "huur"
+     ]
+    },
+    {
+     "blue": [
+      "hacer la renta"
+     ],
+     "purple": [
+      "inkomstenbelasting"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el alquiler",
+      "La renta"
+     ],
+     "purple": [
+      "huur"
+     ]
+    },
+    {
+     "blue": [
+      "la pensión",
+      "la jubilación",
+      "la renta"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:691",
+  "level": "B1",
+  "es": "meter",
+  "type": "POLY",
+  "translation": "Ergens in doen • Scoren (een doelpunt) • Betrekken (bij iets)",
+  "forms": [
+   "meter",
+   "mete",
+   "metió",
+   "metido",
+   "metas"
+  ],
+  "explanation": [
+   "Kern: meter betekent iets ergens in doen of stoppen, en in de sport is meter un gol een doelpunt scoren.",
+   "Meter a alguien en un problema betekent iemand bij een probleem betrekken. Je er zelf mee bemoeien is meterse en.",
+   "Na meter staat de plaats met en: meter en la bolsa – in de tas doen."
+  ],
+  "examples": [
+   {
+    "es": "Mete la leche en la nevera.",
+    "lv": "Doe de melk in de koelkast."
+   },
+   {
+    "es": "Mi hija ha metido dos goles.",
+    "lv": "Mijn dochter heeft twee doelpunten gescoord."
+   },
+   {
+    "es": "No me metas en tus problemas.",
+    "lv": "Betrek me niet bij jouw problemen."
+   },
+   {
+    "es": "¿Dónde has metido las llaves?",
+    "lv": "Waar heb je de sleutels in gedaan?"
+   },
+   {
+    "es": "El delantero metió un gol en el último minuto.",
+    "lv": "De spits scoorde in de laatste minuut een doelpunt."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "poner",
+    "meaning": "zetten; leggen",
+    "example": "Pon el libro en la mesa. – Leg het boek op tafel."
+   },
+   {
+    "word": "sacar",
+    "meaning": "eruit halen",
+    "example": "Saca la carne del horno. – Haal het vlees uit de oven."
+   },
+   {
+    "word": "entrar",
+    "meaning": "binnengaan",
+    "example": "Entramos en el museo. – We gaan het museum binnen."
+   }
+  ],
+  "tip": [
+   "Meter is naar binnen, sacar naar buiten, poner op een oppervlak of op een plek.",
+   "Staat er gol bij, dan is het altijd scoren."
+  ],
+  "important": [
+   "Borden zet je op tafel met poner, niet met meter: een tafel heeft geen “binnenkant”.",
+   "No te metas betekent “bemoei je er niet mee”: dat zeg je tegen iemand die niets met de zaak te maken heeft."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "meter",
+      "meter un gol"
+     ],
+     "purple": [
+      "in doen",
+      "scoren"
+     ]
+    },
+    {
+     "blue": [
+      "Meter a alguien en un problema",
+      "meterse en"
+     ],
+     "purple": [
+      "betrekken"
+     ]
+    },
+    {
+     "blue": [
+      "meter",
+      "en",
+      "meter en la bolsa"
+     ],
+     "purple": [
+      "in",
+      "doen"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Mete"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Doe",
+       "in"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "metido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gescoord"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "metas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Betrek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "metido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "in gedaan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "metió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "scoorde"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "poner"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zetten",
+       "leggen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sacar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "eruit halen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "entrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "binnengaan"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Meter",
+      "sacar",
+      "poner"
+     ]
+    },
+    {
+     "blue": [
+      "gol"
+     ],
+     "purple": [
+      "scoren"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "poner",
+      "meter"
+     ]
+    },
+    {
+     "blue": [
+      "No te metas"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:749",
+  "level": "B1",
+  "es": "el conjunto",
+  "type": "POLY",
+  "translation": "Geheel • Ensemble (muziekgroep) • Set (kleding)",
+  "forms": [
+   "conjunto",
+   "conjuntos"
+  ],
+  "explanation": [
+   "Kern: conjunto bestaat uit meerdere dingen samen: een geheel, een ensemble van muzikanten of een set kleren die bij elkaar horen.",
+   "Waaruit het geheel bestaat, zeg je met de: un conjunto de casas – een groep huizen. En conjunto betekent “over het geheel genomen”.",
+   "In de muziek zeg je un conjunto musical, bij kleding un conjunto de falda y chaqueta."
+  ],
+  "examples": [
+   {
+    "es": "La ciudad es un conjunto de barrios muy distintos.",
+    "lv": "De stad is een geheel van heel verschillende wijken."
+   },
+   {
+    "es": "Mi primo toca en un conjunto de jazz.",
+    "lv": "Mijn neef speelt in een jazzensemble."
+   },
+   {
+    "es": "Llevas un conjunto muy bonito.",
+    "lv": "Je hebt een heel mooie set aan."
+   },
+   {
+    "es": "En conjunto, el viaje fue un éxito.",
+    "lv": "Over het geheel genomen was de reis een succes."
+   },
+   {
+    "es": "Los conjuntos de invierno están rebajados.",
+    "lv": "De kledingsets voor de winter zijn afgeprijsd."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el grupo",
+    "meaning": "groep",
+    "example": "Somos un grupo de diez. – We zijn een groep van tien."
+   },
+   {
+    "word": "la orquesta",
+    "meaning": "orkest",
+    "example": "La orquesta toca en el parque. – Het orkest speelt in het park."
+   },
+   {
+    "word": "el traje",
+    "meaning": "pak",
+    "example": "Se ha comprado un traje gris. – Hij heeft een grijs pak gekocht."
+   }
+  ],
+  "tip": [
+   "De werkwoorden helpen je: tocar en – ensemble, llevar of ponerse – set kleren.",
+   "In de wiskunde is conjunto een verzameling: ook daar horen meerdere dingen bij elkaar."
+  ],
+  "important": [
+   "Na een zelfstandig naamwoord kan conjunto het bijvoeglijk naamwoord “gezamenlijk” zijn: un trabajo conjunto – gezamenlijk werk.",
+   "Een rockband heet tegenwoordig vaker el grupo dan el conjunto."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "conjunto"
+     ],
+     "purple": [
+      "geheel",
+      "ensemble",
+      "set"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "un conjunto de casas",
+      "En conjunto"
+     ],
+     "purple": [
+      "geheel",
+      "groep"
+     ]
+    },
+    {
+     "blue": [
+      "un conjunto musical",
+      "un conjunto de falda y chaqueta"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "conjunto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "geheel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conjunto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jazzensemble"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conjunto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "set"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conjunto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "geheel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conjuntos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kledingsets"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el grupo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "groep"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la orquesta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "orkest"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el traje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pak"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tocar en",
+      "llevar",
+      "ponerse"
+     ],
+     "purple": [
+      "ensemble",
+      "set"
+     ]
+    },
+    {
+     "blue": [
+      "conjunto"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "conjunto",
+      "un trabajo conjunto"
+     ]
+    },
+    {
+     "blue": [
+      "el grupo",
+      "el conjunto"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:753",
+  "level": "B1",
+  "es": "hacia",
+  "type": "POLY",
+  "translation": "Naar (in de richting van) • Rond (tijd)",
+  "forms": [
+   "hacia"
+  ],
+  "explanation": [
+   "Kern: hacia geeft een richting aan – naar iets toe, en bij tijd betekent het rond, ongeveer.",
+   "Richting: hacia el mar – in de richting van de zee. Tijd: hacia las ocho – rond acht uur.",
+   "Hacia is een voorzetsel en verandert niet van vorm."
+  ],
+  "examples": [
+   {
+    "es": "Caminamos hacia la playa.",
+    "lv": "We lopen in de richting van het strand."
+   },
+   {
+    "es": "Llegaré hacia las nueve.",
+    "lv": "Ik kom rond negen uur aan."
+   },
+   {
+    "es": "El niño corre hacia su madre.",
+    "lv": "Het kind rent naar zijn moeder toe."
+   },
+   {
+    "es": "Hacia finales de mayo hace calor.",
+    "lv": "Rond eind mei is het warm."
+   },
+   {
+    "es": "Mira hacia la derecha.",
+    "lv": "Kijk naar rechts."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "hasta",
+    "meaning": "tot; tot aan",
+    "example": "El autobús va hasta el puerto. – De bus rijdt tot aan de haven."
+   },
+   {
+    "word": "a",
+    "meaning": "naar (een doel)",
+    "example": "Voy a Madrid. – Ik ga naar Madrid."
+   },
+   {
+    "word": "sobre",
+    "meaning": "rond (tijd); op; over",
+    "example": "Cenamos sobre las diez. – We eten rond tien uur ’s avonds."
+   }
+  ],
+  "tip": [
+   "Staat er na hacia een plaats of persoon, dan is het een richting; bij een kloktijd, maand of jaar is het rond.",
+   "Voy a casa betekent dat thuis je doel is. Voy hacia casa benadrukt alleen de richting."
+  ],
+  "important": [
+   "Verwar hacia niet met hacía: hacía met accentteken is een verledentijdsvorm van het werkwoord hacer.",
+   "Hacia zegt niet dat je het doel bereikt. Bedoel je “tot aan”, zeg dan hasta."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hacia"
+     ],
+     "purple": [
+      "naar",
+      "rond"
+     ]
+    },
+    {
+     "blue": [
+      "hacia el mar",
+      "hacia las ocho"
+     ],
+     "purple": [
+      "in de richting van",
+      "rond"
+     ]
+    },
+    {
+     "blue": [
+      "Hacia"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "hacia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "in de richting van"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hacia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rond"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hacia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "naar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Hacia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Rond"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hacia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "naar"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "hasta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tot",
+       "tot aan"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "naar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sobre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rond",
+       "op",
+       "over"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "hacia"
+     ],
+     "purple": [
+      "rond"
+     ]
+    },
+    {
+     "blue": [
+      "Voy a casa",
+      "Voy hacia casa"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "hacia",
+      "hacía",
+      "hacer"
+     ]
+    },
+    {
+     "blue": [
+      "Hacia",
+      "hasta"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:784",
+  "level": "B1",
+  "es": "cumplir",
+  "type": "POLY",
+  "translation": "Uitvoeren • Nakomen (een belofte) • Worden (een leeftijd)",
+  "forms": [
+   "cumplir",
+   "cumple",
+   "cumplo",
+   "cumplió",
+   "cumplido"
+  ],
+  "explanation": [
+   "Kern: cumplir betekent uitvoeren wat er moet gebeuren, een belofte nakomen en ook een bepaalde leeftijd bereiken: zoveel jaar worden.",
+   "Voor leeftijd zeg je cumplir años: Cumplo treinta años. – Ik word dertig.",
+   "Bij een plicht of belofte gebruik je zowel cumplir als cumplir con: cumplir con su deber – zijn plicht vervullen."
+  ],
+  "examples": [
+   {
+    "es": "El soldado cumple la orden.",
+    "lv": "De soldaat voert het bevel uit."
+   },
+   {
+    "es": "Siempre cumple sus promesas.",
+    "lv": "Ze komt haar beloften altijd na."
+   },
+   {
+    "es": "Mañana cumplo veinte años.",
+    "lv": "Morgen word ik twintig."
+   },
+   {
+    "es": "Hay que cumplir las normas.",
+    "lv": "De regels moeten worden nageleefd."
+   },
+   {
+    "es": "Mi padre cumplió sesenta años en marzo.",
+    "lv": "Mijn vader is in maart zestig geworden."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "prometer",
+    "meaning": "beloven",
+    "example": "Te prometo una respuesta. – Ik beloof je een antwoord."
+   },
+   {
+    "word": "tener",
+    "meaning": "hebben; zijn (bij leeftijd)",
+    "example": "Tengo quince años. – Ik ben vijftien."
+   },
+   {
+    "word": "hacer",
+    "meaning": "doen; maken",
+    "example": "¿Qué haces esta tarde? – Wat doe je vanmiddag?"
+   }
+  ],
+  "tip": [
+   "Kijk naar het lijdend voorwerp: una orden – uitvoeren, una promesa – nakomen, años – worden.",
+   "Van dit woord komt el cumpleaños – verjaardag, dus de dag waarop je levensjaar “vol” is."
+  ],
+  "important": [
+   "Tengo veinte años zegt hoe oud je bent. Cumplo veinte años gaat over de dag waarop je zo oud wordt.",
+   "Cumplirse betekent “uitkomen”: Mi deseo se ha cumplido. – Mijn wens is uitgekomen."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cumplir"
+     ],
+     "purple": [
+      "uitvoeren",
+      "nakomen",
+      "worden"
+     ]
+    },
+    {
+     "blue": [
+      "cumplir años",
+      "Cumplo treinta años."
+     ],
+     "purple": [
+      "word"
+     ]
+    },
+    {
+     "blue": [
+      "cumplir",
+      "cumplir con",
+      "cumplir con su deber"
+     ],
+     "purple": [
+      "vervullen"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cumple"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "voert",
+       "uit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cumple"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "komt",
+       "na"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cumplo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "word"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cumplir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nageleefd"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cumplió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "geworden"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "prometer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "beloven"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tener"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hebben",
+       "zijn"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hacer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "doen",
+       "maken"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "una orden",
+      "una promesa",
+      "años"
+     ],
+     "purple": [
+      "uitvoeren",
+      "nakomen",
+      "worden"
+     ]
+    },
+    {
+     "blue": [
+      "el cumpleaños"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Tengo veinte años",
+      "Cumplo veinte años"
+     ],
+     "purple": [
+      "wordt"
+     ]
+    },
+    {
+     "blue": [
+      "Cumplirse",
+      "Mi deseo se ha cumplido."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:800",
+  "level": "B1",
+  "es": "facilitar",
+  "type": "POLY",
+  "translation": "Vergemakkelijken • Verstrekken",
+  "forms": [
+   "facilitar",
+   "facilita",
+   "facilitó"
+  ],
+  "explanation": [
+   "Kern: facilitar betekent vergemakkelijken, makkelijker maken, en in formele taal ook iets verstrekken wat iemand nodig heeft.",
+   "Is het lijdend voorwerp werk of het leven, dan is het vergemakkelijken: facilitar el trabajo.",
+   "Zijn het gegevens, documenten of materialen, dan is het verstrekken of geven: facilitar información."
+  ],
+  "examples": [
+   {
+    "es": "Esta máquina facilita mucho el trabajo.",
+    "lv": "Deze machine vergemakkelijkt het werk enorm."
+   },
+   {
+    "es": "El hotel nos facilitó un plano de la ciudad.",
+    "lv": "Het hotel gaf ons een plattegrond van de stad."
+   },
+   {
+    "es": "Un buen mapa facilita el viaje.",
+    "lv": "Een goede kaart vergemakkelijkt de reis."
+   },
+   {
+    "es": "La escuela facilita los libros a los alumnos.",
+    "lv": "De school verstrekt de boeken aan de leerlingen."
+   },
+   {
+    "es": "¿Me puede facilitar su dirección?",
+    "lv": "Kunt u me uw adres geven?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "fácil",
+    "meaning": "makkelijk",
+    "example": "El examen fue fácil. – Het examen was makkelijk."
+   },
+   {
+    "word": "dar",
+    "meaning": "geven",
+    "example": "Dame la mano. – Geef me je hand."
+   },
+   {
+    "word": "dificultar",
+    "meaning": "bemoeilijken",
+    "example": "La nieve dificulta el tráfico. – De sneeuw bemoeilijkt het verkeer."
+   }
+  ],
+  "tip": [
+   "In het woord zit fácil – makkelijk: facilitar is makkelijker maken.",
+   "Is er in de zin iemand die iets krijgt, bijvoorbeeld nos facilitó un plano, dan is het verstrekken."
+  ],
+  "important": [
+   "Tegen vrienden zeg je bij een gewoon ding dar. Facilitar is in deze betekenis een formeel woord.",
+   "Verwar het werkwoord facilitar niet met fácilmente: fácilmente betekent “gemakkelijk” als bijwoord."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "facilitar"
+     ],
+     "purple": [
+      "vergemakkelijken",
+      "verstrekken"
+     ]
+    },
+    {
+     "blue": [
+      "facilitar el trabajo"
+     ],
+     "purple": [
+      "vergemakkelijken"
+     ]
+    },
+    {
+     "blue": [
+      "facilitar información"
+     ],
+     "purple": [
+      "verstrekken",
+      "geven"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "facilita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vergemakkelijkt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "facilitó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gaf"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "facilita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vergemakkelijkt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "facilita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "verstrekt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "facilitar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "geven"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "fácil"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "makkelijk"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "dar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "geven"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "dificultar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bemoeilijken"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "fácil",
+      "facilitar"
+     ]
+    },
+    {
+     "blue": [
+      "nos facilitó un plano"
+     ],
+     "purple": [
+      "verstrekken"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "dar",
+      "Facilitar"
+     ]
+    },
+    {
+     "blue": [
+      "facilitar",
+      "fácilmente"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:847",
+  "level": "B1",
+  "es": "explotar",
+  "type": "POLY",
+  "translation": "Ontploffen • Exploiteren (uitbuiten)",
+  "forms": [
+   "explotar",
+   "explotó",
+   "explota",
+   "explotan"
+  ],
+  "explanation": [
+   "Kern: explotar betekent ontploffen en ook exploiteren of uitbuiten – gebruikmaken van bodemschatten of mensen.",
+   "Als een bom of ballon ontploft, is er geen lijdend voorwerp: La bomba explota.",
+   "Bij exploiteren is er wel een lijdend voorwerp: explotar una mina – een mijn exploiteren, explotar a los trabajadores – arbeiders uitbuiten."
+  ],
+  "examples": [
+   {
+    "es": "El globo explotó en mi mano.",
+    "lv": "De ballon knapte in mijn hand."
+   },
+   {
+    "es": "Esa empresa explota a sus empleados.",
+    "lv": "Dat bedrijf buit zijn werknemers uit."
+   },
+   {
+    "es": "Una bomba antigua explotó en el campo.",
+    "lv": "Er is een oude bom op het veld ontploft."
+   },
+   {
+    "es": "Dos empresas explotan esta mina.",
+    "lv": "Twee bedrijven exploiteren deze mijn."
+   },
+   {
+    "es": "El motor puede explotar.",
+    "lv": "De motor kan ontploffen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "estallar",
+    "meaning": "ontploffen; uitbreken (van oorlog)",
+    "example": "La guerra estalló en verano. – De oorlog brak in de zomer uit."
+   },
+   {
+    "word": "usar",
+    "meaning": "gebruiken",
+    "example": "Uso el móvil para todo. – Ik gebruik mijn mobiel voor alles."
+   },
+   {
+    "word": "explorar",
+    "meaning": "verkennen",
+    "example": "Exploramos la isla. – We verkennen het eiland."
+   }
+  ],
+  "tip": [
+   "Vraag “wat?” of “wie?”: is er geen antwoord, dan is het ontploffen; is er wel een antwoord, bijvoorbeeld a los empleados, dan is het exploiteren of uitbuiten.",
+   "Een ontploffing is la explosión, exploitatie of uitbuiting la explotación."
+  ],
+  "important": [
+   "Verwar explotar niet met explorar: één letter maakt het verschil tussen “exploiteren” en “verkennen”.",
+   "Voor een woord dat mensen aanduidt, komt a: explotar a los trabajadores."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "explotar"
+     ],
+     "purple": [
+      "ontploffen",
+      "exploiteren",
+      "uitbuiten"
+     ]
+    },
+    {
+     "blue": [
+      "La bomba explota."
+     ],
+     "purple": [
+      "ontploft"
+     ]
+    },
+    {
+     "blue": [
+      "explotar una mina",
+      "explotar a los trabajadores"
+     ],
+     "purple": [
+      "exploiteren",
+      "uitbuiten"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "explotó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "knapte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "explota"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "buit",
+       "uit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "explotó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ontploft"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "explotan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "exploiteren"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "explotar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ontploffen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "estallar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ontploffen",
+       "uitbreken"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "usar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gebruiken"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "explorar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "verkennen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a los empleados"
+     ],
+     "purple": [
+      "ontploffen",
+      "exploiteren",
+      "uitbuiten"
+     ]
+    },
+    {
+     "blue": [
+      "la explosión",
+      "la explotación"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "explotar",
+      "explorar"
+     ],
+     "purple": [
+      "exploiteren"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "explotar a los trabajadores"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:857",
+  "level": "B1",
+  "es": "la capacidad",
+  "type": "POLY",
+  "translation": "Vermogen (bekwaamheid) • Capaciteit (inhoud)",
+  "forms": [
+   "capacidad",
+   "capacidades"
+  ],
+  "explanation": [
+   "Kern: capacidad is iemands vermogen om iets te doen en ook de capaciteit van een ruimte of de inhoud van een fles.",
+   "Voor een vermogen zeg je la capacidad de met een werkwoord: la capacidad de aprender – het vermogen om te leren.",
+   "Gaat het over inhoud, dan volgt er vaak een getal: una capacidad de dos litros – een inhoud van twee liter."
+  ],
+  "examples": [
+   {
+    "es": "Tiene una gran capacidad para los idiomas.",
+    "lv": "Ze heeft een groot vermogen om talen te leren."
+   },
+   {
+    "es": "La sala tiene capacidad para cien personas.",
+    "lv": "De zaal heeft een capaciteit van honderd personen."
+   },
+   {
+    "es": "Los niños tienen mucha capacidad de aprender.",
+    "lv": "Kinderen hebben een groot vermogen om te leren."
+   },
+   {
+    "es": "Esta botella tiene una capacidad de un litro.",
+    "lv": "Deze fles heeft een inhoud van één liter."
+   },
+   {
+    "es": "Confío en tus capacidades.",
+    "lv": "Ik vertrouw op je bekwaamheden."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "capaz",
+    "meaning": "in staat; bekwaam",
+    "example": "Eres capaz de hacerlo. – Je bent in staat om het te doen."
+   },
+   {
+    "word": "el tamaño",
+    "meaning": "grootte; formaat",
+    "example": "¿Qué tamaño tiene la mesa? – Hoe groot is de tafel?"
+   },
+   {
+    "word": "el talento",
+    "meaning": "talent",
+    "example": "Tiene talento para la música. – Hij heeft talent voor muziek."
+   }
+  ],
+  "tip": [
+   "Staat er na capacidad de een werkwoord, dan is het een vermogen; bij een getal met liters is het de inhoud.",
+   "De zin caben cien personas betekent bijna hetzelfde als tiene capacidad para cien personas."
+  ],
+  "important": [
+   "“Ik ben in staat om het te doen” is soy capaz de hacerlo of puedo hacerlo, niet “tengo capacidad hacerlo”.",
+   "Na capacidad heb je het voorzetsel de of para nodig."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "capacidad"
+     ],
+     "purple": [
+      "vermogen",
+      "capaciteit",
+      "inhoud"
+     ]
+    },
+    {
+     "blue": [
+      "la capacidad de",
+      "la capacidad de aprender"
+     ],
+     "purple": [
+      "vermogen"
+     ]
+    },
+    {
+     "blue": [
+      "una capacidad de dos litros"
+     ],
+     "purple": [
+      "inhoud"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "capacidad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vermogen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "capacidad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "capaciteit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "capacidad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vermogen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "capacidad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "inhoud"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "capacidades"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bekwaamheden"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "capaz"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "in staat",
+       "bekwaam"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el tamaño"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "grootte",
+       "formaat"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el talento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "talent"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "capacidad de"
+     ],
+     "purple": [
+      "vermogen",
+      "inhoud"
+     ]
+    },
+    {
+     "blue": [
+      "caben cien personas",
+      "tiene capacidad para cien personas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "soy capaz de hacerlo",
+      "puedo hacerlo"
+     ]
+    },
+    {
+     "blue": [
+      "capacidad",
+      "de",
+      "para"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:860",
+  "level": "B1",
+  "es": "la facultad",
+  "type": "POLY",
+  "translation": "Faculteit • Vermogen • Bevoegdheid",
+  "forms": [
+   "facultad",
+   "facultades"
+  ],
+  "explanation": [
+   "Kern: facultad is een faculteit van een universiteit, maar ook iemands vermogen of de bevoegdheid om iets te beslissen.",
+   "Bij een studie zeg je la Facultad de Medicina – de faculteit Geneeskunde.",
+   "Vermogens staan meestal in het meervoud: facultades mentales – geestelijke vermogens. Heeft iemand een bevoegdheid, dan zeg je tener la facultad de met een werkwoord."
+  ],
+  "examples": [
+   {
+    "es": "Estudio en la Facultad de Derecho.",
+    "lv": "Ik studeer aan de faculteit Rechten."
+   },
+   {
+    "es": "Mi abuela conserva todas sus facultades.",
+    "lv": "Mijn oma heeft al haar vermogens nog."
+   },
+   {
+    "es": "Solo el director tiene la facultad de decidir.",
+    "lv": "Alleen de directeur heeft de bevoegdheid om te beslissen."
+   },
+   {
+    "es": "Comemos en el bar de la facultad.",
+    "lv": "We eten in het café van de faculteit."
+   },
+   {
+    "es": "Con los años perdemos facultades.",
+    "lv": "Met de jaren gaan onze vermogens achteruit."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la universidad",
+    "meaning": "universiteit",
+    "example": "La universidad está en el norte. – De universiteit ligt in het noorden."
+   },
+   {
+    "word": "la capacidad",
+    "meaning": "vermogen; capaciteit",
+    "example": "Tiene capacidad de trabajo. – Hij heeft een groot werkvermogen."
+   },
+   {
+    "word": "el derecho",
+    "meaning": "recht",
+    "example": "Tienes derecho a saberlo. – Je hebt het recht om het te weten."
+   }
+  ],
+  "tip": [
+   "Gaat de zin over studenten, een bibliotheek of een examen, dan is het een faculteit.",
+   "Gaat de zin over leeftijd of ziekte, dan zijn facultades vermogens; gaat het over een functie en een beslissing, dan is het een bevoegdheid."
+  ],
+  "important": [
+   "Studenten zeggen in de spreektaal vaak Voy a la facultad, ook waar je in het Nederlands “ik ga naar de universiteit” zou zeggen.",
+   "De docenten samen heten in het dagelijks leven los profesores, niet la facultad."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "facultad"
+     ],
+     "purple": [
+      "faculteit",
+      "vermogen",
+      "bevoegdheid"
+     ]
+    },
+    {
+     "blue": [
+      "la Facultad de Medicina"
+     ],
+     "purple": [
+      "faculteit"
+     ]
+    },
+    {
+     "blue": [
+      "facultades mentales",
+      "tener la facultad de"
+     ],
+     "purple": [
+      "Vermogens",
+      "vermogens",
+      "bevoegdheid"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Facultad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "faculteit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "facultades"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vermogens"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "facultad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bevoegdheid"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "facultad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "faculteit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "facultades"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vermogens"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la universidad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "universiteit"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la capacidad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vermogen",
+       "capaciteit"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el derecho"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "recht"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "faculteit"
+     ]
+    },
+    {
+     "blue": [
+      "facultades"
+     ],
+     "purple": [
+      "vermogens",
+      "bevoegdheid"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Voy a la facultad"
+     ]
+    },
+    {
+     "blue": [
+      "los profesores",
+      "la facultad"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:861",
+  "level": "B1",
+  "es": "la trampa",
+  "type": "POLY",
+  "translation": "Val • Valsspelen",
+  "forms": [
+   "trampa",
+   "trampas"
+  ],
+  "explanation": [
+   "Kern: trampa is een val voor een dier of mens en ook het valsspelen bij een spel.",
+   "Een val zetten is poner una trampa. In de val lopen is caer en la trampa.",
+   "Valsspelen is hacer trampa of hacer trampas."
+  ],
+  "examples": [
+   {
+    "es": "El ratón cayó en la trampa.",
+    "lv": "De muis is in de val gelopen."
+   },
+   {
+    "es": "No juego contigo, siempre haces trampas.",
+    "lv": "Ik speel niet met jou, je speelt altijd vals."
+   },
+   {
+    "es": "La pregunta era una trampa.",
+    "lv": "De vraag was een val."
+   },
+   {
+    "es": "Ganó, pero hizo trampa.",
+    "lv": "Hij heeft gewonnen, maar hij heeft valsgespeeld."
+   },
+   {
+    "es": "Los cazadores pusieron trampas en el bosque.",
+    "lv": "De jagers zetten vallen in het bos."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el engaño",
+    "meaning": "bedrog; misleiding",
+    "example": "Todo fue un engaño. – Het was allemaal bedrog."
+   },
+   {
+    "word": "la mentira",
+    "meaning": "leugen",
+    "example": "Eso es mentira. – Dat is een leugen."
+   },
+   {
+    "word": "el truco",
+    "meaning": "truc",
+    "example": "Conozco un truco con cartas. – Ik ken een kaarttruc."
+   }
+  ],
+  "tip": [
+   "De werkwoorden helpen je: poner en caer en – val, hacer – valsspelen.",
+   "Iemand die valsspeelt, heet tramposo."
+  ],
+  "important": [
+   "“Valsspelen” is hacer trampas, niet “jugar trampas”.",
+   "Verwar la trampa niet met la trampilla: dat is een luik in de vloer of het plafond."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "trampa"
+     ],
+     "purple": [
+      "val",
+      "valsspelen"
+     ]
+    },
+    {
+     "blue": [
+      "poner una trampa",
+      "caer en la trampa"
+     ],
+     "purple": [
+      "val"
+     ]
+    },
+    {
+     "blue": [
+      "hacer trampa",
+      "hacer trampas"
+     ],
+     "purple": [
+      "Valsspelen"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "trampa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "val"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "trampas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "speelt",
+       "vals"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "trampa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "val"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "trampa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "valsgespeeld"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "trampas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vallen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el engaño"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bedrog",
+       "misleiding"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la mentira"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "leugen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el truco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "truc"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "poner",
+      "caer en",
+      "hacer"
+     ],
+     "purple": [
+      "val",
+      "valsspelen"
+     ]
+    },
+    {
+     "blue": [
+      "tramposo"
+     ],
+     "purple": [
+      "valsspeelt"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "hacer trampas"
+     ],
+     "purple": [
+      "Valsspelen"
+     ]
+    },
+    {
+     "blue": [
+      "la trampa",
+      "la trampilla"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:877",
+  "level": "B1",
+  "es": "la pluma",
+  "type": "POLY",
+  "translation": "Veer • Vulpen",
+  "forms": [
+   "pluma",
+   "plumas"
+  ],
+  "explanation": [
+   "Kern: pluma is een veer van een vogel en ook een vulpen waarmee je met inkt schrijft.",
+   "Vroeger schreef je met de veer van een vogel, daarom is er voor beide dingen één woord.",
+   "De volledige naam van een vulpen is la pluma estilográfica."
+  ],
+  "examples": [
+   {
+    "es": "El pájaro ha perdido una pluma.",
+    "lv": "De vogel heeft een veer verloren."
+   },
+   {
+    "es": "Firmó el contrato con una pluma negra.",
+    "lv": "Ze ondertekende het contract met een zwarte vulpen."
+   },
+   {
+    "es": "El pavo real tiene plumas azules.",
+    "lv": "De pauw heeft blauwe veren."
+   },
+   {
+    "es": "Le regalaron una pluma muy cara.",
+    "lv": "Hij heeft een heel dure vulpen cadeau gekregen."
+   },
+   {
+    "es": "Esta almohada es de plumas.",
+    "lv": "Dit kussen is gevuld met veren."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el bolígrafo",
+    "meaning": "balpen",
+    "example": "¿Me dejas un bolígrafo? – Mag ik een pen van je lenen?"
+   },
+   {
+    "word": "el lápiz",
+    "meaning": "potlood",
+    "example": "Dibujo con lápiz. – Ik teken met potlood."
+   },
+   {
+    "word": "el pelo",
+    "meaning": "haar; vacht",
+    "example": "El gato tiene el pelo largo. – De kat heeft lang haar."
+   }
+  ],
+  "tip": [
+   "Een vogel, kussen, dekbed: veer; een handtekening, inkt, schrijven: vulpen.",
+   "Pluma betekent soms ook de stijl van een schrijver, omdat er vroeger met een veer werd geschreven."
+  ],
+  "important": [
+   "Een gewone balpen is in Spanje el bolígrafo of el boli, niet la pluma.",
+   "Het haar van een kat of hond is el pelo. La pluma hebben alleen vogels."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pluma"
+     ],
+     "purple": [
+      "veer",
+      "vulpen"
+     ]
+    },
+    {
+     "purple": [
+      "veer"
+     ]
+    },
+    {
+     "blue": [
+      "la pluma estilográfica"
+     ],
+     "purple": [
+      "vulpen"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pluma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "veer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pluma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vulpen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "plumas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "veren"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pluma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vulpen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "plumas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "veren"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el bolígrafo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "balpen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el lápiz"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "potlood"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pelo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "haar",
+       "vacht"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "veer",
+      "vulpen"
+     ]
+    },
+    {
+     "blue": [
+      "Pluma"
+     ],
+     "purple": [
+      "veer"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el bolígrafo",
+      "el boli",
+      "la pluma"
+     ]
+    },
+    {
+     "blue": [
+      "el pelo",
+      "La pluma"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:887",
+  "level": "B1",
+  "es": "el talón",
+  "type": "POLY",
+  "translation": "Hiel • Cheque",
+  "forms": [
+   "talón",
+   "talones"
+  ],
+  "explanation": [
+   "Kern: talón is de achterkant van je voet – de hiel, maar bij de bank is het een cheque.",
+   "Niet alleen een voet, maar ook een sok heeft een hiel: el talón del calcetín.",
+   "Een cheque schrijf je uit of verzilver je: hacer un talón, cobrar un talón. In het meervoud is er geen accentteken: los talones."
+  ],
+  "examples": [
+   {
+    "es": "Me duele el talón derecho.",
+    "lv": "Mijn rechterhiel doet pijn."
+   },
+   {
+    "es": "Me pagó con un talón.",
+    "lv": "Hij betaalde me met een cheque."
+   },
+   {
+    "es": "El calcetín tiene un agujero en el talón.",
+    "lv": "Er zit een gat in de hiel van de sok."
+   },
+   {
+    "es": "Voy al banco a cobrar este talón.",
+    "lv": "Ik ga naar de bank om deze cheque te verzilveren."
+   },
+   {
+    "es": "Ponte crema en los talones.",
+    "lv": "Smeer crème op je hielen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el tacón",
+    "meaning": "hak (van een schoen)",
+    "example": "Lleva zapatos de tacón. – Ze draagt schoenen met hakken."
+   },
+   {
+    "word": "el pie",
+    "meaning": "voet",
+    "example": "Tengo los pies fríos. – Ik heb koude voeten."
+   },
+   {
+    "word": "el tique",
+    "meaning": "kassabon",
+    "example": "Guarda el tique de la compra. – Bewaar de kassabon van je aankoop."
+   }
+  ],
+  "tip": [
+   "Gaat de zin over een voet of sok, dan is het een hiel. Gaat de zin over geld of de bank, dan is het een cheque.",
+   "Tegenwoordig heet een cheque van de bank vaak ook el cheque."
+  ],
+  "important": [
+   "De hoge hak van een schoen is el tacón. Eén letter maakt het verschil tussen talón en tacón.",
+   "Een kassabon van de winkel is el tique, niet el talón."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "talón"
+     ],
+     "purple": [
+      "hiel",
+      "cheque"
+     ]
+    },
+    {
+     "blue": [
+      "el talón del calcetín"
+     ],
+     "purple": [
+      "hiel"
+     ]
+    },
+    {
+     "blue": [
+      "hacer un talón",
+      "cobrar un talón",
+      "los talones"
+     ],
+     "purple": [
+      "cheque"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "talón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rechterhiel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "talón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cheque"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "talón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hiel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "talón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cheque"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "talones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hielen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el tacón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pie"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "voet"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el tique"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kassabon"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "hiel",
+      "cheque"
+     ]
+    },
+    {
+     "blue": [
+      "el cheque"
+     ],
+     "purple": [
+      "cheque"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el tacón",
+      "talón",
+      "tacón"
+     ]
+    },
+    {
+     "blue": [
+      "el tique",
+      "el talón"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:904",
+  "level": "B1",
+  "es": "la superficie",
+  "type": "POLY",
+  "translation": "Oppervlak • Oppervlakte (in vierkante meters)",
+  "forms": [
+   "superficie"
+  ],
+  "explanation": [
+   "Kern: superficie is het oppervlak, de buitenkant van een ding, en ook de oppervlakte die je in vierkante meters meet.",
+   "Bij een oppervlak horen woorden als lisa (glad) en dura (hard). Bij een oppervlakte hoort een getal: una superficie de cien metros cuadrados.",
+   "Boven water komen, dus aan het oppervlak, is salir a la superficie."
+  ],
+  "examples": [
+   {
+    "es": "La superficie de la mesa está fría.",
+    "lv": "Het oppervlak van de tafel is koud."
+   },
+   {
+    "es": "El jardín tiene una superficie de doscientos metros cuadrados.",
+    "lv": "De tuin heeft een oppervlakte van tweehonderd vierkante meter."
+   },
+   {
+    "es": "Las hojas flotan en la superficie del lago.",
+    "lv": "De bladeren drijven op het oppervlak van het meer."
+   },
+   {
+    "es": "¿Qué superficie tiene el piso?",
+    "lv": "Wat is de oppervlakte van het appartement?"
+   },
+   {
+    "es": "Limpia la superficie con agua.",
+    "lv": "Maak het oppervlak schoon met water."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el fondo",
+    "meaning": "bodem; achtergrond",
+    "example": "El anillo está en el fondo del río. – De ring ligt op de bodem van de rivier."
+   },
+   {
+    "word": "el suelo",
+    "meaning": "vloer; grond",
+    "example": "El suelo está mojado. – De vloer is nat."
+   },
+   {
+    "word": "la altura",
+    "meaning": "hoogte",
+    "example": "La torre tiene mucha altura. – De toren is erg hoog."
+   }
+  ],
+  "tip": [
+   "Staan er een getal en metros cuadrados bij, dan is het een oppervlakte. Anders is het meestal een oppervlak.",
+   "Het woord bestaat uit twee delen: super- is “boven”, dus het is wat helemaal bovenop zit."
+  ],
+  "important": [
+   "Een heel grote supermarkt heet ook una gran superficie: dat slaat op de oppervlakte van de winkel.",
+   "Het woord is vrouwelijk: la superficie, niet “el superficie”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "superficie"
+     ],
+     "purple": [
+      "oppervlak",
+      "oppervlakte"
+     ]
+    },
+    {
+     "blue": [
+      "lisa",
+      "dura",
+      "una superficie de cien metros cuadrados"
+     ],
+     "purple": [
+      "oppervlak",
+      "oppervlakte"
+     ]
+    },
+    {
+     "blue": [
+      "salir a la superficie"
+     ],
+     "purple": [
+      "oppervlak"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "superficie"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "oppervlak"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "superficie"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "oppervlakte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "superficie"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "oppervlak"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "superficie"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "oppervlakte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "superficie"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "oppervlak"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el fondo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bodem",
+       "achtergrond"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el suelo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vloer",
+       "grond"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la altura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hoogte"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "metros cuadrados"
+     ],
+     "purple": [
+      "oppervlakte",
+      "oppervlak"
+     ]
+    },
+    {
+     "blue": [
+      "super-"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "una gran superficie"
+     ],
+     "purple": [
+      "oppervlakte"
+     ]
+    },
+    {
+     "blue": [
+      "la superficie"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:909",
+  "level": "B1",
+  "es": "la lila",
+  "type": "POLY",
+  "translation": "Sering • Lila (kleur)",
+  "forms": [
+   "lila",
+   "lilas"
+  ],
+  "explanation": [
+   "Kern: la lila is een sering, de struik en de bloemen ervan, en lila is ook de kleur lila.",
+   "De bloem is vrouwelijk: la lila, las lilas. De naam van de kleur is mannelijk: el lila.",
+   "Als bijvoeglijk naamwoord heeft lila maar één vorm voor mannelijk en vrouwelijk: un vestido lila, una camisa lila."
+  ],
+  "examples": [
+   {
+    "es": "En mayo florecen las lilas.",
+    "lv": "In mei bloeien de seringen."
+   },
+   {
+    "es": "Se ha comprado un bolso lila.",
+    "lv": "Ze heeft een lila tas gekocht."
+   },
+   {
+    "es": "Me encanta el olor de las lilas.",
+    "lv": "Ik ben dol op de geur van seringen."
+   },
+   {
+    "es": "La puerta del baño es lila.",
+    "lv": "De deur van de badkamer is lila."
+   },
+   {
+    "es": "Mi tía plantó una lila junto a la casa.",
+    "lv": "Mijn tante heeft naast het huis een sering geplant."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "morado",
+    "meaning": "paars",
+    "example": "Las uvas son moradas. – De druiven zijn paars."
+   },
+   {
+    "word": "rosa",
+    "meaning": "roze; roos",
+    "example": "Quiero una camiseta rosa. – Ik wil een roze T-shirt."
+   },
+   {
+    "word": "la flor",
+    "meaning": "bloem",
+    "example": "Esta flor huele bien. – Deze bloem ruikt lekker."
+   }
+  ],
+  "tip": [
+   "Staat het woord na een kledingstuk of ding, dan is het de kleur lila: un bolso lila.",
+   "Met het woord rosa gaat het net zo: la rosa is een roos, el rosa is de kleur roze."
+  ],
+  "important": [
+   "Zeg niet “un bolso lilo”: de mannelijke vorm is ook lila.",
+   "Donkerpaars heet morado. Lila is een lichtere tint."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la lila",
+      "lila"
+     ],
+     "purple": [
+      "sering",
+      "lila"
+     ]
+    },
+    {
+     "blue": [
+      "la lila",
+      "las lilas",
+      "el lila"
+     ]
+    },
+    {
+     "blue": [
+      "lila",
+      "un vestido lila",
+      "una camisa lila"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "lilas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "seringen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lila"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lila"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lilas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "seringen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lila"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lila"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lila"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sering"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "morado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "paars"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "rosa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "roze",
+       "roos"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la flor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bloem"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "un bolso lila"
+     ],
+     "purple": [
+      "lila"
+     ]
+    },
+    {
+     "blue": [
+      "rosa",
+      "la rosa",
+      "el rosa"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "lila"
+     ]
+    },
+    {
+     "blue": [
+      "morado",
+      "Lila"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:925",
+  "level": "B1",
+  "es": "líquido",
+  "type": "POLY",
+  "translation": "Vloeibaar • Vloeistof • Direct beschikbaar (van geld)",
+  "forms": [
+   "líquido",
+   "líquida"
+  ],
+  "explanation": [
+   "Kern: líquido is als bijvoeglijk naamwoord vloeibaar, maar el líquido met lidwoord is een vloeistof.",
+   "Bij geld betekent líquido direct beschikbaar: dinero líquido is geld dat je meteen kunt uitgeven.",
+   "Het bijvoeglijk naamwoord past zich aan het geslacht aan: jabón líquido, miel líquida."
+  ],
+  "examples": [
+   {
+    "es": "Prefiero el jabón líquido.",
+    "lv": "Ik heb liever vloeibare zeep."
+   },
+   {
+    "es": "Hay que beber mucho líquido cuando hace calor.",
+    "lv": "Als het warm is, moet je veel vocht drinken."
+   },
+   {
+    "es": "No tenemos dinero líquido para la reforma.",
+    "lv": "We hebben geen direct beschikbaar geld voor de verbouwing."
+   },
+   {
+    "es": "La miel está muy líquida.",
+    "lv": "De honing is heel vloeibaar."
+   },
+   {
+    "es": "¿Qué es este líquido verde?",
+    "lv": "Wat is deze groene vloeistof?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sólido",
+    "meaning": "vast; stevig",
+    "example": "El hielo es sólido. – IJs is een vaste stof."
+   },
+   {
+    "word": "el agua",
+    "meaning": "water",
+    "example": "El agua del mar es salada. – Zeewater is zout."
+   },
+   {
+    "word": "en efectivo",
+    "meaning": "contant",
+    "example": "Pago en efectivo. – Ik betaal contant."
+   }
+  ],
+  "tip": [
+   "Met el of un ervoor en zonder ander zelfstandig naamwoord is het een vloeistof. Na een zelfstandig naamwoord is het vloeibaar.",
+   "Naast het woord dinero gaat het om geld dat direct beschikbaar is en niet is belegd."
+  ],
+  "important": [
+   "Voor contant betalen in een winkel zeg je en efectivo, niet “en líquido”.",
+   "Vergeet het accentteken op de eerste i niet: líquido, líquida."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "líquido",
+      "el líquido"
+     ],
+     "purple": [
+      "vloeibaar",
+      "vloeistof"
+     ]
+    },
+    {
+     "blue": [
+      "líquido",
+      "dinero líquido"
+     ],
+     "purple": [
+      "direct beschikbaar"
+     ]
+    },
+    {
+     "blue": [
+      "jabón líquido",
+      "miel líquida"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "líquido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vloeibare"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "líquido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vocht"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "líquido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "direct beschikbaar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "líquida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vloeibaar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "líquido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vloeistof"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sólido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vast",
+       "stevig"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el agua"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "water"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "en efectivo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "contant"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el",
+      "un"
+     ],
+     "purple": [
+      "vloeistof",
+      "vloeibaar"
+     ]
+    },
+    {
+     "blue": [
+      "dinero"
+     ],
+     "purple": [
+      "direct beschikbaar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "en efectivo"
+     ]
+    },
+    {
+     "blue": [
+      "i",
+      "líquido",
+      "líquida"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:930",
+  "level": "B1",
+  "es": "la lámina",
+  "type": "POLY",
+  "translation": "Plaat (dun materiaal) • Plaat (afbeelding)",
+  "forms": [
+   "lámina",
+   "láminas"
+  ],
+  "explanation": [
+   "Kern: lámina is een dunne plaat, bijvoorbeeld van metaal, en ook een plaat in een boek, dus een afbeelding op een blad.",
+   "Het materiaal geef je aan met de: una lámina de metal – een metalen plaat.",
+   "In een boek zijn las láminas de platen, vaak zo groot als een hele bladzijde."
+  ],
+  "examples": [
+   {
+    "es": "La puerta lleva una lámina de metal.",
+    "lv": "Op de deur zit een metalen plaat."
+   },
+   {
+    "es": "El libro tiene láminas de animales.",
+    "lv": "Er staan platen van dieren in het boek."
+   },
+   {
+    "es": "Corta la lámina de plástico por la mitad.",
+    "lv": "Snijd de plastic plaat doormidden."
+   },
+   {
+    "es": "He colgado una lámina de Picasso en el salón.",
+    "lv": "Ik heb een plaat van Picasso in de woonkamer opgehangen."
+   },
+   {
+    "es": "En esta lámina se ve el corazón.",
+    "lv": "Op deze plaat zie je het hart."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la hoja",
+    "meaning": "blad; vel",
+    "example": "Dame una hoja de papel. – Geef me een vel papier."
+   },
+   {
+    "word": "el dibujo",
+    "meaning": "tekening",
+    "example": "Es un dibujo de mi hijo. – Het is een tekening van mijn zoon."
+   },
+   {
+    "word": "la placa",
+    "meaning": "bord; plaquette",
+    "example": "En la puerta hay una placa con su nombre. – Op de deur zit een bordje met zijn naam."
+   }
+  ],
+  "tip": [
+   "Metaal, glas, plastic: een plaat van dun materiaal; een boek, muur, tekening: een plaat om naar te kijken.",
+   "In de keuken zijn láminas ook heel dunne plakjes: láminas de ajo."
+  ],
+  "important": [
+   "Een bord met een opschrift bij een huis is la placa, niet la lámina.",
+   "Vergeet het accentteken niet: lámina, láminas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "lámina"
+     ],
+     "purple": [
+      "plaat"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "una lámina de metal"
+     ],
+     "purple": [
+      "plaat"
+     ]
+    },
+    {
+     "blue": [
+      "las láminas"
+     ],
+     "purple": [
+      "platen"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "lámina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "plaat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "láminas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "platen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lámina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "plaat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lámina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "plaat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lámina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "plaat"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la hoja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "blad",
+       "vel"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el dibujo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tekening"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la placa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bord",
+       "plaquette"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "plaat"
+     ]
+    },
+    {
+     "blue": [
+      "láminas",
+      "láminas de ajo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la placa",
+      "la lámina"
+     ]
+    },
+    {
+     "blue": [
+      "lámina",
+      "láminas"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:934",
+  "level": "B1",
+  "es": "investigar",
+  "type": "POLY",
+  "translation": "Onderzoeken (in de wetenschap) • Onderzoeken (door de politie)",
+  "forms": [
+   "investigar",
+   "investiga",
+   "investigan",
+   "investigué"
+  ],
+  "explanation": [
+   "Kern: investigar betekent onderzoeken, zowel in de wetenschap als bij de politie.",
+   "Een wetenschapper investiga una enfermedad – onderzoekt een ziekte. De politie investiga un robo – onderzoekt een diefstal.",
+   "In de spelling komt er voor een e een u bij: investigo, maar investigué."
+  ],
+  "examples": [
+   {
+    "es": "Mi vecina investiga las plantas del desierto.",
+    "lv": "Mijn buurvrouw onderzoekt de planten van de woestijn."
+   },
+   {
+    "es": "La policía investiga el robo.",
+    "lv": "De politie onderzoekt de diefstal."
+   },
+   {
+    "es": "Investigan un nuevo medicamento.",
+    "lv": "Ze onderzoeken een nieuw medicijn."
+   },
+   {
+    "es": "Dos agentes investigan el accidente.",
+    "lv": "Twee agenten onderzoeken het ongeluk."
+   },
+   {
+    "es": "Ayer investigué un poco en internet.",
+    "lv": "Gisteren heb ik op internet wat onderzoek gedaan."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "estudiar",
+    "meaning": "leren; studeren",
+    "example": "Estudio química. – Ik studeer scheikunde."
+   },
+   {
+    "word": "buscar",
+    "meaning": "zoeken",
+    "example": "Busco mis gafas. – Ik zoek mijn bril."
+   },
+   {
+    "word": "examinar",
+    "meaning": "onderzoeken (medisch); bekijken",
+    "example": "El médico examina al paciente. – De dokter onderzoekt de patiënt."
+   }
+  ],
+  "tip": [
+   "Kijk wie het doet: een wetenschapper onderzoekt hoe iets werkt, een agent of detective onderzoekt wat er is gebeurd.",
+   "Ook het zelfstandig naamwoord la investigación heeft beide betekenissen: een wetenschappelijk onderzoek en een onderzoek van de politie."
+  ],
+  "important": [
+   "“Leren voor een examen” is estudiar, niet investigar.",
+   "In de verleden tijd schrijf je investigué, niet “investigé”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "investigar"
+     ],
+     "purple": [
+      "onderzoeken"
+     ]
+    },
+    {
+     "blue": [
+      "investiga una enfermedad",
+      "investiga un robo"
+     ],
+     "purple": [
+      "onderzoekt"
+     ]
+    },
+    {
+     "blue": [
+      "e",
+      "u",
+      "investigo",
+      "investigué"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "investiga"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "onderzoekt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "investiga"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "onderzoekt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Investigan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "onderzoeken"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "investigan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "onderzoeken"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "investigué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "onderzoek"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "estudiar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "leren",
+       "studeren"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "buscar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zoeken"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "examinar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "onderzoeken",
+       "bekijken"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "onderzoekt"
+     ]
+    },
+    {
+     "blue": [
+      "la investigación"
+     ],
+     "purple": [
+      "onderzoek"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "estudiar",
+      "investigar"
+     ]
+    },
+    {
+     "blue": [
+      "investigué"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:961",
+  "level": "B1",
+  "es": "el/la guía",
+  "type": "POLY",
+  "translation": "Gids (persoon) • Reisgids (boek)",
+  "forms": [
+   "guía",
+   "guías"
+  ],
+  "explanation": [
+   "Kern: el guía of la guía is een persoon – een gids, maar la guía is ook een boek – een reisgids.",
+   "Bij een persoon toont het lidwoord het geslacht: el guía is een man, la guía een vrouw.",
+   "Het boek is altijd la guía: una guía de Sevilla – een reisgids van Sevilla."
+  ],
+  "examples": [
+   {
+    "es": "El guía nos espera en la entrada.",
+    "lv": "De gids wacht op ons bij de ingang."
+   },
+   {
+    "es": "He comprado una guía de Lisboa.",
+    "lv": "Ik heb een reisgids van Lissabon gekocht."
+   },
+   {
+    "es": "La guía del museo habla muy claro.",
+    "lv": "De gids van het museum praat heel duidelijk."
+   },
+   {
+    "es": "La guía tiene fotos y mapas.",
+    "lv": "Er staan foto’s en kaarten in de reisgids."
+   },
+   {
+    "es": "Los guías conocen bien la montaña.",
+    "lv": "De gidsen kennen de bergen goed."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el conductor",
+    "meaning": "bestuurder; chauffeur",
+    "example": "El conductor cierra la puerta. – De chauffeur doet de deur dicht."
+   },
+   {
+    "word": "el plano",
+    "meaning": "plattegrond",
+    "example": "Mira el plano del metro. – Kijk op de plattegrond van de metro."
+   },
+   {
+    "word": "el turista",
+    "meaning": "toerist",
+    "example": "Los turistas hacen fotos. – De toeristen maken foto’s."
+   }
+  ],
+  "tip": [
+   "Praat, wacht of toont guía iets, dan is het een gids. Koop, lees of blader je erin, dan is het een reisgids.",
+   "El guía is altijd een persoon. La guía kan een vrouwelijke gids of een reisgids zijn; dat blijkt uit de zin."
+  ],
+  "important": [
+   "Voor een reisgids zeg je niet “el guía”: het boek is vrouwelijk.",
+   "Vergeet het accentteken niet: guía. Het woord guia zonder accentteken is fout."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el guía",
+      "la guía"
+     ],
+     "purple": [
+      "gids",
+      "reisgids"
+     ]
+    },
+    {
+     "blue": [
+      "el guía",
+      "la guía"
+     ]
+    },
+    {
+     "blue": [
+      "la guía",
+      "una guía de Sevilla"
+     ],
+     "purple": [
+      "reisgids"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "guía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gids"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "guía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "reisgids"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "guía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gids"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "guía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "reisgids"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "guías"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gidsen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el conductor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bestuurder",
+       "chauffeur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el plano"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "plattegrond"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el turista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "toerist"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "guía"
+     ],
+     "purple": [
+      "gids",
+      "reisgids"
+     ]
+    },
+    {
+     "blue": [
+      "El guía",
+      "La guía"
+     ],
+     "purple": [
+      "gids",
+      "reisgids"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "purple": [
+      "reisgids"
+     ]
+    },
+    {
+     "blue": [
+      "guía",
+      "guia"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:973",
+  "level": "B1",
+  "es": "el don",
+  "type": "POLY",
+  "translation": "Gave (talent) • Meneer (aanspreekvorm)",
+  "forms": [
+   "don",
+   "dones"
+  ],
+  "explanation": [
+   "Kern: el don is een gave, een aangeboren talent, maar don zonder lidwoord is de beleefde aanspreekvorm meneer.",
+   "De aanspreekvorm don staat voor de voornaam van een man: don Carlos. Voor een vrouw zeg je doña: doña Ana.",
+   "Wat voor gave het is, zeg je met de of para: el don de la palabra – de gave van het woord."
+  ],
+  "examples": [
+   {
+    "es": "Tiene un don para la cocina.",
+    "lv": "Hij heeft een gave voor koken."
+   },
+   {
+    "es": "Buenos días, don Antonio.",
+    "lv": "Goedemorgen, meneer Antonio."
+   },
+   {
+    "es": "Cantar así es un don.",
+    "lv": "Zo zingen is een gave."
+   },
+   {
+    "es": "Don Luis vive en el segundo piso.",
+    "lv": "Meneer Luis woont op de tweede verdieping."
+   },
+   {
+    "es": "Cada persona tiene sus dones.",
+    "lv": "Ieder mens heeft zijn gaven."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el señor",
+    "meaning": "meneer; heer",
+    "example": "El señor García no está. – Meneer García is er niet."
+   },
+   {
+    "word": "el talento",
+    "meaning": "talent",
+    "example": "El talento no es suficiente. – Talent is niet genoeg."
+   },
+   {
+    "word": "el regalo",
+    "meaning": "cadeau",
+    "example": "Abre tu regalo. – Maak je cadeau open."
+   }
+  ],
+  "tip": [
+   "Volgt er na don meteen iemands naam, dan is het meneer. Staat er un of el voor, dan is het een gave.",
+   "Tener don de gentes betekent goed met mensen kunnen omgaan."
+  ],
+  "important": [
+   "Don staat bij de voornaam, maar señor bij de achternaam: don Antonio, señor García.",
+   "Een verjaardagscadeau is el regalo, niet el don."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el don",
+      "don"
+     ],
+     "purple": [
+      "gave",
+      "meneer"
+     ]
+    },
+    {
+     "blue": [
+      "don",
+      "don Carlos",
+      "doña",
+      "doña Ana"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "para",
+      "el don de la palabra"
+     ],
+     "purple": [
+      "gave"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "don"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gave"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "don"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "meneer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "don"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gave"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Don"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Meneer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gaven"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el señor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "meneer",
+       "heer"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el talento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "talent"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el regalo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "cadeau"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "don",
+      "un",
+      "el"
+     ],
+     "purple": [
+      "meneer",
+      "gave"
+     ]
+    },
+    {
+     "blue": [
+      "Tener don de gentes"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Don",
+      "señor",
+      "don Antonio",
+      "señor García"
+     ]
+    },
+    {
+     "blue": [
+      "el regalo",
+      "el don"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:995",
+  "level": "B1",
+  "es": "culto",
+  "type": "POLY",
+  "translation": "Ontwikkeld • Cultus",
+  "forms": [
+   "culto",
+   "culta",
+   "cultas"
+  ],
+  "explanation": [
+   "Kern: culto is als bijvoeglijk naamwoord ontwikkeld, dus met veel kennis, maar el culto is als zelfstandig naamwoord een cultus – de verering van een god of mens.",
+   "Het bijvoeglijk naamwoord past zich aan: un hombre culto, una mujer culta, personas cultas.",
+   "Het zelfstandig naamwoord heeft een lidwoord en wordt vaak gevolgd door a of de: el culto al sol – de zonnecultus."
+  ],
+  "examples": [
+   {
+    "es": "Mi suegro es un hombre muy culto.",
+    "lv": "Mijn schoonvader is een heel ontwikkelde man."
+   },
+   {
+    "es": "El culto al sol es muy antiguo.",
+    "lv": "De zonnecultus is heel oud."
+   },
+   {
+    "es": "Es una mujer culta y amable.",
+    "lv": "Ze is een ontwikkelde en vriendelijke vrouw."
+   },
+   {
+    "es": "En ese país existe el culto al líder.",
+    "lv": "In dat land bestaat er een cultus rond de leider."
+   },
+   {
+    "es": "Las personas cultas leen mucho.",
+    "lv": "Ontwikkelde mensen lezen veel."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "educado",
+    "meaning": "beleefd; goed opgevoed",
+    "example": "Es un niño muy educado. – Hij is een heel beleefd kind."
+   },
+   {
+    "word": "la cultura",
+    "meaning": "cultuur",
+    "example": "Me interesa la cultura griega. – Ik interesseer me voor de Griekse cultuur."
+   },
+   {
+    "word": "listo",
+    "meaning": "slim",
+    "example": "Tu perro es muy listo. – Je hond is heel slim."
+   }
+  ],
+  "tip": [
+   "Na een woord voor een persoon is het ontwikkeld, met het lidwoord el ervoor en het woord a erna is het een cultus.",
+   "In de kerk is el culto ook een kerkdienst."
+  ],
+  "important": [
+   "Educado betekent meestal “beleefd”. Iemand met een brede kennis is culto.",
+   "“Ontwikkeld zijn” zeg je met ser: es culto, niet “está culto”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "culto",
+      "el culto"
+     ],
+     "purple": [
+      "ontwikkeld",
+      "cultus"
+     ]
+    },
+    {
+     "blue": [
+      "un hombre culto",
+      "una mujer culta",
+      "personas cultas"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "de",
+      "el culto al sol"
+     ],
+     "purple": [
+      "zonnecultus"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "culto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ontwikkelde"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "culto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zonnecultus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "culta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ontwikkelde"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "culto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cultus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cultas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ontwikkelde"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "educado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "beleefd",
+       "goed opgevoed"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la cultura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "cultuur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "listo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "slim"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el",
+      "a"
+     ],
+     "purple": [
+      "ontwikkeld",
+      "cultus"
+     ]
+    },
+    {
+     "blue": [
+      "el culto"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Educado",
+      "culto"
+     ]
+    },
+    {
+     "blue": [
+      "ser",
+      "es culto"
+     ],
+     "purple": [
+      "Ontwikkeld"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1001",
+  "level": "B1",
+  "es": "la tasa",
+  "type": "POLY",
+  "translation": "Heffing (leges) • Percentage, tarief",
+  "forms": [
+   "tasa",
+   "tasas"
+  ],
+  "explanation": [
+   "Kern: tasa is een heffing die je voor een dienst betaalt, en ook een percentage of tarief.",
+   "Een heffing betaal je aan een instantie: pagar las tasas. Vaak staat het woord in het meervoud.",
+   "Om welk percentage het gaat, zeg je met de: la tasa de paro – het werkloosheidspercentage, la tasa de interés – het rentetarief."
+  ],
+  "examples": [
+   {
+    "es": "Hay que pagar una tasa por el pasaporte.",
+    "lv": "Voor het paspoort moet je leges betalen."
+   },
+   {
+    "es": "La tasa de paro ha bajado.",
+    "lv": "Het werkloosheidspercentage is gedaald."
+   },
+   {
+    "es": "Las tasas de la universidad son altas.",
+    "lv": "Het collegegeld van de universiteit is hoog."
+   },
+   {
+    "es": "El banco ha subido la tasa de interés.",
+    "lv": "De bank heeft het rentetarief verhoogd."
+   },
+   {
+    "es": "La tasa de natalidad es muy baja.",
+    "lv": "Het geboortecijfer is erg laag."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la taza",
+    "meaning": "kopje; mok",
+    "example": "La taza de café está vacía. – Het koffiekopje is leeg."
+   },
+   {
+    "word": "el impuesto",
+    "meaning": "belasting",
+    "example": "Este impuesto es nuevo. – Deze belasting is nieuw."
+   },
+   {
+    "word": "el precio",
+    "meaning": "prijs",
+    "example": "El precio incluye el desayuno. – De prijs is inclusief ontbijt."
+   }
+  ],
+  "tip": [
+   "Met pagar is het een heffing, met subir, bajar en procenten een percentage of tarief.",
+   "Tasa is een deel van een geheel, daarom staat het vaak in procenten: una tasa del diez por ciento."
+  ],
+  "important": [
+   "Verwar la tasa niet met la taza: met een s is het een heffing, met een z een kopje.",
+   "Een belasting is el impuesto. La tasa betaal je voor een bepaalde dienst."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tasa"
+     ],
+     "purple": [
+      "heffing",
+      "percentage",
+      "tarief"
+     ]
+    },
+    {
+     "blue": [
+      "pagar las tasas"
+     ],
+     "purple": [
+      "heffing"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "la tasa de paro",
+      "la tasa de interés"
+     ],
+     "purple": [
+      "percentage",
+      "werkloosheidspercentage",
+      "rentetarief"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tasa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "leges"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tasa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "werkloosheidspercentage"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tasas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "collegegeld"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tasa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rentetarief"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tasa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "geboortecijfer"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la taza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kopje",
+       "mok"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el impuesto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "belasting"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el precio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "prijs"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pagar",
+      "subir",
+      "bajar"
+     ],
+     "purple": [
+      "heffing",
+      "percentage",
+      "tarief"
+     ]
+    },
+    {
+     "blue": [
+      "Tasa",
+      "una tasa del diez por ciento"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la tasa",
+      "la taza",
+      "s",
+      "z"
+     ],
+     "purple": [
+      "heffing"
+     ]
+    },
+    {
+     "blue": [
+      "el impuesto",
+      "La tasa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1008",
+  "level": "B1",
+  "es": "impreso",
+  "type": "POLY",
+  "translation": "Gedrukt (geprint) • Formulier",
+  "forms": [
+   "impreso",
+   "impresa",
+   "impresos",
+   "impresas"
+  ],
+  "explanation": [
+   "Kern: impreso is gedrukt of geprint, maar el impreso met lidwoord is een formulier dat je invult.",
+   "Impreso is het voltooid deelwoord van het werkwoord imprimir (drukken, printen): un libro impreso, una foto impresa.",
+   "Een formulier invullen is rellenar un impreso."
+  ],
+  "examples": [
+   {
+    "es": "Tengo el billete impreso.",
+    "lv": "Ik heb het ticket geprint bij me."
+   },
+   {
+    "es": "Rellene este impreso, por favor.",
+    "lv": "Vult u dit formulier in, alstublieft."
+   },
+   {
+    "es": "Prefiero los periódicos impresos.",
+    "lv": "Ik heb liever gedrukte kranten."
+   },
+   {
+    "es": "Los impresos están en la ventanilla tres.",
+    "lv": "De formulieren liggen bij loket drie."
+   },
+   {
+    "es": "La dirección está impresa en la caja.",
+    "lv": "Het adres staat op de doos gedrukt."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el formulario",
+    "meaning": "formulier",
+    "example": "El formulario tiene dos páginas. – Het formulier heeft twee bladzijden."
+   },
+   {
+    "word": "escrito",
+    "meaning": "geschreven",
+    "example": "Está escrito a mano. – Het is met de hand geschreven."
+   },
+   {
+    "word": "la impresora",
+    "meaning": "printer",
+    "example": "La impresora no tiene papel. – Er zit geen papier in de printer."
+   }
+  ],
+  "tip": [
+   "Bij een instantie en met het werkwoord rellenar (invullen) is het een formulier.",
+   "Na een zelfstandig naamwoord is impreso een eigenschap en past het zich aan het geslacht aan: hojas impresas."
+  ],
+  "important": [
+   "Ook he imprimido is goed, maar als bijvoeglijk naamwoord gebruik je meestal impreso: un libro impreso.",
+   "Verwar impreso niet met impresión: la impresión is een indruk of het printen."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "impreso",
+      "el impreso"
+     ],
+     "purple": [
+      "gedrukt",
+      "geprint",
+      "formulier"
+     ]
+    },
+    {
+     "blue": [
+      "Impreso",
+      "imprimir",
+      "un libro impreso",
+      "una foto impresa"
+     ]
+    },
+    {
+     "blue": [
+      "rellenar un impreso"
+     ],
+     "purple": [
+      "formulier"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "impreso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "geprint"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "impreso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "formulier"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "impresos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gedrukte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "impresos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "formulieren"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "impresa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gedrukt"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el formulario"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "formulier"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "escrito"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "geschreven"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la impresora"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "printer"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "rellenar"
+     ],
+     "purple": [
+      "formulier"
+     ]
+    },
+    {
+     "blue": [
+      "impreso",
+      "hojas impresas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "he imprimido",
+      "impreso",
+      "un libro impreso"
+     ]
+    },
+    {
+     "blue": [
+      "impreso",
+      "impresión",
+      "la impresión"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1032",
+  "level": "B1",
+  "es": "el oído",
+  "type": "POLY",
+  "translation": "Oor (binnenste deel) • Gehoor",
+  "forms": [
+   "oído",
+   "oídos"
+  ],
+  "explanation": [
+   "Kern: oído is het binnenste deel van het oor, dat hoort en pijn kan doen, en ook het gehoor.",
+   "Bij oorpijn zeg je me duele el oído. Een goed gehoor is buen oído.",
+   "Al oído betekent “in het oor”: hablar al oído – in het oor fluisteren."
+  ],
+  "examples": [
+   {
+    "es": "Al niño le duele el oído.",
+    "lv": "Het kind heeft oorpijn."
+   },
+   {
+    "es": "Mi abuelo ha perdido el oído.",
+    "lv": "Mijn opa is zijn gehoor kwijt."
+   },
+   {
+    "es": "Me lo dijo al oído.",
+    "lv": "Ze zei het in mijn oor."
+   },
+   {
+    "es": "Los perros tienen muy buen oído.",
+    "lv": "Honden hebben een heel goed gehoor."
+   },
+   {
+    "es": "Tengo agua en los oídos.",
+    "lv": "Ik heb water in mijn oren."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la oreja",
+    "meaning": "oor (buitenste deel)",
+    "example": "El conejo tiene las orejas largas. – Het konijn heeft lange oren."
+   },
+   {
+    "word": "oír",
+    "meaning": "horen",
+    "example": "No oigo nada. – Ik hoor niets."
+   },
+   {
+    "word": "la vista",
+    "meaning": "zicht; uitzicht",
+    "example": "Tengo mala vista. – Mijn zicht is slecht."
+   }
+  ],
+  "tip": [
+   "Doet oído pijn of zit er iets in, dan is het een oor. Is het goed, slecht of verloren, dan is het het gehoor.",
+   "In de muziek betekent tocar de oído op het gehoor spelen, zonder noten."
+  ],
+  "important": [
+   "Het oor dat je ziet en waar een oorbel aan hangt, is la oreja. El oído zit vanbinnen.",
+   "Oído is ook het voltooid deelwoord van het werkwoord oír: he oído – ik heb gehoord."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "oído"
+     ],
+     "purple": [
+      "oor",
+      "gehoor"
+     ]
+    },
+    {
+     "blue": [
+      "me duele el oído",
+      "buen oído"
+     ],
+     "purple": [
+      "oorpijn",
+      "gehoor"
+     ]
+    },
+    {
+     "blue": [
+      "Al oído",
+      "hablar al oído"
+     ],
+     "purple": [
+      "oor"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "oído"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "oorpijn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "oído"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gehoor"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "oído"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "oor"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "oído"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gehoor"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "oídos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "oren"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la oreja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "oor"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "oír"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "horen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la vista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "zicht",
+       "uitzicht"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "oído"
+     ],
+     "purple": [
+      "oor",
+      "gehoor"
+     ]
+    },
+    {
+     "blue": [
+      "tocar de oído"
+     ],
+     "purple": [
+      "gehoor"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la oreja",
+      "El oído"
+     ]
+    },
+    {
+     "blue": [
+      "Oído",
+      "oír",
+      "he oído"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1047",
+  "level": "B1",
+  "es": "la articulación",
+  "type": "POLY",
+  "translation": "Gewricht • Articulatie",
+  "forms": [
+   "articulación",
+   "articulaciones"
+  ],
+  "explanation": [
+   "Kern: articulación is een gewricht in het lichaam, bijvoorbeeld de knie, en ook articulatie – hoe je klanken vormt.",
+   "Gewrichten staan vaak in het meervoud: dolor de articulaciones – gewrichtspijn.",
+   "In het meervoud verdwijnt het accentteken: la articulación, las articulaciones."
+  ],
+  "examples": [
+   {
+    "es": "La rodilla es una articulación grande.",
+    "lv": "De knie is een groot gewricht."
+   },
+   {
+    "es": "El actor trabaja su articulación.",
+    "lv": "De acteur werkt aan zijn articulatie."
+   },
+   {
+    "es": "Cuando llueve, me duelen las articulaciones.",
+    "lv": "Als het regent, doen mijn gewrichten pijn."
+   },
+   {
+    "es": "Nadar es bueno para las articulaciones.",
+    "lv": "Zwemmen is goed voor de gewrichten."
+   },
+   {
+    "es": "La articulación de la erre es difícil.",
+    "lv": "De articulatie van de “r” is moeilijk."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el hueso",
+    "meaning": "bot",
+    "example": "Se ha roto un hueso. – Hij heeft een bot gebroken."
+   },
+   {
+    "word": "la pronunciación",
+    "meaning": "uitspraak",
+    "example": "Tu pronunciación es muy buena. – Je uitspraak is heel goed."
+   },
+   {
+    "word": "el músculo",
+    "meaning": "spier",
+    "example": "Este músculo está cansado. – Deze spier is moe."
+   }
+  ],
+  "tip": [
+   "Dokter, sport, pijn: gewricht; spreken, klanken, theater: articulatie.",
+   "Het idee is hetzelfde: articular betekent verbinden. Een gewricht verbindt botten, articulatie verbindt klanken."
+  ],
+  "important": [
+   "Hoe iemand een vreemde taal uitspreekt, heet in het dagelijks leven la pronunciación, niet la articulación.",
+   "Een krantenartikel is el artículo, dat is niet la articulación."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "articulación"
+     ],
+     "purple": [
+      "gewricht",
+      "articulatie"
+     ]
+    },
+    {
+     "blue": [
+      "dolor de articulaciones"
+     ],
+     "purple": [
+      "Gewrichten",
+      "gewrichtspijn"
+     ]
+    },
+    {
+     "blue": [
+      "la articulación",
+      "las articulaciones"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "articulación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gewricht"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "articulación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "articulatie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "articulaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gewrichten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "articulaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gewrichten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "articulación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "articulatie"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el hueso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bot"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pronunciación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uitspraak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el músculo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "spier"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "gewricht",
+      "articulatie"
+     ]
+    },
+    {
+     "blue": [
+      "articular"
+     ],
+     "purple": [
+      "gewricht",
+      "articulatie"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la pronunciación",
+      "la articulación"
+     ]
+    },
+    {
+     "blue": [
+      "el artículo",
+      "la articulación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1050",
+  "level": "B1",
+  "es": "el cuadro",
+  "type": "POLY",
+  "translation": "Schilderij • Ruit (in stof) • Tabel • Frame",
+  "forms": [
+   "cuadro",
+   "cuadros"
+  ],
+  "explanation": [
+   "Kern: cuadro is een schilderij aan de muur, maar ook een ruit in een stof en een tabel in een boek.",
+   "Geruit is de cuadros of a cuadros: una falda de cuadros – een geruite rok.",
+   "Ook het frame van een fiets is el cuadro: el cuadro de la bicicleta."
+  ],
+  "examples": [
+   {
+    "es": "Este cuadro es de Goya.",
+    "lv": "Dit schilderij is van Goya."
+   },
+   {
+    "es": "Lleva una camisa de cuadros grandes.",
+    "lv": "Hij draagt een overhemd met grote ruiten."
+   },
+   {
+    "es": "Mira el cuadro de la página diez.",
+    "lv": "Bekijk de tabel op bladzijde tien."
+   },
+   {
+    "es": "El cuadro de mi bici es de aluminio.",
+    "lv": "Het frame van mijn fiets is van aluminium."
+   },
+   {
+    "es": "En el pasillo hay tres cuadros.",
+    "lv": "Er hangen drie schilderijen in de gang."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el marco",
+    "meaning": "lijst (van een schilderij); kozijn",
+    "example": "El marco es de madera. – De lijst is van hout."
+   },
+   {
+    "word": "la pintura",
+    "meaning": "schilderkunst; verf; schilderij",
+    "example": "La pintura todavía está fresca. – De verf is nog nat."
+   },
+   {
+    "word": "el cuadrado",
+    "meaning": "vierkant",
+    "example": "Dibuja un cuadrado. – Teken een vierkant."
+   }
+  ],
+  "tip": [
+   "Muur of museum: schilderij; kleding: ruit; een boek met gegevens: tabel; een fiets: frame.",
+   "Alle betekenissen hebben een vierhoekige vorm gemeen: zo kun je ze onthouden."
+  ],
+  "important": [
+   "De lijst van een schilderij is el marco. El cuadro is het schilderij zelf.",
+   "In de meetkunde is een vierkant el cuadrado, niet el cuadro."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cuadro"
+     ],
+     "purple": [
+      "schilderij",
+      "ruit",
+      "tabel"
+     ]
+    },
+    {
+     "blue": [
+      "de cuadros",
+      "a cuadros",
+      "una falda de cuadros"
+     ],
+     "purple": [
+      "Geruit",
+      "geruite"
+     ]
+    },
+    {
+     "blue": [
+      "el cuadro",
+      "el cuadro de la bicicleta"
+     ],
+     "purple": [
+      "frame"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cuadro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "schilderij"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuadros"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ruiten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuadro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tabel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuadro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "frame"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuadros"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "schilderijen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el marco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lijst",
+       "kozijn"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pintura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "schilderkunst",
+       "verf",
+       "schilderij"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cuadrado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vierkant"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "schilderij",
+      "ruit",
+      "tabel",
+      "frame"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "el marco",
+      "El cuadro"
+     ],
+     "purple": [
+      "schilderij"
+     ]
+    },
+    {
+     "blue": [
+      "el cuadrado",
+      "el cuadro"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1058",
+  "level": "B1",
+  "es": "la generación",
+  "type": "POLY",
+  "translation": "Generatie • Opwekking (van energie), schepping (van banen)",
+  "forms": [
+   "generación",
+   "generaciones"
+  ],
+  "explanation": [
+   "Kern: generación is een generatie – mensen van ongeveer dezelfde leeftijd, en ook de opwekking of schepping van iets.",
+   "Voor mensen zeg je mi generación – mijn generatie, la nueva generación – de nieuwe generatie.",
+   "Met de en een stof of zaak is het opwekking: la generación de energía – energieopwekking."
+  ],
+  "examples": [
+   {
+    "es": "Mi generación creció sin internet.",
+    "lv": "Mijn generatie is zonder internet opgegroeid."
+   },
+   {
+    "es": "La generación de electricidad es cara.",
+    "lv": "De opwekking van elektriciteit is duur."
+   },
+   {
+    "es": "En esta casa viven tres generaciones.",
+    "lv": "In dit huis wonen drie generaties."
+   },
+   {
+    "es": "El plan busca la generación de empleo.",
+    "lv": "Het plan is gericht op de schepping van banen."
+   },
+   {
+    "es": "Es un móvil de última generación.",
+    "lv": "Het is een mobiel van de nieuwste generatie."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la edad",
+    "meaning": "leeftijd",
+    "example": "Tenemos la misma edad. – We hebben dezelfde leeftijd."
+   },
+   {
+    "word": "la producción",
+    "meaning": "productie",
+    "example": "La producción de vino ha subido. – De wijnproductie is gestegen."
+   },
+   {
+    "word": "los padres",
+    "meaning": "ouders",
+    "example": "Mis padres viven cerca. – Mijn ouders wonen in de buurt."
+   }
+  ],
+  "tip": [
+   "Gaat het over mensen of apparaten, dan is het een generatie; gaat het over energie of banen, dan is het opwekking of schepping.",
+   "Het werkwoord is generar – opwekken, scheppen: generar energía, generar empleo."
+  ],
+  "important": [
+   "Het maken van goederen in een fabriek is la producción of la fabricación, niet la generación.",
+   "In het meervoud is er geen accentteken: generaciones."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "generación"
+     ],
+     "purple": [
+      "generatie",
+      "opwekking",
+      "schepping"
+     ]
+    },
+    {
+     "blue": [
+      "mi generación",
+      "la nueva generación"
+     ],
+     "purple": [
+      "generatie"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "la generación de energía"
+     ],
+     "purple": [
+      "opwekking",
+      "energieopwekking"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "generación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "generatie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "generación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "opwekking"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "generaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "generaties"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "generación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "schepping"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "generación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "generatie"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la edad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "leeftijd"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la producción"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "productie"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "los padres"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ouders"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "generatie",
+      "opwekking",
+      "schepping"
+     ]
+    },
+    {
+     "blue": [
+      "generar",
+      "generar energía",
+      "generar empleo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la producción",
+      "la fabricación",
+      "la generación"
+     ]
+    },
+    {
+     "blue": [
+      "generaciones"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1060",
+  "level": "B1",
+  "es": "el genio",
+  "type": "POLY",
+  "translation": "Genie • Karakter (temperament) • Geest (in sprookjes)",
+  "forms": [
+   "genio"
+  ],
+  "explanation": [
+   "Kern: genio is een genie, maar met tener is het iemands karakter, vaak fel of opvliegend.",
+   "Tener mal genio betekent dat iemand een lastig karakter heeft en snel boos wordt.",
+   "In sprookjes is el genio de geest die in de lamp woont."
+  ],
+  "examples": [
+   {
+    "es": "Einstein fue un genio.",
+    "lv": "Einstein was een genie."
+   },
+   {
+    "es": "Mi jefa tiene mal genio.",
+    "lv": "Mijn bazin heeft een lastig karakter."
+   },
+   {
+    "es": "El genio sale de la lámpara.",
+    "lv": "De geest komt uit de lamp."
+   },
+   {
+    "es": "Tu hermana es un genio de la música.",
+    "lv": "Je zus is een muzikaal genie."
+   },
+   {
+    "es": "Su abuelo tenía mucho genio.",
+    "lv": "Haar opa had een fel karakter."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el carácter",
+    "meaning": "karakter",
+    "example": "Tiene un carácter alegre. – Ze heeft een vrolijk karakter."
+   },
+   {
+    "word": "el humor",
+    "meaning": "humeur; humor",
+    "example": "Hoy estoy de buen humor. – Vandaag heb ik een goed humeur."
+   },
+   {
+    "word": "el fantasma",
+    "meaning": "spook",
+    "example": "En el castillo vive un fantasma. – In het kasteel woont een spook."
+   }
+  ],
+  "tip": [
+   "Na ser un is het een genie, na tener iemands karakter, naast het woord lámpara een geest.",
+   "Tiene mucho genio is geen compliment voor iemands intelligentie: je zegt het over iemand met een fel karakter."
+  ],
+  "important": [
+   "Ook over een vrouw zeg je es un genio: het woord blijft mannelijk.",
+   "De geest van een dode, een spook, is el fantasma, niet el genio."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "genio",
+      "tener"
+     ],
+     "purple": [
+      "genie",
+      "karakter"
+     ]
+    },
+    {
+     "blue": [
+      "Tener mal genio"
+     ],
+     "purple": [
+      "karakter"
+     ]
+    },
+    {
+     "blue": [
+      "el genio"
+     ],
+     "purple": [
+      "geest"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "genio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "genie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "genio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "karakter"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "genio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "geest"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "genio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "genie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "genio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "karakter"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el carácter"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "karakter"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el humor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "humeur",
+       "humor"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el fantasma"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "spook"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ser un",
+      "tener",
+      "lámpara"
+     ],
+     "purple": [
+      "genie",
+      "karakter",
+      "geest"
+     ]
+    },
+    {
+     "blue": [
+      "Tiene mucho genio"
+     ],
+     "purple": [
+      "karakter"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "es un genio"
+     ]
+    },
+    {
+     "blue": [
+      "el fantasma",
+      "el genio"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1062",
+  "level": "B1",
+  "es": "el género",
+  "type": "POLY",
+  "translation": "Genre • Geslacht (in de grammatica) • Soort • Koopwaar",
+  "forms": [
+   "género"
+  ],
+  "explanation": [
+   "Kern: género is een soort of groep: in de kunst een genre, in de grammatica het geslacht.",
+   "In een winkel is el género de koopwaar: género fresco – verse waar.",
+   "In het algemeen betekent todo género de “allerlei soorten”: todo género de problemas."
+  ],
+  "examples": [
+   {
+    "es": "¿Qué género de cine te gusta?",
+    "lv": "Van welk filmgenre hou je?"
+   },
+   {
+    "es": "En español el sol es de género masculino.",
+    "lv": "In het Spaans is de zon mannelijk van geslacht."
+   },
+   {
+    "es": "El pescadero recibe el género por la mañana.",
+    "lv": "De visboer krijgt zijn waar ’s ochtends binnen."
+   },
+   {
+    "es": "Aquí venden todo género de plantas.",
+    "lv": "Hier verkopen ze allerlei soorten planten."
+   },
+   {
+    "es": "La novela negra es un género popular.",
+    "lv": "De misdaadroman is een populair genre."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el tipo",
+    "meaning": "soort; type",
+    "example": "¿Qué tipo de pan quieres? – Wat voor soort brood wil je?"
+   },
+   {
+    "word": "el sexo",
+    "meaning": "geslacht (van een mens of dier)",
+    "example": "¿Sabéis ya el sexo del bebé? – Weten jullie al het geslacht van de baby?"
+   },
+   {
+    "word": "la mercancía",
+    "meaning": "goederen; koopwaar",
+    "example": "El barco lleva mercancía. – Het schip vervoert goederen."
+   }
+  ],
+  "tip": [
+   "Film, boek, muziek: genre; grammatica: geslacht; markt of winkel: koopwaar.",
+   "Todo género de kun je vervangen door todo tipo de: allebei betekenen ze “allerlei soorten”."
+  ],
+  "important": [
+   "Verwar el género niet met el genio: el genio is een genie of iemands karakter.",
+   "Vergeet het accentteken niet: género. Het woord genero zonder accentteken is een vorm van het werkwoord generar – ik wek op."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "género"
+     ],
+     "purple": [
+      "soort",
+      "genre",
+      "geslacht"
+     ]
+    },
+    {
+     "blue": [
+      "el género",
+      "género fresco"
+     ],
+     "purple": [
+      "koopwaar",
+      "waar"
+     ]
+    },
+    {
+     "blue": [
+      "todo género de",
+      "todo género de problemas"
+     ],
+     "purple": [
+      "soorten"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "género"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "filmgenre"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "género"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "geslacht"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "género"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "waar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "género"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "soorten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "género"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "genre"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el tipo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "soort",
+       "type"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el sexo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "geslacht"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la mercancía"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "goederen",
+       "koopwaar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "genre",
+      "geslacht",
+      "koopwaar"
+     ]
+    },
+    {
+     "blue": [
+      "Todo género de",
+      "todo tipo de"
+     ],
+     "purple": [
+      "soorten"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el género",
+      "el genio"
+     ]
+    },
+    {
+     "blue": [
+      "género",
+      "genero",
+      "generar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1072",
+  "level": "B1",
+  "es": "la justicia",
+  "type": "POLY",
+  "translation": "Gerechtigheid • Justitie",
+  "forms": [
+   "justicia"
+  ],
+  "explanation": [
+   "Kern: justicia is gerechtigheid en ook justitie – de instanties die volgens de wet beslissen.",
+   "Gerechtigheid eisen of zoeken is pedir justicia. Naar justitie stappen is acudir a la justicia.",
+   "Je gebruikt het woord meestal in het enkelvoud: la justicia."
+  ],
+  "examples": [
+   {
+    "es": "La gente pide justicia.",
+    "lv": "De mensen eisen gerechtigheid."
+   },
+   {
+    "es": "El caso está en manos de la justicia.",
+    "lv": "De zaak is in handen van justitie."
+   },
+   {
+    "es": "Sin justicia no hay paz.",
+    "lv": "Zonder gerechtigheid is er geen vrede."
+   },
+   {
+    "es": "Decidieron acudir a la justicia.",
+    "lv": "Ze besloten naar justitie te stappen."
+   },
+   {
+    "es": "La justicia es lenta en este país.",
+    "lv": "Justitie werkt in dit land langzaam."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "justo",
+    "meaning": "rechtvaardig; eerlijk",
+    "example": "Es un precio justo. – Het is een eerlijke prijs."
+   },
+   {
+    "word": "el juez",
+    "meaning": "rechter",
+    "example": "El juez hace una pregunta. – De rechter stelt een vraag."
+   },
+   {
+    "word": "el juicio",
+    "meaning": "rechtszaak",
+    "example": "El juicio empieza el lunes. – De rechtszaak begint maandag."
+   }
+  ],
+  "tip": [
+   "Is justicia een idee of waarde, dan is het gerechtigheid. Beslist, onderzoekt of talmt ze, dan is het justitie.",
+   "Het tegenovergestelde is la injusticia – onrecht."
+  ],
+  "important": [
+   "Een gerechtsgebouw of een bepaalde rechtbank is el tribunal of el juzgado, niet la justicia.",
+   "“Dat is rechtvaardig” is es justo, niet “es justicia”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "justicia"
+     ],
+     "purple": [
+      "gerechtigheid",
+      "justitie"
+     ]
+    },
+    {
+     "blue": [
+      "pedir justicia",
+      "acudir a la justicia"
+     ],
+     "purple": [
+      "Gerechtigheid",
+      "justitie"
+     ]
+    },
+    {
+     "blue": [
+      "la justicia"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "justicia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gerechtigheid"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "justicia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "justitie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "justicia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gerechtigheid"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "justicia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "justitie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "justicia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Justitie"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "justo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rechtvaardig",
+       "eerlijk"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el juez"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rechter"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el juicio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rechtszaak"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "justicia"
+     ],
+     "purple": [
+      "gerechtigheid",
+      "justitie"
+     ]
+    },
+    {
+     "blue": [
+      "la injusticia"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el tribunal",
+      "el juzgado",
+      "la justicia"
+     ]
+    },
+    {
+     "blue": [
+      "es justo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1078",
+  "level": "B1",
+  "es": "el rumor",
+  "type": "POLY",
+  "translation": "Gerucht • Geruis",
+  "forms": [
+   "rumor",
+   "rumores"
+  ],
+  "explanation": [
+   "Kern: rumor is een gerucht dat mensen doorvertellen, en ook een zacht, gelijkmatig geluid – geruis.",
+   "Bij een gerucht zeg je corre el rumor de que – het gerucht gaat dat.",
+   "Waar het geruis vandaan komt, zeg je met de: el rumor del mar – het geruis van de zee."
+  ],
+  "examples": [
+   {
+    "es": "Es solo un rumor, no te lo creas.",
+    "lv": "Het is maar een gerucht, geloof het niet."
+   },
+   {
+    "es": "Desde la cama oigo el rumor del mar.",
+    "lv": "Vanuit mijn bed hoor ik het geruis van de zee."
+   },
+   {
+    "es": "Corren rumores sobre su boda.",
+    "lv": "Er gaan geruchten over hun bruiloft."
+   },
+   {
+    "es": "El rumor de los árboles me relaja.",
+    "lv": "Het geruis van de bomen maakt me rustig."
+   },
+   {
+    "es": "¿Quién empezó ese rumor?",
+    "lv": "Wie heeft dat gerucht verspreid?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el ruido",
+    "meaning": "lawaai; geluid",
+    "example": "Los vecinos hacen mucho ruido. – De buren maken veel lawaai."
+   },
+   {
+    "word": "la noticia",
+    "meaning": "nieuws; bericht",
+    "example": "Es una buena noticia. – Dat is goed nieuws."
+   },
+   {
+    "word": "el cotilleo",
+    "meaning": "roddel",
+    "example": "No me gustan los cotilleos. – Ik hou niet van roddels."
+   }
+  ],
+  "tip": [
+   "Gaat het over mensen en nieuws, dan is het een gerucht; gaat het over de zee, de wind of het bos, dan is het geruis.",
+   "Het idee is hetzelfde: een zacht geluid dat zich overal verspreidt."
+  ],
+  "important": [
+   "Je kunt het woord tellen, net als in het Nederlands: un rumor is één gerucht.",
+   "Hard lawaai is el ruido. El rumor is zacht."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "rumor"
+     ],
+     "purple": [
+      "gerucht",
+      "geruis"
+     ]
+    },
+    {
+     "blue": [
+      "corre el rumor de que"
+     ],
+     "purple": [
+      "gerucht"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "el rumor del mar"
+     ],
+     "purple": [
+      "geruis"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "rumor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gerucht"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rumor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "geruis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rumores"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "geruchten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rumor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "geruis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rumor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gerucht"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el ruido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lawaai",
+       "geluid"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la noticia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nieuws",
+       "bericht"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cotilleo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "roddel"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "gerucht",
+      "geruis"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "un rumor"
+     ],
+     "purple": [
+      "gerucht"
+     ]
+    },
+    {
+     "blue": [
+      "el ruido",
+      "El rumor"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1082",
+  "level": "B1",
+  "es": "el canto",
+  "type": "POLY",
+  "translation": "Zang • Kant (rand)",
+  "forms": [
+   "canto"
+  ],
+  "explanation": [
+   "Kern: canto is de zang van een mens of vogel en ook de kant of rand van een ding.",
+   "Zang kun je leren: clases de canto. Het gezang van vogels is el canto de los pájaros.",
+   "Een tafel, munt of boek heeft een kant: el canto de la mesa."
+  ],
+  "examples": [
+   {
+    "es": "Mi hija va a clases de canto.",
+    "lv": "Mijn dochter gaat naar zangles."
+   },
+   {
+    "es": "Me di un golpe con el canto de la mesa.",
+    "lv": "Ik heb me aan de rand van de tafel gestoten."
+   },
+   {
+    "es": "Me despierta el canto de los pájaros.",
+    "lv": "Ik word wakker van het gezang van de vogels."
+   },
+   {
+    "es": "La moneda está de canto.",
+    "lv": "De munt staat op zijn kant."
+   },
+   {
+    "es": "El canto es su gran pasión.",
+    "lv": "Zang is haar grote passie."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la canción",
+    "meaning": "lied; liedje",
+    "example": "Esa canción dura tres minutos. – Dat liedje duurt drie minuten."
+   },
+   {
+    "word": "el borde",
+    "meaning": "rand",
+    "example": "No te sientes en el borde. – Ga niet op de rand zitten."
+   },
+   {
+    "word": "la esquina",
+    "meaning": "hoek (aan de buitenkant)",
+    "example": "La farmacia está en la esquina. – De apotheek is op de hoek."
+   }
+  ],
+  "tip": [
+   "Stem, les, vogels: zang; tafel, munt, boek: kant.",
+   "De canto betekent “op zijn kant”, dus niet plat: poner el libro de canto."
+  ],
+  "important": [
+   "Eén liedje op de radio is la canción, niet el canto.",
+   "Canto is ook een vorm van het werkwoord cantar: yo canto – ik zing."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "canto"
+     ],
+     "purple": [
+      "zang",
+      "kant",
+      "rand"
+     ]
+    },
+    {
+     "blue": [
+      "clases de canto",
+      "el canto de los pájaros"
+     ],
+     "purple": [
+      "Zang",
+      "gezang"
+     ]
+    },
+    {
+     "blue": [
+      "el canto de la mesa"
+     ],
+     "purple": [
+      "kant"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "canto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zangles"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "canto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rand"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "canto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gezang"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "canto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kant"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "canto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Zang"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la canción"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lied",
+       "liedje"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el borde"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rand"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la esquina"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hoek"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "zang",
+      "kant"
+     ]
+    },
+    {
+     "blue": [
+      "De canto",
+      "poner el libro de canto"
+     ],
+     "purple": [
+      "kant"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la canción",
+      "el canto"
+     ]
+    },
+    {
+     "blue": [
+      "Canto",
+      "cantar",
+      "yo canto"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1083",
+  "level": "B1",
+  "es": "suceder",
+  "type": "POLY",
+  "translation": "Gebeuren • Opvolgen",
+  "forms": [
+   "suceder",
+   "sucede",
+   "sucedió",
+   "sucedido"
+  ],
+  "explanation": [
+   "Kern: suceder betekent gebeuren, maar met a en een persoon iemand opvolgen in een functie of op de troon.",
+   "Als er iets gebeurt, gebruik je alleen de derde persoon: sucede, sucedió, ha sucedido.",
+   "Suceder a alguien betekent bij een functie de volgende zijn: El hijo sucede al rey."
+  ],
+  "examples": [
+   {
+    "es": "El accidente sucedió de noche.",
+    "lv": "Het ongeluk gebeurde ’s nachts."
+   },
+   {
+    "es": "La princesa sucederá a su padre.",
+    "lv": "De prinses zal haar vader opvolgen."
+   },
+   {
+    "es": "¿Qué sucede aquí?",
+    "lv": "Wat gebeurt hier?"
+   },
+   {
+    "es": "Nunca me había sucedido algo así.",
+    "lv": "Zoiets was me nog nooit gebeurd."
+   },
+   {
+    "es": "¿Quién va a suceder al director?",
+    "lv": "Wie gaat de directeur opvolgen?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "pasar",
+    "meaning": "gebeuren; voorbijgaan",
+    "example": "¿Qué te pasa? – Wat is er met je?"
+   },
+   {
+    "word": "ocurrir",
+    "meaning": "gebeuren",
+    "example": "Ocurrió hace dos años. – Het gebeurde twee jaar geleden."
+   },
+   {
+    "word": "seguir",
+    "meaning": "volgen; doorgaan",
+    "example": "El perro me sigue. – De hond volgt me."
+   }
+  ],
+  "tip": [
+   "Is het onderwerp een gebeurtenis, dan is het gebeuren. Is het onderwerp een persoon en gaat het over een functie, dan is het opvolgen.",
+   "Een opvolger in een functie is el sucesor, een gebeurtenis is el suceso."
+  ],
+  "important": [
+   "In de spreektaal zeg je vaker pasar: ¿Qué pasa? Suceder klinkt iets formeler.",
+   "Suceso is geen succes: succes is el éxito."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "suceder",
+      "a"
+     ],
+     "purple": [
+      "gebeuren",
+      "opvolgen"
+     ]
+    },
+    {
+     "blue": [
+      "sucede",
+      "sucedió",
+      "ha sucedido"
+     ],
+     "purple": [
+      "gebeurt"
+     ]
+    },
+    {
+     "blue": [
+      "Suceder a alguien",
+      "El hijo sucede al rey."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sucedió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gebeurde"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sucederá"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "opvolgen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sucede"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gebeurt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sucedido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gebeurd"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suceder"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "opvolgen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "pasar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gebeuren",
+       "voorbijgaan"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ocurrir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gebeuren"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "seguir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "volgen",
+       "doorgaan"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "gebeuren",
+      "opvolgen"
+     ]
+    },
+    {
+     "blue": [
+      "el sucesor",
+      "el suceso"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pasar",
+      "¿Qué pasa?",
+      "Suceder"
+     ]
+    },
+    {
+     "blue": [
+      "Suceso",
+      "el éxito"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1087",
+  "level": "B1",
+  "es": "la velocidad",
+  "type": "POLY",
+  "translation": "Snelheid • Versnelling",
+  "forms": [
+   "velocidad",
+   "velocidades"
+  ],
+  "explanation": [
+   "Kern: velocidad is snelheid en bij een auto of fiets ook een versnelling.",
+   "De snelheid geef je aan met een getal: a una velocidad de cien kilómetros por hora.",
+   "Versnellingen tel je, of je schakelt ernaar: una bici de seis velocidades, cambiar de velocidad."
+  ],
+  "examples": [
+   {
+    "es": "El tren va a gran velocidad.",
+    "lv": "De trein rijdt met hoge snelheid."
+   },
+   {
+    "es": "Mi bicicleta tiene siete velocidades.",
+    "lv": "Mijn fiets heeft zeven versnellingen."
+   },
+   {
+    "es": "Reduce la velocidad, hay una escuela.",
+    "lv": "Verlaag je snelheid, er is daar een school."
+   },
+   {
+    "es": "En la subida cambia de velocidad.",
+    "lv": "Schakel op de helling naar een andere versnelling."
+   },
+   {
+    "es": "Le pusieron una multa por exceso de velocidad.",
+    "lv": "Hij kreeg een boete voor te hoge snelheid."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la marcha",
+    "meaning": "versnelling; mars",
+    "example": "Mete la segunda marcha. – Zet hem in de tweede versnelling."
+   },
+   {
+    "word": "rápido",
+    "meaning": "snel",
+    "example": "Hablas muy rápido. – Je praat heel snel."
+   },
+   {
+    "word": "la prisa",
+    "meaning": "haast",
+    "example": "Tengo prisa. – Ik heb haast."
+   }
+  ],
+  "tip": [
+   "Worden velocidades geteld en gaat het over een fiets of auto, dan zijn het versnellingen.",
+   "De woorden límite, exceso en kilómetros por hora wijzen op snelheid."
+  ],
+  "important": [
+   "De versnelling van een auto heet vaker la marcha: meter la primera marcha.",
+   "“Ik heb haast” zeg je niet met velocidad: zeg tengo prisa."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "velocidad"
+     ],
+     "purple": [
+      "snelheid",
+      "versnelling"
+     ]
+    },
+    {
+     "blue": [
+      "a una velocidad de cien kilómetros por hora"
+     ],
+     "purple": [
+      "snelheid"
+     ]
+    },
+    {
+     "blue": [
+      "una bici de seis velocidades",
+      "cambiar de velocidad"
+     ],
+     "purple": [
+      "Versnellingen"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "velocidad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "snelheid"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velocidades"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "versnellingen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velocidad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "snelheid"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velocidad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "versnelling"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velocidad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "snelheid"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la marcha"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "versnelling",
+       "mars"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "rápido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "snel"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la prisa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "haast"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "velocidades"
+     ],
+     "purple": [
+      "versnellingen"
+     ]
+    },
+    {
+     "blue": [
+      "límite",
+      "exceso",
+      "kilómetros por hora"
+     ],
+     "purple": [
+      "snelheid"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la marcha",
+      "meter la primera marcha"
+     ],
+     "purple": [
+      "versnelling"
+     ]
+    },
+    {
+     "blue": [
+      "velocidad",
+      "tengo prisa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1107",
+  "level": "B1",
+  "es": "la conciencia",
+  "type": "POLY",
+  "translation": "Geweten • Besef (bewustzijn)",
+  "forms": [
+   "conciencia"
+  ],
+  "explanation": [
+   "Kern: conciencia is het geweten dat zegt wat goed en slecht is, en ook het besef dat iets belangrijk of waar is.",
+   "Een zuiver geweten is la conciencia tranquila, gewetenswroeging is cargo de conciencia.",
+   "Tomar conciencia de algo betekent je van iets bewust worden."
+  ],
+  "examples": [
+   {
+    "es": "Tengo la conciencia tranquila.",
+    "lv": "Ik heb een zuiver geweten."
+   },
+   {
+    "es": "Los jóvenes tienen más conciencia ecológica.",
+    "lv": "Jongeren hebben een groter milieubesef."
+   },
+   {
+    "es": "Me remuerde la conciencia.",
+    "lv": "Mijn geweten knaagt."
+   },
+   {
+    "es": "Hay que tomar conciencia del problema.",
+    "lv": "We moeten ons bewust worden van het probleem."
+   },
+   {
+    "es": "Devolvió el dinero por mala conciencia.",
+    "lv": "Ze gaf het geld terug uit een slecht geweten."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "consciente",
+    "meaning": "bij bewustzijn; bewust",
+    "example": "El herido está consciente. – De gewonde is bij bewustzijn."
+   },
+   {
+    "word": "el conocimiento",
+    "meaning": "kennis; bewustzijn",
+    "example": "Perdió el conocimiento. – Hij verloor het bewustzijn."
+   },
+   {
+    "word": "la culpa",
+    "meaning": "schuld",
+    "example": "No es culpa tuya. – Het is niet jouw schuld."
+   }
+  ],
+  "tip": [
+   "De woorden tranquila, mala en remorder wijzen op het geweten, tomar en de op besef.",
+   "A conciencia betekent “zorgvuldig, grondig”: limpiar a conciencia."
+  ],
+  "important": [
+   "Schrijf conciencia zonder s na de n, maar consciente met een s.",
+   "“Het bewustzijn verliezen” is meestal perder el conocimiento of perder la consciencia."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "conciencia"
+     ],
+     "purple": [
+      "geweten",
+      "besef"
+     ]
+    },
+    {
+     "blue": [
+      "la conciencia tranquila",
+      "cargo de conciencia"
+     ],
+     "purple": [
+      "geweten",
+      "gewetenswroeging"
+     ]
+    },
+    {
+     "blue": [
+      "Tomar conciencia de algo"
+     ],
+     "purple": [
+      "bewust"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "conciencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "geweten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conciencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "milieubesef"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conciencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "geweten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conciencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bewust"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conciencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "geweten"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "consciente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bij bewustzijn",
+       "bewust"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el conocimiento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kennis",
+       "bewustzijn"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la culpa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "schuld"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tranquila",
+      "mala",
+      "remorder",
+      "tomar",
+      "de"
+     ],
+     "purple": [
+      "geweten",
+      "besef"
+     ]
+    },
+    {
+     "blue": [
+      "A conciencia",
+      "limpiar a conciencia"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "conciencia",
+      "s",
+      "n",
+      "consciente"
+     ]
+    },
+    {
+     "blue": [
+      "perder el conocimiento",
+      "perder la consciencia"
+     ]
+    }
+   ]
+  }
+ }
+]

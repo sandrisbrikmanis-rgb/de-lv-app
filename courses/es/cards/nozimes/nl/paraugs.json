@@ -1,0 +1,2297 @@
+[
+ {
+  "id": "a1:109",
+  "level": "A1",
+  "es": "la carta",
+  "type": "POLY",
+  "translation": "Brief • Menukaart • Speelkaart",
+  "forms": [
+   "carta",
+   "cartas"
+  ],
+  "explanation": [
+   "Kern: carta is een brief die je met de post verstuurt, maar ook de menukaart in een restaurant en een speelkaart.",
+   "De betekenis begrijp je uit de zin: escribir una carta – een brief schrijven, pedir la carta – om de menukaart vragen, jugar a las cartas – kaarten.",
+   "Het meervoud is voor alle betekenissen hetzelfde: las cartas."
+  ],
+  "examples": [
+   {
+    "es": "He recibido una carta de mi abuela.",
+    "lv": "Ik heb een brief van mijn oma gekregen."
+   },
+   {
+    "es": "¿Nos trae la carta, por favor?",
+    "lv": "Kunt u ons de menukaart brengen, alstublieft?"
+   },
+   {
+    "es": "Por la noche jugamos a las cartas.",
+    "lv": "’s Avonds kaarten we."
+   },
+   {
+    "es": "Tienes que firmar esta carta.",
+    "lv": "Je moet deze brief ondertekenen."
+   },
+   {
+    "es": "En la carta hay mucho pescado.",
+    "lv": "Er staat veel vis op de menukaart."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el mapa",
+    "meaning": "kaart (landkaart, plattegrond)",
+    "example": "El mapa está en el coche. – De kaart ligt in de auto."
+   },
+   {
+    "word": "la tarjeta",
+    "meaning": "kaart (bankpas, wenskaart)",
+    "example": "¿Puedo pagar con tarjeta? – Kan ik met de kaart betalen?"
+   },
+   {
+    "word": "el menú",
+    "meaning": "dagmenu; menukaart",
+    "example": "El menú del día cuesta doce euros. – Het dagmenu kost twaalf euro."
+   }
+  ],
+  "tip": [
+   "Denk in een restaurant aan de menukaart, bij de brievenbus aan een brief en aan de speeltafel aan speelkaarten.",
+   "De uitdrukking a la carta betekent dat je gerechten van de menukaart kiest en niet het dagmenu neemt."
+  ],
+  "important": [
+   "Een carta wijst je niet de weg: een landkaart is el mapa.",
+   "Betalen doe je met la tarjeta, niet met la carta."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "carta"
+     ],
+     "purple": [
+      "brief",
+      "menukaart",
+      "speelkaart"
+     ]
+    },
+    {
+     "blue": [
+      "escribir una carta",
+      "pedir la carta",
+      "jugar a las cartas"
+     ],
+     "purple": [
+      "brief",
+      "menukaart",
+      "kaarten"
+     ]
+    },
+    {
+     "blue": [
+      "las cartas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "brief"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "menukaart"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cartas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kaarten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "brief"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "menukaart"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el mapa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kaart"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la tarjeta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kaart"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el menú"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dagmenu",
+       "menukaart"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "menukaart",
+      "brief",
+      "speelkaarten"
+     ]
+    },
+    {
+     "blue": [
+      "a la carta"
+     ],
+     "purple": [
+      "menukaart"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "carta",
+      "el mapa"
+     ]
+    },
+    {
+     "blue": [
+      "la tarjeta",
+      "la carta"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:194",
+  "level": "A2",
+  "es": "el banco",
+  "type": "POLY",
+  "translation": "Bank (geldinstelling) • Bank (om op te zitten) • School vissen",
+  "forms": [
+   "banco",
+   "bancos"
+  ],
+  "explanation": [
+   "Kern: banco is de bank waar je geld staat, maar in het park is het de bank waar je op zit.",
+   "In zee is un banco de peces een school vissen.",
+   "In alle betekenissen is het woord mannelijk: el banco, los bancos."
+  ],
+  "examples": [
+   {
+    "es": "El banco abre a las nueve.",
+    "lv": "De bank gaat om negen uur open."
+   },
+   {
+    "es": "Nos sentamos en un banco del parque.",
+    "lv": "We gingen op een bank in het park zitten."
+   },
+   {
+    "es": "Mi hermana trabaja en un banco.",
+    "lv": "Mijn zus werkt bij een bank."
+   },
+   {
+    "es": "Este banco está recién pintado.",
+    "lv": "Deze bank is pas geverfd."
+   },
+   {
+    "es": "Los buzos vieron un banco de peces.",
+    "lv": "De duikers zagen een school vissen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la silla",
+    "meaning": "stoel",
+    "example": "La silla es muy cómoda. – De stoel is erg comfortabel."
+   },
+   {
+    "word": "el cajero",
+    "meaning": "geldautomaat",
+    "example": "¿Hay un cajero cerca? – Is er een geldautomaat in de buurt?"
+   },
+   {
+    "word": "la caja",
+    "meaning": "kassa; doos",
+    "example": "Pague en la caja, por favor. – Betaalt u aan de kassa, alstublieft."
+   }
+  ],
+  "tip": [
+   "Let op het werkwoord: sentarse en un banco – op een bank gaan zitten, sacar dinero del banco – geld van de bank halen.",
+   "Staat het woord peces (vissen) erbij, dan is banco altijd een school."
+  ],
+  "important": [
+   "De zin Estoy en el banco kan “ik ben bij de bank” of “ik zit op de bank” betekenen; dat blijkt uit de situatie.",
+   "Een stoel met rugleuning voor één persoon is la silla, niet el banco."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "banco"
+     ],
+     "purple": [
+      "bank"
+     ]
+    },
+    {
+     "blue": [
+      "un banco de peces"
+     ],
+     "purple": [
+      "school vissen"
+     ]
+    },
+    {
+     "blue": [
+      "el banco",
+      "los bancos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bank"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bank"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bank"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bank"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "school vissen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la silla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stoel"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cajero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "geldautomaat"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la caja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kassa",
+       "doos"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sentarse en un banco",
+      "sacar dinero del banco"
+     ],
+     "purple": [
+      "bank"
+     ]
+    },
+    {
+     "blue": [
+      "peces",
+      "banco"
+     ],
+     "purple": [
+      "school"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Estoy en el banco"
+     ],
+     "purple": [
+      "bank"
+     ]
+    },
+    {
+     "blue": [
+      "la silla",
+      "el banco"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:658",
+  "level": "A1",
+  "es": "el tiempo",
+  "type": "POLY",
+  "translation": "Tijd • Weer • Helft (van een wedstrijd)",
+  "forms": [
+   "tiempo"
+  ],
+  "explanation": [
+   "Kern: tiempo is de tijd die voorbijgaat en ook het weer buiten.",
+   "Naar het weer vraag je met ¿Qué tiempo hace? Hoelang iets duurt, vraag je met ¿Cuánto tiempo?",
+   "In de sport is el primer tiempo de eerste helft en el segundo tiempo de tweede helft."
+  ],
+  "examples": [
+   {
+    "es": "No tengo tiempo hoy.",
+    "lv": "Ik heb vandaag geen tijd."
+   },
+   {
+    "es": "Hoy hace buen tiempo.",
+    "lv": "Het is vandaag mooi weer."
+   },
+   {
+    "es": "El tiempo cambia mucho en abril.",
+    "lv": "In april verandert het weer vaak."
+   },
+   {
+    "es": "¿Cuánto tiempo necesitas?",
+    "lv": "Hoeveel tijd heb je nodig?"
+   },
+   {
+    "es": "Marcaron dos goles en el primer tiempo.",
+    "lv": "Ze maakten twee doelpunten in de eerste helft."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la hora",
+    "meaning": "uur; tijd op de klok",
+    "example": "¿Qué hora es? – Hoe laat is het?"
+   },
+   {
+    "word": "la vez",
+    "meaning": "keer",
+    "example": "Lo he leído una vez. – Ik heb het één keer gelezen."
+   },
+   {
+    "word": "el clima",
+    "meaning": "klimaat",
+    "example": "El clima del sur es seco. – Het klimaat in het zuiden is droog."
+   }
+  ],
+  "tip": [
+   "Staat er buen of mal bij, dan gaat het meestal over het weer: hace mal tiempo – het is slecht weer. Maar hace mucho tiempo betekent “lang geleden”.",
+   "Het Nederlands heeft twee woorden waar het Spaans er één heeft: “geen tijd” en “slecht weer” zijn allebei tiempo."
+  ],
+  "important": [
+   "Vraag niet met tiempo hoe laat het is, maar zeg ¿Qué hora es?",
+   "“Drie keer” is tres veces, niet “tres tiempos”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tiempo"
+     ],
+     "purple": [
+      "tijd",
+      "weer"
+     ]
+    },
+    {
+     "blue": [
+      "¿Qué tiempo hace?",
+      "¿Cuánto tiempo?"
+     ],
+     "purple": [
+      "weer"
+     ]
+    },
+    {
+     "blue": [
+      "el primer tiempo",
+      "el segundo tiempo"
+     ],
+     "purple": [
+      "helft"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tijd"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "weer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "weer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tijd"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "helft"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la hora"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uur",
+       "tijd op de klok"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la vez"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "keer"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el clima"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "klimaat"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "buen",
+      "mal",
+      "hace mal tiempo",
+      "hace mucho tiempo"
+     ],
+     "purple": [
+      "weer"
+     ]
+    },
+    {
+     "blue": [
+      "tiempo"
+     ],
+     "purple": [
+      "tijd",
+      "weer"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tiempo",
+      "¿Qué hora es?"
+     ]
+    },
+    {
+     "blue": [
+      "tres veces"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:349",
+  "level": "A1",
+  "es": "la tienda",
+  "type": "POLY",
+  "translation": "Winkel • Tent",
+  "forms": [
+   "tienda",
+   "tiendas"
+  ],
+  "explanation": [
+   "Kern: tienda is meestal een winkel, maar op een trektocht is het een tent.",
+   "Voor de duidelijkheid noem je een tent voluit la tienda de campaña.",
+   "Wat voor winkel het is, geef je aan met de: una tienda de ropa – een kledingwinkel."
+  ],
+  "examples": [
+   {
+    "es": "La tienda cierra a las ocho.",
+    "lv": "De winkel sluit om acht uur."
+   },
+   {
+    "es": "Dormimos en una tienda de campaña.",
+    "lv": "We slapen in een tent."
+   },
+   {
+    "es": "Hay una tienda de zapatos en esta calle.",
+    "lv": "Er is een schoenenwinkel in deze straat."
+   },
+   {
+    "es": "La tienda es para tres personas.",
+    "lv": "De tent is voor drie personen."
+   },
+   {
+    "es": "¿Me ayudas a montar la tienda?",
+    "lv": "Help je me de tent op te zetten?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el supermercado",
+    "meaning": "supermarkt",
+    "example": "Compro la leche en el supermercado. – Ik koop de melk in de supermarkt."
+   },
+   {
+    "word": "el mercado",
+    "meaning": "markt",
+    "example": "El mercado abre los sábados. – De markt is op zaterdag open."
+   },
+   {
+    "word": "el centro comercial",
+    "meaning": "winkelcentrum",
+    "example": "Quedamos en el centro comercial. – We spreken af in het winkelcentrum."
+   }
+  ],
+  "tip": [
+   "Bij montar (opzetten) en dormir en (slapen in) is tienda een tent, bij comprar (kopen) en abrir (opengaan) een winkel.",
+   "De uitdrukking ir de tiendas betekent winkels kijken, gaan winkelen."
+  ],
+  "important": [
+   "Een grote winkel met levensmiddelen heet meestal el supermercado, niet la tienda.",
+   "In beide betekenissen is het woord vrouwelijk: una tienda pequeña – een kleine winkel of een kleine tent."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tienda"
+     ],
+     "purple": [
+      "winkel",
+      "tent"
+     ]
+    },
+    {
+     "blue": [
+      "la tienda de campaña"
+     ],
+     "purple": [
+      "tent"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "una tienda de ropa"
+     ],
+     "purple": [
+      "winkel",
+      "kledingwinkel"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "winkel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tent"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "schoenenwinkel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tent"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tent"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el supermercado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "supermarkt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el mercado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "markt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el centro comercial"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "winkelcentrum"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "montar",
+      "dormir en",
+      "tienda",
+      "comprar",
+      "abrir"
+     ],
+     "purple": [
+      "tent",
+      "winkel"
+     ]
+    },
+    {
+     "blue": [
+      "ir de tiendas"
+     ],
+     "purple": [
+      "winkels"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el supermercado",
+      "la tienda"
+     ],
+     "purple": [
+      "winkel"
+     ]
+    },
+    {
+     "blue": [
+      "una tienda pequeña"
+     ],
+     "purple": [
+      "winkel",
+      "tent"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1227",
+  "level": "A2",
+  "es": "la cola",
+  "type": "POLY",
+  "translation": "Rij • Staart • Lijm",
+  "forms": [
+   "cola"
+  ],
+  "explanation": [
+   "Kern: cola is de staart van een dier en ook een rij wachtende mensen.",
+   "In de rij staan is hacer cola. In de rij gaan staan is ponerse a la cola.",
+   "Cola is ook lijm, vooral voor hout en papier."
+  ],
+  "examples": [
+   {
+    "es": "Hay mucha cola en la panadería.",
+    "lv": "Er staat een lange rij bij de bakker."
+   },
+   {
+    "es": "El gato tiene la cola negra.",
+    "lv": "De kat heeft een zwarte staart."
+   },
+   {
+    "es": "Hicimos cola media hora.",
+    "lv": "We stonden een halfuur in de rij."
+   },
+   {
+    "es": "Pega la madera con cola.",
+    "lv": "Plak het hout met lijm."
+   },
+   {
+    "es": "El perro mueve la cola.",
+    "lv": "De hond kwispelt met zijn staart."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la fila",
+    "meaning": "rij (stoelen of mensen)",
+    "example": "Estamos en la segunda fila. – We zitten op de tweede rij."
+   },
+   {
+    "word": "el pegamento",
+    "meaning": "lijm",
+    "example": "¿Tienes pegamento? – Heb je lijm?"
+   },
+   {
+    "word": "el rabo",
+    "meaning": "staart",
+    "example": "El perro tiene el rabo corto. – De hond heeft een korte staart."
+   }
+  ],
+  "tip": [
+   "Stel je een rij mensen voor als een lange staart achter de deur, dan onthoud je beide betekenissen gemakkelijk.",
+   "Staat er hacer bij, dan is het een rij; gaat het over een dier, dan is het een staart."
+  ],
+  "important": [
+   "Een rij stoelen in de bioscoop is la fila, niet la cola.",
+   "Het drankje heet la Coca-Cola of el refresco de cola; dat is een ander woord met dezelfde spelling."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cola"
+     ],
+     "purple": [
+      "staart",
+      "rij"
+     ]
+    },
+    {
+     "blue": [
+      "hacer cola",
+      "ponerse a la cola"
+     ],
+     "purple": [
+      "rij"
+     ]
+    },
+    {
+     "blue": [
+      "Cola"
+     ],
+     "purple": [
+      "lijm"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rij"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "staart"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rij"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lijm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "staart"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la fila"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rij"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pegamento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lijm"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el rabo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "staart"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "rij",
+      "staart"
+     ]
+    },
+    {
+     "blue": [
+      "hacer"
+     ],
+     "purple": [
+      "rij",
+      "staart"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la fila",
+      "la cola"
+     ]
+    },
+    {
+     "blue": [
+      "la Coca-Cola",
+      "el refresco de cola"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:791",
+  "level": "A2",
+  "es": "la vela",
+  "type": "POLY",
+  "translation": "Kaars • Zeil",
+  "forms": [
+   "vela",
+   "velas"
+  ],
+  "explanation": [
+   "Kern: vela is een kaars die brandt en ook het zeil van een schip.",
+   "Bij kaarsen horen de werkwoorden encender (aansteken) en apagar (uitblazen, doven). Bij zeilen horen de woorden barco (schip) en viento (wind).",
+   "Zeilen als sport is la vela, en een zeilboot is el barco de vela."
+  ],
+  "examples": [
+   {
+    "es": "Enciende una vela, por favor.",
+    "lv": "Steek een kaars aan, alsjeblieft."
+   },
+   {
+    "es": "El barco tiene una vela blanca.",
+    "lv": "De boot heeft een wit zeil."
+   },
+   {
+    "es": "La tarta tiene diez velas.",
+    "lv": "Er staan tien kaarsen op de taart."
+   },
+   {
+    "es": "El viento rompió la vela.",
+    "lv": "De wind scheurde het zeil."
+   },
+   {
+    "es": "Cenamos a la luz de las velas.",
+    "lv": "We eten bij het licht van de kaarsen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la lámpara",
+    "meaning": "lamp",
+    "example": "La lámpara no funciona. – De lamp doet het niet."
+   },
+   {
+    "word": "la bombilla",
+    "meaning": "gloeilamp",
+    "example": "Hay que cambiar la bombilla. – De gloeilamp moet vervangen worden."
+   },
+   {
+    "word": "el barco",
+    "meaning": "schip; boot",
+    "example": "El barco sale a las diez. – De boot vertrekt om tien uur."
+   }
+  ],
+  "tip": [
+   "Op een taart en op tafel staat een kaars, op een schip zit een zeil.",
+   "De uitdrukking pasar la noche en vela betekent de hele nacht niet slapen. Vroeger bleef je op bij een kaars, en zo is het gemakkelijk te onthouden."
+  ],
+  "important": [
+   "In beide betekenissen is het woord vrouwelijk: la vela, las velas.",
+   "Verwar vela niet met velo: el velo is een sluier."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "vela"
+     ],
+     "purple": [
+      "kaars",
+      "zeil"
+     ]
+    },
+    {
+     "blue": [
+      "encender",
+      "apagar",
+      "barco",
+      "viento"
+     ],
+     "purple": [
+      "kaarsen",
+      "zeilen"
+     ]
+    },
+    {
+     "blue": [
+      "la vela",
+      "el barco de vela"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kaars"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zeil"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kaarsen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zeil"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kaarsen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la lámpara"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lamp"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la bombilla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gloeilamp"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el barco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "schip",
+       "boot"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "kaars",
+      "zeil"
+     ]
+    },
+    {
+     "blue": [
+      "pasar la noche en vela"
+     ],
+     "purple": [
+      "kaars"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la vela",
+      "las velas"
+     ]
+    },
+    {
+     "blue": [
+      "vela",
+      "velo",
+      "el velo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:830",
+  "level": "A2",
+  "es": "la cuenta",
+  "type": "POLY",
+  "translation": "Rekening (bij de bank) • Rekening (om te betalen) • Som",
+  "forms": [
+   "cuenta",
+   "cuentas"
+  ],
+  "explanation": [
+   "Kern: cuenta is een rekening bij de bank, de rekening in een restaurant en ook een som in de wiskunde.",
+   "Bij de bank zeg je abrir una cuenta – een rekening openen. In een café zeg je pedir la cuenta – om de rekening vragen.",
+   "In het meervoud betekent hacer cuentas rekenen."
+  ],
+  "examples": [
+   {
+    "es": "La cuenta, por favor.",
+    "lv": "De rekening, alstublieft."
+   },
+   {
+    "es": "Quiero abrir una cuenta en este banco.",
+    "lv": "Ik wil een rekening openen bij deze bank."
+   },
+   {
+    "es": "Esta cuenta está mal: dos y dos son cuatro.",
+    "lv": "Deze som klopt niet: twee plus twee is vier."
+   },
+   {
+    "es": "¿Quién paga la cuenta?",
+    "lv": "Wie betaalt de rekening?"
+   },
+   {
+    "es": "He olvidado la contraseña de mi cuenta.",
+    "lv": "Ik ben het wachtwoord van mijn account vergeten."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la factura",
+    "meaning": "factuur, rekening (voor een dienst of product)",
+    "example": "La factura de la luz es muy alta. – De elektriciteitsrekening is erg hoog."
+   },
+   {
+    "word": "el cuento",
+    "meaning": "sprookje; verhaal",
+    "example": "Léeme un cuento. – Lees me een verhaaltje voor."
+   },
+   {
+    "word": "el recibo",
+    "meaning": "bon, kwitantie",
+    "example": "Guarda el recibo. – Bewaar de bon."
+   }
+  ],
+  "tip": [
+   "In een restaurant is cuenta de rekening die je betaalt, bij de bank je rekening met geld, op internet je account en in de wiskunde een som.",
+   "De uitdrukking darse cuenta de betekent merken of beseffen: Me di cuenta tarde. – Ik besefte het te laat."
+  ],
+  "important": [
+   "De rekening voor elektriciteit of telefoon is meestal la factura, niet la cuenta.",
+   "Verwar la cuenta niet met el cuento: één letter verandert de betekenis van “rekening” in “verhaal”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cuenta"
+     ],
+     "purple": [
+      "rekening",
+      "som"
+     ]
+    },
+    {
+     "blue": [
+      "abrir una cuenta",
+      "pedir la cuenta"
+     ],
+     "purple": [
+      "rekening"
+     ]
+    },
+    {
+     "blue": [
+      "hacer cuentas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rekening"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rekening"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "som"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rekening"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "account"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la factura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "factuur",
+       "rekening"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cuento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sprookje",
+       "verhaal"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el recibo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bon",
+       "kwitantie"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cuenta"
+     ],
+     "purple": [
+      "rekening",
+      "account",
+      "som"
+     ]
+    },
+    {
+     "blue": [
+      "darse cuenta de",
+      "Me di cuenta tarde."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la factura",
+      "la cuenta"
+     ]
+    },
+    {
+     "blue": [
+      "la cuenta",
+      "el cuento"
+     ],
+     "purple": [
+      "rekening"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1363",
+  "level": "A2",
+  "es": "la estación",
+  "type": "POLY",
+  "translation": "Station • Seizoen",
+  "forms": [
+   "estación",
+   "estaciones"
+  ],
+  "explanation": [
+   "Kern: estación is een station waar de trein stopt en ook een seizoen van het jaar.",
+   "Voor de duidelijkheid zeg je la estación de tren – het treinstation en la estación del año – het seizoen.",
+   "In het meervoud verdwijnt het accentteken: la estación, las estaciones."
+  ],
+  "examples": [
+   {
+    "es": "El tren llega a la estación a las seis.",
+    "lv": "De trein komt om zes uur op het station aan."
+   },
+   {
+    "es": "El otoño es mi estación favorita.",
+    "lv": "De herfst is mijn favoriete seizoen."
+   },
+   {
+    "es": "¿Dónde está la estación de metro?",
+    "lv": "Waar is het metrostation?"
+   },
+   {
+    "es": "El año tiene cuatro estaciones.",
+    "lv": "Het jaar heeft vier seizoenen."
+   },
+   {
+    "es": "Te espero delante de la estación.",
+    "lv": "Ik wacht op je voor het station."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la parada",
+    "meaning": "halte",
+    "example": "La parada de autobús está allí. – De bushalte is daar."
+   },
+   {
+    "word": "la temporada",
+    "meaning": "seizoen (in sport en toerisme)",
+    "example": "La temporada de fútbol empieza en agosto. – Het voetbalseizoen begint in augustus."
+   },
+   {
+    "word": "el andén",
+    "meaning": "perron",
+    "example": "El tren sale del andén dos. – De trein vertrekt van perron twee."
+   }
+  ],
+  "tip": [
+   "Staat er tren, metro of autobús in de zin, dan is het een station; staat er año, verano of invierno, dan is het een seizoen.",
+   "De seizoenen in het Spaans: la primavera, el verano, el otoño, el invierno."
+  ],
+  "important": [
+   "Een bushalte op straat is la parada, maar een busstation is la estación de autobuses.",
+   "Het sportseizoen of het toeristenseizoen is la temporada, niet la estación."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "estación"
+     ],
+     "purple": [
+      "station",
+      "seizoen"
+     ]
+    },
+    {
+     "blue": [
+      "la estación de tren",
+      "la estación del año"
+     ],
+     "purple": [
+      "treinstation",
+      "seizoen"
+     ]
+    },
+    {
+     "blue": [
+      "la estación",
+      "las estaciones"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "station"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "seizoen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "metrostation"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "seizoenen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "station"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la parada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "halte"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la temporada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "seizoen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el andén"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "perron"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tren",
+      "metro",
+      "autobús",
+      "año",
+      "verano",
+      "invierno"
+     ],
+     "purple": [
+      "station",
+      "seizoen"
+     ]
+    },
+    {
+     "blue": [
+      "la primavera",
+      "el verano",
+      "el otoño",
+      "el invierno"
+     ],
+     "purple": [
+      "seizoenen"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la parada",
+      "la estación de autobuses"
+     ]
+    },
+    {
+     "blue": [
+      "la temporada",
+      "la estación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1224",
+  "level": "A2",
+  "es": "el sueño",
+  "type": "POLY",
+  "translation": "Slaap • Droom",
+  "forms": [
+   "sueño",
+   "sueños"
+  ],
+  "explanation": [
+   "Kern: sueño is slaap en ook een droom, die je ’s nachts hebt of die je in je leven wilt waarmaken.",
+   "Tengo sueño betekent “ik heb slaap”. He tenido un sueño betekent “ik heb een droom gehad”.",
+   "Het lidwoord un wijst meestal op een droom: un sueño. Het meervoud los sueños betekent dromen."
+  ],
+  "examples": [
+   {
+    "es": "Tengo mucho sueño.",
+    "lv": "Ik heb veel slaap."
+   },
+   {
+    "es": "Esta noche he tenido un sueño raro.",
+    "lv": "Ik heb vannacht een vreemde droom gehad."
+   },
+   {
+    "es": "El café me quita el sueño.",
+    "lv": "Van koffie raak ik mijn slaap kwijt."
+   },
+   {
+    "es": "Su sueño es vivir en la playa.",
+    "lv": "Haar droom is om aan het strand te wonen."
+   },
+   {
+    "es": "Por fin se cumplieron sus sueños.",
+    "lv": "Eindelijk kwamen zijn dromen uit."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dormir",
+    "meaning": "slapen",
+    "example": "Los niños duermen. – De kinderen slapen."
+   },
+   {
+    "word": "soñar",
+    "meaning": "dromen",
+    "example": "Sueño con viajar mucho. – Ik droom ervan veel te reizen."
+   },
+   {
+    "word": "cansado",
+    "meaning": "moe",
+    "example": "Estoy cansado del viaje. – Ik ben moe van de reis."
+   }
+  ],
+  "tip": [
+   "Bij tener zonder lidwoord is het slaap: tener sueño. Met un of mi is het meestal een droom.",
+   "Sueño is ook een vorm van het werkwoord soñar: yo sueño – ik droom."
+  ],
+  "important": [
+   "“Ik heb slaap” is tengo sueño, niet “soy sueño” of “estoy sueño”.",
+   "Dromen van of over iets is soñar con: Sueño contigo. – Ik droom van je."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sueño"
+     ],
+     "purple": [
+      "slaap",
+      "droom"
+     ]
+    },
+    {
+     "blue": [
+      "Tengo sueño",
+      "He tenido un sueño"
+     ],
+     "purple": [
+      "slaap",
+      "droom"
+     ]
+    },
+    {
+     "blue": [
+      "un",
+      "un sueño",
+      "los sueños"
+     ],
+     "purple": [
+      "droom",
+      "dromen"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "slaap"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "droom"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "slaap"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "droom"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueños"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dromen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dormir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "slapen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "soñar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dromen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cansado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "moe"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tener",
+      "tener sueño",
+      "un",
+      "mi"
+     ],
+     "purple": [
+      "slaap",
+      "droom"
+     ]
+    },
+    {
+     "blue": [
+      "Sueño",
+      "soñar",
+      "yo sueño"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tengo sueño"
+     ],
+     "purple": [
+      "slaap"
+     ]
+    },
+    {
+     "blue": [
+      "soñar con",
+      "Sueño contigo."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1456",
+  "level": "A2",
+  "es": "llevar",
+  "type": "POLY",
+  "translation": "Dragen (in je handen) • Brengen • Dragen (kleding, bril) • Al (een tijd) ergens zijn",
+  "forms": [
+   "llevar",
+   "llevo",
+   "lleva",
+   "llevas"
+  ],
+  "explanation": [
+   "Kern: llevar betekent iets of iemand naar een andere plek dragen of brengen en ook kleding dragen.",
+   "Samen met een tijdsduur geeft llevar aan hoelang iets al duurt: Llevo una hora aquí. – Ik ben hier al een uur.",
+   "De vormen van de tegenwoordige tijd zijn regelmatig: llevo, llevas, lleva."
+  ],
+  "examples": [
+   {
+    "es": "El camarero lleva los platos a la mesa.",
+    "lv": "De ober brengt de borden naar de tafel."
+   },
+   {
+    "es": "¿Me llevas a la estación?",
+    "lv": "Breng je me naar het station?"
+   },
+   {
+    "es": "Hoy llevo una camisa azul.",
+    "lv": "Ik draag vandaag een blauw overhemd."
+   },
+   {
+    "es": "Mi abuelo lleva gafas.",
+    "lv": "Mijn opa draagt een bril."
+   },
+   {
+    "es": "Llevo dos años en España.",
+    "lv": "Ik ben al twee jaar in Spanje."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "traer",
+    "meaning": "brengen, meebrengen (hierheen)",
+    "example": "¿Me traes un vaso de agua? – Breng je me een glas water?"
+   },
+   {
+    "word": "ponerse",
+    "meaning": "aantrekken",
+    "example": "Me pongo el abrigo. – Ik trek mijn jas aan."
+   },
+   {
+    "word": "coger",
+    "meaning": "pakken",
+    "example": "Coge las llaves. – Pak de sleutels."
+   }
+  ],
+  "tip": [
+   "Llevar gaat van hier naar daar, traer van daar naar hier.",
+   "Staat er kleding of een bril achter llevar, dan is het meestal dragen; staat er een tijdsduur (una hora, dos años), dan is iets al zo lang aan de gang."
+  ],
+  "important": [
+   "Llevar beschrijft wat je al aanhebt. Voor het aantrekken zelf gebruik je ponerse: Me pongo el abrigo.",
+   "“Ik ben hier al een jaar” is meestal Llevo un año aquí, niet “Estoy un año aquí”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "llevar"
+     ],
+     "purple": [
+      "dragen",
+      "brengen"
+     ]
+    },
+    {
+     "blue": [
+      "llevar",
+      "Llevo una hora aquí."
+     ],
+     "purple": [
+      "al",
+      "ben"
+     ]
+    },
+    {
+     "blue": [
+      "llevo",
+      "llevas",
+      "lleva"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "lleva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "brengt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llevas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Breng"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llevo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "draag"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lleva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "draagt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Llevo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ben al"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "traer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "brengen",
+       "meebrengen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ponerse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aantrekken"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "coger"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pakken"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Llevar",
+      "traer"
+     ]
+    },
+    {
+     "blue": [
+      "llevar",
+      "una hora",
+      "dos años"
+     ],
+     "purple": [
+      "dragen",
+      "al"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Llevar",
+      "ponerse",
+      "Me pongo el abrigo."
+     ]
+    },
+    {
+     "blue": [
+      "Llevo un año aquí"
+     ],
+     "purple": [
+      "ben",
+      "al"
+     ]
+    }
+   ]
+  }
+ }
+]

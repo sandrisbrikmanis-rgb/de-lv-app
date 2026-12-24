@@ -1,0 +1,2302 @@
+[
+ {
+  "id": "a1:109",
+  "level": "A1",
+  "es": "la carta",
+  "type": "POLY",
+  "translation": "Brev • Meny • Spelkort",
+  "forms": [
+   "carta",
+   "cartas"
+  ],
+  "explanation": [
+   "Hovudpoeng: carta er eit brev som blir sendt i posten, men også ein meny på restaurant og eit spelkort.",
+   "Tydinga går fram av setninga: escribir una carta — skrive eit brev, pedir la carta — be om menyen, jugar a las cartas — spele kort.",
+   "Fleirtalsforma er lik for alle tydingane: las cartas."
+  ],
+  "examples": [
+   {
+    "es": "He recibido una carta de mi abuela.",
+    "lv": "Eg har fått eit brev frå bestemor."
+   },
+   {
+    "es": "¿Nos trae la carta, por favor?",
+    "lv": "Kan vi få menyen, takk?"
+   },
+   {
+    "es": "Por la noche jugamos a las cartas.",
+    "lv": "Om kvelden speler vi kort."
+   },
+   {
+    "es": "Tienes que firmar esta carta.",
+    "lv": "Du må skrive under på dette brevet."
+   },
+   {
+    "es": "En la carta hay mucho pescado.",
+    "lv": "Det er mykje fisk på menyen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el mapa",
+    "meaning": "kart",
+    "example": "El mapa está en el coche. – Kartet ligg i bilen."
+   },
+   {
+    "word": "la tarjeta",
+    "meaning": "kort (bankkort, gratulasjonskort)",
+    "example": "¿Puedo pagar con tarjeta? – Kan eg betale med kort?"
+   },
+   {
+    "word": "el menú",
+    "meaning": "dagens meny; meny",
+    "example": "El menú del día cuesta doce euros. – Dagens meny kostar tolv euro."
+   }
+  ],
+  "tip": [
+   "På restaurant tenkjer du på ein meny, ved postkassa på eit brev og ved spelebordet på kort.",
+   "Uttrykket a la carta tyder at ein vel rettar frå menyen i staden for å ta dagens meny."
+  ],
+  "important": [
+   "Ein carta viser deg ikkje vegen: Eit kart heiter el mapa.",
+   "Når ein betaler, bruker ein la tarjeta, ikkje la carta."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "carta"
+     ],
+     "purple": [
+      "brev",
+      "meny",
+      "spelkort"
+     ]
+    },
+    {
+     "blue": [
+      "escribir una carta",
+      "pedir la carta",
+      "jugar a las cartas"
+     ],
+     "purple": [
+      "brev",
+      "menyen",
+      "kort"
+     ]
+    },
+    {
+     "blue": [
+      "las cartas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "brev"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "menyen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cartas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kort"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "brevet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "menyen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el mapa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kart"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la tarjeta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kort"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el menú"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dagens meny",
+       "meny"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "meny",
+      "brev",
+      "kort"
+     ]
+    },
+    {
+     "blue": [
+      "a la carta"
+     ],
+     "purple": [
+      "menyen"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "carta",
+      "el mapa"
+     ]
+    },
+    {
+     "blue": [
+      "la tarjeta",
+      "la carta"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:194",
+  "level": "A2",
+  "es": "el banco",
+  "type": "POLY",
+  "translation": "Bank • Benk • Stim",
+  "forms": [
+   "banco",
+   "bancos"
+  ],
+  "explanation": [
+   "Hovudpoeng: banco er ein bank der ein har pengane sine, men i parken er det ein benk som ein sit på.",
+   "I havet er un banco de peces ein stim med fisk.",
+   "Ordet er hankjønn i alle tydingane: el banco, los bancos."
+  ],
+  "examples": [
+   {
+    "es": "El banco abre a las nueve.",
+    "lv": "Banken opnar klokka ni."
+   },
+   {
+    "es": "Nos sentamos en un banco del parque.",
+    "lv": "Vi sette oss på ein benk i parken."
+   },
+   {
+    "es": "Mi hermana trabaja en un banco.",
+    "lv": "Syster mi jobbar i ein bank."
+   },
+   {
+    "es": "Este banco está recién pintado.",
+    "lv": "Denne benken er nymåla."
+   },
+   {
+    "es": "Los buzos vieron un banco de peces.",
+    "lv": "Dykkarane såg ein stim med fisk."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la silla",
+    "meaning": "stol",
+    "example": "La silla es muy cómoda. – Stolen er veldig behageleg."
+   },
+   {
+    "word": "el cajero",
+    "meaning": "minibank",
+    "example": "¿Hay un cajero cerca? – Finst det ein minibank i nærleiken?"
+   },
+   {
+    "word": "la caja",
+    "meaning": "kasse",
+    "example": "Pague en la caja, por favor. – Ver venleg og betal i kassa."
+   }
+  ],
+  "tip": [
+   "Sjå på verbet: sentarse en un banco — setje seg på ein benk, sacar dinero del banco — ta ut pengar frå banken.",
+   "Saman med ordet peces (fiskar) er banco alltid ein stim."
+  ],
+  "important": [
+   "Setninga Estoy en el banco kan tyde «eg er i banken» eller «eg sit på benken»; det er situasjonen som avgjer.",
+   "Ein stol med rygg til éin person er la silla, ikkje el banco."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "banco"
+     ],
+     "purple": [
+      "bank",
+      "benk"
+     ]
+    },
+    {
+     "blue": [
+      "un banco de peces"
+     ],
+     "purple": [
+      "stim"
+     ]
+    },
+    {
+     "blue": [
+      "el banco",
+      "los bancos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Banken"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "benk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bank"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "benken"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stim"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la silla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stol"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cajero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "minibank"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la caja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kasse"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sentarse en un banco",
+      "sacar dinero del banco"
+     ],
+     "purple": [
+      "benk",
+      "banken"
+     ]
+    },
+    {
+     "blue": [
+      "peces",
+      "banco"
+     ],
+     "purple": [
+      "stim"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Estoy en el banco"
+     ],
+     "purple": [
+      "banken",
+      "benken"
+     ]
+    },
+    {
+     "blue": [
+      "la silla",
+      "el banco"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:658",
+  "level": "A1",
+  "es": "el tiempo",
+  "type": "POLY",
+  "translation": "Tid • Vêr • Omgang",
+  "forms": [
+   "tiempo"
+  ],
+  "explanation": [
+   "Hovudpoeng: tiempo er tid som går, og også vêret ute.",
+   "Om vêret spør ein ¿Qué tiempo hace? Vil ein vite kor lenge noko varer, spør ein ¿Cuánto tiempo?",
+   "I sport er el primer tiempo første omgang og el segundo tiempo andre omgang."
+  ],
+  "examples": [
+   {
+    "es": "No tengo tiempo hoy.",
+    "lv": "Eg har ikkje tid i dag."
+   },
+   {
+    "es": "Hoy hace buen tiempo.",
+    "lv": "I dag er det fint vêr."
+   },
+   {
+    "es": "El tiempo cambia mucho en abril.",
+    "lv": "Vêret skiftar mykje i april."
+   },
+   {
+    "es": "¿Cuánto tiempo necesitas?",
+    "lv": "Kor mykje tid treng du?"
+   },
+   {
+    "es": "Marcaron dos goles en el primer tiempo.",
+    "lv": "Dei skåra to mål i første omgang."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la hora",
+    "meaning": "time; klokkeslett",
+    "example": "¿Qué hora es? – Kva er klokka?"
+   },
+   {
+    "word": "la vez",
+    "meaning": "gong",
+    "example": "Lo he leído una vez. – Eg har lese det éin gong."
+   },
+   {
+    "word": "el clima",
+    "meaning": "klima",
+    "example": "El clima del sur es seco. – Klimaet i sør er tørt."
+   }
+  ],
+  "tip": [
+   "Står buen eller mal ved sida av, handlar det som regel om vêr: hace mal tiempo — det er dårleg vêr. Men hace mucho tiempo tyder «for lenge sidan».",
+   "På norsk er tid og vêr to ulike ord, men på spansk heiter begge delar tiempo."
+  ],
+  "important": [
+   "Ein bruker ikkje tiempo for å spørje kva klokka er: Sei ¿Qué hora es?",
+   "«Tre gonger» heiter tres veces, ikkje «tres tiempos»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tiempo"
+     ],
+     "purple": [
+      "tid",
+      "vêret"
+     ]
+    },
+    {
+     "blue": [
+      "¿Qué tiempo hace?",
+      "¿Cuánto tiempo?"
+     ],
+     "purple": [
+      "vêret"
+     ]
+    },
+    {
+     "blue": [
+      "el primer tiempo",
+      "el segundo tiempo"
+     ],
+     "purple": [
+      "omgang"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tid"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vêr"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vêret"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tid"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "omgang"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la hora"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "time",
+       "klokkeslett"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la vez"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gong"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el clima"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "klima"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "buen",
+      "mal",
+      "hace mal tiempo",
+      "hace mucho tiempo"
+     ],
+     "purple": [
+      "vêr"
+     ]
+    },
+    {
+     "blue": [
+      "tiempo"
+     ],
+     "purple": [
+      "tid",
+      "vêr"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tiempo",
+      "¿Qué hora es?"
+     ]
+    },
+    {
+     "blue": [
+      "tres veces"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:349",
+  "level": "A1",
+  "es": "la tienda",
+  "type": "POLY",
+  "translation": "Butikk • Telt",
+  "forms": [
+   "tienda",
+   "tiendas"
+  ],
+  "explanation": [
+   "Hovudpoeng: tienda er som regel ein butikk, men på fottur er det eit telt.",
+   "For å vere tydeleg bruker ein det fulle namnet på eit telt: la tienda de campaña.",
+   "Kva slags butikk det er, seier ein med de: una tienda de ropa — ein klesbutikk."
+  ],
+  "examples": [
+   {
+    "es": "La tienda cierra a las ocho.",
+    "lv": "Butikken stengjer klokka åtte."
+   },
+   {
+    "es": "Dormimos en una tienda de campaña.",
+    "lv": "Vi sov i eit telt."
+   },
+   {
+    "es": "Hay una tienda de zapatos en esta calle.",
+    "lv": "Det er ein skobutikk i denne gata."
+   },
+   {
+    "es": "La tienda es para tres personas.",
+    "lv": "Teltet er for tre personar."
+   },
+   {
+    "es": "¿Me ayudas a montar la tienda?",
+    "lv": "Hjelper du meg med å setje opp teltet?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el supermercado",
+    "meaning": "supermarknad",
+    "example": "Compro la leche en el supermercado. – Eg kjøper mjølk på supermarknaden."
+   },
+   {
+    "word": "el mercado",
+    "meaning": "marknad",
+    "example": "El mercado abre los sábados. – Marknaden er open på laurdagar."
+   },
+   {
+    "word": "el centro comercial",
+    "meaning": "kjøpesenter",
+    "example": "Quedamos en el centro comercial. – Vi møtest på kjøpesenteret."
+   }
+  ],
+  "tip": [
+   "Med montar (setje opp) og dormir en (sove i) er tienda eit telt, med comprar (kjøpe) og abrir (opne) ein butikk.",
+   "Uttrykket ir de tiendas tyder å gå i butikkar."
+  ],
+  "important": [
+   "Ein stor matbutikk heiter vanlegvis el supermercado, ikkje la tienda.",
+   "Ordet er hokjønn i begge tydingane: una tienda pequeña — ein liten butikk eller eit lite telt."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tienda"
+     ],
+     "purple": [
+      "butikk",
+      "telt"
+     ]
+    },
+    {
+     "blue": [
+      "la tienda de campaña"
+     ],
+     "purple": [
+      "telt"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "una tienda de ropa"
+     ],
+     "purple": [
+      "butikk",
+      "klesbutikk"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Butikken"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "telt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skobutikk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Teltet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "teltet"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el supermercado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "supermarknad"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el mercado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "marknad"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el centro comercial"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kjøpesenter"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "montar",
+      "dormir en",
+      "tienda",
+      "comprar",
+      "abrir"
+     ],
+     "purple": [
+      "telt",
+      "butikk"
+     ]
+    },
+    {
+     "blue": [
+      "ir de tiendas"
+     ],
+     "purple": [
+      "butikkar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el supermercado",
+      "la tienda"
+     ],
+     "purple": [
+      "matbutikk"
+     ]
+    },
+    {
+     "blue": [
+      "una tienda pequeña"
+     ],
+     "purple": [
+      "butikk",
+      "telt"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1227",
+  "level": "A2",
+  "es": "la cola",
+  "type": "POLY",
+  "translation": "Kø • Hale • Lim",
+  "forms": [
+   "cola"
+  ],
+  "explanation": [
+   "Hovudpoeng: cola er halen på eit dyr og også ein kø av menneske som ventar.",
+   "Å stå i kø er hacer cola. Å stille seg i kø er ponerse a la cola.",
+   "Cola er også lim, særleg til tre og papir."
+  ],
+  "examples": [
+   {
+    "es": "Hay mucha cola en la panadería.",
+    "lv": "Det er lang kø hos bakaren."
+   },
+   {
+    "es": "El gato tiene la cola negra.",
+    "lv": "Katten har svart hale."
+   },
+   {
+    "es": "Hicimos cola media hora.",
+    "lv": "Vi stod i kø i ein halvtime."
+   },
+   {
+    "es": "Pega la madera con cola.",
+    "lv": "Lim treet med trelim."
+   },
+   {
+    "es": "El perro mueve la cola.",
+    "lv": "Hunden lograr med halen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la fila",
+    "meaning": "rad; kø",
+    "example": "Estamos en la segunda fila. – Vi sit på andre rad."
+   },
+   {
+    "word": "el pegamento",
+    "meaning": "lim",
+    "example": "¿Tienes pegamento? – Har du lim?"
+   },
+   {
+    "word": "el rabo",
+    "meaning": "hale",
+    "example": "El perro tiene el rabo corto. – Hunden har kort hale."
+   }
+  ],
+  "tip": [
+   "Sjå for deg ein kø av menneske som ein lang hale utanfor døra, så er begge tydingane lette å hugse.",
+   "Står hacer ved sida av, tyder det kø; er det snakk om eit dyr, tyder det hale."
+  ],
+  "important": [
+   "Ein seterad på kino er la fila, ikkje la cola.",
+   "Drikken heiter la Coca-Cola eller el refresco de cola; det er eit anna ord som blir skrive likt."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cola"
+     ],
+     "purple": [
+      "halen",
+      "kø"
+     ]
+    },
+    {
+     "blue": [
+      "hacer cola",
+      "ponerse a la cola"
+     ],
+     "purple": [
+      "kø"
+     ]
+    },
+    {
+     "blue": [
+      "Cola"
+     ],
+     "purple": [
+      "lim"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kø"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hale"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kø"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "trelim"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "halen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la fila"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rad",
+       "kø"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pegamento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lim"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el rabo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hale"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "kø",
+      "hale"
+     ]
+    },
+    {
+     "blue": [
+      "hacer"
+     ],
+     "purple": [
+      "kø",
+      "hale"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la fila",
+      "la cola"
+     ]
+    },
+    {
+     "blue": [
+      "la Coca-Cola",
+      "el refresco de cola"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:791",
+  "level": "A2",
+  "es": "la vela",
+  "type": "POLY",
+  "translation": "Stearinlys • Segl",
+  "forms": [
+   "vela",
+   "velas"
+  ],
+  "explanation": [
+   "Hovudpoeng: vela er eit stearinlys som brenn, og også seglet på ein båt.",
+   "Når det gjeld stearinlys, bruker ein encender (tenne) og apagar (sløkkje). Når det gjeld segl, dukkar orda barco (båt) og viento (vind) opp.",
+   "Segling som sport er la vela, og ein seglbåt er el barco de vela."
+  ],
+  "examples": [
+   {
+    "es": "Enciende una vela, por favor.",
+    "lv": "Tenn eit stearinlys, er du snill."
+   },
+   {
+    "es": "El barco tiene una vela blanca.",
+    "lv": "Båten har eit kvitt segl."
+   },
+   {
+    "es": "La tarta tiene diez velas.",
+    "lv": "Det er ti lys på kaka."
+   },
+   {
+    "es": "El viento rompió la vela.",
+    "lv": "Vinden reiv sund seglet."
+   },
+   {
+    "es": "Cenamos a la luz de las velas.",
+    "lv": "Vi åt middag i skinet frå stearinlysa."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la lámpara",
+    "meaning": "lampe",
+    "example": "La lámpara no funciona. – Lampa verkar ikkje."
+   },
+   {
+    "word": "la bombilla",
+    "meaning": "lyspære",
+    "example": "Hay que cambiar la bombilla. – Lyspæra må skiftast."
+   },
+   {
+    "word": "el barco",
+    "meaning": "båt; skip",
+    "example": "El barco sale a las diez. – Båten går klokka ti."
+   }
+  ],
+  "tip": [
+   "På ei kake eller eit bord er det eit stearinlys, på ein båt eit segl.",
+   "Uttrykket pasar la noche en vela tyder å ikkje sove heile natta. Før sat ein vaken ved eit stearinlys, og då er det lett å hugse."
+  ],
+  "important": [
+   "Ordet er hokjønn i begge tydingane: la vela, las velas.",
+   "Ikkje bland saman vela og velo: el velo er eit slør."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "vela"
+     ],
+     "purple": [
+      "stearinlys",
+      "seglet"
+     ]
+    },
+    {
+     "blue": [
+      "encender",
+      "apagar",
+      "barco",
+      "viento"
+     ],
+     "purple": [
+      "stearinlys",
+      "segl"
+     ]
+    },
+    {
+     "blue": [
+      "la vela",
+      "el barco de vela"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stearinlys"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "segl"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lys"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "seglet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stearinlysa"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la lámpara"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lampe"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la bombilla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lyspære"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el barco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "båt",
+       "skip"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "stearinlys",
+      "segl"
+     ]
+    },
+    {
+     "blue": [
+      "pasar la noche en vela"
+     ],
+     "purple": [
+      "stearinlys"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la vela",
+      "las velas"
+     ]
+    },
+    {
+     "blue": [
+      "vela",
+      "velo",
+      "el velo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:830",
+  "level": "A2",
+  "es": "la cuenta",
+  "type": "POLY",
+  "translation": "Konto • Rekning • Reknestykke",
+  "forms": [
+   "cuenta",
+   "cuentas"
+  ],
+  "explanation": [
+   "Hovudpoeng: cuenta er ein konto i banken, ei rekning på restaurant og også eit reknestykke i matematikk.",
+   "I banken seier ein abrir una cuenta — opne ein konto. På kafé seier ein pedir la cuenta — be om rekninga.",
+   "I fleirtal tyder hacer cuentas å rekne."
+  ],
+  "examples": [
+   {
+    "es": "La cuenta, por favor.",
+    "lv": "Rekninga, takk!"
+   },
+   {
+    "es": "Quiero abrir una cuenta en este banco.",
+    "lv": "Eg vil gjerne opne ein konto i denne banken."
+   },
+   {
+    "es": "Esta cuenta está mal: dos y dos son cuatro.",
+    "lv": "Dette reknestykket er feil: To og to er fire."
+   },
+   {
+    "es": "¿Quién paga la cuenta?",
+    "lv": "Kven betaler rekninga?"
+   },
+   {
+    "es": "He olvidado la contraseña de mi cuenta.",
+    "lv": "Eg har gløymt passordet til kontoen min."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la factura",
+    "meaning": "rekning (for ei teneste); faktura",
+    "example": "La factura de la luz es muy alta. – Straumrekninga er veldig høg."
+   },
+   {
+    "word": "el cuento",
+    "meaning": "eventyr; forteljing",
+    "example": "Léeme un cuento. – Les eit eventyr for meg."
+   },
+   {
+    "word": "el recibo",
+    "meaning": "kvittering",
+    "example": "Guarda el recibo. – Ta vare på kvitteringa."
+   }
+  ],
+  "tip": [
+   "På restaurant er cuenta ei rekning, i banken og på nettet ein konto, i matematikk eit reknestykke.",
+   "Uttrykket darse cuenta de tyder å merke eller innsjå: Me di cuenta tarde. — Eg innsåg det for seint."
+  ],
+  "important": [
+   "Ei straum- eller telefonrekning er vanlegvis la factura, ikkje la cuenta.",
+   "Ikkje bland saman la cuenta og el cuento: Éin bokstav endrar tydinga frå «rekning» til «eventyr»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cuenta"
+     ],
+     "purple": [
+      "konto",
+      "rekning",
+      "reknestykke"
+     ]
+    },
+    {
+     "blue": [
+      "abrir una cuenta",
+      "pedir la cuenta"
+     ],
+     "purple": [
+      "konto",
+      "rekninga"
+     ]
+    },
+    {
+     "blue": [
+      "hacer cuentas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Rekninga"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "konto"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "reknestykket"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rekninga"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kontoen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la factura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rekning",
+       "faktura"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cuento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "eventyr",
+       "forteljing"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el recibo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kvittering"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cuenta"
+     ],
+     "purple": [
+      "rekning",
+      "konto",
+      "reknestykke"
+     ]
+    },
+    {
+     "blue": [
+      "darse cuenta de",
+      "Me di cuenta tarde."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la factura",
+      "la cuenta"
+     ]
+    },
+    {
+     "blue": [
+      "la cuenta",
+      "el cuento"
+     ],
+     "purple": [
+      "rekning"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1363",
+  "level": "A2",
+  "es": "la estación",
+  "type": "POLY",
+  "translation": "Stasjon • Årstid",
+  "forms": [
+   "estación",
+   "estaciones"
+  ],
+  "explanation": [
+   "Hovudpoeng: estación er ein stasjon der toget stoppar, og også ei årstid.",
+   "For å vere tydeleg seier ein la estación de tren — togstasjon og la estación del año — årstid.",
+   "I fleirtal forsvinn aksentteiknet: la estación, las estaciones."
+  ],
+  "examples": [
+   {
+    "es": "El tren llega a la estación a las seis.",
+    "lv": "Toget kjem til stasjonen klokka seks."
+   },
+   {
+    "es": "El otoño es mi estación favorita.",
+    "lv": "Hausten er den årstida eg likar best."
+   },
+   {
+    "es": "¿Dónde está la estación de metro?",
+    "lv": "Kvar er T-banestasjonen?"
+   },
+   {
+    "es": "El año tiene cuatro estaciones.",
+    "lv": "Året har fire årstider."
+   },
+   {
+    "es": "Te espero delante de la estación.",
+    "lv": "Eg ventar på deg framfor stasjonen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la parada",
+    "meaning": "haldeplass",
+    "example": "La parada de autobús está allí. – Busshaldeplassen er der borte."
+   },
+   {
+    "word": "la temporada",
+    "meaning": "sesong",
+    "example": "La temporada de fútbol empieza en agosto. – Fotballsesongen byrjar i august."
+   },
+   {
+    "word": "el andén",
+    "meaning": "perrong",
+    "example": "El tren sale del andén dos. – Toget går frå perrong to."
+   }
+  ],
+  "tip": [
+   "Står det tren, metro eller autobús i setninga, er det ein stasjon; står det año, verano eller invierno, er det ei årstid.",
+   "Årstidene på spansk: la primavera, el verano, el otoño, el invierno."
+  ],
+  "important": [
+   "Ein busshaldeplass på gata er la parada, men ein busstasjon er la estación de autobuses.",
+   "Ein sesong i sport eller turisme er la temporada, ikkje la estación."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "estación"
+     ],
+     "purple": [
+      "stasjon",
+      "årstid"
+     ]
+    },
+    {
+     "blue": [
+      "la estación de tren",
+      "la estación del año"
+     ],
+     "purple": [
+      "togstasjon",
+      "årstid"
+     ]
+    },
+    {
+     "blue": [
+      "la estación",
+      "las estaciones"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stasjonen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "årstida"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "T-banestasjonen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "årstider"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stasjonen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la parada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "haldeplass"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la temporada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sesong"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el andén"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "perrong"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tren",
+      "metro",
+      "autobús",
+      "año",
+      "verano",
+      "invierno"
+     ],
+     "purple": [
+      "stasjon",
+      "årstid"
+     ]
+    },
+    {
+     "blue": [
+      "la primavera",
+      "el verano",
+      "el otoño",
+      "el invierno"
+     ],
+     "purple": [
+      "Årstidene"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la parada",
+      "la estación de autobuses"
+     ]
+    },
+    {
+     "blue": [
+      "la temporada",
+      "la estación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1224",
+  "level": "A2",
+  "es": "el sueño",
+  "type": "POLY",
+  "translation": "Søvn • Draum",
+  "forms": [
+   "sueño",
+   "sueños"
+  ],
+  "explanation": [
+   "Hovudpoeng: sueño er søvn og også ein draum, anten du har han om natta eller drøymer om noko i livet.",
+   "Tengo sueño tyder «eg er søvnig». He tenido un sueño tyder «eg har hatt ein draum».",
+   "Artikkelen un tyder vanlegvis på ein draum: un sueño. Fleirtalsforma los sueños er draumar."
+  ],
+  "examples": [
+   {
+    "es": "Tengo mucho sueño.",
+    "lv": "Eg er veldig søvnig."
+   },
+   {
+    "es": "Esta noche he tenido un sueño raro.",
+    "lv": "I natt hadde eg ein merkeleg draum."
+   },
+   {
+    "es": "El café me quita el sueño.",
+    "lv": "Kaffi tek frå meg søvnen."
+   },
+   {
+    "es": "Su sueño es vivir en la playa.",
+    "lv": "Draumen hennar er å bu ved stranda."
+   },
+   {
+    "es": "Por fin se cumplieron sus sueños.",
+    "lv": "Endeleg gjekk draumane hans i oppfylling."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dormir",
+    "meaning": "sove",
+    "example": "Los niños duermen. – Barna søv."
+   },
+   {
+    "word": "soñar",
+    "meaning": "drøyme",
+    "example": "Sueño con viajar mucho. – Eg drøymer om å reise mykje."
+   },
+   {
+    "word": "cansado",
+    "meaning": "sliten; trøytt",
+    "example": "Estoy cansado del viaje. – Eg er sliten etter reisa."
+   }
+  ],
+  "tip": [
+   "Med tener utan artikkel handlar det om søvn: tener sueño. Med un eller mi er det som regel ein draum.",
+   "Sueño er også ei form av verbet soñar: yo sueño — eg drøymer."
+  ],
+  "important": [
+   "«Eg er søvnig» er tengo sueño, ikkje «soy sueño» eller «estoy sueño».",
+   "Å drøyme om noko heiter soñar con: Sueño contigo. — Eg drøymer om deg."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sueño"
+     ],
+     "purple": [
+      "søvn",
+      "draum"
+     ]
+    },
+    {
+     "blue": [
+      "Tengo sueño",
+      "He tenido un sueño"
+     ],
+     "purple": [
+      "søvnig",
+      "draum"
+     ]
+    },
+    {
+     "blue": [
+      "un",
+      "un sueño",
+      "los sueños"
+     ],
+     "purple": [
+      "draum",
+      "draumar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "søvnig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "draum"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "søvnen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Draumen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueños"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "draumane"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dormir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sove"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "soñar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "drøyme"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cansado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sliten",
+       "trøytt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tener",
+      "tener sueño",
+      "un",
+      "mi"
+     ],
+     "purple": [
+      "søvn",
+      "draum"
+     ]
+    },
+    {
+     "blue": [
+      "Sueño",
+      "soñar",
+      "yo sueño"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tengo sueño"
+     ],
+     "purple": [
+      "søvnig"
+     ]
+    },
+    {
+     "blue": [
+      "soñar con",
+      "Sueño contigo."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1456",
+  "level": "A2",
+  "es": "llevar",
+  "type": "POLY",
+  "translation": "Bere • Ta med, køyre • Ha på seg • Ha vore (ei viss tid)",
+  "forms": [
+   "llevar",
+   "llevo",
+   "lleva",
+   "llevas"
+  ],
+  "explanation": [
+   "Hovudpoeng: llevar tyder å bere eller ta med noko eller nokon bort til ein annan stad, og også å ha på seg klede.",
+   "Saman med eit tidsrom viser llevar kor lenge noko har vart: Llevo una hora aquí. — Eg har vore her i ein time.",
+   "Presensformene er regelrette: llevo, llevas, lleva."
+  ],
+  "examples": [
+   {
+    "es": "El camarero lleva los platos a la mesa.",
+    "lv": "Kelneren ber tallerkenane til bordet."
+   },
+   {
+    "es": "¿Me llevas a la estación?",
+    "lv": "Køyrer du meg til stasjonen?"
+   },
+   {
+    "es": "Hoy llevo una camisa azul.",
+    "lv": "I dag har eg på meg ei blå skjorte."
+   },
+   {
+    "es": "Mi abuelo lleva gafas.",
+    "lv": "Bestefar min går med briller."
+   },
+   {
+    "es": "Llevo dos años en España.",
+    "lv": "Eg har vore i Spania i to år."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "traer",
+    "meaning": "ta med hit; hente",
+    "example": "¿Me traes un vaso de agua? – Kan du hente eit glas vatn til meg?"
+   },
+   {
+    "word": "ponerse",
+    "meaning": "ta på seg",
+    "example": "Me pongo el abrigo. – Eg tek på meg frakken."
+   },
+   {
+    "word": "coger",
+    "meaning": "ta",
+    "example": "Coge las llaves. – Ta nøklane."
+   }
+  ],
+  "tip": [
+   "Llevar går i retninga «dit», traer i retninga «hit».",
+   "Kjem det klede eller briller etter llevar, tyder det vanlegvis å ha på seg; kjem det eit tidsrom (una hora, dos años), fortel det kor lenge noko har vart."
+  ],
+  "important": [
+   "Llevar skildrar det ein alt har på seg. Når ein kler på seg, seier ein ponerse: Me pongo el abrigo.",
+   "«Eg har vore her i eit år» er vanlegvis Llevo un año aquí, ikkje «Estoy un año aquí»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "llevar"
+     ],
+     "purple": [
+      "bere",
+      "ta med",
+      "ha på seg"
+     ]
+    },
+    {
+     "blue": [
+      "llevar",
+      "Llevo una hora aquí."
+     ],
+     "purple": [
+      "har vore"
+     ]
+    },
+    {
+     "blue": [
+      "llevo",
+      "llevas",
+      "lleva"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "lleva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ber"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llevas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Køyrer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llevo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "har",
+       "på meg"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lleva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "går med"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Llevo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "har vore"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "traer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ta med hit",
+       "hente"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ponerse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ta på seg"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "coger"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ta"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Llevar",
+      "traer"
+     ]
+    },
+    {
+     "blue": [
+      "llevar",
+      "una hora",
+      "dos años"
+     ],
+     "purple": [
+      "ha på seg",
+      "har vart"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Llevar",
+      "ponerse",
+      "Me pongo el abrigo."
+     ]
+    },
+    {
+     "blue": [
+      "Llevo un año aquí"
+     ],
+     "purple": [
+      "har vore"
+     ]
+    }
+   ]
+  }
+ }
+]

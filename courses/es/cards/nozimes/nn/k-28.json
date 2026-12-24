@@ -1,0 +1,9007 @@
+[
+ {
+  "id": "b2:50",
+  "level": "B2",
+  "es": "derivar",
+  "type": "POLY",
+  "translation": "Kome av • Avleie • Sende vidare",
+  "forms": [
+   "derivar",
+   "deriva",
+   "derivan",
+   "derivó"
+  ],
+  "explanation": [
+   "Hovudpoeng: derivar de tyder å kome av eller stamme frå noko: deriva del latín.",
+   "I språk tyder derivar å avleie: å lage eit nytt ord ut frå eit anna. I matematikk heiter det å derivere ein funksjon.",
+   "Med objekt og a eller hacia tyder det å sende vidare til ein annan stad: ein pasient, trafikken eller ein samtale."
+  ],
+  "examples": [
+   {
+    "es": "Muchos problemas derivan de la falta de sueño.",
+    "lv": "Mange problem kjem av for lite søvn."
+   },
+   {
+    "es": "Podemos derivar un adjetivo de este verbo.",
+    "lv": "Vi kan avleie eit adjektiv av dette verbet."
+   },
+   {
+    "es": "El médico me derivó al especialista.",
+    "lv": "Legen sende meg vidare til spesialisten."
+   },
+   {
+    "es": "La policía derivó el tráfico hacia otra calle.",
+    "lv": "Politiet sende trafikken inn i ei anna gate."
+   },
+   {
+    "es": "Esta palabra deriva del árabe.",
+    "lv": "Dette ordet kjem frå arabisk."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "proceder",
+    "meaning": "kome frå; stamme frå",
+    "example": "Este vino procede de Italia. – Denne vinen kjem frå Italia."
+   },
+   {
+    "word": "desviar",
+    "meaning": "leggje om; leie bort",
+    "example": "Desviaron el autobús por las obras. – Dei la om bussruta på grunn av vegarbeidet."
+   },
+   {
+    "word": "enviar",
+    "meaning": "sende",
+    "example": "Envía el formulario por correo. – Send skjemaet i posten."
+   }
+  ],
+  "tip": [
+   "Etter de står det noko kjem av, etter a eller hacia står staden det blir sendt vidare til.",
+   "Substantivet la derivada er «den deriverte» i matematikken."
+  ],
+  "important": [
+   "Derivar en tyder å utvikle seg til noko: La discusión derivó en una pelea — krangelen enda i slagsmål.",
+   "Sei derivar de, ikkje «derivar desde»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "derivar de",
+      "deriva del latín"
+     ],
+     "purple": [
+      "kome av"
+     ]
+    },
+    {
+     "blue": [
+      "derivar"
+     ],
+     "purple": [
+      "avleie",
+      "derivere"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "hacia"
+     ],
+     "purple": [
+      "sende vidare"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "derivan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kjem av"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "derivar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "avleie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "derivó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sende",
+       "vidare"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "derivó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sende"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "deriva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kjem frå"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "proceder"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kome frå",
+       "stamme frå"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "desviar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "leggje om",
+       "leie bort"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "enviar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sende"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de",
+      "a",
+      "hacia"
+     ],
+     "purple": [
+      "kjem av",
+      "sendt vidare"
+     ]
+    },
+    {
+     "blue": [
+      "la derivada"
+     ],
+     "purple": [
+      "deriverte"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Derivar en",
+      "La discusión derivó en una pelea"
+     ]
+    },
+    {
+     "blue": [
+      "derivar de"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:117",
+  "level": "B2",
+  "es": "acreditar",
+  "type": "POLY",
+  "translation": "Stadfeste • Akkreditere",
+  "forms": [
+   "acreditar",
+   "acredita",
+   "acreditó",
+   "acreditados"
+  ],
+  "explanation": [
+   "Hovudpoeng: acreditar tyder å stadfeste noko med eit dokument eller eit prov, men når det gjeld ein institusjon, ein journalist eller ein diplomat, tyder det å akkreditere.",
+   "På offentlege kontor ber dei deg acreditar la identidad: å stadfeste kven du er, med eit dokument.",
+   "Å akkreditere tyder å godkjenne offisielt og gje rett til å arbeide: un laboratorio acreditado."
+  ],
+  "examples": [
+   {
+    "es": "Este documento acredita su identidad.",
+    "lv": "Dette dokumentet stadfester identiteten din."
+   },
+   {
+    "es": "El festival acreditó a cien periodistas.",
+    "lv": "Festivalen akkrediterte hundre journalistar."
+   },
+   {
+    "es": "Tiene que acreditar sus estudios con un título.",
+    "lv": "Du må stadfeste utdanninga di med eit vitnemål."
+   },
+   {
+    "es": "Solo pueden entrar los fotógrafos acreditados.",
+    "lv": "Berre akkrediterte fotografar slepp inn."
+   },
+   {
+    "es": "El recibo acredita que he pagado.",
+    "lv": "Kvitteringa stadfester at eg har betalt."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "demostrar",
+    "meaning": "bevise",
+    "example": "Voy a demostrar que tengo razón. – Eg skal bevise at eg har rett."
+   },
+   {
+    "word": "el carné",
+    "meaning": "kort; legitimasjon",
+    "example": "¿Llevas el carné de conducir? – Har du med deg førarkortet?"
+   },
+   {
+    "word": "negar",
+    "meaning": "nekte",
+    "example": "Niega que estuvo allí. – Han nektar for at han var der."
+   }
+  ],
+  "tip": [
+   "Står det documento, identidad eller pago i setninga, tyder det å stadfeste; med periodista, embajador eller laboratorio tyder det å akkreditere.",
+   "Substantivet la acreditación er ofte eit tilgangskort som ein har rundt halsen på eit arrangement."
+  ],
+  "important": [
+   "I daglegtale heiter «å bevise» demostrar eller probar. Acreditar er eit formelt ord.",
+   "Ordet tyder ikkje «å tru»: Å tru heiter creer."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "acreditar"
+     ],
+     "purple": [
+      "stadfeste",
+      "akkreditere"
+     ]
+    },
+    {
+     "blue": [
+      "acreditar la identidad"
+     ],
+     "purple": [
+      "stadfeste"
+     ]
+    },
+    {
+     "blue": [
+      "un laboratorio acreditado"
+     ],
+     "purple": [
+      "akkreditere"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "acredita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stadfester"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acreditó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "akkrediterte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acreditar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stadfeste"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acreditados"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "akkrediterte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acredita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stadfester"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "demostrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bevise"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el carné"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kort",
+       "legitimasjon"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "negar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nekte"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "documento",
+      "identidad",
+      "pago",
+      "periodista",
+      "embajador",
+      "laboratorio"
+     ],
+     "purple": [
+      "stadfeste",
+      "akkreditere"
+     ]
+    },
+    {
+     "blue": [
+      "la acreditación"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "demostrar",
+      "probar",
+      "Acreditar"
+     ]
+    },
+    {
+     "blue": [
+      "creer"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:175",
+  "level": "B2",
+  "es": "asediar",
+  "type": "POLY",
+  "translation": "Kringsetje • Plage",
+  "forms": [
+   "asediar",
+   "asediaron",
+   "asedian",
+   "asediado"
+  ],
+  "explanation": [
+   "Hovudpoeng: asediar tyder å kringsetje ein by eller ei festning med soldatar, men i overført tyding tyder det å plage nokon utan stans.",
+   "I krig tyder asediar at ingen kjem verken inn eller ut: asediar un castillo.",
+   "Framfor det ein plagar nokon med, står con: asediar con preguntas, asediar con llamadas."
+  ],
+  "examples": [
+   {
+    "es": "El ejército asedió la ciudad durante un año.",
+    "lv": "Hæren kringsette byen i eit heilt år."
+   },
+   {
+    "es": "Los periodistas asediaron a la actriz con preguntas.",
+    "lv": "Journalistane plaga skodespelaren med spørsmål."
+   },
+   {
+    "es": "Los enemigos asediaron el castillo.",
+    "lv": "Fiendane kringsette borga."
+   },
+   {
+    "es": "Los vendedores asedian a los turistas en la playa.",
+    "lv": "Seljarane plagar turistane på stranda."
+   },
+   {
+    "es": "El futbolista se siente asediado por los fans.",
+    "lv": "Fotballspelaren kjenner seg plaga av fansen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "rodear",
+    "meaning": "omringe; liggje rundt",
+    "example": "Un muro rodea el jardín. – Ein mur ligg rundt hagen."
+   },
+   {
+    "word": "molestar",
+    "meaning": "uroe; plage",
+    "example": "No molestes a tu hermana. – Ikkje plag syster di."
+   },
+   {
+    "word": "el asedio",
+    "meaning": "kringsetjing",
+    "example": "El asedio terminó en primavera. – Kringsetjinga tok slutt om våren."
+   }
+  ],
+  "tip": [
+   "Er objektet ciudad eller castillo, tyder det å kringsetje; er det eit menneske, tyder det å plage.",
+   "Tenk deg ein kjendis med journalistar på alle kantar: Kjendisen er òg som ei kringsett festning."
+  ],
+  "important": [
+   "Seksuell trakassering eller langvarig forfølging heiter acosar og el acoso.",
+   "Å berre stå rundt noko heiter rodear; asediar inneber alltid eit press."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "asediar"
+     ],
+     "purple": [
+      "kringsetje",
+      "plage"
+     ]
+    },
+    {
+     "blue": [
+      "asediar",
+      "asediar un castillo"
+     ]
+    },
+    {
+     "blue": [
+      "con",
+      "asediar con preguntas",
+      "asediar con llamadas"
+     ],
+     "purple": [
+      "plagar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "asedió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kringsette"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asediaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "plaga"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asediaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kringsette"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asedian"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "plagar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asediado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "plaga"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "rodear"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "omringe",
+       "liggje rundt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "molestar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uroe",
+       "plage"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el asedio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kringsetjing"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ciudad",
+      "castillo"
+     ],
+     "purple": [
+      "kringsetje",
+      "plage"
+     ]
+    },
+    {
+     "purple": [
+      "kringsett"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "acosar",
+      "el acoso"
+     ]
+    },
+    {
+     "blue": [
+      "rodear",
+      "asediar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:192",
+  "level": "B2",
+  "es": "rescatar",
+  "type": "POLY",
+  "translation": "Redde • Få tilbake",
+  "forms": [
+   "rescatar",
+   "rescataron",
+   "rescató",
+   "rescatado"
+  ],
+  "explanation": [
+   "Hovudpoeng: rescatar tyder å redde eit menneske eller eit dyr frå fare, men når det gjeld ting, pengar eller minne, tyder det å få tilbake.",
+   "Framfor staden ein reddar nokon frå, står de: rescatar a alguien del mar.",
+   "Ein får tilbake noko som var borte eller gløymt: rescatar una tradición."
+  ],
+  "examples": [
+   {
+    "es": "Los bomberos rescataron a un gato del tejado.",
+    "lv": "Brannfolka redda ein katt ned frå taket."
+   },
+   {
+    "es": "El técnico rescató las fotos del ordenador roto.",
+    "lv": "Teknikaren fekk tilbake bileta frå den øydelagde datamaskina."
+   },
+   {
+    "es": "Un barco rescató a los pescadores.",
+    "lv": "Eit skip redda fiskarane."
+   },
+   {
+    "es": "Quieren rescatar una fiesta antigua del pueblo.",
+    "lv": "Dei vil få tilbake ein gammal fest i landsbyen."
+   },
+   {
+    "es": "El perro fue rescatado de la calle.",
+    "lv": "Hunden vart redda frå gata."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "salvar",
+    "meaning": "redde",
+    "example": "El médico le salvó la vida. – Legen redda livet hans."
+   },
+   {
+    "word": "recuperar",
+    "meaning": "få tilbake",
+    "example": "He recuperado mi maleta. – Eg har fått tilbake kofferten min."
+   },
+   {
+    "word": "el rescate",
+    "meaning": "redning; løysepengar",
+    "example": "El rescate duró toda la noche. – Redningsaksjonen varte heile natta."
+   }
+  ],
+  "tip": [
+   "Er objektet eit levande vesen, tyder det å redde; er det ein ting, data eller ein tradisjon, tyder det å få tilbake.",
+   "Substantivet el rescate er både redninga og pengane som kidnapparar krev."
+  ],
+  "important": [
+   "Når objektet er eit menneske, må a vere med: rescatar a un niño, men rescatar un documento.",
+   "Å rett og slett finne att nøklar ein har mista, heiter encontrar, ikkje rescatar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "rescatar"
+     ],
+     "purple": [
+      "redde",
+      "få tilbake"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "rescatar a alguien del mar"
+     ],
+     "purple": [
+      "reddar"
+     ]
+    },
+    {
+     "blue": [
+      "rescatar una tradición"
+     ],
+     "purple": [
+      "får tilbake"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "rescataron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "redda"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rescató"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fekk tilbake"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rescató"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "redda"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rescatar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "få tilbake"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rescatado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "redda"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "salvar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "redde"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "recuperar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "få tilbake"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el rescate"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "redning",
+       "løysepengar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "redde",
+      "få tilbake"
+     ]
+    },
+    {
+     "blue": [
+      "el rescate"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "a",
+      "rescatar a un niño",
+      "rescatar un documento"
+     ]
+    },
+    {
+     "blue": [
+      "encontrar",
+      "rescatar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:195",
+  "level": "B2",
+  "es": "reventar",
+  "type": "POLY",
+  "translation": "Sprekke • Irritere",
+  "forms": [
+   "reventar",
+   "revienta",
+   "reventó",
+   "reventado"
+  ],
+  "explanation": [
+   "Hovudpoeng: reventar tyder å sprekke med stor kraft, til dømes om eit dekk eller ein ballong, men i daglegtale tyder me revienta «det irriterer meg kraftig».",
+   "I presens blir e til ie: reviento, revientas, revienta, men reventamos.",
+   "I tydinga «å irritere» byggjer ein setninga som med gustar: me revienta esperar."
+  ],
+  "examples": [
+   {
+    "es": "El globo reventó en mi mano.",
+    "lv": "Ballongen sprakk i handa mi."
+   },
+   {
+    "es": "Me revienta la gente que habla en el cine.",
+    "lv": "Folk som snakkar på kino, irriterer meg."
+   },
+   {
+    "es": "La rueda reventó en la autopista.",
+    "lv": "Dekket sprakk på motorvegen."
+   },
+   {
+    "es": "La tubería ha reventado por el frío.",
+    "lv": "Røyret har sprokke på grunn av kulda."
+   },
+   {
+    "es": "Le revienta levantarse temprano.",
+    "lv": "Det irriterer han å stå opp tidleg."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "explotar",
+    "meaning": "eksplodere",
+    "example": "La bomba no explotó. – Bomba eksploderte ikkje."
+   },
+   {
+    "word": "romperse",
+    "meaning": "bli knust; gå sund",
+    "example": "El vaso se rompió. – Glaset vart knust."
+   },
+   {
+    "word": "molestar",
+    "meaning": "plage; irritere",
+    "example": "Me molesta el humo. – Røyken plagar meg."
+   }
+  ],
+  "tip": [
+   "Dekk, ballongar og røyr kan sprekke; med me, te eller le og ei handling tyder det å irritere.",
+   "Estoy reventado tyder i daglegtale «eg er heilt utsliten»."
+  ],
+  "important": [
+   "Den andre tydinga er kraftig daglegtale. Det er høflegare å seie me molesta mucho.",
+   "Utropet ¡Que reviente! er svært grovt, så ikkje bruk det."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "reventar",
+      "me revienta"
+     ],
+     "purple": [
+      "sprekke",
+      "irriterer"
+     ]
+    },
+    {
+     "blue": [
+      "e",
+      "ie",
+      "reviento",
+      "revientas",
+      "revienta",
+      "reventamos"
+     ]
+    },
+    {
+     "blue": [
+      "gustar",
+      "me revienta esperar"
+     ],
+     "purple": [
+      "irritere"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "reventó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sprakk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "revienta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "irriterer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reventó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sprakk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reventado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sprokke"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "revienta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "irriterer"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "explotar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "eksplodere"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "romperse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bli knust",
+       "gå sund"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "molestar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "plage",
+       "irritere"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "me",
+      "te",
+      "le"
+     ],
+     "purple": [
+      "sprekke",
+      "irritere"
+     ]
+    },
+    {
+     "blue": [
+      "Estoy reventado"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "me molesta mucho"
+     ]
+    },
+    {
+     "blue": [
+      "¡Que reviente!"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:258",
+  "level": "B2",
+  "es": "hinchar",
+  "type": "POLY",
+  "translation": "Blåse opp • Overdrive • Hovne opp",
+  "forms": [
+   "hinchar",
+   "hincha",
+   "hinchó",
+   "hinchado",
+   "hincharse"
+  ],
+  "explanation": [
+   "Hovudpoeng: hinchar tyder å blåse opp noko med luft, til dømes ein ballong eller eit dekk, men når det gjeld nyhende og tal, tyder det å overdrive.",
+   "Med se tyder det å hovne opp når det er snakk om kroppen: se me ha hinchado el pie — foten min har hovna opp.",
+   "Verbet er regelrett: hincho, hinchas, hincha."
+  ],
+  "examples": [
+   {
+    "es": "Papá hincha los globos para la fiesta.",
+    "lv": "Pappa blæs opp ballongane til festen."
+   },
+   {
+    "es": "El periódico hinchó la noticia.",
+    "lv": "Avisa overdreiv nyhendet."
+   },
+   {
+    "es": "Se me ha hinchado la rodilla.",
+    "lv": "Kneet mitt har hovna opp."
+   },
+   {
+    "es": "Tengo que hinchar las ruedas de la bici.",
+    "lv": "Eg må pumpe opp sykkeldekka."
+   },
+   {
+    "es": "No hinches la historia, solo fue un susto.",
+    "lv": "Ikkje overdriv historia, du vart berre litt skremd."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "inflar",
+    "meaning": "blåse opp",
+    "example": "Infla el flotador, por favor. – Blås opp baderingen, er du snill."
+   },
+   {
+    "word": "exagerar",
+    "meaning": "overdrive",
+    "example": "No exageres, no es tan caro. – Ikkje overdriv, det er ikkje så dyrt."
+   },
+   {
+    "word": "soplar",
+    "meaning": "blåse",
+    "example": "Sopla las velas. – Blås ut lysa."
+   }
+  ],
+  "tip": [
+   "Ballongar og dekk kan ein blåse opp, med noticia eller historia tyder det å overdrive, og med se om ein fot eller eit auge tyder det å hovne opp.",
+   "Hincharse a eller hincharse de tyder å gjere noko utan måtehald: me hinché de cerezas — eg stappa i meg kirsebær."
+  ],
+  "important": [
+   "El hincha og la hincha er ein fotballsupporter, mann eller kvinne.",
+   "Å blåse på eit lys eller ei varm suppe heiter soplar, ikkje hinchar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hinchar"
+     ],
+     "purple": [
+      "blåse opp",
+      "overdrive"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "se me ha hinchado el pie"
+     ],
+     "purple": [
+      "hovne opp",
+      "hovna opp"
+     ]
+    },
+    {
+     "blue": [
+      "hincho",
+      "hinchas",
+      "hincha"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "hincha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "blæs opp"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hinchó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "overdreiv"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hinchado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hovna opp"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hinchar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pumpe opp"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hinches"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "overdriv"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "inflar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "blåse opp"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "exagerar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "overdrive"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "soplar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "blåse"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "noticia",
+      "historia",
+      "se"
+     ],
+     "purple": [
+      "blåse opp",
+      "overdrive",
+      "hovne opp"
+     ]
+    },
+    {
+     "blue": [
+      "Hincharse a",
+      "hincharse de",
+      "me hinché de cerezas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "El hincha",
+      "la hincha"
+     ]
+    },
+    {
+     "blue": [
+      "soplar",
+      "hinchar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:304",
+  "level": "B2",
+  "es": "incubar",
+  "type": "POLY",
+  "translation": "Ruge • Utvikle seg",
+  "forms": [
+   "incubar",
+   "incuba",
+   "incuban",
+   "incubando"
+  ],
+  "explanation": [
+   "Hovudpoeng: incubar tyder å ruge på egg, men om ein sjukdom tyder det at han alt utviklar seg i kroppen sjølv om ingenting er synleg enno.",
+   "Om sjukdom seier ein incubar una gripe: Ein er smitta, men er ikkje ordentleg sjuk enno.",
+   "Med se kan òg ei krise eller ein konflikt utvikle seg i det skjulte: la crisis se incubaba."
+  ],
+  "examples": [
+   {
+    "es": "La gallina incuba los huevos.",
+    "lv": "Høna rugar på egga."
+   },
+   {
+    "es": "El virus se incuba en cinco días.",
+    "lv": "Viruset utviklar seg på fem dagar."
+   },
+   {
+    "es": "Los pingüinos emperador incuban un solo huevo.",
+    "lv": "Keisarpingvinar rugar på berre eitt egg."
+   },
+   {
+    "es": "Creo que estoy incubando una gripe.",
+    "lv": "Eg trur det er ein influensa som utviklar seg i kroppen min."
+   },
+   {
+    "es": "El conflicto se incubó durante años.",
+    "lv": "Konflikten utvikla seg gjennom fleire år."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "poner huevos",
+    "meaning": "leggje egg",
+    "example": "Esta gallina pone huevos muy grandes. – Denne høna legg svært store egg."
+   },
+   {
+    "word": "contagiar",
+    "meaning": "smitte",
+    "example": "Me has contagiado el resfriado. – Du har smitta meg med forkjølinga di."
+   },
+   {
+    "word": "enfermar",
+    "meaning": "bli sjuk",
+    "example": "Enfermó durante el viaje. – Ho vart sjuk på reisa."
+   }
+  ],
+  "tip": [
+   "Står det ein fugl eller huevos ved sida av, tyder det å ruge; med virus, gripe eller crisis tyder det å utvikle seg.",
+   "El período de incubación er tida frå ein blir smitta, til dei første symptoma kjem."
+  ],
+  "important": [
+   "Incubar tyder ikkje «å vere sjuk»: Det er tida før symptoma kjem.",
+   "Å leggje eit egg heiter poner un huevo, ikkje incubar un huevo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "incubar"
+     ],
+     "purple": [
+      "ruge",
+      "utviklar seg"
+     ]
+    },
+    {
+     "blue": [
+      "incubar una gripe"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "la crisis se incubaba"
+     ],
+     "purple": [
+      "utvikle seg"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "incuba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rugar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "incuba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "utviklar seg"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "incuban"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rugar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "incubando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "utviklar seg"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "incubó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "utvikla seg"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "poner huevos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "leggje egg"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "contagiar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "smitte"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "enfermar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bli sjuk"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "huevos",
+      "virus",
+      "gripe",
+      "crisis"
+     ],
+     "purple": [
+      "ruge",
+      "utvikle seg"
+     ]
+    },
+    {
+     "blue": [
+      "El período de incubación"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Incubar"
+     ]
+    },
+    {
+     "blue": [
+      "poner un huevo",
+      "incubar un huevo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:374",
+  "level": "B2",
+  "es": "desmentir",
+  "type": "POLY",
+  "translation": "Dementere • Motbevise",
+  "forms": [
+   "desmentir",
+   "desmiente",
+   "desmienten",
+   "desmintió"
+  ],
+  "explanation": [
+   "Hovudpoeng: desmentir tyder å dementere, altså å gå ut med at eit nyhende ikkje er sant, eller å motbevise — å vise med fakta at det er feil.",
+   "Er subjektet eit menneske, tyder det vanlegvis å dementere; er det pruebas eller datos, tyder det å motbevise.",
+   "Stamma endrar seg: i presens desmiento, desmiente, i fortid desmintió, desmintieron."
+  ],
+  "examples": [
+   {
+    "es": "El ministro desmintió la noticia.",
+    "lv": "Ministeren dementerte nyhendet."
+   },
+   {
+    "es": "Las pruebas desmienten sus palabras.",
+    "lv": "Prova motbeviser det han seier."
+   },
+   {
+    "es": "La cantante desmiente que esté enferma.",
+    "lv": "Songaren dementerer at ho er sjuk."
+   },
+   {
+    "es": "Los números desmienten esa teoría.",
+    "lv": "Tala motbeviser den teorien."
+   },
+   {
+    "es": "El club no quiso desmentir el rumor.",
+    "lv": "Klubben ville ikkje dementere ryktet."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "negar",
+    "meaning": "nekte; avslå",
+    "example": "Negó con la cabeza. – Han rista på hovudet."
+   },
+   {
+    "word": "mentir",
+    "meaning": "lyge",
+    "example": "No me mientas. – Ikkje lyg for meg."
+   },
+   {
+    "word": "confirmar",
+    "meaning": "stadfeste",
+    "example": "El hotel confirmó la reserva. – Hotellet stadfesta bestillinga."
+   }
+  ],
+  "tip": [
+   "Inne i ordet finn du mentir (å lyge): desmentir er å seie eller vise at noko er løgn.",
+   "I nyhenda ser ein ofte ordparet confirmar o desmentir — stadfeste eller dementere."
+  ],
+  "important": [
+   "Ein dementerer eit nyhende eller eit rykte. Når eit barn nektar for at det har gjort noko gale, seier ein negar.",
+   "I fortid heiter det desmintió, ikkje «desmentió»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "desmentir"
+     ],
+     "purple": [
+      "dementere",
+      "motbevise"
+     ]
+    },
+    {
+     "blue": [
+      "pruebas",
+      "datos"
+     ],
+     "purple": [
+      "dementere",
+      "motbevise"
+     ]
+    },
+    {
+     "blue": [
+      "desmiento",
+      "desmiente",
+      "desmintió",
+      "desmintieron"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "desmintió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dementerte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desmienten"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "motbeviser"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desmiente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dementerer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desmienten"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "motbeviser"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desmentir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dementere"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "negar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nekte",
+       "avslå"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mentir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lyge"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "confirmar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stadfeste"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mentir",
+      "desmentir"
+     ]
+    },
+    {
+     "blue": [
+      "confirmar o desmentir"
+     ],
+     "purple": [
+      "dementere"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "negar"
+     ],
+     "purple": [
+      "dementerer"
+     ]
+    },
+    {
+     "blue": [
+      "desmintió"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:419",
+  "level": "B2",
+  "es": "espinoso",
+  "type": "POLY",
+  "translation": "Tornete • Ømtolig",
+  "forms": [
+   "espinoso",
+   "espinosa",
+   "espinosos",
+   "espinosas"
+  ],
+  "explanation": [
+   "Hovudpoeng: espinoso tyder tornete når det gjeld ei plante, men om eit spørsmål eller eit tema tyder det ømtolig, altså vanskeleg og ubehageleg.",
+   "Ordet kjem av la espina — torn, pigg, og òg fiskebein.",
+   "Det som er ømtolig, er som regel asunto, tema eller cuestión: un tema espinoso."
+  ],
+  "examples": [
+   {
+    "es": "El cactus es una planta espinosa.",
+    "lv": "Kaktusen er ei tornete plante."
+   },
+   {
+    "es": "El dinero es un tema espinoso en mi familia.",
+    "lv": "Pengar er eit ømtolig tema i familien min."
+   },
+   {
+    "es": "El camino está lleno de arbustos espinosos.",
+    "lv": "Stien er full av tornete buskar."
+   },
+   {
+    "es": "El periodista hizo una pregunta espinosa.",
+    "lv": "Journalisten stilte eit ømtolig spørsmål."
+   },
+   {
+    "es": "Las ramas espinosas me rompieron la camisa.",
+    "lv": "Dei tornete greinene reiv sund skjorta mi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "delicado",
+    "meaning": "delikat; skjør",
+    "example": "Es un asunto delicado. – Det er ei delikat sak."
+   },
+   {
+    "word": "difícil",
+    "meaning": "vanskeleg",
+    "example": "El examen fue difícil. – Eksamenen var vanskeleg."
+   },
+   {
+    "word": "liso",
+    "meaning": "glatt",
+    "example": "Esta hoja es lisa y verde. – Dette bladet er glatt og grønt."
+   }
+  ],
+  "tip": [
+   "Ei plante er tornete, eit samtaleemne er ømtolig.",
+   "Tenk deg at det er best å halde fingrane unna både ein tornete busk og eit ømtolig spørsmål."
+  ],
+  "important": [
+   "Tornen på ei rose og beinet i ein fisk er same ordet: la espina.",
+   "Ikkje bland det saman med las espinacas — det er spinat."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "espinoso"
+     ],
+     "purple": [
+      "tornete",
+      "ømtolig"
+     ]
+    },
+    {
+     "blue": [
+      "la espina"
+     ]
+    },
+    {
+     "blue": [
+      "asunto",
+      "tema",
+      "cuestión",
+      "un tema espinoso"
+     ],
+     "purple": [
+      "ømtolig"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "espinosa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tornete"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espinoso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ømtolig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espinosos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tornete"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espinosa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ømtolig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espinosas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tornete"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "delicado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "delikat",
+       "skjør"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "difícil"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vanskeleg"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "liso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "glatt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "tornete",
+      "ømtolig"
+     ]
+    },
+    {
+     "purple": [
+      "tornete",
+      "ømtolig"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la espina"
+     ]
+    },
+    {
+     "blue": [
+      "las espinacas"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:436",
+  "level": "B2",
+  "es": "el rodaje",
+  "type": "POLY",
+  "translation": "Filminnspeling • Innkøyring",
+  "forms": [
+   "rodaje"
+  ],
+  "explanation": [
+   "Hovudpoeng: rodaje er innspeling av ein film, men for ein ny bil eller motor er det innkøyring, dei første skånsame kilometrane.",
+   "Begge tydingane kjem av rodar: å rulle og òg å filme.",
+   "I overført tyding er tener rodaje «å ha erfaring»: al equipo le falta rodaje."
+  ],
+  "examples": [
+   {
+    "es": "El rodaje de la serie duró tres meses.",
+    "lv": "Innspelinga av serien varte i tre månader."
+   },
+   {
+    "es": "El coche nuevo todavía está en rodaje.",
+    "lv": "Den nye bilen er framleis under innkøyring."
+   },
+   {
+    "es": "Cortaron la calle por un rodaje.",
+    "lv": "Dei stengde gata på grunn av ei filminnspeling."
+   },
+   {
+    "es": "Durante el rodaje, no corras mucho con la moto.",
+    "lv": "Ikkje køyr for fort med motorsykkelen under innkøyringa."
+   },
+   {
+    "es": "La actriz se puso enferma en pleno rodaje.",
+    "lv": "Skodespelaren vart sjuk midt under innspelinga."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el montaje",
+    "meaning": "klipping; montering",
+    "example": "El montaje del vídeo es difícil. – Klippinga av videoen er vanskeleg."
+   },
+   {
+    "word": "la rueda",
+    "meaning": "hjul",
+    "example": "La bici tiene una rueda nueva. – Sykkelen har eit nytt hjul."
+   },
+   {
+    "word": "la película",
+    "meaning": "film",
+    "example": "La película dura dos horas. – Filmen varer i to timar."
+   }
+  ],
+  "tip": [
+   "Med película, serie eller actor er det ei filminnspeling, med coche, moto eller motor er det innkøyring.",
+   "Å filme heiter rodar: Rodaron la película en Almería."
+  ],
+  "important": [
+   "Å ta opp ein heimevideo med telefonen heiter grabar. El rodaje er innspelinga av ein ordentleg film eller serie.",
+   "Ordet er hankjønn: el rodaje, ikkje «la rodaje»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "rodaje"
+     ],
+     "purple": [
+      "innspeling",
+      "innkøyring"
+     ]
+    },
+    {
+     "blue": [
+      "rodar"
+     ]
+    },
+    {
+     "blue": [
+      "tener rodaje",
+      "al equipo le falta rodaje"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "rodaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Innspelinga"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rodaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "innkøyring"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rodaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "filminnspeling"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rodaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "innkøyringa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rodaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "innspelinga"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el montaje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "klipping",
+       "montering"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la rueda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hjul"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la película"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "film"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "película",
+      "serie",
+      "actor",
+      "coche",
+      "moto",
+      "motor"
+     ],
+     "purple": [
+      "filminnspeling",
+      "innkøyring"
+     ]
+    },
+    {
+     "blue": [
+      "rodar",
+      "Rodaron la película en Almería."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "grabar",
+      "El rodaje"
+     ]
+    },
+    {
+     "blue": [
+      "el rodaje"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:483",
+  "level": "B2",
+  "es": "calar",
+  "type": "POLY",
+  "translation": "Gjere gjennomvåt • Gjennomskode • Slå rot • Bli kvelt (om motor)",
+  "forms": [
+   "calar",
+   "caló",
+   "calado",
+   "calé"
+  ],
+  "explanation": [
+   "Hovudpoeng: calar handlar om å trengje gjennom: Regnet gjer kleda gjennomvåte, du gjennomskodar eit menneske, ein idé slår rot hos folk.",
+   "I daglegtale tyder calar a alguien å gjennomskode nokon, å forstå korleis vedkomande eigentleg er.",
+   "Om ein motor seier ein calarse: se me ha calado el coche — motoren min vart kvelt."
+  ],
+  "examples": [
+   {
+    "es": "La lluvia me caló hasta los huesos.",
+    "lv": "Regnet gjorde meg gjennomvåt heilt inn til beinet."
+   },
+   {
+    "es": "Te he calado: quieres dinero.",
+    "lv": "Eg har gjennomskoda deg: Du vil ha pengar."
+   },
+   {
+    "es": "Su mensaje caló en los jóvenes.",
+    "lv": "Bodskapen hennar slo rot hos dei unge."
+   },
+   {
+    "es": "Se me caló el coche en el semáforo.",
+    "lv": "Motoren min vart kvelt i lyskrysset."
+   },
+   {
+    "es": "Lo calé el primer día: es un mentiroso.",
+    "lv": "Eg gjennomskoda han alt den første dagen: Han er ein løgnar."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "mojar",
+    "meaning": "gjere våt",
+    "example": "No mojes el libro. – Ikkje gjer boka våt."
+   },
+   {
+    "word": "engañar",
+    "meaning": "lure",
+    "example": "A mí no me engañas. – Meg lurer du ikkje."
+   },
+   {
+    "word": "arrancar",
+    "meaning": "starte; rive laus",
+    "example": "El coche no arranca. – Bilen startar ikkje."
+   }
+  ],
+  "tip": [
+   "Regn kan gjere deg gjennomvåt, eit menneske kan ein gjennomskode, ein idé kan slå rot, og med se kan ein motor bli kvelt.",
+   "Uttrykket calado hasta los huesos tyder «våt til skinnet»."
+  ],
+  "important": [
+   "Ikkje bland calar saman med callar (å teie): Éin eller to l-ar endrar tydinga.",
+   "Ein kan òg bruke calarse om menneske: me he calado — eg har vorte gjennomvåt."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "calar"
+     ],
+     "purple": [
+      "gjer",
+      "gjennomvåte",
+      "gjennomskodar",
+      "slår rot"
+     ]
+    },
+    {
+     "blue": [
+      "calar a alguien"
+     ],
+     "purple": [
+      "gjennomskode"
+     ]
+    },
+    {
+     "blue": [
+      "calarse",
+      "se me ha calado el coche"
+     ],
+     "purple": [
+      "vart kvelt"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "caló"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gjorde",
+       "gjennomvåt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "calado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gjennomskoda"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "caló"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "slo rot"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "caló"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vart kvelt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "calé"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gjennomskoda"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "mojar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gjere våt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "engañar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lure"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "arrancar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "starte",
+       "rive laus"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "se"
+     ],
+     "purple": [
+      "gjere",
+      "gjennomvåt",
+      "gjennomskode",
+      "slå rot",
+      "bli kvelt"
+     ]
+    },
+    {
+     "blue": [
+      "calado hasta los huesos"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "calar",
+      "callar",
+      "l"
+     ]
+    },
+    {
+     "blue": [
+      "calarse",
+      "me he calado"
+     ],
+     "purple": [
+      "gjennomvåt"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:484",
+  "level": "B2",
+  "es": "colar",
+  "type": "POLY",
+  "translation": "Sile • Lure på nokon noko • Snike seg inn",
+  "forms": [
+   "colar",
+   "cuela",
+   "colaron",
+   "coló"
+  ],
+  "explanation": [
+   "Hovudpoeng: colar tyder å sile ei væske, men i daglegtale tyder det å lure på nokon noko falskt eller verdilaust.",
+   "Med se tyder det å snike seg inn utan billett eller å snike i køen: colarse en el metro, colarse en la cola.",
+   "I presens blir o til ue: cuelo, cuelas, cuela, men colamos."
+  ],
+  "examples": [
+   {
+    "es": "Cuela el té antes de servirlo.",
+    "lv": "Sil teen før du serverer han."
+   },
+   {
+    "es": "Me colaron un billete falso.",
+    "lv": "Dei lurte på meg ein falsk setel."
+   },
+   {
+    "es": "Se coló en el concierto sin entrada.",
+    "lv": "Han sneik seg inn på konserten utan billett."
+   },
+   {
+    "es": "Hay que colar el caldo.",
+    "lv": "Ein må sile buljongen."
+   },
+   {
+    "es": "¡Eh, no te cueles! Estamos en la cola.",
+    "lv": "Hei, ikkje snik! Vi står i kø."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el colador",
+    "meaning": "sil",
+    "example": "¿Dónde está el colador? – Kvar er silen?"
+   },
+   {
+    "word": "engañar",
+    "meaning": "lure",
+    "example": "El vendedor engañó a mi abuelo. – Seljaren lurte bestefar min."
+   },
+   {
+    "word": "hacer cola",
+    "meaning": "stå i kø",
+    "example": "Hacemos cola para entrar. – Vi står i kø for å kome inn."
+   }
+  ],
+  "tip": [
+   "På kjøkkenet tyder det å sile, med noko falskt å lure på nokon noko, med se å snike seg inn.",
+   "I daglegtale tyder eso no cuela «det er det ingen som trur på»."
+  ],
+  "important": [
+   "Ikkje bland colar saman med la cola: hacer cola er å stå pent i kø, medan colarse er å snike i køen.",
+   "Colarse por alguien er daglegtale: å bli stormforelska i nokon."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "colar"
+     ],
+     "purple": [
+      "sile",
+      "lure på"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "colarse en el metro",
+      "colarse en la cola"
+     ],
+     "purple": [
+      "snike seg inn"
+     ]
+    },
+    {
+     "blue": [
+      "o",
+      "ue",
+      "cuelo",
+      "cuelas",
+      "cuela",
+      "colamos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Cuela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sil"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "colaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lurte på"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "coló"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sneik seg inn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "colar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sile"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cueles"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "snik"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el colador"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sil"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "engañar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lure"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hacer cola"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stå i kø"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "se"
+     ],
+     "purple": [
+      "sile",
+      "lure på",
+      "snike seg inn"
+     ]
+    },
+    {
+     "blue": [
+      "eso no cuela"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "colar",
+      "la cola",
+      "hacer cola",
+      "colarse"
+     ]
+    },
+    {
+     "blue": [
+      "Colarse por alguien"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:623",
+  "level": "B2",
+  "es": "desplegar",
+  "type": "POLY",
+  "translation": "Brette ut • Setje inn • Vise",
+  "forms": [
+   "desplegar",
+   "despliega",
+   "desplegó",
+   "desplegaron"
+  ],
+  "explanation": [
+   "Hovudpoeng: desplegar tyder å brette ut noko som er bretta saman, til dømes eit kart, eit flagg eller vengjer.",
+   "Når det gjeld ein hær, politi eller ei verksemd, tyder det å setje inn eller å setje i gang: desplegar tropas.",
+   "Når det gjeld eigenskapar, tyder det å vise dei for fullt: desplegar energía, desplegar talento."
+  ],
+  "examples": [
+   {
+    "es": "Desplegó el mapa sobre la mesa.",
+    "lv": "Han bretta ut kartet på bordet."
+   },
+   {
+    "es": "El gobierno desplegó mil soldados en la frontera.",
+    "lv": "Regjeringa sette inn tusen soldatar på grensa."
+   },
+   {
+    "es": "La bailarina despliega todo su talento.",
+    "lv": "Dansaren viser heile talentet sitt."
+   },
+   {
+    "es": "El águila despliega las alas.",
+    "lv": "Ørna breier ut vengjene."
+   },
+   {
+    "es": "Los vecinos desplegaron una gran actividad.",
+    "lv": "Naboane sette i gang stor aktivitet."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "doblar",
+    "meaning": "brette; svinge",
+    "example": "Dobla la servilleta. – Brett servietten."
+   },
+   {
+    "word": "abrir",
+    "meaning": "opne",
+    "example": "Abre la ventana. – Opne vindauget."
+   },
+   {
+    "word": "mostrar",
+    "meaning": "vise",
+    "example": "Te muestro mi habitación. – Eg skal vise deg rommet mitt."
+   }
+  ],
+  "tip": [
+   "Papir og stoff kan ein brette ut, soldatar kan ein setje inn, talent og energi kan ein vise.",
+   "Det motsette av den første tydinga er plegar — å brette saman."
+  ],
+  "important": [
+   "I presens blir e til ie: despliego, despliega, men desplegamos.",
+   "I fortid får eg-forma ein u: desplegué, men desplegó."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "desplegar"
+     ],
+     "purple": [
+      "brette ut"
+     ]
+    },
+    {
+     "blue": [
+      "desplegar tropas"
+     ],
+     "purple": [
+      "setje inn"
+     ]
+    },
+    {
+     "blue": [
+      "desplegar energía",
+      "desplegar talento"
+     ],
+     "purple": [
+      "vise"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Desplegó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bretta ut"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desplegó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sette inn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despliega"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "viser"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despliega"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "breier ut"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desplegaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sette i gang"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "doblar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "brette",
+       "svinge"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "abrir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "opne"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mostrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vise"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "brette ut",
+      "setje inn",
+      "vise"
+     ]
+    },
+    {
+     "blue": [
+      "plegar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "e",
+      "ie",
+      "despliego",
+      "despliega",
+      "desplegamos"
+     ]
+    },
+    {
+     "blue": [
+      "u",
+      "desplegué",
+      "desplegó"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:969",
+  "level": "B2",
+  "es": "la fianza",
+  "type": "POLY",
+  "translation": "Depositum • Kausjon",
+  "forms": [
+   "fianza"
+  ],
+  "explanation": [
+   "Hovudpoeng: fianza er eit depositum som ein betaler når ein leiger ei leilegheit eller ein bil, og som ein seinare får tilbake.",
+   "I retten er fianza ein kausjon, pengar som gjer at den arresterte slepp fri fram til rettssaka: en libertad bajo fianza.",
+   "I kontraktar kan det òg vere kausjon i ei anna tyding: Nokon lovar å betale på vegner av ein annan."
+  ],
+  "examples": [
+   {
+    "es": "Pagamos dos meses de fianza por el piso.",
+    "lv": "Vi betalte to månaders leige i depositum for leilegheita."
+   },
+   {
+    "es": "El juez lo dejó libre bajo fianza.",
+    "lv": "Dommaren sette han fri mot kausjon."
+   },
+   {
+    "es": "Mi padre firmó una fianza por mi hermano.",
+    "lv": "Far min skreiv under på ein kausjon for bror min."
+   },
+   {
+    "es": "¿Me devuelven la fianza al final?",
+    "lv": "Får eg tilbake depositumet til slutt?"
+   },
+   {
+    "es": "El banco pide una fianza para dar el crédito.",
+    "lv": "Banken krev kausjon for å gje lånet."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el alquiler",
+    "meaning": "leige",
+    "example": "El alquiler sube cada año. – Leiga går opp kvart år."
+   },
+   {
+    "word": "la garantía",
+    "meaning": "garanti",
+    "example": "El móvil tiene tres años de garantía. – Mobilen har tre års garanti."
+   },
+   {
+    "word": "el fiador",
+    "meaning": "kausjonist",
+    "example": "Mi tío es el fiador. – Onkelen min er kausjonist."
+   }
+  ],
+  "tip": [
+   "Betaler ein pengar for ein bustad eller ein bil og får dei tilbake, er det eit depositum; skriv ein under for ein annan, er det ein kausjon.",
+   "Ordet er i slekt med fiarse — å stole på: No me fío de él."
+  ],
+  "important": [
+   "Garantien på ei vare i butikken heiter la garantía, ikkje la fianza.",
+   "Den som stiller kausjon for ein annan, heiter el fiador eller el avalista."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fianza"
+     ],
+     "purple": [
+      "depositum"
+     ]
+    },
+    {
+     "blue": [
+      "fianza",
+      "en libertad bajo fianza"
+     ],
+     "purple": [
+      "kausjon"
+     ]
+    },
+    {
+     "purple": [
+      "kausjon"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fianza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "depositum"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fianza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kausjon"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fianza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kausjon"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fianza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "depositumet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fianza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kausjon"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el alquiler"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "leige"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la garantía"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "garanti"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el fiador"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kausjonist"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "depositum",
+      "kausjon"
+     ]
+    },
+    {
+     "blue": [
+      "fiarse",
+      "No me fío de él."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la garantía",
+      "la fianza"
+     ]
+    },
+    {
+     "blue": [
+      "el fiador",
+      "el avalista"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:977",
+  "level": "B2",
+  "es": "curtido",
+  "type": "POLY",
+  "translation": "Barka • Garva • Vêrbiten",
+  "forms": [
+   "curtido",
+   "curtida",
+   "curtidos",
+   "curtidas"
+  ],
+  "explanation": [
+   "Hovudpoeng: curtido tyder barka og erfaren når det gjeld eit menneske, men garva når det gjeld skinn som materiale.",
+   "Om andlet og hender tyder det vêrbiten, med ru hud etter vind og sol: un rostro curtido por el sol.",
+   "Ordet kjem av curtir — å garve skinn; livet kan «garve» menneske òg."
+  ],
+  "examples": [
+   {
+    "es": "Es un marinero curtido, no teme las tormentas.",
+    "lv": "Han er ein barka sjømann og er ikkje redd for stormar."
+   },
+   {
+    "es": "El bolso es de piel curtida.",
+    "lv": "Veska er av garva skinn."
+   },
+   {
+    "es": "El campesino tiene la cara curtida por el sol.",
+    "lv": "Bonden har eit andlet som er vêrbite av sola."
+   },
+   {
+    "es": "Son políticos curtidos en mil debates.",
+    "lv": "Dei er politikarar som er barka gjennom tusen debattar."
+   },
+   {
+    "es": "Sus manos curtidas muestran años de trabajo.",
+    "lv": "Dei vêrbitne hendene hans vitnar om mange års arbeid."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "moreno",
+    "meaning": "brun; mørkhåra",
+    "example": "Has vuelto muy moreno de la playa. – Du har kome svært brun tilbake frå stranda."
+   },
+   {
+    "word": "el cuero",
+    "meaning": "lêr; skinn",
+    "example": "Llevo un cinturón de cuero. – Eg har på meg eit lêrbelte."
+   },
+   {
+    "word": "novato",
+    "meaning": "nybyrjar; fersk",
+    "example": "El conductor es novato. – Sjåføren er fersk."
+   }
+  ],
+  "tip": [
+   "Med eit yrke eller med en og ei erfaring tyder det barka, med piel som materiale garva, med cara og manos vêrbiten.",
+   "Curtido en fortel kvar erfaringa kjem frå: curtido en la guerra."
+  ],
+  "important": [
+   "Om ein fin brunfarge etter ferien seier ein moreno. Curtido er ru hud som har vore ute i sola i årevis.",
+   "Ikkje bland det saman med cortado: Det er kaffi med litt mjølk."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "curtido"
+     ],
+     "purple": [
+      "barka",
+      "garva"
+     ]
+    },
+    {
+     "blue": [
+      "un rostro curtido por el sol"
+     ],
+     "purple": [
+      "vêrbiten"
+     ]
+    },
+    {
+     "blue": [
+      "curtir"
+     ],
+     "purple": [
+      "garve"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "curtido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "barka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "curtida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "garva"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "curtida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vêrbite"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "curtidos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "barka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "curtidas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vêrbitne"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "moreno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "brun",
+       "mørkhåra"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cuero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lêr",
+       "skinn"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "novato"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nybyrjar",
+       "fersk"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en",
+      "piel",
+      "cara",
+      "manos"
+     ],
+     "purple": [
+      "barka",
+      "garva",
+      "vêrbiten"
+     ]
+    },
+    {
+     "blue": [
+      "Curtido en",
+      "curtido en la guerra"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "moreno",
+      "Curtido"
+     ]
+    },
+    {
+     "blue": [
+      "cortado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1045",
+  "level": "B2",
+  "es": "la fundición",
+  "type": "POLY",
+  "translation": "Smelting • Støyperi • Støypejern",
+  "forms": [
+   "fundición"
+  ],
+  "explanation": [
+   "Hovudpoeng: fundición er smelting av metall og òg staden der dei gjer det, eit støyperi.",
+   "Som materiale er la fundición støypejern: una estufa de fundición.",
+   "Ordet kjem av fundir — å smelte."
+  ],
+  "examples": [
+   {
+    "es": "La fundición del oro necesita mucho calor.",
+    "lv": "Smelting av gull krev sterk varme."
+   },
+   {
+    "es": "Mi abuelo trabajó en una fundición.",
+    "lv": "Bestefar min arbeidde i eit støyperi."
+   },
+   {
+    "es": "Tenemos una estufa de fundición.",
+    "lv": "Vi har ein omn av støypejern."
+   },
+   {
+    "es": "En esta fundición se hacen campanas.",
+    "lv": "I dette støyperiet lagar dei klokker."
+   },
+   {
+    "es": "El museo explica la fundición del hierro.",
+    "lv": "Museet forklarer smeltinga av jern."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "fundir",
+    "meaning": "smelte",
+    "example": "El sol funde la nieve. – Sola smeltar snøen."
+   },
+   {
+    "word": "el hierro",
+    "meaning": "jern",
+    "example": "La puerta es de hierro. – Døra er av jern."
+   },
+   {
+    "word": "el acero",
+    "meaning": "stål",
+    "example": "El cuchillo es de acero. – Kniven er av stål."
+   }
+  ],
+  "tip": [
+   "Dersom nokon arbeider eller produserer noko der, er det eit støyperi; står det eit metall etter de, er det smelting; er ein omn eller ei panne de fundición, er det støypejern.",
+   "Ordet fundido skildrar noko som er smelta: queso fundido — smelta ost."
+  ],
+  "important": [
+   "Støypejern heiter òg el hierro fundido.",
+   "Ikkje bland det saman med la fundación: Det er ei stifting eller ei grunnlegging."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fundición"
+     ],
+     "purple": [
+      "smelting",
+      "støyperi"
+     ]
+    },
+    {
+     "blue": [
+      "la fundición",
+      "una estufa de fundición"
+     ],
+     "purple": [
+      "støypejern"
+     ]
+    },
+    {
+     "blue": [
+      "fundir"
+     ],
+     "purple": [
+      "smelte"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fundición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Smelting"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fundición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "støyperi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fundición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "støypejern"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fundición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "støyperiet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fundición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "smeltinga"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "fundir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "smelte"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el hierro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jern"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el acero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stål"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de",
+      "de fundición"
+     ],
+     "purple": [
+      "støyperi",
+      "smelting",
+      "støypejern"
+     ]
+    },
+    {
+     "blue": [
+      "fundido",
+      "queso fundido"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el hierro fundido"
+     ],
+     "purple": [
+      "Støypejern"
+     ]
+    },
+    {
+     "blue": [
+      "la fundación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1176",
+  "level": "B2",
+  "es": "secuestrar",
+  "type": "POLY",
+  "translation": "Kidnappe • Beslagleggje",
+  "forms": [
+   "secuestrar",
+   "secuestraron",
+   "secuestró",
+   "secuestrado"
+  ],
+  "explanation": [
+   "Hovudpoeng: secuestrar tyder å kidnappe eit menneske eller kapre eit fly og halde nokon fanga for å oppnå noko.",
+   "I juridisk språk tyder secuestrar å beslagleggje etter eit rettsleg vedtak, til dømes eit blad, ei bok eller eigedelar.",
+   "Kven som gjer det, avgjer ofte tydinga: Ein forbrytar kidnappar, medan el juez lèt noko beslagleggje."
+  ],
+  "examples": [
+   {
+    "es": "Secuestraron al hijo del empresario.",
+    "lv": "Dei kidnappa sonen til forretningsmannen."
+   },
+   {
+    "es": "El juez ordenó secuestrar la revista.",
+    "lv": "Dommaren gav ordre om å beslagleggje bladet."
+   },
+   {
+    "es": "Dos hombres secuestraron el avión.",
+    "lv": "To menn kapra flyet."
+   },
+   {
+    "es": "El juzgado secuestró todos los ejemplares del libro.",
+    "lv": "Domstolen beslagla alle eksemplara av boka."
+   },
+   {
+    "es": "El periodista estuvo secuestrado tres meses.",
+    "lv": "Journalisten var kidnappa i tre månader."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "robar",
+    "meaning": "stele",
+    "example": "Alguien robó el cuadro. – Nokon stal måleriet."
+   },
+   {
+    "word": "el rehén",
+    "meaning": "gissel",
+    "example": "Los rehenes están libres. – Gisla er frie."
+   },
+   {
+    "word": "embargar",
+    "meaning": "ta utlegg i",
+    "example": "El banco embargó la casa. – Banken tok utlegg i huset."
+   }
+  ],
+  "tip": [
+   "Er objektet eit menneske, tyder det å kidnappe, og med eit fly å kapre; står det juez og ei utgjeving eller eigedelar, tyder det å beslagleggje.",
+   "Substantivet el secuestro er ei kidnapping, og el secuestrador er ein kidnappar."
+  ],
+  "important": [
+   "Å stele ein ting heiter robar. Om ein forbrytar bruker ein secuestrar når det gjeld menneske eller eit transportmiddel med menneske i.",
+   "Å ta utlegg i eit hus på grunn av gjeld heiter vanlegvis embargar, ikkje secuestrar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "secuestrar"
+     ],
+     "purple": [
+      "kidnappe",
+      "kapre"
+     ]
+    },
+    {
+     "blue": [
+      "secuestrar"
+     ],
+     "purple": [
+      "beslagleggje"
+     ]
+    },
+    {
+     "blue": [
+      "el juez"
+     ],
+     "purple": [
+      "kidnappar",
+      "beslagleggje"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Secuestraron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kidnappa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "secuestrar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "beslagleggje"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "secuestraron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kapra"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "secuestró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "beslagla"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "secuestrado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kidnappa"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "robar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stele"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el rehén"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gissel"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "embargar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ta utlegg i"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "juez"
+     ],
+     "purple": [
+      "kidnappe",
+      "kapre",
+      "beslagleggje"
+     ]
+    },
+    {
+     "blue": [
+      "el secuestro",
+      "el secuestrador"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "robar",
+      "secuestrar"
+     ]
+    },
+    {
+     "blue": [
+      "embargar",
+      "secuestrar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1264",
+  "level": "B2",
+  "es": "hermético",
+  "type": "POLY",
+  "translation": "Hermetisk • Innelukka • Vanskeleg å forstå",
+  "forms": [
+   "hermético",
+   "hermética",
+   "herméticos"
+  ],
+  "explanation": [
+   "Hovudpoeng: hermético tyder hermetisk, så tett lukka at verken luft eller vatn slepp gjennom.",
+   "Om eit menneske tyder det innelukka: ein som ikkje fortel kva han eller ho tenkjer eller føler.",
+   "Om poesi eller ein tekst tyder det vanskeleg å forstå: un poema hermético."
+  ],
+  "examples": [
+   {
+    "es": "Guarda el queso en un recipiente hermético.",
+    "lv": "Oppbevar osten i ein hermetisk lukka boks."
+   },
+   {
+    "es": "Mi jefe es muy hermético, nunca habla de su vida.",
+    "lv": "Sjefen min er svært innelukka og snakkar aldri om livet sitt."
+   },
+   {
+    "es": "Este poema es hermético para mí.",
+    "lv": "Dette diktet er vanskeleg å forstå for meg."
+   },
+   {
+    "es": "El bote tiene una tapa hermética.",
+    "lv": "Glaset har eit hermetisk tett lok."
+   },
+   {
+    "es": "Escribe textos herméticos que pocos entienden.",
+    "lv": "Ho skriv tekstar som er vanskelege å forstå, og som få skjønar."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cerrado",
+    "meaning": "lukka; stengd",
+    "example": "El museo está cerrado. – Museet er stengt."
+   },
+   {
+    "word": "abierto",
+    "meaning": "open",
+    "example": "Es una chica muy abierta. – Ho er ei svært open jente."
+   },
+   {
+    "word": "claro",
+    "meaning": "klar; tydeleg",
+    "example": "Tu explicación es muy clara. – Forklaringa di er svært klar."
+   }
+  ],
+  "tip": [
+   "Ein behaldar er hermetisk, eit menneske er innelukka, ein tekst er vanskeleg å forstå.",
+   "I alle tydingane er det noko som ikkje slepp gjennom: luft, kjensler eller meining."
+  ],
+  "important": [
+   "Ei låst dør er cerrado con llave, ikkje hermético.",
+   "Eit sjenert menneske er tímido. Ein som er hermético, lèt med vilje vere å røpe noko."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hermético"
+     ],
+     "purple": [
+      "hermetisk"
+     ]
+    },
+    {
+     "purple": [
+      "innelukka"
+     ]
+    },
+    {
+     "blue": [
+      "un poema hermético"
+     ],
+     "purple": [
+      "vanskeleg å forstå"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "hermético"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hermetisk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hermético"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "innelukka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hermético"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vanskeleg å forstå"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hermética"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hermetisk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "herméticos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vanskelege å forstå"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "cerrado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lukka",
+       "stengd"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "abierto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "open"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "claro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "klar",
+       "tydeleg"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "hermetisk",
+      "innelukka",
+      "vanskeleg å forstå"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "cerrado con llave",
+      "hermético"
+     ]
+    },
+    {
+     "blue": [
+      "tímido",
+      "hermético"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1462",
+  "level": "B2",
+  "es": "acuñar",
+  "type": "POLY",
+  "translation": "Prege myntar • Lage eit nytt ord",
+  "forms": [
+   "acuñar",
+   "acuñó",
+   "acuñaron",
+   "acuñan"
+  ],
+  "explanation": [
+   "Hovudpoeng: acuñar tyder å prege myntar og i overført tyding å lage eit nytt ord eller eit nytt omgrep i språket.",
+   "I den første tydinga er objektet moneda eller medalla: acuñar una moneda.",
+   "I den andre tydinga er objektet término, expresión eller palabra: acuñar un término."
+  ],
+  "examples": [
+   {
+    "es": "El país acuñó una moneda nueva.",
+    "lv": "Landet prega ein ny mynt."
+   },
+   {
+    "es": "¿Quién acuñó esta palabra?",
+    "lv": "Kven laga dette ordet?"
+   },
+   {
+    "es": "Los romanos acuñaron monedas de plata.",
+    "lv": "Romarane prega sølvmyntar."
+   },
+   {
+    "es": "Un escritor acuñó el término hace cien años.",
+    "lv": "Ein forfattar laga omgrepet for hundre år sidan."
+   },
+   {
+    "es": "Aquí acuñan medallas de oro.",
+    "lv": "Her pregar dei gullmedaljar."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la moneda",
+    "meaning": "mynt; valuta",
+    "example": "Tengo una moneda de dos euros. – Eg har ein toeuromynt."
+   },
+   {
+    "word": "inventar",
+    "meaning": "finne opp",
+    "example": "¿Quién inventó la bombilla? – Kven fann opp lyspæra?"
+   },
+   {
+    "word": "imprimir",
+    "meaning": "skrive ut; trykkje",
+    "example": "Imprime dos copias, por favor. – Skriv ut to eksemplar, er du snill."
+   }
+  ],
+  "tip": [
+   "Sjå på objektet: Metall kan ein prege, eit ord kan ein lage.",
+   "Eit bilete: Eit nytt ord kjem i omløp som ein ny mynt, og så byrjar alle å bruke det."
+  ],
+  "important": [
+   "Papirpengar blir ikkje prega, men trykte: imprimir billetes.",
+   "Ikkje bland det saman med cuñado: el cuñado er ein svoger."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "acuñar"
+     ],
+     "purple": [
+      "prege myntar",
+      "lage"
+     ]
+    },
+    {
+     "blue": [
+      "moneda",
+      "medalla",
+      "acuñar una moneda"
+     ]
+    },
+    {
+     "blue": [
+      "término",
+      "expresión",
+      "palabra",
+      "acuñar un término"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "acuñó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prega"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acuñó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "laga"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acuñaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prega"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acuñó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "laga"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acuñan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pregar"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la moneda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mynt",
+       "valuta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "inventar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "finne opp"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "imprimir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skrive ut",
+       "trykkje"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "prege",
+      "lage"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "imprimir billetes"
+     ],
+     "purple": [
+      "prega"
+     ]
+    },
+    {
+     "blue": [
+      "cuñado",
+      "el cuñado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1641",
+  "level": "B2",
+  "es": "filtrarse",
+  "type": "POLY",
+  "translation": "Sive • Leke ut",
+  "forms": [
+   "filtrarse",
+   "filtra",
+   "filtró",
+   "filtraron",
+   "filtrado"
+  ],
+  "explanation": [
+   "Hovudpoeng: filtrarse tyder å sive eller trengje gjennom når det gjeld vatn og lys, men om hemmelege opplysningar tyder det å leke ut.",
+   "Framfor staden står por: el agua se filtra por la pared.",
+   "Om eit nyhende seier ein filtrarse a la prensa — å leke ut til pressa."
+  ],
+  "examples": [
+   {
+    "es": "El agua se filtra por el techo.",
+    "lv": "Vatnet siv gjennom taket."
+   },
+   {
+    "es": "La noticia se filtró a la prensa.",
+    "lv": "Nyhendet lak ut til pressa."
+   },
+   {
+    "es": "La luz se filtra entre las hojas.",
+    "lv": "Lyset siv inn mellom blada."
+   },
+   {
+    "es": "Se filtraron las preguntas del examen.",
+    "lv": "Eksamensspørsmåla lak ut."
+   },
+   {
+    "es": "La lluvia se ha filtrado hasta el sótano.",
+    "lv": "Regnet har sive heilt ned i kjellaren."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "gotear",
+    "meaning": "drype",
+    "example": "El grifo gotea toda la noche. – Krana dryp heile natta."
+   },
+   {
+    "word": "el filtro",
+    "meaning": "filter",
+    "example": "Cambia el filtro del café. – Byt kaffifilteret."
+   },
+   {
+    "word": "el secreto",
+    "meaning": "løyndom",
+    "example": "Es un secreto entre nosotros. – Det er ein løyndom mellom oss."
+   }
+  ],
+  "tip": [
+   "Vatn og lys kan sive gjennom, medan nyhende, data og bilete kan leke ut.",
+   "Substantivet la filtración passar til begge tydingane: ein lekkasje i veggen eller ein lekkasje av data."
+  ],
+  "important": [
+   "Utan se er det eit menneske som gjer det: filtrar el agua er å filtrere vatn, filtrar una noticia er å la eit nyhende leke ut med vilje.",
+   "Om ei kran som dryp, seier ein gotea. Filtrarse bruker ein når vatnet kjem gjennom veggen eller taket."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "filtrarse"
+     ],
+     "purple": [
+      "sive",
+      "leke ut"
+     ]
+    },
+    {
+     "blue": [
+      "por",
+      "el agua se filtra por la pared"
+     ]
+    },
+    {
+     "blue": [
+      "filtrarse a la prensa"
+     ],
+     "purple": [
+      "leke ut"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "filtra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "siv"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "filtró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lak ut"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "filtra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "siv"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "filtraron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lak ut"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "filtrado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sive"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "gotear"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "drype"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el filtro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "filter"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el secreto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "løyndom"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "sive",
+      "leke ut"
+     ]
+    },
+    {
+     "blue": [
+      "la filtración"
+     ],
+     "purple": [
+      "lekkasje"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "se",
+      "filtrar el agua",
+      "filtrar una noticia"
+     ]
+    },
+    {
+     "blue": [
+      "gotea",
+      "Filtrarse"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1644",
+  "level": "B2",
+  "es": "el simulador",
+  "type": "POLY",
+  "translation": "Simulator • Simulant",
+  "forms": [
+   "simulador",
+   "simuladores",
+   "simuladora"
+  ],
+  "explanation": [
+   "Hovudpoeng: simulador er ein simulator, eit apparat eller eit program som etterliknar røynda, men om eit menneske er det ein simulant, ein som låst som.",
+   "Kva slags apparat det er, seier ein med de: un simulador de vuelo — ein flysimulator.",
+   "Ein kvinneleg simulant er la simuladora, men apparatet er alltid el simulador."
+  ],
+  "examples": [
+   {
+    "es": "Los pilotos entrenan en un simulador.",
+    "lv": "Pilotane trenar i ein simulator."
+   },
+   {
+    "es": "No está enfermo, es un simulador.",
+    "lv": "Han er ikkje sjuk, han er ein simulant."
+   },
+   {
+    "es": "Este simulador calcula tu hipoteca.",
+    "lv": "Denne simulatoren reknar ut bustadlånet ditt."
+   },
+   {
+    "es": "El médico descubrió a la simuladora.",
+    "lv": "Legen avslørte simulanten."
+   },
+   {
+    "es": "En la autoescuela hay dos simuladores.",
+    "lv": "På køyreskulen er det to simulatorar."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "fingir",
+    "meaning": "late som",
+    "example": "Finge que duerme. – Han låst som han søv."
+   },
+   {
+    "word": "el mentiroso",
+    "meaning": "løgnar",
+    "example": "No le creas, es un mentiroso. – Ikkje tru på han, han er ein løgnar."
+   },
+   {
+    "word": "la máquina",
+    "meaning": "maskin",
+    "example": "La máquina está apagada. – Maskina er slått av."
+   }
+  ],
+  "tip": [
+   "Med vuelo, conducción eller hipoteca er det ein simulator, med sjukdom og påtekne plager er det ein simulant.",
+   "Begge tydingane kjem av simular — å etterlikne, å late som."
+  ],
+  "important": [
+   "Om eit menneske er ordet ei skulding: Ein simulador låst berre som om han er sjuk eller ulukkeleg.",
+   "I fotball heiter det simulación når nokon fell utan grunn, og det kan gje gult kort."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "simulador"
+     ],
+     "purple": [
+      "simulator",
+      "simulant"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "un simulador de vuelo"
+     ],
+     "purple": [
+      "flysimulator"
+     ]
+    },
+    {
+     "blue": [
+      "la simuladora",
+      "el simulador"
+     ],
+     "purple": [
+      "simulant"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "simulador"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "simulator"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "simulador"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "simulant"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "simulador"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "simulatoren"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "simuladora"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "simulanten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "simuladores"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "simulatorar"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "fingir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "late som"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el mentiroso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "løgnar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la máquina"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "maskin"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "vuelo",
+      "conducción",
+      "hipoteca"
+     ],
+     "purple": [
+      "simulator",
+      "simulant"
+     ]
+    },
+    {
+     "blue": [
+      "simular"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "simulador"
+     ]
+    },
+    {
+     "blue": [
+      "simulación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1678",
+  "level": "B2",
+  "es": "el vástago",
+  "type": "POLY",
+  "translation": "Skot • Etterkommar",
+  "forms": [
+   "vástago",
+   "vástagos"
+  ],
+  "explanation": [
+   "Hovudpoeng: vástago er eit skot på ei plante, og i overført tyding ein etterkommar, ein son eller ei dotter.",
+   "På planter veks det frå rota eller stammen: un vástago del olivo.",
+   "Om menneske bruker ein ordet i bøker og nyhende, ofte om kjende slekter."
+  ],
+  "examples": [
+   {
+    "es": "Al rosal le ha salido un vástago.",
+    "lv": "Rosebusken har fått eit skot."
+   },
+   {
+    "es": "El rey tuvo tres vástagos.",
+    "lv": "Kongen fekk tre etterkommarar."
+   },
+   {
+    "es": "Corta los vástagos secos del árbol.",
+    "lv": "Klipp av dei tørre skota på treet."
+   },
+   {
+    "es": "Es el último vástago de una familia de músicos.",
+    "lv": "Han er den siste etterkommaren i ein familie av musikarar."
+   },
+   {
+    "es": "Del tronco viejo nació un vástago verde.",
+    "lv": "Frå den gamle stammen voks det fram eit grønt skot."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el hijo",
+    "meaning": "son; barn",
+    "example": "Tengo un hijo y dos hijas. – Eg har ein son og to døtrer."
+   },
+   {
+    "word": "la rama",
+    "meaning": "grein",
+    "example": "El pájaro está en la rama. – Fuglen sit på greina."
+   },
+   {
+    "word": "el antepasado",
+    "meaning": "forfar",
+    "example": "Mis antepasados eran pescadores. – Forfedrane mine var fiskarar."
+   }
+  ],
+  "tip": [
+   "I hagen er det eit skot, i ei slektshistorie er det ein etterkommar.",
+   "Tenk på eit slektstre: Kvart barn er som eit nytt skot på det gamle treet."
+  ],
+  "important": [
+   "Om ditt eige barn seier du mi hijo eller mi hija i daglegtale. Mi vástago høyrest høgtideleg eller spøkefullt ut.",
+   "Ei dotter er òg el vástago: Ordet er alltid hankjønn."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "vástago"
+     ],
+     "purple": [
+      "skot",
+      "etterkommar"
+     ]
+    },
+    {
+     "blue": [
+      "un vástago del olivo"
+     ]
+    },
+    {}
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vástago"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skot"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vástagos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "etterkommarar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vástagos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skota"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vástago"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "etterkommaren"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vástago"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skot"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el hijo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "son",
+       "barn"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la rama"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "grein"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el antepasado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "forfar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "skot",
+      "etterkommar"
+     ]
+    },
+    {
+     "purple": [
+      "skot"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "mi hijo",
+      "mi hija",
+      "Mi vástago"
+     ]
+    },
+    {
+     "blue": [
+      "el vástago"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1754",
+  "level": "B2",
+  "es": "el tímpano",
+  "type": "POLY",
+  "translation": "Trommehinne • Tympanon",
+  "forms": [
+   "tímpano",
+   "tímpanos"
+  ],
+  "explanation": [
+   "Hovudpoeng: tímpano er trommehinna i øyret, den tynne hinna som vibrerer av lyd.",
+   "I arkitekturen er el tímpano eit tympanon: trekanten under taket på eit tempel eller den halvrunde flata over ei kyrkjedør.",
+   "Når det gjeld øyret, står ordet saman med oído og romperse, når det gjeld ein bygning, saman med iglesia, puerta, esculturas."
+  ],
+  "examples": [
+   {
+    "es": "El ruido me rompió el tímpano.",
+    "lv": "Støyen sprengde trommehinna mi."
+   },
+   {
+    "es": "El tímpano de la iglesia tiene figuras de piedra.",
+    "lv": "Tympanonet på kyrkja har figurar av stein."
+   },
+   {
+    "es": "El médico me miró los tímpanos.",
+    "lv": "Legen undersøkte trommehinnene mine."
+   },
+   {
+    "es": "En el tímpano del templo se ve un caballo.",
+    "lv": "På tympanonet på tempelet kan du sjå ein hest."
+   },
+   {
+    "es": "Con el tímpano roto no puedes nadar.",
+    "lv": "Med sprokken trommehinne kan du ikkje symje."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el oído",
+    "meaning": "høyrsel; øyre",
+    "example": "Me duele el oído. – Eg har vondt i øyret."
+   },
+   {
+    "word": "la oreja",
+    "meaning": "øyre",
+    "example": "El perro tiene las orejas largas. – Hunden har lange øyre."
+   },
+   {
+    "word": "el tambor",
+    "meaning": "tromme",
+    "example": "Mi hijo toca el tambor. – Sonen min spelar tromme."
+   }
+  ],
+  "tip": [
+   "Hos legen er det ei trommehinne, på omvising ved eit tempel eller ein katedral er det eit tympanon.",
+   "Tenk på ei tromme: Trommehinna i øyret er spent på same måten som eit trommeskinn."
+  ],
+  "important": [
+   "Paukene i eit orkester heiter vanlegvis los timbales på spansk, ikkje los tímpanos.",
+   "Trykket ligg på første staving, og aksentteiknet er med i fleirtal òg: los tímpanos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tímpano"
+     ],
+     "purple": [
+      "trommehinna"
+     ]
+    },
+    {
+     "blue": [
+      "el tímpano"
+     ],
+     "purple": [
+      "tympanon"
+     ]
+    },
+    {
+     "blue": [
+      "oído",
+      "romperse",
+      "iglesia",
+      "puerta",
+      "esculturas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tímpano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "trommehinna"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tímpano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tympanonet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tímpanos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "trommehinnene"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tímpano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tympanonet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tímpano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "trommehinne"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el oído"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "høyrsel",
+       "øyre"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la oreja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "øyre"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el tambor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tromme"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "trommehinne",
+      "tympanon"
+     ]
+    },
+    {
+     "purple": [
+      "Trommehinna"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "los timbales",
+      "los tímpanos"
+     ]
+    },
+    {
+     "blue": [
+      "los tímpanos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1873",
+  "level": "B2",
+  "es": "digerir",
+  "type": "POLY",
+  "translation": "Fordøye • Ta inn over seg",
+  "forms": [
+   "digerir",
+   "digiere",
+   "digerí",
+   "digerido"
+  ],
+  "explanation": [
+   "Hovudpoeng: digerir tyder å fordøye mat, men når det gjeld eit nyhende, eit nederlag eller ei bok, tyder det å sakte ta det inn over seg.",
+   "Når det er snakk om mat, står ordet saman med estómago, comida: digerir bien la leche.",
+   "Stamma endrar seg: digiero, digiere, men digerimos. I fortid heiter det digirió."
+  ],
+  "examples": [
+   {
+    "es": "Mi abuelo no digiere bien la carne.",
+    "lv": "Bestefar min fordøyer kjøt dårleg."
+   },
+   {
+    "es": "Necesito tiempo para digerir la noticia.",
+    "lv": "Eg treng tid til å ta nyhendet inn over meg."
+   },
+   {
+    "es": "El arroz se digiere fácilmente.",
+    "lv": "Ris er lett å fordøye."
+   },
+   {
+    "es": "Todavía no ha digerido la derrota.",
+    "lv": "Han har enno ikkje teke nederlaget inn over seg."
+   },
+   {
+    "es": "Cené tarde y no digerí bien la cena.",
+    "lv": "Eg åt middag seint og fordøydde ikkje maten godt."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "comer",
+    "meaning": "ete",
+    "example": "Comemos a las dos. – Vi et lunsj klokka to."
+   },
+   {
+    "word": "aceptar",
+    "meaning": "ta imot; godta",
+    "example": "Acepto tu invitación. – Eg tek imot invitasjonen din."
+   },
+   {
+    "word": "masticar",
+    "meaning": "tyggje",
+    "example": "Mastica bien la comida. – Tygg maten godt."
+   }
+  ],
+  "tip": [
+   "Er objektet mat, tyder det å fordøye; er det noticia, derrota eller cambio, tyder det å ta noko inn over seg.",
+   "På norsk kan ein òg «fordøye» eit nyhende, så biletet er lett å forstå."
+  ],
+  "important": [
+   "Digerir er noko som skjer i magen; å tyggje med tennene heiter masticar.",
+   "I fortid heiter det digirió, ikkje «digerió»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "digerir"
+     ],
+     "purple": [
+      "fordøye",
+      "ta",
+      "inn over seg"
+     ]
+    },
+    {
+     "blue": [
+      "estómago",
+      "comida",
+      "digerir bien la leche"
+     ]
+    },
+    {
+     "blue": [
+      "digiero",
+      "digiere",
+      "digerimos",
+      "digirió"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "digiere"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fordøyer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "digerir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ta",
+       "inn over meg"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "digiere"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fordøye"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "digerido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "teke",
+       "inn over seg"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "digerí"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fordøydde"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "comer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ete"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aceptar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ta imot",
+       "godta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "masticar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tyggje"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "noticia",
+      "derrota",
+      "cambio"
+     ],
+     "purple": [
+      "fordøye",
+      "ta",
+      "inn over seg"
+     ]
+    },
+    {
+     "purple": [
+      "fordøye"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Digerir",
+      "masticar"
+     ]
+    },
+    {
+     "blue": [
+      "digirió"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1904",
+  "level": "B2",
+  "es": "el legado",
+  "type": "POLY",
+  "translation": "Arv • Legat (utsending frå paven)",
+  "forms": [
+   "legado"
+  ],
+  "explanation": [
+   "Hovudpoeng: legado er ein arv — eigedelar som nokon testamenterer bort, og òg kultur eller idear som blir att etter eit menneske.",
+   "I historia og i kyrkja er el legado ein legat: el legado del papa — legaten til paven.",
+   "Kva slags kulturell arv det er, seier ein ofte med eit adjektiv: un legado cultural, un legado artístico."
+  ],
+  "examples": [
+   {
+    "es": "El pintor dejó un gran legado.",
+    "lv": "Målaren let etter seg ein stor arv."
+   },
+   {
+    "es": "El papa envió un legado a Francia.",
+    "lv": "Paven sende ein legat til Frankrike."
+   },
+   {
+    "es": "El acueducto es un legado de los romanos.",
+    "lv": "Akvedukten er ein arv etter romarane."
+   },
+   {
+    "es": "El legado habló con el rey en nombre del papa.",
+    "lv": "Legaten snakka med kongen på vegner av paven."
+   },
+   {
+    "es": "Mi abuela dejó un legado de mil euros a la escuela.",
+    "lv": "Bestemor mi let etter seg ein arv på tusen euro til skulen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la herencia",
+    "meaning": "arv",
+    "example": "Compró un barco con la herencia. – Ho kjøpte ein båt for arven."
+   },
+   {
+    "word": "el embajador",
+    "meaning": "ambassadør",
+    "example": "El embajador vive en Madrid. – Ambassadøren bur i Madrid."
+   },
+   {
+    "word": "el testamento",
+    "meaning": "testament",
+    "example": "Mi tía ha hecho testamento. – Tanta mi har skrive testament."
+   }
+  ],
+  "tip": [
+   "Er det noko ein deja eller tek vare på, er det ein arv; er legado ein som sjølv reiser og snakkar, er det ein legat.",
+   "Verbet legar tyder å testamentere bort eller å late etter seg til komande generasjonar."
+  ],
+  "important": [
+   "Ein vanleg arv i familien — hus, pengar — heiter la herencia. El legado bruker ein oftare om kultur eller i testament.",
+   "Ein representant for ein stat i dag heiter el embajador eller el enviado, ikkje el legado."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "legado"
+     ],
+     "purple": [
+      "arv"
+     ]
+    },
+    {
+     "blue": [
+      "el legado",
+      "el legado del papa"
+     ],
+     "purple": [
+      "legat",
+      "legaten"
+     ]
+    },
+    {
+     "blue": [
+      "un legado cultural",
+      "un legado artístico"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "legado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "arv"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "legado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "legat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "legado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "arv"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "legado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Legaten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "legado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "arv"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la herencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "arv"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el embajador"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ambassadør"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el testamento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "testament"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "deja",
+      "legado"
+     ],
+     "purple": [
+      "arv",
+      "legat"
+     ]
+    },
+    {
+     "blue": [
+      "legar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la herencia",
+      "El legado"
+     ],
+     "purple": [
+      "arv"
+     ]
+    },
+    {
+     "blue": [
+      "el embajador",
+      "el enviado",
+      "el legado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1924",
+  "level": "B2",
+  "es": "mediar",
+  "type": "POLY",
+  "translation": "Mekle • Gå (om tid) • Liggje imellom",
+  "forms": [
+   "mediar",
+   "media",
+   "mediaron",
+   "medió",
+   "median"
+  ],
+  "explanation": [
+   "Hovudpoeng: mediar handlar om å vere i midten: å mekle mellom folk som kranglar.",
+   "Om tid tyder det å gå mellom to hendingar: mediaron tres años.",
+   "Om avstand eller skilnad tyder det å liggje imellom to sider: entre los dos pueblos media un río."
+  ],
+  "examples": [
+   {
+    "es": "Mi tía medió en la pelea entre mis primos.",
+    "lv": "Tanta mi mekla i krangelen mellom syskenbarna mine."
+   },
+   {
+    "es": "Entre las dos guerras mediaron veinte años.",
+    "lv": "Det gjekk tjue år mellom dei to krigane."
+   },
+   {
+    "es": "Entre su casa y la mía media un parque.",
+    "lv": "Mellom huset hennar og mitt ligg det ein park."
+   },
+   {
+    "es": "La ONU quiere mediar en el conflicto.",
+    "lv": "FN vil mekle i konflikten."
+   },
+   {
+    "es": "Entre los dos exámenes median solo tres días.",
+    "lv": "Det går berre tre dagar mellom dei to eksamenane."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el mediador",
+    "meaning": "meklar",
+    "example": "Buscamos un mediador neutral. – Vi ser etter ein nøytral meklar."
+   },
+   {
+    "word": "pasar",
+    "meaning": "gå; skje",
+    "example": "El tiempo pasa volando. – Tida flyg."
+   },
+   {
+    "word": "separar",
+    "meaning": "skilje; dele",
+    "example": "Separa la ropa blanca de la negra. – Skil kvitvasken frå dei svarte kleda."
+   }
+  ],
+  "tip": [
+   "Er subjektet eit menneske eller ein organisasjon, tyder det å mekle; er det år eller dagar, tyder det å gå; er det ein stad eller ein ting, tyder det å liggje imellom.",
+   "I ordet høyrer du medio (midten), og det er fellesnemnaren for alle tydingane."
+  ],
+  "important": [
+   "I daglegtale bruker ein pasar om tid: han pasado dos años. Mediar høyrest litterært ut her.",
+   "Media er òg eit anna ord: media hora er ein halvtime, og la media er ei strømpe eller eit gjennomsnitt."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "mediar"
+     ],
+     "purple": [
+      "mekle"
+     ]
+    },
+    {
+     "blue": [
+      "mediaron tres años"
+     ],
+     "purple": [
+      "gå"
+     ]
+    },
+    {
+     "blue": [
+      "entre los dos pueblos media un río"
+     ],
+     "purple": [
+      "liggje imellom"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "medió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mekla"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mediaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gjekk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "media"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ligg"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mediar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mekle"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "median"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "går"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el mediador"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "meklar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pasar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gå",
+       "skje"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "separar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skilje",
+       "dele"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "mekle",
+      "gå",
+      "liggje imellom"
+     ]
+    },
+    {
+     "blue": [
+      "medio"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pasar",
+      "han pasado dos años",
+      "Mediar"
+     ]
+    },
+    {
+     "blue": [
+      "Media",
+      "media hora",
+      "la media"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1955",
+  "level": "B2",
+  "es": "la amonestación",
+  "type": "POLY",
+  "translation": "Åtvaring • Lysing",
+  "forms": [
+   "amonestación",
+   "amonestaciones"
+  ],
+  "explanation": [
+   "Hovudpoeng: amonestación er ei offisiell åtvaring på jobben, på skulen eller i sport.",
+   "I fotball er amonestación ei åtvaring med gult kort.",
+   "I kyrkja er fleirtalsforma las amonestaciones lysing til ekteskap: Ein kunngjer kven som skal gifte seg."
+  ],
+  "examples": [
+   {
+    "es": "El alumno recibió una amonestación por llegar tarde.",
+    "lv": "Eleven fekk ei åtvaring for å kome for seint."
+   },
+   {
+    "es": "El cura leyó las amonestaciones el domingo.",
+    "lv": "Presten las opp lysinga på søndag."
+   },
+   {
+    "es": "Tras dos amonestaciones, el árbitro expulsa al jugador.",
+    "lv": "Etter to åtvaringar viser dommaren ut spelaren."
+   },
+   {
+    "es": "La empresa le envió una amonestación por escrito.",
+    "lv": "Firmaet sende han ei skriftleg åtvaring."
+   },
+   {
+    "es": "Antes de la boda se publican las amonestaciones.",
+    "lv": "Før bryllaupet blir lysinga kunngjord."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la advertencia",
+    "meaning": "åtvaring",
+    "example": "Fue solo una advertencia. – Det var berre ei åtvaring."
+   },
+   {
+    "word": "la multa",
+    "meaning": "bot",
+    "example": "Me pusieron una multa por aparcar mal. – Eg fekk bot for feilparkering."
+   },
+   {
+    "word": "el despido",
+    "meaning": "oppseiing",
+    "example": "El despido fue injusto. – Oppseiinga var urettferdig."
+   }
+  ],
+  "tip": [
+   "På skulen, på jobben og i sport er det ei åtvaring, i kyrkja før eit bryllaup er det lysing.",
+   "Verbet er amonestar: El árbitro amonestó al portero."
+  ],
+  "important": [
+   "I tydinga «lysing» står ordet nesten alltid i fleirtal: las amonestaciones.",
+   "Når ei mor kjeftar på barnet sitt, er det ikkje una amonestación, men una bronca eller una regañina."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "amonestación"
+     ],
+     "purple": [
+      "åtvaring"
+     ]
+    },
+    {
+     "blue": [
+      "amonestación"
+     ],
+     "purple": [
+      "åtvaring"
+     ]
+    },
+    {
+     "blue": [
+      "las amonestaciones"
+     ],
+     "purple": [
+      "lysing"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "amonestación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "åtvaring"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "amonestaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lysinga"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "amonestaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "åtvaringar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "amonestación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "åtvaring"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "amonestaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lysinga"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la advertencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "åtvaring"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la multa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bot"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el despido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "oppseiing"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "åtvaring",
+      "lysing"
+     ]
+    },
+    {
+     "blue": [
+      "amonestar",
+      "El árbitro amonestó al portero."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "las amonestaciones"
+     ],
+     "purple": [
+      "lysing"
+     ]
+    },
+    {
+     "blue": [
+      "una amonestación",
+      "una bronca",
+      "una regañina"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1964",
+  "level": "B2",
+  "es": "el listado",
+  "type": "POLY",
+  "translation": "Liste • Stripete",
+  "forms": [
+   "listado",
+   "listada",
+   "listados"
+  ],
+  "explanation": [
+   "Hovudpoeng: el listado er ei liste, ofte lang og skriven ut frå datamaskina, medan adjektivet listado tyder stripete.",
+   "Framfor det som står på lista, bruker ein de: un listado de precios.",
+   "I tydinga «stripete» står ordet etter substantivet og blir bøygd: una tela listada."
+  ],
+  "examples": [
+   {
+    "es": "Necesito el listado de clientes.",
+    "lv": "Eg treng lista over kundane."
+   },
+   {
+    "es": "La cebra tiene la piel listada.",
+    "lv": "Sebraen har stripete skinn."
+   },
+   {
+    "es": "Mi nombre no está en el listado.",
+    "lv": "Namnet mitt står ikkje på lista."
+   },
+   {
+    "es": "El camarero lleva un chaleco listado.",
+    "lv": "Kelnaren har på seg ein stripete vest."
+   },
+   {
+    "es": "Imprime los listados de la semana.",
+    "lv": "Skriv ut listene for veka."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la lista",
+    "meaning": "liste; stripe",
+    "example": "He hecho la lista de la compra. – Eg har skrive handlelista."
+   },
+   {
+    "word": "de rayas",
+    "meaning": "stripete",
+    "example": "Tengo un jersey de rayas. – Eg har ein stripete genser."
+   },
+   {
+    "word": "listo",
+    "meaning": "klar; smart",
+    "example": "¿Estás listo? – Er du klar?"
+   }
+  ],
+  "tip": [
+   "Med el framfor og de etter er det ei liste, etter eit substantiv for stoff eller skinn tyder det stripete.",
+   "Slik er det med la lista òg: Det er både ei liste og ei stripe."
+  ],
+  "important": [
+   "Handlelista heime er la lista, ikkje el listado.",
+   "Til dagleg heiter ei stripete skjorte una camisa de rayas. Listado er sjeldnare i denne tydinga."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el listado",
+      "listado"
+     ],
+     "purple": [
+      "liste",
+      "stripete"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "un listado de precios"
+     ],
+     "purple": [
+      "lista"
+     ]
+    },
+    {
+     "blue": [
+      "una tela listada"
+     ],
+     "purple": [
+      "stripete"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "listado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lista"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "listada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stripete"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "listado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lista"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "listado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stripete"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "listados"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "listene"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la lista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "liste",
+       "stripe"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "de rayas"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stripete"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "listo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "klar",
+       "smart"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el",
+      "de"
+     ],
+     "purple": [
+      "liste",
+      "stripete"
+     ]
+    },
+    {
+     "blue": [
+      "la lista"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la lista",
+      "el listado"
+     ]
+    },
+    {
+     "blue": [
+      "una camisa de rayas",
+      "Listado"
+     ],
+     "purple": [
+      "stripete"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2081",
+  "level": "B2",
+  "es": "adjudicar",
+  "type": "POLY",
+  "translation": "Tildele • Sikre seg • Ta æra for",
+  "forms": [
+   "adjudicar",
+   "adjudicaron",
+   "adjudicó",
+   "adjudicarse"
+  ],
+  "explanation": [
+   "Hovudpoeng: adjudicar tyder å offisielt tildele nokon ein kontrakt, ei leilegheit, ein pris eller ei vare på auksjon.",
+   "Med se i sport tyder adjudicarse å sikre seg noko: adjudicarse la victoria.",
+   "Med se kan det òg tyde å ta æra for noko ein ikkje har krav på: adjudicarse el mérito."
+  ],
+  "examples": [
+   {
+    "es": "El ayuntamiento adjudicó la obra a una empresa local.",
+    "lv": "Kommunen tildelte eit lokalt firma byggjearbeidet."
+   },
+   {
+    "es": "La ciclista se adjudicó la carrera.",
+    "lv": "Syklisten sikra seg sigeren i løpet."
+   },
+   {
+    "es": "El jefe se adjudicó mi idea.",
+    "lv": "Sjefen tok æra for ideen min."
+   },
+   {
+    "es": "Les adjudicaron un piso barato.",
+    "lv": "Dei vart tildelte ei billeg leilegheit."
+   },
+   {
+    "es": "En la subasta adjudicaron el cuadro por mil euros.",
+    "lv": "På auksjonen vart måleriet selt for tusen euro."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dar",
+    "meaning": "gje",
+    "example": "Dame la sal, por favor. – Gje meg saltet, er du snill."
+   },
+   {
+    "word": "ganar",
+    "meaning": "vinne; tene",
+    "example": "Ganamos el partido. – Vi vann kampen."
+   },
+   {
+    "word": "repartir",
+    "meaning": "dele ut; fordele",
+    "example": "La profesora reparte los libros. – Læraren deler ut bøkene."
+   }
+  ],
+  "tip": [
+   "Utan se er det ein institusjon som tildeler nokon noko, med se skaffar nokon seg noko sjølv: Dei sikrar seg det eller tek æra for det.",
+   "På auksjon tyder ordet ¡Adjudicado! «selt!»."
+  ],
+  "important": [
+   "I fortid skriv ein eg-forma med qu: adjudiqué, men adjudicó.",
+   "Ordet passar ikkje om gåver: Å gje i gåve heiter regalar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "adjudicar"
+     ],
+     "purple": [
+      "tildele"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "adjudicarse",
+      "adjudicarse la victoria"
+     ],
+     "purple": [
+      "sikre seg"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "adjudicarse el mérito"
+     ],
+     "purple": [
+      "ta æra for"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "adjudicó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tildelte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "adjudicó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sikra seg"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "adjudicó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tok æra for"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "adjudicaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tildelte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "adjudicaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "selt"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gje"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ganar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vinne",
+       "tene"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "repartir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dele ut",
+       "fordele"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "se"
+     ],
+     "purple": [
+      "tildeler",
+      "sikrar seg",
+      "tek æra for"
+     ]
+    },
+    {
+     "blue": [
+      "¡Adjudicado!"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "qu",
+      "adjudiqué",
+      "adjudicó"
+     ]
+    },
+    {
+     "blue": [
+      "regalar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2135",
+  "level": "B2",
+  "es": "la villa",
+  "type": "POLY",
+  "translation": "Villa • Småby",
+  "forms": [
+   "villa",
+   "villas"
+  ],
+  "explanation": [
+   "Hovudpoeng: villa er ein villa, eit stort hus med hage, og òg ein småby, ofte med ei lang historie.",
+   "Ein småby skildrar ein med ord som histórica, medieval, marinera: una villa medieval.",
+   "Deltakarlandsbyen i OL heiter la villa olímpica."
+  ],
+  "examples": [
+   {
+    "es": "Alquilaron una villa con piscina.",
+    "lv": "Dei leigde ein villa med symjebasseng."
+   },
+   {
+    "es": "Es una villa medieval con castillo.",
+    "lv": "Det er ein småby frå mellomalderen med ei borg."
+   },
+   {
+    "es": "La villa del actor tiene diez habitaciones.",
+    "lv": "Villaen til skodespelaren har ti rom."
+   },
+   {
+    "es": "Toda la villa celebra la fiesta en agosto.",
+    "lv": "Heile småbyen feirar festen i august."
+   },
+   {
+    "es": "En la costa hay villas muy caras.",
+    "lv": "Ved kysten finst det svært dyre villaer."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el chalé",
+    "meaning": "einebustad",
+    "example": "Viven en un chalé a las afueras. – Dei bur i ein einebustad i utkanten av byen."
+   },
+   {
+    "word": "el pueblo",
+    "meaning": "landsby; folk",
+    "example": "Mi pueblo tiene una sola tienda. – Landsbyen min har berre éin butikk."
+   },
+   {
+    "word": "la ciudad",
+    "meaning": "by",
+    "example": "La ciudad es muy ruidosa. – Byen er svært bråkete."
+   }
+  ],
+  "tip": [
+   "Har han piscina og ein eigar, er det ein villa; har han innbyggjarar og festar, er det ein småby.",
+   "Mange stadnamn byrjar med Villa, til dømes Villanueva — «den nye småbyen»."
+  ],
+  "important": [
+   "Ein vanleg landsby eller småby heiter el pueblo i daglegtale. Villa er ei historisk nemning.",
+   "Madrid blir òg kalla la Villa sjølv om det er ein stor by."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "villa"
+     ],
+     "purple": [
+      "villa",
+      "småby"
+     ]
+    },
+    {
+     "blue": [
+      "histórica",
+      "medieval",
+      "marinera",
+      "una villa medieval"
+     ],
+     "purple": [
+      "småby"
+     ]
+    },
+    {
+     "blue": [
+      "la villa olímpica"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "villa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "villa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "villa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "småby"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "villa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Villaen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "villa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "småbyen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "villas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "villaer"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el chalé"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "einebustad"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pueblo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "landsby",
+       "folk"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la ciudad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "by"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "piscina"
+     ],
+     "purple": [
+      "villa",
+      "småby"
+     ]
+    },
+    {
+     "blue": [
+      "Villa",
+      "Villanueva"
+     ],
+     "purple": [
+      "småbyen"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el pueblo",
+      "Villa"
+     ],
+     "purple": [
+      "småby"
+     ]
+    },
+    {
+     "blue": [
+      "la Villa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2218",
+  "level": "B2",
+  "es": "herido",
+  "type": "POLY",
+  "translation": "Skadd • Såra",
+  "forms": [
+   "herido",
+   "herida",
+   "heridos"
+  ],
+  "explanation": [
+   "Hovudpoeng: herido tyder skadd når det gjeld kroppen, men såra når det gjeld kjensler og stoltheit.",
+   "Kor alvorleg det er, seier ein med grave eller leve: herido grave, herido leve.",
+   "Som substantiv er el herido og la herida ein skadd mann og ei skadd kvinne: hay tres heridos."
+  ],
+  "examples": [
+   {
+    "es": "El soldado está herido en la pierna.",
+    "lv": "Soldaten er skadd i beinet."
+   },
+   {
+    "es": "Se sintió herida por tus palabras.",
+    "lv": "Ho kjende seg såra av orda dine."
+   },
+   {
+    "es": "En el accidente hubo cinco heridos.",
+    "lv": "Det var fem skadde i ulykka."
+   },
+   {
+    "es": "Tiene el orgullo herido.",
+    "lv": "Stoltheita hans er såra."
+   },
+   {
+    "es": "Encontramos un pájaro herido.",
+    "lv": "Vi fann ein skadd fugl."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "enfermo",
+    "meaning": "sjuk",
+    "example": "Mi compañero está enfermo. – Kollegaen min er sjuk."
+   },
+   {
+    "word": "ofendido",
+    "meaning": "fornærma",
+    "example": "Está ofendido porque no lo invitaste. – Han er fornærma fordi du ikkje inviterte han."
+   },
+   {
+    "word": "ileso",
+    "meaning": "uskadd",
+    "example": "El conductor salió ileso. – Sjåføren kom uskadd frå det."
+   }
+  ],
+  "tip": [
+   "Står det ein kroppsdel, ein lege eller ei ulykke i setninga, tyder det skadd; med orgullo, palabras eller sentimientos tyder det såra.",
+   "Verbet er herir: hiere — han skader eller sårar."
+  ],
+  "important": [
+   "La herida er ofte òg «eit sår»: La herida duele. — Såret gjer vondt.",
+   "Ordet byrjar med ein h som ein ikkje uttaler: Skriv herido, ikkje «erido»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "herido"
+     ],
+     "purple": [
+      "skadd",
+      "såra"
+     ]
+    },
+    {
+     "blue": [
+      "grave",
+      "leve",
+      "herido grave",
+      "herido leve"
+     ]
+    },
+    {
+     "blue": [
+      "el herido",
+      "la herida",
+      "hay tres heridos"
+     ],
+     "purple": [
+      "skadd"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "herido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skadd"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "herida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "såra"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "heridos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skadde"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "herido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "såra"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "herido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skadd"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "enfermo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sjuk"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ofendido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fornærma"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ileso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uskadd"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "orgullo",
+      "palabras",
+      "sentimientos"
+     ],
+     "purple": [
+      "skadd",
+      "såra"
+     ]
+    },
+    {
+     "blue": [
+      "herir",
+      "hiere"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "La herida",
+      "La herida duele."
+     ]
+    },
+    {
+     "blue": [
+      "h",
+      "herido"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2277",
+  "level": "B2",
+  "es": "la maldición",
+  "type": "POLY",
+  "translation": "Forbanning • Banneord",
+  "forms": [
+   "maldición",
+   "maldiciones"
+  ],
+  "explanation": [
+   "Hovudpoeng: maldición er ei forbanning som fører med seg ulykke, og òg eit banneord som ein ropar ut i sinne.",
+   "I eventyr seier ein echar una maldición a alguien — å kaste ei forbanning over nokon.",
+   "Om grovt språk seier ein soltar una maldición — å sleppe ut eit banneord."
+  ],
+  "examples": [
+   {
+    "es": "La bruja le echó una maldición al príncipe.",
+    "lv": "Heksa kasta ei forbanning over prinsen."
+   },
+   {
+    "es": "Se golpeó el pie y soltó una maldición.",
+    "lv": "Han slo foten og slepte ut eit banneord."
+   },
+   {
+    "es": "Dicen que esta casa tiene una maldición.",
+    "lv": "Dei seier at det kviler ei forbanning over dette huset."
+   },
+   {
+    "es": "El camionero gritaba maldiciones en el atasco.",
+    "lv": "Lastebilsjåføren ropte banneord i køen."
+   },
+   {
+    "es": "El beso rompió la maldición.",
+    "lv": "Kysset braut forbanninga."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la palabrota",
+    "meaning": "stygt ord",
+    "example": "No digas palabrotas. – Ikkje sei stygge ord."
+   },
+   {
+    "word": "la bendición",
+    "meaning": "velsigning",
+    "example": "El cura le dio su bendición. – Presten gav henne velsigninga si."
+   },
+   {
+    "word": "maldecir",
+    "meaning": "forbanne; banne",
+    "example": "El viejo maldice su suerte. – Den gamle mannen forbannar lagnaden sin."
+   }
+  ],
+  "tip": [
+   "I eventyr med ein trollmann eller ei heks er det ei forbanning, etter eit slag på fingeren er det eit banneord.",
+   "Det nærskylde maldecir hjelper deg å hugse ordet: mal tyder dårleg og decir tyder å seie."
+  ],
+  "important": [
+   "Når du snakkar med barn om stygge ord, seier du las palabrotas. Maldición er meir litterært i denne tydinga.",
+   "Utropet ¡Maldición! tyder «pokker òg!». Ein ser det oftast i filmar og teikneseriar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "maldición"
+     ],
+     "purple": [
+      "forbanning",
+      "banneord"
+     ]
+    },
+    {
+     "blue": [
+      "echar una maldición a alguien"
+     ],
+     "purple": [
+      "forbanning"
+     ]
+    },
+    {
+     "blue": [
+      "soltar una maldición"
+     ],
+     "purple": [
+      "banneord"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "maldición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "forbanning"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "maldición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "banneord"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "maldición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "forbanning"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "maldiciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "banneord"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "maldición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "forbanninga"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la palabrota"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stygt ord"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la bendición"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "velsigning"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "maldecir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "forbanne",
+       "banne"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "forbanning",
+      "banneord"
+     ]
+    },
+    {
+     "blue": [
+      "maldecir",
+      "mal",
+      "decir"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "las palabrotas",
+      "Maldición"
+     ]
+    },
+    {
+     "blue": [
+      "¡Maldición!"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2281",
+  "level": "B2",
+  "es": "el encanto",
+  "type": "POLY",
+  "translation": "Sjarm • Trolldom",
+  "forms": [
+   "encanto",
+   "encantos"
+  ],
+  "explanation": [
+   "Hovudpoeng: encanto er sjarm, det særskilde vi likar ved eit menneske eller ein stad, men i eventyr er det trolldom.",
+   "Om ein stad seier ein tener encanto: un barrio con encanto — ein bydel med sjarm.",
+   "Trolldom kan bli broten: romper el encanto."
+  ],
+  "examples": [
+   {
+    "es": "Este pueblo tiene mucho encanto.",
+    "lv": "Denne landsbyen har mykje sjarm."
+   },
+   {
+    "es": "El encanto se rompió a medianoche.",
+    "lv": "Trolldomen vart broten ved midnatt."
+   },
+   {
+    "es": "Nos alojamos en un hotel con encanto.",
+    "lv": "Vi budde på eit hotell med sjarm."
+   },
+   {
+    "es": "El príncipe se convirtió en rana por un encanto.",
+    "lv": "Prinsen vart til ein frosk på grunn av trolldom."
+   },
+   {
+    "es": "Usó todos sus encantos para convencerme.",
+    "lv": "Ho brukte all sjarmen sin for å overtale meg."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la magia",
+    "meaning": "magi",
+    "example": "El niño cree en la magia. – Barnet trur på magi."
+   },
+   {
+    "word": "el hechizo",
+    "meaning": "trolldom; trylleformel",
+    "example": "La bruja preparó un hechizo. – Heksa førebudde ein trylleformel."
+   },
+   {
+    "word": "la belleza",
+    "meaning": "venleik",
+    "example": "La belleza del lago es famosa. – Innsjøen er kjend for venleiken sin."
+   }
+  ],
+  "tip": [
+   "Med tener eller con er det sjarm, i eit eventyr med ein prins og ei heks er det trolldom.",
+   "Ser un encanto tyder «å vere eit utruleg hyggjeleg menneske»: Tu abuela es un encanto."
+  ],
+  "important": [
+   "I Spania er encanto òg ei kjærleg tiltaleform: Hola, encanto.",
+   "Encantado (hyggjeleg å treffe deg) er eit anna ord, men med same rota."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "encanto"
+     ],
+     "purple": [
+      "sjarm",
+      "trolldom"
+     ]
+    },
+    {
+     "blue": [
+      "tener encanto",
+      "un barrio con encanto"
+     ],
+     "purple": [
+      "sjarm"
+     ]
+    },
+    {
+     "blue": [
+      "romper el encanto"
+     ],
+     "purple": [
+      "Trolldom"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "encanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sjarm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Trolldomen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sjarm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "trolldom"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encantos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sjarmen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la magia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "magi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el hechizo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "trolldom",
+       "trylleformel"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la belleza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "venleik"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tener",
+      "con"
+     ],
+     "purple": [
+      "sjarm",
+      "trolldom"
+     ]
+    },
+    {
+     "blue": [
+      "Ser un encanto",
+      "Tu abuela es un encanto."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "encanto",
+      "Hola, encanto."
+     ]
+    },
+    {
+     "blue": [
+      "Encantado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2292",
+  "level": "B2",
+  "es": "pitar",
+  "type": "POLY",
+  "translation": "Blåse i fløyte • Tute • Gå bra",
+  "forms": [
+   "pitar",
+   "pitó",
+   "pitan",
+   "pita"
+  ],
+  "explanation": [
+   "Hovudpoeng: pitar tyder å blåse i fløyte, slik ein dommar gjer, eller å tute med bilen.",
+   "I fotball tyder pitar un penalti å dømme straffespark, og pitar el final tyder å blåse av kampen.",
+   "I daglegtale tyder pitar å gå bra eller å fungere når det gjeld ein ting eller ei forretning: el negocio pita."
+  ],
+  "examples": [
+   {
+    "es": "El árbitro pitó el final del partido.",
+    "lv": "Dommaren bles av kampen."
+   },
+   {
+    "es": "Los coches pitan en el atasco.",
+    "lv": "Bilane tutar i køen."
+   },
+   {
+    "es": "El nuevo bar pita muy bien.",
+    "lv": "Den nye baren går svært bra."
+   },
+   {
+    "es": "No pites, hay un hospital aquí al lado.",
+    "lv": "Ikkje tut, det ligg eit sjukehus rett ved sida av."
+   },
+   {
+    "es": "El público pitó al portero.",
+    "lv": "Publikum peip ut keeperen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "silbar",
+    "meaning": "plystre",
+    "example": "Mi padre silba en la ducha. – Far min plystrar i dusjen."
+   },
+   {
+    "word": "el pito",
+    "meaning": "fløyte",
+    "example": "El entrenador tiene un pito. – Trenaren har ei fløyte."
+   },
+   {
+    "word": "funcionar",
+    "meaning": "fungere",
+    "example": "El ascensor no funciona. – Heisen fungerer ikkje."
+   }
+  ],
+  "tip": [
+   "Dommaren blæs i fløyta, sjåføren tutar, men om ei forretning eller ein plan tyder pita at det går bra.",
+   "Salir pitando tyder å stikke av garde i full fart: Me voy pitando."
+  ],
+  "important": [
+   "Å plystre ein melodi med leppene heiter silbar, ikkje pitar.",
+   "Me pitan los oídos tyder «det pip i øyra mine»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pitar"
+     ],
+     "purple": [
+      "blåse i fløyte",
+      "tute"
+     ]
+    },
+    {
+     "blue": [
+      "pitar un penalti",
+      "pitar el final"
+     ],
+     "purple": [
+      "blåse"
+     ]
+    },
+    {
+     "blue": [
+      "pitar",
+      "el negocio pita"
+     ],
+     "purple": [
+      "gå bra"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pitó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bles"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pitan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tutar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "går",
+       "bra"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pites"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tut"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pitó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "peip ut"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "silbar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "plystre"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pito"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fløyte"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "funcionar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fungere"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pita"
+     ],
+     "purple": [
+      "blæs i fløyta",
+      "tutar",
+      "går bra"
+     ]
+    },
+    {
+     "blue": [
+      "Salir pitando",
+      "Me voy pitando."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "silbar",
+      "pitar"
+     ]
+    },
+    {
+     "blue": [
+      "Me pitan los oídos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2376",
+  "level": "B2",
+  "es": "el cumplido",
+  "type": "POLY",
+  "translation": "Kompliment • Fullført",
+  "forms": [
+   "cumplido",
+   "cumplida",
+   "cumplidos"
+  ],
+  "explanation": [
+   "Hovudpoeng: el cumplido er eit kompliment, hyggjelege ord, medan adjektivet cumplido tyder fullført eller innfridd.",
+   "Med «kompliment» bruker ein verbet hacer: hacer un cumplido.",
+   "Fullført kan eit oppdrag vere, og innfridd kan ein lovnad eller ein frist vere: misión cumplida."
+  ],
+  "examples": [
+   {
+    "es": "Me hizo un cumplido por mi vestido.",
+    "lv": "Han gav meg eit kompliment for kjolen min."
+   },
+   {
+    "es": "Misión cumplida: ya podemos descansar.",
+    "lv": "Oppdraget er fullført: No kan vi kvile."
+   },
+   {
+    "es": "Gracias por el cumplido.",
+    "lv": "Takk for komplimentet."
+   },
+   {
+    "es": "Es una promesa cumplida.",
+    "lv": "Det er ein innfridd lovnad."
+   },
+   {
+    "es": "No le gustan los cumplidos.",
+    "lv": "Ho likar ikkje kompliment."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el piropo",
+    "meaning": "kompliment om utsjånaden",
+    "example": "Le echó un piropo en la calle. – Han gav henne eit kompliment på gata."
+   },
+   {
+    "word": "cumplir",
+    "meaning": "oppfylle; halde",
+    "example": "Siempre cumple su palabra. – Ho held alltid ord."
+   },
+   {
+    "word": "la crítica",
+    "meaning": "kritikk",
+    "example": "Su crítica me ayudó mucho. – Kritikken hans hjelpte meg mykje."
+   }
+  ],
+  "tip": [
+   "Etter hacer eller gracias por er det eit kompliment, etter misión, promesa eller objetivo tyder det fullført eller innfridd.",
+   "Uttrykket por cumplido tyder «av høflegheit»: Lo dijo por cumplido."
+  ],
+  "important": [
+   "Ein fødselsdag heiter el cumpleaños, ikkje el cumplido sjølv om rota er den same.",
+   "Saman med alder tyder cumplidos «fylt»: tiene treinta años cumplidos — han har fylt tretti år."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el cumplido",
+      "cumplido"
+     ],
+     "purple": [
+      "kompliment",
+      "fullført"
+     ]
+    },
+    {
+     "blue": [
+      "hacer",
+      "hacer un cumplido"
+     ],
+     "purple": [
+      "kompliment"
+     ]
+    },
+    {
+     "blue": [
+      "misión cumplida"
+     ],
+     "purple": [
+      "Fullført"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cumplido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kompliment"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cumplida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fullført"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cumplido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "komplimentet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cumplida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "innfridd"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cumplidos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kompliment"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el piropo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kompliment om utsjånaden"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cumplir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "oppfylle",
+       "halde"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la crítica"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kritikk"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "hacer",
+      "gracias por",
+      "misión",
+      "promesa",
+      "objetivo"
+     ],
+     "purple": [
+      "kompliment",
+      "fullført"
+     ]
+    },
+    {
+     "blue": [
+      "por cumplido",
+      "Lo dijo por cumplido."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el cumpleaños",
+      "el cumplido"
+     ]
+    },
+    {
+     "blue": [
+      "cumplidos",
+      "tiene treinta años cumplidos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2395",
+  "level": "B2",
+  "es": "el/la teniente",
+  "type": "POLY",
+  "translation": "Løytnant • Varaordførar • Tunghøyrd",
+  "forms": [
+   "teniente",
+   "tenientes"
+  ],
+  "explanation": [
+   "Hovudpoeng: teniente er ein løytnant i hæren, men i uttrykket teniente de alcalde er det ein varaordførar.",
+   "I daglegtale tyder estar teniente å vere tunghøyrd.",
+   "Forma er den same for begge kjønn: el teniente, la teniente."
+  ],
+  "examples": [
+   {
+    "es": "El teniente da las órdenes.",
+    "lv": "Løytnanten gjev ordrar."
+   },
+   {
+    "es": "La teniente de alcalde abrió la feria.",
+    "lv": "Varaordføraren opna marknaden."
+   },
+   {
+    "es": "Habla más alto, el abuelo está un poco teniente.",
+    "lv": "Snakk høgare, bestefar er litt tunghøyrd."
+   },
+   {
+    "es": "Mi prima es teniente del ejército.",
+    "lv": "Kusina mi er løytnant i hæren."
+   },
+   {
+    "es": "Los tenientes saludaron al general.",
+    "lv": "Løytnantane helsa på generalen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el capitán",
+    "meaning": "kaptein",
+    "example": "El capitán habla con sus soldados. – Kapteinen snakkar med soldatane sine."
+   },
+   {
+    "word": "sordo",
+    "meaning": "døv",
+    "example": "Mi vecino es sordo de un oído. – Naboen min er døv på det eine øyret."
+   },
+   {
+    "word": "el alcalde",
+    "meaning": "ordførar",
+    "example": "El alcalde vive en mi calle. – Ordføraren bur i gata mi."
+   }
+  ],
+  "tip": [
+   "I hæren er det ein løytnant, med de alcalde ein varaordførar, med estar tyder det tunghøyrd.",
+   "Ordet tyder eigentleg «ein som held» (plassen til ein annan), og difor òg varaordførar."
+  ],
+  "important": [
+   "Estar teniente er spøkefull daglegtale. Nøytralt seier ein no oye bien.",
+   "Den høgare grada teniente coronel er ein oberstløytnant."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "teniente",
+      "teniente de alcalde"
+     ],
+     "purple": [
+      "løytnant",
+      "varaordførar"
+     ]
+    },
+    {
+     "blue": [
+      "estar teniente"
+     ],
+     "purple": [
+      "tunghøyrd"
+     ]
+    },
+    {
+     "blue": [
+      "el teniente",
+      "la teniente"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "teniente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Løytnanten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "teniente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Varaordføraren"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "teniente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tunghøyrd"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "teniente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "løytnant"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tenientes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Løytnantane"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el capitán"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kaptein"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sordo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "døv"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el alcalde"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ordførar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de alcalde",
+      "estar"
+     ],
+     "purple": [
+      "løytnant",
+      "varaordførar",
+      "tunghøyrd"
+     ]
+    },
+    {
+     "purple": [
+      "varaordførar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Estar teniente",
+      "no oye bien"
+     ]
+    },
+    {
+     "blue": [
+      "teniente coronel"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2473",
+  "level": "B2",
+  "es": "la lanzadera",
+  "type": "POLY",
+  "translation": "Skyttelbuss • Romferje • Skyttel",
+  "forms": [
+   "lanzadera"
+  ],
+  "explanation": [
+   "Hovudpoeng: lanzadera er noko som heile tida går fram og tilbake, oftast ein skyttelbuss mellom to stader.",
+   "I verdsrommet er la lanzadera espacial ei romferje, som kan fly fleire gonger.",
+   "Den opphavlege tydinga er ein skyttel: I vevstolen dreg han tråden frå den eine sida til den andre."
+  ],
+  "examples": [
+   {
+    "es": "Una lanzadera une el aeropuerto con el hotel.",
+    "lv": "Ein skyttelbuss går mellom flyplassen og hotellet."
+   },
+   {
+    "es": "La lanzadera espacial aterrizó sin problemas.",
+    "lv": "Romferja landa utan problem."
+   },
+   {
+    "es": "La tejedora mueve la lanzadera muy rápido.",
+    "lv": "Vevaren flyttar skyttelen svært fort."
+   },
+   {
+    "es": "La lanzadera sale cada diez minutos.",
+    "lv": "Skyttelbussen går kvart tiande minutt."
+   },
+   {
+    "es": "En el museo hay una lanzadera de madera.",
+    "lv": "På museet er det ein skyttel av tre."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el autobús",
+    "meaning": "buss",
+    "example": "El autobús va lleno. – Bussen er full."
+   },
+   {
+    "word": "el cohete",
+    "meaning": "rakett",
+    "example": "El cohete ya está en el espacio. – Raketten er alt i verdsrommet."
+   },
+   {
+    "word": "el telar",
+    "meaning": "vevstol",
+    "example": "Mi bisabuela tenía un telar. – Oldemor mi hadde ein vevstol."
+   }
+  ],
+  "tip": [
+   "På flyplassen og på arrangement er det ein skyttelbuss, med espacial ei romferje, hos ein vevar ein skyttel.",
+   "Tenk deg skyttelen som fer fram og tilbake: Slik køyrer skyttelbussen òg."
+  ],
+  "important": [
+   "Ein vanleg bybuss er el autobús. La lanzadera går berre mellom nokre få stader.",
+   "Ein seier òg ofte el autobús lanzadera, og då er uttrykket hankjønn fordi autobús er hovudordet."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "lanzadera"
+     ],
+     "purple": [
+      "skyttelbuss"
+     ]
+    },
+    {
+     "blue": [
+      "la lanzadera espacial"
+     ],
+     "purple": [
+      "romferje"
+     ]
+    },
+    {
+     "purple": [
+      "skyttel"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "lanzadera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skyttelbuss"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lanzadera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Romferja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lanzadera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skyttelen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lanzadera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Skyttelbussen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lanzadera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skyttel"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el autobús"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "buss"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cohete"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rakett"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el telar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vevstol"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "espacial"
+     ],
+     "purple": [
+      "skyttelbuss",
+      "romferje",
+      "skyttel"
+     ]
+    },
+    {
+     "purple": [
+      "skyttelen",
+      "skyttelbussen"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el autobús",
+      "La lanzadera"
+     ]
+    },
+    {
+     "blue": [
+      "el autobús lanzadera",
+      "autobús"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2558",
+  "level": "B2",
+  "es": "la combinación",
+  "type": "POLY",
+  "translation": "Kombinasjon • Underkjole",
+  "forms": [
+   "combinación",
+   "combinaciones"
+  ],
+  "explanation": [
+   "Hovudpoeng: combinación er ein kombinasjon: ei samansetjing av fargar, tal eller smakar, men når det gjeld klede, er det ein underkjole.",
+   "På ein safe er la combinación talkoden: la combinación de la caja fuerte.",
+   "Ein underkjole har ein under kjolen eller skjørtet for at stoffet ikkje skal vere gjennomsiktig."
+  ],
+  "examples": [
+   {
+    "es": "Me gusta esta combinación de colores.",
+    "lv": "Eg likar denne kombinasjonen av fargar."
+   },
+   {
+    "es": "Lleva una combinación blanca debajo del vestido.",
+    "lv": "Ho har ein kvit underkjole under kjolen."
+   },
+   {
+    "es": "He olvidado la combinación de la caja fuerte.",
+    "lv": "Eg har gløymt kombinasjonen til safen."
+   },
+   {
+    "es": "La abuela guarda dos combinaciones de seda.",
+    "lv": "Bestemor har teke vare på to underkjolar av silke."
+   },
+   {
+    "es": "Queso y miel es una combinación perfecta.",
+    "lv": "Ost og honning er ein perfekt kombinasjon."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la mezcla",
+    "meaning": "blanding",
+    "example": "Es una mezcla de agua y harina. – Det er ei blanding av vatn og mjøl."
+   },
+   {
+    "word": "combinar",
+    "meaning": "kombinere; passe saman",
+    "example": "Esa corbata no combina con la camisa. – Det slipset passar ikkje til skjorta."
+   },
+   {
+    "word": "la falda",
+    "meaning": "skjørt",
+    "example": "Esta falda es demasiado corta. – Dette skjørtet er for kort."
+   }
+  ],
+  "tip": [
+   "Har ein det på seg, er det ein underkjole; set ein saman fargar, tal eller smakar, er det ein kombinasjon.",
+   "I kollektivtrafikken tyder buena combinación at det er lett å byte: hay buena combinación de metro y autobús."
+  ],
+  "important": [
+   "Ein kjeledress til arbeid heiter el mono, ikkje la combinación.",
+   "I fleirtal forsvinn aksentteiknet: la combinación, las combinaciones."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "combinación"
+     ],
+     "purple": [
+      "kombinasjon",
+      "underkjole"
+     ]
+    },
+    {
+     "blue": [
+      "la combinación",
+      "la combinación de la caja fuerte"
+     ]
+    },
+    {
+     "purple": [
+      "underkjole"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "combinación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kombinasjonen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "combinación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "underkjole"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "combinación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kombinasjonen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "combinaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "underkjolar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "combinación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kombinasjon"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la mezcla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "blanding"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "combinar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kombinere",
+       "passe saman"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la falda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skjørt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "underkjole",
+      "kombinasjon"
+     ]
+    },
+    {
+     "blue": [
+      "buena combinación",
+      "hay buena combinación de metro y autobús"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el mono",
+      "la combinación"
+     ]
+    },
+    {
+     "blue": [
+      "la combinación",
+      "las combinaciones"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2562",
+  "level": "B2",
+  "es": "notable",
+  "type": "POLY",
+  "translation": "Monaleg • Karakteren «godt»",
+  "forms": [
+   "notable",
+   "notables"
+  ],
+  "explanation": [
+   "Hovudpoeng: notable tyder monaleg, noko ein ikkje kan unngå å leggje merke til, men på skulen er un notable karakteren «godt».",
+   "I Spania svarer notable vanlegvis til sju eller åtte av ti poeng.",
+   "Som adjektiv har ordet same forma i hankjønn og hokjønn: un cambio notable, una mejora notable."
+  ],
+  "examples": [
+   {
+    "es": "Hay una diferencia notable entre los dos vinos.",
+    "lv": "Det er ein monaleg skilnad mellom dei to vinane."
+   },
+   {
+    "es": "He sacado un notable en historia.",
+    "lv": "Eg har fått karakteren «godt» i historie."
+   },
+   {
+    "es": "Es una escritora notable.",
+    "lv": "Ho er ein framståande forfattar."
+   },
+   {
+    "es": "Con tres notables, sus padres están contentos.",
+    "lv": "Med tre gonger «godt» er foreldra hans nøgde."
+   },
+   {
+    "es": "El enfermo muestra una mejora notable.",
+    "lv": "Den sjuke viser ei monaleg betring."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el sobresaliente",
+    "meaning": "karakteren «utmerkt»",
+    "example": "Sacó un sobresaliente en música. – Ho fekk «utmerkt» i musikk."
+   },
+   {
+    "word": "el aprobado",
+    "meaning": "ståkarakter",
+    "example": "Con un aprobado me conformo. – Eg er nøgd med ein ståkarakter."
+   },
+   {
+    "word": "famoso",
+    "meaning": "kjend",
+    "example": "Es un cocinero famoso. – Han er ein kjend kokk."
+   }
+  ],
+  "tip": [
+   "Med sacar og eit skulefag er det ein karakter, elles tyder det monaleg, og ofte framståande når det gjeld eit menneske.",
+   "Karakterane i stigande rekkjefølgje: suspenso, aprobado, bien, notable, sobresaliente."
+  ],
+  "important": [
+   "Å «få» ein karakter heiter sacar: sacar un notable, ikkje «recibir un notable».",
+   "Ordet la nota er ein karakter generelt, el notable er éin bestemt karakter."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "notable",
+      "un notable"
+     ],
+     "purple": [
+      "monaleg",
+      "karakteren «godt»"
+     ]
+    },
+    {
+     "blue": [
+      "notable"
+     ]
+    },
+    {
+     "blue": [
+      "un cambio notable",
+      "una mejora notable"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "notable"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "monaleg"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "notable"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "karakteren «godt»"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "notable"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "framståande"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "notables"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "«godt»"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "notable"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "monaleg"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el sobresaliente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "karakteren «utmerkt»"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el aprobado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ståkarakter"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "famoso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kjend"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sacar"
+     ],
+     "purple": [
+      "karakter",
+      "monaleg",
+      "framståande"
+     ]
+    },
+    {
+     "blue": [
+      "suspenso",
+      "aprobado",
+      "bien",
+      "notable",
+      "sobresaliente"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "sacar",
+      "sacar un notable"
+     ],
+     "purple": [
+      "karakter"
+     ]
+    },
+    {
+     "blue": [
+      "la nota",
+      "el notable"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2601",
+  "level": "B2",
+  "es": "distinguido",
+  "type": "POLY",
+  "translation": "Framståande • Fornem • Æra",
+  "forms": [
+   "distinguido",
+   "distinguida",
+   "distinguidos"
+  ],
+  "explanation": [
+   "Hovudpoeng: distinguido tyder framståande når det gjeld eit menneske som er høgt respektert, eller fornem og elegant i utsjånad og manerar.",
+   "I brev tyder Distinguido señor «Æra herr»; det er ei svært formell helsing.",
+   "Endinga endrar seg: distinguido, distinguida, distinguidos, distinguidas."
+  ],
+  "examples": [
+   {
+    "es": "Es una científica distinguida.",
+    "lv": "Ho er ein framståande forskar."
+   },
+   {
+    "es": "Una señora muy distinguida entró en el salón.",
+    "lv": "Ei svært fornem dame kom inn i salen."
+   },
+   {
+    "es": "Distinguido señor García: le escribo por el anuncio.",
+    "lv": "Æra herr García! Eg skriv til Dykk om annonsen."
+   },
+   {
+    "es": "Su tío tiene un aire distinguido.",
+    "lv": "Onkelen hennar har ein fornem utsjånad."
+   },
+   {
+    "es": "Al acto vinieron médicos distinguidos.",
+    "lv": "Det kom framståande legar til arrangementet."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "estimado",
+    "meaning": "kjære (formelt)",
+    "example": "Estimada clienta: gracias por su compra. – Kjære kunde! Takk for kjøpet."
+   },
+   {
+    "word": "querido",
+    "meaning": "kjær",
+    "example": "Querida Ana: ¿cómo estás? – Kjære Ana! Korleis har du det?"
+   },
+   {
+    "word": "vulgar",
+    "meaning": "vulgær; simpel",
+    "example": "Usa un lenguaje vulgar. – Han bruker eit vulgært språk."
+   }
+  ],
+  "tip": [
+   "I byrjinga av eit brev tyder det æra, når det gjeld manerar og klede fornem, når det gjeld prestasjonar framståande.",
+   "Ordet kjem av distinguir — å skilje: Eit slikt menneske skil seg ut frå andre."
+  ],
+  "important": [
+   "I e-postar i dag skriv ein oftare Estimado eller Estimada. Distinguido er svært høgtideleg.",
+   "I spanske brev set ein kolon etter helsinga: Distinguida señora:, ikkje komma."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "distinguido"
+     ],
+     "purple": [
+      "framståande",
+      "fornem"
+     ]
+    },
+    {
+     "blue": [
+      "Distinguido señor"
+     ],
+     "purple": [
+      "Æra"
+     ]
+    },
+    {
+     "blue": [
+      "distinguido",
+      "distinguida",
+      "distinguidos",
+      "distinguidas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "distinguida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "framståande"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distinguida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fornem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Distinguido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Æra"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distinguido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fornem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distinguidos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "framståande"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "estimado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kjære"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "querido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kjær"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vulgar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vulgær",
+       "simpel"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "æra",
+      "fornem",
+      "framståande"
+     ]
+    },
+    {
+     "blue": [
+      "distinguir"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Estimado",
+      "Estimada",
+      "Distinguido"
+     ]
+    },
+    {
+     "blue": [
+      "Distinguida señora:"
+     ]
+    }
+   ]
+  }
+ }
+]

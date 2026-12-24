@@ -5340,7 +5340,7 @@
   "examples": [
    {
     "es": "Tengo una cita con el médico a las diez.",
-    "lv": "Jeg har en avtale med legen klokka ti."
+    "lv": "Jeg har en time hos legen klokka ti."
    },
    {
     "es": "El libro empieza con una cita de Cervantes.",
@@ -5356,7 +5356,7 @@
    },
    {
     "es": "He olvidado la cita con el dentista.",
-    "lv": "Jeg har glemt avtalen med tannlegen."
+    "lv": "Jeg har glemt timen hos tannlegen."
    }
   ],
   "comparison": [
@@ -5419,7 +5419,7 @@
      },
      "lv": {
       "purple": [
-       "avtale"
+       "time"
       ]
      }
     },
@@ -5467,7 +5467,7 @@
      },
      "lv": {
       "purple": [
-       "avtalen"
+       "timen"
       ]
      }
     }
@@ -6526,7 +6526,7 @@
    {
     "word": "el peso",
     "meaning": "vekt",
-    "example": "¿Cuál es el peso de la caja? – Hva er vekten på esken?"
+    "example": "¿Cuál es el peso de la caja? – Hva er vekten på eska?"
    },
    {
     "word": "medir",
@@ -8141,7 +8141,7 @@
    },
    {
     "es": "Recorta la foto por esta línea.",
-    "lv": "Klipp ut bildet langs denne linjen."
+    "lv": "Klipp ut bildet langs denne linja."
    }
   ],
   "comparison": [

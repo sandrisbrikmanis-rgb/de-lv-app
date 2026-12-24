@@ -268,8 +268,8 @@
    },
    {
     "word": "grabado",
-    "meaning": "innspilt",
-    "example": "El concierto está grabado. – Konserten er tatt opp på forhånd."
+    "meaning": "tatt opp, innspilt",
+    "example": "El concierto está grabado. – Konserten er tatt opp."
    },
    {
     "word": "indirecto",
@@ -397,6 +397,7 @@
      },
      "meaning": {
       "purple": [
+       "tatt opp",
        "innspilt"
       ]
      }
@@ -712,7 +713,7 @@
    {
     "word": "el aceite",
     "meaning": "olje",
-    "example": "Pon aceite en la sartén. – Hell olje i stekepannen."
+    "example": "Pon aceite en la sartén. – Hell olje i stekepanna."
    },
    {
     "word": "la mantequilla",
@@ -914,7 +915,7 @@
   "examples": [
    {
     "es": "Hay una mosca en la sopa.",
-    "lv": "Det er en flue i suppen."
+    "lv": "Det er en flue i suppa."
    },
    {
     "es": "Cierra la ventana, entran moscas.",
@@ -955,7 +956,7 @@
    "¿Qué mosca te ha picado? betyr «Hva har gått av deg?», ordrett «Hvilken flue har stukket deg?»."
   ],
   "important": [
-   "Sløyfe til skjorten heter la pajarita og har ingenting med la mosca å gjøre.",
+   "Sløyfe til skjorta heter la pajarita og har ingenting med la mosca å gjøre.",
    "Estar mosca er dagligtale. Det nøytrale ordet er sospechar — å ha mistanke."
   ],
   "sectionAccents": {
@@ -1373,7 +1374,7 @@
   "examples": [
    {
     "es": "Llena la botella de agua, por favor.",
-    "lv": "Fyll flasken med vann, er du snill."
+    "lv": "Fyll flaska med vann, er du snill."
    },
    {
     "es": "La gente llenó la plaza.",
@@ -1823,8 +1824,8 @@
    "pasadores"
   ],
   "explanation": [
-   "Hovedpoeng: pasador er en hårspenne, men på en dør er det en skyvelås som man stenger døren med.",
-   "Begge tingene holder noe på plass: hårspennen holder håret, skyvelåsen holder døren.",
+   "Hovedpoeng: pasador er en hårspenne, men på en dør er det en skyvelås som man stenger døra med.",
+   "Begge tingene holder noe på plass: hårspennen holder håret, skyvelåsen holder døra.",
    "Å skyve for skyvelåsen heter echar el pasador."
   ],
   "examples": [
@@ -1858,7 +1859,7 @@
    {
     "word": "la llave",
     "meaning": "nøkkel",
-    "example": "La llave está en la puerta. – Nøkkelen står i døren."
+    "example": "La llave está en la puerta. – Nøkkelen står i døra."
    },
    {
     "word": "la goma",
@@ -2077,7 +2078,7 @@
    {
     "word": "el gimnasio",
     "meaning": "treningssenter",
-    "example": "Voy al gimnasio dos veces por semana. – Jeg går på treningssenteret to ganger i uken."
+    "example": "Voy al gimnasio dos veces por semana. – Jeg går på treningssenteret to ganger i uka."
    },
    {
     "word": "la bandera",
@@ -2497,7 +2498,7 @@
   ],
   "explanation": [
    "Hovedpoeng: timbre er en ringeklokke på en dør eller en skole, men om en stemme eller et musikkinstrument er det klang — fargen på lyden.",
-   "Å ringe på døren heter tocar el timbre.",
+   "Å ringe på døra heter tocar el timbre.",
    "Klangen beskrives med et adjektiv: un timbre dulce, un timbre metálico."
   ],
   "examples": [
@@ -2507,11 +2508,11 @@
    },
    {
     "es": "El timbre no funciona, llama a la puerta.",
-    "lv": "Ringeklokken virker ikke, bank på døren."
+    "lv": "Ringeklokken virker ikke, bank på døra."
    },
    {
     "es": "Cuando suena el timbre, los niños salen al patio.",
-    "lv": "Når ringeklokken går, løper barna ut i skolegården."
+    "lv": "Når ringeklokken ringer, går barna ut i skolegården."
    },
    {
     "es": "Su voz tiene un timbre muy dulce.",
@@ -2544,7 +2545,7 @@
    "Tocar el timbre betyr ordrett «å ta på ringeklokken»."
   ],
   "important": [
-   "Det finnes flere ord for ting som ringer: i kirken er det la campana, ved døren el timbre og på telefonen la llamada.",
+   "Det finnes flere ord for ting som ringer: i kirken er det la campana, ved døra el timbre og på telefonen la llamada.",
    "Et frimerke heter el sello i Spania, ikke el timbre."
   ],
   "sectionAccents": {
@@ -2743,7 +2744,7 @@
    },
    {
     "es": "El disco ha vendido un millón de copias.",
-    "lv": "Platen har solgt en million eksemplarer."
+    "lv": "Plata har solgt en million eksemplarer."
    },
    {
     "es": "Solo quedan tres copias de esta novela.",
@@ -3179,7 +3180,7 @@
    "cruces"
   ],
   "explanation": [
-   "Hovedpoeng: cruz er et kors, men på en pengemynt er det baksiden, den uten ansikt — altså mynt i «mynt eller krone».",
+   "Hovedpoeng: cruz er et kors eller et kryss, men på en pengemynt er det baksiden, den uten ansikt — altså mynt i «mynt eller krone».",
    "Når man kaster en mynt, spør man ¿Cara o cruz? På norsk sier man «mynt eller krone».",
    "I flertall blir z til c: la cruz, las cruces."
   ],
@@ -3219,7 +3220,7 @@
    {
     "word": "cruzar",
     "meaning": "krysse, gå over",
-    "example": "Cruza la calle con cuidado. – Vær forsiktig når du går over gaten."
+    "example": "Cruza la calle con cuidado. – Vær forsiktig når du går over gata."
    }
   ],
   "tip": [
@@ -3238,6 +3239,7 @@
      ],
      "purple": [
       "kors",
+      "kryss",
       "mynt"
      ]
     },
@@ -3885,7 +3887,7 @@
    },
    {
     "es": "Los muebles del salón son de madera.",
-    "lv": "Møblene i stuen er av tre."
+    "lv": "Møblene i stua er av tre."
    },
    {
     "es": "Un coche es un bien mueble.",
@@ -4565,7 +4567,7 @@
   "examples": [
    {
     "es": "Este diccionario es muy útil.",
-    "lv": "Denne ordboken er veldig nyttig."
+    "lv": "Denne ordboka er veldig nyttig."
    },
    {
     "es": "Me diste un consejo útil.",
@@ -4598,7 +4600,7 @@
    {
     "word": "servir",
     "meaning": "duge, være til nytte",
-    "example": "Esta caja no sirve. – Denne esken duger ikke."
+    "example": "Esta caja no sirve. – Denne eska duger ikke."
    }
   ],
   "tip": [
@@ -5259,7 +5261,7 @@
    "plantamos"
   ],
   "explanation": [
-   "Hovedpoeng: plantar er å plante noe i jorden, men i dagligtale er plantar a alguien å ikke møte opp og la den andre stå og vente.",
+   "Hovedpoeng: plantar er å plante noe i jorda, men i dagligtale er plantar a alguien å ikke møte opp og la den andre stå og vente.",
    "I betydningen plante kommer det en vekst etter verbet — plantar un árbol, plantar tomates.",
    "I betydningen ikke møte opp kommer det en person etter verbet. Man sier også ofte dejar plantado a alguien."
   ],
@@ -5717,7 +5719,7 @@
    "examinan"
   ],
   "explanation": [
-   "Hovedpoeng: examinar er å kontrollere kunnskaper eller en gjenstand, for en lege er det å undersøke en pasient, og examinarse er selv å ta eksamen.",
+   "Hovedpoeng: examinar er å kontrollere kunnskaper eller en gjenstand, for en lege er det å undersøke en pasient, og examinarse er å ta eksamen selv.",
    "I betydningen ta eksamen står verbet alltid med refleksivt pronomen: me examino, te examinas, se examina.",
    "Faget står etter de: examinarse de inglés."
   ],
@@ -6423,7 +6425,7 @@
    },
    {
     "es": "Sin recibo no puedo cambiar la camisa.",
-    "lv": "Uten kvittering kan jeg ikke bytte skjorten."
+    "lv": "Uten kvittering kan jeg ikke bytte skjorta."
    },
    {
     "es": "El recibo de la luz ha subido mucho.",
@@ -6911,7 +6913,7 @@
    {
     "word": "guardar",
     "meaning": "oppbevare; legge på plass",
-    "example": "Guarda la leche en la nevera. – Sett melken i kjøleskapet."
+    "example": "Guarda la leche en la nevera. – Sett melka i kjøleskapet."
    },
    {
     "word": "ahorrar",
@@ -7348,7 +7350,7 @@
   "explanation": [
    "Hovedpoeng: nata er fløte, men på varm melk er det den tynne snerken.",
    "Pisket krem er la nata montada, og flytende fløte til matlaging er la nata para cocinar.",
-   "Snerk dannes når melken har kokt og blir avkjølt."
+   "Snerk dannes når melka har kokt og blir avkjølt."
   ],
   "examples": [
    {
@@ -7361,7 +7363,7 @@
    },
    {
     "es": "La tarta lleva nata y chocolate.",
-    "lv": "Kaken inneholder fløte og sjokolade."
+    "lv": "Kaka inneholder fløte og sjokolade."
    },
    {
     "es": "No me gusta la nata de la leche caliente.",
@@ -7376,7 +7378,7 @@
    {
     "word": "la leche",
     "meaning": "melk",
-    "example": "La leche está fría. – Melken er kald."
+    "example": "La leche está fría. – Melka er kald."
    },
    {
     "word": "la crema",
@@ -8048,7 +8050,7 @@
    },
    {
     "es": "Este reloj es de una serie limitada.",
-    "lv": "Denne klokken er fra en begrenset serie."
+    "lv": "Denne klokka er fra en begrenset serie."
    },
    {
     "es": "Hemos tenido una serie de problemas.",

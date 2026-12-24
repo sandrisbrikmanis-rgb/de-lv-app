@@ -16,7 +16,7 @@
   "examples": [
    {
     "es": "¿Qué edad tiene tu hermano?",
-    "lv": "Hva er alderen til broren din?"
+    "lv": "Hvilken alder har broren din?"
    },
    {
     "es": "A tu edad yo ya trabajaba.",
@@ -101,7 +101,7 @@
      },
      "lv": {
       "purple": [
-       "alderen"
+       "alder"
       ]
      }
     },
@@ -485,7 +485,7 @@
   "examples": [
    {
     "es": "Me duele el brazo derecho.",
-    "lv": "Jeg har vondt i den høyre armen."
+    "lv": "Jeg har vondt i høyre arm."
    },
    {
     "es": "El brazo del sillón está roto.",
@@ -564,7 +564,7 @@
      },
      "lv": {
       "purple": [
-       "armen"
+       "arm"
       ]
      }
     },
@@ -1189,7 +1189,7 @@
    {
     "word": "la frambuesa",
     "meaning": "bringebær",
-    "example": "El pastel lleva frambuesas. – Det er bringebær i kaken."
+    "example": "El pastel lleva frambuesas. – Det er bringebær i kaka."
    },
    {
     "word": "el taladro",
@@ -3449,7 +3449,7 @@
    },
    {
     "es": "En la caja hay doce pasteles pequeños.",
-    "lv": "I esken er det tolv små kaker."
+    "lv": "I eska er det tolv små kaker."
    },
    {
     "es": "Dibuja flores con pasteles.",
@@ -5109,7 +5109,7 @@
   ],
   "important": [
    "Det nøytrale ordet for å stjele er robar. Limpiar i denne betydningen er dagligtale.",
-   "Når man vasker hendene og håret, heter det lavarse, men om tennene og nesen kan man også si limpiarse."
+   "Når man vasker hendene og håret, heter det lavarse, men om tennene og nesa kan man også si limpiarse."
   ],
   "sectionAccents": {
    "explanation": [
@@ -5301,7 +5301,7 @@
   "explanation": [
    "Hovedpoeng: cantar er å synge. I dagligtale er det også å tilstå for politiet og å stinke.",
    "Både mennesker og fugler synger: el pájaro canta, el gallo canta.",
-   "Å tilstå sier man om en forbryter som forteller alt. Å stinke sier man som regel om føtter eller armhuler."
+   "I betydningen tilstå brukes verbet om en forbryter som forteller alt. I betydningen stinke brukes det som regel om føtter eller armhuler."
   ],
   "examples": [
    {
@@ -5347,7 +5347,7 @@
    "En menos que canta un gallo betyr «på et øyeblikk»."
   ],
   "important": [
-   "Å tilstå og å stinke er bare dagligtale. Nøytralt sier man confesar og oler mal.",
+   "I betydningene tilstå og stinke er verbet bare dagligtale. Nøytralt sier man confesar og oler mal.",
    "Substantivet el cantar er en gammel sang, mens en vanlig sang heter la canción."
   ],
   "sectionAccents": {
@@ -5752,7 +5752,7 @@
   ],
   "explanation": [
    "Hovedpoeng: abajo betyr nede eller nedover, men som protestrop betyr ¡Abajo…! «Ned med …!».",
-   "Nede kan være både et sted og en retning: está abajo — er nede, voy abajo — går ned.",
+   "I denne betydningen kan ordet vise både sted og retning: está abajo — er nede, voy abajo — går ned.",
    "I tilropet kommer det et substantiv med artikkel rett etter abajo: ¡Abajo la guerra!"
   ],
   "examples": [
@@ -5820,7 +5820,6 @@
       "voy abajo"
      ],
      "purple": [
-      "Nede",
       "nede",
       "ned"
      ]
@@ -7380,7 +7379,7 @@
    },
    {
     "es": "Decoro la tarta con una manga.",
-    "lv": "Jeg pynter kaken med en sprøytepose."
+    "lv": "Jeg pynter kaka med en sprøytepose."
    }
   ],
   "comparison": [
@@ -7599,7 +7598,7 @@
   "examples": [
    {
     "es": "Subí corriendo y llegué sin aliento.",
-    "lv": "Jeg løp opp og mistet nesten pusten."
+    "lv": "Jeg løp opp og var helt tom for pust da jeg kom fram."
    },
    {
     "es": "El ajo da mal aliento.",
@@ -7632,7 +7631,7 @@
    {
     "word": "respirar",
     "meaning": "puste",
-    "example": "Respira por la nariz. – Pust gjennom nesen."
+    "example": "Respira por la nariz. – Pust gjennom nesa."
    }
   ],
   "tip": [
@@ -7684,7 +7683,7 @@
      },
      "lv": {
       "purple": [
-       "pusten"
+       "pust"
       ]
      }
     },
@@ -8089,7 +8088,7 @@
    {
     "word": "alegrar",
     "meaning": "glede",
-    "example": "Tu carta me alegra mucho. – Brevet ditt gleder meg mye."
+    "example": "Tu carta me alegra mucho. – Brevet ditt gleder meg veldig."
    },
    {
     "word": "desanimar",
