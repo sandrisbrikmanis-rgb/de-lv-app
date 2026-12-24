@@ -1,0 +1,534 @@
+{
+ "id": "pageNumbers",
+ "title": "Zahlen und Mengen",
+ "subtitle": "treinta y uno, doscientas, la mitad",
+ "intro": "Die Zahlen von 1 bis 10 kennst du schon. Hier geht es um größere Zahlen, ums Rechnen, um Bruchteile und darum, wie man „ein Liter Milch“ und „mehr als hundert“ sagt.",
+ "sections": [
+  {
+   "title": "Kurzer Überblick",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo treinta y dos libros.",
+       "Ich habe zweiunddreißig Bücher."
+      ],
+      [
+       "Dos más dos son cuatro.",
+       "Zwei plus zwei ist vier."
+      ],
+      [
+       "Compro un litro de leche.",
+       "Ich kaufe einen Liter Milch."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "costar (cuesta, cuestan)",
+       "kosten"
+      ],
+      [
+       "el euro",
+       "der Euro"
+      ],
+      [
+       "la página",
+       "die Seite"
+      ],
+      [
+       "la persona",
+       "der Mensch, die Person"
+      ],
+      [
+       "el pueblo",
+       "das Dorf"
+      ],
+      [
+       "el litro",
+       "der Liter"
+      ],
+      [
+       "el kilo",
+       "das Kilo"
+      ],
+      [
+       "la harina",
+       "das Mehl"
+      ],
+      [
+       "la patata",
+       "die Kartoffel"
+      ],
+      [
+       "entender (entiendo)",
+       "verstehen"
+      ],
+      [
+       "dormir (duermo)",
+       "schlafen"
+      ],
+      [
+       "comprar",
+       "kaufen"
+      ],
+      [
+       "necesitar",
+       "brauchen"
+      ],
+      [
+       "beber",
+       "trinken"
+      ],
+      [
+       "estudiar",
+       "lernen"
+      ],
+      [
+       "caro, cara",
+       "teuer"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Von 11 bis 100",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "once",
+       "11"
+      ],
+      [
+       "doce",
+       "12"
+      ],
+      [
+       "trece",
+       "13"
+      ],
+      [
+       "catorce",
+       "14"
+      ],
+      [
+       "quince",
+       "15"
+      ],
+      [
+       "dieciséis",
+       "16"
+      ],
+      [
+       "diecisiete",
+       "17"
+      ],
+      [
+       "dieciocho",
+       "18"
+      ],
+      [
+       "diecinueve",
+       "19"
+      ],
+      [
+       "veinte",
+       "20"
+      ],
+      [
+       "veintiuno",
+       "21"
+      ],
+      [
+       "veintidós",
+       "22"
+      ],
+      [
+       "treinta",
+       "30"
+      ],
+      [
+       "treinta y uno",
+       "31"
+      ],
+      [
+       "treinta y dos",
+       "32"
+      ],
+      [
+       "cuarenta",
+       "40"
+      ],
+      [
+       "cincuenta",
+       "50"
+      ],
+      [
+       "sesenta",
+       "60"
+      ],
+      [
+       "setenta",
+       "70"
+      ],
+      [
+       "ochenta",
+       "80"
+      ],
+      [
+       "noventa",
+       "90"
+      ],
+      [
+       "cien",
+       "100"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bis 29 schreibt man die Zahl in einem Wort: *veinticuatro* (24). Von 31 bis 99 steht zwischen Zehnern und Einern *y*: *cuarenta y cinco* (45). Einen Akzent haben *dieciséis, veintidós, veintitrés, veintiséis* und auch die Form *veintiún*."
+    },
+    {
+     "t": "text",
+     "s": "Endet die Zahl auf 1 (21, 31 …), sagt man vor einem männlichen Nomen *veintiún*, *treinta y un*, vor einem weiblichen aber *veintiuna*, *treinta y una*. Das Nomen steht im Plural."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi padre tiene cuarenta y un años.",
+       "Mein Vater ist einundvierzig Jahre alt."
+      ],
+      [
+       "En la escuela hay veintiuna mesas.",
+       "In der Schule gibt es einundzwanzig Tische."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cien*, *ciento*, *doscientos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Genau hundert ist *cien*; so sagt man es auch vor *mil*: *cien mil*. Von 101 bis 199 sagt man *ciento*, und danach steht kein *y*: *ciento uno* (101), *ciento veinte* (120)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doscientos, doscientas",
+       "200"
+      ],
+      [
+       "trescientos, trescientas",
+       "300"
+      ],
+      [
+       "cuatrocientos, cuatrocientas",
+       "400"
+      ],
+      [
+       "quinientos, quinientas",
+       "500",
+       "besondere Form"
+      ],
+      [
+       "seiscientos, seiscientas",
+       "600"
+      ],
+      [
+       "setecientos, setecientas",
+       "700",
+       "*sete-*, nicht *siete-*"
+      ],
+      [
+       "ochocientos, ochocientas",
+       "800"
+      ],
+      [
+       "novecientos, novecientas",
+       "900",
+       "*nove-*, nicht *nueve-*"
+      ],
+      [
+       "mil",
+       "1000"
+      ],
+      [
+       "dos mil",
+       "2000"
+      ],
+      [
+       "un millón",
+       "1 000 000"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Die Hunderter von 200 bis 900 richten sich nach dem Nomen: *doscientos libros*, *doscientas casas*. *cien* und *mil* sind für männlich und weiblich gleich. Tausend heißt einfach *mil*, ohne *un*. Folgt das Nomen direkt auf *millón*, steht davor *de*: *un millón de euros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El coche cuesta cien mil euros.",
+       "Das Auto kostet hunderttausend Euro."
+      ],
+      [
+       "El libro tiene ciento veinte páginas.",
+       "Das Buch hat hundertzwanzig Seiten."
+      ],
+      [
+       "En el pueblo hay doscientas casas.",
+       "Im Dorf gibt es zweihundert Häuser."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jahreszahlen liest man wie eine normale Zahl: 2026 ist *dos mil veintiséis*, 1985 ist *mil novecientos ochenta y cinco*, also „tausendneunhundert…“ und nicht „neunzehnhundert…“."
+    }
+   ]
+  },
+  {
+   "title": "Rechnen",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*más*",
+       "plus"
+      ],
+      [
+       "*menos*",
+       "minus"
+      ],
+      [
+       "*por*",
+       "mal"
+      ],
+      [
+       "*entre*",
+       "geteilt durch"
+      ],
+      [
+       "*son*",
+       "ist (Ergebnis)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Diez menos tres son siete.",
+       "Zehn minus drei ist sieben."
+      ],
+      [
+       "Tres por cinco son quince.",
+       "Drei mal fünf ist fünfzehn."
+      ],
+      [
+       "Veinte entre cuatro son cinco.",
+       "Zwanzig geteilt durch vier ist fünf."
+      ],
+      [
+       "¿Cuánto es siete más ocho?",
+       "Wie viel ist sieben plus acht?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ist das Ergebnis eins, sagt man *es*: *Tres menos dos es uno.*"
+    }
+   ]
+  },
+  {
+   "title": "Hälfte, Viertel, ein Liter Milch",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la mitad de*",
+       "die Hälfte von"
+      ],
+      [
+       "*un tercio de*",
+       "ein Drittel von"
+      ],
+      [
+       "*un cuarto de*",
+       "ein Viertel",
+       "oft mit einer Maßeinheit: *un cuarto de kilo*"
+      ],
+      [
+       "*una cuarta parte de*",
+       "ein Viertel von",
+       "oft bei einer Gruppe oder einer größeren Menge"
+      ],
+      [
+       "*medio, media*",
+       "halb, ein halber, eine halbe",
+       "ohne *un*: *medio litro*, *media hora*"
+      ],
+      [
+       "*… y medio, … y media*",
+       "… und ein halber, … und eine halbe",
+       "*un kilo y medio* — anderthalb Kilo, *dos horas y media* — zweieinhalb Stunden"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nach Liter, Kilo oder Glas steht *de*, und danach meistens kein Artikel: *un litro de leche*, *un vaso de agua*. Im Deutschen steht dazwischen nichts: „ein Liter Milch“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La mitad de los alumnos tienen hermanos.",
+       "Die Hälfte der Schüler hat Geschwister."
+      ],
+      [
+       "Una cuarta parte de los alumnos son niñas.",
+       "Ein Viertel der Schüler sind Mädchen."
+      ],
+      [
+       "Necesito medio kilo de harina.",
+       "Ich brauche ein halbes Kilo Mehl."
+      ],
+      [
+       "El abuelo bebe un vaso de agua.",
+       "Der Großvater trinkt ein Glas Wasser."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nach *la mitad de los alumnos* und *una cuarta parte de los alumnos* steht das Verb oft im Plural, aber auch der Singular ist richtig: *La mitad de los alumnos tiene hermanos.*"
+    }
+   ]
+  },
+  {
+   "title": "Mehr als hundert; je …, desto …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vor einer Zahl heißt „mehr als“ *más de* und „weniger als“ *menos de*. Vergleicht man Menschen oder Sachen, bleibt es bei *que* (Lektion 12): *más alto que yo*. Im Deutschen steht in beiden Fällen „als“. „Ungefähr“ heißt *unos* oder *unas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuesta más de cien euros.",
+       "Das kostet mehr als hundert Euro."
+      ],
+      [
+       "Aquí trabajan menos de diez personas.",
+       "Hier arbeiten weniger als zehn Personen."
+      ],
+      [
+       "La profesora tiene unos treinta años.",
+       "Die Lehrerin ist ungefähr dreißig Jahre alt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Je …, desto …“ heißt *cuanto más…, más…* oder *cuanto más…, menos…*. Vor einem Nomen richtet sich *cuanto* nach diesem: *cuantos más libros*, *cuantas más casas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuanto más estudio, más entiendo.",
+       "Je mehr ich lerne, desto mehr verstehe ich."
+      ],
+      [
+       "Cuanto más trabaja Luis, menos duerme.",
+       "Je mehr Luis arbeitet, desto weniger schläft er."
+      ],
+      [
+       "Cuanto más grande es la casa, más cara es.",
+       "Je größer das Haus ist, desto teurer ist es."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Achtung",
+   "b": [
+    {
+     "t": "text",
+     "s": "Im Deutschen nennt man zuerst die Einer: „einundzwanzig“. Im Spanischen kommen zuerst die Zehner, und vor einem männlichen Nomen fällt am Ende das *-o* weg: *veintiún años* — einundzwanzig Jahre."
+    },
+    {
+     "t": "text",
+     "s": "*cuarto* bedeutet sowohl „vierter“ als auch „Viertel“: *el cuarto día* — der vierte Tag, *un cuarto de kilo* — ein Viertelkilo."
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Meine Mutter ist fünfzig Jahre alt.",
+       "Mi madre tiene cincuenta años."
+      ],
+      [
+       "Das Buch kostet fünfzehn Euro.",
+       "El libro cuesta quince euros."
+      ],
+      [
+       "In der Schule gibt es fünfhundert Fenster.",
+       "En la escuela hay quinientas ventanas."
+      ],
+      [
+       "Zehn minus vier ist sechs.",
+       "Diez menos cuatro son seis."
+      ],
+      [
+       "Ich kaufe ein Kilo Kartoffeln.",
+       "Compro un kilo de patatas."
+      ],
+      [
+       "Ich esse die Hälfte dieses Apfels. (mit *la mitad*)",
+       "Como la mitad de esta manzana."
+      ],
+      [
+       "Ich habe mehr als zwanzig Hefte.",
+       "Tengo más de veinte cuadernos."
+      ],
+      [
+       "Je mehr ich lese, desto mehr verstehe ich.",
+       "Cuanto más leo, más entiendo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach Lektion 20"
+}

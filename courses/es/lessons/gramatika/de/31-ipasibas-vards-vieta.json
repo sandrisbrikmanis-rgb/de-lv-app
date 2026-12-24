@@ -1,0 +1,347 @@
+{
+ "id": "pageAdjectivePlace",
+ "title": "Adjektive: Form und Stellung",
+ "subtitle": "un buen libro, un viejo amigo",
+ "intro": "Im Spanischen steht das Adjektiv meistens hinter dem Nomen, nicht davor wie im Deutschen. Einige Adjektive werden vor dem Nomen kürzer, und bei einigen hängt die Bedeutung von der Stellung ab.",
+ "sections": [
+  {
+   "title": "Kurzer Überblick",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo un coche rojo.",
+       "Ich habe ein rotes Auto."
+      ],
+      [
+       "Pablo es un buen amigo.",
+       "Pablo ist ein guter Freund."
+      ],
+      [
+       "Pablo es un viejo amigo.",
+       "Pablo ist ein alter Freund. (die Freundschaft besteht schon lange)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguno, alguna",
+       "irgendein, irgendeine"
+      ],
+      [
+       "cualquiera",
+       "jeder beliebige, jede beliebige"
+      ],
+      [
+       "nuevo, nueva",
+       "neu"
+      ],
+      [
+       "viejo, vieja",
+       "alt"
+      ],
+      [
+       "solo, sola",
+       "allein"
+      ],
+      [
+       "comprar",
+       "kaufen"
+      ],
+      [
+       "pobre",
+       "arm; bedauernswert"
+      ],
+      [
+       "el dinero",
+       "das Geld"
+      ],
+      [
+       "el pintor",
+       "der Maler"
+      ],
+      [
+       "la camisa",
+       "das Hemd"
+      ],
+      [
+       "la idea",
+       "die Idee"
+      ],
+      [
+       "el mes",
+       "der Monat"
+      ],
+      [
+       "enero",
+       "der Januar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Die kurze Form: *buen*, *algún*, *gran*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Diese Wörter verlieren das *-o* direkt vor einem männlichen Nomen im Singular. *ningún*, *primer* und *tercer* kennst du schon."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*bueno → un buen día*",
+       "ein guter Tag",
+       "aber *una buena idea*"
+      ],
+      [
+       "*malo → un mal día*",
+       "ein schlechter Tag",
+       "aber *una mala idea*"
+      ],
+      [
+       "*alguno → algún libro*",
+       "irgendein Buch",
+       "aber *alguna casa*"
+      ],
+      [
+       "*ninguno → ningún libro*",
+       "kein Buch, kein einziges Buch",
+       "aber *ninguna casa*"
+      ],
+      [
+       "*primero → el primer día*",
+       "der erste Tag",
+       "aber *la primera casa*"
+      ],
+      [
+       "*tercero → el tercer día*",
+       "der dritte Tag",
+       "aber *la tercera casa*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Zwei Wörter sind im Singular vor männlichen und vor weiblichen Nomen kürzer:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*grande → un gran pintor, una gran idea*",
+       "ein großartiger Maler, eine großartige Idee"
+      ],
+      [
+       "*cualquiera → cualquier día, cualquier casa*",
+       "jeder beliebige Tag, jedes beliebige Haus"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy es un mal día.",
+       "Heute ist ein schlechter Tag."
+      ],
+      [
+       "¿Hay algún libro en la mesa?",
+       "Liegt irgendein Buch auf dem Tisch?"
+      ],
+      [
+       "Enero es el primer mes del año.",
+       "Der Januar ist der erste Monat des Jahres."
+      ],
+      [
+       "Puedes venir cualquier día.",
+       "Du kannst an jedem beliebigen Tag kommen."
+      ],
+      [
+       "¿Qué lápiz quieres? — Cualquiera.",
+       "Welchen Bleistift willst du? — Egal welchen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In der letzten Antwort steht kein Nomen, deshalb nimmt man die volle Form *cualquiera*. Auch im Plural ist die Form voll: *buenos amigos*, *grandes ideas*."
+    }
+   ]
+  },
+  {
+   "title": "Der normale Platz — hinter dem Nomen",
+   "b": [
+    {
+     "t": "text",
+     "s": "Hinter dem Nomen stehen meistens Adjektive für Farbe, Form oder Größe. *bueno* und *malo* stehen oft auch davor."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis compra una camisa blanca.",
+       "Luis kauft ein weißes Hemd."
+      ],
+      [
+       "María tiene una mochila pequeña.",
+       "María hat einen kleinen Rucksack."
+      ],
+      [
+       "Es una buena idea.",
+       "Das ist eine gute Idee."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Die Stellung kann die Bedeutung verändern",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*un viejo amigo*",
+       "ein alter, langjähriger Freund",
+       "die Freundschaft besteht schon lange"
+      ],
+      [
+       "*un amigo viejo*",
+       "ein Freund, der alt ist",
+       "er selbst ist alt"
+      ],
+      [
+       "*un pobre hombre*",
+       "ein armer, bedauernswerter Mann",
+       "er tut einem leid"
+      ],
+      [
+       "*un hombre pobre*",
+       "ein armer, mittelloser Mann",
+       "er hat kein Geld"
+      ],
+      [
+       "*un gran hombre*",
+       "ein großer, bedeutender Mann",
+       "durch das, was er geleistet hat"
+      ],
+      [
+       "*un hombre grande*",
+       "ein großer, kräftiger Mann",
+       "nach der Körpergröße"
+      ],
+      [
+       "*mi nuevo coche*",
+       "mein neues Auto",
+       "ein anderes als früher, es kann gebraucht sein"
+      ],
+      [
+       "*un coche nuevo*",
+       "ein neues Auto",
+       "meistens: ganz neu, nicht gebraucht"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana es una vieja amiga de mi madre.",
+       "Ana ist eine alte Freundin meiner Mutter. (sie kennen sich schon lange)"
+      ],
+      [
+       "El abuelo tiene un amigo muy viejo.",
+       "Der Großvater hat einen sehr alten Freund. (der Freund selbst ist alt)"
+      ],
+      [
+       "El pobre hombre está enfermo.",
+       "Der arme Mann ist krank. (er tut einem leid)"
+      ],
+      [
+       "Es un hombre pobre, no tiene dinero.",
+       "Er ist ein armer Mann, er hat kein Geld."
+      ],
+      [
+       "Goya es un gran pintor.",
+       "Goya ist ein großer Maler. (ein bedeutender)"
+      ],
+      [
+       "Mario es un hombre grande.",
+       "Mario ist ein großer Mann. (nach der Körpergröße)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Das ist keine strenge Regel: Manchmal zeigt nur der Rest des Satzes, was gemeint ist. Zum Beispiel kann *una gran ciudad* eine großartige oder eine große Stadt sein."
+    }
+   ]
+  },
+  {
+   "title": "Achtung",
+   "b": [
+    {
+     "t": "text",
+     "s": "Im Deutschen sagt man „eine rote Blume“, im Spanischen *una flor roja*, nicht *una roja flor*. „Ein alter Freund“ und „ein armer Mann“ können im Deutschen beides bedeuten, im Spanischen zeigt die Stellung den Unterschied."
+    },
+    {
+     "t": "text",
+     "s": "Die kurze Form benutzt man nur vor dem Nomen: *un buen libro*, aber *El libro es bueno.* — Das Buch ist gut."
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ich habe einen schwarzen Hund.",
+       "Tengo un perro negro."
+      ],
+      [
+       "Heute ist ein guter Tag. (Adjektiv vor dem Nomen)",
+       "Hoy es un buen día."
+      ],
+      [
+       "Hast du irgendeinen Bleistift? (mit der kurzen Form von *alguno*)",
+       "¿Tienes algún lápiz?"
+      ],
+      [
+       "Du kannst jedes beliebige Buch nehmen. (mit *coger*)",
+       "Puedes coger cualquier libro."
+      ],
+      [
+       "Heute ist der dritte Tag.",
+       "Hoy es el tercer día."
+      ],
+      [
+       "Luis und Pablo sind alte Freunde. (sie kennen sich schon lange)",
+       "Luis y Pablo son viejos amigos."
+      ],
+      [
+       "Madrid ist eine große Stadt. (Adjektiv hinter dem Nomen)",
+       "Madrid es una ciudad grande."
+      ],
+      [
+       "Die arme Frau ist allein. (sie tut einem leid)",
+       "La pobre mujer está sola."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach Lektion 20"
+}

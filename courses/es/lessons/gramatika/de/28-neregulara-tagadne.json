@@ -1,0 +1,588 @@
+{
+ "id": "pageIrregularPresent",
+ "title": "Ich weiß, höre, sehe: unregelmäßiges Präsens",
+ "subtitle": "sé, oigo, veo, traigo, conduzco",
+ "intro": "Einige häufige Verben haben im Präsens ungewöhnliche Formen. Meistens ist nur die Form für *yo* („ich“) ungewöhnlich.",
+ "sections": [
+  {
+   "title": "Kurzer Überblick",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé.",
+       "Ich weiß nicht."
+      ],
+      [
+       "No oigo nada.",
+       "Ich höre nichts."
+      ],
+      [
+       "Veo el río.",
+       "Ich sehe den Fluss."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Einige solche Formen für *yo* kennst du schon:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hago, pongo, salgo*",
+       "ich mache, ich stelle (lege), ich gehe hinaus",
+       "die anderen Formen sind normal"
+      ],
+      [
+       "*tengo, vengo, digo*",
+       "ich habe, ich komme, ich sage",
+       "auch andere Formen ändern sich: *tienes, vienes, dices*"
+      ],
+      [
+       "*doy, voy, estoy, soy*",
+       "ich gebe, ich gehe, ich bin (*estar*), ich bin (*ser*)",
+       "am Ende steht *-oy*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Auf dieser Seite lernst du drei weitere Gruppen: nur die Form für *yo* (*sé, veo, traigo*), *-zco* (*conduzco*) und *-y-* (*huyo, oyes*). Am Ende kommen noch zwei einzelne Verben: *oler* und *reír*."
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "saber",
+       "wissen; können"
+      ],
+      [
+       "ver",
+       "sehen; anschauen"
+      ],
+      [
+       "traer",
+       "bringen, mitbringen (hierher)"
+      ],
+      [
+       "caer, caerse",
+       "fallen, hinfallen"
+      ],
+      [
+       "conocer",
+       "kennen"
+      ],
+      [
+       "conducir",
+       "fahren (Auto)"
+      ],
+      [
+       "traducir",
+       "übersetzen"
+      ],
+      [
+       "ofrecer",
+       "anbieten"
+      ],
+      [
+       "agradecer",
+       "dankbar sein, danken (für)"
+      ],
+      [
+       "huir",
+       "fliehen"
+      ],
+      [
+       "construir",
+       "bauen"
+      ],
+      [
+       "oír",
+       "hören"
+      ],
+      [
+       "oler",
+       "riechen, duften"
+      ],
+      [
+       "reír, reírse",
+       "lachen"
+      ],
+      [
+       "la cena",
+       "das Abendessen"
+      ],
+      [
+       "la televisión",
+       "das Fernsehen, der Fernseher"
+      ],
+      [
+       "la cama",
+       "das Bett"
+      ],
+      [
+       "a veces",
+       "manchmal"
+      ],
+      [
+       "nada",
+       "nichts"
+      ],
+      [
+       "tu",
+       "dein, deine"
+      ],
+      [
+       "mi",
+       "mein, meine"
+      ],
+      [
+       "el ruido",
+       "der Lärm, das Geräusch"
+      ],
+      [
+       "el ratón",
+       "die Maus"
+      ],
+      [
+       "el vecino",
+       "der Nachbar"
+      ],
+      [
+       "nadar",
+       "schwimmen"
+      ],
+      [
+       "la ayuda",
+       "die Hilfe"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nur die Form für *yo* ist ungewöhnlich",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*saber*",
+      "*ver*",
+      "*traer*",
+      "*caer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sé",
+       "veo",
+       "traigo",
+       "caigo"
+      ],
+      [
+       "tú",
+       "sabes",
+       "ves",
+       "traes",
+       "caes"
+      ],
+      [
+       "él / ella",
+       "sabe",
+       "ve",
+       "trae",
+       "cae"
+      ],
+      [
+       "nosotros",
+       "sabemos",
+       "vemos",
+       "traemos",
+       "caemos"
+      ],
+      [
+       "vosotros",
+       "sabéis",
+       "veis",
+       "traéis",
+       "caéis"
+      ],
+      [
+       "ellos / ellas",
+       "saben",
+       "ven",
+       "traen",
+       "caen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar.",
+       "Ich kann schwimmen."
+      ],
+      [
+       "No sé quién canta.",
+       "Ich weiß nicht, wer singt."
+      ],
+      [
+       "No veo mucho la televisión.",
+       "Ich sehe nicht viel fern."
+      ],
+      [
+       "Traigo pan para la cena.",
+       "Ich bringe Brot zum Abendessen mit."
+      ],
+      [
+       "A veces me caigo de la cama.",
+       "Manchmal falle ich aus dem Bett."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*traer* — hierher bringen, *llevar* — wegbringen, dorthin bringen: *Te traigo un vaso de agua.* — Ich bringe dir ein Glas Wasser. Das deutsche „bringen“ passt für beides."
+    }
+   ]
+  },
+  {
+   "title": "*-zco*: *conozco, conduzco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Steht vor *-cer* oder *-cir* ein Vokal, endet die Form für *yo* meistens auf *-zco*. Die anderen Formen sind normal. Die Ausnahmen *hacer* → *hago* und *decir* → *digo* kennst du schon."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*conocer*",
+      "*conducir*",
+      "*ofrecer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "conozco",
+       "conduzco",
+       "ofrezco"
+      ],
+      [
+       "tú",
+       "conoces",
+       "conduces",
+       "ofreces"
+      ],
+      [
+       "él / ella",
+       "conoce",
+       "conduce",
+       "ofrece"
+      ],
+      [
+       "nosotros",
+       "conocemos",
+       "conducimos",
+       "ofrecemos"
+      ],
+      [
+       "vosotros",
+       "conocéis",
+       "conducís",
+       "ofrecéis"
+      ],
+      [
+       "ellos / ellas",
+       "conocen",
+       "conducen",
+       "ofrecen"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "traducir → *traduzco*",
+       "ich übersetze"
+      ],
+      [
+       "agradecer → *agradezco*",
+       "ich danke"
+      ],
+      [
+       "obedecer → *obedezco*",
+       "ich gehorche (Lektion 16)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Conduces tú o conduzco yo?",
+       "Fährst du oder fahre ich? (Auto)"
+      ],
+      [
+       "Traduzco una carta.",
+       "Ich übersetze einen Brief."
+      ],
+      [
+       "Te agradezco la ayuda.",
+       "Ich danke dir für die Hilfe."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*conducir* sagt man in Spanien. In Mexiko heißt „Auto fahren“ meistens *manejar*."
+    }
+   ]
+  },
+  {
+   "title": "*sé* oder *conozco*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*saber*",
+       "etwas wissen; etwas können (gelernt haben)"
+      ],
+      [
+       "*conocer*",
+       "eine Person, einen Ort oder eine Sache kennen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé dónde vive Ana.",
+       "Ich weiß, wo Ana wohnt."
+      ],
+      [
+       "Conozco a Ana.",
+       "Ich kenne Ana."
+      ],
+      [
+       "¿Conoces esta ciudad?",
+       "Kennst du diese Stadt?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Der Unterschied ist wie bei „wissen“ und „kennen“. Nennt man nach *conocer* eine Person, steht davor *a*: *Conozco a tu padre.* — Ich kenne deinen Vater."
+    }
+   ]
+  },
+  {
+   "title": "Mit *y*: *huyo, oyes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bei Verben auf *-uir* und beim Verb *oír* steht vor den Endungen *-o, -es, -e, -en* ein *y*. In den Formen für *nosotros* und *vosotros* gibt es kein *y*. Eine Ausnahme ist *yo oigo*. Für *seguir* gilt das nicht: *sigo, sigues* (Lektion 16)."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*huir*",
+      "*construir*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huyo",
+       "construyo",
+       "oigo"
+      ],
+      [
+       "tú",
+       "huyes",
+       "construyes",
+       "oyes"
+      ],
+      [
+       "él / ella",
+       "huye",
+       "construye",
+       "oye"
+      ],
+      [
+       "nosotros",
+       "huimos",
+       "construimos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "huis",
+       "construís",
+       "oís"
+      ],
+      [
+       "ellos / ellas",
+       "huyen",
+       "construyen",
+       "oyen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El ratón huye del gato.",
+       "Die Maus flieht vor der Katze."
+      ],
+      [
+       "Mi vecino construye una casa.",
+       "Mein Nachbar baut ein Haus."
+      ],
+      [
+       "¿Me oyes? — No, no te oigo.",
+       "Hörst du mich? — Nein, ich höre dich nicht."
+      ],
+      [
+       "Los niños oyen un ruido.",
+       "Die Kinder hören ein Geräusch."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Noch zwei: *huele* und *río*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*oler* ändert sich wie *poder* (o → ue), aber am Wortanfang schreibt man vor *ue* ein *h*. *reír* ändert sich wie *decir* (e → i), und alle Formen haben einen Akzent auf dem *í*. Beim Sprechen sagt man oft *reírse*: *me río*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*oler*",
+      "*reír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huelo",
+       "río"
+      ],
+      [
+       "tú",
+       "hueles",
+       "ríes"
+      ],
+      [
+       "él / ella",
+       "huele",
+       "ríe"
+      ],
+      [
+       "nosotros",
+       "olemos",
+       "reímos"
+      ],
+      [
+       "vosotros",
+       "oléis",
+       "reís"
+      ],
+      [
+       "ellos / ellas",
+       "huelen",
+       "ríen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué bien huele la sopa!",
+       "Wie gut die Suppe riecht!"
+      ],
+      [
+       "Los niños se ríen mucho.",
+       "Die Kinder lachen viel."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Achtung",
+   "b": [
+    {
+     "t": "text",
+     "s": "Übertrage die ungewöhnliche Form für *yo* nicht auf andere Personen: *conduzco*, aber *conduces*; *traigo*, aber *traes*."
+    },
+    {
+     "t": "text",
+     "s": "*sé* mit Akzent bedeutet „ich weiß“, *se* ohne Akzent dagegen „sich“. *río* bedeutet sowohl „ich lache“ als auch „Fluss“."
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ich weiß nicht, wo Pablo ist.",
+       "No sé dónde está Pablo."
+      ],
+      [
+       "Ich sehe zwei Katzen.",
+       "Veo dos gatos."
+      ],
+      [
+       "Ich höre dich gut.",
+       "Te oigo bien."
+      ],
+      [
+       "Ich bringe Wasser. (hierher)",
+       "Traigo agua."
+      ],
+      [
+       "Ich kenne deine Schwester nicht.",
+       "No conozco a tu hermana."
+      ],
+      [
+       "Heute fahre ich nicht Auto. (mit *conducir*, ohne ein Wort für „Auto“)",
+       "Hoy no conduzco."
+      ],
+      [
+       "Die Katzen fliehen vor dem Hund.",
+       "Los gatos huyen del perro."
+      ],
+      [
+       "Wir bauen ein Haus.",
+       "Construimos una casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach Lektion 21"
+}

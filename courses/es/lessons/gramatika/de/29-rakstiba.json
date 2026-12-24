@@ -1,0 +1,586 @@
+{
+ "id": "pageSpelling",
+ "title": "Anderer Buchstabe und Akzent",
+ "subtitle": "busqué, cojo, lápices, envío",
+ "intro": "In manchen Formen ändert sich ein Buchstabe, damit der Laut gleich bleibt. Und ein kleiner Akzent kann die Bedeutung eines Wortes verändern.",
+ "sections": [
+  {
+   "title": "Der Laut bleibt, der Buchstabe ändert sich",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer busqué la llave.",
+       "Gestern habe ich den Schlüssel gesucht. (*buscar*)"
+      ],
+      [
+       "Cojo una manzana de la cesta.",
+       "Ich nehme einen Apfel aus dem Korb. (*coger*)"
+      ],
+      [
+       "Los lápices son rojos.",
+       "Die Bleistifte sind rot. (*el lápiz*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Die Buchstaben *c* und *g* klingen vor *e* und *i* anders als vor *a*, *o* und *u*. Wenn sich die Endung ändert, muss man deshalb manchmal auch den Buchstaben davor ändern. Ein *z* schreibt man vor *e* und *i* meistens nicht, stattdessen schreibt man *c*."
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "buscar",
+       "suchen"
+      ],
+      [
+       "llegar",
+       "ankommen, kommen"
+      ],
+      [
+       "empezar",
+       "anfangen"
+      ],
+      [
+       "pagar",
+       "zahlen, bezahlen"
+      ],
+      [
+       "sacar",
+       "herausnehmen"
+      ],
+      [
+       "recoger",
+       "abräumen, aufsammeln"
+      ],
+      [
+       "proteger",
+       "schützen"
+      ],
+      [
+       "seguir",
+       "folgen"
+      ],
+      [
+       "enviar",
+       "schicken"
+      ],
+      [
+       "continuar",
+       "weitermachen, weitergehen"
+      ],
+      [
+       "esquiar",
+       "Ski fahren"
+      ],
+      [
+       "el pez",
+       "der Fisch (lebend)"
+      ],
+      [
+       "la vez",
+       "das Mal"
+      ],
+      [
+       "el examen",
+       "die Prüfung"
+      ],
+      [
+       "el joven",
+       "der Jugendliche"
+      ],
+      [
+       "el regalo",
+       "das Geschenk"
+      ],
+      [
+       "el camino",
+       "der Weg"
+      ],
+      [
+       "el té",
+       "der Tee"
+      ],
+      [
+       "la tienda",
+       "das Geschäft, der Laden"
+      ],
+      [
+       "tarde",
+       "spät"
+      ],
+      [
+       "ayer",
+       "gestern"
+      ],
+      [
+       "siempre",
+       "immer"
+      ],
+      [
+       "nuevo, nueva",
+       "neu"
+      ],
+      [
+       "llorar",
+       "weinen"
+      ],
+      [
+       "el sábado",
+       "der Samstag, am Samstag"
+      ],
+      [
+       "las fotos",
+       "die Fotos"
+      ],
+      [
+       "tocar",
+       "anfassen, berühren"
+      ],
+      [
+       "cambiar",
+       "ändern, wechseln"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vor *e*: *busqué*, *llegué*, *empecé*",
+   "b": [
+    {
+     "t": "text",
+     "s": "In der Vergangenheitsform *canté* haben Verben auf *-ar* bei *yo* die Endung *-é*. Steht davor *c*, *g* oder *z*, ändert sich der Buchstabe:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "c → qu",
+       "*buscar → busqué*, *sacar → saqué*, *tocar → toqué*"
+      ],
+      [
+       "g → gu",
+       "*llegar → llegué*, *jugar → jugué*, *pagar → pagué*"
+      ],
+      [
+       "z → c",
+       "*empezar → empecé*, *cruzar → crucé*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bei den anderen Personen beginnt die Endung nicht mit *e*, deshalb bleibt der Buchstabe:"
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*buscar*",
+      "*llegar*",
+      "*empezar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "busqué",
+       "llegué",
+       "empecé"
+      ],
+      [
+       "tú",
+       "buscaste",
+       "llegaste",
+       "empezaste"
+      ],
+      [
+       "él / ella",
+       "buscó",
+       "llegó",
+       "empezó"
+      ],
+      [
+       "nosotros",
+       "buscamos",
+       "llegamos",
+       "empezamos"
+      ],
+      [
+       "vosotros",
+       "buscasteis",
+       "llegasteis",
+       "empezasteis"
+      ],
+      [
+       "ellos / ellas",
+       "buscaron",
+       "llegaron",
+       "empezaron"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer llegué tarde a la escuela.",
+       "Gestern bin ich zu spät zur Schule gekommen."
+      ],
+      [
+       "El lunes empecé un libro nuevo.",
+       "Am Montag habe ich ein neues Buch angefangen."
+      ],
+      [
+       "El sábado jugué con mi hermano.",
+       "Am Samstag habe ich mit meinem Bruder gespielt."
+      ],
+      [
+       "Pagué el pan y salí de la tienda.",
+       "Ich habe das Brot bezahlt und bin aus dem Geschäft gegangen."
+      ],
+      [
+       "Saqué las llaves de la mochila.",
+       "Ich habe die Schlüssel aus dem Rucksack genommen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Genauso ist es in anderen Formen, in denen die Endung mit *e* beginnt, zum Beispiel im Imperativ: *¡Busque usted!* — Suchen Sie! *¡No toques!* — Fass das nicht an!"
+    }
+   ]
+  },
+  {
+   "title": "Vor *o* und *a*: *cojo*, *sigo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Hier ist es umgekehrt: Die Endung der Grundform beginnt mit *e* oder *i* (*-er*, *-ir*), aber die Form für *yo* hat die Endung *-o*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "g → j",
+       "*coger → cojo*, *recoger → recojo*, *proteger → protejo*"
+      ],
+      [
+       "gu → g",
+       "*seguir → sigo*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In den anderen Präsensformen bleibt der Buchstabe wie in der Grundform: *coges, coge*; *sigues, sigue*. Vor *a* ändert er sich genauso: *¡No cojas el cuchillo!* — Nimm das Messer nicht!"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Recojo los platos de la mesa.",
+       "Ich räume die Teller vom Tisch ab."
+      ],
+      [
+       "Sigo al perro.",
+       "Ich folge dem Hund."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Im Plural: *lápices*, *jóvenes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wörter auf *-z* haben im Plural *-ces*. Das gilt auch für Adjektive."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lápiz → los lápices*",
+       "der Bleistift → die Bleistifte"
+      ],
+      [
+       "*la vez → las veces*",
+       "das Mal → die Male"
+      ],
+      [
+       "*el pez → los peces*",
+       "der Fisch → die Fische"
+      ],
+      [
+       "*feliz → felices*",
+       "glücklich (Singular → Plural)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Im Plural bleibt die Betonung meistens auf demselben Vokal. Deshalb kann der Akzent wegfallen oder dazukommen:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la canción → las canciones*",
+       "das Lied → die Lieder",
+       "der Akzent fällt weg"
+      ],
+      [
+       "*el joven → los jóvenes*",
+       "der Jugendliche → die Jugendlichen",
+       "der Akzent kommt dazu"
+      ],
+      [
+       "*el examen → los exámenes*",
+       "die Prüfung → die Prüfungen",
+       "der Akzent kommt dazu"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En el lago hay muchos peces.",
+       "Im See sind viele Fische."
+      ],
+      [
+       "Voy al médico dos veces al año.",
+       "Ich gehe zweimal im Jahr zum Arzt."
+      ],
+      [
+       "Los jóvenes tienen dos exámenes.",
+       "Die Jugendlichen haben zwei Prüfungen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*envío*, *continúo* — Akzent auf *í* und *ú*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bei einigen Verben auf *-iar* und *-uar* liegt die Betonung im Präsens auf dem *i* oder *u*, und dort schreibt man einen Akzent. In den Formen für *nosotros* und *vosotros* liegt die Betonung auf der Endung, deshalb haben *i* und *u* dort keinen Akzent."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*enviar*",
+      "*continuar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "envío",
+       "continúo"
+      ],
+      [
+       "tú",
+       "envías",
+       "continúas"
+      ],
+      [
+       "él / ella",
+       "envía",
+       "continúa"
+      ],
+      [
+       "nosotros",
+       "enviamos",
+       "continuamos"
+      ],
+      [
+       "vosotros",
+       "enviáis",
+       "continuáis"
+      ],
+      [
+       "ellos / ellas",
+       "envían",
+       "continúan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy te envío las fotos.",
+       "Heute schicke ich dir die Fotos."
+      ],
+      [
+       "El camino continúa en el bosque.",
+       "Der Weg geht im Wald weiter."
+      ],
+      [
+       "Mi padre esquía muy bien.",
+       "Mein Vater fährt sehr gut Ski."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Das ist nicht bei allen solchen Verben so. Bei *estudiar*, *limpiar* und *cambiar* steht auf dem *i* kein Akzent: *estudio*, *limpio*, *cambio*."
+    }
+   ]
+  },
+  {
+   "title": "Der Akzent verändert die Bedeutung",
+   "b": [
+    {
+     "t": "text",
+     "s": "Diese Wörter klingen gleich oder fast gleich, bedeuten aber etwas anderes."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por qué — porque*",
+       "warum — weil"
+      ],
+      [
+       "*qué — que*",
+       "was, welcher — dass; der, die, das (im Nebensatz)"
+      ],
+      [
+       "*cuándo — cuando*",
+       "wann? — wenn, als"
+      ],
+      [
+       "*sí — si*",
+       "ja — wenn, falls; ob"
+      ],
+      [
+       "*él — el*",
+       "er — Artikel (der, die, das)"
+      ],
+      [
+       "*tú — tu*",
+       "du — dein, deine"
+      ],
+      [
+       "*mí — mi*",
+       "mir, mich (nach einer Präposition) — mein, meine"
+      ],
+      [
+       "*té — te*",
+       "Tee — dir, dich"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué no comes? — Porque no tengo hambre.",
+       "Warum isst du nicht? — Weil ich keinen Hunger habe."
+      ],
+      [
+       "Sí, voy si tú vas.",
+       "Ja, ich gehe, wenn du gehst."
+      ],
+      [
+       "El libro es de él.",
+       "Das Buch gehört ihm."
+      ],
+      [
+       "Este té es para mí.",
+       "Dieser Tee ist für mich."
+      ],
+      [
+       "No sé cuándo viene Ana.",
+       "Ich weiß nicht, wann Ana kommt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Im letzten Satz steht kein Fragezeichen, aber die Frage („wann?“) bleibt, deshalb schreibt man *cuándo*. Genauso: *No sé qué hacer.* — Ich weiß nicht, was ich tun soll. So ist es auch bei *dónde*, *cómo* und *quién*."
+    },
+    {
+     "t": "text",
+     "s": "Das Wort *solo* (nur; allein) braucht heute keinen Akzent. In manchen Texten siehst du noch *sólo* — „nur“."
+    }
+   ]
+  },
+  {
+   "title": "Achtung",
+   "b": [
+    {
+     "t": "text",
+     "s": "Der Akzent zeigt auch Person und Zeit:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*envío — envió*",
+       "ich schicke — er schickte"
+      ],
+      [
+       "*busque — busqué*",
+       "suchen Sie! — ich suchte"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Gestern habe ich das Heft gesucht.",
+       "Ayer busqué el cuaderno."
+      ],
+      [
+       "Gestern habe ich angefangen zu arbeiten.",
+       "Ayer empecé a trabajar."
+      ],
+      [
+       "Ich nehme immer die Mütze. (mit *coger*)",
+       "Siempre cojo el gorro."
+      ],
+      [
+       "Die Fische sind im Wasser.",
+       "Los peces están en el agua."
+      ],
+      [
+       "Ich schicke der Großmutter ein Geschenk. (mit *enviar*)",
+       "Le envío un regalo a la abuela."
+      ],
+      [
+       "Die Schüler sind glücklich. (mit *ser*)",
+       "Los alumnos son felices."
+      ],
+      [
+       "Warum weinst du?",
+       "¿Por qué lloras?"
+      ],
+      [
+       "Ich weiß nicht, wo der Schlüssel ist.",
+       "No sé dónde está la llave."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach der Seite „Vergangenheit“"
+}
