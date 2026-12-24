@@ -1,0 +1,407 @@
+{
+ "id": "pageWishPast",
+ "title": "Исках ти да…",
+ "subtitle": "quería que vinieras, ojalá tuviera, como si",
+ "intro": "На страницата „Искам ти да…“ се научи да казваш *Quiero que vengas*. Ако става дума за миналото или ако си пожелаваш нещо, което в действителност не е така, е нужна друга форма: *vinieras*.",
+ "sections": [
+  {
+   "title": "Кратък преглед",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero que vengas.",
+       "Искам да дойдеш."
+      ],
+      [
+       "Quería que vinieras.",
+       "Исках да дойдеш."
+      ],
+      [
+       "¡Ojalá tuviera más tiempo!",
+       "Де да имах повече време!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*vengas* е подчинително наклонение в сегашно време, а *vinieras* — подчинително наклонение в минало време. На български се променя само първият глагол: „искам да дойдеш“, „исках да дойдеш“. На испански се променят и двата."
+    }
+   ]
+  },
+  {
+   "title": "Думи",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "quería",
+       "исках, той искаше"
+      ],
+      [
+       "pidió",
+       "той помоли, той поиска"
+      ],
+      [
+       "esperaba",
+       "надявах се, той се надяваше"
+      ],
+      [
+       "era importante",
+       "беше важно"
+      ],
+      [
+       "el médico",
+       "лекар"
+      ],
+      [
+       "descansar",
+       "почивам си"
+      ],
+      [
+       "el tiempo",
+       "време"
+      ],
+      [
+       "más",
+       "повече"
+      ],
+      [
+       "la luz",
+       "светлина, лампа"
+      ],
+      [
+       "apagar → *apagué*",
+       "гася, изключвам → загасих"
+      ],
+      [
+       "el jefe",
+       "началник, шеф"
+      ],
+      [
+       "rico, rica",
+       "богат, богата"
+      ],
+      [
+       "conocer",
+       "познавам"
+      ],
+      [
+       "ojalá",
+       "дано; де да"
+      ],
+      [
+       "cerca, más cerca",
+       "близо, по-близо"
+      ],
+      [
+       "solo, sola",
+       "сам, сама"
+      ],
+      [
+       "llover",
+       "вали дъжд"
+      ],
+      [
+       "hace sol",
+       "слънчево е"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Как се образуват формите",
+   "b": [
+    {
+     "t": "text",
+     "s": "Вземи формата за минало време за *ellos*, махни *-ron* и добави *-ra, -ras, -ra, -ramos, -rais, -ran*: *cantaron* → *cantara*, *comieron* → *comiera*. Формите за *yo* и *él / ella* са еднакви."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantara",
+       "comiera",
+       "viviera"
+      ],
+      [
+       "tú",
+       "cantaras",
+       "comieras",
+       "vivieras"
+      ],
+      [
+       "él / ella",
+       "cantara",
+       "comiera",
+       "viviera"
+      ],
+      [
+       "nosotros",
+       "cantáramos",
+       "comiéramos",
+       "viviéramos"
+      ],
+      [
+       "vosotros",
+       "cantarais",
+       "comierais",
+       "vivierais"
+      ],
+      [
+       "ellos / ellas",
+       "cantaran",
+       "comieran",
+       "vivieran"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Същото правило важи и за неправилните глаголи. Изключения няма, само трябва да знаеш формата за *ellos*. Във формата за *nosotros* е нужен знак за ударение."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser, ir*",
+      "*tener*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "fuera",
+       "tuviera",
+       "viniera"
+      ],
+      [
+       "tú",
+       "fueras",
+       "tuvieras",
+       "vinieras"
+      ],
+      [
+       "él / ella",
+       "fuera",
+       "tuviera",
+       "viniera"
+      ],
+      [
+       "nosotros",
+       "fuéramos",
+       "tuviéramos",
+       "viniéramos"
+      ],
+      [
+       "vosotros",
+       "fuerais",
+       "tuvierais",
+       "vinierais"
+      ],
+      [
+       "ellos / ellas",
+       "fueran",
+       "tuvieran",
+       "vinieran"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "estar: *estuvieron* → *estuviera*",
+       "съм, намирам се"
+      ],
+      [
+       "hacer: *hicieron* → *hiciera*",
+       "правя"
+      ],
+      [
+       "poder: *pudieron* → *pudiera*",
+       "мога"
+      ],
+      [
+       "decir: *dijeron* → *dijera*",
+       "казвам"
+      ],
+      [
+       "saber: *supieron* → *supiera*",
+       "зная"
+      ],
+      [
+       "dormir: *durmieron* → *durmiera*",
+       "спя"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "В книгите ще срещнеш и форми с *-se*: *cantase*, *tuviese*. Те означават същото. В разговор е достатъчно *-ra*."
+    }
+   ]
+  },
+  {
+   "title": "Исках да…",
+   "b": [
+    {
+     "t": "text",
+     "s": "След същите изрази, след които се казва *venga* (*querer que*, *pedir que*, *esperar que*, *es importante que*), в минало време обикновено се казва *viniera*. Гледай първия глагол: *quiero* → *vengas*, *quería* → *vinieras*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quería que los niños durmieran.",
+       "Майката искаше децата да спят."
+      ],
+      [
+       "Pablo me pidió que le ayudara.",
+       "Пабло ме помоли да му помогна."
+      ],
+      [
+       "El médico me aconsejó que descansara.",
+       "Лекарят ме посъветва да си почина."
+      ],
+      [
+       "Era importante que Ana lo supiera.",
+       "Беше важно Ана да го знае."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Така е и след *para que* и *antes de que*, ако се разказва за миналото:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Apagué la luz para que el niño durmiera.",
+       "Загасих лампата, за да спи детето."
+      ],
+      [
+       "Llegamos a casa antes de que lloviera.",
+       "Прибрахме се вкъщи, преди да завали."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡Ojalá tuviera!* — де да имах!",
+   "b": [
+    {
+     "t": "text",
+     "s": "С *ojalá venga* се надяваш, че ще стане: „дано дойде“. С *ojalá viniera* казваш, че не е така или че едва ли ще стане: „де да дойдеше“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga sol mañana!",
+       "Дано утре е слънчево! (възможно е)"
+      ],
+      [
+       "¡Ojalá fuera rico!",
+       "Де да бях богат! (но не съм)"
+      ],
+      [
+       "¡Ojalá la abuela viviera más cerca!",
+       "Де да живееше бабата по-близо!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*como si* — сякаш",
+   "b": [
+    {
+     "t": "text",
+     "s": "След *como si* се употребява същата форма, дори когато става дума за настоящето. На български след „сякаш“ тогава обикновено стои сегашно време."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis habla como si fuera el jefe.",
+       "Луис говори така, сякаш е началникът."
+      ],
+      [
+       "Me saluda como si me conociera.",
+       "Той ме поздравява, сякаш ме познава."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Внимавай",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ако двете действия върши един и същ човек, и в минало време е достатъчен инфинитив: *Quería venir.* — Исках да дойда."
+    },
+    {
+     "t": "text",
+     "s": "След *sabía que* (знаех, че) и *vi que* (видях, че) тази форма не се употребява: *Sabía que Ana estaba en casa.* — Знаех, че Ана е вкъщи."
+    }
+   ]
+  },
+  {
+   "title": "Преведи",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Исках да ми помогнеш.",
+       "Quería que me ayudaras."
+      ],
+      [
+       "Учителят искаше да учим.",
+       "El profesor quería que estudiáramos."
+      ],
+      [
+       "Де да имах куче! (но нямам)",
+       "¡Ojalá tuviera un perro!"
+      ],
+      [
+       "Ана пее така, сякаш е сама.",
+       "Ana canta como si estuviera sola."
+      ],
+      [
+       "Отворих вратата, за да излезе котката. (вчера)",
+       "Abrí la puerta para que saliera el gato."
+      ],
+      [
+       "Беше важно да дойдеш.",
+       "Era importante que vinieras."
+      ],
+      [
+       "Исках да пея.",
+       "Quería cantar."
+      ],
+      [
+       "Де да го знаех! (но не го зная)",
+       "¡Ojalá lo supiera!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Препоръчва се след страниците „Минало време: форми, които се променят“, „Когато, за да, преди“ и „Съмнение, желание, чувства, «дори и да»“"
+}

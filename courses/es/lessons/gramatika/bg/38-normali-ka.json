@@ -1,0 +1,483 @@
+{
+ "id": "pageWishMore",
+ "title": "Нормално е да… / не е нужно да…",
+ "subtitle": "es normal que, no hace falta que, sin que",
+ "intro": "Подчинителното наклонение (*venga*, *esté*) вече знаеш. Тук има още няколко чести случая, в които е нужно: оценка, необходимост, позволение и условие.",
+ "sections": [
+  {
+   "title": "Кратък преглед",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es normal que estés cansado.",
+       "Нормално е да си уморен."
+      ],
+      [
+       "No hace falta que vengas.",
+       "Не е нужно да идваш."
+      ],
+      [
+       "Deja que los niños jueguen.",
+       "Остави децата да играят."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Навсякъде има две части, свързани с *que*, и във всяка действието върши друг. Ако не се назовава кой върши действието, е достатъчен инфинитив: *Es normal estar cansado.* — Нормално е човек да е уморен."
+    }
+   ]
+  },
+  {
+   "title": "Думи",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "llorar",
+       "плача"
+      ],
+      [
+       "terminar",
+       "свършвам, завършвам"
+      ],
+      [
+       "dormir",
+       "спя"
+      ],
+      [
+       "cansado, cansada",
+       "уморен, уморена"
+      ],
+      [
+       "raro",
+       "странно, странен"
+      ],
+      [
+       "lógico",
+       "логично, логичен"
+      ],
+      [
+       "necesario",
+       "необходимо, необходим"
+      ],
+      [
+       "hace falta",
+       "нужно е, трябва"
+      ],
+      [
+       "dejar",
+       "позволявам (също: слагам, оставям)"
+      ],
+      [
+       "permitir",
+       "разрешавам, позволявам"
+      ],
+      [
+       "prohibir → *prohíbo*, *prohíbe*",
+       "забранявам"
+      ],
+      [
+       "sorprender",
+       "учудвам, изненадвам"
+      ],
+      [
+       "preocupar",
+       "безпокоя, тревожа"
+      ],
+      [
+       "contestar",
+       "отговарям"
+      ],
+      [
+       "cuidar",
+       "пазя, грижа се за"
+      ],
+      [
+       "el móvil",
+       "мобилен телефон"
+      ],
+      [
+       "la reunión",
+       "събрание, среща"
+      ],
+      [
+       "la verdad",
+       "истина"
+      ],
+      [
+       "fumar",
+       "пуша"
+      ],
+      [
+       "alguien",
+       "някой"
+      ],
+      [
+       "temprano",
+       "рано"
+      ],
+      [
+       "llover → *llueva*",
+       "вали дъжд"
+      ],
+      [
+       "su",
+       "негов, неин; свой"
+      ],
+      [
+       "seguro",
+       "със сигурност (също: сигурен, безопасен)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Оценка: *es normal que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "След *es* + прилагателно + *que*, когато се дава оценка за нещо, се употребява подчинително наклонение. Така е и когато това наистина става."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*es normal que*",
+       "нормално е да"
+      ],
+      [
+       "*es raro que*",
+       "странно е, че"
+      ],
+      [
+       "*es lógico que*",
+       "логично е да"
+      ],
+      [
+       "*es probable que*",
+       "вероятно е да; вероятно"
+      ],
+      [
+       "*es una pena que*",
+       "жалко, че"
+      ],
+      [
+       "*qué bien que*",
+       "колко хубаво, че"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es raro que Ana no conteste.",
+       "Странно е, че Ана не отговаря."
+      ],
+      [
+       "Es probable que llueva mañana.",
+       "Вероятно утре ще вали."
+      ],
+      [
+       "¡Qué bien que estés aquí!",
+       "Колко хубаво, че си тук!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ако казваш, че нещо е вярно или ясно, остава обикновената форма: *es verdad que*, *está claro que*, *seguro que*: *Seguro que Ana viene.* — Ана със сигурност ще дойде."
+    }
+   ]
+  },
+  {
+   "title": "Необходимост: *hace falta que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace falta que*",
+       "нужно е да"
+      ],
+      [
+       "*no hace falta que*",
+       "не е нужно да"
+      ],
+      [
+       "*es necesario que*",
+       "необходимо е да"
+      ],
+      [
+       "*conviene que*",
+       "препоръчително е да, добре е да"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace falta que alguien compre pan.",
+       "Трябва някой да купи хляб."
+      ],
+      [
+       "Hace falta comprar leche.",
+       "Трябва да се купи мляко."
+      ],
+      [
+       "Conviene que llegues temprano.",
+       "Добре е да пристигнеш рано."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Позволявам и забранявам",
+   "b": [
+    {
+     "t": "text",
+     "s": "По-често се употребява краткият начин: *me, te, le* … + *dejar, permitir, prohibir* + инфинитив, без предлог. С *dejar* се казва и *lo, la*: *La dejo salir.* — Позволявам ѝ да излезе. Може и с *que* и подчинително наклонение."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi madre no me deja salir.",
+       "Майка ми не ми позволява да излизам."
+      ],
+      [
+       "Mi madre no deja que los niños salgan.",
+       "Майка ми не позволява на децата да излизат."
+      ],
+      [
+       "El médico me prohíbe fumar.",
+       "Лекарят ми забранява да пуша."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Забранено е“ се казва с *estar*: *Está prohibido fumar.* — Забранено е да се пуши. На табелите често пише само *Prohibido fumar*."
+    }
+   ]
+  },
+  {
+   "title": "Чувства: *me sorprende que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Тези изрази се образуват също като *me gusta que*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me sorprende que*",
+       "учудва ме, че"
+      ],
+      [
+       "*me preocupa que*",
+       "безпокои ме, че"
+      ],
+      [
+       "*me molesta que*",
+       "дразни ме, че"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me sorprende que Luis cante tan bien.",
+       "Учудва ме, че Луис пее толкова хубаво."
+      ],
+      [
+       "Me preocupa que el niño no coma.",
+       "Безпокои ме, че детето не яде."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sin que*, *siempre que*, *en caso de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "След *sin que*, *en caso de que* и *siempre que* (стига да) се употребява подчинително наклонение. След *después de que* то се употребява, ако нещо тепърва ще стане, също както след *cuando*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sin que*",
+       "без (някой) да"
+      ],
+      [
+       "*siempre que*",
+       "стига да"
+      ],
+      [
+       "*en caso de que*",
+       "в случай че"
+      ],
+      [
+       "*después de que*",
+       "след като"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana sale sin que su madre la vea.",
+       "Ана излиза, без майка ѝ да я види."
+      ],
+      [
+       "Te doy mi móvil siempre que lo cuides.",
+       "Ще ти дам мобилния си телефон, стига да го пазиш."
+      ],
+      [
+       "En caso de que llueva, nos quedamos en casa.",
+       "В случай че вали, ще останем вкъщи."
+      ],
+      [
+       "Te llamo después de que termine la reunión.",
+       "Ще ти се обадя, след като свърши събранието."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*siempre que* с обикновената форма означава „всеки път, когато“: *Siempre que voy a Madrid, veo a Ana.* — Всеки път, когато ходя в Мадрид, се виждам с Ана."
+    }
+   ]
+  },
+  {
+   "title": "*durmamos*, *pidamos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "При глаголите на *-ir*, в които гласната се променя в сегашно време, в подчинително наклонение промяна има във всички лица. Във формите за *nosotros* и *vosotros* има *i* или *u*. Изключение е *venir*: *vengamos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*dormir*",
+      "*pedir*",
+      "*sentir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "tú",
+       "duermas",
+       "pidas",
+       "sientas"
+      ],
+      [
+       "él / ella",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "nosotros",
+       "durmamos",
+       "pidamos",
+       "sintamos"
+      ],
+      [
+       "vosotros",
+       "durmáis",
+       "pidáis",
+       "sintáis"
+      ],
+      [
+       "ellos / ellas",
+       "duerman",
+       "pidan",
+       "sientan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá quiere que durmamos.",
+       "Мама иска да спим."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Внимавай",
+   "b": [
+    {
+     "t": "text",
+     "s": "След *si* (ако) остава обикновеното сегашно време, а след *en caso de que* и *siempre que* (стига да) е нужно подчинително наклонение: *si llueve*, но *en caso de que llueva*."
+    }
+   ]
+  },
+  {
+   "title": "Преведи",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Странно е, че Пабло не е вкъщи.",
+       "Es raro que Pablo no esté en casa."
+      ],
+      [
+       "Не е нужно да работиш. (с *hacer falta*)",
+       "No hace falta que trabajes."
+      ],
+      [
+       "Нормално е детето да плаче.",
+       "Es normal que el niño llore."
+      ],
+      [
+       "Баща ми не ми позволява да пея. (с *dejar*)",
+       "Mi padre no me deja cantar."
+      ],
+      [
+       "Колко хубаво, че можете да дойдете! (на приятели)",
+       "¡Qué bien que podáis venir!"
+      ],
+      [
+       "Безпокои ме, че дядото е болен.",
+       "Me preocupa que el abuelo esté enfermo."
+      ],
+      [
+       "Момчето излиза, без учителят да го види.",
+       "El niño sale sin que el profesor lo vea."
+      ],
+      [
+       "Ана със сигурност е вкъщи. (със *seguro*)",
+       "Seguro que Ana está en casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Препоръчва се след страницата „Съмнение, желание, чувства, «дори и да»“"
+}
