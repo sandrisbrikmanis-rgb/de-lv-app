@@ -1,0 +1,534 @@
+{
+ "id": "pageNumbers",
+ "title": "Tal och mängd",
+ "subtitle": "treinta y uno, doscientas, la mitad",
+ "intro": "Talen från 1 till 10 kan du redan. Här kommer större tal, räkning, bråk och hur man säger ”en liter mjölk” och ”mer än hundra”.",
+ "sections": [
+  {
+   "title": "Kort översikt",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo treinta y dos libros.",
+       "Jag har trettiotvå böcker."
+      ],
+      [
+       "Dos más dos son cuatro.",
+       "Två plus två är fyra."
+      ],
+      [
+       "Compro un litro de leche.",
+       "Jag köper en liter mjölk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "costar (cuesta, cuestan)",
+       "kosta"
+      ],
+      [
+       "el euro",
+       "euron"
+      ],
+      [
+       "la página",
+       "sidan"
+      ],
+      [
+       "la persona",
+       "personen, människan"
+      ],
+      [
+       "el pueblo",
+       "byn"
+      ],
+      [
+       "el litro",
+       "litern"
+      ],
+      [
+       "el kilo",
+       "kilot"
+      ],
+      [
+       "la harina",
+       "mjölet"
+      ],
+      [
+       "la patata",
+       "potatisen"
+      ],
+      [
+       "entender (entiendo)",
+       "förstå"
+      ],
+      [
+       "dormir (duermo)",
+       "sova"
+      ],
+      [
+       "comprar",
+       "köpa"
+      ],
+      [
+       "necesitar",
+       "behöva"
+      ],
+      [
+       "beber",
+       "dricka"
+      ],
+      [
+       "estudiar",
+       "studera, lära sig"
+      ],
+      [
+       "caro, cara",
+       "dyr"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Från 11 till 100",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "once",
+       "11"
+      ],
+      [
+       "doce",
+       "12"
+      ],
+      [
+       "trece",
+       "13"
+      ],
+      [
+       "catorce",
+       "14"
+      ],
+      [
+       "quince",
+       "15"
+      ],
+      [
+       "dieciséis",
+       "16"
+      ],
+      [
+       "diecisiete",
+       "17"
+      ],
+      [
+       "dieciocho",
+       "18"
+      ],
+      [
+       "diecinueve",
+       "19"
+      ],
+      [
+       "veinte",
+       "20"
+      ],
+      [
+       "veintiuno",
+       "21"
+      ],
+      [
+       "veintidós",
+       "22"
+      ],
+      [
+       "treinta",
+       "30"
+      ],
+      [
+       "treinta y uno",
+       "31"
+      ],
+      [
+       "treinta y dos",
+       "32"
+      ],
+      [
+       "cuarenta",
+       "40"
+      ],
+      [
+       "cincuenta",
+       "50"
+      ],
+      [
+       "sesenta",
+       "60"
+      ],
+      [
+       "setenta",
+       "70"
+      ],
+      [
+       "ochenta",
+       "80"
+      ],
+      [
+       "noventa",
+       "90"
+      ],
+      [
+       "cien",
+       "100"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Till och med 29 skrivs talet i ett ord: *veinticuatro* (24). Från 31 till 99 sätter man *y* mellan tiotal och ental: *cuarenta y cinco* (45). Accent har orden *dieciséis, veintidós, veintitrés, veintiséis* och även formen *veintiún*."
+    },
+    {
+     "t": "text",
+     "s": "Om talet slutar på ”ett” säger man *veintiún*, *treinta y un* före ett maskulint substantiv men *veintiuna*, *treinta y una* före ett feminint. Substantivet står i plural."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi padre tiene cuarenta y un años.",
+       "Min pappa är fyrtioett år."
+      ],
+      [
+       "En la escuela hay veintiuna mesas.",
+       "I skolan finns det tjugoett bord."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cien*, *ciento*, *doscientos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Precis hundra är *cien*; så säger man också före *mil*: *cien mil*. Från 101 till 199 säger man *ciento*, och efter det sätter man inget *y*: *ciento uno* (101), *ciento veinte* (120)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doscientos, doscientas",
+       "200"
+      ],
+      [
+       "trescientos, trescientas",
+       "300"
+      ],
+      [
+       "cuatrocientos, cuatrocientas",
+       "400"
+      ],
+      [
+       "quinientos, quinientas",
+       "500",
+       "särskild form"
+      ],
+      [
+       "seiscientos, seiscientas",
+       "600"
+      ],
+      [
+       "setecientos, setecientas",
+       "700",
+       "*sete-*, inte *siete-*"
+      ],
+      [
+       "ochocientos, ochocientas",
+       "800"
+      ],
+      [
+       "novecientos, novecientas",
+       "900",
+       "*nove-*, inte *nueve-*"
+      ],
+      [
+       "mil",
+       "1000"
+      ],
+      [
+       "dos mil",
+       "2000"
+      ],
+      [
+       "un millón",
+       "1 000 000"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Hundratalen från 200 till 900 rättar sig efter substantivet: *doscientos libros*, *doscientas casas*. *cien* och *mil* ändras inte efter genus. Ettusen heter bara *mil*, utan *un*. Om substantivet kommer direkt efter *millón* sätter man *de* före det: *un millón de euros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El coche cuesta cien mil euros.",
+       "Bilen kostar hundratusen euro."
+      ],
+      [
+       "El libro tiene ciento veinte páginas.",
+       "Boken har hundratjugo sidor."
+      ],
+      [
+       "En el pueblo hay doscientas casas.",
+       "I byn finns det tvåhundra hus."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Årtal läser man som vanliga tal: 2026 är *dos mil veintiséis*, 1985 — *mil novecientos ochenta y cinco*, alltså med ”tusen niohundra”, inte med ”nittonhundra” som på svenska."
+    }
+   ]
+  },
+  {
+   "title": "Räkning",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*más*",
+       "plus"
+      ],
+      [
+       "*menos*",
+       "minus"
+      ],
+      [
+       "*por*",
+       "gånger"
+      ],
+      [
+       "*entre*",
+       "delat med"
+      ],
+      [
+       "*son*",
+       "är, blir (resultatet)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Diez menos tres son siete.",
+       "Tio minus tre är sju."
+      ],
+      [
+       "Tres por cinco son quince.",
+       "Tre gånger fem är femton."
+      ],
+      [
+       "Veinte entre cuatro son cinco.",
+       "Tjugo delat med fyra är fem."
+      ],
+      [
+       "¿Cuánto es siete más ocho?",
+       "Hur mycket är sju plus åtta?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Om resultatet är ett säger man *es*: *Tres menos dos es uno.*"
+    }
+   ]
+  },
+  {
+   "title": "Hälften, en fjärdedel, en liter mjölk",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la mitad de*",
+       "hälften (av)"
+      ],
+      [
+       "*un tercio de*",
+       "en tredjedel (av)"
+      ],
+      [
+       "*un cuarto de*",
+       "en fjärdedel, en kvarts",
+       "ofta med en måttenhet: *un cuarto de kilo*"
+      ],
+      [
+       "*una cuarta parte de*",
+       "en fjärdedel (av)",
+       "ofta om en grupp eller en större mängd"
+      ],
+      [
+       "*medio, media*",
+       "en halv, ett halvt",
+       "utan *un*: *medio litro*, *media hora*"
+      ],
+      [
+       "*… y medio, … y media*",
+       "… och en halv, … och ett halvt",
+       "*un kilo y medio* — ett och ett halvt kilo, *dos horas y media* — två och en halv timme"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "På svenska säger man ”en liter mjölk” utan preposition, men på spanska sätter man *de* efter liter, kilo eller glas, oftast utan artikel efter: *un litro de leche*, *un vaso de agua*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La mitad de los alumnos tienen hermanos.",
+       "Hälften av eleverna har syskon."
+      ],
+      [
+       "Una cuarta parte de los alumnos son niñas.",
+       "En fjärdedel av eleverna är flickor."
+      ],
+      [
+       "Necesito medio kilo de harina.",
+       "Jag behöver ett halvt kilo mjöl."
+      ],
+      [
+       "El abuelo bebe un vaso de agua.",
+       "Farfar dricker ett glas vatten."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Efter *la mitad de los alumnos* och *una cuarta parte de los alumnos* står verbet ofta i plural, men singular är också rätt: *La mitad de los alumnos tiene hermanos.*"
+    }
+   ]
+  },
+  {
+   "title": "Mer än hundra; ju … desto …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Före ett tal heter ”mer än” *más de* och ”mindre än” *menos de*. När man jämför människor eller saker är det fortfarande *que* (lektion 12): *más alto que yo*. ”Ungefär” heter *unos* eller *unas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuesta más de cien euros.",
+       "Det kostar mer än hundra euro."
+      ],
+      [
+       "Aquí trabajan menos de diez personas.",
+       "Här arbetar färre än tio personer."
+      ],
+      [
+       "La profesora tiene unos treinta años.",
+       "Lärarinnan är ungefär trettio år."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "”Ju … desto …” heter *cuanto más…, más…* eller *cuanto más…, menos…*. Före ett substantiv rättar sig *cuanto* efter det: *cuantos más libros*, *cuantas más casas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuanto más estudio, más entiendo.",
+       "Ju mer jag studerar, desto mer förstår jag."
+      ],
+      [
+       "Cuanto más trabaja Luis, menos duerme.",
+       "Ju mer Luis arbetar, desto mindre sover han."
+      ],
+      [
+       "Cuanto más grande es la casa, más cara es.",
+       "Ju större huset är, desto dyrare är det."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Se upp",
+   "b": [
+    {
+     "t": "text",
+     "s": "På svenska ser ordet ”år” likadant ut i ”ett år” och ”tjugoett år”, men på spanska måste substantivet stå i plural: *un año*, men *veintiún años*."
+    },
+    {
+     "t": "text",
+     "s": "*cuarto* betyder både ”fjärde” och ”fjärdedel”: *el cuarto día* — den fjärde dagen, *un cuarto de kilo* — ett kvarts kilo."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Min mamma är femtio år.",
+       "Mi madre tiene cincuenta años."
+      ],
+      [
+       "Boken kostar femton euro.",
+       "El libro cuesta quince euros."
+      ],
+      [
+       "I skolan finns det femhundra fönster.",
+       "En la escuela hay quinientas ventanas."
+      ],
+      [
+       "Tio minus fyra är sex.",
+       "Diez menos cuatro son seis."
+      ],
+      [
+       "Jag köper ett kilo potatis.",
+       "Compro un kilo de patatas."
+      ],
+      [
+       "Jag äter hälften av det här äpplet. (med *la mitad*)",
+       "Como la mitad de esta manzana."
+      ],
+      [
+       "Jag har mer än tjugo skrivhäften.",
+       "Tengo más de veinte cuadernos."
+      ],
+      [
+       "Ju mer jag läser, desto mer förstår jag.",
+       "Cuanto más leo, más entiendo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter lektion 20"
+}

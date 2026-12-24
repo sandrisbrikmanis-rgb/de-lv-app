@@ -1,0 +1,586 @@
+{
+ "id": "pageSpelling",
+ "title": "Bokstavsbyte och accent",
+ "subtitle": "busqué, cojo, lápices, envío",
+ "intro": "I en del former byts en bokstav ut för att ljudet ska förbli detsamma. En liten accent kan däremot ändra ordets betydelse.",
+ "sections": [
+  {
+   "title": "Ljudet är kvar, bokstaven byts ut",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer busqué la llave.",
+       "I går letade jag efter nyckeln. (*buscar*)"
+      ],
+      [
+       "Cojo una manzana de la cesta.",
+       "Jag tar ett äpple ur korgen. (*coger*)"
+      ],
+      [
+       "Los lápices son rojos.",
+       "Blyertspennorna är röda. (*el lápiz*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bokstäverna *c* och *g* låter annorlunda före *e* och *i* än före *a*, *o* och *u*. När ändelsen ändras måste man därför ibland också byta bokstaven framför den. Före *e* och *i* skriver man normalt inte *z*, utan *c*."
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "buscar",
+       "leta efter, söka"
+      ],
+      [
+       "llegar",
+       "komma fram, anlända"
+      ],
+      [
+       "empezar",
+       "börja"
+      ],
+      [
+       "pagar",
+       "betala"
+      ],
+      [
+       "sacar",
+       "ta ut, ta fram"
+      ],
+      [
+       "recoger",
+       "plocka undan, samla ihop"
+      ],
+      [
+       "proteger",
+       "skydda"
+      ],
+      [
+       "seguir",
+       "följa"
+      ],
+      [
+       "enviar",
+       "skicka"
+      ],
+      [
+       "continuar",
+       "fortsätta"
+      ],
+      [
+       "esquiar",
+       "åka skidor"
+      ],
+      [
+       "el pez",
+       "fisken"
+      ],
+      [
+       "la vez",
+       "gången"
+      ],
+      [
+       "el examen",
+       "provet, tentan"
+      ],
+      [
+       "el joven",
+       "ungdomen, den unge"
+      ],
+      [
+       "el regalo",
+       "presenten"
+      ],
+      [
+       "el camino",
+       "vägen"
+      ],
+      [
+       "el té",
+       "teet"
+      ],
+      [
+       "la tienda",
+       "affären"
+      ],
+      [
+       "tarde",
+       "sent"
+      ],
+      [
+       "ayer",
+       "i går"
+      ],
+      [
+       "siempre",
+       "alltid"
+      ],
+      [
+       "nuevo, nueva",
+       "ny"
+      ],
+      [
+       "llorar",
+       "gråta"
+      ],
+      [
+       "el sábado",
+       "lördagen; på lördag"
+      ],
+      [
+       "las fotos",
+       "fotona"
+      ],
+      [
+       "tocar",
+       "röra, ta på"
+      ],
+      [
+       "cambiar",
+       "ändra, byta"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Före *e*: *busqué*, *llegué*, *empecé*",
+   "b": [
+    {
+     "t": "text",
+     "s": "I dåtidsformen *canté* har verb på *-ar* ändelsen *-é* för *yo*. Om det står *c*, *g* eller *z* före ändelsen byts bokstaven ut:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "c → qu",
+       "*buscar → busqué*, *sacar → saqué*, *tocar → toqué*"
+      ],
+      [
+       "g → gu",
+       "*llegar → llegué*, *jugar → jugué*, *pagar → pagué*"
+      ],
+      [
+       "z → c",
+       "*empezar → empecé*, *cruzar → crucé*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "För de andra personerna börjar ändelsen inte på *e*, så bokstaven är kvar:"
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*buscar*",
+      "*llegar*",
+      "*empezar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "busqué",
+       "llegué",
+       "empecé"
+      ],
+      [
+       "tú",
+       "buscaste",
+       "llegaste",
+       "empezaste"
+      ],
+      [
+       "él / ella",
+       "buscó",
+       "llegó",
+       "empezó"
+      ],
+      [
+       "nosotros",
+       "buscamos",
+       "llegamos",
+       "empezamos"
+      ],
+      [
+       "vosotros",
+       "buscasteis",
+       "llegasteis",
+       "empezasteis"
+      ],
+      [
+       "ellos / ellas",
+       "buscaron",
+       "llegaron",
+       "empezaron"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer llegué tarde a la escuela.",
+       "I går kom jag för sent till skolan."
+      ],
+      [
+       "El lunes empecé un libro nuevo.",
+       "I måndags började jag på en ny bok."
+      ],
+      [
+       "El sábado jugué con mi hermano.",
+       "I lördags lekte jag med min bror."
+      ],
+      [
+       "Pagué el pan y salí de la tienda.",
+       "Jag betalade brödet och gick ut ur affären."
+      ],
+      [
+       "Saqué las llaves de la mochila.",
+       "Jag tog fram nycklarna ur skolväskan."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Samma byte finns i andra former där ändelsen börjar på *e*, till exempel i uppmaningar: *¡Busque usted!* — Leta! (artigt) *¡No toques!* — Rör inte!"
+    }
+   ]
+  },
+  {
+   "title": "Före *o* och *a*: *cojo*, *sigo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Här är det tvärtom: i grundformen börjar ändelsen på *e* eller *i* (*-er*, *-ir*), men *yo*-formen har ändelsen *-o*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "g → j",
+       "*coger → cojo*, *recoger → recojo*, *proteger → protejo*"
+      ],
+      [
+       "gu → g",
+       "*seguir → sigo*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I de andra presensformerna är bokstaven densamma som i grundformen: *coges, coge*; *sigues, sigue*. Före *a* sker samma byte: *¡No cojas el cuchillo!* — Ta inte kniven!"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Recojo los platos de la mesa.",
+       "Jag plockar bort tallrikarna från bordet."
+      ],
+      [
+       "Sigo al perro.",
+       "Jag följer efter hunden."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "I plural: *lápices*, *jóvenes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ord på *-z* får *-ces* i plural. Det gäller också adjektiv."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lápiz → los lápices*",
+       "blyertspennan → blyertspennorna"
+      ],
+      [
+       "*la vez → las veces*",
+       "gången → gångerna"
+      ],
+      [
+       "*el pez → los peces*",
+       "fisken → fiskarna"
+      ],
+      [
+       "*feliz → felices*",
+       "lycklig → lyckliga"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I plural ligger betoningen oftast kvar på samma vokal. Därför kan accenten försvinna eller dyka upp:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la canción → las canciones*",
+       "sången → sångerna",
+       "accenten försvinner"
+      ],
+      [
+       "*el joven → los jóvenes*",
+       "ungdomen → ungdomarna",
+       "accenten dyker upp"
+      ],
+      [
+       "*el examen → los exámenes*",
+       "provet → proven",
+       "accenten dyker upp"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En el lago hay muchos peces.",
+       "I sjön finns det många fiskar."
+      ],
+      [
+       "Voy al médico dos veces al año.",
+       "Jag går till läkaren två gånger om året."
+      ],
+      [
+       "Los jóvenes tienen dos exámenes.",
+       "Ungdomarna har två prov."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*envío*, *continúo* — accent på *í* och *ú*",
+   "b": [
+    {
+     "t": "text",
+     "s": "I en del verb på *-iar* och *-uar* ligger betoningen i presens på *i* eller *u*, och där skriver man accent. I formerna för *nosotros* och *vosotros* ligger betoningen på ändelsen, så *i* och *u* får ingen accent."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*enviar*",
+      "*continuar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "envío",
+       "continúo"
+      ],
+      [
+       "tú",
+       "envías",
+       "continúas"
+      ],
+      [
+       "él / ella",
+       "envía",
+       "continúa"
+      ],
+      [
+       "nosotros",
+       "enviamos",
+       "continuamos"
+      ],
+      [
+       "vosotros",
+       "enviáis",
+       "continuáis"
+      ],
+      [
+       "ellos / ellas",
+       "envían",
+       "continúan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy te envío las fotos.",
+       "I dag skickar jag fotona till dig."
+      ],
+      [
+       "El camino continúa en el bosque.",
+       "Vägen fortsätter i skogen."
+      ],
+      [
+       "Mi padre esquía muy bien.",
+       "Min pappa åker skidor mycket bra."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Så är det inte med alla sådana verb. *estudiar*, *limpiar* och *cambiar* har ingen accent på *i*: *estudio*, *limpio*, *cambio*."
+    }
+   ]
+  },
+  {
+   "title": "Accenten ändrar betydelsen",
+   "b": [
+    {
+     "t": "text",
+     "s": "De här orden låter likadant eller nästan likadant men betyder olika saker."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por qué — porque*",
+       "varför — därför att"
+      ],
+      [
+       "*qué — que*",
+       "vad, vilken — att, som"
+      ],
+      [
+       "*cuándo — cuando*",
+       "när? — när (då, när)"
+      ],
+      [
+       "*sí — si*",
+       "ja — om"
+      ],
+      [
+       "*él — el*",
+       "han — artikel"
+      ],
+      [
+       "*tú — tu*",
+       "du — din, ditt"
+      ],
+      [
+       "*mí — mi*",
+       "mig (efter preposition) — min, mitt"
+      ],
+      [
+       "*té — te*",
+       "te — dig"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué no comes? — Porque no tengo hambre.",
+       "Varför äter du inte? — Därför att jag inte är hungrig."
+      ],
+      [
+       "Sí, voy si tú vas.",
+       "Ja, jag går om du går."
+      ],
+      [
+       "El libro es de él.",
+       "Boken är hans."
+      ],
+      [
+       "Este té es para mí.",
+       "Det här teet är till mig."
+      ],
+      [
+       "No sé cuándo viene Ana.",
+       "Jag vet inte när Ana kommer."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Den sista meningen har inget frågetecken, men frågan finns kvar (”när?”), och därför skriver man *cuándo*. På samma sätt: *No sé qué hacer.* — Jag vet inte vad jag ska göra. Så är det också med *dónde*, *cómo* och *quién*."
+    },
+    {
+     "t": "text",
+     "s": "Ordet *solo* (bara; ensam) behöver ingen accent i dag. I en del texter ser man fortfarande *sólo* — ”bara”."
+    }
+   ]
+  },
+  {
+   "title": "Se upp",
+   "b": [
+    {
+     "t": "text",
+     "s": "Accenten visar också person och tid:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*envío — envió*",
+       "jag skickar — han skickade"
+      ],
+      [
+       "*busque — busqué*",
+       "leta! (artigt) — jag letade"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "I går letade jag efter skrivhäftet.",
+       "Ayer busqué el cuaderno."
+      ],
+      [
+       "I går började jag arbeta.",
+       "Ayer empecé a trabajar."
+      ],
+      [
+       "Jag tar alltid mössan. (med *coger*)",
+       "Siempre cojo el gorro."
+      ],
+      [
+       "Fiskarna är i vattnet.",
+       "Los peces están en el agua."
+      ],
+      [
+       "Jag skickar en present till farmor. (med *enviar*)",
+       "Le envío un regalo a la abuela."
+      ],
+      [
+       "Eleverna är lyckliga. (med *ser*)",
+       "Los alumnos son felices."
+      ],
+      [
+       "Varför gråter du?",
+       "¿Por qué lloras?"
+      ],
+      [
+       "Jag vet inte var nyckeln är.",
+       "No sé dónde está la llave."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter sidan ”Dåtid”"
+}

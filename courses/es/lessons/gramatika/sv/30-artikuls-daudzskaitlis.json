@@ -1,0 +1,409 @@
+{
+ "id": "pageArticlePlural",
+ "title": "Artikel och plural",
+ "subtitle": "el lunes, en casa, las gafas",
+ "intro": "Grunderna för artikeln kan du redan. Här kommer fall där artikeln ändrar betydelsen eller inte behövs och ord med ovanlig plural.",
+ "sections": [
+  {
+   "title": "Kort översikt",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lunes tengo un examen.",
+       "På måndag har jag ett prov."
+      ],
+      [
+       "Los lunes trabajo en casa.",
+       "På måndagarna arbetar jag hemma."
+      ],
+      [
+       "Tenemos dos paraguas.",
+       "Vi har två paraplyer."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el lunes",
+       "måndagen; på måndag"
+      ],
+      [
+       "el martes",
+       "tisdagen; på tisdag"
+      ],
+      [
+       "el viernes",
+       "fredagen; på fredag"
+      ],
+      [
+       "el sábado",
+       "lördagen; på lördag"
+      ],
+      [
+       "el domingo",
+       "söndagen; på söndag"
+      ],
+      [
+       "el fin de semana",
+       "helgen, veckoslutet"
+      ],
+      [
+       "el paraguas",
+       "paraplyet"
+      ],
+      [
+       "el cumpleaños",
+       "födelsedagen"
+      ],
+      [
+       "las gafas",
+       "glasögonen"
+      ],
+      [
+       "los pantalones",
+       "byxorna"
+      ],
+      [
+       "las tijeras",
+       "saxen"
+      ],
+      [
+       "los deberes",
+       "läxorna"
+      ],
+      [
+       "las vacaciones",
+       "semestern, lovet"
+      ],
+      [
+       "la gente",
+       "folk, människor"
+      ],
+      [
+       "el autobús",
+       "bussen"
+      ],
+      [
+       "necesitar",
+       "behöva"
+      ],
+      [
+       "esperar",
+       "vänta (på)"
+      ],
+      [
+       "los abuelos",
+       "farfar och farmor, morfar och mormor"
+      ],
+      [
+       "mi, mis",
+       "min, mitt; mina"
+      ],
+      [
+       "nuevo, nueva",
+       "ny"
+      ],
+      [
+       "caro, cara",
+       "dyr"
+      ],
+      [
+       "el miércoles",
+       "onsdagen; på onsdag"
+      ],
+      [
+       "el jueves",
+       "torsdagen; på torsdag"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*el lunes* och *los lunes*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lunes*",
+       "på måndag",
+       "en bestämd måndag"
+      ],
+      [
+       "*los lunes*",
+       "på måndagarna",
+       "varje måndag"
+      ],
+      [
+       "*el sábado — los sábados*",
+       "på lördag — på lördagarna"
+      ],
+      [
+       "*el fin de semana — los fines de semana*",
+       "i helgen — på helgerna"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El domingo vamos al lago.",
+       "På söndag åker vi till sjön."
+      ],
+      [
+       "Los domingos comemos con los abuelos.",
+       "På söndagarna äter vi med farfar och farmor."
+      ],
+      [
+       "Hoy es martes.",
+       "I dag är det tisdag."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Man sätter inte prepositionen *en* här. När man säger vilken dag det är i dag har dagen ingen artikel: *Hoy es martes.*"
+    }
+   ]
+  },
+  {
+   "title": "När artikeln inte behövs",
+   "b": [
+    {
+     "t": "text",
+     "s": "När *casa* betyder ”hemmet, där man bor” använder man oftast ingen artikel efter *en*, *a* och *de*: *en casa* — hemma, *a casa* — hem, *de casa* — hemifrån."
+    },
+    {
+     "t": "text",
+     "s": "Yrken står oftast utan artikel efter *ser*, precis som på svenska. Om man också säger hurdan personen är använder man *un* eller *una*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños están en casa.",
+       "Barnen är hemma."
+      ],
+      [
+       "Soy profesor.",
+       "Jag är lärare. (en kvinna säger *profesora*)"
+      ],
+      [
+       "Mi hermana es médica.",
+       "Min syster är läkare."
+      ],
+      [
+       "Luis es un profesor muy bueno.",
+       "Luis är en mycket bra lärare."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "När artikeln behövs: man talar om något i allmänhet",
+   "b": [
+    {
+     "t": "text",
+     "s": "När man talar om något i allmänhet — om allt kaffe, alla hundar — använder man *el, la, los, las*, även om svenskan ofta inte har någon artikel. Så är det också efter *me gusta*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me gusta el café.",
+       "Jag tycker om kaffe."
+      ],
+      [
+       "El café es caro.",
+       "Kaffe är dyrt."
+      ],
+      [
+       "A los gatos les gusta la leche.",
+       "Katter tycker om mjölk."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "När man menar en obestämd mängd används oftast ingen artikel: *Bebo café.* — Jag dricker kaffe."
+    }
+   ]
+  },
+  {
+   "title": "Ändras inte i plural",
+   "b": [
+    {
+     "t": "text",
+     "s": "Om ett ord slutar på *-s* och sista stavelsen inte är betonad är singular och plural oftast likadana. Artikeln visar om det är en eller flera."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el paraguas — los paraguas*",
+       "paraplyet — paraplyerna"
+      ],
+      [
+       "*el cumpleaños — los cumpleaños*",
+       "födelsedagen — födelsedagarna"
+      ],
+      [
+       "*el viernes — los viernes*",
+       "fredagen — fredagarna"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Likadant är det med *lunes, martes, miércoles* och *jueves*. Men: *el sábado — los sábados*, *el domingo — los domingos*."
+    },
+    {
+     "t": "text",
+     "s": "Om sista stavelsen är betonad lägger man till *-es*: *el autobús — los autobuses*, *el mes — los meses* (månaden — månaderna)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El paraguas es negro.",
+       "Paraplyet är svart."
+      ],
+      [
+       "Los paraguas están en el armario.",
+       "Paraplyerna är i skåpet."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oftast i plural",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*las gafas*",
+       "glasögonen"
+      ],
+      [
+       "*los pantalones*",
+       "byxorna",
+       "man hör också *el pantalón*"
+      ],
+      [
+       "*las tijeras*",
+       "saxen"
+      ],
+      [
+       "*los deberes*",
+       "läxorna"
+      ],
+      [
+       "*las vacaciones*",
+       "semestern, lovet"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito unas tijeras.",
+       "Jag behöver en sax."
+      ],
+      [
+       "Estos pantalones son nuevos.",
+       "De här byxorna är nya."
+      ],
+      [
+       "Hoy no tengo deberes.",
+       "I dag har jag inga läxor."
+      ],
+      [
+       "Las vacaciones son en verano.",
+       "Lovet är på sommaren."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ett par glasögon heter *unas gafas*, men två par glasögon heter oftast *dos pares de gafas*. Också en enda sax står i plural: *unas tijeras*."
+    }
+   ]
+  },
+  {
+   "title": "Se upp",
+   "b": [
+    {
+     "t": "text",
+     "s": "*la gente* betyder ”folk, människor”, men på spanska är det singular. Också verbet står i singular."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La gente canta en la calle.",
+       "Folk sjunger på gatan."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "På tisdag går jag till läkaren.",
+       "El martes voy al médico."
+      ],
+      [
+       "På lördagarna går vi till skogen.",
+       "Los sábados vamos al bosque."
+      ],
+      [
+       "I dag är det fredag.",
+       "Hoy es viernes."
+      ],
+      [
+       "Min farfar är trädgårdsmästare.",
+       "Mi abuelo es jardinero."
+      ],
+      [
+       "Jag tycker om mjölk.",
+       "Me gusta la leche."
+      ],
+      [
+       "Var är mina glasögon?",
+       "¿Dónde están mis gafas?"
+      ],
+      [
+       "De här paraplyerna är nya.",
+       "Estos paraguas son nuevos."
+      ],
+      [
+       "Folk väntar på bussen. (med *la gente*)",
+       "La gente espera el autobús."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter lektion 20"
+}

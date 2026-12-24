@@ -1,0 +1,347 @@
+{
+ "id": "pageAdjectivePlace",
+ "title": "Adjektivets form och plats",
+ "subtitle": "un buen libro, un viejo amigo",
+ "intro": "På spanska står adjektivet oftast efter substantivet. Några ord blir kortare före substantivet, och för en del beror betydelsen på platsen.",
+ "sections": [
+  {
+   "title": "Kort översikt",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo un coche rojo.",
+       "Jag har en röd bil."
+      ],
+      [
+       "Pablo es un buen amigo.",
+       "Pablo är en bra vän."
+      ],
+      [
+       "Pablo es un viejo amigo.",
+       "Pablo är en gammal vän. (vänskapen är gammal)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguno, alguna",
+       "någon, något"
+      ],
+      [
+       "cualquiera",
+       "vilken som helst"
+      ],
+      [
+       "nuevo, nueva",
+       "ny"
+      ],
+      [
+       "viejo, vieja",
+       "gammal"
+      ],
+      [
+       "solo, sola",
+       "ensam"
+      ],
+      [
+       "comprar",
+       "köpa"
+      ],
+      [
+       "pobre",
+       "fattig; stackars"
+      ],
+      [
+       "el dinero",
+       "pengarna"
+      ],
+      [
+       "el pintor",
+       "målaren (konstnären)"
+      ],
+      [
+       "la camisa",
+       "skjortan"
+      ],
+      [
+       "la idea",
+       "idén"
+      ],
+      [
+       "el mes",
+       "månaden"
+      ],
+      [
+       "enero",
+       "januari"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kortformen: *buen*, *algún*, *gran*",
+   "b": [
+    {
+     "t": "text",
+     "s": "De här orden förlorar sitt *-o* direkt före ett maskulint substantiv i singular. *ningún*, *primer* och *tercer* kan du redan."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*bueno → un buen día*",
+       "en bra dag",
+       "men *una buena idea*"
+      ],
+      [
+       "*malo → un mal día*",
+       "en dålig dag",
+       "men *una mala idea*"
+      ],
+      [
+       "*alguno → algún libro*",
+       "någon bok",
+       "men *alguna casa*"
+      ],
+      [
+       "*ninguno → ningún libro*",
+       "ingen bok",
+       "men *ninguna casa*"
+      ],
+      [
+       "*primero → el primer día*",
+       "den första dagen",
+       "men *la primera casa*"
+      ],
+      [
+       "*tercero → el tercer día*",
+       "den tredje dagen",
+       "men *la tercera casa*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Två ord blir kortare före substantiv i singular av båda genus:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*grande → un gran pintor, una gran idea*",
+       "en stor målare, en fantastisk idé"
+      ],
+      [
+       "*cualquiera → cualquier día, cualquier casa*",
+       "vilken dag som helst, vilket hus som helst"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy es un mal día.",
+       "I dag är det en dålig dag."
+      ],
+      [
+       "¿Hay algún libro en la mesa?",
+       "Finns det någon bok på bordet?"
+      ],
+      [
+       "Enero es el primer mes del año.",
+       "Januari är årets första månad."
+      ],
+      [
+       "Puedes venir cualquier día.",
+       "Du kan komma vilken dag som helst."
+      ],
+      [
+       "¿Qué lápiz quieres? — Cualquiera.",
+       "Vilken blyertspenna vill du ha? — Vilken som helst."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I det sista svaret finns inget substantiv, därför används den långa formen *cualquiera*. Också i plural är formen lång: *buenos amigos*, *grandes ideas*."
+    }
+   ]
+  },
+  {
+   "title": "Den vanliga platsen — efter substantivet",
+   "b": [
+    {
+     "t": "text",
+     "s": "Adjektiv som anger färg, form eller storlek står oftast efter substantivet. *bueno* och *malo* står ofta också före."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis compra una camisa blanca.",
+       "Luis köper en vit skjorta."
+      ],
+      [
+       "María tiene una mochila pequeña.",
+       "María har en liten skolväska."
+      ],
+      [
+       "Es una buena idea.",
+       "Det är en bra idé."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Platsen kan ändra betydelsen",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*un viejo amigo*",
+       "en gammal vän",
+       "vänskapen är gammal"
+      ],
+      [
+       "*un amigo viejo*",
+       "en vän som är gammal",
+       "han har levt i många år"
+      ],
+      [
+       "*un pobre hombre*",
+       "en stackars man",
+       "man tycker synd om honom"
+      ],
+      [
+       "*un hombre pobre*",
+       "en fattig man",
+       "han har inga pengar"
+      ],
+      [
+       "*un gran hombre*",
+       "en stor man",
+       "genom det han har uträttat"
+      ],
+      [
+       "*un hombre grande*",
+       "en storväxt man",
+       "till kroppen"
+      ],
+      [
+       "*mi nuevo coche*",
+       "min nya bil",
+       "en annan än förut, kan vara begagnad"
+      ],
+      [
+       "*un coche nuevo*",
+       "en ny bil",
+       "oftast: helt ny, oanvänd"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana es una vieja amiga de mi madre.",
+       "Ana är en gammal vän till min mamma. (vänskapen är gammal)"
+      ],
+      [
+       "El abuelo tiene un amigo muy viejo.",
+       "Farfar har en mycket gammal vän. (vännen har levt i många år)"
+      ],
+      [
+       "El pobre hombre está enfermo.",
+       "Den stackars mannen är sjuk."
+      ],
+      [
+       "Es un hombre pobre, no tiene dinero.",
+       "Han är en fattig man, han har inga pengar."
+      ],
+      [
+       "Goya es un gran pintor.",
+       "Goya är en stor målare. (en framstående målare)"
+      ],
+      [
+       "Mario es un hombre grande.",
+       "Mario är en storväxt man."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Det här är ingen sträng regel: ibland är det bara resten av meningen som visar betydelsen. Till exempel kan *una gran ciudad* vara både en fantastisk stad och en stor stad."
+    }
+   ]
+  },
+  {
+   "title": "Se upp",
+   "b": [
+    {
+     "t": "text",
+     "s": "På svenska säger man ”en röd blomma”, men på spanska *una flor roja*, inte *una roja flor*."
+    },
+    {
+     "t": "text",
+     "s": "Kortformen används bara före substantivet: *un buen libro*, men *El libro es bueno.* — Boken är bra."
+    }
+   ]
+  },
+  {
+   "title": "Översätt",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jag har en svart hund.",
+       "Tengo un perro negro."
+      ],
+      [
+       "I dag är det en bra dag. (adjektivet före substantivet)",
+       "Hoy es un buen día."
+      ],
+      [
+       "Har du någon blyertspenna? (med kortformen av *alguno*)",
+       "¿Tienes algún lápiz?"
+      ],
+      [
+       "Du kan ta vilken bok som helst. (med *coger*)",
+       "Puedes coger cualquier libro."
+      ],
+      [
+       "I dag är det den tredje dagen.",
+       "Hoy es el tercer día."
+      ],
+      [
+       "Luis och Pablo är gamla vänner. (vänskapen är gammal)",
+       "Luis y Pablo son viejos amigos."
+      ],
+      [
+       "Madrid är en stor stad. (adjektivet efter substantivet)",
+       "Madrid es una ciudad grande."
+      ],
+      [
+       "Den stackars kvinnan är ensam. (man tycker synd om henne)",
+       "La pobre mujer está sola."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekommenderas efter lektion 20"
+}
