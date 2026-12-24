@@ -147,7 +147,7 @@ def make(b,h,L,R,H,meta):
             e1,e2=acc(x[2:].split(' = ')[0]);u,d=acc(t);o['examples'].append({'en':e1,'lv':u});A['examples'].append({'en':e2,'lv':d})
         else:
             w,m,ex=x[2:].split(' = ');z=t.split(' = ');o['comparison'].append(dict(word=w,meaning=z[0].strip(),example=ex.split(' – ')[0]+' – '+z[1].strip()))
-            A['comparison'].append({'word':{'green':[w]},'meaning':{'purple':[q for q in re.split(r'; ',z[0].strip()) if q]}})
+            A['comparison'].append({'word':{'green':[w]},'meaning':{'purple':[q for q in re.split(r'[;·] ',z[0].strip()) if q]}})
     o['sectionAccents']=A;o['ids']=meta['ids'];return o
 def build(l):
     """atslēga (vārds, id): vienam vārdam var būt divas kartītes"""
