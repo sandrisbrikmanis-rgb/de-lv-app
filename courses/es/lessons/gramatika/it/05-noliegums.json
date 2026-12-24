@@ -1,0 +1,348 @@
+{
+ "id": "pageNegation",
+ "title": "Nessuno, niente, mai, neanche",
+ "subtitle": "nadie, nada, nunca, tampoco",
+ "intro": "In spagnolo, come in italiano, in una frase possono esserci due negazioni. L’importante è sapere quando serve la parola «no».",
+ "sections": [
+  {
+   "title": "Le parole principali",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nadie*",
+       "nessuno",
+       "per le persone"
+      ],
+      [
+       "*nada*",
+       "niente, nulla",
+       "per le cose"
+      ],
+      [
+       "*nunca*",
+       "mai"
+      ],
+      [
+       "*ninguno, ninguna*",
+       "nessuno, nessuna",
+       "di un gruppo preciso"
+      ],
+      [
+       "*tampoco*",
+       "neanche"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No hay nadie en casa.",
+       "A casa non c’è nessuno."
+      ],
+      [
+       "No quiero nada.",
+       "Non voglio niente."
+      ],
+      [
+       "Luis no canta nunca.",
+       "Luis non canta mai."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocaboli",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguien",
+       "qualcuno"
+      ],
+      [
+       "algo",
+       "qualcosa"
+      ],
+      [
+       "también",
+       "anche"
+      ],
+      [
+       "todavía",
+       "ancora"
+      ],
+      [
+       "ya no",
+       "non più"
+      ],
+      [
+       "todavía no",
+       "non ancora"
+      ],
+      [
+       "la carne",
+       "la carne"
+      ],
+      [
+       "el tiempo",
+       "il tempo"
+      ],
+      [
+       "la verdad",
+       "la verità"
+      ],
+      [
+       "saber (yo sé)",
+       "sapere (io so)"
+      ],
+      [
+       "conocer (yo conozco)",
+       "conoscere (io conosco)"
+      ],
+      [
+       "mis",
+       "i miei, le mie"
+      ],
+      [
+       "fumar",
+       "fumare"
+      ],
+      [
+       "dormir",
+       "dormire"
+      ],
+      [
+       "el bebé",
+       "il bebè, il neonato"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Quando serve *no*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Se *nadie, nada, nunca, ninguno* o *tampoco* stanno dopo il verbo, prima del verbo serve *no*. Se stanno prima del verbo, *no* non si mette. In italiano è uguale: «non viene nessuno», ma «nessuno viene»."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*No viene nadie.*",
+       "Non viene nessuno.",
+       "*no* + verbo + *nadie*"
+      ],
+      [
+       "*Nadie viene.*",
+       "Nessuno viene.",
+       "*nadie* + verbo, senza *no*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Nunca como carne.",
+       "Non mangio mai carne."
+      ],
+      [
+       "No como carne nunca.",
+       "Non mangio mai carne."
+      ],
+      [
+       "Nadie sabe la verdad.",
+       "Nessuno sa la verità."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* come complemento oggetto di solito sta dopo il verbo: *No veo nada.* — Non vedo niente."
+    },
+    {
+     "t": "text",
+     "s": "In una frase possono esserci anche più parole di questo tipo: *Nunca dice nada.* — Non dice mai niente."
+    }
+   ]
+  },
+  {
+   "title": "*nadie, nada, ninguno*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Se «nessuno» è un complemento, davanti a *nadie* si mette *a*, come davanti alle altre persone. In italiano «non vedo nessuno» non ha preposizione, in spagnolo sì: *No veo a nadie.*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No conozco a nadie aquí.",
+       "Non conosco nessuno qui."
+      ],
+      [
+       "No le digo nada a nadie.",
+       "Non dico niente a nessuno."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*ninguno, ninguna* si dice quando si parla di un gruppo preciso: nessuno di loro. Davanti a un sostantivo maschile c’è *ningún* (lezione 11)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ninguno de mis amigos fuma.",
+       "Nessuno dei miei amici fuma."
+      ],
+      [
+       "No conozco a ninguna de estas mujeres.",
+       "Non conosco nessuna di queste donne."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* può significare anche «per niente»: *No me gusta nada.* — Non mi piace per niente."
+    }
+   ]
+  },
+  {
+   "title": "*también* e *tampoco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*también* — anche, *tampoco* — neanche. In questo senso non si dice *también no*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo tiempo. — Yo tampoco.",
+       "Non ho tempo. — Neanch’io."
+      ],
+      [
+       "Pablo no viene y Ana tampoco.",
+       "Pablo non viene e neanche Ana."
+      ],
+      [
+       "Yo tampoco lo sé.",
+       "Neanch’io lo so."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A una frase con *me gusta* si risponde *a mí también* o *a mí tampoco*, non *yo*. È come in italiano: «anche a me», «neanche a me»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me gusta esta sopa. — A mí tampoco.",
+       "Non mi piace questa minestra. — Neanche a me."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*todavía no* e *ya no*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*todavía no*",
+       "non ancora",
+       "non è ancora cominciato o successo"
+      ],
+      [
+       "*ya no*",
+       "non più",
+       "prima era così, adesso no"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé todavía no habla.",
+       "Il bebè non parla ancora."
+      ],
+      [
+       "El abuelo ya no trabaja.",
+       "Il nonno non lavora più."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Attenzione",
+   "b": [
+    {
+     "t": "text",
+     "s": "Come in italiano, se *nadie* sta prima del verbo non serve un’altra negazione: in questo senso *Nadie no viene* è un errore. Si dice *Nadie viene* o *No viene nadie*."
+    },
+    {
+     "t": "text",
+     "s": "In una frase negativa «qualcuno» e «qualcosa» cambiano: *alguien* → *nadie*, *algo* → *nada*. *¿Ves algo? — No, no veo nada.* — Vedi qualcosa? — No, non vedo niente."
+    }
+   ]
+  },
+  {
+   "title": "Traduci",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "In cortile non c’è nessuno.",
+       "No hay nadie en el patio."
+      ],
+      [
+       "Lei non fuma mai. (inizia con *nunca*)",
+       "Nunca fuma."
+      ],
+      [
+       "Oggi non faccio niente.",
+       "Hoy no hago nada."
+      ],
+      [
+       "Nessuno lavora. (inizia con *nadie*)",
+       "Nadie trabaja."
+      ],
+      [
+       "Non aiuto nessuno.",
+       "No ayudo a nadie."
+      ],
+      [
+       "María non vuole cantare. Neanch’io.",
+       "María no quiere cantar. Yo tampoco."
+      ],
+      [
+       "I bambini non dormono ancora.",
+       "Los niños todavía no duermen."
+      ],
+      [
+       "Non viviamo più qui.",
+       "Ya no vivimos aquí."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Consigliata dopo la lezione 20"
+}

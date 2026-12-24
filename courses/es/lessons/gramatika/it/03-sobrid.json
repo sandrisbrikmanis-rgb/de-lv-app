@@ -1,0 +1,333 @@
+{
+ "id": "pageNow",
+ "title": "Che cosa succede proprio adesso",
+ "subtitle": "estoy cantando",
+ "intro": "In italiano «canto» può voler dire «proprio adesso» o «in generale», ma per questo momento c’è anche «sto cantando». Lo spagnolo ha una forma molto simile.",
+ "sections": [
+  {
+   "title": "*estoy cantando* — sto cantando",
+   "b": [
+    {
+     "t": "text",
+     "s": "*estar* + la forma in *-ndo* mostra che l’azione è in corso: è cominciata e non è ancora finita."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué estás haciendo?",
+       "Che cosa stai facendo?"
+      ],
+      [
+       "Estoy escribiendo una carta.",
+       "Sto scrivendo una lettera."
+      ],
+      [
+       "Los niños están jugando en el jardín.",
+       "I bambini stanno giocando in giardino."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocaboli",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ahora",
+       "ora, adesso"
+      ],
+      [
+       "ahora mismo",
+       "proprio adesso"
+      ],
+      [
+       "todavía",
+       "ancora"
+      ],
+      [
+       "el bebé",
+       "il bebè, il neonato"
+      ],
+      [
+       "las gafas",
+       "gli occhiali"
+      ],
+      [
+       "la cena",
+       "la cena"
+      ],
+      [
+       "dormir",
+       "dormire"
+      ],
+      [
+       "llorar",
+       "piangere"
+      ],
+      [
+       "llover",
+       "piovere"
+      ],
+      [
+       "cocinar",
+       "cucinare"
+      ],
+      [
+       "buscar",
+       "cercare"
+      ],
+      [
+       "esperar",
+       "aspettare"
+      ],
+      [
+       "mis",
+       "i miei, le mie"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Come si forma?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Prendi *estar* al presente e aggiungi la seconda parola: *-ar* → *-ando*, *-er* e *-ir* → *-iendo*. La seconda parola non cambia né con la persona né con il genere."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*estar*",
+      "*cantar*",
+      "*comer*",
+      "*escribir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estoy",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "tú",
+       "estás",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "él / ella",
+       "está",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "nosotros",
+       "estamos",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "vosotros",
+       "estáis",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "ellos / ellas",
+       "están",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In alcuni verbi cambia la vocale: e → i, o → u. Se *-iendo* viene dopo una vocale, si scrive *-yendo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dormir → *durmiendo*",
+       "dormendo"
+      ],
+      [
+       "decir → *diciendo*",
+       "dicendo"
+      ],
+      [
+       "venir → *viniendo*",
+       "venendo"
+      ],
+      [
+       "seguir → *siguiendo*",
+       "seguendo"
+      ],
+      [
+       "leer → *leyendo*",
+       "leggendo"
+      ],
+      [
+       "oír → *oyendo*",
+       "sentendo"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé está durmiendo.",
+       "Il bebè sta dormendo."
+      ],
+      [
+       "¿Qué estás leyendo?",
+       "Che cosa stai leggendo?"
+      ],
+      [
+       "Está lloviendo.",
+       "Sta piovendo."
+      ],
+      [
+       "Ana no está trabajando ahora.",
+       "Ana adesso non sta lavorando."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* sta prima di *estar*. Le parole *me, te, lo, se* si mettono prima di *estar* o si uniscono alla fine; in questo caso si scrive l’accento: *Lo estoy buscando* o *Estoy buscándolo* — lo sto cercando."
+    }
+   ]
+  },
+  {
+   "title": "*canta* o *está cantando*?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis trabaja en una escuela.",
+       "Luis lavora in una scuola. (in generale, è il suo lavoro)"
+      ],
+      [
+       "Luis está trabajando.",
+       "Luis sta lavorando. (proprio adesso)"
+      ],
+      [
+       "Elena canta muy bien.",
+       "Elena canta molto bene. (in generale)"
+      ],
+      [
+       "Elena está cantando en la cocina.",
+       "Elena sta cantando in cucina. (proprio adesso)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Anche il presente normale si può usare per questo momento: *¿Qué haces?* — Che cosa fai? La forma in *-ndo* sottolinea il momento presente."
+    }
+   ]
+  },
+  {
+   "title": "Continuare a fare: *seguir* + *-ndo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Conosci *seguir* nel senso di «seguire». Insieme a *-ndo* significa «continuare a fare, fare ancora». Allo stesso modo si usa *continuar*. In italiano dopo «continuare» c’è «a» + infinito, in spagnolo la forma in *-ndo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño sigue llorando.",
+       "Il bambino continua a piangere."
+      ],
+      [
+       "Sigo viviendo en Riga.",
+       "Vivo ancora a Riga."
+      ],
+      [
+       "El bebé todavía está durmiendo.",
+       "Il bebè sta ancora dormendo."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Attenzione",
+   "b": [
+    {
+     "t": "text",
+     "s": "«Essere seduto» e «essere in piedi» non si dicono con la forma in *-ndo*: *está sentado* — è seduto, *está de pie* — è in piedi."
+    },
+    {
+     "t": "text",
+     "s": "Con *ser, estar, tener, querer* e *poder*, per quello che succede adesso di solito si usa il presente semplice: *Ahora tengo tiempo.* — Adesso ho tempo. Lo stesso vale per *ir* e *venir*: *¿Adónde vas?* — Dove vai?"
+    },
+    {
+     "t": "text",
+     "s": "Per i progetti futuri questa forma non si usa, anche se in inglese si fa così. «Domani lavoro» è *Mañana trabajo*."
+    }
+   ]
+  },
+  {
+   "title": "Traduci",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Il nonno sta dormendo proprio adesso.",
+       "El abuelo está durmiendo ahora mismo."
+      ],
+      [
+       "Stiamo cucinando la cena.",
+       "Estamos cocinando la cena."
+      ],
+      [
+       "Con chi stai parlando?",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "María sta leggendo un libro.",
+       "María está leyendo un libro."
+      ],
+      [
+       "Sto cercando i miei occhiali.",
+       "Estoy buscando mis gafas."
+      ],
+      [
+       "Continua a piovere. (con *seguir*)",
+       "Sigue lloviendo."
+      ],
+      [
+       "Sono seduti in giardino. (loro)",
+       "Están sentados en el jardín."
+      ],
+      [
+       "Ti sto aspettando.",
+       "Te estoy esperando."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Consigliata dopo la lezione 19"
+}

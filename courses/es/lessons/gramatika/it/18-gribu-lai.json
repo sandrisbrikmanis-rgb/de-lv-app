@@ -1,0 +1,471 @@
+{
+ "id": "pageWish",
+ "title": "Voglio che tu…",
+ "subtitle": "quiero que vengas",
+ "intro": "Se voglio che un’altra persona faccia qualcosa, in spagnolo il secondo verbo cambia forma, come in italiano. Questa forma si chiama *subjuntivo*; qui la chiamiamo congiuntivo.",
+ "sections": [
+  {
+   "title": "Breve panoramica",
+   "b": [
+    {
+     "t": "text",
+     "s": "Voglio fare qualcosa io — infinito. Voglio che lo faccia un altro — *que* + congiuntivo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero cantar.",
+       "Voglio cantare."
+      ],
+      [
+       "Quiero que cantes.",
+       "Voglio che tu canti."
+      ],
+      [
+       "Espero que estés bien.",
+       "Spero che tu stia bene."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Una parte delle forme la conosci già dall’imperativo di cortesia della lezione 7: *¡cante!*, *¡abra!*, *¡venga!*. Anche nelle frasi *¡Que estés sano!* e *¡No hables en voz baja!* c’è questa forma."
+    }
+   ]
+  },
+  {
+   "title": "Vocaboli",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "esperar",
+       "sperare (anche: aspettare)"
+      ],
+      [
+       "necesitar",
+       "avere bisogno di"
+      ],
+      [
+       "aconsejar",
+       "consigliare"
+      ],
+      [
+       "pedir",
+       "chiedere (per avere qualcosa)"
+      ],
+      [
+       "pido, pide",
+       "chiedo, chiede"
+      ],
+      [
+       "importante",
+       "importante"
+      ],
+      [
+       "es importante que",
+       "è importante che"
+      ],
+      [
+       "mejor",
+       "meglio, migliore"
+      ],
+      [
+       "es mejor que",
+       "è meglio che"
+      ],
+      [
+       "la verdad",
+       "la verità"
+      ],
+      [
+       "el tiempo",
+       "il tempo"
+      ],
+      [
+       "mañana",
+       "domani"
+      ],
+      [
+       "temprano",
+       "presto (non tardi)"
+      ],
+      [
+       "ir al médico",
+       "andare dal medico"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Le forme regolari",
+   "b": [
+    {
+     "t": "text",
+     "s": "Le desinenze sembrano scambiarsi di posto: i verbi in *-ar* hanno *e*, i verbi in *-er* e *-ir* hanno *a*. Le forme *yo* ed *él / ella* sono uguali."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "tú",
+       "cantes",
+       "comas",
+       "vivas"
+      ],
+      [
+       "él / ella",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "nosotros",
+       "cantemos",
+       "comamos",
+       "vivamos"
+      ],
+      [
+       "vosotros",
+       "cantéis",
+       "comáis",
+       "viváis"
+      ],
+      [
+       "ellos / ellas",
+       "canten",
+       "coman",
+       "vivan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quiere que los niños coman la sopa.",
+       "La madre vuole che i bambini mangino la minestra."
+      ],
+      [
+       "El profesor quiere que hablemos en voz alta.",
+       "Il maestro vuole che parliamo ad alta voce."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A volte cambia una lettera perché il suono resti uguale: *llegar* → *llegue*, *buscar* → *busque*, *coger* → *coja*."
+    }
+   ]
+  },
+  {
+   "title": "Le forme irregolari",
+   "b": [
+    {
+     "t": "text",
+     "s": "Spesso aiuta la forma *yo* del presente. Togli *-o* e aggiungi *-a, -as, -a* …: *tengo* → *tenga*, *hago* → *haga*, *vengo* → *venga*. È come in italiano: «vengo» → «venga»."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*tener*",
+      "*hacer*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "tú",
+       "tengas",
+       "hagas",
+       "vengas"
+      ],
+      [
+       "él / ella",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "tengamos",
+       "hagamos",
+       "vengamos"
+      ],
+      [
+       "vosotros",
+       "tengáis",
+       "hagáis",
+       "vengáis"
+      ],
+      [
+       "ellos / ellas",
+       "tengan",
+       "hagan",
+       "vengan"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decir → *diga*",
+       "dire"
+      ],
+      [
+       "salir → *salga*",
+       "uscire"
+      ],
+      [
+       "poner → *ponga*",
+       "mettere"
+      ],
+      [
+       "ver → *vea*",
+       "vedere"
+      ],
+      [
+       "saber → *sepa*",
+       "sapere, saper fare",
+       "va imparata, non segue questa regola"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Le forme di *ser* e *ir* vanno imparate. Nelle forme di *estar* fai attenzione all’accento: *esté*, ma *estemos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*estar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "tú",
+       "seas",
+       "vayas",
+       "estés"
+      ],
+      [
+       "él / ella",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "nosotros",
+       "seamos",
+       "vayamos",
+       "estemos"
+      ],
+      [
+       "vosotros",
+       "seáis",
+       "vayáis",
+       "estéis"
+      ],
+      [
+       "ellos / ellas",
+       "sean",
+       "vayan",
+       "estén"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nei verbi in *-ar* e *-er* con *ie* e *ue* il cambiamento è come nel presente: *cerrar* → *cierre*, ma *cerremos*; *poder* → *pueda*, ma *podamos*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito que vengas mañana.",
+       "Ho bisogno che tu venga domani."
+      ],
+      [
+       "Quiero que seas feliz.",
+       "Voglio che tu sia felice."
+      ],
+      [
+       "La abuela quiere que Pablo vaya a la escuela.",
+       "La nonna vuole che Pablo vada a scuola."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dopo quali parole si usa?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dopo i verbi che esprimono una volontà, una richiesta, un consiglio o una speranza, se la seconda azione la fa un’altra persona. Attenzione: in italiano dopo «chiedere» e «consigliare» di solito c’è «di» + infinito, in spagnolo spesso *que* + congiuntivo."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*querer que*",
+       "volere che"
+      ],
+      [
+       "*necesitar que*",
+       "avere bisogno che"
+      ],
+      [
+       "*pedir que*",
+       "chiedere che, chiedere di"
+      ],
+      [
+       "*aconsejar que*",
+       "consigliare che, consigliare di"
+      ],
+      [
+       "*esperar que*",
+       "sperare che"
+      ],
+      [
+       "*es importante que*",
+       "è importante che"
+      ],
+      [
+       "*es mejor que*",
+       "è meglio che"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te pido que me ayudes.",
+       "Ti chiedo di aiutarmi."
+      ],
+      [
+       "Te aconsejo que hables con el profesor.",
+       "Ti consiglio di parlare con il maestro."
+      ],
+      [
+       "Espero que Ana tenga tiempo.",
+       "Spero che Ana abbia tempo."
+      ],
+      [
+       "Es importante que estudies.",
+       "È importante che tu studi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se le due azioni le fa la stessa persona, dopo *querer*, *necesitar* e *esperar* di solito si usa l’infinito, senza «di»: *Espero avanzar.* — Spero di fare progressi."
+    }
+   ]
+  },
+  {
+   "title": "Attenzione",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dopo *quiero* c’è solo *que*, come in «voglio che»: *Quiero que vengas.* Qui non si dice *para que*, che significa «affinché»."
+    },
+    {
+     "t": "text",
+     "s": "Dopo *sé que* (so che) e *veo que* (vedo che) si usa il presente normale: *Sé que vienes.* — So che vieni."
+    },
+    {
+     "t": "text",
+     "s": "Dopo *decir* sono possibili tutte e due le forme, e il significato cambia:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá dice que Luis viene.",
+       "La mamma dice che Luis viene."
+      ],
+      [
+       "Mamá dice que Luis venga.",
+       "La mamma dice che Luis deve venire. (è una richiesta)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduci",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Voglio che tu scriva una lettera.",
+       "Quiero que escribas una carta."
+      ],
+      [
+       "Non voglio che tu esca.",
+       "No quiero que salgas."
+      ],
+      [
+       "Spero che il nonno sia sano. (con *estar*)",
+       "Espero que el abuelo esté sano."
+      ],
+      [
+       "Ho bisogno che tu lo faccia oggi.",
+       "Necesito que lo hagas hoy."
+      ],
+      [
+       "Ti consiglio di andare dal medico. (con *que*)",
+       "Te aconsejo que vayas al médico."
+      ],
+      [
+       "È meglio che i bambini restino a casa.",
+       "Es mejor que los niños se queden en casa."
+      ],
+      [
+       "María vuole che veniamo presto. (non tardi)",
+       "María quiere que vengamos temprano."
+      ],
+      [
+       "Voglio dire la verità.",
+       "Quiero decir la verdad."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Consigliata dopo la lezione 21"
+}

@@ -1,0 +1,363 @@
+{
+ "id": "pagePossessives",
+ "title": "Mio, tuo, suo",
+ "subtitle": "mi, tu, su, mío",
+ "intro": "I possessivi mostrano di chi è qualcosa. In spagnolo c’è una forma breve, davanti al sostantivo, e una forma lunga, che si può usare da sola.",
+ "sections": [
+  {
+   "title": "La forma breve e la forma lunga",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mi libro*",
+       "il mio libro",
+       "forma breve: prima del sostantivo"
+      ],
+      [
+       "*El libro es mío.*",
+       "Il libro è mio.",
+       "forma lunga: dopo non c’è un sostantivo"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano vive en Riga.",
+       "Mio fratello vive a Riga."
+      ],
+      [
+       "¿Dónde está tu mochila?",
+       "Dov’è il tuo zaino?"
+      ],
+      [
+       "Este bolígrafo es mío.",
+       "Questa penna è mia."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocaboli",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "los padres",
+       "i genitori"
+      ],
+      [
+       "el abrigo",
+       "il cappotto"
+      ],
+      [
+       "el paraguas",
+       "l’ombrello"
+      ],
+      [
+       "las gafas",
+       "gli occhiali"
+      ],
+      [
+       "la maleta",
+       "la valigia"
+      ],
+      [
+       "el vecino, la vecina",
+       "il vicino, la vicina"
+      ],
+      [
+       "el nombre",
+       "il nome (di una persona)"
+      ],
+      [
+       "nuevo, nueva",
+       "nuovo, nuova"
+      ],
+      [
+       "simpático, simpática",
+       "simpatico, simpatica"
+      ],
+      [
+       "¿de quién?",
+       "di chi?"
+      ],
+      [
+       "¿cuál?",
+       "quale?"
+      ],
+      [
+       "los hijos",
+       "i figli (maschi e femmine); anche: i figli maschi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mi, tu, su* — prima del sostantivo",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "una cosa",
+      "più cose"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mi",
+       "mis"
+      ],
+      [
+       "tú",
+       "tu",
+       "tus"
+      ],
+      [
+       "él / ella",
+       "su",
+       "sus"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "su",
+       "sus"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "La desinenza *-s* mostra che le cose sono più di una, non che ci sono più proprietari: *su libro* — il suo libro o il loro libro, *sus libros* — i suoi libri o i loro libri."
+    },
+    {
+     "t": "text",
+     "s": "Solo *nuestro* e *vuestro* cambiano con il genere, e concordano con la cosa: *nuestro coche*, *nuestra casa*. A differenza dell’italiano, davanti non si mette l’articolo: «la mia casa» è *mi casa*, non *la mi casa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mis padres trabajan mucho.",
+       "I miei genitori lavorano molto."
+      ],
+      [
+       "Tus amigos son muy simpáticos.",
+       "I tuoi amici sono molto simpatici."
+      ],
+      [
+       "Nuestra casa es pequeña.",
+       "La nostra casa è piccola."
+      ],
+      [
+       "¿Vuestros hijos van a la escuela?",
+       "I vostri figli vanno a scuola?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In Messico *vosotros* non si usa, perciò al posto di *vuestro* si dice *su*."
+    }
+   ]
+  },
+  {
+   "title": "*su* — suo, loro o Suo",
+   "b": [
+    {
+     "t": "text",
+     "s": "*su* può avere molti significati: «di lui», «di lei», «di loro», «di Lei». Di solito il senso si capisce dalla conversazione. Se serve più chiarezza, si dice *de él, de ella, de ellos, de usted* oppure si nomina la persona."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Señora García, ¿es este su abrigo?",
+       "Signora García, è questo il Suo cappotto?"
+      ],
+      [
+       "Luis y Ana viven aquí. La casa es de ella.",
+       "Luis e Ana vivono qui. La casa è di lei."
+      ],
+      [
+       "El coche de Pablo es nuevo.",
+       "La macchina di Pablo è nuova."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mío, tuyo, suyo* — senza un sostantivo dopo",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "una cosa",
+      "più cose"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mío, mía",
+       "míos, mías"
+      ],
+      [
+       "tú",
+       "tuyo, tuya",
+       "tuyos, tuyas"
+      ],
+      [
+       "él / ella",
+       "suyo, suya",
+       "suyos, suyas"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "suyo, suya",
+       "suyos, suyas"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Queste forme concordano con la cosa nel genere e nel numero: *el abrigo es mío*, *la maleta es mía*, *las gafas son mías*. Dopo *ser* di solito non si mette l’articolo, come in italiano «è mio»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Es tuyo este paraguas?",
+       "È tuo questo ombrello?"
+      ],
+      [
+       "Estas llaves no son mías.",
+       "Queste chiavi non sono mie."
+      ],
+      [
+       "Mi coche es rojo y el tuyo es azul.",
+       "La mia macchina è rossa e la tua è blu."
+      ],
+      [
+       "Elena es amiga mía.",
+       "Elena è una mia amica. (una delle mie amiche)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Con l’articolo significa «il mio, la mia, i tuoi» senza nominare la cosa: *el mío, la mía, los tuyos*. La forma lunga può stare anche dopo il sostantivo: *un amigo mío* — un mio amico."
+    }
+   ]
+  },
+  {
+   "title": "Di chi è?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Si chiede *¿De quién es …?* se la cosa è una sola e *¿De quién son …?* se sono più di una. Si risponde *Es de* + persona oppure *Es mío*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿De quién es este abrigo? — Es de mi hermana.",
+       "Di chi è questo cappotto? — È di mia sorella."
+      ],
+      [
+       "¿De quién son estas gafas? — Son mías.",
+       "Di chi sono questi occhiali? — Sono miei."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Attenzione",
+   "b": [
+    {
+     "t": "text",
+     "s": "Si sceglie *mi, tu, su* a seconda di chi ha la cosa: *Busco mi libro.* — Cerco il mio libro. *Pablo busca su libro.* — Pablo cerca il suo libro. Come l’italiano «suo», *su* può indicare anche il libro di un’altra persona: si capisce dalla conversazione."
+    },
+    {
+     "t": "text",
+     "s": "Con le parti del corpo e i vestiti che si hanno addosso si usa spesso l’articolo, non *mi*, come in italiano: *Levanto la mano.* — Alzo la mano."
+    },
+    {
+     "t": "text",
+     "s": "L’accento grafico cambia il significato: *tu* — tuo, *tú* — tu; *mi* — mio, *mí* — me (dopo una preposizione: *para mí*)."
+    }
+   ]
+  },
+  {
+   "title": "Traduci",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mia sorella lavora in una scuola.",
+       "Mi hermana trabaja en una escuela."
+      ],
+      [
+       "Dove sono le tue chiavi?",
+       "¿Dónde están tus llaves?"
+      ],
+      [
+       "I nostri vicini sono simpatici.",
+       "Nuestros vecinos son simpáticos."
+      ],
+      [
+       "Qual è il tuo nome?",
+       "¿Cuál es tu nombre?"
+      ],
+      [
+       "Questa valigia non è mia.",
+       "Esta maleta no es mía."
+      ],
+      [
+       "Di chi è questo zaino?",
+       "¿De quién es esta mochila?"
+      ],
+      [
+       "È lo zaino di Pablo.",
+       "Es la mochila de Pablo."
+      ],
+      [
+       "María scrive a sua madre.",
+       "María le escribe a su madre."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Consigliata dopo la lezione 20"
+}

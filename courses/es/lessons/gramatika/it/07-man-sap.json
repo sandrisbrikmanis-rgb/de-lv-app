@@ -1,0 +1,354 @@
+{
+ "id": "pageLikeGustar",
+ "title": "Mi fa male, mi interessa",
+ "subtitle": "me duele, me interesa",
+ "intro": "Conosci già *gustar*: *me gusta la sopa* — mi piace la minestra. Proprio così si usano altre parole che servono spesso.",
+ "sections": [
+  {
+   "title": "Come *me gusta*",
+   "b": [
+    {
+     "t": "text",
+     "s": "In italiano diciamo «mi fa male la testa»: è la testa che fa male, e fa male a me. In spagnolo è lo stesso: *me duele la cabeza*. Il verbo concorda con quello che fa male o interessa, non con la persona."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me duele la cabeza.",
+       "Mi fa male la testa."
+      ],
+      [
+       "Me duelen los pies.",
+       "Mi fanno male i piedi."
+      ],
+      [
+       "¿Te interesa este libro?",
+       "Ti interessa questo libro?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocaboli",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doler (duele, duelen)",
+       "fare male (fa male, fanno male)"
+      ],
+      [
+       "interesar",
+       "interessare"
+      ],
+      [
+       "encantar",
+       "piacere molto"
+      ],
+      [
+       "importar",
+       "importare, essere importante"
+      ],
+      [
+       "parecer (parece, parecen)",
+       "sembrare (sembra, sembrano)"
+      ],
+      [
+       "faltar",
+       "mancare"
+      ],
+      [
+       "quedar bien",
+       "stare bene (di vestiti)"
+      ],
+      [
+       "quedar grande, pequeño",
+       "stare grande, stare piccolo"
+      ],
+      [
+       "la barriga",
+       "la pancia"
+      ],
+      [
+       "el deporte",
+       "lo sport"
+      ],
+      [
+       "la música",
+       "la musica"
+      ],
+      [
+       "la película",
+       "il film"
+      ],
+      [
+       "la idea",
+       "l’idea"
+      ],
+      [
+       "el dinero",
+       "i soldi, il denaro"
+      ],
+      [
+       "el vestido",
+       "il vestito"
+      ],
+      [
+       "la camisa",
+       "la camicia"
+      ],
+      [
+       "los pantalones",
+       "i pantaloni"
+      ],
+      [
+       "los zapatos",
+       "le scarpe"
+      ],
+      [
+       "el vino",
+       "il vino"
+      ],
+      [
+       "aburrido, aburrida",
+       "noioso, noiosa"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Come si forma?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "a chi?",
+      "una cosa",
+      "più cose"
+     ],
+     "rows": [
+      [
+       "a mí",
+       "me",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ti",
+       "te",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a él / a ella",
+       "le",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a nosotros",
+       "nos",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a vosotros",
+       "os",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ellos / a ellas",
+       "les",
+       "duele",
+       "duelen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*me, te, le* … sono necessari, mentre *a mí, a ti* … si aggiungono solo per sottolineare o confrontare. Se si nomina la persona, davanti si mette *a*, e di solito *le* o *les* rimane, a differenza dell’italiano. *le* e *les* si usano anche nella forma di cortesia: *¿Le duele la cabeza?* — Le fa male la testa?"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A Pablo le duele la pierna.",
+       "A Pablo fa male la gamba."
+      ],
+      [
+       "A los niños les encanta la música.",
+       "Ai bambini piace molto la musica."
+      ],
+      [
+       "A mí me interesa el deporte, pero a ella no.",
+       "A me interessa lo sport, ma a lei no."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* sta prima di *me, te, le*: *No me duele nada.* — Non mi fa male niente."
+    }
+   ]
+  },
+  {
+   "title": "Interessa, piace, manca, sembra",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me interesa*",
+       "mi interessa"
+      ],
+      [
+       "*me encanta*",
+       "mi piace molto"
+      ],
+      [
+       "*me importa*",
+       "mi importa, per me è importante"
+      ],
+      [
+       "*me parece*",
+       "mi sembra"
+      ],
+      [
+       "*me falta*",
+       "mi manca"
+      ],
+      [
+       "*me da igual*",
+       "per me è uguale"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me encanta cantar.",
+       "Mi piace molto cantare."
+      ],
+      [
+       "Nos falta dinero.",
+       "Ci mancano i soldi."
+      ],
+      [
+       "La película me parece aburrida.",
+       "Il film mi sembra noioso."
+      ],
+      [
+       "¿Vino o agua? — Me da igual.",
+       "Vino o acqua? — Per me è uguale."
+      ],
+      [
+       "Me parece que Ana está enferma.",
+       "Mi sembra che Ana sia malata."
+      ],
+      [
+       "No me importa el dinero.",
+       "Non mi importa dei soldi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se dopo c’è un infinito, si usa il singolare: *me encanta cantar*. A *encantar* non si aggiunge *mucho*, perché significa già «piacere molto»."
+    }
+   ]
+  },
+  {
+   "title": "Sta bene, sta grande, sta piccolo",
+   "b": [
+    {
+     "t": "text",
+     "s": "Per i vestiti e le scarpe si dice *me queda, me quedan*, come «mi sta, mi stanno». L’aggettivo concorda con la cosa."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Este vestido te queda muy bien.",
+       "Questo vestito ti sta molto bene."
+      ],
+      [
+       "Los zapatos me quedan pequeños.",
+       "Le scarpe mi stanno piccole."
+      ],
+      [
+       "La camisa le queda grande.",
+       "La camicia gli sta grande."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Attenzione",
+   "b": [
+    {
+     "t": "text",
+     "s": "In spagnolo la serie è sempre la stessa: *me, te, le, nos, os, les*. «Gli interessa» e «le interessa» si dicono tutti e due *le interesa*, non *lo interesa* o *la interesa*."
+    },
+    {
+     "t": "text",
+     "s": "Con le parti del corpo si usa l’articolo, come in italiano: *me duele la cabeza*, non *me duele mi cabeza*. A chi fa male lo mostra già *me*."
+    },
+    {
+     "t": "text",
+     "s": "In queste frasi «anche a me» è *a mí también* e «neanche a me» è *a mí tampoco*."
+    }
+   ]
+  },
+  {
+   "title": "Traduci",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mi fa male la pancia.",
+       "Me duele la barriga."
+      ],
+      [
+       "Ti fanno male le mani?",
+       "¿Te duelen las manos?"
+      ],
+      [
+       "Al nonno fa male la schiena.",
+       "Al abuelo le duele la espalda."
+      ],
+      [
+       "Ci interessa questa città.",
+       "Nos interesa esta ciudad."
+      ],
+      [
+       "A María piacciono molto i fiori. (con *encantar*)",
+       "A María le encantan las flores."
+      ],
+      [
+       "Mi sembra una buona idea.",
+       "Me parece una buena idea."
+      ],
+      [
+       "Mi mancano due libri.",
+       "Me faltan dos libros."
+      ],
+      [
+       "I pantaloni mi stanno grandi.",
+       "Los pantalones me quedan grandes."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Consigliata dopo la lezione 19"
+}

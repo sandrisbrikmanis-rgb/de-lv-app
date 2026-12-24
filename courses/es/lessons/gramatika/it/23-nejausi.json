@@ -1,0 +1,299 @@
+{
+ "id": "pageAccident",
+ "title": "Senza volerlo: mi è caduto, ho dimenticato",
+ "subtitle": "se me ha olvidado, se me cayó",
+ "intro": "Quando qualcosa succede senza volerlo, in italiano diciamo «mi è caduto» o «mi si è rotto». In spagnolo l’idea è molto simile, e si usa anche con «dimenticare».",
+ "sections": [
+  {
+   "title": "«Mi è caduto», non «l’ho fatto cadere»",
+   "b": [
+    {
+     "t": "text",
+     "s": "Si dice *se*, poi *me, te, le* … (a me, a te, a lui) e il verbo. Così si mostra che qualcosa è capitato, non che qualcuno lo voleva."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha caído el vaso.",
+       "Mi è caduto il bicchiere."
+      ],
+      [
+       "Se me ha olvidado la llave.",
+       "Ho dimenticato la chiave. (senza volerlo)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocaboli",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "caerse → *caído*",
+       "cadere"
+      ],
+      [
+       "olvidarse",
+       "dimenticarsi"
+      ],
+      [
+       "romperse → *roto*",
+       "rompersi"
+      ],
+      [
+       "quemarse",
+       "bruciarsi"
+      ],
+      [
+       "acabarse",
+       "finire, esaurirsi"
+      ],
+      [
+       "ocurrirse",
+       "venire in mente"
+      ],
+      [
+       "ayer",
+       "ieri"
+      ],
+      [
+       "las gafas",
+       "gli occhiali"
+      ],
+      [
+       "el móvil",
+       "il cellulare"
+      ],
+      [
+       "el café",
+       "il caffè"
+      ],
+      [
+       "la idea",
+       "l’idea"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Come si forma",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me ha caído*",
+       "mi è caduto"
+      ],
+      [
+       "*se te ha caído*",
+       "ti è caduto"
+      ],
+      [
+       "*se le ha caído*",
+       "gli è caduto, le è caduto",
+       "anche «Le è caduto», se dici *usted*"
+      ],
+      [
+       "*se nos ha caído*",
+       "ci è caduto"
+      ],
+      [
+       "*se os ha caído*",
+       "vi è caduto"
+      ],
+      [
+       "*se les ha caído*",
+       "gli è caduto (a loro)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*se* non cambia; cambiano *me, te, le* … La negazione *no* si mette davanti a tutto: *No se me ha olvidado.* — Non me ne sono dimenticato."
+    },
+    {
+     "t": "text",
+     "s": "Il verbo concorda con la cosa, non con la persona. Una cosa — *ha*, più cose — *han*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha roto el plato.",
+       "Mi si è rotto il piatto."
+      ],
+      [
+       "Se me han roto los platos.",
+       "Mi si sono rotti i piatti."
+      ],
+      [
+       "Se te ha olvidado el gorro.",
+       "Hai dimenticato il berretto. (senza volerlo)"
+      ],
+      [
+       "¿Se os han olvidado las llaves?",
+       "Avete dimenticato le chiavi? (senza volerlo)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se si nomina la persona, davanti si mette *a*, e *le* o *les* rimane, anche se in italiano qui il pronome non c’è:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A María se le ha caído la cuchara.",
+       "A María è caduto il cucchiaio."
+      ],
+      [
+       "A los niños se les ha roto el trineo.",
+       "Ai bambini si è rotta la slitta."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ieri: *se me cayó*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Per quello che è successo ieri o prima si usa il passato di *canté* (pagina «Il passato»):"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me cayó* — *se me cayeron*",
+       "mi è caduto — mi sono caduti",
+       "una cosa — più cose"
+      ],
+      [
+       "*se me olvidó* — *se me olvidaron*",
+       "ho dimenticato (una cosa — più cose)"
+      ],
+      [
+       "*se me rompió* — *se me rompieron*",
+       "mi si è rotto — mi si sono rotti"
+      ],
+      [
+       "*se me quemó* — *se me quemaron*",
+       "mi si è bruciato — mi si sono bruciati"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer se me cayeron las gafas al agua.",
+       "Ieri mi sono caduti gli occhiali in acqua."
+      ],
+      [
+       "El lunes se le olvidó el cuaderno.",
+       "Lunedì ha dimenticato il quaderno. (senza volerlo)"
+      ],
+      [
+       "Ayer se nos quemó la sopa.",
+       "Ieri ci si è bruciata la minestra."
+      ],
+      [
+       "A la abuela se le rompió el espejo.",
+       "Alla nonna si è rotto lo specchio."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Altre tre frasi frequenti",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha acabado el café.",
+       "Mi è finito il caffè."
+      ],
+      [
+       "Se me ha ocurrido una idea.",
+       "Mi è venuta in mente un’idea."
+      ],
+      [
+       "Se me olvidó llamar a Ana.",
+       "Mi sono dimenticato di chiamare Ana."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nell’ultima frase dopo *se me olvidó* c’è l’infinito, senza «di»: ho dimenticato di fare qualcosa."
+    }
+   ]
+  },
+  {
+   "title": "Attenzione",
+   "b": [
+    {
+     "t": "text",
+     "s": "L’ordine è *se me*, non *me se*. In italiano è il contrario: «mi si è rotto»."
+    },
+    {
+     "t": "text",
+     "s": "*He roto el plato.* significa «ho rotto il piatto»: l’ho fatto io. *Se me ha roto el plato.* significa «mi si è rotto il piatto»: è capitato."
+    }
+   ]
+  },
+  {
+   "title": "Traduci",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mi si è rotto il bicchiere. (poco fa)",
+       "Se me ha roto el vaso."
+      ],
+      [
+       "Oggi ho dimenticato il quaderno. (senza volerlo, con *se me*)",
+       "Hoy se me ha olvidado el cuaderno."
+      ],
+      [
+       "Ieri le è caduto il cellulare.",
+       "Ayer se le cayó el móvil."
+      ],
+      [
+       "Hai dimenticato la chiave? (oggi, senza volerlo, con *se te*)",
+       "¿Se te ha olvidado la llave?"
+      ],
+      [
+       "Abbiamo finito il latte. (oggi, con *se nos*)",
+       "Se nos ha acabado la leche."
+      ],
+      [
+       "Ieri a Luis si sono rotti gli occhiali.",
+       "Ayer a Luis se le rompieron las gafas."
+      ],
+      [
+       "Mi sono caduti i piatti. (poco fa)",
+       "Se me han caído los platos."
+      ],
+      [
+       "Ieri mi si è bruciato il pane.",
+       "Ayer se me quemó el pan."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Consigliata dopo la pagina «Il passato»"
+}

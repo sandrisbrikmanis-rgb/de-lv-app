@@ -1,0 +1,388 @@
+{
+ "id": "pageTime",
+ "title": "L’ora e gli orari",
+ "subtitle": "¿Qué hora es? ¿A qué hora?",
+ "intro": "Qui imparerai a dire che ore sono, a che ora succede qualcosa e tra quanto tempo succederà.",
+ "sections": [
+  {
+   "title": "Le due domande principali",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿Qué hora es?*",
+       "Che ore sono?",
+       "si risponde con *es la* … o *son las* …"
+      ],
+      [
+       "*¿A qué hora?*",
+       "A che ora?",
+       "si risponde con *a la* … o *a las* …"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué hora es? — Son las cinco.",
+       "Che ore sono? — Sono le cinque."
+      ],
+      [
+       "¿A qué hora cenas? — A las ocho.",
+       "A che ora ceni? — Alle otto."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocaboli",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la hora",
+       "l’ora"
+      ],
+      [
+       "el minuto",
+       "il minuto"
+      ],
+      [
+       "el cuarto",
+       "il quarto"
+      ],
+      [
+       "media",
+       "mezza"
+      ],
+      [
+       "once",
+       "undici"
+      ],
+      [
+       "doce",
+       "dodici"
+      ],
+      [
+       "veinte",
+       "venti"
+      ],
+      [
+       "la mañana",
+       "la mattina"
+      ],
+      [
+       "el mediodía",
+       "il mezzogiorno"
+      ],
+      [
+       "la tarde",
+       "il pomeriggio"
+      ],
+      [
+       "la noche",
+       "la sera, la notte"
+      ],
+      [
+       "la medianoche",
+       "la mezzanotte"
+      ],
+      [
+       "el lunes",
+       "lunedì"
+      ],
+      [
+       "el sábado",
+       "sabato"
+      ],
+      [
+       "estudiar",
+       "studiare"
+      ],
+      [
+       "la reunión",
+       "la riunione"
+      ],
+      [
+       "el tren",
+       "il treno"
+      ],
+      [
+       "la película",
+       "il film"
+      ],
+      [
+       "empezar (empieza)",
+       "cominciare (comincia)"
+      ],
+      [
+       "cenar",
+       "cenare"
+      ],
+      [
+       "llamar",
+       "chiamare, telefonare"
+      ],
+      [
+       "dormir",
+       "dormire"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Che ore sono?",
+   "b": [
+    {
+     "t": "text",
+     "s": "L’una è *es la una*, per le altre ore si dice *son las*, come «è l’una» e «sono le due». L’articolo *la, las* è necessario, perché si sottintende *la hora, las horas*."
+    },
+    {
+     "t": "text",
+     "s": "Fino alla mezza i minuti si aggiungono con *y*. Dopo la mezza si tolgono dall’ora seguente con *menos*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Es la una.*",
+       "È l’una.",
+       "1.00"
+      ],
+      [
+       "*Son las dos.*",
+       "Sono le due.",
+       "2.00"
+      ],
+      [
+       "*Son las dos y diez.*",
+       "Sono le due e dieci.",
+       "2.10"
+      ],
+      [
+       "*Son las dos y cuarto.*",
+       "Sono le due e un quarto.",
+       "2.15"
+      ],
+      [
+       "*Son las dos y media.*",
+       "Sono le due e mezza.",
+       "2.30"
+      ],
+      [
+       "*Son las tres menos cuarto.*",
+       "Sono le tre meno un quarto.",
+       "2.45"
+      ],
+      [
+       "*Son las tres menos cinco.*",
+       "Sono le tre meno cinque.",
+       "2.55"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In Messico al posto di *menos* si usa spesso *para*: *cuarto para las tres* — le tre meno un quarto."
+    }
+   ]
+  },
+  {
+   "title": "A che ora?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Prima dell’ora si mette *a*: *a la una*, *a las dos*. La parte del giorno si aggiunge dopo l’ora con *de*: *de la mañana, de la tarde, de la noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La reunión es a las cinco de la tarde.",
+       "La riunione è alle cinque del pomeriggio."
+      ],
+      [
+       "El tren sale a las siete y media de la mañana.",
+       "Il treno parte alle sette e mezza di mattina."
+      ],
+      [
+       "La película empieza a las nueve menos cuarto.",
+       "Il film comincia alle nove meno un quarto."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sobre las seis*",
+       "verso le sei"
+      ],
+      [
+       "*a mediodía*",
+       "a mezzogiorno"
+      ],
+      [
+       "*a medianoche*",
+       "a mezzanotte"
+      ],
+      [
+       "*de dos a cuatro*",
+       "dalle due alle quattro"
+      ],
+      [
+       "*desde las dos hasta las cuatro*",
+       "dalle due fino alle quattro"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "La mattina, la sera, lunedì",
+   "b": [
+    {
+     "t": "text",
+     "s": "Se non si dice l’ora, si usa *por la mañana, por la tarde, por la noche*. Per la parte del giorno di oggi non serve la preposizione: *esta tarde* — oggi pomeriggio, *esta noche* — stasera."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Por la mañana bebo café.",
+       "La mattina bevo il caffè."
+      ],
+      [
+       "¿Qué haces esta noche?",
+       "Che cosa fai stasera?"
+      ],
+      [
+       "El sábado por la tarde jugamos en el patio.",
+       "Sabato pomeriggio giochiamo in cortile."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Con i giorni della settimana non si mette la preposizione *en*, ma l’articolo: *el lunes* — lunedì, *los lunes* — il lunedì, cioè ogni lunedì. Attenzione: per dire «il lunedì» (ogni settimana) si usa il plurale *los lunes*."
+    }
+   ]
+  },
+  {
+   "title": "Tra un’ora, un’ora fa",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dentro de una hora*",
+       "tra un’ora",
+       "si conta da adesso in avanti"
+      ],
+      [
+       "*hace una hora*",
+       "un’ora fa",
+       "si conta da adesso all’indietro"
+      ],
+      [
+       "*después de la cena*",
+       "dopo la cena",
+       "dopo un avvenimento"
+      ],
+      [
+       "*antes de comer*",
+       "prima di mangiare",
+       "prima di un avvenimento"
+      ],
+      [
+       "*a partir del lunes*",
+       "a partire da lunedì"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te llamo dentro de diez minutos.",
+       "Ti chiamo tra dieci minuti."
+      ],
+      [
+       "Después de comer, el abuelo duerme una hora.",
+       "Dopo mangiato il nonno dorme un’ora."
+      ],
+      [
+       "A partir del lunes trabajo por la tarde.",
+       "A partire da lunedì lavoro di pomeriggio."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Attenzione",
+   "b": [
+    {
+     "t": "text",
+     "s": "La mezza si conta come in italiano, a partire dall’ora già passata: le 2.30 sono *las dos y media* — le due e mezza, non *las tres y media*."
+    },
+    {
+     "t": "text",
+     "s": "*el reloj* è l’orologio come oggetto. L’ora che segna è *la hora*."
+    },
+    {
+     "t": "text",
+     "s": "*dentro de* non significa solo «dentro»: con il tempo vuol dire «tra». «Tra un’ora», contando da adesso, è *dentro de una hora*; «dopo la cena» è *después de la cena*."
+    }
+   ]
+  },
+  {
+   "title": "Traduci",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "È l’una.",
+       "Es la una."
+      ],
+      [
+       "Sono le cinque e mezza.",
+       "Son las cinco y media."
+      ],
+      [
+       "Sono le dieci meno un quarto.",
+       "Son las diez menos cuarto."
+      ],
+      [
+       "A che ora comincia il film?",
+       "¿A qué hora empieza la película?"
+      ],
+      [
+       "Ceniamo alle nove di sera.",
+       "Cenamos a las nueve de la noche."
+      ],
+      [
+       "Il pomeriggio María lavora in giardino.",
+       "Por la tarde María trabaja en el jardín."
+      ],
+      [
+       "Il treno parte tra cinque minuti.",
+       "El tren sale dentro de cinco minutos."
+      ],
+      [
+       "Il lunedì studio dalle due alle quattro. (con *de … a*)",
+       "Los lunes estudio de dos a cuatro."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Consigliata dopo la lezione 20"
+}

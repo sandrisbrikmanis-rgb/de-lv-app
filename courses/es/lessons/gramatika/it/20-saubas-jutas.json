@@ -1,0 +1,385 @@
+{
+ "id": "pageDoubt",
+ "title": "Dubbi, desideri, sentimenti, «anche se»",
+ "subtitle": "dudo que venga, ojalá venga, aunque llueva",
+ "intro": "Quando dubiti, desideri qualcosa o dici come ti senti, in spagnolo il verbo spesso cambia forma.",
+ "sections": [
+  {
+   "title": "È un fatto o no?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Se dici qualcosa come un fatto, usi la forma normale: *viene*. Se dubiti, desideri o dici che cosa provi, usi il congiuntivo (*subjuntivo*): *venga*. Come si forma lo insegna la pagina «Voglio che tu…»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que Pablo viene hoy.",
+       "Credo che Pablo venga oggi."
+      ],
+      [
+       "No creo que Pablo venga hoy.",
+       "Non credo che Pablo venga oggi."
+      ],
+      [
+       "Siento que Pablo no venga hoy.",
+       "Mi dispiace che Pablo non venga oggi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*venga* può riferirsi sia al presente sia al futuro, come il congiuntivo italiano: «non credo che venga» può voler dire adesso o domani."
+    }
+   ]
+  },
+  {
+   "title": "Vocaboli",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dudar",
+       "dubitare"
+      ],
+      [
+       "creer",
+       "credere, pensare"
+      ],
+      [
+       "sentir → *siento*",
+       "sentire; dispiacersi"
+      ],
+      [
+       "alegrarse de",
+       "essere contento di, rallegrarsi di"
+      ],
+      [
+       "tener miedo de",
+       "avere paura di"
+      ],
+      [
+       "seguro, segura",
+       "sicuro, sicura"
+      ],
+      [
+       "es verdad",
+       "è vero"
+      ],
+      [
+       "posible",
+       "possibile"
+      ],
+      [
+       "quizás, tal vez",
+       "forse"
+      ],
+      [
+       "a lo mejor",
+       "forse, può darsi"
+      ],
+      [
+       "ojalá",
+       "magari, speriamo che"
+      ],
+      [
+       "aunque",
+       "anche se (un fatto o un’ipotesi)"
+      ],
+      [
+       "llover → *llueve*, *llueva*",
+       "piovere"
+      ],
+      [
+       "hace buen tiempo",
+       "fa bel tempo"
+      ],
+      [
+       "mañana",
+       "domani"
+      ],
+      [
+       "la tienda",
+       "il negozio"
+      ],
+      [
+       "cansado, cansada",
+       "stanco, stanca"
+      ],
+      [
+       "siempre",
+       "sempre"
+      ],
+      [
+       "abierto, abierta",
+       "aperto, aperta"
+      ],
+      [
+       "su",
+       "suo, sua; loro"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "I dubbi: *dudo que*, *no creo que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dudo que*",
+       "dubito che"
+      ],
+      [
+       "*no creo que*",
+       "non credo che"
+      ],
+      [
+       "*es posible que*",
+       "è possibile che"
+      ],
+      [
+       "*no es verdad que*",
+       "non è vero che"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Dudo que la tienda esté abierta.",
+       "Dubito che il negozio sia aperto."
+      ],
+      [
+       "No creo que llueva mañana.",
+       "Non credo che piova domani."
+      ],
+      [
+       "Es posible que el abuelo esté enfermo.",
+       "È possibile che il nonno sia malato."
+      ],
+      [
+       "No es verdad que Ana viva en Sevilla.",
+       "Non è vero che Ana viva a Siviglia."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se ne sei convinto, resta la forma normale. È così dopo *creo que*, *es verdad que*, *estoy seguro de que*. Attenzione: in italiano dopo «credo che» c’è di solito il congiuntivo, in spagnolo dopo *creo que* no:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que el abuelo está enfermo.",
+       "Credo che il nonno sia malato."
+      ],
+      [
+       "Estoy seguro de que Ana vive en Madrid.",
+       "Sono sicuro che Ana vive a Madrid. (una donna dice *segura*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dopo *quizás* e *tal vez* vanno bene tutte e due le forme; con il congiuntivo suona un po’ meno sicuro. Dopo *a lo mejor* si usa la forma normale."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quizás venga Elena.",
+       "Forse viene Elena."
+      ],
+      [
+       "A lo mejor viene Elena.",
+       "Può darsi che venga Elena."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "I desideri: *ojalá*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*ojalá* significa «magari» o «speriamo che». Dopo si usa il congiuntivo. La parola *que* si può mettere o no: *ojalá venga* e *ojalá que venga* significano la stessa cosa."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga buen tiempo mañana!",
+       "Speriamo che domani faccia bel tempo!"
+      ],
+      [
+       "¡Ojalá encuentres la llave!",
+       "Speriamo che tu trovi la chiave!"
+      ],
+      [
+       "Ojalá la abuela esté mejor.",
+       "Speriamo che la nonna stia meglio."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "I sentimenti: *siento que*, *me alegro de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Qui il congiuntivo si usa anche per quello che succede davvero. La cosa principale non è il fatto, ma che cosa provi. È come in italiano: «mi dispiace che tu sia malato»."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siento que*",
+       "mi dispiace che"
+      ],
+      [
+       "*me alegro de que*",
+       "sono contento che"
+      ],
+      [
+       "*me gusta que*",
+       "mi piace che"
+      ],
+      [
+       "*tengo miedo de que*",
+       "ho paura che"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Siento que estés enfermo.",
+       "Mi dispiace che tu sia malato."
+      ],
+      [
+       "Me alegro de que estéis aquí.",
+       "Sono contento che siate qui."
+      ],
+      [
+       "Me gusta que me escribas cartas.",
+       "Mi piace che tu mi scriva delle lettere."
+      ],
+      [
+       "Tengo miedo de que el perro salga a la calle.",
+       "Ho paura che il cane esca in strada."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se le due parti parlano della stessa persona, di solito basta l’infinito senza *que*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me alegro de estar aquí.",
+       "Sono contento di essere qui."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*aunque*: un fatto o un’ipotesi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Con la forma normale *aunque* introduce un fatto: «anche se piove». Con il congiuntivo di solito introduce un’ipotesi: «anche se dovesse piovere», cioè non sappiamo se è o sarà così."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque llueve, voy a la playa.",
+       "Anche se piove, vado in spiaggia."
+      ],
+      [
+       "Aunque mañana llueva, voy a la playa.",
+       "Anche se domani dovesse piovere, vado in spiaggia."
+      ],
+      [
+       "Aunque está cansado, Luis trabaja.",
+       "Anche se è stanco, Luis lavora."
+      ],
+      [
+       "Aunque esté cansado, Luis siempre ayuda a su madre.",
+       "Anche se magari è stanco, Luis aiuta sempre sua madre."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Attenzione",
+   "b": [
+    {
+     "t": "text",
+     "s": "In italiano «credo che venga» e «non credo che venga» finiscono allo stesso modo, con il congiuntivo. In spagnolo la forma cambia: *creo que viene*, ma *no creo que venga*."
+    },
+    {
+     "t": "text",
+     "s": "*siento que* può significare anche «sento che». Allora si usa la forma normale: *Siento que estás cansado.* — Sento che sei stanco. Con *estés* sarebbe «mi dispiace che tu sia stanco»."
+    }
+   ]
+  },
+  {
+   "title": "Traduci",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dubito che Pablo sia a casa.",
+       "Dudo que Pablo esté en casa."
+      ],
+      [
+       "Non credo che sia vero.",
+       "No creo que sea verdad."
+      ],
+      [
+       "Credo che sia vero.",
+       "Creo que es verdad."
+      ],
+      [
+       "Speriamo che domani non piova! (con *ojalá*)",
+       "¡Ojalá no llueva mañana!"
+      ],
+      [
+       "Mi dispiace che tu non possa venire.",
+       "Siento que no puedas venir."
+      ],
+      [
+       "Sono contento che tu stia bene.",
+       "Me alegro de que estés bien."
+      ],
+      [
+       "È possibile che María lavori oggi.",
+       "Es posible que María trabaje hoy."
+      ],
+      [
+       "Anche se dovesse piovere, andiamo nel bosco. (con il presente)",
+       "Aunque llueva, vamos al bosque."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Consigliata dopo la pagina «Voglio che tu…»"
+}

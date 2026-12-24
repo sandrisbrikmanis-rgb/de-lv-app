@@ -1,0 +1,382 @@
+{
+ "id": "pageTransport",
+ "title": "I mezzi di trasporto e il luogo",
+ "subtitle": "en coche, en casa de Ana, lejos de",
+ "intro": "Andare in macchina, essere da Ana, vivere lontano dalla città: qui la preposizione spagnola a volte è come quella italiana, a volte no.",
+ "sections": [
+  {
+   "title": "Con che cosa, da chi, quanto lontano",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Voy a la escuela en autobús.",
+       "Vado a scuola in autobus."
+      ],
+      [
+       "Estoy en casa de Ana.",
+       "Sono a casa di Ana."
+      ],
+      [
+       "La escuela está lejos del río.",
+       "La scuola è lontana dal fiume."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocaboli",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el autobús",
+       "l’autobus"
+      ],
+      [
+       "el tren",
+       "il treno"
+      ],
+      [
+       "el avión",
+       "l’aereo"
+      ],
+      [
+       "la bicicleta, la bici",
+       "la bicicletta, la bici"
+      ],
+      [
+       "el trabajo",
+       "il lavoro"
+      ],
+      [
+       "la estación",
+       "la stazione"
+      ],
+      [
+       "el hotel",
+       "l’hotel"
+      ],
+      [
+       "la tienda",
+       "il negozio"
+      ],
+      [
+       "viajar",
+       "viaggiare"
+      ],
+      [
+       "dormir",
+       "dormire",
+       "*duermo*, *duerme*"
+      ],
+      [
+       "el médico",
+       "il medico"
+      ],
+      [
+       "mañana",
+       "domani"
+      ],
+      [
+       "mi",
+       "mio, mia"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Con che mezzo? — *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en coche*",
+       "in macchina"
+      ],
+      [
+       "*en autobús*",
+       "in autobus"
+      ],
+      [
+       "*en tren*",
+       "in treno"
+      ],
+      [
+       "*en avión*",
+       "in aereo"
+      ],
+      [
+       "*en bici*",
+       "in bici"
+      ],
+      [
+       "*a pie*",
+       "a piedi"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Il mezzo di trasporto di solito si dice con *en* e senza articolo, come «in treno». *ir* significa «andare», a piedi o con un mezzo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis va al trabajo en bici.",
+       "Luis va al lavoro in bici."
+      ],
+      [
+       "Viajamos a España en avión.",
+       "Andiamo in Spagna in aereo."
+      ],
+      [
+       "Los niños van a la escuela a pie.",
+       "I bambini vanno a scuola a piedi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se si parla di una macchina precisa, si usa l’articolo: *en el coche de Ana* — con la macchina di Ana."
+    },
+    {
+     "t": "text",
+     "s": "«Salire» su un mezzo è *subir a*, «scendere» è *bajar de*. Attenzione: *salir* significa «uscire»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Subimos al tren.",
+       "Saliamo sul treno."
+      ],
+      [
+       "Bajo del autobús.",
+       "Scendo dall’autobus."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A casa di qualcuno",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en casa* — *en casa de Ana*",
+       "a casa — a casa di Ana",
+       "dove?"
+      ],
+      [
+       "*a casa* — *a casa de Ana*",
+       "a casa — a casa di Ana",
+       "verso dove?"
+      ],
+      [
+       "*de casa* — *de casa de Ana*",
+       "da casa — da casa di Ana",
+       "da dove?"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy comemos en casa de la abuela.",
+       "Oggi mangiamo dalla nonna."
+      ],
+      [
+       "Voy a casa de Luis.",
+       "Vado da Luis."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In italiano «da» vale sia per gli amici sia per il medico. In spagnolo per il medico la parola *casa* non si usa:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana voy al médico.",
+       "Domani vado dal medico."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vicino, lontano, di fronte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cerca de*",
+       "vicino a"
+      ],
+      [
+       "*lejos de*",
+       "lontano da"
+      ],
+      [
+       "*enfrente de*",
+       "di fronte a"
+      ],
+      [
+       "*dentro de*",
+       "dentro"
+      ],
+      [
+       "*fuera de*",
+       "fuori da"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Vivo cerca de la estación.",
+       "Vivo vicino alla stazione."
+      ],
+      [
+       "La tienda está enfrente del hotel.",
+       "Il negozio è di fronte all’hotel."
+      ],
+      [
+       "El perro duerme fuera de la casa.",
+       "Il cane dorme fuori dalla casa."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se non si nomina il luogo, *de* non serve: *Vivo cerca.* — Vivo vicino."
+    }
+   ]
+  },
+  {
+   "title": "*aquí*, *ahí*, *allí*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*aquí*",
+       "qui",
+       "vicino a me"
+      ],
+      [
+       "*ahí*",
+       "lì",
+       "vicino a te o poco lontano"
+      ],
+      [
+       "*allí*",
+       "là",
+       "più lontano da tutti e due"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aquí está mi mochila.",
+       "Qui c’è il mio zaino."
+      ],
+      [
+       "¿Qué tienes ahí?",
+       "Che cos’hai lì?"
+      ],
+      [
+       "Allí, en la montaña, hay un molino.",
+       "Là, sulla montagna, c’è un mulino."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "È lo stesso con *este*, *ese*, *aquel* (lezione 9). Quando si parla, il confine tra *ahí* e *allí* non è rigido, un po’ come tra «lì» e «là»."
+    }
+   ]
+  },
+  {
+   "title": "Attenzione",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*a pie* — *de pie*",
+       "a piedi — in piedi"
+      ],
+      [
+       "*ahí* — *hay*",
+       "lì — c’è, ci sono"
+      ],
+      [
+       "*a casa* — *a la casa*",
+       "a casa (propria) — alla casa (una casa precisa)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduci",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Andiamo in città in treno.",
+       "Vamos a la ciudad en tren."
+      ],
+      [
+       "Andiamo a casa a piedi.",
+       "Vamos a casa a pie."
+      ],
+      [
+       "Oggi vado dalla nonna.",
+       "Hoy voy a casa de la abuela."
+      ],
+      [
+       "I bambini giocano a casa di Pablo.",
+       "Los niños juegan en casa de Pablo."
+      ],
+      [
+       "Ana vive lontano dalla città.",
+       "Ana vive lejos de la ciudad."
+      ],
+      [
+       "La scuola è vicino al bosco.",
+       "La escuela está cerca del bosque."
+      ],
+      [
+       "Sale sull’autobus.",
+       "Sube al autobús."
+      ],
+      [
+       "L’hotel è di fronte alla stazione.",
+       "El hotel está enfrente de la estación."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Consigliata dopo la lezione 21"
+}

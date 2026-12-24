@@ -1,0 +1,263 @@
+{
+ "id": "pageIf",
+ "title": "Se",
+ "subtitle": "si + tagadne",
+ "intro": "Con *si* si esprime una condizione: se c’è tempo, se vuoi, se piove. Dopo *si* si usa il presente normale, anche quando si parla del futuro.",
+ "sections": [
+  {
+   "title": "Breve panoramica",
+   "b": [
+    {
+     "t": "text",
+     "s": "*si* + presente, e nell’altra parte il presente, il futuro o l’imperativo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si quieres, te ayudo.",
+       "Se vuoi, ti aiuto."
+      ],
+      [
+       "Si llueve, jugamos en casa.",
+       "Se piove, giochiamo a casa."
+      ],
+      [
+       "Si tienes tiempo, ven.",
+       "Se hai tempo, vieni."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vocaboli",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el tiempo",
+       "il tempo"
+      ],
+      [
+       "llueve",
+       "piove"
+      ],
+      [
+       "hace frío",
+       "fa freddo"
+      ],
+      [
+       "mañana",
+       "domani"
+      ],
+      [
+       "el hambre",
+       "la fame"
+      ],
+      [
+       "tener hambre",
+       "avere fame"
+      ],
+      [
+       "la sed",
+       "la sete"
+      ],
+      [
+       "tener sed",
+       "avere sete"
+      ],
+      [
+       "tarde",
+       "tardi"
+      ],
+      [
+       "llegar tarde",
+       "arrivare tardi"
+      ],
+      [
+       "saber",
+       "sapere"
+      ],
+      [
+       "no sé",
+       "non lo so"
+      ],
+      [
+       "entender (entiendo)",
+       "capire (io capisco)"
+      ],
+      [
+       "quédate",
+       "resta"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dopo *si* — il presente, non il futuro",
+   "b": [
+    {
+     "t": "text",
+     "s": "In italiano si può dire «se piove», ma anche «se pioverà». In spagnolo in queste frasi dopo *si* il futuro non si usa."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "se pioverà",
+       "*si llueve*"
+      ],
+      [
+       "se avrai tempo",
+       "*si tienes tiempo*"
+      ],
+      [
+       "se verranno",
+       "*si vienen*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si mañana hace frío, no vamos al lago.",
+       "Se domani fa freddo, non andiamo al lago."
+      ],
+      [
+       "Si estás enfermo, quédate en casa.",
+       "Se sei malato, resta a casa."
+      ],
+      [
+       "Puedes coger una manzana si tienes hambre.",
+       "Puoi prendere una mela se hai fame."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se la frase comincia con *si*, dopo questa parte si mette la virgola. Se *si* è in mezzo, di solito la virgola non si mette."
+    },
+    {
+     "t": "text",
+     "s": "Qui si parla di quello che può succedere davvero. Per la frase «se avessi una macchina» servono altre forme, che in questa pagina non si imparano."
+    }
+   ]
+  },
+  {
+   "title": "*por si* e *si no*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*por si* — nel caso che, casomai. In italiano dopo c’è di solito il congiuntivo («nel caso faccia freddo»), mentre dopo *por si* si può usare anche il presente normale."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo el gorro por si hace frío.",
+       "Prendo il berretto nel caso faccia freddo."
+      ],
+      [
+       "Lleva agua por si tienes sed.",
+       "Porta dell’acqua nel caso tu abbia sete."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*si no* — se no, altrimenti. Si scrive in due parole. *sino*, in una parola, significa «ma» (non questo, ma quello)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si no quieres la sopa, come pan.",
+       "Se non vuoi la minestra, mangia il pane."
+      ],
+      [
+       "Corre; si no, llegamos tarde.",
+       "Corri, se no arriviamo tardi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*si* — anche nelle domande indirette",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dopo «non so», «chiedere» e parole simili *si* introduce una domanda, proprio come «se» in italiano."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé si Ana está en casa.",
+       "Non so se Ana è a casa."
+      ],
+      [
+       "¿Sabes si hay pan?",
+       "Sai se c’è del pane?"
+      ],
+      [
+       "El profesor pregunta si entendemos el libro.",
+       "Il maestro chiede se capiamo il libro."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In una domanda normale *si* non serve: *¿Vienes?* — Vieni?"
+    },
+    {
+     "t": "text",
+     "s": "Attenzione all’accento: *sí* — sì, *si* — se."
+    }
+   ]
+  },
+  {
+   "title": "Traduci",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Se vuoi, puoi venire con me.",
+       "Si quieres, puedes venir conmigo."
+      ],
+      [
+       "Se domani piove, resto a casa.",
+       "Si mañana llueve, me quedo en casa."
+      ],
+      [
+       "Se ho tempo, ti scrivo una lettera.",
+       "Si tengo tiempo, te escribo una carta."
+      ],
+      [
+       "Apri la finestra se puoi.",
+       "Abre la ventana si puedes."
+      ],
+      [
+       "Non so se Pablo viene oggi.",
+       "No sé si Pablo viene hoy."
+      ],
+      [
+       "Prendo dell’acqua nel caso i bambini abbiano sete. (con *por si*)",
+       "Cojo agua por si los niños tienen sed."
+      ],
+      [
+       "Se non capisci, chiedi al maestro.",
+       "Si no entiendes, pregunta al profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Consigliata dopo la lezione 21"
+}
