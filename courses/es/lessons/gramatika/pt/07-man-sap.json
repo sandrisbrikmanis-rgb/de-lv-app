@@ -1,0 +1,354 @@
+{
+ "id": "pageLikeGustar",
+ "title": "Dói-me, interessa-me",
+ "subtitle": "me duele, me interesa",
+ "intro": "Já conheces a palavra *gustar*: *me gusta la sopa* — gosto da sopa. Há várias outras palavras muito úteis que se usam exatamente da mesma maneira.",
+ "sections": [
+  {
+   "title": "Como *me gusta*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Em português dizemos «dói-me a cabeça»: a cabeça dói, e dói-me a mim. Em espanhol é igual, mas *me* fica antes do verbo: *me duele la cabeza*. O verbo concorda com aquilo que dói ou interessa, e não com a pessoa."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me duele la cabeza.",
+       "Dói-me a cabeça."
+      ],
+      [
+       "Me duelen los pies.",
+       "Doem-me os pés."
+      ],
+      [
+       "¿Te interesa este libro?",
+       "Este livro interessa-te?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Palavras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doler (duele, duelen)",
+       "doer"
+      ],
+      [
+       "interesar",
+       "interessar"
+      ],
+      [
+       "encantar",
+       "adorar, encantar"
+      ],
+      [
+       "importar",
+       "importar, ser importante"
+      ],
+      [
+       "parecer (parece, parecen)",
+       "parecer (parece, parecem)"
+      ],
+      [
+       "faltar",
+       "faltar"
+      ],
+      [
+       "quedar bien",
+       "ficar bem"
+      ],
+      [
+       "quedar grande, pequeño",
+       "ficar grande, pequeno"
+      ],
+      [
+       "la barriga",
+       "a barriga"
+      ],
+      [
+       "el deporte",
+       "o desporto"
+      ],
+      [
+       "la música",
+       "a música"
+      ],
+      [
+       "la película",
+       "o filme"
+      ],
+      [
+       "la idea",
+       "a ideia"
+      ],
+      [
+       "el dinero",
+       "o dinheiro"
+      ],
+      [
+       "el vestido",
+       "o vestido"
+      ],
+      [
+       "la camisa",
+       "a camisa"
+      ],
+      [
+       "los pantalones",
+       "as calças"
+      ],
+      [
+       "los zapatos",
+       "os sapatos"
+      ],
+      [
+       "el vino",
+       "o vinho"
+      ],
+      [
+       "aburrido, aburrida",
+       "aborrecido, aborrecida"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Como se forma?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "a quem?",
+      "uma coisa",
+      "várias coisas"
+     ],
+     "rows": [
+      [
+       "a mí",
+       "me",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ti",
+       "te",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a él / a ella",
+       "le",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a nosotros",
+       "nos",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a vosotros",
+       "os",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ellos / a ellas",
+       "les",
+       "duele",
+       "duelen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*me, te, le* … são obrigatórios, mas *a mí, a ti* … só se acrescentam quando se quer realçar ou comparar. Se se nomeia a pessoa, põe-se *a* antes dela, e *le* ou *les* normalmente mantém-se. *le* e *les* usam-se também no tratamento de cortesia: *¿Le duele la cabeza?* — Dói-lhe a cabeça?"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A Pablo le duele la pierna.",
+       "Dói a perna ao Pablo."
+      ],
+      [
+       "A los niños les encanta la música.",
+       "As crianças adoram música."
+      ],
+      [
+       "A mí me interesa el deporte, pero a ella no.",
+       "A mim interessa-me o desporto, mas a ela não."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* fica antes de *me, te, le*: *No me duele nada.* — Não me dói nada."
+    }
+   ]
+  },
+  {
+   "title": "Interessa, agrada, falta, parece",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me interesa*",
+       "interessa-me"
+      ],
+      [
+       "*me encanta*",
+       "adoro"
+      ],
+      [
+       "*me importa*",
+       "importa-me, é importante para mim"
+      ],
+      [
+       "*me parece*",
+       "parece-me"
+      ],
+      [
+       "*me falta*",
+       "falta-me"
+      ],
+      [
+       "*me da igual*",
+       "tanto me faz"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me encanta cantar.",
+       "Adoro cantar."
+      ],
+      [
+       "Nos falta dinero.",
+       "Falta-nos dinheiro."
+      ],
+      [
+       "La película me parece aburrida.",
+       "O filme parece-me aborrecido."
+      ],
+      [
+       "¿Vino o agua? — Me da igual.",
+       "Vinho ou água? — Tanto me faz."
+      ],
+      [
+       "Me parece que Ana está enferma.",
+       "Parece-me que a Ana está doente."
+      ],
+      [
+       "No me importa el dinero.",
+       "O dinheiro não me importa."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se a seguir vem um infinitivo, usa-se o singular: *me encanta cantar*. À palavra *encantar* não se junta *mucho*, porque já significa «gostar muito, adorar»."
+    }
+   ]
+  },
+  {
+   "title": "Fica bem, fica grande, fica pequeno",
+   "b": [
+    {
+     "t": "text",
+     "s": "Com roupa e sapatos diz-se *me queda, me quedan*, como em português «fica-me, ficam-me». O adjetivo concorda com a coisa."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Este vestido te queda muy bien.",
+       "Este vestido fica-te muito bem."
+      ],
+      [
+       "Los zapatos me quedan pequeños.",
+       "Os sapatos ficam-me pequenos."
+      ],
+      [
+       "La camisa le queda grande.",
+       "A camisa fica-lhe grande."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atenção",
+   "b": [
+    {
+     "t": "text",
+     "s": "Com estes verbos usa-se sempre a mesma série: *me, te, le, nos, os, les*. Por isso, «interessa-lhe» é *le interesa*, e não *lo interesa*. Em português, «gosto» e «adoro» têm a pessoa como sujeito; em espanhol diz-se *me gusta*, *me encanta*."
+    },
+    {
+     "t": "text",
+     "s": "Com partes do corpo usa-se o artigo: *me duele la cabeza*, e não *me duele mi cabeza*. *me* já mostra a quem dói."
+    },
+    {
+     "t": "text",
+     "s": "Nestas frases, «a mim também» é *a mí también*, e «a mim também não» é *a mí tampoco*."
+    }
+   ]
+  },
+  {
+   "title": "Traduz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dói-me a barriga.",
+       "Me duele la barriga."
+      ],
+      [
+       "Doem-te as mãos?",
+       "¿Te duelen las manos?"
+      ],
+      [
+       "Doem as costas ao avô.",
+       "Al abuelo le duele la espalda."
+      ],
+      [
+       "Esta cidade interessa-nos.",
+       "Nos interesa esta ciudad."
+      ],
+      [
+       "A María adora as flores.",
+       "A María le encantan las flores."
+      ],
+      [
+       "Parece-me uma boa ideia.",
+       "Me parece una buena idea."
+      ],
+      [
+       "Faltam-me dois livros.",
+       "Me faltan dos libros."
+      ],
+      [
+       "As calças ficam-me grandes.",
+       "Los pantalones me quedan grandes."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado depois da lição 19"
+}

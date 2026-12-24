@@ -1,0 +1,382 @@
+{
+ "id": "pageTransport",
+ "title": "Transportes e lugares",
+ "subtitle": "en coche, en casa de Ana, lejos de",
+ "intro": "Ir de carro, estar em casa da Ana, viver longe da cidade: muitas destas expressões são parecidas com as portuguesas, mas com os transportes a preposição é outra.",
+ "sections": [
+  {
+   "title": "Como, em casa de quem, a que distância",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Voy a la escuela en autobús.",
+       "Vou para a escola de autocarro."
+      ],
+      [
+       "Estoy en casa de Ana.",
+       "Estou em casa da Ana."
+      ],
+      [
+       "La escuela está lejos del río.",
+       "A escola fica longe do rio."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Palavras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el autobús",
+       "o autocarro"
+      ],
+      [
+       "el tren",
+       "o comboio"
+      ],
+      [
+       "el avión",
+       "o avião"
+      ],
+      [
+       "la bicicleta, la bici",
+       "a bicicleta"
+      ],
+      [
+       "el trabajo",
+       "o trabalho"
+      ],
+      [
+       "la estación",
+       "a estação"
+      ],
+      [
+       "el hotel",
+       "o hotel"
+      ],
+      [
+       "la tienda",
+       "a loja"
+      ],
+      [
+       "viajar",
+       "viajar"
+      ],
+      [
+       "dormir",
+       "dormir",
+       "*duermo*, *duerme*"
+      ],
+      [
+       "el médico",
+       "o médico"
+      ],
+      [
+       "mañana",
+       "amanhã"
+      ],
+      [
+       "mi",
+       "o meu, a minha"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Em que transporte? — *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en coche*",
+       "de carro"
+      ],
+      [
+       "*en autobús*",
+       "de autocarro"
+      ],
+      [
+       "*en tren*",
+       "de comboio"
+      ],
+      [
+       "*en avión*",
+       "de avião"
+      ],
+      [
+       "*en bici*",
+       "de bicicleta"
+      ],
+      [
+       "*a pie*",
+       "a pé"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "O meio de transporte diz-se normalmente com *en* e sem artigo, enquanto em português se usa «de»: *en tren* — de comboio. *ir* serve tanto para ir a pé como para ir num transporte."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis va al trabajo en bici.",
+       "O Luis vai para o trabalho de bicicleta."
+      ],
+      [
+       "Viajamos a España en avión.",
+       "Viajamos para Espanha de avião."
+      ],
+      [
+       "Los niños van a la escuela a pie.",
+       "As crianças vão para a escola a pé."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se se fala de um carro determinado, usa-se o artigo: *en el coche de Ana* — no carro da Ana."
+    },
+    {
+     "t": "text",
+     "s": "«Entrar» num transporte é *subir a*, «sair» é *bajar de*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Subimos al tren.",
+       "Entramos no comboio."
+      ],
+      [
+       "Bajo del autobús.",
+       "Saio do autocarro."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Em casa de alguém",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en casa* — *en casa de Ana*",
+       "em casa — em casa da Ana",
+       "onde?"
+      ],
+      [
+       "*a casa* — *a casa de Ana*",
+       "para casa — para casa da Ana",
+       "para onde?"
+      ],
+      [
+       "*de casa* — *de casa de Ana*",
+       "de casa — de casa da Ana",
+       "de onde?"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy comemos en casa de la abuela.",
+       "Hoje comemos em casa da avó."
+      ],
+      [
+       "Voy a casa de Luis.",
+       "Vou a casa do Luis."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ao médico vai-se sem a palavra *casa*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana voy al médico.",
+       "Amanhã vou ao médico."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Perto, longe, em frente",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cerca de*",
+       "perto de"
+      ],
+      [
+       "*lejos de*",
+       "longe de"
+      ],
+      [
+       "*enfrente de*",
+       "em frente de"
+      ],
+      [
+       "*dentro de*",
+       "dentro de"
+      ],
+      [
+       "*fuera de*",
+       "fora de"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Vivo cerca de la estación.",
+       "Vivo perto da estação."
+      ],
+      [
+       "La tienda está enfrente del hotel.",
+       "A loja fica em frente do hotel."
+      ],
+      [
+       "El perro duerme fuera de la casa.",
+       "O cão dorme fora da casa."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se não se nomeia o lugar, *de* não é preciso: *Vivo cerca.* — Vivo perto."
+    }
+   ]
+  },
+  {
+   "title": "*aquí*, *ahí*, *allí*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*aquí*",
+       "aqui",
+       "perto de mim"
+      ],
+      [
+       "*ahí*",
+       "aí",
+       "perto de ti ou não muito longe"
+      ],
+      [
+       "*allí*",
+       "ali",
+       "mais longe de nós os dois"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aquí está mi mochila.",
+       "Aqui está a minha mochila."
+      ],
+      [
+       "¿Qué tienes ahí?",
+       "O que tens aí?"
+      ],
+      [
+       "Allí, en la montaña, hay un molino.",
+       "Ali, na montanha, há um moinho."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "O mesmo acontece com *este*, *ese*, *aquel* (lição 9), e em português com «aqui, aí, ali». Na conversa, o limite entre *ahí* e *allí* não é rígido."
+    }
+   ]
+  },
+  {
+   "title": "Atenção",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*a pie* — *de pie*",
+       "a pé — de pé"
+      ],
+      [
+       "*ahí* — *hay*",
+       "aí — há"
+      ],
+      [
+       "*a casa* — *a la casa*",
+       "para casa — para a casa (determinada)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Traduz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vamos para a cidade de comboio.",
+       "Vamos a la ciudad en tren."
+      ],
+      [
+       "Vamos para casa a pé.",
+       "Vamos a casa a pie."
+      ],
+      [
+       "Hoje vou a casa da avó.",
+       "Hoy voy a casa de la abuela."
+      ],
+      [
+       "As crianças brincam em casa do Pablo.",
+       "Los niños juegan en casa de Pablo."
+      ],
+      [
+       "A Ana vive longe da cidade.",
+       "Ana vive lejos de la ciudad."
+      ],
+      [
+       "A escola fica perto da floresta.",
+       "La escuela está cerca del bosque."
+      ],
+      [
+       "Ele entra no autocarro.",
+       "Sube al autobús."
+      ],
+      [
+       "O hotel fica em frente da estação.",
+       "El hotel está enfrente de la estación."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado depois da lição 21"
+}

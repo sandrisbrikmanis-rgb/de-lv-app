@@ -1,0 +1,363 @@
+{
+ "id": "pageConnectors",
+ "title": "Conjunções",
+ "subtitle": "por eso, como, aunque, sino",
+ "intro": "As conjunções ligam palavras e frases. Já conheces *y*, *o*, *pero* e *porque*. Aqui tens mais algumas que se usam muito.",
+ "sections": [
+  {
+   "title": "Breve resumo",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por eso*",
+       "por isso"
+      ],
+      [
+       "*como*",
+       "como (causa)",
+       "no início da frase"
+      ],
+      [
+       "*aunque*",
+       "embora"
+      ],
+      [
+       "*en cambio*",
+       "em contrapartida, pelo contrário"
+      ],
+      [
+       "*ni… ni*",
+       "nem… nem"
+      ],
+      [
+       "*no…, sino*",
+       "não…, mas sim"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Estoy enfermo, por eso no trabajo.",
+       "Estou doente, por isso não trabalho."
+      ],
+      [
+       "Aunque estoy enfermo, trabajo.",
+       "Embora esteja doente, trabalho."
+      ],
+      [
+       "No tengo ni perro ni gato.",
+       "Não tenho nem cão nem gato."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Palavras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hace frío",
+       "está frio"
+      ],
+      [
+       "el tiempo",
+       "o tempo"
+      ],
+      [
+       "el dinero",
+       "o dinheiro"
+      ],
+      [
+       "caro",
+       "caro"
+      ],
+      [
+       "barato",
+       "barato"
+      ],
+      [
+       "nuevo",
+       "novo"
+      ],
+      [
+       "cansado",
+       "cansado"
+      ],
+      [
+       "la bici",
+       "a bicicleta"
+      ],
+      [
+       "ir en bici",
+       "ir de bicicleta"
+      ],
+      [
+       "el té",
+       "o chá"
+      ],
+      [
+       "el café",
+       "o café"
+      ],
+      [
+       "beber",
+       "beber"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Causa: *por eso* e *como*",
+   "b": [
+    {
+     "t": "text",
+     "s": "A mesma ideia pode dizer-se de três maneiras. Depois de *por eso* vem a consequência; depois de *como* e *porque* vem a causa."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace frío, por eso cierro la ventana.",
+       "Está frio, por isso fecho a janela."
+      ],
+      [
+       "Como hace frío, cierro la ventana.",
+       "Como está frio, fecho a janela."
+      ],
+      [
+       "Cierro la ventana porque hace frío.",
+       "Fecho a janela porque está frio."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se *como* indica a causa, esta diz-se primeiro. Se a causa fica no fim da frase, usa-se *porque*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Como no tengo coche, voy en bici.",
+       "Como não tenho carro, vou de bicicleta."
+      ],
+      [
+       "Ana quiere avanzar, por eso estudia mucho.",
+       "A Ana quer avançar, por isso estuda muito."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*como* sem acento gráfico também serve para comparar: *tan alto como yo* — tão alto como eu. Na pergunta escreve-se o acento: *¿Cómo estás?* — Como estás?"
+    }
+   ]
+  },
+  {
+   "title": "Contraste: *aunque* e *en cambio*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Depois de *aunque* usa-se aqui o presente normal, porque se fala de algo que é mesmo assim. Em português, «embora» pede o conjuntivo: «embora esteja», mas *aunque estoy*. A parte com *aunque* pode ficar no início ou no fim da frase."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque la casa es pequeña, nos gusta mucho.",
+       "Embora a casa seja pequena, gostamos muito dela."
+      ],
+      [
+       "Luis juega en el patio aunque hace frío.",
+       "O Luis brinca no pátio, embora esteja frio."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*aunque* também pode significar «mesmo que», e então o verbo tem muitas vezes outra forma. Sobre isso há a página «Dúvida, desejo, sentimentos»."
+    },
+    {
+     "t": "text",
+     "s": "*en cambio* mostra um contraste entre duas pessoas ou duas coisas. Separa-se com vírgulas e fica muitas vezes depois daquilo que se compara."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano es alto; yo, en cambio, soy bajo.",
+       "O meu irmão é alto; eu, pelo contrário, sou baixo."
+      ],
+      [
+       "El coche es caro; la bici, en cambio, es barata.",
+       "O carro é caro; a bicicleta, pelo contrário, é barata."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ni… ni* — nem… nem",
+   "b": [
+    {
+     "t": "text",
+     "s": "Se *ni… ni* fica depois do verbo, é preciso *no* antes do verbo. Se a frase começa com *ni*, não se usa *no*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo ni tiempo ni dinero.",
+       "Não tenho nem tempo nem dinheiro."
+      ],
+      [
+       "Hoy no quiero ni leer ni escribir.",
+       "Hoje não quero nem ler nem escrever."
+      ],
+      [
+       "Ni Ana ni Pablo tienen coche.",
+       "Nem a Ana nem o Pablo têm carro."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sino* ou *pero*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Em português, ambos se podem traduzir por «mas». *sino* usa-se depois de uma negação, quando a segunda parte corrige a primeira: não isto, mas sim aquilo. *pero* não corrige nada, só acrescenta alguma coisa."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lápiz no es rojo, sino azul.",
+       "O lápis não é vermelho, mas sim azul."
+      ],
+      [
+       "No es mi hermana, sino mi prima.",
+       "Não é a minha irmã, mas sim a minha prima."
+      ],
+      [
+       "El lápiz no es nuevo, pero escribe bien.",
+       "O lápis não é novo, mas escreve bem."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se a parte que corrige tem outro verbo conjugado, diz-se *sino que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo no lee, sino que dibuja.",
+       "O Pablo não está a ler, mas sim a desenhar."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*y* → *e*, *o* → *u*",
+   "b": [
+    {
+     "t": "text",
+     "s": "É difícil pronunciar dois sons iguais seguidos. Por isso, *y* passa a *e* se a palavra seguinte começa com o som i (*i-* ou *hi-*), e *o* passa a *u* se começa com o som o (*o-* ou *ho-*)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "padre *e* hijo",
+       "pai e filho"
+      ],
+      [
+       "Ana *e* Inés",
+       "a Ana e a Inés"
+      ],
+      [
+       "siete *u* ocho",
+       "sete ou oito"
+      ],
+      [
+       "mujer *u* hombre",
+       "mulher ou homem"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo e Inés cantan juntos.",
+       "O Pablo e a Inés cantam juntos."
+      ],
+      [
+       "El niño tiene siete u ocho años.",
+       "O rapaz tem sete ou oito anos."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Antes de *hie-* mantém-se *y*, porque aí o i forma ditongo com o e, como em *hielo*: *agua y hielo* — água e gelo."
+    }
+   ]
+  },
+  {
+   "title": "Traduz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Não tenho tempo, por isso não jogo.",
+       "No tengo tiempo, por eso no juego."
+      ],
+      [
+       "Como estou cansado, fico em casa.",
+       "Como estoy cansado, me quedo en casa."
+      ],
+      [
+       "Embora a sopa esteja boa, a criança não a come.",
+       "Aunque la sopa está buena, el niño no la come."
+      ],
+      [
+       "Não bebo nem chá nem café.",
+       "No bebo ni té ni café."
+      ],
+      [
+       "Não é um cão, mas sim um lobo.",
+       "No es un perro, sino un lobo."
+      ],
+      [
+       "A Ana estuda muito; o Luis, pelo contrário, é preguiçoso.",
+       "Ana estudia mucho; Luis, en cambio, es perezoso."
+      ],
+      [
+       "A María e a Isabel trabalham no jardim.",
+       "María e Isabel trabajan en el jardín."
+      ],
+      [
+       "A casa não é grande, mas é luminosa.",
+       "La casa no es grande, pero es luminosa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado depois da lição 21"
+}

@@ -1,0 +1,333 @@
+{
+ "id": "pageNow",
+ "title": "O que está a acontecer agora mesmo",
+ "subtitle": "estoy cantando",
+ "intro": "Em português distinguimos «canto» (em geral) e «estou a cantar» (agora mesmo). O espanhol também tem uma forma especial para o que acontece neste momento.",
+ "sections": [
+  {
+   "title": "*estoy cantando* — estou a cantar",
+   "b": [
+    {
+     "t": "text",
+     "s": "*estar* + forma em *-ndo* mostra que a ação está a decorrer: já começou e ainda não acabou."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué estás haciendo?",
+       "O que estás a fazer?"
+      ],
+      [
+       "Estoy escribiendo una carta.",
+       "Estou a escrever uma carta."
+      ],
+      [
+       "Los niños están jugando en el jardín.",
+       "As crianças estão a brincar no jardim."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Palavras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ahora",
+       "agora"
+      ],
+      [
+       "ahora mismo",
+       "agora mesmo"
+      ],
+      [
+       "todavía",
+       "ainda"
+      ],
+      [
+       "el bebé",
+       "o bebé"
+      ],
+      [
+       "las gafas",
+       "os óculos"
+      ],
+      [
+       "la cena",
+       "o jantar"
+      ],
+      [
+       "dormir",
+       "dormir"
+      ],
+      [
+       "llorar",
+       "chorar"
+      ],
+      [
+       "llover",
+       "chover"
+      ],
+      [
+       "cocinar",
+       "cozinhar"
+      ],
+      [
+       "buscar",
+       "procurar"
+      ],
+      [
+       "esperar",
+       "esperar"
+      ],
+      [
+       "mis",
+       "os meus, as minhas"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Como se forma?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Usa *estar* no presente e acrescenta a segunda palavra: *-ar* → *-ando*, *-er* e *-ir* → *-iendo*. A segunda palavra não muda, nem com a pessoa nem com o género. Em português europeu dizemos normalmente «a cantar»; em espanhol não se usa *a*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*estar*",
+      "*cantar*",
+      "*comer*",
+      "*escribir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estoy",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "tú",
+       "estás",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "él / ella",
+       "está",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "nosotros",
+       "estamos",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "vosotros",
+       "estáis",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "ellos / ellas",
+       "están",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Em algumas palavras muda a vogal: e → i, o → u. Depois de uma vogal, em vez de *-iendo* escreve-se *-yendo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dormir → *durmiendo*",
+       "a dormir"
+      ],
+      [
+       "decir → *diciendo*",
+       "a dizer"
+      ],
+      [
+       "venir → *viniendo*",
+       "a vir"
+      ],
+      [
+       "seguir → *siguiendo*",
+       "a seguir"
+      ],
+      [
+       "leer → *leyendo*",
+       "a ler"
+      ],
+      [
+       "oír → *oyendo*",
+       "a ouvir"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé está durmiendo.",
+       "O bebé está a dormir."
+      ],
+      [
+       "¿Qué estás leyendo?",
+       "O que estás a ler?"
+      ],
+      [
+       "Está lloviendo.",
+       "Está a chover."
+      ],
+      [
+       "Ana no está trabajando ahora.",
+       "A Ana não está a trabalhar agora."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* fica antes de *estar*. As palavras *me, te, lo, se* põem-se antes de *estar* ou juntam-se no fim; nesse caso escreve-se o acento gráfico: *Lo estoy buscando* ou *Estoy buscándolo* — estou a procurá-lo."
+    }
+   ]
+  },
+  {
+   "title": "*canta* ou *está cantando*?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis trabaja en una escuela.",
+       "O Luis trabalha numa escola. (em geral, é o trabalho dele)"
+      ],
+      [
+       "Luis está trabajando.",
+       "O Luis está a trabalhar. (agora mesmo)"
+      ],
+      [
+       "Elena canta muy bien.",
+       "A Elena canta muito bem. (em geral)"
+      ],
+      [
+       "Elena está cantando en la cocina.",
+       "A Elena está a cantar na cozinha. (agora mesmo)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "O presente simples também pode referir-se a este momento: *¿Qué haces?* — O que fazes? A forma em *-ndo* realça este momento."
+    }
+   ]
+  },
+  {
+   "title": "Continuar a fazer: *seguir* + *-ndo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Já conheces *seguir* no sentido de «ir atrás de». Com *-ndo* significa «continuar a fazer». *continuar* usa-se da mesma maneira."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño sigue llorando.",
+       "A criança continua a chorar."
+      ],
+      [
+       "Sigo viviendo en Riga.",
+       "Continuo a viver em Riga."
+      ],
+      [
+       "El bebé todavía está durmiendo.",
+       "O bebé ainda está a dormir."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atenção",
+   "b": [
+    {
+     "t": "text",
+     "s": "«Estar sentado» e «estar de pé» não se dizem com *-ndo*: *está sentado* — ele está sentado, *está de pie* — ele está de pé."
+    },
+    {
+     "t": "text",
+     "s": "Com *ser, estar, tener, querer* e *poder*, aquilo que acontece agora diz-se normalmente no presente simples: *Ahora tengo tiempo.* — Agora tenho tempo. O mesmo acontece com *ir* e *venir*: *¿Adónde vas?* — Para onde vais?"
+    },
+    {
+     "t": "text",
+     "s": "Esta forma não se usa para planos futuros, embora em inglês se faça isso. «Amanhã trabalho» é *Mañana trabajo*."
+    }
+   ]
+  },
+  {
+   "title": "Traduz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "O avô está a dormir agora mesmo.",
+       "El abuelo está durmiendo ahora mismo."
+      ],
+      [
+       "Estamos a cozinhar o jantar.",
+       "Estamos cocinando la cena."
+      ],
+      [
+       "Com quem estás a falar?",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "A María está a ler um livro.",
+       "María está leyendo un libro."
+      ],
+      [
+       "Estou a procurar os meus óculos.",
+       "Estoy buscando mis gafas."
+      ],
+      [
+       "Continua a chover. (com *seguir*)",
+       "Sigue lloviendo."
+      ],
+      [
+       "Eles estão sentados no jardim.",
+       "Están sentados en el jardín."
+      ],
+      [
+       "Estou à tua espera.",
+       "Te estoy esperando."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado depois da lição 19"
+}

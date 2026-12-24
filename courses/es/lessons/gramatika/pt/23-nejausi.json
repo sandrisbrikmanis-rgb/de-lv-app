@@ -1,0 +1,299 @@
+{
+ "id": "pageAccident",
+ "title": "Sem querer: esqueci-me, caiu-me",
+ "subtitle": "se me ha olvidado, se me cayó",
+ "intro": "Quando alguma coisa acontece sem querer, em português dizemos «caiu-me o copo». Em espanhol a ideia é muito parecida, mas acrescenta-se *se* e usa-se com mais verbos.",
+ "sections": [
+  {
+   "title": "«Caiu-me», e não «deixei cair»",
+   "b": [
+    {
+     "t": "text",
+     "s": "Diz-se *se*, depois *me, te, le* … (a mim, a ti, a ele) e o verbo. Assim mostra-se que alguma coisa aconteceu por acaso, e não que alguém a quis."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha caído el vaso.",
+       "Caiu-me o copo."
+      ],
+      [
+       "Se me ha olvidado la llave.",
+       "Esqueci-me da chave."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Palavras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "caerse → *caído*",
+       "cair"
+      ],
+      [
+       "olvidarse",
+       "esquecer-se"
+      ],
+      [
+       "romperse → *roto*",
+       "partir-se"
+      ],
+      [
+       "quemarse",
+       "queimar-se"
+      ],
+      [
+       "acabarse",
+       "acabar-se"
+      ],
+      [
+       "ocurrirse",
+       "ocorrer, vir à cabeça"
+      ],
+      [
+       "ayer",
+       "ontem"
+      ],
+      [
+       "las gafas",
+       "os óculos"
+      ],
+      [
+       "el móvil",
+       "o telemóvel"
+      ],
+      [
+       "el café",
+       "o café"
+      ],
+      [
+       "la idea",
+       "a ideia"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Como se forma",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me ha caído*",
+       "caiu-me"
+      ],
+      [
+       "*se te ha caído*",
+       "caiu-te"
+      ],
+      [
+       "*se le ha caído*",
+       "caiu-lhe (a ele, a ela)",
+       "também «ao senhor, à senhora», se dizes *usted*"
+      ],
+      [
+       "*se nos ha caído*",
+       "caiu-nos"
+      ],
+      [
+       "*se os ha caído*",
+       "caiu-vos"
+      ],
+      [
+       "*se les ha caído*",
+       "caiu-lhes (a eles, a elas)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*se* não muda; mudam *me, te, le* … A negação *no* põe-se mesmo no início: *No se me ha olvidado.* — Não me esqueci disso."
+    },
+    {
+     "t": "text",
+     "s": "O verbo concorda com a coisa, e não com a pessoa. Uma coisa — *ha*, várias — *han*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha roto el plato.",
+       "Partiu-se-me o prato."
+      ],
+      [
+       "Se me han roto los platos.",
+       "Partiram-se-me os pratos."
+      ],
+      [
+       "Se te ha olvidado el gorro.",
+       "Esqueceste-te do gorro."
+      ],
+      [
+       "¿Se os han olvidado las llaves?",
+       "Vocês esqueceram-se das chaves?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se se nomeia a pessoa, põe-se *a* antes dela, e *le* ou *les* mantém-se:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A María se le ha caído la cuchara.",
+       "Caiu a colher à María."
+      ],
+      [
+       "A los niños se les ha roto el trineo.",
+       "Partiu-se o trenó às crianças."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ontem: *se me cayó*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Para o que aconteceu ontem ou antes, usa-se a forma do passado *canté* (página «Passado»):"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me cayó* — *se me cayeron*",
+       "caiu-me — caíram-me (ontem)",
+       "uma coisa — várias"
+      ],
+      [
+       "*se me olvidó* — *se me olvidaron*",
+       "esqueci-me (ontem)"
+      ],
+      [
+       "*se me rompió* — *se me rompieron*",
+       "partiu-se-me — partiram-se-me (ontem)"
+      ],
+      [
+       "*se me quemó* — *se me quemaron*",
+       "queimou-se-me — queimaram-se-me (ontem)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer se me cayeron las gafas al agua.",
+       "Ontem caíram-me os óculos à água."
+      ],
+      [
+       "El lunes se le olvidó el cuaderno.",
+       "Na segunda-feira, ele esqueceu-se do caderno."
+      ],
+      [
+       "Ayer se nos quemó la sopa.",
+       "Ontem queimou-se-nos a sopa."
+      ],
+      [
+       "A la abuela se le rompió el espejo.",
+       "Partiu-se o espelho à avó."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mais três expressões frequentes",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha acabado el café.",
+       "Acabou-se-me o café."
+      ],
+      [
+       "Se me ha ocurrido una idea.",
+       "Ocorreu-me uma ideia."
+      ],
+      [
+       "Se me olvidó llamar a Ana.",
+       "Esqueci-me de telefonar à Ana."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Na última frase, depois de *se me olvidó* vem um infinitivo: esqueci-me de fazer alguma coisa. Em espanhol não se põe *de*."
+    }
+   ]
+  },
+  {
+   "title": "Atenção",
+   "b": [
+    {
+     "t": "text",
+     "s": "A ordem é *se me*, e não *me se*."
+    },
+    {
+     "t": "text",
+     "s": "*He roto el plato.* significa «parti o prato»: fui eu que o fiz. *Se me ha roto el plato.* significa «partiu-se-me o prato»: foi sem querer."
+    }
+   ]
+  },
+  {
+   "title": "Traduz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Partiu-se-me o copo. (agora mesmo)",
+       "Se me ha roto el vaso."
+      ],
+      [
+       "Hoje esqueci-me do caderno. (sem querer)",
+       "Hoy se me ha olvidado el cuaderno."
+      ],
+      [
+       "Ontem caiu-lhe o telemóvel. (a ela)",
+       "Ayer se le cayó el móvil."
+      ],
+      [
+       "Esqueceste-te da chave? (hoje, sem querer)",
+       "¿Se te ha olvidado la llave?"
+      ],
+      [
+       "Acabou-se-nos o leite. (agora mesmo)",
+       "Se nos ha acabado la leche."
+      ],
+      [
+       "Ontem partiram-se os óculos ao Luis.",
+       "Ayer a Luis se le rompieron las gafas."
+      ],
+      [
+       "Caíram-me os pratos. (agora mesmo)",
+       "Se me han caído los platos."
+      ],
+      [
+       "Ontem queimou-se-me o pão.",
+       "Ayer se me quemó el pan."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado depois da página «Passado»"
+}

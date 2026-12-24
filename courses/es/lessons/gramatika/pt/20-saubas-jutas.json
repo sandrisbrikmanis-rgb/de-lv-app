@@ -1,0 +1,385 @@
+{
+ "id": "pageDoubt",
+ "title": "Dúvida, desejo, sentimentos, «mesmo que»",
+ "subtitle": "dudo que venga, ojalá venga, aunque llueva",
+ "intro": "Quando duvidas, desejas alguma coisa ou dizes como te sentes, em espanhol o verbo muda muitas vezes de forma.",
+ "sections": [
+  {
+   "title": "É um facto ou não?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Se dizes alguma coisa como um facto, usas a forma normal: *viene*. Se duvidas, desejas ou dizes como te sentes em relação a isso, usas o conjuntivo (*subjuntivo*): *venga*. Como se forma, ensina a página «Quero que tu…»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que Pablo viene hoy.",
+       "Creio que o Pablo vem hoje."
+      ],
+      [
+       "No creo que Pablo venga hoy.",
+       "Não creio que o Pablo venha hoje."
+      ],
+      [
+       "Siento que Pablo no venga hoy.",
+       "Tenho pena de que o Pablo não venha hoje."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*venga* pode referir-se tanto ao presente como ao futuro, tal como «venha» em português: *No creo que venga mañana.* — Não creio que venha amanhã."
+    }
+   ]
+  },
+  {
+   "title": "Palavras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dudar",
+       "duvidar"
+      ],
+      [
+       "creer",
+       "crer, achar, acreditar"
+      ],
+      [
+       "sentir → *siento*",
+       "sentir; lamentar"
+      ],
+      [
+       "alegrarse de",
+       "alegrar-se com, ficar contente por"
+      ],
+      [
+       "tener miedo de",
+       "ter medo de"
+      ],
+      [
+       "seguro, segura",
+       "seguro, segura; certo, certa (que tem a certeza)"
+      ],
+      [
+       "es verdad",
+       "é verdade"
+      ],
+      [
+       "posible",
+       "possível"
+      ],
+      [
+       "quizás, tal vez",
+       "talvez"
+      ],
+      [
+       "a lo mejor",
+       "se calhar"
+      ],
+      [
+       "ojalá",
+       "oxalá"
+      ],
+      [
+       "aunque",
+       "embora; mesmo que"
+      ],
+      [
+       "llover → *llueve*, *llueva*",
+       "chover"
+      ],
+      [
+       "hace buen tiempo",
+       "está bom tempo"
+      ],
+      [
+       "mañana",
+       "amanhã"
+      ],
+      [
+       "la tienda",
+       "a loja"
+      ],
+      [
+       "cansado, cansada",
+       "cansado, cansada"
+      ],
+      [
+       "siempre",
+       "sempre"
+      ],
+      [
+       "abierto, abierta",
+       "aberto, aberta"
+      ],
+      [
+       "su",
+       "o seu, a sua (dele, dela)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dúvida: *dudo que*, *no creo que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dudo que*",
+       "duvido que"
+      ],
+      [
+       "*no creo que*",
+       "não creio que"
+      ],
+      [
+       "*es posible que*",
+       "é possível que"
+      ],
+      [
+       "*no es verdad que*",
+       "não é verdade que"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Dudo que la tienda esté abierta.",
+       "Duvido que a loja esteja aberta."
+      ],
+      [
+       "No creo que llueva mañana.",
+       "Não creio que chova amanhã."
+      ],
+      [
+       "Es posible que el abuelo esté enfermo.",
+       "É possível que o avô esteja doente."
+      ],
+      [
+       "No es verdad que Ana viva en Sevilla.",
+       "Não é verdade que a Ana viva em Sevilha."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se tens a certeza, mantém-se a forma normal. É o que acontece depois de *creo que*, *es verdad que*, *estoy seguro de que*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que el abuelo está enfermo.",
+       "Creio que o avô está doente."
+      ],
+      [
+       "Estoy seguro de que Ana vive en Madrid.",
+       "Tenho a certeza de que a Ana vive em Madrid. (uma mulher diz *segura*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Depois de *quizás* e *tal vez* servem as duas formas; com o conjuntivo soa um pouco menos seguro. Em português, «talvez» antes do verbo pede sempre o conjuntivo. Depois de *a lo mejor* usa-se a forma normal, como depois de «se calhar»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quizás venga Elena.",
+       "Talvez a Elena venha."
+      ],
+      [
+       "A lo mejor viene Elena.",
+       "Se calhar a Elena vem."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Desejo: *ojalá*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*ojalá* significa «oxalá». A seguir usa-se o conjuntivo. A palavra *que* pode pôr-se ou omitir-se: *ojalá venga* e *ojalá que venga* significam o mesmo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga buen tiempo mañana!",
+       "Oxalá esteja bom tempo amanhã!"
+      ],
+      [
+       "¡Ojalá encuentres la llave!",
+       "Oxalá encontres a chave!"
+      ],
+      [
+       "Ojalá la abuela esté mejor.",
+       "Oxalá a avó esteja melhor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sentimentos: *siento que*, *me alegro de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Aqui o conjuntivo usa-se também para o que acontece mesmo. O mais importante não é o facto em si, mas como te sentes em relação a ele."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siento que*",
+       "lamento que, tenho pena de que"
+      ],
+      [
+       "*me alegro de que*",
+       "fico contente por, alegra-me que"
+      ],
+      [
+       "*me gusta que*",
+       "gosto que"
+      ],
+      [
+       "*tengo miedo de que*",
+       "tenho medo de que"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Siento que estés enfermo.",
+       "Lamento que estejas doente."
+      ],
+      [
+       "Me alegro de que estéis aquí.",
+       "Alegra-me que vocês estejam aqui."
+      ],
+      [
+       "Me gusta que me escribas cartas.",
+       "Gosto que me escrevas cartas."
+      ],
+      [
+       "Tengo miedo de que el perro salga a la calle.",
+       "Tenho medo de que o cão saia para a rua."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se as duas partes se referem à mesma pessoa, basta normalmente o infinitivo sem *que*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me alegro de estar aquí.",
+       "Fico contente por estar aqui."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*aunque*: «embora» e «mesmo que»",
+   "b": [
+    {
+     "t": "text",
+     "s": "Com a forma normal, *aunque* significa «embora»: é um facto. Com o conjuntivo significa normalmente «mesmo que»: não sabemos se é ou será assim. Em português, tanto «embora» como «mesmo que» pedem o conjuntivo; em espanhol é a forma do verbo que mostra a diferença."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque llueve, voy a la playa.",
+       "Embora esteja a chover, vou à praia."
+      ],
+      [
+       "Aunque mañana llueva, voy a la playa.",
+       "Mesmo que chova amanhã, vou à praia."
+      ],
+      [
+       "Aunque está cansado, Luis trabaja.",
+       "Embora esteja cansado, o Luis trabalha."
+      ],
+      [
+       "Aunque esté cansado, Luis siempre ayuda a su madre.",
+       "Mesmo que esteja cansado, o Luis ajuda sempre a mãe."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atenção",
+   "b": [
+    {
+     "t": "text",
+     "s": "Depois de «creio que» e «não creio que», a forma muda em espanhol tal como em português: *creo que viene* (creio que vem), mas *no creo que venga* (não creio que venha)."
+    },
+    {
+     "t": "text",
+     "s": "*siento que* também pode significar «sinto que». Nesse caso usa-se a forma normal: *Siento que estás cansado.* — Sinto que estás cansado. Com *estés* seria «lamento que estejas cansado»."
+    }
+   ]
+  },
+  {
+   "title": "Traduz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Duvido que o Pablo esteja em casa.",
+       "Dudo que Pablo esté en casa."
+      ],
+      [
+       "Não creio que seja verdade.",
+       "No creo que sea verdad."
+      ],
+      [
+       "Creio que é verdade.",
+       "Creo que es verdad."
+      ],
+      [
+       "Oxalá não chova amanhã!",
+       "¡Ojalá no llueva mañana!"
+      ],
+      [
+       "Lamento que não possas vir.",
+       "Siento que no puedas venir."
+      ],
+      [
+       "Alegra-me que estejas bem.",
+       "Me alegro de que estés bien."
+      ],
+      [
+       "É possível que a María trabalhe hoje.",
+       "Es posible que María trabaje hoy."
+      ],
+      [
+       "Mesmo que chova, vamos à floresta.",
+       "Aunque llueva, vamos al bosque."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado depois da página «Quero que tu…»"
+}

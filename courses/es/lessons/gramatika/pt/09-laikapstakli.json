@@ -1,0 +1,389 @@
+{
+ "id": "pageWeather",
+ "title": "O tempo, a fome",
+ "subtitle": "hace frío, llueve, tengo hambre",
+ "intro": "Em português dizemos «está frio» ou «faz frio», e «tenho fome». Em espanhol, para o tempo usa-se *hace* (faz), e não «está»; para a fome usa-se *tengo*, tal como em português.",
+ "sections": [
+  {
+   "title": "Três maneiras de o dizer",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "está frio",
+       "*hace* + substantivo: como está o tempo"
+      ],
+      [
+       "*llueve*",
+       "chove",
+       "basta uma palavra"
+      ],
+      [
+       "*tengo hambre*",
+       "tenho fome",
+       "*tener* + substantivo: como a pessoa se sente"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy hace frío.",
+       "Hoje está frio."
+      ],
+      [
+       "Llueve mucho.",
+       "Chove muito."
+      ],
+      [
+       "Tengo hambre.",
+       "Tenho fome."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Palavras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el frío",
+       "o frio"
+      ],
+      [
+       "el calor",
+       "o calor"
+      ],
+      [
+       "el sol",
+       "o sol"
+      ],
+      [
+       "el viento",
+       "o vento"
+      ],
+      [
+       "el tiempo",
+       "o tempo"
+      ],
+      [
+       "la niebla",
+       "o nevoeiro"
+      ],
+      [
+       "llover",
+       "chover",
+       "*llueve* — chove"
+      ],
+      [
+       "nevar",
+       "nevar",
+       "*nieva* — neva"
+      ],
+      [
+       "el invierno",
+       "o inverno"
+      ],
+      [
+       "la nube",
+       "a nuvem"
+      ],
+      [
+       "el hambre",
+       "a fome (feminino)"
+      ],
+      [
+       "la sed",
+       "a sede"
+      ],
+      [
+       "el sueño",
+       "o sono"
+      ],
+      [
+       "el miedo",
+       "o medo"
+      ],
+      [
+       "la prisa",
+       "a pressa"
+      ],
+      [
+       "la razón",
+       "a razão"
+      ],
+      [
+       "frío, fría",
+       "frio, fria"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hace* — como está o tempo",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "está frio"
+      ],
+      [
+       "*hace calor*",
+       "está calor"
+      ],
+      [
+       "*hace sol*",
+       "está sol"
+      ],
+      [
+       "*hace viento*",
+       "está vento"
+      ],
+      [
+       "*hace buen tiempo*",
+       "está bom tempo"
+      ],
+      [
+       "*hace mal tiempo*",
+       "está mau tempo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Aqui a forma *hace* não muda. Antes de *tiempo*, *bueno* e *malo* perdem o -o: *buen tiempo*, *mal tiempo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué tiempo hace?",
+       "Como está o tempo?"
+      ],
+      [
+       "En verano hace mucho calor.",
+       "No verão está muito calor."
+      ],
+      [
+       "Hoy hace sol, pero también hace viento.",
+       "Hoje está sol, mas também está vento."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*llueve*, *nieva*, *hay niebla*",
+   "b": [
+    {
+     "t": "text",
+     "s": "«Chover» é *llover*, «nevar» é *nevar*. Para o tempo usa-se só uma forma: *llueve* (chove), *nieva* (neva). Para o nevoeiro e as nuvens diz-se *hay*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llueve y los niños están en casa.",
+       "Chove e as crianças estão em casa."
+      ],
+      [
+       "En enero nieva mucho.",
+       "Em janeiro neva muito."
+      ],
+      [
+       "Hay niebla en el bosque.",
+       "Há nevoeiro na floresta."
+      ],
+      [
+       "Hoy hay muchas nubes.",
+       "Hoje há muitas nuvens."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*tengo hambre* — tenho fome",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*tener hambre*",
+       "ter fome"
+      ],
+      [
+       "*tener sed*",
+       "ter sede"
+      ],
+      [
+       "*tener sueño*",
+       "ter sono"
+      ],
+      [
+       "*tener frío*",
+       "ter frio"
+      ],
+      [
+       "*tener calor*",
+       "ter calor"
+      ],
+      [
+       "*tener miedo*",
+       "ter medo"
+      ],
+      [
+       "*tener prisa*",
+       "ter pressa"
+      ],
+      [
+       "*tener razón*",
+       "ter razão"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Só se conjuga *tener*: *tengo, tienes, tiene* … A palavra que vem a seguir não muda: um homem, uma mulher ou várias pessoas dizem o mesmo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños tienen hambre.",
+       "As crianças têm fome."
+      ],
+      [
+       "¿Tienes sed?",
+       "Tens sede?"
+      ],
+      [
+       "María tiene frío.",
+       "A María tem frio."
+      ],
+      [
+       "Tenemos prisa.",
+       "Temos pressa."
+      ],
+      [
+       "Elena tiene razón.",
+       "A Elena tem razão."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Aqui «muito» é *mucho* ou *mucha*, e não *muy*, porque *frío*, *hambre*, *sed* são substantivos."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mucho*",
+       "*frío, calor, sol, viento, sueño, miedo*"
+      ],
+      [
+       "*mucha*",
+       "*hambre, sed, prisa, razón*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo mucho sueño.",
+       "Tenho muito sono."
+      ],
+      [
+       "Pablo tiene mucha sed.",
+       "O Pablo tem muita sede."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atenção",
+   "b": [
+    {
+     "t": "text",
+     "s": "Em espanhol há três construções com «frio». Repara em quem tem frio ou no que está frio:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En la montaña hace frío.",
+       "Na montanha está frio. (o tempo)"
+      ],
+      [
+       "Tengo frío.",
+       "Tenho frio. (a pessoa sente frio)"
+      ],
+      [
+       "La sopa está fría.",
+       "A sopa está fria. (uma coisa)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Soy frío* não significa «tenho frio»: diz-se de uma pessoa que é fria com os outros."
+    }
+   ]
+  },
+  {
+   "title": "Traduz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hoje está calor.",
+       "Hoy hace calor."
+      ],
+      [
+       "No inverno está muito frio.",
+       "En invierno hace mucho frío."
+      ],
+      [
+       "Chove e está vento.",
+       "Llueve y hace viento."
+      ],
+      [
+       "Tenho muita fome.",
+       "Tengo mucha hambre."
+      ],
+      [
+       "Vocês têm pressa? (a amigos)",
+       "¿Tenéis prisa?"
+      ],
+      [
+       "O avô tem sono.",
+       "El abuelo tiene sueño."
+      ],
+      [
+       "Tens razão.",
+       "Tienes razón."
+      ],
+      [
+       "A água está fria.",
+       "El agua está fría."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado depois da lição 20"
+}

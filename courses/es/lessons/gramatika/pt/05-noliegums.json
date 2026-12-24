@@ -1,0 +1,348 @@
+{
+ "id": "pageNegation",
+ "title": "Ninguém, nada, nunca, também não",
+ "subtitle": "nadie, nada, nunca, tampoco",
+ "intro": "Em espanhol, tal como em português, uma frase pode ter duas negações. O importante é saber quando é preciso a palavra «no».",
+ "sections": [
+  {
+   "title": "As palavras principais",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nadie*",
+       "ninguém",
+       "para pessoas"
+      ],
+      [
+       "*nada*",
+       "nada",
+       "para coisas"
+      ],
+      [
+       "*nunca*",
+       "nunca"
+      ],
+      [
+       "*ninguno, ninguna*",
+       "nenhum, nenhuma",
+       "de um grupo determinado"
+      ],
+      [
+       "*tampoco*",
+       "também não"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No hay nadie en casa.",
+       "Não há ninguém em casa."
+      ],
+      [
+       "No quiero nada.",
+       "Não quero nada."
+      ],
+      [
+       "Luis no canta nunca.",
+       "O Luis nunca canta."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Palavras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguien",
+       "alguém"
+      ],
+      [
+       "algo",
+       "alguma coisa, algo"
+      ],
+      [
+       "también",
+       "também"
+      ],
+      [
+       "todavía",
+       "ainda"
+      ],
+      [
+       "ya no",
+       "já não"
+      ],
+      [
+       "todavía no",
+       "ainda não"
+      ],
+      [
+       "la carne",
+       "a carne"
+      ],
+      [
+       "el tiempo",
+       "o tempo"
+      ],
+      [
+       "la verdad",
+       "a verdade"
+      ],
+      [
+       "saber (yo sé)",
+       "saber (eu sei)"
+      ],
+      [
+       "conocer (yo conozco)",
+       "conhecer (eu conheço)"
+      ],
+      [
+       "mis",
+       "os meus, as minhas"
+      ],
+      [
+       "fumar",
+       "fumar"
+      ],
+      [
+       "dormir",
+       "dormir"
+      ],
+      [
+       "el bebé",
+       "o bebé"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Quando é preciso *no*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Se *nadie, nada, nunca, ninguno* ou *tampoco* ficam depois do verbo, é preciso *no* antes do verbo. Se ficam antes do verbo, não se põe *no*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*No viene nadie.*",
+       "Não vem ninguém.",
+       "*no* + verbo + *nadie*"
+      ],
+      [
+       "*Nadie viene.*",
+       "Ninguém vem.",
+       "*nadie* + verbo, sem *no*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Nunca como carne.",
+       "Nunca como carne."
+      ],
+      [
+       "No como carne nunca.",
+       "Não como carne nunca."
+      ],
+      [
+       "Nadie sabe la verdad.",
+       "Ninguém sabe a verdade."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* como complemento fica normalmente depois do verbo: *No veo nada.* — Não vejo nada."
+    },
+    {
+     "t": "text",
+     "s": "Uma frase também pode ter várias destas palavras: *Nunca dice nada.* — Ele nunca diz nada."
+    }
+   ]
+  },
+  {
+   "title": "*nadie, nada, ninguno*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Se «ninguém» é complemento, põe-se *a* antes de *nadie*, como antes de outras pessoas: *No veo a nadie.* — Não vejo ninguém."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No conozco a nadie aquí.",
+       "Não conheço ninguém aqui."
+      ],
+      [
+       "No le digo nada a nadie.",
+       "Não digo nada a ninguém."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*ninguno, ninguna* usa-se quando se fala de um grupo determinado: nenhum deles. Antes de um substantivo masculino diz-se *ningún* (lição 11)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ninguno de mis amigos fuma.",
+       "Nenhum dos meus amigos fuma."
+      ],
+      [
+       "No conozco a ninguna de estas mujeres.",
+       "Não conheço nenhuma destas mulheres."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* também pode reforçar a negação, como em português: *No me gusta nada.* — Não gosto nada disso."
+    }
+   ]
+  },
+  {
+   "title": "*también* e *tampoco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*también* — também (sim), *tampoco* — também não. O português «também não» diz-se numa só palavra; neste sentido não se diz *también no*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo tiempo. — Yo tampoco.",
+       "Não tenho tempo. — Eu também não."
+      ],
+      [
+       "Pablo no viene y Ana tampoco.",
+       "O Pablo não vem e a Ana também não."
+      ],
+      [
+       "Yo tampoco lo sé.",
+       "Eu também não sei isso."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A uma frase com *me gusta* responde-se *a mí también* ou *a mí tampoco*, e não *yo*, embora em português se diga «eu também»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me gusta esta sopa. — A mí tampoco.",
+       "Não gosto desta sopa. — Eu também não."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*todavía no* e *ya no*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*todavía no*",
+       "ainda não",
+       "isso ainda não começou ou não aconteceu (*todavía* não é o português «todavia»)"
+      ],
+      [
+       "*ya no*",
+       "já não",
+       "antes era assim, agora não"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé todavía no habla.",
+       "O bebé ainda não fala."
+      ],
+      [
+       "El abuelo ya no trabaja.",
+       "O avô já não trabalha."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atenção",
+   "b": [
+    {
+     "t": "text",
+     "s": "Com *nadie* antes do verbo não se põe *no*, tal como em português: *Nadie no viene* é um erro neste sentido. Correto: *Nadie viene* ou *No viene nadie*."
+    },
+    {
+     "t": "text",
+     "s": "Numa frase negativa, «alguém» e «alguma coisa» mudam: *alguien* → *nadie*, *algo* → *nada*. *¿Ves algo? — No, no veo nada.* — Vês alguma coisa? — Não, não vejo nada."
+    }
+   ]
+  },
+  {
+   "title": "Traduz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Não há ninguém no pátio.",
+       "No hay nadie en el patio."
+      ],
+      [
+       "Ela nunca fuma. (começa com *nunca*)",
+       "Nunca fuma."
+      ],
+      [
+       "Hoje não faço nada.",
+       "Hoy no hago nada."
+      ],
+      [
+       "Ninguém trabalha. (começa com *nadie*)",
+       "Nadie trabaja."
+      ],
+      [
+       "Não ajudo ninguém.",
+       "No ayudo a nadie."
+      ],
+      [
+       "A María não quer cantar. Eu também não.",
+       "María no quiere cantar. Yo tampoco."
+      ],
+      [
+       "As crianças ainda não dormem.",
+       "Los niños todavía no duermen."
+      ],
+      [
+       "Já não vivemos aqui.",
+       "Ya no vivimos aquí."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado depois da lição 20"
+}

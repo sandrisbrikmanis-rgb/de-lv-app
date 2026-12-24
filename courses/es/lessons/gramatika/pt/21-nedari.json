@@ -1,0 +1,372 @@
+{
+ "id": "pageDont",
+ "title": "Não faças isso!",
+ "subtitle": "no comas, no te sientes, no lo hagas",
+ "intro": "Quando se proíbe alguma coisa a alguém, não basta o «no»: em espanhol, tal como em português, muda também o verbo.",
+ "sections": [
+  {
+   "title": "Uma forma diferente de «faz!»",
+   "b": [
+    {
+     "t": "text",
+     "s": "Já conheces o imperativo *come* (come!). Mas «não comas!» não é *no come*, é *no comas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Come la sopa!",
+       "Come a sopa!"
+      ],
+      [
+       "¡No comas las bayas!",
+       "Não comas as bagas!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "As formas são as mesmas que ensina a página «Quero que tu…». Também se podem memorizar assim: usa o imperativo de cortesia (lição 7) e acrescenta *-s*. *cante* → *no cantes*, *abra* → *no abras*."
+    }
+   ]
+  },
+  {
+   "title": "Palavras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "gritar",
+       "gritar"
+      ],
+      [
+       "tocar",
+       "tocar, mexer em"
+      ],
+      [
+       "esperar",
+       "esperar"
+      ],
+      [
+       "olvidar",
+       "esquecer"
+      ],
+      [
+       "preocuparse",
+       "preocupar-se"
+      ],
+      [
+       "fumar",
+       "fumar"
+      ],
+      [
+       "nada",
+       "nada"
+      ],
+      [
+       "sin",
+       "sem"
+      ],
+      [
+       "todavía",
+       "ainda"
+      ],
+      [
+       "por favor",
+       "por favor"
+      ],
+      [
+       "triste",
+       "triste"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Como se forma",
+   "b": [
+    {
+     "t": "text",
+     "s": "Os verbos em *-ar* têm *e* na terminação, e os verbos em *-er* e *-ir* têm *a*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*canta* → *no cantes*",
+       "canta! → não cantes!"
+      ],
+      [
+       "*come* → *no comas*",
+       "come! → não comas!"
+      ],
+      [
+       "*abre* → *no abras*",
+       "abre! → não abras!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A terminação mostra a quem se fala:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*no cantes*, *no comas*, *no abras*",
+       "não cantes, não comas, não abras",
+       "tú — a um amigo"
+      ],
+      [
+       "*no cantéis*, *no comáis*, *no abráis*",
+       "não cantem, não comam, não abram",
+       "vosotros — a vários amigos"
+      ],
+      [
+       "*no cante*, *no coma*, *no abra*",
+       "não cante, não coma, não abra",
+       "usted — a uma pessoa, com cortesia"
+      ],
+      [
+       "*no canten*, *no coman*, *no abran*",
+       "não cantem, não comam, não abram",
+       "ustedes — a várias pessoas, com cortesia"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No cantes ahora.",
+       "Não cantes agora!"
+      ],
+      [
+       "No abráis la ventana.",
+       "Não abram a janela! (a amigos)"
+      ],
+      [
+       "Señora García, no abra la puerta.",
+       "Senhora García, não abra a porta!"
+      ],
+      [
+       "No griten, por favor.",
+       "Não gritem, por favor! (cortesia, a várias pessoas)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Com *usted* e *ustedes*, a forma é a mesma que no imperativo normal: *abra* — *no abra*. No México não se diz *vosotros*: também aos amigos se diz *no canten*."
+    }
+   ]
+  },
+  {
+   "title": "Verbos irregulares muito usados",
+   "b": [
+    {
+     "t": "text",
+     "s": "Em muitos casos ajuda a forma *yo*: *hago* → *no hagas*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer (*hago*) → *no hagas*",
+       "não faças"
+      ],
+      [
+       "decir (*digo*) → *no digas*",
+       "não digas"
+      ],
+      [
+       "salir (*salgo*) → *no salgas*",
+       "não saias"
+      ],
+      [
+       "venir (*vengo*) → *no vengas*",
+       "não venhas"
+      ],
+      [
+       "poner (*pongo*) → *no pongas*",
+       "não ponhas"
+      ],
+      [
+       "cerrar (*cierro*) → *no cierres*",
+       "não feches"
+      ],
+      [
+       "ir → *no vayas*",
+       "não vás"
+      ],
+      [
+       "ser → *no seas*",
+       "não sejas",
+       "como és: *no seas perezoso*"
+      ],
+      [
+       "estar → *no estés*",
+       "não estejas",
+       "como te sentes: *no estés triste*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Às vezes muda uma letra para o som ficar igual: *tocar* → *no toques*, *jugar* → *no juegues*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salgas sin el gorro.",
+       "Não saias sem o gorro!"
+      ],
+      [
+       "No digas nada.",
+       "Não digas nada!"
+      ],
+      [
+       "No vayas al bosque de noche.",
+       "Não vás à floresta de noite!"
+      ],
+      [
+       "No seas perezoso.",
+       "Não sejas preguiçoso!"
+      ],
+      [
+       "No toques el cuchillo.",
+       "Não mexas na faca!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Onde se põem *me, te, lo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "No imperativo normal, estas palavrinhas escrevem-se no fim, juntas com o verbo e sem hífen. No negativo ficam separadas, entre *no* e o verbo, tal como em português."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siéntate* → *no te sientes*",
+       "senta-te! → não te sentes!"
+      ],
+      [
+       "*sentaos* → *no os sentéis*",
+       "sentem-se! → não se sentem! (a amigos)"
+      ],
+      [
+       "*siéntese* → *no se siente*",
+       "sente-se! → não se sente! (cortesia, a uma pessoa)"
+      ],
+      [
+       "*ayúdame* → *no me ayudes*",
+       "ajuda-me! → não me ajudes!"
+      ],
+      [
+       "*hazlo* → *no lo hagas*",
+       "faz isso! → não faças isso!"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No te levantes.",
+       "Não te levantes!"
+      ],
+      [
+       "No me esperes.",
+       "Não esperes por mim!"
+      ],
+      [
+       "No os sentéis en el suelo.",
+       "Não se sentem no chão! (a amigos)"
+      ],
+      [
+       "No lo abras todavía.",
+       "Não o abras ainda!"
+      ],
+      [
+       "No te preocupes.",
+       "Não te preocupes!"
+      ],
+      [
+       "Señora García, no se preocupe.",
+       "Senhora García, não se preocupe!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se há duas palavrinhas, diz-se primeiro a quem e depois o quê: *No me lo digas.* — Não me digas isso!"
+    }
+   ]
+  },
+  {
+   "title": "Atenção",
+   "b": [
+    {
+     "t": "text",
+     "s": "*No canta.* não é um imperativo. Significa «ele não canta» ou «ela não canta». «Não cantes!» é *No cantes.*"
+    },
+    {
+     "t": "text",
+     "s": "Nos avisos dirigidos a todos usa-se muitas vezes o infinitivo, tal como em português: *No tocar.* — Não mexer! *No fumar.* — Não fumar!"
+    }
+   ]
+  },
+  {
+   "title": "Traduz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Não comas agora!",
+       "No comas ahora."
+      ],
+      [
+       "Não abras a janela!",
+       "No abras la ventana."
+      ],
+      [
+       "Não falem! (a amigos)",
+       "No habléis."
+      ],
+      [
+       "Não te sentes na mesa!",
+       "No te sientes en la mesa."
+      ],
+      [
+       "Não grites!",
+       "No grites."
+      ],
+      [
+       "Não faças isso!",
+       "No lo hagas."
+      ],
+      [
+       "Senhora García, não venha hoje!",
+       "Señora García, no venga hoy."
+      ],
+      [
+       "Não te esqueças das chaves! (com *olvidar*, sem *se*)",
+       "No olvides las llaves."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado depois da página «Quero que tu…»"
+}

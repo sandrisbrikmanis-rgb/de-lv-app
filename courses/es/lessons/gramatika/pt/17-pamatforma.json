@@ -1,0 +1,419 @@
+{
+ "id": "pageInfinitive",
+ "title": "Verbo + infinitivo",
+ "subtitle": "acabar de, empezar a, soler",
+ "intro": "Já sabes dizer *tengo que estudiar* e *quiero comer*. Da mesma maneira podes dizer: acabo de comer, começo a trabalhar, sei nadar.",
+ "sections": [
+  {
+   "title": "Breve resumo",
+   "b": [
+    {
+     "t": "text",
+     "s": "O segundo verbo fica no infinitivo. O primeiro muda conforme a pessoa, mas *hay que*, *para* e *sin* não mudam."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*acabar de*",
+       "acabar de (fazer algo)"
+      ],
+      [
+       "*empezar a*",
+       "começar a"
+      ],
+      [
+       "*dejar de*",
+       "deixar de, parar de"
+      ],
+      [
+       "*soler*",
+       "costumar"
+      ],
+      [
+       "*hay que*",
+       "é preciso"
+      ],
+      [
+       "*saber*",
+       "saber"
+      ],
+      [
+       "*para*",
+       "para"
+      ],
+      [
+       "*sin*",
+       "sem"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Acabo de comer.",
+       "Acabo de comer."
+      ],
+      [
+       "Empiezo a trabajar mañana.",
+       "Começo a trabalhar amanhã."
+      ],
+      [
+       "¿Sabes nadar?",
+       "Sabes nadar?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Palavras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "acabar",
+       "acabar, terminar"
+      ],
+      [
+       "empezar",
+       "começar"
+      ],
+      [
+       "soler",
+       "costumar"
+      ],
+      [
+       "saber",
+       "saber"
+      ],
+      [
+       "nadar",
+       "nadar"
+      ],
+      [
+       "tocar el piano",
+       "tocar piano"
+      ],
+      [
+       "llorar",
+       "chorar"
+      ],
+      [
+       "gritar",
+       "gritar"
+      ],
+      [
+       "mañana",
+       "amanhã"
+      ],
+      [
+       "por la mañana",
+       "de manhã"
+      ],
+      [
+       "en verano",
+       "no verão"
+      ],
+      [
+       "todo el día",
+       "todo o dia"
+      ],
+      [
+       "temprano",
+       "cedo"
+      ],
+      [
+       "cuando",
+       "quando"
+      ],
+      [
+       "el bebé",
+       "o bebé"
+      ],
+      [
+       "irse",
+       "ir-se embora"
+      ],
+      [
+       "nada",
+       "nada"
+      ],
+      [
+       "para",
+       "para"
+      ],
+      [
+       "sin",
+       "sem"
+      ],
+      [
+       "llegar",
+       "chegar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Formas",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*empezar*",
+      "*soler*",
+      "*saber*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "empiezo",
+       "suelo",
+       "sé"
+      ],
+      [
+       "tú",
+       "empiezas",
+       "sueles",
+       "sabes"
+      ],
+      [
+       "él / ella",
+       "empieza",
+       "suele",
+       "sabe"
+      ],
+      [
+       "nosotros",
+       "empezamos",
+       "solemos",
+       "sabemos"
+      ],
+      [
+       "vosotros",
+       "empezáis",
+       "soléis",
+       "sabéis"
+      ],
+      [
+       "ellos / ellas",
+       "empiezan",
+       "suelen",
+       "saben"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*acabar* e *dejar* conjugam-se como *cantar*. *hay que* não muda."
+    }
+   ]
+  },
+  {
+   "title": "*acabar de*, *empezar a*, *dejar de*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*acabar de* mostra que alguma coisa aconteceu há instantes. Tal como em português («acabo de comer»), *acabar* fica no presente."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo acaba de salir.",
+       "O Pablo acaba de sair."
+      ],
+      [
+       "Acabamos de limpiar la cocina.",
+       "Acabamos de limpar a cozinha."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Não te esqueças das palavrinhas *a* e *de*: *empezar a*, *dejar de*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a llorar.",
+       "A criança começa a chorar."
+      ],
+      [
+       "¿Cuándo empiezas a estudiar?",
+       "Quando começas a estudar?"
+      ],
+      [
+       "¡Deja de gritar!",
+       "Para de gritar!"
+      ],
+      [
+       "El bebé deja de llorar cuando viene mamá.",
+       "O bebé deixa de chorar quando a mãe vem."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sem *de*, a palavra *dejar* significa normalmente «pousar» ou «deixar»: *Dejo el libro en la mesa.* — Pouso o livro na mesa. Com infinitivo e sem *de* significa «deixar, permitir»."
+    }
+   ]
+  },
+  {
+   "title": "*soler* e *hay que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*soler* — aquilo que alguém faz habitualmente. Corresponde a «costumar»: *suelo leer* — costumo ler."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En verano solemos ir al lago.",
+       "No verão costumamos ir ao lago."
+      ],
+      [
+       "¿Qué sueles comer por la mañana?",
+       "O que costumas comer de manhã?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*hay que* — é preciso, sem dizer a quem cabe fazê-lo. Se dizes quem tem de o fazer, usa *tener que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hay que comprar pan.",
+       "É preciso comprar pão."
+      ],
+      [
+       "Tengo que comprar pan.",
+       "Tenho de comprar pão."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no tener que* significa «não ter de», e não «não poder»: *No tienes que venir.* — Não tens de vir. «Não podes, não deves» é *no puedes* ou *no debes*."
+    }
+   ]
+  },
+  {
+   "title": "*saber* ou *poder*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*saber* — aprendi e sei fazer. *poder* — posso agora ou tenho autorização."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar, pero hoy no puedo.",
+       "Sei nadar, mas hoje não posso."
+      ],
+      [
+       "La abuela sabe hacer pan.",
+       "A avó sabe fazer pão."
+      ],
+      [
+       "¿Puedo abrir la ventana?",
+       "Posso abrir a janela?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* e *sin* + infinitivo",
+   "b": [
+    {
+     "t": "text",
+     "s": "*para* + infinitivo — para fazer alguma coisa. *sin* + infinitivo — sem fazer alguma coisa."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo las tijeras para cortar el papel.",
+       "Pego na tesoura para cortar o papel."
+      ],
+      [
+       "Ana sale sin cerrar la puerta.",
+       "A Ana sai sem fechar a porta."
+      ],
+      [
+       "Luis trabaja todo el día sin comer.",
+       "O Luis trabalha todo o dia sem comer."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Diz-se assim quando as duas ações são feitas pela mesma pessoa. «Para que tu…» é *para que*; sobre isso há a página «Quando, para que, antes que»."
+    }
+   ]
+  },
+  {
+   "title": "Atenção",
+   "b": [
+    {
+     "t": "text",
+     "s": "*me, te, lo* … podem juntar-se ao fim do infinitivo ou ficar antes do primeiro verbo: *Acabo de verlo.* = *Lo acabo de ver.* — Acabo de o ver. Com *hay que* ficam só no fim: *Hay que hacerlo.* — É preciso fazê-lo."
+    }
+   ]
+  },
+  {
+   "title": "Traduz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Acabamos de chegar.",
+       "Acabamos de llegar."
+      ],
+      [
+       "Para de brincar e vem comer!",
+       "¡Deja de jugar y ven a comer!"
+      ],
+      [
+       "A María começa a cantar.",
+       "María empieza a cantar."
+      ],
+      [
+       "O avô costuma levantar-se muito cedo.",
+       "El abuelo suele levantarse muy temprano."
+      ],
+      [
+       "É preciso fechar a janela.",
+       "Hay que cerrar la ventana."
+      ],
+      [
+       "A minha irmã sabe tocar piano.",
+       "Mi hermana sabe tocar el piano."
+      ],
+      [
+       "Estudo para avançar.",
+       "Estudio para avanzar."
+      ],
+      [
+       "Ele vai-se embora sem dizer nada.",
+       "Se va sin decir nada."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomendado depois da lição 21"
+}
