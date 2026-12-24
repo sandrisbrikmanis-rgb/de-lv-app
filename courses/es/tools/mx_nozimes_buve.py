@@ -47,6 +47,12 @@ def salikt(l):
         elif u['veids']=='E': q['e'][int(la[1])][1]=s
         elif u['veids']=='CM': q['c'][int(la[1])][1]=s
         else: q['c'][int(la[1])][3]=s
+    for x in open(D+'kopeji.tsv',encoding='utf-8'):
+        L0,k,la,s=x.rstrip('\n').split('\t')
+        if L0!=l: continue
+        q=c(tuple(k.split('|')))
+        if la[0]=='c': q['c'][int(la[1])][1 if la[2]=='m' else 3]=s
+        else: q[la[0]][int(la[1])]=s
     vf=f'{D}tulk/{l}/virsraksti.json'; vi=set()
     if l!='lv' and os.path.exists(vf):
         for w,s in json.load(open(vf)).items():
