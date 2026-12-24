@@ -1,0 +1,315 @@
+{
+ "id": "pageWhich",
+ "title": "Koji i kako",
+ "subtitle": "¿cuál?, ¿qué?, ¡qué…!",
+ "intro": "S *¿cuál?* se pita „koji od njih?“. S *¡qué…!* se uzvikuje „kako lijepo!“, „kako velik!“.",
+ "sections": [
+  {
+   "title": "Koji? Kakav? Kako…!",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿cuál?*, *¿cuáles?*",
+       "koji, koja, koje?",
+       "izbor između više njih; imenica obično ne stoji odmah iza"
+      ],
+      [
+       "*¿qué libro?*",
+       "koja knjiga? kakva knjiga?",
+       "odmah iza *qué* stoji imenica"
+      ],
+      [
+       "*¡qué grande!*",
+       "kako velik!",
+       "uzvik"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu mochila?",
+       "Koja je tvoja torba?"
+      ],
+      [
+       "¿Qué libro lees?",
+       "Koju knjigu čitaš?"
+      ],
+      [
+       "¡Qué grande es el perro!",
+       "Kako je pas velik!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tu, tus",
+       "tvoj, tvoja; tvoji, tvoje"
+      ],
+      [
+       "bonito, bonita",
+       "lijep, lijepa"
+      ],
+      [
+       "el nombre",
+       "ime"
+      ],
+      [
+       "la dirección",
+       "adresa"
+      ],
+      [
+       "el número de teléfono",
+       "broj telefona"
+      ],
+      [
+       "preferir",
+       "radije htjeti, više voljeti",
+       "*prefiero*, *prefieres*, *prefiere*"
+      ],
+      [
+       "tarde",
+       "kasno"
+      ],
+      [
+       "el frío",
+       "hladnoća"
+      ],
+      [
+       "la suerte",
+       "sreća"
+      ],
+      [
+       "el zapato",
+       "cipela"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¿cuál?* — koji od njih?",
+   "b": [
+    {
+     "t": "text",
+     "s": "S *¿cuál?* se pita kad treba izabrati između više njih. Ako u odgovoru očekuješ više njih, reci *¿cuáles?*. Oblik je isti za muški i ženski rod."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál quieres, el rojo o el azul?",
+       "Koji želiš — crveni ili plavi?"
+      ],
+      [
+       "¿Cuál de las casas es más vieja?",
+       "Koja od kuća je starija?"
+      ],
+      [
+       "¿Cuáles son tus zapatos?",
+       "Koje su tvoje cipele?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "S *¿cuál es…?* se pita i za ime, adresu ili broj. I u bosanskom tada pitamo „koji?“: „Koja je tvoja adresa?“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu nombre?",
+       "Koje je tvoje ime?"
+      ],
+      [
+       "¿Cuál es tu dirección?",
+       "Koja je tvoja adresa?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "S *¿qué es…?* se traži objašnjenje šta je nešto: *¿Qué es un granero?* — Šta je ambar?"
+    }
+   ]
+  },
+  {
+   "title": "Ispred imenice — *¿qué?*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ako odmah iza upitne riječi stoji imenica, obično se kaže *qué*, i onda kad u bosanskom pitamo „koji?“. *qué* se ne mijenja. Prijedlog stoji ispred njega: *¿en qué…?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué color te gusta más?",
+       "Koja boja ti se najviše sviđa?"
+      ],
+      [
+       "¿Qué día viene la abuela?",
+       "Koji dan dolazi baka?"
+      ],
+      [
+       "¿En qué planta vives?",
+       "Na kojem spratu živiš?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡qué…!* — kako…!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Iza *qué* stavlja se pridjev ili riječ kao što su *bien* i *tarde*. Zatim slijedi glagol."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué altos son los árboles!",
+       "Kako je drveće visoko!"
+      ],
+      [
+       "¡Qué bien cantas!",
+       "Kako dobro pjevaš!"
+      ],
+      [
+       "¡Qué tarde es!",
+       "Kako je kasno!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Iza *qué* može stajati i imenica. Ako je uz nju pridjev, između njih se često stavlja *más*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué frío!",
+       "Kako je hladno!"
+      ],
+      [
+       "¡Qué suerte tienes!",
+       "Kakvu sreću imaš!"
+      ],
+      [
+       "¡Qué flores más bonitas!",
+       "Kako lijepo cvijeće!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Gotovi uzvici koje ćeš često čuti:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "¡Qué bien!",
+       "Kako dobro!"
+      ],
+      [
+       "¡Qué pena!",
+       "Kakva šteta!"
+      ],
+      [
+       "¡Qué rico!",
+       "Kako ukusno!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bosansko „kako“ ispred pridjeva ili priloga u uzviku nije *cómo*, nego *qué*. Ako pitaš za broj ili količinu („koliko?“), reci *cuánto*, *cuánta*, *cuántos*, *cuántas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuántos años tienes?",
+       "Koliko imaš godina?"
+      ],
+      [
+       "¡Qué alto eres!",
+       "Kako si visok!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ako pitaš „ko?“, dakle za osobu, reci *¿quién?*: *¿Quién canta?* — Ko pjeva?"
+    },
+    {
+     "t": "text",
+     "s": "U pitanjima i uzvicima *qué*, *cuál* i *cuánto* pišu se sa znakom naglaska."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Koja je tvoja kuća?",
+       "¿Cuál es tu casa?"
+      ],
+      [
+       "Koji su tvoji ključevi?",
+       "¿Cuáles son tus llaves?"
+      ],
+      [
+       "Koju pjesmu pjevaš?",
+       "¿Qué canción cantas?"
+      ],
+      [
+       "Koji je tvoj broj telefona?",
+       "¿Cuál es tu número de teléfono?"
+      ],
+      [
+       "Kojeg (psa) radije želiš — velikog ili malog?",
+       "¿Cuál prefieres, el grande o el pequeño?"
+      ],
+      [
+       "Kako je kuća mala!",
+       "¡Qué pequeña es la casa!"
+      ],
+      [
+       "Kako dobro crtaš!",
+       "¡Qué bien dibujas!"
+      ],
+      [
+       "Kako lijepa bašta! (s *más*)",
+       "¡Qué jardín más bonito!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon 20. lekcije"
+}

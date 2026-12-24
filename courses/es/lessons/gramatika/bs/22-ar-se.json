@@ -1,0 +1,381 @@
+{
+ "id": "pageReflexive",
+ "title": "Glagol sa se i bez se",
+ "subtitle": "levantar — levantarse, ir — irse",
+ "intro": "U bosanskom se kaže „dizati“ i „dizati se“. I u španskom se dodaje mala riječ, ali se ona mijenja prema licu, a ponekad se mijenja i značenje.",
+ "sections": [
+  {
+   "title": "Drugome ili sebi?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bez *se* vršilac nešto radi s drugom osobom ili stvari. Sa *se* se to događa njemu samom."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Levanto la silla.",
+       "Dižem stolicu."
+      ],
+      [
+       "Me levanto.",
+       "Dižem se."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mala riječ se mijenja prema licu: *me, te, se, nos, os, se* (8. lekcija). U bosanskom je „se“ uvijek isto. U rječniku piše *levantarse*, a u rečenici se kaže *me levanto, te levantas*."
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "despertar → *despierto*",
+       "buditi"
+      ],
+      [
+       "acostar → *acuesto*",
+       "staviti na spavanje, u krevet"
+      ],
+      [
+       "lavar",
+       "prati"
+      ],
+      [
+       "vestir → *visto*",
+       "oblačiti"
+      ],
+      [
+       "dormir → *duermo*",
+       "spavati"
+      ],
+      [
+       "parecer",
+       "činiti se, izgledati"
+      ],
+      [
+       "el café",
+       "kafić (također: kafa)"
+      ],
+      [
+       "cansado, cansada",
+       "umoran, umorna"
+      ],
+      [
+       "temprano",
+       "rano"
+      ],
+      [
+       "tarde",
+       "kasno"
+      ],
+      [
+       "siempre",
+       "uvijek"
+      ],
+      [
+       "su",
+       "njegov, njen; svoj"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dizati — dizati se",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*levantar* — *levantarse*",
+       "dizati — dizati se, ustajati"
+      ],
+      [
+       "*sentar* — *sentarse*",
+       "posjesti — sjesti"
+      ],
+      [
+       "*despertar* — *despertarse*",
+       "buditi — buditi se"
+      ],
+      [
+       "*acostar* — *acostarse*",
+       "staviti na spavanje — ići spavati"
+      ],
+      [
+       "*lavar* — *lavarse*",
+       "prati — prati se"
+      ],
+      [
+       "*vestir* — *vestirse*",
+       "oblačiti — oblačiti se"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre despierta a los niños.",
+       "Majka budi djecu."
+      ],
+      [
+       "Los niños se despiertan.",
+       "Djeca se bude."
+      ],
+      [
+       "Acostamos a la niña.",
+       "Stavljamo djevojčicu na spavanje."
+      ],
+      [
+       "Nos acostamos tarde.",
+       "Kasno idemo spavati."
+      ],
+      [
+       "Lavo el coche.",
+       "Perem auto."
+      ],
+      [
+       "Me lavo las manos.",
+       "Perem ruke."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sa *se* se može reći i da se sa stvari nešto događa kao samo od sebe:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana abre la puerta.",
+       "Ana otvara vrata."
+      ],
+      [
+       "La puerta se abre.",
+       "Vrata se otvaraju."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Drugo značenje",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ove parove je bolje učiti jedan po jedan: sa *se* je značenje drugo."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*llamar* — *llamarse*",
+       "zvati — zvati se"
+      ],
+      [
+       "*ir* — *irse*",
+       "ići — otići"
+      ],
+      [
+       "*dormir* — *dormirse*",
+       "spavati — zaspati"
+      ],
+      [
+       "*poner* — *ponerse*",
+       "staviti — staviti na sebe, obući"
+      ],
+      [
+       "*quedar con* — *quedarse*",
+       "dogovoriti susret s — ostati"
+      ],
+      [
+       "*parecer* — *parecerse a*",
+       "izgledati, činiti se — ličiti na"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*irse*",
+      "*dormirse*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "me voy",
+       "me duermo"
+      ],
+      [
+       "tú",
+       "te vas",
+       "te duermes"
+      ],
+      [
+       "él / ella",
+       "se va",
+       "se duerme"
+      ],
+      [
+       "nosotros",
+       "nos vamos",
+       "nos dormimos"
+      ],
+      [
+       "vosotros",
+       "os vais",
+       "os dormís"
+      ],
+      [
+       "ellos / ellas",
+       "se van",
+       "se duermen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llamo a mi hermana.",
+       "Zovem svoju sestru."
+      ],
+      [
+       "Mi hermana se llama Elena.",
+       "Moja sestra se zove Elena."
+      ],
+      [
+       "Voy a la escuela.",
+       "Idem u školu."
+      ],
+      [
+       "Ya es tarde, me voy.",
+       "Već je kasno, odlazim."
+      ],
+      [
+       "El abuelo duerme.",
+       "Djed spava."
+      ],
+      [
+       "El abuelo se duerme en el sofá.",
+       "Djed tone u san na kauču."
+      ],
+      [
+       "Pongo el gorro en la mesa.",
+       "Stavljam kapu na sto."
+      ],
+      [
+       "Me pongo el gorro.",
+       "Stavljam kapu na glavu."
+      ],
+      [
+       "Hoy quedo con Pablo en el café.",
+       "Danas se nalazim s Pablom u kafiću."
+      ],
+      [
+       "Hoy me quedo en casa.",
+       "Danas ostajem kod kuće."
+      ],
+      [
+       "Luis parece cansado.",
+       "Luis izgleda umorno."
+      ],
+      [
+       "Luis se parece a su padre.",
+       "Luis liči na svog oca."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*comer* i *comerse*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Uz *comer* i *beber* mala riječ *se* pokazuje da se pojede ili popije sve, kao razlika između „jesti“ i „pojesti“. Koristi se kad se kaže šta ili koliko."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo come pan.",
+       "Pablo jede hljeb."
+      ],
+      [
+       "Pablo se come todo el pan.",
+       "Pablo pojede sav hljeb."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bosansko „se“ ne znači uvijek *se*. Bez *se* su *jugar* (igrati se) i *volver* (vratiti se). A kod glagola *estudiar* (učiti) „se“ nema ni u bosanskom. I obrnuto: *quedarse* (ostati) i *dormirse* (zaspati) imaju *se*, iako ga u bosanskom nema."
+    },
+    {
+     "t": "text",
+     "s": "I uz infinitiv se mala riječ mijenja prema licu: *Quiero irme.* — Želim otići. *Tienes que levantarte.* — Moraš ustati."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Budim se rano.",
+       "Me despierto temprano."
+      ],
+      [
+       "Otac budi Elenu.",
+       "El padre despierta a Elena."
+      ],
+      [
+       "Kako se zoveš?",
+       "¿Cómo te llamas?"
+      ],
+      [
+       "Odlazimo.",
+       "Nos vamos."
+      ],
+      [
+       "Dijete tone u san.",
+       "El niño se duerme."
+      ],
+      [
+       "Ostaješ li danas kod kuće?",
+       "¿Te quedas hoy en casa?"
+      ],
+      [
+       "Ana pere psa.",
+       "Ana lava al perro."
+      ],
+      [
+       "On uvijek sjeda uz prozor.",
+       "Siempre se sienta junto a la ventana."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon 21. lekcije"
+}

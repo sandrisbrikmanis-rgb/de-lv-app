@@ -1,0 +1,419 @@
+{
+ "id": "pageInfinitive",
+ "title": "Glagol + infinitiv",
+ "subtitle": "acabar de, empezar a, soler",
+ "intro": "Već znaš reći *tengo que estudiar* i *quiero comer*. Na isti način se može reći: upravo sam jeo, počinjem raditi, znam plivati.",
+ "sections": [
+  {
+   "title": "Kratak pregled",
+   "b": [
+    {
+     "t": "text",
+     "s": "Drugi glagol ostaje u infinitivu. Prvi se mijenja po licima, a *hay que*, *para* i *sin* se ne mijenjaju."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*acabar de*",
+       "upravo (nešto uraditi)"
+      ],
+      [
+       "*empezar a*",
+       "početi"
+      ],
+      [
+       "*dejar de*",
+       "prestati"
+      ],
+      [
+       "*soler*",
+       "običavati, obično nešto raditi"
+      ],
+      [
+       "*hay que*",
+       "treba"
+      ],
+      [
+       "*saber*",
+       "znati"
+      ],
+      [
+       "*para*",
+       "da bi"
+      ],
+      [
+       "*sin*",
+       "bez; a da se nešto ne uradi"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Acabo de comer.",
+       "Upravo sam jeo."
+      ],
+      [
+       "Empiezo a trabajar mañana.",
+       "Sutra počinjem raditi."
+      ],
+      [
+       "¿Sabes nadar?",
+       "Znaš li plivati?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "acabar",
+       "završiti"
+      ],
+      [
+       "empezar",
+       "početi"
+      ],
+      [
+       "soler",
+       "običavati, obično nešto raditi"
+      ],
+      [
+       "saber",
+       "znati, umjeti"
+      ],
+      [
+       "nadar",
+       "plivati"
+      ],
+      [
+       "tocar el piano",
+       "svirati klavir"
+      ],
+      [
+       "llorar",
+       "plakati"
+      ],
+      [
+       "gritar",
+       "vikati"
+      ],
+      [
+       "mañana",
+       "sutra"
+      ],
+      [
+       "por la mañana",
+       "ujutro"
+      ],
+      [
+       "en verano",
+       "ljeti"
+      ],
+      [
+       "todo el día",
+       "cijeli dan"
+      ],
+      [
+       "temprano",
+       "rano"
+      ],
+      [
+       "cuando",
+       "kad"
+      ],
+      [
+       "el bebé",
+       "beba"
+      ],
+      [
+       "irse",
+       "otići"
+      ],
+      [
+       "nada",
+       "ništa"
+      ],
+      [
+       "para",
+       "za, da bi"
+      ],
+      [
+       "sin",
+       "bez"
+      ],
+      [
+       "llegar",
+       "stići, doći"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oblici",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*empezar*",
+      "*soler*",
+      "*saber*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "empiezo",
+       "suelo",
+       "sé"
+      ],
+      [
+       "tú",
+       "empiezas",
+       "sueles",
+       "sabes"
+      ],
+      [
+       "él / ella",
+       "empieza",
+       "suele",
+       "sabe"
+      ],
+      [
+       "nosotros",
+       "empezamos",
+       "solemos",
+       "sabemos"
+      ],
+      [
+       "vosotros",
+       "empezáis",
+       "soléis",
+       "sabéis"
+      ],
+      [
+       "ellos / ellas",
+       "empiezan",
+       "suelen",
+       "saben"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*acabar* i *dejar* mijenjaju se kao *cantar*. *hay que* se ne mijenja."
+    }
+   ]
+  },
+  {
+   "title": "*acabar de*, *empezar a*, *dejar de*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*acabar de* pokazuje da se nešto dogodilo malo prije. U bosanskom kažemo „upravo sam“ i koristimo prošlo vrijeme, a u španskom je *acabar* u prezentu."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo acaba de salir.",
+       "Pablo je upravo izašao."
+      ],
+      [
+       "Acabamos de limpiar la cocina.",
+       "Upravo smo očistili kuhinju."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ne zaboravi male riječi *a* i *de*: *empezar a*, *dejar de*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a llorar.",
+       "Dijete počinje plakati."
+      ],
+      [
+       "¿Cuándo empiezas a estudiar?",
+       "Kad počinješ učiti?"
+      ],
+      [
+       "¡Deja de gritar!",
+       "Prestani vikati!"
+      ],
+      [
+       "El bebé deja de llorar cuando viene mamá.",
+       "Beba prestaje plakati kad dođe mama."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bez *de* glagol *dejar* obično znači „staviti“ ili „ostaviti“: *Dejo el libro en la mesa.* — Ostavljam knjigu na stolu. S infinitivom bez *de* znači „pustiti, dozvoliti“."
+    }
+   ]
+  },
+  {
+   "title": "*soler* i *hay que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*soler* — ono što neko obično radi. U bosanskom često kažemo jednostavno „obično“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En verano solemos ir al lago.",
+       "Ljeti obično idemo na jezero."
+      ],
+      [
+       "¿Qué sueles comer por la mañana?",
+       "Šta obično jedeš ujutro?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*hay que* — treba, ali nije rečeno ko. Ako kažeš ko to mora uraditi, upotrijebi *tener que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hay que comprar pan.",
+       "Treba kupiti hljeb."
+      ],
+      [
+       "Tengo que comprar pan.",
+       "Moram kupiti hljeb."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no tener que* znači „ne morati“, a ne „ne smjeti“: *No tienes que venir.* — Ne moraš doći. „Ne smiješ“ je *no puedes* ili *no debes*."
+    }
+   ]
+  },
+  {
+   "title": "*saber* ili *poder*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*saber* — naučio sam i znam. *poder* — mogu sada ili smijem."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar, pero hoy no puedo.",
+       "Znam plivati, ali danas ne mogu."
+      ],
+      [
+       "La abuela sabe hacer pan.",
+       "Baka zna peći hljeb."
+      ],
+      [
+       "¿Puedo abrir la ventana?",
+       "Smijem li otvoriti prozor?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* i *sin* + infinitiv",
+   "b": [
+    {
+     "t": "text",
+     "s": "*para* + infinitiv — da bi se nešto uradilo. *sin* + infinitiv — a da se nešto ne uradi."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo las tijeras para cortar el papel.",
+       "Uzimam makaze da bih izrezao papir."
+      ],
+      [
+       "Ana sale sin cerrar la puerta.",
+       "Ana izlazi, a da ne zatvori vrata."
+      ],
+      [
+       "Luis trabaja todo el día sin comer.",
+       "Luis cijeli dan radi, a da ne jede."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tako se kaže kad obje radnje vrši ista osoba. „Da ti…“ je *para que*; o tome govori stranica „Kad, da, prije nego što“."
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "*me, te, lo* … mogu se dodati na kraj infinitiva ili staviti ispred prvog glagola: *Acabo de verlo.* = *Lo acabo de ver.* — Upravo sam ga vidio. Uz *hay que* stoje samo na kraju: *Hay que hacerlo.* — To treba uraditi."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Upravo smo stigli.",
+       "Acabamos de llegar."
+      ],
+      [
+       "Prestani se igrati i dođi jesti!",
+       "¡Deja de jugar y ven a comer!"
+      ],
+      [
+       "María počinje pjevati.",
+       "María empieza a cantar."
+      ],
+      [
+       "Djed obično ustaje vrlo rano.",
+       "El abuelo suele levantarse muy temprano."
+      ],
+      [
+       "Treba zatvoriti prozor.",
+       "Hay que cerrar la ventana."
+      ],
+      [
+       "Moja sestra zna svirati klavir.",
+       "Mi hermana sabe tocar el piano."
+      ],
+      [
+       "Učim da bih napredovao.",
+       "Estudio para avanzar."
+      ],
+      [
+       "On odlazi, a da ništa ne kaže.",
+       "Se va sin decir nada."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon 21. lekcije"
+}

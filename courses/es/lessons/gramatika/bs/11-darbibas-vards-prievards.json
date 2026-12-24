@@ -1,0 +1,442 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Glagol s prijedlogom",
+ "subtitle": "pensar en, soñar con, hablar de",
+ "intro": "Mnogi glagoli imaju svoj prijedlog. On se često ne podudara s bosanskim, zato uči glagol i prijedlog zajedno.",
+ "sections": [
+  {
+   "title": "Svakome svoj prijedlog",
+   "b": [
+    {
+     "t": "text",
+     "s": "U bosanskom u ove tri rečenice stoji „na“ ili „o“, a u španskom je u svakoj drugi prijedlog:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso en ti.",
+       "Mislim na tebe."
+      ],
+      [
+       "Sueño con una casa grande.",
+       "Sanjam o velikoj kući."
+      ],
+      [
+       "Hablamos de la escuela.",
+       "Govorimo o školi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Iza prijedloga može stajati imenica, *mí, ti, él* … ili glagol u infinitivu. U pitanju prijedlog stoji na samom početku: *¿De qué habláis?* — O čemu govorite?"
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la fiesta",
+       "zabava, slavlje"
+      ],
+      [
+       "el fútbol",
+       "fudbal"
+      ],
+      [
+       "el tiempo",
+       "vrijeme"
+      ],
+      [
+       "la familia",
+       "porodica"
+      ],
+      [
+       "el juego",
+       "igra"
+      ],
+      [
+       "el viaje",
+       "putovanje"
+      ],
+      [
+       "el mar",
+       "more"
+      ],
+      [
+       "la música",
+       "muzika"
+      ],
+      [
+       "llorar",
+       "plakati"
+      ],
+      [
+       "siempre",
+       "uvijek"
+      ],
+      [
+       "mi, mis",
+       "moj, moja; moji, moje"
+      ],
+      [
+       "su",
+       "njegov, njen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "S *a*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ayudar a*",
+       "pomagati (kome; nešto raditi)"
+      ],
+      [
+       "*empezar a*",
+       "početi (nešto raditi)",
+       "*empiezo, empieza*"
+      ],
+      [
+       "*aprender a*",
+       "naučiti (nešto raditi)"
+      ],
+      [
+       "*jugar a*",
+       "igrati (neku igru)",
+       "*juego, juega*"
+      ],
+      [
+       "*invitar a*",
+       "pozvati na"
+      ],
+      [
+       "*parecerse a*",
+       "ličiti na (koga)",
+       "*me parezco, se parece*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a leer.",
+       "Dječak počinje čitati."
+      ],
+      [
+       "Los niños juegan al fútbol.",
+       "Djeca igraju fudbal."
+      ],
+      [
+       "Invito a mis amigos a la fiesta.",
+       "Pozivam svoje prijatelje na zabavu."
+      ],
+      [
+       "Ana se parece a su madre.",
+       "Ana liči na svoju majku."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "S *de*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hablar de*",
+       "govoriti o"
+      ],
+      [
+       "*acordarse de*",
+       "sjećati se",
+       "*me acuerdo, se acuerda*"
+      ],
+      [
+       "*olvidarse de*",
+       "zaboraviti"
+      ],
+      [
+       "*depender de*",
+       "zavisiti od"
+      ],
+      [
+       "*reírse de*",
+       "smijati se (kome, čemu)",
+       "*me río, se ríe*"
+      ],
+      [
+       "*enamorarse de*",
+       "zaljubiti se u"
+      ],
+      [
+       "*dejar de*",
+       "prestati (nešto raditi)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me acuerdo de la canción.",
+       "Ne sjećam se pjesme."
+      ],
+      [
+       "Depende del tiempo.",
+       "To zavisi od vremena."
+      ],
+      [
+       "Luis se ríe del gato.",
+       "Luis se smije mački."
+      ],
+      [
+       "La niña deja de llorar.",
+       "Djevojčica prestaje plakati."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "S *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*pensar en*",
+       "misliti na",
+       "*pienso, piensa*"
+      ],
+      [
+       "*creer en*",
+       "vjerovati u"
+      ],
+      [
+       "*confiar en*",
+       "imati povjerenja u",
+       "*confío, confía*"
+      ],
+      [
+       "*participar en*",
+       "učestvovati u"
+      ],
+      [
+       "*fijarse en*",
+       "obratiti pažnju na"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso mucho en mi familia.",
+       "Mnogo mislim na svoju porodicu."
+      ],
+      [
+       "Confío en ti.",
+       "Imam povjerenja u tebe."
+      ],
+      [
+       "Los alumnos participan en el juego.",
+       "Učenici učestvuju u igri."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "S *con*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*soñar con*",
+       "sanjati o, sanjati (koga, šta)",
+       "*sueño, sueña*"
+      ],
+      [
+       "*casarse con*",
+       "vjenčati se s"
+      ],
+      [
+       "*encontrarse con*",
+       "sresti se s",
+       "*me encuentro, se encuentra*"
+      ],
+      [
+       "*contar con*",
+       "računati na, osloniti se na",
+       "*cuento, cuenta*"
+      ],
+      [
+       "*enfadarse con*",
+       "naljutiti se na"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sueño con vivir junto al mar.",
+       "Sanjam o tome da živim pored mora."
+      ],
+      [
+       "Elena se casa con Pablo.",
+       "Elena se udaje za Pabla."
+      ],
+      [
+       "Siempre cuento contigo.",
+       "Uvijek računam na tebe."
+      ],
+      [
+       "La madre se enfada con el perro.",
+       "Majka se ljuti na psa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "S *por*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*preocuparse por*",
+       "brinuti se za"
+      ],
+      [
+       "*preguntar por*",
+       "pitati za, raspitivati se o"
+      ],
+      [
+       "*interesarse por*",
+       "zanimati se za"
+      ],
+      [
+       "*dar las gracias por*",
+       "zahvaljivati na"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La abuela se preocupa por nosotros.",
+       "Baka se brine za nas."
+      ],
+      [
+       "Un hombre pregunta por ti.",
+       "Neki muškarac pita za tebe."
+      ],
+      [
+       "María se interesa por la música.",
+       "María se zanima za muziku."
+      ],
+      [
+       "Te doy las gracias por la carta.",
+       "Zahvaljujem ti na pismu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Prijedlog može promijeniti značenje glagola:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "contar — *contar con*",
+       "brojati, pričati — računati na"
+      ],
+      [
+       "dejar — *dejar de*",
+       "staviti, ostaviti — prestati"
+      ],
+      [
+       "preguntar a — *preguntar por*",
+       "pitati nekoga — pitati za nekoga"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ponekad prijedloga nema, isto kao u bosanskom: *mirar el árbol* — gledati drvo. Ali ispred osobe u španskom stoji *a*: *mirar a la niña* — gledati djevojčicu."
+    },
+    {
+     "t": "text",
+     "s": "*acordarse de* i *recordar* oba znače „sjećati se“, ali iza *recordar* nema prijedloga: *Recuerdo la canción.* — Sjećam se pjesme."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "O čemu sanjaš?",
+       "¿Con qué sueñas?"
+      ],
+      [
+       "Mislimo na putovanje.",
+       "Pensamos en el viaje."
+      ],
+      [
+       "Dječak liči na svog oca.",
+       "El niño se parece a su padre."
+      ],
+      [
+       "Počinjemo raditi.",
+       "Empezamos a trabajar."
+      ],
+      [
+       "Sjećaš li me se?",
+       "¿Te acuerdas de mí?"
+      ],
+      [
+       "Oni govore o knjizi.",
+       "Hablan del libro."
+      ],
+      [
+       "Učiteljica se brine za učenike.",
+       "La profesora se preocupa por los alumnos."
+      ],
+      [
+       "Ana se udaje za Luisa.",
+       "Ana se casa con Luis."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon 21. lekcije"
+}

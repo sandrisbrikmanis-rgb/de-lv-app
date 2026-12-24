@@ -1,0 +1,471 @@
+{
+ "id": "pageWish",
+ "title": "Želim da…",
+ "subtitle": "quiero que vengas",
+ "intro": "Kad želim da nešto uradi neko drugi, u španskom drugi glagol mijenja oblik. Taj oblik se zove *subjuntivo*; mi ćemo ga zvati konjunktiv.",
+ "sections": [
+  {
+   "title": "Kratak pregled",
+   "b": [
+    {
+     "t": "text",
+     "s": "Želim sam nešto uraditi — infinitiv. Želim da to uradi neko drugi — *que* + konjunktiv."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero cantar.",
+       "Želim pjevati."
+      ],
+      [
+       "Quiero que cantes.",
+       "Želim da pjevaš."
+      ],
+      [
+       "Espero que estés bien.",
+       "Nadam se da si dobro."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dio oblika već znaš iz učtivog imperativa u 7. lekciji: *¡cante!*, *¡abra!*, *¡venga!*. I u izrazima *¡Que estés sano!* i *¡No hables en voz baja!* nalazi se taj oblik."
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "esperar",
+       "nadati se (također: čekati)"
+      ],
+      [
+       "necesitar",
+       "trebati"
+      ],
+      [
+       "aconsejar",
+       "savjetovati"
+      ],
+      [
+       "pedir",
+       "moliti, tražiti"
+      ],
+      [
+       "pido, pide",
+       "molim, on moli"
+      ],
+      [
+       "importante",
+       "važno, važan"
+      ],
+      [
+       "es importante que",
+       "važno je da"
+      ],
+      [
+       "mejor",
+       "bolje, bolji"
+      ],
+      [
+       "es mejor que",
+       "bolje je da"
+      ],
+      [
+       "la verdad",
+       "istina"
+      ],
+      [
+       "el tiempo",
+       "vrijeme"
+      ],
+      [
+       "mañana",
+       "sutra"
+      ],
+      [
+       "temprano",
+       "rano"
+      ],
+      [
+       "ir al médico",
+       "ići ljekaru"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pravilni oblici",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nastavci kao da su zamijenili mjesta: glagoli na *-ar* imaju *e*, a glagoli na *-er* i *-ir* imaju *a*. Oblici za *yo* i *él / ella* jednaki su."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "tú",
+       "cantes",
+       "comas",
+       "vivas"
+      ],
+      [
+       "él / ella",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "nosotros",
+       "cantemos",
+       "comamos",
+       "vivamos"
+      ],
+      [
+       "vosotros",
+       "cantéis",
+       "comáis",
+       "viváis"
+      ],
+      [
+       "ellos / ellas",
+       "canten",
+       "coman",
+       "vivan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quiere que los niños coman la sopa.",
+       "Majka želi da djeca jedu supu."
+      ],
+      [
+       "El profesor quiere que hablemos en voz alta.",
+       "Učitelj želi da govorimo glasno."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ponekad se mijenja slovo da bi glas ostao isti: *llegar* → *llegue*, *buscar* → *busque*, *coger* → *coja*."
+    }
+   ]
+  },
+  {
+   "title": "Nepravilni oblici",
+   "b": [
+    {
+     "t": "text",
+     "s": "Često pomaže oblik *yo* u prezentu. Oduzmi *-o* i dodaj *-a, -as, -a* …: *tengo* → *tenga*, *hago* → *haga*, *vengo* → *venga*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*tener*",
+      "*hacer*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "tú",
+       "tengas",
+       "hagas",
+       "vengas"
+      ],
+      [
+       "él / ella",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "tengamos",
+       "hagamos",
+       "vengamos"
+      ],
+      [
+       "vosotros",
+       "tengáis",
+       "hagáis",
+       "vengáis"
+      ],
+      [
+       "ellos / ellas",
+       "tengan",
+       "hagan",
+       "vengan"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decir → *diga*",
+       "reći"
+      ],
+      [
+       "salir → *salga*",
+       "izaći"
+      ],
+      [
+       "poner → *ponga*",
+       "staviti"
+      ],
+      [
+       "ver → *vea*",
+       "vidjeti"
+      ],
+      [
+       "saber → *sepa*",
+       "znati, umjeti",
+       "treba naučiti, ne slijedi ovo pravilo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Oblike glagola *ser* i *ir* treba naučiti. Kod oblika glagola *estar* pazi na znak naglaska: *esté*, ali *estemos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*estar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "tú",
+       "seas",
+       "vayas",
+       "estés"
+      ],
+      [
+       "él / ella",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "nosotros",
+       "seamos",
+       "vayamos",
+       "estemos"
+      ],
+      [
+       "vosotros",
+       "seáis",
+       "vayáis",
+       "estéis"
+      ],
+      [
+       "ellos / ellas",
+       "sean",
+       "vayan",
+       "estén"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kod glagola na *-ar* i *-er* promjena u *ie* i *ue* ista je kao u prezentu: *cerrar* → *cierre*, ali *cerremos*; *poder* → *pueda*, ali *podamos*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito que vengas mañana.",
+       "Potrebno mi je da sutra dođeš."
+      ],
+      [
+       "Quiero que seas feliz.",
+       "Želim da budeš sretan."
+      ],
+      [
+       "La abuela quiere que Pablo vaya a la escuela.",
+       "Baka želi da Pablo ide u školu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Iza kojih riječi se koristi?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Iza riječi kojima se izražava želja, molba, savjet ili nada, ako drugu radnju vrši druga osoba."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*querer que*",
+       "željeti da"
+      ],
+      [
+       "*necesitar que*",
+       "trebati da"
+      ],
+      [
+       "*pedir que*",
+       "moliti da"
+      ],
+      [
+       "*aconsejar que*",
+       "savjetovati da"
+      ],
+      [
+       "*esperar que*",
+       "nadati se da"
+      ],
+      [
+       "*es importante que*",
+       "važno je da"
+      ],
+      [
+       "*es mejor que*",
+       "bolje je da"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te pido que me ayudes.",
+       "Molim te da mi pomogneš."
+      ],
+      [
+       "Te aconsejo que hables con el profesor.",
+       "Savjetujem ti da razgovaraš s učiteljem."
+      ],
+      [
+       "Espero que Ana tenga tiempo.",
+       "Nadam se da će Ana imati vremena."
+      ],
+      [
+       "Es importante que estudies.",
+       "Važno je da učiš."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ako obje radnje vrši ista osoba, iza *querer*, *necesitar* i *esperar* obično stoji infinitiv: *Espero avanzar.* — Nadam se da ću napredovati."
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Iza *quiero* ne kaže se *para que*, iako u bosanskom i u jednom i u drugom slučaju može stajati „da“. Pravilno je *Quiero que vengas.* — Želim da dođeš."
+    },
+    {
+     "t": "text",
+     "s": "Iza *sé que* (znam da) i *veo que* (vidim da) stoji običan prezent: *Sé que vienes.* — Znam da dolaziš."
+    },
+    {
+     "t": "text",
+     "s": "Iza *decir* moguće je oboje, a značenje se mijenja:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá dice que Luis viene.",
+       "Mama kaže da Luis dolazi."
+      ],
+      [
+       "Mamá dice que Luis venga.",
+       "Mama kaže neka Luis dođe."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Želim da napišeš pismo.",
+       "Quiero que escribas una carta."
+      ],
+      [
+       "Ne želim da izađeš.",
+       "No quiero que salgas."
+      ],
+      [
+       "Nadam se da je djed zdrav.",
+       "Espero que el abuelo esté sano."
+      ],
+      [
+       "Potrebno mi je da to uradiš danas.",
+       "Necesito que lo hagas hoy."
+      ],
+      [
+       "Savjetujem ti da odeš ljekaru. (s *que*)",
+       "Te aconsejo que vayas al médico."
+      ],
+      [
+       "Bolje je da djeca ostanu kod kuće.",
+       "Es mejor que los niños se queden en casa."
+      ],
+      [
+       "María želi da dođemo rano.",
+       "María quiere que vengamos temprano."
+      ],
+      [
+       "Želim reći istinu.",
+       "Quiero decir la verdad."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon 21. lekcije"
+}
