@@ -1,0 +1,534 @@
+{
+ "id": "pageNumbers",
+ "title": "Arvud ja hulk",
+ "subtitle": "treinta y uno, doscientas, la mitad",
+ "intro": "Arve 1–10 sa juba tunned. Siin on suuremad arvud, arvutamine, murdosad ja see, kuidas öelda „liiter piima” ja „rohkem kui sada”.",
+ "sections": [
+  {
+   "title": "Lühike ülevaade",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo treinta y dos libros.",
+       "Mul on kolmkümmend kaks raamatut."
+      ],
+      [
+       "Dos más dos son cuatro.",
+       "Kaks pluss kaks on neli."
+      ],
+      [
+       "Compro un litro de leche.",
+       "Ma ostan liitri piima."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "costar (cuesta, cuestan)",
+       "maksma (hinna kohta)"
+      ],
+      [
+       "el euro",
+       "euro"
+      ],
+      [
+       "la página",
+       "lehekülg"
+      ],
+      [
+       "la persona",
+       "inimene"
+      ],
+      [
+       "el pueblo",
+       "küla"
+      ],
+      [
+       "el litro",
+       "liiter"
+      ],
+      [
+       "el kilo",
+       "kilo, kilogramm"
+      ],
+      [
+       "la harina",
+       "jahu"
+      ],
+      [
+       "la patata",
+       "kartul"
+      ],
+      [
+       "entender (entiendo)",
+       "mõistma, aru saama"
+      ],
+      [
+       "dormir (duermo)",
+       "magama"
+      ],
+      [
+       "comprar",
+       "ostma"
+      ],
+      [
+       "necesitar",
+       "vajama, vaja olema"
+      ],
+      [
+       "beber",
+       "jooma"
+      ],
+      [
+       "estudiar",
+       "õppima"
+      ],
+      [
+       "caro, cara",
+       "kallis"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Arvud 11–100",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "once",
+       "11"
+      ],
+      [
+       "doce",
+       "12"
+      ],
+      [
+       "trece",
+       "13"
+      ],
+      [
+       "catorce",
+       "14"
+      ],
+      [
+       "quince",
+       "15"
+      ],
+      [
+       "dieciséis",
+       "16"
+      ],
+      [
+       "diecisiete",
+       "17"
+      ],
+      [
+       "dieciocho",
+       "18"
+      ],
+      [
+       "diecinueve",
+       "19"
+      ],
+      [
+       "veinte",
+       "20"
+      ],
+      [
+       "veintiuno",
+       "21"
+      ],
+      [
+       "veintidós",
+       "22"
+      ],
+      [
+       "treinta",
+       "30"
+      ],
+      [
+       "treinta y uno",
+       "31"
+      ],
+      [
+       "treinta y dos",
+       "32"
+      ],
+      [
+       "cuarenta",
+       "40"
+      ],
+      [
+       "cincuenta",
+       "50"
+      ],
+      [
+       "sesenta",
+       "60"
+      ],
+      [
+       "setenta",
+       "70"
+      ],
+      [
+       "ochenta",
+       "80"
+      ],
+      [
+       "noventa",
+       "90"
+      ],
+      [
+       "cien",
+       "100"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kuni 29 kirjutatakse arv ühe sõnana: *veinticuatro* (24). Arvudes 31–99 pannakse kümneliste ja üheliste vahele *y*: *cuarenta y cinco* (45). Rõhumärk on sõnades *dieciséis, veintidós, veintitrés, veintiséis* ja ka vormis *veintiún*."
+    },
+    {
+     "t": "text",
+     "s": "Kui arvu lõpus on „üks”, öeldakse meessoost nimisõna ees *veintiún*, *treinta y un*, aga naissoost nimisõna ees *veintiuna*, *treinta y una*. Nimisõna on mitmuses."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi padre tiene cuarenta y un años.",
+       "Minu isa on nelikümmend üks aastat vana."
+      ],
+      [
+       "En la escuela hay veintiuna mesas.",
+       "Koolis on kakskümmend üks lauda."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cien*, *ciento*, *doscientos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Täpselt sada on *cien*; nii öeldakse ka sõna *mil* ees: *cien mil*. Arvudes 101–199 öeldakse *ciento* ja selle järele *y*-d ei panda: *ciento uno* (101), *ciento veinte* (120)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doscientos, doscientas",
+       "200"
+      ],
+      [
+       "trescientos, trescientas",
+       "300"
+      ],
+      [
+       "cuatrocientos, cuatrocientas",
+       "400"
+      ],
+      [
+       "quinientos, quinientas",
+       "500",
+       "eriline vorm"
+      ],
+      [
+       "seiscientos, seiscientas",
+       "600"
+      ],
+      [
+       "setecientos, setecientas",
+       "700",
+       "*sete-*, mitte *siete-*"
+      ],
+      [
+       "ochocientos, ochocientas",
+       "800"
+      ],
+      [
+       "novecientos, novecientas",
+       "900",
+       "*nove-*, mitte *nueve-*"
+      ],
+      [
+       "mil",
+       "1000"
+      ],
+      [
+       "dos mil",
+       "2000"
+      ],
+      [
+       "un millón",
+       "1 000 000"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sajalised 200–900 ühilduvad nimisõnaga: *doscientos libros*, *doscientas casas*. *cien* ja *mil* soo järgi ei muutu. Tuhat on lihtsalt *mil*, ilma sõnata *un*. Kui nimisõna on kohe sõna *millón* järel, pannakse selle ette *de*: *un millón de euros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El coche cuesta cien mil euros.",
+       "Auto maksab sada tuhat eurot."
+      ],
+      [
+       "El libro tiene ciento veinte páginas.",
+       "Raamatus on sada kakskümmend lehekülge."
+      ],
+      [
+       "En el pueblo hay doscientas casas.",
+       "Külas on kakssada maja."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Aastaarvu loetakse nagu tavalist arvu: 2026 on *dos mil veintiséis*, 1985 — *mil novecientos ochenta y cinco*."
+    }
+   ]
+  },
+  {
+   "title": "Arvutamine",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*más*",
+       "pluss"
+      ],
+      [
+       "*menos*",
+       "miinus"
+      ],
+      [
+       "*por*",
+       "korda"
+      ],
+      [
+       "*entre*",
+       "jagatud (millegagi)"
+      ],
+      [
+       "*son*",
+       "on (tulemus)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Diez menos tres son siete.",
+       "Kümme miinus kolm on seitse."
+      ],
+      [
+       "Tres por cinco son quince.",
+       "Kolm korda viis on viisteist."
+      ],
+      [
+       "Veinte entre cuatro son cinco.",
+       "Kakskümmend jagatud neljaga on viis."
+      ],
+      [
+       "¿Cuánto es siete más ocho?",
+       "Kui palju on seitse pluss kaheksa?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kui tulemus on üks, öeldakse *es*: *Tres menos dos es uno.*"
+    }
+   ]
+  },
+  {
+   "title": "Pool, veerand, liiter piima",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la mitad de*",
+       "pool (millestki)"
+      ],
+      [
+       "*un tercio de*",
+       "kolmandik (millestki)"
+      ],
+      [
+       "*un cuarto de*",
+       "veerand",
+       "sageli koos mõõtühikuga: *un cuarto de kilo*"
+      ],
+      [
+       "*una cuarta parte de*",
+       "veerand, neljandik",
+       "sageli rühma või suurema hulga kohta"
+      ],
+      [
+       "*medio, media*",
+       "pool",
+       "ilma sõnata *un*: *medio litro*, *media hora*"
+      ],
+      [
+       "*… y medio, … y media*",
+       "… ja pool",
+       "*un kilo y medio* — poolteist kilo, *dos horas y media* — kaks ja pool tundi"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Liitri, kilo või klaasi järele pannakse *de* ja selle järel artiklit tavaliselt ei ole: *un litro de leche*, *un vaso de agua*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La mitad de los alumnos tienen hermanos.",
+       "Pooltel õpilastel on õdesid või vendi."
+      ],
+      [
+       "Una cuarta parte de los alumnos son niñas.",
+       "Veerand õpilastest on tüdrukud."
+      ],
+      [
+       "Necesito medio kilo de harina.",
+       "Mul on vaja pool kilo jahu."
+      ],
+      [
+       "El abuelo bebe un vaso de agua.",
+       "Vanaisa joob klaasi vett."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Väljendite *la mitad de los alumnos* ja *una cuarta parte de los alumnos* järel on verb sageli mitmuses, aga õige on ka ainsus: *La mitad de los alumnos tiene hermanos.*"
+    }
+   ]
+  },
+  {
+   "title": "Rohkem kui sada; mida …, seda …",
+   "b": [
+    {
+     "t": "text",
+     "s": "Arvu ees on „rohkem kui” *más de* ja „vähem kui” *menos de*. Inimesi või asju võrreldes jääb *que* (12. õppetund): *más alto que yo*. „Umbes” on *unos* või *unas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuesta más de cien euros.",
+       "See maksab rohkem kui sada eurot."
+      ],
+      [
+       "Aquí trabajan menos de diez personas.",
+       "Siin töötab vähem kui kümme inimest."
+      ],
+      [
+       "La profesora tiene unos treinta años.",
+       "Õpetaja on umbes kolmkümmend aastat vana. (naine)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Mida …, seda …” on *cuanto más…, más…* või *cuanto más…, menos…*. Nimisõna ees *cuanto* ühildub: *cuantos más libros*, *cuantas más casas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuanto más estudio, más entiendo.",
+       "Mida rohkem ma õpin, seda rohkem ma mõistan."
+      ],
+      [
+       "Cuanto más trabaja Luis, menos duerme.",
+       "Mida rohkem Luis töötab, seda vähem ta magab."
+      ],
+      [
+       "Cuanto más grande es la casa, más cara es.",
+       "Mida suurem on maja, seda kallim see on."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eesti keeles on nimisõna arvu järel ainsuses: „kakskümmend üks aastat”. Hispaania keeles on see mitmuses: *veintiún años*."
+    },
+    {
+     "t": "text",
+     "s": "*cuarto* tähendab nii „neljas” kui ka „veerand”: *el cuarto día* — neljas päev, *un cuarto de kilo* — veerand kilo."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Minu ema on viiskümmend aastat vana.",
+       "Mi madre tiene cincuenta años."
+      ],
+      [
+       "Raamat maksab viisteist eurot.",
+       "El libro cuesta quince euros."
+      ],
+      [
+       "Koolis on viissada akent.",
+       "En la escuela hay quinientas ventanas."
+      ],
+      [
+       "Kümme miinus neli on kuus.",
+       "Diez menos cuatro son seis."
+      ],
+      [
+       "Ma ostan kilo kartuleid.",
+       "Compro un kilo de patatas."
+      ],
+      [
+       "Ma söön sellest õunast poole. (väljendiga *la mitad*)",
+       "Como la mitad de esta manzana."
+      ],
+      [
+       "Mul on rohkem kui kakskümmend vihikut.",
+       "Tengo más de veinte cuadernos."
+      ],
+      [
+       "Mida rohkem ma loen, seda rohkem ma mõistan.",
+       "Cuanto más leo, más entiendo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 20. õppetundi"
+}

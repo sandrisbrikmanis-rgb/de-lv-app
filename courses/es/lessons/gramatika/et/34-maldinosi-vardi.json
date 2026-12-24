@@ -1,0 +1,395 @@
+{
+ "id": "pageFalseFriends",
+ "title": "Petlikud sõnad",
+ "subtitle": "carta, éxito, gimnasio",
+ "intro": "Mõni hispaania sõna näib tuttav, aga tähendab midagi muud. Siin on need, millega on kerge eksida.",
+ "sections": [
+  {
+   "title": "Näib tuttav, tähendab muud",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermana está en el gimnasio.",
+       "Minu õde on spordisaalis. (mitte gümnaasiumis)"
+      ],
+      [
+       "El conductor abre la puerta.",
+       "Juht avab ukse. (mitte konduktor)"
+      ],
+      [
+       "La película tiene mucho éxito.",
+       "Filmil on suur edu. (mitte inglise *exit*, väljapääs)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el autobús",
+       "buss"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "el curso",
+       "kursus"
+      ],
+      [
+       "la estación",
+       "jaam"
+      ],
+      [
+       "el vestido",
+       "kleit"
+      ],
+      [
+       "la tía",
+       "tädi"
+      ],
+      [
+       "sucio, sucia",
+       "määrdunud, must"
+      ],
+      [
+       "comprar",
+       "ostma"
+      ],
+      [
+       "necesitar",
+       "vajama, vaja olema"
+      ],
+      [
+       "buscar",
+       "otsima"
+      ],
+      [
+       "estudiar",
+       "õppima"
+      ],
+      [
+       "cerca de",
+       "millegi lähedal"
+      ],
+      [
+       "el restaurante",
+       "restoran"
+      ],
+      [
+       "trae",
+       "toob"
+      ],
+      [
+       "interesante",
+       "huvitav"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Meenutab eesti või rahvusvahelist sõna",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la carta*",
+       "kiri",
+       "meenutab sõna „kaart”; tähendab küll mängukaarti, aga mitte maakaarti"
+      ],
+      [
+       "*el conductor*",
+       "(auto, bussi) juht",
+       "meenutab sõna „konduktor”"
+      ],
+      [
+       "*la firma*",
+       "allkiri",
+       "meenutab sõna „firma”; harvem tähendab ka ettevõtet"
+      ],
+      [
+       "*el gimnasio*",
+       "spordisaal",
+       "meenutab sõna „gümnaasium”"
+      ],
+      [
+       "*el instituto*",
+       "keskkool (Hispaanias)",
+       "meenutab sõna „instituut”; mõnikord tähendab ka instituuti"
+      ],
+      [
+       "*la mermelada*",
+       "moos",
+       "meenutab sõna „marmelaad”, mis on eesti keeles enamasti kompvek"
+      ],
+      [
+       "*la novela*",
+       "romaan",
+       "meenutab sõna „novell”"
+      ],
+      [
+       "*el profesor*",
+       "õpetaja, ka õppejõud",
+       "meenutab sõna „professor”"
+      ],
+      [
+       "*asistir a*",
+       "kohal käima, osalema",
+       "meenutab sõna „assisteerima”"
+      ],
+      [
+       "*actualmente*",
+       "praegu",
+       "meenutab sõna „aktuaalne”; ei ole ka inglise *actually* (tegelikult)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito tu firma aquí.",
+       "Mul on siia sinu allkirja vaja."
+      ],
+      [
+       "Mi hermano estudia en el instituto.",
+       "Minu vend õpib keskkoolis."
+      ],
+      [
+       "Los niños comen pan con mermelada.",
+       "Lapsed söövad leiba moosiga."
+      ],
+      [
+       "Leo una novela muy larga.",
+       "Ma loen väga pikka romaani."
+      ],
+      [
+       "Luis asiste a un curso de español.",
+       "Luis käib hispaania keele kursusel."
+      ],
+      [
+       "Actualmente vivimos en Riga.",
+       "Praegu elame me Riias."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Meenutab inglise sõna",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*constipado*",
+       "külmetunud, nohus",
+       "meenutab sõna *constipated* (kõhukinnisusega)"
+      ],
+      [
+       "*embarazada*",
+       "rase, lapseootel",
+       "meenutab sõna *embarrassed* (piinlikkust tundev)"
+      ],
+      [
+       "*el éxito*",
+       "edu",
+       "meenutab sõna *exit* (väljapääs)"
+      ],
+      [
+       "*largo*",
+       "pikk",
+       "meenutab sõna *large* (suur); pika inimese kohta öeldakse *alto*"
+      ],
+      [
+       "*la librería*",
+       "raamatupood",
+       "meenutab sõna *library* (raamatukogu)"
+      ],
+      [
+       "*once*",
+       "üksteist",
+       "meenutab sõna *once* (üks kord)"
+      ],
+      [
+       "*el pariente*",
+       "sugulane",
+       "meenutab sõna *parent* (isa või ema)"
+      ],
+      [
+       "*la ropa*",
+       "riided",
+       "meenutab sõna *rope* (köis); hispaania keeles ainsuses: *la ropa está …*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo está constipado y se queda en casa.",
+       "Pablo on külmetunud ja jääb koju."
+      ],
+      [
+       "Mi tía está embarazada.",
+       "Minu tädi on rase."
+      ],
+      [
+       "El vestido es muy largo.",
+       "Kleit on väga pikk."
+      ],
+      [
+       "Compro libros en esta librería.",
+       "Ma ostan raamatuid sellest raamatupoest."
+      ],
+      [
+       "Mis parientes viven en Sevilla.",
+       "Minu sugulased elavad Sevillas."
+      ],
+      [
+       "La ropa está en el armario.",
+       "Riided on kapis."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*constipado* öeldakse selles tähenduses Hispaanias. Kõikjal saadakse aru ka sõnast *resfriado*."
+    }
+   ]
+  },
+  {
+   "title": "Kuidas siis seda öelda?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "kaart (maakaart)",
+       "*el mapa*"
+      ],
+      [
+       "pangakaart",
+       "*la tarjeta*"
+      ],
+      [
+       "firma, ettevõte",
+       "*la empresa*"
+      ],
+      [
+       "raamatukogu",
+       "*la biblioteca*"
+      ],
+      [
+       "väljapääs",
+       "*la salida*"
+      ],
+      [
+       "suur",
+       "*grande*"
+      ],
+      [
+       "vanemad (isa ja ema)",
+       "*los padres*"
+      ],
+      [
+       "üks kord",
+       "*una vez*"
+      ],
+      [
+       "tegelikult",
+       "*en realidad*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Busco la estación en el mapa.",
+       "Ma otsin kaardilt jaama."
+      ],
+      [
+       "¿Dónde está la salida?",
+       "Kus on väljapääs?"
+      ],
+      [
+       "Mis padres trabajan en una empresa grande.",
+       "Minu vanemad töötavad suures ettevõttes."
+      ],
+      [
+       "En realidad, no tengo tiempo.",
+       "Tegelikult ei ole mul aega."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ühel sõnal võib olla mitu tähendust. Restoranis on *la carta* menüü: *¿Nos trae la carta?* — Kas te toote meile menüü?"
+    },
+    {
+     "t": "text",
+     "s": "Paljud rahvusvahelised sõnad tähendavad siiski seda, mida arvad: *el hotel, el restaurante, la música*. Kui sõna tundub lauses imelik, vaata see sõnaraamatust järele."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vanaisa kiri on väga pikk.",
+       "La carta del abuelo es muy larga."
+      ],
+      [
+       "Kus sinu allkiri on?",
+       "¿Dónde está tu firma?"
+      ],
+      [
+       "Bussijuht on haige. (mees; sõnaga *conductor*)",
+       "El conductor del autobús está enfermo."
+      ],
+      [
+       "Praegu töötan ma ühes koolis. (sõnaga *actualmente*)",
+       "Actualmente trabajo en una escuela."
+      ],
+      [
+       "Raamatupood on raamatukogu lähedal.",
+       "La librería está cerca de la biblioteca."
+      ],
+      [
+       "María on rase.",
+       "María está embarazada."
+      ],
+      [
+       "Riided on määrdunud.",
+       "La ropa está sucia."
+      ],
+      [
+       "See romaan on huvitav.",
+       "Esta novela es interesante."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 21. õppetundi"
+}

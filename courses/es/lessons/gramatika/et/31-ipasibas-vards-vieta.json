@@ -1,0 +1,347 @@
+{
+ "id": "pageAdjectivePlace",
+ "title": "Omadussõna vorm ja koht",
+ "subtitle": "un buen libro, un viejo amigo",
+ "intro": "Hispaania keeles on omadussõna tavaliselt nimisõna järel. Mõni sõna muutub nimisõna ees lühemaks ja mõne sõna tähendus sõltub kohast.",
+ "sections": [
+  {
+   "title": "Lühike ülevaade",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo un coche rojo.",
+       "Mul on punane auto."
+      ],
+      [
+       "Pablo es un buen amigo.",
+       "Pablo on hea sõber."
+      ],
+      [
+       "Pablo es un viejo amigo.",
+       "Pablo on ammune sõber."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguno, alguna",
+       "mõni"
+      ],
+      [
+       "cualquiera",
+       "ükskõik milline"
+      ],
+      [
+       "nuevo, nueva",
+       "uus"
+      ],
+      [
+       "viejo, vieja",
+       "vana"
+      ],
+      [
+       "solo, sola",
+       "üksi"
+      ],
+      [
+       "comprar",
+       "ostma"
+      ],
+      [
+       "pobre",
+       "vaene; õnnetu, vaeseke"
+      ],
+      [
+       "el dinero",
+       "raha"
+      ],
+      [
+       "el pintor",
+       "maalikunstnik"
+      ],
+      [
+       "la camisa",
+       "särk"
+      ],
+      [
+       "la idea",
+       "mõte, idee"
+      ],
+      [
+       "el mes",
+       "kuu (jaanuar, veebruar …)"
+      ],
+      [
+       "enero",
+       "jaanuar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lühike vorm: *buen*, *algún*, *gran*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Need sõnad kaotavad lõpu *-o* vahetult ainsuses oleva meessoost nimisõna ees. Sõnu *ningún*, *primer* ja *tercer* sa juba tunned."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*bueno → un buen día*",
+       "hea päev",
+       "aga *una buena idea*"
+      ],
+      [
+       "*malo → un mal día*",
+       "halb päev",
+       "aga *una mala idea*"
+      ],
+      [
+       "*alguno → algún libro*",
+       "mõni raamat",
+       "aga *alguna casa*"
+      ],
+      [
+       "*ninguno → ningún libro*",
+       "mitte ükski raamat",
+       "aga *ninguna casa*"
+      ],
+      [
+       "*primero → el primer día*",
+       "esimene päev",
+       "aga *la primera casa*"
+      ],
+      [
+       "*tercero → el tercer día*",
+       "kolmas päev",
+       "aga *la tercera casa*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kaks sõna on lühemad nii mees- kui ka naissoost nimisõna ees ainsuses:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*grande → un gran pintor, una gran idea*",
+       "suurepärane maalikunstnik, suurepärane idee"
+      ],
+      [
+       "*cualquiera → cualquier día, cualquier casa*",
+       "ükskõik milline päev, ükskõik milline maja"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy es un mal día.",
+       "Täna on halb päev."
+      ],
+      [
+       "¿Hay algún libro en la mesa?",
+       "Kas laual on mõni raamat?"
+      ],
+      [
+       "Enero es el primer mes del año.",
+       "Jaanuar on aasta esimene kuu."
+      ],
+      [
+       "Puedes venir cualquier día.",
+       "Sa võid tulla ükskõik millisel päeval."
+      ],
+      [
+       "¿Qué lápiz quieres? — Cualquiera.",
+       "Millist pliiatsit sa tahad? — Ükskõik millist."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Viimases vastuses nimisõna ei ole, seepärast on seal täisvorm *cualquiera*. Ka mitmuses on täisvorm: *buenos amigos*, *grandes ideas*."
+    }
+   ]
+  },
+  {
+   "title": "Tavaline koht — nimisõna järel",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nimisõna järele pannakse tavaliselt omadussõnad, mis näitavad värvi, kuju või suurust. *bueno* ja *malo* on sageli ka nimisõna ees."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis compra una camisa blanca.",
+       "Luis ostab valge särgi."
+      ],
+      [
+       "María tiene una mochila pequeña.",
+       "Maríal on väike koolikott."
+      ],
+      [
+       "Es una buena idea.",
+       "See on hea mõte."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Koht võib tähendust muuta",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*un viejo amigo*",
+       "ammune sõber",
+       "sõprus on kestnud kaua"
+      ],
+      [
+       "*un amigo viejo*",
+       "vana sõber",
+       "ta on eakas"
+      ],
+      [
+       "*un pobre hombre*",
+       "vaene mees, vaeseke",
+       "temast on kahju"
+      ],
+      [
+       "*un hombre pobre*",
+       "vaene mees",
+       "tal ei ole raha"
+      ],
+      [
+       "*un gran hombre*",
+       "suurmees, silmapaistev inimene",
+       "oma tegude poolest"
+      ],
+      [
+       "*un hombre grande*",
+       "suurt kasvu mees",
+       "suuruse poolest"
+      ],
+      [
+       "*mi nuevo coche*",
+       "minu uus auto",
+       "teine kui varem, võib olla ka kasutatud"
+      ],
+      [
+       "*un coche nuevo*",
+       "uus auto",
+       "tavaliselt: täiesti uus, kasutamata"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana es una vieja amiga de mi madre.",
+       "Ana on minu ema ammune sõbranna."
+      ],
+      [
+       "El abuelo tiene un amigo muy viejo.",
+       "Vanaisal on üks väga vana sõber. (sõber on eakas)"
+      ],
+      [
+       "El pobre hombre está enfermo.",
+       "Vaene mees on haige. (temast on kahju)"
+      ],
+      [
+       "Es un hombre pobre, no tiene dinero.",
+       "Ta on vaene mees, tal ei ole raha."
+      ],
+      [
+       "Goya es un gran pintor.",
+       "Goya on suurepärane maalikunstnik."
+      ],
+      [
+       "Mario es un hombre grande.",
+       "Mario on suurt kasvu mees."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "See ei ole range reegel: mõnikord näitab tähendust ainult ülejäänud lause. Näiteks *una gran ciudad* võib olla nii suurepärane kui ka suur linn."
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eesti keeles on omadussõna nimisõna ees: „punane lill”. Hispaania keeles öeldakse *una flor roja*, mitte *una roja flor*. Ka eesti „vana sõber” ja „vaene mees” on kahe tähendusega, hispaania keeles näitab vahet omadussõna koht."
+    },
+    {
+     "t": "text",
+     "s": "Lühikest vormi kasutatakse ainult nimisõna ees: *un buen libro*, aga *El libro es bueno.* — Raamat on hea."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mul on must koer.",
+       "Tengo un perro negro."
+      ],
+      [
+       "Täna on hea päev. (omadussõna nimisõna ees)",
+       "Hoy es un buen día."
+      ],
+      [
+       "Kas sul on mõni pliiats? (sõna *alguno* lühikese vormiga)",
+       "¿Tienes algún lápiz?"
+      ],
+      [
+       "Sa võid võtta ükskõik millise raamatu. (verbiga *coger*)",
+       "Puedes coger cualquier libro."
+      ],
+      [
+       "Täna on kolmas päev.",
+       "Hoy es el tercer día."
+      ],
+      [
+       "Luis ja Pablo on vanad sõbrad. (sõprus on kestnud kaua)",
+       "Luis y Pablo son viejos amigos."
+      ],
+      [
+       "Madrid on suur linn. (omadussõna nimisõna järel)",
+       "Madrid es una ciudad grande."
+      ],
+      [
+       "Vaene naine on üksi. (temast on kahju)",
+       "La pobre mujer está sola."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 20. õppetundi"
+}

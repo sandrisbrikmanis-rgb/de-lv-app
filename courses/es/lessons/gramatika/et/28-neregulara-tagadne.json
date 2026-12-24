@@ -1,0 +1,588 @@
+{
+ "id": "pageIrregularPresent",
+ "title": "Ma tean, kuulen, näen: ebareeglipärane olevik",
+ "subtitle": "sé, oigo, veo, traigo, conduzco",
+ "intro": "Mõnel sageli kasutataval verbil on olevikus ebatavalised vormid. Kõige sagedamini on ebatavaline ainult vorm *yo* — „mina”.",
+ "sections": [
+  {
+   "title": "Lühike ülevaade",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé.",
+       "Ma ei tea."
+      ],
+      [
+       "No oigo nada.",
+       "Ma ei kuule midagi."
+      ],
+      [
+       "Veo el río.",
+       "Ma näen jõge."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mitut sellist *yo*-vormi sa juba tunned:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hago, pongo, salgo*",
+       "ma teen, panen, lähen välja",
+       "ülejäänud vormid on tavalised"
+      ],
+      [
+       "*tengo, vengo, digo*",
+       "mul on, ma tulen, ma ütlen",
+       "muutuvad ka teised: *tienes, vienes, dices*"
+      ],
+      [
+       "*doy, voy, estoy, soy*",
+       "ma annan, lähen, olen (*estar*), olen (*ser*)",
+       "lõpus on *-oy*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sellel lehel õpid veel kolme rühma: ainult *yo*-vorm (*sé, veo, traigo*), *-zco* (*conduzco*) ja *-y-* (*huyo, oyes*). Lõpus on ka kaks eraldi sõna: *oler* ja *reír*."
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "saber",
+       "teadma; oskama"
+      ],
+      [
+       "ver",
+       "nägema; vaatama"
+      ],
+      [
+       "traer",
+       "tooma (siia)"
+      ],
+      [
+       "caer, caerse",
+       "kukkuma"
+      ],
+      [
+       "conocer",
+       "tundma (kedagi või midagi)"
+      ],
+      [
+       "conducir",
+       "autot juhtima"
+      ],
+      [
+       "traducir",
+       "tõlkima"
+      ],
+      [
+       "ofrecer",
+       "pakkuma"
+      ],
+      [
+       "agradecer",
+       "tänulik olema, tänama (millegi eest)"
+      ],
+      [
+       "huir",
+       "põgenema"
+      ],
+      [
+       "construir",
+       "ehitama"
+      ],
+      [
+       "oír",
+       "kuulma"
+      ],
+      [
+       "oler",
+       "lõhnama; nuusutama"
+      ],
+      [
+       "reír, reírse",
+       "naerma"
+      ],
+      [
+       "la cena",
+       "õhtusöök"
+      ],
+      [
+       "la televisión",
+       "televiisor, televisioon"
+      ],
+      [
+       "la cama",
+       "voodi"
+      ],
+      [
+       "a veces",
+       "mõnikord"
+      ],
+      [
+       "nada",
+       "mitte miski, mitte midagi"
+      ],
+      [
+       "tu",
+       "sinu"
+      ],
+      [
+       "mi",
+       "minu"
+      ],
+      [
+       "el ruido",
+       "müra"
+      ],
+      [
+       "el ratón",
+       "hiir"
+      ],
+      [
+       "el vecino",
+       "naaber"
+      ],
+      [
+       "nadar",
+       "ujuma"
+      ],
+      [
+       "la ayuda",
+       "abi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ebatavaline on ainult *yo*-vorm",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*saber*",
+      "*ver*",
+      "*traer*",
+      "*caer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sé",
+       "veo",
+       "traigo",
+       "caigo"
+      ],
+      [
+       "tú",
+       "sabes",
+       "ves",
+       "traes",
+       "caes"
+      ],
+      [
+       "él / ella",
+       "sabe",
+       "ve",
+       "trae",
+       "cae"
+      ],
+      [
+       "nosotros",
+       "sabemos",
+       "vemos",
+       "traemos",
+       "caemos"
+      ],
+      [
+       "vosotros",
+       "sabéis",
+       "veis",
+       "traéis",
+       "caéis"
+      ],
+      [
+       "ellos / ellas",
+       "saben",
+       "ven",
+       "traen",
+       "caen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar.",
+       "Ma oskan ujuda."
+      ],
+      [
+       "No sé quién canta.",
+       "Ma ei tea, kes laulab."
+      ],
+      [
+       "No veo mucho la televisión.",
+       "Ma ei vaata palju televiisorit."
+      ],
+      [
+       "Traigo pan para la cena.",
+       "Ma toon õhtusöögiks leiba."
+      ],
+      [
+       "A veces me caigo de la cama.",
+       "Mõnikord kukun ma voodist välja."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*traer* — siia tooma, *llevar* — ära või sinna viima: *Te traigo un vaso de agua.* — Ma toon sulle klaasi vett. Vahe on sama mis eesti sõnadel „tooma” ja „viima”."
+    }
+   ]
+  },
+  {
+   "title": "*-zco*: *conozco, conduzco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui lõpu *-cer* või *-cir* ees on täishäälik, lõpeb vorm *yo* tavaliselt *-zco*-ga. Ülejäänud vormid on tavalised. Erandeid *hacer* → *hago* ja *decir* → *digo* sa juba tunned."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*conocer*",
+      "*conducir*",
+      "*ofrecer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "conozco",
+       "conduzco",
+       "ofrezco"
+      ],
+      [
+       "tú",
+       "conoces",
+       "conduces",
+       "ofreces"
+      ],
+      [
+       "él / ella",
+       "conoce",
+       "conduce",
+       "ofrece"
+      ],
+      [
+       "nosotros",
+       "conocemos",
+       "conducimos",
+       "ofrecemos"
+      ],
+      [
+       "vosotros",
+       "conocéis",
+       "conducís",
+       "ofrecéis"
+      ],
+      [
+       "ellos / ellas",
+       "conocen",
+       "conducen",
+       "ofrecen"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "traducir → *traduzco*",
+       "ma tõlgin"
+      ],
+      [
+       "agradecer → *agradezco*",
+       "ma tänan"
+      ],
+      [
+       "obedecer → *obedezco*",
+       "ma kuulan sõna (16. õppetund)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Conduces tú o conduzco yo?",
+       "Kas juhid sina või juhin mina?"
+      ],
+      [
+       "Traduzco una carta.",
+       "Ma tõlgin kirja."
+      ],
+      [
+       "Te agradezco la ayuda.",
+       "Ma tänan sind abi eest."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*conducir* öeldakse Hispaanias. Mehhikos on „autot juhtima” tavaliselt *manejar*."
+    }
+   ]
+  },
+  {
+   "title": "*sé* või *conozco*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*saber*",
+       "fakti teadma; midagi teha oskama"
+      ],
+      [
+       "*conocer*",
+       "inimest, kohta või asja tundma"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé dónde vive Ana.",
+       "Ma tean, kus Ana elab."
+      ],
+      [
+       "Conozco a Ana.",
+       "Ma tunnen Anat."
+      ],
+      [
+       "¿Conoces esta ciudad?",
+       "Kas sa tunned seda linna?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kui verbi *conocer* järel nimetatakse inimest, pannakse tema ette *a*: *Conozco a tu padre.* — Ma tunnen sinu isa."
+    }
+   ]
+  },
+  {
+   "title": "*y*-ga: *huyo, oyes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-uir*-lõpulistel verbidel ja verbil *oír* ilmub lõppude *-o, -es, -e, -en* ette *y*. Vormides *nosotros* ja *vosotros* seda ei ole. Erand on *yo oigo*. Verbi *seguir* kohta see ei käi: *sigo, sigues* (16. õppetund)."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*huir*",
+      "*construir*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huyo",
+       "construyo",
+       "oigo"
+      ],
+      [
+       "tú",
+       "huyes",
+       "construyes",
+       "oyes"
+      ],
+      [
+       "él / ella",
+       "huye",
+       "construye",
+       "oye"
+      ],
+      [
+       "nosotros",
+       "huimos",
+       "construimos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "huis",
+       "construís",
+       "oís"
+      ],
+      [
+       "ellos / ellas",
+       "huyen",
+       "construyen",
+       "oyen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El ratón huye del gato.",
+       "Hiir põgeneb kassi eest."
+      ],
+      [
+       "Mi vecino construye una casa.",
+       "Minu naaber ehitab maja."
+      ],
+      [
+       "¿Me oyes? — No, no te oigo.",
+       "Kas sa kuuled mind? — Ei, ma ei kuule sind."
+      ],
+      [
+       "Los niños oyen un ruido.",
+       "Lapsed kuulevad müra."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Veel kaks: *huele* ja *río*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*oler* muutub nagu *poder* (o → ue), aga sõna alguses kirjutatakse *ue* ette *h*. *reír* muutub nagu *decir* (e → i) ja kõigis vormides on *í* peal rõhumärk. Kõnes öeldakse sageli *reírse*: *me río*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*oler*",
+      "*reír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huelo",
+       "río"
+      ],
+      [
+       "tú",
+       "hueles",
+       "ríes"
+      ],
+      [
+       "él / ella",
+       "huele",
+       "ríe"
+      ],
+      [
+       "nosotros",
+       "olemos",
+       "reímos"
+      ],
+      [
+       "vosotros",
+       "oléis",
+       "reís"
+      ],
+      [
+       "ellos / ellas",
+       "huelen",
+       "ríen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué bien huele la sopa!",
+       "Kui hästi supp lõhnab!"
+      ],
+      [
+       "Los niños se ríen mucho.",
+       "Lapsed naeravad palju."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ära kasuta ebatavalist *yo*-vormi teiste isikute puhul: *conduzco*, aga *conduces*; *traigo*, aga *traes*."
+    },
+    {
+     "t": "text",
+     "s": "*sé* rõhumärgiga on „ma tean”, aga *se* ilma märgita on „end, endale”. *río* on nii „ma naeran” kui ka „jõgi”."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ma ei tea, kus Pablo on.",
+       "No sé dónde está Pablo."
+      ],
+      [
+       "Ma näen kahte kassi.",
+       "Veo dos gatos."
+      ],
+      [
+       "Ma kuulen sind hästi.",
+       "Te oigo bien."
+      ],
+      [
+       "Ma toon vett. (olevik)",
+       "Traigo agua."
+      ],
+      [
+       "Ma ei tunne sinu õde.",
+       "No conozco a tu hermana."
+      ],
+      [
+       "Täna ma autot ei juhi. (verbiga *conducir*, ilma sõnata „auto”)",
+       "Hoy no conduzco."
+      ],
+      [
+       "Kassid põgenevad koera eest.",
+       "Los gatos huyen del perro."
+      ],
+      [
+       "Me ehitame maja.",
+       "Construimos una casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 21. õppetundi"
+}

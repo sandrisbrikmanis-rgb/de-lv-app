@@ -1,0 +1,364 @@
+{
+ "id": "pageItThat",
+ "title": "See, seda ja „mulle selle”",
+ "subtitle": "lo, eso, me lo, se lo",
+ "intro": "Kuidas öelda „see” või „seda” terve mõtte kohta ja kuidas öelda ühes lauses nii kellele kui ka mida: „ma annan selle sulle”. Üksikuid väikesi sõnu *me, te, lo, le* tunned sa juba lehelt „Asesõnad”.",
+ "sections": [
+  {
+   "title": "Lühike ülevaade",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No lo entiendo.",
+       "Ma ei mõista seda."
+      ],
+      [
+       "Eso no es verdad.",
+       "See ei ole tõsi."
+      ],
+      [
+       "¿El libro? Te lo doy.",
+       "Raamat? Ma annan selle sulle."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "entender (entiendo)",
+       "mõistma, aru saama"
+      ],
+      [
+       "saber (sé)",
+       "teadma"
+      ],
+      [
+       "la verdad",
+       "tõde"
+      ],
+      [
+       "fácil",
+       "kerge, lihtne"
+      ],
+      [
+       "la montaña",
+       "mägi"
+      ],
+      [
+       "la foto",
+       "foto"
+      ],
+      [
+       "enseñar",
+       "näitama; õpetama"
+      ],
+      [
+       "explicar",
+       "selgitama"
+      ],
+      [
+       "los abuelos",
+       "vanavanemad"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*lo* — „seda” terve mõtte kohta",
+   "b": [
+    {
+     "t": "text",
+     "s": "*lo* ei tähenda ainult „teda” või „seda” ühe asja kohta, vaid ka kõike, mis äsja öeldi. Siis *lo* ei muutu."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana está enferma. — Ya lo sé.",
+       "Ana on haige. — Ma juba tean seda."
+      ],
+      [
+       "¿Quién lo dice?",
+       "Kes seda ütleb?"
+      ],
+      [
+       "No lo sé.",
+       "Ma ei tea seda."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kui „see” on lause alus ja seda eriliselt ei rõhutata, jäetakse see ära: *Es fácil.* — See on lihtne."
+    }
+   ]
+  },
+  {
+   "title": "*esto*, *eso*, *aquello*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*esto*",
+       "see (siin)",
+       "minu juures; see, mida ma praegu ütlen või näitan"
+      ],
+      [
+       "*eso*",
+       "see",
+       "sinu juures; see, mida sa just ütlesid"
+      ],
+      [
+       "*aquello*",
+       "see (seal)",
+       "meist kaugel või ammu"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Neid sõnu kasutatakse, kui asja ei nimetata või kui jutt on tervest mõttest. Need ei muutu ja nende järel ei ole nimisõna: *ese libro* — see raamat, aga *eso* — see."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué es eso?",
+       "Mis see on?"
+      ],
+      [
+       "Esto me gusta mucho.",
+       "See meeldib mulle väga. (see, mis on minu juures)"
+      ],
+      [
+       "¿Ves aquello en la montaña?",
+       "Kas sa näed seda seal mäe peal?"
+      ],
+      [
+       "No quiero hablar de eso.",
+       "Ma ei taha sellest rääkida."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Eessõna järel öeldakse mõtte kohta *eso* või *esto*, mitte *lo*: *con eso* — sellega. Kui „seda” on sihitis ja seisab lause alguses, lisatakse verbi ette tavaliselt veel *lo*: *Eso ya lo sé.* — Seda ma juba tean."
+    }
+   ]
+  },
+  {
+   "title": "Kellele ja mida: *me lo*, *te la*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kõigepealt öeldakse, kellele (*me, te, nos, os*), siis — mida (*lo, la, los, las*). Mõlemad on verbi ees. *lo, la, los, las* ühilduvad asjaga."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿La llave? Ana me la da.",
+       "Võti? Ana annab selle mulle."
+      ],
+      [
+       "¿Las fotos? Os las enseño mañana.",
+       "Fotod? Ma näitan neid teile homme. (sõpradele)"
+      ],
+      [
+       "¿Los platos? La abuela nos los da.",
+       "Taldrikud? Vanaema annab need meile."
+      ],
+      [
+       "No te lo digo.",
+       "Ma ei ütle seda sulle."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Samamoodi on väljenditega *me pongo*, *me lavo*: *¿El gorro? Me lo pongo.* — Müts? Ma panen selle pähe."
+    }
+   ]
+  },
+  {
+   "title": "*le* muutub sõnaks *se*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sõnade *lo, la, los, las* ees *le* ja *les* ei kasutata. Nende asemel öeldakse *se*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*le* + *lo* → *se lo*",
+       "talle või teile (viisakalt, ühele) — selle"
+      ],
+      [
+       "*le* + *la* → *se la*",
+       "talle või teile (viisakalt, ühele) — selle"
+      ],
+      [
+       "*les* + *lo* → *se lo*",
+       "neile või teile (viisakalt, mitmele) — selle"
+      ],
+      [
+       "*les* + *las* → *se las*",
+       "neile või teile (viisakalt, mitmele) — need"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Le doy el libro.",
+       "Ma annan talle raamatu."
+      ],
+      [
+       "Se lo doy.",
+       "Ma annan selle talle. (raamatu)"
+      ],
+      [
+       "¿Las flores? Se las doy a los abuelos.",
+       "Lilled? Ma annan need vanavanematele."
+      ],
+      [
+       "Señora García, se lo explico mañana.",
+       "Proua García, ma selgitan seda teile homme."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Se lo doy* võib käia mehe, naise, mitme inimese või viisakalt „teie” kohta. Kui ei ole selge, kellele, lisatakse *a él*, *a ella*, *a Pablo*: *Se lo doy a ella.* — Ma annan selle talle (naisele)."
+    }
+   ]
+  },
+  {
+   "title": "*dármelo*, *dámelo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Põhivormi ja käsu järel kirjutatakse mõlemad väikesed sõnad verbiga kokku. Järjekord jääb samaks: kellele, siis mida. Kirjutatakse rõhumärk, sest rõhk jääb vanale kohale. Kui verbe on kaks (*puedes dar*, *quiero decir*), võib mõlemad väikesed sõnad panna ka esimese verbi ette: *¿Puedes dármelo?* = *¿Me lo puedes dar?*"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dar → *dármelo*",
+       "selle mulle andma"
+      ],
+      [
+       "decir → *decírselo*",
+       "seda talle ütlema"
+      ],
+      [
+       "¡da! → *¡dámelo!*",
+       "anna see mulle!"
+      ],
+      [
+       "¡di! → *¡dímelo!*",
+       "ütle seda mulle!"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Puedes dármelo?",
+       "Kas sa saad selle mulle anda?"
+      ],
+      [
+       "¿Me lo puedes dar?",
+       "Kas sa saad selle mulle anda?"
+      ],
+      [
+       "Quiero decírselo a Ana.",
+       "Ma tahan seda Anale öelda."
+      ],
+      [
+       "¿La carta? ¡Dámela, por favor!",
+       "Kiri? Palun anna see mulle!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Keelus on väikesed sõnad eraldi, verbi ees: *No me lo digas.* — Ära ütle mulle seda! Sellest räägib leht „Ära tee!”."
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eesti keeles võib öelda nii „ma annan selle sulle” kui ka „ma annan sulle selle”. Hispaania keeles on järjekord ainult üks: *te lo doy*, mitte *lo te doy*."
+    },
+    {
+     "t": "text",
+     "s": "Eesti keeles piisab sageli vastusest „ma ei tea” või „ma ei mõista”. Hispaania keeles lisatakse kindla mõtte kohta tavaliselt *lo*: *No lo sé.* — Ma ei tea."
+    },
+    {
+     "t": "text",
+     "s": "*Se lo doy* ei tähenda „endale”: see *se* on ainult sõna *le* või *les* teine kuju."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kes seda teab? (terve mõtte kohta)",
+       "¿Quién lo sabe?"
+      ],
+      [
+       "See ei meeldi mulle. (see, mida sa just ütlesid; alusta sõnaga *eso*)",
+       "Eso no me gusta."
+      ],
+      [
+       "Mida sa sellega teed? (asi on sinu juures)",
+       "¿Qué haces con eso?"
+      ],
+      [
+       "Pliiatsid? Õpetaja annab need meile.",
+       "¿Los lápices? El profesor nos los da."
+      ],
+      [
+       "Leib? Ma annan selle vanaisale.",
+       "¿El pan? Se lo doy al abuelo."
+      ],
+      [
+       "Vihik? Anna see mulle!",
+       "¿El cuaderno? ¡Dámelo!"
+      ],
+      [
+       "Ma tahan seda sulle öelda. (väikesed sõnad lõpus)",
+       "Quiero decírtelo."
+      ],
+      [
+       "Luis ei ütle seda meile.",
+       "Luis no nos lo dice."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 21. õppetundi"
+}

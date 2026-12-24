@@ -1,0 +1,586 @@
+{
+ "id": "pageSpelling",
+ "title": "Muutuv täht ja rõhumärk",
+ "subtitle": "busqué, cojo, lápices, envío",
+ "intro": "Mõnes vormis muutub täht, et häälik jääks samaks. Väike rõhumärk aga võib muuta sõna tähendust.",
+ "sections": [
+  {
+   "title": "Häälik jääb, täht muutub",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer busqué la llave.",
+       "Eile otsisin ma võtit. (*buscar*)"
+      ],
+      [
+       "Cojo una manzana de la cesta.",
+       "Ma võtan korvist õuna. (*coger*)"
+      ],
+      [
+       "Los lápices son rojos.",
+       "Pliiatsid on punased. (*el lápiz*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tähti *c* ja *g* hääldatakse *e* ja *i* ees teisiti kui *a*, *o* ja *u* ees. Seepärast tuleb lõpu muutudes mõnikord muuta ka täht selle ees. Tähte *z* tavaliselt *e* ja *i* ette ei kirjutata, selle asemel kirjutatakse *c*."
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "buscar",
+       "otsima"
+      ],
+      [
+       "llegar",
+       "kohale jõudma, saabuma"
+      ],
+      [
+       "empezar",
+       "algama, hakkama"
+      ],
+      [
+       "pagar",
+       "maksma"
+      ],
+      [
+       "sacar",
+       "välja võtma"
+      ],
+      [
+       "recoger",
+       "ära korjama, kokku koguma"
+      ],
+      [
+       "proteger",
+       "kaitsma"
+      ],
+      [
+       "seguir",
+       "järgnema"
+      ],
+      [
+       "enviar",
+       "saatma"
+      ],
+      [
+       "continuar",
+       "jätkama, jätkuma"
+      ],
+      [
+       "esquiar",
+       "suusatama"
+      ],
+      [
+       "el pez",
+       "kala"
+      ],
+      [
+       "la vez",
+       "kord (üks kord, kaks korda)"
+      ],
+      [
+       "el examen",
+       "eksam"
+      ],
+      [
+       "el joven",
+       "noor inimene, nooruk"
+      ],
+      [
+       "el regalo",
+       "kingitus"
+      ],
+      [
+       "el camino",
+       "tee (mida mööda minnakse)"
+      ],
+      [
+       "el té",
+       "tee (jook)"
+      ],
+      [
+       "la tienda",
+       "pood"
+      ],
+      [
+       "tarde",
+       "hilja"
+      ],
+      [
+       "ayer",
+       "eile"
+      ],
+      [
+       "siempre",
+       "alati"
+      ],
+      [
+       "nuevo, nueva",
+       "uus"
+      ],
+      [
+       "llorar",
+       "nutma"
+      ],
+      [
+       "el sábado",
+       "laupäev, laupäeval"
+      ],
+      [
+       "las fotos",
+       "fotod"
+      ],
+      [
+       "tocar",
+       "puudutama, puutuma"
+      ],
+      [
+       "cambiar",
+       "muutma, vahetama"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*e* ees: *busqué*, *llegué*, *empecé*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Minevikuvormis *canté* on *-ar*-lõpulistel verbidel isikus *yo* lõpp *-é*. Kui selle ees on *c*, *g* või *z*, siis täht muutub:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "c → qu",
+       "*buscar → busqué*, *sacar → saqué*, *tocar → toqué*"
+      ],
+      [
+       "g → gu",
+       "*llegar → llegué*, *jugar → jugué*, *pagar → pagué*"
+      ],
+      [
+       "z → c",
+       "*empezar → empecé*, *cruzar → crucé*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Teistes isikutes ei alga lõpp *e*-ga, seepärast jääb täht samaks:"
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*buscar*",
+      "*llegar*",
+      "*empezar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "busqué",
+       "llegué",
+       "empecé"
+      ],
+      [
+       "tú",
+       "buscaste",
+       "llegaste",
+       "empezaste"
+      ],
+      [
+       "él / ella",
+       "buscó",
+       "llegó",
+       "empezó"
+      ],
+      [
+       "nosotros",
+       "buscamos",
+       "llegamos",
+       "empezamos"
+      ],
+      [
+       "vosotros",
+       "buscasteis",
+       "llegasteis",
+       "empezasteis"
+      ],
+      [
+       "ellos / ellas",
+       "buscaron",
+       "llegaron",
+       "empezaron"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer llegué tarde a la escuela.",
+       "Eile jõudsin ma liiga hilja kooli."
+      ],
+      [
+       "El lunes empecé un libro nuevo.",
+       "Esmaspäeval alustasin ma uut raamatut."
+      ],
+      [
+       "El sábado jugué con mi hermano.",
+       "Laupäeval mängisin ma oma vennaga."
+      ],
+      [
+       "Pagué el pan y salí de la tienda.",
+       "Ma maksin leiva eest ja läksin poest välja."
+      ],
+      [
+       "Saqué las llaves de la mochila.",
+       "Ma võtsin võtmed koolikotist välja."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sama muutus on ka teistes vormides, kus lõpp algab *e*-ga, näiteks käsus: *¡Busque usted!* — Otsige! *¡No toques!* — Ära puutu!"
+    }
+   ]
+  },
+  {
+   "title": "*o* ja *a* ees: *cojo*, *sigo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Siin on vastupidi: põhivormi lõpp algab *e*- või *i*-ga (*-er*, *-ir*), aga vormis *yo* on lõpp *-o*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "g → j",
+       "*coger → cojo*, *recoger → recojo*, *proteger → protejo*"
+      ],
+      [
+       "gu → g",
+       "*seguir → sigo*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ülejäänud olevikuvormides jääb täht samaks mis põhivormis: *coges, coge*; *sigues, sigue*. Tähe *a* ees on muutus samasugune: *¡No cojas el cuchillo!* — Ära võta nuga!"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Recojo los platos de la mesa.",
+       "Ma korjan taldrikud laualt ära."
+      ],
+      [
+       "Sigo al perro.",
+       "Ma järgnen koerale."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mitmuses: *lápices*, *jóvenes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-z*-lõpuliste sõnade mitmuse lõpp on *-ces*. See käib ka omadussõnade kohta."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lápiz → los lápices*",
+       "pliiats → pliiatsid"
+      ],
+      [
+       "*la vez → las veces*",
+       "kord → korrad"
+      ],
+      [
+       "*el pez → los peces*",
+       "kala → kalad"
+      ],
+      [
+       "*feliz → felices*",
+       "õnnelik → õnnelikud"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Rõhk jääb mitmuses tavaliselt samale täishäälikule. Seepärast võib rõhumärk kaduda või juurde tulla:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la canción → las canciones*",
+       "laul → laulud",
+       "märk kaob"
+      ],
+      [
+       "*el joven → los jóvenes*",
+       "noor → noored",
+       "märk tuleb juurde"
+      ],
+      [
+       "*el examen → los exámenes*",
+       "eksam → eksamid",
+       "märk tuleb juurde"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En el lago hay muchos peces.",
+       "Järves on palju kalu."
+      ],
+      [
+       "Voy al médico dos veces al año.",
+       "Ma käin kaks korda aastas arsti juures."
+      ],
+      [
+       "Los jóvenes tienen dos exámenes.",
+       "Noortel on kaks eksamit."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*envío*, *continúo* — märk *í* ja *ú* peal",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mõnel *-iar*- ja *-uar*-lõpulisel verbil on olevikus rõhk *i* või *u* peal ja sinna kirjutatakse rõhumärk. Vormides *nosotros* ja *vosotros* on rõhk lõpul, seepärast *i* ja *u* peal märki ei ole."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*enviar*",
+      "*continuar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "envío",
+       "continúo"
+      ],
+      [
+       "tú",
+       "envías",
+       "continúas"
+      ],
+      [
+       "él / ella",
+       "envía",
+       "continúa"
+      ],
+      [
+       "nosotros",
+       "enviamos",
+       "continuamos"
+      ],
+      [
+       "vosotros",
+       "enviáis",
+       "continuáis"
+      ],
+      [
+       "ellos / ellas",
+       "envían",
+       "continúan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy te envío las fotos.",
+       "Täna saadan ma sulle fotod."
+      ],
+      [
+       "El camino continúa en el bosque.",
+       "Tee jätkub metsas."
+      ],
+      [
+       "Mi padre esquía muy bien.",
+       "Minu isa suusatab väga hästi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nii ei ole kõigi selliste verbidega. Verbidel *estudiar*, *limpiar* ja *cambiar* ei ole *i* peal märki: *estudio*, *limpio*, *cambio*."
+    }
+   ]
+  },
+  {
+   "title": "Rõhumärk muudab tähendust",
+   "b": [
+    {
+     "t": "text",
+     "s": "Need sõnad kõlavad ühtemoodi või peaaegu ühtemoodi, aga tähendavad eri asju."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por qué — porque*",
+       "miks — sest"
+      ],
+      [
+       "*qué — que*",
+       "mis, mida, milline — et; kes, mis"
+      ],
+      [
+       "*cuándo — cuando*",
+       "millal? — kui (siis kui)"
+      ],
+      [
+       "*sí — si*",
+       "jah — kui; kas"
+      ],
+      [
+       "*él — el*",
+       "tema — artikkel"
+      ],
+      [
+       "*tú — tu*",
+       "sina — sinu"
+      ],
+      [
+       "*mí — mi*",
+       "mind, mulle (eessõna järel) — minu"
+      ],
+      [
+       "*té — te*",
+       "tee (jook) — sind, sulle"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué no comes? — Porque no tengo hambre.",
+       "Miks sa ei söö? — Sest mul ei ole kõht tühi."
+      ],
+      [
+       "Sí, voy si tú vas.",
+       "Jah, ma lähen, kui sina lähed."
+      ],
+      [
+       "El libro es de él.",
+       "Raamat on tema oma. (mees)"
+      ],
+      [
+       "Este té es para mí.",
+       "See tee on minu jaoks. (jook)"
+      ],
+      [
+       "No sé cuándo viene Ana.",
+       "Ma ei tea, millal Ana tuleb."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Viimases lauses küsimärki ei ole, aga küsimus jääb alles („millal?”), seepärast kirjutatakse *cuándo*. Samamoodi: *No sé qué hacer.* — Ma ei tea, mida teha. Nii on ka sõnadega *dónde*, *cómo* ja *quién*."
+    },
+    {
+     "t": "text",
+     "s": "Sõnal *solo* (ainult; üksi) ei ole rõhumärki tänapäeval vaja. Mõnes tekstis näed veel kuju *sólo* — „ainult”."
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Rõhumärk näitab ka isikut ja aega:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*envío — envió*",
+       "ma saadan — ta saatis"
+      ],
+      [
+       "*busque — busqué*",
+       "otsige! (viisakalt, ühele) — ma otsisin"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Eile otsisin ma vihikut.",
+       "Ayer busqué el cuaderno."
+      ],
+      [
+       "Eile hakkasin ma töötama. (verbiga *empezar*)",
+       "Ayer empecé a trabajar."
+      ],
+      [
+       "Ma võtan alati mütsi. (verbiga *coger*)",
+       "Siempre cojo el gorro."
+      ],
+      [
+       "Kalad on vees.",
+       "Los peces están en el agua."
+      ],
+      [
+       "Ma saadan vanaemale kingituse. (verbiga *enviar*)",
+       "Le envío un regalo a la abuela."
+      ],
+      [
+       "Õpilased on õnnelikud. (verbiga *ser*)",
+       "Los alumnos son felices."
+      ],
+      [
+       "Miks sa nutad?",
+       "¿Por qué lloras?"
+      ],
+      [
+       "Ma ei tea, kus võti on.",
+       "No sé dónde está la llave."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast lehte „Minevik”"
+}

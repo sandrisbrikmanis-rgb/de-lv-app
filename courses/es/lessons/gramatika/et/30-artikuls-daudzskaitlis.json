@@ -1,0 +1,409 @@
+{
+ "id": "pageArticlePlural",
+ "title": "Artikkel ja mitmus",
+ "subtitle": "el lunes, en casa, las gafas",
+ "intro": "Artiklite põhitõdesid sa juba tunned. Siin on juhtumid, kus artikkel muudab tähendust või ei ole vajalik, ja sõnad, mille mitmus on ebatavaline.",
+ "sections": [
+  {
+   "title": "Lühike ülevaade",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lunes tengo un examen.",
+       "Esmaspäeval on mul eksam."
+      ],
+      [
+       "Los lunes trabajo en casa.",
+       "Esmaspäeviti töötan ma kodus."
+      ],
+      [
+       "Tenemos dos paraguas.",
+       "Meil on kaks vihmavarju."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el lunes",
+       "esmaspäev, esmaspäeval"
+      ],
+      [
+       "el martes",
+       "teisipäev, teisipäeval"
+      ],
+      [
+       "el viernes",
+       "reede, reedel"
+      ],
+      [
+       "el sábado",
+       "laupäev, laupäeval"
+      ],
+      [
+       "el domingo",
+       "pühapäev, pühapäeval"
+      ],
+      [
+       "el fin de semana",
+       "nädalavahetus"
+      ],
+      [
+       "el paraguas",
+       "vihmavari"
+      ],
+      [
+       "el cumpleaños",
+       "sünnipäev"
+      ],
+      [
+       "las gafas",
+       "prillid"
+      ],
+      [
+       "los pantalones",
+       "püksid"
+      ],
+      [
+       "las tijeras",
+       "käärid"
+      ],
+      [
+       "los deberes",
+       "kodutööd"
+      ],
+      [
+       "las vacaciones",
+       "koolivaheaeg, puhkus"
+      ],
+      [
+       "la gente",
+       "inimesed, rahvas"
+      ],
+      [
+       "el autobús",
+       "buss"
+      ],
+      [
+       "necesitar",
+       "vajama"
+      ],
+      [
+       "esperar",
+       "ootama"
+      ],
+      [
+       "los abuelos",
+       "vanavanemad"
+      ],
+      [
+       "mi, mis",
+       "minu"
+      ],
+      [
+       "nuevo, nueva",
+       "uus"
+      ],
+      [
+       "caro, cara",
+       "kallis"
+      ],
+      [
+       "el miércoles",
+       "kolmapäev, kolmapäeval"
+      ],
+      [
+       "el jueves",
+       "neljapäev, neljapäeval"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*el lunes* ja *los lunes*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lunes*",
+       "esmaspäeval",
+       "üks kindel esmaspäev"
+      ],
+      [
+       "*los lunes*",
+       "esmaspäeviti",
+       "igal esmaspäeval"
+      ],
+      [
+       "*el sábado — los sábados*",
+       "laupäeval — laupäeviti"
+      ],
+      [
+       "*el fin de semana — los fines de semana*",
+       "nädalavahetusel — nädalavahetustel"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El domingo vamos al lago.",
+       "Pühapäeval läheme me järve äärde."
+      ],
+      [
+       "Los domingos comemos con los abuelos.",
+       "Pühapäeviti sööme me koos vanavanematega."
+      ],
+      [
+       "Hoy es martes.",
+       "Täna on teisipäev."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Eessõna *en* siin ei kasutata. Kui öeldakse, mis päev täna on, artiklit ei ole: *Hoy es martes.*"
+    }
+   ]
+  },
+  {
+   "title": "Millal artiklit ei ole",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui *casa* tähendab kodu, siis eessõnade *en*, *a* ja *de* järel artiklit tavaliselt ei kasutata: *en casa* — kodus, *a casa* — koju, *de casa* — kodust."
+    },
+    {
+     "t": "text",
+     "s": "Elukutset öeldakse verbi *ser* järel tavaliselt ilma artiklita. Kui lisatakse ka, milline see inimene on, kasutatakse sõna *un* või *una*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños están en casa.",
+       "Lapsed on kodus."
+      ],
+      [
+       "Soy profesor.",
+       "Ma olen õpetaja. (naine ütleb *profesora*)"
+      ],
+      [
+       "Mi hermana es médica.",
+       "Minu õde on arst."
+      ],
+      [
+       "Luis es un profesor muy bueno.",
+       "Luis on väga hea õpetaja."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Millal artiklit on vaja: räägitakse millestki üldiselt",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui räägitakse millestki üldiselt — kogu kohvist, kõigist koertest —, kasutatakse artiklit *el, la, los, las*. Nii on ka väljendi *me gusta* järel."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me gusta el café.",
+       "Mulle maitseb kohv."
+      ],
+      [
+       "El café es caro.",
+       "Kohv on kallis."
+      ],
+      [
+       "A los gatos les gusta la leche.",
+       "Kassidele maitseb piim."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kui mõeldakse ebamäärast hulka, siis artiklit tavaliselt ei ole: *Bebo café.* — Ma joon kohvi."
+    }
+   ]
+  },
+  {
+   "title": "Mitmuses ei muutu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui sõna lõpus on *-s* ja viimane silp on rõhuta, on ainsus ja mitmus tavaliselt ühesugused. Arvu näitab artikkel."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el paraguas — los paraguas*",
+       "vihmavari — vihmavarjud"
+      ],
+      [
+       "*el cumpleaños — los cumpleaños*",
+       "sünnipäev — sünnipäevad"
+      ],
+      [
+       "*el viernes — los viernes*",
+       "reede — reeded"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Samamoodi on sõnadega *lunes, martes, miércoles* ja *jueves*. Aga: *el sábado — los sábados*, *el domingo — los domingos*."
+    },
+    {
+     "t": "text",
+     "s": "Kui viimane silp on rõhuline, lisatakse *-es*: *el autobús — los autobuses*, *el mes — los meses* (kuu — kuud)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El paraguas es negro.",
+       "Vihmavari on must."
+      ],
+      [
+       "Los paraguas están en el armario.",
+       "Vihmavarjud on kapis."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tavaliselt mitmuses",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*las gafas*",
+       "prillid"
+      ],
+      [
+       "*los pantalones*",
+       "püksid",
+       "kuuled ka *el pantalón*"
+      ],
+      [
+       "*las tijeras*",
+       "käärid"
+      ],
+      [
+       "*los deberes*",
+       "kodutööd"
+      ],
+      [
+       "*las vacaciones*",
+       "koolivaheaeg, puhkus"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito unas tijeras.",
+       "Mul on vaja kääre."
+      ],
+      [
+       "Estos pantalones son nuevos.",
+       "Need püksid on uued."
+      ],
+      [
+       "Hoy no tengo deberes.",
+       "Täna mul kodutöid ei ole."
+      ],
+      [
+       "Las vacaciones son en verano.",
+       "Koolivaheaeg on suvel."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ühed prillid on *unas gafas*, aga kahed prillid on tavaliselt *dos pares de gafas* (kaks paari)."
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "*la gente* tähendab „inimesed”, aga hispaania keeles on see ainsus. Ka verb on ainsuses."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La gente canta en la calle.",
+       "Inimesed laulavad tänaval."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Teisipäeval lähen ma arsti juurde.",
+       "El martes voy al médico."
+      ],
+      [
+       "Laupäeviti läheme me metsa.",
+       "Los sábados vamos al bosque."
+      ],
+      [
+       "Täna on reede.",
+       "Hoy es viernes."
+      ],
+      [
+       "Minu vanaisa on aednik.",
+       "Mi abuelo es jardinero."
+      ],
+      [
+       "Mulle maitseb piim.",
+       "Me gusta la leche."
+      ],
+      [
+       "Kus minu prillid on?",
+       "¿Dónde están mis gafas?"
+      ],
+      [
+       "Need vihmavarjud on uued.",
+       "Estos paraguas son nuevos."
+      ],
+      [
+       "Inimesed ootavad bussi. (sõnaga *la gente*)",
+       "La gente espera el autobús."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 20. õppetundi"
+}

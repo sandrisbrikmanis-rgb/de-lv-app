@@ -1,0 +1,445 @@
+{
+ "id": "pageSerEstar",
+ "title": "Ser või estar: teine tähendus",
+ "subtitle": "es listo, está listo",
+ "intro": "Mõlemad sõnad tähendavad „olema”, aga mõnikord sõltub valikust kogu lause tähendus. Siin õpid sagedasemaid juhtumeid.",
+ "sections": [
+  {
+   "title": "Lühike ülevaade",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ser*",
+       "olema",
+       "kes või mis keegi on ja millised on tema omadused"
+      ],
+      [
+       "*estar*",
+       "olema, asuma",
+       "kuidas keegi end tunneb, mis seisundis ta on ja kus ta asub"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi abuelo es alto.",
+       "Minu vanaisa on pikk. (omadus)"
+      ],
+      [
+       "Mi abuelo está enfermo.",
+       "Minu vanaisa on haige. (seisund)"
+      ],
+      [
+       "Mi abuelo está en el jardín.",
+       "Minu vanaisa on aias. (koht)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Seda sa juba tead 10. õppetunnist. Uus on see, et mõnel omadussõnal on verbiga *ser* üks tähendus ja verbiga *estar* teine. *Ana es lista* — Ana on tark, aga *Ana está lista* — Ana on valmis."
+    }
+   ]
+  },
+  {
+   "title": "Sõnad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "mi, mis",
+       "minu"
+      ],
+      [
+       "ya",
+       "juba"
+      ],
+      [
+       "todavía",
+       "veel"
+      ],
+      [
+       "el vecino, la vecina",
+       "naaber, naabrinaine"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "la ensalada",
+       "salat"
+      ],
+      [
+       "la fiesta",
+       "pidu"
+      ],
+      [
+       "el concierto",
+       "kontsert"
+      ],
+      [
+       "la reunión",
+       "koosolek"
+      ],
+      [
+       "la boda",
+       "pulmad"
+      ],
+      [
+       "el hotel",
+       "hotell"
+      ],
+      [
+       "el pájaro",
+       "lind"
+      ],
+      [
+       "casado, casada",
+       "abielus"
+      ],
+      [
+       "muerto, muerta",
+       "surnud"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Inimeste ja asjade kohta",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ser listo*",
+       "tark, taibukas olema"
+      ],
+      [
+       "*estar listo*",
+       "valmis olema"
+      ],
+      [
+       "*ser aburrido*",
+       "igav olema",
+       "raamat, film, inimene"
+      ],
+      [
+       "*estar aburrido*",
+       "igavlema",
+       "kellelgi on igav"
+      ],
+      [
+       "*ser malo*",
+       "halb, kuri olema"
+      ],
+      [
+       "*estar malo*",
+       "haige olema",
+       "inimese kohta; nii öeldakse sageli Hispaanias"
+      ],
+      [
+       "*ser orgulloso*",
+       "ülbe, liiga uhke olema"
+      ],
+      [
+       "*estar orgulloso de*",
+       "uhke olema (kellegi või millegi üle)"
+      ],
+      [
+       "*ser seguro*",
+       "ohutu, turvaline olema",
+       "ei ole ohtlik"
+      ],
+      [
+       "*estar seguro*",
+       "kindel olema (milleski)",
+       "inimese kohta"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Elena es muy lista.",
+       "Elena on väga tark."
+      ],
+      [
+       "¿Estás listo? — Sí, ya estoy listo.",
+       "Kas sa oled valmis? — Jah, ma olen juba valmis."
+      ],
+      [
+       "Este libro es aburrido.",
+       "See raamat on igav."
+      ],
+      [
+       "Los niños están aburridos.",
+       "Lastel on igav."
+      ],
+      [
+       "En esta historia el lobo es malo.",
+       "Selles loos on hunt kuri."
+      ],
+      [
+       "Luis está malo y hoy no trabaja.",
+       "Luis on haige ja täna ta ei tööta."
+      ],
+      [
+       "Mi vecino es muy orgulloso y no saluda.",
+       "Minu naaber on väga ülbe ega tervita."
+      ],
+      [
+       "Estoy orgullosa de mis hijos.",
+       "Ma olen oma laste üle uhke. (naine ütleb)"
+      ],
+      [
+       "El puente es viejo, pero es seguro.",
+       "Sild on vana, aga ohutu."
+      ],
+      [
+       "¿Estás segura? — Sí, estoy segura.",
+       "Kas sa oled kindel? — Jah, olen kindel. (naise kohta)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Toidu kohta",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kui ütled, kuidas toit just praegu maitseb või mis seisundis see on, kasutatakse tavaliselt verbi *estar*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ser rico*",
+       "rikas olema",
+       "inimese kohta"
+      ],
+      [
+       "*estar rico*",
+       "maitsev olema"
+      ],
+      [
+       "*ser soso*",
+       "igav, ilma särata olema",
+       "inimese kohta"
+      ],
+      [
+       "*estar soso*",
+       "mage, maitsetu olema"
+      ],
+      [
+       "*ser bueno*",
+       "hea olema"
+      ],
+      [
+       "*estar bueno*",
+       "maitsev olema"
+      ],
+      [
+       "*ser verde*",
+       "roheline olema",
+       "värv"
+      ],
+      [
+       "*estar verde*",
+       "toores, valmimata olema"
+      ],
+      [
+       "*estar malo*",
+       "riknenud olema",
+       "toidu kohta"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi tío es rico y tiene tres casas.",
+       "Minu onu on rikas ja tal on kolm maja."
+      ],
+      [
+       "¡La ensalada está muy rica!",
+       "Salat on väga maitsev!"
+      ],
+      [
+       "La sopa está sosa.",
+       "Supp on mage."
+      ],
+      [
+       "Mi primo es muy soso.",
+       "Minu nõbu on väga igav."
+      ],
+      [
+       "No bebo esta leche: está mala.",
+       "Ma ei joo seda piima: see on riknenud."
+      ],
+      [
+       "Las ciruelas todavía están verdes.",
+       "Ploomid on veel toored."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Toidu kohta üldiselt võib kuulda ka *ser rico*: *El pan de aquí es muy rico.* — Siinne leib on väga maitsev. Selle kohta, mida sa just praegu sööd, ütle *está rico*."
+    }
+   ]
+  },
+  {
+   "title": "Kus toimub? — *ser*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kus asi või inimene asub, öeldakse verbiga *estar*. Aga kus ja millal mingi üritus toimub, öeldakse verbiga *ser*. Kontrolli: kui eesti keeles võib „on” asemel öelda „toimub”, on hispaania keeles vaja verbi *ser*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿Dónde está …?*",
+       "Kus on …? Kus asub …?",
+       "asi, hoone, inimene"
+      ],
+      [
+       "*¿Dónde es …?*",
+       "Kus toimub …?",
+       "pidu, kontsert, koosolek"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La fiesta es en mi casa.",
+       "Pidu on minu kodus."
+      ],
+      [
+       "Mi casa está junto al río.",
+       "Minu maja on jõe ääres."
+      ],
+      [
+       "¿Dónde es la reunión? — Es en la escuela.",
+       "Kus koosolek toimub? — Koolis."
+      ],
+      [
+       "El concierto es el lunes.",
+       "Kontsert on esmaspäeval."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hay* või *está*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sõna *hay* kasutatakse, kui öeldakse, et miski on seal üldse olemas. Selle järel on tavaliselt *un, una*, arv, *muchos* või nimisõna ilma artiklita. Vorme *está, están* kasutatakse, kui on juba teada, millest räägitakse: koos sõnadega *el, la, mi, este* või inimese nimega."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En la mesa hay un libro.",
+       "Laual on raamat."
+      ],
+      [
+       "El libro está en la mesa.",
+       "Raamat on laual."
+      ],
+      [
+       "¿Hay un hotel en esta calle?",
+       "Kas sellel tänaval on hotell?"
+      ],
+      [
+       "¿Dónde está el hotel?",
+       "Kus hotell on?"
+      ],
+      [
+       "En el tejado hay dos gatos.",
+       "Katusel on kaks kassi."
+      ],
+      [
+       "Los gatos están en el tejado.",
+       "Kassid on katusel."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Eesti keeles aitab sageli sõnajärg: „laual on raamat” — *hay*, „raamat on laual” — *está*."
+    }
+   ]
+  },
+  {
+   "title": "Tähelepanu!",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Surnud” öeldakse verbiga *estar*, kuigi see seisund enam ei muutu: *El pájaro está muerto.* — Lind on surnud. Ka „abielus” on tavaliselt verbiga *estar*: *¿Estás casado?* — Kas sa oled abielus?"
+    },
+    {
+     "t": "text",
+     "s": "„See on hea” või „hästi, olgu” on *Está bien*, mitte *es bien*. Tervise kohta öeldakse *Estoy bien* — mul on kõik hästi. *Está bueno* tähendab inimese kohta kõnekeeles tavaliselt, et ta on välimuselt väga ligitõmbav."
+    }
+   ]
+  },
+  {
+   "title": "Tõlgi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kas te olete valmis? (sõpradele)",
+       "¿Estáis listos?"
+      ],
+      [
+       "Mul on igav. (naine ütleb, verbiga *estar*)",
+       "Estoy aburrida."
+      ],
+      [
+       "Film on igav.",
+       "La película es aburrida."
+      ],
+      [
+       "Supp on väga maitsev. (sõnaga *rico*)",
+       "La sopa está muy rica."
+      ],
+      [
+       "Kus pulmad toimuvad?",
+       "¿Dónde es la boda?"
+      ],
+      [
+       "Õues on puu. (mingi puu)",
+       "En el patio hay un árbol."
+      ],
+      [
+       "Koer on õues. (tuttav koer)",
+       "El perro está en el patio."
+      ],
+      [
+       "Minu tütar on haige. (sõnaga *malo*)",
+       "Mi hija está mala."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Soovitatav pärast 21. õppetundi"
+}
