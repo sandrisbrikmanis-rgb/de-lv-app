@@ -1,0 +1,471 @@
+{
+ "id": "pageWish",
+ "title": "I want you to…",
+ "subtitle": "quiero que vengas",
+ "intro": "If I want somebody else to do something, the second verb changes its form in Spanish. This form is called *subjuntivo*; we call it the subjunctive.",
+ "sections": [
+  {
+   "title": "A short overview",
+   "b": [
+    {
+     "t": "text",
+     "s": "I want to do it myself — basic form. I want somebody else to do it — *que* + subjunctive."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero cantar.",
+       "I want to sing."
+      ],
+      [
+       "Quiero que cantes.",
+       "I want you to sing."
+      ],
+      [
+       "Espero que estés bien.",
+       "I hope you’re well."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "You already know some of the forms from the polite imperative in lesson 7: *¡cante!*, *¡abra!*, *¡venga!*. The phrases *¡Que estés sano!* and *¡No hables en voz baja!* also contain this form."
+    }
+   ]
+  },
+  {
+   "title": "Words",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "esperar",
+       "to hope (also: to wait for)"
+      ],
+      [
+       "necesitar",
+       "to need"
+      ],
+      [
+       "aconsejar",
+       "to advise"
+      ],
+      [
+       "pedir",
+       "to ask for, to request"
+      ],
+      [
+       "pido, pide",
+       "I ask for, he asks for"
+      ],
+      [
+       "importante",
+       "important"
+      ],
+      [
+       "es importante que",
+       "it is important that"
+      ],
+      [
+       "mejor",
+       "better"
+      ],
+      [
+       "es mejor que",
+       "it is better that"
+      ],
+      [
+       "la verdad",
+       "the truth"
+      ],
+      [
+       "el tiempo",
+       "the time"
+      ],
+      [
+       "mañana",
+       "tomorrow"
+      ],
+      [
+       "temprano",
+       "early"
+      ],
+      [
+       "ir al médico",
+       "to go to the doctor"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Regular forms",
+   "b": [
+    {
+     "t": "text",
+     "s": "The endings seem to swap places: verbs in *-ar* have *e*, and verbs in *-er* and *-ir* have *a*. The forms for *yo* and *él / ella* are the same."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "tú",
+       "cantes",
+       "comas",
+       "vivas"
+      ],
+      [
+       "él / ella",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "nosotros",
+       "cantemos",
+       "comamos",
+       "vivamos"
+      ],
+      [
+       "vosotros",
+       "cantéis",
+       "comáis",
+       "viváis"
+      ],
+      [
+       "ellos / ellas",
+       "canten",
+       "coman",
+       "vivan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quiere que los niños coman la sopa.",
+       "The mother wants the children to eat the soup."
+      ],
+      [
+       "El profesor quiere que hablemos en voz alta.",
+       "The teacher wants us to speak loudly."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sometimes a letter changes so that the sound stays the same: *llegar* → *llegue*, *buscar* → *busque*, *coger* → *coja*."
+    }
+   ]
+  },
+  {
+   "title": "Irregular forms",
+   "b": [
+    {
+     "t": "text",
+     "s": "The present tense form for *yo* often helps. Take off *-o* and add *-a, -as, -a* …: *tengo* → *tenga*, *hago* → *haga*, *vengo* → *venga*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*tener*",
+      "*hacer*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "tú",
+       "tengas",
+       "hagas",
+       "vengas"
+      ],
+      [
+       "él / ella",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "tengamos",
+       "hagamos",
+       "vengamos"
+      ],
+      [
+       "vosotros",
+       "tengáis",
+       "hagáis",
+       "vengáis"
+      ],
+      [
+       "ellos / ellas",
+       "tengan",
+       "hagan",
+       "vengan"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decir → *diga*",
+       "to say"
+      ],
+      [
+       "salir → *salga*",
+       "to go out"
+      ],
+      [
+       "poner → *ponga*",
+       "to put"
+      ],
+      [
+       "ver → *vea*",
+       "to see"
+      ],
+      [
+       "saber → *sepa*",
+       "to know, to know how to",
+       "has to be learnt, doesn’t follow this rule"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "The forms of *ser* and *ir* have to be learnt. With the forms of *estar*, watch the accent mark: *esté*, but *estemos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*estar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "tú",
+       "seas",
+       "vayas",
+       "estés"
+      ],
+      [
+       "él / ella",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "nosotros",
+       "seamos",
+       "vayamos",
+       "estemos"
+      ],
+      [
+       "vosotros",
+       "seáis",
+       "vayáis",
+       "estéis"
+      ],
+      [
+       "ellos / ellas",
+       "sean",
+       "vayan",
+       "estén"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In verbs in *-ar* and *-er* with *ie* and *ue*, the change is the same as in the present tense: *cerrar* → *cierre*, but *cerremos*; *poder* → *pueda*, but *podamos*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito que vengas mañana.",
+       "I need you to come tomorrow."
+      ],
+      [
+       "Quiero que seas feliz.",
+       "I want you to be happy."
+      ],
+      [
+       "La abuela quiere que Pablo vaya a la escuela.",
+       "Grandma wants Pablo to go to school."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "After which verbs is it used?",
+   "b": [
+    {
+     "t": "text",
+     "s": "After verbs of wanting, asking, advising or hoping, if another person does the second action."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*querer que*",
+       "to want (somebody to do something)"
+      ],
+      [
+       "*necesitar que*",
+       "to need (somebody to do something)"
+      ],
+      [
+       "*pedir que*",
+       "to ask (somebody to do something)"
+      ],
+      [
+       "*aconsejar que*",
+       "to advise (somebody to do something)"
+      ],
+      [
+       "*esperar que*",
+       "to hope that"
+      ],
+      [
+       "*es importante que*",
+       "it is important that"
+      ],
+      [
+       "*es mejor que*",
+       "it is better that"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te pido que me ayudes.",
+       "I’m asking you to help me."
+      ],
+      [
+       "Te aconsejo que hables con el profesor.",
+       "I advise you to talk to the teacher."
+      ],
+      [
+       "Espero que Ana tenga tiempo.",
+       "I hope Ana has time."
+      ],
+      [
+       "Es importante que estudies.",
+       "It’s important that you study."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "If one person does both actions, the basic form is usually used after *querer*, *necesitar* and *esperar*: *Espero avanzar.* — I hope to get ahead."
+    }
+   ]
+  },
+  {
+   "title": "Watch out",
+   "b": [
+    {
+     "t": "text",
+     "s": "After *quiero* you don’t say *para que*. English “I want you to come” is put as “I want that you come”: *Quiero que vengas.*"
+    },
+    {
+     "t": "text",
+     "s": "After *sé que* (I know that) and *veo que* (I see that) you use the ordinary present: *Sé que vienes.* — I know that you’re coming."
+    },
+    {
+     "t": "text",
+     "s": "After *decir* both are possible, and the meaning changes:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá dice que Luis viene.",
+       "Mum says that Luis is coming."
+      ],
+      [
+       "Mamá dice que Luis venga.",
+       "Mum says that Luis should come."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Translate",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "I want you to write a letter.",
+       "Quiero que escribas una carta."
+      ],
+      [
+       "I don’t want you to go out.",
+       "No quiero que salgas."
+      ],
+      [
+       "I hope Grandpa is healthy.",
+       "Espero que el abuelo esté sano."
+      ],
+      [
+       "I need you to do it today.",
+       "Necesito que lo hagas hoy."
+      ],
+      [
+       "I advise you to go to the doctor. (with *que*)",
+       "Te aconsejo que vayas al médico."
+      ],
+      [
+       "It’s better that the children stay at home.",
+       "Es mejor que los niños se queden en casa."
+      ],
+      [
+       "María wants us to come early.",
+       "María quiere que vengamos temprano."
+      ],
+      [
+       "I want to tell the truth.",
+       "Quiero decir la verdad."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommended after lesson 21"
+}

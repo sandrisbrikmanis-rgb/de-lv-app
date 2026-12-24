@@ -1,0 +1,389 @@
+{
+ "id": "pageWeather",
+ "title": "Weather, hunger",
+ "subtitle": "hace frío, llueve, tengo hambre",
+ "intro": "English says “it is cold” and “I am hungry”. Spanish does not use “to be” here, but *hace* (it makes) and *tengo* (I have).",
+ "sections": [
+  {
+   "title": "Three ways to say it",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "it’s cold",
+       "*hace* + noun: what the weather is like"
+      ],
+      [
+       "*llueve*",
+       "it’s raining",
+       "one word is enough"
+      ],
+      [
+       "*tengo hambre*",
+       "I’m hungry",
+       "*tener* + noun: how a person feels"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy hace frío.",
+       "It’s cold today."
+      ],
+      [
+       "Llueve mucho.",
+       "It’s raining hard."
+      ],
+      [
+       "Tengo hambre.",
+       "I’m hungry."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Words",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el frío",
+       "the cold"
+      ],
+      [
+       "el calor",
+       "the heat"
+      ],
+      [
+       "el sol",
+       "the sun"
+      ],
+      [
+       "el viento",
+       "the wind"
+      ],
+      [
+       "el tiempo",
+       "the time"
+      ],
+      [
+       "la niebla",
+       "the fog"
+      ],
+      [
+       "llover",
+       "to rain",
+       "*llueve* — it’s raining"
+      ],
+      [
+       "nevar",
+       "to snow",
+       "*nieva* — it’s snowing"
+      ],
+      [
+       "el invierno",
+       "the winter"
+      ],
+      [
+       "la nube",
+       "the cloud"
+      ],
+      [
+       "el hambre",
+       "the hunger (feminine in Spanish)"
+      ],
+      [
+       "la sed",
+       "the thirst"
+      ],
+      [
+       "el sueño",
+       "the sleepiness"
+      ],
+      [
+       "el miedo",
+       "the fear"
+      ],
+      [
+       "la prisa",
+       "the hurry"
+      ],
+      [
+       "la razón",
+       "the reason; being right"
+      ],
+      [
+       "frío, fría",
+       "cold"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hace* — what the weather is like",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "it’s cold"
+      ],
+      [
+       "*hace calor*",
+       "it’s hot"
+      ],
+      [
+       "*hace sol*",
+       "it’s sunny"
+      ],
+      [
+       "*hace viento*",
+       "it’s windy"
+      ],
+      [
+       "*hace buen tiempo*",
+       "the weather is good"
+      ],
+      [
+       "*hace mal tiempo*",
+       "the weather is bad"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "The form *hace* does not change here. *bueno* and *malo* lose the -o before *tiempo*: *buen tiempo*, *mal tiempo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué tiempo hace?",
+       "What’s the weather like?"
+      ],
+      [
+       "En verano hace mucho calor.",
+       "It’s very hot in summer."
+      ],
+      [
+       "Hoy hace sol, pero también hace viento.",
+       "It’s sunny today, but it’s also windy."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*llueve*, *nieva*, *hay niebla*",
+   "b": [
+    {
+     "t": "text",
+     "s": "“To rain” is *llover*, “to snow” is *nevar*. For the weather only one form is used: *llueve* (it’s raining), *nieva* (it’s snowing). For fog and clouds you say *hay*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llueve y los niños están en casa.",
+       "It’s raining and the children are at home."
+      ],
+      [
+       "En enero nieva mucho.",
+       "It snows a lot in January."
+      ],
+      [
+       "Hay niebla en el bosque.",
+       "It’s foggy in the forest."
+      ],
+      [
+       "Hoy hay muchas nubes.",
+       "There are a lot of clouds today."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*tengo hambre* — I’m hungry",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*tener hambre*",
+       "to be hungry"
+      ],
+      [
+       "*tener sed*",
+       "to be thirsty"
+      ],
+      [
+       "*tener sueño*",
+       "to be sleepy"
+      ],
+      [
+       "*tener frío*",
+       "to be cold, to feel cold"
+      ],
+      [
+       "*tener calor*",
+       "to be hot, to feel hot"
+      ],
+      [
+       "*tener miedo*",
+       "to be afraid"
+      ],
+      [
+       "*tener prisa*",
+       "to be in a hurry"
+      ],
+      [
+       "*tener razón*",
+       "to be right"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Only *tener* changes: *tengo, tienes, tiene* … The word after it stays the same: a man, a woman and several people all say it the same way."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños tienen hambre.",
+       "The children are hungry."
+      ],
+      [
+       "¿Tienes sed?",
+       "Are you thirsty?"
+      ],
+      [
+       "María tiene frío.",
+       "María is cold."
+      ],
+      [
+       "Tenemos prisa.",
+       "We’re in a hurry."
+      ],
+      [
+       "Elena tiene razón.",
+       "Elena is right."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "“Very” here is *mucho* or *mucha*, not *muy*, because *frío*, *hambre*, *sed* are nouns."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mucho*",
+       "*frío, calor, sol, viento, sueño, miedo*"
+      ],
+      [
+       "*mucha*",
+       "*hambre, sed, prisa, razón*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo mucho sueño.",
+       "I’m very sleepy."
+      ],
+      [
+       "Pablo tiene mucha sed.",
+       "Pablo is very thirsty."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Watch out",
+   "b": [
+    {
+     "t": "text",
+     "s": "English “is cold” is said in three ways in Spanish. Look at who feels cold or what is cold:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En la montaña hace frío.",
+       "It’s cold in the mountains. (weather)"
+      ],
+      [
+       "Tengo frío.",
+       "I’m cold. (a person feels cold)"
+      ],
+      [
+       "La sopa está fría.",
+       "The soup is cold. (a thing)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Soy frío* does not mean that you feel cold: it is said of a person who is cold towards others."
+    }
+   ]
+  },
+  {
+   "title": "Translate",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "It’s hot today.",
+       "Hoy hace calor."
+      ],
+      [
+       "It’s very cold in winter.",
+       "En invierno hace mucho frío."
+      ],
+      [
+       "It’s raining and it’s windy.",
+       "Llueve y hace viento."
+      ],
+      [
+       "I’m very hungry.",
+       "Tengo mucha hambre."
+      ],
+      [
+       "Are you in a hurry? (to friends)",
+       "¿Tenéis prisa?"
+      ],
+      [
+       "Grandpa is sleepy.",
+       "El abuelo tiene sueño."
+      ],
+      [
+       "You’re right.",
+       "Tienes razón."
+      ],
+      [
+       "The water is cold.",
+       "El agua está fría."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommended after lesson 20"
+}

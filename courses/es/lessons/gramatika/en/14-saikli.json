@@ -1,0 +1,363 @@
+{
+ "id": "pageConnectors",
+ "title": "Conjunctions",
+ "subtitle": "por eso, como, aunque, sino",
+ "intro": "Conjunctions join words and sentences. You already know *y*, *o*, *pero* and *porque*. Here are a few more that are used very often.",
+ "sections": [
+  {
+   "title": "A short overview",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por eso*",
+       "that’s why, so"
+      ],
+      [
+       "*como*",
+       "as, since",
+       "at the beginning of the sentence"
+      ],
+      [
+       "*aunque*",
+       "although"
+      ],
+      [
+       "*en cambio*",
+       "on the other hand"
+      ],
+      [
+       "*ni… ni*",
+       "neither… nor"
+      ],
+      [
+       "*no…, sino*",
+       "not… but"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Estoy enfermo, por eso no trabajo.",
+       "I’m ill, that’s why I’m not working."
+      ],
+      [
+       "Aunque estoy enfermo, trabajo.",
+       "Although I’m ill, I’m working."
+      ],
+      [
+       "No tengo ni perro ni gato.",
+       "I have neither a dog nor a cat."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Words",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hace frío",
+       "it’s cold"
+      ],
+      [
+       "el tiempo",
+       "the time"
+      ],
+      [
+       "el dinero",
+       "the money"
+      ],
+      [
+       "caro",
+       "expensive"
+      ],
+      [
+       "barato",
+       "cheap"
+      ],
+      [
+       "nuevo",
+       "new"
+      ],
+      [
+       "cansado",
+       "tired"
+      ],
+      [
+       "la bici",
+       "the bike"
+      ],
+      [
+       "ir en bici",
+       "to go by bike"
+      ],
+      [
+       "el té",
+       "the tea"
+      ],
+      [
+       "el café",
+       "the coffee"
+      ],
+      [
+       "beber",
+       "to drink"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The reason: *por eso* and *como*",
+   "b": [
+    {
+     "t": "text",
+     "s": "The same idea can be expressed in three ways. After *por eso* comes the result, but after *como* and *porque* comes the reason."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace frío, por eso cierro la ventana.",
+       "It’s cold, that’s why I’m closing the window."
+      ],
+      [
+       "Como hace frío, cierro la ventana.",
+       "As it’s cold, I’m closing the window."
+      ],
+      [
+       "Cierro la ventana porque hace frío.",
+       "I’m closing the window because it’s cold."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "When *como* means “as, since”, the reason is said first. If the reason is at the end of the sentence, use *porque*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Como no tengo coche, voy en bici.",
+       "As I don’t have a car, I go by bike."
+      ],
+      [
+       "Ana quiere avanzar, por eso estudia mucho.",
+       "Ana wants to get ahead, that’s why she studies a lot."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*como* without an accent mark is also “as” in a comparison: *tan alto como yo* — as tall as me. In a question you write the accent mark: *¿Cómo estás?* — How are you?"
+    }
+   ]
+  },
+  {
+   "title": "Contrast: *aunque* and *en cambio*",
+   "b": [
+    {
+     "t": "text",
+     "s": "After *aunque* (although) the ordinary present is used here, because we are talking about something that really is so. The part with *aunque* can come at the beginning or the end of the sentence."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque la casa es pequeña, nos gusta mucho.",
+       "Although the house is small, we like it very much."
+      ],
+      [
+       "Luis juega en el patio aunque hace frío.",
+       "Luis is playing in the yard although it’s cold."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*aunque* can also mean “even if”, and then the verb often has a different form. The page “Doubts, wishes, feelings” explains this."
+    },
+    {
+     "t": "text",
+     "s": "*en cambio* shows a contrast between two people or two things. It is separated by commas and often comes after the thing you are comparing."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano es alto; yo, en cambio, soy bajo.",
+       "My brother is tall; I, on the other hand, am short."
+      ],
+      [
+       "El coche es caro; la bici, en cambio, es barata.",
+       "The car is expensive; the bike, on the other hand, is cheap."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ni… ni* — neither… nor",
+   "b": [
+    {
+     "t": "text",
+     "s": "If *ni… ni* comes after the verb, you need *no* before the verb. If the sentence starts with *ni*, you don’t use *no*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo ni tiempo ni dinero.",
+       "I have neither time nor money."
+      ],
+      [
+       "Hoy no quiero ni leer ni escribir.",
+       "Today I want neither to read nor to write."
+      ],
+      [
+       "Ni Ana ni Pablo tienen coche.",
+       "Neither Ana nor Pablo has a car."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sino* or *pero*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Both can be translated as “but”. *sino* is used after a negative when the second part corrects the first: not this, but that. *pero* corrects nothing, it only adds something."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lápiz no es rojo, sino azul.",
+       "The pencil isn’t red but blue."
+      ],
+      [
+       "No es mi hermana, sino mi prima.",
+       "She isn’t my sister but my cousin."
+      ],
+      [
+       "El lápiz no es nuevo, pero escribe bien.",
+       "The pencil isn’t new, but it writes well."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "If “but” is followed by another verb with a personal ending, say *sino que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo no lee, sino que dibuja.",
+       "Pablo isn’t reading but drawing."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*y* → *e*, *o* → *u*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Two identical sounds side by side are hard to pronounce. That is why *y* becomes *e* if the next word starts with the Spanish i sound (*i-* or *hi-*), and *o* becomes *u* if it starts with the o sound (*o-* or *ho-*)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "padre *e* hijo",
+       "father and son"
+      ],
+      [
+       "Ana *e* Inés",
+       "Ana and Inés"
+      ],
+      [
+       "siete *u* ocho",
+       "seven or eight"
+      ],
+      [
+       "mujer *u* hombre",
+       "woman or man"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo e Inés cantan juntos.",
+       "Pablo and Inés are singing together."
+      ],
+      [
+       "El niño tiene siete u ocho años.",
+       "The boy is seven or eight years old."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Before *hie-* you keep *y*, because the word starts with a sound like y in “yes”: *agua y hielo* — water and ice."
+    }
+   ]
+  },
+  {
+   "title": "Translate",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "I don’t have time, that’s why I’m not playing.",
+       "No tengo tiempo, por eso no juego."
+      ],
+      [
+       "As I’m tired, I’m staying at home.",
+       "Como estoy cansado, me quedo en casa."
+      ],
+      [
+       "Although the soup tastes good, the child isn’t eating it.",
+       "Aunque la sopa está buena, el niño no la come."
+      ],
+      [
+       "I drink neither tea nor coffee.",
+       "No bebo ni té ni café."
+      ],
+      [
+       "It isn’t a dog but a wolf.",
+       "No es un perro, sino un lobo."
+      ],
+      [
+       "Ana studies a lot; Luis, on the other hand, is lazy.",
+       "Ana estudia mucho; Luis, en cambio, es perezoso."
+      ],
+      [
+       "María and Isabel are working in the garden.",
+       "María e Isabel trabajan en el jardín."
+      ],
+      [
+       "The house isn’t big, but it is bright.",
+       "La casa no es grande, pero es luminosa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommended after lesson 21"
+}

@@ -1,0 +1,354 @@
+{
+ "id": "pageLikeGustar",
+ "title": "It hurts me, it interests me",
+ "subtitle": "me duele, me interesa",
+ "intro": "You already know the word *gustar*: *me gusta la sopa* — I like the soup. Several other very useful verbs work in exactly the same way.",
+ "sections": [
+  {
+   "title": "Just like *me gusta*",
+   "b": [
+    {
+     "t": "text",
+     "s": "English says “my head hurts”. Spanish puts it as “the head hurts me”: *me duele la cabeza*. The verb agrees with the thing that hurts or interests you, not with the person."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me duele la cabeza.",
+       "My head hurts."
+      ],
+      [
+       "Me duelen los pies.",
+       "My feet hurt."
+      ],
+      [
+       "¿Te interesa este libro?",
+       "Are you interested in this book?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Words",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doler (duele, duelen)",
+       "to hurt"
+      ],
+      [
+       "interesar",
+       "to interest"
+      ],
+      [
+       "encantar",
+       "to love, to like very much"
+      ],
+      [
+       "importar",
+       "to matter, to be important"
+      ],
+      [
+       "parecer (parece, parecen)",
+       "to seem"
+      ],
+      [
+       "faltar",
+       "to be missing, to be lacking"
+      ],
+      [
+       "quedar bien",
+       "to fit, to suit"
+      ],
+      [
+       "quedar grande, pequeño",
+       "to be too big, too small"
+      ],
+      [
+       "la barriga",
+       "the tummy"
+      ],
+      [
+       "el deporte",
+       "the sport"
+      ],
+      [
+       "la música",
+       "the music"
+      ],
+      [
+       "la película",
+       "the film"
+      ],
+      [
+       "la idea",
+       "the idea"
+      ],
+      [
+       "el dinero",
+       "the money"
+      ],
+      [
+       "el vestido",
+       "the dress"
+      ],
+      [
+       "la camisa",
+       "the shirt"
+      ],
+      [
+       "los pantalones",
+       "the trousers"
+      ],
+      [
+       "los zapatos",
+       "the shoes"
+      ],
+      [
+       "el vino",
+       "the wine"
+      ],
+      [
+       "aburrido, aburrida",
+       "boring"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How is it formed?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "to whom?",
+      "one thing",
+      "several things"
+     ],
+     "rows": [
+      [
+       "a mí",
+       "me",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ti",
+       "te",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a él / a ella",
+       "le",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a nosotros",
+       "nos",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a vosotros",
+       "os",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ellos / a ellas",
+       "les",
+       "duele",
+       "duelen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*me, te, le* … is necessary, but *a mí, a ti* … is added only when you want to stress or compare. If you name the person, put *a* before them, and *le* or *les* usually stays. *le* and *les* are also used in polite address: *¿Le duele la cabeza?* — Does your head hurt?"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A Pablo le duele la pierna.",
+       "Pablo’s leg hurts."
+      ],
+      [
+       "A los niños les encanta la música.",
+       "The children love music."
+      ],
+      [
+       "A mí me interesa el deporte, pero a ella no.",
+       "I’m interested in sport, but she isn’t."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* goes before *me, te, le*: *No me duele nada.* — Nothing hurts."
+    }
+   ]
+  },
+  {
+   "title": "Interested, love, missing, seems",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me interesa*",
+       "I’m interested in it"
+      ],
+      [
+       "*me encanta*",
+       "I love it"
+      ],
+      [
+       "*me importa*",
+       "it matters to me"
+      ],
+      [
+       "*me parece*",
+       "it seems to me"
+      ],
+      [
+       "*me falta*",
+       "I’m missing it, I’m short of it"
+      ],
+      [
+       "*me da igual*",
+       "I don’t mind, it’s all the same to me"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me encanta cantar.",
+       "I love singing."
+      ],
+      [
+       "Nos falta dinero.",
+       "We’re short of money."
+      ],
+      [
+       "La película me parece aburrida.",
+       "The film seems boring to me."
+      ],
+      [
+       "¿Vino o agua? — Me da igual.",
+       "Wine or water? — I don’t mind."
+      ],
+      [
+       "Me parece que Ana está enferma.",
+       "It seems to me that Ana is ill."
+      ],
+      [
+       "No me importa el dinero.",
+       "Money doesn’t matter to me."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "If the basic form of a verb follows, use the singular: *me encanta cantar*. Don’t add *mucho* to *encantar*, because it already means “to like very much”."
+    }
+   ]
+  },
+  {
+   "title": "Suits, too big, too small",
+   "b": [
+    {
+     "t": "text",
+     "s": "For clothes and shoes you say *me queda, me quedan*. The adjective agrees with the thing."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Este vestido te queda muy bien.",
+       "This dress really suits you."
+      ],
+      [
+       "Los zapatos me quedan pequeños.",
+       "The shoes are too small for me."
+      ],
+      [
+       "La camisa le queda grande.",
+       "The shirt is too big for him."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Watch out",
+   "b": [
+    {
+     "t": "text",
+     "s": "English says “I’m interested”, but “my head hurts”. Spanish uses one and the same row in both cases: *me, te, le, nos, os, les*. So “he is interested in it” is *le interesa*, not *lo interesa*."
+    },
+    {
+     "t": "text",
+     "s": "With parts of the body, use the article, although English says “my”: *me duele la cabeza*, not *me duele mi cabeza*. The word *me* already shows whose head it is."
+    },
+    {
+     "t": "text",
+     "s": "“Me too” in sentences like these is *a mí también*, and “me neither” is *a mí tampoco*."
+    }
+   ]
+  },
+  {
+   "title": "Translate",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "My tummy hurts.",
+       "Me duele la barriga."
+      ],
+      [
+       "Do your hands hurt?",
+       "¿Te duelen las manos?"
+      ],
+      [
+       "Grandpa’s back hurts.",
+       "Al abuelo le duele la espalda."
+      ],
+      [
+       "We’re interested in this city.",
+       "Nos interesa esta ciudad."
+      ],
+      [
+       "María loves flowers.",
+       "A María le encantan las flores."
+      ],
+      [
+       "It seems like a good idea to me.",
+       "Me parece una buena idea."
+      ],
+      [
+       "I’m missing two books.",
+       "Me faltan dos libros."
+      ],
+      [
+       "The trousers are too big for me.",
+       "Los pantalones me quedan grandes."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommended after lesson 19"
+}

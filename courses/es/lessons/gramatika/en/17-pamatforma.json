@@ -1,0 +1,419 @@
+{
+ "id": "pageInfinitive",
+ "title": "Verb + basic form",
+ "subtitle": "acabar de, empezar a, soler",
+ "intro": "You can already say *tengo que estudiar* and *quiero comer*. In the same way you can say: I’ve just eaten, I’m starting to work, I can swim.",
+ "sections": [
+  {
+   "title": "A short overview",
+   "b": [
+    {
+     "t": "text",
+     "s": "The second verb stays in the basic form. The first one changes with the person, but *hay que*, *para* and *sin* do not change."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*acabar de*",
+       "to have just (done something)"
+      ],
+      [
+       "*empezar a*",
+       "to start"
+      ],
+      [
+       "*dejar de*",
+       "to stop"
+      ],
+      [
+       "*soler*",
+       "to usually do something"
+      ],
+      [
+       "*hay que*",
+       "it is necessary, one has to"
+      ],
+      [
+       "*saber*",
+       "to know how to, can"
+      ],
+      [
+       "*para*",
+       "in order to"
+      ],
+      [
+       "*sin*",
+       "without (doing something)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Acabo de comer.",
+       "I’ve just eaten."
+      ],
+      [
+       "Empiezo a trabajar mañana.",
+       "I start working tomorrow."
+      ],
+      [
+       "¿Sabes nadar?",
+       "Can you swim?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Words",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "acabar",
+       "to finish"
+      ],
+      [
+       "empezar",
+       "to start"
+      ],
+      [
+       "soler",
+       "to usually do something"
+      ],
+      [
+       "saber",
+       "to know, to know how to"
+      ],
+      [
+       "nadar",
+       "to swim"
+      ],
+      [
+       "tocar el piano",
+       "to play the piano"
+      ],
+      [
+       "llorar",
+       "to cry"
+      ],
+      [
+       "gritar",
+       "to shout"
+      ],
+      [
+       "mañana",
+       "tomorrow"
+      ],
+      [
+       "por la mañana",
+       "in the morning"
+      ],
+      [
+       "en verano",
+       "in summer"
+      ],
+      [
+       "todo el día",
+       "all day"
+      ],
+      [
+       "temprano",
+       "early"
+      ],
+      [
+       "cuando",
+       "when"
+      ],
+      [
+       "el bebé",
+       "the baby"
+      ],
+      [
+       "irse",
+       "to leave, to go away"
+      ],
+      [
+       "nada",
+       "nothing"
+      ],
+      [
+       "para",
+       "in order to, for"
+      ],
+      [
+       "sin",
+       "without"
+      ],
+      [
+       "llegar",
+       "to arrive, to come"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Forms",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*empezar*",
+      "*soler*",
+      "*saber*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "empiezo",
+       "suelo",
+       "sé"
+      ],
+      [
+       "tú",
+       "empiezas",
+       "sueles",
+       "sabes"
+      ],
+      [
+       "él / ella",
+       "empieza",
+       "suele",
+       "sabe"
+      ],
+      [
+       "nosotros",
+       "empezamos",
+       "solemos",
+       "sabemos"
+      ],
+      [
+       "vosotros",
+       "empezáis",
+       "soléis",
+       "sabéis"
+      ],
+      [
+       "ellos / ellas",
+       "empiezan",
+       "suelen",
+       "saben"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*acabar* and *dejar* are conjugated like *cantar*. *hay que* does not change."
+    }
+   ]
+  },
+  {
+   "title": "*acabar de*, *empezar a*, *dejar de*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*acabar de* shows that something happened a moment ago. English says “have just done”, but in Spanish *acabar* is in the present tense."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo acaba de salir.",
+       "Pablo has just gone out."
+      ],
+      [
+       "Acabamos de limpiar la cocina.",
+       "We’ve just cleaned the kitchen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Don’t forget the little words *a* and *de*: *empezar a*, *dejar de*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a llorar.",
+       "The child starts to cry."
+      ],
+      [
+       "¿Cuándo empiezas a estudiar?",
+       "When do you start studying?"
+      ],
+      [
+       "¡Deja de gritar!",
+       "Stop shouting!"
+      ],
+      [
+       "El bebé deja de llorar cuando viene mamá.",
+       "The baby stops crying when Mum comes."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Without *de*, the word *dejar* usually means “to put down” or “to leave”: *Dejo el libro en la mesa.* — I leave the book on the table. With a basic form and without *de* it means “to let”."
+    }
+   ]
+  },
+  {
+   "title": "*soler* and *hay que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*soler* — what somebody usually does. English normally just adds the word “usually”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En verano solemos ir al lago.",
+       "In summer we usually go to the lake."
+      ],
+      [
+       "¿Qué sueles comer por la mañana?",
+       "What do you usually eat in the morning?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*hay que* — it is necessary, but it isn’t said for whom. If you say who has to do it, use *tener que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hay que comprar pan.",
+       "Bread needs to be bought."
+      ],
+      [
+       "Tengo que comprar pan.",
+       "I have to buy bread."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no tener que* means “not to have to”, not “must not”: *No tienes que venir.* — You don’t have to come. “You must not” is *no puedes* or *no debes*."
+    }
+   ]
+  },
+  {
+   "title": "*saber* or *poder*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "English “can” covers both. *saber* — I have learnt it and know how to. *poder* — I am able to now, or I am allowed to."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar, pero hoy no puedo.",
+       "I can swim, but today I can’t."
+      ],
+      [
+       "La abuela sabe hacer pan.",
+       "Grandma can bake bread."
+      ],
+      [
+       "¿Puedo abrir la ventana?",
+       "Can I open the window?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* and *sin* + basic form",
+   "b": [
+    {
+     "t": "text",
+     "s": "*para* + basic form — in order to do something. *sin* + basic form — without doing something."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo las tijeras para cortar el papel.",
+       "I take the scissors to cut the paper."
+      ],
+      [
+       "Ana sale sin cerrar la puerta.",
+       "Ana goes out without closing the door."
+      ],
+      [
+       "Luis trabaja todo el día sin comer.",
+       "Luis works all day without eating."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "You say this when one and the same person does both actions. “So that you…” is *para que*; the page “When, so that, before” explains it."
+    }
+   ]
+  },
+  {
+   "title": "Watch out",
+   "b": [
+    {
+     "t": "text",
+     "s": "*me, te, lo* … can be added to the end of the basic form or put before the first verb: *Acabo de verlo.* = *Lo acabo de ver.* — I’ve just seen him. With *hay que* they go only at the end: *Hay que hacerlo.* — It has to be done."
+    }
+   ]
+  },
+  {
+   "title": "Translate",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "We’ve just arrived.",
+       "Acabamos de llegar."
+      ],
+      [
+       "Stop playing and come and eat!",
+       "¡Deja de jugar y ven a comer!"
+      ],
+      [
+       "María starts to sing.",
+       "María empieza a cantar."
+      ],
+      [
+       "Grandpa usually gets up very early. (with *soler*)",
+       "El abuelo suele levantarse muy temprano."
+      ],
+      [
+       "The window has to be closed. (with *hay que*)",
+       "Hay que cerrar la ventana."
+      ],
+      [
+       "My sister knows how to play the piano.",
+       "Mi hermana sabe tocar el piano."
+      ],
+      [
+       "I study in order to get ahead.",
+       "Estudio para avanzar."
+      ],
+      [
+       "He leaves without saying anything.",
+       "Se va sin decir nada."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommended after lesson 21"
+}

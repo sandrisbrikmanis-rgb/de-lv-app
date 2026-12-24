@@ -1,0 +1,372 @@
+{
+ "id": "pageDont",
+ "title": "Don’t do it!",
+ "subtitle": "no comas, no te sientes, no lo hagas",
+ "intro": "When you tell somebody not to do something, “no” alone is not enough: in Spanish the verb changes too.",
+ "sections": [
+  {
+   "title": "A different form from “do it!”",
+   "b": [
+    {
+     "t": "text",
+     "s": "You already know the imperative *come* (eat!). But “don’t eat!” is not *no come*, it is *no comas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Come la sopa!",
+       "Eat the soup!"
+      ],
+      [
+       "¡No comas las bayas!",
+       "Don’t eat the berries!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "The forms are the same ones that the page “I want you to…” teaches. You can also remember it like this: take the polite imperative (lesson 7) and add *-s*. *cante* → *no cantes*, *abra* → *no abras*."
+    }
+   ]
+  },
+  {
+   "title": "Words",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "gritar",
+       "to shout"
+      ],
+      [
+       "tocar",
+       "to touch"
+      ],
+      [
+       "esperar",
+       "to wait for"
+      ],
+      [
+       "olvidar",
+       "to forget"
+      ],
+      [
+       "preocuparse",
+       "to worry"
+      ],
+      [
+       "fumar",
+       "to smoke"
+      ],
+      [
+       "nada",
+       "nothing"
+      ],
+      [
+       "sin",
+       "without"
+      ],
+      [
+       "todavía",
+       "still, yet"
+      ],
+      [
+       "por favor",
+       "please"
+      ],
+      [
+       "triste",
+       "sad"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How it is formed",
+   "b": [
+    {
+     "t": "text",
+     "s": "Verbs in *-ar* have *e* in the ending, and verbs in *-er* and *-ir* have *a*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*canta* → *no cantes*",
+       "sing! → don’t sing!"
+      ],
+      [
+       "*come* → *no comas*",
+       "eat! → don’t eat!"
+      ],
+      [
+       "*abre* → *no abras*",
+       "open! → don’t open!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "The ending shows who you are talking to:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*no cantes*, *no comas*, *no abras*",
+       "don’t sing, don’t eat, don’t open",
+       "tú — to one friend"
+      ],
+      [
+       "*no cantéis*, *no comáis*, *no abráis*",
+       "don’t sing, don’t eat, don’t open",
+       "vosotros — to several friends"
+      ],
+      [
+       "*no cante*, *no coma*, *no abra*",
+       "don’t sing, don’t eat, don’t open",
+       "usted — to one person, politely"
+      ],
+      [
+       "*no canten*, *no coman*, *no abran*",
+       "don’t sing, don’t eat, don’t open",
+       "ustedes — to several people, politely"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No cantes ahora.",
+       "Don’t sing now!"
+      ],
+      [
+       "No abráis la ventana.",
+       "Don’t open the window! (to friends)"
+      ],
+      [
+       "Señora García, no abra la puerta.",
+       "Mrs García, don’t open the door!"
+      ],
+      [
+       "No griten, por favor.",
+       "Please don’t shout! (politely, to several people)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "With *usted* and *ustedes* the form is the same as in the ordinary imperative: *abra* — *no abra*. In Mexico *vosotros* is not used: people say *no canten* to friends too."
+    }
+   ]
+  },
+  {
+   "title": "Common irregular verbs",
+   "b": [
+    {
+     "t": "text",
+     "s": "With many of them the form for *yo* helps: *hago* → *no hagas*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer (*hago*) → *no hagas*",
+       "don’t do"
+      ],
+      [
+       "decir (*digo*) → *no digas*",
+       "don’t say"
+      ],
+      [
+       "salir (*salgo*) → *no salgas*",
+       "don’t go out"
+      ],
+      [
+       "venir (*vengo*) → *no vengas*",
+       "don’t come"
+      ],
+      [
+       "poner (*pongo*) → *no pongas*",
+       "don’t put"
+      ],
+      [
+       "cerrar (*cierro*) → *no cierres*",
+       "don’t close"
+      ],
+      [
+       "ir → *no vayas*",
+       "don’t go"
+      ],
+      [
+       "ser → *no seas*",
+       "don’t be",
+       "what you are like: *no seas perezoso*"
+      ],
+      [
+       "estar → *no estés*",
+       "don’t be",
+       "how you feel: *no estés triste*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sometimes a letter changes so that the sound stays the same: *tocar* → *no toques*, *jugar* → *no juegues*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salgas sin el gorro.",
+       "Don’t go out without your cap!"
+      ],
+      [
+       "No digas nada.",
+       "Don’t say anything!"
+      ],
+      [
+       "No vayas al bosque de noche.",
+       "Don’t go to the forest at night!"
+      ],
+      [
+       "No seas perezoso.",
+       "Don’t be lazy!"
+      ],
+      [
+       "No toques el cuchillo.",
+       "Don’t touch the knife!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Where to put *me, te, lo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "In the ordinary imperative these little words are written at the end, joined to the verb. In the negative one they stand separately, between *no* and the verb."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siéntate* → *no te sientes*",
+       "sit down! → don’t sit down!"
+      ],
+      [
+       "*sentaos* → *no os sentéis*",
+       "sit down! → don’t sit down! (to friends)"
+      ],
+      [
+       "*siéntese* → *no se siente*",
+       "sit down! → don’t sit down! (politely, to one person)"
+      ],
+      [
+       "*ayúdame* → *no me ayudes*",
+       "help me! → don’t help me!"
+      ],
+      [
+       "*hazlo* → *no lo hagas*",
+       "do it! → don’t do it!"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No te levantes.",
+       "Don’t get up!"
+      ],
+      [
+       "No me esperes.",
+       "Don’t wait for me!"
+      ],
+      [
+       "No os sentéis en el suelo.",
+       "Don’t sit on the floor! (to friends)"
+      ],
+      [
+       "No lo abras todavía.",
+       "Don’t open it yet!"
+      ],
+      [
+       "No te preocupes.",
+       "Don’t worry!"
+      ],
+      [
+       "Señora García, no se preocupe.",
+       "Mrs García, don’t worry!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "If there are two little words, first say to whom, then what: *No me lo digas.* — Don’t tell me that!"
+    }
+   ]
+  },
+  {
+   "title": "Watch out",
+   "b": [
+    {
+     "t": "text",
+     "s": "*No canta.* is not an imperative. It means “he doesn’t sing” or “she doesn’t sing”. “Don’t sing!” is *No cantes.*"
+    },
+    {
+     "t": "text",
+     "s": "Public signs often use the basic form: *No tocar.* — Do not touch! *No fumar.* — No smoking!"
+    }
+   ]
+  },
+  {
+   "title": "Translate",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Don’t eat now!",
+       "No comas ahora."
+      ],
+      [
+       "Don’t open the window!",
+       "No abras la ventana."
+      ],
+      [
+       "Don’t talk! (to friends)",
+       "No habléis."
+      ],
+      [
+       "Don’t sit on the table!",
+       "No te sientes en la mesa."
+      ],
+      [
+       "Don’t shout!",
+       "No grites."
+      ],
+      [
+       "Don’t do it!",
+       "No lo hagas."
+      ],
+      [
+       "Mrs García, don’t come today!",
+       "Señora García, no venga hoy."
+      ],
+      [
+       "Don’t forget the keys!",
+       "No olvides las llaves."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommended after the page “I want you to…”"
+}

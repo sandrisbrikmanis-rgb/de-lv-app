@@ -1,0 +1,388 @@
+{
+ "id": "pageTime",
+ "title": "The clock and the time",
+ "subtitle": "¿Qué hora es? ¿A qué hora?",
+ "intro": "Here you will learn to say what time it is, what time something happens and how long it is until then.",
+ "sections": [
+  {
+   "title": "Two main questions",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿Qué hora es?*",
+       "What time is it?",
+       "answer with *es la* … or *son las* …"
+      ],
+      [
+       "*¿A qué hora?*",
+       "At what time?",
+       "answer with *a la* … or *a las* …"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué hora es? — Son las cinco.",
+       "What time is it? — It’s five o’clock."
+      ],
+      [
+       "¿A qué hora cenas? — A las ocho.",
+       "What time do you have dinner? — At eight."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Words",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la hora",
+       "the hour; the time (on the clock)"
+      ],
+      [
+       "el minuto",
+       "the minute"
+      ],
+      [
+       "el cuarto",
+       "the quarter"
+      ],
+      [
+       "media",
+       "half"
+      ],
+      [
+       "once",
+       "eleven"
+      ],
+      [
+       "doce",
+       "twelve"
+      ],
+      [
+       "veinte",
+       "twenty"
+      ],
+      [
+       "la mañana",
+       "the morning"
+      ],
+      [
+       "el mediodía",
+       "midday"
+      ],
+      [
+       "la tarde",
+       "the afternoon"
+      ],
+      [
+       "la noche",
+       "the evening, the night"
+      ],
+      [
+       "la medianoche",
+       "midnight"
+      ],
+      [
+       "el lunes",
+       "on Monday"
+      ],
+      [
+       "el sábado",
+       "on Saturday"
+      ],
+      [
+       "estudiar",
+       "to study, to learn"
+      ],
+      [
+       "la reunión",
+       "the meeting"
+      ],
+      [
+       "el tren",
+       "the train"
+      ],
+      [
+       "la película",
+       "the film"
+      ],
+      [
+       "empezar (empieza)",
+       "to start, to begin (it starts)"
+      ],
+      [
+       "cenar",
+       "to have dinner"
+      ],
+      [
+       "llamar",
+       "to phone, to call"
+      ],
+      [
+       "dormir",
+       "to sleep"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "What time is it?",
+   "b": [
+    {
+     "t": "text",
+     "s": "One o’clock is *es la una*; for all the other hours you say *son las*. You need the article *la, las* because *la hora, las horas* is meant."
+    },
+    {
+     "t": "text",
+     "s": "Up to half past, you add the minutes with *y*. After that, you take them away from the next hour with *menos*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Es la una.*",
+       "It’s one o’clock.",
+       "1.00"
+      ],
+      [
+       "*Son las dos.*",
+       "It’s two o’clock.",
+       "2.00"
+      ],
+      [
+       "*Son las dos y diez.*",
+       "It’s ten past two.",
+       "2.10"
+      ],
+      [
+       "*Son las dos y cuarto.*",
+       "It’s quarter past two.",
+       "2.15"
+      ],
+      [
+       "*Son las dos y media.*",
+       "It’s half past two.",
+       "2.30"
+      ],
+      [
+       "*Son las tres menos cuarto.*",
+       "It’s quarter to three.",
+       "2.45"
+      ],
+      [
+       "*Son las tres menos cinco.*",
+       "It’s five to three.",
+       "2.55"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In Mexico *para* is often used instead of *menos*: *cuarto para las tres* — quarter to three."
+    }
+   ]
+  },
+  {
+   "title": "At what time?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Put *a* before the hour: *a la una*, *a las dos*. The part of the day is added after the hour with *de*: *de la mañana, de la tarde, de la noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La reunión es a las cinco de la tarde.",
+       "The meeting is at five in the afternoon."
+      ],
+      [
+       "El tren sale a las siete y media de la mañana.",
+       "The train leaves at half past seven in the morning."
+      ],
+      [
+       "La película empieza a las nueve menos cuarto.",
+       "The film starts at quarter to nine."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sobre las seis*",
+       "at about six"
+      ],
+      [
+       "*a mediodía*",
+       "at midday"
+      ],
+      [
+       "*a medianoche*",
+       "at midnight"
+      ],
+      [
+       "*de dos a cuatro*",
+       "from two to four"
+      ],
+      [
+       "*desde las dos hasta las cuatro*",
+       "from two until four"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "In the morning, in the evening, on Monday",
+   "b": [
+    {
+     "t": "text",
+     "s": "If you don’t name the hour, you say *por la mañana, por la tarde, por la noche*. For “this” part of the day there is no preposition, just as in English: *esta tarde, esta noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Por la mañana bebo café.",
+       "In the morning I drink coffee."
+      ],
+      [
+       "¿Qué haces esta noche?",
+       "What are you doing tonight?"
+      ],
+      [
+       "El sábado por la tarde jugamos en el patio.",
+       "On Saturday afternoon we’re playing in the yard."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "With the days of the week you don’t use the preposition *en*, although English says “on”: *el lunes* — on Monday, *los lunes* — on Mondays."
+    }
+   ]
+  },
+  {
+   "title": "In an hour, an hour ago",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dentro de una hora*",
+       "in an hour",
+       "counted forwards from now"
+      ],
+      [
+       "*hace una hora*",
+       "an hour ago",
+       "counted backwards from now"
+      ],
+      [
+       "*después de la cena*",
+       "after dinner",
+       "after some event"
+      ],
+      [
+       "*antes de comer*",
+       "before eating",
+       "before some event"
+      ],
+      [
+       "*a partir del lunes*",
+       "from Monday on"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te llamo dentro de diez minutos.",
+       "I’ll call you in ten minutes."
+      ],
+      [
+       "Después de comer, el abuelo duerme una hora.",
+       "After eating, Grandpa sleeps for an hour."
+      ],
+      [
+       "A partir del lunes trabajo por la tarde.",
+       "From Monday on I’m working in the afternoons."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Watch out",
+   "b": [
+    {
+     "t": "text",
+     "s": "With half past, Spanish names the hour that has already passed, just like English “half past two”: 2.30 is *las dos y media*, not *las tres y media*."
+    },
+    {
+     "t": "text",
+     "s": "The word *el reloj* is the clock or watch as an object. The time on the clock is *la hora*."
+    },
+    {
+     "t": "text",
+     "s": "Don’t mix up *dentro de* (in) and *después de* (after). “In an hour”, counted from now, is *dentro de una hora*."
+    }
+   ]
+  },
+  {
+   "title": "Translate",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "It’s one o’clock.",
+       "Es la una."
+      ],
+      [
+       "It’s half past five.",
+       "Son las cinco y media."
+      ],
+      [
+       "It’s quarter to ten.",
+       "Son las diez menos cuarto."
+      ],
+      [
+       "What time does the film start?",
+       "¿A qué hora empieza la película?"
+      ],
+      [
+       "We have dinner at nine in the evening.",
+       "Cenamos a las nueve de la noche."
+      ],
+      [
+       "In the afternoon María works in the garden.",
+       "Por la tarde María trabaja en el jardín."
+      ],
+      [
+       "The train leaves in five minutes.",
+       "El tren sale dentro de cinco minutos."
+      ],
+      [
+       "On Mondays I study from two to four. (with *de … a*)",
+       "Los lunes estudio de dos a cuatro."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommended after lesson 20"
+}

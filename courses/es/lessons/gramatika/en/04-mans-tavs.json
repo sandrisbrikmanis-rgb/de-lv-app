@@ -1,0 +1,363 @@
+{
+ "id": "pagePossessives",
+ "title": "My, your, his",
+ "subtitle": "mi, tu, su, mío",
+ "intro": "Possessive words show who something belongs to. Spanish has a short form that goes before the noun and a long form that can stand on its own.",
+ "sections": [
+  {
+   "title": "The short and the long form",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mi libro*",
+       "my book",
+       "short form: before the noun"
+      ],
+      [
+       "*El libro es mío.*",
+       "The book is mine.",
+       "long form: no noun after it"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano vive en Riga.",
+       "My brother lives in Riga."
+      ],
+      [
+       "¿Dónde está tu mochila?",
+       "Where is your school bag?"
+      ],
+      [
+       "Este bolígrafo es mío.",
+       "This pen is mine."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Words",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "los padres",
+       "the parents"
+      ],
+      [
+       "el abrigo",
+       "the coat"
+      ],
+      [
+       "el paraguas",
+       "the umbrella"
+      ],
+      [
+       "las gafas",
+       "the glasses"
+      ],
+      [
+       "la maleta",
+       "the suitcase"
+      ],
+      [
+       "el vecino, la vecina",
+       "the neighbour (man), the neighbour (woman)"
+      ],
+      [
+       "el nombre",
+       "the name"
+      ],
+      [
+       "nuevo, nueva",
+       "new"
+      ],
+      [
+       "simpático, simpática",
+       "nice, friendly"
+      ],
+      [
+       "¿de quién?",
+       "whose?"
+      ],
+      [
+       "¿cuál?",
+       "which one?, what?"
+      ],
+      [
+       "los hijos",
+       "the children (sons and daughters); also: the sons"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mi, tu, su* — before the noun",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "one thing",
+      "several things"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mi",
+       "mis"
+      ],
+      [
+       "tú",
+       "tu",
+       "tus"
+      ],
+      [
+       "él / ella",
+       "su",
+       "sus"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "su",
+       "sus"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "The ending *-s* shows that there are several things, not several owners: *su libro* — his, her or their book, *sus libros* — his, her or their books."
+    },
+    {
+     "t": "text",
+     "s": "Only *nuestro* and *vuestro* change for gender, and they agree with the thing: *nuestro coche*, *nuestra casa*. There is no article in front: *mi casa*, not *la mi casa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mis padres trabajan mucho.",
+       "My parents work a lot."
+      ],
+      [
+       "Tus amigos son muy simpáticos.",
+       "Your friends are very nice."
+      ],
+      [
+       "Nuestra casa es pequeña.",
+       "Our house is small."
+      ],
+      [
+       "¿Vuestros hijos van a la escuela?",
+       "Do your children go to school? (to friends)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In Mexico *vosotros* is not used, so people there say *su* instead of *vuestro*."
+    }
+   ]
+  },
+  {
+   "title": "*su* — his, her, their or your (polite)",
+   "b": [
+    {
+     "t": "text",
+     "s": "*su* can mean many things. Usually the conversation makes it clear. If you need to be more precise, say *de él, de ella, de ellos, de usted* or name the person."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Señora García, ¿es este su abrigo?",
+       "Mrs García, is this your coat?"
+      ],
+      [
+       "Luis y Ana viven aquí. La casa es de ella.",
+       "Luis and Ana live here. The house is hers."
+      ],
+      [
+       "El coche de Pablo es nuevo.",
+       "Pablo’s car is new."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mío, tuyo, suyo* — with no noun after them",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "one thing",
+      "several things"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mío, mía",
+       "míos, mías"
+      ],
+      [
+       "tú",
+       "tuyo, tuya",
+       "tuyos, tuyas"
+      ],
+      [
+       "él / ella",
+       "suyo, suya",
+       "suyos, suyas"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "suyo, suya",
+       "suyos, suyas"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "These forms agree with the thing in gender and number: *el abrigo es mío*, *la maleta es mía*, *las gafas son mías*. After *ser* there is usually no article."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Es tuyo este paraguas?",
+       "Is this umbrella yours?"
+      ],
+      [
+       "Estas llaves no son mías.",
+       "These keys aren’t mine."
+      ],
+      [
+       "Mi coche es rojo y el tuyo es azul.",
+       "My car is red and yours is blue."
+      ],
+      [
+       "Elena es amiga mía.",
+       "Elena is a friend of mine. (one of my friends)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "With the article they mean “mine, yours” in place of a noun: *el mío, la mía, los tuyos*. The long form can also go after a noun: *un amigo mío* — a friend of mine."
+    }
+   ]
+  },
+  {
+   "title": "Whose is it?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ask *¿De quién es …?* if there is one thing and *¿De quién son …?* if there are several. In the answer you say *Es de* + the person, or *Es mío*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿De quién es este abrigo? — Es de mi hermana.",
+       "Whose is this coat? — It’s my sister’s."
+      ],
+      [
+       "¿De quién son estas gafas? — Son mías.",
+       "Whose are these glasses? — They’re mine."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Watch out",
+   "b": [
+    {
+     "t": "text",
+     "s": "Choose *mi, tu, su* according to the owner. Unlike English “his”, “her” and “their”, the third form does not show exactly who the owner is. *Busco mi libro.* — I’m looking for my book. *Pablo busca su libro.* — Pablo is looking for his book (his own or somebody else’s — the conversation makes it clear)."
+    },
+    {
+     "t": "text",
+     "s": "With parts of the body and clothes you are wearing, Spanish often uses the article, not *mi*, where English says “my”: *Levanto la mano.* — I raise my hand."
+    },
+    {
+     "t": "text",
+     "s": "The accent mark changes the meaning: *tu* — your, *tú* — you; *mi* — my, *mí* — me (after a preposition: *para mí*)."
+    }
+   ]
+  },
+  {
+   "title": "Translate",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "My sister works in a school.",
+       "Mi hermana trabaja en una escuela."
+      ],
+      [
+       "Where are your keys?",
+       "¿Dónde están tus llaves?"
+      ],
+      [
+       "Our neighbours are nice.",
+       "Nuestros vecinos son simpáticos."
+      ],
+      [
+       "What is your name? (with the word for “name”)",
+       "¿Cuál es tu nombre?"
+      ],
+      [
+       "This suitcase isn’t mine.",
+       "Esta maleta no es mía."
+      ],
+      [
+       "Whose is this school bag?",
+       "¿De quién es esta mochila?"
+      ],
+      [
+       "It’s Pablo’s school bag.",
+       "Es la mochila de Pablo."
+      ],
+      [
+       "María is writing to her mother.",
+       "María le escribe a su madre."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommended after lesson 20"
+}

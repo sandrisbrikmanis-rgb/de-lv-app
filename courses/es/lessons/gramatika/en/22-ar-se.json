@@ -1,0 +1,381 @@
+{
+ "id": "pageReflexive",
+ "title": "A verb with se and without se",
+ "subtitle": "levantar — levantarse, ir — irse",
+ "intro": "English often uses two different verbs, such as “to lift” and “to get up”, or the same verb twice: “to open the door”, “the door opens”. Spanish adds a little word, and sometimes the meaning changes too.",
+ "sections": [
+  {
+   "title": "Somebody else or yourself?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Without *se*, the doer does something to another person or thing. With *se*, it happens to the doer."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Levanto la silla.",
+       "I lift the chair."
+      ],
+      [
+       "Me levanto.",
+       "I get up."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "The little word changes with the person: *me, te, se, nos, os, se* (lesson 8). In a dictionary you find *levantarse*, but in a sentence you say *me levanto, te levantas*."
+    }
+   ]
+  },
+  {
+   "title": "Words",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "despertar → *despierto*",
+       "to wake (somebody)"
+      ],
+      [
+       "acostar → *acuesto*",
+       "to put to bed"
+      ],
+      [
+       "lavar",
+       "to wash"
+      ],
+      [
+       "vestir → *visto*",
+       "to dress (somebody)"
+      ],
+      [
+       "dormir → *duermo*",
+       "to sleep"
+      ],
+      [
+       "parecer",
+       "to seem, to look"
+      ],
+      [
+       "el café",
+       "the café (also: coffee)"
+      ],
+      [
+       "cansado, cansada",
+       "tired"
+      ],
+      [
+       "temprano",
+       "early"
+      ],
+      [
+       "tarde",
+       "late"
+      ],
+      [
+       "siempre",
+       "always"
+      ],
+      [
+       "su",
+       "his, her"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "To lift — to get up",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*levantar* — *levantarse*",
+       "to lift — to get up"
+      ],
+      [
+       "*sentar* — *sentarse*",
+       "to seat — to sit down"
+      ],
+      [
+       "*despertar* — *despertarse*",
+       "to wake (somebody) — to wake up"
+      ],
+      [
+       "*acostar* — *acostarse*",
+       "to put to bed — to go to bed"
+      ],
+      [
+       "*lavar* — *lavarse*",
+       "to wash (something) — to wash (yourself)"
+      ],
+      [
+       "*vestir* — *vestirse*",
+       "to dress (somebody) — to get dressed"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre despierta a los niños.",
+       "The mother wakes the children."
+      ],
+      [
+       "Los niños se despiertan.",
+       "The children wake up."
+      ],
+      [
+       "Acostamos a la niña.",
+       "We put the girl to bed."
+      ],
+      [
+       "Nos acostamos tarde.",
+       "We go to bed late."
+      ],
+      [
+       "Lavo el coche.",
+       "I wash the car."
+      ],
+      [
+       "Me lavo las manos.",
+       "I wash my hands."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "With *se* you can also say that something happens to a thing as if by itself:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana abre la puerta.",
+       "Ana opens the door."
+      ],
+      [
+       "La puerta se abre.",
+       "The door opens."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A different meaning",
+   "b": [
+    {
+     "t": "text",
+     "s": "It is best to learn these pairs one at a time: with *se* the meaning is different."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*llamar* — *llamarse*",
+       "to call — to be called"
+      ],
+      [
+       "*ir* — *irse*",
+       "to go — to go away, to leave"
+      ],
+      [
+       "*dormir* — *dormirse*",
+       "to sleep — to fall asleep"
+      ],
+      [
+       "*poner* — *ponerse*",
+       "to put — to put on"
+      ],
+      [
+       "*quedar con* — *quedarse*",
+       "to arrange to meet — to stay"
+      ],
+      [
+       "*parecer* — *parecerse a*",
+       "to seem, to look — to look like, to be like"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*irse*",
+      "*dormirse*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "me voy",
+       "me duermo"
+      ],
+      [
+       "tú",
+       "te vas",
+       "te duermes"
+      ],
+      [
+       "él / ella",
+       "se va",
+       "se duerme"
+      ],
+      [
+       "nosotros",
+       "nos vamos",
+       "nos dormimos"
+      ],
+      [
+       "vosotros",
+       "os vais",
+       "os dormís"
+      ],
+      [
+       "ellos / ellas",
+       "se van",
+       "se duermen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llamo a mi hermana.",
+       "I’m calling my sister."
+      ],
+      [
+       "Mi hermana se llama Elena.",
+       "My sister is called Elena."
+      ],
+      [
+       "Voy a la escuela.",
+       "I’m going to school."
+      ],
+      [
+       "Ya es tarde, me voy.",
+       "It’s late already, I’m leaving."
+      ],
+      [
+       "El abuelo duerme.",
+       "Grandpa is sleeping."
+      ],
+      [
+       "El abuelo se duerme en el sofá.",
+       "Grandpa falls asleep on the sofa."
+      ],
+      [
+       "Pongo el gorro en la mesa.",
+       "I put the cap on the table."
+      ],
+      [
+       "Me pongo el gorro.",
+       "I put on my cap."
+      ],
+      [
+       "Hoy quedo con Pablo en el café.",
+       "Today I’m meeting Pablo at the café."
+      ],
+      [
+       "Hoy me quedo en casa.",
+       "Today I’m staying at home."
+      ],
+      [
+       "Luis parece cansado.",
+       "Luis looks tired."
+      ],
+      [
+       "Luis se parece a su padre.",
+       "Luis looks like his father."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*comer* and *comerse*",
+   "b": [
+    {
+     "t": "text",
+     "s": "With *comer* and *beber*, the little word *se* shows that everything is eaten or drunk, like “up” in “to eat up”. It is used when you say what or how much."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo come pan.",
+       "Pablo is eating bread."
+      ],
+      [
+       "Pablo se come todo el pan.",
+       "Pablo eats up all the bread."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Watch out",
+   "b": [
+    {
+     "t": "text",
+     "s": "The English verb does not tell you whether you need *se*. These have no *se*: *jugar* (to play), *estudiar* (to study), *volver* (to return). But *quedarse* (to stay) and *dormirse* (to fall asleep) do have it."
+    },
+    {
+     "t": "text",
+     "s": "With the basic form, too, the little word changes with the person: *Quiero irme.* — I want to leave. *Tienes que levantarte.* — You have to get up."
+    }
+   ]
+  },
+  {
+   "title": "Translate",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "I wake up early.",
+       "Me despierto temprano."
+      ],
+      [
+       "The father wakes Elena.",
+       "El padre despierta a Elena."
+      ],
+      [
+       "What are you called?",
+       "¿Cómo te llamas?"
+      ],
+      [
+       "We’re leaving.",
+       "Nos vamos."
+      ],
+      [
+       "The child falls asleep.",
+       "El niño se duerme."
+      ],
+      [
+       "Are you staying at home today?",
+       "¿Te quedas hoy en casa?"
+      ],
+      [
+       "Ana is washing the dog.",
+       "Ana lava al perro."
+      ],
+      [
+       "He always sits down by the window.",
+       "Siempre se sienta junto a la ventana."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommended after lesson 21"
+}

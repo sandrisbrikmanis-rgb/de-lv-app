@@ -1,0 +1,333 @@
+{
+ "id": "pageNow",
+ "title": "What is happening right now",
+ "subtitle": "estoy cantando",
+ "intro": "English has “I am singing” for right now and “I sing” for things in general. Spanish has a similar pair, but the two languages don’t always use it in the same way.",
+ "sections": [
+  {
+   "title": "*estoy cantando* — I am singing right now",
+   "b": [
+    {
+     "t": "text",
+     "s": "*estar* + the form in *-ndo* shows that the action is in the middle at this moment: it has started and has not finished yet."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué estás haciendo?",
+       "What are you doing?"
+      ],
+      [
+       "Estoy escribiendo una carta.",
+       "I’m writing a letter."
+      ],
+      [
+       "Los niños están jugando en el jardín.",
+       "The children are playing in the garden."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Words",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ahora",
+       "now"
+      ],
+      [
+       "ahora mismo",
+       "right now"
+      ],
+      [
+       "todavía",
+       "still, yet"
+      ],
+      [
+       "el bebé",
+       "the baby"
+      ],
+      [
+       "las gafas",
+       "the glasses"
+      ],
+      [
+       "la cena",
+       "the dinner"
+      ],
+      [
+       "dormir",
+       "to sleep"
+      ],
+      [
+       "llorar",
+       "to cry"
+      ],
+      [
+       "llover",
+       "to rain"
+      ],
+      [
+       "cocinar",
+       "to cook"
+      ],
+      [
+       "buscar",
+       "to look for"
+      ],
+      [
+       "esperar",
+       "to wait for"
+      ],
+      [
+       "mis",
+       "my (several things)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "How is it formed?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Take *estar* in the present tense and add the second word: *-ar* → *-ando*, *-er* and *-ir* → *-iendo*. The second word never changes, neither for person nor for gender."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*estar*",
+      "*cantar*",
+      "*comer*",
+      "*escribir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estoy",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "tú",
+       "estás",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "él / ella",
+       "está",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "nosotros",
+       "estamos",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "vosotros",
+       "estáis",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "ellos / ellas",
+       "están",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In some verbs the vowel changes: e → i, o → u. If *-iendo* would come after a vowel, you write *-yendo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dormir → *durmiendo*",
+       "sleeping"
+      ],
+      [
+       "decir → *diciendo*",
+       "saying"
+      ],
+      [
+       "venir → *viniendo*",
+       "coming"
+      ],
+      [
+       "seguir → *siguiendo*",
+       "following"
+      ],
+      [
+       "leer → *leyendo*",
+       "reading"
+      ],
+      [
+       "oír → *oyendo*",
+       "hearing"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé está durmiendo.",
+       "The baby is sleeping."
+      ],
+      [
+       "¿Qué estás leyendo?",
+       "What are you reading?"
+      ],
+      [
+       "Está lloviendo.",
+       "It’s raining."
+      ],
+      [
+       "Ana no está trabajando ahora.",
+       "Ana isn’t working now."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* goes before *estar*. The words *me, te, lo, se* go before *estar* or are added at the end; then you write an accent mark: *Lo estoy buscando* or *Estoy buscándolo* — I’m looking for it."
+    }
+   ]
+  },
+  {
+   "title": "*canta* or *está cantando*?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis trabaja en una escuela.",
+       "Luis works in a school. (in general, it is his job)"
+      ],
+      [
+       "Luis está trabajando.",
+       "Luis is working. (right now)"
+      ],
+      [
+       "Elena canta muy bien.",
+       "Elena sings very well. (in general)"
+      ],
+      [
+       "Elena está cantando en la cocina.",
+       "Elena is singing in the kitchen. (right now)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "The ordinary present can also be used for this moment, unlike in English: *¿Qué haces?* — What are you doing? The form in *-ndo* stresses that it is right now."
+    }
+   ]
+  },
+  {
+   "title": "Still doing something: *seguir* + *-ndo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "You know *seguir* as “to follow”. Together with *-ndo* it means “to keep doing, to be still doing”. *continuar* is used in the same way."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño sigue llorando.",
+       "The child is still crying."
+      ],
+      [
+       "Sigo viviendo en Riga.",
+       "I still live in Riga."
+      ],
+      [
+       "El bebé todavía está durmiendo.",
+       "The baby is still sleeping."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Watch out",
+   "b": [
+    {
+     "t": "text",
+     "s": "“Sitting” and “standing” are not forms in *-ndo* in Spanish: *está sentado* — he is sitting, *está de pie* — he is standing."
+    },
+    {
+     "t": "text",
+     "s": "With *ser, estar, tener, querer* and *poder*, what is true right now is usually in the simple present: *Ahora tengo tiempo.* — I have time now. The same goes for *ir* and *venir*, although English says “going” and “coming”: *¿Adónde vas?* — Where are you going?"
+    },
+    {
+     "t": "text",
+     "s": "Don’t use this form for future plans, although English does. “I’m working tomorrow” is *Mañana trabajo*."
+    }
+   ]
+  },
+  {
+   "title": "Translate",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Grandpa is sleeping right now.",
+       "El abuelo está durmiendo ahora mismo."
+      ],
+      [
+       "We’re cooking dinner.",
+       "Estamos cocinando la cena."
+      ],
+      [
+       "Who are you talking to? (right now)",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "María is reading a book.",
+       "María está leyendo un libro."
+      ],
+      [
+       "I’m looking for my glasses.",
+       "Estoy buscando mis gafas."
+      ],
+      [
+       "It’s still raining. (with *seguir*)",
+       "Sigue lloviendo."
+      ],
+      [
+       "They are sitting in the garden.",
+       "Están sentados en el jardín."
+      ],
+      [
+       "I’m waiting for you. (right now)",
+       "Te estoy esperando."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommended after lesson 19"
+}

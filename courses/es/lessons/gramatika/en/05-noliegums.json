@@ -1,0 +1,348 @@
+{
+ "id": "pageNegation",
+ "title": "Nobody, nothing, never, neither",
+ "subtitle": "nadie, nada, nunca, tampoco",
+ "intro": "Standard English avoids two negatives in one sentence, but in Spanish they are quite normal. The main thing to learn is when you need the word “no”.",
+ "sections": [
+  {
+   "title": "The main words",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nadie*",
+       "nobody",
+       "for people"
+      ],
+      [
+       "*nada*",
+       "nothing",
+       "for things"
+      ],
+      [
+       "*nunca*",
+       "never"
+      ],
+      [
+       "*ninguno, ninguna*",
+       "none, not one",
+       "out of a particular group"
+      ],
+      [
+       "*tampoco*",
+       "neither, not either"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No hay nadie en casa.",
+       "There is nobody at home."
+      ],
+      [
+       "No quiero nada.",
+       "I don’t want anything."
+      ],
+      [
+       "Luis no canta nunca.",
+       "Luis never sings."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Words",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguien",
+       "somebody"
+      ],
+      [
+       "algo",
+       "something"
+      ],
+      [
+       "también",
+       "also, too"
+      ],
+      [
+       "todavía",
+       "still, yet"
+      ],
+      [
+       "ya no",
+       "no longer, not any more"
+      ],
+      [
+       "todavía no",
+       "not yet"
+      ],
+      [
+       "la carne",
+       "the meat"
+      ],
+      [
+       "el tiempo",
+       "the time"
+      ],
+      [
+       "la verdad",
+       "the truth"
+      ],
+      [
+       "saber (yo sé)",
+       "to know (I know)"
+      ],
+      [
+       "conocer (yo conozco)",
+       "to know, to be acquainted with (I know)"
+      ],
+      [
+       "mis",
+       "my (several things)"
+      ],
+      [
+       "fumar",
+       "to smoke"
+      ],
+      [
+       "dormir",
+       "to sleep"
+      ],
+      [
+       "el bebé",
+       "the baby"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "When do you need *no*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "If *nadie, nada, nunca, ninguno* or *tampoco* comes after the verb, you need *no* before the verb. If they come before the verb, there is no *no*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*No viene nadie.*",
+       "Nobody is coming.",
+       "*no* + verb + *nadie*"
+      ],
+      [
+       "*Nadie viene.*",
+       "Nobody is coming.",
+       "*nadie* + verb, without *no*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Nunca como carne.",
+       "I never eat meat."
+      ],
+      [
+       "No como carne nunca.",
+       "I never eat meat."
+      ],
+      [
+       "Nadie sabe la verdad.",
+       "Nobody knows the truth."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "As an object, *nada* usually comes after the verb: *No veo nada.* — I don’t see anything."
+    },
+    {
+     "t": "text",
+     "s": "There can even be several of these words in one sentence: *Nunca dice nada.* — He never says anything."
+    }
+   ]
+  },
+  {
+   "title": "*nadie, nada, ninguno*",
+   "b": [
+    {
+     "t": "text",
+     "s": "If “nobody” is the object, put *a* before *nadie*, just as with other people."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No conozco a nadie aquí.",
+       "I don’t know anybody here."
+      ],
+      [
+       "No le digo nada a nadie.",
+       "I’m not telling anybody anything."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "You say *ninguno, ninguna* when you mean a particular group: none of them. Before a masculine noun it is *ningún* (lesson 11)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ninguno de mis amigos fuma.",
+       "None of my friends smoke."
+      ],
+      [
+       "No conozco a ninguna de estas mujeres.",
+       "I don’t know any of these women."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* can also mean “not at all”: *No me gusta nada.* — I don’t like it at all."
+    }
+   ]
+  },
+  {
+   "title": "*también* and *tampoco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*también* — also, too; *tampoco* — not either, neither. You don’t say *también no* in this sense."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo tiempo. — Yo tampoco.",
+       "I don’t have time. — Neither do I."
+      ],
+      [
+       "Pablo no viene y Ana tampoco.",
+       "Pablo isn’t coming, and neither is Ana."
+      ],
+      [
+       "Yo tampoco lo sé.",
+       "I don’t know either."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "You answer a sentence with *me gusta* by saying *a mí también* or *a mí tampoco*, not *yo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me gusta esta sopa. — A mí tampoco.",
+       "I don’t like this soup. — Neither do I."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*todavía no* and *ya no*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*todavía no*",
+       "not yet",
+       "it hasn’t started or happened yet"
+      ],
+      [
+       "*ya no*",
+       "no longer, not any more",
+       "it used to be so, now it isn’t"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé todavía no habla.",
+       "The baby doesn’t talk yet."
+      ],
+      [
+       "El abuelo ya no trabaja.",
+       "Grandpa no longer works."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Watch out",
+   "b": [
+    {
+     "t": "text",
+     "s": "Two negatives are not always right: *Nadie no viene* is a mistake if you mean “nobody is coming”. Correct: *Nadie viene* or *No viene nadie*."
+    },
+    {
+     "t": "text",
+     "s": "English “anybody” and “anything” work in questions and in negative sentences. In Spanish the word changes in a negative sentence: *alguien* → *nadie*, *algo* → *nada*. *¿Ves algo? — No, no veo nada.* — Do you see anything? — No, I don’t see anything."
+    }
+   ]
+  },
+  {
+   "title": "Translate",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "There is nobody in the yard.",
+       "No hay nadie en el patio."
+      ],
+      [
+       "She never smokes. (start with *nunca*)",
+       "Nunca fuma."
+      ],
+      [
+       "I’m not doing anything today.",
+       "Hoy no hago nada."
+      ],
+      [
+       "Nobody works. (start with *nadie*)",
+       "Nadie trabaja."
+      ],
+      [
+       "I don’t help anybody.",
+       "No ayudo a nadie."
+      ],
+      [
+       "María doesn’t want to sing. Neither do I.",
+       "María no quiere cantar. Yo tampoco."
+      ],
+      [
+       "The children aren’t sleeping yet.",
+       "Los niños todavía no duermen."
+      ],
+      [
+       "We no longer live here.",
+       "Ya no vivimos aquí."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommended after lesson 20"
+}
