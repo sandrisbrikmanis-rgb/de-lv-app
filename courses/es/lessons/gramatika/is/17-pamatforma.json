@@ -1,0 +1,419 @@
+{
+ "id": "pageInfinitive",
+ "title": "Sögn + nafnháttur",
+ "subtitle": "acabar de, empezar a, soler",
+ "intro": "Þú getur þegar sagt *tengo que estudiar* og *quiero comer*. Á sama hátt má segja: ég er nýbúinn að borða, ég byrja að vinna, ég kann að synda.",
+ "sections": [
+  {
+   "title": "Stutt yfirlit",
+   "b": [
+    {
+     "t": "text",
+     "s": "Seinni sögnin helst í nafnhætti. Sú fyrri breytist eftir persónum. *hay que*, *para* og *sin* breytast hins vegar ekki."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*acabar de*",
+       "vera nýbúinn að (gera)"
+      ],
+      [
+       "*empezar a*",
+       "byrja að"
+      ],
+      [
+       "*dejar de*",
+       "hætta að"
+      ],
+      [
+       "*soler*",
+       "vera vanur að, gera yfirleitt"
+      ],
+      [
+       "*hay que*",
+       "það þarf að, maður verður að"
+      ],
+      [
+       "*saber*",
+       "kunna"
+      ],
+      [
+       "*para*",
+       "til að"
+      ],
+      [
+       "*sin*",
+       "án; án þess að gera"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Acabo de comer.",
+       "Ég er nýbúinn að borða."
+      ],
+      [
+       "Empiezo a trabajar mañana.",
+       "Á morgun byrja ég að vinna."
+      ],
+      [
+       "¿Sabes nadar?",
+       "Kannt þú að synda?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "acabar",
+       "ljúka, klára"
+      ],
+      [
+       "empezar",
+       "byrja"
+      ],
+      [
+       "soler",
+       "vera vanur að, gera yfirleitt"
+      ],
+      [
+       "saber",
+       "vita, kunna"
+      ],
+      [
+       "nadar",
+       "synda"
+      ],
+      [
+       "tocar el piano",
+       "spila á píanó"
+      ],
+      [
+       "llorar",
+       "gráta"
+      ],
+      [
+       "gritar",
+       "öskra, hrópa"
+      ],
+      [
+       "mañana",
+       "á morgun"
+      ],
+      [
+       "por la mañana",
+       "á morgnana"
+      ],
+      [
+       "en verano",
+       "á sumrin"
+      ],
+      [
+       "todo el día",
+       "allan daginn"
+      ],
+      [
+       "temprano",
+       "snemma"
+      ],
+      [
+       "cuando",
+       "þegar"
+      ],
+      [
+       "el bebé",
+       "ungbarnið"
+      ],
+      [
+       "irse",
+       "fara burt"
+      ],
+      [
+       "nada",
+       "ekkert"
+      ],
+      [
+       "para",
+       "til að"
+      ],
+      [
+       "sin",
+       "án"
+      ],
+      [
+       "llegar",
+       "koma, mæta"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Myndir",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*empezar*",
+      "*soler*",
+      "*saber*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "empiezo",
+       "suelo",
+       "sé"
+      ],
+      [
+       "tú",
+       "empiezas",
+       "sueles",
+       "sabes"
+      ],
+      [
+       "él / ella",
+       "empieza",
+       "suele",
+       "sabe"
+      ],
+      [
+       "nosotros",
+       "empezamos",
+       "solemos",
+       "sabemos"
+      ],
+      [
+       "vosotros",
+       "empezáis",
+       "soléis",
+       "sabéis"
+      ],
+      [
+       "ellos / ellas",
+       "empiezan",
+       "suelen",
+       "saben"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*acabar* og *dejar* beygjast eins og *cantar*. *hay que* breytist ekki."
+    }
+   ]
+  },
+  {
+   "title": "*acabar de*, *empezar a*, *dejar de*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*acabar de* sýnir að eitthvað gerðist rétt áðan. *acabar* er þá í nútíð, líkt og í „ég er nýbúinn að“ á íslensku."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo acaba de salir.",
+       "Pablo er nýfarinn út."
+      ],
+      [
+       "Acabamos de limpiar la cocina.",
+       "Við erum nýbúin að þrífa eldhúsið."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Gleymdu ekki litlu orðunum *a* og *de*: *empezar a*, *dejar de*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a llorar.",
+       "Barnið byrjar að gráta."
+      ],
+      [
+       "¿Cuándo empiezas a estudiar?",
+       "Hvenær byrjar þú að læra?"
+      ],
+      [
+       "¡Deja de gritar!",
+       "Hættu að öskra!"
+      ],
+      [
+       "El bebé deja de llorar cuando viene mamá.",
+       "Ungbarnið hættir að gráta þegar mamma kemur."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Án *de* þýðir *dejar* yfirleitt „leggja frá sér“ eða „skilja eftir“: *Dejo el libro en la mesa.* — Ég legg bókina á borðið. Með nafnhætti án *de* þýðir það „leyfa“."
+    }
+   ]
+  },
+  {
+   "title": "*soler* og *hay que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*soler* — það sem einhver er vanur að gera. Á íslensku er oft bara sagt „yfirleitt“ eða „venjulega“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En verano solemos ir al lago.",
+       "Á sumrin förum við yfirleitt að vatninu."
+      ],
+      [
+       "¿Qué sueles comer por la mañana?",
+       "Hvað borðar þú yfirleitt á morgnana?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*hay que* — það þarf að gera eitthvað en ekki er sagt hver á að gera það. Ef þú segir hver þarf að gera það er notað *tener que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hay que comprar pan.",
+       "Það þarf að kaupa brauð."
+      ],
+      [
+       "Tengo que comprar pan.",
+       "Ég þarf að kaupa brauð."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no tener que* þýðir „þurfa ekki“, ekki „mega ekki“: *No tienes que venir.* — Þú þarft ekki að koma. „Þú mátt ekki“ er *no puedes* eða *no debes*."
+    }
+   ]
+  },
+  {
+   "title": "*saber* eða *poder*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*saber* — ég hef lært það og kann það. *poder* — ég get það núna eða má það."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar, pero hoy no puedo.",
+       "Ég kann að synda en í dag get ég það ekki."
+      ],
+      [
+       "La abuela sabe hacer pan.",
+       "Amma kann að baka brauð."
+      ],
+      [
+       "¿Puedo abrir la ventana?",
+       "Má ég opna gluggann?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* og *sin* + nafnháttur",
+   "b": [
+    {
+     "t": "text",
+     "s": "*para* + nafnháttur — til að gera eitthvað. *sin* + nafnháttur — án þess að gera eitthvað."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo las tijeras para cortar el papel.",
+       "Ég tek skærin til að klippa pappírinn."
+      ],
+      [
+       "Ana sale sin cerrar la puerta.",
+       "Ana fer út án þess að loka dyrunum."
+      ],
+      [
+       "Luis trabaja todo el día sin comer.",
+       "Luis vinnur allan daginn án þess að borða."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Þetta er sagt ef sama manneskjan gerir hvort tveggja. „Til þess að þú …“ er *para que*; um það fjallar síðan „Þegar, til þess að, áður en“."
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "*me, te, lo* … má bæta aftan við nafnháttinn eða setja á undan fyrri sögninni: *Acabo de verlo.* = *Lo acabo de ver.* — Ég er nýbúinn að sjá hann. Með *hay que* standa þau aðeins aftast: *Hay que hacerlo.* — Það þarf að gera það."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Við erum nýkomin.",
+       "Acabamos de llegar."
+      ],
+      [
+       "Hættu að leika þér og komdu að borða!",
+       "¡Deja de jugar y ven a comer!"
+      ],
+      [
+       "María byrjar að syngja.",
+       "María empieza a cantar."
+      ],
+      [
+       "Afi fer yfirleitt mjög snemma á fætur. (með *soler*)",
+       "El abuelo suele levantarse muy temprano."
+      ],
+      [
+       "Það þarf að loka glugganum.",
+       "Hay que cerrar la ventana."
+      ],
+      [
+       "Systir mín kann að spila á píanó.",
+       "Mi hermana sabe tocar el piano."
+      ],
+      [
+       "Ég læri til að komast áfram.",
+       "Estudio para avanzar."
+      ],
+      [
+       "Hann fer burt án þess að segja neitt.",
+       "Se va sin decir nada."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 21. kennslustund"
+}

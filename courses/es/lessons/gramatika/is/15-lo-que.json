@@ -1,0 +1,267 @@
+{
+ "id": "pageLoQue",
+ "title": "Það sem … / sá sem …",
+ "subtitle": "que, lo que, quien",
+ "intro": "Með þessum orðum er nýjum hluta bætt við setninguna: bókin sem ég les; það sem þú segir; vinurinn sem ég tala við.",
+ "sections": [
+  {
+   "title": "Stutt yfirlit",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*que*",
+       "sem",
+       "á eftir nafnorði: *el libro que…*"
+      ],
+      [
+       "*lo que*",
+       "það sem",
+       "ef ekkert nafnorð er"
+      ],
+      [
+       "*con quien*, *a quien*",
+       "sem … við, sem … með; sem (með sögn eins og „hjálpa“)",
+       "um manneskju, á eftir forsetningu"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El libro que leo es largo.",
+       "Bókin sem ég er að lesa er löng."
+      ],
+      [
+       "Lo que dices es interesante.",
+       "Það sem þú segir er áhugavert."
+      ],
+      [
+       "La niña con quien juego es mi prima.",
+       "Stúlkan sem ég leik mér við er frænka mín."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "interesante",
+       "áhugaverður"
+      ],
+      [
+       "la verdad",
+       "sannleikurinn"
+      ],
+      [
+       "entender",
+       "skilja"
+      ],
+      [
+       "no entiendo",
+       "ég skil ekki"
+      ],
+      [
+       "todo",
+       "allt, allur"
+      ],
+      [
+       "la película",
+       "kvikmyndin"
+      ],
+      [
+       "la ropa",
+       "fötin"
+      ],
+      [
+       "necesitar",
+       "þurfa, vanta (eitthvað)"
+      ],
+      [
+       "necesito",
+       "ég þarf, mig vantar"
+      ],
+      [
+       "oír (oigo)",
+       "heyra (ég heyri)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*que* — sem",
+   "b": [
+    {
+     "t": "text",
+     "s": "*que* breytist ekki, alveg eins og „sem“: það er notað í karlkyni og kvenkyni, eintölu og fleirtölu, um fólk og hluti."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña que canta es mi hermana.",
+       "Stúlkan sem syngur er systir mín."
+      ],
+      [
+       "El hombre que vive aquí es carpintero.",
+       "Maðurinn sem býr hér er húsgagnasmiður."
+      ],
+      [
+       "Las manzanas que están en la cesta son rojas.",
+       "Eplin sem eru í körfunni eru rauð."
+      ],
+      [
+       "La película que vemos es muy larga.",
+       "Kvikmyndin sem við erum að horfa á er mjög löng."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*que* þýðir líka „að“: *Ana dice que está enferma.* — Ana segir að hún sé veik."
+    }
+   ]
+  },
+  {
+   "title": "*lo que* — það sem",
+   "b": [
+    {
+     "t": "text",
+     "s": "*lo que* er notað ef hluturinn er ekki nefndur. Á íslensku er stundum sagt „hvað“ í stað „það sem“ en á spænsku má ekki sleppa *lo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No entiendo lo que dices.",
+       "Ég skil ekki það sem þú segir."
+      ],
+      [
+       "Lo que hay en la cesta es para ti.",
+       "Það sem er í körfunni er handa þér."
+      ],
+      [
+       "Esto es lo que necesito.",
+       "Þetta er það sem mig vantar."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*todo lo que* — allt sem. *lo que más me gusta* — það sem mér þykir best."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Todo lo que dice Pablo es verdad.",
+       "Allt sem Pablo segir er satt."
+      ],
+      [
+       "Lo que más me gusta es cantar.",
+       "Það sem mér þykir skemmtilegast er að syngja."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í rituðu máli getur þú líka séð *aquello que*. Merkingin er sú sama en það hljómar hátíðlegra."
+    }
+   ]
+  },
+  {
+   "title": "*con quien* — sem … við, sem … með",
+   "b": [
+    {
+     "t": "text",
+     "s": "Á eftir forsetningu (*con*, *a*, *para*, *de*) má segja *quien* um eina manneskju og *quienes* um fleiri. Á íslensku stendur forsetningin aftar („maðurinn sem ég tala við“) en á spænsku kemur hún á undan *quien*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El hombre con quien hablo es el profesor.",
+       "Maðurinn sem ég tala við er kennarinn."
+      ],
+      [
+       "La señora a quien ayudo es mi tía.",
+       "Frúin sem ég hjálpa er frænka mín."
+      ],
+      [
+       "Los amigos con quienes juego viven en esta calle.",
+       "Vinirnir sem ég leik mér við búa í þessari götu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í talmáli er líka oft sagt *con el que*, *con la que*: *el hombre con el que hablo*. Það er líka sagt um hluti, en þar er ekki hægt að nota *quien*: *la pala con la que cavo* — skóflan sem ég gref með."
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Án forsetningar er sagt *que* um manneskju, ekki *quien*: *el hombre que habla* — maðurinn sem talar."
+    },
+    {
+     "t": "text",
+     "s": "Eins og á íslensku er engin komma ef þessi hluti skýrir nákvæmlega við hvaða mann eða hlut er átt: *El libro que leo es largo.*"
+    },
+    {
+     "t": "text",
+     "s": "Í spurningu er áherslumerki: *¿Qué lees?* — Hvað ertu að lesa? Þegar setningarhlutar eru tengdir saman er ekkert merki: *el libro que lees* — bókin sem þú ert að lesa."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Drengurinn sem hleypur er bróðir minn.",
+       "El niño que corre es mi hermano."
+      ],
+      [
+       "Brauðið sem amma kaupir er gott.",
+       "El pan que compra la abuela está bueno."
+      ],
+      [
+       "Það sem þú gerir er mjög gott.",
+       "Lo que haces está muy bien."
+      ],
+      [
+       "Ég heyri ekki það sem kennarinn segir.",
+       "No oigo lo que dice el profesor."
+      ],
+      [
+       "Allt sem er í skápnum er gamalt.",
+       "Todo lo que hay en el armario es viejo."
+      ],
+      [
+       "Vinkonan sem ég tala við er Ana.",
+       "La amiga con quien hablo es Ana."
+      ],
+      [
+       "Fötin sem eru á stólnum eru óhrein.",
+       "La ropa que está en la silla está sucia."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 21. kennslustund"
+}

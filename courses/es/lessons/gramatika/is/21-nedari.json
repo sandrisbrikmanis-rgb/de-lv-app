@@ -1,0 +1,372 @@
+{
+ "id": "pageDont",
+ "title": "Ekki gera þetta!",
+ "subtitle": "no comas, no te sientes, no lo hagas",
+ "intro": "Þegar einhverjum er bannað eitthvað nægir ekki að bæta við „no“: á spænsku breytist sögnin líka.",
+ "sections": [
+  {
+   "title": "Önnur mynd en „gerðu þetta!“",
+   "b": [
+    {
+     "t": "text",
+     "s": "Þú þekkir nú þegar skipunina *come* (borðaðu!). „Borðaðu ekki!“ er hins vegar ekki *no come* heldur *no comas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Come la sopa!",
+       "Borðaðu súpuna!"
+      ],
+      [
+       "¡No comas las bayas!",
+       "Borðaðu ekki berin!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Myndirnar eru þær sömu og kenndar eru á síðunni „Ég vil að þú …“. Það má líka muna þetta svona: taktu kurteisa boðháttinn (7. kennslustund) og bættu við *-s*. *cante* → *no cantes*, *abra* → *no abras*."
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "gritar",
+       "öskra, hrópa"
+      ],
+      [
+       "tocar",
+       "snerta, koma við"
+      ],
+      [
+       "esperar",
+       "bíða eftir"
+      ],
+      [
+       "olvidar",
+       "gleyma"
+      ],
+      [
+       "preocuparse",
+       "hafa áhyggjur"
+      ],
+      [
+       "fumar",
+       "reykja"
+      ],
+      [
+       "nada",
+       "ekkert"
+      ],
+      [
+       "sin",
+       "án"
+      ],
+      [
+       "todavía",
+       "enn, ennþá"
+      ],
+      [
+       "por favor",
+       "vinsamlegast"
+      ],
+      [
+       "triste",
+       "dapur, döpur"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvernig er myndin búin til?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sagnir á *-ar* hafa *e* í endingunni en sagnir á *-er* og *-ir* hafa *a*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*canta* → *no cantes*",
+       "syngdu! → syngdu ekki!"
+      ],
+      [
+       "*come* → *no comas*",
+       "borðaðu! → borðaðu ekki!"
+      ],
+      [
+       "*abre* → *no abras*",
+       "opnaðu! → opnaðu ekki!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Endingin sýnir við hvern er talað:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*no cantes*, *no comas*, *no abras*",
+       "syngdu ekki, borðaðu ekki, opnaðu ekki",
+       "tú — við einn vin"
+      ],
+      [
+       "*no cantéis*, *no comáis*, *no abráis*",
+       "syngið ekki, borðið ekki, opnið ekki",
+       "vosotros — við fleiri en einn vin"
+      ],
+      [
+       "*no cante*, *no coma*, *no abra*",
+       "syngið þér ekki, borðið þér ekki, opnið þér ekki",
+       "usted — við einn, kurteisisform"
+      ],
+      [
+       "*no canten*, *no coman*, *no abran*",
+       "syngið þér ekki, borðið þér ekki, opnið þér ekki",
+       "ustedes — við fleiri en einn, kurteisisform"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No cantes ahora.",
+       "Syngdu ekki núna!"
+      ],
+      [
+       "No abráis la ventana.",
+       "Opnið ekki gluggann! (við vini)"
+      ],
+      [
+       "Señora García, no abra la puerta.",
+       "Frú García, opnið þér ekki dyrnar!"
+      ],
+      [
+       "No griten, por favor.",
+       "Vinsamlegast öskrið þér ekki! (kurteisisform, við fleiri en einn)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Með *usted* og *ustedes* er myndin sú sama og í venjulegri skipun: *abra* — *no abra*. Í Mexíkó er *vosotros* ekki sagt: líka við vini er sagt *no canten*."
+    }
+   ]
+  },
+  {
+   "title": "Algengar óreglulegar sagnir",
+   "b": [
+    {
+     "t": "text",
+     "s": "Myndin með *yo* hjálpar oft: *hago* → *no hagas*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer (*hago*) → *no hagas*",
+       "gerðu ekki"
+      ],
+      [
+       "decir (*digo*) → *no digas*",
+       "segðu ekki"
+      ],
+      [
+       "salir (*salgo*) → *no salgas*",
+       "farðu ekki út"
+      ],
+      [
+       "venir (*vengo*) → *no vengas*",
+       "komdu ekki"
+      ],
+      [
+       "poner (*pongo*) → *no pongas*",
+       "settu ekki"
+      ],
+      [
+       "cerrar (*cierro*) → *no cierres*",
+       "lokaðu ekki"
+      ],
+      [
+       "ir → *no vayas*",
+       "farðu ekki"
+      ],
+      [
+       "ser → *no seas*",
+       "vertu ekki",
+       "hvernig þú ert: *no seas perezoso*"
+      ],
+      [
+       "estar → *no estés*",
+       "vertu ekki",
+       "hvernig þér líður: *no estés triste*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Stundum breytist bókstafur svo að hljóðið haldist óbreytt: *tocar* → *no toques*, *jugar* → *no juegues*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salgas sin el gorro.",
+       "Farðu ekki út án húfunnar!"
+      ],
+      [
+       "No digas nada.",
+       "Segðu ekki neitt!"
+      ],
+      [
+       "No vayas al bosque de noche.",
+       "Farðu ekki út í skóg að nóttu til!"
+      ],
+      [
+       "No seas perezoso.",
+       "Vertu ekki latur!"
+      ],
+      [
+       "No toques el cuchillo.",
+       "Snertu ekki hnífinn!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvar standa *me, te, lo*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Í venjulegri skipun eru þessi litlu orð skrifuð aftast, áföst sögninni. Í neitandi skipun standa þau sér, á milli *no* og sagnarinnar."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siéntate* → *no te sientes*",
+       "sestu! → sestu ekki!"
+      ],
+      [
+       "*sentaos* → *no os sentéis*",
+       "setjist! → setjist ekki! (við vini)"
+      ],
+      [
+       "*siéntese* → *no se siente*",
+       "setjist þér! → setjist þér ekki! (kurteisisform, við einn)"
+      ],
+      [
+       "*ayúdame* → *no me ayudes*",
+       "hjálpaðu mér! → hjálpaðu mér ekki!"
+      ],
+      [
+       "*hazlo* → *no lo hagas*",
+       "gerðu það! → gerðu það ekki!"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No te levantes.",
+       "Stattu ekki upp!"
+      ],
+      [
+       "No me esperes.",
+       "Bíddu ekki eftir mér!"
+      ],
+      [
+       "No os sentéis en el suelo.",
+       "Setjist ekki á gólfið! (við vini)"
+      ],
+      [
+       "No lo abras todavía.",
+       "Opnaðu það ekki strax!"
+      ],
+      [
+       "No te preocupes.",
+       "Hafðu ekki áhyggjur!"
+      ],
+      [
+       "Señora García, no se preocupe.",
+       "Frú García, hafið þér ekki áhyggjur!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ef litlu orðin eru tvö er fyrst sagt hverjum og síðan hvað: *No me lo digas.* — Segðu mér það ekki!"
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "*No canta.* er ekki skipun. Það þýðir „hann syngur ekki“ eða „hún syngur ekki“. „Syngdu ekki!“ er *No cantes.*"
+    },
+    {
+     "t": "text",
+     "s": "Á skiltum sem eru ætluð öllum er oft notaður nafnháttur: *No tocar.* — Snertið ekki! *No fumar.* — Reykingar bannaðar!"
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Borðaðu ekki núna!",
+       "No comas ahora."
+      ],
+      [
+       "Opnaðu ekki gluggann!",
+       "No abras la ventana."
+      ],
+      [
+       "Talið ekki! (við vini)",
+       "No habléis."
+      ],
+      [
+       "Sestu ekki á borðið!",
+       "No te sientes en la mesa."
+      ],
+      [
+       "Öskraðu ekki!",
+       "No grites."
+      ],
+      [
+       "Gerðu það ekki!",
+       "No lo hagas."
+      ],
+      [
+       "Frú García, komið þér ekki í dag!",
+       "Señora García, no venga hoy."
+      ],
+      [
+       "Gleymdu ekki lyklunum!",
+       "No olvides las llaves."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir síðunni „Ég vil að þú …“"
+}

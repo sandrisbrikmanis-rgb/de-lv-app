@@ -1,0 +1,363 @@
+{
+ "id": "pagePossessives",
+ "title": "Minn, þinn, hans",
+ "subtitle": "mi, tu, su, mío",
+ "intro": "Eignarorð sýna hver á eitthvað. Á spænsku er til stutt mynd á undan nafnorðinu og löng mynd sem getur staðið ein.",
+ "sections": [
+  {
+   "title": "Stutt mynd og löng mynd",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mi libro*",
+       "bókin mín",
+       "stutta myndin: á undan nafnorðinu"
+      ],
+      [
+       "*El libro es mío.*",
+       "Bókin er mín.",
+       "langa myndin: ekkert nafnorð kemur á eftir"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano vive en Riga.",
+       "Bróðir minn býr í Ríga."
+      ],
+      [
+       "¿Dónde está tu mochila?",
+       "Hvar er taskan þín?"
+      ],
+      [
+       "Este bolígrafo es mío.",
+       "Þessi penni er minn."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "los padres",
+       "foreldrarnir"
+      ],
+      [
+       "el abrigo",
+       "kápan, frakkinn"
+      ],
+      [
+       "el paraguas",
+       "regnhlífin"
+      ],
+      [
+       "las gafas",
+       "gleraugun"
+      ],
+      [
+       "la maleta",
+       "ferðataskan"
+      ],
+      [
+       "el vecino, la vecina",
+       "nágranninn, nágrannakonan"
+      ],
+      [
+       "el nombre",
+       "nafnið"
+      ],
+      [
+       "nuevo, nueva",
+       "nýr, ný (um hluti)"
+      ],
+      [
+       "simpático, simpática",
+       "viðkunnanlegur, viðkunnanleg"
+      ],
+      [
+       "¿de quién?",
+       "hver á? hvers?"
+      ],
+      [
+       "¿cuál?",
+       "hver?, hvaða?"
+      ],
+      [
+       "los hijos",
+       "börnin (synir og dætur); líka synirnir"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mi, tu, su* — á undan nafnorðinu",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "einn hlutur",
+      "fleiri en einn hlutur"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mi",
+       "mis"
+      ],
+      [
+       "tú",
+       "tu",
+       "tus"
+      ],
+      [
+       "él / ella",
+       "su",
+       "sus"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "su",
+       "sus"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Endingin *-s* sýnir að hlutirnir eru fleiri en einn, ekki að eigendurnir séu það: *su libro* — bókin hans, hennar eða þeirra, *sus libros* — bækurnar hans, hennar eða þeirra."
+    },
+    {
+     "t": "text",
+     "s": "Aðeins *nuestro* og *vuestro* breytast eftir kyni og laga sig að hlutnum: *nuestro coche*, *nuestra casa*. Á íslensku er sagt „húsið mitt“ með greini en á spænsku er enginn greinir á undan: *mi casa*, ekki *la mi casa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mis padres trabajan mucho.",
+       "Foreldrar mínir vinna mikið."
+      ],
+      [
+       "Tus amigos son muy simpáticos.",
+       "Vinir þínir eru mjög viðkunnanlegir."
+      ],
+      [
+       "Nuestra casa es pequeña.",
+       "Húsið okkar er lítið."
+      ],
+      [
+       "¿Vuestros hijos van a la escuela?",
+       "Fara börnin ykkar í skólann?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í Mexíkó er *vosotros* ekki notað og því er sagt *su* þar í stað *vuestro*."
+    }
+   ]
+  },
+  {
+   "title": "*su* — hans, hennar, þeirra eða yðar",
+   "b": [
+    {
+     "t": "text",
+     "s": "*su* getur þýtt mjög margt. Yfirleitt skilst merkingin af samtalinu. Ef þarf að segja það skýrar er sagt *de él, de ella, de ellos, de usted* eða manneskjan nefnd."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Señora García, ¿es este su abrigo?",
+       "Frú García, er þetta kápan yðar?"
+      ],
+      [
+       "Luis y Ana viven aquí. La casa es de ella.",
+       "Luis og Ana búa hér. Hún á húsið."
+      ],
+      [
+       "El coche de Pablo es nuevo.",
+       "Bíllinn hans Pablo er nýr."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mío, tuyo, suyo* — ekkert nafnorð á eftir",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "einn hlutur",
+      "fleiri en einn hlutur"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mío, mía",
+       "míos, mías"
+      ],
+      [
+       "tú",
+       "tuyo, tuya",
+       "tuyos, tuyas"
+      ],
+      [
+       "él / ella",
+       "suyo, suya",
+       "suyos, suyas"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "suyo, suya",
+       "suyos, suyas"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Þessar myndir laga sig að hlutnum í kyni og tölu: *el abrigo es mío*, *la maleta es mía*, *las gafas son mías*. Á eftir *ser* er yfirleitt enginn greinir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Es tuyo este paraguas?",
+       "Er þessi regnhlíf þín?"
+      ],
+      [
+       "Estas llaves no son mías.",
+       "Þessir lyklar eru ekki mínir."
+      ],
+      [
+       "Mi coche es rojo y el tuyo es azul.",
+       "Bíllinn minn er rauður en þinn er blár."
+      ],
+      [
+       "Elena es amiga mía.",
+       "Elena er vinkona mín. (ein af vinkonum mínum)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Með greini standa þessi orð í stað nafnorðsins, „minn, þinn“: *el mío, la mía, los tuyos*. Langa myndin getur líka staðið á eftir nafnorði: *un amigo mío* — einn vinur minn."
+    }
+   ]
+  },
+  {
+   "title": "Hver á þetta?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Spurt er *¿De quién es …?* ef hluturinn er einn og *¿De quién son …?* ef þeir eru fleiri. Svarað er með *Es de* + manneskja eða *Es mío*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿De quién es este abrigo? — Es de mi hermana.",
+       "Hver á þessa kápu? — Systir mín á hana."
+      ],
+      [
+       "¿De quién son estas gafas? — Son mías.",
+       "Hver á þessi gleraugu? — Ég á þau."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Á spænsku er ekkert sérstakt orð fyrir „sinn“. Sagt er *mi, tu, su* eftir því hver gerir eitthvað: *Busco mi libro.* — Ég leita að bókinni minni. *Pablo busca su libro.* — Pablo leitar að bókinni sinni (eða bók einhvers annars — það skilst af samtalinu)."
+    },
+    {
+     "t": "text",
+     "s": "Um líkamshluta og föt sem maður er í er oft notaður greinir en ekki *mi*, líkt og á íslensku: *Levanto la mano.* — Ég lyfti hendinni."
+    },
+    {
+     "t": "text",
+     "s": "Áherslumerkið breytir merkingunni: *tu* — þinn, *tú* — þú; *mi* — minn, *mí* — mig, mér (á eftir forsetningu: *para mí*)."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Systir mín vinnur í skóla.",
+       "Mi hermana trabaja en una escuela."
+      ],
+      [
+       "Hvar eru lyklarnir þínir?",
+       "¿Dónde están tus llaves?"
+      ],
+      [
+       "Nágrannar okkar eru viðkunnanlegir.",
+       "Nuestros vecinos son simpáticos."
+      ],
+      [
+       "Hvert er nafn þitt?",
+       "¿Cuál es tu nombre?"
+      ],
+      [
+       "Þessi ferðataska er ekki mín.",
+       "Esta maleta no es mía."
+      ],
+      [
+       "Hver á þessa tösku?",
+       "¿De quién es esta mochila?"
+      ],
+      [
+       "Þetta er taskan hans Pablo.",
+       "Es la mochila de Pablo."
+      ],
+      [
+       "María skrifar móður sinni.",
+       "María le escribe a su madre."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 20. kennslustund"
+}

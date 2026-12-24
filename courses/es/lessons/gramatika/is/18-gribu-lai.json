@@ -1,0 +1,471 @@
+{
+ "id": "pageWish",
+ "title": "Ég vil að þú …",
+ "subtitle": "quiero que vengas",
+ "intro": "Ef ég vil að einhver annar geri eitthvað breytist seinni sögnin á spænsku. Þessi mynd heitir *subjuntivo*; á íslensku er hún kölluð viðtengingarháttur: „ég vil að þú komir“.",
+ "sections": [
+  {
+   "title": "Stutt yfirlit",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ég vil gera eitthvað sjálfur — nafnháttur. Ég vil að annar geri það — *que* + viðtengingarháttur."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero cantar.",
+       "Ég vil syngja."
+      ],
+      [
+       "Quiero que cantes.",
+       "Ég vil að þú syngir."
+      ],
+      [
+       "Espero que estés bien.",
+       "Ég vona að þér líði vel."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Þú þekkir hluta myndanna nú þegar úr kurteisa boðhættinum í 7. kennslustund: *¡cante!*, *¡abra!*, *¡venga!*. Þessi mynd er líka í *¡Que estés sano!* og *¡No hables en voz baja!*"
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "esperar",
+       "vona (líka: bíða)"
+      ],
+      [
+       "necesitar",
+       "þurfa"
+      ],
+      [
+       "aconsejar",
+       "ráðleggja"
+      ],
+      [
+       "pedir",
+       "biðja um"
+      ],
+      [
+       "pido, pide",
+       "ég bið um, hann biður um"
+      ],
+      [
+       "importante",
+       "mikilvægt, mikilvægur"
+      ],
+      [
+       "es importante que",
+       "það er mikilvægt að"
+      ],
+      [
+       "mejor",
+       "betra, betri"
+      ],
+      [
+       "es mejor que",
+       "það er betra að"
+      ],
+      [
+       "la verdad",
+       "sannleikurinn"
+      ],
+      [
+       "el tiempo",
+       "tíminn"
+      ],
+      [
+       "mañana",
+       "á morgun"
+      ],
+      [
+       "temprano",
+       "snemma"
+      ],
+      [
+       "ir al médico",
+       "fara til læknis"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Reglulegar myndir",
+   "b": [
+    {
+     "t": "text",
+     "s": "Það er eins og endingarnar hafi skipt um sæti: sagnir á *-ar* fá *e* en sagnir á *-er* og *-ir* fá *a*. Myndirnar með *yo* og *él / ella* eru eins."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "tú",
+       "cantes",
+       "comas",
+       "vivas"
+      ],
+      [
+       "él / ella",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "nosotros",
+       "cantemos",
+       "comamos",
+       "vivamos"
+      ],
+      [
+       "vosotros",
+       "cantéis",
+       "comáis",
+       "viváis"
+      ],
+      [
+       "ellos / ellas",
+       "canten",
+       "coman",
+       "vivan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quiere que los niños coman la sopa.",
+       "Móðirin vill að börnin borði súpuna."
+      ],
+      [
+       "El profesor quiere que hablemos en voz alta.",
+       "Kennarinn vill að við tölum hátt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Stundum breytist bókstafur svo að hljóðið haldist óbreytt: *llegar* → *llegue*, *buscar* → *busque*, *coger* → *coja*."
+    }
+   ]
+  },
+  {
+   "title": "Óreglulegar myndir",
+   "b": [
+    {
+     "t": "text",
+     "s": "Oft hjálpar nútíðarmyndin með *yo*. Taktu *-o* burt og bættu við *-a, -as, -a* …: *tengo* → *tenga*, *hago* → *haga*, *vengo* → *venga*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*tener*",
+      "*hacer*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "tú",
+       "tengas",
+       "hagas",
+       "vengas"
+      ],
+      [
+       "él / ella",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "tengamos",
+       "hagamos",
+       "vengamos"
+      ],
+      [
+       "vosotros",
+       "tengáis",
+       "hagáis",
+       "vengáis"
+      ],
+      [
+       "ellos / ellas",
+       "tengan",
+       "hagan",
+       "vengan"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decir → *diga*",
+       "segja"
+      ],
+      [
+       "salir → *salga*",
+       "fara út"
+      ],
+      [
+       "poner → *ponga*",
+       "setja"
+      ],
+      [
+       "ver → *vea*",
+       "sjá"
+      ],
+      [
+       "saber → *sepa*",
+       "vita, kunna",
+       "þarf að læra utan að, fylgir ekki þessari reglu"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Myndirnar af *ser* og *ir* þarf að læra utan að. Gættu að áherslumerkinu í myndunum af *estar*: *esté* með merki, *estemos* án þess."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*estar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "tú",
+       "seas",
+       "vayas",
+       "estés"
+      ],
+      [
+       "él / ella",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "nosotros",
+       "seamos",
+       "vayamos",
+       "estemos"
+      ],
+      [
+       "vosotros",
+       "seáis",
+       "vayáis",
+       "estéis"
+      ],
+      [
+       "ellos / ellas",
+       "sean",
+       "vayan",
+       "estén"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í sögnum á *-ar* og *-er* með *ie* og *ue* er breytingin eins og í nútíð: *cerrar* → *cierre*, hins vegar *cerremos*; *poder* → *pueda*, hins vegar *podamos*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito que vengas mañana.",
+       "Ég þarf á því að halda að þú komir á morgun."
+      ],
+      [
+       "Quiero que seas feliz.",
+       "Ég vil að þú sért hamingjusamur."
+      ],
+      [
+       "La abuela quiere que Pablo vaya a la escuela.",
+       "Amma vill að Pablo fari í skólann."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Á eftir hvaða orðum er þetta notað?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Á eftir sögnum sem tákna að einhver vill, biður, ráðleggur eða vonar eitthvað, ef annar gerir það sem seinni sögnin segir."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*querer que*",
+       "vilja að"
+      ],
+      [
+       "*necesitar que*",
+       "þurfa á því að halda að"
+      ],
+      [
+       "*pedir que*",
+       "biðja um að"
+      ],
+      [
+       "*aconsejar que*",
+       "ráðleggja að"
+      ],
+      [
+       "*esperar que*",
+       "vona að"
+      ],
+      [
+       "*es importante que*",
+       "það er mikilvægt að"
+      ],
+      [
+       "*es mejor que*",
+       "það er betra að"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te pido que me ayudes.",
+       "Ég bið þig um að hjálpa mér."
+      ],
+      [
+       "Te aconsejo que hables con el profesor.",
+       "Ég ráðlegg þér að tala við kennarann."
+      ],
+      [
+       "Espero que Ana tenga tiempo.",
+       "Ég vona að Ana hafi tíma."
+      ],
+      [
+       "Es importante que estudies.",
+       "Það er mikilvægt að þú lærir."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ef sama manneskjan gerir hvort tveggja er yfirleitt notaður nafnháttur á eftir *querer*, *necesitar* og *esperar*: *Espero avanzar.* — Ég vonast til að komast áfram."
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Á eftir *quiero* er ekki sagt *para que*. Þar nægir *que*, rétt eins og „að“ á íslensku: *Quiero que vengas.*"
+    },
+    {
+     "t": "text",
+     "s": "Á eftir *sé que* (ég veit að) og *veo que* (ég sé að) er notuð venjuleg nútíð: *Sé que vienes.* — Ég veit að þú kemur."
+    },
+    {
+     "t": "text",
+     "s": "Á eftir *decir* er hvort tveggja mögulegt og merkingin breytist:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá dice que Luis viene.",
+       "Mamma segir að Luis sé að koma."
+      ],
+      [
+       "Mamá dice que Luis venga.",
+       "Mamma segir að Luis eigi að koma."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ég vil að þú skrifir bréf.",
+       "Quiero que escribas una carta."
+      ],
+      [
+       "Ég vil ekki að þú farir út.",
+       "No quiero que salgas."
+      ],
+      [
+       "Ég vona að afi sé heilbrigður.",
+       "Espero que el abuelo esté sano."
+      ],
+      [
+       "Ég þarf á því að halda að þú gerir það í dag.",
+       "Necesito que lo hagas hoy."
+      ],
+      [
+       "Ég ráðlegg þér að fara til læknis. (með *que*)",
+       "Te aconsejo que vayas al médico."
+      ],
+      [
+       "Það er betra að börnin verði heima. (með *quedarse*)",
+       "Es mejor que los niños se queden en casa."
+      ],
+      [
+       "María vill að við komum snemma.",
+       "María quiere que vengamos temprano."
+      ],
+      [
+       "Ég vil segja sannleikann.",
+       "Quiero decir la verdad."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 21. kennslustund"
+}

@@ -1,0 +1,385 @@
+{
+ "id": "pageDoubt",
+ "title": "Efi, óskir, tilfinningar, „jafnvel þótt“",
+ "subtitle": "dudo que venga, ojalá venga, aunque llueva",
+ "intro": "Þegar þú efast, óskar einhvers eða segir hvað þér finnst um eitthvað breytist sögnin oft á spænsku.",
+ "sections": [
+  {
+   "title": "Staðreynd eða ekki?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ef þú segir eitthvað sem staðreynd er notuð venjuleg mynd: *viene*. Ef þú efast, óskar einhvers eða segir hvað þér finnst um það er notaður viðtengingarháttur (*subjuntivo*): *venga*. Á síðunni „Ég vil að þú …“ er kennt hvernig hann er myndaður."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que Pablo viene hoy.",
+       "Ég held að Pablo komi í dag."
+      ],
+      [
+       "No creo que Pablo venga hoy.",
+       "Ég held ekki að Pablo komi í dag."
+      ],
+      [
+       "Siento que Pablo no venga hoy.",
+       "Mér þykir leitt að Pablo skuli ekki koma í dag."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*venga* getur átt við bæði það sem gerist núna og það sem gerist síðar. Íslenska „komi“ er eins að þessu leyti: „ég held ekki að hann komi“."
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dudar",
+       "efast"
+      ],
+      [
+       "creer",
+       "halda, trúa"
+      ],
+      [
+       "sentir → *siento*",
+       "finna, finnast; þykja leitt"
+      ],
+      [
+       "alegrarse de",
+       "gleðjast yfir"
+      ],
+      [
+       "tener miedo de",
+       "vera hræddur um, vera hræddur við"
+      ],
+      [
+       "seguro, segura",
+       "viss"
+      ],
+      [
+       "es verdad",
+       "það er satt"
+      ],
+      [
+       "posible",
+       "mögulegt, mögulegur"
+      ],
+      [
+       "quizás, tal vez",
+       "kannski, ef til vill"
+      ],
+      [
+       "a lo mejor",
+       "kannski"
+      ],
+      [
+       "ojalá",
+       "vonandi, bara að"
+      ],
+      [
+       "aunque",
+       "þótt; jafnvel þótt"
+      ],
+      [
+       "llover → *llueve*, *llueva*",
+       "rigna"
+      ],
+      [
+       "hace buen tiempo",
+       "það er gott veður"
+      ],
+      [
+       "mañana",
+       "á morgun"
+      ],
+      [
+       "la tienda",
+       "búðin"
+      ],
+      [
+       "cansado, cansada",
+       "þreyttur, þreytt"
+      ],
+      [
+       "siempre",
+       "alltaf"
+      ],
+      [
+       "abierto, abierta",
+       "opinn, opin"
+      ],
+      [
+       "su",
+       "hans, hennar; sinn"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Efi: *dudo que*, *no creo que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dudo que*",
+       "ég efast um að"
+      ],
+      [
+       "*no creo que*",
+       "ég held ekki að"
+      ],
+      [
+       "*es posible que*",
+       "það er mögulegt að"
+      ],
+      [
+       "*no es verdad que*",
+       "það er ekki satt að"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Dudo que la tienda esté abierta.",
+       "Ég efast um að búðin sé opin."
+      ],
+      [
+       "No creo que llueva mañana.",
+       "Ég held ekki að það rigni á morgun."
+      ],
+      [
+       "Es posible que el abuelo esté enfermo.",
+       "Það er mögulegt að afi sé veikur."
+      ],
+      [
+       "No es verdad que Ana viva en Sevilla.",
+       "Það er ekki satt að Ana búi í Sevilla."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ef þú ert viss helst venjulega myndin. Hún kemur á eftir *creo que*, *es verdad que*, *estoy seguro de que*, þótt á íslensku sé viðtengingarháttur á eftir „ég held að“:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que el abuelo está enfermo.",
+       "Ég held að afi sé veikur."
+      ],
+      [
+       "Estoy seguro de que Ana vive en Madrid.",
+       "Ég er viss um að Ana býr í Madríd. (kona segir *segura*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Á eftir *quizás* og *tal vez* má nota báðar myndirnar; með viðtengingarhætti hljómar það aðeins óvissara. Á eftir *a lo mejor* er notuð venjuleg mynd."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quizás venga Elena.",
+       "Kannski kemur Elena."
+      ],
+      [
+       "A lo mejor viene Elena.",
+       "Kannski kemur Elena."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Óskir: *ojalá*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*ojalá* þýðir „vonandi“ eða „bara að“. Á eftir því er notaður viðtengingarháttur. Orðinu *que* má bæta við eða sleppa: *ojalá venga* og *ojalá que venga* þýða það sama."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga buen tiempo mañana!",
+       "Vonandi verður gott veður á morgun!"
+      ],
+      [
+       "¡Ojalá encuentres la llave!",
+       "Vonandi finnur þú lykilinn!"
+      ],
+      [
+       "Ojalá la abuela esté mejor.",
+       "Vonandi líður ömmu betur."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tilfinningar: *siento que*, *me alegro de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Hér er viðtengingarháttur líka notaður um það sem gerist í raun. Aðalatriðið er ekki staðreyndin sjálf heldur hvað þér finnst um hana."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siento que*",
+       "mér þykir leitt að"
+      ],
+      [
+       "*me alegro de que*",
+       "ég gleðst yfir því að"
+      ],
+      [
+       "*me gusta que*",
+       "mér þykir gott að"
+      ],
+      [
+       "*tengo miedo de que*",
+       "ég er hræddur um að"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Siento que estés enfermo.",
+       "Mér þykir leitt að þú skulir vera veikur."
+      ],
+      [
+       "Me alegro de que estéis aquí.",
+       "Ég gleðst yfir því að þið skulið vera hér."
+      ],
+      [
+       "Me gusta que me escribas cartas.",
+       "Mér þykir gaman að þú skulir skrifa mér bréf."
+      ],
+      [
+       "Tengo miedo de que el perro salga a la calle.",
+       "Ég er hræddur um að hundurinn fari út á götu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ef báðir hlutar setningarinnar eiga við sömu manneskju nægir yfirleitt nafnháttur án *que*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me alegro de estar aquí.",
+       "Ég gleðst yfir því að vera hér."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*aunque*: „þótt“ og „jafnvel þótt“",
+   "b": [
+    {
+     "t": "text",
+     "s": "Með venjulegri mynd þýðir *aunque* „þótt“: það er staðreynd. Með viðtengingarhætti þýðir það yfirleitt „jafnvel þótt“: við vitum ekki hvort það er eða verður svo. Á íslensku er viðtengingarháttur í báðum tilvikum."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque llueve, voy a la playa.",
+       "Þótt það rigni fer ég á ströndina. (það er rigning núna)"
+      ],
+      [
+       "Aunque mañana llueva, voy a la playa.",
+       "Jafnvel þótt það rigni á morgun fer ég á ströndina."
+      ],
+      [
+       "Aunque está cansado, Luis trabaja.",
+       "Þótt Luis sé þreyttur vinnur hann. (hann er þreyttur)"
+      ],
+      [
+       "Aunque esté cansado, Luis siempre ayuda a su madre.",
+       "Jafnvel þótt Luis sé þreyttur hjálpar hann alltaf móður sinni."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Á íslensku er sama myndin í „ég held að hann komi“ og „ég held ekki að hann komi“. Á spænsku breytist myndin: *creo que viene*, aftur á móti *no creo que venga*."
+    },
+    {
+     "t": "text",
+     "s": "*siento que* getur líka þýtt „ég finn að“. Þá er notuð venjuleg mynd: *Siento que estás cansado.* — Ég finn að þú ert þreyttur. Með *estés* væri það „mér þykir leitt að þú skulir vera þreyttur“."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ég efast um að Pablo sé heima.",
+       "Dudo que Pablo esté en casa."
+      ],
+      [
+       "Ég held ekki að það sé satt.",
+       "No creo que sea verdad."
+      ],
+      [
+       "Ég held að það sé satt.",
+       "Creo que es verdad."
+      ],
+      [
+       "Vonandi rignir ekki á morgun!",
+       "¡Ojalá no llueva mañana!"
+      ],
+      [
+       "Mér þykir leitt að þú skulir ekki geta komið.",
+       "Siento que no puedas venir."
+      ],
+      [
+       "Ég gleðst yfir því að þér skuli líða vel.",
+       "Me alegro de que estés bien."
+      ],
+      [
+       "Það er mögulegt að María vinni í dag.",
+       "Es posible que María trabaje hoy."
+      ],
+      [
+       "Jafnvel þótt það rigni förum við út í skóg. (nútíð í seinni hlutanum)",
+       "Aunque llueva, vamos al bosque."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir síðunni „Ég vil að þú …“"
+}

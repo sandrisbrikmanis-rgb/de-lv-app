@@ -1,0 +1,369 @@
+{
+ "id": "pageBecome",
+ "title": "Að verða",
+ "subtitle": "ponerse, quedarse, hacerse, volverse, convertirse en",
+ "intro": "Á íslensku nægir oft eitt orð, „verða“. Á spænsku er orðið valið eftir því hvað breytist og hvernig.",
+ "sections": [
+  {
+   "title": "Fimm orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ponerse*",
+       "verða um stundarsakir",
+       "skap, útlit, heilsa"
+      ],
+      [
+       "*quedarse*",
+       "verða eftir einhvern atburð",
+       "einn, þögull, blindur"
+      ],
+      [
+       "*hacerse*",
+       "verða smám saman eða af eigin rammleik",
+       "starf, ríkur, gamall"
+      ],
+      [
+       "*volverse*",
+       "verða öðruvísi",
+       "skapgerðin breytist, oft til langs tíma"
+      ],
+      [
+       "*convertirse en*",
+       "verða að öðru, breytast í",
+       "mikil breyting"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña se puso nerviosa.",
+       "Stúlkan varð taugaóstyrk."
+      ],
+      [
+       "Mi primo se hizo jardinero.",
+       "Frændi minn varð garðyrkjumaður."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Mörkin eru ekki skýr: stundum koma tvö orð til greina. Byrjaðu á dæmunum og lærðu þau sem föst orðasambönd."
+    },
+    {
+     "t": "text",
+     "s": "Þessar sagnir eru oft notaðar í þátíð:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me puse*, *se puso*",
+       "ég varð, hann varð",
+       "ponerse"
+      ],
+      [
+       "*me quedé*, *se quedó*",
+       "ég varð (eftir), hann varð (eftir)",
+       "quedarse"
+      ],
+      [
+       "*me hice*, *se hizo*",
+       "ég varð, hann varð",
+       "hacerse"
+      ],
+      [
+       "*me volví*, *se volvió*",
+       "ég varð, hann varð",
+       "volverse"
+      ],
+      [
+       "*me convertí*, *se convirtió*",
+       "ég breyttist í, hann breyttist í",
+       "convertirse"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "nervioso, nerviosa",
+       "taugaóstyrkur, taugaóstyrk"
+      ],
+      [
+       "triste",
+       "dapur, döpur"
+      ],
+      [
+       "solo, sola",
+       "einn, ein"
+      ],
+      [
+       "callado, callada",
+       "þögull, þögul"
+      ],
+      [
+       "ciego, ciega",
+       "blindur, blind"
+      ],
+      [
+       "rico, rica",
+       "ríkur, rík"
+      ],
+      [
+       "famoso, famosa",
+       "frægur, fræg"
+      ],
+      [
+       "loco, loca",
+       "brjálaður, brjáluð"
+      ],
+      [
+       "tranquilo, tranquila",
+       "rólegur, róleg"
+      ],
+      [
+       "vacío, vacía",
+       "tómur, tóm"
+      ],
+      [
+       "el accidente",
+       "slysið"
+      ],
+      [
+       "el hielo",
+       "ísinn"
+      ],
+      [
+       "el hotel",
+       "hótelið"
+      ],
+      [
+       "el pintor",
+       "málarinn (listmálari)"
+      ],
+      [
+       "el otoño",
+       "haustið"
+      ],
+      [
+       "con los años",
+       "með árunum"
+      ],
+      [
+       "ayer",
+       "í gær"
+      ],
+      [
+       "siempre",
+       "alltaf"
+      ],
+      [
+       "tarde",
+       "seint"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ponerse* — um stundarsakir",
+   "b": [
+    {
+     "t": "text",
+     "s": "Á eftir *ponerse* kemur lýsingarorð. Það lagar sig að manneskjunni: *se puso nervioso*, *se puso nerviosa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Elena se puso muy nerviosa.",
+       "Elena varð mjög taugaóstyrk."
+      ],
+      [
+       "Luis se ha puesto rojo.",
+       "Luis hefur roðnað. (bókstaflega: orðið rauður)"
+      ],
+      [
+       "El niño se puso enfermo.",
+       "Barnið varð veikt."
+      ],
+      [
+       "En otoño siempre me pongo triste.",
+       "Á haustin verð ég alltaf dapur."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*quedarse* — eftir einhvern atburð",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eitthvað hefur gerst og maður eða hlutur er í því ástandi á eftir. Á íslensku er hér oft sagt „verða“ eða „verða eftir“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El abuelo se quedó solo.",
+       "Afi varð einn eftir."
+      ],
+      [
+       "La niña se quedó callada.",
+       "Stúlkan þagnaði."
+      ],
+      [
+       "La casa se ha quedado vacía.",
+       "Húsið stendur autt eftir."
+      ],
+      [
+       "Después del accidente, Mario se quedó ciego.",
+       "Eftir slysið varð Mario blindur."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hacerse* — smám saman eða af eigin rammleik",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bæði nafnorð og lýsingarorð geta komið á eftir. Á undan starfsheiti er yfirleitt enginn greinir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano se hizo médico.",
+       "Bróðir minn varð læknir."
+      ],
+      [
+       "El jardinero se hizo rico.",
+       "Garðyrkjumaðurinn varð ríkur."
+      ],
+      [
+       "Ana y Luis se hicieron amigos.",
+       "Ana og Luis urðu vinir."
+      ],
+      [
+       "Se hace tarde.",
+       "Það er að verða seint."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*volverse* og *convertirse en*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*volverse* er oft sagt um skapgerð: maður verður öðruvísi en hann var."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mario se ha vuelto muy perezoso.",
+       "Mario er orðinn mjög latur."
+      ],
+      [
+       "El molinero se volvió loco.",
+       "Malarinn missti vitið."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Á eftir *convertirse* þarf *en* og nafnorð. Hér verður einhver eða eitthvað að öðru."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El agua se convirtió en hielo.",
+       "Vatnið breyttist í ís."
+      ],
+      [
+       "La casa vieja se ha convertido en un hotel.",
+       "Gamla húsið er orðið að hóteli."
+      ],
+      [
+       "Goya se convirtió en un pintor famoso.",
+       "Goya varð frægur málari."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Ég vil verða læknir“ er einfaldast að segja svona: *Quiero ser médico.*"
+    },
+    {
+     "t": "text",
+     "s": "Stundum er til sérstök sögn í stað „verða“, alveg eins og á íslensku: *cansarse* — þreytast, *enfadarse* — reiðast."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "María varð mjög döpur. (um stundarsakir)",
+       "María se puso muy triste."
+      ],
+      [
+       "Í gær varð Luis veikur. (um stundarsakir)",
+       "Ayer Luis se puso enfermo."
+      ],
+      [
+       "Amma varð ein eftir.",
+       "La abuela se quedó sola."
+      ],
+      [
+       "Frændi minn varð húsgagnasmiður. (starf, með *hacerse*)",
+       "Mi primo se hizo carpintero."
+      ],
+      [
+       "Þeir urðu ríkir. (af eigin rammleik)",
+       "Se hicieron ricos."
+      ],
+      [
+       "Með árunum varð frænka rólegri. (skapgerðin breyttist)",
+       "Con los años, la tía se volvió más tranquila."
+      ],
+      [
+       "Hlaðan er orðin að skóla.",
+       "El granero se ha convertido en una escuela."
+      ],
+      [
+       "Ég vil verða kennari. (einfaldasta leiðin)",
+       "Quiero ser profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir síðunni „Þátíð“"
+}

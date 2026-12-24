@@ -1,0 +1,363 @@
+{
+ "id": "pageConnectors",
+ "title": "Samtengingar",
+ "subtitle": "por eso, como, aunque, sino",
+ "intro": "Samtengingar tengja saman orð og setningar. Þú þekkir nú þegar *y*, *o*, *pero* og *porque*. Hér eru nokkrar í viðbót sem eru mjög algengar.",
+ "sections": [
+  {
+   "title": "Stutt yfirlit",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por eso*",
+       "þess vegna"
+      ],
+      [
+       "*como*",
+       "þar sem, fyrst",
+       "fremst í setningu"
+      ],
+      [
+       "*aunque*",
+       "þótt, þó að"
+      ],
+      [
+       "*en cambio*",
+       "hins vegar, aftur á móti"
+      ],
+      [
+       "*ni… ni*",
+       "hvorki … né"
+      ],
+      [
+       "*no…, sino*",
+       "ekki … heldur"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Estoy enfermo, por eso no trabajo.",
+       "Ég er veikur, þess vegna vinn ég ekki."
+      ],
+      [
+       "Aunque estoy enfermo, trabajo.",
+       "Þótt ég sé veikur vinn ég."
+      ],
+      [
+       "No tengo ni perro ni gato.",
+       "Ég á hvorki hund né kött."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hace frío",
+       "það er kalt"
+      ],
+      [
+       "el tiempo",
+       "tíminn"
+      ],
+      [
+       "el dinero",
+       "peningarnir"
+      ],
+      [
+       "caro",
+       "dýr"
+      ],
+      [
+       "barato",
+       "ódýr"
+      ],
+      [
+       "nuevo",
+       "nýr (um hluti)"
+      ],
+      [
+       "cansado",
+       "þreyttur"
+      ],
+      [
+       "la bici",
+       "hjólið"
+      ],
+      [
+       "ir en bici",
+       "fara á hjóli"
+      ],
+      [
+       "el té",
+       "teið"
+      ],
+      [
+       "el café",
+       "kaffið"
+      ],
+      [
+       "beber",
+       "drekka"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ástæða: *por eso* og *como*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sömu hugsun má segja á þrjá vegu. Á eftir *por eso* kemur afleiðingin en á eftir *como* og *porque* kemur ástæðan."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace frío, por eso cierro la ventana.",
+       "Það er kalt, þess vegna loka ég glugganum."
+      ],
+      [
+       "Como hace frío, cierro la ventana.",
+       "Þar sem það er kalt loka ég glugganum."
+      ],
+      [
+       "Cierro la ventana porque hace frío.",
+       "Ég loka glugganum því að það er kalt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Þegar *como* þýðir „þar sem“ er ástæðan sögð fyrst. Ef ástæðan er aftast í setningunni er notað *porque*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Como no tengo coche, voy en bici.",
+       "Þar sem ég á ekki bíl fer ég á hjóli."
+      ],
+      [
+       "Ana quiere avanzar, por eso estudia mucho.",
+       "Ana vill komast áfram, þess vegna lærir hún mikið."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*como* án áherslumerkis er líka „og“ eða „eins og“ í samanburði: *tan alto como yo* — jafnhár og ég. Í spurningu er merkið skrifað: *¿Cómo estás?* — Hvernig hefur þú það?"
+    }
+   ]
+  },
+  {
+   "title": "Andstæða: *aunque* og *en cambio*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Á eftir *aunque* (þótt) er hér notuð venjuleg nútíð því að um staðreynd er að ræða. Á íslensku tekur „þótt“ hins vegar viðtengingarhátt. Hlutinn með *aunque* getur staðið fremst eða aftast í setningunni."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque la casa es pequeña, nos gusta mucho.",
+       "Þótt húsið sé lítið líkar okkur mjög vel við það."
+      ],
+      [
+       "Luis juega en el patio aunque hace frío.",
+       "Luis leikur sér í húsagarðinum þótt það sé kalt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*aunque* getur líka þýtt „jafnvel þótt“ og þá er sögnin oft í annarri mynd. Um það fjallar síðan „Efi, óskir, tilfinningar“."
+    },
+    {
+     "t": "text",
+     "s": "*en cambio* sýnir andstæðu milli tveggja manna eða tveggja hluta. Það er afmarkað með kommum og stendur oft á eftir því sem borið er saman."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano es alto; yo, en cambio, soy bajo.",
+       "Bróðir minn er hár, ég er hins vegar lágvaxinn."
+      ],
+      [
+       "El coche es caro; la bici, en cambio, es barata.",
+       "Bíllinn er dýr, hjólið er hins vegar ódýrt."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ni… ni* — hvorki … né",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ef *ni… ni* stendur á eftir sögninni þarf *no* á undan henni. Ef setningin byrjar á *ni* er *no* ekki notað."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo ni tiempo ni dinero.",
+       "Ég hef hvorki tíma né peninga."
+      ],
+      [
+       "Hoy no quiero ni leer ni escribir.",
+       "Í dag vil ég hvorki lesa né skrifa."
+      ],
+      [
+       "Ni Ana ni Pablo tienen coche.",
+       "Hvorki Ana né Pablo á bíl."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sino* eða *pero*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Munurinn er sá sami og á íslensku: *sino* er „heldur“ og *pero* er „en“. *sino* er notað á eftir neitun ef seinni hlutinn leiðréttir þann fyrri: ekki þetta heldur hitt. *pero* leiðréttir ekkert, það bætir aðeins einhverju við."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lápiz no es rojo, sino azul.",
+       "Blýanturinn er ekki rauður heldur blár."
+      ],
+      [
+       "No es mi hermana, sino mi prima.",
+       "Þetta er ekki systir mín heldur frænka mín."
+      ],
+      [
+       "El lápiz no es nuevo, pero escribe bien.",
+       "Blýanturinn er ekki nýr en hann skrifar vel."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ef önnur sögn með persónuendingu kemur á eftir „heldur“ er sagt *sino que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo no lee, sino que dibuja.",
+       "Pablo er ekki að lesa heldur að teikna."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*y* → *e*, *o* → *u*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Það er erfitt að bera fram tvö eins hljóð hlið við hlið. Þess vegna verður *y* að *e* ef næsta orð byrjar á hljóðinu í (*i-* eða *hi-*) og *o* verður að *u* ef það byrjar á hljóðinu o (*o-* eða *ho-*)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "padre *e* hijo",
+       "faðir og sonur"
+      ],
+      [
+       "Ana *e* Inés",
+       "Ana og Inés"
+      ],
+      [
+       "siete *u* ocho",
+       "sjö eða átta"
+      ],
+      [
+       "mujer *u* hombre",
+       "kona eða karl"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo e Inés cantan juntos.",
+       "Pablo og Inés syngja saman."
+      ],
+      [
+       "El niño tiene siete u ocho años.",
+       "Drengurinn er sjö eða átta ára."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Á undan *hie-* helst *y* því að orðið byrjar á hljóðinu j: *agua y hielo* — vatn og ís."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ég hef ekki tíma, þess vegna leik ég mér ekki.",
+       "No tengo tiempo, por eso no juego."
+      ],
+      [
+       "Þar sem ég er þreyttur verð ég heima. (með *quedarse*)",
+       "Como estoy cansado, me quedo en casa."
+      ],
+      [
+       "Þótt súpan sé góð borðar barnið hana ekki.",
+       "Aunque la sopa está buena, el niño no la come."
+      ],
+      [
+       "Ég drekk hvorki te né kaffi.",
+       "No bebo ni té ni café."
+      ],
+      [
+       "Þetta er ekki hundur heldur úlfur.",
+       "No es un perro, sino un lobo."
+      ],
+      [
+       "Ana lærir mikið, Luis er hins vegar latur.",
+       "Ana estudia mucho; Luis, en cambio, es perezoso."
+      ],
+      [
+       "María og Isabel vinna í garðinum.",
+       "María e Isabel trabajan en el jardín."
+      ],
+      [
+       "Húsið er ekki stórt en það er bjart.",
+       "La casa no es grande, pero es luminosa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 21. kennslustund"
+}

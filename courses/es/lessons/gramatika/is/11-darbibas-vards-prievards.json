@@ -1,0 +1,442 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Sögn með forsetningu",
+ "subtitle": "pensar en, soñar con, hablar de",
+ "intro": "Margar sagnir eiga sína eigin forsetningu. Oft er hún ekki sú sama og á íslensku og því er best að læra hvort tveggja saman.",
+ "sections": [
+  {
+   "title": "Hver sögn með sína forsetningu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Á íslensku er „um“ í öllum þremur setningunum en á spænsku er sín forsetningin í hverri þeirra:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso en ti.",
+       "Ég hugsa um þig."
+      ],
+      [
+       "Sueño con una casa grande.",
+       "Mig dreymir um stórt hús."
+      ],
+      [
+       "Hablamos de la escuela.",
+       "Við tölum um skólann."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Á eftir forsetningu getur komið nafnorð, *mí, ti, él* … eða sögn í nafnhætti. Í spurningu stendur forsetningin fremst: *¿De qué habláis?* — Um hvað talið þið?"
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la fiesta",
+       "veislan, hátíðin"
+      ],
+      [
+       "el fútbol",
+       "fótboltinn"
+      ],
+      [
+       "el tiempo",
+       "tíminn"
+      ],
+      [
+       "la familia",
+       "fjölskyldan"
+      ],
+      [
+       "el juego",
+       "leikurinn"
+      ],
+      [
+       "el viaje",
+       "ferðin"
+      ],
+      [
+       "el mar",
+       "sjórinn, hafið"
+      ],
+      [
+       "la música",
+       "tónlistin"
+      ],
+      [
+       "llorar",
+       "gráta"
+      ],
+      [
+       "siempre",
+       "alltaf"
+      ],
+      [
+       "mi, mis",
+       "minn, mín, mitt; mínir, mínar, mín"
+      ],
+      [
+       "su",
+       "hans, hennar, sinn (hver á)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Með *a*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ayudar a*",
+       "hjálpa (einhverjum; að gera)"
+      ],
+      [
+       "*empezar a*",
+       "byrja að (gera)",
+       "*empiezo, empieza*"
+      ],
+      [
+       "*aprender a*",
+       "læra að (gera)"
+      ],
+      [
+       "*jugar a*",
+       "leika, spila (einhvern leik)",
+       "*juego, juega*"
+      ],
+      [
+       "*invitar a*",
+       "bjóða í, bjóða á"
+      ],
+      [
+       "*parecerse a*",
+       "líkjast",
+       "*me parezco, se parece*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a leer.",
+       "Drengurinn byrjar að lesa."
+      ],
+      [
+       "Los niños juegan al fútbol.",
+       "Börnin spila fótbolta."
+      ],
+      [
+       "Invito a mis amigos a la fiesta.",
+       "Ég býð vinum mínum í veisluna."
+      ],
+      [
+       "Ana se parece a su madre.",
+       "Ana líkist móður sinni."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Með *de*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hablar de*",
+       "tala um"
+      ],
+      [
+       "*acordarse de*",
+       "muna eftir",
+       "*me acuerdo, se acuerda*"
+      ],
+      [
+       "*olvidarse de*",
+       "gleyma"
+      ],
+      [
+       "*depender de*",
+       "fara eftir, vera háður"
+      ],
+      [
+       "*reírse de*",
+       "hlæja að",
+       "*me río, se ríe*"
+      ],
+      [
+       "*enamorarse de*",
+       "verða ástfanginn af"
+      ],
+      [
+       "*dejar de*",
+       "hætta að (gera)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me acuerdo de la canción.",
+       "Ég man ekki eftir laginu."
+      ],
+      [
+       "Depende del tiempo.",
+       "Það fer eftir veðrinu."
+      ],
+      [
+       "Luis se ríe del gato.",
+       "Luis hlær að kettinum."
+      ],
+      [
+       "La niña deja de llorar.",
+       "Stúlkan hættir að gráta."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Með *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*pensar en*",
+       "hugsa um",
+       "*pienso, piensa*"
+      ],
+      [
+       "*creer en*",
+       "trúa á"
+      ],
+      [
+       "*confiar en*",
+       "treysta",
+       "*confío, confía*"
+      ],
+      [
+       "*participar en*",
+       "taka þátt í"
+      ],
+      [
+       "*fijarse en*",
+       "taka eftir"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso mucho en mi familia.",
+       "Ég hugsa mikið um fjölskylduna mína."
+      ],
+      [
+       "Confío en ti.",
+       "Ég treysti þér."
+      ],
+      [
+       "Los alumnos participan en el juego.",
+       "Nemendurnir taka þátt í leiknum."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Með *con*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*soñar con*",
+       "dreyma, dreyma um",
+       "*sueño, sueña*"
+      ],
+      [
+       "*casarse con*",
+       "giftast"
+      ],
+      [
+       "*encontrarse con*",
+       "hitta",
+       "*me encuentro, se encuentra*"
+      ],
+      [
+       "*contar con*",
+       "reiða sig á",
+       "*cuento, cuenta*"
+      ],
+      [
+       "*enfadarse con*",
+       "reiðast (einhverjum)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sueño con vivir junto al mar.",
+       "Mig dreymir um að búa við sjóinn."
+      ],
+      [
+       "Elena se casa con Pablo.",
+       "Elena giftist Pablo."
+      ],
+      [
+       "Siempre cuento contigo.",
+       "Ég reiði mig alltaf á þig."
+      ],
+      [
+       "La madre se enfada con el perro.",
+       "Móðirin reiðist hundinum."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Með *por*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*preocuparse por*",
+       "hafa áhyggjur af"
+      ],
+      [
+       "*preguntar por*",
+       "spyrja eftir, spyrja um"
+      ],
+      [
+       "*interesarse por*",
+       "hafa áhuga á"
+      ],
+      [
+       "*dar las gracias por*",
+       "þakka fyrir"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La abuela se preocupa por nosotros.",
+       "Amma hefur áhyggjur af okkur."
+      ],
+      [
+       "Un hombre pregunta por ti.",
+       "Maður nokkur spyr eftir þér."
+      ],
+      [
+       "María se interesa por la música.",
+       "María hefur áhuga á tónlist."
+      ],
+      [
+       "Te doy las gracias por la carta.",
+       "Ég þakka þér fyrir bréfið."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Forsetning getur breytt merkingu sagnarinnar:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "contar — *contar con*",
+       "telja, segja frá — reiða sig á"
+      ],
+      [
+       "dejar — *dejar de*",
+       "leggja frá sér, skilja eftir — hætta að"
+      ],
+      [
+       "preguntar a — *preguntar por*",
+       "spyrja einhvern — spyrja eftir einhverjum"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Stundum er forsetning á íslensku en ekki á spænsku: *mirar el árbol* — horfa á tréð."
+    },
+    {
+     "t": "text",
+     "s": "Bæði *acordarse de* og *recordar* þýða „muna“, en á eftir *recordar* kemur engin forsetning: *Recuerdo la canción.* — Ég man lagið."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Um hvað dreymir þig?",
+       "¿Con qué sueñas?"
+      ],
+      [
+       "Við hugsum um ferðina.",
+       "Pensamos en el viaje."
+      ],
+      [
+       "Drengurinn líkist föður sínum.",
+       "El niño se parece a su padre."
+      ],
+      [
+       "Við byrjum að vinna.",
+       "Empezamos a trabajar."
+      ],
+      [
+       "Manst þú eftir mér?",
+       "¿Te acuerdas de mí?"
+      ],
+      [
+       "Þeir tala um bókina.",
+       "Hablan del libro."
+      ],
+      [
+       "Kennslukonan hefur áhyggjur af nemendunum.",
+       "La profesora se preocupa por los alumnos."
+      ],
+      [
+       "Ana giftist Luis.",
+       "Ana se casa con Luis."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 21. kennslustund"
+}

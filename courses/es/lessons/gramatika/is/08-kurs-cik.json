@@ -1,0 +1,315 @@
+{
+ "id": "pageWhich",
+ "title": "Hver? og „en hvað …!“",
+ "subtitle": "¿cuál?, ¿qué?, ¡qué…!",
+ "intro": "Með *¿cuál?* er spurt „hver þeirra?“. Með *¡qué…!* er hrópað „en hvað þetta er fallegt!“, „en hvað þetta er stórt!“.",
+ "sections": [
+  {
+   "title": "Hver? Hvaða? En hvað …!",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿cuál?*, *¿cuáles?*",
+       "hver? hvor? hverjir, hverjar?",
+       "val úr fleiri en einum; nafnorð stendur yfirleitt ekki beint á eftir"
+      ],
+      [
+       "*¿qué libro?*",
+       "hvaða bók?",
+       "nafnorð stendur beint á eftir *qué*"
+      ],
+      [
+       "*¡qué grande!*",
+       "en hvað þetta er stórt!",
+       "upphrópun"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu mochila?",
+       "Hver er taskan þín?"
+      ],
+      [
+       "¿Qué libro lees?",
+       "Hvaða bók ert þú að lesa?"
+      ],
+      [
+       "¡Qué grande es el perro!",
+       "En hvað hundurinn er stór!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tu, tus",
+       "þinn, þín, þitt; þínir, þínar, þín"
+      ],
+      [
+       "bonito, bonita",
+       "fallegur, falleg"
+      ],
+      [
+       "el nombre",
+       "nafnið"
+      ],
+      [
+       "la dirección",
+       "heimilisfangið"
+      ],
+      [
+       "el número de teléfono",
+       "símanúmerið"
+      ],
+      [
+       "preferir",
+       "vilja frekar, taka fram yfir",
+       "*prefiero*, *prefieres*, *prefiere*"
+      ],
+      [
+       "tarde",
+       "seint"
+      ],
+      [
+       "el frío",
+       "kuldinn"
+      ],
+      [
+       "la suerte",
+       "heppnin"
+      ],
+      [
+       "el zapato",
+       "skórinn"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¿cuál?* — hver þeirra?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Spurt er með *¿cuál?* ef velja á úr fleiri en einum. Ef þú átt von á fleiri en einum í svarinu segir þú *¿cuáles?*. Myndin er sú sama í karlkyni og kvenkyni."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál quieres, el rojo o el azul?",
+       "Hvorn vilt þú, þann rauða eða þann bláa?"
+      ],
+      [
+       "¿Cuál de las casas es más vieja?",
+       "Hvort af húsunum er eldra?"
+      ],
+      [
+       "¿Cuáles son tus zapatos?",
+       "Hverjir eru skórnir þínir?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Með *¿cuál es…?* er líka spurt um nafn, heimilisfang eða númer. Á íslensku er þá sagt „hver er?“ eða „hvert er?“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu nombre?",
+       "Hvert er nafn þitt?"
+      ],
+      [
+       "¿Cuál es tu dirección?",
+       "Hvert er heimilisfangið þitt?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Með *¿qué es…?* er beðið um skýringu á því hvað eitthvað er: *¿Qué es un granero?* — Hvað er hlaða?"
+    }
+   ]
+  },
+  {
+   "title": "Á undan nafnorði — *¿qué?*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ef nafnorð stendur beint á eftir spurnarorðinu er yfirleitt sagt *qué*, rétt eins og „hvaða“ á íslensku. *qué* breytist ekki. Forsetning stendur á undan því: *¿en qué…?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué color te gusta más?",
+       "Hvaða litur þykir þér fallegastur?"
+      ],
+      [
+       "¿Qué día viene la abuela?",
+       "Hvaða dag kemur amma?"
+      ],
+      [
+       "¿En qué planta vives?",
+       "Á hvaða hæð býrð þú?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡qué…!* — en hvað …!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Á eftir *qué* kemur lýsingarorð eða orð eins og *bien* og *tarde*. Síðan kemur sögnin."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué altos son los árboles!",
+       "En hvað trén eru há!"
+      ],
+      [
+       "¡Qué bien cantas!",
+       "En hvað þú syngur vel!"
+      ],
+      [
+       "¡Qué tarde es!",
+       "En hvað það er orðið seint!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Á eftir *qué* getur líka komið nafnorð. Ef lýsingarorð fylgir því er oft sett *más* á milli þeirra."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué frío!",
+       "En hvað það er kalt!"
+      ],
+      [
+       "¡Qué suerte tienes!",
+       "En hvað þú ert heppinn!"
+      ],
+      [
+       "¡Qué flores más bonitas!",
+       "En hvað þetta eru falleg blóm!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Fastar upphrópanir sem þú munt oft heyra:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "¡Qué bien!",
+       "En gaman!"
+      ],
+      [
+       "¡Qué pena!",
+       "En hvað það er leitt!"
+      ],
+      [
+       "¡Qué rico!",
+       "En hvað þetta er gott á bragðið!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Íslenska „hvað“ getur átt við bæði: „hvað ertu gamall?“ og „en hvað þú ert hár!“. Á spænsku eru þetta tvö ólík orð. Ef spurt er um fjölda eða magn er sagt *cuánto*, *cuánta*, *cuántos*, *cuántas*. Ef þú undrast eiginleika er sagt *qué*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuántos años tienes?",
+       "Hvað ert þú gamall?"
+      ],
+      [
+       "¡Qué alto eres!",
+       "En hvað þú ert hár!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ef spurt er hvaða manneskja geri eitthvað er líka sagt „hver?“ á íslensku, en á spænsku er þá sagt *¿quién?*: *¿Quién canta?* — Hver syngur?"
+    },
+    {
+     "t": "text",
+     "s": "Í spurningum og upphrópunum eru *qué*, *cuál* og *cuánto* skrifuð með áherslumerki."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hvert er húsið þitt?",
+       "¿Cuál es tu casa?"
+      ],
+      [
+       "Hverjir eru lyklarnir þínir?",
+       "¿Cuáles son tus llaves?"
+      ],
+      [
+       "Hvaða lag syngur þú?",
+       "¿Qué canción cantas?"
+      ],
+      [
+       "Hvert er símanúmerið þitt?",
+       "¿Cuál es tu número de teléfono?"
+      ],
+      [
+       "Hvorn (hundinn) vilt þú frekar, þann stóra eða þann litla?",
+       "¿Cuál prefieres, el grande o el pequeño?"
+      ],
+      [
+       "En hvað húsið er lítið!",
+       "¡Qué pequeña es la casa!"
+      ],
+      [
+       "En hvað þú teiknar vel!",
+       "¡Qué bien dibujas!"
+      ],
+      [
+       "En hvað þetta er fallegur garður! (með *más*)",
+       "¡Qué jardín más bonito!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 20. kennslustund"
+}

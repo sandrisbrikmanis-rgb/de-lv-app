@@ -1,0 +1,381 @@
+{
+ "id": "pageReflexive",
+ "title": "Sögn með se og án se",
+ "subtitle": "levantar — levantarse, ir — irse",
+ "intro": "Á íslensku er sagt „opna“ og „opnast“, „klæða“ og „klæða sig“. Á spænsku er litlu orði bætt við og stundum breytist merkingin líka.",
+ "sections": [
+  {
+   "title": "Við annan eða sjálfan sig?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Án *se* gerir gerandinn eitthvað við annan mann eða hlut. Með *se* gerist það við hann sjálfan."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Levanto la silla.",
+       "Ég lyfti stólnum."
+      ],
+      [
+       "Me levanto.",
+       "Ég stend upp."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Litla orðið breytist eftir persónu: *me, te, se, nos, os, se* (8. kennslustund). Í orðabók stendur *levantarse* en í setningu er sagt *me levanto, te levantas*."
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "despertar → *despierto*",
+       "vekja"
+      ],
+      [
+       "acostar → *acuesto*",
+       "hátta, láta fara að sofa"
+      ],
+      [
+       "lavar",
+       "þvo"
+      ],
+      [
+       "vestir → *visto*",
+       "klæða"
+      ],
+      [
+       "dormir → *duermo*",
+       "sofa"
+      ],
+      [
+       "parecer",
+       "virðast, líta út fyrir að vera"
+      ],
+      [
+       "el café",
+       "kaffihúsið (líka kaffið)"
+      ],
+      [
+       "cansado, cansada",
+       "þreyttur, þreytt"
+      ],
+      [
+       "temprano",
+       "snemma"
+      ],
+      [
+       "tarde",
+       "seint"
+      ],
+      [
+       "siempre",
+       "alltaf"
+      ],
+      [
+       "su",
+       "hans, hennar; sinn"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lyfta — standa upp",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*levantar* — *levantarse*",
+       "lyfta — standa upp"
+      ],
+      [
+       "*sentar* — *sentarse*",
+       "láta setjast — setjast"
+      ],
+      [
+       "*despertar* — *despertarse*",
+       "vekja — vakna"
+      ],
+      [
+       "*acostar* — *acostarse*",
+       "hátta (annan) — fara að sofa"
+      ],
+      [
+       "*lavar* — *lavarse*",
+       "þvo — þvo sér"
+      ],
+      [
+       "*vestir* — *vestirse*",
+       "klæða — klæða sig"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre despierta a los niños.",
+       "Móðirin vekur börnin."
+      ],
+      [
+       "Los niños se despiertan.",
+       "Börnin vakna."
+      ],
+      [
+       "Acostamos a la niña.",
+       "Við látum stúlkuna fara að sofa."
+      ],
+      [
+       "Nos acostamos tarde.",
+       "Við förum seint að sofa."
+      ],
+      [
+       "Lavo el coche.",
+       "Ég þvæ bílinn."
+      ],
+      [
+       "Me lavo las manos.",
+       "Ég þvæ mér um hendurnar."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Með *se* má líka segja að eitthvað gerist við hlut eins og af sjálfu sér:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana abre la puerta.",
+       "Ana opnar dyrnar."
+      ],
+      [
+       "La puerta se abre.",
+       "Dyrnar opnast."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Önnur merking",
+   "b": [
+    {
+     "t": "text",
+     "s": "Þessi pör er best að læra hvert fyrir sig: með *se* er merkingin önnur."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*llamar* — *llamarse*",
+       "kalla, hringja — heita"
+      ],
+      [
+       "*ir* — *irse*",
+       "fara — fara burt"
+      ],
+      [
+       "*dormir* — *dormirse*",
+       "sofa — sofna"
+      ],
+      [
+       "*poner* — *ponerse*",
+       "setja, leggja — fara í, setja á sig"
+      ],
+      [
+       "*quedar con* — *quedarse*",
+       "mæla sér mót við — verða eftir, vera kyrr"
+      ],
+      [
+       "*parecer* — *parecerse a*",
+       "virðast, líta út fyrir að vera — líkjast"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*irse*",
+      "*dormirse*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "me voy",
+       "me duermo"
+      ],
+      [
+       "tú",
+       "te vas",
+       "te duermes"
+      ],
+      [
+       "él / ella",
+       "se va",
+       "se duerme"
+      ],
+      [
+       "nosotros",
+       "nos vamos",
+       "nos dormimos"
+      ],
+      [
+       "vosotros",
+       "os vais",
+       "os dormís"
+      ],
+      [
+       "ellos / ellas",
+       "se van",
+       "se duermen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llamo a mi hermana.",
+       "Ég hringi í systur mína."
+      ],
+      [
+       "Mi hermana se llama Elena.",
+       "Systir mín heitir Elena."
+      ],
+      [
+       "Voy a la escuela.",
+       "Ég fer í skólann."
+      ],
+      [
+       "Ya es tarde, me voy.",
+       "Það er orðið seint, ég er að fara."
+      ],
+      [
+       "El abuelo duerme.",
+       "Afi sefur."
+      ],
+      [
+       "El abuelo se duerme en el sofá.",
+       "Afi sofnar í sófanum."
+      ],
+      [
+       "Pongo el gorro en la mesa.",
+       "Ég legg húfuna á borðið."
+      ],
+      [
+       "Me pongo el gorro.",
+       "Ég set á mig húfuna."
+      ],
+      [
+       "Hoy quedo con Pablo en el café.",
+       "Í dag hitti ég Pablo á kaffihúsinu."
+      ],
+      [
+       "Hoy me quedo en casa.",
+       "Í dag verð ég heima."
+      ],
+      [
+       "Luis parece cansado.",
+       "Luis virðist þreyttur."
+      ],
+      [
+       "Luis se parece a su padre.",
+       "Luis líkist föður sínum."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*comer* og *comerse*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Með *comer* og *beber* sýnir litla orðið *se* að allt er borðað eða drukkið. Það er notað þegar sagt er hvað eða hve mikið."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo come pan.",
+       "Pablo borðar brauð."
+      ],
+      [
+       "Pablo se come todo el pan.",
+       "Pablo borðar allt brauðið. (klárar það)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sögn sem er afturbeygð á íslensku er það ekki alltaf á spænsku: „leika sér“ er *jugar* án *se*. *estudiar* (læra) og *volver* (snúa aftur) eru líka án *se*. Og öfugt: *quedarse* (vera kyrr) og *dormirse* (sofna) eru með *se* þótt ekkert „sig“ eða „sér“ sé á íslensku."
+    },
+    {
+     "t": "text",
+     "s": "Litla orðið breytist líka eftir persónu þegar það stendur með nafnhætti: *Quiero irme.* — Ég vil fara burt. *Tienes que levantarte.* — Þú þarft að fara á fætur."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ég vakna snemma.",
+       "Me despierto temprano."
+      ],
+      [
+       "Faðirinn vekur Elenu.",
+       "El padre despierta a Elena."
+      ],
+      [
+       "Hvað heitir þú?",
+       "¿Cómo te llamas?"
+      ],
+      [
+       "Við förum burt.",
+       "Nos vamos."
+      ],
+      [
+       "Barnið sofnar.",
+       "El niño se duerme."
+      ],
+      [
+       "Verður þú heima í dag? (með *quedarse*)",
+       "¿Te quedas hoy en casa?"
+      ],
+      [
+       "Ana þvær hundinum.",
+       "Ana lava al perro."
+      ],
+      [
+       "Hann sest alltaf við gluggann.",
+       "Siempre se sienta junto a la ventana."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 21. kennslustund"
+}

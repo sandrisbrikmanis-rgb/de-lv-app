@@ -1,0 +1,388 @@
+{
+ "id": "pageTime",
+ "title": "Klukkan og tíminn",
+ "subtitle": "¿Qué hora es? ¿A qué hora?",
+ "intro": "Hér lærir þú að segja hvað klukkan er, klukkan hvað eitthvað gerist og hve langt er þangað til.",
+ "sections": [
+  {
+   "title": "Tvær aðalspurningar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿Qué hora es?*",
+       "Hvað er klukkan?",
+       "svarað er með *es la* … eða *son las* …"
+      ],
+      [
+       "*¿A qué hora?*",
+       "Klukkan hvað?",
+       "svarað er með *a la* … eða *a las* …"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué hora es? — Son las cinco.",
+       "Hvað er klukkan? — Hún er fimm."
+      ],
+      [
+       "¿A qué hora cenas? — A las ocho.",
+       "Klukkan hvað borðar þú kvöldmat? — Klukkan átta."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la hora",
+       "klukkustundin; tíminn á klukkunni"
+      ],
+      [
+       "el minuto",
+       "mínútan"
+      ],
+      [
+       "el cuarto",
+       "korterið, fjórðungurinn"
+      ],
+      [
+       "media",
+       "hálf"
+      ],
+      [
+       "once",
+       "ellefu"
+      ],
+      [
+       "doce",
+       "tólf"
+      ],
+      [
+       "veinte",
+       "tuttugu"
+      ],
+      [
+       "la mañana",
+       "morgunninn"
+      ],
+      [
+       "el mediodía",
+       "hádegið"
+      ],
+      [
+       "la tarde",
+       "síðdegið"
+      ],
+      [
+       "la noche",
+       "kvöldið, nóttin"
+      ],
+      [
+       "la medianoche",
+       "miðnættið"
+      ],
+      [
+       "el lunes",
+       "á mánudaginn"
+      ],
+      [
+       "el sábado",
+       "á laugardaginn"
+      ],
+      [
+       "estudiar",
+       "læra"
+      ],
+      [
+       "la reunión",
+       "fundurinn"
+      ],
+      [
+       "el tren",
+       "lestin"
+      ],
+      [
+       "la película",
+       "kvikmyndin"
+      ],
+      [
+       "empezar (empieza)",
+       "byrja (byrjar)"
+      ],
+      [
+       "cenar",
+       "borða kvöldmat"
+      ],
+      [
+       "llamar",
+       "hringja"
+      ],
+      [
+       "dormir",
+       "sofa"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvað er klukkan?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Klukkan eitt er *es la una*, með öðrum tímum er sagt *son las*. Greinirinn *la, las* er nauðsynlegur því að átt er við *la hora, las horas*."
+    },
+    {
+     "t": "text",
+     "s": "Fram að hálfum tíma er mínútunum bætt við með *y*. Eftir það eru þær dregnar frá næsta klukkutíma með *menos*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Es la una.*",
+       "Klukkan er eitt.",
+       "1.00"
+      ],
+      [
+       "*Son las dos.*",
+       "Klukkan er tvö.",
+       "2.00"
+      ],
+      [
+       "*Son las dos y diez.*",
+       "Klukkan er tíu mínútur yfir tvö.",
+       "2.10"
+      ],
+      [
+       "*Son las dos y cuarto.*",
+       "Klukkan er korter yfir tvö.",
+       "2.15"
+      ],
+      [
+       "*Son las dos y media.*",
+       "Klukkan er hálfþrjú.",
+       "2.30"
+      ],
+      [
+       "*Son las tres menos cuarto.*",
+       "Klukkan er korter í þrjú.",
+       "2.45"
+      ],
+      [
+       "*Son las tres menos cinco.*",
+       "Klukkan er fimm mínútur í þrjú.",
+       "2.55"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í Mexíkó er oft notað *para* í stað *menos*: *cuarto para las tres* — korter í þrjú."
+    }
+   ]
+  },
+  {
+   "title": "Klukkan hvað?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Á undan tímanum er sett *a*: *a la una*, *a las dos*. Hluti dagsins kemur á eftir tímanum með *de*: *de la mañana, de la tarde, de la noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La reunión es a las cinco de la tarde.",
+       "Fundurinn er klukkan fimm síðdegis."
+      ],
+      [
+       "El tren sale a las siete y media de la mañana.",
+       "Lestin fer klukkan hálfátta að morgni."
+      ],
+      [
+       "La película empieza a las nueve menos cuarto.",
+       "Kvikmyndin byrjar klukkan korter í níu."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sobre las seis*",
+       "um sexleytið"
+      ],
+      [
+       "*a mediodía*",
+       "á hádegi"
+      ],
+      [
+       "*a medianoche*",
+       "á miðnætti"
+      ],
+      [
+       "*de dos a cuatro*",
+       "frá tvö til fjögur"
+      ],
+      [
+       "*desde las dos hasta las cuatro*",
+       "frá klukkan tvö til klukkan fjögur"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Á morgnana, á kvöldin, á mánudaginn",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ef tíminn er ekki nefndur er sagt *por la mañana, por la tarde, por la noche*. Um daginn í dag er sagt án forsetningar: *esta tarde, esta noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Por la mañana bebo café.",
+       "Á morgnana drekk ég kaffi."
+      ],
+      [
+       "¿Qué haces esta noche?",
+       "Hvað gerir þú í kvöld?"
+      ],
+      [
+       "El sábado por la tarde jugamos en el patio.",
+       "Síðdegis á laugardaginn leikum við okkur í húsagarðinum."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Með vikudögum er forsetningin *en* ekki notuð, heldur bara greinirinn: *el lunes* — á mánudaginn, *los lunes* — á mánudögum."
+    }
+   ]
+  },
+  {
+   "title": "Eftir klukkutíma, fyrir klukkutíma",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dentro de una hora*",
+       "eftir klukkutíma",
+       "talið er frá þessari stundu fram í tímann"
+      ],
+      [
+       "*hace una hora*",
+       "fyrir klukkutíma",
+       "talið er frá þessari stundu aftur í tímann"
+      ],
+      [
+       "*después de la cena*",
+       "eftir kvöldmatinn",
+       "eftir einhvern atburð"
+      ],
+      [
+       "*antes de comer*",
+       "áður en maður borðar",
+       "á undan einhverjum atburði"
+      ],
+      [
+       "*a partir del lunes*",
+       "frá og með mánudegi"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te llamo dentro de diez minutos.",
+       "Ég hringi í þig eftir tíu mínútur."
+      ],
+      [
+       "Después de comer, el abuelo duerme una hora.",
+       "Eftir matinn sefur afi í klukkutíma."
+      ],
+      [
+       "A partir del lunes trabajo por la tarde.",
+       "Frá og með mánudegi vinn ég síðdegis."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Íslenska „hálfþrjú“ nefnir næsta klukkutíma en á spænsku er nefndur sá sem er liðinn: 2.30 er *las dos y media*, ekki *las tres y media*."
+    },
+    {
+     "t": "text",
+     "s": "Orðið *el reloj* er klukkan sem hlutur. Tíminn á klukkunni er *la hora*."
+    },
+    {
+     "t": "text",
+     "s": "Íslenska „eftir“ er ýmist *dentro de* eða *después de*. „Eftir klukkutíma“, talið frá þessari stundu, er *dentro de una hora*."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Klukkan er eitt.",
+       "Es la una."
+      ],
+      [
+       "Klukkan er hálfsex.",
+       "Son las cinco y media."
+      ],
+      [
+       "Klukkan er korter í tíu.",
+       "Son las diez menos cuarto."
+      ],
+      [
+       "Klukkan hvað byrjar kvikmyndin?",
+       "¿A qué hora empieza la película?"
+      ],
+      [
+       "Við borðum kvöldmat klukkan níu á kvöldin.",
+       "Cenamos a las nueve de la noche."
+      ],
+      [
+       "Síðdegis vinnur María í garðinum.",
+       "Por la tarde María trabaja en el jardín."
+      ],
+      [
+       "Lestin fer eftir fimm mínútur.",
+       "El tren sale dentro de cinco minutos."
+      ],
+      [
+       "Á mánudögum læri ég frá tvö til fjögur. (með *de … a*)",
+       "Los lunes estudio de dos a cuatro."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 20. kennslustund"
+}

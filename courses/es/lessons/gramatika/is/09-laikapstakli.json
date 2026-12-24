@@ -1,0 +1,389 @@
+{
+ "id": "pageWeather",
+ "title": "Veður, svengd",
+ "subtitle": "hace frío, llueve, tengo hambre",
+ "intro": "Á íslensku er sagt „það er kalt“ og „ég er svangur“. Á spænsku er þá ekki notuð sögn fyrir „vera“ heldur *hace* (gerir) og *tengo* (ég hef).",
+ "sections": [
+  {
+   "title": "Þrjár leiðir til að segja þetta",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "það er kalt",
+       "*hace* + nafnorð: hvernig veðrið er"
+      ],
+      [
+       "*llueve*",
+       "það rignir",
+       "eitt orð nægir"
+      ],
+      [
+       "*tengo hambre*",
+       "ég er svangur",
+       "*tener* + nafnorð: hvernig manni líður"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy hace frío.",
+       "Í dag er kalt."
+      ],
+      [
+       "Llueve mucho.",
+       "Það rignir mikið."
+      ],
+      [
+       "Tengo hambre.",
+       "Ég er svangur."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el frío",
+       "kuldinn"
+      ],
+      [
+       "el calor",
+       "hitinn"
+      ],
+      [
+       "el sol",
+       "sólin"
+      ],
+      [
+       "el viento",
+       "vindurinn"
+      ],
+      [
+       "el tiempo",
+       "tíminn"
+      ],
+      [
+       "la niebla",
+       "þokan"
+      ],
+      [
+       "llover",
+       "rigna",
+       "*llueve* — það rignir"
+      ],
+      [
+       "nevar",
+       "snjóa",
+       "*nieva* — það snjóar"
+      ],
+      [
+       "el invierno",
+       "veturinn"
+      ],
+      [
+       "la nube",
+       "skýið"
+      ],
+      [
+       "el hambre",
+       "hungrið, svengdin (kvenkyn á spænsku)"
+      ],
+      [
+       "la sed",
+       "þorstinn"
+      ],
+      [
+       "el sueño",
+       "syfjan, svefninn"
+      ],
+      [
+       "el miedo",
+       "hræðslan, óttinn"
+      ],
+      [
+       "la prisa",
+       "flýtirinn, asinn"
+      ],
+      [
+       "la razón",
+       "ástæðan; „rétt“ (í „hafa rétt fyrir sér“)"
+      ],
+      [
+       "frío, fría",
+       "kaldur, köld"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hace* — hvernig veðrið er",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "það er kalt"
+      ],
+      [
+       "*hace calor*",
+       "það er heitt"
+      ],
+      [
+       "*hace sol*",
+       "sólin skín"
+      ],
+      [
+       "*hace viento*",
+       "það er hvasst"
+      ],
+      [
+       "*hace buen tiempo*",
+       "það er gott veður"
+      ],
+      [
+       "*hace mal tiempo*",
+       "það er vont veður"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Myndin *hace* breytist ekki hér. Á undan *tiempo* missa *bueno* og *malo* endinguna -o: *buen tiempo*, *mal tiempo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué tiempo hace?",
+       "Hvernig er veðrið?"
+      ],
+      [
+       "En verano hace mucho calor.",
+       "Á sumrin er mjög heitt."
+      ],
+      [
+       "Hoy hace sol, pero también hace viento.",
+       "Í dag skín sólin en það er líka hvasst."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*llueve*, *nieva*, *hay niebla*",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Rigna“ er *llover* og „snjóa“ er *nevar*. Um veður er aðeins ein mynd notuð: *llueve* (það rignir), *nieva* (það snjóar). Um þoku og ský er sagt *hay*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llueve y los niños están en casa.",
+       "Það rignir og börnin eru heima."
+      ],
+      [
+       "En enero nieva mucho.",
+       "Í janúar snjóar mikið."
+      ],
+      [
+       "Hay niebla en el bosque.",
+       "Það er þoka í skóginum."
+      ],
+      [
+       "Hoy hay muchas nubes.",
+       "Í dag eru mörg ský á lofti."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*tengo hambre* — ég er svangur",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*tener hambre*",
+       "vera svangur"
+      ],
+      [
+       "*tener sed*",
+       "vera þyrstur"
+      ],
+      [
+       "*tener sueño*",
+       "vera syfjaður"
+      ],
+      [
+       "*tener frío*",
+       "vera kalt (mér er kalt)"
+      ],
+      [
+       "*tener calor*",
+       "vera heitt (mér er heitt)"
+      ],
+      [
+       "*tener miedo*",
+       "vera hræddur"
+      ],
+      [
+       "*tener prisa*",
+       "vera að flýta sér"
+      ],
+      [
+       "*tener razón*",
+       "hafa rétt fyrir sér"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Beygðu aðeins *tener*: *tengo, tienes, tiene* … Orðið á eftir breytist ekki: karl, kona og margir saman segja það eins."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños tienen hambre.",
+       "Börnin eru svöng."
+      ],
+      [
+       "¿Tienes sed?",
+       "Ert þú þyrstur?"
+      ],
+      [
+       "María tiene frío.",
+       "Maríu er kalt."
+      ],
+      [
+       "Tenemos prisa.",
+       "Við erum að flýta okkur."
+      ],
+      [
+       "Elena tiene razón.",
+       "Elena hefur rétt fyrir sér."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Mjög“ er hér *mucho* eða *mucha*, ekki *muy*, því að *frío*, *hambre*, *sed* eru nafnorð."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mucho*",
+       "*frío, calor, sol, viento, sueño, miedo*"
+      ],
+      [
+       "*mucha*",
+       "*hambre, sed, prisa, razón*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo mucho sueño.",
+       "Ég er mjög syfjaður."
+      ],
+      [
+       "Pablo tiene mucha sed.",
+       "Pablo er mjög þyrstur."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Íslenska „kalt“ er sagt á þrjá vegu á spænsku. Gættu að því hverjum er kalt eða hvað er kalt:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En la montaña hace frío.",
+       "Á fjöllum er kalt. (veðrið)"
+      ],
+      [
+       "Tengo frío.",
+       "Mér er kalt. (manneskja finnur fyrir kulda)"
+      ],
+      [
+       "La sopa está fría.",
+       "Súpan er köld. (hlutur)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Soy frío* þýðir ekki „mér er kalt“: það er sagt um þann sem er kuldalegur við aðra."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Í dag er heitt.",
+       "Hoy hace calor."
+      ],
+      [
+       "Á veturna er mjög kalt.",
+       "En invierno hace mucho frío."
+      ],
+      [
+       "Það rignir og það er hvasst.",
+       "Llueve y hace viento."
+      ],
+      [
+       "Ég er mjög svangur.",
+       "Tengo mucha hambre."
+      ],
+      [
+       "Eruð þið að flýta ykkur? (við vini)",
+       "¿Tenéis prisa?"
+      ],
+      [
+       "Afi er syfjaður.",
+       "El abuelo tiene sueño."
+      ],
+      [
+       "Þú hefur rétt fyrir þér.",
+       "Tienes razón."
+      ],
+      [
+       "Vatnið er kalt.",
+       "El agua está fría."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 20. kennslustund"
+}

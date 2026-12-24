@@ -1,0 +1,343 @@
+{
+ "id": "pageWhenSoThat",
+ "title": "Þegar, til þess að, áður en",
+ "subtitle": "cuando, para que, antes de que",
+ "intro": "Viðtengingarháttur er líka notaður á eftir „þegar“ ef talað er um framtíðina, og á eftir „til þess að“ og „áður en“ ef einhver annar gerir það sem seinni sögnin segir.",
+ "sections": [
+  {
+   "title": "Stutt yfirlit",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cuando*",
+       "þegar",
+       "viðtengingarháttur ef þetta á eftir að gerast"
+      ],
+      [
+       "*para que*",
+       "til þess að",
+       "viðtengingarháttur"
+      ],
+      [
+       "*antes de que*",
+       "áður en",
+       "viðtengingarháttur"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando llegues a casa, llámame.",
+       "Hringdu í mig þegar þú kemur heim."
+      ],
+      [
+       "Hablo despacio para que me entiendas.",
+       "Ég tala hægt til þess að þú skiljir mig."
+      ],
+      [
+       "Vamos a casa antes de que llueva.",
+       "Förum heim áður en það fer að rigna."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cuando",
+       "þegar"
+      ],
+      [
+       "para que",
+       "til þess að"
+      ],
+      [
+       "antes de",
+       "á undan, áður en"
+      ],
+      [
+       "hasta que",
+       "þangað til"
+      ],
+      [
+       "en cuanto",
+       "um leið og"
+      ],
+      [
+       "el tiempo",
+       "tíminn"
+      ],
+      [
+       "llámame",
+       "hringdu í mig"
+      ],
+      [
+       "entender",
+       "skilja"
+      ],
+      [
+       "llover",
+       "rigna"
+      ],
+      [
+       "lavarse",
+       "þvo sér"
+      ],
+      [
+       "esperar",
+       "bíða eftir"
+      ],
+      [
+       "encender la lámpara",
+       "kveikja á lampanum"
+      ],
+      [
+       "mañana",
+       "á morgun"
+      ],
+      [
+       "empezar",
+       "byrja"
+      ],
+      [
+       "terminar",
+       "klára, ljúka við"
+      ],
+      [
+       "vámonos",
+       "förum (af stað)"
+      ],
+      [
+       "escríbeme",
+       "skrifaðu mér"
+      ],
+      [
+       "la música",
+       "tónlistin"
+      ],
+      [
+       "ir a dormir",
+       "fara að sofa"
+      ],
+      [
+       "oír → oiga",
+       "heyra"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Myndir sem koma að gagni hér",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*llegar*",
+      "*volver*",
+      "*poder*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "tú",
+       "llegues",
+       "vuelvas",
+       "puedas"
+      ],
+      [
+       "él / ella",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "nosotros",
+       "lleguemos",
+       "volvamos",
+       "podamos"
+      ],
+      [
+       "vosotros",
+       "lleguéis",
+       "volváis",
+       "podáis"
+      ],
+      [
+       "ellos / ellas",
+       "lleguen",
+       "vuelvan",
+       "puedan"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Hinar myndirnar eru á síðunni „Ég vil að þú …“."
+    }
+   ]
+  },
+  {
+   "title": "*cuando* — þegar",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ef eitthvað gerist venjulega eða í hvert skipti er notuð venjuleg nútíð á eftir *cuando*. Ef það á eftir að gerast er notaður viðtengingarháttur. Á íslensku sést þessi munur ekki: „þegar ég kem“ er eins í báðum tilvikum."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando tengo tiempo, leo.",
+       "Þegar ég hef tíma les ég."
+      ],
+      [
+       "Cuando tenga tiempo, te ayudo.",
+       "Þegar ég fæ tíma hjálpa ég þér."
+      ],
+      [
+       "Cuando vuelva Pablo, comemos.",
+       "Þegar Pablo kemur aftur borðum við."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*en cuanto* (um leið og) og *hasta que* (þangað til) eru notuð á sama hátt."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En cuanto llegue Ana, empezamos.",
+       "Um leið og Ana kemur byrjum við."
+      ],
+      [
+       "Espera aquí hasta que vuelva.",
+       "Bíddu hér þangað til ég kem aftur."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Spurnarorðið *¿cuándo?* (hvenær?) er með áherslumerki og á eftir því er þessi mynd ekki notuð: *¿Cuándo vienes?* — Hvenær kemur þú?"
+    }
+   ]
+  },
+  {
+   "title": "*para que* — til þess að",
+   "b": [
+    {
+     "t": "text",
+     "s": "Einn gerir eitthvað til þess að annar geti gert eitthvað. Ef sama manneskjan gerir hvort tveggja nægir *para* + nafnháttur."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Enciendo la lámpara para que puedas leer.",
+       "Ég kveiki á lampanum til þess að þú getir lesið."
+      ],
+      [
+       "Enciendo la lámpara para leer.",
+       "Ég kveiki á lampanum til að lesa."
+      ],
+      [
+       "Abro la puerta para que salga el gato.",
+       "Ég opna dyrnar til þess að kötturinn komist út."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*antes de que* — áður en",
+   "b": [
+    {
+     "t": "text",
+     "s": "Hér gildir það sama: annar gerandi — *antes de que* + viðtengingarháttur, sami gerandi — *antes de* + nafnháttur."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cierra la ventana antes de que entre el gato.",
+       "Lokaðu glugganum áður en kötturinn kemur inn."
+      ],
+      [
+       "Limpiamos la cocina antes de que vuelva mamá.",
+       "Við þrífum eldhúsið áður en mamma kemur aftur."
+      ],
+      [
+       "Me lavo las manos antes de comer.",
+       "Ég þvæ mér um hendurnar áður en ég borða."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "*cuando* og *si* eru ólík: á eftir *si* (ef) helst venjuleg nútíð. *Si tengo tiempo, te ayudo.* — Ef ég hef tíma hjálpa ég þér. *Cuando tenga tiempo, te ayudo.* — Þegar ég fæ tíma hjálpa ég þér."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Þegar þú verður heima skaltu skrifa mér.",
+       "Cuando estés en casa, escríbeme."
+      ],
+      [
+       "Þegar ég er heima hlusta ég á tónlist.",
+       "Cuando estoy en casa, escucho música."
+      ],
+      [
+       "Ég gef þér þessa bók til þess að þú lærir.",
+       "Te doy este libro para que estudies."
+      ],
+      [
+       "Förum af stað áður en kennarinn kemur.",
+       "Vámonos antes de que llegue el profesor."
+      ],
+      [
+       "Um leið og ég er búinn hringi ég í þig.",
+       "En cuanto termine, te llamo."
+      ],
+      [
+       "Amma talar hátt til þess að afi heyri í henni.",
+       "La abuela habla en voz alta para que el abuelo la oiga."
+      ],
+      [
+       "Ég loka dyrunum áður en ég fer að sofa.",
+       "Cierro la puerta antes de ir a dormir."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir síðunni „Ég vil að þú …“"
+}

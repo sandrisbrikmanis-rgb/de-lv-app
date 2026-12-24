@@ -1,0 +1,438 @@
+{
+ "id": "pageFuture",
+ "title": "Framtíð",
+ "subtitle": "voy a cantar, cantaré",
+ "intro": "Um framtíðina eru oftast notaðar tvær myndir á spænsku. Lærðu þá fyrri fyrst: hún er auðveldari og mjög algeng í talmáli.",
+ "sections": [
+  {
+   "title": "Tvær myndir um framtíð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*voy a cantar*",
+       "ég ætla að syngja, ég fer að syngja",
+       "áætlanir og það sem gerist bráðum; algengari myndin í talmáli"
+      ],
+      [
+       "*cantaré*",
+       "ég mun syngja, ég syng",
+       "loforð, spár, getgátur; líka algeng í rituðu máli og fréttum"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana voy a trabajar.",
+       "Á morgun ætla ég að vinna."
+      ],
+      [
+       "Te ayudaré.",
+       "Ég skal hjálpa þér."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Á íslensku er oft bara notuð nútíð um framtíðina: „ég syng á morgun“. Á spænsku eru þessar tvær myndir til og oft má nota hvora sem er."
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "mañana",
+       "á morgun"
+      ],
+      [
+       "esta tarde",
+       "síðdegis í dag"
+      ],
+      [
+       "esta noche",
+       "í kvöld, í nótt"
+      ],
+      [
+       "el lunes",
+       "á mánudaginn"
+      ],
+      [
+       "la semana que viene",
+       "í næstu viku"
+      ],
+      [
+       "el año que viene",
+       "á næsta ári"
+      ],
+      [
+       "pronto",
+       "bráðum, fljótlega"
+      ],
+      [
+       "el tiempo",
+       "tíminn; veðrið"
+      ],
+      [
+       "buen tiempo",
+       "gott veður"
+      ],
+      [
+       "la fiesta",
+       "veislan, hátíðin"
+      ],
+      [
+       "la gente",
+       "fólkið"
+      ],
+      [
+       "el médico",
+       "læknirinn"
+      ],
+      [
+       "la verdad",
+       "sannleikurinn"
+      ],
+      [
+       "cenar",
+       "borða kvöldmat"
+      ],
+      [
+       "llamar",
+       "hringja, kalla"
+      ],
+      [
+       "volver",
+       "snúa aftur, koma aftur"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*voy a* + nafnháttur",
+   "b": [
+    {
+     "t": "text",
+     "s": "Taktu nútíðarmynd af sögninni *ir* og bættu við *a* og nafnhætti sagnarinnar. Aðeins myndin af *ir* breytist, hitt helst óbreytt."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ir*",
+      "*a* + nafnháttur"
+     ],
+     "rows": [
+      [
+       "yo",
+       "voy",
+       "a cantar"
+      ],
+      [
+       "tú",
+       "vas",
+       "a cantar"
+      ],
+      [
+       "él / ella",
+       "va",
+       "a cantar"
+      ],
+      [
+       "nosotros",
+       "vamos",
+       "a cantar"
+      ],
+      [
+       "vosotros",
+       "vais",
+       "a cantar"
+      ],
+      [
+       "ellos / ellas",
+       "van",
+       "a cantar"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Esta tarde voy a comprar pan.",
+       "Síðdegis í dag ætla ég að kaupa brauð."
+      ],
+      [
+       "¿Qué vas a hacer mañana?",
+       "Hvað ætlar þú að gera á morgun?"
+      ],
+      [
+       "Los niños van a jugar en el patio.",
+       "Börnin ætla að leika sér í húsagarðinum."
+      ],
+      [
+       "María no va a venir hoy.",
+       "María ætlar ekki að koma í dag."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* stendur á undan *voy, vas, va* … Orðin *me, te, lo* standa annaðhvort beint á undan *voy, vas, va* … eða bætast aftan við nafnháttinn: *Lo voy a comprar* eða *Voy a comprarlo* — ég ætla að kaupa það. Með neitun: *No lo voy a comprar.* — Ég ætla ekki að kaupa það."
+    },
+    {
+     "t": "text",
+     "s": "Með *vamos a* má líka hvetja aðra með sér: *¡Vamos a comer!* — Förum að borða!"
+    }
+   ]
+  },
+  {
+   "title": "*cantaré* — ein mynd án *ir*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Endingin bætist við allan nafnháttinn og ekkert er tekið af honum. Endingarnar eru eins hjá sögnum á *-ar*, *-er* og *-ir*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantaré",
+       "comeré",
+       "viviré"
+      ],
+      [
+       "tú",
+       "cantarás",
+       "comerás",
+       "vivirás"
+      ],
+      [
+       "él / ella",
+       "cantará",
+       "comerá",
+       "vivirá"
+      ],
+      [
+       "nosotros",
+       "cantaremos",
+       "comeremos",
+       "viviremos"
+      ],
+      [
+       "vosotros",
+       "cantaréis",
+       "comeréis",
+       "viviréis"
+      ],
+      [
+       "ellos / ellas",
+       "cantarán",
+       "comerán",
+       "vivirán"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Áherslan er á endingunni. Áherslumerki er í öllum myndum nema með *nosotros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El abuelo volverá pronto.",
+       "Afi kemur bráðum aftur."
+      ],
+      [
+       "El año que viene viviremos en Madrid.",
+       "Á næsta ári munum við búa í Madríd."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í nokkrum algengum sögnum breytist hlutinn á undan endingunni en endingarnar eru þær sömu: *haré, harás, hará* …"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer → *haré*",
+       "ég mun gera"
+      ],
+      [
+       "decir → *diré*",
+       "ég mun segja"
+      ],
+      [
+       "tener → *tendré*",
+       "ég mun hafa, ég mun eiga"
+      ],
+      [
+       "venir → *vendré*",
+       "ég mun koma"
+      ],
+      [
+       "salir → *saldré*",
+       "ég mun fara út"
+      ],
+      [
+       "poner → *pondré*",
+       "ég mun setja"
+      ],
+      [
+       "poder → *podré*",
+       "ég mun geta"
+      ],
+      [
+       "querer → *querré*",
+       "ég mun vilja"
+      ],
+      [
+       "hay → *habrá*",
+       "það verður, það verða (einhvers staðar)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana hará buen tiempo.",
+       "Á morgun verður gott veður."
+      ],
+      [
+       "¿Cuándo vendrás?",
+       "Hvenær kemur þú?"
+      ],
+      [
+       "Mañana no podré ayudarte.",
+       "Á morgun mun ég ekki geta hjálpað þér."
+      ],
+      [
+       "En la fiesta habrá mucha gente.",
+       "Í veislunni verður margt fólk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvora myndina á að velja?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ef þú veist ekki hvora myndina á að nota er *voy a* + nafnháttur yfirleitt rétt í talmáli. Fyrir loforð og spár hentar *cantaré* líka vel."
+    },
+    {
+     "t": "text",
+     "s": "Ef allt er þegar ákveðið nægir oft nútíð og tímaorð, alveg eins og á íslensku:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lunes voy al médico.",
+       "Á mánudaginn fer ég til læknis."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Með seinni myndinni má líka giska á hvernig eitthvað er núna. Á íslensku segjum við þá „líklega“ eða „sennilega“:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Dónde está Pablo? — Estará en la cocina.",
+       "Hvar er Pablo? — Hann er líklega í eldhúsinu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Voy a la cocina.*",
+       "Ég fer í eldhúsið.",
+       "á eftir *a* kemur staður: einhver fer eitthvert"
+      ],
+      [
+       "*Voy a comer.*",
+       "Ég ætla að borða.",
+       "á eftir *a* kemur nafnháttur: yfirleitt er átt við framtíð"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Gleymdu ekki *a*: rétt er *voy a cantar*, ekki *voy cantar*."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Í kvöld ætla ég að lesa bók. (með *ir a*)",
+       "Esta noche voy a leer un libro."
+      ],
+      [
+       "Hvað ætlið þið að gera á morgun? (við vini; með *ir a*)",
+       "¿Qué vais a hacer mañana?"
+      ],
+      [
+       "Við ætlum ekki að borða kvöldmat heima. (með *ir a*)",
+       "No vamos a cenar en casa."
+      ],
+      [
+       "Ana ætlar að skrifa bréf. (með *ir a*)",
+       "Ana va a escribir una carta."
+      ],
+      [
+       "Ég mun hringja í þig á mánudaginn. (ein mynd, án *ir*)",
+       "Te llamaré el lunes."
+      ],
+      [
+       "Ég mun segja sannleikann. (án *ir*)",
+       "Diré la verdad."
+      ],
+      [
+       "Í næstu viku mun ég hafa mikinn tíma. (án *ir*)",
+       "La semana que viene tendré mucho tiempo."
+      ],
+      [
+       "Börnin munu koma bráðum. (án *ir*)",
+       "Los niños vendrán pronto."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 20. kennslustund"
+}

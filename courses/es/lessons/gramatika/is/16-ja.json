@@ -1,0 +1,263 @@
+{
+ "id": "pageIf",
+ "title": "Ef",
+ "subtitle": "si + tagadne",
+ "intro": "Með *si* er sagt skilyrði: ef þú hefur tíma, ef þú vilt, ef það rignir. Á eftir *si* er notuð venjuleg nútíð, líka þegar talað er um framtíðina.",
+ "sections": [
+  {
+   "title": "Stutt yfirlit",
+   "b": [
+    {
+     "t": "text",
+     "s": "*si* + nútíð og í hinum hlutanum nútíð, framtíð eða boðháttur."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si quieres, te ayudo.",
+       "Ef þú vilt hjálpa ég þér."
+      ],
+      [
+       "Si llueve, jugamos en casa.",
+       "Ef það rignir leikum við okkur heima."
+      ],
+      [
+       "Si tienes tiempo, ven.",
+       "Ef þú hefur tíma skaltu koma."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el tiempo",
+       "tíminn"
+      ],
+      [
+       "llueve",
+       "það rignir"
+      ],
+      [
+       "hace frío",
+       "það er kalt"
+      ],
+      [
+       "mañana",
+       "á morgun"
+      ],
+      [
+       "el hambre",
+       "hungrið, svengdin"
+      ],
+      [
+       "tener hambre",
+       "vera svangur"
+      ],
+      [
+       "la sed",
+       "þorstinn"
+      ],
+      [
+       "tener sed",
+       "vera þyrstur"
+      ],
+      [
+       "tarde",
+       "seint"
+      ],
+      [
+       "llegar tarde",
+       "koma of seint"
+      ],
+      [
+       "saber",
+       "vita"
+      ],
+      [
+       "no sé",
+       "ég veit ekki"
+      ],
+      [
+       "entender (entiendo)",
+       "skilja (ég skil)"
+      ],
+      [
+       "quédate",
+       "vertu kyrr, vertu eftir"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Á eftir *si* — nútíð, ekki framtíð",
+   "b": [
+    {
+     "t": "text",
+     "s": "Á íslensku er sagt „ef það rignir“, líka um morgundaginn. Á spænsku er þetta eins: á eftir *si* er framtíð ekki notuð í slíkum setningum."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ef það rignir",
+       "*si llueve*"
+      ],
+      [
+       "ef þú hefur tíma",
+       "*si tienes tiempo*"
+      ],
+      [
+       "ef þeir koma",
+       "*si vienen*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si mañana hace frío, no vamos al lago.",
+       "Ef það verður kalt á morgun förum við ekki að vatninu."
+      ],
+      [
+       "Si estás enfermo, quédate en casa.",
+       "Ef þú ert veikur skaltu vera heima."
+      ],
+      [
+       "Puedes coger una manzana si tienes hambre.",
+       "Þú getur tekið epli ef þú ert svangur."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ef setningin byrjar á *si* er sett komma á eftir þeim hluta, þótt hennar þurfi ekki á íslensku. Ef *si* er í miðri setningu er yfirleitt engin komma."
+    },
+    {
+     "t": "text",
+     "s": "Hér er átt við það sem getur í raun gerst. Setning eins og „ef ég ætti bíl“ þarf aðrar myndir og þær eru ekki kenndar á þessari síðu."
+    }
+   ]
+  },
+  {
+   "title": "*por si* og *si no*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*por si* — ef ske kynni að; til öryggis, ef. Á eftir *por si* má líka hafa venjulega nútíð."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo el gorro por si hace frío.",
+       "Ég tek húfuna með ef ske kynni að það yrði kalt."
+      ],
+      [
+       "Lleva agua por si tienes sed.",
+       "Taktu vatn með þér ef ske kynni að þú yrðir þyrstur."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*si no* — ef ekki, annars. Það er skrifað í tveimur orðum. *sino* í einu orði þýðir „heldur“ (ekki þetta heldur hitt)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si no quieres la sopa, come pan.",
+       "Ef þú vilt ekki súpuna skaltu borða brauð."
+      ],
+      [
+       "Corre; si no, llegamos tarde.",
+       "Hlauptu, annars komum við of seint."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*si* — líka „hvort“",
+   "b": [
+    {
+     "t": "text",
+     "s": "Á eftir „ég veit ekki“, „spyrja“ og svipuðum orðum þýðir *si* „hvort“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé si Ana está en casa.",
+       "Ég veit ekki hvort Ana er heima."
+      ],
+      [
+       "¿Sabes si hay pan?",
+       "Veist þú hvort það er til brauð?"
+      ],
+      [
+       "El profesor pregunta si entendemos el libro.",
+       "Kennarinn spyr hvort við skiljum bókina."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í venjulegri spurningu er *si* ekki notað: *¿Vienes?* — Kemur þú?"
+    },
+    {
+     "t": "text",
+     "s": "Gættu að áherslumerkinu: *sí* — já, *si* — ef, hvort."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ef þú vilt getur þú komið með mér.",
+       "Si quieres, puedes venir conmigo."
+      ],
+      [
+       "Ef það rignir á morgun verð ég heima. (með *quedarse*)",
+       "Si mañana llueve, me quedo en casa."
+      ],
+      [
+       "Ef ég hef tíma skrifa ég þér bréf.",
+       "Si tengo tiempo, te escribo una carta."
+      ],
+      [
+       "Opnaðu gluggann ef þú getur.",
+       "Abre la ventana si puedes."
+      ],
+      [
+       "Ég veit ekki hvort Pablo kemur í dag.",
+       "No sé si Pablo viene hoy."
+      ],
+      [
+       "Ég tek vatn með ef ske kynni að börnin yrðu þyrst.",
+       "Cojo agua por si los niños tienen sed."
+      ],
+      [
+       "Ef þú skilur ekki skaltu spyrja kennarann.",
+       "Si no entiendes, pregunta al profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 21. kennslustund"
+}

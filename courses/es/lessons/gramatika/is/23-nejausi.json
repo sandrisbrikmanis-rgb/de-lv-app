@@ -1,0 +1,299 @@
+{
+ "id": "pageAccident",
+ "title": "Óvart: ég gleymdi, ég missti",
+ "subtitle": "se me ha olvidado, se me cayó",
+ "intro": "Þegar eitthvað gerist óvart er á íslensku oft sagt „ég missti glasið“. Á spænsku er sjónarhornið annað: glasið datt og það kom fyrir mig.",
+ "sections": [
+  {
+   "title": "„Það datt hjá mér“, ekki „ég missti það“",
+   "b": [
+    {
+     "t": "text",
+     "s": "Fyrst er sagt *se*, svo *me, te, le* … (mér, þér, honum) og loks sögnin. Þetta sýnir að eitthvað kom fyrir en ekki að einhver hafi viljað það. „Mér datt í hug“ er svipað á íslensku."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha caído el vaso.",
+       "Ég missti glasið."
+      ],
+      [
+       "Se me ha olvidado la llave.",
+       "Ég gleymdi lyklinum."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "caerse → *caído*",
+       "detta"
+      ],
+      [
+       "olvidarse",
+       "gleymast"
+      ],
+      [
+       "romperse → *roto*",
+       "brotna, slitna"
+      ],
+      [
+       "quemarse",
+       "brenna, brenna við"
+      ],
+      [
+       "acabarse",
+       "klárast"
+      ],
+      [
+       "ocurrirse",
+       "detta í hug"
+      ],
+      [
+       "ayer",
+       "í gær"
+      ],
+      [
+       "las gafas",
+       "gleraugun"
+      ],
+      [
+       "el móvil",
+       "farsíminn"
+      ],
+      [
+       "el café",
+       "kaffið"
+      ],
+      [
+       "la idea",
+       "hugmyndin"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvernig er myndin búin til?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me ha caído*",
+       "ég missti (eitthvað)"
+      ],
+      [
+       "*se te ha caído*",
+       "þú misstir"
+      ],
+      [
+       "*se le ha caído*",
+       "hann missti, hún missti",
+       "líka „þér“ ef sagt er *usted*"
+      ],
+      [
+       "*se nos ha caído*",
+       "við misstum"
+      ],
+      [
+       "*se os ha caído*",
+       "þið misstuð"
+      ],
+      [
+       "*se les ha caído*",
+       "þeir misstu, þær misstu"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*se* breytist ekki; það er *me, te, le* … sem breytist. Neitunin *no* er sett fremst: *No se me ha olvidado.* — Ég gleymdi því ekki."
+    },
+    {
+     "t": "text",
+     "s": "Sögnin lagar sig að hlutnum, ekki að manneskjunni. Einn hlutur — *ha*, fleiri — *han*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha roto el plato.",
+       "Diskurinn brotnaði hjá mér."
+      ],
+      [
+       "Se me han roto los platos.",
+       "Diskarnir brotnuðu hjá mér."
+      ],
+      [
+       "Se te ha olvidado el gorro.",
+       "Þú gleymdir húfunni."
+      ],
+      [
+       "¿Se os han olvidado las llaves?",
+       "Gleymduð þið lyklunum?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ef manneskjan er nefnd er *a* sett á undan henni og *le* eða *les* helst:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A María se le ha caído la cuchara.",
+       "María missti skeiðina."
+      ],
+      [
+       "A los niños se les ha roto el trineo.",
+       "Sleðinn brotnaði hjá börnunum."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Í gær: *se me cayó*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Um það sem gerðist í gær eða fyrr er notuð þátíðarmyndin *canté* (síðan „Þátíð“):"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me cayó* — *se me cayeron*",
+       "ég missti",
+       "einn hlutur — fleiri"
+      ],
+      [
+       "*se me olvidó* — *se me olvidaron*",
+       "ég gleymdi"
+      ],
+      [
+       "*se me rompió* — *se me rompieron*",
+       "brotnaði hjá mér"
+      ],
+      [
+       "*se me quemó* — *se me quemaron*",
+       "brann við hjá mér"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer se me cayeron las gafas al agua.",
+       "Í gær missti ég gleraugun í vatnið."
+      ],
+      [
+       "El lunes se le olvidó el cuaderno.",
+       "Á mánudaginn gleymdi hann stílabókinni."
+      ],
+      [
+       "Ayer se nos quemó la sopa.",
+       "Í gær brann súpan við hjá okkur."
+      ],
+      [
+       "A la abuela se le rompió el espejo.",
+       "Spegillinn brotnaði hjá ömmu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Þrjú algeng orðasambönd í viðbót",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha acabado el café.",
+       "Kaffið er búið hjá mér."
+      ],
+      [
+       "Se me ha ocurrido una idea.",
+       "Mér datt hugmynd í hug."
+      ],
+      [
+       "Se me olvidó llamar a Ana.",
+       "Ég gleymdi að hringja í Önu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í síðustu setningunni kemur nafnháttur á eftir *se me olvidó*: það sem ég gleymdi að gera."
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Röðin er *se me*, ekki *me se*."
+    },
+    {
+     "t": "text",
+     "s": "*He roto el plato.* þýðir „ég braut diskinn“: ég gerði það. *Se me ha roto el plato.* þýðir „diskurinn brotnaði hjá mér“: það gerðist óvart."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Glasið brotnaði hjá mér. (rétt áðan)",
+       "Se me ha roto el vaso."
+      ],
+      [
+       "Í dag gleymdi ég stílabókinni. (óvart, með *se me*)",
+       "Hoy se me ha olvidado el cuaderno."
+      ],
+      [
+       "Í gær missti hún farsímann. (óvart, með *se le*)",
+       "Ayer se le cayó el móvil."
+      ],
+      [
+       "Gleymdir þú lyklinum? (í dag, með *se te*)",
+       "¿Se te ha olvidado la llave?"
+      ],
+      [
+       "Mjólkin er búin hjá okkur.",
+       "Se nos ha acabado la leche."
+      ],
+      [
+       "Í gær brotnuðu gleraugun hjá Luis.",
+       "Ayer a Luis se le rompieron las gafas."
+      ],
+      [
+       "Ég missti diskana. (rétt áðan, með *se me*)",
+       "Se me han caído los platos."
+      ],
+      [
+       "Í gær brann brauðið við hjá mér.",
+       "Ayer se me quemó el pan."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir síðunni „Þátíð“"
+}

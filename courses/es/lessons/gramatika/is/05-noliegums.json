@@ -1,0 +1,348 @@
+{
+ "id": "pageNegation",
+ "title": "Enginn, ekkert, aldrei, ekki heldur",
+ "subtitle": "nadie, nada, nunca, tampoco",
+ "intro": "Á íslensku nægir eitt neitunarorð: „Enginn kemur.“ Á spænsku geta verið tvær neitanir í sömu setningu. Aðalatriðið er að læra hvenær þarf orðið „no“.",
+ "sections": [
+  {
+   "title": "Helstu orðin",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nadie*",
+       "enginn",
+       "um fólk"
+      ],
+      [
+       "*nada*",
+       "ekkert",
+       "um hluti"
+      ],
+      [
+       "*nunca*",
+       "aldrei"
+      ],
+      [
+       "*ninguno, ninguna*",
+       "enginn, engin",
+       "úr ákveðnum hópi"
+      ],
+      [
+       "*tampoco*",
+       "ekki heldur"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No hay nadie en casa.",
+       "Það er enginn heima."
+      ],
+      [
+       "No quiero nada.",
+       "Ég vil ekkert."
+      ],
+      [
+       "Luis no canta nunca.",
+       "Luis syngur aldrei."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguien",
+       "einhver"
+      ],
+      [
+       "algo",
+       "eitthvað"
+      ],
+      [
+       "también",
+       "líka"
+      ],
+      [
+       "todavía",
+       "enn, ennþá"
+      ],
+      [
+       "ya no",
+       "ekki lengur"
+      ],
+      [
+       "todavía no",
+       "ekki enn, ekki ennþá"
+      ],
+      [
+       "la carne",
+       "kjötið"
+      ],
+      [
+       "el tiempo",
+       "tíminn"
+      ],
+      [
+       "la verdad",
+       "sannleikurinn"
+      ],
+      [
+       "saber (yo sé)",
+       "vita (ég veit)"
+      ],
+      [
+       "conocer (yo conozco)",
+       "þekkja (ég þekki)"
+      ],
+      [
+       "mis",
+       "mínir, mínar, mín (fleirtala)"
+      ],
+      [
+       "fumar",
+       "reykja"
+      ],
+      [
+       "dormir",
+       "sofa"
+      ],
+      [
+       "el bebé",
+       "ungbarnið"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvenær þarf *no*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ef *nadie, nada, nunca, ninguno* eða *tampoco* stendur á eftir sögninni þarf *no* á undan henni. Ef þau standa á undan sögninni er *no* sleppt."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*No viene nadie.*",
+       "Enginn kemur.",
+       "*no* + sögn + *nadie*"
+      ],
+      [
+       "*Nadie viene.*",
+       "Enginn kemur.",
+       "*nadie* + sögn, án *no*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Nunca como carne.",
+       "Ég borða aldrei kjöt."
+      ],
+      [
+       "No como carne nunca.",
+       "Ég borða aldrei kjöt."
+      ],
+      [
+       "Nadie sabe la verdad.",
+       "Enginn veit sannleikann."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sem andlag stendur *nada* („ekkert“) yfirleitt á eftir sögninni: *No veo nada.* — Ég sé ekkert."
+    },
+    {
+     "t": "text",
+     "s": "Í einni setningu geta líka verið fleiri slík orð: *Nunca dice nada.* — Hann segir aldrei neitt."
+    }
+   ]
+  },
+  {
+   "title": "*nadie, nada, ninguno*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ef „engan“ eða „engum“ er andlag er *a* sett á undan *nadie*, eins og á undan öðru fólki."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No conozco a nadie aquí.",
+       "Ég þekki engan hér."
+      ],
+      [
+       "No le digo nada a nadie.",
+       "Ég segi engum neitt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*ninguno, ninguna* er sagt ef átt er við ákveðinn hóp: enginn þeirra. Á undan karlkynsnafnorði er sagt *ningún* (11. kennslustund)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ninguno de mis amigos fuma.",
+       "Enginn vina minna reykir."
+      ],
+      [
+       "No conozco a ninguna de estas mujeres.",
+       "Ég þekki enga af þessum konum."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* getur líka þýtt „alls ekki“: *No me gusta nada.* — Mér líkar þetta alls ekki."
+    }
+   ]
+  },
+  {
+   "title": "*también* og *tampoco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*también* — líka, *tampoco* — ekki heldur. *también no* er ekki sagt í þessari merkingu."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo tiempo. — Yo tampoco.",
+       "Ég hef ekki tíma. — Ekki ég heldur."
+      ],
+      [
+       "Pablo no viene y Ana tampoco.",
+       "Pablo kemur ekki og Ana ekki heldur."
+      ],
+      [
+       "Yo tampoco lo sé.",
+       "Ég veit það ekki heldur."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Setningu með *me gusta* er svarað með *a mí también* eða *a mí tampoco*, ekki *yo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me gusta esta sopa. — A mí tampoco.",
+       "Mér þykir þessi súpa ekki góð. — Ekki mér heldur."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*todavía no* og *ya no*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*todavía no*",
+       "ekki enn, ekki ennþá",
+       "það hefur ekki enn byrjað eða gerst"
+      ],
+      [
+       "*ya no*",
+       "ekki lengur",
+       "var áður en er ekki núna"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé todavía no habla.",
+       "Ungbarnið talar ekki ennþá."
+      ],
+      [
+       "El abuelo ya no trabaja.",
+       "Afi vinnur ekki lengur."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tvær neitanir eru ekki alltaf réttar: *Nadie no viene* er villa ef átt er við „enginn kemur“. Rétt er *Nadie viene* eða *No viene nadie*."
+    },
+    {
+     "t": "text",
+     "s": "Í neitandi setningu breytast „einhver“ og „eitthvað“: *alguien* → *nadie*, *algo* → *nada*. *¿Ves algo? — No, no veo nada.* — Sérðu eitthvað? — Nei, ég sé ekkert."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Það er enginn í húsagarðinum.",
+       "No hay nadie en el patio."
+      ],
+      [
+       "Hún reykir aldrei. (byrjaðu á *nunca*)",
+       "Nunca fuma."
+      ],
+      [
+       "Í dag geri ég ekkert.",
+       "Hoy no hago nada."
+      ],
+      [
+       "Enginn vinnur. (byrjaðu á *nadie*)",
+       "Nadie trabaja."
+      ],
+      [
+       "Ég hjálpa engum.",
+       "No ayudo a nadie."
+      ],
+      [
+       "María vill ekki syngja. Ekki ég heldur.",
+       "María no quiere cantar. Yo tampoco."
+      ],
+      [
+       "Börnin sofa ekki ennþá.",
+       "Los niños todavía no duermen."
+      ],
+      [
+       "Við búum ekki lengur hér.",
+       "Ya no vivimos aquí."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 20. kennslustund"
+}

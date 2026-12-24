@@ -1,0 +1,278 @@
+{
+ "id": "pagePorPara",
+ "title": "Por og para",
+ "subtitle": "por ti, para ti",
+ "intro": "*para* sýnir hverjum eða til hvers eitthvað er ætlað. *por* sýnir ástæðu, verð eða leið.",
+ "sections": [
+  {
+   "title": "Aðalmunurinn",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*para*",
+       "handa hverjum? til hvers?",
+       "tilgangur, viðtakandi, skilafrestur"
+      ],
+      [
+       "*por*",
+       "hvers vegna? fyrir hve mikið? hvaða leið?",
+       "ástæða, verð, leið"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El regalo es para Ana.",
+       "Gjöfin er handa Önu."
+      ],
+      [
+       "Lo hago por Ana.",
+       "Ég geri það vegna Önu."
+      ],
+      [
+       "Paseamos por el bosque.",
+       "Við göngum um skóginn."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el regalo",
+       "gjöfin"
+      ],
+      [
+       "pasear",
+       "fara í gönguferð, ganga um"
+      ],
+      [
+       "el español",
+       "spænska"
+      ],
+      [
+       "la tarea",
+       "verkefnið, heimavinnan"
+      ],
+      [
+       "la lluvia",
+       "rigningin"
+      ],
+      [
+       "la ayuda",
+       "hjálpin"
+      ],
+      [
+       "el euro",
+       "evran"
+      ],
+      [
+       "el teléfono",
+       "síminn"
+      ],
+      [
+       "mi",
+       "minn, mín"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* — handa hverjum og til hvers",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Compro flores para mi madre.",
+       "Ég kaupi blóm handa mömmu minni. (viðtakandi)"
+      ],
+      [
+       "Ana estudia español para trabajar en España.",
+       "Ana lærir spænsku til að vinna á Spáni. (tilgangur)"
+      ],
+      [
+       "El vaso es para el agua.",
+       "Glasið er undir vatn. (til hvers það er ætlað)"
+      ],
+      [
+       "La tarea es para el lunes.",
+       "Verkefnið á að vera tilbúið á mánudaginn. (skilafrestur)"
+      ],
+      [
+       "Para mí, es el mejor libro.",
+       "Að mínu mati er þetta besta bókin. (skoðun)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ef sama manneskjan gerir hvort tveggja er sögnin í nafnhætti á eftir *para*: *para trabajar* — til að vinna."
+    }
+   ]
+  },
+  {
+   "title": "*por* — ástæða, verð, leið",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salimos por la lluvia.",
+       "Við förum ekki út vegna rigningarinnar. (ástæða)"
+      ],
+      [
+       "Gracias por la ayuda.",
+       "Takk fyrir hjálpina. (fyrir hvað er þakkað)"
+      ],
+      [
+       "Compro el libro por diez euros.",
+       "Ég kaupi bókina á tíu evrur. (verð)"
+      ],
+      [
+       "El gato entra por la ventana.",
+       "Kötturinn kemur inn um gluggann. (leið)"
+      ],
+      [
+       "Hablo con la abuela por teléfono.",
+       "Ég tala við ömmu í síma. (samskiptaleið)"
+      ],
+      [
+       "Luis está enfermo y hoy trabajo por él.",
+       "Luis er veikur og í dag vinn ég fyrir hann. (í stað einhvers)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Föst orðasambönd með *por*:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "por eso",
+       "þess vegna"
+      ],
+      [
+       "por favor",
+       "vinsamlegast"
+      ],
+      [
+       "por ejemplo",
+       "til dæmis"
+      ],
+      [
+       "por fin",
+       "loksins"
+      ],
+      [
+       "por la mañana",
+       "á morgnana"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Eitt orð breytir merkingunni",
+   "b": [
+    {
+     "t": "text",
+     "s": "Í þessum pörum er munurinn aðeins *por* og *para*, en merkingin er önnur."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué estudias?",
+       "Hvers vegna lærir þú? (ástæða)"
+      ],
+      [
+       "¿Para qué estudias?",
+       "Til hvers lærir þú? (tilgangur)"
+      ],
+      [
+       "Lo hago por ti.",
+       "Ég geri það þín vegna."
+      ],
+      [
+       "Lo hago para ti.",
+       "Ég geri það handa þér. (þú færð það)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Íslenska „um“ er ekki alltaf *por*. Þegar talað er um eitthvert efni er sagt *hablar de*: *Hablamos de la casa.* — Við tölum um húsið."
+    },
+    {
+     "t": "text",
+     "s": "„Til að vinna“ er *para trabajar*, ekki *por trabajar*."
+    },
+    {
+     "t": "text",
+     "s": "*porque* (því að) er skrifað í einu orði en spurningin *¿por qué?* (hvers vegna?) í tveimur orðum og með áherslumerki."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Bréfið er handa afa.",
+       "La carta es para el abuelo."
+      ],
+      [
+       "Ég kaupi epli fyrir tvær evrur.",
+       "Compro manzanas por dos euros."
+      ],
+      [
+       "Takk fyrir bókina.",
+       "Gracias por el libro."
+      ],
+      [
+       "Hundurinn fer út um dyrnar.",
+       "El perro sale por la puerta."
+      ],
+      [
+       "Luis vinnur til að kaupa bíl.",
+       "Luis trabaja para comprar un coche."
+      ],
+      [
+       "Ég geri það vegna barnanna.",
+       "Lo hago por los niños."
+      ],
+      [
+       "Ég er veikur, þess vegna vinn ég ekki í dag.",
+       "Estoy enfermo, por eso hoy no trabajo."
+      ],
+      [
+       "Þessi taska er handa þér.",
+       "Esta mochila es para ti."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 21. kennslustund"
+}

@@ -1,0 +1,333 @@
+{
+ "id": "pageNow",
+ "title": "Það sem gerist einmitt núna",
+ "subtitle": "estoy cantando",
+ "intro": "Á íslensku er sagt „ég er að syngja“ um það sem gerist núna og „ég syng“ um það sem er almennt. Á spænsku er til svipuð mynd en málin tvö nota hana ekki alltaf eins.",
+ "sections": [
+  {
+   "title": "*estoy cantando* — ég er að syngja núna",
+   "b": [
+    {
+     "t": "text",
+     "s": "*estar* + mynd á *-ndo* sýnir að verkið er í miðjum klíðum: það er hafið en því er ekki lokið."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué estás haciendo?",
+       "Hvað ert þú að gera?"
+      ],
+      [
+       "Estoy escribiendo una carta.",
+       "Ég er að skrifa bréf."
+      ],
+      [
+       "Los niños están jugando en el jardín.",
+       "Börnin eru að leika sér í garðinum."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ahora",
+       "núna"
+      ],
+      [
+       "ahora mismo",
+       "einmitt núna"
+      ],
+      [
+       "todavía",
+       "enn, ennþá"
+      ],
+      [
+       "el bebé",
+       "ungbarnið"
+      ],
+      [
+       "las gafas",
+       "gleraugun"
+      ],
+      [
+       "la cena",
+       "kvöldmaturinn"
+      ],
+      [
+       "dormir",
+       "sofa"
+      ],
+      [
+       "llorar",
+       "gráta"
+      ],
+      [
+       "llover",
+       "rigna"
+      ],
+      [
+       "cocinar",
+       "elda"
+      ],
+      [
+       "buscar",
+       "leita að"
+      ],
+      [
+       "esperar",
+       "bíða eftir"
+      ],
+      [
+       "mis",
+       "mínir, mínar, mín (fleirtala)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvernig er myndin búin til?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Taktu *estar* í nútíð og bættu seinna orðinu við: *-ar* → *-ando*, *-er* og *-ir* → *-iendo*. Seinna orðið breytist hvorki eftir persónu né kyni."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*estar*",
+      "*cantar*",
+      "*comer*",
+      "*escribir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estoy",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "tú",
+       "estás",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "él / ella",
+       "está",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "nosotros",
+       "estamos",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "vosotros",
+       "estáis",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "ellos / ellas",
+       "están",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Í sumum orðum breytist sérhljóðinn: e → i, o → u. Ef *-iendo* lenti á eftir sérhljóða er skrifað *-yendo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dormir → *durmiendo*",
+       "sofandi"
+      ],
+      [
+       "decir → *diciendo*",
+       "að segja"
+      ],
+      [
+       "venir → *viniendo*",
+       "að koma"
+      ],
+      [
+       "seguir → *siguiendo*",
+       "að fylgja, að halda áfram"
+      ],
+      [
+       "leer → *leyendo*",
+       "að lesa"
+      ],
+      [
+       "oír → *oyendo*",
+       "að heyra"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé está durmiendo.",
+       "Ungbarnið er sofandi."
+      ],
+      [
+       "¿Qué estás leyendo?",
+       "Hvað ert þú að lesa?"
+      ],
+      [
+       "Está lloviendo.",
+       "Það er að rigna."
+      ],
+      [
+       "Ana no está trabajando ahora.",
+       "Ana er ekki að vinna núna."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* stendur á undan *estar*. Orðin *me, te, lo, se* standa á undan *estar* eða bætast aftan við; þá er skrifað áherslumerki: *Lo estoy buscando* eða *Estoy buscándolo* — ég er að leita að því."
+    }
+   ]
+  },
+  {
+   "title": "*canta* eða *está cantando*?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis trabaja en una escuela.",
+       "Luis vinnur í skóla. (almennt, það er starfið hans)"
+      ],
+      [
+       "Luis está trabajando.",
+       "Luis er að vinna. (einmitt núna)"
+      ],
+      [
+       "Elena canta muy bien.",
+       "Elena syngur mjög vel. (almennt)"
+      ],
+      [
+       "Elena está cantando en la cocina.",
+       "Elena er að syngja í eldhúsinu. (einmitt núna)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Venjulega nútíð má líka nota um þessa stund: *¿Qué haces?* — Hvað ertu að gera? Myndin á *-ndo* leggur áherslu á þessa stund."
+    }
+   ]
+  },
+  {
+   "title": "Gera eitthvað enn: *seguir* + *-ndo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Þú þekkir *seguir* í merkingunni „fylgja“. Með mynd á *-ndo* þýðir sögnin „halda áfram að, gera enn“. *continuar* er notað á sama hátt."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño sigue llorando.",
+       "Barnið er enn að gráta."
+      ],
+      [
+       "Sigo viviendo en Riga.",
+       "Ég bý enn í Ríga."
+      ],
+      [
+       "El bebé todavía está durmiendo.",
+       "Ungbarnið er ennþá sofandi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Sitja“ og „standa“ eru ekki með mynd á *-ndo* á spænsku: *está sentado* — hann situr, *está de pie* — hann stendur."
+    },
+    {
+     "t": "text",
+     "s": "Með *ser, estar, tener, querer* og *poder* er yfirleitt notuð venjuleg nútíð um það sem er núna: *Ahora tengo tiempo.* — Núna hef ég tíma. Sama gildir um *ir* og *venir*, þótt á íslensku sé sagt „ertu að fara“: *¿Adónde vas?* — Hvert ertu að fara?"
+    },
+    {
+     "t": "text",
+     "s": "Þessi mynd er ekki notuð um áætlanir í framtíðinni, þótt á íslensku megi segja „ég er að vinna á morgun“. Á spænsku er það *Mañana trabajo*."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Afi er sofandi einmitt núna.",
+       "El abuelo está durmiendo ahora mismo."
+      ],
+      [
+       "Við erum að elda kvöldmatinn.",
+       "Estamos cocinando la cena."
+      ],
+      [
+       "Við hvern ert þú að tala?",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "María er að lesa bók.",
+       "María está leyendo un libro."
+      ],
+      [
+       "Ég er að leita að gleraugunum mínum.",
+       "Estoy buscando mis gafas."
+      ],
+      [
+       "Það rignir enn. (með *seguir*)",
+       "Sigue lloviendo."
+      ],
+      [
+       "Þeir sitja í garðinum.",
+       "Están sentados en el jardín."
+      ],
+      [
+       "Ég er að bíða eftir þér.",
+       "Te estoy esperando."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 19. kennslustund"
+}

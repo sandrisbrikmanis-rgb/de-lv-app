@@ -1,0 +1,354 @@
+{
+ "id": "pageLikeGustar",
+ "title": "Mér er illt, ég hef áhuga",
+ "subtitle": "me duele, me interesa",
+ "intro": "Þú þekkir nú þegar *gustar*: *me gusta la sopa* — mér þykir súpan góð. Nokkrar aðrar algengar sagnir eru notaðar á nákvæmlega sama hátt.",
+ "sections": [
+  {
+   "title": "Eins og *me gusta*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Á íslensku er sagt „mér er illt í höfðinu“. Á spænsku er höfuðið frumlagið: *me duele la cabeza*. Sögnin lagar sig að því sem manni er illt í eða maður hefur áhuga á, ekki að manneskjunni."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me duele la cabeza.",
+       "Mér er illt í höfðinu."
+      ],
+      [
+       "Me duelen los pies.",
+       "Mér er illt í fótunum."
+      ],
+      [
+       "¿Te interesa este libro?",
+       "Hefur þú áhuga á þessari bók?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Orð",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doler (duele, duelen)",
+       "vera illt, verkja"
+      ],
+      [
+       "interesar",
+       "vekja áhuga"
+      ],
+      [
+       "encantar",
+       "þykja frábært, finnast mjög gaman"
+      ],
+      [
+       "importar",
+       "skipta máli"
+      ],
+      [
+       "parecer (parece, parecen)",
+       "þykja, finnast, virðast"
+      ],
+      [
+       "faltar",
+       "vanta"
+      ],
+      [
+       "quedar bien",
+       "passa vel, fara vel"
+      ],
+      [
+       "quedar grande, pequeño",
+       "vera of stór, of lítill"
+      ],
+      [
+       "la barriga",
+       "maginn"
+      ],
+      [
+       "el deporte",
+       "íþróttirnar"
+      ],
+      [
+       "la música",
+       "tónlistin"
+      ],
+      [
+       "la película",
+       "kvikmyndin"
+      ],
+      [
+       "la idea",
+       "hugmyndin"
+      ],
+      [
+       "el dinero",
+       "peningarnir"
+      ],
+      [
+       "el vestido",
+       "kjóllinn"
+      ],
+      [
+       "la camisa",
+       "skyrtan"
+      ],
+      [
+       "los pantalones",
+       "buxurnar"
+      ],
+      [
+       "los zapatos",
+       "skórnir"
+      ],
+      [
+       "el vino",
+       "vínið"
+      ],
+      [
+       "aburrido, aburrida",
+       "leiðinlegur, leiðinleg"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvernig er myndin búin til?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "hverjum?",
+      "einn hlutur",
+      "fleiri en einn hlutur"
+     ],
+     "rows": [
+      [
+       "a mí",
+       "me",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ti",
+       "te",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a él / a ella",
+       "le",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a nosotros",
+       "nos",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a vosotros",
+       "os",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ellos / a ellas",
+       "les",
+       "duele",
+       "duelen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Orðið *me, te, le* … er nauðsynlegt. *a mí, a ti* … er hins vegar aðeins bætt við til áherslu eða samanburðar. Ef manneskjan er nefnd er *a* sett á undan henni og *le* eða *les* helst yfirleitt. *le* og *les* eru líka notuð í kurteisu ávarpi: *¿Le duele la cabeza?* — Er yður illt í höfðinu?"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A Pablo le duele la pierna.",
+       "Pablo er illt í fætinum."
+      ],
+      [
+       "A los niños les encanta la música.",
+       "Börnunum þykir tónlist frábær."
+      ],
+      [
+       "A mí me interesa el deporte, pero a ella no.",
+       "Ég hef áhuga á íþróttum en hún ekki."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* stendur á undan *me, te, le*: *No me duele nada.* — Mér er hvergi illt."
+    }
+   ]
+  },
+  {
+   "title": "Áhugi, dálæti, skortur, skoðun",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me interesa*",
+       "ég hef áhuga á"
+      ],
+      [
+       "*me encanta*",
+       "mér þykir frábært"
+      ],
+      [
+       "*me importa*",
+       "það skiptir mig máli"
+      ],
+      [
+       "*me parece*",
+       "mér finnst"
+      ],
+      [
+       "*me falta*",
+       "mig vantar"
+      ],
+      [
+       "*me da igual*",
+       "mér er sama"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me encanta cantar.",
+       "Mér finnst frábært að syngja."
+      ],
+      [
+       "Nos falta dinero.",
+       "Okkur vantar peninga."
+      ],
+      [
+       "La película me parece aburrida.",
+       "Mér finnst kvikmyndin leiðinleg."
+      ],
+      [
+       "¿Vino o agua? — Me da igual.",
+       "Vín eða vatn? — Mér er sama."
+      ],
+      [
+       "Me parece que Ana está enferma.",
+       "Mér sýnist Ana vera veik."
+      ],
+      [
+       "No me importa el dinero.",
+       "Peningar skipta mig ekki máli."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ef nafnháttur kemur á eftir er notuð eintala: *me encanta cantar*. *mucho* er ekki sett með *encantar* því að sögnin þýðir þegar „líka mjög vel“."
+    }
+   ]
+  },
+  {
+   "title": "Passar, of stór, of lítill",
+   "b": [
+    {
+     "t": "text",
+     "s": "Um föt og skó er sagt *me queda, me quedan*. Lýsingarorðið lagar sig að hlutnum."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Este vestido te queda muy bien.",
+       "Þessi kjóll fer þér mjög vel."
+      ],
+      [
+       "Los zapatos me quedan pequeños.",
+       "Skórnir eru of litlir á mig."
+      ],
+      [
+       "La camisa le queda grande.",
+       "Skyrtan er of stór á hann."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Athugaðu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Á íslensku er ýmist sagt „mig“ eða „mér“: „mig vantar“, „mér finnst“. Á spænsku er alltaf sama röðin: *me, te, le, nos, os, les*. Þess vegna er „hann hefur áhuga á því“ *le interesa*, ekki *lo interesa*."
+    },
+    {
+     "t": "text",
+     "s": "Með líkamshlutum er notaður greinir: *me duele la cabeza*, ekki *me duele mi cabeza*. *me* sýnir þegar hverjum er illt."
+    },
+    {
+     "t": "text",
+     "s": "Stutta svarið „ég líka“ eða „mér líka“ er í slíkum setningum *a mí también* og „ekki ég heldur“ eða „ekki mér heldur“ er *a mí tampoco*."
+    }
+   ]
+  },
+  {
+   "title": "Þýddu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mér er illt í maganum.",
+       "Me duele la barriga."
+      ],
+      [
+       "Er þér illt í höndunum?",
+       "¿Te duelen las manos?"
+      ],
+      [
+       "Afa er illt í bakinu.",
+       "Al abuelo le duele la espalda."
+      ],
+      [
+       "Við höfum áhuga á þessari borg.",
+       "Nos interesa esta ciudad."
+      ],
+      [
+       "Maríu þykja blóm frábær.",
+       "A María le encantan las flores."
+      ],
+      [
+       "Mér finnst þetta góð hugmynd.",
+       "Me parece una buena idea."
+      ],
+      [
+       "Mig vantar tvær bækur.",
+       "Me faltan dos libros."
+      ],
+      [
+       "Buxurnar eru of stórar á mig.",
+       "Los pantalones me quedan grandes."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Mælt er með þessu eftir 19. kennslustund"
+}
