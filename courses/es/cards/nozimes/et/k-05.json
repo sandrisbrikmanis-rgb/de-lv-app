@@ -236,7 +236,7 @@
   "level": "A2",
   "es": "cortar",
   "type": "POLY",
-  "translation": "Lõikama • Välja lülitama (vett, elektrit) • Katkestama",
+  "translation": "Lõikama • Kinni keerama (vett), välja lülitama (elektrit) • Katkestama",
   "forms": [
    "cortar",
    "corta",
@@ -244,7 +244,7 @@
    "cortado"
   ],
   "explanation": [
-   "Põhiidee: cortar tähendab noa või kääridega „lõikama“, aga ka vett või voolu „välja lülitama“ ning vestlust või liiklust „katkestama“.",
+   "Põhiidee: cortar tähendab noa või kääridega „lõikama“, aga ka vett „kinni keerama“ või voolu „välja lülitama“ ning vestlust või liiklust „katkestama“.",
    "Kõigis tähendustes tehakse miski pooleks või peatatakse: leib, vool, vestlus.",
    "Vormid on reeglipärased: corto, cortas, corta, minevikus corté, cortó."
   ],
@@ -255,7 +255,7 @@
    },
    {
     "es": "Mañana van a cortar el agua.",
-    "lv": "Homme lülitatakse vesi välja."
+    "lv": "Homme keeratakse vesi kinni."
    },
    {
     "es": "El ruido cortó la conversación.",
@@ -303,6 +303,7 @@
      ],
      "purple": [
       "lõikama",
+      "kinni keerama",
       "välja lülitama",
       "katkestama"
      ]
@@ -339,8 +340,8 @@
      },
      "lv": {
       "purple": [
-       "lülitatakse",
-       "välja"
+       "keeratakse",
+       "kinni"
       ]
      }
     },
@@ -751,7 +752,7 @@
   ],
   "tip": [
    "Koos tegusõnaga dar on see samm: dar un paso. Koos sõnaga peatones (jalakäijad) on see ülekäik, koos sõnaga montaña (mägi) kuru.",
-   "Väljend paso a paso tähendab „samm sammult“."
+   "Väljend paso a paso tähendab „samm-sammult“."
   ],
   "important": [
    "Silt Prohibido el paso tähendab, et sealt ei tohi läbi minna.",
@@ -904,8 +905,7 @@
       "paso a paso"
      ],
      "purple": [
-      "samm",
-      "sammult"
+      "samm-sammult"
      ]
     }
    ],
@@ -2100,7 +2100,7 @@
    },
    {
     "es": "En Colombia me preguntaron: «¿Cuánta plata llevas?».",
-    "lv": "Kolumbias küsiti minult: „Kui palju sul raha kaasas on?“"
+    "lv": "Colombias küsiti minult: „Kui palju sul raha kaasas on?“"
    }
   ],
   "comparison": [
@@ -2332,7 +2332,7 @@
    },
    {
     "es": "Mi hija habla tanto como yo.",
-    "lv": "Mu tütar räägib nii palju nagu mina."
+    "lv": "Mu tütar räägib niisama palju kui mina."
    }
   ],
   "comparison": [
@@ -2446,7 +2446,7 @@
      },
      "lv": {
       "purple": [
-       "nii palju"
+       "niisama palju"
       ]
      }
     }
@@ -5954,7 +5954,7 @@
    "totales"
   ],
   "explanation": [
-   "Põhiidee: total tähendab „kogu“ või „täielik“, nimisõnana on el total aga kogusumma.",
+   "Põhiidee: total tähendab „kogu“ või „täielik“, nimisõnana on el total aga „kogusumma“.",
    "Kõnekeeles tähendab total lause alguses „ühesõnaga“: sellega öeldakse, kuidas lugu lõppes.",
    "Mees- ja naissoos on vorm sama: precio total, cantidad total. Mitmus on totales."
   ],
@@ -6438,7 +6438,7 @@
    },
    {
     "es": "Ya caen las primeras gotas de lluvia.",
-    "lv": "Juba langevad esimesed vihmapiisad."
+    "lv": "Juba langevad esimesed vihmatilgad."
    }
   ],
   "comparison": [
@@ -6554,7 +6554,7 @@
      },
      "lv": {
       "purple": [
-       "vihmapiisad"
+       "vihmatilgad"
       ]
      }
     }
@@ -10874,7 +10874,7 @@
    },
    {
     "es": "Leyó una carta emocionante de su padre.",
-    "lv": "Ta luges ette isa liigutava kirja."
+    "lv": "Ta luges läbi isa liigutava kirja."
    },
    {
     "es": "Me gustan las historias emocionantes.",

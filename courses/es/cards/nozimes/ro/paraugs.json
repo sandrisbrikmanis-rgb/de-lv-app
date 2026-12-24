@@ -1,0 +1,2296 @@
+[
+ {
+  "id": "a1:109",
+  "level": "A1",
+  "es": "la carta",
+  "type": "POLY",
+  "translation": "Scrisoare • Meniu • Carte de joc",
+  "forms": [
+   "carta",
+   "cartas"
+  ],
+  "explanation": [
+   "Ideea principală: carta este o scrisoare trimisă prin poștă, dar și meniul de la restaurant și o carte de joc.",
+   "Sensul se înțelege din propoziție: escribir una carta — a scrie o scrisoare, pedir la carta — a cere meniul, jugar a las cartas — a juca cărți.",
+   "Pluralul este același pentru toate sensurile: las cartas."
+  ],
+  "examples": [
+   {
+    "es": "He recibido una carta de mi abuela.",
+    "lv": "Am primit o scrisoare de la bunica mea."
+   },
+   {
+    "es": "¿Nos trae la carta, por favor?",
+    "lv": "Ne aduceți meniul, vă rog?"
+   },
+   {
+    "es": "Por la noche jugamos a las cartas.",
+    "lv": "Seara jucăm cărți."
+   },
+   {
+    "es": "Tienes que firmar esta carta.",
+    "lv": "Trebuie să semnezi această scrisoare."
+   },
+   {
+    "es": "En la carta hay mucho pescado.",
+    "lv": "În meniu sunt multe feluri de pește."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el mapa",
+    "meaning": "hartă",
+    "example": "El mapa está en el coche. – Harta este în mașină."
+   },
+   {
+    "word": "la tarjeta",
+    "meaning": "card; felicitare",
+    "example": "¿Puedo pagar con tarjeta? – Pot să plătesc cu cardul?"
+   },
+   {
+    "word": "el menú",
+    "meaning": "meniul zilei; meniu",
+    "example": "El menú del día cuesta doce euros. – Meniul zilei costă doisprezece euro."
+   }
+  ],
+  "tip": [
+   "La restaurant gândește-te la meniu, la cutia poștală — la scrisoare, la masa de joc — la cărți.",
+   "Expresia a la carta înseamnă că alegi mâncărurile din meniu, nu iei meniul zilei."
+  ],
+  "important": [
+   "Carta nu te ajută să găsești drumul: harta geografică este el mapa.",
+   "La plată se folosește la tarjeta, nu la carta."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "carta"
+     ],
+     "purple": [
+      "scrisoare",
+      "meniul",
+      "carte de joc"
+     ]
+    },
+    {
+     "blue": [
+      "escribir una carta",
+      "pedir la carta",
+      "jugar a las cartas"
+     ],
+     "purple": [
+      "scrisoare",
+      "meniul",
+      "cărți"
+     ]
+    },
+    {
+     "blue": [
+      "las cartas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "scrisoare"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "meniul"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cartas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cărți"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "scrisoare"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "meniu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el mapa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hartă"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la tarjeta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "card",
+       "felicitare"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el menú"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "meniul zilei",
+       "meniu"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "meniu",
+      "scrisoare",
+      "cărți"
+     ]
+    },
+    {
+     "blue": [
+      "a la carta"
+     ],
+     "purple": [
+      "meniu"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Carta",
+      "el mapa"
+     ]
+    },
+    {
+     "blue": [
+      "la tarjeta",
+      "la carta"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:194",
+  "level": "A2",
+  "es": "el banco",
+  "type": "POLY",
+  "translation": "Bancă (instituție) • Bancă (de șezut) • Banc (de pești)",
+  "forms": [
+   "banco",
+   "bancos"
+  ],
+  "explanation": [
+   "Ideea principală: banco este banca unde se țin banii, dar în parc este banca pe care te așezi.",
+   "În mare, un banco de peces este un banc de pești.",
+   "În spaniolă cuvântul este masculin în toate sensurile: el banco, los bancos."
+  ],
+  "examples": [
+   {
+    "es": "El banco abre a las nueve.",
+    "lv": "Banca se deschide la nouă."
+   },
+   {
+    "es": "Nos sentamos en un banco del parque.",
+    "lv": "Ne-am așezat pe o bancă din parc."
+   },
+   {
+    "es": "Mi hermana trabaja en un banco.",
+    "lv": "Sora mea lucrează la o bancă."
+   },
+   {
+    "es": "Este banco está recién pintado.",
+    "lv": "Banca aceasta este proaspăt vopsită."
+   },
+   {
+    "es": "Los buzos vieron un banco de peces.",
+    "lv": "Scafandrii au văzut un banc de pești."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la silla",
+    "meaning": "scaun",
+    "example": "La silla es muy cómoda. – Scaunul este foarte comod."
+   },
+   {
+    "word": "el cajero",
+    "meaning": "bancomat",
+    "example": "¿Hay un cajero cerca? – E vreun bancomat prin apropiere?"
+   },
+   {
+    "word": "la caja",
+    "meaning": "casă (de marcat); cutie",
+    "example": "Pague en la caja, por favor. – Plătiți la casă, vă rog."
+   }
+  ],
+  "tip": [
+   "Uită-te la verb: sentarse en un banco — a te așeza pe o bancă, sacar dinero del banco — a scoate bani de la bancă.",
+   "Lângă cuvântul peces (pești), banco este întotdeauna un banc."
+  ],
+  "important": [
+   "Propoziția Estoy en el banco poate însemna „sunt la bancă” sau „sunt pe bancă”; situația arată care e sensul.",
+   "Scaunul cu spătar pentru o singură persoană este la silla, nu el banco."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "banco"
+     ],
+     "purple": [
+      "banca"
+     ]
+    },
+    {
+     "blue": [
+      "un banco de peces"
+     ],
+     "purple": [
+      "banc"
+     ]
+    },
+    {
+     "blue": [
+      "el banco",
+      "los bancos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Banca"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bancă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bancă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Banca"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "banc"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la silla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "scaun"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cajero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bancomat"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la caja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "casă",
+       "cutie"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sentarse en un banco",
+      "sacar dinero del banco"
+     ],
+     "purple": [
+      "bancă"
+     ]
+    },
+    {
+     "blue": [
+      "peces",
+      "banco"
+     ],
+     "purple": [
+      "banc"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Estoy en el banco"
+     ],
+     "purple": [
+      "bancă"
+     ]
+    },
+    {
+     "blue": [
+      "la silla",
+      "el banco"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:658",
+  "level": "A1",
+  "es": "el tiempo",
+  "type": "POLY",
+  "translation": "Timp • Vreme • Repriză",
+  "forms": [
+   "tiempo"
+  ],
+  "explanation": [
+   "Ideea principală: tiempo este timpul care trece, dar și vremea de afară.",
+   "Despre vreme se întreabă ¿Qué tiempo hace? Despre durată se întreabă ¿Cuánto tiempo?",
+   "În sport, el primer tiempo este prima repriză, iar el segundo tiempo — a doua repriză."
+  ],
+  "examples": [
+   {
+    "es": "No tengo tiempo hoy.",
+    "lv": "Azi nu am timp."
+   },
+   {
+    "es": "Hoy hace buen tiempo.",
+    "lv": "Azi e vreme frumoasă."
+   },
+   {
+    "es": "El tiempo cambia mucho en abril.",
+    "lv": "În aprilie vremea se schimbă mult."
+   },
+   {
+    "es": "¿Cuánto tiempo necesitas?",
+    "lv": "De cât timp ai nevoie?"
+   },
+   {
+    "es": "Marcaron dos goles en el primer tiempo.",
+    "lv": "Au marcat două goluri în prima repriză."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la hora",
+    "meaning": "oră",
+    "example": "¿Qué hora es? – Cât este ora?"
+   },
+   {
+    "word": "la vez",
+    "meaning": "dată (o dată, de două ori)",
+    "example": "Lo he leído una vez. – Am citit-o o singură dată."
+   },
+   {
+    "word": "el clima",
+    "meaning": "climă",
+    "example": "El clima del sur es seco. – Clima din sud este uscată."
+   }
+  ],
+  "tip": [
+   "Dacă alături este buen sau mal, de obicei e vorba despre vreme: hace mal tiempo — e vreme urâtă. Dar hace mucho tiempo înseamnă „demult”.",
+   "Și în română „vreme” poate avea ambele sensuri: „n-am vreme” și „vreme urâtă”."
+  ],
+  "important": [
+   "Ora nu se întreabă cu tiempo: spune ¿Qué hora es?",
+   "„De trei ori” este tres veces, nu „tres tiempos”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tiempo"
+     ],
+     "purple": [
+      "timpul",
+      "vremea"
+     ]
+    },
+    {
+     "blue": [
+      "¿Qué tiempo hace?",
+      "¿Cuánto tiempo?"
+     ],
+     "purple": [
+      "vreme"
+     ]
+    },
+    {
+     "blue": [
+      "el primer tiempo",
+      "el segundo tiempo"
+     ],
+     "purple": [
+      "repriză"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "timp"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vreme"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vremea"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "timp"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "repriză"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la hora"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "oră"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la vez"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dată"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el clima"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "climă"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "buen",
+      "mal",
+      "hace mal tiempo",
+      "hace mucho tiempo"
+     ],
+     "purple": [
+      "vreme"
+     ]
+    },
+    {
+     "purple": [
+      "vreme"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tiempo",
+      "¿Qué hora es?"
+     ]
+    },
+    {
+     "blue": [
+      "tres veces"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:349",
+  "level": "A1",
+  "es": "la tienda",
+  "type": "POLY",
+  "translation": "Magazin • Cort",
+  "forms": [
+   "tienda",
+   "tiendas"
+  ],
+  "explanation": [
+   "Ideea principală: tienda este de obicei un magazin, dar într-o drumeție este un cort.",
+   "Ca să fie clar, cortul are și un nume complet: la tienda de campaña.",
+   "Tipul de magazin se arată cu de: una tienda de ropa — un magazin de haine."
+  ],
+  "examples": [
+   {
+    "es": "La tienda cierra a las ocho.",
+    "lv": "Magazinul se închide la opt."
+   },
+   {
+    "es": "Dormimos en una tienda de campaña.",
+    "lv": "Am dormit într-un cort."
+   },
+   {
+    "es": "Hay una tienda de zapatos en esta calle.",
+    "lv": "Pe strada aceasta este un magazin de pantofi."
+   },
+   {
+    "es": "La tienda es para tres personas.",
+    "lv": "Cortul este pentru trei persoane."
+   },
+   {
+    "es": "¿Me ayudas a montar la tienda?",
+    "lv": "Mă ajuți să montez cortul?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el supermercado",
+    "meaning": "supermarket",
+    "example": "Compro la leche en el supermercado. – Cumpăr laptele de la supermarket."
+   },
+   {
+    "word": "el mercado",
+    "meaning": "piață",
+    "example": "El mercado abre los sábados. – Piața este deschisă sâmbăta."
+   },
+   {
+    "word": "el centro comercial",
+    "meaning": "centru comercial",
+    "example": "Quedamos en el centro comercial. – Ne întâlnim la centrul comercial."
+   }
+  ],
+  "tip": [
+   "Lângă montar (a monta) și dormir en (a dormi în), tienda este un cort, iar lângă comprar (a cumpăra) și abrir (a deschide) — un magazin.",
+   "Expresia ir de tiendas înseamnă a merge prin magazine."
+  ],
+  "important": [
+   "Un magazin alimentar mare se numește de obicei el supermercado, nu la tienda.",
+   "Cuvântul este feminin în ambele sensuri: una tienda pequeña — un magazin mic sau un cort mic."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tienda"
+     ],
+     "purple": [
+      "magazin",
+      "cort"
+     ]
+    },
+    {
+     "blue": [
+      "la tienda de campaña"
+     ],
+     "purple": [
+      "cortul"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "una tienda de ropa"
+     ],
+     "purple": [
+      "magazin"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Magazinul"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cort"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "magazin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Cortul"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cortul"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el supermercado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "supermarket"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el mercado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "piață"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el centro comercial"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "centru comercial"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "montar",
+      "dormir en",
+      "tienda",
+      "comprar",
+      "abrir"
+     ],
+     "purple": [
+      "cort",
+      "magazin"
+     ]
+    },
+    {
+     "blue": [
+      "ir de tiendas"
+     ],
+     "purple": [
+      "magazine"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el supermercado",
+      "la tienda"
+     ],
+     "purple": [
+      "magazin"
+     ]
+    },
+    {
+     "blue": [
+      "una tienda pequeña"
+     ],
+     "purple": [
+      "magazin",
+      "cort"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1227",
+  "level": "A2",
+  "es": "la cola",
+  "type": "POLY",
+  "translation": "Coadă (de oameni) • Coadă (de animal) • Clei",
+  "forms": [
+   "cola"
+  ],
+  "explanation": [
+   "Ideea principală: cola este coada unui animal și, de asemenea, coada la care așteaptă oamenii.",
+   "A sta la coadă este hacer cola. A te așeza la coadă — ponerse a la cola.",
+   "Cola înseamnă și clei, mai ales pentru lipit lemn și hârtie."
+  ],
+  "examples": [
+   {
+    "es": "Hay mucha cola en la panadería.",
+    "lv": "La brutărie e coadă mare."
+   },
+   {
+    "es": "El gato tiene la cola negra.",
+    "lv": "Pisica are coada neagră."
+   },
+   {
+    "es": "Hicimos cola media hora.",
+    "lv": "Am stat la coadă o jumătate de oră."
+   },
+   {
+    "es": "Pega la madera con cola.",
+    "lv": "Lipește lemnul cu clei."
+   },
+   {
+    "es": "El perro mueve la cola.",
+    "lv": "Câinele dă din coadă."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la fila",
+    "meaning": "rând",
+    "example": "Estamos en la segunda fila. – Suntem în rândul al doilea."
+   },
+   {
+    "word": "el pegamento",
+    "meaning": "lipici",
+    "example": "¿Tienes pegamento? – Ai lipici?"
+   },
+   {
+    "word": "el rabo",
+    "meaning": "coadă",
+    "example": "El perro tiene el rabo corto. – Câinele are coada scurtă."
+   }
+  ],
+  "tip": [
+   "În română „coadă” are aceleași două sensuri, la animale și la oameni, așa că trebuie să reții doar sensul de clei.",
+   "Dacă alături este hacer, e vorba despre coada de oameni, iar dacă alături este un animal — despre coada lui."
+  ],
+  "important": [
+   "Rândul de scaune de la cinema este la fila, nu la cola.",
+   "Băutura se numește la Coca-Cola sau el refresco de cola; este alt cuvânt, scris la fel."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cola"
+     ],
+     "purple": [
+      "coada"
+     ]
+    },
+    {
+     "blue": [
+      "hacer cola",
+      "ponerse a la cola"
+     ],
+     "purple": [
+      "coadă"
+     ]
+    },
+    {
+     "blue": [
+      "Cola"
+     ],
+     "purple": [
+      "clei"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "coadă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "coada"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "coadă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "clei"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "coadă"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la fila"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rând"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pegamento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lipici"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el rabo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "coadă"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "coadă",
+      "clei"
+     ]
+    },
+    {
+     "blue": [
+      "hacer"
+     ],
+     "purple": [
+      "coada"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la fila",
+      "la cola"
+     ]
+    },
+    {
+     "blue": [
+      "la Coca-Cola",
+      "el refresco de cola"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:791",
+  "level": "A2",
+  "es": "la vela",
+  "type": "POLY",
+  "translation": "Lumânare • Velă",
+  "forms": [
+   "vela",
+   "velas"
+  ],
+  "explanation": [
+   "Ideea principală: vela este o lumânare care arde, dar și vela unei corăbii.",
+   "Despre lumânări se vorbește cu encender (a aprinde) și apagar (a stinge). Despre vele — cu barco (vapor) și viento (vânt).",
+   "Navigația cu vele ca sport este la vela, iar barca cu vele — el barco de vela."
+  ],
+  "examples": [
+   {
+    "es": "Enciende una vela, por favor.",
+    "lv": "Aprinde o lumânare, te rog."
+   },
+   {
+    "es": "El barco tiene una vela blanca.",
+    "lv": "Barca are o velă albă."
+   },
+   {
+    "es": "La tarta tiene diez velas.",
+    "lv": "Tortul are zece lumânări."
+   },
+   {
+    "es": "El viento rompió la vela.",
+    "lv": "Vântul a rupt vela."
+   },
+   {
+    "es": "Cenamos a la luz de las velas.",
+    "lv": "Am luat cina la lumina lumânărilor."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la lámpara",
+    "meaning": "lampă",
+    "example": "La lámpara no funciona. – Lampa nu funcționează."
+   },
+   {
+    "word": "la bombilla",
+    "meaning": "bec",
+    "example": "Hay que cambiar la bombilla. – Trebuie schimbat becul."
+   },
+   {
+    "word": "el barco",
+    "meaning": "vapor; barcă",
+    "example": "El barco sale a las diez. – Vaporul pleacă la zece."
+   }
+  ],
+  "tip": [
+   "Pe tort și pe masă este o lumânare, pe corabie — o velă.",
+   "Expresia pasar la noche en vela înseamnă a nu dormi toată noaptea. Pe vremuri oamenii vegheau la lumânare, așa că expresia se reține ușor."
+  ],
+  "important": [
+   "Cuvântul este feminin în ambele sensuri: la vela, las velas.",
+   "Nu confunda vela cu velo: el velo este vălul."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "vela"
+     ],
+     "purple": [
+      "lumânare",
+      "vela"
+     ]
+    },
+    {
+     "blue": [
+      "encender",
+      "apagar",
+      "barco",
+      "viento"
+     ],
+     "purple": [
+      "lumânări",
+      "vele"
+     ]
+    },
+    {
+     "blue": [
+      "la vela",
+      "el barco de vela"
+     ],
+     "purple": [
+      "vele"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lumânare"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "velă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lumânări"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vela"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lumânărilor"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la lámpara"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lampă"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la bombilla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bec"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el barco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vapor",
+       "barcă"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "lumânare",
+      "velă"
+     ]
+    },
+    {
+     "blue": [
+      "pasar la noche en vela"
+     ],
+     "purple": [
+      "lumânare"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la vela",
+      "las velas"
+     ]
+    },
+    {
+     "blue": [
+      "vela",
+      "velo",
+      "el velo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:830",
+  "level": "A2",
+  "es": "la cuenta",
+  "type": "POLY",
+  "translation": "Cont • Notă de plată • Calcul",
+  "forms": [
+   "cuenta",
+   "cuentas"
+  ],
+  "explanation": [
+   "Ideea principală: cuenta este un cont bancar, nota de plată de la restaurant și, de asemenea, un calcul matematic.",
+   "La bancă se spune abrir una cuenta — a deschide un cont. La cafenea se spune pedir la cuenta — a cere nota de plată.",
+   "La plural, hacer cuentas înseamnă a socoti."
+  ],
+  "examples": [
+   {
+    "es": "La cuenta, por favor.",
+    "lv": "Nota de plată, vă rog!"
+   },
+   {
+    "es": "Quiero abrir una cuenta en este banco.",
+    "lv": "Vreau să deschid un cont la această bancă."
+   },
+   {
+    "es": "Esta cuenta está mal: dos y dos son cuatro.",
+    "lv": "Calculul acesta este greșit: doi și cu doi fac patru."
+   },
+   {
+    "es": "¿Quién paga la cuenta?",
+    "lv": "Cine achită nota de plată?"
+   },
+   {
+    "es": "He olvidado la contraseña de mi cuenta.",
+    "lv": "Am uitat parola contului meu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la factura",
+    "meaning": "factură",
+    "example": "La factura de la luz es muy alta. – Factura la curent este foarte mare."
+   },
+   {
+    "word": "el cuento",
+    "meaning": "poveste; povestire",
+    "example": "Léeme un cuento. – Citește-mi o poveste."
+   },
+   {
+    "word": "el recibo",
+    "meaning": "chitanță; bon",
+    "example": "Guarda el recibo. – Păstrează bonul."
+   }
+  ],
+  "tip": [
+   "La restaurant cuenta este nota de plată, la bancă și pe internet — un cont, la matematică — un calcul.",
+   "Expresia darse cuenta de înseamnă a observa sau a-ți da seama: Me di cuenta tarde. — Mi-am dat seama prea târziu."
+  ],
+  "important": [
+   "Factura la curent sau la telefon este de obicei la factura, nu la cuenta.",
+   "Nu confunda la cuenta cu el cuento: o singură literă schimbă sensul din „notă de plată” în „poveste”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cuenta"
+     ],
+     "purple": [
+      "cont",
+      "nota de plată",
+      "calcul"
+     ]
+    },
+    {
+     "blue": [
+      "abrir una cuenta",
+      "pedir la cuenta"
+     ],
+     "purple": [
+      "cont",
+      "nota de plată"
+     ]
+    },
+    {
+     "blue": [
+      "hacer cuentas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nota de plată"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cont"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Calculul"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nota de plată"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "contului"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la factura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "factură"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cuento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "poveste",
+       "povestire"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el recibo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "chitanță",
+       "bon"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cuenta"
+     ],
+     "purple": [
+      "nota de plată",
+      "cont",
+      "calcul"
+     ]
+    },
+    {
+     "blue": [
+      "darse cuenta de",
+      "Me di cuenta tarde."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la factura",
+      "la cuenta"
+     ]
+    },
+    {
+     "blue": [
+      "la cuenta",
+      "el cuento"
+     ],
+     "purple": [
+      "notă de plată"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1363",
+  "level": "A2",
+  "es": "la estación",
+  "type": "POLY",
+  "translation": "Gară, stație • Anotimp",
+  "forms": [
+   "estación",
+   "estaciones"
+  ],
+  "explanation": [
+   "Ideea principală: estación este gara în care oprește trenul, dar și un anotimp.",
+   "Ca să fie clar, se spune la estación de tren — gara și la estación del año — anotimpul.",
+   "La plural accentul grafic dispare: la estación, las estaciones."
+  ],
+  "examples": [
+   {
+    "es": "El tren llega a la estación a las seis.",
+    "lv": "Trenul ajunge în gară la șase."
+   },
+   {
+    "es": "El otoño es mi estación favorita.",
+    "lv": "Toamna este anotimpul meu preferat."
+   },
+   {
+    "es": "¿Dónde está la estación de metro?",
+    "lv": "Unde este stația de metrou?"
+   },
+   {
+    "es": "El año tiene cuatro estaciones.",
+    "lv": "Anul are patru anotimpuri."
+   },
+   {
+    "es": "Te espero delante de la estación.",
+    "lv": "Te aștept în fața gării."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la parada",
+    "meaning": "stație (de autobuz)",
+    "example": "La parada de autobús está allí. – Stația de autobuz este acolo."
+   },
+   {
+    "word": "la temporada",
+    "meaning": "sezon",
+    "example": "La temporada de fútbol empieza en agosto. – Sezonul de fotbal începe în august."
+   },
+   {
+    "word": "el andén",
+    "meaning": "peron",
+    "example": "El tren sale del andén dos. – Trenul pleacă de la peronul doi."
+   }
+  ],
+  "tip": [
+   "Dacă în propoziție apare tren, metro sau autobús, e vorba despre o gară sau o stație, iar dacă apare año, verano sau invierno — despre un anotimp.",
+   "Anotimpurile în spaniolă: la primavera, el verano, el otoño, el invierno."
+  ],
+  "important": [
+   "Stația de autobuz de pe stradă este la parada, iar autogara — la estación de autobuses.",
+   "Sezonul sportiv sau turistic este la temporada, nu la estación."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "estación"
+     ],
+     "purple": [
+      "gara",
+      "anotimp"
+     ]
+    },
+    {
+     "blue": [
+      "la estación de tren",
+      "la estación del año"
+     ],
+     "purple": [
+      "gara",
+      "anotimpul"
+     ]
+    },
+    {
+     "blue": [
+      "la estación",
+      "las estaciones"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gară"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "anotimpul"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stația"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "anotimpuri"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gării"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la parada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stație"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la temporada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sezon"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el andén"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "peron"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tren",
+      "metro",
+      "autobús",
+      "año",
+      "verano",
+      "invierno"
+     ],
+     "purple": [
+      "gară",
+      "stație",
+      "anotimp"
+     ]
+    },
+    {
+     "blue": [
+      "la primavera",
+      "el verano",
+      "el otoño",
+      "el invierno"
+     ],
+     "purple": [
+      "Anotimpurile"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la parada",
+      "la estación de autobuses"
+     ]
+    },
+    {
+     "blue": [
+      "la temporada",
+      "la estación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1224",
+  "level": "A2",
+  "es": "el sueño",
+  "type": "POLY",
+  "translation": "Somn • Vis",
+  "forms": [
+   "sueño",
+   "sueños"
+  ],
+  "explanation": [
+   "Ideea principală: sueño este somnul, dar și visul pe care îl ai noaptea sau pe care vrei să ți-l împlinești în viață.",
+   "Tengo sueño înseamnă „mi-e somn”. He tenido un sueño înseamnă „am avut un vis”.",
+   "Articolul un arată de obicei că e vorba despre un vis: un sueño. Pluralul los sueños înseamnă visele."
+  ],
+  "examples": [
+   {
+    "es": "Tengo mucho sueño.",
+    "lv": "Mi-e foarte somn."
+   },
+   {
+    "es": "Esta noche he tenido un sueño raro.",
+    "lv": "Azi-noapte am avut un vis ciudat."
+   },
+   {
+    "es": "El café me quita el sueño.",
+    "lv": "Cafeaua îmi alungă somnul."
+   },
+   {
+    "es": "Su sueño es vivir en la playa.",
+    "lv": "Visul ei este să locuiască la malul mării."
+   },
+   {
+    "es": "Por fin se cumplieron sus sueños.",
+    "lv": "În sfârșit i s-au împlinit visele."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dormir",
+    "meaning": "a dormi",
+    "example": "Los niños duermen. – Copiii dorm."
+   },
+   {
+    "word": "soñar",
+    "meaning": "a visa",
+    "example": "Sueño con viajar mucho. – Visez să călătoresc mult."
+   },
+   {
+    "word": "cansado",
+    "meaning": "obosit",
+    "example": "Estoy cansado del viaje. – Sunt obosit după călătorie."
+   }
+  ],
+  "tip": [
+   "Lângă tener, fără articol, este somn: tener sueño. Cu un sau mi este de obicei un vis.",
+   "Sueño este și o formă a verbului soñar: yo sueño — eu visez."
+  ],
+  "important": [
+   "„Mi-e somn” este tengo sueño, nu „soy sueño” sau „estoy sueño”.",
+   "A visa la cineva sau la ceva este soñar con: Sueño contigo. — Te visez."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sueño"
+     ],
+     "purple": [
+      "somnul",
+      "visul"
+     ]
+    },
+    {
+     "blue": [
+      "Tengo sueño",
+      "He tenido un sueño"
+     ],
+     "purple": [
+      "somn",
+      "vis"
+     ]
+    },
+    {
+     "blue": [
+      "un",
+      "un sueño",
+      "los sueños"
+     ],
+     "purple": [
+      "vis",
+      "visele"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "somn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "somnul"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Visul"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueños"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "visele"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dormir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a dormi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "soñar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a visa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cansado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "obosit"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tener",
+      "tener sueño",
+      "un",
+      "mi"
+     ],
+     "purple": [
+      "somn",
+      "vis"
+     ]
+    },
+    {
+     "blue": [
+      "Sueño",
+      "soñar",
+      "yo sueño"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tengo sueño"
+     ],
+     "purple": [
+      "somn"
+     ]
+    },
+    {
+     "blue": [
+      "soñar con",
+      "Sueño contigo."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1456",
+  "level": "A2",
+  "es": "llevar",
+  "type": "POLY",
+  "translation": "A duce (un obiect) • A duce (pe cineva) • A purta • A fi (de un timp)",
+  "forms": [
+   "llevar",
+   "llevo",
+   "lleva",
+   "llevas"
+  ],
+  "explanation": [
+   "Ideea principală: llevar înseamnă a duce ceva sau pe cineva în alt loc și, de asemenea, a purta haine.",
+   "Împreună cu o durată, llevar arată de cât timp continuă ceva: Llevo una hora aquí. — Sunt aici de o oră.",
+   "Formele de prezent sunt regulate: llevo, llevas, lleva."
+  ],
+  "examples": [
+   {
+    "es": "El camarero lleva los platos a la mesa.",
+    "lv": "Chelnerul duce farfuriile la masă."
+   },
+   {
+    "es": "¿Me llevas a la estación?",
+    "lv": "Mă duci la gară?"
+   },
+   {
+    "es": "Hoy llevo una camisa azul.",
+    "lv": "Azi port o cămașă albastră."
+   },
+   {
+    "es": "Mi abuelo lleva gafas.",
+    "lv": "Bunicul meu poartă ochelari."
+   },
+   {
+    "es": "Llevo dos años en España.",
+    "lv": "Sunt în Spania de doi ani."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "traer",
+    "meaning": "a aduce (încoace)",
+    "example": "¿Me traes un vaso de agua? – Îmi aduci un pahar cu apă?"
+   },
+   {
+    "word": "ponerse",
+    "meaning": "a-și pune, a îmbrăca",
+    "example": "Me pongo el abrigo. – Îmi pun paltonul."
+   },
+   {
+    "word": "coger",
+    "meaning": "a lua",
+    "example": "Coge las llaves. – Ia cheile."
+   }
+  ],
+  "tip": [
+   "Llevar merge în direcția „într-acolo”, traer — în direcția „încoace”.",
+   "Dacă după llevar urmează haine sau ochelari, înseamnă de obicei a purta, iar dacă urmează o durată (una hora, dos años) — ceva continuă de atâta timp."
+  ],
+  "important": [
+   "Llevar descrie ce porți deja. În momentul în care te îmbraci se spune ponerse: Me pongo el abrigo.",
+   "„Sunt aici de un an” se spune de obicei Llevo un año aquí, nu „Estoy un año aquí”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "llevar"
+     ],
+     "purple": [
+      "a duce",
+      "a purta"
+     ]
+    },
+    {
+     "blue": [
+      "llevar",
+      "Llevo una hora aquí."
+     ],
+     "purple": [
+      "Sunt",
+      "de"
+     ]
+    },
+    {
+     "blue": [
+      "llevo",
+      "llevas",
+      "lleva"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "lleva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "duce"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llevas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "duci"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llevo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "port"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lleva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "poartă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Llevo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sunt",
+       "de"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "traer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a aduce"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ponerse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a-și pune",
+       "a îmbrăca"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "coger"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a lua"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Llevar",
+      "traer"
+     ]
+    },
+    {
+     "blue": [
+      "llevar",
+      "una hora",
+      "dos años"
+     ],
+     "purple": [
+      "a purta",
+      "de"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Llevar",
+      "ponerse",
+      "Me pongo el abrigo."
+     ]
+    },
+    {
+     "blue": [
+      "Llevo un año aquí"
+     ],
+     "purple": [
+      "Sunt",
+      "de"
+     ]
+    }
+   ]
+  }
+ }
+]

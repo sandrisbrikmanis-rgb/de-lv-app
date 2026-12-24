@@ -931,7 +931,7 @@
    "pasamos"
   ],
   "explanation": [
-   "Põhiidee: pasar tähendab „juhtuma“: ¿Qué pasa? – Mis juhtub?",
+   "Põhiidee: pasar tähendab „juhtuma“: ¿Qué pasa? – Mis juhtus?",
    "Koos ajaga tähendab see „veetma“: pasar el verano en el campo. Kui järgneb por ja koht, tähendab see „mööduma“ või „läbi sõitma“.",
    "Lauas tähendab ¿Me pasas…? „kas sa ulataksid mulle…?“"
   ],
@@ -991,7 +991,7 @@
      ],
      "purple": [
       "juhtuma",
-      "juhtub"
+      "juhtus"
      ]
     },
     {
@@ -5317,7 +5317,7 @@
    "cita"
   ],
   "explanation": [
-   "Põhiidee: cita on kokkulepitud kohtumine: sõbra, arsti või armsama inimesega.",
+   "Põhiidee: cita on kokkulepitud kohtumine: sõbra, arsti või armsamaga.",
    "Tekstis või kõnes on una cita tsitaat: una cita de Cervantes.",
    "Arsti puhul on cita vastuvõtuaeg. Pedir cita tähendab aja kinnipanemist."
   ],
@@ -10168,7 +10168,7 @@
   "explanation": [
    "Põhiidee: pangas on el extracto konto väljavõte, ja ka katkend pikemast tekstist on väljavõte.",
    "Raamatu või aruande puhul võib extracto olla lühike kokkuvõte.",
-   "Köögis ja meditsiinis on extracto ekstrakt: extracto de vainilla – vanilli ekstrakt."
+   "Köögis ja meditsiinis on extracto ekstrakt: extracto de vainilla – vanilliekstrakt."
   ],
   "examples": [
    {
@@ -10177,7 +10177,7 @@
    },
    {
     "es": "Añade un poco de extracto de vainilla.",
-    "lv": "Lisa natuke vanilli ekstrakti."
+    "lv": "Lisa natuke vanilliekstrakti."
    },
    {
     "es": "La alumna escribió un extracto de la novela en una página.",
@@ -10189,7 +10189,7 @@
    },
    {
     "es": "Esta crema lleva extracto de limón.",
-    "lv": "Selles kreemis on sidruni ekstrakti."
+    "lv": "Selles kreemis on sidruniekstrakti."
    }
   ],
   "comparison": [
@@ -10241,7 +10241,8 @@
       "extracto de vainilla"
      ],
      "purple": [
-      "ekstrakt"
+      "ekstrakt",
+      "vanilliekstrakt"
      ]
     }
    ],
@@ -10266,7 +10267,7 @@
      },
      "lv": {
       "purple": [
-       "ekstrakti"
+       "vanilliekstrakti"
       ]
      }
     },
@@ -10302,7 +10303,7 @@
      },
      "lv": {
       "purple": [
-       "ekstrakti"
+       "sidruniekstrakti"
       ]
      }
     }
