@@ -1,0 +1,347 @@
+{
+ "id": "pageAdjectivePlace",
+ "title": "Būdvardžio forma ir vieta",
+ "subtitle": "un buen libro, un viejo amigo",
+ "intro": "Ispaniškai būdvardis paprastai eina po daiktavardžio. Kai kurie žodžiai prieš daiktavardį sutrumpėja, o kai kurių reikšmė priklauso nuo vietos.",
+ "sections": [
+  {
+   "title": "Trumpa apžvalga",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo un coche rojo.",
+       "Aš turiu raudoną automobilį."
+      ],
+      [
+       "Pablo es un buen amigo.",
+       "Pablas yra geras draugas."
+      ],
+      [
+       "Pablo es un viejo amigo.",
+       "Pablas yra senas draugas. (draugystė ilga)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguno, alguna",
+       "kuris nors, kuri nors; koks nors, kokia nors"
+      ],
+      [
+       "cualquiera",
+       "bet kuris, bet kuri"
+      ],
+      [
+       "nuevo, nueva",
+       "naujas, nauja"
+      ],
+      [
+       "viejo, vieja",
+       "senas, sena"
+      ],
+      [
+       "solo, sola",
+       "vienas, viena (be kitų)"
+      ],
+      [
+       "comprar",
+       "pirkti"
+      ],
+      [
+       "pobre",
+       "neturtingas; vargšas"
+      ],
+      [
+       "el dinero",
+       "pinigai"
+      ],
+      [
+       "el pintor",
+       "dailininkas"
+      ],
+      [
+       "la camisa",
+       "marškiniai"
+      ],
+      [
+       "la idea",
+       "mintis, idėja"
+      ],
+      [
+       "el mes",
+       "mėnuo"
+      ],
+      [
+       "enero",
+       "sausis"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Trumpoji forma: *buen*, *algún*, *gran*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Šie žodžiai netenka *-o* prieš pat vyriškosios giminės vienaskaitos daiktavardį. *ningún*, *primer* ir *tercer* jau žinai."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*bueno → un buen día*",
+       "gera diena",
+       "bet *una buena idea*"
+      ],
+      [
+       "*malo → un mal día*",
+       "bloga diena",
+       "bet *una mala idea*"
+      ],
+      [
+       "*alguno → algún libro*",
+       "kokia nors knyga",
+       "bet *alguna casa*"
+      ],
+      [
+       "*ninguno → ningún libro*",
+       "nė viena knyga",
+       "bet *ninguna casa*"
+      ],
+      [
+       "*primero → el primer día*",
+       "pirmoji diena",
+       "bet *la primera casa*"
+      ],
+      [
+       "*tercero → el tercer día*",
+       "trečioji diena",
+       "bet *la tercera casa*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Du žodžiai sutrumpėja prieš abiejų giminių vienaskaitos daiktavardžius:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*grande → un gran pintor, una gran idea*",
+       "didis dailininkas, puiki mintis"
+      ],
+      [
+       "*cualquiera → cualquier día, cualquier casa*",
+       "bet kuri diena, bet kuris namas"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy es un mal día.",
+       "Šiandien bloga diena."
+      ],
+      [
+       "¿Hay algún libro en la mesa?",
+       "Ar ant stalo yra kokia nors knyga?"
+      ],
+      [
+       "Enero es el primer mes del año.",
+       "Sausis yra pirmas metų mėnuo."
+      ],
+      [
+       "Puedes venir cualquier día.",
+       "Tu gali ateiti bet kurią dieną."
+      ],
+      [
+       "¿Qué lápiz quieres? — Cualquiera.",
+       "Kurio pieštuko tu nori? — Bet kurio."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Paskutiniame atsakyme daiktavardžio nėra, todėl vartojama nesutrumpinta forma *cualquiera*. Daugiskaitoje forma irgi netrumpinama: *buenos amigos*, *grandes ideas*."
+    }
+   ]
+  },
+  {
+   "title": "Įprasta vieta — po daiktavardžio",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po daiktavardžio paprastai rašomi būdvardžiai, kurie nurodo spalvą, formą arba dydį. *bueno* ir *malo* dažnai eina ir prieš jį."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis compra una camisa blanca.",
+       "Luisas perka baltus marškinius."
+      ],
+      [
+       "María tiene una mochila pequeña.",
+       "Marija turi mažą kuprinę."
+      ],
+      [
+       "Es una buena idea.",
+       "Tai gera mintis."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vieta gali keisti reikšmę",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*un viejo amigo*",
+       "senas draugas",
+       "draugystė ilga"
+      ],
+      [
+       "*un amigo viejo*",
+       "senas (pagyvenęs) draugas",
+       "jam daug metų"
+      ],
+      [
+       "*un pobre hombre*",
+       "vargšas žmogus",
+       "jo gaila"
+      ],
+      [
+       "*un hombre pobre*",
+       "neturtingas žmogus",
+       "jis neturi pinigų"
+      ],
+      [
+       "*un gran hombre*",
+       "didis žmogus",
+       "dėl savo darbų"
+      ],
+      [
+       "*un hombre grande*",
+       "stambus vyras",
+       "pagal dydį"
+      ],
+      [
+       "*mi nuevo coche*",
+       "mano naujasis automobilis",
+       "kitas nei anksčiau, gali būti naudotas"
+      ],
+      [
+       "*un coche nuevo*",
+       "naujas automobilis",
+       "paprastai: visai naujas, nenaudotas"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana es una vieja amiga de mi madre.",
+       "Ana yra sena mano motinos draugė. (draugystė ilga)"
+      ],
+      [
+       "El abuelo tiene un amigo muy viejo.",
+       "Senelis turi labai seną draugą. (draugui daug metų)"
+      ],
+      [
+       "El pobre hombre está enfermo.",
+       "Vargšas žmogus serga. (jo gaila)"
+      ],
+      [
+       "Es un hombre pobre, no tiene dinero.",
+       "Jis yra neturtingas žmogus, jis neturi pinigų."
+      ],
+      [
+       "Goya es un gran pintor.",
+       "Goja yra didis dailininkas."
+      ],
+      [
+       "Mario es un hombre grande.",
+       "Marijus yra stambus vyras."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tai nėra griežta taisyklė: kartais reikšmę parodo tik likusi sakinio dalis. Pavyzdžiui, *una gran ciudad* gali būti ir puikus, ir didelis miestas."
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lietuviškai sakome „raudona gėlė“, o ispaniškai — *una flor roja*, ne *una roja flor*."
+    },
+    {
+     "t": "text",
+     "s": "Trumpoji forma vartojama tik prieš daiktavardį: *un buen libro*, bet *El libro es bueno.* — Knyga yra gera."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Aš turiu juodą šunį.",
+       "Tengo un perro negro."
+      ],
+      [
+       "Šiandien gera diena. (būdvardis prieš daiktavardį)",
+       "Hoy es un buen día."
+      ],
+      [
+       "Ar tu turi kokį nors pieštuką? (su trumpąja *alguno* forma)",
+       "¿Tienes algún lápiz?"
+      ],
+      [
+       "Tu gali paimti bet kurią knygą. (su *coger*)",
+       "Puedes coger cualquier libro."
+      ],
+      [
+       "Šiandien yra trečioji diena.",
+       "Hoy es el tercer día."
+      ],
+      [
+       "Luisas ir Pablas yra seni draugai. (draugystė ilga)",
+       "Luis y Pablo son viejos amigos."
+      ],
+      [
+       "Madridas yra didelis miestas. (būdvardis po daiktavardžio)",
+       "Madrid es una ciudad grande."
+      ],
+      [
+       "Vargšė moteris yra viena. (jos gaila)",
+       "La pobre mujer está sola."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 20 pamokos"
+}

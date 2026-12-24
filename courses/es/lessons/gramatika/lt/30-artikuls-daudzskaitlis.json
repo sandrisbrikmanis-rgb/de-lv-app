@@ -1,0 +1,409 @@
+{
+ "id": "pageArticlePlural",
+ "title": "Artikelis ir daugiskaita",
+ "subtitle": "el lunes, en casa, las gafas",
+ "intro": "Artikelio pagrindus jau žinai. Čia rasi atvejus, kai artikelis keičia reikšmę arba jo nereikia, ir žodžius, kurių daugiskaita neįprasta.",
+ "sections": [
+  {
+   "title": "Trumpa apžvalga",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lunes tengo un examen.",
+       "Pirmadienį aš turiu egzaminą."
+      ],
+      [
+       "Los lunes trabajo en casa.",
+       "Pirmadieniais aš dirbu namuose."
+      ],
+      [
+       "Tenemos dos paraguas.",
+       "Mes turime du skėčius."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el lunes",
+       "pirmadienis, pirmadienį"
+      ],
+      [
+       "el martes",
+       "antradienis, antradienį"
+      ],
+      [
+       "el viernes",
+       "penktadienis, penktadienį"
+      ],
+      [
+       "el sábado",
+       "šeštadienis, šeštadienį"
+      ],
+      [
+       "el domingo",
+       "sekmadienis, sekmadienį"
+      ],
+      [
+       "el fin de semana",
+       "savaitgalis"
+      ],
+      [
+       "el paraguas",
+       "skėtis"
+      ],
+      [
+       "el cumpleaños",
+       "gimtadienis"
+      ],
+      [
+       "las gafas",
+       "akiniai"
+      ],
+      [
+       "los pantalones",
+       "kelnės"
+      ],
+      [
+       "las tijeras",
+       "žirklės"
+      ],
+      [
+       "los deberes",
+       "namų darbai"
+      ],
+      [
+       "las vacaciones",
+       "atostogos"
+      ],
+      [
+       "la gente",
+       "žmonės"
+      ],
+      [
+       "el autobús",
+       "autobusas"
+      ],
+      [
+       "necesitar",
+       "reikėti (ko nors)"
+      ],
+      [
+       "esperar",
+       "laukti"
+      ],
+      [
+       "los abuelos",
+       "seneliai (senelis ir senelė)"
+      ],
+      [
+       "mi, mis",
+       "mano"
+      ],
+      [
+       "nuevo, nueva",
+       "naujas, nauja"
+      ],
+      [
+       "caro, cara",
+       "brangus, brangi"
+      ],
+      [
+       "el miércoles",
+       "trečiadienis, trečiadienį"
+      ],
+      [
+       "el jueves",
+       "ketvirtadienis, ketvirtadienį"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*el lunes* ir *los lunes*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lunes*",
+       "pirmadienį",
+       "vienas konkretus pirmadienis"
+      ],
+      [
+       "*los lunes*",
+       "pirmadieniais",
+       "kiekvieną pirmadienį"
+      ],
+      [
+       "*el sábado — los sábados*",
+       "šeštadienį — šeštadieniais"
+      ],
+      [
+       "*el fin de semana — los fines de semana*",
+       "savaitgalį — savaitgaliais"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El domingo vamos al lago.",
+       "Sekmadienį mes einame prie ežero."
+      ],
+      [
+       "Los domingos comemos con los abuelos.",
+       "Sekmadieniais mes valgome kartu su seneliais."
+      ],
+      [
+       "Hoy es martes.",
+       "Šiandien antradienis."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Prielinksnis *en* čia nerašomas. Kai pasakoma, kokia šiandien diena, artikelio nėra: *Hoy es martes.*"
+    }
+   ]
+  },
+  {
+   "title": "Kada artikelio nėra",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kai *casa* reiškia namus, kuriuose gyvenama, po *en*, *a* ir *de* artikelis paprastai nerašomas: *en casa* — namuose, *a casa* — namo, *de casa* — iš namų."
+    },
+    {
+     "t": "text",
+     "s": "Profesija po *ser* paprastai sakoma be artikelio. Jei pasakoma ir koks tas žmogus yra, vartojamas *un* arba *una*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños están en casa.",
+       "Vaikai yra namuose."
+      ],
+      [
+       "Soy profesor.",
+       "Aš esu mokytojas. (moteris sako *profesora*)"
+      ],
+      [
+       "Mi hermana es médica.",
+       "Mano sesuo yra gydytoja."
+      ],
+      [
+       "Luis es un profesor muy bueno.",
+       "Luisas yra labai geras mokytojas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kada artikelio reikia: kalbama apie ką nors apskritai",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kai kalbama apie ką nors apskritai — apie visą kavą, visus šunis, — vartojami *el, la, los, las*. Taip yra ir po *me gusta*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me gusta el café.",
+       "Man patinka kava."
+      ],
+      [
+       "El café es caro.",
+       "Kava yra brangi."
+      ],
+      [
+       "A los gatos les gusta la leche.",
+       "Katėms patinka pienas."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jei turimas galvoje neapibrėžtas kiekis, artikelio paprastai nėra: *Bebo café.* — Aš geriu kavą."
+    }
+   ]
+  },
+  {
+   "title": "Daugiskaitoje nesikeičia",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei žodis baigiasi *-s* ir paskutinis skiemuo nekirčiuotas, vienaskaita ir daugiskaita paprastai yra vienodos. Skaičių rodo artikelis."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el paraguas — los paraguas*",
+       "skėtis — skėčiai"
+      ],
+      [
+       "*el cumpleaños — los cumpleaños*",
+       "gimtadienis — gimtadieniai"
+      ],
+      [
+       "*el viernes — los viernes*",
+       "penktadienis — penktadieniai"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Taip pat yra su *lunes, martes, miércoles* ir *jueves*. Bet: *el sábado — los sábados*, *el domingo — los domingos*."
+    },
+    {
+     "t": "text",
+     "s": "Jei paskutinis skiemuo kirčiuotas, pridedama *-es*: *el autobús — los autobuses*, *el mes — los meses* (mėnuo — mėnesiai)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El paraguas es negro.",
+       "Skėtis yra juodas."
+      ],
+      [
+       "Los paraguas están en el armario.",
+       "Skėčiai yra spintoje."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Paprastai daugiskaita",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*las gafas*",
+       "akiniai"
+      ],
+      [
+       "*los pantalones*",
+       "kelnės",
+       "išgirsi ir *el pantalón*"
+      ],
+      [
+       "*las tijeras*",
+       "žirklės"
+      ],
+      [
+       "*los deberes*",
+       "namų darbai"
+      ],
+      [
+       "*las vacaciones*",
+       "atostogos"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito unas tijeras.",
+       "Man reikia žirklių."
+      ],
+      [
+       "Estos pantalones son nuevos.",
+       "Šios kelnės yra naujos."
+      ],
+      [
+       "Hoy no tengo deberes.",
+       "Šiandien aš neturiu namų darbų."
+      ],
+      [
+       "Las vacaciones son en verano.",
+       "Atostogos yra vasarą."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vieneri akiniai yra *unas gafas*, o dveji akiniai paprastai yra *dos pares de gafas* (dvi poros)."
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "*la gente* reiškia „žmonės“, bet ispaniškai tai vienaskaita. Veiksmažodis irgi yra vienaskaitos."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La gente canta en la calle.",
+       "Žmonės dainuoja gatvėje."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Antradienį aš einu pas gydytoją.",
+       "El martes voy al médico."
+      ],
+      [
+       "Šeštadieniais mes einame į mišką.",
+       "Los sábados vamos al bosque."
+      ],
+      [
+       "Šiandien penktadienis.",
+       "Hoy es viernes."
+      ],
+      [
+       "Mano senelis yra sodininkas.",
+       "Mi abuelo es jardinero."
+      ],
+      [
+       "Man patinka pienas.",
+       "Me gusta la leche."
+      ],
+      [
+       "Kur yra mano akiniai?",
+       "¿Dónde están mis gafas?"
+      ],
+      [
+       "Šie skėčiai yra nauji.",
+       "Estos paraguas son nuevos."
+      ],
+      [
+       "Žmonės laukia autobuso. (su *la gente*)",
+       "La gente espera el autobús."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 20 pamokos"
+}

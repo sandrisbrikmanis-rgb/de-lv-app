@@ -1,0 +1,586 @@
+{
+ "id": "pageSpelling",
+ "title": "Raidžių kaita ir kirčio ženklas",
+ "subtitle": "busqué, cojo, lápices, envío",
+ "intro": "Kai kuriose formose raidė keičiasi, kad garsas liktų toks pat. O mažas kirčio ženklas gali pakeisti žodžio reikšmę.",
+ "sections": [
+  {
+   "title": "Garsas lieka, raidė keičiasi",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer busqué la llave.",
+       "Vakar aš ieškojau rakto. (*buscar*)"
+      ],
+      [
+       "Cojo una manzana de la cesta.",
+       "Aš imu obuolį iš pintinės. (*coger*)"
+      ],
+      [
+       "Los lápices son rojos.",
+       "Pieštukai yra raudoni. (*el lápiz*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Raidės *c* ir *g* prieš *e* ir *i* tariamos kitaip nei prieš *a*, *o* ir *u*. Todėl, keičiantis galūnei, kartais reikia keisti ir raidę prieš ją. Raidė *z* prieš *e* ir *i* paprastai nerašoma, vietoj jos rašoma *c*."
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "buscar",
+       "ieškoti"
+      ],
+      [
+       "llegar",
+       "ateiti, atvykti"
+      ],
+      [
+       "empezar",
+       "pradėti"
+      ],
+      [
+       "pagar",
+       "mokėti, sumokėti (pinigus)"
+      ],
+      [
+       "sacar",
+       "išimti, ištraukti"
+      ],
+      [
+       "recoger",
+       "surinkti, nurinkti"
+      ],
+      [
+       "proteger",
+       "saugoti"
+      ],
+      [
+       "seguir",
+       "sekti"
+      ],
+      [
+       "enviar",
+       "siųsti, išsiųsti"
+      ],
+      [
+       "continuar",
+       "tęsti, tęstis"
+      ],
+      [
+       "esquiar",
+       "slidinėti"
+      ],
+      [
+       "el pez",
+       "žuvis"
+      ],
+      [
+       "la vez",
+       "kartas"
+      ],
+      [
+       "el examen",
+       "egzaminas"
+      ],
+      [
+       "el joven",
+       "jaunuolis"
+      ],
+      [
+       "el regalo",
+       "dovana"
+      ],
+      [
+       "el camino",
+       "kelias"
+      ],
+      [
+       "el té",
+       "arbata"
+      ],
+      [
+       "la tienda",
+       "parduotuvė"
+      ],
+      [
+       "tarde",
+       "vėlu, vėlai"
+      ],
+      [
+       "ayer",
+       "vakar"
+      ],
+      [
+       "siempre",
+       "visada"
+      ],
+      [
+       "nuevo, nueva",
+       "naujas, nauja"
+      ],
+      [
+       "llorar",
+       "verkti"
+      ],
+      [
+       "el sábado",
+       "šeštadienis, šeštadienį"
+      ],
+      [
+       "las fotos",
+       "nuotraukos"
+      ],
+      [
+       "tocar",
+       "liesti, prisiliesti"
+      ],
+      [
+       "cambiar",
+       "keisti"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prieš *e*: *busqué*, *llegué*, *empecé*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Būtojo laiko formoje *canté* veiksmažodžių, kurie baigiasi *-ar*, asmens *yo* galūnė yra *-é*. Jei prieš ją yra *c*, *g* arba *z*, raidė keičiasi:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "c → qu",
+       "*buscar → busqué*, *sacar → saqué*, *tocar → toqué*"
+      ],
+      [
+       "g → gu",
+       "*llegar → llegué*, *jugar → jugué*, *pagar → pagué*"
+      ],
+      [
+       "z → c",
+       "*empezar → empecé*, *cruzar → crucé*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kitų asmenų galūnė neprasideda *e*, todėl raidė lieka:"
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*buscar*",
+      "*llegar*",
+      "*empezar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "busqué",
+       "llegué",
+       "empecé"
+      ],
+      [
+       "tú",
+       "buscaste",
+       "llegaste",
+       "empezaste"
+      ],
+      [
+       "él / ella",
+       "buscó",
+       "llegó",
+       "empezó"
+      ],
+      [
+       "nosotros",
+       "buscamos",
+       "llegamos",
+       "empezamos"
+      ],
+      [
+       "vosotros",
+       "buscasteis",
+       "llegasteis",
+       "empezasteis"
+      ],
+      [
+       "ellos / ellas",
+       "buscaron",
+       "llegaron",
+       "empezaron"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer llegué tarde a la escuela.",
+       "Vakar aš per vėlai atėjau į mokyklą."
+      ],
+      [
+       "El lunes empecé un libro nuevo.",
+       "Pirmadienį aš pradėjau naują knygą."
+      ],
+      [
+       "El sábado jugué con mi hermano.",
+       "Šeštadienį aš žaidžiau su savo broliu."
+      ],
+      [
+       "Pagué el pan y salí de la tienda.",
+       "Aš sumokėjau už duoną ir išėjau iš parduotuvės."
+      ],
+      [
+       "Saqué las llaves de la mochila.",
+       "Aš išėmiau raktus iš kuprinės."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Taip pat raidė keičiasi ir kitose formose, kurių galūnė prasideda *e*, pavyzdžiui, liepiant: *¡Busque usted!* — Ieškokite! *¡No toques!* — Neliesk!"
+    }
+   ]
+  },
+  {
+   "title": "Prieš *o* ir *a*: *cojo*, *sigo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Čia yra atvirkščiai: bendraties galūnė prasideda *e* arba *i* (*-er*, *-ir*), o formos *yo* galūnė yra *-o*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "g → j",
+       "*coger → cojo*, *recoger → recojo*, *proteger → protejo*"
+      ],
+      [
+       "gu → g",
+       "*seguir → sigo*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kitose esamojo laiko formose raidė lieka tokia kaip bendratyje: *coges, coge*; *sigues, sigue*. Prieš *a* ji keičiasi taip pat: *¡No cojas el cuchillo!* — Neimk peilio!"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Recojo los platos de la mesa.",
+       "Aš nurenku lėkštes nuo stalo."
+      ],
+      [
+       "Sigo al perro.",
+       "Aš seku šunį."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Daugiskaitoje: *lápices*, *jóvenes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Žodžių, kurie baigiasi *-z*, daugiskaitos galūnė yra *-ces*. Tai tinka ir būdvardžiams."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lápiz → los lápices*",
+       "pieštukas → pieštukai"
+      ],
+      [
+       "*la vez → las veces*",
+       "kartas → kartai"
+      ],
+      [
+       "*el pez → los peces*",
+       "žuvis → žuvys"
+      ],
+      [
+       "*feliz → felices*",
+       "laimingas → laimingi"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Daugiskaitoje paprastai kirčiuojamas tas pats balsis. Todėl ženklas gali dingti arba atsirasti:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la canción → las canciones*",
+       "daina → dainos",
+       "ženklas dingsta"
+      ],
+      [
+       "*el joven → los jóvenes*",
+       "jaunuolis → jaunuoliai",
+       "ženklas atsiranda"
+      ],
+      [
+       "*el examen → los exámenes*",
+       "egzaminas → egzaminai",
+       "ženklas atsiranda"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En el lago hay muchos peces.",
+       "Ežere yra daug žuvų."
+      ],
+      [
+       "Voy al médico dos veces al año.",
+       "Aš einu pas gydytoją du kartus per metus."
+      ],
+      [
+       "Los jóvenes tienen dos exámenes.",
+       "Jaunuoliai turi du egzaminus."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*envío*, *continúo* — ženklas virš *í* ir *ú*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kai kurių veiksmažodžių su *-iar* ir *-uar* esamajame laike kirčiuojama *i* arba *u*, ir ten rašomas ženklas. Formose *nosotros* ir *vosotros* kirčiuojama galūnė, todėl virš *i* ir *u* ženklo nėra."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*enviar*",
+      "*continuar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "envío",
+       "continúo"
+      ],
+      [
+       "tú",
+       "envías",
+       "continúas"
+      ],
+      [
+       "él / ella",
+       "envía",
+       "continúa"
+      ],
+      [
+       "nosotros",
+       "enviamos",
+       "continuamos"
+      ],
+      [
+       "vosotros",
+       "enviáis",
+       "continuáis"
+      ],
+      [
+       "ellos / ellas",
+       "envían",
+       "continúan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy te envío las fotos.",
+       "Šiandien aš tau siunčiu nuotraukas."
+      ],
+      [
+       "El camino continúa en el bosque.",
+       "Kelias tęsiasi miške."
+      ],
+      [
+       "Mi padre esquía muy bien.",
+       "Mano tėvas labai gerai slidinėja."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Taip yra ne su visais tokiais žodžiais. Žodžiuose *estudiar*, *limpiar* ir *cambiar* virš *i* ženklo nėra: *estudio*, *limpio*, *cambio*."
+    }
+   ]
+  },
+  {
+   "title": "Ženklas keičia reikšmę",
+   "b": [
+    {
+     "t": "text",
+     "s": "Šie žodžiai skamba vienodai arba beveik vienodai, bet reiškia skirtingus dalykus."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por qué — porque*",
+       "kodėl — nes, todėl kad"
+      ],
+      [
+       "*qué — que*",
+       "kas, ką, koks — kad, kuris"
+      ],
+      [
+       "*cuándo — cuando*",
+       "kada? — kai"
+      ],
+      [
+       "*sí — si*",
+       "taip — jei, ar"
+      ],
+      [
+       "*él — el*",
+       "jis — artikelis"
+      ],
+      [
+       "*tú — tu*",
+       "tu — tavo"
+      ],
+      [
+       "*mí — mi*",
+       "man, mane (po prielinksnio) — mano"
+      ],
+      [
+       "*té — te*",
+       "arbata — tau, tave"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué no comes? — Porque no tengo hambre.",
+       "Kodėl tu nevalgai? — Nes nesu alkanas."
+      ],
+      [
+       "Sí, voy si tú vas.",
+       "Taip, aš einu, jei tu eini."
+      ],
+      [
+       "El libro es de él.",
+       "Knyga yra jo."
+      ],
+      [
+       "Este té es para mí.",
+       "Ši arbata skirta man."
+      ],
+      [
+       "No sé cuándo viene Ana.",
+       "Aš nežinau, kada ateis Ana."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Paskutiniame sakinyje klaustuko nėra, bet klausimas lieka („kada?“), todėl rašoma *cuándo*. Taip pat: *No sé qué hacer.* — Aš nežinau, ką daryti. Taip yra ir su *dónde*, *cómo* bei *quién*."
+    },
+    {
+     "t": "text",
+     "s": "Žodžiui *solo* (tik; vienas) ženklo šiais laikais nereikia. Kai kuriuose tekstuose dar pamatysi *sólo* — „tik“."
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ženklas rodo ir asmenį bei laiką:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*envío — envió*",
+       "aš siunčiu — jis išsiuntė"
+      ],
+      [
+       "*busque — busqué*",
+       "ieškokite! (mandagiai) — aš ieškojau"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vakar aš ieškojau sąsiuvinio.",
+       "Ayer busqué el cuaderno."
+      ],
+      [
+       "Vakar aš pradėjau dirbti.",
+       "Ayer empecé a trabajar."
+      ],
+      [
+       "Aš visada pasiimu kepurę. (su *coger*)",
+       "Siempre cojo el gorro."
+      ],
+      [
+       "Žuvys yra vandenyje.",
+       "Los peces están en el agua."
+      ],
+      [
+       "Aš siunčiu senelei dovaną. (su *enviar*)",
+       "Le envío un regalo a la abuela."
+      ],
+      [
+       "Mokiniai yra laimingi. (su *ser*)",
+       "Los alumnos son felices."
+      ],
+      [
+       "Kodėl tu verki?",
+       "¿Por qué lloras?"
+      ],
+      [
+       "Aš nežinau, kur yra raktas.",
+       "No sé dónde está la llave."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po puslapio „Būtasis laikas“"
+}

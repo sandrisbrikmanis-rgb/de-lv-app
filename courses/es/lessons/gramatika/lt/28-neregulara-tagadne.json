@@ -1,0 +1,588 @@
+{
+ "id": "pageIrregularPresent",
+ "title": "Aš žinau, girdžiu, matau: netaisyklingas esamasis laikas",
+ "subtitle": "sé, oigo, veo, traigo, conduzco",
+ "intro": "Kai kurie dažnai vartojami veiksmažodžiai esamajame laike turi neįprastų formų. Dažniausiai neįprasta tik forma *yo* — „aš“.",
+ "sections": [
+  {
+   "title": "Trumpa apžvalga",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé.",
+       "Aš nežinau."
+      ],
+      [
+       "No oigo nada.",
+       "Aš nieko negirdžiu."
+      ],
+      [
+       "Veo el río.",
+       "Aš matau upę."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kelias tokias *yo* formas jau žinai:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hago, pongo, salgo*",
+       "aš darau, padedu (ką nors kur nors), išeinu",
+       "kitos formos yra įprastos"
+      ],
+      [
+       "*tengo, vengo, digo*",
+       "aš turiu, ateinu, sakau",
+       "keičiasi ir kitos: *tienes, vienes, dices*"
+      ],
+      [
+       "*doy, voy, estoy, soy*",
+       "aš duodu, einu, esu (*estar*), esu (*ser*)",
+       "gale yra *-oy*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Šiame puslapyje išmoksi dar tris grupes: tik *yo* forma (*sé, veo, traigo*), *-zco* (*conduzco*) ir *-y-* (*huyo, oyes*). Gale bus ir du atskiri žodžiai: *oler* ir *reír*."
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "saber",
+       "žinoti; mokėti"
+      ],
+      [
+       "ver",
+       "matyti; žiūrėti"
+      ],
+      [
+       "traer",
+       "atnešti, atvežti (čia)"
+      ],
+      [
+       "caer, caerse",
+       "kristi, nukristi"
+      ],
+      [
+       "conocer",
+       "pažinti"
+      ],
+      [
+       "conducir",
+       "vairuoti (automobilį)"
+      ],
+      [
+       "traducir",
+       "versti (į kitą kalbą)"
+      ],
+      [
+       "ofrecer",
+       "siūlyti"
+      ],
+      [
+       "agradecer",
+       "būti dėkingam, dėkoti (už ką)"
+      ],
+      [
+       "huir",
+       "bėgti, sprukti (nuo ko)"
+      ],
+      [
+       "construir",
+       "statyti"
+      ],
+      [
+       "oír",
+       "girdėti"
+      ],
+      [
+       "oler",
+       "kvepėti; uostyti"
+      ],
+      [
+       "reír, reírse",
+       "juoktis"
+      ],
+      [
+       "la cena",
+       "vakarienė"
+      ],
+      [
+       "la televisión",
+       "televizorius, televizija"
+      ],
+      [
+       "la cama",
+       "lova"
+      ],
+      [
+       "a veces",
+       "kartais"
+      ],
+      [
+       "nada",
+       "niekas, nieko"
+      ],
+      [
+       "tu",
+       "tavo"
+      ],
+      [
+       "mi",
+       "mano"
+      ],
+      [
+       "el ruido",
+       "triukšmas"
+      ],
+      [
+       "el ratón",
+       "pelė"
+      ],
+      [
+       "el vecino",
+       "kaimynas"
+      ],
+      [
+       "nadar",
+       "plaukti"
+      ],
+      [
+       "la ayuda",
+       "pagalba"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Neįprasta tik *yo* forma",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*saber*",
+      "*ver*",
+      "*traer*",
+      "*caer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sé",
+       "veo",
+       "traigo",
+       "caigo"
+      ],
+      [
+       "tú",
+       "sabes",
+       "ves",
+       "traes",
+       "caes"
+      ],
+      [
+       "él / ella",
+       "sabe",
+       "ve",
+       "trae",
+       "cae"
+      ],
+      [
+       "nosotros",
+       "sabemos",
+       "vemos",
+       "traemos",
+       "caemos"
+      ],
+      [
+       "vosotros",
+       "sabéis",
+       "veis",
+       "traéis",
+       "caéis"
+      ],
+      [
+       "ellos / ellas",
+       "saben",
+       "ven",
+       "traen",
+       "caen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar.",
+       "Aš moku plaukti."
+      ],
+      [
+       "No sé quién canta.",
+       "Aš nežinau, kas dainuoja."
+      ],
+      [
+       "No veo mucho la televisión.",
+       "Aš nedaug žiūriu televizorių."
+      ],
+      [
+       "Traigo pan para la cena.",
+       "Aš atnešu duonos vakarienei."
+      ],
+      [
+       "A veces me caigo de la cama.",
+       "Kartais aš iškrentu iš lovos."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*traer* — nešti arba vežti čia, *llevar* — nešti arba vežti iš čia, ten: *Te traigo un vaso de agua.* — Aš tau atnešu stiklinę vandens."
+    }
+   ]
+  },
+  {
+   "title": "*-zco*: *conozco, conduzco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei prieš *-cer* arba *-cir* yra balsis, forma *yo* paprastai baigiasi *-zco*. Kitos formos yra įprastos. Išimtis *hacer* → *hago* ir *decir* → *digo* jau žinai."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*conocer*",
+      "*conducir*",
+      "*ofrecer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "conozco",
+       "conduzco",
+       "ofrezco"
+      ],
+      [
+       "tú",
+       "conoces",
+       "conduces",
+       "ofreces"
+      ],
+      [
+       "él / ella",
+       "conoce",
+       "conduce",
+       "ofrece"
+      ],
+      [
+       "nosotros",
+       "conocemos",
+       "conducimos",
+       "ofrecemos"
+      ],
+      [
+       "vosotros",
+       "conocéis",
+       "conducís",
+       "ofrecéis"
+      ],
+      [
+       "ellos / ellas",
+       "conocen",
+       "conducen",
+       "ofrecen"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "traducir → *traduzco*",
+       "aš verčiu (į kitą kalbą)"
+      ],
+      [
+       "agradecer → *agradezco*",
+       "aš dėkoju"
+      ],
+      [
+       "obedecer → *obedezco*",
+       "aš paklūstu (16 pamoka)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Conduces tú o conduzco yo?",
+       "Tu vairuosi ar aš vairuosiu? (ispaniškai — esamasis laikas)"
+      ],
+      [
+       "Traduzco una carta.",
+       "Aš verčiu laišką."
+      ],
+      [
+       "Te agradezco la ayuda.",
+       "Aš tau dėkoju už pagalbą."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*conducir* sakoma Ispanijoje. Meksikoje „vairuoti“ paprastai yra *manejar*."
+    }
+   ]
+  },
+  {
+   "title": "*sé* ar *conozco*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*saber*",
+       "žinoti faktą; mokėti ką nors daryti"
+      ],
+      [
+       "*conocer*",
+       "pažinti žmogų, vietą arba daiktą"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé dónde vive Ana.",
+       "Aš žinau, kur gyvena Ana."
+      ],
+      [
+       "Conozco a Ana.",
+       "Aš pažįstu Aną."
+      ],
+      [
+       "¿Conoces esta ciudad?",
+       "Ar tu pažįsti šį miestą?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jei po *conocer* įvardijamas žmogus, prieš jį rašoma *a*: *Conozco a tu padre.* — Aš pažįstu tavo tėvą."
+    }
+   ]
+  },
+  {
+   "title": "Su *y*: *huyo, oyes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Veiksmažodžiai, kurie baigiasi *-uir*, ir žodis *oír* prieš galūnes *-o, -es, -e, -en* gauna *y*. Formose *nosotros* ir *vosotros* jo nėra. Išimtis yra *yo oigo*. Žodžiui *seguir* tai netinka: *sigo, sigues* (16 pamoka)."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*huir*",
+      "*construir*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huyo",
+       "construyo",
+       "oigo"
+      ],
+      [
+       "tú",
+       "huyes",
+       "construyes",
+       "oyes"
+      ],
+      [
+       "él / ella",
+       "huye",
+       "construye",
+       "oye"
+      ],
+      [
+       "nosotros",
+       "huimos",
+       "construimos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "huis",
+       "construís",
+       "oís"
+      ],
+      [
+       "ellos / ellas",
+       "huyen",
+       "construyen",
+       "oyen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El ratón huye del gato.",
+       "Pelė bėga nuo katės."
+      ],
+      [
+       "Mi vecino construye una casa.",
+       "Mano kaimynas stato namą."
+      ],
+      [
+       "¿Me oyes? — No, no te oigo.",
+       "Ar tu mane girdi? — Ne, aš tavęs negirdžiu."
+      ],
+      [
+       "Los niños oyen un ruido.",
+       "Vaikai girdi triukšmą."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dar du: *huele* ir *río*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*oler* keičiasi kaip *poder* (o → ue), bet žodžio pradžioje prieš *ue* rašoma *h*. *reír* keičiasi kaip *decir* (e → i), ir visose formose virš *í* rašomas kirčio ženklas. Pokalbyje dažnai sakoma *reírse*: *me río*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*oler*",
+      "*reír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huelo",
+       "río"
+      ],
+      [
+       "tú",
+       "hueles",
+       "ríes"
+      ],
+      [
+       "él / ella",
+       "huele",
+       "ríe"
+      ],
+      [
+       "nosotros",
+       "olemos",
+       "reímos"
+      ],
+      [
+       "vosotros",
+       "oléis",
+       "reís"
+      ],
+      [
+       "ellos / ellas",
+       "huelen",
+       "ríen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué bien huele la sopa!",
+       "Kaip gerai kvepia sriuba!"
+      ],
+      [
+       "Los niños se ríen mucho.",
+       "Vaikai daug juokiasi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Neįprastos *yo* formos netaikyk kitiems asmenims: *conduzco*, bet *conduces*; *traigo*, bet *traes*."
+    },
+    {
+     "t": "text",
+     "s": "*sé* su ženklu yra „aš žinau“, o *se* be ženklo — „save, sau“. *río* yra ir „aš juokiuosi“, ir „upė“."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Aš nežinau, kur yra Pablas.",
+       "No sé dónde está Pablo."
+      ],
+      [
+       "Aš matau dvi kates.",
+       "Veo dos gatos."
+      ],
+      [
+       "Aš tave gerai girdžiu.",
+       "Te oigo bien."
+      ],
+      [
+       "Aš atnešu vandens. (čia; esamasis laikas)",
+       "Traigo agua."
+      ],
+      [
+       "Aš nepažįstu tavo sesers.",
+       "No conozco a tu hermana."
+      ],
+      [
+       "Šiandien aš nevairuoju. (su *conducir*)",
+       "Hoy no conduzco."
+      ],
+      [
+       "Katės bėga nuo šuns.",
+       "Los gatos huyen del perro."
+      ],
+      [
+       "Mes statome namą.",
+       "Construimos una casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 21 pamokos"
+}

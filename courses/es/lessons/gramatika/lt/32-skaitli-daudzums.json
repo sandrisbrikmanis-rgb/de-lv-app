@@ -1,0 +1,534 @@
+{
+ "id": "pageNumbers",
+ "title": "Skaičiai ir kiekis",
+ "subtitle": "treinta y uno, doscientas, la mitad",
+ "intro": "Skaičius nuo 1 iki 10 jau žinai. Čia rasi didesnius skaičius, skaičiavimą, dalis ir sužinosi, kaip pasakyti „litras pieno“ ir „daugiau nei šimtas“.",
+ "sections": [
+  {
+   "title": "Trumpa apžvalga",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo treinta y dos libros.",
+       "Aš turiu trisdešimt dvi knygas."
+      ],
+      [
+       "Dos más dos son cuatro.",
+       "Du plius du yra keturi."
+      ],
+      [
+       "Compro un litro de leche.",
+       "Aš perku litrą pieno."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "costar (cuesta, cuestan)",
+       "kainuoti"
+      ],
+      [
+       "el euro",
+       "euras"
+      ],
+      [
+       "la página",
+       "puslapis"
+      ],
+      [
+       "la persona",
+       "žmogus"
+      ],
+      [
+       "el pueblo",
+       "kaimas"
+      ],
+      [
+       "el litro",
+       "litras"
+      ],
+      [
+       "el kilo",
+       "kilogramas"
+      ],
+      [
+       "la harina",
+       "miltai"
+      ],
+      [
+       "la patata",
+       "bulvė"
+      ],
+      [
+       "entender (entiendo)",
+       "suprasti"
+      ],
+      [
+       "dormir (duermo)",
+       "miegoti"
+      ],
+      [
+       "comprar",
+       "pirkti"
+      ],
+      [
+       "necesitar",
+       "reikėti"
+      ],
+      [
+       "beber",
+       "gerti"
+      ],
+      [
+       "estudiar",
+       "mokytis"
+      ],
+      [
+       "caro, cara",
+       "brangus, brangi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nuo 11 iki 100",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "once",
+       "11"
+      ],
+      [
+       "doce",
+       "12"
+      ],
+      [
+       "trece",
+       "13"
+      ],
+      [
+       "catorce",
+       "14"
+      ],
+      [
+       "quince",
+       "15"
+      ],
+      [
+       "dieciséis",
+       "16"
+      ],
+      [
+       "diecisiete",
+       "17"
+      ],
+      [
+       "dieciocho",
+       "18"
+      ],
+      [
+       "diecinueve",
+       "19"
+      ],
+      [
+       "veinte",
+       "20"
+      ],
+      [
+       "veintiuno",
+       "21"
+      ],
+      [
+       "veintidós",
+       "22"
+      ],
+      [
+       "treinta",
+       "30"
+      ],
+      [
+       "treinta y uno",
+       "31"
+      ],
+      [
+       "treinta y dos",
+       "32"
+      ],
+      [
+       "cuarenta",
+       "40"
+      ],
+      [
+       "cincuenta",
+       "50"
+      ],
+      [
+       "sesenta",
+       "60"
+      ],
+      [
+       "setenta",
+       "70"
+      ],
+      [
+       "ochenta",
+       "80"
+      ],
+      [
+       "noventa",
+       "90"
+      ],
+      [
+       "cien",
+       "100"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Iki 29 skaičius rašomas vienu žodžiu: *veinticuatro* (24). Nuo 31 iki 99 tarp dešimčių ir vienetų rašoma *y*: *cuarenta y cinco* (45). Kirčio ženklą turi žodžiai *dieciséis, veintidós, veintitrés, veintiséis* ir forma *veintiún*."
+    },
+    {
+     "t": "text",
+     "s": "Jei skaičius baigiasi „vienas“, prieš vyriškosios giminės daiktavardį sakoma *veintiún*, *treinta y un*, o prieš moteriškosios — *veintiuna*, *treinta y una*. Daiktavardis yra daugiskaitos."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi padre tiene cuarenta y un años.",
+       "Mano tėvui keturiasdešimt vieni metai."
+      ],
+      [
+       "En la escuela hay veintiuna mesas.",
+       "Mokykloje yra dvidešimt vienas stalas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cien*, *ciento*, *doscientos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lygiai šimtas yra *cien*; taip sakoma ir prieš *mil*: *cien mil*. Nuo 101 iki 199 sakoma *ciento*, ir po jo *y* nerašoma: *ciento uno* (101), *ciento veinte* (120)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doscientos, doscientas",
+       "200"
+      ],
+      [
+       "trescientos, trescientas",
+       "300"
+      ],
+      [
+       "cuatrocientos, cuatrocientas",
+       "400"
+      ],
+      [
+       "quinientos, quinientas",
+       "500",
+       "ypatinga forma"
+      ],
+      [
+       "seiscientos, seiscientas",
+       "600"
+      ],
+      [
+       "setecientos, setecientas",
+       "700",
+       "*sete-*, o ne *siete-*"
+      ],
+      [
+       "ochocientos, ochocientas",
+       "800"
+      ],
+      [
+       "novecientos, novecientas",
+       "900",
+       "*nove-*, o ne *nueve-*"
+      ],
+      [
+       "mil",
+       "1000"
+      ],
+      [
+       "dos mil",
+       "2000"
+      ],
+      [
+       "un millón",
+       "1 000 000"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Šimtai nuo 200 iki 900 derinami su daiktavardžiu: *doscientos libros*, *doscientas casas*. *cien* ir *mil* pagal giminę nesikeičia. Tūkstantis yra tiesiog *mil*, be *un*. Jei daiktavardis eina iškart po *millón*, prieš jį rašoma *de*: *un millón de euros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El coche cuesta cien mil euros.",
+       "Automobilis kainuoja šimtą tūkstančių eurų."
+      ],
+      [
+       "El libro tiene ciento veinte páginas.",
+       "Knygoje yra šimtas dvidešimt puslapių."
+      ],
+      [
+       "En el pueblo hay doscientas casas.",
+       "Kaime yra du šimtai namų."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Metai skaitomi kaip paprastas skaičius: 2026 yra *dos mil veintiséis*, 1985 — *mil novecientos ochenta y cinco*."
+    }
+   ]
+  },
+  {
+   "title": "Skaičiavimas",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*más*",
+       "plius"
+      ],
+      [
+       "*menos*",
+       "minus"
+      ],
+      [
+       "*por*",
+       "kart (daugyba)"
+      ],
+      [
+       "*entre*",
+       "padalyta iš"
+      ],
+      [
+       "*son*",
+       "yra (rezultatas)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Diez menos tres son siete.",
+       "Dešimt minus trys yra septyni."
+      ],
+      [
+       "Tres por cinco son quince.",
+       "Trys kart penki yra penkiolika."
+      ],
+      [
+       "Veinte entre cuatro son cinco.",
+       "Dvidešimt padalyta iš keturių yra penki."
+      ],
+      [
+       "¿Cuánto es siete más ocho?",
+       "Kiek yra septyni plius aštuoni?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jei rezultatas yra vienas, sakoma *es*: *Tres menos dos es uno.*"
+    }
+   ]
+  },
+  {
+   "title": "Pusė, ketvirtadalis, litras pieno",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la mitad de*",
+       "pusė (ko)"
+      ],
+      [
+       "*un tercio de*",
+       "trečdalis (ko)"
+      ],
+      [
+       "*un cuarto de*",
+       "ketvirtis, ketvirtadalis",
+       "dažnai su matavimo vienetu: *un cuarto de kilo*"
+      ],
+      [
+       "*una cuarta parte de*",
+       "ketvirtadalis",
+       "dažnai apie grupę arba didesnį kiekį"
+      ],
+      [
+       "*medio, media*",
+       "pus-, pusė",
+       "be *un*: *medio litro*, *media hora*"
+      ],
+      [
+       "*… y medio, … y media*",
+       "su puse",
+       "*un kilo y medio* — pusantro kilogramo, *dos horas y media* — dvi su puse valandos"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po litro, kilogramo arba stiklinės rašoma *de*, ir po jo artikelio paprastai nėra: *un litro de leche*, *un vaso de agua*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La mitad de los alumnos tienen hermanos.",
+       "Pusė mokinių turi brolių ar seserų."
+      ],
+      [
+       "Una cuarta parte de los alumnos son niñas.",
+       "Ketvirtadalis mokinių yra mergaitės."
+      ],
+      [
+       "Necesito medio kilo de harina.",
+       "Man reikia pusės kilogramo miltų."
+      ],
+      [
+       "El abuelo bebe un vaso de agua.",
+       "Senelis geria stiklinę vandens."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po *la mitad de los alumnos* ir *una cuarta parte de los alumnos* veiksmažodis dažnai yra daugiskaitos, bet teisinga ir vienaskaita: *La mitad de los alumnos tiene hermanos.*"
+    }
+   ]
+  },
+  {
+   "title": "Daugiau nei šimtas; kuo… tuo…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Prieš skaičių „daugiau nei“ yra *más de*, o „mažiau nei“ — *menos de*. Lyginant žmones ar daiktus, lieka *que* (12 pamoka): *más alto que yo*. „Maždaug“ yra *unos* arba *unas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuesta más de cien euros.",
+       "Tai kainuoja daugiau nei šimtą eurų."
+      ],
+      [
+       "Aquí trabajan menos de diez personas.",
+       "Čia dirba mažiau nei dešimt žmonių."
+      ],
+      [
+       "La profesora tiene unos treinta años.",
+       "Mokytojai maždaug trisdešimt metų. (moteriai)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Kuo…, tuo…“ yra *cuanto más…, más…* arba *cuanto más…, menos…*. Prieš daiktavardį *cuanto* derinamas: *cuantos más libros*, *cuantas más casas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuanto más estudio, más entiendo.",
+       "Kuo daugiau aš mokausi, tuo daugiau suprantu."
+      ],
+      [
+       "Cuanto más trabaja Luis, menos duerme.",
+       "Kuo daugiau Luisas dirba, tuo mažiau jis miega."
+      ],
+      [
+       "Cuanto más grande es la casa, más cara es.",
+       "Kuo didesnis namas, tuo jis brangesnis."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lietuviškai po „dvidešimt vienas“ daiktavardis yra vienaskaitos („dvidešimt vienas stalas“), o po „dvidešimt“ — daugiskaitos kilmininko („dvidešimt stalų“). Ispaniškai abiem atvejais vartojama ta pati daugiskaitos forma: *veintiuna mesas*, *veinte mesas*."
+    },
+    {
+     "t": "text",
+     "s": "*cuarto* reiškia ir „ketvirtas“, ir „ketvirtis“: *el cuarto día* — ketvirtoji diena, *un cuarto de kilo* — ketvirtis kilogramo."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mano motinai penkiasdešimt metų.",
+       "Mi madre tiene cincuenta años."
+      ],
+      [
+       "Knyga kainuoja penkiolika eurų.",
+       "El libro cuesta quince euros."
+      ],
+      [
+       "Mokykloje yra penki šimtai langų.",
+       "En la escuela hay quinientas ventanas."
+      ],
+      [
+       "Dešimt minus keturi yra šeši.",
+       "Diez menos cuatro son seis."
+      ],
+      [
+       "Aš perku kilogramą bulvių.",
+       "Compro un kilo de patatas."
+      ],
+      [
+       "Aš valgau pusę šio obuolio. (su *la mitad*)",
+       "Como la mitad de esta manzana."
+      ],
+      [
+       "Aš turiu daugiau nei dvidešimt sąsiuvinių.",
+       "Tengo más de veinte cuadernos."
+      ],
+      [
+       "Kuo daugiau aš skaitau, tuo daugiau suprantu.",
+       "Cuanto más leo, más entiendo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 20 pamokos"
+}
