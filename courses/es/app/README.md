@@ -1,2 +1,2 @@
 # Spāņu darba versija (tikai sadaļa Kurss)
-`node courses/es/app/build.js <mape>` uzbūvē lapu ar 6 pamatu lapām, 21 nodarbību un pogu „Gramatika” (41 lapa) 32 valodās, izmantojot lietotnes `style.css`. Lietotnes failus (`index.html`, `ui.js`, `www/`) nemaina. Rāda Spānijas variantu; Meksikas slānis vēl nav pieslēgts.
+`node courses/es/app/build.js <mape>` uzbūvē lapu ar 6 pamatu lapām, 21 nodarbību un pogu „Gramatika” (41 lapa) 32 valodās, izmantojot lietotnes `style.css`. Lietotnes failus (`index.html`, `ui.js`, `www/`) nemaina. Izvēlnē ir poga „Spānija / Meksika”: `data/<l>.js` un `data/<l>-mx.js`. Meksikas variantu saliek `app/variants.js` no `variants/mx/lessons/<l>/` (nodarbības, pamatu lapas) un `variants/mx/gramatika.json` (41 gramatikas lapa).

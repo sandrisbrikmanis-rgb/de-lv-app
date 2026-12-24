@@ -40,7 +40,7 @@
   const lt = i => (D.ui.lt && D.ui.lt[i + 1]) || D.lessons[i].title;
   const V = {
     menu: () => { const p = D.pages, u = D.ui, pg = (k, ic, c) => item('page/' + k, ic, c, p[k].title, p[k].subtitle);
-      return [u.title, u.subtitle, `<div class="kurss-list">${item('sounds', 'Aa', 'sound', u.pronunciation, p.pronunciation.title + ', ' + p.consonants.title)}${pg('articles', 'el<br>la', 'article')}${pg('pronouns', 'yo', 'pronoun')}${item('lessons', '📘', 'lessons', u.lessons, u.lessonsDesc)}${pg('verbs', 'yo', 'verb')}${pg('sentences', 'SVO', 'sentence')}${item('gram', '✎', 'lessons', u.grammar, D.gram.slice(0, 3).map(g => g.title).join(' · ') + ' …')}</div><div class="kurss-tip"><span class="kurss-tip-icon" aria-hidden="true">💡</span><span><strong>${esc(u.tipTitle)}</strong>${esc(u.tipBody)}</span></div>`]; },
+      return [u.title, u.subtitle, `<div class="es-var" role="group">${u.variants.map((n, i) => `<button type="button" data-var="${['es', 'mx'][i]}" lang="${D.l}" aria-pressed="${D.v === ['es', 'mx'][i]}">${esc(n)}</button>`).join('')}</div><div class="kurss-list">${item('sounds', 'Aa', 'sound', u.pronunciation, p.pronunciation.title + ', ' + p.consonants.title)}${pg('articles', 'el<br>la', 'article')}${pg('pronouns', 'yo', 'pronoun')}${item('lessons', '📘', 'lessons', u.lessons, u.lessonsDesc)}${pg('verbs', 'yo', 'verb')}${pg('sentences', 'SVO', 'sentence')}${item('gram', '✎', 'lessons', u.grammar, D.gram.slice(0, 3).map(g => g.title).join(' · ') + ' …')}</div><div class="kurss-tip"><span class="kurss-tip-icon" aria-hidden="true">💡</span><span><strong>${esc(u.tipTitle)}</strong>${esc(u.tipBody)}</span></div>`]; },
     sounds: () => [D.ui.pronunciation, '', `<div class="kurss-sublesson-list">${item('page/pronunciation', 'Aa', 'sound', D.pages.pronunciation.title, D.pages.pronunciation.subtitle)}${item('page/consonants', 'ñ', 'sentence', D.pages.consonants.title, D.pages.consonants.subtitle)}</div>`],
     lessons: () => [D.ui.lessons, D.ui.lessonsDesc, `<div class="kurss-sublesson-list">${D.lessons.map((d, i) => item('lesson/' + i, '📘', 'lessons', lt(i), d.subtitle)).join('')}</div>`],
     gram: () => [D.ui.grammar, '', `<div class="kurss-sublesson-list">${D.gram.map((d, i) => item('g/' + i, i + 1, 'lessons', d.title, d.subtitle)).join('')}</div>`],
@@ -65,14 +65,16 @@
     body.scrollTop = back ? pos[view.join('/')] || 0 : 0;
   }
   const go = v => { pos[view.join('/')] = body.scrollTop; view = v; show(); };
+  let vr = 'es'; try { if (localStorage.getItem('es-kurss-v') === 'mx') vr = 'mx'; } catch (e) {}
   function load(l) {
-    const s = document.createElement('script'); s.src = 'data/' + l + '.js';
-    s.onload = () => { D = window.ES_KURSS; s.remove(); show(); try { localStorage.setItem('es-kurss-l', l); } catch (e) {} };
+    const s = document.createElement('script'); s.src = 'data/' + l + (vr === 'mx' ? '-mx' : '') + '.js';
+    s.onload = () => { D = window.ES_KURSS; s.remove(); show(); try { localStorage.setItem('es-kurss-l', l); localStorage.setItem('es-kurss-v', vr); } catch (e) {} };
     document.head.append(s);
   }
   document.addEventListener('click', e => {
     const b = e.target.closest('[data-go]'); if (b) return go(b.dataset.go.split('/'));
     const c = e.target.closest('[data-deck]'); if (c) { const d = decks[c.dataset.deck]; if (d.s < d.cards[d.i].a.length) d.s++; else { d.s = 0; d.i = (d.i + 1) % d.cards.length; } return draw(c); }
+    const w = e.target.closest('[data-var]'); if (w) { vr = w.dataset.var; return load(D.l); }
     if (e.target.closest('#back')) { view = up(); show(true); }
   });
   const sel = $('lang'); let l = 'lv'; try { l = localStorage.getItem('es-kurss-l') || 'lv'; } catch (e) {}

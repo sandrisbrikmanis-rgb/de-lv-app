@@ -17,3 +17,7 @@
 .lesson1-number.lesson1-number-purple{background:linear-gradient(145deg,#c45cff,#7f35d8)}
 .lesson1-number.lesson1-number-blue{background:linear-gradient(145deg,#40b7ff,#1684dd)}
 .lesson1-number.lesson1-number-orange{background:linear-gradient(145deg,#ff9f3d,#f05a24)}
+.es-var{display:flex;gap:6px;padding:5px;margin:12px 12px 2px;border:1px solid rgba(255,255,255,.2);border-radius:14px;background:#0b1a26}
+.es-var button{flex:1;min-height:44px;border:0;border-radius:10px;background:transparent;color:#cfdbe6;font:inherit;font-weight:700;cursor:pointer}
+.es-var button[aria-pressed=true]{background:#1684dd;color:#fff}
+.es-var button:focus-visible{outline:3px solid #ffd34d}
