@@ -1,0 +1,764 @@
+@ player | Jugador • Reproductor
+X Idea principal: *player* es quien juega o lo que reproduce: una persona, el _jugador_, o un aparato que pone música o vídeos, el _reproductor_.
+X En el nombre del aparato, delante de *player* va lo que reproduce: *CD player*, *record player*.
+X A los músicos se les llama a menudo por su instrumento: *a guitar player* — un o una _guitarrista_, *a piano player* — un o una _pianista_.
+E Un equipo de fútbol tiene once _jugadores_.
+E Mi viejo _reproductor_ de CD todavía funciona.
+E Es la mejor _jugadora_ de nuestro club.
+E El abuelo tiene un _tocadiscos_ y cien discos.
+E El juego es para dos a cuatro _jugadores_.
+C entrenador = El entrenador está hablando con el equipo.
+C músico = Su hermano es músico.
+C deportista; atleta = Los deportistas entrenan todos los días.
+T Si delante de *player* aparece *CD*, *DVD* o *record*, es un _reproductor_.
+T Si al lado aparece *team*, *game* o un deporte, es un _jugador_.
+I Quien corre o nada no es *player*. Di *runner*, *swimmer* o *athlete*.
+I Un violinista es tanto *a violin player* como *a violinist*; la segunda palabra suena más profesional.
+
+@ station | Estación • Comisaría (de policía) • Parque (de bomberos)
+X Idea principal: *station* es un lugar o un edificio con una función determinada: una _estación_ de tren, una _comisaría_ de policía o un _parque_ de bomberos.
+X El significado suele indicarlo la palabra de delante: *train station*, *police station*, *fire station*.
+X Una _estación_ de servicio es *petrol station* para los británicos y *gas station* para los estadounidenses.
+E El tren sale de la _estación_ a las diez.
+E Lo llevaron a la _comisaría_.
+E El _parque_ de bomberos está cerca de nuestro colegio.
+E Baja en la próxima _estación_.
+E Hay dos _estaciones_ de metro en esta calle.
+C parada = La parada de autobús está allí.
+C andén = El tren sale del andén dos.
+C aeropuerto = El aeropuerto está lejos de la ciudad.
+T *Station* suele ser un edificio o un lugar grande; *stop*, un punto al borde de la calle.
+T Una emisora de radio o de televisión también es *station*: *a radio station*.
+I En la calle, los autobuses y los tranvías paran en *stop*. *Bus station* es una _estación_ de autobuses.
+I Después de *at* suele ir *the*: *I'm at the station* — estoy en la _estación_.
+
+@ stone | Piedra • Hueso (de fruta)
+X Idea principal: *stone* es una _piedra_. En el inglés británico también se llama así el _hueso_ duro de las cerezas, las ciruelas y los melocotones.
+X Como material, *stone* va sin *a*: *a house made of stone* — una casa de _piedra_.
+X Una piedra preciosa es *a precious stone*.
+E El niño tiró una _piedra_ al lago.
+E Quítales el _hueso_ a las cerezas.
+E El puente viejo es de _piedra_.
+E El melocotón tiene un _hueso_ grande.
+E El camino está cubierto de _piedras_ pequeñas.
+C roca = Treparon por las rocas.
+C pepita (de manzana, de limón) = Los limones tienen muchas pepitas.
+C hueso (del cuerpo) = El perro se está comiendo un hueso.
+T En la fruta: un solo *stone* duro (la ciruela), muchas *pips* pequeñas (la manzana).
+T Si al lado aparece *cherry*, *plum* o *peach*, es un _hueso_ de fruta.
+I Los estadounidenses llaman *pit* al _hueso_ de la fruta.
+I Los británicos suelen dar su peso en la unidad *stone*: un *stone* son unos 6,35 kg. En ese caso la palabra queda en singular: *ten stone*.
+
+@ die | Morir • Dado
+X Idea principal: *die* es normalmente el verbo _morir_. Otra palabra muy distinta, con la misma escritura, es el _dado_.
+X Formas: *die*, *died*, *died*. La forma en -ing es irregular: *dying*.
+X El plural de _dado_ es *dice*: *one die*, *two dice*.
+E Su abuelo _murió_ en 2010.
+E Tira el _dado_ y mueve tu ficha.
+E Sin agua, las flores se _morirán_.
+E Para este juego necesitas dos _dados_.
+E El viejo árbol se está _muriendo_.
+C muerto = El viejo rey está muerto.
+C matar = La helada mató los tomates.
+C vivir = Las tortugas viven mucho tiempo.
+T Si al lado aparece *roll* o *throw*, es un _dado_.
+T *Die* es un suceso (_morir_); *dead*, un estado (_muerto_): *He died. He is dead.*
+I La enfermedad se añade con *of* o *from*: *die of cancer* — _morir_ de cáncer.
+I Al hablar, mucha gente llama *a dice* también a un solo _dado_. Lo oirás a menudo en Gran Bretaña.
+
+@ substance | Sustancia • Esencia
+X Idea principal: *substance* es aquello de lo que se compone algo: en química, una _sustancia_; en ideas y textos, la _esencia_, el contenido.
+X Con el significado de _sustancia_ suele llevar delante un adjetivo: *a dangerous substance* — una _sustancia_ peligrosa, *a sticky substance* — una _sustancia_ pegajosa.
+X Con el significado de _esencia_ se usa en singular: *the substance of the report* — la _esencia_ del informe.
+E El agua es una _sustancia_ natural.
+E La _esencia_ de su discurso era sencilla.
+E Mantenga estas _sustancias_ fuera del alcance de los niños.
+E Había una _sustancia_ pegajosa en el suelo.
+E Cuéntame la _esencia_ de la carta.
+C material; tela = Este material es impermeable.
+C cosa, cosas = ¿Qué es esa cosa verde de la botella?
+C contenido = El contenido de la carta es secreto.
+T Si se puede ver, tocar o analizar, es una _sustancia_; si se trata de un texto o una idea, la _esencia_.
+T En el día a día, a una _sustancia_ desconocida se la llama simplemente *stuff*.
+I La materia que se estudia no es *substance*. Di *subject matter* o *material*.
+I El acento va en la primera sílaba: SUBstance.
+
+@ disturb | Molestar • Inquietar
+X Idea principal: *disturb* es romper la calma: _molestar_ a alguien que trabaja o duerme, o _inquietar_ con algo desagradable.
+X En la puerta de un hotel pone *Do not disturb* — «Por favor, no _molestar_».
+X El significado de _inquietar_ aparece a menudo con noticias e imágenes: *disturbing news* — noticias _inquietantes_.
+E Por favor, no me _molestes_ antes de las diez.
+E La noticia la _inquietó_ profundamente.
+E ¿Te _molesto_?
+E La música alta _molesta_ a los vecinos.
+E Algunas escenas de la película _inquietaron_ al público.
+C molestar, incomodar = Perdone que lo moleste.
+C interrumpir (a quien habla) = No interrumpas a tu abuela.
+C preocuparse; preocupar = No te preocupes por eso.
+T Si un ruido o una persona interrumpe una actividad, tradúcelo por _molestar_; si una imagen o una noticia produce malestar, por _inquietar_.
+T Una forma educada de empezar a hablar: *Sorry to disturb you* — perdone que lo _moleste_.
+I El complemento va sin preposición: *disturb me*, no «disturb to me».
+I Cortar a alguien a media frase es *interrupt*, no *disturb*.
+
+@ plaque | Placa (conmemorativa) • Placa (dental)
+X Idea principal: *plaque* es una _placa_ de metal o de piedra con una inscripción, a menudo una _placa conmemorativa_. En el dentista es la _placa dental_.
+X Una _placa conmemorativa_ suele estar en una pared: *a plaque on the wall*.
+X Con el significado de _placa dental_, la palabra es incontable: va sin *a* y sin plural.
+E En la casa donde vivió el poeta hay una _placa_.
+E Cepíllate bien los dientes para eliminar la _placa_.
+E El alcalde descubrió una _placa_ en honor a los bomberos.
+E Demasiada _placa_ es mala para los dientes.
+E En muchas casas de Londres se pueden ver _placas_ azules.
+C cartel, señal = El cartel es demasiado pequeño.
+C plato; placa, plancha = Pon los platos en la mesa.
+C monumento = Nos encontramos cerca del monumento.
+T Si al lado aparece *wall*, *house* o el nombre de una persona, es una _placa conmemorativa_; si aparece *teeth*, la _placa dental_.
+T En Londres, las _placas_ azules (*blue plaques*) indican dónde vivieron personas famosas.
+I El final de la palabra se pronuncia como k; las letras ue no se leen.
+I No la confundas con *plague*, que es la peste, una enfermedad. Solo cambia una letra.
+
+@ wallpaper | Papel pintado • Fondo de pantalla
+X Idea principal: *wallpaper* es lo que forma un fondo: en una pared, el _papel pintado_; en un ordenador o un teléfono, el _fondo de pantalla_.
+X La palabra está formada por *wall* (pared) y *paper* (papel).
+X Con el significado de _papel pintado_ suele usarse en singular: *some wallpaper*, *a roll of wallpaper* — un rollo de _papel pintado_.
+E Elegimos un _papel pintado_ amarillo para la cocina.
+E El _fondo de pantalla_ de mi teléfono es una foto de mi gato.
+E El viejo _papel pintado_ se está despegando.
+E ¿Cómo cambio el _fondo de pantalla_ de mi portátil?
+E Esta página web tiene _fondos de pantalla_ gratuitos.
+C pintura; pintar = La pintura todavía está fresca.
+C fondo = Hay montañas al fondo.
+C póster, cartel = Tiene un póster de un coche de carreras.
+T Si al lado aparece *room* o *roll*, es _papel pintado_; si aparece *phone*, *screen* o *laptop*, un _fondo de pantalla_.
+T Como verbo, *wallpaper* significa _empapelar_: *wallpaper the bedroom*.
+I Aunque el _papel pintado_ cubra varias paredes, en inglés se dice en singular: *The wallpaper is old.*
+I Se escribe junto: *wallpaper*, no «wall paper».
+
+@ appointment | Cita (con el médico) • Nombramiento
+X Idea principal: *appointment* es una hora acordada con un profesional, una _cita_. En lenguaje formal también es un _nombramiento_ para un cargo.
+X Pedir _cita_ se dice *make an appointment*, y el profesional se añade con *with*: *with the doctor*.
+X Con el significado de _nombramiento_ suele seguir *as* y el cargo: *her appointment as director*.
+E Tengo _cita_ con el médico a las tres.
+E Su _nombramiento_ como directora nos sorprendió.
+E ¿Puedo pedir _cita_ para el viernes?
+E El mes pasado faltó a dos _citas_.
+E Leímos sobre el _nombramiento_ del nuevo juez.
+C reunión = La reunión duró dos horas.
+C cita (romántica); fecha = Nuestra primera cita fue en una cafetería pequeña.
+C reserva = Tengo una reserva para dos noches.
+T Médico, peluquero, banco: *appointment*. Mesa u hotel: *reservation* o *booking*.
+T Si después de *appointment* aparece *as* u *of* y un cargo, es un _nombramiento_.
+I Quedar con un amigo no es *appointment*. Di *I'm meeting a friend.*
+I Cancelar una _cita_ es *cancel an appointment*; cambiarla, *change an appointment*.
+
+@ theatre | Teatro • Quirófano
+X Idea principal: *theatre* suele ser un _teatro_. En un hospital británico es un _quirófano_.
+X El nombre completo en el hospital es *operating theatre*, pero el personal médico dice también solo *theatre*, sin artículo: *in theatre*.
+X En la universidad, *lecture theatre* es un _aula grande_ con asientos en gradas para las clases magistrales.
+E El sábado fuimos al _teatro_.
+E El paciente está ahora en el _quirófano_.
+E El _teatro_ estaba lleno.
+E El cirujano salió del _quirófano_ a medianoche.
+E Londres tiene muchos _teatros_ famosos.
+C cine = ¿Qué ponen esta noche en el cine?
+C obra de teatro = La obra tiene tres actos.
+C escenario = La cantante salió al escenario.
+T Si al lado aparece *surgeon*, *patient* u *operating*, es un _quirófano_.
+T En el _teatro_ se ve *a play*; en el cine, *a film*.
+I Los británicos escriben *theatre*; los estadounidenses, *theater*. En EE. UU., un cine es *movie theater*.
+I En EE. UU., un _quirófano_ es *operating room*, no *theatre*.
+
+@ deep | Profundo • Grave (voz)
+X Idea principal: *deep* significa _profundo_: que llega muy abajo o muy adentro. Si se habla de una voz o un sonido, significa _grave_.
+X La medida se pone delante de la palabra: *two metres deep* — de dos metros de _profundidad_.
+X Si se habla de un color, *deep* significa _oscuro, intenso_: *deep blue*. El sustantivo es *depth* — _profundidad_.
+E El río es _profundo_ aquí.
+E Mi tío tiene la voz _grave_.
+E La nieve tenía medio metro de _profundidad_.
+E Respira _profundamente_.
+E Oímos un sonido _grave_ que venía de la cueva.
+C poco profundo = Los niños nadan en el agua poco profunda.
+C bajo = El techo es muy bajo.
+C alto = El muro tiene dos metros de alto.
+T Si al lado aparece *voice* o *sound*, tradúcelo por _grave_; si aparece *water*, *hole* o *snow*, por _profundo_.
+T Un sueño _profundo_ es *a deep sleep*, pero «profundamente dormido» es *fast asleep*.
+I Para la voz, el contrario es *high*; para el agua, *shallow*.
+I Una mesa baja o un precio bajo es *low*, no *deep*.
+
+@ pot | Olla • Maceta • Tetera, cafetera
+X Idea principal: *pot* es un recipiente hondo y redondo: para cocinar, una _olla_; para plantas, una _maceta_; para té o café, una _tetera_ o una _cafetera_.
+X El tipo de recipiente lo precisa la palabra de delante: *flowerpot* — _maceta_, *teapot* — _tetera_.
+X *A pot of* indica el contenido: *a pot of tea* — una _tetera_ llena de té.
+E Hay sopa en la _olla_.
+E Esta planta necesita una _maceta_ más grande.
+E Pedimos una _tetera_ para dos.
+E ¿Quién va a fregar las _ollas_?
+E Tiene _macetas_ con hierbas aromáticas en el balcón.
+C sartén = Fríe los huevos en una sartén.
+C hervidor (para el agua) = El agua del hervidor está hirviendo.
+C tarro, bote = Abre el tarro de miel.
+T Con *kettle* se hierve el agua; en *teapot* se prepara el té.
+T *Pots and pans* juntos son las _ollas_ y sartenes de la cocina.
+I *Pot* es más hondo, con dos asas o con tapa; *pan* suele tener un solo mango largo.
+I En lenguaje coloquial, *pot* también es _marihuana_. Se entiende por el contexto: *smoke pot*.
+
+@ total | Total (suma) • Total (completo)
+X Idea principal: *total* es todo junto. Como sustantivo es el _total_, la suma; como adjetivo significa _total_, _completo_.
+X Con números, *total* se refiere a la suma: *the total price* — el precio _total_.
+X Con palabras como *disaster*, *silence* o *stranger* significa _completo_: *a total stranger* — un _completo_ desconocido.
+E El _total_ es de cuarenta euros.
+E La fiesta fue un desastre _total_.
+E ¿Cuál es el coste _total_ del viaje?
+E Estuvimos sentados en _total_ silencio.
+E Comprueba los _totales_ al final de la página.
+C suma, cantidad = Pagó una gran suma de dinero.
+C todo, entero = Se comió la tarta entera.
+C parte = Esto es solo una parte de la historia.
+T Si al lado hay un número o dinero, es la _suma_; si hay un sentimiento o un suceso, significa _completo_.
+T *In total* significa _en total_: *There were ten of us in total.* — Éramos diez _en total_.
+I El adverbio es *totally*: *I totally forgot.* — Se me olvidó _por completo_.
+I Di *a total of ten people* — un _total_ de diez personas. La preposición es *of*.
+
+@ practise | Practicar • Ejercer (una profesión)
+X Idea principal: *practise* es hacer algo una y otra vez: _practicar_ para hacerlo mejor o _ejercer_ una profesión.
+X Después de *practise*, el verbo va en la forma en -ing: *practise speaking* — _practicar_ la conversación.
+X El significado de _ejercer_ se usa con médicos y juristas; con una religión es _practicar_: *practise law* — _ejercer_ la abogacía.
+E _Practica_ el piano todos los días.
+E El Dr. Brown _ejerce_ aquí desde 2005.
+E _Practicamos_ nuestro baile en el jardín.
+E Tienes que _practicar_ el aparcamiento.
+E Es un abogado en _ejercicio_.
+C entrenar = Entrenan dos veces por semana.
+C repetir = Repite la frase después de mí.
+C estudiar = Tengo que estudiar para un examen.
+T Si después de *practise* hay una habilidad (*the guitar*, *English*), significa _practicar_; si hay una profesión (*medicine*, *law*), _ejercer_.
+T En la ortografía británica, el verbo lleva s y el sustantivo, c: *to practise*, *the practice*.
+I Los estadounidenses escriben los dos con c: *practice*.
+I Di *practise swimming*, no «practise to swim».
+
+@ exercise | Ejercicio (tarea) • Ejercicio (físico) • Ejercer (un derecho)
+X Idea principal: *exercise* es una actividad que refuerza una habilidad o el cuerpo: un _ejercicio_ de un libro o el _ejercicio_ físico.
+X Para el movimiento en general, la palabra es incontable (*do some exercise*), pero un solo _ejercicio_ es *an exercise*.
+X En lenguaje formal, *exercise* con *right* o *power* significa _ejercer_: *exercise your right to vote* — _ejercer_ el derecho al voto.
+E Haz el _ejercicio_ cinco de la página veinte.
+E El _ejercicio_ es bueno para el corazón.
+E Todo el mundo puede _ejercer_ este derecho.
+E Los _ejercicios_ de gramática eran fáciles.
+E Mi médico dice que debería hacer más _ejercicio_.
+C tarea = Mi primera tarea fue llamar al cliente.
+C deberes = ¿Has hecho los deberes?
+C deporte = ¿Qué deporte te gusta?
+T Si al lado aparece *page*, *grammar* o un número, es un _ejercicio_ de clase; si aparece *heart*, *gym* o *healthy*, el _ejercicio_ físico.
+T Significa _ejercer_ solo con palabras como *right*, *power* y *control*.
+I Usar una herramienta o una cosa es *use*, no *exercise*.
+I Se escribe sin c después de la x: *exercise*. «Excercise» es un error frecuente.
+
+@ practice | Práctica • Consulta (médica) • Práctica habitual
+X Idea principal: *practice* es el sustantivo de lo que se hace con regularidad: la _práctica_ para aprender, la _consulta_ de un médico o el despacho de un abogado, y una _práctica habitual_.
+X *In practice* significa _en la práctica_, en la realidad, a diferencia de la teoría.
+X Una _práctica habitual_ se expresa a menudo con *common* o *normal*: *common practice* — una _práctica habitual_.
+E Aprender a cocinar requiere _práctica_.
+E En esta _consulta_ hay tres médicos.
+E Pagar por adelantado es una _práctica habitual_.
+E Los miércoles tenemos _ensayo_ de coro.
+E La idea es buena, pero no funciona en la _práctica_.
+C consulta médica (GB); operación = La consulta abre a las ocho.
+C hábito, costumbre = Morderse las uñas es una mala costumbre.
+C teoría = En teoría, es fácil.
+T *Practice makes perfect* es un refrán: con la _práctica_ se llega a la perfección.
+T En español, *practice* de un coro o una orquesta es un _ensayo_; de un equipo deportivo, un _entrenamiento_.
+I En la ortografía británica, el sustantivo es *practice*, con c, y el verbo, *practise*, con s. Los estadounidenses escriben los dos *practice*.
+I Las prácticas de un estudiante en una empresa no son *practice*. Di *work experience*, *internship* o *placement*.
+
+@ exchange | Intercambio • Bolsa (de valores)
+X Idea principal: *exchange* es un _intercambio_: uno da algo y el otro da algo a cambio. El lugar donde se negocian acciones es *stock exchange* — la _bolsa_.
+X Como verbo, *exchange* significa _cambiar_ o _intercambiar_: *exchange phone numbers* — _intercambiar_ números de teléfono.
+X *Exchange rate* es el tipo de _cambio_ de una moneda.
+E Nuestro colegio tiene un _intercambio_ con un colegio de España.
+E Trabaja en la _Bolsa_ de Londres.
+E ¿Puedo _cambiar_ esta camisa por una más grande?
+E _Intercambiaron_ direcciones después del concierto.
+E Me dio tomates _a cambio_ de huevos.
+C cambiar; cambio (dinero) = Quédese con el cambio.
+C cambiarse, intercambiar (coloquial) = Cambiemos de móvil por un día.
+C mercado = Compramos el pescado en el mercado.
+T Si delante aparece *stock*, es la _bolsa_; si no, casi siempre un _intercambio_.
+T Fíjate en la preposición: *exchange A for B* — _cambiar_ A por B.
+I Cuando dos personas intercambian algo, el sustantivo va en plural: *exchange numbers*, no «exchange number».
+I Cambiar un producto por otro es *exchange*, pero la devolución del dinero es *refund*.
+
+@ difference | Diferencia (entre cosas) • Diferencia (entre números) • Desacuerdo
+X Idea principal: *difference* indica que algo no es igual: una _diferencia_ entre cosas, una _diferencia_ entre números o un _desacuerdo_ entre personas.
+X Dos cosas se unen con *between … and*: *the difference between cats and dogs*.
+X El significado de _desacuerdo_ suele ir en plural, *differences*, o en la expresión *a difference of opinion*.
+E ¿Cuál es la _diferencia_ entre estos dos teléfonos?
+E La _diferencia_ de precio es de diez euros.
+E Hablaron de sus _desacuerdos_ y volvieron a ser amigos.
+E No veo ninguna _diferencia_.
+E Entre los hermanos hay una _diferencia_ de edad de tres años.
+C discusión = Tuvieron una discusión por dinero.
+C diferente, distinto = Mi hermana es muy diferente de mí.
+C parecido, similar = Nuestros abrigos son parecidos.
+T Si al lado aparece *price*, *age* o *time*, es una _diferencia_ entre números.
+T *Make a difference* significa _cambiar algo, ayudar_: *Your help made a difference.*
+I *It makes no difference to me* significa «me da _igual_».
+I Di *the difference between A and B*, no «the difference of A and B».
+
+@ traffic | Tráfico (de vehículos) • Tráfico (ilegal)
+X Idea principal: *traffic* es el _tráfico_: los coches y otros vehículos en la carretera. En las noticias sobre delitos es el _tráfico ilegal_ de mercancías.
+X La palabra es incontable: *a lot of traffic* — mucho _tráfico_, sin plural.
+X La mercancía _ilegal_ se añade con *in*: *the traffic in drugs* — el _tráfico_ de drogas.
+E Por la mañana hay mucho _tráfico_.
+E La policía quiere acabar con el _tráfico_ de armas.
+E Siento llegar tarde, el _tráfico_ era horrible.
+E Los _semáforos_ no funcionan.
+E La nueva ley debería reducir el _tráfico_ de animales salvajes.
+C transporte = El transporte público es barato aquí.
+C comercio (legal) = El comercio entre los dos países está creciendo.
+C atasco = Estábamos parados en un atasco.
+T Si después de *traffic* aparece *in* y una mercancía prohibida, es _tráfico ilegal_.
+T El _tráfico_ puede ser *heavy* (intenso) o *light* (escaso).
+I No digas «many traffic» ni «traffics». Lo correcto es *a lot of traffic*.
+I Para el _tráfico ilegal_, en las noticias se escribe más *trafficking*: *drug trafficking*.
+
+@ hide | Esconder • Piel (de animal)
+X Idea principal: *hide* significa _esconder_ o _esconderse_, es decir, hacer que nadie vea algo. Un significado muy distinto es la _piel_ de un animal.
+X Formas: *hide*, *hid*, *hidden*.
+X Con el significado de _piel_, *hide* es la de un animal grande, por ejemplo, una vaca: *a cow's hide*. Con ella se fabrica *leather*.
+E _Escondió_ el regalo debajo de la cama.
+E Las botas están hechas de _piel_ de búfalo.
+E Al gato le gusta _esconderse_ en el armario.
+E ¿Dónde has _escondido_ el chocolate?
+E Los elefantes tienen la _piel_ gruesa.
+C piel (de una persona) = Los bebés tienen la piel suave.
+C cuero = Se compró una chaqueta de cuero.
+C enseñar, mostrar = Enséñame tu dibujo.
+T El juego del escondite es *hide-and-seek*: uno se _esconde_ y el otro busca.
+T Si delante de *hide* hay un animal o *thick*, es la _piel_; si no, casi siempre significa _esconder_.
+I La piel de una persona es *skin*, no *hide*.
+I _Esconderse_ es simplemente *hide*: *He is hiding.* Normalmente no se añade la palabra *himself*.
+
+@ carriage | Vagón • Carruaje
+X Idea principal: *carriage* es algo que transporta personas: un _vagón_ de tren o un _carruaje_ tirado por caballos.
+X El significado de _vagón_ es británico. Los estadounidenses llaman *car* al _vagón_ de pasajeros.
+X El _carruaje_ se precisa con *horse-drawn*: *a horse-drawn carriage* — un _carruaje_ de caballos.
+E Nuestros asientos están en el último _vagón_.
+E La reina llegó en un _carruaje_ dorado.
+E Este tren tiene ocho _vagones_.
+E Dos caballos blancos tiraban del _carruaje_.
+E ¿Hay un _vagón_ silencioso en este tren?
+C tren = El tren está lleno.
+C carro = El burro tira de un carro.
+C compartimento = Nuestro compartimento tiene cuatro camas.
+T Si al lado aparece *train* o *seat*, es un _vagón_; si aparece *horses*, *king* o *queen*, un _carruaje_.
+T *Cart* es sencillo y lleva carga; *carriage* lleva personas.
+I En esta palabra, ia se pronuncia como una sola i breve, igual que en la palabra *marriage*.
+I Para los británicos, un _vagón_ de mercancías es *wagon*, no *carriage*.
+
+@ true | Verdadero • Auténtico • Fiel
+X Idea principal: *true* es lo que corresponde a la verdad: una historia _verdadera_, un amigo _auténtico_ o una persona _fiel_, que no falla.
+X Delante de *love*, *friend* o *reason* significa _auténtico_: *true love* — amor _auténtico_.
+X _Fiel_ a alguien es *true to*: *true to his wife* — _fiel_ a su mujer.
+E ¿Es _verdadera_ esta historia?
+E Un amigo _auténtico_ siempre ayuda.
+E Se mantuvo _fiel_ a sus principios.
+E Es _verdad_ que se muda a Canadá.
+E Ahora sabemos el _auténtico_ motivo.
+C falso = La noticia era falsa.
+C real, de verdad = ¿Es oro de verdad?
+C verdad = Dime la verdad.
+T En los ejercicios, *true or false* significa «_verdadero_ o falso».
+T El sustantivo es *truth* (_verdad_); el adverbio, *truly* (_verdaderamente_), sin la letra e.
+I Di *That's true* — es _verdad_. A una persona que tiene razón se le dice *You're right*, no «you're true».
+I *A dream come true* significa un sueño hecho _realidad_.
+
+@ laundry | Colada • Lavandería
+X Idea principal: *laundry* es la _colada_, la ropa que hay que lavar o que está recién lavada, y también el negocio que la lava, la _lavandería_.
+X Hacer la _colada_ se dice *do the laundry*.
+X Con el significado de _colada_, la palabra es incontable: *some laundry*, *a pile of laundry* — un montón de _ropa para lavar_.
+E Hago la _colada_ los domingos.
+E El hotel manda las sábanas a una _lavandería_.
+E Hay _colada_ limpia en la cama.
+E Trabaja en una _lavandería_ cerca del hospital.
+E En nuestra ciudad han cerrado dos _lavanderías_.
+C colada, ropa lavada o para lavar (GB) = Tiende la colada fuera.
+C lavandería de autoservicio = La lavandería de autoservicio está abierta hasta las diez.
+C ropa = Esta ropa está sucia.
+T Con *do*, *dirty*, *clean* o *fold* es la _colada_; con *in a* o *to a*, la _lavandería_.
+T En las casas británicas oirás a menudo *do the washing*, que es lo mismo que *do the laundry*.
+I No digas «laundries» para hablar de la ropa. El plural solo sirve para las _lavanderías_.
+I La ropa interior es *underwear*, y la ropa de cama, *bed linen* o *bedding*, no *laundry*.
+
+@ drive away | Irse (en coche) • Ahuyentar
+X Idea principal: *drive away* es _irse_ en coche. Con complemento también significa _ahuyentar_, hacer que alguien o algo se marche.
+X Formas: *drive away*, *drove away*, *driven away*.
+X Se puede _ahuyentar_ tanto a animales como a clientes: *High prices drive away customers.* — Los precios altos _ahuyentan_ a los clientes.
+E Subió al coche y _se fue_.
+E El perro _ahuyentó_ al zorro.
+E ¡No _te vayas_ sin tu bolso!
+E El humo _ahuyentará_ a los mosquitos.
+E El ruido _ahuyentó_ a los pájaros.
+C salir, marcharse = Salimos a las seis.
+C irse en coche, arrancar = El taxi arrancó y se fue.
+C atraer = Las flores atraen a las abejas.
+T Si *drive away* no lleva complemento, significa _irse_; si lo lleva (*the fox*, *customers*), normalmente _ahuyentar_.
+T El pronombre va en medio: *drive them away* — _ahuyentarlos_.
+I _Irse_ en tren o en avión no es *drive away*. Di *leave* o *go away*.
+I El pasado es *drove*, no «drived».
+
+@ soft | Blando • Suave (voz, música)
+X Idea principal: *soft* significa _blando_, agradable al tacto. Si se habla de la voz, la música o un sonido, significa _suave_, bajo.
+X Si se habla de la luz o de un color, también significa _suave_: *soft light* — luz _suave_.
+X *A soft drink* es un _refresco_, una bebida sin alcohol.
+E Esta almohada es muy _blanda_.
+E Habló con voz _suave_.
+E En el restaurante sonaba música _suave_.
+E La mantequilla está demasiado _blanda_.
+E ¿Quiere un _refresco_?
+C duro; difícil = El pan está duro.
+C alto, fuerte (sonido) = La radio está demasiado alta.
+C silencioso, tranquilo = Por la noche esto es muy tranquilo.
+T Contrarios: _blando_ — *hard*, _suave_ — *loud*.
+T El adverbio es *softly*: *speak softly* — hablar _suavemente_, en voz baja.
+I Una habitación silenciosa es *a quiet room*, no *a soft room*. *Soft* se dice del sonido mismo.
+I El verbo es *soften* — _ablandar_. La letra t no se pronuncia.
+
+@ manner | Manera • Modales
+X Idea principal: *manner*, en singular, es la _manera_ de hacer algo o la actitud de una persona. En plural, *manners* son los _modales_.
+X El significado de _manera_ va con *in*: *in a polite manner* — de _manera_ educada.
+X Los buenos _modales_ son *good manners*; los malos, *bad manners*.
+E Respondió de _manera_ tranquila.
+E Los niños tienen buenos _modales_.
+E Hablar con la boca llena es de malos _modales_.
+E El trabajo se hizo de _manera_ profesional.
+E ¿Dónde están tus _modales_? ¡Da las gracias!
+C manera, forma; camino = Esta es la forma más rápida de aprender.
+C comportamiento = Su comportamiento en el colegio es bueno.
+C educado, amable = El camarero fue muy educado.
+T La s final cambia el significado: *manner* — _manera_, *manners* — _modales_.
+T En el día a día, «la _manera_ de» suele ser *way*; *manner* suena formal.
+I No digas «he has a good manner» si te refieres a la buena educación. Lo correcto es *he has good manners*.
+I *Manner* y *manor* (casa señorial) se pronuncian igual.
+
+@ far | Lejos • Mucho (mejor)
+X Idea principal: *far* significa _lejos_. Delante de un comparativo significa _mucho_: *far better* — _mucho_ mejor.
+X El comparativo es *further* o *farther* — _más lejos_.
+X Para preguntar por la distancia se usa *How far*: *How far is it?* — ¿A qué _distancia_ está?
+E ¿Está _lejos_ de aquí la playa?
+E Este libro es _mucho_ mejor que la película.
+E No vivimos _lejos_ de la estación.
+E La carretera nueva es _mucho_ más segura.
+E ¿Qué _distancia_ puedes nadar?
+C cerca = La tienda está cerca de mi casa.
+C largo; mucho tiempo = Es un camino largo.
+C mucho = Hoy me encuentro mucho mejor.
+T Si después de *far* aparece *better*, *more* u otro comparativo, tradúcelo por _mucho_.
+T *So far* significa _hasta ahora_: *So far, so good.*
+I Con un número no se usa *far*: *It's two kilometres away*, no «It's two kilometres far».
+I En las frases afirmativas se suele decir *a long way*: *It's a long way from here.* *Far* es más frecuente en preguntas y negaciones.
+
+@ further | Más lejos, más adelante • Adicional
+X Idea principal: *further* es el comparativo de *far* — _más lejos_. Delante de un sustantivo significa _adicional_, otro más.
+X Para la distancia sirven tanto *further* como *farther*. Con el significado de _adicional_ solo sirve *further*.
+X En textos formales, la información _adicional_ es *further information* o *further details*.
+E Ya no puedo ir _más lejos_ andando.
+E Para información _adicional_, llame a este número.
+E El banco está un poco _más adelante_ en esta calle.
+E ¿Tiene alguna _otra_ pregunta?
+E El museo está cerrado hasta _nuevo_ aviso.
+C lejos = Mi colegio no está lejos.
+C más = ¿Puedo tomar un poco más de té?
+C extra, de más = Necesitamos una silla extra.
+T Si después de *further* hay un sustantivo (*information*, *questions*), tradúcelo por _adicional_ u _otro_.
+T Si al lado aparece *walk*, *go* o *down the road*, tradúcelo por _más lejos_ o _más adelante_.
+I El superlativo es *furthest* o *farthest* — _el más lejano_.
+I Para los británicos, *further education* son los estudios después del colegio, pero no en la universidad; los universitarios son *higher education*.
+
+@ workshop | Taller (lugar de trabajo) • Taller (curso práctico)
+X Idea principal: *workshop* es un lugar donde se trabaja con herramientas, un _taller_. También se llama así una clase en la que se aprende haciendo, un _taller_ práctico.
+X Participar en un _taller_ práctico se dice *attend* o *take part in*: *attend a workshop*.
+X El tema se añade con *on* o con una palabra delante: *a workshop on stress*, *a dance workshop*.
+E El abuelo está en su _taller_.
+E Participé en un _taller_ de fotografía.
+E El _taller_ está lleno de herramientas viejas.
+E El _taller_ de cocina saludable dura dos horas.
+E El festival ofrece _talleres_ gratuitos para niños.
+C taller mecánico; garaje = Mi coche está en el taller mecánico.
+C conferencia, clase magistral = La conferencia fue demasiado larga.
+C fábrica = Su padre trabaja en una fábrica de zapatos.
+T Si aparece *tools*, madera o reparaciones, es un _taller_ de trabajo; si aparece *attend*, *on* o un tema, un _curso práctico_.
+T *Lecture* se escucha; en *workshop*, los participantes trabajan ellos mismos.
+I Aunque la palabra contiene *shop*, no es una tienda.
+I El _taller_ de un pintor suele ser *studio*, no *workshop*.
+
+@ fairly | Bastante • De forma justa
+X Idea principal: *fairly* delante de un adjetivo significa _bastante_; después de un verbo, _de forma justa_, con justicia.
+X _Bastante_ es un grado medio: más que «un poco», pero menos que «muy».
+X El significado _de forma justa_ viene del adjetivo *fair* (_justo_): *a fair price*.
+E La habitación es _bastante_ grande.
+E El profesor trata a todos _de forma justa_.
+E Lo conozco _bastante_ bien.
+E Se repartieron el dinero _de forma justa_.
+E El autobús pasa _bastante_ a menudo.
+C bastante = La película fue bastante buena.
+C muy = Esta calle es muy estrecha.
+C sinceramente = Dime sinceramente lo que piensas.
+T Fíjate en la posición: *fairly* + *big* — _bastante_, *treat* + persona + *fairly* — _de forma justa_.
+T De menos a más: *a bit* — *fairly* — *very*.
+I «Sinceramente» o «para ser sincero» es *honestly* o *to be honest*, no *fairly*.
+I *Fairly* no se pone delante de un comparativo: di *a bit bigger*, no «fairly bigger».
+
+@ cover up | Tapar • Encubrir
+X Idea principal: *cover up* es cubrir algo para que no se vea: _tapar_ el cuerpo o una cosa, o _encubrir_ un error o un delito.
+X Sin complemento significa _taparse_, protegerse con ropa: *Cover up, it's sunny!*
+X _Encubrir_ suele ser una mala acción: *cover up a mistake* — _encubrir_ un error.
+E _Tapa_ las plantas esta noche, va a hacer frío.
+E La empresa intentó _encubrir_ el accidente.
+E _Tápate_ cuando estés al sol o te quemarás.
+E Mintió para _encubrir_ su error.
+E _Tapó_ el agujero con un cuadro.
+C cubrir = La nieve cubrió los campos.
+C esconder, ocultar = No puede ocultar su alegría.
+C admitir, reconocer = Admitió su error.
+T Si el complemento es *mistake*, *crime* o *truth*, significa _encubrir_; si es una planta, el cuerpo o un agujero, _tapar_.
+T El sustantivo *cover-up*, con guion, es un _encubrimiento_ de la verdad.
+I El pronombre va en medio: *cover it up*, no «cover up it».
+I «Cubrir», sin más, es *cover*; *up* añade que se cubre por completo o para ocultar.
+
+@ tongue | Lengua (de la boca) • Lengua (idioma)
+X Idea principal: *tongue* es la _lengua_ de la boca. Como se habla con ella, la palabra también puede significar _lengua_ en el sentido de idioma, igual que en español.
+X Con el significado de _idioma_ se usa casi siempre con *mother* o *native*: *mother tongue* — _lengua_ materna.
+X También los zapatos y las llamas tienen *tongue*: en español, la _lengüeta_ del zapato y la _lengua_ de fuego.
+E El médico me miró la _lengua_.
+E El letón es mi _lengua_ materna.
+E Me quemé la _lengua_ con la sopa.
+E Hablaban en una _lengua_ extranjera.
+E Con el calor, los perros tenían la _lengua_ fuera.
+C idioma, lengua = ¿Cuántos idiomas hablas?
+C boca = Abra la boca, por favor.
+C diente = Se me mueve un diente.
+T Si delante aparece *mother*, *native* o *foreign*, es un _idioma_; si no, la _lengua_ de la boca.
+T La expresión *It's on the tip of my tongue* es igual que en español: lo tengo en la punta de la _lengua_.
+I La palabra habitual para idioma es *language*: *I speak two languages*, no «two tongues».
+I Se pronuncia más o menos «tang», con una a breve: las letras finales ue no se leen.
+
+@ hunch | Corazonada • Encorvarse
+X Idea principal: *hunch* como sustantivo es una _corazonada_, una sensación sin pruebas. Como verbo significa _encorvarse_, doblar la espalda hacia delante.
+X Tener una _corazonada_ se dice *have a hunch*: *I have a hunch that…* — tengo la _corazonada_ de que…
+X Si se habla de la postura, se dice a menudo *hunched over*: _encorvado_ sobre algo.
+E Tenía la _corazonada_ de que llamarías.
+E No _te encorves_ delante del ordenador.
+E Mi _corazonada_ era acertada.
+E Estaba sentado, _encorvado_ sobre sus libros.
+E El detective siguió una _corazonada_ y encontró el anillo.
+C suposición; adivinar = ¡Adivina!
+C sensación, sentimiento = Tengo una mala sensación sobre esto.
+C doblar, inclinar = Dobla las rodillas.
+T Si delante aparece *a* o *my*, es una _corazonada_; si después aparece *back*, *shoulders* u *over*, se trata de la postura, de _encorvarse_.
+T *Hunch* se basa en una sensación; *guess* puede ser una suposición totalmente al azar.
+I *Hunch* es una palabra coloquial. De manera más formal, una _corazonada_ es *intuition* o *suspicion*.
+I No la confundas con *lunch*: solo cambia la primera letra.
+
+@ discount | Descuento • Descartar
+X Idea principal: *discount* como sustantivo es un _descuento_ en el precio. Como verbo, en lenguaje formal, significa _descartar_ una idea o una posibilidad, no tenerla en cuenta.
+X El acento ayuda: _descuento_ es DIScount; _descartar_ suele ser disCOUNT.
+X La cantidad del _descuento_ se pone delante: *a 20% discount* — un _descuento_ del 20 %.
+E ¿Hay _descuento_ para estudiantes?
+E No _descartes_ su idea demasiado rápido.
+E Me hicieron un _descuento_ del diez por ciento en estos zapatos.
+E La policía _descartó_ su versión.
+E La tienda ofrece grandes _descuentos_ en enero.
+C rebajas; venta = Las rebajas de verano empiezan mañana.
+C ignorar, no hacer caso = Ignoró mi mensaje.
+C reembolso = Quiero un reembolso.
+T Si al lado hay un precio o un porcentaje, es un _descuento_; si aparece *idea*, *possibility* o *story*, significa _descartar_.
+T *Discounted price* es un precio _rebajado_.
+I El producto se añade con *on*: *a discount on shoes* — un _descuento_ en zapatos.
+I No confundas: *sale* es la época en la que muchas cosas son más baratas; *discount* es la rebaja en sí.
+
+@ fork | Tenedor • Bifurcación
+X Idea principal: *fork* es un _tenedor_. El lugar donde un camino se divide en dos tiene una forma parecida: es una _bifurcación_.
+X En el jardín, *fork* o *garden fork* es una _horca_ para remover la tierra.
+X La _bifurcación_ se precisa con *in the road* o *in the path*: *a fork in the road*.
+E Para el filete necesitas cuchillo y _tenedor_.
+E En la _bifurcación_, gira a la izquierda.
+E No hay _tenedores_ limpios en el cajón.
+E Llegamos a una _bifurcación_ y nos paramos.
+E Removió la tierra del jardín con una _horca_.
+C cuchara = Remuévelo con una cuchara.
+C cuchillo = Este cuchillo no corta bien.
+C cruce = En el cruce, sigue recto.
+T En la mesa es un _tenedor_; con las palabras *road*, *path* o *left*, una _bifurcación_.
+T Di *a knife and fork*: en inglés, el cuchillo va primero y no hace falta repetir *a*.
+I *Fork* son dos caminos que salen de uno; *crossroads*, el lugar donde los caminos se cruzan.
+I «Comer con _tenedor_» es *eat with a fork*, con el artículo *a*.
+
+@ strange | Extraño • Desconocido
+X Idea principal: *strange* significa _extraño_, poco común. Si se habla de un lugar o de una persona, también puede significar _desconocido_.
+X _Desconocido_ para alguien es *strange to*: *The city was strange to me.* — La ciudad me resultaba _desconocida_.
+X La palabra *stranger* tiene dos significados: el comparativo _más extraño_ y el sustantivo _desconocido_: *He is a stranger.*
+E Anoche tuve un sueño _extraño_.
+E No podía dormir en una cama _desconocida_.
+E Es _extraño_ que no haya llamado.
+E No te subas a un coche _desconocido_.
+E Esta leche tiene un olor _extraño_.
+C raro, extravagante (coloquial) = Qué pregunta tan rara.
+C extranjero = Habla dos lenguas extranjeras.
+C conocido, familiar = Tu cara me resulta familiar.
+T Si quiere decir «que no se conoce» (*a strange house*, *a strange town*), tradúcelo por _desconocido_; si quiere decir «poco común», por _extraño_.
+T Contrarios: _extraño_ — *normal*, _desconocido_ — *familiar*.
+I Una lengua extranjera es *a foreign language*, no «a strange language».
+I *A strange man* puede ser tanto un hombre _extraño_ como un _desconocido_. Es más claro *a man I don't know*.
+
+@ nurse | Enfermera, enfermero • Amamantar
+X Idea principal: *nurse* es una _enfermera_ o un _enfermero_. El verbo significa _cuidar_ a un enfermo o _amamantar_ a un bebé.
+X La palabra inglesa sirve tanto para una mujer como para un hombre. Si hace falta precisar, se dice *a male nurse* — un _enfermero_.
+X El significado de _amamantar_ se reconoce por las palabras *baby* o *mother*: *a nursing mother* — una madre que _amamanta_.
+E La _enfermera_ me tomó la temperatura.
+E Está _amamantando_ al bebé en la habitación de al lado.
+E Mi hermano es _enfermero_.
+E Las _enfermeras_ también trabajan de noche.
+E _Cuidó_ a su padre enfermo durante un año.
+C médico = El médico lo atenderá ahora.
+C dar el pecho = Dio el pecho a todos sus hijos.
+C cuidar = ¿Puedes cuidar a mi gato?
+T Si después de *nurse* aparece *the baby*, suele significar _amamantar_; si aparece *a sick person*, _cuidar_.
+T *Nursery* es una guardería o el cuarto de los niños, pero el cuidado de los enfermos es *nursing*.
+I En el día a día, _amamantar_ se dice de forma más clara con *breastfeed*.
+I En un hospital, para llamar a una _enfermera_ se puede decir simplemente *Nurse!*, y a un médico, *Doctor!*
+
+@ link | Enlace (en internet) • Eslabón
+X Idea principal: *link* es algo que une: un _enlace_ en una página web, un _eslabón_ de una cadena o una _relación_ entre dos cosas.
+X La _relación_ se expresa con *between*: *a link between smoking and cancer* — una _relación_ entre el tabaco y el cáncer.
+X Como verbo, *link* significa _relacionar_ o _unir_: *The bridge links the two towns.*
+E Haz clic en este _enlace_.
+E Un _eslabón_ de la cadena está roto.
+E Te he enviado un _enlace_ al vídeo.
+E El joyero quitó dos _eslabones_ de la pulsera de mi reloj.
+E Un túnel _une_ la isla con el continente.
+C cadena = El perro está atado con una cadena.
+C conexión; relación = La conexión a internet es lenta.
+C sitio web = Nuestro sitio web es nuevo.
+T Si al lado aparece *click* o *send*, es un _enlace_; si aparece *chain*, un _eslabón_.
+T *The weakest link* es el _eslabón_ más débil, también si se habla de una persona de un equipo.
+I Un _enlace_ se abre con *click on*: *click on the link*. También se puede decir *click the link*.
+I El destino del _enlace_ se añade con *to*: *a link to the page* — un _enlace_ a la página.
+
+@ project | Proyecto • Prever • Proyectar
+X Idea principal: *project* como sustantivo es un _proyecto_, un trabajo planificado. Como verbo es «lanzar hacia delante»: _prever_ el futuro o _proyectar_ una imagen en una pantalla.
+X El acento cambia: el sustantivo es PROject; el verbo, proJECT.
+X El significado de _prever_ va a menudo en voz pasiva: *is projected to grow* — se _prevé_ que crezca.
+E Nuestro _proyecto_ escolar trata sobre los ríos.
+E Se _prevé_ que las ventas aumenten el próximo año.
+E _Proyectaron_ la película en una pared blanca.
+E Está trabajando en dos _proyectos_.
+E El _proyecto_ tiene que estar listo para junio.
+C plan = ¿Qué plan tienes para hoy?
+C predecir = Nadie puede predecir el futuro.
+C pantalla = La pantalla está demasiado oscura.
+T Si al lado hay cifras y se habla del futuro, significa _prever_; si aparece *onto* y una pared o una pantalla, _proyectar_.
+T El aparato que _proyecta_ una imagen es *projector* — un proyector.
+I Trabajar en un _proyecto_ es *work on a project*, no «work at a project».
+I El borrador de una ley o de un contrato no es *project*, sino *draft*.
+
+@ tour | Visita, recorrido • Gira
+X Idea principal: *tour* es un viaje o un paseo por varios lugares: para los turistas, una _visita_ o un _recorrido_; para los músicos, una _gira_.
+X Una _visita_ con guía es *a guided tour*, y el lugar se añade con *of*: *a tour of the castle*.
+X Estar de _gira_ se dice *be on tour*, sin artículo.
+E Hicimos un _recorrido_ por el casco antiguo.
+E El grupo está de _gira_ por Japón.
+E La _visita_ al museo es en inglés.
+E Su primera _gira_ mundial empieza en marzo.
+E _Recorrieron_ Italia en coche.
+C viaje, excursión = Hicimos una excursión al lago.
+C viaje, trayecto = El viaje duró cinco horas.
+C guía = Nuestro guía era muy gracioso.
+T Si al lado aparece *guided*, *museum* o *city*, es una _visita_; si aparece *band*, *concert* o *world*, una _gira_.
+T *Tour* suele pasar por varios lugares seguidos; *trip* puede ser a un solo lugar.
+I Una excursión del colegio es *a school trip*, no *a school tour*.
+I Di *a tour of London*, no «a tour in London», si se visita la ciudad misma.
+
+@ magazine | Revista • Cargador (de un arma)
+X Idea principal: *magazine* suele ser una _revista_ para leer. Si se habla de armas, es el _cargador_ donde se meten las balas.
+X El tipo de _revista_ lo indica la palabra de delante: *a sports magazine*, *a women's magazine*.
+X Los dos significados vienen de una misma idea, «almacén»: uno guarda artículos; el otro, balas.
+E Leo esta _revista_ todos los meses.
+E El soldado puso un _cargador_ nuevo en su arma.
+E En la sala de espera hay algunas _revistas_ viejas.
+E El _cargador_ estaba vacío, así que no pudo disparar.
+E Su foto está en la portada de una _revista_.
+C periódico = Papá lee el periódico durante el desayuno.
+C tienda = La tienda cierra los domingos.
+C revista científica; diario = El artículo se publicó en una revista médica.
+T Si al lado aparece *read*, *cover* o *article*, es una _revista_; si aparece *gun* o *soldier*, un _cargador_.
+T *Magazine* trata de moda, deporte y entretenimiento; *journal*, de ciencia.
+I *Magazine* no es una tienda ni unos grandes almacenes. Una tienda es *shop* o *store*.
+I Di *in a magazine* (en un artículo), pero *on the cover* (en la portada).
+
+@ drain | Desagüe • Escurrir • Agotar (las fuerzas)
+X Idea principal: *drain* tiene que ver con un líquido que se va. El sustantivo es un _desagüe_; el verbo, _escurrir_ el agua y, en sentido figurado, _agotar_ las fuerzas.
+X En la cocina, *drain* se usa con la pasta, las patatas y las verduras: quitarles el agua.
+X Una persona que ya no tiene fuerzas está *drained* — _agotada_, y un trabajo que cansa mucho es *draining*.
+E El pelo está atascando el _desagüe_.
+E _Escurre_ la pasta y añade la salsa.
+E La larga reunión _agotó_ toda mi energía.
+E No tires aceite por el _desagüe_.
+E Después del examen me sentía completamente _agotado_.
+C fregadero, lavabo = Las tazas están en el fregadero.
+C tubería = La tubería gotea.
+C verter, echar = Echa la leche en el vaso.
+T Si después de *drain* hay comida, significa _escurrir_; si aparece *energy* o *strength*, _agotar_.
+T El sustantivo se reconoce por *the*: *the drain is blocked* — el _desagüe_ está atascado.
+I La expresión *down the drain* significa «_a la basura, desperdiciado_»: *All that money went down the drain.*
+I El _desagüe_ es el agujero o la tubería; el fregadero es *sink*. No los confundas.
+
+@ settlement | Asentamiento • Acuerdo • Liquidación (de un pago)
+X Idea principal: *settlement* viene de *settle* (establecerse; resolver). Es un _asentamiento_ donde la gente empieza a vivir, un _acuerdo_ en un conflicto o la _liquidación_ de una factura.
+X Llegar a un _acuerdo_ se dice con *reach*: *reach a settlement* — llegar a un _acuerdo_.
+X El significado de _liquidación_ es formal, propio de bancos y empresas.
+E En esta isla hubo un _asentamiento_ vikingo.
+E Las dos empresas llegaron a un _acuerdo_.
+E La _liquidación_ de la factura tardó dos semanas.
+E Los primeros _asentamientos_ estaban cerca del río.
+E Recibió una gran suma en el _acuerdo_ de divorcio.
+C pueblo = Mis abuelos viven en un pueblo.
+C acuerdo, contrato = Firmamos el acuerdo.
+C pago = El pago ha llegado.
+T En historia y arqueología es un _asentamiento_; con *court*, *divorce* o *reach*, un _acuerdo_; con *bill* o *account*, una _liquidación_.
+T El verbo es *settle*: *settle a bill* — _liquidar_ una factura.
+I En el día a día, para una factura di *pay the bill*; aquí *settlement* suena muy formal.
+I Se escribe con dos t seguidas de una e: *settlement*, no «settlment».
+
+@ conclusion | Conclusión (deducción) • Conclusión (final)
+X Idea principal: *conclusion* es lo que llega al final: el resultado de pensar, una _conclusión_, o la parte _final_ de un texto o de un acto.
+X Sacar una _conclusión_ se dice con *come to* o *draw*: *come to the conclusion that…* — llegar a la _conclusión_ de que…
+X *In conclusion*, al final de un discurso o un texto, significa _en conclusión_, para terminar.
+E Llegué a la _conclusión_ de que él tenía razón.
+E La _conclusión_ de tu redacción es demasiado corta.
+E ¿Qué _conclusiones_ podemos sacar de esto?
+E En _conclusión_, me gustaría daros las gracias a todos.
+E Nos quedamos hasta el _final_ del espectáculo.
+C final, fin = Lloré al final de la película.
+C decisión = ¿Has tomado una decisión?
+C introducción = Lee primero la introducción.
+T Si después de *conclusion* aparece *that*, es una _deducción_; si aparece *of* y un texto o un acto, es el _final_.
+T Una redacción: *introduction* al principio, *conclusion* al final.
+I Di *come to a conclusion* o *draw a conclusion*, no «make a conclusion».
+I *Jump to conclusions* significa _sacar conclusiones precipitadas_.
+
+@ send off | Enviar • Expulsar (del campo)
+X Idea principal: *send off* es mandar fuera: una carta o un paquete, _enviar_; a un jugador, _expulsar_ del campo.
+X En el fútbol se usa a menudo en voz pasiva: *be sent off* — ser _expulsado_, normalmente con tarjeta roja.
+X Formas: *send off*, *sent off*, *sent off*.
+E _Envié_ la solicitud ayer.
+E El árbitro _expulsó_ a dos jugadores.
+E ¿Has _enviado_ el paquete?
+E Lo _expulsaron_ en la primera parte.
+E _Envía_ el formulario el viernes a más tardar.
+C enviar, mandar = Mándame un mensaje.
+C despedir (a quien se va) = La despedimos en el aeropuerto.
+C recibir = ¿Recibiste mi correo electrónico?
+T Si el complemento es *letter*, *form* o *parcel*, significa _enviar_; si es *player*, _expulsar_.
+T *Send off for something* significa _solicitar_ o pedir algo por correo.
+I El pronombre va en medio: *send it off*, no «send off it».
+I Para _expulsar_, los estadounidenses suelen decir *eject*: *He was ejected from the game.*
