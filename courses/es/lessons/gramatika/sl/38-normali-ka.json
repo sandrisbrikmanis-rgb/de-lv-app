@@ -1,0 +1,483 @@
+{
+ "id": "pageWishMore",
+ "title": "Normalno je, da … / ni treba, da …",
+ "subtitle": "es normal que, no hace falta que, sin que",
+ "intro": "Subjunktiv (*venga*, *esté*) že poznaš. Tukaj je še nekaj pogostih primerov, v katerih ga potrebuješ: ocena, potreba, dovoljenje in pogoj.",
+ "sections": [
+  {
+   "title": "Kratek pregled",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es normal que estés cansado.",
+       "Normalno je, da si utrujen."
+      ],
+      [
+       "No hace falta que vengas.",
+       "Ni treba, da prideš."
+      ],
+      [
+       "Deja que los niños jueguen.",
+       "Pusti, da se otroci igrajo."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Povsod sta dva dela, povezana z besedo *que*, in v vsakem je drug osebek. Če osebka ne imenujemo, zadostuje nedoločnik: *Es normal estar cansado.* — Normalno je biti utrujen."
+    }
+   ]
+  },
+  {
+   "title": "Besedišče",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "llorar",
+       "jokati"
+      ],
+      [
+       "terminar",
+       "končati, končati se"
+      ],
+      [
+       "dormir",
+       "spati"
+      ],
+      [
+       "cansado, cansada",
+       "utrujen, utrujena"
+      ],
+      [
+       "raro",
+       "čudno, čuden"
+      ],
+      [
+       "lógico",
+       "logično, logičen"
+      ],
+      [
+       "necesario",
+       "nujno, nujen; potreben"
+      ],
+      [
+       "hace falta",
+       "treba je"
+      ],
+      [
+       "dejar",
+       "pustiti, dovoliti (tudi: odložiti)"
+      ],
+      [
+       "permitir",
+       "dovoliti"
+      ],
+      [
+       "prohibir → *prohíbo*, *prohíbe*",
+       "prepovedati"
+      ],
+      [
+       "sorprender",
+       "presenetiti, presenečati"
+      ],
+      [
+       "preocupar",
+       "skrbeti (koga), vznemirjati"
+      ],
+      [
+       "contestar",
+       "odgovoriti"
+      ],
+      [
+       "cuidar",
+       "paziti na, skrbeti za"
+      ],
+      [
+       "el móvil",
+       "mobilni telefon"
+      ],
+      [
+       "la reunión",
+       "sestanek"
+      ],
+      [
+       "la verdad",
+       "resnica"
+      ],
+      [
+       "fumar",
+       "kaditi"
+      ],
+      [
+       "alguien",
+       "nekdo, kdo"
+      ],
+      [
+       "temprano",
+       "zgodaj"
+      ],
+      [
+       "llover → *llueva*",
+       "deževati"
+      ],
+      [
+       "su",
+       "njegov, njen; svoj"
+      ],
+      [
+       "seguro",
+       "zagotovo (tudi: varen, prepričan)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ocena: *es normal que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Za zvezo *es* + pridevnik + *que* uporabimo subjunktiv, kadar nekaj ocenjujemo. Tako je tudi takrat, ko se to res dogaja."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*es normal que*",
+       "normalno je, da"
+      ],
+      [
+       "*es raro que*",
+       "čudno je, da"
+      ],
+      [
+       "*es lógico que*",
+       "logično je, da"
+      ],
+      [
+       "*es probable que*",
+       "verjetno je, da; verjetno"
+      ],
+      [
+       "*es una pena que*",
+       "škoda, da"
+      ],
+      [
+       "*qué bien que*",
+       "kako dobro, da"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es raro que Ana no conteste.",
+       "Čudno je, da Ana ne odgovori."
+      ],
+      [
+       "Es probable que llueva mañana.",
+       "Verjetno je, da bo jutri deževalo."
+      ],
+      [
+       "¡Qué bien que estés aquí!",
+       "Kako dobro, da si tukaj!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Če poveš, da je nekaj res ali jasno, ostane navadna oblika: *es verdad que*, *está claro que*, *seguro que*: *Seguro que Ana viene.* — Ana bo zagotovo prišla."
+    }
+   ]
+  },
+  {
+   "title": "Potreba: *hace falta que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace falta que*",
+       "treba je, da"
+      ],
+      [
+       "*no hace falta que*",
+       "ni treba, da"
+      ],
+      [
+       "*es necesario que*",
+       "nujno je, da"
+      ],
+      [
+       "*conviene que*",
+       "priporočljivo je, da"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace falta que alguien compre pan.",
+       "Treba je, da nekdo kupi kruh."
+      ],
+      [
+       "Hace falta comprar leche.",
+       "Treba je kupiti mleko."
+      ],
+      [
+       "Conviene que llegues temprano.",
+       "Priporočljivo je, da prideš zgodaj."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dovoliti in prepovedati",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pogosteje uporabimo krajši način: *me, te, le* … + *dejar, permitir, prohibir* + nedoločnik, brez predloga. Pri glagolu *dejar* rečemo tudi *lo, la*: *La dejo salir.* — Dovolim ji iti ven. Mogoča je tudi zveza z besedo *que* in subjunktivom."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi madre no me deja salir.",
+       "Moja mati mi ne dovoli iti ven."
+      ],
+      [
+       "Mi madre no deja que los niños salgan.",
+       "Moja mati ne dovoli, da gredo otroci ven."
+      ],
+      [
+       "El médico me prohíbe fumar.",
+       "Zdravnik mi prepoveduje kaditi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Prepovedano je“ povemo z glagolom *estar*: *Está prohibido fumar.* — Kajenje je prepovedano. Na napisih je pogosto samo *Prohibido fumar*."
+    }
+   ]
+  },
+  {
+   "title": "Čustva: *me sorprende que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ti izrazi se tvorijo tako kot *me gusta que*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me sorprende que*",
+       "preseneča me, da"
+      ],
+      [
+       "*me preocupa que*",
+       "skrbi me, da"
+      ],
+      [
+       "*me molesta que*",
+       "moti me, da"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me sorprende que Luis cante tan bien.",
+       "Preseneča me, da Luis tako dobro poje."
+      ],
+      [
+       "Me preocupa que el niño no coma.",
+       "Skrbi me, da otrok ne jé."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sin que*, *siempre que*, *en caso de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Za zvezami *sin que*, *en caso de que* in *siempre que* (pod pogojem, da) uporabljamo subjunktiv. Za zvezo *después de que* ga uporabimo, če se bo to šele zgodilo, tako kot za besedo *cuando*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sin que*",
+       "ne da bi"
+      ],
+      [
+       "*siempre que*",
+       "pod pogojem, da"
+      ],
+      [
+       "*en caso de que*",
+       "v primeru, da"
+      ],
+      [
+       "*después de que*",
+       "potem ko"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana sale sin que su madre la vea.",
+       "Ana gre ven, ne da bi jo mati videla."
+      ],
+      [
+       "Te doy mi móvil siempre que lo cuides.",
+       "Svoj telefon ti dam pod pogojem, da boš pazil nanj."
+      ],
+      [
+       "En caso de que llueva, nos quedamos en casa.",
+       "V primeru, da bo deževalo, bomo ostali doma."
+      ],
+      [
+       "Te llamo después de que termine la reunión.",
+       "Poklical te bom, potem ko se bo sestanek končal."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*siempre que* z navadno obliko pomeni „vsakič, ko“: *Siempre que voy a Madrid, veo a Ana.* — Vsakič, ko grem v Madrid, se vidim z Ano."
+    }
+   ]
+  },
+  {
+   "title": "*durmamos*, *pidamos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pri glagolih na *-ir*, ki v sedanjiku spremenijo samoglasnik, je v subjunktivu sprememba v vseh osebah. V oblikah *nosotros* in *vosotros* je *i* ali *u*. Izjema je *venir*: *vengamos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*dormir*",
+      "*pedir*",
+      "*sentir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "tú",
+       "duermas",
+       "pidas",
+       "sientas"
+      ],
+      [
+       "él / ella",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "nosotros",
+       "durmamos",
+       "pidamos",
+       "sintamos"
+      ],
+      [
+       "vosotros",
+       "durmáis",
+       "pidáis",
+       "sintáis"
+      ],
+      [
+       "ellos / ellas",
+       "duerman",
+       "pidan",
+       "sientan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá quiere que durmamos.",
+       "Mama hoče, da spimo."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pomembno",
+   "b": [
+    {
+     "t": "text",
+     "s": "Za besedo *si* (če) ostane navadni sedanjik, za zvezama *en caso de que* in *siempre que* (pod pogojem, da) pa potrebujemo subjunktiv: *si llueve*, toda *en caso de que llueva*."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Čudno je, da Pabla ni doma.",
+       "Es raro que Pablo no esté en casa."
+      ],
+      [
+       "Ni treba, da delaš. (z izrazom *hacer falta*)",
+       "No hace falta que trabajes."
+      ],
+      [
+       "Normalno je, da otrok joka.",
+       "Es normal que el niño llore."
+      ],
+      [
+       "Moj oče mi ne pusti peti. (z glagolom *dejar*)",
+       "Mi padre no me deja cantar."
+      ],
+      [
+       "Kako dobro, da lahko pridete! (prijateljem)",
+       "¡Qué bien que podáis venir!"
+      ],
+      [
+       "Skrbi me, da je dedek bolan.",
+       "Me preocupa que el abuelo esté enfermo."
+      ],
+      [
+       "Deček gre ven, ne da bi ga učitelj videl.",
+       "El niño sale sin que el profesor lo vea."
+      ],
+      [
+       "Ana je zagotovo doma. (z besedo *seguro*)",
+       "Seguro que Ana está en casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Priporočeno po strani „Dvom, želje, čustva, ‚tudi če‘“"
+}
