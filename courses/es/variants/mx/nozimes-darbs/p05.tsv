@@ -1,0 +1,24 @@
+b1:2294	la reserva	virsraksts	LABOT	Krājumi • Rezervāts • Atturība	Meksikā rezervācija ir la reservación (kartītē a2:1157 teikts tas pats); šī nozīme jāizņem, trīs paliek	D
+b1:2294	la reserva	x0	LABOT	Galvenā doma: reserva ir krājumi, ko patur vēlākam laikam, un arī dabas rezervāts.	Meksikā rezervācija ir la reservación (kartītē a2:1157 teikts tas pats); šī nozīme jāizņem, trīs paliek	D
+b1:2294	la reserva	e0	LABOT	La reserva natural está cerrada en invierno. = Dabas rezervāts ziemā ir slēgts.	Meksikā rezervācija ir la reservación (kartītē a2:1157 teikts tas pats); šī nozīme jāizņem, trīs paliek	D
+b1:2294	la reserva	e4	LABOT	Tenemos una reserva de agua en la casa. = Mums mājās ir ūdens krājumi.	Meksikā rezervācija ir la reservación (kartītē a2:1157 teikts tas pats); šī nozīme jāizņem, trīs paliek; arī anular vietā saka cancelar	D
+b1:2294	la reserva	c0	LABOT	la reservación = rezervācija = Tengo una reservación para dos personas. – Man ir rezervācija diviem cilvēkiem.	Meksikā rezervācija ir la reservación (kartītē a2:1157 teikts tas pats); šī nozīme jāizņem, trīs paliek	D
+b1:2294	la reserva	t0	LABOT	Ūdens un gāze — krājumi, dzīvnieki un daba — rezervāts, runas veids — atturība.	Meksikā rezervācija ir la reservación (kartītē a2:1157 teikts tas pats); šī nozīme jāizņem, trīs paliek	D
+b1:2294	la reserva	t1	LABOT	Rezervēt galdiņu vai istabu ir hacer una reservación vai vienkārši reservar.	Meksikā rezervācija ir la reservación (kartītē a2:1157 teikts tas pats); šī nozīme jāizņem, trīs paliek	D
+b1:2294	la reserva	i0	LABOT	Rezervācija viesnīcā vai restorānā ir la reservación, nevis la reserva.	Meksikā rezervācija ir la reservación (kartītē a2:1157 teikts tas pats); šī nozīme jāizņem, trīs paliek	D
+b1:2983	el rodeo	c0	LABOT	la desviación = apbraucamais ceļš = Sigue las señales de la desviación. – Seko apbraucamā ceļa zīmēm.	Tās pašas kartītes i1 tagad saka, ka ceļa zīme ir la desviación; c0 ar desvío ir pretrunā	D
+b1:2850	el hecho	t0	LABOT	Ar el vai los priekšā tas ir fakts vai notikums, pie está — gatavs.	Jaunais e3 ir par mājasdarbu, bet padoms runā tikai par ēdienu	S
+b1:1986	el nivel	i1	ATCELT		la planta (planta baja, planta alta) Meksikā lieto; vecais teksts ir patiess, latviešu teksta izmaiņa lieka	S
+b1:2298	el rescate	e0	LABOT	El rescate de los alpinistas duró toda la noche. = Alpīnistu glābšana ilga visu nakti.	montañero ir Spānijas vārds; Meksikā alpinista vai montañista	S
+b1:2590	la sección	e4	LABOT	La sección de damas está en el segundo piso. = Sieviešu apģērbu nodaļa ir trešajā stāvā.	Meksikas veikalos ir departamento/sección de damas, nevis de señoras	S
+b1:2384	el sanitario	e4	LABOT	El sanitario tiene una fuga de agua. = No tualetes poda tek ūdens.	perder agua (tecēt) ir Spānijas lietojums; Meksikā tener una fuga vai tirar agua	S
+b1:3005	inválido	c1	LABOT	vencido = ar beigušos derīguma termiņu = Mi pasaporte está vencido. – Manai pasei ir beidzies derīguma termiņš.	Par dokumentiem Meksikā parasti vencido; caducado saprot	S
+b1:2132	el polo	e1	LABOT	Lleva una playera polo azul y pantalones de mezclilla. = Viņam mugurā ir zils polo krekls un džinsi.	Meksikā kreklu parasti sauc la playera polo; vienu pašu un polo saprot	S
+b1:2564	jurar	kartīte	NERĀDĪT		Meksikā jurar parasti ir tikai zvērēt; lādēties ir decir groserías, maldecir. Tad paliek viena nozīme; jāizlemj	S
+b1:2569	el juramento	kartīte	NERĀDĪT		Meksikā juramento parasti ir tikai zvērests; lamuvārds ir la grosería. Jāizlemj kopā ar jurar	S
+b1:2725	la barra	virsraksts	LABOT	Stienis • Bāra lete • Tāfelīte	Meksikā bagete ir la baguette, bet barra de pan drīzāk ir maizes klaips; x2 jau min šokolādes tāfelīti, ar to var aizstāt	S
+b1:2725	la barra	x0	LABOT	Galvenā doma: barra ir kaut kas garš un taisns: metāla stienis, bāra lete vai šokolādes tāfelīte.	Meksikā bagete ir la baguette, bet barra de pan drīzāk ir maizes klaips; x2 jau min šokolādes tāfelīti, ar to var aizstāt	S
+b1:2725	la barra	x1	LABOT	Šokolādi pērk ar vārdiem una barra de chocolate. Pie letes sēž vai stāv en la barra.	Meksikā bagete ir la baguette, bet barra de pan drīzāk ir maizes klaips; x2 jau min šokolādes tāfelīti, ar to var aizstāt	S
+b1:2725	la barra	x2	LABOT	Arī ziepju gabals ir barra: una barra de jabón.	Meksikā bagete ir la baguette, bet barra de pan drīzāk ir maizes klaips; x2 jau min šokolādes tāfelīti, ar to var aizstāt	S
+b1:2725	la barra	e2	LABOT	Compra dos barras de chocolate. = Nopērc divas šokolādes tāfelītes!	Meksikā bagete ir la baguette, bet barra de pan drīzāk ir maizes klaips; x2 jau min šokolādes tāfelīti, ar to var aizstāt	S
+b1:2725	la barra	t0	LABOT	Pie šokolādes tā ir tāfelīte, bārā — lete, sporta zālē un durvīm — stienis.	Meksikā bagete ir la baguette, bet barra de pan drīzāk ir maizes klaips; x2 jau min šokolādes tāfelīti, ar to var aizstāt	S

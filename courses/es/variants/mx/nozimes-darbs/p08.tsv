@@ -1,0 +1,9 @@
+b2:2404	la banda	e2	LABOT	La playera tiene una banda roja. = Kreklam ir sarkana josla.	nemainīts Spānijas vārds: camiseta → playera (pamati.tsv; citās kartītēs jau tā labots)	D
+b2:2578	complejo	c2	LABOT	completo = pilnīgs; pilns = Necesito la lista completa. – Man vajag pilnu sarakstu.	par viesnīcu Meksikā saka lleno, nevis completo; citā kartītē (completo, c0) tas pats piemērs jau tā nomainīts	D
+b2:2720	cobrar	e1	LABOT	Mi hermana cobra a fin de mes. = Mana māsa saņem algu mēneša beigās.	Meksikā parasti a fin de mes; tā jau ir kartītēs par īri un llegar t1	S
+b2:2720	cobrar	t1	LABOT	Ja blakus ir por hora vai por + pakalpojums, tas ir prasīt samaksu, ja a fin de mes — saņemt algu.	saskaņot ar e1 (a final de mes → a fin de mes)	S
+b2:2693	intervenir	virsraksts	LABOT	Iejaukties • Operēt • Noklausīties	par preču konfiscēšanu Meksikā saka decomisar, incautar, asegurar; bieža trešā nozīme ir intervenir un teléfono (labot kopā ar x1, e2, t0)	S
+b2:2693	intervenir	x1	LABOT	Slimnīcā intervenir a un paciente ir operēt pacientu. Intervenir un teléfono ir noklausīties telefonu.	saskaņot ar virsrakstu	S
+b2:2693	intervenir	e2	LABOT	La policía intervino su teléfono. = Policija noklausījās viņa telefonu.	saskaņot ar virsrakstu	S
+b2:2693	intervenir	t0	LABOT	Ar en tas ir iejaukties, ar pacientu un ķermeņa daļu — operēt, ar teléfono — noklausīties.	saskaņot ar virsrakstu	S
+c1:308	el estreno	i0	LABOT	Nejauc el estreno ar el entrenamiento: el entrenamiento ir treniņš.	el entreno ir Spānijas sarunvaloda; Meksikā saka el entrenamiento	S

@@ -1,0 +1,14 @@
+a1:0	la manzana	kartīte	RĀDĪT	Ābols • Kvartāls	Meksikā manzana kā kvartāls ir parasts vārds (dar la vuelta a la manzana, en la misma manzana, adresēs „Manzana 5, Lote 3”); tikai attālumu mēra ar cuadras. Kartīti atstāt, labojot tikai e3 un t1.	D
+a1:0	la manzana	e3	LABOT	Hay una escuela en la otra manzana. = Skola ir citā kvartālā.	Attālumam Meksikā saka „a dos cuadras”, tāpēc vecais e3 neder; manzana ir pats kvartāls. Vajadzīgs tikai, ja kartīti rāda.	D
+a1:0	la manzana	t1	LABOT	Kad tev skaidro ceļu, attālumu mēra ar vārdu cuadra: a dos cuadras — divu kvartālu attālumā.	„a dos manzanas” → „a dos cuadras”. Vajadzīgs tikai, ja kartīti rāda.	D
+a1:372	la luz	x1	LABOT	Par elektrību runā, kad ir rēķins vai strāvas pārtraukums: el recibo de la luz — elektrības rēķins, Se ha ido la luz. — Pazuda elektrība.	Nepamanīts: Meksikā saka el recibo de la luz; kartīte a2:1117 (r-failos) jau tā māca, te ir pretruna. Latviešu teksts nemainās.	D
+a1:372	la luz	t0	LABOT	Ar encender (ieslēgt) un apagar (izslēgt) tā ir gaisma, ar pagar un recibo — elektrība.	factura → recibo, saskaņā ar x1. Latviešu teksts nemainās.	D
+a1:708	rellenar	c0	LABOT	llenar = piepildīt; aizpildīt = Hay que llenar este formulario. – Šī veidlapa ir jāaizpilda.	Meksikā veidlapu parasti aizpilda ar llenar; tā jau māca a2:540 i1 (r-failos). Rellenar šajā nozīmē saprot, tāpēc pārējo kartīti var atstāt.	S
+a1:23	la dirección	i1	LABOT	Vienvirziena iela ir la calle de un solo sentido.	Apgalvojums „vārdu dirección tur nelieto” nav patiess: dzird arī „de una sola dirección”. Teksts tāpat ir jauns, tāpēc īsāks nemaksā vairāk.	S
+a1:235	la cara	e2	LABOT	¡Qué cara dura tienes! = Kāda tev nekaunība!	„¡Qué cara tienes!” Meksikā drīzāk saprot kā „kāds tu izskaties”; nekaunībai skaidrs ir cara dura.	S
+a1:235	la cara	x1	LABOT	Sarunvalodā tener la cara dura nozīmē būt nekaunīgam, burtiski „ir cieta seja”.	tener (mucha) cara šajā nozīmē ir Spānijas lietojums; saskaņā ar e2.	S
+a2:126	cargar	x1	LABOT	Par smagu lietu vai bērnu cargar ir nest: cargar las maletas — nest koferus, cargar al bebé — nest mazuli.	Meksikā cargar „nest” ikdienā lieto bez con; vecais teksts liek domāt, ka con ir vajadzīgs.	S
+a2:126	cargar	e2	LABOT	Siempre cargo yo las bolsas. = Somas vienmēr nesu es.	Bez con — ierastā Meksikas forma; tulkojums nemainās.	S
+a2:126	cargar	t0	LABOT	Ar celular vai batería tas ir uzlādēt, ar camión vai coche — iekraut, ar maletas, bolsas vai bebé — nest.	Saskaņā ar x1 (con nav pazīme).	S
+a2:126	cargar	i0	LABOT	Kaut ko vieglu nes ar llevar. Cargar izsaka, ka ir smagi vai ka nes rokās.	Saskaņā ar x1 (cargar con → cargar).	S
+a2:203	la pila	i0	LABOT	Automašīnas akumulators ir la batería, bet maināma baterija pultī — la pila. Par telefonu saka abējādi: Se me acabó la pila.	Meksikā par telefona akumulatoru ļoti bieži saka la pila; vecais teksts to noliedz.	S

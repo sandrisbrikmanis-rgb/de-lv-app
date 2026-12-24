@@ -1,0 +1,14 @@
+b1:3421	la confirmación	e0	LABOT	He recibido la confirmación de la reservación. = Esmu saņēmis rezervācijas apstiprinājumu.	reserva → reservación (vienots vārds); palicis nepamanīts, latviešu teksts nemainās	D
+b1:3421	la confirmación	t0	LABOT	Ja blakus ir reservación, pedido vai correo, tas ir apstiprinājums, ja iglesia vai dāvanas jaunietim — iesvētības.	reserva → reservación; mainās tikai spāņu vārds	D
+b1:3421	la confirmación	t1	LABOT	Iet pie iesvētes ir confirmarse, bet apstiprināt rezervāciju — confirmar la reservación.	reserva → reservación; mainās tikai spāņu frāze	D
+b1:3676	la terminal	c2	LABOT	la puerta de abordaje = izeja uz lidmašīnu = La puerta de abordaje es la B12. – Izeja uz lidmašīnu ir B12.	Meksikas lidostās parasti puerta de abordaje; embarque saprot. Latviešu teksts nemainās	S
+b1:3454	ingresar	x2	LABOT	Pacients ir ingresado, bet biežāk saka estar internado — gulēt slimnīcā.	estar ingresado ir Spānijas lietojums; Meksikā parasti estar internado (saprot abus, tāpēc e4 var palikt)	S
+b1:3158	apuntar	x2	LABOT	Apuntarse nozīmē pieteikties, bet par kursu parasti saka inscribirse: Me inscribo a un curso. — Es piesakos kursā.	Me apunto a un curso ir Spānijas lietojums; pamati.tsv: matricularse → inscribirse	S
+b1:3459	desechar	c0	LABOT	tirar = mest; izmest = Tira el papel al cesto. – Izmet papīru papīrgrozā!	papelera Meksikā retāk; cesto / bote de basura. Latviešu teksts nemainās	S
+b1:3124	la administración	t1	LABOT	Arī darbības vārdam administrar ir abas nozīmes: pārvaldīt uzņēmumu un dot zāles.	jaunajā tekstā „nozīmē abus” nesaskan: nav vīriešu dzimtes lietvārda, uz ko attiecas „abus”	S
+b1:3369	la academia	x0	LABOT	Galvenā doma: academia ir akadēmija — zinātnes, mākslas vai militāra iestāde. Ikdienā tā biežāk ir privāti kursi, kur mācās valodas vai gatavojas eksāmeniem.	„Spānijā” Meksikas variantā liek domāt, ka otrās nozīmes Meksikā nav	S
+b1:3210	retirar	i0	LABOT	Ikdienā par naudu biežāk saka sacar dinero. Retirar dinero lasīsi uz bankomāta ekrāna.	lieka norāde „Spānijā”; tas pats der Meksikā	S
+b2:341	amanecer	i0	LABOT	„Es pamostos septiņos” ir me despierto a las siete. Amanecer par cilvēku lieto, lai pateiktu, kādā stāvoklī vai vietā viņš pamostas.	„Spānijā” liek domāt, ka Meksikā saka citādi, bet saka tāpat	S
+b2:649	el borrador	i0	LABOT	Dzēšgumija zīmulim ir la goma de borrar, nevis el borrador.	„Spānijā” liek domāt, ka Meksikā saka citādi, bet saka tāpat	S
+b2:366	elástico	c0	LABOT	la goma = dzēšgumija = ¿Me prestas la goma? – Vai aizdosi man dzēšgumiju?	c0 „gumija” nesaskan ar jauno i0, kur gumija kā materiāls ir el hule	S
+b2:768	la montura	i0	LABOT	Gleznas vai loga rāmis ir el marco, nevis la montura. Briļļu ietvaru bieži sauc arī el armazón.	Meksikā briļļu ietvars parasti ir el armazón; montura saprot, kartīte var palikt	S

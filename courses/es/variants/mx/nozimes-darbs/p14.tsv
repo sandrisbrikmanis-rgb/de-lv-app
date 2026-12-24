@@ -1,0 +1,14 @@
+b2:2292	pitar	e1	LABOT	Los coches pitan en el embotellamiento. = Mašīnas sastrēgumā taurē.	atasco → embotellamiento, kā vardi.tsv un pārējās kartītēs; palicis nepamanīts	D
+a2:579	recto	e0	LABOT	La carretera es recta y larga. = Ceļš ir taisns un garš.	jaunajā piemērā (Siga derecho) vairs nav kartītes vārda recto; norāde ar derecho jau ir x2 un i0	D
+a1:288	bonito	e3	LABOT	Desde aquí hay una vista muy bonita. = No šejienes paveras ļoti skaists skats.	unas vistas (skats) ir Spānijas lietojums; b1:209 jau labots uz tiene vista al mar	S
+b1:157	la instancia	f	LABOT	instancia, instancias	jaunajos laukos x1 un e2 lietots daudzskaitlis instancias, bet formās tā nav	S
+b2:2395	el/la teniente	kartīte	NERĀDĪT		estar teniente (pakurls) ir Spānijas sarunvaloda, Meksikā, cik zinu, to nelieto; tad paliek tikai „leitnants”	S
+b1:2553	hincharse	kartīte	NERĀDĪT		hincharse de/a comer (pārēsties) ir galvenokārt Spānijas sarunvaloda, Meksikā saka atascarse, llenarse; tad paliek tikai „pampt”	S
+b1:2483	untar	x1	LABOT	Sarunvalodā untarle la mano a alguien ir uzpirkt kādu, latviski arī „iesmērēt”.	Meksikā uzpirkt nav vienkārši untar a alguien, bet untarle la mano	S
+b1:2483	untar	e1	LABOT	Le untaron la mano al policía para entrar. = Viņi uzpirka policistu, lai tiktu iekšā.	tas pats: untarle la mano; tulkojums nemainās	S
+b1:2483	untar	e4	LABOT	Dicen que le untaron la mano a un político. = Runā, ka esot uzpirkts kāds politiķis.	tas pats: untarle la mano; tulkojums nemainās	S
+b1:2483	untar	t0	LABOT	Pie ēdiena, krēma vai eļļas tas ir smērēt, ar la mano un amatpersonu — uzpirkt.	saskaņots ar x1, e1, e4	S
+a2:41	práctico	virsraksts	LABOT	Praktisks • Ērts	locis Meksikā ir el piloto de puerto, nevis el práctico; divas nozīmes paliek	S
+a2:41	práctico	x2	LABOT	Vārds mainās: práctico, práctica, prácticos, prácticas.	izņemta nozīme „locis”	S
+a2:41	práctico	e2	LABOT	Es una mesa práctica para un cuarto pequeño. = Tas ir ērts galds mazai istabai.	izņemta nozīme „locis”	S
+a2:41	práctico	t0	LABOT	Ar clase, examen vai consejo tas ir praktisks, ar priekšmetu — ērts.	izņemta nozīme „locis”	S
