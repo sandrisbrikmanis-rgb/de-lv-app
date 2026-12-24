@@ -1,0 +1,586 @@
+{
+ "id": "pageSpelling",
+ "title": "Promjena slova i naglasni znak",
+ "subtitle": "busqué, cojo, lápices, envío",
+ "intro": "U nekim se oblicima mijenja slovo da bi glas ostao isti. S druge strane, mali naglasni znak može promijeniti značenje riječi.",
+ "sections": [
+  {
+   "title": "Glas ostaje, slovo se mijenja",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer busqué la llave.",
+       "Jučer sam tražio ključ. (*buscar*)"
+      ],
+      [
+       "Cojo una manzana de la cesta.",
+       "Uzimam jabuku iz košare. (*coger*)"
+      ],
+      [
+       "Los lápices son rojos.",
+       "Olovke su crvene. (*el lápiz*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Slova *c* i *g* ispred *e* i *i* izgovaraju se drukčije nego ispred *a*, *o* i *u*. Zato se, kad se promijeni nastavak, ponekad mora promijeniti i slovo ispred njega. Slovo *z* ispred *e* i *i* obično se ne piše, nego se umjesto njega piše *c*."
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "buscar",
+       "tražiti"
+      ],
+      [
+       "llegar",
+       "stići, doći"
+      ],
+      [
+       "empezar",
+       "početi"
+      ],
+      [
+       "pagar",
+       "platiti, plaćati"
+      ],
+      [
+       "sacar",
+       "izvaditi"
+      ],
+      [
+       "recoger",
+       "pokupiti, pospremiti"
+      ],
+      [
+       "proteger",
+       "štititi"
+      ],
+      [
+       "seguir",
+       "slijediti"
+      ],
+      [
+       "enviar",
+       "slati, poslati"
+      ],
+      [
+       "continuar",
+       "nastaviti, nastavljati se"
+      ],
+      [
+       "esquiar",
+       "skijati"
+      ],
+      [
+       "el pez",
+       "riba (živa)"
+      ],
+      [
+       "la vez",
+       "put (jedanput, dvaput)"
+      ],
+      [
+       "el examen",
+       "ispit"
+      ],
+      [
+       "el joven",
+       "mladić"
+      ],
+      [
+       "el regalo",
+       "dar, poklon"
+      ],
+      [
+       "el camino",
+       "put, staza"
+      ],
+      [
+       "el té",
+       "čaj"
+      ],
+      [
+       "la tienda",
+       "trgovina"
+      ],
+      [
+       "tarde",
+       "kasno"
+      ],
+      [
+       "ayer",
+       "jučer"
+      ],
+      [
+       "siempre",
+       "uvijek"
+      ],
+      [
+       "nuevo, nueva",
+       "nov, nova"
+      ],
+      [
+       "llorar",
+       "plakati"
+      ],
+      [
+       "el sábado",
+       "subota, u subotu"
+      ],
+      [
+       "las fotos",
+       "fotografije"
+      ],
+      [
+       "tocar",
+       "dirati, dodirnuti"
+      ],
+      [
+       "cambiar",
+       "mijenjati, promijeniti"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ispred *e*: *busqué*, *llegué*, *empecé*",
+   "b": [
+    {
+     "t": "text",
+     "s": "U prošlom obliku *canté* glagoli na *-ar* u licu *yo* imaju nastavak *-é*. Ako je ispred njega *c*, *g* ili *z*, slovo se mijenja:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "c → qu",
+       "*buscar → busqué*, *sacar → saqué*, *tocar → toqué*"
+      ],
+      [
+       "g → gu",
+       "*llegar → llegué*, *jugar → jugué*, *pagar → pagué*"
+      ],
+      [
+       "z → c",
+       "*empezar → empecé*, *cruzar → crucé*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U ostalim licima nastavak ne počinje s *e*, zato slovo ostaje:"
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*buscar*",
+      "*llegar*",
+      "*empezar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "busqué",
+       "llegué",
+       "empecé"
+      ],
+      [
+       "tú",
+       "buscaste",
+       "llegaste",
+       "empezaste"
+      ],
+      [
+       "él / ella",
+       "buscó",
+       "llegó",
+       "empezó"
+      ],
+      [
+       "nosotros",
+       "buscamos",
+       "llegamos",
+       "empezamos"
+      ],
+      [
+       "vosotros",
+       "buscasteis",
+       "llegasteis",
+       "empezasteis"
+      ],
+      [
+       "ellos / ellas",
+       "buscaron",
+       "llegaron",
+       "empezaron"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer llegué tarde a la escuela.",
+       "Jučer sam kasno stigao u školu."
+      ],
+      [
+       "El lunes empecé un libro nuevo.",
+       "U ponedjeljak sam počeo čitati novu knjigu."
+      ],
+      [
+       "El sábado jugué con mi hermano.",
+       "U subotu sam se igrao s bratom."
+      ],
+      [
+       "Pagué el pan y salí de la tienda.",
+       "Platio sam kruh i izašao iz trgovine."
+      ],
+      [
+       "Saqué las llaves de la mochila.",
+       "Izvadio sam ključeve iz torbe."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ista se promjena događa i u drugim oblicima u kojima nastavak počinje s *e*, na primjer u zapovijedi: *¡Busque usted!* — Tražite! *¡No toques!* — Ne diraj!"
+    }
+   ]
+  },
+  {
+   "title": "Ispred *o* i *a*: *cojo*, *sigo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ovdje je obrnuto: nastavak infinitiva počinje s *e* ili *i* (*-er*, *-ir*), a u obliku *yo* nastavak je *-o*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "g → j",
+       "*coger → cojo*, *recoger → recojo*, *proteger → protejo*"
+      ],
+      [
+       "gu → g",
+       "*seguir → sigo*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U ostalim oblicima prezenta slovo ostaje kao u infinitivu: *coges, coge*; *sigues, sigue*. Ispred *a* promjena je ista: *¡No cojas el cuchillo!* — Ne uzimaj nož!"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Recojo los platos de la mesa.",
+       "Skupljam tanjure sa stola."
+      ],
+      [
+       "Sigo al perro.",
+       "Slijedim psa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "U množini: *lápices*, *jóvenes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Riječi na *-z* u množini imaju *-ces*. To vrijedi i za pridjeve."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lápiz → los lápices*",
+       "olovka → olovke"
+      ],
+      [
+       "*la vez → las veces*",
+       "(jedan) put → (više) puta"
+      ],
+      [
+       "*el pez → los peces*",
+       "riba → ribe"
+      ],
+      [
+       "*feliz → felices*",
+       "sretan → sretni"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Naglasak u množini obično ostaje na istom samoglasniku. Zato znak može nestati ili se pojaviti:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la canción → las canciones*",
+       "pjesma → pjesme",
+       "znak nestaje"
+      ],
+      [
+       "*el joven → los jóvenes*",
+       "mladić → mladići",
+       "znak se pojavljuje"
+      ],
+      [
+       "*el examen → los exámenes*",
+       "ispit → ispiti",
+       "znak se pojavljuje"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En el lago hay muchos peces.",
+       "U jezeru ima puno riba."
+      ],
+      [
+       "Voy al médico dos veces al año.",
+       "Idem liječniku dvaput godišnje."
+      ],
+      [
+       "Los jóvenes tienen dos exámenes.",
+       "Mladi imaju dva ispita."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*envío*, *continúo* — znak na *í* i *ú*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kod nekih je glagola na *-iar* i *-uar* u prezentu naglasak na *i* ili *u* i ondje se piše znak. U oblicima *nosotros* i *vosotros* naglasak je na nastavku, zato na *i* i *u* znaka nema."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*enviar*",
+      "*continuar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "envío",
+       "continúo"
+      ],
+      [
+       "tú",
+       "envías",
+       "continúas"
+      ],
+      [
+       "él / ella",
+       "envía",
+       "continúa"
+      ],
+      [
+       "nosotros",
+       "enviamos",
+       "continuamos"
+      ],
+      [
+       "vosotros",
+       "enviáis",
+       "continuáis"
+      ],
+      [
+       "ellos / ellas",
+       "envían",
+       "continúan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy te envío las fotos.",
+       "Danas ti šaljem fotografije."
+      ],
+      [
+       "El camino continúa en el bosque.",
+       "Put se nastavlja u šumi."
+      ],
+      [
+       "Mi padre esquía muy bien.",
+       "Moj otac vrlo dobro skija."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nije tako kod svih takvih glagola. Kod glagola *estudiar*, *limpiar* i *cambiar* na *i* nema znaka: *estudio*, *limpio*, *cambio*."
+    }
+   ]
+  },
+  {
+   "title": "Znak mijenja značenje",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ove riječi zvuče jednako ili gotovo jednako, ali znače nešto drugo."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por qué — porque*",
+       "zašto — jer, zato što"
+      ],
+      [
+       "*qué — que*",
+       "što, koji (u pitanju) — da, koji"
+      ],
+      [
+       "*cuándo — cuando*",
+       "kad? — kad (onda kad)"
+      ],
+      [
+       "*sí — si*",
+       "da — ako, li"
+      ],
+      [
+       "*él — el*",
+       "on — član"
+      ],
+      [
+       "*tú — tu*",
+       "ti — tvoj, tvoja"
+      ],
+      [
+       "*mí — mi*",
+       "mene, meni (iza prijedloga) — moj, moja"
+      ],
+      [
+       "*té — te*",
+       "čaj — te, ti"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué no comes? — Porque no tengo hambre.",
+       "Zašto ne jedeš? — Zato što nisam gladan."
+      ],
+      [
+       "Sí, voy si tú vas.",
+       "Da, idem ako ti ideš."
+      ],
+      [
+       "El libro es de él.",
+       "Knjiga je njegova."
+      ],
+      [
+       "Este té es para mí.",
+       "Ovaj je čaj za mene."
+      ],
+      [
+       "No sé cuándo viene Ana.",
+       "Ne znam kad dolazi Ana."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U posljednjoj rečenici nema upitnika, ali pitanje ostaje („kad?”), zato se piše *cuándo*. Isto tako: *No sé qué hacer.* — Ne znam što da radim. Tako je i s riječima *dónde*, *cómo* i *quién*."
+    },
+    {
+     "t": "text",
+     "s": "Riječi *solo* (samo; sam) danas znak nije potreban. U nekim ćeš tekstovima još vidjeti *sólo* — „samo”."
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Znak pokazuje i lice i vrijeme:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*envío — envió*",
+       "šaljem — poslao je"
+      ],
+      [
+       "*busque — busqué*",
+       "tražite! (uljudno) — tražio sam"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jučer sam tražio bilježnicu.",
+       "Ayer busqué el cuaderno."
+      ],
+      [
+       "Jučer sam počeo raditi.",
+       "Ayer empecé a trabajar."
+      ],
+      [
+       "Uvijek uzimam kapu. (s *coger*)",
+       "Siempre cojo el gorro."
+      ],
+      [
+       "Ribe su u vodi.",
+       "Los peces están en el agua."
+      ],
+      [
+       "Šaljem baki dar. (s *enviar*)",
+       "Le envío un regalo a la abuela."
+      ],
+      [
+       "Učenici su sretni. (sa *ser*)",
+       "Los alumnos son felices."
+      ],
+      [
+       "Zašto plačeš?",
+       "¿Por qué lloras?"
+      ],
+      [
+       "Ne znam gdje je ključ.",
+       "No sé dónde está la llave."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon stranice „Prošlost”"
+}
