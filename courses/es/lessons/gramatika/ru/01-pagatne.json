@@ -1,0 +1,610 @@
+{
+ "id": "pagePast",
+ "title": "Прошедшее время",
+ "subtitle": "he cantado, canté, cantaba",
+ "intro": "В испанском о прошлом чаще всего говорят тремя формами. В русском прошедшее время одно, а разницу часто показывает вид глагола: «я пел», «я спел».",
+ "sections": [
+  {
+   "title": "Три формы прошедшего времени",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*he cantado*",
+       "я спел (сегодня, уже)",
+       "действие закончено, но связано с настоящим: сегодня, на этой неделе, уже"
+      ],
+      [
+       "*canté*",
+       "я спел",
+       "действие произошло и закончилось: вчера, в понедельник, в прошлом году"
+      ],
+      [
+       "*cantaba*",
+       "я пел (раньше, обычно)",
+       "как было раньше, что повторялось или в тот момент ещё продолжалось"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy he comido una manzana.",
+       "Сегодня я съел яблоко."
+      ],
+      [
+       "Ayer comí una manzana.",
+       "Вчера я съел яблоко."
+      ],
+      [
+       "Antes comía manzanas todos los días.",
+       "Раньше я каждый день ел яблоки."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "В таблицах с *usted* употребляют ту же форму, что и с *él / ella*, а с *ustedes* — ту же, что и с *ellos*. *vosotros* говорят только в Испании, в Мексике говорят *ustedes*."
+    }
+   ]
+  },
+  {
+   "title": "Слова",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ayer",
+       "вчера"
+      ],
+      [
+       "hoy",
+       "сегодня"
+      ],
+      [
+       "ya",
+       "уже"
+      ],
+      [
+       "antes",
+       "раньше"
+      ],
+      [
+       "cuando",
+       "когда"
+      ],
+      [
+       "todos los días",
+       "каждый день"
+      ],
+      [
+       "el año pasado",
+       "в прошлом году"
+      ],
+      [
+       "el lunes",
+       "в понедельник"
+      ],
+      [
+       "esta semana",
+       "на этой неделе"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*he cantado* — я (уже) спел",
+   "b": [
+    {
+     "t": "text",
+     "s": "Возьми *he, has, ha* … и добавь второе слово: *-ar* → *-ado*, *-er* и *-ir* → *-ido*. Второе слово не меняется: мужчина и женщина говорят одинаково."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*haber*",
+      "*cantar*",
+      "*comer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "he",
+       "cantado",
+       "comido"
+      ],
+      [
+       "tú",
+       "has",
+       "cantado",
+       "comido"
+      ],
+      [
+       "él / ella",
+       "ha",
+       "cantado",
+       "comido"
+      ],
+      [
+       "nosotros",
+       "hemos",
+       "cantado",
+       "comido"
+      ],
+      [
+       "vosotros",
+       "habéis",
+       "cantado",
+       "comido"
+      ],
+      [
+       "ellos / ellas",
+       "han",
+       "cantado",
+       "comido"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Самые частые исключения:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer → *hecho*",
+       "сделанный"
+      ],
+      [
+       "decir → *dicho*",
+       "сказанный"
+      ],
+      [
+       "escribir → *escrito*",
+       "написанный"
+      ],
+      [
+       "abrir → *abierto*",
+       "открытый"
+      ],
+      [
+       "ver → *visto*",
+       "увиденный"
+      ],
+      [
+       "poner → *puesto*",
+       "положенный, поставленный"
+      ],
+      [
+       "romper → *roto*",
+       "разорванный, сломанный"
+      ],
+      [
+       "volver → *vuelto*",
+       "вернувшийся"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Has escrito la carta?",
+       "Ты написал письмо?"
+      ],
+      [
+       "Los niños han abierto la ventana.",
+       "Дети открыли окно."
+      ],
+      [
+       "Hoy no hemos estudiado.",
+       "Сегодня мы не занимались."
+      ],
+      [
+       "El abuelo ya ha vuelto.",
+       "Дедушка уже вернулся."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*he* и второе слово не разделяют. *no* и *me, te, lo* стоят впереди: *No lo he visto.* — Я его не видел."
+    }
+   ]
+  },
+  {
+   "title": "*canté* — произошло и закончилось",
+   "b": [
+    {
+     "t": "text",
+     "s": "У глаголов на *-er* и *-ir* окончания одинаковые."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "canté",
+       "comí",
+       "viví"
+      ],
+      [
+       "tú",
+       "cantaste",
+       "comiste",
+       "viviste"
+      ],
+      [
+       "él / ella",
+       "cantó",
+       "comió",
+       "vivió"
+      ],
+      [
+       "nosotros",
+       "cantamos",
+       "comimos",
+       "vivimos"
+      ],
+      [
+       "vosotros",
+       "cantasteis",
+       "comisteis",
+       "vivisteis"
+      ],
+      [
+       "ellos / ellas",
+       "cantaron",
+       "comieron",
+       "vivieron"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Следи за знаком ударения: *canto* — я пою, а *cantó* — он спел. Формы *cantamos* и *vivimos* такие же, как в настоящем времени."
+    },
+    {
+     "t": "text",
+     "s": "Частые неправильные глаголы. В этой форме *ser* и *ir* совпадают: *fui* — я был или я пошёл."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ir, ser*",
+      "*hacer*",
+      "*tener*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "fui",
+       "hice",
+       "tuve"
+      ],
+      [
+       "tú",
+       "fuiste",
+       "hiciste",
+       "tuviste"
+      ],
+      [
+       "él / ella",
+       "fue",
+       "hizo",
+       "tuvo"
+      ],
+      [
+       "nosotros",
+       "fuimos",
+       "hicimos",
+       "tuvimos"
+      ],
+      [
+       "vosotros",
+       "fuisteis",
+       "hicisteis",
+       "tuvisteis"
+      ],
+      [
+       "ellos / ellas",
+       "fueron",
+       "hicieron",
+       "tuvieron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "estar → *estuve*, *estuvo*",
+       "я был, он был"
+      ],
+      [
+       "venir → *vine*, *vino*",
+       "я пришёл, он пришёл"
+      ],
+      [
+       "decir → *dije*, *dijo*",
+       "я сказал, он сказал (они сказали — *dijeron*)"
+      ],
+      [
+       "poner → *puse*, *puso*",
+       "я положил, он положил"
+      ],
+      [
+       "poder → *pude*, *pudo*",
+       "я смог, он смог"
+      ],
+      [
+       "dar → *di*, *dio*",
+       "я дал, он дал"
+      ],
+      [
+       "ver → *vi*, *vio*",
+       "я увидел, он увидел"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer compré pan y leche.",
+       "Вчера я купил хлеб и молоко."
+      ],
+      [
+       "El niño abrió la puerta y salió.",
+       "Мальчик открыл дверь и вышел."
+      ],
+      [
+       "El lunes Pablo fue al bosque.",
+       "В понедельник Пабло пошёл в лес."
+      ],
+      [
+       "¿Qué hiciste ayer?",
+       "Что ты делал вчера?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cantaba* — раньше, обычно",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-ar* → *-aba*, *-er* и *-ir* → *-ía*. Формы *yo* и *él / ella* одинаковые. Неправильных глаголов только три: *ser*, *ir* и *ver*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantaba",
+       "comía",
+       "vivía"
+      ],
+      [
+       "tú",
+       "cantabas",
+       "comías",
+       "vivías"
+      ],
+      [
+       "él / ella",
+       "cantaba",
+       "comía",
+       "vivía"
+      ],
+      [
+       "nosotros",
+       "cantábamos",
+       "comíamos",
+       "vivíamos"
+      ],
+      [
+       "vosotros",
+       "cantabais",
+       "comíais",
+       "vivíais"
+      ],
+      [
+       "ellos / ellas",
+       "cantaban",
+       "comían",
+       "vivían"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*ver*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "era",
+       "iba",
+       "veía"
+      ],
+      [
+       "tú",
+       "eras",
+       "ibas",
+       "veías"
+      ],
+      [
+       "él / ella",
+       "era",
+       "iba",
+       "veía"
+      ],
+      [
+       "nosotros",
+       "éramos",
+       "íbamos",
+       "veíamos"
+      ],
+      [
+       "vosotros",
+       "erais",
+       "ibais",
+       "veíais"
+      ],
+      [
+       "ellos / ellas",
+       "eran",
+       "iban",
+       "veían"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando era niño, vivía en Madrid.",
+       "Когда я был ребёнком, я жил в Мадриде. (женщина говорит *niña*)"
+      ],
+      [
+       "El abuelo tenía un perro.",
+       "У дедушки была собака."
+      ],
+      [
+       "La casa era grande y luminosa.",
+       "Дом был большой и светлый."
+      ],
+      [
+       "Los niños jugaban en el patio todos los días.",
+       "Дети каждый день играли во дворе."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Какую форму выбрать?",
+   "b": [
+    {
+     "t": "text",
+     "s": "По-русски в обоих предложениях «занимался», а по-испански формы разные:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer estudié mucho.",
+       "Вчера я много занимался. (вчера, и это закончилось)"
+      ],
+      [
+       "Antes estudiaba mucho.",
+       "Раньше я много занимался. (обычно)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "В одном предложении могут быть обе формы: *-aba / -ía* показывает, что в тот момент продолжалось, а форма *canté* — что в это время произошло."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Leía un libro cuando llegó mi hermano.",
+       "Я читал книгу, когда пришёл мой брат."
+      ],
+      [
+       "Los niños jugaban en el jardín cuando el gato subió al tejado.",
+       "Дети играли в саду, когда кот залез на крышу."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "О сегодняшнем дне и о том, что случилось недавно, в Испании обычно говорят *he comprado*, а в Мексике чаще *compré*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy he comprado pan.",
+       "Сегодня я купил хлеб. (в Испании)"
+      ],
+      [
+       "Hoy compré pan.",
+       "Сегодня я купил хлеб. (в Мексике)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Переведи",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Вчера я съел два яблока.",
+       "Ayer comí dos manzanas."
+      ],
+      [
+       "Сегодня я много работал.",
+       "Hoy he trabajado mucho."
+      ],
+      [
+       "Когда я был ребёнком, у меня был кот.",
+       "Cuando era niño, tenía un gato."
+      ],
+      [
+       "Мария открыла окно. (вчера)",
+       "María abrió la ventana."
+      ],
+      [
+       "Ты видел моего брата? (сегодня)",
+       "¿Has visto a mi hermano?"
+      ],
+      [
+       "Вчера мы ходили в лес.",
+       "Ayer fuimos al bosque."
+      ],
+      [
+       "Раньше бабушка жила в доме у озера.",
+       "Antes la abuela vivía en una casa junto al lago."
+      ],
+      [
+       "Что он сказал? (вчера)",
+       "¿Qué dijo?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Рекомендуется после урока 21"
+}

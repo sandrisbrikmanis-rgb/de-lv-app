@@ -1,0 +1,333 @@
+{
+ "id": "pageNow",
+ "title": "Что происходит прямо сейчас",
+ "subtitle": "estoy cantando",
+ "intro": "По-русски «я пою» может значить и «прямо сейчас», и «вообще». В испанском есть особая форма для того, что происходит в этот момент.",
+ "sections": [
+  {
+   "title": "*estoy cantando* — я пою прямо сейчас",
+   "b": [
+    {
+     "t": "text",
+     "s": "*estar* + форма на *-ndo* показывает, что действие сейчас в процессе: оно началось и ещё не закончилось."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué estás haciendo?",
+       "Что ты (сейчас) делаешь?"
+      ],
+      [
+       "Estoy escribiendo una carta.",
+       "Я пишу письмо."
+      ],
+      [
+       "Los niños están jugando en el jardín.",
+       "Дети играют в саду."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Слова",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ahora",
+       "сейчас"
+      ],
+      [
+       "ahora mismo",
+       "прямо сейчас"
+      ],
+      [
+       "todavía",
+       "ещё, всё ещё"
+      ],
+      [
+       "el bebé",
+       "малыш"
+      ],
+      [
+       "las gafas",
+       "очки"
+      ],
+      [
+       "la cena",
+       "ужин"
+      ],
+      [
+       "dormir",
+       "спать"
+      ],
+      [
+       "llorar",
+       "плакать"
+      ],
+      [
+       "llover",
+       "идти (о дожде)"
+      ],
+      [
+       "cocinar",
+       "готовить еду"
+      ],
+      [
+       "buscar",
+       "искать"
+      ],
+      [
+       "esperar",
+       "ждать"
+      ],
+      [
+       "mis",
+       "мои; свои"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Как это образуется?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Возьми *estar* в настоящем времени и добавь второе слово: *-ar* → *-ando*, *-er* и *-ir* → *-iendo*. Второе слово не меняется ни по лицам, ни по родам."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*estar*",
+      "*cantar*",
+      "*comer*",
+      "*escribir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estoy",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "tú",
+       "estás",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "él / ella",
+       "está",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "nosotros",
+       "estamos",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "vosotros",
+       "estáis",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "ellos / ellas",
+       "están",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "У некоторых слов меняется гласная: e → i, o → u. Если *-iendo* оказалось бы после гласной, пишут *-yendo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dormir → *durmiendo*",
+       "спит"
+      ],
+      [
+       "decir → *diciendo*",
+       "говорит"
+      ],
+      [
+       "venir → *viniendo*",
+       "идёт сюда, приходит"
+      ],
+      [
+       "seguir → *siguiendo*",
+       "следует"
+      ],
+      [
+       "leer → *leyendo*",
+       "читает"
+      ],
+      [
+       "oír → *oyendo*",
+       "слышит"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé está durmiendo.",
+       "Малыш спит."
+      ],
+      [
+       "¿Qué estás leyendo?",
+       "Что ты читаешь?"
+      ],
+      [
+       "Está lloviendo.",
+       "Идёт дождь."
+      ],
+      [
+       "Ana no está trabajando ahora.",
+       "Ана сейчас не работает."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* стоит перед *estar*. Слова *me, te, lo, se* ставят перед *estar* или присоединяют в конце; тогда пишут знак ударения: *Lo estoy buscando* или *Estoy buscándolo* — я это ищу."
+    }
+   ]
+  },
+  {
+   "title": "*canta* или *está cantando*?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis trabaja en una escuela.",
+       "Луис работает в школе. (вообще, это его работа)"
+      ],
+      [
+       "Luis está trabajando.",
+       "Луис работает. (прямо сейчас)"
+      ],
+      [
+       "Elena canta muy bien.",
+       "Элена очень хорошо поёт. (вообще)"
+      ],
+      [
+       "Elena está cantando en la cocina.",
+       "Элена поёт на кухне. (прямо сейчас)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Обычное настоящее время тоже можно употреблять об этом моменте: *¿Qué haces?* — Что ты делаешь? Форма на *-ndo* подчёркивает, что это происходит именно сейчас."
+    }
+   ]
+  },
+  {
+   "title": "Всё ещё делать: *seguir* + *-ndo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*seguir* ты знаешь как «следовать». Вместе с формой на *-ndo* он значит «продолжать, всё ещё делать». Так же употребляют *continuar*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño sigue llorando.",
+       "Ребёнок всё ещё плачет."
+      ],
+      [
+       "Sigo viviendo en Riga.",
+       "Я по-прежнему живу в Риге."
+      ],
+      [
+       "El bebé todavía está durmiendo.",
+       "Малыш ещё спит."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Обрати внимание",
+   "b": [
+    {
+     "t": "text",
+     "s": "«Сидеть» и «стоять» по-испански — это не форма на *-ndo*: *está sentado* — он сидит, *está de pie* — он стоит."
+    },
+    {
+     "t": "text",
+     "s": "С *ser, estar, tener, querer* и *poder* о том, что есть сейчас, обычно говорят в простом настоящем времени: *Ahora tengo tiempo.* — Сейчас у меня есть время. Так же *ir* и *venir*: *¿Adónde vas?* — Куда ты идёшь?"
+    },
+    {
+     "t": "text",
+     "s": "О планах на будущее эту форму не употребляют, хотя в английском так говорят. «Завтра я работаю» — это *Mañana trabajo*."
+    }
+   ]
+  },
+  {
+   "title": "Переведи",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Дедушка прямо сейчас спит.",
+       "El abuelo está durmiendo ahora mismo."
+      ],
+      [
+       "Мы готовим ужин. (сейчас)",
+       "Estamos cocinando la cena."
+      ],
+      [
+       "С кем ты разговариваешь? (сейчас)",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "Мария читает книгу. (сейчас)",
+       "María está leyendo un libro."
+      ],
+      [
+       "Я ищу свои очки. (сейчас)",
+       "Estoy buscando mis gafas."
+      ],
+      [
+       "Дождь всё ещё идёт. (с *seguir*)",
+       "Sigue lloviendo."
+      ],
+      [
+       "Они сидят в саду.",
+       "Están sentados en el jardín."
+      ],
+      [
+       "Я тебя жду. (сейчас)",
+       "Te estoy esperando."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Рекомендуется после урока 19"
+}

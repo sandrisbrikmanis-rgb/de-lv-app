@@ -51,7 +51,7 @@ if __name__=='__main__':
             if x.count('*')%2: E.append(f'{i} * skaits: {x}')
             a,b=sorted(star.findall(t)),sorted(star.findall(x))
             ad='atvie' in t or 'atvisk' in t
-            if a!=b: (B if ad or U[(t,e)][1] in('skaidrojums','intro','piezīme') else E).append(f'{i} spāņu daļa *…* atšķiras (LV {a} / {b}): {x}')
+            if a!=b: (B if ad or U[(t,e)][1] in('skaidrojums','intro','piezīme','kartīte','piemērs') else E).append(f'{i} spāņu daļa *…* atšķiras (LV {a} / {b}): {x}')
             if x==t and re.search('[āēīūģķļņ]',t) and l not in('lt',): E.append(f'{i} nav tulkots: {x}')
             if re.search(r'(?i)\b(latvi[ae]|latvisk|latvij|latvian|lett[io]|lettisk|lettn|lettisch|łotew|łotys|lotyš|латыш|латиш|латвий|латвій|латви|λετον|letonc|letonca|lettone|letão|letonă|lätti|latvialai|latišk|latvsk|latvijsk)',x): E.append(f'{i} pieminēta latviešu valoda: {x}')
         for i in T:

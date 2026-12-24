@@ -1,0 +1,471 @@
+{
+ "id": "pageWish",
+ "title": "Я хочу, чтобы ты…",
+ "subtitle": "quiero que vengas",
+ "intro": "Если я хочу, чтобы что-то сделал другой человек, по-русски после «чтобы» стоит форма прошедшего времени: «чтобы ты спел». В испанском у второго глагола здесь особая форма. Она называется *subjuntivo*; мы будем называть её субхунтивом.",
+ "sections": [
+  {
+   "title": "Краткий обзор",
+   "b": [
+    {
+     "t": "text",
+     "s": "Хочу сделать сам — начальная форма. Хочу, чтобы сделал другой, — *que* + субхунтив."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero cantar.",
+       "Я хочу петь."
+      ],
+      [
+       "Quiero que cantes.",
+       "Я хочу, чтобы ты пел."
+      ],
+      [
+       "Espero que estés bien.",
+       "Надеюсь, что у тебя всё хорошо."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Часть форм ты уже знаешь по вежливому приказу из урока 7: *¡cante!*, *¡abra!*, *¡venga!*. Во фразах *¡Que estés sano!* и *¡No hables en voz baja!* тоже эта форма."
+    }
+   ]
+  },
+  {
+   "title": "Слова",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "esperar",
+       "надеяться (также: ждать)"
+      ],
+      [
+       "necesitar",
+       "нуждаться"
+      ],
+      [
+       "aconsejar",
+       "советовать"
+      ],
+      [
+       "pedir",
+       "просить"
+      ],
+      [
+       "pido, pide",
+       "я прошу, он просит"
+      ],
+      [
+       "importante",
+       "важно, важный"
+      ],
+      [
+       "es importante que",
+       "важно, чтобы"
+      ],
+      [
+       "mejor",
+       "лучше, лучший"
+      ],
+      [
+       "es mejor que",
+       "лучше, чтобы"
+      ],
+      [
+       "la verdad",
+       "правда"
+      ],
+      [
+       "el tiempo",
+       "время"
+      ],
+      [
+       "mañana",
+       "завтра"
+      ],
+      [
+       "temprano",
+       "рано"
+      ],
+      [
+       "ir al médico",
+       "идти к врачу"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Правильные формы",
+   "b": [
+    {
+     "t": "text",
+     "s": "Окончания как будто меняются местами: у глаголов на *-ar* появляется *e*, а у глаголов на *-er* и *-ir* — *a*. Формы *yo* и *él / ella* одинаковые."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "tú",
+       "cantes",
+       "comas",
+       "vivas"
+      ],
+      [
+       "él / ella",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "nosotros",
+       "cantemos",
+       "comamos",
+       "vivamos"
+      ],
+      [
+       "vosotros",
+       "cantéis",
+       "comáis",
+       "viváis"
+      ],
+      [
+       "ellos / ellas",
+       "canten",
+       "coman",
+       "vivan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quiere que los niños coman la sopa.",
+       "Мать хочет, чтобы дети ели суп."
+      ],
+      [
+       "El profesor quiere que hablemos en voz alta.",
+       "Учитель хочет, чтобы мы говорили громко."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Иногда меняется буква, чтобы звук остался тем же: *llegar* → *llegue*, *buscar* → *busque*, *coger* → *coja*."
+    }
+   ]
+  },
+  {
+   "title": "Неправильные формы",
+   "b": [
+    {
+     "t": "text",
+     "s": "Часто помогает форма *yo* в настоящем времени. Убери *-o* и добавь *-a, -as, -a* …: *tengo* → *tenga*, *hago* → *haga*, *vengo* → *venga*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*tener*",
+      "*hacer*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "tú",
+       "tengas",
+       "hagas",
+       "vengas"
+      ],
+      [
+       "él / ella",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "tengamos",
+       "hagamos",
+       "vengamos"
+      ],
+      [
+       "vosotros",
+       "tengáis",
+       "hagáis",
+       "vengáis"
+      ],
+      [
+       "ellos / ellas",
+       "tengan",
+       "hagan",
+       "vengan"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decir → *diga*",
+       "говорить, сказать"
+      ],
+      [
+       "salir → *salga*",
+       "выходить"
+      ],
+      [
+       "poner → *ponga*",
+       "класть, ставить"
+      ],
+      [
+       "ver → *vea*",
+       "видеть"
+      ],
+      [
+       "saber → *sepa*",
+       "знать, уметь",
+       "нужно выучить, этому правилу не следует"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Формы *ser* и *ir* нужно выучить. В формах *estar* обрати внимание на знак: *esté*, но *estemos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*estar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "tú",
+       "seas",
+       "vayas",
+       "estés"
+      ],
+      [
+       "él / ella",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "nosotros",
+       "seamos",
+       "vayamos",
+       "estemos"
+      ],
+      [
+       "vosotros",
+       "seáis",
+       "vayáis",
+       "estéis"
+      ],
+      [
+       "ellos / ellas",
+       "sean",
+       "vayan",
+       "estén"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "У глаголов на *-ar* и *-er* с *ie* и *ue* чередование такое же, как в настоящем времени: *cerrar* → *cierre*, но *cerremos*; *poder* → *pueda*, но *podamos*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito que vengas mañana.",
+       "Мне нужно, чтобы ты завтра пришёл."
+      ],
+      [
+       "Quiero que seas feliz.",
+       "Я хочу, чтобы ты был счастлив."
+      ],
+      [
+       "La abuela quiere que Pablo vaya a la escuela.",
+       "Бабушка хочет, чтобы Пабло ходил в школу."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "После каких слов его употребляют?",
+   "b": [
+    {
+     "t": "text",
+     "s": "После слов, которыми чего-то хотят, просят, советуют или на что-то надеются, если второе действие выполняет другой человек."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*querer que*",
+       "хотеть, чтобы"
+      ],
+      [
+       "*necesitar que*",
+       "нуждаться в том, чтобы"
+      ],
+      [
+       "*pedir que*",
+       "просить, чтобы"
+      ],
+      [
+       "*aconsejar que*",
+       "советовать, чтобы"
+      ],
+      [
+       "*esperar que*",
+       "надеяться, что"
+      ],
+      [
+       "*es importante que*",
+       "важно, чтобы"
+      ],
+      [
+       "*es mejor que*",
+       "лучше, чтобы"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te pido que me ayudes.",
+       "Я прошу тебя помочь мне."
+      ],
+      [
+       "Te aconsejo que hables con el profesor.",
+       "Я советую тебе поговорить с учителем."
+      ],
+      [
+       "Espero que Ana tenga tiempo.",
+       "Надеюсь, что у Аны будет время."
+      ],
+      [
+       "Es importante que estudies.",
+       "Важно, чтобы ты учился."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Если оба действия выполняет один человек, после *querer*, *necesitar* и *esperar* обычно употребляют начальную форму: *Espero avanzar.* — Надеюсь продвинуться вперёд."
+    }
+   ]
+  },
+  {
+   "title": "Обрати внимание",
+   "b": [
+    {
+     "t": "text",
+     "s": "После *quiero* не говорят *para que*, хотя по-русски стоит «чтобы». Правильно *Quiero que vengas.*"
+    },
+    {
+     "t": "text",
+     "s": "После *sé que* (я знаю, что) и *veo que* (я вижу, что) употребляют обычное настоящее время: *Sé que vienes.* — Я знаю, что ты придёшь."
+    },
+    {
+     "t": "text",
+     "s": "После *decir* возможны оба варианта, и смысл меняется:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá dice que Luis viene.",
+       "Мама говорит, что Луис придёт."
+      ],
+      [
+       "Mamá dice que Luis venga.",
+       "Мама говорит, чтобы Луис пришёл."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Переведи",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Я хочу, чтобы ты написал письмо.",
+       "Quiero que escribas una carta."
+      ],
+      [
+       "Я не хочу, чтобы ты выходил.",
+       "No quiero que salgas."
+      ],
+      [
+       "Надеюсь, что дедушка здоров.",
+       "Espero que el abuelo esté sano."
+      ],
+      [
+       "Мне нужно, чтобы ты сделал это сегодня.",
+       "Necesito que lo hagas hoy."
+      ],
+      [
+       "Я советую тебе пойти к врачу. (с *que*)",
+       "Te aconsejo que vayas al médico."
+      ],
+      [
+       "Лучше, чтобы дети остались дома.",
+       "Es mejor que los niños se queden en casa."
+      ],
+      [
+       "Мария хочет, чтобы мы пришли рано.",
+       "María quiere que vengamos temprano."
+      ],
+      [
+       "Я хочу сказать правду.",
+       "Quiero decir la verdad."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Рекомендуется после урока 21"
+}
