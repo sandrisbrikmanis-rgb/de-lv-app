@@ -1,0 +1,534 @@
+{
+ "id": "pageNumbers",
+ "title": "Числа и количество",
+ "subtitle": "treinta y uno, doscientas, la mitad",
+ "intro": "Числата от 1 до 10 вече знаеш. Тук са по-големите числа, смятането, частите и как се казва „литър мляко“ и „повече от сто“.",
+ "sections": [
+  {
+   "title": "Кратък преглед",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo treinta y dos libros.",
+       "Имам трийсет и две книги."
+      ],
+      [
+       "Dos más dos son cuatro.",
+       "Две плюс две е четири."
+      ],
+      [
+       "Compro un litro de leche.",
+       "Купувам литър мляко."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Думи",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "costar (cuesta, cuestan)",
+       "струвам (струва, струват)"
+      ],
+      [
+       "el euro",
+       "евро"
+      ],
+      [
+       "la página",
+       "страница"
+      ],
+      [
+       "la persona",
+       "човек"
+      ],
+      [
+       "el pueblo",
+       "село"
+      ],
+      [
+       "el litro",
+       "литър"
+      ],
+      [
+       "el kilo",
+       "килограм"
+      ],
+      [
+       "la harina",
+       "брашно"
+      ],
+      [
+       "la patata",
+       "картоф"
+      ],
+      [
+       "entender (entiendo)",
+       "разбирам"
+      ],
+      [
+       "dormir (duermo)",
+       "спя"
+      ],
+      [
+       "comprar",
+       "купувам"
+      ],
+      [
+       "necesitar",
+       "нуждая се, трябва ми"
+      ],
+      [
+       "beber",
+       "пия"
+      ],
+      [
+       "estudiar",
+       "уча"
+      ],
+      [
+       "caro, cara",
+       "скъп, скъпа"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "От 11 до 100",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "once",
+       "11"
+      ],
+      [
+       "doce",
+       "12"
+      ],
+      [
+       "trece",
+       "13"
+      ],
+      [
+       "catorce",
+       "14"
+      ],
+      [
+       "quince",
+       "15"
+      ],
+      [
+       "dieciséis",
+       "16"
+      ],
+      [
+       "diecisiete",
+       "17"
+      ],
+      [
+       "dieciocho",
+       "18"
+      ],
+      [
+       "diecinueve",
+       "19"
+      ],
+      [
+       "veinte",
+       "20"
+      ],
+      [
+       "veintiuno",
+       "21"
+      ],
+      [
+       "veintidós",
+       "22"
+      ],
+      [
+       "treinta",
+       "30"
+      ],
+      [
+       "treinta y uno",
+       "31"
+      ],
+      [
+       "treinta y dos",
+       "32"
+      ],
+      [
+       "cuarenta",
+       "40"
+      ],
+      [
+       "cincuenta",
+       "50"
+      ],
+      [
+       "sesenta",
+       "60"
+      ],
+      [
+       "setenta",
+       "70"
+      ],
+      [
+       "ochenta",
+       "80"
+      ],
+      [
+       "noventa",
+       "90"
+      ],
+      [
+       "cien",
+       "100"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "До 29 числото се пише слято: *veinticuatro* (24). От 31 до 99 между десетиците и единиците се поставя *y*, както българското „и“: *cuarenta y cinco* (45). Знак за ударение има в *dieciséis, veintidós, veintitrés, veintiséis* и също във формата *veintiún*."
+    },
+    {
+     "t": "text",
+     "s": "Ако числото завършва на „едно“, пред съществително от мъжки род се казва *veintiún*, *treinta y un*, а пред съществително от женски род — *veintiuna*, *treinta y una*. Съществителното е в множествено число."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi padre tiene cuarenta y un años.",
+       "Баща ми е на четирийсет и една години."
+      ],
+      [
+       "En la escuela hay veintiuna mesas.",
+       "В училището има двайсет и една маси."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cien*, *ciento*, *doscientos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Точно сто е *cien*; така се казва и пред *mil*: *cien mil*. От 101 до 199 се казва *ciento* и след него не се поставя *y*, макар че на български казваме „сто и едно“: *ciento uno* (101), *ciento veinte* (120)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doscientos, doscientas",
+       "200"
+      ],
+      [
+       "trescientos, trescientas",
+       "300"
+      ],
+      [
+       "cuatrocientos, cuatrocientas",
+       "400"
+      ],
+      [
+       "quinientos, quinientas",
+       "500",
+       "особена форма"
+      ],
+      [
+       "seiscientos, seiscientas",
+       "600"
+      ],
+      [
+       "setecientos, setecientas",
+       "700",
+       "*sete-*, а не *siete-*"
+      ],
+      [
+       "ochocientos, ochocientas",
+       "800"
+      ],
+      [
+       "novecientos, novecientas",
+       "900",
+       "*nove-*, а не *nueve-*"
+      ],
+      [
+       "mil",
+       "1000"
+      ],
+      [
+       "dos mil",
+       "2000"
+      ],
+      [
+       "un millón",
+       "1 000 000"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Стотиците от 200 до 900 се съгласуват със съществителното: *doscientos libros*, *doscientas casas*. *cien* и *mil* не се променят по род. Хиляда е просто *mil*, без *un*. Ако съществителното е веднага след *millón*, пред него се поставя *de*: *un millón de euros* — един милион евро."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El coche cuesta cien mil euros.",
+       "Колата струва сто хиляди евро."
+      ],
+      [
+       "El libro tiene ciento veinte páginas.",
+       "Книгата има сто и двайсет страници."
+      ],
+      [
+       "En el pueblo hay doscientas casas.",
+       "В селото има двеста къщи."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Годината се чете като обикновено число: 2026 е *dos mil veintiséis*, 1985 — *mil novecientos ochenta y cinco*. На български последното число е редно („две хиляди двайсет и шеста“), а на испански не е."
+    }
+   ]
+  },
+  {
+   "title": "Смятане",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*más*",
+       "плюс"
+      ],
+      [
+       "*menos*",
+       "минус"
+      ],
+      [
+       "*por*",
+       "по, умножено по"
+      ],
+      [
+       "*entre*",
+       "делено на"
+      ],
+      [
+       "*son*",
+       "е, прави (резултат)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Diez menos tres son siete.",
+       "Десет минус три е седем."
+      ],
+      [
+       "Tres por cinco son quince.",
+       "Три по пет е петнайсет."
+      ],
+      [
+       "Veinte entre cuatro son cinco.",
+       "Двайсет делено на четири е пет."
+      ],
+      [
+       "¿Cuánto es siete más ocho?",
+       "Колко е седем плюс осем?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ако резултатът е едно, се казва *es*: *Tres menos dos es uno.*"
+    }
+   ]
+  },
+  {
+   "title": "Половина, четвърт, литър мляко",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la mitad de*",
+       "половината (от)"
+      ],
+      [
+       "*un tercio de*",
+       "една трета (от)"
+      ],
+      [
+       "*un cuarto de*",
+       "четвърт",
+       "често с мерна единица: *un cuarto de kilo*"
+      ],
+      [
+       "*una cuarta parte de*",
+       "една четвърт (от)",
+       "често за група или по-голямо количество"
+      ],
+      [
+       "*medio, media*",
+       "половин",
+       "без *un*: *medio litro*, *media hora*"
+      ],
+      [
+       "*… y medio, … y media*",
+       "и половина",
+       "*un kilo y medio* — килограм и половина, *dos horas y media* — два часа и половина"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "След литър, килограм или чаша на испански се поставя *de*, а на български няма предлог. След *de* обикновено няма член: *un litro de leche* — литър мляко, *un vaso de agua* — чаша вода."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La mitad de los alumnos tienen hermanos.",
+       "Половината ученици имат братя или сестри."
+      ],
+      [
+       "Una cuarta parte de los alumnos son niñas.",
+       "Една четвърт от учениците са момичета."
+      ],
+      [
+       "Necesito medio kilo de harina.",
+       "Нужен ми е половин килограм брашно."
+      ],
+      [
+       "El abuelo bebe un vaso de agua.",
+       "Дядото пие чаша вода."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "След *la mitad de los alumnos* и *una cuarta parte de los alumnos* глаголът често е в множествено число, но е правилно и единственото: *La mitad de los alumnos tiene hermanos.*"
+    }
+   ]
+  },
+  {
+   "title": "Повече от сто; колкото… толкова…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Пред число „повече от“ е *más de*, а „по-малко от“ — *menos de*. Когато се сравняват хора или предмети, остава *que* (урок 12): *más alto que yo* — по-висок от мен. На български и в двата случая казваме „от“. „Около“ е *unos* или *unas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuesta más de cien euros.",
+       "Струва повече от сто евро."
+      ],
+      [
+       "Aquí trabajan menos de diez personas.",
+       "Тук работят по-малко от десет души."
+      ],
+      [
+       "La profesora tiene unos treinta años.",
+       "Учителката е на около трийсет години."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Колкото повече…, толкова повече…“ е *cuanto más…, más…*, а „колкото повече…, толкова по-малко…“ — *cuanto más…, menos…*. Пред съществително *cuanto* се съгласува: *cuantos más libros*, *cuantas más casas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuanto más estudio, más entiendo.",
+       "Колкото повече уча, толкова повече разбирам."
+      ],
+      [
+       "Cuanto más trabaja Luis, menos duerme.",
+       "Колкото повече работи Луис, толкова по-малко спи."
+      ],
+      [
+       "Cuanto más grande es la casa, más cara es.",
+       "Колкото по-голяма е къщата, толкова по-скъпа е."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Внимавай",
+   "b": [
+    {
+     "t": "text",
+     "s": "И на български, и на испански се казва „двайсет и една години“ в множествено число. Но *año* е от мъжки род, затова е *veintiún años*, а не *veintiuna años*."
+    },
+    {
+     "t": "text",
+     "s": "*cuarto* означава и „четвърти“, и „четвърт“: *el cuarto día* — четвъртият ден, *un cuarto de kilo* — четвърт килограм."
+    }
+   ]
+  },
+  {
+   "title": "Преведи",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Майка ми е на петдесет години.",
+       "Mi madre tiene cincuenta años."
+      ],
+      [
+       "Книгата струва петнайсет евро.",
+       "El libro cuesta quince euros."
+      ],
+      [
+       "В училището има петстотин прозореца.",
+       "En la escuela hay quinientas ventanas."
+      ],
+      [
+       "Десет минус четири е шест.",
+       "Diez menos cuatro son seis."
+      ],
+      [
+       "Купувам килограм картофи.",
+       "Compro un kilo de patatas."
+      ],
+      [
+       "Ям половината от тази ябълка. (с *la mitad*)",
+       "Como la mitad de esta manzana."
+      ],
+      [
+       "Имам повече от двайсет тетрадки.",
+       "Tengo más de veinte cuadernos."
+      ],
+      [
+       "Колкото повече чета, толкова повече разбирам.",
+       "Cuanto más leo, más entiendo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Препоръчва се след урок 20"
+}
