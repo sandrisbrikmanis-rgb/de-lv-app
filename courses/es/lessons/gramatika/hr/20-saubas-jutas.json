@@ -1,0 +1,385 @@
+{
+ "id": "pageDoubt",
+ "title": "Sumnja, želje, osjećaji, „čak i ako”",
+ "subtitle": "dudo que venga, ojalá venga, aunque llueva",
+ "intro": "Kad sumnjaš, nešto želiš ili govoriš kako se osjećaš, u španjolskom glagol često mijenja oblik.",
+ "sections": [
+  {
+   "title": "Činjenica ili ne?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ako nešto kažeš kao činjenicu, upotrebljava se običan oblik: *viene*. Ako sumnjaš, želiš ili govoriš kako se zbog toga osjećaš, upotrebljava se konjunktiv (*subjuntivo*): *venga*. Kako se tvori, uči stranica „Želim da…”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que Pablo viene hoy.",
+       "Mislim da Pablo danas dolazi."
+      ],
+      [
+       "No creo que Pablo venga hoy.",
+       "Ne mislim da Pablo danas dolazi."
+      ],
+      [
+       "Siento que Pablo no venga hoy.",
+       "Žao mi je što Pablo danas ne dolazi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*venga* može značiti i „dolazi” i „doći će”. Za ono što će tek biti u hrvatskom možemo upotrijebiti futur, a u španjolskom ostaje *venga*."
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dudar",
+       "sumnjati"
+      ],
+      [
+       "creer",
+       "misliti, vjerovati"
+      ],
+      [
+       "sentir → *siento*",
+       "osjećati; žaliti"
+      ],
+      [
+       "alegrarse de",
+       "radovati se (čemu)"
+      ],
+      [
+       "tener miedo de",
+       "bojati se (čega)"
+      ],
+      [
+       "seguro, segura",
+       "siguran, sigurna"
+      ],
+      [
+       "es verdad",
+       "istina je"
+      ],
+      [
+       "posible",
+       "moguće"
+      ],
+      [
+       "quizás, tal vez",
+       "možda"
+      ],
+      [
+       "a lo mejor",
+       "možda"
+      ],
+      [
+       "ojalá",
+       "da bar, nadajmo se"
+      ],
+      [
+       "aunque",
+       "iako; čak i ako"
+      ],
+      [
+       "llover → *llueve*, *llueva*",
+       "padati (o kiši)"
+      ],
+      [
+       "hace buen tiempo",
+       "lijepo je vrijeme"
+      ],
+      [
+       "mañana",
+       "sutra"
+      ],
+      [
+       "la tienda",
+       "trgovina"
+      ],
+      [
+       "cansado, cansada",
+       "umoran, umorna"
+      ],
+      [
+       "siempre",
+       "uvijek"
+      ],
+      [
+       "abierto, abierta",
+       "otvoren, otvorena"
+      ],
+      [
+       "su",
+       "njegov, njezin; svoj"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sumnja: *dudo que*, *no creo que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dudo que*",
+       "sumnjam da"
+      ],
+      [
+       "*no creo que*",
+       "ne mislim da"
+      ],
+      [
+       "*es posible que*",
+       "moguće je da"
+      ],
+      [
+       "*no es verdad que*",
+       "nije istina da"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Dudo que la tienda esté abierta.",
+       "Sumnjam da je trgovina otvorena."
+      ],
+      [
+       "No creo que llueva mañana.",
+       "Ne mislim da će sutra padati kiša."
+      ],
+      [
+       "Es posible que el abuelo esté enfermo.",
+       "Moguće je da je djed bolestan."
+      ],
+      [
+       "No es verdad que Ana viva en Sevilla.",
+       "Nije istina da Ana živi u Sevilli."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ako si siguran, ostaje običan oblik. On stoji iza *creo que*, *es verdad que*, *estoy seguro de que*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que el abuelo está enfermo.",
+       "Mislim da je djed bolestan."
+      ],
+      [
+       "Estoy seguro de que Ana vive en Madrid.",
+       "Siguran sam da Ana živi u Madridu. (žena kaže *segura*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Iza *quizás* i *tal vez* mogu stajati oba oblika; s konjunktivom zvuči malo nesigurnije. Iza *a lo mejor* stoji običan oblik."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quizás venga Elena.",
+       "Možda će doći Elena."
+      ],
+      [
+       "A lo mejor viene Elena.",
+       "Možda će doći Elena."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Želje: *ojalá*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*ojalá* znači „da bar” ili „nadajmo se da”. Iza toga stoji konjunktiv. Riječ *que* može se dodati ili izostaviti: *ojalá venga* i *ojalá que venga* znače isto."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga buen tiempo mañana!",
+       "Da bar sutra bude lijepo vrijeme!"
+      ],
+      [
+       "¡Ojalá encuentres la llave!",
+       "Da bar nađeš ključ!"
+      ],
+      [
+       "Ojalá la abuela esté mejor.",
+       "Nadajmo se da je baki bolje."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Osjećaji: *siento que*, *me alegro de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ovdje se konjunktiv upotrebljava i za ono što se zaista događa. Glavna nije sama činjenica, nego kako se zbog nje osjećaš."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siento que*",
+       "žao mi je što"
+      ],
+      [
+       "*me alegro de que*",
+       "drago mi je što"
+      ],
+      [
+       "*me gusta que*",
+       "sviđa mi se što"
+      ],
+      [
+       "*tengo miedo de que*",
+       "bojim se da"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Siento que estés enfermo.",
+       "Žao mi je što si bolestan."
+      ],
+      [
+       "Me alegro de que estéis aquí.",
+       "Drago mi je što ste ovdje."
+      ],
+      [
+       "Me gusta que me escribas cartas.",
+       "Sviđa mi se što mi pišeš pisma."
+      ],
+      [
+       "Tengo miedo de que el perro salga a la calle.",
+       "Bojim se da će pas izaći na ulicu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ako se oba dijela odnose na istu osobu, obično je dovoljan infinitiv bez *que*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me alegro de estar aquí.",
+       "Drago mi je što sam ovdje."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*aunque*: „iako” i „čak i ako”",
+   "b": [
+    {
+     "t": "text",
+     "s": "S običnim oblikom *aunque* znači „iako”: to je činjenica. S konjunktivom obično znači „čak i ako”: ne znamo je li tako ili hoće li biti."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque llueve, voy a la playa.",
+       "Iako pada kiša, idem na plažu."
+      ],
+      [
+       "Aunque mañana llueva, voy a la playa.",
+       "Čak i ako sutra bude padala kiša, ići ću na plažu."
+      ],
+      [
+       "Aunque está cansado, Luis trabaja.",
+       "Iako je umoran, Luis radi."
+      ],
+      [
+       "Aunque esté cansado, Luis siempre ayuda a su madre.",
+       "Čak i ako je umoran, Luis uvijek pomaže svojoj majci."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "U hrvatskom „mislim da dolazi” i „ne mislim da dolazi” završavaju jednako. U španjolskom se oblik mijenja: *creo que viene*, ali *no creo que venga*."
+    },
+    {
+     "t": "text",
+     "s": "*siento que* može značiti i „osjećam da”. Tada stoji običan oblik: *Siento que estás cansado.* — Osjećam da si umoran. S *estés* bi to bilo „žao mi je što si umoran”."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Sumnjam da je Pablo kod kuće.",
+       "Dudo que Pablo esté en casa."
+      ],
+      [
+       "Ne mislim da je to istina.",
+       "No creo que sea verdad."
+      ],
+      [
+       "Mislim da je to istina.",
+       "Creo que es verdad."
+      ],
+      [
+       "Da bar sutra ne pada kiša!",
+       "¡Ojalá no llueva mañana!"
+      ],
+      [
+       "Žao mi je što ne možeš doći.",
+       "Siento que no puedas venir."
+      ],
+      [
+       "Drago mi je što si dobro.",
+       "Me alegro de que estés bien."
+      ],
+      [
+       "Moguće je da María danas radi.",
+       "Es posible que María trabaje hoy."
+      ],
+      [
+       "Čak i ako bude padala kiša, ići ćemo u šumu. (s prezentom)",
+       "Aunque llueva, vamos al bosque."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon stranice „Želim da…”"
+}

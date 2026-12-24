@@ -1,0 +1,343 @@
+{
+ "id": "pageWhenSoThat",
+ "title": "Kad, da, prije nego što",
+ "subtitle": "cuando, para que, antes de que",
+ "intro": "Konjunktiv se upotrebljava i iza „kad” ako je riječ o budućnosti, te iza „da” (s ciljem) i „prije nego što” ako drugu radnju vrši netko drugi.",
+ "sections": [
+  {
+   "title": "Kratak pregled",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cuando*",
+       "kad",
+       "konjunktiv, ako će se to tek dogoditi"
+      ],
+      [
+       "*para que*",
+       "da, kako bi",
+       "konjunktiv"
+      ],
+      [
+       "*antes de que*",
+       "prije nego što",
+       "konjunktiv"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando llegues a casa, llámame.",
+       "Kad dođeš kući, nazovi me."
+      ],
+      [
+       "Hablo despacio para que me entiendas.",
+       "Govorim polako da me razumiješ."
+      ],
+      [
+       "Vamos a casa antes de que llueva.",
+       "Idemo kući prije nego što počne kiša."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cuando",
+       "kad"
+      ],
+      [
+       "para que",
+       "da, kako bi"
+      ],
+      [
+       "antes de",
+       "prije"
+      ],
+      [
+       "hasta que",
+       "dok ne"
+      ],
+      [
+       "en cuanto",
+       "čim"
+      ],
+      [
+       "el tiempo",
+       "vrijeme"
+      ],
+      [
+       "llámame",
+       "nazovi me"
+      ],
+      [
+       "entender",
+       "razumjeti"
+      ],
+      [
+       "llover",
+       "padati (o kiši)"
+      ],
+      [
+       "lavarse",
+       "prati se"
+      ],
+      [
+       "esperar",
+       "čekati"
+      ],
+      [
+       "encender la lámpara",
+       "upaliti svjetiljku"
+      ],
+      [
+       "mañana",
+       "sutra"
+      ],
+      [
+       "empezar",
+       "početi"
+      ],
+      [
+       "terminar",
+       "završiti"
+      ],
+      [
+       "vámonos",
+       "idemo (odavde)"
+      ],
+      [
+       "escríbeme",
+       "piši mi"
+      ],
+      [
+       "la música",
+       "glazba"
+      ],
+      [
+       "ir a dormir",
+       "ići spavati"
+      ],
+      [
+       "oír → oiga",
+       "čuti"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oblici koji će ti ovdje trebati",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*llegar*",
+      "*volver*",
+      "*poder*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "tú",
+       "llegues",
+       "vuelvas",
+       "puedas"
+      ],
+      [
+       "él / ella",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "nosotros",
+       "lleguemos",
+       "volvamos",
+       "podamos"
+      ],
+      [
+       "vosotros",
+       "lleguéis",
+       "volváis",
+       "podáis"
+      ],
+      [
+       "ellos / ellas",
+       "lleguen",
+       "vuelvan",
+       "puedan"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ostali su oblici na stranici „Želim da…”."
+    }
+   ]
+  },
+  {
+   "title": "*cuando* — kad",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ako se nešto događa obično ili svaki put, iza *cuando* stoji običan prezent. Ako će se tek dogoditi, upotrebljava se konjunktiv. U hrvatskom tada kažemo „kad dođem” ili „kad budem imao”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando tengo tiempo, leo.",
+       "Kad imam vremena, čitam."
+      ],
+      [
+       "Cuando tenga tiempo, te ayudo.",
+       "Kad budem imao vremena, pomoći ću ti."
+      ],
+      [
+       "Cuando vuelva Pablo, comemos.",
+       "Kad se Pablo vrati, jest ćemo."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Na isti se način upotrebljavaju *en cuanto* (čim) i *hasta que* (dok ne). Hrvatsko „ne” iz „dok ne” u španjolskom nije potrebno."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En cuanto llegue Ana, empezamos.",
+       "Čim Ana dođe, počet ćemo."
+      ],
+      [
+       "Espera aquí hasta que vuelva.",
+       "Čekaj ovdje dok se ne vratim."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U pitanju se *¿cuándo?* piše s naglasnim znakom i iza njega se ovaj oblik ne upotrebljava: *¿Cuándo vienes?* — Kad dolaziš?"
+    }
+   ]
+  },
+  {
+   "title": "*para que* — da, kako bi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jedna osoba nešto radi da bi druga mogla učiniti nešto drugo. Ako obje radnje vrši ista osoba, dovoljno je *para* + infinitiv."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Enciendo la lámpara para que puedas leer.",
+       "Palim svjetiljku da možeš čitati."
+      ],
+      [
+       "Enciendo la lámpara para leer.",
+       "Palim svjetiljku da bih čitao."
+      ],
+      [
+       "Abro la puerta para que salga el gato.",
+       "Otvaram vrata da mačka izađe."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*antes de que* — prije nego što",
+   "b": [
+    {
+     "t": "text",
+     "s": "I ovdje: drugi vršitelj — *antes de que* + konjunktiv, isti vršitelj — *antes de* + infinitiv."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cierra la ventana antes de que entre el gato.",
+       "Zatvori prozor prije nego što uđe mačka."
+      ],
+      [
+       "Limpiamos la cocina antes de que vuelva mamá.",
+       "Očistit ćemo kuhinju prije nego što se mama vrati."
+      ],
+      [
+       "Me lavo las manos antes de comer.",
+       "Perem ruke prije jela."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "*cuando* i *si* se razlikuju: iza *si* (ako) ostaje običan prezent. *Si tengo tiempo, te ayudo.* — Ako budem imao vremena, pomoći ću ti. *Cuando tenga tiempo, te ayudo.* — Kad budem imao vremena, pomoći ću ti."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kad budeš kod kuće, piši mi.",
+       "Cuando estés en casa, escríbeme."
+      ],
+      [
+       "Kad sam kod kuće, slušam glazbu.",
+       "Cuando estoy en casa, escucho música."
+      ],
+      [
+       "Dajem ti ovu knjigu da učiš.",
+       "Te doy este libro para que estudies."
+      ],
+      [
+       "Idemo odavde prije nego što dođe učitelj.",
+       "Vámonos antes de que llegue el profesor."
+      ],
+      [
+       "Čim završim, nazvat ću te.",
+       "En cuanto termine, te llamo."
+      ],
+      [
+       "Baka govori glasno da je djed čuje.",
+       "La abuela habla en voz alta para que el abuelo la oiga."
+      ],
+      [
+       "Zatvaram vrata prije nego što odem spavati.",
+       "Cierro la puerta antes de ir a dormir."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon stranice „Želim da…”"
+}

@@ -1,0 +1,267 @@
+{
+ "id": "pageLoQue",
+ "title": "Koji… / ono što…",
+ "subtitle": "que, lo que, quien",
+ "intro": "Ovim se riječima rečenici dodaje još jedan dio: knjiga koju čitam; ono što govoriš; prijatelj s kojim razgovaram.",
+ "sections": [
+  {
+   "title": "Kratak pregled",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*que*",
+       "koji, koja, koje",
+       "iza imenice: *el libro que…*"
+      ],
+      [
+       "*lo que*",
+       "ono što, to što",
+       "kad nema imenice"
+      ],
+      [
+       "*con quien*, *a quien*",
+       "s kojim, kojem",
+       "o osobi, iza prijedloga"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El libro que leo es largo.",
+       "Knjiga koju čitam duga je."
+      ],
+      [
+       "Lo que dices es interesante.",
+       "Ono što govoriš zanimljivo je."
+      ],
+      [
+       "La niña con quien juego es mi prima.",
+       "Djevojčica s kojom se igram moja je sestrična."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "interesante",
+       "zanimljiv"
+      ],
+      [
+       "la verdad",
+       "istina"
+      ],
+      [
+       "entender",
+       "razumjeti"
+      ],
+      [
+       "no entiendo",
+       "ne razumijem"
+      ],
+      [
+       "todo",
+       "sve"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "la ropa",
+       "odjeća"
+      ],
+      [
+       "necesitar",
+       "trebati (nešto)"
+      ],
+      [
+       "necesito",
+       "trebam"
+      ],
+      [
+       "oír (oigo)",
+       "čuti (čujem)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*que* — koji, koja, koje",
+   "b": [
+    {
+     "t": "text",
+     "s": "*que* se ne mijenja: isti je za muški i ženski rod, jedninu i množinu, osobe i stvari."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña que canta es mi hermana.",
+       "Djevojčica koja pjeva moja je sestra."
+      ],
+      [
+       "El hombre que vive aquí es carpintero.",
+       "Muškarac koji ovdje živi stolar je."
+      ],
+      [
+       "Las manzanas que están en la cesta son rojas.",
+       "Jabuke koje su u košari crvene su."
+      ],
+      [
+       "La película que vemos es muy larga.",
+       "Film koji gledamo jako je dug."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*que* znači i „da”: *Ana dice que está enferma.* — Ana kaže da je bolesna."
+    }
+   ]
+  },
+  {
+   "title": "*lo que* — ono što, to što",
+   "b": [
+    {
+     "t": "text",
+     "s": "*lo que* se upotrebljava kad se stvar ne imenuje. U hrvatskom se „ono” ponekad izostavlja, a u španjolskom *lo* ostaje."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No entiendo lo que dices.",
+       "Ne razumijem što govoriš."
+      ],
+      [
+       "Lo que hay en la cesta es para ti.",
+       "Ono što je u košari za tebe je."
+      ],
+      [
+       "Esto es lo que necesito.",
+       "To je ono što mi treba."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*todo lo que* — sve što. *lo que más me gusta* — ono što mi se najviše sviđa."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Todo lo que dice Pablo es verdad.",
+       "Sve što Pablo kaže istina je."
+      ],
+      [
+       "Lo que más me gusta es cantar.",
+       "Najviše volim pjevati."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U pisanom jeziku možeš naići i na *aquello que*. Značenje je isto, ali zvuči svečanije."
+    }
+   ]
+  },
+  {
+   "title": "*con quien* — s kojim, s kojom",
+   "b": [
+    {
+     "t": "text",
+     "s": "Iza prijedloga (*con*, *a*, *para*, *de*) za osobu se može reći *quien*, a za više njih *quienes*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El hombre con quien hablo es el profesor.",
+       "Muškarac s kojim razgovaram je učitelj."
+      ],
+      [
+       "La señora a quien ayudo es mi tía.",
+       "Gospođa kojoj pomažem moja je teta."
+      ],
+      [
+       "Los amigos con quienes juego viven en esta calle.",
+       "Prijatelji s kojima se igram žive u ovoj ulici."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U razgovoru se često kaže i *con el que*, *con la que*: *el hombre con el que hablo*. Tako se kaže i za stvari, za koje *quien* nije dobro: *la pala con la que cavo* — lopata kojom kopam."
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bez prijedloga se za osobu kaže *que*, a ne *quien*: *el hombre que habla* — muškarac koji govori."
+    },
+    {
+     "t": "text",
+     "s": "Ako taj dio objašnjava o kojoj je točno osobi ili stvari riječ, u španjolskom nema zareza: *El libro que leo es largo.* Tako je i u hrvatskom: „Knjiga koju čitam duga je.”"
+    },
+    {
+     "t": "text",
+     "s": "U pitanju se piše naglasni znak: *¿Qué lees?* — Što čitaš? Kad se povezuju dijelovi rečenice, znaka nema: *el libro que lees* — knjiga koju čitaš."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dječak koji trči moj je brat.",
+       "El niño que corre es mi hermano."
+      ],
+      [
+       "Kruh koji kupuje baka dobar je.",
+       "El pan que compra la abuela está bueno."
+      ],
+      [
+       "To što radiš jako je dobro.",
+       "Lo que haces está muy bien."
+      ],
+      [
+       "Ne čujem što učitelj govori.",
+       "No oigo lo que dice el profesor."
+      ],
+      [
+       "Sve što je u ormaru staro je.",
+       "Todo lo que hay en el armario es viejo."
+      ],
+      [
+       "Prijateljica s kojom razgovaram je Ana.",
+       "La amiga con quien hablo es Ana."
+      ],
+      [
+       "Odjeća koja je na stolici prljava je.",
+       "La ropa que está en la silla está sucia."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon 21. lekcije"
+}

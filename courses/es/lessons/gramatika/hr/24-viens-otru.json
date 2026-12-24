@@ -1,0 +1,267 @@
+{
+ "id": "pageEachOther",
+ "title": "Jedno drugo; vršitelj nije naveden",
+ "subtitle": "se abrazan, se vende, se habla",
+ "intro": "Mala riječ „se” može značiti i „jedno drugo”. Njome se može i reći što se događa, a da se ne navede tko to radi.",
+ "sections": [
+  {
+   "title": "Još dva značenja riječi *se*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ako je vršitelja više, *se* može značiti „jedno drugo”. Ako se vršitelj uopće ne navodi, *se* pokazuje da to radi netko koga ne imenujemo ili ljudi općenito."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana y Luis se abrazan.",
+       "Ana i Luis se grle."
+      ],
+      [
+       "Aquí se vende pan.",
+       "Ovdje se prodaje kruh."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "abrazar",
+       "grliti"
+      ],
+      [
+       "besar",
+       "ljubiti"
+      ],
+      [
+       "conocer → *conozco*",
+       "poznavati"
+      ],
+      [
+       "mirar",
+       "gledati"
+      ],
+      [
+       "vender",
+       "prodavati"
+      ],
+      [
+       "fumar",
+       "pušiti"
+      ],
+      [
+       "el español",
+       "španjolski (jezik)"
+      ],
+      [
+       "el nombre",
+       "ime"
+      ],
+      [
+       "mañana",
+       "sutra"
+      ],
+      [
+       "a menudo",
+       "često"
+      ],
+      [
+       "tarde",
+       "kasno"
+      ],
+      [
+       "todos los días",
+       "svaki dan"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jedno drugo",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ovdje su barem dvije osobe, zato je glagol u množini, a ispred njega stoji *nos*, *os* ili *se*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nos abrazamos*",
+       "grlimo se"
+      ],
+      [
+       "*os abrazáis*",
+       "grlite se"
+      ],
+      [
+       "*se abrazan*",
+       "grle se"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los amigos se saludan.",
+       "Prijatelji se pozdravljaju."
+      ],
+      [
+       "Mañana nos vemos en la escuela.",
+       "Sutra se vidimo u školi."
+      ],
+      [
+       "¿Os conocéis?",
+       "Poznajete li se?"
+      ],
+      [
+       "Pablo y yo nos escribimos cartas.",
+       "Pablo i ja pišemo jedan drugome pisma."
+      ],
+      [
+       "Las hermanas se ayudan.",
+       "Sestre pomažu jedna drugoj."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bez *se* radnja ide samo u jednom smjeru: *Ana abraza a Luis.* — Ana grli Luisa."
+    },
+    {
+     "t": "text",
+     "s": "Ponekad se može razumjeti na dva načina: *Se miran.* može biti „gledaju jedan drugoga” ili „svatko gleda sebe”. Da bude jasno, dodaje se *el uno al otro* (jedan drugoga) ili, ako su obje žene, *la una a la otra*: *Se miran el uno al otro.*"
+    }
+   ]
+  },
+  {
+   "title": "Vršitelj nije naveden",
+   "b": [
+    {
+     "t": "text",
+     "s": "U hrvatskom kažemo „ovdje se prodaje kruh” i ne navodimo tko prodaje. U španjolskom je isto, također sa *se*. Ako je navedena jedna stvar, glagol je u jednini, a ako ih je više — u množini."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se vende esta casa.",
+       "Ova se kuća prodaje."
+      ],
+      [
+       "Aquí se venden manzanas.",
+       "Ovdje se prodaju jabuke."
+      ],
+      [
+       "Aquí se habla español.",
+       "Ovdje se govori španjolski."
+      ],
+      [
+       "¿Cómo se dice esto en español?",
+       "Kako se to kaže na španjolskom?"
+      ],
+      [
+       "¿Cómo se escribe tu nombre?",
+       "Kako se piše tvoje ime?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sa *se puede* + infinitiv kaže se što se smije ili može činiti, a s *no se puede* — što se ne smije ili ne može:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Se puede entrar?",
+       "Smije li se ući?"
+      ],
+      [
+       "Aquí no se puede jugar.",
+       "Ovdje se ne smije igrati."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Postoji i drugi način: glagol u množini bez *se*. Tako se često kaže, na primjer, *dicen que* — kažu da, priča se da."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Dicen que el invierno aquí es largo.",
+       "Kažu da je zima ovdje duga."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ne izostavljaj *se*. *Aquí se habla español.* je „ovdje se govori španjolski”, a *Aquí habla español.* znači „ovdje on (ili ona) govori španjolski”."
+    },
+    {
+     "t": "text",
+     "s": "Gledaj koliko je stvari: *se vende pan*, ali *se venden libros*."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Braća pomažu jedan drugome.",
+       "Los hermanos se ayudan."
+      ],
+      [
+       "Vidimo se svaki dan.",
+       "Nos vemos todos los días."
+      ],
+      [
+       "Pišete li često jedan drugome?",
+       "¿Os escribís a menudo?"
+      ],
+      [
+       "Pablo i Ana se ljube.",
+       "Pablo y Ana se besan."
+      ],
+      [
+       "Ovdje se prodaje cvijeće.",
+       "Aquí se venden flores."
+      ],
+      [
+       "Ovdje se ne smije pušiti.",
+       "Aquí no se puede fumar."
+      ],
+      [
+       "Kako se to piše?",
+       "¿Cómo se escribe esto?"
+      ],
+      [
+       "U Španjolskoj se jede kasno.",
+       "En España se come tarde."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon 21. lekcije"
+}

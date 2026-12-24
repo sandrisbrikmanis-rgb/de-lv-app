@@ -1,0 +1,263 @@
+{
+ "id": "pageIf",
+ "title": "Ako",
+ "subtitle": "si + tagadne",
+ "intro": "Sa *si* se izriče uvjet: ako bude vremena, ako želiš, ako bude padala kiša. Iza *si* stoji običan prezent, i onda kad je riječ o budućnosti.",
+ "sections": [
+  {
+   "title": "Kratak pregled",
+   "b": [
+    {
+     "t": "text",
+     "s": "*si* + prezent, a u drugom dijelu prezent, budućnost ili zapovijed."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si quieres, te ayudo.",
+       "Ako želiš, pomoći ću ti."
+      ],
+      [
+       "Si llueve, jugamos en casa.",
+       "Ako bude padala kiša, igrat ćemo se kod kuće."
+      ],
+      [
+       "Si tienes tiempo, ven.",
+       "Ako imaš vremena, dođi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el tiempo",
+       "vrijeme"
+      ],
+      [
+       "llueve",
+       "pada kiša"
+      ],
+      [
+       "hace frío",
+       "hladno je"
+      ],
+      [
+       "mañana",
+       "sutra"
+      ],
+      [
+       "el hambre",
+       "glad"
+      ],
+      [
+       "tener hambre",
+       "biti gladan"
+      ],
+      [
+       "la sed",
+       "žeđ"
+      ],
+      [
+       "tener sed",
+       "biti žedan"
+      ],
+      [
+       "tarde",
+       "kasno"
+      ],
+      [
+       "llegar tarde",
+       "zakasniti, doći prekasno"
+      ],
+      [
+       "saber",
+       "znati"
+      ],
+      [
+       "no sé",
+       "ne znam"
+      ],
+      [
+       "entender (entiendo)",
+       "razumjeti (razumijem)"
+      ],
+      [
+       "quédate",
+       "ostani"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Iza *si* — prezent, a ne budućnost",
+   "b": [
+    {
+     "t": "text",
+     "s": "U hrvatskom kažemo „ako bude padala kiša”, „ako budeš imao vremena”. U španjolskom iza *si* u takvim rečenicama nema oblika za budućnost, nego stoji prezent."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ako bude padala kiša",
+       "*si llueve*"
+      ],
+      [
+       "ako budeš imao vremena",
+       "*si tienes tiempo*"
+      ],
+      [
+       "ako dođu",
+       "*si vienen*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si mañana hace frío, no vamos al lago.",
+       "Ako sutra bude hladno, nećemo ići na jezero."
+      ],
+      [
+       "Si estás enfermo, quédate en casa.",
+       "Ako si bolestan, ostani kod kuće."
+      ],
+      [
+       "Puedes coger una manzana si tienes hambre.",
+       "Možeš uzeti jabuku ako si gladan."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ako rečenica počinje sa *si*, iza tog dijela stavlja se zarez. Ako je *si* u sredini, zarez se obično ne stavlja. Isto je u hrvatskom s „ako”."
+    },
+    {
+     "t": "text",
+     "s": "Ovdje je riječ o onome što se zaista može dogoditi. Za rečenicu „kad bih imao auto” potrebni su drugi oblici, a njih na ovoj stranici nećeš učiti."
+    }
+   ]
+  },
+  {
+   "title": "*por si* i *si no*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*por si* — za slučaj da. I iza *por si* može stajati običan prezent."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo el gorro por si hace frío.",
+       "Uzimam kapu za slučaj da bude hladno."
+      ],
+      [
+       "Lleva agua por si tienes sed.",
+       "Ponesi vodu za slučaj da budeš žedan."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*si no* — ako ne, inače. Piše se kao dvije riječi. *sino* kao jedna riječ znači „nego” (ne to, nego nešto drugo)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si no quieres la sopa, come pan.",
+       "Ako ne želiš juhu, jedi kruh."
+      ],
+      [
+       "Corre; si no, llegamos tarde.",
+       "Trči, inače ćemo zakasniti."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*si* — i hrvatsko „li”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Iza „ne znam”, „pitati” i sličnih riječi *si* odgovara hrvatskom „li”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé si Ana está en casa.",
+       "Ne znam je li Ana kod kuće."
+      ],
+      [
+       "¿Sabes si hay pan?",
+       "Znaš li ima li kruha?"
+      ],
+      [
+       "El profesor pregunta si entendemos el libro.",
+       "Učitelj pita razumijemo li knjigu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U običnom pitanju za „li” u španjolskom nema riječi: *¿Vienes?* — Dolaziš li?"
+    },
+    {
+     "t": "text",
+     "s": "Pazi na naglasni znak: *sí* — da, *si* — ako, li."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ako želiš, možeš doći sa mnom.",
+       "Si quieres, puedes venir conmigo."
+      ],
+      [
+       "Ako sutra bude padala kiša, ostat ću kod kuće.",
+       "Si mañana llueve, me quedo en casa."
+      ],
+      [
+       "Ako budem imao vremena, napisat ću ti pismo.",
+       "Si tengo tiempo, te escribo una carta."
+      ],
+      [
+       "Otvori prozor ako možeš.",
+       "Abre la ventana si puedes."
+      ],
+      [
+       "Ne znam dolazi li Pablo danas.",
+       "No sé si Pablo viene hoy."
+      ],
+      [
+       "Uzimam vodu za slučaj da djeca budu žedna.",
+       "Cojo agua por si los niños tienen sed."
+      ],
+      [
+       "Ako ne razumiješ, pitaj učitelja.",
+       "Si no entiendes, pregunta al profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon 21. lekcije"
+}
