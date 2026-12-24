@@ -16,6 +16,12 @@ Turpmāk `<L>` = jaunās mācību valodas kods (piem. `fr`), `courses/<L>/` = t�
 6. Tikai tad nākamais solis (variants, tulkojumi, audio).
 Paraugi palīgiem: `courses/en/cards/UZDEVUMS-rakstitajam.md`, `courses/en/cards/UZDEVUMS-parbauditajam.md`.
 
+## PAMATNOTEIKUMS: vācu–latviešu kursa nodarbības ir PARAUGS (lietotājs 2026-12-24; visām valodām)
+Visu pārējo valodu kursu nodarbībām jāizskatās TIEŠI TĀ kā vācu–latviešu kursā (`data/courseLessons.js`, attēlojums `ui.js` un `style.css`).
+1. Tās pašas sadaļas, nosaukumi un SECĪBA katrā lekcijā; tas pats teikumu, vārdiņu, vingrinājumu un Pārtulko saturs un kartīšu veids; tie paši krāsainie numuri, atveramās sadaļas, tabulas.
+2. Citādi drīkst būt tikai tas, ko prasa mācāmā valoda (gramatika, izruna) un lietotāja agrākie lēmumi (cilvēku vārdi, mūsdienīgi vārdi, varianti). Citu atkāpi vispirms jautā lietotājam.
+3. Pirms nodošanas katru lekciju salīdzina ar vācu lekciju blakus (sadaļas, secība, rindu skaits, izskats) un atšķirības ziņo.
+
 ## 0. Lēmumi pirms darba (saskaņot ar lietotāju; spāņu valodai 2026-12-07 bija šādi)
 - Valodas **norma/variants** (ES: Spānijas spāņu, RAE/ASALE; FR būtu: Francijas franču — Académie/Larousse/Robert; ortogrāfija izlemt). Tā pati norma, kas vācu kursa `data/<L>/sentences.js`.
 - **Vārdus no jauna NEVEIDO:** kurss = <L> atbilsmes tiem pašiem **9 995 vācu vārdiem** ar tiem pašiem līmeņiem A1–C2.
