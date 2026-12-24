@@ -1,0 +1,10716 @@
+[
+ {
+  "id": "b2:2492",
+  "level": "B2",
+  "de": "besoffen",
+  "es": "ebrio",
+  "type": "SERESTAR",
+  "translation": "ébrio; bêbedo",
+  "forms": [
+   "ebrio",
+   "estaba ebrio",
+   "en estado de ebriedad",
+   "la embriaguez",
+   "embriaguez",
+   "embriagado",
+   "borracho",
+   "subirse a la cabeza",
+   "se me subió a la cabeza",
+   "la resaca",
+   "resaca"
+  ],
+  "explanation": [
+   "Ideia principal: ebrio significa bêbedo — é um termo formal (usado pela polícia e nas notícias): El conductor estaba ebrio. Para o estado usa-se o verbo estar. No dia a dia — borracho.",
+   "Embriaguez — la embriaguez; em estado de embriaguez — en estado de ebriedad. Embriagado (formal) — embriagado.",
+   "O álcool sobe à cabeça — subirse a la cabeza. Ressaca — la resaca."
+  ],
+  "examples": [
+   {
+    "es": "El conductor estaba ebrio y se saltó un semáforo.",
+    "lv": "O condutor estava bêbedo e passou um sinal vermelho."
+   },
+   {
+    "es": "Lo detuvieron por conducir en estado de ebriedad.",
+    "lv": "Foi detido por conduzir em estado de embriaguez."
+   },
+   {
+    "es": "Llegó a casa totalmente borracho.",
+    "lv": "Chegou a casa completamente bêbedo."
+   },
+   {
+    "es": "El champán se me subió a la cabeza.",
+    "lv": "O champanhe subiu-me à cabeça."
+   },
+   {
+    "es": "Al día siguiente tenía una resaca terrible.",
+    "lv": "No dia seguinte tinha uma ressaca terrível."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la embriaguez",
+    "meaning": "embriaguez",
+    "example": "Mostraba signos de embriaguez. – Apresentava sinais de embriaguez."
+   },
+   {
+    "word": "la resaca",
+    "meaning": "ressaca",
+    "example": "Hoy tengo resaca. – Hoje estou de ressaca."
+   },
+   {
+    "word": "embriagado",
+    "meaning": "embriagado",
+    "example": "Estaba embriagado de alegría. – Estava embriagado de alegria."
+   }
+  ],
+  "tip": [
+   "Em linguagem formal — ebrio; no dia a dia — borracho.",
+   "Em estado de embriaguez — en estado de ebriedad."
+  ],
+  "important": [
+   "Para indicar que alguém está bêbedo, usa-se o verbo estar: estaba ebrio.",
+   "Ebrio é raro na linguagem coloquial."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "estaba ebrio",
+      "borracho",
+      "ebrio"
+     ],
+     "purple": [
+      "bêbedo"
+     ]
+    },
+    {
+     "blue": [
+      "en estado de ebriedad",
+      "la embriaguez",
+      "embriagado"
+     ],
+     "purple": [
+      "Embriaguez",
+      "estado de embriaguez",
+      "Embriagado"
+     ]
+    },
+    {
+     "blue": [
+      "subirse a la cabeza",
+      "la resaca",
+      "resaca"
+     ],
+     "purple": [
+      "Ressaca"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "estaba ebrio",
+       "ebrio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "estava bêbedo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en estado de ebriedad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "em estado de embriaguez"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "borracho"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bêbedo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se me subió a la cabeza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "subiu-me à cabeça"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "resaca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ressaca"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la embriaguez"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "embriaguez"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la resaca"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ressaca"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "embriagado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "embriagado"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "borracho",
+      "ebrio"
+     ]
+    },
+    {
+     "blue": [
+      "en estado de ebriedad"
+     ],
+     "purple": [
+      "Em estado de embriaguez"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "estaba ebrio",
+      "ebrio"
+     ],
+     "purple": [
+      "está bêbedo"
+     ]
+    },
+    {
+     "blue": [
+      "Ebrio"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2493",
+  "level": "B2",
+  "de": "beichten",
+  "es": "confesarse",
+  "type": "REFL",
+  "translation": "confessar-se; confessar os pecados",
+  "forms": [
+   "confesarse",
+   "se confiesa",
+   "me confieso",
+   "confesar",
+   "confesó",
+   "te confieso",
+   "la confesión",
+   "confesión",
+   "admitir",
+   "admito",
+   "admitió",
+   "el cura"
+  ],
+  "explanation": [
+   "Ideia principal: confesarse significa confessar-se (na igreja): Se confesó antes de la boda. O e passa a ie: me confieso, se confiesa.",
+   "Sem o pronome se, o verbo confesar significa confessar: Confesó el crimen. Confissão — la confesión. Na linguagem coloquial, «confesso-te» — te confieso que…",
+   "Admitir (um erro, a culpa) — admitir, reconocer. Sacerdote — el sacerdote, na linguagem coloquial el cura."
+  ],
+  "examples": [
+   {
+    "es": "Mi abuela se confiesa todos los domingos.",
+    "lv": "A minha avó confessa-se todos os domingos."
+   },
+   {
+    "es": "El acusado confesó el robo.",
+    "lv": "O arguido confessou o roubo."
+   },
+   {
+    "es": "Te confieso que no he leído el libro.",
+    "lv": "Confesso-te que não li o livro."
+   },
+   {
+    "es": "El sacerdote escuchó su confesión.",
+    "lv": "O sacerdote ouviu a sua confissão."
+   },
+   {
+    "es": "Admito que no fue buena idea.",
+    "lv": "Admito que não foi boa ideia."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la confesión",
+    "meaning": "confissão",
+    "example": "Firmó su confesión. – Assinou a sua confissão."
+   },
+   {
+    "word": "admitir",
+    "meaning": "admitir",
+    "example": "Admitió su culpa. – Admitiu a sua culpa."
+   },
+   {
+    "word": "el cura",
+    "meaning": "padre",
+    "example": "El cura nos casó. – O padre celebrou o nosso casamento."
+   }
+  ],
+  "tip": [
+   "Confesso-te que… — Te confieso que…",
+   "Confessar-se — confesarse."
+  ],
+  "important": [
+   "O verbo confesarse leva o pronome se (confissão religiosa); o verbo confesar significa confessar.",
+   "O e passa a ie: confieso."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "se confiesa",
+      "me confieso",
+      "confesarse",
+      "confesó"
+     ],
+     "purple": [
+      "confessar-se"
+     ]
+    },
+    {
+     "blue": [
+      "la confesión",
+      "te confieso",
+      "confesión",
+      "confesar",
+      "Confesó"
+     ],
+     "purple": [
+      "Confissão"
+     ]
+    },
+    {
+     "blue": [
+      "admitir",
+      "el cura",
+      "cura"
+     ],
+     "purple": [
+      "Admitir",
+      "Sacerdote"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "se confiesa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "confessa-se"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "confesó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "confessou"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Te confieso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Confesso-te"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "confesión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "confissão"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Admito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Admito"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la confesión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "confissão"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "admitir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "admitir"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "padre"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Te confieso"
+     ],
+     "purple": [
+      "Confesso-te"
+     ]
+    },
+    {
+     "blue": [
+      "confesarse"
+     ],
+     "purple": [
+      "Confessar-se"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "confesarse",
+      "confesar"
+     ],
+     "purple": [
+      "confissão religiosa"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "b2:2502",
+  "level": "B2",
+  "de": "bewirken",
+  "es": "propiciar",
+  "type": "SUBJ",
+  "translation": "propiciar; favorecer",
+  "forms": [
+   "propiciar",
+   "propició",
+   "propicia",
+   "propiciar que",
+   "convocaran",
+   "volviera",
+   "propicio",
+   "favorecer",
+   "favorecen",
+   "favorece",
+   "hacer posible",
+   "hizo posible"
+  ],
+  "explanation": [
+   "Ideia principal: o verbo propiciar significa criar condições favoráveis, favorecer um resultado: La crisis propició el cambio. É um termo formal.",
+   "Com uma oração subordinada usa-se propiciar que + subjuntivo: El acuerdo propició que volviera la calma. No passado usa-se imperfecto de subjuntivo.",
+   "Favorável, adequado — propicio. No dia a dia — favorecer (beneficiar), hacer posible (tornar possível)."
+  ],
+  "examples": [
+   {
+    "es": "La crisis propició la llegada de nuevos partidos.",
+    "lv": "A crise propiciou o aparecimento de novos partidos."
+   },
+   {
+    "es": "Su dimisión propició que se convocaran elecciones.",
+    "lv": "A sua demissão levou à convocação de eleições."
+   },
+   {
+    "es": "El ambiente tranquilo propicia la concentración.",
+    "lv": "O ambiente calmo favorece a concentração."
+   },
+   {
+    "es": "No es el momento propicio para pedir un aumento.",
+    "lv": "Não é o momento propício para pedir um aumento."
+   },
+   {
+    "es": "Las nuevas leyes favorecen a las pequeñas empresas.",
+    "lv": "As novas leis beneficiam as pequenas empresas."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "propicio",
+    "meaning": "propício; favorável",
+    "example": "Es un clima propicio para el vino. – É um clima propício ao vinho."
+   },
+   {
+    "word": "favorecer",
+    "meaning": "favorecer; beneficiar",
+    "example": "Este color te favorece. – Esta cor favorece-te."
+   },
+   {
+    "word": "hacer posible",
+    "meaning": "tornar possível",
+    "example": "Tu ayuda lo hizo posible. – A tua ajuda tornou-o possível."
+   }
+  ],
+  "tip": [
+   "Fazer com que… — propiciar que + subjuntivo.",
+   "Momento propício — el momento propicio."
+  ],
+  "important": [
+   "A construção é propiciar que + subjuntivo.",
+   "O verbo propiciar é formal; no dia a dia usa-se o verbo favorecer."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "propiciar",
+      "propició"
+     ],
+     "purple": [
+      "criar condições favoráveis",
+      "favorecer um resultado"
+     ]
+    },
+    {
+     "blue": [
+      "propiciar que",
+      "propiciar",
+      "propició",
+      "volviera"
+     ]
+    },
+    {
+     "blue": [
+      "hacer posible",
+      "favorecer",
+      "propicio"
+     ],
+     "purple": [
+      "Favorável",
+      "adequado",
+      "beneficiar",
+      "tornar possível"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "propició"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "propiciou"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "convocaran",
+       "propició"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "levou à convocação"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "propicia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "favorece"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "propicio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "propício"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "favorecen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "beneficiam"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "propicio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "propício",
+       "favorável"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "favorecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "favorecer",
+       "beneficiar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hacer posible"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tornar possível"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "propiciar que",
+      "propiciar"
+     ],
+     "purple": [
+      "Fazer com que"
+     ]
+    },
+    {
+     "blue": [
+      "propicio"
+     ],
+     "purple": [
+      "Momento propício"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "favorecer"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2503",
+  "level": "B2",
+  "de": "flirten",
+  "es": "coquetear",
+  "type": "PREP",
+  "translation": "namoriscar",
+  "forms": [
+   "coquetear con",
+   "coquetea con",
+   "coqueteando",
+   "coqueteó con",
+   "coquetear",
+   "el coqueteo",
+   "coqueteo",
+   "coqueto",
+   "coqueta",
+   "ligar",
+   "liga"
+  ],
+  "explanation": [
+   "Ideia principal: coquetear con significa namoriscar com: Coquetea con su compañero. A pessoa com quem se namorisca é introduzida pela preposição con.",
+   "Namorico — el coqueteo; coqueto significa sedutor ou vaidoso, alguém que gosta de se arranjar. Na linguagem coloquial em Espanha, tentar engatar alguém — ligar.",
+   "Em sentido figurado, coquetear con significa interessar-se brevemente por algo (uma ideia, a política): Coqueteó con la política."
+  ],
+  "examples": [
+   {
+    "es": "Siempre coquetea con las camareras.",
+    "lv": "Está sempre a namoriscar com as empregadas de mesa."
+   },
+   {
+    "es": "Me parece que está coqueteando contigo.",
+    "lv": "Parece-me que está a namoriscar contigo."
+   },
+   {
+    "es": "Fue solo un coqueteo sin importancia.",
+    "lv": "Foi apenas um namorico sem importância."
+   },
+   {
+    "es": "Salieron el sábado a ligar.",
+    "lv": "Saíram no sábado para engatar."
+   },
+   {
+    "es": "De joven coqueteó con la política.",
+    "lv": "Na juventude, interessou-se brevemente pela política."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ligar",
+    "meaning": "engatar; meter conversa",
+    "example": "Liga mucho en las fiestas. – Engata muito nas festas."
+   },
+   {
+    "word": "coqueto",
+    "meaning": "sedutor; vaidoso (gosta de se arranjar)",
+    "example": "Es muy coqueta. – É muito vaidosa."
+   },
+   {
+    "word": "el coqueteo",
+    "meaning": "namorico",
+    "example": "Era un coqueteo inocente. – Era um namorico inocente."
+   }
+  ],
+  "tip": [
+   "Namoriscar com alguém — coquetear con alguien.",
+   "Na linguagem coloquial — ligar."
+  ],
+  "important": [
+   "Usa-se a preposição con para indicar com quem.",
+   "O verbo ligar pertence à linguagem coloquial."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "coquetear con",
+      "Coquetea con",
+      "coquetear"
+     ],
+     "purple": [
+      "namoriscar com"
+     ]
+    },
+    {
+     "blue": [
+      "el coqueteo",
+      "coqueteo",
+      "coqueto",
+      "ligar"
+     ],
+     "purple": [
+      "Namorico",
+      "sedutor",
+      "vaidoso",
+      "engatar"
+     ]
+    },
+    {
+     "blue": [
+      "coquetear con",
+      "Coqueteó con",
+      "coquetear"
+     ],
+     "purple": [
+      "interessar-se brevemente por algo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "coquetea con"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Está sempre a namoriscar com"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "coqueteando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "está a namoriscar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "coqueteo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "namorico"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ligar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "engatar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "coqueteó con"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "interessou-se brevemente pela"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ligar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "engatar",
+       "meter conversa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "coqueto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sedutor",
+       "vaidoso"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el coqueteo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "namorico"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "coquetear con",
+      "coquetear"
+     ],
+     "purple": [
+      "Namoriscar com alguém"
+     ]
+    },
+    {
+     "blue": [
+      "ligar"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {}
+   ]
+  }
+ },
+ {
+  "id": "b2:2521",
+  "level": "B2",
+  "de": "kooperieren",
+  "es": "cooperar",
+  "type": "PREP",
+  "translation": "cooperar",
+  "forms": [
+   "cooperar",
+   "cooperan en",
+   "cooperar con",
+   "cooperamos",
+   "la cooperación",
+   "cooperación",
+   "la cooperativa",
+   "cooperativa",
+   "colaborar",
+   "trabajar juntos",
+   "trabajamos juntos"
+  ],
+  "explanation": [
+   "Ideia principal: o verbo cooperar significa colaborar: Cooperamos con el ayuntamiento en este proyecto. Usa-se a preposição con para indicar com quem e en para indicar em que atividade.",
+   "É um verbo regular. Cooperação — la cooperación: cooperación internacional. Cooperativa — la cooperativa.",
+   "No dia a dia — colaborar (con, en), trabajar juntos."
+  ],
+  "examples": [
+   {
+    "es": "Los dos países cooperan en la lucha contra el fraude.",
+    "lv": "Os dois países cooperam na luta contra a fraude."
+   },
+   {
+    "es": "El detenido no quiso cooperar con la policía.",
+    "lv": "O detido não quis cooperar com a polícia."
+   },
+   {
+    "es": "Es un proyecto de cooperación internacional.",
+    "lv": "É um projeto de cooperação internacional."
+   },
+   {
+    "es": "Mi tío vende el aceite a través de una cooperativa.",
+    "lv": "O meu tio vende azeite através de uma cooperativa."
+   },
+   {
+    "es": "Si trabajamos juntos, acabaremos antes.",
+    "lv": "Se trabalharmos juntos, acabaremos mais cedo."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la cooperación",
+    "meaning": "cooperação",
+    "example": "Agradecemos su cooperación. – Agradecemos a sua cooperação."
+   },
+   {
+    "word": "la cooperativa",
+    "meaning": "cooperativa",
+    "example": "Es una cooperativa agrícola. – É uma cooperativa agrícola."
+   },
+   {
+    "word": "trabajar juntos",
+    "meaning": "trabalhar juntos",
+    "example": "Trabajamos juntos desde hace años. – Trabalhamos juntos há anos."
+   }
+  ],
+  "tip": [
+   "Cooperar com a polícia — cooperar con la policía.",
+   "No dia a dia — colaborar."
+  ],
+  "important": [
+   "Com quem — con; em que atividade — en.",
+   "O verbo cooperar escreve-se com duas letras o."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Cooperamos",
+      "cooperar"
+     ],
+     "purple": [
+      "colaborar"
+     ]
+    },
+    {
+     "blue": [
+      "la cooperación",
+      "la cooperativa",
+      "cooperativa",
+      "cooperación"
+     ],
+     "purple": [
+      "Cooperação",
+      "Cooperativa"
+     ]
+    },
+    {
+     "blue": [
+      "trabajar juntos",
+      "colaborar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cooperan en"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cooperam na"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cooperar con",
+       "cooperar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "não quis cooperar com"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cooperación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cooperação"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cooperativa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cooperativa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "trabajamos juntos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "trabalharmos juntos"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la cooperación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "cooperação"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la cooperativa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "cooperativa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "trabajar juntos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "trabalhar juntos"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cooperar con",
+      "cooperar"
+     ]
+    },
+    {
+     "blue": [
+      "colaborar"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {}
+   ]
+  }
+ },
+ {
+  "id": "b2:2553",
+  "level": "B2",
+  "de": "verdorben",
+  "es": "estropeado",
+  "type": "SERESTAR",
+  "translation": "estragado",
+  "forms": [
+   "estar estropeado",
+   "está estropeado",
+   "estropeado",
+   "estropeada",
+   "estropearse",
+   "en mal estado",
+   "podrido",
+   "podrida",
+   "pasado",
+   "malcriado",
+   "corrompido"
+  ],
+  "explanation": [
+   "Ideia principal: estar estropeado significa estar estragado, quer se trate de um alimento ou de um aparelho avariado: El pescado está estropeado. La lavadora está estropeada. Para exprimir o estado usa-se o verbo estar.",
+   "Em relação a alimentos também se usa en mal estado (em mau estado), podrido (podre), pasado (demasiado maduro, a começar a estragar-se). Estragar-se — estropearse.",
+   "Uma criança mimada — malcriado; moralmente corrompido — corrompido."
+  ],
+  "examples": [
+   {
+    "es": "No te comas eso, el pescado está estropeado.",
+    "lv": "Não comas isso, o peixe está estragado."
+   },
+   {
+    "es": "El ascensor lleva una semana estropeado.",
+    "lv": "O elevador está avariado há uma semana."
+   },
+   {
+    "es": "Tiramos la fruta que estaba podrida.",
+    "lv": "Deitámos fora a fruta que estava podre."
+   },
+   {
+    "es": "Este aguacate está pasado.",
+    "lv": "Este abacate está demasiado maduro."
+   },
+   {
+    "es": "Es un niño muy malcriado.",
+    "lv": "É um menino muito mimado."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "podrido",
+    "meaning": "podre",
+    "example": "Huele a podrido. – Cheira a podre."
+   },
+   {
+    "word": "en mal estado",
+    "meaning": "em mau estado",
+    "example": "Comió marisco en mal estado. – Comeu marisco em mau estado."
+   },
+   {
+    "word": "malcriado",
+    "meaning": "mimado",
+    "example": "No seas malcriado. – Não sejas mimado."
+   }
+  ],
+  "tip": [
+   "Alimento estragado — en mal estado / estropeado.",
+   "Aparelho avariado — estropeado."
+  ],
+  "important": [
+   "Para o estado usa-se o verbo estar: está estropeado.",
+   "Faz a concordância: la nevera está estropeada."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "estar estropeado",
+      "está estropeado",
+      "estropeada",
+      "estropeado"
+     ],
+     "purple": [
+      "estragado",
+      "avariado"
+     ]
+    },
+    {
+     "blue": [
+      "en mal estado",
+      "estropearse",
+      "podrido",
+      "pasado"
+     ],
+     "purple": [
+      "em mau estado",
+      "podre",
+      "demasiado maduro",
+      "Estragar-se"
+     ]
+    },
+    {
+     "blue": [
+      "malcriado"
+     ],
+     "purple": [
+      "mimada",
+      "moralmente corrompido"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "está estropeado",
+       "estropeado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "está estragado"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estropeado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "está avariado"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "podrida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "podre"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pasado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "demasiado maduro"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "malcriado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mimado"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "podrido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "podre"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "en mal estado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "em mau estado"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "malcriado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mimado"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en mal estado",
+      "estropeado"
+     ],
+     "purple": [
+      "Alimento estragado"
+     ]
+    },
+    {
+     "blue": [
+      "estropeado"
+     ],
+     "purple": [
+      "Aparelho avariado"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "está estropeado",
+      "estropeado"
+     ]
+    },
+    {
+     "blue": [
+      "estropeada"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2571",
+  "level": "B2",
+  "de": "zukommen",
+  "es": "aproximarse",
+  "type": "PREP",
+  "translation": "aproximar-se",
+  "forms": [
+   "aproximarse a",
+   "se aproximó a",
+   "se aproxima",
+   "aproximarse",
+   "acercarse",
+   "se acercó a",
+   "se acercan",
+   "aproximadamente",
+   "esperar",
+   "nos espera"
+  ],
+  "explanation": [
+   "Ideia principal: aproximarse a significa aproximar-se, chegar perto: Se aproximó a la puerta. Usa-se a preposição a. É mais formal do que acercarse.",
+   "Também se refere ao tempo ou a acontecimentos: Se aproxima el invierno. Aproximadamente — aproximadamente.",
+   "«O que nos espera» — lo que nos espera: No sabes lo que nos espera."
+  ],
+  "examples": [
+   {
+    "es": "Un desconocido se aproximó a nuestra mesa.",
+    "lv": "Um desconhecido aproximou-se da nossa mesa."
+   },
+   {
+    "es": "Se aproxima una tormenta por el oeste.",
+    "lv": "Aproxima-se uma tempestade vinda de oeste."
+   },
+   {
+    "es": "Se acercó a mí y me pidió fuego.",
+    "lv": "Aproximou-se de mim e pediu-me lume."
+   },
+   {
+    "es": "Llegaremos aproximadamente a las diez.",
+    "lv": "Chegaremos aproximadamente às dez."
+   },
+   {
+    "es": "No sabes el trabajo que nos espera.",
+    "lv": "Não sabes o trabalho que nos espera."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "acercarse",
+    "meaning": "aproximar-se (uso corrente)",
+    "example": "Se acercan las fiestas. – As festas estão a aproximar-se."
+   },
+   {
+    "word": "aproximadamente",
+    "meaning": "aproximadamente",
+    "example": "Cuesta aproximadamente cien euros. – Custa aproximadamente cem euros."
+   },
+   {
+    "word": "esperar",
+    "meaning": "esperar",
+    "example": "Nos espera un día largo. – Espera-nos um dia longo."
+   }
+  ],
+  "tip": [
+   "Aproximar-se de alguém — aproximarse / acercarse a alguien.",
+   "Aproximadamente — aproximadamente."
+  ],
+  "important": [
+   "Em espanhol usa-se a preposição a para indicar de quem ou de que se aproxima, ao contrário do português «de».",
+   "O verbo aproximarse é formal; no dia a dia usa-se acercarse."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Se aproximó a",
+      "aproximarse a",
+      "aproximarse",
+      "acercarse"
+     ],
+     "purple": [
+      "aproximar-se",
+      "chegar perto"
+     ]
+    },
+    {
+     "blue": [
+      "aproximadamente",
+      "Se aproxima"
+     ],
+     "purple": [
+      "Aproximadamente"
+     ]
+    },
+    {
+     "purple": [
+      "O que nos espera"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "se aproximó a"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aproximou-se da"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se aproxima"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Aproxima-se"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se acercó a"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Aproximou-se de"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aproximadamente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aproximadamente"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "nos espera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nos espera"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "acercarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aproximar-se"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aproximadamente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aproximadamente"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "esperar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "esperar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "aproximarse",
+      "acercarse"
+     ],
+     "purple": [
+      "Aproximar-se de alguém"
+     ]
+    },
+    {
+     "blue": [
+      "aproximadamente"
+     ],
+     "purple": [
+      "Aproximadamente"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "aproximarse",
+      "acercarse"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2579",
+  "level": "B2",
+  "de": "kommunizieren",
+  "es": "comunicarse",
+  "type": "REFL",
+  "translation": "comunicar; comunicar-se",
+  "forms": [
+   "comunicarse con",
+   "nos comunicamos",
+   "se comunica",
+   "comunicarse",
+   "comunicar",
+   "comunica con",
+   "comunicaron",
+   "la comunicación",
+   "comunicación",
+   "contactar con",
+   "contacte con",
+   "contactaron",
+   "ponerse en contacto",
+   "se puso en contacto"
+  ],
+  "explanation": [
+   "Ideia principal: comunicarse con significa comunicar com alguém: Se comunica con sus clientes por correo. Para indicar a outra pessoa, usa-se a preposição con; para indicar o meio, por.",
+   "Sem o pronome se, o verbo comunicar significa transmitir uma informação: Nos comunicaron la decisión. Em relação a divisões, significa estarem ligadas: El salón comunica con la cocina. Comunicação — la comunicación.",
+   "No dia a dia, contactar alguém — ponerse en contacto con, contactar con."
+  ],
+  "examples": [
+   {
+    "es": "Nos comunicamos por correo electrónico.",
+    "lv": "Comunicamos por correio eletrónico."
+   },
+   {
+    "es": "Con sus hijos adolescentes se comunica poco.",
+    "lv": "Comunica pouco com os filhos adolescentes."
+   },
+   {
+    "es": "Si tiene dudas, contacte con nosotros.",
+    "lv": "Se tiver dúvidas, contacte-nos."
+   },
+   {
+    "es": "El comedor comunica con la terraza.",
+    "lv": "A sala de jantar está ligada ao terraço."
+   },
+   {
+    "es": "La comunicación entre los departamentos es muy mala.",
+    "lv": "A comunicação entre os departamentos é muito má."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "contactar con",
+    "meaning": "contactar",
+    "example": "Contactaron conmigo ayer. – Contactaram-me ontem."
+   },
+   {
+    "word": "la comunicación",
+    "meaning": "comunicação",
+    "example": "Falta comunicación en el equipo. – Falta comunicação na equipa."
+   },
+   {
+    "word": "ponerse en contacto",
+    "meaning": "entrar em contacto",
+    "example": "Se puso en contacto con el banco. – Entrou em contacto com o banco."
+   }
+  ],
+  "tip": [
+   "Comunicar com alguém — comunicarse con alguien.",
+   "Por correio eletrónico — por correo electrónico."
+  ],
+  "important": [
+   "A pessoa indica-se com a preposição con; o meio, com por.",
+   "Comunicarse leva o pronome se; o verbo comunicar significa informar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "comunicarse con",
+      "comunica con",
+      "comunicarse",
+      "Se comunica"
+     ],
+     "purple": [
+      "comunicar com alguém"
+     ]
+    },
+    {
+     "blue": [
+      "la comunicación",
+      "comunica con",
+      "comunicación",
+      "comunicaron",
+      "comunicar"
+     ],
+     "purple": [
+      "transmitir uma informação",
+      "estarem ligadas",
+      "Comunicação"
+     ]
+    },
+    {
+     "blue": [
+      "ponerse en contacto",
+      "contactar con"
+     ],
+     "purple": [
+      "contactar alguém"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Nos comunicamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Comunicamos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se comunica"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Comunica"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "contacte con"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "contacte-nos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comunica con"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "está ligada ao"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "La comunicación",
+       "comunicación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "comunicação"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "contactar con"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "contactar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la comunicación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "comunicação"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ponerse en contacto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "entrar em contacto"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "comunicarse con",
+      "comunicarse"
+     ],
+     "purple": [
+      "Comunicar com alguém"
+     ]
+    },
+    {
+     "purple": [
+      "Por correio eletrónico"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "Comunicarse",
+      "comunicar"
+     ],
+     "purple": [
+      "informar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2600",
+  "level": "B2",
+  "de": "vorwerfen",
+  "es": "reprochar",
+  "type": "SUBJ",
+  "translation": "censurar; reprovar; fazer reparos",
+  "forms": [
+   "reprochar",
+   "reprochó",
+   "reprocho",
+   "llamara",
+   "llegara",
+   "el reproche",
+   "reproche",
+   "reproches",
+   "echar en cara",
+   "echa en cara",
+   "eches en cara",
+   "culpar",
+   "culpa"
+  ],
+  "explanation": [
+   "Ideia principal: reprochar significa censurar: Le reprochó su actitud. Usa-se le para indicar a quem; com uma oração subordinada usa-se que + subjuntivo: Le reprochó que llegara tarde.",
+   "Repreensão — el reproche; em tom de censura — con reproche. Não ter nada a censurar a si próprio — no tener nada que reprocharse.",
+   "No dia a dia, censurar alguém recordando erros do passado — echar en cara. Culpar — culpar."
+  ],
+  "examples": [
+   {
+    "es": "Su madre le reprochó que no la llamara nunca.",
+    "lv": "A mãe censurou-o por nunca lhe telefonar."
+   },
+   {
+    "es": "No te reprocho nada, hiciste lo que pudiste.",
+    "lv": "Não te censuro por nada, fizeste o que pudeste."
+   },
+   {
+    "es": "Siempre me echa en cara aquel error.",
+    "lv": "Está sempre a atirar-me aquele erro à cara."
+   },
+   {
+    "es": "Me miró con reproche.",
+    "lv": "Olhou para mim com reprovação."
+   },
+   {
+    "es": "Nos reprochan que no hagamos nada.",
+    "lv": "Censuram-nos por não fazermos nada."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el reproche",
+    "meaning": "repreensão; censura",
+    "example": "No quiero más reproches. – Não quero mais censuras."
+   },
+   {
+    "word": "echar en cara",
+    "meaning": "atirar à cara",
+    "example": "No me lo eches en cara. – Não mo atires à cara."
+   },
+   {
+    "word": "culpar",
+    "meaning": "culpar",
+    "example": "Me culpa de todo. – Culpa-me de tudo."
+   }
+  ],
+  "tip": [
+   "Censurar alguém por… — reprochar que + subjuntivo.",
+   "No dia a dia — echar en cara."
+  ],
+  "important": [
+   "Usa-se reprochar que + subjuntivo.",
+   "A pessoa a quem se faz a censura exprime-se com le (complemento indireto)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "reprochar",
+      "reprochó",
+      "llegara"
+     ],
+     "purple": [
+      "censurar"
+     ]
+    },
+    {
+     "blue": [
+      "el reproche",
+      "reproche"
+     ],
+     "purple": [
+      "Repreensão",
+      "em tom de censura"
+     ]
+    },
+    {
+     "blue": [
+      "echar en cara",
+      "culpar"
+     ],
+     "purple": [
+      "censurar alguém",
+      "Culpar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "reprochó",
+       "llamara"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "censurou-o"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reprocho"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "censuro"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "echa en cara"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atirar-me aquele erro à cara"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reproche"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "com reprovação"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reprochan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Censuram-nos"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el reproche"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "repreensão",
+       "censura"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "echar en cara"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atirar à cara"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "culpar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "culpar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "reprochar"
+     ],
+     "purple": [
+      "Censurar alguém"
+     ]
+    },
+    {
+     "blue": [
+      "echar en cara"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "reprochar"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "b2:2605",
+  "level": "B2",
+  "de": "davonkommen",
+  "es": "librarse",
+  "type": "REFL",
+  "translation": "safar-se; escapar ileso",
+  "forms": [
+   "librarse de",
+   "se libró de",
+   "librarse",
+   "salir ileso",
+   "salieron ilesos",
+   "salió ileso",
+   "salvarse",
+   "salir bien parado",
+   "salió mejor parado",
+   "por los pelos",
+   "impune"
+  ],
+  "explanation": [
+   "Ideia principal: librarse de significa safar-se de algo desagradável: Se libró de la multa. A situação de que se escapa é introduzida pela preposição de.",
+   "Escapar ileso, ficar intacto — salir ileso, salvarse. Sair com poucos prejuízos — salir bien parado.",
+   "Escapar por pouco — por los pelos. Impune — impune."
+  ],
+  "examples": [
+   {
+    "es": "Se libró de la multa porque el policía era amigo suyo.",
+    "lv": "Safou-se da multa porque o polícia era amigo dele."
+   },
+   {
+    "es": "Todos los pasajeros salieron ilesos del accidente.",
+    "lv": "Todos os passageiros saíram ilesos do acidente."
+   },
+   {
+    "es": "Aprobé por los pelos.",
+    "lv": "Passei no exame por um triz."
+   },
+   {
+    "es": "De todos los socios, él fue el que salió mejor parado.",
+    "lv": "De todos os sócios, foi ele quem saiu mais beneficiado."
+   },
+   {
+    "es": "El crimen quedó impune.",
+    "lv": "O crime ficou impune."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "salir ileso",
+    "meaning": "sair ileso",
+    "example": "Salió ileso de la caída. – Saiu ileso da queda."
+   },
+   {
+    "word": "por los pelos",
+    "meaning": "por um triz",
+    "example": "Cogí el tren por los pelos. – Apanhei o comboio por um triz."
+   },
+   {
+    "word": "impune",
+    "meaning": "impune",
+    "example": "Esto no quedará impune. – Isto não ficará impune."
+   }
+  ],
+  "tip": [
+   "Por um triz — por los pelos.",
+   "Sair ileso — salir ileso."
+  ],
+  "important": [
+   "Librarse de exige a preposição de.",
+   "Faz a concordância de ileso: ellas salieron ilesas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "librarse de",
+      "Se libró de",
+      "librarse"
+     ],
+     "purple": [
+      "safar-se"
+     ]
+    },
+    {
+     "blue": [
+      "salir bien parado",
+      "salir ileso",
+      "salvarse"
+     ],
+     "purple": [
+      "Escapar ileso",
+      "Sair com poucos prejuízos"
+     ]
+    },
+    {
+     "blue": [
+      "por los pelos",
+      "impune"
+     ],
+     "purple": [
+      "Escapar por pouco"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Se libró de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Safou-se da"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salieron ilesos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "saíram ilesos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "por los pelos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "por um triz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salió mejor parado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "saiu mais beneficiado"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "impune"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "impune"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "salir ileso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sair ileso"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "por los pelos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "por um triz"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "impune"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "impune"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "por los pelos"
+     ],
+     "purple": [
+      "Por um triz"
+     ]
+    },
+    {
+     "blue": [
+      "salir ileso"
+     ],
+     "purple": [
+      "Sair ileso"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Librarse de",
+      "Librarse"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "b2:2606",
+  "level": "B2",
+  "de": "Prophet",
+  "es": "el profeta",
+  "type": "GENDER",
+  "translation": "profeta",
+  "forms": [
+   "el profeta",
+   "profeta",
+   "la profetisa",
+   "el poeta",
+   "la poetisa",
+   "la atleta",
+   "el planeta",
+   "la profecía",
+   "profecía",
+   "profetizar"
+  ],
+  "explanation": [
+   "Ideia principal: el profeta significa «profeta». É do género masculino, apesar de terminar em -a, tal como em português. No feminino — la profetisa.",
+   "Outras palavras terminadas em -a que designam pessoas: algumas têm dois géneros (el / la atleta, el / la astronauta), outras têm uma forma feminina (el poeta — la poetisa, também la poeta). El planeta também é masculino, tal como em português.",
+   "Profecia — la profecía; profetizar diz-se profetizar. Provérbio: Nadie es profeta en su tierra."
+  ],
+  "examples": [
+   {
+    "es": "Moisés es un profeta muy importante en la Biblia.",
+    "lv": "Moisés é um profeta muito importante na Bíblia."
+   },
+   {
+    "es": "Se cumplió la profecía.",
+    "lv": "A profecia cumpriu-se."
+   },
+   {
+    "es": "Nadie es profeta en su tierra.",
+    "lv": "Ninguém é profeta na sua terra."
+   },
+   {
+    "es": "El poeta leyó sus versos en voz alta.",
+    "lv": "O poeta leu os seus versos em voz alta."
+   },
+   {
+    "es": "La atleta batió el récord mundial.",
+    "lv": "A atleta bateu o recorde mundial."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el poeta",
+    "meaning": "poeta",
+    "example": "Es un poeta muy conocido. – É um poeta muito conhecido."
+   },
+   {
+    "word": "el planeta",
+    "meaning": "planeta",
+    "example": "El planeta se calienta. – O planeta está a aquecer."
+   },
+   {
+    "word": "la profecía",
+    "meaning": "profecia",
+    "example": "Es una antigua profecía. – É uma profecia antiga."
+   }
+  ],
+  "tip": [
+   "Profeta — el profeta (masculino).",
+   "Ninguém é profeta na sua terra — Nadie es profeta en su tierra."
+  ],
+  "important": [
+   "El profeta, un profeta (não la), tal como em português.",
+   "No feminino — la profetisa."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la profetisa",
+      "el profeta",
+      "profetisa"
+     ],
+     "purple": [
+      "«profeta»"
+     ]
+    },
+    {
+     "blue": [
+      "la poetisa",
+      "El planeta",
+      "la atleta",
+      "el poeta",
+      "planeta",
+      "poetisa",
+      "atleta",
+      "poeta"
+     ]
+    },
+    {
+     "blue": [
+      "la profecía",
+      "profecía",
+      "profeta"
+     ],
+     "purple": [
+      "Profecia"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "profeta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "profeta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la profecía",
+       "profecía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "profecia"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "profeta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "profeta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "El poeta",
+       "poeta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "poeta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "La atleta",
+       "atleta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atleta"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el poeta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "poeta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el planeta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "planeta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la profecía"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "profecia"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el profeta",
+      "profeta"
+     ]
+    },
+    {
+     "blue": [
+      "profeta en"
+     ],
+     "purple": [
+      "Ninguém é profeta na sua terra"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "El profeta",
+      "profeta"
+     ]
+    },
+    {
+     "blue": [
+      "la profetisa",
+      "profetisa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2614",
+  "level": "B2",
+  "de": "neidisch",
+  "es": "envidioso",
+  "type": "PREP",
+  "translation": "invejoso",
+  "forms": [
+   "envidioso",
+   "envidioso de",
+   "la envidia",
+   "envidia",
+   "envidiar",
+   "envidio",
+   "tener envidia de",
+   "tiene envidia",
+   "envidia sana",
+   "celoso",
+   "los celos"
+  ],
+  "explanation": [
+   "Ideia principal: envidioso significa invejoso: Es muy envidioso. O objeto da inveja introduz-se com a preposição de: envidioso del éxito ajeno.",
+   "Inveja — la envidia; invejar — envidiar, tener envidia de: Le tiene envidia a su hermano. Inveja saudável — envidia sana.",
+   "Ciumento — celoso (outro significado!); ciúmes — los celos."
+  ],
+  "examples": [
+   {
+    "es": "Es tan envidioso que nunca se alegra por los demás.",
+    "lv": "É tão invejoso que nunca se alegra pelos outros."
+   },
+   {
+    "es": "Le tiene envidia a su prima porque es más guapa.",
+    "lv": "Tem inveja da prima porque ela é mais bonita."
+   },
+   {
+    "es": "Te envidio: yo también quiero vivir junto al mar.",
+    "lv": "Invejo-te: eu também quero viver junto ao mar."
+   },
+   {
+    "es": "Es envidia sana, me alegro mucho por ti.",
+    "lv": "É inveja saudável, fico muito feliz por ti."
+   },
+   {
+    "es": "Mi novio es muy celoso.",
+    "lv": "O meu namorado é muito ciumento."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la envidia",
+    "meaning": "inveja",
+    "example": "Lo hizo por envidia. – Fê-lo por inveja."
+   },
+   {
+    "word": "envidiar",
+    "meaning": "invejar",
+    "example": "No envidio su vida. – Não invejo a sua vida."
+   },
+   {
+    "word": "celoso",
+    "meaning": "ciumento",
+    "example": "Está celoso de su hermano. – Tem ciúmes do irmão."
+   }
+  ],
+  "tip": [
+   "Invejo-te — Te envidio / Te tengo envidia.",
+   "Inveja saudável — envidia sana."
+  ],
+  "important": [
+   "Envidioso (invejoso) é diferente de celoso (ciumento).",
+   "O objeto da inveja exprime-se com a preposição de."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "envidioso"
+     ],
+     "purple": [
+      "invejoso"
+     ]
+    },
+    {
+     "blue": [
+      "tener envidia de",
+      "tiene envidia",
+      "envidia sana",
+      "la envidia",
+      "envidiar",
+      "envidia"
+     ],
+     "purple": [
+      "Inveja",
+      "invejar",
+      "Inveja saudável"
+     ]
+    },
+    {
+     "blue": [
+      "los celos",
+      "celoso",
+      "celos"
+     ],
+     "purple": [
+      "Ciumento",
+      "ciúmes"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "envidioso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "invejoso"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiene envidia",
+       "envidia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tem inveja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "envidio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Invejo-te"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "envidia sana",
+       "envidia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "inveja saudável"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "celoso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ciumento"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la envidia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "inveja"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "envidiar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "invejar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "celoso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ciumento"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "envidia",
+      "envidio"
+     ],
+     "purple": [
+      "Invejo-te"
+     ]
+    },
+    {
+     "blue": [
+      "envidia sana",
+      "envidia"
+     ],
+     "purple": [
+      "Inveja saudável"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Envidioso",
+      "celoso"
+     ],
+     "purple": [
+      "invejoso",
+      "ciumento"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "b2:2620",
+  "level": "B2",
+  "de": "basieren",
+  "es": "basarse",
+  "type": "PREP",
+  "translation": "basear-se",
+  "forms": [
+   "basarse en",
+   "se basó en",
+   "se basa en",
+   "fundamentarse en",
+   "se fundamenta en",
+   "sin fundamento",
+   "el fundamento",
+   "fundamento",
+   "partir de",
+   "partimos de",
+   "partiendo de",
+   "a partir de"
+  ],
+  "explanation": [
+   "Ideia principal: basarse en significa basear-se em: La película se basa en hechos reales. Usa-se a preposição en.",
+   "Em linguagem formal — fundamentarse en; fundamento — el fundamento; sem fundamento — sin fundamento.",
+   "Começar por algo, tomar como ponto de partida — partir de: Partimos de una idea sencilla. Com base em algo, a partir de — a partir de."
+  ],
+  "examples": [
+   {
+    "es": "El juez se basó en el testimonio de dos testigos.",
+    "lv": "O juiz baseou-se no testemunho de duas testemunhas."
+   },
+   {
+    "es": "Es una acusación sin fundamento.",
+    "lv": "É uma acusação sem fundamento."
+   },
+   {
+    "es": "Partimos de la idea de que todos saben leer.",
+    "lv": "Partimos do princípio de que todos sabem ler."
+   },
+   {
+    "es": "El estudio se fundamenta en datos de diez años.",
+    "lv": "O estudo fundamenta-se em dados de dez anos."
+   },
+   {
+    "es": "A partir de estos resultados, tomaremos una decisión.",
+    "lv": "Com base nestes resultados, tomaremos uma decisão."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "partir de",
+    "meaning": "partir de",
+    "example": "Empezamos partiendo de cero. – Começámos a partir do zero."
+   },
+   {
+    "word": "el fundamento",
+    "meaning": "fundamento",
+    "example": "Su teoría tiene fundamento. – A sua teoria tem fundamento."
+   },
+   {
+    "word": "a partir de",
+    "meaning": "a partir de",
+    "example": "A partir de mañana cambia el horario. – A partir de amanhã, o horário muda."
+   }
+  ],
+  "tip": [
+   "Basear-se em… — basarse en…",
+   "Sem fundamento — sin fundamento."
+  ],
+  "important": [
+   "Usa-se a preposição en (não sobre).",
+   "Basarse leva o pronome se."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "se basa en",
+      "basarse en",
+      "basarse"
+     ],
+     "purple": [
+      "basear-se em"
+     ]
+    },
+    {
+     "blue": [
+      "fundamentarse en",
+      "sin fundamento",
+      "el fundamento"
+     ],
+     "purple": [
+      "fundamento",
+      "sem fundamento"
+     ]
+    },
+    {
+     "blue": [
+      "Partimos de"
+     ],
+     "purple": [
+      "Começar por algo",
+      "Com base em algo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "se basó en"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "baseou-se no"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sin fundamento",
+       "fundamento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sem fundamento"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Partimos de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Partimos do princípio"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se fundamenta en"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fundamenta-se em"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "A partir de",
+       "partir de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Com base"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "partir de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "partir de"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el fundamento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fundamento"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "a partir de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a partir de"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "basarse en",
+      "basarse"
+     ],
+     "purple": [
+      "Basear-se em"
+     ]
+    },
+    {
+     "blue": [
+      "sin fundamento"
+     ],
+     "purple": [
+      "Sem fundamento"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "Basarse"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2628",
+  "level": "B2",
+  "de": "Fee",
+  "es": "el hada",
+  "type": "GENDER",
+  "translation": "fada",
+  "forms": [
+   "el hada",
+   "hada",
+   "un hada",
+   "esta hada",
+   "las hadas",
+   "hadas",
+   "el hada madrina",
+   "cuentos de hadas",
+   "el agua",
+   "el águila",
+   "la hamaca"
+  ],
+  "explanation": [
+   "Ideia principal: el hada significa fada. É um substantivo feminino, mas no singular usa-se el (un) porque começa com um a tónico (o h é mudo): el hada, un hada.",
+   "As restantes palavras ficam no feminino: el hada buena, esta hada, las hadas. Fada madrinha — el hada madrina; contos de fadas — los cuentos de hadas.",
+   "O mesmo acontece com el agua, el águila. Mas la hamaca leva o acento tónico noutra sílaba."
+  ],
+  "examples": [
+   {
+    "es": "El hada madrina convirtió la calabaza en una carroza.",
+    "lv": "A fada madrinha transformou a abóbora numa carruagem."
+   },
+   {
+    "es": "A mi hija le encantan los cuentos de hadas.",
+    "lv": "A minha filha adora contos de fadas."
+   },
+   {
+    "es": "Se disfrazó de hada para el carnaval.",
+    "lv": "Mascarou-se de fada para o Carnaval."
+   },
+   {
+    "es": "Esta hada tiene unas alas preciosas.",
+    "lv": "Esta fada tem umas asas lindíssimas."
+   },
+   {
+    "es": "El agua del lago está muy fría.",
+    "lv": "A água do lago está muito fria."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el agua",
+    "meaning": "água",
+    "example": "Bebe el agua fresca. – Bebe a água fresca."
+   },
+   {
+    "word": "el águila",
+    "meaning": "águia",
+    "example": "El águila vuela muy alto. – A águia voa muito alto."
+   },
+   {
+    "word": "la hamaca",
+    "meaning": "rede de descanso",
+    "example": "Duerme en la hamaca. – Dorme na rede de descanso."
+   }
+  ],
+  "tip": [
+   "Fada — el hada (mas esta hada, las hadas).",
+   "Conto de fadas — un cuento de hadas."
+  ],
+  "important": [
+   "El hada buena (não bueno) — o substantivo é feminino.",
+   "No plural — las hadas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el hada",
+      "un hada",
+      "hada"
+     ],
+     "purple": [
+      "fada"
+     ]
+    },
+    {
+     "blue": [
+      "cuentos de hadas",
+      "el hada madrina",
+      "hada madrina",
+      "esta hada",
+      "las hadas",
+      "el hada",
+      "hadas",
+      "hada"
+     ],
+     "purple": [
+      "Fada madrinha",
+      "contos de fadas"
+     ]
+    },
+    {
+     "blue": [
+      "el águila",
+      "la hamaca",
+      "el agua",
+      "hamaca",
+      "águila",
+      "agua"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "El hada madrina",
+       "hada madrina",
+       "El hada",
+       "hada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fada madrinha"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuentos de hadas",
+       "hadas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "contos de fadas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fada"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Esta hada",
+       "hada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fada"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "El agua",
+       "agua"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "água"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el agua"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "água"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el águila"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "águia"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la hamaca"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rede de descanso"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "esta hada",
+      "las hadas",
+      "el hada",
+      "hadas",
+      "hada"
+     ],
+     "purple": [
+      "Fada"
+     ]
+    },
+    {
+     "blue": [
+      "hadas"
+     ],
+     "purple": [
+      "Conto de fadas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "El hada",
+      "hada"
+     ]
+    },
+    {
+     "blue": [
+      "las hadas",
+      "hadas"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2656",
+  "level": "B2",
+  "de": "aufsuchen",
+  "es": "acudir a",
+  "type": "PREP",
+  "translation": "ir a; recorrer a",
+  "forms": [
+   "acudir a",
+   "acuda a",
+   "acudieron al",
+   "acudo a",
+   "acudir",
+   "ir al médico",
+   "buscar",
+   "visitar",
+   "visitamos",
+   "recurrir a",
+   "recurrió a"
+  ],
+  "explanation": [
+   "Ideia principal: acudir a significa ir a algum lugar com um propósito, recorrer a alguém: Acudió al médico. Para indicar o destino ou a pessoa, usa-se a preposição a.",
+   "Comparecer (num evento) — acudir: Miles de personas acudieron a la manifestación. Recorrer a alguém em busca de ajuda — acudir a alguien, recurrir a.",
+   "No dia a dia — ir a (ir al médico), visitar (visitar), buscar (procurar alguém)."
+  ],
+  "examples": [
+   {
+    "es": "Si el dolor continúa, acuda a su médico.",
+    "lv": "Se a dor continuar, vá ao seu médico."
+   },
+   {
+    "es": "Miles de personas acudieron al concierto.",
+    "lv": "Milhares de pessoas foram ao concerto."
+   },
+   {
+    "es": "Cuando tengo problemas, siempre acudo a mi hermana.",
+    "lv": "Quando tenho problemas, recorro sempre à minha irmã."
+   },
+   {
+    "es": "Fue a buscar a su antiguo profesor.",
+    "lv": "Foi procurar o antigo professor."
+   },
+   {
+    "es": "Visitamos a mis abuelos cada domingo.",
+    "lv": "Visitamos os meus avós todos os domingos."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ir al médico",
+    "meaning": "ir ao médico",
+    "example": "Mañana tengo que ir al médico. – Amanhã tenho de ir ao médico."
+   },
+   {
+    "word": "visitar",
+    "meaning": "visitar",
+    "example": "Visitamos el museo del Prado. – Visitámos o Museu do Prado."
+   },
+   {
+    "word": "recurrir a",
+    "meaning": "recorrer a",
+    "example": "Recurrió a un abogado. – Recorreu a um advogado."
+   }
+  ],
+  "tip": [
+   "Ir ao médico — acudir al médico.",
+   "Compareceram milhares — acudieron miles."
+  ],
+  "important": [
+   "O destino ou a pessoa exige a preposição a (a + el = al).",
+   "O verbo acudir é mais formal do que o verbo ir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "acudir a",
+      "acudir"
+     ],
+     "purple": [
+      "ir a algum lugar",
+      "recorrer a alguém"
+     ]
+    },
+    {
+     "blue": [
+      "recurrir a",
+      "acudir a",
+      "acudir"
+     ],
+     "purple": [
+      "Comparecer",
+      "Recorrer a alguém"
+     ]
+    },
+    {
+     "blue": [
+      "ir al médico",
+      "buscar"
+     ],
+     "purple": [
+      "procurar alguém"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "acuda a"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vá ao"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acudieron al"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "foram ao"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acudo a"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "recorro"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "buscar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "procurar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Visitamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Visitamos"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ir al médico"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ir ao médico"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "visitar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "visitar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "recurrir a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "recorrer a"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "acudir"
+     ],
+     "purple": [
+      "Ir ao médico"
+     ]
+    },
+    {
+     "purple": [
+      "Compareceram milhares"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {}
+   ]
+  }
+ },
+ {
+  "id": "b2:2670",
+  "level": "B2",
+  "de": "ergehen",
+  "es": "ir",
+  "type": "FORM",
+  "translation": "correr; ir (a alguém)",
+  "forms": [
+   "ir",
+   "¿Cómo te va?",
+   "te va",
+   "me va",
+   "voy",
+   "vas",
+   "fui",
+   "fue",
+   "me fue bien",
+   "les fue",
+   "¿Qué tal?",
+   "lo pasó",
+   "pasarlo bien",
+   "lo pasamos muy bien"
+  ],
+  "explanation": [
+   "Ideia principal: para perguntar como alguém se está a sair usa-se em espanhol o verbo ir: ¿Cómo te va? ¿Qué tal te va en el trabajo? Indica-se a pessoa com me, te, le (como na construção com gustar).",
+   "O verbo ir é irregular: voy, vas, va; indefinido fui, fue. Resposta: Me va bien / mal; no passado — me fue bien (correu-me bem).",
+   "Como correu? — ¿Qué tal te fue? Divertir-se ou passar por momentos difíceis exprime-se com pasarlo bien / mal: Lo pasó muy mal."
+  ],
+  "examples": [
+   {
+    "es": "¿Cómo te va en el nuevo trabajo?",
+    "lv": "Como te está a correr o novo trabalho?"
+   },
+   {
+    "es": "Me va muy bien, gracias.",
+    "lv": "Está a correr-me muito bem, obrigado."
+   },
+   {
+    "es": "¿Qué tal te fue en el examen?",
+    "lv": "Como te correu o exame?"
+   },
+   {
+    "es": "Les fue fatal en el negocio.",
+    "lv": "O negócio correu-lhes muito mal."
+   },
+   {
+    "es": "Lo pasó muy mal después del divorcio.",
+    "lv": "Passou muito mal depois do divórcio."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "¿Qué tal?",
+    "meaning": "como correu?; como vai?",
+    "example": "¿Qué tal la cena de anoche? – Como correu o jantar de ontem à noite?"
+   },
+   {
+    "word": "pasarlo bien",
+    "meaning": "divertir-se",
+    "example": "Lo pasamos muy bien en la boda. – Divertimo-nos muito no casamento."
+   },
+   {
+    "word": "me fue bien",
+    "meaning": "correu-me bem",
+    "example": "Me fue bien en la entrevista. – A entrevista correu-me bem."
+   }
+  ],
+  "tip": [
+   "Como te corre a vida? — ¿Cómo te va?",
+   "Correu-me bem — Me fue bien."
+  ],
+  "important": [
+   "O verbo ir: voy, vas, va; fui, fue (como o verbo ser no passado).",
+   "A pessoa indica-se com os pronomes me, te, le (não yo, tú)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "¿Cómo te va?",
+      "te va",
+      "ir"
+     ]
+    },
+    {
+     "blue": [
+      "me fue bien",
+      "Me va",
+      "voy",
+      "fue",
+      "fui",
+      "vas",
+      "ir"
+     ],
+     "purple": [
+      "correu-me bem"
+     ]
+    },
+    {
+     "blue": [
+      "pasarlo bien",
+      "Lo pasó",
+      "pasó",
+      "fue"
+     ],
+     "purple": [
+      "Como correu",
+      "Divertir-se",
+      "passar por momentos difíceis"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "te va"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "te está a correr"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Me va"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Está a correr-me"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fue"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "te correu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Les fue",
+       "fue"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "correu-lhes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Lo pasó",
+       "pasó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Passou muito mal"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "¿Qué tal?"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "como correu?",
+       "como vai?"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pasarlo bien"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "divertir-se"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "me fue bien"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "correu-me bem"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "¿Cómo te va?",
+      "te va"
+     ],
+     "purple": [
+      "Como te corre a vida"
+     ]
+    },
+    {
+     "blue": [
+      "Me fue bien",
+      "fue"
+     ],
+     "purple": [
+      "Correu-me bem"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "voy",
+      "fue",
+      "fui",
+      "vas"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "b2:2697",
+  "level": "B2",
+  "de": "klammern",
+  "es": "aferrarse",
+  "type": "REFL",
+  "translation": "agarrar-se; apegar-se",
+  "forms": [
+   "aferrarse a",
+   "se aferró a",
+   "se aferra a",
+   "aferrarse",
+   "agarrarse a",
+   "se agarró a",
+   "grapar",
+   "grapa",
+   "la grapa",
+   "grapas",
+   "la pinza",
+   "pinzas"
+  ],
+  "explanation": [
+   "Ideia principal: aferrarse a significa agarrar-se, segurar-se firmemente: Se aferró a la barandilla. Usa-se a preposição a.",
+   "Em sentido figurado, agarrar-se à esperança, a uma ideia, ao passado: Se aferra a la esperanza. No dia a dia, agarrar-se — agarrarse a.",
+   "Agrafar — grapar; agrafo — la grapa. Mola, gancho — la pinza."
+  ],
+  "examples": [
+   {
+    "es": "El niño se aferró a la mano de su madre.",
+    "lv": "A criança agarrou-se à mão da mãe."
+   },
+   {
+    "es": "Se aferró a la barandilla para no caer.",
+    "lv": "Agarrou-se ao corrimão para não cair."
+   },
+   {
+    "es": "Todavía se aferra a la esperanza de encontrarlo.",
+    "lv": "Ainda se agarra à esperança de o encontrar."
+   },
+   {
+    "es": "Grapa las hojas del informe, por favor.",
+    "lv": "Agrafa as folhas do relatório, por favor."
+   },
+   {
+    "es": "Tiende la ropa con pinzas.",
+    "lv": "Estende a roupa com molas."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "agarrarse a",
+    "meaning": "agarrar-se (uso corrente)",
+    "example": "Se agarró a la cuerda. – Agarrou-se à corda."
+   },
+   {
+    "word": "la grapa",
+    "meaning": "agrafo",
+    "example": "Se acabaron las grapas. – Acabaram os agrafos."
+   },
+   {
+    "word": "la pinza",
+    "meaning": "mola; gancho",
+    "example": "Lleva una pinza en el pelo. – Tem um gancho no cabelo."
+   }
+  ],
+  "tip": [
+   "Agarrar-se à esperança — aferrarse a la esperanza.",
+   "Agrafar — grapar."
+  ],
+  "important": [
+   "Usa-se a preposição a para indicar aquilo a que se agarra.",
+   "Aferrarse leva o pronome se."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Se aferró a",
+      "aferrarse a",
+      "aferrarse"
+     ],
+     "purple": [
+      "agarrar-se",
+      "segurar-se firmemente"
+     ]
+    },
+    {
+     "blue": [
+      "Se aferra a",
+      "agarrarse a"
+     ],
+     "purple": [
+      "agarrar-se à esperança"
+     ]
+    },
+    {
+     "blue": [
+      "la pinza",
+      "la grapa",
+      "grapar",
+      "pinza",
+      "grapa"
+     ],
+     "purple": [
+      "Agrafar",
+      "agrafo",
+      "Mola",
+      "gancho"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "se aferró a"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "agarrou-se à"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se aferró a"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Agarrou-se ao"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se aferra a"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "se agarra à"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Grapa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Agrafa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pinzas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "molas"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "agarrarse a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "agarrar-se"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la grapa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "agrafo"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pinza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mola",
+       "gancho"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "aferrarse a",
+      "aferrarse"
+     ],
+     "purple": [
+      "Agarrar-se à esperança"
+     ]
+    },
+    {
+     "blue": [
+      "grapar"
+     ],
+     "purple": [
+      "Agrafar"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "Aferrarse"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2748",
+  "level": "B2",
+  "de": "profitieren",
+  "es": "beneficiarse",
+  "type": "REFL",
+  "translation": "beneficiar; tirar proveito",
+  "forms": [
+   "beneficiarse de",
+   "se beneficiarán de",
+   "se benefician del",
+   "se benefició de",
+   "beneficiar",
+   "beneficia",
+   "el beneficiario",
+   "beneficiario",
+   "salir ganando",
+   "salimos ganando",
+   "salí ganando",
+   "perjudicar",
+   "perjudica"
+  ],
+  "explanation": [
+   "Ideia principal: beneficiarse de significa beneficiar de algo: Se benefició de la ayuda. Usa-se a preposição de.",
+   "Sem o pronome se, o verbo beneficiar significa ser benéfico para alguém: La medida beneficia a los jóvenes. Beneficiário — el beneficiario.",
+   "No dia a dia — salir ganando (ficar a ganhar). O contrário é perjudicar (prejudicar)."
+  ],
+  "examples": [
+   {
+    "es": "Miles de familias se beneficiarán de las nuevas ayudas.",
+    "lv": "Milhares de famílias beneficiarão dos novos apoios."
+   },
+   {
+    "es": "Los pequeños comercios se benefician del turismo.",
+    "lv": "Os pequenos comércios beneficiam do turismo."
+   },
+   {
+    "es": "Con este cambio salimos ganando todos.",
+    "lv": "Com esta mudança, ficamos todos a ganhar."
+   },
+   {
+    "es": "El beneficiario del seguro es su hija.",
+    "lv": "A beneficiária do seguro é a sua filha."
+   },
+   {
+    "es": "Fumar perjudica seriamente la salud.",
+    "lv": "Fumar prejudica gravemente a saúde."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "salir ganando",
+    "meaning": "ficar a ganhar",
+    "example": "Al final salí ganando. – No fim, fiquei a ganhar."
+   },
+   {
+    "word": "perjudicar",
+    "meaning": "prejudicar",
+    "example": "Esta ley nos perjudica. – Esta lei prejudica-nos."
+   },
+   {
+    "word": "el beneficiario",
+    "meaning": "beneficiário",
+    "example": "Es el único beneficiario. – É o único beneficiário."
+   }
+  ],
+  "tip": [
+   "Beneficiar de… — beneficiarse de…",
+   "Ficar a ganhar — salir ganando."
+  ],
+  "important": [
+   "Beneficiarse de exige a preposição de.",
+   "Beneficiar a alguien significa ser benéfico para alguém."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "beneficiarse de",
+      "Se benefició de",
+      "beneficiarse"
+     ],
+     "purple": [
+      "beneficiar de algo"
+     ]
+    },
+    {
+     "blue": [
+      "el beneficiario",
+      "beneficiario",
+      "beneficiar",
+      "beneficia"
+     ],
+     "purple": [
+      "ser benéfico para alguém",
+      "Beneficiário"
+     ]
+    },
+    {
+     "blue": [
+      "salir ganando",
+      "perjudicar"
+     ],
+     "purple": [
+      "ficar a ganhar",
+      "prejudicar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "se beneficiarán de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "beneficiarão dos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se benefician del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "beneficiam do"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salimos ganando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ficamos todos a ganhar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "El beneficiario",
+       "beneficiario"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "beneficiária"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "perjudica"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "prejudica"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "salir ganando"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ficar a ganhar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "perjudicar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "prejudicar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el beneficiario"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "beneficiário"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "beneficiarse de",
+      "beneficiarse"
+     ],
+     "purple": [
+      "Beneficiar de"
+     ]
+    },
+    {
+     "blue": [
+      "salir ganando"
+     ],
+     "purple": [
+      "Ficar a ganhar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Beneficiarse de",
+      "Beneficiarse"
+     ]
+    },
+    {
+     "blue": [
+      "Beneficiar"
+     ],
+     "purple": [
+      "ser benéfico para alguém"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2753",
+  "level": "B2",
+  "de": "recherchieren",
+  "es": "documentarse",
+  "type": "REFL",
+  "translation": "documentar-se; pesquisar",
+  "forms": [
+   "documentarse sobre",
+   "documentarse",
+   "se documentó",
+   "se documentó sobre",
+   "la documentación",
+   "el documental",
+   "documental",
+   "investigar",
+   "investiga",
+   "investigan",
+   "la investigación",
+   "informarse sobre",
+   "me informo",
+   "buscar información",
+   "busco información"
+  ],
+  "explanation": [
+   "Ideia principal: documentarse sobre significa recolher documentação, pesquisar um tema: Se documentó sobre el tema antes de escribir. Usa-se a preposição sobre para indicar o assunto.",
+   "Documentação — la documentación; documentário — el documental. Investigar, pesquisar — investigar; investigação — la investigación.",
+   "No dia a dia — informarse sobre, buscar información."
+  ],
+  "examples": [
+   {
+    "es": "Antes de escribir la novela, se documentó durante dos años.",
+    "lv": "Antes de escrever o romance, documentou-se durante dois anos."
+   },
+   {
+    "es": "El periodista se documentó sobre el caso.",
+    "lv": "O jornalista documentou-se sobre o caso."
+   },
+   {
+    "es": "Anoche vi un documental sobre ballenas.",
+    "lv": "Ontem à noite vi um documentário sobre baleias."
+   },
+   {
+    "es": "Investiga las causas de la enfermedad.",
+    "lv": "Investiga as causas da doença."
+   },
+   {
+    "es": "Antes de viajar, me informo bien sobre el país.",
+    "lv": "Antes de viajar, informo-me bem sobre o país."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "investigar",
+    "meaning": "investigar; pesquisar",
+    "example": "Investigan el accidente. – Estão a investigar o acidente."
+   },
+   {
+    "word": "el documental",
+    "meaning": "documentário",
+    "example": "Es un documental excelente. – É um documentário excelente."
+   },
+   {
+    "word": "buscar información",
+    "meaning": "procurar informação",
+    "example": "Busco información en la biblioteca. – Procuro informação na biblioteca."
+   }
+  ],
+  "tip": [
+   "Pesquisar um tema — documentarse sobre un tema.",
+   "Documentário — un documental."
+  ],
+  "important": [
+   "Usa-se a preposição sobre para indicar o assunto.",
+   "Documentarse leva o pronome se."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Se documentó sobre",
+      "documentarse sobre",
+      "Se documentó",
+      "documentarse"
+     ],
+     "purple": [
+      "recolher documentação",
+      "pesquisar um tema"
+     ]
+    },
+    {
+     "blue": [
+      "la investigación",
+      "la documentación",
+      "investigación",
+      "el documental",
+      "documentación",
+      "documental",
+      "investigar"
+     ],
+     "purple": [
+      "Documentação",
+      "documentário",
+      "Investigar",
+      "pesquisar",
+      "investigação"
+     ]
+    },
+    {
+     "blue": [
+      "buscar información",
+      "informarse sobre"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "se documentó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "documentou-se"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se documentó sobre",
+       "se documentó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "documentou-se sobre"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "documental"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "documentário"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Investiga"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Investiga"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "me informo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "informo-me"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "investigar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "investigar",
+       "pesquisar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el documental"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "documentário"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "buscar información"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "procurar informação"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "documentarse sobre",
+      "documentarse"
+     ],
+     "purple": [
+      "Pesquisar um tema"
+     ]
+    },
+    {
+     "blue": [
+      "documental"
+     ],
+     "purple": [
+      "Documentário"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "Documentarse"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2773",
+  "level": "B2",
+  "de": "hinsehen",
+  "es": "fijarse",
+  "type": "REFL",
+  "translation": "reparar (em); prestar atenção",
+  "forms": [
+   "fijarse en",
+   "te has fijado en",
+   "me fijo en",
+   "me había fijado en",
+   "fijarse",
+   "fijar",
+   "han fijado",
+   "fijaron",
+   "darse cuenta de",
+   "se dio cuenta del",
+   "atento",
+   "atentos"
+  ],
+  "explanation": [
+   "Ideia principal: fijarse en significa reparar em, prestar atenção, olhar atentamente: Fíjate en la fecha. Usa-se a preposição en.",
+   "Na linguagem coloquial, fíjate também significa «imagina!»: Fíjate, ya tiene veinte años. Sem o pronome se, fijar significa fixar, estabelecer: fijar la fecha.",
+   "Dar-se conta de algo, notar — darse cuenta de, notar. Atento — atento."
+  ],
+  "examples": [
+   {
+    "es": "¿Te has fijado en el color de sus ojos?",
+    "lv": "Reparaste na cor dos olhos dele?"
+   },
+   {
+    "es": "Nunca me fijo en esos detalles.",
+    "lv": "Nunca reparo nesses pormenores."
+   },
+   {
+    "es": "No me había fijado en que llevaba gafas.",
+    "lv": "Não tinha reparado que usava óculos."
+   },
+   {
+    "es": "Ya han fijado la fecha de la boda.",
+    "lv": "Já marcaram a data do casamento."
+   },
+   {
+    "es": "El profesor nos pidió que estuviéramos atentos.",
+    "lv": "O professor pediu-nos que estivéssemos atentos."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "fijar",
+    "meaning": "estabelecer; fixar",
+    "example": "Fijaron el precio final. – Fixaram o preço final."
+   },
+   {
+    "word": "darse cuenta de",
+    "meaning": "dar-se conta de",
+    "example": "Se dio cuenta del error. – Deu-se conta do erro."
+   },
+   {
+    "word": "atento",
+    "meaning": "atento",
+    "example": "Está muy atento en clase. – Está muito atento na aula."
+   }
+  ],
+  "tip": [
+   "Repara bem! — ¡Fíjate bien!",
+   "Prestar atenção a algo — fijarse en algo."
+  ],
+  "important": [
+   "Fijarse en exige a preposição en.",
+   "Fijarse leva o pronome se; fijar significa estabelecer."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fijarse en",
+      "fijarse"
+     ],
+     "purple": [
+      "reparar em",
+      "prestar atenção",
+      "olhar atentamente"
+     ]
+    },
+    {
+     "blue": [
+      "fijar"
+     ],
+     "purple": [
+      "imagina",
+      "fixar",
+      "estabelecer"
+     ]
+    },
+    {
+     "blue": [
+      "darse cuenta de",
+      "atento"
+     ],
+     "purple": [
+      "Dar-se conta de algo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Te has fijado en"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Reparaste na"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "me fijo en"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "reparo nesses"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "me había fijado en"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tinha reparado"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "han fijado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "marcaram"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atentos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "estivéssemos atentos"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "fijar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "estabelecer",
+       "fixar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "darse cuenta de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dar-se conta de"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "atento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atento"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "Repara bem"
+     ]
+    },
+    {
+     "blue": [
+      "fijarse en",
+      "fijarse"
+     ],
+     "purple": [
+      "Prestar atenção a algo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Fijarse en",
+      "Fijarse"
+     ]
+    },
+    {
+     "blue": [
+      "Fijarse",
+      "fijar"
+     ],
+     "purple": [
+      "estabelecer"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2776",
+  "level": "B2",
+  "de": "leidenschaftlich",
+  "es": "apasionado",
+  "type": "PREP",
+  "translation": "apaixonado; fervoroso",
+  "forms": [
+   "apasionado",
+   "apasionada",
+   "un apasionado de",
+   "está apasionada por",
+   "la pasión",
+   "pasión",
+   "apasionarse por",
+   "se apasionó por",
+   "se apasiona por",
+   "entusiasta"
+  ],
+  "explanation": [
+   "Ideia principal: apasionado significa apaixonado, fervoroso: un beso apasionado. Aquilo por que se tem paixão indica-se com a preposição por: Está apasionada por la música.",
+   "Como substantivo — un apasionado de (admirador, entusiasta): Es un apasionado del cine. Paixão, entusiasmo — la pasión.",
+   "Apaixonar-se por algo — apasionarse por. Entusiasta — entusiasta (a mesma forma para ambos os géneros)."
+  ],
+  "examples": [
+   {
+    "es": "Es un apasionado de la historia antigua.",
+    "lv": "É um apaixonado pela história antiga."
+   },
+   {
+    "es": "Está apasionada por su nuevo proyecto.",
+    "lv": "Está apaixonada pelo seu novo projeto."
+   },
+   {
+    "es": "Se dieron un beso apasionado.",
+    "lv": "Deram um beijo apaixonado."
+   },
+   {
+    "es": "Habla de su trabajo con pasión.",
+    "lv": "Fala do seu trabalho com paixão."
+   },
+   {
+    "es": "Se apasionó por la fotografía en la universidad.",
+    "lv": "Apaixonou-se pela fotografia na universidade."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la pasión",
+    "meaning": "paixão",
+    "example": "Su gran pasión es el teatro. – A sua grande paixão é o teatro."
+   },
+   {
+    "word": "apasionarse por",
+    "meaning": "apaixonar-se por",
+    "example": "Se apasiona por todo lo nuevo. – Apaixona-se por tudo o que é novo."
+   },
+   {
+    "word": "entusiasta",
+    "meaning": "entusiasta",
+    "example": "Es una profesora muy entusiasta. – É uma professora muito entusiasta."
+   }
+  ],
+  "tip": [
+   "Apaixonado pelo cinema — un apasionado del cine.",
+   "Com paixão — con pasión."
+  ],
+  "important": [
+   "Para indicar aquilo por que se tem paixão, usa-se a preposição por; o admirador — un apasionado de.",
+   "Faz a concordância de apasionado: apasionada."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Está apasionada por",
+      "apasionado",
+      "apasionada"
+     ],
+     "purple": [
+      "apaixonado",
+      "fervoroso"
+     ]
+    },
+    {
+     "blue": [
+      "un apasionado de",
+      "apasionado de",
+      "apasionado",
+      "la pasión",
+      "pasión"
+     ],
+     "purple": [
+      "admirador",
+      "Paixão",
+      "entusiasmo"
+     ]
+    },
+    {
+     "blue": [
+      "apasionarse por",
+      "entusiasta"
+     ],
+     "purple": [
+      "Apaixonar-se por algo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "un apasionado de",
+       "apasionado de",
+       "apasionado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apaixonado pela"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Está apasionada por",
+       "apasionada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Está apaixonada pelo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "apasionado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apaixonado"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pasión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "paixão"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se apasionó por"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Apaixonou-se pela"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la pasión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "paixão"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "apasionarse por"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "apaixonar-se por"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "entusiasta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "entusiasta"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "apasionado"
+     ],
+     "purple": [
+      "Apaixonado pelo cinema"
+     ]
+    },
+    {
+     "blue": [
+      "pasión"
+     ],
+     "purple": [
+      "Com paixão"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "un apasionado de",
+      "apasionado de",
+      "apasionado"
+     ],
+     "purple": [
+      "paixão",
+      "admirador"
+     ]
+    },
+    {
+     "blue": [
+      "apasionado",
+      "apasionada"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2806",
+  "level": "B2",
+  "de": "rummachen",
+  "es": "besarse",
+  "type": "REFL",
+  "translation": "beijar-se",
+  "forms": [
+   "besarse",
+   "se besaron",
+   "besar",
+   "besó",
+   "el beso",
+   "beso",
+   "besos",
+   "dos besos",
+   "abrazarse",
+   "se abrazaron",
+   "enrollarse con",
+   "se enrolló con"
+  ],
+  "explanation": [
+   "Ideia principal: besarse significa beijar-se (um ao outro): Se besaron al despedirse. Aqui, o pronome se indica reciprocidade («um ao outro»).",
+   "Sem o pronome se, besar significa beijar alguém: La besó en la mejilla. Beijo — el beso; no fim de uma carta — besos (beijinhos).",
+   "Em Espanha, cumprimenta-se com dos besos (dois beijos nas faces). Abraçar-se — abrazarse. Na linguagem coloquial, envolver-se com alguém (numa festa) — enrollarse con alguien."
+  ],
+  "examples": [
+   {
+    "es": "Se besaron delante de todos.",
+    "lv": "Beijaram-se à frente de todos."
+   },
+   {
+    "es": "Le dio un beso en la frente.",
+    "lv": "Deu-lhe um beijo na testa."
+   },
+   {
+    "es": "En España nos saludamos con dos besos.",
+    "lv": "Em Espanha cumprimentamo-nos com dois beijos nas faces."
+   },
+   {
+    "es": "Se abrazaron en el aeropuerto.",
+    "lv": "Abraçaram-se no aeroporto."
+   },
+   {
+    "es": "Besos a todos, hasta pronto.",
+    "lv": "Beijinhos para todos, até breve."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "abrazarse",
+    "meaning": "abraçar-se",
+    "example": "Se abrazaron llorando. – Abraçaram-se a chorar."
+   },
+   {
+    "word": "el beso",
+    "meaning": "beijo",
+    "example": "Un beso de buenas noches. – Um beijo de boa noite."
+   },
+   {
+    "word": "enrollarse con",
+    "meaning": "envolver-se com (coloquial)",
+    "example": "Se enrolló con un chico en la fiesta. – Envolveu-se com um rapaz na festa."
+   }
+  ],
+  "tip": [
+   "Dois beijos ao cumprimentar — dos besos.",
+   "No fim de uma carta — Besos."
+  ],
+  "important": [
+   "Um ao outro — besarse (com o pronome se); beijar alguém — besar.",
+   "Enrollarse con só se usa na linguagem coloquial."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Se besaron",
+      "besarse"
+     ],
+     "purple": [
+      "beijar-se",
+      "um ao outro"
+     ]
+    },
+    {
+     "blue": [
+      "el beso",
+      "besar",
+      "besos",
+      "beso",
+      "besó"
+     ],
+     "purple": [
+      "beijar alguém",
+      "Beijo",
+      "beijinhos"
+     ]
+    },
+    {
+     "blue": [
+      "enrollarse con",
+      "dos besos",
+      "abrazarse",
+      "besos"
+     ],
+     "purple": [
+      "dois beijos nas faces",
+      "Abraçar-se",
+      "envolver-se com alguém"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Se besaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Beijaram-se"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "beso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "beijo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dos besos",
+       "besos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dois beijos nas faces"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se abrazaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Abraçaram-se"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Besos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Beijinhos"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "abrazarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "abraçar-se"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el beso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "beijo"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "enrollarse con"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "envolver-se com"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "dos besos",
+      "besos"
+     ],
+     "purple": [
+      "Dois beijos"
+     ]
+    },
+    {
+     "blue": [
+      "Besos"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "besarse",
+      "besar"
+     ],
+     "purple": [
+      "beijar alguém"
+     ]
+    },
+    {
+     "blue": [
+      "Enrollarse con"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2831",
+  "level": "B2",
+  "de": "zuliebe",
+  "es": "por el bien de",
+  "type": "PORPARA",
+  "translation": "pelo bem de",
+  "forms": [
+   "por el bien de",
+   "por el bien del",
+   "por tu bien",
+   "por ti",
+   "por mi madre",
+   "en beneficio de",
+   "para ti"
+  ],
+  "explanation": [
+   "Ideia principal: por el bien de significa pelo bem de alguém: Lo hizo por el bien de todos. Aqui a preposição por indica o motivo, tal como em português.",
+   "Com uma pessoa usa-se a preposição por: Lo hago por ti. Para o teu bem — por tu bien: Te lo digo por tu bien.",
+   "A preposição para indica o objetivo ou o destinatário: Lo compré para ti. Em linguagem formal, em benefício de alguém — en beneficio de."
+  ],
+  "examples": [
+   {
+    "es": "Dejó de fumar por el bien de sus hijos.",
+    "lv": "Deixou de fumar pelo bem dos filhos."
+   },
+   {
+    "es": "Te lo digo por tu bien.",
+    "lv": "Digo-te isto para o teu bem."
+   },
+   {
+    "es": "Por el bien del equipo, aceptó jugar de suplente.",
+    "lv": "Pelo bem da equipa, aceitou jogar como suplente."
+   },
+   {
+    "es": "Lo hago por mi madre, no por mí.",
+    "lv": "Faço-o pela minha mãe, não por mim."
+   },
+   {
+    "es": "La reforma se hizo en beneficio de los pacientes.",
+    "lv": "A reforma foi feita em benefício dos doentes."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "por tu bien",
+    "meaning": "para o teu bem",
+    "example": "Es por tu bien. – É para o teu bem."
+   },
+   {
+    "word": "en beneficio de",
+    "meaning": "em benefício de",
+    "example": "Trabaja en beneficio de todos. – Trabalha em benefício de todos."
+   },
+   {
+    "word": "para ti",
+    "meaning": "para ti",
+    "example": "Esta tarta es para ti. – Este bolo é para ti."
+   }
+  ],
+  "tip": [
+   "Pelo bem de alguém — por el bien de alguien.",
+   "Para o teu bem — por tu bien."
+  ],
+  "important": [
+   "Para o motivo usa-se a preposição por, não para.",
+   "Por el bien de + el = por el bien del."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "por el bien de"
+     ],
+     "purple": [
+      "pelo bem de alguém"
+     ]
+    },
+    {
+     "blue": [
+      "por tu bien",
+      "por ti"
+     ],
+     "purple": [
+      "Para o teu bem"
+     ]
+    },
+    {
+     "blue": [
+      "en beneficio de",
+      "para ti"
+     ],
+     "purple": [
+      "em benefício de alguém"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "por el bien de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pelo bem dos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "por tu bien"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "para o teu bem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Por el bien del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pelo bem da"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "por mi madre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pela minha mãe",
+       "por mim"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en beneficio de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "em benefício dos"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "por tu bien"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "para o teu bem"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "en beneficio de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "em benefício de"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "para ti"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "para ti"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "por el bien de"
+     ],
+     "purple": [
+      "Pelo bem de alguém"
+     ]
+    },
+    {
+     "blue": [
+      "por tu bien"
+     ],
+     "purple": [
+      "Para o teu bem"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "por el bien del",
+      "Por el bien de"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2848",
+  "level": "B2",
+  "de": "ihretwegen",
+  "es": "por ella",
+  "type": "PORPARA",
+  "translation": "por causa dela",
+  "forms": [
+   "por ella",
+   "para ella",
+   "por él",
+   "por su bien",
+   "por su culpa",
+   "vengas"
+  ],
+  "explanation": [
+   "Ideia principal: por ella significa por causa dela (causa ou motivo): Llegué tarde por ella. O mesmo acontece com por él, por ellos, por mí.",
+   "Para ella significa «para ela» (destinatária): Compré flores para ella. Para o bem dela — por su bien.",
+   "Por culpa dela — por su culpa. «Por ela não há problema» — por ella no hay problema."
+  ],
+  "examples": [
+   {
+    "es": "Se mudó a Madrid por ella.",
+    "lv": "Mudou-se para Madrid por causa dela."
+   },
+   {
+    "es": "Por ella haría cualquier cosa.",
+    "lv": "Por ela faria qualquer coisa."
+   },
+   {
+    "es": "Estas flores son para ella.",
+    "lv": "Estas flores são para ela."
+   },
+   {
+    "es": "Perdimos el autobús por su culpa.",
+    "lv": "Perdemos o autocarro por culpa dela."
+   },
+   {
+    "es": "Por ella no hay problema, dice que vengas.",
+    "lv": "Por ela não há problema, diz que venhas."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "para ella",
+    "meaning": "para ela",
+    "example": "Es un regalo para ella. – É um presente para ela."
+   },
+   {
+    "word": "por su culpa",
+    "meaning": "por culpa dele / dela",
+    "example": "Fue por su culpa. – Foi por culpa dele."
+   },
+   {
+    "word": "por él",
+    "meaning": "por causa dele",
+    "example": "Lo dejó todo por él. – Deixou tudo por causa dele."
+   }
+  ],
+  "tip": [
+   "Por causa dela — por ella.",
+   "Para ela (um presente) — para ella."
+  ],
+  "important": [
+   "Motivo ou causa — preposição por; destinatário — para, tal como em português.",
+   "Por ella é diferente de para ella."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "por ella",
+      "por él"
+     ],
+     "purple": [
+      "por causa dela"
+     ]
+    },
+    {
+     "blue": [
+      "por su bien",
+      "Para ella",
+      "para ella"
+     ],
+     "purple": [
+      "Para o bem dela"
+     ]
+    },
+    {
+     "blue": [
+      "por su culpa",
+      "por ella"
+     ],
+     "purple": [
+      "Por culpa dela",
+      "Por ela não há problema"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "por ella"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "por causa dela"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Por ella"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Por ela"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "para ella"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "para ela"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "por su culpa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "por culpa dela"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Por ella",
+       "vengas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Por ela"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "para ella"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "para ela"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "por su culpa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "por culpa dele",
+       "dela"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "por él"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "por causa dele"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "por ella"
+     ],
+     "purple": [
+      "Por causa dela"
+     ]
+    },
+    {
+     "blue": [
+      "para ella"
+     ],
+     "purple": [
+      "Para ela"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "para ella",
+      "Por ella"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2851",
+  "level": "B2",
+  "de": "Motto",
+  "es": "el lema",
+  "type": "GENDER",
+  "translation": "lema; divisa",
+  "forms": [
+   "el lema",
+   "lema",
+   "el eslogan",
+   "eslogan",
+   "la consigna",
+   "consignas",
+   "el tema",
+   "el problema",
+   "el sistema",
+   "el dilema",
+   "dilema"
+  ],
+  "explanation": [
+   "Ideia principal: el lema significa «lema», divisa. É masculino, apesar de terminar em -a.",
+   "Slogan publicitário — el eslogan; palavra de ordem numa manifestação — la consigna.",
+   "Também são masculinas outras palavras de origem grega terminadas em -ma: el tema, el problema, el sistema, el dilema, tal como em português."
+  ],
+  "examples": [
+   {
+    "es": "«Libertad, igualdad, fraternidad» es el lema de Francia.",
+    "lv": "«Liberdade, igualdade, fraternidade» é o lema de França."
+   },
+   {
+    "es": "Mi lema es: nunca te rindas.",
+    "lv": "O meu lema é: nunca desistas."
+   },
+   {
+    "es": "La empresa cambió su eslogan publicitario.",
+    "lv": "A empresa mudou o seu slogan publicitário."
+   },
+   {
+    "es": "Los manifestantes gritaban consignas.",
+    "lv": "Os manifestantes gritavam palavras de ordem."
+   },
+   {
+    "es": "Estoy ante un dilema: no sé qué elegir.",
+    "lv": "Estou perante um dilema: não sei o que escolher."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el eslogan",
+    "meaning": "slogan publicitário",
+    "example": "Es un eslogan pegadizo. – É um slogan fácil de memorizar."
+   },
+   {
+    "word": "la consigna",
+    "meaning": "palavra de ordem",
+    "example": "Repetían la misma consigna. – Repetiam a mesma palavra de ordem."
+   },
+   {
+    "word": "el dilema",
+    "meaning": "dilema",
+    "example": "Es un dilema difícil. – É um dilema difícil."
+   }
+  ],
+  "tip": [
+   "O meu lema — mi lema.",
+   "Slogan publicitário — el eslogan."
+  ],
+  "important": [
+   "El lema (não la lema), tal como em português.",
+   "El dilema também é masculino."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el lema"
+     ],
+     "purple": [
+      "divisa"
+     ]
+    },
+    {
+     "blue": [
+      "la consigna",
+      "el eslogan",
+      "consigna",
+      "eslogan"
+     ],
+     "purple": [
+      "Slogan publicitário",
+      "palavra de ordem"
+     ]
+    },
+    {
+     "blue": [
+      "el problema",
+      "el sistema",
+      "el dilema",
+      "problema",
+      "sistema",
+      "el tema",
+      "dilema",
+      "tema"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "el lema",
+       "lema"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lema"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lema"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lema"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "eslogan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "slogan publicitário"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "consignas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "palavras de ordem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dilema"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dilema"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el eslogan"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "slogan publicitário"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la consigna"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "palavra de ordem"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el dilema"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dilema"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mi lema"
+     ]
+    },
+    {
+     "blue": [
+      "el eslogan",
+      "eslogan"
+     ],
+     "purple": [
+      "Slogan publicitário"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "El lema",
+      "lema"
+     ]
+    },
+    {
+     "blue": [
+      "El dilema",
+      "dilema"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2870",
+  "level": "B2",
+  "de": "identisch",
+  "es": "idéntico",
+  "type": "PREP",
+  "translation": "idêntico",
+  "forms": [
+   "idéntico a",
+   "idéntica al",
+   "idéntico",
+   "idéntica",
+   "idénticos",
+   "igual que",
+   "parecido a",
+   "como dos gotas de agua",
+   "gemelos idénticos",
+   "distinto",
+   "distintos"
+  ],
+  "explanation": [
+   "Ideia principal: idéntico a significa idêntico, exatamente igual a algo: Es idéntico al original. Usa-se a preposição a (a + el = al).",
+   "No dia a dia — igual que, exactamente igual. Parecido com — parecido a; como duas gotas de água — como dos gotas de agua.",
+   "Gémeos idênticos — gemelos idénticos. O contrário é distinto (diferente)."
+  ],
+  "examples": [
+   {
+    "es": "La copia es idéntica al original.",
+    "lv": "A cópia é idêntica ao original."
+   },
+   {
+    "es": "Los dos informes son prácticamente idénticos.",
+    "lv": "Os dois relatórios são praticamente idênticos."
+   },
+   {
+    "es": "Es igual que su madre cuando era joven.",
+    "lv": "É igual à mãe quando esta era jovem."
+   },
+   {
+    "es": "Se parecen como dos gotas de agua.",
+    "lv": "São como duas gotas de água."
+   },
+   {
+    "es": "Mis hermanos son gemelos idénticos.",
+    "lv": "Os meus irmãos são gémeos idênticos."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "igual que",
+    "meaning": "tal como",
+    "example": "Piensa igual que yo. – Pensa tal como eu."
+   },
+   {
+    "word": "parecido a",
+    "meaning": "parecido com",
+    "example": "Es muy parecido a su tío. – É muito parecido com o tio."
+   },
+   {
+    "word": "distinto",
+    "meaning": "diferente",
+    "example": "Son totalmente distintos. – São totalmente diferentes."
+   }
+  ],
+  "tip": [
+   "Idêntico a algo — idéntico a algo.",
+   "Como duas gotas de água — como dos gotas de agua."
+  ],
+  "important": [
+   "Idéntico a (não idéntico que).",
+   "Usa-se igual que (não igual a) nas comparações do dia a dia."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "idéntico a",
+      "idéntico"
+     ],
+     "purple": [
+      "idêntico",
+      "exatamente igual a algo"
+     ]
+    },
+    {
+     "blue": [
+      "como dos gotas de agua",
+      "parecido a",
+      "igual que"
+     ],
+     "purple": [
+      "Parecido com",
+      "como duas gotas de água"
+     ]
+    },
+    {
+     "blue": [
+      "gemelos idénticos",
+      "idénticos",
+      "distinto"
+     ],
+     "purple": [
+      "Gémeos idênticos",
+      "diferente"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "idéntica al",
+       "idéntica"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "idêntica ao"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "idénticos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "idênticos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "igual que"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "igual à"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "como dos gotas de agua"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "como duas gotas de água"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gemelos idénticos",
+       "idénticos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gémeos idênticos"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "igual que"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tal como"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "parecido a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "parecido com"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "distinto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "diferente"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "idéntico a",
+      "idéntico"
+     ],
+     "purple": [
+      "Idêntico a algo"
+     ]
+    },
+    {
+     "blue": [
+      "como dos gotas de agua"
+     ],
+     "purple": [
+      "Como duas gotas de água"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Idéntico a",
+      "Idéntico",
+      "idéntico"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "c1:57",
+  "level": "C1",
+  "de": "Einfamilienhaus",
+  "es": "la vivienda unifamiliar",
+  "type": "DE",
+  "translation": "moradia; habitação unifamiliar",
+  "forms": [
+   "la vivienda unifamiliar",
+   "vivienda unifamiliar",
+   "viviendas unifamiliares",
+   "la vivienda",
+   "vivienda",
+   "el chalé",
+   "chalé",
+   "el adosado",
+   "adosado",
+   "el bloque de pisos",
+   "el piso"
+  ],
+  "explanation": [
+   "Ideia principal: la vivienda unifamiliar significa habitação unifamiliar (termo formal do setor imobiliário). No dia a dia — una casa, un chalé.",
+   "Moradia em banda — el adosado (una casa adosada); moradia isolada com jardim — el chalé. Prédio de apartamentos — el bloque de pisos.",
+   "La vivienda significa habitação (no geral): el precio de la vivienda. Apartamento em Espanha — el piso."
+  ],
+  "examples": [
+   {
+    "es": "Vivimos en una vivienda unifamiliar con jardín.",
+    "lv": "Vivemos numa habitação unifamiliar com jardim."
+   },
+   {
+    "es": "Se han construido cien viviendas unifamiliares en el barrio.",
+    "lv": "Foram construídas cem habitações unifamiliares no bairro."
+   },
+   {
+    "es": "Mis padres se compraron un adosado en las afueras.",
+    "lv": "Os meus pais compraram uma moradia em banda nos arredores."
+   },
+   {
+    "es": "Tienen un chalé en la sierra.",
+    "lv": "Têm uma moradia na serra."
+   },
+   {
+    "es": "El precio de la vivienda no para de subir.",
+    "lv": "O preço da habitação não para de subir."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el chalé",
+    "meaning": "moradia isolada",
+    "example": "Viven en un chalé con piscina. – Vivem numa moradia isolada com piscina."
+   },
+   {
+    "word": "el adosado",
+    "meaning": "moradia em banda",
+    "example": "Es un adosado de tres plantas. – É uma moradia em banda de três pisos."
+   },
+   {
+    "word": "el bloque de pisos",
+    "meaning": "prédio de apartamentos",
+    "example": "Vivo en un bloque de pisos. – Vivo num prédio de apartamentos."
+   }
+  ],
+  "tip": [
+   "Habitação unifamiliar — vivienda unifamiliar.",
+   "No dia a dia — una casa, un chalé."
+  ],
+  "important": [
+   "No plural — viviendas unifamiliares.",
+   "La vivienda é um substantivo feminino."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la vivienda unifamiliar",
+      "vivienda unifamiliar",
+      "la vivienda",
+      "vivienda",
+      "chalé"
+     ],
+     "purple": [
+      "habitação unifamiliar"
+     ]
+    },
+    {
+     "blue": [
+      "el bloque de pisos",
+      "bloque de pisos",
+      "el adosado",
+      "el chalé",
+      "adosado",
+      "chalé"
+     ],
+     "purple": [
+      "Moradia em banda",
+      "moradia isolada",
+      "Prédio de apartamentos"
+     ]
+    },
+    {
+     "blue": [
+      "La vivienda",
+      "la vivienda",
+      "vivienda",
+      "el piso",
+      "piso"
+     ],
+     "purple": [
+      "habitação",
+      "Apartamento"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vivienda unifamiliar",
+       "vivienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "habitação unifamiliar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "viviendas unifamiliares"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "habitações unifamiliares"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "adosado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "moradia em banda"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "chalé"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "moradia"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la vivienda",
+       "vivienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "habitação"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el chalé"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "moradia isolada"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el adosado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "moradia em banda"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el bloque de pisos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "prédio de apartamentos"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "vivienda unifamiliar",
+      "vivienda"
+     ],
+     "purple": [
+      "Habitação unifamiliar"
+     ]
+    },
+    {
+     "blue": [
+      "chalé"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "viviendas unifamiliares"
+     ]
+    },
+    {
+     "blue": [
+      "La vivienda",
+      "vivienda"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c1:111",
+  "level": "C1",
+  "de": "Morgendämmerung",
+  "es": "el alba",
+  "type": "GENDER",
+  "translation": "alvorada; aurora",
+  "forms": [
+   "el alba",
+   "alba",
+   "al alba",
+   "el amanecer",
+   "amanecer",
+   "la madrugada",
+   "madrugada",
+   "el atardecer",
+   "atardecer",
+   "el anochecer"
+  ],
+  "explanation": [
+   "Ideia principal: el alba significa alvorada. O substantivo é feminino, mas no singular usa-se el porque começa com um a tónico: el alba, el alba fría. Ao romper da manhã — al alba.",
+   "No dia a dia — el amanecer (masculino): Nos levantamos al amanecer. Pôr do sol, fim da tarde — el atardecer; anoitecer — el anochecer.",
+   "La madrugada é o período entre a meia-noite e a manhã: a las tres de la madrugada."
+  ],
+  "examples": [
+   {
+    "es": "Los pescadores salen al mar al alba.",
+    "lv": "Os pescadores fazem-se ao mar ao romper da manhã."
+   },
+   {
+    "es": "El alba llegó fría y gris.",
+    "lv": "A alvorada chegou fria e cinzenta."
+   },
+   {
+    "es": "Nos levantamos antes del amanecer.",
+    "lv": "Levantámo-nos antes do nascer do sol."
+   },
+   {
+    "es": "Me desperté a las cuatro de la madrugada.",
+    "lv": "Acordei às quatro da madrugada."
+   },
+   {
+    "es": "Vimos un atardecer precioso en la playa.",
+    "lv": "Vimos um pôr do sol lindíssimo na praia."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el amanecer",
+    "meaning": "nascer do sol; alvorada",
+    "example": "Fue un amanecer precioso. – Foi um nascer do sol lindíssimo."
+   },
+   {
+    "word": "la madrugada",
+    "meaning": "madrugada",
+    "example": "Llegó de madrugada. – Chegou de madrugada."
+   },
+   {
+    "word": "el atardecer",
+    "meaning": "fim da tarde; pôr do sol",
+    "example": "Paseamos al atardecer. – Passeamos ao fim da tarde."
+   }
+  ],
+  "tip": [
+   "Ao romper da manhã — al alba / al amanecer.",
+   "Às três da madrugada — a las tres de la madrugada."
+  ],
+  "important": [
+   "El alba fría (não frío) — o substantivo é feminino.",
+   "No plural — las albas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "al alba",
+      "el alba",
+      "alba"
+     ],
+     "purple": [
+      "alvorada",
+      "Ao romper da manhã"
+     ]
+    },
+    {
+     "blue": [
+      "el anochecer",
+      "el atardecer",
+      "el amanecer",
+      "anochecer",
+      "atardecer",
+      "amanecer"
+     ],
+     "purple": [
+      "Pôr do sol",
+      "fim da tarde",
+      "anoitecer"
+     ]
+    },
+    {
+     "blue": [
+      "La madrugada",
+      "la madrugada",
+      "madrugada"
+     ],
+     "purple": [
+      "período entre a meia-noite e a manhã"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "al alba",
+       "alba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ao romper da manhã"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "El alba",
+       "alba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "alvorada"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "amanecer"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nascer do sol"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la madrugada",
+       "madrugada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "madrugada"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atardecer"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pôr do sol"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el amanecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nascer do sol",
+       "alvorada"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la madrugada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "madrugada"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el atardecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fim da tarde",
+       "pôr do sol"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "amanecer",
+      "al alba",
+      "alba"
+     ],
+     "purple": [
+      "Ao romper da manhã"
+     ]
+    },
+    {
+     "blue": [
+      "la madrugada"
+     ],
+     "purple": [
+      "Às três da madrugada"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "El alba",
+      "alba"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "c1:117",
+  "level": "C1",
+  "de": "Öffentlichkeit",
+  "es": "el público • la publicidad",
+  "type": "DE",
+  "translation": "público; publicidade; opinião pública; divulgação",
+  "forms": [
+   "el público",
+   "público",
+   "al público",
+   "en público",
+   "hacer público",
+   "hizo público",
+   "la opinión pública",
+   "opinión pública",
+   "la publicidad",
+   "publicidad",
+   "la sociedad",
+   "el gran público"
+  ],
+  "explanation": [
+   "Ideia principal: el público significa «público», sociedade: abierto al público (aberto aos visitantes). Em público — en público.",
+   "Tornar público — hacer público: Hicieron público el informe. Opinião pública — la opinión pública; o grande público — el gran público.",
+   "La publicidad também significa publicidade comercial: Trabaja en publicidad. Sociedade no sentido social — la sociedad."
+  ],
+  "examples": [
+   {
+    "es": "El museo está abierto al público de martes a domingo.",
+    "lv": "O museu está aberto ao público de terça-feira a domingo."
+   },
+   {
+    "es": "No me gusta hablar en público.",
+    "lv": "Não gosto de falar em público."
+   },
+   {
+    "es": "El Gobierno hizo público el informe.",
+    "lv": "O Governo tornou público o relatório."
+   },
+   {
+    "es": "La opinión pública está en contra de la reforma.",
+    "lv": "A opinião pública está contra a reforma."
+   },
+   {
+    "es": "Hay demasiada publicidad en la televisión.",
+    "lv": "Há demasiada publicidade na televisão."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la opinión pública",
+    "meaning": "opinião pública",
+    "example": "Influye en la opinión pública. – Influencia a opinião pública."
+   },
+   {
+    "word": "la publicidad",
+    "meaning": "publicidade; divulgação",
+    "example": "Trabaja en publicidad. – Trabalha em publicidade."
+   },
+   {
+    "word": "la sociedad",
+    "meaning": "sociedade",
+    "example": "La sociedad ha cambiado mucho. – A sociedade mudou muito."
+   }
+  ],
+  "tip": [
+   "Em público — en público.",
+   "Tornar público — hacer público."
+  ],
+  "important": [
+   "Em hacer público, o adjetivo público concorda com aquilo que se divulga: hizo pública la noticia.",
+   "La publicidad significa geralmente publicidade comercial."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "al público",
+      "el público",
+      "en público"
+     ],
+     "purple": [
+      "sociedade",
+      "aberto aos visitantes"
+     ]
+    },
+    {
+     "blue": [
+      "la opinión pública",
+      "opinión pública",
+      "el gran público",
+      "hacer público",
+      "gran público",
+      "público el"
+     ],
+     "purple": [
+      "Tornar público",
+      "Opinião pública",
+      "o grande público"
+     ]
+    },
+    {
+     "blue": [
+      "La publicidad",
+      "la sociedad",
+      "publicidad",
+      "sociedad"
+     ],
+     "purple": [
+      "publicidade comercial",
+      "Sociedade no sentido social"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "al público",
+       "público"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ao público"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en público",
+       "público"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "em público"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hizo público",
+       "público"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tornou público"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "La opinión pública",
+       "opinión pública"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "opinião pública"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "publicidad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "publicidade"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la opinión pública"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "opinião pública"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la publicidad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "publicidade",
+       "divulgação"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la sociedad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sociedade"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en público"
+     ],
+     "purple": [
+      "Em público"
+     ]
+    },
+    {
+     "blue": [
+      "hacer público"
+     ],
+     "purple": [
+      "Tornar público"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "hacer público",
+      "público"
+     ]
+    },
+    {
+     "blue": [
+      "La publicidad",
+      "publicidad"
+     ],
+     "purple": [
+      "publicidade comercial"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c1:119",
+  "level": "C1",
+  "de": "Partei",
+  "es": "el partido • la parte",
+  "type": "DE",
+  "translation": "partido; parte",
+  "forms": [
+   "el partido",
+   "partido",
+   "un partido político",
+   "la parte",
+   "las dos partes",
+   "la parte contraria",
+   "ponerse de parte de",
+   "se pone de parte de",
+   "se puso de mi parte",
+   "el militante",
+   "militante",
+   "el grupo parlamentario"
+  ],
+  "explanation": [
+   "Ideia principal: el partido significa partido político: un partido político. El partido também é um jogo desportivo: un partido de fútbol.",
+   "La parte significa parte (num contrato, num processo judicial, numa disputa): las dos partes, la parte contraria (a parte contrária). Tomar o partido de alguém — ponerse de parte de.",
+   "Militante de um partido — el militante, el afiliado; grupo parlamentar — el grupo parlamentario."
+  ],
+  "examples": [
+   {
+    "es": "Es militante de un partido de izquierdas.",
+    "lv": "É militante de um partido de esquerda."
+   },
+   {
+    "es": "El sábado vamos al partido del Betis.",
+    "lv": "No sábado vamos ao jogo do Betis."
+   },
+   {
+    "es": "Las dos partes firmaron el acuerdo.",
+    "lv": "As duas partes assinaram o acordo."
+   },
+   {
+    "es": "Mi madre siempre se pone de parte de mi hermano.",
+    "lv": "A minha mãe fica sempre do lado do meu irmão."
+   },
+   {
+    "es": "El abogado de la parte contraria pidió un aplazamiento.",
+    "lv": "O advogado da parte contrária pediu um adiamento."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ponerse de parte de",
+    "meaning": "ficar do lado de; tomar o partido de",
+    "example": "Se puso de mi parte. – Pôs-se do meu lado."
+   },
+   {
+    "word": "el militante",
+    "meaning": "militante",
+    "example": "Es militante desde joven. – É militante desde jovem."
+   },
+   {
+    "word": "el grupo parlamentario",
+    "meaning": "grupo parlamentar",
+    "example": "El grupo parlamentario votó en contra. – O grupo parlamentar votou contra."
+   }
+  ],
+  "tip": [
+   "Partido político — el partido; parte num contrato — la parte.",
+   "Tomar o meu partido — ponerse de mi parte."
+  ],
+  "important": [
+   "El partido (partido, jogo) é diferente de la parte (parte, lado).",
+   "As duas partes — las dos partes."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "un partido político",
+      "el partido",
+      "El partido",
+      "un partido",
+      "partido de"
+     ],
+     "purple": [
+      "jogo desportivo"
+     ]
+    },
+    {
+     "blue": [
+      "ponerse de parte de",
+      "la parte contraria",
+      "parte contraria",
+      "las dos partes",
+      "dos partes",
+      "La parte",
+      "la parte",
+      "parte de"
+     ],
+     "purple": [
+      "Tomar o partido de alguém"
+     ]
+    },
+    {
+     "blue": [
+      "el grupo parlamentario",
+      "grupo parlamentario",
+      "el militante",
+      "militante"
+     ],
+     "purple": [
+      "Militante de um partido",
+      "grupo parlamentar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "militante",
+       "partido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "militante",
+       "partido"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "partido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jogo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Las dos partes",
+       "dos partes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "duas partes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se pone de parte de",
+       "parte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fica sempre do lado"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la parte contraria",
+       "parte contraria",
+       "la parte",
+       "parte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "parte contrária"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ponerse de parte de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ficar do lado de",
+       "tomar o partido de"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el militante"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "militante"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el grupo parlamentario"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "grupo parlamentar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el partido",
+      "la parte",
+      "partido"
+     ],
+     "purple": [
+      "parte num contrato"
+     ]
+    },
+    {
+     "blue": [
+      "parte"
+     ],
+     "purple": [
+      "Tomar o meu partido"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "El partido",
+      "la parte"
+     ],
+     "purple": [
+      "jogo",
+      "lado"
+     ]
+    },
+    {
+     "blue": [
+      "las dos partes",
+      "dos partes"
+     ],
+     "purple": [
+      "As duas partes"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c1:126",
+  "level": "C1",
+  "de": "Prozess",
+  "es": "el proceso • el pleito",
+  "type": "DE",
+  "translation": "processo; litígio",
+  "forms": [
+   "el proceso",
+   "proceso",
+   "en proceso de",
+   "el proceso judicial",
+   "el pleito",
+   "pleito",
+   "pleitos",
+   "poner un pleito",
+   "el juicio",
+   "juicio",
+   "procesar",
+   "procesa",
+   "el procedimiento"
+  ],
+  "explanation": [
+   "Ideia principal: el proceso significa «processo», evolução: un proceso lento. Em tribunal — el proceso judicial. Em processo de — en proceso de.",
+   "El pleito significa litígio (muitas vezes uma causa cível), um conflito prolongado em tribunal: Ganó el pleito. Intentar uma ação judicial — poner un pleito. Julgamento, sessão do tribunal — el juicio.",
+   "Processar (dados) — procesar. Procedimento — el procedimiento."
+  ],
+  "examples": [
+   {
+    "es": "Aprender un idioma es un proceso lento.",
+    "lv": "Aprender uma língua é um processo lento."
+   },
+   {
+    "es": "La empresa está en proceso de cambio.",
+    "lv": "A empresa está em processo de mudança."
+   },
+   {
+    "es": "Ganó el pleito contra su antiguo jefe.",
+    "lv": "Ganhou o litígio contra o antigo chefe."
+   },
+   {
+    "es": "El juicio empieza el lunes que viene.",
+    "lv": "O julgamento começa na próxima segunda-feira."
+   },
+   {
+    "es": "Llevan años en pleitos por la herencia.",
+    "lv": "Estão em litígio há anos por causa da herança."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el juicio",
+    "meaning": "julgamento",
+    "example": "Fue un juicio muy largo. – Foi um julgamento muito longo."
+   },
+   {
+    "word": "procesar",
+    "meaning": "processar",
+    "example": "El ordenador procesa los datos. – O computador processa os dados."
+   },
+   {
+    "word": "el procedimiento",
+    "meaning": "procedimento",
+    "example": "Es un procedimiento sencillo. – É um procedimento simples."
+   }
+  ],
+  "tip": [
+   "Processo judicial — el juicio / el proceso judicial.",
+   "Intentar uma ação judicial — poner un pleito."
+  ],
+  "important": [
+   "El proceso é masculino.",
+   "El pleito significa litígio; el juicio, sessão do tribunal, julgamento."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el proceso judicial",
+      "proceso judicial",
+      "en proceso de",
+      "el proceso",
+      "proceso"
+     ],
+     "purple": [
+      "processo",
+      "evolução"
+     ]
+    },
+    {
+     "blue": [
+      "poner un pleito",
+      "El pleito",
+      "el pleito",
+      "el juicio",
+      "juicio",
+      "pleito"
+     ],
+     "purple": [
+      "litígio",
+      "Intentar uma ação judicial",
+      "Julgamento",
+      "sessão do tribunal"
+     ]
+    },
+    {
+     "blue": [
+      "el procedimiento",
+      "procedimiento",
+      "procesar"
+     ],
+     "purple": [
+      "Processar",
+      "Procedimento"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "proceso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "processo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en proceso de",
+       "proceso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "em processo de"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el pleito",
+       "pleito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "litígio"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "El juicio",
+       "juicio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "julgamento"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pleitos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "em litígio"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el juicio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "julgamento"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "procesar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "processar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el procedimiento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "procedimento"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el proceso judicial",
+      "proceso judicial",
+      "el proceso",
+      "el juicio",
+      "proceso",
+      "juicio"
+     ],
+     "purple": [
+      "Processo judicial"
+     ]
+    },
+    {
+     "blue": [
+      "poner un pleito",
+      "pleito"
+     ],
+     "purple": [
+      "Intentar uma ação judicial"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "El proceso",
+      "proceso"
+     ]
+    },
+    {
+     "blue": [
+      "El pleito",
+      "el juicio",
+      "juicio",
+      "pleito"
+     ],
+     "purple": [
+      "litígio",
+      "julgamento"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c1:187",
+  "level": "C1",
+  "de": "zusammenfassen",
+  "es": "resumir",
+  "type": "DE",
+  "translation": "resumir",
+  "forms": [
+   "resumir",
+   "resume",
+   "el resumen",
+   "resumen",
+   "los resúmenes",
+   "en resumen",
+   "resumiendo",
+   "reanudar",
+   "se reanudará",
+   "reanudaron",
+   "en pocas palabras"
+  ],
+  "explanation": [
+   "Ideia principal: o verbo resumir significa sintetizar, expor sucintamente: Resume el texto en diez líneas. É um verbo regular.",
+   "Resumo — el resumen (plural los resúmenes). Em resumo — en resumen, resumiendo, en pocas palabras.",
+   "Atenção: o verbo resumir não significa «retomar» — usa-se reanudar."
+  ],
+  "examples": [
+   {
+    "es": "¿Puedes resumir la película en dos frases?",
+    "lv": "Podes resumir o filme em duas frases?"
+   },
+   {
+    "es": "Escribe un resumen del capítulo.",
+    "lv": "Escreve um resumo do capítulo."
+   },
+   {
+    "es": "En resumen: necesitamos más tiempo.",
+    "lv": "Em resumo: precisamos de mais tempo."
+   },
+   {
+    "es": "Resumiendo, el proyecto ha sido un éxito.",
+    "lv": "Resumindo, o projeto foi um sucesso."
+   },
+   {
+    "es": "La reunión se reanudará después de comer.",
+    "lv": "A reunião será retomada depois do almoço."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el resumen",
+    "meaning": "resumo",
+    "example": "Hice un resumen del libro. – Fiz um resumo do livro."
+   },
+   {
+    "word": "reanudar",
+    "meaning": "retomar",
+    "example": "Reanudaron las clases en enero. – Retomaram as aulas em janeiro."
+   },
+   {
+    "word": "en pocas palabras",
+    "meaning": "em poucas palavras",
+    "example": "En pocas palabras, no. – Em poucas palavras, não."
+   }
+  ],
+  "tip": [
+   "Em resumo — en resumen.",
+   "Retomar — reanudar (não resumir)."
+  ],
+  "important": [
+   "El resumen passa a los resúmenes (com acento gráfico).",
+   "O verbo resumir é diferente de reanudar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "resumir",
+      "Resume"
+     ],
+     "purple": [
+      "sintetizar",
+      "expor sucintamente"
+     ]
+    },
+    {
+     "blue": [
+      "en pocas palabras",
+      "los resúmenes",
+      "el resumen",
+      "resumiendo",
+      "en resumen",
+      "resúmenes",
+      "resumen"
+     ],
+     "purple": [
+      "Resumo",
+      "Em resumo"
+     ]
+    },
+    {
+     "blue": [
+      "reanudar",
+      "resumir"
+     ],
+     "purple": [
+      "retomar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "resumir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "resumir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "resumen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "resumo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "En resumen",
+       "resumen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Em resumo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Resumiendo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Resumindo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se reanudará"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "será retomada"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el resumen"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "resumo"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "reanudar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "retomar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "en pocas palabras"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "em poucas palavras"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en resumen",
+      "resumen"
+     ],
+     "purple": [
+      "Em resumo"
+     ]
+    },
+    {
+     "blue": [
+      "reanudar",
+      "resumir"
+     ],
+     "purple": [
+      "Retomar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "los resúmenes",
+      "El resumen",
+      "resúmenes",
+      "resumen"
+     ]
+    },
+    {
+     "blue": [
+      "reanudar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c1:211",
+  "level": "C1",
+  "de": "Befangenheit",
+  "es": "la turbación",
+  "type": "DE",
+  "translation": "embaraço; perturbação; timidez",
+  "forms": [
+   "la turbación",
+   "turbación",
+   "turbado",
+   "la vergüenza",
+   "la timidez",
+   "timidez",
+   "el apuro",
+   "apuro",
+   "cortado",
+   "quedarse cortado",
+   "me quedé cortado",
+   "la parcialidad",
+   "parcialidad"
+  ],
+  "explanation": [
+   "Ideia principal: la turbación significa embaraço, perturbação (termo literário): No pudo ocultar su turbación. Embaraçado — turbado.",
+   "No dia a dia — la vergüenza, la timidez (timidez), el apuro (situação embaraçosa): ¡Qué apuro! Na linguagem coloquial, embaraçado — cortado: Me quedé cortado.",
+   "No sentido jurídico (falta de imparcialidade de um juiz) — la parcialidad."
+  ],
+  "examples": [
+   {
+    "es": "No pudo ocultar su turbación.",
+    "lv": "Não conseguiu esconder o seu embaraço."
+   },
+   {
+    "es": "Sonrió con cierta turbación.",
+    "lv": "Sorriu com algum embaraço."
+   },
+   {
+    "es": "Me quedé cortado y no supe qué decir.",
+    "lv": "Fiquei embaraçado e não soube o que dizer."
+   },
+   {
+    "es": "¡Qué apuro! Me he equivocado de nombre.",
+    "lv": "Que embaraço! Enganei-me no nome."
+   },
+   {
+    "es": "Acusaron al juez de parcialidad.",
+    "lv": "Acusaram o juiz de parcialidade."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la timidez",
+    "meaning": "timidez",
+    "example": "Su timidez le impide hablar. – A timidez impede-o de falar."
+   },
+   {
+    "word": "cortado",
+    "meaning": "embaraçado",
+    "example": "Estaba un poco cortado. – Estava um pouco embaraçado."
+   },
+   {
+    "word": "el apuro",
+    "meaning": "situação embaraçosa",
+    "example": "Pasé un apuro terrible. – Passei por uma situação terrivelmente embaraçosa."
+   }
+  ],
+  "tip": [
+   "Que embaraço! — ¡Qué apuro!",
+   "Ficar embaraçado — quedarse cortado."
+  ],
+  "important": [
+   "La turbación é um termo literário.",
+   "Cortado (embaraçado) só se usa na linguagem coloquial."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la turbación",
+      "turbación",
+      "turbado"
+     ],
+     "purple": [
+      "embaraço",
+      "perturbação",
+      "Embaraçado"
+     ]
+    },
+    {
+     "blue": [
+      "Me quedé cortado",
+      "la vergüenza",
+      "la timidez",
+      "vergüenza",
+      "el apuro",
+      "cortado",
+      "apuro"
+     ],
+     "purple": [
+      "situação embaraçosa",
+      "embaraçado"
+     ]
+    },
+    {
+     "blue": [
+      "la parcialidad",
+      "parcialidad"
+     ],
+     "purple": [
+      "falta de imparcialidade"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "turbación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "embaraço"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "turbación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "embaraço"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Me quedé cortado",
+       "cortado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Fiquei embaraçado"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "apuro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "embaraço"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "parcialidad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "parcialidade"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la timidez"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "timidez"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cortado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "embaraçado"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el apuro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "situação embaraçosa"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "apuro"
+     ],
+     "purple": [
+      "Que embaraço"
+     ]
+    },
+    {
+     "blue": [
+      "quedarse cortado",
+      "cortado"
+     ],
+     "purple": [
+      "Ficar embaraçado"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "La turbación",
+      "turbación"
+     ]
+    },
+    {
+     "blue": [
+      "Cortado"
+     ],
+     "purple": [
+      "embaraçado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c1:227",
+  "level": "C1",
+  "de": "Berufung",
+  "es": "la vocación",
+  "type": "DE",
+  "translation": "vocação",
+  "forms": [
+   "la vocación",
+   "vocación",
+   "vocación de",
+   "por vocación",
+   "vocacional",
+   "el recurso",
+   "recurso",
+   "recurrir",
+   "el nombramiento",
+   "nombramiento",
+   "la afición"
+  ],
+  "explanation": [
+   "Ideia principal: la vocación significa vocação, inclinação interior (para uma profissão): Tiene vocación de médico. Usa-se a preposição de.",
+   "Trabalhar por vocação — por vocación. Relacionado com a vocação — vocacional.",
+   "Em sentido jurídico (impugnar uma sentença) — el recurso; recorrer — recurrir. Nomeação para um cargo — el nombramiento."
+  ],
+  "examples": [
+   {
+    "es": "Es maestra por vocación, no por dinero.",
+    "lv": "É professora por vocação, não por dinheiro."
+   },
+   {
+    "es": "Desde niño tuvo vocación de músico.",
+    "lv": "Desde criança teve vocação para músico."
+   },
+   {
+    "es": "Descubrió su vocación muy tarde.",
+    "lv": "Descobriu a sua vocação muito tarde."
+   },
+   {
+    "es": "La defensa va a recurrir la sentencia.",
+    "lv": "A defesa vai recorrer da sentença."
+   },
+   {
+    "es": "Su nombramiento como directora se anunció ayer.",
+    "lv": "A sua nomeação para diretora foi anunciada ontem."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el recurso",
+    "meaning": "recurso",
+    "example": "Presentó un recurso. – Apresentou um recurso."
+   },
+   {
+    "word": "el nombramiento",
+    "meaning": "nomeação",
+    "example": "Celebró su nombramiento. – Celebrou a sua nomeação."
+   },
+   {
+    "word": "la afición",
+    "meaning": "passatempo",
+    "example": "Su afición es la pesca. – O seu passatempo é a pesca."
+   }
+  ],
+  "tip": [
+   "Por vocação — por vocación.",
+   "Recorrer de uma sentença — recurrir una sentencia."
+  ],
+  "important": [
+   "La vocación é feminina.",
+   "O substantivo vocación (vocação) é diferente de afición (passatempo)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la vocación",
+      "vocación de",
+      "vocación"
+     ],
+     "purple": [
+      "vocação",
+      "inclinação interior"
+     ]
+    },
+    {
+     "blue": [
+      "por vocación",
+      "vocacional",
+      "vocación"
+     ],
+     "purple": [
+      "Trabalhar por vocação"
+     ]
+    },
+    {
+     "blue": [
+      "el nombramiento",
+      "nombramiento",
+      "el recurso",
+      "recurrir",
+      "recurso"
+     ],
+     "purple": [
+      "recurso",
+      "Nomeação para um cargo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "por vocación",
+       "vocación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "por vocação"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vocación de",
+       "vocación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vocação para"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vocación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vocação"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "recurrir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vai recorrer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "nombramiento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nomeação"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el recurso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "recurso"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el nombramiento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nomeação"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la afición"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "passatempo"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "por vocación",
+      "vocación"
+     ],
+     "purple": [
+      "Por vocação"
+     ]
+    },
+    {
+     "blue": [
+      "recurrir"
+     ],
+     "purple": [
+      "Recorrer de uma sentença"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "La vocación",
+      "vocación"
+     ]
+    },
+    {
+     "blue": [
+      "vocación",
+      "afición"
+     ],
+     "purple": [
+      "vocação",
+      "passatempo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c1:309",
+  "level": "C1",
+  "de": "festgesetzt",
+  "es": "fijado",
+  "type": "DE",
+  "translation": "fixado; estabelecido",
+  "forms": [
+   "fijado",
+   "fijada",
+   "fijar",
+   "establecido",
+   "acordado",
+   "acordada",
+   "lo acordado",
+   "previsto",
+   "lo previsto",
+   "fijo"
+  ],
+  "explanation": [
+   "Ideia principal: fijado significa fixado, estabelecido (data, preço, prazo): en la fecha fijada. É o particípio do verbo fijar (fixar); concorda com o substantivo: la hora fijada.",
+   "No dia a dia — establecido, acordado (combinado): a la hora acordada; previsto (previsto): según lo previsto.",
+   "Fixo, invariável, permanente — fijo: un precio fijo, un trabajo fijo."
+  ],
+  "examples": [
+   {
+    "es": "La entrega debe hacerse en la fecha fijada.",
+    "lv": "A entrega deve ser feita na data fixada."
+   },
+   {
+    "es": "Llegaron a la hora acordada.",
+    "lv": "Chegaram à hora combinada."
+   },
+   {
+    "es": "Todo salió según lo previsto.",
+    "lv": "Tudo correu conforme o previsto."
+   },
+   {
+    "es": "El precio está fijado por ley.",
+    "lv": "O preço está fixado por lei."
+   },
+   {
+    "es": "Por fin tiene un trabajo fijo.",
+    "lv": "Finalmente tem um emprego fixo."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "fijo",
+    "meaning": "fixo; permanente",
+    "example": "Cobra un sueldo fijo. – Recebe um salário fixo."
+   },
+   {
+    "word": "acordado",
+    "meaning": "combinado",
+    "example": "Hay que cumplir lo acordado. – É preciso cumprir o combinado."
+   },
+   {
+    "word": "previsto",
+    "meaning": "previsto",
+    "example": "Está previsto para mayo. – Está previsto para maio."
+   }
+  ],
+  "tip": [
+   "Na data fixada — en la fecha fijada.",
+   "Conforme o previsto — según lo previsto."
+  ],
+  "important": [
+   "Faz a concordância de fijado: la fecha fijada.",
+   "Fijo (fixo) é diferente de fijado (fixado)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fijada",
+      "fijado",
+      "fijar"
+     ],
+     "purple": [
+      "fixado",
+      "estabelecido",
+      "fixar"
+     ]
+    },
+    {
+     "blue": [
+      "lo previsto",
+      "establecido",
+      "acordada",
+      "acordado"
+     ],
+     "purple": [
+      "combinado"
+     ]
+    },
+    {
+     "blue": [
+      "fijo"
+     ],
+     "purple": [
+      "Fixo",
+      "invariável",
+      "permanente"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fijada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fixada"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acordada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "combinada"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lo previsto",
+       "previsto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "conforme o previsto"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fijado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "está fixado"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fijo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fixo"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "fijo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fixo",
+       "permanente"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "acordado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "combinado"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "previsto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "previsto"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "fijada"
+     ],
+     "purple": [
+      "Na data fixada"
+     ]
+    },
+    {
+     "blue": [
+      "lo previsto"
+     ],
+     "purple": [
+      "Conforme o previsto"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "fijada",
+      "fijado"
+     ]
+    },
+    {
+     "blue": [
+      "fijado",
+      "Fijo"
+     ],
+     "purple": [
+      "fixo",
+      "fixado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c1:340",
+  "level": "C1",
+  "de": "gelegentlich",
+  "es": "esporádicamente",
+  "type": "DE",
+  "translation": "esporadicamente; ocasionalmente",
+  "forms": [
+   "esporádicamente",
+   "esporádico",
+   "esporádicos",
+   "de vez en cuando",
+   "a veces",
+   "ocasionalmente",
+   "ocasional",
+   "con motivo de",
+   "con ocasión de"
+  ],
+  "explanation": [
+   "Ideia principal: esporádicamente significa ocasionalmente, de modo irregular: Viene esporádicamente. O adjetivo é esporádico: un trabajo esporádico.",
+   "No dia a dia — de vez en cuando, a veces, ocasionalmente. Ocasional (cliente, trabalho) — ocasional.",
+   "Por ocasião de um acontecimento — con motivo de, con ocasión de."
+  ],
+  "examples": [
+   {
+    "es": "Colabora esporádicamente con el periódico.",
+    "lv": "Colabora esporadicamente com o jornal."
+   },
+   {
+    "es": "Solo hace trabajos esporádicos.",
+    "lv": "Só faz trabalhos esporádicos."
+   },
+   {
+    "es": "Nos vemos de vez en cuando.",
+    "lv": "Vemo-nos de vez em quando."
+   },
+   {
+    "es": "Ocasionalmente toma una copa de vino.",
+    "lv": "Ocasionalmente bebe um copo de vinho."
+   },
+   {
+    "es": "Hicimos una fiesta con motivo de su jubilación.",
+    "lv": "Fizemos uma festa por ocasião da sua reforma."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "de vez en cuando",
+    "meaning": "de vez em quando",
+    "example": "Llueve de vez en cuando. – Chove de vez em quando."
+   },
+   {
+    "word": "ocasional",
+    "meaning": "ocasional",
+    "example": "Es un cliente ocasional. – É um cliente ocasional."
+   },
+   {
+    "word": "con motivo de",
+    "meaning": "por ocasião de",
+    "example": "Con motivo de la Navidad, cerramos antes. – Por ocasião do Natal, fechamos mais cedo."
+   }
+  ],
+  "tip": [
+   "De vez em quando — de vez en cuando.",
+   "Por ocasião de um acontecimento — con motivo de."
+  ],
+  "important": [
+   "Esporádicamente é um termo formal.",
+   "O advérbio forma-se com -mente: esporádica + mente."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "esporádicamente",
+      "esporádico"
+     ],
+     "purple": [
+      "ocasionalmente",
+      "de modo irregular"
+     ]
+    },
+    {
+     "blue": [
+      "de vez en cuando",
+      "ocasionalmente",
+      "ocasional",
+      "a veces"
+     ],
+     "purple": [
+      "Ocasional"
+     ]
+    },
+    {
+     "blue": [
+      "con ocasión de",
+      "con motivo de"
+     ],
+     "purple": [
+      "Por ocasião de um acontecimento"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "esporádicamente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "esporadicamente"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "esporádicos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "esporádicos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de vez en cuando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "de vez em quando"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Ocasionalmente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ocasionalmente"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "con motivo de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "por ocasião da"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "de vez en cuando"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "de vez em quando"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ocasional"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ocasional"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "con motivo de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "por ocasião de"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de vez en cuando"
+     ],
+     "purple": [
+      "De vez em quando"
+     ]
+    },
+    {
+     "blue": [
+      "con motivo de"
+     ],
+     "purple": [
+      "Por ocasião de um acontecimento"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Esporádicamente"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "c1:414",
+  "level": "C1",
+  "de": "Lebensgefährte",
+  "es": "la pareja de hecho",
+  "type": "USAGE",
+  "translation": "companheiro; união de facto",
+  "forms": [
+   "la pareja de hecho",
+   "pareja de hecho",
+   "la pareja",
+   "pareja",
+   "mi pareja",
+   "su pareja",
+   "el cónyuge",
+   "cónyuges",
+   "viviendo juntos",
+   "convivir",
+   "la convivencia",
+   "mi compañero"
+  ],
+  "explanation": [
+   "Ideia principal: la pareja de hecho significa companheiro em união de facto (em Espanha é possível registar oficialmente a união): Somos pareja de hecho. O substantivo pareja é sempre feminino, mesmo quando se refere a um homem.",
+   "No dia a dia, companheiro — mi pareja, mi compañero / mi compañera. Cônjuge (formal) — el cónyuge.",
+   "Viver juntos — vivir juntos, convivir; vida em comum — la convivencia."
+  ],
+  "examples": [
+   {
+    "es": "Se registraron como pareja de hecho.",
+    "lv": "Registaram a sua união de facto."
+   },
+   {
+    "es": "Mi pareja trabaja en un hospital.",
+    "lv": "O meu companheiro trabalha num hospital."
+   },
+   {
+    "es": "Vino a la cena con su pareja, un chico muy simpático.",
+    "lv": "Veio ao jantar com o seu companheiro, um rapaz muito simpático."
+   },
+   {
+    "es": "Llevan diez años viviendo juntos.",
+    "lv": "Vivem juntos há dez anos."
+   },
+   {
+    "es": "Los dos cónyuges deben firmar.",
+    "lv": "Os dois cônjuges devem assinar."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el cónyuge",
+    "meaning": "cônjuge",
+    "example": "El cónyuge tiene derecho a la herencia. – O cônjuge tem direito à herança."
+   },
+   {
+    "word": "la convivencia",
+    "meaning": "vida em comum",
+    "example": "La convivencia no siempre es fácil. – A vida em comum nem sempre é fácil."
+   },
+   {
+    "word": "mi compañero",
+    "meaning": "o meu companheiro",
+    "example": "Te presento a mi compañero, Luis. – Apresento-te o meu companheiro, Luis."
+   }
+  ],
+  "tip": [
+   "O meu companheiro ou a minha companheira — mi pareja.",
+   "Viver juntos — vivir juntos."
+  ],
+  "important": [
+   "La pareja é sempre feminina (mesmo quando se refere a um homem).",
+   "Pareja de hecho designa uma união oficialmente registada."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la pareja de hecho",
+      "pareja de hecho",
+      "la pareja",
+      "pareja"
+     ],
+     "purple": [
+      "companheiro em união de facto"
+     ]
+    },
+    {
+     "blue": [
+      "mi compañero",
+      "el cónyuge",
+      "mi pareja",
+      "cónyuge",
+      "pareja"
+     ],
+     "purple": [
+      "companheiro",
+      "Cônjuge"
+     ]
+    },
+    {
+     "blue": [
+      "la convivencia",
+      "convivencia",
+      "convivir"
+     ],
+     "purple": [
+      "Viver juntos",
+      "vida em comum"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pareja de hecho",
+       "pareja"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "união de facto"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Mi pareja",
+       "pareja"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "companheiro"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "su pareja",
+       "pareja"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "companheiro"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "viviendo juntos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vivem juntos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cónyuges"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cônjuges"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el cónyuge"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "cônjuge"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la convivencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vida em comum"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mi compañero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "o meu companheiro"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mi pareja",
+      "pareja"
+     ],
+     "purple": [
+      "O meu companheiro",
+      "a minha companheira"
+     ]
+    },
+    {
+     "purple": [
+      "Viver juntos"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "La pareja",
+      "pareja"
+     ]
+    },
+    {
+     "blue": [
+      "Pareja de hecho",
+      "Pareja"
+     ],
+     "purple": [
+      "união oficialmente registada"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c1:500",
+  "level": "C1",
+  "de": "verabschieden",
+  "es": "despedir • aprobar",
+  "type": "DE",
+  "translation": "despedir-se; aprovar; acompanhar na partida",
+  "forms": [
+   "despedir",
+   "despidió",
+   "despedirse de",
+   "se despidió de",
+   "me despedí de",
+   "aprobar",
+   "aprobó",
+   "aprueba",
+   "se aprobó",
+   "el proyecto de ley",
+   "la despedida",
+   "despedida",
+   "fiesta de despedida"
+  ],
+  "explanation": [
+   "Ideia principal: despedir a alguien significa acompanhar alguém na partida (na estação, no aeroporto), dizer adeus a quem parte. Despedir-se de alguém — despedirse de. O e passa a i: despido, despidió.",
+   "O verbo aprobar significa aprovar (uma lei, um orçamento, uma decisão): El Parlamento aprobó la ley. A vogal o passa a ue: aprueba. Projeto de lei — el proyecto de ley.",
+   "O verbo despedir também significa despedir alguém do emprego. Despedida — la despedida; festa de despedida — la fiesta de despedida."
+  ],
+  "examples": [
+   {
+    "es": "Toda la familia lo despidió en la estación.",
+    "lv": "Toda a família se despediu dele na estação."
+   },
+   {
+    "es": "El Congreso aprobó la nueva ley de educación.",
+    "lv": "O Congresso aprovou a nova lei da educação."
+   },
+   {
+    "es": "El presupuesto se aprobó por mayoría.",
+    "lv": "O orçamento foi aprovado por maioria."
+   },
+   {
+    "es": "Le hicimos una fiesta de despedida.",
+    "lv": "Fizemos-lhe uma festa de despedida."
+   },
+   {
+    "es": "Se despidió de todos con un abrazo.",
+    "lv": "Despediu-se de todos com um abraço."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "despedirse de",
+    "meaning": "despedir-se de",
+    "example": "Me despedí de mis compañeros. – Despedi-me dos meus colegas."
+   },
+   {
+    "word": "el proyecto de ley",
+    "meaning": "projeto de lei",
+    "example": "Presentaron un proyecto de ley. – Apresentaram um projeto de lei."
+   },
+   {
+    "word": "la despedida",
+    "meaning": "despedida",
+    "example": "Fue una despedida muy triste. – Foi uma despedida muito triste."
+   }
+  ],
+  "tip": [
+   "Aprovar uma lei — aprobar una ley.",
+   "Acompanhar alguém na partida da estação — despedir a alguien en la estación."
+  ],
+  "important": [
+   "Despedir: despido, despidió (e → i).",
+   "Formas do verbo aprobar: apruebo, aprueba (o → ue)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "despedirse de",
+      "despidió",
+      "despedir"
+     ],
+     "purple": [
+      "acompanhar alguém na partida",
+      "Despedir-se de alguém"
+     ]
+    },
+    {
+     "blue": [
+      "el proyecto de ley",
+      "proyecto de ley",
+      "aprobar",
+      "aprueba",
+      "aprobó"
+     ],
+     "purple": [
+      "aprovar",
+      "Projeto de lei"
+     ]
+    },
+    {
+     "blue": [
+      "fiesta de despedida",
+      "la despedida"
+     ],
+     "purple": [
+      "despedir alguém do emprego",
+      "Despedida",
+      "festa de despedida"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "despidió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "se despediu dele"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aprobó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aprovou"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se aprobó",
+       "aprobó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "foi aprovado"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fiesta de despedida",
+       "despedida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "festa de despedida"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se despidió de",
+       "despidió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Despediu-se de"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "despedirse de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "despedir-se de"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el proyecto de ley"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "projeto de lei"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la despedida"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "despedida"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "aprobar"
+     ],
+     "purple": [
+      "Aprovar uma lei"
+     ]
+    },
+    {
+     "blue": [
+      "despedir"
+     ],
+     "purple": [
+      "Acompanhar alguém na partida da estação"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "despidió",
+      "Despedir"
+     ]
+    },
+    {
+     "blue": [
+      "aprueba"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c1:517",
+  "level": "C1",
+  "de": "verklagen",
+  "es": "demandar",
+  "type": "FALSE",
+  "translation": "processar; pôr em tribunal",
+  "forms": [
+   "demandar",
+   "demandó",
+   "demandaron",
+   "la demanda",
+   "demanda",
+   "el demandante",
+   "el demandado",
+   "denunciar",
+   "exigir",
+   "exigimos",
+   "llevar a juicio"
+  ],
+  "explanation": [
+   "Ideia principal: demandar significa processar alguém, pôr alguém em tribunal: Lo demandó por daños y perjuicios. Ação judicial — la demanda; autor — el demandante; réu — el demandado.",
+   "Atenção: no dia a dia, «exigir» em espanhol exprime-se com os verbos exigir ou pedir, não demandar. Em economia, la demanda significa procura: la oferta y la demanda.",
+   "Denunciar à polícia (um crime) — denunciar, poner una denuncia. Levar um caso a tribunal — llevar a juicio."
+  ],
+  "examples": [
+   {
+    "es": "La demandó por no pagar el alquiler.",
+    "lv": "Pôs-na em tribunal por não pagar a renda."
+   },
+   {
+    "es": "Los vecinos demandaron a la empresa por el ruido.",
+    "lv": "Os vizinhos puseram a empresa em tribunal por causa do ruído."
+   },
+   {
+    "es": "El juez rechazó la demanda.",
+    "lv": "O juiz rejeitou a ação."
+   },
+   {
+    "es": "Ha aumentado la demanda de pisos de alquiler.",
+    "lv": "A procura de apartamentos para arrendar aumentou."
+   },
+   {
+    "es": "Fue a la comisaría a denunciar el robo.",
+    "lv": "Foi à esquadra denunciar o roubo."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la demanda",
+    "meaning": "procura; ação judicial",
+    "example": "La oferta y la demanda. – A oferta e a procura."
+   },
+   {
+    "word": "denunciar",
+    "meaning": "denunciar à polícia",
+    "example": "Denunció a su vecino. – Denunciou o vizinho à polícia."
+   },
+   {
+    "word": "exigir",
+    "meaning": "exigir",
+    "example": "Exigimos una respuesta clara. – Exigimos uma resposta clara."
+   }
+  ],
+  "tip": [
+   "Pôr alguém em tribunal — demandar.",
+   "Exigir — exigir (não demandar)."
+  ],
+  "important": [
+   "O verbo demandar não significa «exigir» no dia a dia.",
+   "Denunciar à polícia — denunciar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el demandante",
+      "el demandado",
+      "demandante",
+      "la demanda",
+      "demandado",
+      "demandar",
+      "demanda",
+      "demandó"
+     ],
+     "purple": [
+      "processar alguém",
+      "pôr alguém em tribunal",
+      "Ação judicial",
+      "autor",
+      "réu"
+     ]
+    },
+    {
+     "blue": [
+      "la demanda",
+      "demandar",
+      "demanda"
+     ],
+     "purple": [
+      "procura"
+     ]
+    },
+    {
+     "blue": [
+      "llevar a juicio",
+      "denunciar"
+     ],
+     "purple": [
+      "Denunciar à polícia",
+      "Levar um caso a tribunal"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "demandó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pôs-na em tribunal"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "demandaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "puseram a empresa em tribunal"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la demanda",
+       "demanda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ação"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la demanda",
+       "demanda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "procura"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "denunciar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "denunciar"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la demanda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "procura",
+       "ação judicial"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "denunciar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "denunciar à polícia"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "exigir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "exigir"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "demandar"
+     ],
+     "purple": [
+      "Pôr alguém em tribunal"
+     ]
+    },
+    {
+     "blue": [
+      "demandar",
+      "exigir"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "denunciar"
+     ],
+     "purple": [
+      "Denunciar à polícia"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c1:558",
+  "level": "C1",
+  "de": "Zuschlag",
+  "es": "el suplemento • el recargo",
+  "type": "DE",
+  "translation": "suplemento; sobretaxa",
+  "forms": [
+   "el suplemento",
+   "suplemento",
+   "el recargo",
+   "recargo",
+   "adjudicar",
+   "adjudicaron",
+   "adjudicado",
+   "¡Adjudicado!",
+   "la tarifa"
+  ],
+  "explanation": [
+   "Ideia principal: el suplemento significa «suplemento» (por um serviço adicional): suplemento por habitación individual. Também designa um suplemento de jornal.",
+   "El recargo significa sobretaxa, encargo adicional (muitas vezes uma penalização por atraso): un recargo por pago tardío.",
+   "Num leilão, «Vendido!» — ¡Adjudicado! Atribuir um contrato num concurso — adjudicar. Tarifa, tabela de preços — la tarifa."
+  ],
+  "examples": [
+   {
+    "es": "Hay un suplemento de veinte euros por la habitación individual.",
+    "lv": "Há um suplemento de vinte euros pelo quarto individual."
+   },
+   {
+    "es": "Los domingos el periódico trae un suplemento cultural.",
+    "lv": "Aos domingos, o jornal traz um suplemento cultural."
+   },
+   {
+    "es": "Si pagas tarde, te cobran un recargo.",
+    "lv": "Se pagares com atraso, cobram-te uma sobretaxa."
+   },
+   {
+    "es": "Adjudicaron la obra a una empresa local.",
+    "lv": "Adjudicaram a obra a uma empresa local."
+   },
+   {
+    "es": "El cuadro fue adjudicado por un millón de euros.",
+    "lv": "O quadro foi adjudicado por um milhão de euros."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el recargo",
+    "meaning": "sobretaxa",
+    "example": "Pagué la multa con recargo. – Paguei a multa com sobretaxa."
+   },
+   {
+    "word": "adjudicar",
+    "meaning": "adjudicar (um contrato)",
+    "example": "Le adjudicaron el contrato. – Adjudicaram-lhe o contrato."
+   },
+   {
+    "word": "la tarifa",
+    "meaning": "tarifa; preço",
+    "example": "La tarifa incluye el desayuno. – A tarifa inclui o pequeno-almoço."
+   }
+  ],
+  "tip": [
+   "Suplemento pelo quarto individual — suplemento por habitación individual.",
+   "Vendido! (num leilão) — ¡Adjudicado!"
+  ],
+  "important": [
+   "El suplemento, el recargo são masculinos.",
+   "Recargo aplica-se muitas vezes a penalizações ou atrasos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el suplemento",
+      "suplemento por"
+     ],
+     "purple": [
+      "serviço adicional",
+      "suplemento de jornal"
+     ]
+    },
+    {
+     "blue": [
+      "El recargo",
+      "recargo"
+     ],
+     "purple": [
+      "sobretaxa",
+      "encargo adicional"
+     ]
+    },
+    {
+     "blue": [
+      "¡Adjudicado!",
+      "Adjudicado",
+      "adjudicar",
+      "la tarifa",
+      "tarifa"
+     ],
+     "purple": [
+      "Vendido",
+      "Atribuir um contrato",
+      "Tarifa",
+      "tabela de preços"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "suplemento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "suplemento"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suplemento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "suplemento"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "recargo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sobretaxa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Adjudicaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Adjudicaram"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "adjudicado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "adjudicado"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el recargo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sobretaxa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "adjudicar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "adjudicar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la tarifa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tarifa",
+       "preço"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "suplemento"
+     ],
+     "purple": [
+      "Suplemento pelo quarto individual"
+     ]
+    },
+    {
+     "blue": [
+      "¡Adjudicado!",
+      "Adjudicado"
+     ],
+     "purple": [
+      "Vendido"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "El suplemento",
+      "el recargo",
+      "suplemento",
+      "recargo"
+     ]
+    },
+    {
+     "blue": [
+      "Recargo"
+     ],
+     "purple": [
+      "penalizações"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c1:559",
+  "level": "C1",
+  "de": "beziehen auf",
+  "es": "relacionar con • referirse a",
+  "type": "DE",
+  "translation": "relacionar; referir-se a",
+  "forms": [
+   "relacionar con",
+   "relacionar",
+   "estar relacionado con",
+   "relacionados con",
+   "relacionado",
+   "referirse a",
+   "me refiero a",
+   "te refieres",
+   "en relación con",
+   "aplicarse a",
+   "se aplica a"
+  ],
+  "explanation": [
+   "Ideia principal: relacionar con significa relacionar, associar algo a outra coisa: No relaciones las dos cosas. Estar relacionado com — estar relacionado con.",
+   "Referirse a significa referir-se a algo, querer dizer (ao falar): ¿A qué te refieres? O e passa a ie: me refiero. Em linguagem formal, «em relação a» — en relación con.",
+   "Aplicar-se a (lei, regra) — aplicarse a: La norma se aplica a todos."
+  ],
+  "examples": [
+   {
+    "es": "La policía relaciona el robo con una banda conocida.",
+    "lv": "A polícia relaciona o roubo com um bando conhecido."
+   },
+   {
+    "es": "Sus problemas de salud están relacionados con el estrés.",
+    "lv": "Os seus problemas de saúde estão relacionados com o stresse."
+   },
+   {
+    "es": "Me refiero a lo que pasó ayer.",
+    "lv": "Refiro-me ao que aconteceu ontem."
+   },
+   {
+    "es": "En relación con su pregunta, le enviamos la información.",
+    "lv": "Em relação à sua pergunta, enviamos-lhe a informação."
+   },
+   {
+    "es": "La nueva norma se aplica a todos los trabajadores.",
+    "lv": "A nova regra aplica-se a todos os trabalhadores."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "estar relacionado con",
+    "meaning": "estar relacionado com",
+    "example": "Todo está relacionado. – Tudo está relacionado."
+   },
+   {
+    "word": "aplicarse a",
+    "meaning": "aplicar-se a",
+    "example": "No se aplica a menores. – Não se aplica a menores."
+   },
+   {
+    "word": "en relación con",
+    "meaning": "em relação a",
+    "example": "Hay novedades en relación con el caso. – Há novidades em relação ao caso."
+   }
+  ],
+  "tip": [
+   "A que te referes? — ¿A qué te refieres?",
+   "Relacionado com — relacionado con."
+  ],
+  "important": [
+   "Relacionar con exige a preposição con; referirse a, a preposição a.",
+   "Formas de referirse: me refiero (e → ie)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "estar relacionado con",
+      "relacionar con",
+      "relacionado con"
+     ],
+     "purple": [
+      "associar algo a outra coisa",
+      "Estar relacionado com"
+     ]
+    },
+    {
+     "blue": [
+      "en relación con",
+      "te refieres",
+      "Referirse a"
+     ],
+     "purple": [
+      "referir-se a algo",
+      "querer dizer",
+      "em relação a"
+     ]
+    },
+    {
+     "blue": [
+      "aplicarse a",
+      "se aplica a"
+     ],
+     "purple": [
+      "Aplicar-se a"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "relaciona"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "relaciona"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "relacionados con"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "estão relacionados com"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Me refiero a"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Refiro-me"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "En relación con"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Em relação à"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se aplica a"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aplica-se"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "estar relacionado con"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "estar relacionado com"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aplicarse a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aplicar-se a"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "en relación con"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "em relação a"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "te refieres"
+     ],
+     "purple": [
+      "A que te referes"
+     ]
+    },
+    {
+     "blue": [
+      "relacionado"
+     ],
+     "purple": [
+      "Relacionado com"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Relacionar con",
+      "referirse a",
+      "Relacionar"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "c1:560",
+  "level": "C1",
+  "de": "beabsichtigen",
+  "es": "proponerse",
+  "type": "DE",
+  "translation": "tencionar; planear; propor-se",
+  "forms": [
+   "proponerse",
+   "me he propuesto",
+   "se propuso",
+   "me propongo",
+   "proponer",
+   "propongo",
+   "la intención",
+   "intención",
+   "tengo la intención de",
+   "piensas",
+   "a propósito",
+   "adrede",
+   "sin querer"
+  ],
+  "explanation": [
+   "Ideia principal: proponerse + infinitivo significa decidir, propor-se, estabelecer um objetivo pessoal: Me he propuesto dejar de fumar. Conjuga-se como o verbo poner: me propongo, se propuso.",
+   "Sem o pronome se, proponer significa propor: Propongo ir al cine. Intenção — la intención: tengo la intención de… No dia a dia, «planear» — pensar + infinitivo: ¿Qué piensas hacer?",
+   "De propósito — a propósito, adrede; sem querer — sin querer."
+  ],
+  "examples": [
+   {
+    "es": "Este año me he propuesto aprender a nadar.",
+    "lv": "Este ano propus-me aprender a nadar."
+   },
+   {
+    "es": "Se propuso terminar la carrera antes de los veinticinco.",
+    "lv": "Propôs-se terminar o curso antes dos vinte e cinco anos."
+   },
+   {
+    "es": "Tengo la intención de cambiar de trabajo.",
+    "lv": "Tenho a intenção de mudar de emprego."
+   },
+   {
+    "es": "¿Qué piensas hacer este verano?",
+    "lv": "O que pensas fazer este verão?"
+   },
+   {
+    "es": "Perdona, no lo hice a propósito.",
+    "lv": "Desculpa, não o fiz de propósito."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la intención",
+    "meaning": "intenção",
+    "example": "No era mi intención. – Não era a minha intenção."
+   },
+   {
+    "word": "a propósito",
+    "meaning": "de propósito",
+    "example": "Me pisó a propósito. – Pisou-me de propósito."
+   },
+   {
+    "word": "sin querer",
+    "meaning": "sem querer",
+    "example": "Lo rompí sin querer. – Parti-o sem querer."
+   }
+  ],
+  "tip": [
+   "Propus-me… — Me he propuesto…",
+   "Sem querer — sin querer."
+  ],
+  "important": [
+   "Proponerse conjuga-se como o verbo poner: se propuso.",
+   "Com o pronome se, assume-se um objetivo pessoal; sem ele, faz-se uma proposta."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Me he propuesto",
+      "me propongo",
+      "proponerse",
+      "se propuso",
+      "propongo"
+     ],
+     "purple": [
+      "decidir",
+      "propor-se",
+      "estabelecer um objetivo pessoal"
+     ]
+    },
+    {
+     "blue": [
+      "tengo la intención de",
+      "la intención",
+      "intención",
+      "Propongo",
+      "proponer",
+      "piensas"
+     ],
+     "purple": [
+      "propor",
+      "Intenção",
+      "planear"
+     ]
+    },
+    {
+     "blue": [
+      "a propósito",
+      "sin querer",
+      "adrede"
+     ],
+     "purple": [
+      "De propósito",
+      "sem querer"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "me he propuesto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "propus-me"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se propuso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Propôs-se"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Tengo la intención de",
+       "la intención",
+       "intención"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tenho a intenção de"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "piensas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pensas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "a propósito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "de propósito"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la intención"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "intenção"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "a propósito"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "de propósito"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sin querer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sem querer"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Me he propuesto"
+     ],
+     "purple": [
+      "Propus-me"
+     ]
+    },
+    {
+     "blue": [
+      "sin querer"
+     ],
+     "purple": [
+      "Sem querer"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Proponerse",
+      "se propuso"
+     ]
+    },
+    {
+     "purple": [
+      "assume-se um objetivo pessoal",
+      "faz-se uma proposta"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c1:561",
+  "level": "C1",
+  "de": "unterstellen",
+  "es": "achacar • atribuir sin fundamento",
+  "type": "DE",
+  "translation": "imputar; atribuir sem fundamento",
+  "forms": [
+   "achacar",
+   "achacaron",
+   "achacan",
+   "achaqué",
+   "atribuir",
+   "atribuyeron",
+   "atribuyen",
+   "atribuye",
+   "sin fundamento",
+   "echar la culpa a",
+   "echa la culpa",
+   "eches la culpa",
+   "depender de",
+   "depende directamente"
+  ],
+  "explanation": [
+   "Ideia principal: achacar significa imputar, atribuir culpa (muitas vezes sem fundamento): Le achacaron el error a él. Na escrita, o c passa a qu antes da vogal e: achaqué.",
+   "O verbo atribuir significa «atribuir» (em sentido geral; o i passa a y: atribuye). Sem fundamento — sin fundamento: Le atribuyeron sin fundamento palabras que no dijo.",
+   "Culpar — echar la culpa a. Estar subordinado a alguém — depender de: Depende directamente del director."
+  ],
+  "examples": [
+   {
+    "es": "Le achacaron a él la culpa del accidente.",
+    "lv": "Foi a ele que imputaram a culpa do acidente."
+   },
+   {
+    "es": "Achacan la crisis a la mala gestión.",
+    "lv": "Atribuem a crise à má gestão."
+   },
+   {
+    "es": "Le atribuyeron frases que nunca dijo.",
+    "lv": "Atribuíram-lhe frases que nunca disse."
+   },
+   {
+    "es": "Siempre me echa la culpa de todo.",
+    "lv": "Culpa-me sempre de tudo."
+   },
+   {
+    "es": "El departamento depende directamente del director.",
+    "lv": "O departamento depende diretamente do diretor."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "atribuir",
+    "meaning": "atribuir",
+    "example": "Atribuyen el cuadro a Goya. – Atribuem o quadro a Goya."
+   },
+   {
+    "word": "echar la culpa a",
+    "meaning": "culpar",
+    "example": "No me eches la culpa. – Não me culpes."
+   },
+   {
+    "word": "depender de",
+    "meaning": "depender de",
+    "example": "Este servicio depende del ministerio. – Este serviço depende do ministério."
+   }
+  ],
+  "tip": [
+   "Atribuir culpa — achacar / echar la culpa.",
+   "Sem fundamento — sin fundamento."
+  ],
+  "important": [
+   "Em achacar algo a alguien, usa-se a preposição a para a pessoa.",
+   "Atribuir: atribuye, atribuyó (i → y)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "achacaron",
+      "achaqué",
+      "achacar"
+     ],
+     "purple": [
+      "imputar",
+      "atribuir culpa"
+     ]
+    },
+    {
+     "blue": [
+      "sin fundamento",
+      "atribuyeron",
+      "atribuye"
+     ],
+     "purple": [
+      "Sem fundamento"
+     ]
+    },
+    {
+     "blue": [
+      "Depende directamente",
+      "echar la culpa a",
+      "depender de"
+     ],
+     "purple": [
+      "Culpar",
+      "Estar subordinado a alguém"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "achacaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "imputaram a culpa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Achacan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Atribuem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atribuyeron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Atribuíram-lhe"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "echa la culpa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Culpa-me"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "depende directamente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "depende diretamente"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "atribuir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "atribuir"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "echar la culpa a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "culpar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "depender de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "depender de"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "achacar"
+     ],
+     "purple": [
+      "Atribuir culpa"
+     ]
+    },
+    {
+     "blue": [
+      "sin fundamento"
+     ],
+     "purple": [
+      "Sem fundamento"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "achacar"
+     ]
+    },
+    {
+     "blue": [
+      "atribuye",
+      "Atribuir"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "c1:562",
+  "level": "C1",
+  "de": "voraussetzen",
+  "es": "dar por supuesto",
+  "type": "DE",
+  "translation": "pressupor; partir do princípio",
+  "forms": [
+   "dar por supuesto",
+   "di por supuesto",
+   "por supuesto",
+   "dar por sentado",
+   "des por sentado",
+   "di por sentado",
+   "suponer",
+   "supongo",
+   "el requisito",
+   "requisito",
+   "requisitos",
+   "requerir",
+   "requiere"
+  ],
+  "explanation": [
+   "Ideia principal: dar por supuesto significa pressupor, dar por adquirido: Di por supuesto que lo sabías. Depois da conjunção que, emprega-se indicativo.",
+   "Dar por sentado tem o mesmo significado. Supor, pensar — suponer (conjuga-se como o verbo poner: supongo). Claro — por supuesto.",
+   "Requisito, condição — el requisito. Exigir (como condição) — requerir (o e passa a ie: requiere)."
+  ],
+  "examples": [
+   {
+    "es": "Di por supuesto que vendrías a la cena.",
+    "lv": "Pressupus que virias ao jantar."
+   },
+   {
+    "es": "No des por sentado que todo el mundo lo sabe.",
+    "lv": "Não dês por adquirido que toda a gente o sabe."
+   },
+   {
+    "es": "Supongo que tienes razón.",
+    "lv": "Suponho que tens razão."
+   },
+   {
+    "es": "Saber inglés es un requisito para el puesto.",
+    "lv": "Saber inglês é um requisito para o cargo."
+   },
+   {
+    "es": "Este trabajo requiere mucha paciencia.",
+    "lv": "Este trabalho requer muita paciência."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dar por sentado",
+    "meaning": "dar por adquirido",
+    "example": "Lo di por sentado. – Dei-o por adquirido."
+   },
+   {
+    "word": "el requisito",
+    "meaning": "requisito; condição",
+    "example": "Cumple todos los requisitos. – Cumpre todos os requisitos."
+   },
+   {
+    "word": "requerir",
+    "meaning": "requerer; exigir",
+    "example": "Esto requiere atención. – Isto requer atenção."
+   }
+  ],
+  "tip": [
+   "Pressupus — Di por supuesto.",
+   "Requisito — un requisito."
+  ],
+  "important": [
+   "Dar por supuesto que + indicativo.",
+   "Por supuesto (claro) — as mesmas palavras com um significado diferente."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "dar por supuesto",
+      "Di por supuesto",
+      "por supuesto"
+     ],
+     "purple": [
+      "pressupor",
+      "dar por adquirido"
+     ]
+    },
+    {
+     "blue": [
+      "por supuesto",
+      "supongo",
+      "suponer"
+     ],
+     "purple": [
+      "Supor",
+      "pensar",
+      "Claro"
+     ]
+    },
+    {
+     "blue": [
+      "el requisito",
+      "requisito",
+      "requerir",
+      "requiere"
+     ],
+     "purple": [
+      "Requisito",
+      "condição",
+      "Exigir"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Di por supuesto",
+       "por supuesto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pressupus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "des por sentado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dês por adquirido"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Supongo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Suponho"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "requisito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "requisito"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "requiere"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "requer"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dar por sentado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dar por adquirido"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el requisito"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "requisito",
+       "condição"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "requerir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "requerer",
+       "exigir"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Di por supuesto",
+      "por supuesto"
+     ],
+     "purple": [
+      "Pressupus"
+     ]
+    },
+    {
+     "blue": [
+      "requisito"
+     ],
+     "purple": [
+      "Requisito"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Dar por supuesto",
+      "por supuesto"
+     ]
+    },
+    {
+     "blue": [
+      "Por supuesto"
+     ],
+     "purple": [
+      "claro"
+     ]
+    }
+   ]
+  }
+ }
+]

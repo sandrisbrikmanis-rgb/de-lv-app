@@ -1,0 +1,8108 @@
+[
+ {
+  "id": "a1:542",
+  "level": "A1",
+  "de": "sein",
+  "es": "ser • estar",
+  "type": "PAIR",
+  "translation": "vara",
+  "forms": [
+   "ser",
+   "estar",
+   "soy",
+   "eres",
+   "es",
+   "somos",
+   "son",
+   "estoy",
+   "estás",
+   "está",
+   "estamos",
+   "están"
+  ],
+  "explanation": [
+   "Grundidé: svenskans ”vara” motsvaras på spanska av två verb. Ser — vad något är: identitet, ursprung, yrke, egenskap (Soy Ana, Soy de Riga, Es médico). Estar — var något befinner sig och i vilket tillstånd det är (Estoy en casa, Estoy cansado).",
+   "Båda är oregelbundna. Ser: soy, eres, es, somos, sois, son; fui; era. Estar: estoy, estás, está, estamos, estáis, están; estuve.",
+   "Hos vissa adjektiv ändras betydelsen: ser listo (smart) — estar listo (redo), ser aburrido (tråkig) — estar aburrido (uttråkad)."
+  ],
+  "examples": [
+   {
+    "es": "Soy profesora.",
+    "lv": "Jag är lärare."
+   },
+   {
+    "es": "Estoy en la oficina.",
+    "lv": "Jag är på kontoret."
+   },
+   {
+    "es": "Madrid es muy bonita.",
+    "lv": "Madrid är mycket vackert."
+   },
+   {
+    "es": "Hoy estoy muy contento.",
+    "lv": "I dag är jag mycket glad."
+   },
+   {
+    "es": "La fiesta es en mi casa.",
+    "lv": "Festen är hemma hos mig."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "hay",
+    "meaning": "finnas (existera)",
+    "example": "Hay un bar aquí. – Det finns en bar här."
+   },
+   {
+    "word": "tener",
+    "meaning": "ha (någon har)",
+    "example": "Tengo un hermano. – Jag har en bror."
+   },
+   {
+    "word": "estar + -ando",
+    "meaning": "pågår just nu",
+    "example": "Estoy comiendo. – Jag håller på att äta."
+   }
+  ],
+  "tip": [
+   "Vad? Hurdan till sitt väsen? — ser. Var? Hur mår du? — estar.",
+   "Evenemang (fest, konsert) som ”äger rum” — ser: El concierto es en el parque."
+  ],
+  "important": [
+   "Läge — estar: Riga está en Letonia, inte Riga es en Letonia.",
+   "Säg inte Soy cansado; rätt: Estoy cansado."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Estoy",
+      "Estar",
+      "Soy",
+      "Ser",
+      "Es"
+     ],
+     "purple": [
+      "vara"
+     ]
+    },
+    {
+     "blue": [
+      "estamos",
+      "están",
+      "estoy",
+      "estás",
+      "Estar",
+      "somos",
+      "está",
+      "eres",
+      "soy",
+      "son",
+      "Ser",
+      "es"
+     ]
+    },
+    {
+     "blue": [
+      "estar",
+      "ser"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Soy"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "är lärare"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Estoy"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "är på kontoret"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "es"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "är mycket vackert"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estoy"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "är jag mycket glad"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "es"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "är hemma hos mig"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "hay"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "finnas"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tener"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ha"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estar + -ando"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pågår just nu"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "estar",
+      "ser"
+     ]
+    },
+    {
+     "blue": [
+      "ser",
+      "es"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "estar",
+      "está",
+      "es"
+     ]
+    },
+    {
+     "blue": [
+      "Estoy",
+      "Soy"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:544",
+  "level": "A1",
+  "de": "Seite",
+  "es": "la página • el lado",
+  "type": "DE",
+  "translation": "sida",
+  "forms": [
+   "página",
+   "lado",
+   "al lado de"
+  ],
+  "explanation": [
+   "Grundidé: svenskans ”sida” motsvaras på spanska av två ord: la página (sida i en bok, på internet) och el lado (sida, håll): el lado izquierdo (vänster sida).",
+   "Al lado de betyder ”bredvid”: al lado del banco. Por un lado … por otro lado — å ena sidan … å andra sidan.",
+   "En webbsida heter la página web."
+  ],
+  "examples": [
+   {
+    "es": "Abrid el libro en la página diez.",
+    "lv": "Öppna boken på sidan tio."
+   },
+   {
+    "es": "Vivo al lado del parque.",
+    "lv": "Jag bor bredvid parken."
+   },
+   {
+    "es": "Siéntate a mi lado.",
+    "lv": "Sätt dig bredvid mig."
+   },
+   {
+    "es": "El baño está al otro lado.",
+    "lv": "Toaletten är på andra sidan."
+   },
+   {
+    "es": "Mira la página web del hotel.",
+    "lv": "Titta på hotellets webbsida."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la hoja",
+    "meaning": "blad (papper); löv",
+    "example": "Dame una hoja. – Ge mig ett papper."
+   },
+   {
+    "word": "la parte",
+    "meaning": "del",
+    "example": "Es la mejor parte. – Det är den bästa delen."
+   },
+   {
+    "word": "el sitio",
+    "meaning": "plats; webbplats",
+    "example": "Es un sitio bonito. – Det är en vacker plats."
+   }
+  ],
+  "tip": [
+   "I en bok — página; riktning eller sida — lado.",
+   "Bredvid — al lado de."
+  ],
+  "important": [
+   "Ordet página skrivs med accenttecken över á.",
+   "Själva bladet (papperet) är la hoja, men den numrerade sidan är la página."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la página",
+      "el lado",
+      "página",
+      "lado"
+     ],
+     "purple": [
+      "sida"
+     ]
+    },
+    {
+     "blue": [
+      "Al lado de",
+      "lado"
+     ],
+     "purple": [
+      "sidan"
+     ]
+    },
+    {
+     "blue": [
+      "la página",
+      "página"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "la página",
+       "página"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sidan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bredvid"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bredvid"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "andra sidan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la página",
+       "página"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "webbsida"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la hoja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "blad",
+       "löv"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la parte"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "del"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el sitio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "plats",
+       "webbplats"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "página",
+      "lado"
+     ],
+     "purple": [
+      "sida"
+     ]
+    },
+    {
+     "blue": [
+      "al lado de",
+      "lado"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "página"
+     ]
+    },
+    {
+     "blue": [
+      "la página",
+      "la hoja",
+      "página",
+      "hoja"
+     ],
+     "purple": [
+      "sidan",
+      "bladet"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:549",
+  "level": "A1",
+  "de": "sie",
+  "es": "ella • ellos",
+  "type": "DE",
+  "translation": "hon; de",
+  "forms": [
+   "ella",
+   "ellas",
+   "ellos",
+   "la",
+   "las",
+   "los"
+  ],
+  "explanation": [
+   "Grundidé: ella betyder ”hon”, ellos — ”de” (män eller en blandad grupp), ellas — ”de” (bara kvinnor).",
+   "Liksom andra subjektspronomen utelämnas de ofta på spanska (på svenska måste subjektet stå med): Vive en Roma (hon bor i Rom). Efter preposition står de kvar: con ella, para ellos.",
+   "Som objekt: la (henne), los, las (dem): La veo, Los conozco."
+  ],
+  "examples": [
+   {
+    "es": "Ella es mi amiga Marta.",
+    "lv": "Hon är min väninna Marta."
+   },
+   {
+    "es": "Ellos viven en Sevilla.",
+    "lv": "De bor i Sevilla."
+   },
+   {
+    "es": "Ellas son mis hermanas.",
+    "lv": "De är mina systrar."
+   },
+   {
+    "es": "Voy al cine con ella.",
+    "lv": "Jag går på bio med henne."
+   },
+   {
+    "es": "No los conozco.",
+    "lv": "Jag känner dem inte."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "él",
+    "meaning": "han",
+    "example": "Él es médico. – Han är läkare."
+   },
+   {
+    "word": "ustedes",
+    "meaning": "ni (artigt till flera)",
+    "example": "Ustedes son muy amables. – Ni är mycket vänliga."
+   },
+   {
+    "word": "les",
+    "meaning": "(till) dem (indirekt objekt)",
+    "example": "Les escribo un mensaje. – Jag skriver ett meddelande till dem."
+   }
+  ],
+  "tip": [
+   "Om det finns en enda man i gruppen — ellos.",
+   "Efter preposition: para ella, con ellos."
+  ],
+  "important": [
+   "Om saker säger man på spanska oftast inte ella/ellos — pronomenet utelämnas: ¿La mesa? Es nueva.",
+   "Blanda inte ihop ellos (de) med ello (det)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ellos",
+      "ellas",
+      "ella"
+     ],
+     "purple": [
+      "hon"
+     ]
+    },
+    {
+     "blue": [
+      "ellos",
+      "ella"
+     ],
+     "purple": [
+      "hon"
+     ]
+    },
+    {
+     "blue": [
+      "las",
+      "los",
+      "Los",
+      "la",
+      "La"
+     ],
+     "purple": [
+      "dem"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Ella"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Hon"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Ellos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "De"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Ellas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "De"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ella"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "henne"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "los"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dem"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "él"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "han"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ustedes"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ni"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "les"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dem"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ellos"
+     ]
+    },
+    {
+     "blue": [
+      "ellos",
+      "ella"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ellos",
+      "ella",
+      "La"
+     ]
+    },
+    {
+     "blue": [
+      "ellos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:550",
+  "level": "A1",
+  "de": "Sie",
+  "es": "usted",
+  "type": "FORM",
+  "translation": "ni (artigt)",
+  "forms": [
+   "usted",
+   "ustedes",
+   "le",
+   "su"
+  ],
+  "explanation": [
+   "Grundidé: usted är det artiga ”ni” till en person. Verbet står i tredje person (som för ”han”): ¿Usted habla inglés? Till flera — ustedes: ¿Ustedes son de aquí?",
+   "Possessiv — su (er, ert, era): ¿Es su coche? Objekt — le / lo / la: Le llamo mañana.",
+   "I skrift förkortas det Ud. / Uds. I Spanien går man ofta snabbt över till tú, men usted används ändå oftare än artigt ”ni” på svenska."
+  ],
+  "examples": [
+   {
+    "es": "¿Cómo se llama usted?",
+    "lv": "Vad heter ni?"
+   },
+   {
+    "es": "¿Usted es la señora García?",
+    "lv": "Är ni fru García?"
+   },
+   {
+    "es": "Perdone, ¿tiene usted hora?",
+    "lv": "Ursäkta, vet ni vad klockan är?"
+   },
+   {
+    "es": "Pasen ustedes, por favor.",
+    "lv": "Stig in, är ni snälla."
+   },
+   {
+    "es": "¿Es este su abrigo?",
+    "lv": "Är det här er rock?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "tú",
+    "meaning": "du",
+    "example": "¿Tú cómo te llamas? – Vad heter du?"
+   },
+   {
+    "word": "vosotros",
+    "meaning": "ni (till vänner)",
+    "example": "¿Vosotros venís? – Kommer ni?"
+   },
+   {
+    "word": "su",
+    "meaning": "er; hans",
+    "example": "Su mesa está lista. – Ert bord är klart."
+   }
+  ],
+  "tip": [
+   "usted = verbet som för él: usted tiene, usted es.",
+   "Imperativ med usted: perdone, pase, siéntese."
+  ],
+  "important": [
+   "Säg inte usted tienes; rätt: usted tiene.",
+   "Su kan också betyda ”hans, hennes” — sammanhanget avgör."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ustedes",
+      "Ustedes",
+      "usted",
+      "Usted"
+     ],
+     "purple": [
+      "ni",
+      "han"
+     ]
+    },
+    {
+     "blue": [
+      "su",
+      "le",
+      "Le"
+     ],
+     "purple": [
+      "er"
+     ]
+    },
+    {
+     "blue": [
+      "usted",
+      "tú"
+     ],
+     "purple": [
+      "ni"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "usted"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ni"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Usted"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ni"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "usted"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ni"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ustedes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ni"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "su"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "er"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "tú"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "du"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vosotros"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ni"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "su"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "er",
+       "hans"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "usted"
+     ]
+    },
+    {
+     "blue": [
+      "usted"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "usted"
+     ]
+    },
+    {
+     "blue": [
+      "Su"
+     ],
+     "purple": [
+      "hans"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:558",
+  "level": "A1",
+  "de": "sitzen",
+  "es": "estar sentado",
+  "type": "DE",
+  "translation": "sitta",
+  "forms": [
+   "estar sentado",
+   "sentado",
+   "sentada",
+   "sentados",
+   "sentarse",
+   "siéntate",
+   "me siento"
+  ],
+  "explanation": [
+   "Grundidé: ”sitta” heter på spanska oftast estar sentado (ha satt sig): Estoy sentado en el sofá.",
+   "Sätta sig — sentarse, som böjs med vokalväxlingen e → ie: me siento, te sientas, se sienta; imperativ siéntate, siéntese.",
+   "Obs: me siento betyder både ”jag sätter mig” (sentarse) och ”jag känner mig” (sentirse) — sammanhanget visar betydelsen."
+  ],
+  "examples": [
+   {
+    "es": "Estoy sentada en la terraza.",
+    "lv": "Jag sitter på terrassen."
+   },
+   {
+    "es": "Siéntate aquí, por favor.",
+    "lv": "Sätt dig här, är du snäll."
+   },
+   {
+    "es": "Los niños están sentados en el suelo.",
+    "lv": "Barnen sitter på golvet."
+   },
+   {
+    "es": "Siéntese, el médico viene ahora.",
+    "lv": "Sätt er, läkaren kommer strax."
+   },
+   {
+    "es": "Me siento cerca de la ventana.",
+    "lv": "Jag sätter mig vid fönstret."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sentarse",
+    "meaning": "sätta sig",
+    "example": "Nos sentamos a comer. – Vi sätter oss och äter."
+   },
+   {
+    "word": "estar de pie",
+    "meaning": "stå",
+    "example": "Estoy de pie todo el día. – Jag står hela dagen."
+   },
+   {
+    "word": "la silla",
+    "meaning": "stol",
+    "example": "Coge una silla. – Ta en stol."
+   }
+  ],
+  "tip": [
+   "Tillstånd — estar sentado; rörelse — sentarse.",
+   "Artigt: Siéntese, por favor."
+  ],
+  "important": [
+   "Ordet sentado böjs efter genus och numerus: sentada, sentados.",
+   "Blanda inte ihop me siento bien (jag mår bra) med me siento aquí (jag sätter mig här)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "estar sentado",
+      "sentado"
+     ],
+     "purple": [
+      "sitta"
+     ]
+    },
+    {
+     "blue": [
+      "me siento",
+      "siéntate",
+      "sentarse"
+     ],
+     "purple": [
+      "Sätta sig"
+     ]
+    },
+    {
+     "blue": [
+      "me siento",
+      "sentarse"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sentada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sitter"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Siéntate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sätt dig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sentados"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sitter"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Siéntese"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sätt er"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Me siento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sätter mig"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sentarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sätta sig"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estar de pie"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stå"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la silla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stol"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "estar sentado",
+      "sentarse",
+      "sentado"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "sentados",
+      "sentado",
+      "sentada"
+     ]
+    },
+    {
+     "blue": [
+      "me siento"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:574",
+  "level": "A1",
+  "de": "Sprache",
+  "es": "el idioma",
+  "type": "GENDER",
+  "translation": "språk",
+  "forms": [
+   "idioma",
+   "idiomas",
+   "lengua"
+  ],
+  "explanation": [
+   "Grundidé: el idioma betyder ”språk” (till exempel spanska, svenska). Ordet är maskulinum fast det slutar på -a — precis som el problema, el tema.",
+   "Synonymen la lengua betyder också ”tunga”. Modersmål — la lengua materna.",
+   "Språknamn är maskulinum och skrivs med liten bokstav: el español, el letón, el inglés."
+  ],
+  "examples": [
+   {
+    "es": "¿Cuántos idiomas hablas?",
+    "lv": "Hur många språk talar du?"
+   },
+   {
+    "es": "El español es un idioma bonito.",
+    "lv": "Spanska är ett vackert språk."
+   },
+   {
+    "es": "Mi lengua materna es el letón.",
+    "lv": "Mitt modersmål är lettiska."
+   },
+   {
+    "es": "Estudio idiomas en la universidad.",
+    "lv": "Jag studerar språk på universitetet."
+   },
+   {
+    "es": "Aprender un idioma nuevo es difícil.",
+    "lv": "Det är svårt att lära sig ett nytt språk."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la lengua",
+    "meaning": "tunga; språk (synonym)",
+    "example": "Me he mordido la lengua. – Jag har bitit mig i tungan."
+   },
+   {
+    "word": "la palabra",
+    "meaning": "ord",
+    "example": "No conozco esta palabra. – Jag kan inte det här ordet."
+   },
+   {
+    "word": "el problema",
+    "meaning": "problem (maskulinum trots -ma)",
+    "example": "No hay problema. – Inga problem."
+   }
+  ],
+  "tip": [
+   "el idioma — maskulinum; la lengua — femininum.",
+   "Tala ett språk — hablar + språket utan preposition: hablo inglés."
+  ],
+  "important": [
+   "Säg inte la idioma eller un idioma nueva.",
+   "Språknamn skrivs med liten bokstav: el español, inte el Español."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el problema",
+      "el idioma",
+      "problema",
+      "idioma"
+     ],
+     "purple": [
+      "språk"
+     ]
+    },
+    {
+     "blue": [
+      "la lengua",
+      "lengua"
+     ],
+     "purple": [
+      "tunga"
+     ]
+    },
+    {}
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "idiomas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "språk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "idioma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "språk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lengua"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "modersmål"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "idiomas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "språk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "idioma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "språk"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la lengua"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tunga",
+       "språk"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la palabra"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ord"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el problema"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "problem"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el idioma",
+      "la lengua",
+      "lengua",
+      "idioma"
+     ]
+    },
+    {
+     "purple": [
+      "språk",
+      "språket"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "idioma"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:576",
+  "level": "A1",
+  "de": "stehen",
+  "es": "estar de pie",
+  "type": "DE",
+  "translation": "stå",
+  "forms": [
+   "estar de pie",
+   "de pie",
+   "ponerse de pie",
+   "está",
+   "parado"
+  ],
+  "explanation": [
+   "Grundidé: en människa som står upp — estar de pie: Estoy de pie todo el día. Resa sig upp — ponerse de pie eller levantarse.",
+   "Om saker som ”står” (befinner sig) säger man helt enkelt estar: El coche está en la calle. Stå still, inte röra sig — estar parado.",
+   "Till fots — a pie: Voy a pie."
+  ],
+  "examples": [
+   {
+    "es": "En el autobús voy de pie.",
+    "lv": "På bussen åker jag stående."
+   },
+   {
+    "es": "Trabajo de pie ocho horas.",
+    "lv": "Jag arbetar stående i åtta timmar."
+   },
+   {
+    "es": "Todos se pusieron de pie.",
+    "lv": "Alla reste sig upp."
+   },
+   {
+    "es": "La botella está en la mesa.",
+    "lv": "Flaskan står på bordet."
+   },
+   {
+    "es": "El coche está parado en la puerta.",
+    "lv": "Bilen står vid dörren."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "estar sentado",
+    "meaning": "sitta",
+    "example": "Estoy sentado. – Jag sitter."
+   },
+   {
+    "word": "a pie",
+    "meaning": "till fots",
+    "example": "Vamos a pie. – Vi går till fots."
+   },
+   {
+    "word": "parar",
+    "meaning": "stanna",
+    "example": "El tren para aquí. – Tåget stannar här."
+   }
+  ],
+  "tip": [
+   "Människa — estar de pie; sak — estar.",
+   "Motsats: estar sentado — estar de pie."
+  ],
+  "important": [
+   "Säg inte El libro está de pie, om du bara menar ”befinner sig”; det räcker med está.",
+   "De pie — stående; a pie — till fots (gående)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ponerse de pie",
+      "estar de pie",
+      "de pie"
+     ],
+     "purple": [
+      "står upp"
+     ]
+    },
+    {
+     "blue": [
+      "parado",
+      "está"
+     ],
+     "purple": [
+      "Stå"
+     ]
+    },
+    {
+     "blue": [
+      "a pie"
+     ],
+     "purple": [
+      "Till fots"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "de pie"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stående"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de pie"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stående"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de pie"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "reste sig upp"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "está"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "står"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "parado",
+       "está"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "står"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "estar sentado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sitta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "a pie"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "till fots"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "parar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stanna"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "estar de pie",
+      "de pie"
+     ]
+    },
+    {
+     "blue": [
+      "estar sentado",
+      "estar de pie",
+      "de pie"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "de pie",
+      "está"
+     ]
+    },
+    {
+     "blue": [
+      "De pie",
+      "a pie"
+     ],
+     "purple": [
+      "till fots"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:586",
+  "level": "A1",
+  "de": "Tag",
+  "es": "el día",
+  "type": "GENDER",
+  "translation": "dag",
+  "forms": [
+   "día",
+   "días",
+   "buenos días"
+  ],
+  "explanation": [
+   "Grundidé: el día betyder ”dag”. Ordet är maskulinum fast det slutar på -a: un día bonito, todos los días.",
+   "Hälsning fram till lunch — buenos días (maskulinum, plural).",
+   "Uttryck: al día (om dagen), hoy en día (nuförtiden), el otro día (häromdagen), día libre (ledig dag)."
+  ],
+  "examples": [
+   {
+    "es": "¡Buenos días!",
+    "lv": "God morgon!"
+   },
+   {
+    "es": "Hoy es un día bonito.",
+    "lv": "I dag är det en vacker dag."
+   },
+   {
+    "es": "Corro todos los días.",
+    "lv": "Jag springer varje dag."
+   },
+   {
+    "es": "Bebo dos cafés al día.",
+    "lv": "Jag dricker två koppar kaffe om dagen."
+   },
+   {
+    "es": "El otro día vi a tu hermano.",
+    "lv": "Häromdagen såg jag din bror."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la mano",
+    "meaning": "hand (femininum trots -o)",
+    "example": "Dame la mano. – Ge mig handen."
+   },
+   {
+    "word": "la jornada",
+    "meaning": "arbetsdag",
+    "example": "La jornada es de ocho horas. – Arbetsdagen är åtta timmar."
+   },
+   {
+    "word": "la noche",
+    "meaning": "natt; kväll",
+    "example": "Buenas noches. – God natt."
+   }
+  ],
+  "tip": [
+   "Lär dig: el día, buenos días, todos los días.",
+   "Varje dag — todos los días eller cada día."
+  ],
+  "important": [
+   "Säg inte la día eller buenas días.",
+   "Ordet día skrivs med accenttecken över í."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el día",
+      "días",
+      "día"
+     ],
+     "purple": [
+      "dag"
+     ]
+    },
+    {
+     "blue": [
+      "buenos días",
+      "días"
+     ]
+    },
+    {
+     "blue": [
+      "día"
+     ],
+     "purple": [
+      "dag"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Buenos días",
+       "días"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "God morgon"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "día"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vacker dag"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "días"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "varje dag"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "día"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "om dagen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "día"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Häromdagen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la mano"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hand"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la jornada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "arbetsdag"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la noche"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "natt",
+       "kväll"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "buenos días",
+      "el día",
+      "días",
+      "día"
+     ]
+    },
+    {
+     "blue": [
+      "días",
+      "día"
+     ],
+     "purple": [
+      "dag"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "días",
+      "día"
+     ]
+    },
+    {
+     "blue": [
+      "día"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:592",
+  "level": "A1",
+  "de": "Tee",
+  "es": "el té",
+  "type": "ACCENT",
+  "translation": "te",
+  "forms": [
+   "té",
+   "te",
+   "tés"
+  ],
+  "explanation": [
+   "Grundidé: el té med accenttecken betyder ”te” (drycken). Utan accenttecken är det pronomenet ”dig”: Te quiero.",
+   "Plural: los tés (olika sorters te).",
+   "Te med mjölk — té con leche; örtte — una infusión."
+  ],
+  "examples": [
+   {
+    "es": "¿Quieres un té?",
+    "lv": "Vill du ha en kopp te?"
+   },
+   {
+    "es": "Tomo té verde por la mañana.",
+    "lv": "På morgonen dricker jag grönt te."
+   },
+   {
+    "es": "Te traigo un té con limón.",
+    "lv": "Jag hämtar en kopp te med citron åt dig."
+   },
+   {
+    "es": "Esta tienda vende tés de todo el mundo.",
+    "lv": "Den här affären säljer tesorter från hela världen."
+   },
+   {
+    "es": "Una manzanilla, por favor.",
+    "lv": "En kamomillte, tack."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "te",
+    "meaning": "dig",
+    "example": "Te llamo luego. – Jag ringer dig senare."
+   },
+   {
+    "word": "el café",
+    "meaning": "kaffe",
+    "example": "Un café solo. – En svart kaffe."
+   },
+   {
+    "word": "la infusión",
+    "meaning": "örtte",
+    "example": "Tomo una infusión. – Jag dricker örtte."
+   }
+  ],
+  "tip": [
+   "Drycken — té (med accenttecken); pronomenet — te.",
+   "Dricka te — tomar un té."
+  ],
+  "important": [
+   "Skriv inte un te — drycken behöver accenttecken.",
+   "Kamomillte heter la manzanilla."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el té",
+      "té",
+      "Te"
+     ],
+     "purple": [
+      "te",
+      "dig"
+     ]
+    },
+    {
+     "blue": [
+      "tés"
+     ],
+     "purple": [
+      "te"
+     ]
+    },
+    {
+     "blue": [
+      "infusión",
+      "té"
+     ],
+     "purple": [
+      "Te",
+      "örtte"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "té"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "te"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "té"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "te"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Te",
+       "té"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "te",
+       "dig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tés"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tesorter"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "kamomillte"
+      ]
+     },
+     "es": {
+      "blue": [
+       "manzanilla"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "te"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dig"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el café"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kaffe"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la infusión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "örtte"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "té",
+      "te"
+     ]
+    },
+    {
+     "blue": [
+      "té"
+     ],
+     "purple": [
+      "te"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "te"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:594",
+  "level": "A1",
+  "de": "telefonieren",
+  "es": "hablar por teléfono",
+  "type": "PORPARA",
+  "translation": "prata i telefon; telefonera",
+  "forms": [
+   "hablar por teléfono",
+   "por teléfono",
+   "llamar",
+   "llamo",
+   "llama"
+  ],
+  "explanation": [
+   "Grundidé: prata i telefon — hablar por teléfono. Por anger väg eller medel: por teléfono, por correo, por internet.",
+   "Ringa någon — llamar (a alguien): Te llamo mañana.",
+   "När man svarar i telefon i Spanien säger man ¿Sí? eller ¿Dígame?"
+  ],
+  "examples": [
+   {
+    "es": "Está hablando por teléfono.",
+    "lv": "Han pratar i telefon."
+   },
+   {
+    "es": "Te llamo esta noche.",
+    "lv": "Jag ringer dig i kväll."
+   },
+   {
+    "es": "Hablamos por teléfono cada semana.",
+    "lv": "Vi pratar i telefon varje vecka."
+   },
+   {
+    "es": "Te lo mando por correo.",
+    "lv": "Jag skickar det till dig per e-post."
+   },
+   {
+    "es": "¿Dígame?",
+    "lv": "Hallå? (när man svarar i telefon)"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "llamar",
+    "meaning": "ringa",
+    "example": "Llama a tu madre. – Ring din mamma."
+   },
+   {
+    "word": "el móvil",
+    "meaning": "mobiltelefon",
+    "example": "Tengo el móvil apagado. – Min mobil är avstängd."
+   },
+   {
+    "word": "colgar",
+    "meaning": "lägga på",
+    "example": "No cuelgues. – Lägg inte på."
+   }
+  ],
+  "tip": [
+   "Hur har man kontakt? — por: por teléfono, por WhatsApp.",
+   "Ringa — llamar, utan por."
+  ],
+  "important": [
+   "Säg inte hablar con el teléfono; rätt: por teléfono.",
+   "Ringa någon — llamar a alguien (med a)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hablar por teléfono",
+      "por teléfono"
+     ],
+     "purple": [
+      "prata i telefon"
+     ]
+    },
+    {
+     "blue": [
+      "llamar",
+      "llamo"
+     ],
+     "purple": [
+      "Ringa"
+     ]
+    },
+    {}
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "por teléfono"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pratar i telefon"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llamo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ringer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "por teléfono"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pratar i telefon"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "por correo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "per e-post"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Dígame"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Hallå"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "llamar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ringa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el móvil"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mobiltelefon"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "colgar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lägga på"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "por teléfono"
+     ]
+    },
+    {
+     "blue": [
+      "llamar"
+     ],
+     "purple": [
+      "Ringa"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "por teléfono"
+     ]
+    },
+    {
+     "blue": [
+      "llamar"
+     ],
+     "purple": [
+      "Ringa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:611",
+  "level": "A1",
+  "de": "um",
+  "es": "alrededor de • a",
+  "type": "DE",
+  "translation": "runt; klockan",
+  "forms": [
+   "alrededor de",
+   "a las",
+   "sobre las"
+  ],
+  "explanation": [
+   "Grundidé: ”klockan” (exakt tid) heter på spanska a las: a las ocho (klockan åtta). Ungefärlig tid — sobre las ocho eller alrededor de las ocho (vid åttatiden, runt åtta).",
+   "Alrededor de betyder också ”runt, omkring” (om plats): alrededor de la mesa.",
+   "Klockan ett — a la una."
+  ],
+  "examples": [
+   {
+    "es": "La clase empieza a las nueve.",
+    "lv": "Lektionen börjar klockan nio."
+   },
+   {
+    "es": "Llego sobre las seis.",
+    "lv": "Jag kommer vid sextiden."
+   },
+   {
+    "es": "Hay alrededor de cien personas.",
+    "lv": "Det är omkring hundra personer där."
+   },
+   {
+    "es": "Nos sentamos alrededor de la mesa.",
+    "lv": "Vi sätter oss runt bordet."
+   },
+   {
+    "es": "Comemos a la una.",
+    "lv": "Vi äter klockan ett."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sobre",
+    "meaning": "vid (om tid)",
+    "example": "Vuelvo sobre las diez. – Jag är tillbaka vid tiotiden."
+   },
+   {
+    "word": "más o menos",
+    "meaning": "ungefär",
+    "example": "Cuesta veinte euros, más o menos. – Det kostar ungefär tjugo euro."
+   },
+   {
+    "word": "hacia",
+    "meaning": "framemot (om tid); mot (riktning)",
+    "example": "Llegó hacia las cinco. – Han kom framemot fem."
+   }
+  ],
+  "tip": [
+   "Exakt — a las; ungefär — sobre las.",
+   "Vilken tid? — ¿A qué hora?"
+  ],
+  "important": [
+   "Före timmen behövs artikeln: a las ocho, inte a ocho.",
+   "Klockan ett — a la una (singular)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "alrededor de",
+      "sobre las",
+      "sobre",
+      "a las"
+     ],
+     "purple": [
+      "runt",
+      "klockan",
+      "vid åttatiden"
+     ]
+    },
+    {
+     "blue": [
+      "Alrededor de",
+      "alrededor de"
+     ],
+     "purple": [
+      "runt"
+     ]
+    },
+    {
+     "purple": [
+      "Klockan"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "a las"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "klockan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sobre las"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vid sextiden"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alrededor de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "omkring"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alrededor de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "runt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "a la una"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "klockan"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sobre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vid"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "más o menos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ungefär"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hacia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "framemot",
+       "mot"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sobre las",
+      "sobre",
+      "a las"
+     ],
+     "purple": [
+      "ungefär"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "a las"
+     ]
+    },
+    {
+     "purple": [
+      "Klockan"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:618",
+  "level": "A1",
+  "de": "verheiratet",
+  "es": "casado",
+  "type": "SERESTAR",
+  "translation": "gift",
+  "forms": [
+   "casado",
+   "casada",
+   "casados",
+   "casarse"
+  ],
+  "explanation": [
+   "Grundidé: casado betyder ”gift”. Civilstånd uttrycks oftast med estar: Estoy casado, Está casada con Luis.",
+   "Former: casado, casada, casados, casadas. Gift med någon — con: casada con un español.",
+   "Gifta sig — casarse; ogift — soltero."
+  ],
+  "examples": [
+   {
+    "es": "¿Estás casado?",
+    "lv": "Är du gift?"
+   },
+   {
+    "es": "Mi hermana está casada con un italiano.",
+    "lv": "Min syster är gift med en italienare."
+   },
+   {
+    "es": "Llevamos diez años casados.",
+    "lv": "Vi har varit gifta i tio år."
+   },
+   {
+    "es": "No, estoy soltera.",
+    "lv": "Nej, jag är ogift."
+   },
+   {
+    "es": "Es un hombre casado.",
+    "lv": "Han är en gift man."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "soltero",
+    "meaning": "ogift; singel",
+    "example": "Mi primo está soltero. – Min kusin är ogift."
+   },
+   {
+    "word": "divorciado",
+    "meaning": "skild",
+    "example": "Está divorciada. – Hon är skild."
+   },
+   {
+    "word": "viudo",
+    "meaning": "änkling",
+    "example": "Mi abuelo es viudo. – Min morfar är änkling."
+   }
+  ],
+  "tip": [
+   "Civilstånd — oftast estar.",
+   "Gift med — casado con."
+  ],
+  "important": [
+   "En kvinna säger casada: Estoy casada.",
+   "Ser casado går också, men i vardagligt tal hör du oftare estar casado."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "casada",
+      "casado"
+     ],
+     "purple": [
+      "gift"
+     ]
+    },
+    {
+     "blue": [
+      "casados",
+      "casada",
+      "casado"
+     ],
+     "purple": [
+      "Gift"
+     ]
+    },
+    {
+     "blue": [
+      "casarse",
+      "soltero"
+     ],
+     "purple": [
+      "Gifta",
+      "ogift"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "casado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gift"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "casada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gift"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "casados"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gifta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "soltera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ogift"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "casado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gift"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "soltero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ogift",
+       "singel"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "divorciado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skild"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "viudo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "änkling"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {},
+    {
+     "blue": [
+      "casado"
+     ],
+     "purple": [
+      "Gift"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "casada"
+     ]
+    },
+    {
+     "blue": [
+      "casado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:621",
+  "level": "A1",
+  "de": "verstehen",
+  "es": "entender",
+  "type": "IRREG",
+  "translation": "förstå",
+  "forms": [
+   "entender",
+   "entiendo",
+   "entiendes",
+   "entiende",
+   "entendemos",
+   "entendí",
+   "entienda"
+  ],
+  "explanation": [
+   "Grundidé: entender betyder ”förstå”: No entiendo (jag förstår inte). En nära synonym är comprender (regelbundet).",
+   "I presens böjs verbet med vokalväxlingen e → ie: entiendo, entiendes, entiende, entienden; men entendemos, entendéis. Subjuntivo que entienda. Övriga tempus är regelbundna: entendí, entendido.",
+   "Entender de betyder att förstå sig på något (ett område): Entiende de coches."
+  ],
+  "examples": [
+   {
+    "es": "No te entiendo.",
+    "lv": "Jag förstår dig inte."
+   },
+   {
+    "es": "¿Entiendes el español?",
+    "lv": "Förstår du spanska?"
+   },
+   {
+    "es": "Perdona, no he entendido.",
+    "lv": "Förlåt, jag har inte förstått."
+   },
+   {
+    "es": "Mi padre entiende mucho de vino.",
+    "lv": "Min pappa förstår sig bra på vin."
+   },
+   {
+    "es": "¿Entendido? —Sí, entendido.",
+    "lv": "Förstått? — Ja, förstått."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "comprender",
+    "meaning": "begripa; förstå",
+    "example": "Comprendo tu problema. – Jag förstår ditt problem."
+   },
+   {
+    "word": "saber",
+    "meaning": "veta",
+    "example": "No sé la respuesta. – Jag vet inte svaret."
+   },
+   {
+    "word": "darse cuenta",
+    "meaning": "inse; märka",
+    "example": "Me di cuenta tarde. – Jag insåg det för sent."
+   }
+  ],
+  "tip": [
+   "Om du inte förstår: ¿Puedes repetir, por favor?",
+   "e → ie i betonad stavelse: entiendo, men entendemos."
+  ],
+  "important": [
+   "Säg inte entendo; rätt: entiendo.",
+   "Om du inte förstår, säg: No entiendo, ¿puedes hablar más despacio?"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "comprender",
+      "entiendo",
+      "entender"
+     ],
+     "purple": [
+      "förstå",
+      "förstår"
+     ]
+    },
+    {
+     "blue": [
+      "entendemos",
+      "entiendes",
+      "entiendo",
+      "entiende",
+      "entienda",
+      "entendí"
+     ]
+    },
+    {
+     "blue": [
+      "Entiende",
+      "Entender"
+     ],
+     "purple": [
+      "förstå"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "entiendo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "förstår"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Entiendes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Förstår"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "he entendido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "förstått"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entiende"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "förstår sig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Entendido",
+       "entendido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Förstått",
+       "förstått"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "comprender"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "begripa",
+       "förstå"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "saber"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "veta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "darse cuenta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "inse",
+       "märka"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "förstår"
+     ]
+    },
+    {
+     "blue": [
+      "entendemos",
+      "entiendo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "entiendo"
+     ]
+    },
+    {
+     "blue": [
+      "entiendo"
+     ],
+     "purple": [
+      "förstår"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:622",
+  "level": "A1",
+  "de": "versuchen",
+  "es": "intentar",
+  "type": "SUBJ",
+  "translation": "försöka",
+  "forms": [
+   "intentar",
+   "intento",
+   "intenta",
+   "intenté",
+   "el intento"
+  ],
+  "explanation": [
+   "Grundidé: intentar + infinitiv betyder att försöka göra något: Intento dormir. Verbet är regelbundet.",
+   "Om man försöker få någon annan att göra något följer que + subjuntivo: Intento que todos participen.",
+   "Smaka på mat eller prova kläder — probar; el intento — försök."
+  ],
+  "examples": [
+   {
+    "es": "Intento hablar solo en español.",
+    "lv": "Jag försöker bara prata spanska."
+   },
+   {
+    "es": "¿Lo intentamos otra vez?",
+    "lv": "Ska vi försöka igen?"
+   },
+   {
+    "es": "Intenté llamarte, pero no contestabas.",
+    "lv": "Jag försökte ringa dig, men du svarade inte."
+   },
+   {
+    "es": "Intento que mis hijos lean más.",
+    "lv": "Jag försöker få mina barn att läsa mer."
+   },
+   {
+    "es": "Al menos lo has intentado.",
+    "lv": "Du har i alla fall försökt."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "probar",
+    "meaning": "prova (kläder); smaka (mat)",
+    "example": "Prueba el queso. – Smaka på osten."
+   },
+   {
+    "word": "tratar de",
+    "meaning": "anstränga sig",
+    "example": "Trato de no llegar tarde. – Jag anstränger mig för att inte komma för sent."
+   },
+   {
+    "word": "conseguir",
+    "meaning": "lyckas; uppnå",
+    "example": "Por fin lo he conseguido. – Äntligen har jag lyckats."
+   }
+  ],
+  "tip": [
+   "intentar + infinitiv utan preposition: intento venir.",
+   "Synonym med de: tratar de + infinitiv."
+  ],
+  "important": [
+   "Säg inte intentar de venir; rätt: intentar venir.",
+   "Efter intentar que — subjuntivo: Intento que vengas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "intentar",
+      "Intento"
+     ],
+     "purple": [
+      "försöka"
+     ]
+    },
+    {
+     "blue": [
+      "Intento"
+     ],
+     "purple": [
+      "försöker"
+     ]
+    },
+    {
+     "blue": [
+      "el intento",
+      "intento",
+      "probar"
+     ],
+     "purple": [
+      "försök",
+      "Smaka på",
+      "prova"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Intento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "försöker"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "intentamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "försöka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Intenté"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "försökte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Intento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "försöker"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "has intentado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "försökt"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "probar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "prova",
+       "smaka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tratar de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "anstränga sig"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "conseguir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lyckas",
+       "uppnå"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "intentar",
+      "intento"
+     ]
+    },
+    {
+     "blue": [
+      "tratar de"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "intentar"
+     ]
+    },
+    {
+     "blue": [
+      "intentar",
+      "Intento"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:624",
+  "level": "A1",
+  "de": "vielleicht",
+  "es": "tal vez",
+  "type": "SUBJ",
+  "translation": "kanske",
+  "forms": [
+   "tal vez",
+   "quizás",
+   "quizá",
+   "a lo mejor"
+  ],
+  "explanation": [
+   "Grundidé: tal vez betyder ”kanske”. Samma sak — quizás / quizá. I vardagligt tal säger man mycket ofta a lo mejor.",
+   "Efter tal vez och quizás kan det stå subjuntivo (större tvivel) eller indicativo (större säkerhet): Tal vez llegue mañana / Tal vez llega mañana.",
+   "Efter a lo mejor står alltid indicativo: A lo mejor llega mañana."
+  ],
+  "examples": [
+   {
+    "es": "Tal vez vaya al cine esta noche.",
+    "lv": "Kanske går jag på bio i kväll."
+   },
+   {
+    "es": "Quizás tienes razón.",
+    "lv": "Du har kanske rätt."
+   },
+   {
+    "es": "A lo mejor llueve mañana.",
+    "lv": "Det kanske regnar i morgon."
+   },
+   {
+    "es": "—¿Vienes? —Tal vez.",
+    "lv": "— Kommer du? — Kanske."
+   },
+   {
+    "es": "Quizá sea demasiado tarde.",
+    "lv": "Det är kanske för sent."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "a lo mejor",
+    "meaning": "kanske (i vardagligt tal)",
+    "example": "A lo mejor vengo. – Jag kanske kommer."
+   },
+   {
+    "word": "seguramente",
+    "meaning": "säkert; nog",
+    "example": "Seguramente está en casa. – Han är säkert hemma."
+   },
+   {
+    "word": "probablemente",
+    "meaning": "troligen",
+    "example": "Probablemente no viene. – Han kommer troligen inte."
+   }
+  ],
+  "tip": [
+   "I vardagligt tal är det enklast med a lo mejor + vanlig form.",
+   "Tal vez / quizás + subjuntivo, om du är mycket osäker."
+  ],
+  "important": [
+   "Efter a lo mejor används inte subjuntivo: a lo mejor viene, inte venga.",
+   "Tal vez skrivs som två ord."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "a lo mejor",
+      "tal vez",
+      "quizás",
+      "quizá"
+     ],
+     "purple": [
+      "kanske"
+     ]
+    },
+    {
+     "blue": [
+      "tal vez",
+      "Tal vez",
+      "quizás"
+     ]
+    },
+    {
+     "blue": [
+      "a lo mejor",
+      "A lo mejor"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Tal vez"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kanske"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Quizás"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kanske"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "A lo mejor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kanske"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Tal vez"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kanske"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Quizá"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kanske"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "a lo mejor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kanske"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "seguramente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "säkert",
+       "nog"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "probablemente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "troligen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a lo mejor"
+     ]
+    },
+    {
+     "blue": [
+      "Tal vez",
+      "quizás"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "a lo mejor"
+     ]
+    },
+    {
+     "blue": [
+      "Tal vez"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:633",
+  "level": "A1",
+  "de": "voll",
+  "es": "lleno",
+  "type": "PREP",
+  "translation": "full",
+  "forms": [
+   "lleno",
+   "llena",
+   "llenos",
+   "llenas",
+   "lleno de",
+   "llena de"
+  ],
+  "explanation": [
+   "Grundidé: lleno betyder ”full”. Full av något — de: El vaso está lleno de agua.",
+   "Former: lleno, llena, llenos, llenas. Om tillstånd används estar: El bus está lleno.",
+   "Efter maten: Estoy lleno (jag är mätt). Fylla — llenar."
+  ],
+  "examples": [
+   {
+    "es": "El restaurante está lleno.",
+    "lv": "Restaurangen är full."
+   },
+   {
+    "es": "La caja está llena de libros.",
+    "lv": "Lådan är full av böcker."
+   },
+   {
+    "es": "No, gracias, estoy lleno.",
+    "lv": "Nej tack, jag är mätt."
+   },
+   {
+    "es": "La calle está llena de gente.",
+    "lv": "Gatan är full av folk."
+   },
+   {
+    "es": "Llena la botella de agua.",
+    "lv": "Fyll flaskan med vatten."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "vacío",
+    "meaning": "tom",
+    "example": "La nevera está vacía. – Kylskåpet är tomt."
+   },
+   {
+    "word": "completo",
+    "meaning": "fullbelagd (inga lediga platser)",
+    "example": "El hotel está completo. – Hotellet är fullbelagt."
+   },
+   {
+    "word": "llenar",
+    "meaning": "fylla",
+    "example": "Llena el depósito. – Fyll tanken."
+   }
+  ],
+  "tip": [
+   "Full av något — lleno de.",
+   "Ett hotell utan lediga rum — completo."
+  ],
+  "important": [
+   "Säg inte lleno con agua; rätt: lleno de agua.",
+   "Estoy lleno om mat är naturligt; om känslor — lleno de alegría."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "lleno de",
+      "lleno"
+     ],
+     "purple": [
+      "full",
+      "Full"
+     ]
+    },
+    {
+     "blue": [
+      "llenos",
+      "llenas",
+      "llena",
+      "lleno"
+     ]
+    },
+    {
+     "blue": [
+      "llenar",
+      "lleno"
+     ],
+     "purple": [
+      "Fylla"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "lleno"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "full"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llena de",
+       "llena"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "full"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lleno"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mätt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llena de",
+       "llena"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "full"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Llena"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Fyll"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "vacío"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tom"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "completo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fullbelagd"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "llenar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fylla"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "lleno de",
+      "lleno"
+     ],
+     "purple": [
+      "Full"
+     ]
+    },
+    {
+     "blue": [
+      "completo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "lleno de",
+      "lleno"
+     ]
+    },
+    {
+     "blue": [
+      "lleno de",
+      "lleno"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:634",
+  "level": "A1",
+  "de": "vom",
+  "es": "del",
+  "type": "FORM",
+  "translation": "från (de + el)",
+  "forms": [
+   "del",
+   "de el",
+   "al",
+   "de la"
+  ],
+  "explanation": [
+   "Grundidé: del är en sammandragning av de + el: Vengo del trabajo. Sammandragningen är obligatorisk.",
+   "Med la, los, las blir det ingen sammandragning: de la casa, de los niños. Likaså a + el = al.",
+   "Med él (han) och med namn som börjar med El dras orden inte samman: de él, de El Salvador."
+  ],
+  "examples": [
+   {
+    "es": "Salgo del supermercado.",
+    "lv": "Jag kommer ut från snabbköpet."
+   },
+   {
+    "es": "Es el coche del vecino.",
+    "lv": "Det är grannens bil."
+   },
+   {
+    "es": "Vengo de la playa.",
+    "lv": "Jag kommer från stranden."
+   },
+   {
+    "es": "Hablamos del viaje.",
+    "lv": "Vi pratar om resan."
+   },
+   {
+    "es": "Este regalo es de él.",
+    "lv": "Den här presenten är från honom."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "al",
+    "meaning": "till (a + el)",
+    "example": "Voy al centro. – Jag åker till centrum."
+   },
+   {
+    "word": "de la",
+    "meaning": "från (femininum)",
+    "example": "La puerta de la casa. – Husets dörr."
+   },
+   {
+    "word": "desde el",
+    "meaning": "från (utgångspunkt)",
+    "example": "Desde el balcón se ve el mar. – Från balkongen ser man havet."
+   }
+  ],
+  "tip": [
+   "Bara två sammandragningar: al och del.",
+   "de + el = del, a + el = al."
+  ],
+  "important": [
+   "Skriv inte de el trabajo; rätt: del trabajo.",
+   "de él (från honom) — ingen sammandragning, eftersom él är ett pronomen."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "del"
+     ]
+    },
+    {
+     "blue": [
+      "de la",
+      "al"
+     ]
+    },
+    {
+     "blue": [
+      "de El"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "från"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "grannens"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de la"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "från"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "om resan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de él"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "från"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "al"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "till"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "de la"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "från"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "desde el"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "från"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "del",
+      "al"
+     ]
+    },
+    {
+     "blue": [
+      "del",
+      "al"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "de el",
+      "del"
+     ]
+    },
+    {
+     "purple": [
+      "från"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:636",
+  "level": "A1",
+  "de": "vor",
+  "es": "antes de • delante de",
+  "type": "DE",
+  "translation": "före; framför",
+  "forms": [
+   "antes de",
+   "delante de",
+   "delante del",
+   "antes"
+  ],
+  "explanation": [
+   "Grundidé: svenskans ”före” (tid) heter på spanska antes de: antes de la cena. ”Framför” (plats) — delante de: delante de la casa.",
+   "Antes de + infinitiv: Lávate las manos antes de comer. Delante de + el = delante del.",
+   "”För … sedan” med en tidsperiod — hace: hace dos días (för två dagar sedan)."
+  ],
+  "examples": [
+   {
+    "es": "Llámame antes de las ocho.",
+    "lv": "Ring mig före klockan åtta."
+   },
+   {
+    "es": "Antes de salir, cierra la ventana.",
+    "lv": "Stäng fönstret innan du går ut."
+   },
+   {
+    "es": "Te espero delante del cine.",
+    "lv": "Jag väntar på dig framför bion."
+   },
+   {
+    "es": "Hay un árbol delante de mi casa.",
+    "lv": "Det står ett träd framför mitt hus."
+   },
+   {
+    "es": "Llegué hace una hora.",
+    "lv": "Jag kom för en timme sedan."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "después de",
+    "meaning": "efter",
+    "example": "Después de clase. – Efter lektionen."
+   },
+   {
+    "word": "detrás de",
+    "meaning": "bakom",
+    "example": "Detrás de la puerta. – Bakom dörren."
+   },
+   {
+    "word": "enfrente de",
+    "meaning": "mitt emot",
+    "example": "Vivo enfrente del parque. – Jag bor mitt emot parken."
+   }
+  ],
+  "tip": [
+   "Tid — antes de; plats — delante de.",
+   "För … sedan (för två dagar sedan) — hace dos días."
+  ],
+  "important": [
+   "Säg inte antes de la casa om du menar plats; rätt: delante de la casa.",
+   "För två dagar sedan — hace dos días, inte antes de dos días."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "delante de",
+      "antes de",
+      "antes"
+     ],
+     "purple": [
+      "före",
+      "Framför"
+     ]
+    },
+    {
+     "blue": [
+      "delante del",
+      "Delante de",
+      "Antes de",
+      "antes de",
+      "Antes",
+      "antes"
+     ]
+    },
+    {}
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "antes de",
+       "antes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "före"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Antes de",
+       "Antes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "innan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "delante del"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "framför"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "delante de"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "framför"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hace una hora"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "för en timme sedan"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "después de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "efter"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "detrás de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bakom"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "enfrente de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mitt emot"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "delante de",
+      "antes de",
+      "antes"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "delante de",
+      "antes de",
+      "antes"
+     ]
+    },
+    {
+     "blue": [
+      "antes de",
+      "antes"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:640",
+  "level": "A1",
+  "de": "wann",
+  "es": "cuándo",
+  "type": "ACCENT",
+  "translation": "när",
+  "forms": [
+   "cuándo",
+   "cuando"
+  ],
+  "explanation": [
+   "Grundidé: cuándo med accenttecken är frågeordet ”när?”: ¿Cuándo vienes? Även i indirekta frågor: No sé cuándo llega.",
+   "Cuando utan accenttecken binder ihop satser, ”när” (ingen fråga): Cuando llueve, me quedo en casa.",
+   "Cuando om framtid kräver subjuntivo: Cuando llegues, llámame."
+  ],
+  "examples": [
+   {
+    "es": "¿Cuándo es tu cumpleaños?",
+    "lv": "När har du födelsedag?"
+   },
+   {
+    "es": "No sé cuándo empieza la película.",
+    "lv": "Jag vet inte när filmen börjar."
+   },
+   {
+    "es": "Cuando era niño, vivía en Madrid.",
+    "lv": "När jag var barn bodde jag i Madrid."
+   },
+   {
+    "es": "Llámame cuando termines.",
+    "lv": "Ring mig när du är klar."
+   },
+   {
+    "es": "¿Desde cuándo trabajas aquí?",
+    "lv": "Sedan när har du arbetat här?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cuando",
+    "meaning": "när (binder ihop satser)",
+    "example": "Cuando puedo, nado. – När jag kan simmar jag."
+   },
+   {
+    "word": "dónde",
+    "meaning": "var?",
+    "example": "¿Dónde vives? – Var bor du?"
+   },
+   {
+    "word": "a qué hora",
+    "meaning": "vilken tid?",
+    "example": "¿A qué hora sale el tren? – Vilken tid går tåget?"
+   }
+  ],
+  "tip": [
+   "Fråga — cuándo; bindeord — cuando.",
+   "För exakt tid — ¿A qué hora?"
+  ],
+  "important": [
+   "Cuando + framtid → subjuntivo: cuando vengas, inte cuando vendrás.",
+   "I indirekta frågor står accenttecknet kvar: No sé cuándo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cuándo",
+      "Cuándo"
+     ],
+     "purple": [
+      "när"
+     ]
+    },
+    {
+     "blue": [
+      "Cuando"
+     ],
+     "purple": [
+      "när"
+     ]
+    },
+    {
+     "blue": [
+      "Cuando"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Cuándo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "När"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuándo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "när"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cuando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "När"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "när"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuándo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sedan när"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "cuando"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "när"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "dónde"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "var?"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "a qué hora"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vilken tid?"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cuando",
+      "cuándo"
+     ]
+    },
+    {
+     "blue": [
+      "A qué hora"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Cuando",
+      "cuando"
+     ]
+    },
+    {
+     "blue": [
+      "cuándo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:643",
+  "level": "A1",
+  "de": "warum",
+  "es": "por qué",
+  "type": "ACCENT,PORPARA",
+  "translation": "varför",
+  "forms": [
+   "por qué",
+   "porque",
+   "el porqué"
+  ],
+  "explanation": [
+   "Grundidé: frågan ”varför?” heter por qué — två ord och med accenttecken: ¿Por qué no vienes?",
+   "Svaret ”eftersom, för att” heter porque — ett ord, utan accenttecken: Porque estoy cansado.",
+   "El porqué (substantiv) betyder ”orsak”: No entiendo el porqué."
+  ],
+  "examples": [
+   {
+    "es": "¿Por qué estudias español?",
+    "lv": "Varför studerar du spanska?"
+   },
+   {
+    "es": "Porque me gusta mucho.",
+    "lv": "För att jag tycker mycket om det."
+   },
+   {
+    "es": "No sé por qué está enfadado.",
+    "lv": "Jag vet inte varför han är arg."
+   },
+   {
+    "es": "No voy porque tengo trabajo.",
+    "lv": "Jag går inte eftersom jag har arbete att göra."
+   },
+   {
+    "es": "¿Por qué no vamos a la playa?",
+    "lv": "Varför går vi inte till stranden?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "porque",
+    "meaning": "eftersom; för att",
+    "example": "Como porque tengo hambre. – Jag äter eftersom jag är hungrig."
+   },
+   {
+    "word": "para qué",
+    "meaning": "i vilket syfte?",
+    "example": "¿Para qué sirve esto? – Vad används det här till?"
+   },
+   {
+    "word": "como",
+    "meaning": "i och med att; då (i början av meningen)",
+    "example": "Como llueve, no salgo. – Då det regnar går jag inte ut."
+   }
+  ],
+  "tip": [
+   "Fråga: por qué (två ord, med accenttecken); svar: porque (ett ord).",
+   "¿Por qué no …? — förslag: Varför inte …?"
+  ],
+  "important": [
+   "Även i indirekta frågor: por qué: No sé por qué.",
+   "Skriv inte ¿Porqué? eller ¿Porque?"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "por qué",
+      "Por qué"
+     ],
+     "purple": [
+      "varför"
+     ]
+    },
+    {
+     "blue": [
+      "porque",
+      "Porque"
+     ],
+     "purple": [
+      "eftersom",
+      "för att"
+     ]
+    },
+    {
+     "blue": [
+      "El porqué",
+      "el porqué",
+      "porqué"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Por qué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Varför"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Porque"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "För att"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "por qué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "varför"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "porque"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "eftersom"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Por qué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Varför"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "porque"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "eftersom",
+       "för att"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "para qué"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "i vilket syfte?"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "como"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "i och med att",
+       "då"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "por qué",
+      "porque"
+     ]
+    },
+    {
+     "blue": [
+      "Por qué"
+     ],
+     "purple": [
+      "Varför"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "por qué"
+     ]
+    },
+    {
+     "blue": [
+      "Porqué",
+      "Porque"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:652",
+  "level": "A1",
+  "de": "welcher",
+  "es": "cuál",
+  "type": "ACCENT",
+  "translation": "vilken",
+  "forms": [
+   "cuál",
+   "cuáles",
+   "cual"
+  ],
+  "explanation": [
+   "Grundidé: cuál med accenttecken betyder ”vilken? vilket?” — val mellan flera: ¿Cuál quieres? Plural: cuáles.",
+   "Med es säger man på spanska ofta cuál där svenskan har ”vad”: ¿Cuál es tu dirección? (Vad är din adress?)",
+   "Cuál böjs inte efter genus. Före ett substantiv används i Spanien oftast qué: ¿Qué libro?"
+  ],
+  "examples": [
+   {
+    "es": "¿Cuál es tu nombre?",
+    "lv": "Vad är ditt namn?"
+   },
+   {
+    "es": "¿Cuál prefieres, el rojo o el azul?",
+    "lv": "Vilken föredrar du, den röda eller den blå?"
+   },
+   {
+    "es": "¿Cuáles son tus zapatos?",
+    "lv": "Vilka är dina skor?"
+   },
+   {
+    "es": "No sé cuál es mejor.",
+    "lv": "Jag vet inte vilken som är bättre."
+   },
+   {
+    "es": "¿Qué coche es el tuyo?",
+    "lv": "Vilken bil är din?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "qué",
+    "meaning": "vad?; vilken?",
+    "example": "¿Qué es eso? – Vad är det?"
+   },
+   {
+    "word": "quién",
+    "meaning": "vem?",
+    "example": "¿Quién es? – Vem är det?"
+   },
+   {
+    "word": "el cual",
+    "meaning": "vilken; vilket (relativpronomen, formellt)",
+    "example": "La casa en la cual vivo. – Huset i vilket jag bor."
+   }
+  ],
+  "tip": [
+   "Adress, nummer, namn: ¿Cuál es tu …?",
+   "Definition: ¿Qué es …? (Vad är …?)"
+  ],
+  "important": [
+   "Säg inte ¿Cuál libro?; i Spanien: ¿Qué libro?",
+   "Plural: cuáles, med accenttecken."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cuáles",
+      "cuál",
+      "Cuál"
+     ],
+     "purple": [
+      "vilken",
+      "vilket"
+     ]
+    },
+    {
+     "blue": [
+      "cuál",
+      "Cuál"
+     ],
+     "purple": [
+      "vad",
+      "Vad"
+     ]
+    },
+    {
+     "blue": [
+      "Cuál",
+      "qué",
+      "Qué"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Cuál"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vad"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cuál"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vilken"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cuáles"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vilka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuál"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vilken"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Qué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vilken"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "qué"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vad?",
+       "vilken?"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "quién"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vem?"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cual"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vilken",
+       "vilket"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Cuál"
+     ]
+    },
+    {
+     "blue": [
+      "Qué"
+     ],
+     "purple": [
+      "Vad"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Cuál",
+      "Qué"
+     ]
+    },
+    {
+     "blue": [
+      "cuáles"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:655",
+  "level": "A1",
+  "de": "wenn",
+  "es": "si • cuando",
+  "type": "SUBJ",
+  "translation": "om; när",
+  "forms": [
+   "si",
+   "cuando"
+  ],
+  "explanation": [
+   "Grundidé: svenskans ”om” (villkor) heter si: Si llueve, me quedo. ”När” (tid) heter cuando: Cuando llego, ceno.",
+   "Efter cuando följer subjuntivo om det gäller framtiden: Te aviso cuando llegue. Efter si (om) — vanligt presens: Si llegas pronto, cenamos juntos.",
+   "För upprepning (varje gång) cuando + presens: Cuando llueve, cojo el bus."
+  ],
+  "examples": [
+   {
+    "es": "Si tienes tiempo, llámame.",
+    "lv": "Ring mig ifall du har tid."
+   },
+   {
+    "es": "Cuando llegue a casa, te escribo.",
+    "lv": "När jag kommer hem skriver jag till dig."
+   },
+   {
+    "es": "Cuando hace calor, vamos a la playa.",
+    "lv": "När det är varmt går vi till stranden."
+   },
+   {
+    "es": "Si no quieres, no vengas.",
+    "lv": "Kom inte ifall du inte vill."
+   },
+   {
+    "es": "Te ayudo cuando termine.",
+    "lv": "Jag hjälper dig när jag är klar."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cuándo",
+    "meaning": "när? (fråga)",
+    "example": "¿Cuándo vienes? – När kommer du?"
+   },
+   {
+    "word": "mientras",
+    "meaning": "medan",
+    "example": "Leo mientras como. – Jag läser medan jag äter."
+   },
+   {
+    "word": "en cuanto",
+    "meaning": "så snart",
+    "example": "En cuanto llegue, te llamo. – Så snart jag kommer fram ringer jag dig."
+   }
+  ],
+  "tip": [
+   "Villkor — si; tid — cuando.",
+   "Cuando + framtid → subjuntivo: cuando vengas."
+  ],
+  "important": [
+   "Säg inte cuando llegaré; rätt: cuando llegue.",
+   "Efter si används inte subjuntivo i presens: si tienes, inte si tengas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cuando",
+      "Cuando",
+      "si",
+      "Si"
+     ],
+     "purple": [
+      "När"
+     ]
+    },
+    {
+     "blue": [
+      "cuando",
+      "si",
+      "Si"
+     ]
+    },
+    {
+     "blue": [
+      "cuando",
+      "Cuando"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Si"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ifall"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cuando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "När"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cuando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "När"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Si"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ifall"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "när"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "cuándo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "när?"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mientras"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "medan"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "en cuanto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "så snart"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cuando",
+      "si"
+     ]
+    },
+    {
+     "blue": [
+      "Cuando",
+      "cuando"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "cuando"
+     ]
+    },
+    {
+     "blue": [
+      "si"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:656",
+  "level": "A1",
+  "de": "wer",
+  "es": "quién",
+  "type": "ACCENT",
+  "translation": "vem",
+  "forms": [
+   "quién",
+   "quiénes",
+   "quien"
+  ],
+  "explanation": [
+   "Grundidé: quién med accenttecken betyder ”vem?” (om personer): ¿Quién es? Plural: quiénes: ¿Quiénes son?",
+   "Med preposition: ¿Con quién? (med vem?), ¿De quién es? (vems är det?), ¿A quién? (till vem? vem?).",
+   "Quien utan accenttecken binder ihop satser: Es ella quien llamó (det var hon som ringde)."
+  ],
+  "examples": [
+   {
+    "es": "¿Quién es ese chico?",
+    "lv": "Vem är den där unge mannen?"
+   },
+   {
+    "es": "¿Con quién vives?",
+    "lv": "Vem bor du med?"
+   },
+   {
+    "es": "¿De quién es este móvil?",
+    "lv": "Vems är den här mobilen?"
+   },
+   {
+    "es": "¿Quiénes vienen a la fiesta?",
+    "lv": "Vilka kommer på festen?"
+   },
+   {
+    "es": "No sé quién es.",
+    "lv": "Jag vet inte vem han är."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "qué",
+    "meaning": "vad? (sak)",
+    "example": "¿Qué es esto? – Vad är det här?"
+   },
+   {
+    "word": "quien",
+    "meaning": "den som (binder ihop satser)",
+    "example": "Fue él quien me ayudó. – Det var han som hjälpte mig."
+   },
+   {
+    "word": "cuál",
+    "meaning": "vilken (val)",
+    "example": "¿Cuál es tu hermano? – Vilken är din bror?"
+   }
+  ],
+  "tip": [
+   "Person — quién; sak — qué.",
+   "Flera personer — quiénes."
+  ],
+  "important": [
+   "Vems är det? — ¿De quién es?, inte ¿Quién es esto?",
+   "I indirekta frågor står accenttecknet kvar: No sé quién es."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "quiénes",
+      "Quiénes",
+      "quién",
+      "Quién"
+     ],
+     "purple": [
+      "vem"
+     ]
+    },
+    {
+     "blue": [
+      "quién"
+     ],
+     "purple": [
+      "vem"
+     ]
+    },
+    {
+     "blue": [
+      "Quien",
+      "quien"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Quién"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quién"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quién"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vems"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Quiénes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vilka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "quién"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vem"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "qué"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vad?"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "quien"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "den som"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cuál"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vilken"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "quién",
+      "qué"
+     ]
+    },
+    {
+     "blue": [
+      "quiénes"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "quién",
+      "Quién"
+     ]
+    },
+    {
+     "blue": [
+      "quién"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:657",
+  "level": "A1",
+  "de": "werden",
+  "es": "convertirse en",
+  "type": "FORM",
+  "translation": "bli",
+  "forms": [
+   "convertirse en",
+   "se convierte",
+   "se convirtió",
+   "hacerse",
+   "ponerse",
+   "llegar a ser"
+  ],
+  "explanation": [
+   "Grundidé: på spanska finns det inget enskilt verb för ”bli”. Convertirse en — förvandlas, bli till något annat: El agua se convierte en hielo.",
+   "Yrke eller ställning genom egen ansträngning — hacerse: Se hizo médico; tillfällig känsla — ponerse: Se puso triste; lång väg mot ett mål — llegar a ser.",
+   "Convertir böjs med vokalväxlingen e → ie / i: se convierte, se convirtió. Framtida ”blir” uttrycks på spanska med futuro: Mañana hará frío."
+  ],
+  "examples": [
+   {
+    "es": "La ciudad se ha convertido en un destino turístico.",
+    "lv": "Staden har blivit ett turistmål."
+   },
+   {
+    "es": "Mi hermano se hizo profesor.",
+    "lv": "Min bror blev lärare."
+   },
+   {
+    "es": "Se puso muy nerviosa.",
+    "lv": "Hon blev väldigt nervös."
+   },
+   {
+    "es": "Quiere llegar a ser médico.",
+    "lv": "Han vill bli läkare."
+   },
+   {
+    "es": "Mañana hará buen tiempo.",
+    "lv": "I morgon blir det fint väder."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "hacerse",
+    "meaning": "bli (yrke eller avsiktligt)",
+    "example": "Se hizo rico. – Han blev rik."
+   },
+   {
+    "word": "ponerse",
+    "meaning": "bli (tillfälligt)",
+    "example": "Me pongo rojo. – Jag rodnar."
+   },
+   {
+    "word": "volverse",
+    "meaning": "bli (plötslig och varaktig förändring)",
+    "example": "Se volvió loco. – Han blev galen."
+   }
+  ],
+  "tip": [
+   "Förvandlas — convertirse en; tillfälligt — ponerse.",
+   "Bli något till yrket — hacerse eller llegar a ser."
+  ],
+  "important": [
+   "Efter convertirse står alltid en: se convirtió en, inte se convirtió a.",
+   "Framtida ”blir” är inte convertirse: Mañana será lunes."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Convertirse en",
+      "se convierte"
+     ],
+     "purple": [
+      "bli"
+     ]
+    },
+    {
+     "blue": [
+      "llegar a ser",
+      "hacerse",
+      "ponerse"
+     ]
+    },
+    {
+     "blue": [
+      "se convirtió",
+      "se convierte"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "se ha convertido en"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "har blivit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se hizo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "blev"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se puso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "blev"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llegar a ser"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bli"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hará"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "blir"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "hacerse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bli"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ponerse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bli"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "volverse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bli"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "convertirse en",
+      "ponerse"
+     ]
+    },
+    {
+     "blue": [
+      "llegar a ser",
+      "hacerse"
+     ],
+     "purple": [
+      "Bli"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "se convirtió"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "a1:660",
+  "level": "A1",
+  "de": "wie",
+  "es": "cómo • cuánto",
+  "type": "DE",
+  "translation": "hur; hur mycket; hur många",
+  "forms": [
+   "cómo",
+   "cuánto",
+   "cuánta",
+   "cuántos",
+   "cuántas"
+  ],
+  "explanation": [
+   "Grundidé: svenskans ”hur?” heter cómo: ¿Cómo estás? ”Hur mycket? Hur många?” heter cuánto: ¿Cuánto cuesta?",
+   "Före ett substantiv böjs cuánto: cuánto tiempo, cuánta agua, cuántos años, cuántas personas.",
+   "I utrop (”vad …!”) säger man qué: ¡Qué bonito! (vad vackert!), men om mängd — ¡Cuánta gente! (så mycket folk!)"
+  ],
+  "examples": [
+   {
+    "es": "¿Cómo te llamas?",
+    "lv": "Vad heter du?"
+   },
+   {
+    "es": "¿Cómo se dice esto en español?",
+    "lv": "Hur säger man det här på spanska?"
+   },
+   {
+    "es": "¿Cuánto cuesta?",
+    "lv": "Hur mycket kostar det?"
+   },
+   {
+    "es": "¿Cuántos años tienes?",
+    "lv": "Hur gammal är du?"
+   },
+   {
+    "es": "¡Qué grande es!",
+    "lv": "Vad stor den är!"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "qué tal",
+    "meaning": "hur är det?; hur var …?",
+    "example": "¿Qué tal el viaje? – Hur var resan?"
+   },
+   {
+    "word": "como",
+    "meaning": "liksom; som (vid jämförelse)",
+    "example": "Es alto como su padre. – Han är lång som sin pappa."
+   },
+   {
+    "word": "qué",
+    "meaning": "vad (i utrop)",
+    "example": "¡Qué frío! – Vad kallt det är!"
+   }
+  ],
+  "tip": [
+   "Med accenttecken i frågor: cómo, cuánto; i jämförelser utan: como.",
+   "Cuánto böjs: cuántas horas, cuánto dinero."
+  ],
+  "important": [
+   "Säg inte ¡Cuánto bonito!; rätt: ¡Qué bonito!",
+   "¿Cómo? som motfråga — ”Förlåt, vad sa du?”"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cuánto",
+      "Cuánto",
+      "cómo",
+      "Cómo"
+     ],
+     "purple": [
+      "hur",
+      "Hur",
+      "Hur mycket",
+      "Hur många"
+     ]
+    },
+    {
+     "blue": [
+      "cuántos",
+      "cuántas",
+      "cuánto",
+      "cuánta"
+     ]
+    },
+    {
+     "blue": [
+      "Cuánta",
+      "qué",
+      "Qué"
+     ],
+     "purple": [
+      "vad"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Cómo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vad"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cómo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Hur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cuánto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Hur mycket"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cuántos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Hur gammal"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Qué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vad"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "qué tal"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hur är det?",
+       "hur var …?"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "como"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "liksom",
+       "som"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "qué"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vad"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cuánto",
+      "cómo",
+      "como"
+     ]
+    },
+    {
+     "blue": [
+      "cuántas",
+      "Cuánto",
+      "cuánto"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Cuánto",
+      "Qué"
+     ]
+    },
+    {
+     "blue": [
+      "Cómo"
+     ],
+     "purple": [
+      "vad"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:668",
+  "level": "A1",
+  "de": "zu",
+  "es": "a • en",
+  "type": "DE",
+  "translation": "till; i; på",
+  "forms": [
+   "a",
+   "al",
+   "en",
+   "en casa",
+   "a casa"
+  ],
+  "explanation": [
+   "Grundidé: ”vart” (riktning) uttrycks på spanska med a: Voy a casa, Voy al médico. ”Var” (plats) — en: Estoy en casa.",
+   "Hemma — en casa; hem — a casa (utan artikel).",
+   "Till fots — a pie; med bil — en coche."
+  ],
+  "examples": [
+   {
+    "es": "Me voy a casa.",
+    "lv": "Jag går hem."
+   },
+   {
+    "es": "Hoy me quedo en casa.",
+    "lv": "I dag stannar jag hemma."
+   },
+   {
+    "es": "Vamos al restaurante.",
+    "lv": "Vi går till restaurangen."
+   },
+   {
+    "es": "Voy al trabajo a pie.",
+    "lv": "Jag går till jobbet till fots."
+   },
+   {
+    "es": "¿Estás en la oficina?",
+    "lv": "Är du på kontoret?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "hacia",
+    "meaning": "mot",
+    "example": "Camino hacia el centro. – Jag går mot centrum."
+   },
+   {
+    "word": "para",
+    "meaning": "för; för att",
+    "example": "Es para comer. – Det är till för att ätas."
+   },
+   {
+    "word": "hasta",
+    "meaning": "ända till; fram till",
+    "example": "Te acompaño hasta la puerta. – Jag följer dig ända till dörren."
+   }
+  ],
+  "tip": [
+   "Vart? — a; var? — en.",
+   "Hem: a casa / en casa — utan artikel."
+  ],
+  "important": [
+   "Säg inte Voy a la casa om du menar ditt eget hem; rätt: Voy a casa.",
+   "Med rörelseverb — a, inte en: Voy a Madrid."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "en casa",
+      "a casa",
+      "al",
+      "en"
+     ]
+    },
+    {
+     "blue": [
+      "en casa",
+      "a casa",
+      "en"
+     ]
+    },
+    {
+     "blue": [
+      "en"
+     ],
+     "purple": [
+      "Till"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "a casa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en casa",
+       "en"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hemma"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "al"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "till"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "al",
+       "a pie"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "till"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "på kontoret"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "hacia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mot"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "para"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "för",
+       "för att"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hasta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ända till",
+       "fram till"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en"
+     ]
+    },
+    {
+     "blue": [
+      "en casa",
+      "a casa",
+      "en"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "a casa"
+     ]
+    },
+    {
+     "blue": [
+      "en"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:671",
+  "level": "A1",
+  "de": "Zug",
+  "es": "el tren",
+  "type": "DE",
+  "translation": "tåg",
+  "forms": [
+   "tren",
+   "trenes",
+   "en tren"
+  ],
+  "explanation": [
+   "Grundidé: el tren betyder ”tåg”. Plural: los trenes.",
+   "Åka tåg — ir en tren; stiga på — subir al tren; stiga av — bajar del tren.",
+   "I Spanien heter snabbtåget el AVE; station — la estación; perrong — el andén."
+  ],
+  "examples": [
+   {
+    "es": "Voy a Sevilla en tren.",
+    "lv": "Jag åker tåg till Sevilla."
+   },
+   {
+    "es": "El tren sale a las ocho.",
+    "lv": "Tåget går klockan åtta."
+   },
+   {
+    "es": "He perdido el tren.",
+    "lv": "Jag har missat tåget."
+   },
+   {
+    "es": "¿De qué andén sale el tren?",
+    "lv": "Från vilken perrong går tåget?"
+   },
+   {
+    "es": "Los trenes llegan con retraso.",
+    "lv": "Tågen är försenade."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el metro",
+    "meaning": "tunnelbana",
+    "example": "Cojo el metro. – Jag tar tunnelbanan."
+   },
+   {
+    "word": "el autobús",
+    "meaning": "buss",
+    "example": "El autobús llega tarde. – Bussen är sen."
+   },
+   {
+    "word": "la estación",
+    "meaning": "station",
+    "example": "Te espero en la estación. – Jag väntar på dig på stationen."
+   }
+  ],
+  "tip": [
+   "Med transportmedel — en: en tren, en coche.",
+   "Stiga på — subir al tren; stiga av — bajar del tren."
+  ],
+  "important": [
+   "Säg inte con el tren om du menar att åka; rätt: en tren.",
+   "Trenes — plural med -es."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el tren",
+      "trenes",
+      "tren"
+     ],
+     "purple": [
+      "tåg"
+     ]
+    },
+    {
+     "blue": [
+      "en tren",
+      "tren"
+     ],
+     "purple": [
+      "tåg"
+     ]
+    },
+    {
+     "blue": [
+      "la estación",
+      "estación"
+     ],
+     "purple": [
+      "station"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "en tren",
+       "tren"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tåg"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "El tren",
+       "tren"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tåget"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el tren",
+       "tren"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tåget"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el tren",
+       "tren"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tåget"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "trenes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tågen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el metro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tunnelbana"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el autobús"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "buss"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la estación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "station"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en tren",
+      "tren"
+     ]
+    },
+    {
+     "blue": [
+      "tren"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el tren",
+      "en tren",
+      "tren"
+     ]
+    },
+    {
+     "blue": [
+      "Trenes"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:673",
+  "level": "A1",
+  "de": "zumachen",
+  "es": "cerrar",
+  "type": "IRREG",
+  "translation": "stänga",
+  "forms": [
+   "cerrar",
+   "cierro",
+   "cierras",
+   "cierra",
+   "cerramos",
+   "cierran",
+   "cerrado",
+   "cierre"
+  ],
+  "explanation": [
+   "Grundidé: cerrar betyder ”stänga”: Cierra la puerta. La tienda cierra a las ocho.",
+   "I presens böjs verbet med vokalväxlingen e → ie: cierro, cierras, cierra, cierran; men cerramos, cerráis. Subjuntivo que cierre; imperativ cierra.",
+   "Stängd — cerrado: El museo está cerrado. Låsa — cerrar con llave."
+  ],
+  "examples": [
+   {
+    "es": "Cierra la ventana, por favor.",
+    "lv": "Stäng fönstret, är du snäll."
+   },
+   {
+    "es": "El banco cierra a las dos.",
+    "lv": "Banken stänger klockan två."
+   },
+   {
+    "es": "Los domingos está cerrado.",
+    "lv": "På söndagar är det stängt."
+   },
+   {
+    "es": "Cierro la puerta con llave.",
+    "lv": "Jag låser dörren."
+   },
+   {
+    "es": "Cierra los ojos.",
+    "lv": "Slut ögonen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "abrir",
+    "meaning": "öppna",
+    "example": "Abre la puerta. – Öppna dörren."
+   },
+   {
+    "word": "apagar",
+    "meaning": "stänga av; släcka",
+    "example": "Apaga la luz. – Släck ljuset."
+   },
+   {
+    "word": "terminar",
+    "meaning": "avsluta; bli klar",
+    "example": "Terminamos a las cinco. – Vi blir klara klockan fem."
+   }
+  ],
+  "tip": [
+   "e → ie i betonad stavelse: cierro, men cerramos.",
+   "Stängt — está cerrado."
+  ],
+  "important": [
+   "Säg inte cerro; rätt: cierro.",
+   "Ljus och apparater: apagar (släcka, stänga av), inte cerrar: apagar la luz."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Cierra",
+      "cierra",
+      "cerrar"
+     ],
+     "purple": [
+      "stänga"
+     ]
+    },
+    {
+     "blue": [
+      "cerramos",
+      "cierran",
+      "cierras",
+      "cierra",
+      "cierro",
+      "cierre"
+     ]
+    },
+    {
+     "blue": [
+      "cerrado",
+      "cerrar"
+     ],
+     "purple": [
+      "Stängd"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Cierra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Stäng"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cierra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stänger"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cerrado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stängt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cierro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "låser"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cierra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Slut"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "abrir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "öppna"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "apagar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stänga av",
+       "släcka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "terminar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "avsluta",
+       "bli klar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cerramos",
+      "cierro"
+     ]
+    },
+    {
+     "blue": [
+      "cerrado"
+     ],
+     "purple": [
+      "Stängt"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "cierro"
+     ]
+    },
+    {
+     "blue": [
+      "apagar",
+      "cerrar"
+     ],
+     "purple": [
+      "stänga av",
+      "släcka"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:687",
+  "level": "A1",
+  "de": "fernsehen",
+  "es": "ver la televisión",
+  "type": "DE",
+  "translation": "titta på tv",
+  "forms": [
+   "ver la televisión",
+   "ver la tele",
+   "veo",
+   "vemos",
+   "ves"
+  ],
+  "explanation": [
+   "Grundidé: titta på tv — ver la televisión, i vardagligt tal ver la tele.",
+   "Verbet ver är oregelbundet: veo, ves, ve; vi, vio; visto.",
+   "Vad visas på tv? — ¿Qué echan en la tele? / ¿Qué ponen en la tele? (i Spanien)."
+  ],
+  "examples": [
+   {
+    "es": "Por la noche vemos la tele.",
+    "lv": "På kvällen tittar vi på tv."
+   },
+   {
+    "es": "No veo mucho la televisión.",
+    "lv": "Jag tittar inte mycket på tv."
+   },
+   {
+    "es": "¿Qué ponen hoy en la tele?",
+    "lv": "Vad går det på tv i dag?"
+   },
+   {
+    "es": "Los niños ven dibujos animados.",
+    "lv": "Barnen tittar på tecknad film."
+   },
+   {
+    "es": "¿Has visto las noticias?",
+    "lv": "Har du sett nyheterna?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "mirar",
+    "meaning": "titta (på något)",
+    "example": "Mira por la ventana. – Titta ut genom fönstret."
+   },
+   {
+    "word": "encender",
+    "meaning": "sätta på; tända",
+    "example": "Enciende la tele. – Sätt på tv:n."
+   },
+   {
+    "word": "las noticias",
+    "meaning": "nyheter",
+    "example": "Veo las noticias. – Jag tittar på nyheterna."
+   }
+  ],
+  "tip": [
+   "Till vardags — ver la tele.",
+   "Sätta på — poner / encender la tele."
+  ],
+  "important": [
+   "I Spanien säger man ver la tele, inte mirar la tele.",
+   "Ver utan la låter inte naturligt: ver la televisión."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ver la televisión",
+      "ver la tele"
+     ],
+     "purple": [
+      "titta på tv",
+      "titta"
+     ]
+    },
+    {
+     "blue": [
+      "ves",
+      "veo"
+     ]
+    },
+    {}
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vemos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tittar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "veo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tittar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la tele"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tv"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ven"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tittar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Has visto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sett"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "mirar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "titta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "encender"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sätta på",
+       "tända"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "las noticias"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nyheter"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ver la tele"
+     ]
+    },
+    {
+     "blue": [
+      "encender"
+     ],
+     "purple": [
+      "Sätta på"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ver la tele",
+      "mirar"
+     ]
+    },
+    {
+     "blue": [
+      "ver la televisión"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:688",
+  "level": "A1",
+  "de": "Fernsehen",
+  "es": "la televisión",
+  "type": "DE",
+  "translation": "tv; television",
+  "forms": [
+   "televisión",
+   "tele",
+   "televisor"
+  ],
+  "explanation": [
+   "Grundidé: la televisión betyder ”tv, television” (program, medium). I vardagligt tal — la tele.",
+   "Själva apparaten heter el televisor, men till vardags kallas även den la tele.",
+   "På tv — en la televisión / en la tele."
+  ],
+  "examples": [
+   {
+    "es": "¿Qué hay en la tele esta noche?",
+    "lv": "Vad går det på tv i kväll?"
+   },
+   {
+    "es": "Hemos comprado un televisor nuevo.",
+    "lv": "Vi har köpt en ny tv."
+   },
+   {
+    "es": "Trabaja en la televisión.",
+    "lv": "Han arbetar inom tv."
+   },
+   {
+    "es": "Apaga la tele, por favor.",
+    "lv": "Stäng av tv:n, är du snäll."
+   },
+   {
+    "es": "La televisión española tiene muchos canales.",
+    "lv": "Spansk tv har många kanaler."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el televisor",
+    "meaning": "tv-apparat",
+    "example": "El televisor está roto. – Tv-apparaten är trasig."
+   },
+   {
+    "word": "el canal",
+    "meaning": "kanal",
+    "example": "Cambia de canal. – Byt kanal."
+   },
+   {
+    "word": "la radio",
+    "meaning": "radio",
+    "example": "Escucho la radio. – Jag lyssnar på radio."
+   }
+  ],
+  "tip": [
+   "I vardagligt tal helt enkelt la tele.",
+   "Apparaten — el televisor."
+  ],
+  "important": [
+   "Televisión är femininum: la televisión, la tele.",
+   "La radio är också femininum."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la televisión",
+      "televisión",
+      "tele"
+     ],
+     "purple": [
+      "tv",
+      "television"
+     ]
+    },
+    {
+     "blue": [
+      "el televisor",
+      "televisor",
+      "tele"
+     ]
+    },
+    {
+     "blue": [
+      "la televisión",
+      "televisión",
+      "tele"
+     ],
+     "purple": [
+      "tv"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tele"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tv"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "televisor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tv"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la televisión",
+       "televisión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tv"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tele"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tv:n"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "La televisión",
+       "televisión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tv"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el televisor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tv-apparat"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el canal"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kanal"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la radio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "radio"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tele"
+     ]
+    },
+    {
+     "blue": [
+      "el televisor",
+      "televisor"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la televisión",
+      "Televisión",
+      "televisión",
+      "tele"
+     ]
+    },
+    {
+     "blue": [
+      "La radio",
+      "radio"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:689",
+  "level": "A1",
+  "de": "Appetit",
+  "es": "el apetito",
+  "type": "DE",
+  "translation": "aptit",
+  "forms": [
+   "apetito",
+   "aproveche",
+   "buen provecho"
+  ],
+  "explanation": [
+   "Grundidé: el apetito betyder ”aptit”: No tengo apetito (jag har ingen aptit).",
+   "”Smaklig måltid!” heter på spanska ¡Que aproveche! eller ¡Buen provecho! Man svarar: Gracias, igualmente.",
+   "Hunger — el hambre: Tengo hambre."
+  ],
+  "examples": [
+   {
+    "es": "Hoy no tengo mucho apetito.",
+    "lv": "I dag har jag inte så stor aptit."
+   },
+   {
+    "es": "¡Que aproveche!",
+    "lv": "Smaklig måltid!"
+   },
+   {
+    "es": "—¡Buen provecho! —Gracias, igualmente.",
+    "lv": "— Smaklig måltid! — Tack, detsamma."
+   },
+   {
+    "es": "El niño come con mucho apetito.",
+    "lv": "Barnet äter med god aptit."
+   },
+   {
+    "es": "Tengo mucha hambre.",
+    "lv": "Jag är väldigt hungrig."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el hambre",
+    "meaning": "hunger",
+    "example": "Tengo hambre. – Jag är hungrig."
+   },
+   {
+    "word": "la sed",
+    "meaning": "törst",
+    "example": "Tengo sed. – Jag är törstig."
+   },
+   {
+    "word": "lleno",
+    "meaning": "mätt",
+    "example": "Estoy lleno. – Jag är mätt."
+   }
+  ],
+  "tip": [
+   "Vid bordet: ¡Que aproveche!",
+   "Vara hungrig — tener hambre."
+  ],
+  "important": [
+   "Säg inte ¡Buen apetito! — i Spanien säger man ¡Que aproveche!",
+   "El hambre är femininum, men står med el: mucha hambre."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el apetito",
+      "apetito"
+     ],
+     "purple": [
+      "aptit"
+     ]
+    },
+    {
+     "blue": [
+      "Buen provecho",
+      "aproveche"
+     ]
+    },
+    {
+     "blue": [
+      "el hambre",
+      "hambre"
+     ],
+     "purple": [
+      "Hunger"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "apetito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aptit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aproveche"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Smaklig måltid"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Buen provecho"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Smaklig måltid"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "apetito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aptit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hambre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hungrig"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el hambre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hunger"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la sed"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "törst"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "lleno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mätt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "aproveche"
+     ]
+    },
+    {
+     "blue": [
+      "hambre"
+     ],
+     "purple": [
+      "hungrig"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "aproveche",
+      "apetito"
+     ]
+    },
+    {
+     "blue": [
+      "El hambre",
+      "hambre"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:691",
+  "level": "A1",
+  "de": "Essen",
+  "es": "el alimento • la comida",
+  "type": "DE",
+  "translation": "mat; måltid",
+  "forms": [
+   "alimento",
+   "alimentos",
+   "comida"
+  ],
+  "explanation": [
+   "Grundidé: la comida betyder ”mat, måltid” och i Spanien också ”lunch”: La comida está lista. El alimento — livsmedel (ofta i plural): alimentos frescos.",
+   "Comida rápida — snabbmat; comida casera — hemlagad mat.",
+   "El alimento låter mer officiellt och vetenskapligt; till vardags säger man nästan alltid comida."
+  ],
+  "examples": [
+   {
+    "es": "La comida española es muy buena.",
+    "lv": "Spansk mat är mycket god."
+   },
+   {
+    "es": "¿Qué hay de comida?",
+    "lv": "Vad blir det för mat?"
+   },
+   {
+    "es": "La comida es a las dos.",
+    "lv": "Lunchen är klockan två."
+   },
+   {
+    "es": "Compramos alimentos para la semana.",
+    "lv": "Vi köper livsmedel för veckan."
+   },
+   {
+    "es": "La fruta es un alimento sano.",
+    "lv": "Frukt är ett nyttigt livsmedel."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el plato",
+    "meaning": "rätt; tallrik",
+    "example": "La paella es mi plato favorito. – Paella är min favoriträtt."
+   },
+   {
+    "word": "la cena",
+    "meaning": "middag; kvällsmat",
+    "example": "La cena está en la mesa. – Middagen står på bordet."
+   },
+   {
+    "word": "la receta",
+    "meaning": "recept",
+    "example": "Dame la receta. – Ge mig receptet."
+   }
+  ],
+  "tip": [
+   "Till vardags — la comida; på förpackningen — alimentos.",
+   "Favoriträtt — plato favorito."
+  ],
+  "important": [
+   "En viss rätt på menyn är el plato, inte la comida.",
+   "Comida är femininum, alimento maskulinum."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "El alimento",
+      "alimentos",
+      "la comida",
+      "La comida",
+      "alimento",
+      "comida"
+     ],
+     "purple": [
+      "mat",
+      "måltid"
+     ]
+    },
+    {
+     "blue": [
+      "Comida",
+      "comida"
+     ],
+     "purple": [
+      "mat"
+     ]
+    },
+    {
+     "blue": [
+      "El alimento",
+      "alimento",
+      "comida"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "La comida",
+       "comida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "La comida",
+       "comida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Lunchen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alimentos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "livsmedel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alimento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "livsmedel"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el plato"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rätt",
+       "tallrik"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la cena"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "middag",
+       "kvällsmat"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la receta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "recept"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "alimentos",
+      "la comida",
+      "comida"
+     ]
+    },
+    {
+     "blue": [
+      "plato"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la comida",
+      "el plato",
+      "comida",
+      "plato"
+     ],
+     "purple": [
+      "rätt"
+     ]
+    },
+    {
+     "blue": [
+      "alimento",
+      "Comida"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:692",
+  "level": "A1",
+  "de": "Gemüse",
+  "es": "la verdura",
+  "type": "DE",
+  "translation": "grönsaker",
+  "forms": [
+   "verdura",
+   "verduras",
+   "hortalizas"
+  ],
+  "explanation": [
+   "Grundidé: la verdura betyder ”grönsak”; oftast säger man plural las verduras (grönsaker): Como muchas verduras.",
+   "Ofta särskilt gröna bladgrönsaker; i vidare mening kallas alla grönsaker också las hortalizas.",
+   "Grönsakssoppa — sopa de verduras."
+  ],
+  "examples": [
+   {
+    "es": "Hay que comer más verduras.",
+    "lv": "Man måste äta mer grönsaker."
+   },
+   {
+    "es": "Compro la verdura en el mercado.",
+    "lv": "Grönsakerna köper jag på torget."
+   },
+   {
+    "es": "Hoy hay sopa de verduras.",
+    "lv": "I dag blir det grönsakssoppa."
+   },
+   {
+    "es": "A mi hijo no le gustan las verduras.",
+    "lv": "Min son tycker inte om grönsaker."
+   },
+   {
+    "es": "El tomate y la cebolla son hortalizas.",
+    "lv": "Tomat och lök är grönsaker."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la fruta",
+    "meaning": "frukt",
+    "example": "Me gusta la fruta. – Jag tycker om frukt."
+   },
+   {
+    "word": "la ensalada",
+    "meaning": "sallad",
+    "example": "Una ensalada mixta. – En blandad sallad."
+   },
+   {
+    "word": "las legumbres",
+    "meaning": "baljväxter",
+    "example": "Las lentejas son legumbres. – Linser är baljväxter."
+   }
+  ],
+  "tip": [
+   "Svenskans ”grönsaker” — på spanska oftast las verduras.",
+   "Även kollektivt i singular: la verdura (grönsaker i allmänhet)."
+  ],
+  "important": [
+   "Kryddgrönt (örter) heter på spanska las hierbas.",
+   "Verdura är femininum: las verduras frescas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la verdura",
+      "verduras",
+      "verdura"
+     ],
+     "purple": [
+      "grönsak",
+      "grönsaker"
+     ]
+    },
+    {
+     "blue": [
+      "hortalizas"
+     ],
+     "purple": [
+      "grönsaker"
+     ]
+    },
+    {
+     "blue": [
+      "verduras"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "verduras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "grönsaker"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la verdura",
+       "verdura"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Grönsakerna"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "verduras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "grönsakssoppa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "verduras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "grönsaker"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hortalizas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "grönsaker"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la fruta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "frukt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la ensalada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sallad"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "las legumbres"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "baljväxter"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "verduras"
+     ],
+     "purple": [
+      "grönsaker"
+     ]
+    },
+    {
+     "blue": [
+      "la verdura",
+      "verdura"
+     ],
+     "purple": [
+      "grönsaker"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "verduras",
+      "Verdura"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:693",
+  "level": "A1",
+  "de": "Obst",
+  "es": "la fruta",
+  "type": "DE",
+  "translation": "frukt",
+  "forms": [
+   "fruta",
+   "frutas",
+   "frutería"
+  ],
+  "explanation": [
+   "Grundidé: la fruta betyder ”frukt” i allmänhet (singular): Como mucha fruta. Olika sorters frukt — las frutas.",
+   "Frukthandel — la frutería; fruktsallad — la macedonia.",
+   "Mängd uttrycks med singular: mucha fruta, poca fruta."
+  ],
+  "examples": [
+   {
+    "es": "Como fruta todos los días.",
+    "lv": "Jag äter frukt varje dag."
+   },
+   {
+    "es": "De postre hay fruta.",
+    "lv": "Till efterrätt blir det frukt."
+   },
+   {
+    "es": "La naranja es mi fruta favorita.",
+    "lv": "Apelsin är min favoritfrukt."
+   },
+   {
+    "es": "Compro fruta en la frutería.",
+    "lv": "Jag köper frukt i frukthandeln."
+   },
+   {
+    "es": "Las frutas tropicales son caras.",
+    "lv": "Tropiska frukter är dyra."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la verdura",
+    "meaning": "grönsaker",
+    "example": "Más verdura, por favor. – Mer grönsaker, tack."
+   },
+   {
+    "word": "el fruto",
+    "meaning": "frukt (botaniskt); resultat",
+    "example": "Es el fruto de su trabajo. – Det är frukten av hans arbete."
+   },
+   {
+    "word": "el zumo",
+    "meaning": "juice",
+    "example": "Un zumo de fruta. – En fruktjuice."
+   }
+  ],
+  "tip": [
+   "Frukt i allmänhet — la fruta (singular).",
+   "Favoritfrukt — fruta favorita."
+  ],
+  "important": [
+   "Liksom svenskans ”frukt” står ordet oftast i singular: Me gusta la fruta.",
+   "El fruto är ett botaniskt eller bildligt ord, inte frukten på torget."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la fruta",
+      "frutas",
+      "fruta"
+     ],
+     "purple": [
+      "frukt"
+     ]
+    },
+    {
+     "blue": [
+      "frutería"
+     ]
+    },
+    {
+     "blue": [
+      "fruta"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fruta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "frukt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fruta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "frukt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fruta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "favoritfrukt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "frutería",
+       "fruta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "frukt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "frutas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "frukter"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la verdura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "grönsaker"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el fruto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "frukt",
+       "resultat"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el zumo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "juice"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "la fruta",
+      "fruta"
+     ],
+     "purple": [
+      "Frukt"
+     ]
+    },
+    {
+     "blue": [
+      "fruta"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la fruta",
+      "fruta"
+     ],
+     "purple": [
+      "frukt"
+     ]
+    },
+    {
+     "blue": [
+      "El fruto",
+      "fruto"
+     ],
+     "purple": [
+      "frukten"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:694",
+  "level": "A1",
+  "de": "Ferien",
+  "es": "las vacaciones",
+  "type": "DE",
+  "translation": "semester; lov",
+  "forms": [
+   "vacaciones",
+   "de vacaciones"
+  ],
+  "explanation": [
+   "Grundidé: las vacaciones betyder ”lov” (i skolan) och ”semester” (från arbetet). Ordet står alltid i plural.",
+   "Vara på semester — estar de vacaciones; åka på semester — irse de vacaciones.",
+   "Helgdag, ledig dag — el día festivo eller el día libre."
+  ],
+  "examples": [
+   {
+    "es": "¿Dónde vas de vacaciones?",
+    "lv": "Vart åker du på semester?"
+   },
+   {
+    "es": "Estoy de vacaciones hasta el lunes.",
+    "lv": "Jag har semester till måndag."
+   },
+   {
+    "es": "Las vacaciones de verano son largas.",
+    "lv": "Sommarlovet är långt."
+   },
+   {
+    "es": "¡Felices vacaciones!",
+    "lv": "Trevlig semester!"
+   },
+   {
+    "es": "Mañana es festivo.",
+    "lv": "I morgon är det helgdag."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el viaje",
+    "meaning": "resa",
+    "example": "Fue un viaje precioso. – Det var en underbar resa."
+   },
+   {
+    "word": "el puente",
+    "meaning": "långhelg",
+    "example": "Este puente vamos a la playa. – Den här långhelgen åker vi till stranden."
+   },
+   {
+    "word": "el fin de semana",
+    "meaning": "helg",
+    "example": "Buen fin de semana. – Trevlig helg."
+   }
+  ],
+  "tip": [
+   "Alltid plural: las vacaciones.",
+   "På semester — de vacaciones."
+  ],
+  "important": [
+   "Singular la vacación används nästan aldrig.",
+   "Adjektivet står i plural: unas vacaciones tranquilas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "las vacaciones",
+      "vacaciones"
+     ],
+     "purple": [
+      "semester",
+      "lov"
+     ]
+    },
+    {
+     "blue": [
+      "de vacaciones",
+      "vacaciones"
+     ],
+     "purple": [
+      "semester"
+     ]
+    },
+    {
+     "purple": [
+      "Helgdag"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "de vacaciones",
+       "vacaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "semester"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de vacaciones",
+       "vacaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "semester"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Las vacaciones",
+       "vacaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sommarlovet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vacaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "semester"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "festivo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "helgdag"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el viaje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "resa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el puente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "långhelg"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el fin de semana"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "helg"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "las vacaciones",
+      "vacaciones"
+     ]
+    },
+    {
+     "blue": [
+      "de vacaciones",
+      "vacaciones"
+     ],
+     "purple": [
+      "semester"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "vacaciones"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:698",
+  "level": "A1",
+  "de": "Uhr",
+  "es": "el reloj",
+  "type": "DE",
+  "translation": "klocka",
+  "forms": [
+   "reloj",
+   "relojes"
+  ],
+  "explanation": [
+   "Grundidé: el reloj betyder ”klocka” — armbandsur eller väggklocka. Plural: los relojes.",
+   "Ett j i slutet av ordet uttalas ofta knappt: [relo].",
+   "Vad klockan är frågar man med hora: ¿Qué hora es? — inte med reloj."
+  ],
+  "examples": [
+   {
+    "es": "Mi reloj va adelantado.",
+    "lv": "Min klocka går före."
+   },
+   {
+    "es": "Me han regalado un reloj.",
+    "lv": "Jag har fått en klocka i present."
+   },
+   {
+    "es": "Hay un reloj en la pared.",
+    "lv": "Det hänger en klocka på väggen."
+   },
+   {
+    "es": "¿Qué hora es? No llevo reloj.",
+    "lv": "Vad är klockan? Jag har ingen klocka på mig."
+   },
+   {
+    "es": "Venden relojes antiguos.",
+    "lv": "De säljer gamla klockor."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la hora",
+    "meaning": "klockslag; timme",
+    "example": "¿Tienes hora? – Vet du vad klockan är?"
+   },
+   {
+    "word": "el despertador",
+    "meaning": "väckarklocka",
+    "example": "Pon el despertador. – Ställ väckarklockan."
+   },
+   {
+    "word": "el minuto",
+    "meaning": "minut",
+    "example": "Espera un minuto. – Vänta en minut."
+   }
+  ],
+  "tip": [
+   "Apparat — reloj; tid — hora.",
+   "Plural: relojes."
+  ],
+  "important": [
+   "Säg inte ¿Qué reloj es?; rätt: ¿Qué hora es?",
+   "Klockan går före / efter — va adelantado / atrasado."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el reloj",
+      "relojes",
+      "reloj"
+     ],
+     "purple": [
+      "klocka"
+     ]
+    },
+    {},
+    {
+     "blue": [
+      "reloj",
+      "hora"
+     ],
+     "purple": [
+      "klockan"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "reloj"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "klocka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reloj"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "klocka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reloj"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "klocka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reloj"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "klocka",
+       "klockan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "relojes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "klockor"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la hora"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "klockslag",
+       "timme"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el despertador"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "väckarklocka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el minuto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "minut"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "reloj",
+      "hora"
+     ]
+    },
+    {
+     "blue": [
+      "relojes"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "reloj",
+      "hora"
+     ]
+    },
+    {
+     "purple": [
+      "Klockan"
+     ]
+    }
+   ]
+  }
+ }
+]

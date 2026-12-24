@@ -1,0 +1,8813 @@
+[
+ {
+  "id": "b1:27",
+  "level": "B1",
+  "de": "allergisch",
+  "es": "alérgico",
+  "type": "PREP",
+  "translation": "αλλεργικός",
+  "forms": [
+   "alérgico",
+   "alérgica",
+   "alergia",
+   "intolerante",
+   "sensible"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το alérgico σημαίνει «αλλεργικός». Σε τι — με την πρόθεση a: Soy alérgica al polen (Είμαι αλλεργική στη γύρη).",
+   "Μορφές: alérgico, alérgica, alérgicos, alérgicas. Η αλλεργία — la alergia: Tengo alergia a los gatos.",
+   "Για δυσανεξία (σε τρόφιμα) — intolerante a: Soy intolerante a la lactosa."
+  ],
+  "examples": [
+   {
+    "es": "Soy alérgico a los frutos secos.",
+    "lv": "Είμαι αλλεργικός στους ξηρούς καρπούς."
+   },
+   {
+    "es": "Mi hija es alérgica al pelo de gato.",
+    "lv": "Η κόρη μου είναι αλλεργική στο τρίχωμα της γάτας."
+   },
+   {
+    "es": "Tengo alergia a la penicilina.",
+    "lv": "Έχω αλλεργία στην πενικιλίνη."
+   },
+   {
+    "es": "¿Eres alérgico a algún medicamento?",
+    "lv": "Είσαι αλλεργικός σε κάποιο φάρμακο;"
+   },
+   {
+    "es": "Mi hermano es intolerante al gluten.",
+    "lv": "Ο αδελφός μου έχει δυσανεξία στη γλουτένη."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la alergia",
+    "meaning": "αλλεργία",
+    "example": "En primavera tengo alergia. – Την άνοιξη έχω αλλεργία."
+   },
+   {
+    "word": "intolerante",
+    "meaning": "με δυσανεξία",
+    "example": "Es intolerante a la lactosa. – Έχει δυσανεξία στη λακτόζη."
+   },
+   {
+    "word": "sensible",
+    "meaning": "ευαίσθητος",
+    "example": "Tengo la piel sensible. – Έχω ευαίσθητο δέρμα."
+   }
+  ],
+  "tip": [
+   "Σε τι — με την πρόθεση a: alérgico a, alergia a.",
+   "«Είμαι αλλεργικός» ή «έχω αλλεργία» — Soy alérgico ή Tengo alergia."
+  ],
+  "important": [
+   "Μη λες alérgico contra· σωστό: alérgico a.",
+   "Το a + el γίνεται al: alérgico al polen."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "alérgico",
+      "alérgica"
+     ],
+     "purple": [
+      "αλλεργικός",
+      "αλλεργική"
+     ]
+    },
+    {
+     "blue": [
+      "la alergia",
+      "alérgico",
+      "alérgica",
+      "alergia"
+     ],
+     "purple": [
+      "αλλεργία"
+     ]
+    },
+    {
+     "blue": [
+      "intolerante"
+     ],
+     "purple": [
+      "δυσανεξία"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "alérgico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "αλλεργικός"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alérgica"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "αλλεργική"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alergia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "αλλεργία"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alérgico"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "αλλεργικός"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "intolerante"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "δυσανεξία"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la alergia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "αλλεργία"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "intolerante"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "με δυσανεξία"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sensible"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ευαίσθητος"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "alérgico",
+      "alergia"
+     ]
+    },
+    {
+     "blue": [
+      "alérgico",
+      "alergia"
+     ],
+     "purple": [
+      "αλλεργικός",
+      "αλλεργία"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "alérgico"
+     ]
+    },
+    {
+     "blue": [
+      "alérgico"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:33",
+  "level": "B1",
+  "de": "anfeuern",
+  "es": "alentar",
+  "type": "IRREG",
+  "translation": "εμψυχώνω; ενθαρρύνω",
+  "forms": [
+   "alentar",
+   "alienta",
+   "alientan",
+   "alentaba",
+   "animar",
+   "aliento"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το alentar σημαίνει εμψυχώνω, ενθαρρύνω κάποιον (για παράδειγμα, έναν αθλητή): El público alienta al equipo.",
+   "Κλίνεται με αλλαγή e → ie: aliento, alientas, alienta, alentamos, alentáis, alientan· subjuntivo que aliente.",
+   "Στην καθημερινή ομιλία λέγεται πιο συχνά animar: ¡Vamos a animar al equipo! Για να παρακινήσεις κάποιον να κάνει κάτι — alentar a + απαρέμφατο: Me alentó a seguir."
+  ],
+  "examples": [
+   {
+    "es": "Los aficionados alientan a su equipo.",
+    "lv": "Οι οπαδοί εμψυχώνουν την ομάδα τους."
+   },
+   {
+    "es": "Mi madre me alentaba siempre.",
+    "lv": "Η μητέρα μου με ενθάρρυνε πάντα."
+   },
+   {
+    "es": "La profesora nos alienta a leer más.",
+    "lv": "Η δασκάλα μας ενθαρρύνει να διαβάζουμε περισσότερο."
+   },
+   {
+    "es": "¡Vamos a animar a los corredores!",
+    "lv": "Πάμε να δώσουμε κουράγιο στους δρομείς!"
+   },
+   {
+    "es": "Me quedé sin aliento.",
+    "lv": "Μου κόπηκε η ανάσα."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "animar",
+    "meaning": "δίνω κουράγιο",
+    "example": "Anímate, todo saldrá bien. – Κουράγιο, όλα θα πάνε καλά."
+   },
+   {
+    "word": "apoyar",
+    "meaning": "υποστηρίζω",
+    "example": "Te apoyo en todo. – Σε υποστηρίζω σε όλα."
+   },
+   {
+    "word": "el aliento",
+    "meaning": "ανάσα; ενθάρρυνση",
+    "example": "Necesito un poco de aliento. – Χρειάζομαι λίγη ενθάρρυνση."
+   }
+  ],
+  "tip": [
+   "Στον αθλητισμό, στην καθημερινή ομιλία — animar· στον γραπτό λόγο — alentar.",
+   "Παρακινώ κάποιον να κάνει κάτι — alentar a + απαρέμφατο."
+  ],
+  "important": [
+   "Στον ενεστώτα ie: alienta, όχι alenta.",
+   "Μετά το alentar a que — subjuntivo: Nos alientan a que participemos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "alentar",
+      "alienta"
+     ],
+     "purple": [
+      "εμψυχώνω",
+      "ενθαρρύνω"
+     ]
+    },
+    {
+     "blue": [
+      "alientan",
+      "aliento",
+      "alienta"
+     ]
+    },
+    {
+     "blue": [
+      "alentar",
+      "animar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "alientan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εμψυχώνουν"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alentaba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ενθάρρυνε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alienta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ενθαρρύνει"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "animar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "δώσουμε κουράγιο"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aliento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ανάσα"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "animar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "δίνω κουράγιο"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "apoyar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "υποστηρίζω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el aliento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ανάσα",
+       "ενθάρρυνση"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "alentar",
+      "animar"
+     ]
+    },
+    {
+     "blue": [
+      "alentar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "alienta"
+     ]
+    },
+    {
+     "blue": [
+      "alientan",
+      "alentar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:49",
+  "level": "B1",
+  "de": "abgehen",
+  "es": "irse",
+  "type": "IRREG",
+  "translation": "φεύγω; αποχωρώ",
+  "forms": [
+   "irse",
+   "se fue",
+   "me voy",
+   "vete",
+   "vámonos",
+   "nos vamos",
+   "se va",
+   "salir"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το irse σημαίνει φεύγω (απομακρύνομαι από ένα μέρος): Me voy. Το ir χωρίς το se σημαίνει «πηγαίνω κάπου»: Voy a casa.",
+   "Κλίνεται όπως το ir: me voy, te vas, se va, nos vamos· indefinido me fui, se fue· προστακτική vete, idos (στον προφορικό λόγο iros), vámonos.",
+   "Στον προφορικό λόγο το irse λέγεται και για πράγματα: Se fue la luz (Κόπηκε το ρεύμα). Se me fue la cabeza (Ζαλίστηκα)."
+  ],
+  "examples": [
+   {
+    "es": "Ya es tarde, me voy.",
+    "lv": "Είναι ήδη αργά, φεύγω."
+   },
+   {
+    "es": "El tren se fue sin nosotros.",
+    "lv": "Το τρένο έφυγε χωρίς εμάς."
+   },
+   {
+    "es": "¡Vete de aquí!",
+    "lv": "Φύγε από εδώ!"
+   },
+   {
+    "es": "Vámonos, que llegamos tarde.",
+    "lv": "Πάμε να φύγουμε, γιατί θα αργήσουμε."
+   },
+   {
+    "es": "Se va de vacaciones mañana.",
+    "lv": "Αύριο φεύγει για διακοπές."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ir",
+    "meaning": "πηγαίνω (κάπου)",
+    "example": "Voy al trabajo. – Πηγαίνω στη δουλειά."
+   },
+   {
+    "word": "salir",
+    "meaning": "βγαίνω",
+    "example": "Salgo de casa a las ocho. – Βγαίνω από το σπίτι στις οχτώ."
+   },
+   {
+    "word": "marcharse",
+    "meaning": "αναχωρώ",
+    "example": "Se marchó sin decir nada. – Έφυγε χωρίς να πει τίποτα."
+   }
+  ],
+  "tip": [
+   "Φεύγω — irse· πηγαίνω κάπου — ir a.",
+   "Πάμε! (φεύγουμε) — ¡Vámonos!"
+  ],
+  "important": [
+   "Προστακτική: vete (Φύγε!), όχι vaste.",
+   "Το vámonos γράφεται χωρίς το s πριν από το nos: όχι vámosnos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Me voy",
+      "irse",
+      "ir"
+     ],
+     "purple": [
+      "φεύγω",
+      "πηγαίνω"
+     ]
+    },
+    {
+     "blue": [
+      "nos vamos",
+      "vámonos",
+      "se fue",
+      "me voy",
+      "se va",
+      "vete",
+      "ir"
+     ]
+    },
+    {
+     "blue": [
+      "Se fue",
+      "irse"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "me voy"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "φεύγω"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se fue"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "έφυγε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Vete"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Φύγε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Vámonos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "φύγουμε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se va"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "φεύγει"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "πηγαίνω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "salir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "βγαίνω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "marcharse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "αναχωρώ"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "irse",
+      "ir"
+     ],
+     "purple": [
+      "Φεύγω",
+      "πηγαίνω"
+     ]
+    },
+    {
+     "blue": [
+      "Vámonos"
+     ],
+     "purple": [
+      "φεύγουμε"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "vete"
+     ],
+     "purple": [
+      "Φύγε"
+     ]
+    },
+    {
+     "blue": [
+      "vámonos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:51",
+  "level": "B1",
+  "de": "abhalten",
+  "es": "disuadir",
+  "type": "PREP",
+  "translation": "αποτρέπω; μεταπείθω",
+  "forms": [
+   "disuadir",
+   "disuadieron",
+   "disuadir de",
+   "impedir",
+   "convencer"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το disuadir σημαίνει μεταπείθω, αποτρέπω κάποιον από κάτι. Από τι — de + απαρέμφατο: La disuadieron de viajar sola.",
+   "Ομαλό ρήμα. Το αντίθετο — convencer de (πείθω).",
+   "Εμποδίζω, δεν αφήνω (σωματικά) — impedir: La lluvia nos impidió salir."
+  ],
+  "examples": [
+   {
+    "es": "Sus padres lo disuadieron de dejar los estudios.",
+    "lv": "Οι γονείς του τον μετέπεισαν να μην παρατήσει τις σπουδές."
+   },
+   {
+    "es": "Intenté disuadirla, pero no me escuchó.",
+    "lv": "Προσπάθησα να τη μεταπείσω, αλλά δεν με άκουσε."
+   },
+   {
+    "es": "Nadie me va a disuadir de hacerlo.",
+    "lv": "Κανείς δεν θα με αποτρέψει από το να το κάνω."
+   },
+   {
+    "es": "Me convenció de ir a la fiesta.",
+    "lv": "Με έπεισε να πάω στο πάρτι."
+   },
+   {
+    "es": "El tráfico nos impidió llegar a tiempo.",
+    "lv": "Η κίνηση μας εμπόδισε να φτάσουμε στην ώρα μας."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "convencer de",
+    "meaning": "πείθω",
+    "example": "La convencí de venir. – Την έπεισα να έρθει."
+   },
+   {
+    "word": "impedir",
+    "meaning": "εμποδίζω; δεν αφήνω",
+    "example": "El ruido me impide dormir. – Ο θόρυβος δεν με αφήνει να κοιμηθώ."
+   },
+   {
+    "word": "desanimar",
+    "meaning": "αποθαρρύνω",
+    "example": "No te desanimes. – Μην αποθαρρύνεσαι."
+   }
+  ],
+  "tip": [
+   "Αποτρέπω από — disuadir de· πείθω — convencer de.",
+   "Και στις δύο περιπτώσεις — de + απαρέμφατο."
+  ],
+  "important": [
+   "Μη λες disuadir a hacer· σωστό: disuadir de hacer.",
+   "Το impedir σημαίνει «εμποδίζω», όχι «μεταπείθω»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "disuadieron",
+      "disuadir"
+     ],
+     "purple": [
+      "μεταπείθω",
+      "αποτρέπω"
+     ]
+    },
+    {
+     "blue": [
+      "convencer de",
+      "convencer"
+     ],
+     "purple": [
+      "πείθω"
+     ]
+    },
+    {
+     "blue": [
+      "impedir"
+     ],
+     "purple": [
+      "Εμποδίζω"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "disuadieron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "μετέπεισαν"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "μεταπείσω"
+      ]
+     },
+     "es": {
+      "blue": [
+       "disuadirla"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "disuadir de",
+       "disuadir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "αποτρέψει"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "έπεισε"
+      ]
+     },
+     "es": {
+      "blue": [
+       "convenció"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "εμπόδισε"
+      ]
+     },
+     "es": {
+      "blue": [
+       "impidió"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "convencer de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "πείθω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "impedir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "εμποδίζω",
+       "δεν αφήνω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "desanimar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "αποθαρρύνω"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "convencer de",
+      "disuadir de",
+      "convencer",
+      "disuadir"
+     ],
+     "purple": [
+      "Αποτρέπω",
+      "πείθω"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "disuadir de",
+      "disuadir"
+     ]
+    },
+    {
+     "blue": [
+      "impedir"
+     ],
+     "purple": [
+      "εμποδίζω",
+      "μεταπείθω"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:53",
+  "level": "B1",
+  "de": "abhängen",
+  "es": "depender de",
+  "type": "PREP",
+  "translation": "εξαρτώμαι από",
+  "forms": [
+   "depender de",
+   "depende",
+   "depende de",
+   "dependemos",
+   "depende del",
+   "colgar"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το depender de σημαίνει «εξαρτώμαι από»: Todo depende del tiempo. Πάντα με την πρόθεση de.",
+   "Ομαλό ρήμα. Μόνο του, σε απάντηση: Depende (Εξαρτάται).",
+   "Αν ακολουθεί πλάγια ερώτηση — depende de si…: Depende de si llueve."
+  ],
+  "examples": [
+   {
+    "es": "El precio depende de la temporada.",
+    "lv": "Η τιμή εξαρτάται από την εποχή."
+   },
+   {
+    "es": "¿Vienes mañana? Depende.",
+    "lv": "Έρχεσαι αύριο; Εξαρτάται."
+   },
+   {
+    "es": "Depende de ti.",
+    "lv": "Εξαρτάται από σένα."
+   },
+   {
+    "es": "Dependemos mucho del turismo.",
+    "lv": "Εξαρτόμαστε πολύ από τον τουρισμό."
+   },
+   {
+    "es": "Depende de si tengo tiempo.",
+    "lv": "Εξαρτάται από το αν έχω χρόνο."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dependiente",
+    "meaning": "εξαρτημένος; πωλητής",
+    "example": "Es dependiente de sus padres. – Είναι εξαρτημένος από τους γονείς του."
+   },
+   {
+    "word": "colgar",
+    "meaning": "κρέμομαι",
+    "example": "La lámpara cuelga del techo. – Η λάμπα κρέμεται από το ταβάνι."
+   },
+   {
+    "word": "según",
+    "meaning": "ανάλογα με",
+    "example": "Según el día. – Ανάλογα με τη μέρα."
+   }
+  ],
+  "tip": [
+   "Εξαρτάται από — depender de.",
+   "Σύντομη απάντηση: ¡Depende!"
+  ],
+  "important": [
+   "Μη λες depende en· σωστό: depende de.",
+   "Το de + el γίνεται del: depende del tiempo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "depende del",
+      "depender de",
+      "depende"
+     ],
+     "purple": [
+      "εξαρτώμαι από"
+     ]
+    },
+    {
+     "blue": [
+      "Depende"
+     ],
+     "purple": [
+      "Εξαρτάται"
+     ]
+    },
+    {
+     "blue": [
+      "depende de",
+      "Depende de",
+      "depende",
+      "Depende"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "depende de",
+       "depende"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εξαρτάται από"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Depende"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Εξαρτάται"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Depende de",
+       "Depende"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Εξαρτάται από"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Dependemos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Εξαρτόμαστε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Depende de",
+       "Depende"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Εξαρτάται"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dependiente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "εξαρτημένος",
+       "πωλητής"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "colgar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κρέμομαι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "según"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ανάλογα με"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "depender de"
+     ],
+     "purple": [
+      "Εξαρτάται από"
+     ]
+    },
+    {
+     "blue": [
+      "Depende"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "depende de",
+      "depende"
+     ]
+    },
+    {
+     "blue": [
+      "depende del",
+      "depende"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:61",
+  "level": "B1",
+  "de": "ablehnen",
+  "es": "rechazar",
+  "type": "SUBJ",
+  "translation": "απορρίπτω",
+  "forms": [
+   "rechazar",
+   "rechazó",
+   "rechazamos",
+   "rechazo",
+   "rechazaron",
+   "cerrara",
+   "negarse a",
+   "decir que no"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το rechazar σημαίνει απορρίπτω (μια προσφορά, μια πρόσκληση, μια πρόταση): Rechazó la oferta. Αν ακολουθεί πρόταση με το que — subjuntivo: Rechazó que se cerrara el centro.",
+   "Στη γραφή z → c πριν από το e: rechacé, que rechace. Η απόρριψη — el rechazo.",
+   "Αρνούμαι να κάνω κάτι — negarse a: Se negó a pagar. Στην καθημερινή ομιλία — decir que no."
+  ],
+  "examples": [
+   {
+    "es": "Rechazó la invitación con educación.",
+    "lv": "Απέρριψε την πρόσκληση ευγενικά."
+   },
+   {
+    "es": "Rechazamos su propuesta.",
+    "lv": "Απορρίψαμε την πρότασή του."
+   },
+   {
+    "es": "Los vecinos rechazaron que se cerrara la escuela.",
+    "lv": "Οι κάτοικοι αντιτάχθηκαν στο κλείσιμο του σχολείου."
+   },
+   {
+    "es": "Se negó a firmar el contrato.",
+    "lv": "Αρνήθηκε να υπογράψει το συμβόλαιο."
+   },
+   {
+    "es": "Le pedí ayuda y me dijo que no.",
+    "lv": "Του ζήτησα βοήθεια και μου είπε όχι."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "negarse a",
+    "meaning": "αρνούμαι",
+    "example": "Se negó a hablar. – Αρνήθηκε να μιλήσει."
+   },
+   {
+    "word": "aceptar",
+    "meaning": "δέχομαι",
+    "example": "Acepto tu oferta. – Δέχομαι την προσφορά σου."
+   },
+   {
+    "word": "el rechazo",
+    "meaning": "απόρριψη",
+    "example": "Sufrió un rechazo. – Τον απέρριψαν."
+   }
+  ],
+  "tip": [
+   "Απορρίπτω μια προσφορά — rechazar· αρνούμαι να κάνω κάτι — negarse a.",
+   "Σύνταξη: rechazar que + subjuntivo."
+  ],
+  "important": [
+   "Μετά το rechazar que — subjuntivo: que se cerrara.",
+   "Γραφή: rechacé, όχι rechazé."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "rechazar",
+      "cerrara",
+      "Rechazó"
+     ],
+     "purple": [
+      "απορρίπτω"
+     ]
+    },
+    {
+     "blue": [
+      "el rechazo",
+      "rechazo"
+     ],
+     "purple": [
+      "απόρριψη"
+     ]
+    },
+    {
+     "blue": [
+      "decir que no",
+      "negarse a"
+     ],
+     "purple": [
+      "Αρνούμαι"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Rechazó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Απέρριψε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Rechazamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Απορρίψαμε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rechazaron",
+       "cerrara"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "αντιτάχθηκαν"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "Αρνήθηκε"
+      ]
+     },
+     "es": {
+      "blue": [
+       "negó"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "είπε όχι"
+      ]
+     },
+     "es": {
+      "blue": [
+       "dijo que no"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "negarse a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "αρνούμαι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aceptar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "δέχομαι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el rechazo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "απόρριψη"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "negarse a",
+      "rechazar"
+     ],
+     "purple": [
+      "Απορρίπτω",
+      "αρνούμαι"
+     ]
+    },
+    {
+     "blue": [
+      "rechazar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "rechazar",
+      "cerrara"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "b1:69",
+  "level": "B1",
+  "de": "abreißen",
+  "es": "demoler",
+  "type": "IRREG",
+  "translation": "κατεδαφίζω; γκρεμίζω",
+  "forms": [
+   "demoler",
+   "demuelen",
+   "demolido",
+   "demolieron",
+   "derribar",
+   "arrancar",
+   "demolición"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το demoler σημαίνει «κατεδαφίζω» (ένα κτίριο, μια γέφυρα): Van a demoler el edificio viejo.",
+   "Κλίνεται με αλλαγή o → ue: demuelo, demueles, demuele, demolemos, demoléis, demuelen· subjuntivo que demuela. Η κατεδάφιση — la demolición.",
+   "Παρόμοιο — derribar (ρίχνω κάτω, γκρεμίζω). Ξεριζώνω, σκίζω (ένα φύλλο, ένα φυτό) — arrancar."
+  ],
+  "examples": [
+   {
+    "es": "Demuelen la vieja fábrica la semana que viene.",
+    "lv": "Θα κατεδαφίσουν το παλιό εργοστάσιο την επόμενη εβδομάδα."
+   },
+   {
+    "es": "El puente fue demolido en 1990.",
+    "lv": "Η γέφυρα κατεδαφίστηκε το 1990."
+   },
+   {
+    "es": "Demolieron la casa para construir un hotel.",
+    "lv": "Γκρέμισαν το σπίτι για να χτίσουν ξενοδοχείο."
+   },
+   {
+    "es": "El viento derribó varios árboles.",
+    "lv": "Ο αέρας έριξε αρκετά δέντρα."
+   },
+   {
+    "es": "Arranca la hoja del calendario.",
+    "lv": "Σκίσε το φύλλο του ημερολογίου."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "derribar",
+    "meaning": "ρίχνω κάτω; γκρεμίζω",
+    "example": "Derribaron el muro. – Γκρέμισαν τον τοίχο."
+   },
+   {
+    "word": "arrancar",
+    "meaning": "ξεριζώνω; σκίζω (φύλλο)",
+    "example": "Arrancó las malas hierbas. – Ξερίζωσε τα αγριόχορτα."
+   },
+   {
+    "word": "construir",
+    "meaning": "χτίζω; κατασκευάζω",
+    "example": "Construirán un parque. – Θα κατασκευάσουν ένα πάρκο."
+   }
+  ],
+  "tip": [
+   "Κτίριο — demoler ή derribar· φύλλο, φυτό — arrancar.",
+   "Η κατεδάφιση — la demolición."
+  ],
+  "important": [
+   "Στον ενεστώτα ue: demuele, όχι demole.",
+   "Το participio είναι ομαλό: demolido."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "demoler"
+     ],
+     "purple": [
+      "κατεδαφίζω"
+     ]
+    },
+    {
+     "blue": [
+      "demolición",
+      "demuelen"
+     ],
+     "purple": [
+      "κατεδάφιση"
+     ]
+    },
+    {
+     "blue": [
+      "arrancar",
+      "derribar"
+     ],
+     "purple": [
+      "ρίχνω κάτω",
+      "γκρεμίζω",
+      "Ξεριζώνω"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Demuelen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Θα κατεδαφίσουν"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "demolido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κατεδαφίστηκε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Demolieron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Γκρέμισαν"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "έριξε"
+      ]
+     },
+     "es": {
+      "blue": [
+       "derribó"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "Σκίσε"
+      ]
+     },
+     "es": {
+      "blue": [
+       "Arranca"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "derribar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ρίχνω κάτω",
+       "γκρεμίζω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "arrancar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ξεριζώνω",
+       "σκίζω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "construir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "χτίζω",
+       "κατασκευάζω"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "arrancar",
+      "derribar",
+      "demoler"
+     ]
+    },
+    {
+     "blue": [
+      "demolición"
+     ],
+     "purple": [
+      "κατεδάφιση"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "demolido"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:70",
+  "level": "B1",
+  "de": "Absatz",
+  "es": "el párrafo",
+  "type": "DE",
+  "translation": "παράγραφος",
+  "forms": [
+   "párrafo",
+   "párrafos",
+   "tacón",
+   "punto y aparte",
+   "ventas"
+  ],
+  "explanation": [
+   "Βασική ιδέα: η λέξη el párrafo σημαίνει «παράγραφος» σε ένα κείμενο: Lee el primer párrafo.",
+   "Αρσενικό· στον πληθυντικό los párrafos. Νέα παράγραφος στην υπαγόρευση — punto y aparte.",
+   "Σε άλλες σημασίες: το τακούνι του παπουτσιού — el tacón· οι πωλήσεις — las ventas."
+  ],
+  "examples": [
+   {
+    "es": "El texto tiene cuatro párrafos.",
+    "lv": "Το κείμενο έχει τέσσερις παραγράφους."
+   },
+   {
+    "es": "Lee el último párrafo en voz alta.",
+    "lv": "Διάβασε δυνατά την τελευταία παράγραφο."
+   },
+   {
+    "es": "Aquí va punto y aparte.",
+    "lv": "Εδώ μπαίνει τελεία και νέα παράγραφος."
+   },
+   {
+    "es": "Lleva zapatos de tacón.",
+    "lv": "Φοράει παπούτσια με τακούνι."
+   },
+   {
+    "es": "Las ventas han subido este año.",
+    "lv": "Φέτος οι πωλήσεις έχουν αυξηθεί."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el tacón",
+    "meaning": "τακούνι (παπουτσιού)",
+    "example": "Se me rompió el tacón. – Μου έσπασε το τακούνι."
+   },
+   {
+    "word": "la línea",
+    "meaning": "γραμμή (κειμένου)",
+    "example": "Escribe dos líneas. – Γράψε δύο γραμμές."
+   },
+   {
+    "word": "el apartado",
+    "meaning": "σημείο, ενότητα (σε έγγραφο)",
+    "example": "Véase el apartado 3. – Βλέπε το σημείο 3."
+   }
+  ],
+  "tip": [
+   "Σε κείμενο — el párrafo· σε παπούτσι — el tacón.",
+   "Νέα παράγραφος — punto y aparte."
+  ],
+  "important": [
+   "Η λέξη párrafo γράφεται με τόνο στο á και με δύο r.",
+   "Η φτέρνα του ποδιού είναι el talón· το τακούνι του παπουτσιού — el tacón."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el párrafo",
+      "párrafo"
+     ],
+     "purple": [
+      "παράγραφος"
+     ]
+    },
+    {
+     "blue": [
+      "punto y aparte",
+      "párrafos"
+     ],
+     "purple": [
+      "παράγραφος"
+     ]
+    },
+    {
+     "blue": [
+      "el tacón",
+      "ventas",
+      "tacón"
+     ],
+     "purple": [
+      "τακούνι"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "párrafos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "παραγράφους"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "párrafo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "παράγραφο"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "punto y aparte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "παράγραφος"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tacón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "τακούνι"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ventas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "πωλήσεις"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el tacón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "τακούνι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la línea"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "γραμμή"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el apartado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "σημείο",
+       "ενότητα"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el párrafo",
+      "el tacón",
+      "párrafo",
+      "tacón"
+     ]
+    },
+    {
+     "blue": [
+      "punto y aparte"
+     ],
+     "purple": [
+      "παράγραφος"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "párrafo"
+     ]
+    },
+    {
+     "blue": [
+      "el tacón",
+      "tacón"
+     ],
+     "purple": [
+      "τακούνι"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:71",
+  "level": "B1",
+  "de": "abschaffen",
+  "es": "abolir",
+  "type": "IRREG",
+  "translation": "καταργώ",
+  "forms": [
+   "abolir",
+   "abolió",
+   "abolido",
+   "abolimos",
+   "suprimir",
+   "eliminar",
+   "abolición"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το abolir σημαίνει «καταργώ» (έναν νόμο, μια ποινή, ένα έθιμο): España abolió la esclavitud en el siglo XIX.",
+   "Παραδοσιακά ελλειπτικό ρήμα: χρησιμοποιούνται κυρίως οι τύποι με το i στην κατάληξη — abolimos, abolió, abolía, abolido. Τους τύπους abolo, abole η RAE σήμερα τους δέχεται, αλλά είναι σπάνιοι.",
+   "Αν χρειάζεσαι άλλον τύπο, λες suprimir ή eliminar: Quieren que se suprima esta norma."
+  ],
+  "examples": [
+   {
+    "es": "El país abolió la pena de muerte.",
+    "lv": "Η χώρα κατάργησε τη θανατική ποινή."
+   },
+   {
+    "es": "La ley fue abolida hace años.",
+    "lv": "Ο νόμος καταργήθηκε πριν από χρόνια."
+   },
+   {
+    "es": "Han suprimido la tasa turística.",
+    "lv": "Έχουν καταργήσει το τουριστικό τέλος."
+   },
+   {
+    "es": "Quieren eliminar los peajes.",
+    "lv": "Θέλουν να καταργήσουν τα διόδια."
+   },
+   {
+    "es": "La abolición de la esclavitud fue un gran paso.",
+    "lv": "Η κατάργηση της δουλείας ήταν μεγάλο βήμα."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "suprimir",
+    "meaning": "καταργώ; αφαιρώ",
+    "example": "Suprimieron el servicio. – Κατάργησαν την υπηρεσία."
+   },
+   {
+    "word": "eliminar",
+    "meaning": "εξαλείφω; διαγράφω",
+    "example": "Elimina este archivo. – Διάγραψε αυτό το αρχείο."
+   },
+   {
+    "word": "anular",
+    "meaning": "ακυρώνω",
+    "example": "Anularon el contrato. – Ακύρωσαν το συμβόλαιο."
+   }
+  ],
+  "tip": [
+   "Νόμος, ποινή — abolir· υπηρεσία, τέλος — suprimir.",
+   "Η κατάργηση — la abolición."
+  ],
+  "important": [
+   "Το abolir χρησιμοποιείται κυρίως σε τύπους με το i στην κατάληξη: abolió, abolido.",
+   "Στην καθημερινή ομιλία λέγεται πιο συχνά suprimir ή eliminar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "abolir",
+      "abolió"
+     ],
+     "purple": [
+      "καταργώ"
+     ]
+    },
+    {
+     "blue": [
+      "abolimos",
+      "abolido",
+      "abolió"
+     ]
+    },
+    {
+     "blue": [
+      "eliminar",
+      "suprimir"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "abolió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κατάργησε"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "καταργήθηκε"
+      ]
+     },
+     "es": {
+      "blue": [
+       "abolida"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "Έχουν καταργήσει"
+      ]
+     },
+     "es": {
+      "blue": [
+       "suprimido"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "eliminar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "καταργήσουν"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "abolición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κατάργηση"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "suprimir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "καταργώ",
+       "αφαιρώ"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "eliminar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "εξαλείφω",
+       "διαγράφω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "anular"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ακυρώνω"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "suprimir",
+      "abolir"
+     ]
+    },
+    {
+     "blue": [
+      "abolición"
+     ],
+     "purple": [
+      "κατάργηση"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "abolido",
+      "abolir",
+      "abolió"
+     ]
+    },
+    {
+     "blue": [
+      "eliminar",
+      "suprimir"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:74",
+  "level": "B1",
+  "de": "Abschnitt",
+  "es": "el tramo",
+  "type": "DE",
+  "translation": "τμήμα; κομμάτι (δρόμου)",
+  "forms": [
+   "tramo",
+   "tramos",
+   "parte",
+   "sección",
+   "apartado"
+  ],
+  "explanation": [
+   "Βασική ιδέα: η λέξη el tramo σημαίνει «τμήμα» (δρόμου, διαδρομής, σκάλας): un tramo de la autopista. Επίσης κλιμάκιο σε μια κατάταξη: tramo de edad, tramo de renta.",
+   "Αρσενικό· στον πληθυντικό los tramos.",
+   "Μέρος κειμένου — la parte, el fragmento· ενότητα εγγράφου — el apartado, la sección."
+  ],
+  "examples": [
+   {
+    "es": "Este tramo de la carretera está en obras.",
+    "lv": "Σε αυτό το τμήμα του δρόμου γίνονται έργα."
+   },
+   {
+    "es": "El último tramo fue el más duro.",
+    "lv": "Το τελευταίο κομμάτι ήταν το πιο δύσκολο."
+   },
+   {
+    "es": "Subimos dos tramos de escaleras.",
+    "lv": "Ανεβήκαμε δύο τμήματα της σκάλας."
+   },
+   {
+    "es": "Lee la primera parte del texto.",
+    "lv": "Διάβασε το πρώτο μέρος του κειμένου."
+   },
+   {
+    "es": "Lo encontrarás en el apartado cuatro.",
+    "lv": "Θα το βρεις στο σημείο τέσσερα."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la parte",
+    "meaning": "μέρος",
+    "example": "Es la parte más difícil. – Είναι το πιο δύσκολο μέρος."
+   },
+   {
+    "word": "la sección",
+    "meaning": "ενότητα; στήλη; τομέας",
+    "example": "La sección de deportes. – Η αθλητική στήλη."
+   },
+   {
+    "word": "la etapa",
+    "meaning": "στάδιο; φάση",
+    "example": "Una nueva etapa de mi vida. – Μια νέα φάση της ζωής μου."
+   }
+  ],
+  "tip": [
+   "Τμήμα δρόμου — el tramo· φάση της ζωής — la etapa.",
+   "Μέρος κειμένου — la parte."
+  ],
+  "important": [
+   "Το tramo χρησιμοποιείται για δρόμο, διαδρομή και σκάλα, όχι για κείμενο.",
+   "Μια φάση της ζωής εκφράζεται με τη λέξη la etapa."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el tramo",
+      "tramo"
+     ],
+     "purple": [
+      "τμήμα"
+     ]
+    },
+    {
+     "blue": [
+      "tramos"
+     ]
+    },
+    {
+     "blue": [
+      "la sección",
+      "apartado",
+      "la parte",
+      "sección",
+      "parte"
+     ],
+     "purple": [
+      "Μέρος",
+      "ενότητα"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tramo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "τμήμα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tramo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κομμάτι"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tramos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "τμήματα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "parte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "μέρος"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "apartado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σημείο"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la parte"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "μέρος"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la sección"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ενότητα",
+       "στήλη",
+       "τομέας"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la etapa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "στάδιο",
+       "φάση"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el tramo",
+      "la etapa",
+      "etapa",
+      "tramo"
+     ],
+     "purple": [
+      "Τμήμα",
+      "φάση"
+     ]
+    },
+    {
+     "blue": [
+      "la parte",
+      "parte"
+     ],
+     "purple": [
+      "Μέρος"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tramo"
+     ]
+    },
+    {
+     "blue": [
+      "la etapa",
+      "etapa"
+     ],
+     "purple": [
+      "φάση"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:86",
+  "level": "B1",
+  "de": "absprechen",
+  "es": "concertar",
+  "type": "IRREG",
+  "translation": "συνεννοούμαι; συμφωνώ",
+  "forms": [
+   "concertar",
+   "concertar una cita",
+   "concierto",
+   "concertamos",
+   "concertada",
+   "quedar",
+   "acordar"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το concertar σημαίνει «συμφωνώ», «κλείνω» (ένα ραντεβού, μια τιμή): concertar una cita con el médico.",
+   "Κλίνεται με αλλαγή e → ie: concierto, conciertas, concierta, concertamos, concertáis, conciertan· subjuntivo que concierte.",
+   "Στην καθημερινή ομιλία: κανονίζω να βρεθούμε — quedar· συμφωνώ — acordar, ponerse de acuerdo."
+  ],
+  "examples": [
+   {
+    "es": "Llame para concertar una cita.",
+    "lv": "Τηλεφωνήστε για να κλείσετε ραντεβού."
+   },
+   {
+    "es": "Concertamos el precio antes de empezar.",
+    "lv": "Συμφωνήσαμε την τιμή πριν αρχίσουμε."
+   },
+   {
+    "es": "Es una escuela concertada.",
+    "lv": "Είναι ιδιωτικό σχολείο με κρατική χρηματοδότηση."
+   },
+   {
+    "es": "Quedamos el sábado a las cinco.",
+    "lv": "Κανονίσαμε να βρεθούμε το Σάββατο στις πέντε."
+   },
+   {
+    "es": "Acordamos repartir los gastos.",
+    "lv": "Αποφασίσαμε από κοινού να μοιραστούμε τα έξοδα."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "quedar",
+    "meaning": "κανονίζω να βρεθούμε",
+    "example": "¿Quedamos mañana? – Βρισκόμαστε αύριο;"
+   },
+   {
+    "word": "acordar",
+    "meaning": "αποφασίζω από κοινού",
+    "example": "Acordaron una fecha. – Όρισαν από κοινού μια ημερομηνία."
+   },
+   {
+    "word": "el concierto",
+    "meaning": "συναυλία",
+    "example": "Vamos a un concierto. – Πάμε σε μια συναυλία."
+   }
+  ],
+  "tip": [
+   "Επίσημα — concertar una cita· με φίλους — quedar.",
+   "Συμφωνώ — acordar ή ponerse de acuerdo."
+  ],
+  "important": [
+   "Στον ενεστώτα ie: concierto, όχι concerto.",
+   "Το yo concierto («συμφωνώ») ακούγεται όπως το el concierto («συναυλία») — πρόσεχε τα συμφραζόμενα."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "concertar una cita",
+      "concertar"
+     ],
+     "purple": [
+      "συμφωνώ",
+      "κλείνω"
+     ]
+    },
+    {
+     "blue": [
+      "concertamos",
+      "concierto"
+     ]
+    },
+    {
+     "blue": [
+      "acordar",
+      "quedar"
+     ],
+     "purple": [
+      "κανονίζω να βρεθούμε",
+      "συμφωνώ"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "concertar una cita",
+       "concertar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κλείσετε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Concertamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Συμφωνήσαμε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "concertada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κρατική χρηματοδότηση"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "Κανονίσαμε"
+      ]
+     },
+     "es": {
+      "blue": [
+       "Quedamos"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "Αποφασίσαμε από κοινού"
+      ]
+     },
+     "es": {
+      "blue": [
+       "Acordamos"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "quedar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κανονίζω να βρεθούμε"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "acordar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "αποφασίζω από κοινού"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el concierto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "συναυλία"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "concertar una cita",
+      "concertar",
+      "quedar"
+     ]
+    },
+    {
+     "blue": [
+      "acordar"
+     ],
+     "purple": [
+      "Συμφωνώ"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "concierto"
+     ]
+    },
+    {
+     "blue": [
+      "el concierto",
+      "concierto"
+     ],
+     "purple": [
+      "συμφωνώ",
+      "συναυλία"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:88",
+  "level": "B1",
+  "de": "abstürzen",
+  "es": "estrellarse",
+  "type": "REFL",
+  "translation": "συντρίβομαι",
+  "forms": [
+   "estrellarse",
+   "se estrelló",
+   "estrelló",
+   "estrellar",
+   "bloquearse",
+   "caerse",
+   "colgarse"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το estrellarse σημαίνει «συντρίβομαι», τρακάρω, πέφτω με ορμή πάνω σε κάτι: El avión se estrelló. Χωρίς το se, το estrellar σημαίνει «σπάω κάτι χτυπώντας το»: Estrelló el vaso contra la pared.",
+   "Ομαλό ρήμα. Προσκρούω σε κάτι — estrellarse contra: Se estrelló contra un árbol.",
+   "Ο υπολογιστής «κολλάει» — bloquearse ή colgarse: Se me ha colgado el ordenador. Πέφτω — caerse."
+  ],
+  "examples": [
+   {
+    "es": "El helicóptero se estrelló en el mar.",
+    "lv": "Το ελικόπτερο συνετρίβη στη θάλασσα."
+   },
+   {
+    "es": "El coche se estrelló contra un muro.",
+    "lv": "Το αυτοκίνητο καρφώθηκε σε έναν τοίχο."
+   },
+   {
+    "es": "Estrelló el plato contra el suelo.",
+    "lv": "Έσπασε το πιάτο στο πάτωμα."
+   },
+   {
+    "es": "Se me ha colgado el ordenador.",
+    "lv": "Μου κόλλησε ο υπολογιστής."
+   },
+   {
+    "es": "Se cayó de la escalera.",
+    "lv": "Έπεσε από τη σκάλα."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "caerse",
+    "meaning": "πέφτω",
+    "example": "Me caí en la calle. – Έπεσα στον δρόμο."
+   },
+   {
+    "word": "chocar",
+    "meaning": "συγκρούομαι",
+    "example": "Dos coches chocaron. – Συγκρούστηκαν δύο αυτοκίνητα."
+   },
+   {
+    "word": "bloquearse",
+    "meaning": "κολλάω (υπολογιστής)",
+    "example": "La aplicación se bloquea. – Η εφαρμογή κολλάει."
+   }
+  ],
+  "tip": [
+   "Αεροπλάνο, αυτοκίνητο — estrellarse· υπολογιστής — colgarse.",
+   "Προσκρούω σε κάτι — estrellarse contra."
+  ],
+  "important": [
+   "Χωρίς το se: estrellar algo — σπάω κάτι.",
+   "La estrella («αστέρι») — η ίδια ρίζα, σε άλλη σημασία."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "se estrelló",
+      "estrellarse",
+      "estrellar",
+      "estrelló",
+      "Estrelló"
+     ],
+     "purple": [
+      "συντρίβομαι"
+     ]
+    },
+    {
+     "blue": [
+      "Se estrelló",
+      "estrellarse",
+      "estrelló"
+     ]
+    },
+    {
+     "blue": [
+      "bloquearse",
+      "colgarse",
+      "caerse"
+     ],
+     "purple": [
+      "κολλάει",
+      "Πέφτω"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "se estrelló",
+       "estrelló"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "συνετρίβη"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se estrelló",
+       "estrelló"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "καρφώθηκε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Estrelló"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Έσπασε"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "κόλλησε"
+      ]
+     },
+     "es": {
+      "blue": [
+       "colgado"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "Έπεσε"
+      ]
+     },
+     "es": {
+      "blue": [
+       "cayó"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "caerse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "πέφτω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "chocar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "συγκρούομαι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "bloquearse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κολλάω"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "estrellarse",
+      "colgarse"
+     ]
+    },
+    {
+     "blue": [
+      "estrellarse"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "estrellar"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "b1:104",
+  "level": "B1",
+  "de": "als ob",
+  "es": "como si",
+  "type": "SUBJ",
+  "translation": "σαν να",
+  "forms": [
+   "como si",
+   "supiera",
+   "fuera",
+   "hubiera",
+   "tuviera",
+   "pasara"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το como si σημαίνει «σαν να», «λες και». Μετά από αυτό ακολουθεί πάντα imperfecto de subjuntivo ή pluscuamperfecto de subjuntivo: Habla como si lo supiera todo.",
+   "Ταυτόχρονη πράξη — imperfecto de subjuntivo (supiera, fuera)· προγενέστερη — pluscuamperfecto de subjuntivo (hubiera visto).",
+   "Μετά το como si δεν χρησιμοποιείται ποτέ indicativo ούτε presente de subjuntivo."
+  ],
+  "examples": [
+   {
+    "es": "Habla como si fuera el jefe.",
+    "lv": "Μιλάει σαν να ήταν το αφεντικό."
+   },
+   {
+    "es": "Me miró como si no me conociera.",
+    "lv": "Με κοίταξε σαν να μη με ήξερε."
+   },
+   {
+    "es": "Actúa como si no pasara nada.",
+    "lv": "Φέρσου σαν να μη συμβαίνει τίποτα."
+   },
+   {
+    "es": "Estaba pálido, como si hubiera visto un fantasma.",
+    "lv": "Ήταν χλωμός, σαν να είχε δει φάντασμα."
+   },
+   {
+    "es": "Gasta como si tuviera millones.",
+    "lv": "Ξοδεύει σαν να είχε εκατομμύρια."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "parece que",
+    "meaning": "φαίνεται ότι",
+    "example": "Parece que va a llover. – Φαίνεται ότι θα βρέξει."
+   },
+   {
+    "word": "como",
+    "meaning": "όπως",
+    "example": "Haz como yo. – Κάνε όπως εγώ."
+   },
+   {
+    "word": "igual que",
+    "meaning": "ακριβώς όπως",
+    "example": "Canta igual que su madre. – Τραγουδάει ακριβώς όπως η μητέρα της."
+   }
+  ],
+  "tip": [
+   "Μετά το como si — imperfecto de subjuntivo: como si fuera.",
+   "Προγενέστερη πράξη: como si hubiera + participio."
+  ],
+  "important": [
+   "Μη λες como si es ή como si sea· σωστό: como si fuera.",
+   "Ο χρόνος μετά το como si δεν εξαρτάται από τον χρόνο της κύριας πρότασης."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "supiera",
+      "como si",
+      "como"
+     ],
+     "purple": [
+      "σαν να",
+      "λες και"
+     ]
+    },
+    {
+     "blue": [
+      "supiera",
+      "hubiera",
+      "fuera"
+     ]
+    },
+    {
+     "blue": [
+      "como si",
+      "como"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "como si",
+       "fuera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σαν να"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "como si"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σαν να"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "como si",
+       "pasara"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σαν να"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "como si",
+       "hubiera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σαν να"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "como si",
+       "tuviera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σαν να"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "parece que"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "φαίνεται ότι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "como"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "όπως"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "igual que"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ακριβώς όπως"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "como si",
+      "fuera",
+      "como"
+     ]
+    },
+    {
+     "blue": [
+      "como si",
+      "hubiera",
+      "como"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "como si",
+      "fuera",
+      "como"
+     ]
+    },
+    {
+     "blue": [
+      "como si",
+      "como"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:107",
+  "level": "B1",
+  "de": "amüsieren",
+  "es": "divertir",
+  "type": "IRREG",
+  "translation": "διασκεδάζω (κάποιον)",
+  "forms": [
+   "divertir",
+   "divierte",
+   "divirtió",
+   "divertido",
+   "divertida",
+   "entretener",
+   "hacer gracia"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το divertir (χωρίς το se) σημαίνει «διασκεδάζω» κάποιον, τον κάνω να περνά ευχάριστα: El payaso divierte a los niños. Συχνά όπως το gustar: Me divierte bailar (Μου αρέσει να χορεύω, με διασκεδάζει).",
+   "Κλίνεται με αλλαγή e → ie και e → i: divierto, divierte, divertimos· indefinido divirtió, divirtieron· subjuntivo que divierta· gerundio divirtiendo.",
+   "Διασκεδαστικός, αστείος — divertido: una película muy divertida. Κάτι μου φαίνεται αστείο — me hace gracia."
+  ],
+  "examples": [
+   {
+    "es": "El mago divierte a los niños.",
+    "lv": "Ο ταχυδακτυλουργός διασκεδάζει τα παιδιά."
+   },
+   {
+    "es": "Me divierte mucho cocinar.",
+    "lv": "Το μαγείρεμα με διασκεδάζει πολύ."
+   },
+   {
+    "es": "Su chiste nos divirtió a todos.",
+    "lv": "Το ανέκδοτό του μας διασκέδασε όλους."
+   },
+   {
+    "es": "Es una persona muy divertida.",
+    "lv": "Είναι πολύ διασκεδαστικό άτομο."
+   },
+   {
+    "es": "No me hace gracia.",
+    "lv": "Δεν μου φαίνεται αστείο."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "entretener",
+    "meaning": "ψυχαγωγώ; καθυστερώ (κάποιον)",
+    "example": "Este juego entretiene. – Αυτό το παιχνίδι είναι ψυχαγωγικό."
+   },
+   {
+    "word": "divertido",
+    "meaning": "διασκεδαστικός, αστείος",
+    "example": "¡Qué divertido! – Τι διασκεδαστικό!"
+   },
+   {
+    "word": "hacer gracia",
+    "meaning": "μου φαίνεται αστείο",
+    "example": "Me hace gracia su acento. – Η προφορά του μου φαίνεται αστεία."
+   }
+  ],
+  "tip": [
+   "Διασκεδάζω κάποιον — divertir a alguien.",
+   "Μου αρέσει (με διασκεδάζει) — me divierte."
+  ],
+  "important": [
+   "Στο τρίτο πρόσωπο του indefinido μπαίνει το i: divirtió, όχι divertió.",
+   "Το divertido σημαίνει «διασκεδαστικός, αστείος» — όχι «αυτός που διασκέδασε»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "divierte",
+      "divertir"
+     ],
+     "purple": [
+      "διασκεδάζω",
+      "διασκεδάζει"
+     ]
+    },
+    {
+     "blue": [
+      "divierte",
+      "divirtió"
+     ]
+    },
+    {
+     "blue": [
+      "divertido",
+      "divertida"
+     ],
+     "purple": [
+      "Διασκεδαστικός",
+      "αστείος",
+      "μου φαίνεται αστείο"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "divierte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "διασκεδάζει"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "divierte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "διασκεδάζει"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "divirtió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "διασκέδασε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "divertida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "διασκεδαστικό"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "μου φαίνεται αστείο"
+      ]
+     },
+     "es": {
+      "blue": [
+       "gracia"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "entretener"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ψυχαγωγώ",
+       "καθυστερώ"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "divertido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "διασκεδαστικός",
+       "αστείος"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hacer gracia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "μου φαίνεται αστείο"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "divertir"
+     ],
+     "purple": [
+      "Διασκεδάζω"
+     ]
+    },
+    {
+     "blue": [
+      "divierte"
+     ],
+     "purple": [
+      "διασκεδάζει"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "divirtió"
+     ]
+    },
+    {
+     "blue": [
+      "divertido"
+     ],
+     "purple": [
+      "διασκεδαστικός",
+      "αστείος"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:108",
+  "level": "B1",
+  "de": "sich amüsieren",
+  "es": "divertirse",
+  "type": "IRREG",
+  "translation": "διασκεδάζω",
+  "forms": [
+   "divertirse",
+   "nos divertimos",
+   "me divierto",
+   "diviértete",
+   "os divirtáis",
+   "pasarlo bien",
+   "pasarlo bomba"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το divertirse σημαίνει «διασκεδάζω», περνώ ευχάριστα: Nos divertimos mucho en la fiesta.",
+   "Κλίνεται όπως το divertir, με το se: me divierto, te diviertes, se divierte· indefinido se divirtió· προστακτική diviértete (Καλή διασκέδαση!).",
+   "Στην καθημερινή ομιλία στην Ισπανία λέγεται συχνά pasarlo bien: ¡Que lo pases bien! Στην καθομιλουμένη — pasarlo bomba (περνώ τέλεια)."
+  ],
+  "examples": [
+   {
+    "es": "¡Diviértete en la fiesta!",
+    "lv": "Να διασκεδάσεις στο πάρτι!"
+   },
+   {
+    "es": "Nos divertimos mucho en la boda.",
+    "lv": "Διασκεδάσαμε πολύ στον γάμο."
+   },
+   {
+    "es": "Me divierto mucho con mis primos.",
+    "lv": "Διασκεδάζω πολύ με τα ξαδέρφια μου."
+   },
+   {
+    "es": "Que os divirtáis.",
+    "lv": "Να διασκεδάσετε!"
+   },
+   {
+    "es": "Lo pasamos bomba en la playa.",
+    "lv": "Περάσαμε τέλεια στην παραλία."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "pasarlo bien",
+    "meaning": "περνώ καλά",
+    "example": "¡Que lo pases bien! – Να περάσεις καλά!"
+   },
+   {
+    "word": "aburrirse",
+    "meaning": "βαριέμαι",
+    "example": "Me aburro en casa. – Βαριέμαι στο σπίτι."
+   },
+   {
+    "word": "disfrutar",
+    "meaning": "απολαμβάνω",
+    "example": "Disfruta del viaje. – Απόλαυσε το ταξίδι."
+   }
+  ],
+  "tip": [
+   "Ευχή: ¡Diviértete! ή ¡Que lo pases bien!",
+   "Το αντίθετο — aburrirse."
+  ],
+  "important": [
+   "Διασκεδάζω ο ίδιος — divertirse (με το se)· διασκεδάζω κάποιον — divertir.",
+   "Στην προστακτική μπαίνει τόνος: diviértete."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Nos divertimos",
+      "divertirse"
+     ],
+     "purple": [
+      "διασκεδάζω"
+     ]
+    },
+    {
+     "blue": [
+      "me divierto",
+      "diviértete"
+     ],
+     "purple": [
+      "διασκέδαση"
+     ]
+    },
+    {
+     "blue": [
+      "pasarlo bomba",
+      "pasarlo bien"
+     ],
+     "purple": [
+      "περνώ τέλεια"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Diviértete"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "διασκεδάσεις"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Nos divertimos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Διασκεδάσαμε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Me divierto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Διασκεδάζω"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "os divirtáis"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "διασκεδάσετε"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "Περάσαμε τέλεια"
+      ]
+     },
+     "es": {
+      "blue": [
+       "bomba"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "pasarlo bien"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "περνώ καλά"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aburrirse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "βαριέμαι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "disfrutar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "απολαμβάνω"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Diviértete"
+     ]
+    },
+    {
+     "blue": [
+      "aburrirse"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "divertirse"
+     ],
+     "purple": [
+      "Διασκεδάζω",
+      "διασκεδάζω"
+     ]
+    },
+    {
+     "blue": [
+      "diviértete"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:114",
+  "level": "B1",
+  "de": "angrenzen",
+  "es": "lindar con",
+  "type": "PREP",
+  "translation": "συνορεύω",
+  "forms": [
+   "lindar con",
+   "linda con",
+   "lindan con",
+   "limitar con",
+   "frontera",
+   "colindante",
+   "lindo"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το lindar con σημαίνει «συνορεύω με»: España linda con Francia. Πάντα με την πρόθεση con.",
+   "Ομαλό ρήμα. Το ίδιο — limitar con. Γειτονικός, όμορος — colindante: el terreno colindante.",
+   "Τα σύνορα μιας χώρας — la frontera. Στη Λατινική Αμερική το lindo σημαίνει «όμορφος» — είναι άλλη λέξη."
+  ],
+  "examples": [
+   {
+    "es": "Portugal linda con España.",
+    "lv": "Η Πορτογαλία συνορεύει με την Ισπανία."
+   },
+   {
+    "es": "Nuestro jardín linda con el parque.",
+    "lv": "Ο κήπος μας συνορεύει με το πάρκο."
+   },
+   {
+    "es": "Los dos pueblos lindan con el río.",
+    "lv": "Τα δύο χωριά συνορεύουν με το ποτάμι."
+   },
+   {
+    "es": "Letonia limita con Estonia.",
+    "lv": "Η Λετονία συνορεύει με την Εσθονία."
+   },
+   {
+    "es": "Cruzamos la frontera de noche.",
+    "lv": "Περάσαμε τα σύνορα τη νύχτα."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "limitar con",
+    "meaning": "συνορεύω με",
+    "example": "Limita con el mar. – Συνορεύει με τη θάλασσα."
+   },
+   {
+    "word": "la frontera",
+    "meaning": "σύνορα",
+    "example": "Está cerca de la frontera. – Είναι κοντά στα σύνορα."
+   },
+   {
+    "word": "colindante",
+    "meaning": "γειτονικός, όμορος",
+    "example": "La casa colindante. – Το διπλανό σπίτι."
+   }
+  ],
+  "tip": [
+   "Συνορεύω με — lindar con ή limitar con.",
+   "Στη γεωγραφία πιο συχνά — limitar con."
+  ],
+  "important": [
+   "Πάντα με την πρόθεση con: linda con Francia.",
+   "Lindo («όμορφος») — στη Λατινική Αμερική· στην Ισπανία λένε bonito."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "lindar con",
+      "linda con"
+     ],
+     "purple": [
+      "συνορεύω με"
+     ]
+    },
+    {
+     "blue": [
+      "limitar con",
+      "colindante"
+     ],
+     "purple": [
+      "Γειτονικός"
+     ]
+    },
+    {
+     "blue": [
+      "la frontera",
+      "frontera",
+      "lindo"
+     ],
+     "purple": [
+      "σύνορα"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "linda con"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "συνορεύει με"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "linda con"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "συνορεύει με"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lindan con"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "συνορεύουν με"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "συνορεύει με"
+      ]
+     },
+     "es": {
+      "blue": [
+       "limita"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "frontera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σύνορα"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "limitar con"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "συνορεύω με"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la frontera"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "σύνορα"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "colindante"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "γειτονικός",
+       "όμορος"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "limitar con",
+      "lindar con"
+     ],
+     "purple": [
+      "Συνορεύω με"
+     ]
+    },
+    {
+     "blue": [
+      "limitar con"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "linda con"
+     ]
+    },
+    {
+     "blue": [
+      "Lindo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:119",
+  "level": "B1",
+  "de": "Anlage",
+  "es": "la instalación",
+  "type": "DE",
+  "translation": "εγκατάσταση",
+  "forms": [
+   "instalación",
+   "instalaciones",
+   "adjunto",
+   "inversión",
+   "jardines",
+   "instalar"
+  ],
+  "explanation": [
+   "Βασική ιδέα: η λέξη la instalación σημαίνει «εγκατάσταση», σύστημα (ηλεκτρικό, ύδρευσης) και τοποθέτηση: la instalación eléctrica. Στον πληθυντικό — χώροι, εγκαταστάσεις: las instalaciones deportivas.",
+   "Θηλυκό· στον πληθυντικό las instalaciones (χωρίς τόνο). Το ρήμα — instalar.",
+   "Σε άλλες σημασίες: το συνημμένο σε μήνυμα — el adjunto, el anexo· η επένδυση — la inversión· το πάρκο — los jardines."
+  ],
+  "examples": [
+   {
+    "es": "Hay que revisar la instalación eléctrica.",
+    "lv": "Πρέπει να ελεγχθεί η ηλεκτρική εγκατάσταση."
+   },
+   {
+    "es": "El hotel tiene unas instalaciones modernas.",
+    "lv": "Το ξενοδοχείο έχει σύγχρονες εγκαταστάσεις."
+   },
+   {
+    "es": "Te envío el contrato como adjunto.",
+    "lv": "Σου στέλνω το συμβόλαιο ως συνημμένο."
+   },
+   {
+    "es": "Es una buena inversión.",
+    "lv": "Είναι καλή επένδυση."
+   },
+   {
+    "es": "¿Quién va a instalar la lavadora?",
+    "lv": "Ποιος θα εγκαταστήσει το πλυντήριο;"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el equipo",
+    "meaning": "εξοπλισμός",
+    "example": "Un equipo de música. – Ένα στερεοφωνικό."
+   },
+   {
+    "word": "el adjunto",
+    "meaning": "συνημμένο",
+    "example": "Mira el adjunto. – Δες το συνημμένο."
+   },
+   {
+    "word": "la inversión",
+    "meaning": "επένδυση",
+    "example": "Una inversión segura. – Μια ασφαλής επένδυση."
+   }
+  ],
+  "tip": [
+   "Αθλητικές εγκαταστάσεις, χώροι ξενοδοχείου — las instalaciones.",
+   "Το συνημμένο ενός ηλεκτρονικού μηνύματος — el adjunto."
+  ],
+  "important": [
+   "Στον πληθυντικό ο τόνος χάνεται: instalaciones.",
+   "Το συνημμένο σε μήνυμα δεν είναι instalación."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la instalación",
+      "instalaciones",
+      "instalación"
+     ],
+     "purple": [
+      "εγκατάσταση",
+      "εγκαταστάσεις"
+     ]
+    },
+    {
+     "blue": [
+      "instalaciones",
+      "instalar"
+     ]
+    },
+    {
+     "blue": [
+      "la inversión",
+      "el adjunto",
+      "inversión",
+      "jardines",
+      "adjunto"
+     ],
+     "purple": [
+      "συνημμένο",
+      "επένδυση"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "la instalación",
+       "instalación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εγκατάσταση"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "instalaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εγκαταστάσεις"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "adjunto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "συνημμένο"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "inversión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "επένδυση"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "instalar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εγκαταστήσει"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el equipo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "εξοπλισμός"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el adjunto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "συνημμένο"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la inversión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "επένδυση"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "instalaciones"
+     ],
+     "purple": [
+      "εγκαταστάσεις"
+     ]
+    },
+    {
+     "blue": [
+      "el adjunto",
+      "adjunto"
+     ],
+     "purple": [
+      "συνημμένο"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "instalaciones"
+     ]
+    },
+    {
+     "blue": [
+      "instalación"
+     ],
+     "purple": [
+      "συνημμένο"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:130",
+  "level": "B1",
+  "de": "anregen",
+  "es": "sugerir",
+  "type": "IRREG",
+  "translation": "προτείνω; υποδεικνύω",
+  "forms": [
+   "sugerir",
+   "sugiero",
+   "sugirió",
+   "sugerencia",
+   "estimular",
+   "propongo",
+   "vayamos"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το sugerir σημαίνει «προτείνω», «υποδεικνύω»: Sugiero que vayamos en tren. Μετά το sugerir que — subjuntivo.",
+   "Κλίνεται με αλλαγή e → ie και e → i: sugiero, sugieres, sugiere, sugerimos· indefinido sugirió, sugirieron· subjuntivo que sugiera.",
+   "Τονώνω (την όρεξη, τη σκέψη) — estimular, abrir el apetito. Η πρόταση, η υπόδειξη — la sugerencia."
+  ],
+  "examples": [
+   {
+    "es": "Sugiero que vayamos en tren.",
+    "lv": "Προτείνω να πάμε με το τρένο."
+   },
+   {
+    "es": "Me sugirió un buen restaurante.",
+    "lv": "Μου πρότεινε ένα καλό εστιατόριο."
+   },
+   {
+    "es": "¿Tienes alguna sugerencia?",
+    "lv": "Έχεις καμιά πρόταση;"
+   },
+   {
+    "es": "Este paseo me abre el apetito.",
+    "lv": "Αυτή η βόλτα μου ανοίγει την όρεξη."
+   },
+   {
+    "es": "Propongo empezar ya.",
+    "lv": "Προτείνω να ξεκινήσουμε τώρα."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "proponer",
+    "meaning": "κάνω πρόταση",
+    "example": "Te propongo un plan. – Σου προτείνω ένα σχέδιο."
+   },
+   {
+    "word": "recomendar",
+    "meaning": "συστήνω",
+    "example": "Te recomiendo este libro. – Σου συστήνω αυτό το βιβλίο."
+   },
+   {
+    "word": "estimular",
+    "meaning": "τονώνω; διεγείρω",
+    "example": "Estimula la creatividad. – Τονώνει τη δημιουργικότητα."
+   }
+  ],
+  "tip": [
+   "Σύνταξη: sugerir que + subjuntivo.",
+   "Η πρόταση — la sugerencia."
+  ],
+  "important": [
+   "Στο τρίτο πρόσωπο του indefinido μπαίνει το i: sugirió, όχι sugerió.",
+   "Μη λες Sugiero que vamos· σωστό: que vayamos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Sugiero",
+      "sugerir",
+      "vayamos"
+     ],
+     "purple": [
+      "προτείνω",
+      "υποδεικνύω"
+     ]
+    },
+    {
+     "blue": [
+      "sugirió",
+      "sugiero"
+     ]
+    },
+    {
+     "blue": [
+      "sugerencia",
+      "estimular"
+     ],
+     "purple": [
+      "Τονώνω",
+      "πρόταση"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Sugiero",
+       "vayamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Προτείνω"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sugirió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "πρότεινε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sugerencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "πρόταση"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "ανοίγει την όρεξη"
+      ]
+     },
+     "es": {
+      "blue": [
+       "abre el apetito"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Propongo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Προτείνω"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "proponer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κάνω πρόταση"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "recomendar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "συστήνω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estimular"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "τονώνω",
+       "διεγείρω"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sugerir"
+     ]
+    },
+    {
+     "blue": [
+      "sugerencia"
+     ],
+     "purple": [
+      "πρόταση"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "sugirió"
+     ]
+    },
+    {
+     "blue": [
+      "Sugiero",
+      "vayamos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:139",
+  "level": "B1",
+  "de": "Anschlag",
+  "es": "el atentado",
+  "type": "DE",
+  "translation": "τρομοκρατικό χτύπημα; απόπειρα δολοφονίας",
+  "forms": [
+   "atentado",
+   "atentados",
+   "anuncio",
+   "pulsaciones"
+  ],
+  "explanation": [
+   "Βασική ιδέα: η λέξη el atentado σημαίνει «τρομοκρατικό χτύπημα», «απόπειρα» (τρομοκρατών, εναντίον ενός προσώπου): un atentado terrorista.",
+   "Αρσενικό· στον πληθυντικό los atentados. Atentado contra — απόπειρα κατά κάποιου: un atentado contra el presidente.",
+   "Σε άλλες σημασίες: ανακοίνωση στον τοίχο — el anuncio, el cartel· πάτημα πλήκτρου — la pulsación."
+  ],
+  "examples": [
+   {
+    "es": "Hubo un atentado en el centro de la ciudad.",
+    "lv": "Έγινε τρομοκρατικό χτύπημα στο κέντρο της πόλης."
+   },
+   {
+    "es": "Sobrevivió a un atentado.",
+    "lv": "Επέζησε από μια απόπειρα δολοφονίας."
+   },
+   {
+    "es": "Los atentados causaron muchas víctimas.",
+    "lv": "Τα τρομοκρατικά χτυπήματα προκάλεσαν πολλά θύματα."
+   },
+   {
+    "es": "Hay un anuncio en la puerta.",
+    "lv": "Υπάρχει μια ανακοίνωση στην πόρτα."
+   },
+   {
+    "es": "Escribe trescientas pulsaciones por minuto.",
+    "lv": "Πληκτρολογεί τριακόσιους χαρακτήρες το λεπτό."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el ataque",
+    "meaning": "επίθεση",
+    "example": "Un ataque al corazón. – Καρδιακή προσβολή."
+   },
+   {
+    "word": "el anuncio",
+    "meaning": "ανακοίνωση; διαφήμιση; αγγελία",
+    "example": "Vi el anuncio en el periódico. – Είδα την αγγελία στην εφημερίδα."
+   },
+   {
+    "word": "atentar contra",
+    "meaning": "απειλώ; βλάπτω",
+    "example": "Atenta contra la salud. – Βλάπτει την υγεία."
+   }
+  ],
+  "tip": [
+   "Τρομοκρατικό χτύπημα — el atentado.",
+   "Κατά ποιου — contra: atentado contra alguien."
+  ],
+  "important": [
+   "Το atentado είναι σκόπιμη επίθεση· κρίση μιας ασθένειας ή επίθεση στον αθλητισμό — el ataque.",
+   "Ανακοίνωση στον τοίχο — el anuncio, όχι atentado."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el atentado",
+      "atentado"
+     ],
+     "purple": [
+      "τρομοκρατικό χτύπημα",
+      "απόπειρα"
+     ]
+    },
+    {
+     "blue": [
+      "atentados",
+      "Atentado",
+      "atentado"
+     ],
+     "purple": [
+      "απόπειρα"
+     ]
+    },
+    {
+     "blue": [
+      "el anuncio",
+      "anuncio"
+     ],
+     "purple": [
+      "ανακοίνωση"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "atentado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "τρομοκρατικό χτύπημα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atentado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "απόπειρα δολοφονίας"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atentados"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "τρομοκρατικά χτυπήματα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anuncio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ανακοίνωση"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pulsaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "χαρακτήρες"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el ataque"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "επίθεση"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el anuncio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ανακοίνωση",
+       "διαφήμιση",
+       "αγγελία"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "atentar contra"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "απειλώ",
+       "βλάπτω"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el atentado",
+      "atentado"
+     ],
+     "purple": [
+      "Τρομοκρατικό χτύπημα"
+     ]
+    },
+    {
+     "blue": [
+      "atentado"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el ataque",
+      "atentado",
+      "ataque"
+     ]
+    },
+    {
+     "blue": [
+      "el anuncio",
+      "atentado",
+      "anuncio"
+     ],
+     "purple": [
+      "Ανακοίνωση"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:143",
+  "level": "B1",
+  "de": "Ansehen",
+  "es": "la reputación",
+  "type": "DE",
+  "translation": "φήμη; υπόληψη",
+  "forms": [
+   "reputación",
+   "fama",
+   "prestigio",
+   "mala fama"
+  ],
+  "explanation": [
+   "Βασική ιδέα: η λέξη la reputación σημαίνει «φήμη», «υπόληψη»: Tiene buena reputación.",
+   "Θηλυκό· στον πληθυντικό las reputaciones. Στην καθημερινή ομιλία λέγεται συχνά la fama: Tiene mala fama.",
+   "Κύρος, εκτίμηση — el prestigio: una universidad de prestigio."
+  ],
+  "examples": [
+   {
+    "es": "El restaurante tiene muy buena reputación.",
+    "lv": "Το εστιατόριο έχει πολύ καλή φήμη."
+   },
+   {
+    "es": "Ese barrio tiene mala fama.",
+    "lv": "Αυτή η γειτονιά έχει κακό όνομα."
+   },
+   {
+    "es": "El escándalo dañó su reputación.",
+    "lv": "Το σκάνδαλο έβλαψε την υπόληψή του."
+   },
+   {
+    "es": "Es un médico de mucho prestigio.",
+    "lv": "Είναι γιατρός με μεγάλο κύρος."
+   },
+   {
+    "es": "Tiene fama de ser puntual.",
+    "lv": "Είναι γνωστός για τη συνέπειά του."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la fama",
+    "meaning": "όνομα; δόξα",
+    "example": "Tiene fama de simpático. – Είναι γνωστός ως συμπαθητικός."
+   },
+   {
+    "word": "el prestigio",
+    "meaning": "κύρος; γόητρο",
+    "example": "Una marca de prestigio. – Μια μάρκα κύρους."
+   },
+   {
+    "word": "el respeto",
+    "meaning": "σεβασμός",
+    "example": "Le tienen mucho respeto. – Τον σέβονται πολύ."
+   }
+  ],
+  "tip": [
+   "Καλό/κακό όνομα — buena/mala fama.",
+   "Είμαι γνωστός ως… — tener fama de…"
+  ],
+  "important": [
+   "Το fama συχνά σημαίνει «φήμη»: Tiene mala fama.",
+   "Η λέξη reputación γράφεται με τόνο στο ó."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la reputación",
+      "reputación"
+     ],
+     "purple": [
+      "φήμη",
+      "υπόληψη"
+     ]
+    },
+    {
+     "blue": [
+      "mala fama",
+      "la fama",
+      "fama"
+     ]
+    },
+    {
+     "blue": [
+      "el prestigio",
+      "prestigio"
+     ],
+     "purple": [
+      "Κύρος"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "reputación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "φήμη"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mala fama",
+       "fama"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "όνομα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reputación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "υπόληψή"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "prestigio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κύρος"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fama"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Είναι γνωστός"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la fama"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "όνομα",
+       "δόξα"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el prestigio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κύρος",
+       "γόητρο"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el respeto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "σεβασμός"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mala fama",
+      "fama"
+     ],
+     "purple": [
+      "όνομα"
+     ]
+    },
+    {
+     "blue": [
+      "fama"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "mala fama",
+      "fama"
+     ],
+     "purple": [
+      "φήμη"
+     ]
+    },
+    {
+     "blue": [
+      "reputación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:149",
+  "level": "B1",
+  "de": "anstiften",
+  "es": "instigar",
+  "type": "SUBJ",
+  "translation": "υποκινώ; παρακινώ",
+  "forms": [
+   "instigar",
+   "instigó",
+   "instigaron",
+   "protestaran",
+   "incitar",
+   "animar",
+   "instigue"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το instigar σημαίνει «υποκινώ», «παρακινώ» (συνήθως σε κάτι κακό): Los instigó a protestar. Σε τι — a + απαρέμφατο ή a que + subjuntivo: Los instigó a que protestaran.",
+   "Στη γραφή g → gu πριν από το e: instigué, que instigue.",
+   "Παρόμοιο — incitar a· με θετική σημασία «ενθαρρύνω» — animar a."
+  ],
+  "examples": [
+   {
+    "es": "Lo acusan de instigar la pelea.",
+    "lv": "Τον κατηγορούν ότι υποκίνησε τον καβγά."
+   },
+   {
+    "es": "Instigó a sus compañeros a que protestaran.",
+    "lv": "Υποκίνησε τους συναδέλφους του να διαμαρτυρηθούν."
+   },
+   {
+    "es": "Los instigaron a romper las ventanas.",
+    "lv": "Τους παρακίνησαν να σπάσουν τα παράθυρα."
+   },
+   {
+    "es": "Ese mensaje incita a la violencia.",
+    "lv": "Αυτό το μήνυμα παροτρύνει στη βία."
+   },
+   {
+    "es": "Mis padres me animaron a estudiar.",
+    "lv": "Οι γονείς μου με ενθάρρυναν να σπουδάσω."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "incitar",
+    "meaning": "παροτρύνω; ξεσηκώνω",
+    "example": "Incitó al odio. – Υποδαύλισε το μίσος."
+   },
+   {
+    "word": "animar",
+    "meaning": "ενθαρρύνω",
+    "example": "Te animo a intentarlo. – Σε ενθαρρύνω να το δοκιμάσεις."
+   },
+   {
+    "word": "provocar",
+    "meaning": "προκαλώ",
+    "example": "Provocó un accidente. – Προκάλεσε ατύχημα."
+   }
+  ],
+  "tip": [
+   "Σύνταξη: instigar a + απαρέμφατο ή a que + subjuntivo.",
+   "Με θετική σημασία — animar a."
+  ],
+  "important": [
+   "Μετά το instigar a que — subjuntivo: que protestaran.",
+   "Το instigar είναι συνήθως αρνητικό — για κάτι κακό."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "protestaran",
+      "instigar",
+      "instigó"
+     ],
+     "purple": [
+      "υποκινώ",
+      "παρακινώ"
+     ]
+    },
+    {
+     "blue": [
+      "instigue"
+     ]
+    },
+    {
+     "blue": [
+      "incitar",
+      "animar"
+     ],
+     "purple": [
+      "ενθαρρύνω"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "instigar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "υποκίνησε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "protestaran",
+       "Instigó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Υποκίνησε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "instigaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "παρακίνησαν"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "παροτρύνει"
+      ]
+     },
+     "es": {
+      "blue": [
+       "incita"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "ενθάρρυναν"
+      ]
+     },
+     "es": {
+      "blue": [
+       "animaron"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "incitar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "παροτρύνω",
+       "ξεσηκώνω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "animar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ενθαρρύνω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "provocar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "προκαλώ"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "instigar"
+     ]
+    },
+    {
+     "blue": [
+      "animar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "protestaran",
+      "instigar"
+     ]
+    },
+    {
+     "blue": [
+      "instigar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:152",
+  "level": "B1",
+  "de": "sich anstrengen",
+  "es": "esforzarse",
+  "type": "IRREG",
+  "translation": "προσπαθώ; κοπιάζω",
+  "forms": [
+   "esforzarse",
+   "me esfuerzo",
+   "se esfuerza",
+   "esfuérzate",
+   "me esforcé",
+   "esfuerzo",
+   "el esfuerzo"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το esforzarse σημαίνει «καταβάλλω προσπάθεια», «προσπαθώ» πολύ: Se esfuerza mucho en clase. Για να κάνεις κάτι — esforzarse por ή en + απαρέμφατο.",
+   "Κλίνεται με αλλαγή o → ue: me esfuerzo, te esfuerzas, se esfuerza, nos esforzamos· indefinido me esforcé (z → c πριν από το e)· subjuntivo que me esfuerce.",
+   "Η προσπάθεια — el esfuerzo: Vale la pena el esfuerzo."
+  ],
+  "examples": [
+   {
+    "es": "Me esfuerzo mucho, pero no es suficiente.",
+    "lv": "Προσπαθώ πολύ, αλλά δεν αρκεί."
+   },
+   {
+    "es": "Esfuérzate un poco más.",
+    "lv": "Προσπάθησε λίγο ακόμα."
+   },
+   {
+    "es": "Se esfuerza por hablar bien español.",
+    "lv": "Προσπαθεί να μιλάει καλά ισπανικά."
+   },
+   {
+    "es": "Me esforcé y aprobé.",
+    "lv": "Κόπιασα και πέρασα."
+   },
+   {
+    "es": "Ha sido un gran esfuerzo.",
+    "lv": "Ήταν μεγάλη προσπάθεια."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "intentar",
+    "meaning": "δοκιμάζω; επιχειρώ",
+    "example": "Intenta llegar pronto. – Κοίτα να έρθεις νωρίς."
+   },
+   {
+    "word": "el esfuerzo",
+    "meaning": "προσπάθεια; κόπος",
+    "example": "Sin esfuerzo no hay premio. – Χωρίς κόπο δεν υπάρχει ανταμοιβή."
+   },
+   {
+    "word": "cansar",
+    "meaning": "κουράζω",
+    "example": "Este trabajo cansa. – Αυτή η δουλειά κουράζει."
+   }
+  ],
+  "tip": [
+   "Προσπαθώ να κάνω κάτι — esforzarse por + απαρέμφατο.",
+   "Προσπάθησε! — ¡Esfuérzate!"
+  ],
+  "important": [
+   "Στον ενεστώτα ue: me esfuerzo, όχι me esforzo.",
+   "Indefinido για το yo: me esforcé (με το c)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Se esfuerza",
+      "esforzarse"
+     ],
+     "purple": [
+      "καταβάλλω προσπάθεια",
+      "προσπαθώ"
+     ]
+    },
+    {
+     "blue": [
+      "se esfuerza",
+      "me esfuerzo",
+      "me esforcé",
+      "esfuerzo"
+     ]
+    },
+    {
+     "blue": [
+      "el esfuerzo",
+      "esfuerzo"
+     ],
+     "purple": [
+      "προσπάθεια"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Me esfuerzo",
+       "esfuerzo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Προσπαθώ"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Esfuérzate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Προσπάθησε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se esfuerza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Προσπαθεί"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Me esforcé"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Κόπιασα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "esfuerzo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "προσπάθεια"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "intentar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "δοκιμάζω",
+       "επιχειρώ"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el esfuerzo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "προσπάθεια",
+       "κόπος"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cansar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κουράζω"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "esforzarse"
+     ],
+     "purple": [
+      "Προσπαθώ"
+     ]
+    },
+    {
+     "blue": [
+      "Esfuérzate"
+     ],
+     "purple": [
+      "Προσπάθησε"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "me esfuerzo",
+      "esfuerzo"
+     ]
+    },
+    {
+     "blue": [
+      "me esforcé"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:160",
+  "level": "B1",
+  "de": "anweisen",
+  "es": "instruir",
+  "type": "IRREG",
+  "translation": "δίνω οδηγίες; εκπαιδεύω",
+  "forms": [
+   "instruir",
+   "instruye",
+   "instruyó",
+   "instruyeron",
+   "instrucciones",
+   "indicar",
+   "ordenar"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το instruir σημαίνει «εκπαιδεύω», «δίνω οδηγίες»: Instruyó al personal sobre las normas.",
+   "Κλίνεται όπως το construir — πριν από τα a, e, o εμφανίζεται y: instruyo, instruyes, instruye, instruimos, instruyen· indefinido instruyó, instruyeron· gerundio instruyendo.",
+   "Στην καθημερινή ομιλία «λέω σε κάποιον να κάνει κάτι» — decir que + subjuntivo ή ordenar: Me dijo que esperara. Οι οδηγίες — las instrucciones."
+  ],
+  "examples": [
+   {
+    "es": "El monitor instruye a los nuevos empleados.",
+    "lv": "Ο εκπαιδευτής εκπαιδεύει τους νέους υπαλλήλους."
+   },
+   {
+    "es": "Nos instruyeron sobre las medidas de seguridad.",
+    "lv": "Μας έδωσαν οδηγίες για τα μέτρα ασφαλείας."
+   },
+   {
+    "es": "Lee las instrucciones antes de usarlo.",
+    "lv": "Διάβασε τις οδηγίες πριν το χρησιμοποιήσεις."
+   },
+   {
+    "es": "El jefe me dijo que llamara al cliente.",
+    "lv": "Μου είπε το αφεντικό να τηλεφωνήσω στον πελάτη."
+   },
+   {
+    "es": "El médico le ordenó reposo.",
+    "lv": "Του επέβαλε ο γιατρός ανάπαυση."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "indicar",
+    "meaning": "δείχνω; υποδεικνύω",
+    "example": "Indíqueme el camino. – Δείξτε μου τον δρόμο."
+   },
+   {
+    "word": "ordenar",
+    "meaning": "διατάζω; τακτοποιώ",
+    "example": "Ordenó cerrar la puerta. – Έδωσε εντολή να κλείσει η πόρτα."
+   },
+   {
+    "word": "enseñar",
+    "meaning": "διδάσκω; μαθαίνω (σε κάποιον)",
+    "example": "Me enseñó a nadar. – Μου έμαθε κολύμπι."
+   }
+  ],
+  "tip": [
+   "Κλίνεται όπως το construir: instruyo, instruyó.",
+   "Οι οδηγίες χρήσης — las instrucciones."
+  ],
+  "important": [
+   "Πριν από τα a, e, o — y: instruye, όχι instrue.",
+   "Στην καθημερινή ομιλία «λέω σε κάποιον να κάνει κάτι» — decirle que + subjuntivo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "instruir",
+      "Instruyó"
+     ],
+     "purple": [
+      "εκπαιδεύω",
+      "δίνω οδηγίες"
+     ]
+    },
+    {
+     "blue": [
+      "instruyeron",
+      "instruyó",
+      "instruye"
+     ]
+    },
+    {
+     "blue": [
+      "instrucciones",
+      "ordenar"
+     ],
+     "purple": [
+      "οδηγίες"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "instruye"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εκπαιδεύει"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "instruyeron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "έδωσαν οδηγίες"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "instrucciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "οδηγίες"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "είπε"
+      ]
+     },
+     "es": {
+      "blue": [
+       "dijo que"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "επέβαλε"
+      ]
+     },
+     "es": {
+      "blue": [
+       "ordenó"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "indicar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "δείχνω",
+       "υποδεικνύω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ordenar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "διατάζω",
+       "τακτοποιώ"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "enseñar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "διδάσκω",
+       "μαθαίνω"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "instruyó"
+     ]
+    },
+    {
+     "blue": [
+      "instrucciones"
+     ],
+     "purple": [
+      "οδηγίες"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "instruye"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "b1:196",
+  "level": "B1",
+  "de": "aufführen",
+  "es": "escenificar",
+  "type": "DE",
+  "translation": "ανεβάζω (παράσταση)",
+  "forms": [
+   "escenificar",
+   "escenificaron",
+   "escenifiquen",
+   "representar",
+   "estrenar",
+   "comportarse",
+   "obra"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το escenificar σημαίνει «ανεβάζω» στη σκηνή, σκηνοθετώ: Escenificaron una obra de Lorca.",
+   "Ομαλό· στη γραφή c → qu πριν από το e: escenifiqué, que escenifique. Στο θέατρο, στην καθημερινή ομιλία, λένε representar: Representan Bodas de sangre.",
+   "Κάνω πρεμιέρα — estrenar. Συμπεριφέρομαι — comportarse: Se comportó muy mal."
+  ],
+  "examples": [
+   {
+    "es": "Los alumnos escenificaron un cuento.",
+    "lv": "Οι μαθητές ανέβασαν ένα παραμύθι."
+   },
+   {
+    "es": "Esta noche representan una comedia.",
+    "lv": "Απόψε παίζουν μια κωμωδία."
+   },
+   {
+    "es": "La obra se estrena el viernes.",
+    "lv": "Το έργο κάνει πρεμιέρα την Παρασκευή."
+   },
+   {
+    "es": "Quieren que los niños escenifiquen la historia.",
+    "lv": "Θέλουν τα παιδιά να δραματοποιήσουν την ιστορία."
+   },
+   {
+    "es": "Se comportó como un niño.",
+    "lv": "Συμπεριφέρθηκε σαν παιδί."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "representar",
+    "meaning": "παίζω, παρουσιάζω (έργο); εκπροσωπώ",
+    "example": "Representa a su país. – Εκπροσωπεί τη χώρα του."
+   },
+   {
+    "word": "estrenar",
+    "meaning": "κάνω πρεμιέρα",
+    "example": "Estrenan la película hoy. – Η ταινία κάνει πρεμιέρα σήμερα."
+   },
+   {
+    "word": "comportarse",
+    "meaning": "συμπεριφέρομαι",
+    "example": "Compórtate bien. – Συμπεριφέρσου καλά."
+   }
+  ],
+  "tip": [
+   "Στο θέατρο — representar· ανεβάζω έργο — escenificar.",
+   "Η συμπεριφορά — comportarse."
+  ],
+  "important": [
+   "Γραφή: escenifiqué, que escenifique (qu πριν από το e).",
+   "Το «συμπεριφέρομαι» δεν είναι escenificar — είναι comportarse."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Escenificaron",
+      "escenificar",
+      "obra"
+     ],
+     "purple": [
+      "ανεβάζω"
+     ]
+    },
+    {
+     "blue": [
+      "representar"
+     ]
+    },
+    {
+     "blue": [
+      "comportarse",
+      "estrenar"
+     ],
+     "purple": [
+      "Κάνω πρεμιέρα",
+      "Συμπεριφέρομαι"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "escenificaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ανέβασαν"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "παίζουν"
+      ]
+     },
+     "es": {
+      "blue": [
+       "representan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "obra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κάνει πρεμιέρα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escenifiquen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "δραματοποιήσουν"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "Συμπεριφέρθηκε"
+      ]
+     },
+     "es": {
+      "blue": [
+       "comportó"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "representar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "παίζω",
+       "παρουσιάζω",
+       "εκπροσωπώ"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estrenar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κάνω πρεμιέρα"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "comportarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "συμπεριφέρομαι"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "representar",
+      "escenificar"
+     ],
+     "purple": [
+      "ανεβάζω"
+     ]
+    },
+    {
+     "blue": [
+      "comportarse"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "comportarse",
+      "escenificar"
+     ],
+     "purple": [
+      "συμπεριφέρομαι"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:198",
+  "level": "B1",
+  "de": "sich aufhalten",
+  "es": "permanecer",
+  "type": "IRREG",
+  "translation": "βρίσκομαι; παραμένω",
+  "forms": [
+   "permanecer",
+   "permanezco",
+   "permaneció",
+   "permanezcan",
+   "estar",
+   "quedarse",
+   "pasar"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το permanecer σημαίνει «παραμένω», «βρίσκομαι» (για κάποιο διάστημα σε ένα μέρος ή σε μια κατάσταση) — επίσημη λέξη: Permaneció en Madrid dos años.",
+   "Κλίνεται όπως το conocer: permanezco, permaneces, permanece· subjuntivo que permanezca. Η παραμονή — la estancia, la permanencia.",
+   "Στην καθημερινή ομιλία λένε estar ή quedarse: Me quedo aquí una semana. Περνώ τον χρόνο μου — pasar: Pasé el verano en la costa."
+  ],
+  "examples": [
+   {
+    "es": "Permanezcan sentados, por favor.",
+    "lv": "Παραμείνετε καθισμένοι, παρακαλώ."
+   },
+   {
+    "es": "Permaneció callado toda la reunión.",
+    "lv": "Παρέμεινε σιωπηλός σε όλη τη σύσκεψη."
+   },
+   {
+    "es": "Permanezco en casa hasta las cinco.",
+    "lv": "Βρίσκομαι στο σπίτι μέχρι τις πέντε."
+   },
+   {
+    "es": "Me quedo en Valencia una semana.",
+    "lv": "Μένω στη Βαλένθια μία εβδομάδα."
+   },
+   {
+    "es": "¿Dónde estuviste ayer?",
+    "lv": "Πού ήσουν χθες;"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "quedarse",
+    "meaning": "μένω",
+    "example": "Quédate un rato. – Μείνε λίγο."
+   },
+   {
+    "word": "pasar",
+    "meaning": "περνώ (χρόνο)",
+    "example": "Pasamos el día en la playa. – Περάσαμε τη μέρα στην παραλία."
+   },
+   {
+    "word": "la estancia",
+    "meaning": "παραμονή",
+    "example": "Una estancia de un mes. – Παραμονή ενός μήνα."
+   }
+  ],
+  "tip": [
+   "Στην καθημερινή ομιλία — quedarse, estar· επίσημα — permanecer.",
+   "Κλίνεται όπως το conocer: permanezco."
+  ],
+  "important": [
+   "Ο τύπος για το yo: permanezco, με το z.",
+   "Σε πινακίδες: Permanezcan en sus asientos — Παραμείνετε στις θέσεις σας."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Permaneció",
+      "permanecer"
+     ],
+     "purple": [
+      "παραμένω",
+      "βρίσκομαι"
+     ]
+    },
+    {
+     "blue": [
+      "la estancia",
+      "permanezco",
+      "estancia"
+     ],
+     "purple": [
+      "παραμονή"
+     ]
+    },
+    {
+     "blue": [
+      "quedarse",
+      "estar",
+      "pasar"
+     ],
+     "purple": [
+      "Περνώ"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Permanezcan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Παραμείνετε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Permaneció"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Παρέμεινε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Permanezco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Βρίσκομαι"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "Μένω"
+      ]
+     },
+     "es": {
+      "blue": [
+       "quedo"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "ήσουν"
+      ]
+     },
+     "es": {
+      "blue": [
+       "estuviste"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "quedarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "μένω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pasar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "περνώ"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la estancia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "παραμονή"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "permanecer",
+      "quedarse",
+      "estar"
+     ]
+    },
+    {
+     "blue": [
+      "permanezco"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "permanezco"
+     ]
+    },
+    {
+     "blue": [
+      "Permanezcan"
+     ],
+     "purple": [
+      "Παραμείνετε"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:200",
+  "level": "B1",
+  "de": "sich aufregen",
+  "es": "alterarse",
+  "type": "REFL",
+  "translation": "ταράζομαι; εκνευρίζομαι",
+  "forms": [
+   "alterarse",
+   "te alteres",
+   "se altera",
+   "alterar",
+   "alterado",
+   "enfadarse",
+   "ponerse nervioso"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το alterarse σημαίνει «ταράζομαι», «εκνευρίζομαι», χάνω την ψυχραιμία μου: No te alteres. Χωρίς το se, το alterar σημαίνει «αναστατώνω κάποιον» ή «αλλάζω κάτι»: Alteró los planes.",
+   "Ομαλό ρήμα. Ταραγμένος — alterado: Estaba muy alterado.",
+   "Στην καθημερινή ομιλία: θυμώνω — enfadarse· αγχώνομαι — ponerse nervioso."
+  ],
+  "examples": [
+   {
+    "es": "Tranquilo, no te alteres.",
+    "lv": "Ήρεμα, μην ταράζεσαι."
+   },
+   {
+    "es": "Se altera por cualquier cosa.",
+    "lv": "Εκνευρίζεται με το παραμικρό."
+   },
+   {
+    "es": "La lluvia alteró nuestros planes.",
+    "lv": "Η βροχή χάλασε τα σχέδιά μας."
+   },
+   {
+    "es": "Me enfadé con mi hermano.",
+    "lv": "Θύμωσα με τον αδελφό μου."
+   },
+   {
+    "es": "Me pongo nervioso antes de los exámenes.",
+    "lv": "Αγχώνομαι πριν από τις εξετάσεις."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "enfadarse",
+    "meaning": "θυμώνω",
+    "example": "No te enfades. – Μη θυμώνεις."
+   },
+   {
+    "word": "ponerse nervioso",
+    "meaning": "αγχώνομαι",
+    "example": "Se puso nervioso. – Αγχώθηκε."
+   },
+   {
+    "word": "cambiar",
+    "meaning": "αλλάζω",
+    "example": "Cambió de idea. – Άλλαξε γνώμη."
+   }
+  ],
+  "tip": [
+   "Ταράζομαι ο ίδιος — alterarse· αλλάζω κάτι — alterar.",
+   "Μην ταράζεσαι! — ¡No te alteres!"
+  ],
+  "important": [
+   "Χωρίς το se, το alterar σημαίνει «αλλάζω, χαλάω»: alterar el orden.",
+   "Η αρνητική προστακτική — subjuntivo: no te alteres."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "te alteres",
+      "alterarse",
+      "alterar"
+     ],
+     "purple": [
+      "ταράζομαι",
+      "εκνευρίζομαι"
+     ]
+    },
+    {
+     "blue": [
+      "alterado"
+     ]
+    },
+    {
+     "blue": [
+      "ponerse nervioso",
+      "enfadarse"
+     ],
+     "purple": [
+      "θυμώνω",
+      "αγχώνομαι"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "te alteres"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ταράζεσαι"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se altera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Εκνευρίζεται"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "χάλασε"
+      ]
+     },
+     "es": {
+      "blue": [
+       "alteró"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "Θύμωσα"
+      ]
+     },
+     "es": {
+      "blue": [
+       "enfadé"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "Αγχώνομαι"
+      ]
+     },
+     "es": {
+      "blue": [
+       "pongo",
+       "nervioso"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "enfadarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "θυμώνω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ponerse nervioso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "αγχώνομαι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cambiar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "αλλάζω"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "alterarse",
+      "alterar"
+     ],
+     "purple": [
+      "Ταράζομαι"
+     ]
+    },
+    {
+     "blue": [
+      "te alteres"
+     ],
+     "purple": [
+      "ταράζεσαι"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "alterar"
+     ]
+    },
+    {
+     "blue": [
+      "te alteres"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:207",
+  "level": "B1",
+  "de": "sich äußern",
+  "es": "expresarse",
+  "type": "REFL",
+  "translation": "εκφράζομαι",
+  "forms": [
+   "expresarse",
+   "se expresa",
+   "expresar",
+   "opinar",
+   "pronunciarse",
+   "expresión"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το expresarse σημαίνει «εκφράζομαι», λέω τις σκέψεις μου: Se expresa con claridad. Χωρίς το se, το expresar σημαίνει «εκφράζω κάτι»: expresar una opinión.",
+   "Ομαλό ρήμα. Η έκφραση — la expresión.",
+   "Λέω τη γνώμη μου — opinar· παίρνω θέση επίσημα — pronunciarse sobre."
+  ],
+  "examples": [
+   {
+    "es": "Se expresa muy bien en español.",
+    "lv": "Εκφράζεται πολύ καλά στα ισπανικά."
+   },
+   {
+    "es": "No sé cómo expresarme.",
+    "lv": "Δεν ξέρω πώς να εκφραστώ."
+   },
+   {
+    "es": "Quiero expresar mi agradecimiento.",
+    "lv": "Θέλω να εκφράσω την ευγνωμοσύνη μου."
+   },
+   {
+    "es": "¿Qué opinas de esto?",
+    "lv": "Τι πιστεύεις γι' αυτό;"
+   },
+   {
+    "es": "El ministro no quiso pronunciarse.",
+    "lv": "Ο υπουργός δεν θέλησε να πάρει θέση."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "opinar",
+    "meaning": "πιστεύω, έχω γνώμη",
+    "example": "Opino lo mismo. – Έχω την ίδια γνώμη."
+   },
+   {
+    "word": "pronunciarse",
+    "meaning": "παίρνω θέση",
+    "example": "Se pronunció en contra. – Τάχθηκε κατά."
+   },
+   {
+    "word": "la expresión",
+    "meaning": "έκφραση",
+    "example": "Es una expresión típica. – Είναι μια τυπική έκφραση."
+   }
+  ],
+  "tip": [
+   "Εκφράζομαι ο ίδιος — expresarse· εκφράζω κάτι — expresar algo.",
+   "Λέω τη γνώμη μου — opinar."
+  ],
+  "important": [
+   "Εκφράζομαι καθαρά — expresarse con claridad (με την πρόθεση con).",
+   "Το participio είναι ομαλό: expresado (ο τύπος expreso είναι επίθετο — γρήγορος, άμεσος)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Se expresa",
+      "expresarse",
+      "expresar"
+     ],
+     "purple": [
+      "εκφράζομαι",
+      "εκφράζω"
+     ]
+    },
+    {
+     "blue": [
+      "la expresión",
+      "expresión"
+     ],
+     "purple": [
+      "έκφραση"
+     ]
+    },
+    {
+     "blue": [
+      "pronunciarse",
+      "opinar"
+     ],
+     "purple": [
+      "παίρνω θέση"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Se expresa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Εκφράζεται"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "εκφραστώ"
+      ]
+     },
+     "es": {
+      "blue": [
+       "expresarme"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "expresar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εκφράσω"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "πιστεύεις"
+      ]
+     },
+     "es": {
+      "blue": [
+       "opinas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pronunciarse"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "πάρει θέση"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "opinar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "πιστεύω",
+       "έχω γνώμη"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pronunciarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "παίρνω θέση"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la expresión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "έκφραση"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "expresarse",
+      "expresar"
+     ],
+     "purple": [
+      "Εκφράζομαι",
+      "εκφράζω"
+     ]
+    },
+    {
+     "blue": [
+      "opinar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "expresarse"
+     ],
+     "purple": [
+      "Εκφράζομαι"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "b1:209",
+  "level": "B1",
+  "de": "Aussicht",
+  "es": "la vista • la perspectiva",
+  "type": "DE",
+  "translation": "θέα; προοπτική",
+  "forms": [
+   "vista",
+   "vistas",
+   "perspectiva",
+   "perspectivas",
+   "con vistas al mar",
+   "posibilidades"
+  ],
+  "explanation": [
+   "Βασική ιδέα: η θέα (από παράθυρο, από βουνό) — la vista, συχνά στον πληθυντικό: una habitación con vistas al mar. Οι προοπτικές για το μέλλον — la perspectiva, las perspectivas: perspectivas de trabajo.",
+   "Και τα δύο θηλυκά. Το la vista σημαίνει και «όραση»: Tengo mala vista.",
+   "Οι δυνατότητες — las posibilidades: Tiene pocas posibilidades de ganar."
+  ],
+  "examples": [
+   {
+    "es": "Queremos una habitación con vistas al mar.",
+    "lv": "Θέλουμε ένα δωμάτιο με θέα στη θάλασσα."
+   },
+   {
+    "es": "Desde aquí hay una vista preciosa.",
+    "lv": "Από εδώ η θέα είναι υπέροχη."
+   },
+   {
+    "es": "Las perspectivas de empleo son buenas.",
+    "lv": "Οι προοπτικές απασχόλησης είναι καλές."
+   },
+   {
+    "es": "Tiene pocas posibilidades de ganar.",
+    "lv": "Έχει λίγες πιθανότητες να κερδίσει."
+   },
+   {
+    "es": "Visto desde esta perspectiva, tienes razón.",
+    "lv": "Από αυτή την οπτική γωνία, έχεις δίκιο."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el paisaje",
+    "meaning": "τοπίο",
+    "example": "Un paisaje bonito. – Ένα όμορφο τοπίο."
+   },
+   {
+    "word": "el punto de vista",
+    "meaning": "άποψη",
+    "example": "Desde mi punto de vista… – Κατά τη γνώμη μου…"
+   },
+   {
+    "word": "las posibilidades",
+    "meaning": "πιθανότητες; δυνατότητες",
+    "example": "Hay posibilidades de lluvia. – Υπάρχει πιθανότητα βροχής."
+   }
+  ],
+  "tip": [
+   "Θέα στη θάλασσα — vistas al mar.",
+   "Οι προοπτικές για το μέλλον — las perspectivas."
+  ],
+  "important": [
+   "Τη θέα συχνά την εκφράζεις στον πληθυντικό: con vistas.",
+   "Το la vista σημαίνει και «όραση»: perder la vista."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "con vistas al mar",
+      "la perspectiva",
+      "perspectivas",
+      "perspectiva",
+      "la vista",
+      "vistas",
+      "vista"
+     ],
+     "purple": [
+      "θέα",
+      "προοπτικές"
+     ]
+    },
+    {
+     "blue": [
+      "la vista",
+      "vista"
+     ]
+    },
+    {
+     "blue": [
+      "las posibilidades",
+      "posibilidades"
+     ],
+     "purple": [
+      "δυνατότητες"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "con vistas al mar",
+       "vistas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "θέα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vista"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "θέα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "perspectivas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "προοπτικές"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "posibilidades"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "πιθανότητες"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "perspectiva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "οπτική γωνία"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el paisaje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "τοπίο"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el punto de vista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "άποψη"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "las posibilidades"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "πιθανότητες",
+       "δυνατότητες"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "vistas"
+     ],
+     "purple": [
+      "Θέα"
+     ]
+    },
+    {
+     "blue": [
+      "perspectivas"
+     ],
+     "purple": [
+      "προοπτικές"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "vistas"
+     ],
+     "purple": [
+      "θέα"
+     ]
+    },
+    {
+     "blue": [
+      "la vista",
+      "vista"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:211",
+  "level": "B1",
+  "de": "Aussprache",
+  "es": "la pronunciación",
+  "type": "DE",
+  "translation": "προφορά",
+  "forms": [
+   "pronunciación",
+   "pronunciar",
+   "pronuncia",
+   "acento",
+   "conversación"
+  ],
+  "explanation": [
+   "Βασική ιδέα: η λέξη la pronunciación σημαίνει «προφορά»: Tu pronunciación es muy buena. Προφέρω — pronunciar.",
+   "Θηλυκό· στον πληθυντικό las pronunciaciones. Η ιδιαίτερη προφορά μιας περιοχής ή ενός ξένου (τρόπος ομιλίας) — el acento: Tiene acento andaluz.",
+   "Συζήτηση, κουβέντα (για να ξεκαθαρίσει κάτι) — la conversación, la charla."
+  ],
+  "examples": [
+   {
+    "es": "La pronunciación del español no es difícil.",
+    "lv": "Η ισπανική προφορά δεν είναι δύσκολη."
+   },
+   {
+    "es": "¿Cómo se pronuncia esta palabra?",
+    "lv": "Πώς προφέρεται αυτή η λέξη;"
+   },
+   {
+    "es": "Tiene un acento muy marcado.",
+    "lv": "Έχει πολύ έντονη προφορά."
+   },
+   {
+    "es": "Me cuesta pronunciar la jota.",
+    "lv": "Δυσκολεύομαι να προφέρω το ισπανικό j."
+   },
+   {
+    "es": "Tuvimos una conversación seria.",
+    "lv": "Κάναμε μια σοβαρή συζήτηση."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el acento",
+    "meaning": "τόνος; ιδιαίτερη προφορά",
+    "example": "Habla con acento. – Μιλάει με ξενική προφορά."
+   },
+   {
+    "word": "la entonación",
+    "meaning": "επιτονισμός",
+    "example": "La entonación es importante. – Ο επιτονισμός είναι σημαντικός."
+   },
+   {
+    "word": "deletrear",
+    "meaning": "συλλαβίζω (γράμμα προς γράμμα)",
+    "example": "¿Puede deletrearlo? – Μπορείτε να το συλλαβίσετε;"
+   }
+  ],
+  "tip": [
+   "Πώς προφέρεται; — ¿Cómo se pronuncia?",
+   "Η ιδιαίτερη προφορά — el acento."
+  ],
+  "important": [
+   "Η λέξη pronunciación γράφεται με το c πριν από το i και με τόνο στο ó.",
+   "Το el acento σημαίνει και «τόνος» (το σημάδι πάνω από το φωνήεν): lleva acento."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la pronunciación",
+      "pronunciación",
+      "pronunciar"
+     ],
+     "purple": [
+      "προφορά",
+      "Προφέρω"
+     ]
+    },
+    {
+     "blue": [
+      "el acento",
+      "acento"
+     ]
+    },
+    {
+     "blue": [
+      "conversación"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "La pronunciación",
+       "pronunciación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "προφορά"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pronuncia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "προφέρεται"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "προφορά"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pronunciar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "προφέρω"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conversación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "συζήτηση"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el acento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "τόνος",
+       "ιδιαίτερη προφορά"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la entonación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "επιτονισμός"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "deletrear"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "συλλαβίζω"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pronuncia"
+     ],
+     "purple": [
+      "προφέρεται"
+     ]
+    },
+    {
+     "blue": [
+      "el acento",
+      "acento"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pronunciación"
+     ]
+    },
+    {
+     "blue": [
+      "el acento",
+      "acento"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:213",
+  "level": "B1",
+  "de": "ausstellen",
+  "es": "expedir • exponer",
+  "type": "IRREG",
+  "translation": "εκδίδω (έγγραφο); εκθέτω",
+  "forms": [
+   "expedir",
+   "expide",
+   "expidió",
+   "exponer",
+   "expone",
+   "expuso",
+   "expuesto",
+   "exposición"
+  ],
+  "explanation": [
+   "Βασική ιδέα: εκδίδω ένα έγγραφο — expedir: El ayuntamiento expide el certificado. Εκθέτω δημόσια — exponer: Expone sus cuadros en una galería.",
+   "Το expedir κλίνεται όπως το pedir: expido, expides, expide· indefinido expidió. Το exponer κλίνεται όπως το poner: expongo, expuse, expuso· futuro expondré· participio expuesto.",
+   "Η έκθεση — la exposición. Στην καθημερινή ομιλία το έγγραφο «το βγάζουν» και με το hacer: Me hicieron el pasaporte en un día."
+  ],
+  "examples": [
+   {
+    "es": "La policía expide el pasaporte.",
+    "lv": "Η αστυνομία εκδίδει το διαβατήριο."
+   },
+   {
+    "es": "¿Dónde se expidió este documento?",
+    "lv": "Πού εκδόθηκε αυτό το έγγραφο;"
+   },
+   {
+    "es": "El artista expone en Madrid.",
+    "lv": "Ο καλλιτέχνης εκθέτει στη Μαδρίτη."
+   },
+   {
+    "es": "El museo expuso fotos antiguas.",
+    "lv": "Το μουσείο εξέθεσε παλιές φωτογραφίες."
+   },
+   {
+    "es": "Vamos a ver la exposición de Goya.",
+    "lv": "Πάμε να δούμε την έκθεση του Γκόγια."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "emitir",
+    "meaning": "κόβω (τιμολόγιο, εισιτήριο)",
+    "example": "Emitimos la factura. – Κόβουμε το τιμολόγιο."
+   },
+   {
+    "word": "la exposición",
+    "meaning": "έκθεση",
+    "example": "Una exposición de arte. – Μια έκθεση τέχνης."
+   },
+   {
+    "word": "expuesto",
+    "meaning": "εκτεθειμένος",
+    "example": "Está expuesto al sol. – Είναι εκτεθειμένο στον ήλιο."
+   }
+  ],
+  "tip": [
+   "Έγγραφο — expedir· πίνακες — exponer.",
+   "Το exponer κλίνεται όπως το poner: expuse, expuesto."
+  ],
+  "important": [
+   "Το expedir: expide, expidió (e → i).",
+   "Το participio του exponer: expuesto, όχι expuso ή exponido."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "exponer",
+      "expedir",
+      "Expone",
+      "expide"
+     ],
+     "purple": [
+      "εκδίδω",
+      "Εκθέτω"
+     ]
+    },
+    {
+     "blue": [
+      "expuesto",
+      "expidió",
+      "exponer",
+      "expedir",
+      "expuso",
+      "expide"
+     ]
+    },
+    {
+     "blue": [
+      "la exposición",
+      "exposición"
+     ],
+     "purple": [
+      "έκθεση"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "expide"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εκδίδει"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "expidió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εκδόθηκε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "expone"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εκθέτει"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "expuso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εξέθεσε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "exposición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "έκθεση"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "emitir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κόβω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la exposición"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "έκθεση"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "expuesto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "εκτεθειμένος"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "exponer",
+      "expedir"
+     ]
+    },
+    {
+     "blue": [
+      "expuesto",
+      "exponer"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "expidió",
+      "expedir",
+      "expide"
+     ]
+    },
+    {
+     "blue": [
+      "expuesto",
+      "exponer",
+      "expuso"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:218",
+  "level": "B1",
+  "de": "ausüben",
+  "es": "ejercer",
+  "type": "DE",
+  "translation": "ασκώ",
+  "forms": [
+   "ejercer",
+   "ejerce",
+   "ejerzo",
+   "ejerció",
+   "ejercer de",
+   "ejercer presión",
+   "practicar",
+   "ejercicio"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το ejercer σημαίνει «ασκώ» ένα επάγγελμα ή ένα αξίωμα, ασκώ (δικαιώματα, επιρροή): Ejerce de médico en un pueblo. Ejercer presión — ασκώ πίεση.",
+   "Ομαλό· στη γραφή c → z πριν από τα a, o: ejerzo, que ejerza. Στο επάγγελμα — ejercer de ή ejercer como.",
+   "Κάνω ένα άθλημα — practicar: Practica yoga. Η άσκηση — el ejercicio."
+  ],
+  "examples": [
+   {
+    "es": "Es abogado, pero no ejerce.",
+    "lv": "Είναι δικηγόρος, αλλά δεν ασκεί το επάγγελμα."
+   },
+   {
+    "es": "Ejerció de profesora durante treinta años.",
+    "lv": "Άσκησε το επάγγελμα της καθηγήτριας τριάντα χρόνια."
+   },
+   {
+    "es": "Los padres ejercen mucha influencia.",
+    "lv": "Οι γονείς ασκούν μεγάλη επιρροή."
+   },
+   {
+    "es": "No quieren ejercer presión sobre él.",
+    "lv": "Δεν θέλουν να του ασκήσουν πίεση."
+   },
+   {
+    "es": "Practico natación los martes.",
+    "lv": "Τις Τρίτες κάνω κολύμπι."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "practicar",
+    "meaning": "κάνω (άθλημα); εξασκούμαι",
+    "example": "Practica el piano. – Εξασκείται στο πιάνο."
+   },
+   {
+    "word": "trabajar de",
+    "meaning": "δουλεύω ως",
+    "example": "Trabaja de camarero. – Δουλεύει σερβιτόρος."
+   },
+   {
+    "word": "el ejercicio",
+    "meaning": "άσκηση",
+    "example": "Haz ejercicio. – Κάνε γυμναστική."
+   }
+  ],
+  "tip": [
+   "Στο επάγγελμα — ejercer de· στον αθλητισμό — practicar.",
+   "Ο τύπος για το yo: ejerzo."
+  ],
+  "important": [
+   "Γραφή: ejerzo, que ejerza (z πριν από τα a, o).",
+   "No ejerce — δεν ασκεί το επάγγελμά του (αν και έχει τα προσόντα)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Ejercer presión",
+      "ejercer",
+      "Ejercer",
+      "Ejerce"
+     ],
+     "purple": [
+      "ασκώ"
+     ]
+    },
+    {
+     "blue": [
+      "ejercer de",
+      "ejercer",
+      "ejerzo"
+     ]
+    },
+    {
+     "blue": [
+      "el ejercicio",
+      "practicar",
+      "ejercicio"
+     ],
+     "purple": [
+      "Κάνω",
+      "άσκηση"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "ejerce"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ασκεί"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Ejerció"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Άσκησε"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "ασκούν"
+      ]
+     },
+     "es": {
+      "blue": [
+       "ejercen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ejercer presión",
+       "ejercer"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ασκήσουν"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "κάνω"
+      ]
+     },
+     "es": {
+      "blue": [
+       "Practico"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "practicar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κάνω",
+       "εξασκούμαι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "trabajar de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "δουλεύω ως"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el ejercicio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "άσκηση"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ejercer de",
+      "practicar",
+      "ejercer"
+     ]
+    },
+    {
+     "blue": [
+      "ejerzo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ejerzo"
+     ]
+    },
+    {
+     "blue": [
+      "ejerce"
+     ],
+     "purple": [
+      "ασκεί"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:231",
+  "level": "B1",
+  "de": "Axt",
+  "es": "el hacha",
+  "type": "GENDER",
+  "translation": "τσεκούρι",
+  "forms": [
+   "hacha",
+   "hachas",
+   "el hacha",
+   "un hacha",
+   "afilada",
+   "el agua",
+   "el águila"
+  ],
+  "explanation": [
+   "Βασική ιδέα: η λέξη el hacha σημαίνει «τσεκούρι». Είναι θηλυκού γένους, αλλά στον ενικό παίρνει el και un, επειδή αρχίζει από τονισμένο a (το h δεν προφέρεται): el hacha, un hacha.",
+   "Το επίθετο μπαίνει στο θηλυκό: el hacha afilada. Στον πληθυντικό ξανά las: las hachas.",
+   "Το ίδιο: el agua, el águila, el aula, el hambre. Ser un hacha (στην καθομιλουμένη) — είμαι ξεφτέρι: Es un hacha en matemáticas."
+  ],
+  "examples": [
+   {
+    "es": "Cortó la leña con un hacha.",
+    "lv": "Έκοψε τα ξύλα με ένα τσεκούρι."
+   },
+   {
+    "es": "El hacha está muy afilada.",
+    "lv": "Το τσεκούρι είναι πολύ κοφτερό."
+   },
+   {
+    "es": "Guarda las hachas en el garaje.",
+    "lv": "Βάλε τα τσεκούρια στο γκαράζ."
+   },
+   {
+    "es": "Esta hacha es nueva.",
+    "lv": "Αυτό το τσεκούρι είναι καινούριο."
+   },
+   {
+    "es": "Mi hermana es un hacha con los ordenadores.",
+    "lv": "Η αδελφή μου είναι ξεφτέρι στους υπολογιστές."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el agua",
+    "meaning": "νερό (στα ισπανικά — θηλυκό)",
+    "example": "El agua está fría. – Το νερό είναι κρύο."
+   },
+   {
+    "word": "el águila",
+    "meaning": "αετός (στα ισπανικά — θηλυκό)",
+    "example": "El águila vuela alto. – Ο αετός πετάει ψηλά."
+   },
+   {
+    "word": "la sierra",
+    "meaning": "πριόνι",
+    "example": "Pásame la sierra. – Δώσε μου το πριόνι."
+   }
+  ],
+  "tip": [
+   "El hacha, αλλά esta hacha, las hachas.",
+   "Το επίθετο μπαίνει στο θηλυκό: afilada."
+  ],
+  "important": [
+   "Μη λες el hacha afilado· σωστό: el hacha afilada.",
+   "Με τα este, ese, aquel — θηλυκός τύπος: esta hacha."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "un hacha",
+      "el hacha",
+      "hacha"
+     ],
+     "purple": [
+      "τσεκούρι"
+     ]
+    },
+    {
+     "blue": [
+      "el hacha",
+      "afilada",
+      "hachas",
+      "hacha"
+     ]
+    },
+    {
+     "blue": [
+      "el águila",
+      "un hacha",
+      "el agua",
+      "águila",
+      "hacha",
+      "agua"
+     ],
+     "purple": [
+      "ξεφτέρι"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "un hacha",
+       "hacha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "τσεκούρι"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "El hacha",
+       "afilada",
+       "hacha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "τσεκούρι"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hachas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "τσεκούρια"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hacha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "τσεκούρι"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "un hacha",
+       "hacha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ξεφτέρι"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el agua"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "νερό"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el águila"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "αετός"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la sierra"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "πριόνι"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "El hacha",
+      "hachas",
+      "hacha"
+     ]
+    },
+    {
+     "blue": [
+      "afilada"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el hacha",
+      "afilada",
+      "hacha"
+     ]
+    },
+    {
+     "blue": [
+      "hacha"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:246",
+  "level": "B1",
+  "de": "Bau",
+  "es": "la construcción",
+  "type": "DE",
+  "translation": "κατασκευή; οικοδομή",
+  "forms": [
+   "construcción",
+   "construcciones",
+   "en construcción",
+   "obra",
+   "obras",
+   "edificio"
+  ],
+  "explanation": [
+   "Βασική ιδέα: η λέξη la construcción σημαίνει «κατασκευή», «οικοδόμημα» και επίσης «οικοδομή» (ο κλάδος): una construcción moderna. Υπό κατασκευή — en construcción.",
+   "Θηλυκό· στον πληθυντικό las construcciones. Το εργοτάξιο, τα έργα — la obra, las obras: Hay obras en la calle.",
+   "Το κτίριο — el edificio. Δουλεύω στις οικοδομές — trabajar en la construcción."
+  ],
+  "examples": [
+   {
+    "es": "Es una construcción muy antigua.",
+    "lv": "Είναι ένα πολύ παλιό οικοδόμημα."
+   },
+   {
+    "es": "El hotel está todavía en construcción.",
+    "lv": "Το ξενοδοχείο είναι ακόμα υπό κατασκευή."
+   },
+   {
+    "es": "Mi padre trabaja en la construcción.",
+    "lv": "Ο πατέρας μου δουλεύει στις οικοδομές."
+   },
+   {
+    "es": "Hay obras en mi calle.",
+    "lv": "Γίνονται έργα στον δρόμο μου."
+   },
+   {
+    "es": "Vivo en un edificio antiguo.",
+    "lv": "Μένω σε ένα παλιό κτίριο."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la obra",
+    "meaning": "εργοτάξιο; έργο",
+    "example": "Prohibido el paso a la obra. – Απαγορεύεται η είσοδος στο εργοτάξιο."
+   },
+   {
+    "word": "el edificio",
+    "meaning": "κτίριο",
+    "example": "Un edificio alto. – Ένα ψηλό κτίριο."
+   },
+   {
+    "word": "construir",
+    "meaning": "χτίζω",
+    "example": "Construyen un puente. – Χτίζουν μια γέφυρα."
+   }
+  ],
+  "tip": [
+   "Υπό κατασκευή (δεν είναι ακόμα έτοιμο) — en construcción.",
+   "Τα έργα στον δρόμο — las obras."
+  ],
+  "important": [
+   "Στον πληθυντικό ο τόνος χάνεται: construcciones.",
+   "Το εργοτάξιο στην καθημερινή ομιλία είναι la obra."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la construcción",
+      "en construcción",
+      "construcción"
+     ],
+     "purple": [
+      "κατασκευή",
+      "οικοδόμημα",
+      "οικοδομή"
+     ]
+    },
+    {
+     "blue": [
+      "construcciones",
+      "la obra",
+      "obras",
+      "obra"
+     ],
+     "purple": [
+      "εργοτάξιο",
+      "έργα"
+     ]
+    },
+    {
+     "blue": [
+      "la construcción",
+      "construcción",
+      "el edificio",
+      "edificio"
+     ],
+     "purple": [
+      "κτίριο",
+      "οικοδομές"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "construcción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "οικοδόμημα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en construcción",
+       "construcción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κατασκευή"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la construcción",
+       "construcción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "οικοδομές"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "obras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "έργα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "edificio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κτίριο"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la obra"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "εργοτάξιο",
+       "έργο"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el edificio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κτίριο"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "construir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "χτίζω"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en construcción",
+      "construcción"
+     ],
+     "purple": [
+      "κατασκευή"
+     ]
+    },
+    {
+     "blue": [
+      "obras"
+     ],
+     "purple": [
+      "έργα"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "construcciones"
+     ]
+    },
+    {
+     "blue": [
+      "la obra",
+      "obra"
+     ],
+     "purple": [
+      "εργοτάξιο"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:254",
+  "level": "B1",
+  "de": "beauftragen",
+  "es": "encomendar",
+  "type": "IRREG",
+  "translation": "αναθέτω",
+  "forms": [
+   "encomendar",
+   "encomienda",
+   "encomendó",
+   "encomiendo",
+   "encargar",
+   "encargó",
+   "encomendaron"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το encomendar σημαίνει «αναθέτω», «εμπιστεύομαι» κάτι σε κάποιον (μια σημαντική δουλειά): Le encomendaron la investigación. Επίσημη λέξη.",
+   "Κλίνεται με αλλαγή e → ie: encomiendo, encomiendas, encomienda, encomendamos, encomendáis, encomiendan· subjuntivo que encomiende.",
+   "Στην καθημερινή ομιλία λένε encargar: Me encargó comprar el pan."
+  ],
+  "examples": [
+   {
+    "es": "Le encomendaron una misión difícil.",
+    "lv": "Του ανέθεσαν μια δύσκολη αποστολή."
+   },
+   {
+    "es": "El director encomienda el proyecto a su mejor equipo.",
+    "lv": "Ο διευθυντής αναθέτει το έργο στην καλύτερη ομάδα του."
+   },
+   {
+    "es": "Te encomiendo a mis hijos.",
+    "lv": "Σου εμπιστεύομαι τα παιδιά μου."
+   },
+   {
+    "es": "Mi madre me encargó comprar pan.",
+    "lv": "Η μητέρα μου με έβαλε να αγοράσω ψωμί."
+   },
+   {
+    "es": "El ayuntamiento encomendó la obra a una empresa local.",
+    "lv": "Ο δήμος ανέθεσε τα έργα σε μια τοπική εταιρεία."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "encargar",
+    "meaning": "βάζω (κάποιον να κάνει κάτι); παραγγέλνω",
+    "example": "Encargué una tarta. – Παρήγγειλα μια τούρτα."
+   },
+   {
+    "word": "confiar",
+    "meaning": "έχω εμπιστοσύνη",
+    "example": "Confío en ti. – Σε εμπιστεύομαι."
+   },
+   {
+    "word": "delegar",
+    "meaning": "μεταβιβάζω (αρμοδιότητες)",
+    "example": "Hay que saber delegar. – Πρέπει να ξέρεις να μεταβιβάζεις αρμοδιότητες."
+   }
+  ],
+  "tip": [
+   "Στην καθημερινή ομιλία — encargar· επίσημα — encomendar.",
+   "Αναθέτω κάτι σε κάποιον — encomendar algo a alguien."
+  ],
+  "important": [
+   "Στον ενεστώτα ie: encomienda, όχι encomenda.",
+   "Το la encomienda στη Λατινική Αμερική σημαίνει και «δέμα» (ταχυδρομικό)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "encomendaron",
+      "encomendar"
+     ],
+     "purple": [
+      "αναθέτω",
+      "εμπιστεύομαι"
+     ]
+    },
+    {
+     "blue": [
+      "encomiendo",
+      "encomienda"
+     ]
+    },
+    {
+     "blue": [
+      "encargar",
+      "encargó"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "encomendaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ανέθεσαν"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encomienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "αναθέτει"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encomiendo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εμπιστεύομαι"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encargó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "έβαλε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encomendó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ανέθεσε"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "encargar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "βάζω",
+       "παραγγέλνω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "confiar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "έχω εμπιστοσύνη"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "delegar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "μεταβιβάζω"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "encomendar",
+      "encargar"
+     ]
+    },
+    {
+     "blue": [
+      "encomendar"
+     ],
+     "purple": [
+      "Αναθέτω"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "encomienda"
+     ]
+    },
+    {
+     "blue": [
+      "encomienda"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:255",
+  "level": "B1",
+  "de": "beben",
+  "es": "estremecerse",
+  "type": "IRREG",
+  "translation": "ανατριχιάζω; τρέμω",
+  "forms": [
+   "estremecerse",
+   "se estremeció",
+   "me estremezco",
+   "temblar",
+   "tiembla",
+   "terremoto",
+   "estremecedor"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το estremecerse σημαίνει «ανατριχιάζω», «τρέμω» (από κρύο, φόβο, ενθουσιασμό): Se estremeció de miedo.",
+   "Κλίνεται όπως το conocer: me estremezco, te estremeces, se estremece· subjuntivo que me estremezca. Συγκλονιστικός — estremecedor.",
+   "Στην καθημερινή ομιλία «τρέμω» — temblar (e → ie: tiembla): Me tiembla la mano. Ο σεισμός — el terremoto."
+  ],
+  "examples": [
+   {
+    "es": "Se estremeció al oír el grito.",
+    "lv": "Ανατρίχιασε μόλις άκουσε την κραυγή."
+   },
+   {
+    "es": "Me estremezco solo de pensarlo.",
+    "lv": "Ανατριχιάζω και μόνο που το σκέφτομαι."
+   },
+   {
+    "es": "Me tiembla la voz cuando hablo en público.",
+    "lv": "Μου τρέμει η φωνή όταν μιλάω δημόσια."
+   },
+   {
+    "es": "La tierra tembló durante un minuto.",
+    "lv": "Η γη σείστηκε για ένα λεπτό."
+   },
+   {
+    "es": "Hubo un terremoto en el sur.",
+    "lv": "Έγινε σεισμός στον νότο."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "temblar",
+    "meaning": "τρέμω; τρεμουλιάζω",
+    "example": "Tiemblo de frío. – Τρέμω από το κρύο."
+   },
+   {
+    "word": "el terremoto",
+    "meaning": "σεισμός",
+    "example": "Un terremoto fuerte. – Ένας ισχυρός σεισμός."
+   },
+   {
+    "word": "estremecedor",
+    "meaning": "συγκλονιστικός",
+    "example": "Una historia estremecedora. – Μια συγκλονιστική ιστορία."
+   }
+  ],
+  "tip": [
+   "Στην καθημερινή ομιλία — temblar· στον γραπτό λόγο, με συναίσθημα — estremecerse.",
+   "Κλίνεται όπως το conocer: me estremezco."
+  ],
+  "important": [
+   "Ο τύπος για το yo: me estremezco, με το z.",
+   "Η γη τρέμει — tiembla la tierra· ο σεισμός — el terremoto."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Se estremeció",
+      "estremecerse"
+     ],
+     "purple": [
+      "ανατριχιάζω",
+      "τρέμω"
+     ]
+    },
+    {
+     "blue": [
+      "me estremezco",
+      "estremecedor"
+     ],
+     "purple": [
+      "Συγκλονιστικός"
+     ]
+    },
+    {
+     "blue": [
+      "el terremoto",
+      "terremoto",
+      "tiembla",
+      "temblar"
+     ],
+     "purple": [
+      "τρέμω",
+      "σεισμός"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Se estremeció"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ανατρίχιασε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Me estremezco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ανατριχιάζω"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiembla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "τρέμει"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "σείστηκε"
+      ]
+     },
+     "es": {
+      "blue": [
+       "tembló"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "terremoto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σεισμός"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "temblar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "τρέμω",
+       "τρεμουλιάζω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el terremoto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "σεισμός"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estremecedor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "συγκλονιστικός"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "estremecerse",
+      "temblar"
+     ]
+    },
+    {
+     "blue": [
+      "me estremezco"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "me estremezco"
+     ]
+    },
+    {
+     "blue": [
+      "el terremoto",
+      "terremoto",
+      "tiembla"
+     ],
+     "purple": [
+      "σεισμός"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:258",
+  "level": "B1",
+  "de": "Becken",
+  "es": "el vaso de piscina",
+  "type": "DE",
+  "translation": "λεκάνη πισίνας",
+  "forms": [
+   "vaso de piscina",
+   "vaso",
+   "piscina",
+   "lavabo",
+   "pelvis",
+   "cuenca"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το el vaso de piscina είναι τεχνικός όρος — η «λεκάνη» της πισίνας, το χτιστό μέρος που έχει το νερό: El vaso de piscina mide 25 metros.",
+   "Στην καθημερινή ομιλία λένε απλώς la piscina. Το el vaso συνήθως σημαίνει «ποτήρι».",
+   "Σε άλλες σημασίες: ο νιπτήρας — el lavabo· η λεκάνη (του σώματος) — la pelvis· η λεκάνη ποταμού — la cuenca."
+  ],
+  "examples": [
+   {
+    "es": "El vaso de piscina tiene una profundidad de dos metros.",
+    "lv": "Η λεκάνη της πισίνας έχει βάθος δύο μέτρων."
+   },
+   {
+    "es": "Vamos a la piscina esta tarde.",
+    "lv": "Πάμε στην πισίνα σήμερα το απόγευμα."
+   },
+   {
+    "es": "Lávate las manos en el lavabo.",
+    "lv": "Πλύνε τα χέρια σου στον νιπτήρα."
+   },
+   {
+    "es": "Se rompió la pelvis en el accidente.",
+    "lv": "Έσπασε τη λεκάνη του στο ατύχημα."
+   },
+   {
+    "es": "La cuenca del Ebro es muy fértil.",
+    "lv": "Η λεκάνη του ισπανικού ποταμού Έβρου είναι πολύ εύφορη."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la piscina",
+    "meaning": "πισίνα",
+    "example": "La piscina está cerrada. – Η πισίνα είναι κλειστή."
+   },
+   {
+    "word": "el lavabo",
+    "meaning": "νιπτήρας; τουαλέτα",
+    "example": "¿Dónde está el lavabo? – Πού είναι η τουαλέτα;"
+   },
+   {
+    "word": "el vaso",
+    "meaning": "ποτήρι",
+    "example": "Un vaso de agua. – Ένα ποτήρι νερό."
+   }
+  ],
+  "tip": [
+   "Στην καθημερινή ομιλία — la piscina· τεχνικά — el vaso de piscina.",
+   "Ο νιπτήρας — el lavabo."
+  ],
+  "important": [
+   "Το el vaso χωρίς συμπλήρωμα είναι «ποτήρι» (όχι «βάζο»).",
+   "Στην Ισπανία το el lavabo σημαίνει και «τουαλέτα» (τον χώρο)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el vaso de piscina",
+      "El vaso de piscina",
+      "vaso de piscina",
+      "piscina",
+      "el vaso",
+      "El vaso",
+      "vaso"
+     ],
+     "purple": [
+      "λεκάνη"
+     ]
+    },
+    {
+     "blue": [
+      "la piscina",
+      "piscina",
+      "el vaso",
+      "vaso"
+     ],
+     "purple": [
+      "ποτήρι"
+     ]
+    },
+    {
+     "blue": [
+      "el lavabo",
+      "pelvis",
+      "lavabo",
+      "cuenca"
+     ],
+     "purple": [
+      "νιπτήρας"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "El vaso de piscina",
+       "vaso de piscina",
+       "piscina",
+       "vaso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "λεκάνη της πισίνας"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "piscina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "πισίνα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lavabo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "νιπτήρα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pelvis"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "λεκάνη"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "λεκάνη"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la piscina"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "πισίνα"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el lavabo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "νιπτήρας",
+       "τουαλέτα"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el vaso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ποτήρι"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el vaso de piscina",
+      "vaso de piscina",
+      "la piscina",
+      "piscina",
+      "el vaso",
+      "vaso"
+     ]
+    },
+    {
+     "blue": [
+      "el lavabo",
+      "lavabo"
+     ],
+     "purple": [
+      "νιπτήρας"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el vaso",
+      "vaso"
+     ],
+     "purple": [
+      "ποτήρι"
+     ]
+    },
+    {
+     "blue": [
+      "el lavabo",
+      "lavabo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:260",
+  "level": "B1",
+  "de": "bedauern",
+  "es": "deplorar",
+  "type": "SUBJ",
+  "translation": "λυπάμαι βαθιά; αποδοκιμάζω",
+  "forms": [
+   "deplorar",
+   "deploro",
+   "deplora",
+   "haya cancelado",
+   "lamentar",
+   "sentir",
+   "deplorable"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το deplorar σημαίνει «λυπάμαι βαθιά», «αποδοκιμάζω» — πολύ επίσημη λέξη (σε επίσημες ανακοινώσεις): Deploramos lo ocurrido. Με το que — subjuntivo: Deploro que se haya cancelado la reunión.",
+   "Ομαλό ρήμα. Επαίσχυντος, αξιοθρήνητος — deplorable.",
+   "Στην καθημερινή ομιλία: Siento que…, Lamento que…, ¡Qué pena que…! (όλα με το subjuntivo)."
+  ],
+  "examples": [
+   {
+    "es": "Deploro que se haya cancelado la reunión.",
+    "lv": "Λυπάμαι βαθιά που ακυρώθηκε η σύσκεψη."
+   },
+   {
+    "es": "El gobierno deplora la violencia.",
+    "lv": "Η κυβέρνηση αποδοκιμάζει τη βία."
+   },
+   {
+    "es": "Fue un comportamiento deplorable.",
+    "lv": "Ήταν μια επαίσχυντη συμπεριφορά."
+   },
+   {
+    "es": "Siento que no puedas venir.",
+    "lv": "Λυπάμαι που δεν μπορείς να έρθεις."
+   },
+   {
+    "es": "Lamento no haberte llamado.",
+    "lv": "Μετανιώνω που δεν σου τηλεφώνησα."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "lamentar",
+    "meaning": "εκφράζω λύπη; μετανιώνω",
+    "example": "Lamentamos el retraso. – Ζητούμε συγγνώμη για την καθυστέρηση."
+   },
+   {
+    "word": "sentir",
+    "meaning": "λυπάμαι",
+    "example": "Lo siento mucho. – Λυπάμαι πολύ."
+   },
+   {
+    "word": "condenar",
+    "meaning": "καταδικάζω",
+    "example": "Condenan el atentado. – Καταδικάζουν την επίθεση."
+   }
+  ],
+  "tip": [
+   "Στην καθημερινή ομιλία — sentir· επίσημα — lamentar· πολύ επίσημα — deplorar.",
+   "Σύνταξη: deplorar que + subjuntivo."
+  ],
+  "important": [
+   "Μετά το deploro que — subjuntivo: que se haya cancelado.",
+   "Στον προφορικό λόγο το deplorar σχεδόν δεν χρησιμοποιείται."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "haya cancelado",
+      "deplorar",
+      "Deploro"
+     ],
+     "purple": [
+      "λυπάμαι βαθιά",
+      "αποδοκιμάζω"
+     ]
+    },
+    {
+     "blue": [
+      "deplorable"
+     ],
+     "purple": [
+      "Επαίσχυντος"
+     ]
+    },
+    {}
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "haya cancelado",
+       "Deploro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Λυπάμαι βαθιά"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "deplora"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "αποδοκιμάζει"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "deplorable"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "επαίσχυντη"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "Λυπάμαι"
+      ]
+     },
+     "es": {
+      "blue": [
+       "Siento"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "Μετανιώνω"
+      ]
+     },
+     "es": {
+      "blue": [
+       "Lamento"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "lamentar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "εκφράζω λύπη",
+       "μετανιώνω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sentir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "λυπάμαι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "condenar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "καταδικάζω"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "deplorar",
+      "lamentar",
+      "sentir"
+     ]
+    },
+    {
+     "blue": [
+      "deplorar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "haya cancelado",
+      "deploro"
+     ]
+    },
+    {
+     "blue": [
+      "deplorar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:261",
+  "level": "B1",
+  "de": "bedecken",
+  "es": "cubrir",
+  "type": "IRREG",
+  "translation": "καλύπτω; σκεπάζω",
+  "forms": [
+   "cubrir",
+   "cubierto",
+   "cubre",
+   "cúbrete",
+   "tapar"
+  ],
+  "explanation": [
+   "Βασική ιδέα: το cubrir σημαίνει «καλύπτω», «σκεπάζω»: La nieve cubre las montañas. Με το se — σκεπάζομαι, καλύπτομαι: Cúbrete, hace frío.",
+   "Στον ενεστώτα είναι ομαλό, αλλά το participio είναι ανώμαλο: cubierto (όχι cubrido). Το ίδιο: descubrir → descubierto.",
+   "Στην καθημερινή ομιλία «κλείνω, βάζω καπάκι» — tapar: Tapa la olla. Τα μαχαιροπίρουνα — los cubiertos."
+  ],
+  "examples": [
+   {
+    "es": "La nieve cubre todo el pueblo.",
+    "lv": "Το χιόνι σκεπάζει όλο το χωριό."
+   },
+   {
+    "es": "El cielo está cubierto.",
+    "lv": "Ο ουρανός είναι συννεφιασμένος."
+   },
+   {
+    "es": "Cúbrete con la manta.",
+    "lv": "Σκεπάσου με την κουβέρτα."
+   },
+   {
+    "es": "Tapa la sartén para que no salpique.",
+    "lv": "Βάλε καπάκι στο τηγάνι για να μην πετάει."
+   },
+   {
+    "es": "El seguro cubre los daños.",
+    "lv": "Η ασφάλεια καλύπτει τις ζημιές."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "tapar",
+    "meaning": "βάζω καπάκι; κλείνω (με το χέρι)",
+    "example": "Tápate la boca al toser. – Βάζε το χέρι στο στόμα σου όταν βήχεις."
+   },
+   {
+    "word": "los cubiertos",
+    "meaning": "μαχαιροπίρουνα",
+    "example": "Pon los cubiertos. – Βάλε τα μαχαιροπίρουνα."
+   },
+   {
+    "word": "descubrir",
+    "meaning": "ανακαλύπτω",
+    "example": "Han descubierto un error. – Ανακάλυψαν ένα λάθος."
+   }
+  ],
+  "tip": [
+   "Το participio: cubierto.",
+   "Η ασφάλεια καλύπτει — el seguro cubre."
+  ],
+  "important": [
+   "Μη λες he cubrido· σωστό: he cubierto.",
+   "Cielo cubierto — συννεφιασμένος ουρανός."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Cúbrete",
+      "cubrir",
+      "cubre"
+     ],
+     "purple": [
+      "καλύπτω",
+      "σκεπάζω",
+      "σκεπάζομαι"
+     ]
+    },
+    {
+     "blue": [
+      "descubrir",
+      "cubierto"
+     ]
+    },
+    {
+     "blue": [
+      "los cubiertos",
+      "cubiertos",
+      "tapar"
+     ],
+     "purple": [
+      "μαχαιροπίρουνα"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cubre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σκεπάζει"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cubierto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "συννεφιασμένος"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cúbrete"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Σκεπάσου"
+      ]
+     }
+    },
+    {
+     "lv": {
+      "purple": [
+       "Βάλε καπάκι"
+      ]
+     },
+     "es": {
+      "blue": [
+       "Tapa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cubre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "καλύπτει"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "tapar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "βάζω καπάκι",
+       "κλείνω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "los cubiertos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "μαχαιροπίρουνα"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "descubrir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ανακαλύπτω"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cubierto"
+     ]
+    },
+    {
+     "blue": [
+      "cubre"
+     ],
+     "purple": [
+      "καλύπτει"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "cubierto"
+     ]
+    },
+    {
+     "blue": [
+      "cubierto"
+     ],
+     "purple": [
+      "συννεφιασμένος"
+     ]
+    }
+   ]
+  }
+ }
+]

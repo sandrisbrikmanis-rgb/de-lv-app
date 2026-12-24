@@ -1,0 +1,5448 @@
+[
+ {
+  "id": "a1:170",
+  "level": "A1",
+  "de": "euch",
+  "es": "os • vosotros",
+  "type": "DE",
+  "translation": "ti; titeket; nektek",
+  "forms": [
+   "os",
+   "vosotros",
+   "vosotras"
+  ],
+  "explanation": [
+   "A lényeg: a vosotros jelentése „ti” – több olyan embert szólítunk meg így, akit tegezünk. Ha csak nőkről van szó, vosotras. Az os közvetlen vagy közvetett tárgyként azt jelenti: „titeket, nektek”, és az ige előtt áll: Os veo (látlak titeket), Os doy… (adok nektek…).",
+   "Elöljárószó után vosotros marad: con vosotros, para vosotras.",
+   "A vosotros Spanyolországban használatos. Több embert magázva az ustedes névmással szólítunk meg (az ige harmadik személyben áll)."
+  ],
+  "examples": [
+   {
+    "es": "¿Vosotros sois de aquí?",
+    "lv": "Ti idevalósiak vagytok?"
+   },
+   {
+    "es": "Os espero en la estación.",
+    "lv": "Az állomáson várlak titeket."
+   },
+   {
+    "es": "Os traigo un regalo.",
+    "lv": "Ajándékot hozok nektek."
+   },
+   {
+    "es": "Este pastel es para vosotras.",
+    "lv": "Ez a torta a tiétek."
+   },
+   {
+    "es": "¿Venís con nosotros?",
+    "lv": "Jöttök velünk?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ustedes",
+    "meaning": "önök",
+    "example": "¿Ustedes quieren algo más? – Önök kérnek még valamit?"
+   },
+   {
+    "word": "nosotros",
+    "meaning": "mi (többes szám első személy)",
+    "example": "Nosotros vivimos en Riga. – Mi Rigában élünk."
+   },
+   {
+    "word": "vuestro",
+    "meaning": "a ti … (birtokos névmás)",
+    "example": "¿Es vuestro coche? – A ti autótok ez?"
+   }
+  ],
+  "tip": [
+   "A vosotros igevégződései: -áis, -éis, -ís: habláis, coméis, vivís.",
+   "Az os névmás az ige előtt áll: Os quiero mucho."
+  ],
+  "important": [
+   "Alanyként a vosotros gyakran elmarad: ¿Venís? = ¿Vosotros venís?",
+   "Elöljárószó után ne az os alakot használd: para vosotros, nem pedig para os."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "vosotros",
+      "vosotras",
+      "os",
+      "Os"
+     ],
+     "purple": [
+      "ti",
+      "titeket",
+      "nektek",
+      "látlak titeket",
+      "adok nektek"
+     ]
+    },
+    {
+     "blue": [
+      "vosotros",
+      "vosotras"
+     ]
+    },
+    {
+     "blue": [
+      "vosotros",
+      "ustedes"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Vosotros"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Os"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "titeket"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Os"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nektek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vosotras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tiétek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Venís"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Jöttök"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ustedes"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "önök"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "nosotros"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vuestro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a ti …"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "vosotros"
+     ]
+    },
+    {
+     "blue": [
+      "os",
+      "Os"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "vosotros",
+      "Vosotros"
+     ]
+    },
+    {
+     "blue": [
+      "vosotros",
+      "os"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:172",
+  "level": "A1",
+  "de": "fahren",
+  "es": "ir en coche",
+  "type": "DE",
+  "translation": "megy (járművel)",
+  "forms": [
+   "ir en",
+   "conducir",
+   "conduces"
+  ],
+  "explanation": [
+   "A lényeg: a „megy valamilyen járművel” spanyolul általában ir + en + közlekedési eszköz: ir en coche, ir en tren, ir en bici. Gyalog: ir a pie.",
+   "Az „autót vezet” Spanyolországban conducir: ¿Sabes conducir? Az úti célt az a elöljárószó jelöli: Voy a Madrid en tren.",
+   "A conducir rendhagyó ige: conduzco, conduje, condujeron."
+  ],
+  "examples": [
+   {
+    "es": "Voy al trabajo en coche.",
+    "lv": "Autóval megyek munkába."
+   },
+   {
+    "es": "Mañana vamos a Sevilla en tren.",
+    "lv": "Holnap vonattal megyünk Sevillába."
+   },
+   {
+    "es": "Mis hijos van al colegio en bici.",
+    "lv": "A gyerekeim biciklivel járnak iskolába."
+   },
+   {
+    "es": "¿Conduces tú o conduzco yo?",
+    "lv": "Te vezetsz, vagy én vezetek?"
+   },
+   {
+    "es": "Hoy voy a pie.",
+    "lv": "Ma gyalog megyek."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "conducir",
+    "meaning": "vezet (autót)",
+    "example": "No sé conducir. – Nem tudok autót vezetni."
+   },
+   {
+    "word": "viajar",
+    "meaning": "utazik",
+    "example": "Me gusta viajar. – Szeretek utazni."
+   },
+   {
+    "word": "coger",
+    "meaning": "megfog; felszáll (járműre)",
+    "example": "Cojo el autobús. – Felszállok a buszra."
+   }
+  ],
+  "tip": [
+   "Mivel? – en: en coche, en avión; viszont a pie, a caballo.",
+   "Spanyolországban gyakran mondják: coger el tren / el autobús."
+  ],
+  "important": [
+   "Ne mondd azt, hogy ir con el coche; helyesen: ir en coche.",
+   "A „megy járművel” nem egyetlen ige – a jelentéstől függően ir en … vagy conducir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ir en coche",
+      "ir en"
+     ],
+     "purple": [
+      "megy"
+     ]
+    },
+    {
+     "blue": [
+      "conducir"
+     ],
+     "purple": [
+      "vezet"
+     ]
+    },
+    {
+     "blue": [
+      "conducir"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Voy",
+       "en coche"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Autóval megyek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vamos",
+       "en tren"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vonattal megyünk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "van",
+       "en bici"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "biciklivel járnak"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Conduces",
+       "conduzco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vezetsz",
+       "vezetek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "voy"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gyalog megyek"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "conducir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vezet"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "viajar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "utazik"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "coger"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "megfog",
+       "felszáll"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {},
+    {
+     "blue": [
+      "coger"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ir en coche",
+      "ir en"
+     ]
+    },
+    {
+     "blue": [
+      "conducir",
+      "ir en"
+     ],
+     "purple": [
+      "megy"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:187",
+  "level": "A1",
+  "de": "finden",
+  "es": "encontrar • considerar",
+  "type": "IRREG",
+  "translation": "talál; gondol",
+  "forms": [
+   "encontrar",
+   "encuentro",
+   "encuentras",
+   "encontré",
+   "considero",
+   "parece"
+  ],
+  "explanation": [
+   "A lényeg: az encontrar jelentése „talál, megtalál”: No encuentro las llaves. Ha véleményt mondunk, a considerar vagy – a beszélt nyelvben gyakrabban – a me parece használatos: Me parece interesante.",
+   "Az encontrar igében o → ue váltakozás van: encuentro, encuentras, encuentra, encuentran; de encontramos, encontráis. Indefinido encontré; subjuntivo que encuentre.",
+   "Az encontrarse con jelentése „összefut valakivel”: Me encontré con Luis."
+  ],
+  "examples": [
+   {
+    "es": "No encuentro mi móvil.",
+    "lv": "Nem találom a mobilomat."
+   },
+   {
+    "es": "¿Has encontrado piso?",
+    "lv": "Találtál már lakást?"
+   },
+   {
+    "es": "Me parece una buena idea.",
+    "lv": "Szerintem ez jó ötlet."
+   },
+   {
+    "es": "Considero que es demasiado caro.",
+    "lv": "Úgy gondolom, hogy ez túl drága."
+   },
+   {
+    "es": "Ayer me encontré con tu madre.",
+    "lv": "Tegnap összefutottam az anyukáddal."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "buscar",
+    "meaning": "keres",
+    "example": "Busco trabajo. – Munkát keresek."
+   },
+   {
+    "word": "parecer",
+    "meaning": "tűnik, látszik",
+    "example": "¿Qué te parece? – Mit szólsz hozzá?"
+   },
+   {
+    "word": "hallar",
+    "meaning": "rálel, fellel (irodalmi)",
+    "example": "Hallaron una solución. – Megoldást találtak."
+   }
+  ],
+  "tip": [
+   "Keresem: busco; megtaláltam: encontré.",
+   "Véleményre a beszélt nyelvben: Me parece bien / mal."
+  ],
+  "important": [
+   "Ne mondd azt, hogy encontro; helyesen: encuentro.",
+   "Ha egy dologról azt kérdezed: „Hogy tetszik?”, spanyolul ezt mondd: ¿Qué te parece?, nem pedig ¿Cómo lo encuentras?"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "considerar",
+      "encuentro",
+      "encontrar",
+      "parece"
+     ],
+     "purple": [
+      "talál",
+      "megtalál"
+     ]
+    },
+    {
+     "blue": [
+      "encuentras",
+      "encuentro",
+      "encontrar",
+      "encontré"
+     ]
+    },
+    {
+     "blue": [
+      "encontré"
+     ],
+     "purple": [
+      "összefut"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "encuentro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "találom"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encontrado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Találtál"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "parece"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Szerintem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Considero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Úgy gondolom"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encontré"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "összefutottam"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "buscar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "keres"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "parecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tűnik",
+       "látszik"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hallar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rálel",
+       "fellel"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "encontré"
+     ]
+    },
+    {
+     "blue": [
+      "parece"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "encuentro"
+     ]
+    },
+    {
+     "blue": [
+      "encuentras",
+      "parece"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:189",
+  "level": "A1",
+  "de": "Fisch",
+  "es": "el pez",
+  "type": "FORM",
+  "translation": "hal",
+  "forms": [
+   "pez",
+   "peces",
+   "pescado"
+  ],
+  "explanation": [
+   "A lényeg: az el pez a vízben élő hal. Az ételként fogyasztott hal spanyolul el pescado.",
+   "Többes számban a z helyett c áll: los peces.",
+   "A pez hímnemű: un pez pequeño."
+  ],
+  "examples": [
+   {
+    "es": "En el río hay muchos peces.",
+    "lv": "A folyóban sok hal van."
+   },
+   {
+    "es": "Mi hijo tiene un pez rojo.",
+    "lv": "A fiamnak van egy aranyhala."
+   },
+   {
+    "es": "Hoy cenamos pescado.",
+    "lv": "Ma halat vacsorázunk."
+   },
+   {
+    "es": "Los peces nadan en el agua.",
+    "lv": "A halak a vízben úsznak."
+   },
+   {
+    "es": "¿Prefieres carne o pescado?",
+    "lv": "Húst vagy halat kérsz inkább?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el pescado",
+    "meaning": "hal (étel)",
+    "example": "El pescado está fresco. – A hal friss."
+   },
+   {
+    "word": "el marisco",
+    "meaning": "tenger gyümölcsei",
+    "example": "Me encanta el marisco. – Imádom a tenger gyümölcseit."
+   },
+   {
+    "word": "pescar",
+    "meaning": "horgászik, halászik",
+    "example": "Vamos a pescar. – Horgászni megyünk."
+   }
+  ],
+  "tip": [
+   "A vízben pez, a tányéron pescado.",
+   "Többes számban -z → -ces: pez → peces, lápiz → lápices."
+  ],
+  "important": [
+   "Étteremben ne a pez szót használd; helyesen: pescado.",
+   "Ne írd úgy, hogy pezes; helyesen: peces."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el pescado",
+      "pescado",
+      "el pez",
+      "pez"
+     ],
+     "purple": [
+      "hal"
+     ]
+    },
+    {
+     "blue": [
+      "peces"
+     ]
+    },
+    {
+     "blue": [
+      "pez"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "peces"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hal"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pez"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aranyhala"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pescado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "halat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "peces"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "halak"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pescado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "halat"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el pescado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hal"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el marisco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tenger gyümölcsei"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pescar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "horgászik",
+       "halászik"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pescado",
+      "pez"
+     ]
+    },
+    {
+     "blue": [
+      "peces",
+      "pez"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pescado",
+      "pez"
+     ]
+    },
+    {
+     "blue": [
+      "peces"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:195",
+  "level": "A1",
+  "de": "Foto",
+  "es": "la foto",
+  "type": "GENDER",
+  "translation": "fénykép; fotó",
+  "forms": [
+   "foto",
+   "fotos",
+   "fotografía"
+  ],
+  "explanation": [
+   "A lényeg: a la foto jelentése „fénykép, fotó”. A la fotografía rövidítése, ezért nőnemű marad, bár -o végződésű.",
+   "Többes számban las fotos. A melléknév nőnemű alakban áll: una foto bonita.",
+   "A „lefényképez” spanyolul hacer una foto vagy sacar una foto."
+  ],
+  "examples": [
+   {
+    "es": "Mira esta foto.",
+    "lv": "Nézd meg ezt a fényképet!"
+   },
+   {
+    "es": "¿Nos haces una foto?",
+    "lv": "Lefényképezel minket?"
+   },
+   {
+    "es": "Las fotos del viaje son preciosas.",
+    "lv": "Az utazás fényképei gyönyörűek."
+   },
+   {
+    "es": "Es una foto antigua de mis abuelos.",
+    "lv": "Ez egy régi fénykép a nagyszüleimről."
+   },
+   {
+    "es": "Necesito una foto para el pasaporte.",
+    "lv": "Fényképre van szükségem az útlevélhez."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la moto",
+    "meaning": "motorkerékpár, motor",
+    "example": "La moto es nueva. – A motor új."
+   },
+   {
+    "word": "la mano",
+    "meaning": "kéz (-o végű, mégis nőnemű)",
+    "example": "Tengo las manos frías. – Hideg a kezem."
+   },
+   {
+    "word": "la imagen",
+    "meaning": "kép",
+    "example": "La imagen es clara. – A kép éles."
+   }
+  ],
+  "tip": [
+   "A rövidített szavak megtartják az eredeti szó nemét: la foto (fotografía), la moto (motocicleta).",
+   "Hacer una foto – „fényképez”."
+  ],
+  "important": [
+   "Ne mondd azt, hogy el foto vagy una foto bonito.",
+   "Többes száma fotos, nem pedig fotoes."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fotografía",
+      "la foto",
+      "foto"
+     ],
+     "purple": [
+      "fénykép",
+      "fotó"
+     ]
+    },
+    {
+     "blue": [
+      "fotos",
+      "foto"
+     ]
+    },
+    {
+     "blue": [
+      "foto"
+     ],
+     "purple": [
+      "lefényképez"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "foto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fényképet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "foto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Lefényképezel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fotos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fényképei"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "foto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fénykép"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "foto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Fényképre"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la moto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "motorkerékpár",
+       "motor"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la mano"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kéz"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la imagen"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kép"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "fotografía",
+      "la foto",
+      "la moto",
+      "foto",
+      "moto"
+     ]
+    },
+    {
+     "blue": [
+      "foto"
+     ],
+     "purple": [
+      "fényképez"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "foto"
+     ]
+    },
+    {
+     "blue": [
+      "fotos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:199",
+  "level": "A1",
+  "de": "frei",
+  "es": "libre",
+  "type": "SERESTAR",
+  "translation": "szabad",
+  "forms": [
+   "libre",
+   "libres"
+  ],
+  "explanation": [
+   "A lényeg: a libre jelentése „szabad”. Az estar igével azt jelenti, hogy valami vagy valaki éppen nem foglalt: ¿Está libre esta silla? A ser igével azt, hogy általában szabad, független: Somos libres.",
+   "A libre nemben nem változik, csak számban: libre, libres.",
+   "A libre de jelentése „-mentes”: libre de impuestos (adómentes). A szabadidő spanyolul el tiempo libre."
+  ],
+  "examples": [
+   {
+    "es": "¿Está libre este asiento?",
+    "lv": "Szabad ez a hely?"
+   },
+   {
+    "es": "Mañana estoy libre.",
+    "lv": "Holnap szabad vagyok."
+   },
+   {
+    "es": "En mi tiempo libre leo mucho.",
+    "lv": "Szabadidőmben sokat olvasok."
+   },
+   {
+    "es": "Todos somos libres de opinar.",
+    "lv": "Mindannyian szabadon nyilváníthatunk véleményt."
+   },
+   {
+    "es": "Este producto está libre de gluten.",
+    "lv": "Ez a termék gluténmentes."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "gratis",
+    "meaning": "ingyenes",
+    "example": "La entrada es gratis. – A belépés ingyenes."
+   },
+   {
+    "word": "ocupado",
+    "meaning": "foglalt",
+    "example": "El baño está ocupado. – A vécé foglalt."
+   },
+   {
+    "word": "vacío",
+    "meaning": "üres",
+    "example": "El cine está vacío. – A mozi üres."
+   }
+  ],
+  "tip": [
+   "Ha egy hely vagy egy ember éppen szabad: estar libre.",
+   "Az „ingyenes” gratis, nem pedig libre."
+  ],
+  "important": [
+   "Az entrada libre jelentése „szabad belépés” (gyakran ingyenes is), de az „ingyenes” általában gratis.",
+   "Szabadnap – el día libre: Hoy es mi día libre."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "libres",
+      "libre"
+     ],
+     "purple": [
+      "szabad"
+     ]
+    },
+    {
+     "blue": [
+      "libres",
+      "libre"
+     ]
+    },
+    {
+     "blue": [
+      "libre"
+     ],
+     "purple": [
+      "-mentes",
+      "adómentes"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "libre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Szabad"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "libre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "szabad vagyok"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "libre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Szabadidőmben"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "libres"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "szabadon"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "libre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gluténmentes"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "gratis"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ingyenes"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ocupado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "foglalt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vacío"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "üres"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "libre"
+     ],
+     "purple": [
+      "szabad"
+     ]
+    },
+    {
+     "blue": [
+      "gratis",
+      "libre"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "gratis",
+      "libre"
+     ],
+     "purple": [
+      "szabad belépés"
+     ]
+    },
+    {
+     "blue": [
+      "libre"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:216",
+  "level": "A1",
+  "de": "für",
+  "es": "para • por",
+  "type": "PORPARA",
+  "translation": "számára; -ért",
+  "forms": [
+   "para",
+   "por"
+  ],
+  "explanation": [
+   "A lényeg: a para és a por jelentése egyaránt lehet „számára” vagy „-ért”. A para célt, címzettet vagy határidőt jelöl; a por okot, cserét, árat, útvonalat vagy időszakot.",
+   "Para: es para ti (neked szól), estudio para aprender (azért tanulok, hogy megtanuljam), para el lunes (hétfőre).",
+   "Por: gracias por tu ayuda (köszönöm a segítségedet), por diez euros (tíz euróért), por la mañana (reggel), por el parque (a parkon át)."
+  ],
+  "examples": [
+   {
+    "es": "Este regalo es para ti.",
+    "lv": "Ez az ajándék neked szól."
+   },
+   {
+    "es": "Estudio español para trabajar en Madrid.",
+    "lv": "Azért tanulok spanyolul, hogy Madridban dolgozhassak."
+   },
+   {
+    "es": "Necesito el informe para el lunes.",
+    "lv": "Hétfőre van szükségem a jelentésre."
+   },
+   {
+    "es": "Gracias por tu ayuda.",
+    "lv": "Köszönöm a segítségedet."
+   },
+   {
+    "es": "Lo he comprado por diez euros.",
+    "lv": "Tíz euróért vettem."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "a",
+    "meaning": "-ba/-be, -ra/-re; -nak/-nek",
+    "example": "Voy a Madrid. – Madridba megyek."
+   },
+   {
+    "word": "de",
+    "meaning": "-ból/-ből, -ról/-ről; valakié",
+    "example": "El libro es de Ana. – A könyv Anáé."
+   },
+   {
+    "word": "hacia",
+    "meaning": "felé",
+    "example": "Camina hacia la playa. – A strand felé sétál."
+   }
+  ],
+  "tip": [
+   "A para előre néz, a cél felé; a por hátra, az ok felé.",
+   "A köszönet után mindig a por elöljárószó áll: Gracias por todo."
+  ],
+  "important": [
+   "A Lo hago por ti jelentése „miattad teszem”, a Lo hago para ti jelentése viszont „neked csinálom”.",
+   "Napszak: por la mañana, por la tarde; pontos idő: a las ocho."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "por"
+     ],
+     "purple": [
+      "számára",
+      "-ért"
+     ]
+    },
+    {
+     "blue": [
+      "para"
+     ],
+     "purple": [
+      "neked",
+      "azért",
+      "hétfőre"
+     ]
+    },
+    {
+     "blue": [
+      "Por",
+      "por"
+     ],
+     "purple": [
+      "tíz euróért",
+      "reggel",
+      "a parkon át"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "para"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neked"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "para"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Azért"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "para"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Hétfőre"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "por"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "segítségedet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "por"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tíz euróért"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "-ba/-be",
+       "-ra/-re",
+       "-nak/-nek"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "-ból/-ből",
+       "-ról/-ről",
+       "valakié"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hacia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "felé"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "por"
+     ]
+    },
+    {
+     "blue": [
+      "por"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "para",
+      "por"
+     ],
+     "purple": [
+      "miattad",
+      "neked"
+     ]
+    },
+    {
+     "blue": [
+      "por",
+      "a"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:218",
+  "level": "A1",
+  "de": "Fußball",
+  "es": "el fútbol",
+  "type": "DE",
+  "translation": "futball; labdarúgás",
+  "forms": [
+   "fútbol",
+   "futbolista"
+  ],
+  "explanation": [
+   "A lényeg: az el fútbol jelentése „futball, labdarúgás”. A szóban ékezet van: fútbol (a hangsúly a fú- szótagra esik).",
+   "A „futballozik” Spanyolországban jugar al fútbol (al névelős alakkal).",
+   "A futballista el futbolista / la futbolista; a futballpálya el campo de fútbol."
+  ],
+  "examples": [
+   {
+    "es": "Los sábados juego al fútbol.",
+    "lv": "Szombatonként futballozom."
+   },
+   {
+    "es": "¿Te gusta el fútbol?",
+    "lv": "Szereted a futballt?"
+   },
+   {
+    "es": "Vemos el partido de fútbol en el bar.",
+    "lv": "A bárban nézzük a futballmeccset."
+   },
+   {
+    "es": "Mi hermana es futbolista.",
+    "lv": "A nővérem futballista."
+   },
+   {
+    "es": "El estadio está lleno.",
+    "lv": "A stadion tele van."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el partido",
+    "meaning": "mérkőzés, meccs",
+    "example": "El partido empieza a las nueve. – A mérkőzés kilenckor kezdődik."
+   },
+   {
+    "word": "el equipo",
+    "meaning": "csapat",
+    "example": "Mi equipo ha ganado. – A csapatom győzött."
+   },
+   {
+    "word": "el baloncesto",
+    "meaning": "kosárlabda",
+    "example": "Juego al baloncesto. – Kosárlabdázom."
+   }
+  ],
+  "tip": [
+   "Sportjátékok: jugar al fútbol, jugar al tenis.",
+   "Ne feledkezz meg az ékezetről: fútbol."
+  ],
+  "important": [
+   "Spanyolországban azt mondják: jugar al fútbol, nem pedig jugar fútbol.",
+   "A mérkőzés spanyolul el partido, nem pedig el juego."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el fútbol",
+      "fútbol"
+     ],
+     "purple": [
+      "futball",
+      "labdarúgás"
+     ]
+    },
+    {
+     "blue": [
+      "fútbol"
+     ],
+     "purple": [
+      "futballozik"
+     ]
+    },
+    {
+     "blue": [
+      "futbolista",
+      "fútbol"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fútbol"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "futballozom"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el fútbol",
+       "fútbol"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "futballt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fútbol"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "futballmeccset"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "futbolista"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "futballista"
+      ]
+     }
+    },
+    {}
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el partido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mérkőzés",
+       "meccs"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el equipo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "csapat"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el baloncesto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kosárlabda"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "fútbol"
+     ]
+    },
+    {
+     "blue": [
+      "fútbol"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "fútbol"
+     ]
+    },
+    {
+     "blue": [
+      "el partido",
+      "partido"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:219",
+  "level": "A1",
+  "de": "ganz",
+  "es": "entero",
+  "type": "DE",
+  "translation": "egész",
+  "forms": [
+   "entero",
+   "entera",
+   "enteros",
+   "todo",
+   "toda"
+  ],
+  "explanation": [
+   "A lényeg: az entero jelentése „egész”, vagyis felosztatlan: una pizza entera (egész pizza). A mindennapi nyelvben az „egész” gyakrabban todo: todo el día (egész nap).",
+   "Alakjai: entero, entera, enteros, enteras.",
+   "A „teljesen” spanyolul completamente vagy totalmente; az „elég, eléggé” pedig bastante: Es bastante caro."
+  ],
+  "examples": [
+   {
+    "es": "Me he comido la pizza entera.",
+    "lv": "Megettem az egész pizzát."
+   },
+   {
+    "es": "He trabajado todo el día.",
+    "lv": "Egész nap dolgoztam."
+   },
+   {
+    "es": "Toda la familia está aquí.",
+    "lv": "Az egész család itt van."
+   },
+   {
+    "es": "Estoy completamente de acuerdo.",
+    "lv": "Teljesen egyetértek."
+   },
+   {
+    "es": "El hotel es bastante bueno.",
+    "lv": "A szálloda elég jó."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "todo",
+    "meaning": "minden, mind",
+    "example": "Todo el mundo lo sabe. – Mindenki tudja."
+   },
+   {
+    "word": "completo",
+    "meaning": "teljes; tele",
+    "example": "El hotel está completo. – A szálloda tele van."
+   },
+   {
+    "word": "bastante",
+    "meaning": "elég, meglehetősen",
+    "example": "Hace bastante frío. – Elég hideg van."
+   }
+  ],
+  "tip": [
+   "A mindennapi nyelvben: todo el día, toda la semana.",
+   "Az entero azt hangsúlyozza, hogy semmi sincs felosztva, és semmi sem hiányzik."
+  ],
+  "important": [
+   "Todo + névelő + főnév: todo el día, nem pedig todo día.",
+   "El mundo entero és todo el mundo: az első jelentése „az egész világ”, a másodiké „mindenki”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "entero",
+      "entera",
+      "todo"
+     ],
+     "purple": [
+      "egész",
+      "egész pizza",
+      "egész nap"
+     ]
+    },
+    {
+     "blue": [
+      "enteros",
+      "entero",
+      "entera"
+     ]
+    },
+    {
+     "blue": [
+      "bastante"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "entera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "egész"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "todo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Egész"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Toda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "egész"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "completamente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Teljesen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bastante"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "elég"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "todo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "minden",
+       "mind"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "completo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "teljes",
+       "tele"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "bastante"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "elég",
+       "meglehetősen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "toda",
+      "todo"
+     ]
+    },
+    {
+     "blue": [
+      "entero"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Todo",
+      "todo"
+     ]
+    },
+    {
+     "blue": [
+      "entero",
+      "todo"
+     ],
+     "purple": [
+      "az egész világ"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:225",
+  "level": "A1",
+  "de": "gefallen",
+  "es": "gustar",
+  "type": "FORM,SUBJ",
+  "translation": "tetszik; szeret",
+  "forms": [
+   "gusta",
+   "gustan",
+   "gustar"
+  ],
+  "explanation": [
+   "A lényeg: a gustar jelentése „tetszik, szeret”, és a mondat ugyanúgy épül fel, mint a magyar „tetszik nekem”: ami tetszik, az az alany, a személy pedig részes esetben áll: me gusta.",
+   "Az ige azzal egyezik, ami tetszik: me gusta el libro, me gustan los libros. Igével egyes számban áll: me gusta leer.",
+   "Személyek: me, te, le, nos, os, les gusta. Nyomatékosításra vagy az egyértelműség kedvéért az a elöljárószóval egészítjük ki: A mí me gusta, A Ana le gusta.",
+   "Ha az tetszik, amit más tesz, que + subjuntivo következik: Me gusta que vengas."
+  ],
+  "examples": [
+   {
+    "es": "Me gusta el café.",
+    "lv": "Szeretem a kávét."
+   },
+   {
+    "es": "Nos gustan los perros.",
+    "lv": "Szeretjük a kutyákat."
+   },
+   {
+    "es": "¿Te gusta bailar?",
+    "lv": "Szeretsz táncolni?"
+   },
+   {
+    "es": "A mi madre no le gusta el frío.",
+    "lv": "Anyukám nem szereti a hideget."
+   },
+   {
+    "es": "Me gusta que me llames.",
+    "lv": "Szeretem, amikor felhívsz."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "encantar",
+    "meaning": "nagyon tetszik, imád",
+    "example": "Me encanta esta canción. – Imádom ezt a dalt."
+   },
+   {
+    "word": "querer",
+    "meaning": "akar; szeret (valakit)",
+    "example": "Te quiero. – Szeretlek."
+   },
+   {
+    "word": "interesar",
+    "meaning": "érdekel",
+    "example": "Me interesa la historia. – Érdekel a történelem."
+   }
+  ],
+  "tip": [
+   "Egy dolog: gusta; több dolog: gustan.",
+   "Gondolj a magyar szerkezetre: tetszik nekem → me gusta."
+  ],
+  "important": [
+   "Ne mondd azt, hogy yo gusto, ha ezt akarod mondani: „tetszik nekem”; helyesen: me gusta.",
+   "A me gusta que után subjuntivo áll: Me gusta que vengas, nem pedig que vienes."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "gustar",
+      "gusta"
+     ],
+     "purple": [
+      "tetszik",
+      "szeret",
+      "tetszik nekem"
+     ]
+    },
+    {
+     "blue": [
+      "gustan",
+      "gusta"
+     ]
+    },
+    {
+     "blue": [
+      "gusta"
+     ]
+    },
+    {
+     "blue": [
+      "gusta"
+     ],
+     "purple": [
+      "tetszik"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "gusta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Szeretem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gustan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Szeretjük"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gusta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Szeretsz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gusta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "szereti"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gusta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Szeretem"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "encantar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nagyon tetszik",
+       "imád"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "querer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "akar",
+       "szeret"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "interesar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "érdekel"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "gustan",
+      "gusta"
+     ]
+    },
+    {
+     "blue": [
+      "gusta"
+     ],
+     "purple": [
+      "tetszik nekem"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "gusta"
+     ],
+     "purple": [
+      "tetszik nekem"
+     ]
+    },
+    {
+     "blue": [
+      "gusta"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:234",
+  "level": "A1",
+  "de": "Geschwister",
+  "es": "los hermanos",
+  "type": "DE",
+  "translation": "testvérek",
+  "forms": [
+   "hermanos",
+   "hermano",
+   "hermana",
+   "hermanas"
+  ],
+  "explanation": [
+   "A lényeg: a los hermanos jelentése „testvérek” – fiúk és lányok együtt (vagy csak fiúk). A vegyes csoport a spanyolban hímnemű többes számban áll.",
+   "el hermano – „fiútestvér”, la hermana – „lánytestvér”, las hermanas – „lánytestvérek” (csak lányok).",
+   "A kérdés: ¿Tienes hermanos? – Van testvéred?"
+  ],
+  "examples": [
+   {
+    "es": "¿Tienes hermanos?",
+    "lv": "Van testvéred?"
+   },
+   {
+    "es": "Tengo dos hermanos: un chico y una chica.",
+    "lv": "Két testvérem van: egy fiú és egy lány."
+   },
+   {
+    "es": "Mis hermanas viven en Bilbao.",
+    "lv": "A lánytestvéreim Bilbaóban élnek."
+   },
+   {
+    "es": "Soy hijo único.",
+    "lv": "Egyke vagyok."
+   },
+   {
+    "es": "Mi hermano mayor tiene treinta años.",
+    "lv": "A bátyám harmincéves."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "los padres",
+    "meaning": "szülők",
+    "example": "Mis padres son de Cádiz. – A szüleim cádiziak."
+   },
+   {
+    "word": "los hijos",
+    "meaning": "gyerekek (valakinek a fiai és lányai)",
+    "example": "Tienen tres hijos. – Három gyerekük van."
+   },
+   {
+    "word": "los primos",
+    "meaning": "unokatestvérek",
+    "example": "Mis primos viven en Francia. – Az unokatestvéreim Franciaországban élnek."
+   }
+  ],
+  "tip": [
+   "Hasonlóan: padres (szülők), hijos (gyerekek), abuelos (nagyszülők).",
+   "A „báty” spanyolul hermano mayor, az „öcs” hermano menor / pequeño."
+  ],
+  "important": [
+   "A Tengo dos hermanos két fiútestvért is jelenthet – az egyértelműség kedvéért mondd meg pontosabban.",
+   "A los padres jelentése „szülők”, nem pedig „apák”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "los hermanos",
+      "hermanos"
+     ],
+     "purple": [
+      "testvérek"
+     ]
+    },
+    {
+     "blue": [
+      "hermanas",
+      "hermana",
+      "hermano"
+     ],
+     "purple": [
+      "fiútestvér",
+      "lánytestvér",
+      "lánytestvérek"
+     ]
+    },
+    {
+     "blue": [
+      "hermanos"
+     ],
+     "purple": [
+      "testvéred"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "hermanos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "testvéred"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hermanos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "testvérem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hermanas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lánytestvéreim"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hijo único"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Egyke"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hermano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bátyám"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "los padres"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "szülők"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "los hijos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gyerekek"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "los primos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "unokatestvérek"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "padres",
+      "hijos"
+     ]
+    },
+    {
+     "blue": [
+      "hermano"
+     ],
+     "purple": [
+      "báty",
+      "öcs"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "hermanos"
+     ]
+    },
+    {
+     "blue": [
+      "los padres",
+      "padres"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:243",
+  "level": "A1",
+  "de": "gleich",
+  "es": "enseguida",
+  "type": "DE",
+  "translation": "mindjárt; azonnal",
+  "forms": [
+   "enseguida",
+   "ahora mismo",
+   "igual"
+  ],
+  "explanation": [
+   "A lényeg: az enseguida jelentése „mindjárt, azonnal”: Vuelvo enseguida. Két szóban is írható: en seguida; mindkettő helyes.",
+   "A beszélt nyelvben hasonló értelemben használatos az ahora mismo (most rögtön) és az ahora (mindjárt): Ahora voy.",
+   "Az „egyforma, ugyanolyan” spanyolul igual: Son iguales."
+  ],
+  "examples": [
+   {
+    "es": "Vuelvo enseguida.",
+    "lv": "Mindjárt visszajövök."
+   },
+   {
+    "es": "El médico la atiende enseguida.",
+    "lv": "Az orvos azonnal fogadja önt."
+   },
+   {
+    "es": "Lo hago ahora mismo.",
+    "lv": "Most rögtön megcsinálom."
+   },
+   {
+    "es": "Los dos coches son iguales.",
+    "lv": "A két autó egyforma."
+   },
+   {
+    "es": "Llamó y vine enseguida.",
+    "lv": "Felhívott, és azonnal jöttem."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ahora mismo",
+    "meaning": "éppen most, most rögtön",
+    "example": "Ahora mismo no puedo. – Éppen most nem tudok."
+   },
+   {
+    "word": "pronto",
+    "meaning": "hamarosan",
+    "example": "Nos vemos pronto. – Hamarosan találkozunk."
+   },
+   {
+    "word": "igual",
+    "meaning": "egyforma, ugyanolyan",
+    "example": "Tu móvil es igual que el mío. – A mobilod ugyanolyan, mint az enyém."
+   }
+  ],
+  "tip": [
+   "Enseguida = azonnal; pronto = hamarosan (de nem azonnal).",
+   "Me da igual – nekem mindegy."
+  ],
+  "important": [
+   "A pronto nem azt jelenti, hogy „azonnal”: Llega pronto – hamarosan megérkezik / korán érkezik.",
+   "Az enseguida és az en seguida egyaránt helyes."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "enseguida"
+     ],
+     "purple": [
+      "mindjárt",
+      "azonnal"
+     ]
+    },
+    {
+     "blue": [
+      "ahora mismo"
+     ],
+     "purple": [
+      "mindjárt"
+     ]
+    },
+    {
+     "blue": [
+      "igual"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "enseguida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Mindjárt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "enseguida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "azonnal"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ahora mismo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Most rögtön"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "iguales"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "egyforma"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "enseguida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "azonnal"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ahora mismo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "éppen most",
+       "most rögtön"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pronto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hamarosan"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "igual"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "egyforma",
+       "ugyanolyan"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Enseguida",
+      "pronto"
+     ],
+     "purple": [
+      "azonnal"
+     ]
+    },
+    {
+     "blue": [
+      "igual"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pronto"
+     ],
+     "purple": [
+      "azonnal"
+     ]
+    },
+    {
+     "blue": [
+      "enseguida"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:251",
+  "level": "A1",
+  "de": "Großeltern",
+  "es": "los abuelos",
+  "type": "DE",
+  "translation": "nagyszülők",
+  "forms": [
+   "abuelos",
+   "abuelo",
+   "abuela"
+  ],
+  "explanation": [
+   "A lényeg: a los abuelos jelentése „nagyszülők” – a nagymama és a nagypapa együtt. A vegyes csoport hímnemű többes számban áll.",
+   "el abuelo – „nagypapa”, la abuela – „nagymama”. Az unokák spanyolul los nietos.",
+   "A beszélt nyelvben gyakori a kedveskedő el abuelito, la abuelita."
+  ],
+  "examples": [
+   {
+    "es": "Mis abuelos viven en el pueblo.",
+    "lv": "A nagyszüleim falun élnek."
+   },
+   {
+    "es": "Los domingos comemos con los abuelos.",
+    "lv": "Vasárnaponként a nagyszülőkkel ebédelünk."
+   },
+   {
+    "es": "Mi abuela cocina muy bien.",
+    "lv": "A nagymamám nagyon jól főz."
+   },
+   {
+    "es": "Mi abuelo tiene ochenta años.",
+    "lv": "A nagyapám nyolcvanéves."
+   },
+   {
+    "es": "Tienen cinco nietos.",
+    "lv": "Öt unokájuk van."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "los nietos",
+    "meaning": "unokák",
+    "example": "Mis nietos me visitan. – Az unokáim meglátogatnak."
+   },
+   {
+    "word": "los padres",
+    "meaning": "szülők",
+    "example": "Mis padres trabajan. – A szüleim dolgoznak."
+   },
+   {
+    "word": "los tíos",
+    "meaning": "nagybácsik és nagynénik",
+    "example": "Mis tíos viven cerca. – A nagybátyáim és a nagynénéim a közelben laknak."
+   }
+  ],
+  "tip": [
+   "A családtagok hímnemű többes száma mindkét nemet jelöli: abuelos, padres, hermanos, tíos.",
+   "El pueblo – falu, kisváros (gyakran ott élnek a nagyszülők)."
+  ],
+  "important": [
+   "Las abuelas – csak nagymamák.",
+   "„A nagymamám” – mi abuela, a mi előtt nincs névelő."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "los abuelos",
+      "abuelos"
+     ],
+     "purple": [
+      "nagyszülők"
+     ]
+    },
+    {
+     "blue": [
+      "los nietos",
+      "abuela",
+      "abuelo",
+      "nietos"
+     ],
+     "purple": [
+      "nagypapa",
+      "nagymama"
+     ]
+    },
+    {}
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "abuelos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nagyszüleim"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "los abuelos",
+       "abuelos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nagyszülőkkel"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "abuela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nagymamám"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "abuelo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nagyapám"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "nietos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "unokájuk"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "los nietos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "unokák"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "los padres"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "szülők"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "los tíos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nagybácsik és nagynénik"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "abuelos",
+      "padres",
+      "tíos"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "abuela"
+     ],
+     "purple": [
+      "nagymamám"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:274",
+  "level": "A1",
+  "de": "heiraten",
+  "es": "casarse",
+  "type": "REFL",
+  "translation": "megházasodik; férjhez megy",
+  "forms": [
+   "casarse",
+   "se casa",
+   "nos casamos",
+   "se casaron",
+   "casado",
+   "casada"
+  ],
+  "explanation": [
+   "A lényeg: a casarse jelentése „megházasodik” (férfiról és nőről is). Azt, hogy kivel, a con elöljárószó fejezi ki: Se casa con Ana.",
+   "Szabályos ige, alakjai: me caso, te casas, se casa, nos casamos, os casáis, se casan.",
+   "A „házas” spanyolul estar casado / casada: Estoy casada."
+  ],
+  "examples": [
+   {
+    "es": "Mi hermana se casa en junio.",
+    "lv": "A nővérem júniusban férjhez megy."
+   },
+   {
+    "es": "Nos casamos hace diez años.",
+    "lv": "Tíz éve házasodtunk össze."
+   },
+   {
+    "es": "Luis se casó con una chica de Valencia.",
+    "lv": "Luis feleségül vett egy valenciai lányt."
+   },
+   {
+    "es": "¿Estás casado?",
+    "lv": "Házas vagy?"
+   },
+   {
+    "es": "Se casaron en la playa.",
+    "lv": "A strandon házasodtak össze."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la boda",
+    "meaning": "esküvő",
+    "example": "La boda es el sábado. – Szombaton lesz az esküvő."
+   },
+   {
+    "word": "soltero",
+    "meaning": "nőtlen, hajadon",
+    "example": "Sigo soltero. – Még mindig nőtlen vagyok."
+   },
+   {
+    "word": "divorciarse",
+    "meaning": "elválik",
+    "example": "Se divorciaron el año pasado. – Tavaly elváltak."
+   }
+  ],
+  "tip": [
+   "„Összeházasodik valakivel” – casarse con alguien.",
+   "A családi állapotot az estar ige fejezi ki: estar casado, estar divorciado."
+  ],
+  "important": [
+   "Ne mondd azt, hogy casar a alguien, ha ezt akarod mondani: „feleségül vesz valakit”; helyesen: casarse con alguien.",
+   "A se nélküli casar azt jelenti: „összead (egy párt)”: El cura los casó."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Se casa",
+      "casarse"
+     ],
+     "purple": [
+      "megházasodik"
+     ]
+    },
+    {
+     "blue": [
+      "nos casamos",
+      "se casa"
+     ]
+    },
+    {
+     "blue": [
+      "casada",
+      "casado"
+     ],
+     "purple": [
+      "házas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "se casa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "férjhez megy"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Nos casamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "házasodtunk össze"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se casó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "feleségül vett"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "casado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Házas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se casaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "házasodtak össze"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la boda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "esküvő"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "soltero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nőtlen",
+       "hajadon"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "divorciarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "elválik"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "casarse"
+     ],
+     "purple": [
+      "Összeházasodik"
+     ]
+    },
+    {
+     "blue": [
+      "casado"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "casarse"
+     ],
+     "purple": [
+      "feleségül vesz"
+     ]
+    },
+    {
+     "purple": [
+      "összead"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:276",
+  "level": "A1",
+  "de": "heißen",
+  "es": "llamarse • significar",
+  "type": "REFL",
+  "translation": "hívják; jelent",
+  "forms": [
+   "llamarse",
+   "me llamo",
+   "te llamas",
+   "se llama",
+   "llamar",
+   "significa",
+   "significar"
+  ],
+  "explanation": [
+   "A lényeg: valakinek a nevét a llamarse igével mondjuk meg: Me llamo Ana (Anának hívnak). Egy szó jelentését a significar ige fejezi ki: ¿Qué significa esto?",
+   "A se nélküli llamar jelentése „felhív” vagy „hív valakit”: Te llamo mañana (holnap felhívlak).",
+   "Szabályos ige, alakjai: me llamo, te llamas, se llama; significa, significan."
+  ],
+  "examples": [
+   {
+    "es": "¿Cómo te llamas?",
+    "lv": "Hogy hívnak?"
+   },
+   {
+    "es": "Me llamo Pedro.",
+    "lv": "Pedrónak hívnak."
+   },
+   {
+    "es": "¿Cómo se llama esta calle?",
+    "lv": "Hogy hívják ezt az utcát?"
+   },
+   {
+    "es": "¿Qué significa esta palabra?",
+    "lv": "Mit jelent ez a szó?"
+   },
+   {
+    "es": "Te llamo esta tarde.",
+    "lv": "Ma délután felhívlak."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "llamar",
+    "meaning": "felhív; odahív",
+    "example": "Llama a tu madre. – Hívd fel anyukádat!"
+   },
+   {
+    "word": "querer decir",
+    "meaning": "jelent (a beszélt nyelvben)",
+    "example": "¿Qué quiere decir eso? – Mit jelent ez?"
+   },
+   {
+    "word": "el nombre",
+    "meaning": "név (személynév)",
+    "example": "Mi nombre es Ana. – A nevem Ana."
+   }
+  ],
+  "tip": [
+   "„Engem … hívnak” – me llamo; „téged … hívnak” – te llamas.",
+   "A beszélt nyelvben a „jelent” gyakran querer decir."
+  ],
+  "important": [
+   "Ne mondd azt, hogy Yo llamo Ana; helyesen: Me llamo Ana.",
+   "Llamar a alguien – „felhív valakit” (az a elöljárószóval)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "significar",
+      "significa",
+      "llamarse",
+      "Me llamo"
+     ],
+     "purple": [
+      "hívnak"
+     ]
+    },
+    {
+     "blue": [
+      "llamar"
+     ],
+     "purple": [
+      "felhív",
+      "hív",
+      "felhívlak"
+     ]
+    },
+    {
+     "blue": [
+      "te llamas",
+      "significa",
+      "se llama",
+      "me llamo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "te llamas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hívnak"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Me llamo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hívnak"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se llama"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hívják"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "significa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jelent"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llamo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "felhívlak"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "llamar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "felhív",
+       "odahív"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "querer decir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jelent"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el nombre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "név"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "te llamas",
+      "me llamo"
+     ],
+     "purple": [
+      "hívnak"
+     ]
+    },
+    {
+     "blue": [
+      "querer decir"
+     ],
+     "purple": [
+      "jelent"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Me llamo"
+     ]
+    },
+    {
+     "blue": [
+      "Llamar"
+     ],
+     "purple": [
+      "felhív"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:277",
+  "level": "A1",
+  "de": "helfen",
+  "es": "ayudar",
+  "type": "PREP",
+  "translation": "segít",
+  "forms": [
+   "ayudar",
+   "ayudo",
+   "ayudas",
+   "ayuda",
+   "ayudes"
+  ],
+  "explanation": [
+   "A lényeg: az ayudar jelentése „segít”. Magyarul valakinek segítünk, spanyolul valakit: Ayudo a mi madre; névmással: La ayudo / Le ayudo.",
+   "Azt, hogy miben segítünk, az a + főnévi igenév fejezi ki: Te ayudo a preparar la cena; vagy a con + főnév: ¿Me ayudas con la maleta?",
+   "Az ige szabályos. La ayuda – „segítség”."
+  ],
+  "examples": [
+   {
+    "es": "¿Me ayudas?",
+    "lv": "Segítesz nekem?"
+   },
+   {
+    "es": "Te ayudo a llevar las bolsas.",
+    "lv": "Segítek elvinni a szatyrokat."
+   },
+   {
+    "es": "Ayudo a mi hijo con los deberes.",
+    "lv": "Segítek a fiamnak a házi feladatban."
+   },
+   {
+    "es": "Gracias por tu ayuda.",
+    "lv": "Köszönöm a segítségedet."
+   },
+   {
+    "es": "Necesito que me ayudes.",
+    "lv": "Szükségem van rá, hogy segíts."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la ayuda",
+    "meaning": "segítség",
+    "example": "¿Necesitas ayuda? – Kell segítség?"
+   },
+   {
+    "word": "echar una mano",
+    "meaning": "besegít (a beszélt nyelvben)",
+    "example": "¿Me echas una mano? – Besegítesz?"
+   },
+   {
+    "word": "apoyar",
+    "meaning": "támogat",
+    "example": "Mis padres me apoyan. – A szüleim támogatnak."
+   }
+  ],
+  "tip": [
+   "„Segít megtenni valamit” – ayudar a + főnévi igenév.",
+   "A beszélt nyelvben: ¿Me echas una mano? – Segítesz?"
+  ],
+  "important": [
+   "Ne mondd azt, hogy Te ayudo preparar; kell az a elöljárószó: Te ayudo a preparar.",
+   "¡Ayuda! – Segítség!"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ayudar",
+      "Ayudo",
+      "ayudo"
+     ],
+     "purple": [
+      "segít"
+     ]
+    },
+    {
+     "blue": [
+      "ayudas",
+      "ayudo"
+     ],
+     "purple": [
+      "segítünk"
+     ]
+    },
+    {
+     "blue": [
+      "La ayuda",
+      "ayuda"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "ayudas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Segítesz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ayudo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Segítek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Ayudo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Segítek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ayuda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "segítségedet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ayudes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "segíts"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la ayuda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "segítség"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "echar una mano"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "besegít"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "apoyar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "támogat"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ayudar"
+     ],
+     "purple": [
+      "Segít"
+     ]
+    },
+    {
+     "purple": [
+      "Segítesz"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ayudo"
+     ]
+    },
+    {
+     "blue": [
+      "Ayuda"
+     ],
+     "purple": [
+      "Segítség"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:287",
+  "level": "A1",
+  "de": "hören",
+  "es": "oír • escuchar",
+  "type": "PAIR",
+  "translation": "hall; hallgat",
+  "forms": [
+   "oír",
+   "oigo",
+   "oyes",
+   "oye",
+   "oímos",
+   "oyó",
+   "escuchar",
+   "escucho",
+   "escucha"
+  ],
+  "explanation": [
+   "A lényeg: az oír jelentése „hall” (a hang eljut a fülünkbe), az escuchar jelentése „hallgat” (figyelmesen, szándékosan): Oigo un ruido. Escucho música.",
+   "Az oír rendhagyó ige: oigo, oyes, oye, oímos, oís, oyen; indefinido oyó, oyeron; participio oído; subjuntivo que oiga. Az escuchar szabályos.",
+   "Az ¡Oye! (tegezve) és az ¡Oiga! (magázva) a figyelem felkeltésére szolgál: „Figyelj csak!”, „Elnézést!”."
+  ],
+  "examples": [
+   {
+    "es": "¿Me oyes bien?",
+    "lv": "Jól hallasz?"
+   },
+   {
+    "es": "No oigo nada.",
+    "lv": "Nem hallok semmit."
+   },
+   {
+    "es": "Escucho la radio por la mañana.",
+    "lv": "Reggel rádiót hallgatok."
+   },
+   {
+    "es": "Escúchame, por favor.",
+    "lv": "Hallgass meg, kérlek!"
+   },
+   {
+    "es": "Oye, ¿tienes un momento?",
+    "lv": "Figyelj csak, van egy perced?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ver",
+    "meaning": "lát",
+    "example": "No veo bien. – Nem látok jól."
+   },
+   {
+    "word": "mirar",
+    "meaning": "néz",
+    "example": "Mira esto. – Nézd ezt!"
+   },
+   {
+    "word": "entender",
+    "meaning": "ért, megért",
+    "example": "No te entiendo. – Nem értelek."
+   }
+  ],
+  "tip": [
+   "Az oír és az escuchar ugyanúgy alkot párt, mint a ver ige és a mirar.",
+   "Zenére és rádióra az escuchar igét használjuk."
+  ],
+  "important": [
+   "Ne mondd azt, hogy oyo; helyesen: oigo.",
+   "Az oír í betűjén ékezet van: oír, oímos, oído."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "escuchar",
+      "Escucho",
+      "Oigo",
+      "oír"
+     ],
+     "purple": [
+      "hall",
+      "hallgat"
+     ]
+    },
+    {
+     "blue": [
+      "escuchar",
+      "oímos",
+      "oigo",
+      "oyes",
+      "oír",
+      "oyó",
+      "oye"
+     ]
+    },
+    {
+     "blue": [
+      "Oye"
+     ],
+     "purple": [
+      "Figyelj csak!",
+      "Elnézést!"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "oyes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hallasz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "oigo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hallok"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Escucho"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hallgatok"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Escúchame"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Hallgass meg"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Oye"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Figyelj csak"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ver"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lát"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mirar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "néz"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "entender"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ért",
+       "megért"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "escuchar",
+      "mirar",
+      "oír",
+      "ver"
+     ]
+    },
+    {
+     "blue": [
+      "escuchar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "oigo"
+     ]
+    },
+    {
+     "blue": [
+      "oímos",
+      "oír"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:292",
+  "level": "A1",
+  "de": "ihr",
+  "es": "vosotros",
+  "type": "DE",
+  "translation": "ti",
+  "forms": [
+   "vosotros",
+   "vosotras",
+   "habláis",
+   "coméis",
+   "vivís",
+   "sois",
+   "estáis",
+   "venid"
+  ],
+  "explanation": [
+   "A lényeg: a vosotros jelentése „ti” – több olyan embert szólítunk meg így, akit tegezünk: barátokat, családtagokat, kollégákat. Nőkre: vosotras.",
+   "Igevégződései: habláis (-áis), coméis (-éis), vivís (-ís); sois, estáis, tenéis. Felszólító mód: hablad, comed, venid.",
+   "Több embert magázva az ustedes névmással szólítunk meg, az ige harmadik személyben áll: ¿Ustedes son de aquí? Latin-Amerikában az ustedes barátok között is használatos."
+  ],
+  "examples": [
+   {
+    "es": "¿Vosotros habláis inglés?",
+    "lv": "Ti beszéltek angolul?"
+   },
+   {
+    "es": "¿De dónde sois?",
+    "lv": "Honnan jöttetek?"
+   },
+   {
+    "es": "¿Estáis cansadas, chicas?",
+    "lv": "Fáradtak vagytok, lányok?"
+   },
+   {
+    "es": "Venid a cenar mañana.",
+    "lv": "Gyertek holnap vacsorára!"
+   },
+   {
+    "es": "¿Ustedes tienen reserva?",
+    "lv": "Önöknek van foglalásuk?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ustedes",
+    "meaning": "önök",
+    "example": "¿Qué desean ustedes? – Mit kívánnak önök?"
+   },
+   {
+    "word": "os",
+    "meaning": "titeket, nektek",
+    "example": "Os llamo mañana. – Holnap felhívlak titeket."
+   },
+   {
+    "word": "vuestro",
+    "meaning": "a ti …, tiétek",
+    "example": "¿Dónde está vuestra casa? – Hol van a házatok?"
+   }
+  ],
+  "tip": [
+   "Barátoknak: vosotros; ismeretleneknek vagy hivatalosan: ustedes.",
+   "A vosotros gyakran elmarad: ¿Venís? – Jöttök?"
+  ],
+  "important": [
+   "Az ustedes mellett az ige harmadik személyben áll: ustedes hablan, nem pedig ustedes habláis.",
+   "A felszólító alak -d végű: venid, comed – a beszélt nyelvben a venir is hallható, de a venid a helyes."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "vosotros",
+      "vosotras"
+     ],
+     "purple": [
+      "ti"
+     ]
+    },
+    {
+     "blue": [
+      "habláis",
+      "coméis",
+      "estáis",
+      "venid",
+      "vivís",
+      "sois"
+     ]
+    },
+    {
+     "blue": [
+      "ustedes",
+      "Ustedes"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Vosotros",
+       "habláis"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ti",
+       "beszéltek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sois"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jöttetek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Estáis"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vagytok"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Venid"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Gyertek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Ustedes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Önöknek"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ustedes"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "önök"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "os"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "titeket",
+       "nektek"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vuestro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a ti …",
+       "tiétek"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "vosotros",
+      "ustedes"
+     ]
+    },
+    {
+     "blue": [
+      "vosotros"
+     ],
+     "purple": [
+      "Jöttök"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "habláis",
+      "ustedes"
+     ]
+    },
+    {
+     "blue": [
+      "venid"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:295",
+  "level": "A1",
+  "de": "in",
+  "es": "en • a",
+  "type": "DE",
+  "translation": "-ban/-ben; -ba/-be",
+  "forms": [
+   "en",
+   "a",
+   "al"
+  ],
+  "explanation": [
+   "A lényeg: az en a „hol?” kérdésre felel (hely): Estoy en casa, Vivo en Madrid. Az a elöljárószó a „hová?” kérdésre felel (irány): Voy a casa, Voy a Madrid.",
+   "A + el összeolvad, így lesz belőle al: Voy al banco. Az en és az a elöljárószó nemben és számban nem változik.",
+   "Az en közlekedési eszköz és idő mellett is áll: en tren, en verano, en 2025."
+  ],
+  "examples": [
+   {
+    "es": "Estoy en el supermercado.",
+    "lv": "A szupermarketben vagyok."
+   },
+   {
+    "es": "Voy al supermercado.",
+    "lv": "A szupermarketbe megyek."
+   },
+   {
+    "es": "Vivimos en Málaga.",
+    "lv": "Málagában lakunk."
+   },
+   {
+    "es": "En verano vamos a la playa.",
+    "lv": "Nyáron a strandra járunk."
+   },
+   {
+    "es": "Las llaves están en la mesa.",
+    "lv": "A kulcsok az asztalon vannak."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dentro de",
+    "meaning": "a belsejében; múlva (idő)",
+    "example": "Está dentro de la caja. – A doboz belsejében van."
+   },
+   {
+    "word": "de",
+    "meaning": "-ból/-ből, -ról/-ről",
+    "example": "Vengo de casa. – Otthonról jövök."
+   },
+   {
+    "word": "hacia",
+    "meaning": "felé",
+    "example": "Vamos hacia el norte. – Észak felé megyünk."
+   }
+  ],
+  "tip": [
+   "Hol? – en; hová? – a; honnan? – de.",
+   "Az ir, venir, llegar után a, az estar, vivir, trabajar után en áll."
+  ],
+  "important": [
+   "Ne mondd azt, hogy Voy en Madrid; helyesen: Voy a Madrid.",
+   "A llegar után is az a elöljárószó áll: Llegamos a casa, nem pedig en casa."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "en"
+     ],
+     "purple": [
+      "hol?",
+      "hová?"
+     ]
+    },
+    {
+     "blue": [
+      "en",
+      "al"
+     ]
+    },
+    {
+     "blue": [
+      "en"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "en"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "szupermarketben"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "al"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "szupermarketbe"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Málagában"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "En",
+       "a la"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nyáron",
+       "strandra"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "asztalon"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dentro de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a belsejében",
+       "múlva"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "-ból/-ből",
+       "-ról/-ről"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hacia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "felé"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en",
+      "de"
+     ],
+     "purple": [
+      "Hol?",
+      "hová?",
+      "honnan?"
+     ]
+    },
+    {
+     "blue": [
+      "en"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "en"
+     ]
+    },
+    {
+     "blue": [
+      "en"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:308",
+  "level": "A1",
+  "de": "kein",
+  "es": "ninguno",
+  "type": "FORM",
+  "translation": "egy sem; semmilyen",
+  "forms": [
+   "ninguno",
+   "ningún",
+   "ninguna",
+   "nadie"
+  ],
+  "explanation": [
+   "A lényeg: a ninguno jelentése „egyik sem, egy sem, semmilyen” (több dolog vagy ember közül). Hímnemű főnév előtt ningún: ningún problema; nőnemű előtt ninguna: ninguna idea.",
+   "Ha a ninguno az ige után áll, az ige elé a no szó kell: No tengo ningún libro. Ha a mondat elején áll, a no szóra nincs szükség: Ninguno vino.",
+   "Többes számban szinte soha nem használjuk: No tengo ninguna pregunta (nem pedig ningunas)."
+  ],
+  "examples": [
+   {
+    "es": "No hay ningún problema.",
+    "lv": "Nincs semmilyen probléma."
+   },
+   {
+    "es": "No tengo ninguna idea.",
+    "lv": "Fogalmam sincs."
+   },
+   {
+    "es": "Ninguno de mis amigos habla ruso.",
+    "lv": "Egyik barátom sem beszél oroszul."
+   },
+   {
+    "es": "—¿Cuál quieres? —Ninguno.",
+    "lv": "– Melyiket kéred? – Egyiket sem."
+   },
+   {
+    "es": "No conozco a nadie aquí.",
+    "lv": "Senkit sem ismerek itt."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "nadie",
+    "meaning": "senki",
+    "example": "No hay nadie en casa. – Senki sincs otthon."
+   },
+   {
+    "word": "nada",
+    "meaning": "semmi",
+    "example": "No quiero nada. – Nem kérek semmit."
+   },
+   {
+    "word": "alguno",
+    "meaning": "valamilyen, valami",
+    "example": "¿Tienes alguna pregunta? – Van valami kérdésed?"
+   }
+  ],
+  "tip": [
+   "ningún + hímnemű, ninguna + nőnemű főnév; ninguno főnév nélkül.",
+   "A kettős tagadás helyes: No tengo ningún…"
+  ],
+  "important": [
+   "Ne mondd azt, hogy ninguno problema; helyesen: ningún problema.",
+   "Általában emberekről: nadie; egy adott csoportból: ninguno, például ninguno de ellos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ninguno",
+      "ninguna",
+      "ningún"
+     ],
+     "purple": [
+      "egyik sem",
+      "egy sem",
+      "semmilyen"
+     ]
+    },
+    {
+     "blue": [
+      "ninguno",
+      "Ninguno",
+      "ningún"
+     ]
+    },
+    {
+     "blue": [
+      "ninguna"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "ningún"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "semmilyen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ninguna"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Fogalmam sincs"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Ninguno"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Egyik",
+       "sem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Ninguno"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Egyiket sem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "nadie"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Senkit"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "nadie"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "senki"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "nada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "semmi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "alguno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "valamilyen",
+       "valami"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ninguno",
+      "ninguna",
+      "ningún"
+     ]
+    },
+    {
+     "blue": [
+      "ningún"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ninguno",
+      "ningún"
+     ]
+    },
+    {
+     "blue": [
+      "ninguno",
+      "nadie"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:319",
+  "level": "A1",
+  "de": "können",
+  "es": "poder • saber",
+  "type": "PAIR",
+  "translation": "tud; képes",
+  "forms": [
+   "poder",
+   "saber",
+   "puedo",
+   "puedes",
+   "sé",
+   "sabes",
+   "sabe",
+   "puede"
+  ],
+  "explanation": [
+   "A lényeg: a magyar „tud” a spanyolban két külön ige. A poder lehetőséget vagy engedélyt fejez ki: Hoy no puedo venir. A saber + főnévi igenév tanult készséget: Sé conducir.",
+   "Ha tudsz valamit, de most nincs rá lehetőséged: Sé nadar, pero hoy no puedo (tudok úszni, de ma nem úszhatok).",
+   "A nyelvtudást általában az hablar igével fejezzük ki: Hablo español (nem pedig Sé español)."
+  ],
+  "examples": [
+   {
+    "es": "¿Puedes ayudarme?",
+    "lv": "Tudsz segíteni?"
+   },
+   {
+    "es": "Mi hijo ya sabe leer.",
+    "lv": "A fiam már tud olvasni."
+   },
+   {
+    "es": "No puedo dormir con ruido.",
+    "lv": "Zajban nem tudok aludni."
+   },
+   {
+    "es": "¿Sabes tocar la guitarra?",
+    "lv": "Tudsz gitározni?"
+   },
+   {
+    "es": "Sé esquiar, pero hoy no puedo.",
+    "lv": "Tudok síelni, de ma nem síelhetek."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "poder",
+    "meaning": "-hat/-het, szabad",
+    "example": "¿Puedo pasar? – Bejöhetek?"
+   },
+   {
+    "word": "saber",
+    "meaning": "tud (tanult készség vagy tény)",
+    "example": "No sé cocinar. – Nem tudok főzni."
+   },
+   {
+    "word": "conseguir",
+    "meaning": "sikerül (valakinek), elér",
+    "example": "Conseguí el trabajo. – Sikerült megkapnom az állást."
+   }
+  ],
+  "tip": [
+   "Megtanultad? – saber. Van rá lehetőség vagy engedély? – poder.",
+   "Jelen időben mindkettő rendhagyó: puedo, sé."
+  ],
+  "important": [
+   "Ne mondd azt, hogy Puedo nadar, ha azt akarod mondani, hogy megtanultál úszni; helyesen: Sé nadar.",
+   "Nyelvekről: Hablo inglés vagy Sé hablar inglés, nem pedig Puedo inglés."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "poder",
+      "puedo",
+      "saber",
+      "Sé"
+     ],
+     "purple": [
+      "tud"
+     ]
+    },
+    {
+     "blue": [
+      "puedo",
+      "Sé"
+     ],
+     "purple": [
+      "tudsz",
+      "tudok",
+      "úszhatok"
+     ]
+    },
+    {
+     "blue": [
+      "Sé"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Puedes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tudsz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sabe"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tud"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "puedo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tudok aludni"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Sabes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tudsz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "puedo",
+       "Sé"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tudok",
+       "síelhetek"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "poder"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "-hat/-het",
+       "szabad"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "saber"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tud"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "conseguir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sikerül",
+       "elér"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "poder",
+      "saber"
+     ]
+    },
+    {
+     "blue": [
+      "puedo",
+      "sé"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Puedo",
+      "Sé"
+     ]
+    },
+    {
+     "blue": [
+      "Puedo",
+      "Sé"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:322",
+  "level": "A1",
+  "de": "lächeln",
+  "es": "sonreír",
+  "type": "IRREG",
+  "translation": "mosolyog",
+  "forms": [
+   "sonreír",
+   "sonrío",
+   "sonríe",
+   "sonríen",
+   "sonreímos",
+   "sonrió",
+   "sonriendo",
+   "sonrisa"
+  ],
+  "explanation": [
+   "A lényeg: a sonreír jelentése „mosolyog”. Azt, hogy kire mosolygunk, az a elöljárószó fejezi ki: Me sonríe (rám mosolyog).",
+   "Alakjai (a reír mintájára): sonrío, sonríes, sonríe, sonreímos, sonreís, sonríen; indefinido sonrió, sonrieron; gerundio sonriendo; subjuntivo que sonría.",
+   "La sonrisa – „mosoly”."
+  ],
+  "examples": [
+   {
+    "es": "¡Sonríe! Te hago una foto.",
+    "lv": "Mosolyogj! Lefényképezlek."
+   },
+   {
+    "es": "El niño siempre sonríe.",
+    "lv": "A gyerek mindig mosolyog."
+   },
+   {
+    "es": "Me sonrió y se fue.",
+    "lv": "Rám mosolygott, és elment."
+   },
+   {
+    "es": "Tiene una sonrisa muy bonita.",
+    "lv": "Nagyon szép a mosolya."
+   },
+   {
+    "es": "Entró sonriendo.",
+    "lv": "Mosolyogva jött be."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "reír",
+    "meaning": "nevet",
+    "example": "Nos reímos mucho. – Sokat nevettünk."
+   },
+   {
+    "word": "la sonrisa",
+    "meaning": "mosoly",
+    "example": "¡Qué sonrisa tan bonita! – Milyen szép mosoly!"
+   },
+   {
+    "word": "llorar",
+    "meaning": "sír",
+    "example": "El bebé llora. – A baba sír."
+   }
+  ],
+  "tip": [
+   "Az í betűn ékezet van, ha hangsúlyos: sonrío, sonríes.",
+   "„Rámosolyog valakire” – sonreír a alguien."
+  ],
+  "important": [
+   "Ne mondd azt, hogy sonreo; helyesen: sonrío.",
+   "Az indefinido harmadik személye sonrió (ékezettel), többes számban sonrieron."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sonreír",
+      "sonríe"
+     ],
+     "purple": [
+      "mosolyog",
+      "mosolygunk",
+      "rám mosolyog"
+     ]
+    },
+    {
+     "blue": [
+      "sonriendo",
+      "sonreímos",
+      "sonríen",
+      "sonrío",
+      "sonríe",
+      "sonrió",
+      "reír"
+     ]
+    },
+    {
+     "blue": [
+      "La sonrisa",
+      "sonrisa"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Sonríe"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Mosolyogj"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sonríe"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mosolyog"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sonrió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Rám mosolygott"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sonrisa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mosolya"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sonriendo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Mosolyogva"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "reír"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nevet"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la sonrisa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mosoly"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "llorar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sír"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sonrío"
+     ]
+    },
+    {
+     "blue": [
+      "sonreír"
+     ],
+     "purple": [
+      "Rámosolyog"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "sonrío"
+     ]
+    },
+    {
+     "blue": [
+      "sonrió"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:323",
+  "level": "A1",
+  "de": "lachen",
+  "es": "reír",
+  "type": "IRREG",
+  "translation": "nevet",
+  "forms": [
+   "reír",
+   "reírse",
+   "río",
+   "ríe",
+   "ríen",
+   "reímos",
+   "rio",
+   "rieron",
+   "riendo",
+   "ría"
+  ],
+  "explanation": [
+   "A lényeg: a reír – vagy gyakrabban a reírse – jelentése „nevet”. Azt, hogy min nevetünk, a de elöljárószó fejezi ki: Nos reímos de la película.",
+   "Alakjai: río, ríes, ríe, reímos, reís, ríen; indefinido reí, rio, rieron; gerundio riendo; subjuntivo que ría.",
+   "A rio (nevetett) alakot 2010 óta ékezet nélkül írjuk, mert egy szótagú szó; a río (nevetek; folyó) ékezetes."
+  ],
+  "examples": [
+   {
+    "es": "¿De qué te ríes?",
+    "lv": "Min nevetsz?"
+   },
+   {
+    "es": "Nos reímos mucho con él.",
+    "lv": "Vele sokat nevetünk."
+   },
+   {
+    "es": "Se rio de mi chiste.",
+    "lv": "Nevetett a viccemen."
+   },
+   {
+    "es": "Los niños están riendo.",
+    "lv": "A gyerekek nevetnek."
+   },
+   {
+    "es": "No te rías de mí.",
+    "lv": "Ne nevess ki!"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sonreír",
+    "meaning": "mosolyog",
+    "example": "Sonríe a la cámara. – Mosolyogj a kamerába!"
+   },
+   {
+    "word": "la risa",
+    "meaning": "nevetés",
+    "example": "Me da risa. – Nevetnem kell rajta."
+   },
+   {
+    "word": "el chiste",
+    "meaning": "vicc",
+    "example": "Cuéntame un chiste. – Mesélj egy viccet!"
+   }
+  ],
+  "tip": [
+   "„Kinevet valakit” – reírse de alguien.",
+   "Az í betűn ékezet van: río, ríes, ríe."
+  ],
+  "important": [
+   "Ne mondd azt, hogy reo; helyesen: río.",
+   "Múlt időben: se rio (ékezet nélkül), se rieron."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "reímos",
+      "reírse",
+      "reír"
+     ],
+     "purple": [
+      "nevet",
+      "nevetünk"
+     ]
+    },
+    {
+     "blue": [
+      "reímos",
+      "riendo",
+      "rieron",
+      "ríen",
+      "ríe",
+      "ría",
+      "río",
+      "rio"
+     ]
+    },
+    {
+     "blue": [
+      "río",
+      "rio"
+     ],
+     "purple": [
+      "nevetett",
+      "nevetek"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "ríes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nevetsz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reímos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nevetünk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nevetett"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "riendo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nevetnek"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rías"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nevess ki"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sonreír"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mosolyog"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la risa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nevetés"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el chiste"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vicc"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "reírse"
+     ],
+     "purple": [
+      "Kinevet"
+     ]
+    },
+    {
+     "blue": [
+      "ríe",
+      "río"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "río"
+     ]
+    },
+    {
+     "blue": [
+      "rieron",
+      "rio"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:351",
+  "level": "A1",
+  "de": "Land",
+  "es": "el país • la tierra",
+  "type": "DE",
+  "translation": "ország; föld",
+  "forms": [
+   "país",
+   "países",
+   "tierra"
+  ],
+  "explanation": [
+   "A lényeg: az el país jelentése „ország”: España es un país bonito. A la tierra jelentése „föld”, vagyis talaj vagy szárazföld; a nagybetűs la Tierra a bolygó.",
+   "A vidék a város ellentéteként el campo: Vivo en el campo.",
+   "A país szóban ékezet van: pa-ís; többes számban países."
+  ],
+  "examples": [
+   {
+    "es": "¿De qué país eres?",
+    "lv": "Melyik országból jöttél?"
+   },
+   {
+    "es": "Letonia es un país pequeño.",
+    "lv": "Lettország kis ország."
+   },
+   {
+    "es": "La tierra está seca.",
+    "lv": "Száraz a föld."
+   },
+   {
+    "es": "Mis abuelos viven en el campo.",
+    "lv": "A nagyszüleim vidéken élnek."
+   },
+   {
+    "es": "La Tierra gira alrededor del Sol.",
+    "lv": "A Föld a Nap körül kering."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el campo",
+    "meaning": "vidék",
+    "example": "Me gusta el campo. – Szeretem a vidéket."
+   },
+   {
+    "word": "el suelo",
+    "meaning": "padló, talaj",
+    "example": "El libro está en el suelo. – A könyv a padlón van."
+   },
+   {
+    "word": "el estado",
+    "meaning": "állam; állapot",
+    "example": "Es una empresa del Estado. – Ez egy állami vállalat."
+   }
+  ],
+  "tip": [
+   "Ország a térképen: país; talaj: tierra; vidék: campo.",
+   "A „leesett a padlóra” spanyolul se cayó al suelo."
+  ],
+  "important": [
+   "Ne mondd azt, hogy Letonia es una tierra pequeña, ha országra gondolsz; helyesen: un país pequeño.",
+   "A país hímnemű, a tierra nőnemű."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la tierra",
+      "la Tierra",
+      "el país",
+      "tierra",
+      "Tierra",
+      "país"
+     ],
+     "purple": [
+      "ország",
+      "föld"
+     ]
+    },
+    {
+     "blue": [
+      "el campo",
+      "campo"
+     ],
+     "purple": [
+      "vidék"
+     ]
+    },
+    {
+     "blue": [
+      "países",
+      "país"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "país"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "országból"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "país"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ország"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "La tierra",
+       "tierra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "föld"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "el campo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vidéken"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "La Tierra",
+       "Tierra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Föld"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el campo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vidék"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el suelo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "padló",
+       "talaj"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el estado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "állam",
+       "állapot"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tierra",
+      "campo",
+      "país"
+     ],
+     "purple": [
+      "Ország",
+      "vidék"
+     ]
+    },
+    {
+     "blue": [
+      "suelo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tierra",
+      "país"
+     ]
+    },
+    {
+     "blue": [
+      "tierra",
+      "país"
+     ]
+    }
+   ]
+  }
+ }
+]

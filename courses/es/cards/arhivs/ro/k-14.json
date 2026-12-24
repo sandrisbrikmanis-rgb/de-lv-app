@@ -1,0 +1,9604 @@
+[
+ {
+  "id": "b1:555",
+  "level": "B1",
+  "de": "daher",
+  "es": "por ello",
+  "type": "PORPARA",
+  "translation": "de aceea; prin urmare",
+  "forms": [
+   "por ello",
+   "por eso",
+   "por lo tanto",
+   "así que",
+   "de ahí que",
+   "para ello"
+  ],
+  "explanation": [
+   "Ideea principală: por ello înseamnă de aceea, din acest motiv — introduce o consecință, la fel ca por eso, dar într-un registru mai formal (în scris): Perdió el tren. Por ello llegó tarde.",
+   "Prepoziția por indică o cauză, iar prepoziția para indică un scop: para ello (în acest scop): Queremos crecer y, para ello, necesitamos inversión.",
+   "Alți conectori: por lo tanto (prin urmare), así que (așa că), de ahí que + subjuntivo (de aici rezultă că)."
+  ],
+  "examples": [
+   {
+    "es": "Hubo una avería; por ello, el tren salió con retraso.",
+    "lv": "A fost o defecțiune; de aceea, trenul a plecat cu întârziere."
+   },
+   {
+    "es": "Es un tema delicado y por ello hay que hablarlo con calma.",
+    "lv": "Este un subiect delicat și de aceea trebuie discutat cu calm."
+   },
+   {
+    "es": "Queremos ahorrar y, para ello, gastamos menos.",
+    "lv": "Vrem să economisim și, în acest scop, cheltuim mai puțin."
+   },
+   {
+    "es": "Estaba cansado, así que me acosté pronto.",
+    "lv": "Eram obosit, așa că m-am culcat devreme."
+   },
+   {
+    "es": "Llovió mucho; de ahí que el río esté tan alto.",
+    "lv": "A plouat mult; de aceea nivelul râului este atât de ridicat."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "por eso",
+    "meaning": "de aceea (în limbajul de zi cu zi)",
+    "example": "Por eso no vine. – De aceea nu am venit."
+   },
+   {
+    "word": "por lo tanto",
+    "meaning": "prin urmare",
+    "example": "Por lo tanto, no hay cambios. – Prin urmare, nu există modificări."
+   },
+   {
+    "word": "para ello",
+    "meaning": "în acest scop",
+    "example": "Para ello hace falta tiempo. – În acest scop este nevoie de timp."
+   }
+  ],
+  "tip": [
+   "În limba vorbită — por eso; în scris — por ello.",
+   "Cauză — por ello; scop — para ello."
+  ],
+  "important": [
+   "După de ahí que urmează subjuntivo: de ahí que esté.",
+   "Expresia por ello se scrie în două cuvinte și fără accent grafic."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "por ello",
+      "Por ello",
+      "por eso"
+     ],
+     "purple": [
+      "de aceea",
+      "din acest motiv"
+     ]
+    },
+    {
+     "blue": [
+      "para ello"
+     ],
+     "purple": [
+      "în acest scop"
+     ]
+    },
+    {
+     "blue": [
+      "por lo tanto",
+      "de ahí que",
+      "así que"
+     ],
+     "purple": [
+      "prin urmare",
+      "așa că",
+      "de aici rezultă că"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "por ello"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "de aceea"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "por ello"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "de aceea"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "para ello"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "în acest scop"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "así que"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "așa că"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de ahí que"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "de aceea"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "por eso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "de aceea"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "por lo tanto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "prin urmare"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "para ello"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "în acest scop"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "por ello",
+      "por eso"
+     ]
+    },
+    {
+     "blue": [
+      "para ello",
+      "por ello"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "de ahí que"
+     ]
+    },
+    {
+     "blue": [
+      "por ello"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:560",
+  "level": "B1",
+  "de": "dankbar",
+  "es": "agradecido",
+  "type": "SERESTAR",
+  "translation": "recunoscător",
+  "forms": [
+   "agradecido",
+   "agradecida",
+   "agradecidos",
+   "agradecer",
+   "muy agradecido",
+   "gracias"
+  ],
+  "explanation": [
+   "Ideea principală: estar agradecido înseamnă a fi recunoscător. Cui — prepoziția a; pentru ce — prepoziția por: Estoy agradecida a Ana por su apoyo.",
+   "Forme: agradecido, agradecida, agradecidos, agradecidas. Formulă politicoasă într-o scrisoare: Muy agradecido.",
+   "Ser agradecido înseamnă a fi recunoscător din fire: Es un niño muy agradecido. În limbajul de zi cu zi, pur și simplu — gracias, te lo agradezco."
+  ],
+  "examples": [
+   {
+    "es": "Te estoy muy agradecido por todo.",
+    "lv": "Îți sunt foarte recunoscător pentru tot."
+   },
+   {
+    "es": "Estamos agradecidos a los voluntarios por su trabajo.",
+    "lv": "Suntem recunoscători voluntarilor pentru munca lor."
+   },
+   {
+    "es": "Es una persona muy agradecida.",
+    "lv": "Este o persoană foarte recunoscătoare."
+   },
+   {
+    "es": "Te agradezco que hayas venido.",
+    "lv": "Îți mulțumesc că ai venit."
+   },
+   {
+    "es": "Muchas gracias por la invitación.",
+    "lv": "Mulțumesc mult pentru invitație."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "agradecer",
+    "meaning": "a mulțumi",
+    "example": "Te lo agradezco. – Îți mulțumesc pentru asta."
+   },
+   {
+    "word": "desagradecido",
+    "meaning": "nerecunoscător",
+    "example": "No seas desagradecido. – Nu fi nerecunoscător."
+   },
+   {
+    "word": "en deuda",
+    "meaning": "dator",
+    "example": "Estoy en deuda contigo. – Îți sunt dator."
+   }
+  ],
+  "tip": [
+   "Cui — prepoziția a; pentru ce — prepoziția por: agradecido a Ana por su ayuda.",
+   "Recunoscător în acel moment — estar; recunoscător din fire — ser."
+  ],
+  "important": [
+   "Nu spune agradecido para; corect: agradecido por.",
+   "Adjectivul își schimbă forma: Estamos muy agradecidas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "agradecido",
+      "agradecida"
+     ],
+     "purple": [
+      "recunoscător"
+     ]
+    },
+    {
+     "blue": [
+      "Muy agradecido",
+      "agradecidos",
+      "agradecido",
+      "agradecida"
+     ]
+    },
+    {
+     "blue": [
+      "muy agradecido",
+      "agradecido",
+      "gracias"
+     ],
+     "purple": [
+      "recunoscător"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "muy agradecido",
+       "agradecido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Îți sunt foarte recunoscător"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "agradecidos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Suntem recunoscători"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "agradecida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "recunoscătoare"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "agradezco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Îți mulțumesc"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gracias"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Mulțumesc"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "agradecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a mulțumi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "desagradecido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nerecunoscător"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "en deuda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dator"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "agradecido"
+     ]
+    },
+    {
+     "purple": [
+      "Recunoscător",
+      "recunoscător"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "agradecido"
+     ]
+    },
+    {
+     "blue": [
+      "agradecidas"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:561",
+  "level": "B1",
+  "de": "daran",
+  "es": "en eso",
+  "type": "DE",
+  "translation": "la aceasta; de aceasta; în asta; cu asta",
+  "forms": [
+   "en eso",
+   "pensar en eso",
+   "a eso",
+   "de eso",
+   "en eso estamos"
+  ],
+  "explanation": [
+   "Ideea principală: en eso înseamnă „la asta”, „de asta”, în construcții cu verbe care cer prepoziția en: pensar en, creer en, insistir en: No pensé en eso.",
+   "Prepoziția depinde de verb: acordarse de eso (a-și aminti de asta), acostumbrarse a eso (a se obișnui cu asta), trabajar en eso (a lucra la asta).",
+   "În limba vorbită: En eso estamos (La asta lucrăm). En eso, sonó el teléfono (În acel moment a sunat telefonul)."
+  ],
+  "examples": [
+   {
+    "es": "No había pensado en eso.",
+    "lv": "Nu mă gândisem la asta."
+   },
+   {
+    "es": "¿Todavía crees en eso?",
+    "lv": "Mai crezi în asta?"
+   },
+   {
+    "es": "No me acuerdo de eso.",
+    "lv": "Nu-mi amintesc de asta."
+   },
+   {
+    "es": "Ya me he acostumbrado a eso.",
+    "lv": "M-am obișnuit deja cu asta."
+   },
+   {
+    "es": "¿Lo arreglas? — En eso estamos.",
+    "lv": "Îl repari? — La asta lucrăm."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "de eso",
+    "meaning": "despre asta (cu prepoziția de)",
+    "example": "Hablamos de eso. – Am vorbit despre asta."
+   },
+   {
+    "word": "a eso",
+    "meaning": "la asta (cu prepoziția a)",
+    "example": "Voy a eso. – Mă apuc de asta."
+   },
+   {
+    "word": "en esto",
+    "meaning": "la asta",
+    "example": "Estoy trabajando en esto. – Lucrez la asta."
+   }
+  ],
+  "tip": [
+   "Prepoziția este determinată de verb: pensar en, acordarse de, acostumbrarse a.",
+   "A te gândi la asta — pensar en eso."
+  ],
+  "important": [
+   "A te gândi la ceva (în minte) — pensar en: No pienso en eso.",
+   "¿Qué piensas de eso? înseamnă „Ce părere ai despre asta?” (opinie)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "en eso"
+     ],
+     "purple": [
+      "la asta",
+      "de asta"
+     ]
+    },
+    {
+     "blue": [
+      "de eso",
+      "en eso",
+      "a eso"
+     ],
+     "purple": [
+      "de asta",
+      "cu asta",
+      "la asta"
+     ]
+    },
+    {
+     "blue": [
+      "En eso estamos",
+      "En eso"
+     ],
+     "purple": [
+      "La asta",
+      "În acel moment"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "en eso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "la asta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en eso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "în asta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de eso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "de asta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "a eso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cu asta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "En eso estamos",
+       "En eso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "La asta"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "de eso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "despre asta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "a eso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "la asta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "en esto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "la asta"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {},
+    {
+     "blue": [
+      "pensar en eso",
+      "en eso"
+     ],
+     "purple": [
+      "la asta"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "en eso"
+     ]
+    },
+    {
+     "blue": [
+      "de eso"
+     ],
+     "purple": [
+      "despre asta"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:563",
+  "level": "B1",
+  "de": "darstellen",
+  "es": "plasmar",
+  "type": "DE",
+  "translation": "a reprezenta; a înfățișa; a exprima; a concretiza",
+  "forms": [
+   "plasmar",
+   "plasma",
+   "plasmó",
+   "representar",
+   "suponer",
+   "supone"
+  ],
+  "explanation": [
+   "Ideea principală: plasmar înseamnă a reprezenta, a exprima, a concretiza (într-o operă, într-un text, într-o imagine): El pintor plasmó la vida del pueblo.",
+   "Este un verb regulat. Se folosește adesea cu prepoziția en: plasmar una idea en un papel (a așterne o idee pe hârtie).",
+   "Alte sensuri: a reprezenta, a interpreta — representar; a constitui, a implica (o problemă, un risc) — suponer: Esto supone un riesgo."
+  ],
+  "examples": [
+   {
+    "es": "Plasmó sus recuerdos en un libro.",
+    "lv": "Și-a imortalizat amintirile într-o carte."
+   },
+   {
+    "es": "La foto plasma muy bien el ambiente.",
+    "lv": "Fotografia reflectă foarte bine atmosfera."
+   },
+   {
+    "es": "Tienes que plasmar tus ideas en un plan.",
+    "lv": "Trebuie să-ți transpui ideile într-un plan."
+   },
+   {
+    "es": "El cuadro representa una batalla.",
+    "lv": "Tabloul reprezintă o bătălie."
+   },
+   {
+    "es": "Este error supone un gran problema.",
+    "lv": "Această greșeală creează o problemă mare."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "representar",
+    "meaning": "a reprezenta",
+    "example": "¿Qué representa este símbolo? – Ce reprezintă acest simbol?"
+   },
+   {
+    "word": "reflejar",
+    "meaning": "a reflecta",
+    "example": "Refleja la realidad. – Reflectă realitatea."
+   },
+   {
+    "word": "suponer",
+    "meaning": "a implica; a presupune",
+    "example": "Supone mucho trabajo. – Presupune multă muncă."
+   }
+  ],
+  "tip": [
+   "A așterne ideile pe hârtie — plasmar en papel.",
+   "A crea o problemă — suponer un problema."
+  ],
+  "important": [
+   "A interpreta un rol nu se exprimă prin plasmar, ci prin interpretar.",
+   "Verbul plasmar este folosit în scris; în limbajul de zi cu zi — mostrar, reflejar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "plasmar",
+      "plasmó"
+     ],
+     "purple": [
+      "a reprezenta",
+      "a exprima",
+      "a concretiza"
+     ]
+    },
+    {
+     "blue": [
+      "plasmar"
+     ],
+     "purple": [
+      "a așterne o idee pe hârtie"
+     ]
+    },
+    {
+     "blue": [
+      "representar",
+      "suponer",
+      "supone"
+     ],
+     "purple": [
+      "a reprezenta",
+      "a interpreta",
+      "a constitui",
+      "a implica"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Plasmó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Și-a imortalizat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "plasma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "reflectă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "plasmar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "să-ți transpui"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "representa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "reprezintă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "supone"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "creează"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "representar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a reprezenta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "reflejar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a reflecta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "suponer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a implica",
+       "a presupune"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "plasmar"
+     ]
+    },
+    {
+     "blue": [
+      "suponer"
+     ],
+     "purple": [
+      "crea o problemă"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "plasmar"
+     ],
+     "purple": [
+      "interpreta un rol"
+     ]
+    },
+    {
+     "blue": [
+      "reflejar",
+      "plasmar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:564",
+  "level": "B1",
+  "de": "darunter",
+  "es": "entre ellos",
+  "type": "DE",
+  "translation": "între ei; printre ei; inclusiv",
+  "forms": [
+   "entre ellos",
+   "entre ellas",
+   "entre otros",
+   "incluido",
+   "debajo"
+  ],
+  "explanation": [
+   "Ideea principală: entre ellos înseamnă printre ei, inclusiv: Vinieron muchos amigos, entre ellos mi hermano. La genul feminin — entre ellas.",
+   "În sens general, „printre alții” — entre otros: Visitamos varias ciudades, entre otras, Sevilla. Inclusiv — incluido: todos, incluido yo.",
+   "În sens spațial, „dedesubt” — debajo: Pon la caja debajo."
+  ],
+  "examples": [
+   {
+    "es": "Había muchos turistas, entre ellos dos letones.",
+    "lv": "Erau mulți turiști, printre ei doi letoni."
+   },
+   {
+    "es": "Ganaron varias jugadoras, entre ellas mi prima.",
+    "lv": "Au câștigat mai multe jucătoare, printre ele verișoara mea."
+   },
+   {
+    "es": "Habla varios idiomas, entre otros el ruso.",
+    "lv": "Vorbește mai multe limbi, printre care rusa."
+   },
+   {
+    "es": "Todos, incluido el jefe, llegaron tarde.",
+    "lv": "Toți, inclusiv șeful, au sosit târziu."
+   },
+   {
+    "es": "El gato duerme debajo de la cama.",
+    "lv": "Pisica doarme sub pat."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "entre otros",
+    "meaning": "printre alții; printre altele",
+    "example": "Entre otros, vino Luis. – Printre alții a venit și Luis."
+   },
+   {
+    "word": "incluido",
+    "meaning": "inclusiv",
+    "example": "IVA incluido. – TVA inclus."
+   },
+   {
+    "word": "debajo",
+    "meaning": "dedesubt",
+    "example": "Está debajo. – Este dedesubt."
+   }
+  ],
+  "tip": [
+   "Printre ei sau ele — entre ellos / entre ellas.",
+   "Dedesubt — debajo."
+  ],
+  "important": [
+   "Genul: entre ellas, dacă este vorba numai despre femei sau despre cuvinte de genul feminin.",
+   "Forma incluido se acordă cu substantivul: incluida la cena."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "entre ellas",
+      "entre ellos"
+     ],
+     "purple": [
+      "printre ei",
+      "inclusiv"
+     ]
+    },
+    {
+     "blue": [
+      "entre otros",
+      "incluido"
+     ],
+     "purple": [
+      "printre alții",
+      "Inclusiv"
+     ]
+    },
+    {
+     "blue": [
+      "debajo"
+     ],
+     "purple": [
+      "dedesubt"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "entre ellos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "printre ei"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entre ellas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "printre ele"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entre otros"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "printre care"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "incluido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "inclusiv"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "debajo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sub pat"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "entre otros"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "printre alții",
+       "printre altele"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "incluido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "inclusiv"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "debajo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dedesubt"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "entre ellas",
+      "entre ellos"
+     ],
+     "purple": [
+      "Printre ei"
+     ]
+    },
+    {
+     "blue": [
+      "debajo"
+     ],
+     "purple": [
+      "Dedesubt"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "entre ellas"
+     ]
+    },
+    {
+     "blue": [
+      "incluido"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:587",
+  "level": "B1",
+  "de": "Diebstahl",
+  "es": "el hurto",
+  "type": "USAGE",
+  "translation": "furt",
+  "forms": [
+   "hurto",
+   "hurtos",
+   "robo",
+   "robar",
+   "me han robado",
+   "hurtar",
+   "atraco"
+  ],
+  "explanation": [
+   "Ideea principală: el hurto este furtul fără violență și fără efracție (de exemplu, furtul din buzunare) — termen juridic. El robo înseamnă furt prin efracție sau violență.",
+   "În limbajul de zi cu zi, pentru orice furt se folosesc el robo și robar: Me han robado la cartera. Verbul hurtar (a fura) se folosește foarte rar în limba vorbită.",
+   "Jaful armat (la bancă, într-un magazin) — el atraco."
+  ],
+  "examples": [
+   {
+    "es": "Denunció el hurto de su móvil en el metro.",
+    "lv": "A reclamat furtul telefonului său mobil în metrou."
+   },
+   {
+    "es": "Los hurtos aumentan en verano.",
+    "lv": "Furturile se înmulțesc vara."
+   },
+   {
+    "es": "¡Me han robado la cartera!",
+    "lv": "Mi-au furat portofelul!"
+   },
+   {
+    "es": "Hubo un robo en la joyería.",
+    "lv": "A avut loc un jaf la magazinul de bijuterii."
+   },
+   {
+    "es": "Ayer hubo un atraco en el banco.",
+    "lv": "Ieri a avut loc un jaf armat la bancă."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el robo",
+    "meaning": "furt; jaf",
+    "example": "Fue un robo. – A fost un furt."
+   },
+   {
+    "word": "el ladrón",
+    "meaning": "hoț",
+    "example": "Detuvieron al ladrón. – L-au reținut pe hoț."
+   },
+   {
+    "word": "el carterista",
+    "meaning": "hoț de buzunare",
+    "example": "Cuidado con los carteristas. – Atenție la hoții de buzunare."
+   }
+  ],
+  "tip": [
+   "În limbajul de zi cu zi — robo, robar; în limbajul juridic — hurto, pentru furtul fără violență.",
+   "Mi-au furat… — Me han robado…"
+  ],
+  "important": [
+   "Pentru a indica persoana păgubită, robar cere prepoziția a: Le robaron el bolso a mi madre.",
+   "Substantivul hurto se folosește în limbajul juridic; în limba vorbită se spune robo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el hurto",
+      "El robo",
+      "hurto",
+      "robo"
+     ],
+     "purple": [
+      "furtul",
+      "furt"
+     ]
+    },
+    {
+     "blue": [
+      "Me han robado",
+      "el robo",
+      "hurtar",
+      "robar",
+      "robo"
+     ],
+     "purple": [
+      "furt",
+      "a fura"
+     ]
+    },
+    {
+     "blue": [
+      "atraco"
+     ],
+     "purple": [
+      "Jaful armat"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "el hurto",
+       "hurto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "furtul"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hurtos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Furturile"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Me han robado",
+       "han robado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Mi-au furat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "robo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jaf"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atraco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jaf armat"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el robo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "furt",
+       "jaf"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el ladrón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hoț"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el carterista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hoț de buzunare"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "robar",
+      "hurto",
+      "robo"
+     ],
+     "purple": [
+      "furtul"
+     ]
+    },
+    {
+     "blue": [
+      "Me han robado"
+     ],
+     "purple": [
+      "Mi-au furat"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "robar"
+     ]
+    },
+    {
+     "blue": [
+      "robo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:594",
+  "level": "B1",
+  "de": "Diplom",
+  "es": "el diploma",
+  "type": "GENDER",
+  "translation": "diplomă",
+  "forms": [
+   "el diploma",
+   "diploma",
+   "diplomas",
+   "título",
+   "el problema",
+   "el tema"
+  ],
+  "explanation": [
+   "Ideea principală: el diploma este de genul masculin, deși se termină în -a: un diploma oficial. La plural — los diplomas.",
+   "La fel sunt multe cuvinte de origine greacă terminate în -ma: el problema, el tema, el sistema, el programa, el clima, el idioma.",
+   "Pentru diploma universitară, în Spania se folosește mai des el título: Tengo el título de ingeniero. Diplomat — el diplomático."
+  ],
+  "examples": [
+   {
+    "es": "Me dieron un diploma por participar.",
+    "lv": "Mi-au dat o diplomă de participare."
+   },
+   {
+    "es": "Los diplomas están en la pared.",
+    "lv": "Diplomele sunt pe perete."
+   },
+   {
+    "es": "Es un diploma oficial de español.",
+    "lv": "Este o diplomă oficială de limba spaniolă."
+   },
+   {
+    "es": "Tiene el título de enfermera.",
+    "lv": "Are o diplomă de asistentă medicală."
+   },
+   {
+    "es": "El problema es el tiempo.",
+    "lv": "Problema este timpul."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el título",
+    "meaning": "diplomă; titlu academic",
+    "example": "Un título universitario. – O diplomă universitară."
+   },
+   {
+    "word": "el certificado",
+    "meaning": "certificat",
+    "example": "Pide el certificado. – Cere certificatul."
+   },
+   {
+    "word": "el tema",
+    "meaning": "temă (masculin în spaniolă)",
+    "example": "Es un tema difícil. – Este o temă dificilă."
+   }
+  ],
+  "tip": [
+   "Cuvintele terminate în -ma sunt adesea de genul masculin: el diploma, el problema, el tema.",
+   "Adjectivul este de genul masculin: un diploma oficial."
+  ],
+  "important": [
+   "Nu spune la diploma; corect: el diploma.",
+   "Dar la cama, la forma sunt de genul feminin (nu au terminația grecească -ma)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el diploma",
+      "diplomas",
+      "diploma"
+     ]
+    },
+    {
+     "blue": [
+      "el problema",
+      "problema",
+      "el tema",
+      "tema"
+     ]
+    },
+    {
+     "blue": [
+      "el título",
+      "título"
+     ],
+     "purple": [
+      "diploma universitară",
+      "Diplomat"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "diploma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "diplomă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "diplomas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Diplomele"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "diploma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "diplomă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "título"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "diplomă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "El problema",
+       "problema"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Problema"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el título"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "diplomă",
+       "titlu academic"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el certificado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "certificat"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el tema"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "temă"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el problema",
+      "el diploma",
+      "problema",
+      "diploma",
+      "el tema",
+      "tema"
+     ]
+    },
+    {
+     "blue": [
+      "diploma"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el diploma",
+      "diploma"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "b1:605",
+  "level": "B1",
+  "de": "Drama",
+  "es": "el drama",
+  "type": "GENDER",
+  "translation": "dramă",
+  "forms": [
+   "el drama",
+   "drama",
+   "dramas",
+   "dramático",
+   "hacer un drama",
+   "el sistema",
+   "el programa"
+  ],
+  "explanation": [
+   "Ideea principală: el drama este de genul masculin: un drama histórico. La plural — los dramas.",
+   "În limba vorbită, hacer un drama înseamnă a face o scenă, a dramatiza: No hagas un drama. Dramatic — dramático.",
+   "La fel și cuvintele terminate în -ma: el sistema, el programa, el poema, el esquema."
+  ],
+  "examples": [
+   {
+    "es": "Es un drama sobre la Guerra Civil.",
+    "lv": "Este o dramă despre Războiul Civil."
+   },
+   {
+    "es": "No hagas un drama por eso.",
+    "lv": "Nu face o dramă din asta."
+   },
+   {
+    "es": "Su vida es un drama.",
+    "lv": "Viața sa este o dramă."
+   },
+   {
+    "es": "Me gustan las series dramáticas.",
+    "lv": "Îmi plac serialele dramatice."
+   },
+   {
+    "es": "El sistema no funciona.",
+    "lv": "Sistemul nu funcționează."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la tragedia",
+    "meaning": "tragedie",
+    "example": "Fue una tragedia. – A fost o tragedie."
+   },
+   {
+    "word": "la comedia",
+    "meaning": "comedie",
+    "example": "Una comedia romántica. – O comedie romantică."
+   },
+   {
+    "word": "el poema",
+    "meaning": "poezie (masculin în spaniolă)",
+    "example": "Un poema corto. – O poezie scurtă."
+   }
+  ],
+  "tip": [
+   "Nu face o dramă — No hagas un drama.",
+   "El drama, el poema, el sistema sunt de genul masculin."
+  ],
+  "important": [
+   "Nu spune la drama; corect: el drama.",
+   "Adjectivul este de genul masculin: un drama muy duro."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el drama",
+      "dramas",
+      "drama"
+     ]
+    },
+    {
+     "blue": [
+      "hacer un drama",
+      "dramático",
+      "drama"
+     ],
+     "purple": [
+      "face o scenă",
+      "a dramatiza",
+      "Dramatic"
+     ]
+    },
+    {
+     "blue": [
+      "el programa",
+      "el sistema",
+      "programa",
+      "el poema",
+      "sistema",
+      "poema"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "drama"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dramă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "drama"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dramă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "drama"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dramă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dramáticas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dramatice"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "El sistema",
+       "sistema"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sistemul"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la tragedia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tragedie"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la comedia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "comedie"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el poema"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "poezie"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "drama"
+     ],
+     "purple": [
+      "dramă"
+     ]
+    },
+    {
+     "blue": [
+      "el sistema",
+      "El drama",
+      "el poema",
+      "sistema",
+      "drama",
+      "poema"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el drama",
+      "drama"
+     ]
+    },
+    {
+     "blue": [
+      "drama"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:610",
+  "level": "B1",
+  "de": "zu dritt",
+  "es": "entre tres",
+  "type": "DE",
+  "translation": "în trei; câte trei",
+  "forms": [
+   "entre tres",
+   "los tres",
+   "entre todos",
+   "de tres en tres",
+   "entre los dos"
+  ],
+  "explanation": [
+   "Ideea principală: entre tres înseamnă în trei, trei persoane împreună (împărțind munca sau cheltuielile): Lo pagamos entre tres.",
+   "Dacă „în trei” înseamnă „noi trei împreună”, se folosește los tres: Fuimos los tres al cine. În doi — los dos, entre los dos.",
+   "Câte trei (în grupuri) — de tres en tres: Entrad de tres en tres."
+  ],
+  "examples": [
+   {
+    "es": "Pagamos la cena entre tres.",
+    "lv": "Am plătit cina în trei."
+   },
+   {
+    "es": "Fuimos los tres de vacaciones.",
+    "lv": "Am plecat toți trei în vacanță."
+   },
+   {
+    "es": "Lo hicimos entre todos.",
+    "lv": "Am făcut asta cu toții."
+   },
+   {
+    "es": "Subid de tres en tres.",
+    "lv": "Urcați câte trei."
+   },
+   {
+    "es": "Lo llevamos entre los dos.",
+    "lv": "Am dus asta în doi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "los tres",
+    "meaning": "noi trei",
+    "example": "Vivimos los tres juntos. – Locuim toți trei împreună."
+   },
+   {
+    "word": "entre todos",
+    "meaning": "cu toții",
+    "example": "Entre todos lo conseguimos. – Cu toții am reușit."
+   },
+   {
+    "word": "en grupo",
+    "meaning": "în grup",
+    "example": "Trabajamos en grupo. – Lucrăm în grup."
+   }
+  ],
+  "tip": [
+   "Când împarți munca sau banii — entre tres.",
+   "Noi trei — los tres."
+  ],
+  "important": [
+   "Nu spune en tres cu sensul „în trei”; en tres înseamnă „în trei bucăți”: Córtalo en tres.",
+   "Expresia los tres cere un verb la plural: Los tres fuimos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "entre tres",
+      "tres"
+     ],
+     "purple": [
+      "în trei"
+     ]
+    },
+    {
+     "blue": [
+      "entre los dos",
+      "los tres",
+      "tres"
+     ],
+     "purple": [
+      "în trei",
+      "noi trei împreună",
+      "În doi"
+     ]
+    },
+    {
+     "blue": [
+      "de tres en tres",
+      "tres"
+     ],
+     "purple": [
+      "Câte trei"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "entre tres",
+       "tres"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "în trei"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "los tres",
+       "tres"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "toți trei"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entre todos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cu toții"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de tres en tres",
+       "tres"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "câte trei"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entre los dos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "în doi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "los tres"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "noi trei"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "entre todos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "cu toții"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "en grupo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "în grup"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "entre tres",
+      "tres"
+     ]
+    },
+    {
+     "blue": [
+      "los tres",
+      "tres"
+     ],
+     "purple": [
+      "Noi trei"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tres"
+     ],
+     "purple": [
+      "în trei",
+      "trei bucăți"
+     ]
+    },
+    {
+     "blue": [
+      "los tres",
+      "Los tres",
+      "tres"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:613",
+  "level": "B1",
+  "de": "Drogerie",
+  "es": "la droguería",
+  "type": "FALSE",
+  "translation": "drogherie; magazin de produse de curățenie și igienă",
+  "forms": [
+   "droguería",
+   "droguerías",
+   "farmacia",
+   "perfumería",
+   "droga",
+   "drogas"
+  ],
+  "explanation": [
+   "Ideea principală: la droguería în Spania este o drogherie (produse de curățenie, săpunuri, vopsele, produse de igienă): Compro el detergente en la droguería.",
+   "Nu este farmacie — pentru aceasta se folosește la farmacia. Cosmetice și parfumuri — la perfumería.",
+   "La droga înseamnă drog, nu medicament; medicament — el medicamento, la medicina."
+  ],
+  "examples": [
+   {
+    "es": "En la droguería venden lejía y jabón.",
+    "lv": "La drogherie se vând înălbitor și săpun."
+   },
+   {
+    "es": "Para el jarabe tienes que ir a la farmacia.",
+    "lv": "Pentru sirop trebuie să mergi la farmacie."
+   },
+   {
+    "es": "Compré un perfume en la perfumería.",
+    "lv": "Am cumpărat un parfum dintr-o parfumerie."
+   },
+   {
+    "es": "Hay pocas droguerías en el centro.",
+    "lv": "În centru sunt puține drogherii."
+   },
+   {
+    "es": "Las drogas destruyen vidas.",
+    "lv": "Drogurile distrug vieți."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la farmacia",
+    "meaning": "farmacie",
+    "example": "La farmacia de guardia. – Farmacia de gardă."
+   },
+   {
+    "word": "la perfumería",
+    "meaning": "parfumerie; magazin de cosmetice",
+    "example": "Trabaja en una perfumería. – Lucrează la o parfumerie."
+   },
+   {
+    "word": "el medicamento",
+    "meaning": "medicament",
+    "example": "Toma el medicamento. – Ia medicamentul."
+   }
+  ],
+  "tip": [
+   "Medicamente — farmacia; produse de curățenie — droguería.",
+   "La droga înseamnă drog."
+  ],
+  "important": [
+   "Cuvântul droguería nu înseamnă farmacie.",
+   "Nu numi medicamentul droga; spune medicamento sau medicina."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la droguería",
+      "droguería"
+     ],
+     "purple": [
+      "drogherie"
+     ]
+    },
+    {
+     "blue": [
+      "la perfumería",
+      "la farmacia",
+      "perfumería"
+     ],
+     "purple": [
+      "farmacie",
+      "Cosmetice și parfumuri"
+     ]
+    },
+    {
+     "blue": [
+      "el medicamento",
+      "medicamento",
+      "droga"
+     ],
+     "purple": [
+      "drog",
+      "medicament"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "la droguería",
+       "droguería"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "drogherie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "farmacia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "farmacie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "perfumería"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "parfumerie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "droguerías"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "drogherii"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "drogas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Drogurile"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la farmacia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "farmacie"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la perfumería"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "parfumerie",
+       "magazin de cosmetice"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el medicamento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "medicament"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "droguería",
+      "farmacia"
+     ],
+     "purple": [
+      "Medicamente",
+      "produse de curățenie"
+     ]
+    },
+    {
+     "blue": [
+      "droga"
+     ],
+     "purple": [
+      "drog"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "droguería"
+     ],
+     "purple": [
+      "farmacie"
+     ]
+    },
+    {
+     "blue": [
+      "medicamento",
+      "droga"
+     ],
+     "purple": [
+      "medicamentul"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:615",
+  "level": "B1",
+  "de": "Druck",
+  "es": "la presión",
+  "type": "DE",
+  "translation": "presiune; apăsare",
+  "forms": [
+   "presión",
+   "presiones",
+   "tensión",
+   "impresión",
+   "imprenta",
+   "presionar"
+  ],
+  "explanation": [
+   "Ideea principală: la presión înseamnă presiune (fizică sau psihologică): la presión de los neumáticos, trabajar bajo presión.",
+   "Este de genul feminin; la plural las presiones. A exercita presiune — presionar, meter presión.",
+   "În Spania, în limba vorbită, tensiunea arterială se numește la tensión: Tengo la tensión alta. Tipărire — la impresión; tipografie — la imprenta."
+  ],
+  "examples": [
+   {
+    "es": "Comprueba la presión de las ruedas.",
+    "lv": "Verifică presiunea din anvelope."
+   },
+   {
+    "es": "Trabaja bajo mucha presión.",
+    "lv": "Lucrează sub mare presiune."
+   },
+   {
+    "es": "El médico me tomó la tensión.",
+    "lv": "Medicul mi-a măsurat tensiunea arterială."
+   },
+   {
+    "es": "No me presiones, todavía no lo sé.",
+    "lv": "Nu pune presiune pe mine, încă nu știu."
+   },
+   {
+    "es": "La impresión del libro es de mala calidad.",
+    "lv": "Tipărirea cărții este de proastă calitate."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la tensión",
+    "meaning": "tensiune arterială; tensiune",
+    "example": "Tienes la tensión baja. – Ai tensiunea arterială scăzută."
+   },
+   {
+    "word": "el estrés",
+    "meaning": "stres",
+    "example": "Tengo mucho estrés. – Sunt foarte stresat."
+   },
+   {
+    "word": "la imprenta",
+    "meaning": "tipografie",
+    "example": "Lo mandamos a la imprenta. – Îl trimitem la tipografie."
+   }
+  ],
+  "tip": [
+   "A lucra sub presiune — trabajar bajo presión.",
+   "Tensiune arterială — la tensión."
+  ],
+  "important": [
+   "La plural dispare accentul grafic: presiones.",
+   "Medicul măsoară la tensión; la presión arterial este un termen medical."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la presión",
+      "presión"
+     ],
+     "purple": [
+      "presiune"
+     ]
+    },
+    {
+     "blue": [
+      "presiones",
+      "presionar",
+      "presión"
+     ],
+     "purple": [
+      "presiune"
+     ]
+    },
+    {
+     "blue": [
+      "la imprenta",
+      "la tensión",
+      "impresión",
+      "imprenta",
+      "tensión"
+     ],
+     "purple": [
+      "tensiunea arterială",
+      "Tipărire",
+      "tipografie"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "la presión",
+       "presión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "presiunea"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "presión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "presiune"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tensión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tensiunea arterială"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "presiones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pune presiune"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "impresión"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tipărirea"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la tensión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tensiune arterială",
+       "tensiune"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el estrés"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stres"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la imprenta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tipografie"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "presión"
+     ],
+     "purple": [
+      "presiune"
+     ]
+    },
+    {
+     "blue": [
+      "la tensión",
+      "tensión"
+     ],
+     "purple": [
+      "Tensiune arterială"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "presiones"
+     ]
+    },
+    {
+     "blue": [
+      "la presión",
+      "la tensión",
+      "presión",
+      "tensión"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:626",
+  "level": "B1",
+  "de": "Durchfall",
+  "es": "la diarrea",
+  "type": "DE",
+  "translation": "diaree",
+  "forms": [
+   "diarrea",
+   "estreñimiento",
+   "vómitos",
+   "fracaso"
+  ],
+  "explanation": [
+   "Ideea principală: la diarrea înseamnă diaree: Tengo diarrea. După tener se folosește fără articol.",
+   "Este de genul feminin. Opusul — el estreñimiento (constipație); vărsături — los vómitos.",
+   "Eșec (de exemplu, al unui spectacol) — el fracaso: La obra fue un fracaso."
+  ],
+  "examples": [
+   {
+    "es": "Desde ayer tengo diarrea.",
+    "lv": "Am diaree de ieri."
+   },
+   {
+    "es": "Bebe mucha agua si tienes diarrea.",
+    "lv": "Bea multă apă dacă ai diaree."
+   },
+   {
+    "es": "El niño tiene fiebre y vómitos.",
+    "lv": "Copilul are febră și vărsături."
+   },
+   {
+    "es": "Este medicamento puede causar estreñimiento.",
+    "lv": "Acest medicament poate provoca constipație."
+   },
+   {
+    "es": "La película fue un fracaso total.",
+    "lv": "Filmul a fost un eșec total."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el estreñimiento",
+    "meaning": "constipație",
+    "example": "Sufre de estreñimiento. – Suferă de constipație."
+   },
+   {
+    "word": "el dolor de barriga",
+    "meaning": "durere de burtă",
+    "example": "Tengo dolor de barriga. – Mă doare burta."
+   },
+   {
+    "word": "el fracaso",
+    "meaning": "eșec",
+    "example": "Fue un fracaso. – A fost un eșec."
+   }
+  ],
+  "tip": [
+   "Am diaree — Tengo diarrea (fără articol).",
+   "Eșec — el fracaso."
+  ],
+  "important": [
+   "Cuvântul diarrea se scrie cu doi r.",
+   "La farmacie: ¿Tiene algo para la diarrea?"
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la diarrea",
+      "diarrea"
+     ],
+     "purple": [
+      "diaree"
+     ]
+    },
+    {
+     "blue": [
+      "el estreñimiento",
+      "estreñimiento",
+      "vómitos"
+     ],
+     "purple": [
+      "constipație",
+      "vărsături"
+     ]
+    },
+    {
+     "blue": [
+      "el fracaso",
+      "fracaso"
+     ],
+     "purple": [
+      "Eșec"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "diarrea"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "diaree"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "diarrea"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "diaree"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vómitos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vărsături"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estreñimiento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "constipație"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fracaso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "eșec"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el estreñimiento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "constipație"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el dolor de barriga"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "durere de burtă"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el fracaso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "eșec"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "diarrea"
+     ],
+     "purple": [
+      "diaree"
+     ]
+    },
+    {
+     "blue": [
+      "el fracaso",
+      "fracaso"
+     ],
+     "purple": [
+      "Eșec"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "diarrea"
+     ]
+    },
+    {
+     "blue": [
+      "la diarrea",
+      "diarrea"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:647",
+  "level": "B1",
+  "de": "eher",
+  "es": "más bien",
+  "type": "DE",
+  "translation": "mai degrabă; mai curând",
+  "forms": [
+   "más bien",
+   "prefiero",
+   "antes",
+   "cuanto antes",
+   "lo antes posible",
+   "preferiría"
+  ],
+  "explanation": [
+   "Ideea principală: más bien înseamnă mai degrabă (pentru a preciza o caracterizare): No es tímido, más bien reservado. Es más bien bajo.",
+   "Pentru „mai degrabă, de preferință” (când alegi) se folosește preferir: Prefiero quedarme en casa. Mai politicos — preferiría.",
+   "„Mai devreme, mai repede” — antes: cuanto antes, lo antes posible (cât mai curând posibil)."
+  ],
+  "examples": [
+   {
+    "es": "Es más bien bajo, como su padre.",
+    "lv": "Este mai degrabă scund, ca tatăl lui."
+   },
+   {
+    "es": "No estoy enfadado, más bien cansado.",
+    "lv": "Nu sunt supărat, ci mai degrabă obosit."
+   },
+   {
+    "es": "Prefiero ir andando.",
+    "lv": "Prefer să merg pe jos."
+   },
+   {
+    "es": "Preferiría no hablar de eso.",
+    "lv": "Aș prefera să nu vorbesc despre asta."
+   },
+   {
+    "es": "Llámame lo antes posible.",
+    "lv": "Sună-mă cât mai curând posibil."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "preferir",
+    "meaning": "a prefera",
+    "example": "Prefiero el té. – Prefer ceaiul."
+   },
+   {
+    "word": "antes",
+    "meaning": "mai devreme",
+    "example": "Llegó antes que yo. – A sosit mai devreme decât mine."
+   },
+   {
+    "word": "bastante",
+    "meaning": "destul de",
+    "example": "Es bastante caro. – Este destul de scump."
+   }
+  ],
+  "tip": [
+   "Pentru precizare — más bien; pentru alegere — prefiero.",
+   "Cât mai curând posibil — cuanto antes."
+  ],
+  "important": [
+   "Expresia más bien se scrie în două cuvinte; nu o confunda cu mejor (mai bine).",
+   "La conjugarea verbului preferir, e se schimbă în ie și în i: prefiero, prefirió."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "más bien"
+     ],
+     "purple": [
+      "mai degrabă"
+     ]
+    },
+    {
+     "blue": [
+      "preferiría",
+      "Prefiero",
+      "preferir"
+     ],
+     "purple": [
+      "mai degrabă",
+      "de preferință"
+     ]
+    },
+    {
+     "blue": [
+      "lo antes posible",
+      "antes posible",
+      "cuanto antes",
+      "antes"
+     ],
+     "purple": [
+      "Mai devreme",
+      "mai repede",
+      "cât mai curând posibil"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "más bien"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mai degrabă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "más bien"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mai degrabă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Prefiero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Prefer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Preferiría"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Aș prefera"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lo antes posible",
+       "antes posible",
+       "antes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cât mai curând posibil"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "preferir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a prefera"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "antes"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mai devreme"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "bastante"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "destul de"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "prefiero",
+      "más bien"
+     ]
+    },
+    {
+     "blue": [
+      "cuanto antes",
+      "antes"
+     ],
+     "purple": [
+      "Cât mai curând posibil"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "más bien"
+     ],
+     "purple": [
+      "mai bine"
+     ]
+    },
+    {
+     "blue": [
+      "prefiero",
+      "preferir"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:658",
+  "level": "B1",
+  "de": "eilen",
+  "es": "apresurarse",
+  "type": "REFL",
+  "translation": "a se grăbi",
+  "forms": [
+   "apresurarse",
+   "se apresuró",
+   "apresúrate",
+   "darse prisa",
+   "date prisa",
+   "prisa"
+  ],
+  "explanation": [
+   "Ideea principală: apresurarse înseamnă a se grăbi (registru mai formal): Se apresuró a salir. Pentru acțiunea următoare se folosește prepoziția a + infinitiv.",
+   "Este un verb regulat. Fără pronumele se, apresurar înseamnă a grăbi ceva. În limbajul de zi cu zi se folosește darse prisa: ¡Date prisa!",
+   "A fi grăbit — tener prisa: Tengo prisa. Urgent — urgente: Es urgente."
+  ],
+  "examples": [
+   {
+    "es": "Se apresuró a pedir perdón.",
+    "lv": "S-a grăbit să-și ceară iertare."
+   },
+   {
+    "es": "¡Date prisa, que perdemos el tren!",
+    "lv": "Grăbește-te, că pierdem trenul!"
+   },
+   {
+    "es": "Lo siento, tengo mucha prisa.",
+    "lv": "Îmi pare rău, mă grăbesc foarte tare."
+   },
+   {
+    "es": "No corras tanto, hay tiempo.",
+    "lv": "Nu te grăbi atât, avem timp."
+   },
+   {
+    "es": "Es urgente, llama ahora mismo.",
+    "lv": "Este urgent, sună chiar acum."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "darse prisa",
+    "meaning": "a se grăbi",
+    "example": "Nos dimos prisa. – Ne-am grăbit."
+   },
+   {
+    "word": "tener prisa",
+    "meaning": "a fi grăbit",
+    "example": "¿Tienes prisa? – Te grăbești?"
+   },
+   {
+    "word": "urgente",
+    "meaning": "urgent",
+    "example": "Un mensaje urgente. – Un mesaj urgent."
+   }
+  ],
+  "tip": [
+   "În limbajul de zi cu zi — ¡Date prisa!; în registrul formal — apresurarse.",
+   "Mă grăbesc — Tengo prisa."
+  ],
+  "important": [
+   "Acțiunea se introduce prin prepoziția a: se apresuró a responder.",
+   "La imperativ apare accentul grafic: apresúrate."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Se apresuró",
+      "apresurarse"
+     ],
+     "purple": [
+      "a se grăbi"
+     ]
+    },
+    {
+     "blue": [
+      "darse prisa",
+      "Date prisa",
+      "prisa"
+     ],
+     "purple": [
+      "a grăbi"
+     ]
+    },
+    {
+     "blue": [
+      "tener prisa",
+      "urgente",
+      "prisa"
+     ],
+     "purple": [
+      "A fi grăbit",
+      "Urgent"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Se apresuró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "S-a grăbit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Date prisa",
+       "prisa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Grăbește-te"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "prisa",
+       "tengo mucha prisa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mă grăbesc"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "No corras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nu te grăbi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "urgente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "urgent"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "darse prisa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a se grăbi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tener prisa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a fi grăbit"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "urgente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "urgent"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "apresurarse",
+      "Date prisa",
+      "prisa"
+     ]
+    },
+    {
+     "blue": [
+      "prisa"
+     ],
+     "purple": [
+      "Mă grăbesc"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "se apresuró"
+     ]
+    },
+    {
+     "blue": [
+      "apresúrate"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:663",
+  "level": "B1",
+  "de": "sich einbilden",
+  "es": "imaginarse",
+  "type": "REFL",
+  "translation": "a-și închipui; a-și imagina; a presupune",
+  "forms": [
+   "imaginarse",
+   "me imaginaba",
+   "me imagino",
+   "imagínate",
+   "imaginaciones",
+   "creerse",
+   "se cree"
+  ],
+  "explanation": [
+   "Ideea principală: imaginarse înseamnă a-și imagina, a presupune: Me imaginaba que no vendrías. Me imagino que sí (Cred că da).",
+   "Este un verb regulat; cu pronumele se, verbul exprimă o presupunere personală. După me imagino que urmează indicativul.",
+   "A avea o părere exagerat de bună despre sine — creerse: Se cree muy listo. Sunt doar închipuirile tale — Son imaginaciones tuyas."
+  ],
+  "examples": [
+   {
+    "es": "Me imaginaba que estarías cansado.",
+    "lv": "Îmi imaginam că vei fi obosit."
+   },
+   {
+    "es": "¡Imagínate qué sorpresa!",
+    "lv": "Imaginează-ți ce surpriză!"
+   },
+   {
+    "es": "¿Vendrá? — Me imagino que sí.",
+    "lv": "Va veni? — Cred că da."
+   },
+   {
+    "es": "No hay nadie, son imaginaciones tuyas.",
+    "lv": "Nu este nimeni acolo, sunt doar închipuirile tale."
+   },
+   {
+    "es": "Se cree el mejor del mundo.",
+    "lv": "Se crede cel mai bun din lume."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "imaginar",
+    "meaning": "a imagina; a concepe",
+    "example": "Imagina un mundo mejor. – Imaginează-ți o lume mai bună."
+   },
+   {
+    "word": "creerse",
+    "meaning": "a se crede",
+    "example": "Se cree guapo. – Se crede chipeș."
+   },
+   {
+    "word": "suponer",
+    "meaning": "a presupune",
+    "example": "Supongo que sí. – Presupun că da."
+   }
+  ],
+  "tip": [
+   "Cred că da — Me imagino que sí / Supongo que sí.",
+   "Sunt doar închipuirile tale — Son imaginaciones tuyas."
+  ],
+  "important": [
+   "După me imagino que urmează indicativul: Me imagino que está bien.",
+   "Cu negația no urmează subjuntivo: No me imagino que sea verdad."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Me imaginaba",
+      "Me imagino",
+      "imaginarse"
+     ],
+     "purple": [
+      "a-și imagina",
+      "a presupune",
+      "Cred"
+     ]
+    },
+    {
+     "blue": [
+      "me imagino"
+     ]
+    },
+    {
+     "blue": [
+      "imaginaciones",
+      "Se cree",
+      "creerse"
+     ],
+     "purple": [
+      "închipuirile tale"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Me imaginaba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Îmi imaginam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Imagínate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Imaginează-ți"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Me imagino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Cred"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "imaginaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "închipuirile"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se cree"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Se crede"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "imaginar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a imagina",
+       "a concepe"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "creerse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a se crede"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "suponer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a presupune"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Me imagino"
+     ],
+     "purple": [
+      "Cred"
+     ]
+    },
+    {
+     "blue": [
+      "imaginaciones"
+     ],
+     "purple": [
+      "închipuirile tale"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "me imagino",
+      "Me imagino"
+     ]
+    },
+    {
+     "blue": [
+      "me imagino"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:664",
+  "level": "B1",
+  "de": "einbrechen",
+  "es": "entrar por la fuerza",
+  "type": "DE",
+  "translation": "a intra prin efracție; a pătrunde cu forța",
+  "forms": [
+   "entrar por la fuerza",
+   "entraron a robar",
+   "forzar",
+   "forzaron",
+   "hundirse",
+   "caer la noche",
+   "cae la noche"
+  ],
+  "explanation": [
+   "Ideea principală: entrar por la fuerza înseamnă a intra prin efracție (cu forța): Entraron por la fuerza en la oficina.",
+   "În limbajul de zi cu zi, despre hoți se spune entrar a robar: Nos entraron a robar en casa. A forța ușa — forzar la puerta.",
+   "Alte sensuri: a se surpa (gheața, acoperișul) — hundirse; a se lăsa noaptea — caer la noche."
+  ],
+  "examples": [
+   {
+    "es": "Los ladrones entraron por la fuerza por la ventana.",
+    "lv": "Hoții au intrat prin efracție pe fereastră."
+   },
+   {
+    "es": "Anoche entraron a robar en el bar.",
+    "lv": "Aseară au intrat în bar ca să fure."
+   },
+   {
+    "es": "Forzaron la puerta del garaje.",
+    "lv": "Au forțat ușa garajului."
+   },
+   {
+    "es": "El hielo se hundió bajo sus pies.",
+    "lv": "Gheața a cedat sub picioarele lui."
+   },
+   {
+    "es": "En invierno cae la noche muy pronto.",
+    "lv": "Iarna se lasă noaptea foarte devreme."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "forzar",
+    "meaning": "a forța",
+    "example": "Forzaron la cerradura. – Au forțat încuietoarea."
+   },
+   {
+    "word": "el robo",
+    "meaning": "furt",
+    "example": "Un robo con fuerza. – Un furt prin efracție."
+   },
+   {
+    "word": "hundirse",
+    "meaning": "a se scufunda; a se surpa",
+    "example": "El techo se hundió. – Acoperișul s-a prăbușit."
+   }
+  ],
+  "tip": [
+   "În limbajul de zi cu zi: Nos han entrado a robar — Au intrat la noi ca să fure.",
+   "A forța ușa — forzar la puerta."
+  ],
+  "important": [
+   "La conjugarea verbului forzar, o se schimbă în ue: fuerzan, que fuerce.",
+   "Se lasă noaptea — cae la noche (caer)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "entrar por la fuerza"
+     ],
+     "purple": [
+      "a intra prin efracție"
+     ]
+    },
+    {
+     "blue": [
+      "entraron a robar",
+      "forzar"
+     ],
+     "purple": [
+      "A forța ușa"
+     ]
+    },
+    {
+     "blue": [
+      "caer la noche",
+      "hundirse"
+     ],
+     "purple": [
+      "a se surpa",
+      "a se lăsa noaptea"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "entraron por la fuerza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "au intrat prin efracție"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entraron a robar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "au intrat în bar ca să fure"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Forzaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Au forțat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se hundió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "a cedat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cae la noche"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "se lasă noaptea"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "forzar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a forța"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el robo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "furt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hundirse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a se scufunda",
+       "a se surpa"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "Au intrat la noi ca să fure"
+     ],
+     "blue": [
+      "han entrado a robar"
+     ]
+    },
+    {
+     "blue": [
+      "forzar"
+     ],
+     "purple": [
+      "A forța ușa"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "forzar"
+     ]
+    },
+    {
+     "blue": [
+      "cae la noche"
+     ],
+     "purple": [
+      "Se lasă noaptea"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:665",
+  "level": "B1",
+  "de": "eindeutig",
+  "es": "inequívoco",
+  "type": "DE",
+  "translation": "clar; fără echivoc",
+  "forms": [
+   "inequívoco",
+   "inequívoca",
+   "inequívocos",
+   "claro",
+   "evidente",
+   "sin duda",
+   "claramente"
+  ],
+  "explanation": [
+   "Ideea principală: inequívoco înseamnă fără echivoc, clar (termen formal): una señal inequívoca.",
+   "Forme: inequívoco, inequívoca, inequívocos, inequívocas. Opusul — ambiguo (ambiguu).",
+   "În limbajul de zi cu zi: claro, evidente; adverbe — claramente, sin duda: Es, sin duda, el mejor."
+  ],
+  "examples": [
+   {
+    "es": "Es una señal inequívoca de que algo va mal.",
+    "lv": "Este un semn fără echivoc că ceva nu este în regulă."
+   },
+   {
+    "es": "Los resultados son inequívocos.",
+    "lv": "Rezultatele sunt fără echivoc."
+   },
+   {
+    "es": "Está claro que no quiere venir.",
+    "lv": "Este clar că nu vrea să vină."
+   },
+   {
+    "es": "Es, sin duda, el mejor restaurante de la ciudad.",
+    "lv": "Este, fără îndoială, cel mai bun restaurant din oraș."
+   },
+   {
+    "es": "Lo dijo claramente.",
+    "lv": "A spus-o clar."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "claro",
+    "meaning": "clar",
+    "example": "¿Está claro? – Este clar?"
+   },
+   {
+    "word": "evidente",
+    "meaning": "evident",
+    "example": "Es evidente. – Este evident."
+   },
+   {
+    "word": "ambiguo",
+    "meaning": "ambiguu",
+    "example": "Una respuesta ambigua. – Un răspuns ambiguu."
+   }
+  ],
+  "tip": [
+   "În limbajul de zi cu zi — claro, evidente; în registrul formal — inequívoco.",
+   "Fără îndoială — sin duda."
+  ],
+  "important": [
+   "Cuvântul inequívoco se scrie cu qu și cu accent grafic pe í.",
+   "Adjectivul își schimbă forma: una prueba inequívoca."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "inequívoca",
+      "inequívoco"
+     ],
+     "purple": [
+      "fără echivoc",
+      "clar"
+     ]
+    },
+    {
+     "blue": [
+      "inequívocos",
+      "inequívoca",
+      "inequívoco",
+      "ambiguo"
+     ],
+     "purple": [
+      "ambiguu"
+     ]
+    },
+    {
+     "blue": [
+      "claramente",
+      "sin duda",
+      "evidente",
+      "claro"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "inequívoca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fără echivoc"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "inequívocos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fără echivoc"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "claro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "clar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sin duda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fără îndoială"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "claramente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "clar"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "claro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "clar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "evidente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "evident"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ambiguo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ambiguu"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "inequívoco",
+      "evidente",
+      "claro"
+     ]
+    },
+    {
+     "blue": [
+      "sin duda"
+     ],
+     "purple": [
+      "Fără îndoială"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "inequívoco"
+     ]
+    },
+    {
+     "blue": [
+      "inequívoca"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:667",
+  "level": "B1",
+  "de": "einerlei",
+  "es": "lo mismo da",
+  "type": "DE",
+  "translation": "indiferent; totuna",
+  "forms": [
+   "lo mismo da",
+   "da lo mismo",
+   "me da lo mismo",
+   "da igual",
+   "me da igual",
+   "lo mismo"
+  ],
+  "explanation": [
+   "Ideea principală: lo mismo da înseamnă „totuna”, „nu contează”: ¿Rojo o azul? — Lo mismo da. Se spune mai des da lo mismo sau da igual.",
+   "Pentru o anumită persoană: Me da lo mismo, Me da igual (Mi-e totuna). Dacă urmează o propoziție, se folosește que + subjuntivo: Me da igual que llueva.",
+   "În Spania, în limba vorbită, lo mismo înseamnă și „poate”: Lo mismo vengo mañana."
+  ],
+  "examples": [
+   {
+    "es": "¿Vamos en tren o en coche? — Lo mismo da.",
+    "lv": "Mergem cu trenul sau cu mașina? — Totuna."
+   },
+   {
+    "es": "Me da lo mismo lo que piensen.",
+    "lv": "Mi-e totuna ce cred ei."
+   },
+   {
+    "es": "Me da igual que llueva, voy a salir.",
+    "lv": "Nu-mi pasă dacă plouă, voi ieși."
+   },
+   {
+    "es": "Da igual, no te preocupes.",
+    "lv": "Nu contează, nu-ți face griji."
+   },
+   {
+    "es": "Lo mismo llego un poco tarde.",
+    "lv": "Poate voi întârzia puțin."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "da igual",
+    "meaning": "totuna",
+    "example": "Da igual el precio. – Prețul nu contează."
+   },
+   {
+    "word": "no importa",
+    "meaning": "nu contează",
+    "example": "No importa. – Nu contează."
+   },
+   {
+    "word": "me es indiferente",
+    "meaning": "îmi este indiferent",
+    "example": "Me es indiferente. – Mi-e totuna."
+   }
+  ],
+  "tip": [
+   "Mi-e totuna — Me da igual / Me da lo mismo.",
+   "Nu contează! — ¡Da igual! / ¡No importa!"
+  ],
+  "important": [
+   "După me da igual que urmează subjuntivo: que llueva.",
+   "Expresia lo mismo în limba vorbită poate însemna „poate”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "lo mismo da",
+      "Lo mismo da",
+      "da lo mismo",
+      "da igual",
+      "lo mismo",
+      "Lo mismo",
+      "mismo da",
+      "mismo"
+     ],
+     "purple": [
+      "totuna",
+      "nu contează"
+     ]
+    },
+    {
+     "blue": [
+      "Me da lo mismo",
+      "Me da igual",
+      "da lo mismo",
+      "da igual",
+      "lo mismo",
+      "mismo"
+     ],
+     "purple": [
+      "Mi-e totuna"
+     ]
+    },
+    {
+     "blue": [
+      "lo mismo",
+      "Lo mismo",
+      "mismo"
+     ],
+     "purple": [
+      "poate"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Lo mismo da",
+       "Lo mismo",
+       "mismo da",
+       "mismo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Totuna"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Me da lo mismo",
+       "da lo mismo",
+       "lo mismo",
+       "mismo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Mi-e totuna"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Me da igual",
+       "da igual"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nu-mi pasă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Da igual"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nu contează"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Lo mismo",
+       "mismo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Poate"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "da igual"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "totuna"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "no importa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nu contează"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "me es indiferente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "îmi este indiferent"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Me da lo mismo",
+      "Me da igual",
+      "da lo mismo",
+      "da igual",
+      "lo mismo",
+      "mismo"
+     ],
+     "purple": [
+      "Mi-e totuna"
+     ]
+    },
+    {
+     "blue": [
+      "No importa",
+      "Da igual"
+     ],
+     "purple": [
+      "Nu contează"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "me da igual",
+      "da igual"
+     ]
+    },
+    {
+     "blue": [
+      "lo mismo",
+      "mismo"
+     ],
+     "purple": [
+      "poate"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:668",
+  "level": "B1",
+  "de": "einerseits",
+  "es": "por un lado",
+  "type": "PORPARA",
+  "translation": "pe de o parte",
+  "forms": [
+   "por un lado",
+   "por otro",
+   "por otro lado",
+   "por una parte",
+   "por otra"
+  ],
+  "explanation": [
+   "Ideea principală: por un lado … por otro (lado) înseamnă „pe de o parte … pe de altă parte”: Por un lado es barato; por otro, está lejos.",
+   "Același sens îl are por una parte … por otra (parte).",
+   "Folosită singură, expresia por otro lado poate însemna și „în plus”, „pe de altă parte”: Por otro lado, hay que pensar en el precio."
+  ],
+  "examples": [
+   {
+    "es": "Por un lado quiero irme, por otro me da pena.",
+    "lv": "Pe de o parte vreau să plec, pe de altă parte îmi pare rău."
+   },
+   {
+    "es": "Por un lado, el piso es grande; por otro, es muy caro.",
+    "lv": "Pe de o parte, apartamentul este mare; pe de altă parte, este foarte scump."
+   },
+   {
+    "es": "Por una parte tiene razón, por otra no.",
+    "lv": "Pe de o parte are dreptate, pe de altă parte nu."
+   },
+   {
+    "es": "Por otro lado, no tenemos tiempo.",
+    "lv": "În plus, nu avem timp."
+   },
+   {
+    "es": "Lo veo desde otro lado.",
+    "lv": "Văd asta din altă perspectivă."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "por una parte",
+    "meaning": "pe de o parte",
+    "example": "Por una parte me gusta. – Pe de o parte îmi place."
+   },
+   {
+    "word": "sin embargo",
+    "meaning": "totuși",
+    "example": "Sin embargo, no vino. – Totuși, nu a venit."
+   },
+   {
+    "word": "además",
+    "meaning": "în plus",
+    "example": "Además, es tarde. – În plus, este târziu."
+   }
+  ],
+  "tip": [
+   "Por un lado … por otro.",
+   "Por una parte … por otra."
+  ],
+  "important": [
+   "Cu prepoziția por, nu de: por un lado, nu de un lado.",
+   "Perechile trebuie să corespundă: cuvântul lado cu lado, iar parte cu parte."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "por un lado",
+      "Por un lado",
+      "por otro"
+     ],
+     "purple": [
+      "pe de o parte",
+      "pe de altă parte"
+     ]
+    },
+    {
+     "blue": [
+      "por una parte",
+      "por otra"
+     ]
+    },
+    {
+     "blue": [
+      "por otro lado",
+      "Por otro lado",
+      "por otro",
+      "Por otro"
+     ],
+     "purple": [
+      "în plus",
+      "pe de altă parte"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Por un lado",
+       "por otro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pe de o parte",
+       "pe de altă parte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Por un lado",
+       "por otro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pe de o parte",
+       "pe de altă parte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Por una parte",
+       "por otra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pe de o parte",
+       "pe de altă parte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Por otro lado",
+       "Por otro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "În plus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "otro lado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "din altă perspectivă"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "por una parte"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pe de o parte"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sin embargo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "totuși"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "además"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "în plus"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Por un lado",
+      "por otro"
+     ]
+    },
+    {
+     "blue": [
+      "Por una parte",
+      "por otra"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "por un lado"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "b1:669",
+  "level": "B1",
+  "de": "Einfahrt",
+  "es": "el acceso de vehículos",
+  "type": "DE",
+  "translation": "acces auto; intrare pentru mașini",
+  "forms": [
+   "acceso de vehículos",
+   "acceso",
+   "vado permanente",
+   "vado",
+   "entrada"
+  ],
+  "explanation": [
+   "Ideea principală: el acceso de vehículos înseamnă acces auto (intrare pentru mașini): No aparques en el acceso de vehículos.",
+   "În Spania, la intrările auto există indicatorul vado permanente — parcarea în dreptul lui este interzisă 24 de ore din 24.",
+   "Intrare pentru pietoni — la entrada; sosire (în gară) — la llegada: El tren está efectuando su llegada."
+  ],
+  "examples": [
+   {
+    "es": "Prohibido aparcar en el acceso de vehículos.",
+    "lv": "Este interzisă parcarea în dreptul accesului auto."
+   },
+   {
+    "es": "Hay un vado permanente delante del garaje.",
+    "lv": "În fața garajului se află un indicator de acces auto cu interdicție permanentă de parcare."
+   },
+   {
+    "es": "El acceso al aparcamiento está en la calle de atrás.",
+    "lv": "Intrarea în parcare este pe strada din spate."
+   },
+   {
+    "es": "La entrada principal está cerrada.",
+    "lv": "Intrarea principală este închisă."
+   },
+   {
+    "es": "Me han bloqueado el vado.",
+    "lv": "Mi-au blocat accesul auto."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la entrada",
+    "meaning": "intrare",
+    "example": "La entrada es por aquí. – Intrarea este pe aici."
+   },
+   {
+    "word": "la salida",
+    "meaning": "ieșire",
+    "example": "La salida de la autopista. – Ieșirea de pe autostradă."
+   },
+   {
+    "word": "el vado",
+    "meaning": "acces auto (cu interdicție de parcare)",
+    "example": "Respeta el vado. – Nu bloca accesul auto."
+   }
+  ],
+  "tip": [
+   "Indicatorul din Spania — vado permanente.",
+   "Intrare — la entrada."
+  ],
+  "important": [
+   "Cuvântul acceso se scrie cu doi c: ac-ce-so.",
+   "Mașina parcată în dreptul unui vado poate fi ridicată — parcarea este interzisă."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el acceso de vehículos",
+      "acceso de vehículos",
+      "acceso"
+     ],
+     "purple": [
+      "acces auto",
+      "intrare pentru mașini"
+     ]
+    },
+    {
+     "blue": [
+      "vado permanente",
+      "vado"
+     ],
+     "purple": [
+      "parcarea"
+     ]
+    },
+    {
+     "blue": [
+      "la entrada",
+      "entrada"
+     ],
+     "purple": [
+      "Intrare pentru pietoni",
+      "sosire"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "el acceso de vehículos",
+       "acceso de vehículos",
+       "acceso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "accesului auto"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vado permanente",
+       "vado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "indicator de acces auto cu interdicție permanentă de parcare"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acceso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Intrarea"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entrada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Intrarea"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "accesul auto"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la entrada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "intrare"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la salida"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ieșire"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el vado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "acces auto"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "vado permanente",
+      "vado"
+     ]
+    },
+    {
+     "blue": [
+      "la entrada",
+      "entrada"
+     ],
+     "purple": [
+      "Intrare"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "acceso"
+     ]
+    },
+    {
+     "blue": [
+      "vado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:670",
+  "level": "B1",
+  "de": "einfallen",
+  "es": "ocurrirse",
+  "type": "FORM",
+  "translation": "a-i veni în minte",
+  "forms": [
+   "ocurrirse",
+   "se me ocurre",
+   "se me ocurrió",
+   "se te ocurre",
+   "se nos ocurrió",
+   "ocurrir",
+   "ocurrencia"
+  ],
+  "explanation": [
+   "Ideea principală: ocurrírsele a alguien înseamnă a-i veni în minte. Ideea este subiectul propoziției, iar persoana este exprimată printr-un pronume: Se me ocurre una idea (Îmi vine în minte o idee).",
+   "Structura: se + me/te/le/nos/os/les + ocurrir: Se me ocurrió llamarte. La plural — se me ocurren varias ideas.",
+   "Fără pronumele se, ocurrir înseamnă a se întâmpla: ¿Qué ocurrió? O idee ingenioasă — la ocurrencia."
+  ],
+  "examples": [
+   {
+    "es": "Se me ocurre una idea.",
+    "lv": "Îmi vine în minte o idee."
+   },
+   {
+    "es": "¿Se te ocurre algo para su cumpleaños?",
+    "lv": "Îți vine în minte ceva pentru ziua lui de naștere?"
+   },
+   {
+    "es": "No se me ocurrió llamarte.",
+    "lv": "Nu mi-a trecut prin minte să te sun."
+   },
+   {
+    "es": "Se nos ocurrió ir a la playa.",
+    "lv": "Ne-a venit ideea să mergem la plajă."
+   },
+   {
+    "es": "¿Qué ocurrió anoche?",
+    "lv": "Ce s-a întâmplat aseară?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ocurrir",
+    "meaning": "a se întâmpla",
+    "example": "Ocurrió un accidente. – A avut loc un accident."
+   },
+   {
+    "word": "pensar en",
+    "meaning": "a se gândi la",
+    "example": "No pensé en eso. – Nu m-am gândit la asta."
+   },
+   {
+    "word": "la ocurrencia",
+    "meaning": "idee ingenioasă",
+    "example": "¡Qué ocurrencia! – Ce idee!"
+   }
+  ],
+  "tip": [
+   "La fel ca gustar: se me ocurre, se te ocurre.",
+   "Nu mi-a venit în minte — No se me ocurrió."
+  ],
+  "important": [
+   "Nu spune me ocurrí; corect: se me ocurrió.",
+   "Verbul se acordă cu ideea: se me ocurren ideas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Se me ocurre"
+     ],
+     "purple": [
+      "a-i veni în minte",
+      "Îmi vine în minte"
+     ]
+    },
+    {
+     "blue": [
+      "Se me ocurrió",
+      "ocurrir"
+     ]
+    },
+    {
+     "blue": [
+      "la ocurrencia",
+      "ocurrencia",
+      "ocurrir"
+     ],
+     "purple": [
+      "a se întâmpla",
+      "idee ingenioasă"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Se me ocurre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Îmi vine în minte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se te ocurre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Îți vine în minte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "No se me ocurrió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nu mi-a trecut prin minte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se nos ocurrió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ne-a venit ideea"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ocurrió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "s-a întâmplat"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ocurrir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a se întâmpla"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pensar en"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a se gândi la"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la ocurrencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "idee ingenioasă"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "se te ocurre",
+      "se me ocurre"
+     ]
+    },
+    {
+     "blue": [
+      "se me ocurrió"
+     ],
+     "purple": [
+      "Nu mi-a venit în minte"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "se me ocurrió"
+     ]
+    },
+    {
+     "blue": [
+      "se me ocurren"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:671",
+  "level": "B1",
+  "de": "einfarbig",
+  "es": "monocromo",
+  "type": "DE",
+  "translation": "monocrom; de o singură culoare",
+  "forms": [
+   "monocromo",
+   "monocroma",
+   "de un solo color",
+   "liso",
+   "lisa",
+   "de colores"
+  ],
+  "explanation": [
+   "Ideea principală: monocromo înseamnă monocrom (în tehnică, în artă): una impresora monocroma, una foto monocroma.",
+   "Forme: monocromo, monocroma, monocromos, monocromas. Mai simplu — de un solo color.",
+   "Material textil fără imprimeu — liso: una camisa lisa. Multicolor — de colores."
+  ],
+  "examples": [
+   {
+    "es": "Es una impresora monocroma, solo imprime en negro.",
+    "lv": "Este o imprimantă monocromă, imprimă doar cu negru."
+   },
+   {
+    "es": "Prefiero una camiseta de un solo color.",
+    "lv": "Prefer un tricou de o singură culoare."
+   },
+   {
+    "es": "Busco una corbata lisa.",
+    "lv": "Caut o cravată fără imprimeu."
+   },
+   {
+    "es": "Lleva un vestido de colores.",
+    "lv": "Poartă o rochie multicoloră."
+   },
+   {
+    "es": "La exposición tiene fotos monocromas.",
+    "lv": "Expoziția cuprinde fotografii monocrome."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "liso",
+    "meaning": "de o singură culoare; neted",
+    "example": "Pelo liso. – Păr drept."
+   },
+   {
+    "word": "de rayas",
+    "meaning": "în dungi",
+    "example": "Una camisa de rayas. – O cămașă în dungi."
+   },
+   {
+    "word": "en blanco y negro",
+    "meaning": "alb-negru",
+    "example": "Una película en blanco y negro. – Un film alb-negru."
+   }
+  ],
+  "tip": [
+   "Îmbrăcăminte fără imprimeu — liso.",
+   "Alb-negru — en blanco y negro."
+  ],
+  "important": [
+   "Adjectivul monocromo își schimbă forma în funcție de gen: una foto monocroma.",
+   "Cuvântul liso înseamnă și neted sau drept (părul)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "monocroma",
+      "monocromo"
+     ],
+     "purple": [
+      "monocrom"
+     ]
+    },
+    {
+     "blue": [
+      "de un solo color",
+      "monocroma",
+      "monocromo"
+     ]
+    },
+    {
+     "blue": [
+      "de colores",
+      "lisa",
+      "liso"
+     ],
+     "purple": [
+      "fără imprimeu",
+      "Multicolor"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "monocroma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "monocromă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de un solo color"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "de o singură culoare"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lisa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fără imprimeu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de colores"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "multicoloră"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "monocromas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "monocrome"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "liso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "de o singură culoare",
+       "neted"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "de rayas"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "în dungi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "en blanco y negro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "alb-negru"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "liso"
+     ],
+     "purple": [
+      "fără imprimeu"
+     ]
+    },
+    {
+     "blue": [
+      "en blanco y negro"
+     ],
+     "purple": [
+      "Alb-negru"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "monocroma"
+     ]
+    },
+    {
+     "purple": [
+      "neted",
+      "drept"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:672",
+  "level": "B1",
+  "de": "Einfluss",
+  "es": "la influencia",
+  "type": "DE",
+  "translation": "influență",
+  "forms": [
+   "influencia",
+   "influencias",
+   "influir en",
+   "influye",
+   "influyente",
+   "bajo la influencia de"
+  ],
+  "explanation": [
+   "Ideea principală: la influencia înseamnă influență. Asupra cui sau a ce — prepoziția en sau sobre: la influencia de la tele en los niños.",
+   "A influența — influir en (se conjugă ca construir: influyo, influye, influyó). Influent — influyente.",
+   "Sub influența alcoolului — bajo la influencia del alcohol."
+  ],
+  "examples": [
+   {
+    "es": "Sus padres tienen mucha influencia sobre él.",
+    "lv": "Părinții lui au o mare influență asupra lui."
+   },
+   {
+    "es": "El clima influye en nuestro estado de ánimo.",
+    "lv": "Vremea ne influențează starea de spirit."
+   },
+   {
+    "es": "Es una persona muy influyente.",
+    "lv": "Este o persoană foarte influentă."
+   },
+   {
+    "es": "Conducía bajo la influencia del alcohol.",
+    "lv": "Conducea sub influența alcoolului."
+   },
+   {
+    "es": "Tiene influencias en el ayuntamiento.",
+    "lv": "Are relații la primărie."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "influir en",
+    "meaning": "a influența",
+    "example": "Influye en todo. – Influențează totul."
+   },
+   {
+    "word": "afectar",
+    "meaning": "a afecta; a influența",
+    "example": "Me afecta mucho. – Mă afectează mult."
+   },
+   {
+    "word": "el efecto",
+    "meaning": "efect",
+    "example": "No hace efecto. – Nu are efect."
+   }
+  ],
+  "tip": [
+   "A influența — influir en.",
+   "Influent — influyente."
+  ],
+  "important": [
+   "Verbul influir se conjugă cu litera y: influye, influyó.",
+   "La plural, las influencias înseamnă și relații."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la influencia",
+      "influencia"
+     ],
+     "purple": [
+      "influență"
+     ]
+    },
+    {
+     "blue": [
+      "influir en",
+      "influyente",
+      "influye"
+     ],
+     "purple": [
+      "A influența",
+      "Influent"
+     ]
+    },
+    {
+     "blue": [
+      "la influencia",
+      "influencia"
+     ],
+     "purple": [
+      "Sub influența alcoolului"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "influencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "influență"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "influye"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "influențează"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "influyente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "influentă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la influencia",
+       "influencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sub influența alcoolului"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "influencias"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "relații"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "influir en"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a influența"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "afectar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a afecta",
+       "a influența"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el efecto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "efect"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "influir en"
+     ],
+     "purple": [
+      "A influența"
+     ]
+    },
+    {
+     "blue": [
+      "influyente"
+     ],
+     "purple": [
+      "Influent"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "influye"
+     ]
+    },
+    {
+     "blue": [
+      "influencias"
+     ],
+     "purple": [
+      "relații"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:673",
+  "level": "B1",
+  "de": "einfügen",
+  "es": "insertar",
+  "type": "DE",
+  "translation": "a insera; a introduce",
+  "forms": [
+   "insertar",
+   "inserta",
+   "inserte",
+   "pegar",
+   "copiar y pegar",
+   "introduzca",
+   "añadir"
+  ],
+  "explanation": [
+   "Ideea principală: insertar înseamnă a insera (într-un text, într-un document): Inserta una foto en el documento.",
+   "Este un verb regulat. Pe calculator, a copia și a lipi — copiar y pegar: Copia el texto y pégalo aquí.",
+   "A introduce un card sau o monedă — introducir: Introduzca la tarjeta. A adăuga — añadir."
+  ],
+  "examples": [
+   {
+    "es": "Inserta una tabla en la página dos.",
+    "lv": "Inserează un tabel la pagina a doua."
+   },
+   {
+    "es": "Copia la dirección y pégala en el mensaje.",
+    "lv": "Copiază adresa și lipește-o în mesaj."
+   },
+   {
+    "es": "Introduzca su tarjeta.",
+    "lv": "Introduceți cardul."
+   },
+   {
+    "es": "Añade un poco de sal.",
+    "lv": "Adaugă puțină sare."
+   },
+   {
+    "es": "Inserte el texto aquí.",
+    "lv": "Inserați textul aici."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "pegar",
+    "meaning": "a lipi",
+    "example": "Pega el enlace. – Lipește linkul."
+   },
+   {
+    "word": "introducir",
+    "meaning": "a introduce",
+    "example": "Introduce la contraseña. – Introdu parola."
+   },
+   {
+    "word": "añadir",
+    "meaning": "a adăuga",
+    "example": "Añade tu nombre. – Adaugă numele tău."
+   }
+  ],
+  "tip": [
+   "A copia și a lipi — copiar y pegar.",
+   "Pentru card sau parolă — introducir."
+  ],
+  "important": [
+   "A lipi pe calculator — pegar, nu insertar.",
+   "Verbul introducir se conjugă ca conducir: introduzca."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "insertar",
+      "Inserta"
+     ],
+     "purple": [
+      "a insera"
+     ]
+    },
+    {
+     "blue": [
+      "copiar y pegar",
+      "pegar"
+     ],
+     "purple": [
+      "a copia și a lipi"
+     ]
+    },
+    {
+     "blue": [
+      "Introduzca",
+      "introducir",
+      "añadir"
+     ],
+     "purple": [
+      "A introduce",
+      "A adăuga"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Inserta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Inserează"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pégala"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lipește-o"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Introduzca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Introduceți"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Añade"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Adaugă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Inserte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Inserați"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "pegar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a lipi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "introducir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a introduce"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "añadir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a adăuga"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "copiar y pegar",
+      "pegar"
+     ],
+     "purple": [
+      "copia și a lipi"
+     ]
+    },
+    {
+     "blue": [
+      "introducir"
+     ],
+     "purple": [
+      "card",
+      "parolă"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "insertar",
+      "pegar"
+     ],
+     "purple": [
+      "A lipi"
+     ]
+    },
+    {
+     "blue": [
+      "introduzca",
+      "introducir"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:674",
+  "level": "B1",
+  "de": "einführen",
+  "es": "implantar",
+  "type": "DE",
+  "translation": "a implementa; a introduce; a implanta",
+  "forms": [
+   "implantar",
+   "implantó",
+   "implantado",
+   "introducir",
+   "importar",
+   "presentar",
+   "implantación"
+  ],
+  "explanation": [
+   "Ideea principală: implantar înseamnă a implementa, a introduce (un sistem, reguli, o nouă ordine): El gobierno implantó un nuevo impuesto.",
+   "Este un verb regulat. Implementare — la implantación. În medicină — a implanta.",
+   "Un verb asemănător este introducir (a introduce); a importa mărfuri — importar; a prezenta pe cineva — presentar."
+  ],
+  "examples": [
+   {
+    "es": "La empresa ha implantado un nuevo sistema.",
+    "lv": "Firma a implementat un sistem nou."
+   },
+   {
+    "es": "Implantaron el horario de verano.",
+    "lv": "Au introdus programul de vară."
+   },
+   {
+    "es": "Quieren introducir cambios en la ley.",
+    "lv": "Vor să introducă modificări în lege."
+   },
+   {
+    "es": "España importa mucho petróleo.",
+    "lv": "Spania importă mult petrol."
+   },
+   {
+    "es": "Te presento a mi compañero.",
+    "lv": "Ți-l prezint pe colegul meu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "introducir",
+    "meaning": "a introduce",
+    "example": "Introdujeron el euro. – Au introdus moneda euro."
+   },
+   {
+    "word": "importar",
+    "meaning": "a importa; a conta",
+    "example": "No importa. – Nu contează."
+   },
+   {
+    "word": "presentar",
+    "meaning": "a prezenta",
+    "example": "¿Me presentas a tu amiga? – Mi-o prezinți pe prietena ta?"
+   }
+  ],
+  "tip": [
+   "Pentru un sistem sau o ordine — implantar sau introducir.",
+   "Pentru prezentarea persoanelor — presentar."
+  ],
+  "important": [
+   "La indefinido, forma verbului introducir este introdujo, nu introdució.",
+   "Verbul importar înseamnă și „a conta”."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "implantar",
+      "implantó"
+     ],
+     "purple": [
+      "a implementa",
+      "a introduce"
+     ]
+    },
+    {
+     "blue": [
+      "implantación"
+     ],
+     "purple": [
+      "Implementare",
+      "a implanta"
+     ]
+    },
+    {
+     "blue": [
+      "introducir",
+      "presentar",
+      "importar"
+     ],
+     "purple": [
+      "a introduce",
+      "a importa",
+      "a prezenta"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "implantado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "a implementat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Implantaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Au introdus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "introducir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "să introducă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "importa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "importă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "presento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ți-l prezint"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "introducir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a introduce"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "importar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a importa",
+       "a conta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "presentar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a prezenta"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "introducir",
+      "implantar"
+     ]
+    },
+    {
+     "blue": [
+      "presentar"
+     ],
+     "purple": [
+      "prezentarea persoanelor"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "introducir"
+     ]
+    },
+    {
+     "blue": [
+      "importar"
+     ],
+     "purple": [
+      "a conta"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:676",
+  "level": "B1",
+  "de": "sich eingewöhnen",
+  "es": "acostumbrarse",
+  "type": "PREP",
+  "translation": "a se acomoda; a se obișnui",
+  "forms": [
+   "acostumbrarse",
+   "acostumbrarse a",
+   "me acostumbré",
+   "estar acostumbrado",
+   "acostumbrado",
+   "costumbre",
+   "soler"
+  ],
+  "explanation": [
+   "Ideea principală: acostumbrarse a înseamnă a se obișnui cu: Se acostumbraron al nuevo barrio. Cu un verb se folosește prepoziția a + infinitiv: Me acostumbré a levantarme pronto.",
+   "Este un verb regulat. A fi obișnuit cu — estar acostumbrado a. Obicei — la costumbre.",
+   "A face ceva de obicei — soler + infinitiv: Suelo cenar a las nueve."
+  ],
+  "examples": [
+   {
+    "es": "Me costó acostumbrarme al calor de Sevilla.",
+    "lv": "Mi-a fost greu să mă obișnuiesc cu căldura din Sevilla."
+   },
+   {
+    "es": "Los niños se acostumbraron pronto al nuevo colegio.",
+    "lv": "Copiii s-au obișnuit repede cu noua școală."
+   },
+   {
+    "es": "No estoy acostumbrado a cenar tan tarde.",
+    "lv": "Nu sunt obișnuit să iau cina atât de târziu."
+   },
+   {
+    "es": "Es una costumbre muy española.",
+    "lv": "Este un obicei tipic spaniol."
+   },
+   {
+    "es": "Suelo ir al trabajo en bici.",
+    "lv": "De obicei merg la serviciu cu bicicleta."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "adaptarse a",
+    "meaning": "a se adapta",
+    "example": "Se adaptó bien. – S-a adaptat bine."
+   },
+   {
+    "word": "la costumbre",
+    "meaning": "obicei",
+    "example": "Por costumbre. – Din obișnuință."
+   },
+   {
+    "word": "soler",
+    "meaning": "a face de obicei",
+    "example": "Suele llover. – De obicei plouă."
+   }
+  ],
+  "tip": [
+   "A se obișnui cu — acostumbrarse a.",
+   "Sunt obișnuit — estoy acostumbrado."
+  ],
+  "important": [
+   "Cu prepoziția a: acostumbrarse al clima (a + el = al).",
+   "Pentru a fi obișnuit se folosește estar: estoy acostumbrada."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "acostumbrarse a",
+      "acostumbrarse",
+      "Me acostumbré"
+     ],
+     "purple": [
+      "a se obișnui cu"
+     ]
+    },
+    {
+     "blue": [
+      "estar acostumbrado",
+      "acostumbrado",
+      "la costumbre",
+      "costumbre"
+     ],
+     "purple": [
+      "A fi obișnuit cu",
+      "Obicei"
+     ]
+    },
+    {
+     "blue": [
+      "soler"
+     ],
+     "purple": [
+      "de obicei"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "acostumbrarme"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "să mă obișnuiesc"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se acostumbraron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "s-au obișnuit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "No estoy acostumbrado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nu sunt obișnuit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "costumbre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "obicei"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Suelo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "De obicei"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "adaptarse a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a se adapta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la costumbre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "obicei"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "soler"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a face de obicei"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "acostumbrarse a",
+      "acostumbrarse"
+     ],
+     "purple": [
+      "A se obișnui cu"
+     ]
+    },
+    {
+     "blue": [
+      "acostumbrado"
+     ],
+     "purple": [
+      "Sunt obișnuit"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "acostumbrarse"
+     ]
+    },
+    {
+     "purple": [
+      "obișnuit"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:678",
+  "level": "B1",
+  "de": "einheimisch",
+  "es": "autóctono",
+  "type": "DE",
+  "translation": "autohton; indigen; local",
+  "forms": [
+   "autóctono",
+   "autóctona",
+   "autóctonas",
+   "local",
+   "nativo",
+   "de aquí",
+   "lugareños"
+  ],
+  "explanation": [
+   "Ideea principală: autóctono înseamnă autohton, indigen (animale, plante, produse, limbi): especies autóctonas, razas autóctonas.",
+   "Forme: autóctono, autóctona, autóctonos, autóctonas.",
+   "Despre oameni, în limbajul de zi cu zi: la gente de aquí, los del pueblo, los lugareños; din zonă (produs), specific locului (oră) — local; vorbitor nativ — hablante nativo."
+  ],
+  "examples": [
+   {
+    "es": "Es una especie autóctona de Canarias.",
+    "lv": "Este o specie autohtonă din Insulele Canare."
+   },
+   {
+    "es": "Cultivan variedades autóctonas de uva.",
+    "lv": "Cultivă soiuri autohtone de struguri."
+   },
+   {
+    "es": "Pregunta a la gente de aquí.",
+    "lv": "Întreabă-i pe localnici."
+   },
+   {
+    "es": "Comemos productos locales.",
+    "lv": "Mâncăm produse locale."
+   },
+   {
+    "es": "Los lugareños conocen los mejores sitios.",
+    "lv": "Localnicii cunosc cele mai bune locuri."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "local",
+    "meaning": "local",
+    "example": "Hora local. – Ora locală."
+   },
+   {
+    "word": "nativo",
+    "meaning": "nativ; indigen",
+    "example": "Profesor nativo. – Profesor vorbitor nativ."
+   },
+   {
+    "word": "extranjero",
+    "meaning": "străin",
+    "example": "Hay muchos extranjeros. – Sunt mulți străini."
+   }
+  ],
+  "tip": [
+   "Pentru plante, animale — autóctono.",
+   "Pentru oameni — la gente de aquí, los lugareños."
+  ],
+  "important": [
+   "Cuvântul autóctono se scrie cu accent grafic pe ó.",
+   "Adjectivul își schimbă forma: una raza autóctona."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "autóctonas",
+      "autóctono"
+     ],
+     "purple": [
+      "autohton",
+      "indigen"
+     ]
+    },
+    {
+     "blue": [
+      "autóctonas",
+      "autóctono",
+      "autóctona"
+     ]
+    },
+    {
+     "blue": [
+      "lugareños",
+      "de aquí",
+      "nativo"
+     ],
+     "purple": [
+      "din zonă",
+      "specific locului",
+      "vorbitor nativ"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "autóctona"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "autohtonă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "autóctonas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "autohtone"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de aquí",
+       "la gente de aquí"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "localnici"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "locales"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "locale"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lugareños"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Localnicii"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "local"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "local"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "nativo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nativ",
+       "indigen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "extranjero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "străin"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "autóctono"
+     ]
+    },
+    {
+     "blue": [
+      "lugareños",
+      "de aquí"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "autóctono"
+     ]
+    },
+    {
+     "blue": [
+      "autóctona"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:680",
+  "level": "B1",
+  "de": "Längeneinheit",
+  "es": "la unidad de longitud",
+  "type": "DE",
+  "translation": "unitate de lungime",
+  "forms": [
+   "unidad de longitud",
+   "unidad de medida",
+   "metro",
+   "medir",
+   "mide",
+   "longitud"
+  ],
+  "explanation": [
+   "Ideea principală: la unidad de longitud înseamnă unitate de lungime: El metro es la unidad de longitud.",
+   "Unitatea de măsură în general — la unidad de medida. Lungime — la longitud; lățime — la anchura; înălțime — la altura.",
+   "Pentru a întreba ce dimensiune are ceva se folosește verbul medir (e se schimbă în i): ¿Cuánto mide? — Mide dos metros."
+  ],
+  "examples": [
+   {
+    "es": "El kilómetro es una unidad de longitud.",
+    "lv": "Kilometrul este o unitate de lungime."
+   },
+   {
+    "es": "¿Qué unidad de medida usáis en tu país?",
+    "lv": "Ce unitate de măsură folosiți în țara ta?"
+   },
+   {
+    "es": "¿Cuánto mide la mesa?",
+    "lv": "Cât măsoară masa?"
+   },
+   {
+    "es": "La habitación mide cuatro metros de largo.",
+    "lv": "Camera măsoară patru metri în lungime."
+   },
+   {
+    "es": "La longitud del puente es de un kilómetro.",
+    "lv": "Lungimea podului este de un kilometru."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la longitud",
+    "meaning": "lungime",
+    "example": "Mide la longitud. – Măsoară lungimea."
+   },
+   {
+    "word": "el peso",
+    "meaning": "greutate",
+    "example": "¿Cuál es el peso? – Care este greutatea?"
+   },
+   {
+    "word": "la superficie",
+    "meaning": "suprafață",
+    "example": "Cien metros de superficie. – O sută de metri pătrați de suprafață."
+   }
+  ],
+  "tip": [
+   "Ce lungime are? — ¿Cuánto mide?",
+   "Are X metri lungime — mide X metros de largo."
+  ],
+  "important": [
+   "La conjugarea verbului medir, e se schimbă în i: mide, miden.",
+   "După un numeral, unitatea de măsură nu are articol: dos metros."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la unidad de longitud",
+      "unidad de longitud",
+      "longitud",
+      "metro"
+     ],
+     "purple": [
+      "unitate de lungime"
+     ]
+    },
+    {
+     "blue": [
+      "unidad de medida",
+      "la longitud",
+      "longitud"
+     ],
+     "purple": [
+      "Unitatea de măsură",
+      "Lungime",
+      "lățime",
+      "înălțime"
+     ]
+    },
+    {
+     "blue": [
+      "medir",
+      "mide",
+      "Mide"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "unidad de longitud",
+       "longitud"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "unitate de lungime"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "unidad de medida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "unitate de măsură"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mide"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "măsoară"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mide"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "măsoară"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "longitud"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Lungimea"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la longitud"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lungime"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el peso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "greutate"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la superficie"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "suprafață"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mide"
+     ],
+     "purple": [
+      "lungime"
+     ]
+    },
+    {
+     "blue": [
+      "mide"
+     ],
+     "purple": [
+      "lungime"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "medir",
+      "mide"
+     ]
+    },
+    {
+     "purple": [
+      "unitatea de măsură"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:681",
+  "level": "B1",
+  "de": "einheitlich",
+  "es": "unitario",
+  "type": "DE",
+  "translation": "unitar; uniform; pe unitate",
+  "forms": [
+   "unitario",
+   "unitaria",
+   "precio unitario",
+   "uniforme",
+   "común",
+   "homogéneo"
+  ],
+  "explanation": [
+   "Ideea principală: unitario înseamnă unitar, dintr-o singură bucată; în economie, pe unitate: el precio unitario (prețul pe bucată), un Estado unitario.",
+   "Forme: unitario, unitaria, unitarios, unitarias.",
+   "Identic pentru toți, uniform — uniforme, homogéneo; comun — común: un criterio común."
+  ],
+  "examples": [
+   {
+    "es": "El precio unitario es de tres euros.",
+    "lv": "Prețul pe unitate este de trei euro."
+   },
+   {
+    "es": "Francia es un Estado unitario.",
+    "lv": "Franța este un stat unitar."
+   },
+   {
+    "es": "Necesitamos un criterio común.",
+    "lv": "Avem nevoie de un criteriu comun."
+   },
+   {
+    "es": "El color de las paredes es uniforme.",
+    "lv": "Culoarea pereților este uniformă."
+   },
+   {
+    "es": "Es un grupo muy homogéneo.",
+    "lv": "Este un grup foarte omogen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "uniforme",
+    "meaning": "uniform; uniformă (îmbrăcăminte)",
+    "example": "Llevan uniforme. – Poartă uniformă."
+   },
+   {
+    "word": "común",
+    "meaning": "comun",
+    "example": "Un objetivo común. – Un obiectiv comun."
+   },
+   {
+    "word": "homogéneo",
+    "meaning": "omogen",
+    "example": "Una mezcla homogénea. – Un amestec omogen."
+   }
+  ],
+  "tip": [
+   "Preț pe bucată — precio unitario.",
+   "Criteriu comun — criterio común."
+  ],
+  "important": [
+   "Cuvântul unitario se folosește mai ales în economie și politică.",
+   "În limbajul de zi cu zi, „identic pentru toți” — igual para todos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "precio unitario",
+      "unitario"
+     ],
+     "purple": [
+      "unitar",
+      "pe unitate",
+      "prețul pe bucată"
+     ]
+    },
+    {
+     "blue": [
+      "unitario",
+      "unitaria"
+     ]
+    },
+    {
+     "blue": [
+      "homogéneo",
+      "uniforme",
+      "común"
+     ],
+     "purple": [
+      "uniform",
+      "comun"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "precio unitario",
+       "unitario"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pe unitate"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "unitario"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "unitar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "común"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "comun"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "uniforme"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "uniformă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "homogéneo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "omogen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "uniforme"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "uniform",
+       "uniformă"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "común"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "comun"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "homogéneo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "omogen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "precio unitario",
+      "unitario"
+     ],
+     "purple": [
+      "Preț pe bucată"
+     ]
+    },
+    {
+     "blue": [
+      "común"
+     ],
+     "purple": [
+      "Criteriu comun"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "unitario"
+     ]
+    },
+    {
+     "purple": [
+      "identic pentru toți"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:682",
+  "level": "B1",
+  "de": "einholen",
+  "es": "dar alcance",
+  "type": "DE",
+  "translation": "a ajunge din urmă",
+  "forms": [
+   "dar alcance",
+   "le dio alcance",
+   "alcanzar",
+   "alcanzó",
+   "ponerse al día",
+   "pedir"
+  ],
+  "explanation": [
+   "Ideea principală: dar alcance a alguien înseamnă a ajunge pe cineva din urmă (în timpul unei urmăriri): La policía le dio alcance en la autopista.",
+   "Verbul dar se conjugă neregulat: doy, das, da; la indefinido di, dio. În limbajul de zi cu zi — alcanzar: Corre, que te alcanzo.",
+   "Alte sensuri: a recupera restanțele (la serviciu, la școală) — ponerse al día; a cere informații sau sfaturi — pedir: pedir consejo."
+  ],
+  "examples": [
+   {
+    "es": "El ciclista le dio alcance en la última curva.",
+    "lv": "Ciclistul l-a ajuns din urmă în ultima curbă."
+   },
+   {
+    "es": "Ve delante, ya te alcanzo.",
+    "lv": "Mergi înainte, te ajung din urmă imediat."
+   },
+   {
+    "es": "Lo alcanzó justo antes de la meta.",
+    "lv": "L-a ajuns din urmă chiar înainte de linia de sosire."
+   },
+   {
+    "es": "Tengo que ponerme al día con el trabajo.",
+    "lv": "Trebuie să recuperez restanțele la serviciu."
+   },
+   {
+    "es": "Antes de decidir, pide consejo a un experto.",
+    "lv": "Înainte să te hotărăști, cere sfatul unui specialist."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "alcanzar",
+    "meaning": "a ajunge din urmă; a ajunge la",
+    "example": "No alcanzo el estante. – Nu ajung la raft."
+   },
+   {
+    "word": "ponerse al día",
+    "meaning": "a recupera restanțele",
+    "example": "Me puse al día. – Am recuperat restanțele."
+   },
+   {
+    "word": "recuperar",
+    "meaning": "a recupera",
+    "example": "Recuperar el tiempo perdido. – A recupera timpul pierdut."
+   }
+  ],
+  "tip": [
+   "A ajunge din urmă în alergare — alcanzar; în registrul formal — dar alcance.",
+   "A recupera restanțele — ponerse al día."
+  ],
+  "important": [
+   "Persoana urmărită — pronumele le: la policía le dio alcance.",
+   "Ortografia verbului alcanzar: alcancé (c înainte de e)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "le dio alcance",
+      "dar alcance"
+     ],
+     "purple": [
+      "a ajunge pe cineva din urmă"
+     ]
+    },
+    {
+     "blue": [
+      "alcanzar"
+     ]
+    },
+    {
+     "blue": [
+      "ponerse al día",
+      "pedir"
+     ],
+     "purple": [
+      "a recupera restanțele",
+      "a cere informații sau sfaturi"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "le dio alcance"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "l-a ajuns din urmă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alcanzo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "te ajung din urmă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "alcanzó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "L-a ajuns din urmă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ponerme al día"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "să recuperez restanțele"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pide consejo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cere sfatul"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "alcanzar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a ajunge din urmă",
+       "a ajunge la"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ponerse al día"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a recupera restanțele"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "recuperar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a recupera"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "dar alcance",
+      "alcanzar"
+     ],
+     "purple": [
+      "A ajunge din urmă"
+     ]
+    },
+    {
+     "blue": [
+      "ponerse al día"
+     ],
+     "purple": [
+      "A recupera restanțele"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "le dio alcance"
+     ]
+    },
+    {
+     "blue": [
+      "alcanzar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:693",
+  "level": "B1",
+  "de": "sich einmischen",
+  "es": "entrometerse",
+  "type": "PREP",
+  "translation": "a se amesteca; a interveni",
+  "forms": [
+   "entrometerse",
+   "te entrometas",
+   "se entromete",
+   "meterse en",
+   "no te metas",
+   "entrometido",
+   "intervenir"
+  ],
+  "explanation": [
+   "Ideea principală: entrometerse en înseamnă a se amesteca (în mod nedorit): No te entrometas en mis asuntos.",
+   "Este un verb regulat. Curios, care se amestecă în treburile altora — entrometido.",
+   "În limbajul de zi cu zi se folosește meterse en: ¡No te metas! A interveni în mod oficial — intervenir."
+  ],
+  "examples": [
+   {
+    "es": "No te entrometas en nuestra relación.",
+    "lv": "Nu te amesteca în relația noastră."
+   },
+   {
+    "es": "Mi suegra se entromete en todo.",
+    "lv": "Soacra mea se amestecă în toate."
+   },
+   {
+    "es": "No te metas donde no te llaman.",
+    "lv": "Nu te băga unde nu ești chemat."
+   },
+   {
+    "es": "Es muy entrometido, siempre pregunta.",
+    "lv": "Este foarte băgăcios, pune mereu întrebări."
+   },
+   {
+    "es": "La policía tuvo que intervenir.",
+    "lv": "Poliția a trebuit să intervină."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "meterse en",
+    "meaning": "a se băga în",
+    "example": "No te metas en líos. – Nu te băga în încurcături."
+   },
+   {
+    "word": "intervenir",
+    "meaning": "a interveni; a participa",
+    "example": "Intervino en el debate. – A intervenit în dezbatere."
+   },
+   {
+    "word": "cotilla",
+    "meaning": "bârfitor",
+    "example": "Es muy cotilla. – Este foarte bârfitoare."
+   }
+  ],
+  "tip": [
+   "În limbajul de zi cu zi — ¡No te metas!",
+   "Lucrul în care te amesteci se introduce prin prepoziția en."
+  ],
+  "important": [
+   "Imperativul negativ se formează cu subjuntivo: no te entrometas.",
+   "Verbul intervenir se conjugă ca venir: intervino."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "te entrometas",
+      "entrometerse"
+     ],
+     "purple": [
+      "a se amesteca"
+     ]
+    },
+    {
+     "blue": [
+      "entrometido"
+     ],
+     "purple": [
+      "Curios"
+     ]
+    },
+    {
+     "blue": [
+      "No te metas",
+      "meterse en",
+      "intervenir"
+     ],
+     "purple": [
+      "A interveni"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "No te entrometas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nu te amesteca"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se entromete"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "se amestecă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "No te metas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Nu te băga"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entrometido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "băgăcios"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "intervenir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "să intervină"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "meterse en"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a se băga în"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "intervenir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a interveni",
+       "a participa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cotilla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bârfitor"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "No te metas"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "te entrometas"
+     ]
+    },
+    {
+     "blue": [
+      "intervenir"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:701",
+  "level": "B1",
+  "de": "Einsatz",
+  "es": "el uso • la apuesta",
+  "type": "DE",
+  "translation": "folosire; miză; implicare",
+  "forms": [
+   "uso",
+   "apuesta",
+   "apostar",
+   "apuesto",
+   "intervención",
+   "dedicación",
+   "empleo"
+  ],
+  "explanation": [
+   "Ideea principală: folosire — el uso, el empleo: el uso del móvil en clase. Miză (în joc, în pariuri) — la apuesta.",
+   "A paria, a pune o miză — apostar (o se schimbă în ue): apuesto, apuestas; Te apuesto lo que quieras (Punem pariu?).",
+   "Alte sensuri: intervenție, operațiune (a salvatorilor, a poliției) — la intervención; dăruire — la dedicación, el esfuerzo."
+  ],
+  "examples": [
+   {
+    "es": "Está prohibido el uso del móvil en clase.",
+    "lv": "Folosirea telefonului mobil în clasă este interzisă."
+   },
+   {
+    "es": "Hizo una apuesta de diez euros.",
+    "lv": "A pariat zece euro."
+   },
+   {
+    "es": "Te apuesto a que llega tarde.",
+    "lv": "Pun pariu cu tine că va întârzia."
+   },
+   {
+    "es": "La intervención de los bomberos fue rápida.",
+    "lv": "Intervenția pompierilor a fost rapidă."
+   },
+   {
+    "es": "Gracias por tu dedicación.",
+    "lv": "Mulțumesc pentru dăruirea ta."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el empleo",
+    "meaning": "folosire; loc de muncă",
+    "example": "Modo de empleo. – Instrucțiuni de utilizare."
+   },
+   {
+    "word": "apostar",
+    "meaning": "a paria",
+    "example": "¿Apostamos? – Punem pariu?"
+   },
+   {
+    "word": "el esfuerzo",
+    "meaning": "efort",
+    "example": "Con esfuerzo. – Cu efort."
+   }
+  ],
+  "tip": [
+   "Folosire — el uso; miză — la apuesta.",
+   "Pun pariu cu tine că… — Te apuesto a que…"
+  ],
+  "important": [
+   "La prezentul verbului apostar apare grupul ue: apuesto, nu aposto.",
+   "Instrucțiuni de utilizare — modo de empleo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la apuesta",
+      "el empleo",
+      "apuesta",
+      "empleo",
+      "el uso",
+      "uso"
+     ],
+     "purple": [
+      "folosire",
+      "Miză"
+     ]
+    },
+    {
+     "blue": [
+      "apostar",
+      "apuesto"
+     ],
+     "purple": [
+      "A paria",
+      "miză",
+      "Punem pariu"
+     ]
+    },
+    {
+     "blue": [
+      "intervención",
+      "el esfuerzo",
+      "dedicación",
+      "esfuerzo"
+     ],
+     "purple": [
+      "intervenție",
+      "dăruire"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "el uso",
+       "uso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Folosirea"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "apuesta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "A pariat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "apuesto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pun pariu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "intervención"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Intervenția"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dedicación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dăruirea"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el empleo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "folosire",
+       "loc de muncă"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "apostar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a paria"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el esfuerzo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "efort"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "la apuesta",
+      "apuesta",
+      "el uso",
+      "uso"
+     ],
+     "purple": [
+      "Folosire",
+      "miză"
+     ]
+    },
+    {
+     "blue": [
+      "apuesto"
+     ],
+     "purple": [
+      "Pun pariu"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "apostar",
+      "apuesto"
+     ]
+    },
+    {
+     "blue": [
+      "empleo"
+     ],
+     "purple": [
+      "Instrucțiuni de utilizare"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:703",
+  "level": "B1",
+  "de": "einschließen",
+  "es": "encerrar • incluir",
+  "type": "IRREG",
+  "translation": "a încuia; a include",
+  "forms": [
+   "encerrar",
+   "encerró",
+   "incluir",
+   "incluye",
+   "incluido",
+   "incluida",
+   "incluyen"
+  ],
+  "explanation": [
+   "Ideea principală: a închide (cu cheia) — encerrar: Encerró al perro en el patio. A include — incluir: El precio incluye el desayuno.",
+   "La conjugarea verbului encerrar, e se schimbă în ie: encierro, encierra. Verbul incluir se conjugă ca construir: incluyo, incluye, incluyen; la indefinido incluyó.",
+   "Inclus — incluido: IVA incluido. ¿Está incluido? — Este inclus?"
+  ],
+  "examples": [
+   {
+    "es": "¿El desayuno está incluido?",
+    "lv": "Micul dejun este inclus?"
+   },
+   {
+    "es": "El precio incluye el transporte.",
+    "lv": "Prețul include transportul."
+   },
+   {
+    "es": "Todos los gastos incluidos.",
+    "lv": "Toate cheltuielile sunt incluse."
+   },
+   {
+    "es": "La bebida no está incluida.",
+    "lv": "Băutura nu este inclusă."
+   },
+   {
+    "es": "Encerró el coche en el garaje.",
+    "lv": "A închis mașina în garaj."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "contar con",
+    "meaning": "a conta pe",
+    "example": "Cuenta conmigo. – Contează pe mine."
+   },
+   {
+    "word": "excluir",
+    "meaning": "a exclude",
+    "example": "Excluyeron a dos jugadores. – I-au exclus pe doi jucători."
+   },
+   {
+    "word": "cerrar con llave",
+    "meaning": "a încuia",
+    "example": "Cierra con llave. – Încuie cu cheia."
+   }
+  ],
+  "tip": [
+   "Inclus — incluido; este inclus? — ¿Está incluido?",
+   "A încuia ușa — cerrar con llave."
+  ],
+  "important": [
+   "Verbul incluir se scrie cu litera y: incluye, nu inclue.",
+   "Forma incluido se acordă cu substantivul: la cena incluida."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "encerrar",
+      "incluye",
+      "Encerró",
+      "incluir"
+     ],
+     "purple": [
+      "a închide",
+      "A include"
+     ]
+    },
+    {
+     "blue": [
+      "encerrar",
+      "incluyen",
+      "incluye",
+      "incluir"
+     ]
+    },
+    {
+     "blue": [
+      "incluido"
+     ],
+     "purple": [
+      "Inclus",
+      "Este inclus"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "incluido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "inclus"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "incluye"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "include"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "incluidos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "incluse"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "no está incluida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nu este inclusă"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Encerró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "A închis"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "contar con"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a conta pe"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "excluir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a exclude"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cerrar con llave"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a încuia"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "incluido"
+     ],
+     "purple": [
+      "Inclus",
+      "este inclus"
+     ]
+    },
+    {
+     "blue": [
+      "cerrar con llave"
+     ],
+     "purple": [
+      "A încuia"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "incluye",
+      "incluir"
+     ]
+    },
+    {
+     "blue": [
+      "incluida",
+      "incluido"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:708",
+  "level": "B1",
+  "de": "einsetzen",
+  "es": "utilizar • insertar",
+  "type": "DE",
+  "translation": "a folosi; a insera; a numi",
+  "forms": [
+   "utilizar",
+   "utiliza",
+   "utilicé",
+   "insertar",
+   "inserte",
+   "usar",
+   "nombrar",
+   "emplear"
+  ],
+  "explanation": [
+   "Ideea principală: a folosi (mijloace, unelte) — utilizar: Utilizan la tecnología más moderna. A introduce (o piesă, o monedă) — insertar: Inserte una moneda.",
+   "Ambele verbe sunt regulate; în scrierea verbului utilizar, z se schimbă în c înainte de e: utilicé, que utilice. În limbajul de zi cu zi, „a folosi” — usar; în registrul formal — emplear.",
+   "A numi într-o funcție — nombrar: Lo nombraron director."
+  ],
+  "examples": [
+   {
+    "es": "¿Qué programa utilizas para editar fotos?",
+    "lv": "Ce program folosești pentru a edita fotografii?"
+   },
+   {
+    "es": "Utilicé todos mis ahorros.",
+    "lv": "Am folosit toate economiile mele."
+   },
+   {
+    "es": "Inserte la moneda y pulse el botón.",
+    "lv": "Introduceți moneda și apăsați butonul."
+   },
+   {
+    "es": "¿Puedo usar tu cargador?",
+    "lv": "Pot folosi încărcătorul tău?"
+   },
+   {
+    "es": "La nombraron directora del hospital.",
+    "lv": "Au numit-o directoare a spitalului."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "usar",
+    "meaning": "a folosi",
+    "example": "Usa el diccionario. – Folosește dicționarul."
+   },
+   {
+    "word": "emplear",
+    "meaning": "a folosi; a angaja",
+    "example": "Emplea a cien personas. – Are o sută de angajați."
+   },
+   {
+    "word": "nombrar",
+    "meaning": "a numi",
+    "example": "Fue nombrado ministro. – A fost numit ministru."
+   }
+  ],
+  "tip": [
+   "În limbajul de zi cu zi — usar; în registrul formal — utilizar, emplear.",
+   "A numi într-o funcție — nombrar."
+  ],
+  "important": [
+   "Ortografie: utilicé (c înainte de e).",
+   "Verbele utilizar și usar au același sens; utilizar este mai formal."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "utilizar",
+      "insertar",
+      "Inserte"
+     ],
+     "purple": [
+      "a folosi",
+      "A introduce"
+     ]
+    },
+    {
+     "blue": [
+      "utilizar",
+      "emplear",
+      "utilicé",
+      "usar"
+     ],
+     "purple": [
+      "a folosi"
+     ]
+    },
+    {
+     "blue": [
+      "nombrar"
+     ],
+     "purple": [
+      "A numi într-o funcție"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "utilizas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "folosești"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Utilicé"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Am folosit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Inserte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Introduceți"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "usar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "folosi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "nombraron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Au numit-o"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "usar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a folosi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "emplear"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a folosi",
+       "a angaja"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "nombrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a numi"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "utilizar",
+      "emplear",
+      "usar"
+     ]
+    },
+    {
+     "blue": [
+      "nombrar"
+     ],
+     "purple": [
+      "A numi într-o funcție"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "utilicé"
+     ]
+    },
+    {
+     "blue": [
+      "utilizar",
+      "usar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:709",
+  "level": "B1",
+  "de": "einsperren",
+  "es": "encerrar",
+  "type": "IRREG",
+  "translation": "a închide; a întemnița",
+  "forms": [
+   "encerrar",
+   "encierra",
+   "encerraron",
+   "encerrarse",
+   "se encerró",
+   "encierro",
+   "meter en la cárcel"
+  ],
+  "explanation": [
+   "Ideea principală: encerrar înseamnă a închide, a întemnița (un om, un animal): Encerraron al perro en la cocina.",
+   "La conjugare, e se schimbă în ie: encierro, encierras, encierra, encerramos, encerráis, encierran; subjuntivo que encierre.",
+   "Cu pronumele se — a se închide: Se encerró en su cuarto. A băga în închisoare — meter en la cárcel. La Pamplona, el encierro este alergarea cu taurii."
+  ],
+  "examples": [
+   {
+    "es": "Encierra a las gallinas por la noche.",
+    "lv": "Închide găinile pe timpul nopții."
+   },
+   {
+    "es": "Se encerró en el baño y no quería salir.",
+    "lv": "S-a închis în baie și nu voia să iasă."
+   },
+   {
+    "es": "Lo encerraron en la cárcel durante cinco años.",
+    "lv": "L-au întemnițat timp de cinci ani."
+   },
+   {
+    "es": "Lo metieron en la cárcel por robo.",
+    "lv": "L-au băgat în închisoare pentru furt."
+   },
+   {
+    "es": "El encierro de San Fermín empieza a las ocho.",
+    "lv": "Alergarea cu taurii de San Fermín începe la ora opt."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la cárcel",
+    "meaning": "închisoare",
+    "example": "Salió de la cárcel. – A ieșit din închisoare."
+   },
+   {
+    "word": "detener",
+    "meaning": "a reține",
+    "example": "Lo detuvo la policía. – Poliția l-a reținut."
+   },
+   {
+    "word": "liberar",
+    "meaning": "a elibera",
+    "example": "Liberaron a los rehenes. – I-au eliberat pe ostatici."
+   }
+  ],
+  "tip": [
+   "A se închide — encerrarse.",
+   "A băga în închisoare — meter en la cárcel."
+  ],
+  "important": [
+   "La prezent apare grupul ie: encierra, nu encerra.",
+   "Locul se introduce prin prepoziția en: encerrar en la habitación."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Encerraron",
+      "encerrar"
+     ],
+     "purple": [
+      "a închide",
+      "a întemnița"
+     ]
+    },
+    {
+     "blue": [
+      "encierro",
+      "encierra"
+     ]
+    },
+    {
+     "blue": [
+      "meter en la cárcel",
+      "Se encerró",
+      "la cárcel",
+      "encierro",
+      "cárcel"
+     ],
+     "purple": [
+      "a se închide",
+      "A băga în închisoare",
+      "alergarea cu taurii"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Encierra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Închide"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se encerró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "S-a închis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encerraron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "L-au întemnițat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "metieron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "L-au băgat în închisoare"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encierro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Alergarea cu taurii"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la cárcel"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "închisoare"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "detener"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a reține"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "liberar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a elibera"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "encerrarse"
+     ],
+     "purple": [
+      "A se închide"
+     ]
+    },
+    {
+     "blue": [
+      "meter en la cárcel",
+      "la cárcel",
+      "cárcel"
+     ],
+     "purple": [
+      "A băga în închisoare"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "encierra"
+     ]
+    },
+    {
+     "blue": [
+      "encerrar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:712",
+  "level": "B1",
+  "de": "einstellen",
+  "es": "ajustar",
+  "type": "DE",
+  "translation": "a regla; a ajusta",
+  "forms": [
+   "ajustar",
+   "ajusta",
+   "ajustes",
+   "configurar",
+   "contratar",
+   "suspender",
+   "ajustado"
+  ],
+  "explanation": [
+   "Ideea principală: ajustar înseamnă a regla, a ajusta (un aparat, un șurub, un preț): Ajusta el volumen. Setările telefonului — los ajustes.",
+   "Este un verb regulat. Strâmt (îmbrăcăminte), restrâns (buget) — ajustado.",
+   "Alte sensuri: a configura (un program) — configurar; a angaja — contratar; a suspenda (o activitate) — suspender."
+  ],
+  "examples": [
+   {
+    "es": "Ajusta el asiento antes de arrancar.",
+    "lv": "Reglează scaunul înainte de a porni."
+   },
+   {
+    "es": "Lo puedes cambiar en los ajustes del móvil.",
+    "lv": "Poți schimba asta în setările telefonului mobil."
+   },
+   {
+    "es": "Hay que configurar el correo.",
+    "lv": "Trebuie configurat e-mailul."
+   },
+   {
+    "es": "La empresa va a contratar a diez personas.",
+    "lv": "Firma va angaja zece persoane."
+   },
+   {
+    "es": "Tenemos un presupuesto muy ajustado.",
+    "lv": "Avem un buget foarte restrâns."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "configurar",
+    "meaning": "a configura",
+    "example": "Configura la impresora. – Configurează imprimanta."
+   },
+   {
+    "word": "contratar",
+    "meaning": "a angaja",
+    "example": "Me contrataron ayer. – M-au angajat ieri."
+   },
+   {
+    "word": "regular",
+    "meaning": "a regla",
+    "example": "Regula la temperatura. – Reglează temperatura."
+   }
+  ],
+  "tip": [
+   "Pe telefon — Ajustes (setări).",
+   "A angaja — contratar."
+  ],
+  "important": [
+   "A angaja nu se exprimă prin ajustar, ci prin contratar.",
+   "Cuvântul ajustado înseamnă și strâmt: unos pantalones ajustados."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "ajustes",
+      "ajustar",
+      "Ajusta"
+     ],
+     "purple": [
+      "a regla",
+      "a ajusta",
+      "Setările"
+     ]
+    },
+    {
+     "blue": [
+      "ajustado"
+     ],
+     "purple": [
+      "Strâmt",
+      "restrâns"
+     ]
+    },
+    {
+     "blue": [
+      "configurar",
+      "suspender",
+      "contratar"
+     ],
+     "purple": [
+      "a configura",
+      "a angaja",
+      "a suspenda"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Ajusta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Reglează"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ajustes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "setările"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "configurar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "configurat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "contratar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "angaja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ajustado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "restrâns"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "configurar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a configura"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "contratar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a angaja"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "regular"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a regla"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Ajustes"
+     ],
+     "purple": [
+      "setări"
+     ]
+    },
+    {
+     "blue": [
+      "contratar"
+     ],
+     "purple": [
+      "A angaja"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "contratar",
+      "ajustar"
+     ],
+     "purple": [
+      "A angaja"
+     ]
+    },
+    {
+     "blue": [
+      "ajustado"
+     ],
+     "purple": [
+      "strâmt"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:714",
+  "level": "B1",
+  "de": "einstürzen",
+  "es": "derrumbarse",
+  "type": "REFL",
+  "translation": "a se prăbuși",
+  "forms": [
+   "derrumbarse",
+   "se derrumbó",
+   "derrumbar",
+   "hundirse",
+   "caerse",
+   "derrumbe"
+  ],
+  "explanation": [
+   "Ideea principală: derrumbarse înseamnă a se prăbuși (o clădire, un pod): El edificio se derrumbó. Fără pronumele se, derrumbar înseamnă a demola, a doborî.",
+   "Este un verb regulat. Prăbușire — el derrumbe.",
+   "În sens figurat — a se prăbuși emoțional: Cuando lo supo, se derrumbó. Un verb asemănător este hundirse (a se scufunda, a se prăbuși)."
+  ],
+  "examples": [
+   {
+    "es": "El puente se derrumbó durante la tormenta.",
+    "lv": "Podul s-a prăbușit în timpul furtunii."
+   },
+   {
+    "es": "Se derrumbó una parte del techo.",
+    "lv": "O parte din tavan s-a prăbușit."
+   },
+   {
+    "es": "Al recibir la noticia, se derrumbó.",
+    "lv": "La aflarea veștii, s-a prăbușit emoțional."
+   },
+   {
+    "es": "El barco se hundió en pocos minutos.",
+    "lv": "Nava s-a scufundat în câteva minute."
+   },
+   {
+    "es": "Hubo un derrumbe en la mina.",
+    "lv": "A avut loc o surpare în mină."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "hundirse",
+    "meaning": "a se scufunda; a se prăbuși",
+    "example": "La empresa se hundió. – Firma s-a prăbușit."
+   },
+   {
+    "word": "caerse",
+    "meaning": "a cădea",
+    "example": "Se cayó el cuadro. – Tabloul a căzut."
+   },
+   {
+    "word": "derribar",
+    "meaning": "a doborî; a demola",
+    "example": "Derribaron la pared. – Au demolat peretele."
+   }
+  ],
+  "tip": [
+   "Clădirea se prăbușește — se derrumba.",
+   "Nava se scufundă — se hunde."
+  ],
+  "important": [
+   "Cu pronumele se — a se prăbuși; fără pronumele se — a doborî ceva.",
+   "A se prăbuși emoțional — derrumbarse."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "se derrumbó",
+      "derrumbarse",
+      "derrumbar"
+     ],
+     "purple": [
+      "a se prăbuși",
+      "a demola",
+      "a doborî"
+     ]
+    },
+    {
+     "blue": [
+      "derrumbe"
+     ],
+     "purple": [
+      "Prăbușire"
+     ]
+    },
+    {
+     "blue": [
+      "se derrumbó",
+      "hundirse"
+     ],
+     "purple": [
+      "a se prăbuși emoțional",
+      "a se scufunda"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "se derrumbó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "s-a prăbușit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Se derrumbó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "s-a prăbușit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se derrumbó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "s-a prăbușit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se hundió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "s-a scufundat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "derrumbe"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "surpare"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "hundirse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a se scufunda",
+       "a se prăbuși"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "caerse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a cădea"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "derribar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a doborî",
+       "a demola"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "se prăbușește"
+     ]
+    },
+    {
+     "purple": [
+      "se scufundă"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "purple": [
+      "a se prăbuși",
+      "a doborî"
+     ]
+    },
+    {
+     "blue": [
+      "derrumbarse"
+     ],
+     "purple": [
+      "A se prăbuși emoțional"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:716",
+  "level": "B1",
+  "de": "eintragen",
+  "es": "inscribir",
+  "type": "IRREG",
+  "translation": "a înregistra; a înscrie",
+  "forms": [
+   "inscribir",
+   "inscrito",
+   "inscripción",
+   "apuntar",
+   "anotar",
+   "rellenar",
+   "inscribirse"
+  ],
+  "explanation": [
+   "Ideea principală: inscribir înseamnă a înscrie într-un registru, pe o listă (oficial): inscribir a un bebé en el Registro Civil.",
+   "Este un verb regulat, dar are o formă neregulată de participio: inscrito (nu inscribido). Înscriere, dar și inscripție (pe piatră) — la inscripción.",
+   "În limbajul de zi cu zi, a nota (în însemnări, pe o listă) — apuntar, anotar; a completa un formular — rellenar."
+  ],
+  "examples": [
+   {
+    "es": "Hay que inscribir al niño en el Registro Civil.",
+    "lv": "Copilul trebuie înregistrat la serviciul de stare civilă."
+   },
+   {
+    "es": "La inscripción cierra el viernes.",
+    "lv": "Înscrierile se încheie vineri."
+   },
+   {
+    "es": "Apunta tu nombre en la lista.",
+    "lv": "Notează-ți numele pe listă."
+   },
+   {
+    "es": "Lo anoté en mi agenda.",
+    "lv": "Am notat asta în agenda mea."
+   },
+   {
+    "es": "Rellene este formulario, por favor.",
+    "lv": "Completați acest formular, vă rog."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "apuntar",
+    "meaning": "a nota",
+    "example": "Apúntalo aquí. – Notează asta aici."
+   },
+   {
+    "word": "anotar",
+    "meaning": "a consemna; a nota",
+    "example": "Anota la fecha. – Notează data."
+   },
+   {
+    "word": "registrar",
+    "meaning": "a înregistra",
+    "example": "Registra tu cuenta. – Înregistrează-ți contul."
+   }
+  ],
+  "tip": [
+   "În limbajul de zi cu zi — apuntar; în registrul oficial — inscribir.",
+   "Forma de participio: inscrito."
+  ],
+  "important": [
+   "Nu spune inscribido; corect: inscrito.",
+   "Pentru a te înscrie — inscribirse en un curso."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "inscribir"
+     ],
+     "purple": [
+      "a înscrie"
+     ]
+    },
+    {
+     "blue": [
+      "inscripción",
+      "inscrito"
+     ],
+     "purple": [
+      "Înscriere",
+      "inscripție"
+     ]
+    },
+    {
+     "blue": [
+      "rellenar",
+      "apuntar",
+      "anotar"
+     ],
+     "purple": [
+      "a nota",
+      "a completa"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "inscribir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "înregistrat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "inscripción"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Înscrierile"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Apunta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Notează-ți"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anoté"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Am notat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Rellene"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Completați"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "apuntar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a nota"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "anotar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a consemna",
+       "a nota"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "registrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a înregistra"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "inscribir",
+      "apuntar"
+     ]
+    },
+    {
+     "blue": [
+      "inscrito"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "inscrito"
+     ]
+    },
+    {
+     "blue": [
+      "inscribirse"
+     ],
+     "purple": [
+      "te înscrie"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:724",
+  "level": "B1",
+  "de": "einziehen",
+  "es": "instalarse",
+  "type": "REFL",
+  "translation": "a se instala; a se muta",
+  "forms": [
+   "instalarse",
+   "ya estamos instalados",
+   "instalados",
+   "entrar a vivir",
+   "mudarse",
+   "recaudar"
+  ],
+  "explanation": [
+   "Ideea principală: instalarse înseamnă a se instala, a se muta și a se acomoda într-un loc nou: Ya estamos instalados en la casa nueva.",
+   "În limbajul de zi cu zi, despre o locuință nouă se folosește și entrar a vivir: Entramos a vivir en marzo. A se muta — mudarse.",
+   "Alte sensuri: a colecta (impozitele) — recaudar; a încorpora în armată — llamar a filas."
+  ],
+  "examples": [
+   {
+    "es": "Por fin ya estamos instalados.",
+    "lv": "În sfârșit ne-am instalat."
+   },
+   {
+    "es": "Entramos a vivir en el piso el mes que viene.",
+    "lv": "Ne mutăm în apartament luna viitoare."
+   },
+   {
+    "es": "Cuando te instales, avísame.",
+    "lv": "Când te vei instala, anunță-mă."
+   },
+   {
+    "es": "Nos mudamos el sábado.",
+    "lv": "Ne mutăm sâmbătă."
+   },
+   {
+    "es": "El Estado recauda los impuestos.",
+    "lv": "Statul colectează impozitele."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "mudarse",
+    "meaning": "a se muta",
+    "example": "Me mudé a Madrid. – M-am mutat la Madrid."
+   },
+   {
+    "word": "entrar a vivir",
+    "meaning": "a se muta într-o locuință",
+    "example": "¿Cuándo entráis a vivir? – Când vă mutați?"
+   },
+   {
+    "word": "alojarse",
+    "meaning": "a se caza (la hotel)",
+    "example": "Nos alojamos en un hotel. – Ne-am cazat la un hotel."
+   }
+  ],
+  "tip": [
+   "Instalat — instalado.",
+   "La hotel — alojarse."
+  ],
+  "important": [
+   "După cuando cu referire la viitor urmează subjuntivo: cuando te instales.",
+   "A colecta impozitele — recaudar, nu instalar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Ya estamos instalados",
+      "instalarse",
+      "instalados"
+     ],
+     "purple": [
+      "a se instala",
+      "a se muta",
+      "a se acomoda"
+     ]
+    },
+    {
+     "blue": [
+      "entrar a vivir",
+      "mudarse"
+     ],
+     "purple": [
+      "A se muta"
+     ]
+    },
+    {
+     "blue": [
+      "recaudar"
+     ],
+     "purple": [
+      "a colecta",
+      "a încorpora în armată"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "ya estamos instalados",
+       "instalados"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ne-am instalat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Entramos a vivir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ne mutăm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "te instales"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "te vei instala"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Nos mudamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ne mutăm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "recauda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "colectează"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "mudarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a se muta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "entrar a vivir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a se muta într-o locuință"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "alojarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a se caza"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "Instalat"
+     ]
+    },
+    {
+     "blue": [
+      "alojarse"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "te instales"
+     ]
+    },
+    {
+     "blue": [
+      "recaudar"
+     ],
+     "purple": [
+      "A colecta"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:751",
+  "level": "B1",
+  "de": "sich entfernen",
+  "es": "alejarse",
+  "type": "REFL",
+  "translation": "a se îndepărta",
+  "forms": [
+   "alejarse",
+   "se alejó",
+   "aléjate",
+   "alejar",
+   "lejos",
+   "apartarse"
+  ],
+  "explanation": [
+   "Ideea principală: alejarse de înseamnă a se îndepărta, a se retrage: Se alejó de la puerta. ¡Aléjate de mí!",
+   "Este un verb regulat. Fără pronumele se, alejar înseamnă a îndepărta ceva: Aleja el fuego de los niños. Departe — lejos.",
+   "A se da la o parte — apartarse: Apártate, por favor. În sens figurat — a se îndepărta (în relații): Nos hemos alejado."
+  ],
+  "examples": [
+   {
+    "es": "El barco se alejó de la costa.",
+    "lv": "Nava s-a îndepărtat de țărm."
+   },
+   {
+    "es": "¡Aléjate del borde!",
+    "lv": "Îndepărtează-te de margine!"
+   },
+   {
+    "es": "Aleja los medicamentos de los niños.",
+    "lv": "Ține medicamentele departe de copii."
+   },
+   {
+    "es": "Con los años nos hemos alejado.",
+    "lv": "De-a lungul anilor ne-am îndepărtat."
+   },
+   {
+    "es": "Apártate, que no veo.",
+    "lv": "Dă-te la o parte, că nu văd."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "apartarse",
+    "meaning": "a se da la o parte",
+    "example": "Apártense, por favor. – Dați-vă la o parte, vă rog."
+   },
+   {
+    "word": "acercarse",
+    "meaning": "a se apropia",
+    "example": "Acércate. – Apropie-te."
+   },
+   {
+    "word": "lejos de",
+    "meaning": "departe de",
+    "example": "Vive lejos de aquí. – Locuiește departe de aici."
+   }
+  ],
+  "tip": [
+   "Pentru punctul de plecare — prepoziția de: alejarse de la puerta.",
+   "Opusul — acercarse a."
+  ],
+  "important": [
+   "Cu pronumele se — a se îndepărta; fără pronumele se — a îndepărta ceva.",
+   "La imperativ apare accentul grafic: aléjate."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "alejarse",
+      "Se alejó",
+      "Aléjate"
+     ],
+     "purple": [
+      "a se îndepărta",
+      "a se retrage"
+     ]
+    },
+    {
+     "blue": [
+      "alejar",
+      "lejos"
+     ],
+     "purple": [
+      "a îndepărta ceva",
+      "Departe"
+     ]
+    },
+    {
+     "blue": [
+      "apartarse"
+     ],
+     "purple": [
+      "A se da la o parte",
+      "a se îndepărta"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "se alejó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "s-a îndepărtat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Aléjate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Îndepărtează-te"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Aleja"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ține",
+       "departe de"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "nos hemos alejado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ne-am îndepărtat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Apártate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Dă-te la o parte"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "apartarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a se da la o parte"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "acercarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a se apropia"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "lejos de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "departe de"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "alejarse"
+     ]
+    },
+    {
+     "blue": [
+      "acercarse"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "purple": [
+      "a se îndepărta",
+      "a îndepărta ceva"
+     ]
+    },
+    {
+     "blue": [
+      "aléjate"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:755",
+  "level": "B1",
+  "de": "entkommen",
+  "es": "escapar",
+  "type": "DE",
+  "translation": "a scăpa; a evada",
+  "forms": [
+   "escapar",
+   "escapó",
+   "escaparse",
+   "se escapó",
+   "huir",
+   "huyó",
+   "se me escapó"
+  ],
+  "explanation": [
+   "Ideea principală: escapar de înseamnă a scăpa din: Escapó de la cárcel. Cu pronumele se — a fugi, a scăpa: El perro se escapó.",
+   "Este un verb regulat. A fugi (din calea unui pericol) — huir (se conjugă cu litera y: huyo, huyó).",
+   "Se me escapó — mi-a scăpat (un cuvânt, un secret) sau am pierdut (autobuzul): Se me escapó el autobús."
+  ],
+  "examples": [
+   {
+    "es": "Dos presos escaparon anoche.",
+    "lv": "Doi deținuți au evadat azi-noapte."
+   },
+   {
+    "es": "El gato se escapó por la ventana.",
+    "lv": "Pisica a scăpat pe fereastră."
+   },
+   {
+    "es": "Huyeron del país durante la guerra.",
+    "lv": "Au fugit din țară în timpul războiului."
+   },
+   {
+    "es": "Perdona, se me escapó.",
+    "lv": "Iartă-mă, mi-a scăpat."
+   },
+   {
+    "es": "El ladrón huyó en moto.",
+    "lv": "Hoțul a fugit cu motocicleta."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "huir",
+    "meaning": "a fugi",
+    "example": "Huyó del peligro. – A fugit din calea pericolului."
+   },
+   {
+    "word": "fugarse",
+    "meaning": "a evada (din închisoare)",
+    "example": "Se fugó de la prisión. – A evadat din închisoare."
+   },
+   {
+    "word": "evitar",
+    "meaning": "a evita",
+    "example": "Evita el tráfico. – Evită traficul."
+   }
+  ],
+  "tip": [
+   "Locul de unde scapi — escapar de.",
+   "Mi-a scăpat — Se me escapó."
+  ],
+  "important": [
+   "Verbul huir se conjugă cu litera y: huyo, huyó, huyeron.",
+   "Verbul escaparse se folosește adesea despre animale și copii."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "se escapó",
+      "escapar",
+      "Escapó",
+      "escapó"
+     ],
+     "purple": [
+      "a scăpa",
+      "a fugi"
+     ]
+    },
+    {
+     "blue": [
+      "huir",
+      "huyó"
+     ],
+     "purple": [
+      "A fugi"
+     ]
+    },
+    {
+     "blue": [
+      "Se me escapó",
+      "escapó"
+     ],
+     "purple": [
+      "mi-a scăpat",
+      "am pierdut"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "escaparon"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "au evadat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se escapó",
+       "escapó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "a scăpat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Huyeron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Au fugit"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se me escapó",
+       "escapó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mi-a scăpat"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "huyó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "a fugit"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "huir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a fugi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "fugarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a evada"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "evitar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "a evita"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "escapar"
+     ]
+    },
+    {
+     "blue": [
+      "Se me escapó",
+      "escapó"
+     ],
+     "purple": [
+      "Mi-a scăpat"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "huir",
+      "huyó"
+     ]
+    },
+    {
+     "blue": [
+      "escaparse"
+     ]
+    }
+   ]
+  }
+ }
+]

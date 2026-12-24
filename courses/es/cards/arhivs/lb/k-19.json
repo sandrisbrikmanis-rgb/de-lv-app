@@ -1,0 +1,8270 @@
+[
+ {
+  "id": "b1:2615",
+  "level": "B1",
+  "de": "sieden",
+  "es": "hervir",
+  "type": "IRREG",
+  "translation": "kachen",
+  "forms": [
+   "hervir",
+   "hierve",
+   "hiervo",
+   "hirvió",
+   "hirvieron",
+   "hirviendo",
+   "hierva",
+   "hervía",
+   "cocer",
+   "cuece",
+   "calentar",
+   "vapor"
+  ],
+  "explanation": [
+   "Haaptiddi: hervir heescht kachen, souwuel selwer kachen ewéi eppes kachen: El agua hierve a cien grados. Hierve la leche (Kach d'Mëllech op).",
+   "Beim Konjugéiere gëtt aus e den ie oder den i: hiervo, hierves, hierve, hervimos, hervís, hierven; am indefinido hirvió, hirvieron; am gerundio hirviendo; am subjuntivo que hierva.",
+   "Fir Liewensmëttel am Waasser ze kachen, benotzt een och cocer: cocer la pasta. Kache Waasser — agua hirviendo. Am iwwerdroene Sënn heescht hervir de rabia, vu Roserei ze kachen."
+  ],
+  "examples": [
+   {
+    "es": "Pon el agua a hervir para el té.",
+    "lv": "Setz Waasser fir den Téi op, fir et ze kachen."
+   },
+   {
+    "es": "Cuidado, el agua está hirviendo.",
+    "lv": "Pass op, d'Waasser kacht."
+   },
+   {
+    "es": "La leche hirvió y se salió del cazo.",
+    "lv": "D'Mëllech huet gekacht an ass iwwergelaf."
+   },
+   {
+    "es": "Cuece la pasta diez minutos.",
+    "lv": "Kach d'Nuddelen zéng Minutten."
+   },
+   {
+    "es": "Hervía de rabia, pero no dijo nada.",
+    "lv": "Hien huet vu Roserei gekacht, mee näischt gesot."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cocer",
+    "meaning": "kachen (Liewensmëttel)",
+    "example": "Cuece las patatas. – Kach d'Gromperen."
+   },
+   {
+    "word": "calentar",
+    "meaning": "wiermen",
+    "example": "Calienta la sopa. – Wierm d'Zopp op."
+   },
+   {
+    "word": "el vapor",
+    "meaning": "Damp",
+    "example": "Sale vapor de la olla. – Aus dem Dëppe kënnt Damp."
+   }
+  ],
+  "tip": [
+   "Kache Waasser — agua hirviendo.",
+   "Un d'Kache bréngen — poner a hervir."
+  ],
+  "important": [
+   "Am indefinido steet an der 3. Persoun den i: hirvió, hirvieron.",
+   "De gerundio ass hirviendo, net herviendo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hierve",
+      "Hierve",
+      "hervir"
+     ],
+     "purple": [
+      "kachen"
+     ]
+    },
+    {
+     "blue": [
+      "hirvieron",
+      "hirviendo",
+      "hierve",
+      "hirvió",
+      "hiervo",
+      "hierva"
+     ]
+    },
+    {
+     "blue": [
+      "hirviendo",
+      "hervir",
+      "cocer"
+     ],
+     "purple": [
+      "kachen",
+      "Kache"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "hervir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ze kachen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hirviendo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kacht"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hirvió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "huet gekacht"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cuece"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kach"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Hervía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gekacht"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "cocer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kachen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "calentar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "wiermen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el vapor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Damp"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "hirviendo"
+     ],
+     "purple": [
+      "Kache"
+     ]
+    },
+    {
+     "blue": [
+      "hervir"
+     ],
+     "purple": [
+      "Kache"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "hirvieron",
+      "hirvió"
+     ]
+    },
+    {
+     "blue": [
+      "hirviendo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2626",
+  "level": "B1",
+  "de": "sinken",
+  "es": "hundirse • bajar",
+  "type": "REFL",
+  "translation": "ënnergoen; erofgoen",
+  "forms": [
+   "hundirse",
+   "se hundió",
+   "hundían",
+   "hundir",
+   "bajar",
+   "bajado",
+   "bajan",
+   "ahogarse",
+   "flotar"
+  ],
+  "explanation": [
+   "Haaptiddi: ënnergoen oder asacken — hundirse: El barco se hundió. Fir d'Fale vun engem Wäert oder Präis benotzt ee bajar: Han bajado las acciones.",
+   "Hundirse ass e reegelméissegt Verb mam Pronome se. Ouni de Pronome se heescht hundir, eppes ënnergoen ze loossen: hundir un barco. Et kann och asacken heeschen: Los pies se hunden en la arena.",
+   "Am iwwerdroene Sënn heescht hundirse zesummebriechen, verzweiwelen: Se hundió tras el divorcio. Bei Präisser bezeechent hundirse e staarke Réckgang: La bolsa se hundió."
+  ],
+  "examples": [
+   {
+    "es": "La barca se hundió cerca de la costa.",
+    "lv": "D'Boot ass no bei der Küst ënnergaangen."
+   },
+   {
+    "es": "Los pies se me hundían en la nieve.",
+    "lv": "Meng Féiss sinn am Schnéi agesackt."
+   },
+   {
+    "es": "La bolsa se hundió ayer.",
+    "lv": "Gëschter ass d'Bourse staark agebrach."
+   },
+   {
+    "es": "Ha bajado el precio de la gasolina.",
+    "lv": "De Bensinnspräis ass gefall."
+   },
+   {
+    "es": "Después del despido se hundió por completo.",
+    "lv": "No der Entloossung ass hie komplett zesummegebrach."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "bajar",
+    "meaning": "falen",
+    "example": "Bajan los precios. – D'Präisser falen."
+   },
+   {
+    "word": "ahogarse",
+    "meaning": "erdrénken",
+    "example": "Casi se ahoga. – Hie wier bal erdronk."
+   },
+   {
+    "word": "flotar",
+    "meaning": "op der Uewerfläch schwammen",
+    "example": "La madera flota. – Holz schwëmmt."
+   }
+  ],
+  "tip": [
+   "D'Schëff ass ënnergaangen — el barco se hundió.",
+   "D'Präisser falen — bajan los precios."
+  ],
+  "important": [
+   "Mam Pronome se geet eppes selwer ënner; ouni de Pronome se bréngt een eppes zum Ënnergoen: hundir un barco.",
+   "Bei Präisser benotzt een am Alldag bajar; hundirse bedeit, datt se séier a staark falen."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "se hundió",
+      "hundirse",
+      "bajado",
+      "bajar"
+     ],
+     "purple": [
+      "ënnergoen"
+     ]
+    },
+    {
+     "blue": [
+      "Hundirse",
+      "hundir"
+     ]
+    },
+    {
+     "blue": [
+      "Se hundió",
+      "se hundió",
+      "hundirse"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "se hundió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ënnergaangen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hundían"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "agesackt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se hundió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "agebrach"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bajado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gefall"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se hundió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zesummegebrach"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "bajar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "falen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ahogarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "erdrénken"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "flotar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "op der Uewerfläch schwammen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "se hundió"
+     ],
+     "purple": [
+      "ënnergaangen"
+     ]
+    },
+    {
+     "blue": [
+      "bajan"
+     ],
+     "purple": [
+      "falen"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "hundir"
+     ]
+    },
+    {
+     "blue": [
+      "hundirse",
+      "bajar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2631",
+  "level": "B1",
+  "de": "Sitz",
+  "es": "el asiento",
+  "type": "DE",
+  "translation": "Sëtz; Sëtzplaz",
+  "forms": [
+   "asiento",
+   "asientos",
+   "tome asiento",
+   "asiento trasero",
+   "ventanilla",
+   "sede",
+   "silla",
+   "plaza",
+   "plazas"
+  ],
+  "explanation": [
+   "Haaptiddi: el asiento heescht Sëtz oder Sëtzplaz: el asiento del coche, un asiento junto a la ventana.",
+   "D'Wuert ass männlech; am Plural los asientos. Héiflech seet een: Tome asiento (Setzt Iech). De viischten oder hënneschte Sëtz — asiento delantero / asiento trasero.",
+   "De Sëtz vun enger Firma oder enger Organisatioun heescht la sede: La sede está en Madrid. E Stull — la silla."
+  ],
+  "examples": [
+   {
+    "es": "¿Quiere un asiento de ventanilla o de pasillo?",
+    "lv": "Wëllt Dir eng Plaz bei der Fënster oder beim Gank?"
+   },
+   {
+    "es": "Los niños van en el asiento trasero.",
+    "lv": "D'Kanner sëtzen um hënneschte Sëtz."
+   },
+   {
+    "es": "Tome asiento, por favor.",
+    "lv": "Setzt Iech, wannechgelift."
+   },
+   {
+    "es": "Todos los asientos estaban ocupados.",
+    "lv": "All d'Sëtzplaze ware besat."
+   },
+   {
+    "es": "La sede de la empresa está en Bilbao.",
+    "lv": "De Sëtz vun der Firma ass zu Bilbao."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la silla",
+    "meaning": "Stull",
+    "example": "Trae otra silla. – Bréng nach e Stull mat."
+   },
+   {
+    "word": "la plaza",
+    "meaning": "Plaz (am Transport, an engem Cours)",
+    "example": "Quedan dos plazas. – Et sinn nach zwou Plaze fräi."
+   },
+   {
+    "word": "la sede",
+    "meaning": "Sëtz (vun enger Organisatioun)",
+    "example": "Es la sede del Gobierno. – Dat ass de Sëtz vun der Regierung."
+   }
+  ],
+  "tip": [
+   "Setzt Iech — Tome asiento.",
+   "Plaz bei der Fënster — asiento de ventanilla."
+  ],
+  "important": [
+   "De Sëtz vun enger Firma heescht sede, net asiento.",
+   "Fir d'Zuel vun de fräie Plaze seet ee plazas: No quedan plazas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el asiento",
+      "asiento"
+     ],
+     "purple": [
+      "Sëtz",
+      "Sëtzplaz"
+     ]
+    },
+    {
+     "blue": [
+      "asiento trasero",
+      "Tome asiento",
+      "asientos",
+      "asiento"
+     ]
+    },
+    {
+     "blue": [
+      "la silla",
+      "la sede",
+      "La sede",
+      "silla",
+      "sede"
+     ],
+     "purple": [
+      "Sëtz",
+      "Stull"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "ventanilla",
+       "asiento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Plaz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asiento trasero",
+       "el asiento",
+       "asiento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hënneschte Sëtz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Tome asiento",
+       "asiento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Setzt Iech"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asientos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sëtzplaze"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sede"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sëtz"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la silla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Stull"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la plaza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Plaz"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la sede"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Sëtz"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Tome asiento",
+      "asiento"
+     ],
+     "purple": [
+      "Setzt Iech"
+     ]
+    },
+    {
+     "blue": [
+      "ventanilla",
+      "asiento"
+     ],
+     "purple": [
+      "Plaz bei der Fënster"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "asiento",
+      "sede"
+     ]
+    },
+    {
+     "blue": [
+      "plazas"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2652",
+  "level": "B1",
+  "de": "sich sorgen",
+  "es": "preocuparse",
+  "type": "PREP",
+  "translation": "sech Suerge maachen",
+  "forms": [
+   "preocuparse",
+   "preocupa",
+   "preocupo",
+   "preocupes",
+   "preocupamos",
+   "preocupar",
+   "tranquilizarse",
+   "inquietarse"
+  ],
+  "explanation": [
+   "Haaptiddi: preocuparse heescht sech Suerge maachen. Ëm wat oder ëm wien ee sech Suerge mécht, gëtt normalerweis mat der Präpositioun por ausgedréckt: Me preocupo por ti.",
+   "D'Verb ass reegelméisseg a reflexiv. Preocuparse de heescht och, fir eppes ze suergen: Se preocupa de que no falte nada (no der Konjunktioun que steet de subjuntivo).",
+   "Sech berouegen heescht tranquilizarse. Maach dir keng Suergen! — ¡No te preocupes!"
+  ],
+  "examples": [
+   {
+    "es": "Mi madre se preocupa por todo.",
+    "lv": "Meng Mamm mécht sech ëm alles Suergen."
+   },
+   {
+    "es": "No te preocupes por el dinero.",
+    "lv": "Maach dir keng Suergen ëm d'Suen."
+   },
+   {
+    "es": "Nos preocupamos mucho cuando no llamaste.",
+    "lv": "Mir hunn eis vill Suerge gemaach, wéi s du net ugeruff hues."
+   },
+   {
+    "es": "Él se preocupa de que los niños coman bien.",
+    "lv": "Hie suergt dofir, datt d'Kanner gutt iessen."
+   },
+   {
+    "es": "Tranquila, no pasa nada.",
+    "lv": "Beroueg dech, et geschitt näischt."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "preocupar",
+    "meaning": "beonrouegen (wéi gustar)",
+    "example": "Nos preocupa el examen. – Den Exame mécht eis Suergen."
+   },
+   {
+    "word": "tranquilizarse",
+    "meaning": "sech berouegen",
+    "example": "Por fin se tranquilizó. – Endlech huet hie sech berouegt."
+   },
+   {
+    "word": "inquietarse",
+    "meaning": "sech Suerge maachen",
+    "example": "No hay que inquietarse. – Et brauch ee sech keng Suergen ze maachen."
+   }
+  ],
+  "tip": [
+   "Ëm wien oder wat — d'Präpositioun por: preocuparse por alguien.",
+   "Maach dir keng Suergen! — ¡No te preocupes!"
+  ],
+  "important": [
+   "Preocuparse de que + subjuntivo heescht dofir suergen, datt …",
+   "Mat preocuparse mécht ee sech selwer Suergen; mat preocupar gëtt ee vun eppes beonrouegt."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "preocuparse",
+      "preocupo"
+     ],
+     "purple": [
+      "sech Suerge maachen"
+     ]
+    },
+    {
+     "blue": [
+      "Preocuparse",
+      "preocupa"
+     ]
+    },
+    {
+     "blue": [
+      "tranquilizarse",
+      "preocupes"
+     ],
+     "purple": [
+      "Sech berouegen"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "preocupa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Suergen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "preocupes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Maach dir keng Suergen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "preocupamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Suerge gemaach"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "preocupa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "suergt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Tranquila"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Beroueg dech"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "preocupar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "beonrouegen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tranquilizarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sech berouegen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "inquietarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sech Suerge maachen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "preocuparse"
+     ]
+    },
+    {
+     "blue": [
+      "preocupes"
+     ],
+     "purple": [
+      "Maach dir keng Suergen"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Preocuparse"
+     ]
+    },
+    {
+     "blue": [
+      "preocuparse",
+      "preocupar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2657",
+  "level": "B1",
+  "de": "sowie",
+  "es": "así como",
+  "type": "DE",
+  "translation": "souwéi",
+  "forms": [
+   "así como",
+   "además de",
+   "también",
+   "en cuanto",
+   "y también"
+  ],
+  "explanation": [
+   "Haaptiddi: así como heescht „souwéi“ — et verbënnt Deeler vun enger Opzielung, haaptsächlech an der Schrëftsprooch: Vendemos libros, así como revistas.",
+   "An der Ëmgangssprooch seet ee méi dacks y también oder además de: Vendemos libros y también revistas.",
+   "Así como kann och „genee esou wéi“ (bei engem Verglach) heeschen. „Soubal“ — en cuanto: En cuanto llegue, te llamo."
+  ],
+  "examples": [
+   {
+    "es": "La entrada incluye el museo, así como el jardín.",
+    "lv": "Den Ticket ëmfaasst de Musée souwéi de Gaart."
+   },
+   {
+    "es": "Habla inglés y francés, así como algo de alemán.",
+    "lv": "Hie schwätzt Englesch a Franséisch souwéi e bëssen Däitsch."
+   },
+   {
+    "es": "Además de cocinar, también limpia.",
+    "lv": "Hie kacht net nëmmen, mee hie botzt och."
+   },
+   {
+    "es": "Así como a ti te gusta el mar, a mí me gusta la montaña.",
+    "lv": "Genee esou wéi dir d'Mier gefält, gefale mir d'Bierger."
+   },
+   {
+    "es": "En cuanto termine, te aviso.",
+    "lv": "Soubal ech fäerdeg sinn, soen ech dir Bescheed."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "además de",
+    "meaning": "nieft; net nëmmen",
+    "example": "Además de guapo, es listo. – Hien ass net nëmme schéin, mee och schlau."
+   },
+   {
+    "word": "también",
+    "meaning": "och",
+    "example": "Yo también voy. – Ech ginn och mat."
+   },
+   {
+    "word": "en cuanto",
+    "meaning": "soubal",
+    "example": "En cuanto llegue, te llamo. – Soubal ech ukommen, ruffen ech dech un."
+   }
+  ],
+  "tip": [
+   "Souwéi (an der Schrëftsprooch) — así como.",
+   "Soubal — en cuanto."
+  ],
+  "important": [
+   "Así como benotzt een haaptsächlech an der Schrëftsprooch; an der Ëmgangssprooch — y también.",
+   "„Soubal“ ass net así como, mee en cuanto."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "así como"
+     ],
+     "purple": [
+      "souwéi"
+     ]
+    },
+    {
+     "blue": [
+      "además de",
+      "y también",
+      "también"
+     ]
+    },
+    {
+     "blue": [
+      "en cuanto",
+      "En cuanto",
+      "Así como"
+     ],
+     "purple": [
+      "genee esou wéi",
+      "Soubal"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "así como"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "souwéi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "así como"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "souwéi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Además de",
+       "también"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "net nëmmen",
+       "och"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Así como"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Genee esou wéi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "En cuanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Soubal"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "además de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nieft",
+       "net nëmmen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "también"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "och"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "en cuanto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "soubal"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "así como"
+     ],
+     "purple": [
+      "Souwéi"
+     ]
+    },
+    {
+     "blue": [
+      "en cuanto"
+     ],
+     "purple": [
+      "Soubal"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "y también",
+      "Así como",
+      "también"
+     ]
+    },
+    {
+     "blue": [
+      "en cuanto",
+      "así como"
+     ],
+     "purple": [
+      "Soubal"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2659",
+  "level": "B1",
+  "de": "sowohl",
+  "es": "tanto... como",
+  "type": "FORM",
+  "translation": "souwuel … wéi",
+  "forms": [
+   "tanto",
+   "tanto como",
+   "ni… ni"
+  ],
+  "explanation": [
+   "Haaptiddi: tanto… como heescht „souwuel … wéi och“: Tanto mi padre como mi madre son médicos. Déi zwee Deeler stinn direkt hanner tanto an hanner como.",
+   "Duerno steet d'Verb am Plural: Tanto Ana como Luis vienen. Tanto ännert hei seng Form net (keng Forme wéi tanta, tantos).",
+   "Tanto como ouni dat éischt Glidd heescht „esou vill wéi“: Trabajo tanto como tú. „Weder … nach“ dréckt ee mat ni… ni aus: No bebe ni café ni té."
+  ],
+  "examples": [
+   {
+    "es": "Tanto los niños como los adultos disfrutaron.",
+    "lv": "Souwuel d'Kanner wéi och déi Erwuesse hu sech amuséiert."
+   },
+   {
+    "es": "Me gusta tanto el cine como el teatro.",
+    "lv": "Mir gefale souwuel de Kino wéi och den Theater."
+   },
+   {
+    "es": "Tanto en verano como en invierno, el pueblo está lleno.",
+    "lv": "Souwuel am Summer wéi och am Wanter ass d'Duerf voll."
+   },
+   {
+    "es": "Nadie trabaja tanto como ella.",
+    "lv": "Kee schafft esou vill wéi si."
+   },
+   {
+    "es": "No habla ni inglés ni francés.",
+    "lv": "Hie schwätzt weder Englesch nach Franséisch."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ni… ni",
+    "meaning": "weder … nach",
+    "example": "Ni sí ni no. – Weder jo nach neen."
+   },
+   {
+    "word": "y",
+    "meaning": "an",
+    "example": "Pan y vino. – Brout a Wäin."
+   },
+   {
+    "word": "tanto como",
+    "meaning": "esou vill wéi",
+    "example": "Come tanto como su padre. – Hien ësst esou vill wéi säi Papp."
+   }
+  ],
+  "tip": [
+   "Souwuel … wéi och — tanto… como.",
+   "Weder … nach — d'Konjunktioun ni an der Widderhuelung: ni… ni."
+  ],
+  "important": [
+   "Tanto bleift onverännert: tanto las chicas como los chicos.",
+   "No tanto A como B steet d'Verb am Plural: son, vienen."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tanto",
+      "Tanto"
+     ],
+     "purple": [
+      "souwuel",
+      "wéi"
+     ]
+    },
+    {
+     "blue": [
+      "Tanto"
+     ]
+    },
+    {
+     "blue": [
+      "Tanto como",
+      "tanto como",
+      "ni… ni",
+      "Tanto",
+      "tanto"
+     ],
+     "purple": [
+      "esou vill wéi"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Tanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Souwuel",
+       "wéi och"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "souwuel",
+       "wéi och"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Tanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Souwuel",
+       "wéi och"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tanto como",
+       "tanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "esou vill wéi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ni"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "weder",
+       "nach"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ni… ni"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "weder",
+       "nach"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "y"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "an"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tanto como"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "esou vill wéi"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tanto"
+     ]
+    },
+    {
+     "blue": [
+      "ni… ni"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Tanto",
+      "tanto"
+     ]
+    },
+    {
+     "blue": [
+      "tanto"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2681",
+  "level": "B1",
+  "de": "sperren",
+  "es": "bloquear",
+  "type": "DE",
+  "translation": "spären; blockéieren",
+  "forms": [
+   "bloquear",
+   "bloquea",
+   "bloqueé",
+   "bloqueado",
+   "desbloquear",
+   "cortar",
+   "cortan",
+   "sancionar",
+   "sancionaron",
+   "impedir el paso"
+  ],
+  "explanation": [
+   "Haaptiddi: bloquear heescht blockéieren oder spären: Un camión bloquea la calle. Och fir eng Kaart, en Telefon oder e Kont ze spären: He bloqueado la tarjeta.",
+   "D'Verb ass reegelméisseg. Entspären — desbloquear. Mam Pronome se heescht et, stiechen ze bleiwen oder net méi ze reagéieren: Se me ha bloqueado el móvil.",
+   "Eng Strooss fir de Verkéier spären — cortar: Han cortado la calle. Fir e Sportler vum Spill auszeschléissen, benotzt ee sancionar."
+  ],
+  "examples": [
+   {
+    "es": "Perdí la cartera y bloqueé las tarjetas.",
+    "lv": "Ech hu mäi Portmonni verluer an d'Kaarten gespaart."
+   },
+   {
+    "es": "La nieve bloquea la carretera.",
+    "lv": "De Schnéi blockéiert d'Strooss."
+   },
+   {
+    "es": "Se me ha bloqueado el ordenador.",
+    "lv": "Mäi Computer ass stieche bliwwen."
+   },
+   {
+    "es": "Mañana cortan la calle por las obras.",
+    "lv": "Muer gëtt d'Strooss wéinst den Aarbechte gespaart."
+   },
+   {
+    "es": "Lo sancionaron con tres partidos.",
+    "lv": "Hie gouf fir dräi Matcher gespaart."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "desbloquear",
+    "meaning": "entspären",
+    "example": "Desbloquea el móvil. – Entspär den Handy."
+   },
+   {
+    "word": "cortar",
+    "meaning": "spären, ofstellen",
+    "example": "Han cortado el agua. – Si hunn d'Waasser ofgestallt."
+   },
+   {
+    "word": "impedir el paso",
+    "meaning": "de Wee blockéieren",
+    "example": "Un coche impide el paso. – En Auto blockéiert de Wee."
+   }
+  ],
+  "tip": [
+   "Eng Kaart spären — bloquear la tarjeta.",
+   "Mäi Computer ass stieche bliwwen — Se me ha bloqueado el ordenador."
+  ],
+  "important": [
+   "An der 1. Persoun vum indefinido: bloqueé (mat zwee e).",
+   "Eng Strooss spären — cortar la calle."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "bloqueado",
+      "bloquear",
+      "bloquea"
+     ],
+     "purple": [
+      "blockéieren",
+      "spären"
+     ]
+    },
+    {
+     "blue": [
+      "desbloquear",
+      "bloqueado"
+     ],
+     "purple": [
+      "Entspären"
+     ]
+    },
+    {
+     "blue": [
+      "sancionar",
+      "cortar"
+     ],
+     "purple": [
+      "spären"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "bloqueé"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gespaart"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bloquea"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "blockéiert"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bloqueado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stieche bliwwen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cortan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gespaart"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sancionaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gespaart"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "desbloquear"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "entspären"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cortar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "spären",
+       "ofstellen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "impedir el paso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "de Wee blockéieren"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "bloquear"
+     ]
+    },
+    {
+     "blue": [
+      "bloqueado"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "bloqueé"
+     ]
+    },
+    {
+     "blue": [
+      "cortar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2686",
+  "level": "B1",
+  "de": "Spitze",
+  "es": "la punta",
+  "type": "DE",
+  "translation": "Spëtzt",
+  "forms": [
+   "punta",
+   "hora punta",
+   "tecnología punta",
+   "de puntillas",
+   "punta de la lengua",
+   "cima",
+   "cumbre",
+   "extremo",
+   "encaje"
+  ],
+  "explanation": [
+   "Haaptiddi: la punta heescht Spëtzt oder Enn: la punta del lápiz, la punta de la nariz. Op den Zéiwe goen — de puntillas.",
+   "D'Wuert ass weiblech. A Spuenie seet ee fir d'Spëtzestonn la hora punta; déi modernst Technologie — tecnología punta. Op der Zongespëtzt — en la punta de la lengua.",
+   "E Sommet heescht la cima oder la cumbre; Spëtzen — el encaje. An der Ëmgangssprooch: „Super!“ — ¡Genial!"
+  ],
+  "examples": [
+   {
+    "es": "Se me ha roto la punta del lápiz.",
+    "lv": "D'Spëtzt vu mengem Bläistëft ass ofgebrach."
+   },
+   {
+    "es": "Lo tengo en la punta de la lengua.",
+    "lv": "Et läit mir op der Zongespëtzt."
+   },
+   {
+    "es": "Evita salir en hora punta.",
+    "lv": "Vermeit et, an der Spëtzestonn fortzefueren."
+   },
+   {
+    "es": "Entré de puntillas para no despertarlo.",
+    "lv": "Ech sinn op den Zéiwen erakomm, fir hien net waakreg ze maachen."
+   },
+   {
+    "es": "Llegamos a la cima a mediodía.",
+    "lv": "Um Mëtteg si mir um Sommet ukomm."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la cima",
+    "meaning": "Sommet",
+    "example": "La cima de la montaña. – De Sommet vum Bierg."
+   },
+   {
+    "word": "el extremo",
+    "meaning": "Enn, Rand",
+    "example": "Se sentó al otro extremo de la mesa. – Hien huet sech um aneren Enn vum Dësch gesat."
+   },
+   {
+    "word": "el encaje",
+    "meaning": "Spëtzen",
+    "example": "Un vestido de encaje. – E Kleed aus Spëtzen."
+   }
+  ],
+  "tip": [
+   "Spëtzestonn — la hora punta.",
+   "Op den Zéiwen — de puntillas."
+  ],
+  "important": [
+   "E Sommet ass cima, net punta.",
+   "Hora punta seet een a Spuenien; a Latäinamerika seet een hora pico."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "de puntillas",
+      "la punta",
+      "punta"
+     ],
+     "purple": [
+      "Spëtzt",
+      "Enn"
+     ]
+    },
+    {
+     "blue": [
+      "punta de la lengua",
+      "tecnología punta",
+      "hora punta",
+      "la punta",
+      "punta"
+     ],
+     "purple": [
+      "Spëtzestonn"
+     ]
+    },
+    {
+     "blue": [
+      "el encaje",
+      "la cima",
+      "encaje",
+      "cumbre",
+      "cima"
+     ],
+     "purple": [
+      "Sommet",
+      "Spëtzen",
+      "Super"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "la punta",
+       "punta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Spëtzt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "punta de la lengua",
+       "la punta",
+       "punta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Zongespëtzt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hora punta",
+       "punta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Spëtzestonn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de puntillas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "op den Zéiwen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cima"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sommet"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la cima"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Sommet"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el extremo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Enn",
+       "Rand"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el encaje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Spëtzen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "hora punta",
+      "punta"
+     ]
+    },
+    {
+     "blue": [
+      "de puntillas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "punta",
+      "cima"
+     ]
+    },
+    {
+     "blue": [
+      "Hora punta",
+      "punta"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2701",
+  "level": "B1",
+  "de": "spritzen",
+  "es": "salpicar",
+  "type": "DE",
+  "translation": "sprëtzen",
+  "forms": [
+   "salpicar",
+   "salpicó",
+   "salpica",
+   "salpiques",
+   "salpiqué",
+   "salpicaduras",
+   "rociar",
+   "rocía",
+   "mojar",
+   "chorro",
+   "inyección"
+  ],
+  "explanation": [
+   "Haaptiddi: salpicar heescht sprëtzen oder vollsprëtzen: El coche me salpicó al pasar. Mat wat — d'Präpositioun de oder con: Me salpicó de barro.",
+   "D'Verb ass reegelméisseg, an der Schreifweis gëtt de c virum Buschtaf e zu qu: salpiqué, que salpique. D'Sprëtzer — las salpicaduras.",
+   "Planze mat Waasser oder eppes mat engem Spray besprëtzen — rociar; e Waasserstral — el chorro. Eng Sprëtz ginn — poner una inyección."
+  ],
+  "examples": [
+   {
+    "es": "Un coche pasó y me salpicó de agua.",
+    "lv": "En Auto ass laanschtgefuer an huet mech mat Waasser vollgesprëtzt."
+   },
+   {
+    "es": "El aceite salpica mucho cuando fríes.",
+    "lv": "Den Ueleg sprëtzt staark, wann s du eppes bréits."
+   },
+   {
+    "es": "No salpiques, que mojas el suelo.",
+    "lv": "Sprëtz net ronderëm, du méchs de Buedem naass."
+   },
+   {
+    "es": "Rocía las plantas con agua.",
+    "lv": "Besprëtz d'Planze mat Waasser."
+   },
+   {
+    "es": "La enfermera me puso una inyección.",
+    "lv": "D'Infirmière huet mir eng Sprëtz ginn."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "rociar",
+    "meaning": "besprëtzen",
+    "example": "Rocía la ensalada con aceite. – Besprëtz d'Zalot mat Ueleg."
+   },
+   {
+    "word": "mojar",
+    "meaning": "naass maachen",
+    "example": "No mojes el libro. – Maach d'Buch net naass."
+   },
+   {
+    "word": "el chorro",
+    "meaning": "Stral",
+    "example": "Salía un chorro de agua. – Et ass e Waasserstral erauskomm."
+   }
+  ],
+  "tip": [
+   "Mat wat — d'Präpositioun de: salpicar de barro.",
+   "Eng Sprëtz ginn — poner una inyección."
+  ],
+  "important": [
+   "An der 1. Persoun vum indefinido: salpiqué (c → qu).",
+   "Eng Sprëtz mat Medikamenter gëtt net mat salpicar ausgedréckt, si heescht inyección."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "salpicar",
+      "salpicó"
+     ],
+     "purple": [
+      "sprëtzen"
+     ]
+    },
+    {
+     "blue": [
+      "salpicaduras",
+      "salpiqué"
+     ]
+    },
+    {
+     "blue": [
+      "el chorro",
+      "inyección",
+      "chorro",
+      "rociar"
+     ],
+     "purple": [
+      "Waasserstral"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "salpicó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vollgesprëtzt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salpica"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sprëtzt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salpiques"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sprëtz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Rocía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Besprëtz"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "inyección"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sprëtz"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "rociar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "besprëtzen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mojar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "naass maachen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el chorro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Stral"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "salpicar"
+     ]
+    },
+    {
+     "blue": [
+      "inyección"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "salpiqué"
+     ]
+    },
+    {
+     "blue": [
+      "inyección",
+      "salpicar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2703",
+  "level": "B1",
+  "de": "Sprung",
+  "es": "el salto",
+  "type": "DE",
+  "translation": "Sprong",
+  "forms": [
+   "salto",
+   "saltos",
+   "dar un salto",
+   "de un salto",
+   "salto de altura",
+   "salto de longitud",
+   "saltar",
+   "saltan",
+   "brinco",
+   "grieta",
+   "raja"
+  ],
+  "explanation": [
+   "Haaptiddi: el salto heescht Sprong: dar un salto (sprangen). Am Sport — salto de longitud (Wäitsprong), salto de altura (Héichsprong).",
+   "D'Wuert ass männlech; am Plural los saltos. Sprangen — saltar. Mat engem eenzege Sprong, direkt — de un salto.",
+   "E Rass (am Glas, an der Taass) — la grieta oder la raja. E Waasserfall — salto de agua oder la cascada."
+  ],
+  "examples": [
+   {
+    "es": "El gato dio un salto y subió a la mesa.",
+    "lv": "D'Kaz huet e Sprong gemaach an ass op den Dësch gesprongen."
+   },
+   {
+    "es": "Se levantó de un salto.",
+    "lv": "Hien ass mat engem Sprong opgestanen."
+   },
+   {
+    "es": "Ganó la medalla de oro en salto de altura.",
+    "lv": "Si huet d'Goldmedail am Héichsprong gewonnen."
+   },
+   {
+    "es": "La taza tiene una grieta.",
+    "lv": "D'Taass huet e Rass."
+   },
+   {
+    "es": "Los niños saltan en la cama.",
+    "lv": "D'Kanner sprangen um Bett."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "saltar",
+    "meaning": "sprangen",
+    "example": "Salta la valla. – Sprang iwwer d'Clôture."
+   },
+   {
+    "word": "el brinco",
+    "meaning": "Sprong",
+    "example": "Dio un brinco de alegría. – Hien huet e Sprong vu Freed gemaach."
+   },
+   {
+    "word": "la grieta",
+    "meaning": "Rass",
+    "example": "Hay una grieta en la pared. – An der Mauer ass e Rass."
+   }
+  ],
+  "tip": [
+   "E Sprong maachen — dar un salto.",
+   "Héichsprong — salto de altura."
+  ],
+  "important": [
+   "E Rass ass net salto; hie gëtt grieta oder raja genannt.",
+   "Fir e grousse Fortschrëtt seet een un gran salto adelante."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "salto de longitud",
+      "salto de altura",
+      "dar un salto",
+      "el salto",
+      "salto"
+     ],
+     "purple": [
+      "Sprong"
+     ]
+    },
+    {
+     "blue": [
+      "de un salto",
+      "saltos",
+      "saltar",
+      "salto"
+     ],
+     "purple": [
+      "Sprangen"
+     ]
+    },
+    {
+     "blue": [
+      "la grieta",
+      "grieta",
+      "salto",
+      "raja"
+     ],
+     "purple": [
+      "Rass"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "salto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sprong"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "de un salto",
+       "salto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mat engem Sprong"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salto de altura",
+       "salto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Héichsprong"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "grieta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Rass"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "saltan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sprangen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "saltar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sprangen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el brinco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Sprong"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la grieta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Rass"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "dar un salto",
+      "salto"
+     ]
+    },
+    {
+     "blue": [
+      "salto de altura",
+      "salto"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "grieta",
+      "salto",
+      "raja"
+     ]
+    },
+    {
+     "blue": [
+      "salto"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2727",
+  "level": "B1",
+  "de": "stärken",
+  "es": "fortalecer",
+  "type": "IRREG",
+  "translation": "stäerken",
+  "forms": [
+   "fortalecer",
+   "fortalece",
+   "fortaleció",
+   "fortalezco",
+   "fortalezca",
+   "reforzar",
+   "reforzado",
+   "refuerzan",
+   "fuerte",
+   "fuerza",
+   "debilitar"
+  ],
+  "explanation": [
+   "Haaptiddi: fortalecer heescht stäerken: El deporte fortalece los músculos. Mam Pronome se heescht et, méi staark ze ginn.",
+   "D'Verb ass nëmme virum o an a onreegelméisseg: fortalezco; am subjuntivo que fortalezca. Déi aner Forme si reegelméisseg: fortaleces, fortaleció.",
+   "Fir eng Konstruktioun oder e Sécherheetsdéngscht ze verstäerken, benotzt ee reforzar (o → ue: refuerzo). Staark — fuerte; Kraaft — la fuerza."
+  ],
+  "examples": [
+   {
+    "es": "La fruta fortalece las defensas.",
+    "lv": "Uebst stäerkt d'Immunsystem."
+   },
+   {
+    "es": "Hago pesas para fortalecer la espalda.",
+    "lv": "Ech hiewe Gewiichter, fir mäi Réck ze stäerken."
+   },
+   {
+    "es": "La crisis fortaleció nuestra amistad.",
+    "lv": "D'Kris huet eis Frëndschaft gestäerkt."
+   },
+   {
+    "es": "Es importante que el niño fortalezca los músculos.",
+    "lv": "Et ass wichteg, datt d'Kand seng Muskele stäerkt."
+   },
+   {
+    "es": "Han reforzado la seguridad en el aeropuerto.",
+    "lv": "Si hunn d'Sécherheet um Fluchhafe verstäerkt."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "reforzar",
+    "meaning": "verstäerken",
+    "example": "Refuerzan la puerta. – Si verstäerken d'Dier."
+   },
+   {
+    "word": "fuerte",
+    "meaning": "staark",
+    "example": "Es muy fuerte. – Hien ass ganz staark."
+   },
+   {
+    "word": "debilitar",
+    "meaning": "schwächen",
+    "example": "El estrés debilita el cuerpo. – De Stress schwächt de Kierper."
+   }
+  ],
+  "tip": [
+   "D'Immunsystem stäerken — fortalecer las defensas.",
+   "De Géigendeel ass debilitar."
+  ],
+  "important": [
+   "Am presente schreift ee fortalezco (zc), net fortaleco.",
+   "Bei reforzar gëtt den o zu ue: refuerzo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fortalecer",
+      "fortalece"
+     ],
+     "purple": [
+      "stäerken"
+     ]
+    },
+    {
+     "blue": [
+      "fortalezca",
+      "fortalezco",
+      "fortaleció"
+     ]
+    },
+    {
+     "blue": [
+      "reforzar",
+      "fuerza",
+      "fuerte"
+     ],
+     "purple": [
+      "verstäerken"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fortalece"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stäerkt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fortalecer"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stäerken"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fortaleció"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gestäerkt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fortalezca"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stäerkt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reforzado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "verstäerkt"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "reforzar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "verstäerken"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "fuerte"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "staark"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "debilitar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "schwächen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "fortalecer"
+     ]
+    },
+    {
+     "blue": [
+      "debilitar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "fortalezco"
+     ]
+    },
+    {
+     "blue": [
+      "reforzar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2755",
+  "level": "B1",
+  "de": "Stift",
+  "es": "el lápiz • el instrumento de escritura",
+  "type": "DE",
+  "translation": "Bläistëft; Stëft",
+  "forms": [
+   "lápiz",
+   "lápices",
+   "instrumento de escritura",
+   "bolígrafo",
+   "boli",
+   "rotulador",
+   "pluma",
+   "portaminas",
+   "lápiz de labios"
+  ],
+  "explanation": [
+   "Haaptiddi: e Bläistëft — el lápiz; all Zort vu Geschier fir ze schreiwen — el instrumento de escritura (dat ass e formelle Begrëff, dee seele benotzt gëtt). Am Alldag nennt een all eenzelt Schreifinstrument beim Numm.",
+   "E Bic — el bolígrafo (an der Ëmgangssprooch el boli); e Filzstëft — el rotulador; eng Fieder — la pluma; en Drockbläistëft — el portaminas.",
+   "Faarweg Bläistëfter — lápices de colores. E Lëppestëft — el lápiz de labios."
+  ],
+  "examples": [
+   {
+    "es": "¿Tienes un boli?",
+    "lv": "Hues du e Bic?"
+   },
+   {
+    "es": "Firme con bolígrafo azul, por favor.",
+    "lv": "Ënnerschreift mat engem bloe Bic, wannechgelift."
+   },
+   {
+    "es": "Subraya las palabras con un rotulador.",
+    "lv": "Ënnersträich d'Wierder mat engem Filzstëft."
+   },
+   {
+    "es": "Mi abuelo escribía con pluma.",
+    "lv": "Mäi Bopa huet mat enger Fieder geschriwwen."
+   },
+   {
+    "es": "Se ha comprado un lápiz de labios rojo.",
+    "lv": "Si huet sech e roude Lëppestëft kaaft."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el bolígrafo",
+    "meaning": "Bic",
+    "example": "Se me ha acabado el bolígrafo. – A mengem Bic ass keng Tënt méi."
+   },
+   {
+    "word": "el rotulador",
+    "meaning": "Filzstëft",
+    "example": "Son rotuladores de colores. – Dat si faarweg Filzstëfter."
+   },
+   {
+    "word": "el portaminas",
+    "meaning": "Drockbläistëft",
+    "example": "Uso un portaminas para dibujar. – Ech benotzen en Drockbläistëft fir ze zeechnen."
+   }
+  ],
+  "tip": [
+   "Bic — bolígrafo, an der Ëmgangssprooch boli.",
+   "Lëppestëft — lápiz de labios."
+  ],
+  "important": [
+   "Am Plural heescht et lápices (z → c).",
+   "Pluma ass eng Fieder fir mat Tënt ze schreiwen (och d'Fieder vun engem Vull), net e Bic."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el instrumento de escritura",
+      "instrumento de escritura",
+      "el lápiz",
+      "lápiz"
+     ],
+     "purple": [
+      "Bläistëft",
+      "Geschier fir ze schreiwen"
+     ]
+    },
+    {
+     "blue": [
+      "el portaminas",
+      "el bolígrafo",
+      "el rotulador",
+      "portaminas",
+      "bolígrafo",
+      "rotulador",
+      "pluma",
+      "boli"
+     ]
+    },
+    {
+     "blue": [
+      "lápiz de labios",
+      "el lápiz",
+      "lápices",
+      "lápiz"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "boli"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Bic"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bolígrafo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Bic"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rotulador"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Filzstëft"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pluma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Fieder"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lápiz de labios",
+       "lápiz"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Lëppestëft"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el bolígrafo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Bic"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el rotulador"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Filzstëft"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el portaminas"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Drockbläistëft"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "bolígrafo",
+      "boli"
+     ]
+    },
+    {
+     "blue": [
+      "lápiz de labios",
+      "lápiz"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "lápices"
+     ]
+    },
+    {
+     "blue": [
+      "Pluma"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2756",
+  "level": "B1",
+  "de": "stiften",
+  "es": "instituir",
+  "type": "IRREG",
+  "translation": "stëften; grënnen",
+  "forms": [
+   "instituir",
+   "instituyó",
+   "instituyeron",
+   "instituyo",
+   "instituyendo",
+   "fundar",
+   "fundó",
+   "donar",
+   "donó",
+   "fundación",
+   "institución",
+   "establecer"
+  ],
+  "explanation": [
+   "Haaptiddi: instituir heescht stëften oder aféieren (e Präis, eng Traditioun, eng Uerdnung): Instituyeron un premio para jóvenes escritores. Et ass e formellt Wuert.",
+   "D'Verb gëtt wéi construir konjugéiert — mat y virun de Vokaler a, e an o: instituyo, instituyes, instituye, instituimos, instituís, instituyen; am indefinido instituyó, instituyeron; am gerundio instituyendo.",
+   "Eng Firma oder Organisatioun grënnen — fundar; spenden — donar. Eng Stëftung — la fundación; eng Institutioun — la institución."
+  ],
+  "examples": [
+   {
+    "es": "El ayuntamiento instituyó un premio de poesía.",
+    "lv": "D'Gemeng huet e Präis fir Poesie gestëft."
+   },
+   {
+    "es": "La fiesta se instituyó hace dos siglos.",
+    "lv": "D'Fest ass virun zwee Joerhonnerten agefouert ginn."
+   },
+   {
+    "es": "Fundó una empresa con su hermano.",
+    "lv": "Hien huet mat sengem Brudder eng Firma gegrënnt."
+   },
+   {
+    "es": "Donó todo su dinero a una fundación.",
+    "lv": "Si huet all hir Suen enger Stëftung gespent."
+   },
+   {
+    "es": "La universidad es una institución pública.",
+    "lv": "D'Universitéit ass eng ëffentlech Institutioun."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "fundar",
+    "meaning": "grënnen",
+    "example": "Fundaron el club hace cien años. – Si hunn de Veräin virun honnert Joer gegrënnt."
+   },
+   {
+    "word": "donar",
+    "meaning": "spenden",
+    "example": "Dona sangre cada año. – Hie spent all Joer Blutt."
+   },
+   {
+    "word": "establecer",
+    "meaning": "festleeën, aféieren",
+    "example": "Establecieron nuevas normas. – Si hunn nei Reegelen agefouert."
+   }
+  ],
+  "tip": [
+   "E Präis stëften — instituir un premio.",
+   "Spenden — donar."
+  ],
+  "important": [
+   "Den indefinido mat y: instituyó, instituyeron.",
+   "Fir eng Firma ze grënnen, benotzt ee fundar, net instituir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Instituyeron",
+      "instituir"
+     ],
+     "purple": [
+      "stëften"
+     ]
+    },
+    {
+     "blue": [
+      "instituyendo",
+      "instituyeron",
+      "instituyo",
+      "instituyó"
+     ]
+    },
+    {
+     "blue": [
+      "institución",
+      "fundación",
+      "fundar",
+      "donar"
+     ],
+     "purple": [
+      "grënnen"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "instituyó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gestëft"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "instituyó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "agefouert ginn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Fundó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gegrënnt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fundación",
+       "Donó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Stëftung",
+       "gespent"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "institución"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Institutioun"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "fundar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "grënnen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "donar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "spenden"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "establecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "festleeën",
+       "aféieren"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "instituir"
+     ]
+    },
+    {
+     "blue": [
+      "donar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "instituyeron",
+      "instituyó"
+     ]
+    },
+    {
+     "blue": [
+      "instituir",
+      "fundar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2759",
+  "level": "B1",
+  "de": "stillen",
+  "es": "amamantar",
+  "type": "DE",
+  "translation": "stëllen",
+  "forms": [
+   "amamantar",
+   "amamanta",
+   "amamantó",
+   "dar el pecho",
+   "da el pecho",
+   "dar de mamar",
+   "lactancia",
+   "biberón",
+   "calmar la sed",
+   "calmar"
+  ],
+  "explanation": [
+   "Haaptiddi: amamantar heescht stëllen (e Puppelchen un der Broscht nieren): Amamanta a su bebé. Am Alldag seet een och dar el pecho oder dar de mamar.",
+   "D'Verb ass reegelméisseg. D'Stëllen — la lactancia: la lactancia materna. Eng Fläsch fir de Puppelchen — el biberón.",
+   "Den Duuscht läschen — calmar la sed. Eng Bluddung stoppen — detener la hemorragia."
+  ],
+  "examples": [
+   {
+    "es": "Amamantó a sus dos hijos.",
+    "lv": "Si huet hir zwee Kanner gestëllt."
+   },
+   {
+    "es": "¿Hay un sitio para dar el pecho?",
+    "lv": "Gëtt et hei eng Plaz, fir de Puppelchen ze stëllen?"
+   },
+   {
+    "es": "Le damos el biberón por la noche.",
+    "lv": "Nuets gi mir him d'Fläsch."
+   },
+   {
+    "es": "La lactancia materna es buena para el bebé.",
+    "lv": "D'Stëllen ass gutt fir de Puppelchen."
+   },
+   {
+    "es": "Bebí agua para calmar la sed.",
+    "lv": "Ech hu Waasser gedronk, fir den Duuscht ze läschen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dar el pecho",
+    "meaning": "stëllen",
+    "example": "Todavía le da el pecho. – Si stëllt de Puppelchen nach ëmmer."
+   },
+   {
+    "word": "el biberón",
+    "meaning": "Fläsch (fir de Puppelchen)",
+    "example": "Prepara el biberón. – Maach d'Fläsch prett."
+   },
+   {
+    "word": "calmar",
+    "meaning": "läschen, berouegen",
+    "example": "Esto calma el dolor. – Dat mécht d'Péng méi liicht."
+   }
+  ],
+  "tip": [
+   "Stëllen — dar el pecho.",
+   "Den Duuscht läschen — calmar la sed."
+  ],
+  "important": [
+   "Amamantar ass e méi formellt Wuert; am Alldag — dar el pecho.",
+   "Den Duuscht läscht ee mat calmar, net mat amamantar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "dar el pecho",
+      "dar de mamar",
+      "amamantar",
+      "Amamanta"
+     ],
+     "purple": [
+      "stëllen"
+     ]
+    },
+    {
+     "blue": [
+      "el biberón",
+      "lactancia",
+      "biberón"
+     ],
+     "purple": [
+      "Stëllen",
+      "Fläsch"
+     ]
+    },
+    {
+     "blue": [
+      "calmar la sed",
+      "calmar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Amamantó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gestëllt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dar el pecho"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "stëllen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "biberón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Fläsch"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lactancia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Stëllen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "calmar la sed",
+       "calmar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Duuscht ze läschen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dar el pecho"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stëllen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el biberón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Fläsch"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "calmar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "läschen",
+       "berouegen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "dar el pecho"
+     ]
+    },
+    {
+     "blue": [
+      "calmar la sed",
+      "calmar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "dar el pecho",
+      "Amamantar"
+     ]
+    },
+    {
+     "blue": [
+      "amamantar",
+      "calmar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2766",
+  "level": "B1",
+  "de": "stöhnen",
+  "es": "gemir",
+  "type": "IRREG",
+  "translation": "keimen; jéimeren",
+  "forms": [
+   "gemir",
+   "gemía",
+   "gimió",
+   "gimo",
+   "gime",
+   "gimiendo",
+   "gima",
+   "gemido",
+   "gemidos",
+   "quejarse",
+   "queja",
+   "suspirar",
+   "suspiró",
+   "chirriar"
+  ],
+  "explanation": [
+   "Haaptiddi: gemir heescht keimen oder jéimeren: El herido gemía de dolor.",
+   "Beim Konjugéiere gëtt aus e den i: gimo, gimes, gime, gemimos, gemís, gimen; am indefinido gimió, gimieron; am gerundio gimiendo; am subjuntivo que gima. D'Jéimeren — el gemido.",
+   "Sech iwwer Péng bekloen — quejarse; keimen — suspirar; quiitschen (Dieren) — chirriar."
+  ],
+  "examples": [
+   {
+    "es": "El perro gemía en la puerta.",
+    "lv": "Den Hond huet bei der Dier gejéimert."
+   },
+   {
+    "es": "Se oían gemidos en la habitación de al lado.",
+    "lv": "Et huet een am Niewenzëmmer Jéimeren héieren."
+   },
+   {
+    "es": "Gimió al levantar la caja.",
+    "lv": "Hien huet gejéimert, wéi hien d'Këscht gehuewen huet."
+   },
+   {
+    "es": "El enfermo se queja toda la noche.",
+    "lv": "De Kranke beklot sech déi ganz Nuecht."
+   },
+   {
+    "es": "Suspiró y se fue.",
+    "lv": "Si huet gekeimt an ass fortgaangen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "quejarse",
+    "meaning": "sech bekloen",
+    "example": "Se queja de dolor de espalda. – Hie beklot sech iwwer Péng am Réck."
+   },
+   {
+    "word": "suspirar",
+    "meaning": "keimen",
+    "example": "Suspira de alivio. – Si keimt erliichtert."
+   },
+   {
+    "word": "el gemido",
+    "meaning": "Jéimeren",
+    "example": "Fue un gemido de dolor. – Et war e Jéimere vu Péng."
+   }
+  ],
+  "tip": [
+   "Vu Péng jéimeren — gemir de dolor.",
+   "Keimen — suspirar."
+  ],
+  "important": [
+   "Beim Konjugéiere gëtt aus e den i: gime, gimió, gimiendo.",
+   "Eng Dier quiitscht — chirría, net gime."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "gemía",
+      "gemir"
+     ],
+     "purple": [
+      "keimen",
+      "jéimeren"
+     ]
+    },
+    {
+     "blue": [
+      "el gemido",
+      "gimiendo",
+      "gemido",
+      "gimió",
+      "gime",
+      "gimo",
+      "gima"
+     ]
+    },
+    {
+     "blue": [
+      "chirriar",
+      "quejarse",
+      "suspirar"
+     ],
+     "purple": [
+      "Sech iwwer Péng bekloen",
+      "keimen",
+      "quiitschen"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "gemía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gejéimert"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gemidos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Jéimeren"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Gimió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gejéimert"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "queja"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "beklot sech"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Suspiró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gekeimt"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "quejarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sech bekloen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "suspirar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "keimen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el gemido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Jéimeren"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "gemir"
+     ]
+    },
+    {
+     "blue": [
+      "suspirar"
+     ],
+     "purple": [
+      "Keimen"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "gimiendo",
+      "gimió",
+      "gime"
+     ]
+    },
+    {
+     "blue": [
+      "gime"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2785",
+  "level": "B1",
+  "de": "strecken",
+  "es": "extender",
+  "type": "IRREG",
+  "translation": "strecken",
+  "forms": [
+   "extender",
+   "extiende",
+   "extendimos",
+   "se extendió",
+   "extiendo",
+   "extienda",
+   "extenderse",
+   "estirar",
+   "estiro",
+   "ampliar",
+   "ampliado",
+   "desplegar"
+  ],
+  "explanation": [
+   "Haaptiddi: extender heescht strecken oder ausbreeden: Extiende el brazo. Och ausbreeden oder verdeelen: extender el mantel, extender la crema.",
+   "Am presente gëtt aus e den ie: extiendo, extiendes, extiende, extendemos, extendéis, extienden; am subjuntivo que extienda. Den indefinido ass reegelméisseg: extendió.",
+   "Extenderse heescht, sech auszebreeden: El fuego se extendió rápidamente. Sech strecken — estirarse; en Delai verlängeren — ampliar el plazo."
+  ],
+  "examples": [
+   {
+    "es": "Extiende los brazos y respira hondo.",
+    "lv": "Streck d'Äerm aus an huel déif Loft."
+   },
+   {
+    "es": "Extendimos el mapa sobre la mesa.",
+    "lv": "Mir hunn d'Kaart op den Dësch ausgebreet."
+   },
+   {
+    "es": "La noticia se extendió por todo el pueblo.",
+    "lv": "D'Noriicht huet sech am ganzen Duerf verbreet."
+   },
+   {
+    "es": "Me estiro un poco antes de correr.",
+    "lv": "Ech strecke mech e bëssen, éier ech lafe ginn."
+   },
+   {
+    "es": "Han ampliado el plazo una semana.",
+    "lv": "Si hunn den Delai ëm eng Woch verlängert."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "estirar",
+    "meaning": "strecken, sech strecken",
+    "example": "Estira las piernas. – Streck d'Been."
+   },
+   {
+    "word": "ampliar",
+    "meaning": "vergréisseren, verlängeren",
+    "example": "Ampliaron la tienda. – Si hunn de Buttek vergréissert."
+   },
+   {
+    "word": "desplegar",
+    "meaning": "opklappen, ausbreeden",
+    "example": "Despliega el mapa. – Klapp d'Kaart op."
+   }
+  ],
+  "tip": [
+   "Den Aarm ausstrecken — extender el brazo.",
+   "Sech verbreeden — extenderse."
+  ],
+  "important": [
+   "Am presente steet ie: extiendo, extiende; net extendo.",
+   "Fir de Kierper ze strecken, benotzt een estirarse."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "extender",
+      "Extiende"
+     ],
+     "purple": [
+      "strecken"
+     ]
+    },
+    {
+     "blue": [
+      "extienda",
+      "extiende",
+      "extiendo"
+     ]
+    },
+    {
+     "blue": [
+      "se extendió",
+      "Extenderse",
+      "ampliar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Extiende"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Streck"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Extendimos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ausgebreet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "se extendió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "verbreet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estiro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "strecke mech"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "ampliado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "verlängert"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "estirar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "strecken",
+       "sech strecken"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ampliar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vergréisseren",
+       "verlängeren"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "desplegar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "opklappen",
+       "ausbreeden"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "extender"
+     ]
+    },
+    {
+     "blue": [
+      "extenderse"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "extiende",
+      "extiendo"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "b1:2787",
+  "level": "B1",
+  "de": "streichen",
+  "es": "suprimir",
+  "type": "DE",
+  "translation": "duerchsträichen; sträichen",
+  "forms": [
+   "suprimir",
+   "suprimió",
+   "suprimido",
+   "tachar",
+   "tacha",
+   "borrar",
+   "cancelar",
+   "cancelaron",
+   "suspender",
+   "pintar",
+   "pintamos"
+  ],
+  "explanation": [
+   "Haaptiddi: suprimir heescht sträichen, eraushuelen oder ofschafen: Han suprimido dos párrafos del texto. Et ass e formellt Wuert.",
+   "D'Verb ass reegelméisseg. Mat enger Linn duerchsträichen — tachar: Tacha la palabra incorrecta. Läschen — borrar.",
+   "Fir e Fluch oder eng Veranstaltung ofzesoen, benotzt ee cancelar oder suspender. Eng Mauer molen — pintar."
+  ],
+  "examples": [
+   {
+    "es": "El editor suprimió el último capítulo.",
+    "lv": "De Redakter huet dat lescht Kapitel gestrach."
+   },
+   {
+    "es": "Han suprimido varias líneas de autobús.",
+    "lv": "Si hunn e puer Buslinnen ofgeschaaft."
+   },
+   {
+    "es": "Tacha lo que no corresponda.",
+    "lv": "Sträich dat, wat net zoutrëfft, duerch."
+   },
+   {
+    "es": "Cancelaron el vuelo por la niebla.",
+    "lv": "Si hunn de Fluch wéinst dem Niwwel ofgesot."
+   },
+   {
+    "es": "Este fin de semana pintamos la cocina.",
+    "lv": "Dëse Weekend mole mir d'Kichen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "tachar",
+    "meaning": "duerchsträichen",
+    "example": "Tacha tu nombre de la lista. – Sträich däin Numm op der Lëscht duerch."
+   },
+   {
+    "word": "borrar",
+    "meaning": "läschen",
+    "example": "Borra la pizarra. – Wësch d'Tafel of."
+   },
+   {
+    "word": "cancelar",
+    "meaning": "ofsoen",
+    "example": "Han cancelado el concierto. – Si hunn de Concert ofgesot."
+   }
+  ],
+  "tip": [
+   "Sträich dat duerch, wat net zoutrëfft — Tache lo que no corresponda.",
+   "E Fluch ofsoen — cancelar un vuelo."
+  ],
+  "important": [
+   "Mat engem Stëft duerchsträichen — tachar; suprimir — ofschafen, eraushuelen.",
+   "Mat engem Pinsel molen — pintar, net suprimir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "suprimido",
+      "suprimir"
+     ],
+     "purple": [
+      "sträichen"
+     ]
+    },
+    {
+     "blue": [
+      "tachar",
+      "borrar",
+      "Tacha"
+     ]
+    },
+    {
+     "blue": [
+      "suspender",
+      "cancelar",
+      "pintar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "suprimió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gestrach"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suprimido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ofgeschaaft"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Tacha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sträich"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cancelaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ofgesot"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pintamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mole"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "tachar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "duerchsträichen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "borrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "läschen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cancelar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ofsoen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {},
+    {
+     "blue": [
+      "cancelar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "suprimir",
+      "tachar"
+     ]
+    },
+    {
+     "blue": [
+      "suprimir",
+      "pintar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2801",
+  "level": "B1",
+  "de": "Strom",
+  "es": "la corriente eléctrica",
+  "type": "DE",
+  "translation": "Stroum",
+  "forms": [
+   "corriente eléctrica",
+   "corriente",
+   "la luz",
+   "electricidad",
+   "enchufe",
+   "al corriente",
+   "corriente de aire",
+   "calambre"
+  ],
+  "explanation": [
+   "Haaptiddi: la corriente eléctrica heescht elektresche Stroum: Desconecta la corriente antes de tocar los cables. A Spuenien nennt een de Stroum am Alldag dacks la luz: la factura de la luz.",
+   "La corriente heescht och d'Stréimung am Floss oder den Duerchzuch: una corriente de aire. Um Lafende sinn — estar al corriente.",
+   "Elektrizitéit — la electricidad; eng Steckdous — el enchufe. E Stroumschlag ginn (en Apparat, e Kabel) — dar calambre: Este aparato da calambre."
+  ],
+  "examples": [
+   {
+    "es": "No toques los cables, hay corriente.",
+    "lv": "Pak d'Kabelen net un, si stinn ënner Stroum."
+   },
+   {
+    "es": "Este mes la factura de la luz es muy alta.",
+    "lv": "Dëse Mount ass d'Stroumrechnung ganz héich."
+   },
+   {
+    "es": "Cierra la ventana, que hay corriente.",
+    "lv": "Maach d'Fënster zou, et ass Duerchzuch."
+   },
+   {
+    "es": "La corriente del río es muy fuerte.",
+    "lv": "D'Stréimung vum Floss ass ganz staark."
+   },
+   {
+    "es": "Me mantienen al corriente de todo.",
+    "lv": "Si hale mech iwwer alles um Lafenden."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la luz",
+    "meaning": "Liicht; Stroum (Ëmgangssprooch)",
+    "example": "Se ha ido la luz. – De Stroum ass fort."
+   },
+   {
+    "word": "el enchufe",
+    "meaning": "Steckdous",
+    "example": "¿Dónde hay un enchufe? – Wou ass eng Steckdous?"
+   },
+   {
+    "word": "la electricidad",
+    "meaning": "Elektrizitéit",
+    "example": "Hay que ahorrar electricidad. – Et muss ee Stroum spueren."
+   }
+  ],
+  "tip": [
+   "Stroumrechnung — la factura de la luz.",
+   "Duerchzuch — una corriente de aire."
+  ],
+  "important": [
+   "A Spuenie seet een, wann de Stroum ausfält: Se ha ido la luz.",
+   "Corriente ass och en Adjektiv — gewéinlech: un día corriente."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la corriente eléctrica",
+      "corriente eléctrica",
+      "corriente",
+      "la luz",
+      "luz"
+     ],
+     "purple": [
+      "Stroum"
+     ]
+    },
+    {
+     "blue": [
+      "corriente de aire",
+      "al corriente",
+      "corriente"
+     ],
+     "purple": [
+      "Duerchzuch"
+     ]
+    },
+    {
+     "blue": [
+      "la electricidad",
+      "electricidad",
+      "el enchufe",
+      "calambre",
+      "enchufe"
+     ],
+     "purple": [
+      "Elektrizitéit"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "corriente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Stroum"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "la luz",
+       "luz"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Stroumrechnung"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "corriente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Duerchzuch"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "corriente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Stréimung"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "al corriente",
+       "corriente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "um Lafenden"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la luz"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Liicht",
+       "Stroum"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el enchufe"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Steckdous"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la electricidad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Elektrizitéit"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "la luz",
+      "luz"
+     ]
+    },
+    {
+     "blue": [
+      "corriente de aire",
+      "corriente"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la luz",
+      "luz"
+     ]
+    },
+    {
+     "blue": [
+      "Corriente",
+      "corriente"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2802",
+  "level": "B1",
+  "de": "strömen",
+  "es": "fluir",
+  "type": "IRREG",
+  "translation": "stréimen",
+  "forms": [
+   "fluir",
+   "fluye",
+   "fluyen",
+   "fluyó",
+   "fluyendo",
+   "fluían",
+   "fluido",
+   "flujo",
+   "correr",
+   "brotar",
+   "acudir en masa",
+   "fluidez"
+  ],
+  "explanation": [
+   "Haaptiddi: fluir heescht stréimen oder fléissen: El agua fluye entre las rocas. Och eppes, wat fléissend verleeft: La conversación fluía.",
+   "D'Verb gëtt mat y virun de Vokaler a, e an o konjugéiert: fluyo, fluyes, fluye, fluimos, fluís, fluyen; am indefinido fluyó, fluyeron; am gerundio fluyendo.",
+   "E Stroum — el flujo; fléissend — fluido: Habla un español fluido. D'Leit stréimen a Masse bäi — acudir en masa."
+  ],
+  "examples": [
+   {
+    "es": "El río fluye hacia el mar.",
+    "lv": "De Floss fléisst a Richtung Mier."
+   },
+   {
+    "es": "Por la mañana el tráfico fluye bien.",
+    "lv": "Moies fléisst de Verkéier gutt."
+   },
+   {
+    "es": "Las ideas fluían durante la reunión.",
+    "lv": "D'Iddie sinn an der Sëtzung eng no där anerer gefloss."
+   },
+   {
+    "es": "Habla un español muy fluido.",
+    "lv": "Hie schwätzt ganz fléissend Spuenesch."
+   },
+   {
+    "es": "Miles de personas acudieron en masa al concierto.",
+    "lv": "Dausende Leit sinn a Massen op de Concert komm."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "correr",
+    "meaning": "fléissen",
+    "example": "El agua corre por la calle. – D'Waasser leeft d'Strooss erof."
+   },
+   {
+    "word": "el flujo",
+    "meaning": "Stroum",
+    "example": "Hay un gran flujo de turistas. – Et gëtt e grousse Stroum vun Touristen."
+   },
+   {
+    "word": "brotar",
+    "meaning": "erausfléissen, erauslafen",
+    "example": "Brota agua de la roca. – Aus dem Fiels leeft Waasser eraus."
+   }
+  ],
+  "tip": [
+   "Fléissend Spuenesch — un español fluido.",
+   "De Verkéier fléisst — el tráfico fluye."
+  ],
+  "important": [
+   "D'Verb gëtt mat y konjugéiert: fluye, fluyó, fluyendo.",
+   "Fléissend schwätzen — hablar con fluidez."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fluye",
+      "fluir"
+     ],
+     "purple": [
+      "stréimen"
+     ]
+    },
+    {
+     "blue": [
+      "fluyendo",
+      "fluyen",
+      "fluye",
+      "fluyó"
+     ]
+    },
+    {
+     "blue": [
+      "acudir en masa",
+      "el flujo",
+      "fluido",
+      "flujo"
+     ],
+     "purple": [
+      "fléissend"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fluye"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fléisst"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fluye"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fléisst"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fluían"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gefloss"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fluido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fléissend"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acudieron en masa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "a Massen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "correr"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fléissen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el flujo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Stroum"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "brotar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "erausfléissen",
+       "erauslafen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "fluido"
+     ]
+    },
+    {
+     "blue": [
+      "fluye"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "fluyendo",
+      "fluye",
+      "fluyó"
+     ]
+    },
+    {
+     "blue": [
+      "fluidez"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2826",
+  "level": "B1",
+  "de": "Symptom",
+  "es": "el síntoma",
+  "type": "GENDER",
+  "translation": "Symptom",
+  "forms": [
+   "síntoma",
+   "síntomas",
+   "señal",
+   "el coma",
+   "la coma",
+   "trauma",
+   "edema"
+  ],
+  "explanation": [
+   "Haaptiddi: el síntoma heescht Symptom oder Zeechen. D'Wuert ass männlech, obwuel et op -a ophält: un síntoma claro, los síntomas.",
+   "D'Adjektiver sinn och männlech: síntomas leves, un síntoma raro. Et schreift ee mat engem Accent um í.",
+   "Och aner medezinesch Wierder vu griichescher Hierkonft si männlech: el trauma, el edema, el coma (Koma; mee la coma — Komma)."
+  ],
+  "examples": [
+   {
+    "es": "¿Qué síntomas tiene?",
+    "lv": "Wat fir Symptomer hutt Dir?"
+   },
+   {
+    "es": "Fiebre y tos son los síntomas más comunes.",
+    "lv": "Féiwer an Houscht sinn déi heefegst Symptomer."
+   },
+   {
+    "es": "Tiene síntomas leves, nada grave.",
+    "lv": "Hien huet liicht Symptomer, näischt Eeschtes."
+   },
+   {
+    "es": "El cansancio puede ser un síntoma de estrés.",
+    "lv": "Middegkeet kann e Symptom vu Stress sinn."
+   },
+   {
+    "es": "Estuvo dos días en coma.",
+    "lv": "Hie louch zwee Deeg am Koma."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la señal",
+    "meaning": "Zeechen",
+    "example": "Es buena señal. – Dat ass e gutt Zeechen."
+   },
+   {
+    "word": "el coma",
+    "meaning": "Koma (Medezin)",
+    "example": "Salió del coma. – Hien ass aus dem Koma erwächt."
+   },
+   {
+    "word": "la coma",
+    "meaning": "Komma",
+    "example": "Pon una coma aquí. – Setz e Komma heihin."
+   }
+  ],
+  "tip": [
+   "Wat fir Symptomer hutt Dir? — ¿Qué síntomas tiene?",
+   "E gutt Zeechen — buena señal."
+  ],
+  "important": [
+   "D'Adjektiv ass männlech: un síntoma raro (net rara).",
+   "El coma — Koma, la coma — Komma."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el síntoma",
+      "síntomas",
+      "síntoma"
+     ],
+     "purple": [
+      "Symptom"
+     ]
+    },
+    {
+     "blue": [
+      "síntomas",
+      "síntoma"
+     ]
+    },
+    {
+     "blue": [
+      "la coma",
+      "el coma",
+      "trauma",
+      "edema",
+      "coma"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "síntomas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Symptomer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "síntomas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Symptomer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "síntomas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Symptomer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "síntoma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Symptom"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "coma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Koma"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la señal"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Zeechen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el coma"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Koma"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la coma"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Komma"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "síntomas"
+     ]
+    },
+    {
+     "blue": [
+      "señal"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "síntoma"
+     ]
+    },
+    {
+     "blue": [
+      "la coma",
+      "El coma",
+      "coma"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2853",
+  "level": "B1",
+  "de": "Tau",
+  "es": "el rocío",
+  "type": "DE",
+  "translation": "Da",
+  "forms": [
+   "rocío",
+   "gotas de rocío",
+   "escarcha",
+   "helada",
+   "niebla",
+   "rociar"
+  ],
+  "explanation": [
+   "Haaptiddi: el rocío heescht Da: Por la mañana la hierba está cubierta de rocío.",
+   "D'Wuert ass männlech; de Plural gëtt bal ni benotzt. Rocío ass och e verbreete Fraennumm a Spuenien.",
+   "Bromee — la escarcha; Frascht — la helada; Niwwel — la niebla. Besprëtzen — rociar."
+  ],
+  "examples": [
+   {
+    "es": "Caminamos descalzos sobre el rocío.",
+    "lv": "Mir si buerféiss iwwer den Da gaangen."
+   },
+   {
+    "es": "Las gotas de rocío brillan al sol.",
+    "lv": "D'Drëpse vum Da blénken an der Sonn."
+   },
+   {
+    "es": "Esta mañana había escarcha en los coches.",
+    "lv": "Haut de Moie war Bromee op den Autoen."
+   },
+   {
+    "es": "Anoche cayó una helada.",
+    "lv": "Haut Nuecht huet et gefruer."
+   },
+   {
+    "es": "Hay mucha niebla en la carretera.",
+    "lv": "Op der Strooss ass décken Niwwel."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la escarcha",
+    "meaning": "Bromee",
+    "example": "El campo está blanco de escarcha. – D'Feld ass wäiss vum Bromee."
+   },
+   {
+    "word": "la helada",
+    "meaning": "Frascht",
+    "example": "La helada estropeó las flores. – De Frascht huet d'Blumme futti gemaach."
+   },
+   {
+    "word": "la niebla",
+    "meaning": "Niwwel",
+    "example": "Es una niebla espesa. – Et ass en décken Niwwel."
+   }
+  ],
+  "tip": [
+   "Drëpse vum Da — gotas de rocío.",
+   "Bromee — la escarcha."
+  ],
+  "important": [
+   "Rocío ass männlech: el rocío.",
+   "D'Betounung läit um í: ro-CÍ-o."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el rocío",
+      "rocío"
+     ],
+     "purple": [
+      "Da"
+     ]
+    },
+    {
+     "blue": [
+      "Rocío"
+     ]
+    },
+    {
+     "blue": [
+      "la escarcha",
+      "la niebla",
+      "la helada",
+      "escarcha",
+      "niebla",
+      "rociar",
+      "helada"
+     ],
+     "purple": [
+      "Frascht",
+      "Niwwel"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "el rocío",
+       "rocío"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Da"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gotas de rocío",
+       "rocío"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Drëpse vum Da"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escarcha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Bromee"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "helada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gefruer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "niebla"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Niwwel"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la escarcha"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Bromee"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la helada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Frascht"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la niebla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Niwwel"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "gotas de rocío",
+      "rocío"
+     ]
+    },
+    {
+     "blue": [
+      "la escarcha",
+      "escarcha"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el rocío",
+      "Rocío",
+      "rocío"
+     ]
+    },
+    {}
+   ]
+  }
+ },
+ {
+  "id": "b1:2857",
+  "level": "B1",
+  "de": "tauchen",
+  "es": "bucear",
+  "type": "DE",
+  "translation": "dauchen",
+  "forms": [
+   "bucear",
+   "buceo",
+   "buceador",
+   "tirarse de cabeza",
+   "tiró de cabeza",
+   "zambullirse",
+   "zambulló",
+   "sumergirse",
+   "sumergió",
+   "mojar"
+  ],
+  "explanation": [
+   "Haaptiddi: bucear heescht dauchen (ënner Waasser schwammen, och mat engem Dauchapparat): Me encanta bucear en el Mediterráneo.",
+   "D'Verb ass reegelméisseg: buceo, buceas, bucea. D'Dauchen — el buceo; den Taucher — el buceador.",
+   "Mam Kapp fir d'éischt an d'Waasser sprangen — tirarse de cabeza, zambullirse; ënner Waasser goen — sumergirse. Eppes andauchen (Brout an de Kaffi) — mojar."
+  ],
+  "examples": [
+   {
+    "es": "Fuimos a bucear y vimos muchos peces.",
+    "lv": "Mir sinn dauche gaangen an hu vill Fësch gesinn."
+   },
+   {
+    "es": "Está haciendo un curso de buceo.",
+    "lv": "Hie mécht en Dauchcours."
+   },
+   {
+    "es": "Se tiró de cabeza a la piscina.",
+    "lv": "Hien ass mam Kapp fir d'éischt an d'Schwämm gesprongen."
+   },
+   {
+    "es": "El submarino se sumergió lentamente.",
+    "lv": "D'U-Boot ass lues ënnergedaucht."
+   },
+   {
+    "es": "Me gusta mojar las galletas en la leche.",
+    "lv": "Ech dauchen d'Kichelcher gär an d'Mëllech."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "zambullirse",
+    "meaning": "andauchen; an d'Waasser sprangen",
+    "example": "Se zambulló en el mar. – Hien ass an d'Mier gedaucht."
+   },
+   {
+    "word": "sumergirse",
+    "meaning": "ënnerdauchen",
+    "example": "Se sumergió en el agua. – Hien ass ënner Waasser gedaucht."
+   },
+   {
+    "word": "mojar",
+    "meaning": "andauchen, naass maachen",
+    "example": "Moja el pan en la sopa. – Dauch d'Brout an d'Zopp."
+   }
+  ],
+  "tip": [
+   "D'Dauchen — el buceo.",
+   "Mam Kapp fir d'éischt sprangen — tirarse de cabeza."
+  ],
+  "important": [
+   "Brout andauchen — mojar, net bucear.",
+   "Bucear gëtt mat c geschriwwen: buceo, bucea."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "bucear"
+     ],
+     "purple": [
+      "dauchen"
+     ]
+    },
+    {
+     "blue": [
+      "buceador",
+      "buceo"
+     ]
+    },
+    {
+     "blue": [
+      "tirarse de cabeza",
+      "zambullirse",
+      "sumergirse",
+      "mojar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "bucear"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dauche"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "buceo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Dauchcours"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiró de cabeza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mam Kapp fir d'éischt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sumergió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ënnergedaucht"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mojar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dauchen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "zambullirse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "andauchen",
+       "an d'Waasser sprangen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sumergirse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ënnerdauchen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mojar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "andauchen",
+       "naass maachen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "buceo"
+     ]
+    },
+    {
+     "blue": [
+      "tirarse de cabeza"
+     ],
+     "purple": [
+      "Mam Kapp fir d'éischt sprangen"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "bucear",
+      "mojar"
+     ]
+    },
+    {
+     "blue": [
+      "Bucear",
+      "buceo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2860",
+  "level": "B1",
+  "de": "taufen",
+  "es": "bautizar",
+  "type": "DE",
+  "translation": "deefen",
+  "forms": [
+   "bautizar",
+   "bautizaron",
+   "bautizan",
+   "bauticé",
+   "bautice",
+   "bautizo",
+   "bautismo",
+   "padrino",
+   "madrina",
+   "poner nombre"
+  ],
+  "explanation": [
+   "Haaptiddi: bautizar heescht deefen: Bautizaron al niño en junio. Et kann och heeschen, eppes en Numm ze ginn: Bautizaron el barco con su nombre.",
+   "D'Verb ass reegelméisseg, an der Schreifweis gëtt den z virum Buschtaf e zu c: bauticé, que bautice. D'Daf (d'Fest) — el bautizo; d'Daf (d'Sakrament) — el bautismo.",
+   "De Pätter — el padrino; d'Giedel — la madrina. En Numm ginn — poner nombre: ¿Qué nombre le vais a poner?"
+  ],
+  "examples": [
+   {
+    "es": "Mañana bautizan a mi sobrina.",
+    "lv": "Muer gëtt meng Niess gedeeft."
+   },
+   {
+    "es": "Fuimos al bautizo de su hijo.",
+    "lv": "Mir sinn op d'Daf vu sengem Jong gaangen."
+   },
+   {
+    "es": "Mi tío es mi padrino.",
+    "lv": "Mäi Monni ass mäi Pätter."
+   },
+   {
+    "es": "Bautizaron la calle con el nombre del poeta.",
+    "lv": "Si hunn d'Strooss nom Dichter genannt."
+   },
+   {
+    "es": "¿Qué nombre le vais a poner al bebé?",
+    "lv": "Wat fir en Numm gitt dir dem Puppelchen?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el bautizo",
+    "meaning": "Daf (d'Fest)",
+    "example": "El bautizo es el domingo. – D'Daf ass e Sonndeg."
+   },
+   {
+    "word": "el padrino",
+    "meaning": "Pätter",
+    "example": "Será el padrino del niño. – Hie gëtt dem Jong säi Pätter."
+   },
+   {
+    "word": "poner nombre",
+    "meaning": "en Numm ginn",
+    "example": "Le pusieron Lucía. – Si hunn hir den Numm Lucía ginn."
+   }
+  ],
+  "tip": [
+   "D'Daf — el bautizo.",
+   "De Pätter / d'Giedel — padrino / madrina."
+  ],
+  "important": [
+   "An der 1. Persoun vum indefinido: bauticé (z → c).",
+   "Bautizo bezeechent d'Fest; bautismo d'Sakrament."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "Bautizaron",
+      "bautizar"
+     ],
+     "purple": [
+      "deefen"
+     ]
+    },
+    {
+     "blue": [
+      "el bautizo",
+      "bautismo",
+      "bautizo",
+      "bautice",
+      "bauticé"
+     ]
+    },
+    {
+     "blue": [
+      "poner nombre",
+      "el padrino",
+      "padrino",
+      "madrina"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "bautizan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gedeeft"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bautizo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Daf"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "padrino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Pätter"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Bautizaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "genannt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "nombre"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Numm"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el bautizo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Daf"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el padrino"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Pätter"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "poner nombre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "en Numm ginn"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el bautizo",
+      "bautizo"
+     ]
+    },
+    {
+     "blue": [
+      "padrino",
+      "madrina"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "bauticé"
+     ]
+    },
+    {
+     "blue": [
+      "bautismo",
+      "Bautizo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2861",
+  "level": "B1",
+  "de": "tauglich",
+  "es": "apto",
+  "type": "PREP",
+  "translation": "gëeegent",
+  "forms": [
+   "apto",
+   "apta",
+   "aptos",
+   "no apto",
+   "apto para",
+   "adecuado",
+   "capaz",
+   "útil"
+  ],
+  "explanation": [
+   "Haaptiddi: apto heescht gëeegent oder brauchbar. Fir wat — para: El agua es apta para el consumo. Op Schëlter: No apto para menores (Net gëeegent fir Mannerjäreger).",
+   "Formen: apto, apta, aptos, aptas. A Spuenie steet beim Examen apto fir „bestanen“ an no apto fir „net bestanen“.",
+   "Gëeegent — adecuado; fäeg — capaz; nëtzlech — útil."
+  ],
+  "examples": [
+   {
+    "es": "Esta película no es apta para niños.",
+    "lv": "Dëse Film ass net gëeegent fir Kanner."
+   },
+   {
+    "es": "Agua no apta para el consumo.",
+    "lv": "Dëst Waasser ass net gëeegent fir ze drénken."
+   },
+   {
+    "es": "Lo declararon apto para el servicio.",
+    "lv": "Hie gouf als gëeegent fir den Déngscht erkläert."
+   },
+   {
+    "es": "Saqué un apto en el examen práctico.",
+    "lv": "Ech hunn de prakteschen Examen bestanen."
+   },
+   {
+    "es": "Este calzado es adecuado para la montaña.",
+    "lv": "Dës Schong si fir d'Bierger gëeegent."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "adecuado",
+    "meaning": "gëeegent",
+    "example": "Es el momento adecuado. – Dat ass dee richtege Moment."
+   },
+   {
+    "word": "capaz",
+    "meaning": "fäeg",
+    "example": "Es capaz de hacerlo. – Hien ass fäeg, dat ze maachen."
+   },
+   {
+    "word": "útil",
+    "meaning": "nëtzlech",
+    "example": "Es una herramienta útil. – Dat ass en nëtzlecht Geschier."
+   }
+  ],
+  "tip": [
+   "Net gëeegent fir Mannerjäreger — no apto para menores.",
+   "Den Exame bestanen — apto."
+  ],
+  "important": [
+   "Fir wat eppes gëeegent ass — para: apto para el consumo.",
+   "D'Fäegkeet, eppes ze maachen — capaz de, net apto de."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "apto para",
+      "No apto",
+      "apta",
+      "apto"
+     ],
+     "purple": [
+      "gëeegent",
+      "brauchbar"
+     ]
+    },
+    {
+     "blue": [
+      "no apto",
+      "aptos",
+      "apta",
+      "apto"
+     ]
+    },
+    {
+     "blue": [
+      "adecuado",
+      "capaz",
+      "útil"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "apta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gëeegent"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "apta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "net gëeegent fir ze drénken"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "apto para",
+       "apto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gëeegent"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "apto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bestanen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "adecuado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gëeegent"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "adecuado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gëeegent"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "capaz"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fäeg"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "útil"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nëtzlech"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "apto para",
+      "no apto",
+      "apto"
+     ]
+    },
+    {
+     "blue": [
+      "apto"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "apto para",
+      "apto"
+     ]
+    },
+    {
+     "blue": [
+      "capaz",
+      "apto"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2869",
+  "level": "B1",
+  "de": "teilnehmen",
+  "es": "tomar parte",
+  "type": "PREP",
+  "translation": "deelhuelen",
+  "forms": [
+   "tomar parte en",
+   "tomaron parte",
+   "tomar parte",
+   "participar en",
+   "participó",
+   "formar parte de",
+   "formo parte",
+   "tomar partido"
+  ],
+  "explanation": [
+   "Haaptiddi: tomar parte en heescht deelhuelen: Tomó parte en el debate. D'Evenement gëtt mat der Präpositioun en ageleet. Dat ass dat selwecht wéi participar en.",
+   "Tomar gëtt reegelméisseg konjugéiert, parte bleift onverännert: tomamos parte, tomaron parte.",
+   "Verwiessel net mat formar parte de — Deel vun eppes sinn: Formo parte del equipo; tomar partido — Partei fir eng Säit ergräifen."
+  ],
+  "examples": [
+   {
+    "es": "Más de mil corredores tomaron parte en la carrera.",
+    "lv": "Méi wéi dausend Leefer hunn un der Course deelgeholl."
+   },
+   {
+    "es": "¿Vas a tomar parte en la reunión?",
+    "lv": "Hëls du un der Sëtzung deel?"
+   },
+   {
+    "es": "Formo parte del coro desde hace años.",
+    "lv": "Ech sinn zënter Jore Member vum Chouer."
+   },
+   {
+    "es": "No quiero tomar partido en vuestra discusión.",
+    "lv": "Ech wëll bei ärem Sträit keng Partei ergräifen."
+   },
+   {
+    "es": "Participó en una película famosa.",
+    "lv": "Hien huet an engem bekannte Film matgespillt."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "participar en",
+    "meaning": "deelhuelen",
+    "example": "Todos participaron en la fiesta. – Jiddwereen huet um Fest deelgeholl."
+   },
+   {
+    "word": "formar parte de",
+    "meaning": "Deel vun eppes sinn",
+    "example": "Formas parte de la familia. – Du bass Deel vun der Famill."
+   },
+   {
+    "word": "tomar partido",
+    "meaning": "Partei ergräifen",
+    "example": "Siempre toma partido por su hija. – Si ergräift ëmmer Partei fir hir Duechter."
+   }
+  ],
+  "tip": [
+   "Deelhuelen — tomar parte en / participar en.",
+   "An enger Ekipp sinn — formar parte del equipo."
+  ],
+  "important": [
+   "Wou — d'Präpositioun en: tomar parte en algo.",
+   "Tomar partido heescht, Partei fir eng Säit ze ergräifen, net deelzehuelen."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tomar parte en",
+      "participar en",
+      "tomar parte"
+     ],
+     "purple": [
+      "deelhuelen"
+     ]
+    },
+    {
+     "blue": [
+      "tomaron parte"
+     ]
+    },
+    {
+     "blue": [
+      "formar parte de",
+      "tomar partido",
+      "Formo parte"
+     ],
+     "purple": [
+      "Deel vun eppes sinn",
+      "Partei fir eng Säit ergräifen"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tomaron parte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "deelgeholl"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tomar parte en",
+       "tomar parte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Hëls"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Formo parte"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Member"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tomar partido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "keng Partei ergräifen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Participó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "matgespillt"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "participar en"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "deelhuelen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "formar parte de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Deel vun eppes sinn"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tomar partido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Partei ergräifen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tomar parte en",
+      "participar en",
+      "tomar parte"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "tomar parte en",
+      "tomar parte"
+     ]
+    },
+    {
+     "blue": [
+      "Tomar partido"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2877",
+  "level": "B1",
+  "de": "Telegramm",
+  "es": "el telegrama",
+  "type": "GENDER",
+  "translation": "Telegramm",
+  "forms": [
+   "telegrama",
+   "telegramas",
+   "programa",
+   "diagrama",
+   "crucigrama",
+   "crucigramas",
+   "estilo telegráfico",
+   "mensaje"
+  ],
+  "explanation": [
+   "Haaptiddi: el telegrama heescht Telegramm. D'Wuert ass männlech, obwuel et op -a ophält: un telegrama urgente.",
+   "Am Plural heescht et los telegramas. Dat gëllt och fir aner Wierder op -grama: el programa, el diagrama, el crucigrama (Kräizwuerträtsel).",
+   "Hautdesdaags gi kaum nach Telegrammer geschéckt; amplaz schéckt ee Messagen: un mensaje. An engem kuerzen, ofgerappte Stil — en estilo telegráfico."
+  ],
+  "examples": [
+   {
+    "es": "Antes la gente enviaba telegramas para las bodas.",
+    "lv": "Fréier hunn d'Leit fir d'Hochzäiten Telegrammer geschéckt."
+   },
+   {
+    "es": "Recibió un telegrama urgente.",
+    "lv": "Hien huet en dréngenden Telegramm kritt."
+   },
+   {
+    "es": "Me encanta hacer crucigramas.",
+    "lv": "Ech léise ganz gär Kräizwuerträtselen."
+   },
+   {
+    "es": "¿Qué programa ves por la noche?",
+    "lv": "Wat fir eng Emissioun kucks du owes?"
+   },
+   {
+    "es": "El profesor dibujó un diagrama en la pizarra.",
+    "lv": "De Proff huet en Diagramm op d'Tafel gezeechent."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el programa",
+    "meaning": "Programm, Emissioun",
+    "example": "Es un programa de radio. – Dat ass eng Radiossendung."
+   },
+   {
+    "word": "el crucigrama",
+    "meaning": "Kräizwuerträtsel",
+    "example": "Es un crucigrama difícil. – Dat ass e schwéiert Kräizwuerträtsel."
+   },
+   {
+    "word": "el mensaje",
+    "meaning": "Message",
+    "example": "Te dejo un mensaje. – Ech hannerloossen dir e Message."
+   }
+  ],
+  "tip": [
+   "D'Wierder op -grama si männlech.",
+   "An engem ofgerappte Stil — en estilo telegráfico."
+  ],
+  "important": [
+   "D'Adjektiver si männlech: un telegrama largo.",
+   "So net la telegrama; richteg ass: el telegrama."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el telegrama",
+      "telegrama"
+     ],
+     "purple": [
+      "Telegramm"
+     ]
+    },
+    {
+     "blue": [
+      "el crucigrama",
+      "el programa",
+      "crucigrama",
+      "telegramas",
+      "programa",
+      "diagrama"
+     ]
+    },
+    {
+     "blue": [
+      "estilo telegráfico",
+      "mensaje"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "telegramas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Telegrammer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "telegrama"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Telegramm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "crucigramas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kräizwuerträtselen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "programa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Emissioun"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "diagrama"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Diagramm"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el programa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Programm",
+       "Emissioun"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el crucigrama"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Kräizwuerträtsel"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el mensaje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Message"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {},
+    {
+     "blue": [
+      "estilo telegráfico"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "telegrama"
+     ]
+    },
+    {
+     "blue": [
+      "el telegrama",
+      "telegrama"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2909",
+  "level": "B1",
+  "de": "treiben",
+  "es": "empujar • practicar",
+  "type": "DE",
+  "translation": "dreiwen; bedreiwen; stoussen",
+  "forms": [
+   "empujar",
+   "empuja",
+   "empujaba",
+   "practicar",
+   "practicas",
+   "practiqué",
+   "hacer deporte",
+   "impulsar",
+   "arrastrar",
+   "arrastró",
+   "a la deriva"
+  ],
+  "explanation": [
+   "Haaptiddi: stoussen oder no vir dreiwen — empujar: El viento empuja el barco. E Sport oder en Hobby bedreiwen — practicar: Practica la natación.",
+   "Béid Verbe si reegelméisseg; bei practicar gëtt an der Schreifweis de c virum Buschtaf e zu qu: practiqué. Am Alldag Sport maachen — hacer deporte.",
+   "D'Stréimung rappt eppes mat — la corriente arrastra; dreiwen — ir a la deriva. Een dozou bréngen, eppes ze maachen — empujar a + Infinitiv."
+  ],
+  "examples": [
+   {
+    "es": "Empuja la puerta, está abierta.",
+    "lv": "Stouss d'Dier, se ass op."
+   },
+   {
+    "es": "El viento empujaba las nubes hacia el norte.",
+    "lv": "De Wand huet d'Wolleken no Norde gedriwwen."
+   },
+   {
+    "es": "¿Practicas algún deporte?",
+    "lv": "Bedreifs du iergendeng Zort Sport?"
+   },
+   {
+    "es": "La corriente arrastró la barca.",
+    "lv": "D'Stréimung huet d'Boot matgerappt."
+   },
+   {
+    "es": "El barco iba a la deriva.",
+    "lv": "D'Schëff ass gedriwwen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "hacer deporte",
+    "meaning": "Sport maachen",
+    "example": "Hago deporte tres veces por semana. – Ech maachen dräimol d'Woch Sport."
+   },
+   {
+    "word": "impulsar",
+    "meaning": "undreiwen, fërderen",
+    "example": "Quieren impulsar el turismo. – Si wëllen den Tourismus fërderen."
+   },
+   {
+    "word": "arrastrar",
+    "meaning": "matrappen, zéien",
+    "example": "El río arrastra piedras. – De Floss rappt Steng mat."
+   }
+  ],
+  "tip": [
+   "Wat fir e Sport méchs du? — ¿Qué deporte practicas?",
+   "Op enger Dier: Empujar — stoussen."
+  ],
+  "important": [
+   "An der 1. Persoun vum indefinido: practiqué (c → qu).",
+   "Empujar a alguien a hacer algo heescht, een dozou ze bréngen, eppes ze maachen."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "practicar",
+      "empujar",
+      "empuja"
+     ],
+     "purple": [
+      "dreiwen",
+      "bedreiwen"
+     ]
+    },
+    {
+     "blue": [
+      "hacer deporte",
+      "practicar",
+      "practiqué"
+     ]
+    },
+    {
+     "blue": [
+      "a la deriva",
+      "empujar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Empuja"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Stouss"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "empujaba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gedriwwen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Practicas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Bedreifs"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "arrastró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "matgerappt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "a la deriva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gedriwwen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "hacer deporte"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Sport maachen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "impulsar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "undreiwen",
+       "fërderen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "arrastrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "matrappen",
+       "zéien"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "practicas"
+     ]
+    },
+    {
+     "blue": [
+      "Empujar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "practiqué"
+     ]
+    },
+    {
+     "blue": [
+      "Empujar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2911",
+  "level": "B1",
+  "de": "trennen",
+  "es": "separar",
+  "type": "DE",
+  "translation": "trennen",
+  "forms": [
+   "separar",
+   "separa",
+   "separamos",
+   "separarse",
+   "separaron",
+   "separado",
+   "separación",
+   "dividir",
+   "dividimos",
+   "desconectar",
+   "divorcio",
+   "divorciarse"
+  ],
+  "explanation": [
+   "Haaptiddi: separar heescht trennen: Separa las yemas de las claras. Den Offall zortéieren — separar la basura.",
+   "D'Verb ass reegelméisseg. Separarse heescht, sech ze trennen (als Koppel): Se separaron el año pasado. Getrennt — separado; d'Trennung — la separación.",
+   "Opdeelen — dividir; en Apparat ofklemmen — desconectar. D'Scheedung — el divorcio."
+  ],
+  "examples": [
+   {
+    "es": "En casa separamos la basura para reciclar.",
+    "lv": "Doheem zortéiere mir den Offall fir de Recycling."
+   },
+   {
+    "es": "Separa la ropa blanca de la de color.",
+    "lv": "Trenn déi wäiss Wäsch vun där faarweger."
+   },
+   {
+    "es": "Sus padres se separaron cuando era pequeño.",
+    "lv": "Seng Elteren hu sech getrennt, wéi hie kleng war."
+   },
+   {
+    "es": "Dividimos la pizza en ocho trozos.",
+    "lv": "Mir hunn d'Pizza an aacht Stécker opgedeelt."
+   },
+   {
+    "es": "Desconecta el cable antes de abrir el aparato.",
+    "lv": "Klemm de Kabel of, éier s du den Apparat opméchs."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dividir",
+    "meaning": "opdeelen",
+    "example": "Divide el pastel en dos. – Deel de Kuch an zwee Stécker."
+   },
+   {
+    "word": "desconectar",
+    "meaning": "ofklemmen",
+    "example": "Desconecta el ordenador. – Klemm de Computer of."
+   },
+   {
+    "word": "el divorcio",
+    "meaning": "Scheedung",
+    "example": "Pidieron el divorcio. – Si hunn d'Scheedung ugefrot."
+   }
+  ],
+  "tip": [
+   "Den Offall zortéieren — separar la basura.",
+   "Eng Koppel huet sech getrennt — se separaron."
+  ],
+  "important": [
+   "Separarse heescht getrennt liewen; divorciarse heescht, sech offiziell scheeden ze loossen.",
+   "Wat vu wat — d'Präpositioun de: separar A de B."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "separar",
+      "Separa"
+     ],
+     "purple": [
+      "trennen"
+     ]
+    },
+    {
+     "blue": [
+      "separación",
+      "Separarse",
+      "separaron",
+      "separado"
+     ]
+    },
+    {
+     "blue": [
+      "el divorcio",
+      "desconectar",
+      "divorcio",
+      "dividir"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "separamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "zortéiere"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Separa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Trenn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "separaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "getrennt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Dividimos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "opgedeelt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Desconecta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Klemm"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dividir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "opdeelen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "desconectar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ofklemmen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el divorcio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Scheedung"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "separar"
+     ]
+    },
+    {
+     "blue": [
+      "separaron"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "divorciarse",
+      "Separarse"
+     ]
+    },
+    {
+     "blue": [
+      "separar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2926",
+  "level": "B1",
+  "de": "trösten",
+  "es": "consolar",
+  "type": "IRREG",
+  "translation": "tréischten",
+  "forms": [
+   "consolar",
+   "consoló",
+   "consolaba",
+   "consuela",
+   "consuelo",
+   "consuele",
+   "animar",
+   "tranquilizar",
+   "tranquilizó"
+  ],
+  "explanation": [
+   "Haaptiddi: consolar heescht tréischten: Consoló a su amiga después de la noticia.",
+   "Am presente gëtt den o zu ue: consuelo, consuelas, consuela, consolamos, consoláis, consuelan; am subjuntivo que consuele. Den indefinido ass reegelméisseg: consolé, consoló.",
+   "Den Trouscht — el consuelo (genee wéi déi spuenesch Verbform consuelo, „ech tréischten“). Opmonteren — animar; berouegen — tranquilizar."
+  ],
+  "examples": [
+   {
+    "es": "Su abuela lo consolaba cuando lloraba.",
+    "lv": "Seng Bomi huet hie getréischt, wann hie gekrasch huet."
+   },
+   {
+    "es": "No encuentro palabras para consolar a su familia.",
+    "lv": "Ech fannen d'Wierder net, fir seng Famill ze tréischten."
+   },
+   {
+    "es": "Me consuela saber que estás bien.",
+    "lv": "Et tréischt mech ze wëssen, datt et dir gutt geet."
+   },
+   {
+    "es": "Es un pequeño consuelo.",
+    "lv": "Dat ass e klengen Trouscht."
+   },
+   {
+    "es": "Vamos a animar a Pedro, está triste.",
+    "lv": "Loosse mir de Pedro opmonteren, hien ass traureg."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "animar",
+    "meaning": "opmonteren",
+    "example": "Sus amigos lo animan. – Seng Frënn monteren hien op."
+   },
+   {
+    "word": "tranquilizar",
+    "meaning": "berouegen",
+    "example": "El médico la tranquilizó. – Den Dokter huet si berouegt."
+   },
+   {
+    "word": "el consuelo",
+    "meaning": "Trouscht",
+    "example": "Es un consuelo para mí. – Dat ass en Trouscht fir mech."
+   }
+  ],
+  "tip": [
+   "Et tréischt mech ze wëssen, datt … — Me consuela saber que…",
+   "Opmonteren — animar."
+  ],
+  "important": [
+   "Am presente steet ue: consuela; net consola.",
+   "El consuelo ass souwuel e Substantiv wéi och déi spuenesch Verbform consuelo („ech tréischten“)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "consolar",
+      "Consoló"
+     ],
+     "purple": [
+      "tréischten"
+     ]
+    },
+    {
+     "blue": [
+      "consuela",
+      "consuele",
+      "consuelo",
+      "consoló"
+     ]
+    },
+    {
+     "blue": [
+      "tranquilizar",
+      "el consuelo",
+      "consuelo",
+      "animar"
+     ],
+     "purple": [
+      "Trouscht"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "consolaba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "getréischt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "consolar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tréischten"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "consuela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tréischt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "consuelo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Trouscht"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "animar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "opmonteren"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "animar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "opmonteren"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tranquilizar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "berouegen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el consuelo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "Trouscht"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "consuela"
+     ]
+    },
+    {
+     "blue": [
+      "animar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "consuela"
+     ]
+    },
+    {
+     "blue": [
+      "El consuelo",
+      "consuelo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2947",
+  "level": "B1",
+  "de": "überhaupt",
+  "es": "en general • en absoluto",
+  "type": "PAIR",
+  "translation": "am Allgemengen; guer net; iwwerhaapt net",
+  "forms": [
+   "en general",
+   "en absoluto",
+   "por lo general",
+   "siquiera",
+   "acaso",
+   "para nada",
+   "absolutamente"
+  ],
+  "explanation": [
+   "Haaptiddi: am Allgemengen (am Ganzen, normalerweis) — en general: En general, estoy contento. „Guer net“, „iwwerhaapt net“ — en absoluto: No me gusta en absoluto.",
+   "En general ass keng Negatioun: En general, la gente es amable. En absoluto dréckt ëmmer eng Negatioun aus, och als eenzeg Äntwert: ¿Te molesta? En absoluto.",
+   "An enger Fro gëtt „iwwerhaapt“ dacks mat siquiera oder acaso ausgedréckt: ¿Sabes siquiera dónde está? Normalerweis — por lo general."
+  ],
+  "examples": [
+   {
+    "es": "En general, el viaje fue bien.",
+    "lv": "Am Allgemengen ass d'Rees gutt verlaf."
+   },
+   {
+    "es": "Por lo general cenamos a las nueve.",
+    "lv": "Normalerweis iesse mir owes um néng Auer."
+   },
+   {
+    "es": "No estoy cansado en absoluto.",
+    "lv": "Ech si guer net midd."
+   },
+   {
+    "es": "¿Sabes siquiera cómo se llama?",
+    "lv": "Weess du iwwerhaapt, wéi hien heescht?"
+   },
+   {
+    "es": "¿Acaso tienes tiempo para eso?",
+    "lv": "Hues du dofir iwwerhaapt Zäit?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "por lo general",
+    "meaning": "normalerweis",
+    "example": "Por lo general llueve poco. – Normalerweis reent et wéineg."
+   },
+   {
+    "word": "para nada",
+    "meaning": "guer net (Ëmgangssprooch)",
+    "example": "No me gusta para nada. – Dat gefält mir guer net."
+   },
+   {
+    "word": "absolutamente",
+    "meaning": "absolut",
+    "example": "Tienes absolutamente razón. – Du hues absolut Recht."
+   }
+  ],
+  "tip": [
+   "Am Allgemengen — en general; guer net — en absoluto.",
+   "Hues du iwwerhaapt …? — ¿Acaso…? oder ¿… siquiera…?"
+  ],
+  "important": [
+   "En absoluto dréckt ëmmer eng Negatioun aus; absolutamente heescht „absolut“ (affirmativ).",
+   "En general heescht net „guer net“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "en absoluto",
+      "en general",
+      "En general"
+     ],
+     "purple": [
+      "am Allgemengen",
+      "Guer net"
+     ]
+    },
+    {
+     "blue": [
+      "En absoluto",
+      "En general"
+     ]
+    },
+    {
+     "blue": [
+      "por lo general",
+      "siquiera",
+      "acaso"
+     ],
+     "purple": [
+      "iwwerhaapt"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "En general"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Am Allgemengen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Por lo general"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Normalerweis"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "en absoluto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "guer net"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "siquiera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iwwerhaapt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Acaso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iwwerhaapt"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "por lo general"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "normalerweis"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "para nada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "guer net"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "absolutamente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "absolut"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en absoluto",
+      "en general"
+     ]
+    },
+    {
+     "blue": [
+      "siquiera",
+      "Acaso"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "absolutamente",
+      "En absoluto"
+     ]
+    },
+    {
+     "blue": [
+      "En general"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2951",
+  "level": "B1",
+  "de": "übernehmen",
+  "es": "asumir",
+  "type": "DE",
+  "translation": "iwwerhuelen",
+  "forms": [
+   "asumir",
+   "asume",
+   "asumo",
+   "asumió",
+   "asumirá",
+   "hacerse cargo de",
+   "hizo cargo",
+   "encargarse de",
+   "suponer",
+   "supongo"
+  ],
+  "explanation": [
+   "Haaptiddi: asumir heescht iwwerhuelen (Verantwortung, Amt, Käschten): Asumo la responsabilidad. Asumió el cargo en enero.",
+   "D'Verb ass reegelméisseg. Et kann och heeschen, eppes ze akzeptéieren: Tiene que asumir que se ha terminado.",
+   "Am Alldag dréckt een d'Iwwerhuele vun enger Aufgab mat hacerse cargo de aus: Me hago cargo de la tienda. „Unhuelen (mengen), datt …“ heescht suponer, net asumir."
+  ],
+  "examples": [
+   {
+    "es": "El nuevo director asume el cargo el lunes.",
+    "lv": "Den neien Direkter iwwerhëlt säin Amt e Méindeg."
+   },
+   {
+    "es": "Asumo toda la responsabilidad.",
+    "lv": "Ech iwwerhuelen déi ganz Verantwortung."
+   },
+   {
+    "es": "La empresa asumirá los gastos del viaje.",
+    "lv": "D'Firma iwwerhëlt d'Reeskäschten."
+   },
+   {
+    "es": "Mi hermana se hizo cargo del negocio familiar.",
+    "lv": "Meng Schwëster huet de Familljebetrib iwwerholl."
+   },
+   {
+    "es": "Supongo que vendrá más tarde.",
+    "lv": "Ech huelen un, datt hie méi spéit kënnt."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "hacerse cargo de",
+    "meaning": "iwwerhuelen, sech këmmeren ëm",
+    "example": "Yo me hago cargo. – Ech këmmere mech drëm."
+   },
+   {
+    "word": "encargarse de",
+    "meaning": "sech këmmeren ëm",
+    "example": "Se encarga de las compras. – Si këmmert sech ëm d'Akeef."
+   },
+   {
+    "word": "suponer",
+    "meaning": "unhuelen, mengen",
+    "example": "Supongo que sí. – Ech mengen, jo."
+   }
+  ],
+  "tip": [
+   "Verantwortung iwwerhuelen — asumir la responsabilidad.",
+   "Ech këmmere mech drëm — Yo me hago cargo."
+  ],
+  "important": [
+   "„Unhuelen, datt …“ heescht suponer, net asumir.",
+   "Asumir un cargo — en Amt iwwerhuelen."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "asumir",
+      "Asumió",
+      "Asumo"
+     ],
+     "purple": [
+      "iwwerhuelen"
+     ]
+    },
+    {
+     "blue": [
+      "asumir"
+     ]
+    },
+    {
+     "blue": [
+      "hacerse cargo de",
+      "suponer",
+      "asumir"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "asume"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iwwerhëlt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Asumo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iwwerhuelen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asumirá"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iwwerhëlt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hizo cargo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iwwerholl"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Supongo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "huelen"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "hacerse cargo de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "iwwerhuelen",
+       "sech këmmeren ëm"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "encargarse de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sech këmmeren ëm"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "suponer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "unhuelen",
+       "mengen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "asumir"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "suponer",
+      "asumir"
+     ]
+    },
+    {
+     "blue": [
+      "Asumir"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2953",
+  "level": "B1",
+  "de": "überreden",
+  "es": "persuadir",
+  "type": "SUBJ",
+  "translation": "iwwerrieden",
+  "forms": [
+   "persuadir",
+   "persuadió",
+   "persuadimos",
+   "persuadí",
+   "de que",
+   "viniera",
+   "abandonara",
+   "persuasivo",
+   "disuadir",
+   "convencer"
+  ],
+  "explanation": [
+   "Haaptiddi: persuadir heescht, een ze iwwerrieden, eppes ze maachen: Lo persuadió de que se quedara. D'Persoun gëtt mat der Präpositioun a ageleet, d'Handlung mat der Präpositioun de: persuadir a alguien de algo.",
+   "Wann en Niewesaz mat engem anere Sujet nokënnt, steet de subjuntivo: La persuadí de que viniera. Mam Infinitiv: Lo persuadió de vender la casa.",
+   "De Géigendeel ass disuadir (engem eppes ausrieden). Am Alldag seet ee méi dacks convencer. Iwwerzeegend — persuasivo."
+  ],
+  "examples": [
+   {
+    "es": "Lo persuadimos de que no abandonara los estudios.",
+    "lv": "Mir hunn hien iwwerriet, säi Studium net ofzebriechen."
+   },
+   {
+    "es": "Intentó persuadir a su padre de comprar un perro.",
+    "lv": "Si huet probéiert, hire Papp ze iwwerrieden, en Hond ze kafen."
+   },
+   {
+    "es": "Al final la persuadí de que viniera con nosotros.",
+    "lv": "Zum Schluss hunn ech si iwwerriet, mat eis ze kommen."
+   },
+   {
+    "es": "Es un vendedor muy persuasivo.",
+    "lv": "Hien ass e ganz iwwerzeegende Verkeefer."
+   },
+   {
+    "es": "Nadie consiguió disuadir a mi hermano.",
+    "lv": "Keen huet mengem Brudder dat ausriede kënnen."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "convencer",
+    "meaning": "iwwerzeegen",
+    "example": "Me convenciste. – Du hues mech iwwerzeegt."
+   },
+   {
+    "word": "disuadir",
+    "meaning": "ausrieden",
+    "example": "Lo disuadieron de ir. – Si hunn him ausgeriet, dohinner ze goen."
+   },
+   {
+    "word": "persuasivo",
+    "meaning": "iwwerzeegend",
+    "example": "Es un argumento persuasivo. – Dat ass en iwwerzeegend Argument."
+   }
+  ],
+  "tip": [
+   "Een iwwerrieden — persuadir a alguien de + Infinitiv.",
+   "Mat engem anere Sujet — de que + subjuntivo."
+  ],
+  "important": [
+   "So net persuadir que; richteg ass: persuadir de que + subjuntivo.",
+   "An der Vergaangenheet — imperfecto de subjuntivo: de que viniera."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "persuadió",
+      "persuadir",
+      "de que"
+     ],
+     "purple": [
+      "iwwerrieden"
+     ]
+    },
+    {
+     "blue": [
+      "persuadió",
+      "persuadí",
+      "viniera",
+      "de que"
+     ]
+    },
+    {
+     "blue": [
+      "persuasivo",
+      "convencer",
+      "disuadir"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "persuadimos",
+       "abandonara",
+       "de que"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iwwerriet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "persuadir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iwwerrieden"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "persuadí",
+       "viniera",
+       "de que"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iwwerriet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "persuasivo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iwwerzeegende"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "disuadir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ausriede"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "convencer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "iwwerzeegen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "disuadir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ausrieden"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "persuasivo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "iwwerzeegend"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "persuadir"
+     ]
+    },
+    {
+     "blue": [
+      "de que"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "persuadir",
+      "de que"
+     ]
+    },
+    {
+     "blue": [
+      "viniera",
+      "de que"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2954",
+  "level": "B1",
+  "de": "übersehen",
+  "es": "pasar por alto",
+  "type": "DE",
+  "translation": "iwwersinn",
+  "forms": [
+   "pasar por alto",
+   "pasé por alto",
+   "pasó por alto",
+   "paso por alto",
+   "no darse cuenta",
+   "ignorar",
+   "ignoró",
+   "dominar",
+   "domina"
+  ],
+  "explanation": [
+   "Haaptiddi: pasar por alto heescht iwwersinn oder eppes verpassen: Pasé por alto un error en el texto. Och eppes bewosst ignoréieren: Esta vez lo paso por alto.",
+   "Pasar gëtt reegelméisseg konjugéiert: paso, pasé, pasó; por alto bleift onverännert. Wat een iwwersäit, steet ouni Präpositioun: pasar por alto un detalle.",
+   "Eppes net mierken — no darse cuenta de, no ver. Vun uewen eng gutt Vue op eppes hunn — dominar: Desde la torre se domina toda la ciudad."
+  ],
+  "examples": [
+   {
+    "es": "El profesor pasó por alto mi falta.",
+    "lv": "Den Enseignant huet mäi Feeler iwwersinn."
+   },
+   {
+    "es": "No podemos pasar por alto este problema.",
+    "lv": "Mir kënnen dëse Problem net ignoréieren."
+   },
+   {
+    "es": "Por esta vez lo paso por alto.",
+    "lv": "Dës Kéier loossen ech et duerchgoen."
+   },
+   {
+    "es": "No me di cuenta de que había llegado.",
+    "lv": "Ech hunn net gemierkt, datt hie komm war."
+   },
+   {
+    "es": "Desde el castillo se domina todo el valle.",
+    "lv": "Vun der Buerg aus huet een eng Vue op de ganzen Dall."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "no darse cuenta",
+    "meaning": "net mierken",
+    "example": "No me di cuenta de la hora. – Ech hunn net gemierkt, wéi spéit et war."
+   },
+   {
+    "word": "ignorar",
+    "meaning": "ignoréieren; net wëssen",
+    "example": "Ignoró mis consejos. – Hien huet meng Rotschléi ignoréiert."
+   },
+   {
+    "word": "dominar",
+    "meaning": "iwwerblécken; beherrschen",
+    "example": "Domina tres idiomas. – Hie beherrscht dräi Sproochen."
+   }
+  ],
+  "tip": [
+   "Dës Kéier loossen ech et duerchgoen — Por esta vez lo paso por alto.",
+   "Näischt iwwersinn — no pasar nada por alto."
+  ],
+  "important": [
+   "Por alto bleift onverännert: pasaron por alto, pasaremos por alto.",
+   "Ignorar heescht souwuel „ignoréieren“ wéi och „net wëssen“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pasar por alto",
+      "paso por alto",
+      "Pasé por alto"
+     ],
+     "purple": [
+      "iwwersinn"
+     ]
+    },
+    {
+     "blue": [
+      "pasar por alto"
+     ]
+    },
+    {
+     "blue": [
+      "no darse cuenta",
+      "dominar",
+      "domina"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pasó por alto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iwwersinn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pasar por alto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ignoréieren"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "paso por alto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "duerchgoen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "me di cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gemierkt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "domina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Vue op"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "no darse cuenta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "net mierken"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ignorar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ignoréieren",
+       "net wëssen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "dominar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "iwwerblécken",
+       "beherrschen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "paso por alto"
+     ],
+     "purple": [
+      "duerchgoen"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "Ignorar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2959",
+  "level": "B1",
+  "de": "überzeugen",
+  "es": "convencer",
+  "type": "SUBJ",
+  "translation": "iwwerzeegen; iwwerrieden",
+  "forms": [
+   "convencer",
+   "convencido",
+   "convencí",
+   "convenzo",
+   "convenza",
+   "convencida",
+   "convincente",
+   "persuadir",
+   "estar convencido"
+  ],
+  "explanation": [
+   "Haaptiddi: convencer heescht iwwerzeegen: Me convenció de que tenía razón. D'Persoun gëtt mat der Präpositioun a ageleet, den Inhalt mat der Präpositioun de: convencer a alguien de algo.",
+   "An der Schreifweis gëtt de c virum o an a zu z: convenzo, que convenza. Wann een en aneren dozou iwwerzeegt, eppes ze maachen — de que + subjuntivo: Lo convencí de que viniera.",
+   "Iwwerzeegt sinn — estar convencido de que + indicativo: Estoy convencido de que vendrá. Iwwerzeegend — convincente."
+  ],
+  "examples": [
+   {
+    "es": "Me has convencido, vamos al cine.",
+    "lv": "Du hues mech iwwerzeegt, komm, mir ginn an de Kino."
+   },
+   {
+    "es": "Lo convencí de que viniera a la fiesta.",
+    "lv": "Ech hunn hien iwwerriet, op d'Party ze kommen."
+   },
+   {
+    "es": "No consigo convencer a mi madre.",
+    "lv": "Ech kréie meng Mamm net iwwerzeegt."
+   },
+   {
+    "es": "Estoy convencida de que es la mejor opción.",
+    "lv": "Ech sinn iwwerzeegt, datt dat déi bescht Optioun ass."
+   },
+   {
+    "es": "Su explicación no fue muy convincente.",
+    "lv": "Seng Erklärung war net ganz iwwerzeegend."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "persuadir",
+    "meaning": "iwwerrieden",
+    "example": "Lo persuadió de quedarse. – Si huet hien iwwerriet, ze bleiwen."
+   },
+   {
+    "word": "convincente",
+    "meaning": "iwwerzeegend",
+    "example": "Es una razón convincente. – Dat ass en iwwerzeegende Grond."
+   },
+   {
+    "word": "estar seguro",
+    "meaning": "sécher sinn",
+    "example": "Estoy seguro. – Ech si sécher."
+   }
+  ],
+  "tip": [
+   "Du hues mech iwwerzeegt — Me has convencido.",
+   "Ech sinn iwwerzeegt, datt … — Estoy convencido de que…"
+  ],
+  "important": [
+   "Een iwwerzeegen, eppes ze maachen — de que + subjuntivo; iwwerzeegt sinn — de que + indicativo.",
+   "Am presente schreift ee convenzo (c → z), net convenco."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "convencer"
+     ],
+     "purple": [
+      "iwwerzeegen"
+     ]
+    },
+    {
+     "blue": [
+      "convenzo",
+      "convenza",
+      "convencí"
+     ]
+    },
+    {
+     "blue": [
+      "estar convencido",
+      "convincente",
+      "convencido"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "convencido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iwwerzeegt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "convencí"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iwwerriet"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "convencer"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iwwerzeegt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "convencida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iwwerzeegt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "convincente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iwwerzeegend"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "persuadir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "iwwerrieden"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "convincente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "iwwerzeegend"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estar seguro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sécher sinn"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "convencido"
+     ]
+    },
+    {
+     "blue": [
+      "convencido"
+     ]
+    }
+   ],
+   "important": [
+    {},
+    {
+     "blue": [
+      "convenzo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2960",
+  "level": "B1",
+  "de": "sich überzeugen",
+  "es": "cerciorarse",
+  "type": "PREP",
+  "translation": "sech iwwerzeegen",
+  "forms": [
+   "cerciorarse",
+   "se cercioró",
+   "cerciorarse de que",
+   "asegurarse de",
+   "aseguré",
+   "aseguramos",
+   "comprobar",
+   "comprueba",
+   "verificar"
+  ],
+  "explanation": [
+   "Haaptiddi: cerciorarse heescht, sech iwwerzeegen oder sech vergewësseren: Se cercioró de que la puerta estaba cerrada. Den Inhalt gëtt mat der Präpositioun de ageleet, och viru que.",
+   "Et ass e reegelméissegt Verb mam Pronome se. Et ass e formellt Wuert; am Alldag seet een asegurarse de oder comprobar.",
+   "Bei enger festgestallter Tatsaach steet den indicativo: Me aseguré de que estaba apagado. Bei engem Optrag oder an der Zukunft steet normalerweis de subjuntivo: Asegúrate de que esté apagado."
+  ],
+  "examples": [
+   {
+    "es": "Antes de salir, se cercioró de que todo estaba en orden.",
+    "lv": "Ier hien erausgaangen ass, huet hie sech vergewëssert, datt alles an der Rei war."
+   },
+   {
+    "es": "Hay que cerciorarse de que la información es correcta.",
+    "lv": "Et muss ee sech iwwerzeegen, datt d'Informatioun richteg ass."
+   },
+   {
+    "es": "Me aseguré de que el gas estaba apagado.",
+    "lv": "Ech hu mech vergewëssert, datt de Gas aus war."
+   },
+   {
+    "es": "Comprueba que tienes el pasaporte.",
+    "lv": "Kontrolléier, ob s du däi Pass hues."
+   },
+   {
+    "es": "¿Estás seguro de que es aquí?",
+    "lv": "Bass du sécher, datt et hei ass?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "asegurarse de",
+    "meaning": "sech vergewësseren",
+    "example": "Nos aseguramos de todo. – Mir hunn alles nogekuckt."
+   },
+   {
+    "word": "comprobar",
+    "meaning": "kontrolléieren",
+    "example": "Comprueba la dirección. – Kontrolléier d'Adress."
+   },
+   {
+    "word": "verificar",
+    "meaning": "iwwerpréiwen (offiziell)",
+    "example": "Verifican los documentos. – D'Dokumenter ginn iwwerpréift."
+   }
+  ],
+  "tip": [
+   "Am Alldag — asegurarse de que…",
+   "Kontrolléieren — comprobar."
+  ],
+  "important": [
+   "So net cerciorarse que; richteg ass: cerciorarse de que.",
+   "Een aneren iwwerzeegen — convencer; sech selwer vergewësseren — cerciorarse, asegurarse."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cerciorarse",
+      "Se cercioró"
+     ],
+     "purple": [
+      "sech iwwerzeegen"
+     ]
+    },
+    {
+     "blue": [
+      "asegurarse de",
+      "comprobar"
+     ]
+    },
+    {
+     "blue": [
+      "aseguré"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "se cercioró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vergewëssert"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cerciorarse de que",
+       "cerciorarse"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "iwwerzeegen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "aseguré"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vergewëssert"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Comprueba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kontrolléier"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Estás seguro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sécher"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "asegurarse de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sech vergewësseren"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "comprobar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kontrolléieren"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "verificar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "iwwerpréiwen"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "asegurarse de"
+     ]
+    },
+    {
+     "blue": [
+      "comprobar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "cerciorarse de que",
+      "cerciorarse"
+     ]
+    },
+    {
+     "blue": [
+      "cerciorarse"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:2977",
+  "level": "B1",
+  "de": "umkommen",
+  "es": "perecer",
+  "type": "IRREG",
+  "translation": "ëmkommen",
+  "forms": [
+   "perecer",
+   "perecieron",
+   "pereció",
+   "perece",
+   "perezco",
+   "perezca",
+   "morir",
+   "murió",
+   "fallecer",
+   "falleció",
+   "perder la vida",
+   "perdió la vida",
+   "perecedero"
+  ],
+  "explanation": [
+   "Haaptiddi: perecer heescht ëmkommen (bei engem Ongléck): Tres personas perecieron en el incendio. Et ass e formellt Wuert, dat an den Noriichte benotzt gëtt.",
+   "D'Verb ass nëmme virum o an a onreegelméisseg: perezco; am subjuntivo que perezca. Déi aner Forme si reegelméisseg: perece, pereció, perecieron.",
+   "Am Alldag — morir; héiflech — fallecer; och perder la vida (säi Liewe verléieren). Séier verdierflech (Liewensmëttel) — perecedero."
+  ],
+  "examples": [
+   {
+    "es": "Dos montañeros perecieron en la tormenta.",
+    "lv": "Zwee Biergsteiger sinn am Stuerm ëmkomm."
+   },
+   {
+    "es": "Miles de personas perecieron durante la guerra.",
+    "lv": "Dausende Leit sinn am Krich ëmkomm."
+   },
+   {
+    "es": "Perdió la vida en un accidente de tráfico.",
+    "lv": "Hien huet bei engem Verkéiersaccident säi Liewe verluer."
+   },
+   {
+    "es": "Su abuelo falleció el año pasado.",
+    "lv": "Säi Bopa ass d'lescht Joer gestuerwen."
+   },
+   {
+    "es": "La fruta es un producto perecedero.",
+    "lv": "Uebst ass e séier verdierfleche Produit."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "morir",
+    "meaning": "stierwen",
+    "example": "Murió a los noventa años. – Hien ass mat nonzeg Joer gestuerwen."
+   },
+   {
+    "word": "fallecer",
+    "meaning": "stierwen",
+    "example": "Ha fallecido un vecino. – En Noper ass gestuerwen."
+   },
+   {
+    "word": "perder la vida",
+    "meaning": "säi Liewe verléieren",
+    "example": "Perdió la vida en el mar. – Hien ass am Mier ëmkomm."
+   }
+  ],
+  "tip": [
+   "An den Noriichten — perecer, perder la vida; am Alldag — morir.",
+   "Séier verdierflech — perecedero."
+  ],
+  "important": [
+   "Am presente schreift ee perezco (zc), net pereco.",
+   "Fallecer ass eng méi héiflech Formulatioun: Ha fallecido."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "perecieron",
+      "perecer"
+     ],
+     "purple": [
+      "ëmkommen"
+     ]
+    },
+    {
+     "blue": [
+      "perecieron",
+      "perezco",
+      "pereció",
+      "perezca",
+      "perece"
+     ]
+    },
+    {
+     "blue": [
+      "perder la vida",
+      "perecedero",
+      "fallecer",
+      "morir"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "perecieron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ëmkomm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "perecieron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ëmkomm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Perdió la vida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "säi Liewe verluer"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "falleció"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gestuerwen"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "perecedero"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "séier verdierfleche"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "morir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stierwen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "fallecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "stierwen"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "perder la vida"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "säi Liewe verléieren"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "perder la vida",
+      "perecer",
+      "morir"
+     ]
+    },
+    {
+     "blue": [
+      "perecedero"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "perezco"
+     ]
+    },
+    {
+     "blue": [
+      "Fallecer"
+     ]
+    }
+   ]
+  }
+ }
+]
