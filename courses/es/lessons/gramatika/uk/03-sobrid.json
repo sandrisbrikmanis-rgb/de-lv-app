@@ -1,0 +1,333 @@
+{
+ "id": "pageNow",
+ "title": "Що відбувається саме зараз",
+ "subtitle": "estoy cantando",
+ "intro": "Українською «я співаю» може означати і «саме зараз», і «взагалі». Іспанська має окрему форму для того, що відбувається в цю мить.",
+ "sections": [
+  {
+   "title": "*estoy cantando* — я саме зараз співаю",
+   "b": [
+    {
+     "t": "text",
+     "s": "*estar* + форма на *-ndo* показує, що дія зараз у розпалі: вона почалася й ще не закінчилася."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué estás haciendo?",
+       "Що ти (зараз) робиш?"
+      ],
+      [
+       "Estoy escribiendo una carta.",
+       "Я пишу листа."
+      ],
+      [
+       "Los niños están jugando en el jardín.",
+       "Діти граються в саду."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Слова",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ahora",
+       "зараз, тепер"
+      ],
+      [
+       "ahora mismo",
+       "саме зараз"
+      ],
+      [
+       "todavía",
+       "ще, досі"
+      ],
+      [
+       "el bebé",
+       "малюк, немовля"
+      ],
+      [
+       "las gafas",
+       "окуляри"
+      ],
+      [
+       "la cena",
+       "вечеря"
+      ],
+      [
+       "dormir",
+       "спати"
+      ],
+      [
+       "llorar",
+       "плакати"
+      ],
+      [
+       "llover",
+       "іти (про дощ)"
+      ],
+      [
+       "cocinar",
+       "готувати їсти"
+      ],
+      [
+       "buscar",
+       "шукати"
+      ],
+      [
+       "esperar",
+       "чекати"
+      ],
+      [
+       "mis",
+       "мої; свої"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Як її утворити?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Візьми *estar* у теперішньому часі й додай друге слово: *-ar* → *-ando*, *-er* та *-ir* → *-iendo*. Друге слово не змінюється ні за особами, ні за родами."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*estar*",
+      "*cantar*",
+      "*comer*",
+      "*escribir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estoy",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "tú",
+       "estás",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "él / ella",
+       "está",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "nosotros",
+       "estamos",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "vosotros",
+       "estáis",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "ellos / ellas",
+       "están",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "У деяких словах змінюється голосний: e → i, o → u. Якщо *-iendo* мало б стояти після голосного, пишуть *-yendo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dormir → *durmiendo*",
+       "спить"
+      ],
+      [
+       "decir → *diciendo*",
+       "каже"
+      ],
+      [
+       "venir → *viniendo*",
+       "приходить"
+      ],
+      [
+       "seguir → *siguiendo*",
+       "іде слідом, продовжує"
+      ],
+      [
+       "leer → *leyendo*",
+       "читає"
+      ],
+      [
+       "oír → *oyendo*",
+       "чує"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé está durmiendo.",
+       "Малюк спить."
+      ],
+      [
+       "¿Qué estás leyendo?",
+       "Що ти читаєш?"
+      ],
+      [
+       "Está lloviendo.",
+       "Іде дощ."
+      ],
+      [
+       "Ana no está trabajando ahora.",
+       "Ана зараз не працює."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* стоїть перед *estar*. Слова *me, te, lo, se* ставлять перед *estar* або приєднують у кінці; тоді пишуть знак наголосу: *Lo estoy buscando* чи *Estoy buscándolo* — я це шукаю."
+    }
+   ]
+  },
+  {
+   "title": "*canta* чи *está cantando*?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis trabaja en una escuela.",
+       "Луїс працює в школі. (взагалі, це його робота)"
+      ],
+      [
+       "Luis está trabajando.",
+       "Луїс працює. (саме зараз)"
+      ],
+      [
+       "Elena canta muy bien.",
+       "Елена дуже гарно співає. (взагалі)"
+      ],
+      [
+       "Elena está cantando en la cocina.",
+       "Елена співає на кухні. (саме зараз)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Звичайний теперішній час теж можна вживати про цю мить: *¿Qué haces?* — Що ти робиш? Форма на *-ndo* цю мить підкреслює."
+    }
+   ]
+  },
+  {
+   "title": "Досі щось робити: *seguir* + *-ndo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*seguir* ти знаєш у значенні «йти слідом». Разом із *-ndo* воно означає «продовжувати, досі робити». Так само вживають *continuar*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño sigue llorando.",
+       "Дитина досі плаче."
+      ],
+      [
+       "Sigo viviendo en Riga.",
+       "Я досі живу в Ризі."
+      ],
+      [
+       "El bebé todavía está durmiendo.",
+       "Малюк ще спить."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Зверни увагу",
+   "b": [
+    {
+     "t": "text",
+     "s": "«Сидіти» і «стояти» іспанською — це не форма на *-ndo*: *está sentado* — він сидить, *está de pie* — він стоїть."
+    },
+    {
+     "t": "text",
+     "s": "З *ser, estar, tener, querer* та *poder* про те, що є зараз, зазвичай кажуть у простому теперішньому часі: *Ahora tengo tiempo.* — Зараз у мене є час. Так само *ir* та *venir*: *¿Adónde vas?* — Куди ти йдеш?"
+    },
+    {
+     "t": "text",
+     "s": "Про плани на майбутнє цю форму не вживають, хоча в англійській мові так роблять. «Завтра я працюю» — це *Mañana trabajo*."
+    }
+   ]
+  },
+  {
+   "title": "Переклади",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Дідусь саме зараз спить.",
+       "El abuelo está durmiendo ahora mismo."
+      ],
+      [
+       "Ми готуємо вечерю. (зараз)",
+       "Estamos cocinando la cena."
+      ],
+      [
+       "З ким ти розмовляєш? (зараз)",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "Марія читає книжку. (зараз)",
+       "María está leyendo un libro."
+      ],
+      [
+       "Я шукаю свої окуляри. (зараз)",
+       "Estoy buscando mis gafas."
+      ],
+      [
+       "Досі йде дощ. (з *seguir*)",
+       "Sigue lloviendo."
+      ],
+      [
+       "Вони сидять у саду.",
+       "Están sentados en el jardín."
+      ],
+      [
+       "Я на тебе чекаю. (зараз)",
+       "Te estoy esperando."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Рекомендовано після уроку 19"
+}

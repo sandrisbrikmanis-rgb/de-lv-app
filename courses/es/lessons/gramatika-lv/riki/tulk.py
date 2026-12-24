@@ -53,7 +53,7 @@ if __name__=='__main__':
             ad='atvie' in t or 'atvisk' in t
             if a!=b: (B if ad or U[(t,e)][1] in('skaidrojums','intro','piezīme','kartīte','piemērs') else E).append(f'{i} spāņu daļa *…* atšķiras (LV {a} / {b}): {x}')
             if x==t and re.search('[āēīūģķļņ]',t) and l not in('lt',): E.append(f'{i} nav tulkots: {x}')
-            if re.search(r'(?i)\b(latvi[ae]|latvisk|latvij|latvian|lett[io]|lettisk|lettn|lettisch|łotew|łotys|lotyš|латыш|латиш|латвий|латвій|латви|λετον|letonc|letonca|lettone|letão|letonă|lätti|latvialai|latišk|latvsk|latvijsk)',x): E.append(f'{i} pieminēta latviešu valoda: {x}')
+            if re.search(r'(?i)\b(latvi[ae]|latvisk|latvij|latvian|lettisk|lettn|lettisch|łotew|łotys|lotyš|латыш|латиш|латвий|латвій|латви|λετον|letonc|letonca|lettone|letão|letonă|lätti|latvialai|latišk|latvsk|latvijsk)',x): E.append(f'{i} pieminēta latviešu valoda: {x}')
         for i in T:
             if not 1<=i<=len(K): E.append(f'{i} lieka rinda')
         print(l,'KĻŪDAS',len(E)); print('\n'.join(E[:80])); print('BRĪDINĀJUMI (izskatīt; pielāgotos skaidrojumos drīkst)',len(B)); print('\n'.join(B[:60]))

@@ -1,0 +1,471 @@
+{
+ "id": "pageWish",
+ "title": "Я хочу, щоб ти…",
+ "subtitle": "quiero que vengas",
+ "intro": "Якщо я хочу, щоб щось зробила інша людина, іспанською друге дієслово змінює форму. Цю форму називають *subjuntivo*; ми називатимемо її бажальною формою. Українською в таких реченнях після «щоб» стоїть форма минулого часу: «щоб ти співав».",
+ "sections": [
+  {
+   "title": "Короткий огляд",
+   "b": [
+    {
+     "t": "text",
+     "s": "Я хочу зробити сам — неозначена форма. Я хочу, щоб зробив хтось інший, — *que* + бажальна форма."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero cantar.",
+       "Я хочу співати."
+      ],
+      [
+       "Quiero que cantes.",
+       "Я хочу, щоб ти співав."
+      ],
+      [
+       "Espero que estés bien.",
+       "Сподіваюся, що в тебе все добре."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Частину форм ти вже знаєш із ввічливого наказу в уроці 7: *¡cante!*, *¡abra!*, *¡venga!*. У фразах *¡Que estés sano!* і *¡No hables en voz baja!* теж ця форма."
+    }
+   ]
+  },
+  {
+   "title": "Слова",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "esperar",
+       "сподіватися (також: чекати)"
+      ],
+      [
+       "necesitar",
+       "потребувати"
+      ],
+      [
+       "aconsejar",
+       "радити"
+      ],
+      [
+       "pedir",
+       "просити"
+      ],
+      [
+       "pido, pide",
+       "я прошу, він просить"
+      ],
+      [
+       "importante",
+       "важливо, важливий"
+      ],
+      [
+       "es importante que",
+       "важливо, щоб"
+      ],
+      [
+       "mejor",
+       "краще, кращий"
+      ],
+      [
+       "es mejor que",
+       "краще, щоб"
+      ],
+      [
+       "la verdad",
+       "правда"
+      ],
+      [
+       "el tiempo",
+       "час"
+      ],
+      [
+       "mañana",
+       "завтра"
+      ],
+      [
+       "temprano",
+       "рано"
+      ],
+      [
+       "ir al médico",
+       "іти до лікаря"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Форми правильних дієслів",
+   "b": [
+    {
+     "t": "text",
+     "s": "Закінчення ніби міняються місцями: у дієсловах на *-ar* стоїть *e*, а в дієсловах на *-er* та *-ir* — *a*. Форми *yo* та *él / ella* однакові."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "tú",
+       "cantes",
+       "comas",
+       "vivas"
+      ],
+      [
+       "él / ella",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "nosotros",
+       "cantemos",
+       "comamos",
+       "vivamos"
+      ],
+      [
+       "vosotros",
+       "cantéis",
+       "comáis",
+       "viváis"
+      ],
+      [
+       "ellos / ellas",
+       "canten",
+       "coman",
+       "vivan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quiere que los niños coman la sopa.",
+       "Мати хоче, щоб діти їли суп."
+      ],
+      [
+       "El profesor quiere que hablemos en voz alta.",
+       "Учитель хоче, щоб ми говорили голосно."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Іноді змінюється літера, щоб звук залишився той самий: *llegar* → *llegue*, *buscar* → *busque*, *coger* → *coja*."
+    }
+   ]
+  },
+  {
+   "title": "Форми неправильних дієслів",
+   "b": [
+    {
+     "t": "text",
+     "s": "Часто допомагає форма *yo* теперішнього часу. Відкинь *-o* й додай *-a, -as, -a* …: *tengo* → *tenga*, *hago* → *haga*, *vengo* → *venga*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*tener*",
+      "*hacer*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "tú",
+       "tengas",
+       "hagas",
+       "vengas"
+      ],
+      [
+       "él / ella",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "tengamos",
+       "hagamos",
+       "vengamos"
+      ],
+      [
+       "vosotros",
+       "tengáis",
+       "hagáis",
+       "vengáis"
+      ],
+      [
+       "ellos / ellas",
+       "tengan",
+       "hagan",
+       "vengan"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decir → *diga*",
+       "казати"
+      ],
+      [
+       "salir → *salga*",
+       "виходити"
+      ],
+      [
+       "poner → *ponga*",
+       "класти"
+      ],
+      [
+       "ver → *vea*",
+       "бачити"
+      ],
+      [
+       "saber → *sepa*",
+       "знати, уміти",
+       "треба вивчити, цього правила не дотримується"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Форми *ser* та *ir* треба вивчити. У формах *estar* зверни увагу на знак наголосу: *esté*, але *estemos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*estar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "tú",
+       "seas",
+       "vayas",
+       "estés"
+      ],
+      [
+       "él / ella",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "nosotros",
+       "seamos",
+       "vayamos",
+       "estemos"
+      ],
+      [
+       "vosotros",
+       "seáis",
+       "vayáis",
+       "estéis"
+      ],
+      [
+       "ellos / ellas",
+       "sean",
+       "vayan",
+       "estén"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Дієслова на *-ar* та *-er* зі зміною на *ie* та *ue* поводяться так само, як у теперішньому часі: *cerrar* → *cierre*, але *cerremos*; *poder* → *pueda*, але *podamos*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito que vengas mañana.",
+       "Мені потрібно, щоб ти завтра прийшов."
+      ],
+      [
+       "Quiero que seas feliz.",
+       "Я хочу, щоб ти був щасливий."
+      ],
+      [
+       "La abuela quiere que Pablo vaya a la escuela.",
+       "Бабуся хоче, щоб Пабло ходив до школи."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Після яких слів її вживають?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Після слів, якими чогось хочуть, просять, радять або сподіваються, якщо другу дію виконує інша людина."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*querer que*",
+       "хотіти, щоб"
+      ],
+      [
+       "*necesitar que*",
+       "комусь потрібно, щоб"
+      ],
+      [
+       "*pedir que*",
+       "просити, щоб"
+      ],
+      [
+       "*aconsejar que*",
+       "радити, щоб"
+      ],
+      [
+       "*esperar que*",
+       "сподіватися, що"
+      ],
+      [
+       "*es importante que*",
+       "важливо, щоб"
+      ],
+      [
+       "*es mejor que*",
+       "краще, щоб"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te pido que me ayudes.",
+       "Я прошу, щоб ти мені допоміг."
+      ],
+      [
+       "Te aconsejo que hables con el profesor.",
+       "Я раджу тобі поговорити з учителем."
+      ],
+      [
+       "Espero que Ana tenga tiempo.",
+       "Сподіваюся, що в Ани буде час."
+      ],
+      [
+       "Es importante que estudies.",
+       "Важливо, щоб ти вчився."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Якщо обидві дії виконує одна людина, після *querer*, *necesitar* та *esperar* зазвичай уживають неозначену форму: *Espero avanzar.* — Сподіваюся просунутися вперед."
+    }
+   ]
+  },
+  {
+   "title": "Зверни увагу",
+   "b": [
+    {
+     "t": "text",
+     "s": "Після *quiero* не кажуть *para que*, хоча українською стоїть «щоб». Правильно: *Quiero que vengas.*"
+    },
+    {
+     "t": "text",
+     "s": "Після *sé que* (я знаю, що) і *veo que* (я бачу, що) вживають звичайний теперішній час: *Sé que vienes.* — Я знаю, що ти прийдеш."
+    },
+    {
+     "t": "text",
+     "s": "Після *decir* можливі обидва варіанти, і значення змінюється:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá dice que Luis viene.",
+       "Мама каже, що Луїс прийде."
+      ],
+      [
+       "Mamá dice que Luis venga.",
+       "Мама каже, щоб Луїс прийшов."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Переклади",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Я хочу, щоб ти написав листа.",
+       "Quiero que escribas una carta."
+      ],
+      [
+       "Я не хочу, щоб ти виходив.",
+       "No quiero que salgas."
+      ],
+      [
+       "Сподіваюся, що дідусь здоровий.",
+       "Espero que el abuelo esté sano."
+      ],
+      [
+       "Мені потрібно, щоб ти зробив це сьогодні.",
+       "Necesito que lo hagas hoy."
+      ],
+      [
+       "Я раджу тобі піти до лікаря. (з *que*)",
+       "Te aconsejo que vayas al médico."
+      ],
+      [
+       "Краще, щоб діти залишилися вдома.",
+       "Es mejor que los niños se queden en casa."
+      ],
+      [
+       "Марія хоче, щоб ми прийшли рано.",
+       "María quiere que vengamos temprano."
+      ],
+      [
+       "Я хочу сказати правду.",
+       "Quiero decir la verdad."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Рекомендовано після уроку 21"
+}

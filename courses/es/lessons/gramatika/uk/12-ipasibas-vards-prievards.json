@@ -1,0 +1,306 @@
+{
+ "id": "pageAdjPrep",
+ "title": "Прикметник або іменник із прийменником",
+ "subtitle": "contento con, lleno de, miedo a",
+ "intro": "Свій прийменник мають також багато прикметників і деякі іменники. Вчи їх разом як один вислів.",
+ "sections": [
+  {
+   "title": "Задоволений чимось, повний чогось, страх перед",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Estoy contento con mi trabajo.",
+       "Я задоволений своєю роботою."
+      ],
+      [
+       "El vaso está lleno de agua.",
+       "Склянка повна води."
+      ],
+      [
+       "Tengo miedo a los lobos.",
+       "Я боюся вовків."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Прикметник узгоджується, як зазвичай, а прийменник не змінюється: *contento con*, *contenta con*, *contentos con*."
+    }
+   ]
+  },
+  {
+   "title": "Слова",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el trabajo",
+       "робота"
+      ],
+      [
+       "el ruido",
+       "шум"
+      ],
+      [
+       "la fruta",
+       "фрукти"
+      ],
+      [
+       "la playa",
+       "пляж"
+      ],
+      [
+       "el lobo",
+       "вовк"
+      ],
+      [
+       "esperar",
+       "чекати"
+      ],
+      [
+       "el examen",
+       "іспит"
+      ],
+      [
+       "mi",
+       "мій, моя"
+      ],
+      [
+       "su, sus",
+       "його, її"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "З *de* та *con*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*lleno de*",
+       "повний (чогось)"
+      ],
+      [
+       "*orgulloso de*",
+       "гордий (кимось, чимось)"
+      ],
+      [
+       "*enamorado de*",
+       "закоханий у"
+      ],
+      [
+       "*cansado de*",
+       "втомлений від; кому набридло (щось робити)"
+      ],
+      [
+       "*contento con*",
+       "задоволений (чимось)"
+      ],
+      [
+       "*enfadado con*",
+       "сердитий на"
+      ],
+      [
+       "*amable con*",
+       "привітний до"
+      ],
+      [
+       "*casado con*",
+       "одружений з"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre está orgullosa de su hijo.",
+       "Мати пишається своїм сином."
+      ],
+      [
+       "Luis está enamorado de Ana.",
+       "Луїс закоханий в Ану."
+      ],
+      [
+       "Estoy cansado de esperar.",
+       "Мені набридло чекати. (жінка каже *cansada*)"
+      ],
+      [
+       "Pablo está enfadado con su hermano.",
+       "Пабло сердитий на свого брата."
+      ],
+      [
+       "La profesora es amable con todos.",
+       "Учителька привітна до всіх."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "З *a*, *por* та *para*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*parecido a*",
+       "схожий на"
+      ],
+      [
+       "*acostumbrado a*",
+       "звиклий до"
+      ],
+      [
+       "*alérgico a*",
+       "той, хто має алергію на"
+      ],
+      [
+       "*preocupado por*",
+       "стурбований (чимось)"
+      ],
+      [
+       "*famoso por*",
+       "відомий (чимось)"
+      ],
+      [
+       "*bueno para*",
+       "корисний, добрий для"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Este perro es parecido a un lobo.",
+       "Цей собака схожий на вовка."
+      ],
+      [
+       "Elena está acostumbrada al ruido.",
+       "Елена звикла до шуму."
+      ],
+      [
+       "El niño es alérgico a la leche.",
+       "У хлопчика алергія на молоко."
+      ],
+      [
+       "Mi padre está preocupado por el examen.",
+       "Мій батько хвилюється через іспит."
+      ],
+      [
+       "La fruta es buena para los niños.",
+       "Фрукти корисні для дітей."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Іменник із прийменником",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*miedo a*, *miedo de*",
+       "страх перед",
+       "обидва варіанти правильні"
+      ],
+      [
+       "*ganas de*",
+       "бажання (щось робити)"
+      ],
+      [
+       "*confianza en*",
+       "довіра до"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ці слова часто вживають разом із *tener*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña tiene miedo a los perros.",
+       "Дівчинка боїться собак."
+      ],
+      [
+       "Tengo ganas de ir a la playa.",
+       "Мені хочеться піти на пляж."
+      ],
+      [
+       "Tenemos confianza en ti.",
+       "Ми тобі довіряємо."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Зверни увагу",
+   "b": [
+    {
+     "t": "text",
+     "s": "З *estar* зазвичай кажуть, як людина почувається або в якому стані щось є: *estar contento, enfadado, cansado, lleno*. З *ser* кажуть, які властивості має людина чи річ: *ser amable, alérgico, famoso, parecido*."
+    },
+    {
+     "t": "text",
+     "s": "Українською кажемо «повний води» без прийменника, а іспанською він потрібен: *lleno de*, а не *lleno con*."
+    }
+   ]
+  },
+  {
+   "title": "Переклади",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Я задоволена своїм будинком.",
+       "Estoy contenta con mi casa."
+      ],
+      [
+       "Кошик повний яблук.",
+       "La cesta está llena de manzanas."
+      ],
+      [
+       "Батько пишається своєю дочкою.",
+       "El padre está orgulloso de su hija."
+      ],
+      [
+       "Ти сердитий на мене?",
+       "¿Estás enfadado conmigo?"
+      ],
+      [
+       "Кіт боїться собаки.",
+       "El gato tiene miedo al perro."
+      ],
+      [
+       "Мені хочеться співати.",
+       "Tengo ganas de cantar."
+      ],
+      [
+       "Кармен схожа на свою сестру. (з *parecido*)",
+       "Carmen es parecida a su hermana."
+      ],
+      [
+       "Бабуся хвилюється за дідуся. (з *preocupada*)",
+       "La abuela está preocupada por el abuelo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Рекомендовано після сторінки «Дієслово з прийменником»"
+}
