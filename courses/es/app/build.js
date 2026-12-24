@@ -26,7 +26,7 @@ for (const l of langs) {
   for (let i = 1; i <= 21; i++) lessons.push(rd(`${L}/${l}/lesson-${String(i).padStart(2, '0')}.json`));
   const g = l === 'lv' ? L + '/gramatika-lv' : L + '/gramatika/' + l;
   const gram = fs.readdirSync(g).filter(f => /^\d\d-.*\.json$/.test(f)).sort().map(f => rd(g + '/' + f));
-  if (gram.length !== 41 && (l === 'lv' || gram.length !== 35)) // 36.–41. lapa pagaidām tikai latviski
+  if (gram.length !== 41)
     throw Error('gramatika ' + l);
   const sec = k => { for (const x of lessons) for (const s of x.sections) if (s.key === k) return s.title; throw Error(l + k); };
   ui.grammar = sec('gramatika'); ui.pronunciation = sec('izruna');
