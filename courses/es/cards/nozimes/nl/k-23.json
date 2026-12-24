@@ -6221,7 +6221,7 @@
    },
    {
     "es": "La enfermera cuida al enfermo con solicitud.",
-    "lv": "De verpleegster verzorgt de zieke met zorgzaamheid."
+    "lv": "De verpleegster verzorgt de zieke heel zorgzaam."
    },
    {
     "es": "El camarero nos atendió con gran solicitud.",
@@ -6324,7 +6324,7 @@
      },
      "lv": {
       "purple": [
-       "zorgzaamheid"
+       "zorgzaam"
       ]
      }
     },
@@ -8793,7 +8793,7 @@
    }
   ],
   "tip": [
-   "Een persoon met estar zit comfortabel, een persoon met ser is gemakzuchtig.",
+   "Met estar zit of ligt een persoon comfortabel, met ser is die persoon gemakzuchtig.",
    "¡Ponte cómodo! zeg je tegen een gast: “Maak het je gemakkelijk!”"
   ],
   "important": [
@@ -8999,7 +8999,7 @@
    },
    {
     "es": "El cartel reza: «Prohibido el paso».",
-    "lv": "Het bord luidt: “Verboden toegang.”"
+    "lv": "De tekst op het bord luidt: “Verboden toegang.”"
    },
    {
     "es": "Así reza el texto en la puerta.",
@@ -9024,7 +9024,7 @@
    }
   ],
   "tip": [
-   "Een mens bidt, maar cartel, texto of carta luidt op een bepaalde manier.",
+   "Is het onderwerp een persoon, dan is het bidden; bij cartel, texto of carta is het luiden.",
    "Het werkwoord is regelmatig: rezo, rezas, reza; alleen wordt de z voor een e een c: recé."
   ],
   "important": [
@@ -9171,8 +9171,8 @@
       "carta"
      ],
      "purple": [
-      "bidt",
-      "luidt"
+      "bidden",
+      "luiden"
      ]
     },
     {
