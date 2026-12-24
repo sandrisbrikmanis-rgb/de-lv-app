@@ -1,0 +1,483 @@
+{
+ "id": "pageWishMore",
+ "title": "Het is normaal dat … / het is niet nodig dat …",
+ "subtitle": "es normal que, no hace falta que, sin que",
+ "intro": "De aanvoegende wijs (*venga*, *esté*) ken je al. Hier zijn nog een paar gevallen waarin je hem vaak nodig hebt: een oordeel, een noodzaak, toestemming en een voorwaarde.",
+ "sections": [
+  {
+   "title": "Kort overzicht",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es normal que estés cansado.",
+       "Het is normaal dat je moe bent."
+      ],
+      [
+       "No hace falta que vengas.",
+       "Het is niet nodig dat je komt."
+      ],
+      [
+       "Deja que los niños jueguen.",
+       "Laat de kinderen spelen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Elke zin heeft twee delen met *que* ertussen, en elk deel heeft een eigen onderwerp. Noem je niet wie het doet, dan is het hele werkwoord genoeg: *Es normal estar cansado.* — Het is normaal om moe te zijn."
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "llorar",
+       "huilen"
+      ],
+      [
+       "terminar",
+       "aflopen, eindigen, afmaken"
+      ],
+      [
+       "dormir",
+       "slapen"
+      ],
+      [
+       "cansado, cansada",
+       "moe"
+      ],
+      [
+       "raro",
+       "vreemd, raar"
+      ],
+      [
+       "lógico",
+       "logisch"
+      ],
+      [
+       "necesario",
+       "noodzakelijk, nodig"
+      ],
+      [
+       "hace falta",
+       "het is nodig, er is … nodig"
+      ],
+      [
+       "dejar",
+       "laten, toestaan (ook: neerleggen, achterlaten)"
+      ],
+      [
+       "permitir",
+       "toestaan"
+      ],
+      [
+       "prohibir → *prohíbo*, *prohíbe*",
+       "verbieden"
+      ],
+      [
+       "sorprender",
+       "verbazen, verrassen"
+      ],
+      [
+       "preocupar",
+       "zorgen baren, ongerust maken"
+      ],
+      [
+       "contestar",
+       "antwoorden"
+      ],
+      [
+       "cuidar",
+       "zuinig zijn op, zorgen voor"
+      ],
+      [
+       "el móvil",
+       "de mobiele telefoon"
+      ],
+      [
+       "la reunión",
+       "de vergadering"
+      ],
+      [
+       "la verdad",
+       "de waarheid"
+      ],
+      [
+       "fumar",
+       "roken"
+      ],
+      [
+       "alguien",
+       "iemand"
+      ],
+      [
+       "temprano",
+       "vroeg"
+      ],
+      [
+       "llover → *llueva*",
+       "regenen"
+      ],
+      [
+       "su",
+       "zijn, haar"
+      ],
+      [
+       "seguro",
+       "zeker, vast (ook: veilig)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Een oordeel: *es normal que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Na *es* + bijvoeglijk naamwoord + *que* gebruik je de aanvoegende wijs als je iets beoordeelt. Dat is ook zo als het echt gebeurt."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*es normal que*",
+       "het is normaal dat"
+      ],
+      [
+       "*es raro que*",
+       "het is vreemd dat"
+      ],
+      [
+       "*es lógico que*",
+       "het is logisch dat"
+      ],
+      [
+       "*es probable que*",
+       "het is waarschijnlijk dat; waarschijnlijk"
+      ],
+      [
+       "*es una pena que*",
+       "het is jammer dat"
+      ],
+      [
+       "*qué bien que*",
+       "wat fijn dat"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es raro que Ana no conteste.",
+       "Het is vreemd dat Ana niet antwoordt."
+      ],
+      [
+       "Es probable que llueva mañana.",
+       "Waarschijnlijk regent het morgen."
+      ],
+      [
+       "¡Qué bien que estés aquí!",
+       "Wat fijn dat je hier bent!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Zeg je dat iets waar of duidelijk is, dan blijft de gewone vorm staan: *es verdad que*, *está claro que*, *seguro que*: *Seguro que Ana viene.* — Ana komt vast."
+    }
+   ]
+  },
+  {
+   "title": "Een noodzaak: *hace falta que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace falta que*",
+       "het is nodig dat"
+      ],
+      [
+       "*no hace falta que*",
+       "het is niet nodig dat"
+      ],
+      [
+       "*es necesario que*",
+       "het is noodzakelijk dat"
+      ],
+      [
+       "*conviene que*",
+       "het is aan te raden dat"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace falta que alguien compre pan.",
+       "Er moet iemand brood kopen."
+      ],
+      [
+       "Hace falta comprar leche.",
+       "Er moet melk gekocht worden."
+      ],
+      [
+       "Conviene que llegues temprano.",
+       "Je kunt het beste vroeg komen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Toestaan en verbieden",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vaker zeg je het korter: *me, te, le* … + *dejar, permitir, prohibir* + het hele werkwoord, zonder voorzetsel. Bij *dejar* zeg je ook *lo, la*: *La dejo salir.* — Ik laat haar naar buiten gaan. Het kan ook met *que* en de aanvoegende wijs."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi madre no me deja salir.",
+       "Mijn moeder laat me niet naar buiten gaan."
+      ],
+      [
+       "Mi madre no deja que los niños salgan.",
+       "Mijn moeder laat de kinderen niet naar buiten gaan."
+      ],
+      [
+       "El médico me prohíbe fumar.",
+       "De dokter verbiedt me te roken."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "‘Het is verboden’ zeg je met *estar*: *Está prohibido fumar.* — Het is verboden te roken. Op borden staat vaak alleen *Prohibido fumar*."
+    }
+   ]
+  },
+  {
+   "title": "Gevoelens: *me sorprende que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Deze uitdrukkingen maak je net als *me gusta que*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me sorprende que*",
+       "het verbaast me dat"
+      ],
+      [
+       "*me preocupa que*",
+       "het baart me zorgen dat"
+      ],
+      [
+       "*me molesta que*",
+       "het ergert me dat, het stoort me dat"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me sorprende que Luis cante tan bien.",
+       "Het verbaast me dat Luis zo goed zingt."
+      ],
+      [
+       "Me preocupa que el niño no coma.",
+       "Het baart me zorgen dat het kind niet eet."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sin que*, *siempre que*, *en caso de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Na *sin que*, *en caso de que* en *siempre que* (mits) gebruik je de aanvoegende wijs. Na *después de que* gebruik je hem als het nog moet gebeuren, net als na *cuando*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sin que*",
+       "zonder dat"
+      ],
+      [
+       "*siempre que*",
+       "mits, op voorwaarde dat"
+      ],
+      [
+       "*en caso de que*",
+       "in het geval dat, mocht"
+      ],
+      [
+       "*después de que*",
+       "nadat"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana sale sin que su madre la vea.",
+       "Ana gaat naar buiten zonder dat haar moeder haar ziet."
+      ],
+      [
+       "Te doy mi móvil siempre que lo cuides.",
+       "Ik geef je mijn mobiele telefoon, mits je er zuinig op bent."
+      ],
+      [
+       "En caso de que llueva, nos quedamos en casa.",
+       "Mocht het regenen, dan blijven we thuis."
+      ],
+      [
+       "Te llamo después de que termine la reunión.",
+       "Ik bel je nadat de vergadering is afgelopen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*siempre que* met de gewone vorm betekent ‘elke keer als’: *Siempre que voy a Madrid, veo a Ana.* — Elke keer als ik naar Madrid ga, zie ik Ana."
+    }
+   ]
+  },
+  {
+   "title": "*durmamos*, *pidamos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Werkwoorden op *-ir* waarvan de klinker in de tegenwoordige tijd verandert, hebben in de aanvoegende wijs bij alle personen een wisseling. In de vormen voor *nosotros* en *vosotros* staat *i* of *u*. Een uitzondering is *venir*: *vengamos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*dormir*",
+      "*pedir*",
+      "*sentir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "tú",
+       "duermas",
+       "pidas",
+       "sientas"
+      ],
+      [
+       "él / ella",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "nosotros",
+       "durmamos",
+       "pidamos",
+       "sintamos"
+      ],
+      [
+       "vosotros",
+       "durmáis",
+       "pidáis",
+       "sintáis"
+      ],
+      [
+       "ellos / ellas",
+       "duerman",
+       "pidan",
+       "sientan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá quiere que durmamos.",
+       "Mama wil dat we slapen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pas op",
+   "b": [
+    {
+     "t": "text",
+     "s": "Na *si* (als) blijft de gewone tegenwoordige tijd staan, maar na *en caso de que* en *siempre que* (mits) heb je de aanvoegende wijs nodig: *si llueve*, maar *en caso de que llueva*."
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Het is vreemd dat Pablo niet thuis is.",
+       "Es raro que Pablo no esté en casa."
+      ],
+      [
+       "Het is niet nodig dat je werkt. (met *hacer falta*)",
+       "No hace falta que trabajes."
+      ],
+      [
+       "Het is normaal dat het kind huilt.",
+       "Es normal que el niño llore."
+      ],
+      [
+       "Mijn vader laat me niet zingen. (met *dejar*)",
+       "Mi padre no me deja cantar."
+      ],
+      [
+       "Wat fijn dat jullie kunnen komen!",
+       "¡Qué bien que podáis venir!"
+      ],
+      [
+       "Het baart me zorgen dat grootvader ziek is.",
+       "Me preocupa que el abuelo esté enfermo."
+      ],
+      [
+       "De jongen gaat naar buiten zonder dat de leraar hem ziet.",
+       "El niño sale sin que el profesor lo vea."
+      ],
+      [
+       "Ana is vast thuis. (met *seguro*)",
+       "Seguro que Ana está en casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na de pagina ‘Twijfel, wensen, gevoelens, ‘zelfs als’’"
+}
