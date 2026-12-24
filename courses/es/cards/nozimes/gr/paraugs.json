@@ -1,0 +1,2300 @@
+[
+ {
+  "id": "a1:109",
+  "level": "A1",
+  "es": "la carta",
+  "type": "POLY",
+  "translation": "Γράμμα • Κατάλογος (εστιατορίου) • Τραπουλόχαρτο",
+  "forms": [
+   "carta",
+   "cartas"
+  ],
+  "explanation": [
+   "Βασική ιδέα: carta είναι το γράμμα που στέλνουμε με το ταχυδρομείο, αλλά και ο κατάλογος στο εστιατόριο και το τραπουλόχαρτο.",
+   "Τη σημασία την καταλαβαίνεις από την πρόταση: escribir una carta — γράφω ένα γράμμα, pedir la carta — ζητάω τον κατάλογο, jugar a las cartas — παίζω χαρτιά.",
+   "Ο πληθυντικός είναι ίδιος για όλες τις σημασίες: las cartas."
+  ],
+  "examples": [
+   {
+    "es": "He recibido una carta de mi abuela.",
+    "lv": "Έλαβα ένα γράμμα από τη γιαγιά μου."
+   },
+   {
+    "es": "¿Nos trae la carta, por favor?",
+    "lv": "Μας φέρνετε τον κατάλογο, παρακαλώ;"
+   },
+   {
+    "es": "Por la noche jugamos a las cartas.",
+    "lv": "Το βράδυ παίζουμε χαρτιά."
+   },
+   {
+    "es": "Tienes que firmar esta carta.",
+    "lv": "Πρέπει να υπογράψεις αυτό το γράμμα."
+   },
+   {
+    "es": "En la carta hay mucho pescado.",
+    "lv": "Ο κατάλογος έχει πολλά πιάτα με ψάρι."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el mapa",
+    "meaning": "χάρτης",
+    "example": "El mapa está en el coche. – Ο χάρτης είναι στο αυτοκίνητο."
+   },
+   {
+    "word": "la tarjeta",
+    "meaning": "κάρτα (τραπεζική, ευχετήρια)",
+    "example": "¿Puedo pagar con tarjeta? – Μπορώ να πληρώσω με κάρτα;"
+   },
+   {
+    "word": "el menú",
+    "meaning": "μενού της ημέρας; μενού",
+    "example": "El menú del día cuesta doce euros. – Το μενού της ημέρας κοστίζει δώδεκα ευρώ."
+   }
+  ],
+  "tip": [
+   "Στο εστιατόριο σκέψου τον κατάλογο, στο ταχυδρομείο το γράμμα και γύρω από το τραπέζι του παιχνιδιού τα χαρτιά.",
+   "Η έκφραση a la carta σημαίνει ότι διαλέγεις πιάτα από τον κατάλογο και δεν παίρνεις το μενού της ημέρας."
+  ],
+  "important": [
+   "Η λέξη carta δεν δείχνει τον δρόμο: ο χάρτης είναι el mapa.",
+   "Για τις πληρωμές η σωστή λέξη είναι la tarjeta, όχι la carta."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "carta"
+     ],
+     "purple": [
+      "γράμμα",
+      "κατάλογος",
+      "τραπουλόχαρτο"
+     ]
+    },
+    {
+     "blue": [
+      "escribir una carta",
+      "pedir la carta",
+      "jugar a las cartas"
+     ],
+     "purple": [
+      "γράμμα",
+      "κατάλογο",
+      "χαρτιά"
+     ]
+    },
+    {
+     "blue": [
+      "las cartas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "γράμμα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κατάλογο"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cartas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "χαρτιά"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "γράμμα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κατάλογος"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el mapa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "χάρτης"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la tarjeta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κάρτα"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el menú"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "μενού της ημέρας",
+       "μενού"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "κατάλογο",
+      "γράμμα",
+      "χαρτιά"
+     ]
+    },
+    {
+     "blue": [
+      "a la carta"
+     ],
+     "purple": [
+      "κατάλογο"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "carta",
+      "el mapa"
+     ]
+    },
+    {
+     "blue": [
+      "la tarjeta",
+      "la carta"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:194",
+  "level": "A2",
+  "es": "el banco",
+  "type": "POLY",
+  "translation": "Τράπεζα • Παγκάκι • Κοπάδι ψαριών",
+  "forms": [
+   "banco",
+   "bancos"
+  ],
+  "explanation": [
+   "Βασική ιδέα: banco είναι η τράπεζα όπου φυλάμε τα χρήματα, αλλά στο πάρκο είναι το παγκάκι όπου καθόμαστε.",
+   "Στη θάλασσα un banco de peces είναι ένα κοπάδι ψαριών.",
+   "Σε όλες τις σημασίες η λέξη είναι αρσενική: el banco, los bancos."
+  ],
+  "examples": [
+   {
+    "es": "El banco abre a las nueve.",
+    "lv": "Η τράπεζα ανοίγει στις εννιά."
+   },
+   {
+    "es": "Nos sentamos en un banco del parque.",
+    "lv": "Καθίσαμε σε ένα παγκάκι στο πάρκο."
+   },
+   {
+    "es": "Mi hermana trabaja en un banco.",
+    "lv": "Η αδελφή μου δουλεύει σε τράπεζα."
+   },
+   {
+    "es": "Este banco está recién pintado.",
+    "lv": "Αυτό το παγκάκι είναι φρεσκοβαμμένο."
+   },
+   {
+    "es": "Los buzos vieron un banco de peces.",
+    "lv": "Οι δύτες είδαν ένα κοπάδι ψαριών."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la silla",
+    "meaning": "καρέκλα",
+    "example": "La silla es muy cómoda. – Η καρέκλα είναι πολύ άνετη."
+   },
+   {
+    "word": "el cajero",
+    "meaning": "ΑΤΜ; μηχάνημα ανάληψης",
+    "example": "¿Hay un cajero cerca? – Υπάρχει κάποιο ΑΤΜ εδώ κοντά;"
+   },
+   {
+    "word": "la caja",
+    "meaning": "ταμείο; κουτί",
+    "example": "Pague en la caja, por favor. – Πληρώστε στο ταμείο, παρακαλώ."
+   }
+  ],
+  "tip": [
+   "Πρόσεξε το ρήμα: sentarse en un banco — κάθομαι σε ένα παγκάκι, sacar dinero del banco — βγάζω χρήματα από την τράπεζα.",
+   "Δίπλα στη λέξη peces (ψάρια), το banco είναι πάντα κοπάδι."
+  ],
+  "important": [
+   "Η πρόταση Estoy en el banco μπορεί να σημαίνει «είμαι στην τράπεζα» ή «είμαι στο παγκάκι»· το ξεκαθαρίζει η περίσταση.",
+   "Η καρέκλα με πλάτη για ένα άτομο είναι la silla, όχι el banco."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "banco"
+     ],
+     "purple": [
+      "τράπεζα",
+      "παγκάκι"
+     ]
+    },
+    {
+     "blue": [
+      "un banco de peces"
+     ],
+     "purple": [
+      "κοπάδι ψαριών"
+     ]
+    },
+    {
+     "blue": [
+      "el banco",
+      "los bancos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "τράπεζα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "παγκάκι"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "τράπεζα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "παγκάκι"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κοπάδι ψαριών"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la silla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "καρέκλα"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cajero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ΑΤΜ",
+       "μηχάνημα ανάληψης"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la caja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ταμείο",
+       "κουτί"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sentarse en un banco",
+      "sacar dinero del banco"
+     ],
+     "purple": [
+      "παγκάκι",
+      "τράπεζα"
+     ]
+    },
+    {
+     "blue": [
+      "peces",
+      "banco"
+     ],
+     "purple": [
+      "κοπάδι"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Estoy en el banco"
+     ],
+     "purple": [
+      "τράπεζα",
+      "παγκάκι"
+     ]
+    },
+    {
+     "blue": [
+      "la silla",
+      "el banco"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:658",
+  "level": "A1",
+  "es": "el tiempo",
+  "type": "POLY",
+  "translation": "Χρόνος • Καιρός • Ημίχρονο",
+  "forms": [
+   "tiempo"
+  ],
+  "explanation": [
+   "Βασική ιδέα: tiempo είναι ο χρόνος που περνάει, αλλά και ο καιρός που κάνει έξω.",
+   "Για τον καιρό ρωτάμε: ¿Qué tiempo hace? Για τη διάρκεια ρωτάμε: ¿Cuánto tiempo?",
+   "Στον αθλητισμό el primer tiempo είναι το πρώτο ημίχρονο και el segundo tiempo το δεύτερο ημίχρονο."
+  ],
+  "examples": [
+   {
+    "es": "No tengo tiempo hoy.",
+    "lv": "Δεν έχω χρόνο σήμερα."
+   },
+   {
+    "es": "Hoy hace buen tiempo.",
+    "lv": "Σήμερα κάνει καλό καιρό."
+   },
+   {
+    "es": "El tiempo cambia mucho en abril.",
+    "lv": "Ο καιρός αλλάζει πολύ τον Απρίλιο."
+   },
+   {
+    "es": "¿Cuánto tiempo necesitas?",
+    "lv": "Πόσο χρόνο χρειάζεσαι;"
+   },
+   {
+    "es": "Marcaron dos goles en el primer tiempo.",
+    "lv": "Έβαλαν δύο γκολ στο πρώτο ημίχρονο."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la hora",
+    "meaning": "ώρα",
+    "example": "¿Qué hora es? – Τι ώρα είναι;"
+   },
+   {
+    "word": "la vez",
+    "meaning": "φορά",
+    "example": "Lo he leído una vez. – Το έχω διαβάσει μία φορά."
+   },
+   {
+    "word": "el clima",
+    "meaning": "κλίμα",
+    "example": "El clima del sur es seco. – Το κλίμα του νότου είναι ξηρό."
+   }
+  ],
+  "tip": [
+   "Αν δίπλα υπάρχει buen ή mal, συνήθως πρόκειται για τον καιρό: hace mal tiempo — κάνει κακό καιρό. Όμως hace mucho tiempo σημαίνει «πριν από πολλά χρόνια, παλιά».",
+   "Τα ελληνικά έχουν δύο λέξεις, «χρόνος» και «καιρός», ενώ τα ισπανικά έχουν μία και για τα δύο: tiempo."
+  ],
+  "important": [
+   "Για την ώρα δεν ρωτάμε με τη λέξη tiempo: πες ¿Qué hora es?",
+   "«Τρεις φορές» είναι tres veces, όχι «tres tiempos»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tiempo"
+     ],
+     "purple": [
+      "χρόνος",
+      "καιρός"
+     ]
+    },
+    {
+     "blue": [
+      "¿Qué tiempo hace?",
+      "¿Cuánto tiempo?"
+     ],
+     "purple": [
+      "καιρό"
+     ]
+    },
+    {
+     "blue": [
+      "el primer tiempo",
+      "el segundo tiempo"
+     ],
+     "purple": [
+      "ημίχρονο"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "χρόνο"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "καιρό"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "καιρός"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "χρόνο"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ημίχρονο"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la hora"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ώρα"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la vez"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "φορά"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el clima"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κλίμα"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "buen",
+      "mal",
+      "hace mal tiempo",
+      "hace mucho tiempo"
+     ],
+     "purple": [
+      "καιρό"
+     ]
+    },
+    {
+     "blue": [
+      "tiempo"
+     ],
+     "purple": [
+      "χρόνος",
+      "καιρός"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tiempo",
+      "¿Qué hora es?"
+     ]
+    },
+    {
+     "blue": [
+      "tres veces"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:349",
+  "level": "A1",
+  "es": "la tienda",
+  "type": "POLY",
+  "translation": "Μαγαζί • Σκηνή",
+  "forms": [
+   "tienda",
+   "tiendas"
+  ],
+  "explanation": [
+   "Βασική ιδέα: tienda είναι συνήθως το μαγαζί, αλλά στην κατασκήνωση είναι η σκηνή.",
+   "Για να είναι σαφές, η σκηνή λέγεται με το πλήρες όνομά της: la tienda de campaña.",
+   "Το είδος του μαγαζιού δηλώνεται με την πρόθεση de: una tienda de ropa — μαγαζί με ρούχα."
+  ],
+  "examples": [
+   {
+    "es": "La tienda cierra a las ocho.",
+    "lv": "Το μαγαζί κλείνει στις οχτώ."
+   },
+   {
+    "es": "Dormimos en una tienda de campaña.",
+    "lv": "Κοιμηθήκαμε σε σκηνή."
+   },
+   {
+    "es": "Hay una tienda de zapatos en esta calle.",
+    "lv": "Υπάρχει ένα μαγαζί με παπούτσια σε αυτόν τον δρόμο."
+   },
+   {
+    "es": "La tienda es para tres personas.",
+    "lv": "Η σκηνή είναι για τρία άτομα."
+   },
+   {
+    "es": "¿Me ayudas a montar la tienda?",
+    "lv": "Με βοηθάς να στήσω τη σκηνή;"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el supermercado",
+    "meaning": "σουπερμάρκετ",
+    "example": "Compro la leche en el supermercado. – Αγοράζω το γάλα στο σουπερμάρκετ."
+   },
+   {
+    "word": "el mercado",
+    "meaning": "αγορά",
+    "example": "El mercado abre los sábados. – Η αγορά ανοίγει τα Σάββατα."
+   },
+   {
+    "word": "el centro comercial",
+    "meaning": "εμπορικό κέντρο",
+    "example": "Quedamos en el centro comercial. – Θα συναντηθούμε στο εμπορικό κέντρο."
+   }
+  ],
+  "tip": [
+   "Με τα ρήματα montar (στήνω) και dormir en (κοιμάμαι σε), tienda είναι η σκηνή, ενώ με τα comprar (αγοράζω) και abrir (ανοίγω) είναι το μαγαζί.",
+   "Η έκφραση ir de tiendas σημαίνει γυρίζω στα μαγαζιά."
+  ],
+  "important": [
+   "Το μεγάλο μαγαζί με τρόφιμα λέγεται συνήθως el supermercado, όχι la tienda.",
+   "Και οι δύο σημασίες είναι θηλυκού γένους: una tienda pequeña — ένα μικρό μαγαζί ή μια μικρή σκηνή."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tienda"
+     ],
+     "purple": [
+      "μαγαζί",
+      "σκηνή"
+     ]
+    },
+    {
+     "blue": [
+      "la tienda de campaña"
+     ],
+     "purple": [
+      "σκηνή"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "una tienda de ropa"
+     ],
+     "purple": [
+      "μαγαζιού",
+      "μαγαζί"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "μαγαζί"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σκηνή"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "μαγαζί"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σκηνή"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σκηνή"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el supermercado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "σουπερμάρκετ"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el mercado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "αγορά"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el centro comercial"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "εμπορικό κέντρο"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "montar",
+      "dormir en",
+      "tienda",
+      "comprar",
+      "abrir"
+     ],
+     "purple": [
+      "σκηνή",
+      "μαγαζί"
+     ]
+    },
+    {
+     "blue": [
+      "ir de tiendas"
+     ],
+     "purple": [
+      "μαγαζιά"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el supermercado",
+      "la tienda"
+     ],
+     "purple": [
+      "μαγαζί"
+     ]
+    },
+    {
+     "blue": [
+      "una tienda pequeña"
+     ],
+     "purple": [
+      "μαγαζί",
+      "σκηνή"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1227",
+  "level": "A2",
+  "es": "la cola",
+  "type": "POLY",
+  "translation": "Ουρά (αναμονής) • Ουρά (ζώου) • Κόλλα",
+  "forms": [
+   "cola"
+  ],
+  "explanation": [
+   "Βασική ιδέα: cola είναι η ουρά του ζώου, αλλά και η ουρά των ανθρώπων που περιμένουν.",
+   "Περιμένω στην ουρά λέγεται hacer cola. Μπαίνω στην ουρά — ponerse a la cola.",
+   "Cola είναι και η κόλλα, κυρίως για ξύλο και χαρτί."
+  ],
+  "examples": [
+   {
+    "es": "Hay mucha cola en la panadería.",
+    "lv": "Έχει μεγάλη ουρά στον φούρνο."
+   },
+   {
+    "es": "El gato tiene la cola negra.",
+    "lv": "Η γάτα έχει μαύρη ουρά."
+   },
+   {
+    "es": "Hicimos cola media hora.",
+    "lv": "Περιμέναμε μισή ώρα στην ουρά."
+   },
+   {
+    "es": "Pega la madera con cola.",
+    "lv": "Κόλλησε το ξύλο με κόλλα."
+   },
+   {
+    "es": "El perro mueve la cola.",
+    "lv": "Ο σκύλος κουνάει την ουρά του."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la fila",
+    "meaning": "σειρά (θέσεων ή ανθρώπων)",
+    "example": "Estamos en la segunda fila. – Είμαστε στη δεύτερη σειρά."
+   },
+   {
+    "word": "el pegamento",
+    "meaning": "κόλλα",
+    "example": "¿Tienes pegamento? – Έχεις κόλλα;"
+   },
+   {
+    "word": "el rabo",
+    "meaning": "ουρά",
+    "example": "El perro tiene el rabo corto. – Ο σκύλος έχει κοντή ουρά."
+   }
+  ],
+  "tip": [
+   "Όπως το cola, έτσι και η ελληνική λέξη «ουρά» λέγεται και για το ζώο και για την αναμονή, οπότε αρκεί να θυμάσαι την κόλλα.",
+   "Αν δίπλα υπάρχει το ρήμα hacer, πρόκειται για την ουρά αναμονής· αν υπάρχει ζώο, για την ουρά του."
+  ],
+  "important": [
+   "Η σειρά των θέσεων στον κινηματογράφο είναι la fila, όχι la cola.",
+   "Το αναψυκτικό λέγεται la Coca-Cola ή el refresco de cola· είναι άλλη λέξη με την ίδια γραφή."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cola"
+     ],
+     "purple": [
+      "ουρά"
+     ]
+    },
+    {
+     "blue": [
+      "hacer cola",
+      "ponerse a la cola"
+     ],
+     "purple": [
+      "ουρά"
+     ]
+    },
+    {
+     "blue": [
+      "Cola"
+     ],
+     "purple": [
+      "κόλλα"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ουρά"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ουρά"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ουρά"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κόλλα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ουρά"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la fila"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "σειρά"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pegamento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κόλλα"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el rabo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ουρά"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cola"
+     ],
+     "purple": [
+      "ουρά",
+      "κόλλα"
+     ]
+    },
+    {
+     "blue": [
+      "hacer"
+     ],
+     "purple": [
+      "ουρά"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la fila",
+      "la cola"
+     ]
+    },
+    {
+     "blue": [
+      "la Coca-Cola",
+      "el refresco de cola"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:791",
+  "level": "A2",
+  "es": "la vela",
+  "type": "POLY",
+  "translation": "Κερί • Πανί (πλοίου)",
+  "forms": [
+   "vela",
+   "velas"
+  ],
+  "explanation": [
+   "Βασική ιδέα: vela είναι το κερί που καίει, αλλά και το πανί του πλοίου.",
+   "Για τα κεριά χρησιμοποιούμε τα ρήματα encender (ανάβω) και apagar (σβήνω). Για τα πανιά, τις λέξεις barco (πλοίο) και viento (άνεμος).",
+   "Η ιστιοπλοΐα ως άθλημα είναι la vela και το ιστιοφόρο είναι el barco de vela."
+  ],
+  "examples": [
+   {
+    "es": "Enciende una vela, por favor.",
+    "lv": "Άναψε ένα κερί, σε παρακαλώ."
+   },
+   {
+    "es": "El barco tiene una vela blanca.",
+    "lv": "Το σκάφος έχει άσπρο πανί."
+   },
+   {
+    "es": "La tarta tiene diez velas.",
+    "lv": "Η τούρτα έχει δέκα κεριά."
+   },
+   {
+    "es": "El viento rompió la vela.",
+    "lv": "Ο άνεμος έσκισε το πανί."
+   },
+   {
+    "es": "Cenamos a la luz de las velas.",
+    "lv": "Φάγαμε βραδινό στο φως των κεριών."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la lámpara",
+    "meaning": "λάμπα",
+    "example": "La lámpara no funciona. – Η λάμπα δεν λειτουργεί."
+   },
+   {
+    "word": "la bombilla",
+    "meaning": "λαμπτήρας",
+    "example": "Hay que cambiar la bombilla. – Πρέπει να αλλάξουμε τον λαμπτήρα."
+   },
+   {
+    "word": "el barco",
+    "meaning": "πλοίο; καράβι",
+    "example": "El barco sale a las diez. – Το πλοίο φεύγει στις δέκα."
+   }
+  ],
+  "tip": [
+   "Πάνω στην τούρτα και στο τραπέζι είναι κερί, πάνω στο πλοίο είναι πανί.",
+   "Η έκφραση pasar la noche en vela σημαίνει μένω ξύπνιος όλη τη νύχτα. Παλιά όσοι ξενυχτούσαν κάθονταν δίπλα σε ένα κερί, κι έτσι το θυμάσαι εύκολα."
+  ],
+  "important": [
+   "Και οι δύο σημασίες είναι θηλυκού γένους: la vela, las velas.",
+   "Μην μπερδεύεις το vela με το velo: el velo είναι το πέπλο."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "vela"
+     ],
+     "purple": [
+      "κερί",
+      "πανί"
+     ]
+    },
+    {
+     "blue": [
+      "encender",
+      "apagar",
+      "barco",
+      "viento"
+     ],
+     "purple": [
+      "κεριά",
+      "πανιά"
+     ]
+    },
+    {
+     "blue": [
+      "la vela",
+      "el barco de vela"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κερί"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "πανί"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κεριά"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "πανί"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κεριών"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la lámpara"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "λάμπα"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la bombilla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "λαμπτήρας"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el barco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "πλοίο",
+       "καράβι"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "κερί",
+      "πανί"
+     ]
+    },
+    {
+     "blue": [
+      "pasar la noche en vela"
+     ],
+     "purple": [
+      "κερί"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la vela",
+      "las velas"
+     ]
+    },
+    {
+     "blue": [
+      "vela",
+      "velo",
+      "el velo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:830",
+  "level": "A2",
+  "es": "la cuenta",
+  "type": "POLY",
+  "translation": "Λογαριασμός (τράπεζας) • Λογαριασμός (εστιατορίου) • Πράξη (αριθμητική)",
+  "forms": [
+   "cuenta",
+   "cuentas"
+  ],
+  "explanation": [
+   "Βασική ιδέα: cuenta είναι ο λογαριασμός στην τράπεζα, ο λογαριασμός στο εστιατόριο, αλλά και η αριθμητική πράξη.",
+   "Στην τράπεζα λέμε abrir una cuenta — ανοίγω λογαριασμό. Στην καφετέρια λέμε pedir la cuenta — ζητάω τον λογαριασμό.",
+   "Στον πληθυντικό hacer cuentas σημαίνει κάνω υπολογισμούς."
+  ],
+  "examples": [
+   {
+    "es": "La cuenta, por favor.",
+    "lv": "Τον λογαριασμό, παρακαλώ."
+   },
+   {
+    "es": "Quiero abrir una cuenta en este banco.",
+    "lv": "Θέλω να ανοίξω λογαριασμό σε αυτή την τράπεζα."
+   },
+   {
+    "es": "Esta cuenta está mal: dos y dos son cuatro.",
+    "lv": "Αυτή η πράξη είναι λάθος: δύο και δύο κάνουν τέσσερα."
+   },
+   {
+    "es": "¿Quién paga la cuenta?",
+    "lv": "Ποιος πληρώνει τον λογαριασμό;"
+   },
+   {
+    "es": "He olvidado la contraseña de mi cuenta.",
+    "lv": "Ξέχασα τον κωδικό του λογαριασμού μου."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la factura",
+    "meaning": "τιμολόγιο; λογαριασμός (για υπηρεσία ή προϊόν)",
+    "example": "La factura de la luz es muy alta. – Ο λογαριασμός του ρεύματος είναι πολύ υψηλός."
+   },
+   {
+    "word": "el cuento",
+    "meaning": "παραμύθι; ιστορία",
+    "example": "Léeme un cuento. – Διάβασέ μου ένα παραμύθι."
+   },
+   {
+    "word": "el recibo",
+    "meaning": "απόδειξη",
+    "example": "Guarda el recibo. – Φύλαξε την απόδειξη."
+   }
+  ],
+  "tip": [
+   "Στο εστιατόριο, στην τράπεζα και στο διαδίκτυο cuenta είναι ο λογαριασμός, στα μαθηματικά είναι η πράξη.",
+   "Η έκφραση darse cuenta de σημαίνει αντιλαμβάνομαι ή καταλαβαίνω: Me di cuenta tarde. — Το κατάλαβα αργά."
+  ],
+  "important": [
+   "Ο λογαριασμός του ρεύματος ή του τηλεφώνου είναι συνήθως la factura, όχι la cuenta.",
+   "Μην μπερδεύεις το la cuenta με το el cuento: ένα γράμμα αλλάζει τη σημασία από «λογαριασμός» σε «παραμύθι»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cuenta"
+     ],
+     "purple": [
+      "λογαριασμός",
+      "πράξη"
+     ]
+    },
+    {
+     "blue": [
+      "abrir una cuenta",
+      "pedir la cuenta"
+     ],
+     "purple": [
+      "λογαριασμό"
+     ]
+    },
+    {
+     "blue": [
+      "hacer cuentas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "λογαριασμό"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "λογαριασμό"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "πράξη"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "λογαριασμό"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "λογαριασμού"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la factura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "τιμολόγιο",
+       "λογαριασμός"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cuento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "παραμύθι",
+       "ιστορία"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el recibo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "απόδειξη"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cuenta"
+     ],
+     "purple": [
+      "λογαριασμός",
+      "πράξη"
+     ]
+    },
+    {
+     "blue": [
+      "darse cuenta de",
+      "Me di cuenta tarde."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la factura",
+      "la cuenta"
+     ]
+    },
+    {
+     "blue": [
+      "la cuenta",
+      "el cuento"
+     ],
+     "purple": [
+      "λογαριασμός"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1363",
+  "level": "A2",
+  "es": "la estación",
+  "type": "POLY",
+  "translation": "Σταθμός • Εποχή (του χρόνου)",
+  "forms": [
+   "estación",
+   "estaciones"
+  ],
+  "explanation": [
+   "Βασική ιδέα: estación είναι ο σταθμός όπου σταματάει το τρένο, αλλά και η εποχή του χρόνου.",
+   "Για να είναι σαφές, λέμε la estación de tren — ο σταθμός του τρένου και la estación del año — η εποχή του χρόνου.",
+   "Στον πληθυντικό ο τόνος δεν γράφεται: la estación, las estaciones."
+  ],
+  "examples": [
+   {
+    "es": "El tren llega a la estación a las seis.",
+    "lv": "Το τρένο φτάνει στον σταθμό στις έξι."
+   },
+   {
+    "es": "El otoño es mi estación favorita.",
+    "lv": "Το φθινόπωρο είναι η αγαπημένη μου εποχή."
+   },
+   {
+    "es": "¿Dónde está la estación de metro?",
+    "lv": "Πού είναι ο σταθμός του μετρό;"
+   },
+   {
+    "es": "El año tiene cuatro estaciones.",
+    "lv": "Ο χρόνος έχει τέσσερις εποχές."
+   },
+   {
+    "es": "Te espero delante de la estación.",
+    "lv": "Σε περιμένω μπροστά στον σταθμό."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la parada",
+    "meaning": "στάση",
+    "example": "La parada de autobús está allí. – Η στάση του λεωφορείου είναι εκεί."
+   },
+   {
+    "word": "la temporada",
+    "meaning": "σεζόν",
+    "example": "La temporada de fútbol empieza en agosto. – Η ποδοσφαιρική σεζόν αρχίζει τον Αύγουστο."
+   },
+   {
+    "word": "el andén",
+    "meaning": "αποβάθρα",
+    "example": "El tren sale del andén dos. – Το τρένο φεύγει από την αποβάθρα δύο."
+   }
+  ],
+  "tip": [
+   "Αν στην πρόταση υπάρχει tren, metro ή autobús, πρόκειται για σταθμό· αν υπάρχει año, verano ή invierno, για εποχή.",
+   "Οι εποχές στα ισπανικά: la primavera, el verano, el otoño, el invierno."
+  ],
+  "important": [
+   "Η στάση του λεωφορείου στον δρόμο είναι la parada, ενώ ο σταθμός των λεωφορείων είναι la estación de autobuses.",
+   "Η αθλητική ή η τουριστική σεζόν είναι la temporada, όχι la estación."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "estación"
+     ],
+     "purple": [
+      "σταθμός",
+      "εποχή"
+     ]
+    },
+    {
+     "blue": [
+      "la estación de tren",
+      "la estación del año"
+     ],
+     "purple": [
+      "σταθμός",
+      "εποχή"
+     ]
+    },
+    {
+     "blue": [
+      "la estación",
+      "las estaciones"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σταθμό"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εποχή"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σταθμός"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εποχές"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σταθμό"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la parada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "στάση"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la temporada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "σεζόν"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el andén"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "αποβάθρα"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tren",
+      "metro",
+      "autobús",
+      "año",
+      "verano",
+      "invierno"
+     ],
+     "purple": [
+      "σταθμό",
+      "εποχή"
+     ]
+    },
+    {
+     "blue": [
+      "la primavera",
+      "el verano",
+      "el otoño",
+      "el invierno"
+     ],
+     "purple": [
+      "εποχές"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la parada",
+      "la estación de autobuses"
+     ]
+    },
+    {
+     "blue": [
+      "la temporada",
+      "la estación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1224",
+  "level": "A2",
+  "es": "el sueño",
+  "type": "POLY",
+  "translation": "Ύπνος, νύστα • Όνειρο",
+  "forms": [
+   "sueño",
+   "sueños"
+  ],
+  "explanation": [
+   "Βασική ιδέα: sueño είναι ο ύπνος και η νύστα, αλλά και το όνειρο που βλέπουμε τη νύχτα ή που έχουμε στη ζωή.",
+   "Tengo sueño σημαίνει «νυστάζω». He tenido un sueño σημαίνει «είδα ένα όνειρο».",
+   "Το άρθρο un δείχνει συνήθως το όνειρο: un sueño. Ο πληθυντικός los sueños είναι τα όνειρα."
+  ],
+  "examples": [
+   {
+    "es": "Tengo mucho sueño.",
+    "lv": "Νυστάζω πολύ."
+   },
+   {
+    "es": "Esta noche he tenido un sueño raro.",
+    "lv": "Χτες το βράδυ είδα ένα παράξενο όνειρο."
+   },
+   {
+    "es": "El café me quita el sueño.",
+    "lv": "Ο καφές μού διώχνει τον ύπνο."
+   },
+   {
+    "es": "Su sueño es vivir en la playa.",
+    "lv": "Το όνειρό της είναι να ζήσει δίπλα στη θάλασσα."
+   },
+   {
+    "es": "Por fin se cumplieron sus sueños.",
+    "lv": "Επιτέλους πραγματοποιήθηκαν τα όνειρά του."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dormir",
+    "meaning": "κοιμάμαι",
+    "example": "Los niños duermen. – Τα παιδιά κοιμούνται."
+   },
+   {
+    "word": "soñar",
+    "meaning": "ονειρεύομαι",
+    "example": "Sueño con viajar mucho. – Ονειρεύομαι να ταξιδεύω πολύ."
+   },
+   {
+    "word": "cansado",
+    "meaning": "κουρασμένος",
+    "example": "Estoy cansado del viaje. – Είμαι κουρασμένος από το ταξίδι."
+   }
+  ],
+  "tip": [
+   "Με το ρήμα tener και χωρίς άρθρο πρόκειται για νύστα: tener sueño. Με το un ή το mi είναι συνήθως όνειρο.",
+   "Sueño είναι και τύπος του ρήματος soñar: yo sueño — εγώ ονειρεύομαι."
+  ],
+  "important": [
+   "«Νυστάζω» είναι tengo sueño, όχι «soy sueño» ή «estoy sueño».",
+   "Ονειρεύομαι κάτι λέγεται soñar con: Sueño contigo. — Σε ονειρεύομαι."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sueño"
+     ],
+     "purple": [
+      "ύπνος",
+      "νύστα",
+      "όνειρο"
+     ]
+    },
+    {
+     "blue": [
+      "Tengo sueño",
+      "He tenido un sueño"
+     ],
+     "purple": [
+      "νυστάζω",
+      "όνειρο"
+     ]
+    },
+    {
+     "blue": [
+      "un",
+      "un sueño",
+      "los sueños"
+     ],
+     "purple": [
+      "όνειρο",
+      "όνειρα"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Νυστάζω"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "όνειρο"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ύπνο"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "όνειρό"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueños"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "όνειρά"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dormir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κοιμάμαι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "soñar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ονειρεύομαι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cansado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κουρασμένος"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tener",
+      "tener sueño",
+      "un",
+      "mi"
+     ],
+     "purple": [
+      "νύστα",
+      "όνειρο"
+     ]
+    },
+    {
+     "blue": [
+      "Sueño",
+      "soñar",
+      "yo sueño"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tengo sueño"
+     ],
+     "purple": [
+      "Νυστάζω"
+     ]
+    },
+    {
+     "blue": [
+      "soñar con",
+      "Sueño contigo."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1456",
+  "level": "A2",
+  "es": "llevar",
+  "type": "POLY",
+  "translation": "Μεταφέρω • Πηγαίνω (κάποιον) • Φοράω • Είμαι ήδη (κάποιο διάστημα)",
+  "forms": [
+   "llevar",
+   "llevo",
+   "lleva",
+   "llevas"
+  ],
+  "explanation": [
+   "Βασική ιδέα: llevar σημαίνει μεταφέρω κάτι ή πηγαίνω κάποιον σε άλλο μέρος, αλλά και φοράω ρούχα.",
+   "Μαζί με χρονικό διάστημα, το llevar δείχνει πόση ώρα ή πόσο καιρό διαρκεί ήδη κάτι: Llevo una hora aquí. — Είμαι ήδη μία ώρα εδώ.",
+   "Οι τύποι του ενεστώτα είναι ομαλοί: llevo, llevas, lleva."
+  ],
+  "examples": [
+   {
+    "es": "El camarero lleva los platos a la mesa.",
+    "lv": "Ο σερβιτόρος μεταφέρει τα πιάτα στο τραπέζι."
+   },
+   {
+    "es": "¿Me llevas a la estación?",
+    "lv": "Με πηγαίνεις στον σταθμό;"
+   },
+   {
+    "es": "Hoy llevo una camisa azul.",
+    "lv": "Σήμερα φοράω ένα μπλε πουκάμισο."
+   },
+   {
+    "es": "Mi abuelo lleva gafas.",
+    "lv": "Ο παππούς μου φοράει γυαλιά."
+   },
+   {
+    "es": "Llevo dos años en España.",
+    "lv": "Είμαι ήδη δύο χρόνια στην Ισπανία."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "traer",
+    "meaning": "φέρνω (προς τα εδώ)",
+    "example": "¿Me traes un vaso de agua? – Μου φέρνεις ένα ποτήρι νερό;"
+   },
+   {
+    "word": "ponerse",
+    "meaning": "βάζω (ρούχο)",
+    "example": "Me pongo el abrigo. – Βάζω το παλτό μου."
+   },
+   {
+    "word": "coger",
+    "meaning": "παίρνω; πιάνω",
+    "example": "Coge las llaves. – Πάρε τα κλειδιά."
+   }
+  ],
+  "tip": [
+   "Το ρήμα llevar δείχνει κίνηση «προς τα εκεί», το ρήμα traer κίνηση «προς τα εδώ».",
+   "Αν μετά το llevar υπάρχει ρούχο ή γυαλιά, συνήθως σημαίνει φοράω· αν υπάρχει χρονικό διάστημα (una hora, dos años), κάτι διαρκεί ήδη."
+  ],
+  "important": [
+   "Το ρήμα llevar περιγράφει αυτό που φοράμε ήδη. Για τη στιγμή που ντυνόμαστε λέμε ponerse: Me pongo el abrigo.",
+   "«Είμαι ήδη έναν χρόνο εδώ» είναι συνήθως Llevo un año aquí, όχι «Estoy un año aquí»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "llevar"
+     ],
+     "purple": [
+      "μεταφέρω",
+      "πηγαίνω",
+      "φοράω"
+     ]
+    },
+    {
+     "blue": [
+      "llevar",
+      "Llevo una hora aquí."
+     ],
+     "purple": [
+      "ήδη",
+      "Είμαι ήδη"
+     ]
+    },
+    {
+     "blue": [
+      "llevo",
+      "llevas",
+      "lleva"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "lleva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "μεταφέρει"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llevas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "πηγαίνεις"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llevo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "φοράω"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lleva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "φοράει"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Llevo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Είμαι ήδη"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "traer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "φέρνω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ponerse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "βάζω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "coger"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "παίρνω",
+       "πιάνω"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "llevar",
+      "traer"
+     ]
+    },
+    {
+     "blue": [
+      "llevar",
+      "una hora",
+      "dos años"
+     ],
+     "purple": [
+      "φοράω",
+      "ήδη"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "llevar",
+      "ponerse",
+      "Me pongo el abrigo."
+     ]
+    },
+    {
+     "blue": [
+      "Llevo un año aquí"
+     ],
+     "purple": [
+      "Είμαι ήδη"
+     ]
+    }
+   ]
+  }
+ }
+]

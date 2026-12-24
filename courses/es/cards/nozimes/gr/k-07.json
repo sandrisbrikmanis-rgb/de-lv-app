@@ -1,0 +1,10817 @@
+[
+ {
+  "id": "b1:518",
+  "level": "B1",
+  "es": "la lata",
+  "type": "POLY",
+  "translation": "Κονσέρβα, κουτάκι • Μπελάς",
+  "forms": [
+   "lata",
+   "latas"
+  ],
+  "explanation": [
+   "Βασική ιδέα: lata είναι η κονσέρβα ή το μεταλλικό κουτάκι με φαγητό ή ποτό, αλλά στην καθομιλουμένη είναι ένας μπελάς, κάτι ενοχλητικό.",
+   "Για το περιεχόμενο λέμε una lata de και το όνομα του προϊόντος: una lata de atún — μια κονσέρβα τόνου.",
+   "Το επιφώνημα ¡Qué lata! σημαίνει «τι μπελάς!» και dar la lata σημαίνει γίνομαι μπελάς, ενοχλώ κάποιον με λόγια ή παρακάλια."
+  ],
+  "examples": [
+   {
+    "es": "Abre una lata de tomate, por favor.",
+    "lv": "Άνοιξε μια κονσέρβα ντομάτας, σε παρακαλώ."
+   },
+   {
+    "es": "Tengo que esperar tres horas, ¡qué lata!",
+    "lv": "Πρέπει να περιμένω τρεις ώρες, τι μπελάς!"
+   },
+   {
+    "es": "Las latas vacías van al contenedor amarillo.",
+    "lv": "Τα άδεια κουτάκια πάνε στον κίτρινο κάδο."
+   },
+   {
+    "es": "Deja de dar la lata a tu hermano.",
+    "lv": "Σταμάτα να γίνεσαι μπελάς στον αδελφό σου."
+   },
+   {
+    "es": "Limpiar las ventanas es una lata.",
+    "lv": "Το καθάρισμα των παραθύρων είναι μπελάς."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el bote",
+    "meaning": "βάζο· κουτί",
+    "example": "Hay un bote de miel en el armario. – Στο ντουλάπι υπάρχει ένα βάζο μέλι."
+   },
+   {
+    "word": "la caja",
+    "meaning": "κουτί· ταμείο",
+    "example": "Mete los libros en la caja. – Βάλε τα βιβλία στο κουτί."
+   },
+   {
+    "word": "aburrido",
+    "meaning": "βαρετός",
+    "example": "El programa es muy aburrido. – Το πρόγραμμα είναι πολύ βαρετό."
+   }
+  ],
+  "tip": [
+   "Αν μετά το lata υπάρχει το de και ένα προϊόν, είναι η κονσέρβα. Μετά το qué ή το dar la είναι ο μπελάς.",
+   "Φαντάσου ένα άδειο κουτάκι που κροταλίζει όλη μέρα: γρήγορα γίνεται μπελάς."
+  ],
+  "important": [
+   "Το γυάλινο βάζο δεν είναι una lata: λέγεται el bote ή el tarro.",
+   "Με τη σημασία «μπελάς» το lata ανήκει στην καθομιλουμένη, όχι σε ένα επίσημο γράμμα."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "lata"
+     ],
+     "purple": [
+      "κονσέρβα",
+      "κουτάκι",
+      "μπελάς"
+     ]
+    },
+    {
+     "blue": [
+      "una lata de",
+      "una lata de atún"
+     ],
+     "purple": [
+      "κονσέρβα"
+     ]
+    },
+    {
+     "blue": [
+      "¡Qué lata!",
+      "dar la lata"
+     ],
+     "purple": [
+      "μπελάς"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "lata"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κονσέρβα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lata"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "μπελάς"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "latas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κουτάκια"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lata"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "μπελάς"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lata"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "μπελάς"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el bote"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "βάζο· κουτί"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la caja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κουτί· ταμείο"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aburrido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "βαρετός"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "lata",
+      "de",
+      "qué",
+      "dar la"
+     ],
+     "purple": [
+      "κονσέρβα",
+      "μπελάς"
+     ]
+    },
+    {
+     "purple": [
+      "κουτάκι",
+      "μπελάς"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "una lata",
+      "el bote",
+      "el tarro"
+     ]
+    },
+    {
+     "blue": [
+      "lata"
+     ],
+     "purple": [
+      "μπελάς"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:523",
+  "level": "B1",
+  "es": "el escenario",
+  "type": "POLY",
+  "translation": "Σκηνή (θεάτρου) • Τόπος (ενός γεγονότος) • Σενάριο (πιθανή εξέλιξη)",
+  "forms": [
+   "escenario",
+   "escenarios"
+  ],
+  "explanation": [
+   "Βασική ιδέα: escenario είναι η σκηνή σε θέατρο ή συναυλία, αλλά και ο τόπος όπου γίνεται κάτι, στη ζωή, σε μια ταινία ή σε ένα βιβλίο.",
+   "«Πάνω στη σκηνή» λέγεται en el escenario και «ανεβαίνω στη σκηνή» subir al escenario.",
+   "Όταν μιλάμε για το μέλλον, escenario είναι ένα πιθανό σενάριο: en el peor de los escenarios — στο χειρότερο σενάριο."
+  ],
+  "examples": [
+   {
+    "es": "La cantante sube al escenario.",
+    "lv": "Η τραγουδίστρια ανεβαίνει στη σκηνή."
+   },
+   {
+    "es": "La policía llegó pronto al escenario del crimen.",
+    "lv": "Η αστυνομία έφτασε γρήγορα στον τόπο του εγκλήματος."
+   },
+   {
+    "es": "Desde aquí no veo bien el escenario.",
+    "lv": "Από εδώ δεν βλέπω καλά τη σκηνή."
+   },
+   {
+    "es": "Este castillo fue escenario de una gran batalla.",
+    "lv": "Αυτό το κάστρο ήταν ο τόπος μιας μεγάλης μάχης."
+   },
+   {
+    "es": "El gobierno estudia varios escenarios.",
+    "lv": "Η κυβέρνηση μελετάει διάφορα σενάρια."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la escena",
+    "meaning": "σκηνή (ταινίας, έργου)",
+    "example": "La última escena es muy triste. – Η τελευταία σκηνή είναι πολύ λυπητερή."
+   },
+   {
+    "word": "el lugar",
+    "meaning": "μέρος",
+    "example": "Es un lugar tranquilo. – Είναι ένα ήσυχο μέρος."
+   },
+   {
+    "word": "la pantalla",
+    "meaning": "οθόνη",
+    "example": "La pantalla es muy grande. – Η οθόνη είναι πολύ μεγάλη."
+   }
+  ],
+  "tip": [
+   "Αν δίπλα υπάρχει ηθοποιός, τραγουδιστής ή συναυλία, είναι η σκηνή.",
+   "Αν μιλάμε για έγκλημα, μάχη ή την ιστορία μιας ταινίας, είναι ο τόπος· αν μιλάμε για σχέδια για το μέλλον, είναι ένα σενάριο."
+  ],
+  "important": [
+   "Μην το μπερδεύεις με τη λέξη la escena: αυτή είναι ένα κομμάτι μιας ταινίας ή ενός έργου.",
+   "Το σενάριο μιας ταινίας, το κείμενο, είναι el guion, όχι el escenario."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "escenario"
+     ],
+     "purple": [
+      "σκηνή",
+      "τόπος"
+     ]
+    },
+    {
+     "blue": [
+      "en el escenario",
+      "subir al escenario"
+     ],
+     "purple": [
+      "σκηνή"
+     ]
+    },
+    {
+     "blue": [
+      "escenario",
+      "en el peor de los escenarios"
+     ],
+     "purple": [
+      "σενάριο"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "escenario"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σκηνή"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escenario"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "τόπο"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escenario"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σκηνή"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escenario"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "τόπος"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "escenarios"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σενάρια"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la escena"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "σκηνή"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el lugar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "μέρος"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pantalla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "οθόνη"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "σκηνή"
+     ]
+    },
+    {
+     "purple": [
+      "τόπος",
+      "σενάριο"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la escena"
+     ]
+    },
+    {
+     "blue": [
+      "el guion",
+      "el escenario"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:546",
+  "level": "B1",
+  "es": "el clip",
+  "type": "POLY",
+  "translation": "Συνδετήρας • Βιντεοκλίπ",
+  "forms": [
+   "clip",
+   "clips"
+  ],
+  "explanation": [
+   "Βασική ιδέα: clip είναι ο μεταλλικός συνδετήρας για χαρτιά, αλλά και το σύντομο μουσικό βιντεοκλίπ.",
+   "Στο γραφείο το clip κρατάει μαζί τα φύλλα. Στη μουσική και στο ίντερνετ το βλέπουμε: ver un clip.",
+   "Ο πληθυντικός και για τις δύο σημασίες είναι los clips."
+  ],
+  "examples": [
+   {
+    "es": "¿Tienes un clip para estas hojas?",
+    "lv": "Έχεις έναν συνδετήρα για αυτά τα φύλλα;"
+   },
+   {
+    "es": "El grupo ha grabado un clip en la playa.",
+    "lv": "Το συγκρότημα γύρισε ένα βιντεοκλίπ στην παραλία."
+   },
+   {
+    "es": "Los clips están en el cajón.",
+    "lv": "Οι συνδετήρες είναι στο συρτάρι."
+   },
+   {
+    "es": "Su nuevo clip tiene un millón de visitas.",
+    "lv": "Το καινούριο της βιντεοκλίπ έχει ένα εκατομμύριο προβολές."
+   },
+   {
+    "es": "Une las fotos con un clip.",
+    "lv": "Ένωσε τις φωτογραφίες με έναν συνδετήρα."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la grapa",
+    "meaning": "καρφάκι (του συρραπτικού)",
+    "example": "La grapa está rota. – Το καρφάκι του συρραπτικού είναι σπασμένο."
+   },
+   {
+    "word": "la pinza",
+    "meaning": "μανταλάκι· τσιμπιδάκι",
+    "example": "Cuelga la camisa con dos pinzas. – Κρέμασε το πουκάμισο με δύο μανταλάκια."
+   },
+   {
+    "word": "la canción",
+    "meaning": "τραγούδι",
+    "example": "Esta canción es muy antigua. – Αυτό το τραγούδι είναι πολύ παλιό."
+   }
+  ],
+  "tip": [
+   "Με χαρτιά και γραφείο είναι ο συνδετήρας, με συγκρότημα και τραγούδι το βιντεοκλίπ.",
+   "Το βιντεοκλίπ μπορούμε να το πούμε και με όλη τη λέξη: el videoclip."
+  ],
+  "important": [
+   "Ο συνδετήρας βγαίνει χωρίς να χαλάσει το φύλλο. Το καρφάκι του συρραπτικού είναι la grapa.",
+   "Η λέξη είναι αρσενικού γένους: un clip, όχι «una clip»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "clip"
+     ],
+     "purple": [
+      "συνδετήρας",
+      "βιντεοκλίπ"
+     ]
+    },
+    {
+     "blue": [
+      "clip",
+      "ver un clip"
+     ]
+    },
+    {
+     "blue": [
+      "los clips"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "clip"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "συνδετήρα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clip"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "βιντεοκλίπ"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clips"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "συνδετήρες"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clip"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "βιντεοκλίπ"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "clip"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "συνδετήρα"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la grapa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "καρφάκι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pinza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "μανταλάκι· τσιμπιδάκι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la canción"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "τραγούδι"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "συνδετήρας",
+      "βιντεοκλίπ"
+     ]
+    },
+    {
+     "blue": [
+      "el videoclip"
+     ],
+     "purple": [
+      "βιντεοκλίπ"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la grapa"
+     ],
+     "purple": [
+      "συνδετήρας"
+     ]
+    },
+    {
+     "blue": [
+      "un clip"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:547",
+  "level": "B1",
+  "es": "el código",
+  "type": "POLY",
+  "translation": "Κωδικός • Κώδικας (νόμων)",
+  "forms": [
+   "código",
+   "códigos"
+  ],
+  "explanation": [
+   "Βασική ιδέα: código είναι ο κωδικός με αριθμούς ή σύμβολα, αλλά και η συλλογή νόμων, ο κώδικας.",
+   "Έναν κωδικό τον πληκτρολογούμε ή τον σκανάρουμε. Προσοχή: el código postal είναι ο ταχυδρομικός κώδικας, el código de barras ο γραμμωτός κώδικας.",
+   "Σε νομικά κείμενα μετά το código ακολουθεί επίθετο: el Código Penal — ο Ποινικός Κώδικας."
+  ],
+  "examples": [
+   {
+    "es": "Escribe el código de la puerta.",
+    "lv": "Πληκτρολόγησε τον κωδικό της πόρτας."
+   },
+   {
+    "es": "El Código Civil regula el matrimonio.",
+    "lv": "Ο Αστικός Κώδικας ρυθμίζει τον γάμο."
+   },
+   {
+    "es": "No recuerdo mi código postal.",
+    "lv": "Δεν θυμάμαι τον ταχυδρομικό μου κώδικα."
+   },
+   {
+    "es": "El mensaje estaba escrito en código.",
+    "lv": "Το μήνυμα ήταν κωδικοποιημένο."
+   },
+   {
+    "es": "Los abogados estudian el nuevo código.",
+    "lv": "Οι δικηγόροι μελετούν τον νέο κώδικα."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la contraseña",
+    "meaning": "κωδικός πρόσβασης",
+    "example": "Cambia la contraseña cada año. – Άλλαζε τον κωδικό πρόσβασης κάθε χρόνο."
+   },
+   {
+    "word": "la ley",
+    "meaning": "νόμος",
+    "example": "La ley es igual para todos. – Ο νόμος είναι ίδιος για όλους."
+   },
+   {
+    "word": "el número",
+    "meaning": "αριθμός· νούμερο",
+    "example": "¿Cuál es tu número de teléfono? – Ποιος είναι ο αριθμός του τηλεφώνου σου;"
+   }
+  ],
+  "tip": [
+   "Με αριθμούς, πόρτες και υπολογιστές είναι ο κωδικός, με δικαστήρια και νόμους ο κώδικας.",
+   "Ο Κώδικας Οδικής Κυκλοφορίας είναι el código de circulación."
+  ],
+  "important": [
+   "Ο προσωπικός κωδικός πρόσβασης λέγεται la contraseña, όχι el código.",
+   "Μην ξεχνάς τον τόνο: código, códigos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "código"
+     ],
+     "purple": [
+      "κωδικός",
+      "κώδικας"
+     ]
+    },
+    {
+     "blue": [
+      "el código postal",
+      "el código de barras"
+     ],
+     "purple": [
+      "κωδικό",
+      "κώδικας"
+     ]
+    },
+    {
+     "blue": [
+      "código",
+      "el Código Penal"
+     ],
+     "purple": [
+      "Κώδικας"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "código"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κωδικό"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Código"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Κώδικας"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "código"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κώδικα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "código"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κωδικοποιημένο"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "código"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κώδικα"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la contraseña"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κωδικός πρόσβασης"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la ley"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "νόμος"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el número"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "αριθμός· νούμερο"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "κωδικός",
+      "κώδικας"
+     ]
+    },
+    {
+     "blue": [
+      "el código de circulación"
+     ],
+     "purple": [
+      "Κώδικας"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la contraseña",
+      "el código"
+     ]
+    },
+    {
+     "blue": [
+      "código",
+      "códigos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:549",
+  "level": "B1",
+  "es": "la copa",
+  "type": "POLY",
+  "translation": "Ποτήρι (με πόδι) • Κύπελλο • Κόμη (δέντρου)",
+  "forms": [
+   "copa",
+   "copas"
+  ],
+  "explanation": [
+   "Βασική ιδέα: copa είναι το ποτήρι του κρασιού με πόδι, το αθλητικό κύπελλο, αλλά και η κόμη ενός δέντρου, δηλαδή τα κλαδιά και τα φύλλα πάνω από τον κορμό.",
+   "Με ένα ποτό λέμε una copa de vino — ένα ποτήρι κρασί. Στον αθλητισμό λέμε ganar la copa — κερδίζω το κύπελλο.",
+   "Tomar una copa σημαίνει πίνω ένα αλκοολούχο ποτό, συνήθως με φίλους."
+  ],
+  "examples": [
+   {
+    "es": "¿Quieres una copa de vino blanco?",
+    "lv": "Θέλεις ένα ποτήρι λευκό κρασί;"
+   },
+   {
+    "es": "Nuestro equipo ha ganado la copa.",
+    "lv": "Η ομάδα μας κέρδισε το κύπελλο."
+   },
+   {
+    "es": "Hay un nido en la copa del árbol.",
+    "lv": "Στην κόμη του δέντρου υπάρχει μια φωλιά."
+   },
+   {
+    "es": "Pon las copas en la mesa.",
+    "lv": "Βάλε τα ποτήρια στο τραπέζι."
+   },
+   {
+    "es": "El capitán levanta la copa.",
+    "lv": "Ο αρχηγός σηκώνει το κύπελλο."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el vaso",
+    "meaning": "ποτήρι (χωρίς πόδι)",
+    "example": "Bebo un vaso de leche. – Πίνω ένα ποτήρι γάλα."
+   },
+   {
+    "word": "la taza",
+    "meaning": "κούπα· φλιτζάνι",
+    "example": "La taza está caliente. – Η κούπα είναι ζεστή."
+   },
+   {
+    "word": "la botella",
+    "meaning": "μπουκάλι",
+    "example": "La botella está vacía. – Το μπουκάλι είναι άδειο."
+   }
+  ],
+  "tip": [
+   "Κοίτα τη διπλανή λέξη: de vino — ποτήρι, ganar — κύπελλο, del árbol — κόμη.",
+   "Το ποτήρι του κρασιού και το αθλητικό κύπελλο μοιάζουν στο σχήμα: και τα δύο έχουν πόδι."
+  ],
+  "important": [
+   "Το νερό το πίνουμε συνήθως από un vaso. Una copa είναι ποτήρι με πόδι.",
+   "Μην μπερδεύεις τη λέξη la copa με τη λέξη la capa: la capa είναι η κάπα ή η στρώση."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "copa"
+     ],
+     "purple": [
+      "ποτήρι",
+      "κύπελλο",
+      "κόμη"
+     ]
+    },
+    {
+     "blue": [
+      "una copa de vino",
+      "ganar la copa"
+     ],
+     "purple": [
+      "ποτήρι",
+      "κύπελλο"
+     ]
+    },
+    {
+     "blue": [
+      "Tomar una copa"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "copa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ποτήρι"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "copa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κύπελλο"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "copa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κόμη"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "copas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ποτήρια"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "copa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κύπελλο"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el vaso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ποτήρι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la taza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κούπα· φλιτζάνι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la botella"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "μπουκάλι"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de vino",
+      "ganar",
+      "del árbol"
+     ],
+     "purple": [
+      "ποτήρι",
+      "κύπελλο",
+      "κόμη"
+     ]
+    },
+    {
+     "purple": [
+      "ποτήρι",
+      "κύπελλο"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "un vaso",
+      "Una copa"
+     ],
+     "purple": [
+      "ποτήρι"
+     ]
+    },
+    {
+     "blue": [
+      "la copa",
+      "la capa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:580",
+  "level": "B1",
+  "es": "el detalle",
+  "type": "POLY",
+  "translation": "Λεπτομέρεια • Ευγενική χειρονομία",
+  "forms": [
+   "detalle",
+   "detalles"
+  ],
+  "explanation": [
+   "Βασική ιδέα: detalle είναι η λεπτομέρεια, αλλά και μια μικρή ευγενική χειρονομία, για παράδειγμα λουλούδια ή μια κάρτα.",
+   "Για τις λεπτομέρειες χρησιμοποιούμε ρήματα όπως explicar και recordar. Con detalle σημαίνει «με λεπτομέρειες».",
+   "Για την ευγένεια λέμε tener un detalle con alguien — κάνω σε κάποιον μια ευγενική χειρονομία."
+  ],
+  "examples": [
+   {
+    "es": "Recuerdo cada detalle de aquel día.",
+    "lv": "Θυμάμαι κάθε λεπτομέρεια εκείνης της μέρας."
+   },
+   {
+    "es": "Me trajo flores, ¡qué detalle!",
+    "lv": "Μου έφερε λουλούδια, τι ευγενική χειρονομία!"
+   },
+   {
+    "es": "Cuéntame los detalles del viaje.",
+    "lv": "Πες μου τις λεπτομέρειες του ταξιδιού."
+   },
+   {
+    "es": "Es solo un detalle para darte las gracias.",
+    "lv": "Είναι απλώς μια μικρή χειρονομία για να σε ευχαριστήσω."
+   },
+   {
+    "es": "El dibujo tiene muchos detalles.",
+    "lv": "Το σχέδιο έχει πολλές λεπτομέρειες."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el regalo",
+    "meaning": "δώρο",
+    "example": "Tengo un regalo para ti. – Έχω ένα δώρο για σένα."
+   },
+   {
+    "word": "la pieza",
+    "meaning": "εξάρτημα· κομμάτι",
+    "example": "Falta una pieza del motor. – Λείπει ένα εξάρτημα της μηχανής."
+   },
+   {
+    "word": "la información",
+    "meaning": "πληροφορίες",
+    "example": "Necesito más información. – Χρειάζομαι περισσότερες πληροφορίες."
+   }
+  ],
+  "tip": [
+   "Το επιφώνημα ¡Qué detalle! είναι σχεδόν πάντα ένα ευχαριστώ για μια ευγενική χειρονομία.",
+   "Αν στην πρόταση υπάρχει ιστορία, σχέδιο ή εικόνα, είναι η λεπτομέρεια."
+  ],
+  "important": [
+   "Το εξάρτημα ενός αυτοκινήτου ή μιας συσκευής είναι la pieza, όχι el detalle.",
+   "Η λέξη είναι αρσενικού γένους: un detalle, ενώ στα ελληνικά η «λεπτομέρεια» είναι θηλυκού."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "detalle"
+     ],
+     "purple": [
+      "λεπτομέρεια",
+      "ευγενική χειρονομία"
+     ]
+    },
+    {
+     "blue": [
+      "explicar",
+      "recordar",
+      "Con detalle"
+     ],
+     "purple": [
+      "λεπτομέρειες"
+     ]
+    },
+    {
+     "blue": [
+      "tener un detalle con alguien"
+     ],
+     "purple": [
+      "ευγενική χειρονομία"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "detalle"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "λεπτομέρεια"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "detalle"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ευγενική χειρονομία"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "detalles"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "λεπτομέρειες"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "detalle"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "χειρονομία"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "detalles"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "λεπτομέρειες"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el regalo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "δώρο"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pieza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "εξάρτημα· κομμάτι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la información"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "πληροφορίες"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "¡Qué detalle!"
+     ],
+     "purple": [
+      "ευγενική χειρονομία"
+     ]
+    },
+    {
+     "purple": [
+      "λεπτομέρεια"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la pieza",
+      "el detalle"
+     ]
+    },
+    {
+     "blue": [
+      "un detalle"
+     ],
+     "purple": [
+      "λεπτομέρεια"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:583",
+  "level": "B1",
+  "es": "la dieta",
+  "type": "POLY",
+  "translation": "Δίαιτα, διατροφή • Ημερήσια αποζημίωση",
+  "forms": [
+   "dieta",
+   "dietas"
+  ],
+  "explanation": [
+   "Βασική ιδέα: dieta είναι η δίαιτα ή η διατροφή, ενώ στον πληθυντικό las dietas είναι η ημερήσια αποζημίωση σε ένα επαγγελματικό ταξίδι.",
+   "«Κάνω δίαιτα» λέγεται estar a dieta, «αρχίζω δίαιτα» ponerse a dieta.",
+   "Την ημερήσια αποζημίωση την πληρώνει η εταιρεία για το φαγητό και τα άλλα έξοδα σε ένα ταξίδι για δουλειά: cobrar dietas."
+  ],
+  "examples": [
+   {
+    "es": "No quiero tarta, estoy a dieta.",
+    "lv": "Δεν θέλω τούρτα, κάνω δίαιτα."
+   },
+   {
+    "es": "La empresa me paga dietas cuando viajo.",
+    "lv": "Η εταιρεία μού πληρώνει ημερήσια αποζημίωση όταν ταξιδεύω."
+   },
+   {
+    "es": "La dieta mediterránea es muy sana.",
+    "lv": "Η μεσογειακή διατροφή είναι πολύ υγιεινή."
+   },
+   {
+    "es": "Las dietas son de cuarenta euros al día.",
+    "lv": "Η ημερήσια αποζημίωση είναι σαράντα ευρώ τη μέρα."
+   },
+   {
+    "es": "El médico me ha puesto una dieta sin sal.",
+    "lv": "Ο γιατρός μού έβαλε δίαιτα χωρίς αλάτι."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la comida",
+    "meaning": "φαγητό· μεσημεριανό",
+    "example": "La comida está lista. – Το φαγητό είναι έτοιμο."
+   },
+   {
+    "word": "el sueldo",
+    "meaning": "μισθός",
+    "example": "Mi sueldo llega el día treinta. – Ο μισθός μου μπαίνει στις τριάντα του μήνα."
+   },
+   {
+    "word": "adelgazar",
+    "meaning": "αδυνατίζω",
+    "example": "Quiero adelgazar un poco. – Θέλω να αδυνατίσω λίγο."
+   }
+  ],
+  "tip": [
+   "Αν δίπλα υπάρχει το estar a ή κάποιο φαγητό, είναι η δίαιτα. Αν υπάρχει το pagar, το cobrar ή ένα ταξίδι, είναι η ημερήσια αποζημίωση.",
+   "Dieta δεν σημαίνει πάντα αδυνάτισμα: μπορεί να είναι και η συνηθισμένη διατροφή κάποιου."
+  ],
+  "important": [
+   "Λέμε estar a dieta, όχι «estar en dieta».",
+   "Με τη σημασία ημερήσια αποζημίωση η λέξη χρησιμοποιείται συνήθως στον πληθυντικό: las dietas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "dieta",
+      "las dietas"
+     ],
+     "purple": [
+      "δίαιτα",
+      "διατροφή",
+      "ημερήσια αποζημίωση"
+     ]
+    },
+    {
+     "blue": [
+      "estar a dieta",
+      "ponerse a dieta"
+     ],
+     "purple": [
+      "δίαιτα"
+     ]
+    },
+    {
+     "blue": [
+      "cobrar dietas"
+     ],
+     "purple": [
+      "ημερήσια αποζημίωση"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "dieta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "δίαιτα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dietas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ημερήσια αποζημίωση"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dieta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "διατροφή"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dietas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ημερήσια αποζημίωση"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dieta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "δίαιτα"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la comida"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "φαγητό· μεσημεριανό"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el sueldo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "μισθός"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "adelgazar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "αδυνατίζω"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "estar a",
+      "pagar",
+      "cobrar"
+     ],
+     "purple": [
+      "δίαιτα",
+      "ημερήσια αποζημίωση"
+     ]
+    },
+    {
+     "blue": [
+      "Dieta"
+     ],
+     "purple": [
+      "διατροφή"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "estar a dieta"
+     ]
+    },
+    {
+     "blue": [
+      "las dietas"
+     ],
+     "purple": [
+      "ημερήσια αποζημίωση"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:593",
+  "level": "B1",
+  "es": "dictar",
+  "type": "POLY",
+  "translation": "Υπαγορεύω • Εκδίδω (απόφαση δικαστηρίου)",
+  "forms": [
+   "dictar",
+   "dicta",
+   "dictó",
+   "dictado"
+  ],
+  "explanation": [
+   "Βασική ιδέα: dictar σημαίνει υπαγορεύω ένα κείμενο που το γράφει κάποιος άλλος, αλλά και εκδίδω επίσημα μια δικαστική απόφαση.",
+   "Στο δικαστήριο λέμε dictar sentencia — εκδίδω απόφαση. Αυτό το κάνει ο δικαστής.",
+   "Οι τύποι είναι ομαλοί: dicto, dicta, dictó, ha dictado."
+  ],
+  "examples": [
+   {
+    "es": "La profesora dicta un texto corto.",
+    "lv": "Η καθηγήτρια υπαγορεύει ένα σύντομο κείμενο."
+   },
+   {
+    "es": "El juez dictó sentencia ayer.",
+    "lv": "Ο δικαστής εξέδωσε απόφαση χθες."
+   },
+   {
+    "es": "¿Me puedes dictar el número?",
+    "lv": "Μπορείς να μου υπαγορεύσεις τον αριθμό;"
+   },
+   {
+    "es": "El tribunal ha dictado una sentencia justa.",
+    "lv": "Το δικαστήριο εξέδωσε μια δίκαιη απόφαση."
+   },
+   {
+    "es": "El jefe dicta las cartas a su secretario.",
+    "lv": "Ο προϊστάμενος υπαγορεύει τα γράμματα στον γραμματέα του."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "decir",
+    "meaning": "λέω",
+    "example": "Dime la verdad. – Πες μου την αλήθεια."
+   },
+   {
+    "word": "escribir",
+    "meaning": "γράφω",
+    "example": "Escribo un correo. – Γράφω ένα μέιλ."
+   },
+   {
+    "word": "anunciar",
+    "meaning": "ανακοινώνω",
+    "example": "Van a anunciar los resultados. – Θα ανακοινώσουν τα αποτελέσματα."
+   }
+  ],
+  "tip": [
+   "Αν δίπλα υπάρχει η λέξη texto, carta ή número, σημαίνει υπαγορεύω. Αν υπάρχει η λέξη sentencia, σημαίνει εκδίδω.",
+   "Η υπαγόρευση στο σχολείο είναι el dictado: Hoy tenemos un dictado. — Σήμερα έχουμε υπαγόρευση."
+  ],
+  "important": [
+   "Για μια απλή είδηση δεν χρησιμοποιούμε το dictar: λέμε anunciar.",
+   "Στη φράση dictar sentencia συνήθως δεν μπαίνει άρθρο."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "dictar"
+     ],
+     "purple": [
+      "υπαγορεύω",
+      "εκδίδω"
+     ]
+    },
+    {
+     "blue": [
+      "dictar sentencia"
+     ],
+     "purple": [
+      "εκδίδω"
+     ]
+    },
+    {
+     "blue": [
+      "dicto",
+      "dicta",
+      "dictó",
+      "ha dictado"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "dicta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "υπαγορεύει"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dictó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εξέδωσε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dictar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "υπαγορεύσεις"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dictado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εξέδωσε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dicta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "υπαγορεύει"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "decir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "λέω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "escribir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "γράφω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "anunciar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ανακοινώνω"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "texto",
+      "carta",
+      "número",
+      "sentencia"
+     ],
+     "purple": [
+      "υπαγορεύω",
+      "εκδίδω"
+     ]
+    },
+    {
+     "blue": [
+      "el dictado",
+      "Hoy tenemos un dictado."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "dictar",
+      "anunciar"
+     ]
+    },
+    {
+     "blue": [
+      "dictar sentencia"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:598",
+  "level": "B1",
+  "es": "el/la intérprete",
+  "type": "POLY",
+  "translation": "Διερμηνέας • Ερμηνευτής",
+  "forms": [
+   "intérprete",
+   "intérpretes"
+  ],
+  "explanation": [
+   "Βασική ιδέα: intérprete είναι ο διερμηνέας που μεταφράζει προφορικά, αλλά και ο ερμηνευτής ενός τραγουδιού ή ενός ρόλου.",
+   "Είναι διερμηνέας, αν υπάρχουν δύο γλώσσες: un intérprete de ruso. Είναι ερμηνευτής, αν υπάρχει τραγούδι, ταινία ή θεατρικό έργο.",
+   "Ο τύπος της λέξης δεν αλλάζει, το γένος το δείχνει το άρθρο: el intérprete, la intérprete."
+  ],
+  "examples": [
+   {
+    "es": "Necesitamos un intérprete para la reunión.",
+    "lv": "Χρειαζόμαστε έναν διερμηνέα για τη σύσκεψη."
+   },
+   {
+    "es": "La intérprete de esta canción es italiana.",
+    "lv": "Η ερμηνεύτρια αυτού του τραγουδιού είναι Ιταλίδα."
+   },
+   {
+    "es": "Mi prima es intérprete de japonés.",
+    "lv": "Η ξαδέλφη μου είναι διερμηνέας ιαπωνικών."
+   },
+   {
+    "es": "El público aplaudió a los intérpretes.",
+    "lv": "Το κοινό χειροκρότησε τους ερμηνευτές."
+   },
+   {
+    "es": "El intérprete habla cuatro idiomas.",
+    "lv": "Ο διερμηνέας μιλάει τέσσερις γλώσσες."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el traductor",
+    "meaning": "μεταφραστής (γραπτά)",
+    "example": "El traductor trabaja en casa. – Ο μεταφραστής δουλεύει στο σπίτι."
+   },
+   {
+    "word": "el actor",
+    "meaning": "ηθοποιός",
+    "example": "El actor es muy joven. – Ο ηθοποιός είναι πολύ νέος."
+   },
+   {
+    "word": "el cantante",
+    "meaning": "τραγουδιστής",
+    "example": "El cantante tiene buena voz. – Ο τραγουδιστής έχει καλή φωνή."
+   }
+  ],
+  "tip": [
+   "Το όνομα μιας γλώσσας δίπλα στη λέξη δείχνει τον διερμηνέα: intérprete de alemán.",
+   "Στην τέχνη intérprete μπορεί να είναι και ηθοποιός και τραγουδιστής και μουσικός: όλοι είναι ερμηνευτές."
+  ],
+  "important": [
+   "Τα βιβλία τα μεταφράζει el traductor. El intérprete μεταφράζει προφορικά.",
+   "Μη λες «la intérpreta»: και για γυναίκα ο τύπος είναι la intérprete."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "intérprete"
+     ],
+     "purple": [
+      "διερμηνέας",
+      "ερμηνευτής"
+     ]
+    },
+    {
+     "blue": [
+      "un intérprete de ruso"
+     ],
+     "purple": [
+      "διερμηνέας",
+      "ερμηνευτής"
+     ]
+    },
+    {
+     "blue": [
+      "el intérprete",
+      "la intérprete"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "intérprete"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "διερμηνέα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "intérprete"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ερμηνεύτρια"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "intérprete"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "διερμηνέας"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "intérpretes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ερμηνευτές"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "intérprete"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "διερμηνέας"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el traductor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "μεταφραστής"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el actor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ηθοποιός"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cantante"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "τραγουδιστής"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "intérprete de alemán"
+     ],
+     "purple": [
+      "διερμηνέα"
+     ]
+    },
+    {
+     "blue": [
+      "intérprete"
+     ],
+     "purple": [
+      "ερμηνευτές"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el traductor",
+      "El intérprete"
+     ]
+    },
+    {
+     "blue": [
+      "la intérprete"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:602",
+  "level": "B1",
+  "es": "la yema",
+  "type": "POLY",
+  "translation": "Κρόκος (του αυγού) • Ρώγα (του δαχτύλου)",
+  "forms": [
+   "yema",
+   "yemas"
+  ],
+  "explanation": [
+   "Βασική ιδέα: yema είναι ο κρόκος του αυγού, ενώ la yema del dedo είναι η ρώγα του δαχτύλου, με την οποία αγγίζουμε.",
+   "Στην κουζίνα συνήθως αρκεί μία λέξη: la yema. Για το χέρι λέμε ολόκληρη τη φράση: la yema del dedo.",
+   "Στον πληθυντικό las yemas μπορεί να είναι και οι κρόκοι και las yemas de los dedos — οι ρώγες των δαχτύλων."
+  ],
+  "examples": [
+   {
+    "es": "Separa la yema de la clara.",
+    "lv": "Χώρισε τον κρόκο από το ασπράδι."
+   },
+   {
+    "es": "Me he quemado la yema del dedo.",
+    "lv": "Έκαψα τη ρώγα του δαχτύλου μου."
+   },
+   {
+    "es": "La crema lleva cuatro yemas.",
+    "lv": "Η κρέμα έχει τέσσερις κρόκους."
+   },
+   {
+    "es": "Toca la tela con las yemas de los dedos.",
+    "lv": "Άγγιξε το ύφασμα με τις ρώγες των δαχτύλων."
+   },
+   {
+    "es": "Me gusta la yema muy hecha.",
+    "lv": "Μου αρέσει ο κρόκος πολύ καλά βρασμένος."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la clara",
+    "meaning": "ασπράδι",
+    "example": "Bate las claras diez minutos. – Χτύπα τα ασπράδια δέκα λεπτά."
+   },
+   {
+    "word": "el huevo",
+    "meaning": "αυγό",
+    "example": "Desayuno un huevo. – Τρώω ένα αυγό για πρωινό."
+   },
+   {
+    "word": "la uña",
+    "meaning": "νύχι",
+    "example": "Se me ha roto una uña. – Μου έσπασε ένα νύχι."
+   }
+  ],
+  "tip": [
+   "Αν δίπλα υπάρχει η λέξη huevo ή clara, είναι ο κρόκος. Αν υπάρχει η λέξη dedo, είναι η ρώγα του δαχτύλου.",
+   "Και τα δύο είναι μαλακά και στρογγυλά, γι' αυτό θυμούνται εύκολα μαζί."
+  ],
+  "important": [
+   "Το ασπράδι του αυγού είναι la clara, όχι «la blanca».",
+   "Το κίτρινο χρώμα είναι amarillo. La yema δεν είναι όνομα χρώματος."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "yema",
+      "la yema del dedo"
+     ],
+     "purple": [
+      "κρόκος",
+      "ρώγα"
+     ]
+    },
+    {
+     "blue": [
+      "la yema",
+      "la yema del dedo"
+     ]
+    },
+    {
+     "blue": [
+      "las yemas",
+      "las yemas de los dedos"
+     ],
+     "purple": [
+      "κρόκοι",
+      "ρώγες"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "yema"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κρόκο"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "yema"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ρώγα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "yemas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κρόκους"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "yemas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ρώγες"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "yema"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κρόκος"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la clara"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ασπράδι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el huevo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "αυγό"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la uña"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "νύχι"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "huevo",
+      "clara",
+      "dedo"
+     ],
+     "purple": [
+      "κρόκος",
+      "ρώγα"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "la clara"
+     ]
+    },
+    {
+     "blue": [
+      "amarillo",
+      "La yema"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:606",
+  "level": "B1",
+  "es": "el guion",
+  "type": "POLY",
+  "translation": "Σενάριο • Ενωτικό (μικρή παύλα)",
+  "forms": [
+   "guion",
+   "guiones"
+  ],
+  "explanation": [
+   "Βασική ιδέα: guion είναι το σενάριο μιας ταινίας ή μιας σειράς, αλλά και το ενωτικό, η μικρή παύλα ανάμεσα στα μέρη μιας λέξης.",
+   "Το σενάριο μιας ταινίας το γράφουμε: escribir un guion. Το ενωτικό μπαίνει ανάμεσα σε δύο μέρη: con guion — με ενωτικό.",
+   "Ο πληθυντικός είναι los guiones."
+  ],
+  "examples": [
+   {
+    "es": "El guion de la película es excelente.",
+    "lv": "Το σενάριο της ταινίας είναι εξαιρετικό."
+   },
+   {
+    "es": "Esta palabra se escribe con guion.",
+    "lv": "Αυτή η λέξη γράφεται με ενωτικό."
+   },
+   {
+    "es": "Los actores leen el guion en voz alta.",
+    "lv": "Οι ηθοποιοί διαβάζουν φωναχτά το σενάριο."
+   },
+   {
+    "es": "Escribe el número sin guiones.",
+    "lv": "Γράψε τον αριθμό χωρίς ενωτικά."
+   },
+   {
+    "es": "Ha escrito guiones para la televisión.",
+    "lv": "Έχει γράψει σενάρια για την τηλεόραση."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la raya",
+    "meaning": "παύλα (μεγάλη)· γραμμή",
+    "example": "El diálogo empieza con una raya. – Ο διάλογος αρχίζει με παύλα."
+   },
+   {
+    "word": "la coma",
+    "meaning": "κόμμα",
+    "example": "Aquí falta una coma. – Εδώ λείπει ένα κόμμα."
+   },
+   {
+    "word": "la obra",
+    "meaning": "έργο· θεατρικό έργο",
+    "example": "La obra dura dos horas. – Το έργο διαρκεί δύο ώρες."
+   }
+  ],
+  "tip": [
+   "Με σινεμά, σειρά και ηθοποιούς είναι το σενάριο, με ορθογραφία και αριθμούς το ενωτικό.",
+   "Η κάτω παύλα σε μια ηλεκτρονική διεύθυνση είναι el guion bajo."
+  ],
+  "important": [
+   "Τώρα το σωστό είναι guion χωρίς τόνο. Σε παλιότερα κείμενα θα δεις ακόμη «guión».",
+   "Η μεγάλη παύλα των διαλόγων είναι la raya, όχι el guion."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "guion"
+     ],
+     "purple": [
+      "σενάριο",
+      "ενωτικό"
+     ]
+    },
+    {
+     "blue": [
+      "escribir un guion",
+      "con guion"
+     ],
+     "purple": [
+      "σενάριο",
+      "ενωτικό"
+     ]
+    },
+    {
+     "blue": [
+      "los guiones"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "guion"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σενάριο"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "guion"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ενωτικό"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "guion"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σενάριο"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "guiones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ενωτικά"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "guiones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σενάρια"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la raya"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "παύλα· γραμμή"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la coma"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κόμμα"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la obra"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "έργο· θεατρικό έργο"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "σενάριο",
+      "ενωτικό"
+     ]
+    },
+    {
+     "blue": [
+      "el guion bajo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "guion"
+     ]
+    },
+    {
+     "blue": [
+      "la raya",
+      "el guion"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:624",
+  "level": "B1",
+  "es": "el desorden",
+  "type": "POLY",
+  "translation": "Ακαταστασία • Ταραχές • Διαταραχή",
+  "forms": [
+   "desorden",
+   "desórdenes"
+  ],
+  "explanation": [
+   "Βασική ιδέα: desorden είναι η ακαταστασία, για παράδειγμα σε ένα δωμάτιο, ενώ στον πληθυντικό los desórdenes είναι συχνά οι ταραχές στους δρόμους.",
+   "Στην ιατρική desorden είναι η διαταραχή: un desorden alimentario — μια διατροφική διαταραχή.",
+   "Στον πληθυντικό εμφανίζεται τόνος: el desorden, los desórdenes."
+  ],
+  "examples": [
+   {
+    "es": "¡Qué desorden hay en tu habitación!",
+    "lv": "Τι ακαταστασία έχει το δωμάτιό σου!"
+   },
+   {
+    "es": "Hubo desórdenes en el centro de la ciudad.",
+    "lv": "Έγιναν ταραχές στο κέντρο της πόλης."
+   },
+   {
+    "es": "El insomnio es un desorden del sueño.",
+    "lv": "Η αϋπνία είναι μια διαταραχή του ύπνου."
+   },
+   {
+    "es": "No encuentro nada en este desorden.",
+    "lv": "Δεν βρίσκω τίποτα μέσα σε αυτή την ακαταστασία."
+   },
+   {
+    "es": "La policía paró los desórdenes.",
+    "lv": "Η αστυνομία σταμάτησε τις ταραχές."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el orden",
+    "meaning": "τάξη· σειρά",
+    "example": "Me gusta el orden. – Μου αρέσει η τάξη."
+   },
+   {
+    "word": "el lío",
+    "meaning": "μπέρδεμα· μπλέξιμο",
+    "example": "¡Qué lío de cables! – Τι μπέρδεμα με τα καλώδια!"
+   },
+   {
+    "word": "el trastorno",
+    "meaning": "διαταραχή (στην ιατρική)",
+    "example": "Tiene un trastorno del sueño. – Έχει μια διαταραχή του ύπνου."
+   }
+  ],
+  "tip": [
+   "Σε δωμάτιο ή τραπέζι είναι η ακαταστασία, με δρόμους και αστυνομία οι ταραχές, με γιατρό η διαταραχή.",
+   "Το πρόθημα des- δείχνει το αντίθετο: orden είναι η τάξη, desorden η ακαταστασία."
+  ],
+  "important": [
+   "Μην ξεχνάς τον τόνο στον πληθυντικό: desórdenes, όχι «desordenes».",
+   "Αν το δωμάτιο είναι ακατάστατο, λέμε está desordenada, όχι «es desorden»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "desorden",
+      "los desórdenes"
+     ],
+     "purple": [
+      "ακαταστασία",
+      "ταραχές"
+     ]
+    },
+    {
+     "blue": [
+      "desorden",
+      "un desorden alimentario"
+     ],
+     "purple": [
+      "διαταραχή"
+     ]
+    },
+    {
+     "blue": [
+      "el desorden",
+      "los desórdenes"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "desorden"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ακαταστασία"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desórdenes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ταραχές"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desorden"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "διαταραχή"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desorden"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ακαταστασία"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desórdenes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ταραχές"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el orden"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "τάξη· σειρά"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el lío"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "μπέρδεμα· μπλέξιμο"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el trastorno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "διαταραχή"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "ακαταστασία",
+      "ταραχές",
+      "διαταραχή"
+     ]
+    },
+    {
+     "blue": [
+      "des-",
+      "orden",
+      "desorden"
+     ],
+     "purple": [
+      "ακαταστασία"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "desórdenes"
+     ]
+    },
+    {
+     "blue": [
+      "está desordenada"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:655",
+  "level": "B1",
+  "es": "la propiedad",
+  "type": "POLY",
+  "translation": "Ιδιοκτησία • Ιδιότητα",
+  "forms": [
+   "propiedad",
+   "propiedades"
+  ],
+  "explanation": [
+   "Βασική ιδέα: propiedad είναι η ιδιοκτησία, κάτι που ανήκει σε κάποιον, αλλά και η ιδιότητα ενός υλικού ή ενός πράγματος.",
+   "Για την ιδιοκτησία λέμε ser propiedad de alguien — είμαι ιδιοκτησία κάποιου.",
+   "Οι ιδιότητες είναι συνήθως στον πληθυντικό: las propiedades del agua — οι ιδιότητες του νερού."
+  ],
+  "examples": [
+   {
+    "es": "Esta casa es propiedad de mi tío.",
+    "lv": "Αυτό το σπίτι είναι ιδιοκτησία του θείου μου."
+   },
+   {
+    "es": "El ajo tiene muchas propiedades buenas.",
+    "lv": "Το σκόρδο έχει πολλές καλές ιδιότητες."
+   },
+   {
+    "es": "Prohibido el paso, es propiedad privada.",
+    "lv": "Απαγορεύεται η είσοδος, είναι ιδιωτική ιδιοκτησία."
+   },
+   {
+    "es": "La familia vendió todas sus propiedades.",
+    "lv": "Η οικογένεια πούλησε όλες τις ιδιοκτησίες της."
+   },
+   {
+    "es": "Estudiamos las propiedades de los metales.",
+    "lv": "Μελετάμε τις ιδιότητες των μετάλλων."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el dueño",
+    "meaning": "ιδιοκτήτης",
+    "example": "El dueño del perro vive aquí. – Ο ιδιοκτήτης του σκύλου μένει εδώ."
+   },
+   {
+    "word": "la cualidad",
+    "meaning": "προτέρημα (ανθρώπου)",
+    "example": "Su mejor cualidad es la paciencia. – Το καλύτερο προτέρημά της είναι η υπομονή."
+   },
+   {
+    "word": "la finca",
+    "meaning": "κτήμα",
+    "example": "Tienen una finca con caballos. – Έχουν ένα κτήμα με άλογα."
+   }
+  ],
+  "tip": [
+   "Με σπίτι, γη και χρήματα είναι η ιδιοκτησία, με νερό, φυτό ή μέταλλο η ιδιότητα.",
+   "Και στα ελληνικά οι δύο λέξεις μοιάζουν: ιδιοκτησία είναι αυτό που έχω εγώ, ιδιότητα αυτό που έχει ένα πράγμα από τη φύση του."
+  ],
+  "important": [
+   "Τα προτερήματα ενός ανθρώπου λέγονται las cualidades, όχι las propiedades.",
+   "Η λέξη είναι θηλυκού γένους: la propiedad privada."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "propiedad"
+     ],
+     "purple": [
+      "ιδιοκτησία",
+      "ιδιότητα"
+     ]
+    },
+    {
+     "blue": [
+      "ser propiedad de alguien"
+     ],
+     "purple": [
+      "ιδιοκτησία"
+     ]
+    },
+    {
+     "blue": [
+      "las propiedades del agua"
+     ],
+     "purple": [
+      "ιδιότητες"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "propiedad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ιδιοκτησία"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "propiedades"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ιδιότητες"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "propiedad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ιδιοκτησία"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "propiedades"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ιδιοκτησίες"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "propiedades"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ιδιότητες"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el dueño"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ιδιοκτήτης"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la cualidad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "προτέρημα"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la finca"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κτήμα"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "ιδιοκτησία",
+      "ιδιότητα"
+     ]
+    },
+    {
+     "purple": [
+      "ιδιοκτησία",
+      "ιδιότητα"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "las cualidades",
+      "las propiedades"
+     ]
+    },
+    {
+     "blue": [
+      "la propiedad privada"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:688",
+  "level": "B1",
+  "es": "anual",
+  "type": "POLY",
+  "translation": "Ετήσιος • Μονοετής (για φυτά)",
+  "forms": [
+   "anual",
+   "anuales"
+  ],
+  "explanation": [
+   "Βασική ιδέα: anual σημαίνει ετήσιος, δηλαδή κάθε χρόνο ή για έναν χρόνο, ενώ για τα φυτά σημαίνει μονοετής.",
+   "Una planta anual μεγαλώνει, ανθίζει και πεθαίνει μέσα σε έναν χρόνο: είναι ένα μονοετές φυτό.",
+   "Ο τύπος είναι ο ίδιος στο αρσενικό και στο θηλυκό: el informe anual, la reunión anual. Στον πληθυντικό anuales."
+  ],
+  "examples": [
+   {
+    "es": "La cuota anual es de treinta euros.",
+    "lv": "Η ετήσια συνδρομή είναι τριάντα ευρώ."
+   },
+   {
+    "es": "Es una planta anual, muere en invierno.",
+    "lv": "Είναι μονοετές φυτό, πεθαίνει τον χειμώνα."
+   },
+   {
+    "es": "Mañana es la reunión anual de vecinos.",
+    "lv": "Αύριο είναι η ετήσια συνέλευση των γειτόνων."
+   },
+   {
+    "es": "En el balcón tengo flores anuales.",
+    "lv": "Στο μπαλκόνι έχω μονοετή λουλούδια."
+   },
+   {
+    "es": "¿Cuál es tu sueldo anual?",
+    "lv": "Ποιος είναι ο ετήσιος μισθός σου;"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "mensual",
+    "meaning": "μηνιαίος",
+    "example": "El pago mensual es bajo. – Η μηνιαία πληρωμή είναι χαμηλή."
+   },
+   {
+    "word": "diario",
+    "meaning": "καθημερινός",
+    "example": "Es mi paseo diario. – Είναι ο καθημερινός μου περίπατος."
+   },
+   {
+    "word": "el año",
+    "meaning": "χρόνος· έτος",
+    "example": "Un año tiene doce meses. – Ένας χρόνος έχει δώδεκα μήνες."
+   }
+  ],
+  "tip": [
+   "Αν δίπλα υπάρχει η λέξη planta ή flores, σημαίνει μονοετής. Αλλού συνήθως σημαίνει ετήσιος.",
+   "Με τον ίδιο τρόπο σχηματίζονται κι άλλες λέξεις: mes — mensual, semana — semanal, año — anual."
+  ],
+  "important": [
+   "Ένα παιδί ενός έτους δεν λέγεται «niño anual»: λέμε un niño de un año.",
+   "Το anual μπαίνει μετά το ουσιαστικό: el informe anual."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "anual"
+     ],
+     "purple": [
+      "ετήσιος",
+      "μονοετής"
+     ]
+    },
+    {
+     "blue": [
+      "Una planta anual"
+     ],
+     "purple": [
+      "μονοετές"
+     ]
+    },
+    {
+     "blue": [
+      "el informe anual",
+      "la reunión anual",
+      "anuales"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "anual"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ετήσια"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anual"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "μονοετές"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anual"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ετήσια"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anuales"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "μονοετή"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anual"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ετήσιος"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "mensual"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "μηνιαίος"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "diario"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "καθημερινός"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el año"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "χρόνος· έτος"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "planta",
+      "flores"
+     ],
+     "purple": [
+      "μονοετής",
+      "ετήσιος"
+     ]
+    },
+    {
+     "blue": [
+      "mes",
+      "mensual",
+      "semana",
+      "semanal",
+      "año",
+      "anual"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "un niño de un año"
+     ]
+    },
+    {
+     "blue": [
+      "anual",
+      "el informe anual"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:689",
+  "level": "B1",
+  "es": "la renta",
+  "type": "POLY",
+  "translation": "Εισόδημα • Ενοίκιο",
+  "forms": [
+   "renta",
+   "rentas"
+  ],
+  "explanation": [
+   "Βασική ιδέα: renta είναι το εισόδημα που έχει κάποιος, αλλά και το ενοίκιο που πληρώνουμε για ένα διαμέρισμα.",
+   "Σε επίσημα κείμενα συναντάμε συχνά la declaración de la renta — τη φορολογική δήλωση, δηλαδή τη δήλωση εισοδήματος.",
+   "Αν δίπλα υπάρχει το pagar και η λέξη piso ή local, είναι το ενοίκιο."
+  ],
+  "examples": [
+   {
+    "es": "En primavera hago la declaración de la renta.",
+    "lv": "Την άνοιξη κάνω τη δήλωση εισοδήματος."
+   },
+   {
+    "es": "La renta del piso sube cada año.",
+    "lv": "Το ενοίκιο του διαμερίσματος ανεβαίνει κάθε χρόνο."
+   },
+   {
+    "es": "Las familias con rentas bajas reciben ayuda.",
+    "lv": "Οι οικογένειες με χαμηλά εισοδήματα παίρνουν βοήθεια."
+   },
+   {
+    "es": "Pagamos la renta el primer día del mes.",
+    "lv": "Πληρώνουμε το ενοίκιο την πρώτη μέρα του μήνα."
+   },
+   {
+    "es": "Vive de las rentas de su familia.",
+    "lv": "Ζει από τα εισοδήματα της οικογένειάς του."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el alquiler",
+    "meaning": "ενοίκιο· ενοικίαση",
+    "example": "El alquiler incluye el agua. – Το ενοίκιο περιλαμβάνει το νερό."
+   },
+   {
+    "word": "la pensión",
+    "meaning": "σύνταξη· πανσιόν",
+    "example": "Mi abuela cobra una pensión. – Η γιαγιά μου παίρνει σύνταξη."
+   },
+   {
+    "word": "el impuesto",
+    "meaning": "φόρος",
+    "example": "Los impuestos son altos. – Οι φόροι είναι υψηλοί."
+   }
+  ],
+  "tip": [
+   "Με φόρους και δηλώσεις είναι το εισόδημα, με διαμέρισμα και συμβόλαιο το ενοίκιο.",
+   "Στον προφορικό λόγο λένε συχνά απλώς hacer la renta: σημαίνει κάνω τη δήλωση εισοδήματος."
+  ],
+  "important": [
+   "Στην καθημερινή γλώσσα στην Ισπανία το ενοίκιο λέγεται συχνότερα el alquiler. Το la renta θα το δεις περισσότερο σε συμβόλαια.",
+   "Η σύνταξη είναι la pensión ή la jubilación, όχι la renta."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "renta"
+     ],
+     "purple": [
+      "εισόδημα",
+      "ενοίκιο"
+     ]
+    },
+    {
+     "blue": [
+      "la declaración de la renta"
+     ],
+     "purple": [
+      "εισοδήματος"
+     ]
+    },
+    {
+     "blue": [
+      "pagar",
+      "piso",
+      "local"
+     ],
+     "purple": [
+      "ενοίκιο"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "renta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εισοδήματος"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "renta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ενοίκιο"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rentas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εισοδήματα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "renta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ενοίκιο"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rentas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εισοδήματα"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el alquiler"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ενοίκιο· ενοικίαση"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pensión"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "σύνταξη· πανσιόν"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el impuesto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "φόρος"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "εισόδημα",
+      "ενοίκιο"
+     ]
+    },
+    {
+     "blue": [
+      "hacer la renta"
+     ],
+     "purple": [
+      "εισοδήματος"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el alquiler",
+      "la renta"
+     ],
+     "purple": [
+      "ενοίκιο"
+     ]
+    },
+    {
+     "blue": [
+      "la pensión",
+      "la jubilación",
+      "la renta"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:691",
+  "level": "B1",
+  "es": "meter",
+  "type": "POLY",
+  "translation": "Βάζω (μέσα) • Βάζω (γκολ) • Μπλέκω (κάποιον)",
+  "forms": [
+   "meter",
+   "mete",
+   "metió",
+   "metido",
+   "metas"
+  ],
+  "explanation": [
+   "Βασική ιδέα: meter σημαίνει βάζω κάτι μέσα, και στον αθλητισμό meter un gol σημαίνει βάζω γκολ.",
+   "Meter a alguien en un problema σημαίνει μπλέκω κάποιον σε μπελάδες. «Μπλέκομαι σε κάτι» λέγεται meterse en.",
+   "Μετά το meter το μέρος το δείχνει η πρόθεση en: meter en la bolsa — βάζω στη σακούλα."
+  ],
+  "examples": [
+   {
+    "es": "Mete la leche en la nevera.",
+    "lv": "Βάλε το γάλα στο ψυγείο."
+   },
+   {
+    "es": "Mi hija ha metido dos goles.",
+    "lv": "Η κόρη μου έβαλε δύο γκολ."
+   },
+   {
+    "es": "No me metas en tus problemas.",
+    "lv": "Μη με μπλέκεις στα προβλήματά σου."
+   },
+   {
+    "es": "¿Dónde has metido las llaves?",
+    "lv": "Πού έβαλες τα κλειδιά;"
+   },
+   {
+    "es": "El delantero metió un gol en el último minuto.",
+    "lv": "Ο επιθετικός έβαλε γκολ στο τελευταίο λεπτό."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "poner",
+    "meaning": "βάζω (επάνω)",
+    "example": "Pon el libro en la mesa. – Βάλε το βιβλίο στο τραπέζι."
+   },
+   {
+    "word": "sacar",
+    "meaning": "βγάζω",
+    "example": "Saca la carne del horno. – Βγάλε το κρέας από τον φούρνο."
+   },
+   {
+    "word": "entrar",
+    "meaning": "μπαίνω",
+    "example": "Entramos en el museo. – Μπαίνουμε στο μουσείο."
+   }
+  ],
+  "tip": [
+   "Meter είναι προς τα μέσα, sacar προς τα έξω, poner πάνω σε μια επιφάνεια ή σε μια θέση.",
+   "Αν δίπλα υπάρχει η λέξη gol, σημαίνει πάντα βάζω γκολ."
+  ],
+  "important": [
+   "Για το πιάτο που βάζουμε στο τραπέζι λέμε poner, όχι meter: το τραπέζι δεν έχει «μέσα».",
+   "No te metas σημαίνει «μην ανακατεύεσαι, μην μπλέκεσαι»: το λέμε σε κάποιον που η υπόθεση δεν τον αφορά."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "meter",
+      "meter un gol"
+     ],
+     "purple": [
+      "βάζω"
+     ]
+    },
+    {
+     "blue": [
+      "Meter a alguien en un problema",
+      "meterse en"
+     ],
+     "purple": [
+      "μπλέκω",
+      "Μπλέκομαι"
+     ]
+    },
+    {
+     "blue": [
+      "meter",
+      "en",
+      "meter en la bolsa"
+     ],
+     "purple": [
+      "βάζω"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Mete"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Βάλε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "metido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "έβαλε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "metas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "μπλέκεις"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "metido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "έβαλες"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "metió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "έβαλε"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "poner"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "βάζω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sacar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "βγάζω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "entrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "μπαίνω"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Meter",
+      "sacar",
+      "poner"
+     ]
+    },
+    {
+     "blue": [
+      "gol"
+     ],
+     "purple": [
+      "βάζω"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "poner",
+      "meter"
+     ]
+    },
+    {
+     "blue": [
+      "No te metas"
+     ],
+     "purple": [
+      "μπλέκεσαι"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:749",
+  "level": "B1",
+  "es": "el conjunto",
+  "type": "POLY",
+  "translation": "Σύνολο (πραγμάτων) • Συγκρότημα • Σύνολο (ρούχων)",
+  "forms": [
+   "conjunto",
+   "conjuntos"
+  ],
+  "explanation": [
+   "Βασική ιδέα: conjunto είναι πολλά πράγματα μαζί: ένα σύνολο, ένα μουσικό συγκρότημα ή ένα σύνολο ρούχων.",
+   "Το περιεχόμενο μπαίνει μετά την πρόθεση de: un conjunto de casas — ένα σύνολο σπιτιών. En conjunto σημαίνει «στο σύνολό του, συνολικά».",
+   "Στη μουσική λέμε un conjunto musical, για τα ρούχα un conjunto de falda y chaqueta."
+  ],
+  "examples": [
+   {
+    "es": "La ciudad es un conjunto de barrios muy distintos.",
+    "lv": "Η πόλη είναι ένα σύνολο από πολύ διαφορετικές γειτονιές."
+   },
+   {
+    "es": "Mi primo toca en un conjunto de jazz.",
+    "lv": "Ο ξάδελφός μου παίζει σε ένα συγκρότημα τζαζ."
+   },
+   {
+    "es": "Llevas un conjunto muy bonito.",
+    "lv": "Φοράς ένα πολύ ωραίο σύνολο."
+   },
+   {
+    "es": "En conjunto, el viaje fue un éxito.",
+    "lv": "Στο σύνολό του το ταξίδι ήταν επιτυχία."
+   },
+   {
+    "es": "Los conjuntos de invierno están rebajados.",
+    "lv": "Τα χειμωνιάτικα σύνολα έχουν έκπτωση."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el grupo",
+    "meaning": "ομάδα· παρέα· συγκρότημα",
+    "example": "Somos un grupo de diez. – Είμαστε μια ομάδα δέκα ατόμων."
+   },
+   {
+    "word": "la orquesta",
+    "meaning": "ορχήστρα",
+    "example": "La orquesta toca en el parque. – Η ορχήστρα παίζει στο πάρκο."
+   },
+   {
+    "word": "el traje",
+    "meaning": "κοστούμι",
+    "example": "Se ha comprado un traje gris. – Αγόρασε ένα γκρι κοστούμι."
+   }
+  ],
+  "tip": [
+   "Τα ρήματα βοηθούν: με το tocar en είναι το συγκρότημα, με το llevar ή το ponerse το σύνολο ρούχων.",
+   "Και στα μαθηματικά conjunto είναι το σύνολο: κι εκεί υπάρχουν πολλά πράγματα μαζί."
+  ],
+  "important": [
+   "Μετά από ουσιαστικό conjunto μπορεί να είναι το επίθετο «κοινός»: un trabajo conjunto — μια κοινή δουλειά.",
+   "Το ροκ συγκρότημα σήμερα λέγεται συχνότερα el grupo, όχι el conjunto."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "conjunto"
+     ],
+     "purple": [
+      "σύνολο",
+      "συγκρότημα"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "un conjunto de casas",
+      "En conjunto"
+     ],
+     "purple": [
+      "σύνολο",
+      "σύνολό"
+     ]
+    },
+    {
+     "blue": [
+      "un conjunto musical",
+      "un conjunto de falda y chaqueta"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "conjunto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σύνολο"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conjunto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "συγκρότημα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conjunto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σύνολο"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conjunto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σύνολό"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conjuntos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σύνολα"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el grupo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ομάδα· παρέα· συγκρότημα"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la orquesta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ορχήστρα"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el traje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κοστούμι"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tocar en",
+      "llevar",
+      "ponerse"
+     ],
+     "purple": [
+      "συγκρότημα",
+      "σύνολο"
+     ]
+    },
+    {
+     "blue": [
+      "conjunto"
+     ],
+     "purple": [
+      "σύνολο"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "conjunto",
+      "un trabajo conjunto"
+     ]
+    },
+    {
+     "blue": [
+      "el grupo",
+      "el conjunto"
+     ],
+     "purple": [
+      "συγκρότημα"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:753",
+  "level": "B1",
+  "es": "hacia",
+  "type": "POLY",
+  "translation": "Προς • Κατά (περίπου)",
+  "forms": [
+   "hacia"
+  ],
+  "explanation": [
+   "Βασική ιδέα: hacia δείχνει κατεύθυνση, προς κάπου, και με χρόνο σημαίνει κατά, περίπου.",
+   "Κατεύθυνση: hacia el mar — προς τη θάλασσα. Χρόνος: hacia las ocho — κατά τις οκτώ.",
+   "Hacia είναι πρόθεση και η μορφή της δεν αλλάζει."
+  ],
+  "examples": [
+   {
+    "es": "Caminamos hacia la playa.",
+    "lv": "Περπατάμε προς την παραλία."
+   },
+   {
+    "es": "Llegaré hacia las nueve.",
+    "lv": "Θα φτάσω κατά τις εννιά."
+   },
+   {
+    "es": "El niño corre hacia su madre.",
+    "lv": "Το παιδί τρέχει προς τη μητέρα του."
+   },
+   {
+    "es": "Hacia finales de mayo hace calor.",
+    "lv": "Κατά τα τέλη Μαΐου κάνει ζέστη."
+   },
+   {
+    "es": "Mira hacia la derecha.",
+    "lv": "Κοίτα προς τα δεξιά."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "hasta",
+    "meaning": "μέχρι· ως",
+    "example": "El autobús va hasta el puerto. – Το λεωφορείο πηγαίνει μέχρι το λιμάνι."
+   },
+   {
+    "word": "a",
+    "meaning": "σε (προορισμός)",
+    "example": "Voy a Madrid. – Πηγαίνω στη Μαδρίτη."
+   },
+   {
+    "word": "sobre",
+    "meaning": "γύρω (σε μια ώρα)· πάνω σε· για",
+    "example": "Cenamos sobre las diez. – Τρώμε το βραδινό γύρω στις δέκα."
+   }
+  ],
+  "tip": [
+   "Αν μετά το hacia υπάρχει μέρος ή άνθρωπος, σημαίνει προς· αν υπάρχει ώρα, μήνας ή χρονιά, σημαίνει κατά.",
+   "Voy a casa σημαίνει ότι ο προορισμός είναι το σπίτι. Voy hacia casa τονίζει μόνο την κατεύθυνση."
+  ],
+  "important": [
+   "Μην μπερδεύεις το hacia με το hacía: hacía με τόνο είναι παρελθοντικός τύπος του ρήματος hacer.",
+   "Hacia δεν λέει ότι φτάσαμε στον προορισμό. Αν εννοείς «μέχρι», πες hasta."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hacia"
+     ],
+     "purple": [
+      "προς",
+      "κατά"
+     ]
+    },
+    {
+     "blue": [
+      "hacia el mar",
+      "hacia las ocho"
+     ],
+     "purple": [
+      "προς",
+      "κατά"
+     ]
+    },
+    {
+     "blue": [
+      "Hacia"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "hacia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "προς"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hacia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κατά"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hacia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "προς"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Hacia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Κατά"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hacia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "προς"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "hasta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "μέχρι· ως"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "a"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "σε"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sobre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "γύρω· πάνω σε· για"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "hacia"
+     ],
+     "purple": [
+      "προς",
+      "κατά"
+     ]
+    },
+    {
+     "blue": [
+      "Voy a casa",
+      "Voy hacia casa"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "hacia",
+      "hacía",
+      "hacer"
+     ]
+    },
+    {
+     "blue": [
+      "Hacia",
+      "hasta"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:784",
+  "level": "B1",
+  "es": "cumplir",
+  "type": "POLY",
+  "translation": "Εκτελώ, τηρώ • Κρατάω (μια υπόσχεση) • Κλείνω (χρόνια)",
+  "forms": [
+   "cumplir",
+   "cumple",
+   "cumplo",
+   "cumplió",
+   "cumplido"
+  ],
+  "explanation": [
+   "Βασική ιδέα: cumplir σημαίνει εκτελώ ή τηρώ αυτό που πρέπει, κρατάω μια υπόσχεση, αλλά και κλείνω κάποια ηλικία.",
+   "Για την ηλικία λέμε cumplir años: Cumplo treinta años. — Κλείνω τα τριάντα.",
+   "Για καθήκον ή υπόσχεση χρησιμοποιούμε και το cumplir και το cumplir con: cumplir con su deber — κάνω το καθήκον μου."
+  ],
+  "examples": [
+   {
+    "es": "El soldado cumple la orden.",
+    "lv": "Ο στρατιώτης εκτελεί τη διαταγή."
+   },
+   {
+    "es": "Siempre cumple sus promesas.",
+    "lv": "Κρατάει πάντα τις υποσχέσεις της."
+   },
+   {
+    "es": "Mañana cumplo veinte años.",
+    "lv": "Αύριο κλείνω τα είκοσι."
+   },
+   {
+    "es": "Hay que cumplir las normas.",
+    "lv": "Πρέπει να τηρούμε τους κανόνες."
+   },
+   {
+    "es": "Mi padre cumplió sesenta años en marzo.",
+    "lv": "Ο πατέρας μου έκλεισε τα εξήντα τον Μάρτιο."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "prometer",
+    "meaning": "υπόσχομαι",
+    "example": "Te prometo una respuesta. – Σου υπόσχομαι μια απάντηση."
+   },
+   {
+    "word": "tener",
+    "meaning": "έχω· είμαι (για ηλικία)",
+    "example": "Tengo quince años. – Είμαι δεκαπέντε χρονών."
+   },
+   {
+    "word": "hacer",
+    "meaning": "κάνω",
+    "example": "¿Qué haces esta tarde? – Τι κάνεις σήμερα το απόγευμα;"
+   }
+  ],
+  "tip": [
+   "Κοίτα το αντικείμενο: una orden — εκτελώ, una promesa — κρατάω, años — κλείνω χρόνια.",
+   "Από αυτή τη λέξη βγαίνει το el cumpleaños — τα γενέθλια, δηλαδή η μέρα που κλείνουμε έναν χρόνο ακόμη."
+  ],
+  "important": [
+   "Tengo veinte años λέει πόσων χρονών είσαι. Cumplo veinte años μιλάει για τη μέρα που τα κλείνεις.",
+   "Cumplirse σημαίνει «πραγματοποιούμαι»: Mi deseo se ha cumplido. — Η ευχή μου πραγματοποιήθηκε."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cumplir"
+     ],
+     "purple": [
+      "εκτελώ",
+      "τηρώ",
+      "κρατάω",
+      "κλείνω"
+     ]
+    },
+    {
+     "blue": [
+      "cumplir años",
+      "Cumplo treinta años."
+     ],
+     "purple": [
+      "Κλείνω"
+     ]
+    },
+    {
+     "blue": [
+      "cumplir",
+      "cumplir con",
+      "cumplir con su deber"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cumple"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εκτελεί"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cumple"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Κρατάει"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cumplo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κλείνω"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cumplir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "τηρούμε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cumplió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "έκλεισε"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "prometer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "υπόσχομαι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tener"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "έχω· είμαι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hacer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κάνω"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "una orden",
+      "una promesa",
+      "años"
+     ],
+     "purple": [
+      "εκτελώ",
+      "κρατάω",
+      "κλείνω"
+     ]
+    },
+    {
+     "blue": [
+      "el cumpleaños"
+     ],
+     "purple": [
+      "κλείνουμε"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Tengo veinte años",
+      "Cumplo veinte años"
+     ],
+     "purple": [
+      "κλείνεις"
+     ]
+    },
+    {
+     "blue": [
+      "Cumplirse",
+      "Mi deseo se ha cumplido."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:800",
+  "level": "B1",
+  "es": "facilitar",
+  "type": "POLY",
+  "translation": "Διευκολύνω • Παρέχω",
+  "forms": [
+   "facilitar",
+   "facilita",
+   "facilitó"
+  ],
+  "explanation": [
+   "Βασική ιδέα: facilitar σημαίνει διευκολύνω, κάνω κάτι πιο εύκολο, και στην επίσημη γλώσσα επίσης παρέχω ή δίνω κάτι χρήσιμο.",
+   "Αν το αντικείμενο είναι η δουλειά ή η ζωή, σημαίνει διευκολύνω: facilitar el trabajo.",
+   "Αν το αντικείμενο είναι στοιχεία, έγγραφα ή υλικό, σημαίνει παρέχω: facilitar información."
+  ],
+  "examples": [
+   {
+    "es": "Esta máquina facilita mucho el trabajo.",
+    "lv": "Αυτό το μηχάνημα διευκολύνει πολύ τη δουλειά."
+   },
+   {
+    "es": "El hotel nos facilitó un plano de la ciudad.",
+    "lv": "Το ξενοδοχείο μάς παρείχε έναν χάρτη της πόλης."
+   },
+   {
+    "es": "Un buen mapa facilita el viaje.",
+    "lv": "Ένας καλός χάρτης διευκολύνει το ταξίδι."
+   },
+   {
+    "es": "La escuela facilita los libros a los alumnos.",
+    "lv": "Το σχολείο παρέχει τα βιβλία στους μαθητές."
+   },
+   {
+    "es": "¿Me puede facilitar su dirección?",
+    "lv": "Μπορείτε να μου δώσετε τη διεύθυνσή σας;"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "fácil",
+    "meaning": "εύκολος",
+    "example": "El examen fue fácil. – Η εξέταση ήταν εύκολη."
+   },
+   {
+    "word": "dar",
+    "meaning": "δίνω",
+    "example": "Dame la mano. – Δώσε μου το χέρι σου."
+   },
+   {
+    "word": "dificultar",
+    "meaning": "δυσκολεύω",
+    "example": "La nieve dificulta el tráfico. – Το χιόνι δυσκολεύει την κυκλοφορία."
+   }
+  ],
+  "tip": [
+   "Μέσα στη λέξη υπάρχει το fácil — εύκολος: facilitar σημαίνει κάνω κάτι πιο εύκολο.",
+   "Αν στην πρόταση κάποιος παίρνει κάτι, όπως στο nos facilitó un plano, σημαίνει παρέχω."
+  ],
+  "important": [
+   "Με φίλους, για κάτι απλό λέμε dar. Το facilitar με αυτή τη σημασία είναι επίσημη λέξη.",
+   "Μην μπερδεύεις το ρήμα facilitar με το fácilmente: fácilmente σημαίνει «εύκολα»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "facilitar"
+     ],
+     "purple": [
+      "διευκολύνω",
+      "παρέχω"
+     ]
+    },
+    {
+     "blue": [
+      "facilitar el trabajo"
+     ],
+     "purple": [
+      "διευκολύνω"
+     ]
+    },
+    {
+     "blue": [
+      "facilitar información"
+     ],
+     "purple": [
+      "παρέχω"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "facilita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "διευκολύνει"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "facilitó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "παρείχε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "facilita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "διευκολύνει"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "facilita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "παρέχει"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "facilitar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "δώσετε"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "fácil"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "εύκολος"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "dar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "δίνω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "dificultar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "δυσκολεύω"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "fácil",
+      "facilitar"
+     ]
+    },
+    {
+     "blue": [
+      "nos facilitó un plano"
+     ],
+     "purple": [
+      "παρέχω"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "dar",
+      "facilitar"
+     ]
+    },
+    {
+     "blue": [
+      "facilitar",
+      "fácilmente"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:847",
+  "level": "B1",
+  "es": "explotar",
+  "type": "POLY",
+  "translation": "Σκάω, εκρήγνυμαι • Εκμεταλλεύομαι",
+  "forms": [
+   "explotar",
+   "explotó",
+   "explota",
+   "explotan"
+  ],
+  "explanation": [
+   "Βασική ιδέα: explotar σημαίνει σκάω ή εκρήγνυμαι, αλλά και εκμεταλλεύομαι ανθρώπους ή φυσικό πλούτο.",
+   "Αν σκάει μια βόμβα ή ένα μπαλόνι, δεν υπάρχει αντικείμενο: La bomba explota.",
+   "Αν κάποιος εκμεταλλεύεται κάτι, υπάρχει αντικείμενο: explotar una mina — εκμεταλλεύομαι ένα ορυχείο, explotar a los trabajadores — εκμεταλλεύομαι τους εργάτες."
+  ],
+  "examples": [
+   {
+    "es": "El globo explotó en mi mano.",
+    "lv": "Το μπαλόνι έσκασε στο χέρι μου."
+   },
+   {
+    "es": "Esa empresa explota a sus empleados.",
+    "lv": "Αυτή η εταιρεία εκμεταλλεύεται τους υπαλλήλους της."
+   },
+   {
+    "es": "Una bomba antigua explotó en el campo.",
+    "lv": "Μια παλιά βόμβα εξερράγη στο χωράφι."
+   },
+   {
+    "es": "Dos empresas explotan esta mina.",
+    "lv": "Δύο εταιρείες εκμεταλλεύονται αυτό το ορυχείο."
+   },
+   {
+    "es": "El motor puede explotar.",
+    "lv": "Η μηχανή μπορεί να εκραγεί."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "estallar",
+    "meaning": "σκάω· ξεσπάω (για πόλεμο)",
+    "example": "La guerra estalló en verano. – Ο πόλεμος ξέσπασε το καλοκαίρι."
+   },
+   {
+    "word": "usar",
+    "meaning": "χρησιμοποιώ",
+    "example": "Uso el móvil para todo. – Χρησιμοποιώ το κινητό για όλα."
+   },
+   {
+    "word": "explorar",
+    "meaning": "εξερευνώ (ένα μέρος)",
+    "example": "Exploramos la isla. – Εξερευνούμε το νησί."
+   }
+  ],
+  "tip": [
+   "Ρώτησε «τι;» ή «ποιον;»: αν δεν υπάρχει απάντηση, σημαίνει σκάω· αν υπάρχει, για παράδειγμα a los empleados, σημαίνει εκμεταλλεύομαι.",
+   "Η έκρηξη είναι la explosión, ενώ η εκμετάλλευση la explotación."
+  ],
+  "important": [
+   "Μην μπερδεύεις το explotar με το explorar: ένα γράμμα χωρίζει το «εκμεταλλεύομαι» από το «εξερευνώ».",
+   "Πριν από τη λέξη που δηλώνει ανθρώπους μπαίνει η πρόθεση a: explotar a los trabajadores."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "explotar"
+     ],
+     "purple": [
+      "σκάω",
+      "εκρήγνυμαι",
+      "εκμεταλλεύομαι"
+     ]
+    },
+    {
+     "blue": [
+      "La bomba explota."
+     ],
+     "purple": [
+      "σκάει"
+     ]
+    },
+    {
+     "blue": [
+      "explotar una mina",
+      "explotar a los trabajadores"
+     ],
+     "purple": [
+      "εκμεταλλεύεται",
+      "εκμεταλλεύομαι"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "explotó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "έσκασε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "explota"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εκμεταλλεύεται"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "explotó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εξερράγη"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "explotan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εκμεταλλεύονται"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "explotar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εκραγεί"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "estallar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "σκάω· ξεσπάω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "usar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "χρησιμοποιώ"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "explorar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "εξερευνώ"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a los empleados"
+     ],
+     "purple": [
+      "σκάω",
+      "εκμεταλλεύομαι"
+     ]
+    },
+    {
+     "blue": [
+      "la explosión",
+      "la explotación"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "explotar",
+      "explorar"
+     ],
+     "purple": [
+      "εκμεταλλεύομαι"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "explotar a los trabajadores"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:857",
+  "level": "B1",
+  "es": "la capacidad",
+  "type": "POLY",
+  "translation": "Ικανότητα • Χωρητικότητα",
+  "forms": [
+   "capacidad",
+   "capacidades"
+  ],
+  "explanation": [
+   "Βασική ιδέα: capacidad είναι η ικανότητα ενός ανθρώπου να κάνει κάτι, αλλά και η χωρητικότητα ενός χώρου ή ενός δοχείου.",
+   "Για την ικανότητα λέμε la capacidad de και ένα ρήμα: la capacidad de aprender — η ικανότητα να μαθαίνεις.",
+   "Αν μιλάμε για χωρητικότητα, συχνά ακολουθεί αριθμός: una capacidad de dos litros — χωρητικότητα δύο λίτρων."
+  ],
+  "examples": [
+   {
+    "es": "Tiene una gran capacidad para los idiomas.",
+    "lv": "Έχει μεγάλη ικανότητα στις γλώσσες."
+   },
+   {
+    "es": "La sala tiene capacidad para cien personas.",
+    "lv": "Η αίθουσα έχει χωρητικότητα εκατό ατόμων."
+   },
+   {
+    "es": "Los niños tienen mucha capacidad de aprender.",
+    "lv": "Τα παιδιά έχουν μεγάλη ικανότητα μάθησης."
+   },
+   {
+    "es": "Esta botella tiene una capacidad de un litro.",
+    "lv": "Αυτό το μπουκάλι έχει χωρητικότητα ενός λίτρου."
+   },
+   {
+    "es": "Confío en tus capacidades.",
+    "lv": "Έχω εμπιστοσύνη στις ικανότητές σου."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "capaz",
+    "meaning": "ικανός",
+    "example": "Eres capaz de hacerlo. – Είσαι ικανός να το κάνεις."
+   },
+   {
+    "word": "el tamaño",
+    "meaning": "μέγεθος",
+    "example": "¿Qué tamaño tiene la mesa? – Τι μέγεθος έχει το τραπέζι;"
+   },
+   {
+    "word": "el talento",
+    "meaning": "ταλέντο",
+    "example": "Tiene talento para la música. – Έχει ταλέντο στη μουσική."
+   }
+  ],
+  "tip": [
+   "Αν μετά το capacidad de υπάρχει ρήμα, είναι η ικανότητα, αν υπάρχει αριθμός με λίτρα, η χωρητικότητα.",
+   "Η πρόταση caben cien personas σημαίνει σχεδόν το ίδιο με την πρόταση tiene capacidad para cien personas."
+  ],
+  "important": [
+   "«Μπορώ να το κάνω» λέγεται soy capaz de hacerlo ή puedo hacerlo, όχι «tengo capacidad hacerlo».",
+   "Μετά τη λέξη capacidad χρειάζεται η πρόθεση de ή para."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "capacidad"
+     ],
+     "purple": [
+      "ικανότητα",
+      "χωρητικότητα"
+     ]
+    },
+    {
+     "blue": [
+      "la capacidad de",
+      "la capacidad de aprender"
+     ],
+     "purple": [
+      "ικανότητα"
+     ]
+    },
+    {
+     "blue": [
+      "una capacidad de dos litros"
+     ],
+     "purple": [
+      "χωρητικότητα"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "capacidad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ικανότητα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "capacidad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "χωρητικότητα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "capacidad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ικανότητα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "capacidad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "χωρητικότητα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "capacidades"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ικανότητές"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "capaz"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ικανός"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el tamaño"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "μέγεθος"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el talento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ταλέντο"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "capacidad de"
+     ],
+     "purple": [
+      "ικανότητα",
+      "χωρητικότητα"
+     ]
+    },
+    {
+     "blue": [
+      "caben cien personas",
+      "tiene capacidad para cien personas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "soy capaz de hacerlo",
+      "puedo hacerlo"
+     ]
+    },
+    {
+     "blue": [
+      "capacidad",
+      "de",
+      "para"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:860",
+  "level": "B1",
+  "es": "la facultad",
+  "type": "POLY",
+  "translation": "Σχολή (πανεπιστημίου) • Ικανότητα • Αρμοδιότητα",
+  "forms": [
+   "facultad",
+   "facultades"
+  ],
+  "explanation": [
+   "Βασική ιδέα: facultad είναι η σχολή στο πανεπιστήμιο, αλλά και η ικανότητα ενός ανθρώπου ή η αρμοδιότητα να αποφασίζει κάτι.",
+   "Για τις σπουδές λέμε la Facultad de Medicina — η Ιατρική Σχολή.",
+   "Οι ικανότητες είναι συνήθως στον πληθυντικό: facultades mentales — πνευματικές ικανότητες. Για την αρμοδιότητα λέμε tener la facultad de και ένα ρήμα."
+  ],
+  "examples": [
+   {
+    "es": "Estudio en la Facultad de Derecho.",
+    "lv": "Σπουδάζω στη Νομική Σχολή."
+   },
+   {
+    "es": "Mi abuela conserva todas sus facultades.",
+    "lv": "Η γιαγιά μου διατηρεί όλες τις ικανότητές της."
+   },
+   {
+    "es": "Solo el director tiene la facultad de decidir.",
+    "lv": "Μόνο ο διευθυντής έχει την αρμοδιότητα να αποφασίζει."
+   },
+   {
+    "es": "Comemos en el bar de la facultad.",
+    "lv": "Τρώμε στο μπαρ της σχολής."
+   },
+   {
+    "es": "Con los años perdemos facultades.",
+    "lv": "Με τα χρόνια χάνουμε ικανότητες."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la universidad",
+    "meaning": "πανεπιστήμιο",
+    "example": "La universidad está en el norte. – Το πανεπιστήμιο είναι στα βόρεια."
+   },
+   {
+    "word": "la capacidad",
+    "meaning": "ικανότητα· χωρητικότητα",
+    "example": "Tiene capacidad de trabajo. – Έχει ικανότητα για δουλειά."
+   },
+   {
+    "word": "el derecho",
+    "meaning": "δικαίωμα",
+    "example": "Tienes derecho a saberlo. – Έχεις δικαίωμα να το ξέρεις."
+   }
+  ],
+  "tip": [
+   "Αν στην πρόταση υπάρχουν φοιτητές, βιβλιοθήκη ή εξετάσεις, είναι η σχολή.",
+   "Αν στην πρόταση υπάρχει ηλικία ή αρρώστια, facultades είναι οι ικανότητες, αν υπάρχει αξίωμα και απόφαση, η αρμοδιότητα."
+  ],
+  "important": [
+   "Οι φοιτητές λένε συχνά Voy a la facultad, όπως λέμε κι εμείς «πάω στη σχολή».",
+   "Όλοι οι καθηγητές μαζί λέγονται στην καθημερινή γλώσσα los profesores, όχι la facultad."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "facultad"
+     ],
+     "purple": [
+      "σχολή",
+      "ικανότητα",
+      "αρμοδιότητα"
+     ]
+    },
+    {
+     "blue": [
+      "la Facultad de Medicina"
+     ],
+     "purple": [
+      "Σχολή"
+     ]
+    },
+    {
+     "blue": [
+      "facultades mentales",
+      "tener la facultad de"
+     ],
+     "purple": [
+      "ικανότητες",
+      "αρμοδιότητα"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Facultad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Σχολή"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "facultades"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ικανότητές"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "facultad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "αρμοδιότητα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "facultad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σχολής"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "facultades"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ικανότητες"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la universidad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "πανεπιστήμιο"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la capacidad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ικανότητα· χωρητικότητα"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el derecho"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "δικαίωμα"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "σχολή"
+     ]
+    },
+    {
+     "blue": [
+      "facultades"
+     ],
+     "purple": [
+      "ικανότητες",
+      "αρμοδιότητα"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Voy a la facultad"
+     ],
+     "purple": [
+      "σχολή"
+     ]
+    },
+    {
+     "blue": [
+      "los profesores",
+      "la facultad"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:861",
+  "level": "B1",
+  "es": "la trampa",
+  "type": "POLY",
+  "translation": "Παγίδα • Ζαβολιά",
+  "forms": [
+   "trampa",
+   "trampas"
+  ],
+  "explanation": [
+   "Βασική ιδέα: trampa είναι η παγίδα για ένα ζώο ή έναν άνθρωπο, αλλά και η ζαβολιά στο παιχνίδι.",
+   "«Στήνω παγίδα» λέγεται poner una trampa. «Πέφτω στην παγίδα» λέγεται caer en la trampa.",
+   "«Κάνω ζαβολιές» στο παιχνίδι λέγεται hacer trampa ή hacer trampas."
+  ],
+  "examples": [
+   {
+    "es": "El ratón cayó en la trampa.",
+    "lv": "Το ποντίκι έπεσε στην παγίδα."
+   },
+   {
+    "es": "No juego contigo, siempre haces trampas.",
+    "lv": "Δεν παίζω μαζί σου, κάνεις πάντα ζαβολιές."
+   },
+   {
+    "es": "La pregunta era una trampa.",
+    "lv": "Η ερώτηση ήταν παγίδα."
+   },
+   {
+    "es": "Ganó, pero hizo trampa.",
+    "lv": "Κέρδισε, αλλά έκανε ζαβολιά."
+   },
+   {
+    "es": "Los cazadores pusieron trampas en el bosque.",
+    "lv": "Οι κυνηγοί έστησαν παγίδες στο δάσος."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el engaño",
+    "meaning": "απάτη",
+    "example": "Todo fue un engaño. – Όλα ήταν μια απάτη."
+   },
+   {
+    "word": "la mentira",
+    "meaning": "ψέμα",
+    "example": "Eso es mentira. – Αυτό είναι ψέμα."
+   },
+   {
+    "word": "el truco",
+    "meaning": "κόλπο",
+    "example": "Conozco un truco con cartas. – Ξέρω ένα κόλπο με χαρτιά."
+   }
+  ],
+  "tip": [
+   "Το ρήμα βοηθάει: με το poner και το caer en είναι η παγίδα, με το hacer η ζαβολιά.",
+   "Αυτός που κάνει ζαβολιές στο παιχνίδι λέγεται tramposo."
+  ],
+  "important": [
+   "«Κάνω ζαβολιές στο παιχνίδι» λέγεται hacer trampas, όχι «jugar trampas».",
+   "Μην μπερδεύεις τη λέξη la trampa με τη λέξη la trampilla: αυτή είναι η καταπακτή στο πάτωμα ή στο ταβάνι."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "trampa"
+     ],
+     "purple": [
+      "παγίδα",
+      "ζαβολιά"
+     ]
+    },
+    {
+     "blue": [
+      "poner una trampa",
+      "caer en la trampa"
+     ],
+     "purple": [
+      "παγίδα"
+     ]
+    },
+    {
+     "blue": [
+      "hacer trampa",
+      "hacer trampas"
+     ],
+     "purple": [
+      "ζαβολιές"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "trampa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "παγίδα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "trampas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ζαβολιές"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "trampa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "παγίδα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "trampa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ζαβολιά"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "trampas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "παγίδες"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el engaño"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "απάτη"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la mentira"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ψέμα"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el truco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κόλπο"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "poner",
+      "caer en",
+      "hacer"
+     ],
+     "purple": [
+      "παγίδα",
+      "ζαβολιά"
+     ]
+    },
+    {
+     "blue": [
+      "tramposo"
+     ],
+     "purple": [
+      "ζαβολιές"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "hacer trampas"
+     ],
+     "purple": [
+      "ζαβολιές"
+     ]
+    },
+    {
+     "blue": [
+      "la trampa",
+      "la trampilla"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:877",
+  "level": "B1",
+  "es": "la pluma",
+  "type": "POLY",
+  "translation": "Φτερό • Πένα",
+  "forms": [
+   "pluma",
+   "plumas"
+  ],
+  "explanation": [
+   "Βασική ιδέα: pluma είναι το φτερό ενός πουλιού, αλλά και η πένα με μελάνι με την οποία γράφουμε.",
+   "Παλιά έγραφαν με φτερό πουλιού, γι' αυτό τα δύο πράγματα έχουν την ίδια λέξη.",
+   "Το πλήρες όνομα της πένας είναι la pluma estilográfica."
+  ],
+  "examples": [
+   {
+    "es": "El pájaro ha perdido una pluma.",
+    "lv": "Το πουλί έχασε ένα φτερό."
+   },
+   {
+    "es": "Firmó el contrato con una pluma negra.",
+    "lv": "Υπέγραψε το συμβόλαιο με μια μαύρη πένα."
+   },
+   {
+    "es": "El pavo real tiene plumas azules.",
+    "lv": "Το παγόνι έχει μπλε φτερά."
+   },
+   {
+    "es": "Le regalaron una pluma muy cara.",
+    "lv": "Του χάρισαν μια πολύ ακριβή πένα."
+   },
+   {
+    "es": "Esta almohada es de plumas.",
+    "lv": "Αυτό το μαξιλάρι είναι από φτερά."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el bolígrafo",
+    "meaning": "στιλό",
+    "example": "¿Me dejas un bolígrafo? – Μου δίνεις ένα στιλό;"
+   },
+   {
+    "word": "el lápiz",
+    "meaning": "μολύβι",
+    "example": "Dibujo con lápiz. – Ζωγραφίζω με μολύβι."
+   },
+   {
+    "word": "el pelo",
+    "meaning": "μαλλιά· τρίχωμα (ζώου)",
+    "example": "El gato tiene el pelo largo. – Η γάτα έχει μακρύ τρίχωμα."
+   }
+  ],
+  "tip": [
+   "Με πουλί, μαξιλάρι και πάπλωμα είναι το φτερό, με υπογραφή, μελάνι και γράψιμο η πένα.",
+   "Μερικές φορές pluma σημαίνει και το ύφος ενός συγγραφέα, γιατί κάποτε έγραφαν με φτερό."
+  ],
+  "important": [
+   "Το συνηθισμένο στιλό στην Ισπανία είναι el bolígrafo ή el boli, όχι la pluma.",
+   "Το τρίχωμα της γάτας ή του σκύλου είναι el pelo. La pluma υπάρχει μόνο στα πουλιά."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pluma"
+     ],
+     "purple": [
+      "φτερό",
+      "πένα"
+     ]
+    },
+    {
+     "purple": [
+      "φτερό"
+     ]
+    },
+    {
+     "blue": [
+      "la pluma estilográfica"
+     ],
+     "purple": [
+      "πένας"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pluma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "φτερό"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pluma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "πένα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "plumas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "φτερά"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pluma"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "πένα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "plumas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "φτερά"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el bolígrafo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "στιλό"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el lápiz"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "μολύβι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pelo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "μαλλιά· τρίχωμα"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "φτερό",
+      "πένα"
+     ]
+    },
+    {
+     "blue": [
+      "pluma"
+     ],
+     "purple": [
+      "φτερό"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el bolígrafo",
+      "el boli",
+      "la pluma"
+     ]
+    },
+    {
+     "blue": [
+      "el pelo",
+      "La pluma"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:887",
+  "level": "B1",
+  "es": "el talón",
+  "type": "POLY",
+  "translation": "Φτέρνα • Επιταγή",
+  "forms": [
+   "talón",
+   "talones"
+  ],
+  "explanation": [
+   "Βασική ιδέα: talón είναι το πίσω μέρος του ποδιού, η φτέρνα, ενώ στην τράπεζα είναι η επιταγή.",
+   "Φτέρνα έχει και το πόδι και η κάλτσα: el talón del calcetín.",
+   "Μια επιταγή την κόβουμε ή την εξαργυρώνουμε: hacer un talón, cobrar un talón. Στον πληθυντικό δεν υπάρχει τόνος: los talones."
+  ],
+  "examples": [
+   {
+    "es": "Me duele el talón derecho.",
+    "lv": "Με πονάει η δεξιά φτέρνα."
+   },
+   {
+    "es": "Me pagó con un talón.",
+    "lv": "Με πλήρωσε με επιταγή."
+   },
+   {
+    "es": "El calcetín tiene un agujero en el talón.",
+    "lv": "Η κάλτσα έχει μια τρύπα στη φτέρνα."
+   },
+   {
+    "es": "Voy al banco a cobrar este talón.",
+    "lv": "Πηγαίνω στην τράπεζα να εξαργυρώσω αυτή την επιταγή."
+   },
+   {
+    "es": "Ponte crema en los talones.",
+    "lv": "Βάλε κρέμα στις φτέρνες σου."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el tacón",
+    "meaning": "τακούνι",
+    "example": "Lleva zapatos de tacón. – Φοράει παπούτσια με τακούνι."
+   },
+   {
+    "word": "el pie",
+    "meaning": "πόδι (το πέλμα)",
+    "example": "Tengo los pies fríos. – Τα πόδια μου είναι κρύα."
+   },
+   {
+    "word": "el tique",
+    "meaning": "απόδειξη (ταμείου)",
+    "example": "Guarda el tique de la compra. – Φύλαξε την απόδειξη από τα ψώνια."
+   }
+  ],
+  "tip": [
+   "Αν στην πρόταση υπάρχει πόδι ή κάλτσα, είναι η φτέρνα. Αν υπάρχουν χρήματα ή τράπεζα, είναι η επιταγή.",
+   "Σήμερα η τραπεζική επιταγή λέγεται συχνά και el cheque."
+  ],
+  "important": [
+   "Το ψηλό τακούνι του παπουτσιού είναι el tacón. Ένα γράμμα χωρίζει το talón από το tacón.",
+   "Η απόδειξη στο μαγαζί είναι el tique, όχι el talón."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "talón"
+     ],
+     "purple": [
+      "φτέρνα",
+      "επιταγή"
+     ]
+    },
+    {
+     "blue": [
+      "el talón del calcetín"
+     ],
+     "purple": [
+      "Φτέρνα"
+     ]
+    },
+    {
+     "blue": [
+      "hacer un talón",
+      "cobrar un talón",
+      "los talones"
+     ],
+     "purple": [
+      "επιταγή"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "talón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "φτέρνα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "talón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "επιταγή"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "talón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "φτέρνα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "talón"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "επιταγή"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "talones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "φτέρνες"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el tacón"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "τακούνι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pie"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "πόδι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el tique"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "απόδειξη"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "φτέρνα",
+      "επιταγή"
+     ]
+    },
+    {
+     "blue": [
+      "el cheque"
+     ],
+     "purple": [
+      "επιταγή"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el tacón",
+      "talón",
+      "tacón"
+     ]
+    },
+    {
+     "blue": [
+      "el tique",
+      "el talón"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:904",
+  "level": "B1",
+  "es": "la superficie",
+  "type": "POLY",
+  "translation": "Επιφάνεια • Εμβαδόν",
+  "forms": [
+   "superficie"
+  ],
+  "explanation": [
+   "Βασική ιδέα: superficie είναι η εξωτερική επιφάνεια ενός πράγματος, αλλά και το εμβαδόν, που το μετράμε σε τετραγωνικά μέτρα.",
+   "Για την επιφάνεια χρησιμοποιούμε λέξεις όπως lisa (λεία) και dura (σκληρή), για το εμβαδόν έναν αριθμό: una superficie de cien metros cuadrados.",
+   "«Βγαίνω στην επιφάνεια» λέγεται salir a la superficie."
+  ],
+  "examples": [
+   {
+    "es": "La superficie de la mesa está fría.",
+    "lv": "Η επιφάνεια του τραπεζιού είναι κρύα."
+   },
+   {
+    "es": "El jardín tiene una superficie de doscientos metros cuadrados.",
+    "lv": "Ο κήπος έχει εμβαδόν διακοσίων τετραγωνικών μέτρων."
+   },
+   {
+    "es": "Las hojas flotan en la superficie del lago.",
+    "lv": "Τα φύλλα επιπλέουν στην επιφάνεια της λίμνης."
+   },
+   {
+    "es": "¿Qué superficie tiene el piso?",
+    "lv": "Τι εμβαδόν έχει το διαμέρισμα;"
+   },
+   {
+    "es": "Limpia la superficie con agua.",
+    "lv": "Καθάρισε την επιφάνεια με νερό."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el fondo",
+    "meaning": "βυθός, πάτος· φόντο",
+    "example": "El anillo está en el fondo del río. – Το δαχτυλίδι είναι στον βυθό του ποταμού."
+   },
+   {
+    "word": "el suelo",
+    "meaning": "πάτωμα· έδαφος",
+    "example": "El suelo está mojado. – Το πάτωμα είναι βρεγμένο."
+   },
+   {
+    "word": "la altura",
+    "meaning": "ύψος",
+    "example": "La torre tiene mucha altura. – Ο πύργος έχει μεγάλο ύψος."
+   }
+  ],
+  "tip": [
+   "Αν δίπλα υπάρχει αριθμός και η φράση metros cuadrados, είναι το εμβαδόν. Αλλού είναι συνήθως η επιφάνεια.",
+   "Η λέξη έχει δύο μέρη: το super- σημαίνει «πάνω», άρα είναι αυτό που βρίσκεται στο πάνω μέρος."
+  ],
+  "important": [
+   "Το μεγάλο πολυκατάστημα ή σουπερμάρκετ λέγεται una gran superficie: εννοούμε το εμβαδόν του.",
+   "Η λέξη είναι θηλυκού γένους: la superficie, όχι «el superficie»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "superficie"
+     ],
+     "purple": [
+      "επιφάνεια",
+      "εμβαδόν"
+     ]
+    },
+    {
+     "blue": [
+      "lisa",
+      "dura",
+      "una superficie de cien metros cuadrados"
+     ],
+     "purple": [
+      "επιφάνεια",
+      "εμβαδόν"
+     ]
+    },
+    {
+     "blue": [
+      "salir a la superficie"
+     ],
+     "purple": [
+      "επιφάνεια"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "superficie"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "επιφάνεια"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "superficie"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εμβαδόν"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "superficie"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "επιφάνεια"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "superficie"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εμβαδόν"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "superficie"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "επιφάνεια"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el fondo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "βυθός",
+       "πάτος· φόντο"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el suelo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "πάτωμα· έδαφος"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la altura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ύψος"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "metros cuadrados"
+     ],
+     "purple": [
+      "εμβαδόν",
+      "επιφάνεια"
+     ]
+    },
+    {
+     "blue": [
+      "super-"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "una gran superficie"
+     ],
+     "purple": [
+      "εμβαδόν"
+     ]
+    },
+    {
+     "blue": [
+      "la superficie"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:909",
+  "level": "B1",
+  "es": "la lila",
+  "type": "POLY",
+  "translation": "Πασχαλιά • Λιλά",
+  "forms": [
+   "lila",
+   "lilas"
+  ],
+  "explanation": [
+   "Βασική ιδέα: la lila είναι η πασχαλιά, ο θάμνος και τα λουλούδια του, ενώ lila είναι και το χρώμα λιλά.",
+   "Το λουλούδι είναι θηλυκού γένους: la lila, las lilas. Το όνομα του χρώματος είναι αρσενικού: el lila.",
+   "Ως επίθετο lila δεν αλλάζει ανάλογα με το γένος: un vestido lila, una camisa lila."
+  ],
+  "examples": [
+   {
+    "es": "En mayo florecen las lilas.",
+    "lv": "Τον Μάιο ανθίζουν οι πασχαλιές."
+   },
+   {
+    "es": "Se ha comprado un bolso lila.",
+    "lv": "Αγόρασε μια λιλά τσάντα."
+   },
+   {
+    "es": "Me encanta el olor de las lilas.",
+    "lv": "Μου αρέσει πολύ η μυρωδιά της πασχαλιάς."
+   },
+   {
+    "es": "La puerta del baño es lila.",
+    "lv": "Η πόρτα του μπάνιου είναι λιλά."
+   },
+   {
+    "es": "Mi tía plantó una lila junto a la casa.",
+    "lv": "Η θεία μου φύτεψε μια πασχαλιά δίπλα στο σπίτι."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "morado",
+    "meaning": "μοβ",
+    "example": "Las uvas son moradas. – Τα σταφύλια είναι μοβ."
+   },
+   {
+    "word": "rosa",
+    "meaning": "ροζ· τριαντάφυλλο",
+    "example": "Quiero una camiseta rosa. – Θέλω μια ροζ μπλούζα."
+   },
+   {
+    "word": "la flor",
+    "meaning": "λουλούδι",
+    "example": "Esta flor huele bien. – Αυτό το λουλούδι μυρίζει ωραία."
+   }
+  ],
+  "tip": [
+   "Αν η λέξη βρίσκεται μετά το όνομα ενός ρούχου ή ενός πράγματος, είναι το χρώμα λιλά: un bolso lila.",
+   "Το ίδιο συμβαίνει με τη λέξη rosa: la rosa είναι το τριαντάφυλλο, el rosa το ροζ χρώμα."
+  ],
+  "important": [
+   "Μη λες «un bolso lilo»: στο αρσενικό ο τύπος είναι ο ίδιος, lila.",
+   "Το σκούρο μοβ χρώμα λέγεται morado. Το lila είναι πιο ανοιχτό."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "la lila",
+      "lila"
+     ],
+     "purple": [
+      "πασχαλιά",
+      "λιλά"
+     ]
+    },
+    {
+     "blue": [
+      "la lila",
+      "las lilas",
+      "el lila"
+     ]
+    },
+    {
+     "blue": [
+      "lila",
+      "un vestido lila",
+      "una camisa lila"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "lilas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "πασχαλιές"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lila"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "λιλά"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lilas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "πασχαλιάς"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lila"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "λιλά"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lila"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "πασχαλιά"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "morado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "μοβ"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "rosa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ροζ· τριαντάφυλλο"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la flor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "λουλούδι"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "un bolso lila"
+     ],
+     "purple": [
+      "λιλά"
+     ]
+    },
+    {
+     "blue": [
+      "rosa",
+      "la rosa",
+      "el rosa"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "lila"
+     ]
+    },
+    {
+     "blue": [
+      "morado",
+      "lila"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:925",
+  "level": "B1",
+  "es": "líquido",
+  "type": "POLY",
+  "translation": "Υγρός • Υγρό (ουσιαστικό) • Ρευστό (για χρήματα)",
+  "forms": [
+   "líquido",
+   "líquida"
+  ],
+  "explanation": [
+   "Βασική ιδέα: ως επίθετο líquido σημαίνει υγρός, ενώ με άρθρο el líquido είναι το υγρό.",
+   "Για τα χρήματα líquido σημαίνει ρευστό: dinero líquido είναι χρήματα που μπορούμε να τα ξοδέψουμε αμέσως.",
+   "Το επίθετο αλλάζει ανάλογα με το γένος: jabón líquido, miel líquida."
+  ],
+  "examples": [
+   {
+    "es": "Prefiero el jabón líquido.",
+    "lv": "Προτιμώ το υγρό σαπούνι."
+   },
+   {
+    "es": "Hay que beber mucho líquido cuando hace calor.",
+    "lv": "Πρέπει να πίνουμε πολλά υγρά όταν κάνει ζέστη."
+   },
+   {
+    "es": "No tenemos dinero líquido para la reforma.",
+    "lv": "Δεν έχουμε ρευστό για την ανακαίνιση."
+   },
+   {
+    "es": "La miel está muy líquida.",
+    "lv": "Το μέλι είναι πολύ υγρό."
+   },
+   {
+    "es": "¿Qué es este líquido verde?",
+    "lv": "Τι είναι αυτό το πράσινο υγρό;"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sólido",
+    "meaning": "στερεός",
+    "example": "El hielo es sólido. – Ο πάγος είναι στερεός."
+   },
+   {
+    "word": "el agua",
+    "meaning": "νερό",
+    "example": "El agua del mar es salada. – Το νερό της θάλασσας είναι αλμυρό."
+   },
+   {
+    "word": "en efectivo",
+    "meaning": "με μετρητά",
+    "example": "Pago en efectivo. – Πληρώνω με μετρητά."
+   }
+  ],
+  "tip": [
+   "Με το el ή το un μπροστά και χωρίς άλλο ουσιαστικό είναι το υγρό. Μετά από ουσιαστικό σημαίνει υγρός.",
+   "Δίπλα στη λέξη dinero εννοούμε χρήματα που είναι διαθέσιμα αμέσως, το ρευστό, και όχι επενδυμένα."
+  ],
+  "important": [
+   "Όταν πληρώνουμε με μετρητά σε ένα μαγαζί, λέμε en efectivo, όχι «en líquido».",
+   "Μην ξεχνάς τον τόνο στο πρώτο i: líquido, líquida."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "líquido",
+      "el líquido"
+     ],
+     "purple": [
+      "υγρός",
+      "υγρό"
+     ]
+    },
+    {
+     "blue": [
+      "líquido",
+      "dinero líquido"
+     ],
+     "purple": [
+      "ρευστό"
+     ]
+    },
+    {
+     "blue": [
+      "jabón líquido",
+      "miel líquida"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "líquido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "υγρό"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "líquido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "υγρά"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "líquido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ρευστό"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "líquida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "υγρό"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "líquido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "υγρό"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sólido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "στερεός"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el agua"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "νερό"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "en efectivo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "με μετρητά"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el",
+      "un"
+     ],
+     "purple": [
+      "υγρό",
+      "υγρός"
+     ]
+    },
+    {
+     "blue": [
+      "dinero"
+     ],
+     "purple": [
+      "ρευστό"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "en efectivo"
+     ]
+    },
+    {
+     "blue": [
+      "i",
+      "líquido",
+      "líquida"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:930",
+  "level": "B1",
+  "es": "la lámina",
+  "type": "POLY",
+  "translation": "Φύλλο (μετάλλου, πλαστικού) • Εικόνα (σε βιβλίο ή χαρτί)",
+  "forms": [
+   "lámina",
+   "láminas"
+  ],
+  "explanation": [
+   "Βασική ιδέα: lámina είναι ένα λεπτό φύλλο, για παράδειγμα από μέταλλο, αλλά και μια εικόνα σε βιβλίο ή σε χαρτί.",
+   "Το υλικό μπαίνει μετά την πρόθεση de: una lámina de metal — ένα μεταλλικό φύλλο.",
+   "Σε ένα βιβλίο las láminas είναι οι εικόνες, συχνά ολοσέλιδες."
+  ],
+  "examples": [
+   {
+    "es": "La puerta lleva una lámina de metal.",
+    "lv": "Η πόρτα έχει ένα μεταλλικό φύλλο."
+   },
+   {
+    "es": "El libro tiene láminas de animales.",
+    "lv": "Το βιβλίο έχει εικόνες με ζώα."
+   },
+   {
+    "es": "Corta la lámina de plástico por la mitad.",
+    "lv": "Κόψε το πλαστικό φύλλο στη μέση."
+   },
+   {
+    "es": "He colgado una lámina de Picasso en el salón.",
+    "lv": "Κρέμασα στο σαλόνι μια εικόνα του Πικάσο."
+   },
+   {
+    "es": "En esta lámina se ve el corazón.",
+    "lv": "Σε αυτή την εικόνα φαίνεται η καρδιά."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la hoja",
+    "meaning": "φύλλο (χαρτιού, δέντρου)",
+    "example": "Dame una hoja de papel. – Δώσε μου ένα φύλλο χαρτί."
+   },
+   {
+    "word": "el dibujo",
+    "meaning": "ζωγραφιά· σχέδιο",
+    "example": "Es un dibujo de mi hijo. – Είναι μια ζωγραφιά του γιου μου."
+   },
+   {
+    "word": "la placa",
+    "meaning": "πινακίδα· πλάκα",
+    "example": "En la puerta hay una placa con su nombre. – Στην πόρτα υπάρχει μια πινακίδα με το όνομά του."
+   }
+  ],
+  "tip": [
+   "Με μέταλλο, γυαλί και πλαστικό είναι το φύλλο, με βιβλίο ή τοίχο η εικόνα.",
+   "Στην κουζίνα láminas είναι και οι πολύ λεπτές φέτες: láminas de ajo."
+  ],
+  "important": [
+   "Η πινακίδα με επιγραφή σε ένα σπίτι είναι la placa, όχι la lámina.",
+   "Μην ξεχνάς τον τόνο: lámina, láminas."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "lámina"
+     ],
+     "purple": [
+      "φύλλο",
+      "εικόνα"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "una lámina de metal"
+     ],
+     "purple": [
+      "φύλλο"
+     ]
+    },
+    {
+     "blue": [
+      "las láminas"
+     ],
+     "purple": [
+      "εικόνες"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "lámina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "φύλλο"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "láminas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εικόνες"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lámina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "φύλλο"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lámina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εικόνα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lámina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εικόνα"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la hoja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "φύλλο"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el dibujo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ζωγραφιά· σχέδιο"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la placa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "πινακίδα· πλάκα"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "φύλλο",
+      "εικόνα"
+     ]
+    },
+    {
+     "blue": [
+      "láminas",
+      "láminas de ajo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la placa",
+      "la lámina"
+     ]
+    },
+    {
+     "blue": [
+      "lámina",
+      "láminas"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:934",
+  "level": "B1",
+  "es": "investigar",
+  "type": "POLY",
+  "translation": "Ερευνώ (στην επιστήμη) • Διερευνώ (στην αστυνομία)",
+  "forms": [
+   "investigar",
+   "investiga",
+   "investigan",
+   "investigué"
+  ],
+  "explanation": [
+   "Βασική ιδέα: investigar σημαίνει ερευνώ στην επιστήμη και διερευνώ στην αστυνομία.",
+   "Ο επιστήμονας investiga una enfermedad — ερευνά μια αρρώστια. Η αστυνομία investiga un robo — διερευνά μια κλοπή.",
+   "Στη γραφή πριν από το e εμφανίζεται ένα u: investigo, αλλά investigué."
+  ],
+  "examples": [
+   {
+    "es": "Mi vecina investiga las plantas del desierto.",
+    "lv": "Η γειτόνισσά μου ερευνά τα φυτά της ερήμου."
+   },
+   {
+    "es": "La policía investiga el robo.",
+    "lv": "Η αστυνομία διερευνά την κλοπή."
+   },
+   {
+    "es": "Investigan un nuevo medicamento.",
+    "lv": "Ερευνούν ένα νέο φάρμακο."
+   },
+   {
+    "es": "Dos agentes investigan el accidente.",
+    "lv": "Δύο αστυνομικοί διερευνούν το ατύχημα."
+   },
+   {
+    "es": "Ayer investigué un poco en internet.",
+    "lv": "Χθες ερεύνησα λίγο στο ίντερνετ."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "estudiar",
+    "meaning": "σπουδάζω· διαβάζω",
+    "example": "Estudio química. – Σπουδάζω χημεία."
+   },
+   {
+    "word": "buscar",
+    "meaning": "ψάχνω",
+    "example": "Busco mis gafas. – Ψάχνω τα γυαλιά μου."
+   },
+   {
+    "word": "examinar",
+    "meaning": "εξετάζω",
+    "example": "El médico examina al paciente. – Ο γιατρός εξετάζει τον ασθενή."
+   }
+  ],
+  "tip": [
+   "Κοίτα ποιος το κάνει: ένας επιστήμονας ερευνά, ένας αστυνομικός ή ένας ντετέκτιβ διερευνά.",
+   "Και το ουσιαστικό la investigación έχει τις δύο σημασίες: «επιστημονική έρευνα» και «αστυνομική έρευνα»."
+  ],
+  "important": [
+   "«Διαβάζω για τις εξετάσεις» λέγεται estudiar, όχι investigar.",
+   "Στο παρελθόν γράφουμε investigué, όχι «investigé»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "investigar"
+     ],
+     "purple": [
+      "ερευνώ",
+      "διερευνώ"
+     ]
+    },
+    {
+     "blue": [
+      "investiga una enfermedad",
+      "investiga un robo"
+     ],
+     "purple": [
+      "ερευνά",
+      "διερευνά"
+     ]
+    },
+    {
+     "blue": [
+      "e",
+      "u",
+      "investigo",
+      "investigué"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "investiga"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ερευνά"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "investiga"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "διερευνά"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Investigan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Ερευνούν"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "investigan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "διερευνούν"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "investigué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ερεύνησα"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "estudiar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "σπουδάζω· διαβάζω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "buscar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ψάχνω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "examinar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "εξετάζω"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "ερευνά",
+      "διερευνά"
+     ]
+    },
+    {
+     "blue": [
+      "la investigación"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "estudiar",
+      "investigar"
+     ]
+    },
+    {
+     "blue": [
+      "investigué"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:961",
+  "level": "B1",
+  "es": "el/la guía",
+  "type": "POLY",
+  "translation": "Ξεναγός, συνοδός • Οδηγός (βιβλίο)",
+  "forms": [
+   "guía",
+   "guías"
+  ],
+  "explanation": [
+   "Βασική ιδέα: el guía ή la guía είναι ένας άνθρωπος, ο ή η ξεναγός, αλλά la guía είναι και ένα βιβλίο, ο ταξιδιωτικός οδηγός.",
+   "Για άνθρωπο το άρθρο δείχνει το φύλο: el guía είναι άντρας, la guía γυναίκα.",
+   "Το βιβλίο είναι πάντα la guía: una guía de Sevilla — ένας οδηγός της Σεβίλλης."
+  ],
+  "examples": [
+   {
+    "es": "El guía nos espera en la entrada.",
+    "lv": "Ο ξεναγός μάς περιμένει στην είσοδο."
+   },
+   {
+    "es": "He comprado una guía de Lisboa.",
+    "lv": "Αγόρασα έναν οδηγό της Λισαβόνας."
+   },
+   {
+    "es": "La guía del museo habla muy claro.",
+    "lv": "Η ξεναγός του μουσείου μιλάει πολύ καθαρά."
+   },
+   {
+    "es": "La guía tiene fotos y mapas.",
+    "lv": "Ο οδηγός έχει φωτογραφίες και χάρτες."
+   },
+   {
+    "es": "Los guías conocen bien la montaña.",
+    "lv": "Οι συνοδοί ξέρουν καλά το βουνό."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el conductor",
+    "meaning": "οδηγός (οχήματος)",
+    "example": "El conductor cierra la puerta. – Ο οδηγός κλείνει την πόρτα."
+   },
+   {
+    "word": "el plano",
+    "meaning": "χάρτης, σχεδιάγραμμα (πόλης)",
+    "example": "Mira el plano del metro. – Κοίτα τον χάρτη του μετρό."
+   },
+   {
+    "word": "el turista",
+    "meaning": "τουρίστας",
+    "example": "Los turistas hacen fotos. – Οι τουρίστες βγάζουν φωτογραφίες."
+   }
+  ],
+  "tip": [
+   "Αν guía μιλάει, περιμένει ή δείχνει κάτι, είναι ο ξεναγός. Αν το αγοράζουμε ή το διαβάζουμε, είναι ο οδηγός.",
+   "El guía είναι πάντα άνθρωπος. La guía μπορεί να είναι μια ξεναγός ή ένας οδηγός, το δείχνει η πρόταση."
+  ],
+  "important": [
+   "Για τον ταξιδιωτικό οδηγό μη λες «el guía»: στα ισπανικά το βιβλίο είναι θηλυκού γένους.",
+   "Μην ξεχνάς τον τόνο: guía. Η λέξη guia χωρίς τόνο είναι λάθος."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el guía",
+      "la guía"
+     ],
+     "purple": [
+      "ξεναγός",
+      "οδηγός"
+     ]
+    },
+    {
+     "blue": [
+      "el guía",
+      "la guía"
+     ]
+    },
+    {
+     "blue": [
+      "la guía",
+      "una guía de Sevilla"
+     ],
+     "purple": [
+      "οδηγός"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "guía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ξεναγός"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "guía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "οδηγό"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "guía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ξεναγός"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "guía"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "οδηγός"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "guías"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "συνοδοί"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el conductor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "οδηγός"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el plano"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "χάρτης",
+       "σχεδιάγραμμα"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el turista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "τουρίστας"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "guía"
+     ],
+     "purple": [
+      "ξεναγός",
+      "οδηγός"
+     ]
+    },
+    {
+     "blue": [
+      "El guía",
+      "La guía"
+     ],
+     "purple": [
+      "ξεναγός",
+      "οδηγός"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "purple": [
+      "οδηγό"
+     ]
+    },
+    {
+     "blue": [
+      "guía",
+      "guia"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:973",
+  "level": "B1",
+  "es": "el don",
+  "type": "POLY",
+  "translation": "Χάρισμα • Κύριος (προσφώνηση)",
+  "forms": [
+   "don",
+   "dones"
+  ],
+  "explanation": [
+   "Βασική ιδέα: el don είναι το χάρισμα, ένα δώρο της φύσης, ενώ don χωρίς άρθρο είναι η ευγενική προσφώνηση κύριος.",
+   "Το don μπαίνει πριν από το μικρό όνομα ενός άντρα: don Carlos. Για γυναίκα λέμε doña: doña Ana.",
+   "Το είδος του χαρίσματος μπαίνει μετά την πρόθεση de ή para: el don de la palabra — το χάρισμα του λόγου."
+  ],
+  "examples": [
+   {
+    "es": "Tiene un don para la cocina.",
+    "lv": "Έχει χάρισμα στη μαγειρική."
+   },
+   {
+    "es": "Buenos días, don Antonio.",
+    "lv": "Καλημέρα, κύριε Αντόνιο!"
+   },
+   {
+    "es": "Cantar así es un don.",
+    "lv": "Το να τραγουδάς έτσι είναι χάρισμα."
+   },
+   {
+    "es": "Don Luis vive en el segundo piso.",
+    "lv": "Ο κύριος Λουίς μένει στον δεύτερο όροφο."
+   },
+   {
+    "es": "Cada persona tiene sus dones.",
+    "lv": "Κάθε άνθρωπος έχει τα χαρίσματά του."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el señor",
+    "meaning": "κύριος",
+    "example": "El señor García no está. – Ο κύριος Γκαρθία δεν είναι εδώ."
+   },
+   {
+    "word": "el talento",
+    "meaning": "ταλέντο",
+    "example": "El talento no es suficiente. – Το ταλέντο δεν αρκεί."
+   },
+   {
+    "word": "el regalo",
+    "meaning": "δώρο (πράγμα)",
+    "example": "Abre tu regalo. – Άνοιξε το δώρο σου."
+   }
+  ],
+  "tip": [
+   "Αν μετά το don ακολουθεί αμέσως ένα όνομα, σημαίνει κύριος. Αν μπροστά υπάρχει το un ή το el, είναι το χάρισμα.",
+   "Tener don de gentes σημαίνει ότι κάποιος τα πάει καλά με τους ανθρώπους."
+  ],
+  "important": [
+   "Το don μπαίνει πριν από το μικρό όνομα, το señor πριν από το επώνυμο: don Antonio, señor García.",
+   "Το δώρο γενεθλίων είναι el regalo, όχι el don."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el don",
+      "don"
+     ],
+     "purple": [
+      "χάρισμα",
+      "κύριος"
+     ]
+    },
+    {
+     "blue": [
+      "don",
+      "don Carlos",
+      "doña",
+      "doña Ana"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "para",
+      "el don de la palabra"
+     ],
+     "purple": [
+      "χαρίσματος",
+      "χάρισμα"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "don"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "χάρισμα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "don"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κύριε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "don"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "χάρισμα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Don"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κύριος"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "χαρίσματά"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el señor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κύριος"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el talento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ταλέντο"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el regalo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "δώρο"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "don",
+      "un",
+      "el"
+     ],
+     "purple": [
+      "κύριος",
+      "χάρισμα"
+     ]
+    },
+    {
+     "blue": [
+      "Tener don de gentes"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "don",
+      "señor",
+      "don Antonio",
+      "señor García"
+     ]
+    },
+    {
+     "blue": [
+      "el regalo",
+      "el don"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:995",
+  "level": "B1",
+  "es": "culto",
+  "type": "POLY",
+  "translation": "Μορφωμένος • Λατρεία",
+  "forms": [
+   "culto",
+   "culta",
+   "cultas"
+  ],
+  "explanation": [
+   "Βασική ιδέα: ως επίθετο culto σημαίνει μορφωμένος, ενώ ως ουσιαστικό el culto είναι η λατρεία ενός θεού ή ενός ανθρώπου.",
+   "Το επίθετο αλλάζει μορφή: un hombre culto, una mujer culta, personas cultas.",
+   "Το ουσιαστικό έχει άρθρο και συχνά ακολουθεί το a ή το de: el culto al sol — η λατρεία του ήλιου."
+  ],
+  "examples": [
+   {
+    "es": "Mi suegro es un hombre muy culto.",
+    "lv": "Ο πεθερός μου είναι πολύ μορφωμένος άνθρωπος."
+   },
+   {
+    "es": "El culto al sol es muy antiguo.",
+    "lv": "Η λατρεία του ήλιου είναι πολύ παλιά."
+   },
+   {
+    "es": "Es una mujer culta y amable.",
+    "lv": "Είναι μια μορφωμένη και ευγενική γυναίκα."
+   },
+   {
+    "es": "En ese país existe el culto al líder.",
+    "lv": "Σε εκείνη τη χώρα υπάρχει λατρεία για τον ηγέτη."
+   },
+   {
+    "es": "Las personas cultas leen mucho.",
+    "lv": "Οι μορφωμένοι άνθρωποι διαβάζουν πολύ."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "educado",
+    "meaning": "ευγενικός· καλοαναθρεμμένος",
+    "example": "Es un niño muy educado. – Είναι πολύ ευγενικό παιδί."
+   },
+   {
+    "word": "la cultura",
+    "meaning": "πολιτισμός· κουλτούρα",
+    "example": "Me interesa la cultura griega. – Με ενδιαφέρει ο ελληνικός πολιτισμός."
+   },
+   {
+    "word": "listo",
+    "meaning": "έξυπνος· έτοιμος",
+    "example": "Tu perro es muy listo. – Ο σκύλος σου είναι πολύ έξυπνος."
+   }
+  ],
+  "tip": [
+   "Μετά από λέξη που δηλώνει άνθρωπο σημαίνει μορφωμένος, με το άρθρο el μπροστά και το a μετά είναι η λατρεία.",
+   "Στην εκκλησία el culto είναι και η θρησκευτική λειτουργία."
+  ],
+  "important": [
+   "Educado σημαίνει συνήθως «ευγενικός». Ο άνθρωπος με πολλές γνώσεις είναι culto.",
+   "«Είμαι μορφωμένος» λέγεται με το ρήμα ser: es culto, όχι «está culto»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "culto",
+      "el culto"
+     ],
+     "purple": [
+      "μορφωμένος",
+      "λατρεία"
+     ]
+    },
+    {
+     "blue": [
+      "un hombre culto",
+      "una mujer culta",
+      "personas cultas"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "de",
+      "el culto al sol"
+     ],
+     "purple": [
+      "λατρεία"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "culto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "μορφωμένος"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "culto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "λατρεία"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "culta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "μορφωμένη"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "culto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "λατρεία"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cultas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "μορφωμένοι"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "educado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ευγενικός· καλοαναθρεμμένος"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la cultura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "πολιτισμός· κουλτούρα"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "listo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "έξυπνος· έτοιμος"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el",
+      "a"
+     ],
+     "purple": [
+      "μορφωμένος",
+      "λατρεία"
+     ]
+    },
+    {
+     "blue": [
+      "el culto"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Educado",
+      "culto"
+     ]
+    },
+    {
+     "blue": [
+      "ser",
+      "es culto"
+     ],
+     "purple": [
+      "μορφωμένος"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1001",
+  "level": "B1",
+  "es": "la tasa",
+  "type": "POLY",
+  "translation": "Τέλος (χρέωση) • Ποσοστό, επιτόκιο",
+  "forms": [
+   "tasa",
+   "tasas"
+  ],
+  "explanation": [
+   "Βασική ιδέα: tasa είναι το τέλος που πληρώνουμε για μια υπηρεσία, αλλά και ένα ποσοστό ή το επιτόκιο.",
+   "Το τέλος το πληρώνουμε σε μια δημόσια υπηρεσία: pagar las tasas. Συχνά είναι στον πληθυντικό.",
+   "Το είδος του ποσοστού μπαίνει μετά την πρόθεση de: la tasa de paro — το ποσοστό ανεργίας, la tasa de interés — το επιτόκιο."
+  ],
+  "examples": [
+   {
+    "es": "Hay que pagar una tasa por el pasaporte.",
+    "lv": "Πρέπει να πληρώσουμε ένα τέλος για το διαβατήριο."
+   },
+   {
+    "es": "La tasa de paro ha bajado.",
+    "lv": "Το ποσοστό ανεργίας έπεσε."
+   },
+   {
+    "es": "Las tasas de la universidad son altas.",
+    "lv": "Τα τέλη του πανεπιστημίου είναι υψηλά."
+   },
+   {
+    "es": "El banco ha subido la tasa de interés.",
+    "lv": "Η τράπεζα ανέβασε το επιτόκιο."
+   },
+   {
+    "es": "La tasa de natalidad es muy baja.",
+    "lv": "Το ποσοστό γεννήσεων είναι πολύ χαμηλό."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la taza",
+    "meaning": "κούπα· φλιτζάνι",
+    "example": "La taza de café está vacía. – Το φλιτζάνι του καφέ είναι άδειο."
+   },
+   {
+    "word": "el impuesto",
+    "meaning": "φόρος",
+    "example": "Este impuesto es nuevo. – Αυτός ο φόρος είναι καινούριος."
+   },
+   {
+    "word": "el precio",
+    "meaning": "τιμή",
+    "example": "El precio incluye el desayuno. – Η τιμή περιλαμβάνει το πρωινό."
+   }
+  ],
+  "tip": [
+   "Με το ρήμα pagar είναι το τέλος, με τα ρήματα subir, bajar και με αριθμό στα εκατό το ποσοστό ή το επιτόκιο.",
+   "Η tasa είναι ένα μέρος του συνόλου, γι' αυτό συχνά εκφράζεται στα εκατό: una tasa del diez por ciento."
+  ],
+  "important": [
+   "Μην μπερδεύεις τη λέξη la tasa με τη λέξη la taza: με s είναι το τέλος, με z το φλιτζάνι.",
+   "Ο φόρος είναι el impuesto. La tasa είναι χρέωση για μια συγκεκριμένη υπηρεσία."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tasa"
+     ],
+     "purple": [
+      "τέλος",
+      "ποσοστό",
+      "επιτόκιο"
+     ]
+    },
+    {
+     "blue": [
+      "pagar las tasas"
+     ],
+     "purple": [
+      "τέλος"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "la tasa de paro",
+      "la tasa de interés"
+     ],
+     "purple": [
+      "ποσοστού",
+      "ποσοστό",
+      "επιτόκιο"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tasa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "τέλος"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tasa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ποσοστό"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tasas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "τέλη"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tasa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "επιτόκιο"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tasa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ποσοστό"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la taza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κούπα· φλιτζάνι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el impuesto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "φόρος"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el precio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "τιμή"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pagar",
+      "subir",
+      "bajar"
+     ],
+     "purple": [
+      "τέλος",
+      "ποσοστό",
+      "επιτόκιο"
+     ]
+    },
+    {
+     "blue": [
+      "tasa",
+      "una tasa del diez por ciento"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la tasa",
+      "la taza",
+      "s",
+      "z"
+     ],
+     "purple": [
+      "τέλος"
+     ]
+    },
+    {
+     "blue": [
+      "el impuesto",
+      "La tasa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1008",
+  "level": "B1",
+  "es": "impreso",
+  "type": "POLY",
+  "translation": "Τυπωμένος • Έντυπο",
+  "forms": [
+   "impreso",
+   "impresa",
+   "impresos",
+   "impresas"
+  ],
+  "explanation": [
+   "Βασική ιδέα: impreso σημαίνει τυπωμένος, ενώ με άρθρο el impreso είναι το έντυπο που συμπληρώνουμε.",
+   "Impreso είναι η μετοχή του ρήματος imprimir (τυπώνω): un libro impreso, una foto impresa.",
+   "Το έντυπο το συμπληρώνουμε: rellenar un impreso."
+  ],
+  "examples": [
+   {
+    "es": "Tengo el billete impreso.",
+    "lv": "Έχω το εισιτήριο τυπωμένο."
+   },
+   {
+    "es": "Rellene este impreso, por favor.",
+    "lv": "Συμπληρώστε αυτό το έντυπο, παρακαλώ."
+   },
+   {
+    "es": "Prefiero los periódicos impresos.",
+    "lv": "Προτιμώ τις τυπωμένες εφημερίδες."
+   },
+   {
+    "es": "Los impresos están en la ventanilla tres.",
+    "lv": "Τα έντυπα είναι στη θυρίδα τρία."
+   },
+   {
+    "es": "La dirección está impresa en la caja.",
+    "lv": "Η διεύθυνση είναι τυπωμένη στο κουτί."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el formulario",
+    "meaning": "έντυπο· φόρμα",
+    "example": "El formulario tiene dos páginas. – Η φόρμα έχει δύο σελίδες."
+   },
+   {
+    "word": "escrito",
+    "meaning": "γραμμένος",
+    "example": "Está escrito a mano. – Είναι γραμμένο με το χέρι."
+   },
+   {
+    "word": "la impresora",
+    "meaning": "εκτυπωτής",
+    "example": "La impresora no tiene papel. – Ο εκτυπωτής δεν έχει χαρτί."
+   }
+  ],
+  "tip": [
+   "Σε μια δημόσια υπηρεσία, με το ρήμα rellenar (συμπληρώνω), είναι το έντυπο.",
+   "Μετά από ουσιαστικό impreso είναι επίθετο και αλλάζει ανάλογα με το γένος: hojas impresas."
+  ],
+  "important": [
+   "Σωστό είναι και το he imprimido, αλλά ως επίθετο χρησιμοποιούμε συνήθως το impreso: un libro impreso.",
+   "Μην μπερδεύεις το impreso με το impresión: la impresión είναι η εντύπωση ή η εκτύπωση."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "impreso",
+      "el impreso"
+     ],
+     "purple": [
+      "τυπωμένος",
+      "έντυπο"
+     ]
+    },
+    {
+     "blue": [
+      "Impreso",
+      "imprimir",
+      "un libro impreso",
+      "una foto impresa"
+     ]
+    },
+    {
+     "blue": [
+      "rellenar un impreso"
+     ],
+     "purple": [
+      "έντυπο"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "impreso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "τυπωμένο"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "impreso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "έντυπο"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "impresos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "τυπωμένες"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "impresos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "έντυπα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "impresa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "τυπωμένη"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el formulario"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "έντυπο· φόρμα"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "escrito"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "γραμμένος"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la impresora"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "εκτυπωτής"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "rellenar"
+     ],
+     "purple": [
+      "έντυπο"
+     ]
+    },
+    {
+     "blue": [
+      "impreso",
+      "hojas impresas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "he imprimido",
+      "impreso",
+      "un libro impreso"
+     ]
+    },
+    {
+     "blue": [
+      "impreso",
+      "impresión",
+      "la impresión"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1032",
+  "level": "B1",
+  "es": "el oído",
+  "type": "POLY",
+  "translation": "Αυτί (το εσωτερικό) • Ακοή",
+  "forms": [
+   "oído",
+   "oídos"
+  ],
+  "explanation": [
+   "Βασική ιδέα: oído είναι το εσωτερικό του αυτιού, αυτό που ακούει και πονάει, αλλά και η ακοή.",
+   "Αν πονάει το αυτί, λέμε me duele el oído. Η καλή ακοή είναι buen oído.",
+   "Al oído σημαίνει «στο αυτί»: hablar al oído — ψιθυρίζω στο αυτί."
+  ],
+  "examples": [
+   {
+    "es": "Al niño le duele el oído.",
+    "lv": "Το παιδί το πονάει το αυτί του."
+   },
+   {
+    "es": "Mi abuelo ha perdido el oído.",
+    "lv": "Ο παππούς μου έχασε την ακοή του."
+   },
+   {
+    "es": "Me lo dijo al oído.",
+    "lv": "Μου το είπε στο αυτί."
+   },
+   {
+    "es": "Los perros tienen muy buen oído.",
+    "lv": "Οι σκύλοι έχουν πολύ καλή ακοή."
+   },
+   {
+    "es": "Tengo agua en los oídos.",
+    "lv": "Έχω νερό στα αυτιά μου."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la oreja",
+    "meaning": "αυτί (το εξωτερικό)",
+    "example": "El conejo tiene las orejas largas. – Το κουνέλι έχει μακριά αυτιά."
+   },
+   {
+    "word": "oír",
+    "meaning": "ακούω",
+    "example": "No oigo nada. – Δεν ακούω τίποτα."
+   },
+   {
+    "word": "la vista",
+    "meaning": "όραση· θέα",
+    "example": "Tengo mala vista. – Δεν έχω καλή όραση."
+   }
+  ],
+  "tip": [
+   "Αν το oído πονάει ή έχει κάτι μέσα, είναι το αυτί. Αν είναι καλό, κακό ή χαμένο, είναι η ακοή.",
+   "Στη μουσική tocar de oído σημαίνει παίζω με το αυτί, χωρίς νότες."
+  ],
+  "important": [
+   "Το αυτί που φαίνεται και όπου κρέμεται το σκουλαρίκι είναι la oreja. El oído είναι μέσα.",
+   "Oído είναι και η μετοχή του ρήματος oír: he oído — έχω ακούσει."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "oído"
+     ],
+     "purple": [
+      "αυτιού",
+      "ακοή"
+     ]
+    },
+    {
+     "blue": [
+      "me duele el oído",
+      "buen oído"
+     ],
+     "purple": [
+      "αυτί",
+      "ακοή"
+     ]
+    },
+    {
+     "blue": [
+      "Al oído",
+      "hablar al oído"
+     ],
+     "purple": [
+      "αυτί"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "oído"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "αυτί"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "oído"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ακοή"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "oído"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "αυτί"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "oído"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ακοή"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "oídos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "αυτιά"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la oreja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "αυτί"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "oír"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ακούω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la vista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "όραση· θέα"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "oído"
+     ],
+     "purple": [
+      "αυτί",
+      "ακοή"
+     ]
+    },
+    {
+     "blue": [
+      "tocar de oído"
+     ],
+     "purple": [
+      "αυτί"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la oreja",
+      "El oído"
+     ]
+    },
+    {
+     "blue": [
+      "Oído",
+      "oír",
+      "he oído"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1047",
+  "level": "B1",
+  "es": "la articulación",
+  "type": "POLY",
+  "translation": "Άρθρωση (του σώματος) • Άρθρωση (στην ομιλία)",
+  "forms": [
+   "articulación",
+   "articulaciones"
+  ],
+  "explanation": [
+   "Βασική ιδέα: articulación είναι η άρθρωση στο σώμα, για παράδειγμα το γόνατο, αλλά και η άρθρωση των ήχων όταν μιλάμε.",
+   "Για τις αρθρώσεις του σώματος μιλάμε συχνά στον πληθυντικό: dolor de articulaciones — πόνος στις αρθρώσεις.",
+   "Στον πληθυντικό ο τόνος χάνεται: la articulación, las articulaciones."
+  ],
+  "examples": [
+   {
+    "es": "La rodilla es una articulación grande.",
+    "lv": "Το γόνατο είναι μια μεγάλη άρθρωση."
+   },
+   {
+    "es": "El actor trabaja su articulación.",
+    "lv": "Ο ηθοποιός δουλεύει την άρθρωσή του."
+   },
+   {
+    "es": "Cuando llueve, me duelen las articulaciones.",
+    "lv": "Όταν βρέχει, με πονάνε οι αρθρώσεις."
+   },
+   {
+    "es": "Nadar es bueno para las articulaciones.",
+    "lv": "Το κολύμπι κάνει καλό στις αρθρώσεις."
+   },
+   {
+    "es": "La articulación de la erre es difícil.",
+    "lv": "Η άρθρωση του «ρ» είναι δύσκολη."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el hueso",
+    "meaning": "κόκαλο",
+    "example": "Se ha roto un hueso. – Έσπασε ένα κόκαλο."
+   },
+   {
+    "word": "la pronunciación",
+    "meaning": "προφορά",
+    "example": "Tu pronunciación es muy buena. – Η προφορά σου είναι πολύ καλή."
+   },
+   {
+    "word": "el músculo",
+    "meaning": "μυς",
+    "example": "Este músculo está cansado. – Αυτός ο μυς είναι κουρασμένος."
+   }
+  ],
+  "tip": [
+   "Με γιατρό, αθλητισμό και πόνους είναι η άρθρωση του σώματος, με ομιλία, ήχους και θέατρο η άρθρωση των ήχων.",
+   "Η ιδέα είναι μία: articular σημαίνει συνδέω. Η μία άρθρωση συνδέει κόκαλα, η άλλη ήχους."
+  ],
+  "important": [
+   "Για το πώς μιλάει κάποιος μια ξένη γλώσσα λέμε στην καθημερινή γλώσσα la pronunciación, όχι la articulación.",
+   "Το άρθρο της εφημερίδας είναι el artículo, όχι la articulación."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "articulación"
+     ],
+     "purple": [
+      "άρθρωση"
+     ]
+    },
+    {
+     "blue": [
+      "dolor de articulaciones"
+     ],
+     "purple": [
+      "αρθρώσεις"
+     ]
+    },
+    {
+     "blue": [
+      "la articulación",
+      "las articulaciones"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "articulación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "άρθρωση"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "articulación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "άρθρωσή"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "articulaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "αρθρώσεις"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "articulaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "αρθρώσεις"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "articulación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "άρθρωση"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el hueso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κόκαλο"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pronunciación"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "προφορά"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el músculo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "μυς"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "άρθρωση"
+     ]
+    },
+    {
+     "blue": [
+      "articular"
+     ],
+     "purple": [
+      "άρθρωση"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la pronunciación",
+      "la articulación"
+     ]
+    },
+    {
+     "blue": [
+      "el artículo",
+      "la articulación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1050",
+  "level": "B1",
+  "es": "el cuadro",
+  "type": "POLY",
+  "translation": "Πίνακας (ζωγραφικής) • Καρό • Πίνακας (με στοιχεία) • Σκελετός (ποδηλάτου)",
+  "forms": [
+   "cuadro",
+   "cuadros"
+  ],
+  "explanation": [
+   "Βασική ιδέα: cuadro είναι ο πίνακας ζωγραφικής στον τοίχο, αλλά και το καρό σε ένα ύφασμα και ο πίνακας με στοιχεία σε ένα βιβλίο.",
+   "Για ρούχο με καρό λέμε de cuadros ή a cuadros: una falda de cuadros — μια καρό φούστα.",
+   "Και ο σκελετός του ποδηλάτου είναι el cuadro: el cuadro de la bicicleta."
+  ],
+  "examples": [
+   {
+    "es": "Este cuadro es de Goya.",
+    "lv": "Αυτός ο πίνακας είναι του Γκόγια."
+   },
+   {
+    "es": "Lleva una camisa de cuadros grandes.",
+    "lv": "Φοράει ένα πουκάμισο με μεγάλα καρό."
+   },
+   {
+    "es": "Mira el cuadro de la página diez.",
+    "lv": "Κοίτα τον πίνακα στη σελίδα δέκα."
+   },
+   {
+    "es": "El cuadro de mi bici es de aluminio.",
+    "lv": "Ο σκελετός του ποδηλάτου μου είναι από αλουμίνιο."
+   },
+   {
+    "es": "En el pasillo hay tres cuadros.",
+    "lv": "Στον διάδρομο υπάρχουν τρεις πίνακες."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el marco",
+    "meaning": "κορνίζα· πλαίσιο",
+    "example": "El marco es de madera. – Η κορνίζα είναι ξύλινη."
+   },
+   {
+    "word": "la pintura",
+    "meaning": "ζωγραφική· μπογιά· πίνακας",
+    "example": "La pintura todavía está fresca. – Η μπογιά είναι ακόμη φρέσκια."
+   },
+   {
+    "word": "el cuadrado",
+    "meaning": "τετράγωνο",
+    "example": "Dibuja un cuadrado. – Ζωγράφισε ένα τετράγωνο."
+   }
+  ],
+  "tip": [
+   "Σε τοίχο ή μουσείο είναι ο πίνακας ζωγραφικής, σε ρούχα το καρό, σε βιβλίο ο πίνακας με στοιχεία, σε ποδήλατο ο σκελετός.",
+   "Οι περισσότερες σημασίες έχουν κοινό το τετράγωνο σχήμα: έτσι τις θυμάσαι."
+  ],
+  "important": [
+   "Η κορνίζα του πίνακα είναι el marco. El cuadro είναι ο ίδιος ο πίνακας.",
+   "Στη γεωμετρία το τετράγωνο είναι el cuadrado, όχι el cuadro."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cuadro"
+     ],
+     "purple": [
+      "πίνακας",
+      "καρό"
+     ]
+    },
+    {
+     "blue": [
+      "de cuadros",
+      "a cuadros",
+      "una falda de cuadros"
+     ],
+     "purple": [
+      "καρό"
+     ]
+    },
+    {
+     "blue": [
+      "el cuadro",
+      "el cuadro de la bicicleta"
+     ],
+     "purple": [
+      "σκελετός"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cuadro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "πίνακας"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuadros"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "καρό"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuadro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "πίνακα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuadro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "σκελετός"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuadros"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "πίνακες"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el marco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κορνίζα· πλαίσιο"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la pintura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ζωγραφική· μπογιά· πίνακας"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cuadrado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "τετράγωνο"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "πίνακας",
+      "καρό",
+      "σκελετός"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "el marco",
+      "El cuadro"
+     ],
+     "purple": [
+      "πίνακα",
+      "πίνακας"
+     ]
+    },
+    {
+     "blue": [
+      "el cuadrado",
+      "el cuadro"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1058",
+  "level": "B1",
+  "es": "la generación",
+  "type": "POLY",
+  "translation": "Γενιά • Παραγωγή, δημιουργία",
+  "forms": [
+   "generación",
+   "generaciones"
+  ],
+  "explanation": [
+   "Βασική ιδέα: generación είναι η γενιά, άνθρωποι με περίπου την ίδια ηλικία, αλλά και η παραγωγή ή η δημιουργία κάποιου πράγματος.",
+   "Για ανθρώπους λέμε mi generación — η γενιά μου, la nueva generación — η νέα γενιά.",
+   "Με το de και ένα πράγμα είναι η παραγωγή: la generación de energía — η παραγωγή ενέργειας."
+  ],
+  "examples": [
+   {
+    "es": "Mi generación creció sin internet.",
+    "lv": "Η γενιά μου μεγάλωσε χωρίς ίντερνετ."
+   },
+   {
+    "es": "La generación de electricidad es cara.",
+    "lv": "Η παραγωγή ηλεκτρικού ρεύματος είναι ακριβή."
+   },
+   {
+    "es": "En esta casa viven tres generaciones.",
+    "lv": "Σε αυτό το σπίτι ζουν τρεις γενιές."
+   },
+   {
+    "es": "El plan busca la generación de empleo.",
+    "lv": "Το σχέδιο έχει στόχο τη δημιουργία θέσεων εργασίας."
+   },
+   {
+    "es": "Es un móvil de última generación.",
+    "lv": "Είναι ένα κινητό τελευταίας γενιάς."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la edad",
+    "meaning": "ηλικία",
+    "example": "Tenemos la misma edad. – Έχουμε την ίδια ηλικία."
+   },
+   {
+    "word": "la producción",
+    "meaning": "παραγωγή",
+    "example": "La producción de vino ha subido. – Η παραγωγή κρασιού αυξήθηκε."
+   },
+   {
+    "word": "los padres",
+    "meaning": "γονείς",
+    "example": "Mis padres viven cerca. – Οι γονείς μου μένουν κοντά."
+   }
+  ],
+  "tip": [
+   "Αν μιλάμε για ανθρώπους ή συσκευές, είναι η γενιά, αν μιλάμε για ενέργεια ή θέσεις εργασίας, η παραγωγή ή η δημιουργία.",
+   "Το ρήμα είναι generar — παράγω, δημιουργώ: generar energía, generar empleo."
+  ],
+  "important": [
+   "Η παραγωγή προϊόντων σε ένα εργοστάσιο είναι la producción ή la fabricación, όχι la generación.",
+   "Στον πληθυντικό δεν υπάρχει τόνος: generaciones."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "generación"
+     ],
+     "purple": [
+      "γενιά",
+      "παραγωγή",
+      "δημιουργία"
+     ]
+    },
+    {
+     "blue": [
+      "mi generación",
+      "la nueva generación"
+     ],
+     "purple": [
+      "γενιά"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "la generación de energía"
+     ],
+     "purple": [
+      "παραγωγή"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "generación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "γενιά"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "generación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "παραγωγή"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "generaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "γενιές"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "generación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "δημιουργία"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "generación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "γενιάς"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la edad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ηλικία"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la producción"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "παραγωγή"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "los padres"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "γονείς"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "γενιά",
+      "παραγωγή",
+      "δημιουργία"
+     ]
+    },
+    {
+     "blue": [
+      "generar",
+      "generar energía",
+      "generar empleo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la producción",
+      "la fabricación",
+      "la generación"
+     ]
+    },
+    {
+     "blue": [
+      "generaciones"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1060",
+  "level": "B1",
+  "es": "el genio",
+  "type": "POLY",
+  "translation": "Ιδιοφυΐα • Χαρακτήρας (δύσκολος) • Τζίνι",
+  "forms": [
+   "genio"
+  ],
+  "explanation": [
+   "Βασική ιδέα: genio είναι η ιδιοφυΐα, αλλά με το ρήμα tener είναι ο χαρακτήρας, συχνά έντονος ή νευρικός.",
+   "Tener mal genio σημαίνει ότι κάποιος έχει δύσκολο χαρακτήρα και θυμώνει γρήγορα.",
+   "Στα παραμύθια el genio είναι το τζίνι που ζει μέσα στο λυχνάρι."
+  ],
+  "examples": [
+   {
+    "es": "Einstein fue un genio.",
+    "lv": "Ο Αϊνστάιν ήταν ιδιοφυΐα."
+   },
+   {
+    "es": "Mi jefa tiene mal genio.",
+    "lv": "Η προϊσταμένη μου έχει δύσκολο χαρακτήρα."
+   },
+   {
+    "es": "El genio sale de la lámpara.",
+    "lv": "Το τζίνι βγαίνει από το λυχνάρι."
+   },
+   {
+    "es": "Tu hermana es un genio de la música.",
+    "lv": "Η αδελφή σου είναι ιδιοφυΐα στη μουσική."
+   },
+   {
+    "es": "Su abuelo tenía mucho genio.",
+    "lv": "Ο παππούς της είχε έντονο χαρακτήρα."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el carácter",
+    "meaning": "χαρακτήρας",
+    "example": "Tiene un carácter alegre. – Έχει χαρούμενο χαρακτήρα."
+   },
+   {
+    "word": "el humor",
+    "meaning": "διάθεση· χιούμορ",
+    "example": "Hoy estoy de buen humor. – Σήμερα έχω καλή διάθεση."
+   },
+   {
+    "word": "el fantasma",
+    "meaning": "φάντασμα",
+    "example": "En el castillo vive un fantasma. – Στο κάστρο ζει ένα φάντασμα."
+   }
+  ],
+  "tip": [
+   "Μετά το ser un είναι ιδιοφυΐα, μετά το tener χαρακτήρας, δίπλα στη λέξη lámpara τζίνι.",
+   "Το Tiene mucho genio δεν είναι έπαινος για εξυπνάδα: το λένε για άνθρωπο με έντονο χαρακτήρα."
+  ],
+  "important": [
+   "Και για γυναίκα λέμε es un genio: στα ισπανικά η λέξη μένει στο αρσενικό.",
+   "Το φάντασμα ενός νεκρού είναι el fantasma, όχι el genio."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "genio",
+      "tener"
+     ],
+     "purple": [
+      "ιδιοφυΐα",
+      "χαρακτήρας"
+     ]
+    },
+    {
+     "blue": [
+      "Tener mal genio"
+     ],
+     "purple": [
+      "χαρακτήρα"
+     ]
+    },
+    {
+     "blue": [
+      "el genio"
+     ],
+     "purple": [
+      "τζίνι"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "genio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ιδιοφυΐα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "genio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "χαρακτήρα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "genio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "τζίνι"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "genio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ιδιοφυΐα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "genio"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "χαρακτήρα"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el carácter"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "χαρακτήρας"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el humor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "διάθεση· χιούμορ"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el fantasma"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "φάντασμα"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ser un",
+      "tener",
+      "lámpara"
+     ],
+     "purple": [
+      "ιδιοφυΐα",
+      "χαρακτήρας",
+      "τζίνι"
+     ]
+    },
+    {
+     "blue": [
+      "Tiene mucho genio"
+     ],
+     "purple": [
+      "χαρακτήρα"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "es un genio"
+     ]
+    },
+    {
+     "blue": [
+      "el fantasma",
+      "el genio"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1062",
+  "level": "B1",
+  "es": "el género",
+  "type": "POLY",
+  "translation": "Είδος (στην τέχνη) • Γένος (στη γραμματική) • Είδος (κάθε λογής) • Εμπόρευμα",
+  "forms": [
+   "género"
+  ],
+  "explanation": [
+   "Βασική ιδέα: género είναι το είδος ή η κατηγορία: στην τέχνη ένα καλλιτεχνικό είδος, στη γραμματική το γένος.",
+   "Στο μαγαζί el género είναι το εμπόρευμα που πουλάνε: género fresco — φρέσκο εμπόρευμα.",
+   "Γενικά todo género de σημαίνει «κάθε είδους»: todo género de problemas."
+  ],
+  "examples": [
+   {
+    "es": "¿Qué género de cine te gusta?",
+    "lv": "Ποιο είδος κινηματογράφου σου αρέσει;"
+   },
+   {
+    "es": "En español el sol es de género masculino.",
+    "lv": "Στα ισπανικά η λέξη «sol» είναι αρσενικού γένους."
+   },
+   {
+    "es": "El pescadero recibe el género por la mañana.",
+    "lv": "Ο ψαράς παραλαμβάνει το εμπόρευμα το πρωί."
+   },
+   {
+    "es": "Aquí venden todo género de plantas.",
+    "lv": "Εδώ πουλάνε κάθε είδους φυτά."
+   },
+   {
+    "es": "La novela negra es un género popular.",
+    "lv": "Το αστυνομικό μυθιστόρημα είναι ένα δημοφιλές είδος."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el tipo",
+    "meaning": "είδος· τύπος",
+    "example": "¿Qué tipo de pan quieres? – Τι είδους ψωμί θέλεις;"
+   },
+   {
+    "word": "el sexo",
+    "meaning": "φύλο",
+    "example": "¿Sabéis ya el sexo del bebé? – Ξέρετε ήδη το φύλο του μωρού;"
+   },
+   {
+    "word": "la mercancía",
+    "meaning": "εμπόρευμα",
+    "example": "El barco lleva mercancía. – Το πλοίο μεταφέρει εμπορεύματα."
+   }
+  ],
+  "tip": [
+   "Με ταινία, βιβλίο και μουσική είναι το είδος, στη γραμματική το γένος, στην αγορά ή στο μαγαζί το εμπόρευμα.",
+   "Αντί για todo género de μπορούμε να πούμε todo tipo de: και τα δύο σημαίνουν «κάθε είδους»."
+  ],
+  "important": [
+   "Μην μπερδεύεις τη λέξη el género με τη λέξη el genio: el genio είναι η ιδιοφυΐα ή ο χαρακτήρας.",
+   "Μην ξεχνάς τον τόνο: género. Η λέξη genero χωρίς τόνο είναι τύπος του ρήματος generar — παράγω."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "género"
+     ],
+     "purple": [
+      "είδος",
+      "γένος"
+     ]
+    },
+    {
+     "blue": [
+      "el género",
+      "género fresco"
+     ],
+     "purple": [
+      "εμπόρευμα"
+     ]
+    },
+    {
+     "blue": [
+      "todo género de",
+      "todo género de problemas"
+     ],
+     "purple": [
+      "είδους"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "género"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "είδος"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "género"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "γένους"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "género"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "εμπόρευμα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "género"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "είδους"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "género"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "είδος"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el tipo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "είδος· τύπος"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el sexo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "φύλο"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la mercancía"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "εμπόρευμα"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "είδος",
+      "γένος",
+      "εμπόρευμα"
+     ]
+    },
+    {
+     "blue": [
+      "todo género de",
+      "todo tipo de"
+     ],
+     "purple": [
+      "είδους"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el género",
+      "el genio"
+     ]
+    },
+    {
+     "blue": [
+      "género",
+      "genero",
+      "generar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1072",
+  "level": "B1",
+  "es": "la justicia",
+  "type": "POLY",
+  "translation": "Δικαιοσύνη (ως αξία) • Δικαιοσύνη (τα δικαστήρια)",
+  "forms": [
+   "justicia"
+  ],
+  "explanation": [
+   "Βασική ιδέα: justicia είναι η δικαιοσύνη ως αξία, αλλά και η Δικαιοσύνη ως θεσμός, τα δικαστήρια που αποφασίζουν σύμφωνα με τον νόμο.",
+   "Τη δικαιοσύνη τη ζητάμε: pedir justicia. «Καταφεύγω στη Δικαιοσύνη» λέγεται acudir a la justicia.",
+   "Η λέξη χρησιμοποιείται συνήθως στον ενικό: la justicia."
+  ],
+  "examples": [
+   {
+    "es": "La gente pide justicia.",
+    "lv": "Ο κόσμος ζητάει δικαιοσύνη."
+   },
+   {
+    "es": "El caso está en manos de la justicia.",
+    "lv": "Η υπόθεση είναι στα χέρια της Δικαιοσύνης."
+   },
+   {
+    "es": "Sin justicia no hay paz.",
+    "lv": "Χωρίς δικαιοσύνη δεν υπάρχει ειρήνη."
+   },
+   {
+    "es": "Decidieron acudir a la justicia.",
+    "lv": "Αποφάσισαν να καταφύγουν στη Δικαιοσύνη."
+   },
+   {
+    "es": "La justicia es lenta en este país.",
+    "lv": "Η Δικαιοσύνη είναι αργή σε αυτή τη χώρα."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "justo",
+    "meaning": "δίκαιος",
+    "example": "Es un precio justo. – Είναι μια δίκαιη τιμή."
+   },
+   {
+    "word": "el juez",
+    "meaning": "δικαστής",
+    "example": "El juez hace una pregunta. – Ο δικαστής κάνει μια ερώτηση."
+   },
+   {
+    "word": "el juicio",
+    "meaning": "δίκη",
+    "example": "El juicio empieza el lunes. – Η δίκη αρχίζει τη Δευτέρα."
+   }
+  ],
+  "tip": [
+   "Αν justicia είναι μια ιδέα ή μια αξία, είναι η δικαιοσύνη γενικά. Αν αποφασίζει, ερευνά ή αργεί, είναι τα δικαστήρια.",
+   "Το αντίθετο είναι la injusticia — η αδικία."
+  ],
+  "important": [
+   "Το κτίριο ή ένα συγκεκριμένο δικαστήριο είναι el tribunal ή el juzgado, όχι la justicia.",
+   "«Είναι δίκαιο» λέγεται es justo, όχι «es justicia»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "justicia"
+     ],
+     "purple": [
+      "δικαιοσύνη",
+      "Δικαιοσύνη"
+     ]
+    },
+    {
+     "blue": [
+      "pedir justicia",
+      "acudir a la justicia"
+     ],
+     "purple": [
+      "δικαιοσύνη",
+      "Δικαιοσύνη"
+     ]
+    },
+    {
+     "blue": [
+      "la justicia"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "justicia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "δικαιοσύνη"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "justicia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Δικαιοσύνης"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "justicia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "δικαιοσύνη"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "justicia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Δικαιοσύνη"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "justicia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Δικαιοσύνη"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "justo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "δίκαιος"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el juez"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "δικαστής"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el juicio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "δίκη"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "justicia"
+     ],
+     "purple": [
+      "δικαιοσύνη"
+     ]
+    },
+    {
+     "blue": [
+      "la injusticia"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el tribunal",
+      "el juzgado",
+      "la justicia"
+     ]
+    },
+    {
+     "blue": [
+      "es justo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1078",
+  "level": "B1",
+  "es": "el rumor",
+  "type": "POLY",
+  "translation": "Φήμη • Ψίθυρος (της θάλασσας, των δέντρων)",
+  "forms": [
+   "rumor",
+   "rumores"
+  ],
+  "explanation": [
+   "Βασική ιδέα: rumor είναι η φήμη που περνάει από στόμα σε στόμα, αλλά και ένας σιγανός, συνεχής ήχος, ο ψίθυρος της φύσης.",
+   "Για μια φήμη λέμε corre el rumor de que — κυκλοφορεί η φήμη ότι.",
+   "Η πηγή του ήχου μπαίνει μετά την πρόθεση de: el rumor del mar — ο ψίθυρος της θάλασσας."
+  ],
+  "examples": [
+   {
+    "es": "Es solo un rumor, no te lo creas.",
+    "lv": "Είναι μόνο μια φήμη, μην την πιστεύεις."
+   },
+   {
+    "es": "Desde la cama oigo el rumor del mar.",
+    "lv": "Από το κρεβάτι ακούω τον ψίθυρο της θάλασσας."
+   },
+   {
+    "es": "Corren rumores sobre su boda.",
+    "lv": "Κυκλοφορούν φήμες για τον γάμο τους."
+   },
+   {
+    "es": "El rumor de los árboles me relaja.",
+    "lv": "Ο ψίθυρος των δέντρων με χαλαρώνει."
+   },
+   {
+    "es": "¿Quién empezó ese rumor?",
+    "lv": "Ποιος ξεκίνησε αυτή τη φήμη;"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el ruido",
+    "meaning": "θόρυβος",
+    "example": "Los vecinos hacen mucho ruido. – Οι γείτονες κάνουν πολύ θόρυβο."
+   },
+   {
+    "word": "la noticia",
+    "meaning": "είδηση· νέο",
+    "example": "Es una buena noticia. – Είναι ένα καλό νέο."
+   },
+   {
+    "word": "el cotilleo",
+    "meaning": "κουτσομπολιό",
+    "example": "No me gustan los cotilleos. – Δεν μου αρέσουν τα κουτσομπολιά."
+   }
+  ],
+  "tip": [
+   "Αν μιλάμε για ανθρώπους και νέα, είναι η φήμη, αν μιλάμε για θάλασσα, αέρα ή δάσος, ο ψίθυρος.",
+   "Η ιδέα είναι μία: ένας σιγανός ήχος που απλώνεται παντού."
+  ],
+  "important": [
+   "Όπως η ελληνική «φήμη», το un rumor είναι στον ενικό και οι πολλές φήμες είναι rumores.",
+   "Ο δυνατός θόρυβος είναι el ruido. El rumor είναι σιγανός."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "rumor"
+     ],
+     "purple": [
+      "φήμη",
+      "ψίθυρος"
+     ]
+    },
+    {
+     "blue": [
+      "corre el rumor de que"
+     ],
+     "purple": [
+      "φήμη"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "el rumor del mar"
+     ],
+     "purple": [
+      "ψίθυρος"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "rumor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "φήμη"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rumor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ψίθυρο"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rumores"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "φήμες"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rumor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ψίθυρος"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rumor"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "φήμη"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el ruido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "θόρυβος"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la noticia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "είδηση· νέο"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cotilleo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "κουτσομπολιό"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "φήμη",
+      "ψίθυρος"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "un rumor",
+      "rumores"
+     ],
+     "purple": [
+      "φήμη",
+      "φήμες"
+     ]
+    },
+    {
+     "blue": [
+      "el ruido",
+      "El rumor"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1082",
+  "level": "B1",
+  "es": "el canto",
+  "type": "POLY",
+  "translation": "Τραγούδι (ως τέχνη), κελάηδημα • Άκρη",
+  "forms": [
+   "canto"
+  ],
+  "explanation": [
+   "Βασική ιδέα: canto είναι το τραγούδι ως τέχνη ή το κελάηδημα ενός πουλιού, αλλά και η άκρη ή η στενή πλευρά ενός πράγματος.",
+   "Το τραγούδι το μαθαίνουμε: clases de canto. Το κελάηδημα των πουλιών είναι el canto de los pájaros.",
+   "Άκρη έχει ένα τραπέζι, ένα νόμισμα ή ένα βιβλίο: el canto de la mesa."
+  ],
+  "examples": [
+   {
+    "es": "Mi hija va a clases de canto.",
+    "lv": "Η κόρη μου πηγαίνει σε μαθήματα τραγουδιού."
+   },
+   {
+    "es": "Me di un golpe con el canto de la mesa.",
+    "lv": "Χτύπησα στην άκρη του τραπεζιού."
+   },
+   {
+    "es": "Me despierta el canto de los pájaros.",
+    "lv": "Με ξυπνάει το κελάηδημα των πουλιών."
+   },
+   {
+    "es": "La moneda está de canto.",
+    "lv": "Το νόμισμα στέκεται όρθιο στην άκρη του."
+   },
+   {
+    "es": "El canto es su gran pasión.",
+    "lv": "Το τραγούδι είναι το μεγάλο της πάθος."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la canción",
+    "meaning": "τραγούδι (ένα κομμάτι)",
+    "example": "Esa canción dura tres minutos. – Αυτό το τραγούδι διαρκεί τρία λεπτά."
+   },
+   {
+    "word": "el borde",
+    "meaning": "άκρη· χείλος",
+    "example": "No te sientes en el borde. – Μην κάθεσαι στην άκρη."
+   },
+   {
+    "word": "la esquina",
+    "meaning": "γωνία",
+    "example": "La farmacia está en la esquina. – Το φαρμακείο είναι στη γωνία."
+   }
+  ],
+  "tip": [
+   "Με φωνή, μάθημα και πουλιά είναι το τραγούδι ή το κελάηδημα, με τραπέζι, νόμισμα και βιβλίο η άκρη.",
+   "De canto σημαίνει «όρθιος, στη στενή πλευρά», όχι ξαπλωτός: poner el libro de canto."
+  ],
+  "important": [
+   "Ένα τραγούδι στο ραδιόφωνο είναι la canción, όχι el canto.",
+   "Canto είναι και τύπος του ρήματος cantar: yo canto — τραγουδάω."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "canto"
+     ],
+     "purple": [
+      "τραγούδι",
+      "κελάηδημα",
+      "άκρη"
+     ]
+    },
+    {
+     "blue": [
+      "clases de canto",
+      "el canto de los pájaros"
+     ],
+     "purple": [
+      "τραγούδι",
+      "κελάηδημα"
+     ]
+    },
+    {
+     "blue": [
+      "el canto de la mesa"
+     ],
+     "purple": [
+      "Άκρη"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "canto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "τραγουδιού"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "canto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "άκρη"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "canto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "κελάηδημα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "canto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "άκρη"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "canto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "τραγούδι"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la canción"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "τραγούδι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el borde"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "άκρη· χείλος"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la esquina"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "γωνία"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "τραγούδι",
+      "κελάηδημα",
+      "άκρη"
+     ]
+    },
+    {
+     "blue": [
+      "De canto",
+      "poner el libro de canto"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la canción",
+      "el canto"
+     ]
+    },
+    {
+     "blue": [
+      "Canto",
+      "cantar",
+      "yo canto"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1083",
+  "level": "B1",
+  "es": "suceder",
+  "type": "POLY",
+  "translation": "Συμβαίνω • Διαδέχομαι",
+  "forms": [
+   "suceder",
+   "sucede",
+   "sucedió",
+   "sucedido"
+  ],
+  "explanation": [
+   "Βασική ιδέα: suceder σημαίνει συμβαίνω, αλλά με την πρόθεση a και έναν άνθρωπο σημαίνει τον διαδέχομαι σε μια θέση ή στον θρόνο.",
+   "Όταν κάτι συμβαίνει, χρησιμοποιούμε μόνο το τρίτο πρόσωπο: sucede, sucedió, ha sucedido.",
+   "Suceder a alguien σε ένα αξίωμα σημαίνει ότι είμαι ο επόμενος: El hijo sucede al rey."
+  ],
+  "examples": [
+   {
+    "es": "El accidente sucedió de noche.",
+    "lv": "Το ατύχημα συνέβη τη νύχτα."
+   },
+   {
+    "es": "La princesa sucederá a su padre.",
+    "lv": "Η πριγκίπισσα θα διαδεχτεί τον πατέρα της."
+   },
+   {
+    "es": "¿Qué sucede aquí?",
+    "lv": "Τι συμβαίνει εδώ;"
+   },
+   {
+    "es": "Nunca me había sucedido algo así.",
+    "lv": "Δεν μου είχε συμβεί ποτέ κάτι τέτοιο."
+   },
+   {
+    "es": "¿Quién va a suceder al director?",
+    "lv": "Ποιος θα διαδεχτεί τον διευθυντή;"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "pasar",
+    "meaning": "συμβαίνω· περνάω",
+    "example": "¿Qué te pasa? – Τι σου συμβαίνει;"
+   },
+   {
+    "word": "ocurrir",
+    "meaning": "συμβαίνω· γίνομαι",
+    "example": "Ocurrió hace dos años. – Έγινε πριν από δύο χρόνια."
+   },
+   {
+    "word": "seguir",
+    "meaning": "ακολουθώ· συνεχίζω",
+    "example": "El perro me sigue. – Ο σκύλος με ακολουθεί."
+   }
+  ],
+  "tip": [
+   "Αν το υποκείμενο είναι ένα γεγονός, σημαίνει συμβαίνω. Αν το υποκείμενο είναι άνθρωπος και δίπλα υπάρχει ένα αξίωμα, σημαίνει διαδέχομαι.",
+   "Ο διάδοχος σε μια θέση είναι el sucesor, το γεγονός el suceso."
+  ],
+  "important": [
+   "Στον προφορικό λόγο λέμε συχνότερα pasar: ¿Qué pasa? Το suceder ακούγεται λίγο πιο επίσημο.",
+   "Suceso δεν σημαίνει επιτυχία: η επιτυχία είναι el éxito."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "suceder",
+      "a"
+     ],
+     "purple": [
+      "συμβαίνω",
+      "διαδέχομαι"
+     ]
+    },
+    {
+     "blue": [
+      "sucede",
+      "sucedió",
+      "ha sucedido"
+     ],
+     "purple": [
+      "συμβαίνει"
+     ]
+    },
+    {
+     "blue": [
+      "Suceder a alguien",
+      "El hijo sucede al rey."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sucedió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "συνέβη"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sucederá"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "διαδεχτεί"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sucede"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "συμβαίνει"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sucedido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "συμβεί"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suceder"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "διαδεχτεί"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "pasar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "συμβαίνω· περνάω"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ocurrir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "συμβαίνω· γίνομαι"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "seguir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ακολουθώ· συνεχίζω"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "συμβαίνω",
+      "διαδέχομαι"
+     ]
+    },
+    {
+     "blue": [
+      "el sucesor",
+      "el suceso"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pasar",
+      "¿Qué pasa?",
+      "suceder"
+     ]
+    },
+    {
+     "blue": [
+      "Suceso",
+      "el éxito"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1087",
+  "level": "B1",
+  "es": "la velocidad",
+  "type": "POLY",
+  "translation": "Ταχύτητα (πόσο γρήγορα) • Ταχύτητα (σε αυτοκίνητο, ποδήλατο)",
+  "forms": [
+   "velocidad",
+   "velocidades"
+  ],
+  "explanation": [
+   "Βασική ιδέα: velocidad είναι η ταχύτητα με την οποία κινείται κάτι, αλλά και η ταχύτητα που αλλάζουμε στο αυτοκίνητο ή στο ποδήλατο.",
+   "Πόσο γρήγορα πηγαίνουμε το λέμε με αριθμό: a una velocidad de cien kilómetros por hora.",
+   "Τις ταχύτητες ενός οχήματος τις μετράμε ή τις αλλάζουμε: una bici de seis velocidades, cambiar de velocidad."
+  ],
+  "examples": [
+   {
+    "es": "El tren va a gran velocidad.",
+    "lv": "Το τρένο πηγαίνει με μεγάλη ταχύτητα."
+   },
+   {
+    "es": "Mi bicicleta tiene siete velocidades.",
+    "lv": "Το ποδήλατό μου έχει επτά ταχύτητες."
+   },
+   {
+    "es": "Reduce la velocidad, hay una escuela.",
+    "lv": "Μείωσε ταχύτητα, έχει σχολείο."
+   },
+   {
+    "es": "En la subida cambia de velocidad.",
+    "lv": "Στην ανηφόρα άλλαξε ταχύτητα."
+   },
+   {
+    "es": "Le pusieron una multa por exceso de velocidad.",
+    "lv": "Του έβαλαν πρόστιμο για υπερβολική ταχύτητα."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la marcha",
+    "meaning": "ταχύτητα (οχήματος)· πορεία",
+    "example": "Mete la segunda marcha. – Βάλε δεύτερη ταχύτητα."
+   },
+   {
+    "word": "rápido",
+    "meaning": "γρήγορος· γρήγορα",
+    "example": "Hablas muy rápido. – Μιλάς πολύ γρήγορα."
+   },
+   {
+    "word": "la prisa",
+    "meaning": "βιασύνη",
+    "example": "Tengo prisa. – Βιάζομαι."
+   }
+  ],
+  "tip": [
+   "Αν οι velocidades μετριούνται μία μία και μιλάμε για ποδήλατο ή αυτοκίνητο, είναι οι ταχύτητες που αλλάζουμε.",
+   "Οι λέξεις límite, exceso και kilómetros por hora δείχνουν πόσο γρήγορα κινείται κάτι."
+  ],
+  "important": [
+   "Στο αυτοκίνητο η ταχύτητα που βάζουμε λέγεται συχνότερα la marcha: meter la primera marcha.",
+   "Για το «βιάζομαι» δεν λέμε velocidad, αλλά tengo prisa."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "velocidad"
+     ],
+     "purple": [
+      "ταχύτητα"
+     ]
+    },
+    {
+     "blue": [
+      "a una velocidad de cien kilómetros por hora"
+     ]
+    },
+    {
+     "blue": [
+      "una bici de seis velocidades",
+      "cambiar de velocidad"
+     ],
+     "purple": [
+      "ταχύτητες"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "velocidad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ταχύτητα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velocidades"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ταχύτητες"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velocidad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ταχύτητα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velocidad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ταχύτητα"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velocidad"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ταχύτητα"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la marcha"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ταχύτητα· πορεία"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "rápido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "γρήγορος· γρήγορα"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la prisa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "βιασύνη"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "velocidades"
+     ],
+     "purple": [
+      "ταχύτητες"
+     ]
+    },
+    {
+     "blue": [
+      "límite",
+      "exceso",
+      "kilómetros por hora"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la marcha",
+      "meter la primera marcha"
+     ],
+     "purple": [
+      "ταχύτητα"
+     ]
+    },
+    {
+     "blue": [
+      "velocidad",
+      "tengo prisa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1:1107",
+  "level": "B1",
+  "es": "la conciencia",
+  "type": "POLY",
+  "translation": "Συνείδηση (ηθική) • Συνείδηση (επίγνωση)",
+  "forms": [
+   "conciencia"
+  ],
+  "explanation": [
+   "Βασική ιδέα: conciencia είναι η συνείδηση που μας λέει τι είναι καλό και τι κακό, αλλά και η συνείδηση ότι κάτι είναι σημαντικό ή αληθινό, η επίγνωση.",
+   "Η ήσυχη συνείδηση είναι la conciencia tranquila, οι τύψεις cargo de conciencia.",
+   "Tomar conciencia de algo σημαίνει συνειδητοποιώ κάτι."
+  ],
+  "examples": [
+   {
+    "es": "Tengo la conciencia tranquila.",
+    "lv": "Έχω ήσυχη τη συνείδησή μου."
+   },
+   {
+    "es": "Los jóvenes tienen más conciencia ecológica.",
+    "lv": "Οι νέοι έχουν περισσότερη οικολογική συνείδηση."
+   },
+   {
+    "es": "Me remuerde la conciencia.",
+    "lv": "Με βασανίζει η συνείδησή μου."
+   },
+   {
+    "es": "Hay que tomar conciencia del problema.",
+    "lv": "Πρέπει να συνειδητοποιήσουμε το πρόβλημα."
+   },
+   {
+    "es": "Devolvió el dinero por mala conciencia.",
+    "lv": "Επέστρεψε τα χρήματα γιατί είχε βάρος στη συνείδησή της."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "consciente",
+    "meaning": "που έχει τις αισθήσεις του· που έχει επίγνωση",
+    "example": "El herido está consciente. – Ο τραυματίας έχει τις αισθήσεις του."
+   },
+   {
+    "word": "el conocimiento",
+    "meaning": "γνώση· αισθήσεις",
+    "example": "Perdió el conocimiento. – Έχασε τις αισθήσεις του."
+   },
+   {
+    "word": "la culpa",
+    "meaning": "φταίξιμο· ενοχή",
+    "example": "No es culpa tuya. – Δεν φταις εσύ."
+   }
+  ],
+  "tip": [
+   "Οι λέξεις tranquila, mala και remorder δείχνουν την ηθική συνείδηση, οι λέξεις tomar και de την επίγνωση.",
+   "A conciencia σημαίνει «προσεκτικά, σε βάθος»: limpiar a conciencia."
+  ],
+  "important": [
+   "Γράφουμε conciencia χωρίς s μετά το n, αλλά consciente με s.",
+   "«Χάνω τις αισθήσεις μου» λέγεται συνήθως perder el conocimiento ή perder la consciencia."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "conciencia"
+     ],
+     "purple": [
+      "συνείδηση"
+     ]
+    },
+    {
+     "blue": [
+      "la conciencia tranquila",
+      "cargo de conciencia"
+     ],
+     "purple": [
+      "συνείδηση"
+     ]
+    },
+    {
+     "blue": [
+      "Tomar conciencia de algo"
+     ],
+     "purple": [
+      "συνειδητοποιώ"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "conciencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "συνείδησή"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conciencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "συνείδηση"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conciencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "συνείδησή"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conciencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "συνειδητοποιήσουμε"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conciencia"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "συνείδησή"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "consciente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "που έχει τις αισθήσεις του· που έχει επίγνωση"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el conocimiento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "γνώση· αισθήσεις"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la culpa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "φταίξιμο· ενοχή"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tranquila",
+      "mala",
+      "remorder",
+      "tomar",
+      "de"
+     ],
+     "purple": [
+      "συνείδηση"
+     ]
+    },
+    {
+     "blue": [
+      "A conciencia",
+      "limpiar a conciencia"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "conciencia",
+      "s",
+      "n",
+      "consciente"
+     ]
+    },
+    {
+     "blue": [
+      "perder el conocimiento",
+      "perder la consciencia"
+     ]
+    }
+   ]
+  }
+ }
+]
