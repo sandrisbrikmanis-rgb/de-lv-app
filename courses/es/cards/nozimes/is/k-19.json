@@ -1,0 +1,11191 @@
+[
+ {
+  "id": "a2:65",
+  "level": "A2",
+  "es": "encender",
+  "type": "POLY",
+  "translation": "Kveikja á (tæki) • Kveikja (eld)",
+  "forms": [
+   "encender",
+   "enciendo",
+   "enciendes",
+   "enciende",
+   "encendemos"
+  ],
+  "explanation": [
+   "Aðalatriðið: encender er að kveikja á tæki eða kveikja ljós og líka að kveikja eld.",
+   "Næsta orð sýnir merkinguna: encender la luz — kveikja ljósið, encender una vela — kveikja á kerti.",
+   "Í nútíð breytist e oft í ie: enciendo, enciendes, enciende, hins vegar er sagt encendemos."
+  ],
+  "examples": [
+   {
+    "es": "¿Puedes encender la luz del baño?",
+    "lv": "Geturðu kveikt ljósið á baðinu?"
+   },
+   {
+    "es": "Mi abuela enciende las velas con una cerilla.",
+    "lv": "Amma mín kveikir á kertunum með eldspýtu."
+   },
+   {
+    "es": "Primero enciendo el ordenador.",
+    "lv": "Fyrst kveiki ég á tölvunni."
+   },
+   {
+    "es": "No enciendas fuego en el bosque.",
+    "lv": "Ekki kveikja eld í skóginum."
+   },
+   {
+    "es": "El horno no se enciende.",
+    "lv": "Það kviknar ekki á ofninum."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "apagar",
+    "meaning": "slökkva (á)",
+    "example": "Apaga la luz al salir. – Slökktu ljósið þegar þú ferð út."
+   },
+   {
+    "word": "poner",
+    "meaning": "kveikja á (tónlist, sjónvarpi); setja",
+    "example": "Pon la radio, por favor. – Kveiktu á útvarpinu, takk."
+   },
+   {
+    "word": "quemar",
+    "meaning": "brenna",
+    "example": "He quemado las cartas viejas. – Ég er búinn að brenna gömlu bréfin."
+   }
+  ],
+  "tip": [
+   "Ef luz, ordenador eða horno stendur hjá skaltu hugsa um ljós og tæki en ef það er vela, fuego eða cigarrillo um eld.",
+   "Báðar merkingarnar eiga sér eina andstæðu: apagar — slökkva ljós eða slökkva eld."
+  ],
+  "important": [
+   "Rétt er enciendo, ekki „encendo“.",
+   "Að stinga í samband er enchufar, ekki encender."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "encender"
+     ],
+     "purple": [
+      "kveikja á",
+      "kveikja"
+     ]
+    },
+    {
+     "blue": [
+      "encender la luz",
+      "encender una vela"
+     ],
+     "purple": [
+      "kveikja",
+      "kveikja á"
+     ]
+    },
+    {
+     "blue": [
+      "e",
+      "ie",
+      "enciendo",
+      "enciendes",
+      "enciende",
+      "encendemos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "encender"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kveikt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "enciende"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kveikir á"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "enciendo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kveiki",
+       "á"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "enciendas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kveikja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "enciende"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kviknar",
+       "á"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "apagar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "slökkva"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "poner"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kveikja á",
+       "setja"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "quemar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "brenna"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "luz",
+      "ordenador",
+      "horno",
+      "vela",
+      "fuego",
+      "cigarrillo"
+     ]
+    },
+    {
+     "blue": [
+      "apagar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "enciendo"
+     ]
+    },
+    {
+     "blue": [
+      "enchufar",
+      "encender"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:84",
+  "level": "A2",
+  "es": "irritar",
+  "type": "POLY",
+  "translation": "Pirra • Erta",
+  "forms": [
+   "irritar",
+   "irrita",
+   "irritan"
+  ],
+  "explanation": [
+   "Aðalatriðið: þegar talað er um manneskju er irritar að pirra en um húð, augu eða háls er það að erta.",
+   "Sögnin er regluleg. Hún er oft notuð í 3. persónu: me irrita — það pirrar mig eða ertir mig.",
+   "Með se merkir hún að reiðast eða verða aumur: Se me irrita la piel. — Húðin á mér verður aum."
+  ],
+  "examples": [
+   {
+    "es": "Este ruido me irrita.",
+    "lv": "Þessi hávaði pirrar mig."
+   },
+   {
+    "es": "El humo irrita los ojos.",
+    "lv": "Reykurinn ertir augun."
+   },
+   {
+    "es": "Me irritan sus preguntas.",
+    "lv": "Spurningarnar hans pirra mig."
+   },
+   {
+    "es": "Este jabón me irrita la piel.",
+    "lv": "Þessi sápa ertir á mér húðina."
+   },
+   {
+    "es": "No quiero irritar a mi jefe.",
+    "lv": "Ég vil ekki pirra yfirmann minn."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "molestar",
+    "meaning": "trufla, angra",
+    "example": "¿Te molesta la música? – Truflar tónlistin þig?"
+   },
+   {
+    "word": "enfadar",
+    "meaning": "reita til reiði",
+    "example": "Sus palabras me enfadaron. – Orð hans reittu mig til reiði."
+   },
+   {
+    "word": "calmar",
+    "meaning": "róa",
+    "example": "Esta crema calma la piel. – Þetta krem róar húðina."
+   }
+  ],
+  "tip": [
+   "Skoðaðu hvað kemur á eftir sögninni: la piel (húð), los ojos (augu), la garganta (háls) — erta, manneskja — pirra.",
+   "Á íslensku þarf tvær sagnir, pirra og erta. Á spænsku nægir ein: irritar."
+  ],
+  "important": [
+   "Það sem pirrar er frumlagið: Me irrita el ruido, í fleirtölu Me irritan los ruidos.",
+   "Á eftir orðunum me irrita que er notað subjuntivo: Me irrita que llegues tarde. — Það pirrar mig að þú komir of seint."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "irritar"
+     ],
+     "purple": [
+      "pirra",
+      "erta"
+     ]
+    },
+    {
+     "blue": [
+      "me irrita"
+     ],
+     "purple": [
+      "pirrar",
+      "ertir"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "Se me irrita la piel."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "irrita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pirrar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "irrita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ertir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "irritan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pirra"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "irrita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ertir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "irritar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pirra"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "molestar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "trufla",
+       "angra"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "enfadar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "reita til reiði"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "calmar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "róa"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "la piel",
+      "los ojos",
+      "la garganta"
+     ],
+     "purple": [
+      "erta",
+      "pirra"
+     ]
+    },
+    {
+     "blue": [
+      "irritar"
+     ],
+     "purple": [
+      "pirra",
+      "erta"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Me irrita el ruido",
+      "Me irritan los ruidos"
+     ]
+    },
+    {
+     "blue": [
+      "me irrita que",
+      "subjuntivo",
+      "Me irrita que llegues tarde."
+     ],
+     "purple": [
+      "pirrar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:90",
+  "level": "A2",
+  "es": "el artículo",
+  "type": "POLY",
+  "translation": "Grein (í blaði) • Vara • Greinir • Lagagrein",
+  "forms": [
+   "artículo",
+   "artículos"
+  ],
+  "explanation": [
+   "Aðalatriðið: artículo er grein í dagblaði eða tímariti en í búð er það vara.",
+   "Í málfræði er el artículo greinir: el, la, un, una.",
+   "Í lögum er artículo lagagrein: el artículo 5 — 5. grein."
+  ],
+  "examples": [
+   {
+    "es": "He leído un artículo sobre los volcanes.",
+    "lv": "Ég er búinn að lesa grein um eldfjöll."
+   },
+   {
+    "es": "Esta tienda vende artículos deportivos.",
+    "lv": "Þessi búð selur íþróttavörur."
+   },
+   {
+    "es": "En letón no hay artículos.",
+    "lv": "Í lettnesku er enginn greinir."
+   },
+   {
+    "es": "El artículo tres de la ley es muy corto.",
+    "lv": "Þriðja grein laganna er mjög stutt."
+   },
+   {
+    "es": "Mi prima escribe artículos para una revista.",
+    "lv": "Frænka mín skrifar greinar fyrir tímarit."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la noticia",
+    "meaning": "frétt",
+    "example": "Tengo una buena noticia. – Ég er með góða frétt."
+   },
+   {
+    "word": "el producto",
+    "meaning": "vara; framleiðsla",
+    "example": "Es un producto español. – Þetta er spænsk vara."
+   },
+   {
+    "word": "la ley",
+    "meaning": "lög",
+    "example": "La ley es igual para todos. – Lögin eru eins fyrir alla."
+   }
+  ],
+  "tip": [
+   "Skoðaðu orðið við hliðina: periódico (dagblað) — grein, tienda (búð) — vara, ley (lög) — lagagrein.",
+   "Lærðu nafnorð með greininum: ekki bara „casa“ heldur la casa."
+  ],
+  "important": [
+   "Orðið er skrifað með broddi yfir í: artículo, artículos.",
+   "Stutt frásögn af atburði er la noticia, lengri texti í dagblaði er el artículo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "artículo"
+     ],
+     "purple": [
+      "grein",
+      "vara"
+     ]
+    },
+    {
+     "blue": [
+      "el artículo",
+      "el",
+      "la",
+      "un",
+      "una"
+     ],
+     "purple": [
+      "greinir"
+     ]
+    },
+    {
+     "blue": [
+      "artículo",
+      "el artículo 5"
+     ],
+     "purple": [
+      "lagagrein",
+      "grein"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "artículo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "grein"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "artículos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "íþróttavörur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "artículos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "greinir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "artículo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "grein"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "artículos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "greinar"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la noticia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "frétt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el producto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vara",
+       "framleiðsla"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la ley"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lög"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "periódico",
+      "tienda",
+      "ley"
+     ],
+     "purple": [
+      "grein",
+      "vara",
+      "lagagrein"
+     ]
+    },
+    {
+     "blue": [
+      "la casa"
+     ],
+     "purple": [
+      "greininum"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "í",
+      "artículo",
+      "artículos"
+     ]
+    },
+    {
+     "blue": [
+      "la noticia",
+      "el artículo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:107",
+  "level": "A2",
+  "es": "forzar",
+  "type": "POLY",
+  "translation": "Neyða • Brjóta upp",
+  "forms": [
+   "forzar",
+   "fuerzo",
+   "fuerza",
+   "forzamos",
+   "forcé",
+   "forzaron",
+   "forzado"
+  ],
+  "explanation": [
+   "Aðalatriðið: forzar um manneskju er að neyða, forzar um dyr eða lás er að brjóta upp.",
+   "Að neyða einhvern til að gera eitthvað er forzar a alguien a og sögn í nafnhætti: Lo forzaron a firmar.",
+   "Myndirnar breytast: fuerzo, fuerza, hins vegar er sagt forzamos; í þátíð forcé, forzaron."
+  ],
+  "examples": [
+   {
+    "es": "Nadie te fuerza a comer.",
+    "lv": "Enginn neyðir þig til að borða."
+   },
+   {
+    "es": "Los ladrones forzaron la puerta.",
+    "lv": "Þjófarnir brutu upp dyrnar."
+   },
+   {
+    "es": "Me forzaron a firmar el contrato.",
+    "lv": "Ég var neyddur til að skrifa undir samninginn."
+   },
+   {
+    "es": "Alguien ha forzado la cerradura del coche.",
+    "lv": "Einhver hefur brotið upp lásinn á bílnum."
+   },
+   {
+    "es": "No quiero forzar a mi hijo a estudiar música.",
+    "lv": "Ég vil ekki neyða son minn til að læra tónlist."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "obligar",
+    "meaning": "skylda; láta",
+    "example": "Mis padres me obligan a estudiar. – Foreldrar mínir láta mig læra."
+   },
+   {
+    "word": "romper",
+    "meaning": "brjóta; rífa",
+    "example": "He roto un vaso. – Ég er búinn að brjóta glas."
+   },
+   {
+    "word": "abrir",
+    "meaning": "opna",
+    "example": "Abre la ventana, por favor. – Opnaðu gluggann, takk."
+   }
+  ],
+  "tip": [
+   "Ef puerta, cerradura (lás) eða ventana stendur hjá er það að brjóta upp en ef það er manneskja er það að neyða.",
+   "Orðið tengist orðinu la fuerza (kraftur): báðar merkingarnar fela í sér að gera eitthvað með valdi."
+  ],
+  "important": [
+   "Á undan því sem á að gera þarf a: forzar a salir, ekki „forzar salir“.",
+   "Í daglegu tali er oftar sagt obligar um fólk: Me obligan a trabajar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "forzar"
+     ],
+     "purple": [
+      "neyða",
+      "brjóta upp"
+     ]
+    },
+    {
+     "blue": [
+      "forzar a alguien a",
+      "Lo forzaron a firmar."
+     ],
+     "purple": [
+      "neyða"
+     ]
+    },
+    {
+     "blue": [
+      "fuerzo",
+      "fuerza",
+      "forzamos",
+      "forcé",
+      "forzaron"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fuerza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neyðir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "forzaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "brutu upp"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "forzaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neyddur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "forzado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "brotið upp"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "forzar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "neyða"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "obligar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skylda",
+       "láta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "romper"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "brjóta",
+       "rífa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "abrir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "opna"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "puerta",
+      "cerradura",
+      "ventana"
+     ],
+     "purple": [
+      "brjóta upp",
+      "neyða"
+     ]
+    },
+    {
+     "blue": [
+      "la fuerza"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "a",
+      "forzar a salir"
+     ]
+    },
+    {
+     "blue": [
+      "obligar",
+      "Me obligan a trabajar."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:116",
+  "level": "A2",
+  "es": "salir",
+  "type": "POLY",
+  "translation": "Fara út • Leggja af stað • Koma upp • Heppnast",
+  "forms": [
+   "salir",
+   "salgo",
+   "sales",
+   "sale",
+   "salimos",
+   "salido"
+  ],
+  "explanation": [
+   "Aðalatriðið: salir er að fara út úr herbergi eða húsi en um ferðir og farartæki er það að leggja af stað.",
+   "Um sólina og tunglið er salir að koma upp: Sale el sol. Um árangur verks er það að heppnast: Me ha salido bien.",
+   "Í fyrstu persónu er g: salgo og svo sales, sale, salimos."
+  ],
+  "examples": [
+   {
+    "es": "Salgo de casa a las ocho.",
+    "lv": "Ég fer út úr húsi klukkan átta."
+   },
+   {
+    "es": "Mañana salimos para Valencia.",
+    "lv": "Á morgun leggjum við af stað til Valencia."
+   },
+   {
+    "es": "En verano el sol sale muy temprano.",
+    "lv": "Á sumrin kemur sólin upp mjög snemma."
+   },
+   {
+    "es": "La tarta me ha salido muy bien.",
+    "lv": "Tertan heppnaðist mjög vel hjá mér."
+   },
+   {
+    "es": "El viernes salgo con mis amigos.",
+    "lv": "Á föstudaginn fer ég út með vinum mínum."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "entrar",
+    "meaning": "fara inn; koma inn",
+    "example": "Entra, la puerta está abierta. – Komdu inn, dyrnar eru opnar."
+   },
+   {
+    "word": "irse",
+    "meaning": "fara burt",
+    "example": "Me voy, es tarde. – Ég er farinn, það er orðið seint."
+   },
+   {
+    "word": "llegar",
+    "meaning": "koma",
+    "example": "El tren llega a las diez. – Lestin kemur klukkan tíu."
+   }
+  ],
+  "tip": [
+   "Hvaðan — salir de, hvert — salir para: Salimos de Madrid para Toledo.",
+   "Salir con alguien merkir að fara út með einhverjum og líka að vera í sambandi með einhverjum."
+  ],
+  "important": [
+   "Rétt er salgo, ekki „salo“.",
+   "„Að fara út úr húsi“ er salir de casa: ekki má sleppa orðinu de."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "salir"
+     ],
+     "purple": [
+      "fara út",
+      "leggja af stað"
+     ]
+    },
+    {
+     "blue": [
+      "salir",
+      "Sale el sol.",
+      "Me ha salido bien."
+     ],
+     "purple": [
+      "koma upp",
+      "heppnast"
+     ]
+    },
+    {
+     "blue": [
+      "g",
+      "salgo",
+      "sales",
+      "sale",
+      "salimos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Salgo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fer út"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salimos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "leggjum",
+       "af stað"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sale"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kemur",
+       "upp"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "heppnaðist"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "salgo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fer",
+       "út"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "entrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fara inn",
+       "koma inn"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "irse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fara burt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "llegar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "koma"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "salir de",
+      "salir para",
+      "Salimos de Madrid para Toledo."
+     ]
+    },
+    {
+     "blue": [
+      "Salir con alguien"
+     ],
+     "purple": [
+      "fara út"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "salgo"
+     ]
+    },
+    {
+     "blue": [
+      "salir de casa",
+      "de"
+     ],
+     "purple": [
+      "fara út"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:118",
+  "level": "A2",
+  "es": "levantar",
+  "type": "POLY",
+  "translation": "Lyfta • Reisa • Aflétta",
+  "forms": [
+   "levantar",
+   "levanta",
+   "levantaron",
+   "levantarse"
+  ],
+  "explanation": [
+   "Aðalatriðið: levantar er að lyfta einhverju upp: hendi, kassa, höfði.",
+   "Um hús, vegg eða minnisvarða er það að reisa, um bann eða refsingu að aflétta.",
+   "Sögnin er regluleg. Með se merkir hún að fara á fætur: Me levanto a las siete."
+  ],
+  "examples": [
+   {
+    "es": "Levanta la mano si tienes una pregunta.",
+    "lv": "Réttu upp hönd ef þú ert með spurningu."
+   },
+   {
+    "es": "Levantaron esta torre hace cien años.",
+    "lv": "Þessi turn var reistur fyrir hundrað árum."
+   },
+   {
+    "es": "El Gobierno ha levantado la prohibición.",
+    "lv": "Ríkisstjórnin hefur aflétt banninu."
+   },
+   {
+    "es": "No puedo levantar esta caja, pesa mucho.",
+    "lv": "Ég get ekki lyft þessum kassa, hann er mjög þungur."
+   },
+   {
+    "es": "Los vecinos quieren levantar un muro.",
+    "lv": "Nágrannarnir vilja reisa múr."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "construir",
+    "meaning": "byggja",
+    "example": "Construyen un puente nuevo. – Það er verið að byggja nýja brú."
+   },
+   {
+    "word": "subir",
+    "meaning": "bera upp; fara upp",
+    "example": "Sube las maletas a la habitación. – Farðu með ferðatöskurnar upp í herbergi."
+   },
+   {
+    "word": "cancelar",
+    "meaning": "aflýsa (viðburði)",
+    "example": "Han cancelado el concierto. – Það er búið að aflýsa tónleikunum."
+   }
+  ],
+  "tip": [
+   "Hugsunin „upp“ tengir merkingarnar: hendi er lyft upp, hús er reist upp og banni er aflétt, það er lyft af fólki.",
+   "Skoðaðu hvert andlagið er: la mano — lyfta, un muro — reisa, una prohibición (bann) — aflétta."
+  ],
+  "important": [
+   "Levantar er að lyfta einhverju, levantarse merkir að maður standi sjálfur upp: Me levanto, ekki „Levanto“.",
+   "Að aflýsa flugi eða fundi er cancelar eða anular, ekki levantar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "levantar"
+     ],
+     "purple": [
+      "lyfta"
+     ]
+    },
+    {
+     "purple": [
+      "reisa",
+      "aflétta"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "Me levanto a las siete."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Levanta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Réttu upp"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Levantaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "reistur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "levantado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aflétt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "levantar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lyft"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "levantar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "reisa"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "construir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "byggja"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "subir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bera upp",
+       "fara upp"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cancelar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aflýsa"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "lyft",
+      "reist",
+      "aflétt"
+     ]
+    },
+    {
+     "blue": [
+      "la mano",
+      "un muro",
+      "una prohibición"
+     ],
+     "purple": [
+      "lyfta",
+      "reisa",
+      "aflétta"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Levantar",
+      "levantarse",
+      "Me levanto"
+     ]
+    },
+    {
+     "blue": [
+      "cancelar",
+      "anular",
+      "levantar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:118",
+  "level": "A2",
+  "es": "anular",
+  "type": "POLY",
+  "translation": "Afbóka, ógilda • Baugfingur",
+  "forms": [
+   "anular",
+   "anulo",
+   "anulado",
+   "anularon"
+  ],
+  "explanation": [
+   "Aðalatriðið: sögnin anular er að afbóka pöntun eða tíma og ógilda samning eða mark í fótbolta.",
+   "Nafnorðið el anular eða el dedo anular er baugfingur — fingurinn sem hringur er borinn á.",
+   "Sögnin er regluleg: anulo, anulas, anula."
+  ],
+  "examples": [
+   {
+    "es": "Quiero anular mi reserva.",
+    "lv": "Ég vil afbóka pöntunina mína."
+   },
+   {
+    "es": "Lleva el anillo en el dedo anular.",
+    "lv": "Hún er með hringinn á baugfingri."
+   },
+   {
+    "es": "El árbitro ha anulado el gol.",
+    "lv": "Dómarinn hefur ógilt markið."
+   },
+   {
+    "es": "Me he cortado el anular con un cuchillo.",
+    "lv": "Ég skar mig í baugfingurinn með hníf."
+   },
+   {
+    "es": "Anularon el viaje por el mal tiempo.",
+    "lv": "Ferðin var afbókuð vegna slæms veðurs."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cancelar",
+    "meaning": "afbóka, aflýsa",
+    "example": "He cancelado la cita. – Ég er búinn að afbóka tímann."
+   },
+   {
+    "word": "aplazar",
+    "meaning": "fresta",
+    "example": "Aplazamos la reunión al lunes. – Við frestum fundinum til mánudags."
+   },
+   {
+    "word": "el índice",
+    "meaning": "vísifingur; efnisyfirlit",
+    "example": "Me duele el índice. – Mér er illt í vísifingrinum."
+   }
+  ],
+  "tip": [
+   "Heiti fingursins er skylt orðinu el anillo (hringur): „baugur“ í orðinu baugfingur merkir líka hringur.",
+   "Ef el eða dedo stendur á undan er það baugfingur en ef reserva, contrato eða gol er á eftir er það að afbóka eða ógilda."
+  ],
+  "important": [
+   "Bæði anular og cancelar má nota um að afbóka pöntun; bæði orðin eru rétt.",
+   "Heiti fingra eru karlkyns: el anular, el índice, el pulgar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "anular"
+     ],
+     "purple": [
+      "afbóka",
+      "ógilda"
+     ]
+    },
+    {
+     "blue": [
+      "el anular",
+      "el dedo anular"
+     ],
+     "purple": [
+      "baugfingur"
+     ]
+    },
+    {
+     "blue": [
+      "anulo",
+      "anulas",
+      "anula"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "anular"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "afbóka"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anular"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "baugfingri"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anulado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ógilt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "anular"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "baugfingurinn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Anularon"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "afbókuð"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "cancelar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "afbóka",
+       "aflýsa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aplazar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fresta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el índice"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vísifingur",
+       "efnisyfirlit"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el anillo"
+     ],
+     "purple": [
+      "baugfingur"
+     ]
+    },
+    {
+     "blue": [
+      "el",
+      "dedo",
+      "reserva",
+      "contrato",
+      "gol"
+     ],
+     "purple": [
+      "baugfingur",
+      "afbóka",
+      "ógilda"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "anular",
+      "cancelar"
+     ],
+     "purple": [
+      "afbóka"
+     ]
+    },
+    {
+     "blue": [
+      "el anular",
+      "el índice",
+      "el pulgar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:130",
+  "level": "A2",
+  "es": "atento",
+  "type": "POLY",
+  "translation": "Eftirtektarsamur • Hugulsamur",
+  "forms": [
+   "atento",
+   "atenta",
+   "atentos",
+   "atentas"
+  ],
+  "explanation": [
+   "Aðalatriðið: estar atento merkir að vera eftirtektarsamur og fylgjast með, ser atento merkir að vera hugulsamur og umhyggjusamur.",
+   "Á undan því sem fylgst er með kemur a: atento a la pantalla. Á undan þeim sem maður er hugulsamur við kemur con: atento con los clientes.",
+   "Orðið lagar sig að nafnorðinu: atento, atenta, atentos, atentas."
+  ],
+  "examples": [
+   {
+    "es": "Los alumnos están muy atentos hoy.",
+    "lv": "Nemendurnir eru mjög eftirtektarsamir í dag."
+   },
+   {
+    "es": "El camarero es muy atento con los clientes.",
+    "lv": "Þjónninn er mjög hugulsamur við viðskiptavinina."
+   },
+   {
+    "es": "Tienes que estar atenta a las señales.",
+    "lv": "Þú þarft að vera eftirtektarsöm og fylgjast með skiltunum."
+   },
+   {
+    "es": "Gracias por las flores, eres muy atento.",
+    "lv": "Takk fyrir blómin, þú ert mjög hugulsamur."
+   },
+   {
+    "es": "Estad atentos, ahora sale nuestro tren.",
+    "lv": "Fylgist með, lestin okkar er að fara."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "amable",
+    "meaning": "vingjarnlegur",
+    "example": "La vecina es muy amable. – Nágrannakonan er mjög vingjarnleg."
+   },
+   {
+    "word": "cuidadoso",
+    "meaning": "gætinn; vandvirkur",
+    "example": "Es muy cuidadoso con sus libros. – Hann fer mjög vel með bækurnar sínar."
+   },
+   {
+    "word": "distraído",
+    "meaning": "utan við sig",
+    "example": "Hoy estoy un poco distraído. – Í dag er ég svolítið utan við mig."
+   }
+  ],
+  "tip": [
+   "Með sögninni estar skaltu hugsa um líðandi stund (eftirtektarsamur), með sögninni ser um skapgerð (hugulsamur).",
+   "Nafnorðið er la atención (athygli): ¡Atención, por favor!"
+  ],
+  "important": [
+   "Þegar varað er við hættu er yfirleitt sagt ¡Cuidado! — Passaðu þig!",
+   "Að fylgjast með einhverju er atento a, ekki „atento de“: Está atento a la clase."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "estar atento",
+      "ser atento"
+     ],
+     "purple": [
+      "eftirtektarsamur",
+      "hugulsamur"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "atento a la pantalla",
+      "con",
+      "atento con los clientes"
+     ],
+     "purple": [
+      "hugulsamur"
+     ]
+    },
+    {
+     "blue": [
+      "atento",
+      "atenta",
+      "atentos",
+      "atentas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "atentos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "eftirtektarsamir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hugulsamur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "eftirtektarsöm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hugulsamur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atentos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Fylgist með"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "amable"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vingjarnlegur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cuidadoso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gætinn",
+       "vandvirkur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "distraído"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "utan við sig"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "estar",
+      "ser"
+     ],
+     "purple": [
+      "eftirtektarsamur",
+      "hugulsamur"
+     ]
+    },
+    {
+     "blue": [
+      "la atención",
+      "¡Atención, por favor!"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "¡Cuidado!"
+     ]
+    },
+    {
+     "blue": [
+      "atento a",
+      "Está atento a la clase."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:133",
+  "level": "A2",
+  "es": "admitir",
+  "type": "POLY",
+  "translation": "Taka inn • Viðurkenna • Leyfa",
+  "forms": [
+   "admitir",
+   "admito",
+   "admite",
+   "admitió",
+   "admitido"
+  ],
+  "explanation": [
+   "Aðalatriðið: skóli, klúbbur eða sjúkrahús admite fólk — það er tekið inn.",
+   "Ef talað er um mistök eða sannleika er admitir að viðurkenna: Admito que es verdad.",
+   "Um hluti og reglur er admitir að leyfa: no admite errores — leyfir engin mistök."
+  ],
+  "examples": [
+   {
+    "es": "Me han admitido en la escuela de idiomas.",
+    "lv": "Ég var tekinn inn í tungumálaskólann."
+   },
+   {
+    "es": "Pablo admitió su error.",
+    "lv": "Pablo viðurkenndi mistök sín."
+   },
+   {
+    "es": "Este trabajo no admite errores.",
+    "lv": "Þetta starf leyfir engin mistök."
+   },
+   {
+    "es": "Admito que tienes razón.",
+    "lv": "Ég viðurkenni að þú hefur rétt fyrir þér."
+   },
+   {
+    "es": "El club no admite a menores de dieciséis años.",
+    "lv": "Klúbburinn tekur ekki inn fólk undir sextán ára aldri."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "aceptar",
+    "meaning": "þiggja; samþykkja",
+    "example": "Acepto tu invitación. – Ég þigg boðið þitt."
+   },
+   {
+    "word": "reconocer",
+    "meaning": "viðurkenna; þekkja aftur",
+    "example": "Reconoció que tenía miedo. – Hann viðurkenndi að hann væri hræddur."
+   },
+   {
+    "word": "recibir",
+    "meaning": "fá; taka á móti (gestum)",
+    "example": "Recibimos a los invitados en el jardín. – Við tókum á móti gestunum í garðinum."
+   }
+  ],
+  "tip": [
+   "Ef que kemur á eftir orðinu admitir er það yfirleitt að viðurkenna en ef en og stofnun kemur á eftir er það að taka inn.",
+   "Skiltið No se admiten perros merkir að ekki megi koma inn með hunda."
+  ],
+  "important": [
+   "Að taka á móti gestum heima er recibir, ekki admitir.",
+   "Að ráða í vinnu er contratar: Han contratado a dos cocineros. — Tveir kokkar hafa verið ráðnir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "admite"
+     ],
+     "purple": [
+      "tekið inn"
+     ]
+    },
+    {
+     "blue": [
+      "admitir",
+      "Admito que es verdad."
+     ],
+     "purple": [
+      "viðurkenna"
+     ]
+    },
+    {
+     "blue": [
+      "admitir",
+      "no admite errores"
+     ],
+     "purple": [
+      "leyfa",
+      "leyfir"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "admitido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tekinn inn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "admitió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "viðurkenndi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "admite"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "leyfir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Admito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "viðurkenni"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "admite"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tekur",
+       "inn"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "aceptar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "þiggja",
+       "samþykkja"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "reconocer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "viðurkenna",
+       "þekkja aftur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "recibir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fá",
+       "taka á móti"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "que",
+      "admitir",
+      "en"
+     ],
+     "purple": [
+      "viðurkenna",
+      "taka inn"
+     ]
+    },
+    {
+     "blue": [
+      "No se admiten perros"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "recibir",
+      "admitir"
+     ]
+    },
+    {
+     "blue": [
+      "contratar",
+      "Han contratado a dos cocineros."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:146",
+  "level": "A2",
+  "es": "encargar",
+  "type": "POLY",
+  "translation": "Panta • Fela (einhverjum verk)",
+  "forms": [
+   "encargar",
+   "encargó",
+   "encargué",
+   "encargado"
+  ],
+  "explanation": [
+   "Aðalatriðið: encargar er að panta eitthvað fyrir fram, til dæmis tertu eða bók, og líka að fela einhverjum verk.",
+   "Hlutur er pantaður: encargar una tarta. Manneskju er falið verk: encargar a alguien un trabajo.",
+   "Á undan e er skrifað gu: encargué, hins vegar er skrifað encargó."
+  ],
+  "examples": [
+   {
+    "es": "He encargado una tarta para el sábado.",
+    "lv": "Ég er búinn að panta tertu fyrir laugardaginn."
+   },
+   {
+    "es": "Mi jefa me encargó un informe.",
+    "lv": "Yfirmaður minn fól mér að skrifa skýrslu."
+   },
+   {
+    "es": "Encargué este libro en la librería.",
+    "lv": "Ég pantaði þessa bók í bókabúðinni."
+   },
+   {
+    "es": "Me han encargado comprar las bebidas.",
+    "lv": "Mér hefur verið falið að kaupa drykkina."
+   },
+   {
+    "es": "Podemos encargar la cena por teléfono.",
+    "lv": "Við getum pantað kvöldmatinn í síma."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "pedir",
+    "meaning": "panta (á kaffihúsi); biðja um",
+    "example": "Voy a pedir una ensalada. – Ég ætla að panta salat."
+   },
+   {
+    "word": "mandar",
+    "meaning": "senda; skipa fyrir",
+    "example": "Te mando la foto. – Ég sendi þér myndina."
+   },
+   {
+    "word": "comprar",
+    "meaning": "kaupa",
+    "example": "Compro el pan cada mañana. – Ég kaupi brauð á hverjum morgni."
+   }
+  ],
+  "tip": [
+   "Ef me, te eða le og verk er í setningunni skaltu hugsa um að fela en ef það er vara og dagur sem hennar er þörf um að panta.",
+   "Nafnorðið el encargo hefur líka báðar merkingarnar: pöntun og verkefni."
+  ],
+  "important": [
+   "Við borð á kaffihúsi er sagt pedir, ekki encargar: Quiero pedir un café.",
+   "Með se breytist merkingin: encargarse de algo er að taka eitthvað að sér eða sjá um það."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "encargar"
+     ],
+     "purple": [
+      "panta",
+      "fela"
+     ]
+    },
+    {
+     "blue": [
+      "encargar una tarta",
+      "encargar a alguien un trabajo"
+     ],
+     "purple": [
+      "pantaður",
+      "falið"
+     ]
+    },
+    {
+     "blue": [
+      "e",
+      "gu",
+      "encargué",
+      "encargó"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "encargado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "panta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encargó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fól"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Encargué"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pantaði"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encargado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "falið"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encargar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pantað"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "pedir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "panta",
+       "biðja um"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mandar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "senda",
+       "skipa fyrir"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "comprar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kaupa"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "me",
+      "te",
+      "le"
+     ],
+     "purple": [
+      "fela",
+      "panta"
+     ]
+    },
+    {
+     "blue": [
+      "el encargo"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pedir",
+      "encargar",
+      "Quiero pedir un café."
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "encargarse de algo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:150",
+  "level": "A2",
+  "es": "grabar",
+  "type": "POLY",
+  "translation": "Taka upp • Grafa (í málm, stein)",
+  "forms": [
+   "grabar",
+   "graba",
+   "grabo",
+   "grabado",
+   "grabaron"
+  ],
+  "explanation": [
+   "Aðalatriðið: grabar er að taka upp hljóð eða myndband og líka að grafa stafi í málm, við eða stein.",
+   "Það á bæði við um síma og myndavél: grabar un vídeo — taka upp myndband.",
+   "Sögnin er regluleg: grabo, grabas, graba."
+  ],
+  "examples": [
+   {
+    "es": "¿Puedo grabar la clase con el móvil?",
+    "lv": "Má ég taka tímann upp á símann?"
+   },
+   {
+    "es": "Han grabado sus nombres en los anillos.",
+    "lv": "Þau eru búin að láta grafa nöfnin sín í hringana."
+   },
+   {
+    "es": "El grupo graba un disco nuevo.",
+    "lv": "Hljómsveitin er að taka upp nýja plötu."
+   },
+   {
+    "es": "Quiero grabar una fecha en el reloj.",
+    "lv": "Mig langar að láta grafa dagsetningu í úrið."
+   },
+   {
+    "es": "Grabaron la canción en un día.",
+    "lv": "Þau tóku lagið upp á einum degi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "apuntar",
+    "meaning": "skrifa niður",
+    "example": "Apunta mi número. – Skrifaðu niður númerið mitt."
+   },
+   {
+    "word": "escribir",
+    "meaning": "skrifa",
+    "example": "Escribo un correo. – Ég er að skrifa tölvupóst."
+   },
+   {
+    "word": "rodar",
+    "meaning": "kvikmynda; rúlla",
+    "example": "Ruedan una película en mi calle. – Það er verið að kvikmynda í götunni minni."
+   }
+  ],
+  "tip": [
+   "Ef vídeo, canción eða móvil stendur hjá er það að taka upp en ef það er anillo (hringur) eða piedra (steinn) er það að grafa.",
+   "Hugsunin „að skilja eftir varanleg spor“ tengir báðar merkingarnar."
+  ],
+  "important": [
+   "Að skrifa eitthvað niður á blað er apuntar eða escribir, ekki grabar.",
+   "Upptaka er la grabación: með broddi í eintölu, án hans í fleirtölunni las grabaciones."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "grabar"
+     ],
+     "purple": [
+      "taka upp",
+      "grafa"
+     ]
+    },
+    {
+     "blue": [
+      "grabar un vídeo"
+     ],
+     "purple": [
+      "taka upp"
+     ]
+    },
+    {
+     "blue": [
+      "grabo",
+      "grabas",
+      "graba"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "grabar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "taka",
+       "upp"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "grabado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "grafa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "graba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "taka upp"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "grabar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "grafa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Grabaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tóku",
+       "upp"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "apuntar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skrifa niður"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "escribir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skrifa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "rodar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "kvikmynda",
+       "rúlla"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "vídeo",
+      "canción",
+      "móvil",
+      "anillo",
+      "piedra"
+     ],
+     "purple": [
+      "taka upp",
+      "grafa"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "apuntar",
+      "escribir",
+      "grabar"
+     ]
+    },
+    {
+     "blue": [
+      "la grabación",
+      "las grabaciones"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:159",
+  "level": "A2",
+  "es": "retirarse",
+  "type": "POLY",
+  "translation": "Færa sig, hörfa • Fara á eftirlaun • Draga sig úr (keppni)",
+  "forms": [
+   "retirarse",
+   "retira",
+   "retiró",
+   "retiraron",
+   "retírate"
+  ],
+  "explanation": [
+   "Aðalatriðið: retirarse er að færa sig eða hörfa frá stað eða manneskju.",
+   "Um vinnu er það að fara á eftirlaun eða ljúka ferlinum, um keppni að draga sig úr henni.",
+   "Sögnin er regluleg og er notuð með orðunum me, te, se: me retiro, te retiras, se retira."
+  ],
+  "examples": [
+   {
+    "es": "Retírate de la puerta, por favor.",
+    "lv": "Færðu þig frá dyrunum, takk."
+   },
+   {
+    "es": "Mi abuelo se retiró a los sesenta y cinco años.",
+    "lv": "Afi minn fór á eftirlaun sextíu og fimm ára."
+   },
+   {
+    "es": "La corredora se retiró de la carrera.",
+    "lv": "Hlaupakonan dró sig úr keppninni."
+   },
+   {
+    "es": "Los soldados se retiraron por la noche.",
+    "lv": "Hermennirnir hörfuðu um nóttina."
+   },
+   {
+    "es": "El equipo se retira del torneo.",
+    "lv": "Liðið dregur sig úr mótinu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "jubilarse",
+    "meaning": "fara á eftirlaun",
+    "example": "Mi madre se jubila este año. – Mamma mín fer á eftirlaun í ár."
+   },
+   {
+    "word": "irse",
+    "meaning": "fara burt",
+    "example": "Nos vamos a casa. – Við erum að fara heim."
+   },
+   {
+    "word": "abandonar",
+    "meaning": "yfirgefa",
+    "example": "Abandonó la ciudad. – Hann yfirgaf borgina."
+   }
+  ],
+  "tip": [
+   "Skoðaðu hvað kemur á eftir orðinu de: la carrera eða el torneo — draga sig úr, staður eða dyr — færa sig.",
+   "Ef aldur eða vinna er nefnd í setningunni er yfirleitt átt við að fara á eftirlaun."
+  ],
+  "important": [
+   "Um venjulegan starfsmann er oftar sagt jubilarse; retirarse hentar vel um íþróttamann eða leikara sem lýkur ferlinum.",
+   "Án se er merkingin önnur: retirar dinero — taka út peninga, retirar los platos — taka diskana af borðinu."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "retirarse"
+     ],
+     "purple": [
+      "færa sig",
+      "hörfa"
+     ]
+    },
+    {
+     "purple": [
+      "fara á eftirlaun",
+      "draga sig úr"
+     ]
+    },
+    {
+     "blue": [
+      "me",
+      "te",
+      "se",
+      "me retiro",
+      "te retiras",
+      "se retira"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Retírate"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Færðu þig"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "retiró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fór á eftirlaun"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "retiró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dró sig úr"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "retiraron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hörfuðu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "retira"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dregur sig úr"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "jubilarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fara á eftirlaun"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "irse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fara burt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "abandonar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "yfirgefa"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de",
+      "la carrera",
+      "el torneo"
+     ],
+     "purple": [
+      "draga sig úr",
+      "færa sig"
+     ]
+    },
+    {
+     "purple": [
+      "fara á eftirlaun"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "jubilarse",
+      "retirarse"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "retirar dinero",
+      "retirar los platos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:169",
+  "level": "A2",
+  "es": "mudarse",
+  "type": "POLY",
+  "translation": "Flytja • Skipta um föt",
+  "forms": [
+   "mudarse",
+   "mudo",
+   "muda",
+   "mudamos",
+   "mudaron"
+  ],
+  "explanation": [
+   "Aðalatriðið: mudarse er yfirleitt að flytja á annan stað.",
+   "Með orðunum de ropa (föt) er það að skipta um föt: mudarse de ropa.",
+   "Sögnin er regluleg og alltaf með orðunum me, te, se, nos, os: me mudo, nos mudamos."
+  ],
+  "examples": [
+   {
+    "es": "Nos mudamos a un piso más grande.",
+    "lv": "Við erum að flytja í stærri íbúð."
+   },
+   {
+    "es": "Después del trabajo se muda de ropa.",
+    "lv": "Eftir vinnu skiptir hann um föt."
+   },
+   {
+    "es": "Mis tíos se mudaron a Bilbao.",
+    "lv": "Frænka mín og frændi fluttu til Bilbao."
+   },
+   {
+    "es": "Estoy mojado, tengo que mudarme de ropa.",
+    "lv": "Ég er blautur, ég þarf að skipta um föt."
+   },
+   {
+    "es": "¿Cuándo te mudas a la casa nueva?",
+    "lv": "Hvenær flyturðu í nýja húsið?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cambiarse",
+    "meaning": "skipta um föt",
+    "example": "Me cambio y salimos. – Ég skipti um föt og svo förum við út."
+   },
+   {
+    "word": "la mudanza",
+    "meaning": "flutningur",
+    "example": "La mudanza es el sábado. – Flutningurinn er á laugardaginn."
+   },
+   {
+    "word": "vivir",
+    "meaning": "búa",
+    "example": "Vivimos cerca del puerto. – Við búum nálægt höfninni."
+   }
+  ],
+  "tip": [
+   "Ef a og staður kemur á eftir orðinu mudarse er það að flytja en ef de ropa kemur á eftir er það að skipta um föt.",
+   "Báðum merkingunum er sameiginleg breyting: þú skiptir um hús eða skiptir um föt."
+  ],
+  "important": [
+   "Í daglegu tali er yfirleitt sagt cambiarse um að skipta um föt; mudarse de ropa heyrist sjaldnar.",
+   "Ekki gleyma me, te, se: Me mudo a Sevilla, ekki „Mudo a Sevilla“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "mudarse"
+     ],
+     "purple": [
+      "flytja"
+     ]
+    },
+    {
+     "blue": [
+      "de ropa",
+      "mudarse de ropa"
+     ],
+     "purple": [
+      "skipta um föt"
+     ]
+    },
+    {
+     "blue": [
+      "me",
+      "te",
+      "se",
+      "nos",
+      "os",
+      "me mudo",
+      "nos mudamos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "mudamos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "flytja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "muda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skiptir",
+       "um föt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mudaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fluttu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mudarme"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skipta um föt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mudas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "flyturðu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "cambiarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skipta um föt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la mudanza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "flutningur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vivir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "búa"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a",
+      "mudarse",
+      "de ropa"
+     ],
+     "purple": [
+      "flytja",
+      "skipta um föt"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "cambiarse",
+      "mudarse de ropa"
+     ],
+     "purple": [
+      "skipta um föt"
+     ]
+    },
+    {
+     "blue": [
+      "me",
+      "te",
+      "se",
+      "Me mudo a Sevilla"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:187",
+  "level": "A2",
+  "es": "la pista",
+  "type": "POLY",
+  "translation": "Braut, völlur • Slóð, vísbending • Flugbraut",
+  "forms": [
+   "pista",
+   "pistas"
+  ],
+  "explanation": [
+   "Aðalatriðið: pista er staður fyrir íþróttir eða dans: skíðabraut, tennisvöllur, dansgólf.",
+   "Í rannsókn eða leik er una pista vísbending sem hjálpar til að finna svarið en á veiðum er það slóð dýrs.",
+   "Á flugvelli er la pista flugbraut þar sem flugvélar taka á loft og lenda."
+  ],
+  "examples": [
+   {
+    "es": "Esta pista de esquí es muy fácil.",
+    "lv": "Þessi skíðabraut er mjög auðveld."
+   },
+   {
+    "es": "La policía tiene una pista nueva.",
+    "lv": "Lögreglan er með nýja vísbendingu."
+   },
+   {
+    "es": "El avión ya está en la pista.",
+    "lv": "Flugvélin er komin á flugbrautina."
+   },
+   {
+    "es": "Hay dos pistas de tenis en el parque.",
+    "lv": "Það eru tveir tennisvellir í garðinum."
+   },
+   {
+    "es": "El perro sigue la pista del zorro.",
+    "lv": "Hundurinn rekur slóð refsins."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el campo",
+    "meaning": "völlur (fyrir fótbolta); sveit",
+    "example": "El campo de fútbol está cerrado. – Fótboltavöllurinn er lokaður."
+   },
+   {
+    "word": "la huella",
+    "meaning": "fótspor",
+    "example": "Hay huellas en la nieve. – Það eru fótspor í snjónum."
+   },
+   {
+    "word": "el camino",
+    "meaning": "vegur, stígur",
+    "example": "Este camino va al río. – Þessi stígur liggur að ánni."
+   }
+  ],
+  "tip": [
+   "Skoðaðu hvað kemur á eftir orðinu de: pista de esquí — braut, pista de tenis — völlur, pista de aterrizaje — flugbraut til lendingar.",
+   "Þegar gáta er leyst má biðja: Dame una pista. — Gefðu mér vísbendingu."
+  ],
+  "important": [
+   "Fótboltavöllur er el campo, ekki la pista.",
+   "Orðið er kvenkyns: la pista, una pista."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pista"
+     ],
+     "purple": [
+      "skíðabraut",
+      "tennisvöllur"
+     ]
+    },
+    {
+     "blue": [
+      "una pista"
+     ],
+     "purple": [
+      "vísbending",
+      "slóð"
+     ]
+    },
+    {
+     "blue": [
+      "la pista"
+     ],
+     "purple": [
+      "flugbraut"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pista"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skíðabraut"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pista"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vísbendingu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pista"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "flugbrautina"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pistas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tennisvellir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pista"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "slóð"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el campo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "völlur",
+       "sveit"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la huella"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fótspor"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el camino"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vegur",
+       "stígur"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de",
+      "pista de esquí",
+      "pista de tenis",
+      "pista de aterrizaje"
+     ],
+     "purple": [
+      "braut",
+      "völlur",
+      "flugbraut"
+     ]
+    },
+    {
+     "blue": [
+      "Dame una pista."
+     ],
+     "purple": [
+      "vísbendingu"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el campo",
+      "la pista"
+     ]
+    },
+    {
+     "blue": [
+      "la pista",
+      "una pista"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:213",
+  "level": "A2",
+  "es": "atender",
+  "type": "POLY",
+  "translation": "Afgreiða • Fylgjast með • Hlúa að",
+  "forms": [
+   "atender",
+   "atiendo",
+   "atiende",
+   "atienden",
+   "atendemos",
+   "atendió"
+  ],
+  "explanation": [
+   "Aðalatriðið: í búð eða á veitingastað er atender að afgreiða viðskiptavin, á sjúkrahúsi er það að hlúa að sjúklingi.",
+   "Í kennslustund og samtali er atender að hlusta og fylgjast með: atender a la profesora.",
+   "Í nútíð breytist e oft í ie: atiendo, atiende, atienden, hins vegar er sagt atendemos."
+  ],
+  "examples": [
+   {
+    "es": "¿Ya le atienden?",
+    "lv": "Er verið að afgreiða þig?"
+   },
+   {
+    "es": "La enfermera atiende a los heridos.",
+    "lv": "Hjúkrunarfræðingurinn hlúir að særða fólkinu."
+   },
+   {
+    "es": "Atiende un momento, esto es importante.",
+    "lv": "Fylgstu aðeins með, þetta er mikilvægt."
+   },
+   {
+    "es": "Un camarero muy simpático nos atendió.",
+    "lv": "Mjög viðkunnanlegur þjónn afgreiddi okkur."
+   },
+   {
+    "es": "En clase tienes que atender más.",
+    "lv": "Þú þarft að fylgjast betur með í tímum."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "servir",
+    "meaning": "bera fram; nýtast",
+    "example": "El camarero sirve la sopa. – Þjónninn ber súpuna fram."
+   },
+   {
+    "word": "cuidar",
+    "meaning": "annast; gæta",
+    "example": "Cuido a mis nietos los lunes. – Ég gæti barnabarnanna minna á mánudögum."
+   },
+   {
+    "word": "esperar",
+    "meaning": "bíða; vona",
+    "example": "Espero el autobús. – Ég er að bíða eftir strætó."
+   }
+  ],
+  "tip": [
+   "Skoðaðu hver gerir það: el camarero — afgreiðir, la enfermera — hlúir að, el alumno — fylgist með.",
+   "Atender el teléfono merkir að svara í símann."
+  ],
+  "important": [
+   "Atender merkir ekki „bíða“: að bíða er esperar.",
+   "Rétt er atiendo, ekki „atendo“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "atender"
+     ],
+     "purple": [
+      "afgreiða",
+      "hlúa að"
+     ]
+    },
+    {
+     "blue": [
+      "atender",
+      "atender a la profesora"
+     ],
+     "purple": [
+      "fylgjast með"
+     ]
+    },
+    {
+     "blue": [
+      "e",
+      "ie",
+      "atiendo",
+      "atiende",
+      "atienden",
+      "atendemos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "atienden"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "afgreiða"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atiende"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hlúir að"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Atiende"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Fylgstu",
+       "með"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atendió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "afgreiddi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "atender"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fylgjast",
+       "með"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "servir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bera fram",
+       "nýtast"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cuidar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "annast",
+       "gæta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "esperar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bíða",
+       "vona"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el camarero",
+      "la enfermera",
+      "el alumno"
+     ],
+     "purple": [
+      "afgreiðir",
+      "hlúir að",
+      "fylgist með"
+     ]
+    },
+    {
+     "blue": [
+      "Atender el teléfono"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Atender",
+      "esperar"
+     ]
+    },
+    {
+     "blue": [
+      "atiendo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:221",
+  "level": "A2",
+  "es": "recordar",
+  "type": "POLY",
+  "translation": "Muna • Minna á",
+  "forms": [
+   "recordar",
+   "recuerdo",
+   "recuerda",
+   "recordamos"
+  ],
+  "explanation": [
+   "Aðalatriðið: ef þú hugsar sjálfur er recordar að muna en ef þú segir öðrum eitthvað er það að minna á.",
+   "Að minna einhvern á eitthvað er recordar algo a alguien og þess vegna fylgir oft me, te, le: Te recuerdo la hora.",
+   "Í nútíð breytist o oft í ue: recuerdo, recuerda, hins vegar er sagt recordamos."
+  ],
+  "examples": [
+   {
+    "es": "No recuerdo su nombre.",
+    "lv": "Ég man ekki hvað hún heitir."
+   },
+   {
+    "es": "Te recuerdo que mañana no hay clase.",
+    "lv": "Ég minni þig á að á morgun er engin kennsla."
+   },
+   {
+    "es": "¿Recuerdas nuestro primer viaje?",
+    "lv": "Manstu eftir fyrstu ferðinni okkar?"
+   },
+   {
+    "es": "Recuérdame la fecha, por favor.",
+    "lv": "Minntu mig á dagsetninguna, takk."
+   },
+   {
+    "es": "Esta canción me recuerda a mi infancia.",
+    "lv": "Þetta lag minnir mig á æsku mína."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "acordarse de",
+    "meaning": "muna eftir",
+    "example": "No me acuerdo de la dirección. – Ég man ekki heimilisfangið."
+   },
+   {
+    "word": "olvidar",
+    "meaning": "gleyma",
+    "example": "He olvidado el paraguas. – Ég gleymdi regnhlífinni."
+   },
+   {
+    "word": "el recuerdo",
+    "meaning": "minning; minjagripur",
+    "example": "Es un recuerdo de Toledo. – Þetta er minjagripur frá Toledo."
+   }
+  ],
+  "tip": [
+   "Ef me, te eða le er í setningunni er það yfirleitt að minna á, án þeirra er það að muna.",
+   "Me recuerda a er notað ef einhver líkist öðrum: Me recuerdas a mi hermano. — Þú minnir mig á bróður minn."
+  ],
+  "important": [
+   "Segðu recordar algo án orðsins de, hins vegar er acordarse de algo með orðinu de.",
+   "Rétt er recuerdo, ekki „recordo“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "recordar"
+     ],
+     "purple": [
+      "muna",
+      "minna á"
+     ]
+    },
+    {
+     "blue": [
+      "recordar algo a alguien",
+      "me",
+      "te",
+      "le",
+      "Te recuerdo la hora."
+     ],
+     "purple": [
+      "minna",
+      "á"
+     ]
+    },
+    {
+     "blue": [
+      "o",
+      "ue",
+      "recuerdo",
+      "recuerda",
+      "recordamos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "recuerdo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "man"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "recuerdo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "minni",
+       "á"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Recuerdas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Manstu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Recuérdame"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Minntu",
+       "á"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "recuerda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "minnir",
+       "á"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "acordarse de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "muna eftir"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "olvidar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gleyma"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el recuerdo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "minning",
+       "minjagripur"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "me",
+      "te",
+      "le"
+     ],
+     "purple": [
+      "minna á",
+      "muna"
+     ]
+    },
+    {
+     "blue": [
+      "Me recuerda a",
+      "Me recuerdas a mi hermano."
+     ],
+     "purple": [
+      "minnir",
+      "á"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "recordar algo",
+      "de",
+      "acordarse de algo"
+     ]
+    },
+    {
+     "blue": [
+      "recuerdo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:224",
+  "level": "A2",
+  "es": "conocido",
+  "type": "POLY",
+  "translation": "Þekktur • Kunningi",
+  "forms": [
+   "conocido",
+   "conocida",
+   "conocidos",
+   "conocidas"
+  ],
+  "explanation": [
+   "Aðalatriðið: lýsingarorðið conocido merkir þekktur, sá sem margir vita um, en nafnorðið er kunningi.",
+   "Karlkyns kunningi er un conocido, kvenkyns una conocida.",
+   "Orðið er dregið af sögninni conocer (þekkja) og lagar sig að nafnorðinu: una canción conocida, unos actores conocidos."
+  ],
+  "examples": [
+   {
+    "es": "Es un actor muy conocido.",
+    "lv": "Hann er mjög þekktur leikari."
+   },
+   {
+    "es": "Ayer vi a un conocido en el tren.",
+    "lv": "Í gær sá ég kunningja minn í lestinni."
+   },
+   {
+    "es": "Este pueblo es conocido por su queso.",
+    "lv": "Þetta þorp er þekkt fyrir ostinn sinn."
+   },
+   {
+    "es": "Una conocida de mi madre vende su coche.",
+    "lv": "Kunningjakona mömmu er að selja bílinn sinn."
+   },
+   {
+    "es": "Cantaron dos canciones muy conocidas.",
+    "lv": "Þau sungu tvö mjög þekkt lög."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "famoso",
+    "meaning": "frægur",
+    "example": "Es una cantante famosa. – Hún er fræg söngkona."
+   },
+   {
+    "word": "el amigo",
+    "meaning": "vinur",
+    "example": "Mi mejor amigo vive en Francia. – Besti vinur minn býr í Frakklandi."
+   },
+   {
+    "word": "desconocido",
+    "meaning": "óþekktur",
+    "example": "Me llamó un número desconocido. – Það var hringt í mig úr óþekktu númeri."
+   }
+  ],
+  "tip": [
+   "Ef un, una eða mis stendur á undan og ekkert annað nafnorð á eftir er það kunningi: un conocido mío.",
+   "Kunningi er ekki eins náinn og vinur: No es mi amigo, es un conocido."
+  ],
+  "important": [
+   "Að vera þekktur fyrir eitthvað er conocido por, ekki „conocido con“: conocido por sus vinos.",
+   "Eiginleikinn er táknaður með sögninni ser: Es muy conocido en España."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "conocido"
+     ],
+     "purple": [
+      "þekktur",
+      "kunningi"
+     ]
+    },
+    {
+     "blue": [
+      "un conocido",
+      "una conocida"
+     ],
+     "purple": [
+      "kunningi"
+     ]
+    },
+    {
+     "blue": [
+      "conocer",
+      "una canción conocida",
+      "unos actores conocidos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "conocido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "þekktur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conocido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kunningja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conocido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "þekkt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conocida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kunningjakona"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "conocidas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "þekkt"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "famoso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "frægur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el amigo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vinur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "desconocido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "óþekktur"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "un",
+      "una",
+      "mis",
+      "un conocido mío"
+     ],
+     "purple": [
+      "kunningi"
+     ]
+    },
+    {
+     "blue": [
+      "No es mi amigo, es un conocido."
+     ],
+     "purple": [
+      "Kunningi"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "conocido por",
+      "conocido por sus vinos"
+     ],
+     "purple": [
+      "þekktur"
+     ]
+    },
+    {
+     "blue": [
+      "ser",
+      "Es muy conocido en España."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:272",
+  "level": "A2",
+  "es": "el suelo",
+  "type": "POLY",
+  "translation": "Gólf • Jörð, jarðvegur",
+  "forms": [
+   "suelo"
+  ],
+  "explanation": [
+   "Aðalatriðið: suelo er það sem er undir fótum manns: innandyra gólf, utandyra jörð.",
+   "Í landbúnaði er suelo jarðvegur sem plöntur vaxa í: un suelo pobre — rýr jarðvegur.",
+   "Hvar? — en el suelo. Hvaðan? — del suelo: Recoge los papeles del suelo."
+  ],
+  "examples": [
+   {
+    "es": "Friego el suelo de la cocina.",
+    "lv": "Ég er að skúra gólfið í eldhúsinu."
+   },
+   {
+    "es": "El suelo del bosque está mojado.",
+    "lv": "Jörðin í skóginum er blaut."
+   },
+   {
+    "es": "El niño juega en el suelo de su habitación.",
+    "lv": "Barnið leikur sér á gólfinu í herberginu sínu."
+   },
+   {
+    "es": "La manzana cayó al suelo.",
+    "lv": "Eplið datt á jörðina."
+   },
+   {
+    "es": "En este suelo crecen bien las patatas.",
+    "lv": "Kartöflur vaxa vel í þessum jarðvegi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la tierra",
+    "meaning": "jörð; mold",
+    "example": "Compramos tierra para las plantas. – Við keyptum mold fyrir plönturnar."
+   },
+   {
+    "word": "el techo",
+    "meaning": "loft; þak",
+    "example": "El techo es muy alto. – Loftið er mjög hátt."
+   },
+   {
+    "word": "el piso",
+    "meaning": "íbúð; hæð",
+    "example": "Vive en el segundo piso. – Hún býr á þriðju hæð."
+   }
+  ],
+  "tip": [
+   "Innanhúss skaltu þýða með gólf, í skógi eða úti á götu með jörð.",
+   "Andstæðan innanhúss er el techo (loft): del suelo al techo — frá gólfi til lofts."
+  ],
+  "important": [
+   "Reikistjarnan Jörð er la Tierra, ekki „el suelo“.",
+   "Ekki rugla el suelo saman við mynd af sögninni soler: Suelo comer a las dos. — Ég borða yfirleitt hádegismat klukkan tvö."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "suelo"
+     ],
+     "purple": [
+      "gólf",
+      "jörð"
+     ]
+    },
+    {
+     "blue": [
+      "suelo",
+      "un suelo pobre"
+     ],
+     "purple": [
+      "jarðvegur"
+     ]
+    },
+    {
+     "blue": [
+      "en el suelo",
+      "del suelo",
+      "Recoge los papeles del suelo."
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "suelo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gólfið"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suelo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Jörðin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suelo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gólfinu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suelo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jörðina"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suelo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "jarðvegi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la tierra"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "jörð",
+       "mold"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el techo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "loft",
+       "þak"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el piso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "íbúð",
+       "hæð"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "gólf",
+      "jörð"
+     ]
+    },
+    {
+     "blue": [
+      "el techo",
+      "del suelo al techo"
+     ],
+     "purple": [
+      "gólfi"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la Tierra"
+     ]
+    },
+    {
+     "blue": [
+      "el suelo",
+      "soler",
+      "Suelo comer a las dos."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:297",
+  "level": "A2",
+  "es": "la librería",
+  "type": "POLY",
+  "translation": "Bókabúð • Bókahilla",
+  "forms": [
+   "librería",
+   "librerías"
+  ],
+  "explanation": [
+   "Aðalatriðið: librería er bókabúð — verslun þar sem bækur eru seldar.",
+   "Á heimili er una librería bókahilla — húsgagn þar sem bækur standa.",
+   "Staðurinn sýnir merkinguna: ir a la librería — fara í bókabúð, la librería del salón — bókahillan í stofunni."
+  ],
+  "examples": [
+   {
+    "es": "Compré este diccionario en una librería.",
+    "lv": "Ég keypti þessa orðabók í bókabúð."
+   },
+   {
+    "es": "La librería del salón es de madera.",
+    "lv": "Bókahillan í stofunni er úr tré."
+   },
+   {
+    "es": "La librería abre a las diez.",
+    "lv": "Bókabúðin opnar klukkan tíu."
+   },
+   {
+    "es": "Necesito una librería más grande para mi habitación.",
+    "lv": "Mig vantar stærri bókahillu í herbergið mitt."
+   },
+   {
+    "es": "En mi barrio hay dos librerías.",
+    "lv": "Í hverfinu mínu eru tvær bókabúðir."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la biblioteca",
+    "meaning": "bókasafn",
+    "example": "Saco libros de la biblioteca. – Ég fæ bækur að láni á bókasafninu."
+   },
+   {
+    "word": "la estantería",
+    "meaning": "hilla",
+    "example": "La estantería está llena de libros. – Hillan er full af bókum."
+   },
+   {
+    "word": "la papelería",
+    "meaning": "ritfangaverslun",
+    "example": "Compro los cuadernos en la papelería. – Ég kaupi stílabækurnar í ritfangaversluninni."
+   }
+  ],
+  "tip": [
+   "Í bókabúð kaupirðu bækur, á bókasafni færðu þær að láni: comprar en la librería, sacar de la biblioteca.",
+   "Heiti margra verslana hafa viðskeytið -ería: panadería (bakarí), zapatería (skóbúð), librería."
+  ],
+  "important": [
+   "Bókasafn er ekki la librería heldur la biblioteca.",
+   "Orðið er skrifað með broddi yfir í: librería, librerías."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "librería"
+     ],
+     "purple": [
+      "bókabúð"
+     ]
+    },
+    {
+     "blue": [
+      "una librería"
+     ],
+     "purple": [
+      "bókahilla"
+     ]
+    },
+    {
+     "blue": [
+      "ir a la librería",
+      "la librería del salón"
+     ],
+     "purple": [
+      "bókabúð",
+      "bókahillan"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "librería"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bókabúð"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "librería"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Bókahillan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "librería"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Bókabúðin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "librería"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bókahillu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "librerías"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bókabúðir"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la biblioteca"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bókasafn"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la estantería"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hilla"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la papelería"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ritfangaverslun"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "comprar en la librería",
+      "sacar de la biblioteca"
+     ],
+     "purple": [
+      "bókabúð"
+     ]
+    },
+    {
+     "blue": [
+      "-ería",
+      "panadería",
+      "zapatería",
+      "librería"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la librería",
+      "la biblioteca"
+     ]
+    },
+    {
+     "blue": [
+      "í",
+      "librería",
+      "librerías"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:307",
+  "level": "A2",
+  "es": "el carácter",
+  "type": "POLY",
+  "translation": "Skapgerð • Tákn (stafur)",
+  "forms": [
+   "carácter",
+   "caracteres"
+  ],
+  "explanation": [
+   "Aðalatriðið: carácter er skapgerð manneskju en í texta eða tölvu er það tákn: bókstafur, tölustafur eða annað merki.",
+   "Tákn eru yfirleitt nefnd í fleirtölu: ocho caracteres — átta tákn.",
+   "Í fleirtölu færist áherslan og broddurinn hverfur: el carácter, los caracteres."
+  ],
+  "examples": [
+   {
+    "es": "Mi hermana tiene un carácter muy alegre.",
+    "lv": "Systir mín er með mjög glaðlynda skapgerð."
+   },
+   {
+    "es": "La contraseña debe tener ocho caracteres.",
+    "lv": "Í lykilorðinu þurfa að vera átta tákn."
+   },
+   {
+    "es": "Mi abuela tiene mucho carácter.",
+    "lv": "Amma mín er með mjög ákveðna skapgerð."
+   },
+   {
+    "es": "Falta un carácter en el código.",
+    "lv": "Það vantar eitt tákn í kóðann."
+   },
+   {
+    "es": "Los dos hermanos tienen caracteres muy distintos.",
+    "lv": "Bræðurnir tveir hafa mjög ólíka skapgerð."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la letra",
+    "meaning": "bókstafur; rithönd",
+    "example": "La palabra tiene cinco letras. – Í orðinu eru fimm bókstafir."
+   },
+   {
+    "word": "la personalidad",
+    "meaning": "persónuleiki",
+    "example": "Tiene una personalidad fuerte. – Hún er með sterkan persónuleika."
+   },
+   {
+    "word": "el personaje",
+    "meaning": "persóna (í sögu)",
+    "example": "El personaje principal es un médico. – Aðalpersónan er læknir."
+   }
+  ],
+  "tip": [
+   "Ef buen, mal eða manneskja er nefnd er það skapgerð en ef það er tala, lykilorð eða texti er það tákn.",
+   "Orðasambandið tener mucho carácter merkir að hafa ákveðna skapgerð."
+  ],
+  "important": [
+   "Fleirtalan er caracteres, ekki „carácteres“.",
+   "Persóna í kvikmynd eða bók er el personaje, ekki el carácter."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "carácter"
+     ],
+     "purple": [
+      "skapgerð",
+      "tákn"
+     ]
+    },
+    {
+     "blue": [
+      "ocho caracteres"
+     ],
+     "purple": [
+      "Tákn",
+      "tákn"
+     ]
+    },
+    {
+     "blue": [
+      "el carácter",
+      "los caracteres"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "carácter"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skapgerð"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "caracteres"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tákn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carácter"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skapgerð"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carácter"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tákn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "caracteres"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skapgerð"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la letra"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bókstafur",
+       "rithönd"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la personalidad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "persónuleiki"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el personaje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "persóna"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "buen",
+      "mal"
+     ],
+     "purple": [
+      "skapgerð",
+      "tákn"
+     ]
+    },
+    {
+     "blue": [
+      "tener mucho carácter"
+     ],
+     "purple": [
+      "skapgerð"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "caracteres"
+     ]
+    },
+    {
+     "blue": [
+      "el personaje",
+      "el carácter"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:315",
+  "level": "A2",
+  "es": "presente",
+  "type": "POLY",
+  "translation": "Viðstaddur • Nútíð • Gjöf",
+  "forms": [
+   "presente",
+   "presentes"
+  ],
+  "explanation": [
+   "Aðalatriðið: estar presente merkir að vera viðstaddur og presente er viðstaddur.",
+   "Nafnorðið el presente er nútíð — bæði tíminn sem við lifum á og tíð sagna í málfræði.",
+   "Í hátíðlegu máli er un presente gjöf."
+  ],
+  "examples": [
+   {
+    "es": "Todos los alumnos están presentes.",
+    "lv": "Allir nemendurnir eru viðstaddir."
+   },
+   {
+    "es": "Hay que vivir en el presente.",
+    "lv": "Það þarf að lifa í nútíðinni."
+   },
+   {
+    "es": "El alcalde recibió un presente de los niños.",
+    "lv": "Borgarstjórinn fékk gjöf frá börnunum."
+   },
+   {
+    "es": "El médico estuvo presente en la reunión.",
+    "lv": "Læknirinn var viðstaddur fundinn."
+   },
+   {
+    "es": "Escribe el verbo en presente.",
+    "lv": "Skrifaðu sögnina í nútíð."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ausente",
+    "meaning": "fjarverandi",
+    "example": "Hoy hay dos alumnos ausentes. – Í dag eru tveir nemendur fjarverandi."
+   },
+   {
+    "word": "el regalo",
+    "meaning": "gjöf",
+    "example": "Tengo un regalo para ti. – Ég er með gjöf handa þér."
+   },
+   {
+    "word": "el futuro",
+    "meaning": "framtíð",
+    "example": "Nadie conoce el futuro. – Enginn þekkir framtíðina."
+   }
+  ],
+  "tip": [
+   "Með sögninni estar er merkingin viðstaddur, með orðunum en el eða en um tíma er það nútíð.",
+   "Tíðirnar saman: el pasado (fortíð), el presente (nútíð), el futuro (framtíð)."
+  ],
+  "important": [
+   "Í daglegu tali er gjöf el regalo; presente í þessari merkingu hljómar mjög hátíðlega.",
+   "„Að vera viðstaddur“ er estar presente, ekki „ser presente“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "estar presente",
+      "presente"
+     ],
+     "purple": [
+      "viðstaddur"
+     ]
+    },
+    {
+     "blue": [
+      "el presente"
+     ],
+     "purple": [
+      "nútíð"
+     ]
+    },
+    {
+     "blue": [
+      "un presente"
+     ],
+     "purple": [
+      "gjöf"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "presentes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "viðstaddir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "presente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nútíðinni"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "presente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gjöf"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "presente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "viðstaddur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "presente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nútíð"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ausente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fjarverandi"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el regalo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gjöf"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el futuro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "framtíð"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "estar",
+      "en el",
+      "en"
+     ],
+     "purple": [
+      "viðstaddur",
+      "nútíð"
+     ]
+    },
+    {
+     "blue": [
+      "el pasado",
+      "el presente",
+      "el futuro"
+     ],
+     "purple": [
+      "nútíð"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el regalo",
+      "presente"
+     ],
+     "purple": [
+      "gjöf"
+     ]
+    },
+    {
+     "blue": [
+      "estar presente"
+     ],
+     "purple": [
+      "viðstaddur"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:324",
+  "level": "A2",
+  "es": "encima",
+  "type": "POLY",
+  "translation": "Ofan á • Í ofanálag",
+  "forms": [
+   "encima"
+  ],
+  "explanation": [
+   "Aðalatriðið: encima merkir ofan á en í samtali líka í ofanálag þegar eitthvað bætist við.",
+   "Á undan nafnorði þarf de: encima de la mesa — ofan á borðinu. Án nafnorðs er ekkert de: Ponlo encima.",
+   "Merkingin í ofanálag er notuð þegar eitthvað pirrar mann: y encima — „og svo í ofanálag“."
+  ],
+  "examples": [
+   {
+    "es": "El gato duerme encima de la cama.",
+    "lv": "Kötturinn sefur ofan á rúminu."
+   },
+   {
+    "es": "Llega tarde y encima se enfada.",
+    "lv": "Hann kemur of seint og er svo reiður í ofanálag."
+   },
+   {
+    "es": "Pon la manta encima.",
+    "lv": "Settu teppið ofan á."
+   },
+   {
+    "es": "El hotel es caro y encima está sucio.",
+    "lv": "Hótelið er dýrt og í ofanálag skítugt."
+   },
+   {
+    "es": "Hay una caja encima del armario.",
+    "lv": "Það er kassi ofan á skápnum."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "debajo",
+    "meaning": "undir; fyrir neðan",
+    "example": "Las zapatillas están debajo de la cama. – Inniskórnir eru undir rúminu."
+   },
+   {
+    "word": "sobre",
+    "meaning": "á; um",
+    "example": "El libro está sobre la mesa. – Bókin er á borðinu."
+   },
+   {
+    "word": "además",
+    "meaning": "auk þess",
+    "example": "El piso es barato y, además, céntrico. – Íbúðin er ódýr og auk þess miðsvæðis."
+   }
+  ],
+  "tip": [
+   "Ef de og hlutur kemur á eftir merkir það ofan á en ef y og kvörtun fylgir merkir það í ofanálag.",
+   "Llevar algo encima merkir að vera með eitthvað á sér: No llevo dinero encima. — Ég er ekki með peninga á mér."
+  ],
+  "important": [
+   "Ekki gleyma de: encima de la silla, ekki „encima la silla“.",
+   "Además hentar betur um góðar fréttir; encima lýsir yfirleitt óánægju."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "encima"
+     ],
+     "purple": [
+      "ofan á",
+      "í ofanálag"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "encima de la mesa",
+      "Ponlo encima."
+     ],
+     "purple": [
+      "ofan á"
+     ]
+    },
+    {
+     "blue": [
+      "y encima"
+     ],
+     "purple": [
+      "í ofanálag"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "encima"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ofan á"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encima"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "í ofanálag"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encima"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ofan á"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encima"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "í ofanálag"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encima"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ofan á"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "debajo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "undir",
+       "fyrir neðan"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sobre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "á",
+       "um"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "además"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "auk þess"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de",
+      "y"
+     ],
+     "purple": [
+      "ofan á",
+      "í ofanálag"
+     ]
+    },
+    {
+     "blue": [
+      "Llevar algo encima",
+      "No llevo dinero encima."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "de",
+      "encima de la silla"
+     ]
+    },
+    {
+     "blue": [
+      "Además",
+      "encima"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:341",
+  "level": "A2",
+  "es": "grueso",
+  "type": "POLY",
+  "translation": "Þykkur • Gildur, þrekinn",
+  "forms": [
+   "grueso",
+   "gruesa",
+   "gruesos",
+   "gruesas"
+  ],
+  "explanation": [
+   "Aðalatriðið: um bók, vegg eða föt merkir grueso þykkur, um trjástofn eða reipi gildur og um manneskju þrekinn.",
+   "Um manneskju hljómar grueso kurteislegar en orðið gordo.",
+   "Orðið lagar sig að nafnorðinu: grueso, gruesa, gruesos, gruesas."
+  ],
+  "examples": [
+   {
+    "es": "Es un libro muy grueso.",
+    "lv": "Þetta er mjög þykk bók."
+   },
+   {
+    "es": "Este árbol tiene el tronco grueso.",
+    "lv": "Þetta tré er með gildan stofn."
+   },
+   {
+    "es": "Las paredes del castillo son gruesas.",
+    "lv": "Veggir kastalans eru þykkir."
+   },
+   {
+    "es": "Un señor grueso se sentó a mi lado.",
+    "lv": "Þrekinn maður settist við hliðina á mér."
+   },
+   {
+    "es": "Ponte unos calcetines gruesos.",
+    "lv": "Farðu í þykka sokka."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "gordo",
+    "meaning": "feitur",
+    "example": "Mi gato está muy gordo. – Kötturinn minn er mjög feitur."
+   },
+   {
+    "word": "espeso",
+    "meaning": "þykkur (um vökva)",
+    "example": "La salsa está muy espesa. – Sósan er mjög þykk."
+   },
+   {
+    "word": "fino",
+    "meaning": "þunnur; fíngerður",
+    "example": "Necesito papel fino. – Mig vantar þunnan pappír."
+   }
+  ],
+  "tip": [
+   "Flatir hlutir eru á íslensku þykkir og sívalir hlutir gildir; á spænsku á grueso við um hvort tveggja.",
+   "Andstæðan um hluti er fino (þunnur), um manneskju delgado (grannur)."
+  ],
+  "important": [
+   "Þykk súpa er espesa, ekki gruesa.",
+   "Ekki rugla saman grueso og grande: „stór“ er grande."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "grueso"
+     ],
+     "purple": [
+      "þykkur",
+      "gildur",
+      "þrekinn"
+     ]
+    },
+    {
+     "blue": [
+      "grueso",
+      "gordo"
+     ]
+    },
+    {
+     "blue": [
+      "grueso",
+      "gruesa",
+      "gruesos",
+      "gruesas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "grueso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "þykk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "grueso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gildan"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gruesas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "þykkir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "grueso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Þrekinn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gruesos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "þykka"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "gordo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "feitur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "espeso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "þykkur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "fino"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "þunnur",
+       "fíngerður"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "grueso"
+     ],
+     "purple": [
+      "þykkir",
+      "gildir"
+     ]
+    },
+    {
+     "blue": [
+      "fino",
+      "delgado"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "espesa",
+      "gruesa"
+     ]
+    },
+    {
+     "blue": [
+      "grueso",
+      "grande"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:353",
+  "level": "A2",
+  "es": "girar",
+  "type": "POLY",
+  "translation": "Snúa, snúast • Beygja • Millifæra",
+  "forms": [
+   "girar",
+   "gira",
+   "giran",
+   "giras"
+  ],
+  "explanation": [
+   "Aðalatriðið: girar er að snúa einhverju eða snúast sjálfur.",
+   "Þegar vísað er til vegar er girar að beygja: girar a la derecha — beygja til hægri.",
+   "Um peninga er girar að millifæra: girar dinero a alguien."
+  ],
+  "examples": [
+   {
+    "es": "Gira la llave dos veces.",
+    "lv": "Snúðu lyklinum tvisvar."
+   },
+   {
+    "es": "En el semáforo gira a la izquierda.",
+    "lv": "Beygðu til vinstri við umferðarljósin."
+   },
+   {
+    "es": "La Luna gira alrededor de la Tierra.",
+    "lv": "Tunglið snýst um jörðina."
+   },
+   {
+    "es": "Mis padres me giran dinero cada mes.",
+    "lv": "Foreldrar mínir millifæra peninga á mig í hverjum mánuði."
+   },
+   {
+    "es": "Si giras aquí, llegas a la playa.",
+    "lv": "Ef þú beygir hér kemurðu á ströndina."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "torcer",
+    "meaning": "beygja; sveigja",
+    "example": "Tuerce a la derecha. – Beygðu til hægri."
+   },
+   {
+    "word": "cortar",
+    "meaning": "skera (með hníf)",
+    "example": "Corta el queso. – Skerðu ostinn."
+   },
+   {
+    "word": "seguir",
+    "meaning": "halda áfram; fylgja",
+    "example": "Sigue recto. – Haltu áfram beint."
+   }
+  ],
+  "tip": [
+   "Ef a la derecha eða a la izquierda kemur á eftir orðinu girar er það að beygja en ef dinero kemur á eftir er það að millifæra.",
+   "Lykli og stýri er snúið en jörðin og hringekja snúast sjálf: á spænsku er girar notað um hvort tveggja."
+  ],
+  "important": [
+   "Að skera brauð með hníf er cortar, ekki girar.",
+   "Um peninga er í daglegu tali oftar sagt hacer una transferencia — gera millifærslu."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "girar"
+     ],
+     "purple": [
+      "snúa",
+      "snúast"
+     ]
+    },
+    {
+     "blue": [
+      "girar",
+      "girar a la derecha"
+     ],
+     "purple": [
+      "beygja"
+     ]
+    },
+    {
+     "blue": [
+      "girar",
+      "girar dinero a alguien"
+     ],
+     "purple": [
+      "millifæra"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Gira"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Snúðu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gira"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Beygðu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gira"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "snýst"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "giran"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "millifæra"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "giras"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "beygir"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "torcer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "beygja",
+       "sveigja"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cortar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skera"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "seguir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "halda áfram",
+       "fylgja"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a la derecha",
+      "a la izquierda",
+      "girar",
+      "dinero"
+     ],
+     "purple": [
+      "beygja",
+      "millifæra"
+     ]
+    },
+    {
+     "blue": [
+      "girar"
+     ],
+     "purple": [
+      "snúið",
+      "snúast"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "cortar",
+      "girar"
+     ]
+    },
+    {
+     "blue": [
+      "hacer una transferencia"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:364",
+  "level": "A2",
+  "es": "fino",
+  "type": "POLY",
+  "translation": "Þunnur • Fínn, næmur • Þurrt sérrí",
+  "forms": [
+   "fino",
+   "fina",
+   "finos",
+   "finas"
+  ],
+  "explanation": [
+   "Aðalatriðið: um pappír, efni eða sneið merkir fino þunnur, um sand eða framkomu fínn og um heyrn næmur.",
+   "Nafnorðið el fino er þurrt sérrí — ljóst vín frá Suður-Spáni.",
+   "Orðið lagar sig að nafnorðinu: fino, fina, finos, finas."
+  ],
+  "examples": [
+   {
+    "es": "Quiero el jamón en lonchas finas.",
+    "lv": "Ég vil fá skinkuna í þunnum sneiðum."
+   },
+   {
+    "es": "La arena de esta playa es muy fina.",
+    "lv": "Sandurinn á þessari strönd er mjög fínn."
+   },
+   {
+    "es": "Un fino y unas aceitunas, por favor.",
+    "lv": "Eitt glas af þurru sérríi og nokkrar ólífur, takk."
+   },
+   {
+    "es": "Esta chaqueta es demasiado fina para el invierno.",
+    "lv": "Þessi jakki er of þunnur fyrir veturinn."
+   },
+   {
+    "es": "Mi perro tiene un oído muy fino.",
+    "lv": "Hundurinn minn er með mjög næma heyrn."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "delgado",
+    "meaning": "grannur",
+    "example": "Mi hermano es alto y delgado. – Bróðir minn er hávaxinn og grannur."
+   },
+   {
+    "word": "grueso",
+    "meaning": "þykkur; gildur",
+    "example": "Es un papel grueso. – Þetta er þykkur pappír."
+   },
+   {
+    "word": "ligero",
+    "meaning": "léttur",
+    "example": "Llevo una maleta ligera. – Ég er með létta ferðatösku."
+   }
+  ],
+  "tip": [
+   "Ef fino stendur á eftir heiti hlutar merkir það þunnur eða fínn en ef un fino er pantað á bar er það sérrí.",
+   "Andstæðan við þunnur er grueso (þykkur)."
+  ],
+  "important": [
+   "Grönn manneskja er delgado; una persona fina er manneskja með fína framkomu.",
+   "Heiti drykkjarins er karlkyns: el fino, dos finos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fino"
+     ],
+     "purple": [
+      "þunnur",
+      "fínn",
+      "næmur"
+     ]
+    },
+    {
+     "blue": [
+      "el fino"
+     ],
+     "purple": [
+      "þurrt sérrí"
+     ]
+    },
+    {
+     "blue": [
+      "fino",
+      "fina",
+      "finos",
+      "finas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "finas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "þunnum"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fínn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "þurru sérríi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fina"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "þunnur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fino"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "næma"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "delgado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "grannur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "grueso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "þykkur",
+       "gildur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ligero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "léttur"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "fino",
+      "un fino"
+     ],
+     "purple": [
+      "þunnur",
+      "fínn",
+      "sérrí"
+     ]
+    },
+    {
+     "blue": [
+      "grueso"
+     ],
+     "purple": [
+      "þunnur"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "delgado",
+      "una persona fina"
+     ],
+     "purple": [
+      "fína"
+     ]
+    },
+    {
+     "blue": [
+      "el fino",
+      "dos finos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:383",
+  "level": "A2",
+  "es": "la entrada",
+  "type": "POLY",
+  "translation": "Inngangur • Aðgöngumiði • Forréttur • Útborgun",
+  "forms": [
+   "entrada",
+   "entradas"
+  ],
+  "explanation": [
+   "Aðalatriðið: entrada er inngangur í byggingu og líka aðgöngumiði í bíó, á safn eða á tónleika.",
+   "Á matseðli er entrada forréttur á undan aðalréttinum.",
+   "Þegar íbúð eða bíll er keyptur er la entrada útborgun: dar la entrada."
+  ],
+  "examples": [
+   {
+    "es": "Te espero en la entrada del museo.",
+    "lv": "Ég bíð eftir þér við innganginn að safninu."
+   },
+   {
+    "es": "Tengo dos entradas para el concierto.",
+    "lv": "Ég er með tvo aðgöngumiða á tónleikana."
+   },
+   {
+    "es": "De entrada hay jamón o ensalada.",
+    "lv": "Í forrétt er skinka eða salat."
+   },
+   {
+    "es": "Ahorramos para la entrada del piso.",
+    "lv": "Við erum að spara fyrir útborgun í íbúðinni."
+   },
+   {
+    "es": "La entrada del cine cuesta ocho euros.",
+    "lv": "Aðgöngumiðinn í bíó kostar átta evrur."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el billete",
+    "meaning": "farmiði; seðill",
+    "example": "He comprado un billete de tren. – Ég er búinn að kaupa lestarmiða."
+   },
+   {
+    "word": "la salida",
+    "meaning": "útgangur",
+    "example": "¿Dónde está la salida? – Hvar er útgangurinn?"
+   },
+   {
+    "word": "el postre",
+    "meaning": "eftirréttur",
+    "example": "De postre quiero un helado. – Í eftirrétt vil ég ís."
+   }
+  ],
+  "tip": [
+   "Í bíó er comprar la entrada að kaupa aðgöngumiða, esperar en la entrada er að bíða við innganginn.",
+   "Hugsunin „upphaf“ er sameiginleg öllum merkingunum: inngangur í hús, upphaf máltíðar, fyrsta greiðslan."
+  ],
+  "important": [
+   "Miði í lest, strætó eða flugvél er el billete, ekki la entrada.",
+   "Skiltið Entrada libre merkir að aðgangur sé ókeypis."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "entrada"
+     ],
+     "purple": [
+      "inngangur",
+      "aðgöngumiði"
+     ]
+    },
+    {
+     "blue": [
+      "entrada"
+     ],
+     "purple": [
+      "forréttur"
+     ]
+    },
+    {
+     "blue": [
+      "la entrada",
+      "dar la entrada"
+     ],
+     "purple": [
+      "útborgun"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "entrada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "innganginn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entradas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "aðgöngumiða"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entrada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "forrétt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entrada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "útborgun"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "entrada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Aðgöngumiðinn"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el billete"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "farmiði",
+       "seðill"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la salida"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "útgangur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el postre"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "eftirréttur"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "comprar la entrada",
+      "esperar en la entrada"
+     ],
+     "purple": [
+      "aðgöngumiða",
+      "innganginn"
+     ]
+    },
+    {
+     "purple": [
+      "inngangur"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el billete",
+      "la entrada"
+     ]
+    },
+    {
+     "blue": [
+      "Entrada libre"
+     ],
+     "purple": [
+      "aðgangur"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:387",
+  "level": "A2",
+  "es": "invitar",
+  "type": "POLY",
+  "translation": "Bjóða (í heimsókn) • Bjóða upp á (borga fyrir)",
+  "forms": [
+   "invitar",
+   "invito",
+   "invita",
+   "invitó",
+   "invitado"
+  ],
+  "explanation": [
+   "Aðalatriðið: invitar er að bjóða einhverjum heim eða á viðburð og líka að bjóða upp á eitthvað, það er að borga fyrir annan.",
+   "Það sem boðið er í eða upp á er táknað með orðinu a: invitar a una fiesta — bjóða í veislu, invitar a un café — bjóða upp á kaffi.",
+   "Sögnin er regluleg: invito, invitas, invita."
+  ],
+  "examples": [
+   {
+    "es": "Nos han invitado a una boda.",
+    "lv": "Okkur hefur verið boðið í brúðkaup."
+   },
+   {
+    "es": "¿Te invito a un helado?",
+    "lv": "Má ég bjóða þér upp á ís?"
+   },
+   {
+    "es": "Quiero invitar a toda la clase a mi cumpleaños.",
+    "lv": "Mig langar að bjóða öllum bekknum í afmælið mitt."
+   },
+   {
+    "es": "Mi tío nos invitó a comer y pagó todo.",
+    "lv": "Frændi minn bauð okkur upp á hádegismat og borgaði allt."
+   },
+   {
+    "es": "Marta me invita a su casa los domingos.",
+    "lv": "Marta býður mér heim til sín á sunnudögum."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "pagar",
+    "meaning": "borga",
+    "example": "¿Puedo pagar en efectivo? – Má ég borga með reiðufé?"
+   },
+   {
+    "word": "ofrecer",
+    "meaning": "bjóða (að þiggja)",
+    "example": "Me ofreció un vaso de agua. – Hann bauð mér vatnsglas."
+   },
+   {
+    "word": "el invitado",
+    "meaning": "gestur",
+    "example": "Los invitados llegan a las siete. – Gestirnir koma klukkan sjö."
+   }
+  ],
+  "tip": [
+   "Ef sagt er Invito yo á kaffihúsi merkir það „ég borga“, þá er verið að bjóða þér upp á eitthvað.",
+   "Ef fiesta, boda eða casa stendur hjá er það að bjóða einhverjum að koma en ef það er café eða cerveza er það yfirleitt að bjóða upp á."
+  ],
+  "important": [
+   "Segðu invitar a una fiesta, ekki „invitar para una fiesta“.",
+   "Á undan orði yfir manneskju þarf líka a: invitar a Ana, invitar a mis amigos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "invitar"
+     ],
+     "purple": [
+      "bjóða",
+      "bjóða upp á"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "invitar a una fiesta",
+      "invitar a un café"
+     ],
+     "purple": [
+      "bjóða",
+      "bjóða upp á"
+     ]
+    },
+    {
+     "blue": [
+      "invito",
+      "invitas",
+      "invita"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "invitado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "boðið"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "invito"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bjóða",
+       "upp á"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "invitar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bjóða"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "invitó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bauð",
+       "upp á"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "invita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "býður"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "pagar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "borga"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ofrecer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bjóða"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el invitado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "gestur"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Invito yo"
+     ],
+     "purple": [
+      "bjóða",
+      "upp á"
+     ]
+    },
+    {
+     "blue": [
+      "fiesta",
+      "boda",
+      "casa",
+      "café",
+      "cerveza"
+     ],
+     "purple": [
+      "bjóða",
+      "bjóða upp á"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "invitar a una fiesta"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "invitar a Ana",
+      "invitar a mis amigos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:393",
+  "level": "A2",
+  "es": "dormirse",
+  "type": "POLY",
+  "translation": "Sofna • Dofna",
+  "forms": [
+   "dormirse",
+   "duermo",
+   "duerme",
+   "dormimos",
+   "durmió",
+   "dormido"
+  ],
+  "explanation": [
+   "Aðalatriðið: dormirse er að sofna en um handlegg eða fótlegg er það að dofna.",
+   "Um líkamshluta er sagt se me ha dormido: Se me ha dormido la pierna. — Fótleggurinn á mér er dofinn.",
+   "Myndirnar breytast: me duermo, se duerme, nos dormimos, í þátíð se durmió."
+  ],
+  "examples": [
+   {
+    "es": "El niño se durmió en el coche.",
+    "lv": "Barnið sofnaði í bílnum."
+   },
+   {
+    "es": "Se me ha dormido el brazo.",
+    "lv": "Handleggurinn á mér er dofinn."
+   },
+   {
+    "es": "Siempre me duermo con esta música.",
+    "lv": "Ég sofna alltaf við þessa tónlist."
+   },
+   {
+    "es": "Si me siento así, se me duermen los pies.",
+    "lv": "Ef ég sit svona dofna fæturnir á mér."
+   },
+   {
+    "es": "No quiero dormirme durante la película.",
+    "lv": "Ég vil ekki sofna yfir myndinni."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dormir",
+    "meaning": "sofa",
+    "example": "Duermo ocho horas. – Ég sef átta tíma."
+   },
+   {
+    "word": "despertarse",
+    "meaning": "vakna",
+    "example": "Me despierto a las siete. – Ég vakna klukkan sjö."
+   },
+   {
+    "word": "acostarse",
+    "meaning": "fara að sofa",
+    "example": "Me acuesto temprano. – Ég fer snemma að sofa."
+   }
+  ],
+  "tip": [
+   "Ef frumlagið er manneskja er það að sofna en ef það er la pierna, el brazo eða la mano er það að dofna.",
+   "Dormir er að sofa í lengri tíma, dormirse er stundin þegar svefninn byrjar."
+  ],
+  "important": [
+   "Að sofna er dormirse með orðinu se: Me duermo a las once; án orðsins me merkir það „ég sef“.",
+   "Ekki segja „mi pierna se durmió“ um eigin fótlegg heldur se me ha dormido la pierna."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "dormirse"
+     ],
+     "purple": [
+      "sofna",
+      "dofna"
+     ]
+    },
+    {
+     "blue": [
+      "se me ha dormido",
+      "Se me ha dormido la pierna."
+     ],
+     "purple": [
+      "dofinn"
+     ]
+    },
+    {
+     "blue": [
+      "me duermo",
+      "se duerme",
+      "nos dormimos",
+      "se durmió"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "durmió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sofnaði"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dormido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dofinn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "duermo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sofna"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "duermen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "dofna"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dormirme"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sofna"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dormir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sofa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "despertarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vakna"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "acostarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fara að sofa"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "la pierna",
+      "el brazo",
+      "la mano"
+     ],
+     "purple": [
+      "sofna",
+      "dofna"
+     ]
+    },
+    {
+     "blue": [
+      "Dormir",
+      "dormirse"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "dormirse",
+      "se",
+      "Me duermo a las once",
+      "me"
+     ],
+     "purple": [
+      "sofna"
+     ]
+    },
+    {
+     "blue": [
+      "se me ha dormido la pierna"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:410",
+  "level": "A2",
+  "es": "estrecho",
+  "type": "POLY",
+  "translation": "Þröngur • Náinn • Sund",
+  "forms": [
+   "estrecho",
+   "estrecha",
+   "estrechos",
+   "estrechas"
+  ],
+  "explanation": [
+   "Aðalatriðið: um götu, rými eða skó merkir estrecho þröngur, um vináttu og samstarf náinn.",
+   "Nafnorðið el estrecho er sund á milli tveggja landa: el estrecho de Gibraltar.",
+   "Orðið lagar sig að nafnorðinu: estrecho, estrecha, estrechos, estrechas."
+  ],
+  "examples": [
+   {
+    "es": "Las calles del pueblo son muy estrechas.",
+    "lv": "Göturnar í þorpinu eru mjög þröngar."
+   },
+   {
+    "es": "Tenemos una amistad muy estrecha.",
+    "lv": "Við eigum mjög nána vináttu."
+   },
+   {
+    "es": "El barco cruza el estrecho de Gibraltar.",
+    "lv": "Skipið siglir yfir Gíbraltarsund."
+   },
+   {
+    "es": "Estos zapatos me quedan estrechos.",
+    "lv": "Þessir skór eru of þröngir á mig."
+   },
+   {
+    "es": "Los dos países tienen una relación estrecha.",
+    "lv": "Löndin tvö eiga í nánu sambandi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "ancho",
+    "meaning": "breiður",
+    "example": "El río es muy ancho aquí. – Áin er mjög breið hérna."
+   },
+   {
+    "word": "pequeño",
+    "meaning": "lítill",
+    "example": "Mi habitación es pequeña. – Herbergið mitt er lítið."
+   },
+   {
+    "word": "ajustado",
+    "meaning": "aðsniðinn",
+    "example": "Lleva un vestido ajustado. – Hún er í aðsniðnum kjól."
+   }
+  ],
+  "tip": [
+   "Ef calle, puerta eða zapatos stendur hjá skaltu hugsa um þröngur en ef það er relación eða amistad um náinn.",
+   "Estrecho með greininum el og staðarheiti er sund."
+  ],
+  "important": [
+   "Andstæðan er ancho (breiður), ekki largo: largo merkir „langur“.",
+   "Um vináttu má líka segja íntimo: un amigo íntimo — náinn vinur."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "estrecho"
+     ],
+     "purple": [
+      "þröngur",
+      "náinn"
+     ]
+    },
+    {
+     "blue": [
+      "el estrecho",
+      "el estrecho de Gibraltar"
+     ],
+     "purple": [
+      "sund"
+     ]
+    },
+    {
+     "blue": [
+      "estrecho",
+      "estrecha",
+      "estrechos",
+      "estrechas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "estrechas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "þröngar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estrecha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nána"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estrecho"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Gíbraltarsund"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estrechos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "þröngir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estrecha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nánu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "ancho"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "breiður"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pequeño"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lítill"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ajustado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aðsniðinn"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "calle",
+      "puerta",
+      "zapatos",
+      "relación",
+      "amistad"
+     ],
+     "purple": [
+      "þröngur",
+      "náinn"
+     ]
+    },
+    {
+     "blue": [
+      "Estrecho",
+      "el"
+     ],
+     "purple": [
+      "sund"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "ancho",
+      "largo"
+     ]
+    },
+    {
+     "blue": [
+      "íntimo",
+      "un amigo íntimo"
+     ],
+     "purple": [
+      "náinn"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:418",
+  "level": "A2",
+  "es": "experimentar",
+  "type": "POLY",
+  "translation": "Upplifa • Gera tilraunir",
+  "forms": [
+   "experimentar",
+   "experimenta",
+   "experimentan",
+   "experimentado"
+  ],
+  "explanation": [
+   "Aðalatriðið: experimentar um tilfinningu eða breytingar er að upplifa þær en um efni, liti eða mat er það að gera tilraunir.",
+   "Að gera tilraunir með eitthvað er experimentar con: experimentar con colores.",
+   "Sögnin er regluleg: experimento, experimentas, experimenta."
+  ],
+  "examples": [
+   {
+    "es": "La ciudad ha experimentado muchos cambios.",
+    "lv": "Borgin hefur upplifað miklar breytingar."
+   },
+   {
+    "es": "Me gusta experimentar en la cocina.",
+    "lv": "Mér finnst gaman að gera tilraunir í eldhúsinu."
+   },
+   {
+    "es": "Nunca he experimentado tanta alegría.",
+    "lv": "Ég hef aldrei upplifað svona mikla gleði."
+   },
+   {
+    "es": "Los científicos experimentan con plantas.",
+    "lv": "Vísindamennirnir gera tilraunir með plöntur."
+   },
+   {
+    "es": "Mi hija experimenta con los colores.",
+    "lv": "Dóttir mín gerir tilraunir með liti."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sentir",
+    "meaning": "finna (fyrir)",
+    "example": "Siento un dolor en la pierna. – Ég finn fyrir verk í fætinum."
+   },
+   {
+    "word": "probar",
+    "meaning": "prófa; smakka",
+    "example": "Prueba esta sopa. – Smakkaðu þessa súpu."
+   },
+   {
+    "word": "vivir",
+    "meaning": "búa, lifa; upplifa",
+    "example": "Hemos vivido un momento difícil. – Við höfum upplifað erfiða stund."
+   }
+  ],
+  "tip": [
+   "Ef con kemur á eftir orðinu er það yfirleitt að gera tilraunir en ef það er tilfinning eða un cambio (breyting) er það að upplifa.",
+   "Skyld orð eru el experimento (tilraun) og la experiencia (reynsla)."
+  ],
+  "important": [
+   "Að smakka mat er probar, ekki experimentar.",
+   "Experimentar í merkingunni „upplifa“ kemur fyrir í greinum og fréttum; í daglegu tali er oftar sagt sentir eða vivir."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "experimentar"
+     ],
+     "purple": [
+      "upplifa",
+      "gera tilraunir"
+     ]
+    },
+    {
+     "blue": [
+      "experimentar con",
+      "experimentar con colores"
+     ],
+     "purple": [
+      "gera tilraunir"
+     ]
+    },
+    {
+     "blue": [
+      "experimento",
+      "experimentas",
+      "experimenta"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "experimentado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "upplifað"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "experimentar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gera tilraunir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "experimentado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "upplifað"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "experimentan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gera tilraunir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "experimenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gerir tilraunir"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sentir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "finna"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "probar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "prófa",
+       "smakka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vivir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "búa",
+       "lifa",
+       "upplifa"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "con",
+      "un cambio"
+     ],
+     "purple": [
+      "gera tilraunir",
+      "upplifa"
+     ]
+    },
+    {
+     "blue": [
+      "el experimento",
+      "la experiencia"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "probar",
+      "experimentar"
+     ]
+    },
+    {
+     "blue": [
+      "Experimentar",
+      "sentir",
+      "vivir"
+     ],
+     "purple": [
+      "upplifa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:423",
+  "level": "A2",
+  "es": "reconocer",
+  "type": "POLY",
+  "translation": "Þekkja aftur • Viðurkenna • Skoða (sjúkling)",
+  "forms": [
+   "reconocer",
+   "reconozco",
+   "reconoces",
+   "reconoce",
+   "reconoció"
+  ],
+  "explanation": [
+   "Aðalatriðið: reconocer er að þekkja aftur manneskju, rödd eða stað og líka að viðurkenna mistök eða sannleika.",
+   "Um lækni er reconocer að skoða sjúkling.",
+   "Í fyrstu persónu er zc: reconozco og svo reconoces, reconoce."
+  ],
+  "examples": [
+   {
+    "es": "No te reconozco con esas gafas.",
+    "lv": "Ég þekki þig ekki með þessi gleraugu."
+   },
+   {
+    "es": "Reconozco que me equivoqué.",
+    "lv": "Ég viðurkenni að mér skjátlaðist."
+   },
+   {
+    "es": "El médico reconoció al paciente.",
+    "lv": "Læknirinn skoðaði sjúklinginn."
+   },
+   {
+    "es": "El perro reconoce mi voz.",
+    "lv": "Hundurinn þekkir röddina mína."
+   },
+   {
+    "es": "Le cuesta reconocer sus errores.",
+    "lv": "Hann á erfitt með að viðurkenna mistök sín."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "conocer",
+    "meaning": "þekkja; kynnast",
+    "example": "¿Conoces a Lucía? – Þekkirðu Lucíu?"
+   },
+   {
+    "word": "admitir",
+    "meaning": "viðurkenna; taka inn",
+    "example": "Admitió la verdad. – Hún viðurkenndi sannleikann."
+   },
+   {
+    "word": "examinar",
+    "meaning": "athuga; skoða",
+    "example": "El dentista me examinó los dientes. – Tannlæknirinn skoðaði í mér tennurnar."
+   }
+  ],
+  "tip": [
+   "Ef que kemur á eftir orðinu reconocer er það að viðurkenna en ef manneskja eða rödd kemur á eftir er það að þekkja aftur.",
+   "Ef frumlagið er el médico er yfirleitt átt við að skoða. Nafnorðið er el reconocimiento médico — læknisskoðun."
+  ],
+  "important": [
+   "Rétt er reconozco, ekki „reconoco“.",
+   "Ekki rugla saman conocer (þekkja) og reconocer (þekkja aftur): Lo conozco bien, pero hoy no lo he reconocido."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "reconocer"
+     ],
+     "purple": [
+      "þekkja aftur",
+      "viðurkenna"
+     ]
+    },
+    {
+     "blue": [
+      "reconocer"
+     ],
+     "purple": [
+      "skoða"
+     ]
+    },
+    {
+     "blue": [
+      "zc",
+      "reconozco",
+      "reconoces",
+      "reconoce"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "reconozco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "þekki"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Reconozco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "viðurkenni"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reconoció"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skoðaði"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reconoce"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "þekkir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reconocer"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "viðurkenna"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "conocer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "þekkja",
+       "kynnast"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "admitir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "viðurkenna",
+       "taka inn"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "examinar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "athuga",
+       "skoða"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "que",
+      "reconocer"
+     ],
+     "purple": [
+      "viðurkenna",
+      "þekkja aftur"
+     ]
+    },
+    {
+     "blue": [
+      "el médico",
+      "el reconocimiento médico"
+     ],
+     "purple": [
+      "skoða"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "reconozco"
+     ]
+    },
+    {
+     "blue": [
+      "conocer",
+      "reconocer",
+      "Lo conozco bien, pero hoy no lo he reconocido."
+     ],
+     "purple": [
+      "þekkja aftur"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:423",
+  "level": "A2",
+  "es": "comprender",
+  "type": "POLY",
+  "translation": "Skilja • Fela í sér",
+  "forms": [
+   "comprender",
+   "comprendo",
+   "comprende",
+   "comprenden",
+   "comprendes"
+  ],
+  "explanation": [
+   "Aðalatriðið: manneskja comprende — hún skilur. Verð, námskeið eða listi comprende — það felur í sér eitthvað.",
+   "Sögnin er regluleg: comprendo, comprendes, comprende.",
+   "Í merkingunni skilja er hún náskyld sögninni entender en hljómar aðeins alvarlegri."
+  ],
+  "examples": [
+   {
+    "es": "No comprendo esta pregunta.",
+    "lv": "Ég skil ekki þessa spurningu."
+   },
+   {
+    "es": "El curso comprende diez clases.",
+    "lv": "Námskeiðið felur í sér tíu kennslustundir."
+   },
+   {
+    "es": "Mis padres me comprenden muy bien.",
+    "lv": "Foreldrar mínir skilja mig mjög vel."
+   },
+   {
+    "es": "El precio comprende el hotel y el desayuno.",
+    "lv": "Verðið felur í sér hótel og morgunmat."
+   },
+   {
+    "es": "¿Comprendes por qué estoy triste?",
+    "lv": "Skilurðu hvers vegna ég er dapur?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "entender",
+    "meaning": "skilja",
+    "example": "No entiendo el texto. – Ég skil ekki textann."
+   },
+   {
+    "word": "incluir",
+    "meaning": "innihalda; hafa innifalið",
+    "example": "El menú incluye el postre. – Eftirréttur er innifalinn í matseðlinum."
+   },
+   {
+    "word": "explicar",
+    "meaning": "útskýra",
+    "example": "Explícame la regla. – Útskýrðu regluna fyrir mér."
+   }
+  ],
+  "tip": [
+   "Skoðaðu frumlagið: manneskja — skilja, el precio, el curso eða la lista — fela í sér.",
+   "Lýsingarorðið comprensivo merkir „skilningsríkur“: Mi profesora es muy comprensiva."
+  ],
+  "important": [
+   "Í daglegu tali er oftar sagt entender um tungumál: ¿Me entiendes?",
+   "Ekki rugla saman comprender og comprar: compro — ég kaupi, comprendo — ég skil."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "comprende"
+     ],
+     "purple": [
+      "skilur",
+      "felur í sér"
+     ]
+    },
+    {
+     "blue": [
+      "comprendo",
+      "comprendes",
+      "comprende"
+     ]
+    },
+    {
+     "blue": [
+      "entender"
+     ],
+     "purple": [
+      "skilja"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "comprendo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skil"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comprende"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "felur í sér"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comprenden"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skilja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "comprende"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "felur í sér"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Comprendes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Skilurðu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "entender"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "skilja"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "incluir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "innihalda",
+       "hafa innifalið"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "explicar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "útskýra"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el precio",
+      "el curso",
+      "la lista"
+     ],
+     "purple": [
+      "skilja",
+      "fela í sér"
+     ]
+    },
+    {
+     "blue": [
+      "comprensivo",
+      "Mi profesora es muy comprensiva."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "entender",
+      "¿Me entiendes?"
+     ]
+    },
+    {
+     "blue": [
+      "comprender",
+      "comprar",
+      "compro",
+      "comprendo"
+     ],
+     "purple": [
+      "skil"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:433",
+  "level": "A2",
+  "es": "contar",
+  "type": "POLY",
+  "translation": "Segja frá • Telja • Treysta á",
+  "forms": [
+   "contar",
+   "cuento",
+   "cuentas",
+   "cuenta",
+   "contamos"
+  ],
+  "explanation": [
+   "Aðalatriðið: contar er að segja einhverjum frá og líka að telja: einn, tveir, þrír.",
+   "Með orðinu con er það að treysta á einhvern: contar con un amigo.",
+   "Í nútíð breytist o oft í ue: cuento, cuentas, cuenta, hins vegar er sagt contamos."
+  ],
+  "examples": [
+   {
+    "es": "Mi abuelo cuenta historias muy divertidas.",
+    "lv": "Afi minn segir mjög skemmtilegar sögur."
+   },
+   {
+    "es": "El niño ya sabe contar hasta cien.",
+    "lv": "Barnið kann nú þegar að telja upp að hundrað."
+   },
+   {
+    "es": "Puedes contar conmigo.",
+    "lv": "Þú getur treyst á mig."
+   },
+   {
+    "es": "Cuéntame algo de tu viaje.",
+    "lv": "Segðu mér eitthvað frá ferðinni þinni."
+   },
+   {
+    "es": "La cajera cuenta el dinero.",
+    "lv": "Gjaldkerinn telur peningana."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "decir",
+    "meaning": "segja",
+    "example": "Dime la verdad. – Segðu mér sannleikann."
+   },
+   {
+    "word": "hablar",
+    "meaning": "tala",
+    "example": "Hablamos por teléfono. – Við tölum saman í síma."
+   },
+   {
+    "word": "el cuento",
+    "meaning": "ævintýri; saga",
+    "example": "Este cuento es muy corto. – Þetta ævintýri er mjög stutt."
+   }
+  ],
+  "tip": [
+   "Ef me, te eða le og saga er í setningunni er það að segja frá, með tölum eða peningum er það að telja og með orðinu con og manneskju að treysta á.",
+   "¿Qué me cuentas? spyrja vinir þegar þeir hittast: „Hvað er að frétta?“"
+  ],
+  "important": [
+   "Að treysta á einhvern er contar con, ekki „contar en“: Cuento contigo.",
+   "Rétt er cuento, ekki „conto“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "contar"
+     ],
+     "purple": [
+      "segja",
+      "frá",
+      "telja"
+     ]
+    },
+    {
+     "blue": [
+      "con",
+      "contar con un amigo"
+     ],
+     "purple": [
+      "treysta á"
+     ]
+    },
+    {
+     "blue": [
+      "o",
+      "ue",
+      "cuento",
+      "cuentas",
+      "cuenta",
+      "contamos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "segir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "contar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "telja"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "contar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "treyst á"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Cuéntame"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Segðu",
+       "frá"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "telur"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "decir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "segja"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hablar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tala"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cuento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ævintýri",
+       "saga"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "me",
+      "te",
+      "le",
+      "con"
+     ],
+     "purple": [
+      "segja frá",
+      "telja",
+      "treysta á"
+     ]
+    },
+    {
+     "blue": [
+      "¿Qué me cuentas?"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "contar con",
+      "Cuento contigo."
+     ],
+     "purple": [
+      "treysta á"
+     ]
+    },
+    {
+     "blue": [
+      "cuento"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:455",
+  "level": "A2",
+  "es": "el caso",
+  "type": "POLY",
+  "translation": "Tilfelli • Mál • Fall",
+  "forms": [
+   "caso",
+   "casos"
+  ],
+  "explanation": [
+   "Aðalatriðið: caso er tilfelli: en este caso — í þessu tilfelli.",
+   "Hjá lögreglu og dómstólum er un caso mál sem er rannsakað.",
+   "Í málfræði er caso fall. Í íslensku eru föll en spænsk nafnorð beygjast ekki í föllum."
+  ],
+  "examples": [
+   {
+    "es": "En ese caso, voy contigo.",
+    "lv": "Í því tilfelli kem ég með þér."
+   },
+   {
+    "es": "La policía ha cerrado el caso.",
+    "lv": "Lögreglan er búin að loka málinu."
+   },
+   {
+    "es": "El alemán tiene cuatro casos.",
+    "lv": "Í þýsku eru fjögur föll."
+   },
+   {
+    "es": "Es un caso muy raro.",
+    "lv": "Þetta er mjög sjaldgæft tilfelli."
+   },
+   {
+    "es": "Dos policías trabajan en el caso del robo.",
+    "lv": "Tveir lögreglumenn vinna að máli sem tengist innbrotinu."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la cosa",
+    "meaning": "hlutur; dót",
+    "example": "Tengo muchas cosas en la mochila. – Ég er með mikið dót í bakpokanum."
+   },
+   {
+    "word": "el asunto",
+    "meaning": "mál; málefni",
+    "example": "Es un asunto privado. – Þetta er einkamál."
+   },
+   {
+    "word": "el accidente",
+    "meaning": "slys",
+    "example": "Ha tenido un accidente. – Hann lenti í slysi."
+   }
+  ],
+  "tip": [
+   "Með en este eða en ese er það tilfelli, með orðunum policía eða abogado (lögmaður) mál og þegar talað er um tungumál er það fall.",
+   "En caso de merkir „ef til þess kemur“: en caso de incendio — ef eldur kviknar."
+  ],
+  "important": [
+   "Hacer caso a alguien merkir að hlýða einhverjum: Haz caso a tu madre. — Hlýddu mömmu þinni.",
+   "Hlutur sem hægt er að snerta er la cosa, ekki el caso."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "caso",
+      "en este caso"
+     ],
+     "purple": [
+      "tilfelli"
+     ]
+    },
+    {
+     "blue": [
+      "un caso"
+     ],
+     "purple": [
+      "mál"
+     ]
+    },
+    {
+     "blue": [
+      "caso"
+     ],
+     "purple": [
+      "fall",
+      "föll",
+      "föllum"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "caso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tilfelli"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "caso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "málinu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "casos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "föll"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "caso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tilfelli"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "caso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "máli"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la cosa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hlutur",
+       "dót"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el asunto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mál",
+       "málefni"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el accidente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "slys"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en este",
+      "en ese",
+      "policía",
+      "abogado"
+     ],
+     "purple": [
+      "tilfelli",
+      "mál",
+      "fall"
+     ]
+    },
+    {
+     "blue": [
+      "En caso de",
+      "en caso de incendio"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Hacer caso a alguien",
+      "Haz caso a tu madre."
+     ]
+    },
+    {
+     "blue": [
+      "la cosa",
+      "el caso"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:456",
+  "level": "A2",
+  "es": "caer",
+  "type": "POLY",
+  "translation": "Detta, falla • Líka við",
+  "forms": [
+   "caer",
+   "caigo",
+   "caes",
+   "cae",
+   "caen",
+   "cayó"
+  ],
+  "explanation": [
+   "Aðalatriðið: caer er að detta eða falla en orðasambandið caer bien um manneskju merkir að manni líkar vel við hana.",
+   "Me cae bien — mér líkar vel við hann, me cae mal — mér líkar illa við hann.",
+   "Beygingin er óregluleg: caigo, caes, cae, í þátíð caí, cayó."
+  ],
+  "examples": [
+   {
+    "es": "En otoño caen las hojas.",
+    "lv": "Á haustin falla laufin."
+   },
+   {
+    "es": "Tu hermana me cae muy bien.",
+    "lv": "Mér líkar mjög vel við systur þína."
+   },
+   {
+    "es": "El vaso cayó al suelo.",
+    "lv": "Glasið datt á gólfið."
+   },
+   {
+    "es": "Mi nuevo jefe me cae mal.",
+    "lv": "Mér líkar illa við nýja yfirmanninn minn."
+   },
+   {
+    "es": "Cuidado, te vas a caer.",
+    "lv": "Varaðu þig, þú ert að detta!"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "gustar",
+    "meaning": "líka; finnast gott",
+    "example": "Me gusta el chocolate. – Mér finnst súkkulaði gott."
+   },
+   {
+    "word": "tirar",
+    "meaning": "henda; fleygja",
+    "example": "No tires papeles al suelo. – Ekki henda pappír á gólfið."
+   },
+   {
+    "word": "levantarse",
+    "meaning": "standa upp",
+    "example": "Se cayó y se levantó enseguida. – Hann datt og stóð strax upp."
+   }
+  ],
+  "tip": [
+   "Ef bien eða mal og me, te, le er í setningunni er átt við hvernig manni líkar við einhvern.",
+   "Þegar manneskja dettur óvart er yfirleitt notað se: Me caí en la calle. — Ég datt úti á götu."
+  ],
+  "important": [
+   "Me cae bien er sagt um fólk, ekki um mat eða hluti; þar er notað gustar.",
+   "Rétt er caigo og cayó, ekki „cao“ og „caió“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "caer",
+      "caer bien"
+     ],
+     "purple": [
+      "detta",
+      "falla",
+      "líkar",
+      "við"
+     ]
+    },
+    {
+     "blue": [
+      "Me cae bien",
+      "me cae mal"
+     ],
+     "purple": [
+      "líkar",
+      "við"
+     ]
+    },
+    {
+     "blue": [
+      "caigo",
+      "caes",
+      "cae",
+      "caí",
+      "cayó"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "caen"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "falla"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cae"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "líkar",
+       "við"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cayó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "datt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cae"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "líkar",
+       "við"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "caer"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "detta"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "gustar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "líka",
+       "finnast gott"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "tirar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "henda",
+       "fleygja"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "levantarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "standa upp"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "bien",
+      "mal",
+      "me",
+      "te",
+      "le"
+     ],
+     "purple": [
+      "líkar við"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "Me caí en la calle."
+     ],
+     "purple": [
+      "dettur",
+      "datt"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Me cae bien",
+      "gustar"
+     ]
+    },
+    {
+     "blue": [
+      "caigo",
+      "cayó"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:467",
+  "level": "A2",
+  "es": "faltar",
+  "type": "POLY",
+  "translation": "Vanta • Vera fjarverandi • Vera eftir",
+  "forms": [
+   "faltar",
+   "falta",
+   "faltan",
+   "faltó"
+  ],
+  "explanation": [
+   "Aðalatriðið: faltar merkir vanta: Falta sal. — Það vantar salt.",
+   "Um manneskju er faltar að vera fjarverandi: faltar a clase — mæta ekki í tíma.",
+   "Um tíma eða vegalengd er faltar að vera eftir: Faltan dos días. — Það eru tveir dagar eftir."
+  ],
+  "examples": [
+   {
+    "es": "Me faltan dos euros.",
+    "lv": "Mig vantar tvær evrur."
+   },
+   {
+    "es": "Ayer faltó a clase.",
+    "lv": "Í gær var hann fjarverandi í tíma."
+   },
+   {
+    "es": "Faltan tres días para mi cumpleaños.",
+    "lv": "Það eru þrír dagar eftir fram að afmælinu mínu."
+   },
+   {
+    "es": "En la mesa falta un tenedor.",
+    "lv": "Það vantar einn gaffal á borðið."
+   },
+   {
+    "es": "Hoy faltan cuatro alumnos.",
+    "lv": "Í dag eru fjórir nemendur fjarverandi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "necesitar",
+    "meaning": "þurfa, vanta",
+    "example": "Necesito un bolígrafo. – Mig vantar penna."
+   },
+   {
+    "word": "sobrar",
+    "meaning": "vera afgangs",
+    "example": "Ha sobrado mucha comida. – Það var mikill matur afgangs."
+   },
+   {
+    "word": "echar de menos",
+    "meaning": "sakna",
+    "example": "Echo de menos a mi familia. – Ég sakna fjölskyldu minnar."
+   }
+  ],
+  "tip": [
+   "Ef días, minutos eða kilómetros og para kemur á eftir tölu er það að vera eftir.",
+   "Ef a og staður eða viðburður kemur á eftir orðinu faltar er það að vera fjarverandi: faltar al trabajo."
+  ],
+  "important": [
+   "Sögnin lagar sig að því sem vantar: Me falta un libro, í fleirtölu Me faltan dos libros.",
+   "Segðu me falta tiempo (mig vantar tíma), ekki „yo falto tiempo“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "faltar",
+      "Falta sal."
+     ],
+     "purple": [
+      "vanta",
+      "vantar"
+     ]
+    },
+    {
+     "blue": [
+      "faltar",
+      "faltar a clase"
+     ],
+     "purple": [
+      "vera fjarverandi"
+     ]
+    },
+    {
+     "blue": [
+      "faltar",
+      "Faltan dos días."
+     ],
+     "purple": [
+      "vera eftir",
+      "eru",
+      "eftir"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "faltan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vantar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "faltó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fjarverandi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Faltan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "eru",
+       "eftir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "falta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vantar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "faltan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fjarverandi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "necesitar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "þurfa",
+       "vanta"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sobrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vera afgangs"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "echar de menos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sakna"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "días",
+      "minutos",
+      "kilómetros",
+      "para"
+     ],
+     "purple": [
+      "vera eftir"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "faltar",
+      "faltar al trabajo"
+     ],
+     "purple": [
+      "vera fjarverandi"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Me falta un libro",
+      "Me faltan dos libros"
+     ],
+     "purple": [
+      "vantar"
+     ]
+    },
+    {
+     "blue": [
+      "me falta tiempo"
+     ],
+     "purple": [
+      "vantar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:481",
+  "level": "A2",
+  "es": "duro",
+  "type": "POLY",
+  "translation": "Harður • Erfiður • Strangur",
+  "forms": [
+   "duro",
+   "dura",
+   "duros",
+   "duras"
+  ],
+  "explanation": [
+   "Aðalatriðið: duro merkir harður, til dæmis um brauð, rúm eða stein.",
+   "Um vinnu eða tímabil í lífinu merkir duro erfiður, um manneskju, refsingu eða vetur strangur.",
+   "Orðið lagar sig að nafnorðinu: duro, dura, duros, duras."
+  ],
+  "examples": [
+   {
+    "es": "El pan de ayer está duro.",
+    "lv": "Brauðið frá því í gær er hart."
+   },
+   {
+    "es": "Fue un año muy duro para nosotros.",
+    "lv": "Þetta var mjög erfitt ár fyrir okkur."
+   },
+   {
+    "es": "Mi padre era muy duro con nosotros.",
+    "lv": "Faðir minn var mjög strangur við okkur."
+   },
+   {
+    "es": "La cama del hotel es demasiado dura.",
+    "lv": "Rúmið á hótelinu er of hart."
+   },
+   {
+    "es": "Los inviernos aquí son duros.",
+    "lv": "Veturnir hér eru strangir."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "blando",
+    "meaning": "mjúkur",
+    "example": "Este colchón es muy blando. – Þessi dýna er mjög mjúk."
+   },
+   {
+    "word": "difícil",
+    "meaning": "erfiður; flókinn",
+    "example": "El examen es difícil. – Prófið er erfitt."
+   },
+   {
+    "word": "estricto",
+    "meaning": "strangur, kröfuharður",
+    "example": "La profesora es estricta. – Kennarinn er strangur."
+   }
+  ],
+  "tip": [
+   "Hlutir eru harðir, vinna er erfið, manneskja er ströng: skoðaðu nafnorðið.",
+   "Un huevo duro er harðsoðið egg."
+  ],
+  "important": [
+   "Erfitt verkefni eða próf er yfirleitt difícil; duro leggur áherslu á að það krefjist mikils þreks.",
+   "Ef brauð er orðið hart segirðu El pan está duro, um stein sem er alltaf harður segirðu La piedra es dura."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "duro"
+     ],
+     "purple": [
+      "harður"
+     ]
+    },
+    {
+     "blue": [
+      "duro"
+     ],
+     "purple": [
+      "erfiður",
+      "strangur"
+     ]
+    },
+    {
+     "blue": [
+      "duro",
+      "dura",
+      "duros",
+      "duras"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "duro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hart"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "duro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "erfitt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "duro"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "strangur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "dura"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hart"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "duros"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "strangir"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "blando"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mjúkur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "difícil"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "erfiður",
+       "flókinn"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estricto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "strangur",
+       "kröfuharður"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "harðir",
+      "erfið",
+      "ströng"
+     ]
+    },
+    {
+     "blue": [
+      "Un huevo duro"
+     ],
+     "purple": [
+      "harðsoðið"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "difícil",
+      "duro"
+     ]
+    },
+    {
+     "blue": [
+      "El pan está duro",
+      "La piedra es dura"
+     ],
+     "purple": [
+      "harður"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:508",
+  "level": "A2",
+  "es": "seguir",
+  "type": "POLY",
+  "translation": "Fylgja • Halda áfram",
+  "forms": [
+   "seguir",
+   "sigo",
+   "sigues",
+   "sigue",
+   "seguimos",
+   "siguió"
+  ],
+  "explanation": [
+   "Aðalatriðið: seguir er að fylgja einhverjum eða vegi og líka að halda áfram að gera eitthvað.",
+   "Að halda áfram að gera eitthvað er seguir og mynd með -ndo: seguir leyendo — halda áfram að lesa.",
+   "Í nútíð breytist e oft í i: sigo, sigues, sigue, hins vegar er sagt seguimos."
+  ],
+  "examples": [
+   {
+    "es": "El perro me sigue a todas partes.",
+    "lv": "Hundurinn fylgir mér hvert sem ég fer."
+   },
+   {
+    "es": "Sigo trabajando en el mismo hospital.",
+    "lv": "Ég held áfram að vinna á sama spítala."
+   },
+   {
+    "es": "Sígame, por favor.",
+    "lv": "Fylgdu mér, takk."
+   },
+   {
+    "es": "Si sigues comiendo así, te va a doler la tripa.",
+    "lv": "Ef þú heldur áfram að borða svona færðu illt í magann."
+   },
+   {
+    "es": "La niña siguió los consejos del médico.",
+    "lv": "Stelpan fylgdi ráðum læknisins."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "continuar",
+    "meaning": "halda áfram",
+    "example": "Continuamos mañana. – Við höldum áfram á morgun."
+   },
+   {
+    "word": "perseguir",
+    "meaning": "elta; ofsækja",
+    "example": "El gato persigue al ratón. – Kötturinn eltir músina."
+   },
+   {
+    "word": "dejar de",
+    "meaning": "hætta að",
+    "example": "He dejado de fumar. – Ég er hættur að reykja."
+   }
+  ],
+  "tip": [
+   "Ef mynd með -ando eða -iendo kemur á eftir orðinu seguir er það að halda áfram en ef það er manneskja, vegur eða ráð er það að fylgja.",
+   "Oft er það þýtt með „enn þá“: Sigue enfermo. — Hann er enn þá veikur."
+  ],
+  "important": [
+   "Segðu Sigue lloviendo, ekki „Sigue llover“.",
+   "Rétt er sigo, án u, ekki „siguo“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "seguir"
+     ],
+     "purple": [
+      "fylgja",
+      "halda áfram"
+     ]
+    },
+    {
+     "blue": [
+      "seguir",
+      "-ndo",
+      "seguir leyendo"
+     ],
+     "purple": [
+      "halda áfram"
+     ]
+    },
+    {
+     "blue": [
+      "e",
+      "i",
+      "sigo",
+      "sigues",
+      "sigue",
+      "seguimos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sigue"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fylgir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Sigo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "held áfram"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Sígame"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Fylgdu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sigues"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "heldur áfram"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "siguió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fylgdi"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "continuar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "halda áfram"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "perseguir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "elta",
+       "ofsækja"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "dejar de"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hætta að"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "-ando",
+      "-iendo",
+      "seguir"
+     ],
+     "purple": [
+      "halda áfram",
+      "fylgja"
+     ]
+    },
+    {
+     "blue": [
+      "Sigue enfermo."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Sigue lloviendo"
+     ]
+    },
+    {
+     "blue": [
+      "sigo",
+      "u"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:538",
+  "level": "A2",
+  "es": "sentir",
+  "type": "POLY",
+  "translation": "Finna fyrir • Þykja leitt",
+  "forms": [
+   "sentir",
+   "siento",
+   "sientes",
+   "siente",
+   "sentimos",
+   "sintió"
+  ],
+  "explanation": [
+   "Aðalatriðið: sentir er að finna fyrir kulda, sársauka eða gleði en orðasambandið lo siento er sagt þegar manni þykir eitthvað leitt.",
+   "Lo siento er „mér þykir það leitt“ eða „fyrirgefðu“. Það sem manni þykir leitt kemur strax á eftir: Siento llegar tarde.",
+   "Myndirnar breytast: siento, sientes, siente, sentimos, í þátíð sintió."
+  ],
+  "examples": [
+   {
+    "es": "Siento un dolor en la espalda.",
+    "lv": "Ég finn fyrir verk í bakinu."
+   },
+   {
+    "es": "Lo siento, no puedo ir.",
+    "lv": "Mér þykir það leitt, ég kemst ekki."
+   },
+   {
+    "es": "Sentimos mucho el retraso.",
+    "lv": "Okkur þykir mjög leitt hve seint þetta er."
+   },
+   {
+    "es": "¿Sientes el frío del agua?",
+    "lv": "Finnurðu fyrir kuldanum í vatninu?"
+   },
+   {
+    "es": "Ana sintió una gran alegría.",
+    "lv": "Ana fann fyrir mikilli gleði."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "sentirse",
+    "meaning": "líða",
+    "example": "Hoy me siento mejor. – Mér líður betur í dag."
+   },
+   {
+    "word": "sentarse",
+    "meaning": "setjast",
+    "example": "Me siento al lado de la ventana. – Ég sest við gluggann."
+   },
+   {
+    "word": "perdonar",
+    "meaning": "fyrirgefa",
+    "example": "Perdona, ¿qué hora es? – Fyrirgefðu, hvað er klukkan?"
+   }
+  ],
+  "tip": [
+   "Ef lo eða afsökun er í setningunni er átt við að manni þyki eitthvað leitt en ef það er tilfinning er það að finna fyrir.",
+   "Lo siento á líka við um samúð: Siento mucho lo de tu abuela. — Mér þykir mjög leitt með ömmu þína."
+  ],
+  "important": [
+   "Hvernig manni líður er táknað með sögninni sentirse: Me siento mal, ekki „Siento mal“.",
+   "Me siento getur bæði verið „mér líður“ og „ég sest“; það ræðst af setningunni."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sentir",
+      "lo siento"
+     ],
+     "purple": [
+      "finna fyrir",
+      "þykir",
+      "leitt"
+     ]
+    },
+    {
+     "blue": [
+      "Lo siento",
+      "Siento llegar tarde."
+     ],
+     "purple": [
+      "þykir",
+      "leitt",
+      "þykir leitt"
+     ]
+    },
+    {
+     "blue": [
+      "siento",
+      "sientes",
+      "siente",
+      "sentimos",
+      "sintió"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Siento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "finn fyrir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "siento"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "þykir",
+       "leitt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Sentimos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "þykir",
+       "leitt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Sientes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Finnurðu fyrir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sintió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fann fyrir"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "sentirse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "líða"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sentarse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "setjast"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "perdonar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fyrirgefa"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "lo"
+     ],
+     "purple": [
+      "þyki",
+      "leitt",
+      "finna fyrir"
+     ]
+    },
+    {
+     "blue": [
+      "Lo siento",
+      "Siento mucho lo de tu abuela."
+     ],
+     "purple": [
+      "þykir",
+      "leitt"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "sentirse",
+      "Me siento mal"
+     ]
+    },
+    {
+     "blue": [
+      "Me siento"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:569",
+  "level": "A2",
+  "es": "el objeto",
+  "type": "POLY",
+  "translation": "Hlutur • Tilgangur",
+  "forms": [
+   "objeto",
+   "objetos"
+  ],
+  "explanation": [
+   "Aðalatriðið: objeto er yfirleitt hlutur — eitthvað sem hægt er að sjá og taka í höndina.",
+   "Í formlegu máli er el objeto líka tilgangur: el objeto de la reunión — tilgangur fundarins.",
+   "Con objeto de og sögn merkir „í þeim tilgangi að“: con objeto de ayudar."
+  ],
+  "examples": [
+   {
+    "es": "¿Qué es este objeto tan raro?",
+    "lv": "Hvaða skrítni hlutur er þetta?"
+   },
+   {
+    "es": "El objeto de esta carta es pedir información.",
+    "lv": "Tilgangur þessa bréfs er að biðja um upplýsingar."
+   },
+   {
+    "es": "En la mesa hay tres objetos.",
+    "lv": "Á borðinu eru þrír hlutir."
+   },
+   {
+    "es": "Vinieron con objeto de ayudarnos.",
+    "lv": "Þau komu í þeim tilgangi að hjálpa okkur."
+   },
+   {
+    "es": "El museo tiene objetos muy antiguos.",
+    "lv": "Á safninu eru mjög gamlir hlutir."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la cosa",
+    "meaning": "hlutur, dót",
+    "example": "¿Qué es esa cosa? – Hvaða dót er þetta?"
+   },
+   {
+    "word": "el objetivo",
+    "meaning": "markmið; linsa",
+    "example": "Mi objetivo es aprender español. – Markmið mitt er að læra spænsku."
+   },
+   {
+    "word": "la asignatura",
+    "meaning": "námsgrein",
+    "example": "Mi asignatura favorita es Historia. – Uppáhaldsnámsgreinin mín er saga."
+   }
+  ],
+  "tip": [
+   "Ef hægt er að taka það í höndina er það hlutur en ef de og viðburður eða verk kemur á eftir orðinu objeto er það tilgangur.",
+   "La oficina de objetos perdidos er óskilamunadeild, bókstaflega „skrifstofa týndra hluta“."
+  ],
+  "important": [
+   "Í daglegu tali er markmið manns kallað el objetivo eða la meta, ekki el objeto.",
+   "Námsgrein í skóla er la asignatura, ekki el objeto."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "objeto"
+     ],
+     "purple": [
+      "hlutur"
+     ]
+    },
+    {
+     "blue": [
+      "el objeto",
+      "el objeto de la reunión"
+     ],
+     "purple": [
+      "tilgangur"
+     ]
+    },
+    {
+     "blue": [
+      "Con objeto de",
+      "con objeto de ayudar"
+     ],
+     "purple": [
+      "tilgangi"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "objeto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hlutur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "objeto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Tilgangur"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "objetos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hlutir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "objeto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tilgangi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "objetos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hlutir"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la cosa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hlutur",
+       "dót"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el objetivo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "markmið",
+       "linsa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la asignatura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "námsgrein"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de",
+      "objeto"
+     ],
+     "purple": [
+      "hlutur",
+      "tilgangur"
+     ]
+    },
+    {
+     "blue": [
+      "La oficina de objetos perdidos"
+     ],
+     "purple": [
+      "hluta"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el objetivo",
+      "la meta",
+      "el objeto"
+     ]
+    },
+    {
+     "blue": [
+      "la asignatura",
+      "el objeto"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:584",
+  "level": "A2",
+  "es": "el gusto",
+  "type": "POLY",
+  "translation": "Bragð • Ánægja • Smekkur",
+  "forms": [
+   "gusto",
+   "gustos"
+  ],
+  "explanation": [
+   "Aðalatriðið: gusto er bragð af mat og líka smekkur manneskju.",
+   "Gusto er líka ánægja: con mucho gusto — með mestu ánægju.",
+   "Þegar fólk kynnist segir það Mucho gusto — það er mér ánægja að kynnast þér."
+  ],
+  "examples": [
+   {
+    "es": "Esta sopa tiene un gusto raro.",
+    "lv": "Það er skrítið bragð af þessari súpu."
+   },
+   {
+    "es": "Tu hermano tiene muy buen gusto.",
+    "lv": "Bróðir þinn hefur mjög góðan smekk."
+   },
+   {
+    "es": "Te ayudo con mucho gusto.",
+    "lv": "Ég hjálpa þér með mestu ánægju."
+   },
+   {
+    "es": "El helado tiene gusto a limón.",
+    "lv": "Það er sítrónubragð af ísnum."
+   },
+   {
+    "es": "Tenemos gustos muy diferentes.",
+    "lv": "Við höfum mjög ólíkan smekk."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el sabor",
+    "meaning": "bragð",
+    "example": "Me encanta el sabor del café. – Ég elska bragðið af kaffi."
+   },
+   {
+    "word": "el olor",
+    "meaning": "lykt",
+    "example": "El olor del pan es muy bueno. – Lyktin af brauðinu er mjög góð."
+   },
+   {
+    "word": "el placer",
+    "meaning": "unun; ánægja",
+    "example": "Leer es un placer. – Það er unun að lesa."
+   }
+  ],
+  "tip": [
+   "Ef matur er nefndur er það bragð, með orðunum buen eða mal og fötum eða heimili smekkur og með orðunum con mucho er það ánægja.",
+   "Estar a gusto merkir að líða vel: Aquí estoy muy a gusto."
+  ],
+  "important": [
+   "Að finnast eitthvað gott er sögnin gustar: Me gusta el queso, ekki „Tengo gusto el queso“.",
+   "Bragð af einhverju er gusto a: gusto a fresa — jarðarberjabragð."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "gusto"
+     ],
+     "purple": [
+      "bragð",
+      "smekkur"
+     ]
+    },
+    {
+     "blue": [
+      "Gusto",
+      "con mucho gusto"
+     ],
+     "purple": [
+      "ánægja",
+      "ánægju"
+     ]
+    },
+    {
+     "blue": [
+      "Mucho gusto"
+     ],
+     "purple": [
+      "ánægja"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "gusto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bragð"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gusto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "smekk"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gusto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ánægju"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gusto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sítrónubragð"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "gustos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "smekk"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el sabor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bragð"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el olor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lykt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el placer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "unun",
+       "ánægja"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "buen",
+      "mal",
+      "con mucho"
+     ],
+     "purple": [
+      "bragð",
+      "smekkur",
+      "ánægja"
+     ]
+    },
+    {
+     "blue": [
+      "Estar a gusto",
+      "Aquí estoy muy a gusto."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "gustar",
+      "Me gusta el queso"
+     ]
+    },
+    {
+     "blue": [
+      "gusto a",
+      "gusto a fresa"
+     ],
+     "purple": [
+      "Bragð",
+      "jarðarberjabragð"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:631",
+  "level": "A2",
+  "es": "colgar",
+  "type": "POLY",
+  "translation": "Hengja upp • Hanga • Leggja á",
+  "forms": [
+   "colgar",
+   "cuelgo",
+   "cuelga",
+   "colgamos",
+   "colgué",
+   "colgado",
+   "cuelgues"
+  ],
+  "explanation": [
+   "Aðalatriðið: colgar er að hengja upp kápu eða mynd og líka að hanga sjálfur.",
+   "Í síma er colgar að leggja á, það er að ljúka símtalinu.",
+   "Myndirnar breytast: cuelgo, cuelga, colgamos, í þátíð colgué."
+  ],
+  "examples": [
+   {
+    "es": "Cuelga el abrigo en la percha.",
+    "lv": "Hengdu kápuna upp á herðatréð."
+   },
+   {
+    "es": "Una lámpara cuelga del techo.",
+    "lv": "Lampi hangir niður úr loftinu."
+   },
+   {
+    "es": "No cuelgues, ahora se pone mi madre.",
+    "lv": "Ekki leggja á, mamma er að koma í símann."
+   },
+   {
+    "es": "Hemos colgado las fotos en la pared.",
+    "lv": "Við erum búin að hengja myndirnar upp á vegg."
+   },
+   {
+    "es": "Se enfadó y me colgó el teléfono.",
+    "lv": "Hann reiddist og lagði á."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "descolgar",
+    "meaning": "taka niður; taka upp símann",
+    "example": "Descuelga el cuadro. – Taktu málverkið niður."
+   },
+   {
+    "word": "poner",
+    "meaning": "setja, leggja",
+    "example": "Pon el abrigo en la silla. – Leggðu kápuna á stólinn."
+   },
+   {
+    "word": "llamar",
+    "meaning": "hringja; kalla",
+    "example": "Te llamo esta tarde. – Ég hringi í þig síðdegis."
+   }
+  ],
+  "tip": [
+   "Ef manneskja gerir eitthvað við kápu eða mynd er það að hengja upp en ef hluturinn sjálfur er frumlagið er það að hanga.",
+   "Ef teléfono eða llamada er í setningunni eða einhver talar í síma er það að leggja á."
+  ],
+  "important": [
+   "Rétt er cuelgo, ekki „colgo“.",
+   "Í þátíð skrifarðu colgué með u, ekki „colgé“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "colgar"
+     ],
+     "purple": [
+      "hengja upp",
+      "hanga"
+     ]
+    },
+    {
+     "blue": [
+      "colgar"
+     ],
+     "purple": [
+      "leggja á"
+     ]
+    },
+    {
+     "blue": [
+      "cuelgo",
+      "cuelga",
+      "colgamos",
+      "colgué"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Cuelga"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Hengdu",
+       "upp"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuelga"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hangir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuelgues"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "leggja á"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "colgado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hengja",
+       "upp"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "colgó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lagði á"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "descolgar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "taka niður",
+       "taka upp símann"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "poner"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "setja",
+       "leggja"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "llamar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hringja",
+       "kalla"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "hengja upp",
+      "hanga"
+     ]
+    },
+    {
+     "blue": [
+      "teléfono",
+      "llamada"
+     ],
+     "purple": [
+      "leggja á"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "cuelgo"
+     ]
+    },
+    {
+     "blue": [
+      "colgué",
+      "u"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:673",
+  "level": "A2",
+  "es": "bajar",
+  "type": "POLY",
+  "translation": "Fara niður • Lækka • Hlaða niður",
+  "forms": [
+   "bajar",
+   "bajo",
+   "baja",
+   "bajan",
+   "bajado"
+  ],
+  "explanation": [
+   "Aðalatriðið: bajar er að hreyfast niður á við: fara niður stiga, fara út úr strætó.",
+   "Um verð og hitastig er bajar að lækka, um skrár og öpp að hlaða niður.",
+   "Sögnin er regluleg: bajo, bajas, baja."
+  ],
+  "examples": [
+   {
+    "es": "Bajo a la calle a comprar pan.",
+    "lv": "Ég fer niður á götu að kaupa brauð."
+   },
+   {
+    "es": "Por la noche baja la temperatura.",
+    "lv": "Hitastigið lækkar á nóttunni."
+   },
+   {
+    "es": "He bajado una aplicación para aprender idiomas.",
+    "lv": "Ég er búinn að hlaða niður appi til að læra tungumál."
+   },
+   {
+    "es": "Mi abuela baja la escalera despacio.",
+    "lv": "Amma mín fer hægt niður stigann."
+   },
+   {
+    "es": "En enero bajan los precios de la ropa.",
+    "lv": "Í janúar lækkar verð á fötum."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "subir",
+    "meaning": "fara upp; hækka",
+    "example": "Subimos al tercer piso. – Við förum upp á fjórðu hæð."
+   },
+   {
+    "word": "descargar",
+    "meaning": "hlaða niður; afferma",
+    "example": "Descarga el archivo. – Hladdu skránni niður."
+   },
+   {
+    "word": "caer",
+    "meaning": "falla, detta",
+    "example": "Cae mucha nieve. – Það fellur mikill snjór."
+   }
+  ],
+  "tip": [
+   "Ef escalera stendur hjá er það að fara niður, með orðunum precio eða temperatura að lækka og með orðunum archivo eða aplicación að hlaða niður.",
+   "Andstæða allra merkinganna er subir: að fara upp, hækka, hlaða upp."
+  ],
+  "important": [
+   "Að fara út úr farartæki er bajar de: Bajamos del autobús, ekki „bajamos el autobús“.",
+   "Ekki rugla saman bajo (ég fer niður) og lýsingarorðinu bajo (lágur, lágvaxinn)."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "bajar"
+     ],
+     "purple": [
+      "fara niður"
+     ]
+    },
+    {
+     "blue": [
+      "bajar"
+     ],
+     "purple": [
+      "lækka",
+      "hlaða niður"
+     ]
+    },
+    {
+     "blue": [
+      "bajo",
+      "bajas",
+      "baja"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Bajo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fer niður"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "baja"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lækkar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bajado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hlaða niður"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "baja"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fer",
+       "niður"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "bajan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lækkar"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "subir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fara upp",
+       "hækka"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "descargar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hlaða niður",
+       "afferma"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "caer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "falla",
+       "detta"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "escalera",
+      "precio",
+      "temperatura",
+      "archivo",
+      "aplicación"
+     ],
+     "purple": [
+      "fara niður",
+      "lækka",
+      "hlaða niður"
+     ]
+    },
+    {
+     "blue": [
+      "subir"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "bajar de",
+      "Bajamos del autobús"
+     ]
+    },
+    {
+     "blue": [
+      "bajo"
+     ],
+     "purple": [
+      "fer niður"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:751",
+  "level": "A2",
+  "es": "frío",
+  "type": "POLY",
+  "translation": "Kaldur • Kuldi",
+  "forms": [
+   "frío",
+   "fría",
+   "fríos",
+   "frías"
+  ],
+  "explanation": [
+   "Aðalatriðið: lýsingarorðið frío merkir kaldur, nafnorðið el frío er kuldi.",
+   "Í orðasamböndum með sögnunum hacer og tener er það nafnorð: hace frío — það er kalt, tengo frío — mér er kalt.",
+   "Lýsingarorðið lagar sig að nafnorðinu: frío, fría, fríos, frías."
+  ],
+  "examples": [
+   {
+    "es": "El café ya está frío.",
+    "lv": "Kaffið er orðið kalt."
+   },
+   {
+    "es": "No me gusta el frío.",
+    "lv": "Mér líkar ekki kuldinn."
+   },
+   {
+    "es": "Tienes las manos frías.",
+    "lv": "Þú ert með kaldar hendur."
+   },
+   {
+    "es": "El frío de enero es terrible.",
+    "lv": "Kuldinn í janúar er hræðilegur."
+   },
+   {
+    "es": "Quiero un vaso de leche fría.",
+    "lv": "Ég vil glas af kaldri mjólk."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "caliente",
+    "meaning": "heitur",
+    "example": "Cuidado, el plato está caliente. – Varaðu þig, diskurinn er heitur."
+   },
+   {
+    "word": "fresco",
+    "meaning": "svalur; ferskur",
+    "example": "Por la noche hace fresco. – Það er svalt á nóttunni."
+   },
+   {
+    "word": "el calor",
+    "meaning": "hiti",
+    "example": "Hoy hace mucho calor. – Það er mjög heitt í dag."
+   }
+  ],
+  "tip": [
+   "Ef el, mucho eða sögnin tener stendur á undan orðinu frío er það kuldi en ef hlutur stendur hjá merkir það kaldur.",
+   "Um manneskju merkir ser frío að vera fálátur og fjarlægur: Es una persona fría."
+  ],
+  "important": [
+   "„Mér er kalt“ er Tengo frío, ekki „Soy frío“ eða „Estoy frío“.",
+   "Segðu mucho frío, ekki „muy frío“, þegar talað er um veður: Hace mucho frío."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "frío",
+      "el frío"
+     ],
+     "purple": [
+      "kaldur",
+      "kuldi"
+     ]
+    },
+    {
+     "blue": [
+      "hacer",
+      "tener",
+      "hace frío",
+      "tengo frío"
+     ],
+     "purple": [
+      "kalt"
+     ]
+    },
+    {
+     "blue": [
+      "frío",
+      "fría",
+      "fríos",
+      "frías"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "frío"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kalt"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "frío"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kuldinn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "frías"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kaldar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "frío"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Kuldinn"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fría"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kaldri"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "caliente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "heitur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "fresco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "svalur",
+       "ferskur"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el calor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hiti"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el",
+      "mucho",
+      "tener",
+      "frío"
+     ],
+     "purple": [
+      "kuldi",
+      "kaldur"
+     ]
+    },
+    {
+     "blue": [
+      "ser frío",
+      "Es una persona fría."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Tengo frío"
+     ],
+     "purple": [
+      "kalt"
+     ]
+    },
+    {
+     "blue": [
+      "mucho frío",
+      "Hace mucho frío."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:807",
+  "level": "A2",
+  "es": "pegar",
+  "type": "POLY",
+  "translation": "Líma • Slá • Smita",
+  "forms": [
+   "pegar",
+   "pega",
+   "pego",
+   "pegué",
+   "pegado"
+  ],
+  "explanation": [
+   "Aðalatriðið: pegar er að líma pappír eða frímerki en orðasambandið pegar a alguien er að slá einhvern.",
+   "Um sjúkdóm er pegar að smita: Me has pegado la gripe.",
+   "Sögnin er regluleg en á undan e er skrifað gu: pego, pega, pegué."
+  ],
+  "examples": [
+   {
+    "es": "Pega el sello en el sobre.",
+    "lv": "Límdu frímerkið á umslagið."
+   },
+   {
+    "es": "No pegues a tu hermano.",
+    "lv": "Ekki slá bróður þinn!"
+   },
+   {
+    "es": "Mi hijo me ha pegado el resfriado.",
+    "lv": "Sonur minn smitaði mig af kvefi."
+   },
+   {
+    "es": "He pegado una foto en el cuaderno.",
+    "lv": "Ég er búinn að líma mynd í stílabókina."
+   },
+   {
+    "es": "Un chico le pegó en el recreo.",
+    "lv": "Strákur sló hann í frímínútunum."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "golpear",
+    "meaning": "berja, lemja",
+    "example": "La lluvia golpea la ventana. – Regnið lemur gluggann."
+   },
+   {
+    "word": "contagiar",
+    "meaning": "smita",
+    "example": "No quiero contagiarte. – Ég vil ekki smita þig."
+   },
+   {
+    "word": "la cola",
+    "meaning": "lím; biðröð; hali",
+    "example": "Usa cola para la madera. – Notaðu lím á viðinn."
+   }
+  ],
+  "tip": [
+   "Ef sello, foto eða papel stendur hjá er það að líma, með orðinu a og manneskju að slá og með sjúkdómi að smita.",
+   "Í tölvu merkir copiar y pegar að afrita og líma."
+  ],
+  "important": [
+   "Að slá einhvern er pegar a alguien: ekki gleyma a.",
+   "Í þátíð skrifarðu pegué með u, ekki „pegé“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pegar",
+      "pegar a alguien"
+     ],
+     "purple": [
+      "líma",
+      "slá"
+     ]
+    },
+    {
+     "blue": [
+      "pegar",
+      "Me has pegado la gripe."
+     ],
+     "purple": [
+      "smita"
+     ]
+    },
+    {
+     "blue": [
+      "e",
+      "gu",
+      "pego",
+      "pega",
+      "pegué"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Pega"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Límdu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pegues"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "slá"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pegado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "smitaði"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pegado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "líma"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pegó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sló"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "golpear"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "berja",
+       "lemja"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "contagiar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "smita"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la cola"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lím",
+       "biðröð",
+       "hali"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sello",
+      "foto",
+      "papel",
+      "a"
+     ],
+     "purple": [
+      "líma",
+      "slá",
+      "smita"
+     ]
+    },
+    {
+     "blue": [
+      "copiar y pegar"
+     ],
+     "purple": [
+      "líma"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pegar a alguien",
+      "a"
+     ],
+     "purple": [
+      "slá"
+     ]
+    },
+    {
+     "blue": [
+      "pegué",
+      "u"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:817",
+  "level": "A2",
+  "es": "sonar",
+  "type": "POLY",
+  "translation": "Hljóma • Hringja • Kannast við",
+  "forms": [
+   "sonar",
+   "suena",
+   "suenan",
+   "sonó"
+  ],
+  "explanation": [
+   "Aðalatriðið: sonar er að hljóma og um síma eða vekjaraklukku að hringja.",
+   "Me suena merkir að maður kannast við eitthvað: Tu cara me suena.",
+   "Stofnsérhljóðið o breytist oft í ue: suena, suenan, í þátíð er hins vegar sonó."
+  ],
+  "examples": [
+   {
+    "es": "Esta guitarra suena muy bien.",
+    "lv": "Þessi gítar hljómar mjög vel."
+   },
+   {
+    "es": "El despertador sonó a las seis.",
+    "lv": "Vekjaraklukkan hringdi klukkan sex."
+   },
+   {
+    "es": "Ese nombre me suena.",
+    "lv": "Ég kannast við þetta nafn."
+   },
+   {
+    "es": "Suena el teléfono, ¿lo coges tú?",
+    "lv": "Síminn hringir, ætlar þú að svara?"
+   },
+   {
+    "es": "Las campanas suenan los domingos.",
+    "lv": "Kirkjuklukkurnar hljóma á sunnudögum."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "llamar",
+    "meaning": "hringja (í einhvern); kalla",
+    "example": "Llama a tu padre. – Hringdu í pabba þinn."
+   },
+   {
+    "word": "soñar",
+    "meaning": "dreyma",
+    "example": "Sueño con unas vacaciones. – Mig dreymir um frí."
+   },
+   {
+    "word": "oír",
+    "meaning": "heyra",
+    "example": "¿Oyes la música? – Heyrirðu tónlistina?"
+   }
+  ],
+  "tip": [
+   "Tæki hringir sjálft — suena, manneskja hringir í aðra — llama.",
+   "Ef me, te eða le og nafn, andlit eða staður er í setningunni er merkingin að kannast við."
+  ],
+  "important": [
+   "Að hringja í vin er llamar a un amigo, ekki sonar.",
+   "Ekki rugla saman suena (hljómar) og sueña (dreymir): eini munurinn er bylgjan yfir n."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sonar"
+     ],
+     "purple": [
+      "hljóma",
+      "hringja"
+     ]
+    },
+    {
+     "blue": [
+      "Me suena",
+      "Tu cara me suena."
+     ],
+     "purple": [
+      "kannast við"
+     ]
+    },
+    {
+     "blue": [
+      "o",
+      "ue",
+      "suena",
+      "suenan",
+      "sonó"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "suena"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hljómar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sonó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hringdi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suena"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kannast við"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Suena"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hringir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "suenan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hljóma"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "llamar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "hringja",
+       "kalla"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "soñar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dreyma"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "oír"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "heyra"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "suena",
+      "llama"
+     ],
+     "purple": [
+      "hringir"
+     ]
+    },
+    {
+     "blue": [
+      "me",
+      "te",
+      "le"
+     ],
+     "purple": [
+      "kannast við"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "llamar a un amigo",
+      "sonar"
+     ]
+    },
+    {
+     "blue": [
+      "suena",
+      "sueña",
+      "n"
+     ],
+     "purple": [
+      "hljómar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:866",
+  "level": "A2",
+  "es": "vivo",
+  "type": "POLY",
+  "translation": "Lifandi • Skarpur • Skær",
+  "forms": [
+   "vivo",
+   "viva",
+   "vivos",
+   "vivas"
+  ],
+  "explanation": [
+   "Aðalatriðið: estar vivo merkir að vera lifandi, ser vivo að vera fjörugur og skarpur.",
+   "Um liti merkir vivo skær: un rojo vivo — skærrauður.",
+   "Orðið lagar sig að nafnorðinu: vivo, viva, vivos, vivas."
+  ],
+  "examples": [
+   {
+    "es": "El pez todavía está vivo.",
+    "lv": "Fiskurinn er enn þá lifandi."
+   },
+   {
+    "es": "Es una niña muy viva.",
+    "lv": "Þetta er mjög skörp stelpa."
+   },
+   {
+    "es": "Me gustan los colores vivos.",
+    "lv": "Ég er hrifinn af skærum litum."
+   },
+   {
+    "es": "Mis cuatro abuelos están vivos.",
+    "lv": "Ömmur mínar og afar eru öll fjögur á lífi."
+   },
+   {
+    "es": "Lleva una falda de un verde muy vivo.",
+    "lv": "Hún er í mjög skærgrænu pilsi."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "muerto",
+    "meaning": "dauður",
+    "example": "El árbol está muerto. – Tréð er dautt."
+   },
+   {
+    "word": "listo",
+    "meaning": "klár; tilbúinn",
+    "example": "Mi perro es muy listo. – Hundurinn minn er mjög klár."
+   },
+   {
+    "word": "brillante",
+    "meaning": "glansandi; frábær",
+    "example": "Tiene el pelo brillante. – Hún er með glansandi hár."
+   }
+  ],
+  "tip": [
+   "Með sögninni estar skaltu hugsa um líf (lifandi), með sögninni ser um skapgerð (skarpur), með lit merkir það skær.",
+   "Música en vivo er lifandi tónlist á tónleikum eða bar."
+  ],
+  "important": [
+   "„Hann er á lífi“ er Está vivo, ekki „Es vivo“.",
+   "Vivo er líka mynd af sögninni vivir: Vivo en Riga. — Ég bý í Ríga."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "estar vivo",
+      "ser vivo"
+     ],
+     "purple": [
+      "lifandi",
+      "skarpur"
+     ]
+    },
+    {
+     "blue": [
+      "vivo",
+      "un rojo vivo"
+     ],
+     "purple": [
+      "skær",
+      "skærrauður"
+     ]
+    },
+    {
+     "blue": [
+      "vivo",
+      "viva",
+      "vivos",
+      "vivas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vivo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lifandi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "viva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skörp"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vivos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skærum"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vivos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lífi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vivo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "skærgrænu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "muerto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dauður"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "listo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "klár",
+       "tilbúinn"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "brillante"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "glansandi",
+       "frábær"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "estar",
+      "ser"
+     ],
+     "purple": [
+      "lifandi",
+      "skarpur",
+      "skær"
+     ]
+    },
+    {
+     "blue": [
+      "Música en vivo"
+     ],
+     "purple": [
+      "lifandi"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Está vivo"
+     ],
+     "purple": [
+      "lífi"
+     ]
+    },
+    {
+     "blue": [
+      "Vivo",
+      "vivir",
+      "Vivo en Riga."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:874",
+  "level": "A2",
+  "es": "enseñar",
+  "type": "POLY",
+  "translation": "Kenna • Sýna",
+  "forms": [
+   "enseñar",
+   "enseño",
+   "enseña",
+   "enseñó"
+  ],
+  "explanation": [
+   "Aðalatriðið: enseñar er að kenna einhverjum eitthvað og líka að sýna hlut eða stað.",
+   "Að kenna einhverjum að gera eitthvað er enseñar a og sögn í nafnhætti: enseñar a nadar.",
+   "Sögnin er regluleg: enseño, enseñas, enseña."
+  ],
+  "examples": [
+   {
+    "es": "Mi madre enseña matemáticas en un instituto.",
+    "lv": "Mamma mín kennir stærðfræði í framhaldsskóla."
+   },
+   {
+    "es": "¿Me enseñas tu habitación?",
+    "lv": "Viltu sýna mér herbergið þitt?"
+   },
+   {
+    "es": "Mi padre me enseñó a conducir.",
+    "lv": "Pabbi kenndi mér að keyra."
+   },
+   {
+    "es": "Ahora te enseño las fotos.",
+    "lv": "Nú skal ég sýna þér myndirnar."
+   },
+   {
+    "es": "Enseñe el pasaporte, por favor.",
+    "lv": "Sýndu vegabréfið, takk."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "aprender",
+    "meaning": "læra",
+    "example": "Aprendo español. – Ég er að læra spænsku."
+   },
+   {
+    "word": "mostrar",
+    "meaning": "sýna",
+    "example": "Me mostró el camino. – Hann sýndi mér leiðina."
+   },
+   {
+    "word": "estudiar",
+    "meaning": "læra; stunda nám",
+    "example": "Estudio para el examen. – Ég er að læra fyrir prófið."
+   }
+  ],
+  "tip": [
+   "Ef námsgrein, tungumál eða a og sögn kemur á eftir orðinu enseñar er það að kenna en ef það er mynd, vegabréf eða hús er það að sýna.",
+   "Kennarinn enseña, nemandinn aprende."
+  ],
+  "important": [
+   "„Að læra“ er aprender eða estudiar, ekki enseñar.",
+   "Ekki sleppa a: enseñar a leer, ekki „enseñar leer“."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "enseñar"
+     ],
+     "purple": [
+      "kenna",
+      "sýna"
+     ]
+    },
+    {
+     "blue": [
+      "enseñar a",
+      "enseñar a nadar"
+     ],
+     "purple": [
+      "kenna"
+     ]
+    },
+    {
+     "blue": [
+      "enseño",
+      "enseñas",
+      "enseña"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "enseña"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kennir"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "enseñas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sýna"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "enseñó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "kenndi"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "enseño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sýna"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Enseñe"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sýndu"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "aprender"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "læra"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mostrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "sýna"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "estudiar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "læra",
+       "stunda nám"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "a",
+      "enseñar"
+     ],
+     "purple": [
+      "kenna",
+      "sýna"
+     ]
+    },
+    {
+     "blue": [
+      "enseña",
+      "aprende"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "aprender",
+      "estudiar",
+      "enseñar"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "enseñar a leer"
+     ]
+    }
+   ]
+  }
+ }
+]
