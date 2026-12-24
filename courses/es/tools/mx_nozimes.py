@@ -73,7 +73,8 @@ def check(l,ps):
             b,pu,pl=acc(t); lb,lp,ll=acc(u['lv'])
             if t.count('*')%2 or t.count('_')%2: er(w,'nepāra zīmes',t); continue
             if u['veids']=='S':
-                if b!=lb: (wa if re.search('latvi',u['lv'],re.I) else er)(w,'zilie atšķiras: trūkst',sorted(lb-b),'lieki',sorted(b-lb))
+                miss=[z for z in lb-b if not any(z in y for y in b)]
+                if b!=lb: (wa if not miss and b<=lb or re.search('latvi',u['lv'],re.I) else er)(w,'zilie atšķiras: trūkst',sorted(lb-b),'lieki',sorted(b-lb))
                 if lp and not pu: wa(w,'nav violetā, LV ir',lp)
                 if u['lauks']=='x0' and not pl.replace('\u00a0',' ').startswith(MAIN): er(w,'jāsākas ar',MAIN)
             elif u['veids']=='E':
