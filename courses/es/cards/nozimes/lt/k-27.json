@@ -695,12 +695,12 @@
   "level": "B1",
   "es": "el montaje",
   "type": "POLY",
-  "translation": "Montavimas • Pastatymas • Apgaulė",
+  "translation": "Montavimas, montažas • Pastatymas • Apgaulė",
   "forms": [
    "montaje"
   ],
   "explanation": [
-   "Pagrindinė mintis: montaje yra montavimas, kai kas nors sudedama iš dalių: baldai, įrenginys ar filmas.",
+   "Pagrindinė mintis: montaje yra montavimas arba montažas, kai kas nors sudedama iš dalių: baldai, įrenginys ar filmas.",
    "Teatre el montaje yra pastatymas: ta pati pjesė kiekviename teatre gali būti kitokia.",
    "Šnekamojoje kalboje un montaje yra ir apgaulė: viskas sutarta ir tik atrodo tikra."
   ],
@@ -744,7 +744,7 @@
    }
   ],
   "tip": [
-   "Prie baldų ir filmo tai montavimas, prie žodžių teatro arba obra – pastatymas, sakinyje todo fue un montaje – apgaulė.",
+   "Prie baldų tai montavimas, prie filmo – montažas, prie žodžių teatro arba obra – pastatymas, sakinyje todo fue un montaje – apgaulė.",
    "Instrucciones de montaje yra surinkimo instrukcija, kurią rasi baldų dėžėje."
   ],
   "important": [
@@ -758,7 +758,8 @@
       "montaje"
      ],
      "purple": [
-      "montavimas"
+      "montavimas",
+      "montažas"
      ]
     },
     {
@@ -888,6 +889,7 @@
      ],
      "purple": [
       "montavimas",
+      "montažas",
       "pastatymas",
       "apgaulė"
      ]
@@ -2758,7 +2760,7 @@
    },
    {
     "es": "Lo desplumaron jugando al póquer.",
-    "lv": "Žaisdami pokerį jį paliko be pinigų."
+    "lv": "Lošdami pokerį jį paliko be pinigų."
    },
    {
     "es": "Antes de asar el pato hay que desplumarlo.",
@@ -5452,7 +5454,7 @@
    },
    {
     "es": "Aquí hay un silencio de dos tiempos.",
-    "lv": "Čia yra dviejų dalių pauzė."
+    "lv": "Čia yra dviejų takto dalių pauzė."
    },
    {
     "es": "¡Silencio, por favor! El bebé duerme.",
@@ -9353,7 +9355,7 @@
   ],
   "important": [
    "Neutralus žodis, reiškiantis atleisti darbuotoją, yra despedir.",
-   "Laiškas ar žinutė draugui siunčiami su enviar arba mandar, o ne despachar."
+   "Kai draugui siunčiamas laiškas ar žinutė, vartojama enviar arba mandar, o ne despachar."
   ],
   "sectionAccents": {
    "explanation": [

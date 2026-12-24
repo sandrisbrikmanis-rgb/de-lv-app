@@ -21,7 +21,7 @@
    },
    {
     "es": "¿Nos trae la carta, por favor?",
-    "lv": "Ar galėtumėte atnešti mums valgiaraštį?"
+    "lv": "Prašom, ar galėtumėte atnešti mums valgiaraštį?"
    },
    {
     "es": "Por la noche jugamos a las cartas.",
@@ -905,9 +905,6 @@
      "blue": [
       "el supermercado",
       "la tienda"
-     ],
-     "purple": [
-      "parduotuvė"
      ]
     },
     {
@@ -1390,7 +1387,7 @@
   "examples": [
    {
     "es": "La cuenta, por favor.",
-    "lv": "Prašom sąskaitą!"
+    "lv": "Sąskaitą, prašau!"
    },
    {
     "es": "Quiero abrir una cuenta en este banco.",
@@ -1470,7 +1467,7 @@
      },
      "lv": {
       "purple": [
-       "sąskaitą"
+       "Sąskaitą"
       ]
      }
     },

@@ -277,7 +277,7 @@
    }
   ],
   "tip": [
-   "Prie laiko žodžių daugiskaitoje galvok apie kiekvienas: todos los años – kiekvienais metais. Vienaskaitoje galvok apie visas: todo el año – visus metus.",
+   "Prie laiko žodžių daugiskaitoje rinkis reikšmę kiekvienas: todos los años – kiekvienais metais. Vienaskaitoje rinkis reikšmę visas: todo el año – visus metus.",
    "Posakis todo el mundo reiškia „visi“ (žmonės), o veiksmažodis po jo būna vienaskaitos: Todo el mundo lo sabe. – Visi tai žino."
   ],
   "important": [
@@ -756,7 +756,7 @@
   ],
   "tip": [
    "Jei kas nors ilgai ir įdėmiai žiūri, tai stebėti, jei staiga ką nors pamato ar supranta – pastebėti.",
-   "Prie žodžių las normas ir las reglas galvok apie laikytis."
+   "Prie žodžių las normas ir las reglas rinkis reikšmę laikytis."
   ],
   "important": [
    "Kasdienėje kalboje apie taisykles dažniau sakoma respetar arba cumplir. Šia reikšme observar skamba oficialiai.",
@@ -3439,9 +3439,6 @@
      "blue": [
       "el final",
       "Fin"
-     ],
-     "purple": [
-      "pabaiga"
      ]
     },
     {
@@ -3500,7 +3497,7 @@
    },
    {
     "word": "reciente",
-    "meaning": "neseniai atsiradęs; naujas",
+    "meaning": "nesenas; neseniai atsiradęs",
     "example": "Es una foto reciente. – Tai nesena nuotrauka."
    },
    {
@@ -3510,7 +3507,7 @@
    }
   ],
   "tip": [
-   "Prie maisto pirmiausia galvok apie šviežias, prie oro ir gėrimų – apie vėsus, prie žmogaus elgesio – apie įžūlus.",
+   "Kai kalbama apie maistą, pirmiausia rinkis reikšmę šviežias, kai apie orą ir gėrimus – vėsus, kai apie žmogaus elgesį – įžūlus.",
    "Apie orą sakoma hace fresco – lauke vėsu."
   ],
   "important": [
@@ -3628,8 +3625,8 @@
      },
      "meaning": {
       "purple": [
-       "neseniai atsiradęs",
-       "naujas"
+       "nesenas",
+       "neseniai atsiradęs"
       ]
      }
     },
@@ -5097,7 +5094,7 @@
    "De niño sako vyras, de niña – moteris: abu reiškia „vaikystėje“."
   ],
   "important": [
-   "Apie žmogaus savus vaikus klausiama ¿Tienes hijos? Tai skamba tiksliau nei ¿Tienes niños?",
+   "Norint sužinoti, ar žmogus turi savo vaikų, klausiama ¿Tienes hijos? Tai skamba tiksliau nei ¿Tienes niños?",
    "Nepamiršk ñ: ispanų kalboje n ir ñ yra dvi skirtingos raidės."
   ],
   "sectionAccents": {
@@ -5289,7 +5286,7 @@
    },
    {
     "es": "Dos cafés, por favor.",
-    "lv": "Prašom dvi kavas."
+    "lv": "Dvi kavas, prašau."
    },
    {
     "es": "Nos vemos en el café de la plaza.",
@@ -5749,7 +5746,7 @@
    },
    {
     "es": "Necesito un gato para cambiar la rueda.",
-    "lv": "Man reikia kėliklio, kad pakeisčiau ratą."
+    "lv": "Man reikia kėliklio ratui pakeisti."
    },
    {
     "es": "Tenemos dos gatos y un perro.",
@@ -6666,7 +6663,7 @@
   "examples": [
    {
     "es": "Necesito una regla para dibujar una línea.",
-    "lv": "Man reikia liniuotės, kad nubrėžčiau liniją."
+    "lv": "Man reikia liniuotės linijai nubrėžti."
    },
    {
     "es": "No conozco las reglas del juego.",
@@ -7101,9 +7098,6 @@
      "blue": [
       "el viento",
       "Hace aire"
-     ],
-     "purple": [
-      "vėjas"
      ]
     },
     {
@@ -9442,7 +9436,7 @@
   ],
   "explanation": [
    "Pagrindinė mintis: correo yra paštas – laiškai ir siuntos, o šiais laikais dažnai ir el. laiškas.",
-   "Visas elektroninio pašto pavadinimas yra el correo electrónico, o apie vieną el. laišką kasdien sakoma tiesiog un correo.",
+   "Visas elektroninio pašto pavadinimas yra el correo electrónico, o apie vieną el. laišką kasdienėje kalboje sakoma tiesiog un correo.",
    "Correos iš didžiosios raidės ir be artikelio yra Ispanijos pašto įmonė: Voy a Correos."
   ],
   "examples": [
@@ -9489,7 +9483,7 @@
    "Žodis el email irgi suprantamas, bet el correo yra tikras ispaniškas žodis."
   ],
   "important": [
-   "Correo nėra vienas popierinis laiškas: tai la carta.",
+   "Correo nėra vienas popierinis laiškas: toks laiškas yra la carta.",
    "Pašto skyrius yra la oficina de Correos, o ne „el correo“."
   ],
   "sectionAccents": {
@@ -10565,9 +10559,6 @@
      "blue": [
       "el grifo",
       "la llave"
-     ],
-     "purple": [
-      "Čiaupas"
      ]
     },
     {

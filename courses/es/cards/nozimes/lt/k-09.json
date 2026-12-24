@@ -2560,7 +2560,7 @@
   ],
   "tip": [
    "Futbole marcar galima vartoti ir be žodžio gol: ¿Quién ha marcado? – Kas įmušė įvartį?",
-   "Su número ir teléfono tai surinkti numerį, su gol – įmušti įvartį, su tekstu ar žemėlapiu – pažymėti."
+   "Su número ir teléfono tai surinkti numerį, su gol – įmušti įvartį, su punto – pelnyti tašką, su tekstu ar žemėlapiu – pažymėti."
   ],
   "important": [
    "Marcar yra tik surinkti numerį; paskambinti žmogui yra llamar a alguien.",
@@ -2714,7 +2714,8 @@
      "blue": [
       "número",
       "teléfono",
-      "gol"
+      "gol",
+      "punto"
      ],
      "purple": [
       "surinkti numerį",

@@ -1193,7 +1193,7 @@
    {
     "word": "la luna",
     "meaning": "mėnulis",
-    "example": "La luna está llena. – Šiandien mėnulio pilnatis."
+    "example": "La luna está llena. – Dabar mėnulio pilnatis."
    },
    {
     "word": "famoso",
@@ -2723,9 +2723,6 @@
      "blue": [
       "la portería",
       "el portero"
-     ],
-     "purple": [
-      "vartai"
      ]
     }
    ]
@@ -3189,9 +3186,6 @@
      "blue": [
       "muy",
       "muy grande"
-     ],
-     "purple": [
-      "labai"
      ]
     },
     {
@@ -3231,7 +3225,7 @@
    },
    {
     "es": "Póngame un cuarto de kilo de queso.",
-    "lv": "Prašom man ketvirtį kilogramo sūrio."
+    "lv": "Ketvirtį kilogramo sūrio, prašau."
    },
    {
     "es": "Es la cuarta vez que llamo.",
@@ -3332,7 +3326,7 @@
      },
      "lv": {
       "purple": [
-       "ketvirtį"
+       "Ketvirtį"
       ]
      }
     },
@@ -3435,9 +3429,6 @@
      "blue": [
       "la habitación",
       "el cuarto"
-     ],
-     "purple": [
-      "kambarys"
      ]
     }
    ]
@@ -5085,7 +5076,7 @@
    {
     "word": "sin",
     "meaning": "be",
-    "example": "Un café sin azúcar, por favor. – Prašom kavą be cukraus."
+    "example": "Un café sin azúcar, por favor. – Kavą be cukraus, prašau."
    }
   ],
   "tip": [
@@ -5717,9 +5708,6 @@
      "blue": [
       "el suelo",
       "el piso"
-     ],
-     "purple": [
-      "Grindys"
      ]
     },
     {
@@ -7134,7 +7122,7 @@
   "examples": [
    {
     "es": "He puesto un anuncio para vender la moto.",
-    "lv": "Įdėjau skelbimą, kad parduočiau motociklą."
+    "lv": "Įdėjau skelbimą, norėdamas parduoti motociklą."
    },
    {
     "es": "Hay demasiados anuncios en la tele.",
@@ -10074,9 +10062,6 @@
      "blue": [
       "cambiar",
       "Alterar"
-     ],
-     "purple": [
-      "keisti"
      ]
     },
     {

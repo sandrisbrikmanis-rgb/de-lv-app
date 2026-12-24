@@ -1141,7 +1141,7 @@
   "examples": [
    {
     "es": "Mi abuela es una mujer muy alegre.",
-    "lv": "Mano močiutė labai linksma moteris."
+    "lv": "Mano močiutė – labai linksma moteris."
    },
    {
     "es": "Hoy los niños están alegres.",
@@ -1354,7 +1354,7 @@
   "level": "A2",
   "es": "llenar",
   "type": "POLY",
-  "translation": "Pripildyti • Užpildyti • Būti sočiam",
+  "translation": "Pripildyti • Užpildyti • Būti sočiam (apie maistą)",
   "forms": [
    "llenar",
    "lleno",
@@ -1844,7 +1844,7 @@
    },
    {
     "es": "La puerta del baño tiene un pasador.",
-    "lv": "Vonios kambario durys turi skląstį."
+    "lv": "Vonios kambario duryse yra skląstis."
    }
   ],
   "comparison": [
@@ -1955,7 +1955,7 @@
      },
      "lv": {
       "purple": [
-       "skląstį"
+       "skląstis"
       ]
      }
     }
@@ -3436,7 +3436,7 @@
    },
    {
     "es": "Siempre cuenta bolas a sus padres.",
-    "lv": "Jis tėvams visada pasakoja melus."
+    "lv": "Jis tėvams visada sako melą."
    }
   ],
   "comparison": [
@@ -3551,7 +3551,7 @@
      },
      "lv": {
       "purple": [
-       "melus"
+       "melą"
       ]
      }
     }
@@ -5323,7 +5323,7 @@
   ],
   "important": [
    "Dejar plantado derinamas su tuo, kuris laukė: la dejó plantada, los dejó plantados.",
-   "Daiktavardis la planta yra augalas, bet taip pat pastato aukštas ir pado apačia."
+   "Daiktavardis la planta yra augalas, bet taip pat pastato aukštas ir pėdos padas."
   ],
   "sectionAccents": {
    "explanation": [
