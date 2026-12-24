@@ -1,0 +1,267 @@
+{
+ "id": "pageLoQue",
+ "title": "To, co… / ten, który…",
+ "subtitle": "que, lo que, quien",
+ "intro": "Za pomocą tych wyrazów dodaje się do zdania jeszcze jedną część: książka, którą czytam; to, co mówisz; przyjaciel, z którym rozmawiam.",
+ "sections": [
+  {
+   "title": "Krótki przegląd",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*que*",
+       "który, która, które",
+       "po rzeczowniku: *el libro que…*"
+      ],
+      [
+       "*lo que*",
+       "to, co",
+       "jeśli nie ma rzeczownika"
+      ],
+      [
+       "*con quien*, *a quien*",
+       "z którym, któremu",
+       "o człowieku, po przyimku"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El libro que leo es largo.",
+       "Książka, którą czytam, jest długa."
+      ],
+      [
+       "Lo que dices es interesante.",
+       "To, co mówisz, jest ciekawe."
+      ],
+      [
+       "La niña con quien juego es mi prima.",
+       "Dziewczynka, z którą się bawię, to moja kuzynka."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "interesante",
+       "ciekawy, interesujący"
+      ],
+      [
+       "la verdad",
+       "prawda"
+      ],
+      [
+       "entender",
+       "rozumieć"
+      ],
+      [
+       "no entiendo",
+       "nie rozumiem"
+      ],
+      [
+       "todo",
+       "wszystko"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "la ropa",
+       "ubrania"
+      ],
+      [
+       "necesitar",
+       "potrzebować"
+      ],
+      [
+       "necesito",
+       "potrzebuję"
+      ],
+      [
+       "oír (oigo)",
+       "słyszeć (słyszę)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*que* — który, która, które",
+   "b": [
+    {
+     "t": "text",
+     "s": "*que* się nie zmienia, choć po polsku „który” się odmienia: pasuje do rodzaju męskiego i żeńskiego, do liczby pojedynczej i mnogiej, do ludzi i rzeczy."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña que canta es mi hermana.",
+       "Dziewczynka, która śpiewa, to moja siostra."
+      ],
+      [
+       "El hombre que vive aquí es carpintero.",
+       "Mężczyzna, który tu mieszka, jest stolarzem."
+      ],
+      [
+       "Las manzanas que están en la cesta son rojas.",
+       "Jabłka, które są w koszu, są czerwone."
+      ],
+      [
+       "La película que vemos es muy larga.",
+       "Film, który oglądamy, jest bardzo długi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*que* znaczy też „że”: *Ana dice que está enferma.* — Ana mówi, że jest chora."
+    }
+   ]
+  },
+  {
+   "title": "*lo que* — to, co",
+   "b": [
+    {
+     "t": "text",
+     "s": "*lo que* używa się, gdy nie nazywa się rzeczy po imieniu. Po polsku „to” czasem się opuszcza („nie rozumiem, co mówisz”), ale po hiszpańsku *lo* zostaje."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No entiendo lo que dices.",
+       "Nie rozumiem, co mówisz."
+      ],
+      [
+       "Lo que hay en la cesta es para ti.",
+       "To, co jest w koszu, jest dla ciebie."
+      ],
+      [
+       "Esto es lo que necesito.",
+       "To jest to, czego potrzebuję."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*todo lo que* — wszystko, co. *lo que más me gusta* — to, co mi się najbardziej podoba."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Todo lo que dice Pablo es verdad.",
+       "Wszystko, co mówi Pablo, to prawda."
+      ],
+      [
+       "Lo que más me gusta es cantar.",
+       "Najbardziej lubię śpiewać."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "W tekstach pisanych możesz też zobaczyć *aquello que*. Znaczenie jest to samo, ale brzmi to bardziej uroczyście."
+    }
+   ]
+  },
+  {
+   "title": "*con quien* — z którym",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po przyimku (*con*, *a*, *para*, *de*) o jednej osobie można powiedzieć *quien*, a o kilku — *quienes*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El hombre con quien hablo es el profesor.",
+       "Mężczyzna, z którym rozmawiam, to nauczyciel."
+      ],
+      [
+       "La señora a quien ayudo es mi tía.",
+       "Pani, której pomagam, to moja ciocia."
+      ],
+      [
+       "Los amigos con quienes juego viven en esta calle.",
+       "Przyjaciele, z którymi się bawię, mieszkają na tej ulicy."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "W rozmowie często mówi się też *con el que*, *con la que*: *el hombre con el que hablo*. Mówi się tak również o rzeczach, do których *quien* nie pasuje: *la pala con la que cavo* — łopata, którą kopię."
+    }
+   ]
+  },
+  {
+   "title": "Uwaga",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bez przyimka o człowieku mówi się *que*, a nie *quien*: *el hombre que habla* — mężczyzna, który mówi."
+    },
+    {
+     "t": "text",
+     "s": "Po polsku przed „który” i „co” stawia się przecinek. Po hiszpańsku przecinka nie ma, jeśli ta część wyjaśnia, o którego dokładnie człowieka lub którą rzecz chodzi: *El libro que leo es largo.*"
+    },
+    {
+     "t": "text",
+     "s": "W pytaniu jest znak akcentu: *¿Qué lees?* — Co czytasz? Gdy łączy się części zdania, znaku nie ma: *el libro que lees* — książka, którą czytasz."
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Chłopiec, który biegnie, to mój brat.",
+       "El niño que corre es mi hermano."
+      ],
+      [
+       "Chleb, który kupuje babcia, jest smaczny.",
+       "El pan que compra la abuela está bueno."
+      ],
+      [
+       "To, co robisz, jest bardzo dobre.",
+       "Lo que haces está muy bien."
+      ],
+      [
+       "Nie słyszę, co mówi nauczyciel.",
+       "No oigo lo que dice el profesor."
+      ],
+      [
+       "Wszystko, co jest w szafie, jest stare.",
+       "Todo lo que hay en el armario es viejo."
+      ],
+      [
+       "Przyjaciółka, z którą rozmawiam, to Ana.",
+       "La amiga con quien hablo es Ana."
+      ],
+      [
+       "Ubrania, które są na krześle, są brudne.",
+       "La ropa que está en la silla está sucia."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po lekcji 21"
+}

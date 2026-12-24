@@ -1,0 +1,471 @@
+{
+ "id": "pageWish",
+ "title": "Chcę, żebyś…",
+ "subtitle": "quiero que vengas",
+ "intro": "Jeśli chcę, żeby coś zrobił ktoś inny, po hiszpańsku drugi czasownik zmienia formę. Ta forma nazywa się *subjuntivo*; nazywamy ją trybem łączącym.",
+ "sections": [
+  {
+   "title": "Krótki przegląd",
+   "b": [
+    {
+     "t": "text",
+     "s": "Chcę coś zrobić sam — bezokolicznik. Chcę, żeby zrobił to ktoś inny — *que* + tryb łączący."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero cantar.",
+       "Chcę śpiewać."
+      ],
+      [
+       "Quiero que cantes.",
+       "Chcę, żebyś śpiewał."
+      ],
+      [
+       "Espero que estés bien.",
+       "Mam nadzieję, że u ciebie wszystko dobrze."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Część form znasz już z grzecznościowej formy trybu rozkazującego w lekcji 7: *¡cante!*, *¡abra!*, *¡venga!*. Ta forma jest też w zwrotach *¡Que estés sano!* i *¡No hables en voz baja!*."
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "esperar",
+       "mieć nadzieję (także: czekać)"
+      ],
+      [
+       "necesitar",
+       "potrzebować"
+      ],
+      [
+       "aconsejar",
+       "radzić"
+      ],
+      [
+       "pedir",
+       "prosić"
+      ],
+      [
+       "pido, pide",
+       "proszę, on prosi"
+      ],
+      [
+       "importante",
+       "ważne, ważny"
+      ],
+      [
+       "es importante que",
+       "ważne, żeby"
+      ],
+      [
+       "mejor",
+       "lepiej, lepszy"
+      ],
+      [
+       "es mejor que",
+       "lepiej, żeby"
+      ],
+      [
+       "la verdad",
+       "prawda"
+      ],
+      [
+       "el tiempo",
+       "czas"
+      ],
+      [
+       "mañana",
+       "jutro"
+      ],
+      [
+       "temprano",
+       "wcześnie"
+      ],
+      [
+       "ir al médico",
+       "iść do lekarza"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Formy regularne",
+   "b": [
+    {
+     "t": "text",
+     "s": "Końcówki jakby zamieniają się miejscami: czasowniki na *-ar* mają *e*, a czasowniki na *-er* i *-ir* mają *a*. Formy *yo* i *él / ella* są jednakowe."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "tú",
+       "cantes",
+       "comas",
+       "vivas"
+      ],
+      [
+       "él / ella",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "nosotros",
+       "cantemos",
+       "comamos",
+       "vivamos"
+      ],
+      [
+       "vosotros",
+       "cantéis",
+       "comáis",
+       "viváis"
+      ],
+      [
+       "ellos / ellas",
+       "canten",
+       "coman",
+       "vivan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quiere que los niños coman la sopa.",
+       "Matka chce, żeby dzieci jadły zupę."
+      ],
+      [
+       "El profesor quiere que hablemos en voz alta.",
+       "Nauczyciel chce, żebyśmy mówili głośno."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Czasem zmienia się litera, żeby dźwięk pozostał taki sam: *llegar* → *llegue*, *buscar* → *busque*, *coger* → *coja*."
+    }
+   ]
+  },
+  {
+   "title": "Formy nieregularne",
+   "b": [
+    {
+     "t": "text",
+     "s": "Często pomaga forma *yo* czasu teraźniejszego. Odejmij *-o* i dodaj *-a, -as, -a* …: *tengo* → *tenga*, *hago* → *haga*, *vengo* → *venga*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*tener*",
+      "*hacer*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "tú",
+       "tengas",
+       "hagas",
+       "vengas"
+      ],
+      [
+       "él / ella",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "tengamos",
+       "hagamos",
+       "vengamos"
+      ],
+      [
+       "vosotros",
+       "tengáis",
+       "hagáis",
+       "vengáis"
+      ],
+      [
+       "ellos / ellas",
+       "tengan",
+       "hagan",
+       "vengan"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decir → *diga*",
+       "mówić, powiedzieć"
+      ],
+      [
+       "salir → *salga*",
+       "wychodzić"
+      ],
+      [
+       "poner → *ponga*",
+       "kłaść, stawiać"
+      ],
+      [
+       "ver → *vea*",
+       "widzieć"
+      ],
+      [
+       "saber → *sepa*",
+       "wiedzieć, umieć",
+       "trzeba zapamiętać, nie podlega tej regule"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Form *ser* i *ir* trzeba się nauczyć. W formach *estar* zwróć uwagę na znak akcentu: *esté*, ale *estemos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*estar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "tú",
+       "seas",
+       "vayas",
+       "estés"
+      ],
+      [
+       "él / ella",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "nosotros",
+       "seamos",
+       "vayamos",
+       "estemos"
+      ],
+      [
+       "vosotros",
+       "seáis",
+       "vayáis",
+       "estéis"
+      ],
+      [
+       "ellos / ellas",
+       "sean",
+       "vayan",
+       "estén"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "W czasownikach na *-ar* i *-er* wymiana *ie* i *ue* jest taka jak w czasie teraźniejszym: *cerrar* → *cierre*, ale *cerremos*; *poder* → *pueda*, ale *podamos*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito que vengas mañana.",
+       "Potrzebuję, żebyś jutro przyszedł."
+      ],
+      [
+       "Quiero que seas feliz.",
+       "Chcę, żebyś był szczęśliwy."
+      ],
+      [
+       "La abuela quiere que Pablo vaya a la escuela.",
+       "Babcia chce, żeby Pablo poszedł do szkoły."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Po jakich wyrazach się go używa?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po wyrazach, które wyrażają chęć, prośbę, radę lub nadzieję, jeśli drugą czynność wykonuje inna osoba."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*querer que*",
+       "chcieć, żeby"
+      ],
+      [
+       "*necesitar que*",
+       "potrzebować, żeby"
+      ],
+      [
+       "*pedir que*",
+       "prosić, żeby"
+      ],
+      [
+       "*aconsejar que*",
+       "radzić, żeby"
+      ],
+      [
+       "*esperar que*",
+       "mieć nadzieję, że"
+      ],
+      [
+       "*es importante que*",
+       "ważne, żeby"
+      ],
+      [
+       "*es mejor que*",
+       "lepiej, żeby"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te pido que me ayudes.",
+       "Proszę cię, żebyś mi pomógł."
+      ],
+      [
+       "Te aconsejo que hables con el profesor.",
+       "Radzę ci, żebyś porozmawiał z nauczycielem."
+      ],
+      [
+       "Espero que Ana tenga tiempo.",
+       "Mam nadzieję, że Ana będzie mieć czas."
+      ],
+      [
+       "Es importante que estudies.",
+       "Ważne, żebyś się uczył."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jeśli obie czynności wykonuje ta sama osoba, po *querer*, *necesitar* i *esperar* używa się zwykle bezokolicznika: *Espero avanzar.* — Mam nadzieję, że zrobię postępy."
+    }
+   ]
+  },
+  {
+   "title": "Uwaga",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *quiero* nie mówi się *para que*, choć po polsku jest „żeby”. Poprawnie jest *Quiero que vengas.*"
+    },
+    {
+     "t": "text",
+     "s": "Po *sé que* (wiem, że) i *veo que* (widzę, że) używa się zwykłego czasu teraźniejszego: *Sé que vienes.* — Wiem, że przyjdziesz."
+    },
+    {
+     "t": "text",
+     "s": "Po *decir* możliwe jest jedno i drugie, a znaczenie się zmienia:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá dice que Luis viene.",
+       "Mama mówi, że Luis przyjdzie."
+      ],
+      [
+       "Mamá dice que Luis venga.",
+       "Mama mówi, żeby Luis przyszedł."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Chcę, żebyś napisał list.",
+       "Quiero que escribas una carta."
+      ],
+      [
+       "Nie chcę, żebyś wychodził.",
+       "No quiero que salgas."
+      ],
+      [
+       "Mam nadzieję, że dziadek jest zdrowy.",
+       "Espero que el abuelo esté sano."
+      ],
+      [
+       "Potrzebuję, żebyś zrobił to dzisiaj.",
+       "Necesito que lo hagas hoy."
+      ],
+      [
+       "Radzę ci, żebyś poszedł do lekarza. (z *que*)",
+       "Te aconsejo que vayas al médico."
+      ],
+      [
+       "Lepiej, żeby dzieci zostały w domu.",
+       "Es mejor que los niños se queden en casa."
+      ],
+      [
+       "María chce, żebyśmy przyszli wcześnie.",
+       "María quiere que vengamos temprano."
+      ],
+      [
+       "Chcę powiedzieć prawdę.",
+       "Quiero decir la verdad."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po lekcji 21"
+}

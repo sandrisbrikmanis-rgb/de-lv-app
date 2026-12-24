@@ -1,0 +1,348 @@
+{
+ "id": "pageNegation",
+ "title": "Nikt, nic, nigdy, też nie",
+ "subtitle": "nadie, nada, nunca, tampoco",
+ "intro": "Po hiszpańsku, tak samo jak po polsku, w jednym zdaniu mogą być dwa przeczenia. Różnica polega tylko na tym, kiedy potrzebne jest słowo „no”.",
+ "sections": [
+  {
+   "title": "Najważniejsze słowa",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nadie*",
+       "nikt",
+       "o ludziach"
+      ],
+      [
+       "*nada*",
+       "nic",
+       "o rzeczach"
+      ],
+      [
+       "*nunca*",
+       "nigdy"
+      ],
+      [
+       "*ninguno, ninguna*",
+       "żaden, żadna",
+       "z określonej grupy"
+      ],
+      [
+       "*tampoco*",
+       "też nie"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No hay nadie en casa.",
+       "W domu nikogo nie ma."
+      ],
+      [
+       "No quiero nada.",
+       "Nic nie chcę."
+      ],
+      [
+       "Luis no canta nunca.",
+       "Luis nigdy nie śpiewa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguien",
+       "ktoś"
+      ],
+      [
+       "algo",
+       "coś"
+      ],
+      [
+       "también",
+       "też, także"
+      ],
+      [
+       "todavía",
+       "jeszcze"
+      ],
+      [
+       "ya no",
+       "już nie"
+      ],
+      [
+       "todavía no",
+       "jeszcze nie"
+      ],
+      [
+       "la carne",
+       "mięso"
+      ],
+      [
+       "el tiempo",
+       "czas"
+      ],
+      [
+       "la verdad",
+       "prawda"
+      ],
+      [
+       "saber (yo sé)",
+       "wiedzieć (wiem)"
+      ],
+      [
+       "conocer (yo conozco)",
+       "znać (znam)"
+      ],
+      [
+       "mis",
+       "moi, moje"
+      ],
+      [
+       "fumar",
+       "palić (papierosy)"
+      ],
+      [
+       "dormir",
+       "spać"
+      ],
+      [
+       "el bebé",
+       "niemowlę"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kiedy potrzebne jest *no*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jeśli *nadie, nada, nunca, ninguno* lub *tampoco* stoi po czasowniku, przed czasownikiem potrzebne jest *no*. Jeśli stoi przed czasownikiem, *no* się nie stawia."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*No viene nadie.*",
+       "Nikt nie przychodzi.",
+       "*no* + czasownik + *nadie*"
+      ],
+      [
+       "*Nadie viene.*",
+       "Nikt nie przychodzi.",
+       "*nadie* + czasownik, bez *no*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Nunca como carne.",
+       "Nigdy nie jem mięsa."
+      ],
+      [
+       "No como carne nunca.",
+       "Nigdy nie jem mięsa."
+      ],
+      [
+       "Nadie sabe la verdad.",
+       "Nikt nie zna prawdy."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* jako dopełnienie („nic”, „niczego”) stoi zwykle po czasowniku: *No veo nada.* — Nic nie widzę."
+    },
+    {
+     "t": "text",
+     "s": "W jednym zdaniu może być też kilka takich słów: *Nunca dice nada.* — On nigdy nic nie mówi."
+    }
+   ]
+  },
+  {
+   "title": "*nadie, nada, ninguno*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jeśli „nikogo” albo „nikomu” jest dopełnieniem, przed *nadie* stawia się *a*, tak samo jak przed innymi osobami."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No conozco a nadie aquí.",
+       "Nikogo tu nie znam."
+      ],
+      [
+       "No le digo nada a nadie.",
+       "Nikomu nic nie mówię."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*ninguno, ninguna* mówi się, gdy chodzi o określoną grupę: żaden z nich. Przed rzeczownikiem rodzaju męskiego jest *ningún* (lekcja 11)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ninguno de mis amigos fuma.",
+       "Żaden z moich przyjaciół nie pali."
+      ],
+      [
+       "No conozco a ninguna de estas mujeres.",
+       "Nie znam żadnej z tych kobiet."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* może też znaczyć „wcale”: *No me gusta nada.* — Wcale mi się to nie podoba."
+    }
+   ]
+  },
+  {
+   "title": "*también* i *tampoco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*también* — też (tak), *tampoco* — też nie. W tym znaczeniu nie mówi się *también no*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo tiempo. — Yo tampoco.",
+       "Nie mam czasu. — Ja też nie."
+      ],
+      [
+       "Pablo no viene y Ana tampoco.",
+       "Pablo nie przychodzi i Ana też nie."
+      ],
+      [
+       "Yo tampoco lo sé.",
+       "Ja też tego nie wiem."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Na zdanie z *me gusta* odpowiada się *a mí también* albo *a mí tampoco*, a nie *yo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me gusta esta sopa. — A mí tampoco.",
+       "Nie smakuje mi ta zupa. — Mnie też nie."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*todavía no* i *ya no*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*todavía no*",
+       "jeszcze nie",
+       "to się jeszcze nie zaczęło lub nie wydarzyło"
+      ],
+      [
+       "*ya no*",
+       "już nie",
+       "dawniej było, teraz nie ma"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé todavía no habla.",
+       "Niemowlę jeszcze nie mówi."
+      ],
+      [
+       "El abuelo ya no trabaja.",
+       "Dziadek już nie pracuje."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uwaga",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po polsku mówi się „nikt nie przychodzi”, ale po hiszpańsku *Nadie no viene* w tym znaczeniu to błąd. Poprawnie: *Nadie viene* albo *No viene nadie*."
+    },
+    {
+     "t": "text",
+     "s": "W zdaniu przeczącym „ktoś” i „coś” się zmieniają: *alguien* → *nadie*, *algo* → *nada*. *¿Ves algo? — No, no veo nada.* — Widzisz coś? — Nie, nic nie widzę."
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Na podwórzu nikogo nie ma.",
+       "No hay nadie en el patio."
+      ],
+      [
+       "Ona nigdy nie pali. (zacznij od *nunca*)",
+       "Nunca fuma."
+      ],
+      [
+       "Dziś nic nie robię.",
+       "Hoy no hago nada."
+      ],
+      [
+       "Nikt nie pracuje. (zacznij od *nadie*)",
+       "Nadie trabaja."
+      ],
+      [
+       "Nikomu nie pomagam.",
+       "No ayudo a nadie."
+      ],
+      [
+       "María nie chce śpiewać. Ja też nie.",
+       "María no quiere cantar. Yo tampoco."
+      ],
+      [
+       "Dzieci jeszcze nie śpią.",
+       "Los niños todavía no duermen."
+      ],
+      [
+       "Już tu nie mieszkamy.",
+       "Ya no vivimos aquí."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po lekcji 20"
+}

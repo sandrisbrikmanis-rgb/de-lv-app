@@ -1,0 +1,363 @@
+{
+ "id": "pageConnectors",
+ "title": "Spójniki",
+ "subtitle": "por eso, como, aunque, sino",
+ "intro": "Spójniki łączą wyrazy i zdania. *y*, *o*, *pero* i *porque* już znasz. Tutaj jest jeszcze kilka, których używa się bardzo często.",
+ "sections": [
+  {
+   "title": "Krótki przegląd",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por eso*",
+       "dlatego"
+      ],
+      [
+       "*como*",
+       "ponieważ, skoro",
+       "na początku zdania"
+      ],
+      [
+       "*aunque*",
+       "chociaż"
+      ],
+      [
+       "*en cambio*",
+       "natomiast, za to"
+      ],
+      [
+       "*ni… ni*",
+       "ani… ani"
+      ],
+      [
+       "*no…, sino*",
+       "nie…, lecz"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Estoy enfermo, por eso no trabajo.",
+       "Jestem chory, dlatego nie pracuję."
+      ],
+      [
+       "Aunque estoy enfermo, trabajo.",
+       "Chociaż jestem chory, pracuję."
+      ],
+      [
+       "No tengo ni perro ni gato.",
+       "Nie mam ani psa, ani kota."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hace frío",
+       "jest zimno"
+      ],
+      [
+       "el tiempo",
+       "czas"
+      ],
+      [
+       "el dinero",
+       "pieniądze"
+      ],
+      [
+       "caro",
+       "drogi"
+      ],
+      [
+       "barato",
+       "tani"
+      ],
+      [
+       "nuevo",
+       "nowy"
+      ],
+      [
+       "cansado",
+       "zmęczony"
+      ],
+      [
+       "la bici",
+       "rower"
+      ],
+      [
+       "ir en bici",
+       "jechać rowerem"
+      ],
+      [
+       "el té",
+       "herbata"
+      ],
+      [
+       "el café",
+       "kawa"
+      ],
+      [
+       "beber",
+       "pić"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Przyczyna: *por eso* i *como*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tę samą myśl można wyrazić na trzy sposoby. Po *por eso* następuje skutek, a po *como* i *porque* — przyczyna."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace frío, por eso cierro la ventana.",
+       "Jest zimno, dlatego zamykam okno."
+      ],
+      [
+       "Como hace frío, cierro la ventana.",
+       "Ponieważ jest zimno, zamykam okno."
+      ],
+      [
+       "Cierro la ventana porque hace frío.",
+       "Zamykam okno, bo jest zimno."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jeśli *como* znaczy „ponieważ”, przyczynę podaje się na początku. Jeśli przyczyna jest na końcu zdania, używa się *porque*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Como no tengo coche, voy en bici.",
+       "Ponieważ nie mam samochodu, jeżdżę rowerem."
+      ],
+      [
+       "Ana quiere avanzar, por eso estudia mucho.",
+       "Ana chce robić postępy, dlatego dużo się uczy."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*como* bez znaku akcentu to także „jak” w porównaniu: *tan alto como yo* — tak wysoki jak ja. W pytaniu pisze się znak: *¿Cómo estás?* — Jak się masz?"
+    }
+   ]
+  },
+  {
+   "title": "Przeciwieństwo: *aunque* i *en cambio*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *aunque* (chociaż) używa się tu zwykłego czasu teraźniejszego, bo mowa o tym, co naprawdę jest. Część z *aunque* może stać na początku lub na końcu zdania."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque la casa es pequeña, nos gusta mucho.",
+       "Chociaż dom jest mały, bardzo nam się podoba."
+      ],
+      [
+       "Luis juega en el patio aunque hace frío.",
+       "Luis bawi się na podwórzu, chociaż jest zimno."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*aunque* może też znaczyć „nawet jeśli”, a wtedy czasownik często ma inną formę. Mówi o tym strona „Wątpliwości, życzenia, uczucia”."
+    },
+    {
+     "t": "text",
+     "s": "*en cambio* pokazuje przeciwieństwo między dwiema osobami lub dwiema rzeczami. Oddziela się je przecinkami i często stawia po tym, co się porównuje."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano es alto; yo, en cambio, soy bajo.",
+       "Mój brat jest wysoki, ja natomiast jestem niski."
+      ],
+      [
+       "El coche es caro; la bici, en cambio, es barata.",
+       "Samochód jest drogi, rower natomiast jest tani."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ni… ni* — ani… ani",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jeśli *ni… ni* stoi po czasowniku, przed czasownikiem potrzebne jest *no*. Jeśli zdanie zaczyna się od *ni*, *no* się nie używa."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo ni tiempo ni dinero.",
+       "Nie mam ani czasu, ani pieniędzy."
+      ],
+      [
+       "Hoy no quiero ni leer ni escribir.",
+       "Dziś nie chcę ani czytać, ani pisać."
+      ],
+      [
+       "Ni Ana ni Pablo tienen coche.",
+       "Ani Ana, ani Pablo nie mają samochodu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sino* czy *pero*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po polsku też są tu różne wyrazy. *sino* („lecz”, „tylko”) używa się po przeczeniu, gdy druga część poprawia pierwszą: nie to, lecz coś innego. *pero* („ale”) niczego nie poprawia, tylko coś dodaje."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lápiz no es rojo, sino azul.",
+       "Ołówek nie jest czerwony, lecz niebieski."
+      ],
+      [
+       "No es mi hermana, sino mi prima.",
+       "To nie jest moja siostra, lecz kuzynka."
+      ],
+      [
+       "El lápiz no es nuevo, pero escribe bien.",
+       "Ołówek nie jest nowy, ale dobrze pisze."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jeśli po „lecz” jest jeszcze jeden czasownik z końcówką osobową, mówi się *sino que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo no lee, sino que dibuja.",
+       "Pablo nie czyta, lecz rysuje."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*y* → *e*, *o* → *u*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dwie jednakowe głoski obok siebie trudno wymówić. Dlatego *y* zmienia się w *e*, jeśli następny wyraz zaczyna się od głoski i (*i-* lub *hi-*), a *o* zmienia się w *u*, jeśli zaczyna się on od głoski o (*o-* lub *ho-*)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "padre *e* hijo",
+       "ojciec i syn"
+      ],
+      [
+       "Ana *e* Inés",
+       "Ana i Inés"
+      ],
+      [
+       "siete *u* ocho",
+       "siedem lub osiem"
+      ],
+      [
+       "mujer *u* hombre",
+       "kobieta lub mężczyzna"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo e Inés cantan juntos.",
+       "Pablo i Inés śpiewają razem."
+      ],
+      [
+       "El niño tiene siete u ocho años.",
+       "Chłopiec ma siedem lub osiem lat."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Przed *hie-* zostaje *y*, bo taki wyraz zaczyna się od głoski j: *agua y hielo* — woda i lód."
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nie mam czasu, dlatego nie gram.",
+       "No tengo tiempo, por eso no juego."
+      ],
+      [
+       "Ponieważ jestem zmęczony, zostaję w domu.",
+       "Como estoy cansado, me quedo en casa."
+      ],
+      [
+       "Chociaż zupa jest smaczna, dziecko jej nie je.",
+       "Aunque la sopa está buena, el niño no la come."
+      ],
+      [
+       "Nie piję ani herbaty, ani kawy.",
+       "No bebo ni té ni café."
+      ],
+      [
+       "To nie jest pies, lecz wilk.",
+       "No es un perro, sino un lobo."
+      ],
+      [
+       "Ana dużo się uczy, Luis natomiast jest leniwy.",
+       "Ana estudia mucho; Luis, en cambio, es perezoso."
+      ],
+      [
+       "María i Isabel pracują w ogrodzie.",
+       "María e Isabel trabajan en el jardín."
+      ],
+      [
+       "Dom nie jest duży, ale jest jasny.",
+       "La casa no es grande, pero es luminosa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po lekcji 21"
+}

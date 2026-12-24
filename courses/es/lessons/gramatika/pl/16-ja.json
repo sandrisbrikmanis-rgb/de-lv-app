@@ -1,0 +1,263 @@
+{
+ "id": "pageIf",
+ "title": "Jeśli",
+ "subtitle": "si + tagadne",
+ "intro": "Za pomocą *si* podaje się warunek: jeśli będzie czas, jeśli chcesz, jeśli będzie padać. Po *si* używa się zwykłego czasu teraźniejszego, także wtedy, gdy mowa o przyszłości.",
+ "sections": [
+  {
+   "title": "Krótki przegląd",
+   "b": [
+    {
+     "t": "text",
+     "s": "*si* + czas teraźniejszy, a w drugiej części — czas teraźniejszy, przyszły albo tryb rozkazujący."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si quieres, te ayudo.",
+       "Jeśli chcesz, pomogę ci."
+      ],
+      [
+       "Si llueve, jugamos en casa.",
+       "Jeśli będzie padać, pobawimy się w domu."
+      ],
+      [
+       "Si tienes tiempo, ven.",
+       "Jeśli masz czas, przyjdź."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el tiempo",
+       "czas"
+      ],
+      [
+       "llueve",
+       "pada deszcz"
+      ],
+      [
+       "hace frío",
+       "jest zimno"
+      ],
+      [
+       "mañana",
+       "jutro"
+      ],
+      [
+       "el hambre",
+       "głód"
+      ],
+      [
+       "tener hambre",
+       "być głodnym"
+      ],
+      [
+       "la sed",
+       "pragnienie"
+      ],
+      [
+       "tener sed",
+       "chcieć pić, być spragnionym"
+      ],
+      [
+       "tarde",
+       "późno"
+      ],
+      [
+       "llegar tarde",
+       "spóźniać się"
+      ],
+      [
+       "saber",
+       "wiedzieć"
+      ],
+      [
+       "no sé",
+       "nie wiem"
+      ],
+      [
+       "entender (entiendo)",
+       "rozumieć (rozumiem)"
+      ],
+      [
+       "quédate",
+       "zostań"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Po *si* — czas teraźniejszy, a nie przyszły",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po polsku mówimy „jeśli będzie padać”, „jeśli będę mieć czas”. Po hiszpańsku po *si* w takich zdaniach czasu przyszłego się nie używa."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "jeśli będzie padać",
+       "*si llueve*"
+      ],
+      [
+       "jeśli będziesz mieć czas",
+       "*si tienes tiempo*"
+      ],
+      [
+       "jeśli oni przyjdą",
+       "*si vienen*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si mañana hace frío, no vamos al lago.",
+       "Jeśli jutro będzie zimno, nie pójdziemy nad jezioro."
+      ],
+      [
+       "Si estás enfermo, quédate en casa.",
+       "Jeśli jesteś chory, zostań w domu."
+      ],
+      [
+       "Puedes coger una manzana si tienes hambre.",
+       "Możesz wziąć jabłko, jeśli jesteś głodny."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jeśli zdanie zaczyna się od *si*, po tej części stawia się przecinek. Jeśli *si* jest w środku, przecinka zwykle się nie stawia."
+    },
+    {
+     "t": "text",
+     "s": "Tutaj mowa o tym, co naprawdę może się zdarzyć. Zdanie „gdybym miał samochód” wymaga innych form i na tej stronie się ich nie uczymy."
+    }
+   ]
+  },
+  {
+   "title": "*por si* i *si no*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*por si* — na wypadek gdyby; w razie czego. Choć po polsku jest tu „gdyby”, także po *por si* można użyć zwykłego czasu teraźniejszego."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo el gorro por si hace frío.",
+       "Biorę czapkę, na wypadek gdyby było zimno."
+      ],
+      [
+       "Lleva agua por si tienes sed.",
+       "Weź ze sobą wodę, na wypadek gdyby chciało ci się pić."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*si no* — jeśli nie, w przeciwnym razie. Pisze się to w dwóch wyrazach. *sino* w jednym wyrazie znaczy „lecz” (nie to, lecz coś innego)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si no quieres la sopa, come pan.",
+       "Jeśli nie chcesz zupy, jedz chleb."
+      ],
+      [
+       "Corre; si no, llegamos tarde.",
+       "Biegnij, bo inaczej się spóźnimy."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*si* — także „czy”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po „nie wiem”, „pytać” i podobnych wyrazach *si* znaczy „czy”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé si Ana está en casa.",
+       "Nie wiem, czy Ana jest w domu."
+      ],
+      [
+       "¿Sabes si hay pan?",
+       "Czy wiesz, czy jest chleb?"
+      ],
+      [
+       "El profesor pregunta si entendemos el libro.",
+       "Nauczyciel pyta, czy rozumiemy książkę."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "W zwykłym pytaniu „czy” po hiszpańsku się nie mówi: *¿Vienes?* — Czy przyjdziesz?"
+    },
+    {
+     "t": "text",
+     "s": "Uważaj na znak akcentu: *sí* — tak, *si* — jeśli, czy."
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jeśli chcesz, możesz pójść ze mną.",
+       "Si quieres, puedes venir conmigo."
+      ],
+      [
+       "Jeśli jutro będzie padać, zostanę w domu.",
+       "Si mañana llueve, me quedo en casa."
+      ],
+      [
+       "Jeśli będę mieć czas, napiszę do ciebie list.",
+       "Si tengo tiempo, te escribo una carta."
+      ],
+      [
+       "Otwórz okno, jeśli możesz.",
+       "Abre la ventana si puedes."
+      ],
+      [
+       "Nie wiem, czy Pablo dziś przyjdzie.",
+       "No sé si Pablo viene hoy."
+      ],
+      [
+       "Biorę wodę, na wypadek gdyby dzieciom chciało się pić.",
+       "Cojo agua por si los niños tienen sed."
+      ],
+      [
+       "Jeśli nie rozumiesz, zapytaj nauczyciela.",
+       "Si no entiendes, pregunta al profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po lekcji 21"
+}

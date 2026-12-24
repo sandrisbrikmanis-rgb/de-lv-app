@@ -1,0 +1,343 @@
+{
+ "id": "pageWhenSoThat",
+ "title": "Kiedy, żeby, zanim",
+ "subtitle": "cuando, para que, antes de que",
+ "intro": "Trybu łączącego używa się także po „kiedy”, jeśli mowa o przyszłości, oraz po „żeby” i „zanim”, jeśli drugą czynność wykonuje ktoś inny.",
+ "sections": [
+  {
+   "title": "Krótki przegląd",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cuando*",
+       "kiedy",
+       "tryb łączący, jeśli to się dopiero wydarzy"
+      ],
+      [
+       "*para que*",
+       "żeby",
+       "tryb łączący"
+      ],
+      [
+       "*antes de que*",
+       "zanim",
+       "tryb łączący"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando llegues a casa, llámame.",
+       "Kiedy dotrzesz do domu, zadzwoń do mnie."
+      ],
+      [
+       "Hablo despacio para que me entiendas.",
+       "Mówię powoli, żebyś mnie rozumiał."
+      ],
+      [
+       "Vamos a casa antes de que llueva.",
+       "Chodźmy do domu, zanim zacznie padać."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cuando",
+       "kiedy"
+      ],
+      [
+       "para que",
+       "żeby"
+      ],
+      [
+       "antes de",
+       "przed; zanim"
+      ],
+      [
+       "hasta que",
+       "aż, dopóki nie"
+      ],
+      [
+       "en cuanto",
+       "gdy tylko"
+      ],
+      [
+       "el tiempo",
+       "czas"
+      ],
+      [
+       "llámame",
+       "zadzwoń do mnie"
+      ],
+      [
+       "entender",
+       "rozumieć"
+      ],
+      [
+       "llover",
+       "padać (o deszczu)"
+      ],
+      [
+       "lavarse",
+       "myć się"
+      ],
+      [
+       "esperar",
+       "czekać"
+      ],
+      [
+       "encender la lámpara",
+       "zapalać lampę"
+      ],
+      [
+       "mañana",
+       "jutro"
+      ],
+      [
+       "empezar",
+       "zaczynać"
+      ],
+      [
+       "terminar",
+       "kończyć"
+      ],
+      [
+       "vámonos",
+       "chodźmy (stąd)"
+      ],
+      [
+       "escríbeme",
+       "napisz do mnie"
+      ],
+      [
+       "la música",
+       "muzyka"
+      ],
+      [
+       "ir a dormir",
+       "iść spać"
+      ],
+      [
+       "oír → oiga",
+       "słyszeć"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Formy, które się tu przydadzą",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*llegar*",
+      "*volver*",
+      "*poder*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "tú",
+       "llegues",
+       "vuelvas",
+       "puedas"
+      ],
+      [
+       "él / ella",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "nosotros",
+       "lleguemos",
+       "volvamos",
+       "podamos"
+      ],
+      [
+       "vosotros",
+       "lleguéis",
+       "volváis",
+       "podáis"
+      ],
+      [
+       "ellos / ellas",
+       "lleguen",
+       "vuelvan",
+       "puedan"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pozostałe formy są na stronie „Chcę, żebyś…”."
+    }
+   ]
+  },
+  {
+   "title": "*cuando* — kiedy",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jeśli coś dzieje się zwykle albo za każdym razem, po *cuando* używa się zwykłego czasu teraźniejszego. Jeśli dopiero się wydarzy, używa się trybu łączącego. Po polsku jest wtedy zwykle czas przyszły: „kiedy przyjdę”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando tengo tiempo, leo.",
+       "Kiedy mam czas, czytam."
+      ],
+      [
+       "Cuando tenga tiempo, te ayudo.",
+       "Kiedy będę mieć czas, pomogę ci."
+      ],
+      [
+       "Cuando vuelva Pablo, comemos.",
+       "Kiedy Pablo wróci, będziemy jeść."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tak samo używa się *en cuanto* (gdy tylko) i *hasta que* (aż, dopóki nie)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En cuanto llegue Ana, empezamos.",
+       "Gdy tylko przyjdzie Ana, zaczniemy."
+      ],
+      [
+       "Espera aquí hasta que vuelva.",
+       "Czekaj tutaj, aż wrócę."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "W pytaniu *¿cuándo?* ma znak akcentu, a tej formy się po nim nie używa: *¿Cuándo vienes?* — Kiedy przyjdziesz?"
+    }
+   ]
+  },
+  {
+   "title": "*para que* — żeby",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jedna osoba coś robi, żeby inna mogła zrobić coś innego. Jeśli obie czynności wykonuje ta sama osoba, wystarczy *para* + bezokolicznik."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Enciendo la lámpara para que puedas leer.",
+       "Zapalam lampę, żebyś mógł czytać."
+      ],
+      [
+       "Enciendo la lámpara para leer.",
+       "Zapalam lampę, żeby czytać."
+      ],
+      [
+       "Abro la puerta para que salga el gato.",
+       "Otwieram drzwi, żeby kot wyszedł."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*antes de que* — zanim",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tutaj też: inny wykonawca — *antes de que* + tryb łączący, ten sam wykonawca — *antes de* + bezokolicznik."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cierra la ventana antes de que entre el gato.",
+       "Zamknij okno, zanim wejdzie kot."
+      ],
+      [
+       "Limpiamos la cocina antes de que vuelva mamá.",
+       "Posprzątamy kuchnię, zanim wróci mama."
+      ],
+      [
+       "Me lavo las manos antes de comer.",
+       "Myję ręce przed jedzeniem."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uwaga",
+   "b": [
+    {
+     "t": "text",
+     "s": "*cuando* i *si* się różnią: po *si* (jeśli) zostaje zwykły czas teraźniejszy. *Si tengo tiempo, te ayudo.* — Jeśli będę mieć czas, pomogę ci. *Cuando tenga tiempo, te ayudo.* — Kiedy będę mieć czas, pomogę ci."
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kiedy będziesz w domu, napisz do mnie.",
+       "Cuando estés en casa, escríbeme."
+      ],
+      [
+       "Kiedy jestem w domu, słucham muzyki.",
+       "Cuando estoy en casa, escucho música."
+      ],
+      [
+       "Daję ci tę książkę, żebyś się uczył.",
+       "Te doy este libro para que estudies."
+      ],
+      [
+       "Chodźmy stąd, zanim przyjdzie nauczyciel.",
+       "Vámonos antes de que llegue el profesor."
+      ],
+      [
+       "Gdy tylko skończę, zadzwonię do ciebie.",
+       "En cuanto termine, te llamo."
+      ],
+      [
+       "Babcia mówi głośno, żeby dziadek ją słyszał.",
+       "La abuela habla en voz alta para que el abuelo la oiga."
+      ],
+      [
+       "Zamykam drzwi, zanim pójdę spać.",
+       "Cierro la puerta antes de ir a dormir."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po stronie „Chcę, żebyś…”"
+}

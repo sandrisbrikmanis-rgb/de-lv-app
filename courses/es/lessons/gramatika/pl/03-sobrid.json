@@ -1,0 +1,333 @@
+{
+ "id": "pageNow",
+ "title": "Co się dzieje właśnie teraz",
+ "subtitle": "estoy cantando",
+ "intro": "Po polsku „śpiewam” może znaczyć i „właśnie teraz”, i „w ogóle”. Po hiszpańsku jest specjalna forma na to, co dzieje się w tej chwili.",
+ "sections": [
+  {
+   "title": "*estoy cantando* — właśnie śpiewam",
+   "b": [
+    {
+     "t": "text",
+     "s": "*estar* + forma na *-ndo* pokazuje, że czynność jest w tej chwili w toku: zaczęła się i jeszcze się nie skończyła."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué estás haciendo?",
+       "Co (teraz) robisz?"
+      ],
+      [
+       "Estoy escribiendo una carta.",
+       "Piszę list."
+      ],
+      [
+       "Los niños están jugando en el jardín.",
+       "Dzieci bawią się w ogrodzie."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ahora",
+       "teraz"
+      ],
+      [
+       "ahora mismo",
+       "właśnie teraz"
+      ],
+      [
+       "todavía",
+       "jeszcze, nadal"
+      ],
+      [
+       "el bebé",
+       "niemowlę"
+      ],
+      [
+       "las gafas",
+       "okulary"
+      ],
+      [
+       "la cena",
+       "kolacja"
+      ],
+      [
+       "dormir",
+       "spać"
+      ],
+      [
+       "llorar",
+       "płakać"
+      ],
+      [
+       "llover",
+       "padać (o deszczu)"
+      ],
+      [
+       "cocinar",
+       "gotować"
+      ],
+      [
+       "buscar",
+       "szukać"
+      ],
+      [
+       "esperar",
+       "czekać"
+      ],
+      [
+       "mis",
+       "moi, moje; swoi, swoje"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jak się to tworzy?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Weź *estar* w czasie teraźniejszym i dodaj drugi wyraz: *-ar* → *-ando*, *-er* i *-ir* → *-iendo*. Drugi wyraz nie zmienia się ani przez osoby, ani przez rodzaje."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*estar*",
+      "*cantar*",
+      "*comer*",
+      "*escribir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estoy",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "tú",
+       "estás",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "él / ella",
+       "está",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "nosotros",
+       "estamos",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "vosotros",
+       "estáis",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "ellos / ellas",
+       "están",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "W niektórych wyrazach zmienia się samogłoska: e → i, o → u. Jeśli *-iendo* znalazłoby się po samogłosce, pisze się *-yendo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dormir → *durmiendo*",
+       "śpi"
+      ],
+      [
+       "decir → *diciendo*",
+       "mówi"
+      ],
+      [
+       "venir → *viniendo*",
+       "przychodzi"
+      ],
+      [
+       "seguir → *siguiendo*",
+       "idzie za kimś"
+      ],
+      [
+       "leer → *leyendo*",
+       "czyta"
+      ],
+      [
+       "oír → *oyendo*",
+       "słyszy"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé está durmiendo.",
+       "Niemowlę śpi."
+      ],
+      [
+       "¿Qué estás leyendo?",
+       "Co czytasz?"
+      ],
+      [
+       "Está lloviendo.",
+       "Pada deszcz."
+      ],
+      [
+       "Ana no está trabajando ahora.",
+       "Ana teraz nie pracuje."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* stoi przed *estar*. Wyrazy *me, te, lo, se* stawia się przed *estar* albo dołącza na końcu; wtedy pisze się znak akcentu: *Lo estoy buscando* lub *Estoy buscándolo* — szukam tego."
+    }
+   ]
+  },
+  {
+   "title": "*canta* czy *está cantando*?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis trabaja en una escuela.",
+       "Luis pracuje w szkole. (w ogóle, to jego praca)"
+      ],
+      [
+       "Luis está trabajando.",
+       "Luis pracuje. (właśnie teraz)"
+      ],
+      [
+       "Elena canta muy bien.",
+       "Elena bardzo dobrze śpiewa. (w ogóle)"
+      ],
+      [
+       "Elena está cantando en la cocina.",
+       "Elena śpiewa w kuchni. (właśnie teraz)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "O tej chwili można mówić także w zwykłym czasie teraźniejszym: *¿Qué haces?* — Co robisz? Forma na *-ndo* podkreśla, że chodzi o tę chwilę."
+    }
+   ]
+  },
+  {
+   "title": "Robić coś nadal: *seguir* + *-ndo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*seguir* znasz jako „iść za kimś”. Razem z *-ndo* znaczy „robić coś dalej, nadal”. Tak samo używa się *continuar*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño sigue llorando.",
+       "Dziecko nadal płacze."
+      ],
+      [
+       "Sigo viviendo en Riga.",
+       "Nadal mieszkam w Rydze."
+      ],
+      [
+       "El bebé todavía está durmiendo.",
+       "Niemowlę jeszcze śpi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uwaga",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Siedzieć” i „stać” to po hiszpańsku nie forma na *-ndo*: *está sentado* — on siedzi, *está de pie* — on stoi."
+    },
+    {
+     "t": "text",
+     "s": "Z *ser, estar, tener, querer* i *poder* o tym, co jest teraz, mówi się zwykle w prostym czasie teraźniejszym: *Ahora tengo tiempo.* — Teraz mam czas. Tak samo *ir* i *venir*: *¿Adónde vas?* — Dokąd idziesz?"
+    },
+    {
+     "t": "text",
+     "s": "O planach na przyszłość tą formą się nie mówi, choć tak jest po angielsku. „Jutro pracuję” to *Mañana trabajo*."
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dziadek właśnie teraz śpi.",
+       "El abuelo está durmiendo ahora mismo."
+      ],
+      [
+       "Gotujemy kolację. (w tej chwili)",
+       "Estamos cocinando la cena."
+      ],
+      [
+       "Z kim rozmawiasz? (w tej chwili)",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "María czyta książkę. (w tej chwili)",
+       "María está leyendo un libro."
+      ],
+      [
+       "Szukam swoich okularów. (w tej chwili)",
+       "Estoy buscando mis gafas."
+      ],
+      [
+       "Nadal pada deszcz. (z *seguir*)",
+       "Sigue lloviendo."
+      ],
+      [
+       "Oni siedzą w ogrodzie.",
+       "Están sentados en el jardín."
+      ],
+      [
+       "Czekam na ciebie. (w tej chwili)",
+       "Te estoy esperando."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po lekcji 19"
+}

@@ -1,0 +1,385 @@
+{
+ "id": "pageDoubt",
+ "title": "Wątpliwości, życzenia, uczucia, „nawet jeśli”",
+ "subtitle": "dudo que venga, ojalá venga, aunque llueva",
+ "intro": "Kiedy w coś wątpisz, czegoś sobie życzysz albo mówisz, co czujesz, hiszpański czasownik często zmienia formę.",
+ "sections": [
+  {
+   "title": "Fakt czy nie fakt?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jeśli mówisz o czymś jak o fakcie, używasz zwykłej formy: *viene*. Jeśli wątpisz, życzysz sobie czegoś albo mówisz, co o tym czujesz, używasz trybu łączącego (*subjuntivo*): *venga*. Jak go tworzyć, uczy strona „Chcę, żebyś…”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que Pablo viene hoy.",
+       "Myślę, że Pablo dziś przyjdzie."
+      ],
+      [
+       "No creo que Pablo venga hoy.",
+       "Nie sądzę, żeby Pablo dziś przyszedł."
+      ],
+      [
+       "Siento que Pablo no venga hoy.",
+       "Przykro mi, że Pablo dziś nie przyjdzie."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*venga* może dotyczyć i teraźniejszości, i przyszłości. O tym, co dopiero będzie, po polsku często mówimy w czasie przyszłym („przykro mi, że nie przyjdzie”), a po hiszpańsku zostaje *venga*."
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dudar",
+       "wątpić"
+      ],
+      [
+       "creer",
+       "myśleć, sądzić; wierzyć"
+      ],
+      [
+       "sentir → *siento*",
+       "czuć; żałować"
+      ],
+      [
+       "alegrarse de",
+       "cieszyć się z"
+      ],
+      [
+       "tener miedo de",
+       "bać się (czegoś)"
+      ],
+      [
+       "seguro, segura",
+       "pewny, pewna"
+      ],
+      [
+       "es verdad",
+       "to prawda"
+      ],
+      [
+       "posible",
+       "możliwe"
+      ],
+      [
+       "quizás, tal vez",
+       "może, być może"
+      ],
+      [
+       "a lo mejor",
+       "może"
+      ],
+      [
+       "ojalá",
+       "oby"
+      ],
+      [
+       "aunque",
+       "chociaż; nawet jeśli"
+      ],
+      [
+       "llover → *llueve*, *llueva*",
+       "padać (o deszczu)"
+      ],
+      [
+       "hace buen tiempo",
+       "jest ładna pogoda"
+      ],
+      [
+       "mañana",
+       "jutro"
+      ],
+      [
+       "la tienda",
+       "sklep"
+      ],
+      [
+       "cansado, cansada",
+       "zmęczony, zmęczona"
+      ],
+      [
+       "siempre",
+       "zawsze"
+      ],
+      [
+       "abierto, abierta",
+       "otwarty, otwarta"
+      ],
+      [
+       "su",
+       "jego, jej; swój"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wątpliwości: *dudo que*, *no creo que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dudo que*",
+       "wątpię, czy"
+      ],
+      [
+       "*no creo que*",
+       "nie sądzę, żeby"
+      ],
+      [
+       "*es posible que*",
+       "możliwe, że"
+      ],
+      [
+       "*no es verdad que*",
+       "to nieprawda, że"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Dudo que la tienda esté abierta.",
+       "Wątpię, czy sklep jest otwarty."
+      ],
+      [
+       "No creo que llueva mañana.",
+       "Nie sądzę, żeby jutro padało."
+      ],
+      [
+       "Es posible que el abuelo esté enfermo.",
+       "Możliwe, że dziadek jest chory."
+      ],
+      [
+       "No es verdad que Ana viva en Sevilla.",
+       "To nieprawda, że Ana mieszka w Sewilli."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jeśli jesteś pewien, zostaje zwykła forma. Stoi ona po *creo que*, *es verdad que*, *estoy seguro de que*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que el abuelo está enfermo.",
+       "Myślę, że dziadek jest chory."
+      ],
+      [
+       "Estoy seguro de que Ana vive en Madrid.",
+       "Jestem pewien, że Ana mieszka w Madrycie. (kobieta powie *segura*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po *quizás* i *tal vez* pasują obie formy; z trybem łączącym brzmi to trochę mniej pewnie. Po *a lo mejor* używa się zwykłej formy."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quizás venga Elena.",
+       "Może przyjdzie Elena."
+      ],
+      [
+       "A lo mejor viene Elena.",
+       "Może przyjdzie Elena."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Życzenia: *ojalá*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*ojalá* znaczy „oby” albo „mam nadzieję, że”. Po nim używa się trybu łączącego. Wyraz *que* można dodać lub opuścić: *ojalá venga* i *ojalá que venga* znaczą to samo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga buen tiempo mañana!",
+       "Oby jutro była ładna pogoda!"
+      ],
+      [
+       "¡Ojalá encuentres la llave!",
+       "Obyś znalazł klucz!"
+      ],
+      [
+       "Ojalá la abuela esté mejor.",
+       "Oby babcia czuła się lepiej."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uczucia: *siento que*, *me alegro de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Trybu łączącego używa się tu także o tym, co dzieje się naprawdę. Najważniejszy nie jest sam fakt, lecz to, co o nim czujesz."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siento que*",
+       "przykro mi, że"
+      ],
+      [
+       "*me alegro de que*",
+       "cieszę się, że"
+      ],
+      [
+       "*me gusta que*",
+       "podoba mi się, że"
+      ],
+      [
+       "*tengo miedo de que*",
+       "boję się, że"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Siento que estés enfermo.",
+       "Przykro mi, że jesteś chory."
+      ],
+      [
+       "Me alegro de que estéis aquí.",
+       "Cieszę się, że tu jesteście."
+      ],
+      [
+       "Me gusta que me escribas cartas.",
+       "Podoba mi się, że piszesz do mnie listy."
+      ],
+      [
+       "Tengo miedo de que el perro salga a la calle.",
+       "Boję się, że pies wyjdzie na ulicę."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jeśli obie części dotyczą tej samej osoby, zwykle wystarczy bezokolicznik bez *que*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me alegro de estar aquí.",
+       "Cieszę się, że tu jestem."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*aunque*: „chociaż” i „nawet jeśli”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ze zwykłą formą *aunque* znaczy „chociaż”: to fakt. Z trybem łączącym znaczy zwykle „nawet jeśli”: nie wiemy, czy tak jest lub będzie."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque llueve, voy a la playa.",
+       "Chociaż pada deszcz, idę na plażę."
+      ],
+      [
+       "Aunque mañana llueva, voy a la playa.",
+       "Nawet jeśli jutro będzie padać, pójdę na plażę."
+      ],
+      [
+       "Aunque está cansado, Luis trabaja.",
+       "Chociaż Luis jest zmęczony, pracuje."
+      ],
+      [
+       "Aunque esté cansado, Luis siempre ayuda a su madre.",
+       "Nawet jeśli Luis jest zmęczony, zawsze pomaga swojej matce."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uwaga",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po polsku też mówimy „myślę, że przyjdzie”, ale „nie sądzę, żeby przyszedł”. Po hiszpańsku forma zmienia się podobnie: *creo que viene*, ale *no creo que venga*."
+    },
+    {
+     "t": "text",
+     "s": "*siento que* może też znaczyć „czuję, że”. Wtedy używa się zwykłej formy: *Siento que estás cansado.* — Czuję, że jesteś zmęczony. Z *estés* znaczyłoby to „przykro mi, że jesteś zmęczony”."
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Wątpię, czy Pablo jest w domu.",
+       "Dudo que Pablo esté en casa."
+      ],
+      [
+       "Nie sądzę, żeby to była prawda.",
+       "No creo que sea verdad."
+      ],
+      [
+       "Myślę, że to prawda.",
+       "Creo que es verdad."
+      ],
+      [
+       "Oby jutro nie padało!",
+       "¡Ojalá no llueva mañana!"
+      ],
+      [
+       "Przykro mi, że nie możesz przyjść.",
+       "Siento que no puedas venir."
+      ],
+      [
+       "Cieszę się, że u ciebie wszystko dobrze.",
+       "Me alegro de que estés bien."
+      ],
+      [
+       "Możliwe, że María dziś pracuje.",
+       "Es posible que María trabaje hoy."
+      ],
+      [
+       "Nawet jeśli będzie padać, pójdziemy do lasu. (druga część w czasie teraźniejszym)",
+       "Aunque llueva, vamos al bosque."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po stronie „Chcę, żebyś…”"
+}

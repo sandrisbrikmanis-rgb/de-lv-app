@@ -1,0 +1,442 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Czasownik z przyimkiem",
+ "subtitle": "pensar en, soñar con, hablar de",
+ "intro": "Wiele czasowników ma swój własny przyimek. Często jest on inny niż po polsku, dlatego ucz się obu razem.",
+ "sections": [
+  {
+   "title": "Każdy ma swój przyimek",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po polsku we wszystkich trzech zdaniach jest „o”, a po hiszpańsku w każdym jest inny przyimek:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso en ti.",
+       "Myślę o tobie."
+      ],
+      [
+       "Sueño con una casa grande.",
+       "Marzę o dużym domu."
+      ],
+      [
+       "Hablamos de la escuela.",
+       "Rozmawiamy o szkole."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po przyimku może stać rzeczownik, *mí, ti, él* … albo czasownik w bezokoliczniku. W pytaniu przyimek stoi na samym początku: *¿De qué habláis?* — O czym rozmawiacie?"
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la fiesta",
+       "impreza, święto"
+      ],
+      [
+       "el fútbol",
+       "piłka nożna"
+      ],
+      [
+       "el tiempo",
+       "czas"
+      ],
+      [
+       "la familia",
+       "rodzina"
+      ],
+      [
+       "el juego",
+       "gra, zabawa"
+      ],
+      [
+       "el viaje",
+       "podróż"
+      ],
+      [
+       "el mar",
+       "morze"
+      ],
+      [
+       "la música",
+       "muzyka"
+      ],
+      [
+       "llorar",
+       "płakać"
+      ],
+      [
+       "siempre",
+       "zawsze"
+      ],
+      [
+       "mi, mis",
+       "mój, moja; moi, moje"
+      ],
+      [
+       "su",
+       "jego, jej (czyj?)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Z *a*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ayudar a*",
+       "pomagać (komuś; coś robić)"
+      ],
+      [
+       "*empezar a*",
+       "zaczynać (coś robić)",
+       "*empiezo, empieza*"
+      ],
+      [
+       "*aprender a*",
+       "uczyć się (coś robić)"
+      ],
+      [
+       "*jugar a*",
+       "grać (w jakąś grę)",
+       "*juego, juega*"
+      ],
+      [
+       "*invitar a*",
+       "zapraszać na"
+      ],
+      [
+       "*parecerse a*",
+       "być podobnym do",
+       "*me parezco, se parece*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a leer.",
+       "Chłopiec zaczyna czytać."
+      ],
+      [
+       "Los niños juegan al fútbol.",
+       "Dzieci grają w piłkę nożną."
+      ],
+      [
+       "Invito a mis amigos a la fiesta.",
+       "Zapraszam swoich przyjaciół na imprezę."
+      ],
+      [
+       "Ana se parece a su madre.",
+       "Ana jest podobna do swojej matki."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Z *de*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hablar de*",
+       "rozmawiać o, mówić o"
+      ],
+      [
+       "*acordarse de*",
+       "pamiętać, przypominać sobie",
+       "*me acuerdo, se acuerda*"
+      ],
+      [
+       "*olvidarse de*",
+       "zapominać o"
+      ],
+      [
+       "*depender de*",
+       "zależeć od"
+      ],
+      [
+       "*reírse de*",
+       "śmiać się z",
+       "*me río, se ríe*"
+      ],
+      [
+       "*enamorarse de*",
+       "zakochiwać się w"
+      ],
+      [
+       "*dejar de*",
+       "przestawać (coś robić)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me acuerdo de la canción.",
+       "Nie pamiętam piosenki."
+      ],
+      [
+       "Depende del tiempo.",
+       "To zależy od pogody."
+      ],
+      [
+       "Luis se ríe del gato.",
+       "Luis śmieje się z kota."
+      ],
+      [
+       "La niña deja de llorar.",
+       "Dziewczynka przestaje płakać."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Z *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*pensar en*",
+       "myśleć o",
+       "*pienso, piensa*"
+      ],
+      [
+       "*creer en*",
+       "wierzyć w"
+      ],
+      [
+       "*confiar en*",
+       "ufać (komuś)",
+       "*confío, confía*"
+      ],
+      [
+       "*participar en*",
+       "brać udział w"
+      ],
+      [
+       "*fijarse en*",
+       "zwracać uwagę na"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso mucho en mi familia.",
+       "Dużo myślę o swojej rodzinie."
+      ],
+      [
+       "Confío en ti.",
+       "Ufam ci."
+      ],
+      [
+       "Los alumnos participan en el juego.",
+       "Uczniowie biorą udział w grze."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Z *con*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*soñar con*",
+       "marzyć o; śnić o",
+       "*sueño, sueña*"
+      ],
+      [
+       "*casarse con*",
+       "brać ślub z"
+      ],
+      [
+       "*encontrarse con*",
+       "spotykać się z, spotykać",
+       "*me encuentro, se encuentra*"
+      ],
+      [
+       "*contar con*",
+       "liczyć na",
+       "*cuento, cuenta*"
+      ],
+      [
+       "*enfadarse con*",
+       "złościć się na"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sueño con vivir junto al mar.",
+       "Marzę o tym, żeby mieszkać nad morzem."
+      ],
+      [
+       "Elena se casa con Pablo.",
+       "Elena bierze ślub z Pablem."
+      ],
+      [
+       "Siempre cuento contigo.",
+       "Zawsze liczę na ciebie."
+      ],
+      [
+       "La madre se enfada con el perro.",
+       "Matka złości się na psa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Z *por*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*preocuparse por*",
+       "martwić się o"
+      ],
+      [
+       "*preguntar por*",
+       "pytać o (kogoś)"
+      ],
+      [
+       "*interesarse por*",
+       "interesować się (czymś)"
+      ],
+      [
+       "*dar las gracias por*",
+       "dziękować za"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La abuela se preocupa por nosotros.",
+       "Babcia martwi się o nas."
+      ],
+      [
+       "Un hombre pregunta por ti.",
+       "Jakiś mężczyzna pyta o ciebie."
+      ],
+      [
+       "María se interesa por la música.",
+       "María interesuje się muzyką."
+      ],
+      [
+       "Te doy las gracias por la carta.",
+       "Dziękuję ci za list."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uwaga",
+   "b": [
+    {
+     "t": "text",
+     "s": "Przyimek może zmienić znaczenie czasownika:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "contar — *contar con*",
+       "liczyć, opowiadać — liczyć na"
+      ],
+      [
+       "dejar — *dejar de*",
+       "odkładać, zostawiać — przestawać"
+      ],
+      [
+       "preguntar a — *preguntar por*",
+       "pytać kogoś — pytać o kogoś"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Czasem po polsku przyimek jest, a po hiszpańsku go nie ma: *mirar el árbol* — patrzeć na drzewo."
+    },
+    {
+     "t": "text",
+     "s": "*acordarse de* i *recordar* znaczą „pamiętać, przypominać sobie”, ale po *recordar* nie ma przyimka: *Recuerdo la canción.* — Pamiętam piosenkę."
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "O czym marzysz?",
+       "¿Con qué sueñas?"
+      ],
+      [
+       "Myślimy o podróży.",
+       "Pensamos en el viaje."
+      ],
+      [
+       "Chłopiec jest podobny do swojego ojca.",
+       "El niño se parece a su padre."
+      ],
+      [
+       "Zaczynamy pracować.",
+       "Empezamos a trabajar."
+      ],
+      [
+       "Czy mnie pamiętasz?",
+       "¿Te acuerdas de mí?"
+      ],
+      [
+       "Oni rozmawiają o książce.",
+       "Hablan del libro."
+      ],
+      [
+       "Nauczycielka martwi się o uczniów.",
+       "La profesora se preocupa por los alumnos."
+      ],
+      [
+       "Ana bierze ślub z Luisem.",
+       "Ana se casa con Luis."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po lekcji 21"
+}

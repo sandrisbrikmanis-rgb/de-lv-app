@@ -1,0 +1,369 @@
+{
+ "id": "pageBecome",
+ "title": "Stawać się",
+ "subtitle": "ponerse, quedarse, hacerse, volverse, convertirse en",
+ "intro": "Po polsku mówimy „zrobić się”, „stać się”, „zostać”. Po hiszpańsku wyraz wybiera się według tego, co i jak się zmienia.",
+ "sections": [
+  {
+   "title": "Pięć czasowników",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ponerse*",
+       "zrobić się jakimś na pewien czas",
+       "nastrój, wygląd, zdrowie"
+      ],
+      [
+       "*quedarse*",
+       "zostać, stać się po jakimś wydarzeniu",
+       "sam, milczący, niewidomy"
+      ],
+      [
+       "*hacerse*",
+       "zostać kimś, stać się stopniowo lub własnymi siłami",
+       "zawód, bogaty, stary"
+      ],
+      [
+       "*volverse*",
+       "stać się innym",
+       "zmienia się charakter, często na długo"
+      ],
+      [
+       "*convertirse en*",
+       "stać się czymś innym, zamienić się w",
+       "duża zmiana"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña se puso nerviosa.",
+       "Dziewczynka zrobiła się nerwowa."
+      ],
+      [
+       "Mi primo se hizo jardinero.",
+       "Mój kuzyn został ogrodnikiem."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Granice nie są ścisłe: czasem pasują dwa czasowniki. Zacznij od przykładów i naucz się ich jako gotowych zwrotów."
+    },
+    {
+     "t": "text",
+     "s": "Często używa się ich w czasie przeszłym:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me puse*, *se puso*",
+       "zrobiłem się, zrobił się",
+       "ponerse"
+      ],
+      [
+       "*me quedé*, *se quedó*",
+       "zostałem, został",
+       "quedarse"
+      ],
+      [
+       "*me hice*, *se hizo*",
+       "stałem się, stał się",
+       "hacerse"
+      ],
+      [
+       "*me volví*, *se volvió*",
+       "stałem się, stał się",
+       "volverse"
+      ],
+      [
+       "*me convertí*, *se convirtió*",
+       "zamieniłem się, zamienił się",
+       "convertirse"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "nervioso, nerviosa",
+       "nerwowy, nerwowa"
+      ],
+      [
+       "triste",
+       "smutny, smutna"
+      ],
+      [
+       "solo, sola",
+       "sam, sama"
+      ],
+      [
+       "callado, callada",
+       "milczący, milcząca"
+      ],
+      [
+       "ciego, ciega",
+       "niewidomy, niewidoma"
+      ],
+      [
+       "rico, rica",
+       "bogaty, bogata"
+      ],
+      [
+       "famoso, famosa",
+       "słynny, słynna"
+      ],
+      [
+       "loco, loca",
+       "szalony, szalona"
+      ],
+      [
+       "tranquilo, tranquila",
+       "spokojny, spokojna"
+      ],
+      [
+       "vacío, vacía",
+       "pusty, pusta"
+      ],
+      [
+       "el accidente",
+       "wypadek"
+      ],
+      [
+       "el hielo",
+       "lód"
+      ],
+      [
+       "el hotel",
+       "hotel"
+      ],
+      [
+       "el pintor",
+       "malarz"
+      ],
+      [
+       "el otoño",
+       "jesień"
+      ],
+      [
+       "con los años",
+       "z biegiem lat"
+      ],
+      [
+       "ayer",
+       "wczoraj"
+      ],
+      [
+       "siempre",
+       "zawsze"
+      ],
+      [
+       "tarde",
+       "późno"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ponerse* — na pewien czas",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *ponerse* stawia się przymiotnik. Zgadza się on z osobą: *se puso nervioso*, *se puso nerviosa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Elena se puso muy nerviosa.",
+       "Elena zrobiła się bardzo nerwowa."
+      ],
+      [
+       "Luis se ha puesto rojo.",
+       "Luis poczerwieniał. (dosłownie: zrobił się czerwony)"
+      ],
+      [
+       "El niño se puso enfermo.",
+       "Dziecko zachorowało."
+      ],
+      [
+       "En otoño siempre me pongo triste.",
+       "Jesienią zawsze robię się smutny."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*quedarse* — po jakimś wydarzeniu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Coś się wydarzyło i człowiek lub rzecz pozostaje w takim stanie. Po polsku często pasuje tu „zostać”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El abuelo se quedó solo.",
+       "Dziadek został sam."
+      ],
+      [
+       "La niña se quedó callada.",
+       "Dziewczynka zamilkła."
+      ],
+      [
+       "La casa se ha quedado vacía.",
+       "Dom opustoszał."
+      ],
+      [
+       "Después del accidente, Mario se quedó ciego.",
+       "Po wypadku Mario stracił wzrok."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hacerse* — stopniowo lub własnymi siłami",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pasuje rzeczownik lub przymiotnik. Przed nazwą zawodu rodzajnika zwykle się nie stawia."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano se hizo médico.",
+       "Mój brat został lekarzem."
+      ],
+      [
+       "El jardinero se hizo rico.",
+       "Ogrodnik się wzbogacił."
+      ],
+      [
+       "Ana y Luis se hicieron amigos.",
+       "Ana i Luis zostali przyjaciółmi."
+      ],
+      [
+       "Se hace tarde.",
+       "Robi się późno."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*volverse* i *convertirse en*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*volverse* mówi się często o charakterze: człowiek staje się inny, niż był."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mario se ha vuelto muy perezoso.",
+       "Mario zrobił się bardzo leniwy."
+      ],
+      [
+       "El molinero se volvió loco.",
+       "Młynarz oszalał."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po *convertirse* potrzebne jest *en* i rzeczownik. Ktoś lub coś staje się tu kimś lub czymś innym."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El agua se convirtió en hielo.",
+       "Woda zamieniła się w lód."
+      ],
+      [
+       "La casa vieja se ha convertido en un hotel.",
+       "Stary dom zamienił się w hotel."
+      ],
+      [
+       "Goya se convirtió en un pintor famoso.",
+       "Goya stał się słynnym malarzem."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uwaga",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Chcę zostać lekarzem” to najprościej *Quiero ser médico.*"
+    },
+    {
+     "t": "text",
+     "s": "Czasem zamiast „stać się” jest osobny czasownik, tak samo jak po polsku: *cansarse* — zmęczyć się, *enfadarse* — zezłościć się."
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "María zrobiła się bardzo smutna.",
+       "María se puso muy triste."
+      ],
+      [
+       "Wczoraj Luis zachorował.",
+       "Ayer Luis se puso enfermo."
+      ],
+      [
+       "Babcia została sama.",
+       "La abuela se quedó sola."
+      ],
+      [
+       "Mój kuzyn został stolarzem.",
+       "Mi primo se hizo carpintero."
+      ],
+      [
+       "Oni się wzbogacili. (własnymi siłami)",
+       "Se hicieron ricos."
+      ],
+      [
+       "Z biegiem lat ciocia stała się spokojniejsza. (zmienił się charakter)",
+       "Con los años, la tía se volvió más tranquila."
+      ],
+      [
+       "Stodoła zamieniła się w szkołę. (niedawno)",
+       "El granero se ha convertido en una escuela."
+      ],
+      [
+       "Chcę zostać nauczycielem. (najprościej)",
+       "Quiero ser profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po stronie „Przeszłość”"
+}

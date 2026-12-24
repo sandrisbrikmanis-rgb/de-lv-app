@@ -1,0 +1,389 @@
+{
+ "id": "pageWeather",
+ "title": "Pogoda, głód",
+ "subtitle": "hace frío, llueve, tengo hambre",
+ "intro": "Po polsku mówimy „jest zimno” i „jestem głodny”. Po hiszpańsku nie używa się tu „być”, lecz *hace* (robi) i *tengo* (mam).",
+ "sections": [
+  {
+   "title": "Trzy sposoby wyrażania tego",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "jest zimno",
+       "*hace* + rzeczownik: jaka jest pogoda"
+      ],
+      [
+       "*llueve*",
+       "pada deszcz",
+       "wystarczy jeden wyraz"
+      ],
+      [
+       "*tengo hambre*",
+       "jestem głodny",
+       "*tener* + rzeczownik: jak człowiek się czuje"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy hace frío.",
+       "Dziś jest zimno."
+      ],
+      [
+       "Llueve mucho.",
+       "Mocno pada deszcz."
+      ],
+      [
+       "Tengo hambre.",
+       "Jestem głodny."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el frío",
+       "zimno, chłód"
+      ],
+      [
+       "el calor",
+       "gorąco, upał"
+      ],
+      [
+       "el sol",
+       "słońce"
+      ],
+      [
+       "el viento",
+       "wiatr"
+      ],
+      [
+       "el tiempo",
+       "czas"
+      ],
+      [
+       "la niebla",
+       "mgła"
+      ],
+      [
+       "llover",
+       "padać (o deszczu)",
+       "*llueve* — pada deszcz"
+      ],
+      [
+       "nevar",
+       "padać (o śniegu)",
+       "*nieva* — pada śnieg"
+      ],
+      [
+       "el invierno",
+       "zima"
+      ],
+      [
+       "la nube",
+       "chmura"
+      ],
+      [
+       "el hambre",
+       "głód (rodzaj żeński)"
+      ],
+      [
+       "la sed",
+       "pragnienie"
+      ],
+      [
+       "el sueño",
+       "senność; sen"
+      ],
+      [
+       "el miedo",
+       "strach"
+      ],
+      [
+       "la prisa",
+       "pośpiech"
+      ],
+      [
+       "la razón",
+       "racja; powód"
+      ],
+      [
+       "frío, fría",
+       "zimny, zimna"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hace* — jaka jest pogoda",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "jest zimno"
+      ],
+      [
+       "*hace calor*",
+       "jest gorąco"
+      ],
+      [
+       "*hace sol*",
+       "świeci słońce"
+      ],
+      [
+       "*hace viento*",
+       "wieje wiatr"
+      ],
+      [
+       "*hace buen tiempo*",
+       "jest ładna pogoda"
+      ],
+      [
+       "*hace mal tiempo*",
+       "jest brzydka pogoda"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Forma *hace* się tu nie zmienia. *bueno* i *malo* przed *tiempo* tracą -o: *buen tiempo*, *mal tiempo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué tiempo hace?",
+       "Jaka jest pogoda?"
+      ],
+      [
+       "En verano hace mucho calor.",
+       "Latem jest bardzo gorąco."
+      ],
+      [
+       "Hoy hace sol, pero también hace viento.",
+       "Dziś świeci słońce, ale wieje też wiatr."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*llueve*, *nieva*, *hay niebla*",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Padać” o deszczu to *llover*, o śniegu — *nevar*. O pogodzie używa się tylko jednej formy: *llueve* (pada deszcz), *nieva* (pada śnieg). O mgle i chmurach mówi się *hay*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llueve y los niños están en casa.",
+       "Pada deszcz i dzieci są w domu."
+      ],
+      [
+       "En enero nieva mucho.",
+       "W styczniu pada dużo śniegu."
+      ],
+      [
+       "Hay niebla en el bosque.",
+       "W lesie jest mgła."
+      ],
+      [
+       "Hoy hay muchas nubes.",
+       "Dziś jest dużo chmur."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*tengo hambre* — jestem głodny",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*tener hambre*",
+       "być głodnym, chcieć jeść"
+      ],
+      [
+       "*tener sed*",
+       "być spragnionym, chcieć pić"
+      ],
+      [
+       "*tener sueño*",
+       "być śpiącym, chcieć spać"
+      ],
+      [
+       "*tener frío*",
+       "marznąć (jest mi zimno)"
+      ],
+      [
+       "*tener calor*",
+       "odczuwać gorąco (jest mi gorąco)"
+      ],
+      [
+       "*tener miedo*",
+       "bać się"
+      ],
+      [
+       "*tener prisa*",
+       "spieszyć się"
+      ],
+      [
+       "*tener razón*",
+       "mieć rację"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Odmieniaj tylko *tener*: *tengo, tienes, tiene* … Wyraz po nim się nie zmienia: mężczyzna, kobieta i kilka osób mówią tak samo (po polsku: „głodny”, „głodna”, „głodni”)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños tienen hambre.",
+       "Dzieci są głodne."
+      ],
+      [
+       "¿Tienes sed?",
+       "Czy chce ci się pić?"
+      ],
+      [
+       "María tiene frío.",
+       "Maríi jest zimno."
+      ],
+      [
+       "Tenemos prisa.",
+       "Spieszymy się."
+      ],
+      [
+       "Elena tiene razón.",
+       "Elena ma rację."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Bardzo” to tutaj *mucho* lub *mucha*, a nie *muy*, bo *frío*, *hambre*, *sed* to rzeczowniki."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mucho*",
+       "*frío, calor, sol, viento, sueño, miedo*"
+      ],
+      [
+       "*mucha*",
+       "*hambre, sed, prisa, razón*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo mucho sueño.",
+       "Bardzo chce mi się spać."
+      ],
+      [
+       "Pablo tiene mucha sed.",
+       "Pablowi bardzo chce się pić."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uwaga",
+   "b": [
+    {
+     "t": "text",
+     "s": "Polskie „zimno” i „zimny” oddaje się po hiszpańsku na trzy sposoby. Zwróć uwagę, komu jest zimno albo co jest zimne:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En la montaña hace frío.",
+       "W górach jest zimno. (pogoda)"
+      ],
+      [
+       "Tengo frío.",
+       "Zimno mi. (człowiek czuje zimno)"
+      ],
+      [
+       "La sopa está fría.",
+       "Zupa jest zimna. (rzecz)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Soy frío* nie znaczy „zimno mi”: tak mówi się o kimś, kto jest chłodny wobec innych."
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dziś jest gorąco.",
+       "Hoy hace calor."
+      ],
+      [
+       "Zimą jest bardzo zimno.",
+       "En invierno hace mucho frío."
+      ],
+      [
+       "Pada deszcz i wieje wiatr.",
+       "Llueve y hace viento."
+      ],
+      [
+       "Jestem bardzo głodny.",
+       "Tengo mucha hambre."
+      ],
+      [
+       "Czy się spieszycie? (do przyjaciół)",
+       "¿Tenéis prisa?"
+      ],
+      [
+       "Dziadkowi chce się spać.",
+       "El abuelo tiene sueño."
+      ],
+      [
+       "Masz rację.",
+       "Tienes razón."
+      ],
+      [
+       "Woda jest zimna.",
+       "El agua está fría."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po lekcji 20"
+}

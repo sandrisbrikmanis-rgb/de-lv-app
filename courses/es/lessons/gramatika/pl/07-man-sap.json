@@ -1,0 +1,354 @@
+{
+ "id": "pageLikeGustar",
+ "title": "Boli mnie, interesuje mnie",
+ "subtitle": "me duele, me interesa",
+ "intro": "Wyraz *gustar* już znasz: *me gusta la sopa* — smakuje mi zupa. Dokładnie tak samo używa się jeszcze kilku często potrzebnych czasowników.",
+ "sections": [
+  {
+   "title": "Tak samo jak *me gusta*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po polsku mówimy „boli mnie głowa”: to głowa boli, a ja to czuję. Po hiszpańsku jest tak samo: *me duele la cabeza*. Czasownik zgadza się z tym, co boli lub interesuje, a nie z osobą."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me duele la cabeza.",
+       "Boli mnie głowa."
+      ],
+      [
+       "Me duelen los pies.",
+       "Bolą mnie stopy."
+      ],
+      [
+       "¿Te interesa este libro?",
+       "Czy interesuje cię ta książka?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doler (duele, duelen)",
+       "boleć"
+      ],
+      [
+       "interesar",
+       "interesować"
+      ],
+      [
+       "encantar",
+       "bardzo się podobać"
+      ],
+      [
+       "importar",
+       "być ważnym, obchodzić"
+      ],
+      [
+       "parecer (parece, parecen)",
+       "wydawać się"
+      ],
+      [
+       "faltar",
+       "brakować"
+      ],
+      [
+       "quedar bien",
+       "dobrze leżeć, pasować"
+      ],
+      [
+       "quedar grande, pequeño",
+       "być za dużym, za małym"
+      ],
+      [
+       "la barriga",
+       "brzuch"
+      ],
+      [
+       "el deporte",
+       "sport"
+      ],
+      [
+       "la música",
+       "muzyka"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "la idea",
+       "pomysł"
+      ],
+      [
+       "el dinero",
+       "pieniądze"
+      ],
+      [
+       "el vestido",
+       "sukienka"
+      ],
+      [
+       "la camisa",
+       "koszula"
+      ],
+      [
+       "los pantalones",
+       "spodnie"
+      ],
+      [
+       "los zapatos",
+       "buty"
+      ],
+      [
+       "el vino",
+       "wino"
+      ],
+      [
+       "aburrido, aburrida",
+       "nudny, nudna"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jak się to tworzy?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "komu?",
+      "jedna rzecz",
+      "kilka rzeczy"
+     ],
+     "rows": [
+      [
+       "a mí",
+       "me",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ti",
+       "te",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a él / a ella",
+       "le",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a nosotros",
+       "nos",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a vosotros",
+       "os",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ellos / a ellas",
+       "les",
+       "duele",
+       "duelen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*me, te, le* … jest konieczne, a *a mí, a ti* … dodaje się tylko wtedy, gdy chce się coś podkreślić lub porównać. Jeśli wymienia się osobę, przed nią stawia się *a*, a *le* lub *les* zwykle zostaje. *le* i *les* używa się także grzecznie: *¿Le duele la cabeza?* — Czy boli pana (panią) głowa?"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A Pablo le duele la pierna.",
+       "Pabla boli noga."
+      ],
+      [
+       "A los niños les encanta la música.",
+       "Dzieci uwielbiają muzykę."
+      ],
+      [
+       "A mí me interesa el deporte, pero a ella no.",
+       "Mnie interesuje sport, a jej nie."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* stoi przed *me, te, le*: *No me duele nada.* — Nic mnie nie boli."
+    }
+   ]
+  },
+  {
+   "title": "Interesuje, podoba się, brakuje, wydaje się",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me interesa*",
+       "interesuje mnie"
+      ],
+      [
+       "*me encanta*",
+       "bardzo mi się podoba, uwielbiam"
+      ],
+      [
+       "*me importa*",
+       "jest dla mnie ważne, obchodzi mnie"
+      ],
+      [
+       "*me parece*",
+       "wydaje mi się"
+      ],
+      [
+       "*me falta*",
+       "brakuje mi"
+      ],
+      [
+       "*me da igual*",
+       "wszystko mi jedno"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me encanta cantar.",
+       "Uwielbiam śpiewać."
+      ],
+      [
+       "Nos falta dinero.",
+       "Brakuje nam pieniędzy."
+      ],
+      [
+       "La película me parece aburrida.",
+       "Film wydaje mi się nudny."
+      ],
+      [
+       "¿Vino o agua? — Me da igual.",
+       "Wino czy woda? — Wszystko mi jedno."
+      ],
+      [
+       "Me parece que Ana está enferma.",
+       "Wydaje mi się, że Ana jest chora."
+      ],
+      [
+       "No me importa el dinero.",
+       "Pieniądze nie są dla mnie ważne."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jeśli dalej jest bezokolicznik, używa się liczby pojedynczej: *me encanta cantar*. Do *encantar* nie dodaje się *mucho*, bo ten czasownik już znaczy „bardzo się podobać”."
+    }
+   ]
+  },
+  {
+   "title": "Pasuje, za duże, za małe",
+   "b": [
+    {
+     "t": "text",
+     "s": "O ubraniach i butach mówi się *me queda, me quedan*. Przymiotnik zgadza się z rzeczą."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Este vestido te queda muy bien.",
+       "Ta sukienka bardzo dobrze na tobie leży."
+      ],
+      [
+       "Los zapatos me quedan pequeños.",
+       "Buty są na mnie za małe."
+      ],
+      [
+       "La camisa le queda grande.",
+       "Koszula jest na niego za duża."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uwaga",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po polsku mówimy „interesuje mnie”, „boli mnie”, ale „podoba mi się”, „brakuje mi”. Po hiszpańsku we wszystkich tych przypadkach jest ten sam szereg: *me, te, le, nos, os, les*. Dlatego „interesuje go” to *le interesa*, a nie *lo interesa*."
+    },
+    {
+     "t": "text",
+     "s": "Z częściami ciała używa się rodzajnika: *me duele la cabeza*, a nie *me duele mi cabeza*. Kogo boli, pokazuje już *me*."
+    },
+    {
+     "t": "text",
+     "s": "„Mnie też” w takich zdaniach to *a mí también*, a „mnie też nie” — *a mí tampoco*."
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Boli mnie brzuch.",
+       "Me duele la barriga."
+      ],
+      [
+       "Czy bolą cię ręce? (dłonie)",
+       "¿Te duelen las manos?"
+      ],
+      [
+       "Dziadka bolą plecy.",
+       "Al abuelo le duele la espalda."
+      ],
+      [
+       "Interesuje nas to miasto.",
+       "Nos interesa esta ciudad."
+      ],
+      [
+       "María uwielbia kwiaty.",
+       "A María le encantan las flores."
+      ],
+      [
+       "Wydaje mi się to dobrym pomysłem.",
+       "Me parece una buena idea."
+      ],
+      [
+       "Brakuje mi dwóch książek.",
+       "Me faltan dos libros."
+      ],
+      [
+       "Spodnie są na mnie za duże.",
+       "Los pantalones me quedan grandes."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po lekcji 19"
+}

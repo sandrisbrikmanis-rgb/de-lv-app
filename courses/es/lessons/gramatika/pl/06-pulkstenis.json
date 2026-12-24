@@ -1,0 +1,388 @@
+{
+ "id": "pageTime",
+ "title": "Godzina i czas",
+ "subtitle": "¿Qué hora es? ¿A qué hora?",
+ "intro": "Tutaj nauczysz się mówić, która jest godzina, o której coś się dzieje i za ile to będzie.",
+ "sections": [
+  {
+   "title": "Dwa najważniejsze pytania",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿Qué hora es?*",
+       "Która jest godzina?",
+       "odpowiada się *es la* … albo *son las* …"
+      ],
+      [
+       "*¿A qué hora?*",
+       "O której?",
+       "odpowiada się *a la* … albo *a las* …"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué hora es? — Son las cinco.",
+       "Która jest godzina? — Piąta."
+      ],
+      [
+       "¿A qué hora cenas? — A las ocho.",
+       "O której jesz kolację? — O ósmej."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la hora",
+       "godzina"
+      ],
+      [
+       "el minuto",
+       "minuta"
+      ],
+      [
+       "el cuarto",
+       "kwadrans; ćwierć"
+      ],
+      [
+       "media",
+       "wpół, pół"
+      ],
+      [
+       "once",
+       "jedenaście"
+      ],
+      [
+       "doce",
+       "dwanaście"
+      ],
+      [
+       "veinte",
+       "dwadzieścia"
+      ],
+      [
+       "la mañana",
+       "ranek, rano"
+      ],
+      [
+       "el mediodía",
+       "południe"
+      ],
+      [
+       "la tarde",
+       "popołudnie"
+      ],
+      [
+       "la noche",
+       "wieczór, noc"
+      ],
+      [
+       "la medianoche",
+       "północ"
+      ],
+      [
+       "el lunes",
+       "w poniedziałek"
+      ],
+      [
+       "el sábado",
+       "sobota, w sobotę"
+      ],
+      [
+       "estudiar",
+       "uczyć się"
+      ],
+      [
+       "la reunión",
+       "zebranie"
+      ],
+      [
+       "el tren",
+       "pociąg"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "empezar (empieza)",
+       "zaczynać, zaczynać się (zaczyna się)"
+      ],
+      [
+       "cenar",
+       "jeść kolację"
+      ],
+      [
+       "llamar",
+       "dzwonić, zadzwonić"
+      ],
+      [
+       "dormir",
+       "spać"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Która jest godzina?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pierwsza to *es la una*, przy pozostałych godzinach mówi się *son las*. Rodzajnik *la, las* jest potrzebny, bo chodzi o *la hora, las horas*."
+    },
+    {
+     "t": "text",
+     "s": "Do połowy godziny minuty dodaje się za pomocą *y*. Po połowie odejmuje się je od następnej godziny za pomocą *menos*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Es la una.*",
+       "Jest pierwsza.",
+       "1.00"
+      ],
+      [
+       "*Son las dos.*",
+       "Jest druga.",
+       "2.00"
+      ],
+      [
+       "*Son las dos y diez.*",
+       "Jest dziesięć po drugiej.",
+       "2.10"
+      ],
+      [
+       "*Son las dos y cuarto.*",
+       "Jest kwadrans po drugiej.",
+       "2.15"
+      ],
+      [
+       "*Son las dos y media.*",
+       "Jest wpół do trzeciej.",
+       "2.30"
+      ],
+      [
+       "*Son las tres menos cuarto.*",
+       "Jest za kwadrans trzecia.",
+       "2.45"
+      ],
+      [
+       "*Son las tres menos cinco.*",
+       "Jest za pięć trzecia.",
+       "2.55"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "W Meksyku zamiast *menos* często używa się *para*: *cuarto para las tres* — za kwadrans trzecia."
+    }
+   ]
+  },
+  {
+   "title": "O której?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Przed godziną stawia się *a*: *a la una*, *a las dos*. Porę dnia dodaje się po godzinie z *de*: *de la mañana, de la tarde, de la noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La reunión es a las cinco de la tarde.",
+       "Zebranie jest o piątej po południu."
+      ],
+      [
+       "El tren sale a las siete y media de la mañana.",
+       "Pociąg odjeżdża o wpół do ósmej rano."
+      ],
+      [
+       "La película empieza a las nueve menos cuarto.",
+       "Film zaczyna się za kwadrans dziewiąta."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sobre las seis*",
+       "około szóstej"
+      ],
+      [
+       "*a mediodía*",
+       "w południe"
+      ],
+      [
+       "*a medianoche*",
+       "o północy"
+      ],
+      [
+       "*de dos a cuatro*",
+       "od drugiej do czwartej"
+      ],
+      [
+       "*desde las dos hasta las cuatro*",
+       "od drugiej do czwartej"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Rano, wieczorem, w poniedziałek",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jeśli nie podaje się godziny, mówi się *por la mañana, por la tarde, por la noche*. „Dziś” po południu lub wieczorem mówi się bez przyimka: *esta tarde, esta noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Por la mañana bebo café.",
+       "Rano piję kawę."
+      ],
+      [
+       "¿Qué haces esta noche?",
+       "Co robisz dziś wieczorem?"
+      ],
+      [
+       "El sábado por la tarde jugamos en el patio.",
+       "W sobotę po południu bawimy się na podwórzu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Z dniami tygodnia nie używa się przyimka *en*: *el lunes* — w poniedziałek, *los lunes* — w poniedziałki."
+    }
+   ]
+  },
+  {
+   "title": "Za godzinę, godzinę temu",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dentro de una hora*",
+       "za godzinę",
+       "liczy się od tej chwili do przodu"
+      ],
+      [
+       "*hace una hora*",
+       "godzinę temu",
+       "liczy się od tej chwili wstecz"
+      ],
+      [
+       "*después de la cena*",
+       "po kolacji",
+       "po jakimś wydarzeniu"
+      ],
+      [
+       "*antes de comer*",
+       "przed jedzeniem",
+       "przed jakimś wydarzeniem"
+      ],
+      [
+       "*a partir del lunes*",
+       "od poniedziałku"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te llamo dentro de diez minutos.",
+       "Zadzwonię do ciebie za dziesięć minut."
+      ],
+      [
+       "Después de comer, el abuelo duerme una hora.",
+       "Po jedzeniu dziadek śpi godzinę."
+      ],
+      [
+       "A partir del lunes trabajo por la tarde.",
+       "Od poniedziałku pracuję po południu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uwaga",
+   "b": [
+    {
+     "t": "text",
+     "s": "Polskie „wpół do trzeciej” wymienia następną godzinę, a po hiszpańsku wymienia się poprzednią: 2.30 to *las dos y media*, a nie *las tres y media*."
+    },
+    {
+     "t": "text",
+     "s": "Wyraz *el reloj* to zegar lub zegarek jako przedmiot. Godzina na zegarze to *la hora*."
+    },
+    {
+     "t": "text",
+     "s": "„Za” i „po” rozróżnia się także po hiszpańsku: „za”, licząc od tej chwili, to *dentro de*, a „po” jakimś wydarzeniu — *después de*. „Za godzinę” to *dentro de una hora*."
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jest pierwsza.",
+       "Es la una."
+      ],
+      [
+       "Jest wpół do szóstej.",
+       "Son las cinco y media."
+      ],
+      [
+       "Jest za kwadrans dziesiąta.",
+       "Son las diez menos cuarto."
+      ],
+      [
+       "O której zaczyna się film?",
+       "¿A qué hora empieza la película?"
+      ],
+      [
+       "Jemy kolację o dziewiątej wieczorem.",
+       "Cenamos a las nueve de la noche."
+      ],
+      [
+       "Po południu María pracuje w ogrodzie.",
+       "Por la tarde María trabaja en el jardín."
+      ],
+      [
+       "Pociąg odjeżdża za pięć minut.",
+       "El tren sale dentro de cinco minutos."
+      ],
+      [
+       "W poniedziałki uczę się od drugiej do czwartej. (z *de … a*)",
+       "Los lunes estudio de dos a cuatro."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po lekcji 20"
+}

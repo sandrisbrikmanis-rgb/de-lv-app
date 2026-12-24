@@ -1,0 +1,363 @@
+{
+ "id": "pagePossessives",
+ "title": "Mój, twój, jego",
+ "subtitle": "mi, tu, su, mío",
+ "intro": "Wyrazy dzierżawcze pokazują, do kogo coś należy. Po hiszpańsku jest forma krótka, przed rzeczownikiem, i forma długa, której można użyć samodzielnie.",
+ "sections": [
+  {
+   "title": "Forma krótka i długa",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mi libro*",
+       "moja książka",
+       "forma krótka: przed rzeczownikiem"
+      ],
+      [
+       "*El libro es mío.*",
+       "Książka jest moja.",
+       "forma długa: nie ma po niej rzeczownika"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano vive en Riga.",
+       "Mój brat mieszka w Rydze."
+      ],
+      [
+       "¿Dónde está tu mochila?",
+       "Gdzie jest twój plecak?"
+      ],
+      [
+       "Este bolígrafo es mío.",
+       "Ten długopis jest mój."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "los padres",
+       "rodzice"
+      ],
+      [
+       "el abrigo",
+       "płaszcz"
+      ],
+      [
+       "el paraguas",
+       "parasol"
+      ],
+      [
+       "las gafas",
+       "okulary"
+      ],
+      [
+       "la maleta",
+       "walizka"
+      ],
+      [
+       "el vecino, la vecina",
+       "sąsiad, sąsiadka"
+      ],
+      [
+       "el nombre",
+       "imię"
+      ],
+      [
+       "nuevo, nueva",
+       "nowy, nowa"
+      ],
+      [
+       "simpático, simpática",
+       "miły, miła; sympatyczny, sympatyczna"
+      ],
+      [
+       "¿de quién?",
+       "czyj?"
+      ],
+      [
+       "¿cuál?",
+       "który?, jaki?"
+      ],
+      [
+       "los hijos",
+       "dzieci (synowie i córki); także synowie"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mi, tu, su* — przed rzeczownikiem",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "jedna rzecz",
+      "kilka rzeczy"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mi",
+       "mis"
+      ],
+      [
+       "tú",
+       "tu",
+       "tus"
+      ],
+      [
+       "él / ella",
+       "su",
+       "sus"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "su",
+       "sus"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Końcówka *-s* pokazuje, że rzeczy jest kilka, a nie że jest kilku właścicieli: *su libro* — jego, jej albo ich książka, *sus libros* — jego, jej albo ich książki."
+    },
+    {
+     "t": "text",
+     "s": "Przez rodzaje odmieniają się tylko *nuestro* i *vuestro*, a zgadzają się one z rzeczą: *nuestro coche*, *nuestra casa*. Rodzajnika się przed nimi nie stawia: *mi casa*, a nie *la mi casa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mis padres trabajan mucho.",
+       "Moi rodzice dużo pracują."
+      ],
+      [
+       "Tus amigos son muy simpáticos.",
+       "Twoi przyjaciele są bardzo mili."
+      ],
+      [
+       "Nuestra casa es pequeña.",
+       "Nasz dom jest mały."
+      ],
+      [
+       "¿Vuestros hijos van a la escuela?",
+       "Czy wasze dzieci chodzą do szkoły?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "W Meksyku nie używa się *vosotros*, dlatego zamiast *vuestro* mówi się tam *su*."
+    }
+   ]
+  },
+  {
+   "title": "*su* — jego, jej, ich albo pana, pani",
+   "b": [
+    {
+     "t": "text",
+     "s": "*su* może znaczyć bardzo wiele rzeczy. Zwykle znaczenie wynika z rozmowy. Jeśli trzeba powiedzieć jaśniej, mówi się *de él, de ella, de ellos, de usted* albo podaje się imię."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Señora García, ¿es este su abrigo?",
+       "Pani García, czy to pani płaszcz?"
+      ],
+      [
+       "Luis y Ana viven aquí. La casa es de ella.",
+       "Luis i Ana mieszkają tutaj. Dom należy do niej."
+      ],
+      [
+       "El coche de Pablo es nuevo.",
+       "Samochód Pabla jest nowy."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mío, tuyo, suyo* — bez rzeczownika po nich",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "jedna rzecz",
+      "kilka rzeczy"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mío, mía",
+       "míos, mías"
+      ],
+      [
+       "tú",
+       "tuyo, tuya",
+       "tuyos, tuyas"
+      ],
+      [
+       "él / ella",
+       "suyo, suya",
+       "suyos, suyas"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "suyo, suya",
+       "suyos, suyas"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Te formy zgadzają się z rzeczą co do rodzaju i liczby: *el abrigo es mío*, *la maleta es mía*, *las gafas son mías*. Po *ser* rodzajnika zwykle się nie stawia."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Es tuyo este paraguas?",
+       "Czy ten parasol jest twój?"
+      ],
+      [
+       "Estas llaves no son mías.",
+       "Te klucze nie są moje."
+      ],
+      [
+       "Mi coche es rojo y el tuyo es azul.",
+       "Mój samochód jest czerwony, a twój niebieski."
+      ],
+      [
+       "Elena es amiga mía.",
+       "Elena jest moją przyjaciółką. (jedną z moich przyjaciółek)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Z rodzajnikiem forma ta zastępuje rzeczownik — „ten mój, ten twój”: *el mío, la mía, los tuyos*. Długą formę można też postawić po rzeczowniku: *un amigo mío* — pewien mój przyjaciel."
+    }
+   ]
+  },
+  {
+   "title": "Czyje to jest?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pyta się *¿De quién es …?*, jeśli rzecz jest jedna, a *¿De quién son …?*, jeśli jest ich kilka. W odpowiedzi mówi się *Es de* + osoba albo *Es mío*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿De quién es este abrigo? — Es de mi hermana.",
+       "Czyj jest ten płaszcz? — Mojej siostry."
+      ],
+      [
+       "¿De quién son estas gafas? — Son mías.",
+       "Czyje są te okulary? — Moje."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uwaga",
+   "b": [
+    {
+     "t": "text",
+     "s": "Polskie „swój” nie ma w hiszpańskim osobnego odpowiednika. Mówi się *mi, tu, su* zależnie od tego, kto wykonuje czynność: *Busco mi libro.* — Szukam swojej książki. *Pablo busca su libro.* — Pablo szuka swojej książki (albo czyjejś innej — to wynika z rozmowy)."
+    },
+    {
+     "t": "text",
+     "s": "O częściach ciała i ubraniu, które ma się na sobie, mówi się często z rodzajnikiem, a nie z *mi*: *Levanto la mano.* — Podnoszę rękę."
+    },
+    {
+     "t": "text",
+     "s": "Znak akcentu zmienia znaczenie: *tu* — twój, *tú* — ty; *mi* — mój, *mí* — mnie (po przyimku: *para mí*)."
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Moja siostra pracuje w szkole.",
+       "Mi hermana trabaja en una escuela."
+      ],
+      [
+       "Gdzie są twoje klucze?",
+       "¿Dónde están tus llaves?"
+      ],
+      [
+       "Nasi sąsiedzi są mili.",
+       "Nuestros vecinos son simpáticos."
+      ],
+      [
+       "Jakie jest twoje imię?",
+       "¿Cuál es tu nombre?"
+      ],
+      [
+       "Ta walizka nie jest moja.",
+       "Esta maleta no es mía."
+      ],
+      [
+       "Czyj jest ten plecak?",
+       "¿De quién es esta mochila?"
+      ],
+      [
+       "To jest plecak Pabla.",
+       "Es la mochila de Pablo."
+      ],
+      [
+       "María pisze do swojej matki.",
+       "María le escribe a su madre."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po lekcji 20"
+}

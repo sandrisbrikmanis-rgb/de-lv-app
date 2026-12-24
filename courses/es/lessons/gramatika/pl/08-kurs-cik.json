@@ -1,0 +1,315 @@
+{
+ "id": "pageWhich",
+ "title": "Który i jaki",
+ "subtitle": "¿cuál?, ¿qué?, ¡qué…!",
+ "intro": "Za pomocą *¿cuál?* pyta się „który z nich?”. Za pomocą *¡qué…!* woła się „jaki ładny!”, „jaki duży!”.",
+ "sections": [
+  {
+   "title": "Który? Jaki? Jaki…!",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿cuál?*, *¿cuáles?*",
+       "który, która? którzy, które?",
+       "wybór z kilku; rzeczownik zwykle nie stoi zaraz po nim"
+      ],
+      [
+       "*¿qué libro?*",
+       "która książka? jaka książka?",
+       "zaraz po *qué* stoi rzeczownik"
+      ],
+      [
+       "*¡qué grande!*",
+       "jaki duży!",
+       "okrzyk"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu mochila?",
+       "Który to twój plecak?"
+      ],
+      [
+       "¿Qué libro lees?",
+       "Jaką książkę czytasz?"
+      ],
+      [
+       "¡Qué grande es el perro!",
+       "Jaki duży jest ten pies!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tu, tus",
+       "twój, twoja; twoi, twoje"
+      ],
+      [
+       "bonito, bonita",
+       "ładny, ładna"
+      ],
+      [
+       "el nombre",
+       "imię"
+      ],
+      [
+       "la dirección",
+       "adres"
+      ],
+      [
+       "el número de teléfono",
+       "numer telefonu"
+      ],
+      [
+       "preferir",
+       "woleć",
+       "*prefiero*, *prefieres*, *prefiere*"
+      ],
+      [
+       "tarde",
+       "późno"
+      ],
+      [
+       "el frío",
+       "zimno, chłód"
+      ],
+      [
+       "la suerte",
+       "szczęście (powodzenie)"
+      ],
+      [
+       "el zapato",
+       "but"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¿cuál?* — który z nich?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Za pomocą *¿cuál?* pyta się, gdy trzeba wybrać z kilku. Jeśli w odpowiedzi spodziewasz się kilku, mów *¿cuáles?*. W rodzaju męskim i żeńskim forma jest taka sama."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál quieres, el rojo o el azul?",
+       "Który chcesz — czerwony czy niebieski?"
+      ],
+      [
+       "¿Cuál de las casas es más vieja?",
+       "Który z domów jest starszy?"
+      ],
+      [
+       "¿Cuáles son tus zapatos?",
+       "Które to twoje buty?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Za pomocą *¿cuál es…?* pyta się też o imię, adres lub numer. Po polsku mówimy wtedy zwykle „jaki?”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu nombre?",
+       "Jakie jest twoje imię?"
+      ],
+      [
+       "¿Cuál es tu dirección?",
+       "Jaki jest twój adres?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Za pomocą *¿qué es…?* prosi się o wyjaśnienie, co to jest: *¿Qué es un granero?* — Co to jest stodoła?"
+    }
+   ]
+  },
+  {
+   "title": "Przed rzeczownikiem — *¿qué?*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jeśli zaraz po wyrazie pytającym stoi rzeczownik, mówi się zwykle *qué*, także wtedy, gdy po polsku pytamy „który?”. *qué* się nie zmienia. Przyimek stoi przed nim: *¿en qué…?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué color te gusta más?",
+       "Który kolor podoba ci się najbardziej?"
+      ],
+      [
+       "¿Qué día viene la abuela?",
+       "Którego dnia przychodzi babcia?"
+      ],
+      [
+       "¿En qué planta vives?",
+       "Na którym piętrze mieszkasz?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡qué…!* — jaki…!, jak…!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *qué* stawia się przymiotnik albo taki wyraz jak *bien* czy *tarde*. Potem następuje czasownik."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué altos son los árboles!",
+       "Jakie wysokie są te drzewa!"
+      ],
+      [
+       "¡Qué bien cantas!",
+       "Jak dobrze śpiewasz!"
+      ],
+      [
+       "¡Qué tarde es!",
+       "Jak już późno!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po *qué* może też stać rzeczownik. Jeśli towarzyszy mu przymiotnik, często stawia się między nimi *más*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué frío!",
+       "Ale zimno!"
+      ],
+      [
+       "¡Qué suerte tienes!",
+       "Ale masz szczęście!"
+      ],
+      [
+       "¡Qué flores más bonitas!",
+       "Jakie ładne kwiaty!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Gotowe okrzyki, które często usłyszysz:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "¡Qué bien!",
+       "Jak dobrze!"
+      ],
+      [
+       "¡Qué pena!",
+       "Jaka szkoda!"
+      ],
+      [
+       "¡Qué rico!",
+       "Jakie pyszne!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uwaga",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Ile” i „jaki, jak” to także po hiszpańsku różne wyrazy. Jeśli pyta się o liczbę lub ilość, mówi się *cuánto*, *cuánta*, *cuántos*, *cuántas*. Jeśli dziwi cię jakaś cecha, mówi się *qué*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuántos años tienes?",
+       "Ile masz lat?"
+      ],
+      [
+       "¡Qué alto eres!",
+       "Jaki jesteś wysoki!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jeśli pytasz „kto?” i chodzi o człowieka, mówi się *¿quién?*: *¿Quién canta?* — Kto śpiewa?"
+    },
+    {
+     "t": "text",
+     "s": "W pytaniach i okrzykach *qué*, *cuál* i *cuánto* pisze się ze znakiem akcentu."
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Który to twój dom?",
+       "¿Cuál es tu casa?"
+      ],
+      [
+       "Które to twoje klucze?",
+       "¿Cuáles son tus llaves?"
+      ],
+      [
+       "Jaką piosenkę śpiewasz?",
+       "¿Qué canción cantas?"
+      ],
+      [
+       "Jaki jest twój numer telefonu?",
+       "¿Cuál es tu número de teléfono?"
+      ],
+      [
+       "Którego (psa) wolisz — dużego czy małego?",
+       "¿Cuál prefieres, el grande o el pequeño?"
+      ],
+      [
+       "Jaki mały jest ten dom!",
+       "¡Qué pequeña es la casa!"
+      ],
+      [
+       "Jak dobrze rysujesz!",
+       "¡Qué bien dibujas!"
+      ],
+      [
+       "Jaki ładny ogród! (z *más*)",
+       "¡Qué jardín más bonito!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po lekcji 20"
+}

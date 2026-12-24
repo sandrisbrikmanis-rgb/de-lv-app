@@ -1,0 +1,299 @@
+{
+ "id": "pageAccident",
+ "title": "Niechcący: zapomniałem, upadło mi",
+ "subtitle": "se me ha olvidado, se me cayó",
+ "intro": "Kiedy coś dzieje się niechcący, po polsku mówimy „upadło mi”. Po hiszpańsku myśl jest bardzo podobna.",
+ "sections": [
+  {
+   "title": "„Upadło mi”, a nie „upuściłem”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Mówi się *se*, potem *me, te, le* … (mi, ci, mu) i czasownik. Pokazuje to, że coś się przydarzyło, a nie że ktoś tego chciał."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha caído el vaso.",
+       "Upadła mi szklanka."
+      ],
+      [
+       "Se me ha olvidado la llave.",
+       "Zapomniałem klucza. (niechcący)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "caerse → *caído*",
+       "upaść"
+      ],
+      [
+       "olvidarse",
+       "zapomnieć (niechcący)"
+      ],
+      [
+       "romperse → *roto*",
+       "zbić się, złamać się, zepsuć się"
+      ],
+      [
+       "quemarse",
+       "przypalić się, spalić się"
+      ],
+      [
+       "acabarse",
+       "skończyć się"
+      ],
+      [
+       "ocurrirse",
+       "przyjść do głowy"
+      ],
+      [
+       "ayer",
+       "wczoraj"
+      ],
+      [
+       "las gafas",
+       "okulary"
+      ],
+      [
+       "el móvil",
+       "telefon komórkowy"
+      ],
+      [
+       "el café",
+       "kawa"
+      ],
+      [
+       "la idea",
+       "pomysł, myśl"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jak się to tworzy",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me ha caído*",
+       "upadło mi"
+      ],
+      [
+       "*se te ha caído*",
+       "upadło ci"
+      ],
+      [
+       "*se le ha caído*",
+       "upadło mu, jej",
+       "także „panu, pani”, jeśli mówisz *usted*"
+      ],
+      [
+       "*se nos ha caído*",
+       "upadło nam"
+      ],
+      [
+       "*se os ha caído*",
+       "upadło wam"
+      ],
+      [
+       "*se les ha caído*",
+       "upadło im"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*se* się nie zmienia; zmienia się *me, te, le* … Przeczenie *no* stawia się na samym początku: *No se me ha olvidado.* — Nie zapomniałem o tym."
+    },
+    {
+     "t": "text",
+     "s": "Czasownik zgadza się z rzeczą, a nie z osobą. Jedna rzecz — *ha*, kilka — *han*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha roto el plato.",
+       "Zbił mi się talerz."
+      ],
+      [
+       "Se me han roto los platos.",
+       "Zbiły mi się talerze."
+      ],
+      [
+       "Se te ha olvidado el gorro.",
+       "Zapomniałeś czapki. (niechcący)"
+      ],
+      [
+       "¿Se os han olvidado las llaves?",
+       "Czy zapomnieliście kluczy? (niechcący)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jeśli wymienia się osobę, przed nią stawia się *a*, a *le* lub *les* zostaje:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A María se le ha caído la cuchara.",
+       "Maríi upadła łyżka."
+      ],
+      [
+       "A los niños se les ha roto el trineo.",
+       "Dzieciom zepsuły się sanki."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wczoraj: *se me cayó*",
+   "b": [
+    {
+     "t": "text",
+     "s": "O tym, co wydarzyło się wczoraj lub dawniej, mówi się w tym czasie przeszłym, w którym jest *canté* (strona „Przeszłość”):"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me cayó* — *se me cayeron*",
+       "upadło mi",
+       "jedna rzecz — kilka"
+      ],
+      [
+       "*se me olvidó* — *se me olvidaron*",
+       "zapomniałem (niechcący)"
+      ],
+      [
+       "*se me rompió* — *se me rompieron*",
+       "zbiło mi się"
+      ],
+      [
+       "*se me quemó* — *se me quemaron*",
+       "przypaliło mi się"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer se me cayeron las gafas al agua.",
+       "Wczoraj okulary wpadły mi do wody."
+      ],
+      [
+       "El lunes se le olvidó el cuaderno.",
+       "W poniedziałek zapomniał zeszytu. (niechcący)"
+      ],
+      [
+       "Ayer se nos quemó la sopa.",
+       "Wczoraj przypaliła nam się zupa."
+      ],
+      [
+       "A la abuela se le rompió el espejo.",
+       "Babci zbiło się lustro."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jeszcze trzy częste zwroty",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha acabado el café.",
+       "Skończyła mi się kawa."
+      ],
+      [
+       "Se me ha ocurrido una idea.",
+       "Przyszedł mi do głowy pomysł."
+      ],
+      [
+       "Se me olvidó llamar a Ana.",
+       "Zapomniałem zadzwonić do Any."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "W ostatnim zdaniu po *se me olvidó* jest bezokolicznik: zapomniałem coś zrobić."
+    }
+   ]
+  },
+  {
+   "title": "Uwaga",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kolejność to *se me*, a nie *me se*."
+    },
+    {
+     "t": "text",
+     "s": "*He roto el plato.* znaczy „zbiłem talerz”: zrobiłem to ja. *Se me ha roto el plato.* znaczy „zbił mi się talerz”: tak się przydarzyło."
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Zbiła mi się szklanka. (przed chwilą)",
+       "Se me ha roto el vaso."
+      ],
+      [
+       "Dziś zapomniałem zeszytu. (niechcący)",
+       "Hoy se me ha olvidado el cuaderno."
+      ],
+      [
+       "Wczoraj upadł jej telefon.",
+       "Ayer se le cayó el móvil."
+      ],
+      [
+       "Czy zapomniałeś klucza? (dziś, niechcący)",
+       "¿Se te ha olvidado la llave?"
+      ],
+      [
+       "Skończyło nam się mleko. (przed chwilą)",
+       "Se nos ha acabado la leche."
+      ],
+      [
+       "Wczoraj Luisowi zbiły się okulary.",
+       "Ayer a Luis se le rompieron las gafas."
+      ],
+      [
+       "Upadły mi talerze. (przed chwilą)",
+       "Se me han caído los platos."
+      ],
+      [
+       "Wczoraj przypalił mi się chleb.",
+       "Ayer se me quemó el pan."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po stronie „Przeszłość”"
+}

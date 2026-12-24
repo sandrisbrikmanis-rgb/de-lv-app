@@ -1,0 +1,372 @@
+{
+ "id": "pageDont",
+ "title": "Nie rób tego!",
+ "subtitle": "no comas, no te sientes, no lo hagas",
+ "intro": "Kiedy się komuś czegoś zabrania, samo „no” nie wystarczy: po hiszpańsku zmienia się też czasownik.",
+ "sections": [
+  {
+   "title": "Inna forma niż „zrób!”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Rozkaz *come* (jedz!) już znasz. Ale „nie jedz!” to nie *no come*, tylko *no comas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Come la sopa!",
+       "Jedz zupę!"
+      ],
+      [
+       "¡No comas las bayas!",
+       "Nie jedz jagód!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Formy są te same, których uczy strona „Chcę, żebyś…”. Można też zapamiętać to tak: weź grzecznościową formę trybu rozkazującego (lekcja 7) i dodaj *-s*. *cante* → *no cantes*, *abra* → *no abras*."
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "gritar",
+       "krzyczeć"
+      ],
+      [
+       "tocar",
+       "dotykać"
+      ],
+      [
+       "esperar",
+       "czekać"
+      ],
+      [
+       "olvidar",
+       "zapominać"
+      ],
+      [
+       "preocuparse",
+       "martwić się"
+      ],
+      [
+       "fumar",
+       "palić (papierosy)"
+      ],
+      [
+       "nada",
+       "nic"
+      ],
+      [
+       "sin",
+       "bez"
+      ],
+      [
+       "todavía",
+       "jeszcze"
+      ],
+      [
+       "por favor",
+       "proszę"
+      ],
+      [
+       "triste",
+       "smutny, smutna"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jak się to tworzy",
+   "b": [
+    {
+     "t": "text",
+     "s": "Czasowniki na *-ar* mają w końcówce *e*, a czasowniki na *-er* i *-ir* — *a*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*canta* → *no cantes*",
+       "śpiewaj! → nie śpiewaj!"
+      ],
+      [
+       "*come* → *no comas*",
+       "jedz! → nie jedz!"
+      ],
+      [
+       "*abre* → *no abras*",
+       "otwórz! → nie otwieraj!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Końcówka pokazuje, do kogo się mówi:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*no cantes*, *no comas*, *no abras*",
+       "nie śpiewaj, nie jedz, nie otwieraj",
+       "tú — do jednego przyjaciela"
+      ],
+      [
+       "*no cantéis*, *no comáis*, *no abráis*",
+       "nie śpiewajcie, nie jedzcie, nie otwierajcie",
+       "vosotros — do kilku przyjaciół"
+      ],
+      [
+       "*no cante*, *no coma*, *no abra*",
+       "proszę nie śpiewać, nie jeść, nie otwierać",
+       "usted — do jednej osoby, grzecznie"
+      ],
+      [
+       "*no canten*, *no coman*, *no abran*",
+       "proszę nie śpiewać, nie jeść, nie otwierać",
+       "ustedes — do kilku osób, grzecznie"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No cantes ahora.",
+       "Nie śpiewaj teraz!"
+      ],
+      [
+       "No abráis la ventana.",
+       "Nie otwierajcie okna! (do przyjaciół)"
+      ],
+      [
+       "Señora García, no abra la puerta.",
+       "Pani García, proszę nie otwierać drzwi!"
+      ],
+      [
+       "No griten, por favor.",
+       "Proszę nie krzyczeć! (grzecznie, do kilku osób)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Z *usted* i *ustedes* forma jest ta sama co w zwykłym trybie rozkazującym: *abra* — *no abra*. W Meksyku nie mówi się *vosotros*: także do przyjaciół mówi się *no canten*."
+    }
+   ]
+  },
+  {
+   "title": "Często używane czasowniki nieregularne",
+   "b": [
+    {
+     "t": "text",
+     "s": "W wielu przypadkach pomaga forma *yo*: *hago* → *no hagas*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer (*hago*) → *no hagas*",
+       "nie rób"
+      ],
+      [
+       "decir (*digo*) → *no digas*",
+       "nie mów"
+      ],
+      [
+       "salir (*salgo*) → *no salgas*",
+       "nie wychodź"
+      ],
+      [
+       "venir (*vengo*) → *no vengas*",
+       "nie przychodź"
+      ],
+      [
+       "poner (*pongo*) → *no pongas*",
+       "nie kładź"
+      ],
+      [
+       "cerrar (*cierro*) → *no cierres*",
+       "nie zamykaj"
+      ],
+      [
+       "ir → *no vayas*",
+       "nie idź"
+      ],
+      [
+       "ser → *no seas*",
+       "nie bądź",
+       "jaki jesteś: *no seas perezoso*"
+      ],
+      [
+       "estar → *no estés*",
+       "nie bądź",
+       "jak się czujesz: *no estés triste*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Czasem zmienia się litera, żeby dźwięk pozostał taki sam: *tocar* → *no toques*, *jugar* → *no juegues*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salgas sin el gorro.",
+       "Nie wychodź bez czapki!"
+      ],
+      [
+       "No digas nada.",
+       "Nic nie mów!"
+      ],
+      [
+       "No vayas al bosque de noche.",
+       "Nie idź w nocy do lasu!"
+      ],
+      [
+       "No seas perezoso.",
+       "Nie bądź leniwy!"
+      ],
+      [
+       "No toques el cuchillo.",
+       "Nie dotykaj noża!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gdzie stawia się *me, te, lo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "W zwykłym trybie rozkazującym te słówka pisze się na końcu, razem z czasownikiem. W formie przeczącej stoją osobno, między *no* a czasownikiem."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siéntate* → *no te sientes*",
+       "usiądź! → nie siadaj!"
+      ],
+      [
+       "*sentaos* → *no os sentéis*",
+       "usiądźcie! → nie siadajcie! (do przyjaciół)"
+      ],
+      [
+       "*siéntese* → *no se siente*",
+       "proszę usiąść! → proszę nie siadać! (grzecznie, do jednej osoby)"
+      ],
+      [
+       "*ayúdame* → *no me ayudes*",
+       "pomóż mi! → nie pomagaj mi!"
+      ],
+      [
+       "*hazlo* → *no lo hagas*",
+       "zrób to! → nie rób tego!"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No te levantes.",
+       "Nie wstawaj!"
+      ],
+      [
+       "No me esperes.",
+       "Nie czekaj na mnie!"
+      ],
+      [
+       "No os sentéis en el suelo.",
+       "Nie siadajcie na podłodze! (do przyjaciół)"
+      ],
+      [
+       "No lo abras todavía.",
+       "Jeszcze tego nie otwieraj!"
+      ],
+      [
+       "No te preocupes.",
+       "Nie martw się!"
+      ],
+      [
+       "Señora García, no se preocupe.",
+       "Pani García, proszę się nie martwić!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jeśli są dwa słówka, najpierw mówi się, komu, a potem — co: *No me lo digas.* — Nie mów mi tego!"
+    }
+   ]
+  },
+  {
+   "title": "Uwaga",
+   "b": [
+    {
+     "t": "text",
+     "s": "*No canta.* to nie rozkaz. Znaczy „on nie śpiewa” albo „ona nie śpiewa”. „Nie śpiewaj!” to *No cantes.*"
+    },
+    {
+     "t": "text",
+     "s": "W napisach skierowanych do wszystkich często używa się bezokolicznika, tak samo jak po polsku: *No tocar.* — Nie dotykać! *No fumar.* — Nie palić!"
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nie jedz teraz!",
+       "No comas ahora."
+      ],
+      [
+       "Nie otwieraj okna!",
+       "No abras la ventana."
+      ],
+      [
+       "Nie rozmawiajcie! (do przyjaciół)",
+       "No habléis."
+      ],
+      [
+       "Nie siadaj na stole!",
+       "No te sientes en la mesa."
+      ],
+      [
+       "Nie krzycz!",
+       "No grites."
+      ],
+      [
+       "Nie rób tego!",
+       "No lo hagas."
+      ],
+      [
+       "Pani García, proszę dziś nie przychodzić!",
+       "Señora García, no venga hoy."
+      ],
+      [
+       "Nie zapomnij kluczy!",
+       "No olvides las llaves."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po stronie „Chcę, żebyś…”"
+}

@@ -1,0 +1,382 @@
+{
+ "id": "pageTransport",
+ "title": "Transport i miejsce",
+ "subtitle": "en coche, en casa de Ana, lejos de",
+ "intro": "Jechać samochodem, być u Any, mieszkać daleko od miasta: hiszpańskie przyimki często działają tu inaczej niż polskie.",
+ "sections": [
+  {
+   "title": "Czym, u kogo, jak daleko",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Voy a la escuela en autobús.",
+       "Jadę do szkoły autobusem."
+      ],
+      [
+       "Estoy en casa de Ana.",
+       "Jestem u Any w domu."
+      ],
+      [
+       "La escuela está lejos del río.",
+       "Szkoła jest daleko od rzeki."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el autobús",
+       "autobus"
+      ],
+      [
+       "el tren",
+       "pociąg"
+      ],
+      [
+       "el avión",
+       "samolot"
+      ],
+      [
+       "la bicicleta, la bici",
+       "rower"
+      ],
+      [
+       "el trabajo",
+       "praca"
+      ],
+      [
+       "la estación",
+       "dworzec, stacja"
+      ],
+      [
+       "el hotel",
+       "hotel"
+      ],
+      [
+       "la tienda",
+       "sklep"
+      ],
+      [
+       "viajar",
+       "podróżować"
+      ],
+      [
+       "dormir",
+       "spać",
+       "*duermo*, *duerme*"
+      ],
+      [
+       "el médico",
+       "lekarz"
+      ],
+      [
+       "mañana",
+       "jutro"
+      ],
+      [
+       "mi",
+       "mój, moja"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Czym się jedzie? — *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en coche*",
+       "samochodem"
+      ],
+      [
+       "*en autobús*",
+       "autobusem"
+      ],
+      [
+       "*en tren*",
+       "pociągiem"
+      ],
+      [
+       "*en avión*",
+       "samolotem"
+      ],
+      [
+       "*en bici*",
+       "rowerem"
+      ],
+      [
+       "*a pie*",
+       "pieszo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Środek transportu podaje się zwykle z *en* i bez rodzajnika. *ir* znaczy zarówno „iść”, jak i „jechać”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis va al trabajo en bici.",
+       "Luis jedzie do pracy rowerem."
+      ],
+      [
+       "Viajamos a España en avión.",
+       "Podróżujemy do Hiszpanii samolotem."
+      ],
+      [
+       "Los niños van a la escuela a pie.",
+       "Dzieci chodzą do szkoły pieszo."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jeśli mowa o określonym samochodzie, używa się rodzajnika: *en el coche de Ana* — samochodem Any."
+    },
+    {
+     "t": "text",
+     "s": "„Wsiadać” to *subir a*, „wysiadać” — *bajar de*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Subimos al tren.",
+       "Wsiadamy do pociągu."
+      ],
+      [
+       "Bajo del autobús.",
+       "Wysiadam z autobusu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "U kogoś w domu",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en casa* — *en casa de Ana*",
+       "w domu — u Any",
+       "gdzie?"
+      ],
+      [
+       "*a casa* — *a casa de Ana*",
+       "do domu — do Any",
+       "dokąd?"
+      ],
+      [
+       "*de casa* — *de casa de Ana*",
+       "z domu — od Any",
+       "skąd?"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy comemos en casa de la abuela.",
+       "Dziś jemy u babci."
+      ],
+      [
+       "Voy a casa de Luis.",
+       "Idę do Luisa."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Do lekarza idzie się bez słowa *casa*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana voy al médico.",
+       "Jutro idę do lekarza."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Blisko, daleko, naprzeciwko",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cerca de*",
+       "blisko (czegoś), niedaleko od"
+      ],
+      [
+       "*lejos de*",
+       "daleko od"
+      ],
+      [
+       "*enfrente de*",
+       "naprzeciwko (czegoś)"
+      ],
+      [
+       "*dentro de*",
+       "wewnątrz, w środku (czegoś)"
+      ],
+      [
+       "*fuera de*",
+       "poza (czymś), na zewnątrz"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Vivo cerca de la estación.",
+       "Mieszkam niedaleko dworca."
+      ],
+      [
+       "La tienda está enfrente del hotel.",
+       "Sklep jest naprzeciwko hotelu."
+      ],
+      [
+       "El perro duerme fuera de la casa.",
+       "Pies śpi na zewnątrz domu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jeśli nie podaje się miejsca, *de* nie jest potrzebne: *Vivo cerca.* — Mieszkam blisko."
+    }
+   ]
+  },
+  {
+   "title": "*aquí*, *ahí*, *allí*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*aquí*",
+       "tu, tutaj",
+       "przy mnie"
+      ],
+      [
+       "*ahí*",
+       "tam",
+       "przy tobie albo niedaleko"
+      ],
+      [
+       "*allí*",
+       "tam",
+       "dalej od nas obojga"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aquí está mi mochila.",
+       "Tu jest mój plecak."
+      ],
+      [
+       "¿Qué tienes ahí?",
+       "Co tam masz?"
+      ],
+      [
+       "Allí, en la montaña, hay un molino.",
+       "Tam, w górach, jest młyn."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tak samo jest z *este*, *ese*, *aquel* (lekcja 9). W rozmowie granica między *ahí* i *allí* nie jest ścisła."
+    }
+   ]
+  },
+  {
+   "title": "Uwaga",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*a pie* — *de pie*",
+       "pieszo — na stojąco"
+      ],
+      [
+       "*ahí* — *hay*",
+       "tam — jest, znajduje się"
+      ],
+      [
+       "*a casa* — *a la casa*",
+       "do domu — do (określonego) domu"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jedziemy do miasta pociągiem.",
+       "Vamos a la ciudad en tren."
+      ],
+      [
+       "Idziemy do domu pieszo.",
+       "Vamos a casa a pie."
+      ],
+      [
+       "Dziś idę do babci.",
+       "Hoy voy a casa de la abuela."
+      ],
+      [
+       "Dzieci bawią się u Pabla w domu.",
+       "Los niños juegan en casa de Pablo."
+      ],
+      [
+       "Ana mieszka daleko od miasta.",
+       "Ana vive lejos de la ciudad."
+      ],
+      [
+       "Szkoła jest niedaleko lasu.",
+       "La escuela está cerca del bosque."
+      ],
+      [
+       "On wsiada do autobusu.",
+       "Sube al autobús."
+      ],
+      [
+       "Hotel jest naprzeciwko dworca.",
+       "El hotel está enfrente de la estación."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po lekcji 21"
+}
