@@ -1,0 +1,363 @@
+{
+ "id": "pageConnectors",
+ "title": "Veznici",
+ "subtitle": "por eso, como, aunque, sino",
+ "intro": "Veznici povezuju reči i rečenice. *y*, *o*, *pero* i *porque* već znaš. Ovde ih je još nekoliko koji se upotrebljavaju vrlo često.",
+ "sections": [
+  {
+   "title": "Kratak pregled",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por eso*",
+       "zato"
+      ],
+      [
+       "*como*",
+       "pošto",
+       "na početku rečenice"
+      ],
+      [
+       "*aunque*",
+       "iako"
+      ],
+      [
+       "*en cambio*",
+       "nasuprot tome, s druge strane"
+      ],
+      [
+       "*ni… ni*",
+       "ni… ni"
+      ],
+      [
+       "*no…, sino*",
+       "ne…, nego"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Estoy enfermo, por eso no trabajo.",
+       "Bolestan sam, zato ne radim."
+      ],
+      [
+       "Aunque estoy enfermo, trabajo.",
+       "Iako sam bolestan, radim."
+      ],
+      [
+       "No tengo ni perro ni gato.",
+       "Nemam ni psa ni mačku."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Reči",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hace frío",
+       "hladno je"
+      ],
+      [
+       "el tiempo",
+       "vreme"
+      ],
+      [
+       "el dinero",
+       "novac"
+      ],
+      [
+       "caro",
+       "skup"
+      ],
+      [
+       "barato",
+       "jeftin"
+      ],
+      [
+       "nuevo",
+       "nov"
+      ],
+      [
+       "cansado",
+       "umoran"
+      ],
+      [
+       "la bici",
+       "bicikl"
+      ],
+      [
+       "ir en bici",
+       "ići biciklom"
+      ],
+      [
+       "el té",
+       "čaj"
+      ],
+      [
+       "el café",
+       "kafa"
+      ],
+      [
+       "beber",
+       "piti"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Razlog: *por eso* i *como*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ista misao može da se kaže na tri načina. Iza *por eso* dolazi posledica, a iza *como* i *porque* razlog."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace frío, por eso cierro la ventana.",
+       "Hladno je, zato zatvaram prozor."
+      ],
+      [
+       "Como hace frío, cierro la ventana.",
+       "Pošto je hladno, zatvaram prozor."
+      ],
+      [
+       "Cierro la ventana porque hace frío.",
+       "Zatvaram prozor, jer je hladno."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kad *como* znači „pošto“, razlog se kaže na početku. Ako je razlog na kraju rečenice, upotrebljava se *porque*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Como no tengo coche, voy en bici.",
+       "Pošto nemam automobil, idem biciklom."
+      ],
+      [
+       "Ana quiere avanzar, por eso estudia mucho.",
+       "Ana hoće da napreduje, zato mnogo uči."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*como* bez znaka za naglasak je i „kao“ u poređenju: *tan alto como yo* — visok kao ja. U pitanju se piše znak: *¿Cómo estás?* — Kako si?"
+    }
+   ]
+  },
+  {
+   "title": "Suprotnost: *aunque* i *en cambio*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Iza *aunque* (iako) ovde stoji običan prezent, jer je reč o nečemu što zaista jeste tako. Deo sa *aunque* može da bude na početku ili na kraju rečenice."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque la casa es pequeña, nos gusta mucho.",
+       "Iako je kuća mala, veoma nam se sviđa."
+      ],
+      [
+       "Luis juega en el patio aunque hace frío.",
+       "Luis se igra u dvorištu iako je hladno."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*aunque* može da znači i „čak i ako“, a tada glagol često ima drugi oblik. O tome govori stranica „Sumnja, želje, osećanja“."
+    },
+    {
+     "t": "text",
+     "s": "*en cambio* pokazuje suprotnost između dve osobe ili dve stvari. Odvaja se zapetama i često stoji iza onoga što se poredi."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano es alto; yo, en cambio, soy bajo.",
+       "Moj brat je visok; ja sam, nasuprot tome, nizak."
+      ],
+      [
+       "El coche es caro; la bici, en cambio, es barata.",
+       "Automobil je skup; bicikl je, nasuprot tome, jeftin."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ni… ni* — ni… ni",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ako *ni… ni* stoji iza glagola, ispred glagola mora da stoji *no*. Ako rečenica počinje sa *ni*, *no* se ne upotrebljava."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo ni tiempo ni dinero.",
+       "Nemam ni vremena ni novca."
+      ],
+      [
+       "Hoy no quiero ni leer ni escribir.",
+       "Danas neću ni da čitam ni da pišem."
+      ],
+      [
+       "Ni Ana ni Pablo tienen coche.",
+       "Ni Ana ni Pablo nemaju automobil."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sino* ili *pero*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Razlika je kao između srpskog „nego“ i „ali“. *sino* (nego) se upotrebljava posle odricanja, kad drugi deo ispravlja prvi: ne to, nego nešto drugo. *pero* (ali) ništa ne ispravlja, samo nešto dodaje."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lápiz no es rojo, sino azul.",
+       "Olovka nije crvena, nego plava."
+      ],
+      [
+       "No es mi hermana, sino mi prima.",
+       "To nije moja sestra, nego moja rođakinja."
+      ],
+      [
+       "El lápiz no es nuevo, pero escribe bien.",
+       "Olovka nije nova, ali dobro piše."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ako iza „nego“ stoji još jedan glagol sa ličnim nastavkom, kaže se *sino que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo no lee, sino que dibuja.",
+       "Pablo ne čita, nego crta."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*y* → *e*, *o* → *u*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dva ista glasa jedan do drugog teško je izgovoriti. Zato *y* postaje *e* ako sledeća reč počinje glasom i (*i-* ili *hi-*), a *o* postaje *u* ako počinje glasom o (*o-* ili *ho-*)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "padre *e* hijo",
+       "otac i sin"
+      ],
+      [
+       "Ana *e* Inés",
+       "Ana i Ines"
+      ],
+      [
+       "siete *u* ocho",
+       "sedam ili osam"
+      ],
+      [
+       "mujer *u* hombre",
+       "žena ili muškarac"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo e Inés cantan juntos.",
+       "Pablo i Ines pevaju zajedno."
+      ],
+      [
+       "El niño tiene siete u ocho años.",
+       "Dečak ima sedam ili osam godina."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ispred *hie-* ostaje *y*, jer ta reč počinje glasom j: *agua y hielo* — voda i led."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nemam vremena, zato se ne igram.",
+       "No tengo tiempo, por eso no juego."
+      ],
+      [
+       "Pošto sam umoran, ostajem kod kuće.",
+       "Como estoy cansado, me quedo en casa."
+      ],
+      [
+       "Iako je supa ukusna, dete je ne jede.",
+       "Aunque la sopa está buena, el niño no la come."
+      ],
+      [
+       "Ne pijem ni čaj ni kafu.",
+       "No bebo ni té ni café."
+      ],
+      [
+       "To nije pas, nego vuk.",
+       "No es un perro, sino un lobo."
+      ],
+      [
+       "Ana mnogo uči; Luis je, nasuprot tome, lenj.",
+       "Ana estudia mucho; Luis, en cambio, es perezoso."
+      ],
+      [
+       "Marija i Isabel rade u bašti.",
+       "María e Isabel trabajan en el jardín."
+      ],
+      [
+       "Kuća nije velika, ali je svetla.",
+       "La casa no es grande, pero es luminosa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se posle 21. lekcije"
+}

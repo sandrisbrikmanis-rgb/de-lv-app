@@ -1,0 +1,306 @@
+{
+ "id": "pageAdjPrep",
+ "title": "Pridev ili imenica sa predlogom",
+ "subtitle": "contento con, lleno de, miedo a",
+ "intro": "Svoj predlog imaju i mnogi pridevi i neke imenice. Uči ih zajedno kao jedan izraz.",
+ "sections": [
+  {
+   "title": "Zadovoljan nečim, pun nečega, strah od nečega",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Estoy contento con mi trabajo.",
+       "Zadovoljan sam svojim poslom."
+      ],
+      [
+       "El vaso está lleno de agua.",
+       "Čaša je puna vode."
+      ],
+      [
+       "Tengo miedo a los lobos.",
+       "Plašim se vukova."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pridev se slaže kao i obično, a predlog se ne menja: *contento con*, *contenta con*, *contentos con*."
+    }
+   ]
+  },
+  {
+   "title": "Reči",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el trabajo",
+       "posao, rad"
+      ],
+      [
+       "el ruido",
+       "buka"
+      ],
+      [
+       "la fruta",
+       "voće"
+      ],
+      [
+       "la playa",
+       "plaža"
+      ],
+      [
+       "el lobo",
+       "vuk"
+      ],
+      [
+       "esperar",
+       "čekati"
+      ],
+      [
+       "el examen",
+       "ispit"
+      ],
+      [
+       "mi",
+       "moj, moja"
+      ],
+      [
+       "su, sus",
+       "njegov, njen; njegovi, njeni"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sa *de* i *con*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*lleno de*",
+       "pun (čega)"
+      ],
+      [
+       "*orgulloso de*",
+       "ponosan na"
+      ],
+      [
+       "*enamorado de*",
+       "zaljubljen u"
+      ],
+      [
+       "*cansado de*",
+       "umoran od; sit (čega)"
+      ],
+      [
+       "*contento con*",
+       "zadovoljan (čime)"
+      ],
+      [
+       "*enfadado con*",
+       "ljut na"
+      ],
+      [
+       "*amable con*",
+       "ljubazan prema"
+      ],
+      [
+       "*casado con*",
+       "oženjen (kime), udata za"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre está orgullosa de su hijo.",
+       "Majka je ponosna na svog sina."
+      ],
+      [
+       "Luis está enamorado de Ana.",
+       "Luis je zaljubljen u Anu."
+      ],
+      [
+       "Estoy cansado de esperar.",
+       "Umoran sam od čekanja. (žena kaže *cansada*)"
+      ],
+      [
+       "Pablo está enfadado con su hermano.",
+       "Pablo je ljut na svog brata."
+      ],
+      [
+       "La profesora es amable con todos.",
+       "Učiteljica je ljubazna prema svima."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sa *a*, *por* i *para*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*parecido a*",
+       "sličan (kome, čemu)"
+      ],
+      [
+       "*acostumbrado a*",
+       "naviknut na"
+      ],
+      [
+       "*alérgico a*",
+       "alergičan na"
+      ],
+      [
+       "*preocupado por*",
+       "zabrinut za, zabrinut zbog"
+      ],
+      [
+       "*famoso por*",
+       "poznat po"
+      ],
+      [
+       "*bueno para*",
+       "dobar, zdrav (za koga)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Este perro es parecido a un lobo.",
+       "Ovaj pas je sličan vuku."
+      ],
+      [
+       "Elena está acostumbrada al ruido.",
+       "Elena je naviknuta na buku."
+      ],
+      [
+       "El niño es alérgico a la leche.",
+       "Dečak je alergičan na mleko."
+      ],
+      [
+       "Mi padre está preocupado por el examen.",
+       "Moj otac je zabrinut zbog ispita."
+      ],
+      [
+       "La fruta es buena para los niños.",
+       "Voće je zdravo za decu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Imenica sa predlogom",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*miedo a*, *miedo de*",
+       "strah od",
+       "oba su pravilna"
+      ],
+      [
+       "*ganas de*",
+       "želja, volja (za čim)"
+      ],
+      [
+       "*confianza en*",
+       "poverenje u"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ove reči se često upotrebljavaju sa glagolom *tener*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña tiene miedo a los perros.",
+       "Devojčica se plaši pasa."
+      ],
+      [
+       "Tengo ganas de ir a la playa.",
+       "Ide mi se na plažu."
+      ],
+      [
+       "Tenemos confianza en ti.",
+       "Imamo poverenja u tebe."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sa *estar* se obično kaže kako se osoba oseća ili u kakvom je stanju nešto: *estar contento, enfadado, cansado, lleno*. Sa *ser* se kaže kakve osobine ima osoba ili stvar: *ser amable, alérgico, famoso, parecido*."
+    },
+    {
+     "t": "text",
+     "s": "U srpskom kažemo „pun vode“, bez predloga, a u španskom *lleno de*, a ne *lleno con*."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Zadovoljna sam svojom kućom.",
+       "Estoy contenta con mi casa."
+      ],
+      [
+       "Korpa je puna jabuka.",
+       "La cesta está llena de manzanas."
+      ],
+      [
+       "Otac je ponosan na svoju ćerku.",
+       "El padre está orgulloso de su hija."
+      ],
+      [
+       "Da li si ljut na mene?",
+       "¿Estás enfadado conmigo?"
+      ],
+      [
+       "Mačka se plaši psa.",
+       "El gato tiene miedo al perro."
+      ],
+      [
+       "Peva mi se. (imam želju)",
+       "Tengo ganas de cantar."
+      ],
+      [
+       "Karmen je slična svojoj sestri. (sa *parecido*)",
+       "Carmen es parecida a su hermana."
+      ],
+      [
+       "Baka je zabrinuta za dedu.",
+       "La abuela está preocupada por el abuelo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se posle stranice „Glagol sa predlogom“"
+}

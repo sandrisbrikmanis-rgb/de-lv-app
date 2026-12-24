@@ -1,0 +1,372 @@
+{
+ "id": "pageDont",
+ "title": "Nemoj!",
+ "subtitle": "no comas, no te sientes, no lo hagas",
+ "intro": "Kad se nekome nešto zabranjuje, samo „no“ nije dovoljno: u španskom se menja i glagol.",
+ "sections": [
+  {
+   "title": "Drugačiji oblik nego „uradi!“",
+   "b": [
+    {
+     "t": "text",
+     "s": "Zapovest *come* (jedi!) već znaš. Ali „ne jedi!“ nije *no come*, nego *no comas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Come la sopa!",
+       "Jedi supu!"
+      ],
+      [
+       "¡No comas las bayas!",
+       "Ne jedi bobice!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Oblici su isti kao na stranici „Želim da ti…“. Možeš da zapamtiš i ovako: uzmi učtivu zapovest (7. lekcija) i dodaj *-s*. *cante* → *no cantes*, *abra* → *no abras*."
+    }
+   ]
+  },
+  {
+   "title": "Reči",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "gritar",
+       "vikati"
+      ],
+      [
+       "tocar",
+       "dirati, dodirnuti"
+      ],
+      [
+       "esperar",
+       "čekati"
+      ],
+      [
+       "olvidar",
+       "zaboraviti"
+      ],
+      [
+       "preocuparse",
+       "brinuti se"
+      ],
+      [
+       "fumar",
+       "pušiti"
+      ],
+      [
+       "nada",
+       "ništa"
+      ],
+      [
+       "sin",
+       "bez"
+      ],
+      [
+       "todavía",
+       "još"
+      ],
+      [
+       "por favor",
+       "molim"
+      ],
+      [
+       "triste",
+       "tužan, tužna"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kako se gradi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Glagoli na *-ar* imaju u nastavku *e*, a glagoli na *-er* i *-ir* imaju *a*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*canta* → *no cantes*",
+       "pevaj! → ne pevaj!"
+      ],
+      [
+       "*come* → *no comas*",
+       "jedi! → ne jedi!"
+      ],
+      [
+       "*abre* → *no abras*",
+       "otvori! → ne otvaraj!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nastavak pokazuje kome se obraćaš:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*no cantes*, *no comas*, *no abras*",
+       "ne pevaj, ne jedi, ne otvaraj",
+       "tú — jednom prijatelju"
+      ],
+      [
+       "*no cantéis*, *no comáis*, *no abráis*",
+       "ne pevajte, ne jedite, ne otvarajte",
+       "vosotros — grupi prijatelja"
+      ],
+      [
+       "*no cante*, *no coma*, *no abra*",
+       "ne pevajte, ne jedite, ne otvarajte",
+       "usted — jednoj osobi, učtivo"
+      ],
+      [
+       "*no canten*, *no coman*, *no abran*",
+       "ne pevajte, ne jedite, ne otvarajte",
+       "ustedes — grupi ljudi, učtivo"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No cantes ahora.",
+       "Ne pevaj sada!"
+      ],
+      [
+       "No abráis la ventana.",
+       "Ne otvarajte prozor! (prijateljima)"
+      ],
+      [
+       "Señora García, no abra la puerta.",
+       "Gospođo Garsija, ne otvarajte vrata!"
+      ],
+      [
+       "No griten, por favor.",
+       "Molim vas, ne vičite! (učtivo, grupi ljudi)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Uz *usted* i *ustedes* oblik je isti kao u običnoj zapovesti: *abra* — *no abra*. U Meksiku se ne kaže *vosotros*: i prijateljima se kaže *no canten*."
+    }
+   ]
+  },
+  {
+   "title": "Česti nepravilni glagoli",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kod mnogih pomaže oblik *yo*: *hago* → *no hagas*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer (*hago*) → *no hagas*",
+       "ne radi"
+      ],
+      [
+       "decir (*digo*) → *no digas*",
+       "ne govori"
+      ],
+      [
+       "salir (*salgo*) → *no salgas*",
+       "ne izlazi"
+      ],
+      [
+       "venir (*vengo*) → *no vengas*",
+       "ne dolazi"
+      ],
+      [
+       "poner (*pongo*) → *no pongas*",
+       "ne stavljaj"
+      ],
+      [
+       "cerrar (*cierro*) → *no cierres*",
+       "ne zatvaraj"
+      ],
+      [
+       "ir → *no vayas*",
+       "ne idi"
+      ],
+      [
+       "ser → *no seas*",
+       "ne budi",
+       "kakav si: *no seas perezoso*"
+      ],
+      [
+       "estar → *no estés*",
+       "ne budi",
+       "kako se osećaš: *no estés triste*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ponekad se menja slovo da bi glas ostao isti: *tocar* → *no toques*, *jugar* → *no juegues*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salgas sin el gorro.",
+       "Ne izlazi bez kape!"
+      ],
+      [
+       "No digas nada.",
+       "Ne govori ništa!"
+      ],
+      [
+       "No vayas al bosque de noche.",
+       "Ne idi noću u šumu!"
+      ],
+      [
+       "No seas perezoso.",
+       "Ne budi lenj!"
+      ],
+      [
+       "No toques el cuchillo.",
+       "Ne diraj nož!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gde stoje *me, te, lo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "U običnoj zapovesti se te male reči pišu na kraju, zajedno sa glagolom. U odričnoj stoje odvojeno, između *no* i glagola."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siéntate* → *no te sientes*",
+       "sedi! → ne sedaj!"
+      ],
+      [
+       "*sentaos* → *no os sentéis*",
+       "sedite! → ne sedajte! (prijateljima)"
+      ],
+      [
+       "*siéntese* → *no se siente*",
+       "sedite! → ne sedajte! (učtivo, jednoj osobi)"
+      ],
+      [
+       "*ayúdame* → *no me ayudes*",
+       "pomozi mi! → ne pomaži mi!"
+      ],
+      [
+       "*hazlo* → *no lo hagas*",
+       "uradi to! → ne radi to!"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No te levantes.",
+       "Ne ustaj!"
+      ],
+      [
+       "No me esperes.",
+       "Ne čekaj me!"
+      ],
+      [
+       "No os sentéis en el suelo.",
+       "Ne sedajte na pod! (prijateljima)"
+      ],
+      [
+       "No lo abras todavía.",
+       "Ne otvaraj to još!"
+      ],
+      [
+       "No te preocupes.",
+       "Ne brini se!"
+      ],
+      [
+       "Señora García, no se preocupe.",
+       "Gospođo Garsija, ne brinite se!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ako su dve male reči, prvo se kaže kome, a zatim šta: *No me lo digas.* — Nemoj to da mi kažeš!"
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "*No canta.* nije zapovest. To znači „on ne peva“ ili „ona ne peva“. „Ne pevaj!“ je *No cantes.*"
+    },
+    {
+     "t": "text",
+     "s": "Na natpisima za sve često stoji infinitiv, kao i u srpskom: *No tocar.* — Ne dirati! *No fumar.* — Ne pušiti!"
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ne jedi sada!",
+       "No comas ahora."
+      ],
+      [
+       "Ne otvaraj prozor!",
+       "No abras la ventana."
+      ],
+      [
+       "Ne govorite! (prijateljima)",
+       "No habléis."
+      ],
+      [
+       "Ne sedaj na sto!",
+       "No te sientes en la mesa."
+      ],
+      [
+       "Ne viči!",
+       "No grites."
+      ],
+      [
+       "Ne radi to!",
+       "No lo hagas."
+      ],
+      [
+       "Gospođo Garsija, ne dolazite danas!",
+       "Señora García, no venga hoy."
+      ],
+      [
+       "Ne zaboravi ključeve!",
+       "No olvides las llaves."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se posle stranice „Želim da ti…“"
+}

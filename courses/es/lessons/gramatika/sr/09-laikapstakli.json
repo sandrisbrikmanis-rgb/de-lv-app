@@ -1,0 +1,389 @@
+{
+ "id": "pageWeather",
+ "title": "Vreme, glad",
+ "subtitle": "hace frío, llueve, tengo hambre",
+ "intro": "U srpskom kažemo „hladno je“ i „gladan sam“. U španskom se tu ne upotrebljava „biti“, nego *hace* (čini) i *tengo* (imam).",
+ "sections": [
+  {
+   "title": "Tri načina da se to kaže",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "hladno je",
+       "*hace* + imenica: kakvo je vreme"
+      ],
+      [
+       "*llueve*",
+       "pada kiša",
+       "dovoljna je jedna reč"
+      ],
+      [
+       "*tengo hambre*",
+       "gladan sam",
+       "*tener* + imenica: kako se osoba oseća"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy hace frío.",
+       "Danas je hladno."
+      ],
+      [
+       "Llueve mucho.",
+       "Jako pada kiša."
+      ],
+      [
+       "Tengo hambre.",
+       "Gladan sam."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Reči",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el frío",
+       "hladnoća"
+      ],
+      [
+       "el calor",
+       "vrućina"
+      ],
+      [
+       "el sol",
+       "sunce"
+      ],
+      [
+       "el viento",
+       "vetar"
+      ],
+      [
+       "el tiempo",
+       "vreme"
+      ],
+      [
+       "la niebla",
+       "magla"
+      ],
+      [
+       "llover",
+       "padati (o kiši)",
+       "*llueve* — pada kiša"
+      ],
+      [
+       "nevar",
+       "padati (o snegu)",
+       "*nieva* — pada sneg"
+      ],
+      [
+       "el invierno",
+       "zima"
+      ],
+      [
+       "la nube",
+       "oblak"
+      ],
+      [
+       "el hambre",
+       "glad (ženski rod)"
+      ],
+      [
+       "la sed",
+       "žeđ"
+      ],
+      [
+       "el sueño",
+       "san, pospanost"
+      ],
+      [
+       "el miedo",
+       "strah"
+      ],
+      [
+       "la prisa",
+       "žurba"
+      ],
+      [
+       "la razón",
+       "pravo (kad je neko u pravu); razlog"
+      ],
+      [
+       "frío, fría",
+       "hladan, hladna"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hace* — kakvo je vreme",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "hladno je"
+      ],
+      [
+       "*hace calor*",
+       "vruće je"
+      ],
+      [
+       "*hace sol*",
+       "sunčano je"
+      ],
+      [
+       "*hace viento*",
+       "duva vetar"
+      ],
+      [
+       "*hace buen tiempo*",
+       "lepo je vreme"
+      ],
+      [
+       "*hace mal tiempo*",
+       "ružno je vreme"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Oblik *hace* se ovde ne menja. *bueno* i *malo* ispred *tiempo* gube -o: *buen tiempo*, *mal tiempo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué tiempo hace?",
+       "Kakvo je vreme?"
+      ],
+      [
+       "En verano hace mucho calor.",
+       "Leti je veoma vruće."
+      ],
+      [
+       "Hoy hace sol, pero también hace viento.",
+       "Danas je sunčano, ali duva i vetar."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*llueve*, *nieva*, *hay niebla*",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Padati“ o kiši je *llover*, a o snegu *nevar*. O vremenu se upotrebljava samo jedan oblik: *llueve* (pada kiša), *nieva* (pada sneg). Za maglu i oblake se kaže *hay*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llueve y los niños están en casa.",
+       "Pada kiša i deca su kod kuće."
+      ],
+      [
+       "En enero nieva mucho.",
+       "U januaru pada mnogo snega."
+      ],
+      [
+       "Hay niebla en el bosque.",
+       "U šumi je magla."
+      ],
+      [
+       "Hoy hay muchas nubes.",
+       "Danas ima mnogo oblaka."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*tengo hambre* — gladan sam",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*tener hambre*",
+       "biti gladan"
+      ],
+      [
+       "*tener sed*",
+       "biti žedan"
+      ],
+      [
+       "*tener sueño*",
+       "biti pospan (spava mi se)"
+      ],
+      [
+       "*tener frío*",
+       "osećati hladnoću (hladno mi je)"
+      ],
+      [
+       "*tener calor*",
+       "osećati vrućinu (vruće mi je)"
+      ],
+      [
+       "*tener miedo*",
+       "plašiti se, bojati se"
+      ],
+      [
+       "*tener prisa*",
+       "žuriti"
+      ],
+      [
+       "*tener razón*",
+       "biti u pravu"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Menja se samo *tener*: *tengo, tienes, tiene* … Reč iza njega ostaje ista: muškarac, žena i više osoba kažu isto."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños tienen hambre.",
+       "Deca su gladna."
+      ],
+      [
+       "¿Tienes sed?",
+       "Da li si žedan?"
+      ],
+      [
+       "María tiene frío.",
+       "Mariji je hladno."
+      ],
+      [
+       "Tenemos prisa.",
+       "Žurimo."
+      ],
+      [
+       "Elena tiene razón.",
+       "Elena je u pravu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Veoma“ je ovde *mucho* ili *mucha*, a ne *muy*, jer su *frío*, *hambre*, *sed* imenice."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mucho*",
+       "*frío, calor, sol, viento, sueño, miedo*"
+      ],
+      [
+       "*mucha*",
+       "*hambre, sed, prisa, razón*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo mucho sueño.",
+       "Mnogo mi se spava."
+      ],
+      [
+       "Pablo tiene mucha sed.",
+       "Pablo je veoma žedan."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Srpsko „hladno“ i „hladan“ se u španskom izražava na tri načina. Gledaj kome je hladno ili šta je hladno:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En la montaña hace frío.",
+       "Na planini je hladno. (vreme)"
+      ],
+      [
+       "Tengo frío.",
+       "Hladno mi je. (osoba oseća hladnoću)"
+      ],
+      [
+       "La sopa está fría.",
+       "Supa je hladna. (stvar)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Soy frío* ne znači „hladno mi je“: tako se kaže o osobi koja je hladna prema drugima."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Danas je vruće.",
+       "Hoy hace calor."
+      ],
+      [
+       "Zimi je veoma hladno.",
+       "En invierno hace mucho frío."
+      ],
+      [
+       "Pada kiša i duva vetar.",
+       "Llueve y hace viento."
+      ],
+      [
+       "Veoma sam gladan.",
+       "Tengo mucha hambre."
+      ],
+      [
+       "Da li žurite? (prijateljima)",
+       "¿Tenéis prisa?"
+      ],
+      [
+       "Dedi se spava.",
+       "El abuelo tiene sueño."
+      ],
+      [
+       "U pravu si.",
+       "Tienes razón."
+      ],
+      [
+       "Voda je hladna.",
+       "El agua está fría."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se posle 20. lekcije"
+}

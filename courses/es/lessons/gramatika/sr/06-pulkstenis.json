@@ -1,0 +1,388 @@
+{
+ "id": "pageTime",
+ "title": "Sat i vreme",
+ "subtitle": "¿Qué hora es? ¿A qué hora?",
+ "intro": "Ovde ćeš naučiti da kažeš koliko je sati, u koliko sati se nešto događa i za koliko vremena će to biti.",
+ "sections": [
+  {
+   "title": "Dva glavna pitanja",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿Qué hora es?*",
+       "Koliko je sati?",
+       "odgovara se sa *es la* … ili *son las* …"
+      ],
+      [
+       "*¿A qué hora?*",
+       "U koliko sati?",
+       "odgovara se sa *a la* … ili *a las* …"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué hora es? — Son las cinco.",
+       "Koliko je sati? — Pet sati."
+      ],
+      [
+       "¿A qué hora cenas? — A las ocho.",
+       "U koliko sati večeraš? — U osam."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Reči",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la hora",
+       "sat; vreme na satu"
+      ],
+      [
+       "el minuto",
+       "minut"
+      ],
+      [
+       "el cuarto",
+       "četvrt, četvrtina"
+      ],
+      [
+       "media",
+       "pola"
+      ],
+      [
+       "once",
+       "jedanaest"
+      ],
+      [
+       "doce",
+       "dvanaest"
+      ],
+      [
+       "veinte",
+       "dvadeset"
+      ],
+      [
+       "la mañana",
+       "jutro"
+      ],
+      [
+       "el mediodía",
+       "podne"
+      ],
+      [
+       "la tarde",
+       "popodne"
+      ],
+      [
+       "la noche",
+       "veče, noć"
+      ],
+      [
+       "la medianoche",
+       "ponoć"
+      ],
+      [
+       "el lunes",
+       "u ponedeljak"
+      ],
+      [
+       "el sábado",
+       "u subotu"
+      ],
+      [
+       "estudiar",
+       "učiti"
+      ],
+      [
+       "la reunión",
+       "sastanak"
+      ],
+      [
+       "el tren",
+       "voz"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "empezar (empieza)",
+       "početi, počinjati (počinje)"
+      ],
+      [
+       "cenar",
+       "večerati"
+      ],
+      [
+       "llamar",
+       "pozvati telefonom"
+      ],
+      [
+       "dormir",
+       "spavati"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Koliko je sati?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jedan sat je *es la una*, a za ostale sate se kaže *son las*. Član *la, las* je potreban, jer se misli na *la hora, las horas*."
+    },
+    {
+     "t": "text",
+     "s": "Do pola se minuti dodaju sa *y*. Posle pola se oduzimaju od sledećeg sata sa *menos*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Es la una.*",
+       "Jedan je sat.",
+       "1.00"
+      ],
+      [
+       "*Son las dos.*",
+       "Dva su sata.",
+       "2.00"
+      ],
+      [
+       "*Son las dos y diez.*",
+       "Dva i deset.",
+       "2.10"
+      ],
+      [
+       "*Son las dos y cuarto.*",
+       "Dva i petnaest.",
+       "2.15"
+      ],
+      [
+       "*Son las dos y media.*",
+       "Pola tri.",
+       "2.30"
+      ],
+      [
+       "*Son las tres menos cuarto.*",
+       "Petnaest do tri.",
+       "2.45"
+      ],
+      [
+       "*Son las tres menos cinco.*",
+       "Pet do tri.",
+       "2.55"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U Meksiku se umesto *menos* često upotrebljava *para*: *cuarto para las tres* — petnaest do tri."
+    }
+   ]
+  },
+  {
+   "title": "U koliko sati?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ispred sata se stavlja *a*: *a la una*, *a las dos*. Deo dana se dodaje iza sata sa *de*: *de la mañana, de la tarde, de la noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La reunión es a las cinco de la tarde.",
+       "Sastanak je u pet popodne."
+      ],
+      [
+       "El tren sale a las siete y media de la mañana.",
+       "Voz polazi u pola osam ujutru."
+      ],
+      [
+       "La película empieza a las nueve menos cuarto.",
+       "Film počinje u petnaest do devet."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sobre las seis*",
+       "oko šest"
+      ],
+      [
+       "*a mediodía*",
+       "u podne"
+      ],
+      [
+       "*a medianoche*",
+       "u ponoć"
+      ],
+      [
+       "*de dos a cuatro*",
+       "od dva do četiri"
+      ],
+      [
+       "*desde las dos hasta las cuatro*",
+       "od dva do četiri"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ujutru, uveče, u ponedeljak",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ako se sat ne navodi, kaže se *por la mañana, por la tarde, por la noche*. Kad je reč o današnjem danu, predloga nema: *esta tarde, esta noche* (danas popodne, večeras)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Por la mañana bebo café.",
+       "Ujutru pijem kafu."
+      ],
+      [
+       "¿Qué haces esta noche?",
+       "Šta radiš večeras?"
+      ],
+      [
+       "El sábado por la tarde jugamos en el patio.",
+       "U subotu popodne se igramo u dvorištu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Uz dane u nedelji se ne stavlja predlog *en*: *el lunes* — u ponedeljak, *los lunes* — ponedeljkom."
+    }
+   ]
+  },
+  {
+   "title": "Za sat vremena, pre sat vremena",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dentro de una hora*",
+       "za sat vremena",
+       "broji se od ovog trenutka unapred"
+      ],
+      [
+       "*hace una hora*",
+       "pre sat vremena",
+       "broji se od ovog trenutka unazad"
+      ],
+      [
+       "*después de la cena*",
+       "posle večere",
+       "posle nekog događaja"
+      ],
+      [
+       "*antes de comer*",
+       "pre jela",
+       "pre nekog događaja"
+      ],
+      [
+       "*a partir del lunes*",
+       "od ponedeljka"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te llamo dentro de diez minutos.",
+       "Pozvaću te za deset minuta."
+      ],
+      [
+       "Después de comer, el abuelo duerme una hora.",
+       "Posle jela deda spava sat vremena."
+      ],
+      [
+       "A partir del lunes trabajo por la tarde.",
+       "Od ponedeljka radim popodne."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Srpsko „pola tri“ imenuje sledeći sat, a u španskom se imenuje prethodni: 2.30 je *las dos y media*, a ne *las tres y media*. Tako je i u srpskom „dva i trideset“."
+    },
+    {
+     "t": "text",
+     "s": "Reč *el reloj* je sat kao predmet. Vreme na satu je *la hora*."
+    },
+    {
+     "t": "text",
+     "s": "Srpsko „pre“ je i *hace* i *antes de*: „pre sat vremena“ je *hace una hora*, a „pre jela“ *antes de comer*. „Za sat vremena“, od ovog trenutka, jeste *dentro de una hora*, a „posle jela“ je *después de comer*."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jedan je sat.",
+       "Es la una."
+      ],
+      [
+       "Pola šest je.",
+       "Son las cinco y media."
+      ],
+      [
+       "Petnaest je do deset.",
+       "Son las diez menos cuarto."
+      ],
+      [
+       "U koliko sati počinje film?",
+       "¿A qué hora empieza la película?"
+      ],
+      [
+       "Večeramo u devet uveče.",
+       "Cenamos a las nueve de la noche."
+      ],
+      [
+       "Popodne Marija radi u bašti.",
+       "Por la tarde María trabaja en el jardín."
+      ],
+      [
+       "Voz polazi za pet minuta.",
+       "El tren sale dentro de cinco minutos."
+      ],
+      [
+       "Ponedeljkom učim od dva do četiri. (sa *de … a*)",
+       "Los lunes estudio de dos a cuatro."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se posle 20. lekcije"
+}
