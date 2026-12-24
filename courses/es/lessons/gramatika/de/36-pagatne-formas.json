@@ -1,0 +1,582 @@
+{
+ "id": "pagePastForms",
+ "title": "Vergangenheit: Formen, die sich ändern",
+ "subtitle": "pidió, durmió, leyó, trajo, resuelto",
+ "intro": "Die Vergangenheitsformen *canté* und *he cantado* kennst du schon. Bei einigen häufigen Verben ändert sich darin ein Buchstabe oder die Endung. Hier siehst du, bei welchen und wann.",
+ "sections": [
+  {
+   "title": "Kurzer Überblick",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana pidió un café.",
+       "Ana bestellte einen Kaffee."
+      ],
+      [
+       "El niño leyó el libro.",
+       "Der Junge las das Buch."
+      ],
+      [
+       "El abuelo trajo manzanas.",
+       "Der Großvater brachte Äpfel mit."
+      ],
+      [
+       "He resuelto el problema.",
+       "Ich habe das Problem gelöst."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In den ersten beiden Sätzen ändern sich nur die Formen für *él / ella* und *ellos / ellas*. Im dritten ändern sich die Formen für alle Personen. Im vierten ändert sich die Form nach *he, has, ha*."
+    }
+   ]
+  },
+  {
+   "title": "Wortschatz",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pedir",
+       "bitten um; bestellen"
+      ],
+      [
+       "dormir",
+       "schlafen"
+      ],
+      [
+       "traer",
+       "bringen, mitbringen"
+      ],
+      [
+       "conducir",
+       "fahren (am Steuer)"
+      ],
+      [
+       "el juego",
+       "das Spiel"
+      ],
+      [
+       "rápido",
+       "schnell"
+      ],
+      [
+       "ayer",
+       "gestern"
+      ],
+      [
+       "el café",
+       "der Kaffee"
+      ],
+      [
+       "el problema",
+       "das Problem"
+      ],
+      [
+       "el ruido",
+       "der Lärm, das Geräusch"
+      ],
+      [
+       "la historia",
+       "die Geschichte"
+      ],
+      [
+       "la noticia",
+       "die Nachricht, die Neuigkeit"
+      ],
+      [
+       "el paraguas",
+       "der Regenschirm"
+      ],
+      [
+       "traducir",
+       "übersetzen"
+      ],
+      [
+       "construir",
+       "bauen"
+      ],
+      [
+       "resolver",
+       "lösen"
+      ],
+      [
+       "morir",
+       "sterben"
+      ],
+      [
+       "devolver",
+       "zurückgeben"
+      ],
+      [
+       "descubrir",
+       "entdecken"
+      ],
+      [
+       "mal",
+       "schlecht"
+      ],
+      [
+       "el vecino",
+       "der Nachbar"
+      ],
+      [
+       "los abuelos",
+       "die Großeltern"
+      ],
+      [
+       "tarde",
+       "spät"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*pidió*, *durmió*: Verben auf *-ir*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wenn sich bei einem Verb auf *-ir* im Präsens der Vokal ändert (*pido*, *duermo*), ändert er sich in der Vergangenheitsform *canté* nur bei *él / ella* und *ellos / ellas*: *e* wird zu *i* und *o* zu *u*. Die anderen Formen sind regelmäßig. Ausnahmen sind *venir* und *decir*: *vino*, *dijo*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*pedir*",
+      "*dormir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "pedí",
+       "dormí"
+      ],
+      [
+       "tú",
+       "pediste",
+       "dormiste"
+      ],
+      [
+       "él / ella",
+       "pidió",
+       "durmió"
+      ],
+      [
+       "nosotros",
+       "pedimos",
+       "dormimos"
+      ],
+      [
+       "vosotros",
+       "pedisteis",
+       "dormisteis"
+      ],
+      [
+       "ellos / ellas",
+       "pidieron",
+       "durmieron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "sentir → *sintió*, *sintieron*",
+       "er fühlte, sie fühlten"
+      ],
+      [
+       "preferir → *prefirió*, *prefirieron*",
+       "er zog vor, sie zogen vor"
+      ],
+      [
+       "servir → *sirvió*, *sirvieron*",
+       "er servierte, sie servierten"
+      ],
+      [
+       "vestirse → *se vistió*, *se vistieron*",
+       "er zog sich an, sie zogen sich an"
+      ],
+      [
+       "morir → *murió*, *murieron*",
+       "er starb, sie starben"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer dormí bien, pero Ana durmió mal.",
+       "Gestern habe ich gut geschlafen, aber Ana hat schlecht geschlafen."
+      ],
+      [
+       "Los niños pidieron agua.",
+       "Die Kinder baten um Wasser."
+      ],
+      [
+       "El perro del vecino murió ayer.",
+       "Gestern ist der Hund des Nachbarn gestorben."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cerré*, *conté*: Verben auf *-ar* und *-er*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bei Verben auf *-ar* und *-er* verschwindet der Wechsel aus dem Präsens in der Vergangenheitsform *canté* meistens: *cierro*, aber *cerré*; *cuento*, aber *conté*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cerrar: *cierro* → *cerré*",
+       "ich schließe → ich schloss"
+      ],
+      [
+       "contar: *cuento* → *conté*",
+       "ich erzähle → ich erzählte"
+      ],
+      [
+       "volver: *vuelvo* → *volví*",
+       "ich komme zurück → ich kam zurück"
+      ],
+      [
+       "perder: *pierdo* → *perdí*",
+       "ich verliere → ich verlor"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer cerré la ventana.",
+       "Gestern habe ich das Fenster geschlossen."
+      ],
+      [
+       "La abuela contó una historia.",
+       "Die Großmutter erzählte eine Geschichte."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Die häufigsten Ausnahmen sind *tener*, *querer* und *poder*: *tuve*, *tuvo* — ich hatte, er hatte; *quise*, *quiso* — ich wollte, er wollte; *pude*, *pudo* — ich konnte, er konnte."
+    }
+   ]
+  },
+  {
+   "title": "*leyó*, *oyó*: *y* zwischen Vokalen",
+   "b": [
+    {
+     "t": "text",
+     "s": "Stehen *-ió* und *-ieron* nach einem Vokal, den man ausspricht, schreibt man statt *i* ein *y*. Auch das passiert nur bei *él / ella* und *ellos / ellas*. In den anderen Formen haben *leer* und *oír* einen Akzent auf dem *í*: *leíste*, *oíste*. *construir* hat in diesen Formen keinen Akzent: *construiste*; nur *construí* und *construyó* haben einen."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*leer*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "leí",
+       "oí"
+      ],
+      [
+       "tú",
+       "leíste",
+       "oíste"
+      ],
+      [
+       "él / ella",
+       "leyó",
+       "oyó"
+      ],
+      [
+       "nosotros",
+       "leímos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "leísteis",
+       "oísteis"
+      ],
+      [
+       "ellos / ellas",
+       "leyeron",
+       "oyeron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "creer → *creyó*, *creyeron*",
+       "er glaubte, sie glaubten"
+      ],
+      [
+       "caerse → *se cayó*, *se cayeron*",
+       "er fiel hin, sie fielen hin"
+      ],
+      [
+       "construir → *construyó*, *construyeron*",
+       "er baute, sie bauten"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los padres leyeron la carta.",
+       "Die Eltern lasen den Brief."
+      ],
+      [
+       "Pablo oyó un ruido en la cocina.",
+       "Pablo hörte ein Geräusch in der Küche."
+      ],
+      [
+       "Mi abuelo construyó esta casa.",
+       "Mein Großvater hat dieses Haus gebaut."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*traje*, *traduje*: Formen mit *j*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*traer*, *decir* und die Verben auf *-ducir* bekommen in der Vergangenheitsform *canté* in allen Personen ein *j*. Bei *ellos / ellas* ist die Endung *-eron*, nicht *-ieron*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*traer*",
+      "*conducir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "traje",
+       "conduje"
+      ],
+      [
+       "tú",
+       "trajiste",
+       "condujiste"
+      ],
+      [
+       "él / ella",
+       "trajo",
+       "condujo"
+      ],
+      [
+       "nosotros",
+       "trajimos",
+       "condujimos"
+      ],
+      [
+       "vosotros",
+       "trajisteis",
+       "condujisteis"
+      ],
+      [
+       "ellos / ellas",
+       "trajeron",
+       "condujeron"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Auf dem letzten Buchstaben steht hier kein Akzent: *trajo*, *condujo*. Genauso ist es bei *hizo*, *tuvo*, *vino*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los abuelos trajeron pan y leche.",
+       "Die Großeltern brachten Brot und Milch mit."
+      ],
+      [
+       "Ayer conduje yo.",
+       "Gestern bin ich gefahren. (ich saß am Steuer)"
+      ],
+      [
+       "Elena tradujo la carta.",
+       "Elena übersetzte den Brief."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*muerto*, *resuelto*: nach *he, has, ha*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Die häufigsten Ausnahmen standen schon auf der Seite „Vergangenheit“. Hier sind noch einige."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "morir → *muerto*",
+       "gestorben"
+      ],
+      [
+       "cubrir → *cubierto*",
+       "bedeckt, zugedeckt"
+      ],
+      [
+       "descubrir → *descubierto*",
+       "entdeckt"
+      ],
+      [
+       "resolver → *resuelto*",
+       "gelöst"
+      ],
+      [
+       "devolver → *devuelto*",
+       "zurückgegeben"
+      ],
+      [
+       "describir → *descrito*",
+       "beschrieben"
+      ],
+      [
+       "leer → *leído*",
+       "gelesen",
+       "mit Akzent auf dem *í*"
+      ],
+      [
+       "traer → *traído*",
+       "gebracht, mitgebracht",
+       "mit Akzent auf dem *í*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Has devuelto el libro?",
+       "Hast du das Buch zurückgegeben?"
+      ],
+      [
+       "Hemos leído la noticia.",
+       "Wir haben die Nachricht gelesen."
+      ],
+      [
+       "Ana ha traído el paraguas.",
+       "Ana hat den Regenschirm mitgebracht."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Abgeleitete Verben ändern sich wie das Grundverb",
+   "b": [
+    {
+     "t": "text",
+     "s": "Erkennst du in einem Verb ein anderes, das du schon kennst, passen meistens dessen Formen: *tener* → *tuvo*, also *mantener* → *mantuvo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "poner → *proponer*: *propuso*",
+       "vorschlagen: er schlug vor"
+      ],
+      [
+       "tener → *mantener*: *mantuvo*",
+       "erhalten, beibehalten: er behielt bei"
+      ],
+      [
+       "hacer → *deshacer*: *deshizo*",
+       "auseinandernehmen, rückgängig machen: er machte rückgängig"
+      ],
+      [
+       "volver → *devolver*: *devolvió*",
+       "zurückgeben: er gab zurück"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis propuso un juego.",
+       "Luis schlug ein Spiel vor."
+      ],
+      [
+       "Ana devolvió la llave.",
+       "Ana gab den Schlüssel zurück."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Übersetze",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Die Kinder haben schlecht geschlafen. (gestern)",
+       "Los niños durmieron mal."
+      ],
+      [
+       "Ich bat um Brot. (gestern)",
+       "Pedí pan."
+      ],
+      [
+       "María hat gestern den Brief gelesen.",
+       "María leyó la carta ayer."
+      ],
+      [
+       "Gestern haben sie Äpfel mitgebracht.",
+       "Ayer trajeron manzanas."
+      ],
+      [
+       "Gestern habe ich eine Geschichte erzählt.",
+       "Ayer conté una historia."
+      ],
+      [
+       "Der Großvater hörte den Hund. (gestern, einmal)",
+       "El abuelo oyó al perro."
+      ],
+      [
+       "Hast du das Problem gelöst?",
+       "¿Has resuelto el problema?"
+      ],
+      [
+       "Die Kinder haben sich schnell angezogen. (gestern)",
+       "Los niños se vistieron rápido."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Empfohlen nach der Seite „Vergangenheit“"
+}

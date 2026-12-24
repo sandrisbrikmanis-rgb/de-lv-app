@@ -1,0 +1,582 @@
+{
+ "id": "pagePastForms",
+ "title": "Prošlost: oblici koji se mijenjaju",
+ "subtitle": "pidió, durmió, leyó, trajo, resuelto",
+ "intro": "Oblike za prošlost *canté* i *he cantado* već znaš. Kod nekih se čestih glagola u njima mijenja slovo ili nastavak. Ovdje ćeš vidjeti kod kojih i kada.",
+ "sections": [
+  {
+   "title": "Kratak pregled",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana pidió un café.",
+       "Ana je naručila kavu."
+      ],
+      [
+       "El niño leyó el libro.",
+       "Dječak je pročitao knjigu."
+      ],
+      [
+       "El abuelo trajo manzanas.",
+       "Djed je donio jabuke."
+      ],
+      [
+       "He resuelto el problema.",
+       "Riješio sam problem."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U prve dvije rečenice mijenjaju se samo oblici za *él / ella* i *ellos / ellas*. U trećoj se mijenjaju sva lica. U četvrtoj se mijenja oblik iza *he, has, ha*."
+    }
+   ]
+  },
+  {
+   "title": "Riječi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pedir",
+       "zatražiti, zamoliti; naručiti"
+      ],
+      [
+       "dormir",
+       "spavati"
+      ],
+      [
+       "traer",
+       "donijeti, dovesti"
+      ],
+      [
+       "conducir",
+       "voziti (auto)"
+      ],
+      [
+       "el juego",
+       "igra"
+      ],
+      [
+       "rápido",
+       "brzo"
+      ],
+      [
+       "ayer",
+       "jučer"
+      ],
+      [
+       "el café",
+       "kava"
+      ],
+      [
+       "el problema",
+       "problem"
+      ],
+      [
+       "el ruido",
+       "buka"
+      ],
+      [
+       "la historia",
+       "priča"
+      ],
+      [
+       "la noticia",
+       "vijest, novost"
+      ],
+      [
+       "el paraguas",
+       "kišobran"
+      ],
+      [
+       "traducir",
+       "prevoditi"
+      ],
+      [
+       "construir",
+       "graditi"
+      ],
+      [
+       "resolver",
+       "riješiti"
+      ],
+      [
+       "morir",
+       "umrijeti"
+      ],
+      [
+       "devolver",
+       "vratiti (nešto)"
+      ],
+      [
+       "descubrir",
+       "otkriti"
+      ],
+      [
+       "mal",
+       "loše"
+      ],
+      [
+       "el vecino",
+       "susjed"
+      ],
+      [
+       "los abuelos",
+       "djed i baka"
+      ],
+      [
+       "tarde",
+       "kasno"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*pidió*, *durmió*: glagoli na *-ir*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ako se kod glagola na *-ir* u prezentu mijenja samoglasnik (*pido*, *duermo*), u prošlom obliku *canté* mijenja se samo u oblicima *él / ella* i *ellos / ellas*: *e* prelazi u *i*, a *o* u *u*. Ostali su oblici pravilni. Iznimke su *venir* i *decir*: *vino*, *dijo*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*pedir*",
+      "*dormir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "pedí",
+       "dormí"
+      ],
+      [
+       "tú",
+       "pediste",
+       "dormiste"
+      ],
+      [
+       "él / ella",
+       "pidió",
+       "durmió"
+      ],
+      [
+       "nosotros",
+       "pedimos",
+       "dormimos"
+      ],
+      [
+       "vosotros",
+       "pedisteis",
+       "dormisteis"
+      ],
+      [
+       "ellos / ellas",
+       "pidieron",
+       "durmieron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "sentir → *sintió*, *sintieron*",
+       "osjetio je, osjetili su"
+      ],
+      [
+       "preferir → *prefirió*, *prefirieron*",
+       "dao je prednost, dali su prednost"
+      ],
+      [
+       "servir → *sirvió*, *sirvieron*",
+       "poslužio je, poslužili su"
+      ],
+      [
+       "vestirse → *se vistió*, *se vistieron*",
+       "obukao se, obukli su se"
+      ],
+      [
+       "morir → *murió*, *murieron*",
+       "umro je, umrli su"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer dormí bien, pero Ana durmió mal.",
+       "Jučer sam dobro spavao, ali Ana je spavala loše."
+      ],
+      [
+       "Los niños pidieron agua.",
+       "Djeca su zatražila vode."
+      ],
+      [
+       "El perro del vecino murió ayer.",
+       "Jučer je uginuo susjedov pas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cerré*, *conté*: glagoli na *-ar* i *-er*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kod glagola na *-ar* i *-er* promjena iz prezenta u prošlom obliku *canté* obično nestaje: *cierro*, ali *cerré*; *cuento*, ali *conté*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cerrar: *cierro* → *cerré*",
+       "zatvaram → zatvorio sam"
+      ],
+      [
+       "contar: *cuento* → *conté*",
+       "pričam → ispričao sam"
+      ],
+      [
+       "volver: *vuelvo* → *volví*",
+       "vraćam se → vratio sam se"
+      ],
+      [
+       "perder: *pierdo* → *perdí*",
+       "gubim → izgubio sam"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer cerré la ventana.",
+       "Jučer sam zatvorio prozor."
+      ],
+      [
+       "La abuela contó una historia.",
+       "Baka je ispričala priču."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Najčešće su iznimke *tener*, *querer* i *poder*: *tuve*, *tuvo* — imao sam, imao je; *quise*, *quiso* — htio sam, htio je; *pude*, *pudo* — mogao sam, mogao je."
+    }
+   ]
+  },
+  {
+   "title": "*leyó*, *oyó*: *y* između samoglasnika",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ako se *-ió* i *-ieron* nađu iza samoglasnika koji se izgovara, umjesto *i* piše se *y*. I to se događa samo u oblicima *él / ella* i *ellos / ellas*. U ostalim oblicima glagoli *leer* i *oír* imaju naglasni znak na *í*: *leíste*, *oíste*. Glagol *construir* u tim oblicima nema znaka: *construiste*; imaju ga samo *construí* i *construyó*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*leer*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "leí",
+       "oí"
+      ],
+      [
+       "tú",
+       "leíste",
+       "oíste"
+      ],
+      [
+       "él / ella",
+       "leyó",
+       "oyó"
+      ],
+      [
+       "nosotros",
+       "leímos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "leísteis",
+       "oísteis"
+      ],
+      [
+       "ellos / ellas",
+       "leyeron",
+       "oyeron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "creer → *creyó*, *creyeron*",
+       "vjerovao je, vjerovali su"
+      ],
+      [
+       "caerse → *se cayó*, *se cayeron*",
+       "pao je, pali su"
+      ],
+      [
+       "construir → *construyó*, *construyeron*",
+       "izgradio je, izgradili su"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los padres leyeron la carta.",
+       "Roditelji su pročitali pismo."
+      ],
+      [
+       "Pablo oyó un ruido en la cocina.",
+       "Pablo je čuo buku u kuhinji."
+      ],
+      [
+       "Mi abuelo construyó esta casa.",
+       "Moj je djed izgradio ovu kuću."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*traje*, *traduje*: oblici s *j*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Glagoli *traer*, *decir* i oni na *-ducir* u prošlom obliku *canté* dobivaju *j* u svim licima. U obliku *ellos / ellas* nastavak je *-eron*, a ne *-ieron*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*traer*",
+      "*conducir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "traje",
+       "conduje"
+      ],
+      [
+       "tú",
+       "trajiste",
+       "condujiste"
+      ],
+      [
+       "él / ella",
+       "trajo",
+       "condujo"
+      ],
+      [
+       "nosotros",
+       "trajimos",
+       "condujimos"
+      ],
+      [
+       "vosotros",
+       "trajisteis",
+       "condujisteis"
+      ],
+      [
+       "ellos / ellas",
+       "trajeron",
+       "condujeron"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Na posljednjem slovu ovdje nema naglasnog znaka: *trajo*, *condujo*. Tako je i kod *hizo*, *tuvo*, *vino*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los abuelos trajeron pan y leche.",
+       "Djed i baka donijeli su kruh i mlijeko."
+      ],
+      [
+       "Ayer conduje yo.",
+       "Jučer sam vozio ja."
+      ],
+      [
+       "Elena tradujo la carta.",
+       "Elena je prevela pismo."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*muerto*, *resuelto*: iza *he, has, ha*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Najčešće su iznimke već bile na stranici „Prošlost”. Ovdje ih je još nekoliko."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "morir → *muerto*",
+       "umro; mrtav"
+      ],
+      [
+       "cubrir → *cubierto*",
+       "pokriveno, prekriveno"
+      ],
+      [
+       "descubrir → *descubierto*",
+       "otkriveno"
+      ],
+      [
+       "resolver → *resuelto*",
+       "riješeno"
+      ],
+      [
+       "devolver → *devuelto*",
+       "vraćeno"
+      ],
+      [
+       "describir → *descrito*",
+       "opisano"
+      ],
+      [
+       "leer → *leído*",
+       "čitano, pročitano",
+       "s naglasnim znakom na *í*"
+      ],
+      [
+       "traer → *traído*",
+       "doneseno",
+       "s naglasnim znakom na *í*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Has devuelto el libro?",
+       "Jesi li vratio knjigu?"
+      ],
+      [
+       "Hemos leído la noticia.",
+       "Pročitali smo vijest."
+      ],
+      [
+       "Ana ha traído el paraguas.",
+       "Ana je donijela kišobran."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Izvedeni se glagoli mijenjaju kao osnovni",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ako u glagolu prepoznaješ drugi, poznati glagol, obično vrijede njegovi oblici: *tener* → *tuvo*, zato *mantener* → *mantuvo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "poner → *proponer*: *propuso*",
+       "predložiti: predložio je"
+      ],
+      [
+       "tener → *mantener*: *mantuvo*",
+       "održati, zadržati: održao je"
+      ],
+      [
+       "hacer → *deshacer*: *deshizo*",
+       "rastaviti, uništiti: rastavio je"
+      ],
+      [
+       "volver → *devolver*: *devolvió*",
+       "vratiti (nešto): vratio je"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis propuso un juego.",
+       "Luis je predložio igru."
+      ],
+      [
+       "Ana devolvió la llave.",
+       "Ana je vratila ključ."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Djeca su loše spavala. (jučer)",
+       "Los niños durmieron mal."
+      ],
+      [
+       "Zatražio sam kruh. (jučer)",
+       "Pedí pan."
+      ],
+      [
+       "María je jučer pročitala pismo.",
+       "María leyó la carta ayer."
+      ],
+      [
+       "Jučer su donijeli jabuke.",
+       "Ayer trajeron manzanas."
+      ],
+      [
+       "Jučer sam ispričao priču.",
+       "Ayer conté una historia."
+      ],
+      [
+       "Djed je čuo psa. (jučer)",
+       "El abuelo oyó al perro."
+      ],
+      [
+       "Jesi li riješio problem? (danas)",
+       "¿Has resuelto el problema?"
+      ],
+      [
+       "Djeca su se brzo obukla. (jučer)",
+       "Los niños se vistieron rápido."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se nakon stranice „Prošlost”"
+}

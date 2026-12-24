@@ -1,0 +1,483 @@
+{
+ "id": "pageWishMore",
+ "title": "Нормально, що… / не треба, щоб…",
+ "subtitle": "es normal que, no hace falta que, sin que",
+ "intro": "Бажальну форму (*venga*, *esté*) ти вже знаєш. Тут іще кілька частих випадків, коли вона потрібна: оцінка, потреба, дозвіл та умова.",
+ "sections": [
+  {
+   "title": "Короткий огляд",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es normal que estés cansado.",
+       "Нормально, що ти втомлений."
+      ],
+      [
+       "No hace falta que vengas.",
+       "Не треба, щоб ти приходив."
+      ],
+      [
+       "Deja que los niños jueguen.",
+       "Дозволь дітям гратися."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Усюди є дві частини, з’єднані словом *que*, і в кожній свій виконавець дії. Якщо виконавця не називають, досить неозначеної форми: *Es normal estar cansado.* — Нормально бути втомленим."
+    }
+   ]
+  },
+  {
+   "title": "Слова",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "llorar",
+       "плакати"
+      ],
+      [
+       "terminar",
+       "закінчуватися, закінчувати"
+      ],
+      [
+       "dormir",
+       "спати"
+      ],
+      [
+       "cansado, cansada",
+       "втомлений, втомлена"
+      ],
+      [
+       "raro",
+       "дивно, дивний"
+      ],
+      [
+       "lógico",
+       "логічно, логічний"
+      ],
+      [
+       "necesario",
+       "необхідно, необхідний"
+      ],
+      [
+       "hace falta",
+       "треба, потрібно"
+      ],
+      [
+       "dejar",
+       "дозволяти (також: класти, залишати)"
+      ],
+      [
+       "permitir",
+       "дозволяти, давати дозвіл"
+      ],
+      [
+       "prohibir → *prohíbo*, *prohíbe*",
+       "забороняти"
+      ],
+      [
+       "sorprender",
+       "дивувати"
+      ],
+      [
+       "preocupar",
+       "турбувати, непокоїти"
+      ],
+      [
+       "contestar",
+       "відповідати"
+      ],
+      [
+       "cuidar",
+       "берегти, доглядати"
+      ],
+      [
+       "el móvil",
+       "мобільний телефон"
+      ],
+      [
+       "la reunión",
+       "збори, нарада"
+      ],
+      [
+       "la verdad",
+       "правда"
+      ],
+      [
+       "fumar",
+       "курити"
+      ],
+      [
+       "alguien",
+       "хтось"
+      ],
+      [
+       "temprano",
+       "рано"
+      ],
+      [
+       "llover → *llueva*",
+       "іти (про дощ)"
+      ],
+      [
+       "su",
+       "його, її; свій"
+      ],
+      [
+       "seguro",
+       "точно, напевно (також: безпечний, впевнений)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Оцінка: *es normal que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Після *es* + прикметник + *que*, якщо щось оцінюють, вживають бажальну форму. Так само й тоді, коли це справді відбувається."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*es normal que*",
+       "нормально, що"
+      ],
+      [
+       "*es raro que*",
+       "дивно, що"
+      ],
+      [
+       "*es lógico que*",
+       "логічно, що"
+      ],
+      [
+       "*es probable que*",
+       "ймовірно, що; мабуть"
+      ],
+      [
+       "*es una pena que*",
+       "шкода, що"
+      ],
+      [
+       "*qué bien que*",
+       "як добре, що"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es raro que Ana no conteste.",
+       "Дивно, що Ана не відповідає."
+      ],
+      [
+       "Es probable que llueva mañana.",
+       "Ймовірно, що завтра буде дощ."
+      ],
+      [
+       "¡Qué bien que estés aquí!",
+       "Як добре, що ти тут!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Якщо кажеш, що щось правдиве або зрозуміле, залишається звичайна форма: *es verdad que*, *está claro que*, *seguro que*: *Seguro que Ana viene.* — Ана точно прийде."
+    }
+   ]
+  },
+  {
+   "title": "Потреба: *hace falta que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace falta que*",
+       "треба, щоб"
+      ],
+      [
+       "*no hace falta que*",
+       "не треба, щоб"
+      ],
+      [
+       "*es necesario que*",
+       "необхідно, щоб"
+      ],
+      [
+       "*conviene que*",
+       "бажано, щоб"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace falta que alguien compre pan.",
+       "Треба, щоб хтось купив хліба."
+      ],
+      [
+       "Hace falta comprar leche.",
+       "Треба купити молока."
+      ],
+      [
+       "Conviene que llegues temprano.",
+       "Бажано, щоб ти прийшов рано."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Дозволяти й забороняти",
+   "b": [
+    {
+     "t": "text",
+     "s": "Частіше кажуть коротко: *me, te, le* … + *dejar, permitir, prohibir* + неозначена форма, без прийменника. З *dejar* кажуть також *lo, la*: *La dejo salir.* — Я дозволяю їй вийти. Можна й із *que* та бажальною формою."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi madre no me deja salir.",
+       "Моя мати не дозволяє мені виходити з дому."
+      ],
+      [
+       "Mi madre no deja que los niños salgan.",
+       "Моя мати не дозволяє дітям виходити з дому."
+      ],
+      [
+       "El médico me prohíbe fumar.",
+       "Лікар забороняє мені курити."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "«Заборонено» кажуть з *estar*: *Está prohibido fumar.* — Курити заборонено. На табличках часто пишуть лише *Prohibido fumar*."
+    }
+   ]
+  },
+  {
+   "title": "Почуття: *me sorprende que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ці вислови утворюють так само, як *me gusta que*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me sorprende que*",
+       "мене дивує, що"
+      ],
+      [
+       "*me preocupa que*",
+       "мене турбує, що"
+      ],
+      [
+       "*me molesta que*",
+       "мене дратує, що"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me sorprende que Luis cante tan bien.",
+       "Мене дивує, що Луїс так добре співає."
+      ],
+      [
+       "Me preocupa que el niño no coma.",
+       "Мене турбує, що дитина не їсть."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sin que*, *siempre que*, *en caso de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Після *sin que*, *en caso de que* та *siempre que* (за умови, що) вживають бажальну форму. Після *después de que* її вживають, якщо це ще тільки станеться, так само як після *cuando*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sin que*",
+       "без того, щоб; так, що … не"
+      ],
+      [
+       "*siempre que*",
+       "за умови, що"
+      ],
+      [
+       "*en caso de que*",
+       "у разі якщо"
+      ],
+      [
+       "*después de que*",
+       "після того, як"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana sale sin que su madre la vea.",
+       "Ана виходить так, що мати її не бачить."
+      ],
+      [
+       "Te doy mi móvil siempre que lo cuides.",
+       "Я дам тобі свій мобільний за умови, що ти його берегтимеш."
+      ],
+      [
+       "En caso de que llueva, nos quedamos en casa.",
+       "У разі якщо буде дощ, ми залишимося вдома."
+      ],
+      [
+       "Te llamo después de que termine la reunión.",
+       "Я зателефоную тобі після того, як закінчаться збори."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*siempre que* зі звичайною формою означає «щоразу, коли»: *Siempre que voy a Madrid, veo a Ana.* — Щоразу, коли я їду до Мадрида, я бачуся з Аною."
+    }
+   ]
+  },
+  {
+   "title": "*durmamos*, *pidamos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "У дієсловах на *-ir*, у яких у теперішньому часі змінюється голосний, у бажальній формі зміна є в усіх особах. У формах *nosotros* та *vosotros* стоїть *i* або *u*. Виняток — *venir*: *vengamos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*dormir*",
+      "*pedir*",
+      "*sentir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "tú",
+       "duermas",
+       "pidas",
+       "sientas"
+      ],
+      [
+       "él / ella",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "nosotros",
+       "durmamos",
+       "pidamos",
+       "sintamos"
+      ],
+      [
+       "vosotros",
+       "durmáis",
+       "pidáis",
+       "sintáis"
+      ],
+      [
+       "ellos / ellas",
+       "duerman",
+       "pidan",
+       "sientan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá quiere que durmamos.",
+       "Мама хоче, щоб ми спали."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Зверни увагу",
+   "b": [
+    {
+     "t": "text",
+     "s": "Після *si* (якщо) залишається звичайний теперішній час, а після *en caso de que* та *siempre que* (за умови, що) потрібна бажальна форма: *si llueve*, але *en caso de que llueva*."
+    }
+   ]
+  },
+  {
+   "title": "Переклади",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Дивно, що Пабло немає вдома.",
+       "Es raro que Pablo no esté en casa."
+      ],
+      [
+       "Не треба, щоб ти працював. (з *hacer falta*)",
+       "No hace falta que trabajes."
+      ],
+      [
+       "Нормально, що дитина плаче.",
+       "Es normal que el niño llore."
+      ],
+      [
+       "Мій батько не дозволяє мені співати. (з *dejar*)",
+       "Mi padre no me deja cantar."
+      ],
+      [
+       "Як добре, що ви можете прийти! (друзям)",
+       "¡Qué bien que podáis venir!"
+      ],
+      [
+       "Мене турбує, що дідусь хворий.",
+       "Me preocupa que el abuelo esté enfermo."
+      ],
+      [
+       "Хлопчик виходить так, що вчитель його не бачить.",
+       "El niño sale sin que el profesor lo vea."
+      ],
+      [
+       "Ана точно вдома. (з *seguro*)",
+       "Seguro que Ana está en casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Рекомендовано після сторінки «Сумніви, бажання, почуття, „навіть якщо“»"
+}

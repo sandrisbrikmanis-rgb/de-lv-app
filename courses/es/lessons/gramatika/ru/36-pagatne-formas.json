@@ -1,0 +1,582 @@
+{
+ "id": "pagePastForms",
+ "title": "Прошедшее время: формы, которые меняются",
+ "subtitle": "pidió, durmió, leyó, trajo, resuelto",
+ "intro": "Формы прошедшего времени *canté* и *he cantado* ты уже знаешь. У некоторых частых глаголов в них меняется буква или окончание. Здесь ты увидишь, у каких и когда.",
+ "sections": [
+  {
+   "title": "Краткий обзор",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana pidió un café.",
+       "Ана попросила кофе."
+      ],
+      [
+       "El niño leyó el libro.",
+       "Мальчик прочитал книгу."
+      ],
+      [
+       "El abuelo trajo manzanas.",
+       "Дедушка принёс яблоки."
+      ],
+      [
+       "He resuelto el problema.",
+       "Я решил проблему. (сегодня)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "В первых двух предложениях меняются только формы *él / ella* и *ellos / ellas*. В третьем — все лица. В четвёртом меняется форма после *he, has, ha*."
+    }
+   ]
+  },
+  {
+   "title": "Слова",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pedir",
+       "просить, попросить; заказывать"
+      ],
+      [
+       "dormir",
+       "спать"
+      ],
+      [
+       "traer",
+       "приносить, привозить"
+      ],
+      [
+       "conducir",
+       "водить (машину)"
+      ],
+      [
+       "el juego",
+       "игра"
+      ],
+      [
+       "rápido",
+       "быстро"
+      ],
+      [
+       "ayer",
+       "вчера"
+      ],
+      [
+       "el café",
+       "кофе"
+      ],
+      [
+       "el problema",
+       "проблема"
+      ],
+      [
+       "el ruido",
+       "шум"
+      ],
+      [
+       "la historia",
+       "история, рассказ"
+      ],
+      [
+       "la noticia",
+       "новость, известие"
+      ],
+      [
+       "el paraguas",
+       "зонт"
+      ],
+      [
+       "traducir",
+       "переводить"
+      ],
+      [
+       "construir",
+       "строить"
+      ],
+      [
+       "resolver",
+       "решать, решить (проблему)"
+      ],
+      [
+       "morir",
+       "умирать, умереть"
+      ],
+      [
+       "devolver",
+       "возвращать, отдавать"
+      ],
+      [
+       "descubrir",
+       "открывать (новое), обнаруживать"
+      ],
+      [
+       "mal",
+       "плохо"
+      ],
+      [
+       "el vecino",
+       "сосед"
+      ],
+      [
+       "los abuelos",
+       "бабушка и дедушка"
+      ],
+      [
+       "tarde",
+       "поздно"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*pidió*, *durmió*: глаголы на *-ir*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Если у глагола на *-ir* в настоящем времени меняется гласная (*pido*, *duermo*), то в форме *canté* она меняется только в формах *él / ella* и *ellos / ellas*: *e* становится *i*, а *o* — *u*. Остальные формы правильные. Исключения — *venir* и *decir*: *vino*, *dijo*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*pedir*",
+      "*dormir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "pedí",
+       "dormí"
+      ],
+      [
+       "tú",
+       "pediste",
+       "dormiste"
+      ],
+      [
+       "él / ella",
+       "pidió",
+       "durmió"
+      ],
+      [
+       "nosotros",
+       "pedimos",
+       "dormimos"
+      ],
+      [
+       "vosotros",
+       "pedisteis",
+       "dormisteis"
+      ],
+      [
+       "ellos / ellas",
+       "pidieron",
+       "durmieron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "sentir → *sintió*, *sintieron*",
+       "он почувствовал, они почувствовали"
+      ],
+      [
+       "preferir → *prefirió*, *prefirieron*",
+       "он предпочёл, они предпочли"
+      ],
+      [
+       "servir → *sirvió*, *sirvieron*",
+       "он подал, они подали"
+      ],
+      [
+       "vestirse → *se vistió*, *se vistieron*",
+       "он оделся, они оделись"
+      ],
+      [
+       "morir → *murió*, *murieron*",
+       "он умер, они умерли"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer dormí bien, pero Ana durmió mal.",
+       "Вчера я спал хорошо, а Ана спала плохо."
+      ],
+      [
+       "Los niños pidieron agua.",
+       "Дети попросили воды."
+      ],
+      [
+       "El perro del vecino murió ayer.",
+       "Вчера умерла собака соседа."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cerré*, *conté*: глаголы на *-ar* и *-er*",
+   "b": [
+    {
+     "t": "text",
+     "s": "У глаголов на *-ar* и *-er* изменение, которое есть в настоящем времени, в форме *canté* обычно исчезает: *cierro*, но *cerré*; *cuento*, но *conté*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cerrar: *cierro* → *cerré*",
+       "закрываю → закрыл"
+      ],
+      [
+       "contar: *cuento* → *conté*",
+       "рассказываю → рассказал"
+      ],
+      [
+       "volver: *vuelvo* → *volví*",
+       "возвращаюсь → вернулся"
+      ],
+      [
+       "perder: *pierdo* → *perdí*",
+       "теряю → потерял"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer cerré la ventana.",
+       "Вчера я закрыл окно."
+      ],
+      [
+       "La abuela contó una historia.",
+       "Бабушка рассказала историю."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Самые частые исключения — *tener*, *querer* и *poder*: *tuve*, *tuvo* — у меня был, у него был; *quise*, *quiso* — я захотел, он захотел; *pude*, *pudo* — я смог, он смог."
+    }
+   ]
+  },
+  {
+   "title": "*leyó*, *oyó*: *y* между гласными",
+   "b": [
+    {
+     "t": "text",
+     "s": "Если *-ió* и *-ieron* оказываются после гласной, которая произносится, вместо *i* пишут *y*. Это тоже происходит только в формах *él / ella* и *ellos / ellas*. В остальных формах у глаголов *leer* и *oír* есть знак ударения на *í*: *leíste*, *oíste*. У глагола *construir* в этих формах знака нет: *construiste*; он есть только в *construí* и *construyó*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*leer*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "leí",
+       "oí"
+      ],
+      [
+       "tú",
+       "leíste",
+       "oíste"
+      ],
+      [
+       "él / ella",
+       "leyó",
+       "oyó"
+      ],
+      [
+       "nosotros",
+       "leímos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "leísteis",
+       "oísteis"
+      ],
+      [
+       "ellos / ellas",
+       "leyeron",
+       "oyeron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "creer → *creyó*, *creyeron*",
+       "он поверил, они поверили"
+      ],
+      [
+       "caerse → *se cayó*, *se cayeron*",
+       "он упал, они упали"
+      ],
+      [
+       "construir → *construyó*, *construyeron*",
+       "он построил, они построили"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los padres leyeron la carta.",
+       "Родители прочитали письмо."
+      ],
+      [
+       "Pablo oyó un ruido en la cocina.",
+       "Пабло услышал шум на кухне."
+      ],
+      [
+       "Mi abuelo construyó esta casa.",
+       "Мой дедушка построил этот дом."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*traje*, *traduje*: формы с *j*",
+   "b": [
+    {
+     "t": "text",
+     "s": "У *traer*, *decir* и глаголов на *-ducir* в форме *canté* во всех лицах появляется *j*. В форме *ellos / ellas* окончание *-eron*, а не *-ieron*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*traer*",
+      "*conducir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "traje",
+       "conduje"
+      ],
+      [
+       "tú",
+       "trajiste",
+       "condujiste"
+      ],
+      [
+       "él / ella",
+       "trajo",
+       "condujo"
+      ],
+      [
+       "nosotros",
+       "trajimos",
+       "condujimos"
+      ],
+      [
+       "vosotros",
+       "trajisteis",
+       "condujisteis"
+      ],
+      [
+       "ellos / ellas",
+       "trajeron",
+       "condujeron"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Знака ударения на последней букве здесь нет: *trajo*, *condujo*. Так же и в *hizo*, *tuvo*, *vino*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los abuelos trajeron pan y leche.",
+       "Бабушка и дедушка принесли хлеб и молоко."
+      ],
+      [
+       "Ayer conduje yo.",
+       "Вчера за рулём был я."
+      ],
+      [
+       "Elena tradujo la carta.",
+       "Элена перевела письмо."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*muerto*, *resuelto*: после *he, has, ha*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Самые частые исключения уже были на странице «Прошедшее время». Здесь ещё несколько."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "morir → *muerto*",
+       "умерший, мёртвый"
+      ],
+      [
+       "cubrir → *cubierto*",
+       "покрытый, накрытый"
+      ],
+      [
+       "descubrir → *descubierto*",
+       "открытый (о новом), обнаруженный"
+      ],
+      [
+       "resolver → *resuelto*",
+       "решённый"
+      ],
+      [
+       "devolver → *devuelto*",
+       "возвращённый, отданный"
+      ],
+      [
+       "describir → *descrito*",
+       "описанный"
+      ],
+      [
+       "leer → *leído*",
+       "прочитанный",
+       "со знаком ударения на *í*"
+      ],
+      [
+       "traer → *traído*",
+       "принесённый",
+       "со знаком ударения на *í*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Has devuelto el libro?",
+       "Ты вернул книгу?"
+      ],
+      [
+       "Hemos leído la noticia.",
+       "Мы прочитали новость."
+      ],
+      [
+       "Ana ha traído el paraguas.",
+       "Ана принесла зонт."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Производные глаголы меняются так же, как основные",
+   "b": [
+    {
+     "t": "text",
+     "s": "Если внутри глагола ты видишь знакомый глагол, обычно подходят его формы: *tener* → *tuvo*, поэтому *mantener* → *mantuvo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "poner → *proponer*: *propuso*",
+       "предлагать: он предложил"
+      ],
+      [
+       "tener → *mantener*: *mantuvo*",
+       "сохранять, поддерживать: он сохранил"
+      ],
+      [
+       "hacer → *deshacer*: *deshizo*",
+       "разбирать, разрушать: он разобрал"
+      ],
+      [
+       "volver → *devolver*: *devolvió*",
+       "возвращать, отдавать: он вернул"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis propuso un juego.",
+       "Луис предложил игру."
+      ],
+      [
+       "Ana devolvió la llave.",
+       "Ана вернула ключ."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Переведи",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Дети плохо спали. (вчера)",
+       "Los niños durmieron mal."
+      ],
+      [
+       "Я попросил хлеба. (вчера)",
+       "Pedí pan."
+      ],
+      [
+       "Мария вчера прочитала письмо.",
+       "María leyó la carta ayer."
+      ],
+      [
+       "Вчера они принесли яблоки.",
+       "Ayer trajeron manzanas."
+      ],
+      [
+       "Вчера я рассказал историю.",
+       "Ayer conté una historia."
+      ],
+      [
+       "Дедушка услышал собаку. (вчера)",
+       "El abuelo oyó al perro."
+      ],
+      [
+       "Ты решил проблему? (сегодня)",
+       "¿Has resuelto el problema?"
+      ],
+      [
+       "Дети быстро оделись. (вчера)",
+       "Los niños se vistieron rápido."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Рекомендуется после страницы «Прошедшее время»"
+}

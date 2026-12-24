@@ -1,0 +1,407 @@
+{
+ "id": "pageWishPast",
+ "title": "Я хотел, чтобы ты…",
+ "subtitle": "quería que vinieras, ojalá tuviera, como si",
+ "intro": "Со страницы «Я хочу, чтобы ты…» ты уже знаешь *Quiero que vengas*. Если речь идёт о прошлом или если ты желаешь того, чего нет, нужна другая форма: *vinieras*.",
+ "sections": [
+  {
+   "title": "Краткий обзор",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero que vengas.",
+       "Я хочу, чтобы ты пришёл."
+      ],
+      [
+       "Quería que vinieras.",
+       "Я хотел, чтобы ты пришёл."
+      ],
+      [
+       "¡Ojalá tuviera más tiempo!",
+       "Вот бы у меня было больше времени!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*vengas* — субхунтив настоящего времени, *vinieras* — субхунтив прошедшего времени. По-русски в обоих предложениях стоит «чтобы ты пришёл», а по-испански формы разные."
+    }
+   ]
+  },
+  {
+   "title": "Слова",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "quería",
+       "я хотел, он хотел"
+      ],
+      [
+       "pidió",
+       "он попросил"
+      ],
+      [
+       "esperaba",
+       "я надеялся, он надеялся"
+      ],
+      [
+       "era importante",
+       "было важно"
+      ],
+      [
+       "el médico",
+       "врач"
+      ],
+      [
+       "descansar",
+       "отдыхать"
+      ],
+      [
+       "el tiempo",
+       "время"
+      ],
+      [
+       "más",
+       "больше"
+      ],
+      [
+       "la luz",
+       "свет"
+      ],
+      [
+       "apagar → *apagué*",
+       "выключать → я выключил"
+      ],
+      [
+       "el jefe",
+       "начальник"
+      ],
+      [
+       "rico, rica",
+       "богатый, богатая"
+      ],
+      [
+       "conocer",
+       "знать, быть знакомым (с кем, с чем)"
+      ],
+      [
+       "ojalá",
+       "хоть бы; вот бы"
+      ],
+      [
+       "cerca, más cerca",
+       "близко, ближе"
+      ],
+      [
+       "solo, sola",
+       "один, одна"
+      ],
+      [
+       "llover",
+       "идти (о дожде)"
+      ],
+      [
+       "hace sol",
+       "светит солнце, солнечно"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Как образовать формы",
+   "b": [
+    {
+     "t": "text",
+     "s": "Возьми форму прошедшего времени *ellos*, убери *-ron* и добавь *-ra, -ras, -ra, -ramos, -rais, -ran*: *cantaron* → *cantara*, *comieron* → *comiera*. Формы *yo* и *él / ella* одинаковые."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantara",
+       "comiera",
+       "viviera"
+      ],
+      [
+       "tú",
+       "cantaras",
+       "comieras",
+       "vivieras"
+      ],
+      [
+       "él / ella",
+       "cantara",
+       "comiera",
+       "viviera"
+      ],
+      [
+       "nosotros",
+       "cantáramos",
+       "comiéramos",
+       "viviéramos"
+      ],
+      [
+       "vosotros",
+       "cantarais",
+       "comierais",
+       "vivierais"
+      ],
+      [
+       "ellos / ellas",
+       "cantaran",
+       "comieran",
+       "vivieran"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "То же правило действует и для неправильных глаголов. Исключений нет, нужно только знать форму *ellos*. В форме *nosotros* нужен знак ударения."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser, ir*",
+      "*tener*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "fuera",
+       "tuviera",
+       "viniera"
+      ],
+      [
+       "tú",
+       "fueras",
+       "tuvieras",
+       "vinieras"
+      ],
+      [
+       "él / ella",
+       "fuera",
+       "tuviera",
+       "viniera"
+      ],
+      [
+       "nosotros",
+       "fuéramos",
+       "tuviéramos",
+       "viniéramos"
+      ],
+      [
+       "vosotros",
+       "fuerais",
+       "tuvierais",
+       "vinierais"
+      ],
+      [
+       "ellos / ellas",
+       "fueran",
+       "tuvieran",
+       "vinieran"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "estar: *estuvieron* → *estuviera*",
+       "быть, находиться"
+      ],
+      [
+       "hacer: *hicieron* → *hiciera*",
+       "делать"
+      ],
+      [
+       "poder: *pudieron* → *pudiera*",
+       "мочь"
+      ],
+      [
+       "decir: *dijeron* → *dijera*",
+       "говорить, сказать"
+      ],
+      [
+       "saber: *supieron* → *supiera*",
+       "знать"
+      ],
+      [
+       "dormir: *durmieron* → *durmiera*",
+       "спать"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "В книгах ты встретишь и формы на *-se*: *cantase*, *tuviese*. Они значат то же самое. В разговоре достаточно форм на *-ra*."
+    }
+   ]
+  },
+  {
+   "title": "Я хотел, чтобы…",
+   "b": [
+    {
+     "t": "text",
+     "s": "После тех же слов, после которых говорят *venga* (*querer que*, *pedir que*, *esperar que*, *es importante que*), в прошедшем времени обычно говорят *viniera*. Смотри на первый глагол: *quiero* → *vengas*, *quería* → *vinieras*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quería que los niños durmieran.",
+       "Мать хотела, чтобы дети спали."
+      ],
+      [
+       "Pablo me pidió que le ayudara.",
+       "Пабло попросил, чтобы я ему помог."
+      ],
+      [
+       "El médico me aconsejó que descansara.",
+       "Врач посоветовал мне отдохнуть."
+      ],
+      [
+       "Era importante que Ana lo supiera.",
+       "Было важно, чтобы Ана это знала."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Так же и после *para que* и *antes de que*, если рассказываешь о прошлом:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Apagué la luz para que el niño durmiera.",
+       "Я выключил свет, чтобы ребёнок спал."
+      ],
+      [
+       "Llegamos a casa antes de que lloviera.",
+       "Мы пришли домой до того, как начался дождь."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡Ojalá tuviera!* — вот бы у меня было!",
+   "b": [
+    {
+     "t": "text",
+     "s": "С *ojalá venga* ты надеешься, что так и будет: «хоть бы он пришёл». С *ojalá viniera* ты говоришь, что этого нет или вряд ли будет: «вот бы он пришёл»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga sol mañana!",
+       "Хоть бы завтра было солнечно! (это возможно)"
+      ],
+      [
+       "¡Ojalá fuera rico!",
+       "Вот бы я был богатым! (но это не так)"
+      ],
+      [
+       "¡Ojalá la abuela viviera más cerca!",
+       "Вот бы бабушка жила ближе!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*como si* — как будто",
+   "b": [
+    {
+     "t": "text",
+     "s": "После *como si* употребляют эту же форму, даже если речь идёт о настоящем. По-русски после «как будто» тогда обычно стоит настоящее время: «как будто знает»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis habla como si fuera el jefe.",
+       "Луис говорит так, как будто он начальник."
+      ],
+      [
+       "Me saluda como si me conociera.",
+       "Он здоровается со мной, как будто знает меня."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Обрати внимание",
+   "b": [
+    {
+     "t": "text",
+     "s": "Если оба действия выполняет один и тот же человек, и в прошедшем времени достаточно начальной формы: *Quería venir.* — Я хотел прийти."
+    },
+    {
+     "t": "text",
+     "s": "После *sabía que* (я знал, что) и *vi que* (я увидел, что) эту форму не употребляют: *Sabía que Ana estaba en casa.* — Я знал, что Ана дома."
+    }
+   ]
+  },
+  {
+   "title": "Переведи",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Я хотел, чтобы ты мне помог.",
+       "Quería que me ayudaras."
+      ],
+      [
+       "Учитель хотел, чтобы мы учились.",
+       "El profesor quería que estudiáramos."
+      ],
+      [
+       "Вот бы у меня была собака! (но её нет)",
+       "¡Ojalá tuviera un perro!"
+      ],
+      [
+       "Ана поёт так, как будто она одна.",
+       "Ana canta como si estuviera sola."
+      ],
+      [
+       "Я открыл дверь, чтобы кот вышел. (вчера)",
+       "Abrí la puerta para que saliera el gato."
+      ],
+      [
+       "Было важно, чтобы ты пришёл.",
+       "Era importante que vinieras."
+      ],
+      [
+       "Я хотел петь.",
+       "Quería cantar."
+      ],
+      [
+       "Вот бы я это знал! (но не знаю)",
+       "¡Ojalá lo supiera!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Рекомендуется после страниц «Прошедшее время: формы, которые меняются», «Когда, чтобы, прежде чем» и «Сомнение, желание, чувства, „даже если“»"
+}

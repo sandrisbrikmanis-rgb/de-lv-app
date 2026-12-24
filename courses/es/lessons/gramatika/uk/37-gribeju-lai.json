@@ -1,0 +1,407 @@
+{
+ "id": "pageWishPast",
+ "title": "Я хотів, щоб ти…",
+ "subtitle": "quería que vinieras, ojalá tuviera, como si",
+ "intro": "Зі сторінки «Я хочу, щоб ти…» ти вже знаєш речення *Quiero que vengas*. Якщо йдеться про минуле або якщо ти бажаєш чогось, чого немає, потрібна інша форма: *vinieras*.",
+ "sections": [
+  {
+   "title": "Короткий огляд",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero que vengas.",
+       "Я хочу, щоб ти прийшов."
+      ],
+      [
+       "Quería que vinieras.",
+       "Я хотів, щоб ти прийшов."
+      ],
+      [
+       "¡Ojalá tuviera más tiempo!",
+       "Якби ж у мене було більше часу!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*vengas* — це бажальна форма в теперішньому часі, *vinieras* — бажальна форма в минулому. Українською після «щоб» в обох реченнях стоїть те саме «прийшов», а час видно лише з першого дієслова: «хочу» чи «хотів». Іспанською змінюється й друге дієслово."
+    }
+   ]
+  },
+  {
+   "title": "Слова",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "quería",
+       "я хотів, він хотів"
+      ],
+      [
+       "pidió",
+       "він попросив"
+      ],
+      [
+       "esperaba",
+       "я сподівався, він сподівався"
+      ],
+      [
+       "era importante",
+       "було важливо"
+      ],
+      [
+       "el médico",
+       "лікар"
+      ],
+      [
+       "descansar",
+       "відпочивати"
+      ],
+      [
+       "el tiempo",
+       "час"
+      ],
+      [
+       "más",
+       "більше"
+      ],
+      [
+       "la luz",
+       "світло"
+      ],
+      [
+       "apagar → *apagué*",
+       "вимикати → я вимкнув"
+      ],
+      [
+       "el jefe",
+       "начальник"
+      ],
+      [
+       "rico, rica",
+       "багатий, багата"
+      ],
+      [
+       "conocer",
+       "знати, бути знайомим"
+      ],
+      [
+       "ojalá",
+       "хоч би, якби ж"
+      ],
+      [
+       "cerca, más cerca",
+       "близько, ближче"
+      ],
+      [
+       "solo, sola",
+       "сам, сама"
+      ],
+      [
+       "llover",
+       "іти (про дощ)"
+      ],
+      [
+       "hace sol",
+       "світить сонце"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Як утворювати форми",
+   "b": [
+    {
+     "t": "text",
+     "s": "Візьми форму минулого часу *ellos*, відкинь *-ron* і додай *-ra, -ras, -ra, -ramos, -rais, -ran*: *cantaron* → *cantara*, *comieron* → *comiera*. Форми *yo* та *él / ella* однакові."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantara",
+       "comiera",
+       "viviera"
+      ],
+      [
+       "tú",
+       "cantaras",
+       "comieras",
+       "vivieras"
+      ],
+      [
+       "él / ella",
+       "cantara",
+       "comiera",
+       "viviera"
+      ],
+      [
+       "nosotros",
+       "cantáramos",
+       "comiéramos",
+       "viviéramos"
+      ],
+      [
+       "vosotros",
+       "cantarais",
+       "comierais",
+       "vivierais"
+      ],
+      [
+       "ellos / ellas",
+       "cantaran",
+       "comieran",
+       "vivieran"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Те саме правило діє і для неправильних дієслів. Винятків немає, треба лише знати форму *ellos*. У формі *nosotros* потрібен знак наголосу."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser, ir*",
+      "*tener*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "fuera",
+       "tuviera",
+       "viniera"
+      ],
+      [
+       "tú",
+       "fueras",
+       "tuvieras",
+       "vinieras"
+      ],
+      [
+       "él / ella",
+       "fuera",
+       "tuviera",
+       "viniera"
+      ],
+      [
+       "nosotros",
+       "fuéramos",
+       "tuviéramos",
+       "viniéramos"
+      ],
+      [
+       "vosotros",
+       "fuerais",
+       "tuvierais",
+       "vinierais"
+      ],
+      [
+       "ellos / ellas",
+       "fueran",
+       "tuvieran",
+       "vinieran"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "estar: *estuvieron* → *estuviera*",
+       "бути, перебувати"
+      ],
+      [
+       "hacer: *hicieron* → *hiciera*",
+       "робити"
+      ],
+      [
+       "poder: *pudieron* → *pudiera*",
+       "могти"
+      ],
+      [
+       "decir: *dijeron* → *dijera*",
+       "казати"
+      ],
+      [
+       "saber: *supieron* → *supiera*",
+       "знати"
+      ],
+      [
+       "dormir: *durmieron* → *durmiera*",
+       "спати"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "У книжках ти побачиш також форми на *-se*: *cantase*, *tuviese*. Вони означають те саме. У розмові досить форм на *-ra*."
+    }
+   ]
+  },
+  {
+   "title": "Я хотів, щоб…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Після тих самих слів, після яких кажуть *venga* (*querer que*, *pedir que*, *esperar que*, *es importante que*), у минулому зазвичай кажуть *viniera*. Дивися на перше дієслово: *quiero* → *vengas*, *quería* → *vinieras*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quería que los niños durmieran.",
+       "Мати хотіла, щоб діти спали."
+      ],
+      [
+       "Pablo me pidió que le ayudara.",
+       "Пабло попросив, щоб я йому допоміг."
+      ],
+      [
+       "El médico me aconsejó que descansara.",
+       "Лікар порадив мені відпочити."
+      ],
+      [
+       "Era importante que Ana lo supiera.",
+       "Було важливо, щоб Ана це знала."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Так само після *para que* та *antes de que*, якщо розповідають про минуле:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Apagué la luz para que el niño durmiera.",
+       "Я вимкнув світло, щоб дитина спала."
+      ],
+      [
+       "Llegamos a casa antes de que lloviera.",
+       "Ми прийшли додому, перш ніж почався дощ."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡Ojalá tuviera!* — якби ж у мене було!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Кажучи *ojalá venga*, ти сподіваєшся, що так буде. Кажучи *ojalá viniera*, ти даєш зрозуміти, що цього немає або навряд чи буде. Українською перше часто передає «хоч би», а друге — «якби ж»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga sol mañana!",
+       "Хоч би завтра світило сонце! (це можливо)"
+      ],
+      [
+       "¡Ojalá fuera rico!",
+       "Якби ж я був багатий! (але я не багатий)"
+      ],
+      [
+       "¡Ojalá la abuela viviera más cerca!",
+       "Якби ж бабуся жила ближче!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*como si* — ніби",
+   "b": [
+    {
+     "t": "text",
+     "s": "Після *como si* вживають цю саму форму, навіть якщо йдеться про теперішнє."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis habla como si fuera el jefe.",
+       "Луїс говорить так, ніби він начальник."
+      ],
+      [
+       "Me saluda como si me conociera.",
+       "Він вітається зі мною так, ніби мене знає."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Зверни увагу",
+   "b": [
+    {
+     "t": "text",
+     "s": "Якщо обидві дії виконує одна й та сама людина, у минулому теж досить неозначеної форми: *Quería venir.* — Я хотів прийти."
+    },
+    {
+     "t": "text",
+     "s": "Після *sabía que* (я знав, що) та *vi que* (я побачив, що) цієї форми не вживають: *Sabía que Ana estaba en casa.* — Я знав, що Ана вдома."
+    }
+   ]
+  },
+  {
+   "title": "Переклади",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Я хотів, щоб ти мені допоміг.",
+       "Quería que me ayudaras."
+      ],
+      [
+       "Учитель хотів, щоб ми вчилися.",
+       "El profesor quería que estudiáramos."
+      ],
+      [
+       "Якби ж у мене був собака! (але його немає)",
+       "¡Ojalá tuviera un perro!"
+      ],
+      [
+       "Ана співає так, ніби вона зовсім сама.",
+       "Ana canta como si estuviera sola."
+      ],
+      [
+       "Я відчинив двері, щоб кіт вийшов. (ідеться про вчора)",
+       "Abrí la puerta para que saliera el gato."
+      ],
+      [
+       "Було важливо, щоб ти прийшов.",
+       "Era importante que vinieras."
+      ],
+      [
+       "Я хотів співати.",
+       "Quería cantar."
+      ],
+      [
+       "Якби ж я це знав! (але не знаю)",
+       "¡Ojalá lo supiera!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Рекомендовано після сторінок «Минулий час: форми зі змінами», «Коли, щоб, перш ніж» та «Сумніви, бажання, почуття, „навіть якщо“»"
+}

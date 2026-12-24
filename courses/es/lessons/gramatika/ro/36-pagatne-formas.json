@@ -1,0 +1,582 @@
+{
+ "id": "pagePastForms",
+ "title": "Trecutul: forme care se schimbă",
+ "subtitle": "pidió, durmió, leyó, trajo, resuelto",
+ "intro": "Formele de trecut *canté* și *he cantado* le știi deja. La unele verbe folosite des se schimbă o literă sau terminația. Aici vezi la care și când.",
+ "sections": [
+  {
+   "title": "Rezumat",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana pidió un café.",
+       "Ana a cerut o cafea."
+      ],
+      [
+       "El niño leyó el libro.",
+       "Băiatul a citit cartea."
+      ],
+      [
+       "El abuelo trajo manzanas.",
+       "Bunicul a adus mere."
+      ],
+      [
+       "He resuelto el problema.",
+       "Am rezolvat problema. (azi, deja)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "În primele două propoziții se schimbă doar formele pentru *él / ella* și *ellos / ellas*. În a treia se schimbă toate persoanele. În a patra se schimbă forma de după *he, has, ha*."
+    }
+   ]
+  },
+  {
+   "title": "Cuvinte",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pedir",
+       "a cere, a ruga"
+      ],
+      [
+       "dormir",
+       "a dormi"
+      ],
+      [
+       "traer",
+       "a aduce"
+      ],
+      [
+       "conducir",
+       "a conduce (mașina)"
+      ],
+      [
+       "el juego",
+       "joc"
+      ],
+      [
+       "rápido",
+       "repede"
+      ],
+      [
+       "ayer",
+       "ieri"
+      ],
+      [
+       "el café",
+       "cafea"
+      ],
+      [
+       "el problema",
+       "problemă"
+      ],
+      [
+       "el ruido",
+       "zgomot"
+      ],
+      [
+       "la historia",
+       "poveste, întâmplare"
+      ],
+      [
+       "la noticia",
+       "știre, veste"
+      ],
+      [
+       "el paraguas",
+       "umbrelă"
+      ],
+      [
+       "traducir",
+       "a traduce"
+      ],
+      [
+       "construir",
+       "a construi"
+      ],
+      [
+       "resolver",
+       "a rezolva"
+      ],
+      [
+       "morir",
+       "a muri"
+      ],
+      [
+       "devolver",
+       "a da înapoi, a returna"
+      ],
+      [
+       "descubrir",
+       "a descoperi"
+      ],
+      [
+       "mal",
+       "rău, prost"
+      ],
+      [
+       "el vecino",
+       "vecin"
+      ],
+      [
+       "los abuelos",
+       "bunici"
+      ],
+      [
+       "tarde",
+       "târziu"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*pidió*, *durmió*: verbele în *-ir*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dacă la un verb în *-ir* se schimbă vocala la prezent (*pido*, *duermo*), în forma de trecut *canté* ea se schimbă doar la *él / ella* și *ellos / ellas*: *e* devine *i*, iar *o* devine *u*. Celelalte forme sunt regulate. Excepții sunt *venir* și *decir*: *vino*, *dijo*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*pedir*",
+      "*dormir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "pedí",
+       "dormí"
+      ],
+      [
+       "tú",
+       "pediste",
+       "dormiste"
+      ],
+      [
+       "él / ella",
+       "pidió",
+       "durmió"
+      ],
+      [
+       "nosotros",
+       "pedimos",
+       "dormimos"
+      ],
+      [
+       "vosotros",
+       "pedisteis",
+       "dormisteis"
+      ],
+      [
+       "ellos / ellas",
+       "pidieron",
+       "durmieron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "sentir → *sintió*, *sintieron*",
+       "el a simțit, ei au simțit"
+      ],
+      [
+       "preferir → *prefirió*, *prefirieron*",
+       "el a preferat, ei au preferat"
+      ],
+      [
+       "servir → *sirvió*, *sirvieron*",
+       "el a servit, ei au servit"
+      ],
+      [
+       "vestirse → *se vistió*, *se vistieron*",
+       "el s-a îmbrăcat, ei s-au îmbrăcat"
+      ],
+      [
+       "morir → *murió*, *murieron*",
+       "el a murit, ei au murit"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer dormí bien, pero Ana durmió mal.",
+       "Ieri eu am dormit bine, dar Ana a dormit prost."
+      ],
+      [
+       "Los niños pidieron agua.",
+       "Copiii au cerut apă."
+      ],
+      [
+       "El perro del vecino murió ayer.",
+       "Ieri a murit câinele vecinului."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cerré*, *conté*: verbele în *-ar* și *-er*",
+   "b": [
+    {
+     "t": "text",
+     "s": "La verbele în *-ar* și *-er*, schimbarea de la prezent dispare de obicei în forma de trecut *canté*: *cierro*, dar *cerré*; *cuento*, dar *conté*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cerrar: *cierro* → *cerré*",
+       "închid → am închis"
+      ],
+      [
+       "contar: *cuento* → *conté*",
+       "povestesc → am povestit"
+      ],
+      [
+       "volver: *vuelvo* → *volví*",
+       "mă întorc → m-am întors"
+      ],
+      [
+       "perder: *pierdo* → *perdí*",
+       "pierd → am pierdut"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer cerré la ventana.",
+       "Ieri am închis fereastra."
+      ],
+      [
+       "La abuela contó una historia.",
+       "Bunica a spus o poveste."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Cele mai frecvente excepții sunt *tener*, *querer* și *poder*: *tuve*, *tuvo* — am avut, el a avut; *quise*, *quiso* — am vrut, el a vrut; *pude*, *pudo* — am putut, el a putut."
+    }
+   ]
+  },
+  {
+   "title": "*leyó*, *oyó*: *y* între vocale",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dacă *-ió* și *-ieron* ajung după o vocală care se pronunță, în loc de *i* se scrie *y*. Și asta se întâmplă doar la *él / ella* și *ellos / ellas*. La celelalte forme, *leer* și *oír* au accent grafic pe *í*: *leíste*, *oíste*. *construir* nu are accent la aceste forme: *construiste*; îl au doar *construí* și *construyó*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*leer*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "leí",
+       "oí"
+      ],
+      [
+       "tú",
+       "leíste",
+       "oíste"
+      ],
+      [
+       "él / ella",
+       "leyó",
+       "oyó"
+      ],
+      [
+       "nosotros",
+       "leímos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "leísteis",
+       "oísteis"
+      ],
+      [
+       "ellos / ellas",
+       "leyeron",
+       "oyeron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "creer → *creyó*, *creyeron*",
+       "el a crezut, ei au crezut"
+      ],
+      [
+       "caerse → *se cayó*, *se cayeron*",
+       "el a căzut, ei au căzut"
+      ],
+      [
+       "construir → *construyó*, *construyeron*",
+       "el a construit, ei au construit"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los padres leyeron la carta.",
+       "Părinții au citit scrisoarea."
+      ],
+      [
+       "Pablo oyó un ruido en la cocina.",
+       "Pablo a auzit un zgomot în bucătărie."
+      ],
+      [
+       "Mi abuelo construyó esta casa.",
+       "Bunicul meu a construit această casă."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*traje*, *traduje*: forme cu *j*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*traer*, *decir* și verbele în *-ducir* primesc *j* la toate persoanele în forma de trecut *canté*. La *ellos / ellas*, terminația este *-eron*, nu *-ieron*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*traer*",
+      "*conducir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "traje",
+       "conduje"
+      ],
+      [
+       "tú",
+       "trajiste",
+       "condujiste"
+      ],
+      [
+       "él / ella",
+       "trajo",
+       "condujo"
+      ],
+      [
+       "nosotros",
+       "trajimos",
+       "condujimos"
+      ],
+      [
+       "vosotros",
+       "trajisteis",
+       "condujisteis"
+      ],
+      [
+       "ellos / ellas",
+       "trajeron",
+       "condujeron"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Aici ultima literă nu are accent grafic: *trajo*, *condujo*. La fel este la *hizo*, *tuvo*, *vino*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los abuelos trajeron pan y leche.",
+       "Bunicii au adus pâine și lapte."
+      ],
+      [
+       "Ayer conduje yo.",
+       "Ieri am condus eu."
+      ],
+      [
+       "Elena tradujo la carta.",
+       "Elena a tradus scrisoarea."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*muerto*, *resuelto*: după *he, has, ha*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Cele mai frecvente excepții au fost deja în pagina „Trecutul”. Aici sunt încă vreo câteva."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "morir → *muerto*",
+       "mort (a murit)"
+      ],
+      [
+       "cubrir → *cubierto*",
+       "acoperit"
+      ],
+      [
+       "descubrir → *descubierto*",
+       "descoperit"
+      ],
+      [
+       "resolver → *resuelto*",
+       "rezolvat"
+      ],
+      [
+       "devolver → *devuelto*",
+       "dat înapoi, returnat"
+      ],
+      [
+       "describir → *descrito*",
+       "descris"
+      ],
+      [
+       "leer → *leído*",
+       "citit",
+       "cu accent grafic pe *í*"
+      ],
+      [
+       "traer → *traído*",
+       "adus",
+       "cu accent grafic pe *í*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Has devuelto el libro?",
+       "Ai dat cartea înapoi? (azi)"
+      ],
+      [
+       "Hemos leído la noticia.",
+       "Am citit știrea. (noi, azi)"
+      ],
+      [
+       "Ana ha traído el paraguas.",
+       "Ana a adus umbrela. (azi)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Verbele derivate se schimbă ca verbul de bază",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dacă într-un verb recunoști un alt verb pe care îl știi, de obicei i se potrivesc și formele: *tener* → *tuvo*, deci *mantener* → *mantuvo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "poner → *proponer*: *propuso*",
+       "a propune: el a propus"
+      ],
+      [
+       "tener → *mantener*: *mantuvo*",
+       "a menține, a păstra: el a menținut"
+      ],
+      [
+       "hacer → *deshacer*: *deshizo*",
+       "a desface, a strica: el a desfăcut"
+      ],
+      [
+       "volver → *devolver*: *devolvió*",
+       "a da înapoi: el a dat înapoi"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis propuso un juego.",
+       "Luis a propus un joc."
+      ],
+      [
+       "Ana devolvió la llave.",
+       "Ana a dat cheia înapoi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tradu",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Copiii au dormit prost. (ieri)",
+       "Los niños durmieron mal."
+      ],
+      [
+       "Am cerut pâine. (eu, ieri)",
+       "Pedí pan."
+      ],
+      [
+       "María a citit scrisoarea ieri.",
+       "María leyó la carta ayer."
+      ],
+      [
+       "Ieri ei au adus mere.",
+       "Ayer trajeron manzanas."
+      ],
+      [
+       "Ieri am spus o poveste. (eu; cu *contar*)",
+       "Ayer conté una historia."
+      ],
+      [
+       "Bunicul a auzit câinele. (ieri)",
+       "El abuelo oyó al perro."
+      ],
+      [
+       "Ai rezolvat problema? (azi, deja)",
+       "¿Has resuelto el problema?"
+      ],
+      [
+       "Copiii s-au îmbrăcat repede. (ieri)",
+       "Los niños se vistieron rápido."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recomandat după pagina „Trecutul”"
+}

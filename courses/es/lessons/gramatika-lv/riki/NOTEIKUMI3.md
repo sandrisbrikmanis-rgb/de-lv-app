@@ -12,3 +12,5 @@
    Skaidrojumā „tas/to” par *lo* un *eso* esi precīzs.
 5. Kartītēm (`[kartīte]`) viena skaidra atbilde: ja <l> nerāda dzimti, tu/Jūs, laiku (piem., pabeigta pagātne pret *he cantado*), darītāju vai izvēlēto izteicienu, saglabā vai pieliec īsu norādi iekavās.
 6. Beigās pārlasi VISU `<l>-view3.txt` pret spāņu teikumu un izlabo kalkus (labo `<l>-n3.txt`, vēlreiz apv3.py). `<l>.txt` pats nelabo. Tīmekli un git nelieto, palīgus nelaid, citus failus nemaini. Atbildi ļoti īsi: rindu skaits, ko pielāgoji, šaubas (numuri).
+**Papildus (atrasts angļu valodā):** 2783 un 2785 „labs / slikts iemesls” (*gracias a* / *por culpa de*) — nedrīkst nozīmēt „pamatots / nepārliecinošs iemesls”; domāts: iemesls, kas devis ko labu / ko sliktu. 2833 *la fiebre* nav gaisa temperatūra.
+**LV precizēts 15:00:** 2489 (*construí*, *construyó* ir ar zīmi, *construiste* bez), 2783/2785 („kaut kas labs / slikts” = iemesls bija kaut kas labs / slikts), 2869 (parasti *va*, nevis vienmēr). Tulkojumam jāatbilst jaunajam LV tekstam.

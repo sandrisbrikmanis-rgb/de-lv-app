@@ -1,0 +1,483 @@
+{
+ "id": "pageWishMore",
+ "title": "Je normální, že… / není třeba, aby…",
+ "subtitle": "es normal que, no hace falta que, sin que",
+ "intro": "Subjunktiv (*venga*, *esté*) už znáš. Tady je několik dalších častých případů, kdy je potřeba: hodnocení, nutnost, dovolení a podmínka.",
+ "sections": [
+  {
+   "title": "Krátký přehled",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es normal que estés cansado.",
+       "Je normální, že jsi unavený."
+      ],
+      [
+       "No hace falta que vengas.",
+       "Není třeba, abys přišel."
+      ],
+      [
+       "Deja que los niños jueguen.",
+       "Nech děti, ať si hrají."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Všude jsou dvě části spojené slovem *que* a v každé je jiný činitel. Není-li činitel jmenován, stačí infinitiv: *Es normal estar cansado.* — Je normální být unavený."
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "llorar",
+       "plakat"
+      ],
+      [
+       "terminar",
+       "skončit, dokončit"
+      ],
+      [
+       "dormir",
+       "spát"
+      ],
+      [
+       "cansado, cansada",
+       "unavený, unavená"
+      ],
+      [
+       "raro",
+       "zvláštní, divný"
+      ],
+      [
+       "lógico",
+       "logický, logické"
+      ],
+      [
+       "necesario",
+       "nutný, nutné"
+      ],
+      [
+       "hace falta",
+       "je třeba, je potřeba"
+      ],
+      [
+       "dejar",
+       "nechat, dovolit (také: odložit, zanechat)"
+      ],
+      [
+       "permitir",
+       "dovolit, povolit"
+      ],
+      [
+       "prohibir → *prohíbo*, *prohíbe*",
+       "zakázat"
+      ],
+      [
+       "sorprender",
+       "překvapit"
+      ],
+      [
+       "preocupar",
+       "dělat starosti, znepokojovat"
+      ],
+      [
+       "contestar",
+       "odpovědět"
+      ],
+      [
+       "cuidar",
+       "pečovat o, dávat pozor na"
+      ],
+      [
+       "el móvil",
+       "mobil"
+      ],
+      [
+       "la reunión",
+       "schůze, schůzka"
+      ],
+      [
+       "la verdad",
+       "pravda"
+      ],
+      [
+       "fumar",
+       "kouřit"
+      ],
+      [
+       "alguien",
+       "někdo"
+      ],
+      [
+       "temprano",
+       "brzy, časně"
+      ],
+      [
+       "llover → *llueva*",
+       "pršet"
+      ],
+      [
+       "su",
+       "jeho, její; svůj"
+      ],
+      [
+       "seguro",
+       "určitě (také: bezpečný, jistý)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hodnocení: *es normal que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Když něco hodnotíš, používá se po *es* + přídavné jméno + *que* subjunktiv. Je to tak i tehdy, když se to opravdu děje."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*es normal que*",
+       "je normální, že"
+      ],
+      [
+       "*es raro que*",
+       "je zvláštní, že"
+      ],
+      [
+       "*es lógico que*",
+       "je logické, že"
+      ],
+      [
+       "*es probable que*",
+       "je pravděpodobné, že; nejspíš"
+      ],
+      [
+       "*es una pena que*",
+       "je škoda, že"
+      ],
+      [
+       "*qué bien que*",
+       "jak dobře, že"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es raro que Ana no conteste.",
+       "Je zvláštní, že Ana neodpovídá."
+      ],
+      [
+       "Es probable que llueva mañana.",
+       "Je pravděpodobné, že zítra bude pršet."
+      ],
+      [
+       "¡Qué bien que estés aquí!",
+       "Jak dobře, že jsi tady!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Říkáš-li, že je něco pravda nebo že je to jasné, zůstává běžný tvar: *es verdad que*, *está claro que*, *seguro que*: *Seguro que Ana viene.* — Ana určitě přijde."
+    }
+   ]
+  },
+  {
+   "title": "Nutnost: *hace falta que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace falta que*",
+       "je třeba, aby"
+      ],
+      [
+       "*no hace falta que*",
+       "není třeba, aby"
+      ],
+      [
+       "*es necesario que*",
+       "je nutné, aby"
+      ],
+      [
+       "*conviene que*",
+       "je vhodné, aby"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace falta que alguien compre pan.",
+       "Je třeba, aby někdo koupil chléb."
+      ],
+      [
+       "Hace falta comprar leche.",
+       "Je třeba koupit mléko."
+      ],
+      [
+       "Conviene que llegues temprano.",
+       "Je vhodné, abys přišel brzy. (ne pozdě)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dovolit a zakázat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Častěji se používá kratší konstrukce: *me, te, le* … + *dejar, permitir, prohibir* + infinitiv, bez předložky. U *dejar* se říká i *lo, la*: *La dejo salir.* — Dovoluji jí jít ven. Je možné i *que* se subjunktivem."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi madre no me deja salir.",
+       "Moje matka mi nedovoluje chodit ven."
+      ],
+      [
+       "Mi madre no deja que los niños salgan.",
+       "Moje matka nedovoluje, aby děti chodily ven."
+      ],
+      [
+       "El médico me prohíbe fumar.",
+       "Lékař mi zakazuje kouřit."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Je zakázáno“ se říká s *estar*: *Está prohibido fumar.* — Je zakázáno kouřit. Na cedulích bývá často jen *Prohibido fumar*."
+    }
+   ]
+  },
+  {
+   "title": "Pocity: *me sorprende que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tyto výrazy se tvoří stejně jako *me gusta que*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me sorprende que*",
+       "překvapuje mě, že"
+      ],
+      [
+       "*me preocupa que*",
+       "dělá mi starosti, že"
+      ],
+      [
+       "*me molesta que*",
+       "vadí mi, že"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me sorprende que Luis cante tan bien.",
+       "Překvapuje mě, že Luis tak dobře zpívá."
+      ],
+      [
+       "Me preocupa que el niño no coma.",
+       "Dělá mi starosti, že dítě nejí."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sin que*, *siempre que*, *en caso de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *sin que*, *en caso de que* a *siempre que* (jen pokud) se používá subjunktiv. Po *después de que* se používá, když se to teprve stane, stejně jako po *cuando*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sin que*",
+       "aniž by"
+      ],
+      [
+       "*siempre que*",
+       "jen pokud, pod podmínkou, že"
+      ],
+      [
+       "*en caso de que*",
+       "v případě, že"
+      ],
+      [
+       "*después de que*",
+       "poté, co"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana sale sin que su madre la vea.",
+       "Ana odchází, aniž by ji matka viděla."
+      ],
+      [
+       "Te doy mi móvil siempre que lo cuides.",
+       "Dám ti svůj mobil, ale jen pokud na něj budeš dávat pozor."
+      ],
+      [
+       "En caso de que llueva, nos quedamos en casa.",
+       "V případě, že bude pršet, zůstaneme doma."
+      ],
+      [
+       "Te llamo después de que termine la reunión.",
+       "Zavolám ti poté, co skončí schůze."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*siempre que* s běžným tvarem znamená „pokaždé, když“: *Siempre que voy a Madrid, veo a Ana.* — Pokaždé, když jedu do Madridu, setkám se s Anou."
+    }
+   ]
+  },
+  {
+   "title": "*durmamos*, *pidamos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "U sloves na *-ir*, u kterých se v přítomném čase mění samohláska, je v subjunktivu změna ve všech osobách. Ve tvarech *nosotros* a *vosotros* je *i* nebo *u*. Výjimkou je *venir*: *vengamos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*dormir*",
+      "*pedir*",
+      "*sentir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "tú",
+       "duermas",
+       "pidas",
+       "sientas"
+      ],
+      [
+       "él / ella",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "nosotros",
+       "durmamos",
+       "pidamos",
+       "sintamos"
+      ],
+      [
+       "vosotros",
+       "durmáis",
+       "pidáis",
+       "sintáis"
+      ],
+      [
+       "ellos / ellas",
+       "duerman",
+       "pidan",
+       "sientan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá quiere que durmamos.",
+       "Maminka chce, abychom spali."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *si* (jestli) zůstává běžný přítomný čas, ale po *en caso de que* a *siempre que* (jen pokud) je třeba subjunktiv: *si llueve*, ale *en caso de que llueva*."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Je zvláštní, že Pablo není doma.",
+       "Es raro que Pablo no esté en casa."
+      ],
+      [
+       "Není třeba, abys pracoval. (s *hacer falta*)",
+       "No hace falta que trabajes."
+      ],
+      [
+       "Je normální, že dítě pláče.",
+       "Es normal que el niño llore."
+      ],
+      [
+       "Můj otec mi nedovoluje zpívat. (s *dejar*)",
+       "Mi padre no me deja cantar."
+      ],
+      [
+       "Jak dobře, že můžete přijít! (přátelům)",
+       "¡Qué bien que podáis venir!"
+      ],
+      [
+       "Dělá mi starosti, že je dědeček nemocný.",
+       "Me preocupa que el abuelo esté enfermo."
+      ],
+      [
+       "Chlapec odchází, aniž by ho učitel viděl.",
+       "El niño sale sin que el profesor lo vea."
+      ],
+      [
+       "Ana je určitě doma. (se slovem *seguro*)",
+       "Seguro que Ana está en casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po stránce „Pochybnosti, přání, pocity, ‚i kdyby‘“"
+}

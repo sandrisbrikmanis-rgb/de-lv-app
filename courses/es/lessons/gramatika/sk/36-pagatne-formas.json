@@ -1,0 +1,582 @@
+{
+ "id": "pagePastForms",
+ "title": "Minulý čas: tvary, ktoré sa menia",
+ "subtitle": "pidió, durmió, leyó, trajo, resuelto",
+ "intro": "Minulé tvary *canté* a *he cantado* už poznáš. Pri niektorých často používaných slovesách sa v nich mení písmeno alebo prípona. Tu uvidíš, pri ktorých a kedy.",
+ "sections": [
+  {
+   "title": "Krátky prehľad",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana pidió un café.",
+       "Ana si vypýtala kávu."
+      ],
+      [
+       "El niño leyó el libro.",
+       "Chlapec prečítal knihu."
+      ],
+      [
+       "El abuelo trajo manzanas.",
+       "Starý otec priniesol jablká."
+      ],
+      [
+       "He resuelto el problema.",
+       "Vyriešil som ten problém. (dnes, už)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V prvých dvoch vetách sa menia len tvary *él / ella* a *ellos / ellas*. V tretej sa menia všetky osoby. Vo štvrtej sa mení tvar po *he, has, ha*."
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pedir",
+       "pýtať si, prosiť o"
+      ],
+      [
+       "dormir",
+       "spať"
+      ],
+      [
+       "traer",
+       "priniesť, priviezť"
+      ],
+      [
+       "conducir",
+       "šoférovať (auto)"
+      ],
+      [
+       "el juego",
+       "hra"
+      ],
+      [
+       "rápido",
+       "rýchlo"
+      ],
+      [
+       "ayer",
+       "včera"
+      ],
+      [
+       "el café",
+       "káva"
+      ],
+      [
+       "el problema",
+       "problém"
+      ],
+      [
+       "el ruido",
+       "hluk"
+      ],
+      [
+       "la historia",
+       "príbeh"
+      ],
+      [
+       "la noticia",
+       "správa, novinka"
+      ],
+      [
+       "el paraguas",
+       "dáždnik"
+      ],
+      [
+       "traducir",
+       "prekladať"
+      ],
+      [
+       "construir",
+       "stavať"
+      ],
+      [
+       "resolver",
+       "vyriešiť"
+      ],
+      [
+       "morir",
+       "zomrieť"
+      ],
+      [
+       "devolver",
+       "vrátiť (niečo)"
+      ],
+      [
+       "descubrir",
+       "objaviť, odhaliť"
+      ],
+      [
+       "mal",
+       "zle"
+      ],
+      [
+       "el vecino",
+       "sused"
+      ],
+      [
+       "los abuelos",
+       "starí rodičia"
+      ],
+      [
+       "tarde",
+       "neskoro"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*pidió*, *durmió*: slovesá na *-ir*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ak sa pri slovese na *-ir* v prítomnom čase mení samohláska (*pido*, *duermo*), v tvare *canté* sa mení len pri *él / ella* a *ellos / ellas*: *e* sa mení na *i* a *o* na *u*. Ostatné tvary sú pravidelné. Výnimkou sú *venir* a *decir*: *vino*, *dijo*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*pedir*",
+      "*dormir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "pedí",
+       "dormí"
+      ],
+      [
+       "tú",
+       "pediste",
+       "dormiste"
+      ],
+      [
+       "él / ella",
+       "pidió",
+       "durmió"
+      ],
+      [
+       "nosotros",
+       "pedimos",
+       "dormimos"
+      ],
+      [
+       "vosotros",
+       "pedisteis",
+       "dormisteis"
+      ],
+      [
+       "ellos / ellas",
+       "pidieron",
+       "durmieron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "sentir → *sintió*, *sintieron*",
+       "cítil, cítili"
+      ],
+      [
+       "preferir → *prefirió*, *prefirieron*",
+       "dal prednosť, dali prednosť"
+      ],
+      [
+       "servir → *sirvió*, *sirvieron*",
+       "podal, podali"
+      ],
+      [
+       "vestirse → *se vistió*, *se vistieron*",
+       "obliekol sa, obliekli sa"
+      ],
+      [
+       "morir → *murió*, *murieron*",
+       "zomrel, zomreli"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer dormí bien, pero Ana durmió mal.",
+       "Včera som spal dobre, ale Ana spala zle."
+      ],
+      [
+       "Los niños pidieron agua.",
+       "Deti si vypýtali vodu."
+      ],
+      [
+       "El perro del vecino murió ayer.",
+       "Včera zomrel susedov pes."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cerré*, *conté*: slovesá na *-ar* a *-er*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pri slovesách na *-ar* a *-er* zmena z prítomného času v tvare *canté* zvyčajne zmizne: *cierro*, ale *cerré*; *cuento*, ale *conté*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cerrar: *cierro* → *cerré*",
+       "zatváram → zatvoril som"
+      ],
+      [
+       "contar: *cuento* → *conté*",
+       "rozprávam → vyrozprával som"
+      ],
+      [
+       "volver: *vuelvo* → *volví*",
+       "vraciam sa → vrátil som sa"
+      ],
+      [
+       "perder: *pierdo* → *perdí*",
+       "strácam → stratil som"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer cerré la ventana.",
+       "Včera som zatvoril okno."
+      ],
+      [
+       "La abuela contó una historia.",
+       "Stará mama vyrozprávala príbeh."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Najčastejšie výnimky sú *tener*, *querer* a *poder*: *tuve*, *tuvo* — mal som, mal; *quise*, *quiso* — chcel som, chcel; *pude*, *pudo* — mohol som, mohol."
+    }
+   ]
+  },
+  {
+   "title": "*leyó*, *oyó*: *y* medzi samohláskami",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ak sa *-ió* a *-ieron* ocitnú za samohláskou, ktorá sa vyslovuje, namiesto *i* sa píše *y*. Aj to sa deje len v tvaroch *él / ella* a *ellos / ellas*. V ostatných tvaroch majú *leer* a *oír* znamienko na *í*: *leíste*, *oíste*. Sloveso *construir* v týchto tvaroch znamienko nemá: *construiste*; má ho len *construí* a *construyó*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*leer*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "leí",
+       "oí"
+      ],
+      [
+       "tú",
+       "leíste",
+       "oíste"
+      ],
+      [
+       "él / ella",
+       "leyó",
+       "oyó"
+      ],
+      [
+       "nosotros",
+       "leímos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "leísteis",
+       "oísteis"
+      ],
+      [
+       "ellos / ellas",
+       "leyeron",
+       "oyeron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "creer → *creyó*, *creyeron*",
+       "veril, verili"
+      ],
+      [
+       "caerse → *se cayó*, *se cayeron*",
+       "spadol, spadli"
+      ],
+      [
+       "construir → *construyó*, *construyeron*",
+       "postavil, postavili"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los padres leyeron la carta.",
+       "Rodičia prečítali list."
+      ],
+      [
+       "Pablo oyó un ruido en la cocina.",
+       "Pablo počul v kuchyni hluk."
+      ],
+      [
+       "Mi abuelo construyó esta casa.",
+       "Tento dom postavil môj starý otec."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*traje*, *traduje*: tvary s *j*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*traer*, *decir* a slovesá na *-ducir* majú v tvare *canté* písmeno *j* vo všetkých osobách. Pri *ellos / ellas* je prípona *-eron*, nie *-ieron*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*traer*",
+      "*conducir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "traje",
+       "conduje"
+      ],
+      [
+       "tú",
+       "trajiste",
+       "condujiste"
+      ],
+      [
+       "él / ella",
+       "trajo",
+       "condujo"
+      ],
+      [
+       "nosotros",
+       "trajimos",
+       "condujimos"
+      ],
+      [
+       "vosotros",
+       "trajisteis",
+       "condujisteis"
+      ],
+      [
+       "ellos / ellas",
+       "trajeron",
+       "condujeron"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Na poslednom písmene tu znamienko nie je: *trajo*, *condujo*. Rovnako je to pri *hizo*, *tuvo*, *vino*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los abuelos trajeron pan y leche.",
+       "Starí rodičia priniesli chlieb a mlieko."
+      ],
+      [
+       "Ayer conduje yo.",
+       "Včera som šoféroval ja."
+      ],
+      [
+       "Elena tradujo la carta.",
+       "Elena preložila list."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*muerto*, *resuelto*: po *he, has, ha*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Najčastejšie výnimky už boli na strane „Minulý čas“. Tu je niekoľko ďalších."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "morir → *muerto*",
+       "zomrel; mŕtvy"
+      ],
+      [
+       "cubrir → *cubierto*",
+       "zakryté, prikryté"
+      ],
+      [
+       "descubrir → *descubierto*",
+       "objavené, odhalené"
+      ],
+      [
+       "resolver → *resuelto*",
+       "vyriešené"
+      ],
+      [
+       "devolver → *devuelto*",
+       "vrátené"
+      ],
+      [
+       "describir → *descrito*",
+       "opísané"
+      ],
+      [
+       "leer → *leído*",
+       "čítané, prečítané",
+       "so znamienkom na *í*"
+      ],
+      [
+       "traer → *traído*",
+       "prinesené",
+       "so znamienkom na *í*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Has devuelto el libro?",
+       "Vrátil si knihu?"
+      ],
+      [
+       "Hemos leído la noticia.",
+       "Prečítali sme si správu."
+      ],
+      [
+       "Ana ha traído el paraguas.",
+       "Ana priniesla dáždnik."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Odvodené slovesá sa menia ako základné sloveso",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ak v slove vidíš známe sloveso, zvyčajne sa hodia jeho tvary: *tener* → *tuvo*, preto *mantener* → *mantuvo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "poner → *proponer*: *propuso*",
+       "navrhnúť: navrhol"
+      ],
+      [
+       "tener → *mantener*: *mantuvo*",
+       "udržať, zachovať: udržal"
+      ],
+      [
+       "hacer → *deshacer*: *deshizo*",
+       "rozobrať, zrušiť: rozobral"
+      ],
+      [
+       "volver → *devolver*: *devolvió*",
+       "vrátiť (niečo): vrátil"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis propuso un juego.",
+       "Luis navrhol hru."
+      ],
+      [
+       "Ana devolvió la llave.",
+       "Ana vrátila kľúč."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Deti spali zle. (včera)",
+       "Los niños durmieron mal."
+      ],
+      [
+       "Vypýtal som si chlieb. (včera)",
+       "Pedí pan."
+      ],
+      [
+       "María včera prečítala list.",
+       "María leyó la carta ayer."
+      ],
+      [
+       "Včera priniesli jablká.",
+       "Ayer trajeron manzanas."
+      ],
+      [
+       "Včera som vyrozprával príbeh.",
+       "Ayer conté una historia."
+      ],
+      [
+       "Starý otec počul psa. (včera)",
+       "El abuelo oyó al perro."
+      ],
+      [
+       "Vyriešil si ten problém? (dnes)",
+       "¿Has resuelto el problema?"
+      ],
+      [
+       "Deti sa rýchlo obliekli. (včera)",
+       "Los niños se vistieron rápido."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Odporúča sa po strane „Minulý čas“"
+}

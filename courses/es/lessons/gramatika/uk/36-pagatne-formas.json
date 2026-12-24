@@ -1,0 +1,582 @@
+{
+ "id": "pagePastForms",
+ "title": "Минулий час: форми зі змінами",
+ "subtitle": "pidió, durmió, leyó, trajo, resuelto",
+ "intro": "Форми минулого часу *canté* і *he cantado* ти вже знаєш. У деяких часто вживаних дієсловах у них змінюється літера або закінчення. Тут побачиш, у яких і коли.",
+ "sections": [
+  {
+   "title": "Короткий огляд",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana pidió un café.",
+       "Ана попросила каву."
+      ],
+      [
+       "El niño leyó el libro.",
+       "Хлопчик прочитав книжку."
+      ],
+      [
+       "El abuelo trajo manzanas.",
+       "Дідусь приніс яблука."
+      ],
+      [
+       "He resuelto el problema.",
+       "Я розв’язав проблему. (сьогодні, уже)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "У перших двох реченнях змінюються лише форми *él / ella* та *ellos / ellas*. У третьому змінюються всі особи. У четвертому змінюється форма після *he, has, ha*."
+    }
+   ]
+  },
+  {
+   "title": "Слова",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pedir",
+       "просити, попросити"
+      ],
+      [
+       "dormir",
+       "спати"
+      ],
+      [
+       "traer",
+       "приносити, привозити"
+      ],
+      [
+       "conducir",
+       "вести, водити (автомобіль)"
+      ],
+      [
+       "el juego",
+       "гра"
+      ],
+      [
+       "rápido",
+       "швидко"
+      ],
+      [
+       "ayer",
+       "учора"
+      ],
+      [
+       "el café",
+       "кава"
+      ],
+      [
+       "el problema",
+       "проблема"
+      ],
+      [
+       "el ruido",
+       "шум"
+      ],
+      [
+       "la historia",
+       "історія, розповідь"
+      ],
+      [
+       "la noticia",
+       "новина"
+      ],
+      [
+       "el paraguas",
+       "парасолька"
+      ],
+      [
+       "traducir",
+       "перекладати"
+      ],
+      [
+       "construir",
+       "будувати"
+      ],
+      [
+       "resolver",
+       "розв’язувати, розв’язати"
+      ],
+      [
+       "morir",
+       "помирати, померти"
+      ],
+      [
+       "devolver",
+       "повертати, віддавати (щось)"
+      ],
+      [
+       "descubrir",
+       "відкривати, виявляти (щось нове)"
+      ],
+      [
+       "mal",
+       "погано"
+      ],
+      [
+       "el vecino",
+       "сусід"
+      ],
+      [
+       "los abuelos",
+       "дідусь і бабуся"
+      ],
+      [
+       "tarde",
+       "пізно"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*pidió*, *durmió*: дієслова на *-ir*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Якщо в дієслові на *-ir* у теперішньому часі змінюється голосний (*pido*, *duermo*), то у формі минулого часу *canté* він змінюється лише у формах *él / ella* та *ellos / ellas*: *e* стає *i*, а *o* — *u*. Решта форм правильні. Винятки — *venir* та *decir*: *vino*, *dijo*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*pedir*",
+      "*dormir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "pedí",
+       "dormí"
+      ],
+      [
+       "tú",
+       "pediste",
+       "dormiste"
+      ],
+      [
+       "él / ella",
+       "pidió",
+       "durmió"
+      ],
+      [
+       "nosotros",
+       "pedimos",
+       "dormimos"
+      ],
+      [
+       "vosotros",
+       "pedisteis",
+       "dormisteis"
+      ],
+      [
+       "ellos / ellas",
+       "pidieron",
+       "durmieron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "sentir → *sintió*, *sintieron*",
+       "він відчув, вони відчули"
+      ],
+      [
+       "preferir → *prefirió*, *prefirieron*",
+       "він віддав перевагу, вони віддали перевагу"
+      ],
+      [
+       "servir → *sirvió*, *sirvieron*",
+       "він подав, вони подали (на стіл)"
+      ],
+      [
+       "vestirse → *se vistió*, *se vistieron*",
+       "він одягнувся, вони одягнулися"
+      ],
+      [
+       "morir → *murió*, *murieron*",
+       "він помер, вони померли"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer dormí bien, pero Ana durmió mal.",
+       "Учора я спав добре, а Ана спала погано."
+      ],
+      [
+       "Los niños pidieron agua.",
+       "Діти попросили води."
+      ],
+      [
+       "El perro del vecino murió ayer.",
+       "Учора помер собака сусіда."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cerré*, *conté*: дієслова на *-ar* та *-er*",
+   "b": [
+    {
+     "t": "text",
+     "s": "У дієсловах на *-ar* та *-er* зміна, яка є в теперішньому часі, у формі минулого часу *canté* зазвичай зникає: *cierro*, але *cerré*; *cuento*, але *conté*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cerrar: *cierro* → *cerré*",
+       "я зачиняю → я зачинив"
+      ],
+      [
+       "contar: *cuento* → *conté*",
+       "я розповідаю → я розповів"
+      ],
+      [
+       "volver: *vuelvo* → *volví*",
+       "я повертаюся → я повернувся"
+      ],
+      [
+       "perder: *pierdo* → *perdí*",
+       "я гублю → я загубив"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer cerré la ventana.",
+       "Учора я зачинив вікно."
+      ],
+      [
+       "La abuela contó una historia.",
+       "Бабуся розповіла історію."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Найчастіші винятки — *tener*, *querer* та *poder*: *tuve*, *tuvo* — я мав, він мав; *quise*, *quiso* — я хотів, він хотів; *pude*, *pudo* — я зміг, він зміг."
+    }
+   ]
+  },
+  {
+   "title": "*leyó*, *oyó*: *y* між голосними",
+   "b": [
+    {
+     "t": "text",
+     "s": "Якщо *-ió* та *-ieron* опиняються після голосного, який вимовляють, замість *i* пишуть *y*. Це теж стосується лише форм *él / ella* та *ellos / ellas*. В інших формах дієслова *leer* та *oír* мають знак наголосу над *í*: *leíste*, *oíste*. У дієслові *construir* в цих формах знака немає: *construiste*; він є лише в *construí* та *construyó*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*leer*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "leí",
+       "oí"
+      ],
+      [
+       "tú",
+       "leíste",
+       "oíste"
+      ],
+      [
+       "él / ella",
+       "leyó",
+       "oyó"
+      ],
+      [
+       "nosotros",
+       "leímos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "leísteis",
+       "oísteis"
+      ],
+      [
+       "ellos / ellas",
+       "leyeron",
+       "oyeron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "creer → *creyó*, *creyeron*",
+       "він повірив, вони повірили"
+      ],
+      [
+       "caerse → *se cayó*, *se cayeron*",
+       "він упав, вони впали"
+      ],
+      [
+       "construir → *construyó*, *construyeron*",
+       "він збудував, вони збудували"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los padres leyeron la carta.",
+       "Батьки прочитали лист."
+      ],
+      [
+       "Pablo oyó un ruido en la cocina.",
+       "Пабло почув якийсь шум на кухні."
+      ],
+      [
+       "Mi abuelo construyó esta casa.",
+       "Мій дідусь збудував цей будинок."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*traje*, *traduje*: форми з *j*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*traer*, *decir* та дієслова на *-ducir* у формі минулого часу *canté* мають *j* в усіх особах. У формі *ellos / ellas* закінчення *-eron*, а не *-ieron*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*traer*",
+      "*conducir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "traje",
+       "conduje"
+      ],
+      [
+       "tú",
+       "trajiste",
+       "condujiste"
+      ],
+      [
+       "él / ella",
+       "trajo",
+       "condujo"
+      ],
+      [
+       "nosotros",
+       "trajimos",
+       "condujimos"
+      ],
+      [
+       "vosotros",
+       "trajisteis",
+       "condujisteis"
+      ],
+      [
+       "ellos / ellas",
+       "trajeron",
+       "condujeron"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Знака наголосу над останньою літерою тут немає: *trajo*, *condujo*. Так само *hizo*, *tuvo*, *vino*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los abuelos trajeron pan y leche.",
+       "Дідусь і бабуся принесли хліб і молоко."
+      ],
+      [
+       "Ayer conduje yo.",
+       "Учора за кермом був я."
+      ],
+      [
+       "Elena tradujo la carta.",
+       "Елена переклала лист."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*muerto*, *resuelto*: після *he, has, ha*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Найчастіші винятки вже були на сторінці «Минулий час». Тут іще кілька."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "morir → *muerto*",
+       "померлий, мертвий"
+      ],
+      [
+       "cubrir → *cubierto*",
+       "укритий, накритий"
+      ],
+      [
+       "descubrir → *descubierto*",
+       "відкритий, виявлений"
+      ],
+      [
+       "resolver → *resuelto*",
+       "розв’язаний"
+      ],
+      [
+       "devolver → *devuelto*",
+       "повернутий, відданий"
+      ],
+      [
+       "describir → *descrito*",
+       "описаний"
+      ],
+      [
+       "leer → *leído*",
+       "прочитаний",
+       "зі знаком наголосу над *í*"
+      ],
+      [
+       "traer → *traído*",
+       "принесений",
+       "зі знаком наголосу над *í*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Has devuelto el libro?",
+       "Ти повернув книжку? (сьогодні, уже)"
+      ],
+      [
+       "Hemos leído la noticia.",
+       "Ми прочитали новину. (сьогодні, уже)"
+      ],
+      [
+       "Ana ha traído el paraguas.",
+       "Ана принесла парасольку. (сьогодні, уже)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Похідні дієслова змінюються так само, як основне",
+   "b": [
+    {
+     "t": "text",
+     "s": "Якщо в слові ти бачиш знайоме дієслово, зазвичай підходять його форми: *tener* → *tuvo*, тому *mantener* → *mantuvo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "poner → *proponer*: *propuso*",
+       "пропонувати: він запропонував"
+      ],
+      [
+       "tener → *mantener*: *mantuvo*",
+       "зберігати, підтримувати: він зберіг"
+      ],
+      [
+       "hacer → *deshacer*: *deshizo*",
+       "розбирати, руйнувати (зроблене): він розібрав"
+      ],
+      [
+       "volver → *devolver*: *devolvió*",
+       "повертати (щось): він повернув"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis propuso un juego.",
+       "Луїс запропонував гру."
+      ],
+      [
+       "Ana devolvió la llave.",
+       "Ана повернула ключ."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Переклади",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Діти погано спали. (ідеться про вчора)",
+       "Los niños durmieron mal."
+      ],
+      [
+       "Я попросив хліба. (ідеться про вчора)",
+       "Pedí pan."
+      ],
+      [
+       "Марія вчора прочитала лист.",
+       "María leyó la carta ayer."
+      ],
+      [
+       "Учора вони принесли яблука.",
+       "Ayer trajeron manzanas."
+      ],
+      [
+       "Учора я розповів історію.",
+       "Ayer conté una historia."
+      ],
+      [
+       "Дідусь почув собаку. (ідеться про вчора)",
+       "El abuelo oyó al perro."
+      ],
+      [
+       "Ти розв’язав проблему? (сьогодні, уже)",
+       "¿Has resuelto el problema?"
+      ],
+      [
+       "Діти швидко одягнулися. (ідеться про вчора)",
+       "Los niños se vistieron rápido."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Рекомендовано після сторінки «Минулий час»"
+}

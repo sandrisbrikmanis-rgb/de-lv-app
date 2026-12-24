@@ -1,0 +1,407 @@
+{
+ "id": "pageWishPast",
+ "title": "Chtěl jsem, abys…",
+ "subtitle": "quería que vinieras, ojalá tuviera, como si",
+ "intro": "Na stránce „Chci, abys…“ ses naučil říkat *Quiero que vengas*. Mluvíš-li o minulosti nebo přeješ-li si něco, co není skutečnost, potřebuješ jiný tvar: *vinieras*.",
+ "sections": [
+  {
+   "title": "Krátký přehled",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero que vengas.",
+       "Chci, abys přišel."
+      ],
+      [
+       "Quería que vinieras.",
+       "Chtěl jsem, abys přišel."
+      ],
+      [
+       "¡Ojalá tuviera más tiempo!",
+       "Kéž bych měl víc času!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*vengas* je subjunktiv přítomného času, *vinieras* subjunktiv minulého času. Česky je v obou větách stejné „abys přišel“, španělsky se tvar mění podle toho, zda je na začátku „chci“, nebo „chtěl jsem“."
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "quería",
+       "chtěl jsem, chtěl"
+      ],
+      [
+       "pidió",
+       "požádal"
+      ],
+      [
+       "esperaba",
+       "doufal jsem, doufal"
+      ],
+      [
+       "era importante",
+       "bylo důležité"
+      ],
+      [
+       "el médico",
+       "lékař"
+      ],
+      [
+       "descansar",
+       "odpočívat, odpočinout si"
+      ],
+      [
+       "el tiempo",
+       "čas"
+      ],
+      [
+       "más",
+       "víc"
+      ],
+      [
+       "la luz",
+       "světlo"
+      ],
+      [
+       "apagar → *apagué*",
+       "zhasnout, vypnout → zhasl jsem"
+      ],
+      [
+       "el jefe",
+       "šéf, vedoucí"
+      ],
+      [
+       "rico, rica",
+       "bohatý, bohatá"
+      ],
+      [
+       "conocer",
+       "znát"
+      ],
+      [
+       "ojalá",
+       "kéž, kéž by"
+      ],
+      [
+       "cerca, más cerca",
+       "blízko, blíž"
+      ],
+      [
+       "solo, sola",
+       "sám, sama"
+      ],
+      [
+       "llover",
+       "pršet"
+      ],
+      [
+       "hace sol",
+       "svítí slunce"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jak se tvoří",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vezmi tvar *ellos* v minulém čase, vynech *-ron* a přidej *-ra, -ras, -ra, -ramos, -rais, -ran*: *cantaron* → *cantara*, *comieron* → *comiera*. Tvary *yo* a *él / ella* jsou stejné."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantara",
+       "comiera",
+       "viviera"
+      ],
+      [
+       "tú",
+       "cantaras",
+       "comieras",
+       "vivieras"
+      ],
+      [
+       "él / ella",
+       "cantara",
+       "comiera",
+       "viviera"
+      ],
+      [
+       "nosotros",
+       "cantáramos",
+       "comiéramos",
+       "viviéramos"
+      ],
+      [
+       "vosotros",
+       "cantarais",
+       "comierais",
+       "vivierais"
+      ],
+      [
+       "ellos / ellas",
+       "cantaran",
+       "comieran",
+       "vivieran"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Stejné pravidlo platí i pro nepravidelná slovesa. Výjimky nejsou, jen je třeba znát tvar *ellos*. Ve tvaru *nosotros* se píše přízvukové znaménko."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser, ir*",
+      "*tener*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "fuera",
+       "tuviera",
+       "viniera"
+      ],
+      [
+       "tú",
+       "fueras",
+       "tuvieras",
+       "vinieras"
+      ],
+      [
+       "él / ella",
+       "fuera",
+       "tuviera",
+       "viniera"
+      ],
+      [
+       "nosotros",
+       "fuéramos",
+       "tuviéramos",
+       "viniéramos"
+      ],
+      [
+       "vosotros",
+       "fuerais",
+       "tuvierais",
+       "vinierais"
+      ],
+      [
+       "ellos / ellas",
+       "fueran",
+       "tuvieran",
+       "vinieran"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "estar: *estuvieron* → *estuviera*",
+       "být"
+      ],
+      [
+       "hacer: *hicieron* → *hiciera*",
+       "dělat, udělat"
+      ],
+      [
+       "poder: *pudieron* → *pudiera*",
+       "moci"
+      ],
+      [
+       "decir: *dijeron* → *dijera*",
+       "říct"
+      ],
+      [
+       "saber: *supieron* → *supiera*",
+       "vědět, umět"
+      ],
+      [
+       "dormir: *durmieron* → *durmiera*",
+       "spát"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V knihách uvidíš i tvary na *-se*: *cantase*, *tuviese*. Znamenají totéž. V hovoru stačí *-ra*."
+    }
+   ]
+  },
+  {
+   "title": "Chtěl jsem, aby…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po stejných slovesech a výrazech, po kterých se říká *venga* (*querer que*, *pedir que*, *esperar que*, *es importante que*), se v minulosti obvykle říká *viniera*. Dívej se na první sloveso: *quiero* → *vengas*, *quería* → *vinieras*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quería que los niños durmieran.",
+       "Matka chtěla, aby děti spaly."
+      ],
+      [
+       "Pablo me pidió que le ayudara.",
+       "Pablo mě požádal, abych mu pomohl."
+      ],
+      [
+       "El médico me aconsejó que descansara.",
+       "Lékař mi poradil, abych odpočíval."
+      ],
+      [
+       "Era importante que Ana lo supiera.",
+       "Bylo důležité, aby to Ana věděla."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Stejné je to po *para que* a *antes de que*, když se vypráví o minulosti:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Apagué la luz para que el niño durmiera.",
+       "Zhasl jsem světlo, aby dítě spalo."
+      ],
+      [
+       "Llegamos a casa antes de que lloviera.",
+       "Přišli jsme domů, než začalo pršet."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡Ojalá tuviera!* — kéž bych měl!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Říkáš-li *ojalá venga*, doufáš, že to tak bude. Říkáš-li *ojalá viniera*, dáváš najevo, že to tak není nebo sotva bude. Česky se v obou případech hodí „kéž by“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga sol mañana!",
+       "Kéž by zítra svítilo slunce! (je to možné)"
+      ],
+      [
+       "¡Ojalá fuera rico!",
+       "Kéž bych byl bohatý! (ale nejsem)"
+      ],
+      [
+       "¡Ojalá la abuela viviera más cerca!",
+       "Kéž by babička bydlela blíž!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*como si* — jako by",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *como si* se používá stejný tvar, i když jde o přítomnost."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis habla como si fuera el jefe.",
+       "Luis mluví, jako by byl šéf."
+      ],
+      [
+       "Me saluda como si me conociera.",
+       "Zdraví mě, jako by mě znal."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dělá-li obě činnosti jedna osoba, stačí i v minulosti infinitiv: *Quería venir.* — Chtěl jsem přijít."
+    },
+    {
+     "t": "text",
+     "s": "Po *sabía que* (věděl jsem, že) a *vi que* (viděl jsem, že) se tento tvar nepoužívá: *Sabía que Ana estaba en casa.* — Věděl jsem, že je Ana doma."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Chtěl jsem, abys mi pomohl.",
+       "Quería que me ayudaras."
+      ],
+      [
+       "Učitel chtěl, abychom se učili.",
+       "El profesor quería que estudiáramos."
+      ],
+      [
+       "Kéž bych měl psa! (ale nemám)",
+       "¡Ojalá tuviera un perro!"
+      ],
+      [
+       "Ana zpívá, jako by byla sama.",
+       "Ana canta como si estuviera sola."
+      ],
+      [
+       "Otevřel jsem dveře, aby kočka vyšla ven. (včera)",
+       "Abrí la puerta para que saliera el gato."
+      ],
+      [
+       "Bylo důležité, abys přišel.",
+       "Era importante que vinieras."
+      ],
+      [
+       "Chtěl jsem zpívat.",
+       "Quería cantar."
+      ],
+      [
+       "Kéž bych to věděl! (ale nevím)",
+       "¡Ojalá lo supiera!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po stránkách „Minulý čas: tvary, které se mění“, „Když, až, aby, než“ a „Pochybnosti, přání, pocity, ‚i kdyby‘“"
+}
