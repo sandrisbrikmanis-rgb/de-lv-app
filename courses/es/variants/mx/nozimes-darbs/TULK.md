@@ -1,0 +1,9 @@
+# Tulkošana: Meksikas variants skaidrojošajām kartītēm (valoda <l>, daļa <p>)
+Vispirms izlasi: `/home/claude/sv/courses/es/cards/nozimes/RULES-tulkosana.md` (sadaļas „Saturs” un „Biežākās kļūdas”; formāta sadaļa te NEDER) un `/home/claude/sv/courses/es/cards/nozimes/tulk/<l>/NOTEIKUMI.md`.
+Tad visu `/home/claude/w/mxt/in/<l>-<p>.txt`. Tur ir tikai lauki, kas Meksikas variantā atšķiras: `nr veids [spāņu teikums vai vārds]`, jaunais LV, vecais LV un vecais tulkojums tavā valodā.
+**Tulko rindu „LV:”.** Ko LV nemaina, to atstāj kā vecajā tulkojumā (tie paši vārdi, uzruna, stils); vārdus ņem no vecajiem tulkojumiem tajā pašā kartītē. Neatstāj neko, kas LV izņemts. Spāņu teikums iekavās ir noteicošais: tulko to.
+Meksikas atšķirības: *primer piso* Meksikā bieži = pirmais stāvs virs *planta baja*; stāvus raksti tā, kā vecajā tulkojumā šai valodai pieņemts. Piezīmes, kas salīdzina ar latviešu valodu, pārraksti patiesi par savu valodu (nr. 414, 782, 825). Citi spāņu vārdi (jauni Meksikas vārdi) zilajās zīmēs tiek burtiski, tos netulko.
+Veidi: S skaidrojums (zīmes `*zils*` TIEŠI tie paši spāņu vārdi kā LV; `_violets_` nozīme tavā valodā); E piemēra tulkojums (tikai tulkojums, vismaz viens `_violets_`, zilā nav); V virsraksts (nozīmes ar ` • `, lielie sākumburti, tikpat un tādā secībā kā LV; vienādas nozīmes precizē iekavās; ņem vecos vārdus); CM salīdzinājuma vārda nozīme (bez krāsām); CT salīdzinājuma teikuma tulkojums (bez krāsām).
+Rezultāts `/home/claude/w/mxt/out/<l>-<p>.txt`: katrā rindā `nr ⇥ teksts` (TAB), visi numuri, tajā pašā secībā. Raksti pats, pa daļām, bez tulkošanas skriptiem; tīmekli un git nelieto, palīgus nelaid, citus failus nemaini.
+Beigās no `/home/claude/sv/courses/es`: `python3 tools/mx_nozimes.py check <l> <p>` → KĻŪDAS 0; katru W izskati un izlabo, kas tiešām kļūda.
+Atbildi īsi: E un W skaits, šaubas (nr un viens teikums).

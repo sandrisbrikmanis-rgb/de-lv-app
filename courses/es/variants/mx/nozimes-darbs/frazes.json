@@ -1,0 +1,2634 @@
+[
+{
+"id": "a1:99",
+"es": "la hoja",
+"lauks": "x2",
+"bija": "una hoja de afeitar",
+"ir": "una hoja de rasurar"
+},
+{
+"id": "a1:99",
+"es": "la hoja",
+"lauks": "t1",
+"bija": "afeitar",
+"ir": "rasurar"
+},
+{
+"id": "a1:204",
+"es": "fresco",
+"lauks": "x2",
+"bija": "agua fresca",
+"ir": "fruta fresca"
+},
+{
+"id": "a1:264",
+"es": "el cuello",
+"lauks": "t1",
+"bija": "un jersey de cuello alto",
+"ir": "un suéter de cuello alto"
+},
+{
+"id": "a1:330",
+"es": "el café",
+"lauks": "t1",
+"bija": "café solo",
+"ir": "café negro"
+},
+{
+"id": "a1:330",
+"es": "el café",
+"lauks": "i0",
+"bija": "un café solo",
+"ir": "un café negro"
+},
+{
+"id": "a1:332",
+"es": "la cámara",
+"lauks": "x2",
+"bija": "la cámara de fotos",
+"ir": "la cámara fotográfica"
+},
+{
+"id": "a1:332",
+"es": "la cámara",
+"lauks": "t0",
+"bija": "móvil",
+"ir": "celular"
+},
+{
+"id": "a1:332",
+"es": "la cámara",
+"lauks": "t0",
+"bija": "vídeo",
+"ir": "video"
+},
+{
+"id": "a1:336",
+"es": "el gato",
+"lauks": "x1",
+"bija": "rueda",
+"ir": "llanta"
+},
+{
+"id": "a1:404",
+"es": "el metro",
+"lauks": "x2",
+"bija": "coger",
+"ir": "tomar"
+},
+{
+"id": "a1:429",
+"es": "la noche",
+"lauks": "x2",
+"bija": "Por la noche",
+"ir": "En la noche"
+},
+{
+"id": "a1:429",
+"es": "la noche",
+"lauks": "i1",
+"bija": "las once por la noche",
+"ir": "las once en la noche"
+},
+{
+"id": "a1:571",
+"es": "el juego",
+"lauks": "t1",
+"bija": "El bolso",
+"ir": "La bolsa"
+},
+{
+"id": "a1:577",
+"es": "la estrella",
+"lauks": "x2",
+"bija": "Es una estrella del fútbol",
+"ir": "Es una estrella del futbol"
+},
+{
+"id": "a1:582",
+"es": "la silla",
+"lauks": "i1",
+"bija": "el sillín",
+"ir": "el asiento"
+},
+{
+"id": "a1:585",
+"es": "dulce",
+"lauks": "i1",
+"bija": "una tarta dulce",
+"ir": "una fruta dulce"
+},
+{
+"id": "a1:585",
+"es": "dulce",
+"lauks": "i1",
+"bija": "una tarta dulza",
+"ir": "una fruta dulza"
+},
+{
+"id": "a1:627",
+"es": "cuarto",
+"lauks": "t0",
+"bija": "menos cuarto",
+"ir": "cuarto para"
+},
+{
+"id": "a1:765",
+"es": "la prueba",
+"lauks": "i1",
+"bija": "Prueba esta tarta",
+"ir": "Prueba este pastel"
+},
+{
+"id": "a1:779",
+"es": "el periódico",
+"lauks": "i1",
+"bija": "Lo pone en el periódico",
+"ir": "Eso dice en el periódico"
+},
+{
+"id": "a2:70",
+"es": "la aplicación",
+"lauks": "t0",
+"bija": "móvil",
+"ir": "celular"
+},
+{
+"id": "a2:74",
+"es": "el anuncio",
+"lauks": "t0",
+"bija": "piso",
+"ir": "departamento"
+},
+{
+"id": "a2:91",
+"es": "el médico",
+"lauks": "t1",
+"bija": "el médico de cabecera",
+"ir": "el médico familiar"
+},
+{
+"id": "a2:192",
+"es": "el globo",
+"lauks": "i0",
+"bija": "la bombona",
+"ir": "el tanque de gas"
+},
+{
+"id": "a2:201",
+"es": "la barba",
+"lauks": "t0",
+"bija": "afeitarse",
+"ir": "rasurarse"
+},
+{
+"id": "a2:375",
+"es": "el matrimonio",
+"lauks": "t1",
+"bija": "cama de matrimonio",
+"ir": "cama matrimonial"
+},
+{
+"id": "a2:438",
+"es": "la etiqueta",
+"lauks": "i1",
+"bija": "la pegatina",
+"ir": "la calcomanía"
+},
+{
+"id": "a2:459",
+"es": "el aficionado",
+"lauks": "x1",
+"bija": "aficionado al fútbol",
+"ir": "aficionado al futbol"
+},
+{
+"id": "a2:464",
+"es": "el puño",
+"lauks": "i0",
+"bija": "el pomo",
+"ir": "la perilla"
+},
+{
+"id": "a2:464",
+"es": "el puño",
+"lauks": "i0",
+"bija": "la manilla",
+"ir": "la manija"
+},
+{
+"id": "a2:623",
+"es": "la nave",
+"lauks": "t0",
+"bija": "alquilar",
+"ir": "rentar"
+},
+{
+"id": "a2:642",
+"es": "la piel",
+"lauks": "t0",
+"bija": "tomate",
+"ir": "jitomate"
+},
+{
+"id": "a2:772",
+"es": "la caja",
+"lauks": "x1",
+"bija": "una caja de bombones",
+"ir": "una caja de chocolates"
+},
+{
+"id": "a2:881",
+"es": "el volante",
+"lauks": "i0",
+"bija": "el manillar",
+"ir": "el manubrio"
+},
+{
+"id": "a2:914",
+"es": "la marca",
+"lauks": "i1",
+"bija": "el sello",
+"ir": "el timbre"
+},
+{
+"id": "a2:939",
+"es": "alquilar",
+"lauks": "x0",
+"bija": "alquilar",
+"ir": "rentar"
+},
+{
+"id": "a2:939",
+"es": "alquilar",
+"lauks": "x1",
+"bija": "alquilar un piso a un estudiante",
+"ir": "rentar un departamento a un estudiante"
+},
+{
+"id": "a2:939",
+"es": "alquilar",
+"lauks": "x2",
+"bija": "Se alquila",
+"ir": "Se renta"
+},
+{
+"id": "a2:939",
+"es": "alquilar",
+"lauks": "i1",
+"bija": "alquilar",
+"ir": "rentar"
+},
+{
+"id": "a2:971",
+"es": "el coraje",
+"lauks": "i1",
+"bija": "estar enfadado: Estoy enfadado contigo",
+"ir": "estar enojado: Estoy enojado contigo"
+},
+{
+"id": "a2:1031",
+"es": "superior",
+"lauks": "x0",
+"bija": "la planta superior",
+"ir": "el piso superior"
+},
+{
+"id": "a2:1031",
+"es": "superior",
+"lauks": "t0",
+"bija": "planta",
+"ir": "piso"
+},
+{
+"id": "a2:1079",
+"es": "la obligación",
+"lauks": "i0",
+"bija": "los deberes",
+"ir": "la tarea"
+},
+{
+"id": "a2:1129",
+"es": "el espacio",
+"lauks": "i0",
+"bija": "el sitio",
+"ir": "el lugar"
+},
+{
+"id": "a2:1132",
+"es": "el derecho",
+"lauks": "i0",
+"bija": "todo recto",
+"ir": "derecho"
+},
+{
+"id": "a2:1139",
+"es": "el impermeable",
+"lauks": "x1",
+"bija": "una chaqueta impermeable",
+"ir": "una chamarra impermeable"
+},
+{
+"id": "a2:1162",
+"es": "el sentido",
+"lauks": "x1",
+"bija": "calle de sentido único",
+"ir": "calle de un solo sentido"
+},
+{
+"id": "a2:1162",
+"es": "el sentido",
+"lauks": "t0",
+"bija": "único",
+"ir": "un solo"
+},
+{
+"id": "a2:1201",
+"es": "pelar",
+"lauks": "t0",
+"bija": "patatas",
+"ir": "papas"
+},
+{
+"id": "a2:1270",
+"es": "la cuerda",
+"lauks": "x1",
+"bija": "atar",
+"ir": "amarrar"
+},
+{
+"id": "a2:1270",
+"es": "la cuerda",
+"lauks": "x1",
+"bija": "tirar de",
+"ir": "jalar"
+},
+{
+"id": "a2:1270",
+"es": "la cuerda",
+"lauks": "i0",
+"bija": "los cordones",
+"ir": "las agujetas"
+},
+{
+"id": "a2:1337",
+"es": "la salsa",
+"lauks": "x1",
+"bija": "salsa de tomate",
+"ir": "salsa de jitomate"
+},
+{
+"id": "a2:1337",
+"es": "la salsa",
+"lauks": "i1",
+"bija": "el aliño",
+"ir": "el aderezo"
+},
+{
+"id": "a2:1397",
+"es": "el tráfico",
+"lauks": "t1",
+"bija": "la señal de tráfico",
+"ir": "la señal de tránsito"
+},
+{
+"id": "a2:1404",
+"es": "la media",
+"lauks": "x2",
+"bija": "de media: Duermo siete horas de media",
+"ir": "en promedio: Duermo siete horas en promedio"
+},
+{
+"id": "a2:1411",
+"es": "la tabla",
+"lauks": "x1",
+"bija": "tabla de cortar",
+"ir": "tabla de picar"
+},
+{
+"id": "a2:1411",
+"es": "la tabla",
+"lauks": "i1",
+"bija": "la pizarra",
+"ir": "el pizarrón"
+},
+{
+"id": "a2:1450",
+"es": "la portería",
+"lauks": "t0",
+"bija": "campo",
+"ir": "cancha"
+},
+{
+"id": "a2:1450",
+"es": "la portería",
+"lauks": "i1",
+"bija": "la verja",
+"ir": "el portón"
+},
+{
+"id": "a2:1452",
+"es": "el portero",
+"lauks": "t0",
+"bija": "penalti",
+"ir": "penal"
+},
+{
+"id": "a2:1452",
+"es": "el portero",
+"lauks": "t1",
+"bija": "El portero automático",
+"ir": "El interfón"
+},
+{
+"id": "a2:1474",
+"es": "el pañuelo",
+"lauks": "x1",
+"bija": "un pañuelo de papel",
+"ir": "un pañuelo desechable"
+},
+{
+"id": "a2:1474",
+"es": "el pañuelo",
+"lauks": "t0",
+"bija": "de papel",
+"ir": "desechable"
+},
+{
+"id": "a2:1505",
+"es": "el platillo",
+"lauks": "x2",
+"bija": "Un platillo volante",
+"ir": "Un platillo volador"
+},
+{
+"id": "a2:1578",
+"es": "tirar",
+"lauks": "x2",
+"bija": "tirar a puerta",
+"ir": "tirar a gol"
+},
+{
+"id": "a2:1578",
+"es": "tirar",
+"lauks": "i1",
+"bija": "Se tiró a la piscina",
+"ir": "Se tiró a la alberca"
+},
+{
+"id": "a2:1579",
+"es": "el taller",
+"lauks": "i1",
+"bija": "el garaje",
+"ir": "la cochera"
+},
+{
+"id": "a2:1605",
+"es": "tapar",
+"lauks": "t0",
+"bija": "manta",
+"ir": "cobija"
+},
+{
+"id": "a2:1609",
+"es": "el futuro",
+"lauks": "t1",
+"bija": "-emos, -éis, -án",
+"ir": "-emos, -án"
+},
+{
+"id": "a2:1652",
+"es": "la obra",
+"lauks": "x1",
+"bija": "estar de obras",
+"ir": "estar en obras"
+},
+{
+"id": "a2:1687",
+"es": "el enlace",
+"lauks": "t0",
+"bija": "vídeo",
+"ir": "video"
+},
+{
+"id": "a2:1733",
+"es": "el equipo",
+"lauks": "x2",
+"bija": "Un equipo de música",
+"ir": "Un equipo de sonido"
+},
+{
+"id": "a2:1747",
+"es": "el salón",
+"lauks": "t1",
+"bija": "El salón de actos",
+"ir": "El auditorio"
+},
+{
+"id": "b1:11",
+"es": "la alarma",
+"lauks": "x1",
+"bija": "salta la alarma",
+"ir": "se activa la alarma"
+},
+{
+"id": "b1:110",
+"es": "animado",
+"lauks": "x1",
+"bija": "dibujos animados",
+"ir": "películas animadas"
+},
+{
+"id": "b1:110",
+"es": "animado",
+"lauks": "t0",
+"bija": "dibujos, película",
+"ir": "película, video"
+},
+{
+"id": "b1:124",
+"es": "la observación",
+"lauks": "i1",
+"bija": "la nota",
+"ir": "la calificación"
+},
+{
+"id": "b1:201",
+"es": "la actuación",
+"lauks": "x2",
+"bija": "en directo",
+"ir": "en vivo"
+},
+{
+"id": "b1:265",
+"es": "la condición",
+"lauks": "i1",
+"bija": "conducir",
+"ir": "manejar"
+},
+{
+"id": "b1:304",
+"es": "el tratamiento",
+"lauks": "t0",
+"bija": "de textos",
+"ir": "de datos"
+},
+{
+"id": "b1:306",
+"es": "dominar",
+"lauks": "i1",
+"bija": "conducir",
+"ir": "manejar"
+},
+{
+"id": "b1:315",
+"es": "la guarnición",
+"lauks": "x1",
+"bija": "patatas",
+"ir": "papas"
+},
+{
+"id": "b1:315",
+"es": "la guarnición",
+"lauks": "t0",
+"bija": "patatas",
+"ir": "papas"
+},
+{
+"id": "b1:325",
+"es": "el trato",
+"lauks": "t1",
+"bija": "Los malos tratos",
+"ir": "El maltrato"
+},
+{
+"id": "b1:444",
+"es": "la educación",
+"lauks": "t0",
+"bija": "ministerio",
+"ir": "secretaría"
+},
+{
+"id": "b1:444",
+"es": "la educación",
+"lauks": "t1",
+"bija": "educación infantil",
+"ir": "educación preescolar"
+},
+{
+"id": "b1:448",
+"es": "la cervecería",
+"lauks": "t0",
+"bija": "quedar, tapas vai camarero",
+"ir": "verse, botanas vai mesero"
+},
+{
+"id": "b1:518",
+"es": "la lata",
+"lauks": "i0",
+"bija": "el bote vai el tarro",
+"ir": "el frasco"
+},
+{
+"id": "b1:689",
+"es": "la renta",
+"lauks": "x1",
+"bija": "la declaración de la renta",
+"ir": "la declaración del impuesto sobre la renta"
+},
+{
+"id": "b1:689",
+"es": "la renta",
+"lauks": "x2",
+"bija": "pagar un piso",
+"ir": "pagar un departamento"
+},
+{
+"id": "b1:749",
+"es": "el conjunto",
+"lauks": "x2",
+"bija": "un conjunto de falda y chaqueta",
+"ir": "un conjunto de falda y saco"
+},
+{
+"id": "b1:877",
+"es": "la pluma",
+"lauks": "x2",
+"bija": "la pluma estilográfica",
+"ir": "la pluma fuente"
+},
+{
+"id": "b1:887",
+"es": "el talón",
+"lauks": "i1",
+"bija": "el tique",
+"ir": "el ticket"
+},
+{
+"id": "b1:909",
+"es": "la lila",
+"lauks": "t0",
+"bija": "un bolso lila",
+"ir": "una bolsa lila"
+},
+{
+"id": "b1:909",
+"es": "la lila",
+"lauks": "i0",
+"bija": "un bolso lilo",
+"ir": "un vestido lilo"
+},
+{
+"id": "b1:1172",
+"es": "picar",
+"lauks": "t1",
+"bija": "algo de picar",
+"ir": "algo para picar"
+},
+{
+"id": "b1:1454",
+"es": "la chimenea",
+"lauks": "i0",
+"bija": "la cocina",
+"ir": "la estufa"
+},
+{
+"id": "b1:1465",
+"es": "el comedor",
+"lauks": "t1",
+"bija": "el salón comedor",
+"ir": "la sala comedor"
+},
+{
+"id": "b1:1478",
+"es": "la ficha",
+"lauks": "x1",
+"bija": "rellenar una ficha",
+"ir": "llenar una ficha"
+},
+{
+"id": "b1:1499",
+"es": "la cadena",
+"lauks": "i0",
+"bija": "tirar de la cadena",
+"ir": "jalar la cadena"
+},
+{
+"id": "b1:1578",
+"es": "la conferencia",
+"lauks": "t1",
+"bija": "el conferenciante",
+"ir": "el conferencista"
+},
+{
+"id": "b1:1631",
+"es": "la circulación",
+"lauks": "t1",
+"bija": "el código de circulación",
+"ir": "el reglamento de tránsito"
+},
+{
+"id": "b1:1651",
+"es": "la corteza",
+"lauks": "i0",
+"bija": "la piel",
+"ir": "la cáscara"
+},
+{
+"id": "b1:1690",
+"es": "la costa",
+"lauks": "i0",
+"bija": "el coste",
+"ir": "el costo"
+},
+{
+"id": "b1:1702",
+"es": "la carga",
+"lauks": "t0",
+"bija": "móvil",
+"ir": "celular"
+},
+{
+"id": "b1:1768",
+"es": "el faro",
+"lauks": "i0",
+"bija": "la farola",
+"ir": "el farol"
+},
+{
+"id": "b1:2043",
+"es": "local",
+"lauks": "x1",
+"bija": "alquilar un local",
+"ir": "rentar un local"
+},
+{
+"id": "b1:2043",
+"es": "local",
+"lauks": "i0",
+"bija": "la habitación",
+"ir": "el cuarto"
+},
+{
+"id": "b1:2044",
+"es": "la localidad",
+"lauks": "t1",
+"bija": "la entrada",
+"ir": "el boleto"
+},
+{
+"id": "b1:2044",
+"es": "la localidad",
+"lauks": "i0",
+"bija": "el billete",
+"ir": "el boleto"
+},
+{
+"id": "b1:2122",
+"es": "estallar",
+"lauks": "x1",
+"bija": "un neumático",
+"ir": "una llanta"
+},
+{
+"id": "b1:2298",
+"es": "el rescate",
+"lauks": "i0",
+"bija": "el socorrista",
+"ir": "el salvavidas"
+},
+{
+"id": "b1:2368",
+"es": "agitar",
+"lauks": "i0",
+"bija": "remover",
+"ir": "revolver"
+},
+{
+"id": "b1:2384",
+"es": "el sanitario",
+"lauks": "i0",
+"bija": "¿Dónde están los servicios?",
+"ir": "¿Dónde están los sanitarios?"
+},
+{
+"id": "b1:2591",
+"es": "autónomo",
+"lauks": "x1",
+"bija": "trabajar como autónomo",
+"ir": "trabajar como independiente"
+},
+{
+"id": "b1:2591",
+"es": "autónomo",
+"lauks": "x1",
+"bija": "ser autónomo",
+"ir": "ser independiente"
+},
+{
+"id": "b1:2722",
+"es": "permanente",
+"lauks": "x0",
+"bija": "la permanente",
+"ir": "el permanente"
+},
+{
+"id": "b1:2722",
+"es": "permanente",
+"lauks": "x2",
+"bija": "hacerse la permanente",
+"ir": "hacerse el permanente"
+},
+{
+"id": "b1:2770",
+"es": "la alteración",
+"lauks": "i1",
+"bija": "la avería",
+"ir": "la falla"
+},
+{
+"id": "b1:2806",
+"es": "el estudio",
+"lauks": "t0",
+"bija": "alquilar un estudio",
+"ir": "rentar un estudio"
+},
+{
+"id": "b1:2978",
+"es": "el desvío",
+"lauks": "t0",
+"bija": "tráfico",
+"ir": "tránsito"
+},
+{
+"id": "b1:2983",
+"es": "el rodeo",
+"lauks": "i1",
+"bija": "el desvío",
+"ir": "la desviación"
+},
+{
+"id": "b1:3033",
+"es": "la causa",
+"lauks": "i0",
+"bija": "a causa del tráfico",
+"ir": "a causa del tránsito"
+},
+{
+"id": "b1:3158",
+"es": "apuntar",
+"lauks": "t1",
+"bija": "¿Me dejas tus apuntes?",
+"ir": "¿Me prestas tus apuntes?"
+},
+{
+"id": "b1:3270",
+"es": "citar",
+"lauks": "i0",
+"bija": "quedar con: He quedado con Ana.",
+"ir": "verse con: Voy a verme con Ana."
+},
+{
+"id": "b1:3309",
+"es": "la función",
+"lauks": "t0",
+"bija": "entradas",
+"ir": "boletos"
+},
+{
+"id": "b1:3309",
+"es": "la función",
+"lauks": "t1",
+"bija": "El ascensor no funciona.",
+"ir": "El elevador no funciona."
+},
+{
+"id": "b1:3364",
+"es": "el abono",
+"lauks": "i0",
+"bija": "el billete",
+"ir": "el boleto"
+},
+{
+"id": "b1:3369",
+"es": "la academia",
+"lauks": "i0",
+"bija": "el colegio",
+"ir": "la escuela"
+},
+{
+"id": "b1:3388",
+"es": "denunciar",
+"lauks": "t0",
+"bija": "comisaría",
+"ir": "estación de policía"
+},
+{
+"id": "b1:3415",
+"es": "limitado",
+"lauks": "t0",
+"bija": "plazas",
+"ir": "lugares"
+},
+{
+"id": "b1:3450",
+"es": "el ladrón",
+"lauks": "t0",
+"bija": "enchufe",
+"ir": "contacto"
+},
+{
+"id": "b1:3454",
+"es": "ingresar",
+"lauks": "x1",
+"bija": "en: ingresar en el ejército",
+"ir": "a: ingresar al ejército"
+},
+{
+"id": "b1:3590",
+"es": "operar",
+"lauks": "i0",
+"bija": "El móvil no funciona.",
+"ir": "El celular no funciona."
+},
+{
+"id": "b1:3705",
+"es": "la charla",
+"lauks": "x0",
+"bija": "charla",
+"ir": "plática"
+},
+{
+"id": "b1:3705",
+"es": "la charla",
+"lauks": "x1",
+"bija": "están de charla",
+"ir": "están de plática"
+},
+{
+"id": "b1:3705",
+"es": "la charla",
+"lauks": "x1",
+"bija": "tienen una charla",
+"ir": "tienen una plática"
+},
+{
+"id": "b1:3705",
+"es": "la charla",
+"lauks": "x2",
+"bija": "dar una charla sobre",
+"ir": "dar una plática sobre"
+},
+{
+"id": "b1:3705",
+"es": "la charla",
+"lauks": "t1",
+"bija": "charlar",
+"ir": "platicar"
+},
+{
+"id": "b1:3705",
+"es": "la charla",
+"lauks": "t1",
+"bija": "Charlamos una hora.",
+"ir": "Platicamos una hora."
+},
+{
+"id": "b1:3705",
+"es": "la charla",
+"lauks": "i0",
+"bija": "La charla",
+"ir": "La plática"
+},
+{
+"id": "b1:3705",
+"es": "la charla",
+"lauks": "i1",
+"bija": "la charla",
+"ir": "la plática"
+},
+{
+"id": "b1:3761",
+"es": "el signo",
+"lauks": "i0",
+"bija": "la señal de tráfico",
+"ir": "la señal de tránsito"
+},
+{
+"id": "b1:3768",
+"es": "el certificado",
+"lauks": "i0",
+"bija": "el carné",
+"ir": "la credencial"
+},
+{
+"id": "b2:15",
+"es": "el cultivo",
+"lauks": "t1",
+"bija": "Cultivo tomates.",
+"ir": "Cultivo jitomates."
+},
+{
+"id": "b2:30",
+"es": "invertido",
+"lauks": "t1",
+"bija": "el inversor",
+"ir": "el inversionista"
+},
+{
+"id": "b2:115",
+"es": "exterior",
+"lauks": "t1",
+"bija": "piso exterior",
+"ir": "departamento exterior"
+},
+{
+"id": "b2:263",
+"es": "blanquear",
+"lauks": "t1",
+"bija": "el blanqueo de dinero",
+"ir": "el lavado de dinero"
+},
+{
+"id": "b2:350",
+"es": "el préstamo",
+"lauks": "x1",
+"bija": "devolver un préstamo",
+"ir": "pagar un préstamo"
+},
+{
+"id": "b2:350",
+"es": "el préstamo",
+"lauks": "t0",
+"bija": "devolver",
+"ir": "pagar"
+},
+{
+"id": "b2:350",
+"es": "el préstamo",
+"lauks": "i0",
+"bija": "¿Me prestas un boli?",
+"ir": "¿Me prestas una pluma?"
+},
+{
+"id": "b2:439",
+"es": "la vuelta",
+"lauks": "x2",
+"bija": "dar la vuelta a la tortilla",
+"ir": "dar la vuelta al omelette"
+},
+{
+"id": "b2:636",
+"es": "apartado",
+"lauks": "t1",
+"bija": "El apartado de correos",
+"ir": "El apartado postal"
+},
+{
+"id": "b2:638",
+"es": "extraer",
+"lauks": "i0",
+"bija": "sacar del bolso",
+"ir": "sacar de la bolsa"
+},
+{
+"id": "b2:649",
+"es": "el borrador",
+"lauks": "t0",
+"bija": "pizarra",
+"ir": "pizarrón"
+},
+{
+"id": "b2:649",
+"es": "el borrador",
+"lauks": "t0",
+"bija": "tiza",
+"ir": "gis"
+},
+{
+"id": "b2:768",
+"es": "la montura",
+"lauks": "t0",
+"bija": "gafas",
+"ir": "lentes"
+},
+{
+"id": "b2:975",
+"es": "el tejido",
+"lauks": "i1",
+"bija": "un jersey tejido",
+"ir": "un suéter tejido"
+},
+{
+"id": "b2:988",
+"es": "la escayola",
+"lauks": "x0",
+"bija": "escayola",
+"ir": "yeso"
+},
+{
+"id": "b2:988",
+"es": "la escayola",
+"lauks": "x1",
+"bija": "una figura de escayola",
+"ir": "una figura de yeso"
+},
+{
+"id": "b2:988",
+"es": "la escayola",
+"lauks": "x2",
+"bija": "poner la escayola",
+"ir": "poner el yeso"
+},
+{
+"id": "b2:988",
+"es": "la escayola",
+"lauks": "x2",
+"bija": "quitar la escayola",
+"ir": "quitar el yeso"
+},
+{
+"id": "b2:988",
+"es": "la escayola",
+"lauks": "t1",
+"bija": "escayolar: Me escayolaron la pierna.",
+"ir": "enyesar: Me enyesaron la pierna."
+},
+{
+"id": "b2:988",
+"es": "la escayola",
+"lauks": "i0",
+"bija": "la escayola",
+"ir": "el yeso"
+},
+{
+"id": "b2:988",
+"es": "la escayola",
+"lauks": "i1",
+"bija": "llevar una escayola",
+"ir": "llevar un yeso"
+},
+{
+"id": "b2:1100",
+"es": "sacar",
+"lauks": "t0",
+"bija": "nota",
+"ir": "calificación"
+},
+{
+"id": "b2:1100",
+"es": "sacar",
+"lauks": "i1",
+"bija": "hacer una foto",
+"ir": "tomar una foto"
+},
+{
+"id": "b2:1239",
+"es": "el editor",
+"lauks": "t1",
+"bija": "de vídeo",
+"ir": "de video"
+},
+{
+"id": "b2:1243",
+"es": "negar",
+"lauks": "x2",
+"bija": "negamos, negáis",
+"ir": "negamos"
+},
+{
+"id": "b2:1335",
+"es": "moderar",
+"lauks": "i0",
+"bija": "conducir",
+"ir": "manejar"
+},
+{
+"id": "b2:1552",
+"es": "precipitarse",
+"lauks": "i0",
+"bija": "¡Date prisa!",
+"ir": "¡Apúrate!"
+},
+{
+"id": "b2:1589",
+"es": "el parásito",
+"lauks": "i1",
+"bija": "vago",
+"ir": "flojo"
+},
+{
+"id": "b2:1678",
+"es": "el brote",
+"lauks": "x1",
+"bija": "un brote de gripe",
+"ir": "un brote de influenza"
+},
+{
+"id": "b2:1732",
+"es": "la rabia",
+"lauks": "i0",
+"bija": "estoy enfadado",
+"ir": "estoy enojado"
+},
+{
+"id": "b2:1743",
+"es": "el tránsito",
+"lauks": "i1",
+"bija": "el atasco",
+"ir": "el embotellamiento"
+},
+{
+"id": "b2:1822",
+"es": "gratuito",
+"lauks": "x2",
+"bija": "entradas gratuitas",
+"ir": "boletos gratuitos"
+},
+{
+"id": "b2:1822",
+"es": "gratuito",
+"lauks": "t0",
+"bija": "aparcamiento",
+"ir": "estacionamiento"
+},
+{
+"id": "b2:1876",
+"es": "diluir",
+"lauks": "x2",
+"bija": "diluimos, diluís",
+"ir": "diluimos"
+},
+{
+"id": "b2:1932",
+"es": "fallar",
+"lauks": "t0",
+"bija": "el penalti",
+"ir": "el penal"
+},
+{
+"id": "b2:1932",
+"es": "fallar",
+"lauks": "i1",
+"bija": "suspender",
+"ir": "reprobar"
+},
+{
+"id": "b2:2035",
+"es": "tejer",
+"lauks": "t0",
+"bija": "jersey",
+"ir": "suéter"
+},
+{
+"id": "b2:2035",
+"es": "tejer",
+"lauks": "t0",
+"bija": "alfombra",
+"ir": "tapete"
+},
+{
+"id": "b2:2131",
+"es": "la valla",
+"lauks": "i0",
+"bija": "la valla (žogs)",
+"ir": "la valla (barjera)"
+},
+{
+"id": "b2:2241",
+"es": "quitar",
+"lauks": "x1",
+"bija": "Le quitó el móvil",
+"ir": "Le quitó el celular"
+},
+{
+"id": "b2:2267",
+"es": "armar",
+"lauks": "x1",
+"bija": "armar jaleo",
+"ir": "armar relajo"
+},
+{
+"id": "b2:2267",
+"es": "armar",
+"lauks": "t0",
+"bija": "jaleo",
+"ir": "escándalo"
+},
+{
+"id": "b2:2286",
+"es": "el inodoro",
+"lauks": "i0",
+"bija": "¿Dónde está el servicio?",
+"ir": "¿Dónde está el baño?"
+},
+{
+"id": "b2:2287",
+"es": "arruinar",
+"lauks": "i1",
+"bija": "Está estropeado",
+"ir": "Está descompuesto"
+},
+{
+"id": "b2:2303",
+"es": "la visión",
+"lauks": "t0",
+"bija": "gafas",
+"ir": "lentes"
+},
+{
+"id": "b2:2390",
+"es": "el/la asistente",
+"lauks": "t1",
+"bija": "El asistente social",
+"ir": "El trabajador social"
+},
+{
+"id": "b2:2729",
+"es": "recuperar",
+"lauks": "x1",
+"bija": "recuperar una asignatura",
+"ir": "recuperar una materia"
+},
+{
+"id": "b2:2782",
+"es": "revelar",
+"lauks": "x1",
+"bija": "revelar un carrete",
+"ir": "revelar un rollo"
+},
+{
+"id": "b2:2782",
+"es": "revelar",
+"lauks": "t0",
+"bija": "carrete",
+"ir": "rollo"
+},
+{
+"id": "c1:492",
+"es": "coincidir",
+"lauks": "i0",
+"bija": "quedar",
+"ir": "verse"
+},
+{
+"id": "c2:41",
+"es": "el índice",
+"lauks": "x1",
+"bija": "el índice de paro",
+"ir": "el índice de desempleo"
+},
+{
+"id": "c2:111",
+"es": "la maternidad",
+"lauks": "x1",
+"bija": "La baja por maternidad",
+"ir": "La incapacidad por maternidad"
+},
+{
+"id": "c2:111",
+"es": "la maternidad",
+"lauks": "t1",
+"bija": "baja",
+"ir": "incapacidad"
+},
+{
+"id": "a1:57",
+"es": "de",
+"lauks": "x1",
+"bija": "hablar de fútbol",
+"ir": "hablar de futbol"
+},
+{
+"id": "a1:98",
+"es": "pedir",
+"lauks": "x2",
+"bija": "pedimos, pedís",
+"ir": "pedimos"
+},
+{
+"id": "a1:133",
+"es": "pensar",
+"lauks": "x2",
+"bija": "pensamos, pensáis",
+"ir": "pensamos"
+},
+{
+"id": "a1:150",
+"es": "poder",
+"lauks": "x2",
+"bija": "podemos, podéis",
+"ir": "podemos"
+},
+{
+"id": "a1:164",
+"es": "la tierra",
+"lauks": "i1",
+"bija": "al suelo",
+"ir": "al piso"
+},
+{
+"id": "a1:165",
+"es": "solo",
+"lauks": "x1",
+"bija": "solo dos plazas",
+"ir": "solo dos lugares"
+},
+{
+"id": "a1:192",
+"es": "volar",
+"lauks": "x2",
+"bija": "volamos, voláis",
+"ir": "volamos"
+},
+{
+"id": "a1:223",
+"es": "dar",
+"lauks": "x2",
+"bija": "damos, dais, dan",
+"ir": "damos, dan"
+},
+{
+"id": "a1:223",
+"es": "dar",
+"lauks": "x2",
+"bija": "dimos, disteis, dieron",
+"ir": "dimos, dieron"
+},
+{
+"id": "a1:227",
+"es": "ir",
+"lauks": "x2",
+"bija": "vamos, vais, van",
+"ir": "vamos, van"
+},
+{
+"id": "a1:254",
+"es": "verde",
+"lauks": "i0",
+"bija": "Los tomates están verdes",
+"ir": "Los jitomates están verdes"
+},
+{
+"id": "a1:261",
+"es": "tener",
+"lauks": "x2",
+"bija": "tenemos, tenéis, tienen",
+"ir": "tenemos, tienen"
+},
+{
+"id": "a1:311",
+"es": "saber",
+"lauks": "x2",
+"bija": "sabemos, sabéis, saben",
+"ir": "sabemos, saben"
+},
+{
+"id": "a1:386",
+"es": "hacer",
+"lauks": "x0",
+"bija": "hacer una tarta",
+"ir": "hacer un pastel"
+},
+{
+"id": "a1:413",
+"es": "querer",
+"lauks": "x2",
+"bija": "queremos, queréis",
+"ir": "queremos"
+},
+{
+"id": "a1:417",
+"es": "mañana",
+"lauks": "x1",
+"bija": "Trabajo por la mañana",
+"ir": "Trabajo en la mañana"
+},
+{
+"id": "a1:471",
+"es": "servir",
+"lauks": "x2",
+"bija": "servimos, servís",
+"ir": "servimos"
+},
+{
+"id": "a1:482",
+"es": "probar",
+"lauks": "x2",
+"bija": "probamos, probáis",
+"ir": "probamos"
+},
+{
+"id": "a1:484",
+"es": "el programa",
+"lauks": "x1",
+"bija": "ordenador",
+"ir": "computadora"
+},
+{
+"id": "a1:513",
+"es": "malo",
+"lauks": "t1",
+"bija": "La leche está mala",
+"ir": "La leche está echada a perder"
+},
+{
+"id": "a1:513",
+"es": "malo",
+"lauks": "i0",
+"bija": "Está malo",
+"ir": "Está enfermo"
+},
+{
+"id": "a1:539",
+"es": "ver",
+"lauks": "x2",
+"bija": "vemos, veis, ven",
+"ir": "vemos, ven"
+},
+{
+"id": "a1:542",
+"es": "ser",
+"lauks": "x2",
+"bija": "somos, sois, son",
+"ir": "somos, son"
+},
+{
+"id": "a1:547",
+"es": "se",
+"lauks": "t1",
+"bija": "nos lavamos, os laváis, se lavan",
+"ir": "nos lavamos, se lavan"
+},
+{
+"id": "a1:572",
+"es": "jugar",
+"lauks": "x2",
+"bija": "jugamos, jugáis",
+"ir": "jugamos"
+},
+{
+"id": "a1:620",
+"es": "perder",
+"lauks": "x2",
+"bija": "perdemos, perdéis",
+"ir": "perdemos"
+},
+{
+"id": "a1:690",
+"es": "comer",
+"lauks": "t1",
+"bija": "Se ha comido toda la tarta",
+"ir": "Se ha comido todo el pastel"
+},
+{
+"id": "a2:18",
+"es": "el compartimento",
+"lauks": "x1",
+"bija": "un compartimento para el portátil",
+"ir": "un compartimento para la laptop"
+},
+{
+"id": "a2:57",
+"es": "registrar",
+"lauks": "x1",
+"bija": "el bolso",
+"ir": "la bolsa"
+},
+{
+"id": "a2:57",
+"es": "registrar",
+"lauks": "i0",
+"bija": "registrar el bolso",
+"ir": "registrar la bolsa"
+},
+{
+"id": "a2:60",
+"es": "ordenar",
+"lauks": "x1",
+"bija": "la habitación",
+"ir": "el cuarto"
+},
+{
+"id": "a2:65",
+"es": "encender",
+"lauks": "t0",
+"bija": "ordenador",
+"ir": "computadora"
+},
+{
+"id": "a2:146",
+"es": "encargar",
+"lauks": "x1",
+"bija": "encargar una tarta",
+"ir": "encargar un pastel"
+},
+{
+"id": "a2:150",
+"es": "grabar",
+"lauks": "x1",
+"bija": "grabar un vídeo",
+"ir": "grabar un video"
+},
+{
+"id": "a2:150",
+"es": "grabar",
+"lauks": "t0",
+"bija": "vídeo, canción vai móvil",
+"ir": "video, canción vai celular"
+},
+{
+"id": "a2:169",
+"es": "mudarse",
+"lauks": "x2",
+"bija": "me, te, se, nos, os",
+"ir": "me, te, se, nos"
+},
+{
+"id": "a2:213",
+"es": "atender",
+"lauks": "t0",
+"bija": "el camarero",
+"ir": "el mesero"
+},
+{
+"id": "a2:569",
+"es": "el objeto",
+"lauks": "i1",
+"bija": "la asignatura",
+"ir": "la materia"
+},
+{
+"id": "a2:807",
+"es": "pegar",
+"lauks": "x1",
+"bija": "Me has pegado la gripe",
+"ir": "Me has pegado la gripa"
+},
+{
+"id": "a2:807",
+"es": "pegar",
+"lauks": "t0",
+"bija": "sello",
+"ir": "timbre"
+},
+{
+"id": "a2:1109",
+"es": "el examen",
+"lauks": "t1",
+"bija": "suspender",
+"ir": "reprobar"
+},
+{
+"id": "a2:1376",
+"es": "subir",
+"lauks": "t0",
+"bija": "vídeo",
+"ir": "video"
+},
+{
+"id": "a2:1429",
+"es": "la pieza",
+"lauks": "t0",
+"bija": "puzle",
+"ir": "rompecabezas"
+},
+{
+"id": "a2:1429",
+"es": "la pieza",
+"lauks": "t1",
+"bija": "Una pieza de recambio",
+"ir": "Una pieza de refacción"
+},
+{
+"id": "a2:1542",
+"es": "presentar",
+"lauks": "i1",
+"bija": "conducir",
+"ir": "manejar"
+},
+{
+"id": "a2:1615",
+"es": "volver",
+"lauks": "i1",
+"bija": "devolver",
+"ir": "regresar"
+},
+{
+"id": "a2:1636",
+"es": "igual",
+"lauks": "x2",
+"bija": "Igual viene mañana",
+"ir": "Igual y viene mañana"
+},
+{
+"id": "b1:40",
+"es": "suspender",
+"lauks": "i1",
+"bija": "suspender un examen",
+"ir": "reprobar un examen"
+},
+{
+"id": "b1:85",
+"es": "reproducir",
+"lauks": "t0",
+"bija": "vídeo",
+"ir": "video"
+},
+{
+"id": "b1:191",
+"es": "el encargo",
+"lauks": "i1",
+"bija": "los deberes",
+"ir": "la tarea"
+},
+{
+"id": "b1:628",
+"es": "ejecutar",
+"lauks": "i0",
+"bija": "hacer los deberes",
+"ir": "hacer la tarea"
+},
+{
+"id": "b1:653",
+"es": "propio",
+"lauks": "i0",
+"bija": "cogió su abrigo",
+"ir": "tomó su abrigo"
+},
+{
+"id": "b1:872",
+"es": "perezoso",
+"lauks": "i0",
+"bija": "pereza: Me da pereza salir",
+"ir": "flojera: Me da flojera salir"
+},
+{
+"id": "b1:1144",
+"es": "el mango",
+"lauks": "t0",
+"bija": "zumo",
+"ir": "jugo"
+},
+{
+"id": "b1:1144",
+"es": "el mango",
+"lauks": "t1",
+"bija": "tener la sartén por el mango",
+"ir": "tener el sartén por el mango"
+},
+{
+"id": "b1:1144",
+"es": "el mango",
+"lauks": "i0",
+"bija": "el pomo",
+"ir": "la perilla"
+},
+{
+"id": "b1:1144",
+"es": "el mango",
+"lauks": "i0",
+"bija": "la manilla",
+"ir": "la manija"
+},
+{
+"id": "b1:1247",
+"es": "editar",
+"lauks": "t0",
+"bija": "vídeo",
+"ir": "video"
+},
+{
+"id": "b1:1333",
+"es": "guardar",
+"lauks": "t0",
+"bija": "en la nevera",
+"ir": "en el refrigerador"
+},
+{
+"id": "b1:1392",
+"es": "invertir",
+"lauks": "i1",
+"bija": "dar la vuelta",
+"ir": "voltear"
+},
+{
+"id": "b1:1444",
+"es": "la plantilla",
+"lauks": "t1",
+"bija": "estar en plantilla",
+"ir": "estar de planta"
+},
+{
+"id": "b1:1797",
+"es": "la suerte",
+"lauks": "t1",
+"bija": "echar a suertes",
+"ir": "echar a la suerte"
+},
+{
+"id": "b1:1942",
+"es": "la demanda",
+"lauks": "i0",
+"bija": "la demanda de pisos",
+"ir": "la demanda de departamentos"
+},
+{
+"id": "b1:1943",
+"es": "ceder",
+"lauks": "t0",
+"bija": "sitio",
+"ir": "lugar"
+},
+{
+"id": "b1:1943",
+"es": "ceder",
+"lauks": "i1",
+"bija": "devolver",
+"ir": "regresar"
+},
+{
+"id": "b1:2446",
+"es": "el golpe",
+"lauks": "i1",
+"bija": "el calambre",
+"ir": "el toque"
+},
+{
+"id": "b1:2665",
+"es": "la tensión",
+"lauks": "i1",
+"bija": "el suspense: una película de suspense",
+"ir": "el suspenso: una película de suspenso"
+},
+{
+"id": "b1:2827",
+"es": "la escena",
+"lauks": "t1",
+"bija": "montar una escena",
+"ir": "hacer una escena"
+},
+{
+"id": "b1:2948",
+"es": "adelantar",
+"lauks": "i0",
+"bija": "darse prisa",
+"ir": "apurarse"
+},
+{
+"id": "b1:3022",
+"es": "diferir",
+"lauks": "t1",
+"bija": "en directo",
+"ir": "en vivo"
+},
+{
+"id": "b1:3404",
+"es": "transmitir",
+"lauks": "t0",
+"bija": "en directo",
+"ir": "en vivo"
+},
+{
+"id": "b1:3404",
+"es": "transmitir",
+"lauks": "i1",
+"bija": "Dale recuerdos",
+"ir": "Dale saludos"
+},
+{
+"id": "b1:3524",
+"es": "romper",
+"lauks": "i1",
+"bija": "Se me ha roto el móvil",
+"ir": "Se me ha roto el celular"
+},
+{
+"id": "b2:329",
+"es": "el/la cólera",
+"lauks": "i0",
+"bija": "el enfado",
+"ir": "el enojo"
+},
+{
+"id": "b2:329",
+"es": "el/la cólera",
+"lauks": "i0",
+"bija": "estoy enfadado",
+"ir": "estoy enojado"
+},
+{
+"id": "c1:119",
+"es": "el partido",
+"lauks": "t0",
+"bija": "fútbol",
+"ir": "futbol"
+},
+{
+"id": "a1:83",
+"es": "usar",
+"lauks": "x1",
+"bija": "usar un ordenador",
+"ir": "usar una computadora"
+},
+{
+"id": "a1:83",
+"es": "usar",
+"lauks": "i1",
+"bija": "uso el ordenador",
+"ir": "uso la computadora"
+},
+{
+"id": "a1:83",
+"es": "usar",
+"lauks": "i1",
+"bija": "uso con el ordenador",
+"ir": "uso con la computadora"
+},
+{
+"id": "a1:307",
+"es": "comprar",
+"lauks": "t1",
+"bija": "hacer la compra",
+"ir": "hacer el súper"
+},
+{
+"id": "a1:360",
+"es": "vivir",
+"lauks": "t1",
+"bija": "vivimos, vivís, viven",
+"ir": "vivimos, viven"
+},
+{
+"id": "a2:12",
+"es": "desconectar",
+"lauks": "x1",
+"bija": "desconectar el ordenador",
+"ir": "desconectar la computadora"
+},
+{
+"id": "a2:87",
+"es": "la manga",
+"lauks": "t0",
+"bija": "tarta",
+"ir": "pastel"
+},
+{
+"id": "a2:344",
+"es": "directo",
+"lauks": "i0",
+"bija": "ir todo recto",
+"ir": "ir derecho"
+},
+{
+"id": "a2:916",
+"es": "la máquina",
+"lauks": "t0",
+"bija": "billetes",
+"ir": "boletos"
+},
+{
+"id": "a2:1076",
+"es": "plantar",
+"lauks": "x1",
+"bija": "plantar tomates",
+"ir": "plantar jitomates"
+},
+{
+"id": "a2:1157",
+"es": "reservar",
+"lauks": "x1",
+"bija": "reservar una habitación",
+"ir": "reservar un cuarto"
+},
+{
+"id": "a2:1370",
+"es": "la clavija",
+"lauks": "x2",
+"bija": "enchufe",
+"ir": "contacto"
+},
+{
+"id": "a2:1382",
+"es": "la bota",
+"lauks": "x1",
+"bija": "botas de agua",
+"ir": "botas de lluvia"
+},
+{
+"id": "a2:1514",
+"es": "la venta",
+"lauks": "i0",
+"bija": "de rebajas",
+"ir": "en oferta"
+},
+{
+"id": "b1:89",
+"es": "alternar",
+"lauks": "i1",
+"bija": "quedar con un amigo",
+"ir": "verse con un amigo"
+},
+{
+"id": "b1:95",
+"es": "restar",
+"lauks": "i1",
+"bija": "Me ha quitado el móvil",
+"ir": "Me ha quitado el celular"
+},
+{
+"id": "b1:319",
+"es": "aparte",
+"lauks": "i0",
+"bija": "una habitación aparte",
+"ir": "un cuarto aparte"
+},
+{
+"id": "b1:782",
+"es": "refrescar",
+"lauks": "x2",
+"bija": "Por la noche refresca",
+"ir": "En la noche refresca"
+},
+{
+"id": "b1:1041",
+"es": "el terreno",
+"lauks": "i0",
+"bija": "el suelo",
+"ir": "el piso"
+},
+{
+"id": "b1:1059",
+"es": "genial",
+"lauks": "t1",
+"bija": "Pasarlo genial",
+"ir": "Pasarla genial"
+},
+{
+"id": "b1:1059",
+"es": "genial",
+"lauks": "i1",
+"bija": "pasarlo",
+"ir": "pasarla"
+},
+{
+"id": "b1:1059",
+"es": "genial",
+"lauks": "i1",
+"bija": "Lo pasamos genial",
+"ir": "La pasamos genial"
+},
+{
+"id": "b1:1109",
+"es": "acostumbrar",
+"lauks": "i0",
+"bija": "Suelo cenar pronto",
+"ir": "Suelo cenar temprano"
+},
+{
+"id": "b1:1215",
+"es": "doméstico",
+"lauks": "i1",
+"bija": "los deberes",
+"ir": "la tarea"
+},
+{
+"id": "b1:1218",
+"es": "la palanca",
+"lauks": "x1",
+"bija": "la palanca de cambio",
+"ir": "la palanca de velocidades"
+},
+{
+"id": "b1:1224",
+"es": "la grapa",
+"lauks": "x1",
+"bija": "la grapadora",
+"ir": "la engrapadora"
+},
+{
+"id": "b1:1224",
+"es": "la grapa",
+"lauks": "t1",
+"bija": "grapar",
+"ir": "engrapar"
+},
+{
+"id": "b1:1224",
+"es": "la grapa",
+"lauks": "t1",
+"bija": "Grapa las hojas",
+"ir": "Engrapa las hojas"
+},
+{
+"id": "b1:1324",
+"es": "la vaina",
+"lauks": "x1",
+"bija": "la vaina del guisante",
+"ir": "la vaina del chícharo"
+},
+{
+"id": "b1:1330",
+"es": "la barrera",
+"lauks": "i0",
+"bija": "la valla",
+"ir": "la cerca"
+},
+{
+"id": "b1:1456",
+"es": "la campaña",
+"lauks": "x2",
+"bija": "tienda de campaña",
+"ir": "casa de campaña"
+},
+{
+"id": "b1:1785",
+"es": "la licencia",
+"lauks": "x1",
+"bija": "licencia de obras",
+"ir": "licencia de construcción"
+},
+{
+"id": "b1:1785",
+"es": "la licencia",
+"lauks": "t0",
+"bija": "de obras",
+"ir": "de construcción"
+},
+{
+"id": "b1:2231",
+"es": "arrebatar",
+"lauks": "x1",
+"bija": "me arrebató el bolso",
+"ir": "me arrebató la bolsa"
+},
+{
+"id": "b1:2231",
+"es": "arrebatar",
+"lauks": "i0",
+"bija": "coger",
+"ir": "tomar"
+},
+{
+"id": "b1:2362",
+"es": "desplumar",
+"lauks": "i1",
+"bija": "coger flores",
+"ir": "cortar flores"
+},
+{
+"id": "b1:2414",
+"es": "la espuma",
+"lauks": "x1",
+"bija": "la espuma de afeitar",
+"ir": "la espuma para rasurar"
+},
+{
+"id": "b1:2414",
+"es": "la espuma",
+"lauks": "i1",
+"bija": "la gomaespuma",
+"ir": "el hule espuma"
+},
+{
+"id": "b1:2460",
+"es": "arrastrar",
+"lauks": "i1",
+"bija": "Tirar",
+"ir": "Jale"
+},
+{
+"id": "b1:2607",
+"es": "suspirar",
+"lauks": "i0",
+"bija": "te echo de menos",
+"ir": "te extraño"
+},
+{
+"id": "b1:2697",
+"es": "brotar",
+"lauks": "t1",
+"bija": "un brote de gripe",
+"ir": "un brote de influenza"
+},
+{
+"id": "b1:3113",
+"es": "atascar",
+"lauks": "t0",
+"bija": "atascar el váter",
+"ir": "atascar el excusado"
+},
+{
+"id": "b1:3533",
+"es": "la comunicación",
+"lauks": "i1",
+"bija": "el tráfico",
+"ir": "el tránsito"
+},
+{
+"id": "b2:304",
+"es": "incubar",
+"lauks": "x1",
+"bija": "incubar una gripe",
+"ir": "incubar una gripa"
+},
+{
+"id": "b2:304",
+"es": "incubar",
+"lauks": "t0",
+"bija": "gripe",
+"ir": "gripa"
+},
+{
+"id": "b2:977",
+"es": "curtido",
+"lauks": "i0",
+"bija": "moreno",
+"ir": "bronceado"
+},
+{
+"id": "b2:1045",
+"es": "la fundición",
+"lauks": "x1",
+"bija": "una estufa de fundición",
+"ir": "un sartén de fundición"
+},
+{
+"id": "b2:1644",
+"es": "el simulador",
+"lauks": "t0",
+"bija": "conducción",
+"ir": "manejo"
+},
+{
+"id": "b2:1955",
+"es": "la amonestación",
+"lauks": "i1",
+"bija": "una bronca vai una regañina",
+"ir": "un regaño"
+},
+{
+"id": "b2:2135",
+"es": "la villa",
+"lauks": "t0",
+"bija": "piscina",
+"ir": "alberca"
+},
+{
+"id": "b2:2277",
+"es": "la maldición",
+"lauks": "i0",
+"bija": "las palabrotas",
+"ir": "las groserías"
+},
+{
+"id": "b2:2292",
+"es": "pitar",
+"lauks": "x1",
+"bija": "pitar un penalti",
+"ir": "pitar un penal"
+},
+{
+"id": "b2:2292",
+"es": "pitar",
+"lauks": "i1",
+"bija": "Me pitan los oídos",
+"ir": "Me zumban los oídos"
+},
+{
+"id": "c1:184",
+"es": "el concurso",
+"lauks": "t0",
+"bija": "presentador",
+"ir": "conductor"
+},
+{
+"id": "c1:184",
+"es": "el concurso",
+"lauks": "t1",
+"bija": "concurso de acreedores",
+"ir": "concurso mercantil"
+},
+{
+"id": "c1:184",
+"es": "el concurso",
+"lauks": "i0",
+"bija": "la competición",
+"ir": "la competencia"
+},
+{
+"id": "a1:63",
+"es": "el coche",
+"lauks": "t0",
+"bija": "billete",
+"ir": "boleto"
+},
+{
+"id": "a1:63",
+"es": "el coche",
+"lauks": "t0",
+"bija": "aparcar",
+"ir": "estacionar"
+},
+{
+"id": "a1:63",
+"es": "el coche",
+"lauks": "t0",
+"bija": "conducir",
+"ir": "manejar"
+},
+{
+"id": "a1:63",
+"es": "el coche",
+"lauks": "t1",
+"bija": "el coche cama",
+"ir": "el coche dormitorio"
+},
+{
+"id": "a1:318",
+"es": "venir",
+"lauks": "x2",
+"bija": "venimos, venís, vienen",
+"ir": "venimos, vienen"
+},
+{
+"id": "a1:542",
+"es": "estar",
+"lauks": "x2",
+"bija": "estamos, estáis, están",
+"ir": "estamos, están"
+},
+{
+"id": "a2:49",
+"es": "vestir",
+"lauks": "x2",
+"bija": "vestimos, vestís, visten",
+"ir": "vestimos, visten"
+},
+{
+"id": "a2:579",
+"es": "recto",
+"lauks": "x2",
+"bija": "todo recto",
+"ir": "derecho"
+},
+{
+"id": "a2:579",
+"es": "recto",
+"lauks": "i0",
+"bija": "todo recto",
+"ir": "derecho"
+},
+{
+"id": "a2:883",
+"es": "lucir",
+"lauks": "x2",
+"bija": "lucimos, lucís, lucen",
+"ir": "lucimos, lucen"
+},
+{
+"id": "a2:936",
+"es": "medir",
+"lauks": "x2",
+"bija": "medimos, medís, miden",
+"ir": "medimos, miden"
+},
+{
+"id": "a2:1179",
+"es": "remover",
+"lauks": "x2",
+"bija": "removemos, removéis, remueven",
+"ir": "removemos, remueven"
+},
+{
+"id": "a2:1179",
+"es": "remover",
+"lauks": "i1",
+"bija": "Quita la chaqueta de la silla",
+"ir": "Quita la chamarra de la silla"
+},
+{
+"id": "a2:1323",
+"es": "en cuanto",
+"lauks": "x2",
+"bija": "me ducho",
+"ir": "me baño"
+},
+{
+"id": "a2:1329",
+"es": "sino",
+"lauks": "x2",
+"bija": "lo alquilé",
+"ir": "lo renté"
+},
+{
+"id": "a2:1481",
+"es": "practicar",
+"lauks": "i1",
+"bija": "jugar a: Juego al fútbol",
+"ir": "jugar: Juego futbol"
+},
+{
+"id": "b1:443",
+"es": "la pantalla",
+"lauks": "x2",
+"bija": "la pantalla del móvil",
+"ir": "la pantalla del celular"
+},
+{
+"id": "b1:443",
+"es": "la pantalla",
+"lauks": "t0",
+"bija": "móvil",
+"ir": "celular"
+},
+{
+"id": "b1:443",
+"es": "la pantalla",
+"lauks": "t0",
+"bija": "ordenador",
+"ir": "computadora"
+},
+{
+"id": "b1:495",
+"es": "quebrar",
+"lauks": "x2",
+"bija": "quebramos, quebráis, quiebran",
+"ir": "quebramos, quiebran"
+},
+{
+"id": "b1:625",
+"es": "atravesar",
+"lauks": "x2",
+"bija": "atravesamos, atravesáis, atraviesan",
+"ir": "atravesamos, atraviesan"
+},
+{
+"id": "b1:701",
+"es": "la apuesta",
+"lauks": "i1",
+"bija": "el tipo de interés",
+"ir": "la tasa de interés"
+},
+{
+"id": "b1:744",
+"es": "sensible",
+"lauks": "t0",
+"bija": "subida",
+"ir": "aumento"
+},
+{
+"id": "b1:2767",
+"es": "tropezar",
+"lauks": "i1",
+"bija": "quedar con",
+"ir": "quedar de verse con"
+},
+{
+"id": "b1:2893",
+"es": "el tono",
+"lauks": "t0",
+"bija": "móvil",
+"ir": "celular"
+},
+{
+"id": "b1:2903",
+"es": "confiar",
+"lauks": "x2",
+"bija": "bet confiamos, confiáis",
+"ir": "bet confiamos"
+},
+{
+"id": "b1:3148",
+"es": "demostrar",
+"lauks": "x2",
+"bija": "demostramos, demostráis, demuestran",
+"ir": "demostramos, demuestran"
+},
+{
+"id": "a2:830",
+"es": "la cuenta",
+"lauks": "i0",
+"bija": "la factura",
+"ir": "el recibo"
+},
+{
+"id": "a2:1363",
+"es": "la estación",
+"lauks": "i0",
+"bija": "la estación de autobuses",
+"ir": "la central de autobuses"
+},
+{
+"id": "a1:372",
+"es": "la luz",
+"lauks": "x1",
+"bija": "la factura de la luz",
+"ir": "el recibo de la luz"
+},
+{
+"id": "a1:372",
+"es": "la luz",
+"lauks": "t0",
+"bija": "pagar un factura",
+"ir": "pagar un recibo"
+},
+{
+"id": "b1:1341",
+"es": "la ilusión",
+"lauks": "x1",
+"bija": "Me hace ilusión",
+"ir": "Me da ilusión"
+},
+{
+"id": "b1:1341",
+"es": "la ilusión",
+"lauks": "i0",
+"bija": "Me hace ilusión",
+"ir": "Me da ilusión"
+},
+{
+"id": "b1:3421",
+"es": "la confirmación",
+"lauks": "t0",
+"bija": "reserva",
+"ir": "reservación"
+},
+{
+"id": "b1:3421",
+"es": "la confirmación",
+"lauks": "t1",
+"bija": "confirmar la reserva",
+"ir": "confirmar la reservación"
+},
+{
+"id": "b2:2122",
+"es": "la captura",
+"lauks": "t1",
+"bija": "hacer una captura",
+"ir": "tomar una captura"
+},
+{
+"id": "b2:2720",
+"es": "cobrar",
+"lauks": "t1",
+"bija": "a final de mes",
+"ir": "a fin de mes"
+},
+{
+"id": "c1:119",
+"es": "el partido",
+"lauks": "x1",
+"bija": "votar a un partido",
+"ir": "votar por un partido"
+},
+{
+"id": "a2:12",
+"es": "desconectar",
+"lauks": "i1",
+"bija": "desconectar",
+"ir": "desconectarse"
+},
+{
+"id": "b2:969",
+"es": "la fianza",
+"lauks": "i1",
+"bija": "avalista",
+"ir": "aval"
+},
+{
+"id": "b1:2483",
+"es": "untar",
+"lauks": "x1",
+"bija": "untar a alguien",
+"ir": "untarle la mano a alguien"
+},
+{
+"id": "a1:606",
+"es": "la puerta",
+"lauks": "x2",
+"bija": "puerta de embarque",
+"ir": "puerta de abordaje"
+},
+{
+"id": "a2:118",
+"es": "anular",
+"lauks": "t1",
+"bija": "reserva",
+"ir": "reservación"
+},
+{
+"id": "a2:1084",
+"es": "el piloto",
+"lauks": "x1",
+"bija": "el piloto rojo",
+"ir": "la luz piloto roja"
+},
+{
+"id": "a2:1084",
+"es": "el piloto",
+"lauks": "x1",
+"bija": "el piloto",
+"ir": "la luz piloto"
+}
+]
