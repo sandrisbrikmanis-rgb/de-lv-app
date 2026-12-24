@@ -64,7 +64,7 @@ def salikt(l):
             else: q['c'][n][1 if la[2]=='m' else 3]=s
     for i,e,la in STRIP: c((i,e))[la[0]][int(la[1])]=c((i,e))[la[0]][int(la[1])].replace('_','')
     return R,vi
-FIX={'la oposición','la cuota','el lugar','el pastel','la llave','la pluma','la fianza','el departamento','la pala','la pastilla','la bolsa','la sesión','el campo','el punto','la tesis','el tratamiento','la consulta','suspender'}
+FIX={'el curso','la fiesta','cargar','la oposición','la cuota','el lugar','el pastel','la llave','la pluma','la fianza','el departamento','la pala','la pastilla','la bolsa','la sesión','el campo','el punto','la tesis','el tratamiento','la consulta','suspender'}
 STRIP={('a2:1505','el platillo','t1'),('b2:802','la aleta','x2'),('a2:1379','el sello','i0'),('a1:513','malo','i0'),('b1:40','suspender','i1')}   # violets izņemtai nozīmei
 def kartite(q):
     '''gala JSON kartīte ar akcentiem (kā cards/nozimes/<l>)'''
