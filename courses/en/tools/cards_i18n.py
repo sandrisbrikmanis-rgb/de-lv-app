@@ -5,7 +5,7 @@
   python3 tools/cards_i18n.py build <l>      cards/<l>/kartites-gb.json un kartites-us.json (secība un ids kā LV)
 Pirms src: python3 tools/build_us_cards.py <visas partijas> papildus. Avota rinda: E angļu = LV; C vārds = nozīme = angļu – LV.
 Tulkojuma rinda: E tulkojums; C nozīme = tulkojums. Valodu iestatījumi: cards_lang_cfg.py (no spāņu kursa)."""
-import re,sys,os,glob,json,copy
+import shutil,subprocess,re,sys,os,glob,json,copy
 os.chdir(os.path.dirname(os.path.abspath(__file__))+'/..');sys.path.insert(0,'tools')
 BU='variants/us/cards/build/';T='cards/tulk/'
 def parse(p):
@@ -52,9 +52,12 @@ def warn(*a):C_['W']+=1;print('W',*a)
 def check(l,B):
     import cards_lang_cfg as K
     cfg=K.LANG[l];D=T+l+'/';DASH=l not in('lt','et','hu','pl','cs','sk','nl');SP=EN=None
+    HP=[x for x in cfg['hun'].split('|')];FAST=l not in('it','fr') and shutil.which('hunspell') and all(os.path.exists(x+'.dic') and os.path.exists(x+'.aff') for x in HP) and l not in('hu','fi','is','et','lb')
     try:
+        if FAST:raise StopIteration
         S=[K.load_dict(x) for x in cfg['hun'].split('|')];SP=lambda w:any(d.lookup(w) for d in S)
         e=K.load_dict(K.CACHE+'/en/en_GB');EN=e.lookup
+    except StopIteration:SP=lambda w:False
     except Exception as x:print('Pareizrakstības vārdnīcas nav:',x)
     OK=set(open(D+'ok.txt').read().split()) if os.path.exists(D+'ok.txt') else set();cache={}
     def known(w):
@@ -64,6 +67,14 @@ def check(l,B):
             except Exception:cache[w]=True
         return cache[w]
     if B==['visi']:B=[os.path.basename(f)[:-4] for f in sorted(glob.glob(T+'src/*.txt'))]
+    if FAST:
+        ws={w for b in B if os.path.exists(D+b+'.txt') for w in WD.findall(re.sub(r'[*_]','',open(D+b+'.txt').read())) if len(w)>1};V={}
+        for w in ws:V[w]={w,w.lower(),w.capitalize()}|({y for x in w.split('-') for y in(x,x.capitalize()) if len(x)>1} if '-' in w else set())
+        al=sorted(set().union(*V.values())) if V else [];good=set()
+        for x in HP:
+            r=subprocess.run(['hunspell','-i','utf-8','-l','-d',x],input='\n'.join('^'+w for w in al),capture_output=True,text=True)
+            good|=set(al)-set(r.stdout.split('\n'))
+        for w in ws:cache[w]=bool(V[w]&{w,w.lower(),w.capitalize()}&good or('-' in w and all(len(x)<2 or x in good or x.capitalize() in good for x in w.split('-'))))
     for b in B:
         s_=parse(f'{T}src/{b}.txt');p=D+b+'.txt'
         if not os.path.exists(p):err(b,'faila nav');continue
