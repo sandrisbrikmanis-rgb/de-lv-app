@@ -1,0 +1,534 @@
+{
+ "id": "pageNumbers",
+ "title": "Numrat dhe sasia",
+ "subtitle": "treinta y uno, doscientas, la mitad",
+ "intro": "Numrat nga 1 deri në 10 i njeh tashmë. Këtu janë numrat më të mëdhenj, llogaritja, thyesat dhe si thuhet “një litër qumësht” dhe “më shumë se njëqind”.",
+ "sections": [
+  {
+   "title": "Përmbledhje e shkurtër",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo treinta y dos libros.",
+       "Kam tridhjetë e dy libra."
+      ],
+      [
+       "Dos más dos son cuatro.",
+       "Dy plus dy bëjnë katër."
+      ],
+      [
+       "Compro un litro de leche.",
+       "Blej një litër qumësht."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "costar (cuesta, cuestan)",
+       "kushton"
+      ],
+      [
+       "el euro",
+       "euro"
+      ],
+      [
+       "la página",
+       "faqe"
+      ],
+      [
+       "la persona",
+       "njeri, person"
+      ],
+      [
+       "el pueblo",
+       "fshat"
+      ],
+      [
+       "el litro",
+       "litër"
+      ],
+      [
+       "el kilo",
+       "kilogram"
+      ],
+      [
+       "la harina",
+       "miell"
+      ],
+      [
+       "la patata",
+       "patate"
+      ],
+      [
+       "entender (entiendo)",
+       "kuptoj"
+      ],
+      [
+       "dormir (duermo)",
+       "fle"
+      ],
+      [
+       "comprar",
+       "blej"
+      ],
+      [
+       "necesitar",
+       "kam nevojë"
+      ],
+      [
+       "beber",
+       "pi"
+      ],
+      [
+       "estudiar",
+       "mësoj"
+      ],
+      [
+       "caro, cara",
+       "i shtrenjtë, e shtrenjtë"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nga 11 deri në 100",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "once",
+       "11"
+      ],
+      [
+       "doce",
+       "12"
+      ],
+      [
+       "trece",
+       "13"
+      ],
+      [
+       "catorce",
+       "14"
+      ],
+      [
+       "quince",
+       "15"
+      ],
+      [
+       "dieciséis",
+       "16"
+      ],
+      [
+       "diecisiete",
+       "17"
+      ],
+      [
+       "dieciocho",
+       "18"
+      ],
+      [
+       "diecinueve",
+       "19"
+      ],
+      [
+       "veinte",
+       "20"
+      ],
+      [
+       "veintiuno",
+       "21"
+      ],
+      [
+       "veintidós",
+       "22"
+      ],
+      [
+       "treinta",
+       "30"
+      ],
+      [
+       "treinta y uno",
+       "31"
+      ],
+      [
+       "treinta y dos",
+       "32"
+      ],
+      [
+       "cuarenta",
+       "40"
+      ],
+      [
+       "cincuenta",
+       "50"
+      ],
+      [
+       "sesenta",
+       "60"
+      ],
+      [
+       "setenta",
+       "70"
+      ],
+      [
+       "ochenta",
+       "80"
+      ],
+      [
+       "noventa",
+       "90"
+      ],
+      [
+       "cien",
+       "100"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Deri në 29 numri shkruhet me një fjalë: *veinticuatro* (24). Nga 31 deri në 99 midis dhjetësheve dhe njësheve vihet *y*, si “e” në shqip: *cuarenta y cinco* (45). Shenjë theksi kanë *dieciséis, veintidós, veintitrés, veintiséis* dhe trajta *veintiún*."
+    },
+    {
+     "t": "text",
+     "s": "Nëse numri mbaron me “një”, para një emri të gjinisë mashkullore thuhet *veintiún*, *treinta y un*, kurse para gjinisë femërore — *veintiuna*, *treinta y una*. Emri është në shumës."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi padre tiene cuarenta y un años.",
+       "Babai im është dyzet e një vjeç."
+      ],
+      [
+       "En la escuela hay veintiuna mesas.",
+       "Në shkollë ka njëzet e një tryeza."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cien*, *ciento*, *doscientos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Saktësisht njëqind është *cien*; kështu thuhet edhe para *mil*: *cien mil*. Nga 101 deri në 199 thuhet *ciento*, dhe pas tij nuk vihet *y*, megjithëse në shqip themi “njëqind e një”: *ciento uno* (101), *ciento veinte* (120)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doscientos, doscientas",
+       "200"
+      ],
+      [
+       "trescientos, trescientas",
+       "300"
+      ],
+      [
+       "cuatrocientos, cuatrocientas",
+       "400"
+      ],
+      [
+       "quinientos, quinientas",
+       "500",
+       "trajtë e veçantë"
+      ],
+      [
+       "seiscientos, seiscientas",
+       "600"
+      ],
+      [
+       "setecientos, setecientas",
+       "700",
+       "*sete-*, jo *siete-*"
+      ],
+      [
+       "ochocientos, ochocientas",
+       "800"
+      ],
+      [
+       "novecientos, novecientas",
+       "900",
+       "*nove-*, jo *nueve-*"
+      ],
+      [
+       "mil",
+       "1000"
+      ],
+      [
+       "dos mil",
+       "2000"
+      ],
+      [
+       "un millón",
+       "1 000 000"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Qindëshet nga 200 deri në 900 përshtaten me emrin: *doscientos libros*, *doscientas casas*. *cien* dhe *mil* nuk ndryshojnë sipas gjinisë. “Një mijë” është thjesht *mil*, pa *un*. Nëse emri vjen menjëherë pas *millón*, para tij vihet *de*: *un millón de euros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El coche cuesta cien mil euros.",
+       "Makina kushton njëqind mijë euro."
+      ],
+      [
+       "El libro tiene ciento veinte páginas.",
+       "Libri ka njëqind e njëzet faqe."
+      ],
+      [
+       "En el pueblo hay doscientas casas.",
+       "Në fshat ka dyqind shtëpi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Viti lexohet si një numër i zakonshëm: 2026 është *dos mil veintiséis*, 1985 — *mil novecientos ochenta y cinco*."
+    }
+   ]
+  },
+  {
+   "title": "Llogaritja",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*más*",
+       "plus"
+      ],
+      [
+       "*menos*",
+       "minus"
+      ],
+      [
+       "*por*",
+       "herë"
+      ],
+      [
+       "*entre*",
+       "pjesëtuar me"
+      ],
+      [
+       "*son*",
+       "bëjnë (rezultati)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Diez menos tres son siete.",
+       "Dhjetë minus tre bëjnë shtatë."
+      ],
+      [
+       "Tres por cinco son quince.",
+       "Tre herë pesë bëjnë pesëmbëdhjetë."
+      ],
+      [
+       "Veinte entre cuatro son cinco.",
+       "Njëzet pjesëtuar me katër bëjnë pesë."
+      ],
+      [
+       "¿Cuánto es siete más ocho?",
+       "Sa bëjnë shtatë plus tetë?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nëse rezultati është një, thuhet *es*: *Tres menos dos es uno.*"
+    }
+   ]
+  },
+  {
+   "title": "Gjysma, çereku, një litër qumësht",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la mitad de*",
+       "gjysma e"
+      ],
+      [
+       "*un tercio de*",
+       "një e treta e"
+      ],
+      [
+       "*un cuarto de*",
+       "një çerek",
+       "shpesh me një njësi matëse: *un cuarto de kilo*"
+      ],
+      [
+       "*una cuarta parte de*",
+       "një e katërta e",
+       "shpesh për një grup ose për një sasi më të madhe"
+      ],
+      [
+       "*medio, media*",
+       "gjysmë",
+       "pa *un*: *medio litro*, *media hora*"
+      ],
+      [
+       "*… y medio, … y media*",
+       "… e gjysmë",
+       "*un kilo y medio* — një kilogram e gjysmë, *dos horas y media* — dy orë e gjysmë"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pas litrit, kilogramit ose gotës vihet *de*, megjithëse në shqip themi thjesht “një litër qumësht”. Pas *de* zakonisht nuk ka nyjë: *un litro de leche*, *un vaso de agua*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La mitad de los alumnos tienen hermanos.",
+       "Gjysma e nxënësve kanë vëllezër ose motra."
+      ],
+      [
+       "Una cuarta parte de los alumnos son niñas.",
+       "Një e katërta e nxënësve janë vajza."
+      ],
+      [
+       "Necesito medio kilo de harina.",
+       "Më duhet gjysmë kilogrami miell."
+      ],
+      [
+       "El abuelo bebe un vaso de agua.",
+       "Gjyshi pi një gotë ujë."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pas *la mitad de los alumnos* dhe *una cuarta parte de los alumnos* folja shpesh është në shumës, por i saktë është edhe njëjësi: *La mitad de los alumnos tiene hermanos.*"
+    }
+   ]
+  },
+  {
+   "title": "Më shumë se njëqind; sa më…, aq më…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Para një numri “më shumë se” është *más de*, dhe “më pak se” — *menos de*. Kur krahasohen njerëz ose sende, mbetet *que* (mësimi 12): *más alto que yo*. Në shqip në të dyja rastet është “se”, prandaj ki kujdes. “Rreth, afërsisht” është *unos* ose *unas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuesta más de cien euros.",
+       "Kushton më shumë se njëqind euro."
+      ],
+      [
+       "Aquí trabajan menos de diez personas.",
+       "Këtu punojnë më pak se dhjetë njerëz."
+      ],
+      [
+       "La profesora tiene unos treinta años.",
+       "Mësuesja është rreth tridhjetë vjeç."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "“Sa më…, aq më…” është *cuanto más…, más…* ose *cuanto más…, menos…*. Para një emri *cuanto* përshtatet me të: *cuantos más libros*, *cuantas más casas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuanto más estudio, más entiendo.",
+       "Sa më shumë mësoj, aq më shumë kuptoj."
+      ],
+      [
+       "Cuanto más trabaja Luis, menos duerme.",
+       "Sa më shumë punon Luisi, aq më pak fle."
+      ],
+      [
+       "Cuanto más grande es la casa, más cara es.",
+       "Sa më e madhe është shtëpia, aq më e shtrenjtë është."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pas numrave si 21 emri në spanjisht është në shumës, ashtu si në shqip: *veintiún años* — njëzet e një vjet. Por “një” në shqip nuk ndryshon sipas gjinisë, kurse në spanjisht po: *veintiuna casas*."
+    },
+    {
+     "t": "text",
+     "s": "*cuarto* do të thotë edhe “i katërti”, edhe “çerek”: *el cuarto día* — dita e katërt, *un cuarto de kilo* — një çerek kilogrami."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nëna ime është pesëdhjetë vjeç.",
+       "Mi madre tiene cincuenta años."
+      ],
+      [
+       "Libri kushton pesëmbëdhjetë euro.",
+       "El libro cuesta quince euros."
+      ],
+      [
+       "Në shkollë ka pesëqind dritare.",
+       "En la escuela hay quinientas ventanas."
+      ],
+      [
+       "Dhjetë minus katër bëjnë gjashtë.",
+       "Diez menos cuatro son seis."
+      ],
+      [
+       "Blej një kilogram patate.",
+       "Compro un kilo de patatas."
+      ],
+      [
+       "Unë ha gjysmën e kësaj molle. (me *la mitad*)",
+       "Como la mitad de esta manzana."
+      ],
+      [
+       "Kam më shumë se njëzet fletore.",
+       "Tengo más de veinte cuadernos."
+      ],
+      [
+       "Sa më shumë lexoj, aq më shumë kuptoj.",
+       "Cuanto más leo, más entiendo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 20"
+}

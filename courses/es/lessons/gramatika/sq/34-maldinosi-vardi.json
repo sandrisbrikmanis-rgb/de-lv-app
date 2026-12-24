@@ -1,0 +1,395 @@
+{
+ "id": "pageFalseFriends",
+ "title": "Fjalë që të ngatërrojnë",
+ "subtitle": "carta, éxito, gimnasio",
+ "intro": "Disa fjalë spanjolle duken të njohura, por kanë kuptim tjetër. Këtu janë ato me të cilat gabohet lehtë, dhe disa ku shqipja të ndihmon.",
+ "sections": [
+  {
+   "title": "Duken të njohura, por kanë kuptim tjetër",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermana está en el gimnasio.",
+       "Motra ime është në palestër. (jo në gjimnaz)"
+      ],
+      [
+       "El conductor abre la puerta.",
+       "Shoferi hap derën. (jo konduktori)"
+      ],
+      [
+       "La película tiene mucho éxito.",
+       "Filmi ka shumë sukses. (jo anglishtja *exit*, dalje)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el autobús",
+       "autobus"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "el curso",
+       "kurs, kurse"
+      ],
+      [
+       "la estación",
+       "stacion"
+      ],
+      [
+       "el vestido",
+       "fustan"
+      ],
+      [
+       "la tía",
+       "teze, hallë"
+      ],
+      [
+       "sucio, sucia",
+       "i pistë, e pistë"
+      ],
+      [
+       "comprar",
+       "blej"
+      ],
+      [
+       "necesitar",
+       "kam nevojë"
+      ],
+      [
+       "buscar",
+       "kërkoj"
+      ],
+      [
+       "estudiar",
+       "mësoj"
+      ],
+      [
+       "cerca de",
+       "afër, jo larg"
+      ],
+      [
+       "el restaurante",
+       "restorant"
+      ],
+      [
+       "trae",
+       "sjell (ai, ajo)"
+      ],
+      [
+       "interesante",
+       "interesant"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Krahaso me fjalë ndërkombëtare",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la carta*",
+       "letër",
+       "ngjan me “kartë”, por kartë bankare është *tarjeta*; si “letër” në shqip, do të thotë edhe letër loje"
+      ],
+      [
+       "*el conductor*",
+       "shofer, drejtues (makine, autobusi)",
+       "ngjan me “konduktor”"
+      ],
+      [
+       "*la firma*",
+       "firmë, nënshkrim",
+       "si “firmë” në shqip: nënshkrim; më rrallë edhe ndërmarrje"
+      ],
+      [
+       "*el gimnasio*",
+       "palestër",
+       "ngjan me “gjimnaz”"
+      ],
+      [
+       "*el instituto*",
+       "shkollë e mesme (në Spanjë)",
+       "ngjan me “institut”; ndonjëherë do të thotë edhe institut"
+      ],
+      [
+       "*la mermelada*",
+       "reçel",
+       "si “marmelatë” në shqip, por thuhet për çdo reçel"
+      ],
+      [
+       "*la novela*",
+       "roman",
+       "ngjan me “novelë”, që është më e shkurtër se romani"
+      ],
+      [
+       "*el profesor*",
+       "mësues, edhe pedagog",
+       "ngjan me “profesor”, por nuk është vetëm titull universitar"
+      ],
+      [
+       "*asistir a*",
+       "marr pjesë në, ndjek, jam i pranishëm",
+       "ngjan me “asistoj”, por këtu nuk do të thotë “ndihmoj”"
+      ],
+      [
+       "*actualmente*",
+       "aktualisht, tani për tani",
+       "si “aktualisht” në shqip; por nuk është anglishtja *actually* (në të vërtetë)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito tu firma aquí.",
+       "Më duhet firma jote këtu."
+      ],
+      [
+       "Mi hermano estudia en el instituto.",
+       "Vëllai im mëson në shkollën e mesme."
+      ],
+      [
+       "Los niños comen pan con mermelada.",
+       "Fëmijët hanë bukë me reçel."
+      ],
+      [
+       "Leo una novela muy larga.",
+       "Lexoj një roman shumë të gjatë."
+      ],
+      [
+       "Luis asiste a un curso de español.",
+       "Luisi ndjek një kurs spanjishteje."
+      ],
+      [
+       "Actualmente vivimos en Riga.",
+       "Aktualisht jetojmë në Rigë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Krahaso me anglishten dhe me shqipen",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*constipado*",
+       "i ftohur, me rrufë",
+       "ngjan me anglishten *constipated* (me kapsllëk)"
+      ],
+      [
+       "*embarazada*",
+       "shtatzënë",
+       "ngjan me anglishten *embarrassed* (i turpëruar)"
+      ],
+      [
+       "*el éxito*",
+       "sukses",
+       "ngjan me anglishten *exit* (dalje)"
+      ],
+      [
+       "*largo*",
+       "i gjatë (për sende)",
+       "ngjan me “larg” dhe me anglishten *large* (i madh); një njeri i gjatë është *alto*"
+      ],
+      [
+       "*la librería*",
+       "librari",
+       "si “librari” në shqip; por nuk është anglishtja *library* (bibliotekë)"
+      ],
+      [
+       "*once*",
+       "njëmbëdhjetë",
+       "ngjan me anglishten *once* (një herë)"
+      ],
+      [
+       "*el pariente*",
+       "i afërm",
+       "ngjan me anglishten *parent* (prind)"
+      ],
+      [
+       "*la ropa*",
+       "rroba",
+       "si “rroba” në shqip, por në njëjës: *la ropa está …*; nuk është anglishtja *rope* (litar)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo está constipado y se queda en casa.",
+       "Pablo është i ftohur dhe rri në shtëpi."
+      ],
+      [
+       "Mi tía está embarazada.",
+       "Tezja ime është shtatzënë."
+      ],
+      [
+       "El vestido es muy largo.",
+       "Fustani është shumë i gjatë."
+      ],
+      [
+       "Compro libros en esta librería.",
+       "Blej libra në këtë librari."
+      ],
+      [
+       "Mis parientes viven en Sevilla.",
+       "Të afërmit e mi jetojnë në Sevilje."
+      ],
+      [
+       "La ropa está en el armario.",
+       "Rrobat janë në dollap."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*constipado* me këtë kuptim thuhet në Spanjë. Kudo do ta kuptojnë edhe *resfriado*."
+    }
+   ]
+  },
+  {
+   "title": "Po atëherë si thuhet?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hartë (gjeografike)",
+       "*el mapa*"
+      ],
+      [
+       "kartë bankare",
+       "*la tarjeta*"
+      ],
+      [
+       "ndërmarrje, kompani",
+       "*la empresa*"
+      ],
+      [
+       "bibliotekë",
+       "*la biblioteca*"
+      ],
+      [
+       "dalje",
+       "*la salida*"
+      ],
+      [
+       "i madh",
+       "*grande*"
+      ],
+      [
+       "prindër (babai dhe nëna)",
+       "*los padres*"
+      ],
+      [
+       "një herë",
+       "*una vez*"
+      ],
+      [
+       "në të vërtetë",
+       "*en realidad*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Busco la estación en el mapa.",
+       "Kërkoj stacionin në hartë."
+      ],
+      [
+       "¿Dónde está la salida?",
+       "Ku është dalja?"
+      ],
+      [
+       "Mis padres trabajan en una empresa grande.",
+       "Prindërit e mi punojnë në një ndërmarrje të madhe."
+      ],
+      [
+       "En realidad, no tengo tiempo.",
+       "Në të vërtetë, nuk kam kohë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "Një fjalë mund të ketë disa kuptime. Në restorant *la carta* është menyja: *¿Nos trae la carta?* — A na e sillni menynë?"
+    },
+    {
+     "t": "text",
+     "s": "Megjithatë, shumë fjalë ndërkombëtare kanë pikërisht kuptimin që pret: *el hotel, el restaurante, la música*. Nëse një fjalë të duket e çuditshme në fjali, kontrolloje në fjalor."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Letra e gjyshit është shumë e gjatë.",
+       "La carta del abuelo es muy larga."
+      ],
+      [
+       "Ku është firma jote?",
+       "¿Dónde está tu firma?"
+      ],
+      [
+       "Shoferi i autobusit është i sëmurë.",
+       "El conductor del autobús está enfermo."
+      ],
+      [
+       "Aktualisht punoj në një shkollë. (me *actualmente*)",
+       "Actualmente trabajo en una escuela."
+      ],
+      [
+       "Libraria është afër bibliotekës.",
+       "La librería está cerca de la biblioteca."
+      ],
+      [
+       "Maria është shtatzënë.",
+       "María está embarazada."
+      ],
+      [
+       "Rrobat janë të pista. (me *la ropa*)",
+       "La ropa está sucia."
+      ],
+      [
+       "Ky roman është interesant.",
+       "Esta novela es interesante."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 21"
+}

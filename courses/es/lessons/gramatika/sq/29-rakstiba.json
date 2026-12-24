@@ -1,0 +1,586 @@
+{
+ "id": "pageSpelling",
+ "title": "Ndryshimi i shkronjave dhe shenja e theksit",
+ "subtitle": "busqué, cojo, lápices, envío",
+ "intro": "Në disa trajta ndryshon shkronja, që tingulli të mbetet i njëjtë. Kurse një shenjë e vogël theksi mund ta ndryshojë kuptimin e fjalës.",
+ "sections": [
+  {
+   "title": "Tingulli mbetet, shkronja ndryshon",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer busqué la llave.",
+       "Dje kërkova çelësin. (*buscar*)"
+      ],
+      [
+       "Cojo una manzana de la cesta.",
+       "Marr një mollë nga shporta. (*coger*)"
+      ],
+      [
+       "Los lápices son rojos.",
+       "Lapsat janë të kuq. (*el lápiz*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Shkronjat *c* dhe *g* para *e* dhe *i* tingëllojnë ndryshe nga para *a*, *o* dhe *u*. Prandaj, kur ndryshon mbaresa, ndonjëherë duhet ndryshuar edhe shkronja para saj. Shkronja *z* para *e* dhe *i* zakonisht nuk shkruhet, në vend të saj shkruhet *c*."
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "buscar",
+       "kërkoj"
+      ],
+      [
+       "llegar",
+       "arrij, vij"
+      ],
+      [
+       "empezar",
+       "filloj"
+      ],
+      [
+       "pagar",
+       "paguaj"
+      ],
+      [
+       "sacar",
+       "nxjerr"
+      ],
+      [
+       "recoger",
+       "mbledh, heq (nga tryeza)"
+      ],
+      [
+       "proteger",
+       "mbroj"
+      ],
+      [
+       "seguir",
+       "ndjek"
+      ],
+      [
+       "enviar",
+       "dërgoj"
+      ],
+      [
+       "continuar",
+       "vazhdoj"
+      ],
+      [
+       "esquiar",
+       "bëj ski"
+      ],
+      [
+       "el pez",
+       "peshk (i gjallë)"
+      ],
+      [
+       "la vez",
+       "herë"
+      ],
+      [
+       "el examen",
+       "provim"
+      ],
+      [
+       "el joven",
+       "i ri, djalë i ri"
+      ],
+      [
+       "el regalo",
+       "dhuratë"
+      ],
+      [
+       "el camino",
+       "rrugë, udhë"
+      ],
+      [
+       "el té",
+       "çaj"
+      ],
+      [
+       "la tienda",
+       "dyqan"
+      ],
+      [
+       "tarde",
+       "vonë"
+      ],
+      [
+       "ayer",
+       "dje"
+      ],
+      [
+       "siempre",
+       "gjithmonë"
+      ],
+      [
+       "nuevo, nueva",
+       "i ri, e re"
+      ],
+      [
+       "llorar",
+       "qaj"
+      ],
+      [
+       "el sábado",
+       "e shtunë, të shtunën"
+      ],
+      [
+       "las fotos",
+       "fotografitë"
+      ],
+      [
+       "tocar",
+       "prek"
+      ],
+      [
+       "cambiar",
+       "ndryshoj, ndërroj"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Para *e*: *busqué*, *llegué*, *empecé*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Në të shkuarën e tipit *canté*, foljet me *-ar* kanë te *yo* mbaresën *-é*. Nëse para saj është *c*, *g* ose *z*, shkronja ndryshon:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "c → qu",
+       "*buscar → busqué*, *sacar → saqué*, *tocar → toqué*"
+      ],
+      [
+       "g → gu",
+       "*llegar → llegué*, *jugar → jugué*, *pagar → pagué*"
+      ],
+      [
+       "z → c",
+       "*empezar → empecé*, *cruzar → crucé*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Te vetat e tjera mbaresa nuk fillon me *e*, prandaj shkronja mbetet:"
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*buscar*",
+      "*llegar*",
+      "*empezar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "busqué",
+       "llegué",
+       "empecé"
+      ],
+      [
+       "tú",
+       "buscaste",
+       "llegaste",
+       "empezaste"
+      ],
+      [
+       "él / ella",
+       "buscó",
+       "llegó",
+       "empezó"
+      ],
+      [
+       "nosotros",
+       "buscamos",
+       "llegamos",
+       "empezamos"
+      ],
+      [
+       "vosotros",
+       "buscasteis",
+       "llegasteis",
+       "empezasteis"
+      ],
+      [
+       "ellos / ellas",
+       "buscaron",
+       "llegaron",
+       "empezaron"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer llegué tarde a la escuela.",
+       "Dje arrita vonë në shkollë."
+      ],
+      [
+       "El lunes empecé un libro nuevo.",
+       "Të hënën fillova një libër të ri."
+      ],
+      [
+       "El sábado jugué con mi hermano.",
+       "Të shtunën luajta me vëllanë tim."
+      ],
+      [
+       "Pagué el pan y salí de la tienda.",
+       "E pagova bukën dhe dola nga dyqani."
+      ],
+      [
+       "Saqué las llaves de la mochila.",
+       "I nxora çelësat nga çanta."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I njëjti ndryshim ndodh edhe në trajta të tjera ku mbaresa fillon me *e*, për shembull në urdhërore: *¡Busque usted!* — Kërkoni! *¡No toques!* — Mos e prek!"
+    }
+   ]
+  },
+  {
+   "title": "Para *o* dhe *a*: *cojo*, *sigo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Këtu ndodh e kundërta: mbaresa e trajtës bazë fillon me *e* ose *i* (*-er*, *-ir*), kurse te trajta *yo* mbaresa është *-o*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "g → j",
+       "*coger → cojo*, *recoger → recojo*, *proteger → protejo*"
+      ],
+      [
+       "gu → g",
+       "*seguir → sigo*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Në trajtat e tjera të kohës së tashme shkronja mbetet si në trajtën bazë: *coges, coge*; *sigues, sigue*. Para *a* ndryshimi është i njëjtë: *¡No cojas el cuchillo!* — Mos e merr thikën!"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Recojo los platos de la mesa.",
+       "I heq pjatat nga tryeza."
+      ],
+      [
+       "Sigo al perro.",
+       "E ndjek qenin."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Në shumës: *lápices*, *jóvenes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Fjalët me *-z* në shumës kanë *-ces*. Kjo vlen edhe për mbiemrat."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lápiz → los lápices*",
+       "laps → lapsa"
+      ],
+      [
+       "*la vez → las veces*",
+       "herë → herë (disa)"
+      ],
+      [
+       "*el pez → los peces*",
+       "peshk → peshq"
+      ],
+      [
+       "*feliz → felices*",
+       "i lumtur → të lumtur"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Theksi në shumës zakonisht mbetet mbi të njëjtën zanore. Prandaj shenja mund të zhduket ose të shfaqet:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la canción → las canciones*",
+       "këngë → këngë (disa)",
+       "shenja zhduket"
+      ],
+      [
+       "*el joven → los jóvenes*",
+       "i ri → të rinj",
+       "shenja shfaqet"
+      ],
+      [
+       "*el examen → los exámenes*",
+       "provim → provime",
+       "shenja shfaqet"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En el lago hay muchos peces.",
+       "Në liqen ka shumë peshq."
+      ],
+      [
+       "Voy al médico dos veces al año.",
+       "Shkoj te mjeku dy herë në vit."
+      ],
+      [
+       "Los jóvenes tienen dos exámenes.",
+       "Të rinjtë kanë dy provime."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*envío*, *continúo* — shenja mbi *í* dhe *ú*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Te disa folje me *-iar* dhe *-uar* theksi në kohën e tashme bie mbi *i* ose *u*, dhe aty shkruhet shenja. Në trajtat *nosotros* dhe *vosotros* theksi bie mbi mbaresën, prandaj mbi *i* dhe *u* nuk ka shenjë."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*enviar*",
+      "*continuar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "envío",
+       "continúo"
+      ],
+      [
+       "tú",
+       "envías",
+       "continúas"
+      ],
+      [
+       "él / ella",
+       "envía",
+       "continúa"
+      ],
+      [
+       "nosotros",
+       "enviamos",
+       "continuamos"
+      ],
+      [
+       "vosotros",
+       "enviáis",
+       "continuáis"
+      ],
+      [
+       "ellos / ellas",
+       "envían",
+       "continúan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy te envío las fotos.",
+       "Sot po t’i dërgoj fotografitë."
+      ],
+      [
+       "El camino continúa en el bosque.",
+       "Rruga vazhdon në pyll."
+      ],
+      [
+       "Mi padre esquía muy bien.",
+       "Babai im bën ski shumë mirë."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kjo nuk ndodh me të gjitha foljet e tilla. Te *estudiar*, *limpiar* dhe *cambiar* mbi *i* nuk ka shenjë: *estudio*, *limpio*, *cambio*."
+    }
+   ]
+  },
+  {
+   "title": "Shenja e ndryshon kuptimin",
+   "b": [
+    {
+     "t": "text",
+     "s": "Këto fjalë tingëllojnë njësoj ose pothuajse njësoj, por kanë kuptim tjetër."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por qué — porque*",
+       "pse — sepse"
+      ],
+      [
+       "*qué — que*",
+       "çfarë, cili — që, se"
+      ],
+      [
+       "*cuándo — cuando*",
+       "kur? — kur (atëherë kur)"
+      ],
+      [
+       "*sí — si*",
+       "po — nëse"
+      ],
+      [
+       "*él — el*",
+       "ai — nyja"
+      ],
+      [
+       "*tú — tu*",
+       "ti — yt, jote"
+      ],
+      [
+       "*mí — mi*",
+       "mua (pas parafjalës) — im, ime"
+      ],
+      [
+       "*té — te*",
+       "çaj — të, ty"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué no comes? — Porque no tengo hambre.",
+       "Pse nuk ha? — Sepse nuk kam uri."
+      ],
+      [
+       "Sí, voy si tú vas.",
+       "Po, shkoj, nëse shkon ti."
+      ],
+      [
+       "El libro es de él.",
+       "Libri është i tij."
+      ],
+      [
+       "Este té es para mí.",
+       "Ky çaj është për mua."
+      ],
+      [
+       "No sé cuándo viene Ana.",
+       "Nuk e di kur vjen Ana."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Në fjalinë e fundit nuk ka pikëpyetje, por pyetja mbetet (“kur?”), prandaj shkruhet *cuándo*. Po kështu: *No sé qué hacer.* — Nuk di çfarë të bëj. Njësoj është edhe me *dónde*, *cómo* dhe *quién*."
+    },
+    {
+     "t": "text",
+     "s": "Fjala *solo* (vetëm) sot nuk ka nevojë për shenjë theksi. Në disa tekste do të shohësh ende *sólo* — “vetëm, jo më shumë”."
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "Shenja tregon edhe vetën dhe kohën:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*envío — envió*",
+       "unë dërgoj — ai dërgoi"
+      ],
+      [
+       "*busque — busqué*",
+       "kërkoni! (Ju) — unë kërkova"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dje kërkova fletoren.",
+       "Ayer busqué el cuaderno."
+      ],
+      [
+       "Dje fillova të punoj.",
+       "Ayer empecé a trabajar."
+      ],
+      [
+       "Gjithmonë e marr kapelën. (me *coger*)",
+       "Siempre cojo el gorro."
+      ],
+      [
+       "Peshqit janë në ujë.",
+       "Los peces están en el agua."
+      ],
+      [
+       "I dërgoj një dhuratë gjyshes. (me *enviar*)",
+       "Le envío un regalo a la abuela."
+      ],
+      [
+       "Nxënësit janë të lumtur. (me *ser*)",
+       "Los alumnos son felices."
+      ],
+      [
+       "Pse po qan?",
+       "¿Por qué lloras?"
+      ],
+      [
+       "Nuk e di ku është çelësi.",
+       "No sé dónde está la llave."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas faqes “E shkuara”"
+}

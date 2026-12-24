@@ -1,0 +1,347 @@
+{
+ "id": "pageAdjectivePlace",
+ "title": "Trajta dhe vendi i mbiemrit",
+ "subtitle": "un buen libro, un viejo amigo",
+ "intro": "Në spanjisht mbiemri zakonisht qëndron pas emrit, ashtu si në shqip. Disa fjalë para emrit bëhen më të shkurtra, dhe te disa kuptimi varet nga vendi.",
+ "sections": [
+  {
+   "title": "Përmbledhje e shkurtër",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo un coche rojo.",
+       "Kam një makinë të kuqe."
+      ],
+      [
+       "Pablo es un buen amigo.",
+       "Pablo është një mik i mirë."
+      ],
+      [
+       "Pablo es un viejo amigo.",
+       "Pablo është një mik i vjetër. (miqësia është e gjatë)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguno, alguna",
+       "ndonjë; dikush, ndonjëri"
+      ],
+      [
+       "cualquiera",
+       "cilido, cilado; kushdo"
+      ],
+      [
+       "nuevo, nueva",
+       "i ri, e re"
+      ],
+      [
+       "viejo, vieja",
+       "i vjetër, e vjetër; plak, plakë"
+      ],
+      [
+       "solo, sola",
+       "vetëm, i vetëm, e vetme"
+      ],
+      [
+       "comprar",
+       "blej"
+      ],
+      [
+       "pobre",
+       "i varfër, e varfër; i gjorë, e gjorë"
+      ],
+      [
+       "el dinero",
+       "para (të holla)"
+      ],
+      [
+       "el pintor",
+       "piktor"
+      ],
+      [
+       "la camisa",
+       "këmishë"
+      ],
+      [
+       "la idea",
+       "ide"
+      ],
+      [
+       "el mes",
+       "muaj"
+      ],
+      [
+       "enero",
+       "janar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Trajta e shkurtër: *buen*, *algún*, *gran*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Këto fjalë e humbin *-o* menjëherë para një emri të gjinisë mashkullore në njëjës. *ningún*, *primer* dhe *tercer* i njeh tashmë."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*bueno → un buen día*",
+       "një ditë e mirë",
+       "por *una buena idea*"
+      ],
+      [
+       "*malo → un mal día*",
+       "një ditë e keqe",
+       "por *una mala idea*"
+      ],
+      [
+       "*alguno → algún libro*",
+       "ndonjë libër",
+       "por *alguna casa*"
+      ],
+      [
+       "*ninguno → ningún libro*",
+       "asnjë libër",
+       "por *ninguna casa*"
+      ],
+      [
+       "*primero → el primer día*",
+       "dita e parë",
+       "por *la primera casa*"
+      ],
+      [
+       "*tercero → el tercer día*",
+       "dita e tretë",
+       "por *la tercera casa*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dy fjalë janë më të shkurtra para emrave të të dyja gjinive në njëjës:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*grande → un gran pintor, una gran idea*",
+       "një piktor i madh, një ide e shkëlqyer"
+      ],
+      [
+       "*cualquiera → cualquier día, cualquier casa*",
+       "cilado ditë, cilado shtëpi"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy es un mal día.",
+       "Sot është një ditë e keqe."
+      ],
+      [
+       "¿Hay algún libro en la mesa?",
+       "A ka ndonjë libër mbi tryezë?"
+      ],
+      [
+       "Enero es el primer mes del año.",
+       "Janari është muaji i parë i vitit."
+      ],
+      [
+       "Puedes venir cualquier día.",
+       "Mund të vish cilëndo ditë."
+      ],
+      [
+       "¿Qué lápiz quieres? — Cualquiera.",
+       "Cilin laps do? — Cilindo."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Në përgjigjen e fundit nuk ka emër, prandaj përdoret trajta e plotë *cualquiera*. Edhe në shumës trajta është e plotë: *buenos amigos*, *grandes ideas*."
+    }
+   ]
+  },
+  {
+   "title": "Vendi i zakonshëm — pas emrit",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pas emrit zakonisht vihen mbiemrat që tregojnë ngjyrën, formën ose madhësinë. *bueno* dhe *malo* shpesh qëndrojnë edhe përpara."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis compra una camisa blanca.",
+       "Luisi blen një këmishë të bardhë."
+      ],
+      [
+       "María tiene una mochila pequeña.",
+       "Maria ka një çantë të vogël."
+      ],
+      [
+       "Es una buena idea.",
+       "Është një ide e mirë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vendi mund ta ndryshojë kuptimin",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*un viejo amigo*",
+       "një mik i vjetër",
+       "miqësia është e gjatë"
+      ],
+      [
+       "*un amigo viejo*",
+       "një mik plak",
+       "ai vetë është në moshë"
+      ],
+      [
+       "*un pobre hombre*",
+       "një burrë i gjorë",
+       "na vjen keq për të"
+      ],
+      [
+       "*un hombre pobre*",
+       "një burrë i varfër",
+       "nuk ka para"
+      ],
+      [
+       "*un gran hombre*",
+       "një njeri i madh, i shquar",
+       "për veprat e tij"
+      ],
+      [
+       "*un hombre grande*",
+       "një burrë trupmadh",
+       "nga madhësia"
+      ],
+      [
+       "*mi nuevo coche*",
+       "makina ime e re",
+       "tjetër nga ajo e mëparshmja, mund të jetë e përdorur"
+      ],
+      [
+       "*un coche nuevo*",
+       "një makinë e re",
+       "zakonisht: krejt e re, e papërdorur"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana es una vieja amiga de mi madre.",
+       "Ana është një mike e vjetër e nënës sime."
+      ],
+      [
+       "El abuelo tiene un amigo muy viejo.",
+       "Gjyshi ka një mik shumë plak. (miku është në moshë)"
+      ],
+      [
+       "El pobre hombre está enfermo.",
+       "Burri i gjorë është i sëmurë."
+      ],
+      [
+       "Es un hombre pobre, no tiene dinero.",
+       "Ai është një burrë i varfër, nuk ka para."
+      ],
+      [
+       "Goya es un gran pintor.",
+       "Goja është një piktor i madh."
+      ],
+      [
+       "Mario es un hombre grande.",
+       "Mario është një burrë trupmadh."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ky nuk është rregull i prerë: ndonjëherë kuptimin e tregon vetëm pjesa tjetër e fjalisë. Për shembull, *una gran ciudad* mund të jetë edhe një qytet i mrekullueshëm, edhe një qytet i madh."
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "Me ngjyrat shqipja të ndihmon: themi “një lule e kuqe”, dhe në spanjisht është *una flor roja*, jo *una roja flor*."
+    },
+    {
+     "t": "text",
+     "s": "Trajta e shkurtër përdoret vetëm para emrit: *un buen libro*, por *El libro es bueno.* — Libri është i mirë."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kam një qen të zi.",
+       "Tengo un perro negro."
+      ],
+      [
+       "Sot është një ditë e mirë. (mbiemri para emrit)",
+       "Hoy es un buen día."
+      ],
+      [
+       "A ke ndonjë laps? (me trajtën e shkurtër të *alguno*)",
+       "¿Tienes algún lápiz?"
+      ],
+      [
+       "Mund të marrësh cilindo libër. (me *coger*)",
+       "Puedes coger cualquier libro."
+      ],
+      [
+       "Sot është dita e tretë.",
+       "Hoy es el tercer día."
+      ],
+      [
+       "Luisi dhe Pablo janë miq të vjetër. (miqësia është e gjatë)",
+       "Luis y Pablo son viejos amigos."
+      ],
+      [
+       "Madridi është një qytet i madh. (mbiemri pas emrit)",
+       "Madrid es una ciudad grande."
+      ],
+      [
+       "Gruaja e gjorë është vetëm. (na vjen keq për të)",
+       "La pobre mujer está sola."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 20"
+}

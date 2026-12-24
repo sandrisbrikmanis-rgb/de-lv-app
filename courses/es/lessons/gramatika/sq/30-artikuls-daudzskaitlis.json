@@ -1,0 +1,409 @@
+{
+ "id": "pageArticlePlural",
+ "title": "Nyja dhe shumësi",
+ "subtitle": "el lunes, en casa, las gafas",
+ "intro": "Bazat e nyjës i njeh tashmë. Këtu janë rastet kur nyja e ndryshon kuptimin ose nuk duhet, dhe fjalët me shumës të pazakontë.",
+ "sections": [
+  {
+   "title": "Përmbledhje e shkurtër",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lunes tengo un examen.",
+       "Të hënën kam një provim."
+      ],
+      [
+       "Los lunes trabajo en casa.",
+       "Të hënave punoj në shtëpi."
+      ],
+      [
+       "Tenemos dos paraguas.",
+       "Kemi dy çadra."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el lunes",
+       "e hënë, të hënën"
+      ],
+      [
+       "el martes",
+       "e martë, të martën"
+      ],
+      [
+       "el viernes",
+       "e premte, të premten"
+      ],
+      [
+       "el sábado",
+       "e shtunë, të shtunën"
+      ],
+      [
+       "el domingo",
+       "e diel, të dielën"
+      ],
+      [
+       "el fin de semana",
+       "fundjavë"
+      ],
+      [
+       "el paraguas",
+       "çadër"
+      ],
+      [
+       "el cumpleaños",
+       "ditëlindje"
+      ],
+      [
+       "las gafas",
+       "syze"
+      ],
+      [
+       "los pantalones",
+       "pantallona"
+      ],
+      [
+       "las tijeras",
+       "gërshërë"
+      ],
+      [
+       "los deberes",
+       "detyrat e shtëpisë"
+      ],
+      [
+       "las vacaciones",
+       "pushime"
+      ],
+      [
+       "la gente",
+       "njerëz, njerëzit"
+      ],
+      [
+       "el autobús",
+       "autobus"
+      ],
+      [
+       "necesitar",
+       "kam nevojë për, më duhet"
+      ],
+      [
+       "esperar",
+       "pres"
+      ],
+      [
+       "los abuelos",
+       "gjyshërit (gjyshi dhe gjyshja)"
+      ],
+      [
+       "mi, mis",
+       "im, ime; e mi, e mia"
+      ],
+      [
+       "nuevo, nueva",
+       "i ri, e re"
+      ],
+      [
+       "caro, cara",
+       "i shtrenjtë, e shtrenjtë"
+      ],
+      [
+       "el miércoles",
+       "e mërkurë, të mërkurën"
+      ],
+      [
+       "el jueves",
+       "e enjte, të enjten"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*el lunes* dhe *los lunes*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lunes*",
+       "të hënën",
+       "një e hënë e caktuar"
+      ],
+      [
+       "*los lunes*",
+       "të hënave",
+       "çdo të hënë"
+      ],
+      [
+       "*el sábado — los sábados*",
+       "të shtunën — të shtunave"
+      ],
+      [
+       "*el fin de semana — los fines de semana*",
+       "në fundjavë — fundjavave"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El domingo vamos al lago.",
+       "Të dielën shkojmë te liqeni."
+      ],
+      [
+       "Los domingos comemos con los abuelos.",
+       "Të dielave hamë bashkë me gjyshërit."
+      ],
+      [
+       "Hoy es martes.",
+       "Sot është e martë."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Parafjala *en* këtu nuk vihet. Kur thuhet çfarë dite është sot, nuk ka nyjë: *Hoy es martes.*"
+    }
+   ]
+  },
+  {
+   "title": "Kur nuk ka nyjë",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kur *casa* do të thotë “shtëpia ku jeton”, pas *en*, *a* dhe *de* zakonisht nuk vihet nyja: *en casa* — në shtëpi, *a casa* — për në shtëpi, *de casa* — nga shtëpia."
+    },
+    {
+     "t": "text",
+     "s": "Profesioni pas *ser* zakonisht thuhet pa nyjë, ashtu si në shqip: “jam mësues”. Nëse thuhet edhe si është ky njeri, vihet *un* ose *una*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños están en casa.",
+       "Fëmijët janë në shtëpi."
+      ],
+      [
+       "Soy profesor.",
+       "Jam mësues. (gruaja thotë *profesora*)"
+      ],
+      [
+       "Mi hermana es médica.",
+       "Motra ime është mjeke."
+      ],
+      [
+       "Luis es un profesor muy bueno.",
+       "Luisi është një mësues shumë i mirë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kur duhet nyja: për diçka në përgjithësi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kur flitet për diçka në përgjithësi — për çdo kafe, për të gjithë qentë —, përdoret *el, la, los, las*. Kështu është edhe pas *me gusta*. Shqipja bën njësoj: “më pëlqen kafeja”, jo “kafe”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me gusta el café.",
+       "Më pëlqen kafeja."
+      ],
+      [
+       "El café es caro.",
+       "Kafeja është e shtrenjtë."
+      ],
+      [
+       "A los gatos les gusta la leche.",
+       "Maceve u pëlqen qumështi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kur flitet për një sasi të pacaktuar, zakonisht nuk ka nyjë: *Bebo café.* — Pi kafe."
+    }
+   ]
+  },
+  {
+   "title": "Në shumës nuk ndryshojnë",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nëse fjala mbaron me *-s* dhe rrokja e fundit nuk është e theksuar, njëjësi dhe shumësi zakonisht janë të njëjtë. Numrin e tregon nyja."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el paraguas — los paraguas*",
+       "çadra — çadrat"
+      ],
+      [
+       "*el cumpleaños — los cumpleaños*",
+       "ditëlindja — ditëlindjet"
+      ],
+      [
+       "*el viernes — los viernes*",
+       "e premtja — të premtet"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kështu është edhe me *lunes, martes, miércoles* dhe *jueves*. Por: *el sábado — los sábados*, *el domingo — los domingos*."
+    },
+    {
+     "t": "text",
+     "s": "Nëse rrokja e fundit është e theksuar, shtohet *-es*: *el autobús — los autobuses*, *el mes — los meses* (muaji — muajt)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El paraguas es negro.",
+       "Çadra është e zezë."
+      ],
+      [
+       "Los paraguas están en el armario.",
+       "Çadrat janë në dollap."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Zakonisht në shumës",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*las gafas*",
+       "syze"
+      ],
+      [
+       "*los pantalones*",
+       "pantallona",
+       "do të dëgjosh edhe *el pantalón*"
+      ],
+      [
+       "*las tijeras*",
+       "gërshërë"
+      ],
+      [
+       "*los deberes*",
+       "detyrat e shtëpisë"
+      ],
+      [
+       "*las vacaciones*",
+       "pushime"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito unas tijeras.",
+       "Më duhen një palë gërshërë."
+      ],
+      [
+       "Estos pantalones son nuevos.",
+       "Këto pantallona janë të reja."
+      ],
+      [
+       "Hoy no tengo deberes.",
+       "Sot nuk kam detyra shtëpie."
+      ],
+      [
+       "Las vacaciones son en verano.",
+       "Pushimet janë në verë."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "“Një palë syze” është *unas gafas*, kurse “dy palë syze” zakonisht *dos pares de gafas*."
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "*la gente* do të thotë “njerëzit”, por në spanjisht është në njëjës. Edhe folja është në njëjës."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La gente canta en la calle.",
+       "Njerëzit këndojnë në rrugë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Të martën shkoj te mjeku.",
+       "El martes voy al médico."
+      ],
+      [
+       "Të shtunave shkojmë në pyll.",
+       "Los sábados vamos al bosque."
+      ],
+      [
+       "Sot është e premte.",
+       "Hoy es viernes."
+      ],
+      [
+       "Gjyshi im është kopshtar.",
+       "Mi abuelo es jardinero."
+      ],
+      [
+       "Më pëlqen qumështi.",
+       "Me gusta la leche."
+      ],
+      [
+       "Ku janë syzet e mia?",
+       "¿Dónde están mis gafas?"
+      ],
+      [
+       "Këto çadra janë të reja.",
+       "Estos paraguas son nuevos."
+      ],
+      [
+       "Njerëzit presin autobusin. (me *la gente*)",
+       "La gente espera el autobús."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 20"
+}

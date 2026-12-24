@@ -1,0 +1,588 @@
+{
+ "id": "pageIrregularPresent",
+ "title": "Di, dëgjoj, shoh: e tashmja e parregullt",
+ "subtitle": "sé, oigo, veo, traigo, conduzco",
+ "intro": "Disa folje që përdoren shpesh kanë trajta të pazakonta në kohën e tashme. Më së shpeshti e pazakontë është vetëm trajta *yo* — “unë”.",
+ "sections": [
+  {
+   "title": "Përmbledhje e shkurtër",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé.",
+       "Nuk e di. (pa *lo*)"
+      ],
+      [
+       "No oigo nada.",
+       "Nuk dëgjoj asgjë."
+      ],
+      [
+       "Veo el río.",
+       "Shoh lumin."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Disa trajta të tilla të *yo* i njeh tashmë:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hago, pongo, salgo*",
+       "unë bëj, vendos, dal",
+       "trajtat e tjera janë të zakonshme"
+      ],
+      [
+       "*tengo, vengo, digo*",
+       "unë kam, vij, them",
+       "ndryshojnë edhe të tjerat: *tienes, vienes, dices*"
+      ],
+      [
+       "*doy, voy, estoy, soy*",
+       "unë jap, shkoj, jam (*estar*), jam (*ser*)",
+       "në fund kanë *-oy*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Në këtë faqe do të mësosh edhe tri grupe: vetëm trajta *yo* (*sé, veo, traigo*), *-zco* (*conduzco*) dhe *-y-* (*huyo, oyes*). Në fund do të jenë edhe dy folje më vete: *oler* dhe *reír*."
+    }
+   ]
+  },
+  {
+   "title": "Fjalët",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "saber",
+       "di; di të bëj"
+      ],
+      [
+       "ver",
+       "shoh; shikoj"
+      ],
+      [
+       "traer",
+       "sjell (këtu)"
+      ],
+      [
+       "caer, caerse",
+       "bie, rrëzohem"
+      ],
+      [
+       "conocer",
+       "njoh"
+      ],
+      [
+       "conducir",
+       "ngas (makinën)"
+      ],
+      [
+       "traducir",
+       "përkthej"
+      ],
+      [
+       "ofrecer",
+       "ofroj"
+      ],
+      [
+       "agradecer",
+       "jam mirënjohës, falënderoj (për diçka)"
+      ],
+      [
+       "huir",
+       "iki me vrap, arratisem"
+      ],
+      [
+       "construir",
+       "ndërtoj"
+      ],
+      [
+       "oír",
+       "dëgjoj"
+      ],
+      [
+       "oler",
+       "mban erë, ka erë; nuhas"
+      ],
+      [
+       "reír, reírse",
+       "qesh"
+      ],
+      [
+       "la cena",
+       "darkë"
+      ],
+      [
+       "la televisión",
+       "televizor, televizion"
+      ],
+      [
+       "la cama",
+       "krevat, shtrat"
+      ],
+      [
+       "a veces",
+       "ndonjëherë"
+      ],
+      [
+       "nada",
+       "asgjë"
+      ],
+      [
+       "tu",
+       "yt, jote"
+      ],
+      [
+       "mi",
+       "im, ime"
+      ],
+      [
+       "el ruido",
+       "zhurmë"
+      ],
+      [
+       "el ratón",
+       "mi"
+      ],
+      [
+       "el vecino",
+       "fqinj"
+      ],
+      [
+       "nadar",
+       "notoj"
+      ],
+      [
+       "la ayuda",
+       "ndihmë"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "E pazakontë vetëm trajta *yo*",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*saber*",
+      "*ver*",
+      "*traer*",
+      "*caer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sé",
+       "veo",
+       "traigo",
+       "caigo"
+      ],
+      [
+       "tú",
+       "sabes",
+       "ves",
+       "traes",
+       "caes"
+      ],
+      [
+       "él / ella",
+       "sabe",
+       "ve",
+       "trae",
+       "cae"
+      ],
+      [
+       "nosotros",
+       "sabemos",
+       "vemos",
+       "traemos",
+       "caemos"
+      ],
+      [
+       "vosotros",
+       "sabéis",
+       "veis",
+       "traéis",
+       "caéis"
+      ],
+      [
+       "ellos / ellas",
+       "saben",
+       "ven",
+       "traen",
+       "caen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar.",
+       "Di të notoj."
+      ],
+      [
+       "No sé quién canta.",
+       "Nuk e di kush këndon."
+      ],
+      [
+       "No veo mucho la televisión.",
+       "Nuk shoh shumë televizor."
+      ],
+      [
+       "Traigo pan para la cena.",
+       "Sjell bukë për darkë."
+      ],
+      [
+       "A veces me caigo de la cama.",
+       "Ndonjëherë bie nga krevati."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*traer* — sjell këtu, *llevar* — çoj atje, marr me vete: *Te traigo un vaso de agua.* — Po të sjell një gotë ujë."
+    }
+   ]
+  },
+  {
+   "title": "*-zco*: *conozco, conduzco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nëse para *-cer* ose *-cir* ka një zanore, trajta *yo* zakonisht mbaron me *-zco*. Trajtat e tjera janë të zakonshme. Përjashtimet *hacer* → *hago* dhe *decir* → *digo* i njeh tashmë."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*conocer*",
+      "*conducir*",
+      "*ofrecer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "conozco",
+       "conduzco",
+       "ofrezco"
+      ],
+      [
+       "tú",
+       "conoces",
+       "conduces",
+       "ofreces"
+      ],
+      [
+       "él / ella",
+       "conoce",
+       "conduce",
+       "ofrece"
+      ],
+      [
+       "nosotros",
+       "conocemos",
+       "conducimos",
+       "ofrecemos"
+      ],
+      [
+       "vosotros",
+       "conocéis",
+       "conducís",
+       "ofrecéis"
+      ],
+      [
+       "ellos / ellas",
+       "conocen",
+       "conducen",
+       "ofrecen"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "traducir → *traduzco*",
+       "unë përkthej"
+      ],
+      [
+       "agradecer → *agradezco*",
+       "unë falënderoj"
+      ],
+      [
+       "obedecer → *obedezco*",
+       "unë bindem (mësimi 16)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Conduces tú o conduzco yo?",
+       "E nget ti makinën apo e ngas unë?"
+      ],
+      [
+       "Traduzco una carta.",
+       "Përkthej një letër."
+      ],
+      [
+       "Te agradezco la ayuda.",
+       "Të falënderoj për ndihmën."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*conducir* thuhet në Spanjë. Në Meksikë “ngas makinën” zakonisht është *manejar*."
+    }
+   ]
+  },
+  {
+   "title": "*sé* apo *conozco*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*saber*",
+       "di një fakt; di të bëj diçka"
+      ],
+      [
+       "*conocer*",
+       "njoh një njeri, një vend ose një send"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé dónde vive Ana.",
+       "E di ku jeton Ana."
+      ],
+      [
+       "Conozco a Ana.",
+       "E njoh Anën."
+      ],
+      [
+       "¿Conoces esta ciudad?",
+       "A e njeh këtë qytet?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dallimi është si në shqip midis “di” dhe “njoh”. Por nëse pas *conocer* përmendet një njeri, para tij vihet *a*: *Conozco a tu padre.* — E njoh babanë tënd."
+    }
+   ]
+  },
+  {
+   "title": "Me *y*: *huyo, oyes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Te foljet me *-uir* dhe te *oír*, para mbaresave *-o, -es, -e, -en* shfaqet *y*. Në trajtat *nosotros* dhe *vosotros* ajo nuk është. Përjashtim është *yo oigo*. Për *seguir* kjo nuk vlen: *sigo, sigues* (mësimi 16)."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*huir*",
+      "*construir*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huyo",
+       "construyo",
+       "oigo"
+      ],
+      [
+       "tú",
+       "huyes",
+       "construyes",
+       "oyes"
+      ],
+      [
+       "él / ella",
+       "huye",
+       "construye",
+       "oye"
+      ],
+      [
+       "nosotros",
+       "huimos",
+       "construimos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "huis",
+       "construís",
+       "oís"
+      ],
+      [
+       "ellos / ellas",
+       "huyen",
+       "construyen",
+       "oyen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El ratón huye del gato.",
+       "Miu ikën nga macja."
+      ],
+      [
+       "Mi vecino construye una casa.",
+       "Fqinji im ndërton një shtëpi."
+      ],
+      [
+       "¿Me oyes? — No, no te oigo.",
+       "A më dëgjon? — Jo, nuk të dëgjoj."
+      ],
+      [
+       "Los niños oyen un ruido.",
+       "Fëmijët dëgjojnë një zhurmë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Edhe dy: *huele* dhe *río*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*oler* ndryshon si *poder* (o → ue), por në fillim të fjalës para *ue* shkruhet *h*. *reír* ndryshon si *decir* (e → i), dhe në të gjitha trajtat ka shenjë theksi mbi *í*. Në bisedë shpesh thuhet *reírse*: *me río*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*oler*",
+      "*reír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huelo",
+       "río"
+      ],
+      [
+       "tú",
+       "hueles",
+       "ríes"
+      ],
+      [
+       "él / ella",
+       "huele",
+       "ríe"
+      ],
+      [
+       "nosotros",
+       "olemos",
+       "reímos"
+      ],
+      [
+       "vosotros",
+       "oléis",
+       "reís"
+      ],
+      [
+       "ellos / ellas",
+       "huelen",
+       "ríen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué bien huele la sopa!",
+       "Sa erë të mirë ka supa!"
+      ],
+      [
+       "Los niños se ríen mucho.",
+       "Fëmijët qeshin shumë."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kujdes",
+   "b": [
+    {
+     "t": "text",
+     "s": "Trajtën e pazakontë *yo* mos e përdor për vetat e tjera: *conduzco*, por *conduces*; *traigo*, por *traes*."
+    },
+    {
+     "t": "text",
+     "s": "*sé* me shenjë theksi është “unë di”, kurse *se* pa shenjë është fjala e vogël te foljet si “lahet”. *río* është edhe “unë qesh”, edhe “lumë”."
+    }
+   ]
+  },
+  {
+   "title": "Përkthe",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nuk e di ku është Pablo.",
+       "No sé dónde está Pablo."
+      ],
+      [
+       "Shoh dy mace.",
+       "Veo dos gatos."
+      ],
+      [
+       "Të dëgjoj mirë.",
+       "Te oigo bien."
+      ],
+      [
+       "Unë sjell ujë. (këtu, në kohën e tashme)",
+       "Traigo agua."
+      ],
+      [
+       "Nuk e njoh motrën tënde.",
+       "No conozco a tu hermana."
+      ],
+      [
+       "Sot nuk e ngas makinën. (me *conducir*, pa fjalën “makinë”)",
+       "Hoy no conduzco."
+      ],
+      [
+       "Macet ikin nga qeni. (me *huir*)",
+       "Los gatos huyen del perro."
+      ],
+      [
+       "Ndërtojmë një shtëpi.",
+       "Construimos una casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomandohet pas mësimit 21"
+}
