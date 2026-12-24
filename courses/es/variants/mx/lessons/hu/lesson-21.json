@@ -1,7 +1,4 @@
 {
- "d.16": {
-  "es": "Saluda al hombre y entra con él al cuarto."
- },
  "d.20": {
   "es": "Toma la leche."
  },
@@ -32,16 +29,19 @@
    "La cubeta con leche está en el sótano."
   ]
  },
- "t.5": {
-  "es": "Saco la cubeta del sótano.",
-  "also": [
-   "Subo la cubeta del sótano."
-  ]
- },
  "v.22": {
   "ipa": "kon áplikáSZJON"
  },
  "v.29": {
   "ipa": "lá koSZIná"
+ },
+ "d.16": {
+  "es": "Saluda al hombre y va con él al cuarto."
+ },
+ "t.5": {
+  "es": "Subo la cubeta del sótano.",
+  "also": [
+   "Saco la cubeta del sótano."
+  ]
  }
 }

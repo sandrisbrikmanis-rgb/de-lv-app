@@ -181,7 +181,7 @@
       {
        "id": "v.9",
        "es": "mayor",
-       "lv": "μεγαλύτερος (στην ηλικία)",
+       "lv": "μεγαλύτερος (στην ηλικία)· ηλικιωμένος (για άνθρωπο)",
        "ipa": "μαΓΙΟΡ"
       },
       {
@@ -321,6 +321,12 @@
        "es": "el hijo, la hija",
        "lv": "ο γιος, η κόρη",
        "ipa": "ελ Ιχο, λα Ιχα"
+      },
+      {
+       "id": "v.33",
+       "es": "e",
+       "lv": "και (αντί για *y* πριν από τον ήχο i)",
+       "ipa": "ε"
       }
      ]
     }
@@ -636,9 +642,9 @@
        "id": "t.24",
        "type": "translate",
        "lv": "Τι χρώμα έχει το μελάνι;",
-       "es": "¿De qué color es la tinta?",
+       "es": "¿Cómo es la tinta?",
        "also": [
-        "¿Cómo es la tinta?"
+        "¿De qué color es la tinta?"
        ]
       },
       {
@@ -651,9 +657,9 @@
        "id": "t.26",
        "type": "translate",
        "lv": "Τι χρώμα έχει η κιμωλία;",
-       "es": "¿De qué color es la tiza?",
+       "es": "¿Cómo es la tiza?",
        "also": [
-        "¿Cómo es la tiza?"
+        "¿De qué color es la tiza?"
        ]
       },
       {
@@ -666,9 +672,9 @@
        "id": "t.28",
        "type": "translate",
        "lv": "Τι χρώμα έχουν τα λουλούδια;",
-       "es": "¿De qué color son las flores?",
+       "es": "¿Cómo son las flores?",
        "also": [
-        "¿Cómo son las flores?"
+        "¿De qué color son las flores?"
        ]
       },
       {

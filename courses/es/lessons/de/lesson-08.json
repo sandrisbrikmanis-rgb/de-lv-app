@@ -27,17 +27,17 @@
       },
       {
        "id": "d.4",
-       "es": "El profesor pregunta a los alumnos, pero Pablo habla muy bajo.",
+       "es": "El profesor pregunta a los alumnos, pero Pablo habla en voz muy baja.",
        "lv": "Der Lehrer fragt die Schüler, aber Pablo spricht sehr leise."
       },
       {
        "id": "d.5",
-       "es": "El profesor dice: «Pablo, ¡no hables bajo, habla alto!».",
+       "es": "El profesor dice: «Pablo, ¡no hables en voz baja, habla en voz alta!».",
        "lv": "Der Lehrer sagt: „Pablo, sprich nicht leise, sprich laut!“"
       },
       {
        "id": "d.6",
-       "es": "Ahora Pablo habla alto, todos los alumnos hablan alto.",
+       "es": "Ahora Pablo habla en voz alta, todos los alumnos hablan en voz alta.",
        "lv": "Jetzt spricht Pablo laut, alle Schüler sprechen laut."
       },
       {
@@ -335,6 +335,12 @@
        "es": "el zapatero",
        "lv": "der Schuster",
        "ipa": "el thapaTEro"
+      },
+      {
+       "id": "v.37",
+       "es": "la joven",
+       "lv": "die junge Frau",
+       "ipa": "la CHOben"
       }
      ]
     }
@@ -513,7 +519,7 @@
       },
       {
        "id": "g4.3",
-       "lv": "Der verneinte Imperativ hat eine andere Form: *¡No hables bajo!* — Sprich nicht leise! Lerne diese Form vorerst als festen Satz."
+       "lv": "Der verneinte Imperativ hat eine andere Form: *¡No hables en voz baja!* — Sprich nicht leise! Lerne diese Form vorerst als festen Satz."
       }
      ],
      "id": "g-pav"
@@ -689,14 +695,14 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "Hast du das Fenster geöffnet?",
-       "es": "¿Has abierto la ventana?"
+       "lv": "Öffnest du das Fenster?",
+       "es": "¿Abres la ventana?"
       },
       {
        "id": "t.7",
        "type": "translate",
-       "lv": "Nein, ich habe das Fenster nicht geöffnet.",
-       "es": "No, no he abierto la ventana."
+       "lv": "Nein, ich öffne das Fenster nicht.",
+       "es": "No, no abro la ventana."
       },
       {
        "id": "t.8",
@@ -720,9 +726,9 @@
        "id": "t.11",
        "type": "translate",
        "lv": "Sprich nicht leise!",
-       "es": "¡No hables bajo!",
+       "es": "¡No hables en voz baja!",
        "also": [
-        "¡No hables en voz baja!"
+        "¡No hables bajo!"
        ]
       },
       {
@@ -738,9 +744,9 @@
        "id": "t.13",
        "type": "translate",
        "lv": "Alle Schüler sprechen laut.",
-       "es": "Todos los alumnos hablan alto.",
+       "es": "Todos los alumnos hablan en voz alta.",
        "also": [
-        "Todos los alumnos hablan en voz alta."
+        "Todos los alumnos hablan alto."
        ]
       },
       {

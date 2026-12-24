@@ -376,6 +376,18 @@
        "id": "v.42",
        "es": "ellos comen",
        "lv": "viņi / viņas ēd"
+      },
+      {
+       "id": "v.43",
+       "es": "mamá",
+       "lv": "mamma",
+       "ipa": "maMA"
+      },
+      {
+       "id": "v.44",
+       "es": "está bueno, está buena",
+       "lv": "garšo labi",
+       "ipa": "esTA BUEno, esTA BUEna"
       }
      ]
     }
@@ -695,7 +707,10 @@
        "id": "t.9",
        "type": "translate",
        "lv": "Kā garšo bumbieris?",
-       "es": "¿Qué tal está la pera?"
+       "es": "¿Cómo está la pera?",
+       "also": [
+        "¿Qué tal está la pera?"
+       ]
       },
       {
        "id": "t.10",

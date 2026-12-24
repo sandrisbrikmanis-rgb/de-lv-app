@@ -27,17 +27,17 @@
       },
       {
        "id": "d.4",
-       "es": "El profesor pregunta a los alumnos, pero Pablo habla muy bajo.",
+       "es": "El profesor pregunta a los alumnos, pero Pablo habla en voz muy baja.",
        "lv": "Ο δάσκαλος ρωτάει τους μαθητές, αλλά ο Πάμπλο μιλάει πολύ σιγά."
       },
       {
        "id": "d.5",
-       "es": "El profesor dice: «Pablo, ¡no hables bajo, habla alto!».",
+       "es": "El profesor dice: «Pablo, ¡no hables en voz baja, habla en voz alta!».",
        "lv": "Ο δάσκαλος λέει: «Πάμπλο, μη μιλάς σιγά, μίλα δυνατά!»"
       },
       {
        "id": "d.6",
-       "es": "Ahora Pablo habla alto, todos los alumnos hablan alto.",
+       "es": "Ahora Pablo habla en voz alta, todos los alumnos hablan en voz alta.",
        "lv": "Τώρα ο Πάμπλο μιλάει δυνατά, όλοι οι μαθητές μιλούν δυνατά."
       },
       {
@@ -335,6 +335,12 @@
        "es": "el zapatero",
        "lv": "ο τσαγκάρης",
        "ipa": "ελ θαπαΤΕρο"
+      },
+      {
+       "id": "v.37",
+       "es": "la joven",
+       "lv": "η νεαρή, η νεαρή γυναίκα",
+       "ipa": "λα ΧΟβεν"
       }
      ]
     }
@@ -513,7 +519,7 @@
       },
       {
        "id": "g4.3",
-       "lv": "Η αρνητική προστακτική έχει άλλον τύπο: *¡No hables bajo!* — Μη μιλάς σιγά! Προς το παρόν μάθε αυτόν τον τύπο σαν έτοιμη φράση."
+       "lv": "Η αρνητική προστακτική έχει άλλον τύπο: *¡No hables en voz baja!* — Μη μιλάς σιγά! Προς το παρόν μάθε αυτόν τον τύπο σαν έτοιμη φράση."
       }
      ],
      "id": "g-pav"
@@ -689,14 +695,14 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "Άνοιξες το παράθυρο;",
-       "es": "¿Has abierto la ventana?"
+       "lv": "Ανοίγεις το παράθυρο;",
+       "es": "¿Abres la ventana?"
       },
       {
        "id": "t.7",
        "type": "translate",
-       "lv": "Όχι, δεν άνοιξα το παράθυρο.",
-       "es": "No, no he abierto la ventana."
+       "lv": "Όχι, δεν ανοίγω το παράθυρο.",
+       "es": "No, no abro la ventana."
       },
       {
        "id": "t.8",
@@ -720,9 +726,9 @@
        "id": "t.11",
        "type": "translate",
        "lv": "Μη μιλάς σιγά!",
-       "es": "¡No hables bajo!",
+       "es": "¡No hables en voz baja!",
        "also": [
-        "¡No hables en voz baja!"
+        "¡No hables bajo!"
        ]
       },
       {
@@ -738,9 +744,9 @@
        "id": "t.13",
        "type": "translate",
        "lv": "Όλοι οι μαθητές μιλούν δυνατά.",
-       "es": "Todos los alumnos hablan alto.",
+       "es": "Todos los alumnos hablan en voz alta.",
        "also": [
-        "Todos los alumnos hablan en voz alta."
+        "Todos los alumnos hablan alto."
        ]
       },
       {

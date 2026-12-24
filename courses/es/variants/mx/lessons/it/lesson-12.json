@@ -26,12 +26,6 @@
  "g6.1": {
   "lv": "I colori sono aggettivi e concordano con il nome: *la flor es roja, el árbol es verde*. Le parole che terminano in -e o in consonante (verde, azul, gris) e café non cambiano nel genere."
  },
- "t.26": {
-  "es": "¿De qué color es el gis?",
-  "also": [
-   "¿Cómo es el gis?"
-  ]
- },
  "t.27": {
   "es": "Es blanco."
  },
@@ -39,6 +33,12 @@
   "es": "¿Son felices?",
   "also": [
    "¿Ustedes son felices?"
+  ]
+ },
+ "t.26": {
+  "es": "¿Cómo es el gis?",
+  "also": [
+   "¿De qué color es el gis?"
   ]
  }
 }

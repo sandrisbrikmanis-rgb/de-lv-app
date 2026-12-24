@@ -376,6 +376,18 @@
        "id": "v.42",
        "es": "ellos comen",
        "lv": "þeir / þær borða"
+      },
+      {
+       "id": "v.43",
+       "es": "mamá",
+       "lv": "mamma",
+       "ipa": "maMA"
+      },
+      {
+       "id": "v.44",
+       "es": "está bueno, está buena",
+       "lv": "bragðast vel",
+       "ipa": "esTA BÚEno, esTA BÚEna"
       }
      ]
     }
@@ -695,7 +707,10 @@
        "id": "t.9",
        "type": "translate",
        "lv": "Hvernig bragðast peran?",
-       "es": "¿Qué tal está la pera?"
+       "es": "¿Cómo está la pera?",
+       "also": [
+        "¿Qué tal está la pera?"
+       ]
       },
       {
        "id": "t.10",

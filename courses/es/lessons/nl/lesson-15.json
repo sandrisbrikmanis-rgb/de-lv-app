@@ -376,6 +376,18 @@
        "id": "v.42",
        "es": "ellos comen",
        "lv": "zij eten"
+      },
+      {
+       "id": "v.43",
+       "es": "mamá",
+       "lv": "mama",
+       "ipa": "maMA"
+      },
+      {
+       "id": "v.44",
+       "es": "está bueno, está buena",
+       "lv": "smaakt goed",
+       "ipa": "ésTA BWEno, ésTA BWEna"
       }
      ]
     }
@@ -695,7 +707,10 @@
        "id": "t.9",
        "type": "translate",
        "lv": "Hoe smaakt de peer?",
-       "es": "¿Qué tal está la pera?"
+       "es": "¿Cómo está la pera?",
+       "also": [
+        "¿Qué tal está la pera?"
+       ]
       },
       {
        "id": "t.10",

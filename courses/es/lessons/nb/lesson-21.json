@@ -87,7 +87,7 @@
       },
       {
        "id": "d.16",
-       "es": "Saluda al hombre y entra con él en la habitación.",
+       "es": "Saluda al hombre y va con él a la habitación.",
        "lv": "Han hilser på mannen og går inn i rommet sammen med ham."
       },
       {
@@ -164,12 +164,6 @@
        "es": "de",
        "lv": "nå",
        "ipa": "de"
-      },
-      {
-       "id": "v.6",
-       "es": "desde",
-       "lv": "fra (et sted)",
-       "ipa": "DESde"
       },
       {
        "id": "v.7",
@@ -332,6 +326,24 @@
        "es": "llegar",
        "lv": "å komme fram, å ankomme",
        "ipa": "jeGAR"
+      },
+      {
+       "id": "v.34",
+       "es": "sacar de",
+       "lv": "å ta ut av, å dra ut av",
+       "ipa": "saKAR de"
+      },
+      {
+       "id": "v.35",
+       "es": "quitar de",
+       "lv": "å ta ned fra, å ta av",
+       "ipa": "kiTAR de"
+      },
+      {
+       "id": "v.36",
+       "es": "me quito",
+       "lv": "jeg tar av (meg)",
+       "ipa": "me KItå"
       }
      ]
     }
@@ -718,9 +730,9 @@
        "id": "t.5",
        "type": "translate",
        "lv": "Jeg bærer bøtten ut av kjelleren.",
-       "es": "Saco el cubo del sótano.",
+       "es": "Subo el cubo del sótano.",
        "also": [
-        "Subo el cubo del sótano."
+        "Saco el cubo del sótano."
        ]
       },
       {
@@ -736,9 +748,9 @@
        "id": "t.7",
        "type": "translate",
        "lv": "Bildet henger på veggen.",
-       "es": "El cuadro está en la pared.",
+       "es": "El cuadro cuelga de la pared.",
        "also": [
-        "El cuadro cuelga de la pared."
+        "El cuadro está en la pared."
        ]
       },
       {

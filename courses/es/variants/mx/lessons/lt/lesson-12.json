@@ -26,12 +26,6 @@
  "g6.1": {
   "lv": "Spalvos yra būdvardžiai ir derinamos su daiktavardžiu: *la flor es roja, el árbol es verde*. Žodžiai, kurie baigiasi -e arba priebalsiu (verde, azul, gris), ir žodis café giminėmis nekaitomi."
  },
- "t.26": {
-  "es": "¿De qué color es el gis?",
-  "also": [
-   "¿Cómo es el gis?"
-  ]
- },
  "t.27": {
   "es": "Es blanco."
  },
@@ -39,6 +33,12 @@
   "es": "¿Son felices?",
   "also": [
    "¿Ustedes son felices?"
+  ]
+ },
+ "t.26": {
+  "es": "¿Cómo es el gis?",
+  "also": [
+   "¿De qué color es el gis?"
   ]
  }
 }

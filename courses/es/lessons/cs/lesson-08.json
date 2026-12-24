@@ -27,17 +27,17 @@
       },
       {
        "id": "d.4",
-       "es": "El profesor pregunta a los alumnos, pero Pablo habla muy bajo.",
+       "es": "El profesor pregunta a los alumnos, pero Pablo habla en voz muy baja.",
        "lv": "Učitel se ptá žáků, ale Pablo mluví velmi potichu."
       },
       {
        "id": "d.5",
-       "es": "El profesor dice: «Pablo, ¡no hables bajo, habla alto!».",
+       "es": "El profesor dice: «Pablo, ¡no hables en voz baja, habla en voz alta!».",
        "lv": "Učitel říká: „Pablo, nemluv potichu, mluv nahlas!“"
       },
       {
        "id": "d.6",
-       "es": "Ahora Pablo habla alto, todos los alumnos hablan alto.",
+       "es": "Ahora Pablo habla en voz alta, todos los alumnos hablan en voz alta.",
        "lv": "Teď Pablo mluví nahlas, všichni žáci mluví nahlas."
       },
       {
@@ -335,6 +335,12 @@
        "es": "el zapatero",
        "lv": "švec",
        "ipa": "el thapaTEro"
+      },
+      {
+       "id": "v.37",
+       "es": "la joven",
+       "lv": "mladá žena",
+       "ipa": "la CHOben"
       }
      ]
     }
@@ -513,7 +519,7 @@
       },
       {
        "id": "g4.3",
-       "lv": "Záporný rozkaz má jiný tvar: *¡No hables bajo!* — Nemluv potichu! Tento tvar se zatím nauč jako frázi."
+       "lv": "Záporný rozkaz má jiný tvar: *¡No hables en voz baja!* — Nemluv potichu! Tento tvar se zatím nauč jako frázi."
       }
      ],
      "id": "g-pav"
@@ -689,14 +695,14 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "Otevřel jsi okno?",
-       "es": "¿Has abierto la ventana?"
+       "lv": "Otvíráš okno?",
+       "es": "¿Abres la ventana?"
       },
       {
        "id": "t.7",
        "type": "translate",
-       "lv": "Ne, neotevřel jsem okno.",
-       "es": "No, no he abierto la ventana."
+       "lv": "Ne, neotvírám okno.",
+       "es": "No, no abro la ventana."
       },
       {
        "id": "t.8",
@@ -720,9 +726,9 @@
        "id": "t.11",
        "type": "translate",
        "lv": "Nemluv potichu!",
-       "es": "¡No hables bajo!",
+       "es": "¡No hables en voz baja!",
        "also": [
-        "¡No hables en voz baja!"
+        "¡No hables bajo!"
        ]
       },
       {
@@ -738,9 +744,9 @@
        "id": "t.13",
        "type": "translate",
        "lv": "Všichni žáci mluví nahlas.",
-       "es": "Todos los alumnos hablan alto.",
+       "es": "Todos los alumnos hablan en voz alta.",
        "also": [
-        "Todos los alumnos hablan en voz alta."
+        "Todos los alumnos hablan alto."
        ]
       },
       {

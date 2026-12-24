@@ -376,6 +376,18 @@
        "id": "v.42",
        "es": "ellos comen",
        "lv": "nad söövad"
+      },
+      {
+       "id": "v.43",
+       "es": "mamá",
+       "lv": "emme",
+       "ipa": "maMA"
+      },
+      {
+       "id": "v.44",
+       "es": "está bueno, está buena",
+       "lv": "maitseb hästi",
+       "ipa": "esTA BUEno, esTA BUEna"
       }
      ]
     }
@@ -695,7 +707,10 @@
        "id": "t.9",
        "type": "translate",
        "lv": "Kuidas pirn maitseb?",
-       "es": "¿Qué tal está la pera?"
+       "es": "¿Cómo está la pera?",
+       "also": [
+        "¿Qué tal está la pera?"
+       ]
       },
       {
        "id": "t.10",

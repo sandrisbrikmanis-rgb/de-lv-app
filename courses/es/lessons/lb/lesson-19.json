@@ -82,12 +82,12 @@
       },
       {
        "id": "d.15",
-       "es": "¿Dónde está el cuadro?",
+       "es": "¿Dónde cuelga el cuadro?",
        "lv": "Wou hänkt d’Bild?"
       },
       {
        "id": "d.16",
-       "es": "El cuadro está encima del piano.",
+       "es": "El cuadro cuelga encima del piano.",
        "lv": "D’Bild hänkt iwwer dem Piano."
       },
       {
@@ -379,6 +379,12 @@
        "es": "así",
        "lv": "esou",
        "ipa": "aSSI"
+      },
+      {
+       "id": "v.41",
+       "es": "ponerse",
+       "lv": "sech histellen",
+       "ipa": "poNÉRssé"
       }
      ]
     }
@@ -805,9 +811,9 @@
        "id": "t.1",
        "type": "translate",
        "lv": "De Léierer kënnt an d’Klass.",
-       "es": "El profesor entra en el aula.",
+       "es": "El profesor viene al aula.",
        "also": [
-        "El profesor viene al aula."
+        "El profesor entra en el aula."
        ]
       },
       {
@@ -835,9 +841,9 @@
        "id": "t.5",
        "type": "translate",
        "lv": "Da rifft de Léierer e Schüler op.",
-       "es": "Luego el profesor llama a un alumno.",
+       "es": "Después el profesor llama a un alumno.",
        "also": [
-        "Después el profesor llama a un alumno."
+        "Luego el profesor llama a un alumno."
        ]
       },
       {

@@ -27,17 +27,17 @@
       },
       {
        "id": "d.4",
-       "es": "El profesor pregunta a los alumnos, pero Pablo habla muy bajo.",
+       "es": "El profesor pregunta a los alumnos, pero Pablo habla en voz muy baja.",
        "lv": "Profesorul îi întreabă pe elevi, dar Pablo vorbește foarte încet."
       },
       {
        "id": "d.5",
-       "es": "El profesor dice: «Pablo, ¡no hables bajo, habla alto!».",
+       "es": "El profesor dice: «Pablo, ¡no hables en voz baja, habla en voz alta!».",
        "lv": "Profesorul spune: „Pablo, nu vorbi încet, vorbește tare!”"
       },
       {
        "id": "d.6",
-       "es": "Ahora Pablo habla alto, todos los alumnos hablan alto.",
+       "es": "Ahora Pablo habla en voz alta, todos los alumnos hablan en voz alta.",
        "lv": "Acum Pablo vorbește tare, toți elevii vorbesc tare."
       },
       {
@@ -335,6 +335,12 @@
        "es": "el zapatero",
        "lv": "cizmar",
        "ipa": "el thapaTEro"
+      },
+      {
+       "id": "v.37",
+       "es": "la joven",
+       "lv": "tânără, femeie tânără",
+       "ipa": "la HOben"
       }
      ]
     }
@@ -513,7 +519,7 @@
       },
       {
        "id": "g4.3",
-       "lv": "Imperativul negativ are altă formă: *¡No hables bajo!* — Nu vorbi încet! Deocamdată învață această formă ca pe o expresie."
+       "lv": "Imperativul negativ are altă formă: *¡No hables en voz baja!* — Nu vorbi încet! Deocamdată învață această formă ca pe o expresie."
       }
      ],
      "id": "g-pav"
@@ -689,14 +695,14 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "Ai deschis fereastra?",
-       "es": "¿Has abierto la ventana?"
+       "lv": "Deschizi fereastra?",
+       "es": "¿Abres la ventana?"
       },
       {
        "id": "t.7",
        "type": "translate",
-       "lv": "Nu, nu am deschis fereastra.",
-       "es": "No, no he abierto la ventana."
+       "lv": "Nu, nu deschid fereastra.",
+       "es": "No, no abro la ventana."
       },
       {
        "id": "t.8",
@@ -720,9 +726,9 @@
        "id": "t.11",
        "type": "translate",
        "lv": "Nu vorbi încet!",
-       "es": "¡No hables bajo!",
+       "es": "¡No hables en voz baja!",
        "also": [
-        "¡No hables en voz baja!"
+        "¡No hables bajo!"
        ]
       },
       {
@@ -738,9 +744,9 @@
        "id": "t.13",
        "type": "translate",
        "lv": "Toți elevii vorbesc tare.",
-       "es": "Todos los alumnos hablan alto.",
+       "es": "Todos los alumnos hablan en voz alta.",
        "also": [
-        "Todos los alumnos hablan en voz alta."
+        "Todos los alumnos hablan alto."
        ]
       },
       {

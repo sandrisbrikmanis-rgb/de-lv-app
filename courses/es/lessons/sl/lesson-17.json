@@ -12,7 +12,7 @@
      "items": [
       {
        "id": "d.1",
-       "es": "El niño tiene una pala.",
+       "es": "El niño tiene una pala de cavar.",
        "lv": "Deček ima lopato."
       },
       {
@@ -27,7 +27,7 @@
       },
       {
        "id": "d.4",
-       "es": "Cava el hoyo con la pala.",
+       "es": "Cava el hoyo con la pala de cavar.",
        "lv": "Jamo koplje z lopato."
       },
       {
@@ -122,9 +122,9 @@
      "items": [
       {
        "id": "v.1",
-       "es": "la pala",
+       "es": "la pala de cavar",
        "lv": "lopata",
-       "ipa": "la PAla"
+       "ipa": "la PAla de kaBAR"
       },
       {
        "id": "v.2",
@@ -287,6 +287,12 @@
        "es": "conmigo, contigo",
        "lv": "z mano, s tabo",
        "ipa": "konMIgo, konTIgo"
+      },
+      {
+       "id": "v.29",
+       "es": "sostener",
+       "lv": "držati (v roki)",
+       "ipa": "sosteNER"
       }
      ]
     }
@@ -331,7 +337,7 @@
      "items": [
       {
        "id": "g3.1",
-       "es": "con la pala",
+       "es": "con la pala de cavar",
        "lv": "z lopato"
       },
       {
@@ -563,7 +569,7 @@
       },
       {
        "id": "u.4",
-       "es": "¿Con qué trabaja el granjero? (la pala, esta hacha, aquella sierra) → El granjero trabaja con la pala, con esta hacha, con aquella sierra. → El granjero trabaja con las palas, con estas hachas, con aquellas sierras.",
+       "es": "¿Con qué trabaja el granjero? (la pala de cavar, esta hacha, aquella sierra) → El granjero trabaja con la pala de cavar, con esta hacha, con aquella sierra. → El granjero trabaja con las palas de cavar, con estas hachas, con aquellas sierras.",
        "lv": "vprašanje → ednina → množina"
       },
       {
@@ -685,13 +691,19 @@
        "id": "t.16",
        "type": "translate",
        "lv": "S čim držiš lopato?",
-       "es": "¿Con qué sostienes la pala?"
+       "es": "¿Con qué sostienes la pala de cavar?",
+       "also": [
+        "¿Con qué sostienes la pala?"
+       ]
       },
       {
        "id": "t.17",
        "type": "translate",
        "lv": "Lopato držim z roko.",
-       "es": "Sostengo la pala con la mano."
+       "es": "Sostengo la pala de cavar con la mano.",
+       "also": [
+        "Sostengo la pala con la mano."
+       ]
       },
       {
        "id": "t.18",

@@ -87,8 +87,8 @@
       },
       {
        "id": "d.16",
-       "es": "Saluda al hombre y entra con él en la habitación.",
-       "lv": "Viņš sveicina vīru un kopā ar viņu ieiet istabā."
+       "es": "Saluda al hombre y va con él a la habitación.",
+       "lv": "Viņš sveicina vīru un kopā ar viņu iet istabā."
       },
       {
        "id": "d.17",
@@ -164,12 +164,6 @@
        "es": "de",
        "lv": "no",
        "ipa": "de"
-      },
-      {
-       "id": "v.6",
-       "es": "desde",
-       "lv": "no (no kādas vietas)",
-       "ipa": "DESde"
       },
       {
        "id": "v.7",
@@ -332,6 +326,24 @@
        "es": "llegar",
        "lv": "nonākt, pienākt",
        "ipa": "jeGAR"
+      },
+      {
+       "id": "v.34",
+       "es": "sacar de",
+       "lv": "izņemt no, izvilkt no",
+       "ipa": "saKAR de"
+      },
+      {
+       "id": "v.35",
+       "es": "quitar de",
+       "lv": "noņemt no",
+       "ipa": "kiTAR de"
+      },
+      {
+       "id": "v.36",
+       "es": "me quito",
+       "lv": "es noņemu (sev)",
+       "ipa": "me KIto"
       }
      ]
     }
@@ -718,9 +730,9 @@
        "id": "t.5",
        "type": "translate",
        "lv": "Es nesu spaini no pagraba.",
-       "es": "Saco el cubo del sótano.",
+       "es": "Subo el cubo del sótano.",
        "also": [
-        "Subo el cubo del sótano."
+        "Saco el cubo del sótano."
        ]
       },
       {
@@ -736,9 +748,9 @@
        "id": "t.7",
        "type": "translate",
        "lv": "Bilde karājas pie sienas.",
-       "es": "El cuadro está en la pared.",
+       "es": "El cuadro cuelga de la pared.",
        "also": [
-        "El cuadro cuelga de la pared."
+        "El cuadro está en la pared."
        ]
       },
       {

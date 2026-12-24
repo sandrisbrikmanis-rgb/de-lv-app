@@ -26,12 +26,6 @@
  "g6.1": {
   "lv": "Τα χρώματα είναι επίθετα και συμφωνούν με το ουσιαστικό: *la flor es roja, el árbol es verde*. Οι λέξεις που τελειώνουν σε -e ή σε σύμφωνο (verde, azul, gris), καθώς και το café, δεν αλλάζουν στο γένος."
  },
- "t.26": {
-  "es": "¿De qué color es el gis?",
-  "also": [
-   "¿Cómo es el gis?"
-  ]
- },
  "t.27": {
   "es": "Es blanco."
  },
@@ -39,6 +33,12 @@
   "es": "¿Son felices?",
   "also": [
    "¿Ustedes son felices?"
+  ]
+ },
+ "t.26": {
+  "es": "¿Cómo es el gis?",
+  "also": [
+   "¿De qué color es el gis?"
   ]
  }
 }

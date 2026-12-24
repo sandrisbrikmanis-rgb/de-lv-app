@@ -26,12 +26,6 @@
  "g6.1": {
   "lv": "Culorile sunt adjective și se acordă cu substantivul: *la flor es roja, el árbol es verde*. Cuvintele terminate în -e sau în consoană (verde, azul, gris), precum și café, nu se schimbă după gen."
  },
- "t.26": {
-  "es": "¿De qué color es el gis?",
-  "also": [
-   "¿Cómo es el gis?"
-  ]
- },
  "t.27": {
   "es": "Es blanco."
  },
@@ -39,6 +33,12 @@
   "es": "¿Son felices?",
   "also": [
    "¿Ustedes son felices?"
+  ]
+ },
+ "t.26": {
+  "es": "¿Cómo es el gis?",
+  "also": [
+   "¿De qué color es el gis?"
   ]
  }
 }

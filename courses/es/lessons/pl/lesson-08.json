@@ -27,17 +27,17 @@
       },
       {
        "id": "d.4",
-       "es": "El profesor pregunta a los alumnos, pero Pablo habla muy bajo.",
+       "es": "El profesor pregunta a los alumnos, pero Pablo habla en voz muy baja.",
        "lv": "Nauczyciel pyta uczniów, ale Pablo mówi bardzo cicho."
       },
       {
        "id": "d.5",
-       "es": "El profesor dice: «Pablo, ¡no hables bajo, habla alto!».",
+       "es": "El profesor dice: «Pablo, ¡no hables en voz baja, habla en voz alta!».",
        "lv": "Nauczyciel mówi: „Pablo, nie mów cicho, mów głośno!”"
       },
       {
        "id": "d.6",
-       "es": "Ahora Pablo habla alto, todos los alumnos hablan alto.",
+       "es": "Ahora Pablo habla en voz alta, todos los alumnos hablan en voz alta.",
        "lv": "Teraz Pablo mówi głośno, wszyscy uczniowie mówią głośno."
       },
       {
@@ -335,6 +335,12 @@
        "es": "el zapatero",
        "lv": "szewc",
        "ipa": "el thapaTEro"
+      },
+      {
+       "id": "v.37",
+       "es": "la joven",
+       "lv": "młoda kobieta",
+       "ipa": "la CHOben"
       }
      ]
     }
@@ -513,7 +519,7 @@
       },
       {
        "id": "g4.3",
-       "lv": "Rozkaz z przeczeniem ma inną formę: *¡No hables bajo!* — Nie mów cicho! Na razie naucz się tej formy jako gotowego zwrotu."
+       "lv": "Rozkaz z przeczeniem ma inną formę: *¡No hables en voz baja!* — Nie mów cicho! Na razie naucz się tej formy jako gotowego zwrotu."
       }
      ],
      "id": "g-pav"
@@ -689,14 +695,14 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "Czy otworzyłeś okno?",
-       "es": "¿Has abierto la ventana?"
+       "lv": "Czy otwierasz okno?",
+       "es": "¿Abres la ventana?"
       },
       {
        "id": "t.7",
        "type": "translate",
-       "lv": "Nie, nie otworzyłem okna.",
-       "es": "No, no he abierto la ventana."
+       "lv": "Nie, nie otwieram okna.",
+       "es": "No, no abro la ventana."
       },
       {
        "id": "t.8",
@@ -720,9 +726,9 @@
        "id": "t.11",
        "type": "translate",
        "lv": "Nie mów cicho!",
-       "es": "¡No hables bajo!",
+       "es": "¡No hables en voz baja!",
        "also": [
-        "¡No hables en voz baja!"
+        "¡No hables bajo!"
        ]
       },
       {
@@ -738,9 +744,9 @@
        "id": "t.13",
        "type": "translate",
        "lv": "Wszyscy uczniowie mówią głośno.",
-       "es": "Todos los alumnos hablan alto.",
+       "es": "Todos los alumnos hablan en voz alta.",
        "also": [
-        "Todos los alumnos hablan en voz alta."
+        "Todos los alumnos hablan alto."
        ]
       },
       {

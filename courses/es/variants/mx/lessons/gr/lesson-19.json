@@ -57,12 +57,6 @@
  "i.6": {
   "lv": "Το γράμμα c πριν από e και i στο Μεξικό ακούγεται σ: *encima* (ενΣΙμα), *crecer* (κρεΣΕΡ)."
  },
- "t.1": {
-  "es": "El profesor entra al salón de clases.",
-  "also": [
-   "El profesor viene al salón de clases."
-  ]
- },
  "t.7": {
   "es": "Se queda parado delante del mapa."
  },
@@ -86,5 +80,11 @@
  },
  "v.34": {
   "ipa": "λα σιουΔΑΔ"
+ },
+ "t.1": {
+  "es": "El profesor viene al salón de clases.",
+  "also": [
+   "El profesor entra al salón de clases."
+  ]
  }
 }

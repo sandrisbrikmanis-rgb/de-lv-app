@@ -27,17 +27,17 @@
       },
       {
        "id": "d.4",
-       "es": "El profesor pregunta a los alumnos, pero Pablo habla muy bajo.",
+       "es": "El profesor pregunta a los alumnos, pero Pablo habla en voz muy baja.",
        "lv": "De leraar stelt de leerlingen vragen, maar Pablo spreekt heel zacht."
       },
       {
        "id": "d.5",
-       "es": "El profesor dice: «Pablo, ¡no hables bajo, habla alto!».",
+       "es": "El profesor dice: «Pablo, ¡no hables en voz baja, habla en voz alta!».",
        "lv": "De leraar zegt: ‘Pablo, spreek niet zacht, spreek luid!’"
       },
       {
        "id": "d.6",
-       "es": "Ahora Pablo habla alto, todos los alumnos hablan alto.",
+       "es": "Ahora Pablo habla en voz alta, todos los alumnos hablan en voz alta.",
        "lv": "Nu spreekt Pablo luid, alle leerlingen spreken luid."
       },
       {
@@ -335,6 +335,12 @@
        "es": "el zapatero",
        "lv": "de schoenmaker",
        "ipa": "él thapaTEro"
+      },
+      {
+       "id": "v.37",
+       "es": "la joven",
+       "lv": "de jonge vrouw",
+       "ipa": "la CHObén"
       }
      ]
     }
@@ -513,7 +519,7 @@
       },
       {
        "id": "g4.3",
-       "lv": "Een ontkennend bevel heeft een andere vorm: *¡No hables bajo!* — Spreek niet zacht! Leer deze vorm voorlopig als vaste uitdrukking."
+       "lv": "Een ontkennend bevel heeft een andere vorm: *¡No hables en voz baja!* — Spreek niet zacht! Leer deze vorm voorlopig als vaste uitdrukking."
       }
      ],
      "id": "g-pav"
@@ -689,14 +695,14 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "Heb jij het raam geopend?",
-       "es": "¿Has abierto la ventana?"
+       "lv": "Open jij het raam?",
+       "es": "¿Abres la ventana?"
       },
       {
        "id": "t.7",
        "type": "translate",
-       "lv": "Nee, ik heb het raam niet geopend.",
-       "es": "No, no he abierto la ventana."
+       "lv": "Nee, ik open het raam niet.",
+       "es": "No, no abro la ventana."
       },
       {
        "id": "t.8",
@@ -720,9 +726,9 @@
        "id": "t.11",
        "type": "translate",
        "lv": "Spreek niet zacht!",
-       "es": "¡No hables bajo!",
+       "es": "¡No hables en voz baja!",
        "also": [
-        "¡No hables en voz baja!"
+        "¡No hables bajo!"
        ]
       },
       {
@@ -738,9 +744,9 @@
        "id": "t.13",
        "type": "translate",
        "lv": "Alle leerlingen spreken luid.",
-       "es": "Todos los alumnos hablan alto.",
+       "es": "Todos los alumnos hablan en voz alta.",
        "also": [
-        "Todos los alumnos hablan en voz alta."
+        "Todos los alumnos hablan alto."
        ]
       },
       {
