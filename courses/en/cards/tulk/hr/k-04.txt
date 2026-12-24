@@ -28,7 +28,7 @@ C osobnost = On ima toplu osobnost.
 C glumac = Glumac govori tri jezika.
 C slovo = Riječ ima pet slova.
 T Uz riječi *film*, *book*, *main* ili *play* to je _lik_. Uz riječi *password* ili *Chinese* to je _znak_. Inače je obično _karakter_.
-T *Actor* je stvarna osoba, a *character* je _lik_ kojeg ta osoba glumi.
+T *Actor* je stvarna osoba, a *character* je _lik_ koji ta osoba glumi.
 I _Znak_ je širi pojam od slova: može biti i brojka ili interpunkcijski znak.
 I *Character* ne znači jednu karakternu osobinu. Jedna je osobina *a trait* ili *a quality*.
 
@@ -47,7 +47,7 @@ C losion = Ovaj losion miriše na ruže.
 T Na stolu je to _vrhnje_, a u kupaonici _krema_.
 T Uz riječi *face*, *hand* ili *sun* misli se na _kremu_, a uz riječi *coffee*, *cake* ili *strawberries* na _vrhnje_.
 I *Cream* bez druge riječi znači slatko _vrhnje_. Kiselo _vrhnje_ je *sour cream*.
-I _Sladoled_ se piše kao dvije riječi — *ice cream* i ne može se skratiti u „cream”.
+I _Sladoled_ se piše kao dvije riječi — *ice cream* — i ne može se skratiti u „cream”.
 
 @ pepper | Papar • Paprika
 X Glavna ideja: *pepper* bez člana *a* začin je _papar_, a *a pepper* je povrće _paprika_.
@@ -160,7 +160,7 @@ E Mogu li _sa sobom_ povesti prijatelja?
 E _Uz_ cestu raste drveće.
 E Idemo u zoološki vrt. Želiš li poći _s nama_?
 E Polako je vozila _duž_ ulice.
-C preko = Preplivali smo rijeku na drugu stranu.
+C preko = Preplivali smo preko rijeke.
 C pokraj, mimo = Prošao je pokraj naše kuće.
 C s, sa = Pođi sa mnom.
 T Zamisli crtu: *along* ide po dužini crte, a *across* preko nje.
@@ -319,7 +319,7 @@ C poduzeće = Poduzeće prodaje igračke.
 T Ako iza člana *a* ili *the* i riječi *firm* nema druge imenice, to je _tvrtka_. Ako iza nje stoji stvar, znači _čvrst_.
 T *Hard* je jako tvrd poput kamena, a *firm* ugodno _čvrst_, malo popustljiv.
 I Poduzeće se općenito zove *company*. *Firm* se često odnosi na odvjetnike, računovođe i savjetnike.
-I *A firm hand* znači _čvrsta_ ruka, a ne ruka neke tvrtke.
+I *A firm hand* znači _čvrstu_ ruku, a ne ruka neke tvrtke.
 
 @ fat | Debeo • Masnoća
 X Glavna ideja: *fat* kao pridjev znači _debeo_, a kao imenica _masnoća_ u hrani ili tijelu.
@@ -426,7 +426,7 @@ I _Oblik_ srca, kruga ili kvadrata obično je *shape*, a ne *form*.
 @ feel | Osjećati se • Opipati • Smatrati
 X Glavna ideja: *feel* znači _osjećati se_, _osjetiti_ ili _opipati_ rukom. S veznikom *that* znači _smatrati_.
 X Oblici: *feel*, *felt*, *felt*. Iza glagola *feel* stoji pridjev, bez povratne zamjenice: *I feel tired.* — _Osjećam se_ umorno.
-X *Feel like* + -ing znači da ti se nešto _da_ ili radi: *I feel like dancing.* — _Pleše mi se_.
+X *Feel like* + -ing znači da ti se nešto _radi_, da imaš volju za nešto: *I feel like dancing.* — _Pleše mi se_.
 E Danas _se osjećam_ puno bolje.
 E _Opipaj_ ovu vunu, tako je mekana.
 E Ona _smatra_ da je plan pogrešan.
@@ -459,7 +459,7 @@ I U američkom engleskom _povodac_ za psa je *leash*. Za vožnju automobila kaž
 
 @ course | Tečaj • Jelo (dio obroka) • Tijek • Teren za golf
 X Glavna ideja: *course* je najčešće _tečaj_ na kojem se uči. U restoranu je to _jelo_ kao dio obroka: *first course*, *main course*.
-X Kad je riječ o vremenu i događajima, to je _tijek_: *in the course of the day* — _tijekom_ dana. Za brod i zrakoplov to je _kurs_.
+X Kad je riječ o vremenu i događajima, to je _tijek_: *in the course of the day* — _tijekom_ dana. Kad se odnosi na brod i zrakoplov, to je _kurs_.
 X U sportu je *golf course* _teren za golf_. Izraz *of course* znači _naravno_.
 E Pohađam _tečaj_ španjolskoga.
 E Za _glavno jelo_ jeo sam piletinu.
@@ -594,7 +594,7 @@ I Reci *the reason for*, a ne „the reason of”: *the reason for the change*.
 I *Cause* izaziva događaj (požar, bolest), a *reason* objašnjava postupak ili odluku.
 
 @ hard | Tvrd • Težak • Marljivo, naporno
-X Glavna ideja: *hard* za stvari znači _tvrd_, za zadatke i život _težak_, a iza glagola _marljivo, naporno_.
+X Glavna ideja: *hard*, kad se odnosi na stvari, znači _tvrd_, za zadatke i život _težak_, a iza glagola _marljivo, naporno_.
 X Prilog je jednak pridjevu: *a hard job* — _težak_ posao, *work hard* — _naporno_ raditi.
 X Kad je riječ o kiši i udarcu, *hard* znači _jako_: *It is raining hard.* — _Jako_ pada kiša.
 E Ovaj mi je krevet _pretvrd_.
@@ -612,7 +612,7 @@ I Torba velike težine je *heavy*, a ne *hard*.
 
 @ bright | Jarki, svijetao • Bistar
 X Glavna ideja: *bright* znači da nešto sja ili da je puno svjetla — _jarko, svijetlo_. Kad opisuje osobu, znači _bistar, pametan_.
-X Za boje znači _jarki_: *bright red* — _jarko_ crven. Za prostoriju znači _svijetao_: *a bright kitchen*.
+X Kad se odnosi na boje, znači _jarki_: *bright red* — _jarko_ crven. Kad se odnosi na prostoriju, znači _svijetao_: *a bright kitchen*.
 X Stupnjevanje: *bright*, *brighter*, *the brightest*. Prilog: *brightly* — _jarko_.
 E Ona voli _jarke_ boje.
 E On je vrlo _bistar_ dječak.
@@ -623,7 +623,7 @@ C pametan = Kakva pametna ideja!
 C svijetao; lagan = Nosio je svijetlosivo odijelo.
 C mračan, taman = Ulica je mračna.
 T Ako iza riječi *bright* stoji boja ili svjetlo, znači _jarki_. Ako stoji *student*, *child* ili *idea*, znači _bistar_ ili _pametan_.
-T *A bright future* znači _svijetla_ budućnost.
+T *A bright future* znači _svijetlu_ budućnost.
 I *Bright blue* i *light blue* nisu isto: _jarko_ plava i svijetloplava.
 I *Look on the bright side* znači _gledati s vedrije strane_, a ne gledati u svjetlo.
 
@@ -657,7 +657,7 @@ C stablo, drvo (koje raste) = Posadili smo stablo jabuke.
 C šuma (velika) = U ovoj šumi žive medvjedi.
 C papir = Trebam list papira.
 T Ako stoji *made of* ili *piece of*, to je _drvo_. Ako stoji *walk in the* ili množina, to je _šuma_.
-T *Woods* je manja, a *forest* velika i gusta.
+T *Woods* je manja šuma, a *forest* velika i gusta.
 I Drvo koje raste je *tree*, a ne *wood*. *Wood* je ono od čega se radi namještaj.
 I *Touch wood!* kaže se kad se kucne o _drvo_ da se ne urekne sreća. Amerikanci kažu *Knock on wood!*
 
