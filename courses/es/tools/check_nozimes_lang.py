@@ -32,6 +32,8 @@ def acc(s):
 WD=re.compile(r"[^\W\d_]+(?:[-'’][^\W\d_]+)*")
 sp_cache={}
 def known(w):
+    if l in('it','fr') and re.search("[’']",w):
+        return all(known(x) for x in re.split("[’']",w)[1:] if len(x)>1)
     if w not in sp_cache:
         try: sp_cache[w]=bool(SP.lookup(w) or SP.lookup(w.lower()) or SP.lookup(w.capitalize()) or ('-' in w and all(SP.lookup(x) or SP.lookup(x.capitalize()) or len(x)<2 for x in w.split('-'))))
         except Exception: sp_cache[w]=True
@@ -79,7 +81,7 @@ for b in B:
                 A['comparison'].append({'word':{'green':[w]},'meaning':{'purple':[q for q in re.split(r'[;,] ',re.sub(r' ?\([^)]*\)','',z[0].strip())) if q]}});txts+=[z[0],z[1]]
             for q in acc(t)[1].get('purple',[]) if k!='C' else []:
                 if not re.search(r'(?<!\w)'+re.escape(q)+r'(?!\w)',acc(t)[0]):err(b,n,'violets vārda daļai',q)
-        if o['explanation'] and not o['explanation'][0].startswith(MAIN):err(b,n,'1. rinda jāsāk ar',MAIN)
+        if o['explanation'] and not o['explanation'][0].replace('\u00a0',' ').startswith(MAIN):err(b,n,'1. rinda jāsāk ar',MAIN)
         o['sectionAccents']=A;out.append(o)
         full=' ¦ '.join(txts)
         esw=set(w.lower() for w in WD.findall(' '.join([e['es'] for e in o['examples']]+[q['word']+' '+q['example'].split(' – ')[0] for q in o['comparison']]+o['forms']+[n]+sum([d.get('blue',[]) for f in('explanation','tip','important') for d in A[f]],[]))))
@@ -93,8 +95,9 @@ for b in B:
             for t in txts:
                 if any(c in t for c in bad):err(b,n,'latviešu burti:',t)
         if cfg.get('lvname') and re.search(cfg['lvname'],' ¦ '.join(o['explanation']+o['tip']+o['important'])):warn(b,n,'skaidrojumā pieminēta latviešu valoda')
+        fq=re.sub(r'(?<=\w)’(?=\w| |$|[\'«„“])','',full) if l in('it','fr','lb','sq') else full
         for ch in cfg.get('badquotes',''):
-            if ch in full:warn(b,n,'pēdiņas',ch)
+            if ch in fq:warn(b,n,'pēdiņas',ch)
         if '"' in full:err(b,n,'taisnās pēdiņas "')
         if cfg.get('foreign') and re.search('['+cfg['foreign']+']',re.sub('|'.join(map(re.escape,sorted(esw,key=len,reverse=True))) or '$^',' ',full.lower())):warn(b,n,'svešas valodas burti')
         if cfg.get('badwords'):

@@ -249,7 +249,7 @@
    },
    {
     "es": "Mi jefa es muy directa.",
-    "lv": "La mia direttrice è molto diretta."
+    "lv": "La mia responsabile è molto diretta."
    },
    {
     "es": "Vemos el partido en directo.",
@@ -2043,7 +2043,7 @@
    "pabellones"
   ],
   "explanation": [
-   "Idea principale: pabellón è quasi sempre il palazzetto dello sport, in una fiera o in un ospedale è un padiglione, su una nave è la bandiera.",
+   "Idea principale: pabellón è il più delle volte il palazzetto dello sport, in una fiera o in un ospedale è un padiglione, su una nave è la bandiera.",
    "Il palazzetto dello sport si chiama anche con il nome completo: el pabellón de deportes.",
    "Al plurale l’accento scritto scompare: el pabellón, los pabellones."
   ],
@@ -4585,8 +4585,8 @@
    },
    {
     "word": "servir",
-    "meaning": "servire",
-    "example": "Esta caja no sirve. – Questa scatola non serve."
+    "meaning": "servire, andare bene",
+    "example": "Esta caja no sirve. – Questa scatola non va bene."
    }
   ],
   "tip": [
@@ -4723,7 +4723,8 @@
      },
      "meaning": {
       "purple": [
-       "servire"
+       "servire",
+       "andare bene"
       ]
      }
     }
@@ -6655,7 +6656,7 @@
    {
     "word": "la orilla",
     "meaning": "riva",
-    "example": "Paseamos por la orilla del río. – Passeggiamo lungo la riva del fiume."
+    "example": "Paseamos por la orilla del río. – Abbiamo passeggiato lungo la riva del fiume."
    },
    {
     "word": "la esquina",
@@ -7134,7 +7135,7 @@
   ],
   "tip": [
    "Se il complemento è una persona o la vida, significa salvare; se è obstáculo o distancia, superare.",
-   "Salvarse significa salvarsi: Se salvaron todos. — Si salvarono tutti."
+   "Salvarse significa salvarsi: Se salvaron todos. — Si sono salvati tutti."
   ],
   "important": [
    "In Spagna, per salvare un file al computer, si usa guardar, non salvar.",

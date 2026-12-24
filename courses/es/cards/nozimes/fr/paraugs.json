@@ -1,0 +1,2295 @@
+[
+ {
+  "id": "a1:109",
+  "level": "A1",
+  "es": "la carta",
+  "type": "POLY",
+  "translation": "Lettre • Carte (menu) • Carte (à jouer)",
+  "forms": [
+   "carta",
+   "cartas"
+  ],
+  "explanation": [
+   "Idée principale : carta est une lettre qu’on envoie par la poste, mais aussi la carte d’un restaurant et une carte à jouer.",
+   "C’est la phrase qui t’indique le sens : escribir una carta — écrire une lettre, pedir la carta — demander la carte, jugar a las cartas — jouer aux cartes.",
+   "Le pluriel est le même pour tous les sens : las cartas."
+  ],
+  "examples": [
+   {
+    "es": "He recibido una carta de mi abuela.",
+    "lv": "J’ai reçu une lettre de ma grand-mère."
+   },
+   {
+    "es": "¿Nos trae la carta, por favor?",
+    "lv": "Vous nous apportez la carte, s’il vous plaît ?"
+   },
+   {
+    "es": "Por la noche jugamos a las cartas.",
+    "lv": "Le soir, nous jouons aux cartes."
+   },
+   {
+    "es": "Tienes que firmar esta carta.",
+    "lv": "Tu dois signer cette lettre."
+   },
+   {
+    "es": "En la carta hay mucho pescado.",
+    "lv": "Il y a beaucoup de poisson à la carte."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el mapa",
+    "meaning": "carte (géographique)",
+    "example": "El mapa está en el coche. – La carte est dans la voiture."
+   },
+   {
+    "word": "la tarjeta",
+    "meaning": "carte (bancaire, de vœux)",
+    "example": "¿Puedo pagar con tarjeta? – Je peux payer par carte ?"
+   },
+   {
+    "word": "el menú",
+    "meaning": "menu du jour ; carte",
+    "example": "El menú del día cuesta doce euros. – Le menu du jour coûte douze euros."
+   }
+  ],
+  "tip": [
+   "Au restaurant, pense à la carte, devant la boîte aux lettres à une lettre, et à la table de jeu aux cartes.",
+   "L’expression a la carta veut dire que l’on choisit ses plats sur la carte au lieu de prendre le menu du jour."
+  ],
+  "important": [
+   "Carta n’est pas la carte qui montre les routes : la carte géographique se dit el mapa.",
+   "Pour payer, on utilise la tarjeta, pas la carta."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "carta"
+     ],
+     "purple": [
+      "lettre",
+      "carte"
+     ]
+    },
+    {
+     "blue": [
+      "escribir una carta",
+      "pedir la carta",
+      "jugar a las cartas"
+     ],
+     "purple": [
+      "lettre",
+      "carte",
+      "cartes"
+     ]
+    },
+    {
+     "blue": [
+      "las cartas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lettre"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "carte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cartas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cartes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lettre"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "carta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "carte"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el mapa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "carte"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la tarjeta"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "carte"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el menú"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "menu du jour ",
+       "carte"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "carte",
+      "lettre",
+      "cartes"
+     ]
+    },
+    {
+     "blue": [
+      "a la carta"
+     ],
+     "purple": [
+      "carte"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Carta",
+      "el mapa"
+     ]
+    },
+    {
+     "blue": [
+      "la tarjeta",
+      "la carta"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:194",
+  "level": "A2",
+  "es": "el banco",
+  "type": "POLY",
+  "translation": "Banque • Banc (pour s’asseoir) • Banc (de poissons)",
+  "forms": [
+   "banco",
+   "bancos"
+  ],
+  "explanation": [
+   "Idée principale : banco est une banque où l’on garde son argent, mais dans un parc, c’est un banc sur lequel on s’assoit.",
+   "En mer, un banco de peces est un banc de poissons.",
+   "Tous les sens sont au masculin : el banco, los bancos."
+  ],
+  "examples": [
+   {
+    "es": "El banco abre a las nueve.",
+    "lv": "La banque ouvre à neuf heures."
+   },
+   {
+    "es": "Nos sentamos en un banco del parque.",
+    "lv": "Nous nous sommes assis sur un banc du parc."
+   },
+   {
+    "es": "Mi hermana trabaja en un banco.",
+    "lv": "Ma sœur travaille dans une banque."
+   },
+   {
+    "es": "Este banco está recién pintado.",
+    "lv": "Ce banc vient d’être peint."
+   },
+   {
+    "es": "Los buzos vieron un banco de peces.",
+    "lv": "Les plongeurs ont vu un banc de poissons."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la silla",
+    "meaning": "chaise",
+    "example": "La silla es muy cómoda. – La chaise est très confortable."
+   },
+   {
+    "word": "el cajero",
+    "meaning": "distributeur de billets",
+    "example": "¿Hay un cajero cerca? – Il y a un distributeur près d’ici ?"
+   },
+   {
+    "word": "la caja",
+    "meaning": "caisse ; boîte",
+    "example": "Pague en la caja, por favor. – Payez à la caisse, s’il vous plaît."
+   }
+  ],
+  "tip": [
+   "Regarde le verbe : sentarse en un banco — s’asseoir sur un banc, sacar dinero del banco — retirer de l’argent à la banque.",
+   "Avec le mot peces (poissons), banco est toujours un banc de poissons."
+  ],
+  "important": [
+   "La phrase Estoy en el banco peut vouloir dire « je suis à la banque » ou « je suis sur le banc » ; c’est la situation qui permet de trancher.",
+   "Un siège à dossier pour une seule personne est la silla, pas el banco."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "banco"
+     ],
+     "purple": [
+      "banque",
+      "banc"
+     ]
+    },
+    {
+     "blue": [
+      "un banco de peces"
+     ],
+     "purple": [
+      "banc"
+     ]
+    },
+    {
+     "blue": [
+      "el banco",
+      "los bancos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "banque"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "banc"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "banque"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "banc"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "banco"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "banc"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la silla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "chaise"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cajero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "distributeur de billets"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la caja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "caisse ",
+       "boîte"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sentarse en un banco",
+      "sacar dinero del banco"
+     ],
+     "purple": [
+      "banc",
+      "banque"
+     ]
+    },
+    {
+     "blue": [
+      "peces",
+      "banco"
+     ],
+     "purple": [
+      "banc"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Estoy en el banco"
+     ],
+     "purple": [
+      "banque",
+      "banc"
+     ]
+    },
+    {
+     "blue": [
+      "la silla",
+      "el banco"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:658",
+  "level": "A1",
+  "es": "el tiempo",
+  "type": "POLY",
+  "translation": "Temps (qui passe) • Temps (météo) • Mi-temps",
+  "forms": [
+   "tiempo"
+  ],
+  "explanation": [
+   "Idée principale : tiempo est le temps qui passe, et aussi le temps qu’il fait dehors.",
+   "Pour parler de la météo, on demande : ¿Qué tiempo hace? Pour connaître une durée, on demande : ¿Cuánto tiempo?",
+   "En sport, el primer tiempo est la première mi-temps et el segundo tiempo la deuxième mi-temps."
+  ],
+  "examples": [
+   {
+    "es": "No tengo tiempo hoy.",
+    "lv": "Je n’ai pas le temps aujourd’hui."
+   },
+   {
+    "es": "Hoy hace buen tiempo.",
+    "lv": "Aujourd’hui, il fait beau temps."
+   },
+   {
+    "es": "El tiempo cambia mucho en abril.",
+    "lv": "Le temps change beaucoup en avril."
+   },
+   {
+    "es": "¿Cuánto tiempo necesitas?",
+    "lv": "De combien de temps as-tu besoin ?"
+   },
+   {
+    "es": "Marcaron dos goles en el primer tiempo.",
+    "lv": "Ils ont marqué deux buts en première mi-temps."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la hora",
+    "meaning": "heure",
+    "example": "¿Qué hora es? – Quelle heure est-il ?"
+   },
+   {
+    "word": "la vez",
+    "meaning": "fois",
+    "example": "Lo he leído una vez. – Je l’ai lu une fois."
+   },
+   {
+    "word": "el clima",
+    "meaning": "climat",
+    "example": "El clima del sur es seco. – Le climat du sud est sec."
+   }
+  ],
+  "tip": [
+   "Si buen ou mal se trouve à côté, il s’agit en général de la météo : hace mal tiempo — il fait mauvais temps. Mais hace mucho tiempo veut dire « il y a longtemps ».",
+   "En français aussi, « temps » a ces deux sens : « je n’ai pas le temps » et « il fait mauvais temps »."
+  ],
+  "important": [
+   "On ne demande pas l’heure avec tiempo : dis ¿Qué hora es?",
+   "« Trois fois » se dit tres veces, pas « tres tiempos »."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tiempo"
+     ],
+     "purple": [
+      "temps"
+     ]
+    },
+    {
+     "blue": [
+      "¿Qué tiempo hace?",
+      "¿Cuánto tiempo?"
+     ]
+    },
+    {
+     "blue": [
+      "el primer tiempo",
+      "el segundo tiempo"
+     ],
+     "purple": [
+      "mi-temps"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "temps"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "temps"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "temps"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "temps"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tiempo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mi-temps"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la hora"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "heure"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la vez"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fois"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el clima"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "climat"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "buen",
+      "mal",
+      "hace mal tiempo",
+      "hace mucho tiempo"
+     ],
+     "purple": [
+      "temps"
+     ]
+    },
+    {
+     "purple": [
+      "temps"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tiempo",
+      "¿Qué hora es?"
+     ]
+    },
+    {
+     "blue": [
+      "tres veces"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a1:349",
+  "level": "A1",
+  "es": "la tienda",
+  "type": "POLY",
+  "translation": "Magasin • Tente",
+  "forms": [
+   "tienda",
+   "tiendas"
+  ],
+  "explanation": [
+   "Idée principale : tienda est en général un magasin, mais en camping, c’est une tente.",
+   "Pour être clair, on donne à la tente son nom complet : la tienda de campaña.",
+   "Le type de magasin s’indique avec de : una tienda de ropa — un magasin de vêtements."
+  ],
+  "examples": [
+   {
+    "es": "La tienda cierra a las ocho.",
+    "lv": "Le magasin ferme à huit heures."
+   },
+   {
+    "es": "Dormimos en una tienda de campaña.",
+    "lv": "Nous avons dormi sous une tente."
+   },
+   {
+    "es": "Hay una tienda de zapatos en esta calle.",
+    "lv": "Il y a un magasin de chaussures dans cette rue."
+   },
+   {
+    "es": "La tienda es para tres personas.",
+    "lv": "La tente est pour trois personnes."
+   },
+   {
+    "es": "¿Me ayudas a montar la tienda?",
+    "lv": "Tu m’aides à monter la tente ?"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el supermercado",
+    "meaning": "supermarché",
+    "example": "Compro la leche en el supermercado. – J’achète le lait au supermarché."
+   },
+   {
+    "word": "el mercado",
+    "meaning": "marché",
+    "example": "El mercado abre los sábados. – Le marché est ouvert le samedi."
+   },
+   {
+    "word": "el centro comercial",
+    "meaning": "centre commercial",
+    "example": "Quedamos en el centro comercial. – On se retrouve au centre commercial."
+   }
+  ],
+  "tip": [
+   "Avec montar (monter) et dormir en (dormir dans), tienda est une tente ; avec comprar (acheter) et abrir (ouvrir), c’est un magasin.",
+   "L’expression ir de tiendas veut dire faire les magasins."
+  ],
+  "important": [
+   "Un grand magasin d’alimentation s’appelle en général el supermercado, pas la tienda.",
+   "Les deux sens sont au féminin : una tienda pequeña — un petit magasin ou une petite tente."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tienda"
+     ],
+     "purple": [
+      "magasin",
+      "tente"
+     ]
+    },
+    {
+     "blue": [
+      "la tienda de campaña"
+     ],
+     "purple": [
+      "tente"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "una tienda de ropa"
+     ],
+     "purple": [
+      "magasin"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "magasin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tente"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "magasin"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tente"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tienda"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tente"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el supermercado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "supermarché"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el mercado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "marché"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el centro comercial"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "centre commercial"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "montar",
+      "dormir en",
+      "tienda",
+      "comprar",
+      "abrir"
+     ],
+     "purple": [
+      "tente",
+      "magasin"
+     ]
+    },
+    {
+     "blue": [
+      "ir de tiendas"
+     ],
+     "purple": [
+      "magasins"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el supermercado",
+      "la tienda"
+     ],
+     "purple": [
+      "magasin"
+     ]
+    },
+    {
+     "blue": [
+      "una tienda pequeña"
+     ],
+     "purple": [
+      "magasin",
+      "tente"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1227",
+  "level": "A2",
+  "es": "la cola",
+  "type": "POLY",
+  "translation": "Queue (file d’attente) • Queue (d’un animal) • Colle",
+  "forms": [
+   "cola"
+  ],
+  "explanation": [
+   "Idée principale : cola est la queue d’un animal, et aussi la queue que forment les gens qui attendent.",
+   "Faire la queue se dit hacer cola. Se mettre dans la queue se dit ponerse a la cola.",
+   "Cola est aussi de la colle, surtout pour le bois et le papier."
+  ],
+  "examples": [
+   {
+    "es": "Hay mucha cola en la panadería.",
+    "lv": "Il y a beaucoup de queue à la boulangerie."
+   },
+   {
+    "es": "El gato tiene la cola negra.",
+    "lv": "Le chat a la queue noire."
+   },
+   {
+    "es": "Hicimos cola media hora.",
+    "lv": "Nous avons fait la queue pendant une demi-heure."
+   },
+   {
+    "es": "Pega la madera con cola.",
+    "lv": "Colle le bois avec de la colle."
+   },
+   {
+    "es": "El perro mueve la cola.",
+    "lv": "Le chien remue la queue."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la fila",
+    "meaning": "rang ; file",
+    "example": "Estamos en la segunda fila. – Nous sommes au deuxième rang."
+   },
+   {
+    "word": "el pegamento",
+    "meaning": "colle",
+    "example": "¿Tienes pegamento? – Tu as de la colle ?"
+   },
+   {
+    "word": "el rabo",
+    "meaning": "queue (d’un animal)",
+    "example": "El perro tiene el rabo corto. – Le chien a la queue courte."
+   }
+  ],
+  "tip": [
+   "Imagine une file de gens comme une longue queue d’animal devant la porte : les deux premiers sens sont alors faciles à retenir.",
+   "Avec hacer, il s’agit d’une file d’attente ; à côté d’un animal, c’est sa queue."
+  ],
+  "important": [
+   "Une rangée de sièges au cinéma est la fila, pas la cola.",
+   "La boisson s’appelle la Coca-Cola ou el refresco de cola ; c’est un autre mot qui s’écrit de la même façon."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cola"
+     ],
+     "purple": [
+      "queue"
+     ]
+    },
+    {
+     "blue": [
+      "hacer cola",
+      "ponerse a la cola"
+     ],
+     "purple": [
+      "queue"
+     ]
+    },
+    {
+     "blue": [
+      "Cola"
+     ],
+     "purple": [
+      "colle"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "queue"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "queue"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "queue"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "colle"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cola"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "queue"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la fila"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rang ",
+       "file"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pegamento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "colle"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el rabo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "queue"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "queue"
+     ]
+    },
+    {
+     "blue": [
+      "hacer"
+     ],
+     "purple": [
+      "queue"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la fila",
+      "la cola"
+     ]
+    },
+    {
+     "blue": [
+      "la Coca-Cola",
+      "el refresco de cola"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:791",
+  "level": "A2",
+  "es": "la vela",
+  "type": "POLY",
+  "translation": "Bougie • Voile (de bateau)",
+  "forms": [
+   "vela",
+   "velas"
+  ],
+  "explanation": [
+   "Idée principale : vela est une bougie qui brûle, et aussi la voile d’un bateau.",
+   "Pour une bougie, on utilise encender (allumer) et apagar (éteindre). Pour une voile, on rencontre plutôt les mots barco (bateau) et viento (vent).",
+   "La voile comme sport se dit la vela, et un voilier el barco de vela."
+  ],
+  "examples": [
+   {
+    "es": "Enciende una vela, por favor.",
+    "lv": "Allume une bougie, s’il te plaît."
+   },
+   {
+    "es": "El barco tiene una vela blanca.",
+    "lv": "Le bateau a une voile blanche."
+   },
+   {
+    "es": "La tarta tiene diez velas.",
+    "lv": "Il y a dix bougies sur le gâteau."
+   },
+   {
+    "es": "El viento rompió la vela.",
+    "lv": "Le vent a déchiré la voile."
+   },
+   {
+    "es": "Cenamos a la luz de las velas.",
+    "lv": "Nous avons dîné à la lueur des bougies."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la lámpara",
+    "meaning": "lampe",
+    "example": "La lámpara no funciona. – La lampe ne marche pas."
+   },
+   {
+    "word": "la bombilla",
+    "meaning": "ampoule",
+    "example": "Hay que cambiar la bombilla. – Il faut changer l’ampoule."
+   },
+   {
+    "word": "el barco",
+    "meaning": "bateau",
+    "example": "El barco sale a las diez. – Le bateau part à dix heures."
+   }
+  ],
+  "tip": [
+   "Sur un gâteau ou une table, c’est une bougie ; sur un bateau, une voile.",
+   "L’expression pasar la noche en vela veut dire passer une nuit blanche. Autrefois, on veillait à la lueur d’une bougie : c’est un bon moyen de la retenir."
+  ],
+  "important": [
+   "Les deux sens sont au féminin : la vela, las velas.",
+   "Ne confonds pas vela et velo : el velo est le voile qui couvre la tête ou le visage."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "vela"
+     ],
+     "purple": [
+      "bougie",
+      "voile"
+     ]
+    },
+    {
+     "blue": [
+      "encender",
+      "apagar",
+      "barco",
+      "viento"
+     ],
+     "purple": [
+      "bougie",
+      "voile"
+     ]
+    },
+    {
+     "blue": [
+      "la vela",
+      "el barco de vela"
+     ],
+     "purple": [
+      "voile"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bougie"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "voile"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bougies"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "voile"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "velas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "bougies"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la lámpara"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lampe"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la bombilla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ampoule"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el barco"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bateau"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "bougie",
+      "voile"
+     ]
+    },
+    {
+     "blue": [
+      "pasar la noche en vela"
+     ],
+     "purple": [
+      "bougie"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la vela",
+      "las velas"
+     ]
+    },
+    {
+     "blue": [
+      "vela",
+      "velo",
+      "el velo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:830",
+  "level": "A2",
+  "es": "la cuenta",
+  "type": "POLY",
+  "translation": "Compte • Addition • Calcul",
+  "forms": [
+   "cuenta",
+   "cuentas"
+  ],
+  "explanation": [
+   "Idée principale : cuenta est un compte en banque, l’addition au restaurant et aussi un calcul mathématique.",
+   "À la banque, on dit abrir una cuenta — ouvrir un compte. Au café, on dit pedir la cuenta — demander l’addition.",
+   "Au pluriel, hacer cuentas veut dire faire des calculs."
+  ],
+  "examples": [
+   {
+    "es": "La cuenta, por favor.",
+    "lv": "L’addition, s’il vous plaît."
+   },
+   {
+    "es": "Quiero abrir una cuenta en este banco.",
+    "lv": "Je veux ouvrir un compte dans cette banque."
+   },
+   {
+    "es": "Esta cuenta está mal: dos y dos son cuatro.",
+    "lv": "Ce calcul est faux : deux et deux font quatre."
+   },
+   {
+    "es": "¿Quién paga la cuenta?",
+    "lv": "Qui paie l’addition ?"
+   },
+   {
+    "es": "He olvidado la contraseña de mi cuenta.",
+    "lv": "J’ai oublié le mot de passe de mon compte."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la factura",
+    "meaning": "facture",
+    "example": "La factura de la luz es muy alta. – La facture d’électricité est très élevée."
+   },
+   {
+    "word": "el cuento",
+    "meaning": "conte ; histoire",
+    "example": "Léeme un cuento. – Lis-moi un conte."
+   },
+   {
+    "word": "el recibo",
+    "meaning": "reçu",
+    "example": "Guarda el recibo. – Garde le reçu."
+   }
+  ],
+  "tip": [
+   "Au restaurant, cuenta est l’addition, à la banque et sur Internet un compte, en mathématiques un calcul.",
+   "L’expression darse cuenta de veut dire « se rendre compte de » : Me di cuenta tarde. — Je m’en suis rendu compte trop tard."
+  ],
+  "important": [
+   "La facture d’électricité ou de téléphone est en général la factura, pas la cuenta.",
+   "Ne confonds pas la cuenta et el cuento : une seule lettre change, et l’on passe de l’« addition » au « conte »."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "cuenta"
+     ],
+     "purple": [
+      "compte",
+      "addition",
+      "calcul"
+     ]
+    },
+    {
+     "blue": [
+      "abrir una cuenta",
+      "pedir la cuenta"
+     ],
+     "purple": [
+      "compte",
+      "addition"
+     ]
+    },
+    {
+     "blue": [
+      "hacer cuentas"
+     ],
+     "purple": [
+      "calculs"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "addition"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "compte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "calcul"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "addition"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cuenta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "compte"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la factura"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "facture"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cuento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "conte ",
+       "histoire"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el recibo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "reçu"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "cuenta"
+     ],
+     "purple": [
+      "addition",
+      "compte",
+      "calcul"
+     ]
+    },
+    {
+     "blue": [
+      "darse cuenta de",
+      "Me di cuenta tarde."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la factura",
+      "la cuenta"
+     ]
+    },
+    {
+     "blue": [
+      "la cuenta",
+      "el cuento"
+     ],
+     "purple": [
+      "addition"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1363",
+  "level": "A2",
+  "es": "la estación",
+  "type": "POLY",
+  "translation": "Gare, station • Saison",
+  "forms": [
+   "estación",
+   "estaciones"
+  ],
+  "explanation": [
+   "Idée principale : estación est une gare ou une station où s’arrête un train ou un métro, et aussi une saison de l’année.",
+   "Pour être clair, on dit la estación de tren — la gare, et la estación del año — la saison.",
+   "Au pluriel, l’accent écrit disparaît : la estación, las estaciones."
+  ],
+  "examples": [
+   {
+    "es": "El tren llega a la estación a las seis.",
+    "lv": "Le train arrive à la gare à six heures."
+   },
+   {
+    "es": "El otoño es mi estación favorita.",
+    "lv": "L’automne est ma saison préférée."
+   },
+   {
+    "es": "¿Dónde está la estación de metro?",
+    "lv": "Où est la station de métro ?"
+   },
+   {
+    "es": "El año tiene cuatro estaciones.",
+    "lv": "L’année compte quatre saisons."
+   },
+   {
+    "es": "Te espero delante de la estación.",
+    "lv": "Je t’attends devant la gare."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la parada",
+    "meaning": "arrêt",
+    "example": "La parada de autobús está allí. – L’arrêt de bus est là-bas."
+   },
+   {
+    "word": "la temporada",
+    "meaning": "saison (sportive, touristique)",
+    "example": "La temporada de fútbol empieza en agosto. – La saison de football commence en août."
+   },
+   {
+    "word": "el andén",
+    "meaning": "quai",
+    "example": "El tren sale del andén dos. – Le train part du quai numéro deux."
+   }
+  ],
+  "tip": [
+   "Si la phrase contient tren, metro ou autobús, c’est une gare ou une station ; si elle contient año, verano ou invierno, c’est une saison.",
+   "Les saisons en espagnol : la primavera, el verano, el otoño, el invierno."
+  ],
+  "important": [
+   "Un arrêt de bus dans la rue est la parada, mais la gare routière est la estación de autobuses.",
+   "La saison sportive ou touristique se dit la temporada, pas la estación."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "estación"
+     ],
+     "purple": [
+      "gare",
+      "station",
+      "saison"
+     ]
+    },
+    {
+     "blue": [
+      "la estación de tren",
+      "la estación del año"
+     ],
+     "purple": [
+      "gare",
+      "saison"
+     ]
+    },
+    {
+     "blue": [
+      "la estación",
+      "las estaciones"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gare"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "saison"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "station"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "saisons"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "estación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "gare"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la parada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "arrêt"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la temporada"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "saison"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el andén"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "quai"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tren",
+      "metro",
+      "autobús",
+      "año",
+      "verano",
+      "invierno"
+     ],
+     "purple": [
+      "gare",
+      "station",
+      "saison"
+     ]
+    },
+    {
+     "blue": [
+      "la primavera",
+      "el verano",
+      "el otoño",
+      "el invierno"
+     ],
+     "purple": [
+      "saisons"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la parada",
+      "la estación de autobuses"
+     ]
+    },
+    {
+     "blue": [
+      "la temporada",
+      "la estación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1224",
+  "level": "A2",
+  "es": "el sueño",
+  "type": "POLY",
+  "translation": "Sommeil • Rêve",
+  "forms": [
+   "sueño",
+   "sueños"
+  ],
+  "explanation": [
+   "Idée principale : sueño est le sommeil, et aussi le rêve qu’on fait la nuit ou qu’on a dans la vie.",
+   "Tengo sueño veut dire « j’ai sommeil ». He tenido un sueño veut dire « j’ai fait un rêve ».",
+   "L’article un indique en général un rêve : un sueño. Le pluriel los sueños désigne les rêves."
+  ],
+  "examples": [
+   {
+    "es": "Tengo mucho sueño.",
+    "lv": "J’ai très sommeil."
+   },
+   {
+    "es": "Esta noche he tenido un sueño raro.",
+    "lv": "Cette nuit, j’ai fait un rêve bizarre."
+   },
+   {
+    "es": "El café me quita el sueño.",
+    "lv": "Le café m’ôte le sommeil."
+   },
+   {
+    "es": "Su sueño es vivir en la playa.",
+    "lv": "Son rêve, c’est de vivre au bord de la mer."
+   },
+   {
+    "es": "Por fin se cumplieron sus sueños.",
+    "lv": "Ses rêves se sont enfin réalisés."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dormir",
+    "meaning": "dormir",
+    "example": "Los niños duermen. – Les enfants dorment."
+   },
+   {
+    "word": "soñar",
+    "meaning": "rêver",
+    "example": "Sueño con viajar mucho. – Je rêve de voyager beaucoup."
+   },
+   {
+    "word": "cansado",
+    "meaning": "fatigué",
+    "example": "Estoy cansado del viaje. – Je suis fatigué du voyage."
+   }
+  ],
+  "tip": [
+   "Avec tener sans article, c’est le sommeil : tener sueño. Avec un ou mi, c’est en général un rêve.",
+   "Sueño est aussi une forme du verbe soñar : yo sueño — je rêve."
+  ],
+  "important": [
+   "« J’ai sommeil » se dit tengo sueño, pas « soy sueño » ni « estoy sueño ».",
+   "« Rêver de quelque chose » se dit soñar con : Sueño contigo. — Je rêve de toi."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "sueño"
+     ],
+     "purple": [
+      "sommeil",
+      "rêve"
+     ]
+    },
+    {
+     "blue": [
+      "Tengo sueño",
+      "He tenido un sueño"
+     ],
+     "purple": [
+      "sommeil",
+      "rêve"
+     ]
+    },
+    {
+     "blue": [
+      "un",
+      "un sueño",
+      "los sueños"
+     ],
+     "purple": [
+      "rêve",
+      "rêves"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sommeil"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rêve"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sommeil"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueño"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rêve"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "sueños"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rêves"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dormir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dormir"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "soñar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rêver"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cansado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fatigué"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tener",
+      "tener sueño",
+      "un",
+      "mi"
+     ],
+     "purple": [
+      "sommeil",
+      "rêve"
+     ]
+    },
+    {
+     "blue": [
+      "Sueño",
+      "soñar",
+      "yo sueño"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "tengo sueño"
+     ],
+     "purple": [
+      "sommeil"
+     ]
+    },
+    {
+     "blue": [
+      "soñar con",
+      "Sueño contigo."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "a2:1456",
+  "level": "A2",
+  "es": "llevar",
+  "type": "POLY",
+  "translation": "Porter • Emmener • Porter (un vêtement) • Être depuis (un certain temps)",
+  "forms": [
+   "llevar",
+   "llevo",
+   "lleva",
+   "llevas"
+  ],
+  "explanation": [
+   "Idée principale : llevar veut dire porter quelque chose ou emmener quelqu’un ailleurs, et aussi porter un vêtement.",
+   "Avec une durée, llevar indique depuis combien de temps une situation continue : Llevo una hora aquí. — Je suis ici depuis une heure.",
+   "Les formes du présent sont régulières : llevo, llevas, lleva."
+  ],
+  "examples": [
+   {
+    "es": "El camarero lleva los platos a la mesa.",
+    "lv": "Le serveur porte les assiettes à la table."
+   },
+   {
+    "es": "¿Me llevas a la estación?",
+    "lv": "Tu m’emmènes à la gare ?"
+   },
+   {
+    "es": "Hoy llevo una camisa azul.",
+    "lv": "Aujourd’hui, je porte une chemise bleue."
+   },
+   {
+    "es": "Mi abuelo lleva gafas.",
+    "lv": "Mon grand-père porte des lunettes."
+   },
+   {
+    "es": "Llevo dos años en España.",
+    "lv": "Je suis en Espagne depuis deux ans."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "traer",
+    "meaning": "apporter ; amener (ici)",
+    "example": "¿Me traes un vaso de agua? – Tu m’apportes un verre d’eau ?"
+   },
+   {
+    "word": "ponerse",
+    "meaning": "mettre (un vêtement)",
+    "example": "Me pongo el abrigo. – Je mets mon manteau."
+   },
+   {
+    "word": "coger",
+    "meaning": "prendre",
+    "example": "Coge las llaves. – Prends les clés."
+   }
+  ],
+  "tip": [
+   "Llevar va vers « là-bas », traer va vers « ici ».",
+   "Si llevar est suivi d’un vêtement ou de lunettes, c’est en général porter ; s’il est suivi d’une durée (una hora, dos años), la situation continue depuis ce temps-là."
+  ],
+  "important": [
+   "Llevar décrit ce qu’on a déjà sur soi. Au moment où l’on s’habille, on dit ponerse : Me pongo el abrigo.",
+   "« Je suis ici depuis un an » se dit en général Llevo un año aquí, pas « Estoy un año aquí »."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "llevar"
+     ],
+     "purple": [
+      "porter",
+      "emmener"
+     ]
+    },
+    {
+     "blue": [
+      "llevar",
+      "Llevo una hora aquí."
+     ],
+     "purple": [
+      "suis",
+      "depuis"
+     ]
+    },
+    {
+     "blue": [
+      "llevo",
+      "llevas",
+      "lleva"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "lleva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "porte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llevas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "emmènes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "llevo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "porte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lleva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "porte"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Llevo"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "suis",
+       "depuis"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "traer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "apporter ",
+       "amener"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ponerse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mettre"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "coger"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "prendre"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "Llevar",
+      "traer"
+     ]
+    },
+    {
+     "blue": [
+      "llevar",
+      "una hora",
+      "dos años"
+     ],
+     "purple": [
+      "porter",
+      "depuis"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Llevar",
+      "ponerse",
+      "Me pongo el abrigo."
+     ]
+    },
+    {
+     "blue": [
+      "Llevo un año aquí"
+     ],
+     "purple": [
+      "suis",
+      "depuis"
+     ]
+    }
+   ]
+  }
+ }
+]
