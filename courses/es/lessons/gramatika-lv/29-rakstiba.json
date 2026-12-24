@@ -1,0 +1,586 @@
+{
+ "id": "pageSpelling",
+ "title": "Burtu maiņa un uzsvara zīme",
+ "subtitle": "busqué, cojo, lápices, envío",
+ "intro": "Dažās formās mainās burts, lai skaņa paliktu tāda pati. Savukārt maza uzsvara zīme var mainīt vārda nozīmi.",
+ "sections": [
+  {
+   "title": "Skaņa paliek, burts mainās",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer busqué la llave.",
+       "Vakar es meklēju atslēgu. (*buscar*)"
+      ],
+      [
+       "Cojo una manzana de la cesta.",
+       "Es ņemu ābolu no groza. (*coger*)"
+      ],
+      [
+       "Los lápices son rojos.",
+       "Zīmuļi ir sarkani. (*el lápiz*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Burti *c* un *g* pirms *e* un *i* skan citādi nekā pirms *a*, *o* un *u*. Tāpēc, mainoties galotnei, dažreiz jāmaina arī burts pirms tās. Burtu *z* pirms *e* un *i* parasti neraksta, tā vietā raksta *c*."
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "buscar",
+       "meklēt"
+      ],
+      [
+       "llegar",
+       "atnākt, ierasties"
+      ],
+      [
+       "empezar",
+       "sākt"
+      ],
+      [
+       "pagar",
+       "maksāt, samaksāt"
+      ],
+      [
+       "sacar",
+       "izņemt"
+      ],
+      [
+       "recoger",
+       "novākt, savākt"
+      ],
+      [
+       "proteger",
+       "sargāt"
+      ],
+      [
+       "seguir",
+       "sekot"
+      ],
+      [
+       "enviar",
+       "sūtīt, nosūtīt"
+      ],
+      [
+       "continuar",
+       "turpināt, turpināties"
+      ],
+      [
+       "esquiar",
+       "slēpot"
+      ],
+      [
+       "el pez",
+       "zivs"
+      ],
+      [
+       "la vez",
+       "reize"
+      ],
+      [
+       "el examen",
+       "eksāmens"
+      ],
+      [
+       "el joven",
+       "jaunietis"
+      ],
+      [
+       "el regalo",
+       "dāvana"
+      ],
+      [
+       "el camino",
+       "ceļš"
+      ],
+      [
+       "el té",
+       "tēja"
+      ],
+      [
+       "la tienda",
+       "veikals"
+      ],
+      [
+       "tarde",
+       "vēlu"
+      ],
+      [
+       "ayer",
+       "vakar"
+      ],
+      [
+       "siempre",
+       "vienmēr"
+      ],
+      [
+       "nuevo, nueva",
+       "jauns, jauna"
+      ],
+      [
+       "llorar",
+       "raudāt"
+      ],
+      [
+       "el sábado",
+       "sestdiena, sestdien"
+      ],
+      [
+       "las fotos",
+       "fotogrāfijas"
+      ],
+      [
+       "tocar",
+       "aiztikt, pieskarties"
+      ],
+      [
+       "cambiar",
+       "mainīt"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pirms *e*: *busqué*, *llegué*, *empecé*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pagātnes formā *canté* darbības vārdiem ar *-ar* personā *yo* ir galotne *-é*. Ja pirms tās ir *c*, *g* vai *z*, burts mainās:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "c → qu",
+       "*buscar → busqué*, *sacar → saqué*, *tocar → toqué*"
+      ],
+      [
+       "g → gu",
+       "*llegar → llegué*, *jugar → jugué*, *pagar → pagué*"
+      ],
+      [
+       "z → c",
+       "*empezar → empecé*, *cruzar → crucé*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pārējās personās galotne nesākas ar *e*, tāpēc burts paliek:"
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*buscar*",
+      "*llegar*",
+      "*empezar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "busqué",
+       "llegué",
+       "empecé"
+      ],
+      [
+       "tú",
+       "buscaste",
+       "llegaste",
+       "empezaste"
+      ],
+      [
+       "él / ella",
+       "buscó",
+       "llegó",
+       "empezó"
+      ],
+      [
+       "nosotros",
+       "buscamos",
+       "llegamos",
+       "empezamos"
+      ],
+      [
+       "vosotros",
+       "buscasteis",
+       "llegasteis",
+       "empezasteis"
+      ],
+      [
+       "ellos / ellas",
+       "buscaron",
+       "llegaron",
+       "empezaron"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer llegué tarde a la escuela.",
+       "Vakar es atnācu uz skolu par vēlu."
+      ],
+      [
+       "El lunes empecé un libro nuevo.",
+       "Pirmdien es sāku jaunu grāmatu."
+      ],
+      [
+       "El sábado jugué con mi hermano.",
+       "Sestdien es spēlējos ar savu brāli."
+      ],
+      [
+       "Pagué el pan y salí de la tienda.",
+       "Es samaksāju par maizi un izgāju no veikala."
+      ],
+      [
+       "Saqué las llaves de la mochila.",
+       "Es izņēmu atslēgas no somas."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tāda pati maiņa ir arī citās formās, kur galotne sākas ar *e*, piemēram, pavēlē: *¡Busque usted!* — Meklējiet! *¡No toques!* — Neaiztiec!"
+    }
+   ]
+  },
+  {
+   "title": "Pirms *o* un *a*: *cojo*, *sigo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Šeit ir otrādi: pamatformas galotne sākas ar *e* vai *i* (*-er*, *-ir*), bet formā *yo* galotne ir *-o*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "g → j",
+       "*coger → cojo*, *recoger → recojo*, *proteger → protejo*"
+      ],
+      [
+       "gu → g",
+       "*seguir → sigo*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pārējās tagadnes formās burts paliek kā pamatformā: *coges, coge*; *sigues, sigue*. Pirms *a* maiņa ir tāda pati: *¡No cojas el cuchillo!* — Neņem nazi!"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Recojo los platos de la mesa.",
+       "Es novācu šķīvjus no galda."
+      ],
+      [
+       "Sigo al perro.",
+       "Es sekoju sunim."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Daudzskaitlī: *lápices*, *jóvenes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vārdiem ar *-z* daudzskaitlī ir *-ces*. Tas attiecas arī uz īpašības vārdiem."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lápiz → los lápices*",
+       "zīmulis → zīmuļi"
+      ],
+      [
+       "*la vez → las veces*",
+       "reize → reizes"
+      ],
+      [
+       "*el pez → los peces*",
+       "zivs → zivis"
+      ],
+      [
+       "*feliz → felices*",
+       "laimīgs → laimīgi"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Uzsvars daudzskaitlī parasti paliek uz tā paša patskaņa. Tāpēc zīme var pazust vai parādīties:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la canción → las canciones*",
+       "dziesma → dziesmas",
+       "zīme pazūd"
+      ],
+      [
+       "*el joven → los jóvenes*",
+       "jaunietis → jaunieši",
+       "zīme parādās"
+      ],
+      [
+       "*el examen → los exámenes*",
+       "eksāmens → eksāmeni",
+       "zīme parādās"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En el lago hay muchos peces.",
+       "Ezerā ir daudz zivju."
+      ],
+      [
+       "Voy al médico dos veces al año.",
+       "Es eju pie ārsta divas reizes gadā."
+      ],
+      [
+       "Los jóvenes tienen dos exámenes.",
+       "Jauniešiem ir divi eksāmeni."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*envío*, *continúo* — zīme uz *í* un *ú*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dažiem darbības vārdiem ar *-iar* un *-uar* tagadnē uzsvars ir uz *i* vai *u*, un tur raksta zīmi. Formās *nosotros* un *vosotros* uzsvars ir uz galotnes, tāpēc uz *i* un *u* zīmes nav."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*enviar*",
+      "*continuar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "envío",
+       "continúo"
+      ],
+      [
+       "tú",
+       "envías",
+       "continúas"
+      ],
+      [
+       "él / ella",
+       "envía",
+       "continúa"
+      ],
+      [
+       "nosotros",
+       "enviamos",
+       "continuamos"
+      ],
+      [
+       "vosotros",
+       "enviáis",
+       "continuáis"
+      ],
+      [
+       "ellos / ellas",
+       "envían",
+       "continúan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy te envío las fotos.",
+       "Šodien es tev sūtu fotogrāfijas."
+      ],
+      [
+       "El camino continúa en el bosque.",
+       "Ceļš turpinās mežā."
+      ],
+      [
+       "Mi padre esquía muy bien.",
+       "Mans tēvs ļoti labi slēpo."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tā nav visiem šādiem vārdiem. Vārdos *estudiar*, *limpiar* un *cambiar* uz *i* zīmes nav: *estudio*, *limpio*, *cambio*."
+    }
+   ]
+  },
+  {
+   "title": "Zīme maina nozīmi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Šie vārdi skan vienādi vai gandrīz vienādi, bet nozīmē ko citu."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por qué — porque*",
+       "kāpēc — jo, tāpēc ka"
+      ],
+      [
+       "*qué — que*",
+       "kas, ko, kāds — ka, kas"
+      ],
+      [
+       "*cuándo — cuando*",
+       "kad? — kad (tad, kad)"
+      ],
+      [
+       "*sí — si*",
+       "jā — ja, vai"
+      ],
+      [
+       "*él — el*",
+       "viņš — artikuls"
+      ],
+      [
+       "*tú — tu*",
+       "tu — tavs, tava"
+      ],
+      [
+       "*mí — mi*",
+       "man, mani (pēc prievārda) — mans, mana"
+      ],
+      [
+       "*té — te*",
+       "tēja — tev, tevi"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué no comes? — Porque no tengo hambre.",
+       "Kāpēc tu neēd? — Tāpēc ka neesmu izsalcis."
+      ],
+      [
+       "Sí, voy si tú vas.",
+       "Jā, es eju, ja tu ej."
+      ],
+      [
+       "El libro es de él.",
+       "Grāmata pieder viņam."
+      ],
+      [
+       "Este té es para mí.",
+       "Šī tēja ir domāta man."
+      ],
+      [
+       "No sé cuándo viene Ana.",
+       "Es nezinu, kad nāk Ana."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pēdējā teikumā jautājuma zīmes nav, bet jautājums paliek („kad?”), tāpēc raksta *cuándo*. Tāpat: *No sé qué hacer.* — Es nezinu, ko darīt. Tā ir arī ar *dónde*, *cómo* un *quién*."
+    },
+    {
+     "t": "text",
+     "s": "Vārdam *solo* (tikai; viens pats) zīme mūsdienās nav vajadzīga. Dažos tekstos vēl redzēsi *sólo* — „tikai”."
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "Zīme rāda arī personu un laiku:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*envío — envió*",
+       "es sūtu — viņš nosūtīja"
+      ],
+      [
+       "*busque — busqué*",
+       "meklējiet! (Jūs) — es meklēju (pagātnē)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vakar es meklēju burtnīcu.",
+       "Ayer busqué el cuaderno."
+      ],
+      [
+       "Vakar es sāku strādāt.",
+       "Ayer empecé a trabajar."
+      ],
+      [
+       "Es vienmēr paņemu cepuri. (ar *coger*)",
+       "Siempre cojo el gorro."
+      ],
+      [
+       "Zivis ir ūdenī.",
+       "Los peces están en el agua."
+      ],
+      [
+       "Es sūtu vecmāmiņai dāvanu. (ar *enviar*)",
+       "Le envío un regalo a la abuela."
+      ],
+      [
+       "Skolnieki ir laimīgi. (ar *ser*)",
+       "Los alumnos son felices."
+      ],
+      [
+       "Kāpēc tu raudi?",
+       "¿Por qué lloras?"
+      ],
+      [
+       "Es nezinu, kur ir atslēga.",
+       "No sé dónde está la llave."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc lapas „Pagātne”"
+}

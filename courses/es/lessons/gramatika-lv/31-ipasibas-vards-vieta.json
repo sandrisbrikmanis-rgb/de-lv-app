@@ -1,0 +1,347 @@
+{
+ "id": "pageAdjectivePlace",
+ "title": "Īpašības vārda forma un vieta",
+ "subtitle": "un buen libro, un viejo amigo",
+ "intro": "Spāniski īpašības vārds parasti stāv aiz lietvārda. Daži vārdi pirms lietvārda kļūst īsāki, un dažiem no vietas ir atkarīga nozīme.",
+ "sections": [
+  {
+   "title": "Īss pārskats",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo un coche rojo.",
+       "Man ir sarkana mašīna."
+      ],
+      [
+       "Pablo es un buen amigo.",
+       "Pablo ir labs draugs."
+      ],
+      [
+       "Pablo es un viejo amigo.",
+       "Pablo ir sens draugs."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguno, alguna",
+       "kāds, kāda"
+      ],
+      [
+       "cualquiera",
+       "jebkurš, jebkura"
+      ],
+      [
+       "nuevo, nueva",
+       "jauns, jauna"
+      ],
+      [
+       "viejo, vieja",
+       "vecs, veca"
+      ],
+      [
+       "solo, sola",
+       "viens pats, viena pati"
+      ],
+      [
+       "comprar",
+       "pirkt"
+      ],
+      [
+       "pobre",
+       "nabadzīgs; nabaga"
+      ],
+      [
+       "el dinero",
+       "nauda"
+      ],
+      [
+       "el pintor",
+       "gleznotājs"
+      ],
+      [
+       "la camisa",
+       "krekls"
+      ],
+      [
+       "la idea",
+       "doma, ideja"
+      ],
+      [
+       "el mes",
+       "mēnesis"
+      ],
+      [
+       "enero",
+       "janvāris"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Īsā forma: *buen*, *algún*, *gran*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Šie vārdi zaudē *-o* tieši pirms vīriešu dzimtes lietvārda vienskaitlī. *ningún*, *primer* un *tercer* tu jau zini."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*bueno → un buen día*",
+       "laba diena",
+       "bet *una buena idea*"
+      ],
+      [
+       "*malo → un mal día*",
+       "slikta diena",
+       "bet *una mala idea*"
+      ],
+      [
+       "*alguno → algún libro*",
+       "kāda grāmata",
+       "bet *alguna casa*"
+      ],
+      [
+       "*ninguno → ningún libro*",
+       "neviena grāmata",
+       "bet *ninguna casa*"
+      ],
+      [
+       "*primero → el primer día*",
+       "pirmā diena",
+       "bet *la primera casa*"
+      ],
+      [
+       "*tercero → el tercer día*",
+       "trešā diena",
+       "bet *la tercera casa*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Divi vārdi ir īsāki pirms abu dzimšu lietvārdiem vienskaitlī:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*grande → un gran pintor, una gran idea*",
+       "izcils gleznotājs, lieliska ideja"
+      ],
+      [
+       "*cualquiera → cualquier día, cualquier casa*",
+       "jebkura diena, jebkura māja"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy es un mal día.",
+       "Šodien ir slikta diena."
+      ],
+      [
+       "¿Hay algún libro en la mesa?",
+       "Vai uz galda ir kāda grāmata?"
+      ],
+      [
+       "Enero es el primer mes del año.",
+       "Janvāris ir gada pirmais mēnesis."
+      ],
+      [
+       "Puedes venir cualquier día.",
+       "Tu vari atnākt jebkurā dienā."
+      ],
+      [
+       "¿Qué lápiz quieres? — Cualquiera.",
+       "Kuru zīmuli tu gribi? — Jebkuru."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pēdējā atbildē lietvārda nav, tāpēc ir pilnā forma *cualquiera*. Arī daudzskaitlī forma ir pilna: *buenos amigos*, *grandes ideas*."
+    }
+   ]
+  },
+  {
+   "title": "Parastā vieta — aiz lietvārda",
+   "b": [
+    {
+     "t": "text",
+     "s": "Aiz lietvārda parasti liek īpašības vārdus, kas nosauc krāsu, formu vai izmēru. *bueno* un *malo* bieži stāv arī priekšā."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis compra una camisa blanca.",
+       "Luiss pērk baltu kreklu."
+      ],
+      [
+       "María tiene una mochila pequeña.",
+       "Marijai ir maza soma."
+      ],
+      [
+       "Es una buena idea.",
+       "Tā ir laba doma."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vieta var mainīt nozīmi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*un viejo amigo*",
+       "sens draugs",
+       "draudzība ir ilga"
+      ],
+      [
+       "*un amigo viejo*",
+       "vecs draugs",
+       "viņam ir daudz gadu"
+      ],
+      [
+       "*un pobre hombre*",
+       "nabaga vīrs",
+       "viņa ir žēl"
+      ],
+      [
+       "*un hombre pobre*",
+       "nabadzīgs vīrs",
+       "viņam nav naudas"
+      ],
+      [
+       "*un gran hombre*",
+       "izcils cilvēks",
+       "ar saviem darbiem"
+      ],
+      [
+       "*un hombre grande*",
+       "liela auguma vīrietis",
+       "pēc izmēra"
+      ],
+      [
+       "*mi nuevo coche*",
+       "mana jaunā mašīna",
+       "cita nekā agrāk, var būt lietota"
+      ],
+      [
+       "*un coche nuevo*",
+       "jauna mašīna",
+       "parasti: pavisam jauna, nelietota"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana es una vieja amiga de mi madre.",
+       "Ana ir sena manas mātes draudzene."
+      ],
+      [
+       "El abuelo tiene un amigo muy viejo.",
+       "Vectēvam ir ļoti vecs draugs. (draugam ir daudz gadu)"
+      ],
+      [
+       "El pobre hombre está enfermo.",
+       "Nabaga vīrs ir slims."
+      ],
+      [
+       "Es un hombre pobre, no tiene dinero.",
+       "Viņš ir nabadzīgs vīrs, viņam nav naudas."
+      ],
+      [
+       "Goya es un gran pintor.",
+       "Goija ir izcils gleznotājs."
+      ],
+      [
+       "Mario es un hombre grande.",
+       "Mario ir liela auguma vīrietis."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tas nav stingrs likums: dažreiz nozīmi rāda tikai pārējais teikums. Piemēram, *una gran ciudad* var būt gan lieliska, gan liela pilsēta."
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "Latviski saka „sarkana puķe”, bet spāniski — *una flor roja*, nevis *una roja flor*."
+    },
+    {
+     "t": "text",
+     "s": "Īso formu lieto tikai pirms lietvārda: *un buen libro*, bet *El libro es bueno.* — Grāmata ir laba."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Man ir melns suns.",
+       "Tengo un perro negro."
+      ],
+      [
+       "Šodien ir laba diena. (īpašības vārds pirms lietvārda)",
+       "Hoy es un buen día."
+      ],
+      [
+       "Vai tev ir kāds zīmulis? (ar *alguno* īso formu)",
+       "¿Tienes algún lápiz?"
+      ],
+      [
+       "Tu vari paņemt jebkuru grāmatu. (ar *coger*)",
+       "Puedes coger cualquier libro."
+      ],
+      [
+       "Šodien ir trešā diena.",
+       "Hoy es el tercer día."
+      ],
+      [
+       "Luiss un Pablo ir seni draugi. (draudzība ir ilga)",
+       "Luis y Pablo son viejos amigos."
+      ],
+      [
+       "Madride ir liela pilsēta. (īpašības vārds aiz lietvārda)",
+       "Madrid es una ciudad grande."
+      ],
+      [
+       "Nabaga sieviete ir viena pati. (viņas ir žēl)",
+       "La pobre mujer está sola."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 20. nodarbības"
+}

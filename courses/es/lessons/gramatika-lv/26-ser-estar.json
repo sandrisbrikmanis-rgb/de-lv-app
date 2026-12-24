@@ -1,0 +1,445 @@
+{
+ "id": "pageSerEstar",
+ "title": "Ser un estar: cita nozīme",
+ "subtitle": "es listo, está listo",
+ "intro": "Abi vārdi nozīmē „būt”, bet dažreiz no izvēles ir atkarīga visa teikuma nozīme. Šeit iemācīsies biežākos gadījumus.",
+ "sections": [
+  {
+   "title": "Īss pārskats",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ser*",
+       "būt",
+       "kas kāds ir un kādas ir viņa īpašības"
+      ],
+      [
+       "*estar*",
+       "būt, atrasties",
+       "kā jūtas, kādā stāvoklī ir un kur atrodas"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi abuelo es alto.",
+       "Mans vectēvs ir garš. (īpašība)"
+      ],
+      [
+       "Mi abuelo está enfermo.",
+       "Mans vectēvs ir slims. (stāvoklis)"
+      ],
+      [
+       "Mi abuelo está en el jardín.",
+       "Mans vectēvs ir dārzā. (vieta)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "To tu jau zini no 10. nodarbības. Jaunais: daži īpašības vārdi ar *ser* nozīmē vienu, bet ar *estar* — ko citu. *Ana es lista* — Ana ir gudra, bet *Ana está lista* — Ana ir gatava."
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "mi, mis",
+       "mans, mana; mani, manas"
+      ],
+      [
+       "ya",
+       "jau"
+      ],
+      [
+       "todavía",
+       "vēl"
+      ],
+      [
+       "el vecino, la vecina",
+       "kaimiņš, kaimiņiene"
+      ],
+      [
+       "la película",
+       "filma"
+      ],
+      [
+       "la ensalada",
+       "salāti"
+      ],
+      [
+       "la fiesta",
+       "ballīte, svētki"
+      ],
+      [
+       "el concierto",
+       "koncerts"
+      ],
+      [
+       "la reunión",
+       "sanāksme"
+      ],
+      [
+       "la boda",
+       "kāzas"
+      ],
+      [
+       "el hotel",
+       "viesnīca"
+      ],
+      [
+       "el pájaro",
+       "putns"
+      ],
+      [
+       "casado, casada",
+       "precējies, precējusies"
+      ],
+      [
+       "muerto, muerta",
+       "miris, mirusi; beigts, beigta"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Par cilvēkiem un lietām",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ser listo*",
+       "būt gudram, attapīgam"
+      ],
+      [
+       "*estar listo*",
+       "būt gatavam"
+      ],
+      [
+       "*ser aburrido*",
+       "būt garlaicīgam",
+       "grāmata, filma, cilvēks"
+      ],
+      [
+       "*estar aburrido*",
+       "garlaikoties",
+       "kādam ir garlaicīgi"
+      ],
+      [
+       "*ser malo*",
+       "būt sliktam, ļaunam"
+      ],
+      [
+       "*estar malo*",
+       "būt slimam",
+       "par cilvēku; tā bieži saka Spānijā"
+      ],
+      [
+       "*ser orgulloso*",
+       "būt iedomīgam, pārāk lepnam"
+      ],
+      [
+       "*estar orgulloso de*",
+       "lepoties ar"
+      ],
+      [
+       "*ser seguro*",
+       "būt drošam",
+       "nav bīstams"
+      ],
+      [
+       "*estar seguro*",
+       "būt pārliecinātam",
+       "par cilvēku"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Elena es muy lista.",
+       "Elena ir ļoti gudra."
+      ],
+      [
+       "¿Estás listo? — Sí, ya estoy listo.",
+       "Vai tu esi gatavs? — Jā, es jau esmu gatavs."
+      ],
+      [
+       "Este libro es aburrido.",
+       "Šī grāmata ir garlaicīga."
+      ],
+      [
+       "Los niños están aburridos.",
+       "Bērniem ir garlaicīgi."
+      ],
+      [
+       "En esta historia el lobo es malo.",
+       "Šajā stāstā vilks ir ļauns."
+      ],
+      [
+       "Luis está malo y hoy no trabaja.",
+       "Luiss ir slims un šodien nestrādā."
+      ],
+      [
+       "Mi vecino es muy orgulloso y no saluda.",
+       "Mans kaimiņš ir ļoti iedomīgs un nesveicinās."
+      ],
+      [
+       "Estoy orgullosa de mis hijos.",
+       "Es lepojos ar saviem bērniem. (sieviete saka)"
+      ],
+      [
+       "El puente es viejo, pero es seguro.",
+       "Tilts ir vecs, bet drošs."
+      ],
+      [
+       "¿Estás segura? — Sí, estoy segura.",
+       "Vai tu esi pārliecināta? — Jā, esmu pārliecināta."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Par ēdienu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ja saki, kā ēdiens garšo tieši tagad vai kādā stāvoklī tas ir, parasti lieto *estar*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ser rico*",
+       "būt bagātam",
+       "par cilvēku"
+      ],
+      [
+       "*estar rico*",
+       "būt garšīgam"
+      ],
+      [
+       "*ser soso*",
+       "būt garlaicīgam, bez dzirksteles",
+       "par cilvēku"
+      ],
+      [
+       "*estar soso*",
+       "būt bez sāls, bez garšas"
+      ],
+      [
+       "*ser bueno*",
+       "būt labam"
+      ],
+      [
+       "*estar bueno*",
+       "būt garšīgam"
+      ],
+      [
+       "*ser verde*",
+       "būt zaļam",
+       "krāsa"
+      ],
+      [
+       "*estar verde*",
+       "būt neienākušam"
+      ],
+      [
+       "*estar malo*",
+       "būt sabojātam",
+       "par ēdienu"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi tío es rico y tiene tres casas.",
+       "Mans tēvocis ir bagāts, un viņam ir trīs mājas."
+      ],
+      [
+       "¡La ensalada está muy rica!",
+       "Salāti ir ļoti garšīgi!"
+      ],
+      [
+       "La sopa está sosa.",
+       "Zupa ir bez sāls."
+      ],
+      [
+       "Mi primo es muy soso.",
+       "Mans brālēns ir ļoti garlaicīgs."
+      ],
+      [
+       "No bebo esta leche: está mala.",
+       "Es šo pienu nedzeru: tas ir sabojājies."
+      ],
+      [
+       "Las ciruelas todavía están verdes.",
+       "Plūmes vēl nav ienākušās."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Par ēdienu vispār var dzirdēt arī *ser rico*: *El pan de aquí es muy rico.* — Šejienes maize ir ļoti garšīga. Par to, ko ēd tieši tagad, saki *está rico*."
+    }
+   ]
+  },
+  {
+   "title": "Kur notiek? — *ser*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kur atrodas lieta vai cilvēks, saka ar *estar*. Bet kur un kad notiek pasākums, saka ar *ser*. Pārbaudi: ja latviski „ir” vietā vari teikt „notiek”, spāniski vajag *ser*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿Dónde está …?*",
+       "Kur ir, kur atrodas …?",
+       "lieta, ēka, cilvēks"
+      ],
+      [
+       "*¿Dónde es …?*",
+       "Kur notiek …?",
+       "ballīte, koncerts, sanāksme"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La fiesta es en mi casa.",
+       "Ballīte ir pie manis mājās."
+      ],
+      [
+       "Mi casa está junto al río.",
+       "Mana māja ir pie upes."
+      ],
+      [
+       "¿Dónde es la reunión? — Es en la escuela.",
+       "Kur notiek sanāksme? — Skolā."
+      ],
+      [
+       "El concierto es el lunes.",
+       "Koncerts ir pirmdien."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hay* vai *está*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*hay* lieto, ja pasaki, ka kaut kas tur vispār ir. Aiz tā parasti ir *un, una*, skaitlis, *muchos* vai lietvārds bez artikula. *está, están* lieto, ja jau zināms, par ko runā: ar *el, la, mi, este* vai cilvēka vārdu."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En la mesa hay un libro.",
+       "Uz galda ir grāmata."
+      ],
+      [
+       "El libro está en la mesa.",
+       "Grāmata ir uz galda."
+      ],
+      [
+       "¿Hay un hotel en esta calle?",
+       "Vai šajā ielā ir viesnīca?"
+      ],
+      [
+       "¿Dónde está el hotel?",
+       "Kur ir viesnīca?"
+      ],
+      [
+       "En el tejado hay dos gatos.",
+       "Uz jumta ir divi kaķi."
+      ],
+      [
+       "Los gatos están en el tejado.",
+       "Kaķi ir uz jumta."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Latviski bieži palīdz vārdu secība: „uz galda ir grāmata” — *hay*, „grāmata ir uz galda” — *está*."
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Miris” un „beigts” ir ar *estar*, lai gan tas vairs nemainās: *El pájaro está muerto.* — Putns ir beigts. Arī „precējies” parasti ir ar *estar*: *¿Estás casado?* — Vai tu esi precējies?"
+    },
+    {
+     "t": "text",
+     "s": "„Tas ir labi” ir *Está bien*, nevis *es bien*. Par veselību saki *Estoy bien* — man iet labi. *Está bueno* par cilvēku sarunvalodā parasti nozīmē, ka viņš ir pievilcīgs."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vai jūs esat gatavi? (draugiem)",
+       "¿Estáis listos?"
+      ],
+      [
+       "Man ir garlaicīgi. (sieviete saka, ar *estar*)",
+       "Estoy aburrida."
+      ],
+      [
+       "Filma ir garlaicīga.",
+       "La película es aburrida."
+      ],
+      [
+       "Zupa ir ļoti garšīga. (ar *rico*)",
+       "La sopa está muy rica."
+      ],
+      [
+       "Kur notiek kāzas?",
+       "¿Dónde es la boda?"
+      ],
+      [
+       "Pagalmā ir koks. (kāds)",
+       "En el patio hay un árbol."
+      ],
+      [
+       "Suns ir pagalmā. (zināms suns)",
+       "El perro está en el patio."
+      ],
+      [
+       "Mana meita ir slima. (ar *malo*)",
+       "Mi hija está mala."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 21. nodarbības"
+}

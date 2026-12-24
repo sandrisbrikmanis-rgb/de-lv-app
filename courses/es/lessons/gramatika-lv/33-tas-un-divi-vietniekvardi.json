@@ -1,0 +1,364 @@
+{
+ "id": "pageItThat",
+ "title": "Tas, to un „man to”",
+ "subtitle": "lo, eso, me lo, se lo",
+ "intro": "Kā pateikt „tas” vai „to” par visu domu, un kā vienā teikumā pateikt gan kam, gan ko: „es tev to dodu”. Atsevišķos vārdiņus *me, te, lo, le* jau zini no lapas „Vietniekvārdi”.",
+ "sections": [
+  {
+   "title": "Īss pārskats",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No lo entiendo.",
+       "Es to nesaprotu."
+      ],
+      [
+       "Eso no es verdad.",
+       "Tā nav taisnība."
+      ],
+      [
+       "¿El libro? Te lo doy.",
+       "Grāmatu? Es tev to dodu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "entender (entiendo)",
+       "saprast"
+      ],
+      [
+       "saber (sé)",
+       "zināt"
+      ],
+      [
+       "la verdad",
+       "patiesība, taisnība"
+      ],
+      [
+       "fácil",
+       "viegls"
+      ],
+      [
+       "la montaña",
+       "kalns"
+      ],
+      [
+       "la foto",
+       "fotogrāfija"
+      ],
+      [
+       "enseñar",
+       "parādīt; mācīt"
+      ],
+      [
+       "explicar",
+       "paskaidrot"
+      ],
+      [
+       "los abuelos",
+       "vecvecāki"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*lo* — „to” par visu domu",
+   "b": [
+    {
+     "t": "text",
+     "s": "*lo* var nozīmēt ne tikai „viņu” vai „to” par vienu lietu, bet arī visu, kas tikko pateikts. Tad *lo* nemainās."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana está enferma. — Ya lo sé.",
+       "Ana ir slima. — Es to jau zinu."
+      ],
+      [
+       "¿Quién lo dice?",
+       "Kas to saka?"
+      ],
+      [
+       "No lo sé.",
+       "Es to nezinu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ja „tas” ir teikuma priekšmets un neko īpaši neuzsver, to izlaiž: *Es fácil.* — Tas ir viegli."
+    }
+   ]
+  },
+  {
+   "title": "*esto*, *eso*, *aquello*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*esto*",
+       "šis, tas",
+       "pie manis; tas, ko tagad saku vai rādu"
+      ],
+      [
+       "*eso*",
+       "tas",
+       "pie tevis; tas, ko tikko teici"
+      ],
+      [
+       "*aquello*",
+       "tas (tur)",
+       "tālu no mums vai sen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Šos vārdus lieto, ja lietai nesaka vārdu vai runa ir par visu domu. Tie nemainās, un aiz tiem nav lietvārda: *ese libro* — tā grāmata, bet *eso* — tas."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué es eso?",
+       "Kas tas ir?"
+      ],
+      [
+       "Esto me gusta mucho.",
+       "Tas man ļoti patīk. (tas, kas ir pie manis)"
+      ],
+      [
+       "¿Ves aquello en la montaña?",
+       "Vai tu redzi to tur, kalnā?"
+      ],
+      [
+       "No quiero hablar de eso.",
+       "Es negribu par to runāt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Aiz prievārda par domu saka *eso* vai *esto*, nevis *lo*: *con eso* — ar to. Ja „to” liek teikuma sākumā, *lo* parasti atkārto: *Eso ya lo sé.* — To es jau zinu."
+    }
+   ]
+  },
+  {
+   "title": "Kam un ko: *me lo*, *te la*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vispirms saka, kam (*me, te, nos, os*), tad — ko (*lo, la, los, las*). Abi stāv pirms darbības vārda. *lo, la, los, las* saskaņojas ar lietu."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿La llave? Ana me la da.",
+       "Atslēgu? Ana man to dod."
+      ],
+      [
+       "¿Las fotos? Os las enseño mañana.",
+       "Fotogrāfijas? Es jums tās rīt parādīšu."
+      ],
+      [
+       "¿Los platos? La abuela nos los da.",
+       "Šķīvjus? Vecmāmiņa mums tos dod."
+      ],
+      [
+       "No te lo digo.",
+       "Es tev to nesaku."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tāpat ir ar *me pongo*, *me lavo*: *¿El gorro? Me lo pongo.* — Cepuri? Es to uzlieku."
+    }
+   ]
+  },
+  {
+   "title": "*le* pārvēršas par *se*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pirms *lo, la, los, las* vārdus *le* un *les* nelieto. To vietā saka *se*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*le* + *lo* → *se lo*",
+       "viņam, viņai vai Jums — to"
+      ],
+      [
+       "*le* + *la* → *se la*",
+       "viņam, viņai vai Jums — to"
+      ],
+      [
+       "*les* + *lo* → *se lo*",
+       "viņiem, viņām vai Jums — to"
+      ],
+      [
+       "*les* + *las* → *se las*",
+       "viņiem, viņām vai Jums — tās"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Le doy el libro.",
+       "Es viņam dodu grāmatu."
+      ],
+      [
+       "Se lo doy.",
+       "Es viņam to dodu."
+      ],
+      [
+       "¿Las flores? Se las doy a los abuelos.",
+       "Puķes? Es tās dodu vecvecākiem."
+      ],
+      [
+       "Señora García, se lo explico mañana.",
+       "Garsijas kundze, es Jums to rīt paskaidrošu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Se lo doy* var nozīmēt „viņam”, „viņai”, „viņiem” vai „Jums”. Ja nav skaidrs, kuram, pieliek *a él*, *a ella*, *a Pablo*: *Se lo doy a ella.* — Es to dodu viņai."
+    }
+   ]
+  },
+  {
+   "title": "*dármelo*, *dámelo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Aiz pamatformas un pavēles abus vārdiņus raksta kopā ar darbības vārdu. Kārtība paliek tā pati: kam, tad ko. Raksta uzsvara zīmi, jo uzsvars paliek vecajā vietā. Ja ir divi darbības vārdi (*puedes dar*, *quiero decir*), abus vārdiņus var likt arī pirms pirmā: *¿Puedes dármelo?* = *¿Me lo puedes dar?*"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dar → *dármelo*",
+       "iedot man to"
+      ],
+      [
+       "decir → *decírselo*",
+       "pateikt viņam to"
+      ],
+      [
+       "¡da! → *¡dámelo!*",
+       "iedod man to!"
+      ],
+      [
+       "¡di! → *¡dímelo!*",
+       "pasaki man to!"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Puedes dármelo?",
+       "Vai tu vari man to iedot?"
+      ],
+      [
+       "¿Me lo puedes dar?",
+       "Vai tu vari man to iedot?"
+      ],
+      [
+       "Quiero decírselo a Ana.",
+       "Es gribu to pateikt Anai."
+      ],
+      [
+       "¿La carta? ¡Dámela, por favor!",
+       "Vēstuli? Lūdzu, iedod man to!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Aizliegumā vārdiņi stāv atsevišķi, pirms darbības vārda: *No me lo digas.* — Nesaki man to! Par to ir lapa „Nedari!”."
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "Latviski var teikt gan „es tev to dodu”, gan „es to tev dodu”. Spāniski kārtība ir viena: *te lo doy*, nevis *lo te doy*."
+    },
+    {
+     "t": "text",
+     "s": "Latviski bieži pietiek ar „nezinu” vai „nesaprotu”. Spāniski par konkrētu domu parasti pieliek *lo*: *No lo sé.* — Nezinu."
+    },
+    {
+     "t": "text",
+     "s": "*Se lo doy* nenozīmē „sev”: šis *se* ir tikai *le* vai *les* cita forma."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kas to zina? (par visu domu)",
+       "¿Quién lo sabe?"
+      ],
+      [
+       "Tas man nepatīk. (ko tu tikko teici; sāc ar *eso*)",
+       "Eso no me gusta."
+      ],
+      [
+       "Ko tu dari ar to? (lieta ir pie tevis)",
+       "¿Qué haces con eso?"
+      ],
+      [
+       "Zīmuļus? Skolotājs mums tos dod.",
+       "¿Los lápices? El profesor nos los da."
+      ],
+      [
+       "Maizi? Es to dodu vectēvam.",
+       "¿El pan? Se lo doy al abuelo."
+      ],
+      [
+       "Burtnīcu? Iedod man to!",
+       "¿El cuaderno? ¡Dámelo!"
+      ],
+      [
+       "Es gribu tev to pateikt. (vārdiņi beigās)",
+       "Quiero decírtelo."
+      ],
+      [
+       "Luiss mums to nesaka.",
+       "Luis no nos lo dice."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 21. nodarbības"
+}

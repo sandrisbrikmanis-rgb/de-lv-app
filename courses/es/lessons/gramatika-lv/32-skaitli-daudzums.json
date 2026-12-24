@@ -1,0 +1,534 @@
+{
+ "id": "pageNumbers",
+ "title": "Skaitļi un daudzums",
+ "subtitle": "treinta y uno, doscientas, la mitad",
+ "intro": "Skaitļus no 1 līdz 10 tu jau zini. Šeit ir lielāki skaitļi, rēķināšana, daļas un tas, kā pateikt „litrs piena” un „vairāk nekā simts”.",
+ "sections": [
+  {
+   "title": "Īss pārskats",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo treinta y dos libros.",
+       "Man ir trīsdesmit divas grāmatas."
+      ],
+      [
+       "Dos más dos son cuatro.",
+       "Divi plus divi ir četri."
+      ],
+      [
+       "Compro un litro de leche.",
+       "Es pērku litru piena."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "costar (cuesta, cuestan)",
+       "maksāt"
+      ],
+      [
+       "el euro",
+       "eiro"
+      ],
+      [
+       "la página",
+       "lappuse"
+      ],
+      [
+       "la persona",
+       "cilvēks"
+      ],
+      [
+       "el pueblo",
+       "ciems"
+      ],
+      [
+       "el litro",
+       "litrs"
+      ],
+      [
+       "el kilo",
+       "kilograms"
+      ],
+      [
+       "la harina",
+       "milti"
+      ],
+      [
+       "la patata",
+       "kartupelis"
+      ],
+      [
+       "entender (entiendo)",
+       "saprast"
+      ],
+      [
+       "dormir (duermo)",
+       "gulēt"
+      ],
+      [
+       "comprar",
+       "pirkt"
+      ],
+      [
+       "necesitar",
+       "vajadzēt"
+      ],
+      [
+       "beber",
+       "dzert"
+      ],
+      [
+       "estudiar",
+       "mācīties"
+      ],
+      [
+       "caro, cara",
+       "dārgs, dārga"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "No 11 līdz 100",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "once",
+       "11"
+      ],
+      [
+       "doce",
+       "12"
+      ],
+      [
+       "trece",
+       "13"
+      ],
+      [
+       "catorce",
+       "14"
+      ],
+      [
+       "quince",
+       "15"
+      ],
+      [
+       "dieciséis",
+       "16"
+      ],
+      [
+       "diecisiete",
+       "17"
+      ],
+      [
+       "dieciocho",
+       "18"
+      ],
+      [
+       "diecinueve",
+       "19"
+      ],
+      [
+       "veinte",
+       "20"
+      ],
+      [
+       "veintiuno",
+       "21"
+      ],
+      [
+       "veintidós",
+       "22"
+      ],
+      [
+       "treinta",
+       "30"
+      ],
+      [
+       "treinta y uno",
+       "31"
+      ],
+      [
+       "treinta y dos",
+       "32"
+      ],
+      [
+       "cuarenta",
+       "40"
+      ],
+      [
+       "cincuenta",
+       "50"
+      ],
+      [
+       "sesenta",
+       "60"
+      ],
+      [
+       "setenta",
+       "70"
+      ],
+      [
+       "ochenta",
+       "80"
+      ],
+      [
+       "noventa",
+       "90"
+      ],
+      [
+       "cien",
+       "100"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Līdz 29 skaitli raksta vienā vārdā: *veinticuatro* (24). No 31 līdz 99 starp desmitiem un vieniem liek *y*: *cuarenta y cinco* (45). Zīme ir vārdos *dieciséis, veintidós, veintitrés, veintiséis* un arī formā *veintiún*."
+    },
+    {
+     "t": "text",
+     "s": "Ja skaitlis beidzas ar „viens”, pirms vīriešu dzimtes lietvārda saka *veintiún*, *treinta y un*, bet pirms sieviešu dzimtes — *veintiuna*, *treinta y una*. Lietvārds ir daudzskaitlī."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi padre tiene cuarenta y un años.",
+       "Manam tēvam ir četrdesmit viens gads."
+      ],
+      [
+       "En la escuela hay veintiuna mesas.",
+       "Skolā ir divdesmit viens galds."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cien*, *ciento*, *doscientos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tieši simts ir *cien*; to saka arī pirms *mil*: *cien mil*. No 101 līdz 199 saka *ciento*, un aiz tā *y* neliek: *ciento uno* (101), *ciento veinte* (120)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doscientos, doscientas",
+       "200"
+      ],
+      [
+       "trescientos, trescientas",
+       "300"
+      ],
+      [
+       "cuatrocientos, cuatrocientas",
+       "400"
+      ],
+      [
+       "quinientos, quinientas",
+       "500",
+       "īpaša forma"
+      ],
+      [
+       "seiscientos, seiscientas",
+       "600"
+      ],
+      [
+       "setecientos, setecientas",
+       "700",
+       "*sete-*, nevis *siete-*"
+      ],
+      [
+       "ochocientos, ochocientas",
+       "800"
+      ],
+      [
+       "novecientos, novecientas",
+       "900",
+       "*nove-*, nevis *nueve-*"
+      ],
+      [
+       "mil",
+       "1000"
+      ],
+      [
+       "dos mil",
+       "2000"
+      ],
+      [
+       "un millón",
+       "1 000 000"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Simti no 200 līdz 900 saskaņojas ar lietvārdu: *doscientos libros*, *doscientas casas*. *cien* un *mil* dzimtē nemainās. Tūkstotis ir vienkārši *mil*, bez *un*. Ja lietvārds ir tūlīt aiz *millón*, pirms tā liek *de*: *un millón de euros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El coche cuesta cien mil euros.",
+       "Mašīna maksā simt tūkstošu eiro."
+      ],
+      [
+       "El libro tiene ciento veinte páginas.",
+       "Grāmatā ir simt divdesmit lappušu."
+      ],
+      [
+       "En el pueblo hay doscientas casas.",
+       "Ciemā ir divsimt māju."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Gadu nolasa kā parastu skaitli: 2026 ir *dos mil veintiséis*, 1985 — *mil novecientos ochenta y cinco*."
+    }
+   ]
+  },
+  {
+   "title": "Rēķināšana",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*más*",
+       "plus"
+      ],
+      [
+       "*menos*",
+       "mīnus"
+      ],
+      [
+       "*por*",
+       "reiz"
+      ],
+      [
+       "*entre*",
+       "dalīts ar"
+      ],
+      [
+       "*son*",
+       "ir (rezultāts)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Diez menos tres son siete.",
+       "Desmit mīnus trīs ir septiņi."
+      ],
+      [
+       "Tres por cinco son quince.",
+       "Trīs reiz pieci ir piecpadsmit."
+      ],
+      [
+       "Veinte entre cuatro son cinco.",
+       "Divdesmit dalīts ar četri ir pieci."
+      ],
+      [
+       "¿Cuánto es siete más ocho?",
+       "Cik ir septiņi plus astoņi?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ja rezultāts ir viens, saka *es*: *Tres menos dos es uno.*"
+    }
+   ]
+  },
+  {
+   "title": "Puse, ceturtdaļa, litrs piena",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la mitad de*",
+       "puse (no kā)"
+      ],
+      [
+       "*un tercio de*",
+       "trešdaļa (no kā)"
+      ],
+      [
+       "*un cuarto de*",
+       "ceturtdaļa",
+       "bieži ar mērvienību: *un cuarto de kilo*"
+      ],
+      [
+       "*una cuarta parte de*",
+       "ceturtdaļa",
+       "bieži par grupu vai lielāku daudzumu"
+      ],
+      [
+       "*medio, media*",
+       "pus-",
+       "bez *un*: *medio litro*, *media hora*"
+      ],
+      [
+       "*… y medio, … y media*",
+       "ar pusi",
+       "*un kilo y medio* — pusotra kilograma, *dos horas y media* — divarpus stundas"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pēc litra, kilograma vai glāzes liek *de*, un aiz tā artikula parasti nav: *un litro de leche*, *un vaso de agua*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La mitad de los alumnos tienen hermanos.",
+       "Pusei skolēnu ir brāļi vai māsas."
+      ],
+      [
+       "Una cuarta parte de los alumnos son niñas.",
+       "Ceturtdaļa skolēnu ir meitenes."
+      ],
+      [
+       "Necesito medio kilo de harina.",
+       "Man vajag puskilogramu miltu."
+      ],
+      [
+       "El abuelo bebe un vaso de agua.",
+       "Vectēvs dzer glāzi ūdens."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Aiz *la mitad de los alumnos* un *una cuarta parte de los alumnos* darbības vārds bieži ir daudzskaitlī, bet pareizs ir arī vienskaitlis: *La mitad de los alumnos tiene hermanos.*"
+    }
+   ]
+  },
+  {
+   "title": "Vairāk nekā simts; jo… jo…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pirms skaitļa „vairāk nekā” ir *más de* un „mazāk nekā” — *menos de*. Salīdzinot cilvēkus vai lietas, paliek *que* (12. nodarbība): *más alto que yo*. „Apmēram” ir *unos* vai *unas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuesta más de cien euros.",
+       "Tas maksā vairāk nekā simts eiro."
+      ],
+      [
+       "Aquí trabajan menos de diez personas.",
+       "Šeit strādā mazāk nekā desmit cilvēku."
+      ],
+      [
+       "La profesora tiene unos treinta años.",
+       "Skolotājai ir apmēram trīsdesmit gadu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Jo…, jo…” ir *cuanto más…, más…* vai *cuanto más…, menos…*. Pirms lietvārda *cuanto* saskaņojas: *cuantos más libros*, *cuantas más casas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuanto más estudio, más entiendo.",
+       "Jo vairāk es mācos, jo vairāk saprotu."
+      ],
+      [
+       "Cuanto más trabaja Luis, menos duerme.",
+       "Jo vairāk Luiss strādā, jo mazāk viņš guļ."
+      ],
+      [
+       "Cuanto más grande es la casa, más cara es.",
+       "Jo lielāka ir māja, jo dārgāka tā ir."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "Latviski saka „divdesmit viens gads” vienskaitlī, bet spāniski — daudzskaitlī: *veintiún años*."
+    },
+    {
+     "t": "text",
+     "s": "*cuarto* nozīmē gan „ceturtais”, gan „ceturtdaļa”: *el cuarto día* — ceturtā diena, *un cuarto de kilo* — ceturtdaļa kilograma."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Manai mātei ir piecdesmit gadu.",
+       "Mi madre tiene cincuenta años."
+      ],
+      [
+       "Grāmata maksā piecpadsmit eiro.",
+       "El libro cuesta quince euros."
+      ],
+      [
+       "Skolā ir piecsimt logu.",
+       "En la escuela hay quinientas ventanas."
+      ],
+      [
+       "Desmit mīnus četri ir seši.",
+       "Diez menos cuatro son seis."
+      ],
+      [
+       "Es pērku kilogramu kartupeļu.",
+       "Compro un kilo de patatas."
+      ],
+      [
+       "Es ēdu pusi šī ābola. (ar *la mitad*)",
+       "Como la mitad de esta manzana."
+      ],
+      [
+       "Man ir vairāk nekā divdesmit burtnīcu.",
+       "Tengo más de veinte cuadernos."
+      ],
+      [
+       "Jo vairāk es lasu, jo vairāk saprotu.",
+       "Cuanto más leo, más entiendo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 20. nodarbības"
+}

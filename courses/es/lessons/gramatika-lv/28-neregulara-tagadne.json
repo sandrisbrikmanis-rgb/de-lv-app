@@ -1,0 +1,588 @@
+{
+ "id": "pageIrregularPresent",
+ "title": "Es zinu, dzirdu, redzu: neregulārā tagadne",
+ "subtitle": "sé, oigo, veo, traigo, conduzco",
+ "intro": "Dažiem bieži lietotiem darbības vārdiem tagadnē ir neparastas formas. Visbiežāk neparasta ir tikai forma *yo* — „es”.",
+ "sections": [
+  {
+   "title": "Īss pārskats",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé.",
+       "Es nezinu."
+      ],
+      [
+       "No oigo nada.",
+       "Es neko nedzirdu."
+      ],
+      [
+       "Veo el río.",
+       "Es redzu upi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vairākas šādas *yo* formas tu jau zini:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hago, pongo, salgo*",
+       "es daru, nolieku, izeju",
+       "pārējās formas ir parastas"
+      ],
+      [
+       "*tengo, vengo, digo*",
+       "man ir, es nāku, es saku",
+       "mainās arī citas: *tienes, vienes, dices*"
+      ],
+      [
+       "*doy, voy, estoy, soy*",
+       "es dodu, eju, esmu (*estar*), esmu (*ser*)",
+       "beigās ir *-oy*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Šajā lapā iemācīsies vēl trīs grupas: tikai *yo* forma (*sé, veo, traigo*), *-zco* (*conduzco*) un *-y-* (*huyo, oyes*). Beigās būs arī divi atsevišķi vārdi: *oler* un *reír*."
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "saber",
+       "zināt; prast"
+      ],
+      [
+       "ver",
+       "redzēt; skatīties"
+      ],
+      [
+       "traer",
+       "atnest, atvest (šurp)"
+      ],
+      [
+       "caer, caerse",
+       "krist, nokrist"
+      ],
+      [
+       "conocer",
+       "pazīt"
+      ],
+      [
+       "conducir",
+       "vadīt (auto)"
+      ],
+      [
+       "traducir",
+       "tulkot"
+      ],
+      [
+       "ofrecer",
+       "piedāvāt"
+      ],
+      [
+       "agradecer",
+       "būt pateicīgam, pateikties (par ko)"
+      ],
+      [
+       "huir",
+       "bēgt"
+      ],
+      [
+       "construir",
+       "būvēt, celt"
+      ],
+      [
+       "oír",
+       "dzirdēt"
+      ],
+      [
+       "oler",
+       "smaržot, ost"
+      ],
+      [
+       "reír, reírse",
+       "smieties"
+      ],
+      [
+       "la cena",
+       "vakariņas"
+      ],
+      [
+       "la televisión",
+       "televizors, televīzija"
+      ],
+      [
+       "la cama",
+       "gulta"
+      ],
+      [
+       "a veces",
+       "reizēm"
+      ],
+      [
+       "nada",
+       "nekas, neko"
+      ],
+      [
+       "tu",
+       "tavs, tava"
+      ],
+      [
+       "mi",
+       "mans, mana"
+      ],
+      [
+       "el ruido",
+       "troksnis"
+      ],
+      [
+       "el ratón",
+       "pele"
+      ],
+      [
+       "el vecino",
+       "kaimiņš"
+      ],
+      [
+       "nadar",
+       "peldēt"
+      ],
+      [
+       "la ayuda",
+       "palīdzība"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Neparasta tikai *yo* forma",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*saber*",
+      "*ver*",
+      "*traer*",
+      "*caer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sé",
+       "veo",
+       "traigo",
+       "caigo"
+      ],
+      [
+       "tú",
+       "sabes",
+       "ves",
+       "traes",
+       "caes"
+      ],
+      [
+       "él / ella",
+       "sabe",
+       "ve",
+       "trae",
+       "cae"
+      ],
+      [
+       "nosotros",
+       "sabemos",
+       "vemos",
+       "traemos",
+       "caemos"
+      ],
+      [
+       "vosotros",
+       "sabéis",
+       "veis",
+       "traéis",
+       "caéis"
+      ],
+      [
+       "ellos / ellas",
+       "saben",
+       "ven",
+       "traen",
+       "caen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar.",
+       "Es protu peldēt."
+      ],
+      [
+       "No sé quién canta.",
+       "Es nezinu, kas dzied."
+      ],
+      [
+       "No veo mucho la televisión.",
+       "Es daudz neskatos televizoru."
+      ],
+      [
+       "Traigo pan para la cena.",
+       "Es nesu maizi vakariņām."
+      ],
+      [
+       "A veces me caigo de la cama.",
+       "Reizēm es izkrītu no gultas."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*traer* — nest vai vest šurp, *llevar* — nest vai vest prom, turp: *Te traigo un vaso de agua.* — Es tev nesu glāzi ūdens."
+    }
+   ]
+  },
+  {
+   "title": "*-zco*: *conozco, conduzco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ja pirms *-cer* vai *-cir* ir patskanis, forma *yo* parasti beidzas ar *-zco*. Pārējās formas ir parastas. Izņēmumus *hacer* → *hago* un *decir* → *digo* tu jau zini."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*conocer*",
+      "*conducir*",
+      "*ofrecer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "conozco",
+       "conduzco",
+       "ofrezco"
+      ],
+      [
+       "tú",
+       "conoces",
+       "conduces",
+       "ofreces"
+      ],
+      [
+       "él / ella",
+       "conoce",
+       "conduce",
+       "ofrece"
+      ],
+      [
+       "nosotros",
+       "conocemos",
+       "conducimos",
+       "ofrecemos"
+      ],
+      [
+       "vosotros",
+       "conocéis",
+       "conducís",
+       "ofrecéis"
+      ],
+      [
+       "ellos / ellas",
+       "conocen",
+       "conducen",
+       "ofrecen"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "traducir → *traduzco*",
+       "es tulkoju"
+      ],
+      [
+       "agradecer → *agradezco*",
+       "es pateicos"
+      ],
+      [
+       "obedecer → *obedezco*",
+       "es paklausu (16. nodarbība)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Conduces tú o conduzco yo?",
+       "Vadīsi tu vai vadīšu es? (spāniski — tagadne)"
+      ],
+      [
+       "Traduzco una carta.",
+       "Es tulkoju vēstuli."
+      ],
+      [
+       "Te agradezco la ayuda.",
+       "Es tev pateicos par palīdzību."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*conducir* saka Spānijā. Meksikā „vadīt auto” parasti ir *manejar*."
+    }
+   ]
+  },
+  {
+   "title": "*sé* vai *conozco*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*saber*",
+       "zināt faktu; prast kaut ko darīt"
+      ],
+      [
+       "*conocer*",
+       "pazīt cilvēku, vietu vai lietu"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé dónde vive Ana.",
+       "Es zinu, kur dzīvo Ana."
+      ],
+      [
+       "Conozco a Ana.",
+       "Es pazīstu Anu."
+      ],
+      [
+       "¿Conoces esta ciudad?",
+       "Vai tu pazīsti šo pilsētu?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ja pēc *conocer* nosauc cilvēku, pirms tā liek *a*: *Conozco a tu padre.* — Es pazīstu tavu tēvu."
+    }
+   ]
+  },
+  {
+   "title": "Ar *y*: *huyo, oyes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vārdiem ar *-uir* un vārdam *oír* galotņu *-o, -es, -e, -en* priekšā parādās *y*. Formās *nosotros* un *vosotros* tā nav. Izņēmums ir *yo oigo*. Uz *seguir* tas neattiecas: *sigo, sigues* (16. nodarbība)."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*huir*",
+      "*construir*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huyo",
+       "construyo",
+       "oigo"
+      ],
+      [
+       "tú",
+       "huyes",
+       "construyes",
+       "oyes"
+      ],
+      [
+       "él / ella",
+       "huye",
+       "construye",
+       "oye"
+      ],
+      [
+       "nosotros",
+       "huimos",
+       "construimos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "huis",
+       "construís",
+       "oís"
+      ],
+      [
+       "ellos / ellas",
+       "huyen",
+       "construyen",
+       "oyen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El ratón huye del gato.",
+       "Pele bēg no kaķa."
+      ],
+      [
+       "Mi vecino construye una casa.",
+       "Mans kaimiņš būvē māju."
+      ],
+      [
+       "¿Me oyes? — No, no te oigo.",
+       "Vai tu mani dzirdi? — Nē, es tevi nedzirdu."
+      ],
+      [
+       "Los niños oyen un ruido.",
+       "Bērni dzird troksni."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vēl divi: *huele* un *río*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*oler* mainās kā *poder* (o → ue), bet vārda sākumā pirms *ue* raksta *h*. *reír* mainās kā *decir* (e → i), un visās formās ir uzsvara zīme uz *í*. Sarunā bieži saka *reírse*: *me río*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*oler*",
+      "*reír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huelo",
+       "río"
+      ],
+      [
+       "tú",
+       "hueles",
+       "ríes"
+      ],
+      [
+       "él / ella",
+       "huele",
+       "ríe"
+      ],
+      [
+       "nosotros",
+       "olemos",
+       "reímos"
+      ],
+      [
+       "vosotros",
+       "oléis",
+       "reís"
+      ],
+      [
+       "ellos / ellas",
+       "huelen",
+       "ríen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué bien huele la sopa!",
+       "Cik labi smaržo zupa!"
+      ],
+      [
+       "Los niños se ríen mucho.",
+       "Bērni daudz smejas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "Neparasto *yo* formu nepārnes uz citām personām: *conduzco*, bet *conduces*; *traigo*, bet *traes*."
+    },
+    {
+     "t": "text",
+     "s": "*sé* ar zīmi ir „es zinu”, bet *se* bez zīmes ir „sevi, sev”. *río* ir gan „es smejos”, gan „upe”."
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Es nezinu, kur ir Pablo.",
+       "No sé dónde está Pablo."
+      ],
+      [
+       "Es redzu divus kaķus.",
+       "Veo dos gatos."
+      ],
+      [
+       "Es tevi labi dzirdu.",
+       "Te oigo bien."
+      ],
+      [
+       "Es nesu ūdeni. (šurp, tagadnē)",
+       "Traigo agua."
+      ],
+      [
+       "Es nepazīstu tavu māsu.",
+       "No conozco a tu hermana."
+      ],
+      [
+       "Šodien es nevadu auto. (ar *conducir*, bez vārda „auto”)",
+       "Hoy no conduzco."
+      ],
+      [
+       "Kaķi bēg no suņa.",
+       "Los gatos huyen del perro."
+      ],
+      [
+       "Mēs būvējam māju.",
+       "Construimos una casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 21. nodarbības"
+}

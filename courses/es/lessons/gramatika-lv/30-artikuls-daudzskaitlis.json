@@ -1,0 +1,409 @@
+{
+ "id": "pageArticlePlural",
+ "title": "Artikuls un daudzskaitlis",
+ "subtitle": "el lunes, en casa, las gafas",
+ "intro": "Artikulu pamatus tu jau zini. Šeit ir gadījumi, kuros artikuls maina nozīmi vai nav vajadzīgs, un vārdi ar neparastu daudzskaitli.",
+ "sections": [
+  {
+   "title": "Īss pārskats",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lunes tengo un examen.",
+       "Pirmdien man ir eksāmens."
+      ],
+      [
+       "Los lunes trabajo en casa.",
+       "Pirmdienās es strādāju mājās."
+      ],
+      [
+       "Tenemos dos paraguas.",
+       "Mums ir divi lietussargi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vārdiņi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el lunes",
+       "pirmdiena, pirmdien"
+      ],
+      [
+       "el martes",
+       "otrdiena, otrdien"
+      ],
+      [
+       "el viernes",
+       "piektdiena, piektdien"
+      ],
+      [
+       "el sábado",
+       "sestdiena, sestdien"
+      ],
+      [
+       "el domingo",
+       "svētdiena, svētdien"
+      ],
+      [
+       "el fin de semana",
+       "nedēļas nogale"
+      ],
+      [
+       "el paraguas",
+       "lietussargs"
+      ],
+      [
+       "el cumpleaños",
+       "dzimšanas diena"
+      ],
+      [
+       "las gafas",
+       "brilles"
+      ],
+      [
+       "los pantalones",
+       "bikses"
+      ],
+      [
+       "las tijeras",
+       "šķēres"
+      ],
+      [
+       "los deberes",
+       "mājasdarbi"
+      ],
+      [
+       "las vacaciones",
+       "brīvlaiks, atvaļinājums"
+      ],
+      [
+       "la gente",
+       "cilvēki, ļaudis"
+      ],
+      [
+       "el autobús",
+       "autobuss"
+      ],
+      [
+       "necesitar",
+       "vajadzēt, būt vajadzīgam"
+      ],
+      [
+       "esperar",
+       "gaidīt"
+      ],
+      [
+       "los abuelos",
+       "vecvecāki"
+      ],
+      [
+       "mi, mis",
+       "mans, mana; mani, manas"
+      ],
+      [
+       "nuevo, nueva",
+       "jauns, jauna"
+      ],
+      [
+       "caro, cara",
+       "dārgs, dārga"
+      ],
+      [
+       "el miércoles",
+       "trešdiena, trešdien"
+      ],
+      [
+       "el jueves",
+       "ceturtdiena, ceturtdien"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*el lunes* un *los lunes*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lunes*",
+       "pirmdien",
+       "viena noteikta pirmdiena"
+      ],
+      [
+       "*los lunes*",
+       "pirmdienās",
+       "katru pirmdienu"
+      ],
+      [
+       "*el sábado — los sábados*",
+       "sestdien — sestdienās"
+      ],
+      [
+       "*el fin de semana — los fines de semana*",
+       "nedēļas nogalē — nedēļas nogalēs"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El domingo vamos al lago.",
+       "Svētdien mēs ejam uz ezeru."
+      ],
+      [
+       "Los domingos comemos con los abuelos.",
+       "Svētdienās mēs ēdam kopā ar vecvecākiem."
+      ],
+      [
+       "Hoy es martes.",
+       "Šodien ir otrdiena."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Prievārdu *en* te neliek. Ja pasaka, kāda diena ir šodien, artikula nav: *Hoy es martes.*"
+    }
+   ]
+  },
+  {
+   "title": "Kad artikula nav",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kad *casa* nozīmē „mājas, kur dzīvo”, pēc *en*, *a* un *de* artikulu parasti nelieto: *en casa* — mājās, *a casa* — uz mājām, *de casa* — no mājām."
+    },
+    {
+     "t": "text",
+     "s": "Profesiju pēc *ser* parasti saka bez artikula. Ja pasaka arī, kāds šis cilvēks ir, lieto *un* vai *una*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños están en casa.",
+       "Bērni ir mājās."
+      ],
+      [
+       "Soy profesor.",
+       "Es esmu skolotājs. (sieviete saka *profesora*)"
+      ],
+      [
+       "Mi hermana es médica.",
+       "Mana māsa ir ārste."
+      ],
+      [
+       "Luis es un profesor muy bueno.",
+       "Luiss ir ļoti labs skolotājs."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kad artikuls ir vajadzīgs: runā par kaut ko vispār",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ja runā par kaut ko vispār — par visu kafiju, visiem suņiem —, lieto *el, la, los, las*. Tā ir arī pēc *me gusta*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me gusta el café.",
+       "Man garšo kafija."
+      ],
+      [
+       "El café es caro.",
+       "Kafija ir dārga."
+      ],
+      [
+       "A los gatos les gusta la leche.",
+       "Kaķiem garšo piens."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ja domā nenoteiktu daudzumu, artikula parasti nav: *Bebo café.* — Es dzeru kafiju."
+    }
+   ]
+  },
+  {
+   "title": "Daudzskaitlī nemainās",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ja vārds beidzas ar *-s* un pēdējā zilbe nav uzsvērta, vienskaitlis un daudzskaitlis parasti ir vienādi. Skaitli rāda artikuls."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el paraguas — los paraguas*",
+       "lietussargs — lietussargi"
+      ],
+      [
+       "*el cumpleaños — los cumpleaños*",
+       "dzimšanas diena — dzimšanas dienas"
+      ],
+      [
+       "*el viernes — los viernes*",
+       "piektdiena — piektdienas"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tāpat ir ar *lunes, martes, miércoles* un *jueves*. Bet: *el sábado — los sábados*, *el domingo — los domingos*."
+    },
+    {
+     "t": "text",
+     "s": "Ja pēdējā zilbe ir uzsvērta, pieliek *-es*: *el autobús — los autobuses*, *el mes — los meses* (mēnesis — mēneši)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El paraguas es negro.",
+       "Lietussargs ir melns."
+      ],
+      [
+       "Los paraguas están en el armario.",
+       "Lietussargi ir skapī."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Parasti daudzskaitlī",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*las gafas*",
+       "brilles"
+      ],
+      [
+       "*los pantalones*",
+       "bikses",
+       "dzirdēsi arī *el pantalón*"
+      ],
+      [
+       "*las tijeras*",
+       "šķēres"
+      ],
+      [
+       "*los deberes*",
+       "mājasdarbi"
+      ],
+      [
+       "*las vacaciones*",
+       "brīvlaiks, atvaļinājums"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito unas tijeras.",
+       "Man vajag šķēres."
+      ],
+      [
+       "Estos pantalones son nuevos.",
+       "Šīs bikses ir jaunas."
+      ],
+      [
+       "Hoy no tengo deberes.",
+       "Šodien man nav mājasdarbu."
+      ],
+      [
+       "Las vacaciones son en verano.",
+       "Brīvlaiks ir vasarā."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vienas brilles ir *unas gafas*, bet divējas brilles parasti ir *dos pares de gafas* (divi pāri)."
+    }
+   ]
+  },
+  {
+   "title": "Uzmanies",
+   "b": [
+    {
+     "t": "text",
+     "s": "*la gente* nozīmē „cilvēki”, bet spāniski tas ir vienskaitlis. Arī darbības vārds ir vienskaitlī."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La gente canta en la calle.",
+       "Cilvēki dzied uz ielas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pārtulko",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Otrdien es eju pie ārsta.",
+       "El martes voy al médico."
+      ],
+      [
+       "Sestdienās mēs ejam uz mežu.",
+       "Los sábados vamos al bosque."
+      ],
+      [
+       "Šodien ir piektdiena.",
+       "Hoy es viernes."
+      ],
+      [
+       "Mans vectēvs ir dārznieks.",
+       "Mi abuelo es jardinero."
+      ],
+      [
+       "Man garšo piens.",
+       "Me gusta la leche."
+      ],
+      [
+       "Kur ir manas brilles?",
+       "¿Dónde están mis gafas?"
+      ],
+      [
+       "Šie lietussargi ir jauni.",
+       "Estos paraguas son nuevos."
+      ],
+      [
+       "Cilvēki gaida autobusu. (ar *la gente*)",
+       "La gente espera el autobús."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Ieteicams pēc 20. nodarbības"
+}
