@@ -1,0 +1,588 @@
+{
+ "id": "pageIrregularPresent",
+ "title": "Znam, čujem, vidim: nepravilni prezent",
+ "subtitle": "sé, oigo, veo, traigo, conduzco",
+ "intro": "Neki česti glagoli imaju u prezentu neobične oblike. Najčešće je neobičan samo oblik *yo* — „ja“.",
+ "sections": [
+  {
+   "title": "Kratak pregled",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé.",
+       "Ne znam."
+      ],
+      [
+       "No oigo nada.",
+       "Ništa ne čujem."
+      ],
+      [
+       "Veo el río.",
+       "Vidim reku."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nekoliko takvih oblika za *yo* već znaš:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hago, pongo, salgo*",
+       "radim, stavljam, izlazim",
+       "ostali oblici su pravilni"
+      ],
+      [
+       "*tengo, vengo, digo*",
+       "imam, dolazim, kažem",
+       "menjaju se i drugi: *tienes, vienes, dices*"
+      ],
+      [
+       "*doy, voy, estoy, soy*",
+       "dajem, idem, jesam (*estar*), jesam (*ser*)",
+       "na kraju je *-oy*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Na ovoj stranici ćeš naučiti još tri grupe: samo oblik *yo* (*sé, veo, traigo*), *-zco* (*conduzco*) i *-y-* (*huyo, oyes*). Na kraju su i dva posebna glagola: *oler* i *reír*."
+    }
+   ]
+  },
+  {
+   "title": "Reči",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "saber",
+       "znati; umeti"
+      ],
+      [
+       "ver",
+       "videti; gledati"
+      ],
+      [
+       "traer",
+       "doneti, dovesti (ovamo)"
+      ],
+      [
+       "caer, caerse",
+       "padati, pasti"
+      ],
+      [
+       "conocer",
+       "poznavati"
+      ],
+      [
+       "conducir",
+       "voziti (auto)"
+      ],
+      [
+       "traducir",
+       "prevoditi"
+      ],
+      [
+       "ofrecer",
+       "nuditi, ponuditi"
+      ],
+      [
+       "agradecer",
+       "biti zahvalan, zahvaljivati (na čemu)"
+      ],
+      [
+       "huir",
+       "bežati"
+      ],
+      [
+       "construir",
+       "graditi"
+      ],
+      [
+       "oír",
+       "čuti"
+      ],
+      [
+       "oler",
+       "mirisati; njušiti"
+      ],
+      [
+       "reír, reírse",
+       "smejati se"
+      ],
+      [
+       "la cena",
+       "večera"
+      ],
+      [
+       "la televisión",
+       "televizor, televizija"
+      ],
+      [
+       "la cama",
+       "krevet"
+      ],
+      [
+       "a veces",
+       "ponekad"
+      ],
+      [
+       "nada",
+       "ništa"
+      ],
+      [
+       "tu",
+       "tvoj, tvoja"
+      ],
+      [
+       "mi",
+       "moj, moja"
+      ],
+      [
+       "el ruido",
+       "buka"
+      ],
+      [
+       "el ratón",
+       "miš"
+      ],
+      [
+       "el vecino",
+       "komšija"
+      ],
+      [
+       "nadar",
+       "plivati"
+      ],
+      [
+       "la ayuda",
+       "pomoć"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Neobičan je samo oblik *yo*",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*saber*",
+      "*ver*",
+      "*traer*",
+      "*caer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sé",
+       "veo",
+       "traigo",
+       "caigo"
+      ],
+      [
+       "tú",
+       "sabes",
+       "ves",
+       "traes",
+       "caes"
+      ],
+      [
+       "él / ella",
+       "sabe",
+       "ve",
+       "trae",
+       "cae"
+      ],
+      [
+       "nosotros",
+       "sabemos",
+       "vemos",
+       "traemos",
+       "caemos"
+      ],
+      [
+       "vosotros",
+       "sabéis",
+       "veis",
+       "traéis",
+       "caéis"
+      ],
+      [
+       "ellos / ellas",
+       "saben",
+       "ven",
+       "traen",
+       "caen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar.",
+       "Umem da plivam."
+      ],
+      [
+       "No sé quién canta.",
+       "Ne znam ko peva."
+      ],
+      [
+       "No veo mucho la televisión.",
+       "Ne gledam mnogo televiziju."
+      ],
+      [
+       "Traigo pan para la cena.",
+       "Donosim hleb za večeru."
+      ],
+      [
+       "A veces me caigo de la cama.",
+       "Ponekad padnem s kreveta."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*traer* — donositi ili dovoditi ovamo, *llevar* — odnositi ili odvoditi tamo: *Te traigo un vaso de agua.* — Donosim ti čašu vode."
+    }
+   ]
+  },
+  {
+   "title": "*-zco*: *conozco, conduzco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ako je ispred *-cer* ili *-cir* samoglasnik, oblik *yo* se obično završava na *-zco*. Ostali oblici su pravilni. Izuzetke *hacer* → *hago* i *decir* → *digo* već znaš."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*conocer*",
+      "*conducir*",
+      "*ofrecer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "conozco",
+       "conduzco",
+       "ofrezco"
+      ],
+      [
+       "tú",
+       "conoces",
+       "conduces",
+       "ofreces"
+      ],
+      [
+       "él / ella",
+       "conoce",
+       "conduce",
+       "ofrece"
+      ],
+      [
+       "nosotros",
+       "conocemos",
+       "conducimos",
+       "ofrecemos"
+      ],
+      [
+       "vosotros",
+       "conocéis",
+       "conducís",
+       "ofrecéis"
+      ],
+      [
+       "ellos / ellas",
+       "conocen",
+       "conducen",
+       "ofrecen"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "traducir → *traduzco*",
+       "prevodim"
+      ],
+      [
+       "agradecer → *agradezco*",
+       "zahvaljujem"
+      ],
+      [
+       "obedecer → *obedezco*",
+       "slušam, pokoravam se (16. lekcija)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Conduces tú o conduzco yo?",
+       "Da li voziš ti ili vozim ja?"
+      ],
+      [
+       "Traduzco una carta.",
+       "Prevodim pismo."
+      ],
+      [
+       "Te agradezco la ayuda.",
+       "Zahvaljujem ti na pomoći."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*conducir* se kaže u Španiji. U Meksiku je „voziti auto“ obično *manejar*."
+    }
+   ]
+  },
+  {
+   "title": "*sé* ili *conozco*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*saber*",
+       "znati činjenicu; umeti nešto da uradiš"
+      ],
+      [
+       "*conocer*",
+       "poznavati osobu, mesto ili stvar"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé dónde vive Ana.",
+       "Znam gde Ana živi."
+      ],
+      [
+       "Conozco a Ana.",
+       "Poznajem Anu."
+      ],
+      [
+       "¿Conoces esta ciudad?",
+       "Da li poznaješ ovaj grad?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ako iza *conocer* imenuješ osobu, ispred nje se stavlja *a*: *Conozco a tu padre.* — Poznajem tvog oca. Tako je i kad u srpskom kažeš samo „znam tvog oca“."
+    }
+   ]
+  },
+  {
+   "title": "Sa *y*: *huyo, oyes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kod glagola na *-uir* i kod glagola *oír* ispred nastavaka *-o, -es, -e, -en* pojavljuje se *y*. U oblicima *nosotros* i *vosotros* tog slova nema. Izuzetak je *yo oigo*. Za *seguir* to ne važi: *sigo, sigues* (16. lekcija)."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*huir*",
+      "*construir*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huyo",
+       "construyo",
+       "oigo"
+      ],
+      [
+       "tú",
+       "huyes",
+       "construyes",
+       "oyes"
+      ],
+      [
+       "él / ella",
+       "huye",
+       "construye",
+       "oye"
+      ],
+      [
+       "nosotros",
+       "huimos",
+       "construimos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "huis",
+       "construís",
+       "oís"
+      ],
+      [
+       "ellos / ellas",
+       "huyen",
+       "construyen",
+       "oyen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El ratón huye del gato.",
+       "Miš beži od mačke."
+      ],
+      [
+       "Mi vecino construye una casa.",
+       "Moj komšija gradi kuću."
+      ],
+      [
+       "¿Me oyes? — No, no te oigo.",
+       "Da li me čuješ? — Ne, ne čujem te."
+      ],
+      [
+       "Los niños oyen un ruido.",
+       "Deca čuju buku."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Još dva: *huele* i *río*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*oler* se menja kao *poder* (o → ue), ali se na početku reči ispred *ue* piše *h*. *reír* se menja kao *decir* (e → i), a u svim oblicima stoji znak za naglasak na *í*. U razgovoru se često kaže *reírse*: *me río*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*oler*",
+      "*reír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huelo",
+       "río"
+      ],
+      [
+       "tú",
+       "hueles",
+       "ríes"
+      ],
+      [
+       "él / ella",
+       "huele",
+       "ríe"
+      ],
+      [
+       "nosotros",
+       "olemos",
+       "reímos"
+      ],
+      [
+       "vosotros",
+       "oléis",
+       "reís"
+      ],
+      [
+       "ellos / ellas",
+       "huelen",
+       "ríen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué bien huele la sopa!",
+       "Kako dobro miriše supa!"
+      ],
+      [
+       "Los niños se ríen mucho.",
+       "Deca se mnogo smeju."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Neobičan oblik *yo* ne prenosi na druga lica: *conduzco*, ali *conduces*; *traigo*, ali *traes*."
+    },
+    {
+     "t": "text",
+     "s": "*sé* sa znakom znači „znam“, a *se* bez znaka „se, sebe, sebi“. *río* je i „smejem se“ i „reka“."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ne znam gde je Pablo.",
+       "No sé dónde está Pablo."
+      ],
+      [
+       "Vidim dve mačke.",
+       "Veo dos gatos."
+      ],
+      [
+       "Dobro te čujem.",
+       "Te oigo bien."
+      ],
+      [
+       "Donosim vodu. (ovamo, u prezentu)",
+       "Traigo agua."
+      ],
+      [
+       "Ne poznajem tvoju sestru.",
+       "No conozco a tu hermana."
+      ],
+      [
+       "Danas ne vozim. (sa *conducir*)",
+       "Hoy no conduzco."
+      ],
+      [
+       "Mačke beže od psa.",
+       "Los gatos huyen del perro."
+      ],
+      [
+       "Gradimo kuću.",
+       "Construimos una casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se posle 21. lekcije"
+}

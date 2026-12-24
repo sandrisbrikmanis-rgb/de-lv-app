@@ -1,0 +1,395 @@
+{
+ "id": "pageFalseFriends",
+ "title": "Reči koje zavaravaju",
+ "subtitle": "carta, éxito, gimnasio",
+ "intro": "Neke španske reči izgledaju poznato, a znače nešto drugo. Ovde su one kod kojih je lako pogrešiti.",
+ "sections": [
+  {
+   "title": "Izgleda poznato, a znači nešto drugo",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermana está en el gimnasio.",
+       "Moja sestra je u teretani. (ne u gimnaziji)"
+      ],
+      [
+       "El conductor abre la puerta.",
+       "Vozač otvara vrata. (ne kondukter)"
+      ],
+      [
+       "La película tiene mucho éxito.",
+       "Film ima veliki uspeh. (ne englesko *exit*, izlaz)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Reči",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el autobús",
+       "autobus"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "el curso",
+       "kurs"
+      ],
+      [
+       "la estación",
+       "stanica"
+      ],
+      [
+       "el vestido",
+       "haljina"
+      ],
+      [
+       "la tía",
+       "tetka"
+      ],
+      [
+       "sucio, sucia",
+       "prljav, prljava"
+      ],
+      [
+       "comprar",
+       "kupiti, kupovati"
+      ],
+      [
+       "necesitar",
+       "trebati, biti potreban"
+      ],
+      [
+       "buscar",
+       "tražiti"
+      ],
+      [
+       "estudiar",
+       "učiti"
+      ],
+      [
+       "cerca de",
+       "blizu (čega)"
+      ],
+      [
+       "el restaurante",
+       "restoran"
+      ],
+      [
+       "trae",
+       "donosi"
+      ],
+      [
+       "interesante",
+       "zanimljiv"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Podseća na međunarodnu reč",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la carta*",
+       "pismo",
+       "liči na „karta“, ali nije ni geografska ni vozna karta; može da znači i kartu za igranje"
+      ],
+      [
+       "*el conductor*",
+       "vozač (automobila, autobusa)",
+       "liči na „kondukter“"
+      ],
+      [
+       "*la firma*",
+       "potpis",
+       "liči na „firma“; ređe znači i preduzeće"
+      ],
+      [
+       "*el gimnasio*",
+       "teretana, sportska sala",
+       "liči na „gimnazija“"
+      ],
+      [
+       "*el instituto*",
+       "srednja škola (u Španiji)",
+       "liči na „institut“; ponekad znači i institut"
+      ],
+      [
+       "*la mermelada*",
+       "džem, pekmez",
+       "slično kao „marmelada“, ali znači svaki džem ili pekmez"
+      ],
+      [
+       "*la novela*",
+       "roman",
+       "liči na „novela“"
+      ],
+      [
+       "*el profesor*",
+       "učitelj, nastavnik, profesor",
+       "širi pojam od srpskog „profesor“: može da bude i učitelj"
+      ],
+      [
+       "*asistir a*",
+       "pohađati, prisustvovati",
+       "liči na „asistirati“"
+      ],
+      [
+       "*actualmente*",
+       "trenutno, sada",
+       "liči na „aktuelno“; nije ni englesko *actually*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito tu firma aquí.",
+       "Ovde mi treba tvoj potpis."
+      ],
+      [
+       "Mi hermano estudia en el instituto.",
+       "Moj brat uči u srednjoj školi."
+      ],
+      [
+       "Los niños comen pan con mermelada.",
+       "Deca jedu hleb sa džemom."
+      ],
+      [
+       "Leo una novela muy larga.",
+       "Čitam vrlo dug roman."
+      ],
+      [
+       "Luis asiste a un curso de español.",
+       "Luis pohađa kurs španskog."
+      ],
+      [
+       "Actualmente vivimos en Riga.",
+       "Trenutno živimo u Rigi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Podseća na englesku reč",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*constipado*",
+       "prehlađen",
+       "liči na *constipated* (koji ima zatvor), a i na „konstipacija“"
+      ],
+      [
+       "*embarazada*",
+       "trudna",
+       "liči na *embarrassed* (postiđen)"
+      ],
+      [
+       "*el éxito*",
+       "uspeh",
+       "liči na *exit* (izlaz)"
+      ],
+      [
+       "*largo*",
+       "dug, dugačak",
+       "liči na *large* (veliki); visoka osoba je *alto*"
+      ],
+      [
+       "*la librería*",
+       "knjižara",
+       "liči na *library* (biblioteka)"
+      ],
+      [
+       "*once*",
+       "jedanaest",
+       "liči na *once* (jedanput)"
+      ],
+      [
+       "*el pariente*",
+       "rođak (bilo koji)",
+       "liči na *parent* (otac ili majka)"
+      ],
+      [
+       "*la ropa*",
+       "odeća",
+       "liči na *rope* (uže) i na srpsko „roba“; u jednini je, kao i „odeća“: *la ropa está …*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo está constipado y se queda en casa.",
+       "Pablo je prehlađen i ostaje kod kuće."
+      ],
+      [
+       "Mi tía está embarazada.",
+       "Moja tetka je trudna."
+      ],
+      [
+       "El vestido es muy largo.",
+       "Haljina je vrlo dugačka."
+      ],
+      [
+       "Compro libros en esta librería.",
+       "Kupujem knjige u ovoj knjižari."
+      ],
+      [
+       "Mis parientes viven en Sevilla.",
+       "Moji rođaci žive u Sevilji. (sa *pariente*)"
+      ],
+      [
+       "La ropa está en el armario.",
+       "Odeća je u ormanu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*constipado* se u tom značenju kaže u Španiji. Svuda će razumeti i *resfriado*."
+    }
+   ]
+  },
+  {
+   "title": "Kako se onda to kaže?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "karta (geografska)",
+       "*el mapa*"
+      ],
+      [
+       "bankovna kartica",
+       "*la tarjeta*"
+      ],
+      [
+       "firma, preduzeće",
+       "*la empresa*"
+      ],
+      [
+       "biblioteka",
+       "*la biblioteca*"
+      ],
+      [
+       "izlaz",
+       "*la salida*"
+      ],
+      [
+       "veliki",
+       "*grande*"
+      ],
+      [
+       "roditelji (otac i majka)",
+       "*los padres*"
+      ],
+      [
+       "jedanput",
+       "*una vez*"
+      ],
+      [
+       "zapravo, u stvari",
+       "*en realidad*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Busco la estación en el mapa.",
+       "Tražim stanicu na karti."
+      ],
+      [
+       "¿Dónde está la salida?",
+       "Gde je izlaz?"
+      ],
+      [
+       "Mis padres trabajan en una empresa grande.",
+       "Moji roditelji rade u velikoj firmi."
+      ],
+      [
+       "En realidad, no tengo tiempo.",
+       "Zapravo nemam vremena."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jedna reč može da ima više značenja. U restoranu je *la carta* jelovnik: *¿Nos trae la carta?* — Hoćete li da nam donesete jelovnik?"
+    },
+    {
+     "t": "text",
+     "s": "Mnoge međunarodne reči ipak znače ono što misliš: *el hotel, el restaurante, la música*. Ako ti neka reč u rečenici izgleda čudno, proveri je u rečniku."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dedino pismo je vrlo dugačko.",
+       "La carta del abuelo es muy larga."
+      ],
+      [
+       "Gde je tvoj potpis?",
+       "¿Dónde está tu firma?"
+      ],
+      [
+       "Vozač autobusa je bolestan.",
+       "El conductor del autobús está enfermo."
+      ],
+      [
+       "Trenutno radim u jednoj školi. (sa *actualmente*)",
+       "Actualmente trabajo en una escuela."
+      ],
+      [
+       "Knjižara je blizu biblioteke.",
+       "La librería está cerca de la biblioteca."
+      ],
+      [
+       "Marija je trudna.",
+       "María está embarazada."
+      ],
+      [
+       "Odeća je prljava.",
+       "La ropa está sucia."
+      ],
+      [
+       "Ovaj roman je zanimljiv.",
+       "Esta novela es interesante."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se posle 21. lekcije"
+}

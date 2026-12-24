@@ -1,0 +1,534 @@
+{
+ "id": "pageNumbers",
+ "title": "Brojevi i količina",
+ "subtitle": "treinta y uno, doscientas, la mitad",
+ "intro": "Brojeve od 1 do 10 već znaš. Ovde su veći brojevi, računanje, razlomci i to kako da kažeš „litar mleka“ i „više od sto“.",
+ "sections": [
+  {
+   "title": "Kratak pregled",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo treinta y dos libros.",
+       "Imam trideset dve knjige."
+      ],
+      [
+       "Dos más dos son cuatro.",
+       "Dva plus dva je četiri."
+      ],
+      [
+       "Compro un litro de leche.",
+       "Kupujem litar mleka."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Reči",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "costar (cuesta, cuestan)",
+       "koštati"
+      ],
+      [
+       "el euro",
+       "evro"
+      ],
+      [
+       "la página",
+       "stranica"
+      ],
+      [
+       "la persona",
+       "osoba"
+      ],
+      [
+       "el pueblo",
+       "selo"
+      ],
+      [
+       "el litro",
+       "litar"
+      ],
+      [
+       "el kilo",
+       "kilogram"
+      ],
+      [
+       "la harina",
+       "brašno"
+      ],
+      [
+       "la patata",
+       "krompir"
+      ],
+      [
+       "entender (entiendo)",
+       "razumeti"
+      ],
+      [
+       "dormir (duermo)",
+       "spavati"
+      ],
+      [
+       "comprar",
+       "kupiti, kupovati"
+      ],
+      [
+       "necesitar",
+       "trebati, biti potreban"
+      ],
+      [
+       "beber",
+       "piti"
+      ],
+      [
+       "estudiar",
+       "učiti"
+      ],
+      [
+       "caro, cara",
+       "skup, skupa"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Od 11 do 100",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "once",
+       "11"
+      ],
+      [
+       "doce",
+       "12"
+      ],
+      [
+       "trece",
+       "13"
+      ],
+      [
+       "catorce",
+       "14"
+      ],
+      [
+       "quince",
+       "15"
+      ],
+      [
+       "dieciséis",
+       "16"
+      ],
+      [
+       "diecisiete",
+       "17"
+      ],
+      [
+       "dieciocho",
+       "18"
+      ],
+      [
+       "diecinueve",
+       "19"
+      ],
+      [
+       "veinte",
+       "20"
+      ],
+      [
+       "veintiuno",
+       "21"
+      ],
+      [
+       "veintidós",
+       "22"
+      ],
+      [
+       "treinta",
+       "30"
+      ],
+      [
+       "treinta y uno",
+       "31"
+      ],
+      [
+       "treinta y dos",
+       "32"
+      ],
+      [
+       "cuarenta",
+       "40"
+      ],
+      [
+       "cincuenta",
+       "50"
+      ],
+      [
+       "sesenta",
+       "60"
+      ],
+      [
+       "setenta",
+       "70"
+      ],
+      [
+       "ochenta",
+       "80"
+      ],
+      [
+       "noventa",
+       "90"
+      ],
+      [
+       "cien",
+       "100"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Do 29 broj se piše kao jedna reč: *veinticuatro* (24). Od 31 do 99 se između desetica i jedinica stavlja *y*: *cuarenta y cinco* (45). Znak za naglasak imaju *dieciséis, veintidós, veintitrés, veintiséis* i oblik *veintiún*."
+    },
+    {
+     "t": "text",
+     "s": "Ako se broj završava na „jedan“, ispred imenice muškog roda kaže se *veintiún*, *treinta y un*, a ispred imenice ženskog roda *veintiuna*, *treinta y una*. Imenica je u množini."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi padre tiene cuarenta y un años.",
+       "Moj otac ima četrdeset jednu godinu."
+      ],
+      [
+       "En la escuela hay veintiuna mesas.",
+       "U školi ima dvadeset jedan sto."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cien*, *ciento*, *doscientos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tačno sto je *cien*; tako se kaže i ispred *mil*: *cien mil*. Od 101 do 199 kaže se *ciento*, a iza toga se ne stavlja *y*: *ciento uno* (101), *ciento veinte* (120)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doscientos, doscientas",
+       "200"
+      ],
+      [
+       "trescientos, trescientas",
+       "300"
+      ],
+      [
+       "cuatrocientos, cuatrocientas",
+       "400"
+      ],
+      [
+       "quinientos, quinientas",
+       "500",
+       "poseban oblik"
+      ],
+      [
+       "seiscientos, seiscientas",
+       "600"
+      ],
+      [
+       "setecientos, setecientas",
+       "700",
+       "*sete-*, a ne *siete-*"
+      ],
+      [
+       "ochocientos, ochocientas",
+       "800"
+      ],
+      [
+       "novecientos, novecientas",
+       "900",
+       "*nove-*, a ne *nueve-*"
+      ],
+      [
+       "mil",
+       "1000"
+      ],
+      [
+       "dos mil",
+       "2000"
+      ],
+      [
+       "un millón",
+       "1 000 000"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Stotine od 200 do 900 slažu se sa imenicom: *doscientos libros*, *doscientas casas*. *cien* i *mil* se ne menjaju po rodu. Hiljada je jednostavno *mil*, bez *un*. Ako imenica stoji odmah iza *millón*, ispred nje se stavlja *de*: *un millón de euros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El coche cuesta cien mil euros.",
+       "Automobil košta sto hiljada evra."
+      ],
+      [
+       "El libro tiene ciento veinte páginas.",
+       "Knjiga ima sto dvadeset stranica."
+      ],
+      [
+       "En el pueblo hay doscientas casas.",
+       "U selu ima dvesta kuća."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U srpskom je u godini poslednji broj redni („osamdeset peta“), a u španskom se godina čita kao običan broj: 2026. je *dos mil veintiséis*, a 1985. *mil novecientos ochenta y cinco*."
+    }
+   ]
+  },
+  {
+   "title": "Računanje",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*más*",
+       "plus"
+      ],
+      [
+       "*menos*",
+       "minus"
+      ],
+      [
+       "*por*",
+       "puta"
+      ],
+      [
+       "*entre*",
+       "podeljeno sa"
+      ],
+      [
+       "*son*",
+       "je, jednako je (rezultat)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Diez menos tres son siete.",
+       "Deset minus tri je sedam."
+      ],
+      [
+       "Tres por cinco son quince.",
+       "Tri puta pet je petnaest."
+      ],
+      [
+       "Veinte entre cuatro son cinco.",
+       "Dvadeset podeljeno sa četiri je pet."
+      ],
+      [
+       "¿Cuánto es siete más ocho?",
+       "Koliko je sedam plus osam?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U srpskom uvek može da stoji „je“. U španskom je obično *son*, a ako je rezultat jedan, kaže se *es*: *Tres menos dos es uno.*"
+    }
+   ]
+  },
+  {
+   "title": "Pola, četvrtina, litar mleka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la mitad de*",
+       "polovina (čega)"
+      ],
+      [
+       "*un tercio de*",
+       "trećina (čega)"
+      ],
+      [
+       "*un cuarto de*",
+       "četvrt, četvrtina",
+       "često uz mernu jedinicu: *un cuarto de kilo*"
+      ],
+      [
+       "*una cuarta parte de*",
+       "četvrtina",
+       "često za grupu ili veću količinu"
+      ],
+      [
+       "*medio, media*",
+       "pola",
+       "bez *un*: *medio litro*, *media hora*"
+      ],
+      [
+       "*… y medio, … y media*",
+       "i po",
+       "*un kilo y medio* — kilogram i po, *dos horas y media* — dva i po sata"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Iza litra, kilograma ili čaše stavlja se *de*, a iza toga člana obično nema: *un litro de leche*, *un vaso de agua*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La mitad de los alumnos tienen hermanos.",
+       "Polovina učenika ima braću ili sestre."
+      ],
+      [
+       "Una cuarta parte de los alumnos son niñas.",
+       "Četvrtina učenika su devojčice."
+      ],
+      [
+       "Necesito medio kilo de harina.",
+       "Treba mi pola kilograma brašna."
+      ],
+      [
+       "El abuelo bebe un vaso de agua.",
+       "Deda pije čašu vode."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Iza *la mitad de los alumnos* i *una cuarta parte de los alumnos* glagol je često u množini, ali je pravilna i jednina, kao u srpskom: *La mitad de los alumnos tiene hermanos.*"
+    }
+   ]
+  },
+  {
+   "title": "Više od sto; što…, to…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ispred broja „više od“ je *más de*, a „manje od“ *menos de*. Kad se porede ljudi ili stvari, ostaje *que* (12. lekcija): *más alto que yo*. U srpskom je u oba slučaja „od“. „Otprilike, oko“ je *unos* ili *unas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuesta más de cien euros.",
+       "Košta više od sto evra."
+      ],
+      [
+       "Aquí trabajan menos de diez personas.",
+       "Ovde radi manje od deset osoba."
+      ],
+      [
+       "La profesora tiene unos treinta años.",
+       "Učiteljica ima oko trideset godina."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Što više…, to…“ je *cuanto más…, más…* ili *cuanto más…, menos…*. Ispred imenice se *cuanto* slaže s njom: *cuantos más libros*, *cuantas más casas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuanto más estudio, más entiendo.",
+       "Što više učim, to više razumem."
+      ],
+      [
+       "Cuanto más trabaja Luis, menos duerme.",
+       "Što više Luis radi, to manje spava."
+      ],
+      [
+       "Cuanto más grande es la casa, más cara es.",
+       "Što je kuća veća, to je skuplja."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pazi",
+   "b": [
+    {
+     "t": "text",
+     "s": "U srpskom je iza „dvadeset jedan“ imenica u jednini: „dvadeset jedna godina“. U španskom je u množini: *veintiún años*."
+    },
+    {
+     "t": "text",
+     "s": "*cuarto* znači i „četvrti“ i „četvrtina“: *el cuarto día* — četvrti dan, *un cuarto de kilo* — četvrt kilograma."
+    }
+   ]
+  },
+  {
+   "title": "Prevedi",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Moja majka ima pedeset godina.",
+       "Mi madre tiene cincuenta años."
+      ],
+      [
+       "Knjiga košta petnaest evra.",
+       "El libro cuesta quince euros."
+      ],
+      [
+       "U školi ima petsto prozora.",
+       "En la escuela hay quinientas ventanas."
+      ],
+      [
+       "Deset minus četiri je šest.",
+       "Diez menos cuatro son seis."
+      ],
+      [
+       "Kupujem kilogram krompira.",
+       "Compro un kilo de patatas."
+      ],
+      [
+       "Jedem polovinu ove jabuke. (sa *la mitad*)",
+       "Como la mitad de esta manzana."
+      ],
+      [
+       "Imam više od dvadeset svezaka.",
+       "Tengo más de veinte cuadernos."
+      ],
+      [
+       "Što više čitam, to više razumem.",
+       "Cuanto más leo, más entiendo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Preporučuje se posle 20. lekcije"
+}
