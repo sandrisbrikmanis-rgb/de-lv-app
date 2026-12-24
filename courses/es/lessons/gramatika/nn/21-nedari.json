@@ -1,0 +1,372 @@
+{
+ "id": "pageDont",
+ "title": "Ikkje gjer det!",
+ "subtitle": "no comas, no te sientes, no lo hagas",
+ "intro": "Når ein forbyd nokon noko, er det ikkje nok med *no*: På spansk skiftar også verbet form.",
+ "sections": [
+  {
+   "title": "Ei anna form enn «gjer det!»",
+   "b": [
+    {
+     "t": "text",
+     "s": "Imperativen *come* (et!) kjenner du alt. Men «ikkje et!» er ikkje *no come*, det er *no comas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Come la sopa!",
+       "Et suppa!"
+      ],
+      [
+       "¡No comas las bayas!",
+       "Ikkje et bæra!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Formene er dei same som på sida «Eg vil at du skal …». Ein kan også hugse dei slik: Ta den høflege imperativen (leksjon 7) og legg til *-s*. *cante* → *no cantes*, *abra* → *no abras*."
+    }
+   ]
+  },
+  {
+   "title": "Glosar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "gritar",
+       "rope, skrike"
+      ],
+      [
+       "tocar",
+       "røre, ta på"
+      ],
+      [
+       "esperar",
+       "vente"
+      ],
+      [
+       "olvidar",
+       "gløyme"
+      ],
+      [
+       "preocuparse",
+       "uroe seg"
+      ],
+      [
+       "fumar",
+       "røykje"
+      ],
+      [
+       "nada",
+       "ingenting, ikkje noko"
+      ],
+      [
+       "sin",
+       "utan"
+      ],
+      [
+       "todavía",
+       "enno, framleis"
+      ],
+      [
+       "por favor",
+       "ver så snill"
+      ],
+      [
+       "triste",
+       "trist"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Korleis lagar ein forma?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Verb på *-ar* har *e* i endinga, og verb på *-er* og *-ir* har *a*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*canta* → *no cantes*",
+       "syng! → ikkje syng!"
+      ],
+      [
+       "*come* → *no comas*",
+       "et! → ikkje et!"
+      ],
+      [
+       "*abre* → *no abras*",
+       "opne! → ikkje opne!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Endinga viser kven ein snakkar til:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*no cantes*, *no comas*, *no abras*",
+       "ikkje syng, ikkje et, ikkje opne",
+       "tú — til éin ven"
+      ],
+      [
+       "*no cantéis*, *no comáis*, *no abráis*",
+       "ikkje syng, ikkje et, ikkje opne",
+       "vosotros — til fleire vener"
+      ],
+      [
+       "*no cante*, *no coma*, *no abra*",
+       "ikkje syng, ikkje et, ikkje opne",
+       "usted — til éin person, høfleg"
+      ],
+      [
+       "*no canten*, *no coman*, *no abran*",
+       "ikkje syng, ikkje et, ikkje opne",
+       "ustedes — til fleire, høfleg"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No cantes ahora.",
+       "Ikkje syng no!"
+      ],
+      [
+       "No abráis la ventana.",
+       "Ikkje opne vindauget! (til fleire vener)"
+      ],
+      [
+       "Señora García, no abra la puerta.",
+       "Fru García, ikkje opne døra!"
+      ],
+      [
+       "No griten, por favor.",
+       "Ikkje skrik, er De snille! (høfleg, til fleire)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med *usted* og *ustedes* er forma den same som i vanleg imperativ: *abra* — *no abra*. I Mexico seier ein ikkje *vosotros*: Også til vener seier ein *no canten*."
+    }
+   ]
+  },
+  {
+   "title": "Vanlege uregelrette verb",
+   "b": [
+    {
+     "t": "text",
+     "s": "For mange hjelper *yo*-forma: *hago* → *no hagas*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer (*hago*) → *no hagas*",
+       "ikkje gjer"
+      ],
+      [
+       "decir (*digo*) → *no digas*",
+       "ikkje sei"
+      ],
+      [
+       "salir (*salgo*) → *no salgas*",
+       "ikkje gå ut"
+      ],
+      [
+       "venir (*vengo*) → *no vengas*",
+       "ikkje kom"
+      ],
+      [
+       "poner (*pongo*) → *no pongas*",
+       "ikkje legg, ikkje set"
+      ],
+      [
+       "cerrar (*cierro*) → *no cierres*",
+       "ikkje lat att"
+      ],
+      [
+       "ir → *no vayas*",
+       "ikkje gå"
+      ],
+      [
+       "ser → *no seas*",
+       "ikkje ver",
+       "korleis du er som person: *no seas perezoso*"
+      ],
+      [
+       "estar → *no estés*",
+       "ikkje ver",
+       "korleis du kjenner deg: *no estés triste*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nokre gonger skiftar ein bokstav for at lyden skal vere den same: *tocar* → *no toques*, *jugar* → *no juegues*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salgas sin el gorro.",
+       "Ikkje gå ut utan lue!"
+      ],
+      [
+       "No digas nada.",
+       "Ikkje sei noko!"
+      ],
+      [
+       "No vayas al bosque de noche.",
+       "Ikkje gå til skogen om natta!"
+      ],
+      [
+       "No seas perezoso.",
+       "Ikkje ver lat!"
+      ],
+      [
+       "No toques el cuchillo.",
+       "Ikkje rør kniven!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kvar set ein *me, te, lo*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "I vanleg imperativ skriv ein desse små orda til slutt, saman med verbet. I nektande imperativ står dei for seg sjølve, mellom *no* og verbet."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siéntate* → *no te sientes*",
+       "set deg! → ikkje set deg!"
+      ],
+      [
+       "*sentaos* → *no os sentéis*",
+       "set dykk! → ikkje set dykk! (til vener)"
+      ],
+      [
+       "*siéntese* → *no se siente*",
+       "set Dykk! → ikkje set Dykk! (høfleg, til éin)"
+      ],
+      [
+       "*ayúdame* → *no me ayudes*",
+       "hjelp meg! → ikkje hjelp meg!"
+      ],
+      [
+       "*hazlo* → *no lo hagas*",
+       "gjer det! → ikkje gjer det!"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No te levantes.",
+       "Ikkje reis deg!"
+      ],
+      [
+       "No me esperes.",
+       "Ikkje vent på meg!"
+      ],
+      [
+       "No os sentéis en el suelo.",
+       "Ikkje set dykk på golvet! (til vener)"
+      ],
+      [
+       "No lo abras todavía.",
+       "Ikkje opne det enno!"
+      ],
+      [
+       "No te preocupes.",
+       "Ikkje uroe deg!"
+      ],
+      [
+       "Señora García, no se preocupe.",
+       "Fru García, ikkje uroe Dykk!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når det er to små ord, seier ein først til kven, så kva: *No me lo digas.* — Ikkje sei det til meg!"
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "*No canta.* er ikkje ein imperativ. Det tyder «han syng ikkje» eller «ho syng ikkje». «Ikkje syng!» heiter *No cantes.*"
+    },
+    {
+     "t": "text",
+     "s": "På skilt til alle bruker ein ofte grunnforma: *No tocar.* — Ikkje rør! *No fumar.* — Røyking forbode!"
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ikkje et no! (til éin ven)",
+       "No comas ahora."
+      ],
+      [
+       "Ikkje opne vindauget! (til éin ven)",
+       "No abras la ventana."
+      ],
+      [
+       "Ikkje snakk! (til fleire vener)",
+       "No habléis."
+      ],
+      [
+       "Ikkje set deg på bordet!",
+       "No te sientes en la mesa."
+      ],
+      [
+       "Ikkje skrik! (til éin ven)",
+       "No grites."
+      ],
+      [
+       "Ikkje gjer det! (til éin ven)",
+       "No lo hagas."
+      ],
+      [
+       "Fru García, ikkje kom i dag!",
+       "Señora García, no venga hoy."
+      ],
+      [
+       "Ikkje gløym nøklane! (til éin ven)",
+       "No olvides las llaves."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter sida «Eg vil at du skal …»"
+}

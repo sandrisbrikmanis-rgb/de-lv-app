@@ -1,0 +1,263 @@
+{
+ "id": "pageIf",
+ "title": "Dersom",
+ "subtitle": "si + tagadne",
+ "intro": "Med *si* uttrykkjer ein eit vilkår: dersom du har tid, dersom du vil, dersom det regnar. Etter *si* bruker ein vanleg presens, også når det gjeld framtida.",
+ "sections": [
+  {
+   "title": "Kort oversyn",
+   "b": [
+    {
+     "t": "text",
+     "s": "*si* + presens, og i den andre delen — presens, futurum eller imperativ."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si quieres, te ayudo.",
+       "Dersom du vil, hjelper eg deg."
+      ],
+      [
+       "Si llueve, jugamos en casa.",
+       "Dersom det regnar, leikar vi heime."
+      ],
+      [
+       "Si tienes tiempo, ven.",
+       "Dersom du har tid, så kom."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Glosar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el tiempo",
+       "tida"
+      ],
+      [
+       "llueve",
+       "det regnar"
+      ],
+      [
+       "hace frío",
+       "det er kaldt"
+      ],
+      [
+       "mañana",
+       "i morgon"
+      ],
+      [
+       "el hambre",
+       "svolten (substantiv)"
+      ],
+      [
+       "tener hambre",
+       "vere svolten"
+      ],
+      [
+       "la sed",
+       "tørsten"
+      ],
+      [
+       "tener sed",
+       "vere tørst"
+      ],
+      [
+       "tarde",
+       "seint"
+      ],
+      [
+       "llegar tarde",
+       "kome for seint"
+      ],
+      [
+       "saber",
+       "vite"
+      ],
+      [
+       "no sé",
+       "eg veit ikkje"
+      ],
+      [
+       "entender (entiendo)",
+       "forstå (eg forstår)"
+      ],
+      [
+       "quédate",
+       "bli (verande)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Etter *si* — presens, ikkje futurum",
+   "b": [
+    {
+     "t": "text",
+     "s": "På norsk seier vi «dersom det regnar» også om i morgon. Spansk gjer det same: Etter *si* bruker ein ikkje futurum i slike setningar."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dersom det regnar",
+       "*si llueve*"
+      ],
+      [
+       "dersom du har tid",
+       "*si tienes tiempo*"
+      ],
+      [
+       "dersom dei kjem",
+       "*si vienen*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si mañana hace frío, no vamos al lago.",
+       "Dersom det er kaldt i morgon, går vi ikkje til innsjøen."
+      ],
+      [
+       "Si estás enfermo, quédate en casa.",
+       "Dersom du er sjuk, så bli heime."
+      ],
+      [
+       "Puedes coger una manzana si tienes hambre.",
+       "Du kan ta eit eple dersom du er svolten."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når setninga byrjar med *si*, set ein komma etter denne delen. Når *si* står midt i setninga, set ein vanlegvis ikkje komma."
+    },
+    {
+     "t": "text",
+     "s": "Her handlar det om noko som verkeleg kan skje. Ei setning som «dersom eg hadde ein bil» krev andre former, og dei lærer du ikkje på denne sida."
+    }
+   ]
+  },
+  {
+   "title": "*por si* og *si no*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*por si* — i tilfelle. Også etter *por si* kan ein bruke vanleg presens."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo el gorro por si hace frío.",
+       "Eg tek med lua i tilfelle det er kaldt."
+      ],
+      [
+       "Lleva agua por si tienes sed.",
+       "Ta med vatn i tilfelle du blir tørst."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*si no* — dersom ikkje, elles. Det skriv ein i to ord. *sino* i eitt ord tyder «men» (ikkje dette, men noko anna)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si no quieres la sopa, come pan.",
+       "Dersom du ikkje vil ha suppa, så et brød."
+      ],
+      [
+       "Corre; si no, llegamos tarde.",
+       "Spring, elles kjem vi for seint."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*si* — også «om»",
+   "b": [
+    {
+     "t": "text",
+     "s": "Etter «eg veit ikkje», «å spørje» og liknande ord tyder *si* «om»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé si Ana está en casa.",
+       "Eg veit ikkje om Ana er heime."
+      ],
+      [
+       "¿Sabes si hay pan?",
+       "Veit du om det er brød?"
+      ],
+      [
+       "El profesor pregunta si entendemos el libro.",
+       "Læraren spør om vi forstår boka."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I eit vanleg spørsmål treng ein ikkje noko slikt ord, akkurat som på norsk: *¿Vienes?* — Kjem du?"
+    },
+    {
+     "t": "text",
+     "s": "Pass på aksentteiknet: *sí* — ja, *si* — dersom, om."
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dersom du vil, kan du kome med meg.",
+       "Si quieres, puedes venir conmigo."
+      ],
+      [
+       "Dersom det regnar i morgon, blir eg heime.",
+       "Si mañana llueve, me quedo en casa."
+      ],
+      [
+       "Dersom eg har tid, skriv eg eit brev til deg.",
+       "Si tengo tiempo, te escribo una carta."
+      ],
+      [
+       "Opne vindauget dersom du kan.",
+       "Abre la ventana si puedes."
+      ],
+      [
+       "Eg veit ikkje om Pablo kjem i dag.",
+       "No sé si Pablo viene hoy."
+      ],
+      [
+       "Eg tek med vatn i tilfelle borna er tørste.",
+       "Cojo agua por si los niños tienen sed."
+      ],
+      [
+       "Dersom du ikkje forstår, så spør læraren.",
+       "Si no entiendes, pregunta al profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter leksjon 21"
+}

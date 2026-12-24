@@ -1,0 +1,315 @@
+{
+ "id": "pageWhich",
+ "title": "Kva for ein …? og så …!",
+ "subtitle": "¿cuál?, ¿qué?, ¡qué…!",
+ "intro": "Med *¿cuál?* spør ein «kva for ein av dei?». Med *¡qué…!* ropar ein ut «så fint!», «så stor!».",
+ "sections": [
+  {
+   "title": "Kva for ein? Kva? Så …!",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿cuál?*, *¿cuáles?*",
+       "kva for ein? kva for nokre?",
+       "val mellom fleire; det står vanlegvis ikkje noko substantiv rett etter"
+      ],
+      [
+       "*¿qué libro?*",
+       "kva bok? kva slags bok?",
+       "rett etter *qué* står det eit substantiv"
+      ],
+      [
+       "*¡qué grande!*",
+       "så stor!",
+       "utrop"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu mochila?",
+       "Kva for ein er skulesekken din?"
+      ],
+      [
+       "¿Qué libro lees?",
+       "Kva bok les du?"
+      ],
+      [
+       "¡Qué grande es el perro!",
+       "Så stor hunden er!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Glosar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tu, tus",
+       "din, di, ditt; dine"
+      ],
+      [
+       "bonito, bonita",
+       "fin, vakker"
+      ],
+      [
+       "el nombre",
+       "namnet (på ein person)"
+      ],
+      [
+       "la dirección",
+       "adressa"
+      ],
+      [
+       "el número de teléfono",
+       "telefonnummeret"
+      ],
+      [
+       "preferir",
+       "føretrekkje",
+       "*prefiero*, *prefieres*, *prefiere*"
+      ],
+      [
+       "tarde",
+       "seint"
+      ],
+      [
+       "el frío",
+       "kulden"
+      ],
+      [
+       "la suerte",
+       "flaksen, lykka"
+      ],
+      [
+       "el zapato",
+       "skoen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¿cuál?* — kva for ein av dei?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Med *¿cuál?* spør ein når ein skal velje mellom fleire. Dersom du ventar fleire i svaret, seier du *¿cuáles?*. Forma er den same i hankjønn og hokjønn."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál quieres, el rojo o el azul?",
+       "Kva for ein vil du ha, den raude eller den blå?"
+      ],
+      [
+       "¿Cuál de las casas es más vieja?",
+       "Kva for eit av husa er eldst?"
+      ],
+      [
+       "¿Cuáles son tus zapatos?",
+       "Kva for nokre er skorne dine?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med *¿cuál es…?* spør ein også om namn, adresse eller nummer. På norsk bruker vi då vanlegvis «kva»: Kva er adressa di?"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu nombre?",
+       "Kva er namnet ditt?"
+      ],
+      [
+       "¿Cuál es tu dirección?",
+       "Kva er adressa di?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med *¿qué es…?* ber ein om ei forklaring på kva noko er: *¿Qué es un granero?* — Kva er ein låve?"
+    }
+   ]
+  },
+  {
+   "title": "Framfor eit substantiv — *¿qué?*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når det står eit substantiv rett etter spørjeordet, seier ein vanlegvis *qué*, også når vi på norsk kan spørje «kva for ein?». *qué* endrar seg ikkje. Ein preposisjon står framfor: *¿en qué…?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué color te gusta más?",
+       "Kva farge likar du best?"
+      ],
+      [
+       "¿Qué día viene la abuela?",
+       "Kva dag kjem bestemora?"
+      ],
+      [
+       "¿En qué planta vives?",
+       "Kva etasje bur du i?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡qué…!* — så …!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Etter *qué* set ein eit adjektiv eller eit ord som *bien* og *tarde*. Så følgjer verbet."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué altos son los árboles!",
+       "Så høge trea er!"
+      ],
+      [
+       "¡Qué bien cantas!",
+       "Så godt du syng!"
+      ],
+      [
+       "¡Qué tarde es!",
+       "Så seint det er!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Etter *qué* kan det også stå eit substantiv. Når det har eit adjektiv, set ein ofte *más* mellom dei."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué frío!",
+       "Så kaldt det er!"
+      ],
+      [
+       "¡Qué suerte tienes!",
+       "Så heldig du er!"
+      ],
+      [
+       "¡Qué flores más bonitas!",
+       "For nokre vakre blomar!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Faste utrop som du ofte kjem til å høyre:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "¡Qué bien!",
+       "Så bra!"
+      ],
+      [
+       "¡Qué pena!",
+       "Så synd!"
+      ],
+      [
+       "¡Qué rico!",
+       "Så godt! (om mat)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "Norsk «kor» i «kor mange» og «så» i «så stor» er to ulike ting på spansk også. Når ein spør om tal eller mengd, seier ein *cuánto*, *cuánta*, *cuántos*, *cuántas*. Når ein undrar seg over ein eigenskap, seier ein *qué*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuántos años tienes?",
+       "Kor gammal er du?"
+      ],
+      [
+       "¡Qué alto eres!",
+       "Så høg du er!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når ein spør kva person det er, seier ein *¿quién?*: *¿Quién canta?* — Kven syng?"
+    },
+    {
+     "t": "text",
+     "s": "I spørsmål og utrop skriv ein *qué*, *cuál* og *cuánto* med aksentteikn."
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kva for eit er huset ditt?",
+       "¿Cuál es tu casa?"
+      ],
+      [
+       "Kva for nokre er nøklane dine?",
+       "¿Cuáles son tus llaves?"
+      ],
+      [
+       "Kva song syng du?",
+       "¿Qué canción cantas?"
+      ],
+      [
+       "Kva er telefonnummeret ditt?",
+       "¿Cuál es tu número de teléfono?"
+      ],
+      [
+       "Kva for ein (hund) føretrekkjer du, den store eller den vesle?",
+       "¿Cuál prefieres, el grande o el pequeño?"
+      ],
+      [
+       "Så lite huset er!",
+       "¡Qué pequeña es la casa!"
+      ],
+      [
+       "Så godt du teiknar!",
+       "¡Qué bien dibujas!"
+      ],
+      [
+       "For ein fin hage! (med *más*)",
+       "¡Qué jardín más bonito!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter leksjon 20"
+}

@@ -1,0 +1,389 @@
+{
+ "id": "pageWeather",
+ "title": "Vêret, svolt",
+ "subtitle": "hace frío, llueve, tengo hambre",
+ "intro": "På norsk seier vi «det er kaldt» og «eg er svolten». Her bruker ikkje spansk «å vere», men *hace* (gjer) og *tengo* (eg har).",
+ "sections": [
+  {
+   "title": "Tre måtar å seie det på",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "det er kaldt",
+       "*hace* + substantiv: korleis vêret er"
+      ],
+      [
+       "*llueve*",
+       "det regnar",
+       "eitt ord er nok"
+      ],
+      [
+       "*tengo hambre*",
+       "eg er svolten",
+       "*tener* + substantiv: korleis ein person kjenner seg"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy hace frío.",
+       "I dag er det kaldt."
+      ],
+      [
+       "Llueve mucho.",
+       "Det regnar mykje."
+      ],
+      [
+       "Tengo hambre.",
+       "Eg er svolten."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Glosar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el frío",
+       "kulden"
+      ],
+      [
+       "el calor",
+       "varmen"
+      ],
+      [
+       "el sol",
+       "sola"
+      ],
+      [
+       "el viento",
+       "vinden"
+      ],
+      [
+       "el tiempo",
+       "tida"
+      ],
+      [
+       "la niebla",
+       "skodda, tåka"
+      ],
+      [
+       "llover",
+       "regne",
+       "*llueve* — det regnar"
+      ],
+      [
+       "nevar",
+       "snø (falle snø)",
+       "*nieva* — det snør"
+      ],
+      [
+       "el invierno",
+       "vinteren"
+      ],
+      [
+       "la nube",
+       "skya"
+      ],
+      [
+       "el hambre",
+       "svolten (hokjønn på spansk)"
+      ],
+      [
+       "la sed",
+       "tørsten"
+      ],
+      [
+       "el sueño",
+       "søvnen, trøyttleiken"
+      ],
+      [
+       "el miedo",
+       "frykta, redsla"
+      ],
+      [
+       "la prisa",
+       "hastverket"
+      ],
+      [
+       "la razón",
+       "rett (i «å ha rett»); grunn"
+      ],
+      [
+       "frío, fría",
+       "kald"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hace* — korleis vêret er",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "det er kaldt"
+      ],
+      [
+       "*hace calor*",
+       "det er varmt"
+      ],
+      [
+       "*hace sol*",
+       "sola skin"
+      ],
+      [
+       "*hace viento*",
+       "det blæs"
+      ],
+      [
+       "*hace buen tiempo*",
+       "det er fint vêr"
+      ],
+      [
+       "*hace mal tiempo*",
+       "det er dårleg vêr"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Forma *hace* endrar seg ikkje her. *bueno* og *malo* mistar -o framfor *tiempo*: *buen tiempo*, *mal tiempo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué tiempo hace?",
+       "Korleis er vêret?"
+      ],
+      [
+       "En verano hace mucho calor.",
+       "Om sommaren er det svært varmt."
+      ],
+      [
+       "Hoy hace sol, pero también hace viento.",
+       "I dag skin sola, men det blæs også."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*llueve*, *nieva*, *hay niebla*",
+   "b": [
+    {
+     "t": "text",
+     "s": "«Å regne» heiter *llover*, «å snø» — *nevar*. Om vêret bruker ein berre éi form: *llueve* (det regnar), *nieva* (det snør). Om skodde og skyer seier ein *hay*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llueve y los niños están en casa.",
+       "Det regnar, og borna er heime."
+      ],
+      [
+       "En enero nieva mucho.",
+       "I januar snør det mykje."
+      ],
+      [
+       "Hay niebla en el bosque.",
+       "Det er skodde i skogen."
+      ],
+      [
+       "Hoy hay muchas nubes.",
+       "I dag er det mange skyer."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*tengo hambre* — eg er svolten",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*tener hambre*",
+       "vere svolten"
+      ],
+      [
+       "*tener sed*",
+       "vere tørst"
+      ],
+      [
+       "*tener sueño*",
+       "vere trøytt (søvnig)"
+      ],
+      [
+       "*tener frío*",
+       "fryse"
+      ],
+      [
+       "*tener calor*",
+       "vere varm (kjenne varme)"
+      ],
+      [
+       "*tener miedo*",
+       "vere redd"
+      ],
+      [
+       "*tener prisa*",
+       "ha det travelt"
+      ],
+      [
+       "*tener razón*",
+       "ha rett"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ein bøyer berre *tener*: *tengo, tienes, tiene* … Ordet etter endrar seg ikkje: Ein mann, ei kvinne og fleire personar seier det likt."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños tienen hambre.",
+       "Borna er svoltne."
+      ],
+      [
+       "¿Tienes sed?",
+       "Er du tørst?"
+      ],
+      [
+       "María tiene frío.",
+       "María frys."
+      ],
+      [
+       "Tenemos prisa.",
+       "Vi har det travelt."
+      ],
+      [
+       "Elena tiene razón.",
+       "Elena har rett."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "«Svært» heiter her *mucho* eller *mucha*, ikkje *muy*, fordi *frío*, *hambre*, *sed* er substantiv."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mucho*",
+       "*frío, calor, sol, viento, sueño, miedo*"
+      ],
+      [
+       "*mucha*",
+       "*hambre, sed, prisa, razón*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo mucho sueño.",
+       "Eg er svært trøytt. (søvnig)"
+      ],
+      [
+       "Pablo tiene mucha sed.",
+       "Pablo er svært tørst."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "Norsk «kald» uttrykkjer ein på spansk på tre måtar. Sjå på kven som frys, eller kva som er kaldt:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En la montaña hace frío.",
+       "På fjellet er det kaldt. (vêret)"
+      ],
+      [
+       "Tengo frío.",
+       "Eg frys. (ein person kjenner kulde)"
+      ],
+      [
+       "La sopa está fría.",
+       "Suppa er kald. (ein ting)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Soy frío* tyder ikkje «eg frys»: Slik seier ein om ein person som er kjølig mot andre."
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "I dag er det varmt.",
+       "Hoy hace calor."
+      ],
+      [
+       "Om vinteren er det svært kaldt.",
+       "En invierno hace mucho frío."
+      ],
+      [
+       "Det regnar og blæs.",
+       "Llueve y hace viento."
+      ],
+      [
+       "Eg er svært svolten.",
+       "Tengo mucha hambre."
+      ],
+      [
+       "Har de det travelt? (til vener)",
+       "¿Tenéis prisa?"
+      ],
+      [
+       "Bestefaren er trøytt. (søvnig)",
+       "El abuelo tiene sueño."
+      ],
+      [
+       "Du har rett.",
+       "Tienes razón."
+      ],
+      [
+       "Vatnet er kaldt.",
+       "El agua está fría."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter leksjon 20"
+}

@@ -1,0 +1,385 @@
+{
+ "id": "pageDoubt",
+ "title": "Tvil, ønske, kjensler, «sjølv om»",
+ "subtitle": "dudo que venga, ojalá venga, aunque llueva",
+ "intro": "Når du tviler, ønskjer noko eller seier kva du føler, skiftar verbet ofte form på spansk.",
+ "sections": [
+  {
+   "title": "Faktum eller ikkje?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når du seier noko som eit faktum, bruker du den vanlege forma: *viene*. Når du tviler, ønskjer noko eller seier kva du føler om det, bruker du konjunktiv (*subjuntivo*): *venga*. Korleis ein lagar denne forma, lærer du på sida «Eg vil at du skal …»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que Pablo viene hoy.",
+       "Eg trur at Pablo kjem i dag."
+      ],
+      [
+       "No creo que Pablo venga hoy.",
+       "Eg trur ikkje at Pablo kjem i dag."
+      ],
+      [
+       "Siento que Pablo no venga hoy.",
+       "Det er synd at Pablo ikkje kjem i dag."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*venga* kan gjelde både notid og framtid, akkurat som norsk «kjem»: «kjem no» eller «kjem i morgon»."
+    }
+   ]
+  },
+  {
+   "title": "Glosar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dudar",
+       "tvile"
+      ],
+      [
+       "creer",
+       "tru"
+      ],
+      [
+       "sentir → *siento*",
+       "føle; vere lei for"
+      ],
+      [
+       "alegrarse de",
+       "glede seg over"
+      ],
+      [
+       "tener miedo de",
+       "vere redd for"
+      ],
+      [
+       "seguro, segura",
+       "sikker"
+      ],
+      [
+       "es verdad",
+       "det er sant"
+      ],
+      [
+       "posible",
+       "mogleg"
+      ],
+      [
+       "quizás, tal vez",
+       "kanskje"
+      ],
+      [
+       "a lo mejor",
+       "kanskje"
+      ],
+      [
+       "ojalá",
+       "berre … (om eit ønske), forhåpentlegvis"
+      ],
+      [
+       "aunque",
+       "sjølv om"
+      ],
+      [
+       "llover → *llueve*, *llueva*",
+       "regne"
+      ],
+      [
+       "hace buen tiempo",
+       "det er fint vêr"
+      ],
+      [
+       "mañana",
+       "i morgon"
+      ],
+      [
+       "la tienda",
+       "butikken"
+      ],
+      [
+       "cansado, cansada",
+       "sliten, trøytt"
+      ],
+      [
+       "siempre",
+       "alltid"
+      ],
+      [
+       "abierto, abierta",
+       "open"
+      ],
+      [
+       "su",
+       "hans, hennar; sin"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tvil: *dudo que*, *no creo que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dudo que*",
+       "eg tviler på at"
+      ],
+      [
+       "*no creo que*",
+       "eg trur ikkje at"
+      ],
+      [
+       "*es posible que*",
+       "det er mogleg at"
+      ],
+      [
+       "*no es verdad que*",
+       "det er ikkje sant at"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Dudo que la tienda esté abierta.",
+       "Eg tviler på at butikken er open."
+      ],
+      [
+       "No creo que llueva mañana.",
+       "Eg trur ikkje at det regnar i morgon."
+      ],
+      [
+       "Es posible que el abuelo esté enfermo.",
+       "Det er mogleg at bestefaren er sjuk."
+      ],
+      [
+       "No es verdad que Ana viva en Sevilla.",
+       "Det er ikkje sant at Ana bur i Sevilla."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når du er sikker, blir den vanlege forma ståande. Ho kjem etter *creo que*, *es verdad que*, *estoy seguro de que*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que el abuelo está enfermo.",
+       "Eg trur at bestefaren er sjuk."
+      ],
+      [
+       "Estoy seguro de que Ana vive en Madrid.",
+       "Eg er sikker på at Ana bur i Madrid. (ei kvinne seier *segura*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Etter *quizás* og *tal vez* passar begge formene; med konjunktiv høyrest det litt meir usikkert ut. Etter *a lo mejor* bruker ein den vanlege forma."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quizás venga Elena.",
+       "Kanskje Elena kjem."
+      ],
+      [
+       "A lo mejor viene Elena.",
+       "Kanskje Elena kjem."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ønske: *ojalá*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*ojalá* tyder «berre …!» eller «forhåpentlegvis». Etter det bruker ein konjunktiv. Ordet *que* kan ein ta med eller sløyfe: *ojalá venga* og *ojalá que venga* tyder det same."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga buen tiempo mañana!",
+       "Berre det blir fint vêr i morgon!"
+      ],
+      [
+       "¡Ojalá encuentres la llave!",
+       "Berre du finn nøkkelen!"
+      ],
+      [
+       "Ojalá la abuela esté mejor.",
+       "Forhåpentlegvis er bestemora betre."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kjensler: *siento que*, *me alegro de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Her bruker ein konjunktiv også om noko som verkeleg skjer. Det viktigaste er ikkje sjølve faktumet, men kva du føler om det."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siento que*",
+       "det er synd at"
+      ],
+      [
+       "*me alegro de que*",
+       "eg er glad for at"
+      ],
+      [
+       "*me gusta que*",
+       "eg likar at"
+      ],
+      [
+       "*tengo miedo de que*",
+       "eg er redd for at"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Siento que estés enfermo.",
+       "Det er synd at du er sjuk."
+      ],
+      [
+       "Me alegro de que estéis aquí.",
+       "Eg er glad for at de er her."
+      ],
+      [
+       "Me gusta que me escribas cartas.",
+       "Eg likar at du skriv brev til meg."
+      ],
+      [
+       "Tengo miedo de que el perro salga a la calle.",
+       "Eg er redd for at hunden skal gå ut på gata."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når begge delane gjeld same personen, er det vanlegvis nok med grunnform utan *que*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me alegro de estar aquí.",
+       "Eg er glad for å vere her."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*aunque*: «sjølv om det er …» og «sjølv om det skulle …»",
+   "b": [
+    {
+     "t": "text",
+     "s": "Med den vanlege forma fortel *aunque* om eit faktum: «sjølv om det regnar». Med konjunktiv veit vi vanlegvis ikkje om det er eller blir slik. Norsk har «sjølv om» i begge tilfella, men kan vise skilnaden med «skulle»: «sjølv om det skulle regne»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque llueve, voy a la playa.",
+       "Sjølv om det regnar, går eg på stranda."
+      ],
+      [
+       "Aunque mañana llueva, voy a la playa.",
+       "Sjølv om det skulle regne i morgon, går eg på stranda."
+      ],
+      [
+       "Aunque está cansado, Luis trabaja.",
+       "Sjølv om Luis er sliten, arbeider han."
+      ],
+      [
+       "Aunque esté cansado, Luis siempre ayuda a su madre.",
+       "Sjølv om Luis skulle vere sliten, hjelper han alltid mora si."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "På norsk er verbet likt i «eg trur at han kjem» og «eg trur ikkje at han kjem». På spansk skiftar forma: *creo que viene*, men *no creo que venga*."
+    },
+    {
+     "t": "text",
+     "s": "*siento que* kan også tyde «eg føler at». Då bruker ein den vanlege forma: *Siento que estás cansado.* — Eg føler at du er sliten. Med *estés* ville det tyde «det er synd at du er sliten»."
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Eg tviler på at Pablo er heime.",
+       "Dudo que Pablo esté en casa."
+      ],
+      [
+       "Eg trur ikkje at det er sant.",
+       "No creo que sea verdad."
+      ],
+      [
+       "Eg trur at det er sant.",
+       "Creo que es verdad."
+      ],
+      [
+       "Berre det ikkje regnar i morgon!",
+       "¡Ojalá no llueva mañana!"
+      ],
+      [
+       "Det er synd at du ikkje kan kome.",
+       "Siento que no puedas venir."
+      ],
+      [
+       "Eg er glad for at du har det bra.",
+       "Me alegro de que estés bien."
+      ],
+      [
+       "Det er mogleg at María arbeider i dag.",
+       "Es posible que María trabaje hoy."
+      ],
+      [
+       "Sjølv om det skulle regne, går vi til skogen. (presens i andre del)",
+       "Aunque llueva, vamos al bosque."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter sida «Eg vil at du skal …»"
+}

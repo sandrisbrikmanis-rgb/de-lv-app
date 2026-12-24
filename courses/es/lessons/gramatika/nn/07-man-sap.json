@@ -1,0 +1,354 @@
+{
+ "id": "pageLikeGustar",
+ "title": "Eg har vondt, det interesserer meg",
+ "subtitle": "me duele, me interesa",
+ "intro": "Ordet *gustar* kjenner du alt: *me gusta la sopa* — eg likar suppa. Fleire andre nyttige ord bruker ein på nøyaktig same måten.",
+ "sections": [
+  {
+   "title": "Akkurat som *me gusta*",
+   "b": [
+    {
+     "t": "text",
+     "s": "På norsk seier vi «eg har vondt i hovudet», og personen er subjekt. På spansk er det hovudet som gjer vondt, og det gjer vondt for meg: *me duele la cabeza*. Verbet rettar seg etter det som gjer vondt eller interesserer, ikkje etter personen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me duele la cabeza.",
+       "Eg har vondt i hovudet."
+      ],
+      [
+       "Me duelen los pies.",
+       "Eg har vondt i føtene."
+      ],
+      [
+       "¿Te interesa este libro?",
+       "Interesserer denne boka deg?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Glosar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doler (duele, duelen)",
+       "gjere vondt"
+      ],
+      [
+       "interesar",
+       "interessere"
+      ],
+      [
+       "encantar",
+       "like svært godt, elske"
+      ],
+      [
+       "importar",
+       "vere viktig, ha noko å seie"
+      ],
+      [
+       "parecer (parece, parecen)",
+       "synast, verke"
+      ],
+      [
+       "faltar",
+       "mangle"
+      ],
+      [
+       "quedar bien",
+       "passe, kle"
+      ],
+      [
+       "quedar grande, pequeño",
+       "vere for stor, for liten"
+      ],
+      [
+       "la barriga",
+       "magen"
+      ],
+      [
+       "el deporte",
+       "sporten, idretten"
+      ],
+      [
+       "la música",
+       "musikken"
+      ],
+      [
+       "la película",
+       "filmen"
+      ],
+      [
+       "la idea",
+       "ideen"
+      ],
+      [
+       "el dinero",
+       "pengane"
+      ],
+      [
+       "el vestido",
+       "kjolen"
+      ],
+      [
+       "la camisa",
+       "skjorta"
+      ],
+      [
+       "los pantalones",
+       "buksa"
+      ],
+      [
+       "los zapatos",
+       "skorne"
+      ],
+      [
+       "el vino",
+       "vinen"
+      ],
+      [
+       "aburrido, aburrida",
+       "keisam"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Korleis lagar ein forma?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "til kven?",
+      "éin ting",
+      "fleire ting"
+     ],
+     "rows": [
+      [
+       "a mí",
+       "me",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ti",
+       "te",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a él / a ella",
+       "le",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a nosotros",
+       "nos",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a vosotros",
+       "os",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ellos / a ellas",
+       "les",
+       "duele",
+       "duelen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*me, te, le* … må vere med, men *a mí, a ti* … legg ein berre til når ein vil framheve eller samanlikne. Når personen er nemnd, set ein *a* framfor, og *le* eller *les* blir vanlegvis ståande. *le* og *les* bruker ein også i høfleg tiltale: *¿Le duele la cabeza?* — Har De vondt i hovudet?"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A Pablo le duele la pierna.",
+       "Pablo har vondt i beinet."
+      ],
+      [
+       "A los niños les encanta la música.",
+       "Borna elskar musikk."
+      ],
+      [
+       "A mí me interesa el deporte, pero a ella no.",
+       "Eg er interessert i sport, men det er ikkje ho."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* står framfor *me, te, le*: *No me duele nada.* — Eg har ikkje vondt nokon stad."
+    }
+   ]
+  },
+  {
+   "title": "Interesserer, likar, manglar, synest",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me interesa*",
+       "det interesserer meg"
+      ],
+      [
+       "*me encanta*",
+       "eg likar det svært godt"
+      ],
+      [
+       "*me importa*",
+       "det er viktig for meg, eg bryr meg om det"
+      ],
+      [
+       "*me parece*",
+       "eg synest"
+      ],
+      [
+       "*me falta*",
+       "eg manglar"
+      ],
+      [
+       "*me da igual*",
+       "det er det same for meg"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me encanta cantar.",
+       "Eg elskar å syngje."
+      ],
+      [
+       "Nos falta dinero.",
+       "Vi manglar pengar."
+      ],
+      [
+       "La película me parece aburrida.",
+       "Eg synest filmen er keisam."
+      ],
+      [
+       "¿Vino o agua? — Me da igual.",
+       "Vin eller vatn? — Det er det same for meg."
+      ],
+      [
+       "Me parece que Ana está enferma.",
+       "Det verkar for meg som om Ana er sjuk."
+      ],
+      [
+       "No me importa el dinero.",
+       "Pengar er ikkje viktige for meg."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når det følgjer eit verb i grunnform, bruker ein eintal: *me encanta cantar*. Til *encantar* legg ein ikkje *mucho*, fordi det alt tyder «like svært godt»."
+    }
+   ]
+  },
+  {
+   "title": "Passar, for stor, for liten",
+   "b": [
+    {
+     "t": "text",
+     "s": "Om klede og sko seier ein *me queda, me quedan*. Adjektivet rettar seg etter tingen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Este vestido te queda muy bien.",
+       "Denne kjolen kler deg svært godt."
+      ],
+      [
+       "Los zapatos me quedan pequeños.",
+       "Skorne er for små for meg."
+      ],
+      [
+       "La camisa le queda grande.",
+       "Skjorta er for stor for han."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "På norsk heiter det «han» både i «det interesserer han» og «dei ser han». På spansk bruker ein med desse verba alltid rekkja *me, te, le, nos, os, les*. Derfor heiter «det interesserer han» *le interesa*, ikkje *lo interesa*."
+    },
+    {
+     "t": "text",
+     "s": "Ved kroppsdelar bruker ein artikkelen: *me duele la cabeza*, ikkje *me duele mi cabeza*. Kven som har vondt, viser *me* frå før."
+    },
+    {
+     "t": "text",
+     "s": "«Eg også» heiter i slike setningar *a mí también*, og «ikkje eg heller» — *a mí tampoco*."
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Eg har vondt i magen.",
+       "Me duele la barriga."
+      ],
+      [
+       "Har du vondt i hendene?",
+       "¿Te duelen las manos?"
+      ],
+      [
+       "Bestefaren har vondt i ryggen.",
+       "Al abuelo le duele la espalda."
+      ],
+      [
+       "Denne byen interesserer oss.",
+       "Nos interesa esta ciudad."
+      ],
+      [
+       "María elskar blomar. (med *encantar*)",
+       "A María le encantan las flores."
+      ],
+      [
+       "Eg synest det er ein god idé. (med *parecer*)",
+       "Me parece una buena idea."
+      ],
+      [
+       "Eg manglar to bøker.",
+       "Me faltan dos libros."
+      ],
+      [
+       "Buksa er for stor for meg.",
+       "Los pantalones me quedan grandes."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter leksjon 19"
+}

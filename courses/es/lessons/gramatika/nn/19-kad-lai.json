@@ -1,0 +1,343 @@
+{
+ "id": "pageWhenSoThat",
+ "title": "Når, for at, før",
+ "subtitle": "cuando, para que, antes de que",
+ "intro": "Konjunktiv bruker ein også etter «når» dersom det gjeld framtida, og etter «for at» og «før» dersom det er nokon andre som gjer den andre handlinga.",
+ "sections": [
+  {
+   "title": "Kort oversyn",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cuando*",
+       "når",
+       "konjunktiv dersom det enno ikkje har skjedd"
+      ],
+      [
+       "*para que*",
+       "for at",
+       "konjunktiv"
+      ],
+      [
+       "*antes de que*",
+       "før",
+       "konjunktiv"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando llegues a casa, llámame.",
+       "Ring meg når du kjem heim."
+      ],
+      [
+       "Hablo despacio para que me entiendas.",
+       "Eg snakkar sakte for at du skal forstå meg."
+      ],
+      [
+       "Vamos a casa antes de que llueva.",
+       "Lat oss gå heim før det byrjar å regne."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Glosar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cuando",
+       "då, når"
+      ],
+      [
+       "para que",
+       "for at"
+      ],
+      [
+       "antes de",
+       "før"
+      ],
+      [
+       "hasta que",
+       "til, inntil"
+      ],
+      [
+       "en cuanto",
+       "så snart"
+      ],
+      [
+       "el tiempo",
+       "tida"
+      ],
+      [
+       "llámame",
+       "ring meg"
+      ],
+      [
+       "entender",
+       "forstå"
+      ],
+      [
+       "llover",
+       "regne"
+      ],
+      [
+       "lavarse",
+       "vaske seg"
+      ],
+      [
+       "esperar",
+       "vente"
+      ],
+      [
+       "encender la lámpara",
+       "slå på lampa"
+      ],
+      [
+       "mañana",
+       "i morgon"
+      ],
+      [
+       "empezar",
+       "byrje"
+      ],
+      [
+       "terminar",
+       "bli ferdig, avslutte"
+      ],
+      [
+       "vámonos",
+       "lat oss gå (av stad)"
+      ],
+      [
+       "escríbeme",
+       "skriv til meg"
+      ],
+      [
+       "la música",
+       "musikken"
+      ],
+      [
+       "ir a dormir",
+       "gå og leggje seg"
+      ],
+      [
+       "oír → oiga",
+       "høyre"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Former du treng her",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*llegar*",
+      "*volver*",
+      "*poder*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "tú",
+       "llegues",
+       "vuelvas",
+       "puedas"
+      ],
+      [
+       "él / ella",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "nosotros",
+       "lleguemos",
+       "volvamos",
+       "podamos"
+      ],
+      [
+       "vosotros",
+       "lleguéis",
+       "volváis",
+       "podáis"
+      ],
+      [
+       "ellos / ellas",
+       "lleguen",
+       "vuelvan",
+       "puedan"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dei andre formene finn du på sida «Eg vil at du skal …»."
+    }
+   ]
+  },
+  {
+   "title": "*cuando* — når",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når noko skjer vanlegvis eller kvar gong, bruker ein vanleg presens etter *cuando*. Når det enno ikkje har skjedd, bruker ein konjunktiv. På norsk er det presens i begge tilfella: «når eg kjem»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando tengo tiempo, leo.",
+       "Når eg har tid, les eg."
+      ],
+      [
+       "Cuando tenga tiempo, te ayudo.",
+       "Når eg får tid, hjelper eg deg."
+      ],
+      [
+       "Cuando vuelva Pablo, comemos.",
+       "Når Pablo kjem tilbake, et vi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "På same måten bruker ein *en cuanto* (så snart) og *hasta que* (til, inntil)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En cuanto llegue Ana, empezamos.",
+       "Så snart Ana kjem, byrjar vi."
+      ],
+      [
+       "Espera aquí hasta que vuelva.",
+       "Vent her til eg kjem tilbake."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I spørsmål har *¿cuándo?* aksentteikn, og etter det bruker ein ikkje denne forma: *¿Cuándo vienes?* — Når kjem du?"
+    }
+   ]
+  },
+  {
+   "title": "*para que* — for at",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ein person gjer noko for at ein annan skal kunne gjere noko anna. Når det er same personen som gjer begge delar, er det nok med *para* + grunnform."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Enciendo la lámpara para que puedas leer.",
+       "Eg slår på lampa for at du skal kunne lese."
+      ],
+      [
+       "Enciendo la lámpara para leer.",
+       "Eg slår på lampa for å lese."
+      ],
+      [
+       "Abro la puerta para que salga el gato.",
+       "Eg opnar døra for at katten skal kome ut."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*antes de que* — før",
+   "b": [
+    {
+     "t": "text",
+     "s": "Også her: ein annan person — *antes de que* + konjunktiv, same personen — *antes de* + grunnform."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cierra la ventana antes de que entre el gato.",
+       "Lat att vindauget før katten kjem inn."
+      ],
+      [
+       "Limpiamos la cocina antes de que vuelva mamá.",
+       "Vi gjer reint på kjøkenet før mamma kjem tilbake."
+      ],
+      [
+       "Me lavo las manos antes de comer.",
+       "Eg vaskar hendene før eg et."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "*cuando* og *si* er ulike: Etter *si* (dersom) blir vanleg presens ståande. *Si tengo tiempo, te ayudo.* — Dersom eg har tid, hjelper eg deg. *Cuando tenga tiempo, te ayudo.* — Når eg får tid, hjelper eg deg."
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Skriv til meg når du er heime. (ein gong i framtida)",
+       "Cuando estés en casa, escríbeme."
+      ],
+      [
+       "Når eg er heime, høyrer eg på musikk. (vanlegvis)",
+       "Cuando estoy en casa, escucho música."
+      ],
+      [
+       "Eg gjev deg denne boka for at du skal studere.",
+       "Te doy este libro para que estudies."
+      ],
+      [
+       "Lat oss gå før læraren kjem. (med *irse*)",
+       "Vámonos antes de que llegue el profesor."
+      ],
+      [
+       "Så snart eg er ferdig, ringjer eg deg.",
+       "En cuanto termine, te llamo."
+      ],
+      [
+       "Bestemora snakkar høgt for at bestefaren skal høyre henne.",
+       "La abuela habla en voz alta para que el abuelo la oiga."
+      ],
+      [
+       "Eg lèt att døra før eg går og legg meg.",
+       "Cierro la puerta antes de ir a dormir."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter sida «Eg vil at du skal …»"
+}

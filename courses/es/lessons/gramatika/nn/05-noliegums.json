@@ -1,0 +1,348 @@
+{
+ "id": "pageNegation",
+ "title": "Ingen, ingenting, aldri, heller ikkje",
+ "subtitle": "nadie, nada, nunca, tampoco",
+ "intro": "På norsk held det med eitt nektande ord: «ingen kjem». På spansk kan det vere to i same setninga. Her lærer du når du treng ordet *no*.",
+ "sections": [
+  {
+   "title": "Dei viktigaste orda",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nadie*",
+       "ingen",
+       "om personar"
+      ],
+      [
+       "*nada*",
+       "ingenting, ikkje noko",
+       "om ting"
+      ],
+      [
+       "*nunca*",
+       "aldri"
+      ],
+      [
+       "*ninguno, ninguna*",
+       "ingen, inga, inkje",
+       "av ei bestemt gruppe"
+      ],
+      [
+       "*tampoco*",
+       "heller ikkje"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No hay nadie en casa.",
+       "Det er ingen heime."
+      ],
+      [
+       "No quiero nada.",
+       "Eg vil ikkje ha noko."
+      ],
+      [
+       "Luis no canta nunca.",
+       "Luis syng aldri."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Glosar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguien",
+       "nokon"
+      ],
+      [
+       "algo",
+       "noko"
+      ],
+      [
+       "también",
+       "også"
+      ],
+      [
+       "todavía",
+       "enno, framleis"
+      ],
+      [
+       "ya no",
+       "ikkje lenger"
+      ],
+      [
+       "todavía no",
+       "ikkje enno"
+      ],
+      [
+       "la carne",
+       "kjøtet"
+      ],
+      [
+       "el tiempo",
+       "tida"
+      ],
+      [
+       "la verdad",
+       "sanninga"
+      ],
+      [
+       "saber (yo sé)",
+       "vite (eg veit)"
+      ],
+      [
+       "conocer (yo conozco)",
+       "kjenne (eg kjenner)"
+      ],
+      [
+       "mis",
+       "mine"
+      ],
+      [
+       "fumar",
+       "røykje"
+      ],
+      [
+       "dormir",
+       "sove"
+      ],
+      [
+       "el bebé",
+       "babyen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Når treng ein *no*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når *nadie, nada, nunca, ninguno* eller *tampoco* står etter verbet, må ein ha *no* framfor verbet. Når dei står framfor verbet, bruker ein ikkje *no*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*No viene nadie.*",
+       "Ingen kjem.",
+       "*no* + verb + *nadie*"
+      ],
+      [
+       "*Nadie viene.*",
+       "Ingen kjem.",
+       "*nadie* + verb, utan *no*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Nunca como carne.",
+       "Eg et aldri kjøt."
+      ],
+      [
+       "No como carne nunca.",
+       "Eg et aldri kjøt."
+      ],
+      [
+       "Nadie sabe la verdad.",
+       "Ingen veit sanninga."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* som objekt («ikkje noko») står vanlegvis etter verbet: *No veo nada.* — Eg ser ikkje noko."
+    },
+    {
+     "t": "text",
+     "s": "Det kan også vere fleire slike ord i same setninga: *Nunca dice nada.* — Han seier aldri noko."
+    }
+   ]
+  },
+  {
+   "title": "*nadie, nada, ninguno*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når «ingen» er objekt, set ein *a* framfor *nadie*, akkurat som framfor andre personar."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No conozco a nadie aquí.",
+       "Eg kjenner ingen her."
+      ],
+      [
+       "No le digo nada a nadie.",
+       "Eg seier ikkje noko til nokon."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*ninguno, ninguna* seier ein når det gjeld ei bestemt gruppe: ingen av dei. Framfor eit hankjønnsord heiter det *ningún* (leksjon 11)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ninguno de mis amigos fuma.",
+       "Ingen av venene mine røykjer."
+      ],
+      [
+       "No conozco a ninguna de estas mujeres.",
+       "Eg kjenner ingen av desse kvinnene."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* kan også tyde «slett ikkje»: *No me gusta nada.* — Eg likar det slett ikkje."
+    }
+   ]
+  },
+  {
+   "title": "*también* og *tampoco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*también* — også, *tampoco* — heller ikkje. *también no* seier ein ikkje i denne tydinga."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo tiempo. — Yo tampoco.",
+       "Eg har ikkje tid. — Ikkje eg heller."
+      ],
+      [
+       "Pablo no viene y Ana tampoco.",
+       "Pablo kjem ikkje, og ikkje Ana heller."
+      ],
+      [
+       "Yo tampoco lo sé.",
+       "Eg veit det heller ikkje."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "På ei setning med *me gusta* svarar ein *a mí también* eller *a mí tampoco*, ikkje *yo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me gusta esta sopa. — A mí tampoco.",
+       "Eg likar ikkje denne suppa. — Ikkje eg heller."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*todavía no* og *ya no*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*todavía no*",
+       "ikkje enno",
+       "det har enno ikkje byrja eller hendt"
+      ],
+      [
+       "*ya no*",
+       "ikkje lenger",
+       "før var det slik, no er det ikkje det"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé todavía no habla.",
+       "Babyen snakkar ikkje enno."
+      ],
+      [
+       "El abuelo ya no trabaja.",
+       "Bestefaren arbeider ikkje lenger."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når *nadie* står framfor verbet, er det nekting nok, akkurat som «ingen» på norsk. Derfor er *Nadie no viene* feil i denne tydinga. Rett: *Nadie viene* eller *No viene nadie*."
+    },
+    {
+     "t": "text",
+     "s": "I ei nektande setning kan «nokon» og «noko» bli ståande på norsk («ikkje noko»), men på spansk skiftar ordet: *alguien* → *nadie*, *algo* → *nada*. *¿Ves algo? — No, no veo nada.* — Ser du noko? — Nei, eg ser ikkje noko."
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Det er ingen på tunet.",
+       "No hay nadie en el patio."
+      ],
+      [
+       "Ho røykjer aldri. (byrj med *nunca*)",
+       "Nunca fuma."
+      ],
+      [
+       "Eg gjer ikkje noko i dag.",
+       "Hoy no hago nada."
+      ],
+      [
+       "Ingen arbeider. (byrj med *nadie*)",
+       "Nadie trabaja."
+      ],
+      [
+       "Eg hjelper ingen.",
+       "No ayudo a nadie."
+      ],
+      [
+       "María vil ikkje syngje. Ikkje eg heller.",
+       "María no quiere cantar. Yo tampoco."
+      ],
+      [
+       "Borna søv ikkje enno.",
+       "Los niños todavía no duermen."
+      ],
+      [
+       "Vi bur ikkje her lenger.",
+       "Ya no vivimos aquí."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter leksjon 20"
+}

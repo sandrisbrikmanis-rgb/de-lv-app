@@ -1,0 +1,363 @@
+{
+ "id": "pagePossessives",
+ "title": "Min, din, hans",
+ "subtitle": "mi, tu, su, mío",
+ "intro": "Eigedomsorda viser kven som eig noko. Spansk har ei kort form framfor substantivet og ei lang form som kan stå åleine.",
+ "sections": [
+  {
+   "title": "Kort og lang form",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mi libro*",
+       "boka mi",
+       "kort form: framfor substantivet"
+      ],
+      [
+       "*El libro es mío.*",
+       "Boka er mi.",
+       "lang form: det står ikkje noko substantiv etter"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano vive en Riga.",
+       "Broren min bur i Riga."
+      ],
+      [
+       "¿Dónde está tu mochila?",
+       "Kvar er skulesekken din?"
+      ],
+      [
+       "Este bolígrafo es mío.",
+       "Denne pennen er min."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Glosar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "los padres",
+       "foreldra"
+      ],
+      [
+       "el abrigo",
+       "kåpa, frakken"
+      ],
+      [
+       "el paraguas",
+       "paraplyen"
+      ],
+      [
+       "las gafas",
+       "brillene"
+      ],
+      [
+       "la maleta",
+       "kofferten"
+      ],
+      [
+       "el vecino, la vecina",
+       "naboen (mann, kvinne)"
+      ],
+      [
+       "el nombre",
+       "namnet (på ein person)"
+      ],
+      [
+       "nuevo, nueva",
+       "ny (om ting)"
+      ],
+      [
+       "simpático, simpática",
+       "hyggjeleg"
+      ],
+      [
+       "¿de quién?",
+       "kven sin?, kven eig …?"
+      ],
+      [
+       "¿cuál?",
+       "kva for ein?, kva?"
+      ],
+      [
+       "los hijos",
+       "borna (søner og døtrer); også sønene"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mi, tu, su* — framfor substantivet",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "éin ting",
+      "fleire ting"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mi",
+       "mis"
+      ],
+      [
+       "tú",
+       "tu",
+       "tus"
+      ],
+      [
+       "él / ella",
+       "su",
+       "sus"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "su",
+       "sus"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Endinga *-s* viser at det er fleire ting, ikkje at det er fleire eigarar: *su libro* — boka hans, hennar eller deira, *sus libros* — bøkene hans, hennar eller deira."
+    },
+    {
+     "t": "text",
+     "s": "Berre *nuestro* og *vuestro* endrar seg etter kjønn, og dei rettar seg etter tingen: *nuestro coche*, *nuestra casa*. Ein set ikkje artikkel framfor: *mi casa*, ikkje *la mi casa*, sjølv om norsk har bunden form i «huset mitt»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mis padres trabajan mucho.",
+       "Foreldra mine arbeider mykje."
+      ],
+      [
+       "Tus amigos son muy simpáticos.",
+       "Venene dine er svært hyggjelege."
+      ],
+      [
+       "Nuestra casa es pequeña.",
+       "Huset vårt er lite."
+      ],
+      [
+       "¿Vuestros hijos van a la escuela?",
+       "Går borna dykkar på skulen? (til vener)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I Mexico bruker ein ikkje *vosotros*, og derfor seier ein *su* der i staden for *vuestro*."
+    }
+   ]
+  },
+  {
+   "title": "*su* — hans, hennar, deira eller Dykkar",
+   "b": [
+    {
+     "t": "text",
+     "s": "*su* kan tyde svært mykje. Vanlegvis skjønar ein tydinga ut frå samtalen. Når det må vere tydelegare, seier ein *de él, de ella, de ellos, de usted* eller nemner personen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Señora García, ¿es este su abrigo?",
+       "Fru García, er dette kåpa Dykkar?"
+      ],
+      [
+       "Luis y Ana viven aquí. La casa es de ella.",
+       "Luis og Ana bur her. Huset er hennar."
+      ],
+      [
+       "El coche de Pablo es nuevo.",
+       "Bilen til Pablo er ny."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mío, tuyo, suyo* — utan substantiv etter",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "éin ting",
+      "fleire ting"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mío, mía",
+       "míos, mías"
+      ],
+      [
+       "tú",
+       "tuyo, tuya",
+       "tuyos, tuyas"
+      ],
+      [
+       "él / ella",
+       "suyo, suya",
+       "suyos, suyas"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "suyo, suya",
+       "suyos, suyas"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Desse formene rettar seg etter tingen i kjønn og tal: *el abrigo es mío*, *la maleta es mía*, *las gafas son mías*. Etter *ser* bruker ein vanlegvis ikkje artikkel."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Es tuyo este paraguas?",
+       "Er denne paraplyen din?"
+      ],
+      [
+       "Estas llaves no son mías.",
+       "Desse nøklane er ikkje mine."
+      ],
+      [
+       "Mi coche es rojo y el tuyo es azul.",
+       "Bilen min er raud, og din er blå."
+      ],
+      [
+       "Elena es amiga mía.",
+       "Elena er ei venninne av meg. (ei av venninnene mine)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med artikkel tyder det «min, din» om noko ein ikkje nemner ein gong til: *el mío, la mía, los tuyos*. Den lange forma kan også stå etter substantivet: *un amigo mío* — ein ven av meg."
+    }
+   ]
+  },
+  {
+   "title": "Kven eig det?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ein spør *¿De quién es …?* når det er éin ting, og *¿De quién son …?* når det er fleire. I svaret seier ein *Es de* + person eller *Es mío*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿De quién es este abrigo? — Es de mi hermana.",
+       "Kven eig denne kåpa? — Det er kåpa til systera mi."
+      ],
+      [
+       "¿De quién son estas gafas? — Son mías.",
+       "Kven eig desse brillene? — Dei er mine."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "Spansk har ikkje noko eige ord for «sin, si, sitt, sine». Ein seier *mi, tu, su* etter kven som gjer noko: *Busco mi libro.* — Eg leitar etter boka mi. *Pablo busca su libro.* — Pablo leitar etter boka si (eller boka til ein annan — det skjønar ein av samtalen)."
+    },
+    {
+     "t": "text",
+     "s": "Om kroppsdelar og klede ein har på seg, bruker ein ofte artikkelen, ikkje *mi*: *Levanto la mano.* — Eg lyftar handa (mi)."
+    },
+    {
+     "t": "text",
+     "s": "Aksentteiknet endrar tydinga: *tu* — din, *tú* — du; *mi* — min, *mí* — meg (etter preposisjon: *para mí*)."
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Systera mi arbeider på ein skule.",
+       "Mi hermana trabaja en una escuela."
+      ],
+      [
+       "Kvar er nøklane dine?",
+       "¿Dónde están tus llaves?"
+      ],
+      [
+       "Naboane våre er hyggjelege.",
+       "Nuestros vecinos son simpáticos."
+      ],
+      [
+       "Kva er namnet ditt?",
+       "¿Cuál es tu nombre?"
+      ],
+      [
+       "Denne kofferten er ikkje min.",
+       "Esta maleta no es mía."
+      ],
+      [
+       "Kven eig denne skulesekken?",
+       "¿De quién es esta mochila?"
+      ],
+      [
+       "Det er skulesekken til Pablo.",
+       "Es la mochila de Pablo."
+      ],
+      [
+       "María skriv til mora si.",
+       "María le escribe a su madre."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter leksjon 20"
+}

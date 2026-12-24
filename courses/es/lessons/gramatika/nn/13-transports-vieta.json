@@ -1,0 +1,382 @@
+{
+ "id": "pageTransport",
+ "title": "Transport og stad",
+ "subtitle": "en coche, en casa de Ana, lejos de",
+ "intro": "Å reise med bil, å vere hos Ana, å bu langt frå byen: Her er den spanske preposisjonen ofte ein annan enn den norske.",
+ "sections": [
+  {
+   "title": "Med kva, hos kven, kor langt",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Voy a la escuela en autobús.",
+       "Eg tek bussen til skulen."
+      ],
+      [
+       "Estoy en casa de Ana.",
+       "Eg er heime hos Ana."
+      ],
+      [
+       "La escuela está lejos del río.",
+       "Skulen ligg langt frå elva."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Glosar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el autobús",
+       "bussen"
+      ],
+      [
+       "el tren",
+       "toget"
+      ],
+      [
+       "el avión",
+       "flyet"
+      ],
+      [
+       "la bicicleta, la bici",
+       "sykkelen"
+      ],
+      [
+       "el trabajo",
+       "arbeidet, jobben"
+      ],
+      [
+       "la estación",
+       "stasjonen"
+      ],
+      [
+       "el hotel",
+       "hotellet"
+      ],
+      [
+       "la tienda",
+       "butikken"
+      ],
+      [
+       "viajar",
+       "reise"
+      ],
+      [
+       "dormir",
+       "sove",
+       "*duermo*, *duerme*"
+      ],
+      [
+       "el médico",
+       "legen"
+      ],
+      [
+       "mañana",
+       "i morgon"
+      ],
+      [
+       "mi",
+       "min, mi, mitt"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kva reiser ein med? — *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en coche*",
+       "med bil"
+      ],
+      [
+       "*en autobús*",
+       "med buss"
+      ],
+      [
+       "*en tren*",
+       "med tog"
+      ],
+      [
+       "*en avión*",
+       "med fly"
+      ],
+      [
+       "*en bici*",
+       "med sykkel"
+      ],
+      [
+       "*a pie*",
+       "til fots"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Transportmiddelet nemner ein vanlegvis med *en* og utan artikkel. *ir* tyder både «gå» og «køyre, dra»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis va al trabajo en bici.",
+       "Luis syklar til jobben."
+      ],
+      [
+       "Viajamos a España en avión.",
+       "Vi reiser til Spania med fly."
+      ],
+      [
+       "Los niños van a la escuela a pie.",
+       "Borna går til skulen til fots."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når det gjeld ein bestemt bil, bruker ein artikkel: *en el coche de Ana* — med bilen til Ana."
+    },
+    {
+     "t": "text",
+     "s": "«Å gå på» (eit transportmiddel) heiter *subir a*, «å gå av» — *bajar de*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Subimos al tren.",
+       "Vi går på toget."
+      ],
+      [
+       "Bajo del autobús.",
+       "Eg går av bussen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Heime hos nokon",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en casa* — *en casa de Ana*",
+       "heime — heime hos Ana",
+       "kvar?"
+      ],
+      [
+       "*a casa* — *a casa de Ana*",
+       "heim — heim til Ana",
+       "kvar hen?"
+      ],
+      [
+       "*de casa* — *de casa de Ana*",
+       "heimefrå — frå huset til Ana",
+       "kvar ifrå?"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy comemos en casa de la abuela.",
+       "I dag et vi hos bestemora."
+      ],
+      [
+       "Voy a casa de Luis.",
+       "Eg går heim til Luis."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Til legen går ein utan ordet *casa*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana voy al médico.",
+       "I morgon går eg til legen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nær, langt, overfor",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cerca de*",
+       "nær, ikkje langt frå"
+      ],
+      [
+       "*lejos de*",
+       "langt frå"
+      ],
+      [
+       "*enfrente de*",
+       "rett overfor"
+      ],
+      [
+       "*dentro de*",
+       "inne i"
+      ],
+      [
+       "*fuera de*",
+       "utanfor"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Vivo cerca de la estación.",
+       "Eg bur i nærleiken av stasjonen."
+      ],
+      [
+       "La tienda está enfrente del hotel.",
+       "Butikken ligg rett overfor hotellet."
+      ],
+      [
+       "El perro duerme fuera de la casa.",
+       "Hunden søv utanfor huset."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når staden ikkje er nemnd, treng ein ikkje *de*: *Vivo cerca.* — Eg bur i nærleiken."
+    }
+   ]
+  },
+  {
+   "title": "*aquí*, *ahí*, *allí*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*aquí*",
+       "her",
+       "nær meg"
+      ],
+      [
+       "*ahí*",
+       "der",
+       "nær deg eller ikkje langt unna"
+      ],
+      [
+       "*allí*",
+       "der borte",
+       "lenger borte frå oss begge"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aquí está mi mochila.",
+       "Her er skulesekken min."
+      ],
+      [
+       "¿Qué tienes ahí?",
+       "Kva har du der?"
+      ],
+      [
+       "Allí, en la montaña, hay un molino.",
+       "Der borte, på fjellet, er det ei mølle."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Det er på same måten med *este*, *ese*, *aquel* (leksjon 9). I samtalar er ikkje grensa mellom *ahí* og *allí* streng."
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*a pie* — *de pie*",
+       "til fots — ståande"
+      ],
+      [
+       "*ahí* — *hay*",
+       "der — det er, det finst"
+      ],
+      [
+       "*a casa* — *a la casa*",
+       "heim — til huset (eit bestemt)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vi dreg til byen med tog.",
+       "Vamos a la ciudad en tren."
+      ],
+      [
+       "Vi går heim til fots.",
+       "Vamos a casa a pie."
+      ],
+      [
+       "I dag går eg heim til bestemora.",
+       "Hoy voy a casa de la abuela."
+      ],
+      [
+       "Borna leikar heime hos Pablo.",
+       "Los niños juegan en casa de Pablo."
+      ],
+      [
+       "Ana bur langt frå byen.",
+       "Ana vive lejos de la ciudad."
+      ],
+      [
+       "Skulen ligg i nærleiken av skogen.",
+       "La escuela está cerca del bosque."
+      ],
+      [
+       "Han går på bussen.",
+       "Sube al autobús."
+      ],
+      [
+       "Hotellet ligg rett overfor stasjonen.",
+       "El hotel está enfrente de la estación."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter leksjon 21"
+}

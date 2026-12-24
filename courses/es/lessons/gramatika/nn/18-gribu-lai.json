@@ -1,0 +1,471 @@
+{
+ "id": "pageWish",
+ "title": "Eg vil at du skal …",
+ "subtitle": "quiero que vengas",
+ "intro": "Når eg vil at ein annan person skal gjere noko, skiftar det andre verbet form på spansk. Denne forma heiter *subjuntivo*; vi kallar henne konjunktiv.",
+ "sections": [
+  {
+   "title": "Kort oversyn",
+   "b": [
+    {
+     "t": "text",
+     "s": "Eg vil gjere noko sjølv — grunnform. Eg vil at ein annan skal gjere noko — *que* + konjunktiv."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero cantar.",
+       "Eg vil syngje."
+      ],
+      [
+       "Quiero que cantes.",
+       "Eg vil at du skal syngje."
+      ],
+      [
+       "Espero que estés bien.",
+       "Eg håpar at du har det bra."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nokre av formene kjenner du alt frå den høflege imperativen i leksjon 7: *¡cante!*, *¡abra!*, *¡venga!*. Også i uttrykka *¡Que estés sano!* og *¡No hables en voz baja!* står denne forma."
+    }
+   ]
+  },
+  {
+   "title": "Glosar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "esperar",
+       "håpe (også: vente)"
+      ],
+      [
+       "necesitar",
+       "trengje"
+      ],
+      [
+       "aconsejar",
+       "rå til, gje råd"
+      ],
+      [
+       "pedir",
+       "be om"
+      ],
+      [
+       "pido, pide",
+       "eg ber om, han ber om"
+      ],
+      [
+       "importante",
+       "viktig"
+      ],
+      [
+       "es importante que",
+       "det er viktig at"
+      ],
+      [
+       "mejor",
+       "betre"
+      ],
+      [
+       "es mejor que",
+       "det er best at"
+      ],
+      [
+       "la verdad",
+       "sanninga"
+      ],
+      [
+       "el tiempo",
+       "tida"
+      ],
+      [
+       "mañana",
+       "i morgon"
+      ],
+      [
+       "temprano",
+       "tidleg"
+      ],
+      [
+       "ir al médico",
+       "gå til legen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Regelrette former",
+   "b": [
+    {
+     "t": "text",
+     "s": "Endingane byter på ein måte plass: Verb på *-ar* får *e*, og verb på *-er* og *-ir* får *a*. Formene *yo* og *él / ella* er like."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "tú",
+       "cantes",
+       "comas",
+       "vivas"
+      ],
+      [
+       "él / ella",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "nosotros",
+       "cantemos",
+       "comamos",
+       "vivamos"
+      ],
+      [
+       "vosotros",
+       "cantéis",
+       "comáis",
+       "viváis"
+      ],
+      [
+       "ellos / ellas",
+       "canten",
+       "coman",
+       "vivan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quiere que los niños coman la sopa.",
+       "Mora vil at borna skal ete suppa."
+      ],
+      [
+       "El profesor quiere que hablemos en voz alta.",
+       "Læraren vil at vi skal snakke høgt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nokre gonger skiftar ein bokstav for at lyden skal vere den same: *llegar* → *llegue*, *buscar* → *busque*, *coger* → *coja*."
+    }
+   ]
+  },
+  {
+   "title": "Uregelrette former",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ofte hjelper presensforma for *yo*. Ta bort *-o* og legg til *-a, -as, -a* …: *tengo* → *tenga*, *hago* → *haga*, *vengo* → *venga*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*tener*",
+      "*hacer*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "tú",
+       "tengas",
+       "hagas",
+       "vengas"
+      ],
+      [
+       "él / ella",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "tengamos",
+       "hagamos",
+       "vengamos"
+      ],
+      [
+       "vosotros",
+       "tengáis",
+       "hagáis",
+       "vengáis"
+      ],
+      [
+       "ellos / ellas",
+       "tengan",
+       "hagan",
+       "vengan"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decir → *diga*",
+       "seie"
+      ],
+      [
+       "salir → *salga*",
+       "gå ut"
+      ],
+      [
+       "poner → *ponga*",
+       "leggje, setje"
+      ],
+      [
+       "ver → *vea*",
+       "sjå"
+      ],
+      [
+       "saber → *sepa*",
+       "vite, kunne",
+       "må lærast utanåt, følgjer ikkje denne regelen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Formene av *ser* og *ir* må ein lære utanåt. Ved *estar* må du passe på aksentteiknet: *esté*, men *estemos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*estar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "tú",
+       "seas",
+       "vayas",
+       "estés"
+      ],
+      [
+       "él / ella",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "nosotros",
+       "seamos",
+       "vayamos",
+       "estemos"
+      ],
+      [
+       "vosotros",
+       "seáis",
+       "vayáis",
+       "estéis"
+      ],
+      [
+       "ellos / ellas",
+       "sean",
+       "vayan",
+       "estén"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I verb på *-ar* og *-er* er vekslinga til *ie* og *ue* som i presens: *cerrar* → *cierre*, men *cerremos*; *poder* → *pueda*, men *podamos*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito que vengas mañana.",
+       "Eg treng at du kjem i morgon."
+      ],
+      [
+       "Quiero que seas feliz.",
+       "Eg vil at du skal vere lykkeleg."
+      ],
+      [
+       "La abuela quiere que Pablo vaya a la escuela.",
+       "Bestemora vil at Pablo skal gå på skulen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Etter kva ord bruker ein forma?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Etter ord som uttrykkjer at ein vil noko, ber om noko, gjev råd eller håpar, når det er ein annan person som gjer den andre handlinga."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*querer que*",
+       "ville at"
+      ],
+      [
+       "*necesitar que*",
+       "trengje at"
+      ],
+      [
+       "*pedir que*",
+       "be om at"
+      ],
+      [
+       "*aconsejar que*",
+       "rå (nokon) til å"
+      ],
+      [
+       "*esperar que*",
+       "håpe at"
+      ],
+      [
+       "*es importante que*",
+       "det er viktig at"
+      ],
+      [
+       "*es mejor que*",
+       "det er best at"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te pido que me ayudes.",
+       "Eg ber deg om å hjelpe meg."
+      ],
+      [
+       "Te aconsejo que hables con el profesor.",
+       "Eg rår deg til å snakke med læraren."
+      ],
+      [
+       "Espero que Ana tenga tiempo.",
+       "Eg håpar at Ana har tid."
+      ],
+      [
+       "Es importante que estudies.",
+       "Det er viktig at du studerer."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når det er same personen som gjer begge delar, bruker ein vanlegvis grunnform etter *querer*, *necesitar* og *esperar*: *Espero avanzar.* — Eg håpar å kome vidare."
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "Etter *quiero* seier ein ikkje *para que*; det er nok med «at». Det rette er *Quiero que vengas.* — Eg vil at du skal kome."
+    },
+    {
+     "t": "text",
+     "s": "Etter *sé que* (eg veit at) og *veo que* (eg ser at) bruker ein vanleg presens: *Sé que vienes.* — Eg veit at du kjem."
+    },
+    {
+     "t": "text",
+     "s": "Etter *decir* er begge delar mogleg, og tydinga endrar seg:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá dice que Luis viene.",
+       "Mamma seier at Luis kjem."
+      ],
+      [
+       "Mamá dice que Luis venga.",
+       "Mamma seier at Luis skal kome. (ho ber han om det)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Eg vil at du skal skrive eit brev.",
+       "Quiero que escribas una carta."
+      ],
+      [
+       "Eg vil ikkje at du skal gå ut.",
+       "No quiero que salgas."
+      ],
+      [
+       "Eg håpar at bestefaren er frisk.",
+       "Espero que el abuelo esté sano."
+      ],
+      [
+       "Eg treng at du gjer det i dag.",
+       "Necesito que lo hagas hoy."
+      ],
+      [
+       "Eg rår deg til å gå til legen. (med *que*)",
+       "Te aconsejo que vayas al médico."
+      ],
+      [
+       "Det er best at borna blir heime.",
+       "Es mejor que los niños se queden en casa."
+      ],
+      [
+       "María vil at vi skal kome tidleg.",
+       "María quiere que vengamos temprano."
+      ],
+      [
+       "Eg vil seie sanninga.",
+       "Quiero decir la verdad."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter leksjon 21"
+}

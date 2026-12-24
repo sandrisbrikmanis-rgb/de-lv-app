@@ -1,0 +1,369 @@
+{
+ "id": "pageBecome",
+ "title": "Å bli",
+ "subtitle": "ponerse, quedarse, hacerse, volverse, convertirse en",
+ "intro": "På norsk held det ofte med eitt ord, «å bli». På spansk vel ein ord etter kva som endrar seg, og korleis.",
+ "sections": [
+  {
+   "title": "Fem ord",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ponerse*",
+       "bli for ei stund",
+       "humør, utsjånad, helse"
+      ],
+      [
+       "*quedarse*",
+       "bli etter ei hending",
+       "åleine, stille, blind"
+      ],
+      [
+       "*hacerse*",
+       "bli litt etter litt eller ved eigen innsats",
+       "yrke, rik, gammal"
+      ],
+      [
+       "*volverse*",
+       "bli annleis",
+       "personlegdomen endrar seg, ofte for lang tid"
+      ],
+      [
+       "*convertirse en*",
+       "bli til noko anna, forvandle seg",
+       "ei stor forandring"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña se puso nerviosa.",
+       "Jenta blei nervøs."
+      ],
+      [
+       "Mi primo se hizo jardinero.",
+       "Fetteren min blei gartnar."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Grensene er ikkje strenge: Nokre gonger passar to av orda. Byrj med døma og lær dei som faste uttrykk."
+    },
+    {
+     "t": "text",
+     "s": "I fortid bruker ein dei ofte:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me puse*, *se puso*",
+       "eg blei, han blei",
+       "ponerse"
+      ],
+      [
+       "*me quedé*, *se quedó*",
+       "eg blei (verande), han blei (verande)",
+       "quedarse"
+      ],
+      [
+       "*me hice*, *se hizo*",
+       "eg blei, han blei",
+       "hacerse"
+      ],
+      [
+       "*me volví*, *se volvió*",
+       "eg blei, han blei",
+       "volverse"
+      ],
+      [
+       "*me convertí*, *se convirtió*",
+       "eg blei til, han blei til",
+       "convertirse"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Glosar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "nervioso, nerviosa",
+       "nervøs"
+      ],
+      [
+       "triste",
+       "trist"
+      ],
+      [
+       "solo, sola",
+       "åleine"
+      ],
+      [
+       "callado, callada",
+       "stille, taus"
+      ],
+      [
+       "ciego, ciega",
+       "blind"
+      ],
+      [
+       "rico, rica",
+       "rik"
+      ],
+      [
+       "famoso, famosa",
+       "berømt"
+      ],
+      [
+       "loco, loca",
+       "galen"
+      ],
+      [
+       "tranquilo, tranquila",
+       "roleg"
+      ],
+      [
+       "vacío, vacía",
+       "tom"
+      ],
+      [
+       "el accidente",
+       "ulykka"
+      ],
+      [
+       "el hielo",
+       "isen"
+      ],
+      [
+       "el hotel",
+       "hotellet"
+      ],
+      [
+       "el pintor",
+       "målaren (kunstnar)"
+      ],
+      [
+       "el otoño",
+       "hausten"
+      ],
+      [
+       "con los años",
+       "med åra"
+      ],
+      [
+       "ayer",
+       "i går"
+      ],
+      [
+       "siempre",
+       "alltid"
+      ],
+      [
+       "tarde",
+       "seint, sein"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ponerse* — for ei stund",
+   "b": [
+    {
+     "t": "text",
+     "s": "Etter *ponerse* set ein eit adjektiv. Det rettar seg etter personen: *se puso nervioso*, *se puso nerviosa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Elena se puso muy nerviosa.",
+       "Elena blei svært nervøs."
+      ],
+      [
+       "Luis se ha puesto rojo.",
+       "Luis har raudna. (ordrett: har blitt raud)"
+      ],
+      [
+       "El niño se puso enfermo.",
+       "Barnet blei sjukt."
+      ],
+      [
+       "En otoño siempre me pongo triste.",
+       "Om hausten blir eg alltid trist."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*quedarse* — etter ei hending",
+   "b": [
+    {
+     "t": "text",
+     "s": "Noko har hendt, og personen eller tingen blir verande i den tilstanden. Norsk «å bli» kan også tyde både «å bli noko» og «å bli verande»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El abuelo se quedó solo.",
+       "Bestefaren blei åleine att."
+      ],
+      [
+       "La niña se quedó callada.",
+       "Jenta blei stille."
+      ],
+      [
+       "La casa se ha quedado vacía.",
+       "Huset har blitt ståande tomt."
+      ],
+      [
+       "Después del accidente, Mario se quedó ciego.",
+       "Etter ulykka blei Mario blind."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hacerse* — litt etter litt eller ved eigen innsats",
+   "b": [
+    {
+     "t": "text",
+     "s": "Det passar med substantiv eller adjektiv. Framfor eit yrke bruker ein vanlegvis ikkje artikkel, akkurat som på norsk."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano se hizo médico.",
+       "Broren min blei lege."
+      ],
+      [
+       "El jardinero se hizo rico.",
+       "Gartnaren blei rik."
+      ],
+      [
+       "Ana y Luis se hicieron amigos.",
+       "Ana og Luis blei vener."
+      ],
+      [
+       "Se hace tarde.",
+       "Det byrjar å bli seint."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*volverse* og *convertirse en*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*volverse* seier ein ofte om personlegdomen: Ein person blir annleis enn før."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mario se ha vuelto muy perezoso.",
+       "Mario har blitt svært lat."
+      ],
+      [
+       "El molinero se volvió loco.",
+       "Møllaren blei galen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Etter *convertirse* må ein ha *en* og eit substantiv. Her blir nokon eller noko til noko anna."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El agua se convirtió en hielo.",
+       "Vatnet blei til is."
+      ],
+      [
+       "La casa vieja se ha convertido en un hotel.",
+       "Det gamle huset har blitt til eit hotell."
+      ],
+      [
+       "Goya se convirtió en un pintor famoso.",
+       "Goya blei ein berømt målar."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "«Eg vil bli lege» heiter enklast *Quiero ser médico.*"
+    },
+    {
+     "t": "text",
+     "s": "Nokre gonger har spansk eit eige verb der norsk seier «å bli»: *cansarse* — bli sliten, *enfadarse* — bli sint."
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "María blei svært trist. (for ei stund)",
+       "María se puso muy triste."
+      ],
+      [
+       "I går blei Luis sjuk.",
+       "Ayer Luis se puso enfermo."
+      ],
+      [
+       "Bestemora blei åleine att.",
+       "La abuela se quedó sola."
+      ],
+      [
+       "Fetteren min blei snikkar.",
+       "Mi primo se hizo carpintero."
+      ],
+      [
+       "Dei blei rike. (litt etter litt eller ved eigen innsats)",
+       "Se hicieron ricos."
+      ],
+      [
+       "Med åra blei tanta rolegare. (personlegdomen endra seg)",
+       "Con los años, la tía se volvió más tranquila."
+      ],
+      [
+       "Låven har blitt til ein skule.",
+       "El granero se ha convertido en una escuela."
+      ],
+      [
+       "Eg vil bli lærar. (enklaste måten)",
+       "Quiero ser profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter sida «Fortid»"
+}

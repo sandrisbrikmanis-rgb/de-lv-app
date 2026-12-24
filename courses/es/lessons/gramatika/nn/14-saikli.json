@@ -1,0 +1,363 @@
+{
+ "id": "pageConnectors",
+ "title": "Konjunksjonar",
+ "subtitle": "por eso, como, aunque, sino",
+ "intro": "Konjunksjonar bind saman ord og setningar. *y*, *o*, *pero* og *porque* kjenner du alt. Her er nokre til som ein bruker svært ofte.",
+ "sections": [
+  {
+   "title": "Kort oversyn",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por eso*",
+       "derfor"
+      ],
+      [
+       "*como*",
+       "sidan, ettersom",
+       "først i setninga"
+      ],
+      [
+       "*aunque*",
+       "sjølv om"
+      ],
+      [
+       "*en cambio*",
+       "derimot"
+      ],
+      [
+       "*ni… ni*",
+       "verken … eller"
+      ],
+      [
+       "*no…, sino*",
+       "ikkje …, men"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Estoy enfermo, por eso no trabajo.",
+       "Eg er sjuk, derfor arbeider eg ikkje."
+      ],
+      [
+       "Aunque estoy enfermo, trabajo.",
+       "Sjølv om eg er sjuk, arbeider eg."
+      ],
+      [
+       "No tengo ni perro ni gato.",
+       "Eg har verken hund eller katt."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Glosar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hace frío",
+       "det er kaldt"
+      ],
+      [
+       "el tiempo",
+       "tida"
+      ],
+      [
+       "el dinero",
+       "pengane"
+      ],
+      [
+       "caro",
+       "dyr"
+      ],
+      [
+       "barato",
+       "billeg"
+      ],
+      [
+       "nuevo",
+       "ny (om ting)"
+      ],
+      [
+       "cansado",
+       "sliten, trøytt"
+      ],
+      [
+       "la bici",
+       "sykkelen"
+      ],
+      [
+       "ir en bici",
+       "sykle"
+      ],
+      [
+       "el té",
+       "teen"
+      ],
+      [
+       "el café",
+       "kaffien"
+      ],
+      [
+       "beber",
+       "drikke"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Årsak: *por eso* og *como*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ein kan seie det same på tre måtar. Etter *por eso* kjem følgja, men etter *como* og *porque* kjem årsaka."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace frío, por eso cierro la ventana.",
+       "Det er kaldt, derfor lèt eg att vindauget."
+      ],
+      [
+       "Como hace frío, cierro la ventana.",
+       "Sidan det er kaldt, lèt eg att vindauget."
+      ],
+      [
+       "Cierro la ventana porque hace frío.",
+       "Eg lèt att vindauget fordi det er kaldt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når *como* tyder «sidan», seier ein årsaka først. Når årsaka står til slutt i setninga, bruker ein *porque*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Como no tengo coche, voy en bici.",
+       "Sidan eg ikkje har bil, syklar eg."
+      ],
+      [
+       "Ana quiere avanzar, por eso estudia mucho.",
+       "Ana vil kome vidare, derfor studerer ho mykje."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*como* utan aksentteikn er også «som» i samanlikningar: *tan alto como yo* — like høg som eg. I spørsmål skriv ein aksentteikn: *¿Cómo estás?* — Korleis har du det?"
+    }
+   ]
+  },
+  {
+   "title": "Motsetnad: *aunque* og *en cambio*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Etter *aunque* (sjølv om) bruker ein her vanleg presens, fordi det handlar om noko som verkeleg er slik. Delen med *aunque* kan stå først eller sist i setninga."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque la casa es pequeña, nos gusta mucho.",
+       "Sjølv om huset er lite, likar vi det svært godt."
+      ],
+      [
+       "Luis juega en el patio aunque hace frío.",
+       "Luis leikar på tunet sjølv om det er kaldt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*aunque* kan ein også bruke om noko som berre er mogleg («sjølv om det skulle …»), og då har verbet ofte ei anna form. Det handlar sida «Tvil, ønske, kjensler» om."
+    },
+    {
+     "t": "text",
+     "s": "*en cambio* viser ein motsetnad mellom to personar eller to ting. Ein skil det ut med komma og set det ofte etter det ein samanliknar."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano es alto; yo, en cambio, soy bajo.",
+       "Broren min er høg, eg derimot er låg."
+      ],
+      [
+       "El coche es caro; la bici, en cambio, es barata.",
+       "Bilen er dyr, sykkelen derimot er billeg."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ni… ni* — verken … eller",
+   "b": [
+    {
+     "t": "text",
+     "s": "Når *ni… ni* står etter verbet, må ein ha *no* framfor verbet. Når setninga byrjar med *ni*, bruker ein ikkje *no*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo ni tiempo ni dinero.",
+       "Eg har verken tid eller pengar."
+      ],
+      [
+       "Hoy no quiero ni leer ni escribir.",
+       "I dag vil eg verken lese eller skrive."
+      ],
+      [
+       "Ni Ana ni Pablo tienen coche.",
+       "Verken Ana eller Pablo har bil."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sino* eller *pero*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Begge heiter «men» på norsk. *sino* bruker ein etter ei nekting når den andre delen rettar på den første: ikkje dette, men noko anna. *pero* rettar ikkje på noko, det legg berre til noko."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lápiz no es rojo, sino azul.",
+       "Blyanten er ikkje raud, men blå."
+      ],
+      [
+       "No es mi hermana, sino mi prima.",
+       "Det er ikkje systera mi, men kusina mi."
+      ],
+      [
+       "El lápiz no es nuevo, pero escribe bien.",
+       "Blyanten er ikkje ny, men han skriv godt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når det etter «men» kjem endå eit verb med personending, seier ein *sino que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo no lee, sino que dibuja.",
+       "Pablo les ikkje, men teiknar."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*y* → *e*, *o* → *u*",
+   "b": [
+    {
+     "t": "text",
+     "s": "To like lydar ved sida av kvarandre er vanskelege å uttale. Derfor blir *y* til *e* når neste ord byrjar med i-lyd (*i-* eller *hi-*), og *o* blir til *u* når det byrjar med o-lyd (*o-* eller *ho-*)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "padre *e* hijo",
+       "far og son"
+      ],
+      [
+       "Ana *e* Inés",
+       "Ana og Inés"
+      ],
+      [
+       "siete *u* ocho",
+       "sju eller åtte"
+      ],
+      [
+       "mujer *u* hombre",
+       "kvinne eller mann"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo e Inés cantan juntos.",
+       "Pablo og Inés syng saman."
+      ],
+      [
+       "El niño tiene siete u ocho años.",
+       "Guten er sju eller åtte år gammal."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Framfor *hie-* blir *y* ståande, fordi ordet byrjar med j-lyd: *agua y hielo* — vatn og is."
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Eg har ikkje tid, derfor leikar eg ikkje.",
+       "No tengo tiempo, por eso no juego."
+      ],
+      [
+       "Sidan eg er sliten, blir eg heime.",
+       "Como estoy cansado, me quedo en casa."
+      ],
+      [
+       "Sjølv om suppa smakar godt, et ikkje barnet henne.",
+       "Aunque la sopa está buena, el niño no la come."
+      ],
+      [
+       "Eg drikk verken te eller kaffi.",
+       "No bebo ni té ni café."
+      ],
+      [
+       "Det er ikkje ein hund, men ein ulv.",
+       "No es un perro, sino un lobo."
+      ],
+      [
+       "Ana studerer mykje, Luis derimot er lat.",
+       "Ana estudia mucho; Luis, en cambio, es perezoso."
+      ],
+      [
+       "María og Isabel arbeider i hagen.",
+       "María e Isabel trabajan en el jardín."
+      ],
+      [
+       "Huset er ikkje stort, men det er lyst.",
+       "La casa no es grande, pero es luminosa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter leksjon 21"
+}

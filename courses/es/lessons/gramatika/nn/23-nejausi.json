@@ -1,0 +1,299 @@
+{
+ "id": "pageAccident",
+ "title": "Ved eit uhell: eg gløymde det, eg mista det i golvet",
+ "subtitle": "se me ha olvidado, se me cayó",
+ "intro": "Når noko skjer ved eit uhell, seier vi på norsk gjerne «eg mista glaset», med personen som subjekt. På spansk er det glaset som fall, og det hende med meg.",
+ "sections": [
+  {
+   "title": "«Eg mista det i golvet», ikkje «eg kasta det»",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ein seier *se*, så *me, te, le* … (meg, deg, han) og verbet. Slik viser ein at noko berre hende, ikkje at nokon ville det."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha caído el vaso.",
+       "Eg har mista glaset. (det fall ned)"
+      ],
+      [
+       "Se me ha olvidado la llave.",
+       "Eg har gløymt nøkkelen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Glosar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "caerse → *caído*",
+       "falle ned"
+      ],
+      [
+       "olvidarse",
+       "gløyme, bli gløymd"
+      ],
+      [
+       "romperse → *roto*",
+       "gå sund, knuse"
+      ],
+      [
+       "quemarse",
+       "brenne opp, bli svidd"
+      ],
+      [
+       "acabarse",
+       "ta slutt"
+      ],
+      [
+       "ocurrirse",
+       "falle (nokon) inn"
+      ],
+      [
+       "ayer",
+       "i går"
+      ],
+      [
+       "las gafas",
+       "brillene"
+      ],
+      [
+       "el móvil",
+       "mobiltelefonen"
+      ],
+      [
+       "el café",
+       "kaffien"
+      ],
+      [
+       "la idea",
+       "ideen, tanken"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Korleis lagar ein forma?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me ha caído*",
+       "eg har mista (det fall ned)"
+      ],
+      [
+       "*se te ha caído*",
+       "du har mista (det fall ned)"
+      ],
+      [
+       "*se le ha caído*",
+       "han, ho har mista (det fall ned)",
+       "også «De» når ein seier *usted*"
+      ],
+      [
+       "*se nos ha caído*",
+       "vi har mista (det fall ned)"
+      ],
+      [
+       "*se os ha caído*",
+       "de har mista (det fall ned)"
+      ],
+      [
+       "*se les ha caído*",
+       "dei har mista (det fall ned)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*se* endrar seg ikkje; det er *me, te, le* … som skiftar. Nektinga *no* set ein heilt først: *No se me ha olvidado.* — Eg har ikkje gløymt det."
+    },
+    {
+     "t": "text",
+     "s": "Verbet rettar seg etter tingen, ikkje etter personen. Éin ting — *ha*, fleire — *han*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha roto el plato.",
+       "Eg har kome til å knuse tallerkenen."
+      ],
+      [
+       "Se me han roto los platos.",
+       "Eg har kome til å knuse tallerkenane."
+      ],
+      [
+       "Se te ha olvidado el gorro.",
+       "Du har gløymt lua."
+      ],
+      [
+       "¿Se os han olvidado las llaves?",
+       "Har de gløymt nøklane?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når ein nemner personen, set ein *a* framfor, og *le* eller *les* blir ståande:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A María se le ha caído la cuchara.",
+       "María har mista skeia. (skeia fall ned)"
+      ],
+      [
+       "A los niños se les ha roto el trineo.",
+       "Sleden har gått sund for borna."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "I går: *se me cayó*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Om det som hende i går eller tidlegare, bruker ein same fortidsforma som *canté* (sida «Fortid»):"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me cayó* — *se me cayeron*",
+       "eg mista (det fall ned)",
+       "éin ting — fleire"
+      ],
+      [
+       "*se me olvidó* — *se me olvidaron*",
+       "eg gløymde"
+      ],
+      [
+       "*se me rompió* — *se me rompieron*",
+       "eg kom til å knuse"
+      ],
+      [
+       "*se me quemó* — *se me quemaron*",
+       "eg kom til å svi"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer se me cayeron las gafas al agua.",
+       "I går mista eg brillene i vatnet. (dei fall uti)"
+      ],
+      [
+       "El lunes se le olvidó el cuaderno.",
+       "På måndag gløymde han skriveboka."
+      ],
+      [
+       "Ayer se nos quemó la sopa.",
+       "I går kom vi til å svi suppa."
+      ],
+      [
+       "A la abuela se le rompió el espejo.",
+       "Bestemora kom til å knuse spegelen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tre vanlege uttrykk til",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha acabado el café.",
+       "Eg har gått tom for kaffi."
+      ],
+      [
+       "Se me ha ocurrido una idea.",
+       "Eg har fått ein idé."
+      ],
+      [
+       "Se me olvidó llamar a Ana.",
+       "Eg gløymde å ringje Ana."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I den siste setninga står det ei grunnform etter *se me olvidó*: eg gløymde å gjere noko."
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "Rekkjefølgja er *se me*, ikkje *me se*."
+    },
+    {
+     "t": "text",
+     "s": "*He roto el plato.* tyder «eg har knust tallerkenen»: Det var eg som gjorde det. *Se me ha roto el plato.* tyder «eg har kome til å knuse tallerkenen»: Det var eit uhell."
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Eg har kome til å knuse glaset. (med *se me*)",
+       "Se me ha roto el vaso."
+      ],
+      [
+       "I dag har eg gløymt skriveboka. (med *se me*)",
+       "Hoy se me ha olvidado el cuaderno."
+      ],
+      [
+       "I går mista ho mobilen. (mobilen fall ned; med *se le*)",
+       "Ayer se le cayó el móvil."
+      ],
+      [
+       "Har du gløymt nøkkelen? (med *se te*)",
+       "¿Se te ha olvidado la llave?"
+      ],
+      [
+       "Vi har gått tomme for mjølk. (med *se nos*)",
+       "Se nos ha acabado la leche."
+      ],
+      [
+       "I går gjekk brillene sund for Luis.",
+       "Ayer a Luis se le rompieron las gafas."
+      ],
+      [
+       "Eg har mista tallerkenane. (dei fall ned; med *se me*)",
+       "Se me han caído los platos."
+      ],
+      [
+       "I går kom eg til å svi brødet. (med *se me*)",
+       "Ayer se me quemó el pan."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter sida «Fortid»"
+}
