@@ -473,14 +473,14 @@
   "level": "A1",
   "es": "el brazo",
   "type": "POLY",
-  "translation": "Aarm • Aarmlehn",
+  "translation": "Aarm • Aarmléin",
   "forms": [
    "brazo",
    "brazos"
   ],
   "explanation": [
-   "Haaptiddi: brazo ass den Aarm vun engem Mënsch vun der Schëller bis bei d’Hand, mee bei enger Fotell ass et d’Aarmlehn.",
-   "E Stull mat Aarmlehne kann een una silla con brazos nennen.",
+   "Haaptiddi: brazo ass den Aarm vun engem Mënsch vun der Schëller bis bei d’Hand, mee bei enger Fotell ass et d’Aarmléin.",
+   "E Stull mat Aarmléine kann een una silla con brazos nennen.",
    "Béid Bedeitunge si männlech: el brazo, los brazos."
   ],
   "examples": [
@@ -490,7 +490,7 @@
    },
    {
     "es": "El brazo del sillón está roto.",
-    "lv": "D’Aarmlehn vun der Fotell ass futti."
+    "lv": "D’Aarmléin vun der Fotell ass futti."
    },
    {
     "es": "Lleva al bebé en brazos.",
@@ -498,7 +498,7 @@
    },
    {
     "es": "Prefiero una silla sin brazos.",
-    "lv": "Ech hu léiwer e Stull ouni Aarmlehnen."
+    "lv": "Ech hu léiwer e Stull ouni Aarmléinen."
    },
    {
     "es": "El niño se ha roto un brazo en el parque.",
@@ -523,7 +523,7 @@
    }
   ],
   "tip": [
-   "Wann silla, sillón oder sofá dernieft steet, ass brazo meeschtens d’Aarmlehn, soss den Aarm.",
+   "Wann silla, sillón oder sofá dernieft steet, ass brazo meeschtens d’Aarmléin, soss den Aarm.",
    "Cruzarse de brazos heescht d’Äerm kräizen, mee am iwwerdroene Sënn näischt maachen."
   ],
   "important": [
@@ -538,7 +538,7 @@
      ],
      "purple": [
       "Aarm",
-      "Aarmlehn"
+      "Aarmléin"
      ]
     },
     {
@@ -546,7 +546,7 @@
       "una silla con brazos"
      ],
      "purple": [
-      "Aarmlehne"
+      "Aarmléine"
      ]
     },
     {
@@ -577,7 +577,7 @@
      },
      "lv": {
       "purple": [
-       "Aarmlehn"
+       "Aarmléin"
       ]
      }
     },
@@ -601,7 +601,7 @@
      },
      "lv": {
       "purple": [
-       "Aarmlehnen"
+       "Aarmléinen"
       ]
      }
     },
@@ -665,7 +665,7 @@
       "brazo"
      ],
      "purple": [
-      "Aarmlehn",
+      "Aarmléin",
       "Aarm"
      ]
     },
@@ -1631,7 +1631,7 @@
    },
    {
     "es": "En invierno esquiamos en la montaña.",
-    "lv": "Am Wanter gi mir an de Bierger Ski fueren."
+    "lv": "Am Wanter gi mir an de Bierger Schi fueren."
    },
    {
     "es": "Hay una montaña de ropa en la silla.",
@@ -3693,7 +3693,7 @@
   "comparison": [
    {
     "word": "la ternera",
-    "meaning": "Kallef; Kallefsfleesch",
+    "meaning": "Kallef; Kalleffleesch",
     "example": "Quiero un filete de ternera. – Ech wëll e Filet vum Kallef."
    },
    {
@@ -3813,7 +3813,7 @@
      "meaning": {
       "purple": [
        "Kallef",
-       "Kallefsfleesch"
+       "Kalleffleesch"
       ]
      }
     },
@@ -7609,7 +7609,7 @@
    {
     "word": "la respiración",
     "meaning": "Ootmen",
-    "example": "La respiración del bebé es tranquila. – De Bëbee ootemt roueg."
+    "example": "La respiración del bebé es tranquila. – De Bëbee otemt roueg."
    },
    {
     "word": "el ánimo",
@@ -7619,7 +7619,7 @@
    {
     "word": "respirar",
     "meaning": "ootmen",
-    "example": "Respira por la nariz. – Ootem duerch d’Nues!"
+    "example": "Respira por la nariz. – Otem duerch d’Nues!"
    }
   ],
   "tip": [

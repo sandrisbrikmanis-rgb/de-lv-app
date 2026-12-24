@@ -77,7 +77,7 @@ E Olen jo _maksanut_ vuokran.
 E Ennen istuttamista maa täytyy _lannoittaa_.
 C maksaa = Voinko maksaa käteisellä?
 C tilata (lehti, palvelu) = Olen tilannut sanomalehden.
-C kastella = Kastele kasvit illalla.
+C kastella = Kastele kasvit iltapäivällä.
 T Jos vieressä on *factura* tai *euros*, merkitys on _maksaa_; jos *tierra* tai *plantas*, se on _lannoittaa_; jos *abonarse a*, se on _tilata_.
 T Substantiivi *el abono* tarkoittaa sekä lannoitetta että kausikorttia; esimerkiksi *el abono de transporte* on joukkoliikenteen kuukausilippu.
 I Arkikielessä maksamisesta sanotaan *pagar*. *Abonar* kuulostaa viralliselta, ja sen näkee laskuissa ja ilmoituksissa.

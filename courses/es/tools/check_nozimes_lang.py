@@ -32,7 +32,7 @@ def acc(s):
 WD=re.compile(r"[^\W\d_]+(?:[-'’][^\W\d_]+)*")
 sp_cache={}
 def known(w):
-    if l in('it','fr') and re.search("[’']",w):
+    if l in('it','fr','lb') and re.search("[’']",w):
         return all(known(x) for x in re.split("[’']",w)[1:] if len(x)>1)
     if w not in sp_cache:
         try: sp_cache[w]=bool(SP.lookup(w) or SP.lookup(w.lower()) or SP.lookup(w.capitalize()) or ('-' in w and all(SP.lookup(x) or SP.lookup(x.capitalize()) or len(x)<2 for x in w.split('-'))))

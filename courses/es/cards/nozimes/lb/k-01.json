@@ -39,13 +39,13 @@
   "comparison": [
    {
     "word": "el manzano",
-    "meaning": "Apelbam",
-    "example": "Hay un manzano en el jardín. – Am Gaart steet en Apelbam."
+    "meaning": "Äppelbam",
+    "example": "Hay un manzano en el jardín. – Am Gaart steet en Äppelbam."
    },
    {
     "word": "la pera",
-    "meaning": "Bir",
-    "example": "Esta pera está muy dura. – Dës Bir ass ganz haart."
+    "meaning": "Bier",
+    "example": "Esta pera está muy dura. – Dës Bier ass ganz haart."
    },
    {
     "word": "el barrio",
@@ -58,7 +58,7 @@
    "Wann een dir de Wee erkläert, heescht a dos manzanas „zwee Heiserbléck ewech“."
   ],
   "important": [
-   "De Bam ass net la manzana: Den Apelbam ass el manzano, a männlech.",
+   "De Bam ass net la manzana: Den Äppelbam ass el manzano, a männlech.",
    "E ganze Quartier vun enger Stad ass el barrio, net la manzana."
   ],
   "sectionAccents": {
@@ -159,7 +159,7 @@
      },
      "meaning": {
       "purple": [
-       "Apelbam"
+       "Äppelbam"
       ]
      }
     },
@@ -171,7 +171,7 @@
      },
      "meaning": {
       "purple": [
-       "Bir"
+       "Bier"
       ]
      }
     },
@@ -490,7 +490,7 @@
    },
    {
     "es": "Respeto mucho a mi jefa.",
-    "lv": "Ech respektéiere meng Chefin ganz vill."
+    "lv": "Ech respektéiere meng Cheffin ganz vill."
    },
    {
     "es": "Respetamos el silencio en la biblioteca.",
@@ -1214,7 +1214,7 @@
    "Mono fir séiss seet ee meeschtens bei Kanner, Déieren, Kleeder a klenge, schéine Saachen."
   ],
   "important": [
-   "Fir en erwuessene Mënsch, dee gutt ausgesäit, seet een, wann ee serieux schwätzt, guapo oder guapa, net mono.",
+   "Fir en erwuessene Mënsch, dee gutt ausgesäit, seet een, wann ee seriö schwätzt, guapo oder guapa, net mono.",
    "Mat ser an dem Artikel un ännert sech de Saz: Es un mono — dat ass en Af, Es mono awer — hien ass séiss."
   ],
   "sectionAccents": {
@@ -2777,15 +2777,15 @@
   "level": "A1",
   "es": "la prima",
   "type": "POLY",
-  "translation": "Cousine • Prime",
+  "translation": "Cousine • Primm",
   "forms": [
    "prima",
    "primas"
   ],
   "explanation": [
-   "Haaptiddi: An der Famill ass la prima d’Cousine, op der Aarbecht a bei der Versécherung awer eng Prime.",
-   "D’Cousine steet meeschtens mat mi, tu, su: mi prima Ana. Bei der Prime stinn dacks cobrar (Sue kréien) a pagar (bezuelen).",
-   "Dat männlecht Wuert el primo ass de Cousin. D’Bedeitung „Prime“ huet et net."
+   "Haaptiddi: An der Famill ass la prima d’Cousine, op der Aarbecht a bei der Versécherung awer eng Primm.",
+   "D’Cousine steet meeschtens mat mi, tu, su: mi prima Ana. Bei der Primm stinn dacks cobrar (Sue kréien) a pagar (bezuelen).",
+   "Dat männlecht Wuert el primo ass de Cousin. D’Bedeitung „Primm“ huet et net."
   ],
   "examples": [
    {
@@ -2794,7 +2794,7 @@
    },
    {
     "es": "Los jugadores cobran una prima si ganan.",
-    "lv": "D’Spiller kréien eng Prime, wa si gewannen."
+    "lv": "D’Spiller kréien eng Primm, wa si gewannen."
    },
    {
     "es": "Tengo tres primas y un primo.",
@@ -2802,7 +2802,7 @@
    },
    {
     "es": "La prima del seguro es muy alta.",
-    "lv": "D’Prime vun der Versécherung ass ganz héich."
+    "lv": "D’Primm vun der Versécherung ass ganz héich."
    },
    {
     "es": "Voy al cine con mi prima.",
@@ -2827,7 +2827,7 @@
    }
   ],
   "tip": [
-   "Wann et am Saz ëm en Numm, en Alter oder d’Famill geet, ass et d’Cousine, wann et ëm Suen, Aarbecht oder Versécherung geet, d’Prime.",
+   "Wann et am Saz ëm en Numm, en Alter oder d’Famill geet, ass et d’Cousine, wann et ëm Suen, Aarbecht oder Versécherung geet, d’Primm.",
    "De Plural los primos kann nëmmen d’Cousinen oder d’Cousinen an d’Cousineën zesummen heeschen."
   ],
   "important": [
@@ -2842,7 +2842,7 @@
      ],
      "purple": [
       "Cousine",
-      "Prime"
+      "Primm"
      ]
     },
     {
@@ -2856,7 +2856,7 @@
      ],
      "purple": [
       "Cousine",
-      "Prime"
+      "Primm"
      ]
     },
     {
@@ -2864,7 +2864,7 @@
       "el primo"
      ],
      "purple": [
-      "Prime"
+      "Primm"
      ]
     }
    ],
@@ -2889,7 +2889,7 @@
      },
      "lv": {
       "purple": [
-       "Prime"
+       "Primm"
       ]
      }
     },
@@ -2913,7 +2913,7 @@
      },
      "lv": {
       "purple": [
-       "Prime"
+       "Primm"
       ]
      }
     },
@@ -2972,7 +2972,7 @@
     {
      "purple": [
       "Cousine",
-      "Prime"
+      "Primm"
      ]
     },
     {
@@ -6709,8 +6709,8 @@
    },
    {
     "word": "el metro",
-    "meaning": "Miessband; Meter",
-    "example": "Mide la mesa con el metro. – Mooss den Dësch mam Miessband."
+    "meaning": "Moossband; Meter",
+    "example": "Mide la mesa con el metro. – Mooss den Dësch mam Moossband."
    }
   ],
   "tip": [
@@ -6848,7 +6848,7 @@
      },
      "meaning": {
       "purple": [
-       "Miessband",
+       "Moossband",
        "Meter"
       ]
      }
@@ -7360,14 +7360,14 @@
   "level": "A1",
   "es": "el metro",
   "type": "POLY",
-  "translation": "Meter • Metro • Miessband",
+  "translation": "Meter • Metro • Moossband",
   "forms": [
    "metro",
    "metros"
   ],
   "explanation": [
    "Haaptiddi: metro ass d’Moossunitéit Meter an och den Zuch ënnert dem Buedem, d’Metro.",
-   "Doheem an am Atelier ass el metro e Miessband.",
+   "Doheem an am Atelier ass el metro e Moossband.",
    "Mat enger Zuel ass et de Meter: cien metros. Mat en, coger oder estación ass et d’Metro."
   ],
   "examples": [
@@ -7381,7 +7381,7 @@
    },
    {
     "es": "¿Tienes un metro para medir la ventana?",
-    "lv": "Hues du e Miessband, fir d’Fënster ze moossen?"
+    "lv": "Hues du e Moossband, fir d’Fënster ze moossen?"
    },
    {
     "es": "La piscina está a cien metros.",
@@ -7410,7 +7410,7 @@
    }
   ],
   "tip": [
-   "Kuck op d’Verb: medir con el metro — mam Miessband moossen, ir en metro — mat der Metro fueren.",
+   "Kuck op d’Verb: medir con el metro — mam Moossband moossen, ir en metro — mat der Metro fueren.",
    "E Quadratmeter ass el metro cuadrado."
   ],
   "important": [
@@ -7433,7 +7433,7 @@
       "el metro"
      ],
      "purple": [
-      "Miessband"
+      "Moossband"
      ]
     },
     {
@@ -7482,7 +7482,7 @@
      },
      "lv": {
       "purple": [
-       "Miessband"
+       "Moossband"
       ]
      }
     },
@@ -7556,7 +7556,7 @@
       "ir en metro"
      ],
      "purple": [
-      "Miessband",
+      "Moossband",
       "Metro"
      ]
     },
@@ -10368,7 +10368,7 @@
   "explanation": [
    "Haaptiddi: llave ass de Schlëssel, mat deem een d’Dieren opspäert.",
    "Un enger Waasser- oder Gasleitung ass la llave de Krunn, deen een zoudréit: la llave del agua, la llave del gas.",
-   "An der Geschirkëscht ass llave de Schlëssel fir Schrauwen; dee verstellbare Schlëssel heescht la llave inglesa."
+   "An der Geschierkëscht ass llave de Schlëssel fir Schrauwen; dee verstellbare Schlëssel heescht la llave inglesa."
   ],
   "examples": [
    {
@@ -10410,7 +10410,7 @@
    }
   ],
   "tip": [
-   "Dier an Auto — Schlëssel, Waasser a Gas — Krunn, Schrauwen — de Schlëssel aus der Geschirkëscht.",
+   "Dier an Auto — Schlëssel, Waasser a Gas — Krunn, Schrauwen — de Schlëssel aus der Geschierkëscht.",
    "Cerrar con llave heescht d’Dier ofspären."
   ],
   "important": [
