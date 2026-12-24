@@ -29,6 +29,7 @@ def units():
     walk(fn)
     for t in EKSTRA:
         if (t,'') in U: U.move_to_end((t,''))
+    for k in [k for k,(v,_) in U.items() if v[:2]>='36']: U.move_to_end(k)  # papildu lapas aiz iepriekšējiem numuriem
     return U
 def load(l):
     T={}

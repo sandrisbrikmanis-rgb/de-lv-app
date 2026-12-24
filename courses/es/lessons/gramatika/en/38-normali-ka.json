@@ -1,0 +1,483 @@
+{
+ "id": "pageWishMore",
+ "title": "It’s normal that… / you don’t need to…",
+ "subtitle": "es normal que, no hace falta que, sin que",
+ "intro": "You already know the subjunctive (*venga*, *esté*). Here are a few more common cases where you need it: an opinion, a need, permission and a condition.",
+ "sections": [
+  {
+   "title": "A short overview",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es normal que estés cansado.",
+       "It’s normal that you’re tired."
+      ],
+      [
+       "No hace falta que vengas.",
+       "You don’t need to come."
+      ],
+      [
+       "Deja que los niños jueguen.",
+       "Let the children play."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "All these Spanish sentences have two parts joined by *que*, and each part has its own doer. If you don’t name the doer, the basic form is enough: *Es normal estar cansado.* — It’s normal to be tired."
+    }
+   ]
+  },
+  {
+   "title": "Words",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "llorar",
+       "to cry"
+      ],
+      [
+       "terminar",
+       "to finish, to end"
+      ],
+      [
+       "dormir",
+       "to sleep"
+      ],
+      [
+       "cansado, cansada",
+       "tired"
+      ],
+      [
+       "raro",
+       "strange"
+      ],
+      [
+       "lógico",
+       "logical"
+      ],
+      [
+       "necesario",
+       "necessary"
+      ],
+      [
+       "hace falta",
+       "it is needed, it is necessary"
+      ],
+      [
+       "dejar",
+       "to let (also: to put down, to leave)"
+      ],
+      [
+       "permitir",
+       "to allow"
+      ],
+      [
+       "prohibir → *prohíbo*, *prohíbe*",
+       "to forbid"
+      ],
+      [
+       "sorprender",
+       "to surprise"
+      ],
+      [
+       "preocupar",
+       "to worry (somebody)"
+      ],
+      [
+       "contestar",
+       "to answer"
+      ],
+      [
+       "cuidar",
+       "to look after, to take care of"
+      ],
+      [
+       "el móvil",
+       "the mobile phone"
+      ],
+      [
+       "la reunión",
+       "the meeting"
+      ],
+      [
+       "la verdad",
+       "the truth"
+      ],
+      [
+       "fumar",
+       "to smoke"
+      ],
+      [
+       "alguien",
+       "somebody"
+      ],
+      [
+       "temprano",
+       "early"
+      ],
+      [
+       "llover → *llueva*",
+       "to rain"
+      ],
+      [
+       "su",
+       "his, her"
+      ],
+      [
+       "seguro",
+       "definitely (also: safe, sure)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "An opinion: *es normal que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "After *es* + adjective + *que*, use the subjunctive if you are giving an opinion about something. You use it even if the thing really is happening."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*es normal que*",
+       "it’s normal that"
+      ],
+      [
+       "*es raro que*",
+       "it’s strange that"
+      ],
+      [
+       "*es lógico que*",
+       "it’s logical that"
+      ],
+      [
+       "*es probable que*",
+       "it’s likely that; probably"
+      ],
+      [
+       "*es una pena que*",
+       "it’s a pity that"
+      ],
+      [
+       "*qué bien que*",
+       "it’s great that, how good that"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es raro que Ana no conteste.",
+       "It’s strange that Ana isn’t answering."
+      ],
+      [
+       "Es probable que llueva mañana.",
+       "It’s likely that it will rain tomorrow."
+      ],
+      [
+       "¡Qué bien que estés aquí!",
+       "It’s great that you’re here!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "If you say that something is true or clear, the ordinary form stays: *es verdad que*, *está claro que*, *seguro que*: *Seguro que Ana viene.* — Ana is definitely coming."
+    }
+   ]
+  },
+  {
+   "title": "A need: *hace falta que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace falta que*",
+       "somebody needs to"
+      ],
+      [
+       "*no hace falta que*",
+       "somebody doesn’t need to"
+      ],
+      [
+       "*es necesario que*",
+       "it is necessary that"
+      ],
+      [
+       "*conviene que*",
+       "it is advisable that"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace falta que alguien compre pan.",
+       "Somebody needs to buy bread."
+      ],
+      [
+       "Hace falta comprar leche.",
+       "We need to buy milk. (Spanish doesn’t name the doer)"
+      ],
+      [
+       "Conviene que llegues temprano.",
+       "It’s a good idea for you to arrive early."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "To let and to forbid",
+   "b": [
+    {
+     "t": "text",
+     "s": "The short way is more common: *me, te, le* … + *dejar, permitir, prohibir* + basic form, with no preposition. With *dejar* people also say *lo, la*: *La dejo salir.* — I let her go out. You can also use *que* and the subjunctive."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi madre no me deja salir.",
+       "My mother doesn’t let me go out."
+      ],
+      [
+       "Mi madre no deja que los niños salgan.",
+       "My mother doesn’t let the children go out."
+      ],
+      [
+       "El médico me prohíbe fumar.",
+       "The doctor forbids me to smoke."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "“It is forbidden” is said with *estar*: *Está prohibido fumar.* — Smoking is forbidden. Signs often just say *Prohibido fumar*."
+    }
+   ]
+  },
+  {
+   "title": "Feelings: *me sorprende que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "These expressions work in the same way as *me gusta que*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me sorprende que*",
+       "it surprises me that"
+      ],
+      [
+       "*me preocupa que*",
+       "it worries me that"
+      ],
+      [
+       "*me molesta que*",
+       "it annoys me that"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me sorprende que Luis cante tan bien.",
+       "It surprises me that Luis sings so well."
+      ],
+      [
+       "Me preocupa que el niño no coma.",
+       "It worries me that the child isn’t eating."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sin que*, *siempre que*, *en caso de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "After *sin que*, *en caso de que* and *siempre que* (as long as) you use the subjunctive. After *después de que* you use it if the thing is still going to happen, just as after *cuando*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sin que*",
+       "without (somebody doing something)"
+      ],
+      [
+       "*siempre que*",
+       "as long as, provided that"
+      ],
+      [
+       "*en caso de que*",
+       "if, in the event that"
+      ],
+      [
+       "*después de que*",
+       "after"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana sale sin que su madre la vea.",
+       "Ana goes out without her mother seeing her."
+      ],
+      [
+       "Te doy mi móvil siempre que lo cuides.",
+       "I’ll give you my mobile as long as you look after it."
+      ],
+      [
+       "En caso de que llueva, nos quedamos en casa.",
+       "If it should rain, we’ll stay at home."
+      ],
+      [
+       "Te llamo después de que termine la reunión.",
+       "I’ll call you after the meeting finishes."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "With the ordinary form, *siempre que* means “every time”, “whenever”: *Siempre que voy a Madrid, veo a Ana.* — Every time I go to Madrid, I see Ana."
+    }
+   ]
+  },
+  {
+   "title": "*durmamos*, *pidamos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "In *-ir* verbs whose vowel changes in the present tense, the subjunctive has a change in all persons. The *nosotros* and *vosotros* forms have *i* or *u*. The exception is *venir*: *vengamos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*dormir*",
+      "*pedir*",
+      "*sentir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "tú",
+       "duermas",
+       "pidas",
+       "sientas"
+      ],
+      [
+       "él / ella",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "nosotros",
+       "durmamos",
+       "pidamos",
+       "sintamos"
+      ],
+      [
+       "vosotros",
+       "durmáis",
+       "pidáis",
+       "sintáis"
+      ],
+      [
+       "ellos / ellas",
+       "duerman",
+       "pidan",
+       "sientan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá quiere que durmamos.",
+       "Mum wants us to sleep."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Watch out",
+   "b": [
+    {
+     "t": "text",
+     "s": "After *si* (if) the ordinary present stays, but after *en caso de que* and *siempre que* (as long as) you need the subjunctive: *si llueve*, but *en caso de que llueva*."
+    }
+   ]
+  },
+  {
+   "title": "Translate",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "It’s strange that Pablo isn’t at home.",
+       "Es raro que Pablo no esté en casa."
+      ],
+      [
+       "You don’t need to work. (with *hacer falta* and the subjunctive)",
+       "No hace falta que trabajes."
+      ],
+      [
+       "It’s normal that the child is crying.",
+       "Es normal que el niño llore."
+      ],
+      [
+       "My father doesn’t let me sing. (with *dejar*)",
+       "Mi padre no me deja cantar."
+      ],
+      [
+       "It’s great that you can come! (to friends; with *qué bien*)",
+       "¡Qué bien que podáis venir!"
+      ],
+      [
+       "It worries me that Grandpa is ill.",
+       "Me preocupa que el abuelo esté enfermo."
+      ],
+      [
+       "The boy goes out without the teacher seeing him.",
+       "El niño sale sin que el profesor lo vea."
+      ],
+      [
+       "Ana is definitely at home. (with *seguro*)",
+       "Seguro que Ana está en casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommended after the page “Doubts, wishes, feelings, ‘even if’”"
+}
