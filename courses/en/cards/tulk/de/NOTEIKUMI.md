@@ -2,6 +2,7 @@
 - 1. rinda sākas ar „Hauptgedanke:“; uzruna „du“; pēdiņas „…“, iekšējās ‚…‘; jaunā pareizrakstība (dass, muss, ß pēc gara patskaņa); domuzīme „ — “.
 - Virsrakstā lietvārdi bez artikula, darbības vārdi nenoteiksmē, īpašības vārdi pamatformā, viss ar lielo sākumburtu.
 - **Stāvi:** vācieši skaita kā briti: ground floor = Erdgeschoss, GB first floor = erster Stock, GB second floor = zweiter Stock. LV skaitlis ir par vienu lielāks, to NEpārnes. ASV first floor = Erdgeschoss, ASV second floor = erster Stock.
+- „bedeutet, …“ / „heißt es, …“ ar komatu prasa „zu“: „bedeutet, etwas _aufzuheben_“ (nevis „aufheben“). Pēc „bedeutet“ akuzatīvs („bedeutet einen Glücksfall“), pēc „ist“ nominatīvs. Pirms atsevišķas domuzīmes komatu neliek.
 - *you* → du/ihr; svešam cilvēkam, klientam, viesim → Sie.
 - Pagātne: ikdienas teikumos dabiski Perfekt („Ich habe … gekauft“); ar sein/haben/modālajiem un stāstījumā Präteritum. Laiks pēc angļu teikuma.
 - Violets saliktiem darbības vārdiem: „_ruft_ … _an_“ (abas daļas atsevišķi); „hat … _geheilt_“ (palīgvārds nav violets).

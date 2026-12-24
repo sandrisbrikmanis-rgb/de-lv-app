@@ -139,20 +139,28 @@ def make(b,h,L,R,H,meta):
             A['comparison'].append({'word':{'green':[w]},'meaning':{'purple':[q for q in re.split(r'; ',z[0].strip()) if q]}})
     o['sectionAccents']=A;o['ids']=meta['ids'];return o
 def build(l):
-    D=T+l+'/';out={'gb':{},'us':{}};me={v:shown(v) for v in out}
+    """atslēga (vārds, id): vienam vārdam var būt divas kartītes"""
+    D=T+l+'/';me={v:json.load(open(f'{BU}kartites-{v}.json')) for v in('gb','us')};ix={v:{(c['en'],c['id']):c for c in me[v]} for v in me};out={'gb':{},'us':{}};K=lambda h:(h[0],h[1])
+    def rd(n):
+        if not os.path.exists(f'{T}src/{n}.txt'):return {}
+        a,b=parse(f'{T}src/{n}.txt'),parse(f'{D}{n}.txt');assert [x[0][0] for x in a]==[x[0][0].strip() for x in b],n
+        return {K(x[0]):(x[1],y[0][1].strip(),[q[2:].strip() for q in y[1]]) for x,y in zip(a,b)}
     for b,G,U in groups():
-        tg={g[0].strip():(g[1].strip(),[y[2:].strip() for y in M]) for g,M in parse(D+b+'.txt')} if G else {}
-        p=f'{D}us-{b}.txt';tu={g[0].strip():(g[1].strip(),[y[2:].strip() for y in M]) for g,M in parse(p)} if os.path.exists(p) else {}
-        d={h[0]:(h,L) for h,L in G}
-        for h,L in G:out['gb'][h[0]]=make(b,h,L,tg[h[0]][1],tg[h[0]][0],me['gb'][h[0]])
+        tg,tu=rd(b),rd('us-'+b)
+        for h,L in G:
+            if K(h) in ix['gb']:out['gb'][K(h)]=make(b,h,L,tg[K(h)][2],tg[K(h)][1],ix['gb'][K(h)])
         for h,L in U:
-            nh,R=usrows(d,h,L);m={}
-            if h[0] in d:m={lvp(x):t for x,t in zip(d[h[0]][1],tg[h[0]][1])}
-            m.update({lvp(x):t for x,t in zip(R,tu[h[0]][1])} if R else {})
-            out['us'][h[0]]=make(b,h,L,[m[lvp(x)] for x in L],tu[h[0]][0] if nh else tg[h[0]][0],me['us'][h[0]])
+            k=K(h)
+            if k not in ix['us']:continue
+            m={}
+            if k in tg:m={lvp(x):t for x,t in zip(tg[k][0],tg[k][2])}
+            if k in tu:m.update({lvp(x):t for x,t in zip(tu[k][0],tu[k][2])})
+            miss=[x for x in L if lvp(x) not in m]
+            if miss:print('E',b,k,'nav tulkojuma',miss);C_['E']+=1;continue
+            out['us'][k]=make(b,h,L,[m[lvp(x)] for x in L],(tu if k in tu else tg)[k][1],ix['us'][k])
     os.makedirs(f'cards/{l}',exist_ok=True)
     for v in out:
-        json.dump([out[v][w] for w in me[v]],open(f'cards/{l}/kartites-{v}.json','w'),ensure_ascii=False,indent=0);print(l,v,len(me[v]))
+        json.dump([out[v][c['en'],c['id']] for c in me[v] if (c['en'],c['id']) in out[v]],open(f'cards/{l}/kartites-{v}.json','w'),ensure_ascii=False,indent=0);print(l,v,len(out[v]),'no',len(me[v]))
 if __name__=='__main__':
     c=sys.argv[1]
     if c=='src':src()
