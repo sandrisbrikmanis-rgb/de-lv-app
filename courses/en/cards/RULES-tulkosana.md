@@ -29,3 +29,12 @@ X …        E tikai tulkojums        C nozīme = tikai piemēra tulkojums      
 ## Pārbaude un kārtība
 No `courses/en`: `python3 tools/cards_i18n.py check <l> k-NN us-k-NN …` → KĻŪDAS 0; katru W rindu izskatīt.
 Viens palīgs tulko, CITS izlasa visu un tikai ziņo (`/home/claude/w/kt/<l>/rev/k-NN.tsv`), Claude izvērtē katru atradumu, tad programma, tad nākamā valoda. Žurnāli: `cards/tulk/parbaude/<l>/`.
+
+## Biežākās kļūdas (no DE, RU, UK pārbaudēm) — tulkotājs izvairās, pārbaudītājs meklē
+- „Par laikapstākļiem *fine* ir…”, „Par sāpēm *x* nozīmē…” NAV burtiski („О погоде *fine* означает…”, „Про біль це…”), bet „Ja runa ir par laikapstākļiem, *fine* nozīmē…” tajā valodā.
+- „Runā ar *to*”, „lieto ar *in*”, „biļete ar *for*” lasās kā „sarunājas ar *to*”: raksti „aiz *talk* liek prievārdu *to*”, „*trailer* lieto kopā ar prievārdu *for*”. Kails angļu vārds nestāv kā mērķvalodas lietvārda īpašības vārds („*Remote* vieta” → „vārds *remote* par vietu”).
+- „ar laiku”, „ar cilvēku” → „kopā ar laika norādi”, „ja papildinātājs ir cilvēks”. „Šis vārds ir spožs par gaismu” → „nozīmē spožs, ja runa ir par gaismu”.
+- Violetajā neliek noliegumu, palīgvārdu vai artikulu, kas nav nozīmes daļa („Не _объедайся_”, „keinen _Buckel_”).
+- on Mondays / on Sundays (daudzskaitlis) = katru pirmdienu / svētdienu. „very” nepieliek, ja angliski tā nav, un neizlaiž, ja ir.
+- Vārds, kas angliski ir daudzskaitlī/vienskaitlī, mērķvalodā var būt citādi: piezīme ir par ANGĻU vārdu, un apgalvojumam par mērķvalodu jābūt patiesam.
+- Vienu un to pašu kļūdu labo gan k-, gan us-failā.
