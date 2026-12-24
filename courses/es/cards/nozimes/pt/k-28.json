@@ -1,0 +1,8964 @@
+[
+ {
+  "id": "b2:50",
+  "level": "B2",
+  "es": "derivar",
+  "type": "POLY",
+  "translation": "Provir • Derivar • Encaminhar",
+  "forms": [
+   "derivar",
+   "deriva",
+   "derivan",
+   "derivó"
+  ],
+  "explanation": [
+   "Ideia principal: derivar de significa provir de alguma coisa, ter nela a sua origem: deriva del latín.",
+   "Na língua e na matemática, derivar é derivar: obter uma palavra ou uma função a partir de outra.",
+   "Com um complemento e a preposição a ou hacia, significa encaminhar para outro lugar: um doente, o trânsito ou uma conversa."
+  ],
+  "examples": [
+   {
+    "es": "Muchos problemas derivan de la falta de sueño.",
+    "lv": "Muitos problemas provêm da falta de sono."
+   },
+   {
+    "es": "Podemos derivar un adjetivo de este verbo.",
+    "lv": "Podemos derivar um adjetivo deste verbo."
+   },
+   {
+    "es": "El médico me derivó al especialista.",
+    "lv": "O médico encaminhou-me para o especialista."
+   },
+   {
+    "es": "La policía derivó el tráfico hacia otra calle.",
+    "lv": "A polícia encaminhou o trânsito para outra rua."
+   },
+   {
+    "es": "Esta palabra deriva del árabe.",
+    "lv": "Esta palavra provém do árabe."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "proceder",
+    "meaning": "vir de; provir",
+    "example": "Este vino procede de Italia. – Este vinho vem de Itália."
+   },
+   {
+    "word": "desviar",
+    "meaning": "desviar",
+    "example": "Desviaron el autobús por las obras. – Desviaram o autocarro por causa das obras."
+   },
+   {
+    "word": "enviar",
+    "meaning": "enviar",
+    "example": "Envía el formulario por correo. – Envia o formulário pelo correio."
+   }
+  ],
+  "tip": [
+   "Depois de de, procura a origem de onde algo provém; depois de a ou hacia, o destino para onde alguém o encaminha.",
+   "O substantivo la derivada é, na matemática, a derivada."
+  ],
+  "important": [
+   "Derivar en significa transformar-se em alguma coisa: La discusión derivó en una pelea — a discussão acabou em pancadaria.",
+   "Diz derivar de, e não «derivar desde»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "derivar de",
+      "deriva del latín"
+     ],
+     "purple": [
+      "provir"
+     ]
+    },
+    {
+     "blue": [
+      "derivar"
+     ],
+     "purple": [
+      "derivar"
+     ]
+    },
+    {
+     "blue": [
+      "a",
+      "hacia"
+     ],
+     "purple": [
+      "encaminhar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "derivan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "provêm"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "derivar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "derivar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "derivó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "encaminhou"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "derivó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "encaminhou"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "deriva"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "provém"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "proceder"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vir de",
+       "provir"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "desviar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "desviar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "enviar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "enviar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de",
+      "a",
+      "hacia"
+     ],
+     "purple": [
+      "provém",
+      "encaminha"
+     ]
+    },
+    {
+     "blue": [
+      "la derivada"
+     ],
+     "purple": [
+      "derivada"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Derivar en",
+      "La discusión derivó en una pelea"
+     ]
+    },
+    {
+     "blue": [
+      "derivar de"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:117",
+  "level": "B2",
+  "es": "acreditar",
+  "type": "POLY",
+  "translation": "Comprovar • Acreditar (oficialmente)",
+  "forms": [
+   "acreditar",
+   "acredita",
+   "acreditó",
+   "acreditados"
+  ],
+  "explanation": [
+   "Ideia principal: acreditar é comprovar alguma coisa com um documento ou uma prova, mas, quando se trata de uma instituição, de um jornalista ou de um diplomata, é acreditar oficialmente.",
+   "Nos serviços públicos pedem para acreditar la identidad: comprovar com um documento quem és.",
+   "Acreditar, neste sentido, é reconhecer oficialmente e dar autorização para trabalhar: un laboratorio acreditado."
+  ],
+  "examples": [
+   {
+    "es": "Este documento acredita su identidad.",
+    "lv": "Este documento comprova a sua identidade."
+   },
+   {
+    "es": "El festival acreditó a cien periodistas.",
+    "lv": "O festival acreditou cem jornalistas."
+   },
+   {
+    "es": "Tiene que acreditar sus estudios con un título.",
+    "lv": "Tem de comprovar os seus estudos com um diploma."
+   },
+   {
+    "es": "Solo pueden entrar los fotógrafos acreditados.",
+    "lv": "Só podem entrar os fotógrafos acreditados."
+   },
+   {
+    "es": "El recibo acredita que he pagado.",
+    "lv": "O recibo comprova que paguei."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "demostrar",
+    "meaning": "demonstrar; provar",
+    "example": "Voy a demostrar que tengo razón. – Vou demonstrar que tenho razão."
+   },
+   {
+    "word": "el carné",
+    "meaning": "carta; cartão (de identificação)",
+    "example": "¿Llevas el carné de conducir? – Tens contigo a carta de condução?"
+   },
+   {
+    "word": "negar",
+    "meaning": "negar",
+    "example": "Niega que estuvo allí. – Ele nega que tenha estado lá."
+   }
+  ],
+  "tip": [
+   "Se na frase há documento, identidad ou pago, o sentido é comprovar; se há periodista, embajador ou laboratorio, é acreditar oficialmente.",
+   "O substantivo la acreditación é muitas vezes o cartão de acesso que se traz ao pescoço num evento."
+  ],
+  "important": [
+   "Numa conversa, «provar» é demostrar ou probar. Acreditar é uma palavra formal.",
+   "É um falso amigo: em espanhol não significa «acreditar» no sentido de crer. Para isso usa-se creer."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "acreditar"
+     ],
+     "purple": [
+      "comprovar",
+      "acreditar"
+     ]
+    },
+    {
+     "blue": [
+      "acreditar la identidad"
+     ],
+     "purple": [
+      "comprovar"
+     ]
+    },
+    {
+     "blue": [
+      "un laboratorio acreditado"
+     ],
+     "purple": [
+      "Acreditar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "acredita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "comprova"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acreditó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "acreditou"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acreditar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "comprovar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acreditados"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "acreditados"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acredita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "comprova"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "demostrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "demonstrar",
+       "provar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el carné"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "carta",
+       "cartão"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "negar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "negar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "documento",
+      "identidad",
+      "pago",
+      "periodista",
+      "embajador",
+      "laboratorio"
+     ],
+     "purple": [
+      "comprovar",
+      "acreditar"
+     ]
+    },
+    {
+     "blue": [
+      "la acreditación"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "demostrar",
+      "probar",
+      "Acreditar"
+     ]
+    },
+    {
+     "blue": [
+      "creer"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:175",
+  "level": "B2",
+  "es": "asediar",
+  "type": "POLY",
+  "translation": "Cercar • Assediar",
+  "forms": [
+   "asediar",
+   "asediaron",
+   "asedian",
+   "asediado"
+  ],
+  "explanation": [
+   "Ideia principal: asediar é cercar uma cidade ou uma fortaleza com um exército e, em sentido figurado, assediar uma pessoa, importuná-la sem parar.",
+   "Na guerra, quando se usa asediar, ninguém consegue entrar nem sair: asediar un castillo.",
+   "Aquilo com que se assedia alguém indica-se com a preposição con: asediar con preguntas, asediar con llamadas."
+  ],
+  "examples": [
+   {
+    "es": "El ejército asedió la ciudad durante un año.",
+    "lv": "O exército cercou a cidade durante um ano."
+   },
+   {
+    "es": "Los periodistas asediaron a la actriz con preguntas.",
+    "lv": "Os jornalistas assediaram a atriz com perguntas."
+   },
+   {
+    "es": "Los enemigos asediaron el castillo.",
+    "lv": "Os inimigos cercaram o castelo."
+   },
+   {
+    "es": "Los vendedores asedian a los turistas en la playa.",
+    "lv": "Os vendedores assediam os turistas na praia."
+   },
+   {
+    "es": "El futbolista se siente asediado por los fans.",
+    "lv": "O futebolista sente-se assediado pelos fãs."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "rodear",
+    "meaning": "rodear",
+    "example": "Un muro rodea el jardín. – Um muro rodeia o jardim."
+   },
+   {
+    "word": "molestar",
+    "meaning": "incomodar",
+    "example": "No molestes a tu hermana. – Não incomodes a tua irmã!"
+   },
+   {
+    "word": "el asedio",
+    "meaning": "cerco",
+    "example": "El asedio terminó en primavera. – O cerco terminou na primavera."
+   }
+  ],
+  "tip": [
+   "Se o complemento é ciudad ou castillo, o sentido é cercar; se é uma pessoa, é assediar.",
+   "Imagina uma pessoa famosa rodeada de jornalistas: também ela está como uma fortaleza cercada."
+  ],
+  "important": [
+   "Para o assédio sexual ou a perseguição prolongada usam-se acosar e el acoso.",
+   "Estar simplesmente à volta é rodear; asediar implica sempre pressão."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "asediar"
+     ],
+     "purple": [
+      "cercar",
+      "assediar"
+     ]
+    },
+    {
+     "blue": [
+      "asediar",
+      "asediar un castillo"
+     ]
+    },
+    {
+     "blue": [
+      "con",
+      "asediar con preguntas",
+      "asediar con llamadas"
+     ],
+     "purple": [
+      "assedia"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "asedió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cercou"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asediaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "assediaram"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asediaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cercaram"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asedian"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "assediam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "asediado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "assediado"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "rodear"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "rodear"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "molestar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "incomodar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el asedio"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "cerco"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "ciudad",
+      "castillo"
+     ],
+     "purple": [
+      "cercar",
+      "assediar"
+     ]
+    },
+    {
+     "purple": [
+      "cercada"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "acosar",
+      "el acoso"
+     ]
+    },
+    {
+     "blue": [
+      "rodear",
+      "asediar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:192",
+  "level": "B2",
+  "es": "rescatar",
+  "type": "POLY",
+  "translation": "Resgatar • Recuperar",
+  "forms": [
+   "rescatar",
+   "rescataron",
+   "rescató",
+   "rescatado"
+  ],
+  "explanation": [
+   "Ideia principal: rescatar é resgatar uma pessoa ou um animal de um perigo, mas, quando se trata de objetos, dinheiro ou recordações, é recuperar.",
+   "O lugar de onde se resgata alguém indica-se com a preposição de: rescatar a alguien del mar.",
+   "Recupera-se aquilo que estava perdido ou esquecido: rescatar una tradición."
+  ],
+  "examples": [
+   {
+    "es": "Los bomberos rescataron a un gato del tejado.",
+    "lv": "Os bombeiros resgataram um gato do telhado."
+   },
+   {
+    "es": "El técnico rescató las fotos del ordenador roto.",
+    "lv": "O técnico recuperou as fotografias do computador avariado."
+   },
+   {
+    "es": "Un barco rescató a los pescadores.",
+    "lv": "Um barco resgatou os pescadores."
+   },
+   {
+    "es": "Quieren rescatar una fiesta antigua del pueblo.",
+    "lv": "Querem recuperar uma festa antiga da aldeia."
+   },
+   {
+    "es": "El perro fue rescatado de la calle.",
+    "lv": "O cão foi resgatado da rua."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "salvar",
+    "meaning": "salvar",
+    "example": "El médico le salvó la vida. – O médico salvou-lhe a vida."
+   },
+   {
+    "word": "recuperar",
+    "meaning": "recuperar",
+    "example": "He recuperado mi maleta. – Recuperei a minha mala."
+   },
+   {
+    "word": "el rescate",
+    "meaning": "resgate",
+    "example": "El rescate duró toda la noche. – O resgate durou toda a noite."
+   }
+  ],
+  "tip": [
+   "Se o complemento é um ser vivo, o sentido é resgatar; se é um objeto, dados ou uma tradição, é recuperar.",
+   "O substantivo el rescate é tanto a operação de salvamento como o dinheiro que os raptores exigem."
+  ],
+  "important": [
+   "Antes de uma palavra que designa uma pessoa é preciso a: rescatar a un niño, mas rescatar un documento.",
+   "Encontrar simplesmente umas chaves perdidas é encontrar, e não rescatar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "rescatar"
+     ],
+     "purple": [
+      "resgatar",
+      "recuperar"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "rescatar a alguien del mar"
+     ],
+     "purple": [
+      "resgata"
+     ]
+    },
+    {
+     "blue": [
+      "rescatar una tradición"
+     ],
+     "purple": [
+      "Recupera"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "rescataron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "resgataram"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rescató"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "recuperou"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rescató"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "resgatou"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rescatar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "recuperar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rescatado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "resgatado"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "salvar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "salvar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "recuperar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "recuperar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el rescate"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "resgate"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "resgatar",
+      "recuperar"
+     ]
+    },
+    {
+     "blue": [
+      "el rescate"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "a",
+      "rescatar a un niño",
+      "rescatar un documento"
+     ]
+    },
+    {
+     "blue": [
+      "encontrar",
+      "rescatar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:195",
+  "level": "B2",
+  "es": "reventar",
+  "type": "POLY",
+  "translation": "Rebentar • Irritar",
+  "forms": [
+   "reventar",
+   "revienta",
+   "reventó",
+   "reventado"
+  ],
+  "explanation": [
+   "Ideia principal: reventar é rebentar com força, como um pneu ou um balão, mas na linguagem coloquial me revienta significa «irrita-me muito».",
+   "No presente, o e muda para ie: reviento, revientas, revienta, mas reventamos.",
+   "No sentido de «irritar», a frase constrói-se como com gustar: me revienta esperar."
+  ],
+  "examples": [
+   {
+    "es": "El globo reventó en mi mano.",
+    "lv": "O balão rebentou-me na mão."
+   },
+   {
+    "es": "Me revienta la gente que habla en el cine.",
+    "lv": "Irritam-me as pessoas que falam no cinema."
+   },
+   {
+    "es": "La rueda reventó en la autopista.",
+    "lv": "O pneu rebentou na autoestrada."
+   },
+   {
+    "es": "La tubería ha reventado por el frío.",
+    "lv": "O cano rebentou por causa do frio."
+   },
+   {
+    "es": "Le revienta levantarse temprano.",
+    "lv": "Irrita-o levantar-se cedo."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "explotar",
+    "meaning": "explodir",
+    "example": "La bomba no explotó. – A bomba não explodiu."
+   },
+   {
+    "word": "romperse",
+    "meaning": "partir-se",
+    "example": "El vaso se rompió. – O copo partiu-se."
+   },
+   {
+    "word": "molestar",
+    "meaning": "incomodar; irritar",
+    "example": "Me molesta el humo. – O fumo incomoda-me."
+   }
+  ],
+  "tip": [
+   "Um pneu, um balão e um cano rebentam; com me, te ou le e uma ação, o sentido é irritar.",
+   "Estoy reventado significa, na linguagem coloquial, «estou completamente estafado»."
+  ],
+  "important": [
+   "O segundo sentido é coloquial e forte. É mais delicado dizer me molesta mucho.",
+   "A exclamação ¡Que reviente! é muito grosseira; não a uses."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "reventar",
+      "me revienta"
+     ],
+     "purple": [
+      "rebentar",
+      "irrita"
+     ]
+    },
+    {
+     "blue": [
+      "e",
+      "ie",
+      "reviento",
+      "revientas",
+      "revienta",
+      "reventamos"
+     ]
+    },
+    {
+     "blue": [
+      "gustar",
+      "me revienta esperar"
+     ],
+     "purple": [
+      "irritar"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "reventó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rebentou"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "revienta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Irritam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reventó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rebentou"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "reventado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rebentou"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "revienta"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Irrita"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "explotar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "explodir"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "romperse"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "partir-se"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "molestar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "incomodar",
+       "irritar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "me",
+      "te",
+      "le"
+     ],
+     "purple": [
+      "rebentam",
+      "irritar"
+     ]
+    },
+    {
+     "blue": [
+      "Estoy reventado"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "me molesta mucho"
+     ]
+    },
+    {
+     "blue": [
+      "¡Que reviente!"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:258",
+  "level": "B2",
+  "es": "hinchar",
+  "type": "POLY",
+  "translation": "Encher • Exagerar • Inchar",
+  "forms": [
+   "hinchar",
+   "hincha",
+   "hinchó",
+   "hinchado",
+   "hincharse"
+  ],
+  "explanation": [
+   "Ideia principal: hinchar é encher de ar, por exemplo um balão ou um pneu, mas, quando se trata de notícias e números, é exagerar.",
+   "Com se e uma parte do corpo, significa inchar: se me ha hinchado el pie — o meu pé inchou.",
+   "O verbo é regular: hincho, hinchas, hincha."
+  ],
+  "examples": [
+   {
+    "es": "Papá hincha los globos para la fiesta.",
+    "lv": "O pai enche os balões para a festa."
+   },
+   {
+    "es": "El periódico hinchó la noticia.",
+    "lv": "O jornal exagerou a notícia."
+   },
+   {
+    "es": "Se me ha hinchado la rodilla.",
+    "lv": "O meu joelho inchou."
+   },
+   {
+    "es": "Tengo que hinchar las ruedas de la bici.",
+    "lv": "Tenho de encher os pneus da bicicleta."
+   },
+   {
+    "es": "No hinches la historia, solo fue un susto.",
+    "lv": "Não exageres a história, foi só um susto!"
+   }
+  ],
+  "comparison": [
+   {
+    "word": "inflar",
+    "meaning": "encher (de ar)",
+    "example": "Infla el flotador, por favor. – Enche a boia, por favor."
+   },
+   {
+    "word": "exagerar",
+    "meaning": "exagerar",
+    "example": "No exageres, no es tan caro. – Não exageres, não é assim tão caro."
+   },
+   {
+    "word": "soplar",
+    "meaning": "soprar",
+    "example": "Sopla las velas. – Sopra as velas!"
+   }
+  ],
+  "tip": [
+   "Um balão e um pneu — encher; noticia ou historia — exagerar; a perna ou o olho com se — inchar.",
+   "Hincharse a ou hincharse de significa fazer alguma coisa sem medida: me hinché de cerezas — empanturrei-me de cerejas."
+  ],
+  "important": [
+   "El hincha e la hincha são o adepto e a adepta de futebol.",
+   "Soprar uma vela ou a sopa quente é soplar, e não hinchar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hinchar"
+     ],
+     "purple": [
+      "encher",
+      "exagerar"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "se me ha hinchado el pie"
+     ],
+     "purple": [
+      "inchar",
+      "inchou"
+     ]
+    },
+    {
+     "blue": [
+      "hincho",
+      "hinchas",
+      "hincha"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "hincha"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "enche"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hinchó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "exagerou"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hinchado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "inchou"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hinchar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "encher"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hinches"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "exageres"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "inflar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "encher"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "exagerar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "exagerar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "soplar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "soprar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "noticia",
+      "historia",
+      "se"
+     ],
+     "purple": [
+      "encher",
+      "exagerar",
+      "inchar"
+     ]
+    },
+    {
+     "blue": [
+      "Hincharse a",
+      "hincharse de",
+      "me hinché de cerezas"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "El hincha",
+      "la hincha"
+     ]
+    },
+    {
+     "blue": [
+      "soplar",
+      "hinchar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:304",
+  "level": "B2",
+  "es": "incubar",
+  "type": "POLY",
+  "translation": "Chocar • Desenvolver-se",
+  "forms": [
+   "incubar",
+   "incuba",
+   "incuban",
+   "incubando"
+  ],
+  "explanation": [
+   "Ideia principal: incubar é chocar ovos, mas, quando se trata de uma doença, significa que ela já se desenvolve no organismo, embora ainda não se note nada.",
+   "Quando se trata de uma doença, diz-se incubar una gripe: a pessoa está infetada, mas ainda não adoeceu a sério.",
+   "Com se, também uma crise ou um conflito pode desenvolver-se às escondidas: la crisis se incubaba."
+  ],
+  "examples": [
+   {
+    "es": "La gallina incuba los huevos.",
+    "lv": "A galinha choca os ovos."
+   },
+   {
+    "es": "El virus se incuba en cinco días.",
+    "lv": "O vírus desenvolve-se em cinco dias."
+   },
+   {
+    "es": "Los pingüinos emperador incuban un solo huevo.",
+    "lv": "Os pinguins-imperadores chocam um único ovo."
+   },
+   {
+    "es": "Creo que estoy incubando una gripe.",
+    "lv": "Acho que tenho uma gripe a desenvolver-se."
+   },
+   {
+    "es": "El conflicto se incubó durante años.",
+    "lv": "O conflito desenvolveu-se ao longo de anos."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "poner huevos",
+    "meaning": "pôr ovos",
+    "example": "Esta gallina pone huevos muy grandes. – Esta galinha põe ovos muito grandes."
+   },
+   {
+    "word": "contagiar",
+    "meaning": "contagiar; pegar",
+    "example": "Me has contagiado el resfriado. – Pegaste-me a constipação."
+   },
+   {
+    "word": "enfermar",
+    "meaning": "adoecer",
+    "example": "Enfermó durante el viaje. – Ela adoeceu durante a viagem."
+   }
+  ],
+  "tip": [
+   "Se aparece uma ave ou huevos, o sentido é chocar; se aparece virus, gripe ou crisis, é desenvolver-se.",
+   "El período de incubación é o tempo que vai da infeção até aos primeiros sintomas da doença."
+  ],
+  "important": [
+   "Incubar não é «estar doente»: é a fase anterior aos sintomas.",
+   "Pôr um ovo é poner un huevo, e não incubar un huevo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "incubar"
+     ],
+     "purple": [
+      "chocar",
+      "se desenvolve"
+     ]
+    },
+    {
+     "blue": [
+      "incubar una gripe"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "la crisis se incubaba"
+     ],
+     "purple": [
+      "desenvolver-se"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "incuba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "choca"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "incuba"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "desenvolve-se"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "incuban"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "chocam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "incubando"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "desenvolver-se"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "incubó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "desenvolveu-se"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "poner huevos"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pôr ovos"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "contagiar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "contagiar",
+       "pegar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "enfermar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "adoecer"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "huevos",
+      "virus",
+      "gripe",
+      "crisis"
+     ],
+     "purple": [
+      "chocar",
+      "desenvolver-se"
+     ]
+    },
+    {
+     "blue": [
+      "El período de incubación"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Incubar"
+     ]
+    },
+    {
+     "blue": [
+      "poner un huevo",
+      "incubar un huevo"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:374",
+  "level": "B2",
+  "es": "desmentir",
+  "type": "POLY",
+  "translation": "Desmentir • Refutar",
+  "forms": [
+   "desmentir",
+   "desmiente",
+   "desmienten",
+   "desmintió"
+  ],
+  "explanation": [
+   "Ideia principal: desmentir é desmentir, ou seja, declarar que uma notícia não é verdadeira, ou refutar — mostrar com factos que ela é falsa.",
+   "Se o sujeito é uma pessoa, trata-se geralmente de desmentir; se é pruebas ou datos, de refutar.",
+   "O radical muda: no presente desmiento, desmiente, no passado desmintió, desmintieron."
+  ],
+  "examples": [
+   {
+    "es": "El ministro desmintió la noticia.",
+    "lv": "O ministro desmentiu a notícia."
+   },
+   {
+    "es": "Las pruebas desmienten sus palabras.",
+    "lv": "As provas refutam as palavras dele."
+   },
+   {
+    "es": "La cantante desmiente que esté enferma.",
+    "lv": "A cantora desmente que esteja doente."
+   },
+   {
+    "es": "Los números desmienten esa teoría.",
+    "lv": "Os números refutam essa teoria."
+   },
+   {
+    "es": "El club no quiso desmentir el rumor.",
+    "lv": "O clube não quis desmentir o boato."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "negar",
+    "meaning": "negar",
+    "example": "Negó con la cabeza. – Ele negou com a cabeça."
+   },
+   {
+    "word": "mentir",
+    "meaning": "mentir",
+    "example": "No me mientas. – Não me mintas!"
+   },
+   {
+    "word": "confirmar",
+    "meaning": "confirmar",
+    "example": "El hotel confirmó la reserva. – O hotel confirmou a reserva."
+   }
+  ],
+  "tip": [
+   "Dentro da palavra está mentir (mentir): desmentir é dizer ou mostrar que alguma coisa é mentira.",
+   "Nas notícias aparece muitas vezes o par confirmar o desmentir — confirmar ou desmentir."
+  ],
+  "important": [
+   "Desmente-se uma notícia ou um boato. Se uma criança nega a sua culpa, usa negar.",
+   "No passado diz-se desmintió, e não «desmentió»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "desmentir"
+     ],
+     "purple": [
+      "desmentir",
+      "refutar"
+     ]
+    },
+    {
+     "blue": [
+      "pruebas",
+      "datos"
+     ],
+     "purple": [
+      "desmentir",
+      "refutar"
+     ]
+    },
+    {
+     "blue": [
+      "desmiento",
+      "desmiente",
+      "desmintió",
+      "desmintieron"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "desmintió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "desmentiu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desmienten"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "refutam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desmiente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "desmente"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desmienten"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "refutam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desmentir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "desmentir"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "negar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "negar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mentir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mentir"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "confirmar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "confirmar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "mentir",
+      "desmentir"
+     ]
+    },
+    {
+     "blue": [
+      "confirmar o desmentir"
+     ],
+     "purple": [
+      "desmentir"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "negar"
+     ],
+     "purple": [
+      "Desmente"
+     ]
+    },
+    {
+     "blue": [
+      "desmintió"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:419",
+  "level": "B2",
+  "es": "espinoso",
+  "type": "POLY",
+  "translation": "Espinhoso • Melindroso",
+  "forms": [
+   "espinoso",
+   "espinosa",
+   "espinosos",
+   "espinosas"
+  ],
+  "explanation": [
+   "Ideia principal: espinoso é espinhoso quando se trata de uma planta, mas, quando se trata de uma questão ou de um tema, é melindroso, difícil e desagradável.",
+   "A palavra vem de la espina — o espinho e também a espinha do peixe.",
+   "O que é melindroso é normalmente asunto, tema ou cuestión: un tema espinoso."
+  ],
+  "examples": [
+   {
+    "es": "El cactus es una planta espinosa.",
+    "lv": "O cato é uma planta espinhosa."
+   },
+   {
+    "es": "El dinero es un tema espinoso en mi familia.",
+    "lv": "O dinheiro é um tema melindroso na minha família."
+   },
+   {
+    "es": "El camino está lleno de arbustos espinosos.",
+    "lv": "O caminho está cheio de arbustos espinhosos."
+   },
+   {
+    "es": "El periodista hizo una pregunta espinosa.",
+    "lv": "O jornalista fez uma pergunta melindrosa."
+   },
+   {
+    "es": "Las ramas espinosas me rompieron la camisa.",
+    "lv": "Os ramos espinhosos rasgaram-me a camisa."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "delicado",
+    "meaning": "delicado",
+    "example": "Es un asunto delicado. – É um assunto delicado."
+   },
+   {
+    "word": "difícil",
+    "meaning": "difícil",
+    "example": "El examen fue difícil. – O exame foi difícil."
+   },
+   {
+    "word": "liso",
+    "meaning": "liso",
+    "example": "Esta hoja es lisa y verde. – Esta folha é lisa e verde."
+   }
+  ],
+  "tip": [
+   "Uma planta — espinhosa; um tema de conversa — melindroso.",
+   "Imagina: num arbusto espinhoso e numa pergunta melindrosa é melhor não tocar."
+  ],
+  "important": [
+   "O espinho da rosa e a espinha do peixe dizem-se com a mesma palavra: la espina.",
+   "Não confundas com las espinacas — são os espinafres."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "espinoso"
+     ],
+     "purple": [
+      "espinhoso",
+      "melindroso"
+     ]
+    },
+    {
+     "blue": [
+      "la espina"
+     ]
+    },
+    {
+     "blue": [
+      "asunto",
+      "tema",
+      "cuestión",
+      "un tema espinoso"
+     ],
+     "purple": [
+      "melindroso"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "espinosa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "espinhosa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espinoso"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "melindroso"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espinosos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "espinhosos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espinosa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "melindrosa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "espinosas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "espinhosos"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "delicado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "delicado"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "difícil"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "difícil"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "liso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "liso"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "espinhosa",
+      "melindroso"
+     ]
+    },
+    {
+     "purple": [
+      "espinhoso",
+      "melindrosa"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la espina"
+     ]
+    },
+    {
+     "blue": [
+      "las espinacas"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:436",
+  "level": "B2",
+  "es": "el rodaje",
+  "type": "POLY",
+  "translation": "Filmagens • Rodagem",
+  "forms": [
+   "rodaje"
+  ],
+  "explanation": [
+   "Ideia principal: rodaje são as filmagens de um filme, mas, num carro ou num motor novo, é a rodagem, os primeiros quilómetros feitos com cuidado.",
+   "Os dois sentidos vêm de rodar: rolar e também filmar.",
+   "Em sentido figurado, tener rodaje é «ter experiência»: al equipo le falta rodaje."
+  ],
+  "examples": [
+   {
+    "es": "El rodaje de la serie duró tres meses.",
+    "lv": "As filmagens da série duraram três meses."
+   },
+   {
+    "es": "El coche nuevo todavía está en rodaje.",
+    "lv": "O carro novo ainda está em rodagem."
+   },
+   {
+    "es": "Cortaron la calle por un rodaje.",
+    "lv": "Cortaram a rua por causa de umas filmagens."
+   },
+   {
+    "es": "Durante el rodaje, no corras mucho con la moto.",
+    "lv": "Durante a rodagem, não andes muito depressa com a mota."
+   },
+   {
+    "es": "La actriz se puso enferma en pleno rodaje.",
+    "lv": "A atriz adoeceu em plenas filmagens."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el montaje",
+    "meaning": "montagem",
+    "example": "El montaje del vídeo es difícil. – A montagem do vídeo é difícil."
+   },
+   {
+    "word": "la rueda",
+    "meaning": "roda",
+    "example": "La bici tiene una rueda nueva. – A bicicleta tem uma roda nova."
+   },
+   {
+    "word": "la película",
+    "meaning": "filme",
+    "example": "La película dura dos horas. – O filme dura duas horas."
+   }
+  ],
+  "tip": [
+   "Com película, serie ou actor, trata-se de filmagens; com coche, moto ou motor, da rodagem.",
+   "Filmar é rodar: Rodaron la película en Almería."
+  ],
+  "important": [
+   "Gravar um vídeo caseiro com o telemóvel é grabar. El rodaje é a filmagem de um filme ou de uma série a sério.",
+   "A palavra é do género masculino: el rodaje, e não «la rodaje», embora em português se diga «a rodagem»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "rodaje"
+     ],
+     "purple": [
+      "filmagens",
+      "rodagem"
+     ]
+    },
+    {
+     "blue": [
+      "rodar"
+     ]
+    },
+    {
+     "blue": [
+      "tener rodaje",
+      "al equipo le falta rodaje"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "rodaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "filmagens"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rodaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rodagem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rodaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "filmagens"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rodaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rodagem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "rodaje"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "filmagens"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el montaje"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "montagem"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la rueda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "roda"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la película"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "filme"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "película",
+      "serie",
+      "actor",
+      "coche",
+      "moto",
+      "motor"
+     ],
+     "purple": [
+      "filmagens",
+      "rodagem"
+     ]
+    },
+    {
+     "blue": [
+      "rodar",
+      "Rodaron la película en Almería."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "grabar",
+      "El rodaje"
+     ]
+    },
+    {
+     "blue": [
+      "el rodaje"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:483",
+  "level": "B2",
+  "es": "calar",
+  "type": "POLY",
+  "translation": "Encharcar • Topar • Enraizar-se • Ir-se abaixo",
+  "forms": [
+   "calar",
+   "caló",
+   "calado",
+   "calé"
+  ],
+  "explanation": [
+   "Ideia principal: calar significa penetrar: a chuva encharca a roupa, tu topas uma pessoa, uma ideia enraíza-se nas mentes.",
+   "Na linguagem coloquial, calar a alguien é topar alguém, perceber como essa pessoa é na realidade.",
+   "Quando se trata de um motor, diz-se calarse: se me ha calado el coche — o meu carro foi-se abaixo."
+  ],
+  "examples": [
+   {
+    "es": "La lluvia me caló hasta los huesos.",
+    "lv": "A chuva encharcou-me até aos ossos."
+   },
+   {
+    "es": "Te he calado: quieres dinero.",
+    "lv": "Já te topei: queres dinheiro."
+   },
+   {
+    "es": "Su mensaje caló en los jóvenes.",
+    "lv": "A mensagem dela enraizou-se nos jovens."
+   },
+   {
+    "es": "Se me caló el coche en el semáforo.",
+    "lv": "O carro foi-se abaixo no semáforo."
+   },
+   {
+    "es": "Lo calé el primer día: es un mentiroso.",
+    "lv": "Topei-o logo no primeiro dia: é um mentiroso."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "mojar",
+    "meaning": "molhar",
+    "example": "No mojes el libro. – Não molhes o livro!"
+   },
+   {
+    "word": "engañar",
+    "meaning": "enganar",
+    "example": "A mí no me engañas. – A mim não me enganas."
+   },
+   {
+    "word": "arrancar",
+    "meaning": "arrancar; pegar",
+    "example": "El coche no arranca. – O carro não pega."
+   }
+  ],
+  "tip": [
+   "A chuva — encharcar; uma pessoa — topar; uma ideia — enraizar-se; o carro com se — ir-se abaixo.",
+   "A expressão calado hasta los huesos significa «molhado até aos ossos»."
+  ],
+  "important": [
+   "Não confundas calar com callar (calar, ficar em silêncio): um l ou dois mudam o sentido.",
+   "Calarse também se pode dizer de uma pessoa: me he calado — fiquei encharcado."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "calar"
+     ],
+     "purple": [
+      "encharca",
+      "topas",
+      "enraíza-se"
+     ]
+    },
+    {
+     "blue": [
+      "calar a alguien"
+     ],
+     "purple": [
+      "topar"
+     ]
+    },
+    {
+     "blue": [
+      "calarse",
+      "se me ha calado el coche"
+     ],
+     "purple": [
+      "foi-se abaixo"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "caló"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "encharcou"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "calado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "topei"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "caló"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "enraizou-se"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "caló"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "foi-se abaixo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "calé"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Topei"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "mojar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "molhar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "engañar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "enganar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "arrancar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "arrancar",
+       "pegar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "se"
+     ],
+     "purple": [
+      "encharcar",
+      "topar",
+      "enraizar-se",
+      "ir-se abaixo"
+     ]
+    },
+    {
+     "blue": [
+      "calado hasta los huesos"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "calar",
+      "callar",
+      "l"
+     ]
+    },
+    {
+     "blue": [
+      "Calarse",
+      "me he calado"
+     ],
+     "purple": [
+      "encharcado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:484",
+  "level": "B2",
+  "es": "colar",
+  "type": "POLY",
+  "translation": "Coar • Impingir • Entrar à socapa",
+  "forms": [
+   "colar",
+   "cuela",
+   "colaron",
+   "coló"
+  ],
+  "explanation": [
+   "Ideia principal: colar é coar um líquido com um coador, mas, na linguagem coloquial, é impingir a alguém uma coisa falsa ou sem valor.",
+   "Com se, significa entrar à socapa, sem bilhete, ou passar à frente numa fila: colarse en el metro, colarse en la cola.",
+   "No presente, o o muda para ue: cuelo, cuelas, cuela, mas colamos."
+  ],
+  "examples": [
+   {
+    "es": "Cuela el té antes de servirlo.",
+    "lv": "Coa o chá antes de o servires."
+   },
+   {
+    "es": "Me colaron un billete falso.",
+    "lv": "Impingiram-me uma nota falsa."
+   },
+   {
+    "es": "Se coló en el concierto sin entrada.",
+    "lv": "Ele entrou à socapa no concerto, sem bilhete."
+   },
+   {
+    "es": "Hay que colar el caldo.",
+    "lv": "É preciso coar o caldo."
+   },
+   {
+    "es": "¡Eh, no te cueles! Estamos en la cola.",
+    "lv": "Ei, não passes à frente! Estamos na fila."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el colador",
+    "meaning": "coador",
+    "example": "¿Dónde está el colador? – Onde está o coador?"
+   },
+   {
+    "word": "engañar",
+    "meaning": "enganar",
+    "example": "El vendedor engañó a mi abuelo. – O vendedor enganou o meu avô."
+   },
+   {
+    "word": "hacer cola",
+    "meaning": "fazer fila",
+    "example": "Hacemos cola para entrar. – Fazemos fila para entrar."
+   }
+  ],
+  "tip": [
+   "Na cozinha, o sentido é coar; com uma coisa falsa, impingir; com se, entrar à socapa.",
+   "Na linguagem coloquial, eso no cuela significa «essa não pega», ninguém acredita."
+  ],
+  "important": [
+   "Não confundas colar com la cola: hacer cola é esperar honestamente na fila, mas colarse é passar à frente dos outros.",
+   "Colarse por alguien é coloquial: ficar perdido de amores por alguém."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "colar"
+     ],
+     "purple": [
+      "coar",
+      "impingir"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "colarse en el metro",
+      "colarse en la cola"
+     ],
+     "purple": [
+      "entrar à socapa"
+     ]
+    },
+    {
+     "blue": [
+      "o",
+      "ue",
+      "cuelo",
+      "cuelas",
+      "cuela",
+      "colamos"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Cuela"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Coa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "colaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Impingiram"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "coló"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "entrou à socapa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "colar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "coar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cueles"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "passes à frente"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el colador"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "coador"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "engañar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "enganar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "hacer cola"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fazer fila"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "se"
+     ],
+     "purple": [
+      "coar",
+      "impingir",
+      "entrar à socapa"
+     ]
+    },
+    {
+     "blue": [
+      "eso no cuela"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "colar",
+      "la cola",
+      "hacer cola",
+      "colarse"
+     ]
+    },
+    {
+     "blue": [
+      "Colarse por alguien"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:623",
+  "level": "B2",
+  "es": "desplegar",
+  "type": "POLY",
+  "translation": "Desdobrar • Mobilizar • Exibir",
+  "forms": [
+   "desplegar",
+   "despliega",
+   "desplegó",
+   "desplegaron"
+  ],
+  "explanation": [
+   "Ideia principal: desplegar é desdobrar ou abrir alguma coisa que estava dobrada, por exemplo um mapa, uma bandeira ou as asas.",
+   "Quando se trata do exército ou da polícia, é mobilizar: desplegar tropas. Quando se trata de uma atividade, é desenvolvê-la em grande escala.",
+   "Quando se trata de qualidades, é exibi-las com toda a força: desplegar energía, desplegar talento."
+  ],
+  "examples": [
+   {
+    "es": "Desplegó el mapa sobre la mesa.",
+    "lv": "Desdobrou o mapa em cima da mesa."
+   },
+   {
+    "es": "El gobierno desplegó mil soldados en la frontera.",
+    "lv": "O governo mobilizou mil soldados para a fronteira."
+   },
+   {
+    "es": "La bailarina despliega todo su talento.",
+    "lv": "A bailarina exibe todo o seu talento."
+   },
+   {
+    "es": "El águila despliega las alas.",
+    "lv": "A águia abre as asas."
+   },
+   {
+    "es": "Los vecinos desplegaron una gran actividad.",
+    "lv": "Os vizinhos desenvolveram uma grande atividade."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "doblar",
+    "meaning": "dobrar; virar",
+    "example": "Dobla la servilleta. – Dobra o guardanapo!"
+   },
+   {
+    "word": "abrir",
+    "meaning": "abrir",
+    "example": "Abre la ventana. – Abre a janela!"
+   },
+   {
+    "word": "mostrar",
+    "meaning": "mostrar",
+    "example": "Te muestro mi habitación. – Mostro-te o meu quarto."
+   }
+  ],
+  "tip": [
+   "Papel ou tecido — desdobrar; soldados — mobilizar; talento e energia — exibir.",
+   "O contrário do primeiro sentido é plegar — dobrar."
+  ],
+  "important": [
+   "No presente, o e muda para ie: despliego, despliega, mas desplegamos.",
+   "No passado, a forma da primeira pessoa leva um u: desplegué, mas desplegó."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "desplegar"
+     ],
+     "purple": [
+      "desdobrar"
+     ]
+    },
+    {
+     "blue": [
+      "desplegar tropas"
+     ],
+     "purple": [
+      "mobilizar"
+     ]
+    },
+    {
+     "blue": [
+      "desplegar energía",
+      "desplegar talento"
+     ],
+     "purple": [
+      "exibi"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Desplegó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Desdobrou"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desplegó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mobilizou"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despliega"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "exibe"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "despliega"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "abre"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "desplegaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "desenvolveram"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "doblar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dobrar",
+       "virar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "abrir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "abrir"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "mostrar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mostrar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "desdobrar",
+      "mobilizar",
+      "exibir"
+     ]
+    },
+    {
+     "blue": [
+      "plegar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "e",
+      "ie",
+      "despliego",
+      "despliega",
+      "desplegamos"
+     ]
+    },
+    {
+     "blue": [
+      "u",
+      "desplegué",
+      "desplegó"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:969",
+  "level": "B2",
+  "es": "la fianza",
+  "type": "POLY",
+  "translation": "Caução • Fiança",
+  "forms": [
+   "fianza"
+  ],
+  "explanation": [
+   "Ideia principal: fianza é a caução que se paga ao alugar um carro ou arrendar uma casa e que depois se recebe de volta.",
+   "No tribunal, fianza é a caução que permite a um detido ficar em liberdade até ao julgamento: en libertad bajo fianza.",
+   "Nos contratos, pode ser também uma fiança: alguém promete pagar em vez de outra pessoa."
+  ],
+  "examples": [
+   {
+    "es": "Pagamos dos meses de fianza por el piso.",
+    "lv": "Pagámos dois meses de caução pelo apartamento."
+   },
+   {
+    "es": "El juez lo dejó libre bajo fianza.",
+    "lv": "O juiz deixou-o em liberdade sob caução."
+   },
+   {
+    "es": "Mi padre firmó una fianza por mi hermano.",
+    "lv": "O meu pai assinou uma fiança pelo meu irmão."
+   },
+   {
+    "es": "¿Me devuelven la fianza al final?",
+    "lv": "Devolvem-me a caução no fim?"
+   },
+   {
+    "es": "El banco pide una fianza para dar el crédito.",
+    "lv": "O banco pede uma fiança para conceder o crédito."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el alquiler",
+    "meaning": "renda; aluguer",
+    "example": "El alquiler sube cada año. – A renda sobe todos os anos."
+   },
+   {
+    "word": "la garantía",
+    "meaning": "garantia",
+    "example": "El móvil tiene tres años de garantía. – O telemóvel tem três anos de garantia."
+   },
+   {
+    "word": "el fiador",
+    "meaning": "fiador",
+    "example": "Mi tío es el fiador. – O meu tio é o fiador."
+   }
+  ],
+  "tip": [
+   "Se o dinheiro se entrega e depois se recebe de volta, é uma caução; se alguém assina por outra pessoa, é uma fiança.",
+   "A palavra é da família de fiarse — confiar: No me fío de él."
+  ],
+  "important": [
+   "A garantia de um produto numa loja é la garantía, e não la fianza.",
+   "A pessoa que se responsabiliza é el fiador ou el avalista."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fianza"
+     ],
+     "purple": [
+      "caução"
+     ]
+    },
+    {
+     "blue": [
+      "fianza",
+      "en libertad bajo fianza"
+     ],
+     "purple": [
+      "caução"
+     ]
+    },
+    {
+     "purple": [
+      "fiança"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fianza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "caução"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fianza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "caução"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fianza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fiança"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fianza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "caução"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fianza"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fiança"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el alquiler"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "renda",
+       "aluguer"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la garantía"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "garantia"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el fiador"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fiador"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "caução",
+      "fiança"
+     ]
+    },
+    {
+     "blue": [
+      "fiarse",
+      "No me fío de él."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la garantía",
+      "la fianza"
+     ]
+    },
+    {
+     "blue": [
+      "el fiador",
+      "el avalista"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:977",
+  "level": "B2",
+  "es": "curtido",
+  "type": "POLY",
+  "translation": "Calejado • Curtido (couro) • Curtido (pelo sol)",
+  "forms": [
+   "curtido",
+   "curtida",
+   "curtidos",
+   "curtidas"
+  ],
+  "explanation": [
+   "Ideia principal: curtido é calejado e experiente quando se trata de uma pessoa, mas, quando se trata da pele como material, é curtido.",
+   "Quando se trata do rosto e das mãos, significa curtido pelo vento e pelo sol, com a pele áspera: un rostro curtido por el sol.",
+   "A palavra vem de curtir — curtir peles; a vida também «curte» as pessoas, ou seja, endurece-as."
+  ],
+  "examples": [
+   {
+    "es": "Es un marinero curtido, no teme las tormentas.",
+    "lv": "É um marinheiro calejado, não teme as tempestades."
+   },
+   {
+    "es": "El bolso es de piel curtida.",
+    "lv": "A mala é de pele curtida."
+   },
+   {
+    "es": "El campesino tiene la cara curtida por el sol.",
+    "lv": "O camponês tem a cara curtida pelo sol."
+   },
+   {
+    "es": "Son políticos curtidos en mil debates.",
+    "lv": "São políticos calejados em mil debates."
+   },
+   {
+    "es": "Sus manos curtidas muestran años de trabajo.",
+    "lv": "As suas mãos curtidas mostram anos de trabalho."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "moreno",
+    "meaning": "moreno; bronzeado",
+    "example": "Has vuelto muy moreno de la playa. – Voltaste muito moreno da praia."
+   },
+   {
+    "word": "el cuero",
+    "meaning": "couro; cabedal",
+    "example": "Llevo un cinturón de cuero. – Trago um cinto de couro."
+   },
+   {
+    "word": "novato",
+    "meaning": "novato; principiante",
+    "example": "El conductor es novato. – O condutor é principiante."
+   }
+  ],
+  "tip": [
+   "Uma profissão ou en com uma experiência — calejado; piel como material — curtido; cara e manos — curtido pelo sol.",
+   "Curtido en indica onde se ganhou a experiência: curtido en la guerra."
+  ],
+  "important": [
+   "Para um bonito bronzeado de férias, diz moreno. Curtido descreve uma pele áspera, exposta ao sol durante anos.",
+   "Não confundas com cortado: é um café com um pouco de leite."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "curtido"
+     ],
+     "purple": [
+      "calejado",
+      "curtido"
+     ]
+    },
+    {
+     "blue": [
+      "un rostro curtido por el sol"
+     ],
+     "purple": [
+      "curtido"
+     ]
+    },
+    {
+     "blue": [
+      "curtir"
+     ],
+     "purple": [
+      "curtir",
+      "curte"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "curtido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "calejado"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "curtida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "curtida"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "curtida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "curtida"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "curtidos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "calejados"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "curtidas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "curtidas"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "moreno"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "moreno",
+       "bronzeado"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cuero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "couro",
+       "cabedal"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "novato"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "novato",
+       "principiante"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "en",
+      "piel",
+      "cara",
+      "manos"
+     ],
+     "purple": [
+      "calejado",
+      "curtido"
+     ]
+    },
+    {
+     "blue": [
+      "Curtido en",
+      "curtido en la guerra"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "moreno",
+      "Curtido"
+     ]
+    },
+    {
+     "blue": [
+      "cortado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1045",
+  "level": "B2",
+  "es": "la fundición",
+  "type": "POLY",
+  "translation": "Fundição (processo) • Fundição (fábrica) • Ferro fundido",
+  "forms": [
+   "fundición"
+  ],
+  "explanation": [
+   "Ideia principal: fundición é a fundição do metal e também o lugar onde ela se faz, a fundição.",
+   "Como material, la fundición é o ferro fundido: una estufa de fundición.",
+   "A palavra vem de fundir — fundir."
+  ],
+  "examples": [
+   {
+    "es": "La fundición del oro necesita mucho calor.",
+    "lv": "A fundição do ouro precisa de muito calor."
+   },
+   {
+    "es": "Mi abuelo trabajó en una fundición.",
+    "lv": "O meu avô trabalhou numa fundição."
+   },
+   {
+    "es": "Tenemos una estufa de fundición.",
+    "lv": "Temos uma salamandra de ferro fundido."
+   },
+   {
+    "es": "En esta fundición se hacen campanas.",
+    "lv": "Nesta fundição fazem-se sinos."
+   },
+   {
+    "es": "El museo explica la fundición del hierro.",
+    "lv": "O museu explica a fundição do ferro."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "fundir",
+    "meaning": "fundir; derreter",
+    "example": "El sol funde la nieve. – O sol derrete a neve."
+   },
+   {
+    "word": "el hierro",
+    "meaning": "ferro",
+    "example": "La puerta es de hierro. – A porta é de ferro."
+   },
+   {
+    "word": "el acero",
+    "meaning": "aço",
+    "example": "El cuchillo es de acero. – A faca é de aço."
+   }
+  ],
+  "tip": [
+   "Se lá se trabalha ou se fabrica alguma coisa, é a fundição como fábrica; se depois de de vem um metal, é a fundição como processo; se uma salamandra ou uma frigideira é de fundición, é de ferro fundido.",
+   "A palavra fundido descreve aquilo que se derreteu: queso fundido — queijo fundido."
+  ],
+  "important": [
+   "O ferro fundido também se chama el hierro fundido.",
+   "Não confundas com la fundación: é uma fundação ou o ato de fundar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "fundición"
+     ],
+     "purple": [
+      "fundição"
+     ]
+    },
+    {
+     "blue": [
+      "la fundición",
+      "una estufa de fundición"
+     ],
+     "purple": [
+      "ferro fundido"
+     ]
+    },
+    {
+     "blue": [
+      "fundir"
+     ],
+     "purple": [
+      "fundir"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "fundición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fundição"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fundición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fundição"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fundición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ferro fundido"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fundición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fundição"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "fundición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fundição"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "fundir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fundir",
+       "derreter"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el hierro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ferro"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el acero"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aço"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de",
+      "de fundición"
+     ],
+     "purple": [
+      "fundição",
+      "ferro fundido"
+     ]
+    },
+    {
+     "blue": [
+      "fundido",
+      "queso fundido"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el hierro fundido"
+     ],
+     "purple": [
+      "ferro fundido"
+     ]
+    },
+    {
+     "blue": [
+      "la fundación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1176",
+  "level": "B2",
+  "es": "secuestrar",
+  "type": "POLY",
+  "translation": "Sequestrar • Apreender por ordem judicial",
+  "forms": [
+   "secuestrar",
+   "secuestraron",
+   "secuestró",
+   "secuestrado"
+  ],
+  "explanation": [
+   "Ideia principal: secuestrar é sequestrar uma pessoa ou um avião e mantê-los em cativeiro para conseguir alguma coisa.",
+   "Na linguagem jurídica, secuestrar é apreender por ordem judicial, por exemplo uma revista, um livro ou bens.",
+   "Muitas vezes, é o sujeito que decide o sentido: um criminoso sequestra, el juez manda apreender."
+  ],
+  "examples": [
+   {
+    "es": "Secuestraron al hijo del empresario.",
+    "lv": "Sequestraram o filho do empresário."
+   },
+   {
+    "es": "El juez ordenó secuestrar la revista.",
+    "lv": "O juiz mandou apreender a revista."
+   },
+   {
+    "es": "Dos hombres secuestraron el avión.",
+    "lv": "Dois homens sequestraram o avião."
+   },
+   {
+    "es": "El juzgado secuestró todos los ejemplares del libro.",
+    "lv": "O tribunal mandou apreender todos os exemplares do livro."
+   },
+   {
+    "es": "El periodista estuvo secuestrado tres meses.",
+    "lv": "O jornalista esteve sequestrado durante três meses."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "robar",
+    "meaning": "roubar",
+    "example": "Alguien robó el cuadro. – Alguém roubou o quadro."
+   },
+   {
+    "word": "el rehén",
+    "meaning": "refém",
+    "example": "Los rehenes están libres. – Os reféns estão livres."
+   },
+   {
+    "word": "embargar",
+    "meaning": "penhorar",
+    "example": "El banco embargó la casa. – O banco penhorou a casa."
+   }
+  ],
+  "tip": [
+   "Se o complemento é uma pessoa ou um avião, o sentido é sequestrar; se há juez e uma publicação ou bens, é apreender.",
+   "O substantivo el secuestro é o sequestro, el secuestrador — o sequestrador."
+  ],
+  "important": [
+   "Roubar um objeto é robar. Quando se trata de um criminoso, secuestrar refere-se a uma pessoa ou a um meio de transporte com pessoas.",
+   "Penhorar uma casa por causa de uma dívida é normalmente embargar, e não secuestrar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "secuestrar"
+     ],
+     "purple": [
+      "sequestrar"
+     ]
+    },
+    {
+     "blue": [
+      "secuestrar"
+     ],
+     "purple": [
+      "apreender por ordem judicial"
+     ]
+    },
+    {
+     "blue": [
+      "el juez"
+     ],
+     "purple": [
+      "sequestra",
+      "apreender"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "Secuestraron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Sequestraram"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "secuestrar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apreender"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "secuestraron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sequestraram"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "secuestró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apreender"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "secuestrado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "sequestrado"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "robar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "roubar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el rehén"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "refém"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "embargar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "penhorar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "juez"
+     ],
+     "purple": [
+      "sequestrar",
+      "apreender"
+     ]
+    },
+    {
+     "blue": [
+      "el secuestro",
+      "el secuestrador"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "robar",
+      "secuestrar"
+     ]
+    },
+    {
+     "blue": [
+      "embargar",
+      "secuestrar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1264",
+  "level": "B2",
+  "es": "hermético",
+  "type": "POLY",
+  "translation": "Hermético • Reservado • Difícil de entender",
+  "forms": [
+   "hermético",
+   "hermética",
+   "herméticos"
+  ],
+  "explanation": [
+   "Ideia principal: hermético é hermético, tão bem fechado que não deixa passar nem ar nem água.",
+   "Quando se trata de uma pessoa, é reservado: não conta o que pensa nem o que sente.",
+   "Quando se trata de poesia ou de um texto, é difícil de entender: un poema hermético."
+  ],
+  "examples": [
+   {
+    "es": "Guarda el queso en un recipiente hermético.",
+    "lv": "Guarda o queijo num recipiente hermético."
+   },
+   {
+    "es": "Mi jefe es muy hermético, nunca habla de su vida.",
+    "lv": "O meu chefe é muito reservado, nunca fala da sua vida."
+   },
+   {
+    "es": "Este poema es hermético para mí.",
+    "lv": "Este poema é difícil de entender para mim."
+   },
+   {
+    "es": "El bote tiene una tapa hermética.",
+    "lv": "O frasco tem uma tampa hermética."
+   },
+   {
+    "es": "Escribe textos herméticos que pocos entienden.",
+    "lv": "Ela escreve textos difíceis de entender, que poucos compreendem."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "cerrado",
+    "meaning": "fechado",
+    "example": "El museo está cerrado. – O museu está fechado."
+   },
+   {
+    "word": "abierto",
+    "meaning": "aberto",
+    "example": "Es una chica muy abierta. – É uma rapariga muito aberta."
+   },
+   {
+    "word": "claro",
+    "meaning": "claro",
+    "example": "Tu explicación es muy clara. – A tua explicação é muito clara."
+   }
+  ],
+  "tip": [
+   "Um recipiente — hermético; uma pessoa — reservada; um texto — difícil de entender.",
+   "Em todos os sentidos há alguma coisa que não passa: o ar, os sentimentos ou o significado."
+  ],
+  "important": [
+   "Uma porta trancada está cerrado con llave, e não hermético.",
+   "Uma pessoa envergonhada é tímido. Hermético é quem, de propósito, não revela nada."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "hermético"
+     ],
+     "purple": [
+      "hermético"
+     ]
+    },
+    {
+     "purple": [
+      "reservado"
+     ]
+    },
+    {
+     "blue": [
+      "un poema hermético"
+     ],
+     "purple": [
+      "difícil de entender"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "hermético"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hermético"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hermético"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "reservado"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hermético"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "difícil de entender"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "hermética"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "hermética"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "herméticos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "difíceis de entender"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "cerrado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fechado"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "abierto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aberto"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "claro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "claro"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "hermético",
+      "reservada",
+      "difícil de entender"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "cerrado con llave",
+      "hermético"
+     ]
+    },
+    {
+     "blue": [
+      "tímido",
+      "Hermético"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1462",
+  "level": "B2",
+  "es": "acuñar",
+  "type": "POLY",
+  "translation": "Cunhar (moedas) • Criar (uma palavra)",
+  "forms": [
+   "acuñar",
+   "acuñó",
+   "acuñaron",
+   "acuñan"
+  ],
+  "explanation": [
+   "Ideia principal: acuñar é cunhar moedas e, em sentido figurado, criar uma palavra ou um termo novo.",
+   "No primeiro sentido, o complemento é moneda ou medalla: acuñar una moneda.",
+   "No segundo sentido, o complemento é término, expresión ou palabra: acuñar un término."
+  ],
+  "examples": [
+   {
+    "es": "El país acuñó una moneda nueva.",
+    "lv": "O país cunhou uma moeda nova."
+   },
+   {
+    "es": "¿Quién acuñó esta palabra?",
+    "lv": "Quem criou esta palavra?"
+   },
+   {
+    "es": "Los romanos acuñaron monedas de plata.",
+    "lv": "Os romanos cunharam moedas de prata."
+   },
+   {
+    "es": "Un escritor acuñó el término hace cien años.",
+    "lv": "Um escritor criou o termo há cem anos."
+   },
+   {
+    "es": "Aquí acuñan medallas de oro.",
+    "lv": "Aqui cunham medalhas de ouro."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la moneda",
+    "meaning": "moeda",
+    "example": "Tengo una moneda de dos euros. – Tenho uma moeda de dois euros."
+   },
+   {
+    "word": "inventar",
+    "meaning": "inventar",
+    "example": "¿Quién inventó la bombilla? – Quem inventou a lâmpada?"
+   },
+   {
+    "word": "imprimir",
+    "meaning": "imprimir",
+    "example": "Imprime dos copias, por favor. – Imprime duas cópias, por favor."
+   }
+  ],
+  "tip": [
+   "Repara no complemento: metal — cunhar; palavra — criar.",
+   "Uma imagem: a palavra nova entra em circulação como uma moeda nova, e toda a gente começa a usá-la."
+  ],
+  "important": [
+   "As notas não se cunham, imprimem-se: imprimir billetes.",
+   "Não confundas com cuñado: el cuñado é o cunhado, o membro da família."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "acuñar"
+     ],
+     "purple": [
+      "cunhar",
+      "criar"
+     ]
+    },
+    {
+     "blue": [
+      "moneda",
+      "medalla",
+      "acuñar una moneda"
+     ]
+    },
+    {
+     "blue": [
+      "término",
+      "expresión",
+      "palabra",
+      "acuñar un término"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "acuñó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cunhou"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acuñó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "criou"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acuñaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cunharam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acuñó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "criou"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "acuñan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cunham"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la moneda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "moeda"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "inventar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "inventar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "imprimir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "imprimir"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "cunhar",
+      "criar"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "imprimir billetes"
+     ],
+     "purple": [
+      "cunham"
+     ]
+    },
+    {
+     "blue": [
+      "cuñado",
+      "el cuñado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1641",
+  "level": "B2",
+  "es": "filtrarse",
+  "type": "POLY",
+  "translation": "Infiltrar-se • Vir a público",
+  "forms": [
+   "filtrarse",
+   "filtra",
+   "filtró",
+   "filtraron",
+   "filtrado"
+  ],
+  "explanation": [
+   "Ideia principal: filtrarse é infiltrar-se ou passar através de alguma coisa quando se trata de água e luz, mas, quando se trata de informações secretas, é vir a público.",
+   "O lugar indica-se com a preposição por: el agua se filtra por la pared.",
+   "Quando se trata de uma notícia, diz-se filtrarse a la prensa — vir a público através da imprensa."
+  ],
+  "examples": [
+   {
+    "es": "El agua se filtra por el techo.",
+    "lv": "A água infiltra-se pelo teto."
+   },
+   {
+    "es": "La noticia se filtró a la prensa.",
+    "lv": "A notícia veio a público através da imprensa."
+   },
+   {
+    "es": "La luz se filtra entre las hojas.",
+    "lv": "A luz passa por entre as folhas."
+   },
+   {
+    "es": "Se filtraron las preguntas del examen.",
+    "lv": "As perguntas do exame vieram a público."
+   },
+   {
+    "es": "La lluvia se ha filtrado hasta el sótano.",
+    "lv": "A chuva infiltrou-se até à cave."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "gotear",
+    "meaning": "pingar",
+    "example": "El grifo gotea toda la noche. – A torneira pinga toda a noite."
+   },
+   {
+    "word": "el filtro",
+    "meaning": "filtro",
+    "example": "Cambia el filtro del café. – Muda o filtro do café!"
+   },
+   {
+    "word": "el secreto",
+    "meaning": "segredo",
+    "example": "Es un secreto entre nosotros. – É um segredo entre nós."
+   }
+  ],
+  "tip": [
+   "A água e a luz infiltram-se ou passam através de algo, mas as notícias, os dados e as fotografias vêm a público.",
+   "O substantivo la filtración serve para os dois sentidos: a infiltração numa parede ou a fuga de dados."
+  ],
+  "important": [
+   "Sem se, a ação é feita por uma pessoa: filtrar el agua é filtrar a água, filtrar una noticia — divulgar de propósito uma informação secreta.",
+   "De uma torneira que pinga diz-se que gotea. Filtrarse usa-se quando a água passa através da parede ou do teto."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "filtrarse"
+     ],
+     "purple": [
+      "infiltrar-se",
+      "vir a público"
+     ]
+    },
+    {
+     "blue": [
+      "por",
+      "el agua se filtra por la pared"
+     ]
+    },
+    {
+     "blue": [
+      "filtrarse a la prensa"
+     ],
+     "purple": [
+      "vir a público"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "filtra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "infiltra-se"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "filtró"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "veio a público"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "filtra"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "passa"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "filtraron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vieram a público"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "filtrado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "infiltrou-se"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "gotear"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pingar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el filtro"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "filtro"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el secreto"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "segredo"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "infiltram-se",
+      "vêm a público"
+     ]
+    },
+    {
+     "blue": [
+      "la filtración"
+     ],
+     "purple": [
+      "infiltração",
+      "fuga"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "se",
+      "filtrar el agua",
+      "filtrar una noticia"
+     ]
+    },
+    {
+     "blue": [
+      "gotea",
+      "Filtrarse"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1644",
+  "level": "B2",
+  "es": "el simulador",
+  "type": "POLY",
+  "translation": "Simulador • Fingidor",
+  "forms": [
+   "simulador",
+   "simuladores",
+   "simuladora"
+  ],
+  "explanation": [
+   "Ideia principal: simulador é um simulador, um aparelho ou programa que imita a realidade, mas, quando se trata de uma pessoa, é um fingidor, alguém que finge.",
+   "O tipo de aparelho indica-se com a preposição de: un simulador de vuelo — um simulador de voo.",
+   "Uma fingidora é la simuladora, mas o aparelho é sempre el simulador."
+  ],
+  "examples": [
+   {
+    "es": "Los pilotos entrenan en un simulador.",
+    "lv": "Os pilotos treinam num simulador."
+   },
+   {
+    "es": "No está enfermo, es un simulador.",
+    "lv": "Não está doente, é um fingidor."
+   },
+   {
+    "es": "Este simulador calcula tu hipoteca.",
+    "lv": "Este simulador calcula o teu crédito à habitação."
+   },
+   {
+    "es": "El médico descubrió a la simuladora.",
+    "lv": "O médico desmascarou a fingidora."
+   },
+   {
+    "es": "En la autoescuela hay dos simuladores.",
+    "lv": "Na escola de condução há dois simuladores."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "fingir",
+    "meaning": "fingir",
+    "example": "Finge que duerme. – Ele finge que dorme."
+   },
+   {
+    "word": "el mentiroso",
+    "meaning": "mentiroso",
+    "example": "No le creas, es un mentiroso. – Não acredites nele, é um mentiroso."
+   },
+   {
+    "word": "la máquina",
+    "meaning": "máquina",
+    "example": "La máquina está apagada. – A máquina está desligada."
+   }
+  ],
+  "tip": [
+   "Com vuelo, conducción ou hipoteca, trata-se de um simulador; com doenças e fingimento, de um fingidor.",
+   "Os dois sentidos vêm de simular — imitar, fingir."
+  ],
+  "important": [
+   "Dito de uma pessoa, é uma crítica: simulador é quem só finge estar doente ou infeliz.",
+   "No futebol, cair sem motivo chama-se simulación e pode valer um cartão amarelo."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "simulador"
+     ],
+     "purple": [
+      "simulador",
+      "fingidor"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "un simulador de vuelo"
+     ],
+     "purple": [
+      "simulador"
+     ]
+    },
+    {
+     "blue": [
+      "la simuladora",
+      "el simulador"
+     ],
+     "purple": [
+      "fingidora"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "simulador"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "simulador"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "simulador"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fingidor"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "simulador"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "simulador"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "simuladora"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fingidora"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "simuladores"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "simuladores"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "fingir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "fingir"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el mentiroso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mentiroso"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la máquina"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "máquina"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "vuelo",
+      "conducción",
+      "hipoteca"
+     ],
+     "purple": [
+      "simulador",
+      "fingidor"
+     ]
+    },
+    {
+     "blue": [
+      "simular"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "simulador"
+     ]
+    },
+    {
+     "blue": [
+      "simulación"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1678",
+  "level": "B2",
+  "es": "el vástago",
+  "type": "POLY",
+  "translation": "Rebento • Descendente",
+  "forms": [
+   "vástago",
+   "vástagos"
+  ],
+  "explanation": [
+   "Ideia principal: vástago é o rebento de uma planta e, em sentido figurado, o descendente de uma pessoa, um filho ou uma filha.",
+   "Na planta, nasce da raiz ou do tronco: un vástago del olivo.",
+   "Para pessoas, usa-se nos livros e nas notícias, muitas vezes quando se fala de famílias famosas."
+  ],
+  "examples": [
+   {
+    "es": "Al rosal le ha salido un vástago.",
+    "lv": "Nasceu um rebento na roseira."
+   },
+   {
+    "es": "El rey tuvo tres vástagos.",
+    "lv": "O rei teve três descendentes."
+   },
+   {
+    "es": "Corta los vástagos secos del árbol.",
+    "lv": "Corta os rebentos secos da árvore."
+   },
+   {
+    "es": "Es el último vástago de una familia de músicos.",
+    "lv": "É o último descendente de uma família de músicos."
+   },
+   {
+    "es": "Del tronco viejo nació un vástago verde.",
+    "lv": "Do tronco velho nasceu um rebento verde."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el hijo",
+    "meaning": "filho",
+    "example": "Tengo un hijo y dos hijas. – Tenho um filho e duas filhas."
+   },
+   {
+    "word": "la rama",
+    "meaning": "ramo",
+    "example": "El pájaro está en la rama. – O pássaro está no ramo."
+   },
+   {
+    "word": "el antepasado",
+    "meaning": "antepassado",
+    "example": "Mis antepasados eran pescadores. – Os meus antepassados eram pescadores."
+   }
+  ],
+  "tip": [
+   "No jardim é um rebento; na história de uma família, um descendente.",
+   "Em português também se chama «rebento» a um filho, em tom carinhoso, por isso a imagem é a mesma."
+  ],
+  "important": [
+   "Para falares do teu próprio filho ou filha, diz mi hijo ou mi hija. Mi vástago soa solene ou a brincadeira.",
+   "Uma filha também é el vástago: a palavra é sempre do género masculino."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "vástago"
+     ],
+     "purple": [
+      "rebento",
+      "descendente"
+     ]
+    },
+    {
+     "blue": [
+      "un vástago del olivo"
+     ]
+    },
+    {}
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "vástago"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rebento"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vástagos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "descendentes"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vástagos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rebentos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vástago"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "descendente"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "vástago"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "rebento"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el hijo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "filho"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la rama"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ramo"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el antepasado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "antepassado"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "rebento",
+      "descendente"
+     ]
+    },
+    {
+     "purple": [
+      "rebento"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "mi hijo",
+      "mi hija",
+      "Mi vástago"
+     ]
+    },
+    {
+     "blue": [
+      "el vástago"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1754",
+  "level": "B2",
+  "es": "el tímpano",
+  "type": "POLY",
+  "translation": "Tímpano (do ouvido) • Tímpano (na arquitetura)",
+  "forms": [
+   "tímpano",
+   "tímpanos"
+  ],
+  "explanation": [
+   "Ideia principal: tímpano é o tímpano do ouvido, uma membrana fina que vibra com o som.",
+   "Na arquitetura, el tímpano é também o tímpano: o triângulo por baixo do telhado de um templo ou o espaço semicircular por cima da porta de uma igreja.",
+   "Quando se trata do ouvido, aparece com oído e romperse; quando se trata de um edifício, com iglesia, puerta, esculturas."
+  ],
+  "examples": [
+   {
+    "es": "El ruido me rompió el tímpano.",
+    "lv": "O barulho rompeu-me o tímpano."
+   },
+   {
+    "es": "El tímpano de la iglesia tiene figuras de piedra.",
+    "lv": "O tímpano da igreja tem figuras de pedra."
+   },
+   {
+    "es": "El médico me miró los tímpanos.",
+    "lv": "O médico observou-me os tímpanos."
+   },
+   {
+    "es": "En el tímpano del templo se ve un caballo.",
+    "lv": "No tímpano do templo vê-se um cavalo."
+   },
+   {
+    "es": "Con el tímpano roto no puedes nadar.",
+    "lv": "Com o tímpano roto não podes nadar."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el oído",
+    "meaning": "ouvido",
+    "example": "Me duele el oído. – Dói-me o ouvido."
+   },
+   {
+    "word": "la oreja",
+    "meaning": "orelha",
+    "example": "El perro tiene las orejas largas. – O cão tem as orelhas compridas."
+   },
+   {
+    "word": "el tambor",
+    "meaning": "tambor",
+    "example": "Mi hijo toca el tambor. – O meu filho toca tambor."
+   }
+  ],
+  "tip": [
+   "No médico, é o tímpano do ouvido; numa visita a um templo ou a uma catedral, é o tímpano do edifício.",
+   "Imagina um tambor: o tímpano do ouvido está esticado como a pele de um tambor."
+  ],
+  "important": [
+   "Os tímpanos da orquestra chamam-se normalmente, em espanhol, los timbales, e não los tímpanos.",
+   "A sílaba tónica é a primeira, e o acento mantém-se no plural: los tímpanos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "tímpano"
+     ],
+     "purple": [
+      "tímpano"
+     ]
+    },
+    {
+     "blue": [
+      "el tímpano"
+     ],
+     "purple": [
+      "tímpano"
+     ]
+    },
+    {
+     "blue": [
+      "oído",
+      "romperse",
+      "iglesia",
+      "puerta",
+      "esculturas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "tímpano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tímpano"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tímpano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tímpano"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tímpanos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tímpanos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tímpano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tímpano"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tímpano"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tímpano"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el oído"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ouvido"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la oreja"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "orelha"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el tambor"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tambor"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "tímpano"
+     ]
+    },
+    {
+     "purple": [
+      "tímpano"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "los timbales",
+      "los tímpanos"
+     ]
+    },
+    {
+     "blue": [
+      "los tímpanos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1873",
+  "level": "B2",
+  "es": "digerir",
+  "type": "POLY",
+  "translation": "Digerir • Assimilar",
+  "forms": [
+   "digerir",
+   "digiere",
+   "digerí",
+   "digerido"
+  ],
+  "explanation": [
+   "Ideia principal: digerir é digerir a comida, mas, quando se trata de uma notícia, de uma perda ou de um livro, é assimilar: compreender e aceitar pouco a pouco.",
+   "Quando se trata de comida, aparece com estómago, comida: digerir bien la leche.",
+   "O radical muda: digiero, digiere, mas digerimos. No passado é digirió."
+  ],
+  "examples": [
+   {
+    "es": "Mi abuelo no digiere bien la carne.",
+    "lv": "O meu avô não digere bem a carne."
+   },
+   {
+    "es": "Necesito tiempo para digerir la noticia.",
+    "lv": "Preciso de tempo para assimilar a notícia."
+   },
+   {
+    "es": "El arroz se digiere fácilmente.",
+    "lv": "O arroz digere-se facilmente."
+   },
+   {
+    "es": "Todavía no ha digerido la derrota.",
+    "lv": "Ele ainda não assimilou a derrota."
+   },
+   {
+    "es": "Cené tarde y no digerí bien la cena.",
+    "lv": "Jantei tarde e não digeri bem o jantar."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "comer",
+    "meaning": "comer; almoçar",
+    "example": "Comemos a las dos. – Almoçamos às duas."
+   },
+   {
+    "word": "aceptar",
+    "meaning": "aceitar",
+    "example": "Acepto tu invitación. – Aceito o teu convite."
+   },
+   {
+    "word": "masticar",
+    "meaning": "mastigar",
+    "example": "Mastica bien la comida. – Mastiga bem a comida!"
+   }
+  ],
+  "tip": [
+   "Se o complemento é comida, o sentido é digerir; se é noticia, derrota ou cambio, é assimilar.",
+   "Em português também se pode «digerir» uma notícia, por isso a imagem é fácil de entender."
+  ],
+  "important": [
+   "Digerir acontece no estômago; mastigar com os dentes é masticar.",
+   "No passado diz-se digirió, e não «digerió»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "digerir"
+     ],
+     "purple": [
+      "digerir",
+      "assimilar"
+     ]
+    },
+    {
+     "blue": [
+      "estómago",
+      "comida",
+      "digerir bien la leche"
+     ]
+    },
+    {
+     "blue": [
+      "digiero",
+      "digiere",
+      "digerimos",
+      "digirió"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "digiere"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "digere"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "digerir"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "assimilar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "digiere"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "digere"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "digerido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "assimilou"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "digerí"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "digeri"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "comer"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "comer",
+       "almoçar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "aceptar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aceitar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "masticar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mastigar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "noticia",
+      "derrota",
+      "cambio"
+     ],
+     "purple": [
+      "digerir",
+      "assimilar"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "Digerir",
+      "masticar"
+     ]
+    },
+    {
+     "blue": [
+      "digirió"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1904",
+  "level": "B2",
+  "es": "el legado",
+  "type": "POLY",
+  "translation": "Legado (herança) • Legado (enviado)",
+  "forms": [
+   "legado"
+  ],
+  "explanation": [
+   "Ideia principal: legado é um legado — os bens que alguém deixa em testamento e também a cultura ou as ideias que ficam depois de uma pessoa.",
+   "Na história e na Igreja, el legado é um enviado: el legado del papa — o legado do papa.",
+   "O que se deixa na cultura indica-se muitas vezes com um adjetivo: un legado cultural, un legado artístico."
+  ],
+  "examples": [
+   {
+    "es": "El pintor dejó un gran legado.",
+    "lv": "O pintor deixou um grande legado."
+   },
+   {
+    "es": "El papa envió un legado a Francia.",
+    "lv": "O papa enviou um legado a França."
+   },
+   {
+    "es": "El acueducto es un legado de los romanos.",
+    "lv": "O aqueduto é um legado dos romanos."
+   },
+   {
+    "es": "El legado habló con el rey en nombre del papa.",
+    "lv": "O legado falou com o rei em nome do papa."
+   },
+   {
+    "es": "Mi abuela dejó un legado de mil euros a la escuela.",
+    "lv": "A minha avó deixou à escola um legado de mil euros."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la herencia",
+    "meaning": "herança",
+    "example": "Compró un barco con la herencia. – Ela comprou um barco com a herança."
+   },
+   {
+    "word": "el embajador",
+    "meaning": "embaixador",
+    "example": "El embajador vive en Madrid. – O embaixador vive em Madrid."
+   },
+   {
+    "word": "el testamento",
+    "meaning": "testamento",
+    "example": "Mi tía ha hecho testamento. – A minha tia fez testamento."
+   }
+  ],
+  "tip": [
+   "Se alguém o deja ou o conserva, é um legado no sentido de herança; se legado viaja e fala, é um enviado.",
+   "O verbo legar significa deixar em testamento ou transmitir às gerações seguintes."
+  ],
+  "important": [
+   "A herança normal numa família — uma casa, dinheiro — é la herencia. El legado usa-se mais quando se fala de cultura ou de testamentos.",
+   "Hoje, o representante de um Estado é el embajador ou el enviado, e não el legado."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "legado"
+     ],
+     "purple": [
+      "legado"
+     ]
+    },
+    {
+     "blue": [
+      "el legado",
+      "el legado del papa"
+     ],
+     "purple": [
+      "legado"
+     ]
+    },
+    {
+     "blue": [
+      "un legado cultural",
+      "un legado artístico"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "legado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "legado"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "legado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "legado"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "legado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "legado"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "legado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "legado"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "legado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "legado"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la herencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "herança"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el embajador"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "embaixador"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el testamento"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "testamento"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "deja",
+      "legado"
+     ],
+     "purple": [
+      "legado"
+     ]
+    },
+    {
+     "blue": [
+      "legar"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la herencia",
+      "El legado"
+     ]
+    },
+    {
+     "blue": [
+      "el embajador",
+      "el enviado",
+      "el legado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1924",
+  "level": "B2",
+  "es": "mediar",
+  "type": "POLY",
+  "translation": "Mediar • Decorrer • Ficar no meio",
+  "forms": [
+   "mediar",
+   "media",
+   "mediaron",
+   "medió",
+   "median"
+  ],
+  "explanation": [
+   "Ideia principal: mediar é estar no meio: mediar entre pessoas que discutem.",
+   "Quando se trata de tempo, significa decorrer entre dois acontecimentos: mediaron tres años.",
+   "Quando se trata de uma distância ou de uma diferença, é ficar no meio, entre dois lados: entre los dos pueblos media un río."
+  ],
+  "examples": [
+   {
+    "es": "Mi tía medió en la pelea entre mis primos.",
+    "lv": "A minha tia mediou a briga entre os meus primos."
+   },
+   {
+    "es": "Entre las dos guerras mediaron veinte años.",
+    "lv": "Entre as duas guerras decorreram vinte anos."
+   },
+   {
+    "es": "Entre su casa y la mía media un parque.",
+    "lv": "Entre a casa dela e a minha fica um parque."
+   },
+   {
+    "es": "La ONU quiere mediar en el conflicto.",
+    "lv": "A ONU quer mediar o conflito."
+   },
+   {
+    "es": "Entre los dos exámenes median solo tres días.",
+    "lv": "Entre os dois exames decorrem só três dias."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el mediador",
+    "meaning": "mediador",
+    "example": "Buscamos un mediador neutral. – Procuramos um mediador neutro."
+   },
+   {
+    "word": "pasar",
+    "meaning": "passar; acontecer",
+    "example": "El tiempo pasa volando. – O tempo passa a voar."
+   },
+   {
+    "word": "separar",
+    "meaning": "separar",
+    "example": "Separa la ropa blanca de la negra. – Separa a roupa branca da preta!"
+   }
+  ],
+  "tip": [
+   "Se o sujeito é uma pessoa ou uma organização, o sentido é mediar; se são anos ou dias, decorrer; se é um lugar ou uma coisa, ficar no meio.",
+   "Na palavra ouves medio (meio), e é essa a ideia comum a todos os sentidos."
+  ],
+  "important": [
+   "Numa conversa, para falar do tempo, diz pasar: han pasado dos años. Mediar soa aqui a linguagem de livro.",
+   "Media é também outra palavra: media hora é meia hora, e la media é a meia de vestir ou a média."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "mediar"
+     ],
+     "purple": [
+      "mediar"
+     ]
+    },
+    {
+     "blue": [
+      "mediaron tres años"
+     ],
+     "purple": [
+      "decorrer"
+     ]
+    },
+    {
+     "blue": [
+      "entre los dos pueblos media un río"
+     ],
+     "purple": [
+      "ficar no meio"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "medió"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mediou"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mediaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "decorreram"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "media"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "fica"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "mediar"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "mediar"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "median"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "decorrem"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el mediador"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mediador"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "pasar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "passar",
+       "acontecer"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "separar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "separar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "mediar",
+      "decorrer",
+      "ficar no meio"
+     ]
+    },
+    {
+     "blue": [
+      "medio"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "pasar",
+      "han pasado dos años",
+      "Mediar"
+     ]
+    },
+    {
+     "blue": [
+      "Media",
+      "media hora",
+      "la media"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1955",
+  "level": "B2",
+  "es": "la amonestación",
+  "type": "POLY",
+  "translation": "Repreensão • Proclamas de casamento",
+  "forms": [
+   "amonestación",
+   "amonestaciones"
+  ],
+  "explanation": [
+   "Ideia principal: amonestación é uma repreensão ou advertência oficial no trabalho, na escola ou no desporto.",
+   "No futebol, amonestación é a advertência com cartão amarelo.",
+   "Na igreja, o plural las amonestaciones são as proclamas de casamento: anuncia-se quem se quer casar."
+  ],
+  "examples": [
+   {
+    "es": "El alumno recibió una amonestación por llegar tarde.",
+    "lv": "O aluno recebeu uma repreensão por chegar tarde."
+   },
+   {
+    "es": "El cura leyó las amonestaciones el domingo.",
+    "lv": "O padre leu as proclamas de casamento no domingo."
+   },
+   {
+    "es": "Tras dos amonestaciones, el árbitro expulsa al jugador.",
+    "lv": "Depois de duas advertências, o árbitro expulsa o jogador."
+   },
+   {
+    "es": "La empresa le envió una amonestación por escrito.",
+    "lv": "A empresa enviou-lhe uma repreensão por escrito."
+   },
+   {
+    "es": "Antes de la boda se publican las amonestaciones.",
+    "lv": "Antes do casamento publicam-se as proclamas."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la advertencia",
+    "meaning": "aviso; advertência",
+    "example": "Fue solo una advertencia. – Foi só um aviso."
+   },
+   {
+    "word": "la multa",
+    "meaning": "multa",
+    "example": "Me pusieron una multa por aparcar mal. – Apanhei uma multa por estacionar mal."
+   },
+   {
+    "word": "el despido",
+    "meaning": "despedimento",
+    "example": "El despido fue injusto. – O despedimento foi injusto."
+   }
+  ],
+  "tip": [
+   "Na escola, no trabalho e no desporto, é uma repreensão ou advertência; na igreja, antes de um casamento, são as proclamas de casamento.",
+   "O verbo é amonestar: El árbitro amonestó al portero."
+  ],
+  "important": [
+   "No sentido de proclamas de casamento, a palavra usa-se quase sempre no plural: las amonestaciones.",
+   "Se a mãe ralha com o filho, isso não é una amonestación, mas sim una bronca ou una regañina."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "amonestación"
+     ],
+     "purple": [
+      "repreensão"
+     ]
+    },
+    {
+     "blue": [
+      "amonestación"
+     ]
+    },
+    {
+     "blue": [
+      "las amonestaciones"
+     ],
+     "purple": [
+      "proclamas de casamento"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "amonestación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "repreensão"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "amonestaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "proclamas de casamento"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "amonestaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "advertências"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "amonestación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "repreensão"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "amonestaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "proclamas"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la advertencia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aviso",
+       "advertência"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la multa"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "multa"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el despido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "despedimento"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "repreensão",
+      "proclamas de casamento"
+     ]
+    },
+    {
+     "blue": [
+      "amonestar",
+      "El árbitro amonestó al portero."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "las amonestaciones"
+     ],
+     "purple": [
+      "proclamas de casamento"
+     ]
+    },
+    {
+     "blue": [
+      "una amonestación",
+      "una bronca",
+      "una regañina"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:1964",
+  "level": "B2",
+  "es": "el listado",
+  "type": "POLY",
+  "translation": "Listagem • Às riscas",
+  "forms": [
+   "listado",
+   "listada",
+   "listados"
+  ],
+  "explanation": [
+   "Ideia principal: el listado é uma listagem, muitas vezes longa e impressa a partir do computador, mas o adjetivo listado significa às riscas.",
+   "O que a listagem contém indica-se com a preposição de: un listado de precios.",
+   "No sentido de às riscas, a palavra vem depois do substantivo e muda de terminação: una tela listada."
+  ],
+  "examples": [
+   {
+    "es": "Necesito el listado de clientes.",
+    "lv": "Preciso da listagem de clientes."
+   },
+   {
+    "es": "La cebra tiene la piel listada.",
+    "lv": "A zebra tem a pele às riscas."
+   },
+   {
+    "es": "Mi nombre no está en el listado.",
+    "lv": "O meu nome não está na listagem."
+   },
+   {
+    "es": "El camarero lleva un chaleco listado.",
+    "lv": "O empregado de mesa traz um colete às riscas."
+   },
+   {
+    "es": "Imprime los listados de la semana.",
+    "lv": "Imprime as listagens da semana."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la lista",
+    "meaning": "lista; risca",
+    "example": "He hecho la lista de la compra. – Fiz a lista das compras."
+   },
+   {
+    "word": "de rayas",
+    "meaning": "às riscas",
+    "example": "Tengo un jersey de rayas. – Tenho uma camisola às riscas."
+   },
+   {
+    "word": "listo",
+    "meaning": "pronto; esperto",
+    "example": "¿Estás listo? – Estás pronto?"
+   }
+  ],
+  "tip": [
+   "Com el antes e de depois, é uma listagem; depois de um substantivo que designa um tecido ou uma pele, significa às riscas.",
+   "Com la lista passa-se o mesmo: tanto é uma lista como uma risca."
+  ],
+  "important": [
+   "A lista de compras lá de casa é la lista, e não el listado.",
+   "No dia a dia, uma camisa às riscas chama-se una camisa de rayas. Listado é mais raro neste sentido."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el listado",
+      "listado"
+     ],
+     "purple": [
+      "listagem",
+      "às riscas"
+     ]
+    },
+    {
+     "blue": [
+      "de",
+      "un listado de precios"
+     ],
+     "purple": [
+      "listagem"
+     ]
+    },
+    {
+     "blue": [
+      "una tela listada"
+     ],
+     "purple": [
+      "às riscas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "listado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "listagem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "listada"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "às riscas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "listado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "listagem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "listado"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "às riscas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "listados"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "listagens"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la lista"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "lista",
+       "risca"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "de rayas"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "às riscas"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "listo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "pronto",
+       "esperto"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "el",
+      "de"
+     ],
+     "purple": [
+      "listagem",
+      "às riscas"
+     ]
+    },
+    {
+     "blue": [
+      "la lista"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "la lista",
+      "el listado"
+     ]
+    },
+    {
+     "blue": [
+      "una camisa de rayas",
+      "Listado"
+     ],
+     "purple": [
+      "às riscas"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2081",
+  "level": "B2",
+  "es": "adjudicar",
+  "type": "POLY",
+  "translation": "Atribuir • Conquistar • Apropriar-se",
+  "forms": [
+   "adjudicar",
+   "adjudicaron",
+   "adjudicó",
+   "adjudicarse"
+  ],
+  "explanation": [
+   "Ideia principal: adjudicar é atribuir oficialmente a alguém um contrato, uma casa, um prémio ou um artigo num leilão.",
+   "Com se, no desporto, adjudicarse é conquistar: adjudicarse la victoria.",
+   "Com se, pode ser também apropriar-se daquilo que não te pertence: adjudicarse el mérito."
+  ],
+  "examples": [
+   {
+    "es": "El ayuntamiento adjudicó la obra a una empresa local.",
+    "lv": "A câmara municipal atribuiu a obra a uma empresa local."
+   },
+   {
+    "es": "La ciclista se adjudicó la carrera.",
+    "lv": "A ciclista conquistou a vitória na corrida."
+   },
+   {
+    "es": "El jefe se adjudicó mi idea.",
+    "lv": "O chefe apropriou-se da minha ideia."
+   },
+   {
+    "es": "Les adjudicaron un piso barato.",
+    "lv": "Atribuíram-lhes um apartamento barato."
+   },
+   {
+    "es": "En la subasta adjudicaron el cuadro por mil euros.",
+    "lv": "No leilão, o quadro foi vendido por mil euros."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "dar",
+    "meaning": "dar",
+    "example": "Dame la sal, por favor. – Dá-me o sal, por favor."
+   },
+   {
+    "word": "ganar",
+    "meaning": "ganhar",
+    "example": "Ganamos el partido. – Ganhámos o jogo."
+   },
+   {
+    "word": "repartir",
+    "meaning": "repartir; distribuir",
+    "example": "La profesora reparte los libros. – A professora distribui os livros."
+   }
+  ],
+  "tip": [
+   "Sem se, uma instituição atribui algo a outra pessoa; com se, alguém consegue algo para si: conquista-o ou apropria-se dele.",
+   "Num leilão, a palavra ¡Adjudicado! significa «vendido!»."
+  ],
+  "important": [
+   "No passado, a primeira pessoa escreve-se com qu: adjudiqué, mas adjudicó.",
+   "Para um presente, esta palavra não serve: oferecer é regalar."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "adjudicar"
+     ],
+     "purple": [
+      "atribuir"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "adjudicarse",
+      "adjudicarse la victoria"
+     ],
+     "purple": [
+      "conquistar"
+     ]
+    },
+    {
+     "blue": [
+      "se",
+      "adjudicarse el mérito"
+     ],
+     "purple": [
+      "apropriar-se"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "adjudicó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "atribuiu"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "adjudicó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "conquistou"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "adjudicó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apropriou-se"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "adjudicaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Atribuíram"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "adjudicaron"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vendido"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "dar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "dar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ganar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ganhar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "repartir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "repartir",
+       "distribuir"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "se"
+     ],
+     "purple": [
+      "atribui",
+      "conquista",
+      "apropria-se"
+     ]
+    },
+    {
+     "blue": [
+      "¡Adjudicado!"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "qu",
+      "adjudiqué",
+      "adjudicó"
+     ]
+    },
+    {
+     "blue": [
+      "regalar"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2135",
+  "level": "B2",
+  "es": "la villa",
+  "type": "POLY",
+  "translation": "Vivenda • Vila",
+  "forms": [
+   "villa",
+   "villas"
+  ],
+  "explanation": [
+   "Ideia principal: villa é uma vivenda, uma casa grande com jardim, e também uma vila, muitas vezes com uma história antiga.",
+   "A vila descreve-se com palavras como histórica, medieval, marinera: una villa medieval.",
+   "A aldeia olímpica, onde ficam os atletas, é la villa olímpica."
+  ],
+  "examples": [
+   {
+    "es": "Alquilaron una villa con piscina.",
+    "lv": "Alugaram uma vivenda com piscina."
+   },
+   {
+    "es": "Es una villa medieval con castillo.",
+    "lv": "É uma vila medieval com castelo."
+   },
+   {
+    "es": "La villa del actor tiene diez habitaciones.",
+    "lv": "A vivenda do ator tem dez quartos."
+   },
+   {
+    "es": "Toda la villa celebra la fiesta en agosto.",
+    "lv": "Toda a vila celebra a festa em agosto."
+   },
+   {
+    "es": "En la costa hay villas muy caras.",
+    "lv": "Na costa há vivendas muito caras."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el chalé",
+    "meaning": "moradia",
+    "example": "Viven en un chalé a las afueras. – Vivem numa moradia nos arredores."
+   },
+   {
+    "word": "el pueblo",
+    "meaning": "aldeia; povo",
+    "example": "Mi pueblo tiene una sola tienda. – A minha aldeia tem uma única loja."
+   },
+   {
+    "word": "la ciudad",
+    "meaning": "cidade",
+    "example": "La ciudad es muy ruidosa. – A cidade é muito barulhenta."
+   }
+  ],
+  "tip": [
+   "Se tem piscina e dono, é uma vivenda; se tem habitantes e festas, é uma vila.",
+   "Muitos nomes de terras começam por Villa, por exemplo Villanueva — «vila nova»."
+  ],
+  "important": [
+   "Numa conversa, uma aldeia ou vila normal chama-se el pueblo. Villa é uma designação histórica.",
+   "A Madrid também se chama la Villa, embora seja uma grande cidade."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "villa"
+     ],
+     "purple": [
+      "vivenda",
+      "vila"
+     ]
+    },
+    {
+     "blue": [
+      "histórica",
+      "medieval",
+      "marinera",
+      "una villa medieval"
+     ],
+     "purple": [
+      "vila"
+     ]
+    },
+    {
+     "blue": [
+      "la villa olímpica"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "villa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vivenda"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "villa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vila"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "villa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vivenda"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "villa"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vila"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "villas"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vivendas"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el chalé"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "moradia"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pueblo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "aldeia",
+       "povo"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la ciudad"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "cidade"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "piscina"
+     ],
+     "purple": [
+      "vivenda",
+      "vila"
+     ]
+    },
+    {
+     "blue": [
+      "Villa",
+      "Villanueva"
+     ],
+     "purple": [
+      "vila"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el pueblo",
+      "Villa"
+     ],
+     "purple": [
+      "vila"
+     ]
+    },
+    {
+     "blue": [
+      "la Villa"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2218",
+  "level": "B2",
+  "es": "herido",
+  "type": "POLY",
+  "translation": "Ferido • Magoado",
+  "forms": [
+   "herido",
+   "herida",
+   "heridos"
+  ],
+  "explanation": [
+   "Ideia principal: herido é ferido no corpo, mas, quando se trata dos sentimentos, é magoado.",
+   "A gravidade indica-se com grave ou leve: herido grave, herido leve.",
+   "Como substantivo, el herido e la herida são o ferido e a ferida: hay tres heridos."
+  ],
+  "examples": [
+   {
+    "es": "El soldado está herido en la pierna.",
+    "lv": "O soldado está ferido na perna."
+   },
+   {
+    "es": "Se sintió herida por tus palabras.",
+    "lv": "Ela sentiu-se magoada com as tuas palavras."
+   },
+   {
+    "es": "En el accidente hubo cinco heridos.",
+    "lv": "No acidente houve cinco feridos."
+   },
+   {
+    "es": "Tiene el orgullo herido.",
+    "lv": "Ele tem o orgulho ferido."
+   },
+   {
+    "es": "Encontramos un pájaro herido.",
+    "lv": "Encontrámos um pássaro ferido."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "enfermo",
+    "meaning": "doente",
+    "example": "Mi compañero está enfermo. – O meu colega está doente."
+   },
+   {
+    "word": "ofendido",
+    "meaning": "ofendido",
+    "example": "Está ofendido porque no lo invitaste. – Está ofendido porque não o convidaste."
+   },
+   {
+    "word": "ileso",
+    "meaning": "ileso",
+    "example": "El conductor salió ileso. – O condutor saiu ileso."
+   }
+  ],
+  "tip": [
+   "Se na frase há uma parte do corpo, um médico ou um acidente, o sentido é ferido; com palabras ou sentimientos é magoado, e com orgullo diz-se também «orgulho ferido».",
+   "O verbo é herir: hiere — ele fere ou magoa."
+  ],
+  "important": [
+   "La herida é muitas vezes também «a ferida» no corpo: La herida duele. — A ferida dói.",
+   "A palavra começa por h, que não se pronuncia: escreve herido, e não «erido»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "herido"
+     ],
+     "purple": [
+      "ferido",
+      "magoado"
+     ]
+    },
+    {
+     "blue": [
+      "grave",
+      "leve",
+      "herido grave",
+      "herido leve"
+     ]
+    },
+    {
+     "blue": [
+      "el herido",
+      "la herida",
+      "hay tres heridos"
+     ],
+     "purple": [
+      "ferido",
+      "ferida"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "herido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ferido"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "herida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "magoada"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "heridos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "feridos"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "herido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ferido"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "herido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ferido"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "enfermo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "doente"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ofendido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ofendido"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "ileso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "ileso"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "palabras",
+      "sentimientos",
+      "orgullo"
+     ],
+     "purple": [
+      "ferido",
+      "magoado"
+     ]
+    },
+    {
+     "blue": [
+      "herir",
+      "hiere"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "La herida",
+      "La herida duele."
+     ]
+    },
+    {
+     "blue": [
+      "h",
+      "herido"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2277",
+  "level": "B2",
+  "es": "la maldición",
+  "type": "POLY",
+  "translation": "Maldição • Praga (palavra de raiva)",
+  "forms": [
+   "maldición",
+   "maldiciones"
+  ],
+  "explanation": [
+   "Ideia principal: maldición é uma maldição que traz desgraça e também uma praga, uma palavra feia que se grita com raiva.",
+   "Nos contos diz-se echar una maldición a alguien — lançar uma maldição a alguém.",
+   "Quando se trata de palavras feias, diz-se soltar una maldición — soltar uma praga."
+  ],
+  "examples": [
+   {
+    "es": "La bruja le echó una maldición al príncipe.",
+    "lv": "A bruxa lançou uma maldição ao príncipe."
+   },
+   {
+    "es": "Se golpeó el pie y soltó una maldición.",
+    "lv": "Ele bateu com o pé e soltou uma praga."
+   },
+   {
+    "es": "Dicen que esta casa tiene una maldición.",
+    "lv": "Dizem que esta casa tem uma maldição."
+   },
+   {
+    "es": "El camionero gritaba maldiciones en el atasco.",
+    "lv": "O camionista gritava pragas no engarrafamento."
+   },
+   {
+    "es": "El beso rompió la maldición.",
+    "lv": "O beijo quebrou a maldição."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la palabrota",
+    "meaning": "palavrão",
+    "example": "No digas palabrotas. – Não digas palavrões!"
+   },
+   {
+    "word": "la bendición",
+    "meaning": "bênção",
+    "example": "El cura le dio su bendición. – O padre deu-lhe a sua bênção."
+   },
+   {
+    "word": "maldecir",
+    "meaning": "amaldiçoar; praguejar",
+    "example": "El viejo maldice su suerte. – O velho amaldiçoa a sua sorte."
+   }
+  ],
+  "tip": [
+   "Num conto com um feiticeiro ou uma bruxa, é uma maldição; depois de uma martelada no dedo, é uma praga.",
+   "O verbo maldecir, da mesma família, ajuda a decorar: mal é mal e decir é dizer."
+  ],
+  "important": [
+   "Quando falas a crianças sobre palavras feias, diz las palabrotas. Maldición é, neste sentido, mais literário.",
+   "A exclamação ¡Maldición! significa «raios partam!». Vê-se sobretudo em filmes e na banda desenhada."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "maldición"
+     ],
+     "purple": [
+      "maldição",
+      "praga"
+     ]
+    },
+    {
+     "blue": [
+      "echar una maldición a alguien"
+     ],
+     "purple": [
+      "maldição"
+     ]
+    },
+    {
+     "blue": [
+      "soltar una maldición"
+     ],
+     "purple": [
+      "praga"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "maldición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "maldição"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "maldición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "praga"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "maldición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "maldição"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "maldiciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "pragas"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "maldición"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "maldição"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la palabrota"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "palavrão"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la bendición"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "bênção"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "maldecir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "amaldiçoar",
+       "praguejar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "maldição",
+      "praga"
+     ]
+    },
+    {
+     "blue": [
+      "maldecir",
+      "mal",
+      "decir"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "las palabrotas",
+      "Maldición"
+     ]
+    },
+    {
+     "blue": [
+      "¡Maldición!"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2281",
+  "level": "B2",
+  "es": "el encanto",
+  "type": "POLY",
+  "translation": "Encanto • Feitiço",
+  "forms": [
+   "encanto",
+   "encantos"
+  ],
+  "explanation": [
+   "Ideia principal: encanto é o encanto, aquilo de especial que nos agrada numa pessoa ou num lugar, mas nos contos é um feitiço.",
+   "Quando se trata de um lugar, diz-se tener encanto: un barrio con encanto — um bairro com encanto.",
+   "Um feitiço pode quebrar-se: romper el encanto."
+  ],
+  "examples": [
+   {
+    "es": "Este pueblo tiene mucho encanto.",
+    "lv": "Esta aldeia tem muito encanto."
+   },
+   {
+    "es": "El encanto se rompió a medianoche.",
+    "lv": "O feitiço quebrou-se à meia-noite."
+   },
+   {
+    "es": "Nos alojamos en un hotel con encanto.",
+    "lv": "Ficámos num hotel com encanto."
+   },
+   {
+    "es": "El príncipe se convirtió en rana por un encanto.",
+    "lv": "O príncipe transformou-se em rã por causa de um feitiço."
+   },
+   {
+    "es": "Usó todos sus encantos para convencerme.",
+    "lv": "Ela usou todos os seus encantos para me convencer."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la magia",
+    "meaning": "magia",
+    "example": "El niño cree en la magia. – O menino acredita na magia."
+   },
+   {
+    "word": "el hechizo",
+    "meaning": "feitiço",
+    "example": "La bruja preparó un hechizo. – A bruxa preparou um feitiço."
+   },
+   {
+    "word": "la belleza",
+    "meaning": "beleza",
+    "example": "La belleza del lago es famosa. – A beleza do lago é famosa."
+   }
+  ],
+  "tip": [
+   "Com tener ou con, trata-se do encanto; num conto com um príncipe e uma bruxa, de um feitiço.",
+   "Ser un encanto significa «ser uma pessoa muito querida»: Tu abuela es un encanto."
+  ],
+  "important": [
+   "Em Espanha, encanto é também uma forma carinhosa de tratar alguém: Hola, encanto.",
+   "Encantado (prazer em conhecer) é outra palavra, só com a mesma raiz."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "encanto"
+     ],
+     "purple": [
+      "encanto",
+      "feitiço"
+     ]
+    },
+    {
+     "blue": [
+      "tener encanto",
+      "un barrio con encanto"
+     ],
+     "purple": [
+      "encanto"
+     ]
+    },
+    {
+     "blue": [
+      "romper el encanto"
+     ],
+     "purple": [
+      "feitiço"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "encanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "encanto"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "feitiço"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "encanto"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encanto"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "feitiço"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "encantos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "encantos"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la magia"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "magia"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el hechizo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "feitiço"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la belleza"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "beleza"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "tener",
+      "con"
+     ],
+     "purple": [
+      "encanto",
+      "feitiço"
+     ]
+    },
+    {
+     "blue": [
+      "Ser un encanto",
+      "Tu abuela es un encanto."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "encanto",
+      "Hola, encanto."
+     ]
+    },
+    {
+     "blue": [
+      "Encantado"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2292",
+  "level": "B2",
+  "es": "pitar",
+  "type": "POLY",
+  "translation": "Apitar • Buzinar • Correr bem",
+  "forms": [
+   "pitar",
+   "pitó",
+   "pitan",
+   "pita"
+  ],
+  "explanation": [
+   "Ideia principal: pitar é apitar com um apito, como faz o árbitro, ou buzinar com o carro.",
+   "No futebol, pitar un penalti significa assinalar uma grande penalidade, pitar el final — apitar para o fim do jogo.",
+   "Na linguagem coloquial, quando se trata de uma coisa ou de um negócio, pitar significa correr bem, funcionar: el negocio pita."
+  ],
+  "examples": [
+   {
+    "es": "El árbitro pitó el final del partido.",
+    "lv": "O árbitro apitou para o final do jogo."
+   },
+   {
+    "es": "Los coches pitan en el atasco.",
+    "lv": "Os carros buzinam no engarrafamento."
+   },
+   {
+    "es": "El nuevo bar pita muy bien.",
+    "lv": "O novo bar está a correr muito bem."
+   },
+   {
+    "es": "No pites, hay un hospital aquí al lado.",
+    "lv": "Não buzines, há um hospital aqui ao lado!"
+   },
+   {
+    "es": "El público pitó al portero.",
+    "lv": "O público assobiou o guarda-redes."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "silbar",
+    "meaning": "assobiar",
+    "example": "Mi padre silba en la ducha. – O meu pai assobia no duche."
+   },
+   {
+    "word": "el pito",
+    "meaning": "apito",
+    "example": "El entrenador tiene un pito. – O treinador tem um apito."
+   },
+   {
+    "word": "funcionar",
+    "meaning": "funcionar",
+    "example": "El ascensor no funciona. – O elevador não funciona."
+   }
+  ],
+  "tip": [
+   "O árbitro apita, o condutor buzina, mas de um negócio ou de um plano pita significa que está a correr bem.",
+   "Salir pitando significa sair a toda a pressa: Me voy pitando."
+  ],
+  "important": [
+   "Assobiar uma melodia com os lábios é silbar, e não pitar.",
+   "Me pitan los oídos significa «tenho um zumbido nos ouvidos»."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "pitar"
+     ],
+     "purple": [
+      "apitar",
+      "buzinar"
+     ]
+    },
+    {
+     "blue": [
+      "pitar un penalti",
+      "pitar el final"
+     ],
+     "purple": [
+      "apitar"
+     ]
+    },
+    {
+     "blue": [
+      "pitar",
+      "el negocio pita"
+     ],
+     "purple": [
+      "correr bem"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "pitó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "apitou"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pitan"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "buzinam"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pita"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "correr",
+       "bem"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pites"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "buzines"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "pitó"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "assobiou"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "silbar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "assobiar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el pito"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "apito"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "funcionar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "funcionar"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "pita"
+     ],
+     "purple": [
+      "apita",
+      "buzina",
+      "correr bem"
+     ]
+    },
+    {
+     "blue": [
+      "Salir pitando",
+      "Me voy pitando."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "silbar",
+      "pitar"
+     ]
+    },
+    {
+     "blue": [
+      "Me pitan los oídos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2376",
+  "level": "B2",
+  "es": "el cumplido",
+  "type": "POLY",
+  "translation": "Elogio • Cumprido",
+  "forms": [
+   "cumplido",
+   "cumplida",
+   "cumplidos"
+  ],
+  "explanation": [
+   "Ideia principal: el cumplido é um elogio, palavras agradáveis, mas o adjetivo cumplido significa cumprido.",
+   "Um elogio faz-se com o verbo hacer: hacer un cumplido.",
+   "Pode estar cumprido um dever, uma promessa ou um prazo: misión cumplida."
+  ],
+  "examples": [
+   {
+    "es": "Me hizo un cumplido por mi vestido.",
+    "lv": "Ele fez-me um elogio pelo meu vestido."
+   },
+   {
+    "es": "Misión cumplida: ya podemos descansar.",
+    "lv": "Missão cumprida: já podemos descansar."
+   },
+   {
+    "es": "Gracias por el cumplido.",
+    "lv": "Obrigado pelo elogio!"
+   },
+   {
+    "es": "Es una promesa cumplida.",
+    "lv": "É uma promessa cumprida."
+   },
+   {
+    "es": "No le gustan los cumplidos.",
+    "lv": "Ela não gosta de elogios."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el piropo",
+    "meaning": "piropo",
+    "example": "Le echó un piropo en la calle. – Ele mandou-lhe um piropo na rua."
+   },
+   {
+    "word": "cumplir",
+    "meaning": "cumprir",
+    "example": "Siempre cumple su palabra. – Ela cumpre sempre a sua palavra."
+   },
+   {
+    "word": "la crítica",
+    "meaning": "crítica",
+    "example": "Su crítica me ayudó mucho. – A crítica dele ajudou-me muito."
+   }
+  ],
+  "tip": [
+   "Depois de hacer ou gracias por, é um elogio; depois de misión, promesa ou objetivo, é cumprido.",
+   "A expressão por cumplido significa «por cortesia»: Lo dijo por cumplido."
+  ],
+  "important": [
+   "O aniversário é el cumpleaños, e não el cumplido, embora a raiz seja a mesma.",
+   "Com a idade, cumplidos significa «feitos»: tiene treinta años cumplidos — tem trinta anos feitos."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "el cumplido",
+      "cumplido"
+     ],
+     "purple": [
+      "elogio",
+      "cumprido"
+     ]
+    },
+    {
+     "blue": [
+      "hacer",
+      "hacer un cumplido"
+     ],
+     "purple": [
+      "elogio"
+     ]
+    },
+    {
+     "blue": [
+      "misión cumplida"
+     ],
+     "purple": [
+      "cumprido"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "cumplido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "elogio"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cumplida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cumprida"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cumplido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "elogio"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cumplida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "cumprida"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "cumplidos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "elogios"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el piropo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "piropo"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "cumplir"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "cumprir"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la crítica"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "crítica"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "hacer",
+      "gracias por",
+      "misión",
+      "promesa",
+      "objetivo"
+     ],
+     "purple": [
+      "elogio",
+      "cumprido"
+     ]
+    },
+    {
+     "blue": [
+      "por cumplido",
+      "Lo dijo por cumplido."
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el cumpleaños",
+      "el cumplido"
+     ]
+    },
+    {
+     "blue": [
+      "cumplidos",
+      "tiene treinta años cumplidos"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2395",
+  "level": "B2",
+  "es": "el/la teniente",
+  "type": "POLY",
+  "translation": "Tenente • Vice-presidente da câmara • Duro de ouvido",
+  "forms": [
+   "teniente",
+   "tenientes"
+  ],
+  "explanation": [
+   "Ideia principal: teniente é um tenente do exército, mas na expressão teniente de alcalde é o vice-presidente da câmara.",
+   "Na linguagem coloquial, estar teniente significa estar duro de ouvido.",
+   "A forma é igual para os dois géneros: el teniente, la teniente."
+  ],
+  "examples": [
+   {
+    "es": "El teniente da las órdenes.",
+    "lv": "O tenente dá as ordens."
+   },
+   {
+    "es": "La teniente de alcalde abrió la feria.",
+    "lv": "A vice-presidente da câmara inaugurou a feira."
+   },
+   {
+    "es": "Habla más alto, el abuelo está un poco teniente.",
+    "lv": "Fala mais alto, o avô está um pouco duro de ouvido."
+   },
+   {
+    "es": "Mi prima es teniente del ejército.",
+    "lv": "A minha prima é tenente do exército."
+   },
+   {
+    "es": "Los tenientes saludaron al general.",
+    "lv": "Os tenentes cumprimentaram o general."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el capitán",
+    "meaning": "capitão",
+    "example": "El capitán habla con sus soldados. – O capitão fala com os seus soldados."
+   },
+   {
+    "word": "sordo",
+    "meaning": "surdo",
+    "example": "Mi vecino es sordo de un oído. – O meu vizinho é surdo de um ouvido."
+   },
+   {
+    "word": "el alcalde",
+    "meaning": "presidente da câmara",
+    "example": "El alcalde vive en mi calle. – O presidente da câmara vive na minha rua."
+   }
+  ],
+  "tip": [
+   "No exército, é um tenente; com de alcalde, é o vice-presidente da câmara; com estar, significa duro de ouvido.",
+   "À letra, a palavra significa «quem tem» (o lugar de outro), como em «lugar-tenente»; daí o sentido de substituto."
+  ],
+  "important": [
+   "Estar teniente é coloquial e a brincar. De forma neutra, diz no oye bien.",
+   "O posto superior teniente coronel é o de tenente-coronel."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "teniente",
+      "teniente de alcalde"
+     ],
+     "purple": [
+      "tenente",
+      "vice-presidente da câmara"
+     ]
+    },
+    {
+     "blue": [
+      "estar teniente"
+     ],
+     "purple": [
+      "duro de ouvido"
+     ]
+    },
+    {
+     "blue": [
+      "el teniente",
+      "la teniente"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "teniente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tenente"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "teniente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vice-presidente da câmara"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "teniente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "duro de ouvido"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "teniente"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tenente"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "tenientes"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "tenentes"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el capitán"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "capitão"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "sordo"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "surdo"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el alcalde"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "presidente da câmara"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "de alcalde",
+      "estar"
+     ],
+     "purple": [
+      "tenente",
+      "vice-presidente da câmara",
+      "duro de ouvido"
+     ]
+    },
+    {}
+   ],
+   "important": [
+    {
+     "blue": [
+      "Estar teniente",
+      "no oye bien"
+     ]
+    },
+    {
+     "blue": [
+      "teniente coronel"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2473",
+  "level": "B2",
+  "es": "la lanzadera",
+  "type": "POLY",
+  "translation": "Autocarro de ligação • Vaivém espacial • Lançadeira",
+  "forms": [
+   "lanzadera"
+  ],
+  "explanation": [
+   "Ideia principal: lanzadera é algo que anda sempre de um lado para o outro, na maioria das vezes um autocarro de ligação entre dois lugares.",
+   "No espaço, la lanzadera espacial é um vaivém espacial, que pode voar várias vezes.",
+   "O sentido original é lançadeira: no tear, leva o fio de um lado ao outro."
+  ],
+  "examples": [
+   {
+    "es": "Una lanzadera une el aeropuerto con el hotel.",
+    "lv": "Um autocarro de ligação une o aeroporto ao hotel."
+   },
+   {
+    "es": "La lanzadera espacial aterrizó sin problemas.",
+    "lv": "O vaivém espacial aterrou sem problemas."
+   },
+   {
+    "es": "La tejedora mueve la lanzadera muy rápido.",
+    "lv": "A tecedeira move a lançadeira muito depressa."
+   },
+   {
+    "es": "La lanzadera sale cada diez minutos.",
+    "lv": "O autocarro de ligação parte de dez em dez minutos."
+   },
+   {
+    "es": "En el museo hay una lanzadera de madera.",
+    "lv": "No museu há uma lançadeira de madeira."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el autobús",
+    "meaning": "autocarro",
+    "example": "El autobús va lleno. – O autocarro vai cheio."
+   },
+   {
+    "word": "el cohete",
+    "meaning": "foguetão",
+    "example": "El cohete ya está en el espacio. – O foguetão já está no espaço."
+   },
+   {
+    "word": "el telar",
+    "meaning": "tear",
+    "example": "Mi bisabuela tenía un telar. – A minha bisavó tinha um tear."
+   }
+  ],
+  "tip": [
+   "No aeroporto e em eventos, é um autocarro de ligação; com espacial, um vaivém espacial; junto de uma tecedeira, uma lançadeira.",
+   "Imagina a lançadeira a correr de um lado para o outro: é assim que anda também este autocarro de ligação."
+  ],
+  "important": [
+   "Um autocarro urbano normal é el autobús. La lanzadera circula só entre alguns lugares.",
+   "Também se diz muitas vezes el autobús lanzadera, e então o género é masculino, porque a palavra principal é autobús."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "lanzadera"
+     ],
+     "purple": [
+      "autocarro de ligação"
+     ]
+    },
+    {
+     "blue": [
+      "la lanzadera espacial"
+     ],
+     "purple": [
+      "vaivém espacial"
+     ]
+    },
+    {
+     "purple": [
+      "lançadeira"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "lanzadera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "autocarro de ligação"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lanzadera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "vaivém espacial"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lanzadera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lançadeira"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lanzadera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "autocarro de ligação"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "lanzadera"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "lançadeira"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el autobús"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "autocarro"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el cohete"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "foguetão"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el telar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "tear"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "espacial"
+     ],
+     "purple": [
+      "autocarro de ligação",
+      "vaivém espacial",
+      "lançadeira"
+     ]
+    },
+    {
+     "purple": [
+      "lançadeira",
+      "autocarro de ligação"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el autobús",
+      "La lanzadera"
+     ]
+    },
+    {
+     "blue": [
+      "el autobús lanzadera",
+      "autobús"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2558",
+  "level": "B2",
+  "es": "la combinación",
+  "type": "POLY",
+  "translation": "Combinação (de elementos) • Combinação (roupa interior)",
+  "forms": [
+   "combinación",
+   "combinaciones"
+  ],
+  "explanation": [
+   "Ideia principal: combinación é uma combinação de cores, números ou sabores, mas, no vestuário, é a combinação que se usa por baixo do vestido.",
+   "Num cofre, la combinación é o código numérico: la combinación de la caja fuerte.",
+   "A combinação de vestir usa-se por baixo de um vestido ou de uma saia, para não se ver à transparência."
+  ],
+  "examples": [
+   {
+    "es": "Me gusta esta combinación de colores.",
+    "lv": "Gosto desta combinação de cores."
+   },
+   {
+    "es": "Lleva una combinación blanca debajo del vestido.",
+    "lv": "Ela traz uma combinação branca por baixo do vestido."
+   },
+   {
+    "es": "He olvidado la combinación de la caja fuerte.",
+    "lv": "Esqueci-me da combinação do cofre."
+   },
+   {
+    "es": "La abuela guarda dos combinaciones de seda.",
+    "lv": "A avó guarda duas combinações de seda."
+   },
+   {
+    "es": "Queso y miel es una combinación perfecta.",
+    "lv": "Queijo e mel é uma combinação perfeita."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "la mezcla",
+    "meaning": "mistura",
+    "example": "Es una mezcla de agua y harina. – É uma mistura de água e farinha."
+   },
+   {
+    "word": "combinar",
+    "meaning": "combinar",
+    "example": "Esa corbata no combina con la camisa. – Essa gravata não combina com a camisa."
+   },
+   {
+    "word": "la falda",
+    "meaning": "saia",
+    "example": "Esta falda es demasiado corta. – Esta saia é demasiado curta."
+   }
+  ],
+  "tip": [
+   "Se se veste, é a combinação de roupa interior; se se juntam cores, números ou sabores, é uma combinação de elementos.",
+   "Nos transportes, buena combinación significa um transbordo cómodo: hay buena combinación de metro y autobús."
+  ],
+  "important": [
+   "O fato-macaco de trabalho é el mono, e não la combinación.",
+   "No plural, o acento desaparece: la combinación, las combinaciones."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "combinación"
+     ],
+     "purple": [
+      "combinação"
+     ]
+    },
+    {
+     "blue": [
+      "la combinación",
+      "la combinación de la caja fuerte"
+     ]
+    },
+    {
+     "purple": [
+      "combinação"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "combinación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "combinação"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "combinación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "combinação"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "combinación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "combinação"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "combinaciones"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "combinações"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "combinación"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "combinação"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "la mezcla"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "mistura"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "combinar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "combinar"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "la falda"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "saia"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "combinação"
+     ]
+    },
+    {
+     "blue": [
+      "buena combinación",
+      "hay buena combinación de metro y autobús"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "el mono",
+      "la combinación"
+     ]
+    },
+    {
+     "blue": [
+      "la combinación",
+      "las combinaciones"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2562",
+  "level": "B2",
+  "es": "notable",
+  "type": "POLY",
+  "translation": "Notável • Nota «bom»",
+  "forms": [
+   "notable",
+   "notables"
+  ],
+  "explanation": [
+   "Ideia principal: notable é notável, algo que não passa despercebido, mas na escola un notable é a nota «bom».",
+   "Em Espanha, notable corresponde normalmente a sete ou oito valores em dez.",
+   "Como adjetivo, tem a mesma forma no masculino e no feminino: un cambio notable, una mejora notable."
+  ],
+  "examples": [
+   {
+    "es": "Hay una diferencia notable entre los dos vinos.",
+    "lv": "Há uma diferença notável entre os dois vinhos."
+   },
+   {
+    "es": "He sacado un notable en historia.",
+    "lv": "Tive a nota «bom» a História."
+   },
+   {
+    "es": "Es una escritora notable.",
+    "lv": "É uma escritora notável."
+   },
+   {
+    "es": "Con tres notables, sus padres están contentos.",
+    "lv": "Com três notas «bom», os pais dele estão contentes."
+   },
+   {
+    "es": "El enfermo muestra una mejora notable.",
+    "lv": "O doente apresenta uma melhoria notável."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "el sobresaliente",
+    "meaning": "nota «excelente»",
+    "example": "Sacó un sobresaliente en música. – Ela teve «excelente» a Música."
+   },
+   {
+    "word": "el aprobado",
+    "meaning": "nota positiva; «suficiente»",
+    "example": "Con un aprobado me conformo. – Com um «suficiente» já me contento."
+   },
+   {
+    "word": "famoso",
+    "meaning": "famoso",
+    "example": "Es un cocinero famoso. – É um cozinheiro famoso."
+   }
+  ],
+  "tip": [
+   "Com sacar e uma disciplina escolar, é uma nota; nos outros casos, significa notável.",
+   "As notas por ordem crescente: suspenso, aprobado, bien, notable, sobresaliente."
+  ],
+  "important": [
+   "«Tirar» uma nota é sacar: sacar un notable, e não «recibir un notable».",
+   "A palavra la nota é a nota em geral, el notable — uma nota concreta."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "notable",
+      "un notable"
+     ],
+     "purple": [
+      "notável",
+      "nota «bom»"
+     ]
+    },
+    {
+     "blue": [
+      "notable"
+     ]
+    },
+    {
+     "blue": [
+      "un cambio notable",
+      "una mejora notable"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "notable"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "notável"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "notable"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "nota «bom»"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "notable"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "notável"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "notables"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "notas «bom»"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "notable"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "notável"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "el sobresaliente"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nota «excelente»"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "el aprobado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "nota positiva",
+       "«suficiente»"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "famoso"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "famoso"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "blue": [
+      "sacar"
+     ],
+     "purple": [
+      "nota",
+      "notável"
+     ]
+    },
+    {
+     "blue": [
+      "suspenso",
+      "aprobado",
+      "bien",
+      "notable",
+      "sobresaliente"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "sacar",
+      "sacar un notable"
+     ],
+     "purple": [
+      "nota"
+     ]
+    },
+    {
+     "blue": [
+      "la nota",
+      "el notable"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "b2:2601",
+  "level": "B2",
+  "es": "distinguido",
+  "type": "POLY",
+  "translation": "Ilustre • Distinto • Excelentíssimo",
+  "forms": [
+   "distinguido",
+   "distinguida",
+   "distinguidos"
+  ],
+  "explanation": [
+   "Ideia principal: distinguido é ilustre, uma pessoa respeitada pelos outros, ou distinto, elegante no aspeto e nas maneiras.",
+   "Nas cartas, Distinguido señor significa «Excelentíssimo Senhor»; é uma saudação muito formal.",
+   "A terminação muda: distinguido, distinguida, distinguidos, distinguidas."
+  ],
+  "examples": [
+   {
+    "es": "Es una científica distinguida.",
+    "lv": "É uma cientista ilustre."
+   },
+   {
+    "es": "Una señora muy distinguida entró en el salón.",
+    "lv": "Uma senhora muito distinta entrou no salão."
+   },
+   {
+    "es": "Distinguido señor García: le escribo por el anuncio.",
+    "lv": "Excelentíssimo Senhor García, escrevo-lhe por causa do anúncio."
+   },
+   {
+    "es": "Su tío tiene un aire distinguido.",
+    "lv": "O tio dela tem um ar distinto."
+   },
+   {
+    "es": "Al acto vinieron médicos distinguidos.",
+    "lv": "Ao evento vieram médicos ilustres."
+   }
+  ],
+  "comparison": [
+   {
+    "word": "estimado",
+    "meaning": "estimado; caro",
+    "example": "Estimada clienta: gracias por su compra. – Estimada cliente, obrigado pela sua compra."
+   },
+   {
+    "word": "querido",
+    "meaning": "querido",
+    "example": "Querida Ana: ¿cómo estás? – Querida Ana, como estás?"
+   },
+   {
+    "word": "vulgar",
+    "meaning": "vulgar; ordinário",
+    "example": "Usa un lenguaje vulgar. – Ele usa uma linguagem ordinária."
+   }
+  ],
+  "tip": [
+   "No início de uma carta, é Excelentíssimo; quando se trata das maneiras e da forma de vestir, distinto; quando se trata de méritos, ilustre.",
+   "A palavra vem de distinguir — distinguir: uma pessoa assim distingue-se das outras."
+  ],
+  "important": [
+   "Hoje, nos e-mails, escreve-se mais Estimado ou Estimada. Distinguido é muito solene.",
+   "Numa carta em espanhol, depois da saudação põem-se dois pontos: Distinguida señora:, e não uma vírgula."
+  ],
+  "sectionAccents": {
+   "explanation": [
+    {
+     "blue": [
+      "distinguido"
+     ],
+     "purple": [
+      "ilustre",
+      "distinto"
+     ]
+    },
+    {
+     "blue": [
+      "Distinguido señor"
+     ],
+     "purple": [
+      "Excelentíssimo"
+     ]
+    },
+    {
+     "blue": [
+      "distinguido",
+      "distinguida",
+      "distinguidos",
+      "distinguidas"
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "es": {
+      "blue": [
+       "distinguida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ilustre"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distinguida"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "distinta"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "Distinguido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "Excelentíssimo"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distinguido"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "distinto"
+      ]
+     }
+    },
+    {
+     "es": {
+      "blue": [
+       "distinguidos"
+      ]
+     },
+     "lv": {
+      "purple": [
+       "ilustres"
+      ]
+     }
+    }
+   ],
+   "comparison": [
+    {
+     "word": {
+      "green": [
+       "estimado"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "estimado",
+       "caro"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "querido"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "querido"
+      ]
+     }
+    },
+    {
+     "word": {
+      "green": [
+       "vulgar"
+      ]
+     },
+     "meaning": {
+      "purple": [
+       "vulgar",
+       "ordinário"
+      ]
+     }
+    }
+   ],
+   "tip": [
+    {
+     "purple": [
+      "Excelentíssimo",
+      "distinto",
+      "ilustre"
+     ]
+    },
+    {
+     "blue": [
+      "distinguir"
+     ]
+    }
+   ],
+   "important": [
+    {
+     "blue": [
+      "Estimado",
+      "Estimada",
+      "Distinguido"
+     ]
+    },
+    {
+     "blue": [
+      "Distinguida señora:"
+     ]
+    }
+   ]
+  }
+ }
+]

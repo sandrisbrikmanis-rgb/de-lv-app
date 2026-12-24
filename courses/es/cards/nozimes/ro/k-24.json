@@ -21,7 +21,7 @@
    },
    {
     "es": "Dame otra oportunidad.",
-    "lv": "Mai dă-mi o ocazie."
+    "lv": "Mai dă-mi o șansă."
    },
    {
     "es": "Tuve la oportunidad de conocer a su familia.",
@@ -108,7 +108,7 @@
      },
      "lv": {
       "purple": [
-       "ocazie"
+       "șansă"
       ]
      }
     },
@@ -502,7 +502,7 @@
    }
   ],
   "tip": [
-   "Ține minte: și o bufniță, și un autobuz de noapte sunt treji noaptea.",
+   "Ține minte: și o bufniță, și un autobuz de noapte sunt treze noaptea.",
    "Dacă apare coger, volver en sau parada, este un autobuz de noapte."
   ],
   "important": [
@@ -1157,7 +1157,7 @@
    },
    {
     "es": "Volvimos de la cena un poco alegres.",
-    "lv": "Ne-am întors de la cină puțin cherchеliți."
+    "lv": "Ne-am întors de la cină puțin chercheliți."
    }
   ],
   "comparison": [
@@ -1270,7 +1270,7 @@
      },
      "lv": {
       "purple": [
-       "cherchеliți"
+       "chercheliți"
       ]
      }
     }
@@ -2043,7 +2043,7 @@
    "pabellones"
   ],
   "explanation": [
-   "Ideea principală: pabellón este cel mai des o sală de sport, la un târg sau la spital este un pavilion, iar pe o navă — un drapel.",
+   "Ideea principală: pabellón este cel mai des o sală de sport, la un târg sau la spital este un pavilion, iar pe o navă — tot un pavilion, adică un drapel.",
    "O sală de sport se numește și cu numele întreg: el pabellón de deportes.",
    "La plural accentul scris dispare: el pabellón, los pabellones."
   ],
@@ -2102,8 +2102,7 @@
      ],
      "purple": [
       "sală de sport",
-      "pavilion",
-      "drapel"
+      "pavilion"
      ]
     },
     {
@@ -2231,8 +2230,7 @@
      ],
      "purple": [
       "sală de sport",
-      "pavilion",
-      "drapel"
+      "pavilion"
      ]
     },
     {
@@ -2246,9 +2244,6 @@
      "blue": [
       "la bandera",
       "Pabellón"
-     ],
-     "purple": [
-      "drapel"
      ]
     },
     {
@@ -4138,7 +4133,7 @@
   ],
   "tip": [
    "Dacă apare coche, barco sau ruido, este un motor, dacă apare vida sau economía — o forță motrice.",
-   "Pe internet, el motor de búsqueda este motorul de căutare."
+   "El motor de búsqueda este, pe internet, motorul de căutare."
   ],
   "important": [
    "Accentul cade pe ultima silabă, dar nu se scrie: motor, nu „mótor”.",
@@ -4291,7 +4286,7 @@
     },
     {
      "blue": [
-      "el motor de búsqueda"
+      "El motor de búsqueda"
      ],
      "purple": [
       "motorul"
@@ -5524,7 +5519,7 @@
   ],
   "tip": [
    "Dacă după de urmează jabón sau caldo, este o bucată, dacă după para urmează o boală — o pastilă.",
-   "În limbajul colocvial, Ir a toda pastilla înseamnă a merge sau a alerga foarte repede."
+   "Ir a toda pastilla înseamnă, în limbajul colocvial, a merge sau a alerga foarte repede."
   ],
   "important": [
    "Cu medicamentele se folosește tomar, nu beber: tomo una pastilla.",
@@ -5984,7 +5979,7 @@
    {
     "word": "a tiempo",
     "meaning": "la timp",
-    "example": "Llegamos a tiempo al cine. – Ajungem la timp la cinema."
+    "example": "Llegamos a tiempo al cine. – Am ajuns la timp la cinema."
    },
    {
     "word": "concreto",
