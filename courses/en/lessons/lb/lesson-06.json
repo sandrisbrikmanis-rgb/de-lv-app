@@ -53,7 +53,7 @@
       {
        "id": "d.9",
        "en": "He sharpens the pencil.",
-       "lv": "Hie mécht de Bläistëft spatz."
+       "lv": "Hie spëtzt de Bläistëft."
       },
       {
        "id": "d.10",
@@ -63,7 +63,7 @@
       {
        "id": "d.11",
        "en": "He sits down and draws.",
-       "lv": "Hie sëtzt sech an zeechent."
+       "lv": "Hie setzt sech an zeechent."
       },
       {
        "id": "d.12",
@@ -138,7 +138,7 @@
       {
        "id": "d.26",
        "en": "This is a sledge. These are ten sledges.",
-       "lv": "Dat ass e Schlitt. Dat sinn zéng Schlitten."
+       "lv": "Dat ass e Schlitt. Dat sinn zéng Schlitter."
       },
       {
        "id": "d.27",
@@ -173,7 +173,7 @@
       {
        "id": "d.33",
        "en": "The sledge is light. The sledges are light.",
-       "lv": "De Schlitt ass liicht. D’Schlitte si liicht."
+       "lv": "De Schlitt ass liicht. D’Schlitter si liicht."
       }
      ]
     }
@@ -218,25 +218,25 @@
       {
        "id": "v.8",
        "en": "sharpen",
-       "lv": "spatz maachen",
+       "lv": "spëtzen",
        "ipa": "SCHAApën"
       },
       {
        "id": "v.9",
        "en": "he sharpens",
-       "lv": "hie mécht e spatz",
+       "lv": "hie spëtzt",
        "ipa": "hii SCHAApëns"
       },
       {
        "id": "v.10",
        "en": "sit down",
-       "lv": "sech sëtzen",
+       "lv": "sech setzen",
        "ipa": "ssit daun"
       },
       {
        "id": "v.11",
        "en": "sits down",
-       "lv": "sëtzt sech",
+       "lv": "setzt sech",
        "ipa": "ssitss daun"
       },
       {
@@ -667,42 +667,42 @@
      ]
     },
     {
-     "title": "*sit down* — sech sëtzen",
+     "title": "*sit down* — sech setzen",
      "id": "g-sent",
      "items": [
       {
        "id": "g8.0",
-       "lv": "*sit* ass sëtzen, *sit down* — sech sëtzen. D’Wuert „sech“ seet een op Englesch hei net."
+       "lv": "*sit* ass sëtzen, *sit down* — sech setzen. D’Wuert „sech“ seet een op Englesch hei net."
       },
       {
        "id": "g8.1",
        "en": "I sit down",
-       "lv": "ech sëtze mech"
+       "lv": "ech setze mech"
       },
       {
        "id": "g8.2",
        "en": "you sit down",
-       "lv": "du sëtz dech"
+       "lv": "du setz dech"
       },
       {
        "id": "g8.3",
        "en": "he / she sits down",
-       "lv": "hien / si sëtzt sech"
+       "lv": "hien / si setzt sech"
       },
       {
        "id": "g8.4",
        "en": "we sit down",
-       "lv": "mir sëtzen eis"
+       "lv": "mir setzen eis"
       },
       {
        "id": "g8.5",
        "en": "you sit down",
-       "lv": "dir sëtzt iech"
+       "lv": "dir setzt iech"
       },
       {
        "id": "g8.6",
        "en": "they sit down",
-       "lv": "si sëtze sech"
+       "lv": "si setze sech"
       }
      ]
     }
@@ -862,7 +862,7 @@
       {
        "id": "t.16",
        "type": "translate",
-       "lv": "Wat mécht de Léierer?",
+       "lv": "Wat mécht den Enseignant?",
        "en": "What is the teacher doing?",
        "also": [
         "What's the teacher doing?"
@@ -871,7 +871,7 @@
       {
        "id": "t.17",
        "type": "translate",
-       "lv": "De Léierer hëlt e Messer a mécht de Bläistëft spatz.",
+       "lv": "Den Enseignant hëlt e Messer a spëtzt de Bläistëft.",
        "en": "The teacher is taking a knife and sharpening the pencil.",
        "also": [
         "The teacher takes a knife and sharpens the pencil.",

@@ -93,12 +93,12 @@
       {
        "id": "d.17",
        "en": "Where is the boy sitting down?",
-       "lv": "Wouhi sëtzt de Jong sech?"
+       "lv": "Wouhi setzt de Jong sech?"
       },
       {
        "id": "d.18",
        "en": "He is sitting down next to his grandfather and grandmother.",
-       "lv": "Hie sëtzt sech nieft de Bopa an d’Bomi."
+       "lv": "Hie setzt sech nieft de Bopa an d’Bomi."
       },
       {
        "id": "d.19",
@@ -113,7 +113,7 @@
       {
        "id": "d.21",
        "en": "Where is the farmer putting the chair?",
-       "lv": "Wouhi stellt d’Bäierin de Stull?"
+       "lv": "Wouhi stellt d’Bauerefra de Stull?"
       },
       {
        "id": "d.22",
@@ -185,7 +185,7 @@
       {
        "id": "v.8",
        "en": "put",
-       "lv": "stellen, hisetzen",
+       "lv": "stellen, setzen",
        "ipa": "put"
       },
       {
@@ -293,7 +293,7 @@
       {
        "id": "v.26",
        "en": "the barn",
-       "lv": "d’Schäier",
+       "lv": "d’Scheier",
        "ipa": "dhë baan"
       },
       {
@@ -444,7 +444,7 @@
      "items": [
       {
        "id": "g2.1",
-       "lv": "Op Englesch bedeit *where?* souwuel „wou?“ wéi och „wouhin?“. D’Substantiv ännert sech net, an dës Präpositioune sinn an deenen zwee Fäll d’selwecht. Ob et eng Beweegung ass, weist d’Verb: *is putting* (stellt), *is sitting down* (sëtzt sech) — wouhin?; *is* (ass), *is sitting* (sëtzt) — wou?"
+       "lv": "Op Englesch bedeit *where?* souwuel „wou?“ wéi och „wouhin?“. D’Substantiv ännert sech net, an dës Präpositioune sinn an deenen zwee Fäll d’selwecht. Ob et eng Beweegung ass, weist d’Verb: *is putting* (stellt), *is sitting down* (setzt sech) — wouhin?; *is* (ass), *is sitting* (sëtzt) — wou?"
       },
       {
        "id": "g2.2",
@@ -459,7 +459,7 @@
       {
        "id": "g2.4",
        "en": "He is sitting down next to his grandfather.",
-       "lv": "Hie sëtzt sech nieft de Bopa."
+       "lv": "Hie setzt sech nieft de Bopa."
       },
       {
        "id": "g2.5",
@@ -510,12 +510,12 @@
       {
        "id": "g3.8",
        "en": "He is sitting down next to the gazebo.",
-       "lv": "Hie sëtzt sech nieft d’Gaardenhaischen."
+       "lv": "Hie setzt sech nieft d’Gaardenhaischen."
       },
       {
        "id": "g3.9",
        "en": "He is sitting down between his brother and his sister.",
-       "lv": "Hie sëtzt sech tëscht de Brudder an d’Schwëster."
+       "lv": "Hie setzt sech tëscht de Brudder an d’Schwëster."
       }
      ]
     },
@@ -586,7 +586,7 @@
       {
        "id": "g5.3",
        "en": "The teacher is going into the classroom.",
-       "lv": "De Léierer geet an d’Klass eran."
+       "lv": "Den Enseignant geet an de Klassesall eran."
       },
       {
        "id": "g5.4",
@@ -616,7 +616,7 @@
      "items": [
       {
        "id": "g7.0",
-       "lv": "No *he* a *she* kënnt en -s drun. No *show* nennt ee meeschtens fir d’éischt, wiem een eppes weist, an dann, wat ee weist: *He shows the teacher a map.* — Hie weist dem Léierer eng Kaart."
+       "lv": "No *he* a *she* kënnt en -s drun. No *show* nennt ee meeschtens fir d’éischt, wiem een eppes weist, an dann, wat ee weist: *He shows the teacher a map.* — Hie weist dem Enseignant eng Kaart."
       },
       {
        "id": "g7.1",
@@ -681,7 +681,7 @@
       },
       {
        "id": "i.5",
-       "lv": "De Buschtaw r um Enn vum Wuert schwätzt een a Groussbritannie meeschtens net aus (et héiert een en nëmmen, wann dat nächst Wuert mat engem Vokal ufänkt): *mirror* (MIra), *river* (RIwa), *chair* (tschéa)."
+       "lv": "De Buschtaf r um Enn vum Wuert schwätzt een a Groussbritannie meeschtens net aus (et héiert een en nëmmen, wann dat nächst Wuert mat engem Vokal ufänkt): *mirror* (MIra), *river* (RIwa), *chair* (tschéa)."
       },
       {
        "id": "i.6",
@@ -814,7 +814,7 @@
       {
        "id": "t.1",
        "type": "translate",
-       "lv": "De Léierer kënnt an d’Klass.",
+       "lv": "Den Enseignant kënnt an de Klassesall.",
        "en": "The teacher comes into the classroom.",
        "also": [
         "The teacher is coming into the classroom."
@@ -854,7 +854,7 @@
       {
        "id": "t.5",
        "type": "translate",
-       "lv": "Da rifft de Léierer e Schüler.",
+       "lv": "Da rifft den Enseignant e Schüler.",
        "en": "Then the teacher calls a pupil."
       },
       {
@@ -879,7 +879,7 @@
       {
        "id": "t.8",
        "type": "translate",
-       "lv": "Hien nennt a weist dem Léierer d’Stied, d’Bierger an d’Flëss.",
+       "lv": "Hien nennt a weist dem Enseignant d’Stied, d’Bierger an d’Flëss.",
        "en": "He names the cities, mountains and rivers and shows them to the teacher.",
        "also": [
         "He names and shows the teacher the cities, mountains and rivers."
@@ -888,7 +888,7 @@
       {
        "id": "t.9",
        "type": "translate",
-       "lv": "Esou schafft de Léierer an der Klass.",
+       "lv": "Esou schafft den Enseignant am Klassesall.",
        "en": "This is how the teacher works in the classroom.",
        "also": [
         "That is how the teacher works in the classroom."

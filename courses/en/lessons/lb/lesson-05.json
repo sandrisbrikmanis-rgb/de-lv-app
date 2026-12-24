@@ -2,7 +2,7 @@
  "id": "lesson5",
  "title": "Lektioun 5",
  "subtitle": "Who?, him an her, sit an ee Wuert fir Männer a Fraen",
- "intro": "Fënneft Lektioun: d’Fro who?, d’Wierder him an her, sëtzen an ee Wuert fir de Léierer an d’Léierin.",
+ "intro": "Fënneft Lektioun: d’Fro who?, d’Wierder him an her, sëtzen an ee Wuert fir den Enseignant an d’Léierin.",
  "sections": [
   {
    "key": "dialogi",
@@ -13,7 +13,7 @@
       {
        "id": "d.1",
        "en": "Who is sitting and asking? The teacher is sitting and asking.",
-       "lv": "Wie sëtzt a freet? De Léierer sëtzt a freet."
+       "lv": "Wie sëtzt a freet? Den Enseignant sëtzt a freet."
       },
       {
        "id": "d.2",
@@ -28,7 +28,7 @@
       {
        "id": "d.4",
        "en": "Who is the teacher praising? The teacher is praising the pupil.",
-       "lv": "Wie lueft de Léierer? De Léierer lueft de Schüler."
+       "lv": "Wie lueft den Enseignant? Den Enseignant lueft de Schüler."
       },
       {
        "id": "d.5",
@@ -95,7 +95,7 @@
       {
        "id": "v.3",
        "en": "the teacher",
-       "lv": "de Léierer, d’Léierin",
+       "lv": "den Enseignant, d’Léierin",
        "ipa": "dhë TIItscha"
       },
       {
@@ -216,7 +216,7 @@
       },
       {
        "id": "i.2",
-       "lv": "D’Buschtawen ch schwätzt ee meeschtens aus wéi tsch an „Tschüss“: *teacher* (TIItscha), *child* (tschaild)."
+       "lv": "D’Buschtawen ch schwätzt ee meeschtens aus wéi tsch a „Quetsch“: *teacher* (TIItscha), *child* (tschaild)."
       },
       {
        "id": "i.3",
@@ -244,17 +244,17 @@
       {
        "id": "g1.3",
        "en": "Who is asking? — The teacher.",
-       "lv": "Wie freet? — De Léierer."
+       "lv": "Wie freet? — Den Enseignant."
       },
       {
        "id": "g1.4",
        "en": "Who is the teacher praising? — The pupil.",
-       "lv": "Wie lueft de Léierer? — De Schüler."
+       "lv": "Wie lueft den Enseignant? — De Schüler."
       },
       {
        "id": "g1.5",
        "en": "What is the teacher taking? — A book.",
-       "lv": "Wat hëlt de Léierer? — E Buch."
+       "lv": "Wat hëlt den Enseignant? — E Buch."
       },
       {
        "id": "g1.6",
@@ -348,12 +348,12 @@
       {
        "id": "g4.2",
        "en": "Who is the teacher asking?",
-       "lv": "Wie freet de Léierer (Objet)?"
+       "lv": "Wie freet den Enseignant (Objet)?"
       },
       {
        "id": "g4.3",
        "en": "The teacher is asking the pupil.",
-       "lv": "De Léierer freet de Schüler."
+       "lv": "Den Enseignant freet de Schüler."
       }
      ]
     },
@@ -367,7 +367,7 @@
       {
        "id": "g5.2",
        "en": "the teacher",
-       "lv": "de Léierer, d’Léierin"
+       "lv": "den Enseignant, d’Léierin"
       },
       {
        "id": "g5.3",
@@ -460,7 +460,7 @@
       {
        "id": "t.5",
        "type": "translate",
-       "lv": "Wie vernennt de Léierer? (e Mënsch, Objet)",
+       "lv": "Wie vernennt den Enseignant? (e Mënsch, Objet)",
        "en": "Who is the teacher scolding?",
        "also": [
         "Whom is the teacher scolding?",
@@ -471,7 +471,7 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "De Léierer freet de Schüler.",
+       "lv": "Den Enseignant freet de Schüler.",
        "en": "The teacher is asking the pupil.",
        "also": [
         "The teacher asks the pupil."

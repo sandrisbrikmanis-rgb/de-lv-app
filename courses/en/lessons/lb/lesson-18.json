@@ -93,7 +93,7 @@
       {
        "id": "d.17",
        "en": "Pour the water into the jug!",
-       "lv": "Schëdd d’Waasser an d’Kan!"
+       "lv": "Schëtt d’Waasser an de Krou!"
       },
       {
        "id": "d.18",
@@ -103,7 +103,7 @@
       {
        "id": "d.19",
        "en": "I am pouring the water into the jug.",
-       "lv": "Ech schëdden d’Waasser an d’Kan."
+       "lv": "Ech schëdden d’Waasser an de Krou."
       },
       {
        "id": "d.20",
@@ -113,7 +113,7 @@
       {
        "id": "d.21",
        "en": "The water is in the jug now.",
-       "lv": "D’Waasser ass elo an der Kan."
+       "lv": "D’Waasser ass elo am Krou."
       }
      ]
     }
@@ -212,13 +212,13 @@
       {
        "id": "v.15",
        "en": "the jug",
-       "lv": "d’Kan",
+       "lv": "de Krou",
        "ipa": "dhë dschag"
       },
       {
        "id": "v.16",
        "en": "the jugs",
-       "lv": "d’Kanen",
+       "lv": "d’Kréi",
        "ipa": "dhë dschags"
       },
       {
@@ -284,7 +284,7 @@
       {
        "id": "v.26",
        "en": "the school bag",
-       "lv": "d’Mapp (fir an d’Schoul)",
+       "lv": "de Schoulsak",
        "ipa": "dhë sskuul bäg"
       },
       {
@@ -332,19 +332,19 @@
       {
        "id": "v.35",
        "en": "the berry, the berries",
-       "lv": "d’Beer, d’Beeren",
+       "lv": "d’Bier (Äerdbier, Hammbier), d’Bier (Äerdbieren, Hammbieren)",
        "ipa": "dhë BÉri, dhë BÉris"
       },
       {
        "id": "v.36",
        "en": "pick",
-       "lv": "plécken (Beeren)",
+       "lv": "plécken (Bier)",
        "ipa": "pik"
       },
       {
        "id": "v.37",
        "en": "the classroom",
-       "lv": "d’Klass",
+       "lv": "de Klassesall",
        "ipa": "dhë KLAASSruum"
       }
      ]
@@ -390,7 +390,7 @@
       {
        "id": "g2.3",
        "en": "The farmer is going to the kitchen.",
-       "lv": "D’Bäierin geet an d’Kichen."
+       "lv": "D’Bauerefra geet an d’Kichen."
       }
      ]
     },
@@ -435,12 +435,12 @@
       {
        "id": "g4.3",
        "en": "I am pouring the water into the jug.",
-       "lv": "Ech schëdden d’Waasser an d’Kan."
+       "lv": "Ech schëdden d’Waasser an de Krou."
       },
       {
        "id": "g4.4",
        "en": "I am putting the exercise books into the school bag.",
-       "lv": "Ech leeën d’Hefter an d’Mapp."
+       "lv": "Ech leeën d’Hefter an de Schoulsak."
       },
       {
        "id": "g4.5",
@@ -589,7 +589,7 @@
       {
        "id": "g9.5",
        "en": "I am pouring the water into the jug.",
-       "lv": "Ech schëdden d’Waasser an d’Kan."
+       "lv": "Ech schëdden d’Waasser an de Krou."
       },
       {
        "id": "g9.6",
@@ -671,11 +671,11 @@
       },
       {
        "id": "i.2",
-       "lv": "De Buschtaw u am Wuert *put* kléngt wéi u, awer an de Wierder *jug* a *bucket* wéi e kuerzen a: *put* (put), *jug* (dschag), *bucket* (BAkit)."
+       "lv": "De Buschtaf u am Wuert *put* kléngt wéi u, awer an de Wierder *jug* a *bucket* wéi e kuerzen a: *put* (put), *jug* (dschag), *bucket* (BAkit)."
       },
       {
        "id": "i.3",
-       "lv": "De Buschtaw j kléngt wéi dsch an „Jeans“: *jug* (dschag), *jump* (dschamp)."
+       "lv": "De Buschtaf j kléngt wéi dsch an „Jeans“: *jug* (dschag), *jump* (dschamp)."
       },
       {
        "id": "i.4",
@@ -818,7 +818,7 @@
       {
        "id": "t.8",
        "type": "translate",
-       "lv": "Si plécke Beeren am Bësch.",
+       "lv": "Si plécke Bier am Bësch.",
        "en": "They are picking berries in the forest.",
        "also": [
         "They're picking berries in the forest."
@@ -827,7 +827,7 @@
       {
        "id": "t.9",
        "type": "translate",
-       "lv": "Si fannen am Bësch vill Beeren.",
+       "lv": "Si fannen am Bësch vill Bier.",
        "en": "They are finding many berries in the forest.",
        "also": [
         "They're finding many berries in the forest.",
@@ -857,7 +857,7 @@
       {
        "id": "t.12",
        "type": "translate",
-       "lv": "De Schüler leet d’Hefter an d’Mapp.",
+       "lv": "De Schüler leet d’Hefter an de Schoulsak.",
        "en": "The pupil is putting the exercise books into the school bag.",
        "also": [
         "The pupil is putting the exercise books in the school bag.",
@@ -873,7 +873,7 @@
       {
        "id": "t.14",
        "type": "translate",
-       "lv": "D’Hefter sinn elo an der Mapp.",
+       "lv": "D’Hefter sinn elo am Schoulsak.",
        "en": "The exercise books are in the school bag now.",
        "also": [
         "The exercise books are now in the school bag.",
@@ -883,7 +883,7 @@
       {
        "id": "t.15",
        "type": "translate",
-       "lv": "Wouhi geet de Léierer?",
+       "lv": "Wouhi geet den Enseignant?",
        "en": "Where is the teacher going?",
        "also": [
         "Where's the teacher going?"
@@ -892,7 +892,7 @@
       {
        "id": "t.16",
        "type": "translate",
-       "lv": "Hie geet an d’Klass.",
+       "lv": "Hie geet an de Klassesall.",
        "en": "He is going into the classroom.",
        "also": [
         "He's going into the classroom.",
@@ -902,7 +902,7 @@
       {
        "id": "t.17",
        "type": "translate",
-       "lv": "Wou sëtzt de Léierer?",
+       "lv": "Wou sëtzt den Enseignant?",
        "en": "Where is the teacher sitting?",
        "also": [
         "Where's the teacher sitting?"
@@ -911,7 +911,7 @@
       {
        "id": "t.18",
        "type": "translate",
-       "lv": "De Léierer sëtzt an der Klass.",
+       "lv": "Den Enseignant sëtzt am Klassesall.",
        "en": "The teacher is sitting in the classroom."
       }
      ]

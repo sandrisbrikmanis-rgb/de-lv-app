@@ -13,12 +13,12 @@
       {
        "id": "d.1",
        "en": "The woodcutters are working in the barn.",
-       "lv": "D’Holzfäller schaffen an der Schäier."
+       "lv": "D’Bëschaarbechter schaffen an der Scheier."
       },
       {
        "id": "d.2",
        "en": "They are sawing and chopping wood.",
-       "lv": "Si seeën a spalen Holz."
+       "lv": "Si seeën a splécken Holz."
       },
       {
        "id": "d.3",
@@ -28,7 +28,7 @@
       {
        "id": "d.4",
        "en": "Two men are sawing with one saw; one man is chopping wood with an axe.",
-       "lv": "Zwee Männer seeë mat enger Seeg; ee Mann spaalt Holz mat enger Aaxt."
+       "lv": "Zwee Männer seeë mat enger See; ee Mann spléckt Holz mat enger Aaxt."
       },
       {
        "id": "d.5",
@@ -48,12 +48,12 @@
       {
        "id": "d.8",
        "en": "He wants to go to the barn.",
-       "lv": "Hie wëll an d’Schäier goen."
+       "lv": "Hie wëll an d’Scheier goen."
       },
       {
        "id": "d.9",
        "en": "He wants to help the woodcutters.",
-       "lv": "Hie wëll den Holzfäller hëllefen."
+       "lv": "Hie wëll de Bëschaarbechter hëllefen."
       },
       {
        "id": "d.10",
@@ -83,7 +83,7 @@
       {
        "id": "d.15",
        "en": "The father is coming out of the barn.",
-       "lv": "De Papp kënnt aus der Schäier."
+       "lv": "De Papp kënnt aus der Scheier."
       },
       {
        "id": "d.16",
@@ -93,7 +93,7 @@
       {
        "id": "d.17",
        "en": "The farmer is coming out of the kitchen.",
-       "lv": "D’Bäierin kënnt aus der Kichen."
+       "lv": "D’Bauerefra kënnt aus der Kichen."
       },
       {
        "id": "d.18",
@@ -138,7 +138,7 @@
       {
        "id": "v.1",
        "en": "the woodcutter",
-       "lv": "den Holzfäller",
+       "lv": "de Bëschaarbechter",
        "ipa": "dhë UUDkata"
       },
       {
@@ -150,7 +150,7 @@
       {
        "id": "v.3",
        "en": "chop wood",
-       "lv": "Holz spalen",
+       "lv": "Holz splécken",
        "ipa": "tschop uud"
       },
       {
@@ -270,7 +270,7 @@
       {
        "id": "v.23",
        "en": "the barn",
-       "lv": "d’Schäier",
+       "lv": "d’Scheier",
        "ipa": "dhë baan"
       },
       {
@@ -324,7 +324,7 @@
       {
        "id": "v.32",
        "en": "the saw",
-       "lv": "d’Seeg",
+       "lv": "d’See",
        "ipa": "dhë ssoo"
       },
       {
@@ -336,13 +336,13 @@
       {
        "id": "v.34",
        "en": "the watch",
-       "lv": "Auer",
+       "lv": "d’Auer",
        "ipa": "dhë uotsch"
       },
       {
        "id": "v.35",
        "en": "the pocket",
-       "lv": "d’Posch",
+       "lv": "d’Täsch",
        "ipa": "dhë POkit"
       },
       {
@@ -420,7 +420,7 @@
       {
        "id": "g2.2",
        "en": "The farmer is in the kitchen.",
-       "lv": "D’Bäierin ass an der Kichen."
+       "lv": "D’Bauerefra ass an der Kichen."
       },
       {
        "id": "g2.3",
@@ -471,12 +471,12 @@
       {
        "id": "g3.2",
        "en": "Where is he going? — To the barn.",
-       "lv": "Wouhi geet hien? — An d’Schäier."
+       "lv": "Wouhi geet hien? — An d’Scheier."
       },
       {
        "id": "g3.3",
        "en": "Where is he working? — In the barn.",
-       "lv": "Wou schafft hien? — An der Schäier."
+       "lv": "Wou schafft hien? — An der Scheier."
       },
       {
        "id": "g3.4",
@@ -604,7 +604,7 @@
      "items": [
       {
        "id": "i.1",
-       "lv": "De Buschtaw x am Wuert *axe* kléngt wéi kss, an den e um Enn schwätzt een net aus: (äkss)."
+       "lv": "De Buschtaf x am Wuert *axe* kléngt wéi kss, an den e um Enn schwätzt een net aus: (äkss)."
       },
       {
        "id": "i.2",
@@ -620,7 +620,7 @@
       },
       {
        "id": "i.5",
-       "lv": "De Buschtaw r virun engem Konsonant schwätzt een a Groussbritannien net aus: *yard* (jaad), *hard* (haad), *work* (uöök)."
+       "lv": "De Buschtaf r virun engem Konsonant schwätzt een a Groussbritannien net aus: *yard* (jaad), *hard* (haad), *work* (uöök)."
       }
      ]
     }
@@ -722,7 +722,7 @@
       {
        "id": "t.1",
        "type": "translate",
-       "lv": "All d’Hefter sinn an der Mapp.",
+       "lv": "All d’Hefter sinn am Schoulsak.",
        "en": "All the exercise books are in the school bag.",
        "also": [
         "All the exercise books are in the bag."
@@ -731,7 +731,7 @@
       {
        "id": "t.2",
        "type": "translate",
-       "lv": "Ech huelen d’Hefter aus der Mapp.",
+       "lv": "Ech huelen d’Hefter aus dem Schoulsak.",
        "en": "I am taking the exercise books out of the school bag.",
        "also": [
         "I'm taking the exercise books out of the school bag.",
@@ -742,7 +742,7 @@
       {
        "id": "t.3",
        "type": "translate",
-       "lv": "Ech huelen d’Auer aus der Posch.",
+       "lv": "Ech huelen d’Auer aus der Täsch.",
        "en": "I am taking the watch out of my pocket.",
        "also": [
         "I'm taking the watch out of my pocket.",
@@ -837,7 +837,7 @@
       {
        "id": "t.13",
        "type": "translate",
-       "lv": "Mir komme vum Léierer.",
+       "lv": "Mir komme vum Enseignant.",
        "en": "We are coming from the teacher's house.",
        "also": [
         "We're coming from the teacher's house.",
@@ -847,7 +847,7 @@
       {
        "id": "t.14",
        "type": "translate",
-       "lv": "Jiddweree kënnt vun engem Frënd oder vum Léierer.",
+       "lv": "Jiddweree kënnt vun engem Frënd oder vum Enseignant.",
        "en": "They are all coming from a friend's house or from the teacher's house.",
        "also": [
         "They're all coming from a friend's house or from the teacher's house.",

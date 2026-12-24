@@ -43,17 +43,17 @@
       {
        "id": "d.7",
        "en": "Who is the farmer giving bread and milk to?",
-       "lv": "Wiem gëtt d’Bäierin Brout a Mëllech?"
+       "lv": "Wiem gëtt d’Bauerefra Brout a Mëllech?"
       },
       {
        "id": "d.8",
        "en": "The farmer is giving the child bread and milk.",
-       "lv": "D’Bäierin gëtt dem Kand Brout a Mëllech."
+       "lv": "D’Bauerefra gëtt dem Kand Brout a Mëllech."
       },
       {
        "id": "d.9",
        "en": "The farmer is giving the children bread and milk.",
-       "lv": "D’Bäierin gëtt de Kanner Brout a Mëllech."
+       "lv": "D’Bauerefra gëtt de Kanner Brout a Mëllech."
       },
       {
        "id": "d.10",
@@ -83,7 +83,7 @@
       {
        "id": "d.15",
        "en": "The fields, the meadows and the forests belong to the farmers.",
-       "lv": "D’Felder, d’Wisen an d’Bëscher gehéieren de Baueren an de Bäierinnen."
+       "lv": "D’Felder, d’Wisen an d’Bëscher gehéieren de Baueren an de Bauerefraen."
       },
       {
        "id": "d.16",
@@ -179,7 +179,7 @@
       {
        "id": "v.12",
        "en": "the farmer",
-       "lv": "d’Bäierin",
+       "lv": "d’Bauerefra",
        "ipa": "dhë FAAma"
       },
       {
@@ -257,12 +257,12 @@
       {
        "id": "v.25",
        "en": "the farmer",
-       "lv": "d’Bäierin",
+       "lv": "d’Bauerefra",
        "ipa": "dhë FAAma"
       },
       {
        "id": "v.32",
-       "lv": "Bauer a Bäierin sinn op Englesch een an datselwecht Wuert: *farmer*."
+       "lv": "Bauer a Bauerefra sinn op Englesch een an dat selwecht Wuert: *farmer*."
       },
       {
        "id": "v.26",
@@ -337,12 +337,12 @@
       {
        "id": "g1.2",
        "en": "Who is the farmer giving bread to?",
-       "lv": "Wiem gëtt d’Bäierin Brout?"
+       "lv": "Wiem gëtt d’Bauerefra Brout?"
       },
       {
        "id": "g1.3",
        "en": "The farmer is giving the child bread.",
-       "lv": "D’Bäierin gëtt dem Kand Brout."
+       "lv": "D’Bauerefra gëtt dem Kand Brout."
       }
      ]
     },
@@ -581,7 +581,7 @@
       {
        "id": "g9.2",
        "en": "The farmer is giving the child bread and milk.",
-       "lv": "D’Bäierin gëtt dem Kand Brout a Mëllech."
+       "lv": "D’Bauerefra gëtt dem Kand Brout a Mëllech."
       }
      ]
     }
@@ -731,7 +731,7 @@
   {
    "key": "partulko",
    "title": "Iwwersetz",
-   "intro": "So et op Englesch. Op der Kaart gesäis du duerno d’Äntwert. Fir Mann a Fra gëtt et op Englesch ee Wuert: Baueren a Bäierinnen — *the farmers*.",
+   "intro": "So et op Englesch. Op der Kaart gesäis du duerno d’Äntwert. Fir Mann a Fra gëtt et op Englesch ee Wuert: Baueren a Bauerefraen — *the farmers*.",
    "groups": [
     {
      "items": [
@@ -776,7 +776,7 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "Den Hond follegt de Baueren an de Bäierinnen.",
+       "lv": "Den Hond follegt de Baueren an de Bauerefraen.",
        "en": "The dog obeys the farmers."
       },
       {
@@ -836,7 +836,7 @@
       {
        "id": "t.14",
        "type": "translate",
-       "lv": "De Léierer kënnt méi no bei d’Schüler an d’Schülerinnen.",
+       "lv": "Den Enseignant kënnt méi no bei d’Schüler an d’Schülerinnen.",
        "en": "The teacher is coming closer to the pupils."
       }
      ]

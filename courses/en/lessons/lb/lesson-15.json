@@ -103,7 +103,7 @@
       {
        "id": "d.19",
        "en": "The children like eating apples, pears, plums and cherries.",
-       "lv": "D’Kanner iesse gär Äppel, Biren, Prommen a Kiischten."
+       "lv": "D’Kanner iesse gär Äppel, Bieren, Prommen a Kiischten."
       },
       {
        "id": "d.20",
@@ -128,12 +128,12 @@
       {
        "id": "d.24",
        "en": "Mum, may we eat these pears?",
-       "lv": "Mamm, dierfe mir dës Biren iessen?"
+       "lv": "Mamm, dierfe mir dës Bieren iessen?"
       },
       {
        "id": "d.25",
        "en": "No, children, you should not eat these pears; they are not ripe, they are unripe.",
-       "lv": "Nee, Kanner, dës Bire sollt dir net iessen; si sinn net zeideg, si sinn onzeideg."
+       "lv": "Nee, Kanner, dës Biere sollt dir net iessen; si sinn net zeideg, si sinn nach gréng."
       }
      ]
     }
@@ -286,13 +286,13 @@
       {
        "id": "v.23",
        "en": "the pear",
-       "lv": "d’Bir",
+       "lv": "d’Bier",
        "ipa": "dhë péa"
       },
       {
        "id": "v.24",
        "en": "the pears",
-       "lv": "d’Biren",
+       "lv": "d’Bieren",
        "ipa": "dhë péas"
       },
       {
@@ -334,7 +334,7 @@
       {
        "id": "v.31",
        "en": "unripe, not ripe",
-       "lv": "onzeideg, net zeideg",
+       "lv": "nach gréng, net zeideg",
        "ipa": "anRAIP, not raip"
       },
       {
@@ -640,7 +640,7 @@
       {
        "id": "g7.3",
        "en": "The children like eating pears.",
-       "lv": "D’Kanner iesse gär Biren."
+       "lv": "D’Kanner iesse gär Bieren."
       }
      ]
     },
@@ -670,12 +670,12 @@
      "items": [
       {
        "id": "g9.1",
-       "lv": "E puer, e bëssen — an der Aussoe *some*, an der Fro a bei der Negatioun meeschtens *any*."
+       "lv": "E puer, e bëssen — an der Ausso *some*, an der Fro a bei der Negatioun meeschtens *any*."
       },
       {
        "id": "g9.2",
        "en": "There are some pears here.",
-       "lv": "Hei sinn e puer Biren."
+       "lv": "Hei sinn e puer Bieren."
       },
       {
        "id": "g9.3",
@@ -711,7 +711,7 @@
       },
       {
        "id": "i.4",
-       "lv": "D’Buschtawen ch klénge meeschtens wéi tsch an „Tschüss“: *cherry* (TSCHÉri)."
+       "lv": "D’Buschtawen ch klénge meeschtens wéi tsch a „Quetsch“: *cherry* (TSCHÉri)."
       },
       {
        "id": "i.5",
@@ -783,7 +783,7 @@
       {
        "id": "t.6",
        "type": "translate",
-       "lv": "Nee, d’Promme sollts du net iessen, si sinn onzeideg.",
+       "lv": "Nee, d’Promme sollts du net iessen, si sinn nach gréng.",
        "en": "No, you should not eat the plums; they are unripe.",
        "also": [
         "No, you shouldn't eat the plums; they're unripe.",
@@ -793,13 +793,13 @@
       {
        "id": "t.7",
        "type": "translate",
-       "lv": "Ëss du en Apel oder eng Bir?",
+       "lv": "Ëss du en Apel oder eng Bier?",
        "en": "Are you eating an apple or a pear?"
       },
       {
        "id": "t.8",
        "type": "translate",
-       "lv": "Ech iessen eng Bir.",
+       "lv": "Ech iessen eng Bier.",
        "en": "I am eating a pear.",
        "also": [
         "I'm eating a pear."
@@ -808,7 +808,7 @@
       {
        "id": "t.9",
        "type": "translate",
-       "lv": "Wéi schmaacht d’Bir?",
+       "lv": "Wéi schmaacht d’Bier?",
        "en": "How does the pear taste?",
        "also": [
         "What does the pear taste like?"
@@ -817,7 +817,7 @@
       {
        "id": "t.10",
        "type": "translate",
-       "lv": "D’Bir schmaacht ganz gutt.",
+       "lv": "D’Bier schmaacht ganz gutt.",
        "en": "The pear tastes very good."
       },
       {

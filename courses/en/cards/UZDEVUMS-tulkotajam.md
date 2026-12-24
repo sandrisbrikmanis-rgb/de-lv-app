@@ -6,4 +6,4 @@ Citus failus neaiztiec; palīgfailus tikai `/tmp/<l>-<pirmais fails>/`; git un a
 
 Partiju grupas: G1 = paraugs, us-paraugs, k-01…k-03 + us; G2 = k-04…06 + us; G3 = k-07…09 + us; G4 = k-10…12 + us; G5 = k-13…15 + us; G6 = k-16…18 + us; G7 = k-19…21 + us; G8 = k-22…24 + us; G9 = k-25…27 + us, us-papildus.
 
-- Tīmekli (WebFetch, WebSearch, curl) NELIETO: šaubīgo pieraksti šaubu failā.
+- **Vārdnīca ir OBLIGĀTA** (lietotāja noteikums 24.12.2026.): katru nozīmes vārdu (virsraksts, violetais, C kreisā puse) meklē valodas normatīvajā vārdnīcā vai citā autoritatīvā avotā un salīdzini arī vārdnīcas NOZĪMI, dzimti un locījumu. Atmiņa un Hunspell to neaizstāj. LB: `python3 courses/es/tools/claude_threads/lod.py` (zars `spanu-valoda`) vai lod.lu API. Ko vārdnīcā neatrod, pieraksti šaubu failā ar piezīmi „nav vārdnīcā”.

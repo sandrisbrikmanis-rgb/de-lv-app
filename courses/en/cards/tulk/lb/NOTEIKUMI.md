@@ -1,6 +1,6 @@
 # Luksemburgiešu valoda (lb)
 - „Haaptiddi:”; uzruna „du”; pēdiņas „…“, iekšējās ‚…‘; oficiālā ortogrāfija 2019/2020 (LOD), Eifeler Regel; ne vācu vārdi ar vācu rakstību.
-- Termini: Substantiv, Verb, Adjektiv, Adverb, Prepositioun, Artikel, Eenzuel, Méizuel, männlech, weiblech, Akzent; „sarunvalodā” = „an der Ëmgangssprooch”.
+- Termini: Substantiv, Verb, Adjektiv, Adverb, Prepositioun, Artikel, Einzal, Meerzal, männlech, weiblech, Akzent; „sarunvalodā” = „an der Ëmgangssprooch”.
 - Pagātne: Perfekt („ech hunn … kaaft”). Artikuls un trīs dzimtes IR: LV „nav artikulu” nepārnes.
 - **Stāvi** (Rez-de-chaussée / éischte Stack / zweete Stack): skaita kā briti. GB ground floor = zemes stāvs, GB first/second floor = pirmais/otrais virs tā. ASV first floor = zemes stāvs, ASV second floor = pirmais virs tā. LV skaitlis ir par vienu lielāks, to NEpārnes; piezīmi par stāviem pārraksti.
 - *you* → du; svešam, klientam → Dir (lielais burts).
@@ -9,3 +9,4 @@
 - Angļu laiku tulko pēc nozīmes (I have lived here for five years = tagadne, ja mērķvalodā tā saka); vēlējuma un pavēles formas dabiski. „britu/amerikāņu angļu valodā” pilnā formā, GB/ASV saīsinājumus raksti kā pieņemts mērķvalodā.
 - Izrunu pieraksti mērķvalodas burtiem (LV š č ž dž ei ou au ā → tās valodas pieraksts); th un w vajadzības gadījumā apraksti.
 - Viltus draugi, ko vērts pieminēt „I” rindā, ja LV slazds neder (tikai, ja patiesi un attiecas uz kartītes vārdu): become/bekommen, gift/Gëft, actual/aktuell, eventually/eventuell, chef/Chef, fabric/Fabrik, map/Mapp, novel, sensible/sensibel, sympathetic/sympathesch, wall/Wal, who/wou, where/wien; arī franču vārdi luksemburgiešu valodā (librairie, journée).
+- **LOD termini:** Meerzal (daudzskaitlis), Einzal (vienskaitlis) — abi f.; „Méizuel/Eenzuel” LOD nav. „zielbar” nav → „kann een (net) zielen”. „grousse/klenge Buschtaf”, ne „Groussbuschtaf”.

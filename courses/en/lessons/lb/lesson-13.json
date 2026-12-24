@@ -13,7 +13,7 @@
       {
        "id": "d.1",
        "en": "A person has a head, a neck, a torso, two arms, two hands, two legs and two feet.",
-       "lv": "De Mënsch huet e Kapp, en Hals, e Rumpf, zwee Äerm, zwou Hänn, zwee Been an zwee Féiss."
+       "lv": "De Mënsch huet e Kapp, en Hals, en Uewerkierper, zwee Äerm, zwou Hänn, zwee Been an zwee Féiss."
       },
       {
        "id": "d.2",
@@ -28,7 +28,7 @@
       {
        "id": "d.4",
        "en": "The torso is long.",
-       "lv": "De Rumpf ass laang."
+       "lv": "Den Uewerkierper ass laang."
       },
       {
        "id": "d.5",
@@ -78,7 +78,7 @@
       {
        "id": "d.14",
        "en": "Every finger and every toe has a nail.",
-       "lv": "All Fanger an all Zéif huet en Neel."
+       "lv": "All Fanger an all Zéif huet en Nol."
       },
       {
        "id": "d.15",
@@ -122,7 +122,7 @@
       {
        "id": "v.5",
        "en": "the torso",
-       "lv": "de Rumpf",
+       "lv": "den Uewerkierper",
        "ipa": "dhë TOOssou"
       },
       {
@@ -236,7 +236,7 @@
       {
        "id": "v.24",
        "en": "the nail, the nails",
-       "lv": "den Neel, d’Neel",
+       "lv": "den Nol, d’Neel",
        "ipa": "dhë néil, dhë néils"
       },
       {
@@ -332,7 +332,7 @@
       {
        "id": "v.40",
        "en": "breathe",
-       "lv": "otmen",
+       "lv": "ootmen",
        "ipa": "briidh"
       },
       {
@@ -401,7 +401,7 @@
       {
        "id": "g1.4",
        "en": "sit down — I sit down, he sits down",
-       "lv": "sech sëtzen — ech sëtze mech, hie sëtzt sech"
+       "lv": "sech setzen — ech setze mech, hie setzt sech"
       },
       {
        "id": "g1.5",
@@ -471,13 +471,13 @@
      ]
     },
     {
-     "title": "*breathe* — otmen",
+     "title": "*breathe* — ootmen",
      "id": "g-breathe",
      "items": [
       {
        "id": "g4.1",
        "en": "I breathe",
-       "lv": "ech otmen"
+       "lv": "ech ootmen"
       },
       {
        "id": "g4.2",
@@ -492,7 +492,7 @@
       {
        "id": "g4.4",
        "en": "we breathe",
-       "lv": "mir otmen"
+       "lv": "mir ootmen"
       },
       {
        "id": "g4.5",
@@ -502,7 +502,7 @@
       {
        "id": "g4.6",
        "en": "they breathe",
-       "lv": "si otmen"
+       "lv": "si ootmen"
       }
      ]
     },
@@ -637,12 +637,12 @@
      "items": [
       {
        "id": "g10.1",
-       "lv": "„De Léierer“ an „d’Léierin“ sinn op Englesch een an datselwecht Wuert. Och de Plural ass d’selwecht."
+       "lv": "„Den Enseignant“ an „d’Léierin“ sinn op Englesch een an dat selwecht Wuert. Och de Plural ass d’selwecht."
       },
       {
        "id": "g10.2",
        "en": "the teacher — the teachers",
-       "lv": "de Léierer, d’Léierin — d’Léierer, d’Léierinnen"
+       "lv": "den Enseignant, d’Léierin — d’Enseignanten, d’Léierinnen"
       },
       {
        "id": "g10.3",
@@ -766,7 +766,7 @@
       {
        "id": "t.4",
        "type": "translate",
-       "lv": "Wéi ass de Rumpf?",
+       "lv": "Wéi ass den Uewerkierper?",
        "en": "What is the torso like?",
        "also": [
         "What's the torso like?"
@@ -866,7 +866,7 @@
       {
        "id": "t.16",
        "type": "translate",
-       "lv": "De Fanger huet en Neel.",
+       "lv": "De Fanger huet en Nol.",
        "en": "The finger has a nail.",
        "also": [
         "A finger has a nail."
@@ -965,7 +965,7 @@
       {
        "id": "t.27",
        "type": "translate",
-       "lv": "De Peter an d’Anna otmen déif.",
+       "lv": "De Peter an d’Anna ootmen déif.",
        "en": "Peter and Anna are breathing deeply."
       },
       {

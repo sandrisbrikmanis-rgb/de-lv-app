@@ -27,6 +27,7 @@ X …        E tikai tulkojums        C nozīme = tikai piemēra tulkojums      
 14. Violeto neliek vārdam, kam vajag CITU angļu vārdu („Skolas tāfele ir *blackboard*”: „tāfele” bez krāsas).
 
 ## Pārbaude un kārtība
+- **Vārdnīca ir OBLIGĀTA** (lietotāja noteikums 24.12.2026.): katru nozīmes vārdu (virsraksts, violetais, C kreisā puse) meklē valodas normatīvajā vārdnīcā vai citā autoritatīvā avotā un salīdzini arī vārdnīcas NOZĪMI, dzimti un locījumu. Atmiņa un Hunspell to neaizstāj. LB: `python3 courses/es/tools/claude_threads/lod.py` (zars `spanu-valoda`) vai lod.lu API. Ko vārdnīcā neatrod, pieraksti šaubu failā ar piezīmi „nav vārdnīcā”.
 No `courses/en`: `python3 tools/cards_i18n.py check <l> k-NN us-k-NN …` → KĻŪDAS 0; katru W rindu izskatīt.
 Viens palīgs tulko, CITS izlasa visu un tikai ziņo (`/home/claude/w/kt/<l>/rev/k-NN.tsv`), Claude izvērtē katru atradumu, tad programma, tad nākamā valoda. Žurnāli: `cards/tulk/parbaude/<l>/`.
 

@@ -14,4 +14,4 @@ Ja ir fails `/home/claude/w/kt/<l>/saubas-<grupa>.txt`, izskati tulkotāja šaub
 Partiju grupas G1–G9: sk. `cards/UZDEVUMS-tulkotajam.md`. Palīgfailus raksti tikai mapē `/tmp/rev-<l>-<grupa>/`. Meklē arī vienveidīgas kļūdas, kas atkārtojas visos failos (piem., vāciski trūka „zu” aiz „bedeutet, …”), un atbildē tās nosauc.
 X/T/I rindas tulkotāji parasti pārlasa mazāk, tāpēc tās skati īpaši rūpīgi.
 
-- Tīmekli (WebFetch, WebSearch, curl) NELIETO: šaubīgo pieraksti šaubu failā.
+- **Vārdnīca ir OBLIGĀTA** (lietotāja noteikums 24.12.2026.): katru nozīmes vārdu (virsraksts, violetais, C kreisā puse) meklē valodas normatīvajā vārdnīcā vai citā autoritatīvā avotā un salīdzini arī vārdnīcas NOZĪMI, dzimti un locījumu. Atmiņa un Hunspell to neaizstāj. LB: `python3 courses/es/tools/claude_threads/lod.py` (zars `spanu-valoda`) vai lod.lu API. Ko vārdnīcā neatrod, pieraksti šaubu failā ar piezīmi „nav vārdnīcā”.
