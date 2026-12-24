@@ -1,0 +1,408 @@
+{
+ "id": "pagePairsFeelings",
+ "title": "Sanapareja ja tuntemuksia",
+ "subtitle": "sentirse, perderse, me da vergüenza",
+ "intro": "Vielä muutama pari, joissa *se* on mukana tai puuttuu, pareja verbeillä *ser* ja *estar* sekä ilmauksia siitä, miltä sinusta tuntuu ja miten tulet toimeen muiden kanssa.",
+ "sections": [
+  {
+   "title": "Lyhyesti",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy me siento mal.",
+       "Tänään minulla on huono olo."
+      ],
+      [
+       "Me da vergüenza cantar.",
+       "Minua hävettää laulaa."
+      ],
+      [
+       "Estoy de acuerdo contigo.",
+       "Olen samaa mieltä kanssasi."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "mal",
+       "huonosti"
+      ],
+      [
+       "el frío",
+       "kylmyys"
+      ],
+      [
+       "el abrigo",
+       "takki (päällystakki)"
+      ],
+      [
+       "la empresa",
+       "yritys"
+      ],
+      [
+       "siempre",
+       "aina"
+      ],
+      [
+       "el lunes",
+       "maanantai; maanantaina"
+      ],
+      [
+       "el humor",
+       "mieliala; huumori"
+      ],
+      [
+       "el vecino",
+       "naapuri (mies)"
+      ],
+      [
+       "el español",
+       "espanjan kieli"
+      ],
+      [
+       "el inglés",
+       "englannin kieli, englanti"
+      ],
+      [
+       "la fiebre",
+       "kuume"
+      ],
+      [
+       "la tos",
+       "yskä"
+      ],
+      [
+       "la palabra",
+       "sana"
+      ],
+      [
+       "su",
+       "hänen"
+      ],
+      [
+       "otro, otra",
+       "toinen, muu"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pareja sanan *se* kanssa ja ilman",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sentir* — *sentirse*",
+       "tuntea (jotakin) — tuntea olonsa (joksikin), voida"
+      ],
+      [
+       "*quitar* — *quitarse*",
+       "ottaa pois — riisua (yltään)"
+      ],
+      [
+       "*perder* — *perderse*",
+       "kadottaa, myöhästyä (junasta) — eksyä"
+      ],
+      [
+       "*despedir* — *despedirse de*",
+       "irtisanoa (työstä) — hyvästellä"
+      ],
+      [
+       "*acordar* — *acordarse de*",
+       "sopia jostakin — muistaa"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Siento frío en las manos.",
+       "Tunnen kylmää käsissäni."
+      ],
+      [
+       "Me siento muy bien aquí.",
+       "Tunnen oloni täällä oikein hyväksi."
+      ],
+      [
+       "Me quito el abrigo.",
+       "Riisun takin."
+      ],
+      [
+       "Pablo siempre pierde las llaves.",
+       "Pablo kadottaa aina avaimet."
+      ],
+      [
+       "Siempre me pierdo en esta ciudad.",
+       "Eksyn aina tässä kaupungissa."
+      ],
+      [
+       "La empresa despide a Luis.",
+       "Yritys irtisanoo Luisin."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*me siento* voi olla sekä ”tunnen oloni” (*sentirse*) että ”istuudun” (*sentarse*). Muissa persoonissa eron näkee: *te sientes* — tunnet olosi, *te sientas* — istuudut."
+    },
+    {
+     "t": "text",
+     "s": "Kun vaatteita puetaan tai riisutaan, sanotaan yleensä *el, la* eikä *mi*: *Me quito el abrigo.*"
+    }
+   ]
+  },
+  {
+   "title": "Parit verbeillä *ser* ja *estar*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ser libre* — *estar libre*",
+       "olla vapaa, riippumaton — olla vapaana, ei varattu"
+      ],
+      [
+       "*ser abierto* — *estar abierto*",
+       "olla avoin, seurallinen — olla auki"
+      ],
+      [
+       "*estar de acuerdo con*",
+       "olla samaa mieltä jonkun kanssa"
+      ],
+      [
+       "*estar de buen humor*",
+       "olla hyvällä tuulella"
+      ],
+      [
+       "*estar de mal humor*",
+       "olla huonolla tuulella"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Está libre esta silla?",
+       "Onko tämä tuoli vapaa?"
+      ],
+      [
+       "Elena es muy abierta y habla con todos.",
+       "Elena on hyvin avoin ja puhuu kaikkien kanssa."
+      ],
+      [
+       "Hoy el abuelo está de buen humor.",
+       "Tänään isoisä on hyvällä tuulella."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*me da miedo*, *me cae bien*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Näitä ilmauksia käytetään samalla tavalla kuin ilmausta *me gusta*: *me, te, le, nos, os, les* näyttää, kenestä ihmisestä puhutaan, ja verbi mukautuu siihen, mikä tunteen aiheuttaa."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me da miedo*",
+       "minua pelottaa"
+      ],
+      [
+       "*me da vergüenza*",
+       "minua hävettää"
+      ],
+      [
+       "*me da pena*",
+       "minun käy sääliksi"
+      ],
+      [
+       "*me cae bien, mal*",
+       "pidän, en pidä (jostakusta ihmisenä)"
+      ],
+      [
+       "*me sienta bien, mal*",
+       "jokin tekee minulle hyvää, ei sovi minulle"
+      ],
+      [
+       "*me viene bien, mal*",
+       "minulle sopii, ei sovi (aika)"
+      ],
+      [
+       "*me va bien, mal*",
+       "minulla menee hyvin, huonosti",
+       "tässä merkityksessä yleensä *va*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me dan miedo los perros.",
+       "Koirat pelottavat minua."
+      ],
+      [
+       "A Ana le cae bien el vecino.",
+       "Ana pitää naapurista. (ihmisenä)"
+      ],
+      [
+       "El café me sienta mal.",
+       "Kahvista tulee minulle huono olo."
+      ],
+      [
+       "El lunes me viene bien.",
+       "Maanantai sopii minulle."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*llevarse bien*, *querer decir*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*llevarse bien con*",
+       "tulla hyvin toimeen jonkun kanssa"
+      ],
+      [
+       "*llevarse mal con*",
+       "tulla huonosti toimeen jonkun kanssa"
+      ],
+      [
+       "*querer decir*",
+       "tarkoittaa, merkitä; haluta sanoa"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me llevo bien con mi hermano.",
+       "Tulen hyvin toimeen veljeni kanssa."
+      ],
+      [
+       "¿Qué quiere decir esta palabra?",
+       "Mitä tämä sana tarkoittaa?"
+      ],
+      [
+       "¿Qué quieres decir?",
+       "Mitä sinä tarkoitat?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pieniä asioita artikkelista",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kielen nimi kirjoitetaan pienellä alkukirjaimella, kuten suomessakin. Verbin *hablar* jälkeen se on yleensä ilman artikkelia. Ilman artikkelia sanotaan verbin *tener* jälkeen myös *fiebre* ja *tos*: *tengo fiebre* — minulla on kuumetta."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermana habla inglés y español.",
+       "Sisareni puhuu englantia ja espanjaa."
+      ],
+      [
+       "El niño tiene fiebre y tos.",
+       "Lapsella on kuumetta ja yskää."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*el agua* on feminiini. *el* on vain heti sen edellä; muuten käytetään feminiinimuotoja: *esta agua, mucha agua, la otra agua*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Esta agua está muy fría.",
+       "Tämä vesi on hyvin kylmää."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ole tarkkana verbin *gustar* kanssa, kun puhut ihmisestä: *me gusta el vecino* tarkoittaa usein, että olet ihastunut naapuriin. Jos pidät hänestä ihmisenä, sano *me cae bien*."
+    },
+    {
+     "t": "text",
+     "s": "”Olen samaa mieltä” on *estoy de acuerdo*, ei *soy de acuerdo*."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Millainen olo sinulla on tänään? (käytä: *sentirse*)",
+       "¿Cómo te sientes hoy?"
+      ],
+      [
+       "Ana riisuu takin.",
+       "Ana se quita el abrigo."
+      ],
+      [
+       "Emme ole samaa mieltä kanssasi.",
+       "No estamos de acuerdo contigo."
+      ],
+      [
+       "Susi pelottaa minua. (käytä: *dar*)",
+       "Me da miedo el lobo."
+      ],
+      [
+       "María tulee hyvin toimeen sisarensa kanssa.",
+       "María se lleva bien con su hermana."
+      ],
+      [
+       "Lapset eksyvät metsään.",
+       "Los niños se pierden en el bosque."
+      ],
+      [
+       "Onko ovi auki?",
+       "¿Está abierta la puerta?"
+      ],
+      [
+       "Puhutko espanjaa?",
+       "¿Hablas español?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan sivujen ”Verbi sanan ’se’ kanssa ja ilman” ja ”Minuun sattuu, minua kiinnostaa” jälkeen"
+}

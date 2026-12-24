@@ -1,0 +1,582 @@
+{
+ "id": "pagePastForms",
+ "title": "Mennyt aika: muodot, jotka muuttuvat",
+ "subtitle": "pidió, durmió, leyó, trajo, resuelto",
+ "intro": "Menneen ajan muodot *canté* ja *he cantado* tunnet jo. Joissakin usein käytetyissä verbeissä kirjain tai pääte vaihtuu näissä muodoissa. Tässä näet, missä verbeissä ja milloin.",
+ "sections": [
+  {
+   "title": "Lyhyesti",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana pidió un café.",
+       "Ana tilasi kahvin."
+      ],
+      [
+       "El niño leyó el libro.",
+       "Poika luki kirjan."
+      ],
+      [
+       "El abuelo trajo manzanas.",
+       "Isoisä toi omenoita."
+      ],
+      [
+       "He resuelto el problema.",
+       "Olen ratkaissut ongelman."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kahdessa ensimmäisessä lauseessa vain muodot *él / ella* ja *ellos / ellas* muuttuvat. Kolmannessa muutos on kaikissa persoonissa. Neljännessä muuttuu se sana, joka on muotojen *he, has, ha* jäljessä."
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pedir",
+       "pyytää; tilata"
+      ],
+      [
+       "dormir",
+       "nukkua"
+      ],
+      [
+       "traer",
+       "tuoda (tänne)"
+      ],
+      [
+       "conducir",
+       "ajaa (autoa)"
+      ],
+      [
+       "el juego",
+       "peli, leikki"
+      ],
+      [
+       "rápido",
+       "nopeasti"
+      ],
+      [
+       "ayer",
+       "eilen"
+      ],
+      [
+       "el café",
+       "kahvi"
+      ],
+      [
+       "el problema",
+       "ongelma"
+      ],
+      [
+       "el ruido",
+       "melu"
+      ],
+      [
+       "la historia",
+       "tarina, kertomus"
+      ],
+      [
+       "la noticia",
+       "uutinen"
+      ],
+      [
+       "el paraguas",
+       "sateenvarjo"
+      ],
+      [
+       "traducir",
+       "kääntää (kielestä toiseen)"
+      ],
+      [
+       "construir",
+       "rakentaa"
+      ],
+      [
+       "resolver",
+       "ratkaista"
+      ],
+      [
+       "morir",
+       "kuolla"
+      ],
+      [
+       "devolver",
+       "palauttaa, antaa takaisin"
+      ],
+      [
+       "descubrir",
+       "löytää, saada selville"
+      ],
+      [
+       "mal",
+       "huonosti"
+      ],
+      [
+       "el vecino",
+       "naapuri (mies)"
+      ],
+      [
+       "los abuelos",
+       "isovanhemmat"
+      ],
+      [
+       "tarde",
+       "myöhään"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*pidió*, *durmió*: verbit, joiden lopussa on *-ir*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jos verbin lopussa on *-ir* ja sen vokaali vaihtuu preesensissä (*pido*, *duermo*), menneen ajan muodossa *canté* vokaali vaihtuu vain muodoissa *él / ella* ja *ellos / ellas*: *e* → *i* ja *o* → *u*. Muut muodot ovat säännöllisiä. Poikkeuksia ovat *venir* ja *decir*: *vino*, *dijo*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*pedir*",
+      "*dormir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "pedí",
+       "dormí"
+      ],
+      [
+       "tú",
+       "pediste",
+       "dormiste"
+      ],
+      [
+       "él / ella",
+       "pidió",
+       "durmió"
+      ],
+      [
+       "nosotros",
+       "pedimos",
+       "dormimos"
+      ],
+      [
+       "vosotros",
+       "pedisteis",
+       "dormisteis"
+      ],
+      [
+       "ellos / ellas",
+       "pidieron",
+       "durmieron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "sentir → *sintió*, *sintieron*",
+       "hän tunsi, he tunsivat"
+      ],
+      [
+       "preferir → *prefirió*, *prefirieron*",
+       "hän piti enemmän, he pitivät enemmän (jostakin)"
+      ],
+      [
+       "servir → *sirvió*, *sirvieron*",
+       "hän tarjoili, he tarjoilivat"
+      ],
+      [
+       "vestirse → *se vistió*, *se vistieron*",
+       "hän pukeutui, he pukeutuivat"
+      ],
+      [
+       "morir → *murió*, *murieron*",
+       "hän kuoli, he kuolivat"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer dormí bien, pero Ana durmió mal.",
+       "Eilen minä nukuin hyvin, mutta Ana nukkui huonosti."
+      ],
+      [
+       "Los niños pidieron agua.",
+       "Lapset pyysivät vettä."
+      ],
+      [
+       "El perro del vecino murió ayer.",
+       "Naapurin koira kuoli eilen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cerré*, *conté*: verbit, joiden lopussa on *-ar* tai *-er*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jos verbin lopussa on *-ar* tai *-er*, preesensin vokaalinvaihtelu häviää yleensä menneen ajan muodossa *canté*: *cierro*, mutta *cerré*; *cuento*, mutta *conté*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cerrar: *cierro* → *cerré*",
+       "suljen → suljin"
+      ],
+      [
+       "contar: *cuento* → *conté*",
+       "kerron → kerroin"
+      ],
+      [
+       "volver: *vuelvo* → *volví*",
+       "palaan → palasin"
+      ],
+      [
+       "perder: *pierdo* → *perdí*",
+       "kadotan → kadotin"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer cerré la ventana.",
+       "Eilen suljin ikkunan."
+      ],
+      [
+       "La abuela contó una historia.",
+       "Isoäiti kertoi tarinan."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tavallisimmat poikkeukset ovat *tener*, *querer* ja *poder*: *tuve*, *tuvo* — minulla oli, hänellä oli; *quise*, *quiso* — minä halusin, hän halusi; *pude*, *pudo* — minä pystyin, hän pystyi."
+    }
+   ]
+  },
+  {
+   "title": "*leyó*, *oyó*: *y* vokaalien välissä",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jos *-ió* tai *-ieron* tulee ääntyvän vokaalin jälkeen, kirjaimen *i* sijasta kirjoitetaan *y*. Tämäkin koskee vain muotoja *él / ella* ja *ellos / ellas*. Verbien *leer* ja *oír* muissa muodoissa on painomerkki kirjaimessa *í*: *leíste*, *oíste*. Verbissä *construir* näissä muissa muodoissa ei yleensä ole painomerkkiä: *construiste*; se on vain muodoissa *construí* ja *construyó*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*leer*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "leí",
+       "oí"
+      ],
+      [
+       "tú",
+       "leíste",
+       "oíste"
+      ],
+      [
+       "él / ella",
+       "leyó",
+       "oyó"
+      ],
+      [
+       "nosotros",
+       "leímos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "leísteis",
+       "oísteis"
+      ],
+      [
+       "ellos / ellas",
+       "leyeron",
+       "oyeron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "creer → *creyó*, *creyeron*",
+       "hän uskoi, he uskoivat"
+      ],
+      [
+       "caerse → *se cayó*, *se cayeron*",
+       "hän kaatui, he kaatuivat"
+      ],
+      [
+       "construir → *construyó*, *construyeron*",
+       "hän rakensi, he rakensivat"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los padres leyeron la carta.",
+       "Vanhemmat lukivat kirjeen."
+      ],
+      [
+       "Pablo oyó un ruido en la cocina.",
+       "Pablo kuuli keittiöstä melua."
+      ],
+      [
+       "Mi abuelo construyó esta casa.",
+       "Isoisäni rakensi tämän talon."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*traje*, *traduje*: muodot, joissa on *j*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Verbeissä *traer* ja *decir* sekä verbeissä, joiden lopussa on *-ducir*, menneen ajan muodossa *canté* on *j* kaikissa persoonissa. Muodon *ellos / ellas* pääte on *-eron*, ei *-ieron*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*traer*",
+      "*conducir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "traje",
+       "conduje"
+      ],
+      [
+       "tú",
+       "trajiste",
+       "condujiste"
+      ],
+      [
+       "él / ella",
+       "trajo",
+       "condujo"
+      ],
+      [
+       "nosotros",
+       "trajimos",
+       "condujimos"
+      ],
+      [
+       "vosotros",
+       "trajisteis",
+       "condujisteis"
+      ],
+      [
+       "ellos / ellas",
+       "trajeron",
+       "condujeron"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Näissä muodoissa viimeisessä kirjaimessa ei ole painomerkkiä: *trajo*, *condujo*. Samoin on muodoissa *hizo*, *tuvo*, *vino*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los abuelos trajeron pan y leche.",
+       "Isovanhemmat toivat leipää ja maitoa."
+      ],
+      [
+       "Ayer conduje yo.",
+       "Eilen autoa ajoin minä."
+      ],
+      [
+       "Elena tradujo la carta.",
+       "Elena käänsi kirjeen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*muerto*, *resuelto*: muotojen *he, has, ha* jälkeen",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tavallisimmat poikkeukset olivat jo sivulla ”Mennyt aika”. Tässä on vielä muutama."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "morir → *muerto*",
+       "kuollut"
+      ],
+      [
+       "cubrir → *cubierto*",
+       "peittänyt"
+      ],
+      [
+       "descubrir → *descubierto*",
+       "löytänyt, saanut selville"
+      ],
+      [
+       "resolver → *resuelto*",
+       "ratkaissut"
+      ],
+      [
+       "devolver → *devuelto*",
+       "palauttanut"
+      ],
+      [
+       "describir → *descrito*",
+       "kuvaillut"
+      ],
+      [
+       "leer → *leído*",
+       "lukenut",
+       "kirjaimessa *í* on painomerkki"
+      ],
+      [
+       "traer → *traído*",
+       "tuonut",
+       "kirjaimessa *í* on painomerkki"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Has devuelto el libro?",
+       "Oletko palauttanut kirjan?"
+      ],
+      [
+       "Hemos leído la noticia.",
+       "Olemme lukeneet uutisen."
+      ],
+      [
+       "Ana ha traído el paraguas.",
+       "Ana on tuonut sateenvarjon."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Johdetut verbit taipuvat kuten kantaverbi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jos näet verbissä toisen, tutun verbin, sen muodot sopivat yleensä tähänkin: *tener* → *tuvo*, siis *mantener* → *mantuvo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "poner → *proponer*: *propuso*",
+       "ehdottaa: hän ehdotti"
+      ],
+      [
+       "tener → *mantener*: *mantuvo*",
+       "säilyttää, pitää yllä: hän säilytti"
+      ],
+      [
+       "hacer → *deshacer*: *deshizo*",
+       "purkaa, hajottaa: hän purki"
+      ],
+      [
+       "volver → *devolver*: *devolvió*",
+       "palauttaa: hän palautti"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis propuso un juego.",
+       "Luis ehdotti peliä."
+      ],
+      [
+       "Ana devolvió la llave.",
+       "Ana palautti avaimen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Lapset nukkuivat huonosti. (eilen)",
+       "Los niños durmieron mal."
+      ],
+      [
+       "Pyysin leipää. (eilen)",
+       "Pedí pan."
+      ],
+      [
+       "María luki kirjeen eilen.",
+       "María leyó la carta ayer."
+      ],
+      [
+       "Eilen he toivat omenoita.",
+       "Ayer trajeron manzanas."
+      ],
+      [
+       "Eilen kerroin tarinan.",
+       "Ayer conté una historia."
+      ],
+      [
+       "Isoisä kuuli koiran. (eilen)",
+       "El abuelo oyó al perro."
+      ],
+      [
+       "Oletko ratkaissut ongelman?",
+       "¿Has resuelto el problema?"
+      ],
+      [
+       "Lapset pukeutuivat nopeasti. (eilen)",
+       "Los niños se vistieron rápido."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan sivun ”Mennyt aika” jälkeen"
+}
