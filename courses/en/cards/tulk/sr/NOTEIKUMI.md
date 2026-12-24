@@ -1,0 +1,11 @@
+# Serbu valoda (sr)
+- LATĪŅU raksts, ekavica (mleko, lepo, vreme); „Glavna ideja:”, aiz tā mazais burts; uzruna „ti”; pēdiņas „…”, iekšējās ‚…’; serbu leksika (hiljada, nedelja, porodica, hleb, voz, šta, tačno), bez kroātismiem; „da + prezent” dabiski.
+- Termini: imenica, glagol, pridev, prilog, predlog, član, jednina, množina, muški/ženski rod, akcenat; „sarunvalodā” = „u svakodnevnom govoru”.
+- Nav artikulu. Prievārds nekad tieši pirms kaila angļu vārda: „sa glagolom *be*”, „posle predloga *of*”. Futurs „pisaću”. „se” violetajā kopā ar darbības vārdu, ja blakus.
+- **Stāvi** (prizemlje / prvi sprat / drugi sprat): skaita kā briti. GB ground floor = zemes stāvs, GB first/second floor = pirmais/otrais virs tā. ASV first floor = zemes stāvs, ASV second floor = pirmais virs tā. LV skaitlis ir par vienu lielāks, to NEpārnes; piezīmi par stāviem pārraksti.
+- *you* → ti; svešam, klientam → Vi.
+- Personvārdi fonētiski latīņu rakstā (Džek), vietvārdi serbiski (London, Njujork).
+- Angļu vārdam mērķvalodas galotni nepievieno; pirms tā liec terminu, kas nes locījumu. Kails angļu a/to/in/on/of/me teikumā vienmēr ir zils.
+- Angļu laiku tulko pēc nozīmes (I have lived here for five years = tagadne, ja mērķvalodā tā saka); vēlējuma un pavēles formas dabiski. „britu/amerikāņu angļu valodā” pilnā formā, GB/ASV saīsinājumus raksti kā pieņemts mērķvalodā.
+- Izrunu pieraksti mērķvalodas burtiem (LV š č ž dž ei ou au ā → tās valodas pieraksts); th un w vajadzības gadījumā apraksti.
+- Viltus draugi, ko vērts pieminēt „I” rindā, ja LV slazds neder (tikai, ja patiesi un attiecas uz kartītes vārdu): actual/aktuelan, eventually/eventualno, sympathetic/simpatičan, fabric/fabrika, novel/novela, chef/šef, preservative/prezervativ, pathetic/patetičan, lecture/lektira, gymnasium/gimnazija, magazine/magacin.

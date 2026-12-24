@@ -1,0 +1,11 @@
+# Igauņu valoda (et)
+- „Põhiidee:”, aiz tā mazais burts; uzruna „sina”; pēdiņas „…“, iekšējās «…»; domuzīme „ – ”.
+- Termini: nimisõna, tegusõna, omadussõna, määrsõna, eessõna, artikkel, ainsus, mitmus, meessugu, naissugu, rõhumärk; „sarunvalodā” = „kõnekeeles”.
+- Termins nes locījumu, angļu vārdam galotni nekad: „eessõna *of* järel”, „tegusõnaga *be*”. Nav artikulu, dzimtes, futūra. Aprautus LV teikumus izvērs pilnos; „-ma” nenoteiksmi kā nozīmi liec pēdiņās.
+- **Stāvi skaita kā latvieši** (esimene/teine/kolmas korrus): GB ground floor = pirmais, GB first floor = otrais, GB second floor = trešais; ASV first floor = pirmais, ASV second floor = otrais. LV skaitli pārnes tieši.
+- *you* → sina; svešam, klientam → teie/te.
+- Personvārdi angļu rakstībā (locīt pēc valodas likuma), vietvārdi pēc mērķvalodas tradīcijas.
+- Angļu vārdam mērķvalodas galotni nepievieno; pirms tā liec terminu, kas nes locījumu. Kails angļu a/to/in/on/of/me teikumā vienmēr ir zils.
+- Angļu laiku tulko pēc nozīmes (I have lived here for five years = tagadne, ja mērķvalodā tā saka); vēlējuma un pavēles formas dabiski. „britu/amerikāņu angļu valodā” pilnā formā, GB/ASV saīsinājumus raksti kā pieņemts mērķvalodā.
+- Izrunu pieraksti mērķvalodas burtiem (LV š č ž dž ei ou au ā → tās valodas pieraksts); th un w vajadzības gadījumā apraksti.
+- Viltus draugi, ko vērts pieminēt „I” rindā, ja LV slazds neder (tikai, ja patiesi un attiecas uz kartītes vārdu): actual/aktuaalne, novel/novell, fabric/vabrik, sympathetic/sümpaatne, chef/šeff, preservative/preservatiiv, gymnasium/gümnaasium, accurate/akuraatne, magic, tall/tall (jērs), all/all (zem), on/on.

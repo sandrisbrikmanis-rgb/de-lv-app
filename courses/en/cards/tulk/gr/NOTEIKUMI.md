@@ -1,0 +1,12 @@
+# Grieķu valoda (gr)
+- Grieķu raksts, monotoniskā ortogrāfija; „Βασική ιδέα:”, aiz tā mazais burts; uzruna „εσύ”; pēdiņas «…», iekšējās “…”; jautājuma zīme „;”.
+- Termini: ουσιαστικό, ρήμα, επίθετο, επίρρημα, πρόθεση, άρθρο, ενικός, πληθυντικός, αρσενικό/θηλυκό, τόνος; „sarunvalodā” = „στον προφορικό λόγο”, „στην καθομιλουμένη”.
+- Artikuls IR pirms vārda, kā angļu valodā: LV „nav artikulu” nepārnes; slazds ir dzimte. Pirms angļu vārda grieķu artikuls vai termins: „με το ρήμα *be*”, „με την πρόθεση *of*”, nekad „με *be*”.
+- Bez katharevousa.
+- **Stāvi** (ισόγειο / πρώτος όροφος / δεύτερος όροφος): skaita kā briti. GB ground floor = zemes stāvs, GB first/second floor = pirmais/otrais virs tā. ASV first floor = zemes stāvs, ASV second floor = pirmais virs tā. LV skaitlis ir par vienu lielāks, to NEpārnes; piezīmi par stāviem pārraksti.
+- *you* → εσύ; svešam, klientam → εσείς.
+- Personvārdi un vietvārdi grieķu burtiem (Τζακ, Λονδίνο).
+- Angļu vārdam mērķvalodas galotni nepievieno; pirms tā liec terminu, kas nes locījumu. Kails angļu a/to/in/on/of/me teikumā vienmēr ir zils.
+- Angļu laiku tulko pēc nozīmes (I have lived here for five years = tagadne, ja mērķvalodā tā saka); vēlējuma un pavēles formas dabiski. „britu/amerikāņu angļu valodā” pilnā formā, GB/ASV saīsinājumus raksti kā pieņemts mērķvalodā.
+- Izrunu pieraksti mērķvalodas burtiem (LV š č ž dž ei ou au ā → tās valodas pieraksts); th un w vajadzības gadījumā apraksti.
+- Viltus draugi, ko vērts pieminēt „I” rindā, ja LV slazds neder (tikai, ja patiesi un attiecas uz kartītes vārdu): sympathetic/συμπαθητικός, pathetic/παθητικός, idiotic/ιδιωτικός, agony/αγωνία, empathy/εμπάθεια, ephemeral, topic/τόπος, politic/πολιτική, trapeze/τραπέζι, air/αέρας, nostalgia; plus grieķu vārdi, kas angliski nozīmē ko citu. Tikai patiesi.

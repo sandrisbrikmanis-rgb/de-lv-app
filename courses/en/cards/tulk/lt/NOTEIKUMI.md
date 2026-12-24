@@ -1,0 +1,11 @@
+# Lietuviešu valoda (lt)
+- „Pagrindinė mintis:”, aiz tā mazais burts; uzruna „tu”; pēdiņas „…“, iekšējās ‚…‘; domuzīme „ – ”.
+- Termini: daiktavardis, veiksmažodis, būdvardis, prieveiksmis, prielinksnis, artikelis, vienaskaita, daugiskaita, vyriškoji/moteriškoji giminė, kirčio ženklas; „sarunvalodā” = „šnekamojoje kalboje”; „vartojamas” (ne naudojamas) par vārdiem.
+- Termins nes locījumu: „po prielinksnio *of*”. Nav artikulu. Aprautus LV teikumus („Kam, pasaka ar *to*”) izvērs pilnos. „nurodoma” + įnagininkas bez „su”. „reiškia” + galininkas.
+- **Stāvi skaita kā latvieši** (pirmas/antras/trečias aukštas): GB ground floor = pirmais, GB first floor = otrais, GB second floor = trešais; ASV first floor = pirmais, ASV second floor = otrais. LV skaitli pārnes tieši.
+- *you* → tu; svešam, klientam → jūs.
+- Personvārdi angļu rakstībā (locīt pēc valodas likuma), vietvārdi pēc mērķvalodas tradīcijas.
+- Angļu vārdam mērķvalodas galotni nepievieno; pirms tā liec terminu, kas nes locījumu. Kails angļu a/to/in/on/of/me teikumā vienmēr ir zils.
+- Angļu laiku tulko pēc nozīmes (I have lived here for five years = tagadne, ja mērķvalodā tā saka); vēlējuma un pavēles formas dabiski. „britu/amerikāņu angļu valodā” pilnā formā, GB/ASV saīsinājumus raksti kā pieņemts mērķvalodā.
+- Izrunu pieraksti mērķvalodas burtiem (LV š č ž dž ei ou au ā → tās valodas pieraksts); th un w vajadzības gadījumā apraksti.
+- Viltus draugi, ko vērts pieminēt „I” rindā, ja LV slazds neder (tikai, ja patiesi un attiecas uz kartītes vārdu): actual/aktualus, eventually, sympathetic/simpatiškas, fabric/fabrikas, novel/novelė, magazine, preservative/prezervatyvas, accurate/akuratus, chef/šefas, gymnasium/gimnazija, list/laiškas, decade/dekada.

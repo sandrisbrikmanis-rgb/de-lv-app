@@ -1,0 +1,11 @@
+# Spāņu valoda (es)
+- „Idea principal:”, aiz tā mazais burts; uzruna „tú”; pēdiņas «…», iekšējās “…”; ¿…? ¡…! vienmēr abās pusēs; Eiropas spāņu (coger, ordenador, móvil, coche, piso, vosotros).
+- Termini: sustantivo, verbo, adjetivo, adverbio, preposición, artículo, singular, plural, contable/incontable, pasado, participio; „sarunvalodā” = „en lenguaje coloquial”.
+- Artikuls un dzimte IR: LV „nav artikulu” nepārnes. Pirms angļu vārda termins: „con el verbo *be*”, „tras la preposición *of*”. Pagātne: perfecto compuesto par nesenu, indefinido par pabeigtu.
+- **Stāvi** (planta baja / primer piso (primera planta) / segundo piso (segunda planta)): skaita kā briti. GB ground floor = zemes stāvs, GB first/second floor = pirmais/otrais virs tā. ASV first floor = zemes stāvs, ASV second floor = pirmais virs tā. LV skaitlis ir par vienu lielāks, to NEpārnes; piezīmi par stāviem pārraksti.
+- *you* → tú; svešam, klientam → usted; vairākiem → vosotros.
+- Personvārdi angļu rakstībā (locīt pēc valodas likuma), vietvārdi pēc mērķvalodas tradīcijas.
+- Angļu vārdam mērķvalodas galotni nepievieno; pirms tā liec terminu, kas nes locījumu. Kails angļu a/to/in/on/of/me teikumā vienmēr ir zils.
+- Angļu laiku tulko pēc nozīmes (I have lived here for five years = tagadne, ja mērķvalodā tā saka); vēlējuma un pavēles formas dabiski. „britu/amerikāņu angļu valodā” pilnā formā, GB/ASV saīsinājumus raksti kā pieņemts mērķvalodā.
+- Izrunu pieraksti mērķvalodas burtiem (LV š č ž dž ei ou au ā → tās valodas pieraksts); th un w vajadzības gadījumā apraksti.
+- Viltus draugi, ko vērts pieminēt „I” rindā, ja LV slazds neder (tikai, ja patiesi un attiecas uz kartītes vārdu): actually/actualmente, assist/asistir, attend/atender, embarrassed/embarazada, library/librería, parents/parientes, carpet/carpeta, constipated/constipado, success/suceso, exit/éxito, pretend/pretender, realize/realizar, sensible/sensible, rope/ropa, soap/sopa, large/largo, lecture/lectura, introduce/introducir, molest/molestar, record/recordar, support/soportar, topic/tópico, fabric/fábrica, eventually/eventualmente, idiom/idioma, contest/contestar, crime/crimen, casual/casual, advertisement/advertencia, bizarre/bizarro.

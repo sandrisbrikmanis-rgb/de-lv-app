@@ -1,0 +1,13 @@
+# Ukraiņu valoda (uk)
+- Kirilica bez ы э ъ ё; apostrofs ’ (U+2019); „Головна думка:”, aiz tā mazais burts; uzruna „ти”; pēdiņas «…», iekšējās „…“.
+- Termini: іменник, дієслово, прикметник, прислівник, прийменник, артикль, однина, множина, чоловічий/жіночий рід, знак наголосу; „sarunvalodā” = „у розмовній мові”.
+- Bez krievismiem: не „приймати участь” (брати участь), не „слідуючий” (наступний), не „получати” (отримувати), не „любий” nozīmē „jebkurš” (будь-який), не „на протязі” laikam (протягом). Kличний відмінок uzrunā (Ано, Хуане).
+- у/в, і/й pēc eufonijas. Angļu vārds latīņu burtiem, nelocīts, pirms tā ukraiņu termins.
+- Nav artikulu; dzimtes piezīmes tikai par angļu vārdu.
+- **Stāvi skaita kā latvieši** (перший/другий/третій поверх): GB ground floor = pirmais, GB first floor = otrais, GB second floor = trešais; ASV first floor = pirmais, ASV second floor = otrais. LV skaitli pārnes tieši.
+- *you* → ти; svešam, klientam → ви.
+- Personvārdi un vietvārdi tulkojumā kirilicā (Джек, Лондон).
+- Angļu vārdam mērķvalodas galotni nepievieno; pirms tā liec terminu, kas nes locījumu. Kails angļu a/to/in/on/of/me teikumā vienmēr ir zils.
+- Angļu laiku tulko pēc nozīmes (I have lived here for five years = tagadne, ja mērķvalodā tā saka); vēlējuma un pavēles formas dabiski. „britu/amerikāņu angļu valodā” pilnā formā, GB/ASV saīsinājumus raksti kā pieņemts mērķvalodā.
+- Izrunu pieraksti mērķvalodas burtiem (LV š č ž dž ei ou au ā → tās valodas pieraksts); th un w vajadzības gadījumā apraksti.
+- Viltus draugi, ko vērts pieminēt „I” rindā, ja LV slazds neder (tikai, ja patiesi un attiecas uz kartītes vārdu): magazine/магазин, actual/актуальний, fabric/фабрика, sympathetic/симпатичний, accurate/акуратний, artist/артист, list/лист (vēstule), decade/декада, intelligent/інтелігентний, novel/новела, prospect/проспект.

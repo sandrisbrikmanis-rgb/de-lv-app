@@ -1,0 +1,11 @@
+# Maķedoniešu valoda (mk)
+- Kirilica (ѓ ќ ѕ љ њ џ ј, ѐ ѝ); „Главна идеја:”, aiz tā mazais burts; uzruna „ти”; pēdiņas „…“, iekšējās «…»; bez bulgārismiem un serbismiem (многу, тогаш, дека, кога, ќе).
+- Termini: именка, глагол, придавка, прилог, предлог, член, еднина, множина, машки/женски род, акцент; „sarunvalodā” = „во разговорниот јазик”.
+- Artikuls IR vārda beigās (-от/-та/-то): LV „nav artikulu” nepārnes. Objekta dubultošana (го, ја, му).
+- **Stāvi** (приземје / прв кат / втор кат): skaita kā briti. GB ground floor = zemes stāvs, GB first/second floor = pirmais/otrais virs tā. ASV first floor = zemes stāvs, ASV second floor = pirmais virs tā. LV skaitlis ir par vienu lielāks, to NEpārnes; piezīmi par stāviem pārraksti.
+- *you* → ти; svešam, klientam → Вие.
+- Personvārdi un vietvārdi tulkojumā kirilicā (Џек, Лондон).
+- Angļu vārdam mērķvalodas galotni nepievieno; pirms tā liec terminu, kas nes locījumu. Kails angļu a/to/in/on/of/me teikumā vienmēr ir zils.
+- Angļu laiku tulko pēc nozīmes (I have lived here for five years = tagadne, ja mērķvalodā tā saka); vēlējuma un pavēles formas dabiski. „britu/amerikāņu angļu valodā” pilnā formā, GB/ASV saīsinājumus raksti kā pieņemts mērķvalodā.
+- Izrunu pieraksti mērķvalodas burtiem (LV š č ž dž ei ou au ā → tās valodas pieraksts); th un w vajadzības gadījumā apraksti.
+- Viltus draugi, ko vērts pieminēt „I” rindā, ja LV slazds neder (tikai, ja patiesi un attiecas uz kartītes vārdu): magazine/магацин, actual/актуелен, fabric/фабрика, sympathetic/симпатичен, family/фамилија (arī ģimene), preservative/презерватив, novel/новела, chef/шеф, list/лист, gymnasium/гимназија.

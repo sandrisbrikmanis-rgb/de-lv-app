@@ -1,0 +1,11 @@
+# Turku valoda (tr)
+- „Temel anlam:”, aiz tā turku vārds ar LIELO burtu, angļu vārds kā LV; uzruna „sen”; pēdiņas „…”, iekšējās ‘…’; i/İ, ı/I pareizi; TDK rakstība (hâlâ, dâhil, resmî).
+- Termini: isim, fiil, sıfat, zarf, edat, artikel, tekil, çoğul, eril, dişil, vurgu işareti; „sarunvalodā” = „konuşma dilinde”.
+- **Turku galotni angļu vārdam NEKAD nepievieno**: „*be* fiiliyle”, „*of* edatından sonra”. Skaitlis + vienskaitlis.
+- **Stāvi** (zemin kat / birinci kat / ikinci kat): skaita kā briti. GB ground floor = zemes stāvs, GB first/second floor = pirmais/otrais virs tā. ASV first floor = zemes stāvs, ASV second floor = pirmais virs tā. LV skaitlis ir par vienu lielāks, to NEpārnes; piezīmi par stāviem pārraksti.
+- *you* → sen; svešam, klientam → siz.
+- Personvārdi angļu rakstībā (locīt pēc valodas likuma), vietvārdi pēc mērķvalodas tradīcijas.
+- Angļu vārdam mērķvalodas galotni nepievieno; pirms tā liec terminu, kas nes locījumu. Kails angļu a/to/in/on/of/me teikumā vienmēr ir zils.
+- Angļu laiku tulko pēc nozīmes (I have lived here for five years = tagadne, ja mērķvalodā tā saka); vēlējuma un pavēles formas dabiski. „britu/amerikāņu angļu valodā” pilnā formā, GB/ASV saīsinājumus raksti kā pieņemts mērķvalodā.
+- Izrunu pieraksti mērķvalodas burtiem (LV š č ž dž ei ou au ā → tās valodas pieraksts); th un w vajadzības gadījumā apraksti.
+- Viltus draugi, ko vērts pieminēt „I” rindā, ja LV slazds neder (tikai, ja patiesi un attiecas uz kartītes vārdu): apartment/apartman, sympathetic/sempatik, antipathetic/antipatik, actual/aktüel, camera/kamera, chef/şef, pension/pansiyon, massage–message, smoking/smokin, parking/park, control/kontrol, hall/hol, passage/pasaj.

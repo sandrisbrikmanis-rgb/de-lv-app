@@ -1,0 +1,11 @@
+# Slovēņu valoda (sl)
+- „Glavna misel:”, aiz tā mazais burts; uzruna „ti”; pēdiņas »…«, iekšējās „…“; knjižna slovenščina, dvojina, rodilnik pēc nolieguma, komats pirms katra palīgteikuma, bez BCS vārdiem.
+- Termini: samostalnik, glagol, pridevnik, prislov, predlog, člen, ednina, množina, moški/ženski spol, ostrivec (´), naglas; „sarunvalodā” = „v pogovornem jeziku”.
+- Nav artikulu. Prievārds nekad tieši pirms kaila angļu vārda: „z glagolom *be*”, „za predlogom *of*”. se/si violetajā kopā ar darbības vārdu, ja blakus. „pomeni” + akuzatīvs.
+- **Stāvi** (pritličje / prvo nadstropje / drugo nadstropje): skaita kā briti. GB ground floor = zemes stāvs, GB first/second floor = pirmais/otrais virs tā. ASV first floor = zemes stāvs, ASV second floor = pirmais virs tā. LV skaitlis ir par vienu lielāks, to NEpārnes; piezīmi par stāviem pārraksti.
+- *you* → ti; svešam, klientam → vi (vikanje).
+- Personvārdi angļu rakstībā (locīt pēc valodas likuma), vietvārdi pēc mērķvalodas tradīcijas.
+- Angļu vārdam mērķvalodas galotni nepievieno; pirms tā liec terminu, kas nes locījumu. Kails angļu a/to/in/on/of/me teikumā vienmēr ir zils.
+- Angļu laiku tulko pēc nozīmes (I have lived here for five years = tagadne, ja mērķvalodā tā saka); vēlējuma un pavēles formas dabiski. „britu/amerikāņu angļu valodā” pilnā formā, GB/ASV saīsinājumus raksti kā pieņemts mērķvalodā.
+- Izrunu pieraksti mērķvalodas burtiem (LV š č ž dž ei ou au ā → tās valodas pieraksts); th un w vajadzības gadījumā apraksti.
+- Viltus draugi, ko vērts pieminēt „I” rindā, ja LV slazds neder (tikai, ja patiesi un attiecas uz kartītes vārdu): actual/aktualen, eventually/eventualno, sympathetic/simpatičen, fabric/fabrika, novel/novela, chef/šef, preservative/prezervativ, gymnasium/gimnazija, sensible/senzibilen, host/gost.

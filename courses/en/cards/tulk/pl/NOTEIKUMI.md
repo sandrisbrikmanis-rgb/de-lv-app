@@ -1,0 +1,11 @@
+# Poļu valoda (pl)
+- „Główna myśl:”, aiz tā mazais burts; uzruna „ty”; pēdiņas „…”, iekšējās «…».
+- Termini: rzeczownik, czasownik, przymiotnik, przysłówek, przyimek, rodzajnik, liczba pojedyncza/mnoga, rodzaj męski/żeński, akcent (znak akcentu); „sarunvalodā” = „w języku potocznym”.
+- Nav artikulu. Angļu vārds nelocīts, pirms tā poļu termins („z czasownikiem *be*”, „po przyimku *of*”). „się” violetajā kopā ar darbības vārdu, ja blakus.
+- **Stāvi** (parter / pierwsze piętro / drugie piętro): skaita kā briti. GB ground floor = zemes stāvs, GB first/second floor = pirmais/otrais virs tā. ASV first floor = zemes stāvs, ASV second floor = pirmais virs tā. LV skaitlis ir par vienu lielāks, to NEpārnes; piezīmi par stāviem pārraksti.
+- *you* → ty; svešam, klientam → pan/pani + 3. persona, vairākiem → państwo.
+- Personvārdi angļu rakstībā (locīt pēc valodas likuma), vietvārdi pēc mērķvalodas tradīcijas.
+- Angļu vārdam mērķvalodas galotni nepievieno; pirms tā liec terminu, kas nes locījumu. Kails angļu a/to/in/on/of/me teikumā vienmēr ir zils.
+- Angļu laiku tulko pēc nozīmes (I have lived here for five years = tagadne, ja mērķvalodā tā saka); vēlējuma un pavēles formas dabiski. „britu/amerikāņu angļu valodā” pilnā formā, GB/ASV saīsinājumus raksti kā pieņemts mērķvalodā.
+- Izrunu pieraksti mērķvalodas burtiem (LV š č ž dž ei ou au ā → tās valodas pieraksts); th un w vajadzības gadījumā apraksti.
+- Viltus draugi, ko vērts pieminēt „I” rindā, ja LV slazds neder (tikai, ja patiesi un attiecas uz kartītes vārdu): actual(ly)/aktualny, eventually/ewentualnie, sympathetic/sympatyczny, fabric/fabryka, ordinary/ordynarny, pathetic/patetyczny, divan/dywan, lecture/lektura, lunatic/lunatyk, preservative/prezerwatywa, transparent/transparent, data/data, chef/szef, novel/nowela, pension/pensja, rent/renta, receipt/recepta.

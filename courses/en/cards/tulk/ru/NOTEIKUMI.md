@@ -1,0 +1,14 @@
+# Krievu valoda (ru)
+- Kirilica; „Главное:”, aiz tā mazais burts; uzruna „ты”; pēdiņas «…», iekšējās „…“; ё raksti vārdos все/всё, где nozīme mainās, un pēc vārdnīcas pieņemtā: konsekventi bez ё citur.
+- Virsrakstā viss ar lielo sākumburtu; darbības vārdi nenoteiksmē, vids pēc nozīmes piemēros.
+- Termini: существительное, глагол, прилагательное, наречие, предлог, артикль, единственное/множественное число, мужской/женский род, знак ударения; „sarunvalodā” = „в разговорной речи”.
+- Krievu valodā nav artikulu: LV piezīmes par to parasti der. Dzimtes piezīmes tikai par angļu vārdu, salīdzinājums ar krievu dzimti tikai, ja patiess.
+- Angļu vārds tekstā latīņu burtiem un nelocīts; pirms tā labāk krievu termins („с глаголом *be*”, „после предлога *of*”).
+- Kalki: „в” / „на” pēc krievu normas; „иметь” nelieto angļu *have* vietā (labāk „у меня есть”).
+- **Stāvi skaita kā latvieši** (первый/второй/третий этаж): GB ground floor = pirmais, GB first floor = otrais, GB second floor = trešais; ASV first floor = pirmais, ASV second floor = otrais. LV skaitli pārnes tieši.
+- *you* → ты; svešam, klientam → вы (mazais burts).
+- Personvārdi un vietvārdi tulkojumā kirilicā (Джек, Лондон).
+- Angļu vārdam mērķvalodas galotni nepievieno; pirms tā liec terminu, kas nes locījumu. Kails angļu a/to/in/on/of/me teikumā vienmēr ir zils.
+- Angļu laiku tulko pēc nozīmes (I have lived here for five years = tagadne, ja mērķvalodā tā saka); vēlējuma un pavēles formas dabiski. „britu/amerikāņu angļu valodā” pilnā formā, GB/ASV saīsinājumus raksti kā pieņemts mērķvalodā.
+- Izrunu pieraksti mērķvalodas burtiem (LV š č ž dž ei ou au ā → tās valodas pieraksts); th un w vajadzības gadījumā apraksti.
+- Viltus draugi, ko vērts pieminēt „I” rindā, ja LV slazds neder (tikai, ja patiesi un attiecas uz kartītes vārdu): magazine/магазин, actual/актуальный, fabric/фабрика, sympathetic/симпатичный, accurate/аккуратный, artist/артист, family/фамилия, preservative/презерватив, list/лист, intelligent/интеллигентный, complexion/комплекция, decade/декада, novel/новелла, speculate/спекулировать, prospect/проспект.

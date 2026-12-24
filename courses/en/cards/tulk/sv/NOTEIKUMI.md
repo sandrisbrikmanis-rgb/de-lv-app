@@ -1,0 +1,11 @@
+# Zviedru valoda (sv)
+- „Grundidé:”, aiz tā mazais burts; uzruna „du”; pēdiņas ”…”, iekšējās ’…’; rikssvenska, V2, BIFF, dubultā noteiktība; nav komata pirms att.
+- Termini: substantiv, verb, adjektiv, adverb, preposition, artikel, singular, plural, maskulinum, femininum, accenttecken; „sarunvalodā” = „i talspråk”, „i vardagligt tal”.
+- Zviedru galotni angļu vārdam nepievieno („verbet *be*”). Artikuls un dzimte zviedriski IR: LV „nav artikulu” nepārnes. sin/hans, de/dem.
+- **Stāvi skaita kā latvieši** (första (bottenvåning)/andra/tredje våningen): GB ground floor = pirmais, GB first floor = otrais, GB second floor = trešais; ASV first floor = pirmais, ASV second floor = otrais. LV skaitli pārnes tieši.
+- *you* → du.
+- Personvārdi angļu rakstībā (locīt pēc valodas likuma), vietvārdi pēc mērķvalodas tradīcijas.
+- Angļu vārdam mērķvalodas galotni nepievieno; pirms tā liec terminu, kas nes locījumu. Kails angļu a/to/in/on/of/me teikumā vienmēr ir zils.
+- Angļu laiku tulko pēc nozīmes (I have lived here for five years = tagadne, ja mērķvalodā tā saka); vēlējuma un pavēles formas dabiski. „britu/amerikāņu angļu valodā” pilnā formā, GB/ASV saīsinājumus raksti kā pieņemts mērķvalodā.
+- Izrunu pieraksti mērķvalodas burtiem (LV š č ž dž ei ou au ā → tās valodas pieraksts); th un w vajadzības gadījumā apraksti.
+- Viltus draugi, ko vērts pieminēt „I” rindā, ja LV slazds neder (tikai, ja patiesi un attiecas uz kartītes vārdu): actual/aktuell, eventually/eventuellt, novel/novell, chef/chef, fabric/fabrik, sympathetic/sympatisk, gift/gift, fart/fart, bra/bra, barn/barn, slut/slut, eleven/elev, kind/kind, rent/rent, offer/offer, blanket/blankett, semester/semester, mean/mena.

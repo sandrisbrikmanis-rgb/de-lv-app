@@ -1,0 +1,11 @@
+# Portugāļu valoda (pt, Eiropas)
+- „Ideia principal:”, aiz tā mazais burts; uzruna „tu”; pēdiņas «…», iekšējās “…”; pt-PT (autocarro, comboio, telemóvel, pequeno-almoço; „estar a fazer”), AO90; ne brazīliešu.
+- Termini: substantivo, verbo, adjetivo, advérbio, preposição, artigo, singular, plural, masculino, feminino, acento; „sarunvalodā” = „na linguagem coloquial”.
+- Tikai, ja patiesi. Kails de/a/se → „a preposição *of*”.
+- **Stāvi** (rés do chão / primeiro andar / segundo andar): skaita kā briti. GB ground floor = zemes stāvs, GB first/second floor = pirmais/otrais virs tā. ASV first floor = zemes stāvs, ASV second floor = pirmais virs tā. LV skaitlis ir par vienu lielāks, to NEpārnes; piezīmi par stāviem pārraksti.
+- *you* → tu; svešam, klientam → 3. persona bez „você”.
+- Personvārdi angļu rakstībā (locīt pēc valodas likuma), vietvārdi pēc mērķvalodas tradīcijas.
+- Angļu vārdam mērķvalodas galotni nepievieno; pirms tā liec terminu, kas nes locījumu. Kails angļu a/to/in/on/of/me teikumā vienmēr ir zils.
+- Angļu laiku tulko pēc nozīmes (I have lived here for five years = tagadne, ja mērķvalodā tā saka); vēlējuma un pavēles formas dabiski. „britu/amerikāņu angļu valodā” pilnā formā, GB/ASV saīsinājumus raksti kā pieņemts mērķvalodā.
+- Izrunu pieraksti mērķvalodas burtiem (LV š č ž dž ei ou au ā → tās valodas pieraksts); th un w vajadzības gadījumā apraksti.
+- Viltus draugi, ko vērts pieminēt „I” rindā, ja LV slazds neder (tikai, ja patiesi un attiecas uz kartītes vārdu): actually/atualmente, pretend/pretender, library/livraria, parents/parentes, push/puxar, assist/assistir, costume/costume, exquisite/esquisito, fabric/fábrica, eventually/eventualmente, lecture/leitura, novel/novela, realize/realizar, attend/atender, college/colégio, sensible/sensível, notice/notícia, intend/entender, data/data.

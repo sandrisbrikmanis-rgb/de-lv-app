@@ -36,6 +36,7 @@ Vajag: pip install --break-system-packages spylls; Hunspell vārdnīcas no
 Ja Hunspell nav pieejams, pārējās pārbaudes notiek (Hunspell izlaista; ar zilo/violeto pārbaudi daļēji).
 """
 import csv, json, os, random, re, sys
+sys.path.append("/usr/lib/python3/dist-packages")  # libvoikko
 from collections import Counter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -53,6 +54,7 @@ ES_HUN = os.environ.get('ES_HUNSPELL', '/home/claude/es/cache/es_ES')
 # badwords — regex vārdiem, kas nav mērķvalodas normā (hr: srbizmi hiljada, šta, da li, treba da …) → W.
 # script='lat' — latīņu rakstības valoda: kirilicas burti tekstā → E; foreign arī latīņu burtiem (pl: čehu/slovāku/franču → E).
 LANG = {
+    'es': dict(hun=CACHE + '/es/es_ES', main='Idea principal:', quotes='«»“”', letters='', lvname=r'\b[Ll]et[óo]n|[Ll]etonia', strip=r'(?!)', badquotes='„"‘‚', main_lower=True, script='lat', foreign='ěřůąęłśźżńćčšžàèùâêîûçœãõ'),
     'en': dict(hun=CACHE + '/en/en_GB', main='Main idea:', quotes='“”‘’', letters='',
                lvname=r'\bLatvian\b'),
     'de': dict(hun=CACHE + '/de/de_DE_frami', main='Hauptgedanke:', quotes='„“‚‘', letters='äöüßÄÖÜ',
@@ -300,7 +302,7 @@ LANG = {
                         r"|[Pp]elyt(?:ė|ę)(?=x)|[Dd]ėka (?:lietaus|oro|technolog\w*)|[Pp]rie (?:mamos|tėvų|gydytojo|draug(?:o|ės|ų)|močiutės|senel\w+)(?= |[.,!?]))(?![^\W\d_])"),  # pie cilvēka → pas
     # et: igauņu (ÕS 2025, EKI; kā data/et): „Põhiidee:” (ui.js prefikss; data/et arī „Põhimõte:” = princips) + mazais burts, „Vormid:”, pēdiņas „…“ (iekšējās «…»), domuzīme „–”, usted → te.
     # Pareizrakstība — Vabamorf (hun='vm:', pip estnltk, bez tīkla). etv2 — igauņu galotne pie spāņu vārda (ser'i, ser-iga) → E; kaassõna + spāņu vārds bez termina, kails spāņu me/te/mis/tal/las …, locījums aiz kaassõna, skaitlis + osastav, komati → W.
-    'et': dict(hun='vm:', main='Põhiidee:', quotes='„“«»', letters='äöÄÖšžŠŽ', etv2=True,
+    'et': dict(hun=CACHE + '/et/et_EE', main='Põhiidee:', quotes='„“«»', letters='äöÄÖšžŠŽ', etv2=True,
                lvname=r'(?<![^\W\d_])(?:[Ll]äti|[Ll]ätlas\w*|[Ll]ätlan\w*|Läti\w*|Lätt\w*)(?![^\W\d_])', strip=r'(?!)', badquotes='”"‘’‚‹›', main_lower=True, script='lat',
                foreign='āčēģīķļņūåøæßąćęłńśźżđěřůôàèìòùâêîôûëïőűÿçĀČĒĢĪĶĻŅŪÅØÆŁŃŚŹŻĆĐ', blue_ref=('en', 'de', 'lt'),
                blue_e={'me', 'te', 'mis', 'tema', 'tal', 'las', 'vale', 'era', 'mina', 'mida', 'meta', 'sala', 'ala', 'ta', 'ma', 'sa', 'see', 'on', 'ei', 'ka', 'no', 'sama', 'vara', 'osa', 'sea', 'toda', 'ema', 'pea', 'aula', 'foto', 'fotos', 'auto', 'kilo', 'pasta', 'persona', 'minu', 'sina', 'tee', 'kui'},

@@ -1,0 +1,11 @@
+# Islandiešu valoda (is)
+- „Aðalatriðið:”, aiz tā mazais burts; uzruna „þú”; pēdiņas „…“, iekšējās ‚…‘; komatu nav pēc ievada palīgteikuma un pirms að/ef/þegar.
+- Termini: nafnorð, sögn, lýsingarorð, atviksorð, forsetning, greinir, eintala, fleirtala, karlkyn, kvenkyn, broddur (´), áhersla; „sarunvalodā” = „í talmáli”.
+- Termins nes locījumu, angļu vārds aiz tā: „á eftir forsetningunni *of*”; nekad kails angļu vārds aiz prievārda un nekad islandiešu „en” tieši pirms angļu vārda. „ar X izsaka” → „er táknað með sögninni *X*”. Artikuls un dzimte IR.
+- **Stāvi skaita kā latvieši** (fyrsta/önnur/þriðja hæð): GB ground floor = pirmais, GB first floor = otrais, GB second floor = trešais; ASV first floor = pirmais, ASV second floor = otrais. LV skaitli pārnes tieši.
+- *you* → þú.
+- Personvārdi angļu rakstībā (locīt pēc valodas likuma), vietvārdi pēc mērķvalodas tradīcijas.
+- Angļu vārdam mērķvalodas galotni nepievieno; pirms tā liec terminu, kas nes locījumu. Kails angļu a/to/in/on/of/me teikumā vienmēr ir zils.
+- Angļu laiku tulko pēc nozīmes (I have lived here for five years = tagadne, ja mērķvalodā tā saka); vēlējuma un pavēles formas dabiski. „britu/amerikāņu angļu valodā” pilnā formā, GB/ASV saīsinājumus raksti kā pieņemts mērķvalodā.
+- Izrunu pieraksti mērķvalodas burtiem (LV š č ž dž ei ou au ā → tās valodas pieraksts); th un w vajadzības gadījumā apraksti.
+- Viltus draugi, ko vērts pieminēt „I” rindā, ja LV slazds neder (tikai, ja patiesi un attiecas uz kartītes vārdu): actual, eventually, novel, chef, fabric, gift/gifta, fart, barn/barn, hafa/half, who/hver–where/hvar, sympathetic, mean/meina, stool/stóll, kind/kind (aita), map/mappa.

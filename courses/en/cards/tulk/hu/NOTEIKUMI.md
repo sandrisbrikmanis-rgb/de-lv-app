@@ -1,0 +1,11 @@
+# Ungāru valoda (hu)
+- „A lényeg:”, aiz tā mazais burts; uzruna „te”; pēdiņas „…”, iekšējās »…«; domuzīme „ – ”; AkH 12.
+- Termini: főnév, ige, melléknév, határozószó, elöljárószó, névelő, egyes szám, többes szám, hímnem, nőnem, ékezet, hangsúly; „sarunvalodā” = „a beszélt nyelvben”.
+- Angļu vārds PIRMS ungāru termina, piedēkli nes termins: „a *be* igével”, „a *of* elöljárószó után”. a/az pēc angļu izrunas. Nekad divi koli pēc kārtas; aprautus LV teikumus izvērs. Nav dzimtes; dzimtes piezīmes tikai par angļu vārdu.
+- **Stāvi** (földszint / első emelet / második emelet): skaita kā briti. GB ground floor = zemes stāvs, GB first/second floor = pirmais/otrais virs tā. ASV first floor = zemes stāvs, ASV second floor = pirmais virs tā. LV skaitlis ir par vienu lielāks, to NEpārnes; piezīmi par stāviem pārraksti.
+- *you* → te; svešam, klientam → ön.
+- Personvārdi angļu rakstībā (locīt pēc valodas likuma), vietvārdi pēc mērķvalodas tradīcijas.
+- Angļu vārdam mērķvalodas galotni nepievieno; pirms tā liec terminu, kas nes locījumu. Kails angļu a/to/in/on/of/me teikumā vienmēr ir zils.
+- Angļu laiku tulko pēc nozīmes (I have lived here for five years = tagadne, ja mērķvalodā tā saka); vēlējuma un pavēles formas dabiski. „britu/amerikāņu angļu valodā” pilnā formā, GB/ASV saīsinājumus raksti kā pieņemts mērķvalodā.
+- Izrunu pieraksti mērķvalodas burtiem (LV š č ž dž ei ou au ā → tās valodas pieraksts); th un w vajadzības gadījumā apraksti.
+- Viltus draugi, ko vērts pieminēt „I” rindā, ja LV slazds neder (tikai, ja patiesi un attiecas uz kartītes vārdu): actual/aktuális, eventually/eventuális, sympathetic/szimpatikus, fabric/fabrika, novel/novella, chef/séf, pathetic/patetikus, farmer/farmer (džinsi), smoking/szmoking, gymnasium/gimnázium, preservative, concrete/konkrét, genial/zseniális, comb/comb, host/hoz, must/must.

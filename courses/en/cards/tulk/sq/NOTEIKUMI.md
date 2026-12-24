@@ -1,0 +1,11 @@
+# Albāņu valoda (sq)
+- „Ideja kryesore:”, aiz tā mazais burts; uzruna „ti”; pēdiņas „…“, iekšējās «…»; standarta albāņu (ë un ç vienmēr), ne gegu dialekts.
+- Termini: emër, folje, mbiemër, ndajfolje, parafjalë, nyjë, njëjës, shumës, gjinia mashkullore/femërore, theks; „sarunvalodā” = „në gjuhën e folur”.
+- Artikuls IR (beigās): LV „nav artikulu” nepārnes.
+- **Stāvi** (kati përdhes / kati i parë / kati i dytë): skaita kā briti. GB ground floor = zemes stāvs, GB first/second floor = pirmais/otrais virs tā. ASV first floor = zemes stāvs, ASV second floor = pirmais virs tā. LV skaitlis ir par vienu lielāks, to NEpārnes; piezīmi par stāviem pārraksti.
+- *you* → ti; svešam, klientam → ju.
+- Personvārdi angļu rakstībā (locīt pēc valodas likuma), vietvārdi pēc mērķvalodas tradīcijas.
+- Angļu vārdam mērķvalodas galotni nepievieno; pirms tā liec terminu, kas nes locījumu. Kails angļu a/to/in/on/of/me teikumā vienmēr ir zils.
+- Angļu laiku tulko pēc nozīmes (I have lived here for five years = tagadne, ja mērķvalodā tā saka); vēlējuma un pavēles formas dabiski. „britu/amerikāņu angļu valodā” pilnā formā, GB/ASV saīsinājumus raksti kā pieņemts mērķvalodā.
+- Izrunu pieraksti mērķvalodas burtiem (LV š č ž dž ei ou au ā → tās valodas pieraksts); th un w vajadzības gadījumā apraksti.
+- Viltus draugi, ko vērts pieminēt „I” rindā, ja LV slazds neder (tikai, ja patiesi un attiecas uz kartītes vārdu): actual/aktual, eventually/eventual, sympathetic/simpatik, fabric/fabrikë, magazine/magazinë, novel/novelë, chef/shef, library/librari, sensible/sensibël, lecture/lekturë, preservative/prezervativ, gymnasium/gjimnaz.

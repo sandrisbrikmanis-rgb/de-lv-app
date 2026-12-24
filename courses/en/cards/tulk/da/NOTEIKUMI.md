@@ -1,0 +1,11 @@
+# Dāņu valoda (da)
+- „Hovedidé:”; uzruna „du”; pēdiņas »…«, iekšējās ›…‹; komati bez startkomma (nav komata pirms at); V2.
+- Termini: substantiv, verbum, adjektiv, adverbium, præposition, artikel, ental, flertal, hankøn, hunkøn, accenttegn; „sarunvalodā” = „i daglig tale”.
+- Dāņu galotni angļu vārdam nepievieno. Kails angļu de/se/en aiz prievārda lasās kā dāņu vārds: „præpositionen *of*”, „pronomenet *it*”. Artikuls un dzimte IR: LV „nav artikulu” nepārnes.
+- **Stāvi** (stueetage / første sal / anden sal): skaita kā briti. GB ground floor = zemes stāvs, GB first/second floor = pirmais/otrais virs tā. ASV first floor = zemes stāvs, ASV second floor = pirmais virs tā. LV skaitlis ir par vienu lielāks, to NEpārnes; piezīmi par stāviem pārraksti.
+- *you* → du.
+- Personvārdi angļu rakstībā (locīt pēc valodas likuma), vietvārdi pēc mērķvalodas tradīcijas.
+- Angļu vārdam mērķvalodas galotni nepievieno; pirms tā liec terminu, kas nes locījumu. Kails angļu a/to/in/on/of/me teikumā vienmēr ir zils.
+- Angļu laiku tulko pēc nozīmes (I have lived here for five years = tagadne, ja mērķvalodā tā saka); vēlējuma un pavēles formas dabiski. „britu/amerikāņu angļu valodā” pilnā formā, GB/ASV saīsinājumus raksti kā pieņemts mērķvalodā.
+- Izrunu pieraksti mērķvalodas burtiem (LV š č ž dž ei ou au ā → tās valodas pieraksts); th un w vajadzības gadījumā apraksti.
+- Viltus draugi, ko vērts pieminēt „I” rindā, ja LV slazds neder (tikai, ja patiesi un attiecas uz kartītes vārdu): actual/aktuel, eventually/eventuelt, novel/novelle, chef/chef, fabric/fabrik, sympathetic/sympatisk, gift/gift, fart/fart, barn/barn, slut/slut, offer/offer, blanket/blanket, time/time, bye/by, six, mean/mene, who/hvo.

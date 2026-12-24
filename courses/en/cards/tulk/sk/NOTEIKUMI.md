@@ -1,0 +1,12 @@
+# Slovāku valoda (sk)
+- „Hlavná myšlienka:”, aiz tā mazais burts; uzruna „ty”; pēdiņas „…“, iekšējās ‚…‘; bez čehismiem (ě ř ů; nie „kľud” → pokoj, nie „kludný”).
+- Termini: podstatné meno, sloveso, prídavné meno, príslovka, predložka, člen, jednotné/množné číslo, mužský/ženský rod, dĺžeň / prízvuk; „sarunvalodā” = „hovorovo”, „v hovorovej reči”.
+- Nav artikulu. Angļu vārds nelocīts, pirms tā slovāku termins („so slovesom *be*”, „po predložke *of*”). sa/si violetajā kopā ar darbības vārdu, ja blakus.
+- Rytmický zákon.
+- **Stāvi** (prízemie / prvé poschodie / druhé poschodie): skaita kā briti. GB ground floor = zemes stāvs, GB first/second floor = pirmais/otrais virs tā. ASV first floor = zemes stāvs, ASV second floor = pirmais virs tā. LV skaitlis ir par vienu lielāks, to NEpārnes; piezīmi par stāviem pārraksti.
+- *you* → ty; svešam, klientam → vykanie (vy).
+- Personvārdi angļu rakstībā (locīt pēc valodas likuma), vietvārdi pēc mērķvalodas tradīcijas.
+- Angļu vārdam mērķvalodas galotni nepievieno; pirms tā liec terminu, kas nes locījumu. Kails angļu a/to/in/on/of/me teikumā vienmēr ir zils.
+- Angļu laiku tulko pēc nozīmes (I have lived here for five years = tagadne, ja mērķvalodā tā saka); vēlējuma un pavēles formas dabiski. „britu/amerikāņu angļu valodā” pilnā formā, GB/ASV saīsinājumus raksti kā pieņemts mērķvalodā.
+- Izrunu pieraksti mērķvalodas burtiem (LV š č ž dž ei ou au ā → tās valodas pieraksts); th un w vajadzības gadījumā apraksti.
+- Viltus draugi, ko vērts pieminēt „I” rindā, ja LV slazds neder (tikai, ja patiesi un attiecas uz kartītes vārdu): actual/aktuálny, eventually/eventuálne, sympathetic/sympatický, pathetic/patetický, preservative/prezervatív, chef/šéf, gymnasium/gymnázium, novel/novela, list/list, brigade/brigáda, promotion/promócia, control/kontrolovať, rent/renta, ambulance/ambulancia.

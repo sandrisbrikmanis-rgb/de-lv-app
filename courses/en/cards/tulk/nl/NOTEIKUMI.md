@@ -1,0 +1,11 @@
+# Nīderlandiešu valoda (nl)
+- „Kern:”, aiz tā mazais burts; uzruna „je”; pēdiņas “…”, iekšējās ‘…’; Groene Boekje; domuzīme „ – ”.
+- Termini: zelfstandig naamwoord, werkwoord, bijvoeglijk naamwoord, bijwoord, voorzetsel, lidwoord, enkelvoud, meervoud, mannelijk, vrouwelijk, klemtoon / accentteken; „sarunvalodā” = „in de spreektaal”.
+- Valodas un tautības ar lielo burtu (Engels). Angļu de/en/van/te/me ir arī NL vārdi: „het voorzetsel *of*”. Artikuls un de/het IR: LV „nav artikulu” nepārnes. Telegrāfiskas LV frāzes izvērs pilnā teikumā.
+- **Stāvi** (begane grond / eerste verdieping / tweede verdieping): skaita kā briti. GB ground floor = zemes stāvs, GB first/second floor = pirmais/otrais virs tā. ASV first floor = zemes stāvs, ASV second floor = pirmais virs tā. LV skaitlis ir par vienu lielāks, to NEpārnes; piezīmi par stāviem pārraksti.
+- *you* → je; svešam, klientam → u.
+- Personvārdi angļu rakstībā (locīt pēc valodas likuma), vietvārdi pēc mērķvalodas tradīcijas.
+- Angļu vārdam mērķvalodas galotni nepievieno; pirms tā liec terminu, kas nes locījumu. Kails angļu a/to/in/on/of/me teikumā vienmēr ir zils.
+- Angļu laiku tulko pēc nozīmes (I have lived here for five years = tagadne, ja mērķvalodā tā saka); vēlējuma un pavēles formas dabiski. „britu/amerikāņu angļu valodā” pilnā formā, GB/ASV saīsinājumus raksti kā pieņemts mērķvalodā.
+- Izrunu pieraksti mērķvalodas burtiem (LV š č ž dž ei ou au ā → tās valodas pieraksts); th un w vajadzības gadījumā apraksti.
+- Viltus draugi, ko vērts pieminēt „I” rindā, ja LV slazds neder (tikai, ja patiesi un attiecas uz kartītes vārdu): actual/actueel, eventually/eventueel, novel/novelle, chef/chef, fabric/fabriek, brave/braaf, slim/slim, big/big, wet/wet, angel/angel, map/map, rare/raar, spot/spot, stout/stout, warehouse/warenhuis, oven, mist/mest, sympathetic/sympathiek, solicitor/sollicitant, monster/monster, eventually.

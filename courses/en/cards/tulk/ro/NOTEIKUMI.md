@@ -1,0 +1,11 @@
+# Rumāņu valoda (ro)
+- „Ideea principală:”, aiz tā mazais burts; uzruna „tu”; pēdiņas „…”, iekšējās «…»; ș ț ar komatu; â/î pēc normas.
+- Termini: substantiv, verb, adjectiv, adverb, prepoziție, articol, singular, plural, masculin, feminin, accent; „sarunvalodā” = „în limbajul colocvial”.
+- Artikuls IR (beigās): LV „nav artikulu” nepārnes. Kails angļu de/la/se/un ir arī rumāņu vārds: „prepoziția *of*”. Valoda ir tuva: daudzi vārdi sakrīt, slazdus min tikai patiesus (carta/carte, largo/larg, sin/sân).
+- **Stāvi** (parter / etajul întâi / etajul al doilea): skaita kā briti. GB ground floor = zemes stāvs, GB first/second floor = pirmais/otrais virs tā. ASV first floor = zemes stāvs, ASV second floor = pirmais virs tā. LV skaitlis ir par vienu lielāks, to NEpārnes; piezīmi par stāviem pārraksti.
+- *you* → tu; svešam, klientam → dumneavoastră.
+- Personvārdi angļu rakstībā (locīt pēc valodas likuma), vietvārdi pēc mērķvalodas tradīcijas.
+- Angļu vārdam mērķvalodas galotni nepievieno; pirms tā liec terminu, kas nes locījumu. Kails angļu a/to/in/on/of/me teikumā vienmēr ir zils.
+- Angļu laiku tulko pēc nozīmes (I have lived here for five years = tagadne, ja mērķvalodā tā saka); vēlējuma un pavēles formas dabiski. „britu/amerikāņu angļu valodā” pilnā formā, GB/ASV saīsinājumus raksti kā pieņemts mērķvalodā.
+- Izrunu pieraksti mērķvalodas burtiem (LV š č ž dž ei ou au ā → tās valodas pieraksts); th un w vajadzības gadījumā apraksti.
+- Viltus draugi, ko vērts pieminēt „I” rindā, ja LV slazds neder (tikai, ja patiesi un attiecas uz kartītes vārdu): actual/actual, eventually/eventual, library/librărie, sensible/sensibil, fabric/fabrică, sympathetic/simpatic, novel/nuvelă, lecture/lectură, advertisement/avertisment, assist/a asista, realize/a realiza, chef/chef, magazine/magazin, crime/crimă, camera/cameră, sort.

@@ -1,0 +1,12 @@
+# Somu valoda (fi)
+- „Perusajatus:”, aiz tā mazais burts; uzruna „sinä”; pēdiņas ”…”, nozīmēm ’…’ iekšā; kirjakieli, ne puhekieli (nopea, ne fiksu).
+- Termini: substantiivi, verbi, adjektiivi, adverbi, prepositio, artikkeli, yksikkö, monikko, maskuliini, feminiini, aksenttimerkki; „sarunvalodā” = „puhekielessä”.
+- **Somu galotni angļu vārdam NEKAD nepievieno**: „verbin *be* jälkeen”, „*be*-verbi” ne; raksti „verbi *be*”, „preposition *of* jälkeen”. Nav artikulu, dzimtes, futūra; dzimtes piezīmes tikai par angļu vārdu.
+- Objekta locījumi, partitīvs pēc nolieguma, komats pirms palīgteikuma.
+- **Stāvi skaita kā latvieši** (ensimmäinen/toinen/kolmas kerros): GB ground floor = pirmais, GB first floor = otrais, GB second floor = trešais; ASV first floor = pirmais, ASV second floor = otrais. LV skaitli pārnes tieši.
+- *you* → sinä; svešam, klientam → te vai bezpersonas.
+- Personvārdi angļu rakstībā (locīt pēc valodas likuma), vietvārdi pēc mērķvalodas tradīcijas.
+- Angļu vārdam mērķvalodas galotni nepievieno; pirms tā liec terminu, kas nes locījumu. Kails angļu a/to/in/on/of/me teikumā vienmēr ir zils.
+- Angļu laiku tulko pēc nozīmes (I have lived here for five years = tagadne, ja mērķvalodā tā saka); vēlējuma un pavēles formas dabiski. „britu/amerikāņu angļu valodā” pilnā formā, GB/ASV saīsinājumus raksti kā pieņemts mērķvalodā.
+- Izrunu pieraksti mērķvalodas burtiem (LV š č ž dž ei ou au ā → tās valodas pieraksts); th un w vajadzības gadījumā apraksti.
+- Viltus draugi, ko vērts pieminēt „I” rindā, ja LV slazds neder (tikai, ja patiesi un attiecas uz kartītes vārdu): actual/aktuaalinen, fabric, novel/novelli, chef/šeffi, pasta/pasta, motto, eventual(ly), sympathetic/sympaattinen, home (pelējums)/home, into/into, on/on, me/me, hat; somu vārdi ar tādu pašu rakstību kā angļu.
