@@ -1,0 +1,395 @@
+{
+ "id": "pageFalseFriends",
+ "title": "Petolliset sanat",
+ "subtitle": "carta, éxito, gimnasio",
+ "intro": "Jotkin espanjan sanat näyttävät tutuilta mutta tarkoittavat jotakin muuta. Tässä ovat ne, joissa on helppo erehtyä.",
+ "sections": [
+  {
+   "title": "Näyttää tutulta, tarkoittaa muuta",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermana está en el gimnasio.",
+       "Sisareni on kuntosalilla. (ei kymnaasissa)"
+      ],
+      [
+       "El conductor abre la puerta.",
+       "Kuljettaja avaa oven. (ei konduktööri)"
+      ],
+      [
+       "La película tiene mucho éxito.",
+       "Elokuva on suuri menestys. (ei englannin *exit*, uloskäynti)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el autobús",
+       "bussi"
+      ],
+      [
+       "la película",
+       "elokuva"
+      ],
+      [
+       "el curso",
+       "kurssi"
+      ],
+      [
+       "la estación",
+       "asema"
+      ],
+      [
+       "el vestido",
+       "mekko"
+      ],
+      [
+       "la tía",
+       "täti"
+      ],
+      [
+       "sucio, sucia",
+       "likainen"
+      ],
+      [
+       "comprar",
+       "ostaa"
+      ],
+      [
+       "necesitar",
+       "tarvita"
+      ],
+      [
+       "buscar",
+       "etsiä"
+      ],
+      [
+       "estudiar",
+       "opiskella"
+      ],
+      [
+       "cerca de",
+       "lähellä (jotakin)"
+      ],
+      [
+       "el restaurante",
+       "ravintola"
+      ],
+      [
+       "trae",
+       "tuo (hän tuo)"
+      ],
+      [
+       "interesante",
+       "kiinnostava"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Muistuttaa kansainvälistä sanaa",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la carta*",
+       "kirje",
+       "näyttää sanalta ”kartta”"
+      ],
+      [
+       "*el conductor*",
+       "(auton, bussin) kuljettaja",
+       "näyttää sanalta ”konduktööri”"
+      ],
+      [
+       "*la firma*",
+       "allekirjoitus",
+       "näyttää sanalta ”firma”; harvemmin tarkoittaa myös yritystä"
+      ],
+      [
+       "*el gimnasio*",
+       "kuntosali, liikuntasali",
+       "näyttää sanalta ”kymnaasi” (vanha nimitys lukiolle)"
+      ],
+      [
+       "*el instituto*",
+       "yläkoulu ja lukio (Espanjassa)",
+       "näyttää sanalta ”instituutti”; joskus tarkoittaa myös sitä"
+      ],
+      [
+       "*la mermelada*",
+       "hillo",
+       "näyttää sanalta ”marmeladi”, mutta tarkoittaa mitä tahansa hilloa"
+      ],
+      [
+       "*la novela*",
+       "romaani",
+       "näyttää sanalta ”novelli”"
+      ],
+      [
+       "*el profesor*",
+       "opettaja, myös yliopistossa",
+       "näyttää sanalta ”professori”"
+      ],
+      [
+       "*asistir a*",
+       "osallistua johonkin, olla läsnä",
+       "näyttää sanalta ”assistoida” (avustaa)"
+      ],
+      [
+       "*actualmente*",
+       "nykyään, tällä hetkellä",
+       "näyttää sanalta ”aktuaalinen” (ajankohtainen); ei ole myöskään englannin *actually*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito tu firma aquí.",
+       "Tarvitsen tähän sinun allekirjoituksesi."
+      ],
+      [
+       "Mi hermano estudia en el instituto.",
+       "Veljeni opiskelee lukiossa."
+      ],
+      [
+       "Los niños comen pan con mermelada.",
+       "Lapset syövät leipää ja hilloa."
+      ],
+      [
+       "Leo una novela muy larga.",
+       "Luen hyvin pitkää romaania."
+      ],
+      [
+       "Luis asiste a un curso de español.",
+       "Luis käy espanjan kurssilla."
+      ],
+      [
+       "Actualmente vivimos en Riga.",
+       "Nykyään asumme Riiassa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Muistuttaa englannin sanaa",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*constipado*",
+       "vilustunut",
+       "näyttää sanalta *constipated* (ummetuksesta kärsivä)"
+      ],
+      [
+       "*embarazada*",
+       "raskaana",
+       "näyttää sanalta *embarrassed* (nolostunut)"
+      ],
+      [
+       "*el éxito*",
+       "menestys",
+       "näyttää sanalta *exit* (uloskäynti)"
+      ],
+      [
+       "*largo*",
+       "pitkä",
+       "näyttää sanalta *large* (suuri); pitkä ihminen on *alto*"
+      ],
+      [
+       "*la librería*",
+       "kirjakauppa",
+       "näyttää sanalta *library* (kirjasto)"
+      ],
+      [
+       "*once*",
+       "yksitoista",
+       "näyttää sanalta *once* (kerran)"
+      ],
+      [
+       "*el pariente*",
+       "sukulainen",
+       "näyttää sanalta *parent* (isä tai äiti)"
+      ],
+      [
+       "*la ropa*",
+       "vaatteet",
+       "näyttää sanalta *rope* (köysi); espanjassa yksikössä: *la ropa está …*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo está constipado y se queda en casa.",
+       "Pablo on vilustunut ja jää kotiin."
+      ],
+      [
+       "Mi tía está embarazada.",
+       "Tätini on raskaana."
+      ],
+      [
+       "El vestido es muy largo.",
+       "Mekko on hyvin pitkä."
+      ],
+      [
+       "Compro libros en esta librería.",
+       "Ostan kirjoja tästä kirjakaupasta."
+      ],
+      [
+       "Mis parientes viven en Sevilla.",
+       "Sukulaiseni asuvat Sevillassa."
+      ],
+      [
+       "La ropa está en el armario.",
+       "Vaatteet ovat kaapissa."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*constipado* sanotaan tässä merkityksessä Espanjassa. Kaikkialla ymmärretään myös *resfriado*."
+    }
+   ]
+  },
+  {
+   "title": "Miten se sitten sanotaan?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "kartta",
+       "*el mapa*"
+      ],
+      [
+       "pankkikortti",
+       "*la tarjeta*"
+      ],
+      [
+       "firma, yritys",
+       "*la empresa*"
+      ],
+      [
+       "kirjasto",
+       "*la biblioteca*"
+      ],
+      [
+       "uloskäynti",
+       "*la salida*"
+      ],
+      [
+       "iso, suuri",
+       "*grande*"
+      ],
+      [
+       "vanhemmat (isä ja äiti)",
+       "*los padres*"
+      ],
+      [
+       "kerran",
+       "*una vez*"
+      ],
+      [
+       "itse asiassa, todellisuudessa",
+       "*en realidad*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Busco la estación en el mapa.",
+       "Etsin asemaa kartalta."
+      ],
+      [
+       "¿Dónde está la salida?",
+       "Missä uloskäynti on?"
+      ],
+      [
+       "Mis padres trabajan en una empresa grande.",
+       "Vanhempani työskentelevät suuressa yrityksessä."
+      ],
+      [
+       "En realidad, no tengo tiempo.",
+       "Itse asiassa minulla ei ole aikaa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "Yhdellä sanalla voi olla useita merkityksiä. Ravintolassa *la carta* on ruokalista: *¿Nos trae la carta?* — Toisitteko meille ruokalistan?"
+    },
+    {
+     "t": "text",
+     "s": "Monet kansainväliset sanat tarkoittavat silti juuri sitä, mitä luulet: *el hotel, el restaurante, la música*. Jos jokin sana tuntuu lauseessa oudolta, tarkista se sanakirjasta."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Isoisän kirje on hyvin pitkä.",
+       "La carta del abuelo es muy larga."
+      ],
+      [
+       "Missä sinun allekirjoituksesi on?",
+       "¿Dónde está tu firma?"
+      ],
+      [
+       "Bussinkuljettaja on sairas. (mies)",
+       "El conductor del autobús está enfermo."
+      ],
+      [
+       "Nykyään työskentelen eräässä koulussa. (käytä: *actualmente*)",
+       "Actualmente trabajo en una escuela."
+      ],
+      [
+       "Kirjakauppa on lähellä kirjastoa.",
+       "La librería está cerca de la biblioteca."
+      ],
+      [
+       "María on raskaana.",
+       "María está embarazada."
+      ],
+      [
+       "Vaatteet ovat likaiset.",
+       "La ropa está sucia."
+      ],
+      [
+       "Tämä romaani on kiinnostava.",
+       "Esta novela es interesante."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 21 jälkeen"
+}

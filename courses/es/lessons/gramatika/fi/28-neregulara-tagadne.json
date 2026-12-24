@@ -1,0 +1,588 @@
+{
+ "id": "pageIrregularPresent",
+ "title": "Tiedän, kuulen, näen: epäsäännöllinen preesens",
+ "subtitle": "sé, oigo, veo, traigo, conduzco",
+ "intro": "Joillakin usein käytetyillä verbeillä on preesensissä epätavallisia muotoja. Useimmiten epätavallinen on vain muoto *yo* — ”minä”.",
+ "sections": [
+  {
+   "title": "Lyhyesti",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé.",
+       "En tiedä."
+      ],
+      [
+       "No oigo nada.",
+       "En kuule mitään."
+      ],
+      [
+       "Veo el río.",
+       "Näen joen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Useita tällaisia muotoja, joissa tekijä on *yo*, tunnet jo:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hago, pongo, salgo*",
+       "teen, panen, menen ulos",
+       "muut muodot ovat tavallisia"
+      ],
+      [
+       "*tengo, vengo, digo*",
+       "minulla on, tulen, sanon",
+       "myös muita muotoja muuttuu: *tienes, vienes, dices*"
+      ],
+      [
+       "*doy, voy, estoy, soy*",
+       "annan, menen, olen (*estar*), olen (*ser*)",
+       "lopussa on *-oy*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tällä sivulla opit vielä kolme ryhmää: vain muoto *yo* (*sé, veo, traigo*), *-zco* (*conduzco*) ja *-y-* (*huyo, oyes*). Lopussa on vielä kaksi yksittäistä verbiä: *oler* ja *reír*."
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "saber",
+       "tietää; osata"
+      ],
+      [
+       "ver",
+       "nähdä; katsoa"
+      ],
+      [
+       "traer",
+       "tuoda (tänne)"
+      ],
+      [
+       "caer, caerse",
+       "pudota, kaatua"
+      ],
+      [
+       "conocer",
+       "tuntea (joku tai jokin)"
+      ],
+      [
+       "conducir",
+       "ajaa (autoa)"
+      ],
+      [
+       "traducir",
+       "kääntää (kielestä toiseen)"
+      ],
+      [
+       "ofrecer",
+       "tarjota"
+      ],
+      [
+       "agradecer",
+       "olla kiitollinen, kiittää (jostakin)"
+      ],
+      [
+       "huir",
+       "paeta"
+      ],
+      [
+       "construir",
+       "rakentaa"
+      ],
+      [
+       "oír",
+       "kuulla"
+      ],
+      [
+       "oler",
+       "tuoksua, haista; haistaa"
+      ],
+      [
+       "reír, reírse",
+       "nauraa"
+      ],
+      [
+       "la cena",
+       "illallinen"
+      ],
+      [
+       "la televisión",
+       "televisio"
+      ],
+      [
+       "la cama",
+       "sänky"
+      ],
+      [
+       "a veces",
+       "joskus, välillä"
+      ],
+      [
+       "nada",
+       "ei mikään, ei mitään"
+      ],
+      [
+       "tu",
+       "sinun"
+      ],
+      [
+       "mi",
+       "minun"
+      ],
+      [
+       "el ruido",
+       "melu"
+      ],
+      [
+       "el ratón",
+       "hiiri"
+      ],
+      [
+       "el vecino",
+       "naapuri (mies)"
+      ],
+      [
+       "nadar",
+       "uida"
+      ],
+      [
+       "la ayuda",
+       "apu"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vain muoto *yo* on epätavallinen",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*saber*",
+      "*ver*",
+      "*traer*",
+      "*caer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sé",
+       "veo",
+       "traigo",
+       "caigo"
+      ],
+      [
+       "tú",
+       "sabes",
+       "ves",
+       "traes",
+       "caes"
+      ],
+      [
+       "él / ella",
+       "sabe",
+       "ve",
+       "trae",
+       "cae"
+      ],
+      [
+       "nosotros",
+       "sabemos",
+       "vemos",
+       "traemos",
+       "caemos"
+      ],
+      [
+       "vosotros",
+       "sabéis",
+       "veis",
+       "traéis",
+       "caéis"
+      ],
+      [
+       "ellos / ellas",
+       "saben",
+       "ven",
+       "traen",
+       "caen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar.",
+       "Osaan uida."
+      ],
+      [
+       "No sé quién canta.",
+       "En tiedä, kuka laulaa."
+      ],
+      [
+       "No veo mucho la televisión.",
+       "En katso paljon televisiota."
+      ],
+      [
+       "Traigo pan para la cena.",
+       "Tuon leipää illalliseksi."
+      ],
+      [
+       "A veces me caigo de la cama.",
+       "Joskus putoan sängystä."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*traer* on ”tuoda” (tänne), *llevar* on ”viedä” (pois, sinne): *Te traigo un vaso de agua.* — Tuon sinulle lasin vettä."
+    }
+   ]
+  },
+  {
+   "title": "*-zco*: *conozco, conduzco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jos tavujen *-cer* tai *-cir* edellä on vokaali, muodon *yo* lopussa on yleensä *-zco*. Muut muodot ovat tavallisia. Poikkeukset *hacer* → *hago* ja *decir* → *digo* tunnet jo."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*conocer*",
+      "*conducir*",
+      "*ofrecer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "conozco",
+       "conduzco",
+       "ofrezco"
+      ],
+      [
+       "tú",
+       "conoces",
+       "conduces",
+       "ofreces"
+      ],
+      [
+       "él / ella",
+       "conoce",
+       "conduce",
+       "ofrece"
+      ],
+      [
+       "nosotros",
+       "conocemos",
+       "conducimos",
+       "ofrecemos"
+      ],
+      [
+       "vosotros",
+       "conocéis",
+       "conducís",
+       "ofrecéis"
+      ],
+      [
+       "ellos / ellas",
+       "conocen",
+       "conducen",
+       "ofrecen"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "traducir → *traduzco*",
+       "käännän"
+      ],
+      [
+       "agradecer → *agradezco*",
+       "kiitän"
+      ],
+      [
+       "obedecer → *obedezco*",
+       "tottelen (oppitunti 16)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Conduces tú o conduzco yo?",
+       "Ajatko sinä vai ajanko minä?"
+      ],
+      [
+       "Traduzco una carta.",
+       "Käännän kirjettä."
+      ],
+      [
+       "Te agradezco la ayuda.",
+       "Kiitän sinua avusta."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*conducir* sanotaan Espanjassa. Meksikossa ”ajaa autoa” on yleensä *manejar*."
+    }
+   ]
+  },
+  {
+   "title": "*sé* vai *conozco*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*saber*",
+       "tietää jokin asia; osata tehdä jotakin"
+      ],
+      [
+       "*conocer*",
+       "tuntea ihminen, paikka tai asia"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé dónde vive Ana.",
+       "Tiedän, missä Ana asuu."
+      ],
+      [
+       "Conozco a Ana.",
+       "Tunnen Anan."
+      ],
+      [
+       "¿Conoces esta ciudad?",
+       "Tunnetko tämän kaupungin?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jos verbin *conocer* jälkeen mainitaan ihminen, hänen edelleen tulee *a*: *Conozco a tu padre.* — Tunnen isäsi."
+    }
+   ]
+  },
+  {
+   "title": "Kirjain *y*: *huyo, oyes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Verbeissä, joiden lopussa on *-uir*, ja verbissä *oír* päätteiden *-o, -es, -e, -en* eteen tulee *y*. Muodoissa *nosotros* ja *vosotros* sitä ei ole. Poikkeus on *yo oigo*. Tämä ei koske verbiä *seguir*: *sigo, sigues* (oppitunti 16)."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*huir*",
+      "*construir*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huyo",
+       "construyo",
+       "oigo"
+      ],
+      [
+       "tú",
+       "huyes",
+       "construyes",
+       "oyes"
+      ],
+      [
+       "él / ella",
+       "huye",
+       "construye",
+       "oye"
+      ],
+      [
+       "nosotros",
+       "huimos",
+       "construimos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "huis",
+       "construís",
+       "oís"
+      ],
+      [
+       "ellos / ellas",
+       "huyen",
+       "construyen",
+       "oyen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El ratón huye del gato.",
+       "Hiiri pakenee kissaa."
+      ],
+      [
+       "Mi vecino construye una casa.",
+       "Naapurini rakentaa taloa. (mies)"
+      ],
+      [
+       "¿Me oyes? — No, no te oigo.",
+       "Kuuletko minua? — En, en kuule sinua."
+      ],
+      [
+       "Los niños oyen un ruido.",
+       "Lapset kuulevat melua."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vielä kaksi: *huele* ja *río*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*oler* muuttuu kuten *poder* (o → ue), mutta sanan alussa *ue* saa eteensä kirjaimen *h*. *reír* muuttuu kuten *decir* (e → i), ja kaikissa muodoissa on painomerkki kirjaimessa *í*. Puheessa sanotaan usein *reírse*: *me río*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*oler*",
+      "*reír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huelo",
+       "río"
+      ],
+      [
+       "tú",
+       "hueles",
+       "ríes"
+      ],
+      [
+       "él / ella",
+       "huele",
+       "ríe"
+      ],
+      [
+       "nosotros",
+       "olemos",
+       "reímos"
+      ],
+      [
+       "vosotros",
+       "oléis",
+       "reís"
+      ],
+      [
+       "ellos / ellas",
+       "huelen",
+       "ríen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué bien huele la sopa!",
+       "Miten hyvältä keitto tuoksuu!"
+      ],
+      [
+       "Los niños se ríen mucho.",
+       "Lapset nauravat paljon."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "Älä siirrä epätavallista muotoa *yo* muihin persooniin: *conduzco*, mutta *conduces*; *traigo*, mutta *traes*."
+    },
+    {
+     "t": "text",
+     "s": "*sé* painomerkin kanssa on ”tiedän”, mutta *se* ilman merkkiä on ”itsensä, itselleen”. *río* on sekä ”nauran” että ”joki”."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "En tiedä, missä Pablo on.",
+       "No sé dónde está Pablo."
+      ],
+      [
+       "Näen kaksi kissaa.",
+       "Veo dos gatos."
+      ],
+      [
+       "Kuulen sinut hyvin.",
+       "Te oigo bien."
+      ],
+      [
+       "Tuon vettä. (tänne, preesens)",
+       "Traigo agua."
+      ],
+      [
+       "En tunne sisartasi.",
+       "No conozco a tu hermana."
+      ],
+      [
+       "Tänään en aja. (autoa; käytä: *conducir*)",
+       "Hoy no conduzco."
+      ],
+      [
+       "Kissat pakenevat koiraa.",
+       "Los gatos huyen del perro."
+      ],
+      [
+       "Rakennamme taloa.",
+       "Construimos una casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 21 jälkeen"
+}

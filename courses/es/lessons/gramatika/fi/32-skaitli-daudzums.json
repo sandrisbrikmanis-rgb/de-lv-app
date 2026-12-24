@@ -1,0 +1,534 @@
+{
+ "id": "pageNumbers",
+ "title": "Luvut ja määrä",
+ "subtitle": "treinta y uno, doscientas, la mitad",
+ "intro": "Luvut 1–10 osaat jo. Tässä ovat suuremmat luvut, laskeminen, murto-osat ja se, miten sanotaan ”litra maitoa” ja ”yli sata”.",
+ "sections": [
+  {
+   "title": "Lyhyesti",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo treinta y dos libros.",
+       "Minulla on kolmekymmentäkaksi kirjaa."
+      ],
+      [
+       "Dos más dos son cuatro.",
+       "Kaksi plus kaksi on neljä."
+      ],
+      [
+       "Compro un litro de leche.",
+       "Ostan litran maitoa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "costar (cuesta, cuestan)",
+       "maksaa (jokin hinta)"
+      ],
+      [
+       "el euro",
+       "euro"
+      ],
+      [
+       "la página",
+       "sivu"
+      ],
+      [
+       "la persona",
+       "ihminen, henkilö"
+      ],
+      [
+       "el pueblo",
+       "kylä"
+      ],
+      [
+       "el litro",
+       "litra"
+      ],
+      [
+       "el kilo",
+       "kilo"
+      ],
+      [
+       "la harina",
+       "jauhot"
+      ],
+      [
+       "la patata",
+       "peruna"
+      ],
+      [
+       "entender (entiendo)",
+       "ymmärtää"
+      ],
+      [
+       "dormir (duermo)",
+       "nukkua"
+      ],
+      [
+       "comprar",
+       "ostaa"
+      ],
+      [
+       "necesitar",
+       "tarvita"
+      ],
+      [
+       "beber",
+       "juoda"
+      ],
+      [
+       "estudiar",
+       "opiskella"
+      ],
+      [
+       "caro, cara",
+       "kallis"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Luvut 11–100",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "once",
+       "11"
+      ],
+      [
+       "doce",
+       "12"
+      ],
+      [
+       "trece",
+       "13"
+      ],
+      [
+       "catorce",
+       "14"
+      ],
+      [
+       "quince",
+       "15"
+      ],
+      [
+       "dieciséis",
+       "16"
+      ],
+      [
+       "diecisiete",
+       "17"
+      ],
+      [
+       "dieciocho",
+       "18"
+      ],
+      [
+       "diecinueve",
+       "19"
+      ],
+      [
+       "veinte",
+       "20"
+      ],
+      [
+       "veintiuno",
+       "21"
+      ],
+      [
+       "veintidós",
+       "22"
+      ],
+      [
+       "treinta",
+       "30"
+      ],
+      [
+       "treinta y uno",
+       "31"
+      ],
+      [
+       "treinta y dos",
+       "32"
+      ],
+      [
+       "cuarenta",
+       "40"
+      ],
+      [
+       "cincuenta",
+       "50"
+      ],
+      [
+       "sesenta",
+       "60"
+      ],
+      [
+       "setenta",
+       "70"
+      ],
+      [
+       "ochenta",
+       "80"
+      ],
+      [
+       "noventa",
+       "90"
+      ],
+      [
+       "cien",
+       "100"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Luvut 29:ään asti kirjoitetaan yhteen: *veinticuatro* (24). Luvuissa 31–99 kymmenten ja ykkösten välissä on *y*: *cuarenta y cinco* (45). Painomerkki on sanoissa *dieciséis, veintidós, veintitrés, veintiséis* ja myös muodossa *veintiún*."
+    },
+    {
+     "t": "text",
+     "s": "Jos luvun lopussa on ”yksi”, maskuliinisen substantiivin edellä sanotaan *veintiún*, *treinta y un*, mutta feminiinisen edellä *veintiuna*, *treinta y una*. Substantiivi on monikossa."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi padre tiene cuarenta y un años.",
+       "Isäni on neljäkymmentäyksi vuotta vanha."
+      ],
+      [
+       "En la escuela hay veintiuna mesas.",
+       "Koulussa on kaksikymmentäyksi pöytää."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cien*, *ciento*, *doscientos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tasan sata on *cien*; niin sanotaan myös sanan *mil* edellä: *cien mil*. Luvuissa 101–199 sanotaan *ciento*, eikä sen jälkeen tule *y*: *ciento uno* (101), *ciento veinte* (120)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doscientos, doscientas",
+       "200"
+      ],
+      [
+       "trescientos, trescientas",
+       "300"
+      ],
+      [
+       "cuatrocientos, cuatrocientas",
+       "400"
+      ],
+      [
+       "quinientos, quinientas",
+       "500",
+       "erikoinen muoto"
+      ],
+      [
+       "seiscientos, seiscientas",
+       "600"
+      ],
+      [
+       "setecientos, setecientas",
+       "700",
+       "*sete-*, ei *siete-*"
+      ],
+      [
+       "ochocientos, ochocientas",
+       "800"
+      ],
+      [
+       "novecientos, novecientas",
+       "900",
+       "*nove-*, ei *nueve-*"
+      ],
+      [
+       "mil",
+       "1000"
+      ],
+      [
+       "dos mil",
+       "2000"
+      ],
+      [
+       "un millón",
+       "1 000 000"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sadat 200–900 mukautuvat substantiiviin: *doscientos libros*, *doscientas casas*. *cien* ja *mil* eivät muutu suvun mukaan. Tuhat on pelkkä *mil*, ilman sanaa *un*. Jos substantiivi on heti sanan *millón* jäljessä, sen eteen tulee *de*: *un millón de euros*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El coche cuesta cien mil euros.",
+       "Auto maksaa satatuhatta euroa."
+      ],
+      [
+       "El libro tiene ciento veinte páginas.",
+       "Kirjassa on satakaksikymmentä sivua."
+      ],
+      [
+       "En el pueblo hay doscientas casas.",
+       "Kylässä on kaksisataa taloa."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vuosi luetaan kuten tavallinen luku: 2026 on *dos mil veintiséis*, 1985 on *mil novecientos ochenta y cinco*."
+    }
+   ]
+  },
+  {
+   "title": "Laskeminen",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*más*",
+       "plus"
+      ],
+      [
+       "*menos*",
+       "miinus"
+      ],
+      [
+       "*por*",
+       "kertaa"
+      ],
+      [
+       "*entre*",
+       "jaettuna (jollakin)"
+      ],
+      [
+       "*son*",
+       "on (tulos)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Diez menos tres son siete.",
+       "Kymmenen miinus kolme on seitsemän."
+      ],
+      [
+       "Tres por cinco son quince.",
+       "Kolme kertaa viisi on viisitoista."
+      ],
+      [
+       "Veinte entre cuatro son cinco.",
+       "Kaksikymmentä jaettuna neljällä on viisi."
+      ],
+      [
+       "¿Cuánto es siete más ocho?",
+       "Paljonko on seitsemän plus kahdeksan?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jos tulos on yksi, sanotaan *es*: *Tres menos dos es uno.*"
+    }
+   ]
+  },
+  {
+   "title": "Puolet, neljäsosa, litra maitoa",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la mitad de*",
+       "puolet (jostakin)"
+      ],
+      [
+       "*un tercio de*",
+       "kolmasosa (jostakin)"
+      ],
+      [
+       "*un cuarto de*",
+       "neljäsosa",
+       "usein mittayksikön kanssa: *un cuarto de kilo*"
+      ],
+      [
+       "*una cuarta parte de*",
+       "neljäsosa",
+       "usein ryhmästä tai suuremmasta määrästä"
+      ],
+      [
+       "*medio, media*",
+       "puoli",
+       "ilman sanaa *un*: *medio litro*, *media hora*"
+      ],
+      [
+       "*… y medio, … y media*",
+       "ja puoli",
+       "*un kilo y medio* — puolitoista kiloa, *dos horas y media* — kaksi ja puoli tuntia"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Litran, kilon tai lasin jälkeen tulee *de*, eikä sen jälkeen yleensä ole artikkelia: *un litro de leche*, *un vaso de agua*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La mitad de los alumnos tienen hermanos.",
+       "Puolella oppilaista on sisaruksia."
+      ],
+      [
+       "Una cuarta parte de los alumnos son niñas.",
+       "Neljäsosa oppilaista on tyttöjä."
+      ],
+      [
+       "Necesito medio kilo de harina.",
+       "Tarvitsen puoli kiloa jauhoja."
+      ],
+      [
+       "El abuelo bebe un vaso de agua.",
+       "Isoisä juo lasin vettä."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ilmausten *la mitad de los alumnos* ja *una cuarta parte de los alumnos* jälkeen verbi on usein monikossa, mutta myös yksikkö on oikein: *La mitad de los alumnos tiene hermanos.*"
+    }
+   ]
+  },
+  {
+   "title": "Yli sata; mitä… sitä…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Luvun edellä ”yli” tai ”enemmän kuin” on *más de* ja ”alle” tai ”vähemmän kuin” on *menos de*. Kun verrataan ihmisiä tai asioita, käytetään sanaa *que* (oppitunti 12): *más alto que yo*. ”Noin” on *unos* tai *unas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuesta más de cien euros.",
+       "Se maksaa yli sata euroa."
+      ],
+      [
+       "Aquí trabajan menos de diez personas.",
+       "Täällä työskentelee alle kymmenen ihmistä."
+      ],
+      [
+       "La profesora tiene unos treinta años.",
+       "Opettaja on noin kolmekymmentä vuotta vanha. (nainen)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "”Mitä…, sitä…” on *cuanto más…, más…* tai *cuanto más…, menos…*. Substantiivin edellä *cuanto* mukautuu: *cuantos más libros*, *cuantas más casas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuanto más estudio, más entiendo.",
+       "Mitä enemmän opiskelen, sitä enemmän ymmärrän."
+      ],
+      [
+       "Cuanto más trabaja Luis, menos duerme.",
+       "Mitä enemmän Luis tekee työtä, sitä vähemmän hän nukkuu."
+      ],
+      [
+       "Cuanto más grande es la casa, más cara es.",
+       "Mitä suurempi talo on, sitä kalliimpi se on."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "Suomessa sana on luvun jälkeen yksikössä: ”kaksikymmentäyksi vuotta”. Espanjassa se on monikossa: *veintiún años*."
+    },
+    {
+     "t": "text",
+     "s": "*cuarto* tarkoittaa sekä ”neljäs” että ”neljäsosa”: *el cuarto día* — neljäs päivä, *un cuarto de kilo* — neljäsosa kiloa."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Äitini on viisikymmentä vuotta vanha.",
+       "Mi madre tiene cincuenta años."
+      ],
+      [
+       "Kirja maksaa viisitoista euroa.",
+       "El libro cuesta quince euros."
+      ],
+      [
+       "Koulussa on viisisataa ikkunaa.",
+       "En la escuela hay quinientas ventanas."
+      ],
+      [
+       "Kymmenen miinus neljä on kuusi.",
+       "Diez menos cuatro son seis."
+      ],
+      [
+       "Ostan kilon perunoita.",
+       "Compro un kilo de patatas."
+      ],
+      [
+       "Syön puolet tästä omenasta. (käytä: *la mitad*)",
+       "Como la mitad de esta manzana."
+      ],
+      [
+       "Minulla on yli kaksikymmentä vihkoa.",
+       "Tengo más de veinte cuadernos."
+      ],
+      [
+       "Mitä enemmän luen, sitä enemmän ymmärrän.",
+       "Cuanto más leo, más entiendo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 20 jälkeen"
+}

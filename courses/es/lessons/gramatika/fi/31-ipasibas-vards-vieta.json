@@ -1,0 +1,347 @@
+{
+ "id": "pageAdjectivePlace",
+ "title": "Adjektiivin muoto ja paikka",
+ "subtitle": "un buen libro, un viejo amigo",
+ "intro": "Espanjassa adjektiivi on yleensä substantiivin jäljessä. Jotkin sanat lyhenevät substantiivin edellä, ja joidenkin merkitys riippuu paikasta.",
+ "sections": [
+  {
+   "title": "Lyhyesti",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo un coche rojo.",
+       "Minulla on punainen auto."
+      ],
+      [
+       "Pablo es un buen amigo.",
+       "Pablo on hyvä ystävä."
+      ],
+      [
+       "Pablo es un viejo amigo.",
+       "Pablo on vanha ystävä. (tunnettu pitkään)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguno, alguna",
+       "joku, jokin"
+      ],
+      [
+       "cualquiera",
+       "mikä tahansa, kuka tahansa"
+      ],
+      [
+       "nuevo, nueva",
+       "uusi"
+      ],
+      [
+       "viejo, vieja",
+       "vanha"
+      ],
+      [
+       "solo, sola",
+       "yksin, yksinäinen"
+      ],
+      [
+       "comprar",
+       "ostaa"
+      ],
+      [
+       "pobre",
+       "köyhä; parka, raukka"
+      ],
+      [
+       "el dinero",
+       "raha"
+      ],
+      [
+       "el pintor",
+       "taidemaalari"
+      ],
+      [
+       "la camisa",
+       "paita"
+      ],
+      [
+       "la idea",
+       "idea, ajatus"
+      ],
+      [
+       "el mes",
+       "kuukausi"
+      ],
+      [
+       "enero",
+       "tammikuu"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Lyhyt muoto: *buen*, *algún*, *gran*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Näistä sanoista putoaa *-o* pois heti maskuliinisen yksiköllisen substantiivin edellä. Muodot *ningún*, *primer* ja *tercer* tunnet jo."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*bueno → un buen día*",
+       "hyvä päivä",
+       "mutta *una buena idea*"
+      ],
+      [
+       "*malo → un mal día*",
+       "huono päivä",
+       "mutta *una mala idea*"
+      ],
+      [
+       "*alguno → algún libro*",
+       "jokin kirja",
+       "mutta *alguna casa*"
+      ],
+      [
+       "*ninguno → ningún libro*",
+       "ei yksikään kirja",
+       "mutta *ninguna casa*"
+      ],
+      [
+       "*primero → el primer día*",
+       "ensimmäinen päivä",
+       "mutta *la primera casa*"
+      ],
+      [
+       "*tercero → el tercer día*",
+       "kolmas päivä",
+       "mutta *la tercera casa*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kaksi sanaa lyhenee sekä maskuliinisen että feminiinisen yksiköllisen substantiivin edellä:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*grande → un gran pintor, una gran idea*",
+       "suuri taidemaalari, loistava idea"
+      ],
+      [
+       "*cualquiera → cualquier día, cualquier casa*",
+       "mikä tahansa päivä, mikä tahansa talo"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy es un mal día.",
+       "Tänään on huono päivä."
+      ],
+      [
+       "¿Hay algún libro en la mesa?",
+       "Onko pöydällä jokin kirja?"
+      ],
+      [
+       "Enero es el primer mes del año.",
+       "Tammikuu on vuoden ensimmäinen kuukausi."
+      ],
+      [
+       "Puedes venir cualquier día.",
+       "Voit tulla minä päivänä tahansa."
+      ],
+      [
+       "¿Qué lápiz quieres? — Cualquiera.",
+       "Minkä lyijykynän haluat? — Minkä tahansa."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Viimeisessä vastauksessa ei ole substantiivia, joten käytetään täyttä muotoa *cualquiera*. Myös monikossa muoto on täysi: *buenos amigos*, *grandes ideas*."
+    }
+   ]
+  },
+  {
+   "title": "Tavallinen paikka: substantiivin jäljessä",
+   "b": [
+    {
+     "t": "text",
+     "s": "Substantiivin jälkeen pannaan yleensä adjektiivit, jotka kertovat värin, muodon tai koon. *bueno* ja *malo* ovat usein myös edellä."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis compra una camisa blanca.",
+       "Luis ostaa valkoisen paidan."
+      ],
+      [
+       "María tiene una mochila pequeña.",
+       "Maríalla on pieni reppu."
+      ],
+      [
+       "Es una buena idea.",
+       "Se on hyvä idea."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Paikka voi muuttaa merkityksen",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*un viejo amigo*",
+       "vanha ystävä",
+       "ystävyys on kestänyt pitkään"
+      ],
+      [
+       "*un amigo viejo*",
+       "iäkäs ystävä",
+       "hän on iältään vanha"
+      ],
+      [
+       "*un pobre hombre*",
+       "miesparka",
+       "häntä käy sääliksi"
+      ],
+      [
+       "*un hombre pobre*",
+       "köyhä mies",
+       "hänellä ei ole rahaa"
+      ],
+      [
+       "*un gran hombre*",
+       "suurmies",
+       "tekojensa ansiosta"
+      ],
+      [
+       "*un hombre grande*",
+       "isokokoinen mies",
+       "kooltaan"
+      ],
+      [
+       "*mi nuevo coche*",
+       "uusi autoni",
+       "eri kuin ennen, voi olla käytetty"
+      ],
+      [
+       "*un coche nuevo*",
+       "uusi auto",
+       "yleensä: aivan uusi, käyttämätön"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana es una vieja amiga de mi madre.",
+       "Ana on äitini vanha ystävä. (tunnettu pitkään)"
+      ],
+      [
+       "El abuelo tiene un amigo muy viejo.",
+       "Isoisällä on hyvin vanha ystävä. (ystävä on iäkäs)"
+      ],
+      [
+       "El pobre hombre está enfermo.",
+       "Miesparka on sairas."
+      ],
+      [
+       "Es un hombre pobre, no tiene dinero.",
+       "Hän on köyhä mies, hänellä ei ole rahaa."
+      ],
+      [
+       "Goya es un gran pintor.",
+       "Goya on suuri taidemaalari."
+      ],
+      [
+       "Mario es un hombre grande.",
+       "Mario on isokokoinen mies."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tämä ei ole ehdoton sääntö: joskus merkityksen näyttää vasta muu osa lauseesta. Esimerkiksi *una gran ciudad* voi olla sekä hieno että iso kaupunki."
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "Suomessa sanotaan ”punainen kukka”, mutta espanjassa *una flor roja*, ei *una roja flor*."
+    },
+    {
+     "t": "text",
+     "s": "Lyhyttä muotoa käytetään vain substantiivin edellä: *un buen libro*, mutta *El libro es bueno.* — Kirja on hyvä."
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Minulla on musta koira.",
+       "Tengo un perro negro."
+      ],
+      [
+       "Tänään on hyvä päivä. (adjektiivi substantiivin edellä)",
+       "Hoy es un buen día."
+      ],
+      [
+       "Onko sinulla jotakin lyijykynää? (käytä sanan *alguno* lyhyttä muotoa)",
+       "¿Tienes algún lápiz?"
+      ],
+      [
+       "Voit ottaa minkä tahansa kirjan. (käytä: *coger*)",
+       "Puedes coger cualquier libro."
+      ],
+      [
+       "Tänään on kolmas päivä.",
+       "Hoy es el tercer día."
+      ],
+      [
+       "Luis ja Pablo ovat vanhoja ystäviä. (ystävyys on kestänyt pitkään)",
+       "Luis y Pablo son viejos amigos."
+      ],
+      [
+       "Madrid on suuri kaupunki. (adjektiivi substantiivin jäljessä)",
+       "Madrid es una ciudad grande."
+      ],
+      [
+       "Naisparka on yksin. (häntä käy sääliksi)",
+       "La pobre mujer está sola."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 20 jälkeen"
+}

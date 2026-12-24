@@ -1,0 +1,586 @@
+{
+ "id": "pageSpelling",
+ "title": "Kirjaimen vaihtelu ja painomerkki",
+ "subtitle": "busqué, cojo, lápices, envío",
+ "intro": "Joissakin muodoissa kirjain vaihtuu, jotta äänne pysyisi samana. Pieni painomerkki taas voi muuttaa sanan merkityksen.",
+ "sections": [
+  {
+   "title": "Äänne pysyy, kirjain vaihtuu",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer busqué la llave.",
+       "Eilen etsin avainta. (*buscar*)"
+      ],
+      [
+       "Cojo una manzana de la cesta.",
+       "Otan omenan korista. (*coger*)"
+      ],
+      [
+       "Los lápices son rojos.",
+       "Lyijykynät ovat punaisia. (*el lápiz*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kirjaimet *c* ja *g* ääntyvät kirjainten *e* ja *i* edellä eri tavalla kuin kirjainten *a*, *o* ja *u* edellä. Siksi päätteen vaihtuessa täytyy joskus vaihtaa myös sen edellä oleva kirjain. Kirjainta *z* ei yleensä kirjoiteta kirjainten *e* ja *i* eteen, vaan sen tilalla on *c*."
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "buscar",
+       "etsiä"
+      ],
+      [
+       "llegar",
+       "saapua, tulla perille"
+      ],
+      [
+       "empezar",
+       "alkaa, aloittaa"
+      ],
+      [
+       "pagar",
+       "maksaa (lasku, ostos)"
+      ],
+      [
+       "sacar",
+       "ottaa pois, ottaa esiin"
+      ],
+      [
+       "recoger",
+       "korjata pois, kerätä"
+      ],
+      [
+       "proteger",
+       "suojella"
+      ],
+      [
+       "seguir",
+       "seurata"
+      ],
+      [
+       "enviar",
+       "lähettää"
+      ],
+      [
+       "continuar",
+       "jatkaa, jatkua"
+      ],
+      [
+       "esquiar",
+       "hiihtää, lasketella"
+      ],
+      [
+       "el pez",
+       "kala"
+      ],
+      [
+       "la vez",
+       "kerta"
+      ],
+      [
+       "el examen",
+       "koe, tentti"
+      ],
+      [
+       "el joven",
+       "nuori, nuorukainen"
+      ],
+      [
+       "el regalo",
+       "lahja"
+      ],
+      [
+       "el camino",
+       "tie, polku"
+      ],
+      [
+       "el té",
+       "tee"
+      ],
+      [
+       "la tienda",
+       "kauppa"
+      ],
+      [
+       "tarde",
+       "myöhään"
+      ],
+      [
+       "ayer",
+       "eilen"
+      ],
+      [
+       "siempre",
+       "aina"
+      ],
+      [
+       "nuevo, nueva",
+       "uusi"
+      ],
+      [
+       "llorar",
+       "itkeä"
+      ],
+      [
+       "el sábado",
+       "lauantai, lauantaina"
+      ],
+      [
+       "las fotos",
+       "valokuvat"
+      ],
+      [
+       "tocar",
+       "koskea, koskettaa"
+      ],
+      [
+       "cambiar",
+       "vaihtaa, muuttaa"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kirjaimen *e* edellä: *busqué*, *llegué*, *empecé*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Menneen ajan muodossa *canté* verbeillä, joiden lopussa on *-ar*, on persoonassa *yo* pääte *-é*. Jos sen edellä on *c*, *g* tai *z*, kirjain vaihtuu:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "c → qu",
+       "*buscar → busqué*, *sacar → saqué*, *tocar → toqué*"
+      ],
+      [
+       "g → gu",
+       "*llegar → llegué*, *jugar → jugué*, *pagar → pagué*"
+      ],
+      [
+       "z → c",
+       "*empezar → empecé*, *cruzar → crucé*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Muissa persoonissa pääte ei ala kirjaimella *e*, joten kirjain pysyy:"
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*buscar*",
+      "*llegar*",
+      "*empezar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "busqué",
+       "llegué",
+       "empecé"
+      ],
+      [
+       "tú",
+       "buscaste",
+       "llegaste",
+       "empezaste"
+      ],
+      [
+       "él / ella",
+       "buscó",
+       "llegó",
+       "empezó"
+      ],
+      [
+       "nosotros",
+       "buscamos",
+       "llegamos",
+       "empezamos"
+      ],
+      [
+       "vosotros",
+       "buscasteis",
+       "llegasteis",
+       "empezasteis"
+      ],
+      [
+       "ellos / ellas",
+       "buscaron",
+       "llegaron",
+       "empezaron"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer llegué tarde a la escuela.",
+       "Eilen tulin kouluun myöhässä."
+      ],
+      [
+       "El lunes empecé un libro nuevo.",
+       "Maanantaina aloitin uuden kirjan."
+      ],
+      [
+       "El sábado jugué con mi hermano.",
+       "Lauantaina leikin veljeni kanssa."
+      ],
+      [
+       "Pagué el pan y salí de la tienda.",
+       "Maksoin leivän ja lähdin kaupasta."
+      ],
+      [
+       "Saqué las llaves de la mochila.",
+       "Otin avaimet repusta."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sama vaihtelu on muissakin muodoissa, joissa pääte alkaa kirjaimella *e*, esimerkiksi käskyissä: *¡Busque usted!* — Etsikää! *¡No toques!* — Älä koske!"
+    }
+   ]
+  },
+  {
+   "title": "Kirjainten *o* ja *a* edellä: *cojo*, *sigo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tässä on toisin päin: perusmuodon pääte alkaa kirjaimella *e* tai *i* (*-er*, *-ir*), mutta muodossa *yo* pääte on *-o*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "g → j",
+       "*coger → cojo*, *recoger → recojo*, *proteger → protejo*"
+      ],
+      [
+       "gu → g",
+       "*seguir → sigo*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Muissa preesensin muodoissa kirjain on sama kuin perusmuodossa: *coges, coge*; *sigues, sigue*. Kirjaimen *a* edellä vaihtelu on samanlainen: *¡No cojas el cuchillo!* — Älä ota veistä!"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Recojo los platos de la mesa.",
+       "Korjaan lautaset pöydältä."
+      ],
+      [
+       "Sigo al perro.",
+       "Seuraan koiraa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Monikossa: *lápices*, *jóvenes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sanoilla, joiden lopussa on *-z*, on monikossa *-ces*. Tämä koskee myös adjektiiveja."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lápiz → los lápices*",
+       "lyijykynä → lyijykynät"
+      ],
+      [
+       "*la vez → las veces*",
+       "kerta → kerrat"
+      ],
+      [
+       "*el pez → los peces*",
+       "kala → kalat"
+      ],
+      [
+       "*feliz → felices*",
+       "onnellinen → onnelliset"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Monikossa paino pysyy yleensä samalla vokaalilla. Siksi painomerkki voi kadota tai ilmestyä:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la canción → las canciones*",
+       "laulu → laulut",
+       "merkki katoaa"
+      ],
+      [
+       "*el joven → los jóvenes*",
+       "nuori → nuoret",
+       "merkki ilmestyy"
+      ],
+      [
+       "*el examen → los exámenes*",
+       "koe → kokeet",
+       "merkki ilmestyy"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En el lago hay muchos peces.",
+       "Järvessä on paljon kaloja."
+      ],
+      [
+       "Voy al médico dos veces al año.",
+       "Käyn lääkärissä kaksi kertaa vuodessa."
+      ],
+      [
+       "Los jóvenes tienen dos exámenes.",
+       "Nuorilla on kaksi koetta."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*envío*, *continúo* — merkki kirjaimissa *í* ja *ú*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Joissakin verbeissä, joiden lopussa on *-iar* tai *-uar*, paino on preesensissä kirjaimella *i* tai *u*, ja siihen kirjoitetaan painomerkki. Muodoissa *nosotros* ja *vosotros* paino on päätteellä, joten kirjaimissa *i* ja *u* ei ole merkkiä."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*enviar*",
+      "*continuar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "envío",
+       "continúo"
+      ],
+      [
+       "tú",
+       "envías",
+       "continúas"
+      ],
+      [
+       "él / ella",
+       "envía",
+       "continúa"
+      ],
+      [
+       "nosotros",
+       "enviamos",
+       "continuamos"
+      ],
+      [
+       "vosotros",
+       "enviáis",
+       "continuáis"
+      ],
+      [
+       "ellos / ellas",
+       "envían",
+       "continúan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy te envío las fotos.",
+       "Tänään lähetän sinulle valokuvat."
+      ],
+      [
+       "El camino continúa en el bosque.",
+       "Tie jatkuu metsässä."
+      ],
+      [
+       "Mi padre esquía muy bien.",
+       "Isäni hiihtää oikein hyvin."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kaikissa tällaisissa verbeissä näin ei ole. Verbeissä *estudiar*, *limpiar* ja *cambiar* kirjaimessa *i* ei ole merkkiä: *estudio*, *limpio*, *cambio*."
+    }
+   ]
+  },
+  {
+   "title": "Merkki muuttaa merkityksen",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nämä sanat kuulostavat samalta tai melkein samalta, mutta tarkoittavat eri asioita."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por qué — porque*",
+       "miksi — koska"
+      ],
+      [
+       "*qué — que*",
+       "mikä, mitä — että, joka"
+      ],
+      [
+       "*cuándo — cuando*",
+       "milloin? — kun"
+      ],
+      [
+       "*sí — si*",
+       "kyllä — jos"
+      ],
+      [
+       "*él — el*",
+       "hän (mies) — artikkeli"
+      ],
+      [
+       "*tú — tu*",
+       "sinä — sinun"
+      ],
+      [
+       "*mí — mi*",
+       "minulle, minua (preposition jälkeen) — minun"
+      ],
+      [
+       "*té — te*",
+       "tee — sinulle, sinut"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué no comes? — Porque no tengo hambre.",
+       "Miksi et syö? — Koska minulla ei ole nälkä."
+      ],
+      [
+       "Sí, voy si tú vas.",
+       "Kyllä, menen, jos sinä menet."
+      ],
+      [
+       "El libro es de él.",
+       "Kirja on hänen. (miehen)"
+      ],
+      [
+       "Este té es para mí.",
+       "Tämä tee on minulle."
+      ],
+      [
+       "No sé cuándo viene Ana.",
+       "En tiedä, milloin Ana tulee."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Viimeisessä lauseessa ei ole kysymysmerkkiä, mutta kysymys on silti mukana (”milloin?”), siksi kirjoitetaan *cuándo*. Samoin: *No sé qué hacer.* — En tiedä, mitä tehdä. Näin on myös sanoissa *dónde*, *cómo* ja *quién*."
+    },
+    {
+     "t": "text",
+     "s": "Sanassa *solo* (vain; yksin) ei nykyään tarvita merkkiä. Joissakin teksteissä näet vielä muodon *sólo* — ”vain”."
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "Merkki näyttää myös persoonan ja ajan:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*envío — envió*",
+       "lähetän — hän lähetti"
+      ],
+      [
+       "*busque — busqué*",
+       "etsikää! (kohteliaasti, yhdelle) — etsin (menneessä ajassa)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Eilen etsin vihkoa.",
+       "Ayer busqué el cuaderno."
+      ],
+      [
+       "Eilen aloin tehdä työtä.",
+       "Ayer empecé a trabajar."
+      ],
+      [
+       "Otan aina lakin. (käytä: *coger*)",
+       "Siempre cojo el gorro."
+      ],
+      [
+       "Kalat ovat vedessä.",
+       "Los peces están en el agua."
+      ],
+      [
+       "Lähetän isoäidille lahjan. (käytä: *enviar*)",
+       "Le envío un regalo a la abuela."
+      ],
+      [
+       "Oppilaat ovat onnellisia. (käytä: *ser*)",
+       "Los alumnos son felices."
+      ],
+      [
+       "Miksi itket?",
+       "¿Por qué lloras?"
+      ],
+      [
+       "En tiedä, missä avain on.",
+       "No sé dónde está la llave."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan sivun ”Mennyt aika” jälkeen"
+}

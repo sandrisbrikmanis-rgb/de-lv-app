@@ -1,0 +1,409 @@
+{
+ "id": "pageArticlePlural",
+ "title": "Artikkeli ja monikko",
+ "subtitle": "el lunes, en casa, las gafas",
+ "intro": "Artikkelien perusasiat tunnet jo. Tässä on tapauksia, joissa artikkeli muuttaa merkityksen tai sitä ei tarvita, sekä sanoja, joilla on epätavallinen monikko.",
+ "sections": [
+  {
+   "title": "Lyhyesti",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lunes tengo un examen.",
+       "Maanantaina minulla on koe."
+      ],
+      [
+       "Los lunes trabajo en casa.",
+       "Maanantaisin teen työtä kotona."
+      ],
+      [
+       "Tenemos dos paraguas.",
+       "Meillä on kaksi sateenvarjoa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanasto",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el lunes",
+       "maanantai, maanantaina"
+      ],
+      [
+       "el martes",
+       "tiistai, tiistaina"
+      ],
+      [
+       "el viernes",
+       "perjantai, perjantaina"
+      ],
+      [
+       "el sábado",
+       "lauantai, lauantaina"
+      ],
+      [
+       "el domingo",
+       "sunnuntai, sunnuntaina"
+      ],
+      [
+       "el fin de semana",
+       "viikonloppu"
+      ],
+      [
+       "el paraguas",
+       "sateenvarjo"
+      ],
+      [
+       "el cumpleaños",
+       "syntymäpäivä"
+      ],
+      [
+       "las gafas",
+       "silmälasit"
+      ],
+      [
+       "los pantalones",
+       "housut"
+      ],
+      [
+       "las tijeras",
+       "sakset"
+      ],
+      [
+       "los deberes",
+       "läksyt"
+      ],
+      [
+       "las vacaciones",
+       "loma"
+      ],
+      [
+       "la gente",
+       "ihmiset, väki"
+      ],
+      [
+       "el autobús",
+       "bussi"
+      ],
+      [
+       "necesitar",
+       "tarvita"
+      ],
+      [
+       "esperar",
+       "odottaa"
+      ],
+      [
+       "los abuelos",
+       "isovanhemmat"
+      ],
+      [
+       "mi, mis",
+       "minun"
+      ],
+      [
+       "nuevo, nueva",
+       "uusi"
+      ],
+      [
+       "caro, cara",
+       "kallis"
+      ],
+      [
+       "el miércoles",
+       "keskiviikko, keskiviikkona"
+      ],
+      [
+       "el jueves",
+       "torstai, torstaina"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*el lunes* ja *los lunes*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lunes*",
+       "maanantaina",
+       "yksi tietty maanantai"
+      ],
+      [
+       "*los lunes*",
+       "maanantaisin",
+       "joka maanantai"
+      ],
+      [
+       "*el sábado — los sábados*",
+       "lauantaina — lauantaisin"
+      ],
+      [
+       "*el fin de semana — los fines de semana*",
+       "viikonloppuna — viikonloppuisin"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El domingo vamos al lago.",
+       "Sunnuntaina menemme järvelle."
+      ],
+      [
+       "Los domingos comemos con los abuelos.",
+       "Sunnuntaisin syömme isovanhempien kanssa."
+      ],
+      [
+       "Hoy es martes.",
+       "Tänään on tiistai."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Prepositiota *en* ei tässä käytetä. Kun sanotaan, mikä päivä tänään on, artikkelia ei ole: *Hoy es martes.*"
+    }
+   ]
+  },
+  {
+   "title": "Kun artikkelia ei ole",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kun *casa* tarkoittaa kotia, prepositioiden *en*, *a* ja *de* jälkeen ei yleensä ole artikkelia: *en casa* — kotona, *a casa* — kotiin, *de casa* — kotoa."
+    },
+    {
+     "t": "text",
+     "s": "Ammatti sanotaan verbin *ser* jälkeen yleensä ilman artikkelia. Jos sanotaan myös, millainen tämä ihminen on, käytetään artikkelia *un* tai *una*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños están en casa.",
+       "Lapset ovat kotona."
+      ],
+      [
+       "Soy profesor.",
+       "Olen opettaja. (nainen sanoo *profesora*)"
+      ],
+      [
+       "Mi hermana es médica.",
+       "Sisareni on lääkäri."
+      ],
+      [
+       "Luis es un profesor muy bueno.",
+       "Luis on oikein hyvä opettaja."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kun artikkeli tarvitaan: puhutaan yleisesti",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kun jostakin puhutaan yleisesti — kaikesta kahvista, kaikista koirista —, käytetään artikkelia *el, la, los, las*. Näin on myös ilmauksen *me gusta* jälkeen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me gusta el café.",
+       "Pidän kahvista."
+      ],
+      [
+       "El café es caro.",
+       "Kahvi on kallista."
+      ],
+      [
+       "A los gatos les gusta la leche.",
+       "Kissat pitävät maidosta."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jos tarkoitetaan epämääräistä määrää, artikkelia ei yleensä ole: *Bebo café.* — Juon kahvia."
+    }
+   ]
+  },
+  {
+   "title": "Monikossa ei muutosta",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jos sanan lopussa on *-s* eikä viimeinen tavu ole painollinen, yksikkö ja monikko ovat yleensä samanlaiset. Luvun näyttää artikkeli."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el paraguas — los paraguas*",
+       "sateenvarjo — sateenvarjot"
+      ],
+      [
+       "*el cumpleaños — los cumpleaños*",
+       "syntymäpäivä — syntymäpäivät"
+      ],
+      [
+       "*el viernes — los viernes*",
+       "perjantai — perjantait"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Samoin on sanoissa *lunes, martes, miércoles* ja *jueves*. Mutta: *el sábado — los sábados*, *el domingo — los domingos*."
+    },
+    {
+     "t": "text",
+     "s": "Jos viimeinen tavu on painollinen, lisätään *-es*: *el autobús — los autobuses*, *el mes — los meses* (kuukausi — kuukaudet)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El paraguas es negro.",
+       "Sateenvarjo on musta."
+      ],
+      [
+       "Los paraguas están en el armario.",
+       "Sateenvarjot ovat kaapissa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Yleensä monikossa",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*las gafas*",
+       "silmälasit"
+      ],
+      [
+       "*los pantalones*",
+       "housut",
+       "kuulet myös *el pantalón*"
+      ],
+      [
+       "*las tijeras*",
+       "sakset"
+      ],
+      [
+       "*los deberes*",
+       "läksyt"
+      ],
+      [
+       "*las vacaciones*",
+       "loma"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito unas tijeras.",
+       "Tarvitsen sakset."
+      ],
+      [
+       "Estos pantalones son nuevos.",
+       "Nämä housut ovat uudet."
+      ],
+      [
+       "Hoy no tengo deberes.",
+       "Tänään minulla ei ole läksyjä."
+      ],
+      [
+       "Las vacaciones son en verano.",
+       "Loma on kesällä."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Yhdet silmälasit on *unas gafas*, mutta kahdet silmälasit on yleensä *dos pares de gafas* (kaksi paria)."
+    }
+   ]
+  },
+  {
+   "title": "Ole tarkkana",
+   "b": [
+    {
+     "t": "text",
+     "s": "*la gente* tarkoittaa ”ihmiset”, mutta espanjassa se on yksikkö. Myös verbi on yksikössä."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La gente canta en la calle.",
+       "Ihmiset laulavat kadulla."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Käännä",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Tiistaina menen lääkäriin.",
+       "El martes voy al médico."
+      ],
+      [
+       "Lauantaisin menemme metsään.",
+       "Los sábados vamos al bosque."
+      ],
+      [
+       "Tänään on perjantai.",
+       "Hoy es viernes."
+      ],
+      [
+       "Isoisäni on puutarhuri.",
+       "Mi abuelo es jardinero."
+      ],
+      [
+       "Pidän maidosta.",
+       "Me gusta la leche."
+      ],
+      [
+       "Missä silmälasini ovat?",
+       "¿Dónde están mis gafas?"
+      ],
+      [
+       "Nämä sateenvarjot ovat uusia.",
+       "Estos paraguas son nuevos."
+      ],
+      [
+       "Ihmiset odottavat bussia. (käytä: *la gente*)",
+       "La gente espera el autobús."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Suositellaan oppitunnin 20 jälkeen"
+}
