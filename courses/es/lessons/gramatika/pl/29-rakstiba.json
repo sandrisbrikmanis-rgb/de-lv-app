@@ -1,0 +1,586 @@
+{
+ "id": "pageSpelling",
+ "title": "Zmiana litery i znak akcentu",
+ "subtitle": "busqué, cojo, lápices, envío",
+ "intro": "W niektórych formach zmienia się litera, żeby głoska pozostała ta sama. Z kolei mały znak akcentu może zmienić znaczenie wyrazu.",
+ "sections": [
+  {
+   "title": "Głoska zostaje, litera się zmienia",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer busqué la llave.",
+       "Wczoraj szukałem klucza. (*buscar*)"
+      ],
+      [
+       "Cojo una manzana de la cesta.",
+       "Biorę jabłko z koszyka. (*coger*)"
+      ],
+      [
+       "Los lápices son rojos.",
+       "Ołówki są czerwone. (*el lápiz*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Litery *c* i *g* przed *e* oraz *i* brzmią inaczej niż przed *a*, *o* i *u*. Dlatego gdy zmienia się końcówka, czasem trzeba też zmienić literę przed nią. Litery *z* przed *e* oraz *i* zwykle się nie pisze, zamiast niej pisze się *c*."
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "buscar",
+       "szukać"
+      ],
+      [
+       "llegar",
+       "przychodzić, przyjeżdżać, docierać"
+      ],
+      [
+       "empezar",
+       "zaczynać"
+      ],
+      [
+       "pagar",
+       "płacić, zapłacić"
+      ],
+      [
+       "sacar",
+       "wyjmować, wyjąć"
+      ],
+      [
+       "recoger",
+       "zbierać, sprzątać"
+      ],
+      [
+       "proteger",
+       "chronić"
+      ],
+      [
+       "seguir",
+       "iść za kimś, podążać"
+      ],
+      [
+       "enviar",
+       "wysyłać, wysłać"
+      ],
+      [
+       "continuar",
+       "kontynuować; ciągnąć się dalej"
+      ],
+      [
+       "esquiar",
+       "jeździć na nartach"
+      ],
+      [
+       "el pez",
+       "ryba"
+      ],
+      [
+       "la vez",
+       "raz"
+      ],
+      [
+       "el examen",
+       "egzamin"
+      ],
+      [
+       "el joven",
+       "młody człowiek"
+      ],
+      [
+       "el regalo",
+       "prezent"
+      ],
+      [
+       "el camino",
+       "droga"
+      ],
+      [
+       "el té",
+       "herbata"
+      ],
+      [
+       "la tienda",
+       "sklep"
+      ],
+      [
+       "tarde",
+       "późno"
+      ],
+      [
+       "ayer",
+       "wczoraj"
+      ],
+      [
+       "siempre",
+       "zawsze"
+      ],
+      [
+       "nuevo, nueva",
+       "nowy, nowa"
+      ],
+      [
+       "llorar",
+       "płakać"
+      ],
+      [
+       "el sábado",
+       "sobota, w sobotę"
+      ],
+      [
+       "las fotos",
+       "zdjęcia"
+      ],
+      [
+       "tocar",
+       "dotykać"
+      ],
+      [
+       "cambiar",
+       "zmieniać"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Przed *e*: *busqué*, *llegué*, *empecé*",
+   "b": [
+    {
+     "t": "text",
+     "s": "W formie przeszłej *canté* czasowniki na *-ar* mają dla *yo* końcówkę *-é*. Jeśli przed nią jest *c*, *g* lub *z*, litera się zmienia:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "c → qu",
+       "*buscar → busqué*, *sacar → saqué*, *tocar → toqué*"
+      ],
+      [
+       "g → gu",
+       "*llegar → llegué*, *jugar → jugué*, *pagar → pagué*"
+      ],
+      [
+       "z → c",
+       "*empezar → empecé*, *cruzar → crucé*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "W pozostałych osobach końcówka nie zaczyna się od *e*, dlatego litera zostaje:"
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*buscar*",
+      "*llegar*",
+      "*empezar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "busqué",
+       "llegué",
+       "empecé"
+      ],
+      [
+       "tú",
+       "buscaste",
+       "llegaste",
+       "empezaste"
+      ],
+      [
+       "él / ella",
+       "buscó",
+       "llegó",
+       "empezó"
+      ],
+      [
+       "nosotros",
+       "buscamos",
+       "llegamos",
+       "empezamos"
+      ],
+      [
+       "vosotros",
+       "buscasteis",
+       "llegasteis",
+       "empezasteis"
+      ],
+      [
+       "ellos / ellas",
+       "buscaron",
+       "llegaron",
+       "empezaron"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer llegué tarde a la escuela.",
+       "Wczoraj przyszedłem do szkoły za późno."
+      ],
+      [
+       "El lunes empecé un libro nuevo.",
+       "W poniedziałek zacząłem nową książkę."
+      ],
+      [
+       "El sábado jugué con mi hermano.",
+       "W sobotę bawiłem się z bratem."
+      ],
+      [
+       "Pagué el pan y salí de la tienda.",
+       "Zapłaciłem za chleb i wyszedłem ze sklepu."
+      ],
+      [
+       "Saqué las llaves de la mochila.",
+       "Wyjąłem klucze z plecaka."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Taka sama zmiana zachodzi też w innych formach, w których końcówka zaczyna się od *e*, na przykład w trybie rozkazującym: *¡Busque usted!* — Proszę szukać! *¡No toques!* — Nie dotykaj!"
+    }
+   ]
+  },
+  {
+   "title": "Przed *o* i *a*: *cojo*, *sigo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tu jest odwrotnie: końcówka bezokolicznika zaczyna się od *e* lub *i* (*-er*, *-ir*), a w formie *yo* końcówką jest *-o*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "g → j",
+       "*coger → cojo*, *recoger → recojo*, *proteger → protejo*"
+      ],
+      [
+       "gu → g",
+       "*seguir → sigo*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "W pozostałych formach czasu teraźniejszego litera zostaje taka jak w bezokoliczniku: *coges, coge*; *sigues, sigue*. Przed *a* zmiana jest taka sama: *¡No cojas el cuchillo!* — Nie bierz noża!"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Recojo los platos de la mesa.",
+       "Zbieram talerze ze stołu."
+      ],
+      [
+       "Sigo al perro.",
+       "Idę za psem."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "W liczbie mnogiej: *lápices*, *jóvenes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Wyrazy na *-z* mają w liczbie mnogiej *-ces*. Dotyczy to także przymiotników."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lápiz → los lápices*",
+       "ołówek → ołówki"
+      ],
+      [
+       "*la vez → las veces*",
+       "raz → razy"
+      ],
+      [
+       "*el pez → los peces*",
+       "ryba → ryby"
+      ],
+      [
+       "*feliz → felices*",
+       "szczęśliwy → szczęśliwi"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Akcent w liczbie mnogiej pada zwykle na tę samą samogłoskę. Dlatego znak akcentu może zniknąć albo się pojawić:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la canción → las canciones*",
+       "piosenka → piosenki",
+       "znak znika"
+      ],
+      [
+       "*el joven → los jóvenes*",
+       "młody człowiek → młodzi ludzie",
+       "znak się pojawia"
+      ],
+      [
+       "*el examen → los exámenes*",
+       "egzamin → egzaminy",
+       "znak się pojawia"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En el lago hay muchos peces.",
+       "W jeziorze jest dużo ryb."
+      ],
+      [
+       "Voy al médico dos veces al año.",
+       "Chodzę do lekarza dwa razy w roku."
+      ],
+      [
+       "Los jóvenes tienen dos exámenes.",
+       "Młodzi ludzie mają dwa egzaminy."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*envío*, *continúo* — znak nad *í* i *ú*",
+   "b": [
+    {
+     "t": "text",
+     "s": "W niektórych czasownikach na *-iar* i *-uar* w czasie teraźniejszym akcent pada na *i* lub *u* i tam pisze się znak. W formach *nosotros* i *vosotros* akcent pada na końcówkę, dlatego nad *i* oraz *u* znaku nie ma."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*enviar*",
+      "*continuar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "envío",
+       "continúo"
+      ],
+      [
+       "tú",
+       "envías",
+       "continúas"
+      ],
+      [
+       "él / ella",
+       "envía",
+       "continúa"
+      ],
+      [
+       "nosotros",
+       "enviamos",
+       "continuamos"
+      ],
+      [
+       "vosotros",
+       "enviáis",
+       "continuáis"
+      ],
+      [
+       "ellos / ellas",
+       "envían",
+       "continúan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy te envío las fotos.",
+       "Dziś wysyłam ci zdjęcia."
+      ],
+      [
+       "El camino continúa en el bosque.",
+       "Droga ciągnie się dalej w lesie."
+      ],
+      [
+       "Mi padre esquía muy bien.",
+       "Mój ojciec bardzo dobrze jeździ na nartach."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nie wszystkie takie czasowniki tak się zachowują. W *estudiar*, *limpiar* i *cambiar* nad *i* znaku nie ma: *estudio*, *limpio*, *cambio*."
+    }
+   ]
+  },
+  {
+   "title": "Znak akcentu zmienia znaczenie",
+   "b": [
+    {
+     "t": "text",
+     "s": "Te wyrazy brzmią tak samo albo prawie tak samo, ale znaczą co innego."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por qué — porque*",
+       "dlaczego — bo, ponieważ"
+      ],
+      [
+       "*qué — que*",
+       "co, jaki — że, który"
+      ],
+      [
+       "*cuándo — cuando*",
+       "kiedy? — kiedy (wtedy, gdy)"
+      ],
+      [
+       "*sí — si*",
+       "tak — jeśli, czy"
+      ],
+      [
+       "*él — el*",
+       "on — rodzajnik"
+      ],
+      [
+       "*tú — tu*",
+       "ty — twój, twoja"
+      ],
+      [
+       "*mí — mi*",
+       "mnie (po przyimku) — mój, moja"
+      ],
+      [
+       "*té — te*",
+       "herbata — ci, cię"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué no comes? — Porque no tengo hambre.",
+       "Dlaczego nie jesz? — Bo nie jestem głodny."
+      ],
+      [
+       "Sí, voy si tú vas.",
+       "Tak, idę, jeśli ty idziesz."
+      ],
+      [
+       "El libro es de él.",
+       "Książka należy do niego."
+      ],
+      [
+       "Este té es para mí.",
+       "Ta herbata jest dla mnie."
+      ],
+      [
+       "No sé cuándo viene Ana.",
+       "Nie wiem, kiedy przyjdzie Ana."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "W ostatnim zdaniu nie ma znaku zapytania, ale pytanie zostaje („kiedy?”), dlatego pisze się *cuándo*. Podobnie: *No sé qué hacer.* — Nie wiem, co robić. Tak samo jest z *dónde*, *cómo* i *quién*."
+    },
+    {
+     "t": "text",
+     "s": "W wyrazie *solo* (tylko; sam) znak akcentu nie jest dziś potrzebny. W niektórych tekstach zobaczysz jeszcze *sólo* — „tylko”."
+    }
+   ]
+  },
+  {
+   "title": "Uwaga",
+   "b": [
+    {
+     "t": "text",
+     "s": "Znak akcentu pokazuje też osobę i czas:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*envío — envió*",
+       "wysyłam — on wysłał"
+      ],
+      [
+       "*busque — busqué*",
+       "niech pan / pani szuka! — szukałem (w przeszłości)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Wczoraj szukałem zeszytu.",
+       "Ayer busqué el cuaderno."
+      ],
+      [
+       "Wczoraj zacząłem pracować.",
+       "Ayer empecé a trabajar."
+      ],
+      [
+       "Zawsze biorę czapkę. (z *coger*)",
+       "Siempre cojo el gorro."
+      ],
+      [
+       "Ryby są w wodzie.",
+       "Los peces están en el agua."
+      ],
+      [
+       "Wysyłam babci prezent. (z *enviar*)",
+       "Le envío un regalo a la abuela."
+      ],
+      [
+       "Uczniowie są szczęśliwi. (z *ser*)",
+       "Los alumnos son felices."
+      ],
+      [
+       "Dlaczego płaczesz?",
+       "¿Por qué lloras?"
+      ],
+      [
+       "Nie wiem, gdzie jest klucz.",
+       "No sé dónde está la llave."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po stronie „Przeszłość”"
+}

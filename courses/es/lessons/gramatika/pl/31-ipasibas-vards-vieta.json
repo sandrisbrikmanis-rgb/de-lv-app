@@ -1,0 +1,347 @@
+{
+ "id": "pageAdjectivePlace",
+ "title": "Forma i miejsce przymiotnika",
+ "subtitle": "un buen libro, un viejo amigo",
+ "intro": "Po hiszpańsku przymiotnik stoi zwykle po rzeczowniku. Niektóre przymiotniki przed rzeczownikiem stają się krótsze, a znaczenie kilku zależy od miejsca.",
+ "sections": [
+  {
+   "title": "Krótki przegląd",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo un coche rojo.",
+       "Mam czerwony samochód."
+      ],
+      [
+       "Pablo es un buen amigo.",
+       "Pablo jest dobrym przyjacielem."
+      ],
+      [
+       "Pablo es un viejo amigo.",
+       "Pablo jest starym przyjacielem. (od wielu lat)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Słówka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguno, alguna",
+       "jakiś, jakaś"
+      ],
+      [
+       "cualquiera",
+       "dowolny, dowolna; którykolwiek"
+      ],
+      [
+       "nuevo, nueva",
+       "nowy, nowa"
+      ],
+      [
+       "viejo, vieja",
+       "stary, stara"
+      ],
+      [
+       "solo, sola",
+       "sam, sama"
+      ],
+      [
+       "comprar",
+       "kupować"
+      ],
+      [
+       "pobre",
+       "biedny (ubogi); biedny (nieszczęsny)"
+      ],
+      [
+       "el dinero",
+       "pieniądze"
+      ],
+      [
+       "el pintor",
+       "malarz"
+      ],
+      [
+       "la camisa",
+       "koszula"
+      ],
+      [
+       "la idea",
+       "pomysł, idea"
+      ],
+      [
+       "el mes",
+       "miesiąc"
+      ],
+      [
+       "enero",
+       "styczeń"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Krótka forma: *buen*, *algún*, *gran*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Te wyrazy tracą *-o* bezpośrednio przed rzeczownikiem rodzaju męskiego w liczbie pojedynczej. *ningún*, *primer* i *tercer* już znasz."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*bueno → un buen día*",
+       "dobry dzień",
+       "ale *una buena idea*"
+      ],
+      [
+       "*malo → un mal día*",
+       "zły dzień",
+       "ale *una mala idea*"
+      ],
+      [
+       "*alguno → algún libro*",
+       "jakaś książka",
+       "ale *alguna casa*"
+      ],
+      [
+       "*ninguno → ningún libro*",
+       "żadna książka",
+       "ale *ninguna casa*"
+      ],
+      [
+       "*primero → el primer día*",
+       "pierwszy dzień",
+       "ale *la primera casa*"
+      ],
+      [
+       "*tercero → el tercer día*",
+       "trzeci dzień",
+       "ale *la tercera casa*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dwa wyrazy są krótsze przed rzeczownikami obu rodzajów w liczbie pojedynczej:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*grande → un gran pintor, una gran idea*",
+       "wielki malarz, wspaniały pomysł"
+      ],
+      [
+       "*cualquiera → cualquier día, cualquier casa*",
+       "dowolny dzień, dowolny dom"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy es un mal día.",
+       "Dziś jest zły dzień."
+      ],
+      [
+       "¿Hay algún libro en la mesa?",
+       "Czy na stole jest jakaś książka?"
+      ],
+      [
+       "Enero es el primer mes del año.",
+       "Styczeń jest pierwszym miesiącem roku."
+      ],
+      [
+       "Puedes venir cualquier día.",
+       "Możesz przyjść w dowolny dzień."
+      ],
+      [
+       "¿Qué lápiz quieres? — Cualquiera.",
+       "Który ołówek chcesz? — Którykolwiek."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "W ostatniej odpowiedzi nie ma rzeczownika, dlatego jest pełna forma *cualquiera*. W liczbie mnogiej forma też jest pełna: *buenos amigos*, *grandes ideas*."
+    }
+   ]
+  },
+  {
+   "title": "Zwykłe miejsce — po rzeczowniku",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po rzeczowniku stawia się zwykle przymiotniki, które określają kolor, kształt lub wielkość. *bueno* i *malo* często stoją także przed nim."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis compra una camisa blanca.",
+       "Luis kupuje białą koszulę."
+      ],
+      [
+       "María tiene una mochila pequeña.",
+       "María ma mały plecak."
+      ],
+      [
+       "Es una buena idea.",
+       "To dobry pomysł."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Miejsce może zmienić znaczenie",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*un viejo amigo*",
+       "stary przyjaciel (od wielu lat)",
+       "przyjaźń trwa długo"
+      ],
+      [
+       "*un amigo viejo*",
+       "stary przyjaciel (wiekiem)",
+       "ma dużo lat"
+      ],
+      [
+       "*un pobre hombre*",
+       "biedny człowiek (nieszczęsny)",
+       "żal go"
+      ],
+      [
+       "*un hombre pobre*",
+       "ubogi człowiek",
+       "nie ma pieniędzy"
+      ],
+      [
+       "*un gran hombre*",
+       "wielki człowiek",
+       "dzięki swoim czynom"
+      ],
+      [
+       "*un hombre grande*",
+       "duży mężczyzna",
+       "z postury"
+      ],
+      [
+       "*mi nuevo coche*",
+       "mój nowy samochód",
+       "inny niż dotąd, może być używany"
+      ],
+      [
+       "*un coche nuevo*",
+       "nowy samochód",
+       "zwykle: zupełnie nowy, nieużywany"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana es una vieja amiga de mi madre.",
+       "Ana jest starą przyjaciółką mojej matki. (przyjaźnią się od dawna)"
+      ],
+      [
+       "El abuelo tiene un amigo muy viejo.",
+       "Dziadek ma bardzo starego przyjaciela. (przyjaciel ma dużo lat)"
+      ],
+      [
+       "El pobre hombre está enfermo.",
+       "Ten biedny człowiek jest chory. (żal go)"
+      ],
+      [
+       "Es un hombre pobre, no tiene dinero.",
+       "To ubogi człowiek, nie ma pieniędzy."
+      ],
+      [
+       "Goya es un gran pintor.",
+       "Goya jest wielkim malarzem."
+      ],
+      [
+       "Mario es un hombre grande.",
+       "Mario jest dużym mężczyzną."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "To nie jest ścisła reguła: czasem znaczenie pokazuje dopiero reszta zdania. Na przykład *una gran ciudad* może być zarówno wspaniałym, jak i dużym miastem."
+    }
+   ]
+  },
+  {
+   "title": "Uwaga",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po polsku mówi się „czerwony kwiat”, a po hiszpańsku — *una flor roja*, a nie *una roja flor*."
+    },
+    {
+     "t": "text",
+     "s": "Krótkiej formy używa się tylko przed rzeczownikiem: *un buen libro*, ale *El libro es bueno.* — Książka jest dobra."
+    }
+   ]
+  },
+  {
+   "title": "Przetłumacz",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mam czarnego psa.",
+       "Tengo un perro negro."
+      ],
+      [
+       "Dziś jest dobry dzień. (przymiotnik przed rzeczownikiem)",
+       "Hoy es un buen día."
+      ],
+      [
+       "Czy masz jakiś ołówek? (z krótką formą *alguno*)",
+       "¿Tienes algún lápiz?"
+      ],
+      [
+       "Możesz wziąć dowolną książkę. (z *coger*)",
+       "Puedes coger cualquier libro."
+      ],
+      [
+       "Dziś jest trzeci dzień.",
+       "Hoy es el tercer día."
+      ],
+      [
+       "Luis i Pablo są starymi przyjaciółmi. (przyjaźnią się od dawna)",
+       "Luis y Pablo son viejos amigos."
+      ],
+      [
+       "Madryt jest dużym miastem. (przymiotnik po rzeczowniku)",
+       "Madrid es una ciudad grande."
+      ],
+      [
+       "Biedna kobieta jest sama. (żal jej)",
+       "La pobre mujer está sola."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Zalecane po lekcji 20"
+}
