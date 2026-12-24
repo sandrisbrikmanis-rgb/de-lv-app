@@ -1,0 +1,385 @@
+{
+ "id": "pageDoubt",
+ "title": "Pochybnosti, přání, pocity, „i kdyby“",
+ "subtitle": "dudo que venga, ojalá venga, aunque llueva",
+ "intro": "Když pochybuješ, něco si přeješ nebo říkáš, jak se cítíš, sloveso ve španělštině často mění tvar.",
+ "sections": [
+  {
+   "title": "Fakt, nebo ne?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Říkáš-li něco jako fakt, použij běžný tvar: *viene*. Pochybuješ-li, přeješ-li si něco nebo říkáš-li, co z toho máš za pocit, použij subjunktiv (*subjuntivo*): *venga*. Jak se tvoří, učí stránka „Chci, abys…“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que Pablo viene hoy.",
+       "Myslím, že Pablo dnes přijde."
+      ],
+      [
+       "No creo que Pablo venga hoy.",
+       "Nemyslím, že Pablo dnes přijde."
+      ],
+      [
+       "Siento que Pablo no venga hoy.",
+       "Je mi líto, že Pablo dnes nepřijde."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*venga* může znamenat „přichází“ i „přijde“. O tom, co teprve bude, se česky mluví v budoucím čase, ale španělsky zůstává *venga*."
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dudar",
+       "pochybovat"
+      ],
+      [
+       "creer",
+       "myslet, věřit"
+      ],
+      [
+       "sentir → *siento*",
+       "cítit; litovat"
+      ],
+      [
+       "alegrarse de",
+       "mít radost z"
+      ],
+      [
+       "tener miedo de",
+       "bát se (čeho)"
+      ],
+      [
+       "seguro, segura",
+       "jistý, jistá"
+      ],
+      [
+       "es verdad",
+       "je to pravda"
+      ],
+      [
+       "posible",
+       "možný, možné"
+      ],
+      [
+       "quizás, tal vez",
+       "možná"
+      ],
+      [
+       "a lo mejor",
+       "možná"
+      ],
+      [
+       "ojalá",
+       "kéž, kéž by"
+      ],
+      [
+       "aunque",
+       "i když; i kdyby"
+      ],
+      [
+       "llover → *llueve*, *llueva*",
+       "pršet"
+      ],
+      [
+       "hace buen tiempo",
+       "je hezky"
+      ],
+      [
+       "mañana",
+       "zítra"
+      ],
+      [
+       "la tienda",
+       "obchod"
+      ],
+      [
+       "cansado, cansada",
+       "unavený, unavená"
+      ],
+      [
+       "siempre",
+       "vždycky"
+      ],
+      [
+       "abierto, abierta",
+       "otevřený, otevřená"
+      ],
+      [
+       "su",
+       "jeho, její; svůj"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pochybnosti: *dudo que*, *no creo que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dudo que*",
+       "pochybuji, že"
+      ],
+      [
+       "*no creo que*",
+       "nemyslím, že"
+      ],
+      [
+       "*es posible que*",
+       "je možné, že"
+      ],
+      [
+       "*no es verdad que*",
+       "není pravda, že"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Dudo que la tienda esté abierta.",
+       "Pochybuji, že je obchod otevřený."
+      ],
+      [
+       "No creo que llueva mañana.",
+       "Nemyslím, že bude zítra pršet."
+      ],
+      [
+       "Es posible que el abuelo esté enfermo.",
+       "Je možné, že je dědeček nemocný."
+      ],
+      [
+       "No es verdad que Ana viva en Sevilla.",
+       "Není pravda, že Ana bydlí v Seville."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jsi-li si jistý, zůstává běžný tvar. Tak je to po *creo que*, *es verdad que*, *estoy seguro de que*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que el abuelo está enfermo.",
+       "Myslím, že je dědeček nemocný."
+      ],
+      [
+       "Estoy seguro de que Ana vive en Madrid.",
+       "Jsem si jistý, že Ana bydlí v Madridu. (žena říká *segura*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po *quizás* a *tal vez* se hodí oba tvary; se subjunktivem to zní trochu méně jistě. Po *a lo mejor* se používá běžný tvar."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quizás venga Elena.",
+       "Možná přijde Elena."
+      ],
+      [
+       "A lo mejor viene Elena.",
+       "Možná přijde Elena."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Přání: *ojalá*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*ojalá* znamená „kéž by“ nebo „doufejme, že“. Po něm se používá subjunktiv. Slovo *que* se může přidat nebo vynechat: *ojalá venga* a *ojalá que venga* znamenají totéž."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga buen tiempo mañana!",
+       "Kéž by zítra bylo hezky!"
+      ],
+      [
+       "¡Ojalá encuentres la llave!",
+       "Kéž bys našel klíč!"
+      ],
+      [
+       "Ojalá la abuela esté mejor.",
+       "Doufejme, že je babičce lépe."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pocity: *siento que*, *me alegro de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tady se subjunktiv používá i pro to, co se skutečně děje. Hlavní není samotný fakt, ale to, jaký z něj máš pocit."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siento que*",
+       "je mi líto, že"
+      ],
+      [
+       "*me alegro de que*",
+       "jsem rád, že"
+      ],
+      [
+       "*me gusta que*",
+       "líbí se mi, že"
+      ],
+      [
+       "*tengo miedo de que*",
+       "bojím se, že"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Siento que estés enfermo.",
+       "Je mi líto, že jsi nemocný."
+      ],
+      [
+       "Me alegro de que estéis aquí.",
+       "Jsem rád, že jste tady."
+      ],
+      [
+       "Me gusta que me escribas cartas.",
+       "Líbí se mi, že mi píšeš dopisy."
+      ],
+      [
+       "Tengo miedo de que el perro salga a la calle.",
+       "Bojím se, že pes vyběhne na ulici."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Týkají-li se obě části téže osoby, obvykle stačí infinitiv bez *que*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me alegro de estar aquí.",
+       "Jsem rád, že jsem tady."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*aunque*: „i když“ a „i kdyby“",
+   "b": [
+    {
+     "t": "text",
+     "s": "S běžným tvarem znamená *aunque* „i když“: je to fakt. Se subjunktivem obvykle znamená „i kdyby“: nevíme, jestli to tak je nebo bude."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque llueve, voy a la playa.",
+       "I když prší, jdu na pláž."
+      ],
+      [
+       "Aunque mañana llueva, voy a la playa.",
+       "I kdyby zítra pršelo, půjdu na pláž."
+      ],
+      [
+       "Aunque está cansado, Luis trabaja.",
+       "I když je Luis unavený, pracuje."
+      ],
+      [
+       "Aunque esté cansado, Luis siempre ayuda a su madre.",
+       "I kdyby byl Luis unavený, vždycky své matce pomůže."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "České „myslím, že přijde“ a „nemyslím, že přijde“ končí stejně. Španělsky se tvar mění: *creo que viene*, ale *no creo que venga*."
+    },
+    {
+     "t": "text",
+     "s": "*siento que* může znamenat i „cítím, že“. Pak se používá běžný tvar: *Siento que estás cansado.* — Cítím, že jsi unavený. S *estés* by to bylo „je mi líto, že jsi unavený“."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Pochybuji, že je Pablo doma.",
+       "Dudo que Pablo esté en casa."
+      ],
+      [
+       "Nemyslím, že je to pravda.",
+       "No creo que sea verdad."
+      ],
+      [
+       "Myslím, že je to pravda.",
+       "Creo que es verdad."
+      ],
+      [
+       "Kéž by zítra nepršelo!",
+       "¡Ojalá no llueva mañana!"
+      ],
+      [
+       "Je mi líto, že nemůžeš přijít.",
+       "Siento que no puedas venir."
+      ],
+      [
+       "Jsem rád, že se máš dobře.",
+       "Me alegro de que estés bien."
+      ],
+      [
+       "Je možné, že María dnes pracuje.",
+       "Es posible que María trabaje hoy."
+      ],
+      [
+       "I kdyby pršelo, půjdeme do lesa. (s přítomným časem)",
+       "Aunque llueva, vamos al bosque."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po stránce „Chci, abys…“"
+}

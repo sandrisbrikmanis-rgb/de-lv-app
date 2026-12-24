@@ -1,0 +1,381 @@
+{
+ "id": "pageReflexive",
+ "title": "Sloveso se zájmenem „se“ a bez něj",
+ "subtitle": "levantar — levantarse, ir — irse",
+ "intro": "Česky se říká „zvednout“ a „zvednout se“: přidá se slůvko „se“. Španělština to dělá podobně, ale zájmeno se mění podle osoby a někdy se změní i význam.",
+ "sections": [
+  {
+   "title": "Někomu jinému, nebo sobě?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bez *se* dělá činitel něco s jiným člověkem nebo věcí. Se zájmenem *se* se to týká jeho samého."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Levanto la silla.",
+       "Zvedám židli."
+      ],
+      [
+       "Me levanto.",
+       "Vstávám."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Na rozdíl od českého „se“ se zájmeno mění podle osoby: *me, te, se, nos, os, se* (8. lekce). Ve slovníku je *levantarse*, ale ve větě se říká *me levanto, te levantas*."
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "despertar → *despierto*",
+       "budit"
+      ],
+      [
+       "acostar → *acuesto*",
+       "ukládat ke spánku"
+      ],
+      [
+       "lavar",
+       "mýt"
+      ],
+      [
+       "vestir → *visto*",
+       "oblékat"
+      ],
+      [
+       "dormir → *duermo*",
+       "spát"
+      ],
+      [
+       "parecer",
+       "zdát se, vypadat"
+      ],
+      [
+       "el café",
+       "kavárna (také káva)"
+      ],
+      [
+       "cansado, cansada",
+       "unavený, unavená"
+      ],
+      [
+       "temprano",
+       "brzy, časně"
+      ],
+      [
+       "tarde",
+       "pozdě"
+      ],
+      [
+       "siempre",
+       "vždycky"
+      ],
+      [
+       "su",
+       "jeho, její; svůj"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Zvedat — vstávat",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*levantar* — *levantarse*",
+       "zvedat — vstávat, zvedat se"
+      ],
+      [
+       "*sentar* — *sentarse*",
+       "posadit — posadit se"
+      ],
+      [
+       "*despertar* — *despertarse*",
+       "budit — budit se"
+      ],
+      [
+       "*acostar* — *acostarse*",
+       "ukládat ke spánku — jít spát"
+      ],
+      [
+       "*lavar* — *lavarse*",
+       "mýt — mýt se"
+      ],
+      [
+       "*vestir* — *vestirse*",
+       "oblékat — oblékat se"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre despierta a los niños.",
+       "Matka budí děti."
+      ],
+      [
+       "Los niños se despiertan.",
+       "Děti se budí."
+      ],
+      [
+       "Acostamos a la niña.",
+       "Ukládáme dívku ke spánku."
+      ],
+      [
+       "Nos acostamos tarde.",
+       "Chodíme spát pozdě."
+      ],
+      [
+       "Lavo el coche.",
+       "Myji auto."
+      ],
+      [
+       "Me lavo las manos.",
+       "Myji si ruce."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se zájmenem *se* lze vyjádřit i to, že se s věcí něco děje jakoby samo od sebe:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana abre la puerta.",
+       "Ana otvírá dveře."
+      ],
+      [
+       "La puerta se abre.",
+       "Dveře se otvírají."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jiný význam",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tyto dvojice je lepší učit se po jedné: se zájmenem *se* mají jiný význam."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*llamar* — *llamarse*",
+       "volat — jmenovat se"
+      ],
+      [
+       "*ir* — *irse*",
+       "jít — odcházet"
+      ],
+      [
+       "*dormir* — *dormirse*",
+       "spát — usínat"
+      ],
+      [
+       "*poner* — *ponerse*",
+       "položit — obléknout si, nasadit si"
+      ],
+      [
+       "*quedar con* — *quedarse*",
+       "domluvit si schůzku s — zůstat"
+      ],
+      [
+       "*parecer* — *parecerse a*",
+       "vypadat, zdát se — podobat se (komu)"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*irse*",
+      "*dormirse*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "me voy",
+       "me duermo"
+      ],
+      [
+       "tú",
+       "te vas",
+       "te duermes"
+      ],
+      [
+       "él / ella",
+       "se va",
+       "se duerme"
+      ],
+      [
+       "nosotros",
+       "nos vamos",
+       "nos dormimos"
+      ],
+      [
+       "vosotros",
+       "os vais",
+       "os dormís"
+      ],
+      [
+       "ellos / ellas",
+       "se van",
+       "se duermen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llamo a mi hermana.",
+       "Volám své sestře."
+      ],
+      [
+       "Mi hermana se llama Elena.",
+       "Moje sestra se jmenuje Elena."
+      ],
+      [
+       "Voy a la escuela.",
+       "Jdu do školy."
+      ],
+      [
+       "Ya es tarde, me voy.",
+       "Už je pozdě, odcházím."
+      ],
+      [
+       "El abuelo duerme.",
+       "Dědeček spí."
+      ],
+      [
+       "El abuelo se duerme en el sofá.",
+       "Dědeček usíná na pohovce."
+      ],
+      [
+       "Pongo el gorro en la mesa.",
+       "Pokládám čepici na stůl."
+      ],
+      [
+       "Me pongo el gorro.",
+       "Nasazuji si čepici."
+      ],
+      [
+       "Hoy quedo con Pablo en el café.",
+       "Dnes se scházím s Pablem v kavárně."
+      ],
+      [
+       "Hoy me quedo en casa.",
+       "Dnes zůstávám doma."
+      ],
+      [
+       "Luis parece cansado.",
+       "Luis vypadá unaveně."
+      ],
+      [
+       "Luis se parece a su padre.",
+       "Luis se podobá svému otci."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*comer* a *comerse*",
+   "b": [
+    {
+     "t": "text",
+     "s": "U *comer* a *beber* ukazuje zájmeno *se*, že se sní nebo vypije všechno, podobně jako české „jíst“ a „sníst“. Používá se, když se řekne, co nebo kolik."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo come pan.",
+       "Pablo jí chléb."
+      ],
+      [
+       "Pablo se come todo el pan.",
+       "Pablo sní všechen chléb."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "České „se“ nebo „si“ neznamená vždy španělské *se*. Bez *se* je *jugar* (hrát si), *estudiar* (učit se), *volver* (vrátit se). A naopak: *quedarse* (zůstat) a *dormirse* (usnout) mají *se*, i když česky žádné „se“ není."
+    },
+    {
+     "t": "text",
+     "s": "I u infinitivu se zájmeno mění podle osoby: *Quiero irme.* — Chci odejít. *Tienes que levantarte.* — Musíš vstát."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Budím se brzy ráno.",
+       "Me despierto temprano."
+      ],
+      [
+       "Otec budí Elenu.",
+       "El padre despierta a Elena."
+      ],
+      [
+       "Jak se jmenuješ?",
+       "¿Cómo te llamas?"
+      ],
+      [
+       "Odcházíme.",
+       "Nos vamos."
+      ],
+      [
+       "Dítě usíná.",
+       "El niño se duerme."
+      ],
+      [
+       "Zůstáváš dnes doma?",
+       "¿Te quedas hoy en casa?"
+      ],
+      [
+       "Ana myje psa.",
+       "Ana lava al perro."
+      ],
+      [
+       "Vždycky si sedá k oknu. (on)",
+       "Siempre se sienta junto a la ventana."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 21. lekci"
+}

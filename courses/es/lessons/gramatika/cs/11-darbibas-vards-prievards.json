@@ -1,0 +1,442 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Sloveso s předložkou",
+ "subtitle": "pensar en, soñar con, hablar de",
+ "intro": "Mnoho sloves má svou předložku. Ta se často neshoduje s češtinou, proto se uč obojí dohromady.",
+ "sections": [
+  {
+   "title": "Každé má svou předložku",
+   "b": [
+    {
+     "t": "text",
+     "s": "Česky říkáme „myslet na“, ale „snít o“ i „mluvit o“. Španělsky má každé z těchto tří sloves jinou předložku:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso en ti.",
+       "Myslím na tebe."
+      ],
+      [
+       "Sueño con una casa grande.",
+       "Sním o velkém domě."
+      ],
+      [
+       "Hablamos de la escuela.",
+       "Mluvíme o škole."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po předložce může následovat podstatné jméno, *mí, ti, él* … nebo infinitiv. V otázce stojí předložka na samém začátku: *¿De qué habláis?* — O čem mluvíte?"
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la fiesta",
+       "oslava, večírek"
+      ],
+      [
+       "el fútbol",
+       "fotbal"
+      ],
+      [
+       "el tiempo",
+       "čas"
+      ],
+      [
+       "la familia",
+       "rodina"
+      ],
+      [
+       "el juego",
+       "hra"
+      ],
+      [
+       "el viaje",
+       "cesta (výlet)"
+      ],
+      [
+       "el mar",
+       "moře"
+      ],
+      [
+       "la música",
+       "hudba"
+      ],
+      [
+       "llorar",
+       "plakat"
+      ],
+      [
+       "siempre",
+       "vždycky"
+      ],
+      [
+       "mi, mis",
+       "můj, moje; moji, mé"
+      ],
+      [
+       "su",
+       "jeho, její"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "S předložkou *a*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ayudar a*",
+       "pomáhat (komu; s čím)"
+      ],
+      [
+       "*empezar a*",
+       "začínat (co dělat)",
+       "*empiezo, empieza*"
+      ],
+      [
+       "*aprender a*",
+       "naučit se (co dělat)"
+      ],
+      [
+       "*jugar a*",
+       "hrát (nějakou hru)",
+       "*juego, juega*"
+      ],
+      [
+       "*invitar a*",
+       "pozvat na"
+      ],
+      [
+       "*parecerse a*",
+       "podobat se (komu)",
+       "*me parezco, se parece*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a leer.",
+       "Chlapec začíná číst."
+      ],
+      [
+       "Los niños juegan al fútbol.",
+       "Děti hrají fotbal."
+      ],
+      [
+       "Invito a mis amigos a la fiesta.",
+       "Zvu své přátele na oslavu."
+      ],
+      [
+       "Ana se parece a su madre.",
+       "Ana se podobá své matce."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "S předložkou *de*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hablar de*",
+       "mluvit o"
+      ],
+      [
+       "*acordarse de*",
+       "pamatovat si, vzpomínat si na",
+       "*me acuerdo, se acuerda*"
+      ],
+      [
+       "*olvidarse de*",
+       "zapomenout na"
+      ],
+      [
+       "*depender de*",
+       "záviset na"
+      ],
+      [
+       "*reírse de*",
+       "smát se (komu, čemu)",
+       "*me río, se ríe*"
+      ],
+      [
+       "*enamorarse de*",
+       "zamilovat se do"
+      ],
+      [
+       "*dejar de*",
+       "přestat (co dělat)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me acuerdo de la canción.",
+       "Nevzpomínám si na tu písničku."
+      ],
+      [
+       "Depende del tiempo.",
+       "Záleží na počasí."
+      ],
+      [
+       "Luis se ríe del gato.",
+       "Luis se směje kočce."
+      ],
+      [
+       "La niña deja de llorar.",
+       "Dívka přestává plakat."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "S předložkou *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*pensar en*",
+       "myslet na",
+       "*pienso, piensa*"
+      ],
+      [
+       "*creer en*",
+       "věřit v"
+      ],
+      [
+       "*confiar en*",
+       "důvěřovat (komu)",
+       "*confío, confía*"
+      ],
+      [
+       "*participar en*",
+       "účastnit se (čeho)"
+      ],
+      [
+       "*fijarse en*",
+       "všímat si (čeho)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso mucho en mi familia.",
+       "Hodně myslím na svou rodinu."
+      ],
+      [
+       "Confío en ti.",
+       "Důvěřuji ti."
+      ],
+      [
+       "Los alumnos participan en el juego.",
+       "Žáci se účastní hry."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "S předložkou *con*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*soñar con*",
+       "snít o, zdát se (ve snu)",
+       "*sueño, sueña*"
+      ],
+      [
+       "*casarse con*",
+       "vzít si (koho), oženit se s, vdát se za"
+      ],
+      [
+       "*encontrarse con*",
+       "potkat (koho), setkat se s",
+       "*me encuentro, se encuentra*"
+      ],
+      [
+       "*contar con*",
+       "spoléhat na, počítat s",
+       "*cuento, cuenta*"
+      ],
+      [
+       "*enfadarse con*",
+       "rozzlobit se na"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sueño con vivir junto al mar.",
+       "Sním o tom, že budu bydlet u moře."
+      ],
+      [
+       "Elena se casa con Pablo.",
+       "Elena si bere Pabla."
+      ],
+      [
+       "Siempre cuento contigo.",
+       "Vždycky na tebe spoléhám."
+      ],
+      [
+       "La madre se enfada con el perro.",
+       "Matka se zlobí na psa."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "S předložkou *por*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*preocuparse por*",
+       "dělat si starosti o"
+      ],
+      [
+       "*preguntar por*",
+       "ptát se na"
+      ],
+      [
+       "*interesarse por*",
+       "zajímat se o"
+      ],
+      [
+       "*dar las gracias por*",
+       "poděkovat za"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La abuela se preocupa por nosotros.",
+       "Babička si o nás dělá starosti."
+      ],
+      [
+       "Un hombre pregunta por ti.",
+       "Nějaký muž se ptá na tebe."
+      ],
+      [
+       "María se interesa por la música.",
+       "María se zajímá o hudbu."
+      ],
+      [
+       "Te doy las gracias por la carta.",
+       "Děkuji ti za dopis."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Předložka může změnit význam slovesa:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "contar — *contar con*",
+       "počítat, vyprávět — spoléhat na"
+      ],
+      [
+       "dejar — *dejar de*",
+       "odložit, nechat — přestat"
+      ],
+      [
+       "preguntar a — *preguntar por*",
+       "zeptat se někoho — ptát se na někoho"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Někdy je předložka v češtině, ale španělsky ne: *mirar el árbol* — dívat se na strom."
+    },
+    {
+     "t": "text",
+     "s": "*acordarse de* i *recordar* znamenají „pamatovat si, vzpomínat si“, ale po *recordar* předložka není: *Recuerdo la canción.* — Vzpomínám si na tu písničku."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "O čem sníš?",
+       "¿Con qué sueñas?"
+      ],
+      [
+       "Myslíme na cestu.",
+       "Pensamos en el viaje."
+      ],
+      [
+       "Chlapec se podobá svému otci.",
+       "El niño se parece a su padre."
+      ],
+      [
+       "Začínáme pracovat.",
+       "Empezamos a trabajar."
+      ],
+      [
+       "Pamatuješ si na mě?",
+       "¿Te acuerdas de mí?"
+      ],
+      [
+       "Mluví o knize. (oni)",
+       "Hablan del libro."
+      ],
+      [
+       "Učitelka si dělá starosti o žáky.",
+       "La profesora se preocupa por los alumnos."
+      ],
+      [
+       "Ana si bere Luise.",
+       "Ana se casa con Luis."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 21. lekci"
+}

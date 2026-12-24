@@ -1,0 +1,267 @@
+{
+ "id": "pageLoQue",
+ "title": "Který… / to, co…",
+ "subtitle": "que, lo que, quien",
+ "intro": "Těmito slovy se k větě připojuje další část: kniha, kterou čtu; to, co říkáš; přítel, se kterým mluvím.",
+ "sections": [
+  {
+   "title": "Krátký přehled",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*que*",
+       "který, která; kterého, kterou",
+       "za podstatným jménem: *el libro que…*"
+      ],
+      [
+       "*lo que*",
+       "to, co",
+       "když podstatné jméno chybí"
+      ],
+      [
+       "*con quien*, *a quien*",
+       "se kterým, kterému",
+       "o osobě, po předložce"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El libro que leo es largo.",
+       "Kniha, kterou čtu, je dlouhá."
+      ],
+      [
+       "Lo que dices es interesante.",
+       "To, co říkáš, je zajímavé."
+      ],
+      [
+       "La niña con quien juego es mi prima.",
+       "Dívka, se kterou si hraji, je moje sestřenice."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "interesante",
+       "zajímavý"
+      ],
+      [
+       "la verdad",
+       "pravda"
+      ],
+      [
+       "entender",
+       "rozumět"
+      ],
+      [
+       "no entiendo",
+       "nerozumím"
+      ],
+      [
+       "todo",
+       "všechno"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "la ropa",
+       "oblečení"
+      ],
+      [
+       "necesitar",
+       "potřebovat"
+      ],
+      [
+       "necesito",
+       "potřebuji"
+      ],
+      [
+       "oír (oigo)",
+       "slyšet (slyším)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*que* — který, která, které",
+   "b": [
+    {
+     "t": "text",
+     "s": "*que* se na rozdíl od českého „který“ nemění: hodí se pro mužský i ženský rod, jednotné i množné číslo, pro lidi i věci."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña que canta es mi hermana.",
+       "Dívka, která zpívá, je moje sestra."
+      ],
+      [
+       "El hombre que vive aquí es carpintero.",
+       "Muž, který tady bydlí, je truhlář."
+      ],
+      [
+       "Las manzanas que están en la cesta son rojas.",
+       "Jablka, která jsou v koši, jsou červená."
+      ],
+      [
+       "La película que vemos es muy larga.",
+       "Film, na který se díváme, je velmi dlouhý."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*que* znamená také „že“: *Ana dice que está enferma.* — Ana říká, že je nemocná."
+    }
+   ]
+  },
+  {
+   "title": "*lo que* — to, co",
+   "b": [
+    {
+     "t": "text",
+     "s": "*lo que* se používá, když se věc nepojmenuje. Česky se „to“ někdy vynechává, ale španělsky *lo* zůstává."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No entiendo lo que dices.",
+       "Nerozumím tomu, co říkáš."
+      ],
+      [
+       "Lo que hay en la cesta es para ti.",
+       "To, co je v koši, je pro tebe."
+      ],
+      [
+       "Esto es lo que necesito.",
+       "To je to, co potřebuji."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*todo lo que* — všechno, co. *lo que más me gusta* — to, co se mi líbí nejvíc."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Todo lo que dice Pablo es verdad.",
+       "Všechno, co říká Pablo, je pravda."
+      ],
+      [
+       "Lo que más me gusta es cantar.",
+       "Nejvíc mě baví zpívat."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V textech můžeš najít i *aquello que*. Význam je stejný, ale zní to slavnostněji."
+    }
+   ]
+  },
+  {
+   "title": "*con quien* — se kterým",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po předložce (*con*, *a*, *para*, *de*) se o osobě může říct *quien*, o více osobách *quienes*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El hombre con quien hablo es el profesor.",
+       "Muž, se kterým mluvím, je učitel."
+      ],
+      [
+       "La señora a quien ayudo es mi tía.",
+       "Paní, které pomáhám, je moje teta."
+      ],
+      [
+       "Los amigos con quienes juego viven en esta calle.",
+       "Přátelé, se kterými si hraji, bydlí v této ulici."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V hovoru se často říká i *con el que*, *con la que*: *el hombre con el que hablo*. Tak se mluví i o věcech, kde se *quien* nehodí: *la pala con la que cavo* — lopata, kterou kopu."
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bez předložky se o osobě říká *que*, nikoli *quien*: *el hombre que habla* — muž, který mluví."
+    },
+    {
+     "t": "text",
+     "s": "Česky se před „který“ a „co“ píše čárka. Španělsky čárka není, pokud tato část vysvětluje, který člověk nebo která věc to přesně je: *El libro que leo es largo.*"
+    },
+    {
+     "t": "text",
+     "s": "V otázce je znaménko: *¿Qué lees?* — Co čteš? Při spojování částí věty znaménko není: *el libro que lees* — kniha, kterou čteš."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Chlapec, který běží, je můj bratr.",
+       "El niño que corre es mi hermano."
+      ],
+      [
+       "Chléb, který kupuje babička, je dobrý.",
+       "El pan que compra la abuela está bueno."
+      ],
+      [
+       "To, co děláš, je velmi dobré.",
+       "Lo que haces está muy bien."
+      ],
+      [
+       "Neslyším, co říká učitel.",
+       "No oigo lo que dice el profesor."
+      ],
+      [
+       "Všechno, co je ve skříni, je staré.",
+       "Todo lo que hay en el armario es viejo."
+      ],
+      [
+       "Přítelkyně, se kterou mluvím, je Ana.",
+       "La amiga con quien hablo es Ana."
+      ],
+      [
+       "Oblečení, které je na židli, je špinavé.",
+       "La ropa que está en la silla está sucia."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 21. lekci"
+}

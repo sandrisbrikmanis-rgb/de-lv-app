@@ -1,0 +1,419 @@
+{
+ "id": "pageInfinitive",
+ "title": "Sloveso + infinitiv",
+ "subtitle": "acabar de, empezar a, soler",
+ "intro": "Už umíš říct *tengo que estudiar* a *quiero comer*. Stejně lze říct: právě jsem dojedl, začínám pracovat, umím plavat.",
+ "sections": [
+  {
+   "title": "Krátký přehled",
+   "b": [
+    {
+     "t": "text",
+     "s": "Druhé sloveso zůstává v infinitivu. První se mění podle osoby, ale *hay que*, *para* a *sin* se nemění."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*acabar de*",
+       "právě (něco udělat)"
+      ],
+      [
+       "*empezar a*",
+       "začít"
+      ],
+      [
+       "*dejar de*",
+       "přestat"
+      ],
+      [
+       "*soler*",
+       "mít ve zvyku, obvykle dělat"
+      ],
+      [
+       "*hay que*",
+       "je třeba, musí se"
+      ],
+      [
+       "*saber*",
+       "umět"
+      ],
+      [
+       "*para*",
+       "aby"
+      ],
+      [
+       "*sin*",
+       "bez; aniž by"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Acabo de comer.",
+       "Právě jsem dojedl."
+      ],
+      [
+       "Empiezo a trabajar mañana.",
+       "Zítra začínám pracovat."
+      ],
+      [
+       "¿Sabes nadar?",
+       "Umíš plavat?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "acabar",
+       "končit, dokončit"
+      ],
+      [
+       "empezar",
+       "začít"
+      ],
+      [
+       "soler",
+       "mít ve zvyku, obvykle dělat"
+      ],
+      [
+       "saber",
+       "vědět, umět"
+      ],
+      [
+       "nadar",
+       "plavat"
+      ],
+      [
+       "tocar el piano",
+       "hrát na klavír"
+      ],
+      [
+       "llorar",
+       "plakat"
+      ],
+      [
+       "gritar",
+       "křičet"
+      ],
+      [
+       "mañana",
+       "zítra"
+      ],
+      [
+       "por la mañana",
+       "ráno, dopoledne"
+      ],
+      [
+       "en verano",
+       "v létě"
+      ],
+      [
+       "todo el día",
+       "celý den"
+      ],
+      [
+       "temprano",
+       "brzy, časně"
+      ],
+      [
+       "cuando",
+       "když"
+      ],
+      [
+       "el bebé",
+       "miminko"
+      ],
+      [
+       "irse",
+       "odejít"
+      ],
+      [
+       "nada",
+       "nic"
+      ],
+      [
+       "para",
+       "aby"
+      ],
+      [
+       "sin",
+       "bez"
+      ],
+      [
+       "llegar",
+       "přijít, dorazit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tvary",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*empezar*",
+      "*soler*",
+      "*saber*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "empiezo",
+       "suelo",
+       "sé"
+      ],
+      [
+       "tú",
+       "empiezas",
+       "sueles",
+       "sabes"
+      ],
+      [
+       "él / ella",
+       "empieza",
+       "suele",
+       "sabe"
+      ],
+      [
+       "nosotros",
+       "empezamos",
+       "solemos",
+       "sabemos"
+      ],
+      [
+       "vosotros",
+       "empezáis",
+       "soléis",
+       "sabéis"
+      ],
+      [
+       "ellos / ellas",
+       "empiezan",
+       "suelen",
+       "saben"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*acabar* a *dejar* se časují stejně jako *cantar*. *hay que* se nemění."
+    }
+   ]
+  },
+  {
+   "title": "*acabar de*, *empezar a*, *dejar de*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*acabar de* ukazuje, že se něco stalo před chvílí. Česky používáme minulý čas, ale španělsky je *acabar* v přítomném čase."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo acaba de salir.",
+       "Pablo právě odešel."
+      ],
+      [
+       "Acabamos de limpiar la cocina.",
+       "Právě jsme uklidili kuchyň."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nezapomeň na malá slova *a* a *de*: *empezar a*, *dejar de*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a llorar.",
+       "Dítě začíná plakat."
+      ],
+      [
+       "¿Cuándo empiezas a estudiar?",
+       "Kdy se začneš učit?"
+      ],
+      [
+       "¡Deja de gritar!",
+       "Přestaň křičet!"
+      ],
+      [
+       "El bebé deja de llorar cuando viene mamá.",
+       "Miminko přestane plakat, když přijde maminka."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bez *de* znamená *dejar* obvykle „odložit“ nebo „nechat“: *Dejo el libro en la mesa.* — Nechávám knihu na stole. S infinitivem bez *de* znamená „nechat“ ve smyslu „dovolit“."
+    }
+   ]
+  },
+  {
+   "title": "*soler* a *hay que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*soler* — to, co někdo obvykle dělá. Česky často řekneme prostě „obvykle“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En verano solemos ir al lago.",
+       "V létě obvykle chodíme k jezeru."
+      ],
+      [
+       "¿Qué sueles comer por la mañana?",
+       "Co obvykle jíš ráno?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*hay que* — je třeba, ale neříká se, kdo to má udělat. Říkáš-li, kdo to musí udělat, použij *tener que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hay que comprar pan.",
+       "Je třeba koupit chléb."
+      ],
+      [
+       "Tengo que comprar pan.",
+       "Musím koupit chléb."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no tener que* znamená „nemuset“, nikoli „nesmět“: *No tienes que venir.* — Nemusíš přijít. „Nesmíš“ je *no puedes* nebo *no debes*."
+    }
+   ]
+  },
+  {
+   "title": "*saber*, nebo *poder*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*saber* — naučil jsem se to a umím to. *poder* — teď mohu nebo smím."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar, pero hoy no puedo.",
+       "Umím plavat, ale dnes nemohu."
+      ],
+      [
+       "La abuela sabe hacer pan.",
+       "Babička umí péct chléb."
+      ],
+      [
+       "¿Puedo abrir la ventana?",
+       "Smím otevřít okno?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* a *sin* + infinitiv",
+   "b": [
+    {
+     "t": "text",
+     "s": "*para* + infinitiv — aby se něco udělalo. *sin* + infinitiv — aniž by se něco udělalo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo las tijeras para cortar el papel.",
+       "Beru nůžky, abych rozstříhl papír."
+      ],
+      [
+       "Ana sale sin cerrar la puerta.",
+       "Ana odchází, aniž by zavřela dveře."
+      ],
+      [
+       "Luis trabaja todo el día sin comer.",
+       "Luis celý den pracuje bez jídla."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tak se to říká, když obě činnosti dělá tatáž osoba. „Abys…“ je *para que*; o tom je stránka „Když, až, aby, než“."
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "*me, te, lo* … lze připojit na konec infinitivu, nebo dát před první sloveso: *Acabo de verlo.* = *Lo acabo de ver.* — Právě jsem ho viděl. S *hay que* stojí jen na konci: *Hay que hacerlo.* — Je třeba to udělat."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Právě jsme přišli.",
+       "Acabamos de llegar."
+      ],
+      [
+       "Přestaň si hrát a pojď jíst!",
+       "¡Deja de jugar y ven a comer!"
+      ],
+      [
+       "María začíná zpívat.",
+       "María empieza a cantar."
+      ],
+      [
+       "Dědeček obvykle vstává velmi brzy.",
+       "El abuelo suele levantarse muy temprano."
+      ],
+      [
+       "Je třeba zavřít okno.",
+       "Hay que cerrar la ventana."
+      ],
+      [
+       "Moje sestra umí hrát na klavír.",
+       "Mi hermana sabe tocar el piano."
+      ],
+      [
+       "Učím se, abych dělal pokroky.",
+       "Estudio para avanzar."
+      ],
+      [
+       "Odchází, aniž by něco řekl.",
+       "Se va sin decir nada."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 21. lekci"
+}

@@ -1,0 +1,315 @@
+{
+ "id": "pageWhich",
+ "title": "Který a jak",
+ "subtitle": "¿cuál?, ¿qué?, ¡qué…!",
+ "intro": "Pomocí *¿cuál?* se ptáme „který z nich?“. Pomocí *¡qué…!* vyjadřujeme údiv: „jak krásný!“, „jak velký!“.",
+ "sections": [
+  {
+   "title": "Který? Jaký? Jak…!",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿cuál?*, *¿cuáles?*",
+       "který, která? kteří, které?",
+       "výběr z více možností; podstatné jméno hned za ním obvykle nestojí"
+      ],
+      [
+       "*¿qué libro?*",
+       "která kniha? jaká kniha?",
+       "hned za *qué* je podstatné jméno"
+      ],
+      [
+       "*¡qué grande!*",
+       "jak velký!",
+       "zvolání"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu mochila?",
+       "Která je tvoje taška?"
+      ],
+      [
+       "¿Qué libro lees?",
+       "Jakou knihu čteš?"
+      ],
+      [
+       "¡Qué grande es el perro!",
+       "Jak velký je ten pes!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tu, tus",
+       "tvůj, tvoje; tvoji, tvé"
+      ],
+      [
+       "bonito, bonita",
+       "krásný, krásná"
+      ],
+      [
+       "el nombre",
+       "jméno"
+      ],
+      [
+       "la dirección",
+       "adresa"
+      ],
+      [
+       "el número de teléfono",
+       "telefonní číslo"
+      ],
+      [
+       "preferir",
+       "mít radši, dávat přednost",
+       "*prefiero*, *prefieres*, *prefiere*"
+      ],
+      [
+       "tarde",
+       "pozdě"
+      ],
+      [
+       "el frío",
+       "zima, chlad"
+      ],
+      [
+       "la suerte",
+       "štěstí"
+      ],
+      [
+       "el zapato",
+       "bota"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¿cuál?* — který z nich?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*¿cuál?* se používá, když se vybírá z více možností. Očekáváš-li v odpovědi víc věcí, řekni *¿cuáles?*. Pro mužský i ženský rod je tvar stejný."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál quieres, el rojo o el azul?",
+       "Který chceš — červený, nebo modrý?"
+      ],
+      [
+       "¿Cuál de las casas es más vieja?",
+       "Který z domů je starší?"
+      ],
+      [
+       "¿Cuáles son tus zapatos?",
+       "Které jsou tvoje boty?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pomocí *¿cuál es…?* se ptáme i na jméno, adresu nebo číslo. Česky se v takových případech obvykle ptáme „jaký?“, „jaká?“, „jaké?“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu nombre?",
+       "Jaké je tvoje jméno?"
+      ],
+      [
+       "¿Cuál es tu dirección?",
+       "Jaká je tvoje adresa?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Otázkou *¿qué es…?* žádáme o vysvětlení, co to je: *¿Qué es un granero?* — Co je to stodola?"
+    }
+   ]
+  },
+  {
+   "title": "Před podstatným jménem — *¿qué?*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Stojí-li hned za tázacím slovem podstatné jméno, říká se obvykle *qué*, i když se česky ptáme „který?“. *qué* se nemění. Předložka stojí před ním: *¿en qué…?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué color te gusta más?",
+       "Která barva se ti líbí nejvíc?"
+      ],
+      [
+       "¿Qué día viene la abuela?",
+       "Který den přijde babička?"
+      ],
+      [
+       "¿En qué planta vives?",
+       "Ve kterém patře bydlíš?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡qué…!* — jak…!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Za *qué* se klade přídavné jméno nebo slovo jako *bien* a *tarde*. Potom následuje sloveso."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué altos son los árboles!",
+       "Jak vysoké jsou ty stromy!"
+      ],
+      [
+       "¡Qué bien cantas!",
+       "Jak dobře zpíváš!"
+      ],
+      [
+       "¡Qué tarde es!",
+       "To už je ale pozdě!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Za *qué* může být i podstatné jméno. Má-li u sebe přídavné jméno, dává se mezi ně často *más*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué frío!",
+       "To je ale zima!"
+      ],
+      [
+       "¡Qué suerte tienes!",
+       "Ty máš ale štěstí!"
+      ],
+      [
+       "¡Qué flores más bonitas!",
+       "To jsou ale krásné květiny!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Hotová zvolání, která uslyšíš často:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "¡Qué bien!",
+       "To je skvělé!"
+      ],
+      [
+       "¡Qué pena!",
+       "To je škoda!"
+      ],
+      [
+       "¡Qué rico!",
+       "To je dobrota!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Španělština tu rozlišuje podobně jako čeština „kolik“ a „jak“. Ptáš-li se na počet nebo množství, řekni *cuánto*, *cuánta*, *cuántos*, *cuántas*. Podivuješ-li se nějaké vlastnosti, řekni *qué*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuántos años tienes?",
+       "Kolik je ti let?"
+      ],
+      [
+       "¡Qué alto eres!",
+       "Jak jsi vysoký!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Když se ptáme na osobu slovem „kdo?“, říká se *¿quién?*: *¿Quién canta?* — Kdo zpívá?"
+    },
+    {
+     "t": "text",
+     "s": "V otázkách a zvoláních se *qué*, *cuál* a *cuánto* píší s přízvukovým znaménkem."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Který je tvůj dům?",
+       "¿Cuál es tu casa?"
+      ],
+      [
+       "Které jsou tvoje klíče?",
+       "¿Cuáles son tus llaves?"
+      ],
+      [
+       "Jakou písničku zpíváš?",
+       "¿Qué canción cantas?"
+      ],
+      [
+       "Jaké je tvoje telefonní číslo?",
+       "¿Cuál es tu número de teléfono?"
+      ],
+      [
+       "Kterého (psa) chceš radši — velkého, nebo malého?",
+       "¿Cuál prefieres, el grande o el pequeño?"
+      ],
+      [
+       "Jak malý je ten dům!",
+       "¡Qué pequeña es la casa!"
+      ],
+      [
+       "Jak dobře kreslíš!",
+       "¡Qué bien dibujas!"
+      ],
+      [
+       "To je ale krásná zahrada! (s *más*)",
+       "¡Qué jardín más bonito!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 20. lekci"
+}

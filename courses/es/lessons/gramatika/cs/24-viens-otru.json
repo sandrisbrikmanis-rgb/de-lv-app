@@ -1,0 +1,267 @@
+{
+ "id": "pageEachOther",
+ "title": "Navzájem; neříká se, kdo to dělá",
+ "subtitle": "se abrazan, se vende, se habla",
+ "intro": "Slůvko „se“ může znamenat i „navzájem“, podobně jako české „se“ a „si“. Lze jím také říct, co se děje, aniž bychom jmenovali toho, kdo to dělá.",
+ "sections": [
+  {
+   "title": "Další dva významy *se*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Je-li činitelů víc, může *se* znamenat „navzájem“. Není-li činitel vůbec jmenován, *se* ukazuje, že to dělá někdo, koho nejmenujeme, nebo lidé obecně."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana y Luis se abrazan.",
+       "Ana a Luis se objímají."
+      ],
+      [
+       "Aquí se vende pan.",
+       "Tady se prodává chléb."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "abrazar",
+       "obejmout, objímat"
+      ],
+      [
+       "besar",
+       "líbat"
+      ],
+      [
+       "conocer → *conozco*",
+       "znát"
+      ],
+      [
+       "mirar",
+       "dívat se"
+      ],
+      [
+       "vender",
+       "prodávat"
+      ],
+      [
+       "fumar",
+       "kouřit"
+      ],
+      [
+       "el español",
+       "španělština"
+      ],
+      [
+       "el nombre",
+       "jméno"
+      ],
+      [
+       "mañana",
+       "zítra"
+      ],
+      [
+       "a menudo",
+       "často"
+      ],
+      [
+       "tarde",
+       "pozdě"
+      ],
+      [
+       "todos los días",
+       "každý den"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Navzájem",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jde nejméně o dva lidi, proto je sloveso v množném čísle a před ním stojí *nos*, *os* nebo *se*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nos abrazamos*",
+       "objímáme se"
+      ],
+      [
+       "*os abrazáis*",
+       "objímáte se"
+      ],
+      [
+       "*se abrazan*",
+       "objímají se"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los amigos se saludan.",
+       "Přátelé se zdraví."
+      ],
+      [
+       "Mañana nos vemos en la escuela.",
+       "Zítra se uvidíme ve škole."
+      ],
+      [
+       "¿Os conocéis?",
+       "Znáte se?"
+      ],
+      [
+       "Pablo y yo nos escribimos cartas.",
+       "Pablo a já si píšeme dopisy."
+      ],
+      [
+       "Las hermanas se ayudan.",
+       "Sestry si pomáhají."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bez *se* jde činnost jen jedním směrem: *Ana abraza a Luis.* — Ana objímá Luise."
+    },
+    {
+     "t": "text",
+     "s": "Někdy se to dá chápat dvojím způsobem: *Se miran.* může být „dívají se jeden na druhého“ nebo „každý se dívá na sebe“. Aby to bylo jasné, přidává se *el uno al otro* (jeden druhého) nebo, jsou-li to dvě ženy, *la una a la otra*: *Se miran el uno al otro.*"
+    }
+   ]
+  },
+  {
+   "title": "Neříká se, kdo to dělá",
+   "b": [
+    {
+     "t": "text",
+     "s": "Česky říkáme „tady se prodává chléb“ a neuvádíme, kdo prodává. Španělsky je to s *se* velmi podobné. Je-li jmenována jedna věc, je sloveso v jednotném čísle, je-li jich víc, v množném čísle."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se vende esta casa.",
+       "Tento dům se prodává."
+      ],
+      [
+       "Aquí se venden manzanas.",
+       "Tady se prodávají jablka."
+      ],
+      [
+       "Aquí se habla español.",
+       "Tady se mluví španělsky."
+      ],
+      [
+       "¿Cómo se dice esto en español?",
+       "Jak se to řekne španělsky?"
+      ],
+      [
+       "¿Cómo se escribe tu nombre?",
+       "Jak se píše tvoje jméno?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pomocí *se puede* + infinitiv se říká, co se smí nebo může dělat, pomocí *no se puede* to, co se nesmí nebo nemůže:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Se puede entrar?",
+       "Smí se vstoupit?"
+      ],
+      [
+       "Aquí no se puede jugar.",
+       "Tady se nesmí hrát."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Existuje i druhý způsob: sloveso v množném čísle bez *se*. Tak se často říká například *dicen que* — říkají, že; říká se, že."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Dicen que el invierno aquí es largo.",
+       "Říká se, že zima je tady dlouhá."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nevynechávej *se*. *Aquí se habla español.* je „tady se mluví španělsky“, ale *Aquí habla español.* znamená „tady mluví (on nebo ona) španělsky“."
+    },
+    {
+     "t": "text",
+     "s": "Dívej se, kolik je věcí: *se vende pan*, ale *se venden libros*."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Bratři si pomáhají.",
+       "Los hermanos se ayudan."
+      ],
+      [
+       "Vídáme se každý den.",
+       "Nos vemos todos los días."
+      ],
+      [
+       "Píšete si často? (přátelům)",
+       "¿Os escribís a menudo?"
+      ],
+      [
+       "Pablo a Ana se líbají.",
+       "Pablo y Ana se besan."
+      ],
+      [
+       "Tady se prodávají květiny.",
+       "Aquí se venden flores."
+      ],
+      [
+       "Tady se nesmí kouřit.",
+       "Aquí no se puede fumar."
+      ],
+      [
+       "Jak se to píše?",
+       "¿Cómo se escribe esto?"
+      ],
+      [
+       "Ve Španělsku se jí pozdě.",
+       "En España se come tarde."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 21. lekci"
+}

@@ -1,0 +1,363 @@
+{
+ "id": "pagePossessives",
+ "title": "Můj, tvůj, jeho",
+ "subtitle": "mi, tu, su, mío",
+ "intro": "Přivlastňovací zájmena ukazují, komu něco patří. Španělština má krátký tvar před podstatným jménem a dlouhý tvar, který může stát samostatně.",
+ "sections": [
+  {
+   "title": "Krátký a dlouhý tvar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mi libro*",
+       "moje kniha",
+       "krátký tvar: před podstatným jménem"
+      ],
+      [
+       "*El libro es mío.*",
+       "Ta kniha je moje.",
+       "dlouhý tvar: podstatné jméno po něm nenásleduje"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano vive en Riga.",
+       "Můj bratr bydlí v Rize."
+      ],
+      [
+       "¿Dónde está tu mochila?",
+       "Kde je tvoje taška?"
+      ],
+      [
+       "Este bolígrafo es mío.",
+       "Tato propiska je moje."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "los padres",
+       "rodiče"
+      ],
+      [
+       "el abrigo",
+       "kabát"
+      ],
+      [
+       "el paraguas",
+       "deštník"
+      ],
+      [
+       "las gafas",
+       "brýle"
+      ],
+      [
+       "la maleta",
+       "kufr"
+      ],
+      [
+       "el vecino, la vecina",
+       "soused, sousedka"
+      ],
+      [
+       "el nombre",
+       "jméno"
+      ],
+      [
+       "nuevo, nueva",
+       "nový, nová"
+      ],
+      [
+       "simpático, simpática",
+       "milý, milá"
+      ],
+      [
+       "¿de quién?",
+       "čí?"
+      ],
+      [
+       "¿cuál?",
+       "který?, jaký?"
+      ],
+      [
+       "los hijos",
+       "děti (synové a dcery); také synové"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mi, tu, su* — před podstatným jménem",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "jedna věc",
+      "více věcí"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mi",
+       "mis"
+      ],
+      [
+       "tú",
+       "tu",
+       "tus"
+      ],
+      [
+       "él / ella",
+       "su",
+       "sus"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "su",
+       "sus"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Koncovka *-s* ukazuje, že věcí je víc, ne že je víc majitelů: *su libro* — jeho, její nebo jejich kniha, *sus libros* — jeho, její nebo jejich knihy."
+    },
+    {
+     "t": "text",
+     "s": "Podle rodu se mění jen *nuestro* a *vuestro* a shodují se s věcí: *nuestro coche*, *nuestra casa*. Člen se před ně neklade: *mi casa*, nikoli *la mi casa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mis padres trabajan mucho.",
+       "Moji rodiče hodně pracují."
+      ],
+      [
+       "Tus amigos son muy simpáticos.",
+       "Tvoji přátelé jsou velmi milí."
+      ],
+      [
+       "Nuestra casa es pequeña.",
+       "Náš dům je malý."
+      ],
+      [
+       "¿Vuestros hijos van a la escuela?",
+       "Chodí vaše děti do školy?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V Mexiku se *vosotros* nepoužívá, a proto se tam místo *vuestro* říká *su*."
+    }
+   ]
+  },
+  {
+   "title": "*su* — jeho, její, jejich nebo Váš",
+   "b": [
+    {
+     "t": "text",
+     "s": "*su* může znamenat mnoho věcí. Význam se většinou pozná z rozhovoru. Když je třeba to říct jasněji, použije se *de él, de ella, de ellos, de usted* nebo se osoba pojmenuje."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Señora García, ¿es este su abrigo?",
+       "Paní García, je tohle Váš kabát?"
+      ],
+      [
+       "Luis y Ana viven aquí. La casa es de ella.",
+       "Luis a Ana bydlí tady. Ten dům patří jí."
+      ],
+      [
+       "El coche de Pablo es nuevo.",
+       "Pablovo auto je nové."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mío, tuyo, suyo* — bez podstatného jména za nimi",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "jedna věc",
+      "více věcí"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mío, mía",
+       "míos, mías"
+      ],
+      [
+       "tú",
+       "tuyo, tuya",
+       "tuyos, tuyas"
+      ],
+      [
+       "él / ella",
+       "suyo, suya",
+       "suyos, suyas"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "suyo, suya",
+       "suyos, suyas"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tyto tvary se shodují s věcí v rodě a čísle: *el abrigo es mío*, *la maleta es mía*, *las gafas son mías*. Po *ser* se člen obvykle neklade."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Es tuyo este paraguas?",
+       "Je tento deštník tvůj?"
+      ],
+      [
+       "Estas llaves no son mías.",
+       "Tyto klíče nejsou moje."
+      ],
+      [
+       "Mi coche es rojo y el tuyo es azul.",
+       "Moje auto je červené a tvoje je modré."
+      ],
+      [
+       "Elena es amiga mía.",
+       "Elena je moje přítelkyně. (jedna z mých přítelkyň)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Se členem to znamená „ten můj, ten tvůj“: *el mío, la mía, los tuyos*. Dlouhý tvar může stát i za podstatným jménem: *un amigo mío* — jeden můj přítel."
+    }
+   ]
+  },
+  {
+   "title": "Komu to patří?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Je-li věc jedna, zeptej se *¿De quién es …?*, je-li jich víc, *¿De quién son …?*. Odpovídá se *Es de* + osoba nebo *Es mío*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿De quién es este abrigo? — Es de mi hermana.",
+       "Čí je tento kabát? — Mé sestry."
+      ],
+      [
+       "¿De quién son estas gafas? — Son mías.",
+       "Čí jsou tyto brýle? — Jsou moje."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "České slovo „svůj“ nemá ve španělštině samostatný protějšek. Říká se *mi, tu, su* podle toho, kdo to dělá: *Busco mi libro.* — Hledám svou knihu. *Pablo busca su libro.* — Pablo hledá svou knihu (nebo knihu někoho jiného — to se pozná z rozhovoru)."
+    },
+    {
+     "t": "text",
+     "s": "U částí těla a oblečení, které má člověk na sobě, se často používá člen, nikoli *mi*: *Levanto la mano.* — Zvedám ruku."
+    },
+    {
+     "t": "text",
+     "s": "Znaménko mění význam: *tu* — tvůj, *tú* — ty; *mi* — můj, *mí* — mě, mně (po předložce: *para mí*)."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Moje sestra pracuje ve škole.",
+       "Mi hermana trabaja en una escuela."
+      ],
+      [
+       "Kde jsou tvoje klíče?",
+       "¿Dónde están tus llaves?"
+      ],
+      [
+       "Naši sousedé jsou milí.",
+       "Nuestros vecinos son simpáticos."
+      ],
+      [
+       "Jaké je tvoje jméno?",
+       "¿Cuál es tu nombre?"
+      ],
+      [
+       "Tento kufr není můj.",
+       "Esta maleta no es mía."
+      ],
+      [
+       "Čí je tato taška?",
+       "¿De quién es esta mochila?"
+      ],
+      [
+       "Je to Pablova taška.",
+       "Es la mochila de Pablo."
+      ],
+      [
+       "María píše své matce.",
+       "María le escribe a su madre."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 20. lekci"
+}

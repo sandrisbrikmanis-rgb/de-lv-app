@@ -1,0 +1,389 @@
+{
+ "id": "pageWeather",
+ "title": "Počasí, hlad",
+ "subtitle": "hace frío, llueve, tengo hambre",
+ "intro": "Česky říkáme „je zima“ a „mám hlad“. Španělština u počasí nepoužívá „být“, ale *hace* (dělá). „Mám hlad“ se tvoří stejně jako v češtině: *tengo* (mám) + podstatné jméno.",
+ "sections": [
+  {
+   "title": "Tři způsoby, jak to říct",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "je zima",
+       "*hace* + podstatné jméno: jaké je počasí"
+      ],
+      [
+       "*llueve*",
+       "prší",
+       "stačí jedno slovo"
+      ],
+      [
+       "*tengo hambre*",
+       "mám hlad",
+       "*tener* + podstatné jméno: jak se člověk cítí"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy hace frío.",
+       "Dnes je zima."
+      ],
+      [
+       "Llueve mucho.",
+       "Hodně prší."
+      ],
+      [
+       "Tengo hambre.",
+       "Mám hlad."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el frío",
+       "zima, chlad"
+      ],
+      [
+       "el calor",
+       "horko, teplo"
+      ],
+      [
+       "el sol",
+       "slunce"
+      ],
+      [
+       "el viento",
+       "vítr"
+      ],
+      [
+       "el tiempo",
+       "čas"
+      ],
+      [
+       "la niebla",
+       "mlha"
+      ],
+      [
+       "llover",
+       "pršet",
+       "*llueve* — prší"
+      ],
+      [
+       "nevar",
+       "sněžit",
+       "*nieva* — sněží"
+      ],
+      [
+       "el invierno",
+       "zima (roční období)"
+      ],
+      [
+       "la nube",
+       "mrak"
+      ],
+      [
+       "el hambre",
+       "hlad (ženský rod)"
+      ],
+      [
+       "la sed",
+       "žízeň"
+      ],
+      [
+       "el sueño",
+       "ospalost"
+      ],
+      [
+       "el miedo",
+       "strach"
+      ],
+      [
+       "la prisa",
+       "spěch"
+      ],
+      [
+       "la razón",
+       "pravda (ve spojení „mít pravdu“); důvod"
+      ],
+      [
+       "frío, fría",
+       "studený, studená"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hace* — jaké je počasí",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "je zima"
+      ],
+      [
+       "*hace calor*",
+       "je horko"
+      ],
+      [
+       "*hace sol*",
+       "svítí slunce"
+      ],
+      [
+       "*hace viento*",
+       "fouká vítr"
+      ],
+      [
+       "*hace buen tiempo*",
+       "je hezky"
+      ],
+      [
+       "*hace mal tiempo*",
+       "je ošklivo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tvar *hace* se tu nemění. *bueno* a *malo* ztrácejí před *tiempo* -o: *buen tiempo*, *mal tiempo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué tiempo hace?",
+       "Jaké je počasí?"
+      ],
+      [
+       "En verano hace mucho calor.",
+       "V létě je velké horko."
+      ],
+      [
+       "Hoy hace sol, pero también hace viento.",
+       "Dnes svítí slunce, ale také fouká vítr."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*llueve*, *nieva*, *hay niebla*",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Pršet“ je *llover*, „sněžit“ je *nevar*. Pro počasí se používá jen jeden tvar: *llueve* (prší), *nieva* (sněží). O mlze a mracích se říká *hay*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llueve y los niños están en casa.",
+       "Prší a děti jsou doma."
+      ],
+      [
+       "En enero nieva mucho.",
+       "V lednu hodně sněží."
+      ],
+      [
+       "Hay niebla en el bosque.",
+       "V lese je mlha."
+      ],
+      [
+       "Hoy hay muchas nubes.",
+       "Dnes je hodně mraků."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*tengo hambre* — mám hlad",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*tener hambre*",
+       "mít hlad"
+      ],
+      [
+       "*tener sed*",
+       "mít žízeň"
+      ],
+      [
+       "*tener sueño*",
+       "být ospalý (chce se mi spát)"
+      ],
+      [
+       "*tener frío*",
+       "cítit zimu (je mi zima)"
+      ],
+      [
+       "*tener calor*",
+       "cítit horko (je mi horko)"
+      ],
+      [
+       "*tener miedo*",
+       "mít strach, bát se"
+      ],
+      [
+       "*tener prisa*",
+       "spěchat, mít naspěch"
+      ],
+      [
+       "*tener razón*",
+       "mít pravdu"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Časuje se jen *tener*: *tengo, tienes, tiene* … Slovo za ním se nemění: muž, žena i víc lidí říkají totéž."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños tienen hambre.",
+       "Děti mají hlad."
+      ],
+      [
+       "¿Tienes sed?",
+       "Máš žízeň?"
+      ],
+      [
+       "María tiene frío.",
+       "Maríi je zima."
+      ],
+      [
+       "Tenemos prisa.",
+       "Spěcháme."
+      ],
+      [
+       "Elena tiene razón.",
+       "Elena má pravdu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Velmi“ je tu *mucho* nebo *mucha*, nikoli *muy*, protože *frío*, *hambre*, *sed* jsou podstatná jména, podobně jako v českém „velký hlad“."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mucho*",
+       "*frío, calor, sol, viento, sueño, miedo*"
+      ],
+      [
+       "*mucha*",
+       "*hambre, sed, prisa, razón*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo mucho sueño.",
+       "Jsem velmi ospalý."
+      ],
+      [
+       "Pablo tiene mucha sed.",
+       "Pablo má velkou žízeň."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Zima“ a „studený“ se španělsky vyjadřují třemi způsoby. Dívej se, komu je zima nebo co je studené:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En la montaña hace frío.",
+       "Na horách je zima. (počasí)"
+      ],
+      [
+       "Tengo frío.",
+       "Je mi zima. (člověk cítí chlad)"
+      ],
+      [
+       "La sopa está fría.",
+       "Polévka je studená. (věc)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Soy frío* neznamená „je mi zima“: tak se mluví o člověku, který je k ostatním chladný."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dnes je horko.",
+       "Hoy hace calor."
+      ],
+      [
+       "V zimě je velká zima.",
+       "En invierno hace mucho frío."
+      ],
+      [
+       "Prší a fouká vítr.",
+       "Llueve y hace viento."
+      ],
+      [
+       "Mám velký hlad.",
+       "Tengo mucha hambre."
+      ],
+      [
+       "Spěcháte? (přátelům)",
+       "¿Tenéis prisa?"
+      ],
+      [
+       "Dědečkovi se chce spát.",
+       "El abuelo tiene sueño."
+      ],
+      [
+       "Máš pravdu.",
+       "Tienes razón."
+      ],
+      [
+       "Voda je studená.",
+       "El agua está fría."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 20. lekci"
+}

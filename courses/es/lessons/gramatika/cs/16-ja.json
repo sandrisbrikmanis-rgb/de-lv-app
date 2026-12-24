@@ -1,0 +1,263 @@
+{
+ "id": "pageIf",
+ "title": "Jestli",
+ "subtitle": "si + tagadne",
+ "intro": "Pomocí *si* se vyjadřuje podmínka: jestli bude čas, jestli chceš, jestli bude pršet. Po *si* se používá běžný přítomný čas, i když jde o budoucnost.",
+ "sections": [
+  {
+   "title": "Krátký přehled",
+   "b": [
+    {
+     "t": "text",
+     "s": "*si* + přítomný čas a ve druhé části přítomný čas, budoucí čas nebo rozkaz."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si quieres, te ayudo.",
+       "Jestli chceš, pomůžu ti."
+      ],
+      [
+       "Si llueve, jugamos en casa.",
+       "Jestli bude pršet, budeme si hrát doma."
+      ],
+      [
+       "Si tienes tiempo, ven.",
+       "Jestli máš čas, přijď."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el tiempo",
+       "čas"
+      ],
+      [
+       "llueve",
+       "prší"
+      ],
+      [
+       "hace frío",
+       "je zima"
+      ],
+      [
+       "mañana",
+       "zítra"
+      ],
+      [
+       "el hambre",
+       "hlad"
+      ],
+      [
+       "tener hambre",
+       "mít hlad"
+      ],
+      [
+       "la sed",
+       "žízeň"
+      ],
+      [
+       "tener sed",
+       "mít žízeň"
+      ],
+      [
+       "tarde",
+       "pozdě"
+      ],
+      [
+       "llegar tarde",
+       "přijít pozdě"
+      ],
+      [
+       "saber",
+       "vědět"
+      ],
+      [
+       "no sé",
+       "nevím"
+      ],
+      [
+       "entender (entiendo)",
+       "rozumět (rozumím)"
+      ],
+      [
+       "quédate",
+       "zůstaň"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Po *si* — přítomný čas, ne budoucí",
+   "b": [
+    {
+     "t": "text",
+     "s": "Česky říkáme „jestli bude pršet“, „jestli bude“. Španělsky se v takových větách po *si* budoucí čas nepoužívá."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "jestli bude pršet",
+       "*si llueve*"
+      ],
+      [
+       "jestli budeš mít čas",
+       "*si tienes tiempo*"
+      ],
+      [
+       "jestli přijdou",
+       "*si vienen*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si mañana hace frío, no vamos al lago.",
+       "Jestli bude zítra zima, nepůjdeme k jezeru."
+      ],
+      [
+       "Si estás enfermo, quédate en casa.",
+       "Jestli jsi nemocný, zůstaň doma."
+      ],
+      [
+       "Puedes coger una manzana si tienes hambre.",
+       "Můžeš si vzít jablko, jestli máš hlad."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Začíná-li věta slovem *si*, píše se za touto částí čárka. Stojí-li *si* uprostřed, čárka se obvykle nepíše."
+    },
+    {
+     "t": "text",
+     "s": "Tady jde o to, co se opravdu může stát. Pro větu „kdybych měl auto“ jsou potřeba jiné tvary a ty se na této stránce neučíme."
+    }
+   ]
+  },
+  {
+   "title": "*por si* a *si no*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*por si* — pro případ, že; co kdyby. I po *por si* se může použít běžný přítomný čas."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo el gorro por si hace frío.",
+       "Beru si čepici pro případ, že bude zima."
+      ],
+      [
+       "Lleva agua por si tienes sed.",
+       "Vezmi si s sebou vodu pro případ, že budeš mít žízeň."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*si no* — jestli ne, jinak. Píše se dvěma slovy. *sino* jedním slovem znamená „ale“ (ne to, ale něco jiného)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si no quieres la sopa, come pan.",
+       "Jestli nechceš polévku, jez chléb."
+      ],
+      [
+       "Corre; si no, llegamos tarde.",
+       "Utíkej, jinak přijdeme pozdě."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*si* — i „jestli“ v nepřímé otázce",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po „nevím“, „ptát se“ a podobných slovech znamená *si* „jestli, zda“. České „jestli“ má také oba významy."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé si Ana está en casa.",
+       "Nevím, jestli je Ana doma."
+      ],
+      [
+       "¿Sabes si hay pan?",
+       "Víš, jestli tu je chléb?"
+      ],
+      [
+       "El profesor pregunta si entendemos el libro.",
+       "Učitel se ptá, jestli rozumíme knize."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V běžné otázce se *si* neříká: *¿Vienes?* — Přijdeš?"
+    },
+    {
+     "t": "text",
+     "s": "Pozor na znaménko: *sí* — ano, *si* — jestli, zda."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jestli chceš, můžeš jít se mnou.",
+       "Si quieres, puedes venir conmigo."
+      ],
+      [
+       "Jestli bude zítra pršet, zůstanu doma.",
+       "Si mañana llueve, me quedo en casa."
+      ],
+      [
+       "Jestli budu mít čas, napíšu ti dopis.",
+       "Si tengo tiempo, te escribo una carta."
+      ],
+      [
+       "Otevři okno, jestli můžeš.",
+       "Abre la ventana si puedes."
+      ],
+      [
+       "Nevím, jestli Pablo dnes přijde.",
+       "No sé si Pablo viene hoy."
+      ],
+      [
+       "Beru vodu pro případ, že děti budou mít žízeň.",
+       "Cojo agua por si los niños tienen sed."
+      ],
+      [
+       "Jestli nerozumíš, zeptej se učitele.",
+       "Si no entiendes, pregunta al profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 21. lekci"
+}

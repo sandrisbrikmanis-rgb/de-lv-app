@@ -1,0 +1,388 @@
+{
+ "id": "pageTime",
+ "title": "Hodiny a čas",
+ "subtitle": "¿Qué hora es? ¿A qué hora?",
+ "intro": "Tady se naučíš říct, kolik je hodin, v kolik hodin se něco děje a za jak dlouho to bude.",
+ "sections": [
+  {
+   "title": "Dvě hlavní otázky",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿Qué hora es?*",
+       "Kolik je hodin?",
+       "odpovídá se *es la* … nebo *son las* …"
+      ],
+      [
+       "*¿A qué hora?*",
+       "V kolik hodin?",
+       "odpovídá se *a la* … nebo *a las* …"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué hora es? — Son las cinco.",
+       "Kolik je hodin? — Je pět."
+      ],
+      [
+       "¿A qué hora cenas? — A las ocho.",
+       "V kolik hodin večeříš? — V osm."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la hora",
+       "hodina; čas na hodinách"
+      ],
+      [
+       "el minuto",
+       "minuta"
+      ],
+      [
+       "el cuarto",
+       "čtvrt, čtvrtina"
+      ],
+      [
+       "media",
+       "půl"
+      ],
+      [
+       "once",
+       "jedenáct"
+      ],
+      [
+       "doce",
+       "dvanáct"
+      ],
+      [
+       "veinte",
+       "dvacet"
+      ],
+      [
+       "la mañana",
+       "ráno, dopoledne"
+      ],
+      [
+       "el mediodía",
+       "poledne"
+      ],
+      [
+       "la tarde",
+       "odpoledne"
+      ],
+      [
+       "la noche",
+       "večer, noc"
+      ],
+      [
+       "la medianoche",
+       "půlnoc"
+      ],
+      [
+       "el lunes",
+       "v pondělí"
+      ],
+      [
+       "el sábado",
+       "v sobotu"
+      ],
+      [
+       "estudiar",
+       "učit se"
+      ],
+      [
+       "la reunión",
+       "schůze, schůzka"
+      ],
+      [
+       "el tren",
+       "vlak"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "empezar (empieza)",
+       "začínat, začít (začíná)"
+      ],
+      [
+       "cenar",
+       "večeřet"
+      ],
+      [
+       "llamar",
+       "zavolat"
+      ],
+      [
+       "dormir",
+       "spát"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kolik je hodin?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jedna hodina je *es la una*, u ostatních hodin se říká *son las*. Člen *la, las* je potřeba, protože se myslí *la hora, las horas*."
+    },
+    {
+     "t": "text",
+     "s": "Do půl se minuty přičítají pomocí *y*. Po půl se odečítají od následující hodiny pomocí *menos*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Es la una.*",
+       "Je jedna hodina.",
+       "1.00"
+      ],
+      [
+       "*Son las dos.*",
+       "Jsou dvě hodiny.",
+       "2.00"
+      ],
+      [
+       "*Son las dos y diez.*",
+       "Jsou dvě hodiny a deset minut.",
+       "2.10"
+      ],
+      [
+       "*Son las dos y cuarto.*",
+       "Je čtvrt na tři.",
+       "2.15"
+      ],
+      [
+       "*Son las dos y media.*",
+       "Je půl třetí.",
+       "2.30"
+      ],
+      [
+       "*Son las tres menos cuarto.*",
+       "Je tři čtvrtě na tři.",
+       "2.45"
+      ],
+      [
+       "*Son las tres menos cinco.*",
+       "Je za pět minut tři.",
+       "2.55"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V Mexiku se místo *menos* často používá *para*: *cuarto para las tres* — tři čtvrtě na tři."
+    }
+   ]
+  },
+  {
+   "title": "V kolik hodin?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Před hodinu se klade *a*: *a la una*, *a las dos*. Část dne se za hodinu připojuje pomocí *de*: *de la mañana, de la tarde, de la noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La reunión es a las cinco de la tarde.",
+       "Schůze je v pět hodin odpoledne."
+      ],
+      [
+       "El tren sale a las siete y media de la mañana.",
+       "Vlak odjíždí v půl osmé ráno."
+      ],
+      [
+       "La película empieza a las nueve menos cuarto.",
+       "Film začíná ve tři čtvrtě na devět."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sobre las seis*",
+       "kolem šesté"
+      ],
+      [
+       "*a mediodía*",
+       "v poledne"
+      ],
+      [
+       "*a medianoche*",
+       "o půlnoci"
+      ],
+      [
+       "*de dos a cuatro*",
+       "od dvou do čtyř"
+      ],
+      [
+       "*desde las dos hasta las cuatro*",
+       "od dvou do čtyř"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ráno, večer, v pondělí",
+   "b": [
+    {
+     "t": "text",
+     "s": "Když se neřekne hodina, používá se *por la mañana, por la tarde, por la noche*. „Dnešní“ část dne se říká bez předložky: *esta tarde, esta noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Por la mañana bebo café.",
+       "Ráno piji kávu."
+      ],
+      [
+       "¿Qué haces esta noche?",
+       "Co děláš dnes večer?"
+      ],
+      [
+       "El sábado por la tarde jugamos en el patio.",
+       "V sobotu odpoledne si hrajeme na dvoře."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Před dny v týdnu se předložka *en* neklade: *el lunes* — v pondělí, *los lunes* — každé pondělí."
+    }
+   ]
+  },
+  {
+   "title": "Za hodinu, před hodinou",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dentro de una hora*",
+       "za hodinu",
+       "počítá se od této chvíle dopředu"
+      ],
+      [
+       "*hace una hora*",
+       "před hodinou",
+       "počítá se od této chvíle zpátky"
+      ],
+      [
+       "*después de la cena*",
+       "po večeři",
+       "po nějaké události"
+      ],
+      [
+       "*antes de comer*",
+       "před jídlem",
+       "před nějakou událostí"
+      ],
+      [
+       "*a partir del lunes*",
+       "od pondělí"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te llamo dentro de diez minutos.",
+       "Zavolám ti za deset minut."
+      ],
+      [
+       "Después de comer, el abuelo duerme una hora.",
+       "Po jídle dědeček hodinu spí."
+      ],
+      [
+       "A partir del lunes trabajo por la tarde.",
+       "Od pondělí pracuji odpoledne."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Česky se u půlhodin i čtvrthodin jmenuje hodina, která teprve přijde: 2.30 je „půl třetí“, 2.15 „čtvrt na tři“. Španělsky se jmenuje hodina, která už odbila: 2.30 je *las dos y media*, nikoli *las tres y media*."
+    },
+    {
+     "t": "text",
+     "s": "Slovo *el reloj* znamená hodiny jako věc. Čas na hodinách je *la hora*."
+    },
+    {
+     "t": "text",
+     "s": "Českému „před“ odpovídají dva výrazy. „Před hodinou“, počítáno od této chvíle, je *hace una hora*, ale „před jídlem“ je *antes de comer*. „Za hodinu“ je *dentro de una hora*, nikoli *después de*."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Je jedna hodina.",
+       "Es la una."
+      ],
+      [
+       "Je půl šesté.",
+       "Son las cinco y media."
+      ],
+      [
+       "Je tři čtvrtě na deset.",
+       "Son las diez menos cuarto."
+      ],
+      [
+       "V kolik hodin začíná film?",
+       "¿A qué hora empieza la película?"
+      ],
+      [
+       "Večeříme v devět hodin večer.",
+       "Cenamos a las nueve de la noche."
+      ],
+      [
+       "Odpoledne María pracuje na zahradě.",
+       "Por la tarde María trabaja en el jardín."
+      ],
+      [
+       "Vlak odjíždí za pět minut.",
+       "El tren sale dentro de cinco minutos."
+      ],
+      [
+       "V pondělí se učím od dvou do čtyř. (každé pondělí; s *de … a*)",
+       "Los lunes estudio de dos a cuatro."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 20. lekci"
+}

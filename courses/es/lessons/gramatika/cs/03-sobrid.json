@@ -1,0 +1,333 @@
+{
+ "id": "pageNow",
+ "title": "Co se děje právě teď",
+ "subtitle": "estoy cantando",
+ "intro": "České „zpívám“ může znamenat „právě teď“ i „obecně“. Španělština má pro to, co se děje v tuto chvíli, zvláštní tvar.",
+ "sections": [
+  {
+   "title": "*estoy cantando* — právě teď zpívám",
+   "b": [
+    {
+     "t": "text",
+     "s": "*estar* + tvar na *-ndo* ukazuje, že děj právě probíhá: začal a ještě neskončil."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué estás haciendo?",
+       "Co (právě) děláš?"
+      ],
+      [
+       "Estoy escribiendo una carta.",
+       "Píšu dopis."
+      ],
+      [
+       "Los niños están jugando en el jardín.",
+       "Děti si hrají na zahradě."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ahora",
+       "teď"
+      ],
+      [
+       "ahora mismo",
+       "právě teď"
+      ],
+      [
+       "todavía",
+       "ještě, stále"
+      ],
+      [
+       "el bebé",
+       "miminko"
+      ],
+      [
+       "las gafas",
+       "brýle"
+      ],
+      [
+       "la cena",
+       "večeře"
+      ],
+      [
+       "dormir",
+       "spát"
+      ],
+      [
+       "llorar",
+       "plakat"
+      ],
+      [
+       "llover",
+       "pršet"
+      ],
+      [
+       "cocinar",
+       "vařit"
+      ],
+      [
+       "buscar",
+       "hledat"
+      ],
+      [
+       "esperar",
+       "čekat"
+      ],
+      [
+       "mis",
+       "moji, mé; svoje"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jak se tvoří?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vezmi *estar* v přítomném čase a přidej druhé slovo: *-ar* → *-ando*, *-er* a *-ir* → *-iendo*. Druhé slovo se nemění podle osoby ani podle rodu."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*estar*",
+      "*cantar*",
+      "*comer*",
+      "*escribir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estoy",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "tú",
+       "estás",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "él / ella",
+       "está",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "nosotros",
+       "estamos",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "vosotros",
+       "estáis",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "ellos / ellas",
+       "están",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "U některých sloves se mění samohláska: e → i, o → u. Kdyby *-iendo* stálo po samohlásce, píše se *-yendo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dormir → *durmiendo*",
+       "spí"
+      ],
+      [
+       "decir → *diciendo*",
+       "říká"
+      ],
+      [
+       "venir → *viniendo*",
+       "přichází"
+      ],
+      [
+       "seguir → *siguiendo*",
+       "sleduje, jde za někým"
+      ],
+      [
+       "leer → *leyendo*",
+       "čte"
+      ],
+      [
+       "oír → *oyendo*",
+       "slyší"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé está durmiendo.",
+       "Miminko spí."
+      ],
+      [
+       "¿Qué estás leyendo?",
+       "Co čteš?"
+      ],
+      [
+       "Está lloviendo.",
+       "Prší."
+      ],
+      [
+       "Ana no está trabajando ahora.",
+       "Ana teď nepracuje."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* stojí před *estar*. Slova *me, te, lo, se* se kladou před *estar*, nebo se připojují na konec; pak se píše přízvukové znaménko: *Lo estoy buscando* nebo *Estoy buscándolo* — hledám to."
+    }
+   ]
+  },
+  {
+   "title": "*canta*, nebo *está cantando*?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis trabaja en una escuela.",
+       "Luis pracuje ve škole. (obecně, je to jeho práce)"
+      ],
+      [
+       "Luis está trabajando.",
+       "Luis pracuje. (právě teď)"
+      ],
+      [
+       "Elena canta muy bien.",
+       "Elena zpívá velmi dobře. (obecně)"
+      ],
+      [
+       "Elena está cantando en la cocina.",
+       "Elena zpívá v kuchyni. (právě teď)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "O této chvíli lze mluvit i v běžném přítomném čase: *¿Qué haces?* — Co děláš? Tvar na *-ndo* tuto chvíli zdůrazňuje."
+    }
+   ]
+  },
+  {
+   "title": "Pořád něco dělat: *seguir* + *-ndo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*seguir* znáš jako „následovat, jít za“. Spolu s *-ndo* znamená „pokračovat, pořád něco dělat“. Stejně se používá *continuar*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño sigue llorando.",
+       "Dítě pořád pláče."
+      ],
+      [
+       "Sigo viviendo en Riga.",
+       "Pořád bydlím v Rize."
+      ],
+      [
+       "El bebé todavía está durmiendo.",
+       "Miminko ještě spí."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Sedět“ a „stát“ se španělsky nevyjadřují tvarem na *-ndo*: *está sentado* — sedí, *está de pie* — stojí."
+    },
+    {
+     "t": "text",
+     "s": "U sloves *ser, estar, tener, querer* a *poder* se i o této chvíli mluví obvykle v běžném přítomném čase: *Ahora tengo tiempo.* — Teď mám čas. Stejně tak *ir* a *venir*: *¿Adónde vas?* — Kam jdeš?"
+    },
+    {
+     "t": "text",
+     "s": "Pro plány do budoucna se tento tvar nepoužívá, i když angličtina to tak dělá. „Zítra pracuji“ je *Mañana trabajo*."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dědeček právě teď spí.",
+       "El abuelo está durmiendo ahora mismo."
+      ],
+      [
+       "Vaříme večeři. (právě teď)",
+       "Estamos cocinando la cena."
+      ],
+      [
+       "S kým mluvíš? (právě teď)",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "María čte knihu. (právě teď)",
+       "María está leyendo un libro."
+      ],
+      [
+       "Hledám své brýle. (právě teď)",
+       "Estoy buscando mis gafas."
+      ],
+      [
+       "Pořád prší. (se *seguir*)",
+       "Sigue lloviendo."
+      ],
+      [
+       "Sedí na zahradě. (oni)",
+       "Están sentados en el jardín."
+      ],
+      [
+       "Čekám na tebe. (právě teď)",
+       "Te estoy esperando."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 19. lekci"
+}

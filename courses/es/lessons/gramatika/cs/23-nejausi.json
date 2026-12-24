@@ -1,0 +1,299 @@
+{
+ "id": "pageAccident",
+ "title": "Neúmyslně: zapomněl jsem, spadlo mi to",
+ "subtitle": "se me ha olvidado, se me cayó",
+ "intro": "Když se něco stane neúmyslně, česky říkáme „spadlo mi to“. Španělsky se to říká velmi podobně a stejně se vyjádří i „zapomněl jsem“.",
+ "sections": [
+  {
+   "title": "„Spadlo mi to“, ne „upustil jsem to“",
+   "b": [
+    {
+     "t": "text",
+     "s": "Říká se *se*, potom *me, te, le* … (mi, ti, mu) a sloveso. Tak se ukazuje, že se něco přihodilo, a ne že to někdo chtěl."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha caído el vaso.",
+       "Spadla mi sklenice."
+      ],
+      [
+       "Se me ha olvidado la llave.",
+       "Zapomněl jsem klíč."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "caerse → *caído*",
+       "spadnout"
+      ],
+      [
+       "olvidarse",
+       "zapomenout"
+      ],
+      [
+       "romperse → *roto*",
+       "rozbít se, zlomit se"
+      ],
+      [
+       "quemarse",
+       "připálit se, spálit se"
+      ],
+      [
+       "acabarse",
+       "dojít, skončit"
+      ],
+      [
+       "ocurrirse",
+       "napadnout (koho)"
+      ],
+      [
+       "ayer",
+       "včera"
+      ],
+      [
+       "las gafas",
+       "brýle"
+      ],
+      [
+       "el móvil",
+       "mobil"
+      ],
+      [
+       "el café",
+       "káva"
+      ],
+      [
+       "la idea",
+       "nápad, myšlenka"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jak se tvoří",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me ha caído*",
+       "spadlo mi to"
+      ],
+      [
+       "*se te ha caído*",
+       "spadlo ti to"
+      ],
+      [
+       "*se le ha caído*",
+       "spadlo mu to, spadlo jí to",
+       "také „Vám“, když se říká *usted*"
+      ],
+      [
+       "*se nos ha caído*",
+       "spadlo nám to"
+      ],
+      [
+       "*se os ha caído*",
+       "spadlo vám to"
+      ],
+      [
+       "*se les ha caído*",
+       "spadlo jim to"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*se* se nemění; mění se *me, te, le* … Zápor *no* se klade úplně na začátek: *No se me ha olvidado.* — Nezapomněl jsem na to."
+    },
+    {
+     "t": "text",
+     "s": "Sloveso se shoduje s věcí, ne s osobou. Jedna věc — *ha*, více věcí — *han*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha roto el plato.",
+       "Rozbil se mi talíř."
+      ],
+      [
+       "Se me han roto los platos.",
+       "Rozbily se mi talíře."
+      ],
+      [
+       "Se te ha olvidado el gorro.",
+       "Zapomněl jsi čepici."
+      ],
+      [
+       "¿Se os han olvidado las llaves?",
+       "Zapomněli jste klíče?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Když se osoba pojmenuje, klade se před ni *a* a *le* nebo *les* zůstává:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A María se le ha caído la cuchara.",
+       "Maríi spadla lžíce."
+      ],
+      [
+       "A los niños se les ha roto el trineo.",
+       "Dětem se rozbily sáně."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Včera: *se me cayó*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pro to, co se stalo včera nebo dřív, se používá minulý čas, do kterého patří *canté* (stránka „Minulý čas“):"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me cayó* — *se me cayeron*",
+       "spadlo mi to",
+       "jedna věc — více věcí"
+      ],
+      [
+       "*se me olvidó* — *se me olvidaron*",
+       "zapomněl jsem to"
+      ],
+      [
+       "*se me rompió* — *se me rompieron*",
+       "rozbilo se mi to"
+      ],
+      [
+       "*se me quemó* — *se me quemaron*",
+       "připálilo se mi to"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer se me cayeron las gafas al agua.",
+       "Včera mi brýle spadly do vody."
+      ],
+      [
+       "El lunes se le olvidó el cuaderno.",
+       "V pondělí zapomněl sešit."
+      ],
+      [
+       "Ayer se nos quemó la sopa.",
+       "Včera se nám připálila polévka."
+      ],
+      [
+       "A la abuela se le rompió el espejo.",
+       "Babičce se rozbilo zrcadlo."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ještě tři časté věty",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha acabado el café.",
+       "Došla mi káva."
+      ],
+      [
+       "Se me ha ocurrido una idea.",
+       "Dostal jsem nápad."
+      ],
+      [
+       "Se me olvidó llamar a Ana.",
+       "Zapomněl jsem zavolat Aně."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "V poslední větě je po *se me olvidó* infinitiv: zapomněl jsem něco udělat."
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pořadí je *se me*, nikoli *me se*."
+    },
+    {
+     "t": "text",
+     "s": "*He roto el plato.* znamená „rozbil jsem talíř“: udělal jsem to já. *Se me ha roto el plato.* znamená „rozbil se mi talíř“: přihodilo se to."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Rozbila se mi sklenice. (před chvílí)",
+       "Se me ha roto el vaso."
+      ],
+      [
+       "Dnes jsem zapomněl sešit. (stalo se mi to)",
+       "Hoy se me ha olvidado el cuaderno."
+      ],
+      [
+       "Včera jí spadl mobil.",
+       "Ayer se le cayó el móvil."
+      ],
+      [
+       "Zapomněl jsi klíč? (dnes; stalo se ti to)",
+       "¿Se te ha olvidado la llave?"
+      ],
+      [
+       "Došlo nám mléko. (před chvílí)",
+       "Se nos ha acabado la leche."
+      ],
+      [
+       "Včera se Luisovi rozbily brýle.",
+       "Ayer a Luis se le rompieron las gafas."
+      ],
+      [
+       "Spadly mi talíře. (před chvílí)",
+       "Se me han caído los platos."
+      ],
+      [
+       "Včera se mi připálil chléb.",
+       "Ayer se me quemó el pan."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po stránce „Minulý čas“"
+}

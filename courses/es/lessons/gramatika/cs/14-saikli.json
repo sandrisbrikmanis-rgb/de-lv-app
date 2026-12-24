@@ -1,0 +1,363 @@
+{
+ "id": "pageConnectors",
+ "title": "Spojky",
+ "subtitle": "por eso, como, aunque, sino",
+ "intro": "Spojky spojují slova a věty. *y*, *o*, *pero* a *porque* už znáš. Tady je několik dalších, které se používají velmi často.",
+ "sections": [
+  {
+   "title": "Krátký přehled",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por eso*",
+       "proto"
+      ],
+      [
+       "*como*",
+       "jelikož, protože",
+       "na začátku věty"
+      ],
+      [
+       "*aunque*",
+       "i když, ačkoli"
+      ],
+      [
+       "*en cambio*",
+       "naopak, zato"
+      ],
+      [
+       "*ni… ni*",
+       "ani… ani"
+      ],
+      [
+       "*no…, sino*",
+       "ne…, ale (nýbrž)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Estoy enfermo, por eso no trabajo.",
+       "Jsem nemocný, proto nepracuji."
+      ],
+      [
+       "Aunque estoy enfermo, trabajo.",
+       "I když jsem nemocný, pracuji."
+      ],
+      [
+       "No tengo ni perro ni gato.",
+       "Nemám ani psa, ani kočku."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hace frío",
+       "je zima"
+      ],
+      [
+       "el tiempo",
+       "čas"
+      ],
+      [
+       "el dinero",
+       "peníze"
+      ],
+      [
+       "caro",
+       "drahý"
+      ],
+      [
+       "barato",
+       "levný"
+      ],
+      [
+       "nuevo",
+       "nový"
+      ],
+      [
+       "cansado",
+       "unavený"
+      ],
+      [
+       "la bici",
+       "kolo"
+      ],
+      [
+       "ir en bici",
+       "jet na kole"
+      ],
+      [
+       "el té",
+       "čaj"
+      ],
+      [
+       "el café",
+       "káva"
+      ],
+      [
+       "beber",
+       "pít"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Důvod: *por eso* a *como*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Stejnou myšlenku lze vyjádřit třemi způsoby. Po *por eso* následuje důsledek, po *como* a *porque* důvod."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace frío, por eso cierro la ventana.",
+       "Je zima, proto zavírám okno."
+      ],
+      [
+       "Como hace frío, cierro la ventana.",
+       "Jelikož je zima, zavírám okno."
+      ],
+      [
+       "Cierro la ventana porque hace frío.",
+       "Zavírám okno, protože je zima."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Když *como* znamená „jelikož“, říká se důvod jako první. Je-li důvod na konci věty, používá se *porque*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Como no tengo coche, voy en bici.",
+       "Jelikož nemám auto, jezdím na kole."
+      ],
+      [
+       "Ana quiere avanzar, por eso estudia mucho.",
+       "Ana chce dělat pokroky, proto se hodně učí."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*como* bez znaménka znamená také „jako“ ve srovnání: *tan alto como yo* — stejně vysoký jako já. V otázce se píše znaménko: *¿Cómo estás?* — Jak se máš?"
+    }
+   ]
+  },
+  {
+   "title": "Protiklad: *aunque* a *en cambio*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *aunque* (i když) se tu používá běžný přítomný čas, protože jde o to, co je skutečně pravda. Část s *aunque* může být na začátku nebo na konci věty."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque la casa es pequeña, nos gusta mucho.",
+       "I když je dům malý, moc se nám líbí."
+      ],
+      [
+       "Luis juega en el patio aunque hace frío.",
+       "Luis si hraje na dvoře, i když je zima."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*aunque* může znamenat také „i kdyby“ a sloveso pak často má jiný tvar. O tom je stránka „Pochybnosti, přání, pocity“."
+    },
+    {
+     "t": "text",
+     "s": "*en cambio* ukazuje protiklad mezi dvěma osobami nebo dvěma věcmi. Odděluje se čárkami a často stojí za tím, co srovnáváme."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano es alto; yo, en cambio, soy bajo.",
+       "Můj bratr je vysoký, já jsem naopak malý."
+      ],
+      [
+       "El coche es caro; la bici, en cambio, es barata.",
+       "Auto je drahé, kolo je naopak levné."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ni… ni* — ani… ani",
+   "b": [
+    {
+     "t": "text",
+     "s": "Stojí-li *ni… ni* za slovesem, musí být před slovesem *no*. Začíná-li věta slovem *ni*, *no* se nepoužívá."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo ni tiempo ni dinero.",
+       "Nemám ani čas, ani peníze."
+      ],
+      [
+       "Hoy no quiero ni leer ni escribir.",
+       "Dnes nechci ani číst, ani psát."
+      ],
+      [
+       "Ni Ana ni Pablo tienen coche.",
+       "Ani Ana, ani Pablo nemají auto."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sino*, nebo *pero*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Obojí se česky dá přeložit slovem „ale“; *sino* odpovídá knižnímu „nýbrž“. *sino* se používá po záporu, když druhá část opravuje první: ne to, ale něco jiného. *pero* nic neopravuje, jen něco dodává."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lápiz no es rojo, sino azul.",
+       "Tužka není červená, ale modrá."
+      ],
+      [
+       "No es mi hermana, sino mi prima.",
+       "Není to moje sestra, ale sestřenice."
+      ],
+      [
+       "El lápiz no es nuevo, pero escribe bien.",
+       "Tužka není nová, ale píše dobře."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Následuje-li po „ale“ další sloveso s osobní koncovkou, říká se *sino que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo no lee, sino que dibuja.",
+       "Pablo nečte, ale kreslí."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*y* → *e*, *o* → *u*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dvě stejné hlásky vedle sebe se těžko vyslovují. Proto se *y* mění na *e*, začíná-li následující slovo hláskou i (*i-* nebo *hi-*), a *o* na *u*, začíná-li hláskou o (*o-* nebo *ho-*)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "padre *e* hijo",
+       "otec a syn"
+      ],
+      [
+       "Ana *e* Inés",
+       "Ana a Inés"
+      ],
+      [
+       "siete *u* ocho",
+       "sedm nebo osm"
+      ],
+      [
+       "mujer *u* hombre",
+       "žena nebo muž"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo e Inés cantan juntos.",
+       "Pablo a Inés zpívají spolu."
+      ],
+      [
+       "El niño tiene siete u ocho años.",
+       "Chlapci je sedm nebo osm let."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Před *hie-* zůstává *y*, protože takové slovo začíná hláskou j: *agua y hielo* — voda a led."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nemám čas, proto si nehraji.",
+       "No tengo tiempo, por eso no juego."
+      ],
+      [
+       "Jelikož jsem unavený, zůstávám doma.",
+       "Como estoy cansado, me quedo en casa."
+      ],
+      [
+       "I když je polévka dobrá, dítě ji nejí.",
+       "Aunque la sopa está buena, el niño no la come."
+      ],
+      [
+       "Nepiji ani čaj, ani kávu.",
+       "No bebo ni té ni café."
+      ],
+      [
+       "Není to pes, ale vlk.",
+       "No es un perro, sino un lobo."
+      ],
+      [
+       "Ana se hodně učí, Luis je naopak líný.",
+       "Ana estudia mucho; Luis, en cambio, es perezoso."
+      ],
+      [
+       "María a Isabel pracují na zahradě.",
+       "María e Isabel trabajan en el jardín."
+      ],
+      [
+       "Dům není velký, ale je světlý.",
+       "La casa no es grande, pero es luminosa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po 21. lekci"
+}

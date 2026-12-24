@@ -1,0 +1,369 @@
+{
+ "id": "pageBecome",
+ "title": "Stát se",
+ "subtitle": "ponerse, quedarse, hacerse, volverse, convertirse en",
+ "intro": "Česky se často říká „stát se“ nebo stačí jedno sloveso, například „zbohatnout“. Španělsky se sloveso vybírá podle toho, co a jak se mění.",
+ "sections": [
+  {
+   "title": "Pět sloves",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ponerse*",
+       "stát se na nějakou dobu",
+       "nálada, vzhled, zdraví"
+      ],
+      [
+       "*quedarse*",
+       "zůstat, stát se po nějaké události",
+       "sám, zticha, slepý"
+      ],
+      [
+       "*hacerse*",
+       "stát se postupně nebo vlastním úsilím",
+       "povolání, bohatý, starý"
+      ],
+      [
+       "*volverse*",
+       "stát se jiným",
+       "mění se povaha, často na dlouhou dobu"
+      ],
+      [
+       "*convertirse en*",
+       "stát se něčím jiným, proměnit se",
+       "velká změna"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña se puso nerviosa.",
+       "Dívka znervózněla."
+      ],
+      [
+       "Mi primo se hizo jardinero.",
+       "Můj bratranec se stal zahradníkem."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Hranice nejsou přesné: někdy se hodí dvě slovesa. Začni příklady a uč se je jako hotové výrazy."
+    },
+    {
+     "t": "text",
+     "s": "V minulém čase se používají často:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me puse*, *se puso*",
+       "stal jsem se, stal se",
+       "ponerse"
+      ],
+      [
+       "*me quedé*, *se quedó*",
+       "zůstal jsem, zůstal",
+       "quedarse"
+      ],
+      [
+       "*me hice*, *se hizo*",
+       "stal jsem se, stal se",
+       "hacerse"
+      ],
+      [
+       "*me volví*, *se volvió*",
+       "stal jsem se, stal se",
+       "volverse"
+      ],
+      [
+       "*me convertí*, *se convirtió*",
+       "proměnil jsem se, proměnil se",
+       "convertirse"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "nervioso, nerviosa",
+       "nervózní"
+      ],
+      [
+       "triste",
+       "smutný, smutná"
+      ],
+      [
+       "solo, sola",
+       "sám, sama"
+      ],
+      [
+       "callado, callada",
+       "zamlklý, zamlklá; zticha"
+      ],
+      [
+       "ciego, ciega",
+       "slepý, slepá"
+      ],
+      [
+       "rico, rica",
+       "bohatý, bohatá"
+      ],
+      [
+       "famoso, famosa",
+       "slavný, slavná"
+      ],
+      [
+       "loco, loca",
+       "bláznivý, bláznivá"
+      ],
+      [
+       "tranquilo, tranquila",
+       "klidný, klidná"
+      ],
+      [
+       "vacío, vacía",
+       "prázdný, prázdná"
+      ],
+      [
+       "el accidente",
+       "nehoda"
+      ],
+      [
+       "el hielo",
+       "led"
+      ],
+      [
+       "el hotel",
+       "hotel"
+      ],
+      [
+       "el pintor",
+       "malíř"
+      ],
+      [
+       "el otoño",
+       "podzim"
+      ],
+      [
+       "con los años",
+       "s přibývajícími lety"
+      ],
+      [
+       "ayer",
+       "včera"
+      ],
+      [
+       "siempre",
+       "vždycky"
+      ],
+      [
+       "tarde",
+       "pozdě"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ponerse* — na nějakou dobu",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *ponerse* následuje přídavné jméno. Shoduje se s osobou: *se puso nervioso*, *se puso nerviosa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Elena se puso muy nerviosa.",
+       "Elena velmi znervózněla."
+      ],
+      [
+       "Luis se ha puesto rojo.",
+       "Luis zčervenal. (doslova: stal se červeným)"
+      ],
+      [
+       "El niño se puso enfermo.",
+       "Dítě onemocnělo."
+      ],
+      [
+       "En otoño siempre me pongo triste.",
+       "Na podzim vždycky zesmutním."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*quedarse* — po nějaké události",
+   "b": [
+    {
+     "t": "text",
+     "s": "Něco se stalo a člověk nebo věc zůstává v tomto stavu. Česky se tu často hodí „zůstat“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El abuelo se quedó solo.",
+       "Dědeček zůstal sám."
+      ],
+      [
+       "La niña se quedó callada.",
+       "Dívka zmlkla."
+      ],
+      [
+       "La casa se ha quedado vacía.",
+       "Dům zůstal prázdný."
+      ],
+      [
+       "Después del accidente, Mario se quedó ciego.",
+       "Po nehodě Mario oslepl."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hacerse* — postupně nebo vlastním úsilím",
+   "b": [
+    {
+     "t": "text",
+     "s": "Hodí se podstatné i přídavné jméno. Před povoláním se člen obvykle neklade."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano se hizo médico.",
+       "Můj bratr se stal lékařem."
+      ],
+      [
+       "El jardinero se hizo rico.",
+       "Zahradník zbohatl."
+      ],
+      [
+       "Ana y Luis se hicieron amigos.",
+       "Ana a Luis se spřátelili."
+      ],
+      [
+       "Se hace tarde.",
+       "Začíná být pozdě."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*volverse* a *convertirse en*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*volverse* se často říká o povaze: člověk se stává jiným, než byl."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mario se ha vuelto muy perezoso.",
+       "Mario hodně zlenivěl."
+      ],
+      [
+       "El molinero se volvió loco.",
+       "Mlynář se zbláznil."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po *convertirse* musí být *en* a podstatné jméno. Někdo nebo něco se tu stává něčím jiným."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El agua se convirtió en hielo.",
+       "Voda se proměnila v led."
+      ],
+      [
+       "La casa vieja se ha convertido en un hotel.",
+       "Ze starého domu se stal hotel."
+      ],
+      [
+       "Goya se convirtió en un pintor famoso.",
+       "Goya se stal slavným malířem."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Chci se stát lékařem“ se nejjednodušeji řekne *Quiero ser médico.*"
+    },
+    {
+     "t": "text",
+     "s": "Někdy je místo „stát se“ samostatné sloveso, stejně jako v češtině: *cansarse* — unavit se, *enfadarse* — rozzlobit se."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "María velmi zesmutněla.",
+       "María se puso muy triste."
+      ],
+      [
+       "Včera Luis onemocněl.",
+       "Ayer Luis se puso enfermo."
+      ],
+      [
+       "Babička zůstala sama.",
+       "La abuela se quedó sola."
+      ],
+      [
+       "Můj bratranec se stal truhlářem.",
+       "Mi primo se hizo carpintero."
+      ],
+      [
+       "Zbohatli. (vlastním úsilím)",
+       "Se hicieron ricos."
+      ],
+      [
+       "S přibývajícími lety se teta stala klidnější. (změnila se její povaha)",
+       "Con los años, la tía se volvió más tranquila."
+      ],
+      [
+       "Ze stodoly se stala škola.",
+       "El granero se ha convertido en una escuela."
+      ],
+      [
+       "Chci se stát učitelem. (nejjednodušeji)",
+       "Quiero ser profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po stránce „Minulý čas“"
+}

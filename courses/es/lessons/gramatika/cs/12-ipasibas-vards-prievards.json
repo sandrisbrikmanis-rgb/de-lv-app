@@ -1,0 +1,306 @@
+{
+ "id": "pageAdjPrep",
+ "title": "Přídavné nebo podstatné jméno s předložkou",
+ "subtitle": "contento con, lleno de, miedo a",
+ "intro": "Svou předložku má i mnoho přídavných jmen a některá podstatná jména. Uč se je dohromady jako jeden výraz.",
+ "sections": [
+  {
+   "title": "Spokojený s, plný čeho, strach z",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Estoy contento con mi trabajo.",
+       "Jsem spokojený se svou prací."
+      ],
+      [
+       "El vaso está lleno de agua.",
+       "Sklenice je plná vody."
+      ],
+      [
+       "Tengo miedo a los lobos.",
+       "Mám strach z vlků."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Přídavné jméno se shoduje jako obvykle, ale předložka se nemění: *contento con*, *contenta con*, *contentos con*."
+    }
+   ]
+  },
+  {
+   "title": "Slovíčka",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el trabajo",
+       "práce"
+      ],
+      [
+       "el ruido",
+       "hluk"
+      ],
+      [
+       "la fruta",
+       "ovoce"
+      ],
+      [
+       "la playa",
+       "pláž"
+      ],
+      [
+       "el lobo",
+       "vlk"
+      ],
+      [
+       "esperar",
+       "čekat"
+      ],
+      [
+       "el examen",
+       "zkouška"
+      ],
+      [
+       "mi",
+       "můj, moje"
+      ],
+      [
+       "su, sus",
+       "jeho, její"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "S předložkami *de* a *con*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*lleno de*",
+       "plný (čeho)"
+      ],
+      [
+       "*orgulloso de*",
+       "hrdý, pyšný na"
+      ],
+      [
+       "*enamorado de*",
+       "zamilovaný do"
+      ],
+      [
+       "*cansado de*",
+       "unavený z; mít dost (čeho)"
+      ],
+      [
+       "*contento con*",
+       "spokojený s"
+      ],
+      [
+       "*enfadado con*",
+       "rozzlobený na"
+      ],
+      [
+       "*amable con*",
+       "laskavý k"
+      ],
+      [
+       "*casado con*",
+       "ženatý s, vdaná za"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre está orgullosa de su hijo.",
+       "Matka je pyšná na svého syna."
+      ],
+      [
+       "Luis está enamorado de Ana.",
+       "Luis je zamilovaný do Any."
+      ],
+      [
+       "Estoy cansado de esperar.",
+       "Už mám dost čekání. (žena říká *cansada*)"
+      ],
+      [
+       "Pablo está enfadado con su hermano.",
+       "Pablo je rozzlobený na svého bratra."
+      ],
+      [
+       "La profesora es amable con todos.",
+       "Učitelka je ke všem laskavá."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "S předložkami *a*, *por* a *para*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*parecido a*",
+       "podobný (komu)"
+      ],
+      [
+       "*acostumbrado a*",
+       "zvyklý na"
+      ],
+      [
+       "*alérgico a*",
+       "alergický na"
+      ],
+      [
+       "*preocupado por*",
+       "ustaraný kvůli"
+      ],
+      [
+       "*famoso por*",
+       "slavný, známý (čím)"
+      ],
+      [
+       "*bueno para*",
+       "dobrý, zdravý pro"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Este perro es parecido a un lobo.",
+       "Tento pes je podobný vlkovi."
+      ],
+      [
+       "Elena está acostumbrada al ruido.",
+       "Elena je zvyklá na hluk."
+      ],
+      [
+       "El niño es alérgico a la leche.",
+       "Chlapec je alergický na mléko."
+      ],
+      [
+       "Mi padre está preocupado por el examen.",
+       "Můj otec je ustaraný kvůli zkoušce."
+      ],
+      [
+       "La fruta es buena para los niños.",
+       "Ovoce je pro děti zdravé."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Podstatné jméno s předložkou",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*miedo a*, *miedo de*",
+       "strach z",
+       "obojí je správně"
+      ],
+      [
+       "*ganas de*",
+       "chuť (co dělat)"
+      ],
+      [
+       "*confianza en*",
+       "důvěra v"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Tato slova se často používají s *tener*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña tiene miedo a los perros.",
+       "Dívka má strach ze psů."
+      ],
+      [
+       "Tengo ganas de ir a la playa.",
+       "Mám chuť jít na pláž."
+      ],
+      [
+       "Tenemos confianza en ti.",
+       "Máme k tobě důvěru."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pozor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Se slovesem *estar* se obvykle říká, jak se člověk cítí nebo v jakém stavu něco je: *estar contento, enfadado, cansado, lleno*. Se slovesem *ser* se říká, jaké vlastnosti má člověk nebo věc: *ser amable, alérgico, famoso, parecido*."
+    },
+    {
+     "t": "text",
+     "s": "Česky je „plný vody“ bez předložky, ale španělsky je předložka nutná: *lleno de*, nikoli *lleno con*."
+    }
+   ]
+  },
+  {
+   "title": "Přelož",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jsem spokojená se svým domem.",
+       "Estoy contenta con mi casa."
+      ],
+      [
+       "Koš je plný jablek.",
+       "La cesta está llena de manzanas."
+      ],
+      [
+       "Otec je pyšný na svou dceru.",
+       "El padre está orgulloso de su hija."
+      ],
+      [
+       "Jsi na mě rozzlobený?",
+       "¿Estás enfadado conmigo?"
+      ],
+      [
+       "Kočka má strach ze psa.",
+       "El gato tiene miedo al perro."
+      ],
+      [
+       "Mám chuť zpívat.",
+       "Tengo ganas de cantar."
+      ],
+      [
+       "Carmen je podobná své sestře. (s *parecido*)",
+       "Carmen es parecida a su hermana."
+      ],
+      [
+       "Babička je ustaraná kvůli dědečkovi.",
+       "La abuela está preocupada por el abuelo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Doporučujeme po stránce „Sloveso s předložkou“"
+}
