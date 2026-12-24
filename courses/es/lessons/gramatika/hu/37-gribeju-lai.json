@@ -1,0 +1,407 @@
+{
+ "id": "pageWishPast",
+ "title": "Azt akartam, hogy te…",
+ "subtitle": "quería que vinieras, ojalá tuviera, como si",
+ "intro": "Az „Azt akarom, hogy te…” oldalon megtanultad a *Quiero que vengas* mondatot. Ha a múltról van szó, vagy ha olyasmit kívánsz, ami a valóságban nincs így, más alakra van szükség: *vinieras*.",
+ "sections": [
+  {
+   "title": "Rövid áttekintés",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero que vengas.",
+       "Azt akarom, hogy eljöjj."
+      ],
+      [
+       "Quería que vinieras.",
+       "Azt akartam, hogy eljöjj."
+      ],
+      [
+       "¡Ojalá tuviera más tiempo!",
+       "Bárcsak több időm lenne!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A *vengas* jelen idejű kötőmód, a *vinieras* múlt idejű kötőmód. A magyarban a múltat csak az első ige mutatja, a második nem változik: „azt akarom, hogy eljöjj”, „azt akartam, hogy eljöjj”. A spanyolban a második ige is megváltozik. A „bárcsak” után a magyarban feltételes mód áll: „lenne”, „tudnám”."
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "quería",
+       "akartam, ő akart"
+      ],
+      [
+       "pidió",
+       "ő kért"
+      ],
+      [
+       "esperaba",
+       "reméltem, ő remélt"
+      ],
+      [
+       "era importante",
+       "fontos volt"
+      ],
+      [
+       "el médico",
+       "orvos"
+      ],
+      [
+       "descansar",
+       "pihenni"
+      ],
+      [
+       "el tiempo",
+       "idő"
+      ],
+      [
+       "más",
+       "több, többet; jobban"
+      ],
+      [
+       "la luz",
+       "fény; lámpa, villany"
+      ],
+      [
+       "apagar → *apagué*",
+       "lekapcsolni → lekapcsoltam"
+      ],
+      [
+       "el jefe",
+       "főnök"
+      ],
+      [
+       "rico, rica",
+       "gazdag"
+      ],
+      [
+       "conocer",
+       "ismerni"
+      ],
+      [
+       "ojalá",
+       "bárcsak, remélhetőleg"
+      ],
+      [
+       "cerca, más cerca",
+       "közel, közelebb"
+      ],
+      [
+       "solo, sola",
+       "egyedül, magányos"
+      ],
+      [
+       "llover",
+       "esni (az eső)"
+      ],
+      [
+       "hace sol",
+       "süt a nap"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hogyan képezzük az alakokat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vedd a múlt idejű *ellos* alakot, hagyd el a végéről a *-ron* részt, és tedd hozzá a *-ra, -ras, -ra, -ramos, -rais, -ran* végződést: *cantaron* → *cantara*, *comieron* → *comiera*. A *yo* és az *él / ella* alakja azonos."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantara",
+       "comiera",
+       "viviera"
+      ],
+      [
+       "tú",
+       "cantaras",
+       "comieras",
+       "vivieras"
+      ],
+      [
+       "él / ella",
+       "cantara",
+       "comiera",
+       "viviera"
+      ],
+      [
+       "nosotros",
+       "cantáramos",
+       "comiéramos",
+       "viviéramos"
+      ],
+      [
+       "vosotros",
+       "cantarais",
+       "comierais",
+       "vivierais"
+      ],
+      [
+       "ellos / ellas",
+       "cantaran",
+       "comieran",
+       "vivieran"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ugyanez a szabály a rendhagyó igékre is érvényes. Nincs kivétel, csak az *ellos* alakot kell tudni. A *nosotros* alakban ékezetet kell írni."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser, ir*",
+      "*tener*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "fuera",
+       "tuviera",
+       "viniera"
+      ],
+      [
+       "tú",
+       "fueras",
+       "tuvieras",
+       "vinieras"
+      ],
+      [
+       "él / ella",
+       "fuera",
+       "tuviera",
+       "viniera"
+      ],
+      [
+       "nosotros",
+       "fuéramos",
+       "tuviéramos",
+       "viniéramos"
+      ],
+      [
+       "vosotros",
+       "fuerais",
+       "tuvierais",
+       "vinierais"
+      ],
+      [
+       "ellos / ellas",
+       "fueran",
+       "tuvieran",
+       "vinieran"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "estar: *estuvieron* → *estuviera*",
+       "lenni"
+      ],
+      [
+       "hacer: *hicieron* → *hiciera*",
+       "csinálni"
+      ],
+      [
+       "poder: *pudieron* → *pudiera*",
+       "tudni (megtenni valamit)"
+      ],
+      [
+       "decir: *dijeron* → *dijera*",
+       "mondani"
+      ],
+      [
+       "saber: *supieron* → *supiera*",
+       "tudni (valamit)"
+      ],
+      [
+       "dormir: *durmieron* → *durmiera*",
+       "aludni"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Könyvekben *-se* végű alakokat is látsz majd: *cantase*, *tuviese*. Ezek ugyanazt jelentik. Beszédben elég a *-ra*."
+    }
+   ]
+  },
+  {
+   "title": "Azt akartam, hogy…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ugyanazok után a kifejezések után, amelyeket jelen időben a *venga* követ (*querer que*, *pedir que*, *esperar que*, *es importante que*), múlt időben általában *viniera* áll. Nézd az első igét: *quiero* → *vengas*, *quería* → *vinieras*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quería que los niños durmieran.",
+       "Az anya azt akarta, hogy a gyerekek aludjanak."
+      ],
+      [
+       "Pablo me pidió que le ayudara.",
+       "Pablo megkért, hogy segítsek neki."
+      ],
+      [
+       "El médico me aconsejó que descansara.",
+       "Az orvos azt tanácsolta nekem, hogy pihenjek."
+      ],
+      [
+       "Era importante que Ana lo supiera.",
+       "Fontos volt, hogy Ana tudja ezt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ugyanígy van a *para que* és az *antes de que* után is, ha a múltról beszélünk:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Apagué la luz para que el niño durmiera.",
+       "Lekapcsoltam a lámpát, hogy a gyerek aludjon."
+      ],
+      [
+       "Llegamos a casa antes de que lloviera.",
+       "Hazaértünk, mielőtt eleredt az eső."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡Ojalá tuviera!* — bárcsak lenne nekem!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Az *ojalá venga* azt fejezi ki, hogy reméled: így lesz. Az *ojalá viniera* azt, hogy ez nincs így, vagy aligha lesz így."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga sol mañana!",
+       "Remélhetőleg holnap sütni fog a nap! (ez lehetséges)"
+      ],
+      [
+       "¡Ojalá fuera rico!",
+       "Bárcsak gazdag lennék! (de nem vagyok az)"
+      ],
+      [
+       "¡Ojalá la abuela viviera más cerca!",
+       "Bárcsak közelebb lakna nagymama!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*como si* — mintha",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *como si* után ugyanezt az alakot használjuk akkor is, ha a jelenről van szó. A magyar „mintha” után is más alak áll, mégpedig feltételes mód: „mintha ismerne”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis habla como si fuera el jefe.",
+       "Luis úgy beszél, mintha ő lenne a főnök."
+      ],
+      [
+       "Me saluda como si me conociera.",
+       "Úgy köszön nekem, mintha ismerne."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vigyázz!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ha mindkét cselekvést ugyanaz a személy végzi, múlt időben is elég az alapalak: *Quería venir.* — El akartam jönni."
+    },
+    {
+     "t": "text",
+     "s": "A *sabía que* (tudtam, hogy) és a *vi que* (láttam, hogy) után nem ezt az alakot használjuk: *Sabía que Ana estaba en casa.* — Tudtam, hogy Ana otthon van. A magyarban itt jelen idő áll („van”), a spanyolban viszont múlt idő."
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Azt akartam, hogy segíts nekem.",
+       "Quería que me ayudaras."
+      ],
+      [
+       "A tanár azt akarta, hogy tanuljunk.",
+       "El profesor quería que estudiáramos."
+      ],
+      [
+       "Bárcsak lenne egy kutyám! (de nincs)",
+       "¡Ojalá tuviera un perro!"
+      ],
+      [
+       "Ana úgy énekel, mintha egyedül lenne.",
+       "Ana canta como si estuviera sola."
+      ],
+      [
+       "Kinyitottam az ajtót, hogy kimenjen a macska. (tegnap)",
+       "Abrí la puerta para que saliera el gato."
+      ],
+      [
+       "Fontos volt, hogy eljöjj.",
+       "Era importante que vinieras."
+      ],
+      [
+       "Énekelni akartam.",
+       "Quería cantar."
+      ],
+      [
+       "Bárcsak tudnám! (azt; de nem tudom)",
+       "¡Ojalá lo supiera!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A „Múlt idő: változó alakok”, az „Amikor, hogy, mielőtt” és a „Kétség, kívánság, érzelmek, »még ha«” oldal után ajánlott"
+}

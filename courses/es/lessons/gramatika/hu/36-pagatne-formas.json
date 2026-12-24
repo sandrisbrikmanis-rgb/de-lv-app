@@ -1,0 +1,582 @@
+{
+ "id": "pagePastForms",
+ "title": "Múlt idő: változó alakok",
+ "subtitle": "pidió, durmió, leyó, trajo, resuelto",
+ "intro": "A *canté* és az *he cantado* múlt idejű alakot már ismered. Néhány gyakran használt igében ilyenkor megváltozik egy betű vagy a végződés. Itt megtudod, melyekben és mikor.",
+ "sections": [
+  {
+   "title": "Rövid áttekintés",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana pidió un café.",
+       "Ana kért egy kávét."
+      ],
+      [
+       "El niño leyó el libro.",
+       "A fiú elolvasta a könyvet."
+      ],
+      [
+       "El abuelo trajo manzanas.",
+       "Nagyapa almát hozott."
+      ],
+      [
+       "He resuelto el problema.",
+       "Megoldottam a problémát."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Az első két mondatban csak az *él / ella* és az *ellos / ellas* alak változik. A harmadikban minden személy alakja megváltozik. A negyedikben az *he, has, ha* utáni alak változik."
+    }
+   ]
+  },
+  {
+   "title": "Szavak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pedir",
+       "kérni"
+      ],
+      [
+       "dormir",
+       "aludni"
+      ],
+      [
+       "traer",
+       "hozni, idehozni"
+      ],
+      [
+       "conducir",
+       "vezetni (autót)"
+      ],
+      [
+       "el juego",
+       "játék"
+      ],
+      [
+       "rápido",
+       "gyorsan; gyors"
+      ],
+      [
+       "ayer",
+       "tegnap"
+      ],
+      [
+       "el café",
+       "kávé"
+      ],
+      [
+       "el problema",
+       "probléma"
+      ],
+      [
+       "el ruido",
+       "zaj"
+      ],
+      [
+       "la historia",
+       "történet"
+      ],
+      [
+       "la noticia",
+       "hír"
+      ],
+      [
+       "el paraguas",
+       "esernyő"
+      ],
+      [
+       "traducir",
+       "fordítani (más nyelvre)"
+      ],
+      [
+       "construir",
+       "építeni"
+      ],
+      [
+       "resolver",
+       "megoldani"
+      ],
+      [
+       "morir",
+       "meghalni"
+      ],
+      [
+       "devolver",
+       "visszaadni"
+      ],
+      [
+       "descubrir",
+       "felfedezni"
+      ],
+      [
+       "mal",
+       "rosszul"
+      ],
+      [
+       "el vecino",
+       "szomszéd"
+      ],
+      [
+       "los abuelos",
+       "nagyszülők"
+      ],
+      [
+       "tarde",
+       "késő, későn"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*pidió*, *durmió*: *-ir* végű igék",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ha egy *-ir* végű ige magánhangzója jelen időben megváltozik (*pido*, *duermo*), akkor a *canté* típusú múlt időben csak az *él / ella* és az *ellos / ellas* alakban változik: az *e* helyett *i*, az *o* helyett *u* áll. A többi alak szabályos. Kivétel a *venir* és a *decir*: *vino*, *dijo*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*pedir*",
+      "*dormir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "pedí",
+       "dormí"
+      ],
+      [
+       "tú",
+       "pediste",
+       "dormiste"
+      ],
+      [
+       "él / ella",
+       "pidió",
+       "durmió"
+      ],
+      [
+       "nosotros",
+       "pedimos",
+       "dormimos"
+      ],
+      [
+       "vosotros",
+       "pedisteis",
+       "dormisteis"
+      ],
+      [
+       "ellos / ellas",
+       "pidieron",
+       "durmieron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "sentir → *sintió*, *sintieron*",
+       "ő érzett, ők éreztek"
+      ],
+      [
+       "preferir → *prefirió*, *prefirieron*",
+       "ő jobban szerette, ők jobban szerették"
+      ],
+      [
+       "servir → *sirvió*, *sirvieron*",
+       "ő felszolgált, ők felszolgáltak"
+      ],
+      [
+       "vestirse → *se vistió*, *se vistieron*",
+       "ő felöltözött, ők felöltöztek"
+      ],
+      [
+       "morir → *murió*, *murieron*",
+       "ő meghalt, ők meghaltak"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer dormí bien, pero Ana durmió mal.",
+       "Tegnap jól aludtam, de Ana rosszul aludt."
+      ],
+      [
+       "Los niños pidieron agua.",
+       "A gyerekek vizet kértek."
+      ],
+      [
+       "El perro del vecino murió ayer.",
+       "Tegnap elpusztult a szomszéd kutyája."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cerré*, *conté*: *-ar* és *-er* végű igék",
+   "b": [
+    {
+     "t": "text",
+     "s": "Az *-ar* és az *-er* végű igékben a jelen idejű változás a *canté* típusú múlt időben általában eltűnik: *cierro*, de *cerré*; *cuento*, de *conté*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cerrar: *cierro* → *cerré*",
+       "becsukom → becsuktam"
+      ],
+      [
+       "contar: *cuento* → *conté*",
+       "elmesélem → elmeséltem"
+      ],
+      [
+       "volver: *vuelvo* → *volví*",
+       "visszatérek → visszatértem"
+      ],
+      [
+       "perder: *pierdo* → *perdí*",
+       "elveszítem → elveszítettem"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer cerré la ventana.",
+       "Tegnap becsuktam az ablakot."
+      ],
+      [
+       "La abuela contó una historia.",
+       "Nagymama elmesélt egy történetet."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A leggyakoribb kivétel a *tener*, a *querer* és a *poder*: *tuve*, *tuvo* — nekem volt, neki volt; *quise*, *quiso* — akartam, ő akart; *pude*, *pudo* — tudtam, ő tudott (megtenni valamit)."
+    }
+   ]
+  },
+  {
+   "title": "*leyó*, *oyó*: *y* a magánhangzók között",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ha az *-ió* és az *-ieron* kiejtett magánhangzó után állna, az *i* helyett *y* betűt írunk. Ez is csak az *él / ella* és az *ellos / ellas* alakban történik. A *leer* és az *oír* többi alakjában ékezet van az *í* betűn: *leíste*, *oíste*. A *construir* igében ezekben az alakokban nincs ékezet: *construiste*. Ékezetet csak a *construí* és a *construyó* kap."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*leer*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "leí",
+       "oí"
+      ],
+      [
+       "tú",
+       "leíste",
+       "oíste"
+      ],
+      [
+       "él / ella",
+       "leyó",
+       "oyó"
+      ],
+      [
+       "nosotros",
+       "leímos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "leísteis",
+       "oísteis"
+      ],
+      [
+       "ellos / ellas",
+       "leyeron",
+       "oyeron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "creer → *creyó*, *creyeron*",
+       "ő hitt, ők hittek"
+      ],
+      [
+       "caerse → *se cayó*, *se cayeron*",
+       "ő leesett, ők leestek"
+      ],
+      [
+       "construir → *construyó*, *construyeron*",
+       "ő felépítette, ők felépítették"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los padres leyeron la carta.",
+       "A szülők elolvasták a levelet."
+      ],
+      [
+       "Pablo oyó un ruido en la cocina.",
+       "Pablo zajt hallott a konyhában."
+      ],
+      [
+       "Mi abuelo construyó esta casa.",
+       "Ezt a házat a nagyapám építette."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*traje*, *traduje*: alakok *j* betűvel",
+   "b": [
+    {
+     "t": "text",
+     "s": "A *traer*, a *decir* és a *-ducir* végű igék a *canté* típusú múlt időben minden személyben *j* betűt kapnak. Az *ellos / ellas* alak végződése *-eron*, nem pedig *-ieron*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*traer*",
+      "*conducir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "traje",
+       "conduje"
+      ],
+      [
+       "tú",
+       "trajiste",
+       "condujiste"
+      ],
+      [
+       "él / ella",
+       "trajo",
+       "condujo"
+      ],
+      [
+       "nosotros",
+       "trajimos",
+       "condujimos"
+      ],
+      [
+       "vosotros",
+       "trajisteis",
+       "condujisteis"
+      ],
+      [
+       "ellos / ellas",
+       "trajeron",
+       "condujeron"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Az utolsó betűn itt nincs ékezet: *trajo*, *condujo*. Ugyanilyen az *hizo*, a *tuvo* és a *vino* is."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los abuelos trajeron pan y leche.",
+       "A nagyszülők kenyeret és tejet hoztak."
+      ],
+      [
+       "Ayer conduje yo.",
+       "Tegnap én vezettem."
+      ],
+      [
+       "Elena tradujo la carta.",
+       "Elena lefordította a levelet."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*muerto*, *resuelto*: az *he, has, ha* után",
+   "b": [
+    {
+     "t": "text",
+     "s": "A leggyakoribb kivételek már szerepeltek a „Múlt idő” oldalon. Itt van még néhány."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "morir → *muerto*",
+       "meghalt, halott"
+      ],
+      [
+       "cubrir → *cubierto*",
+       "letakart, befedett"
+      ],
+      [
+       "descubrir → *descubierto*",
+       "felfedezett"
+      ],
+      [
+       "resolver → *resuelto*",
+       "megoldott"
+      ],
+      [
+       "devolver → *devuelto*",
+       "visszaadott"
+      ],
+      [
+       "describir → *descrito*",
+       "leírt (bemutatott)"
+      ],
+      [
+       "leer → *leído*",
+       "olvasott, elolvasott",
+       "ékezettel az *í* betűn"
+      ],
+      [
+       "traer → *traído*",
+       "hozott, idehozott",
+       "ékezettel az *í* betűn"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Has devuelto el libro?",
+       "Visszaadtad a könyvet?"
+      ],
+      [
+       "Hemos leído la noticia.",
+       "Elolvastuk a hírt."
+      ],
+      [
+       "Ana ha traído el paraguas.",
+       "Ana elhozta az esernyőt."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A képzett igék úgy változnak, mint az alapigéjük",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ha egy szóban ismerős igét látsz, általában annak az alakjai érvényesek rá: *tener* → *tuvo*, ezért *mantener* → *mantuvo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "poner → *proponer*: *propuso*",
+       "javasolni: ő javasolt"
+      ],
+      [
+       "tener → *mantener*: *mantuvo*",
+       "fenntartani, megőrizni: ő fenntartott"
+      ],
+      [
+       "hacer → *deshacer*: *deshizo*",
+       "szétszedni, szétbontani: ő szétszedett"
+      ],
+      [
+       "volver → *devolver*: *devolvió*",
+       "visszaadni: ő visszaadott"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis propuso un juego.",
+       "Luis egy játékot javasolt."
+      ],
+      [
+       "Ana devolvió la llave.",
+       "Ana visszaadta a kulcsot."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fordítsd le",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "A gyerekek rosszul aludtak. (tegnap)",
+       "Los niños durmieron mal."
+      ],
+      [
+       "Kenyeret kértem. (tegnap)",
+       "Pedí pan."
+      ],
+      [
+       "María tegnap elolvasta a levelet.",
+       "María leyó la carta ayer."
+      ],
+      [
+       "Tegnap almát hoztak. (ők)",
+       "Ayer trajeron manzanas."
+      ],
+      [
+       "Tegnap elmeséltem egy történetet.",
+       "Ayer conté una historia."
+      ],
+      [
+       "Nagyapa meghallotta a kutyát. (tegnap)",
+       "El abuelo oyó al perro."
+      ],
+      [
+       "Megoldottad a problémát? (ma, mostanában)",
+       "¿Has resuelto el problema?"
+      ],
+      [
+       "A gyerekek gyorsan felöltöztek. (tegnap)",
+       "Los niños se vistieron rápido."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "A „Múlt idő” oldal után ajánlott"
+}
