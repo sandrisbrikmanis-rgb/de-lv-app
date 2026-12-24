@@ -1,0 +1,586 @@
+{
+ "id": "pageSpelling",
+ "title": "Bokstavskifte og aksentteikn",
+ "subtitle": "busqué, cojo, lápices, envío",
+ "intro": "I nokre former skiftar ein bokstav for at lyden skal vere den same. Og eit lite aksentteikn kan endre tydinga av eit ord.",
+ "sections": [
+  {
+   "title": "Lyden blir verande, bokstaven skiftar",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer busqué la llave.",
+       "I går leita eg etter nøkkelen. (*buscar*)"
+      ],
+      [
+       "Cojo una manzana de la cesta.",
+       "Eg tek eit eple frå korga. (*coger*)"
+      ],
+      [
+       "Los lápices son rojos.",
+       "Blyantane er raude. (*el lápiz*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bokstavane *c* og *g* blir uttala annleis framfor *e* og *i* enn framfor *a*, *o* og *u*. Når endinga endrar seg, må derfor nokre gonger også bokstaven framfor skiftast ut. Framfor *e* og *i* skriv ein vanlegvis ikkje *z*, men *c*."
+    }
+   ]
+  },
+  {
+   "title": "Glosar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "buscar",
+       "leite etter"
+      ],
+      [
+       "llegar",
+       "kome, kome fram"
+      ],
+      [
+       "empezar",
+       "byrje"
+      ],
+      [
+       "pagar",
+       "betale"
+      ],
+      [
+       "sacar",
+       "ta ut"
+      ],
+      [
+       "recoger",
+       "rydde bort, samle inn"
+      ],
+      [
+       "proteger",
+       "verne"
+      ],
+      [
+       "seguir",
+       "følgje etter"
+      ],
+      [
+       "enviar",
+       "sende"
+      ],
+      [
+       "continuar",
+       "halde fram"
+      ],
+      [
+       "esquiar",
+       "gå på ski"
+      ],
+      [
+       "el pez",
+       "fisken (levande)"
+      ],
+      [
+       "la vez",
+       "gongen"
+      ],
+      [
+       "el examen",
+       "eksamenen"
+      ],
+      [
+       "el joven",
+       "den unge mannen, ungdommen"
+      ],
+      [
+       "el regalo",
+       "gåva"
+      ],
+      [
+       "el camino",
+       "vegen"
+      ],
+      [
+       "el té",
+       "teen"
+      ],
+      [
+       "la tienda",
+       "butikken"
+      ],
+      [
+       "tarde",
+       "seint"
+      ],
+      [
+       "ayer",
+       "i går"
+      ],
+      [
+       "siempre",
+       "alltid"
+      ],
+      [
+       "nuevo, nueva",
+       "ny"
+      ],
+      [
+       "llorar",
+       "gråte"
+      ],
+      [
+       "el sábado",
+       "laurdag, på laurdag"
+      ],
+      [
+       "las fotos",
+       "bileta, fotografia"
+      ],
+      [
+       "tocar",
+       "røre, ta på"
+      ],
+      [
+       "cambiar",
+       "endre, byte"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Framfor *e*: *busqué*, *llegué*, *empecé*",
+   "b": [
+    {
+     "t": "text",
+     "s": "I fortidsforma *canté* har verb på *-ar* endinga *-é* i *yo*-forma. Når det står *c*, *g* eller *z* framfor, skiftar bokstaven:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "c → qu",
+       "*buscar → busqué*, *sacar → saqué*, *tocar → toqué*"
+      ],
+      [
+       "g → gu",
+       "*llegar → llegué*, *jugar → jugué*, *pagar → pagué*"
+      ],
+      [
+       "z → c",
+       "*empezar → empecé*, *cruzar → crucé*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I dei andre personane byrjar ikkje endinga med *e*, og derfor blir bokstaven ståande:"
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*buscar*",
+      "*llegar*",
+      "*empezar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "busqué",
+       "llegué",
+       "empecé"
+      ],
+      [
+       "tú",
+       "buscaste",
+       "llegaste",
+       "empezaste"
+      ],
+      [
+       "él / ella",
+       "buscó",
+       "llegó",
+       "empezó"
+      ],
+      [
+       "nosotros",
+       "buscamos",
+       "llegamos",
+       "empezamos"
+      ],
+      [
+       "vosotros",
+       "buscasteis",
+       "llegasteis",
+       "empezasteis"
+      ],
+      [
+       "ellos / ellas",
+       "buscaron",
+       "llegaron",
+       "empezaron"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer llegué tarde a la escuela.",
+       "I går kom eg for seint til skulen."
+      ],
+      [
+       "El lunes empecé un libro nuevo.",
+       "På måndag byrja eg på ei ny bok."
+      ],
+      [
+       "El sábado jugué con mi hermano.",
+       "På laurdag leika eg med broren min."
+      ],
+      [
+       "Pagué el pan y salí de la tienda.",
+       "Eg betalte for brødet og gjekk ut av butikken."
+      ],
+      [
+       "Saqué las llaves de la mochila.",
+       "Eg tok nøklane ut av skulesekken."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Det same skiftet finn du også i andre former der endinga byrjar med *e*, til dømes i imperativ: *¡Busque usted!* — Leit! *¡No toques!* — Ikkje rør!"
+    }
+   ]
+  },
+  {
+   "title": "Framfor *o* og *a*: *cojo*, *sigo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Her er det omvendt: Endinga i grunnforma byrjar med *e* eller *i* (*-er*, *-ir*), men i *yo*-forma er endinga *-o*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "g → j",
+       "*coger → cojo*, *recoger → recojo*, *proteger → protejo*"
+      ],
+      [
+       "gu → g",
+       "*seguir → sigo*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I dei andre formene i presens er bokstaven som i grunnforma: *coges, coge*; *sigues, sigue*. Framfor *a* er skiftet det same: *¡No cojas el cuchillo!* — Ikkje ta kniven!"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Recojo los platos de la mesa.",
+       "Eg ryddar tallerkenane av bordet."
+      ],
+      [
+       "Sigo al perro.",
+       "Eg følgjer etter hunden."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "I fleirtal: *lápices*, *jóvenes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ord på *-z* får *-ces* i fleirtal. Det gjeld også adjektiv."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lápiz → los lápices*",
+       "blyant → blyantar"
+      ],
+      [
+       "*la vez → las veces*",
+       "gong → gonger"
+      ],
+      [
+       "*el pez → los peces*",
+       "fisk → fiskar"
+      ],
+      [
+       "*feliz → felices*",
+       "lykkeleg → lykkelege"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I fleirtal ligg trykket vanlegvis på den same vokalen. Derfor kan aksentteiknet forsvinne eller kome til:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la canción → las canciones*",
+       "song → songar",
+       "aksentteiknet forsvinn"
+      ],
+      [
+       "*el joven → los jóvenes*",
+       "ungdom → ungdommar",
+       "aksentteiknet kjem til"
+      ],
+      [
+       "*el examen → los exámenes*",
+       "eksamen → eksamenar",
+       "aksentteiknet kjem til"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En el lago hay muchos peces.",
+       "Det er mange fiskar i innsjøen."
+      ],
+      [
+       "Voy al médico dos veces al año.",
+       "Eg går til legen to gonger i året."
+      ],
+      [
+       "Los jóvenes tienen dos exámenes.",
+       "Ungdommane har to eksamenar."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*envío*, *continúo* — aksentteikn på *í* og *ú*",
+   "b": [
+    {
+     "t": "text",
+     "s": "I nokre verb på *-iar* og *-uar* ligg trykket i presens på *i* eller *u*, og der skriv ein aksentteikn. I formene *nosotros* og *vosotros* ligg trykket på endinga, så *i* og *u* har ikkje aksentteikn."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*enviar*",
+      "*continuar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "envío",
+       "continúo"
+      ],
+      [
+       "tú",
+       "envías",
+       "continúas"
+      ],
+      [
+       "él / ella",
+       "envía",
+       "continúa"
+      ],
+      [
+       "nosotros",
+       "enviamos",
+       "continuamos"
+      ],
+      [
+       "vosotros",
+       "enviáis",
+       "continuáis"
+      ],
+      [
+       "ellos / ellas",
+       "envían",
+       "continúan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy te envío las fotos.",
+       "I dag sender eg deg bileta."
+      ],
+      [
+       "El camino continúa en el bosque.",
+       "Vegen held fram i skogen."
+      ],
+      [
+       "Mi padre esquía muy bien.",
+       "Faren min går svært godt på ski."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Slik er det ikkje med alle desse verba. I *estudiar*, *limpiar* og *cambiar* får *i* ikkje aksentteikn: *estudio*, *limpio*, *cambio*."
+    }
+   ]
+  },
+  {
+   "title": "Aksentteiknet endrar tydinga",
+   "b": [
+    {
+     "t": "text",
+     "s": "Desse orda blir uttala likt eller nesten likt, men tyder ulike ting."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por qué — porque*",
+       "kvifor — fordi"
+      ],
+      [
+       "*qué — que*",
+       "kva, kva for ein — at, som"
+      ],
+      [
+       "*cuándo — cuando*",
+       "når? — når, då"
+      ],
+      [
+       "*sí — si*",
+       "ja — dersom, om"
+      ],
+      [
+       "*él — el*",
+       "han — artikkel"
+      ],
+      [
+       "*tú — tu*",
+       "du — din, di, ditt"
+      ],
+      [
+       "*mí — mi*",
+       "meg (etter preposisjon) — min, mi, mitt"
+      ],
+      [
+       "*té — te*",
+       "te — deg"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué no comes? — Porque no tengo hambre.",
+       "Kvifor et du ikkje? — Fordi eg ikkje er svolten."
+      ],
+      [
+       "Sí, voy si tú vas.",
+       "Ja, eg går dersom du går."
+      ],
+      [
+       "El libro es de él.",
+       "Boka er hans."
+      ],
+      [
+       "Este té es para mí.",
+       "Denne teen er til meg."
+      ],
+      [
+       "No sé cuándo viene Ana.",
+       "Eg veit ikkje når Ana kjem."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I den siste setninga er det ikkje noko spørjeteikn, men spørsmålet er der framleis («når?»), og derfor skriv ein *cuándo*. På same måten: *No sé qué hacer.* — Eg veit ikkje kva eg skal gjere. Slik er det også med *dónde*, *cómo* og *quién*."
+    },
+    {
+     "t": "text",
+     "s": "Ordet *solo* (berre; åleine) treng ikkje aksentteikn i dag. I nokre tekstar ser du framleis *sólo* — «berre»."
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "Aksentteiknet viser også person og tid:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*envío — envió*",
+       "eg sender — han sende"
+      ],
+      [
+       "*busque — busqué*",
+       "leit etter! (De) — eg leita etter"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "I går leita eg etter skriveboka.",
+       "Ayer busqué el cuaderno."
+      ],
+      [
+       "I går byrja eg å arbeide.",
+       "Ayer empecé a trabajar."
+      ],
+      [
+       "Eg tek alltid med lua. (med *coger*)",
+       "Siempre cojo el gorro."
+      ],
+      [
+       "Fiskane er i vatnet.",
+       "Los peces están en el agua."
+      ],
+      [
+       "Eg sender ei gåve til bestemora. (med *enviar*)",
+       "Le envío un regalo a la abuela."
+      ],
+      [
+       "Elevane er lykkelege. (med *ser*)",
+       "Los alumnos son felices."
+      ],
+      [
+       "Kvifor græt du?",
+       "¿Por qué lloras?"
+      ],
+      [
+       "Eg veit ikkje kvar nøkkelen er.",
+       "No sé dónde está la llave."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter sida «Fortid»"
+}

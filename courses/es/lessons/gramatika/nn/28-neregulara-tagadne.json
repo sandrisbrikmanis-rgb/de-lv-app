@@ -1,0 +1,588 @@
+{
+ "id": "pageIrregularPresent",
+ "title": "Eg veit, høyrer, ser: uregelrett presens",
+ "subtitle": "sé, oigo, veo, traigo, conduzco",
+ "intro": "Nokre vanlege verb har uvanlege former i presens. Oftast er det berre *yo*-forma («eg») som er uvanleg.",
+ "sections": [
+  {
+   "title": "Kort oversyn",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé.",
+       "Eg veit ikkje."
+      ],
+      [
+       "No oigo nada.",
+       "Eg høyrer ingenting."
+      ],
+      [
+       "Veo el río.",
+       "Eg ser elva."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Fleire slike *yo*-former kjenner du alt:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hago, pongo, salgo*",
+       "eg gjer, legg, går ut",
+       "dei andre formene er regelrette"
+      ],
+      [
+       "*tengo, vengo, digo*",
+       "eg har, kjem, seier",
+       "også andre former endrar seg: *tienes, vienes, dices*"
+      ],
+      [
+       "*doy, voy, estoy, soy*",
+       "eg gjev, går, er (*estar*), er (*ser*)",
+       "sluttar på *-oy*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "På denne sida lærer du tre grupper til: berre *yo*-forma (*sé, veo, traigo*), *-zco* (*conduzco*) og *-y-* (*huyo, oyes*). Til slutt kjem også to verb for seg sjølve: *oler* og *reír*."
+    }
+   ]
+  },
+  {
+   "title": "Glosar",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "saber",
+       "vite; kunne"
+      ],
+      [
+       "ver",
+       "sjå; sjå på"
+      ],
+      [
+       "traer",
+       "kome med, ta med (hit)"
+      ],
+      [
+       "caer, caerse",
+       "falle"
+      ],
+      [
+       "conocer",
+       "kjenne"
+      ],
+      [
+       "conducir",
+       "køyre (bil)"
+      ],
+      [
+       "traducir",
+       "omsetje"
+      ],
+      [
+       "ofrecer",
+       "tilby"
+      ],
+      [
+       "agradecer",
+       "vere takksam, takke (for noko)"
+      ],
+      [
+       "huir",
+       "flykte"
+      ],
+      [
+       "construir",
+       "byggje"
+      ],
+      [
+       "oír",
+       "høyre"
+      ],
+      [
+       "oler",
+       "lukte"
+      ],
+      [
+       "reír, reírse",
+       "le"
+      ],
+      [
+       "la cena",
+       "middagen (om kvelden)"
+      ],
+      [
+       "la televisión",
+       "fjernsynet, TV-en"
+      ],
+      [
+       "la cama",
+       "senga"
+      ],
+      [
+       "a veces",
+       "nokre gonger, av og til"
+      ],
+      [
+       "nada",
+       "ingenting, ikkje noko"
+      ],
+      [
+       "tu",
+       "din, di, ditt"
+      ],
+      [
+       "mi",
+       "min, mi, mitt"
+      ],
+      [
+       "el ruido",
+       "bråket, støyen"
+      ],
+      [
+       "el ratón",
+       "musa"
+      ],
+      [
+       "el vecino",
+       "naboen"
+      ],
+      [
+       "nadar",
+       "symje"
+      ],
+      [
+       "la ayuda",
+       "hjelpa"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Berre *yo*-forma er uvanleg",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*saber*",
+      "*ver*",
+      "*traer*",
+      "*caer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sé",
+       "veo",
+       "traigo",
+       "caigo"
+      ],
+      [
+       "tú",
+       "sabes",
+       "ves",
+       "traes",
+       "caes"
+      ],
+      [
+       "él / ella",
+       "sabe",
+       "ve",
+       "trae",
+       "cae"
+      ],
+      [
+       "nosotros",
+       "sabemos",
+       "vemos",
+       "traemos",
+       "caemos"
+      ],
+      [
+       "vosotros",
+       "sabéis",
+       "veis",
+       "traéis",
+       "caéis"
+      ],
+      [
+       "ellos / ellas",
+       "saben",
+       "ven",
+       "traen",
+       "caen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar.",
+       "Eg kan symje."
+      ],
+      [
+       "No sé quién canta.",
+       "Eg veit ikkje kven som syng."
+      ],
+      [
+       "No veo mucho la televisión.",
+       "Eg ser ikkje mykje på TV."
+      ],
+      [
+       "Traigo pan para la cena.",
+       "Eg har med brød til middagen."
+      ],
+      [
+       "A veces me caigo de la cama.",
+       "Nokre gonger fell eg ut av senga."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*traer* — ta med eller kome med noko hit, *llevar* — ta med eller bringe noko bort, dit: *Te traigo un vaso de agua.* — Eg kjem med eit glas vatn til deg."
+    }
+   ]
+  },
+  {
+   "title": "*-zco*: *conozco, conduzco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dersom det står ein vokal framfor *-cer* eller *-cir*, sluttar *yo*-forma vanlegvis på *-zco*. Dei andre formene er regelrette. Unntaka *hacer* → *hago* og *decir* → *digo* kjenner du alt."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*conocer*",
+      "*conducir*",
+      "*ofrecer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "conozco",
+       "conduzco",
+       "ofrezco"
+      ],
+      [
+       "tú",
+       "conoces",
+       "conduces",
+       "ofreces"
+      ],
+      [
+       "él / ella",
+       "conoce",
+       "conduce",
+       "ofrece"
+      ],
+      [
+       "nosotros",
+       "conocemos",
+       "conducimos",
+       "ofrecemos"
+      ],
+      [
+       "vosotros",
+       "conocéis",
+       "conducís",
+       "ofrecéis"
+      ],
+      [
+       "ellos / ellas",
+       "conocen",
+       "conducen",
+       "ofrecen"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "traducir → *traduzco*",
+       "eg omset"
+      ],
+      [
+       "agradecer → *agradezco*",
+       "eg takkar"
+      ],
+      [
+       "obedecer → *obedezco*",
+       "eg lyder, eg er lydig (leksjon 16)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Conduces tú o conduzco yo?",
+       "Køyrer du, eller køyrer eg?"
+      ],
+      [
+       "Traduzco una carta.",
+       "Eg omset eit brev."
+      ],
+      [
+       "Te agradezco la ayuda.",
+       "Eg takkar deg for hjelpa."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*conducir* seier ein i Spania. I Mexico heiter «å køyre bil» vanlegvis *manejar*."
+    }
+   ]
+  },
+  {
+   "title": "*sé* eller *conozco*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*saber*",
+       "vite noko; kunne gjere noko"
+      ],
+      [
+       "*conocer*",
+       "kjenne ein person, ein stad eller ein ting"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé dónde vive Ana.",
+       "Eg veit kvar Ana bur."
+      ],
+      [
+       "Conozco a Ana.",
+       "Eg kjenner Ana."
+      ],
+      [
+       "¿Conoces esta ciudad?",
+       "Kjenner du denne byen?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når du nemner ein person etter *conocer*, set du *a* framfor: *Conozco a tu padre.* — Eg kjenner faren din."
+    }
+   ]
+  },
+  {
+   "title": "Med *y*: *huyo, oyes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "I verb på *-uir* og i *oír* kjem det ein *y* framfor endingane *-o, -es, -e, -en*. Formene *nosotros* og *vosotros* har han ikkje. Eit unntak er *yo oigo*. Dette gjeld ikkje *seguir*: *sigo, sigues* (leksjon 16)."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*huir*",
+      "*construir*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huyo",
+       "construyo",
+       "oigo"
+      ],
+      [
+       "tú",
+       "huyes",
+       "construyes",
+       "oyes"
+      ],
+      [
+       "él / ella",
+       "huye",
+       "construye",
+       "oye"
+      ],
+      [
+       "nosotros",
+       "huimos",
+       "construimos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "huis",
+       "construís",
+       "oís"
+      ],
+      [
+       "ellos / ellas",
+       "huyen",
+       "construyen",
+       "oyen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El ratón huye del gato.",
+       "Musa flyktar frå katten."
+      ],
+      [
+       "Mi vecino construye una casa.",
+       "Naboen min byggjer eit hus."
+      ],
+      [
+       "¿Me oyes? — No, no te oigo.",
+       "Høyrer du meg? — Nei, eg høyrer deg ikkje."
+      ],
+      [
+       "Los niños oyen un ruido.",
+       "Borna høyrer bråk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "To til: *huele* og *río*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*oler* blir bøygt som *poder* (o → ue), men i byrjinga av ordet skriv ein *h* framfor *ue*. *reír* blir bøygt som *decir* (e → i), og alle formene har aksentteikn på *í*. I samtalar seier ein ofte *reírse*: *me río*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*oler*",
+      "*reír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huelo",
+       "río"
+      ],
+      [
+       "tú",
+       "hueles",
+       "ríes"
+      ],
+      [
+       "él / ella",
+       "huele",
+       "ríe"
+      ],
+      [
+       "nosotros",
+       "olemos",
+       "reímos"
+      ],
+      [
+       "vosotros",
+       "oléis",
+       "reís"
+      ],
+      [
+       "ellos / ellas",
+       "huelen",
+       "ríen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué bien huele la sopa!",
+       "Så godt suppa luktar!"
+      ],
+      [
+       "Los niños se ríen mucho.",
+       "Borna ler mykje."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ikkje overfør den uvanlege *yo*-forma til andre personar: *conduzco*, men *conduces*; *traigo*, men *traes*."
+    },
+    {
+     "t": "text",
+     "s": "*sé* med aksentteikn er «eg veit», men *se* utan aksentteikn er «seg». *río* er både «eg ler» og «elv»."
+    }
+   ]
+  },
+  {
+   "title": "Omset",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Eg veit ikkje kvar Pablo er.",
+       "No sé dónde está Pablo."
+      ],
+      [
+       "Eg ser to kattar.",
+       "Veo dos gatos."
+      ],
+      [
+       "Eg høyrer deg godt.",
+       "Te oigo bien."
+      ],
+      [
+       "Eg kjem med vatn. (hit; med *traer*)",
+       "Traigo agua."
+      ],
+      [
+       "Eg kjenner ikkje systera di.",
+       "No conozco a tu hermana."
+      ],
+      [
+       "I dag køyrer eg ikkje bil. (med *conducir*, utan ordet «bil»)",
+       "Hoy no conduzco."
+      ],
+      [
+       "Kattane flyktar frå hunden.",
+       "Los gatos huyen del perro."
+      ],
+      [
+       "Vi byggjer eit hus.",
+       "Construimos una casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Tilrådd etter leksjon 21"
+}
