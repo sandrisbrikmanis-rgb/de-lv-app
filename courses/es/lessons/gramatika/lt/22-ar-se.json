@@ -1,0 +1,381 @@
+{
+ "id": "pageReflexive",
+ "title": "Veiksmažodis su se ir be se",
+ "subtitle": "levantar — levantarse, ir — irse",
+ "intro": "Lietuviškai sakome „kelti“ ir „keltis“: pridedama sangrąžos dalelė. Ispaniškai pridedamas mažas žodelis, ir kartais pasikeičia ir reikšmė.",
+ "sections": [
+  {
+   "title": "Kitam ar sau?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Be *se* veiksmas nukreiptas į kitą žmogų arba daiktą. Su *se* jis tenka pačiam veikėjui."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Levanto la silla.",
+       "Aš pakeliu kėdę."
+      ],
+      [
+       "Me levanto.",
+       "Aš atsikeliu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Žodelis keičiasi pagal asmenį: *me, te, se, nos, os, se* (8 pamoka). Žodyne rašoma *levantarse*, o sakinyje sakoma *me levanto, te levantas*. Lietuvių „-s(i)“ visiems asmenims yra ta pati."
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "despertar → *despierto*",
+       "žadinti"
+      ],
+      [
+       "acostar → *acuesto*",
+       "guldyti, migdyti"
+      ],
+      [
+       "lavar",
+       "plauti, prausti"
+      ],
+      [
+       "vestir → *visto*",
+       "rengti"
+      ],
+      [
+       "dormir → *duermo*",
+       "miegoti"
+      ],
+      [
+       "parecer",
+       "atrodyti"
+      ],
+      [
+       "el café",
+       "kavinė (taip pat kava)"
+      ],
+      [
+       "cansado, cansada",
+       "pavargęs, pavargusi"
+      ],
+      [
+       "temprano",
+       "anksti"
+      ],
+      [
+       "tarde",
+       "vėlai, vėlu"
+      ],
+      [
+       "siempre",
+       "visada"
+      ],
+      [
+       "su",
+       "jo, jos; savo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelti — keltis",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*levantar* — *levantarse*",
+       "kelti — keltis"
+      ],
+      [
+       "*sentar* — *sentarse*",
+       "sodinti — sėstis"
+      ],
+      [
+       "*despertar* — *despertarse*",
+       "žadinti — pabusti"
+      ],
+      [
+       "*acostar* — *acostarse*",
+       "guldyti — gultis"
+      ],
+      [
+       "*lavar* — *lavarse*",
+       "plauti, prausti — praustis"
+      ],
+      [
+       "*vestir* — *vestirse*",
+       "rengti — rengtis"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre despierta a los niños.",
+       "Motina žadina vaikus."
+      ],
+      [
+       "Los niños se despiertan.",
+       "Vaikai pabunda."
+      ],
+      [
+       "Acostamos a la niña.",
+       "Mes guldome mergaitę miegoti."
+      ],
+      [
+       "Nos acostamos tarde.",
+       "Mes gulamės vėlai."
+      ],
+      [
+       "Lavo el coche.",
+       "Aš plaunu automobilį."
+      ],
+      [
+       "Me lavo las manos.",
+       "Aš plaunuosi rankas."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Su *se* galima pasakyti ir tai, kad daiktui kas nors nutinka tarsi savaime:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana abre la puerta.",
+       "Ana atidaro duris."
+      ],
+      [
+       "La puerta se abre.",
+       "Durys atsidaro."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kita reikšmė",
+   "b": [
+    {
+     "t": "text",
+     "s": "Šias poras geriau išmokti po vieną: su *se* reikšmė yra kita."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*llamar* — *llamarse*",
+       "šaukti, skambinti — būti vardu"
+      ],
+      [
+       "*ir* — *irse*",
+       "eiti — išeiti"
+      ],
+      [
+       "*dormir* — *dormirse*",
+       "miegoti — užmigti"
+      ],
+      [
+       "*poner* — *ponerse*",
+       "padėti (ką nors kur nors) — apsivilkti, užsidėti"
+      ],
+      [
+       "*quedar con* — *quedarse*",
+       "susitarti susitikti su — pasilikti"
+      ],
+      [
+       "*parecer* — *parecerse a*",
+       "atrodyti — būti panašiam į"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*irse*",
+      "*dormirse*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "me voy",
+       "me duermo"
+      ],
+      [
+       "tú",
+       "te vas",
+       "te duermes"
+      ],
+      [
+       "él / ella",
+       "se va",
+       "se duerme"
+      ],
+      [
+       "nosotros",
+       "nos vamos",
+       "nos dormimos"
+      ],
+      [
+       "vosotros",
+       "os vais",
+       "os dormís"
+      ],
+      [
+       "ellos / ellas",
+       "se van",
+       "se duermen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llamo a mi hermana.",
+       "Aš skambinu savo seseriai."
+      ],
+      [
+       "Mi hermana se llama Elena.",
+       "Mano sesers vardas Elena."
+      ],
+      [
+       "Voy a la escuela.",
+       "Aš einu į mokyklą."
+      ],
+      [
+       "Ya es tarde, me voy.",
+       "Jau vėlu, aš išeinu."
+      ],
+      [
+       "El abuelo duerme.",
+       "Senelis miega."
+      ],
+      [
+       "El abuelo se duerme en el sofá.",
+       "Senelis užmiega ant sofos."
+      ],
+      [
+       "Pongo el gorro en la mesa.",
+       "Aš padedu kepurę ant stalo."
+      ],
+      [
+       "Me pongo el gorro.",
+       "Aš užsidedu kepurę."
+      ],
+      [
+       "Hoy quedo con Pablo en el café.",
+       "Šiandien aš susitinku su Pablu kavinėje."
+      ],
+      [
+       "Hoy me quedo en casa.",
+       "Šiandien aš lieku namuose."
+      ],
+      [
+       "Luis parece cansado.",
+       "Luisas atrodo pavargęs."
+      ],
+      [
+       "Luis se parece a su padre.",
+       "Luisas panašus į savo tėvą."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*comer* ir *comerse*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Prie *comer* ir *beber* žodelis *se* rodo, kad suvalgoma arba išgeriama viskas; lietuviškai tai dažnai parodo priešdėlis: „suvalgyti“, „išgerti“. Žodelis vartojamas tada, kai pasakoma, ką arba kiek."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo come pan.",
+       "Pablas valgo duoną."
+      ],
+      [
+       "Pablo se come todo el pan.",
+       "Pablas suvalgo visą duoną."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lietuvių „-tis“ ne visada reiškia *se*. Be *se* yra *estudiar* (mokytis) ir *esperar* (tikėtis). Ir atvirkščiai: *quedarse* (likti) ir *dormirse* (užmigti) yra su *se*, nors lietuviškai „-tis“ nėra."
+    },
+    {
+     "t": "text",
+     "s": "Ir prie bendraties žodelis keičiasi pagal asmenį: *Quiero irme.* — Aš noriu išeiti. *Tienes que levantarte.* — Tu turi keltis."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Aš pabundu anksti.",
+       "Me despierto temprano."
+      ],
+      [
+       "Tėvas žadina Eleną.",
+       "El padre despierta a Elena."
+      ],
+      [
+       "Kuo tu vardu?",
+       "¿Cómo te llamas?"
+      ],
+      [
+       "Mes išeiname. (su *irse*)",
+       "Nos vamos."
+      ],
+      [
+       "Vaikas užmiega.",
+       "El niño se duerme."
+      ],
+      [
+       "Ar tu šiandien lieki namuose?",
+       "¿Te quedas hoy en casa?"
+      ],
+      [
+       "Ana prausia šunį.",
+       "Ana lava al perro."
+      ],
+      [
+       "Jis visada atsisėda prie lango.",
+       "Siempre se sienta junto a la ventana."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 21 pamokos"
+}

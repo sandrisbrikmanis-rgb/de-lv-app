@@ -1,0 +1,263 @@
+{
+ "id": "pageIf",
+ "title": "Jei",
+ "subtitle": "si + tagadne",
+ "intro": "Su *si* pasakoma sąlyga: jei bus laiko, jei nori, jei lis. Po *si* vartojamas įprastas esamasis laikas, net jei kalbama apie ateitį.",
+ "sections": [
+  {
+   "title": "Trumpa apžvalga",
+   "b": [
+    {
+     "t": "text",
+     "s": "*si* + esamasis laikas, o kitoje dalyje — esamasis laikas, būsimasis laikas arba liepimas."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si quieres, te ayudo.",
+       "Jei nori, aš tau padėsiu."
+      ],
+      [
+       "Si llueve, jugamos en casa.",
+       "Jei lis, mes žaisime namuose."
+      ],
+      [
+       "Si tienes tiempo, ven.",
+       "Jei turi laiko, ateik."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el tiempo",
+       "laikas"
+      ],
+      [
+       "llueve",
+       "lyja"
+      ],
+      [
+       "hace frío",
+       "šalta"
+      ],
+      [
+       "mañana",
+       "rytoj"
+      ],
+      [
+       "el hambre",
+       "alkis"
+      ],
+      [
+       "tener hambre",
+       "būti alkanam"
+      ],
+      [
+       "la sed",
+       "troškulys"
+      ],
+      [
+       "tener sed",
+       "norėti gerti, būti ištroškusiam"
+      ],
+      [
+       "tarde",
+       "vėlu, vėlai"
+      ],
+      [
+       "llegar tarde",
+       "pavėluoti"
+      ],
+      [
+       "saber",
+       "žinoti"
+      ],
+      [
+       "no sé",
+       "aš nežinau"
+      ],
+      [
+       "entender (entiendo)",
+       "suprasti (aš suprantu)"
+      ],
+      [
+       "quédate",
+       "lik, pasilik"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Po *si* — esamasis laikas, o ne būsimasis",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lietuviškai sakome „jei lis“, „jei bus“. Ispaniškai po *si* tokiuose sakiniuose būsimasis laikas nevartojamas."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "jei lis",
+       "*si llueve*"
+      ],
+      [
+       "jei tu turėsi laiko",
+       "*si tienes tiempo*"
+      ],
+      [
+       "jei jie ateis",
+       "*si vienen*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si mañana hace frío, no vamos al lago.",
+       "Jei rytoj bus šalta, mes neisime prie ežero."
+      ],
+      [
+       "Si estás enfermo, quédate en casa.",
+       "Jei sergi, lik namuose."
+      ],
+      [
+       "Puedes coger una manzana si tienes hambre.",
+       "Gali paimti obuolį, jei esi alkanas."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jei sakinys prasideda *si*, po šios dalies rašomas kablelis. Jei *si* yra viduryje, kablelis paprastai nerašomas."
+    },
+    {
+     "t": "text",
+     "s": "Čia kalbama apie tai, kas tikrai gali įvykti. Sakiniui „jei turėčiau automobilį“ reikia kitų formų, ir jų šiame puslapyje nesimokysi."
+    }
+   ]
+  },
+  {
+   "title": "*por si* ir *si no*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*por si* — jei kartais; dėl viso pikto, jei. Ir po *por si* galima vartoti įprastą esamąjį laiką."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo el gorro por si hace frío.",
+       "Aš pasiimu kepurę, jei kartais būtų šalta."
+      ],
+      [
+       "Lleva agua por si tienes sed.",
+       "Pasiimk vandens, jei kartais norėtum gerti."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*si no* — jei ne, kitaip. Rašoma dviem žodžiais. *sino* vienu žodžiu reiškia „o“ (ne tai, o kita)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si no quieres la sopa, come pan.",
+       "Jei nenori sriubos, valgyk duoną."
+      ],
+      [
+       "Corre; si no, llegamos tarde.",
+       "Bėk, kitaip mes pavėluosime."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*si* — taip pat „ar“",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po „aš nežinau“, „klausti“ ir panašių žodžių *si* reiškia „ar“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé si Ana está en casa.",
+       "Aš nežinau, ar Ana yra namuose."
+      ],
+      [
+       "¿Sabes si hay pan?",
+       "Ar tu žinai, ar yra duonos?"
+      ],
+      [
+       "El profesor pregunta si entendemos el libro.",
+       "Mokytojas klausia, ar mes suprantame knygą."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Paprastame klausime „ar“ ispaniškai nesakoma: *¿Vienes?* — Ar tu ateini?"
+    },
+    {
+     "t": "text",
+     "s": "Atkreipk dėmesį į ženklą: *sí* — taip, *si* — jei, ar."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Jei nori, gali eiti su manimi. (su *venir*)",
+       "Si quieres, puedes venir conmigo."
+      ],
+      [
+       "Jei rytoj lis, aš liksiu namuose.",
+       "Si mañana llueve, me quedo en casa."
+      ],
+      [
+       "Jei turėsiu laiko, aš tau parašysiu laišką.",
+       "Si tengo tiempo, te escribo una carta."
+      ],
+      [
+       "Atidaryk langą, jei gali.",
+       "Abre la ventana si puedes."
+      ],
+      [
+       "Aš nežinau, ar Pablas šiandien ateina.",
+       "No sé si Pablo viene hoy."
+      ],
+      [
+       "Aš pasiimu vandens, jei kartais vaikai norėtų gerti.",
+       "Cojo agua por si los niños tienen sed."
+      ],
+      [
+       "Jei nesupranti, klausk mokytojo.",
+       "Si no entiendes, pregunta al profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 21 pamokos"
+}

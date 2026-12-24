@@ -1,0 +1,610 @@
+{
+ "id": "pagePast",
+ "title": "Būtasis laikas",
+ "subtitle": "he cantado, canté, cantaba",
+ "intro": "Ispaniškai apie praeitį dažniausiai kalbama trimis formomis. Lietuviškai irgi turime „dainavau“ ir „dainuodavau“, bet ispanų formos pasirenkamos kiek kitaip.",
+ "sections": [
+  {
+   "title": "Trys būtojo laiko formos",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*he cantado*",
+       "esu dainavęs, dainavau",
+       "veiksmas baigtas, bet susijęs su dabartimi: šiandien, šią savaitę, jau"
+      ],
+      [
+       "*canté*",
+       "dainavau, padainavau",
+       "veiksmas įvyko ir baigėsi: vakar, pirmadienį, praėjusiais metais"
+      ],
+      [
+       "*cantaba*",
+       "dainuodavau; dainavau (anksčiau, paprastai)",
+       "kaip buvo anksčiau, kas kartojosi arba tuo metu dar tęsėsi"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy he comido una manzana.",
+       "Šiandien aš suvalgiau obuolį."
+      ],
+      [
+       "Ayer comí una manzana.",
+       "Vakar aš suvalgiau obuolį."
+      ],
+      [
+       "Antes comía manzanas todos los días.",
+       "Anksčiau aš kasdien valgydavau obuolius."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Lentelėse *usted* turi tą pačią formą kaip *él / ella*, o *ustedes* — kaip *ellos*. *vosotros* sakoma tik Ispanijoje, Meksikoje sakoma *ustedes*."
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ayer",
+       "vakar"
+      ],
+      [
+       "hoy",
+       "šiandien"
+      ],
+      [
+       "ya",
+       "jau"
+      ],
+      [
+       "antes",
+       "anksčiau"
+      ],
+      [
+       "cuando",
+       "kai"
+      ],
+      [
+       "todos los días",
+       "kasdien"
+      ],
+      [
+       "el año pasado",
+       "praėjusiais metais"
+      ],
+      [
+       "el lunes",
+       "pirmadienį"
+      ],
+      [
+       "esta semana",
+       "šią savaitę"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*he cantado* — esu dainavęs",
+   "b": [
+    {
+     "t": "text",
+     "s": "Imk *he, has, ha* … ir pridėk antrąjį žodį: *-ar* → *-ado*, *-er* ir *-ir* → *-ido*. Antrasis žodis nesikeičia: vyras ir moteris sako vienodai."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*haber*",
+      "*cantar*",
+      "*comer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "he",
+       "cantado",
+       "comido"
+      ],
+      [
+       "tú",
+       "has",
+       "cantado",
+       "comido"
+      ],
+      [
+       "él / ella",
+       "ha",
+       "cantado",
+       "comido"
+      ],
+      [
+       "nosotros",
+       "hemos",
+       "cantado",
+       "comido"
+      ],
+      [
+       "vosotros",
+       "habéis",
+       "cantado",
+       "comido"
+      ],
+      [
+       "ellos / ellas",
+       "han",
+       "cantado",
+       "comido"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dažniausios išimtys:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer → *hecho*",
+       "padaryta"
+      ],
+      [
+       "decir → *dicho*",
+       "pasakyta"
+      ],
+      [
+       "escribir → *escrito*",
+       "parašyta"
+      ],
+      [
+       "abrir → *abierto*",
+       "atidaryta"
+      ],
+      [
+       "ver → *visto*",
+       "matyta"
+      ],
+      [
+       "poner → *puesto*",
+       "padėta"
+      ],
+      [
+       "romper → *roto*",
+       "suplėšyta, sulaužyta, sudaužyta"
+      ],
+      [
+       "volver → *vuelto*",
+       "grįžęs"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Has escrito la carta?",
+       "Ar tu parašei laišką?"
+      ],
+      [
+       "Los niños han abierto la ventana.",
+       "Vaikai atidarė langą."
+      ],
+      [
+       "Hoy no hemos estudiado.",
+       "Šiandien mes nesimokėme."
+      ],
+      [
+       "El abuelo ya ha vuelto.",
+       "Senelis jau grįžo."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*he* nuo antrojo žodžio neatskiriama. *no* ir *me, te, lo* eina priekyje: *No lo he visto.* — Aš jo (to) nemačiau."
+    }
+   ]
+  },
+  {
+   "title": "*canté* — įvyko ir baigėsi",
+   "b": [
+    {
+     "t": "text",
+     "s": "Veiksmažodžių, kurie baigiasi *-er* ir *-ir*, galūnės yra vienodos."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "canté",
+       "comí",
+       "viví"
+      ],
+      [
+       "tú",
+       "cantaste",
+       "comiste",
+       "viviste"
+      ],
+      [
+       "él / ella",
+       "cantó",
+       "comió",
+       "vivió"
+      ],
+      [
+       "nosotros",
+       "cantamos",
+       "comimos",
+       "vivimos"
+      ],
+      [
+       "vosotros",
+       "cantasteis",
+       "comisteis",
+       "vivisteis"
+      ],
+      [
+       "ellos / ellas",
+       "cantaron",
+       "comieron",
+       "vivieron"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Atkreipk dėmesį į ženklą: *canto* — aš dainuoju, bet *cantó* — jis dainavo. Formos *cantamos* ir *vivimos* yra tokios pat kaip esamojo laiko."
+    },
+    {
+     "t": "text",
+     "s": "Dažnai vartojami netaisyklingi veiksmažodžiai. Šios *ser* ir *ir* formos yra vienodos: *fui* — aš buvau arba aš nuėjau."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ir, ser*",
+      "*hacer*",
+      "*tener*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "fui",
+       "hice",
+       "tuve"
+      ],
+      [
+       "tú",
+       "fuiste",
+       "hiciste",
+       "tuviste"
+      ],
+      [
+       "él / ella",
+       "fue",
+       "hizo",
+       "tuvo"
+      ],
+      [
+       "nosotros",
+       "fuimos",
+       "hicimos",
+       "tuvimos"
+      ],
+      [
+       "vosotros",
+       "fuisteis",
+       "hicisteis",
+       "tuvisteis"
+      ],
+      [
+       "ellos / ellas",
+       "fueron",
+       "hicieron",
+       "tuvieron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "estar → *estuve*, *estuvo*",
+       "aš buvau, jis buvo"
+      ],
+      [
+       "venir → *vine*, *vino*",
+       "aš atėjau, jis atėjo"
+      ],
+      [
+       "decir → *dije*, *dijo*",
+       "aš pasakiau, jis pasakė (jie pasakė — *dijeron*)"
+      ],
+      [
+       "poner → *puse*, *puso*",
+       "aš padėjau, jis padėjo (ką nors kur nors)"
+      ],
+      [
+       "poder → *pude*, *pudo*",
+       "aš galėjau, jis galėjo"
+      ],
+      [
+       "dar → *di*, *dio*",
+       "aš daviau, jis davė"
+      ],
+      [
+       "ver → *vi*, *vio*",
+       "aš mačiau, jis matė"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer compré pan y leche.",
+       "Vakar aš nupirkau duonos ir pieno."
+      ],
+      [
+       "El niño abrió la puerta y salió.",
+       "Berniukas atidarė duris ir išėjo."
+      ],
+      [
+       "El lunes Pablo fue al bosque.",
+       "Pirmadienį Pablas nuėjo į mišką."
+      ],
+      [
+       "¿Qué hiciste ayer?",
+       "Ką tu vakar veikei?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cantaba* — anksčiau, paprastai",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-ar* → *-aba*, *-er* ir *-ir* → *-ía*. Formos *yo* ir *él / ella* yra vienodos. Netaisyklingi yra tik trys veiksmažodžiai: *ser*, *ir* ir *ver*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantaba",
+       "comía",
+       "vivía"
+      ],
+      [
+       "tú",
+       "cantabas",
+       "comías",
+       "vivías"
+      ],
+      [
+       "él / ella",
+       "cantaba",
+       "comía",
+       "vivía"
+      ],
+      [
+       "nosotros",
+       "cantábamos",
+       "comíamos",
+       "vivíamos"
+      ],
+      [
+       "vosotros",
+       "cantabais",
+       "comíais",
+       "vivíais"
+      ],
+      [
+       "ellos / ellas",
+       "cantaban",
+       "comían",
+       "vivían"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*ver*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "era",
+       "iba",
+       "veía"
+      ],
+      [
+       "tú",
+       "eras",
+       "ibas",
+       "veías"
+      ],
+      [
+       "él / ella",
+       "era",
+       "iba",
+       "veía"
+      ],
+      [
+       "nosotros",
+       "éramos",
+       "íbamos",
+       "veíamos"
+      ],
+      [
+       "vosotros",
+       "erais",
+       "ibais",
+       "veíais"
+      ],
+      [
+       "ellos / ellas",
+       "eran",
+       "iban",
+       "veían"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando era niño, vivía en Madrid.",
+       "Kai buvau vaikas, gyvenau Madride. (moteris sako *niña*)"
+      ],
+      [
+       "El abuelo tenía un perro.",
+       "Senelis turėjo šunį."
+      ],
+      [
+       "La casa era grande y luminosa.",
+       "Namas buvo didelis ir šviesus."
+      ],
+      [
+       "Los niños jugaban en el patio todos los días.",
+       "Vaikai kasdien žaisdavo kieme."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kurią formą pasirinkti?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lietuviškai skirtumą čia parodo „mokiausi“ ir „mokydavausi“, o ispaniškai — skirtingos formos:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer estudié mucho.",
+       "Vakar aš daug mokiausi. (vakar, ir tai baigėsi)"
+      ],
+      [
+       "Antes estudiaba mucho.",
+       "Anksčiau aš daug mokydavausi. (paprastai)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Viename sakinyje gali būti abi: *-aba / -ía* rodo, kas tuo metu tęsėsi (lietuviškai čia paprastai be „-davo“), o *canté* forma — kas per tą laiką įvyko."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Leía un libro cuando llegó mi hermano.",
+       "Aš skaičiau knygą, kai atėjo mano brolis."
+      ],
+      [
+       "Los niños jugaban en el jardín cuando el gato subió al tejado.",
+       "Vaikai žaidė sode, kai katė užlipo ant stogo."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Apie šiandieną ir tai, kas įvyko neseniai, Ispanijoje paprastai sakoma *he comprado*, Meksikoje dažniau *compré*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy he comprado pan.",
+       "Šiandien aš nupirkau duonos. (Ispanijoje)"
+      ],
+      [
+       "Hoy compré pan.",
+       "Šiandien aš nupirkau duonos. (Meksikoje)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vakar aš suvalgiau du obuolius.",
+       "Ayer comí dos manzanas."
+      ],
+      [
+       "Šiandien aš daug dirbau.",
+       "Hoy he trabajado mucho."
+      ],
+      [
+       "Kai buvau vaikas, turėjau katę.",
+       "Cuando era niño, tenía un gato."
+      ],
+      [
+       "Marija atidarė langą. (vakar)",
+       "María abrió la ventana."
+      ],
+      [
+       "Ar tu matei mano brolį? (šiandien)",
+       "¿Has visto a mi hermano?"
+      ],
+      [
+       "Vakar mes nuėjome į mišką.",
+       "Ayer fuimos al bosque."
+      ],
+      [
+       "Anksčiau senelė gyveno name prie ežero.",
+       "Antes la abuela vivía en una casa junto al lago."
+      ],
+      [
+       "Ką jis pasakė? (vakar)",
+       "¿Qué dijo?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 21 pamokos"
+}

@@ -1,0 +1,333 @@
+{
+ "id": "pageNow",
+ "title": "Kas vyksta kaip tik dabar",
+ "subtitle": "estoy cantando",
+ "intro": "Lietuviškai „aš dainuoju“ gali reikšti ir „kaip tik dabar“, ir „apskritai“. Ispaniškai yra speciali forma tam, kas vyksta šią akimirką.",
+ "sections": [
+  {
+   "title": "*estoy cantando* — aš kaip tik dabar dainuoju",
+   "b": [
+    {
+     "t": "text",
+     "s": "*estar* + forma su *-ndo* rodo, kad veiksmas kaip tik dabar vyksta: jis jau prasidėjo ir dar nesibaigė."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué estás haciendo?",
+       "Ką tu (dabar) veiki?"
+      ],
+      [
+       "Estoy escribiendo una carta.",
+       "Aš rašau laišką."
+      ],
+      [
+       "Los niños están jugando en el jardín.",
+       "Vaikai žaidžia sode."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ahora",
+       "dabar"
+      ],
+      [
+       "ahora mismo",
+       "kaip tik dabar"
+      ],
+      [
+       "todavía",
+       "dar, vis dar"
+      ],
+      [
+       "el bebé",
+       "kūdikis"
+      ],
+      [
+       "las gafas",
+       "akiniai"
+      ],
+      [
+       "la cena",
+       "vakarienė"
+      ],
+      [
+       "dormir",
+       "miegoti"
+      ],
+      [
+       "llorar",
+       "verkti"
+      ],
+      [
+       "llover",
+       "lyti"
+      ],
+      [
+       "cocinar",
+       "gaminti valgį"
+      ],
+      [
+       "buscar",
+       "ieškoti"
+      ],
+      [
+       "esperar",
+       "laukti"
+      ],
+      [
+       "mis",
+       "mano; savo (apie kelis daiktus)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kaip ji sudaroma?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Imk *estar* esamąjį laiką ir pridėk antrąjį žodį: *-ar* → *-ando*, *-er* ir *-ir* → *-iendo*. Antrasis žodis nesikeičia nei pagal asmenį, nei pagal giminę."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*estar*",
+      "*cantar*",
+      "*comer*",
+      "*escribir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estoy",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "tú",
+       "estás",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "él / ella",
+       "está",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "nosotros",
+       "estamos",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "vosotros",
+       "estáis",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "ellos / ellas",
+       "están",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kai kurių žodžių keičiasi balsis: e → i, o → u. Jei *-iendo* atsidurtų po balsio, rašoma *-yendo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dormir → *durmiendo*",
+       "miega"
+      ],
+      [
+       "decir → *diciendo*",
+       "sako"
+      ],
+      [
+       "venir → *viniendo*",
+       "ateina"
+      ],
+      [
+       "seguir → *siguiendo*",
+       "seka"
+      ],
+      [
+       "leer → *leyendo*",
+       "skaito"
+      ],
+      [
+       "oír → *oyendo*",
+       "girdi"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé está durmiendo.",
+       "Kūdikis miega."
+      ],
+      [
+       "¿Qué estás leyendo?",
+       "Ką tu skaitai?"
+      ],
+      [
+       "Está lloviendo.",
+       "Lyja."
+      ],
+      [
+       "Ana no está trabajando ahora.",
+       "Ana dabar nedirba."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* eina prieš *estar*. Žodžiai *me, te, lo, se* rašomi prieš *estar* arba prijungiami gale; tada rašomas kirčio ženklas: *Lo estoy buscando* arba *Estoy buscándolo* — aš to ieškau."
+    }
+   ]
+  },
+  {
+   "title": "*canta* ar *está cantando*?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis trabaja en una escuela.",
+       "Luisas dirba mokykloje. (apskritai, tai jo darbas)"
+      ],
+      [
+       "Luis está trabajando.",
+       "Luisas dirba. (kaip tik dabar)"
+      ],
+      [
+       "Elena canta muy bien.",
+       "Elena labai gerai dainuoja. (apskritai)"
+      ],
+      [
+       "Elena está cantando en la cocina.",
+       "Elena dainuoja virtuvėje. (kaip tik dabar)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Apie šią akimirką galima kalbėti ir paprastu esamuoju laiku: *¿Qué haces?* — Ką tu veiki? Forma su *-ndo* šią akimirką pabrėžia."
+    }
+   ]
+  },
+  {
+   "title": "Vis dar daryti: *seguir* + *-ndo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*seguir* pažįsti kaip „sekti“. Kartu su *-ndo* jis reiškia „toliau, vis dar ką nors daryti“. Taip pat vartojamas *continuar*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño sigue llorando.",
+       "Vaikas vis dar verkia."
+      ],
+      [
+       "Sigo viviendo en Riga.",
+       "Aš vis dar gyvenu Rygoje."
+      ],
+      [
+       "El bebé todavía está durmiendo.",
+       "Kūdikis dar miega."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Sėdėti“ ir „stovėti“ ispaniškai nėra forma su *-ndo*: *está sentado* — jis sėdi, *está de pie* — jis stovi."
+    },
+    {
+     "t": "text",
+     "s": "Su *ser, estar, tener, querer* ir *poder* apie tai, kas yra dabar, paprastai sakoma paprastu esamuoju laiku: *Ahora tengo tiempo.* — Dabar aš turiu laiko. Taip pat *ir* ir *venir*: *¿Adónde vas?* — Kur link tu eini?"
+    },
+    {
+     "t": "text",
+     "s": "Kalbant apie ateities planus ši forma nevartojama, nors angliškai taip sakoma. „Rytoj aš dirbu“ yra *Mañana trabajo*."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Senelis kaip tik dabar miega.",
+       "El abuelo está durmiendo ahora mismo."
+      ],
+      [
+       "Mes gaminame vakarienę. (šiuo metu)",
+       "Estamos cocinando la cena."
+      ],
+      [
+       "Su kuo tu kalbi? (šiuo metu)",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "Marija skaito knygą. (šiuo metu)",
+       "María está leyendo un libro."
+      ],
+      [
+       "Aš ieškau savo akinių. (šiuo metu)",
+       "Estoy buscando mis gafas."
+      ],
+      [
+       "Vis dar lyja. (su *seguir*)",
+       "Sigue lloviendo."
+      ],
+      [
+       "Jie sėdi sode.",
+       "Están sentados en el jardín."
+      ],
+      [
+       "Aš tavęs laukiu. (šiuo metu)",
+       "Te estoy esperando."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 19 pamokos"
+}

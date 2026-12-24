@@ -1,0 +1,348 @@
+{
+ "id": "pageNegation",
+ "title": "Niekas, nieko, niekada, taip pat ne",
+ "subtitle": "nadie, nada, nunca, tampoco",
+ "intro": "Ispaniškai, kaip ir lietuviškai, viename sakinyje gali būti du neiginiai. Skiriasi tik tai, kada reikia žodžio „no“.",
+ "sections": [
+  {
+   "title": "Pagrindiniai žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nadie*",
+       "niekas",
+       "apie žmones"
+      ],
+      [
+       "*nada*",
+       "niekas, nieko",
+       "apie daiktus ir visa kita"
+      ],
+      [
+       "*nunca*",
+       "niekada"
+      ],
+      [
+       "*ninguno, ninguna*",
+       "nė vienas, nė viena",
+       "iš tam tikros grupės"
+      ],
+      [
+       "*tampoco*",
+       "taip pat ne, irgi ne"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No hay nadie en casa.",
+       "Namuose nieko nėra. (nė vieno žmogaus)"
+      ],
+      [
+       "No quiero nada.",
+       "Aš nieko nenoriu."
+      ],
+      [
+       "Luis no canta nunca.",
+       "Luisas niekada nedainuoja."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguien",
+       "kas nors, kažkas (žmogus)"
+      ],
+      [
+       "algo",
+       "kas nors, ką nors, kažkas (daiktas)"
+      ],
+      [
+       "también",
+       "taip pat, irgi"
+      ],
+      [
+       "todavía",
+       "dar"
+      ],
+      [
+       "ya no",
+       "jau nebe"
+      ],
+      [
+       "todavía no",
+       "dar ne"
+      ],
+      [
+       "la carne",
+       "mėsa"
+      ],
+      [
+       "el tiempo",
+       "laikas"
+      ],
+      [
+       "la verdad",
+       "tiesa"
+      ],
+      [
+       "saber (yo sé)",
+       "žinoti (aš žinau)"
+      ],
+      [
+       "conocer (yo conozco)",
+       "pažinti (aš pažįstu)"
+      ],
+      [
+       "mis",
+       "mano (apie kelis)"
+      ],
+      [
+       "fumar",
+       "rūkyti"
+      ],
+      [
+       "dormir",
+       "miegoti"
+      ],
+      [
+       "el bebé",
+       "kūdikis"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kada reikia *no*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei *nadie, nada, nunca, ninguno* arba *tampoco* eina po veiksmažodžio, prieš veiksmažodį reikia *no*. Jei jie eina prieš veiksmažodį, *no* nerašoma."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*No viene nadie.*",
+       "Niekas neateina.",
+       "*no* + veiksmažodis + *nadie*"
+      ],
+      [
+       "*Nadie viene.*",
+       "Niekas neateina.",
+       "*nadie* + veiksmažodis, be *no*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Nunca como carne.",
+       "Aš niekada nevalgau mėsos."
+      ],
+      [
+       "No como carne nunca.",
+       "Aš niekada nevalgau mėsos."
+      ],
+      [
+       "Nadie sabe la verdad.",
+       "Niekas nežino tiesos."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada*, kai yra papildinys („nieko“), paprastai eina po veiksmažodžio: *No veo nada.* — Aš nieko nematau."
+    },
+    {
+     "t": "text",
+     "s": "Viename sakinyje gali būti ir keli tokie žodžiai: *Nunca dice nada.* — Jis niekada nieko nesako."
+    }
+   ]
+  },
+  {
+   "title": "*nadie, nada, ninguno*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei „nieko“ ar „niekam“ sakoma apie žmogų ir yra papildinys, prieš *nadie* rašoma *a*, kaip ir prieš kitus žodžius, reiškiančius žmones."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No conozco a nadie aquí.",
+       "Aš čia nieko nepažįstu."
+      ],
+      [
+       "No le digo nada a nadie.",
+       "Aš niekam nieko nesakau."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*ninguno, ninguna* sakoma, kai kalbama apie tam tikrą grupę: nė vienas iš jų. Prieš vyriškosios giminės daiktavardį rašoma *ningún* (11 pamoka)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ninguno de mis amigos fuma.",
+       "Nė vienas mano draugas nerūko."
+      ],
+      [
+       "No conozco a ninguna de estas mujeres.",
+       "Aš nepažįstu nė vienos iš šių moterų."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* gali reikšti ir „visai ne“: *No me gusta nada.* — Man tai visai nepatinka."
+    }
+   ]
+  },
+  {
+   "title": "*también* ir *tampoco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*también* — taip pat (taip), *tampoco* — taip pat ne. *también no* šia reikšme nesakoma."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo tiempo. — Yo tampoco.",
+       "Aš neturiu laiko. — Aš irgi ne."
+      ],
+      [
+       "Pablo no viene y Ana tampoco.",
+       "Pablas neateina, ir Ana taip pat ne."
+      ],
+      [
+       "Yo tampoco lo sé.",
+       "Aš irgi to nežinau."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Į sakinį su *me gusta* atsakoma *a mí también* arba *a mí tampoco*, o ne *yo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me gusta esta sopa. — A mí tampoco.",
+       "Man neskani ši sriuba. — Man irgi ne."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*todavía no* ir *ya no*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*todavía no*",
+       "dar ne",
+       "tai dar neprasidėjo arba neįvyko"
+      ],
+      [
+       "*ya no*",
+       "jau nebe",
+       "anksčiau buvo, dabar nebėra"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé todavía no habla.",
+       "Kūdikis dar nekalba."
+      ],
+      [
+       "El abuelo ya no trabaja.",
+       "Senelis jau nebedirba."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lietuviškai sakome „niekas neateina“, o ispaniškai *Nadie no viene* šia reikšme yra klaida. Teisinga: *Nadie viene* arba *No viene nadie*."
+    },
+    {
+     "t": "text",
+     "s": "Neigiamajame sakinyje „kas nors“ pasikeičia: *alguien* → *nadie*, *algo* → *nada*. *¿Ves algo? — No, no veo nada.* — Ar tu ką nors matai? — Ne, aš nieko nematau."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kieme nieko nėra. (nė vieno žmogaus)",
+       "No hay nadie en el patio."
+      ],
+      [
+       "Ji niekada nerūko. (pradėk su *nunca*)",
+       "Nunca fuma."
+      ],
+      [
+       "Aš šiandien nieko neveikiu.",
+       "Hoy no hago nada."
+      ],
+      [
+       "Niekas nedirba. (pradėk su *nadie*)",
+       "Nadie trabaja."
+      ],
+      [
+       "Aš niekam nepadedu.",
+       "No ayudo a nadie."
+      ],
+      [
+       "Marija nenori dainuoti. Aš irgi ne.",
+       "María no quiere cantar. Yo tampoco."
+      ],
+      [
+       "Vaikai dar nemiega.",
+       "Los niños todavía no duermen."
+      ],
+      [
+       "Mes čia jau nebegyvename.",
+       "Ya no vivimos aquí."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 20 pamokos"
+}

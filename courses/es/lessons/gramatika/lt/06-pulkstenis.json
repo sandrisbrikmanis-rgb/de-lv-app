@@ -1,0 +1,388 @@
+{
+ "id": "pageTime",
+ "title": "Valandos ir laikas",
+ "subtitle": "¿Qué hora es? ¿A qué hora?",
+ "intro": "Čia išmoksi pasakyti, kiek valandų, kelintą valandą kas nors vyksta ir po kiek laiko tai bus.",
+ "sections": [
+  {
+   "title": "Du pagrindiniai klausimai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿Qué hora es?*",
+       "Kiek dabar valandų?",
+       "atsakoma *es la* … arba *son las* …"
+      ],
+      [
+       "*¿A qué hora?*",
+       "Kelintą valandą?",
+       "atsakoma *a la* … arba *a las* …"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué hora es? — Son las cinco.",
+       "Kiek dabar valandų? — Penkta."
+      ],
+      [
+       "¿A qué hora cenas? — A las ocho.",
+       "Kelintą valandą tu vakarieniauji? — Aštuntą."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la hora",
+       "valanda; laikas pagal laikrodį"
+      ],
+      [
+       "el minuto",
+       "minutė"
+      ],
+      [
+       "el cuarto",
+       "ketvirtis"
+      ],
+      [
+       "media",
+       "pusė"
+      ],
+      [
+       "once",
+       "vienuolika"
+      ],
+      [
+       "doce",
+       "dvylika"
+      ],
+      [
+       "veinte",
+       "dvidešimt"
+      ],
+      [
+       "la mañana",
+       "rytas"
+      ],
+      [
+       "el mediodía",
+       "vidurdienis"
+      ],
+      [
+       "la tarde",
+       "popietė"
+      ],
+      [
+       "la noche",
+       "vakaras, naktis"
+      ],
+      [
+       "la medianoche",
+       "vidurnaktis"
+      ],
+      [
+       "el lunes",
+       "pirmadienį"
+      ],
+      [
+       "el sábado",
+       "šeštadienį"
+      ],
+      [
+       "estudiar",
+       "mokytis"
+      ],
+      [
+       "la reunión",
+       "susirinkimas"
+      ],
+      [
+       "el tren",
+       "traukinys"
+      ],
+      [
+       "la película",
+       "filmas"
+      ],
+      [
+       "empezar (empieza)",
+       "pradėti, prasidėti (prasideda)"
+      ],
+      [
+       "cenar",
+       "vakarieniauti"
+      ],
+      [
+       "llamar",
+       "paskambinti"
+      ],
+      [
+       "dormir",
+       "miegoti"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kiek dabar valandų?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pirma valanda yra *es la una*, su kitomis valandomis sakoma *son las*. Artikelis *la, las* reikalingas, nes turima galvoje *la hora, las horas*."
+    },
+    {
+     "t": "text",
+     "s": "Kol nepraėjo pusė valandos, minutės pridedamos su *y*. Vėliau jos atimamos iš kitos valandos su *menos*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Es la una.*",
+       "Pirma valanda.",
+       "1.00"
+      ],
+      [
+       "*Son las dos.*",
+       "Antra valanda.",
+       "2.00"
+      ],
+      [
+       "*Son las dos y diez.*",
+       "Dešimt po dviejų.",
+       "2.10"
+      ],
+      [
+       "*Son las dos y cuarto.*",
+       "Penkiolika po dviejų.",
+       "2.15"
+      ],
+      [
+       "*Son las dos y media.*",
+       "Pusė trijų.",
+       "2.30"
+      ],
+      [
+       "*Son las tres menos cuarto.*",
+       "Be penkiolikos trys.",
+       "2.45"
+      ],
+      [
+       "*Son las tres menos cinco.*",
+       "Be penkių trys.",
+       "2.55"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Meksikoje vietoj *menos* dažnai vartojamas *para*: *cuarto para las tres* — be penkiolikos trys."
+    }
+   ]
+  },
+  {
+   "title": "Kelintą valandą?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Prieš valandą rašoma *a*: *a la una*, *a las dos*. Paros dalis po valandos pridedama su *de*: *de la mañana, de la tarde, de la noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La reunión es a las cinco de la tarde.",
+       "Susirinkimas yra penktą valandą po pietų."
+      ],
+      [
+       "El tren sale a las siete y media de la mañana.",
+       "Traukinys išvyksta pusę aštuonių ryto."
+      ],
+      [
+       "La película empieza a las nueve menos cuarto.",
+       "Filmas prasideda be penkiolikos devynios."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sobre las seis*",
+       "apie šeštą valandą"
+      ],
+      [
+       "*a mediodía*",
+       "vidurdienį"
+      ],
+      [
+       "*a medianoche*",
+       "vidurnaktį"
+      ],
+      [
+       "*de dos a cuatro*",
+       "nuo antros iki ketvirtos"
+      ],
+      [
+       "*desde las dos hasta las cuatro*",
+       "nuo antros iki ketvirtos"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Rytą, vakare, pirmadienį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei valanda nepasakoma, sakoma *por la mañana, por la tarde, por la noche*. „Šios dienos“ paros dalis sakoma be prielinksnio: *esta tarde, esta noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Por la mañana bebo café.",
+       "Rytą aš geriu kavą."
+      ],
+      [
+       "¿Qué haces esta noche?",
+       "Ką tu veiki šįvakar?"
+      ],
+      [
+       "El sábado por la tarde jugamos en el patio.",
+       "Šeštadienį po pietų mes žaidžiame kieme."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Prieš savaitės dienas prielinksnis *en* nerašomas: *el lunes* — pirmadienį, *los lunes* — pirmadieniais."
+    }
+   ]
+  },
+  {
+   "title": "Po valandos, prieš valandą",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dentro de una hora*",
+       "po valandos",
+       "skaičiuojama nuo šios akimirkos į priekį"
+      ],
+      [
+       "*hace una hora*",
+       "prieš valandą",
+       "skaičiuojama nuo šios akimirkos atgal"
+      ],
+      [
+       "*después de la cena*",
+       "po vakarienės",
+       "po kokio nors įvykio"
+      ],
+      [
+       "*antes de comer*",
+       "prieš valgį",
+       "prieš kokį nors įvykį"
+      ],
+      [
+       "*a partir del lunes*",
+       "nuo pirmadienio"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te llamo dentro de diez minutos.",
+       "Aš tau paskambinsiu po dešimties minučių."
+      ],
+      [
+       "Después de comer, el abuelo duerme una hora.",
+       "Po valgio senelis valandą miega."
+      ],
+      [
+       "A partir del lunes trabajo por la tarde.",
+       "Nuo pirmadienio aš dirbu po pietų."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lietuvių „pusė trijų“ nurodo kitą valandą, o ispaniškai pasakoma ankstesnioji: 2.30 yra *las dos y media*, o ne *las tres y media*."
+    },
+    {
+     "t": "text",
+     "s": "Žodis *el reloj* yra laikrodis kaip daiktas. Laikas pagal laikrodį yra *la hora*."
+    },
+    {
+     "t": "text",
+     "s": "Lietuvių „po“ yra ir *dentro de*, ir *después de*. „Po valandos“, skaičiuojant nuo šios akimirkos, yra *dentro de una hora*."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dabar pirma valanda.",
+       "Es la una."
+      ],
+      [
+       "Dabar pusė šešių.",
+       "Son las cinco y media."
+      ],
+      [
+       "Dabar be penkiolikos dešimt.",
+       "Son las diez menos cuarto."
+      ],
+      [
+       "Kelintą valandą prasideda filmas?",
+       "¿A qué hora empieza la película?"
+      ],
+      [
+       "Mes vakarieniaujame devintą valandą vakaro.",
+       "Cenamos a las nueve de la noche."
+      ],
+      [
+       "Po pietų Marija dirba sode.",
+       "Por la tarde María trabaja en el jardín."
+      ],
+      [
+       "Traukinys išvyksta po penkių minučių.",
+       "El tren sale dentro de cinco minutos."
+      ],
+      [
+       "Pirmadieniais aš mokausi nuo antros iki ketvirtos. (su *de … a*)",
+       "Los lunes estudio de dos a cuatro."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 20 pamokos"
+}

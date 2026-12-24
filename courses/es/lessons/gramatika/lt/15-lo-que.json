@@ -1,0 +1,267 @@
+{
+ "id": "pageLoQue",
+ "title": "Tai, ką… / tai, kas…",
+ "subtitle": "que, lo que, quien",
+ "intro": "Šiais žodžiais prie sakinio prijungiama dar viena dalis: knyga, kurią skaitau; tai, ką tu sakai; draugas, su kuriuo kalbu.",
+ "sections": [
+  {
+   "title": "Trumpa apžvalga",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*que*",
+       "kuris, kuri, kurį, kurią",
+       "po daiktavardžio: *el libro que…*"
+      ],
+      [
+       "*lo que*",
+       "tai, kas; tai, ką",
+       "jei daiktavardžio nėra"
+      ],
+      [
+       "*con quien*, *a quien*",
+       "su kuriuo, kuriam",
+       "apie žmogų, po prielinksnio"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El libro que leo es largo.",
+       "Knyga, kurią aš skaitau, yra ilga."
+      ],
+      [
+       "Lo que dices es interesante.",
+       "Tai, ką tu sakai, yra įdomu."
+      ],
+      [
+       "La niña con quien juego es mi prima.",
+       "Mergaitė, su kuria aš žaidžiu, yra mano pusseserė."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "interesante",
+       "įdomus"
+      ],
+      [
+       "la verdad",
+       "tiesa"
+      ],
+      [
+       "entender",
+       "suprasti"
+      ],
+      [
+       "no entiendo",
+       "aš nesuprantu"
+      ],
+      [
+       "todo",
+       "viskas"
+      ],
+      [
+       "la película",
+       "filmas"
+      ],
+      [
+       "la ropa",
+       "drabužiai"
+      ],
+      [
+       "necesitar",
+       "reikėti (ko nors)"
+      ],
+      [
+       "necesito",
+       "man reikia"
+      ],
+      [
+       "oír (oigo)",
+       "girdėti (aš girdžiu)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*que* — kuris, kurį",
+   "b": [
+    {
+     "t": "text",
+     "s": "*que* nesikeičia: jis tinka vyriškajai ir moteriškajai giminei, vienaskaitai ir daugiskaitai, žmonėms ir daiktams."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña que canta es mi hermana.",
+       "Mergaitė, kuri dainuoja, yra mano sesuo."
+      ],
+      [
+       "El hombre que vive aquí es carpintero.",
+       "Vyras, kuris čia gyvena, yra stalius."
+      ],
+      [
+       "Las manzanas que están en la cesta son rojas.",
+       "Obuoliai, kurie yra pintinėje, yra raudoni."
+      ],
+      [
+       "La película que vemos es muy larga.",
+       "Filmas, kurį mes žiūrime, yra labai ilgas."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*que* reiškia ir „kad“: *Ana dice que está enferma.* — Ana sako, kad serga."
+    }
+   ]
+  },
+  {
+   "title": "*lo que* — tai, kas; tai, ką",
+   "b": [
+    {
+     "t": "text",
+     "s": "*lo que* vartojama, kai daiktas neįvardijamas. Lietuviškai „tai“ kartais praleidžiame, o ispaniškai *lo* lieka."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No entiendo lo que dices.",
+       "Aš nesuprantu, ką tu sakai."
+      ],
+      [
+       "Lo que hay en la cesta es para ti.",
+       "Tai, kas yra pintinėje, skirta tau."
+      ],
+      [
+       "Esto es lo que necesito.",
+       "Tai kaip tik tai, ko man reikia."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*todo lo que* — viskas, kas; viskas, ką. *lo que más me gusta* — tai, kas man labiausiai patinka."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Todo lo que dice Pablo es verdad.",
+       "Viskas, ką sako Pablas, yra tiesa."
+      ],
+      [
+       "Lo que más me gusta es cantar.",
+       "Labiausiai man patinka dainuoti."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Raštuose gali pasitaikyti ir *aquello que*. Reikšmė ta pati, bet skamba iškilmingiau."
+    }
+   ]
+  },
+  {
+   "title": "*con quien* — su kuriuo",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po prielinksnio (*con*, *a*, *para*, *de*) apie žmogų galima sakyti *quien*, apie kelis — *quienes*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El hombre con quien hablo es el profesor.",
+       "Vyras, su kuriuo aš kalbu, yra mokytojas."
+      ],
+      [
+       "La señora a quien ayudo es mi tía.",
+       "Ponia, kuriai aš padedu, yra mano teta."
+      ],
+      [
+       "Los amigos con quienes juego viven en esta calle.",
+       "Draugai, su kuriais aš žaidžiu, gyvena šioje gatvėje."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Šnekamojoje kalboje dažnai sakoma ir *con el que*, *con la que*: *el hombre con el que hablo*. Taip sakoma ir apie daiktus, kur *quien* netinka: *la pala con la que cavo* — kastuvas, kuriuo aš kasu."
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Be prielinksnio apie žmogų sakoma *que*, o ne *quien*: *el hombre que habla* — vyras, kuris kalba."
+    },
+    {
+     "t": "text",
+     "s": "Lietuviškai prieš „kas“ ir „kuris“ tokiuose sakiniuose rašomas kablelis. Ispaniškai kablelio nėra, jei ši dalis paaiškina, apie kurį žmogų ar daiktą kalbama: *El libro que leo es largo.*"
+    },
+    {
+     "t": "text",
+     "s": "Klausime yra ženklas: *¿Qué lees?* — Ką tu skaitai? Jungiant sakinio dalis ženklo nėra: *el libro que lees* — knyga, kurią tu skaitai."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Berniukas, kuris bėga, yra mano brolis.",
+       "El niño que corre es mi hermano."
+      ],
+      [
+       "Duona, kurią perka senelė, yra skani.",
+       "El pan que compra la abuela está bueno."
+      ],
+      [
+       "Tai, ką tu darai, yra labai gerai.",
+       "Lo que haces está muy bien."
+      ],
+      [
+       "Aš negirdžiu, ką sako mokytojas.",
+       "No oigo lo que dice el profesor."
+      ],
+      [
+       "Viskas, kas yra spintoje, yra sena.",
+       "Todo lo que hay en el armario es viejo."
+      ],
+      [
+       "Draugė, su kuria aš kalbu, yra Ana.",
+       "La amiga con quien hablo es Ana."
+      ],
+      [
+       "Drabužiai, kurie yra ant kėdės, yra nešvarūs.",
+       "La ropa que está en la silla está sucia."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 21 pamokos"
+}

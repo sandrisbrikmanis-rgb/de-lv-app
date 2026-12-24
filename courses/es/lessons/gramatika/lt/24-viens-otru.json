@@ -1,0 +1,267 @@
+{
+ "id": "pageEachOther",
+ "title": "Vienas kitą; veikėjas neįvardytas",
+ "subtitle": "se abrazan, se vende, se habla",
+ "intro": "Mažasis žodelis „se“ gali reikšti ir „vienas kitą“. Juo taip pat galima pasakyti, kas vyksta, neįvardijant veikėjo.",
+ "sections": [
+  {
+   "title": "Dar dvi *se* reikšmės",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei veikėjai yra keli, *se* gali reikšti „vienas kitą“. Jei veikėjas visai neįvardijamas, *se* rodo, kad tai daro kažkas, ko neįvardijame, arba žmonės apskritai."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana y Luis se abrazan.",
+       "Ana ir Luisas apsikabina."
+      ],
+      [
+       "Aquí se vende pan.",
+       "Čia parduodama duona."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "abrazar",
+       "apkabinti"
+      ],
+      [
+       "besar",
+       "bučiuoti"
+      ],
+      [
+       "conocer → *conozco*",
+       "pažinti"
+      ],
+      [
+       "mirar",
+       "žiūrėti"
+      ],
+      [
+       "vender",
+       "parduoti"
+      ],
+      [
+       "fumar",
+       "rūkyti"
+      ],
+      [
+       "el español",
+       "ispanų kalba"
+      ],
+      [
+       "el nombre",
+       "vardas"
+      ],
+      [
+       "mañana",
+       "rytoj"
+      ],
+      [
+       "a menudo",
+       "dažnai"
+      ],
+      [
+       "tarde",
+       "vėlu, vėlai"
+      ],
+      [
+       "todos los días",
+       "kasdien"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vienas kitą",
+   "b": [
+    {
+     "t": "text",
+     "s": "Čia yra bent du žmonės, todėl veiksmažodis yra daugiskaitos, o prieš jį eina *nos*, *os* arba *se*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nos abrazamos*",
+       "mes apsikabiname"
+      ],
+      [
+       "*os abrazáis*",
+       "jūs apsikabinate"
+      ],
+      [
+       "*se abrazan*",
+       "jie apsikabina"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los amigos se saludan.",
+       "Draugai sveikinasi."
+      ],
+      [
+       "Mañana nos vemos en la escuela.",
+       "Rytoj mes susitinkame mokykloje."
+      ],
+      [
+       "¿Os conocéis?",
+       "Ar jūs vienas kitą pažįstate?"
+      ],
+      [
+       "Pablo y yo nos escribimos cartas.",
+       "Mes su Pablu rašome vienas kitam laiškus."
+      ],
+      [
+       "Las hermanas se ayudan.",
+       "Seserys padeda viena kitai."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Be *se* veiksmas nukreiptas tik į vieną pusę: *Ana abraza a Luis.* — Ana apkabina Luisą."
+    },
+    {
+     "t": "text",
+     "s": "Kartais galima suprasti dvejopai: *Se miran.* gali reikšti „jie žiūri vienas į kitą“ arba „kiekvienas žiūri į save“. Kad būtų aišku, pridedama *el uno al otro* (vienas kitą) arba, jei abi yra moterys, *la una a la otra*: *Se miran el uno al otro.*"
+    }
+   ]
+  },
+  {
+   "title": "Veikėjas neįvardytas",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lietuviškai sakome „čia parduodama duona“ ir nepasakome, kas parduoda. Ispaniškai čia dažnai vartojamas *se*. Jei įvardytas vienas daiktas, veiksmažodis yra vienaskaitos, jei keli — daugiskaitos, panašiai kaip „parduodama duona“, bet „parduodami obuoliai“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se vende esta casa.",
+       "Šis namas parduodamas."
+      ],
+      [
+       "Aquí se venden manzanas.",
+       "Čia parduodami obuoliai."
+      ],
+      [
+       "Aquí se habla español.",
+       "Čia kalbama ispaniškai."
+      ],
+      [
+       "¿Cómo se dice esto en español?",
+       "Kaip tai pasakyti ispaniškai?"
+      ],
+      [
+       "¿Cómo se escribe tu nombre?",
+       "Kaip rašomas tavo vardas?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Su *se puede* + bendratimi pasakoma, ką galima daryti, su *no se puede* — ko negalima:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Se puede entrar?",
+       "Ar galima įeiti?"
+      ],
+      [
+       "Aquí no se puede jugar.",
+       "Čia negalima žaisti."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Yra ir kitas būdas: daugiskaitos veiksmažodis be *se*. Taip dažnai sakoma, pavyzdžiui, *dicen que* — sako, kad; kalbama, kad."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Dicen que el invierno aquí es largo.",
+       "Sako, kad žiema čia ilga."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Nepraleisk *se*. *Aquí se habla español.* yra „čia kalbama ispaniškai“, o *Aquí habla español.* reiškia „čia jis (arba ji) kalba ispaniškai“."
+    },
+    {
+     "t": "text",
+     "s": "Žiūrėk, kiek yra daiktų: *se vende pan*, bet *se venden libros*."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Broliai padeda vienas kitam.",
+       "Los hermanos se ayudan."
+      ],
+      [
+       "Mes matomės kasdien.",
+       "Nos vemos todos los días."
+      ],
+      [
+       "Ar jūs dažnai rašote vienas kitam? (draugams)",
+       "¿Os escribís a menudo?"
+      ],
+      [
+       "Pablas ir Ana bučiuojasi.",
+       "Pablo y Ana se besan."
+      ],
+      [
+       "Čia parduodamos gėlės.",
+       "Aquí se venden flores."
+      ],
+      [
+       "Čia negalima rūkyti.",
+       "Aquí no se puede fumar."
+      ],
+      [
+       "Kaip tai rašoma?",
+       "¿Cómo se escribe esto?"
+      ],
+      [
+       "Ispanijoje valgoma vėlai.",
+       "En España se come tarde."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 21 pamokos"
+}

@@ -1,0 +1,369 @@
+{
+ "id": "pageBecome",
+ "title": "Tapti",
+ "subtitle": "ponerse, quedarse, hacerse, volverse, convertirse en",
+ "intro": "Lietuviškai sakome „tapti“, „pasidaryti“ arba „likti“. Ispaniškai žodžių yra daugiau, ir jie pasirenkami pagal tai, kas ir kaip keičiasi.",
+ "sections": [
+  {
+   "title": "Penki žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ponerse*",
+       "pasidaryti kuriam laikui",
+       "nuotaika, išvaizda, sveikata"
+      ],
+      [
+       "*quedarse*",
+       "likti, tapti po kokio nors įvykio",
+       "vienas, tylus, aklas"
+      ],
+      [
+       "*hacerse*",
+       "tapti pamažu arba savo jėgomis",
+       "profesija, turtingas, senas"
+      ],
+      [
+       "*volverse*",
+       "tapti kitokiam",
+       "keičiasi charakteris, dažnai ilgam"
+      ],
+      [
+       "*convertirse en*",
+       "tapti kuo nors kitu, virsti",
+       "didelis pokytis"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña se puso nerviosa.",
+       "Mergaitė pasidarė nervinga."
+      ],
+      [
+       "Mi primo se hizo jardinero.",
+       "Mano pusbrolis tapo sodininku."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ribos nėra griežtos: kartais tinka du žodžiai. Pradėk nuo pavyzdžių ir išmok juos kaip įprastus posakius."
+    },
+    {
+     "t": "text",
+     "s": "Šie žodžiai dažnai vartojami būtuoju laiku:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me puse*, *se puso*",
+       "aš pasidariau, jis pasidarė",
+       "ponerse"
+      ],
+      [
+       "*me quedé*, *se quedó*",
+       "aš likau, jis liko",
+       "quedarse"
+      ],
+      [
+       "*me hice*, *se hizo*",
+       "aš tapau, jis tapo",
+       "hacerse"
+      ],
+      [
+       "*me volví*, *se volvió*",
+       "aš tapau, jis tapo",
+       "volverse"
+      ],
+      [
+       "*me convertí*, *se convirtió*",
+       "aš virtau, jis virto",
+       "convertirse"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "nervioso, nerviosa",
+       "nervingas, nervinga"
+      ],
+      [
+       "triste",
+       "liūdnas, liūdna"
+      ],
+      [
+       "solo, sola",
+       "vienas, viena"
+      ],
+      [
+       "callado, callada",
+       "tylus, tyli"
+      ],
+      [
+       "ciego, ciega",
+       "aklas, akla"
+      ],
+      [
+       "rico, rica",
+       "turtingas, turtinga"
+      ],
+      [
+       "famoso, famosa",
+       "garsus, garsi"
+      ],
+      [
+       "loco, loca",
+       "pamišęs, pamišusi"
+      ],
+      [
+       "tranquilo, tranquila",
+       "ramus, rami"
+      ],
+      [
+       "vacío, vacía",
+       "tuščias, tuščia"
+      ],
+      [
+       "el accidente",
+       "nelaimingas atsitikimas"
+      ],
+      [
+       "el hielo",
+       "ledas"
+      ],
+      [
+       "el hotel",
+       "viešbutis"
+      ],
+      [
+       "el pintor",
+       "dailininkas"
+      ],
+      [
+       "el otoño",
+       "ruduo"
+      ],
+      [
+       "con los años",
+       "bėgant metams"
+      ],
+      [
+       "ayer",
+       "vakar"
+      ],
+      [
+       "siempre",
+       "visada"
+      ],
+      [
+       "tarde",
+       "vėlu, vėlai"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ponerse* — kuriam laikui",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *ponerse* eina būdvardis. Jis derinamas su žmogumi: *se puso nervioso*, *se puso nerviosa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Elena se puso muy nerviosa.",
+       "Elena pasidarė labai nervinga."
+      ],
+      [
+       "Luis se ha puesto rojo.",
+       "Luisas paraudo. (pažodžiui: pasidarė raudonas)"
+      ],
+      [
+       "El niño se puso enfermo.",
+       "Vaikas susirgo."
+      ],
+      [
+       "En otoño siempre me pongo triste.",
+       "Rudenį man visada pasidaro liūdna."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*quedarse* — po kokio nors įvykio",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kas nors įvyko, ir žmogus arba daiktas lieka tokios būklės. Lietuviškai čia dažnai tinka „likti“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El abuelo se quedó solo.",
+       "Senelis liko vienas."
+      ],
+      [
+       "La niña se quedó callada.",
+       "Mergaitė nutilo."
+      ],
+      [
+       "La casa se ha quedado vacía.",
+       "Namas liko tuščias."
+      ],
+      [
+       "Después del accidente, Mario se quedó ciego.",
+       "Po nelaimingo atsitikimo Marijus apako."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hacerse* — pamažu arba savo jėgomis",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tinka daiktavardis arba būdvardis. Prieš profesiją artikelis paprastai nerašomas."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano se hizo médico.",
+       "Mano brolis tapo gydytoju."
+      ],
+      [
+       "El jardinero se hizo rico.",
+       "Sodininkas tapo turtingas."
+      ],
+      [
+       "Ana y Luis se hicieron amigos.",
+       "Ana ir Luisas tapo draugais."
+      ],
+      [
+       "Se hace tarde.",
+       "Darosi vėlu."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*volverse* ir *convertirse en*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*volverse* dažnai sakoma apie charakterį: žmogus tampa kitoks, nei buvo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mario se ha vuelto muy perezoso.",
+       "Marijus pasidarė labai tingus."
+      ],
+      [
+       "El molinero se volvió loco.",
+       "Malūnininkas išprotėjo."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po *convertirse* reikia *en* ir daiktavardžio. Čia kas nors tampa kuo nors kitu."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El agua se convirtió en hielo.",
+       "Vanduo virto ledu."
+      ],
+      [
+       "La casa vieja se ha convertido en un hotel.",
+       "Senasis namas tapo viešbučiu."
+      ],
+      [
+       "Goya se convirtió en un pintor famoso.",
+       "Goja tapo garsiu dailininku."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Aš noriu tapti gydytoju“ paprasčiausiai yra *Quiero ser médico.*"
+    },
+    {
+     "t": "text",
+     "s": "Kartais vietoj „tapti“ yra atskiras žodis, kaip ir lietuviškai: *cansarse* — pavargti, *enfadarse* — supykti."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Marija pasidarė labai liūdna.",
+       "María se puso muy triste."
+      ],
+      [
+       "Vakar Luisas susirgo.",
+       "Ayer Luis se puso enfermo."
+      ],
+      [
+       "Senelė liko viena.",
+       "La abuela se quedó sola."
+      ],
+      [
+       "Mano pusbrolis tapo staliumi.",
+       "Mi primo se hizo carpintero."
+      ],
+      [
+       "Jie tapo turtingi. (savo jėgomis)",
+       "Se hicieron ricos."
+      ],
+      [
+       "Bėgant metams teta tapo ramesnė. (pasikeitė charakteris)",
+       "Con los años, la tía se volvió más tranquila."
+      ],
+      [
+       "Daržinė tapo mokykla. (didelis pokytis; neseniai)",
+       "El granero se ha convertido en una escuela."
+      ],
+      [
+       "Aš noriu tapti mokytoju. (paprasčiausiai)",
+       "Quiero ser profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po puslapio „Būtasis laikas“"
+}

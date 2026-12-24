@@ -1,0 +1,385 @@
+{
+ "id": "pageDoubt",
+ "title": "Abejonės, norai, jausmai, „net jei“",
+ "subtitle": "dudo que venga, ojalá venga, aunque llueva",
+ "intro": "Kai abejoji, ko nors nori arba sakai, kaip jautiesi, ispaniškai veiksmažodžio forma dažnai keičiasi.",
+ "sections": [
+  {
+   "title": "Faktas ar ne faktas?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei ką nors sakai kaip faktą, vartok įprastą formą: *viene*. Jei abejoji, nori arba sakai, kaip dėl to jautiesi, vartok tariamąją nuosaką (*subjuntivo*): *venga*. Kaip ją sudaryti, moko puslapis „Noriu, kad tu…“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que Pablo viene hoy.",
+       "Aš manau, kad Pablas šiandien ateis."
+      ],
+      [
+       "No creo que Pablo venga hoy.",
+       "Aš nemanau, kad Pablas šiandien ateis."
+      ],
+      [
+       "Siento que Pablo no venga hoy.",
+       "Gaila, kad Pablas šiandien neateis."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*venga* gali reikšti ir „ateina“, ir „ateis“. Apie tai, kas dar bus, lietuviškai kalbame būsimuoju laiku, o ispaniškai lieka *venga*."
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dudar",
+       "abejoti"
+      ],
+      [
+       "creer",
+       "manyti, tikėti"
+      ],
+      [
+       "sentir → *siento*",
+       "jausti; apgailestauti"
+      ],
+      [
+       "alegrarse de",
+       "džiaugtis (kuo)"
+      ],
+      [
+       "tener miedo de",
+       "bijoti (ko)"
+      ],
+      [
+       "seguro, segura",
+       "įsitikinęs, įsitikinusi"
+      ],
+      [
+       "es verdad",
+       "tai tiesa"
+      ],
+      [
+       "posible",
+       "įmanoma, galimas"
+      ],
+      [
+       "quizás, tal vez",
+       "galbūt"
+      ],
+      [
+       "a lo mejor",
+       "galbūt, gal"
+      ],
+      [
+       "ojalá",
+       "kad tik, tikiuosi"
+      ],
+      [
+       "aunque",
+       "nors; net jei"
+      ],
+      [
+       "llover → *llueve*, *llueva*",
+       "lyti"
+      ],
+      [
+       "hace buen tiempo",
+       "geras oras"
+      ],
+      [
+       "mañana",
+       "rytoj"
+      ],
+      [
+       "la tienda",
+       "parduotuvė"
+      ],
+      [
+       "cansado, cansada",
+       "pavargęs, pavargusi"
+      ],
+      [
+       "siempre",
+       "visada"
+      ],
+      [
+       "abierto, abierta",
+       "atidarytas, atidaryta"
+      ],
+      [
+       "su",
+       "jo, jos; savo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Abejonės: *dudo que*, *no creo que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dudo que*",
+       "abejoju, ar"
+      ],
+      [
+       "*no creo que*",
+       "nemanau, kad"
+      ],
+      [
+       "*es posible que*",
+       "gali būti, kad"
+      ],
+      [
+       "*no es verdad que*",
+       "netiesa, kad"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Dudo que la tienda esté abierta.",
+       "Abejoju, ar parduotuvė atidaryta."
+      ],
+      [
+       "No creo que llueva mañana.",
+       "Aš nemanau, kad rytoj lis."
+      ],
+      [
+       "Es posible que el abuelo esté enfermo.",
+       "Gali būti, kad senelis serga."
+      ],
+      [
+       "No es verdad que Ana viva en Sevilla.",
+       "Netiesa, kad Ana gyvena Sevilijoje."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jei esi įsitikinęs, lieka įprasta forma. Ji vartojama po *creo que*, *es verdad que*, *estoy seguro de que*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que el abuelo está enfermo.",
+       "Aš manau, kad senelis serga."
+      ],
+      [
+       "Estoy seguro de que Ana vive en Madrid.",
+       "Esu įsitikinęs, kad Ana gyvena Madride. (moteris sako *segura*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po *quizás* ir *tal vez* tinka abi formos; su tariamąja nuosaka skamba kiek netvirčiau. Po *a lo mejor* vartojama įprasta forma."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quizás venga Elena.",
+       "Galbūt ateis Elena."
+      ],
+      [
+       "A lo mejor viene Elena.",
+       "Galbūt ateis Elena."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Norai: *ojalá*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*ojalá* reiškia „kad tik“ arba „tikiuosi, kad“. Po jo vartojama tariamoji nuosaka. Žodį *que* galima pridėti arba praleisti: *ojalá venga* ir *ojalá que venga* reiškia tą patį."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga buen tiempo mañana!",
+       "Kad tik rytoj būtų geras oras!"
+      ],
+      [
+       "¡Ojalá encuentres la llave!",
+       "Kad tik tu rastum raktą!"
+      ],
+      [
+       "Ojalá la abuela esté mejor.",
+       "Tikiuosi, kad senelei geriau."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Jausmai: *siento que*, *me alegro de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Čia tariamoji nuosaka vartojama ir apie tai, kas tikrai vyksta. Svarbiausia ne pats faktas, o tai, kaip dėl jo jautiesi."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siento que*",
+       "gaila, kad"
+      ],
+      [
+       "*me alegro de que*",
+       "džiaugiuosi, kad"
+      ],
+      [
+       "*me gusta que*",
+       "man patinka, kad"
+      ],
+      [
+       "*tengo miedo de que*",
+       "bijau, kad"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Siento que estés enfermo.",
+       "Gaila, kad tu sergi."
+      ],
+      [
+       "Me alegro de que estéis aquí.",
+       "Džiaugiuosi, kad jūs esate čia."
+      ],
+      [
+       "Me gusta que me escribas cartas.",
+       "Man patinka, kad tu man rašai laiškus."
+      ],
+      [
+       "Tengo miedo de que el perro salga a la calle.",
+       "Bijau, kad šuo išeis į gatvę."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jei abi dalys yra apie tą patį žmogų, paprastai pakanka bendraties be *que*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me alegro de estar aquí.",
+       "Džiaugiuosi, kad esu čia."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*aunque*: „nors“ ir „net jei“",
+   "b": [
+    {
+     "t": "text",
+     "s": "Su įprasta forma *aunque* reiškia „nors“: tai faktas. Su tariamąja nuosaka jis paprastai reiškia „net jei“: nežinome, ar taip yra arba bus."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque llueve, voy a la playa.",
+       "Nors lyja, aš einu į paplūdimį."
+      ],
+      [
+       "Aunque mañana llueva, voy a la playa.",
+       "Net jei rytoj lis, aš eisiu į paplūdimį."
+      ],
+      [
+       "Aunque está cansado, Luis trabaja.",
+       "Nors Luisas pavargęs, jis dirba."
+      ],
+      [
+       "Aunque esté cansado, Luis siempre ayuda a su madre.",
+       "Net jei Luisas pavargęs, jis visada padeda savo motinai."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lietuviškai sakiniuose „manau, kad ateis“ ir „nemanau, kad ateis“ veiksmažodis gali būti tos pačios formos. Ispaniškai forma keičiasi: *creo que viene*, bet *no creo que venga*."
+    },
+    {
+     "t": "text",
+     "s": "*siento que* gali reikšti ir „jaučiu, kad“. Tada vartojama įprasta forma: *Siento que estás cansado.* — Jaučiu, kad tu pavargęs. Su *estés* tai būtų „gaila, kad tu pavargęs“."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Abejoju, ar Pablas yra namuose.",
+       "Dudo que Pablo esté en casa."
+      ],
+      [
+       "Aš nemanau, kad tai tiesa.",
+       "No creo que sea verdad."
+      ],
+      [
+       "Aš manau, kad tai tiesa.",
+       "Creo que es verdad."
+      ],
+      [
+       "Kad tik rytoj nelytų!",
+       "¡Ojalá no llueva mañana!"
+      ],
+      [
+       "Gaila, kad tu negali ateiti.",
+       "Siento que no puedas venir."
+      ],
+      [
+       "Džiaugiuosi, kad tau viskas gerai.",
+       "Me alegro de que estés bien."
+      ],
+      [
+       "Gali būti, kad Marija šiandien dirba.",
+       "Es posible que María trabaje hoy."
+      ],
+      [
+       "Net jei lis, mes eisime į mišką. (su esamuoju laiku)",
+       "Aunque llueva, vamos al bosque."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po puslapio „Noriu, kad tu…“"
+}

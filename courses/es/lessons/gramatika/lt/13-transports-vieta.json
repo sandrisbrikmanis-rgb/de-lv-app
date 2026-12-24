@@ -1,0 +1,382 @@
+{
+ "id": "pageTransport",
+ "title": "Transportas ir vieta",
+ "subtitle": "en coche, en casa de Ana, lejos de",
+ "intro": "Važiuoti automobiliu, būti pas Aną, gyventi toli nuo miesto: ispaniškai čia dažnai reikia kitokio prielinksnio nei lietuviškai arba prielinksnio ten, kur mums pakanka linksnio.",
+ "sections": [
+  {
+   "title": "Kuo, pas ką, kaip toli",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Voy a la escuela en autobús.",
+       "Aš važiuoju į mokyklą autobusu."
+      ],
+      [
+       "Estoy en casa de Ana.",
+       "Aš esu pas Aną namuose."
+      ],
+      [
+       "La escuela está lejos del río.",
+       "Mokykla yra toli nuo upės."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el autobús",
+       "autobusas"
+      ],
+      [
+       "el tren",
+       "traukinys"
+      ],
+      [
+       "el avión",
+       "lėktuvas"
+      ],
+      [
+       "la bicicleta, la bici",
+       "dviratis"
+      ],
+      [
+       "el trabajo",
+       "darbas"
+      ],
+      [
+       "la estación",
+       "stotis"
+      ],
+      [
+       "el hotel",
+       "viešbutis"
+      ],
+      [
+       "la tienda",
+       "parduotuvė"
+      ],
+      [
+       "viajar",
+       "keliauti"
+      ],
+      [
+       "dormir",
+       "miegoti",
+       "*duermo*, *duerme*"
+      ],
+      [
+       "el médico",
+       "gydytojas"
+      ],
+      [
+       "mañana",
+       "rytoj"
+      ],
+      [
+       "mi",
+       "mano"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kuo važiuojama? — *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en coche*",
+       "automobiliu"
+      ],
+      [
+       "*en autobús*",
+       "autobusu"
+      ],
+      [
+       "*en tren*",
+       "traukiniu"
+      ],
+      [
+       "*en avión*",
+       "lėktuvu"
+      ],
+      [
+       "*en bici*",
+       "dviračiu"
+      ],
+      [
+       "*a pie*",
+       "pėsčiomis"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Transporto priemonė paprastai nurodoma su *en* ir be artikelio. *ir* reiškia ir „eiti“, ir „važiuoti“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis va al trabajo en bici.",
+       "Luisas važiuoja į darbą dviračiu."
+      ],
+      [
+       "Viajamos a España en avión.",
+       "Mes keliaujame į Ispaniją lėktuvu."
+      ],
+      [
+       "Los niños van a la escuela a pie.",
+       "Vaikai eina į mokyklą pėsčiomis."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jei kalbama apie konkretų automobilį, artikelis vartojamas: *en el coche de Ana* — Anos automobiliu."
+    },
+    {
+     "t": "text",
+     "s": "„Įlipti“ yra *subir a*, „išlipti“ — *bajar de*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Subimos al tren.",
+       "Mes įlipame į traukinį."
+      ],
+      [
+       "Bajo del autobús.",
+       "Aš išlipu iš autobuso."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pas ką nors namuose",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en casa* — *en casa de Ana*",
+       "namuose — pas Aną",
+       "kur?"
+      ],
+      [
+       "*a casa* — *a casa de Ana*",
+       "namo — pas Aną",
+       "kur link?"
+      ],
+      [
+       "*de casa* — *de casa de Ana*",
+       "iš namų — iš Anos namų",
+       "iš kur?"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy comemos en casa de la abuela.",
+       "Šiandien mes valgome pas senelę."
+      ],
+      [
+       "Voy a casa de Luis.",
+       "Aš einu pas Luisą."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pas gydytoją einama be žodžio *casa*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana voy al médico.",
+       "Rytoj aš einu pas gydytoją."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Netoli, toli, priešais",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cerca de*",
+       "netoli (ko), arti (ko)"
+      ],
+      [
+       "*lejos de*",
+       "toli nuo"
+      ],
+      [
+       "*enfrente de*",
+       "priešais (ką)"
+      ],
+      [
+       "*dentro de*",
+       "(ko) viduje"
+      ],
+      [
+       "*fuera de*",
+       "už (ko) ribų; ne (kur)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Vivo cerca de la estación.",
+       "Aš gyvenu netoli stoties."
+      ],
+      [
+       "La tienda está enfrente del hotel.",
+       "Parduotuvė yra priešais viešbutį."
+      ],
+      [
+       "El perro duerme fuera de la casa.",
+       "Šuo miega ne name, o lauke."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jei vieta neįvardijama, *de* nereikia: *Vivo cerca.* — Aš gyvenu netoli."
+    }
+   ]
+  },
+  {
+   "title": "*aquí*, *ahí*, *allí*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*aquí*",
+       "čia",
+       "prie manęs"
+      ],
+      [
+       "*ahí*",
+       "ten",
+       "prie tavęs arba netoliese"
+      ],
+      [
+       "*allí*",
+       "ten",
+       "toliau nuo mūsų abiejų"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aquí está mi mochila.",
+       "Čia yra mano kuprinė."
+      ],
+      [
+       "¿Qué tienes ahí?",
+       "Ką tu ten turi?"
+      ],
+      [
+       "Allí, en la montaña, hay un molino.",
+       "Ten, ant kalno, yra malūnas."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Taip pat yra su *este*, *ese*, *aquel* (9 pamoka). Šnekamojoje kalboje riba tarp *ahí* ir *allí* nėra griežta."
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*a pie* — *de pie*",
+       "pėsčiomis — stovint"
+      ],
+      [
+       "*ahí* — *hay*",
+       "ten — yra"
+      ],
+      [
+       "*a casa* — *a la casa*",
+       "namo — į (tam tikrą) namą"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mes važiuojame į miestą traukiniu.",
+       "Vamos a la ciudad en tren."
+      ],
+      [
+       "Mes einame namo pėsčiomis.",
+       "Vamos a casa a pie."
+      ],
+      [
+       "Šiandien aš einu pas senelę.",
+       "Hoy voy a casa de la abuela."
+      ],
+      [
+       "Vaikai žaidžia pas Pablą namuose.",
+       "Los niños juegan en casa de Pablo."
+      ],
+      [
+       "Ana gyvena toli nuo miesto.",
+       "Ana vive lejos de la ciudad."
+      ],
+      [
+       "Mokykla yra netoli miško.",
+       "La escuela está cerca del bosque."
+      ],
+      [
+       "Jis įlipa į autobusą.",
+       "Sube al autobús."
+      ],
+      [
+       "Viešbutis yra priešais stotį.",
+       "El hotel está enfrente de la estación."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 21 pamokos"
+}

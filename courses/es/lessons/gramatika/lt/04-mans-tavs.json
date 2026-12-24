@@ -1,0 +1,363 @@
+{
+ "id": "pagePossessives",
+ "title": "Mano, tavo, jo",
+ "subtitle": "mi, tu, su, mío",
+ "intro": "Savybiniai įvardžiai rodo, kam kas nors priklauso. Ispaniškai yra trumpoji forma prieš daiktavardį ir ilgoji forma, kuri gali eiti viena.",
+ "sections": [
+  {
+   "title": "Trumpoji ir ilgoji forma",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mi libro*",
+       "mano knyga",
+       "trumpoji forma: prieš daiktavardį"
+      ],
+      [
+       "*El libro es mío.*",
+       "Knyga yra mano.",
+       "ilgoji forma: po jos daiktavardžio nėra"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano vive en Riga.",
+       "Mano brolis gyvena Rygoje."
+      ],
+      [
+       "¿Dónde está tu mochila?",
+       "Kur yra tavo kuprinė?"
+      ],
+      [
+       "Este bolígrafo es mío.",
+       "Šis rašiklis yra mano."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "los padres",
+       "tėvai"
+      ],
+      [
+       "el abrigo",
+       "paltas"
+      ],
+      [
+       "el paraguas",
+       "skėtis"
+      ],
+      [
+       "las gafas",
+       "akiniai"
+      ],
+      [
+       "la maleta",
+       "lagaminas"
+      ],
+      [
+       "el vecino, la vecina",
+       "kaimynas, kaimynė"
+      ],
+      [
+       "el nombre",
+       "vardas"
+      ],
+      [
+       "nuevo, nueva",
+       "naujas, nauja (apie daiktą)"
+      ],
+      [
+       "simpático, simpática",
+       "malonus, maloni"
+      ],
+      [
+       "¿de quién?",
+       "kieno?"
+      ],
+      [
+       "¿cuál?",
+       "kuris?, koks?"
+      ],
+      [
+       "los hijos",
+       "vaikai (sūnūs ir dukterys); taip pat sūnūs"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mi, tu, su* — prieš daiktavardį",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "vienas daiktas",
+      "keli daiktai"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mi",
+       "mis"
+      ],
+      [
+       "tú",
+       "tu",
+       "tus"
+      ],
+      [
+       "él / ella",
+       "su",
+       "sus"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "su",
+       "sus"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Galūnė *-s* rodo, kad daiktai yra keli, o ne kad keli yra savininkai: *su libro* — jo, jos arba jų knyga, *sus libros* — jo, jos arba jų knygos."
+    },
+    {
+     "t": "text",
+     "s": "Pagal giminę keičiasi tik *nuestro* ir *vuestro*, ir jie derinami su daiktu: *nuestro coche*, *nuestra casa*. Artikelis prieš juos nerašomas: *mi casa*, o ne *la mi casa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mis padres trabajan mucho.",
+       "Mano tėvai daug dirba."
+      ],
+      [
+       "Tus amigos son muy simpáticos.",
+       "Tavo draugai yra labai malonūs."
+      ],
+      [
+       "Nuestra casa es pequeña.",
+       "Mūsų namas yra mažas."
+      ],
+      [
+       "¿Vuestros hijos van a la escuela?",
+       "Ar jūsų vaikai eina į mokyklą?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Meksikoje *vosotros* nevartojamas, todėl vietoj *vuestro* ten sakoma *su*."
+    }
+   ]
+  },
+  {
+   "title": "*su* — jo, jos, jų arba Jūsų",
+   "b": [
+    {
+     "t": "text",
+     "s": "*su* gali turėti kelias reikšmes. Paprastai reikšmė suprantama iš pokalbio. Jei reikia aiškiau, sakoma *de él, de ella, de ellos, de usted* arba įvardijamas žmogus."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Señora García, ¿es este su abrigo?",
+       "Ponia Garsija, ar čia Jūsų paltas?"
+      ],
+      [
+       "Luis y Ana viven aquí. La casa es de ella.",
+       "Luisas ir Ana gyvena čia. Namas yra jos."
+      ],
+      [
+       "El coche de Pablo es nuevo.",
+       "Pablo automobilis yra naujas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mío, tuyo, suyo* — be daiktavardžio po jų",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "vienas daiktas",
+      "keli daiktai"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mío, mía",
+       "míos, mías"
+      ],
+      [
+       "tú",
+       "tuyo, tuya",
+       "tuyos, tuyas"
+      ],
+      [
+       "él / ella",
+       "suyo, suya",
+       "suyos, suyas"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "suyo, suya",
+       "suyos, suyas"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Šios formos derinamos su daiktu gimine ir skaičiumi: *el abrigo es mío*, *la maleta es mía*, *las gafas son mías*. Po *ser* artikelis paprastai nerašomas."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Es tuyo este paraguas?",
+       "Ar šis skėtis yra tavo?"
+      ],
+      [
+       "Estas llaves no son mías.",
+       "Šie raktai yra ne mano."
+      ],
+      [
+       "Mi coche es rojo y el tuyo es azul.",
+       "Mano automobilis yra raudonas, o tavasis — mėlynas."
+      ],
+      [
+       "Elena es amiga mía.",
+       "Elena yra mano draugė. (viena iš mano draugių)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Su artikeliu tai reiškia „manasis, tavasis“: *el mío, la mía, los tuyos*. Ilgoji forma gali eiti ir po daiktavardžio: *un amigo mío* — vienas mano draugas."
+    }
+   ]
+  },
+  {
+   "title": "Kieno tai?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Klausiama *¿De quién es …?*, jei daiktas vienas, ir *¿De quién son …?*, jei jų keli. Atsakoma *Es de* + žmogus arba *Es mío*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿De quién es este abrigo? — Es de mi hermana.",
+       "Kieno šis paltas? — Mano sesers."
+      ],
+      [
+       "¿De quién son estas gafas? — Son mías.",
+       "Kieno šie akiniai? — Mano."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lietuvių žodžiui „savo“ ispaniškai atskiro žodžio nėra. Sakoma *mi, tu, su* pagal tai, kas atlieka veiksmą: *Busco mi libro.* — Aš ieškau savo knygos. *Pablo busca su libro.* — Pablas ieško savo knygos (arba kieno nors kito — tai suprantama iš pokalbio)."
+    },
+    {
+     "t": "text",
+     "s": "Kalbant apie kūno dalis ir drabužius, kuriuos vilki, dažnai vartojamas artikelis, o ne *mi*: *Levanto la mano.* — Aš pakeliu ranką."
+    },
+    {
+     "t": "text",
+     "s": "Ženklas keičia reikšmę: *tu* — tavo, *tú* — tu; *mi* — mano, *mí* — man, mane (po prielinksnio: *para mí*)."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mano sesuo dirba mokykloje.",
+       "Mi hermana trabaja en una escuela."
+      ],
+      [
+       "Kur yra tavo raktai?",
+       "¿Dónde están tus llaves?"
+      ],
+      [
+       "Mūsų kaimynai yra malonūs.",
+       "Nuestros vecinos son simpáticos."
+      ],
+      [
+       "Koks tavo vardas? (su *cuál*)",
+       "¿Cuál es tu nombre?"
+      ],
+      [
+       "Šis lagaminas yra ne mano.",
+       "Esta maleta no es mía."
+      ],
+      [
+       "Kieno ši kuprinė?",
+       "¿De quién es esta mochila?"
+      ],
+      [
+       "Tai Pablo kuprinė.",
+       "Es la mochila de Pablo."
+      ],
+      [
+       "Marija rašo savo motinai.",
+       "María le escribe a su madre."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 20 pamokos"
+}

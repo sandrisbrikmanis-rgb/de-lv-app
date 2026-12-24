@@ -1,0 +1,343 @@
+{
+ "id": "pageWhenSoThat",
+ "title": "Kai, kad, prieš",
+ "subtitle": "cuando, para que, antes de que",
+ "intro": "Tariamoji nuosaka vartojama ir po „kai“, jei kalbama apie ateitį, taip pat po „kad“ (tikslas) ir „prieš“, jei antrąjį veiksmą atlieka kas nors kitas.",
+ "sections": [
+  {
+   "title": "Trumpa apžvalga",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cuando*",
+       "kai",
+       "tariamoji nuosaka, jei tai dar tik įvyks"
+      ],
+      [
+       "*para que*",
+       "kad (tikslas)",
+       "tariamoji nuosaka"
+      ],
+      [
+       "*antes de que*",
+       "prieš; kol ne",
+       "tariamoji nuosaka"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando llegues a casa, llámame.",
+       "Kai pareisi namo, paskambink man."
+      ],
+      [
+       "Hablo despacio para que me entiendas.",
+       "Aš kalbu lėtai, kad tu mane suprastum."
+      ],
+      [
+       "Vamos a casa antes de que llueva.",
+       "Eikime namo, kol nepradėjo lyti."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cuando",
+       "kai"
+      ],
+      [
+       "para que",
+       "kad (tikslas)"
+      ],
+      [
+       "antes de",
+       "prieš"
+      ],
+      [
+       "hasta que",
+       "kol, iki"
+      ],
+      [
+       "en cuanto",
+       "kai tik"
+      ],
+      [
+       "el tiempo",
+       "laikas"
+      ],
+      [
+       "llámame",
+       "paskambink man"
+      ],
+      [
+       "entender",
+       "suprasti"
+      ],
+      [
+       "llover",
+       "lyti"
+      ],
+      [
+       "lavarse",
+       "praustis, plautis"
+      ],
+      [
+       "esperar",
+       "laukti"
+      ],
+      [
+       "encender la lámpara",
+       "įjungti lempą"
+      ],
+      [
+       "mañana",
+       "rytoj"
+      ],
+      [
+       "empezar",
+       "pradėti"
+      ],
+      [
+       "terminar",
+       "baigti"
+      ],
+      [
+       "vámonos",
+       "eikime (iš čia)"
+      ],
+      [
+       "escríbeme",
+       "parašyk man"
+      ],
+      [
+       "la música",
+       "muzika"
+      ],
+      [
+       "ir a dormir",
+       "eiti miegoti"
+      ],
+      [
+       "oír → oiga",
+       "girdėti"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Formos, kurių čia prireiks",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*llegar*",
+      "*volver*",
+      "*poder*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "tú",
+       "llegues",
+       "vuelvas",
+       "puedas"
+      ],
+      [
+       "él / ella",
+       "llegue",
+       "vuelva",
+       "pueda"
+      ],
+      [
+       "nosotros",
+       "lleguemos",
+       "volvamos",
+       "podamos"
+      ],
+      [
+       "vosotros",
+       "lleguéis",
+       "volváis",
+       "podáis"
+      ],
+      [
+       "ellos / ellas",
+       "lleguen",
+       "vuelvan",
+       "puedan"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kitos formos yra puslapyje „Noriu, kad tu…“."
+    }
+   ]
+  },
+  {
+   "title": "*cuando* — kai",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei kas nors vyksta paprastai arba kiekvieną kartą, po *cuando* vartojamas įprastas esamasis laikas. Jei tai dar tik įvyks, vartojama tariamoji nuosaka. Lietuviškai tada paprastai būna būsimasis laikas: „kai ateisiu“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando tengo tiempo, leo.",
+       "Kai turiu laiko, aš skaitau."
+      ],
+      [
+       "Cuando tenga tiempo, te ayudo.",
+       "Kai turėsiu laiko, aš tau padėsiu."
+      ],
+      [
+       "Cuando vuelva Pablo, comemos.",
+       "Kai Pablas grįš, mes valgysime."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Taip pat vartojami *en cuanto* (kai tik) ir *hasta que* (kol, iki)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En cuanto llegue Ana, empezamos.",
+       "Kai tik ateis Ana, mes pradėsime."
+      ],
+      [
+       "Espera aquí hasta que vuelva.",
+       "Palauk čia, kol grįšiu."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Klausime *¿cuándo?* rašomas su ženklu, ir po jo ši forma nevartojama: *¿Cuándo vienes?* — Kada tu ateisi?"
+    }
+   ]
+  },
+  {
+   "title": "*para que* — kad",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vienas žmogus ką nors daro, kad kitas galėtų daryti ką nors kita. Jei abu veiksmus atlieka vienas žmogus, pakanka *para* + bendraties."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Enciendo la lámpara para que puedas leer.",
+       "Aš įjungiu lempą, kad tu galėtum skaityti."
+      ],
+      [
+       "Enciendo la lámpara para leer.",
+       "Aš įjungiu lempą, kad skaityčiau."
+      ],
+      [
+       "Abro la puerta para que salga el gato.",
+       "Aš atidarau duris, kad katė išeitų."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*antes de que* — kol ne, prieš tai, kai",
+   "b": [
+    {
+     "t": "text",
+     "s": "Čia taip pat: veiksmą atlieka kitas — *antes de que* + tariamoji nuosaka, tas pats — *antes de* + bendratis."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cierra la ventana antes de que entre el gato.",
+       "Uždaryk langą, kol neįėjo katė."
+      ],
+      [
+       "Limpiamos la cocina antes de que vuelva mamá.",
+       "Mes išvalysime virtuvę, kol negrįžo mama."
+      ],
+      [
+       "Me lavo las manos antes de comer.",
+       "Aš plaunuosi rankas prieš valgį."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "*cuando* ir *si* skiriasi: po *si* (jei) lieka įprastas esamasis laikas. *Si tengo tiempo, te ayudo.* — Jei turėsiu laiko, aš tau padėsiu. *Cuando tenga tiempo, te ayudo.* — Kai turėsiu laiko, aš tau padėsiu."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kai būsi namuose, parašyk man.",
+       "Cuando estés en casa, escríbeme."
+      ],
+      [
+       "Kai esu namuose, aš klausausi muzikos.",
+       "Cuando estoy en casa, escucho música."
+      ],
+      [
+       "Aš tau duodu šią knygą, kad tu mokytumeisi.",
+       "Te doy este libro para que estudies."
+      ],
+      [
+       "Eikime iš čia, kol neatėjo mokytojas. (su *antes de que*)",
+       "Vámonos antes de que llegue el profesor."
+      ],
+      [
+       "Kai tik baigsiu, aš tau paskambinsiu.",
+       "En cuanto termine, te llamo."
+      ],
+      [
+       "Senelė kalba garsiai, kad senelis ją girdėtų.",
+       "La abuela habla en voz alta para que el abuelo la oiga."
+      ],
+      [
+       "Aš uždarau duris prieš eidamas miegoti.",
+       "Cierro la puerta antes de ir a dormir."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po puslapio „Noriu, kad tu…“"
+}

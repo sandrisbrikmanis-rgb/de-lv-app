@@ -1,0 +1,471 @@
+{
+ "id": "pageWish",
+ "title": "Noriu, kad tu…",
+ "subtitle": "quiero que vengas",
+ "intro": "Jei noriu, kad ką nors darytų kitas žmogus, ispaniškai keičiasi antrojo veiksmažodžio forma. Ši forma vadinama *subjuntivo*; mes ją vadinsime tariamąja nuosaka. Lietuviškai čia irgi sakome „kad darytų“, ne „kad daro“.",
+ "sections": [
+  {
+   "title": "Trumpa apžvalga",
+   "b": [
+    {
+     "t": "text",
+     "s": "Noriu daryti pats — bendratis. Noriu, kad darytų kitas, — *que* + tariamoji nuosaka."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero cantar.",
+       "Aš noriu dainuoti."
+      ],
+      [
+       "Quiero que cantes.",
+       "Aš noriu, kad tu dainuotum."
+      ],
+      [
+       "Espero que estés bien.",
+       "Tikiuosi, kad tau viskas gerai."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dalį formų jau žinai iš mandagaus liepimo 7 pamokoje: *¡cante!*, *¡abra!*, *¡venga!*. Frazėse *¡Que estés sano!* ir *¡No hables en voz baja!* irgi yra ši forma."
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "esperar",
+       "tikėtis (taip pat: laukti)"
+      ],
+      [
+       "necesitar",
+       "reikėti"
+      ],
+      [
+       "aconsejar",
+       "patarti"
+      ],
+      [
+       "pedir",
+       "prašyti"
+      ],
+      [
+       "pido, pide",
+       "aš prašau, jis prašo"
+      ],
+      [
+       "importante",
+       "svarbu, svarbus"
+      ],
+      [
+       "es importante que",
+       "svarbu, kad"
+      ],
+      [
+       "mejor",
+       "geriau, geresnis"
+      ],
+      [
+       "es mejor que",
+       "geriau, kad"
+      ],
+      [
+       "la verdad",
+       "tiesa"
+      ],
+      [
+       "el tiempo",
+       "laikas"
+      ],
+      [
+       "mañana",
+       "rytoj"
+      ],
+      [
+       "temprano",
+       "anksti"
+      ],
+      [
+       "ir al médico",
+       "eiti pas gydytoją"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Taisyklingos formos",
+   "b": [
+    {
+     "t": "text",
+     "s": "Galūnės tarsi susikeičia vietomis: *-ar* veiksmažodžiai turi *e*, o *-er* ir *-ir* veiksmažodžiai — *a*. Formos *yo* ir *él / ella* yra vienodos."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "tú",
+       "cantes",
+       "comas",
+       "vivas"
+      ],
+      [
+       "él / ella",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "nosotros",
+       "cantemos",
+       "comamos",
+       "vivamos"
+      ],
+      [
+       "vosotros",
+       "cantéis",
+       "comáis",
+       "viváis"
+      ],
+      [
+       "ellos / ellas",
+       "canten",
+       "coman",
+       "vivan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quiere que los niños coman la sopa.",
+       "Motina nori, kad vaikai valgytų sriubą."
+      ],
+      [
+       "El profesor quiere que hablemos en voz alta.",
+       "Mokytojas nori, kad mes kalbėtume garsiai."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kartais keičiasi raidė, kad garsas liktų toks pat: *llegar* → *llegue*, *buscar* → *busque*, *coger* → *coja*."
+    }
+   ]
+  },
+  {
+   "title": "Netaisyklingos formos",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dažnai padeda esamojo laiko forma *yo*. Atmesk *-o* ir pridėk *-a, -as, -a* …: *tengo* → *tenga*, *hago* → *haga*, *vengo* → *venga*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*tener*",
+      "*hacer*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "tú",
+       "tengas",
+       "hagas",
+       "vengas"
+      ],
+      [
+       "él / ella",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "tengamos",
+       "hagamos",
+       "vengamos"
+      ],
+      [
+       "vosotros",
+       "tengáis",
+       "hagáis",
+       "vengáis"
+      ],
+      [
+       "ellos / ellas",
+       "tengan",
+       "hagan",
+       "vengan"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decir → *diga*",
+       "sakyti"
+      ],
+      [
+       "salir → *salga*",
+       "išeiti"
+      ],
+      [
+       "poner → *ponga*",
+       "padėti (ką nors kur nors)"
+      ],
+      [
+       "ver → *vea*",
+       "matyti"
+      ],
+      [
+       "saber → *sepa*",
+       "žinoti, mokėti",
+       "reikia išmokti, šios taisyklės nesilaiko"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*ser* ir *ir* formas reikia išmokti. Rašydamas *estar* formas atkreipk dėmesį į ženklą: *esté*, bet *estemos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*estar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "tú",
+       "seas",
+       "vayas",
+       "estés"
+      ],
+      [
+       "él / ella",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "nosotros",
+       "seamos",
+       "vayamos",
+       "estemos"
+      ],
+      [
+       "vosotros",
+       "seáis",
+       "vayáis",
+       "estéis"
+      ],
+      [
+       "ellos / ellas",
+       "sean",
+       "vayan",
+       "estén"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*-ar* ir *-er* veiksmažodžių su *ie* ir *ue* kaita yra tokia pat kaip esamajame laike: *cerrar* → *cierre*, bet *cerremos*; *poder* → *pueda*, bet *podamos*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito que vengas mañana.",
+       "Man reikia, kad tu rytoj ateitum."
+      ],
+      [
+       "Quiero que seas feliz.",
+       "Aš noriu, kad tu būtum laimingas."
+      ],
+      [
+       "La abuela quiere que Pablo vaya a la escuela.",
+       "Senelė nori, kad Pablas eitų į mokyklą."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Po kurių žodžių ji vartojama?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po žodžių, kuriais ko nors norima, prašoma, patariama arba tikimasi, jei antrąjį veiksmą atlieka kitas žmogus."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*querer que*",
+       "norėti, kad"
+      ],
+      [
+       "*necesitar que*",
+       "reikėti, kad"
+      ],
+      [
+       "*pedir que*",
+       "prašyti, kad"
+      ],
+      [
+       "*aconsejar que*",
+       "patarti, kad"
+      ],
+      [
+       "*esperar que*",
+       "tikėtis, kad"
+      ],
+      [
+       "*es importante que*",
+       "svarbu, kad"
+      ],
+      [
+       "*es mejor que*",
+       "geriau, kad"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te pido que me ayudes.",
+       "Aš prašau, kad tu man padėtum."
+      ],
+      [
+       "Te aconsejo que hables con el profesor.",
+       "Aš tau patariu pasikalbėti su mokytoju."
+      ],
+      [
+       "Espero que Ana tenga tiempo.",
+       "Tikiuosi, kad Ana turės laiko."
+      ],
+      [
+       "Es importante que estudies.",
+       "Svarbu, kad tu mokytumeisi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jei abu veiksmus atlieka vienas žmogus, po *querer*, *necesitar* ir *esperar* paprastai vartojama bendratis: *Espero avanzar.* — Tikiuosi daryti pažangą."
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *quiero* nesakoma *para que*, nors lietuvių „kad“ tinka ir norui, ir tikslui. Teisinga *Quiero que vengas.*"
+    },
+    {
+     "t": "text",
+     "s": "Po *sé que* (žinau, kad) ir *veo que* (matau, kad) vartojamas įprastas esamasis laikas: *Sé que vienes.* — Aš žinau, kad tu ateini."
+    },
+    {
+     "t": "text",
+     "s": "Po *decir* galima ir taip, ir taip, bet keičiasi reikšmė, visai kaip lietuviškai:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá dice que Luis viene.",
+       "Mama sako, kad Luisas ateina."
+      ],
+      [
+       "Mamá dice que Luis venga.",
+       "Mama sako, kad Luisas ateitų."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Aš noriu, kad tu parašytum laišką.",
+       "Quiero que escribas una carta."
+      ],
+      [
+       "Aš nenoriu, kad tu išeitum.",
+       "No quiero que salgas."
+      ],
+      [
+       "Tikiuosi, kad senelis sveikas.",
+       "Espero que el abuelo esté sano."
+      ],
+      [
+       "Man reikia, kad tu tai padarytum šiandien.",
+       "Necesito que lo hagas hoy."
+      ],
+      [
+       "Aš tau patariu eiti pas gydytoją. (su *que*)",
+       "Te aconsejo que vayas al médico."
+      ],
+      [
+       "Geriau, kad vaikai liktų namuose.",
+       "Es mejor que los niños se queden en casa."
+      ],
+      [
+       "Marija nori, kad mes ateitume anksti.",
+       "María quiere que vengamos temprano."
+      ],
+      [
+       "Aš noriu pasakyti tiesą.",
+       "Quiero decir la verdad."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 21 pamokos"
+}

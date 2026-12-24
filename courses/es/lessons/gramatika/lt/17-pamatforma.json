@@ -1,0 +1,419 @@
+{
+ "id": "pageInfinitive",
+ "title": "Veiksmažodis + bendratis",
+ "subtitle": "acabar de, empezar a, soler",
+ "intro": "Jau moki pasakyti *tengo que estudiar* ir *quiero comer*. Taip pat galima pasakyti: aš ką tik pavalgiau, pradedu dirbti, moku plaukti.",
+ "sections": [
+  {
+   "title": "Trumpa apžvalga",
+   "b": [
+    {
+     "t": "text",
+     "s": "Antrasis veiksmažodis lieka bendratimi. Pirmasis keičiasi pagal asmenis, bet *hay que*, *para* ir *sin* nesikeičia."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*acabar de*",
+       "ką tik (padaryti)"
+      ],
+      [
+       "*empezar a*",
+       "pradėti"
+      ],
+      [
+       "*dejar de*",
+       "liautis, baigti"
+      ],
+      [
+       "*soler*",
+       "paprastai ką nors daryti"
+      ],
+      [
+       "*hay que*",
+       "reikia (ką nors daryti)"
+      ],
+      [
+       "*saber*",
+       "mokėti"
+      ],
+      [
+       "*para*",
+       "kad (tikslas)"
+      ],
+      [
+       "*sin*",
+       "be; ko nors nedarant"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Acabo de comer.",
+       "Aš ką tik pavalgiau."
+      ],
+      [
+       "Empiezo a trabajar mañana.",
+       "Rytoj aš pradedu dirbti."
+      ],
+      [
+       "¿Sabes nadar?",
+       "Ar tu moki plaukti?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "acabar",
+       "baigti, užbaigti"
+      ],
+      [
+       "empezar",
+       "pradėti"
+      ],
+      [
+       "soler",
+       "paprastai ką nors daryti"
+      ],
+      [
+       "saber",
+       "žinoti, mokėti"
+      ],
+      [
+       "nadar",
+       "plaukti"
+      ],
+      [
+       "tocar el piano",
+       "skambinti pianinu"
+      ],
+      [
+       "llorar",
+       "verkti"
+      ],
+      [
+       "gritar",
+       "rėkti, šaukti"
+      ],
+      [
+       "mañana",
+       "rytoj"
+      ],
+      [
+       "por la mañana",
+       "rytą"
+      ],
+      [
+       "en verano",
+       "vasarą"
+      ],
+      [
+       "todo el día",
+       "visą dieną"
+      ],
+      [
+       "temprano",
+       "anksti"
+      ],
+      [
+       "cuando",
+       "kai"
+      ],
+      [
+       "el bebé",
+       "kūdikis"
+      ],
+      [
+       "irse",
+       "išeiti"
+      ],
+      [
+       "nada",
+       "niekas, nieko"
+      ],
+      [
+       "para",
+       "kad (tikslas)"
+      ],
+      [
+       "sin",
+       "be"
+      ],
+      [
+       "llegar",
+       "atvykti, ateiti"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Formos",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*empezar*",
+      "*soler*",
+      "*saber*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "empiezo",
+       "suelo",
+       "sé"
+      ],
+      [
+       "tú",
+       "empiezas",
+       "sueles",
+       "sabes"
+      ],
+      [
+       "él / ella",
+       "empieza",
+       "suele",
+       "sabe"
+      ],
+      [
+       "nosotros",
+       "empezamos",
+       "solemos",
+       "sabemos"
+      ],
+      [
+       "vosotros",
+       "empezáis",
+       "soléis",
+       "sabéis"
+      ],
+      [
+       "ellos / ellas",
+       "empiezan",
+       "suelen",
+       "saben"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*acabar* ir *dejar* asmenuojami taip pat kaip *cantar*. *hay que* nesikeičia."
+    }
+   ]
+  },
+  {
+   "title": "*acabar de*, *empezar a*, *dejar de*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*acabar de* rodo, kad kas nors įvyko prieš akimirką. Lietuviškai vartojame būtąjį laiką, o ispaniškai *acabar* yra esamojo laiko."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo acaba de salir.",
+       "Pablas ką tik išėjo."
+      ],
+      [
+       "Acabamos de limpiar la cocina.",
+       "Mes ką tik išvalėme virtuvę."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Nepamiršk mažųjų žodžių *a* ir *de*: *empezar a*, *dejar de*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a llorar.",
+       "Vaikas pradeda verkti."
+      ],
+      [
+       "¿Cuándo empiezas a estudiar?",
+       "Kada tu pradėsi mokytis?"
+      ],
+      [
+       "¡Deja de gritar!",
+       "Liaukis rėkti!"
+      ],
+      [
+       "El bebé deja de llorar cuando viene mamá.",
+       "Kūdikis liaujasi verkti, kai ateina mama."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Be *de* žodis *dejar* paprastai reiškia „padėti“ arba „palikti“: *Dejo el libro en la mesa.* — Aš padedu knygą ant stalo. Su bendratimi be *de* jis reiškia „leisti“."
+    }
+   ]
+  },
+  {
+   "title": "*soler* ir *hay que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*soler* — tai, ką kas nors paprastai daro. Lietuviškai dažnai sakome tiesiog „paprastai“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En verano solemos ir al lago.",
+       "Vasarą mes paprastai einame prie ežero."
+      ],
+      [
+       "¿Qué sueles comer por la mañana?",
+       "Ką tu paprastai valgai rytą?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*hay que* — reikia, bet nepasakyta, kam. Jei sakai, kas turi tai padaryti, vartok *tener que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hay que comprar pan.",
+       "Reikia nupirkti duonos."
+      ],
+      [
+       "Tengo que comprar pan.",
+       "Aš turiu nupirkti duonos."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no tener que* reiškia „nereikia“, o ne „negalima“: *No tienes que venir.* — Tau nereikia ateiti. „Tau negalima“ yra *no puedes* arba *no debes*."
+    }
+   ]
+  },
+  {
+   "title": "*saber* ar *poder*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*saber* — esu išmokęs ir moku. *poder* — dabar galiu arba man leidžiama."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar, pero hoy no puedo.",
+       "Aš moku plaukti, bet šiandien negaliu."
+      ],
+      [
+       "La abuela sabe hacer pan.",
+       "Senelė moka kepti duoną."
+      ],
+      [
+       "¿Puedo abrir la ventana?",
+       "Ar galiu atidaryti langą?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* ir *sin* + bendratis",
+   "b": [
+    {
+     "t": "text",
+     "s": "*para* + bendratis — kad ką nors padarytum. *sin* + bendratis — ko nors nedarant."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo las tijeras para cortar el papel.",
+       "Aš imu žirkles, kad perkirpčiau popierių."
+      ],
+      [
+       "Ana sale sin cerrar la puerta.",
+       "Ana išeina neuždarydama durų."
+      ],
+      [
+       "Luis trabaja todo el día sin comer.",
+       "Luisas visą dieną dirba nevalgęs."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Taip sakoma, jei abu veiksmus atlieka tas pats žmogus. „Kad tu…“ yra *para que*; apie tai yra puslapis „Kai, kad, prieš“."
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "*me, te, lo* … galima prijungti bendraties gale arba rašyti prieš pirmąjį žodį: *Acabo de verlo.* = *Lo acabo de ver.* — Aš jį ką tik mačiau. Su *hay que* jie rašomi tik gale: *Hay que hacerlo.* — Tai reikia padaryti."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mes ką tik atvykome.",
+       "Acabamos de llegar."
+      ],
+      [
+       "Liaukis žaisti ir ateik valgyti!",
+       "¡Deja de jugar y ven a comer!"
+      ],
+      [
+       "Marija pradeda dainuoti.",
+       "María empieza a cantar."
+      ],
+      [
+       "Senelis paprastai keliasi labai anksti. (su *soler*)",
+       "El abuelo suele levantarse muy temprano."
+      ],
+      [
+       "Reikia uždaryti langą. (su *hay que*)",
+       "Hay que cerrar la ventana."
+      ],
+      [
+       "Mano sesuo moka skambinti pianinu.",
+       "Mi hermana sabe tocar el piano."
+      ],
+      [
+       "Aš mokausi, kad daryčiau pažangą.",
+       "Estudio para avanzar."
+      ],
+      [
+       "Jis išeina nieko nesakydamas. (su *irse*)",
+       "Se va sin decir nada."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 21 pamokos"
+}

@@ -1,0 +1,354 @@
+{
+ "id": "pageLikeGustar",
+ "title": "Man skauda, mane domina",
+ "subtitle": "me duele, me interesa",
+ "intro": "Žodį *gustar* jau pažįsti: *me gusta la sopa* — man skani sriuba. Lygiai taip pat vartojami dar keli dažnai reikalingi žodžiai.",
+ "sections": [
+  {
+   "title": "Taip pat kaip *me gusta*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lietuviškai sakome „man skauda galvą“, ir „galvą“ čia yra papildinys. Ispaniškai galva yra veiksnys, o „man“ lieka: *me duele la cabeza*. Veiksmažodis derinamas su tuo, ką skauda arba kas domina, o ne su žmogumi."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me duele la cabeza.",
+       "Man skauda galvą."
+      ],
+      [
+       "Me duelen los pies.",
+       "Man skauda pėdas."
+      ],
+      [
+       "¿Te interesa este libro?",
+       "Ar tave domina ši knyga?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doler (duele, duelen)",
+       "skaudėti"
+      ],
+      [
+       "interesar",
+       "dominti"
+      ],
+      [
+       "encantar",
+       "labai patikti"
+      ],
+      [
+       "importar",
+       "būti svarbiam, rūpėti"
+      ],
+      [
+       "parecer (parece, parecen)",
+       "atrodyti"
+      ],
+      [
+       "faltar",
+       "trūkti"
+      ],
+      [
+       "quedar bien",
+       "tikti (apie drabužius)"
+      ],
+      [
+       "quedar grande, pequeño",
+       "būti per dideliam, per mažam"
+      ],
+      [
+       "la barriga",
+       "pilvas"
+      ],
+      [
+       "el deporte",
+       "sportas"
+      ],
+      [
+       "la música",
+       "muzika"
+      ],
+      [
+       "la película",
+       "filmas"
+      ],
+      [
+       "la idea",
+       "mintis, idėja"
+      ],
+      [
+       "el dinero",
+       "pinigai"
+      ],
+      [
+       "el vestido",
+       "suknelė"
+      ],
+      [
+       "la camisa",
+       "marškiniai"
+      ],
+      [
+       "los pantalones",
+       "kelnės"
+      ],
+      [
+       "los zapatos",
+       "batai"
+      ],
+      [
+       "el vino",
+       "vynas"
+      ],
+      [
+       "aburrido, aburrida",
+       "nuobodus, nuobodi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kaip ji sudaroma?",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "kam?",
+      "vienas daiktas",
+      "keli daiktai"
+     ],
+     "rows": [
+      [
+       "a mí",
+       "me",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ti",
+       "te",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a él / a ella",
+       "le",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a nosotros",
+       "nos",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a vosotros",
+       "os",
+       "duele",
+       "duelen"
+      ],
+      [
+       "a ellos / a ellas",
+       "les",
+       "duele",
+       "duelen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*me, te, le* … yra būtini, o *a mí, a ti* … pridedama tik tada, kai norima pabrėžti ar palyginti. Jei žmogus įvardijamas, prieš jį rašoma *a*, o *le* arba *les* paprastai lieka. *le* ir *les* vartojami ir mandagiai: *¿Le duele la cabeza?* — Ar Jums skauda galvą?"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A Pablo le duele la pierna.",
+       "Pablui skauda koją."
+      ],
+      [
+       "A los niños les encanta la música.",
+       "Vaikams labai patinka muzika."
+      ],
+      [
+       "A mí me interesa el deporte, pero a ella no.",
+       "Mane domina sportas, o jos ne."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* eina prieš *me, te, le*: *No me duele nada.* — Man nieko neskauda."
+    }
+   ]
+  },
+  {
+   "title": "Domina, patinka, trūksta, atrodo",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me interesa*",
+       "mane domina"
+      ],
+      [
+       "*me encanta*",
+       "man labai patinka"
+      ],
+      [
+       "*me importa*",
+       "man svarbu, man rūpi"
+      ],
+      [
+       "*me parece*",
+       "man atrodo"
+      ],
+      [
+       "*me falta*",
+       "man trūksta"
+      ],
+      [
+       "*me da igual*",
+       "man vis tiek"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me encanta cantar.",
+       "Man labai patinka dainuoti."
+      ],
+      [
+       "Nos falta dinero.",
+       "Mums trūksta pinigų."
+      ],
+      [
+       "La película me parece aburrida.",
+       "Filmas man atrodo nuobodus."
+      ],
+      [
+       "¿Vino o agua? — Me da igual.",
+       "Vyno ar vandens? — Man vis tiek."
+      ],
+      [
+       "Me parece que Ana está enferma.",
+       "Man atrodo, kad Ana serga."
+      ],
+      [
+       "No me importa el dinero.",
+       "Pinigai man nesvarbūs."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jei po to eina veiksmažodžio bendratis, vartojama vienaskaita: *me encanta cantar*. Prie *encantar* nepridedama *mucho*, nes jis jau reiškia „labai patikti“."
+    }
+   ]
+  },
+  {
+   "title": "Tinka, per didelis, per mažas",
+   "b": [
+    {
+     "t": "text",
+     "s": "Apie drabužius ir batus sakoma *me queda, me quedan*. Būdvardis derinamas su daiktu."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Este vestido te queda muy bien.",
+       "Ši suknelė tau labai tinka."
+      ],
+      [
+       "Los zapatos me quedan pequeños.",
+       "Batai man per maži."
+      ],
+      [
+       "La camisa le queda grande.",
+       "Marškiniai jam per dideli."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lietuviškai sakome „mane domina“, bet „man patinka“ ir „man skauda“. Ispaniškai visais atvejais yra ta pati eilė: *me, te, le, nos, os, les*. Todėl „jį domina“ yra *le interesa*, o ne *lo interesa*."
+    },
+    {
+     "t": "text",
+     "s": "Su kūno dalimis vartojamas artikelis: *me duele la cabeza*, o ne *me duele mi cabeza*. Kam skauda, jau parodo *me*."
+    },
+    {
+     "t": "text",
+     "s": "„Man irgi“ tokiuose sakiniuose yra *a mí también*, o „man irgi ne“ — *a mí tampoco*."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Man skauda pilvą.",
+       "Me duele la barriga."
+      ],
+      [
+       "Ar tau skauda rankas? (plaštakas)",
+       "¿Te duelen las manos?"
+      ],
+      [
+       "Seneliui skauda nugarą.",
+       "Al abuelo le duele la espalda."
+      ],
+      [
+       "Mus domina šis miestas.",
+       "Nos interesa esta ciudad."
+      ],
+      [
+       "Marijai labai patinka gėlės. (su *encantar*)",
+       "A María le encantan las flores."
+      ],
+      [
+       "Man tai atrodo gera mintis.",
+       "Me parece una buena idea."
+      ],
+      [
+       "Man trūksta dviejų knygų.",
+       "Me faltan dos libros."
+      ],
+      [
+       "Kelnės man per didelės.",
+       "Los pantalones me quedan grandes."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 19 pamokos"
+}

@@ -1,0 +1,389 @@
+{
+ "id": "pageWeather",
+ "title": "Orai, alkis",
+ "subtitle": "hace frío, llueve, tengo hambre",
+ "intro": "Lietuviškai sakome „šalta“ ir „esu alkanas“. Ispaniškai čia vartojama ne „būti“, o *hace* (daro) ir *tengo* (turiu).",
+ "sections": [
+  {
+   "title": "Trys būdai tai pasakyti",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "šalta",
+       "*hace* + daiktavardis: koks oras"
+      ],
+      [
+       "*llueve*",
+       "lyja",
+       "pakanka vieno žodžio"
+      ],
+      [
+       "*tengo hambre*",
+       "esu alkanas",
+       "*tener* + daiktavardis: kaip žmogus jaučiasi"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy hace frío.",
+       "Šiandien šalta."
+      ],
+      [
+       "Llueve mucho.",
+       "Smarkiai lyja."
+      ],
+      [
+       "Tengo hambre.",
+       "Aš esu alkanas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el frío",
+       "šaltis"
+      ],
+      [
+       "el calor",
+       "karštis"
+      ],
+      [
+       "el sol",
+       "saulė"
+      ],
+      [
+       "el viento",
+       "vėjas"
+      ],
+      [
+       "el tiempo",
+       "laikas"
+      ],
+      [
+       "la niebla",
+       "rūkas"
+      ],
+      [
+       "llover",
+       "lyti",
+       "*llueve* — lyja"
+      ],
+      [
+       "nevar",
+       "snigti",
+       "*nieva* — sninga"
+      ],
+      [
+       "el invierno",
+       "žiema"
+      ],
+      [
+       "la nube",
+       "debesis"
+      ],
+      [
+       "el hambre",
+       "alkis (ispaniškai moteriškosios giminės)"
+      ],
+      [
+       "la sed",
+       "troškulys"
+      ],
+      [
+       "el sueño",
+       "miegas, mieguistumas"
+      ],
+      [
+       "el miedo",
+       "baimė"
+      ],
+      [
+       "la prisa",
+       "skubėjimas"
+      ],
+      [
+       "la razón",
+       "teisumas; priežastis"
+      ],
+      [
+       "frío, fría",
+       "šaltas, šalta"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hace* — koks oras",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "šalta"
+      ],
+      [
+       "*hace calor*",
+       "karšta"
+      ],
+      [
+       "*hace sol*",
+       "šviečia saulė"
+      ],
+      [
+       "*hace viento*",
+       "pučia vėjas"
+      ],
+      [
+       "*hace buen tiempo*",
+       "geras oras"
+      ],
+      [
+       "*hace mal tiempo*",
+       "blogas oras"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Forma *hace* čia nesikeičia. *bueno* ir *malo* prieš *tiempo* netenka -o: *buen tiempo*, *mal tiempo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué tiempo hace?",
+       "Koks oras?"
+      ],
+      [
+       "En verano hace mucho calor.",
+       "Vasarą labai karšta."
+      ],
+      [
+       "Hoy hace sol, pero también hace viento.",
+       "Šiandien šviečia saulė, bet pučia ir vėjas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*llueve*, *nieva*, *hay niebla*",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Lyti“ yra *llover*, „snigti“ — *nevar*. Kalbant apie orą vartojama tik viena forma: *llueve* (lyja), *nieva* (sninga). Apie rūką ir debesis sakoma *hay*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llueve y los niños están en casa.",
+       "Lyja, ir vaikai yra namuose."
+      ],
+      [
+       "En enero nieva mucho.",
+       "Sausį daug sninga."
+      ],
+      [
+       "Hay niebla en el bosque.",
+       "Miške rūkas."
+      ],
+      [
+       "Hoy hay muchas nubes.",
+       "Šiandien daug debesų."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*tengo hambre* — esu alkanas",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*tener hambre*",
+       "būti alkanam, norėti valgyti"
+      ],
+      [
+       "*tener sed*",
+       "būti ištroškusiam, norėti gerti"
+      ],
+      [
+       "*tener sueño*",
+       "norėti miego"
+      ],
+      [
+       "*tener frío*",
+       "šalti, jausti šaltį"
+      ],
+      [
+       "*tener calor*",
+       "jausti karštį"
+      ],
+      [
+       "*tener miedo*",
+       "bijoti"
+      ],
+      [
+       "*tener prisa*",
+       "skubėti"
+      ],
+      [
+       "*tener razón*",
+       "būti teisiam"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Asmenuojamas tik *tener*: *tengo, tienes, tiene* … Žodis po jo nesikeičia: vyras, moteris ir keli žmonės sako vienodai."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños tienen hambre.",
+       "Vaikai yra alkani."
+      ],
+      [
+       "¿Tienes sed?",
+       "Ar tu nori gerti?"
+      ],
+      [
+       "María tiene frío.",
+       "Marijai šalta."
+      ],
+      [
+       "Tenemos prisa.",
+       "Mes skubame."
+      ],
+      [
+       "Elena tiene razón.",
+       "Elena teisi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "„Labai“ čia yra *mucho* arba *mucha*, o ne *muy*, nes *frío*, *hambre*, *sed* yra daiktavardžiai."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mucho*",
+       "*frío, calor, sol, viento, sueño, miedo*"
+      ],
+      [
+       "*mucha*",
+       "*hambre, sed, prisa, razón*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo mucho sueño.",
+       "Aš labai noriu miego."
+      ],
+      [
+       "Pablo tiene mucha sed.",
+       "Pablas labai nori gerti."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lietuvių „šalta“ ir „šaltas“ ispaniškai pasakoma trimis būdais. Žiūrėk, kam šalta arba kas yra šaltas:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En la montaña hace frío.",
+       "Kalnuose šalta. (oras)"
+      ],
+      [
+       "Tengo frío.",
+       "Man šalta. (žmogus jaučia šaltį)"
+      ],
+      [
+       "La sopa está fría.",
+       "Sriuba yra šalta. (daiktas)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Soy frío* nereiškia „man šalta“: taip sakoma apie žmogų, kuris su kitais yra šaltas."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Šiandien karšta.",
+       "Hoy hace calor."
+      ],
+      [
+       "Žiemą labai šalta.",
+       "En invierno hace mucho frío."
+      ],
+      [
+       "Lyja, ir pučia vėjas.",
+       "Llueve y hace viento."
+      ],
+      [
+       "Aš esu labai alkanas.",
+       "Tengo mucha hambre."
+      ],
+      [
+       "Ar jūs skubate? (draugams)",
+       "¿Tenéis prisa?"
+      ],
+      [
+       "Senelis nori miego.",
+       "El abuelo tiene sueño."
+      ],
+      [
+       "Tu teisus.",
+       "Tienes razón."
+      ],
+      [
+       "Vanduo yra šaltas.",
+       "El agua está fría."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 20 pamokos"
+}

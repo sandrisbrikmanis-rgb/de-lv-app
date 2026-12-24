@@ -1,0 +1,442 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Veiksmažodis su prielinksniu",
+ "subtitle": "pensar en, soñar con, hablar de",
+ "intro": "Daugelis veiksmažodžių turi savo prielinksnį. Lietuviškai jo vietoje dažnai yra kitas prielinksnis arba tik linksnis, todėl mokykis abiejų žodžių kartu.",
+ "sections": [
+  {
+   "title": "Kiekvienam savas prielinksnis",
+   "b": [
+    {
+     "t": "text",
+     "s": "Lietuviškai visuose trijuose sakiniuose yra „apie“, o ispaniškai kiekviename kitas prielinksnis:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso en ti.",
+       "Aš galvoju apie tave."
+      ],
+      [
+       "Sueño con una casa grande.",
+       "Aš svajoju apie didelį namą."
+      ],
+      [
+       "Hablamos de la escuela.",
+       "Mes kalbame apie mokyklą."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po prielinksnio gali eiti daiktavardis, *mí, ti, él* … arba veiksmažodžio bendratis. Klausime prielinksnis eina pačioje pradžioje: *¿De qué habláis?* — Apie ką jūs kalbate?"
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la fiesta",
+       "šventė, vakarėlis"
+      ],
+      [
+       "el fútbol",
+       "futbolas"
+      ],
+      [
+       "el tiempo",
+       "laikas"
+      ],
+      [
+       "la familia",
+       "šeima"
+      ],
+      [
+       "el juego",
+       "žaidimas"
+      ],
+      [
+       "el viaje",
+       "kelionė"
+      ],
+      [
+       "el mar",
+       "jūra"
+      ],
+      [
+       "la música",
+       "muzika"
+      ],
+      [
+       "llorar",
+       "verkti"
+      ],
+      [
+       "siempre",
+       "visada"
+      ],
+      [
+       "mi, mis",
+       "mano"
+      ],
+      [
+       "su",
+       "jo, jos (kieno)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Su *a*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ayudar a*",
+       "padėti (kam; ką daryti)"
+      ],
+      [
+       "*empezar a*",
+       "pradėti (ką daryti)",
+       "*empiezo, empieza*"
+      ],
+      [
+       "*aprender a*",
+       "išmokti (ką daryti)"
+      ],
+      [
+       "*jugar a*",
+       "žaisti (kokį nors žaidimą)",
+       "*juego, juega*"
+      ],
+      [
+       "*invitar a*",
+       "pakviesti į"
+      ],
+      [
+       "*parecerse a*",
+       "būti panašiam į",
+       "*me parezco, se parece*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a leer.",
+       "Berniukas pradeda skaityti."
+      ],
+      [
+       "Los niños juegan al fútbol.",
+       "Vaikai žaidžia futbolą."
+      ],
+      [
+       "Invito a mis amigos a la fiesta.",
+       "Aš kviečiu savo draugus į vakarėlį."
+      ],
+      [
+       "Ana se parece a su madre.",
+       "Ana panaši į savo motiną."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Su *de*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hablar de*",
+       "kalbėti apie"
+      ],
+      [
+       "*acordarse de*",
+       "prisiminti",
+       "*me acuerdo, se acuerda*"
+      ],
+      [
+       "*olvidarse de*",
+       "pamiršti"
+      ],
+      [
+       "*depender de*",
+       "priklausyti nuo"
+      ],
+      [
+       "*reírse de*",
+       "juoktis iš",
+       "*me río, se ríe*"
+      ],
+      [
+       "*enamorarse de*",
+       "įsimylėti"
+      ],
+      [
+       "*dejar de*",
+       "liautis (ką daryti)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me acuerdo de la canción.",
+       "Aš neprisimenu dainos."
+      ],
+      [
+       "Depende del tiempo.",
+       "Tai priklauso nuo oro."
+      ],
+      [
+       "Luis se ríe del gato.",
+       "Luisas juokiasi iš katės."
+      ],
+      [
+       "La niña deja de llorar.",
+       "Mergaitė liaujasi verkti."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Su *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*pensar en*",
+       "galvoti apie",
+       "*pienso, piensa*"
+      ],
+      [
+       "*creer en*",
+       "tikėti (kuo)"
+      ],
+      [
+       "*confiar en*",
+       "pasitikėti",
+       "*confío, confía*"
+      ],
+      [
+       "*participar en*",
+       "dalyvauti"
+      ],
+      [
+       "*fijarse en*",
+       "atkreipti dėmesį"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso mucho en mi familia.",
+       "Aš daug galvoju apie savo šeimą."
+      ],
+      [
+       "Confío en ti.",
+       "Aš tavimi pasitikiu."
+      ],
+      [
+       "Los alumnos participan en el juego.",
+       "Mokiniai dalyvauja žaidime."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Su *con*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*soñar con*",
+       "svajoti apie, sapnuoti",
+       "*sueño, sueña*"
+      ],
+      [
+       "*casarse con*",
+       "susituokti su"
+      ],
+      [
+       "*encontrarse con*",
+       "susitikti",
+       "*me encuentro, se encuentra*"
+      ],
+      [
+       "*contar con*",
+       "pasikliauti (kuo)",
+       "*cuento, cuenta*"
+      ],
+      [
+       "*enfadarse con*",
+       "supykti ant"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sueño con vivir junto al mar.",
+       "Aš svajoju gyventi prie jūros."
+      ],
+      [
+       "Elena se casa con Pablo.",
+       "Elena tuokiasi su Pablu."
+      ],
+      [
+       "Siempre cuento contigo.",
+       "Aš visada pasikliauju tavimi."
+      ],
+      [
+       "La madre se enfada con el perro.",
+       "Motina supyksta ant šuns."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Su *por*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*preocuparse por*",
+       "nerimauti dėl"
+      ],
+      [
+       "*preguntar por*",
+       "teirautis (apie ką), klausti (kur kas yra)"
+      ],
+      [
+       "*interesarse por*",
+       "domėtis (kuo)"
+      ],
+      [
+       "*dar las gracias por*",
+       "padėkoti už"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La abuela se preocupa por nosotros.",
+       "Senelė nerimauja dėl mūsų."
+      ],
+      [
+       "Un hombre pregunta por ti.",
+       "Kažkoks vyras teiraujasi apie tave. (nori tave rasti)"
+      ],
+      [
+       "María se interesa por la música.",
+       "Marija domisi muzika."
+      ],
+      [
+       "Te doy las gracias por la carta.",
+       "Aš tau dėkoju už laišką."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Prielinksnis gali pakeisti veiksmažodžio reikšmę:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "contar — *contar con*",
+       "skaičiuoti, pasakoti — pasikliauti (kuo)"
+      ],
+      [
+       "dejar — *dejar de*",
+       "padėti (ką nors kur nors), palikti — liautis"
+      ],
+      [
+       "preguntar a — *preguntar por*",
+       "klausti ko nors (kreiptis į žmogų) — teirautis apie ką nors (ieškoti žmogaus)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kartais prielinksnis yra lietuviškai, o ispaniškai jo nėra: *mirar el árbol* — žiūrėti į medį."
+    },
+    {
+     "t": "text",
+     "s": "Ir *acordarse de*, ir *recordar* reiškia „prisiminti“, bet po *recordar* prielinksnio nėra: *Recuerdo la canción.* — Aš prisimenu dainą."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Apie ką tu svajoji?",
+       "¿Con qué sueñas?"
+      ],
+      [
+       "Mes galvojame apie kelionę.",
+       "Pensamos en el viaje."
+      ],
+      [
+       "Berniukas panašus į savo tėvą.",
+       "El niño se parece a su padre."
+      ],
+      [
+       "Mes pradedame dirbti.",
+       "Empezamos a trabajar."
+      ],
+      [
+       "Ar tu mane prisimeni?",
+       "¿Te acuerdas de mí?"
+      ],
+      [
+       "Jie kalba apie knygą.",
+       "Hablan del libro."
+      ],
+      [
+       "Mokytoja nerimauja dėl mokinių.",
+       "La profesora se preocupa por los alumnos."
+      ],
+      [
+       "Ana tuokiasi su Luisu.",
+       "Ana se casa con Luis."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 21 pamokos"
+}

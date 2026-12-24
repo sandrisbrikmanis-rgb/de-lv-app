@@ -1,0 +1,315 @@
+{
+ "id": "pageWhich",
+ "title": "Kuris ir koks",
+ "subtitle": "¿cuál?, ¿qué?, ¡qué…!",
+ "intro": "Su *¿cuál?* klausiama „kuris iš jų?“. Su *¡qué…!* sušunkama „koks gražus!“, „koks didelis!“.",
+ "sections": [
+  {
+   "title": "Kuris? Koks? Koks…!",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿cuál?*, *¿cuáles?*",
+       "kuris, kuri? kurie, kurios?",
+       "pasirinkimas iš kelių; iškart po jo daiktavardis paprastai neina"
+      ],
+      [
+       "*¿qué libro?*",
+       "kuri knyga? kokia knyga?",
+       "iškart po *qué* eina daiktavardis"
+      ],
+      [
+       "*¡qué grande!*",
+       "koks didelis!",
+       "sušukimas"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu mochila?",
+       "Kuri yra tavo kuprinė?"
+      ],
+      [
+       "¿Qué libro lees?",
+       "Kokią knygą tu skaitai?"
+      ],
+      [
+       "¡Qué grande es el perro!",
+       "Koks didelis šuo!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tu, tus",
+       "tavo"
+      ],
+      [
+       "bonito, bonita",
+       "gražus, graži"
+      ],
+      [
+       "el nombre",
+       "vardas (žmogaus)"
+      ],
+      [
+       "la dirección",
+       "adresas"
+      ],
+      [
+       "el número de teléfono",
+       "telefono numeris"
+      ],
+      [
+       "preferir",
+       "labiau norėti, labiau mėgti",
+       "*prefiero*, *prefieres*, *prefiere*"
+      ],
+      [
+       "tarde",
+       "vėlu, vėlai"
+      ],
+      [
+       "el frío",
+       "šaltis"
+      ],
+      [
+       "la suerte",
+       "sėkmė"
+      ],
+      [
+       "el zapato",
+       "batas"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¿cuál?* — kuris iš jų?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Su *¿cuál?* klausiama, kai reikia rinktis iš kelių. Jei atsakyme lauki kelių, sakyk *¿cuáles?*. Vyriškosios ir moteriškosios giminės forma yra ta pati."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál quieres, el rojo o el azul?",
+       "Kurio tu nori — raudono ar mėlyno?"
+      ],
+      [
+       "¿Cuál de las casas es más vieja?",
+       "Kuris iš namų yra senesnis?"
+      ],
+      [
+       "¿Cuáles son tus zapatos?",
+       "Kurie yra tavo batai?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Su *¿cuál es…?* klausiama ir vardo, adreso ar numerio. Lietuviškai tada paprastai klausiame „koks?“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu nombre?",
+       "Koks tavo vardas? (su *cuál*)"
+      ],
+      [
+       "¿Cuál es tu dirección?",
+       "Koks tavo adresas?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Su *¿qué es…?* prašoma paaiškinti, kas tai yra: *¿Qué es un granero?* — Kas yra daržinė?"
+    }
+   ]
+  },
+  {
+   "title": "Prieš daiktavardį — *¿qué?*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei iškart po klausiamojo žodžio eina daiktavardis, paprastai sakoma *qué*, net jei lietuviškai klausiame „kuris?“. *qué* nesikeičia. Prielinksnis eina prieš jį: *¿en qué…?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué color te gusta más?",
+       "Kuri spalva tau labiausiai patinka?"
+      ],
+      [
+       "¿Qué día viene la abuela?",
+       "Kurią dieną ateina senelė?"
+      ],
+      [
+       "¿En qué planta vives?",
+       "Kuriame aukšte tu gyveni?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡qué…!* — koks…!, kaip…!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *qué* rašomas būdvardis arba toks žodis kaip *bien* ir *tarde*. Paskui eina veiksmažodis."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué altos son los árboles!",
+       "Kokie aukšti medžiai!"
+      ],
+      [
+       "¡Qué bien cantas!",
+       "Kaip gerai tu dainuoji!"
+      ],
+      [
+       "¡Qué tarde es!",
+       "Kaip vėlu!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Po *qué* gali eiti ir daiktavardis. Jei prie jo yra būdvardis, tarp jų dažnai rašoma *más*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué frío!",
+       "Kaip šalta!"
+      ],
+      [
+       "¡Qué suerte tienes!",
+       "Kaip tau pasisekė!"
+      ],
+      [
+       "¡Qué flores más bonitas!",
+       "Kokios gražios gėlės!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Įprasti sušukimai, kuriuos girdėsi dažnai:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "¡Qué bien!",
+       "Kaip gerai!"
+      ],
+      [
+       "¡Qué pena!",
+       "Kaip gaila!"
+      ],
+      [
+       "¡Qué rico!",
+       "Kaip skanu!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei klausi „kiek?“, sakyk *cuánto*, *cuánta*, *cuántos*, *cuántas*. Jei stebiesi ypatybe, sakyk *qué*: juo pasakomas ir „koks…!“, ir „kaip…!“."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuántos años tienes?",
+       "Kiek tau metų?"
+      ],
+      [
+       "¡Qué alto eres!",
+       "Koks tu aukštas!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Lietuvių „kas?“ tinka ir žmogui, ir daiktui. Ispaniškai apie žmogų sakoma *¿quién?*: *¿Quién canta?* — Kas dainuoja?"
+    },
+    {
+     "t": "text",
+     "s": "Klausimuose ir sušukimuose *qué*, *cuál* ir *cuánto* rašomi su kirčio ženklu."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kuris yra tavo namas?",
+       "¿Cuál es tu casa?"
+      ],
+      [
+       "Kurie yra tavo raktai?",
+       "¿Cuáles son tus llaves?"
+      ],
+      [
+       "Kokią dainą tu dainuoji?",
+       "¿Qué canción cantas?"
+      ],
+      [
+       "Koks tavo telefono numeris?",
+       "¿Cuál es tu número de teléfono?"
+      ],
+      [
+       "Kurio (šuns) tu labiau nori — didelio ar mažo?",
+       "¿Cuál prefieres, el grande o el pequeño?"
+      ],
+      [
+       "Koks mažas namas!",
+       "¡Qué pequeña es la casa!"
+      ],
+      [
+       "Kaip gerai tu pieši!",
+       "¡Qué bien dibujas!"
+      ],
+      [
+       "Koks gražus sodas! (su *más*)",
+       "¡Qué jardín más bonito!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 20 pamokos"
+}

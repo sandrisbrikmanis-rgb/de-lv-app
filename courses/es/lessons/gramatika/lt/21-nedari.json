@@ -1,0 +1,372 @@
+{
+ "id": "pageDont",
+ "title": "Nedaryk!",
+ "subtitle": "no comas, no te sientes, no lo hagas",
+ "intro": "Kai kam nors kas nors draudžiama, vien „no“ nepakanka: ispaniškai keičiasi ir pats veiksmažodis.",
+ "sections": [
+  {
+   "title": "Kita forma nei „daryk!“",
+   "b": [
+    {
+     "t": "text",
+     "s": "Liepimą *come* (valgyk!) jau žinai. Bet „nevalgyk!“ yra ne *no come*, o *no comas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Come la sopa!",
+       "Valgyk sriubą!"
+      ],
+      [
+       "¡No comas las bayas!",
+       "Nevalgyk uogų!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Formos yra tos pačios, kurių moko puslapis „Noriu, kad tu…“. Galima įsiminti ir taip: imk mandagų liepimą (7 pamoka) ir pridėk *-s*. *cante* → *no cantes*, *abra* → *no abras*."
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "gritar",
+       "rėkti, šaukti"
+      ],
+      [
+       "tocar",
+       "liesti, prisiliesti"
+      ],
+      [
+       "esperar",
+       "laukti"
+      ],
+      [
+       "olvidar",
+       "pamiršti"
+      ],
+      [
+       "preocuparse",
+       "nerimauti, jaudintis"
+      ],
+      [
+       "fumar",
+       "rūkyti"
+      ],
+      [
+       "nada",
+       "niekas, nieko"
+      ],
+      [
+       "sin",
+       "be"
+      ],
+      [
+       "todavía",
+       "dar"
+      ],
+      [
+       "por favor",
+       "prašom, prašau"
+      ],
+      [
+       "triste",
+       "liūdnas, liūdna"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kaip ji sudaroma",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-ar* veiksmažodžių galūnėje yra *e*, o *-er* ir *-ir* veiksmažodžių — *a*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*canta* → *no cantes*",
+       "dainuok! → nedainuok!"
+      ],
+      [
+       "*come* → *no comas*",
+       "valgyk! → nevalgyk!"
+      ],
+      [
+       "*abre* → *no abras*",
+       "atidaryk! → neatidaryk!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Galūnė rodo, į ką kreipiamasi:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*no cantes*, *no comas*, *no abras*",
+       "nedainuok, nevalgyk, neatidaryk",
+       "tú — vienam draugui"
+      ],
+      [
+       "*no cantéis*, *no comáis*, *no abráis*",
+       "nedainuokite, nevalgykite, neatidarykite",
+       "vosotros — keliems draugams"
+      ],
+      [
+       "*no cante*, *no coma*, *no abra*",
+       "nedainuokite, nevalgykite, neatidarykite",
+       "usted — vienam žmogui, mandagiai"
+      ],
+      [
+       "*no canten*, *no coman*, *no abran*",
+       "nedainuokite, nevalgykite, neatidarykite",
+       "ustedes — keliems, mandagiai"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No cantes ahora.",
+       "Nedainuok dabar!"
+      ],
+      [
+       "No abráis la ventana.",
+       "Neatidarykite lango! (draugams)"
+      ],
+      [
+       "Señora García, no abra la puerta.",
+       "Ponia Garsija, neatidarykite durų!"
+      ],
+      [
+       "No griten, por favor.",
+       "Prašom, nerėkite! (mandagiai, keliems)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Su *usted* ir *ustedes* forma yra ta pati, kuri vartojama įprastame liepime: *abra* — *no abra*. Meksikoje *vosotros* nesakoma: ir draugams sakoma *no canten*."
+    }
+   ]
+  },
+  {
+   "title": "Dažnai vartojami netaisyklingi veiksmažodžiai",
+   "b": [
+    {
+     "t": "text",
+     "s": "Daugeliui padeda forma *yo*: *hago* → *no hagas*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer (*hago*) → *no hagas*",
+       "nedaryk"
+      ],
+      [
+       "decir (*digo*) → *no digas*",
+       "nesakyk"
+      ],
+      [
+       "salir (*salgo*) → *no salgas*",
+       "neišeik"
+      ],
+      [
+       "venir (*vengo*) → *no vengas*",
+       "neateik"
+      ],
+      [
+       "poner (*pongo*) → *no pongas*",
+       "nedėk"
+      ],
+      [
+       "cerrar (*cierro*) → *no cierres*",
+       "neuždaryk"
+      ],
+      [
+       "ir → *no vayas*",
+       "neik"
+      ],
+      [
+       "ser → *no seas*",
+       "nebūk",
+       "koks esi: *no seas perezoso*"
+      ],
+      [
+       "estar → *no estés*",
+       "nebūk",
+       "kaip jautiesi: *no estés triste*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kartais keičiasi raidė, kad garsas liktų toks pat: *tocar* → *no toques*, *jugar* → *no juegues*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salgas sin el gorro.",
+       "Neišeik be kepurės!"
+      ],
+      [
+       "No digas nada.",
+       "Nieko nesakyk!"
+      ],
+      [
+       "No vayas al bosque de noche.",
+       "Neik naktį į mišką!"
+      ],
+      [
+       "No seas perezoso.",
+       "Nebūk tingus!"
+      ],
+      [
+       "No toques el cuchillo.",
+       "Neliesk peilio!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kur rašyti *me, te, lo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Įprastame liepime šie žodeliai rašomi gale, kartu su veiksmažodžiu. Neigiamajame jie rašomi atskirai, tarp *no* ir veiksmažodžio."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siéntate* → *no te sientes*",
+       "atsisėsk! → nesisėsk!"
+      ],
+      [
+       "*sentaos* → *no os sentéis*",
+       "atsisėskite! → nesisėskite! (draugams)"
+      ],
+      [
+       "*siéntese* → *no se siente*",
+       "atsisėskite! → nesisėskite! (mandagiai, vienam)"
+      ],
+      [
+       "*ayúdame* → *no me ayudes*",
+       "padėk man! → nepadėk man!"
+      ],
+      [
+       "*hazlo* → *no lo hagas*",
+       "padaryk tai! → nedaryk to!"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No te levantes.",
+       "Nesikelk!"
+      ],
+      [
+       "No me esperes.",
+       "Nelauk manęs!"
+      ],
+      [
+       "No os sentéis en el suelo.",
+       "Nesisėskite ant grindų! (draugams)"
+      ],
+      [
+       "No lo abras todavía.",
+       "Dar jo neatidaryk!"
+      ],
+      [
+       "No te preocupes.",
+       "Nesijaudink!"
+      ],
+      [
+       "Señora García, no se preocupe.",
+       "Ponia Garsija, nesijaudinkite!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jei žodeliai yra du, pirmiausia sakoma, kam, paskui — ką: *No me lo digas.* — Nesakyk man to!"
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "*No canta.* nėra liepimas. Tai reiškia „jis nedainuoja“ arba „ji nedainuoja“. „Nedainuok!“ yra *No cantes.*"
+    },
+    {
+     "t": "text",
+     "s": "Užrašuose, skirtuose visiems, dažnai vartojama bendratis, kaip ir lietuviškai: *No tocar.* — Neliesti! *No fumar.* — Nerūkyti!"
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Nevalgyk dabar!",
+       "No comas ahora."
+      ],
+      [
+       "Neatidaryk lango!",
+       "No abras la ventana."
+      ],
+      [
+       "Nekalbėkite! (draugams)",
+       "No habléis."
+      ],
+      [
+       "Nesisėsk ant stalo!",
+       "No te sientes en la mesa."
+      ],
+      [
+       "Nerėk!",
+       "No grites."
+      ],
+      [
+       "Nedaryk to!",
+       "No lo hagas."
+      ],
+      [
+       "Ponia Garsija, neateikite šiandien!",
+       "Señora García, no venga hoy."
+      ],
+      [
+       "Nepamiršk raktų!",
+       "No olvides las llaves."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po puslapio „Noriu, kad tu…“"
+}

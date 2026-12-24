@@ -1,0 +1,299 @@
+{
+ "id": "pageAccident",
+ "title": "Netyčia: man nukrito, man sudužo",
+ "subtitle": "se me ha olvidado, se me cayó",
+ "intro": "Kai kas nors nutinka netyčia, lietuviškai sakome „man nukrito“. Ispaniškai mintis labai panaši. Taip pasakoma ir „pamiršau“, nors lietuviškai čia veikėjas esu aš.",
+ "sections": [
+  {
+   "title": "„Man nukrito“, o ne „aš numečiau“",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sakoma *se*, tada *me, te, le* … (man, tau, jam) ir veiksmažodis. Tai rodo, kad kas nors atsitiko, o ne kad kas nors to norėjo."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha caído el vaso.",
+       "Man nukrito stiklinė."
+      ],
+      [
+       "Se me ha olvidado la llave.",
+       "Aš pamiršau raktą. (netyčia)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "caerse → *caído*",
+       "nukristi"
+      ],
+      [
+       "olvidarse",
+       "pasimiršti, būti pamirštam"
+      ],
+      [
+       "romperse → *roto*",
+       "sudužti, sulūžti"
+      ],
+      [
+       "quemarse",
+       "prisvilti, sudegti"
+      ],
+      [
+       "acabarse",
+       "baigtis"
+      ],
+      [
+       "ocurrirse",
+       "ateiti į galvą"
+      ],
+      [
+       "ayer",
+       "vakar"
+      ],
+      [
+       "las gafas",
+       "akiniai"
+      ],
+      [
+       "el móvil",
+       "mobilusis telefonas"
+      ],
+      [
+       "el café",
+       "kava"
+      ],
+      [
+       "la idea",
+       "mintis, idėja"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kaip ji sudaroma",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me ha caído*",
+       "man nukrito"
+      ],
+      [
+       "*se te ha caído*",
+       "tau nukrito"
+      ],
+      [
+       "*se le ha caído*",
+       "jam, jai nukrito",
+       "taip pat „Jums“, jei sakai *usted*"
+      ],
+      [
+       "*se nos ha caído*",
+       "mums nukrito"
+      ],
+      [
+       "*se os ha caído*",
+       "jums nukrito"
+      ],
+      [
+       "*se les ha caído*",
+       "jiems, joms nukrito"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*se* nesikeičia; keičiasi *me, te, le* … Neiginys *no* rašomas pačioje pradžioje: *No se me ha olvidado.* — Aš to nepamiršau."
+    },
+    {
+     "t": "text",
+     "s": "Veiksmažodis derinamas su daiktu, o ne su žmogumi. Vienas daiktas — *ha*, keli — *han*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha roto el plato.",
+       "Man sudužo lėkštė."
+      ],
+      [
+       "Se me han roto los platos.",
+       "Man sudužo lėkštės."
+      ],
+      [
+       "Se te ha olvidado el gorro.",
+       "Tu pamiršai kepurę. (netyčia)"
+      ],
+      [
+       "¿Se os han olvidado las llaves?",
+       "Ar jūs pamiršote raktus? (netyčia)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jei žmogus įvardijamas, prieš jį rašoma *a*, o *le* arba *les* lieka:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A María se le ha caído la cuchara.",
+       "Marijai nukrito šaukštas."
+      ],
+      [
+       "A los niños se les ha roto el trineo.",
+       "Vaikams sulūžo rogės."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vakar: *se me cayó*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Apie tai, kas įvyko vakar arba anksčiau, vartojama būtojo laiko forma *canté* (puslapis „Būtasis laikas“):"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me cayó* — *se me cayeron*",
+       "man nukrito",
+       "vienas daiktas — keli"
+      ],
+      [
+       "*se me olvidó* — *se me olvidaron*",
+       "aš pamiršau"
+      ],
+      [
+       "*se me rompió* — *se me rompieron*",
+       "man sudužo, man sulūžo"
+      ],
+      [
+       "*se me quemó* — *se me quemaron*",
+       "man prisvilo"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer se me cayeron las gafas al agua.",
+       "Vakar man akiniai įkrito į vandenį."
+      ],
+      [
+       "El lunes se le olvidó el cuaderno.",
+       "Pirmadienį jis pamiršo sąsiuvinį. (netyčia)"
+      ],
+      [
+       "Ayer se nos quemó la sopa.",
+       "Vakar mums prisvilo sriuba."
+      ],
+      [
+       "A la abuela se le rompió el espejo.",
+       "Senelei sudužo veidrodis."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dar trys dažni posakiai",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha acabado el café.",
+       "Man baigėsi kava."
+      ],
+      [
+       "Se me ha ocurrido una idea.",
+       "Man kilo mintis."
+      ],
+      [
+       "Se me olvidó llamar a Ana.",
+       "Aš pamiršau paskambinti Anai."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Paskutiniame sakinyje po *se me olvidó* eina bendratis: pamiršau ką nors padaryti."
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tvarka yra *se me*, o ne *me se*."
+    },
+    {
+     "t": "text",
+     "s": "*He roto el plato.* reiškia „aš sudaužiau lėkštę“: tai padariau aš. *Se me ha roto el plato.* reiškia „man sudužo lėkštė“: taip atsitiko."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Man sudužo stiklinė. (ką tik)",
+       "Se me ha roto el vaso."
+      ],
+      [
+       "Šiandien aš pamiršau sąsiuvinį. (netyčia, su *se me*)",
+       "Hoy se me ha olvidado el cuaderno."
+      ],
+      [
+       "Vakar jai nukrito telefonas.",
+       "Ayer se le cayó el móvil."
+      ],
+      [
+       "Ar tu pamiršai raktą? (šiandien; su *se te*)",
+       "¿Se te ha olvidado la llave?"
+      ],
+      [
+       "Mums baigėsi pienas. (ką tik)",
+       "Se nos ha acabado la leche."
+      ],
+      [
+       "Vakar Luisui sulūžo akiniai.",
+       "Ayer a Luis se le rompieron las gafas."
+      ],
+      [
+       "Man nukrito lėkštės. (ką tik)",
+       "Se me han caído los platos."
+      ],
+      [
+       "Vakar man prisvilo duona.",
+       "Ayer se me quemó el pan."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po puslapio „Būtasis laikas“"
+}

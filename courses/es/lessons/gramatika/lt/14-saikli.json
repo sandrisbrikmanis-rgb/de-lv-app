@@ -1,0 +1,363 @@
+{
+ "id": "pageConnectors",
+ "title": "Jungtukai",
+ "subtitle": "por eso, como, aunque, sino",
+ "intro": "Jungtukai sujungia žodžius ir sakinius. *y*, *o*, *pero* ir *porque* jau žinai. Čia yra dar keli, kurie vartojami labai dažnai.",
+ "sections": [
+  {
+   "title": "Trumpa apžvalga",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por eso*",
+       "todėl"
+      ],
+      [
+       "*como*",
+       "kadangi",
+       "sakinio pradžioje"
+      ],
+      [
+       "*aunque*",
+       "nors"
+      ],
+      [
+       "*en cambio*",
+       "o, priešingai; užtat"
+      ],
+      [
+       "*ni… ni*",
+       "nei… nei"
+      ],
+      [
+       "*no…, sino*",
+       "ne…, o"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Estoy enfermo, por eso no trabajo.",
+       "Aš sergu, todėl nedirbu."
+      ],
+      [
+       "Aunque estoy enfermo, trabajo.",
+       "Nors sergu, aš dirbu."
+      ],
+      [
+       "No tengo ni perro ni gato.",
+       "Aš neturiu nei šuns, nei katės."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hace frío",
+       "šalta"
+      ],
+      [
+       "el tiempo",
+       "laikas"
+      ],
+      [
+       "el dinero",
+       "pinigai"
+      ],
+      [
+       "caro",
+       "brangus"
+      ],
+      [
+       "barato",
+       "pigus"
+      ],
+      [
+       "nuevo",
+       "naujas (apie daiktus)"
+      ],
+      [
+       "cansado",
+       "pavargęs"
+      ],
+      [
+       "la bici",
+       "dviratis"
+      ],
+      [
+       "ir en bici",
+       "važiuoti dviračiu"
+      ],
+      [
+       "el té",
+       "arbata"
+      ],
+      [
+       "el café",
+       "kava"
+      ],
+      [
+       "beber",
+       "gerti"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Priežastis: *por eso* ir *como*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tą pačią mintį galima pasakyti trimis būdais. Po *por eso* eina pasekmė, o po *como* ir *porque* — priežastis."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace frío, por eso cierro la ventana.",
+       "Šalta, todėl aš uždarau langą."
+      ],
+      [
+       "Como hace frío, cierro la ventana.",
+       "Kadangi šalta, aš uždarau langą."
+      ],
+      [
+       "Cierro la ventana porque hace frío.",
+       "Aš uždarau langą, nes šalta."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kai *como* reiškia „kadangi“, pirmiausia pasakoma priežastis. Jei priežastis yra sakinio gale, vartojama *porque*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Como no tengo coche, voy en bici.",
+       "Kadangi neturiu automobilio, aš važiuoju dviračiu."
+      ],
+      [
+       "Ana quiere avanzar, por eso estudia mucho.",
+       "Ana nori daryti pažangą, todėl daug mokosi."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*como* be ženklo reiškia ir „kaip“ palyginime: *tan alto como yo* — toks pat aukštas kaip aš. Klausime ženklas rašomas: *¿Cómo estás?* — Kaip tau sekasi?"
+    }
+   ]
+  },
+  {
+   "title": "Priešprieša: *aunque* ir *en cambio*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Po *aunque* (nors) čia vartojamas įprastas esamasis laikas, nes kalbama apie tai, kas tikrai taip yra. *aunque* dalis gali būti sakinio pradžioje arba gale."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque la casa es pequeña, nos gusta mucho.",
+       "Nors namas mažas, jis mums labai patinka."
+      ],
+      [
+       "Luis juega en el patio aunque hace frío.",
+       "Luisas žaidžia kieme, nors šalta."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*aunque* gali reikšti ir „net jei“, ir tada veiksmažodžio forma dažnai būna kita. Apie tai yra puslapis „Abejonės, norai, jausmai“."
+    },
+    {
+     "t": "text",
+     "s": "*en cambio* rodo dviejų žmonių arba dviejų daiktų priešpriešą. Šie žodžiai atskiriami kableliais ir dažnai eina po to, kas lyginama."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano es alto; yo, en cambio, soy bajo.",
+       "Mano brolis yra aukštas, o aš, priešingai, esu žemas."
+      ],
+      [
+       "El coche es caro; la bici, en cambio, es barata.",
+       "Automobilis yra brangus, o dviratis, priešingai, yra pigus."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ni… ni* — nei… nei",
+   "b": [
+    {
+     "t": "text",
+     "s": "Jei *ni… ni* eina po veiksmažodžio, prieš veiksmažodį reikia *no*. Jei sakinys prasideda *ni*, *no* nevartojama."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo ni tiempo ni dinero.",
+       "Aš neturiu nei laiko, nei pinigų."
+      ],
+      [
+       "Hoy no quiero ni leer ni escribir.",
+       "Šiandien aš nenoriu nei skaityti, nei rašyti."
+      ],
+      [
+       "Ni Ana ni Pablo tienen coche.",
+       "Nei Ana, nei Pablas neturi automobilio."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sino* ar *pero*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Čia gerai padeda lietuvių „o“ ir „bet“. *sino* yra „o“ po neiginio, kai antroji dalis pataiso pirmąją: ne tai, o kita. *pero* yra „bet“: jis nieko netaiso, tik kai ką priduria."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lápiz no es rojo, sino azul.",
+       "Pieštukas yra ne raudonas, o mėlynas."
+      ],
+      [
+       "No es mi hermana, sino mi prima.",
+       "Tai ne mano sesuo, o pusseserė."
+      ],
+      [
+       "El lápiz no es nuevo, pero escribe bien.",
+       "Pieštukas nėra naujas, bet rašo gerai."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jei po „o“ eina dar vienas veiksmažodis su asmens galūne, sakoma *sino que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo no lee, sino que dibuja.",
+       "Pablas ne skaito, o piešia."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*y* → *e*, *o* → *u*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Du vienodus garsus greta sunku ištarti. Todėl *y* virsta *e*, jei kitas žodis prasideda garsu i (*i-* arba *hi-*), o *o* virsta *u*, jei jis prasideda garsu o (*o-* arba *ho-*)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "padre *e* hijo",
+       "tėvas ir sūnus"
+      ],
+      [
+       "Ana *e* Inés",
+       "Ana ir Inesa"
+      ],
+      [
+       "siete *u* ocho",
+       "septyni arba aštuoni"
+      ],
+      [
+       "mujer *u* hombre",
+       "moteris arba vyras"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo e Inés cantan juntos.",
+       "Pablas ir Inesa dainuoja kartu."
+      ],
+      [
+       "El niño tiene siete u ocho años.",
+       "Berniukui septyneri ar aštuoneri metai."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Prieš *hie-* lieka *y*, nes toks žodis prasideda garsu j: *agua y hielo* — vanduo ir ledas."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Aš neturiu laiko, todėl nežaidžiu.",
+       "No tengo tiempo, por eso no juego."
+      ],
+      [
+       "Kadangi esu pavargęs, aš lieku namuose.",
+       "Como estoy cansado, me quedo en casa."
+      ],
+      [
+       "Nors sriuba skani, vaikas jos nevalgo.",
+       "Aunque la sopa está buena, el niño no la come."
+      ],
+      [
+       "Aš negeriu nei arbatos, nei kavos.",
+       "No bebo ni té ni café."
+      ],
+      [
+       "Tai ne šuo, o vilkas.",
+       "No es un perro, sino un lobo."
+      ],
+      [
+       "Ana daug mokosi, o Luisas, priešingai, yra tingus.",
+       "Ana estudia mucho; Luis, en cambio, es perezoso."
+      ],
+      [
+       "Marija ir Izabelė dirba sode.",
+       "María e Isabel trabajan en el jardín."
+      ],
+      [
+       "Namas nėra didelis, bet yra šviesus.",
+       "La casa no es grande, pero es luminosa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 21 pamokos"
+}

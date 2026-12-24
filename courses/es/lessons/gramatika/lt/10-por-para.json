@@ -1,0 +1,278 @@
+{
+ "id": "pagePorPara",
+ "title": "Por ir para",
+ "subtitle": "por ti, para ti",
+ "intro": "*para* rodo, kam arba kokiam tikslui kas nors skirta. *por* rodo priežastį, kainą arba kelią.",
+ "sections": [
+  {
+   "title": "Pagrindinis skirtumas",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*para*",
+       "kam? kokiam tikslui?",
+       "tikslas, gavėjas, terminas"
+      ],
+      [
+       "*por*",
+       "kodėl? už kiek? pro kur?",
+       "priežastis, kaina, kelias"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El regalo es para Ana.",
+       "Dovana yra Anai."
+      ],
+      [
+       "Lo hago por Ana.",
+       "Aš tai darau dėl Anos."
+      ],
+      [
+       "Paseamos por el bosque.",
+       "Mes vaikštome po mišką."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Žodžiai",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el regalo",
+       "dovana"
+      ],
+      [
+       "pasear",
+       "vaikščioti, vaikštinėti"
+      ],
+      [
+       "el español",
+       "ispanų kalba"
+      ],
+      [
+       "la tarea",
+       "užduotis, namų darbai"
+      ],
+      [
+       "la lluvia",
+       "lietus"
+      ],
+      [
+       "la ayuda",
+       "pagalba"
+      ],
+      [
+       "el euro",
+       "euras"
+      ],
+      [
+       "el teléfono",
+       "telefonas"
+      ],
+      [
+       "mi",
+       "mano"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* — kam ir kokiam tikslui",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Compro flores para mi madre.",
+       "Aš perku gėlių savo motinai. (gavėjas)"
+      ],
+      [
+       "Ana estudia español para trabajar en España.",
+       "Ana mokosi ispanų kalbos, kad dirbtų Ispanijoje. (tikslas)"
+      ],
+      [
+       "El vaso es para el agua.",
+       "Stiklinė skirta vandeniui. (kam ji skirta)"
+      ],
+      [
+       "La tarea es para el lunes.",
+       "Užduotis yra pirmadieniui. (terminas)"
+      ],
+      [
+       "Para mí, es el mejor libro.",
+       "Mano nuomone, tai geriausia knyga. (nuomonė)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Jei abu veiksmus atlieka tas pats žmogus, po *para* vartojama veiksmažodžio bendratis: *para trabajar* — kad dirbtų."
+    }
+   ]
+  },
+  {
+   "title": "*por* — priežastis, kaina, kelias",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salimos por la lluvia.",
+       "Mes neiname į lauką dėl lietaus. (priežastis)"
+      ],
+      [
+       "Gracias por la ayuda.",
+       "Ačiū už pagalbą. (už ką dėkojama)"
+      ],
+      [
+       "Compro el libro por diez euros.",
+       "Aš perku knygą už dešimt eurų. (kaina)"
+      ],
+      [
+       "El gato entra por la ventana.",
+       "Katė įeina pro langą. (kelias)"
+      ],
+      [
+       "Hablo con la abuela por teléfono.",
+       "Aš kalbu su senele telefonu. (ryšio priemonė)"
+      ],
+      [
+       "Luis está enfermo y hoy trabajo por él.",
+       "Luisas serga, ir šiandien aš dirbu už jį. (kieno vietoje)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Įprasti posakiai su *por*:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "por eso",
+       "todėl"
+      ],
+      [
+       "por favor",
+       "prašom, prašau"
+      ],
+      [
+       "por ejemplo",
+       "pavyzdžiui"
+      ],
+      [
+       "por fin",
+       "pagaliau"
+      ],
+      [
+       "por la mañana",
+       "rytą"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vienas žodis keičia reikšmę",
+   "b": [
+    {
+     "t": "text",
+     "s": "Šiose porose skiriasi tik *por* ir *para*, bet reikšmė yra kita."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué estudias?",
+       "Kodėl tu mokaisi? (priežastis)"
+      ],
+      [
+       "¿Para qué estudias?",
+       "Kokiu tikslu tu mokaisi?"
+      ],
+      [
+       "Lo hago por ti.",
+       "Aš tai darau dėl tavęs."
+      ],
+      [
+       "Lo hago para ti.",
+       "Aš tai darau tau. (tu tai gausi)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Atkreipk dėmesį",
+   "b": [
+    {
+     "t": "text",
+     "s": "„Už“ ir „dėl“ ispaniškai dažnai yra *por*, bet „apie“ — ne. Kai kalbama kokia nors tema, sakoma *hablar de*: *Hablamos de la casa.* — Mes kalbame apie namą."
+    },
+    {
+     "t": "text",
+     "s": "„Kad dirbtų“ yra *para trabajar*, o ne *por trabajar*."
+    },
+    {
+     "t": "text",
+     "s": "*porque* (nes) rašomas kartu, o klausimas *¿por qué?* (kodėl?) — dviem žodžiais ir su kirčio ženklu."
+    }
+   ]
+  },
+  {
+   "title": "Išversk",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Laiškas skirtas seneliui.",
+       "La carta es para el abuelo."
+      ],
+      [
+       "Aš perku obuolių už du eurus.",
+       "Compro manzanas por dos euros."
+      ],
+      [
+       "Ačiū už knygą.",
+       "Gracias por el libro."
+      ],
+      [
+       "Šuo išeina pro duris.",
+       "El perro sale por la puerta."
+      ],
+      [
+       "Luisas dirba, kad nusipirktų automobilį.",
+       "Luis trabaja para comprar un coche."
+      ],
+      [
+       "Aš tai darau dėl vaikų.",
+       "Lo hago por los niños."
+      ],
+      [
+       "Aš sergu, todėl šiandien nedirbu.",
+       "Estoy enfermo, por eso hoy no trabajo."
+      ],
+      [
+       "Ši kuprinė skirta tau.",
+       "Esta mochila es para ti."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Rekomenduojama po 21 pamokos"
+}
