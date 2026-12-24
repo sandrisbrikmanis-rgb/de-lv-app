@@ -1,0 +1,10 @@
+# Luksemburgiešu kartīšu pārbaude pēc LOD (oficiālā vārdnīca) — viena grupa g (1–9)
+Kartītes: `/home/claude/de-lv-app/courses/en/cards/tulk/lb/<fails>.txt` (avots ar angļu un latviešu tekstu: `../src/<fails>.txt`). Tu NELABO kartītes, tikai raksti priekšlikumus. Noteikumi: `lb/NOTEIKUMI.md`, `../../RULES-tulkosana.md`.
+Trīs saraksti (`fails:rinda`):
+1. `/home/claude/w/lodg-g.txt` 1. daļa — artikuls neatbilst LOD dzimtei (daļa ir viltus trauksme: laiks „um néng Auer”, „e bësse(n) X”, daudzskaitlis, vārds citā nozīmē).
+2. tā paša faila 2. daļa — vārdi, kuru LOD nav. Izlaid: angļu vārdi piemēros, īpašvārdi, izrunas pieraksti, pareizi salikteņi, kuru abas daļas ir LOD (bet pārbaudi savienojuma burtu un vai LOD nav cits parastais vārds). Pārbaudi visu pārējo: vācisms (ausklappbar, seufzen, Umlaut u. tml.), kļūdaina rakstība, neesoša forma.
+3. `/home/claude/w/lodm-g.txt` — virsraksta nozīmes, kur LOD tulkojumā tieši šā angļu vārda nav. Vairums ir pareizi; meklē tās, kur luksemburgiešu vārds nozīmē ko citu, ir rets vai vācisks, un LOD ir labāks vārds.
+Rīks (atļauts tīmeklis tikai uz lod.lu ar šo): `python3 /home/claude/w/lod.py <vārdi>`; `--de Seufzen` / `--en sigh` / `--fr soupir` meklē pēc tulkojuma; `--p` formas un locījumi; `--x` piemēri. Jaunajam vārdam OBLIGĀTI jābūt LOD (statuss JA/FORMA/N-LIKUMS) vai saliktenim no LOD daļām. Ja LOD nav nekā piemērota, pārfrāzē teikumu ar LOD vārdiem; ja nevar, atstāj un ieraksti `nav-g.txt`.
+Ja vārdu maini, maini VISAS tā rindas savā grupā (virsraksts, X, E, C, T, I), arī us-failā, kopā ar artikulu, dzimti, locījumu un n-likumu. Violetais `_…_` ap to pašu nozīmi, zilais `*…*` nemainās, C rindā viens ` = `.
+Izvade: `/home/claude/w/kt/lb/lod/<fails>.tsv`, rinda = 5 lauki ar tabulatoru: `angļu vārds (tieši kā aiz @)⇥A|B⇥esošā rinda pilnībā, burtiski⇥jaunā rinda pilnībā⇥iemesls + LOD vārds`. A = LOD skaidri rāda kļūdu, B = uzlabojums/šaubas. Viena rinda tikai vienu reizi (visi labojumi kopā). Beigās ar skriptu pārbaudi, ka 3. lauks burtiski ir failā, 4. sākas ar to pašu burtu un ka visi jaunie vārdi ir LOD.
+Atbildē 2 rindas: cik A/B, kas palika neatrisināts.

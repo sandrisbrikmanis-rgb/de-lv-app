@@ -1,0 +1,6 @@
+# Otrā lasīšana: LB labojumi pēc LOD (tu NEesi autors)
+1) Nodarbības: `/home/claude/de-lv-app/courses/en/lessons/i18n/parbaude/lb-lod.tsv` (nr, D, ielikts, VECAIS, JAUNAIS, iemesls) — 237 rindas, jau ieliktas; kopā ar apkārtējām rindām tās redzamas `/home/claude/w/tr/lb/skats-1…5.txt` (`nr | angļu | latviešu | luksemburgiešu`).
+2) Kartītes: `/home/claude/w/kt/lb/lod3/*.tsv` (vārds, A|B, VECĀ, JAUNĀ, iemesls) — 107 rindas, jau ieliktas `/home/claude/de-lv-app/courses/en/cards/tulk/lb/<fails>.txt`; latviešu paraugs `…/cards/txt/<fails>.txt`.
+Failus NELABO, tikai ziņo. LOD: `python3 /home/claude/w/lod.py <vārdi>` (`--de/--en/--fr`, `--x` piemēri, `--p` formas).
+Meklē: jaunajam vārdam LOD ir cita nozīme; dzimte/artikuls/galotne/daudzskaitlis/verba forma/n-likums nesakrīt; blakus rindās (vārdu saraksts ↔ teikumi ↔ atbildes) palicis vecais vārds; teikums neatbilst angļu/latviešu tekstam; labāks parasts LOD vārds. Gaumes dēļ nemaini.
+Izvade: `/home/claude/w/kt/lb/nod2.tsv` (nr, esošais teksts BURTISKI, labotais, iemesls + LOD) un `/home/claude/w/kt/lb/lod4/<fails>.tsv` (vārds, A|B, rinda BURTISKI kā tagad failā, labotā, iemesls). Pārbaudi ar skriptu, ka „esošais” ir burtiski. Īsa atskaite latviski.
