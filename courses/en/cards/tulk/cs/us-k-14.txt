@@ -1,0 +1,116 @@
+@ player | Hráč • Přehrávač
+C sportovec = Sportovci trénují každý den.
+
+@ station | Nádraží, stanice • Policejní stanice • Hasičská stanice
+X Čerpací _stanice_ je pro Američany *gas station*, pro Brity *petrol station*.
+C nástupiště = Počkej na mě na nástupišti.
+
+@ appointment | Termín (u lékaře) • Jmenování do funkce
+T Lékař, kadeřník, banka – *appointment*. Stůl nebo hotel – *reservation*.
+
+@ theater | Divadlo • Kino
+X Hlavní myšlenka: *theater* je místo, kde se sledují představení – _divadlo_ – nebo filmy – _kino_.
+X Celý název _kina_ je *movie theater*, ale když se mluví o filmu, stačí *theater*.
+X _Divadlo_ jako umění je bez členu: *She studies theater.* – Studuje _divadlo_.
+E V sobotu jsme viděli v _divadle_ hru.
+E Tenhle film dávají jen v _kinech_.
+E _Divadlo_ bylo plné.
+E Popcorn si můžeš koupit v _kině_.
+E V New Yorku je mnoho slavných _divadel_.
+C kino = Pojďme dnes večer do kina.
+C hra (divadelní) = Hra má tři dějství.
+C jeviště, pódium = Zpěvačka vyšla na pódium.
+T Když je poblíž *movie* nebo *popcorn*, je to _kino_; když *play* nebo *actors*, je to _divadlo_.
+T V _divadle_ se díváš na *a play*, v _kině_ na *a movie*.
+I Američané píšou *theater*, Britové *theatre*. Kino je pro Brity *cinema*.
+I V britské angličtině *theatre* znamená i operační sál. V USA je to *operating room*.
+
+@ deep | Hluboký (o vodě) • Hluboký (o hlase)
+X Rozměr stojí před slovem: *two meters deep* – dva metry _hluboký_.
+
+@ practice | Cvičit • Praktikovat (v povolání)
+X Hlavní myšlenka: *practice* jako sloveso znamená dělat něco znovu a znovu: _cvičit_, abys to uměl lépe, nebo _praktikovat_ ve svém povolání.
+X Po *practice* je sloveso ve tvaru s -ing: *practice speaking* – _cvičit_ mluvení.
+X _Praktikovat_ se říká o lékařích, právnících a o víře: *practice law* – _pracovat jako právník_.
+E Každý den _cvičí_ na klavír.
+E Dr. Brown tu _praktikuje_ od roku 2005.
+E _Cvičili_ jsme svůj tanec na dvoře.
+E Musíš _cvičit_ parkování.
+E Je to _praktikující_ právník.
+C trénovat = Trénují dvakrát týdně.
+C opakovat = Opakuj tu větu po mně.
+C učit se; studovat = Musím se učit na test.
+T Když po *practice* následuje dovednost (*the guitar*, *English*), znamená _cvičit_; když povolání (*medicine*, *law*), _praktikovat_.
+T Sloveso i podstatné jméno píšou Američané stejně, s c: *to practice*, *the practice*.
+I Britové píšou sloveso s s: *practise*, ale podstatné jméno s c: *practice*.
+I Řekni *practice swimming*, ne „practice to swim“.
+
+@ exercise | Cvičení (v učebnici) • Cvičení (pohyb) • Uplatnit (právo)
+X O pohybu obecně je slovo nepočitatelné (*get some exercise*), ale jeden _cvik_ nebo jedno _cvičení_ v knize je *an exercise*.
+
+@ practice | Cvičení • Ordinace • Zvyklost
+C ordinace = Ordinace otevírá v osm.
+I Američané píšou podstatné jméno i sloveso *practice*. Britové píšou sloveso s s: *practise*.
+I Studentská praxe ve firmě není *practice*. Řekni *internship*.
+
+@ hike | Túra • Zvýšení cen
+X Hlavní myšlenka: *hike* je dlouhá chůze v přírodě – _túra_. Ve zprávách je to také prudké _zvýšení cen_.
+X Jako sloveso *hike* znamená _jít na túru_: *go hiking* – vydat se na _túru_.
+X Jaké _zvýšení_ to je, upřesňuje slovo před ním: *a price hike* – _zvýšení cen_, *a tax hike* – _zvýšení_ daní.
+E Šli jsme na dlouhou _túru_ v kopcích.
+E Lidé se zlobí kvůli _zvýšení cen_.
+E Došli na _túře_ až k vodopádu.
+E Vezmi si na _túru_ dobré boty.
+E V lednu přijde další _zvýšení_ nájmu.
+C procházka = Pojďme na procházku.
+C lézt, vystoupit nahoru = Vystoupili jsme až na vrchol.
+C nárůst; zvýšit se = Prodej zaznamenal nárůst.
+T Když je poblíž *price*, *rent* nebo *tax*, je to _zvýšení_; když *boots*, *hills* nebo *trail*, je to _túra_.
+T *Walk* je krátká a lehká, *hike* dlouhá a v přírodě.
+I Řekni *go on a hike* nebo *go hiking*, ne „go to hike“.
+I Ve formálním textu je pro _zvýšení cen_ bezpečnější *increase* nebo *rise*; *hike* je slovo z hovorové řeči a ze zpráv.
+
+@ laundry | Prádlo • Prádelna
+C dávka (prádla) = Musím vyprat dvě dávky prádla.
+
+@ far | Daleko • Mnohem (lepší)
+X Druhý stupeň je *farther* nebo *further* – _dál_. O vzdálenosti Američané častěji říkají *farther*.
+I S číslem se *far* nepoužívá: *It's two kilometers away*, ne „It's two kilometers far“.
+
+@ further | Dál • Další
+X O vzdálenosti se hodí *further* i *farther* (Američané častěji volí *farther*). Ve významu _další_ se hodí jen *further*.
+
+@ workshop | Dílna • Workshop (praktický seminář)
+C autoservis, opravna = Moje auto je v autoservisu.
+
+@ fairly | Docela • Spravedlivě
+C docela (hovorově) = Film byl docela dobrý.
+
+@ fork | Vidlička • Rozcestí
+I *Fork* jsou dvě cesty z jedné, *intersection* je místo, kde se cesty kříží.
+
+@ nurse | Zdravotní sestra • Kojit (dítě)
+T *Nursery* je dětský pokoj, ale ošetřování nemocných je *nursing*.
+
+@ quiz | Krátká písemka • Kvíz
+X Hlavní myšlenka: *quiz* jsou otázky, na které se odpovídá: ve škole _krátká písemka_, pro zábavu _kvíz_.
+X V množném čísle se z zdvojuje: *quizzes*.
+X Televizní _kvíz_ je *quiz show* nebo *game show*. Nečekaná _písemka_ ve škole je *a pop quiz*.
+E Vyhráli jsme _kvíz_ v rádiu.
+E Zítra píšeme _krátkou písemku_ z matematiky.
+E Udělej si tenhle _kvíz_ a zjisti, kolik toho víš.
+E Moje malá sestra miluje _kvízy_ o zvířatech.
+E Učitelka nám dala nečekanou _písemku_.
+C test, zkouška = Test jsem udělal.
+C zkouška (závěrečná) = Zkouška je v červnu.
+C hlavolam; puzzle = Tohle puzzle má 500 dílků.
+T Když je *quiz* v televizi, v rádiu nebo v časopise, je to _kvíz_; když ve škole, je to _krátká písemka_.
+T Podle délky: *quiz* – *test* – *exam*, od nejkratšího po nejdelší.
+I V britské škole je _písemka_ obvykle *test*, ne *quiz*.
+I Matematika je pro Američany *math*, pro Brity *maths*.
+
+@ tour | Prohlídka • Turné
+I Školní výlet je *a field trip*, ne *a school tour*.
+
+@ magazine | Časopis • Zásobník (zbraně)
+I *Magazine* není obchod, i když podobné slovo to v některých jazycích znamená, třeba v ruštině. Obchod je *store* nebo *shop*.
