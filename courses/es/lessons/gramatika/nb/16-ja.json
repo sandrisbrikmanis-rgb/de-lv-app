@@ -1,0 +1,263 @@
+{
+ "id": "pageIf",
+ "title": "Hvis",
+ "subtitle": "si + tagadne",
+ "intro": "Med *si* uttrykker man en betingelse: hvis du har tid, hvis du vil, hvis det regner. Etter *si* bruker man vanlig presens, også når det gjelder framtiden.",
+ "sections": [
+  {
+   "title": "Kort oversikt",
+   "b": [
+    {
+     "t": "text",
+     "s": "*si* + presens, og i den andre delen — presens, futurum eller imperativ."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si quieres, te ayudo.",
+       "Hvis du vil, hjelper jeg deg."
+      ],
+      [
+       "Si llueve, jugamos en casa.",
+       "Hvis det regner, leker vi hjemme."
+      ],
+      [
+       "Si tienes tiempo, ven.",
+       "Hvis du har tid, så kom."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el tiempo",
+       "tid"
+      ],
+      [
+       "llueve",
+       "det regner"
+      ],
+      [
+       "hace frío",
+       "det er kaldt"
+      ],
+      [
+       "mañana",
+       "i morgen"
+      ],
+      [
+       "el hambre",
+       "sult"
+      ],
+      [
+       "tener hambre",
+       "å være sulten"
+      ],
+      [
+       "la sed",
+       "tørst"
+      ],
+      [
+       "tener sed",
+       "å være tørst"
+      ],
+      [
+       "tarde",
+       "sent"
+      ],
+      [
+       "llegar tarde",
+       "å komme for sent"
+      ],
+      [
+       "saber",
+       "å vite"
+      ],
+      [
+       "no sé",
+       "jeg vet ikke"
+      ],
+      [
+       "entender (entiendo)",
+       "å forstå (jeg forstår)"
+      ],
+      [
+       "quédate",
+       "bli (værende)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Etter *si* — presens, ikke futurum",
+   "b": [
+    {
+     "t": "text",
+     "s": "På norsk sier vi «hvis det regner» også om i morgen. Spansk gjør det samme: etter *si* bruker man ikke futurum i slike setninger."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hvis det regner",
+       "*si llueve*"
+      ],
+      [
+       "hvis du har tid",
+       "*si tienes tiempo*"
+      ],
+      [
+       "hvis de kommer",
+       "*si vienen*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si mañana hace frío, no vamos al lago.",
+       "Hvis det er kaldt i morgen, går vi ikke til innsjøen."
+      ],
+      [
+       "Si estás enfermo, quédate en casa.",
+       "Hvis du er syk, så bli hjemme."
+      ],
+      [
+       "Puedes coger una manzana si tienes hambre.",
+       "Du kan ta et eple hvis du er sulten."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Hvis setningen begynner med *si*, setter man komma etter denne delen. Hvis *si* står midt i setningen, setter man vanligvis ikke komma."
+    },
+    {
+     "t": "text",
+     "s": "Her handler det om noe som virkelig kan skje. En setning som «hvis jeg hadde en bil» krever andre former, og dem lærer du ikke på denne siden."
+    }
+   ]
+  },
+  {
+   "title": "*por si* og *si no*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*por si* — i tilfelle. Også etter *por si* kan man bruke vanlig presens."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo el gorro por si hace frío.",
+       "Jeg tar med luen i tilfelle det er kaldt."
+      ],
+      [
+       "Lleva agua por si tienes sed.",
+       "Ta med vann i tilfelle du blir tørst."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*si no* — hvis ikke, ellers. Det skrives i to ord. *sino* i ett ord betyr «men» (ikke dette, men noe annet)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si no quieres la sopa, come pan.",
+       "Hvis du ikke vil ha suppen, så spis brød."
+      ],
+      [
+       "Corre; si no, llegamos tarde.",
+       "Løp, ellers kommer vi for sent."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*si* — også «om»",
+   "b": [
+    {
+     "t": "text",
+     "s": "Etter «jeg vet ikke», «å spørre» og lignende ord betyr *si* «om»."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé si Ana está en casa.",
+       "Jeg vet ikke om Ana er hjemme."
+      ],
+      [
+       "¿Sabes si hay pan?",
+       "Vet du om det er brød?"
+      ],
+      [
+       "El profesor pregunta si entendemos el libro.",
+       "Læreren spør om vi forstår boken."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I et vanlig spørsmål trenger man ikke noe slikt ord, akkurat som på norsk: *¿Vienes?* — Kommer du?"
+    },
+    {
+     "t": "text",
+     "s": "Pass på aksenttegnet: *sí* — ja, *si* — hvis, om."
+    }
+   ]
+  },
+  {
+   "title": "Oversett",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hvis du vil, kan du komme med meg.",
+       "Si quieres, puedes venir conmigo."
+      ],
+      [
+       "Hvis det regner i morgen, blir jeg hjemme.",
+       "Si mañana llueve, me quedo en casa."
+      ],
+      [
+       "Hvis jeg har tid, skriver jeg et brev til deg.",
+       "Si tengo tiempo, te escribo una carta."
+      ],
+      [
+       "Åpne vinduet hvis du kan.",
+       "Abre la ventana si puedes."
+      ],
+      [
+       "Jeg vet ikke om Pablo kommer i dag.",
+       "No sé si Pablo viene hoy."
+      ],
+      [
+       "Jeg tar med vann i tilfelle barna er tørste.",
+       "Cojo agua por si los niños tienen sed."
+      ],
+      [
+       "Hvis du ikke forstår, så spør læreren.",
+       "Si no entiendes, pregunta al profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales etter leksjon 21"
+}

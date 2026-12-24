@@ -1,0 +1,610 @@
+{
+ "id": "pagePast",
+ "title": "Fortid",
+ "subtitle": "he cantado, canté, cantaba",
+ "intro": "Om fortiden bruker spansk oftest tre former. På norsk dekker «jeg sang» ofte to av dem: både noe som skjedde én gang, og noe som pleide å skje.",
+ "sections": [
+  {
+   "title": "Tre fortidsformer",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*he cantado*",
+       "jeg har sunget",
+       "handlingen er avsluttet, men knyttet til nåtiden: i dag, denne uken, allerede"
+      ],
+      [
+       "*canté*",
+       "jeg sang",
+       "handlingen skjedde og tok slutt: i går, på mandag, i fjor"
+      ],
+      [
+       "*cantaba*",
+       "jeg sang (før, vanligvis)",
+       "hvordan det var før, hva som gjentok seg, eller hva som fortsatt pågikk da"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy he comido una manzana.",
+       "I dag har jeg spist et eple."
+      ],
+      [
+       "Ayer comí una manzana.",
+       "I går spiste jeg et eple."
+      ],
+      [
+       "Antes comía manzanas todos los días.",
+       "Før spiste jeg epler hver dag."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I tabellene har *usted* samme form som *él / ella*, og *ustedes* samme form som *ellos*. *vosotros* sier man bare i Spania, i Mexico sier man *ustedes*."
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ayer",
+       "i går"
+      ],
+      [
+       "hoy",
+       "i dag"
+      ],
+      [
+       "ya",
+       "allerede"
+      ],
+      [
+       "antes",
+       "før, tidligere"
+      ],
+      [
+       "cuando",
+       "da, når"
+      ],
+      [
+       "todos los días",
+       "hver dag"
+      ],
+      [
+       "el año pasado",
+       "i fjor"
+      ],
+      [
+       "el lunes",
+       "på mandag"
+      ],
+      [
+       "esta semana",
+       "denne uken"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*he cantado* — jeg har sunget",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ta *he, has, ha* … og legg til det andre ordet: *-ar* → *-ado*, *-er* og *-ir* → *-ido*. Det andre ordet endrer seg ikke: menn og kvinner sier det samme."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*haber*",
+      "*cantar*",
+      "*comer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "he",
+       "cantado",
+       "comido"
+      ],
+      [
+       "tú",
+       "has",
+       "cantado",
+       "comido"
+      ],
+      [
+       "él / ella",
+       "ha",
+       "cantado",
+       "comido"
+      ],
+      [
+       "nosotros",
+       "hemos",
+       "cantado",
+       "comido"
+      ],
+      [
+       "vosotros",
+       "habéis",
+       "cantado",
+       "comido"
+      ],
+      [
+       "ellos / ellas",
+       "han",
+       "cantado",
+       "comido"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "De vanligste unntakene:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer → *hecho*",
+       "gjort"
+      ],
+      [
+       "decir → *dicho*",
+       "sagt"
+      ],
+      [
+       "escribir → *escrito*",
+       "skrevet"
+      ],
+      [
+       "abrir → *abierto*",
+       "åpnet"
+      ],
+      [
+       "ver → *visto*",
+       "sett"
+      ],
+      [
+       "poner → *puesto*",
+       "lagt, satt"
+      ],
+      [
+       "romper → *roto*",
+       "revet i stykker, knust"
+      ],
+      [
+       "volver → *vuelto*",
+       "kommet tilbake"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Has escrito la carta?",
+       "Har du skrevet brevet?"
+      ],
+      [
+       "Los niños han abierto la ventana.",
+       "Barna har åpnet vinduet."
+      ],
+      [
+       "Hoy no hemos estudiado.",
+       "I dag har vi ikke studert."
+      ],
+      [
+       "El abuelo ya ha vuelto.",
+       "Bestefar har allerede kommet tilbake."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*he* og det andre ordet skilles aldri. *no* og *me, te, lo* står foran: *No lo he visto.* — Jeg har ikke sett ham (det)."
+    }
+   ]
+  },
+  {
+   "title": "*canté* — skjedde og tok slutt",
+   "b": [
+    {
+     "t": "text",
+     "s": "Verb på *-er* og *-ir* har de samme endelsene."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "canté",
+       "comí",
+       "viví"
+      ],
+      [
+       "tú",
+       "cantaste",
+       "comiste",
+       "viviste"
+      ],
+      [
+       "él / ella",
+       "cantó",
+       "comió",
+       "vivió"
+      ],
+      [
+       "nosotros",
+       "cantamos",
+       "comimos",
+       "vivimos"
+      ],
+      [
+       "vosotros",
+       "cantasteis",
+       "comisteis",
+       "vivisteis"
+      ],
+      [
+       "ellos / ellas",
+       "cantaron",
+       "comieron",
+       "vivieron"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Pass på aksenttegnet: *canto* — jeg synger, men *cantó* — han sang. Formene *cantamos* og *vivimos* er de samme som i presens."
+    },
+    {
+     "t": "text",
+     "s": "Vanlige uregelmessige verb. I denne formen er *ser* og *ir* like: *fui* — jeg var eller jeg gikk."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ir, ser*",
+      "*hacer*",
+      "*tener*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "fui",
+       "hice",
+       "tuve"
+      ],
+      [
+       "tú",
+       "fuiste",
+       "hiciste",
+       "tuviste"
+      ],
+      [
+       "él / ella",
+       "fue",
+       "hizo",
+       "tuvo"
+      ],
+      [
+       "nosotros",
+       "fuimos",
+       "hicimos",
+       "tuvimos"
+      ],
+      [
+       "vosotros",
+       "fuisteis",
+       "hicisteis",
+       "tuvisteis"
+      ],
+      [
+       "ellos / ellas",
+       "fueron",
+       "hicieron",
+       "tuvieron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "estar → *estuve*, *estuvo*",
+       "jeg var, han var"
+      ],
+      [
+       "venir → *vine*, *vino*",
+       "jeg kom, han kom"
+      ],
+      [
+       "decir → *dije*, *dijo*",
+       "jeg sa, han sa (de sa — *dijeron*)"
+      ],
+      [
+       "poner → *puse*, *puso*",
+       "jeg la, han la"
+      ],
+      [
+       "poder → *pude*, *pudo*",
+       "jeg kunne, han kunne"
+      ],
+      [
+       "dar → *di*, *dio*",
+       "jeg ga, han ga"
+      ],
+      [
+       "ver → *vi*, *vio*",
+       "jeg så, han så"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer compré pan y leche.",
+       "I går kjøpte jeg brød og melk."
+      ],
+      [
+       "El niño abrió la puerta y salió.",
+       "Gutten åpnet døren og gikk ut."
+      ],
+      [
+       "El lunes Pablo fue al bosque.",
+       "På mandag gikk Pablo til skogen."
+      ],
+      [
+       "¿Qué hiciste ayer?",
+       "Hva gjorde du i går?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cantaba* — før, vanligvis",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-ar* → *-aba*, *-er* og *-ir* → *-ía*. Formene *yo* og *él / ella* er like. Bare tre verb er uregelmessige: *ser*, *ir* og *ver*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantaba",
+       "comía",
+       "vivía"
+      ],
+      [
+       "tú",
+       "cantabas",
+       "comías",
+       "vivías"
+      ],
+      [
+       "él / ella",
+       "cantaba",
+       "comía",
+       "vivía"
+      ],
+      [
+       "nosotros",
+       "cantábamos",
+       "comíamos",
+       "vivíamos"
+      ],
+      [
+       "vosotros",
+       "cantabais",
+       "comíais",
+       "vivíais"
+      ],
+      [
+       "ellos / ellas",
+       "cantaban",
+       "comían",
+       "vivían"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*ver*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "era",
+       "iba",
+       "veía"
+      ],
+      [
+       "tú",
+       "eras",
+       "ibas",
+       "veías"
+      ],
+      [
+       "él / ella",
+       "era",
+       "iba",
+       "veía"
+      ],
+      [
+       "nosotros",
+       "éramos",
+       "íbamos",
+       "veíamos"
+      ],
+      [
+       "vosotros",
+       "erais",
+       "ibais",
+       "veíais"
+      ],
+      [
+       "ellos / ellas",
+       "eran",
+       "iban",
+       "veían"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuando era niño, vivía en Madrid.",
+       "Da jeg var barn, bodde jeg i Madrid. (en kvinne sier *niña*)"
+      ],
+      [
+       "El abuelo tenía un perro.",
+       "Bestefar hadde en hund."
+      ],
+      [
+       "La casa era grande y luminosa.",
+       "Huset var stort og lyst."
+      ],
+      [
+       "Los niños jugaban en el patio todos los días.",
+       "Barna lekte på gårdsplassen hver dag."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvilken form skal man velge?",
+   "b": [
+    {
+     "t": "text",
+     "s": "På norsk står det «studerte» i begge setningene, men på spansk er formene forskjellige:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer estudié mucho.",
+       "I går studerte jeg mye. (i går, og det tok slutt)"
+      ],
+      [
+       "Antes estudiaba mucho.",
+       "Før studerte jeg mye. (vanligvis)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Begge kan stå i samme setning: *-aba / -ía* viser hva som pågikk, og *canté*-formen viser hva som skjedde mens det pågikk."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Leía un libro cuando llegó mi hermano.",
+       "Jeg leste en bok da broren min kom."
+      ],
+      [
+       "Los niños jugaban en el jardín cuando el gato subió al tejado.",
+       "Barna lekte i hagen da katten klatret opp på taket."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Om i dag og om noe som nettopp har skjedd, sier man i Spania vanligvis *he comprado*, i Mexico oftere *compré*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy he comprado pan.",
+       "I dag kjøpte jeg brød. (i Spania)"
+      ],
+      [
+       "Hoy compré pan.",
+       "I dag kjøpte jeg brød. (i Mexico)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oversett",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "I går spiste jeg to epler.",
+       "Ayer comí dos manzanas."
+      ],
+      [
+       "I dag har jeg arbeidet mye.",
+       "Hoy he trabajado mucho."
+      ],
+      [
+       "Da jeg var barn, hadde jeg en katt.",
+       "Cuando era niño, tenía un gato."
+      ],
+      [
+       "María åpnet vinduet.",
+       "María abrió la ventana."
+      ],
+      [
+       "Har du sett broren min?",
+       "¿Has visto a mi hermano?"
+      ],
+      [
+       "I går gikk vi til skogen.",
+       "Ayer fuimos al bosque."
+      ],
+      [
+       "Før bodde bestemor i et hus ved innsjøen.",
+       "Antes la abuela vivía en una casa junto al lago."
+      ],
+      [
+       "Hva sa han?",
+       "¿Qué dijo?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales etter leksjon 21"
+}

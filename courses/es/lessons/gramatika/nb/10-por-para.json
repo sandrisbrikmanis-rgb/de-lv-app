@@ -1,0 +1,278 @@
+{
+ "id": "pagePorPara",
+ "title": "Por og para",
+ "subtitle": "por ti, para ti",
+ "intro": "*para* viser hvem eller hvilket formål noe er ment for. *por* viser årsak, pris eller vei.",
+ "sections": [
+  {
+   "title": "Hovedforskjellen",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*para*",
+       "til hvem? til hvilket formål?",
+       "formål, mottaker, frist"
+      ],
+      [
+       "*por*",
+       "hvorfor? for hvor mye? hvilken vei?",
+       "årsak, pris, vei"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El regalo es para Ana.",
+       "Gaven er til Ana."
+      ],
+      [
+       "Lo hago por Ana.",
+       "Jeg gjør det for Anas skyld."
+      ],
+      [
+       "Paseamos por el bosque.",
+       "Vi går tur gjennom skogen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el regalo",
+       "gave"
+      ],
+      [
+       "pasear",
+       "å gå tur"
+      ],
+      [
+       "el español",
+       "spansk (språket)"
+      ],
+      [
+       "la tarea",
+       "oppgave, lekse"
+      ],
+      [
+       "la lluvia",
+       "regn"
+      ],
+      [
+       "la ayuda",
+       "hjelp"
+      ],
+      [
+       "el euro",
+       "euro"
+      ],
+      [
+       "el teléfono",
+       "telefon"
+      ],
+      [
+       "mi",
+       "min, mitt"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* — til hvem og til hvilket formål",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Compro flores para mi madre.",
+       "Jeg kjøper blomster til moren min. (mottaker)"
+      ],
+      [
+       "Ana estudia español para trabajar en España.",
+       "Ana studerer spansk for å arbeide i Spania. (formål)"
+      ],
+      [
+       "El vaso es para el agua.",
+       "Glasset er til vannet. (hva det er ment for)"
+      ],
+      [
+       "La tarea es para el lunes.",
+       "Oppgaven er til mandag. (frist)"
+      ],
+      [
+       "Para mí, es el mejor libro.",
+       "For meg er det den beste boken. (mening)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Hvis det er samme person som gjør begge deler, står verbet etter *para* i grunnform: *para trabajar* — for å arbeide."
+    }
+   ]
+  },
+  {
+   "title": "*por* — årsak, pris, vei",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salimos por la lluvia.",
+       "Vi går ikke ut på grunn av regnet. (årsak)"
+      ],
+      [
+       "Gracias por la ayuda.",
+       "Takk for hjelpen. (det man takker for)"
+      ],
+      [
+       "Compro el libro por diez euros.",
+       "Jeg kjøper boken for ti euro. (pris)"
+      ],
+      [
+       "El gato entra por la ventana.",
+       "Katten kommer inn gjennom vinduet. (vei)"
+      ],
+      [
+       "Hablo con la abuela por teléfono.",
+       "Jeg snakker med bestemor i telefonen. (kommunikasjonsmåte)"
+      ],
+      [
+       "Luis está enfermo y hoy trabajo por él.",
+       "Luis er syk, og i dag arbeider jeg i stedet for ham. (i noens sted)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Faste uttrykk med *por*:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "por eso",
+       "derfor"
+      ],
+      [
+       "por favor",
+       "vær så snill"
+      ],
+      [
+       "por ejemplo",
+       "for eksempel"
+      ],
+      [
+       "por fin",
+       "endelig"
+      ],
+      [
+       "por la mañana",
+       "om morgenen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ett ord endrer betydningen",
+   "b": [
+    {
+     "t": "text",
+     "s": "I disse parene er det bare *por* og *para* som skiller, men betydningen er en annen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué estudias?",
+       "Hvorfor studerer du? (årsak)"
+      ],
+      [
+       "¿Para qué estudias?",
+       "Hva studerer du for? (formål)"
+      ],
+      [
+       "Lo hago por ti.",
+       "Jeg gjør det for din skyld."
+      ],
+      [
+       "Lo hago para ti.",
+       "Jeg lager det til deg. (du skal få det)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "Norsk «for» kan være både *por* og *para*, men når man snakker om et emne, bruker man ingen av dem. Da sier man *hablar de*: *Hablamos de la casa.* — Vi snakker om huset."
+    },
+    {
+     "t": "text",
+     "s": "«For å arbeide» heter *para trabajar*, ikke *por trabajar*."
+    },
+    {
+     "t": "text",
+     "s": "*porque* (fordi) skrives i ett ord, men spørsmålet *¿por qué?* (hvorfor?) — i to ord og med aksenttegn."
+    }
+   ]
+  },
+  {
+   "title": "Oversett",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Brevet er til bestefar.",
+       "La carta es para el abuelo."
+      ],
+      [
+       "Jeg kjøper epler for to euro.",
+       "Compro manzanas por dos euros."
+      ],
+      [
+       "Takk for boken.",
+       "Gracias por el libro."
+      ],
+      [
+       "Hunden går ut gjennom døren.",
+       "El perro sale por la puerta."
+      ],
+      [
+       "Luis arbeider for å kjøpe en bil.",
+       "Luis trabaja para comprar un coche."
+      ],
+      [
+       "Jeg gjør det for barnas skyld.",
+       "Lo hago por los niños."
+      ],
+      [
+       "Jeg er syk, derfor arbeider jeg ikke i dag.",
+       "Estoy enfermo, por eso hoy no trabajo."
+      ],
+      [
+       "Denne sekken er til deg.",
+       "Esta mochila es para ti."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales etter leksjon 21"
+}

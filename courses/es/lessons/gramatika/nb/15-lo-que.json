@@ -1,0 +1,267 @@
+{
+ "id": "pageLoQue",
+ "title": "Det som …",
+ "subtitle": "que, lo que, quien",
+ "intro": "Med disse ordene føyer man enda en del til setningen: boken som jeg leser; det du sier; vennen som jeg snakker med.",
+ "sections": [
+  {
+   "title": "Kort oversikt",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*que*",
+       "som",
+       "etter et substantiv: *el libro que…*"
+      ],
+      [
+       "*lo que*",
+       "det som",
+       "når det ikke står noe substantiv"
+      ],
+      [
+       "*con quien*, *a quien*",
+       "som … med, som … til",
+       "om en person, etter preposisjon"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El libro que leo es largo.",
+       "Boken som jeg leser, er lang."
+      ],
+      [
+       "Lo que dices es interesante.",
+       "Det du sier, er interessant."
+      ],
+      [
+       "La niña con quien juego es mi prima.",
+       "Jenta som jeg leker med, er kusinen min."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "interesante",
+       "interessant"
+      ],
+      [
+       "la verdad",
+       "sannhet"
+      ],
+      [
+       "entender",
+       "å forstå"
+      ],
+      [
+       "no entiendo",
+       "jeg forstår ikke"
+      ],
+      [
+       "todo",
+       "alt"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "la ropa",
+       "klær"
+      ],
+      [
+       "necesitar",
+       "å trenge"
+      ],
+      [
+       "necesito",
+       "jeg trenger"
+      ],
+      [
+       "oír (oigo)",
+       "å høre (jeg hører)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*que* — som",
+   "b": [
+    {
+     "t": "text",
+     "s": "*que* endrer seg ikke: det passer til hankjønn og hunkjønn, entall og flertall, personer og ting. På norsk kan «som» ofte sløyfes («boken jeg leser»), men *que* må alltid være med."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña que canta es mi hermana.",
+       "Jenta som synger, er søsteren min."
+      ],
+      [
+       "El hombre que vive aquí es carpintero.",
+       "Mannen som bor her, er snekker."
+      ],
+      [
+       "Las manzanas que están en la cesta son rojas.",
+       "Eplene som er i kurven, er røde."
+      ],
+      [
+       "La película que vemos es muy larga.",
+       "Filmen som vi ser på, er veldig lang."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*que* betyr også «at»: *Ana dice que está enferma.* — Ana sier at hun er syk."
+    }
+   ]
+  },
+  {
+   "title": "*lo que* — det som",
+   "b": [
+    {
+     "t": "text",
+     "s": "*lo que* bruker man når man ikke nevner hva det gjelder. Der norsk kan ha «hva» eller bare «det» («hva du sier», «det du sier»), må spansk ha hele uttrykket, også *lo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No entiendo lo que dices.",
+       "Jeg forstår ikke hva du sier."
+      ],
+      [
+       "Lo que hay en la cesta es para ti.",
+       "Det som er i kurven, er til deg."
+      ],
+      [
+       "Esto es lo que necesito.",
+       "Dette er det jeg trenger."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*todo lo que* — alt som. *lo que más me gusta* — det jeg liker best."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Todo lo que dice Pablo es verdad.",
+       "Alt det Pablo sier, er sant."
+      ],
+      [
+       "Lo que más me gusta es cantar.",
+       "Det jeg liker best, er å synge."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I skrift kan du også se *aquello que*. Betydningen er den samme, men det lyder mer høytidelig."
+    }
+   ]
+  },
+  {
+   "title": "*con quien* — som … med",
+   "b": [
+    {
+     "t": "text",
+     "s": "Etter en preposisjon (*con*, *a*, *para*, *de*) kan man si *quien* om én person og *quienes* om flere. På norsk står preposisjonen til slutt («som jeg snakker med»), på spansk alltid foran."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El hombre con quien hablo es el profesor.",
+       "Mannen som jeg snakker med, er læreren."
+      ],
+      [
+       "La señora a quien ayudo es mi tía.",
+       "Damen som jeg hjelper, er tanten min."
+      ],
+      [
+       "Los amigos con quienes juego viven en esta calle.",
+       "Vennene som jeg leker med, bor i denne gaten."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I samtaler sier man ofte også *con el que*, *con la que*: *el hombre con el que hablo*. Slik sier man også om ting, der *quien* ikke passer: *la pala con la que cavo* — spaden som jeg graver med."
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "Uten preposisjon sier man *que* om en person, ikke *quien*: *el hombre que habla* — mannen som snakker."
+    },
+    {
+     "t": "text",
+     "s": "På norsk setter vi komma etter en slik del: «Boken som jeg leser, er lang.» På spansk er det ikke noe komma når delen forklarer nøyaktig hvilken person eller ting det gjelder: *El libro que leo es largo.*"
+    },
+    {
+     "t": "text",
+     "s": "I spørsmål har ordet aksenttegn: *¿Qué lees?* — Hva leser du? Når det binder sammen deler av setningen, er det ikke noe aksenttegn: *el libro que lees* — boken som du leser."
+    }
+   ]
+  },
+  {
+   "title": "Oversett",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Gutten som løper, er broren min.",
+       "El niño que corre es mi hermano."
+      ],
+      [
+       "Brødet som bestemor kjøper, smaker godt.",
+       "El pan que compra la abuela está bueno."
+      ],
+      [
+       "Det du gjør, er veldig bra.",
+       "Lo que haces está muy bien."
+      ],
+      [
+       "Jeg hører ikke hva læreren sier.",
+       "No oigo lo que dice el profesor."
+      ],
+      [
+       "Alt som er i skapet, er gammelt.",
+       "Todo lo que hay en el armario es viejo."
+      ],
+      [
+       "Venninnen som jeg snakker med, er Ana.",
+       "La amiga con quien hablo es Ana."
+      ],
+      [
+       "Klærne som er på stolen, er skitne.",
+       "La ropa que está en la silla está sucia."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales etter leksjon 21"
+}

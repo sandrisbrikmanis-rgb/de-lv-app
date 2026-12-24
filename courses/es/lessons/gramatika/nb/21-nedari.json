@@ -1,0 +1,372 @@
+{
+ "id": "pageDont",
+ "title": "Ikke gjør det!",
+ "subtitle": "no comas, no te sientes, no lo hagas",
+ "intro": "Når man forbyr noen noe, er det ikke nok med *no*: på spansk skifter også verbet form.",
+ "sections": [
+  {
+   "title": "En annen form enn «gjør det!»",
+   "b": [
+    {
+     "t": "text",
+     "s": "Imperativen *come* (spis!) kjenner du allerede. Men «ikke spis!» er ikke *no come*, det er *no comas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Come la sopa!",
+       "Spis suppen!"
+      ],
+      [
+       "¡No comas las bayas!",
+       "Ikke spis bærene!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Formene er de samme som på siden «Jeg vil at du skal …». Man kan også huske dem slik: ta den høflige imperativen (leksjon 7) og legg til *-s*. *cante* → *no cantes*, *abra* → *no abras*."
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "gritar",
+       "å rope, å skrike"
+      ],
+      [
+       "tocar",
+       "å røre, å ta på"
+      ],
+      [
+       "esperar",
+       "å vente"
+      ],
+      [
+       "olvidar",
+       "å glemme"
+      ],
+      [
+       "preocuparse",
+       "å bekymre seg"
+      ],
+      [
+       "fumar",
+       "å røyke"
+      ],
+      [
+       "nada",
+       "ingenting, ikke noe"
+      ],
+      [
+       "sin",
+       "uten"
+      ],
+      [
+       "todavía",
+       "ennå, fortsatt"
+      ],
+      [
+       "por favor",
+       "vær så snill"
+      ],
+      [
+       "triste",
+       "trist"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvordan lages den?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Verb på *-ar* har *e* i endelsen, og verb på *-er* og *-ir* har *a*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*canta* → *no cantes*",
+       "syng! → ikke syng!"
+      ],
+      [
+       "*come* → *no comas*",
+       "spis! → ikke spis!"
+      ],
+      [
+       "*abre* → *no abras*",
+       "åpne! → ikke åpne!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Endelsen viser hvem man snakker til:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*no cantes*, *no comas*, *no abras*",
+       "ikke syng, ikke spis, ikke åpne",
+       "tú — til én venn"
+      ],
+      [
+       "*no cantéis*, *no comáis*, *no abráis*",
+       "ikke syng, ikke spis, ikke åpne",
+       "vosotros — til flere venner"
+      ],
+      [
+       "*no cante*, *no coma*, *no abra*",
+       "ikke syng, ikke spis, ikke åpne",
+       "usted — til én person, høflig"
+      ],
+      [
+       "*no canten*, *no coman*, *no abran*",
+       "ikke syng, ikke spis, ikke åpne",
+       "ustedes — til flere, høflig"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No cantes ahora.",
+       "Ikke syng nå!"
+      ],
+      [
+       "No abráis la ventana.",
+       "Ikke åpne vinduet! (til flere venner)"
+      ],
+      [
+       "Señora García, no abra la puerta.",
+       "Fru García, ikke åpne døren!"
+      ],
+      [
+       "No griten, por favor.",
+       "Vær så snill, ikke skrik! (høflig, til flere)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med *usted* og *ustedes* er formen den samme som i vanlig imperativ: *abra* — *no abra*. I Mexico sier man ikke *vosotros*: også til venner sier man *no canten*."
+    }
+   ]
+  },
+  {
+   "title": "Vanlige uregelmessige verb",
+   "b": [
+    {
+     "t": "text",
+     "s": "For mange hjelper *yo*-formen: *hago* → *no hagas*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer (*hago*) → *no hagas*",
+       "ikke gjør"
+      ],
+      [
+       "decir (*digo*) → *no digas*",
+       "ikke si"
+      ],
+      [
+       "salir (*salgo*) → *no salgas*",
+       "ikke gå ut"
+      ],
+      [
+       "venir (*vengo*) → *no vengas*",
+       "ikke kom"
+      ],
+      [
+       "poner (*pongo*) → *no pongas*",
+       "ikke legg, ikke sett"
+      ],
+      [
+       "cerrar (*cierro*) → *no cierres*",
+       "ikke lukk"
+      ],
+      [
+       "ir → *no vayas*",
+       "ikke gå"
+      ],
+      [
+       "ser → *no seas*",
+       "ikke vær",
+       "hvordan du er som person: *no seas perezoso*"
+      ],
+      [
+       "estar → *no estés*",
+       "ikke vær",
+       "hvordan du føler deg: *no estés triste*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Noen ganger skifter en bokstav for at lyden skal forbli den samme: *tocar* → *no toques*, *jugar* → *no juegues*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salgas sin el gorro.",
+       "Ikke gå ut uten lue!"
+      ],
+      [
+       "No digas nada.",
+       "Ikke si noe!"
+      ],
+      [
+       "No vayas al bosque de noche.",
+       "Ikke gå til skogen om natten!"
+      ],
+      [
+       "No seas perezoso.",
+       "Ikke vær lat!"
+      ],
+      [
+       "No toques el cuchillo.",
+       "Ikke rør kniven!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvor setter man *me, te, lo*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "I vanlig imperativ skriver man disse små ordene på slutten, sammen med verbet. I nektende imperativ står de for seg selv, mellom *no* og verbet."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siéntate* → *no te sientes*",
+       "sett deg! → ikke sett deg!"
+      ],
+      [
+       "*sentaos* → *no os sentéis*",
+       "sett dere! → ikke sett dere! (til venner)"
+      ],
+      [
+       "*siéntese* → *no se siente*",
+       "sett Dem! → ikke sett Dem! (høflig, til én)"
+      ],
+      [
+       "*ayúdame* → *no me ayudes*",
+       "hjelp meg! → ikke hjelp meg!"
+      ],
+      [
+       "*hazlo* → *no lo hagas*",
+       "gjør det! → ikke gjør det!"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No te levantes.",
+       "Ikke reis deg!"
+      ],
+      [
+       "No me esperes.",
+       "Ikke vent på meg!"
+      ],
+      [
+       "No os sentéis en el suelo.",
+       "Ikke sett dere på gulvet! (til venner)"
+      ],
+      [
+       "No lo abras todavía.",
+       "Ikke åpne det ennå!"
+      ],
+      [
+       "No te preocupes.",
+       "Ikke bekymre deg!"
+      ],
+      [
+       "Señora García, no se preocupe.",
+       "Fru García, ikke bekymre Dem!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Hvis det er to små ord, sier man først til hvem, så hva: *No me lo digas.* — Ikke si det til meg!"
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "*No canta.* er ikke en imperativ. Det betyr «han synger ikke» eller «hun synger ikke». «Ikke syng!» heter *No cantes.*"
+    },
+    {
+     "t": "text",
+     "s": "På skilt til alle bruker man ofte grunnformen: *No tocar.* — Ikke rør! *No fumar.* — Røyking forbudt!"
+    }
+   ]
+  },
+  {
+   "title": "Oversett",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ikke spis nå!",
+       "No comas ahora."
+      ],
+      [
+       "Ikke åpne vinduet! (til én venn)",
+       "No abras la ventana."
+      ],
+      [
+       "Ikke snakk! (til flere venner)",
+       "No habléis."
+      ],
+      [
+       "Ikke sett deg på bordet!",
+       "No te sientes en la mesa."
+      ],
+      [
+       "Ikke skrik! (til én venn)",
+       "No grites."
+      ],
+      [
+       "Ikke gjør det! (til én venn)",
+       "No lo hagas."
+      ],
+      [
+       "Fru García, ikke kom i dag!",
+       "Señora García, no venga hoy."
+      ],
+      [
+       "Ikke glem nøklene! (til én venn)",
+       "No olvides las llaves."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales etter siden «Jeg vil at du skal …»"
+}

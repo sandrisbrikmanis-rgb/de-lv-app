@@ -1,0 +1,315 @@
+{
+ "id": "pageWhich",
+ "title": "Hvilken …? og så …!",
+ "subtitle": "¿cuál?, ¿qué?, ¡qué…!",
+ "intro": "Med *¿cuál?* spør man «hvilken av dem?». Med *¡qué…!* utbryter man «så fint!», «så stor!».",
+ "sections": [
+  {
+   "title": "Hvilken? Hva? Så …!",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿cuál?*, *¿cuáles?*",
+       "hvilken? hvilke?",
+       "valg mellom flere; det står vanligvis ikke noe substantiv rett etter"
+      ],
+      [
+       "*¿qué libro?*",
+       "hvilken bok? hva slags bok?",
+       "rett etter *qué* står det et substantiv"
+      ],
+      [
+       "*¡qué grande!*",
+       "så stor!",
+       "utrop"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu mochila?",
+       "Hvilken er sekken din?"
+      ],
+      [
+       "¿Qué libro lees?",
+       "Hvilken bok leser du?"
+      ],
+      [
+       "¡Qué grande es el perro!",
+       "Så stor hunden er!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tu, tus",
+       "din, ditt; dine"
+      ],
+      [
+       "bonito, bonita",
+       "fin, vakker"
+      ],
+      [
+       "el nombre",
+       "navn (på en person)"
+      ],
+      [
+       "la dirección",
+       "adresse"
+      ],
+      [
+       "el número de teléfono",
+       "telefonnummer"
+      ],
+      [
+       "preferir",
+       "å foretrekke",
+       "*prefiero*, *prefieres*, *prefiere*"
+      ],
+      [
+       "tarde",
+       "sent"
+      ],
+      [
+       "el frío",
+       "kulde"
+      ],
+      [
+       "la suerte",
+       "flaks, lykke"
+      ],
+      [
+       "el zapato",
+       "sko"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¿cuál?* — hvilken av dem?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Med *¿cuál?* spør man når det skal velges mellom flere. Hvis du venter flere i svaret, sier du *¿cuáles?*. Formen er den samme i hankjønn og hunkjønn."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál quieres, el rojo o el azul?",
+       "Hvilken vil du ha, den røde eller den blå?"
+      ],
+      [
+       "¿Cuál de las casas es más vieja?",
+       "Hvilket av husene er eldst?"
+      ],
+      [
+       "¿Cuáles son tus zapatos?",
+       "Hvilke er skoene dine?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med *¿cuál es…?* spør man også om navn, adresse eller nummer. På norsk bruker vi da vanligvis «hva»: hva er adressen din?"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu nombre?",
+       "Hva er navnet ditt?"
+      ],
+      [
+       "¿Cuál es tu dirección?",
+       "Hva er adressen din?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Med *¿qué es…?* ber man om en forklaring på hva noe er: *¿Qué es un granero?* — Hva er en låve?"
+    }
+   ]
+  },
+  {
+   "title": "Foran et substantiv — *¿qué?*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Hvis det står et substantiv rett etter spørreordet, sier man vanligvis *qué*, også når vi på norsk spør «hvilken?». *qué* endrer seg ikke. En preposisjon står foran: *¿en qué…?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué color te gusta más?",
+       "Hvilken farge liker du best?"
+      ],
+      [
+       "¿Qué día viene la abuela?",
+       "Hvilken dag kommer bestemor?"
+      ],
+      [
+       "¿En qué planta vives?",
+       "Hvilken etasje bor du i?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡qué…!* — så …!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Etter *qué* setter man et adjektiv eller et ord som *bien* og *tarde*. Så følger verbet."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué altos son los árboles!",
+       "Så høye trærne er!"
+      ],
+      [
+       "¡Qué bien cantas!",
+       "Så godt du synger!"
+      ],
+      [
+       "¡Qué tarde es!",
+       "Så sent det er!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Etter *qué* kan det også stå et substantiv. Hvis det har et adjektiv, setter man ofte *más* mellom dem."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué frío!",
+       "Så kaldt det er!"
+      ],
+      [
+       "¡Qué suerte tienes!",
+       "Så heldig du er!"
+      ],
+      [
+       "¡Qué flores más bonitas!",
+       "For noen vakre blomster!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Faste utrop som du ofte kommer til å høre:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "¡Qué bien!",
+       "Så bra!"
+      ],
+      [
+       "¡Qué pena!",
+       "Så synd!"
+      ],
+      [
+       "¡Qué rico!",
+       "Så godt! (om mat)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "Norsk «hvor» i «hvor mange» og «så» i «så stor» er to forskjellige ting også på spansk. Når man spør om antall eller mengde, sier man *cuánto*, *cuánta*, *cuántos*, *cuántas*. Når man undrer seg over en egenskap, sier man *qué*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuántos años tienes?",
+       "Hvor gammel er du?"
+      ],
+      [
+       "¡Qué alto eres!",
+       "Så høy du er!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Når man spør hvilken person det er, sier man *¿quién?*: *¿Quién canta?* — Hvem synger?"
+    },
+    {
+     "t": "text",
+     "s": "I spørsmål og utrop skrives *qué*, *cuál* og *cuánto* med aksenttegn."
+    }
+   ]
+  },
+  {
+   "title": "Oversett",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hvilket er huset ditt?",
+       "¿Cuál es tu casa?"
+      ],
+      [
+       "Hvilke er nøklene dine?",
+       "¿Cuáles son tus llaves?"
+      ],
+      [
+       "Hvilken sang synger du?",
+       "¿Qué canción cantas?"
+      ],
+      [
+       "Hva er telefonnummeret ditt?",
+       "¿Cuál es tu número de teléfono?"
+      ],
+      [
+       "Hvilken (hund) foretrekker du, den store eller den lille?",
+       "¿Cuál prefieres, el grande o el pequeño?"
+      ],
+      [
+       "Så lite huset er!",
+       "¡Qué pequeña es la casa!"
+      ],
+      [
+       "Så godt du tegner!",
+       "¡Qué bien dibujas!"
+      ],
+      [
+       "For en fin hage! (med *más*)",
+       "¡Qué jardín más bonito!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales etter leksjon 20"
+}

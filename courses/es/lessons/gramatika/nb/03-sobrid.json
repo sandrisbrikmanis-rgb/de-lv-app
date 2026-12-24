@@ -1,0 +1,333 @@
+{
+ "id": "pageNow",
+ "title": "Det som skjer akkurat nå",
+ "subtitle": "estoy cantando",
+ "intro": "På norsk kan «jeg synger» bety både «akkurat nå» og «i det hele tatt». Spansk har en egen form for det som skjer i dette øyeblikket.",
+ "sections": [
+  {
+   "title": "*estoy cantando* — jeg synger akkurat nå",
+   "b": [
+    {
+     "t": "text",
+     "s": "*estar* + formen på *-ndo* viser at handlingen er i gang akkurat nå: den har begynt og er ennå ikke ferdig."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué estás haciendo?",
+       "Hva gjør du (akkurat nå)?"
+      ],
+      [
+       "Estoy escribiendo una carta.",
+       "Jeg holder på å skrive et brev."
+      ],
+      [
+       "Los niños están jugando en el jardín.",
+       "Barna leker i hagen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ahora",
+       "nå"
+      ],
+      [
+       "ahora mismo",
+       "akkurat nå"
+      ],
+      [
+       "todavía",
+       "ennå, fortsatt"
+      ],
+      [
+       "el bebé",
+       "baby"
+      ],
+      [
+       "las gafas",
+       "briller"
+      ],
+      [
+       "la cena",
+       "middag (om kvelden)"
+      ],
+      [
+       "dormir",
+       "å sove"
+      ],
+      [
+       "llorar",
+       "å gråte"
+      ],
+      [
+       "llover",
+       "å regne"
+      ],
+      [
+       "cocinar",
+       "å lage mat"
+      ],
+      [
+       "buscar",
+       "å lete etter"
+      ],
+      [
+       "esperar",
+       "å vente"
+      ],
+      [
+       "mis",
+       "mine"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hvordan lages den?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ta *estar* i presens og legg til det andre ordet: *-ar* → *-ando*, *-er* og *-ir* → *-iendo*. Det andre ordet endrer seg verken etter person eller kjønn."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*estar*",
+      "*cantar*",
+      "*comer*",
+      "*escribir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estoy",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "tú",
+       "estás",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "él / ella",
+       "está",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "nosotros",
+       "estamos",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "vosotros",
+       "estáis",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "ellos / ellas",
+       "están",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I noen ord endrer vokalen seg: e → i, o → u. Hvis *-iendo* ville havnet etter en vokal, skriver man *-yendo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dormir → *durmiendo*",
+       "sover"
+      ],
+      [
+       "decir → *diciendo*",
+       "sier"
+      ],
+      [
+       "venir → *viniendo*",
+       "kommer"
+      ],
+      [
+       "seguir → *siguiendo*",
+       "følger"
+      ],
+      [
+       "leer → *leyendo*",
+       "leser"
+      ],
+      [
+       "oír → *oyendo*",
+       "hører"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé está durmiendo.",
+       "Babyen sover."
+      ],
+      [
+       "¿Qué estás leyendo?",
+       "Hva leser du?"
+      ],
+      [
+       "Está lloviendo.",
+       "Det regner."
+      ],
+      [
+       "Ana no está trabajando ahora.",
+       "Ana arbeider ikke nå."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* står foran *estar*. Ordene *me, te, lo, se* setter man foran *estar* eller føyer dem til på slutten; da skriver man aksenttegn: *Lo estoy buscando* eller *Estoy buscándolo* — jeg leter etter det."
+    }
+   ]
+  },
+  {
+   "title": "*canta* eller *está cantando*?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis trabaja en una escuela.",
+       "Luis arbeider på en skole. (generelt, det er jobben hans)"
+      ],
+      [
+       "Luis está trabajando.",
+       "Luis arbeider. (akkurat nå)"
+      ],
+      [
+       "Elena canta muy bien.",
+       "Elena synger veldig godt. (generelt)"
+      ],
+      [
+       "Elena está cantando en la cocina.",
+       "Elena synger på kjøkkenet. (akkurat nå)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Også vanlig presens kan brukes om dette øyeblikket: *¿Qué haces?* — Hva gjør du? Formen på *-ndo* framhever øyeblikket."
+    }
+   ]
+  },
+  {
+   "title": "Å fortsatt gjøre noe: *seguir* + *-ndo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Du kjenner *seguir* som «å følge». Sammen med *-ndo* betyr det «å fortsette å, å fortsatt gjøre». *continuar* brukes på samme måte."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño sigue llorando.",
+       "Barnet gråter fortsatt."
+      ],
+      [
+       "Sigo viviendo en Riga.",
+       "Jeg bor fortsatt i Riga."
+      ],
+      [
+       "El bebé todavía está durmiendo.",
+       "Babyen sover ennå."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "«Å sitte» og «å stå» uttrykkes på spansk ikke med formen på *-ndo*: *está sentado* — han sitter, *está de pie* — han står."
+    },
+    {
+     "t": "text",
+     "s": "Med *ser, estar, tener, querer* og *poder* bruker man vanligvis enkel presens om det som er tilfelle nå: *Ahora tengo tiempo.* — Nå har jeg tid. Det samme gjelder *ir* og *venir*: *¿Adónde vas?* — Hvor skal du?"
+    },
+    {
+     "t": "text",
+     "s": "Om planer for framtiden bruker man ikke denne formen, selv om man gjør det på engelsk. «I morgen arbeider jeg» heter *Mañana trabajo*."
+    }
+   ]
+  },
+  {
+   "title": "Oversett",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Bestefar sover akkurat nå. (med *ahora mismo*)",
+       "El abuelo está durmiendo ahora mismo."
+      ],
+      [
+       "Vi lager middag. (i dette øyeblikket)",
+       "Estamos cocinando la cena."
+      ],
+      [
+       "Hvem snakker du med? (i dette øyeblikket)",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "María leser en bok. (i dette øyeblikket)",
+       "María está leyendo un libro."
+      ],
+      [
+       "Jeg leter etter brillene mine. (i dette øyeblikket)",
+       "Estoy buscando mis gafas."
+      ],
+      [
+       "Det regner fortsatt. (med *seguir*)",
+       "Sigue lloviendo."
+      ],
+      [
+       "De sitter i hagen.",
+       "Están sentados en el jardín."
+      ],
+      [
+       "Jeg venter på deg. (i dette øyeblikket)",
+       "Te estoy esperando."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales etter leksjon 19"
+}

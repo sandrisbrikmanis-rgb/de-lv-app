@@ -1,0 +1,419 @@
+{
+ "id": "pageInfinitive",
+ "title": "Verb + grunnform",
+ "subtitle": "acabar de, empezar a, soler",
+ "intro": "Du kan allerede si *tengo que estudiar* og *quiero comer*. På samme måte kan man si: jeg har nettopp spist, jeg begynner å arbeide, jeg kan svømme.",
+ "sections": [
+  {
+   "title": "Kort oversikt",
+   "b": [
+    {
+     "t": "text",
+     "s": "Det andre verbet står i grunnform. Det første bøyes etter person, men *hay que*, *para* og *sin* endrer seg ikke."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*acabar de*",
+       "nettopp (ha gjort noe)"
+      ],
+      [
+       "*empezar a*",
+       "å begynne å"
+      ],
+      [
+       "*dejar de*",
+       "å slutte å"
+      ],
+      [
+       "*soler*",
+       "å pleie å"
+      ],
+      [
+       "*hay que*",
+       "man må"
+      ],
+      [
+       "*saber*",
+       "å kunne (ha lært)"
+      ],
+      [
+       "*para*",
+       "for å"
+      ],
+      [
+       "*sin*",
+       "uten; uten å gjøre noe"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Acabo de comer.",
+       "Jeg har nettopp spist."
+      ],
+      [
+       "Empiezo a trabajar mañana.",
+       "Jeg begynner å arbeide i morgen."
+      ],
+      [
+       "¿Sabes nadar?",
+       "Kan du svømme?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "acabar",
+       "å avslutte, å bli ferdig"
+      ],
+      [
+       "empezar",
+       "å begynne"
+      ],
+      [
+       "soler",
+       "å pleie å"
+      ],
+      [
+       "saber",
+       "å vite, å kunne"
+      ],
+      [
+       "nadar",
+       "å svømme"
+      ],
+      [
+       "tocar el piano",
+       "å spille piano"
+      ],
+      [
+       "llorar",
+       "å gråte"
+      ],
+      [
+       "gritar",
+       "å rope, å skrike"
+      ],
+      [
+       "mañana",
+       "i morgen"
+      ],
+      [
+       "por la mañana",
+       "om morgenen"
+      ],
+      [
+       "en verano",
+       "om sommeren"
+      ],
+      [
+       "todo el día",
+       "hele dagen"
+      ],
+      [
+       "temprano",
+       "tidlig"
+      ],
+      [
+       "cuando",
+       "da, når"
+      ],
+      [
+       "el bebé",
+       "baby"
+      ],
+      [
+       "irse",
+       "å gå sin vei, å dra"
+      ],
+      [
+       "nada",
+       "ingenting, ikke noe"
+      ],
+      [
+       "para",
+       "for å"
+      ],
+      [
+       "sin",
+       "uten"
+      ],
+      [
+       "llegar",
+       "å komme fram, å ankomme"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Former",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*empezar*",
+      "*soler*",
+      "*saber*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "empiezo",
+       "suelo",
+       "sé"
+      ],
+      [
+       "tú",
+       "empiezas",
+       "sueles",
+       "sabes"
+      ],
+      [
+       "él / ella",
+       "empieza",
+       "suele",
+       "sabe"
+      ],
+      [
+       "nosotros",
+       "empezamos",
+       "solemos",
+       "sabemos"
+      ],
+      [
+       "vosotros",
+       "empezáis",
+       "soléis",
+       "sabéis"
+      ],
+      [
+       "ellos / ellas",
+       "empiezan",
+       "suelen",
+       "saben"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*acabar* og *dejar* bøyes som *cantar*. *hay que* endrer seg ikke."
+    }
+   ]
+  },
+  {
+   "title": "*acabar de*, *empezar a*, *dejar de*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*acabar de* viser at noe skjedde for et øyeblikk siden. På norsk sier vi «har nettopp spist», men på spansk står *acabar* i presens."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo acaba de salir.",
+       "Pablo har nettopp gått ut."
+      ],
+      [
+       "Acabamos de limpiar la cocina.",
+       "Vi har nettopp gjort rent på kjøkkenet."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ikke glem de små ordene *a* og *de*: *empezar a*, *dejar de*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a llorar.",
+       "Barnet begynner å gråte."
+      ],
+      [
+       "¿Cuándo empiezas a estudiar?",
+       "Når begynner du å studere?"
+      ],
+      [
+       "¡Deja de gritar!",
+       "Slutt å skrike!"
+      ],
+      [
+       "El bebé deja de llorar cuando viene mamá.",
+       "Babyen slutter å gråte når mamma kommer."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Uten *de* betyr *dejar* vanligvis «å legge fra seg» eller «å etterlate»: *Dejo el libro en la mesa.* — Jeg legger fra meg boken på bordet. Med grunnform uten *de* betyr det «å la, å tillate»."
+    }
+   ]
+  },
+  {
+   "title": "*soler* og *hay que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*soler* — det noen vanligvis gjør. Det svarer godt til «å pleie å» på norsk."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En verano solemos ir al lago.",
+       "Om sommeren pleier vi å gå til innsjøen."
+      ],
+      [
+       "¿Qué sueles comer por la mañana?",
+       "Hva pleier du å spise om morgenen?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*hay que* — man må, uten at det sies hvem. Hvis du sier hvem som må gjøre det, bruker du *tener que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hay que comprar pan.",
+       "Man må kjøpe brød."
+      ],
+      [
+       "Tengo que comprar pan.",
+       "Jeg må kjøpe brød."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no tener que* betyr «ikke trenger å», ikke «ikke har lov til»: *No tienes que venir.* — Du trenger ikke å komme. «Du må ikke», som et forbud, heter *no puedes* eller *no debes*."
+    }
+   ]
+  },
+  {
+   "title": "*saber* eller *poder*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Norsk «kan» dekker begge. *saber* — jeg har lært det og kan det. *poder* — jeg har mulighet nå eller får lov."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar, pero hoy no puedo.",
+       "Jeg kan svømme, men i dag kan jeg ikke."
+      ],
+      [
+       "La abuela sabe hacer pan.",
+       "Bestemor kan bake brød."
+      ],
+      [
+       "¿Puedo abrir la ventana?",
+       "Kan jeg åpne vinduet? (får jeg lov)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* og *sin* + grunnform",
+   "b": [
+    {
+     "t": "text",
+     "s": "*para* + grunnform — for å gjøre noe. *sin* + grunnform — uten å gjøre noe."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo las tijeras para cortar el papel.",
+       "Jeg tar saksen for å klippe papiret."
+      ],
+      [
+       "Ana sale sin cerrar la puerta.",
+       "Ana går ut uten å lukke døren."
+      ],
+      [
+       "Luis trabaja todo el día sin comer.",
+       "Luis arbeider hele dagen uten å spise."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Slik sier man når det er samme person som gjør begge deler. «For at du skal …» heter *para que*; det handler siden «Når, for at, før» om."
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "*me, te, lo* … kan føyes til på slutten av grunnformen eller settes foran det første verbet: *Acabo de verlo.* = *Lo acabo de ver.* — Jeg har nettopp sett ham. Med *hay que* står de bare på slutten: *Hay que hacerlo.* — Det må gjøres."
+    }
+   ]
+  },
+  {
+   "title": "Oversett",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vi har nettopp kommet. (med *llegar*)",
+       "Acabamos de llegar."
+      ],
+      [
+       "Slutt å leke og kom og spis!",
+       "¡Deja de jugar y ven a comer!"
+      ],
+      [
+       "María begynner å synge.",
+       "María empieza a cantar."
+      ],
+      [
+       "Bestefar pleier å stå opp veldig tidlig.",
+       "El abuelo suele levantarse muy temprano."
+      ],
+      [
+       "Man må lukke vinduet.",
+       "Hay que cerrar la ventana."
+      ],
+      [
+       "Søsteren min kan spille piano.",
+       "Mi hermana sabe tocar el piano."
+      ],
+      [
+       "Jeg studerer for å komme videre.",
+       "Estudio para avanzar."
+      ],
+      [
+       "Han går sin vei uten å si noe.",
+       "Se va sin decir nada."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales etter leksjon 21"
+}
