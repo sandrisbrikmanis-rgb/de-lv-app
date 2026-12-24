@@ -1,0 +1,483 @@
+{
+ "id": "pageWishMore",
+ "title": "Det er normalt at … / du trenger ikke å …",
+ "subtitle": "es normal que, no hace falta que, sin que",
+ "intro": "Konjunktiv (*venga*, *esté*) kjenner du allerede. Her er noen flere vanlige tilfeller der du trenger den: vurdering, behov, tillatelse og betingelse.",
+ "sections": [
+  {
+   "title": "Kort oversikt",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es normal que estés cansado.",
+       "Det er normalt at du er sliten."
+      ],
+      [
+       "No hace falta que vengas.",
+       "Du trenger ikke å komme."
+      ],
+      [
+       "Deja que los niños jueguen.",
+       "La barna leke."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Alle setningene har to deler med *que* imellom, og hver del har sitt eget subjekt. Hvis man ikke sier hvem det gjelder, holder det med grunnform: *Es normal estar cansado.* — Det er normalt å være sliten."
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "llorar",
+       "å gråte"
+      ],
+      [
+       "terminar",
+       "å slutte, å gjøre ferdig"
+      ],
+      [
+       "dormir",
+       "å sove"
+      ],
+      [
+       "cansado, cansada",
+       "sliten, trett"
+      ],
+      [
+       "raro",
+       "rart, rar"
+      ],
+      [
+       "lógico",
+       "logisk"
+      ],
+      [
+       "necesario",
+       "nødvendig"
+      ],
+      [
+       "hace falta",
+       "det trengs, man må"
+      ],
+      [
+       "dejar",
+       "å la (også: å legge fra seg, å etterlate)"
+      ],
+      [
+       "permitir",
+       "å tillate"
+      ],
+      [
+       "prohibir → *prohíbo*, *prohíbe*",
+       "å forby"
+      ],
+      [
+       "sorprender",
+       "å overraske"
+      ],
+      [
+       "preocupar",
+       "å bekymre"
+      ],
+      [
+       "contestar",
+       "å svare"
+      ],
+      [
+       "cuidar",
+       "å passe på, å ta vare på"
+      ],
+      [
+       "el móvil",
+       "mobiltelefon"
+      ],
+      [
+       "la reunión",
+       "møte"
+      ],
+      [
+       "la verdad",
+       "sannhet"
+      ],
+      [
+       "fumar",
+       "å røyke"
+      ],
+      [
+       "alguien",
+       "noen"
+      ],
+      [
+       "temprano",
+       "tidlig"
+      ],
+      [
+       "llover → *llueva*",
+       "å regne"
+      ],
+      [
+       "su",
+       "hans, hennes; sin"
+      ],
+      [
+       "seguro",
+       "helt sikkert (også: sikker, trygg)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vurdering: *es normal que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Etter *es* + adjektiv + *que* bruker man konjunktiv når man vurderer noe. Det gjelder også når det virkelig skjer."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*es normal que*",
+       "det er normalt at"
+      ],
+      [
+       "*es raro que*",
+       "det er rart at"
+      ],
+      [
+       "*es lógico que*",
+       "det er logisk at"
+      ],
+      [
+       "*es probable que*",
+       "det er sannsynlig at; sannsynligvis"
+      ],
+      [
+       "*es una pena que*",
+       "det er synd at"
+      ],
+      [
+       "*qué bien que*",
+       "så bra at"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Es raro que Ana no conteste.",
+       "Det er rart at Ana ikke svarer."
+      ],
+      [
+       "Es probable que llueva mañana.",
+       "Det er sannsynlig at det regner i morgen."
+      ],
+      [
+       "¡Qué bien que estés aquí!",
+       "Så bra at du er her!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Hvis du sier at noe er sant eller klart, blir den vanlige formen stående: *es verdad que*, *está claro que*, *seguro que*: *Seguro que Ana viene.* — Ana kommer helt sikkert."
+    }
+   ]
+  },
+  {
+   "title": "Behov: *hace falta que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace falta que*",
+       "det trengs at, noen må"
+      ],
+      [
+       "*no hace falta que*",
+       "det trengs ikke at, noen trenger ikke å"
+      ],
+      [
+       "*es necesario que*",
+       "det er nødvendig at"
+      ],
+      [
+       "*conviene que*",
+       "det er lurt at, noen bør helst"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace falta que alguien compre pan.",
+       "Noen må kjøpe brød."
+      ],
+      [
+       "Hace falta comprar leche.",
+       "Man må kjøpe melk."
+      ],
+      [
+       "Conviene que llegues temprano.",
+       "Du bør helst komme tidlig."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Å la og å forby",
+   "b": [
+    {
+     "t": "text",
+     "s": "Den korte måten er vanligst: *me, te, le* … + *dejar, permitir, prohibir* + grunnform, uten preposisjon. Med *dejar* sier man også *lo, la*: *La dejo salir.* — Jeg lar henne gå ut. Man kan også bruke *que* og konjunktiv."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi madre no me deja salir.",
+       "Moren min lar meg ikke gå ut."
+      ],
+      [
+       "Mi madre no deja que los niños salgan.",
+       "Moren min lar ikke barna gå ut."
+      ],
+      [
+       "El médico me prohíbe fumar.",
+       "Legen forbyr meg å røyke."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "«Det er forbudt» sier man med *estar*: *Está prohibido fumar.* — Det er forbudt å røyke. På skilt står det ofte bare *Prohibido fumar*."
+    }
+   ]
+  },
+  {
+   "title": "Følelser: *me sorprende que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Disse uttrykkene lages på samme måte som *me gusta que*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me sorprende que*",
+       "det overrasker meg at"
+      ],
+      [
+       "*me preocupa que*",
+       "det bekymrer meg at"
+      ],
+      [
+       "*me molesta que*",
+       "det irriterer meg at"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me sorprende que Luis cante tan bien.",
+       "Det overrasker meg at Luis synger så godt."
+      ],
+      [
+       "Me preocupa que el niño no coma.",
+       "Det bekymrer meg at barnet ikke spiser."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sin que*, *siempre que*, *en caso de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Etter *sin que*, *en caso de que* og *siempre que* (forutsatt at) bruker man konjunktiv. Etter *después de que* bruker man den hvis det ennå ikke har skjedd, akkurat som etter *cuando*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sin que*",
+       "uten at"
+      ],
+      [
+       "*siempre que*",
+       "forutsatt at"
+      ],
+      [
+       "*en caso de que*",
+       "i tilfelle, dersom"
+      ],
+      [
+       "*después de que*",
+       "etter at"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana sale sin que su madre la vea.",
+       "Ana går ut uten at moren ser henne."
+      ],
+      [
+       "Te doy mi móvil siempre que lo cuides.",
+       "Du får mobilen min, forutsatt at du passer på den."
+      ],
+      [
+       "En caso de que llueva, nos quedamos en casa.",
+       "Dersom det regner, blir vi hjemme."
+      ],
+      [
+       "Te llamo después de que termine la reunión.",
+       "Jeg ringer deg etter at møtet er slutt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*siempre que* med den vanlige formen betyr «hver gang»: *Siempre que voy a Madrid, veo a Ana.* — Hver gang jeg reiser til Madrid, treffer jeg Ana."
+    }
+   ]
+  },
+  {
+   "title": "*durmamos*, *pidamos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "I verb på *-ir* der vokalen endrer seg i presens, endrer den seg i alle personer i konjunktiv. Formene *nosotros* og *vosotros* har *i* eller *u*. Unntaket er *venir*: *vengamos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*dormir*",
+      "*pedir*",
+      "*sentir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "tú",
+       "duermas",
+       "pidas",
+       "sientas"
+      ],
+      [
+       "él / ella",
+       "duerma",
+       "pida",
+       "sienta"
+      ],
+      [
+       "nosotros",
+       "durmamos",
+       "pidamos",
+       "sintamos"
+      ],
+      [
+       "vosotros",
+       "durmáis",
+       "pidáis",
+       "sintáis"
+      ],
+      [
+       "ellos / ellas",
+       "duerman",
+       "pidan",
+       "sientan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá quiere que durmamos.",
+       "Mamma vil at vi skal sove."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "Etter *si* (hvis) blir vanlig presens stående, men etter *en caso de que* og *siempre que* (forutsatt at) trenger man konjunktiv: *si llueve*, men *en caso de que llueva*."
+    }
+   ]
+  },
+  {
+   "title": "Oversett",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Det er rart at Pablo ikke er hjemme.",
+       "Es raro que Pablo no esté en casa."
+      ],
+      [
+       "Du trenger ikke å arbeide. (med *hacer falta*)",
+       "No hace falta que trabajes."
+      ],
+      [
+       "Det er normalt at barnet gråter.",
+       "Es normal que el niño llore."
+      ],
+      [
+       "Faren min lar meg ikke synge. (med *dejar*)",
+       "Mi padre no me deja cantar."
+      ],
+      [
+       "Så bra at dere kan komme! (til venner)",
+       "¡Qué bien que podáis venir!"
+      ],
+      [
+       "Det bekymrer meg at bestefar er syk.",
+       "Me preocupa que el abuelo esté enfermo."
+      ],
+      [
+       "Gutten går ut uten at læreren ser ham.",
+       "El niño sale sin que el profesor lo vea."
+      ],
+      [
+       "Ana er helt sikkert hjemme. (med *seguro*)",
+       "Seguro que Ana está en casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales etter siden «Tvil, ønsker, følelser, ‘selv om’»"
+}

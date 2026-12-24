@@ -1,0 +1,582 @@
+{
+ "id": "pagePastForms",
+ "title": "Fortid: former som endrer seg",
+ "subtitle": "pidió, durmió, leyó, trajo, resuelto",
+ "intro": "Fortidsformene *canté* og *he cantado* kan du allerede. I noen vanlige verb endrer en bokstav eller endelsen seg i disse formene. Her ser du i hvilke verb og når.",
+ "sections": [
+  {
+   "title": "Kort oversikt",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana pidió un café.",
+       "Ana ba om en kaffe."
+      ],
+      [
+       "El niño leyó el libro.",
+       "Gutten leste boken."
+      ],
+      [
+       "El abuelo trajo manzanas.",
+       "Bestefar kom med epler."
+      ],
+      [
+       "He resuelto el problema.",
+       "Jeg har løst problemet."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "I de to første setningene er det bare formene *él / ella* og *ellos / ellas* som endrer seg. I den tredje endrer alle personene seg. I den fjerde er det formen etter *he, has, ha* som endrer seg."
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "pedir",
+       "å be om"
+      ],
+      [
+       "dormir",
+       "å sove"
+      ],
+      [
+       "traer",
+       "å komme med, å ta med (hit)"
+      ],
+      [
+       "conducir",
+       "å kjøre (bil)"
+      ],
+      [
+       "el juego",
+       "spill, lek"
+      ],
+      [
+       "rápido",
+       "fort, raskt"
+      ],
+      [
+       "ayer",
+       "i går"
+      ],
+      [
+       "el café",
+       "kaffe"
+      ],
+      [
+       "el problema",
+       "problem"
+      ],
+      [
+       "el ruido",
+       "bråk, støy"
+      ],
+      [
+       "la historia",
+       "historie, fortelling"
+      ],
+      [
+       "la noticia",
+       "nyhet"
+      ],
+      [
+       "el paraguas",
+       "paraply"
+      ],
+      [
+       "traducir",
+       "å oversette"
+      ],
+      [
+       "construir",
+       "å bygge"
+      ],
+      [
+       "resolver",
+       "å løse"
+      ],
+      [
+       "morir",
+       "å dø"
+      ],
+      [
+       "devolver",
+       "å levere tilbake"
+      ],
+      [
+       "descubrir",
+       "å oppdage"
+      ],
+      [
+       "mal",
+       "dårlig"
+      ],
+      [
+       "el vecino",
+       "nabo"
+      ],
+      [
+       "los abuelos",
+       "besteforeldre"
+      ],
+      [
+       "tarde",
+       "sent"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*pidió*, *durmió*: verb på *-ir*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Hvis vokalen i et verb på *-ir* endrer seg i presens (*pido*, *duermo*), endrer den seg i fortidsformen *canté* bare i formene *él / ella* og *ellos / ellas*: *e* blir til *i*, og *o* blir til *u*. De andre formene er regelmessige. Unntakene er *venir* og *decir*: *vino*, *dijo*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*pedir*",
+      "*dormir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "pedí",
+       "dormí"
+      ],
+      [
+       "tú",
+       "pediste",
+       "dormiste"
+      ],
+      [
+       "él / ella",
+       "pidió",
+       "durmió"
+      ],
+      [
+       "nosotros",
+       "pedimos",
+       "dormimos"
+      ],
+      [
+       "vosotros",
+       "pedisteis",
+       "dormisteis"
+      ],
+      [
+       "ellos / ellas",
+       "pidieron",
+       "durmieron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "sentir → *sintió*, *sintieron*",
+       "han følte, de følte"
+      ],
+      [
+       "preferir → *prefirió*, *prefirieron*",
+       "han foretrakk, de foretrakk"
+      ],
+      [
+       "servir → *sirvió*, *sirvieron*",
+       "han serverte, de serverte"
+      ],
+      [
+       "vestirse → *se vistió*, *se vistieron*",
+       "han kledde på seg, de kledde på seg"
+      ],
+      [
+       "morir → *murió*, *murieron*",
+       "han døde, de døde"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer dormí bien, pero Ana durmió mal.",
+       "I går sov jeg godt, men Ana sov dårlig."
+      ],
+      [
+       "Los niños pidieron agua.",
+       "Barna ba om vann."
+      ],
+      [
+       "El perro del vecino murió ayer.",
+       "Hunden til naboen døde i går."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cerré*, *conté*: verb på *-ar* og *-er*",
+   "b": [
+    {
+     "t": "text",
+     "s": "I verb på *-ar* og *-er* forsvinner vokalskiftet fra presens vanligvis i fortidsformen *canté*: *cierro*, men *cerré*; *cuento*, men *conté*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "cerrar: *cierro* → *cerré*",
+       "jeg lukker → jeg lukket"
+      ],
+      [
+       "contar: *cuento* → *conté*",
+       "jeg forteller → jeg fortalte"
+      ],
+      [
+       "volver: *vuelvo* → *volví*",
+       "jeg kommer tilbake → jeg kom tilbake"
+      ],
+      [
+       "perder: *pierdo* → *perdí*",
+       "jeg mister → jeg mistet"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer cerré la ventana.",
+       "I går lukket jeg vinduet."
+      ],
+      [
+       "La abuela contó una historia.",
+       "Bestemor fortalte en historie."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "De vanligste unntakene er *tener*, *querer* og *poder*: *tuve*, *tuvo* — jeg hadde, han hadde; *quise*, *quiso* — jeg ville, han ville; *pude*, *pudo* — jeg kunne, han kunne."
+    }
+   ]
+  },
+  {
+   "title": "*leyó*, *oyó*: *y* mellom vokaler",
+   "b": [
+    {
+     "t": "text",
+     "s": "Hvis *-ió* og *-ieron* havner etter en vokal som uttales, skriver man *y* i stedet for *i*. Også dette skjer bare i formene *él / ella* og *ellos / ellas*. I de andre formene har *leer* og *oír* aksenttegn på *í*: *leíste*, *oíste*. I de samme formene har *construir* ikke noe aksenttegn: *construiste*; det har bare *construí* og *construyó*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*leer*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "leí",
+       "oí"
+      ],
+      [
+       "tú",
+       "leíste",
+       "oíste"
+      ],
+      [
+       "él / ella",
+       "leyó",
+       "oyó"
+      ],
+      [
+       "nosotros",
+       "leímos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "leísteis",
+       "oísteis"
+      ],
+      [
+       "ellos / ellas",
+       "leyeron",
+       "oyeron"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "creer → *creyó*, *creyeron*",
+       "han trodde, de trodde"
+      ],
+      [
+       "caerse → *se cayó*, *se cayeron*",
+       "han falt, de falt"
+      ],
+      [
+       "construir → *construyó*, *construyeron*",
+       "han bygde, de bygde"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los padres leyeron la carta.",
+       "Foreldrene leste brevet."
+      ],
+      [
+       "Pablo oyó un ruido en la cocina.",
+       "Pablo hørte bråk på kjøkkenet."
+      ],
+      [
+       "Mi abuelo construyó esta casa.",
+       "Bestefaren min bygde dette huset."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*traje*, *traduje*: former med *j*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*traer*, *decir* og verb på *-ducir* får *j* i alle personer i fortidsformen *canté*. I formen *ellos / ellas* er endelsen *-eron*, ikke *-ieron*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*traer*",
+      "*conducir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "traje",
+       "conduje"
+      ],
+      [
+       "tú",
+       "trajiste",
+       "condujiste"
+      ],
+      [
+       "él / ella",
+       "trajo",
+       "condujo"
+      ],
+      [
+       "nosotros",
+       "trajimos",
+       "condujimos"
+      ],
+      [
+       "vosotros",
+       "trajisteis",
+       "condujisteis"
+      ],
+      [
+       "ellos / ellas",
+       "trajeron",
+       "condujeron"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Her er det ikke noe aksenttegn på den siste bokstaven: *trajo*, *condujo*. Slik er det også med *hizo*, *tuvo*, *vino*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los abuelos trajeron pan y leche.",
+       "Besteforeldrene kom med brød og melk."
+      ],
+      [
+       "Ayer conduje yo.",
+       "I går var det jeg som kjørte."
+      ],
+      [
+       "Elena tradujo la carta.",
+       "Elena oversatte brevet."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*muerto*, *resuelto*: etter *he, has, ha*",
+   "b": [
+    {
+     "t": "text",
+     "s": "De vanligste unntakene har du allerede sett på siden «Fortid». Her er noen til."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "morir → *muerto*",
+       "død"
+      ],
+      [
+       "cubrir → *cubierto*",
+       "dekket, tildekket"
+      ],
+      [
+       "descubrir → *descubierto*",
+       "oppdaget"
+      ],
+      [
+       "resolver → *resuelto*",
+       "løst"
+      ],
+      [
+       "devolver → *devuelto*",
+       "levert tilbake"
+      ],
+      [
+       "describir → *descrito*",
+       "beskrevet"
+      ],
+      [
+       "leer → *leído*",
+       "lest",
+       "med aksenttegn på *í*"
+      ],
+      [
+       "traer → *traído*",
+       "kommet med, tatt med",
+       "med aksenttegn på *í*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Has devuelto el libro?",
+       "Har du levert tilbake boken?"
+      ],
+      [
+       "Hemos leído la noticia.",
+       "Vi har lest nyheten."
+      ],
+      [
+       "Ana ha traído el paraguas.",
+       "Ana har tatt med paraplyen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Avledede verb bøyes som grunnverbet",
+   "b": [
+    {
+     "t": "text",
+     "s": "Hvis du kjenner igjen et verb inni et annet, passer vanligvis de samme formene: *tener* → *tuvo*, derfor *mantener* → *mantuvo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "poner → *proponer*: *propuso*",
+       "å foreslå: han foreslo"
+      ],
+      [
+       "tener → *mantener*: *mantuvo*",
+       "å opprettholde, å bevare: han opprettholdt"
+      ],
+      [
+       "hacer → *deshacer*: *deshizo*",
+       "å ta fra hverandre, å ødelegge: han tok fra hverandre"
+      ],
+      [
+       "volver → *devolver*: *devolvió*",
+       "å levere tilbake: han leverte tilbake"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis propuso un juego.",
+       "Luis foreslo en lek."
+      ],
+      [
+       "Ana devolvió la llave.",
+       "Ana leverte tilbake nøkkelen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oversett",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Barna sov dårlig. (i går)",
+       "Los niños durmieron mal."
+      ],
+      [
+       "Jeg ba om brød. (i går)",
+       "Pedí pan."
+      ],
+      [
+       "María leste brevet i går.",
+       "María leyó la carta ayer."
+      ],
+      [
+       "I går kom de med epler. (med *traer*)",
+       "Ayer trajeron manzanas."
+      ],
+      [
+       "I går fortalte jeg en historie.",
+       "Ayer conté una historia."
+      ],
+      [
+       "Bestefar hørte hunden. (i går)",
+       "El abuelo oyó al perro."
+      ],
+      [
+       "Har du løst problemet?",
+       "¿Has resuelto el problema?"
+      ],
+      [
+       "Barna kledde på seg fort. (i går)",
+       "Los niños se vistieron rápido."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales etter siden «Fortid»"
+}

@@ -1,0 +1,408 @@
+{
+ "id": "pagePairsFeelings",
+ "title": "Ordpar og følelser",
+ "subtitle": "sentirse, perderse, me da vergüenza",
+ "intro": "Noen flere par med *se* og uten *se*, med *ser* og *estar*, og uttrykk for hvordan du føler deg og hvordan du kommer overens med andre.",
+ "sections": [
+  {
+   "title": "Kort oversikt",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy me siento mal.",
+       "I dag føler jeg meg dårlig."
+      ],
+      [
+       "Me da vergüenza cantar.",
+       "Jeg synes det er flaut å synge."
+      ],
+      [
+       "Estoy de acuerdo contigo.",
+       "Jeg er enig med deg."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gloser",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "mal",
+       "dårlig"
+      ],
+      [
+       "el frío",
+       "kulde"
+      ],
+      [
+       "el abrigo",
+       "kåpe, frakk"
+      ],
+      [
+       "la empresa",
+       "bedrift, firma"
+      ],
+      [
+       "siempre",
+       "alltid"
+      ],
+      [
+       "el lunes",
+       "mandag; på mandag"
+      ],
+      [
+       "el humor",
+       "humør; humor"
+      ],
+      [
+       "el vecino",
+       "nabo"
+      ],
+      [
+       "el español",
+       "spansk (språket)"
+      ],
+      [
+       "el inglés",
+       "engelsk"
+      ],
+      [
+       "la fiebre",
+       "feber"
+      ],
+      [
+       "la tos",
+       "hoste"
+      ],
+      [
+       "la palabra",
+       "ord"
+      ],
+      [
+       "su",
+       "hans, hennes; sin"
+      ],
+      [
+       "otro, otra",
+       "en annen, et annet; en til, et til"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Par med *se* og uten *se*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sentir* — *sentirse*",
+       "å føle, å kjenne (noe) — å føle seg"
+      ],
+      [
+       "*quitar* — *quitarse*",
+       "å ta bort — å ta av seg"
+      ],
+      [
+       "*perder* — *perderse*",
+       "å miste, å komme for sent til — å gå seg bort"
+      ],
+      [
+       "*despedir* — *despedirse de*",
+       "å si opp (en ansatt) — å ta farvel med"
+      ],
+      [
+       "*acordar* — *acordarse de*",
+       "å bli enige om — å huske"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Siento frío en las manos.",
+       "Jeg kjenner kulde i hendene."
+      ],
+      [
+       "Me siento muy bien aquí.",
+       "Jeg føler meg veldig vel her."
+      ],
+      [
+       "Me quito el abrigo.",
+       "Jeg tar av meg kåpen."
+      ],
+      [
+       "Pablo siempre pierde las llaves.",
+       "Pablo mister alltid nøklene. (han finner dem ikke)"
+      ],
+      [
+       "Siempre me pierdo en esta ciudad.",
+       "Jeg går meg alltid bort i denne byen."
+      ],
+      [
+       "La empresa despide a Luis.",
+       "Bedriften sier opp Luis."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*me siento* kan bety både «jeg føler meg» (*sentirse*) og «jeg setter meg» (*sentarse*). I andre personer ser man forskjellen: *te sientes* — du føler deg, *te sientas* — du setter deg."
+    },
+    {
+     "t": "text",
+     "s": "Når man tar på eller av seg klær, sier man vanligvis *el, la*, ikke *mi*: *Me quito el abrigo.* Slik er det også på norsk: «jeg tar av meg kåpen»."
+    }
+   ]
+  },
+  {
+   "title": "Par med *ser* og *estar*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ser libre* — *estar libre*",
+       "å være fri, uavhengig — å være ledig"
+      ],
+      [
+       "*ser abierto* — *estar abierto*",
+       "å være åpen, utadvendt — å være åpen, ikke stengt"
+      ],
+      [
+       "*estar de acuerdo con*",
+       "å være enig med"
+      ],
+      [
+       "*estar de buen humor*",
+       "å være i godt humør"
+      ],
+      [
+       "*estar de mal humor*",
+       "å være i dårlig humør"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Está libre esta silla?",
+       "Er denne stolen ledig?"
+      ],
+      [
+       "Elena es muy abierta y habla con todos.",
+       "Elena er veldig åpen og snakker med alle."
+      ],
+      [
+       "Hoy el abuelo está de buen humor.",
+       "I dag er bestefar i godt humør."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*me da miedo*, *me cae bien*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Disse uttrykkene lages på samme måte som *me gusta*: *me, te, le, nos, os, les* viser hvem som føler noe, og verbet retter seg etter det som vekker følelsen. På norsk er det oftest personen som er subjekt: «jeg er redd for hunder»."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*me da miedo*",
+       "jeg er redd for"
+      ],
+      [
+       "*me da vergüenza*",
+       "jeg er flau, jeg synes det er flaut"
+      ],
+      [
+       "*me da pena*",
+       "jeg synes synd på; det gjør meg trist"
+      ],
+      [
+       "*me cae bien, mal*",
+       "jeg liker, liker ikke (en person)"
+      ],
+      [
+       "*me sienta bien, mal*",
+       "jeg har godt av, blir dårlig av"
+      ],
+      [
+       "*me viene bien, mal*",
+       "det passer meg godt, dårlig (om tid)"
+      ],
+      [
+       "*me va bien, mal*",
+       "det går bra, dårlig med meg",
+       "i denne betydningen som regel *va*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me dan miedo los perros.",
+       "Jeg er redd for hunder."
+      ],
+      [
+       "A Ana le cae bien el vecino.",
+       "Ana liker naboen. (som person)"
+      ],
+      [
+       "El café me sienta mal.",
+       "Jeg blir dårlig av kaffe."
+      ],
+      [
+       "El lunes me viene bien.",
+       "Mandag passer godt for meg."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*llevarse bien*, *querer decir*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*llevarse bien con*",
+       "å komme godt overens med"
+      ],
+      [
+       "*llevarse mal con*",
+       "å komme dårlig overens med"
+      ],
+      [
+       "*querer decir*",
+       "å bety; å mene"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me llevo bien con mi hermano.",
+       "Jeg kommer godt overens med broren min."
+      ],
+      [
+       "¿Qué quiere decir esta palabra?",
+       "Hva betyr dette ordet?"
+      ],
+      [
+       "¿Qué quieres decir?",
+       "Hva mener du?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Småting om artikkelen",
+   "b": [
+    {
+     "t": "text",
+     "s": "Navn på språk skrives med liten bokstav, akkurat som på norsk. Etter *hablar* står de vanligvis uten artikkel. Etter *tener* står også *fiebre* og *tos* uten artikkel: *tengo fiebre* — jeg har feber."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermana habla inglés y español.",
+       "Søsteren min snakker engelsk og spansk."
+      ],
+      [
+       "El niño tiene fiebre y tos.",
+       "Barnet har feber og hoste."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*el agua* er et hunkjønnsord. *el* står bare rett foran det; ellers bruker man hunkjønnsformer: *esta agua, mucha agua, la otra agua*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Esta agua está muy fría.",
+       "Dette vannet er veldig kaldt."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pass på",
+   "b": [
+    {
+     "t": "text",
+     "s": "Pass på med *gustar* når det gjelder en person: *me gusta el vecino* betyr ofte at du er romantisk interessert i naboen. Hvis du liker ham som person, sier du *me cae bien*."
+    },
+    {
+     "t": "text",
+     "s": "«Jeg er enig» heter *estoy de acuerdo*, ikke *soy de acuerdo*."
+    }
+   ]
+  },
+  {
+   "title": "Oversett",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hvordan føler du deg i dag?",
+       "¿Cómo te sientes hoy?"
+      ],
+      [
+       "Ana tar av seg kåpen.",
+       "Ana se quita el abrigo."
+      ],
+      [
+       "Vi er ikke enige med deg.",
+       "No estamos de acuerdo contigo."
+      ],
+      [
+       "Jeg er redd for ulven. (med *dar*)",
+       "Me da miedo el lobo."
+      ],
+      [
+       "María kommer godt overens med søsteren sin.",
+       "María se lleva bien con su hermana."
+      ],
+      [
+       "Barna går seg bort i skogen.",
+       "Los niños se pierden en el bosque."
+      ],
+      [
+       "Er døren åpen?",
+       "¿Está abierta la puerta?"
+      ],
+      [
+       "Snakker du spansk?",
+       "¿Hablas español?"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Anbefales etter sidene «Verb med og uten se» og «Jeg har vondt, det interesserer meg»"
+}
