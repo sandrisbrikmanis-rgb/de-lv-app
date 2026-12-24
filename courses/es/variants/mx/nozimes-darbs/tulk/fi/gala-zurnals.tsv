@@ -1,0 +1,10 @@
+a1:68|bañarse	e1	_Peseydytkö ammeessa_ vai suihkussa?	_Kylvetkö ammeessa_ vai käytkö suihkussa?	Kartītes nozīme ir „peseytyä ammeessa”, bet piemērā cits vārds „kylpeä” un „käydä suihkussa”	S	PIEŅEMTS
+a1:68|bañarse	e4	Minusta on mukavaa _peseytyä ammeessa_ hyvin kuumalla vedellä.	Minusta on mukavaa _kylpeä_ hyvin kuumassa vedessä.	Tulkojumā trūkst „en la tina” (vannā); saskaņots arī ar x0/x1 „peseytyä ammeessa”	D	PIEŅEMTS
+a2:126|cargar	t1	Puhelimen laturi on *el cargador*.	Puhelimen _laturi_ on *el cargador*.	Violets vārdam „laturi” (lādētājs), kas nav kartītes nozīme; LV te violetā nav	D	PIEŅEMTS
+a2:939|alquilar	i0	Espanjan kielessä on yksi verbi kumpaankin suuntaan, aivan kuten suomen ”vuokrata” voi tarkoittaa kumpaakin.	Espanjassa on yksi verbi kumpaankin suuntaan, aivan kuten suomen ”vuokrata” voi tarkoittaa kumpaakin.	„Espanjassa” nozīmē „Spānijā”, bet „rentar” ir Meksikas vārds; domāta spāņu valoda	D	PIEŅEMTS
+a2:1058|la fiesta	c2m	juhlapäivä	pyhäpäivä	„Día festivo” kartītē x1 un i0 ir „juhlapäivä”, te „pyhäpäivä”	S	PIEŅEMTS
+a2:1058|la fiesta	c2t	Maanantai on juhlapäivä.	Maanantai on pyhäpäivä.	Tas pats: „día festivo” vienādi ar x1 un i0	S	PIEŅEMTS
+b1:877|la pluma	e1	Hän allekirjoitti sopimuksen mustalla _kynällä_.	Hän allekirjoitti sopimuksen mustalla _täytekynällä_.	Virsraksts un x0 saka „kynä”; „täytekynä” (tintes pildspalva) ir tikai „la pluma fuente” (x2)	D	PIEŅEMTS
+b1:877|la pluma	e3	Hän sai lahjaksi hyvin kalliin _kynän_.	Hän sai lahjaksi hyvin kalliin _täytekynän_.	Tas pats: nozīme ir „kynä”, nevis „täytekynä”	D	PIEŅEMTS
+b1:877|la pluma	t0	Lintu, tyyny, peitto — _sulka_ tai _höyhen_, allekirjoitus, muste, kirjoittaminen — _kynä_.	Lintu, tyyny, peitto — _sulka_ tai _höyhen_, allekirjoitus, muste, kirjoittaminen — _täytekynä_.	Tas pats: padoms runā par „täytekynä”, bet i0 saka, ka „la pluma” ir parasta lodīšu pildspalva	D	PIEŅEMTS
+b1:2591|autónomo	e2	_Yksityisyrittäjät_ suorittavat joka kuukausi maksun.	_Yksityisyrittäjät_ maksavat maksun joka kuukausi.	Neveikls atkārtojums „maksavat maksun”	S	PIEŅEMTS

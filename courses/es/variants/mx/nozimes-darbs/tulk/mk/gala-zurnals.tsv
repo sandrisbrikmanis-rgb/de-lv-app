@@ -1,0 +1,17 @@
+b1:2224|la cuota	x0	Главна идеја: *cuota* е редовна уплата — _членарина_, на пример во спортски клуб, а во економијата — _квота_ или _удел_.	Главна идеја: *cuota* е редовна уплата, на пример _членарина_ во спортски клуб или _рата_, а во економијата — _квота_ или _удел_.	„рата” vairs nav virsrakstā; nomaksa ir el abono	D	PIEŅEMTS
+b1:2224|la cuota	t0	Со *pagar*, *club* или *mensual* тоа е _членарина_, а со *mercado* или *pesca* — _удел_ или _квота_.	Со *pagar*, *club* или *mensual* тоа е _членарина_ или _рата_, а со *mercado* или *pesca* — _удел_ или _квота_.	„рата” vairs nav kartītes nozīme	D	PIEŅEMTS
+b2:439|la vuelta	x2	Често се користи со *dar*: *dar la vuelta al omelette* — го превртува омлетот, *dar una vuelta* — се прошетува.	Често се користи со *dar*: *dar la vuelta al omelette* — ја превртува тортиљата, *dar una vuelta* — се прошетува.	omelette ir omlete; „тортиља” palikusi no Spānijas „tortilla”, Meksikā tas ir kukurūzas plācenis	D	PIEŅEMTS
+b1:3262|el boletín	e2	Означи го _гласачкото ливче_ со крст.	Означи го _гласачкото ливче_ со крвче.	„крвче” nav „krustiņš” (kļūdains vārds, saistās ar „крв” — asinis)	D	PIEŅEMTS
+b1:877|la pluma	v	Перо (од птица) • Пенкало	Перо (од птица) • Пенкало, наливперо	pluma Meksikā ir parasta pildspalva; „наливперо” (tintes pildspalva) ir tikai la pluma fuente	D	PIEŅEMTS
+b1:877|la pluma	x0	Главна идеја: *pluma* е _перо_ од птица, но и _пенкало_ со кое се пишува.	Главна идеја: *pluma* е _перо_ од птица, но и _пенкало_ или _наливперо_ со кое се пишува.	saskaņots ar virsrakstu: viena nozīme, viens vārds	D	PIEŅEMTS
+b1:877|la pluma	x2	Полниот назив на _пенкалото_ со мастило (наливперо) е *la pluma fuente*.	Полниот назив на _наливперото_ е *la pluma fuente*.	„наливперо” vairs nav kartītes nozīme, paliek kā skaidrojums	D	PIEŅEMTS
+b1:877|la pluma	e1	Го потпиша договорот со црно _пенкало_.	Го потпиша договорот со црно _наливперо_.	una pluma negra ir jebkura melna pildspalva, ne tintes pildspalva	D	PIEŅEMTS
+b1:877|la pluma	e3	Му подарија многу скапо _пенкало_.	Му подарија многу скапо _наливперо_.	una pluma ir pildspalva; tas pats vārds visā kartītē	D	PIEŅEMTS
+b1:877|la pluma	t0	Птица, перница, јорган — _перо_, потпис, мастило, пишување — _пенкало_.	Птица, перница, јорган — _перо_, потпис, мастило, пишување — _наливперо_.	saskaņots ar virsrakstu un i0	D	PIEŅEMTS
+b1:877|la pluma	c0m	хемиско пенкало	пенкало; хемиско	„пенкало” tagad ir pluma nozīme; bolígrafo ir lodīšu pildspalva	S	PIEŅEMTS
+a2:881|el volante	v	Волан (на автомобил) • Леток • Волан (на облека), перце (за бадминтон)	Волан (на автомобил) • Леток • Волан (на облека)	x2, t0, t1 violetais „перце” nav virsrakstā (LV „volāns” der abiem, maķedoniski ne)	S	PIEŅEMTS
+b1:2698|la fuente	i1	Длабоката чинија за супа за еден човек е *el plato hondo*, а не *la fuente*.	Длабока чинија супа за еден човек е *el plato hondo*, а не *la fuente*.	„чинија супа” ir zupas porcija, vajag trauku	S	PIEŅEMTS
+b1:3534|la competencia	e1	Тој проблем не е во моја _надлежност_.	Овој проблем не е во моја _надлежност_.	ese = тој, nevis овој	S	PIEŅEMTS
+a2:1514|la venta	e3	Овој месец _обемот на продажба_ порасна.	Овој месец _продажбата_ порасна.	daudzskaitlis las ventas kartītē ir apjoms (x0, t0, e2)	S	PIEŅEMTS
+a2:1108|examinar	c1m	положува (испит)	положи (испит)	pārējās nozīmes ir nepabeigtajā veidā (паѓа, проверува), i0 arī „положува”	S	PIEŅEMTS
+a2:1379|el sello	c1t	Овде недостига Вашиот потпис.	Овде недостига вашиот потпис.	usted: „Ваш” ar lielo burtu kā citās kartītēs	S	PIEŅEMTS
