@@ -1,0 +1,278 @@
+{
+ "id": "pagePorPara",
+ "title": "Por ve para",
+ "subtitle": "por ti, para ti",
+ "intro": "*para* bir şeyin kime ya da hangi amaca yönelik olduğunu gösterir. *por* nedeni, fiyatı ya da geçilen yolu gösterir.",
+ "sections": [
+  {
+   "title": "Temel fark",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*para*",
+       "kime? hangi amaçla?",
+       "amaç, bir şeyin verileceği kişi, son tarih"
+      ],
+      [
+       "*por*",
+       "neden? kaç paraya? nereden (geçerek)?",
+       "neden, fiyat, yol"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El regalo es para Ana.",
+       "Hediye Ana için."
+      ],
+      [
+       "Lo hago por Ana.",
+       "Bunu Ana’nın hatırı için yapıyorum."
+      ],
+      [
+       "Paseamos por el bosque.",
+       "Ormanda geziniyoruz."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el regalo",
+       "hediye"
+      ],
+      [
+       "pasear",
+       "gezinmek, dolaşmak"
+      ],
+      [
+       "el español",
+       "İspanyolca"
+      ],
+      [
+       "la tarea",
+       "ödev, görev"
+      ],
+      [
+       "la lluvia",
+       "yağmur"
+      ],
+      [
+       "la ayuda",
+       "yardım"
+      ],
+      [
+       "el euro",
+       "avro"
+      ],
+      [
+       "el teléfono",
+       "telefon"
+      ],
+      [
+       "mi",
+       "benim"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* — kime ve hangi amaçla",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Compro flores para mi madre.",
+       "Anneme çiçek alıyorum. (çiçeğin verileceği kişi)"
+      ],
+      [
+       "Ana estudia español para trabajar en España.",
+       "Ana, İspanya’da çalışmak için İspanyolca öğreniyor. (amaç)"
+      ],
+      [
+       "El vaso es para el agua.",
+       "Bardak su için. (neye ayrıldığı)"
+      ],
+      [
+       "La tarea es para el lunes.",
+       "Ödev pazartesiye. (son tarih)"
+      ],
+      [
+       "Para mí, es el mejor libro.",
+       "Bence bu en iyi kitap. (görüş)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "İki işi de aynı kişi yapıyorsa *para* kelimesinden sonra fiil mastar olur: *para trabajar* — çalışmak için."
+    }
+   ]
+  },
+  {
+   "title": "*por* — neden, fiyat, yol",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salimos por la lluvia.",
+       "Yağmur yüzünden dışarı çıkmıyoruz. (neden)"
+      ],
+      [
+       "Gracias por la ayuda.",
+       "Yardımın için teşekkürler. (ne için teşekkür edildiği)"
+      ],
+      [
+       "Compro el libro por diez euros.",
+       "Kitabı on avroya alıyorum. (fiyat)"
+      ],
+      [
+       "El gato entra por la ventana.",
+       "Kedi pencereden giriyor. (yol)"
+      ],
+      [
+       "Hablo con la abuela por teléfono.",
+       "Büyükanneyle telefonda konuşuyorum. (iletişim yolu)"
+      ],
+      [
+       "Luis está enfermo y hoy trabajo por él.",
+       "Luis hasta ve bugün onun yerine ben çalışıyorum. (birinin yerine)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*por* ile kalıp ifadeler:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "por eso",
+       "bu yüzden"
+      ],
+      [
+       "por favor",
+       "lütfen"
+      ],
+      [
+       "por ejemplo",
+       "örneğin"
+      ],
+      [
+       "por fin",
+       "nihayet"
+      ],
+      [
+       "por la mañana",
+       "sabahleyin"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tek bir kelime anlamı değiştirir",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bu çiftlerde yalnızca *por* ve *para* farklıdır, ama anlam değişir. Türkçedeki “için” her ikisini de karşılayabilir, bu yüzden dikkat et."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué estudias?",
+       "Neden ders çalışıyorsun? (sebep)"
+      ],
+      [
+       "¿Para qué estudias?",
+       "Hangi amaçla ders çalışıyorsun?"
+      ],
+      [
+       "Lo hago por ti.",
+       "Bunu senin hatırın için yapıyorum."
+      ],
+      [
+       "Lo hago para ti.",
+       "Bunu senin için yapıyorum. (onu sen alacaksın)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bir konudan söz ederken “hakkında” ne *por* ne de *para* ile söylenir; *hablar de* denir: *Hablamos de la casa.* — Ev hakkında konuşuyoruz."
+    },
+    {
+     "t": "text",
+     "s": "“Çalışmak için” *para trabajar* olur, *por trabajar* değil."
+    },
+    {
+     "t": "text",
+     "s": "*porque* (çünkü) bitişik yazılır, *¿por qué?* (neden?) sorusu ise iki kelime olarak ve vurgu işaretiyle yazılır."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mektup dede için.",
+       "La carta es para el abuelo."
+      ],
+      [
+       "İki avroya elma alıyorum.",
+       "Compro manzanas por dos euros."
+      ],
+      [
+       "Kitap için teşekkürler.",
+       "Gracias por el libro."
+      ],
+      [
+       "Köpek kapıdan çıkıyor.",
+       "El perro sale por la puerta."
+      ],
+      [
+       "Luis araba almak için çalışıyor.",
+       "Luis trabaja para comprar un coche."
+      ],
+      [
+       "Bunu çocukların hatırı için yapıyorum.",
+       "Lo hago por los niños."
+      ],
+      [
+       "Hastayım, bu yüzden bugün çalışmıyorum.",
+       "Estoy enfermo, por eso hoy no trabajo."
+      ],
+      [
+       "Bu çanta senin için.",
+       "Esta mochila es para ti."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "21. dersten sonra önerilir"
+}

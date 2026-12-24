@@ -1,0 +1,385 @@
+{
+ "id": "pageDoubt",
+ "title": "Şüphe, dilek, duygular, “-se bile”",
+ "subtitle": "dudo que venga, ojalá venga, aunque llueva",
+ "intro": "Şüphe duyduğunda, bir şey dilediğinde ya da ne hissettiğini söylediğinde İspanyolcada fiil çoğu zaman biçim değiştirir.",
+ "sections": [
+  {
+   "title": "Gerçek mi, değil mi?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bir şeyi gerçek olarak söylüyorsan normal biçim kullanılır: *viene*. Şüphe duyuyor, diliyor ya da bu konuda ne hissettiğini söylüyorsan dilek kipi (*subjuntivo*) kullanılır: *venga*. Nasıl yapıldığını “Yapmanı istiyorum” sayfası öğretir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que Pablo viene hoy.",
+       "Pablo’nun bugün geleceğini sanıyorum."
+      ],
+      [
+       "No creo que Pablo venga hoy.",
+       "Pablo’nun bugün geleceğini sanmıyorum."
+      ],
+      [
+       "Siento que Pablo no venga hoy.",
+       "Pablo’nun bugün gelmeyecek olmasına üzülüyorum."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*venga* hem “geldiğini” hem de “geleceğini” anlamına gelebilir. Türkçede gelecek için -eceği kullanırız, ama İspanyolcada yine *venga* denir."
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dudar",
+       "şüphe etmek"
+      ],
+      [
+       "creer",
+       "sanmak, inanmak"
+      ],
+      [
+       "sentir → *siento*",
+       "hissetmek; üzülmek"
+      ],
+      [
+       "alegrarse de",
+       "(bir şeye) sevinmek"
+      ],
+      [
+       "tener miedo de",
+       "(bir şeyden) korkmak"
+      ],
+      [
+       "seguro, segura",
+       "emin"
+      ],
+      [
+       "es verdad",
+       "bu doğru"
+      ],
+      [
+       "posible",
+       "mümkün, olabilir"
+      ],
+      [
+       "quizás, tal vez",
+       "belki"
+      ],
+      [
+       "a lo mejor",
+       "belki"
+      ],
+      [
+       "ojalá",
+       "umarım, inşallah; keşke"
+      ],
+      [
+       "aunque",
+       "-diği hâlde; -se bile"
+      ],
+      [
+       "llover → *llueve*, *llueva*",
+       "yağmur yağmak"
+      ],
+      [
+       "hace buen tiempo",
+       "hava güzel"
+      ],
+      [
+       "mañana",
+       "yarın"
+      ],
+      [
+       "la tienda",
+       "dükkân, mağaza"
+      ],
+      [
+       "cansado, cansada",
+       "yorgun"
+      ],
+      [
+       "siempre",
+       "her zaman"
+      ],
+      [
+       "abierto, abierta",
+       "açık"
+      ],
+      [
+       "su",
+       "onun, onların; kendi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Şüphe: *dudo que*, *no creo que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dudo que*",
+       "-diğinden şüpheliyim"
+      ],
+      [
+       "*no creo que*",
+       "-diğini sanmıyorum"
+      ],
+      [
+       "*es posible que*",
+       "-mesi mümkün, olabilir"
+      ],
+      [
+       "*no es verdad que*",
+       "-diği doğru değil"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Dudo que la tienda esté abierta.",
+       "Dükkânın açık olduğundan şüpheliyim."
+      ],
+      [
+       "No creo que llueva mañana.",
+       "Yarın yağmur yağacağını sanmıyorum."
+      ],
+      [
+       "Es posible que el abuelo esté enfermo.",
+       "Dedenin hasta olması mümkün."
+      ],
+      [
+       "No es verdad que Ana viva en Sevilla.",
+       "Ana’nın Sevilla’da yaşadığı doğru değil."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Eminsen normal biçim kalır. *creo que*, *es verdad que*, *estoy seguro de que* ifadelerinden sonra böyledir:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que el abuelo está enfermo.",
+       "Dedenin hasta olduğunu sanıyorum."
+      ],
+      [
+       "Estoy seguro de que Ana vive en Madrid.",
+       "Ana’nın Madrid’de yaşadığından eminim. (kadın *segura* der)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*quizás* ve *tal vez* kelimelerinden sonra iki biçim de uygundur; dilek kipiyle biraz daha kararsız gelir. *a lo mejor* ifadesinden sonra normal biçim kullanılır."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quizás venga Elena.",
+       "Belki Elena gelir."
+      ],
+      [
+       "A lo mejor viene Elena.",
+       "Belki Elena gelir."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dilek: *ojalá*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*ojalá* burada “umarım, inşallah” demektir. Ondan sonra dilek kipi kullanılır. *que* eklenebilir ya da atılabilir: *ojalá venga* ve *ojalá que venga* aynı anlama gelir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga buen tiempo mañana!",
+       "İnşallah yarın hava güzel olur!"
+      ],
+      [
+       "¡Ojalá encuentres la llave!",
+       "İnşallah anahtarı bulursun!"
+      ],
+      [
+       "Ojalá la abuela esté mejor.",
+       "İnşallah büyükanne daha iyidir."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Duygular: *siento que*, *me alegro de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Burada dilek kipi gerçekten olan şeyler için de kullanılır. Önemli olan gerçeğin kendisi değil, senin bu konuda ne hissettiğindir."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siento que*",
+       "-diğine üzülüyorum, ne yazık ki"
+      ],
+      [
+       "*me alegro de que*",
+       "-diğine seviniyorum"
+      ],
+      [
+       "*me gusta que*",
+       "-mesi hoşuma gidiyor"
+      ],
+      [
+       "*tengo miedo de que*",
+       "-mesinden korkuyorum"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Siento que estés enfermo.",
+       "Hasta olduğuna üzülüyorum."
+      ],
+      [
+       "Me alegro de que estéis aquí.",
+       "Burada olduğunuza seviniyorum."
+      ],
+      [
+       "Me gusta que me escribas cartas.",
+       "Bana mektup yazman hoşuma gidiyor."
+      ],
+      [
+       "Tengo miedo de que el perro salga a la calle.",
+       "Köpeğin sokağa çıkmasından korkuyorum."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "İki bölüm de aynı kişiyle ilgiliyse genellikle *que* olmadan mastar yeter:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me alegro de estar aquí.",
+       "Burada olduğuma seviniyorum."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*aunque*: “-diği hâlde” ve “-se bile”",
+   "b": [
+    {
+     "t": "text",
+     "s": "Normal biçimle *aunque* “-diği hâlde” demektir: bu bir gerçektir. Dilek kipiyle genellikle “-se bile” demektir: öyle olup olmadığını ya da olup olmayacağını bilmiyoruz."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque llueve, voy a la playa.",
+       "Yağmur yağdığı hâlde plaja gidiyorum."
+      ],
+      [
+       "Aunque mañana llueva, voy a la playa.",
+       "Yarın yağmur yağsa bile plaja gidiyorum."
+      ],
+      [
+       "Aunque está cansado, Luis trabaja.",
+       "Luis yorgun olduğu hâlde çalışıyor."
+      ],
+      [
+       "Aunque esté cansado, Luis siempre ayuda a su madre.",
+       "Luis yorgun olsa bile her zaman annesine yardım eder."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Türkçede “geleceğini sanıyorum” ve “geleceğini sanmıyorum” derken “geleceğini” değişmez. İspanyolcada ise biçim değişir: *creo que viene*, ama *no creo que venga*."
+    },
+    {
+     "t": "text",
+     "s": "*siento que* “hissediyorum ki” anlamına da gelebilir. O zaman normal biçim kullanılır: *Siento que estás cansado.* — Yorgun olduğunu hissediyorum. *estés* ile “yorgun olduğuna üzülüyorum” anlamına gelirdi."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Pablo’nun evde olduğundan şüpheliyim.",
+       "Dudo que Pablo esté en casa."
+      ],
+      [
+       "Bunun doğru olduğunu sanmıyorum.",
+       "No creo que sea verdad."
+      ],
+      [
+       "Bunun doğru olduğunu sanıyorum.",
+       "Creo que es verdad."
+      ],
+      [
+       "İnşallah yarın yağmur yağmaz!",
+       "¡Ojalá no llueva mañana!"
+      ],
+      [
+       "Gelemeyecek olmana üzülüyorum.",
+       "Siento que no puedas venir."
+      ],
+      [
+       "İyi olduğuna seviniyorum.",
+       "Me alegro de que estés bien."
+      ],
+      [
+       "María’nın bugün çalışıyor olması mümkün.",
+       "Es posible que María trabaje hoy."
+      ],
+      [
+       "Yağmur yağsa bile ormana gidiyoruz.",
+       "Aunque llueva, vamos al bosque."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "“Yapmanı istiyorum” sayfasından sonra önerilir"
+}

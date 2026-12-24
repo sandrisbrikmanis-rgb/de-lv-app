@@ -1,0 +1,299 @@
+{
+ "id": "pageAccident",
+ "title": "Yanlışlıkla: aklımdan çıktı, elimden düştü",
+ "subtitle": "se me ha olvidado, se me cayó",
+ "intro": "Bir şey istemeden olduğunda Türkçede “elimden düştü” deriz. İspanyolcada düşünce çok benzerdir.",
+ "sections": [
+  {
+   "title": "“Elimden düştü”, “düşürdüm” değil",
+   "b": [
+    {
+     "t": "text",
+     "s": "Önce *se*, sonra *me, te, le* … (bana, sana, ona), sonra da fiil söylenir. Bu, birinin bir şeyi istediğini değil, kazara olduğunu gösterir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha caído el vaso.",
+       "Bardak elimden düştü."
+      ],
+      [
+       "Se me ha olvidado la llave.",
+       "Anahtarı unuttum. (aklımdan çıktı)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "caerse → *caído*",
+       "düşmek"
+      ],
+      [
+       "olvidarse",
+       "unutulmak, akıldan çıkmak"
+      ],
+      [
+       "romperse → *roto*",
+       "kırılmak"
+      ],
+      [
+       "quemarse",
+       "yanmak"
+      ],
+      [
+       "acabarse",
+       "bitmek, tükenmek"
+      ],
+      [
+       "ocurrirse",
+       "aklına gelmek"
+      ],
+      [
+       "ayer",
+       "dün"
+      ],
+      [
+       "las gafas",
+       "gözlük"
+      ],
+      [
+       "el móvil",
+       "cep telefonu"
+      ],
+      [
+       "el café",
+       "kahve"
+      ],
+      [
+       "la idea",
+       "fikir"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nasıl yapılır",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me ha caído*",
+       "(benim) elimden düştü"
+      ],
+      [
+       "*se te ha caído*",
+       "(senin) elinden düştü"
+      ],
+      [
+       "*se le ha caído*",
+       "(onun) elinden düştü",
+       "*usted* dersen “Sizin elinizden” anlamına da gelir"
+      ],
+      [
+       "*se nos ha caído*",
+       "(bizim) elimizden düştü"
+      ],
+      [
+       "*se os ha caído*",
+       "(sizin) elinizden düştü"
+      ],
+      [
+       "*se les ha caído*",
+       "(onların) ellerinden düştü"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*se* değişmez; *me, te, le* … değişir. Olumsuzluk bildiren *no* en başa konur: *No se me ha olvidado.* — Unutmadım, aklımdan çıkmadı."
+    },
+    {
+     "t": "text",
+     "s": "Fiil kişiye değil, eşyaya uyar. Tek şey — *ha*, birden fazla şey — *han*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha roto el plato.",
+       "Tabağım kırıldı."
+      ],
+      [
+       "Se me han roto los platos.",
+       "Tabaklarım kırıldı."
+      ],
+      [
+       "Se te ha olvidado el gorro.",
+       "Şapkanı unuttun. (aklından çıktı)"
+      ],
+      [
+       "¿Se os han olvidado las llaves?",
+       "Anahtarları mı unuttunuz? (arkadaşlara)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Kişinin adı söylenirse önüne *a* konur, *le* ya da *les* ise kalır:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A María se le ha caído la cuchara.",
+       "Kaşık María’nın elinden düştü."
+      ],
+      [
+       "A los niños se les ha roto el trineo.",
+       "Çocukların kızağı kırıldı."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dün: *se me cayó*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Dün ya da daha önce olan şeyler için *canté* biçiminin ait olduğu geçmiş zaman kullanılır (“Geçmiş zaman” sayfası):"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me cayó* — *se me cayeron*",
+       "elimden düştü",
+       "tek şey — birden fazla şey"
+      ],
+      [
+       "*se me olvidó* — *se me olvidaron*",
+       "unuttum, aklımdan çıktı"
+      ],
+      [
+       "*se me rompió* — *se me rompieron*",
+       "(bir şeyim) kırıldı"
+      ],
+      [
+       "*se me quemó* — *se me quemaron*",
+       "(bir şeyim) yandı"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer se me cayeron las gafas al agua.",
+       "Dün gözlüğüm suya düştü."
+      ],
+      [
+       "El lunes se le olvidó el cuaderno.",
+       "Pazartesi günü defteri unuttu. (aklından çıktı)"
+      ],
+      [
+       "Ayer se nos quemó la sopa.",
+       "Dün çorbamız yandı."
+      ],
+      [
+       "A la abuela se le rompió el espejo.",
+       "Büyükannenin aynası kırıldı."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Üç sık ifade daha",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha acabado el café.",
+       "Kahvem bitti."
+      ],
+      [
+       "Se me ha ocurrido una idea.",
+       "Aklıma bir fikir geldi."
+      ],
+      [
+       "Se me olvidó llamar a Ana.",
+       "Ana’ya telefon etmeyi unuttum."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Son cümlede *se me olvidó* ifadesinden sonra mastar vardır: bir şey yapmayı unuttum."
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Sıra *se me* şeklindedir, *me se* değil."
+    },
+    {
+     "t": "text",
+     "s": "*He roto el plato.* “tabağı kırdım” demektir: bunu ben yaptım. *Se me ha roto el plato.* “tabağım kırıldı” demektir: kazara oldu."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Bardağım kırıldı. (az önce)",
+       "Se me ha roto el vaso."
+      ],
+      [
+       "Bugün defteri unuttum. (aklımdan çıktı)",
+       "Hoy se me ha olvidado el cuaderno."
+      ],
+      [
+       "Dün telefon onun elinden düştü.",
+       "Ayer se le cayó el móvil."
+      ],
+      [
+       "Anahtarı mı unuttun? (bugün; istemeden)",
+       "¿Se te ha olvidado la llave?"
+      ],
+      [
+       "Sütümüz bitti. (az önce)",
+       "Se nos ha acabado la leche."
+      ],
+      [
+       "Dün Luis’in gözlüğü kırıldı.",
+       "Ayer a Luis se le rompieron las gafas."
+      ],
+      [
+       "Tabaklar elimden düştü. (az önce)",
+       "Se me han caído los platos."
+      ],
+      [
+       "Dün ekmeğim yandı.",
+       "Ayer se me quemó el pan."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "“Geçmiş zaman” sayfasından sonra önerilir"
+}

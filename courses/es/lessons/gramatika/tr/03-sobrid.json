@@ -1,0 +1,333 @@
+{
+ "id": "pageNow",
+ "title": "Tam şu anda ne oluyor",
+ "subtitle": "estoy cantando",
+ "intro": "Türkçede “şarkı söylüyorum” hem “tam şu anda” hem de “genel olarak” anlamına gelebilir. İspanyolcada o anda olan şey için özel bir biçim vardır.",
+ "sections": [
+  {
+   "title": "*estoy cantando* — tam şu anda şarkı söylüyorum",
+   "b": [
+    {
+     "t": "text",
+     "s": "*estar* + *-ndo* ile biten biçim, eylemin şu anda sürdüğünü gösterir: başlamıştır ve henüz bitmemiştir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué estás haciendo?",
+       "(Şu anda) ne yapıyorsun?"
+      ],
+      [
+       "Estoy escribiendo una carta.",
+       "Bir mektup yazıyorum."
+      ],
+      [
+       "Los niños están jugando en el jardín.",
+       "Çocuklar bahçede oynuyor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ahora",
+       "şimdi"
+      ],
+      [
+       "ahora mismo",
+       "tam şu anda"
+      ],
+      [
+       "todavía",
+       "hâlâ, daha"
+      ],
+      [
+       "el bebé",
+       "bebek"
+      ],
+      [
+       "las gafas",
+       "gözlük"
+      ],
+      [
+       "la cena",
+       "akşam yemeği"
+      ],
+      [
+       "dormir",
+       "uyumak"
+      ],
+      [
+       "llorar",
+       "ağlamak"
+      ],
+      [
+       "llover",
+       "yağmur yağmak"
+      ],
+      [
+       "cocinar",
+       "yemek pişirmek"
+      ],
+      [
+       "buscar",
+       "aramak"
+      ],
+      [
+       "esperar",
+       "beklemek"
+      ],
+      [
+       "mis",
+       "benim (birden fazla şey için)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nasıl yapılır?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*estar* fiilini şimdiki zamanda al ve ikinci kelimeyi ekle: *-ar* → *-ando*, *-er* ve *-ir* → *-iendo*. İkinci kelime ne kişiye ne de cinsiyete göre değişir."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*estar*",
+      "*cantar*",
+      "*comer*",
+      "*escribir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estoy",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "tú",
+       "estás",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "él / ella",
+       "está",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "nosotros",
+       "estamos",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "vosotros",
+       "estáis",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "ellos / ellas",
+       "están",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bazı kelimelerde ünlü değişir: e → i, o → u. *-iendo* bir ünlüden sonra gelecekse *-yendo* yazılır."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dormir → *durmiendo*",
+       "uyumak → uyuyor"
+      ],
+      [
+       "decir → *diciendo*",
+       "söylemek → söylüyor"
+      ],
+      [
+       "venir → *viniendo*",
+       "gelmek → geliyor"
+      ],
+      [
+       "seguir → *siguiendo*",
+       "takip etmek → takip ediyor"
+      ],
+      [
+       "leer → *leyendo*",
+       "okumak → okuyor"
+      ],
+      [
+       "oír → *oyendo*",
+       "duymak → duyuyor"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé está durmiendo.",
+       "Bebek uyuyor."
+      ],
+      [
+       "¿Qué estás leyendo?",
+       "Ne okuyorsun?"
+      ],
+      [
+       "Está lloviendo.",
+       "Yağmur yağıyor."
+      ],
+      [
+       "Ana no está trabajando ahora.",
+       "Ana şimdi çalışmıyor."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* kelimesi *estar* fiilinden önce gelir. *me, te, lo, se* kelimeleri *estar* fiilinden önce konur ya da sona eklenir; o zaman vurgu işareti yazılır: *Lo estoy buscando* veya *Estoy buscándolo* — onu arıyorum."
+    }
+   ]
+  },
+  {
+   "title": "*canta* mı, *está cantando* mu?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis trabaja en una escuela.",
+       "Luis bir okulda çalışıyor. (genel olarak, işi bu)"
+      ],
+      [
+       "Luis está trabajando.",
+       "Luis çalışıyor. (tam şu anda)"
+      ],
+      [
+       "Elena canta muy bien.",
+       "Elena çok güzel şarkı söylüyor. (genel olarak)"
+      ],
+      [
+       "Elena está cantando en la cocina.",
+       "Elena mutfakta şarkı söylüyor. (tam şu anda)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Normal şimdiki zaman da şu an için kullanılabilir: *¿Qué haces?* — Ne yapıyorsun? *-ndo* ile biten biçim ise şu anı vurgular."
+    }
+   ]
+  },
+  {
+   "title": "Yapmaya devam etmek: *seguir* + *-ndo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*seguir* fiilini “takip etmek” olarak biliyorsun. *-ndo* ile birlikte “yapmaya devam etmek, hâlâ yapmak” anlamına gelir. *continuar* da aynı şekilde kullanılır."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño sigue llorando.",
+       "Çocuk hâlâ ağlıyor."
+      ],
+      [
+       "Sigo viviendo en Riga.",
+       "Hâlâ Riga’da yaşıyorum."
+      ],
+      [
+       "El bebé todavía está durmiendo.",
+       "Bebek hâlâ uyuyor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Türkçede “oturuyor” ve “ayakta duruyor” deriz, ama İspanyolcada bunlar *-ndo* ile söylenmez: *está sentado* — oturuyor, *está de pie* — ayakta duruyor."
+    },
+    {
+     "t": "text",
+     "s": "*ser, estar, tener, querer* ve *poder* ile şu anki durum genellikle basit şimdiki zamanda söylenir: *Ahora tengo tiempo.* — Şimdi vaktim var. *ir* ve *venir* de böyledir: *¿Adónde vas?* — Nereye gidiyorsun?"
+    },
+    {
+     "t": "text",
+     "s": "Türkçede “yarın çalışıyorum” derken -yor ekini kullanırız, ama İspanyolcada *estar* + *-ndo* gelecek planları için kullanılmaz. “Yarın çalışıyorum” İspanyolcada *Mañana trabajo* olur."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Dede tam şu anda uyuyor.",
+       "El abuelo está durmiendo ahora mismo."
+      ],
+      [
+       "Akşam yemeğini pişiriyoruz. (şu anda)",
+       "Estamos cocinando la cena."
+      ],
+      [
+       "Kiminle konuşuyorsun? (şu anda)",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "María bir kitap okuyor. (şu anda)",
+       "María está leyendo un libro."
+      ],
+      [
+       "Gözlüğümü arıyorum. (şu anda)",
+       "Estoy buscando mis gafas."
+      ],
+      [
+       "Yağmur hâlâ yağıyor. (*seguir* ile)",
+       "Sigue lloviendo."
+      ],
+      [
+       "Bahçede oturuyorlar.",
+       "Están sentados en el jardín."
+      ],
+      [
+       "Seni bekliyorum. (şu anda)",
+       "Te estoy esperando."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "19. dersten sonra önerilir"
+}

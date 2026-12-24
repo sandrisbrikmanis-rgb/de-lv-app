@@ -1,0 +1,438 @@
+{
+ "id": "pageFuture",
+ "title": "Gelecek zaman",
+ "subtitle": "voy a cantar, cantaré",
+ "intro": "İspanyolcada gelecek için en sık iki biçim kullanılır. Önce birincisini öğren: daha kolaydır ve konuşurken çok sık kullanılır.",
+ "sections": [
+  {
+   "title": "Gelecek zamanın iki biçimi",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*voy a cantar*",
+       "şarkı söyleyeceğim",
+       "planlar ve yakında olacaklar; konuşmada daha sık kullanılan biçim"
+      ],
+      [
+       "*cantaré*",
+       "şarkı söyleyeceğim",
+       "sözler, öngörüler, tahminler; yazıda ve haberlerde de sık görülür"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana voy a trabajar.",
+       "Yarın çalışacağım."
+      ],
+      [
+       "Te ayudaré.",
+       "Sana yardım edeceğim."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Türkçede iki biçim de genellikle -ecek/-acak ile çevrilir ve çoğu zaman ikisi de uygundur."
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "mañana",
+       "yarın"
+      ],
+      [
+       "esta tarde",
+       "bugün öğleden sonra"
+      ],
+      [
+       "esta noche",
+       "bu akşam, bu gece"
+      ],
+      [
+       "el lunes",
+       "pazartesi günü"
+      ],
+      [
+       "la semana que viene",
+       "gelecek hafta"
+      ],
+      [
+       "el año que viene",
+       "gelecek yıl"
+      ],
+      [
+       "pronto",
+       "yakında"
+      ],
+      [
+       "el tiempo",
+       "zaman; hava"
+      ],
+      [
+       "buen tiempo",
+       "güzel hava"
+      ],
+      [
+       "la fiesta",
+       "parti, bayram"
+      ],
+      [
+       "la gente",
+       "insanlar"
+      ],
+      [
+       "el médico",
+       "doktor"
+      ],
+      [
+       "la verdad",
+       "gerçek"
+      ],
+      [
+       "cenar",
+       "akşam yemeği yemek"
+      ],
+      [
+       "llamar",
+       "telefon etmek, çağırmak"
+      ],
+      [
+       "volver",
+       "dönmek, geri gelmek"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*voy a* + mastar",
+   "b": [
+    {
+     "t": "text",
+     "s": "*ir* fiilinin şimdiki zaman biçimini al, *a* ve fiilin mastarını ekle. Yalnızca *ir* biçimi değişir, geri kalanı aynı kalır."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ir*",
+      "*a* + mastar"
+     ],
+     "rows": [
+      [
+       "yo",
+       "voy",
+       "a cantar"
+      ],
+      [
+       "tú",
+       "vas",
+       "a cantar"
+      ],
+      [
+       "él / ella",
+       "va",
+       "a cantar"
+      ],
+      [
+       "nosotros",
+       "vamos",
+       "a cantar"
+      ],
+      [
+       "vosotros",
+       "vais",
+       "a cantar"
+      ],
+      [
+       "ellos / ellas",
+       "van",
+       "a cantar"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Esta tarde voy a comprar pan.",
+       "Bugün öğleden sonra ekmek alacağım."
+      ],
+      [
+       "¿Qué vas a hacer mañana?",
+       "Yarın ne yapacaksın?"
+      ],
+      [
+       "Los niños van a jugar en el patio.",
+       "Çocuklar avluda oynayacak."
+      ],
+      [
+       "María no va a venir hoy.",
+       "María bugün gelmeyecek."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* kelimesi *voy, vas, va* … biçimlerinden önce gelir. *me, te, lo* kelimeleri ya *voy, vas, va* … biçimlerinin hemen önüne konur ya da mastara eklenir: *Lo voy a comprar* veya *Voy a comprarlo* — onu alacağım. Olumsuz: *No lo voy a comprar.* — Onu almayacağım."
+    },
+    {
+     "t": "text",
+     "s": "*vamos a* ile davet de edilir: *¡Vamos a comer!* — Hadi yemek yiyelim!"
+    }
+   ]
+  },
+  {
+   "title": "*cantaré* — *ir* olmadan, tek kelimelik biçim",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ek, mastarın tamamına getirilir, mastardan hiçbir şey atılmaz. Ekler *-ar*, *-er* ve *-ir* ile biten fiillerde aynıdır."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cantaré",
+       "comeré",
+       "viviré"
+      ],
+      [
+       "tú",
+       "cantarás",
+       "comerás",
+       "vivirás"
+      ],
+      [
+       "él / ella",
+       "cantará",
+       "comerá",
+       "vivirá"
+      ],
+      [
+       "nosotros",
+       "cantaremos",
+       "comeremos",
+       "viviremos"
+      ],
+      [
+       "vosotros",
+       "cantaréis",
+       "comeréis",
+       "viviréis"
+      ],
+      [
+       "ellos / ellas",
+       "cantarán",
+       "comerán",
+       "vivirán"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vurgu ektedir. *nosotros* dışında bütün biçimlerde vurgu işareti vardır."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El abuelo volverá pronto.",
+       "Dede yakında dönecek."
+      ],
+      [
+       "El año que viene viviremos en Madrid.",
+       "Gelecek yıl Madrid’de yaşayacağız."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sık kullanılan bazı fiillerde ekten önceki bölüm değişir, ama ekler aynı kalır: *haré, harás, hará* …"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer → *haré*",
+       "yapacağım"
+      ],
+      [
+       "decir → *diré*",
+       "söyleyeceğim"
+      ],
+      [
+       "tener → *tendré*",
+       "bende olacak, sahip olacağım"
+      ],
+      [
+       "venir → *vendré*",
+       "geleceğim"
+      ],
+      [
+       "salir → *saldré*",
+       "dışarı çıkacağım"
+      ],
+      [
+       "poner → *pondré*",
+       "koyacağım"
+      ],
+      [
+       "poder → *podré*",
+       "yapabileceğim"
+      ],
+      [
+       "querer → *querré*",
+       "isteyeceğim"
+      ],
+      [
+       "hay → *habrá*",
+       "(bir yerde) olacak, bulunacak"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana hará buen tiempo.",
+       "Yarın hava güzel olacak."
+      ],
+      [
+       "¿Cuándo vendrás?",
+       "Ne zaman geleceksin?"
+      ],
+      [
+       "Mañana no podré ayudarte.",
+       "Yarın sana yardım edemeyeceğim."
+      ],
+      [
+       "En la fiesta habrá mucha gente.",
+       "Partide çok insan olacak."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hangi biçimi seçmeli?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Hangisini kullanacağını bilmiyorsan konuşurken genellikle *voy a* + mastar uygundur. Söz verirken ve öngörüde bulunurken *cantaré* de uygundur."
+    },
+    {
+     "t": "text",
+     "s": "Her şey önceden kararlaştırılmışsa Türkçede olduğu gibi çoğu zaman şimdiki zaman ve bir zaman kelimesi yeter:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lunes voy al médico.",
+       "Pazartesi günü doktora gidiyorum."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "İkinci biçimle şu anki bir durum hakkında tahmin de yürütülür. Türkçede bunu “herhâlde” ya da -dir/-dır ile söyleriz:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Dónde está Pablo? — Estará en la cocina.",
+       "Pablo nerede? — Herhâlde mutfaktadır."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Voy a la cocina.*",
+       "Mutfağa gidiyorum.",
+       "*a* kelimesinden sonra bir yer var: gerçekten oraya gidilir"
+      ],
+      [
+       "*Voy a comer.*",
+       "Yemek yiyeceğim.",
+       "*a* kelimesinden sonra mastar var: bu genellikle gelecek zamandır"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*a* kelimesini unutma: doğrusu *voy a cantar*, *voy cantar* değil."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Bu akşam bir kitap okuyacağım. (*ir a* ile)",
+       "Esta noche voy a leer un libro."
+      ],
+      [
+       "Yarın ne yapacaksınız? (arkadaşlara; *ir a* ile)",
+       "¿Qué vais a hacer mañana?"
+      ],
+      [
+       "Akşam yemeğini evde yemeyeceğiz. (*ir a* ile)",
+       "No vamos a cenar en casa."
+      ],
+      [
+       "Ana bir mektup yazacak. (*ir a* ile)",
+       "Ana va a escribir una carta."
+      ],
+      [
+       "Pazartesi günü sana telefon edeceğim. (tek kelimelik biçim, *ir* olmadan)",
+       "Te llamaré el lunes."
+      ],
+      [
+       "Gerçeği söyleyeceğim. (*ir* olmadan)",
+       "Diré la verdad."
+      ],
+      [
+       "Gelecek hafta çok vaktim olacak. (*ir* olmadan)",
+       "La semana que viene tendré mucho tiempo."
+      ],
+      [
+       "Çocuklar yakında gelecek. (*ir* olmadan)",
+       "Los niños vendrán pronto."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "20. dersten sonra önerilir"
+}

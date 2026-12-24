@@ -1,0 +1,363 @@
+{
+ "id": "pageConnectors",
+ "title": "Bağlaçlar",
+ "subtitle": "por eso, como, aunque, sino",
+ "intro": "Bağlaçlar kelimeleri ve cümleleri birbirine bağlar. *y*, *o*, *pero* ve *porque* kelimelerini zaten biliyorsun. Burada çok sık kullanılan birkaç bağlaç daha var.",
+ "sections": [
+  {
+   "title": "Kısa özet",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por eso*",
+       "bu yüzden"
+      ],
+      [
+       "*como*",
+       "-diği için, madem",
+       "cümlenin başında"
+      ],
+      [
+       "*aunque*",
+       "-diği hâlde, -se de"
+      ],
+      [
+       "*en cambio*",
+       "ise, buna karşılık"
+      ],
+      [
+       "*ni… ni*",
+       "ne … ne"
+      ],
+      [
+       "*no…, sino*",
+       "… değil, …"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Estoy enfermo, por eso no trabajo.",
+       "Hastayım, bu yüzden çalışmıyorum."
+      ],
+      [
+       "Aunque estoy enfermo, trabajo.",
+       "Hasta olduğum hâlde çalışıyorum."
+      ],
+      [
+       "No tengo ni perro ni gato.",
+       "Ne köpeğim ne kedim var."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hace frío",
+       "hava soğuk"
+      ],
+      [
+       "el tiempo",
+       "zaman, vakit"
+      ],
+      [
+       "el dinero",
+       "para"
+      ],
+      [
+       "caro",
+       "pahalı"
+      ],
+      [
+       "barato",
+       "ucuz"
+      ],
+      [
+       "nuevo",
+       "yeni (eşyalar için)"
+      ],
+      [
+       "cansado",
+       "yorgun"
+      ],
+      [
+       "la bici",
+       "bisiklet"
+      ],
+      [
+       "ir en bici",
+       "bisikletle gitmek"
+      ],
+      [
+       "el té",
+       "çay"
+      ],
+      [
+       "el café",
+       "kahve"
+      ],
+      [
+       "beber",
+       "içmek"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Neden: *por eso* ve *como*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Aynı düşünce üç şekilde söylenebilir. *por eso* ifadesinden sonra sonuç, *como* ve *porque* kelimelerinden sonra ise neden gelir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hace frío, por eso cierro la ventana.",
+       "Hava soğuk, bu yüzden pencereyi kapatıyorum."
+      ],
+      [
+       "Como hace frío, cierro la ventana.",
+       "Hava soğuk olduğu için pencereyi kapatıyorum."
+      ],
+      [
+       "Cierro la ventana porque hace frío.",
+       "Pencereyi kapatıyorum, çünkü hava soğuk."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*como* “-diği için” anlamına geliyorsa neden önce söylenir. Neden cümlenin sonundaysa *porque* kullanılır."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Como no tengo coche, voy en bici.",
+       "Arabam olmadığı için bisikletle gidiyorum."
+      ],
+      [
+       "Ana quiere avanzar, por eso estudia mucho.",
+       "Ana ilerlemek istiyor, bu yüzden çok ders çalışıyor."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vurgu işareti olmadan *como* karşılaştırmada “gibi, kadar” anlamına da gelir: *tan alto como yo* — benim kadar uzun boylu. Soruda vurgu işareti yazılır: *¿Cómo estás?* — Nasılsın?"
+    }
+   ]
+  },
+  {
+   "title": "Karşıtlık: *aunque* ve *en cambio*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*aunque* (-diği hâlde) kelimesinden sonra burada normal şimdiki zaman kullanılır, çünkü gerçekten var olan bir durumdan söz edilir. *aunque* ile başlayan bölüm cümlenin başında ya da sonunda olabilir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque la casa es pequeña, nos gusta mucho.",
+       "Ev küçük olduğu hâlde çok hoşumuza gidiyor."
+      ],
+      [
+       "Luis juega en el patio aunque hace frío.",
+       "Hava soğuk olduğu hâlde Luis avluda oynuyor."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*aunque* “-se bile” anlamına da gelebilir; o zaman fiil çoğu zaman başka bir biçimdedir. Bunun için “Şüphe, dilek, duygular” sayfasına bak."
+    },
+    {
+     "t": "text",
+     "s": "*en cambio* iki kişi ya da iki şey arasındaki karşıtlığı gösterir. Virgüllerle ayrılır ve çoğu zaman karşılaştırılan kelimeden sonra gelir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano es alto; yo, en cambio, soy bajo.",
+       "Erkek kardeşim uzun boylu, ben ise kısa boyluyum."
+      ],
+      [
+       "El coche es caro; la bici, en cambio, es barata.",
+       "Araba pahalı, bisiklet ise ucuz."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*ni… ni* — ne … ne",
+   "b": [
+    {
+     "t": "text",
+     "s": "Türkçede “ne … ne” ile fiil genellikle olumludur: “ne vaktim ne param var”. İspanyolcada *ni… ni* fiilden sonra geliyorsa fiilden önce *no* gerekir. Cümle *ni* ile başlıyorsa *no* kullanılmaz."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo ni tiempo ni dinero.",
+       "Ne vaktim ne param var."
+      ],
+      [
+       "Hoy no quiero ni leer ni escribir.",
+       "Bugün ne okumak ne yazmak istiyorum."
+      ],
+      [
+       "Ni Ana ni Pablo tienen coche.",
+       "Ne Ana’nın ne Pablo’nun arabası var."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*sino* mu, *pero* mu?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Türkçede “kırmızı değil, mavi” deriz ve araya bağlaç koymayız; İspanyolcada burada *sino* gerekir. *sino* olumsuzluktan sonra, ikinci bölüm birinciyi düzeltiyorsa kullanılır: o değil, başkası. *pero* (ama) hiçbir şeyi düzeltmez, yalnızca bir şey ekler."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lápiz no es rojo, sino azul.",
+       "Kurşun kalem kırmızı değil, mavi."
+      ],
+      [
+       "No es mi hermana, sino mi prima.",
+       "O benim kız kardeşim değil, kız kuzenim."
+      ],
+      [
+       "El lápiz no es nuevo, pero escribe bien.",
+       "Kurşun kalem yeni değil, ama iyi yazıyor."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Düzeltmede çekimli bir fiil daha varsa *sino que* denir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo no lee, sino que dibuja.",
+       "Pablo okumuyor, resim çiziyor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*y* → *e*, *o* → *u*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Yan yana iki aynı sesi söylemek zordur. Bu yüzden sonraki kelime i sesiyle (*i-* ya da *hi-*) başlıyorsa *y* yerine *e*, o sesiyle (*o-* ya da *ho-*) başlıyorsa *o* yerine *u* denir."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "padre *e* hijo",
+       "baba ve oğul"
+      ],
+      [
+       "Ana *e* Inés",
+       "Ana ve Inés"
+      ],
+      [
+       "siete *u* ocho",
+       "yedi ya da sekiz"
+      ],
+      [
+       "mujer *u* hombre",
+       "kadın ya da erkek"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo e Inés cantan juntos.",
+       "Pablo ve Inés birlikte şarkı söylüyor."
+      ],
+      [
+       "El niño tiene siete u ocho años.",
+       "Çocuk yedi ya da sekiz yaşında."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*hie-* önünde *y* kalır, çünkü bu kelime y sesiyle başlar: *agua y hielo* — su ve buz."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vaktim yok, bu yüzden oynamıyorum.",
+       "No tengo tiempo, por eso no juego."
+      ],
+      [
+       "Yorgun olduğum için evde kalıyorum.",
+       "Como estoy cansado, me quedo en casa."
+      ],
+      [
+       "Çorba lezzetli olduğu hâlde çocuk onu içmiyor.",
+       "Aunque la sopa está buena, el niño no la come."
+      ],
+      [
+       "Ne çay ne kahve içiyorum.",
+       "No bebo ni té ni café."
+      ],
+      [
+       "Bu bir köpek değil, bir kurt.",
+       "No es un perro, sino un lobo."
+      ],
+      [
+       "Ana çok ders çalışıyor, Luis ise tembel.",
+       "Ana estudia mucho; Luis, en cambio, es perezoso."
+      ],
+      [
+       "María ve Isabel bahçede çalışıyor.",
+       "María e Isabel trabajan en el jardín."
+      ],
+      [
+       "Ev büyük değil, ama aydınlık.",
+       "La casa no es grande, pero es luminosa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "21. dersten sonra önerilir"
+}

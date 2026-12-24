@@ -1,0 +1,348 @@
+{
+ "id": "pageNegation",
+ "title": "Hiç kimse, hiçbir şey, asla, … da değil",
+ "subtitle": "nadie, nada, nunca, tampoco",
+ "intro": "Türkçede olduğu gibi İspanyolcada da “hiç kimse” ve olumsuz fiil aynı cümlede bulunabilir. Ama *no* her zaman gerekmez: önemli olan ne zaman gerektiğidir.",
+ "sections": [
+  {
+   "title": "Temel kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nadie*",
+       "hiç kimse",
+       "insanlar için"
+      ],
+      [
+       "*nada*",
+       "hiçbir şey",
+       "şeyler için"
+      ],
+      [
+       "*nunca*",
+       "hiçbir zaman, asla"
+      ],
+      [
+       "*ninguno, ninguna*",
+       "hiçbiri",
+       "belirli bir gruptan"
+      ],
+      [
+       "*tampoco*",
+       "… da değil (olumsuz “de/da”)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No hay nadie en casa.",
+       "Evde hiç kimse yok."
+      ],
+      [
+       "No quiero nada.",
+       "Hiçbir şey istemiyorum."
+      ],
+      [
+       "Luis no canta nunca.",
+       "Luis hiçbir zaman şarkı söylemez."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguien",
+       "biri, birisi"
+      ],
+      [
+       "algo",
+       "bir şey"
+      ],
+      [
+       "también",
+       "de/da (ayrıca)"
+      ],
+      [
+       "todavía",
+       "hâlâ, daha"
+      ],
+      [
+       "ya no",
+       "artık … değil"
+      ],
+      [
+       "todavía no",
+       "henüz … değil"
+      ],
+      [
+       "la carne",
+       "et"
+      ],
+      [
+       "el tiempo",
+       "zaman, vakit"
+      ],
+      [
+       "la verdad",
+       "gerçek"
+      ],
+      [
+       "saber (yo sé)",
+       "bilmek (biliyorum)"
+      ],
+      [
+       "conocer (yo conozco)",
+       "tanımak (tanıyorum)"
+      ],
+      [
+       "mis",
+       "benim (birden fazla şey için)"
+      ],
+      [
+       "fumar",
+       "sigara içmek"
+      ],
+      [
+       "dormir",
+       "uyumak"
+      ],
+      [
+       "el bebé",
+       "bebek"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*no* ne zaman gerekir?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*nadie, nada, nunca, ninguno* veya *tampoco* fiilden sonra geliyorsa fiilden önce *no* gerekir. Fiilden önce geliyorsa *no* konmaz."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*No viene nadie.*",
+       "Hiç kimse gelmiyor.",
+       "*no* + fiil + *nadie*"
+      ],
+      [
+       "*Nadie viene.*",
+       "Hiç kimse gelmiyor.",
+       "*nadie* + fiil, *no* olmadan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Nunca como carne.",
+       "Asla et yemem."
+      ],
+      [
+       "No como carne nunca.",
+       "Asla et yemem."
+      ],
+      [
+       "Nadie sabe la verdad.",
+       "Gerçeği hiç kimse bilmiyor."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* nesne olduğunda (“hiçbir şey”) genellikle fiilden sonra gelir: *No veo nada.* — Hiçbir şey görmüyorum."
+    },
+    {
+     "t": "text",
+     "s": "Bir cümlede bu kelimelerden birkaçı da bulunabilir: *Nunca dice nada.* — O hiçbir zaman hiçbir şey söylemez."
+    }
+   ]
+  },
+  {
+   "title": "*nadie, nada, ninguno*",
+   "b": [
+    {
+     "t": "text",
+     "s": "“Hiç kimseyi” ya da “hiç kimseye” derken, diğer kişilerde olduğu gibi *nadie* kelimesinden önce de *a* konur."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No conozco a nadie aquí.",
+       "Burada hiç kimseyi tanımıyorum."
+      ],
+      [
+       "No le digo nada a nadie.",
+       "Hiç kimseye hiçbir şey söylemiyorum."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*ninguno, ninguna* belirli bir gruptan söz ederken kullanılır: onlardan hiçbiri. Eril isimden önce *ningún* gelir (11. ders)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ninguno de mis amigos fuma.",
+       "Arkadaşlarımdan hiçbiri sigara içmiyor."
+      ],
+      [
+       "No conozco a ninguna de estas mujeres.",
+       "Bu kadınlardan hiçbirini tanımıyorum."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* “hiç” anlamına da gelebilir: *No me gusta nada.* — Hiç hoşuma gitmiyor."
+    }
+   ]
+  },
+  {
+   "title": "*también* ve *tampoco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Türkçede her iki durumda da “de/da” deriz: “ben de geliyorum”, “ben de gelmiyorum”. İspanyolcada olumlu cümlede *también*, olumsuz cümlede *tampoco* kullanılır. Bu anlamda *también no* denmez."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo tiempo. — Yo tampoco.",
+       "Vaktim yok. — Benim de yok."
+      ],
+      [
+       "Pablo no viene y Ana tampoco.",
+       "Pablo gelmiyor, Ana da gelmiyor."
+      ],
+      [
+       "Yo tampoco lo sé.",
+       "Bunu ben de bilmiyorum."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*me gusta* ile kurulan cümleye *yo* ile değil, *a mí también* ya da *a mí tampoco* ile cevap verilir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me gusta esta sopa. — A mí tampoco.",
+       "Bu çorba hoşuma gitmiyor. — Benim de hoşuma gitmiyor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*todavía no* ve *ya no*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*todavía no*",
+       "henüz … değil",
+       "henüz başlamadı ya da olmadı"
+      ],
+      [
+       "*ya no*",
+       "artık … değil",
+       "eskiden vardı, şimdi yok"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé todavía no habla.",
+       "Bebek henüz konuşmuyor."
+      ],
+      [
+       "El abuelo ya no trabaja.",
+       "Dede artık çalışmıyor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Türkçede “hiç kimse gelmiyor” derken fiil her zaman olumsuzdur, ama İspanyolcada bu anlamda *Nadie no viene* yanlıştır. Doğrusu: *Nadie viene* ya da *No viene nadie*."
+    },
+    {
+     "t": "text",
+     "s": "Olumsuz cümlede “biri” ve “bir şey” değişir: *alguien* → *nadie*, *algo* → *nada*. *¿Ves algo? — No, no veo nada.* — Bir şey görüyor musun? — Hayır, hiçbir şey görmüyorum."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Avluda hiç kimse yok.",
+       "No hay nadie en el patio."
+      ],
+      [
+       "O asla sigara içmez. (*nunca* ile başla)",
+       "Nunca fuma."
+      ],
+      [
+       "Bugün hiçbir şey yapmıyorum.",
+       "Hoy no hago nada."
+      ],
+      [
+       "Hiç kimse çalışmıyor. (*nadie* ile başla)",
+       "Nadie trabaja."
+      ],
+      [
+       "Hiç kimseye yardım etmiyorum.",
+       "No ayudo a nadie."
+      ],
+      [
+       "María şarkı söylemek istemiyor. Ben de istemiyorum.",
+       "María no quiere cantar. Yo tampoco."
+      ],
+      [
+       "Çocuklar henüz uyumuyor.",
+       "Los niños todavía no duermen."
+      ],
+      [
+       "Artık burada yaşamıyoruz.",
+       "Ya no vivimos aquí."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "20. dersten sonra önerilir"
+}

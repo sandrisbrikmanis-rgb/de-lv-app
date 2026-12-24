@@ -1,0 +1,363 @@
+{
+ "id": "pagePossessives",
+ "title": "Benim, senin, onun",
+ "subtitle": "mi, tu, su, mío",
+ "intro": "İyelik kelimeleri bir şeyin kime ait olduğunu gösterir. İspanyolcada ismin önüne gelen kısa bir biçim ve tek başına kullanılabilen uzun bir biçim vardır.",
+ "sections": [
+  {
+   "title": "Kısa ve uzun biçim",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mi libro*",
+       "kitabım",
+       "kısa biçim: isimden önce"
+      ],
+      [
+       "*El libro es mío.*",
+       "Kitap benim.",
+       "uzun biçim: ondan sonra isim gelmez"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano vive en Riga.",
+       "Erkek kardeşim Riga’da yaşıyor."
+      ],
+      [
+       "¿Dónde está tu mochila?",
+       "Çantan nerede?"
+      ],
+      [
+       "Este bolígrafo es mío.",
+       "Bu tükenmez kalem benim."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "los padres",
+       "anne baba"
+      ],
+      [
+       "el abrigo",
+       "palto"
+      ],
+      [
+       "el paraguas",
+       "şemsiye"
+      ],
+      [
+       "las gafas",
+       "gözlük"
+      ],
+      [
+       "la maleta",
+       "bavul"
+      ],
+      [
+       "el vecino, la vecina",
+       "komşu, kadın komşu"
+      ],
+      [
+       "el nombre",
+       "ad, isim (kişinin)"
+      ],
+      [
+       "nuevo, nueva",
+       "yeni (eşya için)"
+      ],
+      [
+       "simpático, simpática",
+       "sevimli, cana yakın"
+      ],
+      [
+       "¿de quién?",
+       "kimin?"
+      ],
+      [
+       "¿cuál?",
+       "hangisi?"
+      ],
+      [
+       "los hijos",
+       "çocuklar (oğullar ve kızlar); oğullar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mi, tu, su* — isimden önce",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "tek şey",
+      "birden fazla şey"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mi",
+       "mis"
+      ],
+      [
+       "tú",
+       "tu",
+       "tus"
+      ],
+      [
+       "él / ella",
+       "su",
+       "sus"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "su",
+       "sus"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*-s* eki sahiplerin değil, eşyaların birden fazla olduğunu gösterir: *su libro* — onun ya da onların kitabı, *sus libros* — onun ya da onların kitapları."
+    },
+    {
+     "t": "text",
+     "s": "Cinsiyete göre yalnızca *nuestro* ve *vuestro* değişir; bunlar sahip olunan şeye uyar: *nuestro coche*, *nuestra casa*. Önlerine artikel konmaz: *mi casa*, *la mi casa* değil."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mis padres trabajan mucho.",
+       "Annemle babam çok çalışıyor."
+      ],
+      [
+       "Tus amigos son muy simpáticos.",
+       "Arkadaşların çok sevimli."
+      ],
+      [
+       "Nuestra casa es pequeña.",
+       "Evimiz küçük."
+      ],
+      [
+       "¿Vuestros hijos van a la escuela?",
+       "Çocuklarınız okula gidiyor mu?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Meksika’da *vosotros* kullanılmaz, bu yüzden orada *vuestro* yerine *su* denir."
+    }
+   ]
+  },
+  {
+   "title": "*su* — onun, onların veya Sizin",
+   "b": [
+    {
+     "t": "text",
+     "s": "*su* pek çok anlama gelebilir. Anlamı genellikle konuşmadan anlaşılır. Daha açık söylemek gerekirse *de él, de ella, de ellos, de usted* denir ya da kişinin adı söylenir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Señora García, ¿es este su abrigo?",
+       "Bayan García, bu Sizin paltonuz mu?"
+      ],
+      [
+       "Luis y Ana viven aquí. La casa es de ella.",
+       "Luis ve Ana burada yaşıyor. Ev onun. (kadının)"
+      ],
+      [
+       "El coche de Pablo es nuevo.",
+       "Pablo’nun arabası yeni."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mío, tuyo, suyo* — arkasından isim gelmeden",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "tek şey",
+      "birden fazla şey"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mío, mía",
+       "míos, mías"
+      ],
+      [
+       "tú",
+       "tuyo, tuya",
+       "tuyos, tuyas"
+      ],
+      [
+       "él / ella",
+       "suyo, suya",
+       "suyos, suyas"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "suyo, suya",
+       "suyos, suyas"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bu biçimler cinsiyet ve sayı bakımından sahip olunan şeye uyar: *el abrigo es mío*, *la maleta es mía*, *las gafas son mías*. *ser* fiilinden sonra genellikle artikel konmaz."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Es tuyo este paraguas?",
+       "Bu şemsiye senin mi?"
+      ],
+      [
+       "Estas llaves no son mías.",
+       "Bu anahtarlar benim değil."
+      ],
+      [
+       "Mi coche es rojo y el tuyo es azul.",
+       "Benim arabam kırmızı, seninki ise mavi."
+      ],
+      [
+       "Elena es amiga mía.",
+       "Elena benim bir arkadaşım. (arkadaşlarımdan biri)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Artikelle birlikte “benimki, seninki” anlamına gelir: *el mío, la mía, los tuyos*. Uzun biçim isimden sonra da gelebilir: *un amigo mío* — bir arkadaşım."
+    }
+   ]
+  },
+  {
+   "title": "Bu kimin?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Tek bir şey için *¿De quién es …?*, birden fazla şey için *¿De quién son …?* diye sorulur. Cevapta *Es de* + kişi ya da *Es mío* denir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿De quién es este abrigo? — Es de mi hermana.",
+       "Bu palto kimin? — Kız kardeşimin."
+      ],
+      [
+       "¿De quién son estas gafas? — Son mías.",
+       "Bu gözlük kimin? — Benim."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Türkçedeki “kendi” için İspanyolcada genellikle ayrı bir kelime söylenmez. İşi kim yapıyorsa ona göre *mi, tu, su* denir: *Busco mi libro.* — (Kendi) kitabımı arıyorum. *Pablo busca su libro.* — Pablo kitabını arıyor (kendisinin ya da başkasının; bu, konuşmadan anlaşılır)."
+    },
+    {
+     "t": "text",
+     "s": "Vücudun bölümleri ve üzerimizdeki giysiler için çoğu zaman *mi* değil, artikel kullanılır: *Levanto la mano.* — Elimi kaldırıyorum."
+    },
+    {
+     "t": "text",
+     "s": "Vurgu işareti anlamı değiştirir: *tu* — senin, *tú* — sen; *mi* — benim, *mí* — ben, bana, beni (edattan sonra: *para mí*)."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Kız kardeşim bir okulda çalışıyor.",
+       "Mi hermana trabaja en una escuela."
+      ],
+      [
+       "Anahtarların nerede?",
+       "¿Dónde están tus llaves?"
+      ],
+      [
+       "Komşularımız sevimli.",
+       "Nuestros vecinos son simpáticos."
+      ],
+      [
+       "Senin adın ne? (“hangisi senin adın?” diye sor)",
+       "¿Cuál es tu nombre?"
+      ],
+      [
+       "Bu bavul benim değil.",
+       "Esta maleta no es mía."
+      ],
+      [
+       "Bu çanta kimin?",
+       "¿De quién es esta mochila?"
+      ],
+      [
+       "Bu, Pablo’nun çantası.",
+       "Es la mochila de Pablo."
+      ],
+      [
+       "María annesine mektup yazıyor.",
+       "María le escribe a su madre."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "20. dersten sonra önerilir"
+}

@@ -1,0 +1,372 @@
+{
+ "id": "pageDont",
+ "title": "Yapma!",
+ "subtitle": "no comas, no te sientes, no lo hagas",
+ "intro": "Birine bir şeyi yasaklarken yalnızca *no* yetmez: İspanyolcada fiil de değişir.",
+ "sections": [
+  {
+   "title": "“Yap!” emrinden farklı bir biçim",
+   "b": [
+    {
+     "t": "text",
+     "s": "*come* (ye!) emrini zaten biliyorsun. Ama “yeme!” *no come* değil, *no comas* demektir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Come la sopa!",
+       "Çorbayı iç!"
+      ],
+      [
+       "¡No comas las bayas!",
+       "Yemişleri yeme!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Biçimler, “Yapmanı istiyorum” sayfasında öğretilenlerle aynıdır. Şöyle de hatırlanabilir: kibar emri al (7. ders) ve *-s* ekle. *cante* → *no cantes*, *abra* → *no abras*."
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "gritar",
+       "bağırmak"
+      ],
+      [
+       "tocar",
+       "dokunmak, ellemek"
+      ],
+      [
+       "esperar",
+       "beklemek"
+      ],
+      [
+       "olvidar",
+       "unutmak"
+      ],
+      [
+       "preocuparse",
+       "endişelenmek, merak etmek"
+      ],
+      [
+       "fumar",
+       "sigara içmek"
+      ],
+      [
+       "nada",
+       "hiçbir şey"
+      ],
+      [
+       "sin",
+       "-siz, -meden"
+      ],
+      [
+       "todavía",
+       "hâlâ, daha"
+      ],
+      [
+       "por favor",
+       "lütfen"
+      ],
+      [
+       "triste",
+       "üzgün"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nasıl yapılır",
+   "b": [
+    {
+     "t": "text",
+     "s": "*-ar* fiillerinin ekinde *e*, *-er* ve *-ir* fiillerinin ekinde ise *a* vardır."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*canta* → *no cantes*",
+       "şarkı söyle! → şarkı söyleme!"
+      ],
+      [
+       "*come* → *no comas*",
+       "ye! → yeme!"
+      ],
+      [
+       "*abre* → *no abras*",
+       "aç! → açma!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ek, kime hitap edildiğini gösterir:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*no cantes*, *no comas*, *no abras*",
+       "şarkı söyleme, yeme, açma",
+       "tú — bir arkadaşa"
+      ],
+      [
+       "*no cantéis*, *no comáis*, *no abráis*",
+       "şarkı söylemeyin, yemeyin, açmayın",
+       "vosotros — birkaç arkadaşa"
+      ],
+      [
+       "*no cante*, *no coma*, *no abra*",
+       "şarkı söylemeyin, yemeyin, açmayın",
+       "usted — tek kişiye, kibarca"
+      ],
+      [
+       "*no canten*, *no coman*, *no abran*",
+       "şarkı söylemeyin, yemeyin, açmayın",
+       "ustedes — birden fazla kişiye, kibarca"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No cantes ahora.",
+       "Şimdi şarkı söyleme!"
+      ],
+      [
+       "No abráis la ventana.",
+       "Pencereyi açmayın! (arkadaşlara)"
+      ],
+      [
+       "Señora García, no abra la puerta.",
+       "Bayan García, kapıyı açmayın!"
+      ],
+      [
+       "No griten, por favor.",
+       "Lütfen bağırmayın! (kibarca, birden fazla kişiye)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*usted* ve *ustedes* ile biçim, normal emirdekiyle aynıdır: *abra* — *no abra*. Meksika’da *vosotros* denmez: arkadaşlara da *no canten* denir."
+    }
+   ]
+  },
+  {
+   "title": "Sık kullanılan düzensiz fiiller",
+   "b": [
+    {
+     "t": "text",
+     "s": "Birçok fiilde *yo* biçimi yardımcı olur: *hago* → *no hagas*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "hacer (*hago*) → *no hagas*",
+       "yapma"
+      ],
+      [
+       "decir (*digo*) → *no digas*",
+       "söyleme"
+      ],
+      [
+       "salir (*salgo*) → *no salgas*",
+       "dışarı çıkma"
+      ],
+      [
+       "venir (*vengo*) → *no vengas*",
+       "gelme"
+      ],
+      [
+       "poner (*pongo*) → *no pongas*",
+       "koyma"
+      ],
+      [
+       "cerrar (*cierro*) → *no cierres*",
+       "kapatma"
+      ],
+      [
+       "ir → *no vayas*",
+       "gitme"
+      ],
+      [
+       "ser → *no seas*",
+       "olma",
+       "nasıl biri olduğun: *no seas perezoso*"
+      ],
+      [
+       "estar → *no estés*",
+       "olma",
+       "kendini nasıl hissettiğin: *no estés triste*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bazen ses aynı kalsın diye harf değişir: *tocar* → *no toques*, *jugar* → *no juegues*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No salgas sin el gorro.",
+       "Şapkasız dışarı çıkma!"
+      ],
+      [
+       "No digas nada.",
+       "Hiçbir şey söyleme!"
+      ],
+      [
+       "No vayas al bosque de noche.",
+       "Gece ormana gitme!"
+      ],
+      [
+       "No seas perezoso.",
+       "Tembel olma!"
+      ],
+      [
+       "No toques el cuchillo.",
+       "Bıçağa dokunma!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*me, te, lo* nereye konur",
+   "b": [
+    {
+     "t": "text",
+     "s": "Normal emirde bu küçük kelimeler fiilin sonuna bitişik yazılır. Olumsuz emirde ise *no* ile fiilin arasında ayrı durur."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siéntate* → *no te sientes*",
+       "otur! → oturma!"
+      ],
+      [
+       "*sentaos* → *no os sentéis*",
+       "oturun! → oturmayın! (arkadaşlara)"
+      ],
+      [
+       "*siéntese* → *no se siente*",
+       "oturun! → oturmayın! (kibarca, tek kişiye)"
+      ],
+      [
+       "*ayúdame* → *no me ayudes*",
+       "bana yardım et! → bana yardım etme!"
+      ],
+      [
+       "*hazlo* → *no lo hagas*",
+       "bunu yap! → bunu yapma!"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No te levantes.",
+       "Kalkma!"
+      ],
+      [
+       "No me esperes.",
+       "Beni bekleme!"
+      ],
+      [
+       "No os sentéis en el suelo.",
+       "Yere oturmayın! (arkadaşlara)"
+      ],
+      [
+       "No lo abras todavía.",
+       "Onu henüz açma!"
+      ],
+      [
+       "No te preocupes.",
+       "Endişelenme!"
+      ],
+      [
+       "Señora García, no se preocupe.",
+       "Bayan García, endişelenmeyin!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "İki küçük kelime varsa önce kime, sonra neyi söylenir: *No me lo digas.* — Bunu bana söyleme!"
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "*No canta.* emir değildir. “O şarkı söylemiyor” demektir. “Şarkı söyleme!” ise *No cantes.* olur."
+    },
+    {
+     "t": "text",
+     "s": "Herkese yönelik tabelalarda çoğu zaman mastar kullanılır: *No tocar.* — Dokunmayınız! *No fumar.* — Sigara içilmez!"
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Şimdi yeme!",
+       "No comas ahora."
+      ],
+      [
+       "Pencereyi açma!",
+       "No abras la ventana."
+      ],
+      [
+       "Konuşmayın! (arkadaşlara)",
+       "No habléis."
+      ],
+      [
+       "Masanın üstüne oturma!",
+       "No te sientes en la mesa."
+      ],
+      [
+       "Bağırma!",
+       "No grites."
+      ],
+      [
+       "Bunu yapma!",
+       "No lo hagas."
+      ],
+      [
+       "Bayan García, bugün gelmeyin!",
+       "Señora García, no venga hoy."
+      ],
+      [
+       "Anahtarları unutma!",
+       "No olvides las llaves."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "“Yapmanı istiyorum” sayfasından sonra önerilir"
+}

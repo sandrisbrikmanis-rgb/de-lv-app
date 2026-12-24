@@ -1,0 +1,471 @@
+{
+ "id": "pageWish",
+ "title": "Yapmanı istiyorum",
+ "subtitle": "quiero que vengas",
+ "intro": "Bir işi başka birinin yapmasını istiyorsam İspanyolcada ikinci fiil biçim değiştirir. Bu biçimin adı *subjuntivo*; biz ona dilek kipi diyoruz.",
+ "sections": [
+  {
+   "title": "Kısa özet",
+   "b": [
+    {
+     "t": "text",
+     "s": "Kendim yapmak istiyorum — mastar. Başkasının yapmasını istiyorum — *que* + dilek kipi."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero cantar.",
+       "Şarkı söylemek istiyorum."
+      ],
+      [
+       "Quiero que cantes.",
+       "Şarkı söylemeni istiyorum."
+      ],
+      [
+       "Espero que estés bien.",
+       "Umarım iyisindir."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bu biçimlerin bir kısmını 7. dersteki kibar emirden zaten biliyorsun: *¡cante!*, *¡abra!*, *¡venga!*. *¡Que estés sano!* ve *¡No hables en voz baja!* cümlelerinde de bu biçim vardır."
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "esperar",
+       "ummak (ayrıca: beklemek)"
+      ],
+      [
+       "necesitar",
+       "ihtiyacı olmak"
+      ],
+      [
+       "aconsejar",
+       "tavsiye etmek"
+      ],
+      [
+       "pedir",
+       "rica etmek, istemek"
+      ],
+      [
+       "pido, pide",
+       "rica ediyorum, rica ediyor"
+      ],
+      [
+       "importante",
+       "önemli"
+      ],
+      [
+       "es importante que",
+       "-mesi önemli"
+      ],
+      [
+       "mejor",
+       "daha iyi"
+      ],
+      [
+       "es mejor que",
+       "-mesi daha iyi"
+      ],
+      [
+       "la verdad",
+       "gerçek"
+      ],
+      [
+       "el tiempo",
+       "zaman, vakit"
+      ],
+      [
+       "mañana",
+       "yarın"
+      ],
+      [
+       "temprano",
+       "erken"
+      ],
+      [
+       "ir al médico",
+       "doktora gitmek"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Düzenli biçimler",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ekler sanki yer değiştirir: *-ar* fiillerinde *e*, *-er* ve *-ir* fiillerinde *a* olur. *yo* ve *él / ella* biçimleri aynıdır."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "tú",
+       "cantes",
+       "comas",
+       "vivas"
+      ],
+      [
+       "él / ella",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "nosotros",
+       "cantemos",
+       "comamos",
+       "vivamos"
+      ],
+      [
+       "vosotros",
+       "cantéis",
+       "comáis",
+       "viváis"
+      ],
+      [
+       "ellos / ellas",
+       "canten",
+       "coman",
+       "vivan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quiere que los niños coman la sopa.",
+       "Anne, çocukların çorbayı içmesini istiyor."
+      ],
+      [
+       "El profesor quiere que hablemos en voz alta.",
+       "Öğretmen yüksek sesle konuşmamızı istiyor."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bazen ses aynı kalsın diye harf değişir: *llegar* → *llegue*, *buscar* → *busque*, *coger* → *coja*."
+    }
+   ]
+  },
+  {
+   "title": "Düzensiz biçimler",
+   "b": [
+    {
+     "t": "text",
+     "s": "Çoğu zaman şimdiki zamanın *yo* biçimi yardımcı olur. *-o* ekini at ve *-a, -as, -a* … ekle: *tengo* → *tenga*, *hago* → *haga*, *vengo* → *venga*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*tener*",
+      "*hacer*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "tú",
+       "tengas",
+       "hagas",
+       "vengas"
+      ],
+      [
+       "él / ella",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "tengamos",
+       "hagamos",
+       "vengamos"
+      ],
+      [
+       "vosotros",
+       "tengáis",
+       "hagáis",
+       "vengáis"
+      ],
+      [
+       "ellos / ellas",
+       "tengan",
+       "hagan",
+       "vengan"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decir → *diga*",
+       "söylemek"
+      ],
+      [
+       "salir → *salga*",
+       "dışarı çıkmak"
+      ],
+      [
+       "poner → *ponga*",
+       "koymak"
+      ],
+      [
+       "ver → *vea*",
+       "görmek"
+      ],
+      [
+       "saber → *sepa*",
+       "bilmek",
+       "ezberlenmeli, bu kurala uymaz"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*ser* ve *ir* biçimleri ezberlenmelidir. *estar* biçimlerinde vurgu işaretine dikkat et: *esté*, ama *estemos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*estar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "tú",
+       "seas",
+       "vayas",
+       "estés"
+      ],
+      [
+       "él / ella",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "nosotros",
+       "seamos",
+       "vayamos",
+       "estemos"
+      ],
+      [
+       "vosotros",
+       "seáis",
+       "vayáis",
+       "estéis"
+      ],
+      [
+       "ellos / ellas",
+       "sean",
+       "vayan",
+       "estén"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*ie* ve *ue* olan *-ar* ve *-er* fiillerinde değişim şimdiki zamandaki gibidir: *cerrar* → *cierre*, ama *cerremos*; *poder* → *pueda*, ama *podamos*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito que vengas mañana.",
+       "Yarın gelmene ihtiyacım var."
+      ],
+      [
+       "Quiero que seas feliz.",
+       "Mutlu olmanı istiyorum."
+      ],
+      [
+       "La abuela quiere que Pablo vaya a la escuela.",
+       "Büyükanne, Pablo’nun okula gitmesini istiyor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hangi kelimelerden sonra kullanılır?",
+   "b": [
+    {
+     "t": "text",
+     "s": "İkinci işi başka biri yapıyorsa istemek, rica etmek, tavsiye etmek ya da ummak anlamındaki kelimelerden sonra kullanılır."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*querer que*",
+       "-mesini istemek"
+      ],
+      [
+       "*necesitar que*",
+       "-mesine ihtiyacı olmak"
+      ],
+      [
+       "*pedir que*",
+       "-mesini rica etmek"
+      ],
+      [
+       "*aconsejar que*",
+       "-mesini tavsiye etmek"
+      ],
+      [
+       "*esperar que*",
+       "-mesini ummak"
+      ],
+      [
+       "*es importante que*",
+       "-mesi önemli"
+      ],
+      [
+       "*es mejor que*",
+       "-mesi daha iyi"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te pido que me ayudes.",
+       "Bana yardım etmeni rica ediyorum."
+      ],
+      [
+       "Te aconsejo que hables con el profesor.",
+       "Sana öğretmenle konuşmanı tavsiye ediyorum."
+      ],
+      [
+       "Espero que Ana tenga tiempo.",
+       "Umarım Ana’nın vakti olur."
+      ],
+      [
+       "Es importante que estudies.",
+       "Ders çalışman önemli."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "İki işi de aynı kişi yapıyorsa *querer*, *necesitar* ve *esperar* fiillerinden sonra genellikle mastar kullanılır: *Espero avanzar.* — İlerlemeyi umuyorum."
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "*quiero* fiilinden sonra *para que* denmez, yalnızca *que* denir. Doğrusu: *Quiero que vengas.* — Gelmeni istiyorum."
+    },
+    {
+     "t": "text",
+     "s": "*sé que* (biliyorum ki) ve *veo que* (görüyorum ki) ifadelerinden sonra normal şimdiki zaman kullanılır: *Sé que vienes.* — Geldiğini biliyorum."
+    },
+    {
+     "t": "text",
+     "s": "*decir* fiilinden sonra ikisi de mümkündür ve anlam değişir:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá dice que Luis viene.",
+       "Annem, Luis’in geldiğini söylüyor."
+      ],
+      [
+       "Mamá dice que Luis venga.",
+       "Annem, Luis’in gelmesini söylüyor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Bir mektup yazmanı istiyorum.",
+       "Quiero que escribas una carta."
+      ],
+      [
+       "Dışarı çıkmanı istemiyorum.",
+       "No quiero que salgas."
+      ],
+      [
+       "Umarım dede sağlıklıdır.",
+       "Espero que el abuelo esté sano."
+      ],
+      [
+       "Bunu bugün yapmana ihtiyacım var.",
+       "Necesito que lo hagas hoy."
+      ],
+      [
+       "Sana doktora gitmeni tavsiye ediyorum. (*que* ile)",
+       "Te aconsejo que vayas al médico."
+      ],
+      [
+       "Çocukların evde kalması daha iyi.",
+       "Es mejor que los niños se queden en casa."
+      ],
+      [
+       "María erken gelmemizi istiyor.",
+       "María quiere que vengamos temprano."
+      ],
+      [
+       "Gerçeği söylemek istiyorum.",
+       "Quiero decir la verdad."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "21. dersten sonra önerilir"
+}

@@ -1,0 +1,389 @@
+{
+ "id": "pageWeather",
+ "title": "Hava, açlık",
+ "subtitle": "hace frío, llueve, tengo hambre",
+ "intro": "Türkçede “hava soğuk” ve “açım” deriz. İspanyolcada bunlar “olmak” fiiliyle değil, *hace* (yapıyor) ve *tengo* (bende var) ile söylenir.",
+ "sections": [
+  {
+   "title": "Bunu söylemenin üç yolu",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "hava soğuk",
+       "*hace* + isim: hava nasıl"
+      ],
+      [
+       "*llueve*",
+       "yağmur yağıyor",
+       "tek kelime yeter"
+      ],
+      [
+       "*tengo hambre*",
+       "açım",
+       "*tener* + isim: insan kendini nasıl hissediyor"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy hace frío.",
+       "Bugün hava soğuk."
+      ],
+      [
+       "Llueve mucho.",
+       "Çok yağmur yağıyor."
+      ],
+      [
+       "Tengo hambre.",
+       "Karnım aç."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el frío",
+       "soğuk (isim)"
+      ],
+      [
+       "el calor",
+       "sıcak, sıcaklık (isim)"
+      ],
+      [
+       "el sol",
+       "güneş"
+      ],
+      [
+       "el viento",
+       "rüzgâr"
+      ],
+      [
+       "el tiempo",
+       "zaman, vakit"
+      ],
+      [
+       "la niebla",
+       "sis"
+      ],
+      [
+       "llover",
+       "yağmur yağmak",
+       "*llueve* — yağmur yağıyor"
+      ],
+      [
+       "nevar",
+       "kar yağmak",
+       "*nieva* — kar yağıyor"
+      ],
+      [
+       "el invierno",
+       "kış"
+      ],
+      [
+       "la nube",
+       "bulut"
+      ],
+      [
+       "el hambre",
+       "açlık (İspanyolcada dişil)"
+      ],
+      [
+       "la sed",
+       "susuzluk"
+      ],
+      [
+       "el sueño",
+       "uyku"
+      ],
+      [
+       "el miedo",
+       "korku"
+      ],
+      [
+       "la prisa",
+       "acele"
+      ],
+      [
+       "la razón",
+       "haklılık; neden, sebep"
+      ],
+      [
+       "frío, fría",
+       "soğuk (sıfat)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hace* — hava nasıl",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "hava soğuk"
+      ],
+      [
+       "*hace calor*",
+       "hava sıcak"
+      ],
+      [
+       "*hace sol*",
+       "hava güneşli"
+      ],
+      [
+       "*hace viento*",
+       "rüzgâr esiyor"
+      ],
+      [
+       "*hace buen tiempo*",
+       "hava güzel"
+      ],
+      [
+       "*hace mal tiempo*",
+       "hava kötü"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*hace* biçimi burada değişmez. *bueno* ve *malo*, *tiempo* kelimesinden önce sondaki -o harfini kaybeder: *buen tiempo*, *mal tiempo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué tiempo hace?",
+       "Hava nasıl?"
+      ],
+      [
+       "En verano hace mucho calor.",
+       "Yazın hava çok sıcak."
+      ],
+      [
+       "Hoy hace sol, pero también hace viento.",
+       "Bugün hava güneşli, ama rüzgâr da esiyor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*llueve*, *nieva*, *hay niebla*",
+   "b": [
+    {
+     "t": "text",
+     "s": "“Yağmur yağmak” *llover*, “kar yağmak” *nevar* demektir; yağmur ya da kar kelimesi ayrıca söylenmez. Hava için yalnızca tek bir biçim kullanılır: *llueve* (yağmur yağıyor), *nieva* (kar yağıyor). Sis ve bulutlar için *hay* denir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llueve y los niños están en casa.",
+       "Yağmur yağıyor ve çocuklar evde."
+      ],
+      [
+       "En enero nieva mucho.",
+       "Ocak ayında çok kar yağar."
+      ],
+      [
+       "Hay niebla en el bosque.",
+       "Ormanda sis var."
+      ],
+      [
+       "Hoy hay muchas nubes.",
+       "Bugün çok bulut var."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*tengo hambre* — açım",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*tener hambre*",
+       "aç olmak, karnı aç olmak"
+      ],
+      [
+       "*tener sed*",
+       "susamak, susamış olmak"
+      ],
+      [
+       "*tener sueño*",
+       "uykusu olmak"
+      ],
+      [
+       "*tener frío*",
+       "üşümek"
+      ],
+      [
+       "*tener calor*",
+       "sıcaktan bunalmak, sıcak basmak"
+      ],
+      [
+       "*tener miedo*",
+       "korkmak"
+      ],
+      [
+       "*tener prisa*",
+       "acelesi olmak"
+      ],
+      [
+       "*tener razón*",
+       "haklı olmak"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Yalnızca *tener* fiilini çek: *tengo, tienes, tiene* … Ondan sonraki kelime değişmez: erkek, kadın ve birden fazla kişi aynı şekilde söyler."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños tienen hambre.",
+       "Çocukların karnı aç."
+      ],
+      [
+       "¿Tienes sed?",
+       "Susadın mı?"
+      ],
+      [
+       "María tiene frío.",
+       "María üşüyor."
+      ],
+      [
+       "Tenemos prisa.",
+       "Acelemiz var."
+      ],
+      [
+       "Elena tiene razón.",
+       "Elena haklı."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "“Çok” burada *muy* değil, *mucho* ya da *mucha* olur, çünkü *frío*, *hambre*, *sed* isimdir."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mucho*",
+       "*frío, calor, sol, viento, sueño, miedo*"
+      ],
+      [
+       "*mucha*",
+       "*hambre, sed, prisa, razón*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo mucho sueño.",
+       "Çok uykum var."
+      ],
+      [
+       "Pablo tiene mucha sed.",
+       "Pablo çok susadı."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "“Soğuk” İspanyolcada üç şekilde söylenir. Kimin üşüdüğüne ya da neyin soğuk olduğuna bak:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En la montaña hace frío.",
+       "Dağda hava soğuk. (hava)"
+      ],
+      [
+       "Tengo frío.",
+       "Üşüyorum. (kişi soğuğu hissediyor)"
+      ],
+      [
+       "La sopa está fría.",
+       "Çorba soğuk. (nesne)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Soy frío* “üşüyorum” anlamına gelmez: başkalarına karşı soğuk davranan biri için söylenir."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Bugün hava sıcak.",
+       "Hoy hace calor."
+      ],
+      [
+       "Kışın hava çok soğuk.",
+       "En invierno hace mucho frío."
+      ],
+      [
+       "Yağmur yağıyor ve rüzgâr esiyor.",
+       "Llueve y hace viento."
+      ],
+      [
+       "Karnım çok aç.",
+       "Tengo mucha hambre."
+      ],
+      [
+       "Aceleniz var mı? (arkadaşlara)",
+       "¿Tenéis prisa?"
+      ],
+      [
+       "Dedenin uykusu var.",
+       "El abuelo tiene sueño."
+      ],
+      [
+       "Haklısın.",
+       "Tienes razón."
+      ],
+      [
+       "Su soğuk.",
+       "El agua está fría."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "20. dersten sonra önerilir"
+}

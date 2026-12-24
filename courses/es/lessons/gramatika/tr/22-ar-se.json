@@ -1,0 +1,381 @@
+{
+ "id": "pageReflexive",
+ "title": "se ile ve se olmadan fiiller",
+ "subtitle": "levantar — levantarse, ir — irse",
+ "intro": "Türkçede “yıkamak” ve “yıkanmak” deriz: fiile bir ek gelir. İspanyolcada küçük bir kelime eklenir ve bazen anlam da değişir.",
+ "sections": [
+  {
+   "title": "Başkasına mı, kendine mi?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*se* olmadan kişi işi başka birine ya da bir şeye yapar. *se* ile ise iş kişinin kendisiyle ilgilidir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Levanto la silla.",
+       "Sandalyeyi kaldırıyorum."
+      ],
+      [
+       "Me levanto.",
+       "Ayağa kalkıyorum."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bu küçük kelime kişiye göre değişir: *me, te, se, nos, os, se* (8. ders). Sözlükte *levantarse* yazar, ama cümlede *me levanto, te levantas* denir."
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "despertar → *despierto*",
+       "uyandırmak"
+      ],
+      [
+       "acostar → *acuesto*",
+       "yatırmak"
+      ],
+      [
+       "lavar",
+       "yıkamak"
+      ],
+      [
+       "vestir → *visto*",
+       "giydirmek"
+      ],
+      [
+       "dormir → *duermo*",
+       "uyumak"
+      ],
+      [
+       "parecer",
+       "görünmek, gibi gelmek"
+      ],
+      [
+       "el café",
+       "kafe (ayrıca: kahve)"
+      ],
+      [
+       "cansado, cansada",
+       "yorgun"
+      ],
+      [
+       "temprano",
+       "erken"
+      ],
+      [
+       "tarde",
+       "geç"
+      ],
+      [
+       "siempre",
+       "her zaman"
+      ],
+      [
+       "su",
+       "onun, onların; kendi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kaldırmak — kalkmak",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*levantar* — *levantarse*",
+       "kaldırmak — kalkmak"
+      ],
+      [
+       "*sentar* — *sentarse*",
+       "oturtmak — oturmak"
+      ],
+      [
+       "*despertar* — *despertarse*",
+       "uyandırmak — uyanmak"
+      ],
+      [
+       "*acostar* — *acostarse*",
+       "yatırmak — yatmak"
+      ],
+      [
+       "*lavar* — *lavarse*",
+       "yıkamak — yıkanmak"
+      ],
+      [
+       "*vestir* — *vestirse*",
+       "giydirmek — giyinmek"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre despierta a los niños.",
+       "Anne çocukları uyandırıyor."
+      ],
+      [
+       "Los niños se despiertan.",
+       "Çocuklar uyanıyor."
+      ],
+      [
+       "Acostamos a la niña.",
+       "Kızı yatırıyoruz."
+      ],
+      [
+       "Nos acostamos tarde.",
+       "Geç yatıyoruz."
+      ],
+      [
+       "Lavo el coche.",
+       "Arabayı yıkıyorum."
+      ],
+      [
+       "Me lavo las manos.",
+       "Ellerimi yıkıyorum."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*se* ile bir şeyin sanki kendiliğinden olduğu da söylenebilir:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana abre la puerta.",
+       "Ana kapıyı açıyor."
+      ],
+      [
+       "La puerta se abre.",
+       "Kapı açılıyor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Farklı anlam",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bu çiftleri tek tek öğrenmek daha iyidir: *se* ile anlam farklıdır."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*llamar* — *llamarse*",
+       "çağırmak, telefon etmek — adı … olmak"
+      ],
+      [
+       "*ir* — *irse*",
+       "(bir yere) gitmek — ayrılmak, çekip gitmek"
+      ],
+      [
+       "*dormir* — *dormirse*",
+       "uyumak — uykuya dalmak"
+      ],
+      [
+       "*poner* — *ponerse*",
+       "koymak — (üstüne) giymek, takmak"
+      ],
+      [
+       "*quedar con* — *quedarse*",
+       "(biriyle) buluşmak için sözleşmek — kalmak"
+      ],
+      [
+       "*parecer* — *parecerse a*",
+       "görünmek, gibi gelmek — (birine) benzemek"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*irse*",
+      "*dormirse*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "me voy",
+       "me duermo"
+      ],
+      [
+       "tú",
+       "te vas",
+       "te duermes"
+      ],
+      [
+       "él / ella",
+       "se va",
+       "se duerme"
+      ],
+      [
+       "nosotros",
+       "nos vamos",
+       "nos dormimos"
+      ],
+      [
+       "vosotros",
+       "os vais",
+       "os dormís"
+      ],
+      [
+       "ellos / ellas",
+       "se van",
+       "se duermen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llamo a mi hermana.",
+       "Kız kardeşime telefon ediyorum."
+      ],
+      [
+       "Mi hermana se llama Elena.",
+       "Kız kardeşimin adı Elena."
+      ],
+      [
+       "Voy a la escuela.",
+       "Okula gidiyorum."
+      ],
+      [
+       "Ya es tarde, me voy.",
+       "Artık geç oldu, ben gidiyorum."
+      ],
+      [
+       "El abuelo duerme.",
+       "Dede uyuyor."
+      ],
+      [
+       "El abuelo se duerme en el sofá.",
+       "Dede kanepede uykuya dalıyor."
+      ],
+      [
+       "Pongo el gorro en la mesa.",
+       "Şapkayı masanın üstüne koyuyorum."
+      ],
+      [
+       "Me pongo el gorro.",
+       "Şapkayı takıyorum."
+      ],
+      [
+       "Hoy quedo con Pablo en el café.",
+       "Bugün Pablo ile kafede buluşuyorum."
+      ],
+      [
+       "Hoy me quedo en casa.",
+       "Bugün evde kalıyorum."
+      ],
+      [
+       "Luis parece cansado.",
+       "Luis yorgun görünüyor."
+      ],
+      [
+       "Luis se parece a su padre.",
+       "Luis babasına benziyor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*comer* ve *comerse*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*comer* ve *beber* ile *se*, hepsinin yenip bitirildiğini ya da içilip bitirildiğini gösterir. Neyin ya da ne kadarının yendiği söylendiğinde kullanılır."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo come pan.",
+       "Pablo ekmek yiyor."
+      ],
+      [
+       "Pablo se come todo el pan.",
+       "Pablo ekmeğin hepsini yiyip bitiriyor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Fiilin *se* alıp almadığı Türkçe karşılığından anlaşılmaz. *jugar* (oynamak), *estudiar* (ders çalışmak) ve *volver* (dönmek) *se* olmadan kullanılır. *quedarse* (kalmak) ve *dormirse* (uykuya dalmak) ise *se* ile kullanılır, oysa Türkçede bunlarda dönüşlülük eki yoktur."
+    },
+    {
+     "t": "text",
+     "s": "Bu küçük kelime mastarda da kişiye göre değişir: *Quiero irme.* — Gitmek istiyorum. *Tienes que levantarte.* — Kalkman gerek."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Erken uyanıyorum.",
+       "Me despierto temprano."
+      ],
+      [
+       "Baba Elena’yı uyandırıyor.",
+       "El padre despierta a Elena."
+      ],
+      [
+       "Adın ne? (dönüşlü fiille)",
+       "¿Cómo te llamas?"
+      ],
+      [
+       "Biz gidiyoruz. (ayrılıyoruz)",
+       "Nos vamos."
+      ],
+      [
+       "Çocuk uykuya dalıyor.",
+       "El niño se duerme."
+      ],
+      [
+       "Bugün evde mi kalıyorsun?",
+       "¿Te quedas hoy en casa?"
+      ],
+      [
+       "Ana köpeği yıkıyor.",
+       "Ana lava al perro."
+      ],
+      [
+       "O her zaman pencerenin yanına oturuyor.",
+       "Siempre se sienta junto a la ventana."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "21. dersten sonra önerilir"
+}

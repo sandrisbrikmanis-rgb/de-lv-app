@@ -1,0 +1,263 @@
+{
+ "id": "pageIf",
+ "title": "Eğer, -se/-sa",
+ "subtitle": "si + tagadne",
+ "intro": "*si* ile koşul bildirilir: vaktin olursa, istersen, yağmur yağarsa. *si* kelimesinden sonra, gelecekten söz edilse bile normal şimdiki zaman kullanılır.",
+ "sections": [
+  {
+   "title": "Kısa özet",
+   "b": [
+    {
+     "t": "text",
+     "s": "*si* + şimdiki zaman, ikinci bölümde ise şimdiki zaman, gelecek zaman ya da emir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si quieres, te ayudo.",
+       "İstersen sana yardım ederim."
+      ],
+      [
+       "Si llueve, jugamos en casa.",
+       "Yağmur yağarsa evde oynarız."
+      ],
+      [
+       "Si tienes tiempo, ven.",
+       "Vaktin varsa gel."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el tiempo",
+       "zaman, vakit"
+      ],
+      [
+       "llueve",
+       "yağmur yağıyor"
+      ],
+      [
+       "hace frío",
+       "hava soğuk"
+      ],
+      [
+       "mañana",
+       "yarın"
+      ],
+      [
+       "el hambre",
+       "açlık"
+      ],
+      [
+       "tener hambre",
+       "aç olmak"
+      ],
+      [
+       "la sed",
+       "susuzluk"
+      ],
+      [
+       "tener sed",
+       "susamak, susamış olmak"
+      ],
+      [
+       "tarde",
+       "geç"
+      ],
+      [
+       "llegar tarde",
+       "geç kalmak, geç gelmek"
+      ],
+      [
+       "saber",
+       "bilmek"
+      ],
+      [
+       "no sé",
+       "bilmiyorum"
+      ],
+      [
+       "entender (entiendo)",
+       "anlamak (anlıyorum)"
+      ],
+      [
+       "quédate",
+       "kal"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*si* kelimesinden sonra — gelecek zaman değil, şimdiki zaman",
+   "b": [
+    {
+     "t": "text",
+     "s": "Türkçede “yağarsa”, “olursa” deriz. İspanyolcada bu cümlelerde *si* kelimesinden sonra fiil normal şimdiki zamandadır, gelecek zaman kullanılmaz."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "yağmur yağarsa",
+       "*si llueve*"
+      ],
+      [
+       "vaktin olursa",
+       "*si tienes tiempo*"
+      ],
+      [
+       "gelirlerse",
+       "*si vienen*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si mañana hace frío, no vamos al lago.",
+       "Yarın hava soğuk olursa göle gitmeyiz."
+      ],
+      [
+       "Si estás enfermo, quédate en casa.",
+       "Hastaysan evde kal."
+      ],
+      [
+       "Puedes coger una manzana si tienes hambre.",
+       "Karnın açsa bir elma alabilirsin."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Cümle *si* ile başlıyorsa bu bölümden sonra virgül konur. *si* ortadaysa genellikle virgül konmaz."
+    },
+    {
+     "t": "text",
+     "s": "Burada gerçekten olabilecek şeylerden söz ediliyor. “Arabam olsaydı” gibi bir cümle için başka biçimler gerekir; bunlar bu sayfada öğretilmiyor."
+    }
+   ]
+  },
+  {
+   "title": "*por si* ve *si no*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*por si* — olur da … diye, ne olur ne olmaz. *por si* ifadesinden sonra da normal şimdiki zaman kullanılabilir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo el gorro por si hace frío.",
+       "Olur da hava soğuk olur diye şapkayı alıyorum."
+      ],
+      [
+       "Lleva agua por si tienes sed.",
+       "Olur da susarsın diye yanına su al."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*si no* — -mezse, yoksa. İki kelime olarak yazılır. Tek kelime olan *sino* ise “… değil, …” cümlelerinde düzeltme için kullanılır (o değil, başkası)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si no quieres la sopa, come pan.",
+       "Çorbayı istemiyorsan ekmek ye."
+      ],
+      [
+       "Corre; si no, llegamos tarde.",
+       "Koş, yoksa geç kalırız."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*si* — ayrıca “-ip -mediği”",
+   "b": [
+    {
+     "t": "text",
+     "s": "“Bilmiyorum”, “sormak” ve benzeri kelimelerden sonra *si*, Türkçedeki “-ip -mediği” anlamına gelir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé si Ana está en casa.",
+       "Ana’nın evde olup olmadığını bilmiyorum."
+      ],
+      [
+       "¿Sabes si hay pan?",
+       "Ekmek olup olmadığını biliyor musun?"
+      ],
+      [
+       "El profesor pregunta si entendemos el libro.",
+       "Öğretmen kitabı anlayıp anlamadığımızı soruyor."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Türkçedeki “mi” sorusu İspanyolcada *si* ile sorulmaz, ayrı bir soru kelimesi gerekmez: *¿Vienes?* — Geliyor musun?"
+    },
+    {
+     "t": "text",
+     "s": "Vurgu işaretine dikkat et: *sí* — evet, *si* — eğer, -ip -mediği."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "İstersen benimle gelebilirsin.",
+       "Si quieres, puedes venir conmigo."
+      ],
+      [
+       "Yarın yağmur yağarsa evde kalırım.",
+       "Si mañana llueve, me quedo en casa."
+      ],
+      [
+       "Vaktim olursa sana bir mektup yazarım.",
+       "Si tengo tiempo, te escribo una carta."
+      ],
+      [
+       "Yapabilirsen pencereyi aç.",
+       "Abre la ventana si puedes."
+      ],
+      [
+       "Pablo’nun bugün gelip gelmediğini bilmiyorum.",
+       "No sé si Pablo viene hoy."
+      ],
+      [
+       "Olur da çocuklar susar diye su alıyorum.",
+       "Cojo agua por si los niños tienen sed."
+      ],
+      [
+       "Anlamıyorsan öğretmene sor.",
+       "Si no entiendes, pregunta al profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "21. dersten sonra önerilir"
+}

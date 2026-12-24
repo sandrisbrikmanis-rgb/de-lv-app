@@ -1,0 +1,315 @@
+{
+ "id": "pageWhich",
+ "title": "Hangisi ve ne kadar",
+ "subtitle": "¿cuál?, ¿qué?, ¡qué…!",
+ "intro": "*¿cuál?* ile “bunlardan hangisi?” diye sorulur. *¡qué…!* ile “ne kadar güzel!”, “ne kadar büyük!” denir.",
+ "sections": [
+  {
+   "title": "Hangisi? Hangi? Ne kadar…!",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿cuál?*, *¿cuáles?*",
+       "hangisi? hangileri?",
+       "birkaç şeyden birini seçmek; hemen arkasından genellikle isim gelmez"
+      ],
+      [
+       "*¿qué libro?*",
+       "hangi kitap?",
+       "*qué* kelimesinden hemen sonra isim gelir"
+      ],
+      [
+       "*¡qué grande!*",
+       "ne kadar büyük!",
+       "ünlem"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu mochila?",
+       "Hangisi senin çantan?"
+      ],
+      [
+       "¿Qué libro lees?",
+       "Hangi kitabı okuyorsun?"
+      ],
+      [
+       "¡Qué grande es el perro!",
+       "Köpek ne kadar büyük!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tu, tus",
+       "senin (tek şey); senin (birden fazla şey)"
+      ],
+      [
+       "bonito, bonita",
+       "güzel"
+      ],
+      [
+       "el nombre",
+       "ad, isim (kişinin adı)"
+      ],
+      [
+       "la dirección",
+       "adres"
+      ],
+      [
+       "el número de teléfono",
+       "telefon numarası"
+      ],
+      [
+       "preferir",
+       "tercih etmek",
+       "*prefiero*, *prefieres*, *prefiere*"
+      ],
+      [
+       "tarde",
+       "geç"
+      ],
+      [
+       "el frío",
+       "soğuk (isim)"
+      ],
+      [
+       "la suerte",
+       "şans"
+      ],
+      [
+       "el zapato",
+       "ayakkabı"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¿cuál?* — bunlardan hangisi?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Birkaç şey arasından seçmek gerektiğinde *¿cuál?* diye sorulur. Cevapta birden fazla şey bekliyorsan *¿cuáles?* de. Biçim eril ve dişilde aynıdır."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál quieres, el rojo o el azul?",
+       "Hangisini istiyorsun, kırmızıyı mı, maviyi mi?"
+      ],
+      [
+       "¿Cuál de las casas es más vieja?",
+       "Evlerden hangisi daha eski?"
+      ],
+      [
+       "¿Cuáles son tus zapatos?",
+       "Hangileri senin ayakkabıların?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ad, adres ya da numara da *¿cuál es…?* ile sorulur. Türkçede bu durumda genellikle “ne?” deriz."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu nombre?",
+       "Senin adın ne? (“hangisi senin adın?” diye sor)"
+      ],
+      [
+       "¿Cuál es tu dirección?",
+       "Adresin ne?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*¿qué es…?* ile bir şeyin ne olduğunun açıklanması istenir: *¿Qué es un granero?* — Ambar nedir?"
+    }
+   ]
+  },
+  {
+   "title": "İsimden önce — *¿qué?*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Soru kelimesinden hemen sonra isim geliyorsa genellikle *qué* denir. Türkçedeki fark da aynıdır: “hangi kitap?”, ama “hangisi?”. *qué* değişmez. Edat onun önüne gelir: *¿en qué…?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué color te gusta más?",
+       "En çok hangi renk hoşuna gidiyor?"
+      ],
+      [
+       "¿Qué día viene la abuela?",
+       "Büyükanne hangi gün geliyor?"
+      ],
+      [
+       "¿En qué planta vives?",
+       "Hangi katta yaşıyorsun?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡qué…!* — ne kadar…!",
+   "b": [
+    {
+     "t": "text",
+     "s": "*qué* kelimesinden sonra bir sıfat ya da *bien* ve *tarde* gibi bir kelime gelir. Ardından fiil söylenir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué altos son los árboles!",
+       "Ağaçlar ne kadar yüksek!"
+      ],
+      [
+       "¡Qué bien cantas!",
+       "Ne kadar güzel şarkı söylüyorsun!"
+      ],
+      [
+       "¡Qué tarde es!",
+       "Ne kadar geç olmuş!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*qué* kelimesinden sonra isim de gelebilir. İsmin yanında sıfat varsa aralarına çoğu zaman *más* konur."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué frío!",
+       "Ne soğuk!"
+      ],
+      [
+       "¡Qué suerte tienes!",
+       "Ne kadar şanslısın!"
+      ],
+      [
+       "¡Qué flores más bonitas!",
+       "Ne kadar güzel çiçekler!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Sık duyacağın kalıp ünlemler:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "¡Qué bien!",
+       "Ne güzel! Ne iyi!"
+      ],
+      [
+       "¡Qué pena!",
+       "Ne yazık!"
+      ],
+      [
+       "¡Qué rico!",
+       "Ne kadar lezzetli!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Türkçedeki “ne kadar” için İspanyolcada iki farklı kelime vardır. Sayı ya da miktar sorulduğunda *cuánto*, *cuánta*, *cuántos*, *cuántas* denir. Bir özelliğe şaşırıldığında *qué* denir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuántos años tienes?",
+       "Kaç yaşındasın?"
+      ],
+      [
+       "¡Qué alto eres!",
+       "Boyun ne kadar uzun!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bir insan için “kim?” diye soruyorsan *¿quién?* denir: *¿Quién canta?* — Kim şarkı söylüyor?"
+    },
+    {
+     "t": "text",
+     "s": "Sorularda ve ünlemlerde *qué*, *cuál* ve *cuánto* vurgu işaretiyle yazılır."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Hangisi senin evin?",
+       "¿Cuál es tu casa?"
+      ],
+      [
+       "Hangileri senin anahtarların?",
+       "¿Cuáles son tus llaves?"
+      ],
+      [
+       "Hangi şarkıyı söylüyorsun?",
+       "¿Qué canción cantas?"
+      ],
+      [
+       "Telefon numaran ne?",
+       "¿Cuál es tu número de teléfono?"
+      ],
+      [
+       "Hangisini tercih edersin, büyüğü mü, küçüğü mü? (köpeği)",
+       "¿Cuál prefieres, el grande o el pequeño?"
+      ],
+      [
+       "Ev ne kadar küçük!",
+       "¡Qué pequeña es la casa!"
+      ],
+      [
+       "Ne kadar güzel resim çiziyorsun!",
+       "¡Qué bien dibujas!"
+      ],
+      [
+       "Ne kadar güzel bir bahçe! (*más* ile)",
+       "¡Qué jardín más bonito!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "20. dersten sonra önerilir"
+}

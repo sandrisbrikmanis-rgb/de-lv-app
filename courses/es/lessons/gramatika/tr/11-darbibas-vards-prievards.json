@@ -1,0 +1,442 @@
+{
+ "id": "pageVerbPrep",
+ "title": "Edatlı fiiller",
+ "subtitle": "pensar en, soñar con, hablar de",
+ "intro": "Birçok fiilin kendi edatı vardır. Türkçede bu işi çoğu zaman ekler görür: “sana güveniyorum”, “senden korkuyorum”. Hangi edatın geleceği ekten anlaşılmaz, bu yüzden fiili edatıyla birlikte öğren.",
+ "sections": [
+  {
+   "title": "Her fiilin kendi edatı var",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bu üç cümlenin her birinde İspanyolcada başka bir edat vardır:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso en ti.",
+       "Seni düşünüyorum."
+      ],
+      [
+       "Sueño con una casa grande.",
+       "Büyük bir ev hayal ediyorum."
+      ],
+      [
+       "Hablamos de la escuela.",
+       "Okul hakkında konuşuyoruz."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Edattan sonra bir isim, *mí, ti, él* … ya da mastar hâlinde bir fiil gelebilir. Soruda edat en başta durur: *¿De qué habláis?* — Ne hakkında konuşuyorsunuz?"
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la fiesta",
+       "parti, bayram"
+      ],
+      [
+       "el fútbol",
+       "futbol"
+      ],
+      [
+       "el tiempo",
+       "zaman, vakit"
+      ],
+      [
+       "la familia",
+       "aile"
+      ],
+      [
+       "el juego",
+       "oyun"
+      ],
+      [
+       "el viaje",
+       "yolculuk, seyahat"
+      ],
+      [
+       "el mar",
+       "deniz"
+      ],
+      [
+       "la música",
+       "müzik"
+      ],
+      [
+       "llorar",
+       "ağlamak"
+      ],
+      [
+       "siempre",
+       "her zaman"
+      ],
+      [
+       "mi, mis",
+       "benim (tek şey); benim (birden fazla şey)"
+      ],
+      [
+       "su",
+       "onun, onların (kime ait)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*a* ile",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*ayudar a*",
+       "(birine; bir şey yapmaya) yardım etmek"
+      ],
+      [
+       "*empezar a*",
+       "(bir şey yapmaya) başlamak",
+       "*empiezo, empieza*"
+      ],
+      [
+       "*aprender a*",
+       "(bir şey yapmayı) öğrenmek"
+      ],
+      [
+       "*jugar a*",
+       "(bir oyun) oynamak",
+       "*juego, juega*"
+      ],
+      [
+       "*invitar a*",
+       "(bir yere) davet etmek"
+      ],
+      [
+       "*parecerse a*",
+       "(birine) benzemek",
+       "*me parezco, se parece*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a leer.",
+       "Çocuk okumaya başlıyor."
+      ],
+      [
+       "Los niños juegan al fútbol.",
+       "Çocuklar futbol oynuyor."
+      ],
+      [
+       "Invito a mis amigos a la fiesta.",
+       "Arkadaşlarımı partiye davet ediyorum."
+      ],
+      [
+       "Ana se parece a su madre.",
+       "Ana annesine benziyor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*de* ile",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hablar de*",
+       "(bir şey) hakkında konuşmak"
+      ],
+      [
+       "*acordarse de*",
+       "hatırlamak",
+       "*me acuerdo, se acuerda*"
+      ],
+      [
+       "*olvidarse de*",
+       "unutmak"
+      ],
+      [
+       "*depender de*",
+       "(bir şeye) bağlı olmak"
+      ],
+      [
+       "*reírse de*",
+       "(birine, bir şeye) gülmek",
+       "*me río, se ríe*"
+      ],
+      [
+       "*enamorarse de*",
+       "(birine) âşık olmak"
+      ],
+      [
+       "*dejar de*",
+       "(bir şey yapmayı) bırakmak"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me acuerdo de la canción.",
+       "Şarkıyı hatırlamıyorum."
+      ],
+      [
+       "Depende del tiempo.",
+       "Bu, havaya bağlı."
+      ],
+      [
+       "Luis se ríe del gato.",
+       "Luis kediye gülüyor."
+      ],
+      [
+       "La niña deja de llorar.",
+       "Kız ağlamayı bırakıyor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*en* ile",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*pensar en*",
+       "(birini, bir şeyi) düşünmek",
+       "*pienso, piensa*"
+      ],
+      [
+       "*creer en*",
+       "(birine, bir şeye) inanmak"
+      ],
+      [
+       "*confiar en*",
+       "(birine) güvenmek",
+       "*confío, confía*"
+      ],
+      [
+       "*participar en*",
+       "(bir şeye) katılmak"
+      ],
+      [
+       "*fijarse en*",
+       "(bir şeye) dikkat etmek"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pienso mucho en mi familia.",
+       "Ailemi çok düşünüyorum."
+      ],
+      [
+       "Confío en ti.",
+       "Sana güveniyorum."
+      ],
+      [
+       "Los alumnos participan en el juego.",
+       "Öğrenciler oyuna katılıyor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*con* ile",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*soñar con*",
+       "hayal etmek, rüyasında görmek",
+       "*sueño, sueña*"
+      ],
+      [
+       "*casarse con*",
+       "(biriyle) evlenmek"
+      ],
+      [
+       "*encontrarse con*",
+       "(biriyle) buluşmak, karşılaşmak",
+       "*me encuentro, se encuentra*"
+      ],
+      [
+       "*contar con*",
+       "(birine) bel bağlamak, güvenmek",
+       "*cuento, cuenta*"
+      ],
+      [
+       "*enfadarse con*",
+       "(birine) kızmak"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sueño con vivir junto al mar.",
+       "Deniz kenarında yaşamayı hayal ediyorum."
+      ],
+      [
+       "Elena se casa con Pablo.",
+       "Elena Pablo ile evleniyor."
+      ],
+      [
+       "Siempre cuento contigo.",
+       "Her zaman sana bel bağlıyorum."
+      ],
+      [
+       "La madre se enfada con el perro.",
+       "Anne köpeğe kızıyor."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*por* ile",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*preocuparse por*",
+       "(biri, bir şey için) endişelenmek"
+      ],
+      [
+       "*preguntar por*",
+       "(birini) sormak"
+      ],
+      [
+       "*interesarse por*",
+       "(bir şeyle) ilgilenmek"
+      ],
+      [
+       "*dar las gracias por*",
+       "(bir şey için) teşekkür etmek"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La abuela se preocupa por nosotros.",
+       "Büyükanne bizim için endişeleniyor."
+      ],
+      [
+       "Un hombre pregunta por ti.",
+       "Bir adam seni soruyor."
+      ],
+      [
+       "María se interesa por la música.",
+       "María müzikle ilgileniyor."
+      ],
+      [
+       "Te doy las gracias por la carta.",
+       "Mektup için sana teşekkür ediyorum."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Edat fiilin anlamını değiştirebilir:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "contar — *contar con*",
+       "saymak, anlatmak — bel bağlamak, güvenmek"
+      ],
+      [
+       "dejar — *dejar de*",
+       "bırakmak, koymak — (bir şey yapmayı) bırakmak"
+      ],
+      [
+       "preguntar a — *preguntar por*",
+       "birine sormak — birini sormak"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bazen Türkçede bir ek vardır, ama İspanyolcada edat yoktur: *mirar el árbol* — ağaca bakmak."
+    },
+    {
+     "t": "text",
+     "s": "*acordarse de* ve *recordar* ikisi de “hatırlamak” demektir, ama *recordar* fiilinden sonra edat gelmez: *Recuerdo la canción.* — Şarkıyı hatırlıyorum."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ne hayal ediyorsun?",
+       "¿Con qué sueñas?"
+      ],
+      [
+       "Yolculuğu düşünüyoruz.",
+       "Pensamos en el viaje."
+      ],
+      [
+       "Çocuk babasına benziyor.",
+       "El niño se parece a su padre."
+      ],
+      [
+       "Çalışmaya başlıyoruz.",
+       "Empezamos a trabajar."
+      ],
+      [
+       "Beni hatırlıyor musun?",
+       "¿Te acuerdas de mí?"
+      ],
+      [
+       "Kitap hakkında konuşuyorlar.",
+       "Hablan del libro."
+      ],
+      [
+       "Öğretmen öğrenciler için endişeleniyor. (kadın öğretmen)",
+       "La profesora se preocupa por los alumnos."
+      ],
+      [
+       "Ana Luis ile evleniyor.",
+       "Ana se casa con Luis."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "21. dersten sonra önerilir"
+}

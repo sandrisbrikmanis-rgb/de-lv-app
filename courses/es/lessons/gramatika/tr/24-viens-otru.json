@@ -1,0 +1,267 @@
+{
+ "id": "pageEachOther",
+ "title": "Birbirini; yapan söylenmiyor",
+ "subtitle": "se abrazan, se vende, se habla",
+ "intro": "Küçük “se” kelimesi “birbirini” anlamına da gelebilir. Ayrıca onunla, işi kimin yaptığını söylemeden ne olduğu da anlatılabilir.",
+ "sections": [
+  {
+   "title": "*se* kelimesinin iki anlamı daha",
+   "b": [
+    {
+     "t": "text",
+     "s": "İşi yapanlar birden fazlaysa *se* “birbirini” anlamına gelebilir. İşi yapan hiç söylenmiyorsa *se*, bunu adı verilmeyen birinin ya da genel olarak insanların yaptığını gösterir."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana y Luis se abrazan.",
+       "Ana ve Luis birbirine sarılıyor."
+      ],
+      [
+       "Aquí se vende pan.",
+       "Burada ekmek satılır."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "abrazar",
+       "sarılmak, kucaklamak"
+      ],
+      [
+       "besar",
+       "öpmek"
+      ],
+      [
+       "conocer → *conozco*",
+       "tanımak"
+      ],
+      [
+       "mirar",
+       "bakmak"
+      ],
+      [
+       "vender",
+       "satmak"
+      ],
+      [
+       "fumar",
+       "sigara içmek"
+      ],
+      [
+       "el español",
+       "İspanyolca"
+      ],
+      [
+       "el nombre",
+       "ad, isim"
+      ],
+      [
+       "mañana",
+       "yarın"
+      ],
+      [
+       "a menudo",
+       "sık sık"
+      ],
+      [
+       "tarde",
+       "geç"
+      ],
+      [
+       "todos los días",
+       "her gün"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Birbirini",
+   "b": [
+    {
+     "t": "text",
+     "s": "Burada en az iki kişi vardır, bu yüzden fiil çoğuldur ve önünde *nos*, *os* ya da *se* bulunur."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nos abrazamos*",
+       "birbirimize sarılıyoruz"
+      ],
+      [
+       "*os abrazáis*",
+       "birbirinize sarılıyorsunuz"
+      ],
+      [
+       "*se abrazan*",
+       "birbirlerine sarılıyorlar"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los amigos se saludan.",
+       "Arkadaşlar selamlaşıyor."
+      ],
+      [
+       "Mañana nos vemos en la escuela.",
+       "Yarın okulda görüşüyoruz."
+      ],
+      [
+       "¿Os conocéis?",
+       "Birbirinizi tanıyor musunuz?"
+      ],
+      [
+       "Pablo y yo nos escribimos cartas.",
+       "Pablo ile ben birbirimize mektup yazıyoruz."
+      ],
+      [
+       "Las hermanas se ayudan.",
+       "Kız kardeşler birbirine yardım ediyor."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*se* olmadan eylem yalnızca tek yönlüdür: *Ana abraza a Luis.* — Ana Luis’e sarılıyor."
+    },
+    {
+     "t": "text",
+     "s": "Bazen iki şekilde anlaşılabilir: *Se miran.* “birbirlerine bakıyorlar” ya da “her biri kendine bakıyor” olabilir. Açık olsun diye *el uno al otro* (birbirine) ya da ikisi de kadınsa *la una a la otra* eklenir: *Se miran el uno al otro.*"
+    }
+   ]
+  },
+  {
+   "title": "Yapan söylenmiyor",
+   "b": [
+    {
+     "t": "text",
+     "s": "Türkçede “burada ekmek satılır” deriz ve kimin sattığını söylemeyiz. İspanyolcada bunun için çoğu zaman *se* kullanılır. Tek bir şeyin adı geçiyorsa fiil tekil, birden fazla şeyin adı geçiyorsa çoğuldur. Türkçede ise “elmalar satılır” derken fiil tekil kalır."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se vende esta casa.",
+       "Bu ev satılıyor."
+      ],
+      [
+       "Aquí se venden manzanas.",
+       "Burada elma satılır."
+      ],
+      [
+       "Aquí se habla español.",
+       "Burada İspanyolca konuşulur."
+      ],
+      [
+       "¿Cómo se dice esto en español?",
+       "Bu İspanyolcada nasıl denir?"
+      ],
+      [
+       "¿Cómo se escribe tu nombre?",
+       "Adın nasıl yazılır?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*se puede* + mastar ile neyin yapılabileceği ya da serbest olduğu, *no se puede* ile neyin yapılamayacağı ya da yasak olduğu söylenir:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Se puede entrar?",
+       "İçeri girilebilir mi?"
+      ],
+      [
+       "Aquí no se puede jugar.",
+       "Burada oyun oynanamaz. (yasak)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "İkinci bir yol daha vardır: *se* olmadan çoğul fiil. Örneğin sık sık *dicen que* denir — diyorlar ki, söylendiğine göre."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Dicen que el invierno aquí es largo.",
+       "Burada kışın uzun olduğunu söylüyorlar."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "*se* kelimesini atlama. *Aquí se habla español.* “burada İspanyolca konuşulur” demektir, ama *Aquí habla español.* “o burada İspanyolca konuşuyor” demektir."
+    },
+    {
+     "t": "text",
+     "s": "Kaç şey olduğuna bak: *se vende pan*, ama *se venden libros*."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Erkek kardeşler birbirine yardım ediyor.",
+       "Los hermanos se ayudan."
+      ],
+      [
+       "Her gün görüşüyoruz.",
+       "Nos vemos todos los días."
+      ],
+      [
+       "Birbirinize sık sık yazıyor musunuz? (arkadaşlara)",
+       "¿Os escribís a menudo?"
+      ],
+      [
+       "Pablo ve Ana öpüşüyor.",
+       "Pablo y Ana se besan."
+      ],
+      [
+       "Burada çiçek satılır.",
+       "Aquí se venden flores."
+      ],
+      [
+       "Burada sigara içilemez. (yasak)",
+       "Aquí no se puede fumar."
+      ],
+      [
+       "Bu nasıl yazılır?",
+       "¿Cómo se escribe esto?"
+      ],
+      [
+       "İspanya’da yemek geç yenir.",
+       "En España se come tarde."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "21. dersten sonra önerilir"
+}

@@ -1,0 +1,388 @@
+{
+ "id": "pageTime",
+ "title": "Saat ve zaman",
+ "subtitle": "¿Qué hora es? ¿A qué hora?",
+ "intro": "Burada saatin kaç olduğunu, bir şeyin saat kaçta ve ne kadar süre sonra olacağını söylemeyi öğreneceksin.",
+ "sections": [
+  {
+   "title": "İki temel soru",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿Qué hora es?*",
+       "Saat kaç?",
+       "cevap *es la* … ya da *son las* … ile verilir"
+      ],
+      [
+       "*¿A qué hora?*",
+       "Saat kaçta?",
+       "cevap *a la* … ya da *a las* … ile verilir"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué hora es? — Son las cinco.",
+       "Saat kaç? — Saat beş."
+      ],
+      [
+       "¿A qué hora cenas? — A las ocho.",
+       "Akşam yemeğini saat kaçta yiyorsun? — Sekizde."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la hora",
+       "saat"
+      ],
+      [
+       "el minuto",
+       "dakika"
+      ],
+      [
+       "el cuarto",
+       "çeyrek"
+      ],
+      [
+       "media",
+       "buçuk, yarım"
+      ],
+      [
+       "once",
+       "on bir"
+      ],
+      [
+       "doce",
+       "on iki"
+      ],
+      [
+       "veinte",
+       "yirmi"
+      ],
+      [
+       "la mañana",
+       "sabah"
+      ],
+      [
+       "el mediodía",
+       "öğle vakti"
+      ],
+      [
+       "la tarde",
+       "öğleden sonra"
+      ],
+      [
+       "la noche",
+       "akşam, gece"
+      ],
+      [
+       "la medianoche",
+       "gece yarısı"
+      ],
+      [
+       "el lunes",
+       "pazartesi günü"
+      ],
+      [
+       "el sábado",
+       "cumartesi günü"
+      ],
+      [
+       "estudiar",
+       "ders çalışmak, öğrenmek"
+      ],
+      [
+       "la reunión",
+       "toplantı"
+      ],
+      [
+       "el tren",
+       "tren"
+      ],
+      [
+       "la película",
+       "film"
+      ],
+      [
+       "empezar (empieza)",
+       "başlamak (başlıyor)"
+      ],
+      [
+       "cenar",
+       "akşam yemeği yemek"
+      ],
+      [
+       "llamar",
+       "telefon etmek"
+      ],
+      [
+       "dormir",
+       "uyumak"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Saat kaç?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Saat bir için *es la una*, diğer saatler için *son las* denir. *la, las* artikeli gereklidir, çünkü *la hora, las horas* kastedilir."
+    },
+    {
+     "t": "text",
+     "s": "Buçuğa kadar dakikalar *y* ile eklenir. Buçuktan sonra *menos* ile bir sonraki saatten çıkarılır."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Es la una.*",
+       "Saat bir.",
+       "1.00"
+      ],
+      [
+       "*Son las dos.*",
+       "Saat iki.",
+       "2.00"
+      ],
+      [
+       "*Son las dos y diez.*",
+       "Saat ikiyi on geçiyor.",
+       "2.10"
+      ],
+      [
+       "*Son las dos y cuarto.*",
+       "Saat ikiyi çeyrek geçiyor.",
+       "2.15"
+      ],
+      [
+       "*Son las dos y media.*",
+       "Saat iki buçuk.",
+       "2.30"
+      ],
+      [
+       "*Son las tres menos cuarto.*",
+       "Saat üçe çeyrek var.",
+       "2.45"
+      ],
+      [
+       "*Son las tres menos cinco.*",
+       "Saat üçe beş var.",
+       "2.55"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Meksika’da *menos* yerine çoğu zaman *para* kullanılır: *cuarto para las tres* — üçe çeyrek var."
+    }
+   ]
+  },
+  {
+   "title": "Saat kaçta?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Saatten önce *a* konur: *a la una*, *a las dos*. Günün bölümü saatten sonra *de* ile eklenir: *de la mañana, de la tarde, de la noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La reunión es a las cinco de la tarde.",
+       "Toplantı öğleden sonra saat beşte."
+      ],
+      [
+       "El tren sale a las siete y media de la mañana.",
+       "Tren sabah yedi buçukta kalkıyor."
+      ],
+      [
+       "La película empieza a las nueve menos cuarto.",
+       "Film dokuza çeyrek kala başlıyor."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sobre las seis*",
+       "altı civarında"
+      ],
+      [
+       "*a mediodía*",
+       "öğle vakti, öğleyin"
+      ],
+      [
+       "*a medianoche*",
+       "gece yarısı"
+      ],
+      [
+       "*de dos a cuatro*",
+       "ikiden dörde kadar"
+      ],
+      [
+       "*desde las dos hasta las cuatro*",
+       "ikiden dörde kadar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sabahleyin, akşamleyin, pazartesi günü",
+   "b": [
+    {
+     "t": "text",
+     "s": "Saat söylenmiyorsa *por la mañana, por la tarde, por la noche* denir. Günün “bu” bölümü edatsız söylenir: *esta tarde, esta noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Por la mañana bebo café.",
+       "Sabahları kahve içiyorum."
+      ],
+      [
+       "¿Qué haces esta noche?",
+       "Bu akşam ne yapıyorsun?"
+      ],
+      [
+       "El sábado por la tarde jugamos en el patio.",
+       "Cumartesi günü öğleden sonra avluda oynuyoruz."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Haftanın günleriyle *en* edatı kullanılmaz: *el lunes* — pazartesi günü, *los lunes* — pazartesi günleri."
+    }
+   ]
+  },
+  {
+   "title": "Bir saat sonra, bir saat önce",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dentro de una hora*",
+       "bir saat sonra",
+       "şu andan ileriye doğru sayılır"
+      ],
+      [
+       "*hace una hora*",
+       "bir saat önce",
+       "şu andan geriye doğru sayılır"
+      ],
+      [
+       "*después de la cena*",
+       "akşam yemeğinden sonra",
+       "bir olaydan sonra"
+      ],
+      [
+       "*antes de comer*",
+       "yemekten önce",
+       "bir olaydan önce"
+      ],
+      [
+       "*a partir del lunes*",
+       "pazartesiden itibaren"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te llamo dentro de diez minutos.",
+       "Seni on dakika sonra arıyorum."
+      ],
+      [
+       "Después de comer, el abuelo duerme una hora.",
+       "Dede yemekten sonra bir saat uyuyor."
+      ],
+      [
+       "A partir del lunes trabajo por la tarde.",
+       "Pazartesiden itibaren öğleden sonraları çalışıyorum."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "Buçuk, Türkçedeki gibi geçmiş olan saatle söylenir: 2.30 *las dos y media* olur, *las tres y media* değil. Ama 12.30 için Türkçede “yarım” deriz, İspanyolcada ise *las doce y media* denir."
+    },
+    {
+     "t": "text",
+     "s": "Türkçede ikisi de “saat”tir, ama İspanyolcada *el reloj* eşya olan saattir. Zaman olarak saat ise *la hora* kelimesidir."
+    },
+    {
+     "t": "text",
+     "s": "Türkçedeki “sonra” hem *dentro de* hem de *después de* olabilir. Şu andan sayılan “bir saat sonra” *dentro de una hora* demektir."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Saat bir.",
+       "Es la una."
+      ],
+      [
+       "Saat beş buçuk.",
+       "Son las cinco y media."
+      ],
+      [
+       "Saat ona çeyrek var.",
+       "Son las diez menos cuarto."
+      ],
+      [
+       "Film saat kaçta başlıyor?",
+       "¿A qué hora empieza la película?"
+      ],
+      [
+       "Akşam yemeğini akşam dokuzda yiyoruz.",
+       "Cenamos a las nueve de la noche."
+      ],
+      [
+       "Öğleden sonra María bahçede çalışıyor.",
+       "Por la tarde María trabaja en el jardín."
+      ],
+      [
+       "Tren beş dakika sonra kalkıyor.",
+       "El tren sale dentro de cinco minutos."
+      ],
+      [
+       "Pazartesi günleri ikiden dörde kadar ders çalışıyorum. (*de … a* ile)",
+       "Los lunes estudio de dos a cuatro."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "20. dersten sonra önerilir"
+}

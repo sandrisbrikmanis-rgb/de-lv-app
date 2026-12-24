@@ -1,0 +1,419 @@
+{
+ "id": "pageInfinitive",
+ "title": "Fiil + mastar",
+ "subtitle": "acabar de, empezar a, soler",
+ "intro": "*tengo que estudiar* ve *quiero comer* demeyi zaten biliyorsun. Aynı şekilde şunlar da söylenebilir: az önce yemek yedim, çalışmaya başlıyorum, yüzmeyi biliyorum.",
+ "sections": [
+  {
+   "title": "Kısa özet",
+   "b": [
+    {
+     "t": "text",
+     "s": "İkinci fiil mastar olarak kalır. Birincisi kişiye göre değişir, ama *hay que*, *para* ve *sin* değişmez."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*acabar de*",
+       "az önce (yapmış olmak)"
+      ],
+      [
+       "*empezar a*",
+       "başlamak"
+      ],
+      [
+       "*dejar de*",
+       "bırakmak, artık yapmamak"
+      ],
+      [
+       "*soler*",
+       "genellikle yapmak"
+      ],
+      [
+       "*hay que*",
+       "-mek gerek, lazım"
+      ],
+      [
+       "*saber*",
+       "(yapmayı) bilmek"
+      ],
+      [
+       "*para*",
+       "-mek için"
+      ],
+      [
+       "*sin*",
+       "-meden, -siz"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Acabo de comer.",
+       "Az önce yemek yedim."
+      ],
+      [
+       "Empiezo a trabajar mañana.",
+       "Yarın çalışmaya başlıyorum."
+      ],
+      [
+       "¿Sabes nadar?",
+       "Yüzmeyi biliyor musun?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kelimeler",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "acabar",
+       "bitirmek, bitmek"
+      ],
+      [
+       "empezar",
+       "başlamak"
+      ],
+      [
+       "soler",
+       "genellikle yapmak"
+      ],
+      [
+       "saber",
+       "bilmek"
+      ],
+      [
+       "nadar",
+       "yüzmek"
+      ],
+      [
+       "tocar el piano",
+       "piyano çalmak"
+      ],
+      [
+       "llorar",
+       "ağlamak"
+      ],
+      [
+       "gritar",
+       "bağırmak"
+      ],
+      [
+       "mañana",
+       "yarın"
+      ],
+      [
+       "por la mañana",
+       "sabahleyin"
+      ],
+      [
+       "en verano",
+       "yazın"
+      ],
+      [
+       "todo el día",
+       "bütün gün"
+      ],
+      [
+       "temprano",
+       "erken"
+      ],
+      [
+       "cuando",
+       "-diğinde, -ken, -ince"
+      ],
+      [
+       "el bebé",
+       "bebek"
+      ],
+      [
+       "irse",
+       "gitmek, ayrılmak"
+      ],
+      [
+       "nada",
+       "hiçbir şey"
+      ],
+      [
+       "para",
+       "-mek için"
+      ],
+      [
+       "sin",
+       "-siz, -meden"
+      ],
+      [
+       "llegar",
+       "varmak, gelmek"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Biçimler",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*empezar*",
+      "*soler*",
+      "*saber*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "empiezo",
+       "suelo",
+       "sé"
+      ],
+      [
+       "tú",
+       "empiezas",
+       "sueles",
+       "sabes"
+      ],
+      [
+       "él / ella",
+       "empieza",
+       "suele",
+       "sabe"
+      ],
+      [
+       "nosotros",
+       "empezamos",
+       "solemos",
+       "sabemos"
+      ],
+      [
+       "vosotros",
+       "empezáis",
+       "soléis",
+       "sabéis"
+      ],
+      [
+       "ellos / ellas",
+       "empiezan",
+       "suelen",
+       "saben"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*acabar* ve *dejar*, *cantar* gibi çekilir. *hay que* değişmez."
+    }
+   ]
+  },
+  {
+   "title": "*acabar de*, *empezar a*, *dejar de*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*acabar de* bir şeyin az önce olduğunu gösterir. Türkçede geçmiş zaman kullanırız (“az önce yedim”), ama İspanyolcada *acabar* şimdiki zamandadır."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo acaba de salir.",
+       "Pablo az önce çıktı."
+      ],
+      [
+       "Acabamos de limpiar la cocina.",
+       "Mutfağı az önce temizledik."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Küçük *a* ve *de* kelimelerini unutma: *empezar a*, *dejar de*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a llorar.",
+       "Çocuk ağlamaya başlıyor."
+      ],
+      [
+       "¿Cuándo empiezas a estudiar?",
+       "Ders çalışmaya ne zaman başlıyorsun?"
+      ],
+      [
+       "¡Deja de gritar!",
+       "Bağırmayı bırak!"
+      ],
+      [
+       "El bebé deja de llorar cuando viene mamá.",
+       "Anne gelince bebek ağlamayı bırakıyor."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*de* olmadan *dejar* genellikle “koymak” ya da “bırakmak” anlamına gelir: *Dejo el libro en la mesa.* — Kitabı masaya bırakıyorum. *de* olmadan mastarla birlikte “izin vermek” anlamına gelir."
+    }
+   ]
+  },
+  {
+   "title": "*soler* ve *hay que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*soler* — birinin genellikle yaptığı şey. Türkçede sadece “genellikle” deriz."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En verano solemos ir al lago.",
+       "Yazın genellikle göle gideriz."
+      ],
+      [
+       "¿Qué sueles comer por la mañana?",
+       "Sabahları genellikle ne yersin?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*hay que* — yapmak gerek, ama kimin yapacağı söylenmez. Kimin yapması gerektiğini söylüyorsan *tener que* kullanılır."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hay que comprar pan.",
+       "Ekmek almak gerek."
+      ],
+      [
+       "Tengo que comprar pan.",
+       "Ekmek almam gerek."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no tener que* “yapmak zorunda değil” demektir, “yasak” demek değildir: *No tienes que venir.* — Gelmek zorunda değilsin. “Yapamazsın, yasak” ise *no puedes* ya da *no debes* ile söylenir."
+    }
+   ]
+  },
+  {
+   "title": "*saber* mi, *poder* mi?",
+   "b": [
+    {
+     "t": "text",
+     "s": "*saber* — öğrendim ve yapmayı biliyorum. *poder* — şimdi yapabilirim ya da yapmama izin var."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar, pero hoy no puedo.",
+       "Yüzmeyi biliyorum, ama bugün yüzemem."
+      ],
+      [
+       "La abuela sabe hacer pan.",
+       "Büyükanne ekmek yapmayı biliyor."
+      ],
+      [
+       "¿Puedo abrir la ventana?",
+       "Pencereyi açabilir miyim?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* ve *sin* + mastar",
+   "b": [
+    {
+     "t": "text",
+     "s": "*para* + mastar — bir şey yapmak için. *sin* + mastar — bir şey yapmadan."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo las tijeras para cortar el papel.",
+       "Kâğıdı kesmek için makası alıyorum."
+      ],
+      [
+       "Ana sale sin cerrar la puerta.",
+       "Ana kapıyı kapatmadan çıkıyor."
+      ],
+      [
+       "Luis trabaja todo el día sin comer.",
+       "Luis bütün gün yemek yemeden çalışıyor."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "İki işi de aynı kişi yapıyorsa böyle denir. “Sen … yapasın diye” ise *para que* ile söylenir; bunun için “-ince, -sin diye, -meden önce” sayfasına bak."
+    }
+   ]
+  },
+  {
+   "title": "Dikkat",
+   "b": [
+    {
+     "t": "text",
+     "s": "*me, te, lo* … mastarın sonuna eklenebilir ya da ilk kelimenin önüne konabilir: *Acabo de verlo.* = *Lo acabo de ver.* — Onu az önce gördüm. *hay que* ile yalnızca sonda bulunur: *Hay que hacerlo.* — Bunu yapmak gerek."
+    }
+   ]
+  },
+  {
+   "title": "Çevir",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Az önce geldik.",
+       "Acabamos de llegar."
+      ],
+      [
+       "Oynamayı bırak da yemeğe gel!",
+       "¡Deja de jugar y ven a comer!"
+      ],
+      [
+       "María şarkı söylemeye başlıyor.",
+       "María empieza a cantar."
+      ],
+      [
+       "Dede genellikle çok erken kalkar.",
+       "El abuelo suele levantarse muy temprano."
+      ],
+      [
+       "Pencereyi kapatmak gerek.",
+       "Hay que cerrar la ventana."
+      ],
+      [
+       "Kız kardeşim piyano çalmayı biliyor.",
+       "Mi hermana sabe tocar el piano."
+      ],
+      [
+       "İlerlemek için ders çalışıyorum.",
+       "Estudio para avanzar."
+      ],
+      [
+       "O, hiçbir şey söylemeden gidiyor.",
+       "Se va sin decir nada."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "21. dersten sonra önerilir"
+}
