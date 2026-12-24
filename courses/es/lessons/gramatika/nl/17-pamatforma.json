@@ -1,0 +1,419 @@
+{
+ "id": "pageInfinitive",
+ "title": "Werkwoord + het hele werkwoord",
+ "subtitle": "acabar de, empezar a, soler",
+ "intro": "Je kunt al *tengo que estudiar* en *quiero comer* zeggen. Op dezelfde manier kun je zeggen: ik heb net gegeten, ik begin te werken, ik kan zwemmen.",
+ "sections": [
+  {
+   "title": "Kort overzicht",
+   "b": [
+    {
+     "t": "text",
+     "s": "Het tweede werkwoord blijft het hele werkwoord. Het eerste verandert per persoon, maar *hay que*, *para* en *sin* veranderen niet."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*acabar de*",
+       "net (iets gedaan hebben)"
+      ],
+      [
+       "*empezar a*",
+       "beginnen te"
+      ],
+      [
+       "*dejar de*",
+       "ophouden met"
+      ],
+      [
+       "*soler*",
+       "gewoonlijk doen, meestal doen"
+      ],
+      [
+       "*hay que*",
+       "er moet, men moet"
+      ],
+      [
+       "*saber*",
+       "kunnen (geleerd hebben)"
+      ],
+      [
+       "*para*",
+       "om te"
+      ],
+      [
+       "*sin*",
+       "zonder te"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Acabo de comer.",
+       "Ik heb net gegeten."
+      ],
+      [
+       "Empiezo a trabajar mañana.",
+       "Morgen begin ik te werken."
+      ],
+      [
+       "¿Sabes nadar?",
+       "Kun je zwemmen? (heb je het geleerd)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "acabar",
+       "beëindigen, afmaken"
+      ],
+      [
+       "empezar",
+       "beginnen"
+      ],
+      [
+       "soler",
+       "gewoonlijk doen, meestal doen"
+      ],
+      [
+       "saber",
+       "weten, kunnen"
+      ],
+      [
+       "nadar",
+       "zwemmen"
+      ],
+      [
+       "tocar el piano",
+       "pianospelen"
+      ],
+      [
+       "llorar",
+       "huilen"
+      ],
+      [
+       "gritar",
+       "schreeuwen"
+      ],
+      [
+       "mañana",
+       "morgen"
+      ],
+      [
+       "por la mañana",
+       "’s morgens"
+      ],
+      [
+       "en verano",
+       "in de zomer"
+      ],
+      [
+       "todo el día",
+       "de hele dag"
+      ],
+      [
+       "temprano",
+       "vroeg"
+      ],
+      [
+       "cuando",
+       "toen, wanneer"
+      ],
+      [
+       "el bebé",
+       "de baby"
+      ],
+      [
+       "irse",
+       "weggaan"
+      ],
+      [
+       "nada",
+       "niets"
+      ],
+      [
+       "para",
+       "om te"
+      ],
+      [
+       "sin",
+       "zonder"
+      ],
+      [
+       "llegar",
+       "aankomen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "De vormen",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*empezar*",
+      "*soler*",
+      "*saber*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "empiezo",
+       "suelo",
+       "sé"
+      ],
+      [
+       "tú",
+       "empiezas",
+       "sueles",
+       "sabes"
+      ],
+      [
+       "él / ella",
+       "empieza",
+       "suele",
+       "sabe"
+      ],
+      [
+       "nosotros",
+       "empezamos",
+       "solemos",
+       "sabemos"
+      ],
+      [
+       "vosotros",
+       "empezáis",
+       "soléis",
+       "sabéis"
+      ],
+      [
+       "ellos / ellas",
+       "empiezan",
+       "suelen",
+       "saben"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*acabar* en *dejar* vervoeg je net als *cantar*. *hay que* verandert niet."
+    }
+   ]
+  },
+  {
+   "title": "*acabar de*, *empezar a*, *dejar de*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*acabar de* laat zien dat iets net is gebeurd. In het Nederlands zeg je ‘ik heb net …’, met een vorm voor het verleden, maar in het Spaans staat *acabar* in de tegenwoordige tijd."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo acaba de salir.",
+       "Pablo is net naar buiten gegaan."
+      ],
+      [
+       "Acabamos de limpiar la cocina.",
+       "Wij hebben net de keuken schoongemaakt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vergeet de kleine woorden *a* en *de* niet: *empezar a*, *dejar de*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño empieza a llorar.",
+       "Het kind begint te huilen."
+      ],
+      [
+       "¿Cuándo empiezas a estudiar?",
+       "Wanneer begin je te leren?"
+      ],
+      [
+       "¡Deja de gritar!",
+       "Hou op met schreeuwen!"
+      ],
+      [
+       "El bebé deja de llorar cuando viene mamá.",
+       "De baby houdt op met huilen als mama komt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Zonder *de* betekent *dejar* meestal ‘neerleggen’ of ‘achterlaten’: *Dejo el libro en la mesa.* — Ik leg het boek op de tafel. Met een heel werkwoord zonder *de* betekent het ‘laten, toestaan’."
+    }
+   ]
+  },
+  {
+   "title": "*soler* en *hay que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*soler* — wat iemand gewoonlijk doet. In het Nederlands zeg je vaak gewoon ‘meestal’."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En verano solemos ir al lago.",
+       "In de zomer gaan we meestal naar het meer."
+      ],
+      [
+       "¿Qué sueles comer por la mañana?",
+       "Wat eet je meestal ’s morgens?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*hay que* — er moet iets gebeuren, maar er wordt niet gezegd door wie. Zeg je wie het moet doen, dan gebruik je *tener que*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hay que comprar pan.",
+       "Er moet brood gekocht worden."
+      ],
+      [
+       "Tengo que comprar pan.",
+       "Ik moet brood kopen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no tener que* betekent ‘niet hoeven’, niet ‘niet mogen’: *No tienes que venir.* — Je hoeft niet te komen. ‘Je mag niet’ is *no puedes* of *no debes*."
+    }
+   ]
+  },
+  {
+   "title": "*saber* of *poder*?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Het Nederlandse ‘kunnen’ is in het Spaans twee werkwoorden. *saber* — ik heb het geleerd en kan het. *poder* — het is nu mogelijk, of het mag."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar, pero hoy no puedo.",
+       "Ik kan zwemmen, maar vandaag kan ik niet."
+      ],
+      [
+       "La abuela sabe hacer pan.",
+       "Grootmoeder kan brood bakken. (ze weet hoe het moet)"
+      ],
+      [
+       "¿Puedo abrir la ventana?",
+       "Mag ik het raam opendoen?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*para* en *sin* + het hele werkwoord",
+   "b": [
+    {
+     "t": "text",
+     "s": "*para* + het hele werkwoord — om iets te doen. *sin* + het hele werkwoord — zonder iets te doen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo las tijeras para cortar el papel.",
+       "Ik neem de schaar om het papier te knippen."
+      ],
+      [
+       "Ana sale sin cerrar la puerta.",
+       "Ana gaat naar buiten zonder de deur dicht te doen."
+      ],
+      [
+       "Luis trabaja todo el día sin comer.",
+       "Luis werkt de hele dag zonder te eten."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Dit zeg je als dezelfde persoon beide handelingen doet. ‘Zodat jij …’ is *para que*; daarover gaat de pagina ‘Wanneer, zodat, voordat’."
+    }
+   ]
+  },
+  {
+   "title": "Pas op",
+   "b": [
+    {
+     "t": "text",
+     "s": "*me, te, lo* … kun je aan het einde van het hele werkwoord vastplakken of vóór het eerste werkwoord zetten: *Acabo de verlo.* = *Lo acabo de ver.* — Ik heb hem net gezien. Bij *hay que* staan ze alleen aan het einde: *Hay que hacerlo.* — Het moet gedaan worden."
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Wij zijn net aangekomen.",
+       "Acabamos de llegar."
+      ],
+      [
+       "Hou op met spelen en kom eten!",
+       "¡Deja de jugar y ven a comer!"
+      ],
+      [
+       "María begint te zingen.",
+       "María empieza a cantar."
+      ],
+      [
+       "Grootvader staat gewoonlijk heel vroeg op.",
+       "El abuelo suele levantarse muy temprano."
+      ],
+      [
+       "Het raam moet dichtgedaan worden.",
+       "Hay que cerrar la ventana."
+      ],
+      [
+       "Mijn zus kan pianospelen. (ze heeft het geleerd)",
+       "Mi hermana sabe tocar el piano."
+      ],
+      [
+       "Ik leer om vooruit te komen.",
+       "Estudio para avanzar."
+      ],
+      [
+       "Hij gaat weg zonder iets te zeggen.",
+       "Se va sin decir nada."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na les 21"
+}

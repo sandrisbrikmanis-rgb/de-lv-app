@@ -1,0 +1,388 @@
+{
+ "id": "pageTime",
+ "title": "De klok en de tijd",
+ "subtitle": "¿Qué hora es? ¿A qué hora?",
+ "intro": "Hier leer je zeggen hoe laat het is, hoe laat iets gebeurt en over hoeveel tijd het zover is.",
+ "sections": [
+  {
+   "title": "Twee belangrijke vragen",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿Qué hora es?*",
+       "Hoe laat is het?",
+       "je antwoordt met *es la* … of *son las* …"
+      ],
+      [
+       "*¿A qué hora?*",
+       "Hoe laat? (om hoe laat?)",
+       "je antwoordt met *a la* … of *a las* …"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué hora es? — Son las cinco.",
+       "Hoe laat is het? — Het is vijf uur."
+      ],
+      [
+       "¿A qué hora cenas? — A las ocho.",
+       "Hoe laat eet je ’s avonds? — Om acht uur."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "la hora",
+       "het uur; de tijd op de klok"
+      ],
+      [
+       "el minuto",
+       "de minuut"
+      ],
+      [
+       "el cuarto",
+       "het kwart, het kwartier"
+      ],
+      [
+       "media",
+       "half"
+      ],
+      [
+       "once",
+       "elf"
+      ],
+      [
+       "doce",
+       "twaalf"
+      ],
+      [
+       "veinte",
+       "twintig"
+      ],
+      [
+       "la mañana",
+       "de ochtend, de morgen"
+      ],
+      [
+       "el mediodía",
+       "de middag (twaalf uur)"
+      ],
+      [
+       "la tarde",
+       "de middag, de namiddag"
+      ],
+      [
+       "la noche",
+       "de avond, de nacht"
+      ],
+      [
+       "la medianoche",
+       "middernacht"
+      ],
+      [
+       "el lunes",
+       "maandag"
+      ],
+      [
+       "el sábado",
+       "zaterdag"
+      ],
+      [
+       "estudiar",
+       "leren"
+      ],
+      [
+       "la reunión",
+       "de vergadering"
+      ],
+      [
+       "el tren",
+       "de trein"
+      ],
+      [
+       "la película",
+       "de film"
+      ],
+      [
+       "empezar (empieza)",
+       "beginnen (begint)"
+      ],
+      [
+       "cenar",
+       "avondeten, ’s avonds eten"
+      ],
+      [
+       "llamar",
+       "bellen"
+      ],
+      [
+       "dormir",
+       "slapen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hoe laat is het?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Voor één uur zeg je *es la una*, voor alle andere uren *son las*. Het lidwoord *la, las* is nodig, want je denkt er *la hora, las horas* bij."
+    },
+    {
+     "t": "text",
+     "s": "Tot het halve uur tel je de minuten met *y* bij het uur op. Na het halve uur trek je ze met *menos* van het volgende uur af. Rekenen vanaf ‘half’, zoals in ‘vijf voor half drie’, doet het Spaans niet."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*Es la una.*",
+       "Het is één uur.",
+       "1.00"
+      ],
+      [
+       "*Son las dos.*",
+       "Het is twee uur.",
+       "2.00"
+      ],
+      [
+       "*Son las dos y diez.*",
+       "Het is tien over twee.",
+       "2.10"
+      ],
+      [
+       "*Son las dos y cuarto.*",
+       "Het is kwart over twee.",
+       "2.15"
+      ],
+      [
+       "*Son las dos y media.*",
+       "Het is half drie.",
+       "2.30"
+      ],
+      [
+       "*Son las tres menos cuarto.*",
+       "Het is kwart voor drie.",
+       "2.45"
+      ],
+      [
+       "*Son las tres menos cinco.*",
+       "Het is vijf voor drie.",
+       "2.55"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In Mexico gebruikt men vaak *para* in plaats van *menos*: *cuarto para las tres* — kwart voor drie."
+    }
+   ]
+  },
+  {
+   "title": "Hoe laat?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vóór het uur zet je *a*: *a la una*, *a las dos*. Het dagdeel komt na het uur, met *de*: *de la mañana, de la tarde, de la noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La reunión es a las cinco de la tarde.",
+       "De vergadering is om vijf uur ’s middags."
+      ],
+      [
+       "El tren sale a las siete y media de la mañana.",
+       "De trein vertrekt om half acht ’s morgens."
+      ],
+      [
+       "La película empieza a las nueve menos cuarto.",
+       "De film begint om kwart voor negen."
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*sobre las seis*",
+       "rond zes uur"
+      ],
+      [
+       "*a mediodía*",
+       "om twaalf uur ’s middags"
+      ],
+      [
+       "*a medianoche*",
+       "om middernacht"
+      ],
+      [
+       "*de dos a cuatro*",
+       "van twee tot vier"
+      ],
+      [
+       "*desde las dos hasta las cuatro*",
+       "van twee uur tot vier uur"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "’s Morgens, ’s avonds, maandag",
+   "b": [
+    {
+     "t": "text",
+     "s": "Noem je geen uur, dan zeg je *por la mañana, por la tarde, por la noche*. Voor ‘vanmiddag’ en ‘vanavond’ gebruik je in het Spaans geen voorzetsel: *esta tarde, esta noche*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Por la mañana bebo café.",
+       "’s Morgens drink ik koffie."
+      ],
+      [
+       "¿Qué haces esta noche?",
+       "Wat doe je vanavond?"
+      ],
+      [
+       "El sábado por la tarde jugamos en el patio.",
+       "Zaterdagmiddag spelen we op het erf."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bij de dagen van de week gebruik je *en* niet: *el lunes* — maandag, *los lunes* — op maandag, elke maandag."
+    }
+   ]
+  },
+  {
+   "title": "Over een uur, een uur geleden",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dentro de una hora*",
+       "over een uur",
+       "je telt vanaf nu vooruit"
+      ],
+      [
+       "*hace una hora*",
+       "een uur geleden",
+       "je telt vanaf nu terug"
+      ],
+      [
+       "*después de la cena*",
+       "na het avondeten",
+       "na een gebeurtenis"
+      ],
+      [
+       "*antes de comer*",
+       "voor het eten",
+       "voor een gebeurtenis"
+      ],
+      [
+       "*a partir del lunes*",
+       "vanaf maandag"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te llamo dentro de diez minutos.",
+       "Ik bel je over tien minuten."
+      ],
+      [
+       "Después de comer, el abuelo duerme una hora.",
+       "Na het eten slaapt grootvader een uur."
+      ],
+      [
+       "A partir del lunes trabajo por la tarde.",
+       "Vanaf maandag werk ik ’s middags."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pas op",
+   "b": [
+    {
+     "t": "text",
+     "s": "‘Half drie’ noemt in het Nederlands het volgende uur, maar het Spaans noemt het vorige: 2.30 uur is *las dos y media*, niet *las tres y media*."
+    },
+    {
+     "t": "text",
+     "s": "Het woord *el reloj* is de klok of het horloge, dus het ding. De tijd op de klok is *la hora*."
+    },
+    {
+     "t": "text",
+     "s": "Het Nederlands maakt hier hetzelfde onderscheid: ‘over’ is *dentro de* en ‘na’ is *después de*. ‘Over een uur’, geteld vanaf nu, is *dentro de una hora*."
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Het is één uur.",
+       "Es la una."
+      ],
+      [
+       "Het is half zes.",
+       "Son las cinco y media."
+      ],
+      [
+       "Het is kwart voor tien.",
+       "Son las diez menos cuarto."
+      ],
+      [
+       "Hoe laat begint de film?",
+       "¿A qué hora empieza la película?"
+      ],
+      [
+       "Wij eten om negen uur ’s avonds. (avondeten)",
+       "Cenamos a las nueve de la noche."
+      ],
+      [
+       "’s Middags werkt María in de tuin.",
+       "Por la tarde María trabaja en el jardín."
+      ],
+      [
+       "De trein vertrekt over vijf minuten.",
+       "El tren sale dentro de cinco minutos."
+      ],
+      [
+       "Elke maandag leer ik van twee tot vier. (met *de … a*)",
+       "Los lunes estudio de dos a cuatro."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na les 20"
+}

@@ -1,0 +1,382 @@
+{
+ "id": "pageTransport",
+ "title": "Vervoer en plaats",
+ "subtitle": "en coche, en casa de Ana, lejos de",
+ "intro": "Met de auto gaan, bij Ana zijn, ver van de stad wonen: hier gebruikt het Spaans vaak een ander voorzetsel dan het Nederlands.",
+ "sections": [
+  {
+   "title": "Waarmee, bij wie, hoe ver",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Voy a la escuela en autobús.",
+       "Ik ga met de bus naar school."
+      ],
+      [
+       "Estoy en casa de Ana.",
+       "Ik ben bij Ana thuis."
+      ],
+      [
+       "La escuela está lejos del río.",
+       "De school ligt ver van de rivier."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el autobús",
+       "de bus"
+      ],
+      [
+       "el tren",
+       "de trein"
+      ],
+      [
+       "el avión",
+       "het vliegtuig"
+      ],
+      [
+       "la bicicleta, la bici",
+       "de fiets"
+      ],
+      [
+       "el trabajo",
+       "het werk"
+      ],
+      [
+       "la estación",
+       "het station"
+      ],
+      [
+       "el hotel",
+       "het hotel"
+      ],
+      [
+       "la tienda",
+       "de winkel"
+      ],
+      [
+       "viajar",
+       "reizen"
+      ],
+      [
+       "dormir",
+       "slapen",
+       "*duermo*, *duerme*"
+      ],
+      [
+       "el médico",
+       "de dokter, de arts"
+      ],
+      [
+       "mañana",
+       "morgen"
+      ],
+      [
+       "mi",
+       "mijn"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Waarmee ga je? — *en*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en coche*",
+       "met de auto"
+      ],
+      [
+       "*en autobús*",
+       "met de bus"
+      ],
+      [
+       "*en tren*",
+       "met de trein"
+      ],
+      [
+       "*en avión*",
+       "met het vliegtuig"
+      ],
+      [
+       "*en bici*",
+       "met de fiets"
+      ],
+      [
+       "*a pie*",
+       "te voet, lopend"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Een vervoermiddel noem je meestal met *en* en zonder lidwoord, ook al zeg je in het Nederlands ‘met de auto’. *ir* betekent ‘gaan’, te voet of met een vervoermiddel."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis va al trabajo en bici.",
+       "Luis gaat met de fiets naar zijn werk."
+      ],
+      [
+       "Viajamos a España en avión.",
+       "Wij reizen met het vliegtuig naar Spanje."
+      ],
+      [
+       "Los niños van a la escuela a pie.",
+       "De kinderen gaan te voet naar school."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Gaat het om een bepaalde auto, dan gebruik je wel een lidwoord: *en el coche de Ana* — met de auto van Ana."
+    },
+    {
+     "t": "text",
+     "s": "‘Instappen’ is *subir a*, ‘uitstappen’ is *bajar de*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Subimos al tren.",
+       "Wij stappen in de trein."
+      ],
+      [
+       "Bajo del autobús.",
+       "Ik stap uit de bus."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bij iemand thuis",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*en casa* — *en casa de Ana*",
+       "thuis — bij Ana thuis",
+       "waar?"
+      ],
+      [
+       "*a casa* — *a casa de Ana*",
+       "naar huis — naar Ana",
+       "waarheen?"
+      ],
+      [
+       "*de casa* — *de casa de Ana*",
+       "van huis — bij Ana vandaan",
+       "waarvandaan?"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy comemos en casa de la abuela.",
+       "Vandaag eten we bij grootmoeder."
+      ],
+      [
+       "Voy a casa de Luis.",
+       "Ik ga naar Luis. (naar zijn huis)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ga je naar de dokter, dan gebruik je *casa* niet:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mañana voy al médico.",
+       "Morgen ga ik naar de dokter."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dicht bij, ver van, tegenover",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*cerca de*",
+       "dicht bij, niet ver van"
+      ],
+      [
+       "*lejos de*",
+       "ver van"
+      ],
+      [
+       "*enfrente de*",
+       "tegenover"
+      ],
+      [
+       "*dentro de*",
+       "in, binnen in"
+      ],
+      [
+       "*fuera de*",
+       "buiten"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Vivo cerca de la estación.",
+       "Ik woon dicht bij het station."
+      ],
+      [
+       "La tienda está enfrente del hotel.",
+       "De winkel ligt tegenover het hotel."
+      ],
+      [
+       "El perro duerme fuera de la casa.",
+       "De hond slaapt buiten het huis."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Noem je de plaats niet, dan heb je *de* niet nodig: *Vivo cerca.* — Ik woon dichtbij."
+    }
+   ]
+  },
+  {
+   "title": "*aquí*, *ahí*, *allí*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*aquí*",
+       "hier",
+       "bij mij"
+      ],
+      [
+       "*ahí*",
+       "daar",
+       "bij jou of niet ver weg"
+      ],
+      [
+       "*allí*",
+       "daar, ginds",
+       "verder weg van ons allebei"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aquí está mi mochila.",
+       "Hier is mijn schooltas."
+      ],
+      [
+       "¿Qué tienes ahí?",
+       "Wat heb je daar?"
+      ],
+      [
+       "Allí, en la montaña, hay un molino.",
+       "Daar, op de berg, staat een molen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Zo werkt het ook bij *este*, *ese*, *aquel* (les 9). In een gesprek is de grens tussen *ahí* en *allí* niet scherp."
+    }
+   ]
+  },
+  {
+   "title": "Pas op",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*a pie* — *de pie*",
+       "te voet — staand"
+      ],
+      [
+       "*ahí* — *hay*",
+       "daar — er is, er zijn"
+      ],
+      [
+       "*a casa* — *a la casa*",
+       "naar huis — naar het (bepaalde) huis"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Wij gaan met de trein naar de stad.",
+       "Vamos a la ciudad en tren."
+      ],
+      [
+       "Wij gaan te voet naar huis.",
+       "Vamos a casa a pie."
+      ],
+      [
+       "Vandaag ga ik naar grootmoeder. (naar haar huis)",
+       "Hoy voy a casa de la abuela."
+      ],
+      [
+       "De kinderen spelen bij Pablo thuis.",
+       "Los niños juegan en casa de Pablo."
+      ],
+      [
+       "Ana woont ver van de stad.",
+       "Ana vive lejos de la ciudad."
+      ],
+      [
+       "De school ligt dicht bij het bos.",
+       "La escuela está cerca del bosque."
+      ],
+      [
+       "Hij stapt in de bus.",
+       "Sube al autobús."
+      ],
+      [
+       "Het hotel ligt tegenover het station.",
+       "El hotel está enfrente de la estación."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na les 21"
+}

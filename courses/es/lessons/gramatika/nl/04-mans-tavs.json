@@ -1,0 +1,363 @@
+{
+ "id": "pagePossessives",
+ "title": "Mijn, jouw, zijn",
+ "subtitle": "mi, tu, su, mío",
+ "intro": "Bezittelijke woorden laten zien van wie iets is. Het Spaans heeft een korte vorm vóór het zelfstandig naamwoord en een lange vorm die alleen kan staan.",
+ "sections": [
+  {
+   "title": "De korte en de lange vorm",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mi libro*",
+       "mijn boek",
+       "korte vorm: vóór het zelfstandig naamwoord"
+      ],
+      [
+       "*El libro es mío.*",
+       "Het boek is van mij.",
+       "lange vorm: er komt geen zelfstandig naamwoord achter"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi hermano vive en Riga.",
+       "Mijn broer woont in Riga."
+      ],
+      [
+       "¿Dónde está tu mochila?",
+       "Waar is je schooltas?"
+      ],
+      [
+       "Este bolígrafo es mío.",
+       "Deze pen is van mij."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "los padres",
+       "de ouders"
+      ],
+      [
+       "el abrigo",
+       "de jas"
+      ],
+      [
+       "el paraguas",
+       "de paraplu"
+      ],
+      [
+       "las gafas",
+       "de bril"
+      ],
+      [
+       "la maleta",
+       "de koffer"
+      ],
+      [
+       "el vecino, la vecina",
+       "de buurman, de buurvrouw"
+      ],
+      [
+       "el nombre",
+       "de naam (van een persoon)"
+      ],
+      [
+       "nuevo, nueva",
+       "nieuw"
+      ],
+      [
+       "simpático, simpática",
+       "aardig"
+      ],
+      [
+       "¿de quién?",
+       "van wie?"
+      ],
+      [
+       "¿cuál?",
+       "welke?, welk?"
+      ],
+      [
+       "los hijos",
+       "de kinderen (zonen en dochters); ook: de zonen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mi, tu, su* — vóór het zelfstandig naamwoord",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "één ding",
+      "meerdere dingen"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mi",
+       "mis"
+      ],
+      [
+       "tú",
+       "tu",
+       "tus"
+      ],
+      [
+       "él / ella",
+       "su",
+       "sus"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "su",
+       "sus"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "De uitgang *-s* laat zien dat het om meerdere dingen gaat, niet om meerdere eigenaars: *su libro* — zijn, haar of hun boek, *sus libros* — zijn, haar of hun boeken."
+    },
+    {
+     "t": "text",
+     "s": "Alleen *nuestro* en *vuestro* hebben een mannelijke en een vrouwelijke vorm, en die richt zich naar het ding: *nuestro coche*, *nuestra casa*. Er komt geen lidwoord voor: *mi casa*, niet *la mi casa*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mis padres trabajan mucho.",
+       "Mijn ouders werken veel."
+      ],
+      [
+       "Tus amigos son muy simpáticos.",
+       "Je vrienden zijn heel aardig."
+      ],
+      [
+       "Nuestra casa es pequeña.",
+       "Ons huis is klein."
+      ],
+      [
+       "¿Vuestros hijos van a la escuela?",
+       "Gaan jullie kinderen naar school?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In Mexico gebruikt men *vosotros* niet, dus zegt men daar *su* in plaats van *vuestro*."
+    }
+   ]
+  },
+  {
+   "title": "*su* — zijn, haar, hun of uw",
+   "b": [
+    {
+     "t": "text",
+     "s": "*su* kan heel veel betekenen. Meestal maakt het gesprek duidelijk wie je bedoelt. Moet het duidelijker, dan zeg je *de él, de ella, de ellos, de usted* of noem je de persoon."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Señora García, ¿es este su abrigo?",
+       "Mevrouw García, is dit uw jas?"
+      ],
+      [
+       "Luis y Ana viven aquí. La casa es de ella.",
+       "Luis en Ana wonen hier. Het huis is van haar."
+      ],
+      [
+       "El coche de Pablo es nuevo.",
+       "De auto van Pablo is nieuw."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*mío, tuyo, suyo* — zonder zelfstandig naamwoord erachter",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "één ding",
+      "meerdere dingen"
+     ],
+     "rows": [
+      [
+       "yo",
+       "mío, mía",
+       "míos, mías"
+      ],
+      [
+       "tú",
+       "tuyo, tuya",
+       "tuyos, tuyas"
+      ],
+      [
+       "él / ella",
+       "suyo, suya",
+       "suyos, suyas"
+      ],
+      [
+       "nosotros",
+       "nuestro, nuestra",
+       "nuestros, nuestras"
+      ],
+      [
+       "vosotros",
+       "vuestro, vuestra",
+       "vuestros, vuestras"
+      ],
+      [
+       "ellos / ellas",
+       "suyo, suya",
+       "suyos, suyas"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Deze vormen richten zich naar het ding, in geslacht en getal: *el abrigo es mío*, *la maleta es mía*, *las gafas son mías*. Na *ser* gebruik je meestal geen lidwoord."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Es tuyo este paraguas?",
+       "Is deze paraplu van jou?"
+      ],
+      [
+       "Estas llaves no son mías.",
+       "Deze sleutels zijn niet van mij."
+      ],
+      [
+       "Mi coche es rojo y el tuyo es azul.",
+       "Mijn auto is rood en de jouwe is blauw."
+      ],
+      [
+       "Elena es amiga mía.",
+       "Elena is een vriendin van mij. (een van mijn vriendinnen)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Met een lidwoord betekent het ‘de mijne, de jouwe’: *el mío, la mía, los tuyos*. De lange vorm kan ook achter een zelfstandig naamwoord staan: *un amigo mío* — een vriend van mij."
+    }
+   ]
+  },
+  {
+   "title": "Van wie is het?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vraag *¿De quién es …?* als het om één ding gaat en *¿De quién son …?* als het er meer zijn. Je antwoordt met *Es de* + persoon of met *Es mío*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿De quién es este abrigo? — Es de mi hermana.",
+       "Van wie is deze jas? — Hij is van mijn zus."
+      ],
+      [
+       "¿De quién son estas gafas? — Son mías.",
+       "Van wie is deze bril? — Hij is van mij."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pas op",
+   "b": [
+    {
+     "t": "text",
+     "s": "*mi, tu, su* kies je naar de eigenaar: *Busco mi libro.* — Ik zoek mijn boek. Net als ‘zijn’ in het Nederlands zegt *su* niet of het om zijn eigen boek gaat: *Pablo busca su libro.* — Pablo zoekt zijn boek (dat van hemzelf of van iemand anders; dat blijkt uit het gesprek)."
+    },
+    {
+     "t": "text",
+     "s": "Bij lichaamsdelen en bij kleren die je aanhebt, gebruikt het Spaans vaak het lidwoord en niet *mi*, terwijl het Nederlands ‘mijn’ zegt: *Levanto la mano.* — Ik steek mijn hand op."
+    },
+    {
+     "t": "text",
+     "s": "Het accentteken verandert de betekenis: *tu* — jouw, *tú* — jij; *mi* — mijn, *mí* — mij (na een voorzetsel: *para mí*)."
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Mijn zus werkt op een school.",
+       "Mi hermana trabaja en una escuela."
+      ],
+      [
+       "Waar zijn je sleutels?",
+       "¿Dónde están tus llaves?"
+      ],
+      [
+       "Onze buren zijn aardig.",
+       "Nuestros vecinos son simpáticos."
+      ],
+      [
+       "Wat is je naam?",
+       "¿Cuál es tu nombre?"
+      ],
+      [
+       "Deze koffer is niet van mij.",
+       "Esta maleta no es mía."
+      ],
+      [
+       "Van wie is deze schooltas?",
+       "¿De quién es esta mochila?"
+      ],
+      [
+       "Het is de schooltas van Pablo.",
+       "Es la mochila de Pablo."
+      ],
+      [
+       "María schrijft aan haar moeder.",
+       "María le escribe a su madre."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na les 20"
+}

@@ -1,0 +1,315 @@
+{
+ "id": "pageWhich",
+ "title": "Welke? en wat …!",
+ "subtitle": "¿cuál?, ¿qué?, ¡qué…!",
+ "intro": "Met *¿cuál?* vraag je ‘welke van die?’. Met *¡qué…!* roep je ‘wat mooi!’ of ‘wat groot!’.",
+ "sections": [
+  {
+   "title": "Welke? Welk? Wat …!",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*¿cuál?*, *¿cuáles?*",
+       "welke?, welk?",
+       "een keuze uit meerdere; er staat meestal geen zelfstandig naamwoord direct achter"
+      ],
+      [
+       "*¿qué libro?*",
+       "welk boek? wat voor boek?",
+       "direct achter *qué* staat een zelfstandig naamwoord"
+      ],
+      [
+       "*¡qué grande!*",
+       "wat groot!",
+       "een uitroep"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu mochila?",
+       "Welke is jouw schooltas?"
+      ],
+      [
+       "¿Qué libro lees?",
+       "Welk boek lees je?"
+      ],
+      [
+       "¡Qué grande es el perro!",
+       "Wat is de hond groot!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "tu, tus",
+       "jouw, je"
+      ],
+      [
+       "bonito, bonita",
+       "mooi"
+      ],
+      [
+       "el nombre",
+       "de naam (van een persoon)"
+      ],
+      [
+       "la dirección",
+       "het adres"
+      ],
+      [
+       "el número de teléfono",
+       "het telefoonnummer"
+      ],
+      [
+       "preferir",
+       "liever willen, de voorkeur geven aan",
+       "*prefiero*, *prefieres*, *prefiere*"
+      ],
+      [
+       "tarde",
+       "laat"
+      ],
+      [
+       "el frío",
+       "de kou"
+      ],
+      [
+       "la suerte",
+       "het geluk"
+      ],
+      [
+       "el zapato",
+       "de schoen"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¿cuál?* — welke van die?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Met *¿cuál?* vraag je iets als er uit meerdere dingen gekozen moet worden. Verwacht je er meer dan één in het antwoord, dan zeg je *¿cuáles?*. De mannelijke en de vrouwelijke vorm zijn gelijk."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál quieres, el rojo o el azul?",
+       "Welke wil je, de rode of de blauwe?"
+      ],
+      [
+       "¿Cuál de las casas es más vieja?",
+       "Welk van de huizen is ouder?"
+      ],
+      [
+       "¿Cuáles son tus zapatos?",
+       "Welke zijn jouw schoenen?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Met *¿cuál es…?* vraag je ook naar een naam, een adres of een nummer. In het Nederlands zeg je dan meestal ‘wat is …?’."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuál es tu nombre?",
+       "Wat is je naam?"
+      ],
+      [
+       "¿Cuál es tu dirección?",
+       "Wat is je adres?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Met *¿qué es…?* vraag je om uitleg wat iets is: *¿Qué es un granero?* — Wat is een schuur?"
+    }
+   ]
+  },
+  {
+   "title": "Vóór een zelfstandig naamwoord — *¿qué?*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Staat er direct achter het vraagwoord een zelfstandig naamwoord, dan zeg je meestal *qué*, ook waar het Nederlands ‘welk’ of ‘welke’ gebruikt. *qué* verandert niet. Een voorzetsel staat ervoor: *¿en qué…?*"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué color te gusta más?",
+       "Welke kleur vind je het mooist?"
+      ],
+      [
+       "¿Qué día viene la abuela?",
+       "Op welke dag komt grootmoeder?"
+      ],
+      [
+       "¿En qué planta vives?",
+       "Op welke verdieping woon je?"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*¡qué…!* — wat …!",
+   "b": [
+    {
+     "t": "text",
+     "s": "Achter *qué* zet je een bijvoeglijk naamwoord of een woord als *bien* en *tarde*. Daarna volgt het werkwoord."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué altos son los árboles!",
+       "Wat zijn de bomen hoog!"
+      ],
+      [
+       "¡Qué bien cantas!",
+       "Wat zing je goed!"
+      ],
+      [
+       "¡Qué tarde es!",
+       "Wat is het laat!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Achter *qué* kan ook een zelfstandig naamwoord staan. Hoort er een bijvoeglijk naamwoord bij, dan staat er vaak *más* tussen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué frío!",
+       "Wat koud!"
+      ],
+      [
+       "¡Qué suerte tienes!",
+       "Wat heb jij een geluk!"
+      ],
+      [
+       "¡Qué flores más bonitas!",
+       "Wat een mooie bloemen!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vaste uitroepen die je vaak zult horen:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "¡Qué bien!",
+       "Wat goed!"
+      ],
+      [
+       "¡Qué pena!",
+       "Wat jammer!"
+      ],
+      [
+       "¡Qué rico!",
+       "Wat lekker!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pas op",
+   "b": [
+    {
+     "t": "text",
+     "s": "‘Hoeveel’ en ‘wat’ zijn ook in het Spaans twee woorden. Vraag je naar een aantal of een hoeveelheid, dan zeg je *cuánto*, *cuánta*, *cuántos*, *cuántas*, ook bij leeftijd (letterlijk: hoeveel jaren heb je?). Verbaas je je over een eigenschap, dan zeg je *qué*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Cuántos años tienes?",
+       "Hoe oud ben je?"
+      ],
+      [
+       "¡Qué alto eres!",
+       "Wat ben je lang!"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Vraag je naar een persoon (‘wie?’), dan zeg je *¿quién?*: *¿Quién canta?* — Wie zingt er?"
+    },
+    {
+     "t": "text",
+     "s": "In vragen en uitroepen schrijf je *qué*, *cuál* en *cuánto* met een accentteken."
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Welk is jouw huis?",
+       "¿Cuál es tu casa?"
+      ],
+      [
+       "Welke zijn jouw sleutels?",
+       "¿Cuáles son tus llaves?"
+      ],
+      [
+       "Welk lied zing je?",
+       "¿Qué canción cantas?"
+      ],
+      [
+       "Wat is je telefoonnummer?",
+       "¿Cuál es tu número de teléfono?"
+      ],
+      [
+       "Welke wil je liever, de grote of de kleine? (hond)",
+       "¿Cuál prefieres, el grande o el pequeño?"
+      ],
+      [
+       "Wat is het huis klein!",
+       "¡Qué pequeña es la casa!"
+      ],
+      [
+       "Wat teken je goed!",
+       "¡Qué bien dibujas!"
+      ],
+      [
+       "Wat een mooie tuin! (met *más*)",
+       "¡Qué jardín más bonito!"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na les 20"
+}

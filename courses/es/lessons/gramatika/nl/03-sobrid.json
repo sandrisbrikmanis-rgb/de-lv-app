@@ -1,0 +1,333 @@
+{
+ "id": "pageNow",
+ "title": "Wat er nu op dit moment gebeurt",
+ "subtitle": "estoy cantando",
+ "intro": "‘Ik zing’ kan in het Nederlands ‘nu op dit moment’ of ‘in het algemeen’ betekenen. Voor wat nu bezig is, heeft het Spaans een aparte vorm. Die lijkt op ‘ik ben aan het zingen’.",
+ "sections": [
+  {
+   "title": "*estoy cantando* — ik ben aan het zingen",
+   "b": [
+    {
+     "t": "text",
+     "s": "*estar* + de vorm op *-ndo* laat zien dat een handeling nu bezig is: ze is begonnen en nog niet afgelopen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué estás haciendo?",
+       "Wat ben je aan het doen?"
+      ],
+      [
+       "Estoy escribiendo una carta.",
+       "Ik ben een brief aan het schrijven."
+      ],
+      [
+       "Los niños están jugando en el jardín.",
+       "De kinderen zijn in de tuin aan het spelen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "ahora",
+       "nu"
+      ],
+      [
+       "ahora mismo",
+       "nu op dit moment"
+      ],
+      [
+       "todavía",
+       "nog, nog steeds"
+      ],
+      [
+       "el bebé",
+       "de baby"
+      ],
+      [
+       "las gafas",
+       "de bril"
+      ],
+      [
+       "la cena",
+       "het avondeten"
+      ],
+      [
+       "dormir",
+       "slapen"
+      ],
+      [
+       "llorar",
+       "huilen"
+      ],
+      [
+       "llover",
+       "regenen"
+      ],
+      [
+       "cocinar",
+       "koken"
+      ],
+      [
+       "buscar",
+       "zoeken"
+      ],
+      [
+       "esperar",
+       "wachten"
+      ],
+      [
+       "mis",
+       "mijn (bij een meervoud)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hoe maak je deze vorm?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Neem de tegenwoordige tijd van *estar* en zet er een tweede woord achter: *-ar* → *-ando*, *-er* en *-ir* → *-iendo*. Het tweede woord verandert niet, wie het ook doet, man of vrouw."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*estar*",
+      "*cantar*",
+      "*comer*",
+      "*escribir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estoy",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "tú",
+       "estás",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "él / ella",
+       "está",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "nosotros",
+       "estamos",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "vosotros",
+       "estáis",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ],
+      [
+       "ellos / ellas",
+       "están",
+       "cantando",
+       "comiendo",
+       "escribiendo"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Bij sommige woorden verandert de klinker: e → i, o → u. Zou *-iendo* na een klinker komen, dan schrijf je *-yendo*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dormir → *durmiendo*",
+       "slapend"
+      ],
+      [
+       "decir → *diciendo*",
+       "zeggend"
+      ],
+      [
+       "venir → *viniendo*",
+       "komend"
+      ],
+      [
+       "seguir → *siguiendo*",
+       "volgend"
+      ],
+      [
+       "leer → *leyendo*",
+       "lezend"
+      ],
+      [
+       "oír → *oyendo*",
+       "horend"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé está durmiendo.",
+       "De baby is aan het slapen."
+      ],
+      [
+       "¿Qué estás leyendo?",
+       "Wat ben je aan het lezen?"
+      ],
+      [
+       "Está lloviendo.",
+       "Het is aan het regenen."
+      ],
+      [
+       "Ana no está trabajando ahora.",
+       "Ana is nu niet aan het werken."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*no* staat vóór *estar*. De woorden *me, te, lo, se* zet je vóór *estar* of je plakt ze aan het einde vast; dan schrijf je een accentteken: *Lo estoy buscando* of *Estoy buscándolo* — ik ben het aan het zoeken."
+    }
+   ]
+  },
+  {
+   "title": "*canta* of *está cantando*?",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis trabaja en una escuela.",
+       "Luis werkt op een school. (in het algemeen, dat is zijn werk)"
+      ],
+      [
+       "Luis está trabajando.",
+       "Luis is aan het werken. (nu op dit moment)"
+      ],
+      [
+       "Elena canta muy bien.",
+       "Elena zingt heel goed. (in het algemeen)"
+      ],
+      [
+       "Elena está cantando en la cocina.",
+       "Elena is in de keuken aan het zingen. (nu op dit moment)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Ook de gewone tegenwoordige tijd kan over dit moment gaan: *¿Qué haces?* — Wat doe je? De vorm op *-ndo* legt de nadruk op dit moment."
+    }
+   ]
+  },
+  {
+   "title": "Iets nog steeds doen: *seguir* + *-ndo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*seguir* ken je als ‘volgen’. Samen met *-ndo* betekent het ‘doorgaan met, nog steeds doen’. Zo gebruik je ook *continuar*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El niño sigue llorando.",
+       "Het kind huilt nog steeds."
+      ],
+      [
+       "Sigo viviendo en Riga.",
+       "Ik woon nog steeds in Riga."
+      ],
+      [
+       "El bebé todavía está durmiendo.",
+       "De baby is nog aan het slapen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pas op",
+   "b": [
+    {
+     "t": "text",
+     "s": "Voor ‘zitten’ en ‘staan’ gebruikt het Spaans geen vorm op *-ndo*: *está sentado* — hij zit, *está de pie* — hij staat."
+    },
+    {
+     "t": "text",
+     "s": "Bij *ser, estar, tener, querer* en *poder* gebruik je voor dit moment meestal de gewone tegenwoordige tijd: *Ahora tengo tiempo.* — Nu heb ik tijd. Zo ook bij *ir* en *venir*: *¿Adónde vas?* — Waar ga je heen?"
+    },
+    {
+     "t": "text",
+     "s": "Voor plannen in de toekomst gebruik je deze vorm niet, ook al doet het Engels dat wel. ‘Morgen werk ik’ is *Mañana trabajo*."
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Grootvader is nu op dit moment aan het slapen.",
+       "El abuelo está durmiendo ahora mismo."
+      ],
+      [
+       "Wij zijn het avondeten aan het koken.",
+       "Estamos cocinando la cena."
+      ],
+      [
+       "Met wie ben je aan het praten?",
+       "¿Con quién estás hablando?"
+      ],
+      [
+       "María is een boek aan het lezen.",
+       "María está leyendo un libro."
+      ],
+      [
+       "Ik ben mijn bril aan het zoeken.",
+       "Estoy buscando mis gafas."
+      ],
+      [
+       "Het regent nog steeds. (met *seguir*)",
+       "Sigue lloviendo."
+      ],
+      [
+       "Zij zitten in de tuin.",
+       "Están sentados en el jardín."
+      ],
+      [
+       "Ik ben op je aan het wachten.",
+       "Te estoy esperando."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na les 19"
+}

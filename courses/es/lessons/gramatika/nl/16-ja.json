@@ -1,0 +1,263 @@
+{
+ "id": "pageIf",
+ "title": "Als",
+ "subtitle": "si + tagadne",
+ "intro": "Met *si* noem je een voorwaarde: als er tijd is, als je wilt, als het regent. Na *si* gebruik je de gewone tegenwoordige tijd, ook als het over de toekomst gaat.",
+ "sections": [
+  {
+   "title": "Kort overzicht",
+   "b": [
+    {
+     "t": "text",
+     "s": "*si* + tegenwoordige tijd, en in het andere deel de tegenwoordige tijd, de toekomende tijd of de gebiedende wijs."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si quieres, te ayudo.",
+       "Als je wilt, help ik je."
+      ],
+      [
+       "Si llueve, jugamos en casa.",
+       "Als het regent, spelen we thuis."
+      ],
+      [
+       "Si tienes tiempo, ven.",
+       "Als je tijd hebt, kom dan."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el tiempo",
+       "de tijd"
+      ],
+      [
+       "llueve",
+       "het regent"
+      ],
+      [
+       "hace frío",
+       "het is koud"
+      ],
+      [
+       "mañana",
+       "morgen"
+      ],
+      [
+       "el hambre",
+       "de honger"
+      ],
+      [
+       "tener hambre",
+       "honger hebben"
+      ],
+      [
+       "la sed",
+       "de dorst"
+      ],
+      [
+       "tener sed",
+       "dorst hebben"
+      ],
+      [
+       "tarde",
+       "laat"
+      ],
+      [
+       "llegar tarde",
+       "te laat komen"
+      ],
+      [
+       "saber",
+       "weten"
+      ],
+      [
+       "no sé",
+       "ik weet het niet"
+      ],
+      [
+       "entender (entiendo)",
+       "begrijpen (ik begrijp)"
+      ],
+      [
+       "quédate",
+       "blijf"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Na *si* — tegenwoordige tijd, geen toekomende tijd",
+   "b": [
+    {
+     "t": "text",
+     "s": "In het Nederlands zeg je ‘als het morgen regent’, met de tegenwoordige tijd. In het Spaans gaat het net zo: na *si* gebruik je in zulke zinnen geen toekomende tijd."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "als het regent",
+       "*si llueve*"
+      ],
+      [
+       "als je tijd hebt",
+       "*si tienes tiempo*"
+      ],
+      [
+       "als zij komen",
+       "*si vienen*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si mañana hace frío, no vamos al lago.",
+       "Als het morgen koud is, gaan we niet naar het meer."
+      ],
+      [
+       "Si estás enfermo, quédate en casa.",
+       "Als je ziek bent, blijf dan thuis."
+      ],
+      [
+       "Puedes coger una manzana si tienes hambre.",
+       "Je mag een appel nemen als je honger hebt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Begint de zin met *si*, dan zet je na dit deel een komma. Staat *si* in het midden, dan gebruik je meestal geen komma."
+    },
+    {
+     "t": "text",
+     "s": "Hier gaat het over iets wat echt kan gebeuren. De zin ‘als ik een auto had’ vraagt andere vormen, en die leer je niet op deze pagina."
+    }
+   ]
+  },
+  {
+   "title": "*por si* en *si no*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*por si* — voor het geval dat. Ook na *por si* kun je de gewone tegenwoordige tijd gebruiken."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cojo el gorro por si hace frío.",
+       "Ik neem de muts voor het geval dat het koud is."
+      ],
+      [
+       "Lleva agua por si tienes sed.",
+       "Neem water mee voor het geval dat je dorst hebt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*si no* — zo niet, anders. Je schrijft het in twee woorden. *sino* in één woord betekent ‘maar’ (niet dit, maar dat)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Si no quieres la sopa, come pan.",
+       "Als je de soep niet wilt, eet dan brood."
+      ],
+      [
+       "Corre; si no, llegamos tarde.",
+       "Ren, anders komen we te laat."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*si* — ook ‘of’",
+   "b": [
+    {
+     "t": "text",
+     "s": "Na ‘ik weet niet’, ‘vragen’ en dergelijke woorden betekent *si* ‘of’."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé si Ana está en casa.",
+       "Ik weet niet of Ana thuis is."
+      ],
+      [
+       "¿Sabes si hay pan?",
+       "Weet je of er brood is?"
+      ],
+      [
+       "El profesor pregunta si entendemos el libro.",
+       "De leraar vraagt of we het boek begrijpen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Verwar dit ‘of’ niet met *o*, dat tussen twee mogelijkheden staat (thee of koffie). Een gewone vraag begint niet met *si*: *¿Vienes?* — Kom je?"
+    },
+    {
+     "t": "text",
+     "s": "Let op het accentteken: *sí* — ja, *si* — als, of."
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Als je wilt, kun je met mij meekomen.",
+       "Si quieres, puedes venir conmigo."
+      ],
+      [
+       "Als het morgen regent, blijf ik thuis.",
+       "Si mañana llueve, me quedo en casa."
+      ],
+      [
+       "Als ik tijd heb, schrijf ik je een brief.",
+       "Si tengo tiempo, te escribo una carta."
+      ],
+      [
+       "Doe het raam open als je kunt.",
+       "Abre la ventana si puedes."
+      ],
+      [
+       "Ik weet niet of Pablo vandaag komt.",
+       "No sé si Pablo viene hoy."
+      ],
+      [
+       "Ik neem water voor het geval dat de kinderen dorst hebben.",
+       "Cojo agua por si los niños tienen sed."
+      ],
+      [
+       "Als je het niet begrijpt, vraag het dan aan de leraar.",
+       "Si no entiendes, pregunta al profesor."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na les 21"
+}

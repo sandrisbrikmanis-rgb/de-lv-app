@@ -1,0 +1,385 @@
+{
+ "id": "pageDoubt",
+ "title": "Twijfel, wensen, gevoelens, ‘zelfs als’",
+ "subtitle": "dudo que venga, ojalá venga, aunque llueva",
+ "intro": "Als je twijfelt, iets wenst of zegt hoe je je voelt, krijgt het werkwoord in het Spaans vaak een andere vorm.",
+ "sections": [
+  {
+   "title": "Een feit of geen feit?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Zeg je iets als een feit, dan gebruik je de gewone vorm: *viene*. Twijfel je, wens je iets of zeg je wat je ervan vindt, dan gebruik je de aanvoegende wijs (*subjuntivo*): *venga*. Hoe je die maakt, leer je op de pagina ‘Ik wil dat je …’."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que Pablo viene hoy.",
+       "Ik denk dat Pablo vandaag komt."
+      ],
+      [
+       "No creo que Pablo venga hoy.",
+       "Ik denk niet dat Pablo vandaag komt."
+      ],
+      [
+       "Siento que Pablo no venga hoy.",
+       "Het spijt me dat Pablo vandaag niet komt."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*venga* kan over nu gaan, maar ook over later. Dat kan met het Nederlandse ‘komt’ ook: ‘ik denk niet dat hij morgen komt’. Voor de toekomst blijft het in het Spaans dus gewoon *venga*."
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "dudar",
+       "twijfelen, betwijfelen"
+      ],
+      [
+       "creer",
+       "denken, geloven"
+      ],
+      [
+       "sentir → *siento*",
+       "voelen; het spijt me"
+      ],
+      [
+       "alegrarse de",
+       "blij zijn met"
+      ],
+      [
+       "tener miedo de",
+       "bang zijn voor"
+      ],
+      [
+       "seguro, segura",
+       "zeker"
+      ],
+      [
+       "es verdad",
+       "het is waar"
+      ],
+      [
+       "posible",
+       "mogelijk"
+      ],
+      [
+       "quizás, tal vez",
+       "misschien"
+      ],
+      [
+       "a lo mejor",
+       "misschien"
+      ],
+      [
+       "ojalá",
+       "hopelijk"
+      ],
+      [
+       "aunque",
+       "hoewel; zelfs als"
+      ],
+      [
+       "llover → *llueve*, *llueva*",
+       "regenen"
+      ],
+      [
+       "hace buen tiempo",
+       "het is mooi weer"
+      ],
+      [
+       "mañana",
+       "morgen"
+      ],
+      [
+       "la tienda",
+       "de winkel"
+      ],
+      [
+       "cansado, cansada",
+       "moe"
+      ],
+      [
+       "siempre",
+       "altijd"
+      ],
+      [
+       "abierto, abierta",
+       "open, geopend"
+      ],
+      [
+       "su",
+       "zijn, haar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Twijfel: *dudo que*, *no creo que*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*dudo que*",
+       "ik betwijfel of"
+      ],
+      [
+       "*no creo que*",
+       "ik denk niet dat"
+      ],
+      [
+       "*es posible que*",
+       "het is mogelijk dat"
+      ],
+      [
+       "*no es verdad que*",
+       "het is niet waar dat"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Dudo que la tienda esté abierta.",
+       "Ik betwijfel of de winkel open is."
+      ],
+      [
+       "No creo que llueva mañana.",
+       "Ik denk niet dat het morgen regent."
+      ],
+      [
+       "Es posible que el abuelo esté enfermo.",
+       "Het is mogelijk dat grootvader ziek is."
+      ],
+      [
+       "No es verdad que Ana viva en Sevilla.",
+       "Het is niet waar dat Ana in Sevilla woont."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Weet je iets zeker, dan blijft de gewone vorm staan. Dat is zo na *creo que*, *es verdad que*, *estoy seguro de que*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Creo que el abuelo está enfermo.",
+       "Ik denk dat grootvader ziek is."
+      ],
+      [
+       "Estoy seguro de que Ana vive en Madrid.",
+       "Ik weet zeker dat Ana in Madrid woont. (een vrouw zegt *segura*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Na *quizás* en *tal vez* kunnen beide vormen; met de aanvoegende wijs klinkt het iets onzekerder. Na *a lo mejor* gebruik je de gewone vorm."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quizás venga Elena.",
+       "Misschien komt Elena."
+      ],
+      [
+       "A lo mejor viene Elena.",
+       "Misschien komt Elena."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wensen: *ojalá*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*ojalá* betekent ‘hopelijk’ of ‘ik hoop zo dat’. Daarna gebruik je de aanvoegende wijs. Het woord *que* kun je toevoegen of weglaten: *ojalá venga* en *ojalá que venga* betekenen hetzelfde."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Ojalá haga buen tiempo mañana!",
+       "Hopelijk is het morgen mooi weer!"
+      ],
+      [
+       "¡Ojalá encuentres la llave!",
+       "Hopelijk vind je de sleutel!"
+      ],
+      [
+       "Ojalá la abuela esté mejor.",
+       "Hopelijk gaat het beter met grootmoeder."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gevoelens: *siento que*, *me alegro de que*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Hier gebruik je de aanvoegende wijs ook voor iets wat echt gebeurt. Het gaat niet om het feit zelf, maar om wat jij erbij voelt."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*siento que*",
+       "het spijt me dat, jammer dat"
+      ],
+      [
+       "*me alegro de que*",
+       "ik ben blij dat"
+      ],
+      [
+       "*me gusta que*",
+       "ik vind het fijn dat"
+      ],
+      [
+       "*tengo miedo de que*",
+       "ik ben bang dat"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Siento que estés enfermo.",
+       "Het spijt me dat je ziek bent."
+      ],
+      [
+       "Me alegro de que estéis aquí.",
+       "Ik ben blij dat jullie hier zijn."
+      ],
+      [
+       "Me gusta que me escribas cartas.",
+       "Ik vind het fijn dat je me brieven schrijft."
+      ],
+      [
+       "Tengo miedo de que el perro salga a la calle.",
+       "Ik ben bang dat de hond de straat op gaat."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Gaan beide delen over dezelfde persoon, dan is het hele werkwoord zonder *que* meestal genoeg:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me alegro de estar aquí.",
+       "Ik ben blij dat ik hier ben."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*aunque*: ‘hoewel’ en ‘zelfs als’",
+   "b": [
+    {
+     "t": "text",
+     "s": "Met de gewone vorm betekent *aunque* ‘hoewel’: het is een feit. Met de aanvoegende wijs betekent het meestal ‘zelfs als’: we weten niet of het zo is of zal zijn."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Aunque llueve, voy a la playa.",
+       "Hoewel het regent, ga ik naar het strand."
+      ],
+      [
+       "Aunque mañana llueva, voy a la playa.",
+       "Zelfs als het morgen regent, ga ik naar het strand."
+      ],
+      [
+       "Aunque está cansado, Luis trabaja.",
+       "Hoewel Luis moe is, werkt hij."
+      ],
+      [
+       "Aunque esté cansado, Luis siempre ayuda a su madre.",
+       "Zelfs als Luis moe is, helpt hij altijd zijn moeder."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pas op",
+   "b": [
+    {
+     "t": "text",
+     "s": "In het Nederlands zeg je ‘ik denk dat hij komt’ en ‘ik denk niet dat hij komt’ met dezelfde vorm. In het Spaans verandert de vorm: *creo que viene*, maar *no creo que venga*."
+    },
+    {
+     "t": "text",
+     "s": "*siento que* kan ook ‘ik voel dat’ betekenen. Dan gebruik je de gewone vorm: *Siento que estás cansado.* — Ik voel dat je moe bent. Met *estés* zou het ‘het spijt me dat je moe bent’ zijn."
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ik betwijfel of Pablo thuis is.",
+       "Dudo que Pablo esté en casa."
+      ],
+      [
+       "Ik denk niet dat het waar is.",
+       "No creo que sea verdad."
+      ],
+      [
+       "Ik denk dat het waar is.",
+       "Creo que es verdad."
+      ],
+      [
+       "Hopelijk regent het morgen niet!",
+       "¡Ojalá no llueva mañana!"
+      ],
+      [
+       "Het spijt me dat je niet kunt komen.",
+       "Siento que no puedas venir."
+      ],
+      [
+       "Ik ben blij dat het goed met je gaat.",
+       "Me alegro de que estés bien."
+      ],
+      [
+       "Het is mogelijk dat María vandaag werkt.",
+       "Es posible que María trabaje hoy."
+      ],
+      [
+       "Zelfs als het regent, gaan we naar het bos. (met de tegenwoordige tijd)",
+       "Aunque llueva, vamos al bosque."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na de pagina ‘Ik wil dat je …’"
+}

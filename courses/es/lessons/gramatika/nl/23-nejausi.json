@@ -1,0 +1,299 @@
+{
+ "id": "pageAccident",
+ "title": "Per ongeluk: vergeten, laten vallen",
+ "subtitle": "se me ha olvidado, se me cayó",
+ "intro": "Gebeurt er iets zonder dat je het wilt, dan zeg je in het Nederlands vaak ‘ik heb het laten vallen’. In het Spaans is het ding het onderwerp: het is ‘mij’ gevallen.",
+ "sections": [
+  {
+   "title": "‘Het is mij gevallen’, niet ‘ik heb het laten vallen’",
+   "b": [
+    {
+     "t": "text",
+     "s": "Je zegt *se*, dan *me, te, le* … (mij, jou, hem) en het werkwoord. Zo laat je zien dat iets per ongeluk gebeurde en dat niemand het wilde."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha caído el vaso.",
+       "Ik heb het glas laten vallen."
+      ],
+      [
+       "Se me ha olvidado la llave.",
+       "Ik ben de sleutel vergeten."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "caerse → *caído*",
+       "vallen"
+      ],
+      [
+       "olvidarse",
+       "vergeten"
+      ],
+      [
+       "romperse → *roto*",
+       "breken, kapotgaan"
+      ],
+      [
+       "quemarse",
+       "aanbranden, verbranden"
+      ],
+      [
+       "acabarse",
+       "opraken"
+      ],
+      [
+       "ocurrirse",
+       "in je opkomen"
+      ],
+      [
+       "ayer",
+       "gisteren"
+      ],
+      [
+       "las gafas",
+       "de bril"
+      ],
+      [
+       "el móvil",
+       "de mobiele telefoon"
+      ],
+      [
+       "el café",
+       "de koffie"
+      ],
+      [
+       "la idea",
+       "het idee, de gedachte"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hoe maak je deze vorm?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me ha caído*",
+       "ik heb het laten vallen"
+      ],
+      [
+       "*se te ha caído*",
+       "jij hebt het laten vallen"
+      ],
+      [
+       "*se le ha caído*",
+       "hij, zij heeft het laten vallen",
+       "ook ‘u’, als je *usted* zegt"
+      ],
+      [
+       "*se nos ha caído*",
+       "wij hebben het laten vallen"
+      ],
+      [
+       "*se os ha caído*",
+       "jullie hebben het laten vallen"
+      ],
+      [
+       "*se les ha caído*",
+       "zij hebben het laten vallen"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*se* verandert niet; *me, te, le* … verandert wel. De ontkenning *no* zet je helemaal vooraan: *No se me ha olvidado.* — Ik ben het niet vergeten."
+    },
+    {
+     "t": "text",
+     "s": "Het werkwoord richt zich naar het ding, niet naar de persoon. Eén ding — *ha*, meerdere dingen — *han*:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha roto el plato.",
+       "Ik heb per ongeluk het bord gebroken."
+      ],
+      [
+       "Se me han roto los platos.",
+       "Ik heb per ongeluk de borden gebroken."
+      ],
+      [
+       "Se te ha olvidado el gorro.",
+       "Je bent de muts vergeten."
+      ],
+      [
+       "¿Se os han olvidado las llaves?",
+       "Zijn jullie de sleutels vergeten?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Noem je de persoon, dan zet je er *a* voor, en *le* of *les* blijft staan:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "A María se le ha caído la cuchara.",
+       "María heeft de lepel laten vallen."
+      ],
+      [
+       "A los niños se les ha roto el trineo.",
+       "De slee van de kinderen is kapotgegaan."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gisteren: *se me cayó*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Voor wat gisteren of eerder gebeurde, gebruik je de verleden tijd waar *canté* bij hoort (pagina ‘De verleden tijd’):"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*se me cayó* — *se me cayeron*",
+       "ik liet het vallen",
+       "één ding — meerdere dingen"
+      ],
+      [
+       "*se me olvidó* — *se me olvidaron*",
+       "ik vergat het"
+      ],
+      [
+       "*se me rompió* — *se me rompieron*",
+       "ik brak het per ongeluk"
+      ],
+      [
+       "*se me quemó* — *se me quemaron*",
+       "ik liet het aanbranden"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer se me cayeron las gafas al agua.",
+       "Gisteren is mijn bril in het water gevallen."
+      ],
+      [
+       "El lunes se le olvidó el cuaderno.",
+       "Maandag vergat hij het schrift."
+      ],
+      [
+       "Ayer se nos quemó la sopa.",
+       "Gisteren hebben we de soep laten aanbranden."
+      ],
+      [
+       "A la abuela se le rompió el espejo.",
+       "Grootmoeder brak per ongeluk de spiegel."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nog drie veelgebruikte zinnen",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Se me ha acabado el café.",
+       "Mijn koffie is op."
+      ],
+      [
+       "Se me ha ocurrido una idea.",
+       "Er is een idee bij me opgekomen."
+      ],
+      [
+       "Se me olvidó llamar a Ana.",
+       "Ik ben vergeten Ana te bellen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In de laatste zin staat na *se me olvidó* het hele werkwoord: vergeten iets te doen."
+    }
+   ]
+  },
+  {
+   "title": "Pas op",
+   "b": [
+    {
+     "t": "text",
+     "s": "De volgorde is *se me*, niet *me se*."
+    },
+    {
+     "t": "text",
+     "s": "*He roto el plato.* betekent ‘ik heb het bord gebroken’: ik heb het gedaan. *Se me ha roto el plato.* betekent ‘ik heb per ongeluk het bord gebroken’: het overkwam me."
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ik heb per ongeluk het glas gebroken. (net)",
+       "Se me ha roto el vaso."
+      ],
+      [
+       "Vandaag ben ik het schrift vergeten.",
+       "Hoy se me ha olvidado el cuaderno."
+      ],
+      [
+       "Gisteren liet ze haar mobiele telefoon vallen.",
+       "Ayer se le cayó el móvil."
+      ],
+      [
+       "Ben je de sleutel vergeten? (vandaag)",
+       "¿Se te ha olvidado la llave?"
+      ],
+      [
+       "Onze melk is opgeraakt. (net)",
+       "Se nos ha acabado la leche."
+      ],
+      [
+       "Gisteren brak Luis per ongeluk zijn bril.",
+       "Ayer a Luis se le rompieron las gafas."
+      ],
+      [
+       "Ik heb de borden laten vallen. (net, per ongeluk)",
+       "Se me han caído los platos."
+      ],
+      [
+       "Gisteren liet ik het brood aanbranden.",
+       "Ayer se me quemó el pan."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na de pagina ‘De verleden tijd’"
+}

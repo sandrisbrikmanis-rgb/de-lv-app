@@ -1,0 +1,471 @@
+{
+ "id": "pageWish",
+ "title": "Ik wil dat je …",
+ "subtitle": "quiero que vengas",
+ "intro": "Als ik wil dat iemand anders iets doet, krijgt het tweede werkwoord in het Spaans een andere vorm. Die vorm heet *subjuntivo*; wij noemen hem de aanvoegende wijs.",
+ "sections": [
+  {
+   "title": "Kort overzicht",
+   "b": [
+    {
+     "t": "text",
+     "s": "Ik wil het zelf doen: het hele werkwoord. Ik wil dat een ander het doet: *que* + aanvoegende wijs."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Quiero cantar.",
+       "Ik wil zingen."
+      ],
+      [
+       "Quiero que cantes.",
+       "Ik wil dat je zingt."
+      ],
+      [
+       "Espero que estés bien.",
+       "Ik hoop dat het goed met je gaat."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Een deel van de vormen ken je al van de beleefde gebiedende wijs in les 7: *¡cante!*, *¡abra!*, *¡venga!*. Ook in de zinnen *¡Que estés sano!* en *¡No hables en voz baja!* staat deze vorm."
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "esperar",
+       "hopen (ook: wachten)"
+      ],
+      [
+       "necesitar",
+       "nodig hebben"
+      ],
+      [
+       "aconsejar",
+       "aanraden"
+      ],
+      [
+       "pedir",
+       "vragen, verzoeken"
+      ],
+      [
+       "pido, pide",
+       "ik vraag, hij vraagt"
+      ],
+      [
+       "importante",
+       "belangrijk"
+      ],
+      [
+       "es importante que",
+       "het is belangrijk dat"
+      ],
+      [
+       "mejor",
+       "beter"
+      ],
+      [
+       "es mejor que",
+       "het is beter dat"
+      ],
+      [
+       "la verdad",
+       "de waarheid"
+      ],
+      [
+       "el tiempo",
+       "de tijd"
+      ],
+      [
+       "mañana",
+       "morgen"
+      ],
+      [
+       "temprano",
+       "vroeg"
+      ],
+      [
+       "ir al médico",
+       "naar de dokter gaan"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Regelmatige vormen",
+   "b": [
+    {
+     "t": "text",
+     "s": "De uitgangen lijken van plaats te wisselen: werkwoorden op *-ar* krijgen *e*, werkwoorden op *-er* en *-ir* krijgen *a*. De vormen voor *yo* en *él / ella* zijn gelijk."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*cantar*",
+      "*comer*",
+      "*vivir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "tú",
+       "cantes",
+       "comas",
+       "vivas"
+      ],
+      [
+       "él / ella",
+       "cante",
+       "coma",
+       "viva"
+      ],
+      [
+       "nosotros",
+       "cantemos",
+       "comamos",
+       "vivamos"
+      ],
+      [
+       "vosotros",
+       "cantéis",
+       "comáis",
+       "viváis"
+      ],
+      [
+       "ellos / ellas",
+       "canten",
+       "coman",
+       "vivan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre quiere que los niños coman la sopa.",
+       "De moeder wil dat de kinderen de soep eten."
+      ],
+      [
+       "El profesor quiere que hablemos en voz alta.",
+       "De leraar wil dat we luid praten."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Soms verandert er een letter om de klank gelijk te houden: *llegar* → *llegue*, *buscar* → *busque*, *coger* → *coja*."
+    }
+   ]
+  },
+  {
+   "title": "Onregelmatige vormen",
+   "b": [
+    {
+     "t": "text",
+     "s": "Vaak helpt de vorm *yo* van de tegenwoordige tijd. Haal *-o* eraf en zet er *-a, -as, -a* … achter: *tengo* → *tenga*, *hago* → *haga*, *vengo* → *venga*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*tener*",
+      "*hacer*",
+      "*venir*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "tú",
+       "tengas",
+       "hagas",
+       "vengas"
+      ],
+      [
+       "él / ella",
+       "tenga",
+       "haga",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "tengamos",
+       "hagamos",
+       "vengamos"
+      ],
+      [
+       "vosotros",
+       "tengáis",
+       "hagáis",
+       "vengáis"
+      ],
+      [
+       "ellos / ellas",
+       "tengan",
+       "hagan",
+       "vengan"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "decir → *diga*",
+       "zeggen"
+      ],
+      [
+       "salir → *salga*",
+       "naar buiten gaan"
+      ],
+      [
+       "poner → *ponga*",
+       "neerzetten, neerleggen"
+      ],
+      [
+       "ver → *vea*",
+       "zien"
+      ],
+      [
+       "saber → *sepa*",
+       "weten, kunnen",
+       "deze moet je leren, hij volgt de regel niet"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "De vormen van *ser* en *ir* moet je leren. Let bij *estar* op het accentteken: *esté*, maar *estemos*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*ser*",
+      "*ir*",
+      "*estar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "tú",
+       "seas",
+       "vayas",
+       "estés"
+      ],
+      [
+       "él / ella",
+       "sea",
+       "vaya",
+       "esté"
+      ],
+      [
+       "nosotros",
+       "seamos",
+       "vayamos",
+       "estemos"
+      ],
+      [
+       "vosotros",
+       "seáis",
+       "vayáis",
+       "estéis"
+      ],
+      [
+       "ellos / ellas",
+       "sean",
+       "vayan",
+       "estén"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Werkwoorden op *-ar* en *-er* met *ie* en *ue* veranderen net als in de tegenwoordige tijd: *cerrar* → *cierre*, maar *cerremos*; *poder* → *pueda*, maar *podamos*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito que vengas mañana.",
+       "Het is voor mij nodig dat je morgen komt. (met *necesitar*)"
+      ],
+      [
+       "Quiero que seas feliz.",
+       "Ik wil dat je gelukkig bent."
+      ],
+      [
+       "La abuela quiere que Pablo vaya a la escuela.",
+       "Grootmoeder wil dat Pablo naar school gaat."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Na welke woorden gebruik je hem?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Na woorden waarmee je iets wilt, vraagt, aanraadt of hoopt, als iemand anders de tweede handeling doet."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*querer que*",
+       "willen dat"
+      ],
+      [
+       "*necesitar que*",
+       "nodig hebben dat"
+      ],
+      [
+       "*pedir que*",
+       "vragen of, verzoeken om"
+      ],
+      [
+       "*aconsejar que*",
+       "aanraden om"
+      ],
+      [
+       "*esperar que*",
+       "hopen dat"
+      ],
+      [
+       "*es importante que*",
+       "het is belangrijk dat"
+      ],
+      [
+       "*es mejor que*",
+       "het is beter dat"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Te pido que me ayudes.",
+       "Ik vraag je mij te helpen."
+      ],
+      [
+       "Te aconsejo que hables con el profesor.",
+       "Ik raad je aan met de leraar te praten."
+      ],
+      [
+       "Espero que Ana tenga tiempo.",
+       "Ik hoop dat Ana tijd heeft."
+      ],
+      [
+       "Es importante que estudies.",
+       "Het is belangrijk dat je leert."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Doet dezelfde persoon beide handelingen, dan gebruik je na *querer*, *necesitar* en *esperar* meestal het hele werkwoord: *Espero avanzar.* — Ik hoop vooruit te komen."
+    }
+   ]
+  },
+  {
+   "title": "Pas op",
+   "b": [
+    {
+     "t": "text",
+     "s": "Na *quiero* komt gewoon *que*, net als bij ‘ik wil dat’. *para que* (zodat) kan hier niet. Goed is *Quiero que vengas.*"
+    },
+    {
+     "t": "text",
+     "s": "Na *sé que* (ik weet dat) en *veo que* (ik zie dat) gebruik je de gewone tegenwoordige tijd: *Sé que vienes.* — Ik weet dat je komt."
+    },
+    {
+     "t": "text",
+     "s": "Na *decir* kan het allebei, maar de betekenis verandert:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mamá dice que Luis viene.",
+       "Mama zegt dat Luis komt."
+      ],
+      [
+       "Mamá dice que Luis venga.",
+       "Mama zegt dat Luis moet komen."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ik wil dat je een brief schrijft.",
+       "Quiero que escribas una carta."
+      ],
+      [
+       "Ik wil niet dat je naar buiten gaat.",
+       "No quiero que salgas."
+      ],
+      [
+       "Ik hoop dat grootvader gezond is.",
+       "Espero que el abuelo esté sano."
+      ],
+      [
+       "Het is voor mij nodig dat je het vandaag doet. (met *necesitar*)",
+       "Necesito que lo hagas hoy."
+      ],
+      [
+       "Ik raad je aan naar de dokter te gaan. (met *que*)",
+       "Te aconsejo que vayas al médico."
+      ],
+      [
+       "Het is beter dat de kinderen thuisblijven.",
+       "Es mejor que los niños se queden en casa."
+      ],
+      [
+       "María wil dat we vroeg komen.",
+       "María quiere que vengamos temprano."
+      ],
+      [
+       "Ik wil de waarheid zeggen.",
+       "Quiero decir la verdad."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na les 21"
+}

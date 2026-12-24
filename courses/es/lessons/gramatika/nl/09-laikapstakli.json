@@ -1,0 +1,389 @@
+{
+ "id": "pageWeather",
+ "title": "Het weer, honger en dorst",
+ "subtitle": "hace frío, llueve, tengo hambre",
+ "intro": "In het Nederlands zeg je ‘het is koud’ en ‘ik heb honger’. Voor het weer gebruikt het Spaans niet ‘zijn’, maar *hace* (het doet). Bij honger zeg je wel, net als in het Nederlands, *tengo* (ik heb).",
+ "sections": [
+  {
+   "title": "Drie manieren om het te zeggen",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "het is koud",
+       "*hace* + zelfstandig naamwoord: hoe het weer is"
+      ],
+      [
+       "*llueve*",
+       "het regent",
+       "één woord is genoeg"
+      ],
+      [
+       "*tengo hambre*",
+       "ik heb honger",
+       "*tener* + zelfstandig naamwoord: hoe iemand zich voelt"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy hace frío.",
+       "Vandaag is het koud."
+      ],
+      [
+       "Llueve mucho.",
+       "Het regent hard."
+      ],
+      [
+       "Tengo hambre.",
+       "Ik heb honger."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el frío",
+       "de kou"
+      ],
+      [
+       "el calor",
+       "de warmte, de hitte"
+      ],
+      [
+       "el sol",
+       "de zon"
+      ],
+      [
+       "el viento",
+       "de wind"
+      ],
+      [
+       "el tiempo",
+       "de tijd"
+      ],
+      [
+       "la niebla",
+       "de mist"
+      ],
+      [
+       "llover",
+       "regenen",
+       "*llueve* — het regent"
+      ],
+      [
+       "nevar",
+       "sneeuwen",
+       "*nieva* — het sneeuwt"
+      ],
+      [
+       "el invierno",
+       "de winter"
+      ],
+      [
+       "la nube",
+       "de wolk"
+      ],
+      [
+       "el hambre",
+       "de honger (in het Spaans vrouwelijk)"
+      ],
+      [
+       "la sed",
+       "de dorst"
+      ],
+      [
+       "el sueño",
+       "de slaap"
+      ],
+      [
+       "el miedo",
+       "de angst"
+      ],
+      [
+       "la prisa",
+       "de haast"
+      ],
+      [
+       "la razón",
+       "het gelijk; de reden"
+      ],
+      [
+       "frío, fría",
+       "koud"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*hace* — hoe het weer is",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hace frío*",
+       "het is koud"
+      ],
+      [
+       "*hace calor*",
+       "het is warm"
+      ],
+      [
+       "*hace sol*",
+       "de zon schijnt"
+      ],
+      [
+       "*hace viento*",
+       "het waait"
+      ],
+      [
+       "*hace buen tiempo*",
+       "het is mooi weer"
+      ],
+      [
+       "*hace mal tiempo*",
+       "het is slecht weer"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "De vorm *hace* verandert hier niet. *bueno* en *malo* verliezen vóór *tiempo* hun -o: *buen tiempo*, *mal tiempo*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Qué tiempo hace?",
+       "Wat voor weer is het?"
+      ],
+      [
+       "En verano hace mucho calor.",
+       "In de zomer is het heel warm."
+      ],
+      [
+       "Hoy hace sol, pero también hace viento.",
+       "Vandaag schijnt de zon, maar het waait ook."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*llueve*, *nieva*, *hay niebla*",
+   "b": [
+    {
+     "t": "text",
+     "s": "‘Regenen’ is *llover*, ‘sneeuwen’ is *nevar*. Over het weer gebruik je maar één vorm: *llueve* (het regent), *nieva* (het sneeuwt). Voor mist en wolken zeg je *hay*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llueve y los niños están en casa.",
+       "Het regent en de kinderen zijn thuis."
+      ],
+      [
+       "En enero nieva mucho.",
+       "In januari sneeuwt het veel."
+      ],
+      [
+       "Hay niebla en el bosque.",
+       "Het is mistig in het bos."
+      ],
+      [
+       "Hoy hay muchas nubes.",
+       "Vandaag zijn er veel wolken."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*tengo hambre* — ik heb honger",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*tener hambre*",
+       "honger hebben"
+      ],
+      [
+       "*tener sed*",
+       "dorst hebben"
+      ],
+      [
+       "*tener sueño*",
+       "slaap hebben"
+      ],
+      [
+       "*tener frío*",
+       "het koud hebben"
+      ],
+      [
+       "*tener calor*",
+       "het warm hebben"
+      ],
+      [
+       "*tener miedo*",
+       "bang zijn"
+      ],
+      [
+       "*tener prisa*",
+       "haast hebben"
+      ],
+      [
+       "*tener razón*",
+       "gelijk hebben"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Je vervoegt alleen *tener*: *tengo, tienes, tiene* … Het woord erachter verandert niet: een man, een vrouw en meerdere mensen zeggen hetzelfde."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños tienen hambre.",
+       "De kinderen hebben honger."
+      ],
+      [
+       "¿Tienes sed?",
+       "Heb je dorst?"
+      ],
+      [
+       "María tiene frío.",
+       "María heeft het koud."
+      ],
+      [
+       "Tenemos prisa.",
+       "Wij hebben haast."
+      ],
+      [
+       "Elena tiene razón.",
+       "Elena heeft gelijk."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "‘Heel’ of ‘erg’ is hier *mucho* of *mucha*, niet *muy*, want *frío*, *hambre*, *sed* zijn zelfstandige naamwoorden."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*mucho*",
+       "*frío, calor, sol, viento, sueño, miedo*"
+      ],
+      [
+       "*mucha*",
+       "*hambre, sed, prisa, razón*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo mucho sueño.",
+       "Ik heb heel erg slaap."
+      ],
+      [
+       "Pablo tiene mucha sed.",
+       "Pablo heeft erg veel dorst."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pas op",
+   "b": [
+    {
+     "t": "text",
+     "s": "‘Koud’ zeg je in het Spaans op drie manieren. Kijk wie het koud heeft of wat koud is:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En la montaña hace frío.",
+       "In de bergen is het koud. (het weer)"
+      ],
+      [
+       "Tengo frío.",
+       "Ik heb het koud. (iemand voelt de kou)"
+      ],
+      [
+       "La sopa está fría.",
+       "De soep is koud. (een ding)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*Soy frío* betekent niet ‘ik heb het koud’: je zegt het over iemand die koel is tegen anderen."
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Vandaag is het warm.",
+       "Hoy hace calor."
+      ],
+      [
+       "In de winter is het heel koud.",
+       "En invierno hace mucho frío."
+      ],
+      [
+       "Het regent en het waait.",
+       "Llueve y hace viento."
+      ],
+      [
+       "Ik heb erg veel honger.",
+       "Tengo mucha hambre."
+      ],
+      [
+       "Hebben jullie haast?",
+       "¿Tenéis prisa?"
+      ],
+      [
+       "Grootvader heeft slaap.",
+       "El abuelo tiene sueño."
+      ],
+      [
+       "Je hebt gelijk.",
+       "Tienes razón."
+      ],
+      [
+       "Het water is koud.",
+       "El agua está fría."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na les 20"
+}

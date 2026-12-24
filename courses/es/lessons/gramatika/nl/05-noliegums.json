@@ -1,0 +1,348 @@
+{
+ "id": "pageNegation",
+ "title": "Niemand, niets, nooit, ook niet",
+ "subtitle": "nadie, nada, nunca, tampoco",
+ "intro": "In het Spaans staan er vaak twee ontkenningen in één zin, waar het Nederlands er maar één heeft. Je moet alleen weten wanneer het woord ‘no’ nodig is.",
+ "sections": [
+  {
+   "title": "De belangrijkste woorden",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*nadie*",
+       "niemand",
+       "over mensen"
+      ],
+      [
+       "*nada*",
+       "niets",
+       "over dingen"
+      ],
+      [
+       "*nunca*",
+       "nooit"
+      ],
+      [
+       "*ninguno, ninguna*",
+       "geen (enkele), geen van",
+       "uit een bepaalde groep"
+      ],
+      [
+       "*tampoco*",
+       "ook niet"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No hay nadie en casa.",
+       "Er is niemand thuis."
+      ],
+      [
+       "No quiero nada.",
+       "Ik wil niets."
+      ],
+      [
+       "Luis no canta nunca.",
+       "Luis zingt nooit."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguien",
+       "iemand"
+      ],
+      [
+       "algo",
+       "iets"
+      ],
+      [
+       "también",
+       "ook"
+      ],
+      [
+       "todavía",
+       "nog"
+      ],
+      [
+       "ya no",
+       "niet meer"
+      ],
+      [
+       "todavía no",
+       "nog niet"
+      ],
+      [
+       "la carne",
+       "het vlees"
+      ],
+      [
+       "el tiempo",
+       "de tijd"
+      ],
+      [
+       "la verdad",
+       "de waarheid"
+      ],
+      [
+       "saber (yo sé)",
+       "weten (ik weet)"
+      ],
+      [
+       "conocer (yo conozco)",
+       "kennen (ik ken)"
+      ],
+      [
+       "mis",
+       "mijn (bij een meervoud)"
+      ],
+      [
+       "fumar",
+       "roken"
+      ],
+      [
+       "dormir",
+       "slapen"
+      ],
+      [
+       "el bebé",
+       "de baby"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wanneer heb je *no* nodig?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Staat *nadie, nada, nunca, ninguno* of *tampoco* achter het werkwoord, dan moet er *no* vóór het werkwoord. Staan ze vóór het werkwoord, dan gebruik je geen *no*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*No viene nadie.*",
+       "Er komt niemand.",
+       "*no* + werkwoord + *nadie*"
+      ],
+      [
+       "*Nadie viene.*",
+       "Niemand komt.",
+       "*nadie* + werkwoord, zonder *no*"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Nunca como carne.",
+       "Ik eet nooit vlees."
+      ],
+      [
+       "No como carne nunca.",
+       "Ik eet nooit vlees."
+      ],
+      [
+       "Nadie sabe la verdad.",
+       "Niemand weet de waarheid."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Als lijdend voorwerp staat *nada* (‘niets’) meestal achter het werkwoord: *No veo nada.* — Ik zie niets."
+    },
+    {
+     "t": "text",
+     "s": "In één zin kunnen ook meerdere van deze woorden staan: *Nunca dice nada.* — Hij zegt nooit iets."
+    }
+   ]
+  },
+  {
+   "title": "*nadie, nada, ninguno*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Is ‘niemand’ het lijdend of meewerkend voorwerp, dan zet je *a* voor *nadie*, net als bij andere personen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No conozco a nadie aquí.",
+       "Ik ken hier niemand."
+      ],
+      [
+       "No le digo nada a nadie.",
+       "Ik zeg tegen niemand iets."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*ninguno, ninguna* zeg je als het om een bepaalde groep gaat: geen van hen. Vóór een mannelijk zelfstandig naamwoord wordt het *ningún* (les 11)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ninguno de mis amigos fuma.",
+       "Geen van mijn vrienden rookt."
+      ],
+      [
+       "No conozco a ninguna de estas mujeres.",
+       "Ik ken geen van deze vrouwen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*nada* kan ook ‘helemaal niet’ betekenen: *No me gusta nada.* — Het bevalt mij helemaal niet."
+    }
+   ]
+  },
+  {
+   "title": "*también* en *tampoco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*también* — ook (wel), *tampoco* — ook niet. *también no* zeg je in deze betekenis niet."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No tengo tiempo. — Yo tampoco.",
+       "Ik heb geen tijd. — Ik ook niet."
+      ],
+      [
+       "Pablo no viene y Ana tampoco.",
+       "Pablo komt niet en Ana ook niet."
+      ],
+      [
+       "Yo tampoco lo sé.",
+       "Ik weet het ook niet."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Op een zin met *me gusta* antwoord je met *a mí también* of *a mí tampoco*, niet met *yo*, ook al zeg je in het Nederlands ‘ik ook’ of ‘ik ook niet’."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No me gusta esta sopa. — A mí tampoco.",
+       "Ik vind deze soep niet lekker. — Ik ook niet."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*todavía no* en *ya no*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*todavía no*",
+       "nog niet",
+       "het is nog niet begonnen of gebeurd"
+      ],
+      [
+       "*ya no*",
+       "niet meer",
+       "vroeger wel, nu niet"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El bebé todavía no habla.",
+       "De baby praat nog niet."
+      ],
+      [
+       "El abuelo ya no trabaja.",
+       "Grootvader werkt niet meer."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pas op",
+   "b": [
+    {
+     "t": "text",
+     "s": "In het Nederlands heeft ‘er komt niemand’ maar één ontkenning. In het Spaans is *No viene nadie* met twee ontkenningen goed, maar *Nadie no viene* is in deze betekenis fout. Begin je met ‘niemand’, dan zeg je *Nadie viene*."
+    },
+    {
+     "t": "text",
+     "s": "In een ontkennende zin veranderen ‘iemand’ en ‘iets’: *alguien* → *nadie*, *algo* → *nada*. *¿Ves algo? — No, no veo nada.* — Zie je iets? — Nee, ik zie niets."
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Er is niemand op het erf.",
+       "No hay nadie en el patio."
+      ],
+      [
+       "Zij rookt nooit. (begin met *nunca*)",
+       "Nunca fuma."
+      ],
+      [
+       "Ik doe vandaag niets.",
+       "Hoy no hago nada."
+      ],
+      [
+       "Niemand werkt. (begin met *nadie*)",
+       "Nadie trabaja."
+      ],
+      [
+       "Ik help niemand.",
+       "No ayudo a nadie."
+      ],
+      [
+       "María wil niet zingen. Ik ook niet.",
+       "María no quiere cantar. Yo tampoco."
+      ],
+      [
+       "De kinderen slapen nog niet.",
+       "Los niños todavía no duermen."
+      ],
+      [
+       "Wij wonen hier niet meer.",
+       "Ya no vivimos aquí."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na les 20"
+}

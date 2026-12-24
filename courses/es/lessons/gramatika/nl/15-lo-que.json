@@ -1,0 +1,267 @@
+{
+ "id": "pageLoQue",
+ "title": "Die, dat en wat",
+ "subtitle": "que, lo que, quien",
+ "intro": "Met deze woorden voeg je nog een deel aan een zin toe: het boek dat ik lees; wat jij zegt; de vriend met wie ik praat.",
+ "sections": [
+  {
+   "title": "Kort overzicht",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*que*",
+       "die, dat",
+       "na een zelfstandig naamwoord: *el libro que…*"
+      ],
+      [
+       "*lo que*",
+       "wat, dat wat",
+       "als er geen zelfstandig naamwoord is"
+      ],
+      [
+       "*con quien*, *a quien*",
+       "met wie, aan wie",
+       "over een persoon, na een voorzetsel"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El libro que leo es largo.",
+       "Het boek dat ik lees, is lang."
+      ],
+      [
+       "Lo que dices es interesante.",
+       "Wat je zegt, is interessant."
+      ],
+      [
+       "La niña con quien juego es mi prima.",
+       "Het meisje met wie ik speel, is mijn nicht."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "interesante",
+       "interessant"
+      ],
+      [
+       "la verdad",
+       "de waarheid"
+      ],
+      [
+       "entender",
+       "begrijpen"
+      ],
+      [
+       "no entiendo",
+       "ik begrijp het niet"
+      ],
+      [
+       "todo",
+       "alles"
+      ],
+      [
+       "la película",
+       "de film"
+      ],
+      [
+       "la ropa",
+       "de kleren"
+      ],
+      [
+       "necesitar",
+       "nodig hebben"
+      ],
+      [
+       "necesito",
+       "ik heb nodig"
+      ],
+      [
+       "oír (oigo)",
+       "horen (ik hoor)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*que* — die, dat",
+   "b": [
+    {
+     "t": "text",
+     "s": "*que* verandert niet. Je hoeft dus niet te kiezen zoals tussen ‘die’ en ‘dat’: het past bij mannelijk en vrouwelijk, bij enkelvoud en meervoud, bij mensen en dingen."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La niña que canta es mi hermana.",
+       "Het meisje dat zingt, is mijn zus."
+      ],
+      [
+       "El hombre que vive aquí es carpintero.",
+       "De man die hier woont, is schrijnwerker."
+      ],
+      [
+       "Las manzanas que están en la cesta son rojas.",
+       "De appels die in de mand liggen, zijn rood."
+      ],
+      [
+       "La película que vemos es muy larga.",
+       "De film die we kijken, is heel lang."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*que* is ook het voegwoord ‘dat’: *Ana dice que está enferma.* — Ana zegt dat ze ziek is."
+    }
+   ]
+  },
+  {
+   "title": "*lo que* — wat, dat wat",
+   "b": [
+    {
+     "t": "text",
+     "s": "*lo que* gebruik je als je het ding niet bij naam noemt. In het Nederlands is ‘wat’ genoeg, maar in het Spaans hoort *lo* erbij."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No entiendo lo que dices.",
+       "Ik begrijp niet wat je zegt."
+      ],
+      [
+       "Lo que hay en la cesta es para ti.",
+       "Wat er in de mand zit, is voor jou."
+      ],
+      [
+       "Esto es lo que necesito.",
+       "Dit is wat ik nodig heb."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*todo lo que* — alles wat. *lo que más me gusta* — wat ik het leukst vind."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Todo lo que dice Pablo es verdad.",
+       "Alles wat Pablo zegt, is waar."
+      ],
+      [
+       "Lo que más me gusta es cantar.",
+       "Wat ik het liefst doe, is zingen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In teksten kun je ook *aquello que* tegenkomen. De betekenis is dezelfde, maar het klinkt plechtiger."
+    }
+   ]
+  },
+  {
+   "title": "*con quien* — met wie",
+   "b": [
+    {
+     "t": "text",
+     "s": "Na een voorzetsel (*con*, *a*, *para*, *de*) kun je voor een persoon *quien* zeggen, voor meerdere personen *quienes*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El hombre con quien hablo es el profesor.",
+       "De man met wie ik praat, is de leraar."
+      ],
+      [
+       "La señora a quien ayudo es mi tía.",
+       "De mevrouw die ik help, is mijn tante."
+      ],
+      [
+       "Los amigos con quienes juego viven en esta calle.",
+       "De vrienden met wie ik speel, wonen in deze straat."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In een gesprek zegt men vaak ook *con el que*, *con la que*: *el hombre con el que hablo*. Zo zeg je het ook bij dingen, waar *quien* niet past: *la pala con la que cavo* — de spade waarmee ik spit."
+    }
+   ]
+  },
+  {
+   "title": "Pas op",
+   "b": [
+    {
+     "t": "text",
+     "s": "Zonder voorzetsel zeg je voor een persoon *que*, niet *quien*. Zo is het ook in het Nederlands: ‘die’, maar ‘met wie’. *el hombre que habla* — de man die praat."
+    },
+    {
+     "t": "text",
+     "s": "In het Nederlands zet je vaak een komma aan het einde van zo’n deel: ‘Het boek dat ik lees, is lang.’ In het Spaans komt er geen komma als dit deel uitlegt om welke persoon of welk ding het gaat: *El libro que leo es largo.*"
+    },
+    {
+     "t": "text",
+     "s": "In een vraag staat een accentteken: *¿Qué lees?* — Wat lees je? Verbind je delen van een zin, dan staat er geen accentteken: *el libro que lees* — het boek dat je leest."
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "De jongen die rent, is mijn broer.",
+       "El niño que corre es mi hermano."
+      ],
+      [
+       "Het brood dat grootmoeder koopt, smaakt goed.",
+       "El pan que compra la abuela está bueno."
+      ],
+      [
+       "Wat je doet, is heel goed.",
+       "Lo que haces está muy bien."
+      ],
+      [
+       "Ik hoor niet wat de leraar zegt.",
+       "No oigo lo que dice el profesor."
+      ],
+      [
+       "Alles wat er in de kast ligt, is oud.",
+       "Todo lo que hay en el armario es viejo."
+      ],
+      [
+       "De vriendin met wie ik praat, is Ana.",
+       "La amiga con quien hablo es Ana."
+      ],
+      [
+       "De kleren die op de stoel liggen, zijn vies.",
+       "La ropa que está en la silla está sucia."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na les 21"
+}

@@ -1,0 +1,381 @@
+{
+ "id": "pageReflexive",
+ "title": "Werkwoorden met en zonder se",
+ "subtitle": "levantar — levantarse, ir — irse",
+ "intro": "In het Nederlands zeg je ‘wassen’ en ‘zich wassen’. Zo zet het Spaans een klein woordje bij veel meer werkwoorden, en soms verandert ook de betekenis.",
+ "sections": [
+  {
+   "title": "Een ander of jezelf?",
+   "b": [
+    {
+     "t": "text",
+     "s": "Zonder *se* doet iemand iets met een andere persoon of een ding. Met *se* gebeurt het met hemzelf."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Levanto la silla.",
+       "Ik til de stoel op."
+      ],
+      [
+       "Me levanto.",
+       "Ik sta op."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Het woordje verandert mee met de persoon: *me, te, se, nos, os, se* (les 8). In het woordenboek staat *levantarse*, maar in een zin zeg je *me levanto, te levantas*."
+    }
+   ]
+  },
+  {
+   "title": "Woordjes",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "despertar → *despierto*",
+       "wekken, wakker maken"
+      ],
+      [
+       "acostar → *acuesto*",
+       "naar bed brengen"
+      ],
+      [
+       "lavar",
+       "wassen"
+      ],
+      [
+       "vestir → *visto*",
+       "aankleden"
+      ],
+      [
+       "dormir → *duermo*",
+       "slapen"
+      ],
+      [
+       "parecer",
+       "lijken, eruitzien"
+      ],
+      [
+       "el café",
+       "het café (ook: de koffie)"
+      ],
+      [
+       "cansado, cansada",
+       "moe"
+      ],
+      [
+       "temprano",
+       "vroeg"
+      ],
+      [
+       "tarde",
+       "laat"
+      ],
+      [
+       "siempre",
+       "altijd"
+      ],
+      [
+       "su",
+       "zijn, haar"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Optillen — opstaan",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*levantar* — *levantarse*",
+       "optillen — opstaan"
+      ],
+      [
+       "*sentar* — *sentarse*",
+       "laten plaatsnemen, neerzetten — gaan zitten"
+      ],
+      [
+       "*despertar* — *despertarse*",
+       "wekken — wakker worden"
+      ],
+      [
+       "*acostar* — *acostarse*",
+       "naar bed brengen — naar bed gaan"
+      ],
+      [
+       "*lavar* — *lavarse*",
+       "wassen — zich wassen"
+      ],
+      [
+       "*vestir* — *vestirse*",
+       "aankleden — zich aankleden"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La madre despierta a los niños.",
+       "De moeder wekt de kinderen."
+      ],
+      [
+       "Los niños se despiertan.",
+       "De kinderen worden wakker."
+      ],
+      [
+       "Acostamos a la niña.",
+       "Wij brengen het meisje naar bed."
+      ],
+      [
+       "Nos acostamos tarde.",
+       "Wij gaan laat naar bed."
+      ],
+      [
+       "Lavo el coche.",
+       "Ik was de auto."
+      ],
+      [
+       "Me lavo las manos.",
+       "Ik was mijn handen."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Met *se* kun je ook zeggen dat er met een ding iets vanzelf lijkt te gebeuren:"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana abre la puerta.",
+       "Ana doet de deur open."
+      ],
+      [
+       "La puerta se abre.",
+       "De deur gaat open."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Een andere betekenis",
+   "b": [
+    {
+     "t": "text",
+     "s": "Deze paren kun je het best een voor een leren: met *se* is de betekenis anders."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*llamar* — *llamarse*",
+       "roepen, bellen — heten"
+      ],
+      [
+       "*ir* — *irse*",
+       "gaan — weggaan"
+      ],
+      [
+       "*dormir* — *dormirse*",
+       "slapen — in slaap vallen"
+      ],
+      [
+       "*poner* — *ponerse*",
+       "neerleggen — aantrekken, opzetten"
+      ],
+      [
+       "*quedar con* — *quedarse*",
+       "afspreken met — blijven"
+      ],
+      [
+       "*parecer* — *parecerse a*",
+       "eruitzien, lijken — lijken op"
+      ]
+     ]
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*irse*",
+      "*dormirse*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "me voy",
+       "me duermo"
+      ],
+      [
+       "tú",
+       "te vas",
+       "te duermes"
+      ],
+      [
+       "él / ella",
+       "se va",
+       "se duerme"
+      ],
+      [
+       "nosotros",
+       "nos vamos",
+       "nos dormimos"
+      ],
+      [
+       "vosotros",
+       "os vais",
+       "os dormís"
+      ],
+      [
+       "ellos / ellas",
+       "se van",
+       "se duermen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Llamo a mi hermana.",
+       "Ik bel mijn zus."
+      ],
+      [
+       "Mi hermana se llama Elena.",
+       "Mijn zus heet Elena."
+      ],
+      [
+       "Voy a la escuela.",
+       "Ik ga naar school."
+      ],
+      [
+       "Ya es tarde, me voy.",
+       "Het is al laat, ik ga weg."
+      ],
+      [
+       "El abuelo duerme.",
+       "Grootvader slaapt."
+      ],
+      [
+       "El abuelo se duerme en el sofá.",
+       "Grootvader valt op de bank in slaap."
+      ],
+      [
+       "Pongo el gorro en la mesa.",
+       "Ik leg de muts op de tafel."
+      ],
+      [
+       "Me pongo el gorro.",
+       "Ik zet de muts op."
+      ],
+      [
+       "Hoy quedo con Pablo en el café.",
+       "Vandaag spreek ik met Pablo af in het café."
+      ],
+      [
+       "Hoy me quedo en casa.",
+       "Vandaag blijf ik thuis."
+      ],
+      [
+       "Luis parece cansado.",
+       "Luis ziet er moe uit."
+      ],
+      [
+       "Luis se parece a su padre.",
+       "Luis lijkt op zijn vader."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*comer* en *comerse*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Bij *comer* en *beber* laat het woordje *se* zien dat iemand alles opeet of opdrinkt. Je gebruikt het als je zegt wat of hoeveel."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Pablo come pan.",
+       "Pablo eet brood."
+      ],
+      [
+       "Pablo se come todo el pan.",
+       "Pablo eet al het brood op."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Pas op",
+   "b": [
+    {
+     "t": "text",
+     "s": "*se* is niet altijd ‘zich’. In het Nederlands hebben ‘blijven’ (*quedarse*) en ‘in slaap vallen’ (*dormirse*) geen ‘zich’, maar in het Spaans wel *se*. Zonder *se* zijn bijvoorbeeld *jugar* (spelen), *estudiar* (leren) en *volver* (terugkomen)."
+    },
+    {
+     "t": "text",
+     "s": "Ook bij het hele werkwoord verandert het woordje mee met de persoon: *Quiero irme.* — Ik wil weggaan. *Tienes que levantarte.* — Je moet opstaan."
+    }
+   ]
+  },
+  {
+   "title": "Vertaal",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Ik word vroeg wakker.",
+       "Me despierto temprano."
+      ],
+      [
+       "De vader wekt Elena.",
+       "El padre despierta a Elena."
+      ],
+      [
+       "Hoe heet je?",
+       "¿Cómo te llamas?"
+      ],
+      [
+       "Wij gaan weg.",
+       "Nos vamos."
+      ],
+      [
+       "Het kind valt in slaap.",
+       "El niño se duerme."
+      ],
+      [
+       "Blijf je vandaag thuis?",
+       "¿Te quedas hoy en casa?"
+      ],
+      [
+       "Ana wast de hond.",
+       "Ana lava al perro."
+      ],
+      [
+       "Hij gaat altijd bij het raam zitten.",
+       "Siempre se sienta junto a la ventana."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Aanbevolen na les 21"
+}
