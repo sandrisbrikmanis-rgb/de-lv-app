@@ -5,3 +5,5 @@ Citus failus neaiztiec; palīgfailus tikai `/tmp/<l>-<pirmais fails>/`; git un a
 Šaubas un pamanītās avota kļūdas ieraksti `/home/claude/w/kt/<l>/saubas-<grupa>.txt` (pārbaudītājs to izlasīs). Atbildē TIKAI 1–2 rindas: grupa, kartīšu skaits, KĻŪDAS skaits, īstas avota kļūdas.
 
 Partiju grupas: G1 = paraugs, us-paraugs, k-01…k-03 + us; G2 = k-04…06 + us; G3 = k-07…09 + us; G4 = k-10…12 + us; G5 = k-13…15 + us; G6 = k-16…18 + us; G7 = k-19…21 + us; G8 = k-22…24 + us; G9 = k-25…27 + us, us-papildus.
+
+- Tīmekli (WebFetch, WebSearch, curl) NELIETO: šaubīgo pieraksti šaubu failā.

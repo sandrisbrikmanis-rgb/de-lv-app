@@ -13,3 +13,5 @@ Rezultāts: `/home/claude/w/kt/<l>/rev/<fails>.tsv`, tabulatoru atdalīts, viena
 Ja ir fails `/home/claude/w/kt/<l>/saubas-<grupa>.txt`, izskati tulkotāja šaubas. Git un apakšaģentus nelieto. Atbildē TIKAI 1–3 rindas: izlasīto kartīšu skaits, A un B kopā, vienveidīgas kļūdas, ja ir.
 Partiju grupas G1–G9: sk. `cards/UZDEVUMS-tulkotajam.md`. Palīgfailus raksti tikai mapē `/tmp/rev-<l>-<grupa>/`. Meklē arī vienveidīgas kļūdas, kas atkārtojas visos failos (piem., vāciski trūka „zu” aiz „bedeutet, …”), un atbildē tās nosauc.
 X/T/I rindas tulkotāji parasti pārlasa mazāk, tāpēc tās skati īpaši rūpīgi.
+
+- Tīmekli (WebFetch, WebSearch, curl) NELIETO: šaubīgo pieraksti šaubu failā.
