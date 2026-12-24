@@ -345,7 +345,7 @@ X I formelt sprog betyder *in my capacity as* at du handler i din _egenskab_ af 
 E Salen har en _kapacitet_ på 500 personer.
 E Børn har en stor _evne_ til at lære.
 E Jeg er her i min _egenskab_ af leder.
-E Denne flaskes _kapacitet_ er en liter.
+E Denne flaske har en _kapacitet_ på en liter.
 E Stadionet var _fyldt til sidste plads_.
 C evne, færdighed = Hun har evnen til at bevare roen.
 C størrelse = Hvilken størrelse er disse sko?
@@ -435,7 +435,7 @@ E Denne sofa kan _omdannes_ til en seng.
 C ændre; skifte = Jeg vil gerne skifte frisure.
 C veksle, bytte = Hvor kan jeg veksle penge?
 C oversætte = Kan du oversætte dette brev?
-T Hvis der står en bygning, en fil eller et tal efter *convert*, betyder det _omdanne_. Hvis det handler om religion, betyder det _omvende_.
+T Hvis der står en bygning, en fil eller et tal efter *convert*, betyder det _omdanne_ eller _omregne_. Hvis det handler om religion, betyder det _omvende_.
 T Substantivet *a convert* er en person der er _konverteret_ til en anden tro.
 I I verbet ligger trykket på anden stavelse, i substantivet *a convert* på den første.
 I Om religion bruger man *to*, ikke »into«: *convert to Buddhism*.
@@ -708,7 +708,7 @@ C del = Det er den bedste del af filmen.
 C stykke = Vil du have et stykke kage?
 C atom = Alt består af atomer.
 T I ordet er der *part* — del. *Particle* er en ganske lille del, altså en _partikel_.
-T Hvis teksten handler om luft, støv eller fysik, er det en lille del. Hvis den handler om ord og sætninger, er det en grammatisk _partikel_.
+T Hvis teksten handler om luft, støv eller fysik, er det en lille _partikel_. Hvis den handler om ord og sætninger, er det en grammatisk _partikel_.
 I Et stykke kage eller brød kalder man ikke *particle*. Sig *a piece* eller *a bit*.
 I En _partikel_ efter verbet kan ændre betydningen helt: *turn on* og *turn off* er modsætninger.
 
@@ -738,12 +738,12 @@ E Hun har meget _forfinede_ manerer.
 E _Raffineret_ olie lugter næsten ikke af noget.
 E Restauranten er lille, men _forfinet_.
 E Fabrikken sælger _raffineret_ salt.
-C rå, ubearbejdet = Kødet er stadig råt.
+C rå, ubearbejdet = Dette kød er stadig råt.
 C elegant = Sikke en elegant kjole!
 C uforskammet, uhøflig = Vær ikke uhøflig over for tjeneren.
 T I begge betydninger er det grove fjernet: Sukkeret er _raffineret_, mennesket er _forfinet_.
 T En fabrik hvor man _raffinerer_ olie, hedder *refinery*.
-I *Refined* betyder ikke _snedig_. Det hedder *cunning* eller *sly*.
+I *Refined* betyder ikke »snedig«. Det hedder *cunning* eller *sly*.
 I Om ting der er vasket og rene, siger man *clean*, ikke *refined*.
 
 @ reference | Henvisning • Anbefaling (til et job) • Opslag
