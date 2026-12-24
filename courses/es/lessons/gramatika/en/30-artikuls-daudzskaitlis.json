@@ -1,0 +1,409 @@
+{
+ "id": "pageArticlePlural",
+ "title": "The article and the plural",
+ "subtitle": "el lunes, en casa, las gafas",
+ "intro": "You already know the basics of the article. Here are cases where the article changes the meaning or is not needed, and words with an unusual plural.",
+ "sections": [
+  {
+   "title": "A short overview",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El lunes tengo un examen.",
+       "On Monday I have an exam."
+      ],
+      [
+       "Los lunes trabajo en casa.",
+       "On Mondays I work at home."
+      ],
+      [
+       "Tenemos dos paraguas.",
+       "We have two umbrellas."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Words",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "el lunes",
+       "Monday, on Monday"
+      ],
+      [
+       "el martes",
+       "Tuesday, on Tuesday"
+      ],
+      [
+       "el viernes",
+       "Friday, on Friday"
+      ],
+      [
+       "el sábado",
+       "Saturday, on Saturday"
+      ],
+      [
+       "el domingo",
+       "Sunday, on Sunday"
+      ],
+      [
+       "el fin de semana",
+       "the weekend"
+      ],
+      [
+       "el paraguas",
+       "the umbrella"
+      ],
+      [
+       "el cumpleaños",
+       "the birthday"
+      ],
+      [
+       "las gafas",
+       "the glasses"
+      ],
+      [
+       "los pantalones",
+       "the trousers"
+      ],
+      [
+       "las tijeras",
+       "the scissors"
+      ],
+      [
+       "los deberes",
+       "the homework"
+      ],
+      [
+       "las vacaciones",
+       "the holiday, the holidays"
+      ],
+      [
+       "la gente",
+       "people"
+      ],
+      [
+       "el autobús",
+       "the bus"
+      ],
+      [
+       "necesitar",
+       "to need"
+      ],
+      [
+       "esperar",
+       "to wait for"
+      ],
+      [
+       "los abuelos",
+       "the grandparents"
+      ],
+      [
+       "mi, mis",
+       "my (one thing); my (several things)"
+      ],
+      [
+       "nuevo, nueva",
+       "new"
+      ],
+      [
+       "caro, cara",
+       "expensive"
+      ],
+      [
+       "el miércoles",
+       "Wednesday, on Wednesday"
+      ],
+      [
+       "el jueves",
+       "Thursday, on Thursday"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*el lunes* and *los lunes*",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lunes*",
+       "on Monday",
+       "one particular Monday"
+      ],
+      [
+       "*los lunes*",
+       "on Mondays",
+       "every Monday"
+      ],
+      [
+       "*el sábado — los sábados*",
+       "on Saturday — on Saturdays"
+      ],
+      [
+       "*el fin de semana — los fines de semana*",
+       "at the weekend — at weekends"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El domingo vamos al lago.",
+       "On Sunday we’re going to the lake."
+      ],
+      [
+       "Los domingos comemos con los abuelos.",
+       "On Sundays we eat with our grandparents."
+      ],
+      [
+       "Hoy es martes.",
+       "Today is Tuesday."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "English says “on Monday”, but in Spanish you don’t use *en* here: the article is enough. If you say what day it is today, there is no article: *Hoy es martes.*"
+    }
+   ]
+  },
+  {
+   "title": "When there is no article",
+   "b": [
+    {
+     "t": "text",
+     "s": "When *casa* means “home”, there is usually no article after *en*, *a* and *de*: *en casa* — at home, *a casa* — home (going there), *de casa* — from home."
+    },
+    {
+     "t": "text",
+     "s": "After *ser* a profession usually has no article, although English says “a teacher”. If you also say what the person is like, use *un* or *una*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Los niños están en casa.",
+       "The children are at home."
+      ],
+      [
+       "Soy profesor.",
+       "I’m a teacher. (a woman says *profesora*)"
+      ],
+      [
+       "Mi hermana es médica.",
+       "My sister is a doctor."
+      ],
+      [
+       "Luis es un profesor muy bueno.",
+       "Luis is a very good teacher."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "When you need the article: talking about things in general",
+   "b": [
+    {
+     "t": "text",
+     "s": "If you talk about something in general — all coffee, all dogs — Spanish uses *el, la, los, las*, although English has no article here. It is the same after *me gusta*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Me gusta el café.",
+       "I like coffee."
+      ],
+      [
+       "El café es caro.",
+       "Coffee is expensive."
+      ],
+      [
+       "A los gatos les gusta la leche.",
+       "Cats like milk."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "If you mean an indefinite amount, there is usually no article: *Bebo café.* — I’m drinking coffee."
+    }
+   ]
+  },
+  {
+   "title": "No change in the plural",
+   "b": [
+    {
+     "t": "text",
+     "s": "If a word ends in *-s* and the last syllable is not stressed, the singular and the plural are usually the same. The article shows whether you mean one or several."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el paraguas — los paraguas*",
+       "umbrella — umbrellas"
+      ],
+      [
+       "*el cumpleaños — los cumpleaños*",
+       "birthday — birthdays"
+      ],
+      [
+       "*el viernes — los viernes*",
+       "Friday — Fridays"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "It is the same with *lunes, martes, miércoles* and *jueves*. But: *el sábado — los sábados*, *el domingo — los domingos*."
+    },
+    {
+     "t": "text",
+     "s": "If the last syllable is stressed, add *-es*: *el autobús — los autobuses* (bus — buses), *el mes — los meses* (month — months)."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El paraguas es negro.",
+       "The umbrella is black."
+      ],
+      [
+       "Los paraguas están en el armario.",
+       "The umbrellas are in the cupboard."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Usually in the plural",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*las gafas*",
+       "the glasses"
+      ],
+      [
+       "*los pantalones*",
+       "the trousers",
+       "you will also hear *el pantalón*"
+      ],
+      [
+       "*las tijeras*",
+       "the scissors"
+      ],
+      [
+       "*los deberes*",
+       "the homework"
+      ],
+      [
+       "*las vacaciones*",
+       "the holiday, the holidays"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Necesito unas tijeras.",
+       "I need some scissors."
+      ],
+      [
+       "Estos pantalones son nuevos.",
+       "These trousers are new."
+      ],
+      [
+       "Hoy no tengo deberes.",
+       "I have no homework today."
+      ],
+      [
+       "Las vacaciones son en verano.",
+       "The holidays are in summer."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "One pair of glasses is *unas gafas*, but two pairs are usually *dos pares de gafas*."
+    }
+   ]
+  },
+  {
+   "title": "Watch out",
+   "b": [
+    {
+     "t": "text",
+     "s": "*la gente* means “people”, but in Spanish it is singular. The verb is singular too, although English says “people are”."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La gente canta en la calle.",
+       "People are singing in the street."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Translate",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "On Tuesday I’m going to the doctor.",
+       "El martes voy al médico."
+      ],
+      [
+       "On Saturdays we go to the forest.",
+       "Los sábados vamos al bosque."
+      ],
+      [
+       "Today is Friday.",
+       "Hoy es viernes."
+      ],
+      [
+       "My grandfather is a gardener.",
+       "Mi abuelo es jardinero."
+      ],
+      [
+       "I like milk.",
+       "Me gusta la leche."
+      ],
+      [
+       "Where are my glasses?",
+       "¿Dónde están mis gafas?"
+      ],
+      [
+       "These umbrellas are new.",
+       "Estos paraguas son nuevos."
+      ],
+      [
+       "People are waiting for the bus. (with *la gente*)",
+       "La gente espera el autobús."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommended after lesson 20"
+}

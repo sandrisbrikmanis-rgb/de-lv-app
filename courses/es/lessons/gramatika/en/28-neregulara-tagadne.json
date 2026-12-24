@@ -1,0 +1,588 @@
+{
+ "id": "pageIrregularPresent",
+ "title": "I know, I hear, I see: the irregular present",
+ "subtitle": "sé, oigo, veo, traigo, conduzco",
+ "intro": "Some common verbs have unusual forms in the present tense. Most often only the form for *yo* (“I”) is unusual.",
+ "sections": [
+  {
+   "title": "A short overview",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "No sé.",
+       "I don’t know."
+      ],
+      [
+       "No oigo nada.",
+       "I can’t hear anything."
+      ],
+      [
+       "Veo el río.",
+       "I can see the river."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "You already know several *yo* forms like these:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*hago, pongo, salgo*",
+       "I do, I put, I go out",
+       "the other forms are regular"
+      ],
+      [
+       "*tengo, vengo, digo*",
+       "I have, I come, I say",
+       "others change too: *tienes, vienes, dices*"
+      ],
+      [
+       "*doy, voy, estoy, soy*",
+       "I give, I go, I am (*estar*), I am (*ser*)",
+       "they end in *-oy*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "On this page you will learn three more groups: only the *yo* form (*sé, veo, traigo*), *-zco* (*conduzco*) and *-y-* (*huyo, oyes*). At the end there are two separate verbs: *oler* and *reír*."
+    }
+   ]
+  },
+  {
+   "title": "Words",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "saber",
+       "to know; to know how to"
+      ],
+      [
+       "ver",
+       "to see; to watch"
+      ],
+      [
+       "traer",
+       "to bring"
+      ],
+      [
+       "caer, caerse",
+       "to fall, to fall down"
+      ],
+      [
+       "conocer",
+       "to know, to be acquainted with"
+      ],
+      [
+       "conducir",
+       "to drive"
+      ],
+      [
+       "traducir",
+       "to translate"
+      ],
+      [
+       "ofrecer",
+       "to offer"
+      ],
+      [
+       "agradecer",
+       "to be grateful, to thank (for something)"
+      ],
+      [
+       "huir",
+       "to run away, to flee"
+      ],
+      [
+       "construir",
+       "to build"
+      ],
+      [
+       "oír",
+       "to hear"
+      ],
+      [
+       "oler",
+       "to smell"
+      ],
+      [
+       "reír, reírse",
+       "to laugh"
+      ],
+      [
+       "la cena",
+       "the dinner"
+      ],
+      [
+       "la televisión",
+       "the television"
+      ],
+      [
+       "la cama",
+       "the bed"
+      ],
+      [
+       "a veces",
+       "sometimes"
+      ],
+      [
+       "nada",
+       "nothing"
+      ],
+      [
+       "tu",
+       "your"
+      ],
+      [
+       "mi",
+       "my"
+      ],
+      [
+       "el ruido",
+       "the noise"
+      ],
+      [
+       "el ratón",
+       "the mouse"
+      ],
+      [
+       "el vecino",
+       "the neighbour"
+      ],
+      [
+       "nadar",
+       "to swim"
+      ],
+      [
+       "la ayuda",
+       "the help"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Only the *yo* form is unusual",
+   "b": [
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*saber*",
+      "*ver*",
+      "*traer*",
+      "*caer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "sé",
+       "veo",
+       "traigo",
+       "caigo"
+      ],
+      [
+       "tú",
+       "sabes",
+       "ves",
+       "traes",
+       "caes"
+      ],
+      [
+       "él / ella",
+       "sabe",
+       "ve",
+       "trae",
+       "cae"
+      ],
+      [
+       "nosotros",
+       "sabemos",
+       "vemos",
+       "traemos",
+       "caemos"
+      ],
+      [
+       "vosotros",
+       "sabéis",
+       "veis",
+       "traéis",
+       "caéis"
+      ],
+      [
+       "ellos / ellas",
+       "saben",
+       "ven",
+       "traen",
+       "caen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé nadar.",
+       "I can swim. (I know how to)"
+      ],
+      [
+       "No sé quién canta.",
+       "I don’t know who is singing."
+      ],
+      [
+       "No veo mucho la televisión.",
+       "I don’t watch much television."
+      ],
+      [
+       "Traigo pan para la cena.",
+       "I’m bringing bread for dinner."
+      ],
+      [
+       "A veces me caigo de la cama.",
+       "Sometimes I fall out of bed."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*traer* — to bring here, *llevar* — to take there: *Te traigo un vaso de agua.* — I’m bringing you a glass of water."
+    }
+   ]
+  },
+  {
+   "title": "*-zco*: *conozco, conduzco*",
+   "b": [
+    {
+     "t": "text",
+     "s": "If there is a vowel before *-cer* or *-cir*, the *yo* form usually ends in *-zco*. The other forms are regular. You already know the exceptions *hacer* → *hago* and *decir* → *digo*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*conocer*",
+      "*conducir*",
+      "*ofrecer*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "conozco",
+       "conduzco",
+       "ofrezco"
+      ],
+      [
+       "tú",
+       "conoces",
+       "conduces",
+       "ofreces"
+      ],
+      [
+       "él / ella",
+       "conoce",
+       "conduce",
+       "ofrece"
+      ],
+      [
+       "nosotros",
+       "conocemos",
+       "conducimos",
+       "ofrecemos"
+      ],
+      [
+       "vosotros",
+       "conocéis",
+       "conducís",
+       "ofrecéis"
+      ],
+      [
+       "ellos / ellas",
+       "conocen",
+       "conducen",
+       "ofrecen"
+      ]
+     ]
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "traducir → *traduzco*",
+       "I translate"
+      ],
+      [
+       "agradecer → *agradezco*",
+       "I thank, I’m grateful"
+      ],
+      [
+       "obedecer → *obedezco*",
+       "I obey (lesson 16)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Conduces tú o conduzco yo?",
+       "Are you driving or am I?"
+      ],
+      [
+       "Traduzco una carta.",
+       "I’m translating a letter."
+      ],
+      [
+       "Te agradezco la ayuda.",
+       "I’m grateful to you for the help."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "*conducir* is used in Spain. In Mexico “to drive” is usually *manejar*."
+    }
+   ]
+  },
+  {
+   "title": "*sé* or *conozco*?",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*saber*",
+       "to know a fact; to know how to do something"
+      ],
+      [
+       "*conocer*",
+       "to know a person, a place or a thing"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Sé dónde vive Ana.",
+       "I know where Ana lives."
+      ],
+      [
+       "Conozco a Ana.",
+       "I know Ana."
+      ],
+      [
+       "¿Conoces esta ciudad?",
+       "Do you know this city?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "English says “know” in both cases, but Spanish has two verbs. If you name a person after *conocer*, put *a* before them: *Conozco a tu padre.* — I know your father."
+    }
+   ]
+  },
+  {
+   "title": "With *y*: *huyo, oyes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "In verbs in *-uir* and in *oír*, a *y* appears before the endings *-o, -es, -e, -en*. The forms for *nosotros* and *vosotros* do not have it. The exception is *yo oigo*. This does not apply to *seguir*: *sigo, sigues* (lesson 16)."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*huir*",
+      "*construir*",
+      "*oír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huyo",
+       "construyo",
+       "oigo"
+      ],
+      [
+       "tú",
+       "huyes",
+       "construyes",
+       "oyes"
+      ],
+      [
+       "él / ella",
+       "huye",
+       "construye",
+       "oye"
+      ],
+      [
+       "nosotros",
+       "huimos",
+       "construimos",
+       "oímos"
+      ],
+      [
+       "vosotros",
+       "huis",
+       "construís",
+       "oís"
+      ],
+      [
+       "ellos / ellas",
+       "huyen",
+       "construyen",
+       "oyen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El ratón huye del gato.",
+       "The mouse runs away from the cat."
+      ],
+      [
+       "Mi vecino construye una casa.",
+       "My neighbour is building a house."
+      ],
+      [
+       "¿Me oyes? — No, no te oigo.",
+       "Can you hear me? — No, I can’t hear you."
+      ],
+      [
+       "Los niños oyen un ruido.",
+       "The children hear a noise."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Two more: *huele* and *río*",
+   "b": [
+    {
+     "t": "text",
+     "s": "*oler* changes like *poder* (o → ue), but at the beginning of a word you write *h* before *ue*. *reír* changes like *decir* (e → i), and all its forms have an accent mark on *í*. In conversation people often say *reírse*: *me río*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*oler*",
+      "*reír*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "huelo",
+       "río"
+      ],
+      [
+       "tú",
+       "hueles",
+       "ríes"
+      ],
+      [
+       "él / ella",
+       "huele",
+       "ríe"
+      ],
+      [
+       "nosotros",
+       "olemos",
+       "reímos"
+      ],
+      [
+       "vosotros",
+       "oléis",
+       "reís"
+      ],
+      [
+       "ellos / ellas",
+       "huelen",
+       "ríen"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¡Qué bien huele la sopa!",
+       "How good the soup smells!"
+      ],
+      [
+       "Los niños se ríen mucho.",
+       "The children laugh a lot."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Watch out",
+   "b": [
+    {
+     "t": "text",
+     "s": "Don’t carry the unusual *yo* form over to other persons: *conduzco*, but *conduces*; *traigo*, but *traes*. And where English often adds “can”, Spanish does not need it: *veo* — I can see, *oigo* — I can hear."
+    },
+    {
+     "t": "text",
+     "s": "*sé* with an accent mark is “I know”, but *se* without one is “oneself”. *río* is both “I laugh” and “river”."
+    }
+   ]
+  },
+  {
+   "title": "Translate",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "I don’t know where Pablo is.",
+       "No sé dónde está Pablo."
+      ],
+      [
+       "I see two cats.",
+       "Veo dos gatos."
+      ],
+      [
+       "I can hear you well. (without *poder*)",
+       "Te oigo bien."
+      ],
+      [
+       "I’m bringing water.",
+       "Traigo agua."
+      ],
+      [
+       "I don’t know your sister.",
+       "No conozco a tu hermana."
+      ],
+      [
+       "I’m not driving today. (with *conducir*)",
+       "Hoy no conduzco."
+      ],
+      [
+       "The cats run away from the dog.",
+       "Los gatos huyen del perro."
+      ],
+      [
+       "We’re building a house.",
+       "Construimos una casa."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommended after lesson 21"
+}

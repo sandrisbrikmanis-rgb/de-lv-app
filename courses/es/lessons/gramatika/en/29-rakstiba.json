@@ -1,0 +1,586 @@
+{
+ "id": "pageSpelling",
+ "title": "Spelling changes and the accent mark",
+ "subtitle": "busqué, cojo, lápices, envío",
+ "intro": "In some forms a letter changes so that the sound stays the same. A small accent mark, on the other hand, can change the meaning of a word.",
+ "sections": [
+  {
+   "title": "The sound stays, the letter changes",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer busqué la llave.",
+       "Yesterday I looked for the key. (*buscar*)"
+      ],
+      [
+       "Cojo una manzana de la cesta.",
+       "I’m taking an apple from the basket. (*coger*)"
+      ],
+      [
+       "Los lápices son rojos.",
+       "The pencils are red. (*el lápiz*)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "The letters *c* and *g* sound different before *e* and *i* than before *a*, *o* and *u*. So when the ending changes, sometimes the letter before it has to change too. You don’t usually write *z* before *e* and *i*; you write *c* instead."
+    }
+   ]
+  },
+  {
+   "title": "Words",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "buscar",
+       "to look for"
+      ],
+      [
+       "llegar",
+       "to arrive, to come"
+      ],
+      [
+       "empezar",
+       "to start"
+      ],
+      [
+       "pagar",
+       "to pay"
+      ],
+      [
+       "sacar",
+       "to take out"
+      ],
+      [
+       "recoger",
+       "to clear away, to gather up"
+      ],
+      [
+       "proteger",
+       "to protect"
+      ],
+      [
+       "seguir",
+       "to follow"
+      ],
+      [
+       "enviar",
+       "to send"
+      ],
+      [
+       "continuar",
+       "to continue"
+      ],
+      [
+       "esquiar",
+       "to ski"
+      ],
+      [
+       "el pez",
+       "the fish (the animal)"
+      ],
+      [
+       "la vez",
+       "the time (how many times)"
+      ],
+      [
+       "el examen",
+       "the exam"
+      ],
+      [
+       "el joven",
+       "the young man"
+      ],
+      [
+       "el regalo",
+       "the present, the gift"
+      ],
+      [
+       "el camino",
+       "the path, the way"
+      ],
+      [
+       "el té",
+       "the tea"
+      ],
+      [
+       "la tienda",
+       "the shop"
+      ],
+      [
+       "tarde",
+       "late"
+      ],
+      [
+       "ayer",
+       "yesterday"
+      ],
+      [
+       "siempre",
+       "always"
+      ],
+      [
+       "nuevo, nueva",
+       "new"
+      ],
+      [
+       "llorar",
+       "to cry"
+      ],
+      [
+       "el sábado",
+       "Saturday, on Saturday"
+      ],
+      [
+       "las fotos",
+       "the photos"
+      ],
+      [
+       "tocar",
+       "to touch"
+      ],
+      [
+       "cambiar",
+       "to change"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Before *e*: *busqué*, *llegué*, *empecé*",
+   "b": [
+    {
+     "t": "text",
+     "s": "In the *canté* past, verbs in *-ar* have the ending *-é* for *yo*. If *c*, *g* or *z* comes before it, the letter changes:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "c → qu",
+       "*buscar → busqué*, *sacar → saqué*, *tocar → toqué*"
+      ],
+      [
+       "g → gu",
+       "*llegar → llegué*, *jugar → jugué*, *pagar → pagué*"
+      ],
+      [
+       "z → c",
+       "*empezar → empecé*, *cruzar → crucé*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "For the other persons the ending does not begin with *e*, so the letter stays:"
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*buscar*",
+      "*llegar*",
+      "*empezar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "busqué",
+       "llegué",
+       "empecé"
+      ],
+      [
+       "tú",
+       "buscaste",
+       "llegaste",
+       "empezaste"
+      ],
+      [
+       "él / ella",
+       "buscó",
+       "llegó",
+       "empezó"
+      ],
+      [
+       "nosotros",
+       "buscamos",
+       "llegamos",
+       "empezamos"
+      ],
+      [
+       "vosotros",
+       "buscasteis",
+       "llegasteis",
+       "empezasteis"
+      ],
+      [
+       "ellos / ellas",
+       "buscaron",
+       "llegaron",
+       "empezaron"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ayer llegué tarde a la escuela.",
+       "Yesterday I got to school late."
+      ],
+      [
+       "El lunes empecé un libro nuevo.",
+       "On Monday I started a new book."
+      ],
+      [
+       "El sábado jugué con mi hermano.",
+       "On Saturday I played with my brother."
+      ],
+      [
+       "Pagué el pan y salí de la tienda.",
+       "I paid for the bread and left the shop."
+      ],
+      [
+       "Saqué las llaves de la mochila.",
+       "I took the keys out of the school bag."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "The same change happens in other forms where the ending begins with *e*, for example in the imperative: *¡Busque usted!* — Search! (politely) *¡No toques!* — Don’t touch!"
+    }
+   ]
+  },
+  {
+   "title": "Before *o* and *a*: *cojo*, *sigo*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Here it is the other way round: the ending of the basic form begins with *e* or *i* (*-er*, *-ir*), but the ending for *yo* is *-o*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "g → j",
+       "*coger → cojo*, *recoger → recojo*, *proteger → protejo*"
+      ],
+      [
+       "gu → g",
+       "*seguir → sigo*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In the other forms of the present tense the letter stays as in the basic form: *coges, coge*; *sigues, sigue*. Before *a* the change is the same: *¡No cojas el cuchillo!* — Don’t take the knife!"
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Recojo los platos de la mesa.",
+       "I’m clearing the plates from the table."
+      ],
+      [
+       "Sigo al perro.",
+       "I’m following the dog."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "In the plural: *lápices*, *jóvenes*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Words in *-z* have *-ces* in the plural. This is true of adjectives as well."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*el lápiz → los lápices*",
+       "pencil → pencils"
+      ],
+      [
+       "*la vez → las veces*",
+       "time → times"
+      ],
+      [
+       "*el pez → los peces*",
+       "one fish → several fish"
+      ],
+      [
+       "*feliz → felices*",
+       "happy (one person) → happy (several people)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "In the plural the stress usually stays on the same vowel. That is why the accent mark can disappear or appear:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la canción → las canciones*",
+       "song → songs",
+       "the accent mark disappears"
+      ],
+      [
+       "*el joven → los jóvenes*",
+       "young man → young people",
+       "the accent mark appears"
+      ],
+      [
+       "*el examen → los exámenes*",
+       "exam → exams",
+       "the accent mark appears"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "En el lago hay muchos peces.",
+       "There are a lot of fish in the lake."
+      ],
+      [
+       "Voy al médico dos veces al año.",
+       "I go to the doctor twice a year."
+      ],
+      [
+       "Los jóvenes tienen dos exámenes.",
+       "The young people have two exams."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*envío*, *continúo* — an accent mark on *í* and *ú*",
+   "b": [
+    {
+     "t": "text",
+     "s": "In some verbs in *-iar* and *-uar* the stress in the present tense is on the *i* or *u*, and an accent mark is written there. In the forms for *nosotros* and *vosotros* the stress is on the ending, so there is no accent mark on the *i* or *u*."
+    },
+    {
+     "t": "forms",
+     "head": [
+      "",
+      "*enviar*",
+      "*continuar*"
+     ],
+     "rows": [
+      [
+       "yo",
+       "envío",
+       "continúo"
+      ],
+      [
+       "tú",
+       "envías",
+       "continúas"
+      ],
+      [
+       "él / ella",
+       "envía",
+       "continúa"
+      ],
+      [
+       "nosotros",
+       "enviamos",
+       "continuamos"
+      ],
+      [
+       "vosotros",
+       "enviáis",
+       "continuáis"
+      ],
+      [
+       "ellos / ellas",
+       "envían",
+       "continúan"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy te envío las fotos.",
+       "Today I’m sending you the photos."
+      ],
+      [
+       "El camino continúa en el bosque.",
+       "The path continues in the forest."
+      ],
+      [
+       "Mi padre esquía muy bien.",
+       "My father skis very well."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Not all verbs of this kind do this. In *estudiar*, *limpiar* and *cambiar* there is no accent mark on the *i*: *estudio*, *limpio*, *cambio*."
+    }
+   ]
+  },
+  {
+   "title": "The accent mark changes the meaning",
+   "b": [
+    {
+     "t": "text",
+     "s": "These words sound the same or almost the same but have different meanings."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*por qué — porque*",
+       "why — because"
+      ],
+      [
+       "*qué — que*",
+       "what, which — that, who"
+      ],
+      [
+       "*cuándo — cuando*",
+       "when? — when (at the time that)"
+      ],
+      [
+       "*sí — si*",
+       "yes — if, whether"
+      ],
+      [
+       "*él — el*",
+       "he, him — the article “the”"
+      ],
+      [
+       "*tú — tu*",
+       "you — your"
+      ],
+      [
+       "*mí — mi*",
+       "me (after a preposition) — my"
+      ],
+      [
+       "*té — te*",
+       "tea — you, to you"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "¿Por qué no comes? — Porque no tengo hambre.",
+       "Why aren’t you eating? — Because I’m not hungry."
+      ],
+      [
+       "Sí, voy si tú vas.",
+       "Yes, I’m going if you’re going."
+      ],
+      [
+       "El libro es de él.",
+       "The book belongs to him."
+      ],
+      [
+       "Este té es para mí.",
+       "This tea is for me."
+      ],
+      [
+       "No sé cuándo viene Ana.",
+       "I don’t know when Ana is coming."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "The last sentence has no question marks, but there is still a question in it (“when?”), so you write *cuándo*. In the same way: *No sé qué hacer.* — I don’t know what to do. *dónde*, *cómo* and *quién* work like this too."
+    },
+    {
+     "t": "text",
+     "s": "The word *solo* (only; alone) does not need an accent mark nowadays. In some texts you will still see *sólo* — “only”."
+    }
+   ]
+  },
+  {
+   "title": "Watch out",
+   "b": [
+    {
+     "t": "text",
+     "s": "The accent mark also shows the person and the tense:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*envío — envió*",
+       "I send — he sent"
+      ],
+      [
+       "*busque — busqué*",
+       "look for! (politely) — I looked for"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Translate",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "Yesterday I looked for the exercise book.",
+       "Ayer busqué el cuaderno."
+      ],
+      [
+       "Yesterday I started working. (with *empezar*)",
+       "Ayer empecé a trabajar."
+      ],
+      [
+       "I always take the cap. (with *coger*)",
+       "Siempre cojo el gorro."
+      ],
+      [
+       "The fish are in the water.",
+       "Los peces están en el agua."
+      ],
+      [
+       "I’m sending Grandma a present. (with *enviar*)",
+       "Le envío un regalo a la abuela."
+      ],
+      [
+       "The pupils are happy. (with *ser*)",
+       "Los alumnos son felices."
+      ],
+      [
+       "Why are you crying?",
+       "¿Por qué lloras?"
+      ],
+      [
+       "I don’t know where the key is.",
+       "No sé dónde está la llave."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommended after the page “The past”"
+}

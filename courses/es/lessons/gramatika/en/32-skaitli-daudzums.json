@@ -1,0 +1,534 @@
+{
+ "id": "pageNumbers",
+ "title": "Numbers and amounts",
+ "subtitle": "treinta y uno, doscientas, la mitad",
+ "intro": "You already know the numbers from 1 to 10. Here you will find bigger numbers, sums, fractions, and how to say “a litre of milk” and “more than a hundred”.",
+ "sections": [
+  {
+   "title": "A short overview",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo treinta y dos libros.",
+       "I have thirty-two books."
+      ],
+      [
+       "Dos más dos son cuatro.",
+       "Two plus two is four."
+      ],
+      [
+       "Compro un litro de leche.",
+       "I’m buying a litre of milk."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Words",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "costar (cuesta, cuestan)",
+       "to cost"
+      ],
+      [
+       "el euro",
+       "the euro"
+      ],
+      [
+       "la página",
+       "the page"
+      ],
+      [
+       "la persona",
+       "the person"
+      ],
+      [
+       "el pueblo",
+       "the village"
+      ],
+      [
+       "el litro",
+       "the litre"
+      ],
+      [
+       "el kilo",
+       "the kilo"
+      ],
+      [
+       "la harina",
+       "the flour"
+      ],
+      [
+       "la patata",
+       "the potato"
+      ],
+      [
+       "entender (entiendo)",
+       "to understand"
+      ],
+      [
+       "dormir (duermo)",
+       "to sleep"
+      ],
+      [
+       "comprar",
+       "to buy"
+      ],
+      [
+       "necesitar",
+       "to need"
+      ],
+      [
+       "beber",
+       "to drink"
+      ],
+      [
+       "estudiar",
+       "to study, to learn"
+      ],
+      [
+       "caro, cara",
+       "expensive"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "From 11 to 100",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "once",
+       "11"
+      ],
+      [
+       "doce",
+       "12"
+      ],
+      [
+       "trece",
+       "13"
+      ],
+      [
+       "catorce",
+       "14"
+      ],
+      [
+       "quince",
+       "15"
+      ],
+      [
+       "dieciséis",
+       "16"
+      ],
+      [
+       "diecisiete",
+       "17"
+      ],
+      [
+       "dieciocho",
+       "18"
+      ],
+      [
+       "diecinueve",
+       "19"
+      ],
+      [
+       "veinte",
+       "20"
+      ],
+      [
+       "veintiuno",
+       "21"
+      ],
+      [
+       "veintidós",
+       "22"
+      ],
+      [
+       "treinta",
+       "30"
+      ],
+      [
+       "treinta y uno",
+       "31"
+      ],
+      [
+       "treinta y dos",
+       "32"
+      ],
+      [
+       "cuarenta",
+       "40"
+      ],
+      [
+       "cincuenta",
+       "50"
+      ],
+      [
+       "sesenta",
+       "60"
+      ],
+      [
+       "setenta",
+       "70"
+      ],
+      [
+       "ochenta",
+       "80"
+      ],
+      [
+       "noventa",
+       "90"
+      ],
+      [
+       "cien",
+       "100"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Up to 29 a number is written as one word: *veinticuatro* (24). From 31 to 99 you put *y* between the tens and the ones: *cuarenta y cinco* (45). There is an accent mark in *dieciséis, veintidós, veintitrés, veintiséis* and also in the form *veintiún*."
+    },
+    {
+     "t": "text",
+     "s": "If a number ends in “one”, you say *veintiún*, *treinta y un* before a masculine noun, but *veintiuna*, *treinta y una* before a feminine one. The noun is in the plural."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Mi padre tiene cuarenta y un años.",
+       "My father is forty-one years old."
+      ],
+      [
+       "En la escuela hay veintiuna mesas.",
+       "There are twenty-one tables in the school."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "*cien*, *ciento*, *doscientos*",
+   "b": [
+    {
+     "t": "text",
+     "s": "Exactly one hundred is *cien*; you also say it before *mil*: *cien mil*. From 101 to 199 you say *ciento*, with no *y* after it: *ciento uno* (101), *ciento veinte* (120)."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "doscientos, doscientas",
+       "200"
+      ],
+      [
+       "trescientos, trescientas",
+       "300"
+      ],
+      [
+       "cuatrocientos, cuatrocientas",
+       "400"
+      ],
+      [
+       "quinientos, quinientas",
+       "500",
+       "a special form"
+      ],
+      [
+       "seiscientos, seiscientas",
+       "600"
+      ],
+      [
+       "setecientos, setecientas",
+       "700",
+       "*sete-*, not *siete-*"
+      ],
+      [
+       "ochocientos, ochocientas",
+       "800"
+      ],
+      [
+       "novecientos, novecientas",
+       "900",
+       "*nove-*, not *nueve-*"
+      ],
+      [
+       "mil",
+       "1000"
+      ],
+      [
+       "dos mil",
+       "2000"
+      ],
+      [
+       "un millón",
+       "1 000 000"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "The hundreds from 200 to 900 agree with the noun: *doscientos libros*, *doscientas casas*. *cien* and *mil* do not change for gender. “A thousand” is simply *mil*, without *un*. If a noun comes straight after *millón*, put *de* before it: *un millón de euros* — a million euros."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "El coche cuesta cien mil euros.",
+       "The car costs a hundred thousand euros."
+      ],
+      [
+       "El libro tiene ciento veinte páginas.",
+       "The book has a hundred and twenty pages."
+      ],
+      [
+       "En el pueblo hay doscientas casas.",
+       "There are two hundred houses in the village."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "A year is read like an ordinary number, not in two halves as in “nineteen eighty-five”: 2026 is *dos mil veintiséis*, 1985 is *mil novecientos ochenta y cinco*."
+    }
+   ]
+  },
+  {
+   "title": "Doing sums",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*más*",
+       "plus"
+      ],
+      [
+       "*menos*",
+       "minus"
+      ],
+      [
+       "*por*",
+       "times"
+      ],
+      [
+       "*entre*",
+       "divided by"
+      ],
+      [
+       "*son*",
+       "is, equals (the result)"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Diez menos tres son siete.",
+       "Ten minus three is seven."
+      ],
+      [
+       "Tres por cinco son quince.",
+       "Three times five is fifteen."
+      ],
+      [
+       "Veinte entre cuatro son cinco.",
+       "Twenty divided by four is five."
+      ],
+      [
+       "¿Cuánto es siete más ocho?",
+       "What is seven plus eight?"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Before the result English says “is”, but Spanish usually says *son*. Only if the result is one do you say *es*: *Tres menos dos es uno.*"
+    }
+   ]
+  },
+  {
+   "title": "A half, a quarter, a litre of milk",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*la mitad de*",
+       "half (of something)"
+      ],
+      [
+       "*un tercio de*",
+       "a third (of something)"
+      ],
+      [
+       "*un cuarto de*",
+       "a quarter",
+       "often with a unit of measurement: *un cuarto de kilo*"
+      ],
+      [
+       "*una cuarta parte de*",
+       "a quarter",
+       "often about a group or a larger amount"
+      ],
+      [
+       "*medio, media*",
+       "half a",
+       "without *un*: *medio litro*, *media hora*"
+      ],
+      [
+       "*… y medio, … y media*",
+       "and a half",
+       "*un kilo y medio* — one and a half kilos, *dos horas y media* — two and a half hours"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "After a litre, a kilo or a glass you put *de*, and there is usually no article after it: *un litro de leche*, *un vaso de agua*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "La mitad de los alumnos tienen hermanos.",
+       "Half of the pupils have brothers or sisters."
+      ],
+      [
+       "Una cuarta parte de los alumnos son niñas.",
+       "A quarter of the pupils are girls."
+      ],
+      [
+       "Necesito medio kilo de harina.",
+       "I need half a kilo of flour."
+      ],
+      [
+       "El abuelo bebe un vaso de agua.",
+       "Grandpa is drinking a glass of water."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "After *la mitad de los alumnos* and *una cuarta parte de los alumnos* the verb is often plural, but the singular is correct too: *La mitad de los alumnos tiene hermanos.*"
+    }
+   ]
+  },
+  {
+   "title": "More than a hundred; the more… the more…",
+   "b": [
+    {
+     "t": "text",
+     "s": "Before a number “more than” is *más de* and “less than” or “fewer than” is *menos de*. When you compare people or things, *que* stays (lesson 12): *más alto que yo*. “About” before a number is *unos* or *unas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuesta más de cien euros.",
+       "It costs more than a hundred euros."
+      ],
+      [
+       "Aquí trabajan menos de diez personas.",
+       "Fewer than ten people work here."
+      ],
+      [
+       "La profesora tiene unos treinta años.",
+       "The teacher is about thirty years old. (a woman)"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "“The more…, the more…” is *cuanto más…, más…*, and “the more…, the less…” is *cuanto más…, menos…*. Before a noun *cuanto* agrees with it: *cuantos más libros*, *cuantas más casas*."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Cuanto más estudio, más entiendo.",
+       "The more I study, the more I understand."
+      ],
+      [
+       "Cuanto más trabaja Luis, menos duerme.",
+       "The more Luis works, the less he sleeps."
+      ],
+      [
+       "Cuanto más grande es la casa, más cara es.",
+       "The bigger the house is, the more expensive it is."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Watch out",
+   "b": [
+    {
+     "t": "text",
+     "s": "After 21, 31 and so on the noun is plural, as in English: *veintiún años* — twenty-one years. But remember that Spanish gives a person’s age with *tener*: *Tengo veintiún años.* — I’m twenty-one years old."
+    },
+    {
+     "t": "text",
+     "s": "*cuarto* means both “fourth” and “quarter”: *el cuarto día* — the fourth day, *un cuarto de kilo* — a quarter of a kilo."
+    }
+   ]
+  },
+  {
+   "title": "Translate",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "My mother is fifty years old.",
+       "Mi madre tiene cincuenta años."
+      ],
+      [
+       "The book costs fifteen euros.",
+       "El libro cuesta quince euros."
+      ],
+      [
+       "There are five hundred windows in the school.",
+       "En la escuela hay quinientas ventanas."
+      ],
+      [
+       "Ten minus four is six.",
+       "Diez menos cuatro son seis."
+      ],
+      [
+       "I’m buying a kilo of potatoes.",
+       "Compro un kilo de patatas."
+      ],
+      [
+       "I’m eating half of this apple. (with *la mitad*)",
+       "Como la mitad de esta manzana."
+      ],
+      [
+       "I have more than twenty exercise books.",
+       "Tengo más de veinte cuadernos."
+      ],
+      [
+       "The more I read, the more I understand.",
+       "Cuanto más leo, más entiendo."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommended after lesson 20"
+}

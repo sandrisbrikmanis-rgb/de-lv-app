@@ -1,0 +1,347 @@
+{
+ "id": "pageAdjectivePlace",
+ "title": "The adjective: form and position",
+ "subtitle": "un buen libro, un viejo amigo",
+ "intro": "In Spanish the adjective usually comes after the noun. Some adjectives become shorter before a noun, and with some the meaning depends on the position.",
+ "sections": [
+  {
+   "title": "A short overview",
+   "b": [
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Tengo un coche rojo.",
+       "I have a red car."
+      ],
+      [
+       "Pablo es un buen amigo.",
+       "Pablo is a good friend."
+      ],
+      [
+       "Pablo es un viejo amigo.",
+       "Pablo is an old friend. (we have been friends for a long time)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Words",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "alguno, alguna",
+       "some, any"
+      ],
+      [
+       "cualquiera",
+       "any, whichever you like"
+      ],
+      [
+       "nuevo, nueva",
+       "new"
+      ],
+      [
+       "viejo, vieja",
+       "old"
+      ],
+      [
+       "solo, sola",
+       "alone"
+      ],
+      [
+       "comprar",
+       "to buy"
+      ],
+      [
+       "pobre",
+       "poor (without money; to be pitied)"
+      ],
+      [
+       "el dinero",
+       "the money"
+      ],
+      [
+       "el pintor",
+       "the painter"
+      ],
+      [
+       "la camisa",
+       "the shirt"
+      ],
+      [
+       "la idea",
+       "the idea"
+      ],
+      [
+       "el mes",
+       "the month"
+      ],
+      [
+       "enero",
+       "January"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The short form: *buen*, *algún*, *gran*",
+   "b": [
+    {
+     "t": "text",
+     "s": "These words lose their *-o* directly before a masculine noun in the singular. You already know *ningún*, *primer* and *tercer*."
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*bueno → un buen día*",
+       "a good day",
+       "but *una buena idea*"
+      ],
+      [
+       "*malo → un mal día*",
+       "a bad day",
+       "but *una mala idea*"
+      ],
+      [
+       "*alguno → algún libro*",
+       "some book, any book",
+       "but *alguna casa*"
+      ],
+      [
+       "*ninguno → ningún libro*",
+       "no book, not one book",
+       "but *ninguna casa*"
+      ],
+      [
+       "*primero → el primer día*",
+       "the first day",
+       "but *la primera casa*"
+      ],
+      [
+       "*tercero → el tercer día*",
+       "the third day",
+       "but *la tercera casa*"
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "Two words are shorter before both masculine and feminine nouns in the singular:"
+    },
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*grande → un gran pintor, una gran idea*",
+       "a great painter, a great idea"
+      ],
+      [
+       "*cualquiera → cualquier día, cualquier casa*",
+       "any day, any house"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Hoy es un mal día.",
+       "Today is a bad day."
+      ],
+      [
+       "¿Hay algún libro en la mesa?",
+       "Are there any books on the table? (singular in Spanish)"
+      ],
+      [
+       "Enero es el primer mes del año.",
+       "January is the first month of the year."
+      ],
+      [
+       "Puedes venir cualquier día.",
+       "You can come any day."
+      ],
+      [
+       "¿Qué lápiz quieres? — Cualquiera.",
+       "Which pencil do you want? — Any of them."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "There is no noun in the last answer, so you use the full form *cualquiera*. In the plural the form is full too: *buenos amigos*, *grandes ideas*."
+    }
+   ]
+  },
+  {
+   "title": "The usual position: after the noun",
+   "b": [
+    {
+     "t": "text",
+     "s": "Adjectives that name a colour, a shape or a size usually go after the noun. *bueno* and *malo* often go before it as well."
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Luis compra una camisa blanca.",
+       "Luis is buying a white shirt."
+      ],
+      [
+       "María tiene una mochila pequeña.",
+       "María has a small school bag."
+      ],
+      [
+       "Es una buena idea.",
+       "It’s a good idea."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The position can change the meaning",
+   "b": [
+    {
+     "t": "list",
+     "rows": [
+      [
+       "*un viejo amigo*",
+       "an old friend",
+       "you have been friends for a long time"
+      ],
+      [
+       "*un amigo viejo*",
+       "an old friend",
+       "he is old in years"
+      ],
+      [
+       "*un pobre hombre*",
+       "a poor man",
+       "you feel sorry for him"
+      ],
+      [
+       "*un hombre pobre*",
+       "a poor man",
+       "he has no money"
+      ],
+      [
+       "*un gran hombre*",
+       "a great man",
+       "because of what he has done"
+      ],
+      [
+       "*un hombre grande*",
+       "a big man",
+       "in size"
+      ],
+      [
+       "*mi nuevo coche*",
+       "my new car",
+       "not the one I had before; it may be second-hand"
+      ],
+      [
+       "*un coche nuevo*",
+       "a new car",
+       "usually: brand new, not used"
+      ]
+     ]
+    },
+    {
+     "t": "ex",
+     "rows": [
+      [
+       "Ana es una vieja amiga de mi madre.",
+       "Ana is an old friend of my mother’s. (they have been friends for a long time)"
+      ],
+      [
+       "El abuelo tiene un amigo muy viejo.",
+       "Grandpa has a very old friend. (the friend is old in years)"
+      ],
+      [
+       "El pobre hombre está enfermo.",
+       "The poor man is ill. (you feel sorry for him)"
+      ],
+      [
+       "Es un hombre pobre, no tiene dinero.",
+       "He’s a poor man, he has no money."
+      ],
+      [
+       "Goya es un gran pintor.",
+       "Goya is a great painter."
+      ],
+      [
+       "Mario es un hombre grande.",
+       "Mario is a big man."
+      ]
+     ]
+    },
+    {
+     "t": "text",
+     "s": "This is not a strict rule: sometimes only the rest of the sentence shows the meaning. For example, *una gran ciudad* can be either a great city or a big one."
+    }
+   ]
+  },
+  {
+   "title": "Watch out",
+   "b": [
+    {
+     "t": "text",
+     "s": "English says “a red flower”, but Spanish says *una flor roja*, not *una roja flor*."
+    },
+    {
+     "t": "text",
+     "s": "The short form is used only before a noun: *un buen libro*, but *El libro es bueno.* — The book is good."
+    }
+   ]
+  },
+  {
+   "title": "Translate",
+   "b": [
+    {
+     "t": "cards",
+     "rows": [
+      [
+       "I have a black dog.",
+       "Tengo un perro negro."
+      ],
+      [
+       "Today is a good day. (adjective before the noun)",
+       "Hoy es un buen día."
+      ],
+      [
+       "Do you have a pencil? (any pencil; with the short form of *alguno*)",
+       "¿Tienes algún lápiz?"
+      ],
+      [
+       "You can take any book. (with *coger*)",
+       "Puedes coger cualquier libro."
+      ],
+      [
+       "Today is the third day.",
+       "Hoy es el tercer día."
+      ],
+      [
+       "Luis and Pablo are old friends. (they have been friends for a long time)",
+       "Luis y Pablo son viejos amigos."
+      ],
+      [
+       "Madrid is a big city. (adjective after the noun)",
+       "Madrid es una ciudad grande."
+      ],
+      [
+       "The poor woman is alone. (you feel sorry for her)",
+       "La pobre mujer está sola."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pec": "Recommended after lesson 20"
+}
