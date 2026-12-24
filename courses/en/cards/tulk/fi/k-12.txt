@@ -466,7 +466,7 @@ E Vauva voi nyt syödä _kiinteää_ ruokaa.
 E Tämä sormus on _massiivista_ kultaa.
 E Pöytä on tehty _massiivisesta_ tammesta.
 E He rakensivat _vankan_ talon.
-C kova (vaikea painaa) = Tämä leipä on kovaa.
+C kova (ei anna periksi painettaessa) = Tämä leipä on kovaa.
 C neste; nestemäinen = Vesi on neste.
 C ontto = Puu on ontto.
 T Sanojen *food* ja *frozen* yhteydessä se on _kiinteä_, sanojen *gold*, *wood* ja *oak* yhteydessä _massiivinen_, sanojen *plan*, *house* ja *work* yhteydessä _vankka_.
@@ -514,7 +514,7 @@ X Sanojen *rules*, *instructions* ja *advice* kanssa se tarkoittaa _noudattaa_: 
 X Keskustelussa *follow* tarkoittaa _ymmärtää_ ajatus: *Do you follow?* — _Ymmärrätkö_?
 E Olkaa hyvä ja _seuratkaa_ minua.
 E Pieni koira _seurasi_ meitä rannalle.
-E _Noudata_ laatikossa olevia ohjeita.
+E _Noudata_ laatikon kyljessä olevia ohjeita.
 E Anteeksi, en _ymmärrä_. Voitko selittää sen uudelleen?
 E _Seuraan_ häntä Instagramissa.
 C johdattaa, kulkea edellä = Kulje sinä edellä, me tulemme perässäsi.
@@ -689,7 +689,7 @@ E Tämä on _täysin_ eri ongelma.
 E Hänellä on _yhteensä_ viisi kissaa.
 C kaikki yhdessä, samassa paikassa = Lauloimme kaikki yhdessä.
 C täysin, kokonaan = Unohdin kokonaan.
-C kaiken kaikkiaan = Kävelimme kaiken kaikkiaan kaksikymmentä kilometriä.
+C kaikkiaan = Kävelimme kaikkiaan kaksikymmentä kilometriä.
 T Luvun tai ilmauksen *how much* yhteydessä se on _yhteensä_, sanojen *different* ja *stop* yhteydessä _täysin, kokonaan_.
 T *Not altogether* tarkoittaa _ei aivan_: *I'm not altogether sure.* — En ole _aivan_ varma.
 I Älä sekoita ilmauksia *altogether* (_yhteensä_, _täysin_) ja *all together* (kaikki samassa paikassa).
@@ -725,7 +725,7 @@ C siepata (nopeasti, äkkiä) = Hän sieppasi takkinsa ja juoksi ulos.
 C pitää kiinni = Pidä kädestäni kiinni.
 C ymmärtää (arkikielessä) = Nyt ymmärrän.
 T Sanojen *hand*, *rope* ja *handle* yhteydessä se on _tarttua_, sanojen *idea*, *problem* ja *how* yhteydessä _käsittää_.
-T Suomessa on sama ajatus: sana _käsittää_ on johdettu sanasta ”käsi”.
+T Suomen kielessä on sama ajatus: sana _käsittää_ on johdettu sanasta ”käsi”.
 I Arkikielessä sano yksinkertaisemmin *understand*. *Grasp* tarkoittaa ymmärtää jokin monimutkainen asia perin pohjin.
 I Älä sekoita sanoja *grasp* ja *grass*: *grass* on ruoho.
 
